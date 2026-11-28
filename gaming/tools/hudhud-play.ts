@@ -21,7 +21,7 @@ import { resolve } from "node:path";
 import { chromium, type Page } from "playwright-core";
 import { solve, type LightPuzzle } from "../games/hudhud/src/sim/light";
 import { leaveOpening } from "./hudhud-opening";
-import { serveWorkspace } from "./serve";
+import { forChecks, serveHudhud } from "./hudhud-serve";
 import { slipsOf } from "../games/hudhud/src/sim/collate";
 
 const [outArg, lang = "en", quality = "medium", w = "1920", h = "1080", style = "explorer", scene = "workshop"] = process.argv.slice(2);
@@ -42,8 +42,8 @@ interface Hook {
   goTo(id: string): void;
   restart(rebuild: boolean): void;
 }
-const served = await serveWorkspace();
-const browser = await chromium.launch({ channel: "chrome", headless: false, args: [`--window-size=${w},${Number(h) + 90}`, "--window-position=0,0", "--force-device-scale-factor=1", "--enable-precise-memory-info", "--js-flags=--expose-gc"] });
+const served = await serveHudhud();
+const browser = forChecks(await chromium.launch({ channel: "chrome", headless: false, args: [`--window-size=${w},${Number(h) + 90}`, "--window-position=0,0", "--force-device-scale-factor=1", "--enable-precise-memory-info", "--js-flags=--expose-gc"] }));
 const context = await browser.newContext({ viewport: { width: Number(w), height: Number(h) }, deviceScaleFactor: 1 });
 const page: Page = await context.newPage();
 const errors: string[] = [];
@@ -85,7 +85,7 @@ const arrive = async (id: string) => {
 
 const report: Record<string, unknown> = { tag, scene, lang, quality, style, viewport: [Number(w), Number(h)], ran: new Date().toISOString(), browser: `chrome ${browser.version()}`, machine: `${process.platform} ${process.arch}` };
 try {
-  await page.goto(`${served.base}/games/hudhud/index.html?lang=${lang}&q=${quality}&style=${style}&music=off&perf=1`);
+  await page.goto(`${served.url(`lang=${lang}&q=${quality}&style=${style}&music=off&perf=1`)}`);
   await page.waitForFunction("window.__HH__ && (window.__HH__.ready || window.__HH__.error)", undefined, { timeout: 60000 });
   // The opening story comes first; a visitor reads or skips it. It is captured, then skipped by its button.
   if (await page.locator(".prologue").isVisible()) {

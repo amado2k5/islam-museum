@@ -85,122 +85,125 @@ function books(ctx: Ctx, rng: Rng, x: number, y: number, w: number): void {
 }
 
 /** The whole hall behind the figures and the model, 2400 by 720 game pixels. */
-export function tusiRoom(scale: number): Painted {
+export function tusiRoom(scale: number, bare = false): Painted {
   const w = TSR_WORLD.width;
   const h = TSR_WORLD.height;
   const floor = TSR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-tusi-room");
 
-  // The wall: night blue above, warm stone low down.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#0c1a3a"],
-    [0.55, "#22305a"],
-    [1, "#4a4058"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 300; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.5) ? `rgba(180,200,255,${rng.range(0.015, 0.04)})` : `rgba(4,8,24,${rng.range(0.03, 0.08)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // Pointed arches along the wall, plain, without writing.
-  ctx.strokeStyle = "rgba(201,151,58,0.35)";
-  ctx.lineWidth = 4;
-  for (let x = 560; x < w - 200; x += 260) {
-    ctx.beginPath();
-    ctx.moveTo(x, 540);
-    ctx.lineTo(x, 200);
-    ctx.quadraticCurveTo(x, 120, x + 110, 100);
-    ctx.quadraticCurveTo(x + 220, 120, x + 220, 200);
-    ctx.lineTo(x + 220, 540);
-    ctx.stroke();
-  }
-  // A band of star tiles along the wall, lapis and gold.
-  ctx.fillStyle = "#1a1a34";
-  ctx.fillRect(0, 556, w, 54);
-  ctx.fillStyle = PAL.brass;
-  ctx.fillRect(0, 552, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? "#2b4fa3" : "#1d6f78", "#e7c57c");
-  // The floor: stone slabs, as in the other rooms, cooler under the night.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#8f8a7c"],
-    [1, "#4a4740"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(20,20,30,0.45)";
-  ctx.lineWidth = 1.6;
-  for (let x = -300; x < w + 300; x += 96) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor);
-    ctx.lineTo(x + (x - 1200) * 0.3, h);
-    ctx.stroke();
-  }
-  for (const y of [floor + 30, floor + 70]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
-
-  // The tall opening on the night sky, with its stars (the scene adds a few that twinkle).
   const o = TSR_OPENING;
-  const open = () => {
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: night blue above, warm stone low down.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#0c1a3a"],
+      [0.55, "#22305a"],
+      [1, "#4a4058"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 300; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.5) ? `rgba(180,200,255,${rng.range(0.015, 0.04)})` : `rgba(4,8,24,${rng.range(0.03, 0.08)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // Pointed arches along the wall, plain, without writing.
+    ctx.strokeStyle = "rgba(201,151,58,0.35)";
+    ctx.lineWidth = 4;
+    for (let x = 560; x < w - 200; x += 260) {
+      ctx.beginPath();
+      ctx.moveTo(x, 540);
+      ctx.lineTo(x, 200);
+      ctx.quadraticCurveTo(x, 120, x + 110, 100);
+      ctx.quadraticCurveTo(x + 220, 120, x + 220, 200);
+      ctx.lineTo(x + 220, 540);
+      ctx.stroke();
+    }
+    // A band of star tiles along the wall, lapis and gold.
+    ctx.fillStyle = "#1a1a34";
+    ctx.fillRect(0, 556, w, 54);
+    ctx.fillStyle = PAL.brass;
+    ctx.fillRect(0, 552, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? "#2b4fa3" : "#1d6f78", "#e7c57c");
+    // The floor: stone slabs, as in the other rooms, cooler under the night.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#8f8a7c"],
+      [1, "#4a4740"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(20,20,30,0.45)";
+    ctx.lineWidth = 1.6;
+    for (let x = -300; x < w + 300; x += 96) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor);
+      ctx.lineTo(x + (x - 1200) * 0.3, h);
+      ctx.stroke();
+    }
+    for (const y of [floor + 30, floor + 70]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
+
+    // The tall opening on the night sky, with its stars (the scene adds a few that twinkle).
+    const open = () => {
+      ctx.beginPath();
+      ctx.moveTo(o.x, o.y + o.h);
+      ctx.lineTo(o.x, o.y + 90);
+      ctx.quadraticCurveTo(o.x, o.y + 10, o.x + o.w / 2, o.y);
+      ctx.quadraticCurveTo(o.x + o.w, o.y + 10, o.x + o.w, o.y + 90);
+      ctx.lineTo(o.x + o.w, o.y + o.h);
+      ctx.closePath();
+    };
+    ctx.save();
+    open();
+    ctx.fillStyle = linear(ctx, 0, o.y, 0, o.y + o.h, [
+      [0, "#020818"],
+      [0.7, "#0e2350"],
+      [1, "#2a3c6e"],
+    ]);
+    ctx.fill();
+    ctx.clip();
+    for (let i = 0; i < 90; i++) {
+      const x = rng.range(o.x, o.x + o.w);
+      const y = rng.range(o.y, o.y + o.h * 0.85);
+      const r = rng.chance(0.15) ? rng.range(1.6, 2.6) : rng.range(0.6, 1.4);
+      ctx.fillStyle = `rgba(255,250,225,${rng.range(0.5, 1)})`;
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // Low hills far away under the sky.
+    ctx.fillStyle = "#0a1428";
     ctx.beginPath();
     ctx.moveTo(o.x, o.y + o.h);
-    ctx.lineTo(o.x, o.y + 90);
-    ctx.quadraticCurveTo(o.x, o.y + 10, o.x + o.w / 2, o.y);
-    ctx.quadraticCurveTo(o.x + o.w, o.y + 10, o.x + o.w, o.y + 90);
+    ctx.quadraticCurveTo(o.x + o.w * 0.3, o.y + o.h - 60, o.x + o.w * 0.6, o.y + o.h - 30);
+    ctx.quadraticCurveTo(o.x + o.w * 0.85, o.y + o.h - 10, o.x + o.w, o.y + o.h - 40);
     ctx.lineTo(o.x + o.w, o.y + o.h);
     ctx.closePath();
-  };
-  ctx.save();
-  open();
-  ctx.fillStyle = linear(ctx, 0, o.y, 0, o.y + o.h, [
-    [0, "#020818"],
-    [0.7, "#0e2350"],
-    [1, "#2a3c6e"],
-  ]);
-  ctx.fill();
-  ctx.clip();
-  for (let i = 0; i < 90; i++) {
-    const x = rng.range(o.x, o.x + o.w);
-    const y = rng.range(o.y, o.y + o.h * 0.85);
-    const r = rng.chance(0.15) ? rng.range(1.6, 2.6) : rng.range(0.6, 1.4);
-    ctx.fillStyle = `rgba(255,250,225,${rng.range(0.5, 1)})`;
-    ctx.beginPath();
-    ctx.arc(x, y, r, 0, Math.PI * 2);
     ctx.fill();
-  }
-  // Low hills far away under the sky.
-  ctx.fillStyle = "#0a1428";
-  ctx.beginPath();
-  ctx.moveTo(o.x, o.y + o.h);
-  ctx.quadraticCurveTo(o.x + o.w * 0.3, o.y + o.h - 60, o.x + o.w * 0.6, o.y + o.h - 30);
-  ctx.quadraticCurveTo(o.x + o.w * 0.85, o.y + o.h - 10, o.x + o.w, o.y + o.h - 40);
-  ctx.lineTo(o.x + o.w, o.y + o.h);
-  ctx.closePath();
-  ctx.fill();
-  ctx.restore();
-  open();
-  ctx.strokeStyle = INK;
-  ctx.lineWidth = 3;
-  ctx.stroke();
-  ctx.lineWidth = 14;
-  ctx.strokeStyle = "#b8955a";
-  open();
-  ctx.stroke();
-  ctx.fillStyle = "#b8955a";
-  ctx.fillRect(o.x - 18, o.y + o.h, o.w + 36, 14);
-  ctx.strokeStyle = INK;
-  ctx.lineWidth = 1.8;
-  ctx.strokeRect(o.x - 18, o.y + o.h, o.w + 36, 14);
+    ctx.restore();
+    open();
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 3;
+    ctx.stroke();
+    ctx.lineWidth = 14;
+    ctx.strokeStyle = "#b8955a";
+    open();
+    ctx.stroke();
+    ctx.fillStyle = "#b8955a";
+    ctx.fillRect(o.x - 18, o.y + o.h, o.w + 36, 14);
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 1.8;
+    ctx.strokeRect(o.x - 18, o.y + o.h, o.w + 36, 14);
 
+  }
   // The shelves of books: a tall case, its two upper shelves perches.
   const bk = TSR_BOOKS;
   ctx.fillStyle = linear(ctx, bk.x, 0, bk.x + bk.w, 0, [
@@ -299,23 +302,26 @@ export function tusiRoom(scale: number): Painted {
   ringOnFoot(ctx, hs.x + 270, hs.y, 18, PAL.brass);
 
   brush(ctx, w, h, "tusi-room", { light: [0.08, 0.25], strength: 0.6, strokes: 2400, warm: "rgba(255,210,150,0.16)", cool: "rgba(2,8,30,0.5)" });
-  // The hall is dark towards its ceiling and its far corner.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, 240, [
-    [0, "rgba(2,6,20,0.7)"],
-    [1, "rgba(2,6,20,0)"],
-  ]);
-  ctx.fillRect(0, 0, w, 240);
-  ctx.fillStyle = linear(ctx, w - 500, 0, w, 0, [
-    [0, "rgba(2,6,20,0)"],
-    [1, "rgba(2,6,20,0.4)"],
-  ]);
-  ctx.fillRect(w - 500, 0, 500, h);
-  // Cool starlight from the opening lies on the wall beside it.
-  ctx.fillStyle = radial(ctx, o.x + o.w / 2, o.y + o.h * 0.6, 20, 420, [
-    [0, "rgba(160,190,255,0.16)"],
-    [1, "rgba(160,190,255,0)"],
-  ]);
-  ctx.fillRect(0, 0, 900, floor);
+  // The shading of the wall goes with it.
+  if (!bare) {
+    // The hall is dark towards its ceiling and its far corner.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, 240, [
+      [0, "rgba(2,6,20,0.7)"],
+      [1, "rgba(2,6,20,0)"],
+    ]);
+    ctx.fillRect(0, 0, w, 240);
+    ctx.fillStyle = linear(ctx, w - 500, 0, w, 0, [
+      [0, "rgba(2,6,20,0)"],
+      [1, "rgba(2,6,20,0.4)"],
+    ]);
+    ctx.fillRect(w - 500, 0, 500, h);
+    // Cool starlight from the opening lies on the wall beside it.
+    ctx.fillStyle = radial(ctx, o.x + o.w / 2, o.y + o.h * 0.6, 20, 420, [
+      [0, "rgba(160,190,255,0.16)"],
+      [1, "rgba(160,190,255,0)"],
+    ]);
+    ctx.fillRect(0, 0, 900, floor);
+  }
   return p;
 }
 

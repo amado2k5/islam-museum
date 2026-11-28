@@ -12,6 +12,7 @@
 // of the sluice say afterwards is exactly what the page says (ui/channels.ts, with its own words: channelsWords), and
 // depends on the way of playing exactly as there. The grid is not the plan of the Alhambra or of its waterworks: the
 // quest's notes say so, and the court's own note says it again.
+import { PAINTED_ON } from "../art/painted";
 import { CHANNELS_RECORDS, CHANNELS_SLACK } from "../content/channels";
 import { AHR_DOOR, AHR_SCRIPTS, ahrThings, type AhrSpeaker, type AhrThing } from "../content/alhambra-room";
 import type { Cue } from "../audio/cues";
@@ -143,7 +144,7 @@ export function alhambraRoom(host: AlhambraHost): AlhambraRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("ahr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which this court has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

@@ -6,7 +6,7 @@
 // What happens is decided in sim/tusiroom.ts and sim/couple.ts.
 import * as Phaser from "phaser";
 import { cleaner as paintCleaner, portrait, scholar as paintScholar, TUSI_LOOK } from "../art/cast";
-import { INK, PAL, glow } from "../art/kit";
+import { INK, PAL, glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { tusiCrank, tusiLever, tusiLeverBase, tusiRoom, type Knob } from "../art/tusi";
 import { TSR_AIR, TSR_APPROACH, TSR_BASE, TSR_CRANK, TSR_LAYOUT, TSR_LEVER_Y, TSR_LEVERS, TSR_MODEL, TSR_OPENING, TSR_START, TSR_THINGS, TSR_WORLD, type TsrSpeaker, type TsrThing } from "../content/tusi-room";
@@ -83,6 +83,14 @@ export class TusiScene extends RoomScene<TusiSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "tusi-room", paint: () => tusiRoom(this.q.texture, true) };
+  }
+  protected override backdropShown(): void {
+    // The twinkling stars belonged to the drawn opening on the night sky.
+    for (const s of this.twinkles) s.img.setVisible(false);
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const ts = this.q.texture;

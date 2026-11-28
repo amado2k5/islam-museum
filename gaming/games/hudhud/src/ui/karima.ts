@@ -9,6 +9,7 @@
 // The rules are the copies' (sim/collate.ts) through the room's (sim/karimaroom.ts): a sign touched is the page's press
 // on that sign, a wrong mark is refused and counted, and every sentence is the page's for the way of playing. The quest
 // shows no religious text, and the room keeps that rule: its note says so.
+import { PAINTED_ON } from "../art/painted";
 import { COLLATE_RECORDS, COLLATE_SLACK, showsRemaining } from "../content/collate";
 import { KRR_DOOR, KRR_SCRIPTS, krrThings, type KrrSpeaker, type KrrThing } from "../content/karima-room";
 import type { Cue } from "../audio/cues";
@@ -146,7 +147,7 @@ export function karimaRoom(host: KarimaHost): KarimaRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("krr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which this room has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

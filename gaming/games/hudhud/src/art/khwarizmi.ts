@@ -104,152 +104,155 @@ function tray(ctx: Ctx, x: number): void {
 }
 
 /** The whole room behind the figures and the trays' contents, 2400 by 720 game pixels. */
-export function khwarizmiRoom(scale: number): Painted {
+export function khwarizmiRoom(scale: number, bare = false): Painted {
   const w = AKR_WORLD.width;
   const h = AKR_WORLD.height;
   const floor = AKR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-khwarizmi-room");
 
-  // The wall: warm plaster by day, sand above and ochre low down.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#d9c39a"],
-    [0.6, "#e6d2a8"],
-    [1, "#c9a873"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 300; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.5) ? `rgba(255,245,220,${rng.range(0.03, 0.07)})` : `rgba(120,80,40,${rng.range(0.02, 0.05)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // Plain rounded arches along the wall, without writing.
-  ctx.strokeStyle = "rgba(122,74,38,0.28)";
-  ctx.lineWidth = 4;
-  for (let x = 900; x < w - 300; x += 280) {
-    ctx.beginPath();
-    ctx.moveTo(x, 540);
-    ctx.lineTo(x, 200);
-    ctx.arc(x + 110, 200, 110, Math.PI, 0);
-    ctx.lineTo(x + 220, 540);
-    ctx.stroke();
-  }
-  // A band of star tiles along the wall, terracotta and teal.
-  ctx.fillStyle = "#6a4a2a";
-  ctx.fillRect(0, 556, w, 54);
-  ctx.fillStyle = PAL.brass;
-  ctx.fillRect(0, 552, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? PAL.terracotta : PAL.teal, "#f3e6c8");
-  // The floor: stone slabs, as in the other rooms, warm in the day.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#b8a888"],
-    [1, "#6a5e4a"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(40,30,20,0.4)";
-  ctx.lineWidth = 1.6;
-  for (let x = -300; x < w + 300; x += 96) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor);
-    ctx.lineTo(x + (x - 1200) * 0.3, h);
-    ctx.stroke();
-  }
-  for (const y of [floor + 30, floor + 70]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: warm plaster by day, sand above and ochre low down.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#d9c39a"],
+      [0.6, "#e6d2a8"],
+      [1, "#c9a873"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 300; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.5) ? `rgba(255,245,220,${rng.range(0.03, 0.07)})` : `rgba(120,80,40,${rng.range(0.02, 0.05)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // Plain rounded arches along the wall, without writing.
+    ctx.strokeStyle = "rgba(122,74,38,0.28)";
+    ctx.lineWidth = 4;
+    for (let x = 900; x < w - 300; x += 280) {
+      ctx.beginPath();
+      ctx.moveTo(x, 540);
+      ctx.lineTo(x, 200);
+      ctx.arc(x + 110, 200, 110, Math.PI, 0);
+      ctx.lineTo(x + 220, 540);
+      ctx.stroke();
+    }
+    // A band of star tiles along the wall, terracotta and teal.
+    ctx.fillStyle = "#6a4a2a";
+    ctx.fillRect(0, 556, w, 54);
+    ctx.fillStyle = PAL.brass;
+    ctx.fillRect(0, 552, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? PAL.terracotta : PAL.teal, "#f3e6c8");
+    // The floor: stone slabs, as in the other rooms, warm in the day.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#b8a888"],
+      [1, "#6a5e4a"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(40,30,20,0.4)";
+    ctx.lineWidth = 1.6;
+    for (let x = -300; x < w + 300; x += 96) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor);
+      ctx.lineTo(x + (x - 1200) * 0.3, h);
+      ctx.stroke();
+    }
+    for (const y of [floor + 30, floor + 70]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
 
-  // The window on the day: a pale sky, a palm far away, and a wooden lattice.
-  const o = AKR_WINDOW;
-  const open = () => {
+    // The window on the day: a pale sky, a palm far away, and a wooden lattice.
+    const o = AKR_WINDOW;
+    const open = () => {
+      ctx.beginPath();
+      ctx.moveTo(o.x, o.y + o.h);
+      ctx.lineTo(o.x, o.y + 80);
+      ctx.arc(o.x + o.w / 2, o.y + 80, o.w / 2, Math.PI, 0);
+      ctx.lineTo(o.x + o.w, o.y + o.h);
+      ctx.closePath();
+    };
+    ctx.save();
+    open();
+    ctx.fillStyle = linear(ctx, 0, o.y, 0, o.y + o.h, [
+      [0, "#9fd0ea"],
+      [0.75, "#d8ecf2"],
+      [1, "#f2e6c4"],
+    ]);
+    ctx.fill();
+    ctx.clip();
+    ctx.fillStyle = "#c8b48a";
     ctx.beginPath();
     ctx.moveTo(o.x, o.y + o.h);
-    ctx.lineTo(o.x, o.y + 80);
-    ctx.arc(o.x + o.w / 2, o.y + 80, o.w / 2, Math.PI, 0);
+    ctx.quadraticCurveTo(o.x + o.w * 0.4, o.y + o.h - 50, o.x + o.w, o.y + o.h - 24);
     ctx.lineTo(o.x + o.w, o.y + o.h);
     ctx.closePath();
-  };
-  ctx.save();
-  open();
-  ctx.fillStyle = linear(ctx, 0, o.y, 0, o.y + o.h, [
-    [0, "#9fd0ea"],
-    [0.75, "#d8ecf2"],
-    [1, "#f2e6c4"],
-  ]);
-  ctx.fill();
-  ctx.clip();
-  ctx.fillStyle = "#c8b48a";
-  ctx.beginPath();
-  ctx.moveTo(o.x, o.y + o.h);
-  ctx.quadraticCurveTo(o.x + o.w * 0.4, o.y + o.h - 50, o.x + o.w, o.y + o.h - 24);
-  ctx.lineTo(o.x + o.w, o.y + o.h);
-  ctx.closePath();
-  ctx.fill();
-  // A palm: a curved trunk and a few fronds.
-  ctx.strokeStyle = "#6a5a3a";
-  ctx.lineWidth = 6;
-  ctx.beginPath();
-  ctx.moveTo(o.x + o.w * 0.7, o.y + o.h - 30);
-  ctx.quadraticCurveTo(o.x + o.w * 0.62, o.y + o.h - 120, o.x + o.w * 0.66, o.y + o.h - 170);
-  ctx.stroke();
-  ctx.strokeStyle = "#4f7a4a";
-  ctx.lineWidth = 5;
-  for (let i = 0; i < 6; i++) {
-    const a = -Math.PI / 2 + (i - 2.5) * 0.5;
-    const cx = o.x + o.w * 0.66;
-    const cy = o.y + o.h - 170;
+    ctx.fill();
+    // A palm: a curved trunk and a few fronds.
+    ctx.strokeStyle = "#6a5a3a";
+    ctx.lineWidth = 6;
     ctx.beginPath();
-    ctx.moveTo(cx, cy);
-    ctx.quadraticCurveTo(cx + Math.cos(a) * 40, cy + Math.sin(a) * 30 - 10, cx + Math.cos(a) * 64, cy + Math.sin(a) * 40 + 16);
+    ctx.moveTo(o.x + o.w * 0.7, o.y + o.h - 30);
+    ctx.quadraticCurveTo(o.x + o.w * 0.62, o.y + o.h - 120, o.x + o.w * 0.66, o.y + o.h - 170);
     ctx.stroke();
-  }
-  ctx.restore();
-  // The lattice and the frame.
-  ctx.save();
-  open();
-  ctx.clip();
-  ctx.strokeStyle = "rgba(90,58,30,0.75)";
-  ctx.lineWidth = 3;
-  for (let x = o.x + 36; x < o.x + o.w; x += 36) {
-    ctx.beginPath();
-    ctx.moveTo(x, o.y);
-    ctx.lineTo(x, o.y + o.h);
+    ctx.strokeStyle = "#4f7a4a";
+    ctx.lineWidth = 5;
+    for (let i = 0; i < 6; i++) {
+      const a = -Math.PI / 2 + (i - 2.5) * 0.5;
+      const cx = o.x + o.w * 0.66;
+      const cy = o.y + o.h - 170;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.quadraticCurveTo(cx + Math.cos(a) * 40, cy + Math.sin(a) * 30 - 10, cx + Math.cos(a) * 64, cy + Math.sin(a) * 40 + 16);
+      ctx.stroke();
+    }
+    ctx.restore();
+    // The lattice and the frame.
+    ctx.save();
+    open();
+    ctx.clip();
+    ctx.strokeStyle = "rgba(90,58,30,0.75)";
+    ctx.lineWidth = 3;
+    for (let x = o.x + 36; x < o.x + o.w; x += 36) {
+      ctx.beginPath();
+      ctx.moveTo(x, o.y);
+      ctx.lineTo(x, o.y + o.h);
+      ctx.stroke();
+    }
+    for (let y = o.y + 60; y < o.y + o.h; y += 46) {
+      ctx.beginPath();
+      ctx.moveTo(o.x, y);
+      ctx.lineTo(o.x + o.w, y);
+      ctx.stroke();
+    }
+    ctx.restore();
+    ctx.lineWidth = 14;
+    ctx.strokeStyle = "#8a5a2e";
+    open();
     ctx.stroke();
-  }
-  for (let y = o.y + 60; y < o.y + o.h; y += 46) {
-    ctx.beginPath();
-    ctx.moveTo(o.x, y);
-    ctx.lineTo(o.x + o.w, y);
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.5;
+    open();
     ctx.stroke();
-  }
-  ctx.restore();
-  ctx.lineWidth = 14;
-  ctx.strokeStyle = "#8a5a2e";
-  open();
-  ctx.stroke();
-  ctx.strokeStyle = INK;
-  ctx.lineWidth = 2.5;
-  open();
-  ctx.stroke();
-  ctx.fillStyle = "#8a5a2e";
-  ctx.fillRect(o.x - 18, o.y + o.h, o.w + 36, 14);
-  ctx.strokeStyle = INK;
-  ctx.lineWidth = 1.8;
-  ctx.strokeRect(o.x - 18, o.y + o.h, o.w + 36, 14);
-  // Daylight from the window on the floor and the wall beside it.
-  ctx.fillStyle = radial(ctx, o.x + o.w / 2, floor - 10, 20, 380, [
-    [0, "rgba(255,240,190,0.35)"],
-    [1, "rgba(255,240,190,0)"],
-  ]);
-  ctx.fillRect(0, floor - 300, 900, 400);
+    ctx.fillStyle = "#8a5a2e";
+    ctx.fillRect(o.x - 18, o.y + o.h, o.w + 36, 14);
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 1.8;
+    ctx.strokeRect(o.x - 18, o.y + o.h, o.w + 36, 14);
+    // Daylight from the window on the floor and the wall beside it.
+    ctx.fillStyle = radial(ctx, o.x + o.w / 2, floor - 10, 20, 380, [
+      [0, "rgba(255,240,190,0.35)"],
+      [1, "rgba(255,240,190,0)"],
+    ]);
+    ctx.fillRect(0, floor - 300, 900, 400);
 
+  }
   // The shelves of books and scrolls: a tall case, its two upper shelves perches.
   const bk = AKR_BOOKS;
   ctx.fillStyle = linear(ctx, bk.x, 0, bk.x + bk.w, 0, [
@@ -382,17 +385,20 @@ export function khwarizmiRoom(scale: number): Painted {
   ctx.strokeRect(pl.x, floor - 16, pl.w, 16);
 
   brush(ctx, w, h, "khwarizmi-room", { light: [0.08, 0.25], strength: 0.6, strokes: 2400, warm: "rgba(255,220,160,0.18)", cool: "rgba(60,40,20,0.25)" });
-  // The room is a little darker towards its ceiling and its far corner.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, 200, [
-    [0, "rgba(60,40,20,0.35)"],
-    [1, "rgba(60,40,20,0)"],
-  ]);
-  ctx.fillRect(0, 0, w, 200);
-  ctx.fillStyle = linear(ctx, w - 500, 0, w, 0, [
-    [0, "rgba(60,40,20,0)"],
-    [1, "rgba(60,40,20,0.25)"],
-  ]);
-  ctx.fillRect(w - 500, 0, 500, h);
+  // The shading of the wall goes with it.
+  if (!bare) {
+    // The room is a little darker towards its ceiling and its far corner.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, 200, [
+      [0, "rgba(60,40,20,0.35)"],
+      [1, "rgba(60,40,20,0)"],
+    ]);
+    ctx.fillRect(0, 0, w, 200);
+    ctx.fillStyle = linear(ctx, w - 500, 0, w, 0, [
+      [0, "rgba(60,40,20,0)"],
+      [1, "rgba(60,40,20,0.25)"],
+    ]);
+    ctx.fillRect(w - 500, 0, 500, h);
+  }
   return p;
 }
 

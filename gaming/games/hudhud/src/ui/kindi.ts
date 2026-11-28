@@ -9,6 +9,7 @@
 // The rules are the secret page's (sim/cipher.ts) through the room's (sim/kindiroom.ts). What a sign given and a reading
 // say afterwards is exactly what the page says (ui/cipher.ts), with the page's own words, and depends on the way of
 // playing exactly as there.
+import { PAINTED_ON } from "../art/painted";
 import { CIPHER_RECORDS, CIPHER_SLACK } from "../content/cipher";
 import { KDR_DOOR, KDR_SCRIPTS, boardMarks, kdrThings, type KdrSpeaker, type KdrThing } from "../content/kindi-room";
 import type { Cue } from "../audio/cues";
@@ -151,7 +152,7 @@ export function kindiRoom(host: KindiHost): KindiRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("kdr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which this room has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

@@ -11,6 +11,7 @@
 // then how it ended, then, in Story, which part the place where it stopped needs and, in Explorer, how far it had been
 // bound; at once when movement is kept still (the game's one helper for that, `calm` in ui/app.ts). The quest carries no
 // medical content, and the study keeps that rule: its notes say so.
+import { PAINTED_ON } from "../art/painted";
 import { LEAVES_RECORDS, LEAVES_SLACK } from "../content/leaves";
 import { RZR_DOOR, RZR_SCRIPTS, rzrThings, type RzrSpeaker, type RzrThing } from "../content/razi-room";
 import type { Cue } from "../audio/cues";
@@ -147,7 +148,7 @@ export function raziRoom(host: RaziHost): RaziRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("rzr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which this study has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

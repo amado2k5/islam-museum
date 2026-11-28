@@ -10,6 +10,7 @@
 // a card carried is the page's `place`, the bell is the page's `show`, and every sentence is the page's for the way of
 // playing. What differs between sorting rooms is the spec each hands in: its rules' spec, its things, its scene, its
 // door, its strings, its notes and its records. Nothing here names a card, a group or a person of any one quest.
+import { PAINTED_ON } from "../art/painted";
 import type { Cue } from "../audio/cues";
 import { startRoom, type Running, type StartOptions } from "../game/boot";
 import { choicesOf, lineOf, type Mood } from "../narrative/dialogue";
@@ -211,7 +212,7 @@ export function sortRoom(host: SortRoomHost, spec: SortRoomPage): SortRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t(k.noteRoom) }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which a sorting room has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

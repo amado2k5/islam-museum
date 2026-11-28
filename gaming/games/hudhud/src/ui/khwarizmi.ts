@@ -8,6 +8,7 @@
 // The rules are the locked box's (sim/algebra.ts) through the room's (sim/khwarizmiroom.ts). What a move says afterwards
 // depends on the way of playing exactly as on the page (ui/algebra.ts), with the page's own words, and after every move
 // the problem is said again in words, the page's own sentence, in a polite live region.
+import { PAINTED_ON } from "../art/painted";
 import { ALGEBRA_RECORDS, ALGEBRA_SLACK, amountWords, equationWords, sideWords } from "../content/algebra";
 import { AKR_DOOR, AKR_SCRIPTS, akrThings, trayOf, type AkrSpeaker } from "../content/khwarizmi-room";
 import type { Cue } from "../audio/cues";
@@ -143,7 +144,7 @@ export function khwarizmiRoom(host: KhwarizmiHost): KhwarizmiRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("akr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which this room has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

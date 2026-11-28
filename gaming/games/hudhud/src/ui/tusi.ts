@@ -9,6 +9,7 @@
 // still (the game's setting, the system's or `motion=reduced`, one answer for every quest) the finished path is drawn
 // at once. What a turning says afterwards depends on the way of playing exactly as on the page. The note that states the
 // model (ts_note_2) is shown only once the line is found, in the panel, as on the page.
+import { PAINTED_ON } from "../art/painted";
 import { COUPLE_RECORDS } from "../content/couple";
 import { TSR_DOOR, TSR_SCRIPTS, TSR_THINGS, type TsrSpeaker } from "../content/tusi-room";
 import type { Cue } from "../audio/cues";
@@ -142,7 +143,7 @@ export function tusiRoom(host: TusiHost): TusiRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("tsr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which this room has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

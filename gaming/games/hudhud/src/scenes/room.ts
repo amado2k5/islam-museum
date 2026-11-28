@@ -21,6 +21,7 @@ import { Rng } from "@im/kernel/prng";
 import { hudhud as paintHudhud, keeper as paintKeeper, portrait } from "../art/cast";
 import { DOOR_ART, doorArt } from "../art/corridor";
 import { glow, type Painted } from "../art/kit";
+import { BIRD_FEET, PAINTED_ON, ROOM_ART, birdFrame, fitProp, keeperFrame, roomFiles } from "../art/painted";
 import * as props from "../art/props";
 import type { Cue } from "../audio/cues";
 import type { Mood } from "../narrative/dialogue";
@@ -111,6 +112,15 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
   private ring!: Img;
   protected sparks: Img[] = [];
   private doorLit!: Img;
+  private doorDark!: Img;
+  /** The painted art (art/painted.ts), each part true once its pictures have loaded; until then the drawn look stays. */
+  protected painted = { bird: false, keeper: false, backdrop: false, doors: false, props: [] as string[] };
+  private birdPaint: Img | null = null;
+  private keeperPaint: Img | null = null;
+  /** Seconds left of the peck the bird shows after touching something. */
+  private peckT = 0;
+  private loaded = new Set<string>();
+  private gone = false;
   private doorGlow!: Img;
   private doorLine!: Img;
   private doorShown = 0;
@@ -172,6 +182,13 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
   protected animateRoom(_dt: number, _mv: Mover, _calm: boolean): void {}
   /** Lets go of what the room keeps of its own when the room is left. */
   protected releaseRoom(): void {}
+  /** The room drawn bare, without its wall, floor and window (the painted backdrop shows behind it): the key it was
+   * uploaded under with wide(), and the painter. Null for a room that keeps its drawn backdrop. */
+  protected bareRoom(): { key: string; paint: () => Painted } | null {
+    return null;
+  }
+  /** The painted backdrop has replaced the drawn one: hide what belonged to the drawn window (its twinkling stars). */
+  protected backdropShown(): void {}
 
   // ------------------------------------------------------------------------------------------ building
   protected tex(key: string, make: () => Painted): string {
@@ -238,7 +255,7 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     const { door, world } = this.layout;
     this.tex("glow", () => glow(256, ts));
     this.doorGlow = this.put(m, "glow", door.x, world.floor - DOOR_ART.h / 2).setBlendMode(ADD).setScale(1.9 / ts, 2.5 / ts).setAlpha(0);
-    this.put(m, this.tex("door-dark", () => doorArt(ts, false)), door.x, world.floor + 4, 0.5, 1);
+    this.doorDark = this.put(m, this.tex("door-dark", () => doorArt(ts, false)), door.x, world.floor + 4, 0.5, 1);
     this.doorLit = this.put(m, this.tex("door-lit", () => doorArt(ts, true)), door.x, world.floor + 4, 0.5, 1).setAlpha(0);
     this.doorLine = this.put(m, "glow", door.x, world.floor + 2).setBlendMode(ADD).setScale(0.9 / ts, 0.12 / ts).setTint(0xfff1c4).setAlpha(0);
   }
@@ -294,7 +311,97 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     this.child.x = this.layout.start.keeper;
     this.input.on("pointerdown", (p: Phaser.Input.Pointer) => this.tap(p.x / this.rs + this.camX, p.y / this.rs));
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.release());
+    this.gone = false;
     this.ready();
+    this.loadPainted(look);
+  }
+
+  // ------------------------------------------------------------------------------------------ the painted art
+  /** Asks for the painted pictures (art/painted.ts) and puts each part in once all its pictures have come. A picture
+   * that does not come (no media, an error) leaves the drawn look as it is. */
+  private loadPainted(look: ReturnType<RoomHost["look"]>): void {
+    if (!PAINTED_ON) return;
+    const files = roomFiles(this.sys.settings.key, look.keeper);
+    for (const [key, url] of Object.entries(files)) if (!this.textures.exists(key)) this.load.image(key, url);
+    this.load.on(Phaser.Loader.Events.FILE_COMPLETE, (key: string) => this.loaded.add(key));
+    this.load.once(Phaser.Loader.Events.COMPLETE, () => {
+      if (!this.gone) this.applyPainted(Object.keys(files));
+    });
+    this.load.start();
+  }
+  private applyPainted(keys: string[]): void {
+    const have = (k: string) => this.textures.exists(k) && this.textures.get(k).key !== "__MISSING";
+    const all = (prefix: string) => keys.filter((k) => k.startsWith(prefix)).every(have);
+    const room = ROOM_ART[this.sys.settings.key];
+    // Hudhud: one picture in place of the drawn parts, inside the box that squashes and turns.
+    if (all("pa:bird:")) {
+      const b = this.bird;
+      this.birdPaint = this.add.image(0, 2, "pa:bird:crest-down").setOrigin(0.5, BIRD_FEET["crest-down"]).setScale(190 / 512);
+      b.inner.add(this.birdPaint);
+      for (const part of [b.tail, b.body, b.wing, b.wingOpen, b.head, b.crest, b.legs]) part.setAlpha(0);
+      this.painted.bird = true;
+    }
+    // The explorer: one picture in place of the drawn parts.
+    if (all("pa:keeper:")) {
+      const c = this.child;
+      this.keeperPaint = this.add.image(0, -4, "pa:keeper:stand").setOrigin(0.5, 0.985).setScale(262 / 512);
+      c.box.add(this.keeperPaint);
+      for (const part of c.box.list as Img[]) if (part !== this.keeperPaint) part.setAlpha(0);
+      this.painted.keeper = true;
+    }
+    if (!room) return;
+    // The doors: the room's own, closed and lit, standing where the drawn door stood.
+    if (have("pa:door-closed") && have("pa:door-lit")) {
+      for (const [img, key] of [[this.doorDark, "pa:door-closed"], [this.doorLit, "pa:door-lit"]] as const) img.setTexture(key).setDisplaySize(200, 300);
+      this.painted.doors = true;
+    }
+    // The backdrop: the room drawn bare, the painted far and middle layers behind it (moving less than the camera, as
+    // the drawn far layers do), and the painted front layer framing the view.
+    const bare = this.bareRoom();
+    if (room.backdrop && bare && all("pa:background-") && have("pa:foreground")) {
+      const ts = this.q.texture;
+      const p = bare.paint();
+      for (const col of this.columns.get(bare.key) ?? []) {
+        const tex = this.textures.get(col.key) as Phaser.Textures.CanvasTexture;
+        const ctx = tex.getContext();
+        ctx.clearRect(0, 0, tex.width, tex.height);
+        ctx.drawImage(p.canvas, Math.round(col.x * ts), 0, tex.width, tex.height, 0, 0, tex.width, tex.height);
+        tex.refresh();
+      }
+      const { view, width } = this.layout.world;
+      const span = (k: number) => view.width + (width - view.width) * k + 8;
+      // The far layer moves by 0.12 of the camera and starts 60 pixels left (update()); the middle one by 0.3 and 80.
+      const far = this.add.image(60, view.height, "pa:background-far").setOrigin(0, 1);
+      far.setScale(span(0.12) / far.width);
+      this.far.addAt(far, 0);
+      if (room.mid) {
+        const mid = this.add.image(80, view.height + 40, "pa:background-mid").setOrigin(0, 1);
+        mid.setScale(span(0.3) / mid.width);
+        this.mid.addAt(mid, 0);
+      }
+      const front = this.add.image(0, 0, "pa:foreground").setOrigin(0, 0);
+      front.setScale(view.width / front.width, view.height / front.height);
+      this.root.add(front);
+      this.painted.backdrop = true;
+      this.backdropShown();
+    }
+    // Objects: the painted one drawn into the drawn one's own texture, so that every picture that shows it (and every
+    // later change of picture) shows the painted one, at the same size and standing on the same spot.
+    if (have("pa:props")) {
+      const sheet = this.textures.get("pa:props").getSourceImage() as HTMLImageElement;
+      const k = sheet.width / 1254;
+      for (const [key, box] of Object.entries(room.props)) {
+        if (!this.textures.exists(key)) continue;
+        const tex = this.textures.get(key) as Phaser.Textures.CanvasTexture;
+        if (typeof tex.getContext !== "function") continue;
+        const ctx = tex.getContext();
+        const at = fitProp(box, tex.width, tex.height);
+        ctx.clearRect(0, 0, tex.width, tex.height);
+        ctx.drawImage(sheet, box.x * k, box.y * k, box.w * k, box.h * k, at.x, at.y, at.w, at.h);
+        tex.refresh();
+        this.painted.props.push(key);
+      }
+    }
   }
 
   protected thing(id: string): RoomThing {
@@ -329,7 +436,7 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
   touchNear(): void {
     if (!this.nearId || this.host.frozen()) return;
     if (this.nearId === "door") this.goThrough();
-    else this.host.touch(this.nearId);
+    else (this.host.touch(this.nearId), (this.peckT = 0.35));
   }
   private goThrough(): void {
     if (this.went) return;
@@ -369,6 +476,7 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
         this.pilot = null;
         this.mover = { ...newMover(p.to.x, p.to.y), facing: this.thing(p.id).x >= p.to.x ? 1 : -1 };
         this.host.touch(p.id);
+        this.peckT = 0.35;
       }
     } else {
       // The keys are read even while the world waits, so that letting them go during a talk counts.
@@ -458,6 +566,14 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     b.tail.setAngle(-8 + (running ? Math.sin(t * 16) * 8 : air ? 14 : Math.sin(t * 2) * 3));
     b.head.setAngle(speaking?.who === "hudhud" ? Math.sin(t * 9) * 5 : running ? Math.sin(t * 16) * 4 : 0);
     this.blink(b, b.head, "bird-head", "bird-headBlink", dt);
+    this.peckT = Math.max(0, this.peckT - dt);
+    if (this.birdPaint) {
+      const f = birdFrame({ air, gliding: mv.gliding, running, calm, t, mood: speaking?.who === "hudhud" ? speaking.mood : null, crest: b.crestOpen > 0.7, peck: this.peckT > 0 });
+      const flying = f.startsWith("fly-");
+      this.birdPaint.setTexture(`pa:bird:${f}`).setOrigin(0.5, flying ? 0.5 : BIRD_FEET[f]!).setPosition(0, flying ? -44 : 2);
+      // The picture moves by itself: the drawn bird's bob and tilt are left out, but not its squash.
+      if (!running) b.inner.y = 0;
+    }
 
     // The explorer walks after the bird along the floor and looks up at it, and stops short of a person, a thing that can
     // be touched, or a group's place in a sorting room, rather than in front of one (sim/follow.ts).
@@ -475,6 +591,7 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     c.head.y = -212 + (c.body.y + 180);
     c.head.setAngle(Math.max(-14, Math.min(4, (mv.y - 30 - (floor - 170)) / 26)) + (speaking?.who === "keeper" ? Math.sin(t * 8) * 3 : 0));
     this.blink(c, c.head, "keeper-head", "keeper-headBlink", dt);
+    if (this.keeperPaint) this.keeperPaint.setTexture(`pa:keeper:${keeperFrame(walking, c.walk, calm)}`);
   }
 
   // ------------------------------------------------------------------------------------------ measuring, leaving
@@ -491,12 +608,20 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
       objects: this.children.length + [this.root, this.main, this.far, this.mid, this.front].reduce((n, c) => n + c.length, 0),
       tweens: this.tweens.getTweens().length,
       frames: this.frames.summary(),
+      painted: { ...this.painted, props: [...this.painted.props] },
     };
   }
   resetFrames(): void {
     this.frames.reset();
   }
   private release(): void {
+    this.gone = true;
+    this.load.off(Phaser.Loader.Events.FILE_COMPLETE);
+    for (const key of this.loaded) if (this.textures.exists(key)) this.textures.remove(key);
+    this.loaded.clear();
+    this.birdPaint = null;
+    this.keeperPaint = null;
+    this.painted = { bird: false, keeper: false, backdrop: false, doors: false, props: [] };
     this.input.removeAllListeners();
     this.tweens.killAll();
     for (const key of this.uploaded.keys()) this.textures.remove(key);
