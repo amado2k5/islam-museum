@@ -52,6 +52,7 @@ open a new block on top with the new version and today's date.
 
 ### Tests
 - **Hudhud's browser checks can run against the built release on this machine.** With `HUDHUD_RELEASE=1`, `hudhud-play` and `hudhud-checks` open the game on the local games host (`tools/local-host.ts`), with its media when it was built with `build:release:media`, instead of the workspace's development server. They never open a hosted address. A new unit test pins the painted frames: which frame shows when, the still pose under reduced motion, the explorer's looks, and that every file a room asks for is in the art manifest.
+- **Game quality checks now have a local string and accessibility audit, a sequential play-check runner, and per-game first-move size baselines.** The tools build and inspect local releases, retain findings for maintainers, and make the combined runner fail rather than hide a reported problem. No game code or hosted release changed.
 
 ## v2.32.0 — 2026-11-26
 ### Rollback
