@@ -1,6 +1,6 @@
 # The Lamp of the Ages: state of the game
 
-_28 November 2026. Release status: **released**, on the founder's decision of that day, with its pictures still drawn by code; painted art is to come as an update (ChatGPT's prompt: `next-games-chatgpt-1-lamp-art.md` in the founder's campaign folder). Evidence: [../evidence/lamp/release-2026-11-28.md](../evidence/lamp/release-2026-11-28.md). Code: `gaming/games/lamp/`. Design: [../lamp/design.md](../lamp/design.md)._
+_28 November 2026. Release status: **released**, on the founder's decision of that day, now with its paintings (AI-made, imagined; added the same day, shown once the media is uploaded, the code-drawn look standing in until then). Evidence: [../evidence/lamp/release-2026-11-28.md](../evidence/lamp/release-2026-11-28.md). Code: `gaming/games/lamp/`. Design: [../lamp/design.md](../lamp/design.md)._
 
 A first playable 2D slice: a time dial and map, five destinations from the graph (Baghdad, Cordoba, Cairo, Samarqand, Timbuktu), a mission at each, record cards carried in a locally saved satchel, and companions who travel along.
 
