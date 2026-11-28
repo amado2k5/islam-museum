@@ -35,6 +35,10 @@ open a new block on top with the new version and today's date.
   - **Rolling back:** the founder redeploys the previous build.
   - Step 3 of the approved API tightening.
 
+### Tests
+- **Game quality checks now have a local string and accessibility audit, a sequential play-check runner, and per-game first-move size baselines.** The tools build and inspect local releases, retain findings for maintainers, and make the combined runner fail rather than hide a reported problem. No game code or hosted release changed.
+- **The QA evidence and release-size baseline now reflect the latest `main`.** The combined runner sends both Hudhud checks to the local release host and writes the requested results table; the refreshed scan and size report keep existing findings visible without changing game code.
+
 ## v2.33.0 — 2026-11-28
 ### Tests
 - **The Golden Age board can now report its standing-gate facts.** A read-only `debug()` on the 3D stage answers only on localhost with `?debug=1`: per plot it returns the structure's bounding box, its lowest point, whether any of it reaches the ground datum, and the shadow-map settings. The new `tools/golden-age-standing-gates.ts` measures terrain contact, collisions between plots, real-click selection, shadows and duplicate placements, and writes the evidence under `docs/gaming/evidence/golden-age/standing-gates/`. All five gates pass; nothing a player sees changed.
@@ -52,8 +56,6 @@ open a new block on top with the new version and today's date.
 
 ### Tests
 - **Hudhud's browser checks can run against the built release on this machine.** With `HUDHUD_RELEASE=1`, `hudhud-play` and `hudhud-checks` open the game on the local games host (`tools/local-host.ts`), with its media when it was built with `build:release:media`, instead of the workspace's development server. They never open a hosted address. A new unit test pins the painted frames: which frame shows when, the still pose under reduced motion, the explorer's looks, and that every file a room asks for is in the art manifest.
-- **Game quality checks now have a local string and accessibility audit, a sequential play-check runner, and per-game first-move size baselines.** The tools build and inspect local releases, retain findings for maintainers, and make the combined runner fail rather than hide a reported problem. No game code or hosted release changed.
-- **The QA evidence and release-size baseline now reflect the latest `main`.** The combined runner sends both Hudhud checks to the local release host and writes the requested results table; the refreshed scan and size report keep existing findings visible without changing game code.
 
 ## v2.32.0 — 2026-11-26
 ### Rollback
