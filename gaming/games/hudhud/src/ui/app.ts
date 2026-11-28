@@ -1,7 +1,7 @@
 // Hudhud's page. The picture is a canvas; everything a player reads or presses is ordinary page built here: the
 // words of a conversation, the settings, the pause, the results and a list that says the whole scene in words and
 // lets it be played without the picture. The rules are in sim/ and are only called from here.
-import { PAINTED_ON } from "../art/painted";
+import { PAINTED_ON, UI_ART, journeySky, paintedImage } from "../art/painted";
 import { loadMusicStrings, musicControl } from "@im/audio/control";
 import { MUSIC_AVAILABLE, MUSIC_BASE, MusicPlayer } from "@im/audio/player";
 import { Cues, type Cue } from "../audio/cues";
@@ -1492,10 +1492,30 @@ async function main(): Promise<void> {
         return;
       }
       openScene(next);
+      skyBetween(worldOf(JOURNEY[next]!));
       toast(hudhudSays(t("jn_next", { name: questName(JOURNEY[next]!) })));
     } finally {
       movingOn = false;
     }
+  }
+  /**
+   * Between two rooms of the journey, the sky of the next room's world over its stage for a moment, fading as the room
+   * comes in (held still, then gone, when movement is kept still). Decoration only: hidden from screen readers, never in
+   * the way of a press, and nothing at all without the painted media.
+   */
+  function skyBetween(world: number): void {
+    void paintedImage(journeySky(world)).then((img) => {
+      const stage = [...document.querySelectorAll<HTMLElement>(".stage")].find((x) => x.offsetParent !== null);
+      if (!img || !stage) return;
+      img.alt = "";
+      img.className = "journey-sky";
+      img.setAttribute("aria-hidden", "true");
+      const still = calm();
+      if (still) img.classList.add("still");
+      img.addEventListener("animationend", () => img.remove());
+      stage.append(img);
+      if (still) setTimeout(() => img.remove(), 900);
+    });
   }
   /** The world a quest belongs to, by its order on the Atlas (1 to 10). */
   const worldOf = (quest: string): number => {
@@ -1578,6 +1598,22 @@ async function main(): Promise<void> {
   bookWorlds.setAttribute("role", "group");
   bookWorlds.setAttribute("aria-labelledby", "book-hint");
   const bookFigure = el("div", { class: "book" }, book, bookHint, bookWorlds);
+  // The painted medallion (art/painted.ts) takes the drawn disk's place once it has loaded; the signs, the rings and the
+  // page marks stay drawn, and so does every place a medallion can be pressed.
+  let medallion: HTMLImageElement | null = null;
+  void paintedImage(UI_ART.medallion()).then((img) => {
+    if (!img) return;
+    medallion = img;
+    drawAtlasBook(book, { ...pictureData(), rtl: RTL.includes(lang), medallion });
+  });
+  // The painted frames of the talk and of the main buttons: set as the page's own properties once loaded, so that the
+  // style sheet uses them only then (hudhud.css, .painted-frames); the drawn border stays until then.
+  void Promise.all([paintedImage(UI_ART.frame()), paintedImage(UI_ART.button())]).then(([frame, button]) => {
+    if (!frame || !button) return;
+    document.documentElement.style.setProperty("--hh-frame", `url("${frame.src}")`);
+    document.documentElement.style.setProperty("--hh-button", `url("${button.src}")`);
+    document.documentElement.classList.add("painted-frames");
+  });
   /** Takes the player to a world's list: scrolls it into view (not smoothly when motion is reduced) and focuses its heading. */
   function toWorld(order: number): void {
     const heading = hub.querySelector<HTMLElement>(`h3[data-world="${order}"]`);
@@ -1645,7 +1681,7 @@ async function main(): Promise<void> {
     // The picture is drawn again every time the Atlas is: after a quest, a change of slot, or another tab's save.
     const picture = pictureData();
     book.setAttribute("aria-label", t("hub_book_alt", { n: num(home), total: num(atlas.subjects.length) }));
-    drawAtlasBook(book, { ...picture, rtl: RTL.includes(lang) });
+    drawAtlasBook(book, { ...picture, rtl: RTL.includes(lang), medallion });
     // The journey: one button that begins it, goes on with it (naming the next figure as the Atlas names them), or
     // begins it again once every scene built so far is done. It is not the Atlas's main button (that is the flying scene's).
     const j = slot().journey;

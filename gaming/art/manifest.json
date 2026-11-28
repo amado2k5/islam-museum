@@ -2946,7 +2946,7 @@
   {
    "id": "hudhud/art",
    "game": "hudhud",
-   "title": "Hudhud's painted art: the hoopoe (six flying frames, four walking, seven poses, and a portrait), the explorer's four looks (standing, two steps and a portrait each), the thirteen rooms of the journey (the front and far layers and a closed and a lit door for each, al-Jazari's middle layer, and the object sheets of al-Jazari's and al-Khwarizmi's rooms), and faces for the talk cropped from ten scholars at work seen from behind, four young helpers and the cat, scaled to webp",
+   "title": "Hudhud's painted art: the hoopoe (six flying frames, four walking, seven poses, and a portrait), the explorer's four looks (standing, two steps and a portrait each), the thirteen rooms of the journey (the front and far layers and a closed and a lit door for each, al-Jazari's middle layer, and the object sheets of al-Jazari's and al-Khwarizmi's rooms), and faces for the talk cropped from ten scholars at work seen from behind, four young helpers and the cat, the camel of Ibn Battuta's inn, the ten journey skies, the talk's frame, the main buttons' frame and the Atlas's medallion, scaled to webp",
    "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person or building, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/*). Scaled with cwebp (sprites to 512 pixels, doors to 512 by 768, room layers and object sheets at their size) on this machine",
    "licence": "the museum's media of its own, CC BY-SA 4.0",
    "surfaces": [],
@@ -2955,8 +2955,13 @@
    "placed": {},
    "materials": [],
    "triangles": 0,
-   "bytes": 8620108,
+   "bytes": 10014328,
    "files": [
+    {
+     "path": "hudhud/animals/camel.webp",
+     "bytes": 40608,
+     "sha256": "c48782482a999975c969a01975c6234f7af405b71a66dbada3bc85faeaa86bb2"
+    },
     {
      "path": "hudhud/animals/cat.webp",
      "bytes": 24510,
@@ -3121,6 +3126,56 @@
      "path": "hudhud/helpers/helper-4.webp",
      "bytes": 20228,
      "sha256": "178bc9fe837735d5efa39377596992c6bb9447dff4c30b3345985396e478b428"
+    },
+    {
+     "path": "hudhud/journey/sky-world-1.webp",
+     "bytes": 123088,
+     "sha256": "c5f3cd6df19fa34031c6cb36aa7778cb6a78848a7061df061f34a380e4e881c8"
+    },
+    {
+     "path": "hudhud/journey/sky-world-10.webp",
+     "bytes": 117288,
+     "sha256": "935d59df04d7dd8ec5420575adb679535cab11b6cbf0d4d438539ef2f4cc0083"
+    },
+    {
+     "path": "hudhud/journey/sky-world-2.webp",
+     "bytes": 145844,
+     "sha256": "f6f9395dab910066f4d7258c685fc45f420d04e49bc6ee538055456e900d044b"
+    },
+    {
+     "path": "hudhud/journey/sky-world-3.webp",
+     "bytes": 90644,
+     "sha256": "f3e61d040671e7e1e86719a8dae258ef197b83d521b11088ae89e5b4d8d7aa66"
+    },
+    {
+     "path": "hudhud/journey/sky-world-4.webp",
+     "bytes": 120858,
+     "sha256": "6cc2f16061e01d57e32937451265bc949935580128f9b35aaef1bf5e589454af"
+    },
+    {
+     "path": "hudhud/journey/sky-world-5.webp",
+     "bytes": 80510,
+     "sha256": "9b5ed64e9f5caed0210910e6afe3acccff2a4509bddf23507233103c12199b00"
+    },
+    {
+     "path": "hudhud/journey/sky-world-6.webp",
+     "bytes": 151174,
+     "sha256": "ed24d7636f299b57bcb7eb5f98da1a99550d97883ea2cc171e47655536563ea0"
+    },
+    {
+     "path": "hudhud/journey/sky-world-7.webp",
+     "bytes": 161384,
+     "sha256": "ee64de433b7930a65e9e13fe997a107a6ec748535fdad18e19daa9fec499bb91"
+    },
+    {
+     "path": "hudhud/journey/sky-world-8.webp",
+     "bytes": 88606,
+     "sha256": "3ae48f1cae43f5e787cc9819a3f186f84c4e1214c4ae5c4ece51201ed92bf432"
+    },
+    {
+     "path": "hudhud/journey/sky-world-9.webp",
+     "bytes": 104422,
+     "sha256": "7a7d89117f55b11ed4f7087d7bb2efe84c14e8ef85ff6e8ce4edc3e8d1577ee4"
     },
     {
      "path": "hudhud/keeper/a-portrait.webp",
@@ -3501,6 +3556,21 @@
      "path": "hudhud/rooms/samarkand-paper-workshop/foreground.webp",
      "bytes": 60026,
      "sha256": "c69385b0074a2e9dc7b860e9d7a2a7e4306c25c3449b17bf14e9adfb0aecde77"
+    },
+    {
+     "path": "hudhud/ui/button.webp",
+     "bytes": 66078,
+     "sha256": "93689d1984804117567ad4aae2bd7cdd5172e60989bd6a8a8ab0ae733fc5b6d0"
+    },
+    {
+     "path": "hudhud/ui/dialogue-frame.webp",
+     "bytes": 81794,
+     "sha256": "1e9bf4d4072d199359799b436431fc6d8fd24c05ffc13287d8e7f675db886738"
+    },
+    {
+     "path": "hudhud/ui/medallion.webp",
+     "bytes": 21922,
+     "sha256": "bd775e663d98b7e972c2d2e300cdb287b2a7462ab7f66bb9e230381433ecdbb6"
     }
    ]
   }

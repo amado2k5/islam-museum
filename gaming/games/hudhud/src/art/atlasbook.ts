@@ -21,6 +21,8 @@ export interface AtlasBookView {
   open: number[];
   /** The page reads right to left: the worlds run from the right, and world 1 is at the top right. */
   rtl: boolean;
+  /** The painted medallion (art/painted.ts), once loaded: drawn in place of the code-drawn disk, under the same sign. */
+  medallion?: CanvasImageSource | null;
 }
 
 /** Where the middle of a world's medallion is, in the picture's own space; null for a number that is not a world. */
@@ -319,19 +321,25 @@ export function drawAtlasBook(canvas: HTMLCanvasElement, v: AtlasBookView): void
     // The medallion.
     c.save();
     c.translate(at.x, at.y);
-    c.beginPath();
-    c.arc(0, 0, ATLASBOOK.radius, 0, Math.PI * 2);
-    const disk = c.createRadialGradient(0, -14, 6, 0, 0, ATLASBOOK.radius);
-    disk.addColorStop(0, PAL.tealLight);
-    disk.addColorStop(1, PAL.tealDark);
-    c.fillStyle = disk;
-    c.fill();
-    c.strokeStyle = PAL.brass;
-    c.lineWidth = 5;
-    c.stroke();
-    c.strokeStyle = INK;
-    c.lineWidth = 1.6;
-    c.stroke();
+    if (v.medallion) {
+      // The painted medallion: its teal field is as wide as the drawn disk, its gold rim and points round it.
+      const r = ATLASBOOK.radius * 1.42;
+      c.drawImage(v.medallion, -r, -r, r * 2, r * 2);
+    } else {
+      c.beginPath();
+      c.arc(0, 0, ATLASBOOK.radius, 0, Math.PI * 2);
+      const disk = c.createRadialGradient(0, -14, 6, 0, 0, ATLASBOOK.radius);
+      disk.addColorStop(0, PAL.tealLight);
+      disk.addColorStop(1, PAL.tealDark);
+      c.fillStyle = disk;
+      c.fill();
+      c.strokeStyle = PAL.brass;
+      c.lineWidth = 5;
+      c.stroke();
+      c.strokeStyle = INK;
+      c.lineWidth = 1.6;
+      c.stroke();
+    }
     SIGN[order - 1]!(c);
     // A world with a quest that can be played has a plain ring round its medallion: a shape, not a colour alone.
     if (v.open.includes(order)) {

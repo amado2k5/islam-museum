@@ -409,6 +409,20 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
       this.painted.backdrop = true;
       this.backdropShown();
     }
+    // Animals: a whole painted picture drawn into the drawn one's own texture, in the same way as the objects below.
+    for (const [key, sp] of Object.entries(room.sprites ?? {})) {
+      if (!have(`pa:sprite:${key}`) || !this.textures.exists(key)) continue;
+      const tex = this.textures.get(key) as Phaser.Textures.CanvasTexture;
+      if (typeof tex.getContext !== "function") continue;
+      const img = this.textures.get(`pa:sprite:${key}`).getSourceImage() as HTMLImageElement;
+      const k = img.width / 1254;
+      const at = fitProp(sp.box, tex.width, tex.height);
+      const ctx = tex.getContext();
+      ctx.clearRect(0, 0, tex.width, tex.height);
+      ctx.drawImage(img, sp.box.x * k, sp.box.y * k, sp.box.w * k, sp.box.h * k, at.x, at.y, at.w, at.h);
+      tex.refresh();
+      this.painted.props.push(key);
+    }
     // Objects: the painted one drawn into the drawn one's own texture, so that every picture that shows it (and every
     // later change of picture) shows the painted one, at the same size and standing on the same spot.
     if (have("pa:props")) {
