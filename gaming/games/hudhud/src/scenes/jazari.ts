@@ -4,7 +4,7 @@
 // the ball, the lever, and the box on the high shelf. What happens is decided in sim/jazariroom.ts and sim/clock.ts.
 import { apprentice as paintApprentice, JAZARI_LOOK, portrait, scholar as paintScholar } from "../art/cast";
 import { ballArt, jazariRoom, lever as paintLever, leverBase, partArt } from "../art/jazari";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { CLOCK_PARTS } from "../content/clock";
 import { JR_APPROACH, JR_LAYOUT, JR_LEVER, JR_PLACES, JR_PLATFORM, JR_SPARES, JR_START, JR_THINGS, JR_WINDOW, JR_WORLD, type JrSpeaker } from "../content/jazari-room";
@@ -78,6 +78,10 @@ export class JazariScene extends RoomScene<JazariSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "jazari-room", paint: () => jazariRoom(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const ts = this.q.texture;

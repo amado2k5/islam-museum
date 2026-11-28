@@ -5,7 +5,7 @@
 // the locked box that opens when one thing equals a number, the page that rises out of it, and the feather under the box.
 // What happens is decided in sim/khwarizmiroom.ts and sim/algebra.ts.
 import { boxCarrier as paintCarrier, KHWARIZMI_LOOK, portrait, scholar as paintScholar } from "../art/cast";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { khwarizmiRoom, lockedBox, scoop as paintScoop, trayBox, trayCoin, weight as paintWeight } from "../art/khwarizmi";
 import { AKR_APPROACH, AKR_BOX, AKR_LAYOUT, AKR_SCOOP, AKR_START, AKR_TRAY, AKR_TRAYS, AKR_WEIGHTS, AKR_WEIGHT_Y, AKR_WINDOW, AKR_WORLD, akrThings, trayOf, type AkrSpeaker, type AkrThing } from "../content/khwarizmi-room";
@@ -78,6 +78,10 @@ export class KhwarizmiScene extends RoomScene<KhwarizmiSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "khwarizmi-room", paint: () => khwarizmiRoom(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     this.list = akrThings(this.host.rtl);

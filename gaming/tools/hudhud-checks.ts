@@ -24,11 +24,11 @@ import { applyClock, newClock } from "../games/hudhud/src/sim/clock";
 import { coupleOffer } from "../games/hudhud/src/content/couple";
 import { applyCouple, newCouple } from "../games/hudhud/src/sim/couple";
 import { leaveOpening } from "./hudhud-opening";
-import { serveWorkspace } from "./serve";
+import { forChecks, serveHudhud } from "./hudhud-serve";
 
 const outDir = process.argv[2] ? resolve(process.argv[2]) : null;
-const served = await serveWorkspace();
-const browser = await chromium.launch({ channel: "chrome", headless: false, args: ["--window-size=1300,900", "--force-device-scale-factor=1"] });
+const served = await serveHudhud();
+const browser = forChecks(await chromium.launch({ channel: "chrome", headless: false, args: ["--window-size=1300,900", "--force-device-scale-factor=1"] }));
 const errors: string[] = [];
 const results: { check: string; pass: boolean; detail: unknown }[] = [];
 const record = (check: string, pass: boolean, detail: unknown) => results.push({ check, pass, detail });
@@ -36,7 +36,7 @@ const record = (check: string, pass: boolean, detail: unknown) => results.push({
 const open = async (ctx: BrowserContext, query: string, keepOpening = false): Promise<Page> => {
   const page = await ctx.newPage();
   page.on("pageerror", (e) => errors.push(String(e)));
-  await page.goto(`${served.base}/games/hudhud/index.html?lang=en&music=off${query}`);
+  await page.goto(`${served.url(`lang=en&music=off${query}`)}`);
   await page.waitForFunction("window.__HH__ && (window.__HH__.ready || window.__HH__.error)");
   if (!keepOpening) await leaveOpening(page);
   return page;
@@ -320,7 +320,7 @@ const ev = <T>(page: Page, js: string) => page.evaluate(js) as Promise<T>;
     const urls: string[] = [];
     page.on("request", (r) => urls.push(r.url()));
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=${lang}&music=off`);
+    await page.goto(`${served.url(`lang=${lang}&music=off`)}`);
     await page.waitForSelector(".im-unsupported h1", { timeout: 20000 });
     const seen = await refusedPage(page);
     const good = seen.reasons.includes("phone") && !!seen.h1 && seen.items >= 1 && seen.hub === 0 && seen.canvas === 0 && heavy(urls).length === 0 && seen.dir === (lang === "ar" || lang === "ur" ? "rtl" : "ltr") && seen.focus === "MAIN" && seen.retry === 1 && seen.museum === `https://islam.museum/${lang}/` && seen.about === 3;
@@ -334,7 +334,7 @@ const ev = <T>(page: Page, js: string) => page.evaluate(js) as Promise<T>;
   let ctx = await browser.newContext({ viewport: { width: 1000, height: 700 }, screen: { width: 1920, height: 1080 } });
   let page = await ctx.newPage();
   page.on("pageerror", (e) => errors.push(String(e)));
-  await page.goto(`${served.base}/games/hudhud/index.html?lang=en&music=off&fresh=1`);
+  await page.goto(`${served.url(`lang=en&music=off&fresh=1`)}`);
   await page.waitForSelector(".im-unsupported h1", { timeout: 20000 });
   const small = await refusedPage(page);
   await page.setViewportSize({ width: 1300, height: 850 });
@@ -348,7 +348,7 @@ const ev = <T>(page: Page, js: string) => page.evaluate(js) as Promise<T>;
   page = await ctx.newPage();
   const urls: string[] = [];
   page.on("request", (r) => urls.push(r.url()));
-  await page.goto(`${served.base}/games/hudhud/index.html?lang=en&music=off&fresh=1`);
+  await page.goto(`${served.url(`lang=en&music=off&fresh=1`)}`);
   await page.waitForSelector(".im-unsupported h1", { timeout: 20000 });
   const noGl = await refusedPage(page);
   await page.locator(".im-unsupported button").click();
@@ -360,14 +360,14 @@ const ev = <T>(page: Page, js: string) => page.evaluate(js) as Promise<T>;
 {
   let ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, javaScriptEnabled: false });
   let page = await ctx.newPage();
-  await page.goto(`${served.base}/games/hudhud/index.html`);
+  await page.goto(served.url("").replace(/\?$/, ""));
   const lines = await page.locator("noscript p, main#play p").count();
   const links = await page.locator("main#play a").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
   const text = await page.locator("main#play").innerText().catch(() => "");
   await ctx.close();
   ctx = await browser.newContext({ viewport: { width: 1000, height: 700 }, screen: { width: 1920, height: 1080 } });
   page = await ctx.newPage();
-  await page.goto(`${served.base}/games/hudhud/index.html?lang=en`);
+  await page.goto(`${served.url(`lang=en`)}`);
   await page.waitForSelector(".im-unsupported h1");
   await page.locator("a.skip").focus();
   await page.keyboard.press("Enter");
@@ -451,7 +451,7 @@ for (const lang of ["en", "ar"]) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const page = await ctx.newPage();
   page.on("pageerror", (e) => errors.push(String(e)));
-  await page.goto(`${served.base}/games/hudhud/index.html?lang=${lang}&music=off`);
+  await page.goto(`${served.url(`lang=${lang}&music=off`)}`);
   await page.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(page);
   const before = await ev<{ worlds: number; pages: number; open: number; progress: string; stageHidden: boolean }>(page, "({ worlds: document.querySelectorAll('.hub .world').length, pages: document.querySelectorAll('.hub .world li').length, open: document.querySelectorAll('.hub .world li.open').length, progress: document.querySelector('.hub .progress').textContent, stageHidden: document.querySelector('.stage-wrap').hidden })");
@@ -671,7 +671,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 al-Kindi's scene is played in his room; `room=off` keeps this check on the secret page's page, which stays as the way it is played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -758,7 +758,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 al-Khwarizmi's scene is played in his room; `room=off` keeps this check on the locked box's page, which stays as the way it is played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -910,7 +910,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 al-Idrisi's scene is played in his hall; `room=off` keeps this check on the scattered sheets' page, which stays as the way they are played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -1060,7 +1060,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 al-Jahiz's scene is played in his room; `room=off` keeps this check on the animal cards' page, which stays as the way it is played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -1212,7 +1212,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 Samarkand's scene is played in the paper workshop; `room=off` keeps this check on the paper's page, which stays as the way it is played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -1381,7 +1381,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 Ibn Battuta's scene is played in his inn, a room; `room=off` keeps this check on the road's page, which stays as the way it is played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -1578,7 +1578,7 @@ for (const lang of ["en", "ar"]) {
   const arCtx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -1744,7 +1744,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 coffee's scene is played in the coffee room; `room=off` keeps this check on the coffee page, which stays as the way it is played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -1926,7 +1926,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 the Alhambra's scene is played in its court; `room=off` keeps this check on the channels' page, which stays as the way it is played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -2087,7 +2087,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 al-Razi's scene is played in his study; `room=off` keeps this check on the loose leaves' page, which stays as the way they are played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -2249,7 +2249,7 @@ for (const lang of ["en", "ar"]) {
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
   // Since 27 November 2026 Karima's scene is played in her room; `room=off` keeps this check on the copies' page, which stays as the way they are played without WebGL.
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&room=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off&style=explorer&room=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   await ar.locator(`.hub button[data-quest='${QUEST}']`).click();
@@ -2427,7 +2427,7 @@ for (const lang of ["en", "ar"]) {
   const ctxAr = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const ar = await ctxAr.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   const arView = () => ev<{ dir: string; panel: number; count: string; text: string }>(ar, "({ dir: document.documentElement.dir, panel: window.__HH__.prologue().panel, count: document.querySelector('.pro-count').textContent, text: document.querySelector('.pro-text').textContent })");
   const ar1 = await arView();
@@ -2558,7 +2558,7 @@ for (const lang of ["en", "ar"]) {
   const arCtx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const ar = await arCtx.newPage();
   ar.on("pageerror", (e) => errors.push(String(e)));
-  await ar.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off`);
+  await ar.goto(`${served.url(`lang=ar&music=off`)}`);
   await ar.waitForFunction("window.__HH__ && window.__HH__.ready");
   await leaveOpening(ar);
   const arFirst = await bookView(ar);
@@ -2707,7 +2707,7 @@ for (const lang of ["en", "ar"]) {
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
     // Since 27 November 2026 al-Jazari's scene is played in its room; `room=off` keeps this check on the clock's page, which stays as the way it is played without WebGL.
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&room=off`);
+    await page.goto(`${served.url(`lang=ar&music=off&room=off`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     const journeyLabel = await ev<string>(page, "document.querySelector('.hub button.journey-btn').textContent");
@@ -2943,7 +2943,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openRoom(page);
@@ -3197,7 +3197,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openTusi(page);
@@ -3481,7 +3481,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openKw(page);
@@ -3806,7 +3806,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openKd(page);
@@ -4151,7 +4151,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openIs(page);
@@ -4527,7 +4527,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openRz(page);
@@ -4840,7 +4840,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openKr(page);
@@ -5235,7 +5235,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openIb(page);
@@ -5587,7 +5587,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openCq(page);
@@ -5977,7 +5977,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openJz(page);
@@ -6272,7 +6272,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=challenge&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=challenge&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openAh(page);
@@ -6647,7 +6647,7 @@ for (const lang of ["en", "ar"]) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => errors.push(String(e)));
-    await page.goto(`${served.base}/games/hudhud/index.html?lang=ar&music=off&style=explorer&fresh=1`);
+    await page.goto(`${served.url(`lang=ar&music=off&style=explorer&fresh=1`)}`);
     await page.waitForFunction("window.__HH__ && window.__HH__.ready");
     await leaveOpening(page);
     await openSm(page);

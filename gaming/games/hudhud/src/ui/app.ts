@@ -1,6 +1,7 @@
 // Hudhud's page. The picture is a canvas; everything a player reads or presses is ordinary page built here: the
 // words of a conversation, the settings, the pause, the results and a list that says the whole scene in words and
 // lets it be played without the picture. The rules are in sim/ and are only called from here.
+import { PAINTED_ON } from "../art/painted";
 import { loadMusicStrings, musicControl } from "@im/audio/control";
 import { MUSIC_AVAILABLE, MUSIC_BASE, MusicPlayer } from "@im/audio/player";
 import { Cues, type Cue } from "../audio/cues";
@@ -256,7 +257,7 @@ async function main(): Promise<void> {
     {},
     el("h2", { textContent: t("note_title") }),
     el("p", { textContent: t("review_note") }),
-    el("p", { class: "small", textContent: t("art_note") }),
+    el("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     el("p", { class: "small", textContent: t("privacy") }),
     el("h2", { textContent: t("controls_title") }),
     el("p", { class: "small", textContent: t("controls_keys") }),

@@ -9,6 +9,7 @@
 // The rules are the scattered sheets' (sim/sheets.ts) through the hall's (sim/idrisiroom.ts). What an exchange and a
 // check say afterwards is exactly what the page says (ui/sheets.ts), with the page's own words, and depends on the way of
 // playing exactly as there.
+import { PAINTED_ON } from "../art/painted";
 import { SHEETS_RECORDS, SHEETS_SLACK } from "../content/sheets";
 import { ISR_DOOR, ISR_SCRIPTS, isrThings, type IsrSpeaker, type IsrThing } from "../content/idrisi-room";
 import type { Cue } from "../audio/cues";
@@ -139,7 +140,7 @@ export function idrisiRoom(host: IdrisiHost): IdrisiRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("isr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which this hall has not.
     h("p", { class: "small", textContent: t("controls_keys") }),
