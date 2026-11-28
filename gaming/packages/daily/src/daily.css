@@ -75,3 +75,19 @@ button:disabled { opacity: 0.55; cursor: default; }
 .order li.right { border-color: var(--hit); box-shadow: inset 4px 0 0 var(--hit); }
 .order li.wrong { border-color: var(--bad); box-shadow: inset 4px 0 0 var(--bad); }
 .year { font-weight: 800; }
+
+/* Painted decorations (AI-made), each hidden until it has loaded; none sits behind text a player must read. */
+.deco[hidden] { display: none; }
+.deco.flourish { display: block; block-size: 44px; inline-size: auto; max-inline-size: 70%; margin: 2px auto 6px; }
+.deco.emblem { display: block; block-size: 64px; inline-size: auto; margin: 0 auto 6px; }
+@media (prefers-color-scheme: light) { html.deco-pattern body { background-image: var(--deco-pattern); background-size: 220px; background-blend-mode: multiply; } }
+.lantern-wrap { display: flex; justify-content: center; block-size: 96px; }
+.lantern-wrap .deco.lantern { block-size: 96px; inline-size: auto; }
+/* The unlit painting differs from the lit one only by its see-through panes, which a light page shows bright: dim it,
+   so a burnt-out lantern reads as out at a glance. */
+.lantern-wrap .deco.lantern:nth-child(2) { filter: grayscale(0.7) brightness(0.7); }
+.lantern-wrap[data-lit="1"] .deco.lantern:nth-child(2), .lantern-wrap[data-lit="0"] .deco.lantern:nth-child(1) { display: none; }
+.garden { position: relative; border-radius: 12px; padding: 18px 8px; overflow: hidden; }
+.garden .deco.garden-art { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; z-index: 0; }
+.garden .phrase { position: relative; z-index: 1; background: var(--card); border-radius: 10px; padding: 10px 6px; }
+.deco.bead { inline-size: 28px; block-size: 28px; vertical-align: middle; margin-inline-end: 8px; }
