@@ -5,7 +5,7 @@ import { recordUrl } from "../../../../packages/daily/src/pack";
 import { puzzleNumber } from "../../../../packages/daily/src/seed";
 import { fold, normalizeWord } from "../../../../packages/daily/src/text";
 import { LANTERN_DROPS, dailyPhrase, hidden, misses, practicePhrase } from "../../../../packages/daily/src/words";
-import { copyButton, el, fill, lang, num, ready, recordLink, shell, store, today } from "../../../../packages/daily/src/ui";
+import { copyButton, decoration, el, fill, lang, num, ready, recordLink, shell, store, today } from "../../../../packages/daily/src/ui";
 
 type G = Record<keyof typeof en, string>;
 interface Result { guessed: string[] }
@@ -28,6 +28,11 @@ async function main(): Promise<void> {
     const guessed = new Set<string>(done?.guessed ?? []);
     const phrase = el("div", { class: "phrase", role: "img" });
     const oil = el("div", { class: "oil", "aria-hidden": "true" });
+    const lampLit = decoration("lantern", "lantern/lantern-lit.webp");
+    const lampOut = decoration("lantern", "lantern/lantern-unlit.webp");
+    const lamp = el("div", { class: "lantern-wrap", "aria-hidden": "true" }, lampLit, lampOut);
+    const garden = el("div", { class: "garden" });
+    const gardenArt = decoration("garden-art", "lantern/night-garden-background.webp");
     const oilText = el("p", { class: "progress" });
     const keys = el("div", { class: "keys" });
     const end = el("div", { "aria-live": "polite" });
@@ -45,6 +50,8 @@ async function main(): Promise<void> {
       phrase.setAttribute("aria-label", over ? entry.p : `${t("name_label", { n: num(n) })}: ${[...entry.p].map((c) => (/\p{L}/u.test(c) ? (guessed.has(fold(c, lang)) ? up(c) : t("hidden_letter")) : c === " " ? "," : c)).join(" ")}`);
       oil.replaceChildren(...Array.from({ length: LANTERN_DROPS }, (_, i) => el("span", { class: i < left() ? "" : "gone" }, "💧")));
       oilText.textContent = t("drops_left", { n: num(Math.max(0, left())), max: num(LANTERN_DROPS) });
+      // The painted lantern burns while oil is left and goes dark when it runs out.
+      lamp.dataset.lit = left() > 0 ? "1" : "0";
       for (const [c, b] of buttons) {
         const used = guessed.has(c);
         b.disabled = used || over;
@@ -100,7 +107,8 @@ async function main(): Promise<void> {
       const c = fold(normalizeWord(e.key, lang), lang);
       if (c.length === 1 && buttons.has(c)) { e.preventDefault(); guess(c); }
     };
-    ui.main.replaceChildren(practice ? el("p", { class: "small" }, s.practice_note) : "", oil, oilText, phrase, end, keys);
+    garden.append(gardenArt, phrase);
+    ui.main.replaceChildren(practice ? el("p", { class: "small" }, s.practice_note) : "", lamp, oil, oilText, garden, end, keys);
     draw();
     if (state() !== "playing") finish();
   };

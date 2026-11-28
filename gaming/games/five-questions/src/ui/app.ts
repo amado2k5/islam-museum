@@ -4,7 +4,7 @@ import { loadLabels, loadPack, namer, sharedStrings } from "../../../../packages
 import { recordUrl } from "../../../../packages/daily/src/pack";
 import { dailyQuiz, quiz, type Question } from "../../../../packages/daily/src/questions";
 import { puzzleNumber } from "../../../../packages/daily/src/seed";
-import { copyButton, el, fill, lang, num, ready, recordLink, shell, store, today } from "../../../../packages/daily/src/ui";
+import { copyButton, decorateBackground, decoration, el, fill, lang, num, ready, recordLink, shell, store, today } from "../../../../packages/daily/src/ui";
 
 type G = Record<keyof typeof en, string>;
 interface Result { answers: number[] }
@@ -17,6 +17,7 @@ async function main(): Promise<void> {
   const ui = shell({ s, title: t("title"), howto: [t("how_1"), t("how_2"), t("how_3"), shared.source_note!] });
   // Released on 28 November 2026 by the founder's decision (docs/gaming/spec-production/release-status.json): no prototype label.
   const saved = store<Result>("im.five-questions.v1");
+  decorateBackground("deco-pattern", "five-questions/background-pattern-tile.webp");
   const date = today();
   const year = (y: number, h = 0) => (h > 0 ? t("year_both", { y: num(y), h: num(h) }) : t("year_ce", { y: num(y) }));
   const personOf = new Map(pack.persons.map((p) => [p.id, p]));
@@ -53,6 +54,7 @@ async function main(): Promise<void> {
           next.addEventListener("click", () => { i++; if (!practice && i >= questions.length) saved.put(date, { answers }); draw(); });
           after.replaceChildren(el("div", {},
             el("p", { class: right ? "ok" : "no" }, el("strong", {}, (right ? "✓ " : "✗ ") + verdict)),
+            decoration("flourish", right ? "five-questions/card-correct-flourish.webp" : "five-questions/card-wrong-flourish.webp"),
             facts,
             extra.length ? el("ul", { class: "small" }, ...extra) : null,
             line(about) ? el("p", {}, line(about)!) : null,
@@ -71,7 +73,7 @@ async function main(): Promise<void> {
     const summary = () => {
       const right = questions.filter((q, k) => answers[k] === q.answer).length;
       const marks = questions.map((q, k) => (answers[k] === q.answer ? "✓" : "✗")).join(" ");
-      const card = el("section", { class: "card", "aria-labelledby": "res" }, el("h2", { id: "res" }, t("score", { right: num(right), total: num(questions.length) })), el("p", { "aria-hidden": "true" }, marks));
+      const card = el("section", { class: "card", "aria-labelledby": "res" }, decoration("emblem", "five-questions/card-back.webp"), el("h2", { id: "res" }, t("score", { right: num(right), total: num(questions.length) })), el("p", { "aria-hidden": "true" }, marks));
       const list = el("ol", {}, ...questions.map((q, k) => el("li", {}, (answers[k] === q.answer ? "✓ " : "✗ ") + prompt(q) + " ", recordLink(s, recordUrl(lang, q.subject), name(q.subject)))));
       if (!practice) card.append(copyButton(s, () => `${t("share", { n: puzzleNumber(date), right, total: questions.length })}\n${marks}\nhttps://games.islam.museum/five-questions/`), el("p", {}, s.done_today), el("p", { class: "small" }, fill(s.played!, { n: num(Object.keys(saved.all()).length) })));
       const again = el("button", { type: "button", class: "secondary wide" }, s.practice);

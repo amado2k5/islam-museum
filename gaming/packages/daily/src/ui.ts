@@ -27,6 +27,35 @@ export const el = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<
   return node;
 };
 
+// The games' painted decorations (AI-made; gaming/art/manifest.json "daily/decorations") are media served beside the
+// release. Each is decorative, hidden from screen readers, and shown only once it has loaded: without the media the
+// games look exactly as before.
+const ENV = (import.meta as unknown as { env?: Record<string, string | undefined> }).env;
+const MEDIA = ENV?.VITE_MODELS_BASE ?? "/media/models/";
+export const MEDIA_ON = MEDIA !== "off" && MEDIA !== "";
+/** A decorative picture from the daily games' media, hidden until it has loaded. */
+export function decoration(cls: string, path: string): HTMLImageElement {
+  const img = document.createElement("img");
+  img.className = `deco ${cls}`;
+  img.alt = "";
+  img.setAttribute("aria-hidden", "true");
+  img.decoding = "async";
+  img.hidden = true;
+  if (MEDIA_ON) {
+    img.onload = () => { img.hidden = false; };
+    img.src = `${MEDIA.endsWith("/") ? MEDIA : `${MEDIA}/`}daily/${path}`;
+  }
+  return img;
+}
+/** Marks the page once a decorative background has loaded, so its CSS can show it. */
+export function decorateBackground(cls: string, path: string): void {
+  if (!MEDIA_ON) return;
+  const url = `${MEDIA.endsWith("/") ? MEDIA : `${MEDIA}/`}daily/${path}`;
+  const img = new Image();
+  img.onload = () => { document.documentElement.style.setProperty(`--${cls}`, `url("${url}")`); document.documentElement.classList.add(cls); };
+  img.src = url;
+}
+
 export interface Shell {
   main: HTMLElement;
   /** Says something to a screen reader at once. */
