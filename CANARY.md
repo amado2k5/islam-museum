@@ -26,6 +26,9 @@ open a new block on top with the new version and today's date.
   - Step 3 of the approved API tightening.
 
 ## v2.33.0 — 2026-11-28
+### Tests
+- **The Golden Age board can now report its standing-gate facts.** A read-only `debug()` on the 3D stage answers only on localhost with `?debug=1`: per plot it returns the structure's bounding box, its lowest point, whether any of it reaches the ground datum, and the shadow-map settings. The new `tools/golden-age-standing-gates.ts` measures terrain contact, collisions between plots, real-click selection, shadows and duplicate placements, and writes the evidence under `docs/gaming/evidence/golden-age/standing-gates/`. All five gates pass; nothing a player sees changed.
+
 ### Fixed
 - **Granada's lot houses now stand on their ground.** The standing-gates check was loosened to six metres, so every house passed while sitting a quarter-metre under the soil. The check now holds buildings to five centimetres against the lowest ground under their footprint, and each house and player-placed building is seated on it when it appears.
 ### Added

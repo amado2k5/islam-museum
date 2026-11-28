@@ -882,6 +882,77 @@ export class BoardRenderer {
     return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.bodies.count, modelFailures: [...this.modelFailures] };
   }
 
+  /**
+   * Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1.
+   * Buildings are not scene objects — a plot's still geometry is merged per material — so each entry
+   * aggregates one plot's chunks: `boundingBox` covers every chunk and prop, `baseHeight` is the lowest
+   * vertex of the non-ground materials (earth, paving, grass, canal and river water are the ground itself).
+   */
+  debug(): { plots: Array<{ name: string; type: string | null; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; meshBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; grounded: boolean; groundY: number; groundMin: number; props: PropInstance[] }>; shadows: { enabled: boolean; mapSize: [number, number] | null } } | null {
+    const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+    if (!isLocal || !new URLSearchParams(location.search).has("debug")) return null;
+    const GROUND = new Set<SceneMaterialId>(["earth", "paving", "grass", "canalwater", "water"]);
+    const plots: Array<{ name: string; type: string | null; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; meshBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; grounded: boolean; groundY: number; groundMin: number; props: PropInstance[] }> = [];
+    for (let p = 0; p < PLOTS; p++) {
+      const g = this.plots[p]!.geometry;
+      if (!g) continue;
+      // boundingBox covers the structure — non-ground chunks and props — so neighbouring plots' boxes
+      // only meet if buildings actually reach into the lane between them; meshBox is the chunks alone.
+      // baseHeight is the lowest non-ground vertex (quay walls and canal beds legitimately reach far
+      // below the datum, so it is reported, not gated); grounded asks whether any non-ground vertex
+      // sits in the datum band — a building that floats has none there.
+      const min: [number, number, number] = [Infinity, Infinity, Infinity];
+      const max: [number, number, number] = [-Infinity, -Infinity, -Infinity];
+      const mMin: [number, number, number] = [Infinity, Infinity, Infinity];
+      const mMax: [number, number, number] = [-Infinity, -Infinity, -Infinity];
+      let base = Infinity;
+      let groundMin = Infinity;
+      let grounded = false;
+      for (const c of g.chunks) {
+        const pos = c.mesh.positions;
+        const flat = GROUND.has(c.material);
+        for (let i = 0; i < pos.length; i += 3) {
+          const x = pos[i]!, y = pos[i + 1]!, z = pos[i + 2]!;
+          if (flat) {
+            if (y < groundMin) groundMin = y;
+            continue;
+          }
+          if (!grounded && y >= -0.05 && y <= 0.05) grounded = true;
+          if (y < base) base = y;
+          if (x < mMin[0]) mMin[0] = x;
+          if (y < mMin[1]) mMin[1] = y;
+          if (z < mMin[2]) mMin[2] = z;
+          if (x > mMax[0]) mMax[0] = x;
+          if (y > mMax[1]) mMax[1] = y;
+          if (z > mMax[2]) mMax[2] = z;
+          if (x < min[0]) min[0] = x;
+          if (y < min[1]) min[1] = y;
+          if (z < min[2]) min[2] = z;
+          if (x > max[0]) max[0] = x;
+          if (y > max[1]) max[1] = y;
+          if (z > max[2]) max[2] = z;
+        }
+      }
+      for (const pr of g.props) {
+        // A prop stands on its y and reaches a few of its own heights up; its footprint is about its scale.
+        const hx = 1.6 * pr.scale, hy = 4.5 * pr.scale;
+        if (pr.x - hx < min[0]) min[0] = pr.x - hx;
+        if (pr.y < min[1]) min[1] = pr.y;
+        if (pr.z - hx < min[2]) min[2] = pr.z - hx;
+        if (pr.x + hx > max[0]) max[0] = pr.x + hx;
+        if (pr.y + hy > max[1]) max[1] = pr.y + hy;
+        if (pr.z + hx > max[2]) max[2] = pr.z + hx;
+        if (!grounded && pr.y >= -0.05 && pr.y <= 0.05) grounded = true;
+      }
+      const [cx, cz] = plotCentre(p);
+      const empty = mMin[0] === Infinity;
+      const boxMin = min[0] === Infinity ? ([cx, 0, cz] as [number, number, number]) : min;
+      const boxMax = max[0] === -Infinity ? ([cx, 0, cz] as [number, number, number]) : max;
+      plots.push({ name: `plot-${p}`, type: g.type ?? null, position: [cx, 0, cz], boundingBox: { min: boxMin, max: boxMax }, meshBox: empty ? { min: [cx, 0, cz], max: [cx, 0, cz] } : { min: mMin, max: mMax }, baseHeight: base === Infinity ? 0 : base, grounded, groundY: 0, groundMin: groundMin === Infinity ? 0 : groundMin, props: g.props });
+    }
+    return { plots, shadows: { enabled: this.renderer.shadowMap.enabled, mapSize: [this.sun.shadow.mapSize.x, this.sun.shadow.mapSize.y] } };
+  }
+
   dispose(): void {
     for (const mesh of this.merged.values()) mesh.geometry.dispose();
     for (const d of this.disposables) d.dispose();
