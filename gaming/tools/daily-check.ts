@@ -2,13 +2,14 @@
 // the seven languages, and checks what a visitor meets: the day's puzzle comes up, the prototype label shows, one move
 // of play works, the page has the right direction, and the console stays empty. It reads only; it changes nothing.
 // Usage: npx tsx --tsconfig tsconfig.json tools/daily-check.ts [base: a local address; default the local host over dist/release (tools/local-host.ts); UAT and production are refused] [captures dir]
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright-core";
 import { localBase } from "./local-host";
 
 const { base, close: closeHost } = await localBase(process.argv[2]);
 const shots = process.argv[3];
 const GAMES = ["five-questions", "kalima", "thread", "lantern"];
+const STATUS = Object.fromEntries((JSON.parse(readFileSync(new URL("../games/registry.json", import.meta.url), "utf8")) as { games: Array<{ id: string; status: string }> }).games.map((g) => [g.id, g.status]));
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"];
 const VIEWS = [{ name: "phone", width: 375, height: 812, mobile: true }, { name: "desktop", width: 1440, height: 900, mobile: false }];
 const browser = await chromium.launch({ channel: process.env.BROWSER ?? "chrome", headless: true });
@@ -33,7 +34,9 @@ for (const view of VIEWS) for (const game of GAMES) for (const lang of LANGS) {
     if (hook.error) throw new Error(hook.error);
     const dir = await page.evaluate("document.documentElement.dir");
     if (dir !== (lang === "ar" || lang === "ur" ? "rtl" : "ltr")) problems.push(`${tag}: direction ${dir}`);
-    if (!(await page.locator("h1 .chip.proto").isVisible())) problems.push(`${tag}: no prototype label`);
+    // The label shows exactly while the registry calls the game a prototype; a released game has none.
+    const proto = await page.locator("h1 .chip.proto").isVisible();
+    if (proto !== (STATUS[game] === "prototype")) problems.push(`${tag}: prototype label ${proto ? "shown" : "missing"} for a ${STATUS[game]} game`);
     const overflow = (await page.evaluate("document.documentElement.scrollWidth > window.innerWidth + 1")) as boolean;
     if (overflow) problems.push(`${tag}: the page is wider than the screen`);
     if (game === "five-questions") {

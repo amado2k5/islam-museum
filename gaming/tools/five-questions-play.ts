@@ -51,7 +51,7 @@ for (const scheme of ["light", "dark"] as const) for (const view of [{ name: "ph
     page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
     try {
       await page.goto(`${base}/five-questions/?lang=${lang}&date=${DATE}`);
-      await page.waitForFunction("Boolean(window.__DAILY__)", null, { timeout: 30_000 });
+      await page.waitForFunction(() => Boolean((window as unknown as { __DAILY__?: unknown }).__DAILY__), null, { timeout: 30_000 });
       const dir = await page.evaluate("document.documentElement.dir");
       if (dir !== (lang === "ar" || lang === "ur" ? "rtl" : "ltr")) problems.push(`${tag}: direction ${dir}`);
       let worst = 99;
@@ -77,7 +77,7 @@ for (const scheme of ["light", "dark"] as const) for (const view of [{ name: "ph
       if (c.worst < 4.5) problems.push(`${tag}: summary contrast ${c.worst} at ${c.where}`);
       if (shots && ending === "all-wrong" && (lang === "ar" || lang === "en")) await page.screenshot({ path: `${shots}/five-questions-${lang}-${view.name}-${scheme}.png`, fullPage: true });
       await page.reload();
-      await page.waitForFunction("Boolean(window.__DAILY__)", null, { timeout: 30_000 });
+      await page.waitForFunction(() => Boolean((window as unknown as { __DAILY__?: unknown }).__DAILY__), null, { timeout: 30_000 });
       if (!(await page.$("#res"))) problems.push(`${tag}: the finished day was not kept after a reload`);
       if (errors.length) problems.push(`${tag}: ${errors.join(" | ")}`);
       runs.push({ tag, score: res.score, contrast: Math.min(worst, c.worst) });
