@@ -1,0 +1,66 @@
+name: Dataset release assets
+
+# Step 1 of the API tightening (docs/engineering/90-api-tightening-analysis.md, founder's ruling of 28 November 2026):
+# whole-corpus downloads leave the API and live on the dataset releases. When the founder publishes a GitHub release
+# himself, this workflow builds the graph from that release's commit and attaches, CC0:
+#   islam-museum-nodes.ndjson.gz   every record and stub, one compact JSON object per line (as /api/v1/graph/nodes.ndjson)
+#   islam-museum-edges.ndjson.gz   every forward edge, one JSON object per line (as /api/v1/graph/edges.ndjson)
+#   islam-museum-api-bulk.tar.gz   every class index, every whole-feature file and the whole search-synonym maps
+# It runs ONLY on `release: published`: no schedule, no push trigger, no manual start. It never deploys anything, never
+# touches R2, Cloudflare Pages or a Worker, and holds no Cloudflare secret; its only write is the release's own assets.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dataset-release-assets-${{ github.event.release.tag_name }}
+  cancel-in-progress: false
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout the release's commit
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.release.tag_name }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - name: Install
+        run: npm ci
+      - name: Build the graph and the API files (no site build)
+        run: |
+          npm run graph
+          npx tsx scripts/time-browser.ts
+          npx tsx scripts/time-browser-explorer.ts
+          npm run derive
+          npm run api
+      - name: Pack the assets
+        run: |
+          set -euo pipefail
+          A=site/public/api/v1
+          mkdir -p release-assets
+          gzip -9 -c "$A/graph/nodes.ndjson" > release-assets/islam-museum-nodes.ndjson.gz
+          gzip -9 -c "$A/graph/edges.ndjson" > release-assets/islam-museum-edges.ndjson.gz
+          # Class indexes, whole-feature files (every top-level JSON but the API's own index and description) and the
+          # whole synonym maps (not the 256 search shards).
+          (cd site/public && {
+            ls api/v1/*/index.json
+            ls api/v1/*.json | grep -v -e '^api/v1/index.json$' -e '^api/v1/openapi.json$'
+            ls search-synonyms.*.json | grep -v '_'
+          } > ../../release-assets/bulk-list.txt)
+          tar -czf release-assets/islam-museum-api-bulk.tar.gz -C site/public -T release-assets/bulk-list.txt
+          rm release-assets/bulk-list.txt
+          ls -l release-assets
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" release-assets/* --clobber --repo "${{ github.repository }}"

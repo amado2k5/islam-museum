@@ -40,10 +40,11 @@ describe("shardFile", () => {
   });
 });
 
-// Against the real export, when it has been run (npm run api).
+// Against the real export, when it has been run (npm run api) and asked for: API_SHARDS_DISK=1 npx vitest run scripts/api-shards.test.ts.
+// Opt-in because it parses every whole file (the largest near 80 MB), which ran the full parallel `npm test` out of heap.
 const API = join(__dirname, "..", "site", "public", "api", "v1");
 const SHARDS = join(API, "shards");
-describe.skipIf(!existsSync(SHARDS))("shards on disk equal the whole files", () => {
+describe.skipIf(!process.env.API_SHARDS_DISK || !existsSync(SHARDS))("shards on disk equal the whole files", () => {
   for (const kind of ["class", "feature"] as const) {
     for (const name of existsSync(join(SHARDS, kind)) ? readdirSync(join(SHARDS, kind)) : []) {
       it(`${kind}/${name}`, () => {

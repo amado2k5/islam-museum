@@ -15,6 +15,8 @@ The static JSON API repeats the licence of each record in a `license` field. Att
 
 ## 2. Three ways to get the data
 
+Whole-collection downloads (every record, every connection, every class index and feature file) are attached to each GitHub release of the repository as `islam-museum-nodes.ndjson.gz`, `islam-museum-edges.ndjson.gz` and `islam-museum-api-bulk.tar.gz` (CC0; `.github/workflows/dataset-release-assets.yml`, from the release after 28 November 2026): `https://github.com/amado2k5/islam-museum/releases/latest`.
+
 1. **Clone the repository** (the complete graph, with its history):
    ```bash
    git clone https://github.com/amado2k5/islam-museum.git
