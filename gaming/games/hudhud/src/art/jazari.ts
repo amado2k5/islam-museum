@@ -114,116 +114,119 @@ function pot(ctx: Ctx, x: number, base: number, w: number, h: number, colour: st
 }
 
 /** The whole room behind the figures and the parts, 2400 by 720 game pixels. */
-export function jazariRoom(scale: number): Painted {
+export function jazariRoom(scale: number, bare = false): Painted {
   const w = JR_WORLD.width;
   const h = JR_WORLD.height;
   const floor = JR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-jazari-room");
 
-  // The wall: warm plaster, terracotta below and dusk-blue above.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#2a2a4a"],
-    [0.45, "#6b3a2a"],
-    [1, "#8a4f34"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 340; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.5) ? `rgba(240,180,120,${rng.range(0.02, 0.05)})` : `rgba(30,10,20,${rng.range(0.03, 0.08)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // A band of star tiles along the wall, lapis and gold.
-  ctx.fillStyle = "#3a1f22";
-  ctx.fillRect(0, 556, w, 54);
-  ctx.fillStyle = PAL.brass;
-  ctx.fillRect(0, 552, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? "#2b4fa3" : "#c2643a", "#e7c57c");
-  // The floor: worn stone slabs, as in the other workshop.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#a59679"],
-    [1, "#5d5444"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(40,30,20,0.45)";
-  ctx.lineWidth = 1.6;
-  for (let x = -300; x < w + 300; x += 96) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor);
-    ctx.lineTo(x + (x - 1200) * 0.3, h);
-    ctx.stroke();
-  }
-  for (const y of [floor + 30, floor + 70]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
-
-  // The window, with evening outside: a pointed arch with a lattice of plain lines.
   const win = JR_WINDOW;
-  const winPath = () => {
-    ctx.beginPath();
-    ctx.moveTo(win.x, win.y + win.h);
-    ctx.lineTo(win.x, win.y + 80);
-    ctx.quadraticCurveTo(win.x, win.y + 10, win.x + win.w / 2, win.y);
-    ctx.quadraticCurveTo(win.x + win.w, win.y + 10, win.x + win.w, win.y + 80);
-    ctx.lineTo(win.x + win.w, win.y + win.h);
-    ctx.closePath();
-  };
-  ctx.save();
-  winPath();
-  ctx.fillStyle = linear(ctx, 0, win.y, 0, win.y + win.h, [
-    [0, "#3b3a78"],
-    [0.5, "#c96a5a"],
-    [1, "#f5b25a"],
-  ]);
-  ctx.fill();
-  ctx.clip();
-  ctx.fillStyle = "rgba(255,236,170,0.9)";
-  ctx.beginPath();
-  ctx.arc(win.x + win.w * 0.62, win.y + win.h * 0.72, 22, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#3a2a48";
-  for (let i = 0; i < 6; i++) {
-    const bx = win.x + 10 + i * 34;
-    const bh = 30 + ((i * 37) % 50);
-    ctx.fillRect(bx, win.y + win.h - bh, 28, bh);
-  }
-  ctx.restore();
-  ctx.strokeStyle = "#e7c57c";
-  ctx.lineWidth = 3;
-  for (let x = win.x + 40; x < win.x + win.w; x += 40) {
-    ctx.beginPath();
-    ctx.moveTo(x, win.y + 10);
-    ctx.lineTo(x, win.y + win.h);
-    ctx.stroke();
-  }
-  for (let y = win.y + 60; y < win.y + win.h; y += 48) {
-    ctx.beginPath();
-    ctx.moveTo(win.x, y);
-    ctx.lineTo(win.x + win.w, y);
-    ctx.stroke();
-  }
-  winPath();
-  ctx.strokeStyle = INK;
-  ctx.lineWidth = 3;
-  ctx.stroke();
-  ctx.lineWidth = 12;
-  ctx.strokeStyle = "#c79a55";
-  winPath();
-  ctx.stroke();
-  ctx.fillStyle = "#c79a55";
-  ctx.fillRect(win.x - 18, win.y + win.h, win.w + 36, 14);
-  ctx.strokeStyle = INK;
-  ctx.lineWidth = 1.8;
-  ctx.strokeRect(win.x - 18, win.y + win.h, win.w + 36, 14);
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: warm plaster, terracotta below and dusk-blue above.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#2a2a4a"],
+      [0.45, "#6b3a2a"],
+      [1, "#8a4f34"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 340; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.5) ? `rgba(240,180,120,${rng.range(0.02, 0.05)})` : `rgba(30,10,20,${rng.range(0.03, 0.08)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // A band of star tiles along the wall, lapis and gold.
+    ctx.fillStyle = "#3a1f22";
+    ctx.fillRect(0, 556, w, 54);
+    ctx.fillStyle = PAL.brass;
+    ctx.fillRect(0, 552, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? "#2b4fa3" : "#c2643a", "#e7c57c");
+    // The floor: worn stone slabs, as in the other workshop.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#a59679"],
+      [1, "#5d5444"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(40,30,20,0.45)";
+    ctx.lineWidth = 1.6;
+    for (let x = -300; x < w + 300; x += 96) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor);
+      ctx.lineTo(x + (x - 1200) * 0.3, h);
+      ctx.stroke();
+    }
+    for (const y of [floor + 30, floor + 70]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
 
+    // The window, with evening outside: a pointed arch with a lattice of plain lines.
+    const winPath = () => {
+      ctx.beginPath();
+      ctx.moveTo(win.x, win.y + win.h);
+      ctx.lineTo(win.x, win.y + 80);
+      ctx.quadraticCurveTo(win.x, win.y + 10, win.x + win.w / 2, win.y);
+      ctx.quadraticCurveTo(win.x + win.w, win.y + 10, win.x + win.w, win.y + 80);
+      ctx.lineTo(win.x + win.w, win.y + win.h);
+      ctx.closePath();
+    };
+    ctx.save();
+    winPath();
+    ctx.fillStyle = linear(ctx, 0, win.y, 0, win.y + win.h, [
+      [0, "#3b3a78"],
+      [0.5, "#c96a5a"],
+      [1, "#f5b25a"],
+    ]);
+    ctx.fill();
+    ctx.clip();
+    ctx.fillStyle = "rgba(255,236,170,0.9)";
+    ctx.beginPath();
+    ctx.arc(win.x + win.w * 0.62, win.y + win.h * 0.72, 22, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "#3a2a48";
+    for (let i = 0; i < 6; i++) {
+      const bx = win.x + 10 + i * 34;
+      const bh = 30 + ((i * 37) % 50);
+      ctx.fillRect(bx, win.y + win.h - bh, 28, bh);
+    }
+    ctx.restore();
+    ctx.strokeStyle = "#e7c57c";
+    ctx.lineWidth = 3;
+    for (let x = win.x + 40; x < win.x + win.w; x += 40) {
+      ctx.beginPath();
+      ctx.moveTo(x, win.y + 10);
+      ctx.lineTo(x, win.y + win.h);
+      ctx.stroke();
+    }
+    for (let y = win.y + 60; y < win.y + win.h; y += 48) {
+      ctx.beginPath();
+      ctx.moveTo(win.x, y);
+      ctx.lineTo(win.x + win.w, y);
+      ctx.stroke();
+    }
+    winPath();
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 3;
+    ctx.stroke();
+    ctx.lineWidth = 12;
+    ctx.strokeStyle = "#c79a55";
+    winPath();
+    ctx.stroke();
+    ctx.fillStyle = "#c79a55";
+    ctx.fillRect(win.x - 18, win.y + win.h, win.w + 36, 14);
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 1.8;
+    ctx.strokeRect(win.x - 18, win.y + win.h, win.w + 36, 14);
+
+  }
   // The shelf of gears by the window (a perch), and a saw and dividers on pegs under it.
   shelf(ctx, JR_LOW_SHELF.x, JR_LOW_SHELF.y, JR_LOW_SHELF.w);
   gear(ctx, JR_LOW_SHELF.x + 50, JR_LOW_SHELF.y - 32, 30, 10, PAL.brass);
@@ -363,23 +366,26 @@ export function jazariRoom(scale: number): Painted {
   });
 
   brush(ctx, w, h, "jazari-room", { light: [0.12, 0.3], strength: 0.7, strokes: 2400, warm: "rgba(255,190,120,0.22)", cool: "rgba(2,10,30,0.45)" });
-  // The room is dark towards its ceiling and its far corner.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, 240, [
-    [0, "rgba(2,10,24,0.65)"],
-    [1, "rgba(2,10,24,0)"],
-  ]);
-  ctx.fillRect(0, 0, w, 240);
-  ctx.fillStyle = linear(ctx, w - 500, 0, w, 0, [
-    [0, "rgba(2,10,24,0)"],
-    [1, "rgba(2,10,24,0.4)"],
-  ]);
-  ctx.fillRect(w - 500, 0, 500, h);
-  // The window's light lies warm on the wall around it.
-  ctx.fillStyle = radial(ctx, win.x + win.w / 2, win.y + win.h * 0.6, 20, 420, [
-    [0, "rgba(255,190,110,0.28)"],
-    [1, "rgba(255,190,110,0)"],
-  ]);
-  ctx.fillRect(0, 0, 900, floor);
+  // The shading of the wall goes with it.
+  if (!bare) {
+    // The room is dark towards its ceiling and its far corner.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, 240, [
+      [0, "rgba(2,10,24,0.65)"],
+      [1, "rgba(2,10,24,0)"],
+    ]);
+    ctx.fillRect(0, 0, w, 240);
+    ctx.fillStyle = linear(ctx, w - 500, 0, w, 0, [
+      [0, "rgba(2,10,24,0)"],
+      [1, "rgba(2,10,24,0.4)"],
+    ]);
+    ctx.fillRect(w - 500, 0, 500, h);
+    // The window's light lies warm on the wall around it.
+    ctx.fillStyle = radial(ctx, win.x + win.w / 2, win.y + win.h * 0.6, 20, 420, [
+      [0, "rgba(255,190,110,0.28)"],
+      [1, "rgba(255,190,110,0)"],
+    ]);
+    ctx.fillRect(0, 0, 900, floor);
+  }
   return p;
 }
 

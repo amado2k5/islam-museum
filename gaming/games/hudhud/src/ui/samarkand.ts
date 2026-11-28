@@ -10,6 +10,7 @@
 // shown a place at a time exactly as on the page (ui/rowpage.ts): the page's sentence for each card that worked, then
 // how it ended, then, in Story, what the place where it stopped needs and, in Explorer, what reached it; at once when
 // movement is kept still (the game's one helper for that, `calm` in ui/app.ts).
+import { PAINTED_ON } from "../art/painted";
 import { PAPER_RECORDS, PAPER_SLACK } from "../content/paper";
 import { SMR_DOOR, SMR_SCRIPTS, smrThings, type SmrSpeaker, type SmrThing } from "../content/samarkand-room";
 import type { Cue } from "../audio/cues";
@@ -146,7 +147,7 @@ export function samarkandRoom(host: SamarkandHost): SamarkandRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("smr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: Ibn al-Haytham's workshop's line about touch speaks of tapping a mirror, which this workshop has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

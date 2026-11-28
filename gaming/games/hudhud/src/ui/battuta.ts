@@ -9,6 +9,7 @@
 // The rules are the road's (sim/route.ts) through the inn's (sim/battutaroom.ts): a bead touched is the page's press on
 // that bead, the scroll touched is the page's "Show the stage again", and every sentence is the page's for the way of
 // playing. The ring is not a map, and the inn's note says so.
+import { PAINTED_ON } from "../art/painted";
 import { ROUTE_RECORDS } from "../content/route";
 import { IBR_DOOR, IBR_SCRIPTS, ibrThings, type IbrSpeaker, type IbrThing } from "../content/battuta-room";
 import type { Cue } from "../audio/cues";
@@ -148,7 +149,7 @@ export function battutaRoom(host: BattutaHost): BattutaRoom {
     {},
     h("h2", { textContent: t("note_title") }),
     h("p", { textContent: t("ibr_note_room") }),
-    h("p", { class: "small", textContent: t("art_note") }),
+    h("p", { class: "small", textContent: PAINTED_ON ? `${t("art_note")} ${t("art_note_painted")}` : t("art_note") }),
     h("h2", { textContent: t("controls_title") }),
     // The keys only: the workshop's line about touch speaks of tapping a mirror, which the inn has not.
     h("p", { class: "small", textContent: t("controls_keys") }),

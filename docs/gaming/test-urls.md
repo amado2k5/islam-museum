@@ -2,6 +2,9 @@
 
 > **Founder rule, 28 November 2026: no agent deploys.** No agent or session starts, re-runs or approves any deploy of the games or the website, to UAT or production; the founder alone starts them from the GitHub website. Every games check runs against the local host (`npm --prefix gaming run release:serve`), never against `uat-games.islam.museum` or `games.islam.museum`. See `AGENTS.md`.
 
+
+> **Hudhud's browser checks on the built release (28 November 2026).** `HUDHUD_RELEASE=1 npx tsx --tsconfig tsconfig.json tools/hudhud-play.ts <out> en medium 1920 1080 explorer <room>` (and the same for `tools/hudhud-checks.ts`) opens the release in `dist/release` on the local games host instead of the development server; built with `npm --prefix gaming run build:release:media`, it shows Hudhud's painted art from `gaming/media/models/hudhud/`. The game needs a window of at least 1280 by 800.
+
 _Written 25 November 2026. Three games exist, all prototypes: **Granada** (first in every list), **The Golden Age** and **Atlas**. Nothing is on the public site and nothing is deployed to production._
 
 | Game | What you get |
