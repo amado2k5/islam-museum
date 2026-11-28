@@ -1130,9 +1130,9 @@ export function exportApi(c: Compiled) {
     docs: "https://github.com/amado2k5/islam-museum/blob/main/docs/plan/09-ai-content-pipeline.md",
     license: { prose: "CC BY-SA 4.0", data: "CC0 1.0" },
   }, null, 1));
-  // Bounded shards of every whole-class index and whole-feature file (docs/engineering/90-api-tightening-analysis.md, step 2):
-  // a manifest plus shards keyed by section and slug prefix, written beside the old files, which stay exactly as they are.
-  exportShards();
+  // Bounded shards of every whole-class index, whole-feature file and graph dump (docs/engineering/90-api-tightening-analysis.md,
+  // steps 2 and 3): the whole files go to .cache/api-bulk/ for the dataset release, and each old path answers with a manifest.
+  exportShards(c);
   // The front door: /api/v1/index.json names what is here, from the list of files this run wrote.
   const top = [...new Set(written.map((f) => (f.includes("/") ? `${f.split("/")[0]}/` : f)))].sort();
   write("index.json", JSON.stringify({
@@ -1146,17 +1146,54 @@ export function exportApi(c: Compiled) {
   return real.length;
 }
 
-/** Writes /api/v1/shards/{class,feature}/<name>/ for every whole file written so far (scripts/api-shards.ts). */
-function exportShards() {
+/** Where the whole files go once the API serves manifests (step 3): never published; the release workflow packs them. */
+export const BULK = p(".cache", "api-bulk");
+/** The dataset release that carries the whole files (.github/workflows/dataset-release-assets.yml). */
+const RELEASE = "https://github.com/amado2k5/islam-museum/releases/latest";
+const DATASET = {
+  notice: "This path returns a manifest, not the whole collection (since v3.0.0, docs/engineering/90-api-tightening-analysis.md). Read the shards it lists, or download the whole file from the dataset release. The data is CC0 and complete there.",
+  release: RELEASE,
+  doi: "https://doi.org/10.5281/zenodo.23692511",
+};
+
+/**
+ * Step 3 of the API tightening (docs/engineering/90-api-tightening-analysis.md): every whole-class index, every whole-feature
+ * file and the two graph dumps are moved to .cache/api-bulk/ (for the dataset release), and their old path, like
+ * /api/v1/shards/<kind>/<name>/manifest.json, answers with a manifest that lists the bounded shards (scripts/api-shards.ts).
+ */
+function exportShards(c: Compiled) {
+  rmSync(join(BULK, "api"), { recursive: true, force: true });
   const classIndex = new Set(CLASSES.map((k) => `${k}/index.json`));
   const wholes = written.filter((f) => classIndex.has(f) || (!f.includes("/") && f.endsWith(".json") && f !== "index.json" && f !== "openapi.json"));
+  const move = (rel: string, body: string) => {
+    mkdirSync(dirname(join(BULK, rel)), { recursive: true });
+    writeFileSync(join(BULK, rel), body);
+  };
+  const shard = (kind: "class" | "feature" | "graph", name: string, rel: string, parsed: unknown, asset: string) => {
+    const sharded = shardFile(kind, name, `/api/v1/${rel}`, parsed, undefined, { dataset: { ...DATASET, asset, download: `${RELEASE}/download/${asset}` } });
+    if (!sharded) return false;
+    for (const [f, body] of sharded.files) write(f, JSON.stringify(body));
+    const manifest = JSON.stringify(sharded.manifest, null, 1);
+    write(`shards/${kind}/${name}/manifest.json`, manifest);
+    write(rel, manifest);
+    return true;
+  };
   for (const rel of wholes) {
     const kind = classIndex.has(rel) ? "class" : "feature";
     const name = kind === "class" ? rel.split("/")[0] : rel.replace(/\.json$/, "");
-    const sharded = shardFile(kind, name, `/api/v1/${rel}`, JSON.parse(rf(`${OUT}/${rel}`, "utf8")));
-    if (!sharded) continue;
-    for (const [f, body] of sharded.files) write(f, JSON.stringify(body));
-    write(`shards/${kind}/${name}/manifest.json`, JSON.stringify(sharded.manifest, null, 1));
+    const body = rf(`${OUT}/${rel}`, "utf8");
+    const parsed = JSON.parse(body);
+    if (!Array.isArray(parsed) && !(parsed && Array.isArray(parsed.items))) continue;
+    move(`api/v1/${rel}`, body);
+    shard(kind, name, rel, parsed, "islam-museum-api-bulk.tar.gz");
+  }
+  for (const name of ["nodes", "edges"] as const) {
+    const rel = `graph/${name}.ndjson`;
+    const body = rf(`${OUT}/${rel}`, "utf8");
+    move(`api/v1/${rel}`, body);
+    // The same rows the dump holds, from the graph in memory rather than by parsing 240 MB back.
+    const items = name === "nodes" ? c.nodes.map((n) => compact(n)) : c.edges.filter((e) => !e.inverse);
+    shard("graph", name, rel, items, `islam-museum-${name}.ndjson.gz`);
   }
 }
 

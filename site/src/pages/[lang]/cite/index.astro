@@ -41,8 +41,9 @@ const datasetLd = {
   inLanguage: ["ar", "en", "ur", "fr", "es", "tr", "id"],
   keywords: ["Islamic history", "Islamic civilization", "knowledge graph", "digital humanities", "open data", "digital museum"],
   distribution: [
-    { "@type": "DataDownload", encodingFormat: "application/x-ndjson", contentUrl: "https://api.islam.museum/api/v1/graph/nodes.ndjson", name: "Graph nodes (records and stubs, one JSON object per line)" },
-    { "@type": "DataDownload", encodingFormat: "application/x-ndjson", contentUrl: "https://api.islam.museum/api/v1/graph/edges.ndjson", name: "Graph edges (sourced connections, one JSON object per line)" },
+    // Whole-collection downloads moved from the API to the dataset release in v3.0.0 (docs/engineering/90-api-tightening-analysis.md).
+    { "@type": "DataDownload", encodingFormat: "application/gzip", contentUrl: "https://github.com/amado2k5/islam-museum/releases/latest/download/islam-museum-nodes.ndjson.gz", name: "Graph nodes (records and stubs, one JSON object per line, gzip)" },
+    { "@type": "DataDownload", encodingFormat: "application/gzip", contentUrl: "https://github.com/amado2k5/islam-museum/releases/latest/download/islam-museum-edges.ndjson.gz", name: "Graph edges (sourced connections, one JSON object per line, gzip)" },
     { "@type": "DataDownload", encodingFormat: "application/zip", contentUrl: DOI_URL, name: "Archived dataset snapshot on Zenodo (concept DOI; resolves to the newest version)" },
   ],
   ...a11yLd(lang),
