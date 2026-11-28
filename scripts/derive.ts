@@ -1,6 +1,6 @@
 // Derives view-ready artifacts from the compiled graph: timeline rows, map features (GeoJSON),
 // ego graphs, snapshot-year indexes and on-this-day indexes → .cache/derived/*.json
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { Compiled, Node } from "./build-graph.js";
 import { p, readYaml } from "./lib.js";
@@ -180,7 +180,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   for (const [k, v] of Object.entries(d)) writeFileSync(p(".cache", "derived", `${k}.json`), JSON.stringify(v));
   mkdirSync(p("site", "public"), { recursive: true });
   for (const lang of ["ar", "en", "fr", "tr", "id"] as const) {
-    writeFileSync(p("site", "public", `search-synonyms.${lang}.json`), JSON.stringify(d.synonyms[lang]));   // the whole map, for anyone who wants it
+    // The whole map is not published (API tightening step 3, docs/engineering/90-api-tightening-analysis.md): it goes into
+    // the dataset release's bulk archive (.github/workflows/dataset-release-assets.yml); the search page reads the shards.
+    mkdirSync(p(".cache", "api-bulk"), { recursive: true });
+    rmSync(p("site", "public", `search-synonyms.${lang}.json`), { force: true });
+    writeFileSync(p(".cache", "api-bulk", `search-synonyms.${lang}.json`), JSON.stringify(d.synonyms[lang]));
     for (const [shard, part] of synonymShards(d.synonyms[lang])) writeFileSync(p("site", "public", `search-synonyms.${lang}_${shard}.json`), JSON.stringify(part));   // what the search page loads
   }
   console.log(`derived: ${d.timeline.length} timeline rows, ${d.map.features.length} map features, ${Object.keys(d.ego).length} ego graphs, ${Object.keys(d.related).length} related lists, ${Object.keys(d.synonyms.ar.whole).length} ar + ${Object.keys(d.synonyms.en.whole).length} en + ${Object.keys(d.synonyms.fr.whole).length} fr whole-label variants`);

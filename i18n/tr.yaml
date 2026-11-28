@@ -9434,16 +9434,13 @@ developers:
   ep1: 'Arayüz indeksi: sürüm, yirmi iki tür kayıt ve makine tarafından okunabilir
     formatta lisanslar.'
   ep2: 'Canlı sayılar: kaç plak var ve her kategoride kaç tane var.'
-  ep3: Tüm bir sınıf tek bir JSON dizisinde kayıtlar yapar — yani tüm 10.884 kişi
-    gibi.
+  ep3: 'Bir sınıfın manifesti: kaç kaydı olduğu ve sınırlı parçaları. Sınıfın tam dizini veri kümesinin her sürümünde bulunur.'
   ep4: 'Bir tam kayıt: yedi dilde isimler ve özetler, yapılandırılmış verileri, kaynakları
     ve önceden hesaplanmış ilişkileri.'
   ep0: 'Ön kapı: bu arayüzde bulunan dosya ve klasörler ve OpenAPI formatında açıklandığı
     yer.'
-  ep5: Çizim kayıtları ve kendi iş parçacıkları, her satır için bir JSON nesnesi ({nodeLines}
-    satırı).
-  ep6: Kayıtlar arasındaki her ilişki, her satırda bir tane ({edgeLines}) — ve her
-    ilişki dayandığı kaynakları taşır.
+  ep5: 'Grafın kayıtları ve taslakları için bir manifest (tam dosyada {nodeLines} satır): sınıfa göre parçaları. Tam dosya, islam-museum-nodes.ndjson.gz, veri kümesinin her sürümünde bulunur.'
+  ep6: 'Kayıtlar arasındaki bağlantılar için bir manifest ({edgeLines}, her biri dayandığı kaynaklarla): kaydın sınıfına göre parçaları. Tam dosya, islam-museum-edges.ndjson.gz, veri kümesinin her sürümünde bulunur.'
   ep7: 'Sayfalarınıza gömülebilir modüller: bilgi kartı ve haftalık parça, Arapça,
     İngilizce veya Urduca dillerinde.'
   ep9: 'Bir sınıf dizininin sınırlı parçaları: bir manifest her parçayı adlandırır; parçalar slug''ın ilk harflerine göre ayrılır. Tam dizin olduğu gibi kalır.'
