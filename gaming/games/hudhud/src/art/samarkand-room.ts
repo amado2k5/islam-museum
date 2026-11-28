@@ -222,76 +222,79 @@ function drying(ctx: Ctx, rng: Rng): void {
 }
 
 /** The whole workshop behind the figures and the cards, 2400 by 720 game pixels. */
-export function samarkandWorkshop(scale: number): Painted {
+export function samarkandWorkshop(scale: number, bare = false): Painted {
   const w = SMR_WORLD.width;
   const h = SMR_WORLD.height;
   const floor = SMR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-samarkand-workshop");
 
-  // The wall: limewashed plaster in daylight, a little darker low down.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#f1e4c6"],
-    [0.6, "#e0c99c"],
-    [1, "#c9ab7a"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 200; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.55) ? `rgba(255,250,232,${rng.range(0.04, 0.1)})` : `rgba(110,80,40,${rng.range(0.02, 0.05)})`;
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: limewashed plaster in daylight, a little darker low down.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#f1e4c6"],
+      [0.6, "#e0c99c"],
+      [1, "#c9ab7a"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 200; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.55) ? `rgba(255,250,232,${rng.range(0.04, 0.1)})` : `rgba(110,80,40,${rng.range(0.02, 0.05)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // Roof beams across the top.
+    for (let x = 60; x < w; x += 260) board(ctx, x, 0, 26, 40, "#8a5a30", "#5a3418");
+    board(ctx, 0, 34, w, 12, "#8a5a30", "#5a3418");
+    // A band of star tiles along the wall, as in the other rooms.
+    ctx.fillStyle = "#6b4222";
+    ctx.fillRect(0, 556, w, 54);
+    ctx.fillStyle = PAL.brass;
+    ctx.fillRect(0, 552, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? PAL.ochre : PAL.teal, PAL.cream);
+    // The floor: beaten earth and flags of stone, wet in places by the vat.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#b39066"],
+      [1, "#7a5c3c"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(60,36,16,0.35)";
+    ctx.lineWidth = 1.6;
+    for (const y of [floor + 26, floor + 60]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
+    for (let x = 0; x < w; x += rng.range(90, 170)) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor + 26);
+      ctx.lineTo(x + rng.range(-8, 8), floor + 60);
+      ctx.stroke();
+    }
+    ctx.fillStyle = "rgba(90,130,150,0.18)";
     ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+    ctx.ellipse(SMR_VAT.x + SMR_VAT.w / 2, floor + 16, 120, 10, 0, 0, Math.PI * 2);
     ctx.fill();
-  }
-  // Roof beams across the top.
-  for (let x = 60; x < w; x += 260) board(ctx, x, 0, 26, 40, "#8a5a30", "#5a3418");
-  board(ctx, 0, 34, w, 12, "#8a5a30", "#5a3418");
-  // A band of star tiles along the wall, as in the other rooms.
-  ctx.fillStyle = "#6b4222";
-  ctx.fillRect(0, 556, w, 54);
-  ctx.fillStyle = PAL.brass;
-  ctx.fillRect(0, 552, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? PAL.ochre : PAL.teal, PAL.cream);
-  // The floor: beaten earth and flags of stone, wet in places by the vat.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#b39066"],
-    [1, "#7a5c3c"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(60,36,16,0.35)";
-  ctx.lineWidth = 1.6;
-  for (const y of [floor + 26, floor + 60]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
-  for (let x = 0; x < w; x += rng.range(90, 170)) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor + 26);
-    ctx.lineTo(x + rng.range(-8, 8), floor + 60);
-    ctx.stroke();
-  }
-  ctx.fillStyle = "rgba(90,130,150,0.18)";
-  ctx.beginPath();
-  ctx.ellipse(SMR_VAT.x + SMR_VAT.w / 2, floor + 16, 120, 10, 0, 0, Math.PI * 2);
-  ctx.fill();
 
-  // The window, and the light it lets fall across the wall and the floor.
-  const o = SMR_WINDOW;
-  windowOf(ctx, rng, o);
-  ctx.fillStyle = "rgba(255,246,220,0.16)";
-  ctx.beginPath();
-  ctx.moveTo(o.x, o.y + o.h);
-  ctx.lineTo(o.x + o.w, o.y + o.h);
-  ctx.lineTo(o.x + o.w + 160, floor + 60);
-  ctx.lineTo(o.x + 110, floor + 60);
-  ctx.closePath();
-  ctx.fill();
+    // The window, and the light it lets fall across the wall and the floor.
+    const o = SMR_WINDOW;
+    windowOf(ctx, rng, o);
+    ctx.fillStyle = "rgba(255,246,220,0.16)";
+    ctx.beginPath();
+    ctx.moveTo(o.x, o.y + o.h);
+    ctx.lineTo(o.x + o.w, o.y + o.h);
+    ctx.lineTo(o.x + o.w + 160, floor + 60);
+    ctx.lineTo(o.x + 110, floor + 60);
+    ctx.closePath();
+    ctx.fill();
 
+  }
   // The tall rack: its top and its two shelves are perches; the spare mould is placed on its top by the scene.
   const r = SMR_RACK;
   ctx.fillStyle = linear(ctx, r.x, 0, r.x + r.w, 0, [

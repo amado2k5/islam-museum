@@ -50,130 +50,133 @@ const ARCH_TOP = 150;
 const LOW_WALL = 548;
 
 /** The whole court behind the figures and the pieces, 2400 by 720 game pixels. */
-export function alhambraCourt(scale: number): Painted {
+export function alhambraCourt(scale: number, bare = false): Painted {
   const w = AHR_WORLD.width;
   const h = AHR_WORLD.height;
   const floor = AHR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-alhambra-court");
 
-  // The evening sky, seen over the arcade and through its arches: deep blue high up, a warm glow low down.
-  const sky = linear(ctx, 0, 0, 0, LOW_WALL, [
-    [0, "#1c2a5a"],
-    [0.45, "#5a3f74"],
-    [0.8, "#d9774a"],
-    [1, "#f2b96a"],
-  ]);
-  ctx.fillStyle = sky;
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 40; i++) {
-    ctx.fillStyle = `rgba(255,246,214,${rng.range(0.35, 0.8)})`;
-    ctx.beginPath();
-    ctx.arc(rng.range(0, w), rng.range(4, 60), rng.range(0.8, 1.8), 0, Math.PI * 2);
-    ctx.fill();
-  }
-
-  // The arcade: a plain plastered wall from the cornice down, with round arches open to the sky and the garden.
-  const wallTop = 70;
-  ctx.save();
-  ctx.beginPath();
-  ctx.rect(0, wallTop, w, LOW_WALL - wallTop);
-  for (const a of ARCHES) {
-    // Each opening, cut out of the wall (drawn the other way round, so that it is a hole).
-    ctx.moveTo(a.x, LOW_WALL);
-    ctx.lineTo(a.x + a.w, LOW_WALL);
-    ctx.lineTo(a.x + a.w, ARCH_TOP + a.w / 2);
-    ctx.arc(a.x + a.w / 2, ARCH_TOP + a.w / 2, a.w / 2, 0, Math.PI, true);
-    ctx.closePath();
-  }
-  ctx.fillStyle = linear(ctx, 0, wallTop, 0, LOW_WALL, [
-    [0, "#b98a68"],
-    [0.6, "#a7785a"],
-    [1, "#8e6448"],
-  ]);
-  ctx.fill("evenodd");
-  ctx.restore();
-  // Dark garden shapes through the arches: plain round trees and a low hedge line, no particular plant.
-  for (const a of ARCHES) {
-    ctx.save();
-    ctx.beginPath();
-    ctx.moveTo(a.x, LOW_WALL);
-    ctx.lineTo(a.x, ARCH_TOP + a.w / 2);
-    ctx.arc(a.x + a.w / 2, ARCH_TOP + a.w / 2, a.w / 2, Math.PI, 0);
-    ctx.lineTo(a.x + a.w, LOW_WALL);
-    ctx.closePath();
-    ctx.clip();
-    ctx.fillStyle = "rgba(20,40,46,0.92)";
-    for (let k = 0; k < 3; k++) {
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The evening sky, seen over the arcade and through its arches: deep blue high up, a warm glow low down.
+    const sky = linear(ctx, 0, 0, 0, LOW_WALL, [
+      [0, "#1c2a5a"],
+      [0.45, "#5a3f74"],
+      [0.8, "#d9774a"],
+      [1, "#f2b96a"],
+    ]);
+    ctx.fillStyle = sky;
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 40; i++) {
+      ctx.fillStyle = `rgba(255,246,214,${rng.range(0.35, 0.8)})`;
       ctx.beginPath();
-      ctx.arc(a.x + rng.range(10, a.w - 10), rng.range(380, 450), rng.range(34, 52), 0, Math.PI * 2);
+      ctx.arc(rng.range(0, w), rng.range(4, 60), rng.range(0.8, 1.8), 0, Math.PI * 2);
       ctx.fill();
     }
-    ctx.fillRect(a.x, 450, a.w, LOW_WALL - 450);
-    ctx.restore();
-    // The arch's plain edge.
-    ctx.beginPath();
-    ctx.moveTo(a.x, LOW_WALL);
-    ctx.lineTo(a.x, ARCH_TOP + a.w / 2);
-    ctx.arc(a.x + a.w / 2, ARCH_TOP + a.w / 2, a.w / 2, Math.PI, 0);
-    ctx.lineTo(a.x + a.w, LOW_WALL);
-    ctx.strokeStyle = "#5a3a26";
-    ctx.lineWidth = 3;
-    ctx.stroke();
-  }
-  // Soft patches on the plaster, warm where the last light falls.
-  for (let i = 0; i < 160; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(wallTop, LOW_WALL);
-    const r = rng.range(14, 60);
-    ctx.fillStyle = rng.chance(0.55) ? `rgba(255,214,160,${rng.range(0.03, 0.08)})` : `rgba(60,30,20,${rng.range(0.03, 0.06)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // The plain cornice along the top of the wall.
-  slab(ctx, 0, wallTop - 14, w, 16, "#d6b48c", "#9a7454");
 
-  // The low wall along the foot of the arches, with a plain coping.
-  slab(ctx, 0, LOW_WALL, w, floor - LOW_WALL, "#c49a74", "#8a6446");
-  slab(ctx, 0, LOW_WALL - 8, w, 10, "#e0c49c", "#b08a66");
-  // Two plain clay pots with round shrubs on the low wall's coping.
-  for (const x of [360, 2060]) {
-    blob(ctx, [
-      [x - 26, LOW_WALL - 8],
-      [x + 26, LOW_WALL - 8],
-      [x + 18, LOW_WALL - 52],
-      [x - 18, LOW_WALL - 52],
-    ]);
-    fillStroke(ctx, PAL.terracotta, INK, 2);
-    for (const [dx, dy, r] of [[-14, -66, 20], [10, -72, 22], [0, -88, 18]] as const) {
-      ctx.beginPath();
-      ctx.arc(x + dx, LOW_WALL + dy, r, 0, Math.PI * 2);
-      fillStroke(ctx, "#2f6a4a", INK, 1.6);
+    // The arcade: a plain plastered wall from the cornice down, with round arches open to the sky and the garden.
+    const wallTop = 70;
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(0, wallTop, w, LOW_WALL - wallTop);
+    for (const a of ARCHES) {
+      // Each opening, cut out of the wall (drawn the other way round, so that it is a hole).
+      ctx.moveTo(a.x, LOW_WALL);
+      ctx.lineTo(a.x + a.w, LOW_WALL);
+      ctx.lineTo(a.x + a.w, ARCH_TOP + a.w / 2);
+      ctx.arc(a.x + a.w / 2, ARCH_TOP + a.w / 2, a.w / 2, 0, Math.PI, true);
+      ctx.closePath();
     }
-  }
+    ctx.fillStyle = linear(ctx, 0, wallTop, 0, LOW_WALL, [
+      [0, "#b98a68"],
+      [0.6, "#a7785a"],
+      [1, "#8e6448"],
+    ]);
+    ctx.fill("evenodd");
+    ctx.restore();
+    // Dark garden shapes through the arches: plain round trees and a low hedge line, no particular plant.
+    for (const a of ARCHES) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(a.x, LOW_WALL);
+      ctx.lineTo(a.x, ARCH_TOP + a.w / 2);
+      ctx.arc(a.x + a.w / 2, ARCH_TOP + a.w / 2, a.w / 2, Math.PI, 0);
+      ctx.lineTo(a.x + a.w, LOW_WALL);
+      ctx.closePath();
+      ctx.clip();
+      ctx.fillStyle = "rgba(20,40,46,0.92)";
+      for (let k = 0; k < 3; k++) {
+        ctx.beginPath();
+        ctx.arc(a.x + rng.range(10, a.w - 10), rng.range(380, 450), rng.range(34, 52), 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.fillRect(a.x, 450, a.w, LOW_WALL - 450);
+      ctx.restore();
+      // The arch's plain edge.
+      ctx.beginPath();
+      ctx.moveTo(a.x, LOW_WALL);
+      ctx.lineTo(a.x, ARCH_TOP + a.w / 2);
+      ctx.arc(a.x + a.w / 2, ARCH_TOP + a.w / 2, a.w / 2, Math.PI, 0);
+      ctx.lineTo(a.x + a.w, LOW_WALL);
+      ctx.strokeStyle = "#5a3a26";
+      ctx.lineWidth = 3;
+      ctx.stroke();
+    }
+    // Soft patches on the plaster, warm where the last light falls.
+    for (let i = 0; i < 160; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(wallTop, LOW_WALL);
+      const r = rng.range(14, 60);
+      ctx.fillStyle = rng.chance(0.55) ? `rgba(255,214,160,${rng.range(0.03, 0.08)})` : `rgba(60,30,20,${rng.range(0.03, 0.06)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // The plain cornice along the top of the wall.
+    slab(ctx, 0, wallTop - 14, w, 16, "#d6b48c", "#9a7454");
 
-  // The floor: plain paving slabs in the evening light, lines running away from the middle.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#cdb48e"],
-    [1, "#8c7456"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(80,56,34,0.42)";
-  ctx.lineWidth = 1.6;
-  for (let x = -300; x < w + 300; x += 110) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor);
-    ctx.lineTo(x + (x - AHR_PANEL.cx) * 0.3, h);
-    ctx.stroke();
-  }
-  for (const y of [floor + 32, floor + 72]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
+    // The low wall along the foot of the arches, with a plain coping.
+    slab(ctx, 0, LOW_WALL, w, floor - LOW_WALL, "#c49a74", "#8a6446");
+    slab(ctx, 0, LOW_WALL - 8, w, 10, "#e0c49c", "#b08a66");
+    // Two plain clay pots with round shrubs on the low wall's coping.
+    for (const x of [360, 2060]) {
+      blob(ctx, [
+        [x - 26, LOW_WALL - 8],
+        [x + 26, LOW_WALL - 8],
+        [x + 18, LOW_WALL - 52],
+        [x - 18, LOW_WALL - 52],
+      ]);
+      fillStroke(ctx, PAL.terracotta, INK, 2);
+      for (const [dx, dy, r] of [[-14, -66, 20], [10, -72, 22], [0, -88, 18]] as const) {
+        ctx.beginPath();
+        ctx.arc(x + dx, LOW_WALL + dy, r, 0, Math.PI * 2);
+        fillStroke(ctx, "#2f6a4a", INK, 1.6);
+      }
+    }
 
+    // The floor: plain paving slabs in the evening light, lines running away from the middle.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#cdb48e"],
+      [1, "#8c7456"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(80,56,34,0.42)";
+    ctx.lineWidth = 1.6;
+    for (let x = -300; x < w + 300; x += 110) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor);
+      ctx.lineTo(x + (x - AHR_PANEL.cx) * 0.3, h);
+      ctx.stroke();
+    }
+    for (const y of [floor + 32, floor + 72]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
+
+  }
   // The great stone panel, seen at an angle: the piers that hold up its back first, then its sloping face, its front edge,
   // and the ledges along its rows.
   const P = AHR_PANEL;

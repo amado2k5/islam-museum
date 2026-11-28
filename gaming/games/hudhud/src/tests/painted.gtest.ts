@@ -1,6 +1,6 @@
 // The painted art's choices (art/painted.ts): which frame the bird and the explorer show, which look each explorer
 // choice gives, which files a room asks for, and how a painted object fits a drawn one's frame.
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { BIRD_FEET, BIRD_FLY, ROOM_ART, birdFrame, fitProp, keeperFrame, keeperLook, roomFiles } from "../art/painted";
 
@@ -58,7 +58,7 @@ describe("the painted rooms", () => {
   it("asks for the bird, the explorer and the room's own files, and every one is in the art manifest", () => {
     const manifest = JSON.parse(readFileSync(new URL("../../../../art/manifest.json", import.meta.url), "utf8")) as { assets: { id: string; files: { path: string }[] }[] };
     const art = new Set(manifest.assets.find((a) => a.id === "hudhud/art")!.files.map((f) => f.path));
-    for (const scene of [...Object.keys(ROOM_ART), "kindi"]) {
+    for (const scene of [...Object.keys(ROOM_ART), "no-such-room"]) {
       const files = roomFiles(scene, { kind: 0, skin: 0, outfit: 1, hair: 0 });
       for (const url of Object.values(files)) {
         const path = url.slice(url.indexOf("hudhud/"));
@@ -68,6 +68,24 @@ describe("the painted rooms", () => {
       expect("pa:door-closed" in files).toBe(!!room);
       expect("pa:background-far" in files).toBe(!!room?.backdrop);
       expect("pa:background-mid" in files).toBe(!!room?.mid);
+    }
+  });
+  it("gives every room of the journey its painted art, under the scene's own key", () => {
+    const keys = readdirSync(new URL("../scenes/", import.meta.url))
+      .map((f) => /super\("([a-z]+)"/.exec(readFileSync(new URL(`../scenes/${f}`, import.meta.url), "utf8"))?.[1])
+      .filter((k): k is string => !!k);
+    expect(keys.length).toBe(13);
+    expect(Object.keys(ROOM_ART).sort()).toEqual([...keys].sort());
+  });
+  it("gives the talk painted faces: the bird's, the explorer's, and the figure's where one has come", () => {
+    const files = roomFiles("jazari", { kind: 1, skin: 0, outfit: 0, hair: 0 });
+    expect(Object.keys(files).filter((k) => k.startsWith("pa:face:")).sort()).toEqual(["pa:face:apprentice", "pa:face:hudhud", "pa:face:jazari", "pa:face:keeper"]);
+    expect(files["pa:face:keeper"]).toMatch(/keeper\/c-portrait\.webp$/);
+  });
+  it("puts each painted face on a speaker the room really has", () => {
+    for (const [scene, room] of Object.entries(ROOM_ART)) {
+      const code = readFileSync(new URL(`../scenes/${scene}.ts`, import.meta.url), "utf8");
+      for (const speaker of Object.keys(room.faces ?? {})) expect(code.includes(`urls.${speaker} = portrait(`), `${scene}: ${speaker}`).toBe(true);
     }
   });
   it("fits a painted object inside the drawn one's frame, standing on its bottom edge", () => {

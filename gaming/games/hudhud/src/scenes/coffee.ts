@@ -6,7 +6,7 @@
 // sim/sortroom.ts (the shared sorting room) and sim/sort.ts (the quest's rules). Nothing here writes text.
 import { archivist as paintArchivist, cardChild as paintChild, portrait } from "../art/cast";
 import { bellArt, boxArt, cardArt, coffeeRoom, focusArt, signArt } from "../art/coffee-room";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { CQR_APPROACH, CQR_BELL, CQR_CARD, CQR_LAYOUT, CQR_START, CQR_WINDOW, CQR_WORLD, boxSpot, cqrMarkers, cqrThings, type CqrThing } from "../content/coffee-room";
 import { HELPER, SCHOLAR } from "../content/people";
@@ -56,6 +56,10 @@ export class CoffeeScene extends RoomScene<SortSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "coffee-room", paint: () => coffeeRoom(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const s = this.host.state();

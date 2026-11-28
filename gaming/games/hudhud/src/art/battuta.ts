@@ -91,111 +91,114 @@ function bag(ctx: Ctx, x: number, y: number, w: number, h: number, colour: strin
 }
 
 /** The whole inn behind the ring, the figures and the door, 2400 by 720 game pixels. */
-export function battutaRoom(scale: number): Painted {
+export function battutaRoom(scale: number, bare = false): Painted {
   const w = IBR_WORLD.width;
   const h = IBR_WORLD.height;
   const floor = IBR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-battuta-room");
 
-  // The wall: warm lime plaster in the evening light, darker near the ceiling.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#6a4a3a"],
-    [0.3, "#b8875a"],
-    [1, "#d9b583"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 160; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.5) ? `rgba(255,236,200,${rng.range(0.03, 0.08)})` : `rgba(80,48,24,${rng.range(0.03, 0.07)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // The ceiling's beams.
-  board(ctx, 0, 0, w, 26, "#5a3418", PAL.woodDark);
-  for (let x = 60; x < w; x += 180) {
-    ctx.fillStyle = "rgba(42,26,18,0.5)";
-    ctx.fillRect(x, 26, 22, 10);
-  }
-
-  // The arcade: plain round arches along the back wall, each opening onto the evening sky over the courtyard.
-  const a = IBR_ARCHES;
-  for (let x = a.first; x + a.w < w - 300; x += a.step) {
-    const arch = () => {
-      ctx.beginPath();
-      ctx.moveTo(x, floor);
-      ctx.lineTo(x, a.spring);
-      ctx.arc(x + a.w / 2, a.spring, a.w / 2, Math.PI, 0);
-      ctx.lineTo(x + a.w, floor);
-      ctx.closePath();
-    };
-    ctx.save();
-    arch();
-    ctx.fillStyle = linear(ctx, 0, a.top, 0, floor, [
-      [0, "#2b3f6b"],
-      [0.45, "#c2643a"],
-      [0.7, "#e8a65a"],
-      [1, "#7a5432"],
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: warm lime plaster in the evening light, darker near the ceiling.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#6a4a3a"],
+      [0.3, "#b8875a"],
+      [1, "#d9b583"],
     ]);
-    ctx.fill();
-    ctx.clip();
-    // A few early stars, and the courtyard's far wall low in the opening.
-    for (let s = 0; s < 4; s++) {
-      ctx.fillStyle = "rgba(255,240,200,0.8)";
-      circle(ctx, x + rng.range(20, a.w - 20), rng.range(a.top + 10, a.spring + 20), rng.range(1.2, 2.2));
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 160; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.5) ? `rgba(255,236,200,${rng.range(0.03, 0.08)})` : `rgba(80,48,24,${rng.range(0.03, 0.07)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
       ctx.fill();
     }
-    ctx.fillStyle = "rgba(90,58,30,0.85)";
-    ctx.fillRect(x, floor - 120, a.w, 120);
-    ctx.restore();
-    ctx.lineWidth = 16;
-    ctx.strokeStyle = "#c9a06a";
-    arch();
-    ctx.stroke();
-    ctx.lineWidth = 2.5;
-    ctx.strokeStyle = INK;
-    arch();
-    ctx.stroke();
-  }
-  // A plain band low on the wall: two stripes and a row of small diamonds, no writing.
-  ctx.fillStyle = "#8a5a3a";
-  ctx.fillRect(0, 570, w, 40);
-  ctx.fillStyle = PAL.cream;
-  ctx.fillRect(0, 566, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 25; x < w; x += 50) {
-    ctx.beginPath();
-    ctx.moveTo(x, 578);
-    ctx.lineTo(x + 10, 590);
-    ctx.lineTo(x, 602);
-    ctx.lineTo(x - 10, 590);
-    ctx.closePath();
-    fillStroke(ctx, x % 100 === 25 ? PAL.teal : PAL.ochre, null);
-  }
-  // The floor: beaten earth and worn flagstones.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#a8835a"],
-    [1, "#6a4a2e"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(60,36,16,0.35)";
-  ctx.lineWidth = 1.6;
-  for (const y of [floor + 32, floor + 68]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
-  for (let x = 0; x < w; x += 90) {
-    ctx.beginPath();
-    ctx.moveTo(x + rng.range(-8, 8), floor);
-    ctx.lineTo(x - 14, h);
-    ctx.stroke();
-  }
+    // The ceiling's beams.
+    board(ctx, 0, 0, w, 26, "#5a3418", PAL.woodDark);
+    for (let x = 60; x < w; x += 180) {
+      ctx.fillStyle = "rgba(42,26,18,0.5)";
+      ctx.fillRect(x, 26, 22, 10);
+    }
 
+    // The arcade: plain round arches along the back wall, each opening onto the evening sky over the courtyard.
+    const a = IBR_ARCHES;
+    for (let x = a.first; x + a.w < w - 300; x += a.step) {
+      const arch = () => {
+        ctx.beginPath();
+        ctx.moveTo(x, floor);
+        ctx.lineTo(x, a.spring);
+        ctx.arc(x + a.w / 2, a.spring, a.w / 2, Math.PI, 0);
+        ctx.lineTo(x + a.w, floor);
+        ctx.closePath();
+      };
+      ctx.save();
+      arch();
+      ctx.fillStyle = linear(ctx, 0, a.top, 0, floor, [
+        [0, "#2b3f6b"],
+        [0.45, "#c2643a"],
+        [0.7, "#e8a65a"],
+        [1, "#7a5432"],
+      ]);
+      ctx.fill();
+      ctx.clip();
+      // A few early stars, and the courtyard's far wall low in the opening.
+      for (let s = 0; s < 4; s++) {
+        ctx.fillStyle = "rgba(255,240,200,0.8)";
+        circle(ctx, x + rng.range(20, a.w - 20), rng.range(a.top + 10, a.spring + 20), rng.range(1.2, 2.2));
+        ctx.fill();
+      }
+      ctx.fillStyle = "rgba(90,58,30,0.85)";
+      ctx.fillRect(x, floor - 120, a.w, 120);
+      ctx.restore();
+      ctx.lineWidth = 16;
+      ctx.strokeStyle = "#c9a06a";
+      arch();
+      ctx.stroke();
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = INK;
+      arch();
+      ctx.stroke();
+    }
+    // A plain band low on the wall: two stripes and a row of small diamonds, no writing.
+    ctx.fillStyle = "#8a5a3a";
+    ctx.fillRect(0, 570, w, 40);
+    ctx.fillStyle = PAL.cream;
+    ctx.fillRect(0, 566, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 25; x < w; x += 50) {
+      ctx.beginPath();
+      ctx.moveTo(x, 578);
+      ctx.lineTo(x + 10, 590);
+      ctx.lineTo(x, 602);
+      ctx.lineTo(x - 10, 590);
+      ctx.closePath();
+      fillStroke(ctx, x % 100 === 25 ? PAL.teal : PAL.ochre, null);
+    }
+    // The floor: beaten earth and worn flagstones.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#a8835a"],
+      [1, "#6a4a2e"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(60,36,16,0.35)";
+    ctx.lineWidth = 1.6;
+    for (const y of [floor + 32, floor + 68]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
+    for (let x = 0; x < w; x += 90) {
+      ctx.beginPath();
+      ctx.moveTo(x + rng.range(-8, 8), floor);
+      ctx.lineTo(x - 14, h);
+      ctx.stroke();
+    }
+
+  }
   // Saddlebags and rolled carpets along the wall near where the bird comes in.
   const b = IBR_BAGS;
   carpetRoll(ctx, b.x, floor, 150, 18, "#9a3a2e");
