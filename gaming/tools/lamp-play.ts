@@ -74,7 +74,7 @@ for (const scheme of ["light", "dark"] as const) for (const view of [{ name: "ph
   };
   try {
     await page.goto(`${base}/lamp/?lang=${lang}`);
-    await page.waitForFunction("Boolean(window.__DAILY__)", null, { timeout: 30_000 });
+    await page.waitForFunction(() => Boolean((window as unknown as { __DAILY__?: unknown }).__DAILY__), null, { timeout: 30_000 });
     const dir = await page.evaluate("document.documentElement.dir");
     if (dir !== (lang === "ar" || lang === "ur" ? "rtl" : "ltr")) problems.push(`${tag}: direction ${dir}`);
     await look();
@@ -120,7 +120,7 @@ for (const scheme of ["light", "dark"] as const) for (const view of [{ name: "ph
     if (wide) problems.push(`${tag}: the page scrolls sideways`);
     if (shots && view.name === "phone" && (lang === "ar" || lang === "en" || lang === "ur")) await page.screenshot({ path: `${shots}/lamp-${lang}-${view.name}-${scheme}-end.png`, fullPage: true });
     await page.reload();
-    await page.waitForFunction("Boolean(window.__DAILY__)", null, { timeout: 30_000 });
+    await page.waitForFunction(() => Boolean((window as unknown as { __DAILY__?: unknown }).__DAILY__), null, { timeout: 30_000 });
     const kept = (await page.evaluate(`document.querySelectorAll("#satchel-h + ul a[href]").length`)) as number;
     if (kept !== DESTINATIONS.length) problems.push(`${tag}: ${kept} cards after a reload`);
     if (errors.length) problems.push(`${tag}: ${errors.join(" | ")}`);

@@ -18,7 +18,9 @@ export const el = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<
   const node = document.createElement(tag);
   for (const [k, v] of Object.entries(props)) {
     if (k === "class") node.className = String(v);
-    else if (k.startsWith("aria-") || k.startsWith("data-") || k === "role" || k === "dir" || k === "lang") node.setAttribute(k, String(v));
+    // "for" is an attribute, not a property (the property is htmlFor): set as a property it linked no label to its
+    // control, so the Lamp's time dial had no name for a screen reader (found by the axe scan, 28 November 2026).
+    else if (k.startsWith("aria-") || k.startsWith("data-") || k === "role" || k === "dir" || k === "lang" || k === "for") node.setAttribute(k, String(v));
     else (node as unknown as Record<string, unknown>)[k] = v;
   }
   for (const c of children) if (c !== null && c !== false) node.append(c);

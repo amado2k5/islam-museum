@@ -60,7 +60,7 @@ for (const scheme of ["light", "dark"] as const) for (const view of [{ name: "ph
     page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
     try {
       await page.goto(`${base}/lantern/?lang=${lang}&date=${DATE}`);
-      await page.waitForFunction("Boolean(window.__DAILY__)", null, { timeout: 30_000 });
+      await page.waitForFunction(() => Boolean((window as unknown as { __DAILY__?: unknown }).__DAILY__), null, { timeout: 30_000 });
       const dir = await page.evaluate("document.documentElement.dir");
       if (dir !== (lang === "ar" || lang === "ur" ? "rtl" : "ltr")) problems.push(`${tag}: direction ${dir}`);
       const plan = ending === "lit" ? keyAlphabet.filter((c) => inName.has(c)) : keyAlphabet.filter((c) => !inName.has(c)).slice(0, LANTERN_DROPS);
@@ -87,7 +87,7 @@ for (const scheme of ["light", "dark"] as const) for (const view of [{ name: "ph
       if (c.worst < 4.5) problems.push(`${tag}: contrast ${c.worst} at ${c.where}`);
       if (shots && (lang === "ar" || lang === "en" || lang === "ur") && view.name === "phone") await page.screenshot({ path: `${shots}/lantern-${lang}-${view.name}-${scheme}-${ending}.png`, fullPage: true });
       await page.reload();
-      await page.waitForFunction("Boolean(window.__DAILY__)", null, { timeout: 30_000 });
+      await page.waitForFunction(() => Boolean((window as unknown as { __DAILY__?: unknown }).__DAILY__), null, { timeout: 30_000 });
       if (!(await page.$("#main .card h2"))) problems.push(`${tag}: the finished day was not kept after a reload`);
       if (errors.length) problems.push(`${tag}: ${errors.join(" | ")}`);
       runs.push({ tag, head: res.head, guesses: plan.length, lostFocus, contrast: c.worst });

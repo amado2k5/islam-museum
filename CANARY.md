@@ -14,6 +14,8 @@ open a new block on top with the new version and today's date.
 ---
 
 ## v3.0.0 — 2026-11-28
+### Fixed
+- **The Lamp of the Ages' time dial now has its name for screen readers.** The daily games' shared element helper set a label's `for` as a JavaScript property, which does nothing, so the dial's "Time dial" label was never linked to it, and a screen reader announced an unnamed slider. Found by an automated accessibility scan (axe, run by GitHub Copilot on this machine's local host). The games' own checks now also wait without evaluating text as code, which the games' security policy forbids, and the daily-games check expects the prototype label only on games still marked prototype.
 ### Breaking
 - **No API address returns the whole collection any more; full downloads move to the dataset releases.** This change is submission-impacting (DPGA, UNESCO), and the lines it makes untrue are listed in `docs/engineering/90-api-tightening-analysis.md` section 10. Each browser's whole file (such as `/api/v1/ansab.json`, which was 60 MB), each class index (`/api/v1/<class>/index.json`) and the two whole-graph files (`/api/v1/graph/nodes.ndjson`, 240 MB, and `edges.ndjson`) now answer, at the same address, with a small manifest. The manifest gives the total and lists bounded parts of at most about 5 MB (under `/api/v1/shards/`), with a link to the full file on the dataset release.
   - **The graph paths' format changed:** the two graph paths now return JSON, not one record per line.
