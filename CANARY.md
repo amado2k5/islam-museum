@@ -14,6 +14,14 @@ open a new block on top with the new version and today's date.
 ---
 
 ## v3.0.0 — 2026-11-28
+### Changed
+- **Three of the daily games have painted decorations.** They are AI-made, and each shows only once it has loaded, so the games look as before until the media is uploaded. None of them sits behind text a player must read.
+  - **Five Questions:** a gold or green flourish under each answer, an emblem on the summary card, and a faint pattern on the page in light mode.
+  - **The Thread of Time:** each event carries its own bead, a different colour and shape, which moves with it.
+  - **The Lantern:** a painted lantern above the oil, lit while oil remains and dimmed when it runs out, and the hidden name in a card framed by a night garden.
+
+  56 whole games for each, played with the art in place on this machine's local host, with no problem. The 15 files (290 KB) are recorded as `daily/decorations` and staged for the founder's media upload.
+
 ### Fixed
 - **The Lamp of the Ages' time dial now has its name for screen readers.** The daily games' shared element helper set a label's `for` as a JavaScript property, which does nothing, so the dial's "Time dial" label was never linked to it, and a screen reader announced an unnamed slider. Found by an automated accessibility scan (axe, run by GitHub Copilot on this machine's local host). The games' own checks now also wait without evaluating text as code, which the games' security policy forbids, and the daily-games check expects the prototype label only on games still marked prototype.
 ### Breaking
