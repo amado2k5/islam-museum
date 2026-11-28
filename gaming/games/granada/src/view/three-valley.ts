@@ -2146,46 +2146,38 @@ export class ValleyRenderer {
   }
 
   /** Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1. */
-  debug(): { buildings: Array<{ name: string; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number }>; lod: { active: boolean; lod0Visible: number; lod0Hidden: number; lod1Visible: number; lod1Hidden: number } } | null {
+  debug(): { buildings: Array<{ name: string; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; groundY: number }>; lod: { active: boolean; lod0Visible: number; lod0Hidden: number; lod1Visible: number; lod1Hidden: number }; shadows: { enabled: boolean; sunCasts: boolean; mapSize: [number, number] | null } } | null {
     const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
     const hasDebug = new URLSearchParams(location.search).has("debug");
     if (!isLocal || !hasDebug) return null;
 
-    const buildings: Array<{ name: string; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number }> = [];
+    const buildings: Array<{ name: string; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; groundY: number }> = [];
 
-    // Collect houses (authored buildings)
-    this.houses.forEach((meshes, i) => {
+    const pushBox = (name: string, meshes: THREE.Object3D[]) => {
+      const box = new THREE.Box3();
+      let pos: THREE.Vector3 | null = null;
       for (const mesh of meshes) {
-        const box = new THREE.Box3().setFromObject(mesh);
-        const pos = mesh.position;
-        buildings.push({
-          name: `house-${i}`,
-          position: [pos.x, pos.y, pos.z],
-          boundingBox: {
-            min: [box.min.x, box.min.y, box.min.z],
-            max: [box.max.x, box.max.y, box.max.z],
-          },
-          baseHeight: box.min.y,
-        });
+        box.union(new THREE.Box3().setFromObject(mesh));
+        if (!pos) pos = mesh.getWorldPosition(new THREE.Vector3());
       }
-    });
+      if (!pos || box.isEmpty()) return;
+      buildings.push({
+        name,
+        position: [pos.x, pos.y, pos.z],
+        boundingBox: {
+          min: [box.min.x, box.min.y, box.min.z],
+          max: [box.max.x, box.max.y, box.max.z],
+        },
+        baseHeight: box.min.y,
+        groundY: heightAt(pos.x, pos.z, this.options.seed),
+      });
+    };
+
+    // Collect houses (authored buildings): one entry per house, its parts' boxes joined.
+    this.houses.forEach((meshes, i) => pushBox(`house-${i}`, meshes));
 
     // Collect placed meshes (buildings placed during play)
-    for (const [id, meshes] of this.placedMeshes) {
-      for (const mesh of meshes) {
-        const box = new THREE.Box3().setFromObject(mesh);
-        const pos = mesh.position;
-        buildings.push({
-          name: `placed-${id}`,
-          position: [pos.x, pos.y, pos.z],
-          boundingBox: {
-            min: [box.min.x, box.min.y, box.min.z],
-            max: [box.max.x, box.max.y, box.max.z],
-          },
-          baseHeight: box.min.y,
-        });
-      }
-    }
+    for (const [id, meshes] of this.placedMeshes) pushBox(`placed-${id}`, meshes);
 
     // Town kit LOD state: how many instanced clusters stand in each making right now.
     const lod = { active: this.townLodActive, lod0Visible: 0, lod0Hidden: 0, lod1Visible: 0, lod1Hidden: 0 };
@@ -2197,7 +2189,9 @@ export class ValleyRenderer {
       else lod.lod0Hidden++;
     }
 
-    return { buildings, lod };
+    const shadows = { enabled: this.renderer.shadowMap.enabled, sunCasts: this.sun?.castShadow ?? false, mapSize: this.sun ? [this.sun.shadow.mapSize.x, this.sun.shadow.mapSize.y] as [number, number] : null };
+
+    return { buildings, lod, shadows };
   }
 
   dispose(): void {
