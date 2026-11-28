@@ -16,6 +16,7 @@ import { YEAR_KEY, clearSave, readAside, readSave, restoreAside, setAside, write
 import { probeWebGPU } from "@im/kernel/capability";
 import { installCounters } from "@im/kernel/counters";
 import type { ValleyLook } from "../view/three-valley";
+import { MODELS_BASE } from "../view/models";
 import { drawMap, setMapGhost } from "./map";
 import { drawRegion, regionView, type RegionLayer, type RegionView } from "./region";
 import type { Stage } from "./stage";
@@ -1170,9 +1171,22 @@ async function main(): Promise<void> {
   };
   const museumLink = (id: string) => h("a", { href: `${MUSEUM}/${lang}/${id}/`, target: "_blank", rel: "noopener" }, label(id));
 
+  /** The painted title picture (AI-made, draft), from the games' media beside the models. It shows only once it has
+   * loaded, so a host without the file keeps the brief exactly as it was, with no empty box and no error. */
+  function titleArt(): HTMLElement {
+    const art = h("div", { class: "brief-title-art", "aria-hidden": "true" });
+    art.hidden = true;
+    const url = `${MODELS_BASE}granada/title.webp`;
+    const img = new Image();
+    img.onload = () => { art.style.backgroundImage = `url("${url}")`; art.hidden = false; };
+    img.src = url;
+    return art;
+  }
+
   function showBrief(): void {
     const d = dialog(
       "brief",
+      titleArt(),
       h("p", { class: "kicker" }, t("subtitle")),
       h("h2", {}, t(titleKey())),
       h("p", {}, t(briefKey())),
