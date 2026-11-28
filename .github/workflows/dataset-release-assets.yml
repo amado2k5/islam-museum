@@ -43,20 +43,17 @@ jobs:
           npm run derive
           npm run api
       - name: Pack the assets
+        # Since step 3 the API serves manifests; the whole files are kept by the exporter in .cache/api-bulk/
+        # (scripts/export-api.ts exportShards, scripts/derive.ts for the synonym maps) and never published.
         run: |
           set -euo pipefail
-          A=site/public/api/v1
+          B=.cache/api-bulk
           mkdir -p release-assets
-          gzip -9 -c "$A/graph/nodes.ndjson" > release-assets/islam-museum-nodes.ndjson.gz
-          gzip -9 -c "$A/graph/edges.ndjson" > release-assets/islam-museum-edges.ndjson.gz
-          # Class indexes, whole-feature files (every top-level JSON but the API's own index and description) and the
-          # whole synonym maps (not the 256 search shards).
-          (cd site/public && {
-            ls api/v1/*/index.json
-            ls api/v1/*.json | grep -v -e '^api/v1/index.json$' -e '^api/v1/openapi.json$'
-            ls search-synonyms.*.json | grep -v '_'
-          } > ../../release-assets/bulk-list.txt)
-          tar -czf release-assets/islam-museum-api-bulk.tar.gz -C site/public -T release-assets/bulk-list.txt
+          gzip -9 -c "$B/api/v1/graph/nodes.ndjson" > release-assets/islam-museum-nodes.ndjson.gz
+          gzip -9 -c "$B/api/v1/graph/edges.ndjson" > release-assets/islam-museum-edges.ndjson.gz
+          # Class indexes, whole-feature files and the whole synonym maps.
+          (cd "$B" && { ls api/v1/*/index.json; ls api/v1/*.json; ls search-synonyms.*.json; } > "$GITHUB_WORKSPACE/release-assets/bulk-list.txt")
+          tar -czf release-assets/islam-museum-api-bulk.tar.gz -C "$B" -T release-assets/bulk-list.txt
           rm release-assets/bulk-list.txt
           ls -l release-assets
       - name: Attach to the release

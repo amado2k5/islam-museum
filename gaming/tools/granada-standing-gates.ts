@@ -34,11 +34,20 @@ interface DebugInfo { buildings: Bldg[]; lod: { active: boolean; lod0Visible: nu
 const debug = (await page.evaluate(`window.__GR__.stage().debug()`)) as DebugInfo | null;
 if (!debug) throw new Error("debug() returned null — is the page on localhost with ?debug=1?");
 
-// --- Terrain: a building's lowest point should sit on or just under the ground.
-const TERRAIN_TOLERANCE = 6; // metres: kit pieces are sunk up to ~2.2 m on purpose
+// --- Terrain: a building's lowest point should sit on the lowest ground under its footprint.
+// The reference is the lowest heightAt over the box's four footprint corners, so a sloped
+// plot passes when the base touches its lowest corner. Tolerance is 5 cm, not metres.
+const TERRAIN_TOLERANCE = 0.05; // metres
+const footprintMin = (b: Bldg): number => {
+  const { min, max } = b.boundingBox;
+  let lo = Infinity;
+  for (const cx of [min[0], max[0]]) for (const cz of [min[2], max[2]]) lo = Math.min(lo, heightAt(cx, cz, 7));
+  return lo;
+};
 const terrain = debug.buildings.map((b) => {
-  const sink = b.baseHeight - b.groundY; // negative = base below ground
-  return { name: b.name, position: b.position, baseHeight: b.baseHeight, groundY: b.groundY, sink, floating: sink > TERRAIN_TOLERANCE, buried: sink < -TERRAIN_TOLERANCE };
+  const ref = footprintMin(b);
+  const gap = b.baseHeight - ref; // negative = base below the lowest corner's ground
+  return { name: b.name, position: b.position, baseHeight: b.baseHeight, groundY: b.groundY, refGround: ref, gap, floating: gap > TERRAIN_TOLERANCE, buried: gap < -TERRAIN_TOLERANCE };
 });
 const terrainFails = terrain.filter((t) => t.floating || t.buried);
 
@@ -104,7 +113,7 @@ for (const id of fieldIds.slice(0, 12)) {
 selection.push({ target: `fields (${fieldsOk}/${fieldsTested} clicked, ${fieldsOffscreen} off-screen of ${fieldIds.length})`, ok: fieldsTested > 0 ? fieldsOk === fieldsTested : null });
 
 const result = {
-  terrain: { checked: terrain.length, fails: terrainFails, tolerance: TERRAIN_TOLERANCE, worstSink: Math.min(...terrain.map((t) => t.sink)), detail: terrainFails.slice(0, 20) },
+  terrain: { checked: terrain.length, fails: terrainFails, tolerance: TERRAIN_TOLERANCE, worstGap: Math.min(...terrain.map((t) => t.gap)), detail: terrainFails.slice(0, 20) },
   collisions: { checked: debug.buildings.length * (debug.buildings.length - 1) / 2, overlaps },
   duplicates,
   selection,

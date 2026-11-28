@@ -1201,8 +1201,21 @@ export class ValleyRenderer {
         this.scene.add(m);
         return m;
       });
+      this.settleOnGround(meshes);
       this.houses[p.lot!] = meshes;
     }
+  }
+
+  /** Seats a building's meshes so the lowest point of their joined box touches the lowest ground under its footprint. */
+  private settleOnGround(meshes: THREE.Object3D[]): void {
+    const box = new THREE.Box3();
+    for (const m of meshes) box.union(new THREE.Box3().setFromObject(m));
+    if (box.isEmpty()) return;
+    let ref = Infinity;
+    for (const cx of [box.min.x, box.max.x]) for (const cz of [box.min.z, box.max.z]) ref = Math.min(ref, heightAt(cx, cz, this.options.seed));
+    const dy = ref - box.min.y;
+    if (Math.abs(dy) < 0.001) return;
+    for (const m of meshes) m.position.y += dy;
   }
 
   private async loadMill(at: { x: number; y: number; z: number; yaw: number }): Promise<void> {
@@ -1567,16 +1580,15 @@ export class ValleyRenderer {
     for (const p of placed) if (!p.done) sites.push([p.x, p.z, p.r * 0.75, p.r * 0.65]);
     for (const p of placed) {
       if (!p.done || this.placedMeshes.has(p.id)) continue;
-      this.placedMeshes.set(
-        p.id,
-        placedBuilding(p.what, p.x, p.z, this.options.seed).map((c) => {
-          const m = new THREE.Mesh(geometryOf(c.mesh), this.materials.get(c.material as SceneMaterialId)!);
-          m.castShadow = true;
-          m.receiveShadow = true;
-          this.scene.add(m);
-          return m;
-        }),
-      );
+      const meshes = placedBuilding(p.what, p.x, p.z, this.options.seed).map((c) => {
+        const m = new THREE.Mesh(geometryOf(c.mesh), this.materials.get(c.material as SceneMaterialId)!);
+        m.castShadow = true;
+        m.receiveShadow = true;
+        this.scene.add(m);
+        return m;
+      });
+      this.settleOnGround(meshes);
+      this.placedMeshes.set(p.id, meshes);
     }
     for (const [id, meshes] of this.placedMeshes) {
       if (placed.some((p) => p.id === id && p.done)) continue;

@@ -3885,15 +3885,13 @@ developers:
   ep1: 'The API index: version, the 22 record classes, and the licences in machine-readable
     form.'
   ep2: 'Live totals: how many records exist, and how many per class.'
-  ep3: Every record of one class in a single JSON array — for example all 10,884 people.
+  ep3: 'A manifest for one class: how many records it has and its bounded shards. The whole class index is on every dataset release.'
   ep4: 'One complete record: labels and summaries in seven languages, its structured
     data, its sources, and its precomputed connections.'
   ep0: 'The front door: what this API holds, its files and folders, and where its
     OpenAPI description is.'
-  ep5: The whole graph's records and stubs, one JSON object per line ({nodeLines}
-    lines).
-  ep6: Every connection between records, one per line ({edgeLines}) — each carries
-    the sources it rests on.
+  ep5: 'A manifest for the graph''s records and stubs ({nodeLines} lines in the whole file): its shards by class. The whole file, islam-museum-nodes.ndjson.gz, is on every dataset release.'
+  ep6: 'A manifest for the connections between records ({edgeLines}, each with the sources it rests on): its shards by the class of the record. The whole file, islam-museum-edges.ndjson.gz, is on every dataset release.'
   ep7: 'Embeddable widgets for your own pages: a fact card and the trail of the week,
     in Arabic, English, Urdu, French, Spanish, Turkish or Indonesian.'
   ep9: 'Bounded parts of one class index: a manifest names every shard, split by the first letters of the slug. The whole index stays as it is.'

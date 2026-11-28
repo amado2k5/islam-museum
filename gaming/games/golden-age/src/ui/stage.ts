@@ -309,5 +309,9 @@ export class Stage {
   info(): ReturnType<BoardRenderer["info"]> & { frames: number } {
     return { ...this.renderer.info(), frames: this.frames };
   }
+  /** Read-only scene facts for the standing-gates tool; null unless localhost + ?debug=1. */
+  debug(): ReturnType<BoardRenderer["debug"]> {
+    return this.renderer.debug();
+  }
 }
 

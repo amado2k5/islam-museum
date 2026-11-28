@@ -14,6 +14,8 @@ const D = T.developers;
 const NB = numbersFor(lang);
 import { NUMBERS, numbersFor } from "../../../lib/numbers";
 const API = "https://api.islam.museum/api/v1";
+// Whole-collection downloads live on the dataset releases since v3.0.0 (docs/engineering/90-api-tightening-analysis.md).
+const REL = "https://github.com/amado2k5/islam-museum/releases/latest/download";
 
 const endpoints: { url: string; desc: string }[] = [
   { url: `${API}/index.json`, desc: D.ep0 },
@@ -68,13 +70,13 @@ const ex2 = `GET ${API}/person/ibn-khaldun.json
   "connections": [ … ],
   "license":     { … }
 }`;
-const ex3 = `// one line of graph/nodes.ndjson — a record (a node)
+const ex3 = `// one line of islam-museum-nodes.ndjson.gz (dataset release) — a record (a node)
 {"id":"building/99-domes-mosque","class":"building",
  "label":{"ar":"مسجد القباب التسع والتسعون","en":"99 Domes Mosque, Makassar"},
  "summary":{"ar":"…","en":"…"},"wings":["objects"],
  "regions":["southeast-asia"],"wikidata":"Q116827711","status":"draft"}
 
-// two lines of graph/edges.ndjson — connections (edges), each with its sources
+// two lines of islam-museum-edges.ndjson.gz (dataset release) — connections (edges), each with its sources
 {"from":"person/muhammad-ali-jauhar","to":"person/abadi-bano-begum",
  "type":"child_of","inverse":false,
  "sources":["source/wikipedia-abadi-bano-begum-en","source/wikipedia-abadi-bano-begum-ur"]}
@@ -92,19 +94,19 @@ console.log(rec.id);          // "person/ibn-khaldun"
 console.log(rec.label.en);    // "Ibn Khaldun"
 console.log(rec.label.ar);    // "ابن خلدون"
 console.log(rec.summary.en);  // short sourced biography (also .ar / .ur)`;
-const codePy = `import json, urllib.request
+const codePy = `import gzip, json, urllib.request
 
-BASE = "${API}"
+REL = "${REL}"   # the whole graph, on every dataset release (CC0)
 
 def lines(url):
-    with urllib.request.urlopen(url) as r:
-        for raw in r:
+    with urllib.request.urlopen(url) as r, gzip.open(r, "rt", encoding="utf-8") as f:
+        for raw in f:
             if raw.strip():
                 yield json.loads(raw)
 
 # ${NUMBERS.nodeLines} records and stubs, ${NUMBERS.edgeLines} sourced connections
-nodes = {n["id"]: n for n in lines(f"{BASE}/graph/nodes.ndjson")}
-edges = list(lines(f"{BASE}/graph/edges.ndjson"))
+nodes = {n["id"]: n for n in lines(f"{REL}/islam-museum-nodes.ndjson.gz")}
+edges = list(lines(f"{REL}/islam-museum-edges.ndjson.gz"))
 
 person = "person/muhammad-ali-jauhar"
 print(nodes[person]["label"]["en"])          # Muhammad Ali Jauhar
@@ -123,8 +125,10 @@ const codeEmbed = `<!-- "Fact" card, Arabic (use /en/ or /ur/ for the other edit
         width="360" height="480" style="border:0" loading="lazy"
         title="islam.museum — trail of the week"></iframe>`;
 const codeCurl = `# The two graph files are the complete museum data (CC0 — keep them, reuse them):
-curl -O ${API}/graph/nodes.ndjson
-curl -O ${API}/graph/edges.ndjson
+curl -LO ${REL}/islam-museum-nodes.ndjson.gz
+curl -LO ${REL}/islam-museum-edges.ndjson.gz
+# Every class index, every browser's whole file and the search-synonym maps, in one archive:
+curl -LO ${REL}/islam-museum-api-bulk.tar.gz
 
 # Or fetch the archived preservation copy by its DOI:
 open "https://doi.org/10.5281/zenodo.23692511"`;
@@ -154,8 +158,8 @@ CC0 1.0; add the credit line "Data: islam.museum (CC0)" to the output.`;
 const prompt3 = `Prompt 3 — Answer questions from the graph, with sources
 
 You are a data analyst. Download the museum's graph (CC0, no key):
-  ${API}/graph/nodes.ndjson  (one record per line)
-  ${API}/graph/edges.ndjson  (one connection per line; each lists sources)
+  ${REL}/islam-museum-nodes.ndjson.gz  (gzip; one record per line)
+  ${REL}/islam-museum-edges.ndjson.gz  (gzip; one connection per line; each lists sources)
 Task: load both files and answer, as a sourced table: which people are
 connected to person/ibn-khaldun, by what type of connection, and which
 sources support each connection? Then generalise your code so a librarian
@@ -164,7 +168,8 @@ edges file does not contain; report the source ids with every row.`;
 const prompt4 = `Prompt 4 — A local mirror with search, for our reading rooms
 
 You are a web developer. islam.museum's full dataset is CC0 and published
-as two NDJSON files (nodes and edges) at ${API}/graph/.
+as two gzipped NDJSON files (nodes and edges) on every dataset release:
+${REL}/islam-museum-nodes.ndjson.gz and islam-museum-edges.ndjson.gz.
 Task: build a small static website we can host ourselves that loads a
 local copy of nodes.ndjson and offers fast search and filters by class,
 region and century, in Arabic and English. Every result links back to the

@@ -10154,14 +10154,11 @@ developers:
     dans un format lisible par machine.'
   ep2: 'Numéros en direct : combien d''enregistrements existent, et combien dans chaque
     catégorie.'
-  ep3: Tous les enregistrements d'une seule classe dans un seul tableau JSON — comme
-    les 10 884 personnes.
+  ep3: 'Un manifeste pour une classe : son nombre de fiches et ses fragments bornés. L’index complet de la classe se trouve dans chaque version publiée du jeu de données.'
   ep4: 'Un enregistrement complet : noms et résumés en sept langues, ses données structurées,
     ses sources et les relations pré-calculées.'
-  ep5: Dessin d'enregistrements et tous leurs propres threads, un objet JSON par ligne
-    ({nodeLines} line).
-  ep6: Chaque relation entre enregistrements, un dans chaque ligne ({edgeLines}) —
-    et chaque relation contient les sources sur lesquelles elle est basée.
+  ep5: 'Un manifeste pour les fiches et ébauches du graphe ({nodeLines} lignes dans le fichier complet) : ses fragments par classe. Le fichier complet, islam-museum-nodes.ndjson.gz, se trouve dans chaque version publiée du jeu de données.'
+  ep6: 'Un manifeste pour les liens entre fiches ({edgeLines}, chacun avec ses sources) : ses fragments par classe de la fiche. Le fichier complet, islam-museum-edges.ndjson.gz, se trouve dans chaque version publiée du jeu de données.'
   ep7: 'Modules intégrables dans vos pages : fiche d''information et piste hebdomadaire,
     en arabe, anglais ou ourdou.'
   ep9: 'Des parties bornées de l’index d’une classe : un manifeste nomme chaque fragment, découpé selon les premières lettres du slug. L’index complet reste tel quel.'
