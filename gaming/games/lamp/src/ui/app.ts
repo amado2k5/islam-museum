@@ -14,6 +14,31 @@ import { DESTINATIONS, JINN_RECORD, destination } from "../content";
 import { MAX_COMPANIONS, SAVE_KEY, allDone, answer, canTravel, century, complete, home, homeOf, isDone, join, meet, parse, part, serialize, stepAt, travel, type Save } from "../sim";
 
 type G = Record<keyof typeof en, string>;
+
+// The painted art (AI-made, imagined; gaming/art/manifest.json "lamp/paintings") is media, served beside the release like
+// the other games' models. Each picture is shown only once it has loaded: without the media the game keeps its
+// code-drawn look, with no empty frame and no error.
+const ENV = (import.meta as unknown as { env?: Record<string, string | undefined> }).env;
+const MEDIA = ENV?.VITE_MODELS_BASE ?? "/media/models/";
+const MEDIA_ON = MEDIA !== "off" && MEDIA !== "";
+const PLACE_ART: Record<string, string> = { baghdad: "baghdad-9th-century", cordoba: "cordoba-9th-century", cairo: "cairo-11th-century", samarqand: "samarqand-15th-century", timbuktu: "timbuktu-14th-century" };
+const REDUCED = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+/** A painting, decorative (the page's text says what it shows), hidden until it has loaded. */
+function painting(cls: string, path: string): HTMLElement {
+  const img = document.createElement("img");
+  img.className = `painting ${cls}`;
+  img.alt = "";
+  img.setAttribute("aria-hidden", "true");
+  img.decoding = "async";
+  img.hidden = true;
+  if (MEDIA_ON) {
+    img.onload = () => { img.hidden = false; };
+    img.src = `${MEDIA.endsWith("/") ? MEDIA : `${MEDIA}/`}lamp/${path}`;
+  }
+  return img;
+}
+/** The small painted object shown beside a record card in the satchel, by the kind of record. */
+const itemFor = (id: string): string => (id.startsWith("invention/") ? "astrolabe" : id.startsWith("work/") ? "book-plain-cover" : "map-sheet-plain-lines");
 type Rec = { label: Record<string, string>; summary: Record<string, string>; year: number | null; coords: [number, number] | null };
 const R = records as unknown as Record<string, Rec>;
 
@@ -70,7 +95,7 @@ async function main(): Promise<void> {
 
   const satchel = (): HTMLElement => el("section", { class: "card", "aria-labelledby": "satchel-h" },
     el("h2", { id: "satchel-h" }, t("satchel")),
-    save.cards.length ? el("ul", {}, ...save.cards.map((c) => el("li", {}, el("a", { href: recordUrl(lang, c), rel: "noopener" }, name(c)), " ", el("code", { class: "small" }, c)))) : el("p", {}, t("empty")),
+    save.cards.length ? el("ul", {}, ...save.cards.map((c) => el("li", {}, painting("item", `items/${itemFor(c)}.webp`), el("a", { href: recordUrl(lang, c), rel: "noopener" }, name(c)), " ", el("code", { class: "small" }, c)))) : el("p", {}, t("empty")),
     el("h2", { id: "comp-h" }, t("companions")),
     save.companions.length ? el("ul", {}, ...save.companions.map((f) => {
       const b = el("button", { type: "button", class: "secondary" }, t("part", { name: name(f) }));
@@ -92,6 +117,7 @@ async function main(): Promise<void> {
     }));
     return [
       el("h2", { id: "view-h", tabIndex: -1 }, t("title")),
+      painting("title-art", "places/title-lamp-and-map.webp"),
       el("div", { class: "dial" }, el("label", { for: "dial" }, t("dial")), range, out),
       mapArt(here.map((d) => d.id), t("map_label")),
       list,
@@ -106,6 +132,7 @@ async function main(): Promise<void> {
     back.addEventListener("click", () => go(() => home(save)));
     const parts: (HTMLElement | null)[] = [
       el("h2", { id: "view-h", tabIndex: -1 }, t("here", { place: name(d.place), n: num(centuryOf(d.id)) })),
+      painting("scene", `places/${PLACE_ART[d.id]}/scene.webp`),
       back,
       card(d.place),
       el("section", { class: "card mission", "aria-labelledby": "mission-h" },
@@ -145,6 +172,7 @@ async function main(): Promise<void> {
     if (step >= 3) {
       parts.push(el("p", { class: "done" }, t("done_here"), " ", t("got", { item: name(d.gives) })));
       parts.push(card(d.gives));
+      parts.push(el("div", { class: "details" }, painting("detail", `places/${PLACE_ART[d.id]}/detail-1.webp`), painting("detail", `places/${PLACE_ART[d.id]}/detail-2.webp`)));
       if (!save.companions.includes(d.figure)) {
         const full = save.companions.length >= MAX_COMPANIONS;
         const b = el("button", { type: "button", disabled: full }, t("join", { name: name(d.figure) }));
@@ -179,8 +207,34 @@ async function main(): Promise<void> {
   ready({ game: "lamp", destinations: DESTINATIONS.length, at: save.at, cards: save.cards.length });
 }
 
-/** The lamp, drawn by code: a placeholder, with a wisp of smoke rather than any figure. */
-function lampArt(): SVGElement {
+/** The lamp: the painted brass lamp with its glow and a curl of smoke (never a figure) once they have loaded; until
+ * then, and without the media, the code-drawn lamp. With reduced motion the smoke stays still. */
+function lampArt(): HTMLElement {
+  const wrap = el("div", { class: "lamp-wrap" });
+  const drawn = codeLamp();
+  wrap.append(drawn);
+  if (!MEDIA_ON) return wrap;
+  const glow = painting("lamp-glow", "lamp/lamp-glow.webp");
+  const smoke = painting("lamp-smoke", "lamp/smoke-wisp-1.webp");
+  const brass = painting("lamp-brass", "lamp/lamp-brass.webp");
+  (brass as HTMLImageElement).addEventListener("load", () => {
+    drawn.remove();
+    wrap.classList.add("painted");
+    if (REDUCED) return;
+    for (let i = 2; i <= 6; i++) new Image().src = (smoke as HTMLImageElement).src.replace(/smoke-wisp-\d/, `smoke-wisp-${i}`);
+    let frame = 1;
+    const timer = setInterval(() => {
+      if (!smoke.isConnected) return clearInterval(timer);
+      frame = (frame % 6) + 1;
+      (smoke as HTMLImageElement).src = (smoke as HTMLImageElement).src.replace(/smoke-wisp-\d/, `smoke-wisp-${frame}`);
+    }, 220);
+  });
+  wrap.append(glow, brass, smoke);
+  return wrap;
+}
+
+/** The lamp drawn by code: what shows without the painted art, with a wisp of smoke rather than any figure. */
+function codeLamp(): SVGElement {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("viewBox", "0 0 120 60");
   svg.setAttribute("class", "lamp-art");

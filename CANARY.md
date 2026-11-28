@@ -22,6 +22,13 @@ open a new block on top with the new version and today's date.
 - **Granada's distance-detail swap (#8467) is reverted, so `main` stays safe to deploy.** It loaded lighter versions of the palace models that were never made, so every visit would have made failing requests and logged model failures, which Granada's regression check counts as failures. By its own measurement it raised far-view triangles from 4.6 to 5.5 million. Its design note (#8466) and measurement tools (#8468, #8469) stay. Devin is to rebuild the swap for the town and landmark models that do exist, measured before and after.
 
 ### Changed
+- **The Lamp of the Ages has its paintings.** They are imagined, AI-made watercolours in the style of an illustrated travel book:
+  - a title painting on the map page;
+  - a scene of each city, with two close-ups of its crafts once the mission there is done;
+  - the brass lamp with a curl of smoke (still for players who ask for reduced motion);
+  - a small painted item beside each card in the satchel.
+
+  Each painting appears only once it has loaded, so the game keeps its code-drawn look until the 33 files (5.8 MB) are uploaded. The painted parchment map was not used, because its hand-drawn coasts would put the cities in the wrong places. "How to play" now says the paintings are imagined and AI-made, in all seven languages. 28 whole games played with the art in place on this machine's local host, with no problem.
 - **A written analysis of the museum's public API, proposing how to stop any API file from returning the whole collection at once.** The founder asked for it. It is analysis only: no API file, path or build step changed. It lists every file the API serves, with its size and who reads it, and finds that no page of the site and none of the games fetch the large whole-collection files. It proposes replacing those files with small indexes that point to bounded parts, and moving full downloads to the dataset releases, which stay complete and free (CC0). It awaits the founder's approval (`docs/engineering/90-api-tightening-analysis.md`).
 - **The Lamp of the Ages is released, with its pictures still drawn by code; painted art will come as an update.** It is the fifth game to leave prototype.
   - **Readability fixes:** city names on its map are now readable on a phone, and record ids no longer break apart inside Arabic and Urdu text.

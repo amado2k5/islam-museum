@@ -16,7 +16,7 @@ import { YEAR_KEY, clearSave, readAside, readSave, restoreAside, setAside, write
 import { probeWebGPU } from "@im/kernel/capability";
 import { installCounters } from "@im/kernel/counters";
 import type { ValleyLook } from "../view/three-valley";
-import { MODELS_BASE } from "../view/models";
+import { MODELS_AVAILABLE, modelUrl } from "../view/models";
 import { drawMap, setMapGhost } from "./map";
 import { drawRegion, regionView, type RegionLayer, type RegionView } from "./region";
 import type { Stage } from "./stage";
@@ -1176,7 +1176,8 @@ async function main(): Promise<void> {
   function titleArt(): HTMLElement {
     const art = h("div", { class: "brief-title-art", "aria-hidden": "true" });
     art.hidden = true;
-    const url = `${MODELS_BASE}granada/title.webp`;
+    if (!MODELS_AVAILABLE) return art;
+    const url = modelUrl("granada/title.webp");
     const img = new Image();
     img.onload = () => { art.style.backgroundImage = `url("${url}")`; art.hidden = false; };
     img.src = url;
