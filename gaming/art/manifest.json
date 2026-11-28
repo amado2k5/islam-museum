@@ -2946,7 +2946,7 @@
   {
    "id": "hudhud/art",
    "game": "hudhud",
-   "title": "Hudhud's painted art: the hoopoe (six flying frames, four walking, seven poses), the explorer's four looks (standing and two steps each), and four rooms (Ibn al-Haytham's workshop, al-Jazari's workshop, al-Tusi's observatory, al-Khwarizmi's study), each with far, middle and front layers, a closed and a lit door and a sheet of objects, scaled to webp",
+   "title": "Hudhud's painted art: the hoopoe (six flying frames, four walking, seven poses, and a portrait), the explorer's four looks (standing, two steps and a portrait each), the thirteen rooms of the journey (the front and far layers and a closed and a lit door for each, al-Jazari's middle layer, and the object sheets of al-Jazari's and al-Khwarizmi's rooms), and faces for the talk cropped from ten scholars at work seen from behind, four young helpers and the cat, scaled to webp",
    "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person or building, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/*). Scaled with cwebp (sprites to 512 pixels, doors to 512 by 768, room layers and object sheets at their size) on this machine",
    "licence": "the museum's media of its own, CC BY-SA 4.0",
    "surfaces": [],
@@ -2955,8 +2955,13 @@
    "placed": {},
    "materials": [],
    "triangles": 0,
-   "bytes": 4450540,
+   "bytes": 8620108,
    "files": [
+    {
+     "path": "hudhud/animals/cat.webp",
+     "bytes": 24510,
+     "sha256": "f660ecbc1499133fd67f729efb83a81c62f04e2c065da2ae708e26c2e8e3493a"
+    },
     {
      "path": "hudhud/bird/carrying-object-in-beak.webp",
      "bytes": 35640,
@@ -3013,6 +3018,11 @@
      "sha256": "9039a07a145f89c3478fad8eaa312c78456d63ae74bbd1c3f20de3562fcc2580"
     },
     {
+     "path": "hudhud/bird/portrait.webp",
+     "bytes": 20806,
+     "sha256": "d50ad021021c5e4d081b7d6194f6fafbe25299e856c92b92dc0e0c1dacdf95b4"
+    },
+    {
      "path": "hudhud/bird/surprised.webp",
      "bytes": 33904,
      "sha256": "1f1ae6b86c1a0c8f7824119febe1c14aad2819643f840f5b8eda3d09a1400d32"
@@ -3043,6 +3053,81 @@
      "sha256": "567b6415e47ed6061df5bff455896e20c76e6ad7bd3a0ae249e53b3df24f3778"
     },
     {
+     "path": "hudhud/figures/al-idrisi.webp",
+     "bytes": 28572,
+     "sha256": "e3fa7ee25bfa8e30064468994ba0342e249ae77a8376d5d15392a717339d64f7"
+    },
+    {
+     "path": "hudhud/figures/al-jahiz.webp",
+     "bytes": 36106,
+     "sha256": "6c5a88d1b9047d70367ec39fa4b8d057636948e79228905ae2af6141267574db"
+    },
+    {
+     "path": "hudhud/figures/al-jazari.webp",
+     "bytes": 30644,
+     "sha256": "f1858637007e595ef00d96f9ff08368b2c930c762db90b4ab593bc4ea60c0b64"
+    },
+    {
+     "path": "hudhud/figures/al-khwarizmi.webp",
+     "bytes": 31262,
+     "sha256": "dccb5c7402dd754f8b686077611b39e4b69454b3f90cba22a361fa1c40660980"
+    },
+    {
+     "path": "hudhud/figures/al-kindi.webp",
+     "bytes": 27056,
+     "sha256": "11f41e4c12296325e810e43d85461d12a5ba5c987fec32439bdb23e2217d5321"
+    },
+    {
+     "path": "hudhud/figures/al-razi.webp",
+     "bytes": 23952,
+     "sha256": "a92c4773798428e3ccefabbe300149bce0542e8e1b45225d09782f78a6994271"
+    },
+    {
+     "path": "hudhud/figures/al-tusi.webp",
+     "bytes": 24702,
+     "sha256": "e74441391ef0965443497aaa3393f0d34294748534be611777ab03c4507bf432"
+    },
+    {
+     "path": "hudhud/figures/ibn-al-haytham.webp",
+     "bytes": 27098,
+     "sha256": "12c77268bf615d0dfc3ddc81cea45c8be1d54a33de0b2b8c34f10a3ad12f0d8d"
+    },
+    {
+     "path": "hudhud/figures/ibn-battuta.webp",
+     "bytes": 33414,
+     "sha256": "022cf52668cea5cf58589d521113d0ac2e5a4cc528251d171af1712d567b4c09"
+    },
+    {
+     "path": "hudhud/figures/karima.webp",
+     "bytes": 27670,
+     "sha256": "770080ddaeb0285f09a3f64c22a2ac0fb54b357303cf64fbf6b04e0819f58683"
+    },
+    {
+     "path": "hudhud/helpers/helper-1.webp",
+     "bytes": 19894,
+     "sha256": "a1cc926e7c83430700bb2f426c189cded4d7ad4fd4b6ce57dad58af1889a8653"
+    },
+    {
+     "path": "hudhud/helpers/helper-2.webp",
+     "bytes": 20084,
+     "sha256": "e0957f92f38010f43b761dcef6cc766c1b4a53336b9b4c66d28ed2f9bd7fc71a"
+    },
+    {
+     "path": "hudhud/helpers/helper-3.webp",
+     "bytes": 23274,
+     "sha256": "500a3253949c1cb55e0ba91fcf3bafdc17d2e20980bc80f89bc1cc2a0d5273b6"
+    },
+    {
+     "path": "hudhud/helpers/helper-4.webp",
+     "bytes": 20228,
+     "sha256": "178bc9fe837735d5efa39377596992c6bb9447dff4c30b3345985396e478b428"
+    },
+    {
+     "path": "hudhud/keeper/a-portrait.webp",
+     "bytes": 17078,
+     "sha256": "60033de45bc7f7826db5dbe56c192efd5bf8c7c728038cc84424b5f693d8a9a6"
+    },
+    {
      "path": "hudhud/keeper/a-stand.webp",
      "bytes": 23886,
      "sha256": "dc3a6ab6630d46fd6f9a2756082effe58de2e6f166c2704ba09a1785cb59a37d"
@@ -3056,6 +3141,11 @@
      "path": "hudhud/keeper/a-walk-2.webp",
      "bytes": 30486,
      "sha256": "bd2dbda050774df2d10d827ac53e6154b9e7e9f870e7fe9c2a229871901c7979"
+    },
+    {
+     "path": "hudhud/keeper/b-portrait.webp",
+     "bytes": 16974,
+     "sha256": "f268d72fbf1e646ae2f43b0871ebb2f8dfdb37d7b9b5e3492e92c1aa8a1fd04e"
     },
     {
      "path": "hudhud/keeper/b-stand.webp",
@@ -3073,6 +3163,11 @@
      "sha256": "af06365dd98795d6d8f54be437ad772b42adf0649bda6828686d6cad6bc619e6"
     },
     {
+     "path": "hudhud/keeper/c-portrait.webp",
+     "bytes": 20378,
+     "sha256": "c58c4b1f1a81d486a9f90ea74ccd291d5e6a82d02854eff623049403b5bc8d5d"
+    },
+    {
      "path": "hudhud/keeper/c-stand.webp",
      "bytes": 28070,
      "sha256": "90f3dcb76db6900f216869471a0c4295a4dc1c6faef3f4a9fa1a7734d04fca7a"
@@ -3088,6 +3183,11 @@
      "sha256": "209f1534dbf218d65baaca187e538a92fe791db07d9d3d8787d3dc949e68fb64"
     },
     {
+     "path": "hudhud/keeper/d-portrait.webp",
+     "bytes": 18262,
+     "sha256": "c9a24f5c03af4cb5bccb3bf5f44e023b195ba37ed44b8d20c3326800cadf7e3c"
+    },
+    {
      "path": "hudhud/keeper/d-stand.webp",
      "bytes": 23184,
      "sha256": "ac52c23a3bc4b21702963e2d9b160dfd62ce00dc9c66716f035e6e192f5b8802"
@@ -3101,6 +3201,46 @@
      "path": "hudhud/keeper/d-walk-2.webp",
      "bytes": 27986,
      "sha256": "740c492f98da309bfeb554bd5132ee31b8736ad5c178492ba139bdf032c62c4f"
+    },
+    {
+     "path": "hudhud/rooms/al-idrisi-map-room/background-far.webp",
+     "bytes": 209402,
+     "sha256": "692b4fd79f1c953532df33f158ff55c8b974d939de56f78270ffaf2ff1c768d2"
+    },
+    {
+     "path": "hudhud/rooms/al-idrisi-map-room/door-closed.webp",
+     "bytes": 53918,
+     "sha256": "17edec5b058745458d43891a3385daca72d91f895e61068177a8cefc9553d266"
+    },
+    {
+     "path": "hudhud/rooms/al-idrisi-map-room/door-lit.webp",
+     "bytes": 57064,
+     "sha256": "890cf99696229b7c1c682aba257babdb2de6bc36ae5d8549c1a01e33a7149733"
+    },
+    {
+     "path": "hudhud/rooms/al-idrisi-map-room/foreground.webp",
+     "bytes": 70078,
+     "sha256": "fc9071db9d4e4e07409cb3f934ce4503da66a3fbb7f8682cf86766b036df2614"
+    },
+    {
+     "path": "hudhud/rooms/al-jahiz-room/background-far.webp",
+     "bytes": 234682,
+     "sha256": "7a6209e08c19a61d4ae467a99356823a8049e656b8800e42e39ce8f6fca3ce38"
+    },
+    {
+     "path": "hudhud/rooms/al-jahiz-room/door-closed.webp",
+     "bytes": 82420,
+     "sha256": "61c4b67d85397cd1c6550039df6490610fa87f584e830f56beda16fd2cad43eb"
+    },
+    {
+     "path": "hudhud/rooms/al-jahiz-room/door-lit.webp",
+     "bytes": 86910,
+     "sha256": "01e888d9394a1a28b79aa53216e637e21b3e510c5bd31a7b78ad61c184009307"
+    },
+    {
+     "path": "hudhud/rooms/al-jahiz-room/foreground.webp",
+     "bytes": 53532,
+     "sha256": "5ff79c4eb224a460b886791f95fb84eac7358eeef792b37f3268297b2d24bf5f"
     },
     {
      "path": "hudhud/rooms/al-jazari-workshop/background-far.webp",
@@ -3163,6 +3303,46 @@
      "sha256": "421ff59f6a2ec88d699f5419fd3c17e8a99529ba24013c3d933f1cb711688165"
     },
     {
+     "path": "hudhud/rooms/al-kindi-library/background-far.webp",
+     "bytes": 203432,
+     "sha256": "fd9abb6927748b3c562ebc0e0177eb34c8d8272cfb0fbf8e499a8773c62b9b2e"
+    },
+    {
+     "path": "hudhud/rooms/al-kindi-library/door-closed.webp",
+     "bytes": 49740,
+     "sha256": "2c9913987c7550ebc16b1d7c2641cecd4270493201614bf8736bbcea83fb50fe"
+    },
+    {
+     "path": "hudhud/rooms/al-kindi-library/door-lit.webp",
+     "bytes": 52344,
+     "sha256": "b39dd0945645ce048b32b3f046e6e3a83de0605598d4493e29223670ea8e8c69"
+    },
+    {
+     "path": "hudhud/rooms/al-kindi-library/foreground.webp",
+     "bytes": 80158,
+     "sha256": "3dbd41b735496457e779b970403d719349add9bc7dd6759b68ae1665e6412850"
+    },
+    {
+     "path": "hudhud/rooms/al-razi-study/background-far.webp",
+     "bytes": 182588,
+     "sha256": "8f62669a1c541358c148709708d5aa349bc21ee101831566f786e098d0a4c02c"
+    },
+    {
+     "path": "hudhud/rooms/al-razi-study/door-closed.webp",
+     "bytes": 55816,
+     "sha256": "ddb1d4531efef54419fe12d0975e340764739a76e97ac030c90d2cb0d8931258"
+    },
+    {
+     "path": "hudhud/rooms/al-razi-study/door-lit.webp",
+     "bytes": 63220,
+     "sha256": "d45be8229f8966959488ab1b899cc04b40cdb04e10de3ec2bea5bc0d0f3eeefb"
+    },
+    {
+     "path": "hudhud/rooms/al-razi-study/foreground.webp",
+     "bytes": 58218,
+     "sha256": "ab318362b4157d5cbb3539517d04f340f4ac603003cd5c048ef8c23266334f96"
+    },
+    {
      "path": "hudhud/rooms/al-tusi-observatory/background-far.webp",
      "bytes": 228274,
      "sha256": "d5e79e6982af9cf2f2ede20b2cef6f79bda0e632deefc6ca4aa25b33e452655a"
@@ -3193,6 +3373,26 @@
      "sha256": "f1500c0cd372fd0d82cf65990798d65834190c6e8814eadc2608bf230bc167fb"
     },
     {
+     "path": "hudhud/rooms/coffee-room/background-far.webp",
+     "bytes": 217686,
+     "sha256": "b7480868eee43fc7dbdd6fdc059ee03adc6b2fbfd2e416e47b3e3a4f0bd6c57c"
+    },
+    {
+     "path": "hudhud/rooms/coffee-room/door-closed.webp",
+     "bytes": 70098,
+     "sha256": "7c0c77b6005cac5ee7188c438f78f2c92c5eeeba413be2354a12c2587cc15678"
+    },
+    {
+     "path": "hudhud/rooms/coffee-room/door-lit.webp",
+     "bytes": 73186,
+     "sha256": "594e22aae1190d1b623838ef34e9d46eed8c6dbfbed4f7c1e180cdfea211f6c4"
+    },
+    {
+     "path": "hudhud/rooms/coffee-room/foreground.webp",
+     "bytes": 65894,
+     "sha256": "5aa6f904127d13f73f0105c50d5471c14c45e8b06be67b56b36061270bb685d2"
+    },
+    {
      "path": "hudhud/rooms/ibn-al-haytham-workshop/background-far.webp",
      "bytes": 217516,
      "sha256": "4bef601df8ac35e7bd079cf2b729d17ea1b7a95415615fcaf6a4217139e91e38"
@@ -3221,6 +3421,86 @@
      "path": "hudhud/rooms/ibn-al-haytham-workshop/props-sheet.webp",
      "bytes": 180224,
      "sha256": "37f60a1656ded33e6181a7a962b4df3ca1678ad4b77a4deec83f22798a28baaf"
+    },
+    {
+     "path": "hudhud/rooms/ibn-battuta-inn/background-far.webp",
+     "bytes": 189070,
+     "sha256": "44871adc2d6f2115a8f8ab7721fbf0aa4039dcd6a2e68e1dc4ef4e10ff5fa231"
+    },
+    {
+     "path": "hudhud/rooms/ibn-battuta-inn/door-closed.webp",
+     "bytes": 90748,
+     "sha256": "d034c704323652a46f3b50bb6f88b33bad5fc3159bde171453b3d8bf0645c620"
+    },
+    {
+     "path": "hudhud/rooms/ibn-battuta-inn/door-lit.webp",
+     "bytes": 92358,
+     "sha256": "ebe5eae3dc0f0e7444131d23582286d160a8b97e784180179e4c45913c7e89b0"
+    },
+    {
+     "path": "hudhud/rooms/ibn-battuta-inn/foreground.webp",
+     "bytes": 58506,
+     "sha256": "f817332cb02408705786daf7417321629b723ce3f8d808fc3411980ce5149007"
+    },
+    {
+     "path": "hudhud/rooms/karima-copying-room/background-far.webp",
+     "bytes": 220608,
+     "sha256": "1395e79c1b77e63db82e0943a21e1e8cb3632e0009d9f25b8edd50b3ff3b9eaa"
+    },
+    {
+     "path": "hudhud/rooms/karima-copying-room/door-closed.webp",
+     "bytes": 53102,
+     "sha256": "2806569aa2d7b66ad076ad2039cdb7d76ce636e92f42e3df9bb8f53d035f03bc"
+    },
+    {
+     "path": "hudhud/rooms/karima-copying-room/door-lit.webp",
+     "bytes": 56740,
+     "sha256": "31557ebb53f0b631ec055767897c995fb442e07c3046c4296be5954b44b0deb9"
+    },
+    {
+     "path": "hudhud/rooms/karima-copying-room/foreground.webp",
+     "bytes": 60532,
+     "sha256": "898972401d2b3141995db6b95fca4aa31912a8ac2799786311bc23fea2cd13d6"
+    },
+    {
+     "path": "hudhud/rooms/palace-court/background-far.webp",
+     "bytes": 171654,
+     "sha256": "5bdc92ba346847d1f3e993ab78779ebd14fbb68e42b0821a4698a20bc539015b"
+    },
+    {
+     "path": "hudhud/rooms/palace-court/door-closed.webp",
+     "bytes": 77420,
+     "sha256": "18263a638fbe8701e0fbabf298eb1972a45bb9797276f4b49bddc7329c9bf32d"
+    },
+    {
+     "path": "hudhud/rooms/palace-court/door-lit.webp",
+     "bytes": 80286,
+     "sha256": "3ed09b896462ae78dd275c87fb4a13d1c516d59e40c62af7c35fb47c74ee697a"
+    },
+    {
+     "path": "hudhud/rooms/palace-court/foreground.webp",
+     "bytes": 59694,
+     "sha256": "80b3137634b6bbacddaf45a540d97b12f9e4c967b167bab9dc26ee7eb924f543"
+    },
+    {
+     "path": "hudhud/rooms/samarkand-paper-workshop/background-far.webp",
+     "bytes": 236228,
+     "sha256": "4bc8bd9ce64b7efdfb70253a4de8a8b3d0238a1fdbda5bd06962123272bea2d2"
+    },
+    {
+     "path": "hudhud/rooms/samarkand-paper-workshop/door-closed.webp",
+     "bytes": 76690,
+     "sha256": "33f6d642f50b6fc48ab692fee2a8518914b9bbcca629bd0101e845e945d373e4"
+    },
+    {
+     "path": "hudhud/rooms/samarkand-paper-workshop/door-lit.webp",
+     "bytes": 73556,
+     "sha256": "f34f07a2108ac7c50eba6ad0d5301f5d0025995e01a45365045016b5c2a329fc"
+    },
+    {
+     "path": "hudhud/rooms/samarkand-paper-workshop/foreground.webp",
+     "bytes": 60026,
+     "sha256": "c69385b0074a2e9dc7b860e9d7a2a7e4306c25c3449b17bf14e9adfb0aecde77"
     }
    ]
   }

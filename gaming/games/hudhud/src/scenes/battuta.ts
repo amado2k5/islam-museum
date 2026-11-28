@@ -7,7 +7,7 @@
 // while the stage's sentence is hidden), and the saddlebag on the high ledge with the feather in it. What happens is
 // decided in sim/battutaroom.ts and sim/route.ts. The ring is not a map, and nothing here writes text.
 import { battuta as paintIbn, camelChild as paintChild, portrait } from "../art/cast";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { beadArt, battutaRoom, camelArt, dotsArt, focusArt, lanternArt, lastArt, lecternArt, saddlebagArt, standArt, standBox, threadArt, wrongArt } from "../art/battuta";
 import { HELPER, SCHOLAR } from "../content/people";
@@ -73,6 +73,10 @@ export class BattutaScene extends RoomScene<BattutaSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "battuta-room", paint: () => battutaRoom(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const r = this.host.state().route;

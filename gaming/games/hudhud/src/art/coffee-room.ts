@@ -109,122 +109,125 @@ function smallCup(c: Ctx, x: number, y: number): void {
 }
 
 /** The whole room behind the cards, the figures and the door, 2400 by 720 game pixels. */
-export function coffeeRoom(scale: number): Painted {
+export function coffeeRoom(scale: number, bare = false): Painted {
   const w = CQR_WORLD.width;
   const h = CQR_WORLD.height;
   const floor = CQR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-coffee-room");
 
-  // The wall: whitewashed plaster gone warm in the late afternoon, darker near the ceiling.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#4a5a5a"],
-    [0.32, "#a89a7a"],
-    [1, "#e0cfa6"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 150; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.5) ? `rgba(255,240,210,${rng.range(0.03, 0.08)})` : `rgba(60,50,40,${rng.range(0.03, 0.06)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: whitewashed plaster gone warm in the late afternoon, darker near the ceiling.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#4a5a5a"],
+      [0.32, "#a89a7a"],
+      [1, "#e0cfa6"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 150; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.5) ? `rgba(255,240,210,${rng.range(0.03, 0.08)})` : `rgba(60,50,40,${rng.range(0.03, 0.06)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // The ceiling's beams.
+    board(ctx, 0, 0, w, 26, "#5a3418", PAL.woodDark);
+    for (let x = 40; x < w; x += 160) {
+      ctx.fillStyle = "rgba(42,26,18,0.5)";
+      ctx.fillRect(x, 26, 20, 10);
+    }
+
+    // The window high on the wall: a pointed arch with a plain wooden lattice over the afternoon sky.
+    const wi = CQR_WINDOW;
+    const arch = () => {
+      ctx.beginPath();
+      ctx.moveTo(wi.x, wi.y + wi.h);
+      ctx.lineTo(wi.x, wi.y + 70);
+      ctx.quadraticCurveTo(wi.x, wi.y, wi.x + wi.w / 2, wi.y - 10);
+      ctx.quadraticCurveTo(wi.x + wi.w, wi.y, wi.x + wi.w, wi.y + 70);
+      ctx.lineTo(wi.x + wi.w, wi.y + wi.h);
+      ctx.closePath();
+    };
+    ctx.save();
+    arch();
+    ctx.fillStyle = linear(ctx, 0, wi.y, 0, wi.y + wi.h, [
+      [0, "#7fb6c8"],
+      [0.7, "#f2d49a"],
+      [1, "#e8a65a"],
+    ]);
     ctx.fill();
-  }
-  // The ceiling's beams.
-  board(ctx, 0, 0, w, 26, "#5a3418", PAL.woodDark);
-  for (let x = 40; x < w; x += 160) {
-    ctx.fillStyle = "rgba(42,26,18,0.5)";
-    ctx.fillRect(x, 26, 20, 10);
-  }
-
-  // The window high on the wall: a pointed arch with a plain wooden lattice over the afternoon sky.
-  const wi = CQR_WINDOW;
-  const arch = () => {
-    ctx.beginPath();
-    ctx.moveTo(wi.x, wi.y + wi.h);
-    ctx.lineTo(wi.x, wi.y + 70);
-    ctx.quadraticCurveTo(wi.x, wi.y, wi.x + wi.w / 2, wi.y - 10);
-    ctx.quadraticCurveTo(wi.x + wi.w, wi.y, wi.x + wi.w, wi.y + 70);
-    ctx.lineTo(wi.x + wi.w, wi.y + wi.h);
-    ctx.closePath();
-  };
-  ctx.save();
-  arch();
-  ctx.fillStyle = linear(ctx, 0, wi.y, 0, wi.y + wi.h, [
-    [0, "#7fb6c8"],
-    [0.7, "#f2d49a"],
-    [1, "#e8a65a"],
-  ]);
-  ctx.fill();
-  ctx.clip();
-  // Flat roofs of the town far off, low in the opening: plain blocks, no sign on any.
-  ctx.fillStyle = "rgba(160,120,80,0.8)";
-  for (let x = wi.x - 10; x < wi.x + wi.w; x += 46) ctx.fillRect(x, wi.y + wi.h - rng.range(40, 80), 40, 90);
-  ctx.strokeStyle = PAL.woodDark;
-  ctx.lineWidth = 4;
-  for (let x = wi.x + 24; x < wi.x + wi.w; x += 28) {
-    ctx.beginPath();
-    ctx.moveTo(x, wi.y - 20);
-    ctx.lineTo(x, wi.y + wi.h);
+    ctx.clip();
+    // Flat roofs of the town far off, low in the opening: plain blocks, no sign on any.
+    ctx.fillStyle = "rgba(160,120,80,0.8)";
+    for (let x = wi.x - 10; x < wi.x + wi.w; x += 46) ctx.fillRect(x, wi.y + wi.h - rng.range(40, 80), 40, 90);
+    ctx.strokeStyle = PAL.woodDark;
+    ctx.lineWidth = 4;
+    for (let x = wi.x + 24; x < wi.x + wi.w; x += 28) {
+      ctx.beginPath();
+      ctx.moveTo(x, wi.y - 20);
+      ctx.lineTo(x, wi.y + wi.h);
+      ctx.stroke();
+    }
+    for (let y = wi.y + 20; y < wi.y + wi.h; y += 28) {
+      ctx.beginPath();
+      ctx.moveTo(wi.x, y);
+      ctx.lineTo(wi.x + wi.w, y);
+      ctx.stroke();
+    }
+    ctx.restore();
+    ctx.lineWidth = 14;
+    ctx.strokeStyle = "#c9a06a";
+    arch();
     ctx.stroke();
-  }
-  for (let y = wi.y + 20; y < wi.y + wi.h; y += 28) {
-    ctx.beginPath();
-    ctx.moveTo(wi.x, y);
-    ctx.lineTo(wi.x + wi.w, y);
+    ctx.lineWidth = 2.5;
+    ctx.strokeStyle = INK;
+    arch();
     ctx.stroke();
-  }
-  ctx.restore();
-  ctx.lineWidth = 14;
-  ctx.strokeStyle = "#c9a06a";
-  arch();
-  ctx.stroke();
-  ctx.lineWidth = 2.5;
-  ctx.strokeStyle = INK;
-  arch();
-  ctx.stroke();
-  board(ctx, wi.x - 14, wi.y + wi.h, wi.w + 28, 12);
+    board(ctx, wi.x - 14, wi.y + wi.h, wi.w + 28, 12);
 
-  // A plain painted band low on the wall: two stripes and a row of small squares set on their points, no writing.
-  ctx.fillStyle = "#2f6f6a";
-  ctx.fillRect(0, 576, w, 34);
-  ctx.fillStyle = PAL.cream;
-  ctx.fillRect(0, 572, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 25; x < w; x += 50) {
+    // A plain painted band low on the wall: two stripes and a row of small squares set on their points, no writing.
+    ctx.fillStyle = "#2f6f6a";
+    ctx.fillRect(0, 576, w, 34);
+    ctx.fillStyle = PAL.cream;
+    ctx.fillRect(0, 572, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 25; x < w; x += 50) {
+      ctx.beginPath();
+      ctx.moveTo(x, 582);
+      ctx.lineTo(x + 9, 593);
+      ctx.lineTo(x, 604);
+      ctx.lineTo(x - 9, 593);
+      ctx.closePath();
+      fillStroke(ctx, x % 100 === 25 ? PAL.ochre : PAL.cream, null);
+    }
+    // The floor: worn boards and a long plain rug.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#9a7048"],
+      [1, "#5a3a22"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(60,36,16,0.35)";
+    ctx.lineWidth = 1.6;
+    for (const y of [floor + 30, floor + 64]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
+    rounded(ctx, CQR_TABLE.x - 30, floor + 8, CQR_TABLE.w + 60, 34, 6);
+    fillStroke(ctx, "#8a3a2e", INK, 1.6);
+    ctx.strokeStyle = "rgba(243,230,200,0.55)";
+    ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.moveTo(x, 582);
-    ctx.lineTo(x + 9, 593);
-    ctx.lineTo(x, 604);
-    ctx.lineTo(x - 9, 593);
-    ctx.closePath();
-    fillStroke(ctx, x % 100 === 25 ? PAL.ochre : PAL.cream, null);
-  }
-  // The floor: worn boards and a long plain rug.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#9a7048"],
-    [1, "#5a3a22"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(60,36,16,0.35)";
-  ctx.lineWidth = 1.6;
-  for (const y of [floor + 30, floor + 64]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
+    ctx.moveTo(CQR_TABLE.x - 20, floor + 25);
+    ctx.lineTo(CQR_TABLE.x + CQR_TABLE.w + 20, floor + 25);
     ctx.stroke();
-  }
-  rounded(ctx, CQR_TABLE.x - 30, floor + 8, CQR_TABLE.w + 60, 34, 6);
-  fillStroke(ctx, "#8a3a2e", INK, 1.6);
-  ctx.strokeStyle = "rgba(243,230,200,0.55)";
-  ctx.lineWidth = 3;
-  ctx.beginPath();
-  ctx.moveTo(CQR_TABLE.x - 20, floor + 25);
-  ctx.lineTo(CQR_TABLE.x + CQR_TABLE.w + 20, floor + 25);
-  ctx.stroke();
 
+  }
   // The low bench under the window, with the round brass tray, the coffee pot and two small cups on it.
   const be = CQR_BENCH;
   board(ctx, be.x, be.top, be.w, 14);

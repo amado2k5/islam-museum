@@ -129,70 +129,73 @@ function windowOf(ctx: Ctx, rng: Rng, o: { x: number; y: number; w: number; h: n
 }
 
 /** The whole hall behind the figures and the sheets, 2400 by 720 game pixels. */
-export function idrisiHall(scale: number): Painted {
+export function idrisiHall(scale: number, bare = false): Painted {
   const w = ISR_WORLD.width;
   const h = ISR_WORLD.height;
   const floor = ISR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-idrisi-hall");
 
-  // The wall by day: warm sand, paler high up where the light from the windows falls.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#f1e4c6"],
-    [0.6, "#e4cfa4"],
-    [1, "#cfb27e"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 220; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.6) ? `rgba(255,248,226,${rng.range(0.04, 0.1)})` : `rgba(120,80,40,${rng.range(0.02, 0.05)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // A band of star tiles along the wall, as in the other rooms, bright by day.
-  ctx.fillStyle = "#7a4a26";
-  ctx.fillRect(0, 556, w, 54);
-  ctx.fillStyle = PAL.brass;
-  ctx.fillRect(0, 552, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? PAL.terracotta : PAL.teal, PAL.cream);
-  // The floor: pale stone slabs.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#d6c49e"],
-    [1, "#9c8a66"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(90,70,40,0.4)";
-  ctx.lineWidth = 1.6;
-  for (let x = -300; x < w + 300; x += 96) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor);
-    ctx.lineTo(x + (x - 1200) * 0.3, h);
-    ctx.stroke();
-  }
-  for (const y of [floor + 30, floor + 70]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall by day: warm sand, paler high up where the light from the windows falls.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#f1e4c6"],
+      [0.6, "#e4cfa4"],
+      [1, "#cfb27e"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 220; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.6) ? `rgba(255,248,226,${rng.range(0.04, 0.1)})` : `rgba(120,80,40,${rng.range(0.02, 0.05)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // A band of star tiles along the wall, as in the other rooms, bright by day.
+    ctx.fillStyle = "#7a4a26";
+    ctx.fillRect(0, 556, w, 54);
+    ctx.fillStyle = PAL.brass;
+    ctx.fillRect(0, 552, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? PAL.terracotta : PAL.teal, PAL.cream);
+    // The floor: pale stone slabs.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#d6c49e"],
+      [1, "#9c8a66"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(90,70,40,0.4)";
+    ctx.lineWidth = 1.6;
+    for (let x = -300; x < w + 300; x += 96) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor);
+      ctx.lineTo(x + (x - 1200) * 0.3, h);
+      ctx.stroke();
+    }
+    for (const y of [floor + 30, floor + 70]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
 
-  // The tall windows, and the sunlight they let fall across the wall and the floor.
-  for (const o of ISR_WINDOWS) {
-    windowOf(ctx, rng, o);
-    ctx.fillStyle = "rgba(255,246,214,0.16)";
-    ctx.beginPath();
-    ctx.moveTo(o.x, o.y + o.h);
-    ctx.lineTo(o.x + o.w, o.y + o.h);
-    ctx.lineTo(o.x + o.w + 150, floor + 60);
-    ctx.lineTo(o.x + 110, floor + 60);
-    ctx.closePath();
-    ctx.fill();
-  }
+    // The tall windows, and the sunlight they let fall across the wall and the floor.
+    for (const o of ISR_WINDOWS) {
+      windowOf(ctx, rng, o);
+      ctx.fillStyle = "rgba(255,246,214,0.16)";
+      ctx.beginPath();
+      ctx.moveTo(o.x, o.y + o.h);
+      ctx.lineTo(o.x + o.w, o.y + o.h);
+      ctx.lineTo(o.x + o.w + 150, floor + 60);
+      ctx.lineTo(o.x + 110, floor + 60);
+      ctx.closePath();
+      ctx.fill();
+    }
 
+  }
   // The tall shelf: its top and its two shelves are perches; the stack of loose sheets is placed on its top by the scene.
   const sh = ISR_SHELF;
   ctx.fillStyle = linear(ctx, sh.x, 0, sh.x + sh.w, 0, [

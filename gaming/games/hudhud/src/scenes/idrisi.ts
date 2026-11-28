@@ -5,7 +5,7 @@
 // broken red line on every seam that does not match), the stack of loose sheets on the tall shelf with the feather under
 // it, and the lamp by the table. What happens is decided in sim/idrisiroom.ts and sim/sheets.ts.
 import { IDRISI_LOOK, mapHelper as paintHelper, portrait, scholar as paintScholar } from "../art/cast";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { idrisiHall, lamp as paintLamp, liftFrame, looseStack, seamMark, sheetArt, sheetShadow } from "../art/idrisi";
 import { ISR_APPROACH, ISR_LAMP, ISR_LAYOUT, ISR_STACK, ISR_START, ISR_TABLE, ISR_TILE, ISR_WORLD, isrThings, placeAt, type IsrSpeaker, type IsrThing } from "../content/idrisi-room";
@@ -76,6 +76,10 @@ export class IdrisiScene extends RoomScene<IdrisiSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "idrisi-hall", paint: () => idrisiHall(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const v = this.host.view();

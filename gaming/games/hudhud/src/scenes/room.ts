@@ -84,6 +84,8 @@ export type Box = Phaser.GameObjects.Container;
 export const ADD = Phaser.BlendModes.ADD;
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
+const SENT = Symbol("portraits");
+
 export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Scene {
   protected host!: H;
   protected q = QUALITY.medium;
@@ -114,12 +116,15 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
   private doorLit!: Img;
   private doorDark!: Img;
   /** The painted art (art/painted.ts), each part true once its pictures have loaded; until then the drawn look stays. */
-  protected painted = { bird: false, keeper: false, backdrop: false, doors: false, props: [] as string[] };
+  protected painted = { bird: false, keeper: false, backdrop: false, doors: false, props: [] as string[], faces: [] as string[] };
   private birdPaint: Img | null = null;
   private keeperPaint: Img | null = null;
   /** Seconds left of the peck the bird shows after touching something. */
   private peckT = 0;
   private loaded = new Set<string>();
+  /** The faces the room gave the talk, and the painted ones put in their place (by speaker). */
+  private faces: Record<string, string> = {};
+  private paintedFaces: Record<string, string> | null = null;
   private gone = false;
   private doorGlow!: Img;
   private doorLine!: Img;
@@ -135,6 +140,16 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
   }
   init(data: { host: H }): void {
     this.host = data.host;
+    // The faces the room gives the talk are kept, so that the painted ones can be put in their place once loaded.
+    const host = data.host as H & { [SENT]?: (urls: Record<string, string>) => void };
+    if (!host[SENT]) {
+      const send = host.portraits.bind(host);
+      host[SENT] = send;
+      host.portraits = (urls) => {
+        this.faces = urls;
+        send(this.paintedFaces ? { ...urls, ...this.paintedFaces } : urls);
+      };
+    }
     // The room is started again on the same object (a new play): the door is closed and not yet gone through.
     this.went = false;
     this.doorShown = 0;
@@ -325,11 +340,12 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     for (const [key, url] of Object.entries(files)) if (!this.textures.exists(key)) this.load.image(key, url);
     this.load.on(Phaser.Loader.Events.FILE_COMPLETE, (key: string) => this.loaded.add(key));
     this.load.once(Phaser.Loader.Events.COMPLETE, () => {
-      if (!this.gone) this.applyPainted(Object.keys(files));
+      if (!this.gone) this.applyPainted(files);
     });
     this.load.start();
   }
-  private applyPainted(keys: string[]): void {
+  private applyPainted(files: Record<string, string>): void {
+    const keys = Object.keys(files);
     const have = (k: string) => this.textures.exists(k) && this.textures.get(k).key !== "__MISSING";
     const all = (prefix: string) => keys.filter((k) => k.startsWith(prefix)).every(have);
     const room = ROOM_ART[this.sys.settings.key];
@@ -348,6 +364,14 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
       c.box.add(this.keeperPaint);
       for (const part of c.box.list as Img[]) if (part !== this.keeperPaint) part.setAlpha(0);
       this.painted.keeper = true;
+    }
+    // Faces for the talk: the bird's head, the explorer's, and the room's figure seen from behind.
+    const faces: Record<string, string> = {};
+    for (const [key, url] of Object.entries(files)) if (key.startsWith("pa:face:") && have(key)) faces[key.slice(8)] = url;
+    if (Object.keys(faces).length) {
+      this.paintedFaces = faces;
+      this.painted.faces = Object.keys(faces);
+      (this.host as H & { [SENT]: (urls: Record<string, string>) => void })[SENT]({ ...this.faces, ...faces });
     }
     if (!room) return;
     // The doors: the room's own, closed and lit, standing where the drawn door stood.
@@ -608,7 +632,7 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
       objects: this.children.length + [this.root, this.main, this.far, this.mid, this.front].reduce((n, c) => n + c.length, 0),
       tweens: this.tweens.getTweens().length,
       frames: this.frames.summary(),
-      painted: { ...this.painted, props: [...this.painted.props] },
+      painted: { ...this.painted, props: [...this.painted.props], faces: [...this.painted.faces] },
     };
   }
   resetFrames(): void {
@@ -621,7 +645,8 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     this.loaded.clear();
     this.birdPaint = null;
     this.keeperPaint = null;
-    this.painted = { bird: false, keeper: false, backdrop: false, doors: false, props: [] };
+    this.painted = { bird: false, keeper: false, backdrop: false, doors: false, props: [], faces: [] };
+    this.paintedFaces = null;
     this.input.removeAllListeners();
     this.tweens.killAll();
     for (const key of this.uploaded.keys()) this.textures.remove(key);

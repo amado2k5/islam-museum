@@ -86,6 +86,9 @@ export interface RoomArt {
   mid: boolean;
   /** Drawn textures (by key) repainted with a painted object from the sheet, in the same frame. */
   props: Record<string, PropBox>;
+  /** Painted faces for the talk, by speaker key: the room's scholar painted at work and seen from behind (so no face
+   * of a named person is shown), and a helper or an animal where a painted one of the same kind has come. */
+  faces?: Record<string, string>;
 }
 /**
  * The rooms whose painted art has come, by scene key. Judged by Claude on 28 November 2026 (founder's authorisation of
@@ -96,7 +99,7 @@ export interface RoomArt {
  * bases) and al-Jazari's lever arm keep their drawn shapes for the same reason.
  */
 export const ROOM_ART: Record<string, RoomArt> = {
-  workshop: { folder: "ibn-al-haytham-workshop", backdrop: false, mid: false, props: {} },
+  workshop: { folder: "ibn-al-haytham-workshop", backdrop: false, mid: false, props: {}, faces: { scholar: "figures/ibn-al-haytham", cat: "animals/cat" } },
   jazari: {
     folder: "al-jazari-workshop",
     backdrop: true,
@@ -107,10 +110,11 @@ export const ROOM_ART: Record<string, RoomArt> = {
       "part-dragon": { x: 451, y: 34, w: 348, h: 346 },
       "part-vessel": { x: 894, y: 61, w: 287, h: 335 },
     },
+    faces: { jazari: "figures/al-jazari", apprentice: "helpers/helper-1" },
   },
   // The observatory's and the study's middle layers hold rings, weights and a balance that look like the things the
   // player touches: they are left out, so that nothing on screen seems to be a thing it is not.
-  tusi: { folder: "al-tusi-observatory", backdrop: true, mid: false, props: {} },
+  tusi: { folder: "al-tusi-observatory", backdrop: true, mid: false, props: {}, faces: { tusi: "figures/al-tusi", girl: "helpers/helper-3" } },
   khwarizmi: {
     folder: "al-khwarizmi-study",
     backdrop: true,
@@ -121,7 +125,22 @@ export const ROOM_ART: Record<string, RoomArt> = {
       "weight-number": { x: 147, y: 86, w: 151, h: 263 },
       scoop: { x: 497, y: 473, w: 285, h: 293 },
     },
+    faces: { khwarizmi: "figures/al-khwarizmi" },
   },
+  // The nine later rooms (28 November 2026): the far layer, the front layer and the doors. Their middle layers repeat
+  // the tables, shelves, stands, rings, boards and benches the rules use, and their objects lack the signs, dots and
+  // states the rules give the drawn ones, so neither is used; the drawn ones stay. A helper gets a painted face only where
+  // one of the same kind has come (the girls, the apprentice, the boy who carries the copies, the young helper); the
+  // children whose painted look has not come keep their drawn faces.
+  kindi: { faces: { kindi: "figures/al-kindi" }, folder: "al-kindi-library", backdrop: true, mid: false, props: {} },
+  idrisi: { faces: { idrisi: "figures/al-idrisi", helper: "helpers/helper-2" }, folder: "al-idrisi-map-room", backdrop: true, mid: false, props: {} },
+  razi: { faces: { razi: "figures/al-razi" }, folder: "al-razi-study", backdrop: true, mid: false, props: {} },
+  karima: { faces: { karima: "figures/karima", boy: "helpers/helper-4" }, folder: "karima-copying-room", backdrop: true, mid: false, props: {} },
+  battuta: { faces: { ibn: "figures/ibn-battuta" }, folder: "ibn-battuta-inn", backdrop: true, mid: false, props: {} },
+  coffee: { folder: "coffee-room", backdrop: true, mid: false, props: {} },
+  jahiz: { faces: { voice: "figures/al-jahiz", kid: "helpers/helper-3" }, folder: "al-jahiz-room", backdrop: true, mid: false, props: {} },
+  alhambra: { faces: { kid: "helpers/helper-3" }, folder: "palace-court", backdrop: true, mid: false, props: {} },
+  samarkand: { folder: "samarkand-paper-workshop", backdrop: true, mid: false, props: {} },
 };
 
 /** Every painted file a room may load, by its texture key. */
@@ -130,6 +149,8 @@ export function roomFiles(scene: string, keeper: Keeper): Record<string, string>
   for (const f of BIRD_FRAMES) files[`pa:bird:${f}`] = paintedUrl(`bird/${f}.webp`);
   const look = keeperLook(keeper);
   for (const f of KEEPER_FRAMES) files[`pa:keeper:${f}`] = paintedUrl(`keeper/${look}-${f}.webp`);
+  files["pa:face:hudhud"] = paintedUrl("bird/portrait.webp");
+  files["pa:face:keeper"] = paintedUrl(`keeper/${look}-portrait.webp`);
   const room = ROOM_ART[scene];
   if (room) {
     const at = (n: string) => paintedUrl(`rooms/${room.folder}/${n}.webp`);
@@ -137,6 +158,7 @@ export function roomFiles(scene: string, keeper: Keeper): Record<string, string>
     files["pa:door-lit"] = at("door-lit");
     if (room.backdrop) for (const n of ["background-far", ...(room.mid ? ["background-mid"] : []), "foreground"]) files[`pa:${n}`] = at(n);
     if (Object.keys(room.props).length) files["pa:props"] = at("props-sheet");
+    for (const [speaker, path] of Object.entries(room.faces ?? {})) files[`pa:face:${speaker}`] = paintedUrl(`${path}.webp`);
   }
   return files;
 }
