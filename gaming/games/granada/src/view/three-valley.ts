@@ -2023,6 +2023,51 @@ export class ValleyRenderer {
     return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, models: [...this.models], modelFailures: [...this.modelFailures] };
   }
 
+  /** Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1. */
+  debug(): { buildings: Array<{ name: string; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number }> } | null {
+    const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+    const hasDebug = new URLSearchParams(location.search).has("debug");
+    if (!isLocal || !hasDebug) return null;
+
+    const buildings: Array<{ name: string; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number }> = [];
+
+    // Collect houses (authored buildings)
+    this.houses.forEach((meshes, i) => {
+      for (const mesh of meshes) {
+        const box = new THREE.Box3().setFromObject(mesh);
+        const pos = mesh.position;
+        buildings.push({
+          name: `house-${i}`,
+          position: [pos.x, pos.y, pos.z],
+          boundingBox: {
+            min: [box.min.x, box.min.y, box.min.z],
+            max: [box.max.x, box.max.y, box.max.z],
+          },
+          baseHeight: box.min.y,
+        });
+      }
+    });
+
+    // Collect placed meshes (buildings placed during play)
+    for (const [id, meshes] of this.placedMeshes) {
+      for (const mesh of meshes) {
+        const box = new THREE.Box3().setFromObject(mesh);
+        const pos = mesh.position;
+        buildings.push({
+          name: `placed-${id}`,
+          position: [pos.x, pos.y, pos.z],
+          boundingBox: {
+            min: [box.min.x, box.min.y, box.min.z],
+            max: [box.max.x, box.max.y, box.max.z],
+          },
+          baseHeight: box.min.y,
+        });
+      }
+    }
+
+    return { buildings };
+  }
+
   dispose(): void {
     this.disposed = true;
     for (const meshes of this.placedMeshes.values()) for (const m of meshes) m.geometry.dispose();
