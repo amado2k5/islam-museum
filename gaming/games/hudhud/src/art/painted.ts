@@ -86,6 +86,8 @@ export interface RoomArt {
   mid: boolean;
   /** Drawn textures (by key) repainted with a painted object from the sheet, in the same frame. */
   props: Record<string, PropBox>;
+  /** Drawn textures (by key) repainted with a whole painted picture (an animal), cut to the box given (in its pixels). */
+  sprites?: Record<string, { path: string; box: PropBox }>;
   /** Painted faces for the talk, by speaker key: the room's scholar painted at work and seen from behind (so no face
    * of a named person is shown), and a helper or an animal where a painted one of the same kind has come. */
   faces?: Record<string, string>;
@@ -136,7 +138,8 @@ export const ROOM_ART: Record<string, RoomArt> = {
   idrisi: { faces: { idrisi: "figures/al-idrisi", helper: "helpers/helper-2" }, folder: "al-idrisi-map-room", backdrop: true, mid: false, props: {} },
   razi: { faces: { razi: "figures/al-razi" }, folder: "al-razi-study", backdrop: true, mid: false, props: {} },
   karima: { faces: { karima: "figures/karima", boy: "helpers/helper-4" }, folder: "karima-copying-room", backdrop: true, mid: false, props: {} },
-  battuta: { faces: { ibn: "figures/ibn-battuta" }, folder: "ibn-battuta-inn", backdrop: true, mid: false, props: {} },
+  // The camel resting in the inn's last arch: the painted camel, standing, in the drawn one's frame.
+  battuta: { faces: { ibn: "figures/ibn-battuta" }, folder: "ibn-battuta-inn", backdrop: true, mid: false, props: {}, sprites: { camel: { path: "animals/camel", box: { x: 23, y: 51, w: 1211, h: 1115 } } } },
   coffee: { folder: "coffee-room", backdrop: true, mid: false, props: {} },
   jahiz: { faces: { voice: "figures/al-jahiz", kid: "helpers/helper-3" }, folder: "al-jahiz-room", backdrop: true, mid: false, props: {} },
   alhambra: { faces: { kid: "helpers/helper-3" }, folder: "palace-court", backdrop: true, mid: false, props: {} },
@@ -159,6 +162,7 @@ export function roomFiles(scene: string, keeper: Keeper): Record<string, string>
     if (room.backdrop) for (const n of ["background-far", ...(room.mid ? ["background-mid"] : []), "foreground"]) files[`pa:${n}`] = at(n);
     if (Object.keys(room.props).length) files["pa:props"] = at("props-sheet");
     for (const [speaker, path] of Object.entries(room.faces ?? {})) files[`pa:face:${speaker}`] = paintedUrl(`${path}.webp`);
+    for (const [key, sp] of Object.entries(room.sprites ?? {})) files[`pa:sprite:${key}`] = paintedUrl(`${sp.path}.webp`);
   }
   return files;
 }
@@ -169,4 +173,24 @@ export function fitProp(box: PropBox, w: number, h: number): { x: number; y: num
   const dw = box.w * k;
   const dh = box.h * k;
   return { x: (w - dw) / 2, y: h - dh, w: dw, h: dh };
+}
+
+/** The sky of a world (1 to 10), shown for a moment as the journey goes on to a room of that world. */
+export const journeySky = (world: number): string => paintedUrl(`journey/sky-world-${world}.webp`);
+/** The painted pieces of the page around the game: the talk's frame, the main buttons' frame and the Atlas's medallion. */
+export const UI_ART = {
+  frame: () => paintedUrl("ui/dialogue-frame.webp"),
+  button: () => paintedUrl("ui/button.webp"),
+  medallion: () => paintedUrl("ui/medallion.webp"),
+} as const;
+/** A painted picture for the page, once it has loaded; null when the media are off or it did not come. */
+export function paintedImage(url: string): Promise<HTMLImageElement | null> {
+  if (!PAINTED_ON || typeof Image !== "function") return Promise.resolve(null);
+  return new Promise((done) => {
+    const img = new Image();
+    img.decoding = "async";
+    img.onload = () => done(img);
+    img.onerror = () => done(null);
+    img.src = url;
+  });
 }
