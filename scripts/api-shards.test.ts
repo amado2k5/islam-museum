@@ -44,13 +44,17 @@ describe("shardFile", () => {
 // Opt-in because it parses every whole file (the largest near 80 MB), which ran the full parallel `npm test` out of heap.
 const API = join(__dirname, "..", "site", "public", "api", "v1");
 const SHARDS = join(API, "shards");
+// Since step 3 the whole files live in .cache/api-bulk/ and the old paths hold manifests.
+const BULK_API = join(__dirname, "..", ".cache", "api-bulk", "api", "v1");
 describe.skipIf(!process.env.API_SHARDS_DISK || !existsSync(SHARDS))("shards on disk equal the whole files", () => {
-  for (const kind of ["class", "feature"] as const) {
+  for (const kind of ["class", "feature", "graph"] as const) {
     for (const name of existsSync(join(SHARDS, kind)) ? readdirSync(join(SHARDS, kind)) : []) {
       it(`${kind}/${name}`, () => {
         const dir = join(SHARDS, kind, name);
         const m = JSON.parse(readFileSync(join(dir, "manifest.json"), "utf8"));
-        const whole = JSON.parse(readFileSync(join(API, m.source.replace("/api/v1/", "")), "utf8"));
+        const raw = readFileSync(join(BULK_API, m.source.replace("/api/v1/", "")), "utf8");
+        const whole = m.source.endsWith(".ndjson") ? raw.split("\n").filter(Boolean).map((l) => JSON.parse(l)) : JSON.parse(raw);
+        expect(JSON.parse(readFileSync(join(API, m.source.replace("/api/v1/", "")), "utf8"))).toEqual(m);
         const items = Array.isArray(whole) ? whole : whole.items;
         const got: string[] = [];
         for (const s of m.shards) {

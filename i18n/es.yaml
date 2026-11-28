@@ -4021,16 +4021,13 @@ developers:
   ep1: 'El índice de la API: versión, las 22 clases de registro y las licencias en
     formato legible por máquina.'
   ep2: 'Totales en vivo: cuántos registros existen y cuántos por clase.'
-  ep3: Todos los registros de una clase en un único arreglo JSON; por ejemplo, las
-    10.884 personas.
+  ep3: 'Un manifiesto de una clase: cuántos registros tiene y sus fragmentos acotados. El índice completo de la clase está en cada versión publicada del conjunto de datos.'
   ep4: 'Un registro completo: etiquetas y resúmenes en siete idiomas, sus datos estructurados,
     sus fuentes y sus conexiones precalculadas.'
   ep0: 'La puerta de entrada: qué contiene esta API, sus archivos y carpetas, y dónde
     está su descripción OpenAPI.'
-  ep5: Los registros y esbozos de todo el grafo, un objeto JSON por línea ({nodeLines}
-    líneas).
-  ep6: Cada conexión entre registros, una por línea ({edgeLines}); cada una lleva
-    las fuentes en las que se apoya.
+  ep5: 'Un manifiesto de los registros y esbozos del grafo ({nodeLines} líneas en el archivo completo): sus fragmentos por clase. El archivo completo, islam-museum-nodes.ndjson.gz, está en cada versión publicada del conjunto de datos.'
+  ep6: 'Un manifiesto de las conexiones entre registros ({edgeLines}, cada una con sus fuentes): sus fragmentos por la clase del registro. El archivo completo, islam-museum-edges.ndjson.gz, está en cada versión publicada del conjunto de datos.'
   ep7: 'Widgets insertables para tus propias páginas: una tarjeta de dato y el itinerario
     de la semana, en árabe, inglés o urdu.'
   ep9: 'Partes acotadas del índice de una clase: un manifiesto nombra cada fragmento, dividido por las primeras letras del slug. El índice completo sigue igual.'

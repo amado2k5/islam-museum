@@ -9853,15 +9853,13 @@ developers:
   ep1: 'Indeks antarmuka: versi, dua puluh dua jenis catatan, dan lisensi dalam format
     yang dapat dibaca mesin.'
   ep2: 'Angka live: berapa banyak rekor yang ada, dan berapa banyak di setiap kategori.'
-  ep3: Semua satu kelas mencatat dalam satu array JSON — seperti semua 10.884 orang.
+  ep3: 'Manifes untuk satu kelas: berapa banyak catatannya dan pecahan terbatasnya. Indeks lengkap kelas ada di setiap rilis dataset.'
   ep4: 'Satu catatan lengkap: nama dan abstrak dalam tujuh bahasa, data terstruktur,
     sumber, dan hubungan yang telah dihitung sebelumnya.'
   ep0: 'Pintu depan: file dan folder yang terdapat dalam antarmuka ini, dan di mana
     dijelaskan dalam format OpenAPI.'
-  ep5: Catatan gambar dan semua thread mereka sendiri, satu objek JSON per baris ({nodeLines}
-    baris).
-  ep6: Setiap hubungan antara catatan, satu di setiap baris ({edgeLines}) — dan setiap
-    hubungan membawa sumber yang menjadi dasarnya.
+  ep5: 'Manifes untuk catatan dan rintisan graf ({nodeLines} baris dalam berkas lengkap): pecahannya menurut kelas. Berkas lengkap, islam-museum-nodes.ndjson.gz, ada di setiap rilis dataset.'
+  ep6: 'Manifes untuk hubungan antarcatatan ({edgeLines}, masing-masing dengan sumbernya): pecahannya menurut kelas catatan. Berkas lengkap, islam-museum-edges.ndjson.gz, ada di setiap rilis dataset.'
   ep7: 'Modul yang dapat disematkan di halaman Anda: kartu informasi dan jalur mingguan,
     dalam bahasa Arab, Inggris, atau Urdu.'
   ep9: 'Bagian terbatas dari indeks satu kelas: sebuah manifes menyebut setiap pecahan, dibagi menurut huruf awal slug. Indeks lengkap tetap seperti semula.'

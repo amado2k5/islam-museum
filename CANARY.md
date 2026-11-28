@@ -13,10 +13,24 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.0.0 — 2026-11-28
+### Breaking
+- **No API address returns the whole collection any more; full downloads move to the dataset releases.** This change is submission-impacting (DPGA, UNESCO), and the lines it makes untrue are listed in `docs/engineering/90-api-tightening-analysis.md` section 10. Each browser's whole file (such as `/api/v1/ansab.json`, which was 60 MB), each class index (`/api/v1/<class>/index.json`) and the two whole-graph files (`/api/v1/graph/nodes.ndjson`, 240 MB, and `edges.ndjson`) now answer, at the same address, with a small manifest. The manifest gives the total and lists bounded parts of at most about 5 MB (under `/api/v1/shards/`), with a link to the full file on the dataset release.
+  - **The graph paths' format changed:** the two graph paths now return JSON, not one record per line.
+  - **Search synonyms:** the whole-map search synonym files (`/search-synonyms.<lang>.json`, about 100 MB each) are no longer published. The search page never read them; it reads the small parts, which are unchanged.
+  - **Where the full data is:** complete and free (CC0) on every GitHub release (`islam-museum-nodes.ndjson.gz`, `islam-museum-edges.ndjson.gz`, `islam-museum-api-bulk.tar.gz`), starting with the founder's next release.
+  - **What a visitor sees:** nothing changes. No page, explorer or game read these files, and every link to them still opens.
+  - **Documentation:** the developers page (machine translations in all seven languages), the OpenAPI description and `docs/data/README.md` say where things moved. The cite page's download links now point to the release.
+  - **Unchanged:** `llms.txt`.
+  - **Rolling back:** the founder redeploys the previous build.
+  - Step 3 of the approved API tightening.
+
 ## v2.33.0 — 2026-11-28
 ### Tests
 - **The Golden Age board can now report its standing-gate facts.** A read-only `debug()` on the 3D stage answers only on localhost with `?debug=1`: per plot it returns the structure's bounding box, its lowest point, whether any of it reaches the ground datum, and the shadow-map settings. The new `tools/golden-age-standing-gates.ts` measures terrain contact, collisions between plots, real-click selection, shadows and duplicate placements, and writes the evidence under `docs/gaming/evidence/golden-age/standing-gates/`. All five gates pass; nothing a player sees changed.
 
+### Fixed
+- **Granada's lot houses now stand on their ground.** The standing-gates check was loosened to six metres, so every house passed while sitting a quarter-metre under the soil. The check now holds buildings to five centimetres against the lowest ground under their footprint, and each house and player-placed building is seated on it when it appears.
 ### Added
 - **Whole-collection downloads are now attached to each dataset release.** When the founder publishes a GitHub release, a new workflow builds the graph from that release and attaches the full record list (`islam-museum-nodes.ndjson.gz`, about 57 MB), the full connection list (`islam-museum-edges.ndjson.gz`) and one archive of every class index, every browser's whole file and the whole search-synonym maps (about 235 MB). They are free to use (CC0). This is step 1 of the API tightening (`docs/engineering/90-api-tightening-analysis.md`): the complete data stays freely downloadable while the API moves to bounded parts. The workflow runs only on a release the founder publishes himself, and it never deploys anything. It has not run yet; the files appear with the next release.
 - **The API now offers every large whole-collection file in bounded parts as well.** Each class index (`/api/v1/<class>/index.json`) and each browser's whole file (such as `/api/v1/ansab.json`, 60 MB) now has a small manifest and parts of at most about 5 MB beside it, under `/api/v1/shards/class/<class>/` and `/api/v1/shards/feature/<feature>/`. Parts are split by section, then by the first letters of the record's id, so a change rewrites only the parts it touches. Nothing was removed or changed: every old file is still written exactly as before, and no page of the site reads any of these files. This is step 2 of the approved API tightening (`docs/engineering/90-api-tightening-analysis.md`). It is documented in the OpenAPI description, `docs/data/README.md` and the developers page. The developers page's two new lines are machine translations in all seven languages, not yet read by a person.
