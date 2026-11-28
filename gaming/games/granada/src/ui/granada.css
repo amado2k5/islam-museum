@@ -265,3 +265,7 @@ body.photo.photo-bare .photobar { display: none; }
 .chain-step b { color: var(--ink); }
 .map .opens { cursor: pointer; }
 .map .opens:focus-visible { outline: 3px solid #f2c14e; outline-offset: 2px; }
+
+/* The painted title picture at the head of the brief: no text on it, so it reads the same in every language and
+   direction. Hidden until the file has loaded (app.ts, titleArt). */
+.brief-title-art { block-size: clamp(120px, 26vh, 240px); margin: 0 0 8px; border-radius: 8px; background-size: cover; background-position: center; }
