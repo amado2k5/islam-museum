@@ -61,6 +61,7 @@ import { PLACES_TAG, PLACE_CORPORA, placeCorpusOf, placeSectionOf, type PlaceCor
 import { existsSync, readdirSync } from "node:fs";
 import { canonSearchIndex } from "./search-canon.js";
 import { buildSynonyms } from "./derive.js";
+import { shardFile } from "./api-shards.js";
 
 const OUT = p("site", "public", "api", "v1");
 /** Every file written, relative to /api/v1/: the API's own index (index.json) is this list, so it cannot name a file that does not exist. */
@@ -1129,6 +1130,9 @@ export function exportApi(c: Compiled) {
     docs: "https://github.com/amado2k5/islam-museum/blob/main/docs/plan/09-ai-content-pipeline.md",
     license: { prose: "CC BY-SA 4.0", data: "CC0 1.0" },
   }, null, 1));
+  // Bounded shards of every whole-class index and whole-feature file (docs/engineering/90-api-tightening-analysis.md, step 2):
+  // a manifest plus shards keyed by section and slug prefix, written beside the old files, which stay exactly as they are.
+  exportShards();
   // The front door: /api/v1/index.json names what is here, from the list of files this run wrote.
   const top = [...new Set(written.map((f) => (f.includes("/") ? `${f.split("/")[0]}/` : f)))].sort();
   write("index.json", JSON.stringify({
@@ -1140,6 +1144,20 @@ export function exportApi(c: Compiled) {
     folders: top.filter((f) => f.endsWith("/")).map((f) => `/api/v1/${f}`),
   }, null, 1));
   return real.length;
+}
+
+/** Writes /api/v1/shards/{class,feature}/<name>/ for every whole file written so far (scripts/api-shards.ts). */
+function exportShards() {
+  const classIndex = new Set(CLASSES.map((k) => `${k}/index.json`));
+  const wholes = written.filter((f) => classIndex.has(f) || (!f.includes("/") && f.endsWith(".json") && f !== "index.json" && f !== "openapi.json"));
+  for (const rel of wholes) {
+    const kind = classIndex.has(rel) ? "class" : "feature";
+    const name = kind === "class" ? rel.split("/")[0] : rel.replace(/\.json$/, "");
+    const sharded = shardFile(kind, name, `/api/v1/${rel}`, JSON.parse(rf(`${OUT}/${rel}`, "utf8")));
+    if (!sharded) continue;
+    for (const [f, body] of sharded.files) write(f, JSON.stringify(body));
+    write(`shards/${kind}/${name}/manifest.json`, JSON.stringify(sharded.manifest, null, 1));
+  }
 }
 
 const shortText = (s: string | undefined, n = 120) => (s && s.length > n ? s.slice(0, n).replace(/\s+\S*$/, "") + "…" : s ?? "");

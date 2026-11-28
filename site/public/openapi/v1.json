@@ -1645,6 +1645,128 @@
           }
         }
       }
+    },
+    "/shards/class/{class}/manifest.json": {
+      "get": {
+        "operationId": "getClassShardManifest",
+        "summary": "Shards of one class index",
+        "description": "A bounded view of /{class}/index.json: the total, and every shard (key, href, count). Shards are split by the first letters of the slug, each at most 5 MB. The whole index is unchanged.",
+        "responses": {
+          "200": {
+            "description": "A bounded view of /{class}/index.json: the total, and every shard (key, href, count). Shards are split by the first letters of the slug, each at most 5 MB. The whole index is unchanged.",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      },
+      "parameters": [
+        {
+          "name": "class",
+          "in": "path",
+          "required": true,
+          "description": "An entity class, as in /{class}/index.json",
+          "schema": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "/shards/class/{class}/{key}.json": {
+      "get": {
+        "operationId": "getClassShard",
+        "summary": "One shard of a class index",
+        "description": "Records of one class whose slug starts with the shard's prefix: {class, shard, generated, count, items}.",
+        "responses": {
+          "200": {
+            "description": "Records of one class whose slug starts with the shard's prefix: {class, shard, generated, count, items}.",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      },
+      "parameters": [
+        {
+          "name": "class",
+          "in": "path",
+          "required": true,
+          "description": "An entity class, as in /{class}/index.json",
+          "schema": {
+            "type": "string"
+          }
+        },
+        {
+          "name": "key",
+          "in": "path",
+          "required": true,
+          "description": "A shard key listed in the manifest: a section, or a section and a slug prefix such as all.ab",
+          "schema": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "/shards/feature/{feature}/manifest.json": {
+      "get": {
+        "operationId": "getFeatureShardManifest",
+        "summary": "Shards of one feature file",
+        "description": "A bounded view of /{feature}.json: the total, every shard (key, href, count), small extra fields such as subjects inline and larger ones under parts. Shards are split by section and then by slug prefix, each at most 5 MB. The whole file is unchanged.",
+        "responses": {
+          "200": {
+            "description": "A bounded view of /{feature}.json: the total, every shard (key, href, count), small extra fields such as subjects inline and larger ones under parts. Shards are split by section and then by slug prefix, each at most 5 MB. The whole file is unchanged.",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      },
+      "parameters": [
+        {
+          "name": "feature",
+          "in": "path",
+          "required": true,
+          "description": "A whole-feature file's name without .json, for example ansab, ulama, places",
+          "schema": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "/shards/feature/{feature}/{key}.json": {
+      "get": {
+        "operationId": "getFeatureShard",
+        "summary": "One shard of a feature file",
+        "description": "Records of one feature in one section (and slug prefix): {feature, shard, generated, count, items}.",
+        "responses": {
+          "200": {
+            "description": "Records of one feature in one section (and slug prefix): {feature, shard, generated, count, items}.",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      },
+      "parameters": [
+        {
+          "name": "feature",
+          "in": "path",
+          "required": true,
+          "description": "A whole-feature file's name without .json, for example ansab, ulama, places",
+          "schema": {
+            "type": "string"
+          }
+        },
+        {
+          "name": "key",
+          "in": "path",
+          "required": true,
+          "description": "A shard key listed in the manifest: a section, or a section and a slug prefix such as all.ab",
+          "schema": {
+            "type": "string"
+          }
+        }
+      ]
     }
   },
   "components": {

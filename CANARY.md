@@ -13,6 +13,10 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v2.33.0 — 2026-11-28
+### Added
+- **The API now offers every large whole-collection file in bounded parts as well.** Each class index (`/api/v1/<class>/index.json`) and each browser's whole file (such as `/api/v1/ansab.json`, 60 MB) now has a small manifest and parts of at most about 5 MB beside it, under `/api/v1/shards/class/<class>/` and `/api/v1/shards/feature/<feature>/`. Parts are split by section, then by the first letters of the record's id, so a change rewrites only the parts it touches. Nothing was removed or changed: every old file is still written exactly as before, and no page of the site reads any of these files. This is step 2 of the approved API tightening (`docs/engineering/90-api-tightening-analysis.md`). It is documented in the OpenAPI description, `docs/data/README.md` and the developers page. The developers page's two new lines are machine translations in all seven languages, not yet read by a person.
+
 ## v2.32.0 — 2026-11-26
 ### Changed
 - **A written analysis of the museum's public API, proposing how to stop any API file from returning the whole collection at once.** The founder asked for it. It is analysis only: no API file, path or build step changed. It lists every file the API serves, with its size and who reads it, and finds that no page of the site and none of the games fetch the large whole-collection files. It proposes replacing those files with small indexes that point to bounded parts, and moving full downloads to the dataset releases, which stay complete and free (CC0). It awaits the founder's approval (`docs/engineering/90-api-tightening-analysis.md`).
