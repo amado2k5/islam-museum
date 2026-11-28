@@ -303,8 +303,8 @@ export class ValleyRenderer {
   private landmarksModel: THREE.Object3D | null = null;
   private candidateModels: THREE.Object3D[] = [];
   private millWheel: THREE.Object3D | null = null;
-  private lod1Pieces: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>> | null = null;
   private townInstances: THREE.InstancedMesh[] = [];
+  private townLodActive = false;
   private lastLodUpdate = 0;
   private readonly models: string[] = [];
   private readonly modelFailures: string[] = [];
@@ -1079,6 +1079,8 @@ export class ValleyRenderer {
               const candidate = await loadModel(path);
               if (!candidate.children.some((n) => n.name === piece)) throw new Error(`the file has no ${piece}`);
               take(candidate);
+              // A candidate piece has no LOD1 made for it; the Set A namesake is a different building.
+              lod1Pieces.delete(piece);
               this.candidateModels.push(candidate);
               this.models.push(art ? `granada/${art}/${piece}` : `granada/${piece}`);
             } catch (e) {
@@ -1107,8 +1109,6 @@ export class ValleyRenderer {
       return at.matrix;
     };
     const washed = (m: THREE.Material) => m.name.startsWith("plaster");
-    // Store LOD1 pieces for spatial group LOD
-    this.lod1Pieces = townData.lod1Pieces;
     // Create spatial groups (4x4 grid) for LOD switching
     const GRID_SIZE = 4;
     const bounds = { minX: Infinity, maxX: -Infinity, minZ: Infinity, maxZ: -Infinity };
@@ -1129,6 +1129,17 @@ export class ValleyRenderer {
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key)!.push(p);
     }
+    // Where each cell stands, for the distance test: its middle, not one house's spot.
+    const cellCenters = new Map<string, THREE.Vector3>();
+    const centreOf = (key: string) => {
+      let v = cellCenters.get(key);
+      if (!v) {
+        const [gx, gz] = key.split(",").map(Number);
+        v = new THREE.Vector3(bounds.minX + (gx + 0.5) * cellW, 0, bounds.minZ + (gz + 0.5) * cellD);
+        cellCenters.set(key, v);
+      }
+      return v;
+    };
     // For each piece, create instanced meshes per group for LOD0 and LOD1
     for (const [piece, parts] of townData.pieces) {
       const lod1Parts = townData.lod1Pieces.get(piece);
@@ -1143,17 +1154,20 @@ export class ValleyRenderer {
             im.setMatrixAt(i, set(p));
             im.setColorAt(i, washed(part.material) ? colour.setRGB(p.tint[0], p.tint[1], p.tint[2]) : colour.setRGB(1, 1, 1));
           });
+          im.instanceMatrix.needsUpdate = true;
+          im.computeBoundingSphere();
           im.castShadow = true;
           im.receiveShadow = true;
-          im.frustumCulled = false;
+          im.frustumCulled = true;
           im.userData.pieceName = piece;
           im.userData.groupKey = groupKey;
-          im.userData.lodLevel = 0;
+          im.userData.lodCenter = centreOf(groupKey);
           this.scene.add(im);
           this.townInstances.push(im);
         }
         // LOD1 mesh (if available)
         if (lod1Parts) {
+          this.townLodActive = true;
           for (const part of lod1Parts) {
             const im = new THREE.InstancedMesh(part.geometry, part.material, standing.length);
             const colour = new THREE.Color();
@@ -1161,13 +1175,16 @@ export class ValleyRenderer {
               im.setMatrixAt(i, set(p));
               im.setColorAt(i, washed(part.material) ? colour.setRGB(p.tint[0], p.tint[1], p.tint[2]) : colour.setRGB(1, 1, 1));
             });
+            im.instanceMatrix.needsUpdate = true;
+            im.computeBoundingSphere();
             im.castShadow = true;
             im.receiveShadow = true;
-            im.frustumCulled = false;
+            im.frustumCulled = true;
             im.visible = false; // Start hidden, will be shown by LOD logic
             im.userData.pieceName = piece;
             im.userData.groupKey = groupKey;
-            im.userData.lodLevel = 1;
+            im.userData.lod1 = true;
+            im.userData.lodCenter = centreOf(groupKey);
             this.scene.add(im);
             this.townInstances.push(im);
           }
@@ -1835,46 +1852,35 @@ export class ValleyRenderer {
       this.millModel.visible = !distant;
       if (this.millModelLod1) this.millModelLod1.visible = distant;
     }
-    // Town kit spatial group LOD: switch groups by camera distance with dead band
-    if (this.lod1Pieces && this.townInstances.length > 0) {
+    // Town kit spatial group LOD: each piece's cluster in a cell swaps to its LOD1 making past the threshold.
+    // A cluster with no LOD1 made for it is never swapped, so nothing it holds can vanish at distance.
+    if (this.townLodActive && this.townInstances.length > 0) {
       const now = performance.now();
       if (now - this.lastLodUpdate > 250) { // Update at most every 250ms
         this.lastLodUpdate = now;
-        const threshold = 100; // meters
-        const deadBand = 20; // meters hysteresis
-        // Group instances by groupKey and lodLevel
-        const groups = new Map<string, { lod0: THREE.InstancedMesh[]; lod1: THREE.InstancedMesh[]; center: THREE.Vector3 }>();
+        const threshold = 100; // metres
+        const deadBand = 20; // metres of hysteresis so a camera hovering at the line does not flicker
+        const units = new Map<string, { lod0: THREE.InstancedMesh[]; lod1: THREE.InstancedMesh[]; center: THREE.Vector3 }>();
         for (const inst of this.townInstances) {
-          const key = inst.userData.groupKey;
-          const lodLevel = inst.userData.lodLevel;
-          if (!groups.has(key)) {
-            groups.set(key, { lod0: [], lod1: [], center: new THREE.Vector3() });
+          const key = `${inst.userData.groupKey}|${inst.userData.pieceName}`;
+          let unit = units.get(key);
+          if (!unit) {
+            unit = { lod0: [], lod1: [], center: inst.userData.lodCenter as THREE.Vector3 };
+            units.set(key, unit);
           }
-          const group = groups.get(key)!;
-          if (lodLevel === 0) group.lod0.push(inst);
-          else group.lod1.push(inst);
-          // Calculate group center from first instance
-          if (group.lod0.length === 1 && group.lod1.length === 0) {
-            const matrix = new THREE.Matrix4();
-            matrix.fromArray(inst.instanceMatrix.array, 0);
-            const pos = new THREE.Vector3().setFromMatrixPosition(matrix);
-            group.center.copy(pos);
-          }
+          (inst.userData.lod1 ? unit.lod1 : unit.lod0).push(inst);
         }
-        // Switch groups based on distance
-        for (const [key, group] of groups) {
-          const dist = this.camera.position.distanceTo(group.center);
-          const shouldUseLod1 = dist > threshold + deadBand;
-          const shouldUseLod0 = dist < threshold - deadBand;
-          // Apply hysteresis: only switch if clearly in one zone
-          if (shouldUseLod1) {
-            for (const im of group.lod0) im.visible = false;
-            for (const im of group.lod1) im.visible = true;
-          } else if (shouldUseLod0) {
-            for (const im of group.lod0) im.visible = true;
-            for (const im of group.lod1) im.visible = false;
+        for (const unit of units.values()) {
+          if (unit.lod1.length === 0) continue;
+          const dist = this.camera.position.distanceTo(unit.center);
+          if (dist > threshold + deadBand) {
+            for (const im of unit.lod0) im.visible = false;
+            for (const im of unit.lod1) im.visible = true;
+          } else if (dist < threshold - deadBand) {
+            for (const im of unit.lod0) im.visible = true;
+            for (const im of unit.lod1) im.visible = false;
           }
-          // In dead band, keep current state
+          // In the dead band the cluster keeps the making it already has.
         }
       }
     }
@@ -2140,7 +2146,7 @@ export class ValleyRenderer {
   }
 
   /** Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1. */
-  debug(): { buildings: Array<{ name: string; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number }> } | null {
+  debug(): { buildings: Array<{ name: string; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number }>; lod: { active: boolean; lod0Visible: number; lod0Hidden: number; lod1Visible: number; lod1Hidden: number } } | null {
     const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
     const hasDebug = new URLSearchParams(location.search).has("debug");
     if (!isLocal || !hasDebug) return null;
@@ -2181,7 +2187,17 @@ export class ValleyRenderer {
       }
     }
 
-    return { buildings };
+    // Town kit LOD state: how many instanced clusters stand in each making right now.
+    const lod = { active: this.townLodActive, lod0Visible: 0, lod0Hidden: 0, lod1Visible: 0, lod1Hidden: 0 };
+    for (const im of this.townInstances) {
+      if (im.userData.lod1) {
+        if (im.visible) lod.lod1Visible++;
+        else lod.lod1Hidden++;
+      } else if (im.visible) lod.lod0Visible++;
+      else lod.lod0Hidden++;
+    }
+
+    return { buildings, lod };
   }
 
   dispose(): void {
