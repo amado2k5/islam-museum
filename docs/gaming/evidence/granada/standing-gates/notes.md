@@ -33,6 +33,34 @@ Data: `standing-gates.json`.
 
 Page errors: only the three known 404s (favicon/manifest noise, unchanged).
 
+## Terrain tolerance tightened to 0.05 m (Task 2b, 28 November 2026)
+
+The first pass used a 6 m tolerance, under which every house passed while sitting ~0.25 m
+under ground. At the brief's 0.05 m all ten lot houses failed, each buried 0.20–0.29 m
+(the kit's deliberate `yy - 0.35` placement minus the geometry's base offset).
+
+The reference ground is now the **lowest `heightAt` over the building's four footprint
+corners** (the "lowest corner for a sloped plot" rule), and `ValleyRenderer.settleOnGround`
+seats each house's and each player-placed building's joined box on it — placement fixed,
+tolerance never loosened.
+
+| building | gap before (m) | gap after (m) |
+|---|---|---|
+| house-0 | −0.264 | 0 |
+| house-1 | −0.260 | 0 |
+| house-2 | −0.198 | 0 |
+| house-3 | −0.253 | 0 |
+| house-4 | −0.235 | 0 |
+| house-5 | −0.287 | 0 |
+| house-6 | −0.232 | 0 |
+| house-7 | −0.264 | 0 |
+| house-8 | −0.239 | 0 |
+| house-9 | −0.286 | 0 |
+
+All five gates rerun after the fix: terrain 10/10 at ≤0.05 m, collisions 0/45, duplicates 0,
+selection store + market + 3/3 fields, shadows 4096² enabled. `standing-gates.json` is the
+after-run; the before numbers are the first 0.05 m run recorded in this note.
+
 ## Scope notes
 
 - `debug().buildings` covers the houses on building lots and buildings placed during
