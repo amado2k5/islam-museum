@@ -13,6 +13,10 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v2.33.0 — 2026-11-28
+### Added
+- **The API now offers every large whole-collection file in bounded parts as well.** Each class index (`/api/v1/<class>/index.json`) and each browser's whole file (such as `/api/v1/ansab.json`, 60 MB) now has a small manifest and parts of at most about 5 MB beside it, under `/api/v1/shards/class/<class>/` and `/api/v1/shards/feature/<feature>/`. Parts are split by section, then by the first letters of the record's id, so a change rewrites only the parts it touches. Nothing was removed or changed: every old file is still written exactly as before, and no page of the site reads any of these files. This is step 2 of the approved API tightening (`docs/engineering/90-api-tightening-analysis.md`). It is documented in the OpenAPI description, `docs/data/README.md` and the developers page. The developers page's two new lines are machine translations in all seven languages, not yet read by a person.
+
 ## v2.32.0 — 2026-11-26
 ### Rollback
 - **Granada's distance-detail swap (#8467) is reverted, so `main` stays safe to deploy.** It loaded lighter versions of the palace models that were never made, so every visit would have made failing requests and logged model failures, which Granada's regression check counts as failures. By its own measurement it raised far-view triangles from 4.6 to 5.5 million. Its design note (#8466) and measurement tools (#8468, #8469) stay. Devin is to rebuild the swap for the town and landmark models that do exist, measured before and after.

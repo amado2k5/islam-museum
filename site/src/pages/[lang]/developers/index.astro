@@ -23,6 +23,8 @@ const endpoints: { url: string; desc: string }[] = [
   { url: `${API}/{class}/{slug}.json`, desc: D.ep4 },
   { url: `${API}/graph/nodes.ndjson`, desc: fmt(D.ep5, NB) },
   { url: `${API}/graph/edges.ndjson`, desc: fmt(D.ep6, NB) },
+  { url: `${API}/shards/class/{class}/manifest.json · /shards/class/{class}/{key}.json`, desc: D.ep9 },
+  { url: `${API}/shards/feature/{feature}/manifest.json · /shards/feature/{feature}/{key}.json`, desc: D.ep10 },
   { url: `https://islam.museum/{lang}/embed/fact/ · /{lang}/embed/trail-of-the-week/`, desc: D.ep7 },
   { url: "https://doi.org/10.5281/zenodo.23692511", desc: D.ep8 },
 ];

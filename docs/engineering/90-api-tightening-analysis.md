@@ -110,7 +110,7 @@ The same build artifact is deployed to UAT (`deploy-uat.yml` → `deploy-env.yml
 |---|---|---|
 | `publish.mjs` | file list and hashes only (never parses contents); direct upload of files > 20 MB | `publish.mjs:30, 96`; `publish.test.mjs:199–256` |
 | Deploy smoke checks | `meta/deploy.json`, `meta/counts.json` | `deploy-shared-env.yml:284, 383`; `deploy-env.yml:357` |
-| `site/src/lib/numbers.ts:28` | counts lines of the ndjson files at build time | build-time reader of A4/A5 (**breaks if they are removed**, unless changed to count from the graph) |
+| `site/src/lib/numbers.ts:28` | `nodeLines` / `edgeLines` describe the ndjson files, but are computed from the graph (`nodes.length`, `forward.length`); the files are never read | not a reader (corrected 28 Nov 2026, see section 10) |
 | `scripts/graph-endpoint.test.ts:3–28` | the graph page's fetch path and that A2 is written | test |
 | `scripts/edu.test.ts:402` | that `shelf.ts` fetches `/api/v1/` | test |
 | `scripts/csp-headers.test.ts:5` | deploy.json | test |
@@ -142,7 +142,7 @@ Scenarios: (a) removed, (b) renamed, (c) sharded by a criterion, (d) paginated i
 | A3 | Developers page / OpenAPI / Ext | breaks contract | breaks contract | safe **if** the old path becomes a manifest listing shards; otherwise breaks | same as (c) | safe |
 | A3 | Games, pipeline | safe (3.2, 3.4) | safe | safe | safe | safe |
 | A4/A5 dumps | Website runtime | safe (no fetch) | safe | safe | safe | safe |
-| A4/A5 | `lib/numbers.ts:28` (build) | **breaks build** unless it counts from `.cache/graph.json` | breaks build | breaks build (same fix) | same | safe |
+| A4/A5 | `lib/numbers.ts:28` (build) | safe (counts from the graph, never reads the files) | safe | safe | safe | safe |
 | A4/A5 | Cite page JSON-LD (`cite/index.astro:44–45`) | breaks `DataDownload` URL (fix: point at the release asset) | same | same | same | safe |
 | A4/A5 | Ext, dataset indexes (Google Dataset Search reads the JSON-LD, `53-scholarly-record.md:50–52`) | breaks unless release asset exists first (6.1) | breaks | partial (shards by class keep access) | partial | safe |
 | A4/A5 | Zenodo / GitHub releases | safe (not an input, 3.5) | safe | safe | safe | safe |
@@ -197,7 +197,7 @@ The dataset release must carry the compiled graph before the API stops serving i
   - `passage/index.json` → by `work` (the passage's source book), split by slug prefix above the cap.
   - A4/A5 → removed from the API after 6.1 is done; `graph/nodes.ndjson` and `graph/edges.ndjson` paths answer with a manifest pointing to the release asset and to the class-sharded indexes. (A file named `.ndjson` holding a JSON manifest is a content-type surprise; alternative: keep the path as a 301 to the release asset. Founder's choice, see 7.)
   - S1 whole synonym maps → not published (the shards S2 stay); the whole map goes into the release archive.
-- **Breaks/risks:** external clients that read records directly from an old path get a manifest (unknown count; section 3.5 check). `lib/numbers.ts:28` must count from the graph instead (a build change, same commit). OpenAPI, developers page, `llms.txt` descriptions and the cite page JSON-LD change text (all seven languages for the developers page). Shard keys must be computed in one place and tested.
+- **Breaks/risks:** external clients that read records directly from an old path get a manifest (unknown count; section 3.5 check). OpenAPI, developers page, `llms.txt` descriptions and the cite page JSON-LD change text (all seven languages for the developers page). Shard keys must be computed in one place and tested.
 - **Class A:** about the same file count changes per deploy as today, fewer bytes; the 240 MB direct upload disappears. Net: a small fall, from ~300–450 to an estimated ~150–300 per deploy (most shards untouched by a typical content batch). Not a material saving on the bill; a material saving in upload (≥1.2 GB less per content deploy) and in failure risk.
 - **Nothing user-visible:** the ~50 printed links still resolve (to the manifest); no page fetches any of these files.
 
@@ -218,11 +218,11 @@ The dataset release must carry the compiled graph before the API stops serving i
 **Option 3, in four steps, each its own pull request, each proven on UAT before production:**
 
 1. **Release carries the dumps** (6.1): the next GitHub release attaches `nodes.ndjson`, `edges.ndjson` and an archive of the class indexes, feature files and whole synonym maps. Zenodo then archives them as part of the dataset, CC0. No API change yet. *Founder decision: by hand or by a release-asset workflow.*
-2. **Add shards and manifests alongside, change nothing old:** the exporter writes `<class>/index/<k>.json`, `<feature>/<section>.json` and a `manifest` field set, while the old whole files stay as they are. OpenAPI and the developers page document the new paths. `lib/numbers.ts` counts from the graph. Fully additive: zero risk to any consumer.
+2. **Add shards and manifests alongside, change nothing old:** the exporter writes `<class>/index/<k>.json`, `<feature>/<section>.json` and a `manifest` field set, while the old whole files stay as they are. OpenAPI and the developers page document the new paths.. Fully additive: zero risk to any consumer.
 3. **Switch the old paths to manifests** (A3, A6) and drop S1 and the two dumps (A4/A5 paths answer with a manifest or a 301 to the release asset — *founder decision*). Migration notes in the developers page (seven languages), OpenAPI (`deprecated` + description), `docs/data/README.md`, `llms.txt` descriptions and CANARY (**Breaking**, major version bump by `docs/engineering/15-release-notes-and-versioning.md`).
 4. **`llms.txt`: leave as it is.** It is a site discovery file, not the API; it lists pages, not data. Whether to split it into per-class files is a **separate founder decision**, with the loss stated: unmeasured, because no repository evidence says how AI readers use it.
 
-Everything already scoped — A1, A2, A7, A9–A12, S2, S4, S5 — is untouched in every step. The website, the explorers, the games and UAT see no change (section 3: none of them reads a file this design changes, except `lib/numbers.ts` at build time, fixed in step 2).
+Everything already scoped — A1, A2, A7, A9–A12, S2, S4, S5 — is untouched in every step. The website, the explorers, the games and UAT see no change (section 3: none of them reads a file this design changes, none at all, at build time either).
 
 **Rollback:** every step is a normal build; rolling back is the founder re-running the deploy with the previous `build_run_id` (`deploy.yml` input), which republishes the previous files exactly by hash (`publish.mjs` manifest diff writes the old bytes back and deletes the new shard keys). UAT first: deploy step N to UAT, run section 8, then production.
 
@@ -251,7 +251,7 @@ Run against the local preview of the built site (`npm run build`, then the local
 ### 8.2 Pipeline gates (literal strings)
 - `npm run validate` must print **`0 errors`**.
 - `npm run cite-check` must print **`0 fail`**.
-- `npm test` all pass, including new tests: every manifest's shard list equals the files written; the union of a feature's shards equals the old whole file's items (byte-for-byte record equality, step 2); no shard over the cap; `lib/numbers.ts` totals equal to the old ndjson line counts.
+- `npm test` all pass, including new tests: every manifest's shard list equals the files written; the union of a feature's shards equals the old whole file's items (byte-for-byte record equality, step 2); no shard over the cap.
 - `npm run build` exit 0; `check-site`, `check-weight` pass.
 - Read each gate's exit code directly, never through `tail` in an `&&` chain.
 
@@ -277,3 +277,10 @@ Same list as 8.3 against `api.islam.museum` and `islam.museum`; the deploy workf
 3. Step 3: old `nodes.ndjson`/`edges.ndjson` paths — JSON manifest at the same path, or a 301 to the release asset?
 4. `llms.txt`: keep as is (recommended), or study a split?
 5. Ask Library and Archives Canada for the test crawl's scope (hosts, MIME types) before step 3?
+
+---
+
+## 10. Corrections and progress
+
+- **28 November 2026, correction.** The census first listed `site/src/lib/numbers.ts:28` as a build-time reader of `nodes.ndjson` and `edges.ndjson`. It is not: `nodeLines` and `edgeLines` are computed from the graph (`nodes.length`, `forward.length`), and a comment names the files. No build step reads the dumps, so removing them breaks no build. Section 3.4, the matrix and section 7 are corrected in place.
+- **28 November 2026, step 2 implemented** (founder's approval of Option 3 and its four steps, relayed from his chat; steps 1 and 3 wait for his answers to questions 2 and 3). `scripts/api-shards.ts` and `exportShards()` in `scripts/export-api.ts` write `/api/v1/shards/class/<class>/` and `/api/v1/shards/feature/<feature>/` (a `manifest.json` plus shards of at most 5 MB) beside the old files, which are byte-for-byte unchanged. Tested by `scripts/api-shards.test.ts`; documented in the OpenAPI spec, the developers page (seven languages) and `docs/data/README.md`. `llms.txt` is unchanged.
