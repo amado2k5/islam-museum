@@ -26,6 +26,15 @@ band ±0.05 m (`grounded`), and the lowest ground vertex (`groundMin`).
 - **Shadows:** `shadowMap.enabled`, 4096² map (high quality), PCF.
 - **Z-fighting proxy:** 0 duplicate prop placements (same kind within 0.3 m).
 
+## Soak — 30 minutes, no leaks
+
+`golden-age-soak.json`: the balanced policy played 57 commands over 24 seasons (chapter won at
+~9 minutes), then the board rendered steady-state for the remaining ~21 minutes. Sampled every
+30 s: draw calls 80→108 and triangles 1.74M→2.06M while the district grew, then **flat for the
+last ~20 minutes**; geometries held at 41, textures at 48, listeners at 22, heap oscillated
+67–83 MB with garbage collection. `modelFailures` is the same five 404s (authored art pending);
+zero page errors.
+
 ## Notes and caveats
 
 - Five 404s on load are the authored `golden-age/*.gltf` buildings — the art has not been
