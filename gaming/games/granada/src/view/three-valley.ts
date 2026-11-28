@@ -303,6 +303,9 @@ export class ValleyRenderer {
   private landmarksModel: THREE.Object3D | null = null;
   private candidateModels: THREE.Object3D[] = [];
   private millWheel: THREE.Object3D | null = null;
+  private lod1Pieces: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>> | null = null;
+  private townInstances: THREE.InstancedMesh[] = [];
+  private lastLodUpdate = 0;
   private readonly models: string[] = [];
   private readonly modelFailures: string[] = [];
   private groundAtlas: THREE.Texture | null = null;
@@ -595,13 +598,14 @@ export class ValleyRenderer {
     // ---- What is built ----
     // The town's houses are models made ahead of time, where the host has them; the valley is then built without
     // houses of its own and told where each one stands. Without them it makes its houses itself, as before.
-    const town = options.models && MODELS_AVAILABLE ? await this.loadTown(options.art ?? null) : null;
+    const townData = options.models && MODELS_AVAILABLE ? await this.loadTown(options.art ?? null) : null;
+    const town = townData?.pieces ?? null;
     const hill = town !== null && HILL_PIECES.every((name) => town.has(name));
     const scenery = buildScenery(seed, { authoredTown: town !== null, authoredHill: hill });
     addChunks(scenery.chunks);
     this.meadowStone = addChunks(scenery.meadowChannel);
     this.houses = scenery.houses.map((h) => addChunks(h));
-    if (town) this.standTown(town, scenery.kit);
+    if (townData) this.standTown(townData, scenery.kit);
     this.granary = addChunks(scenery.granary);
     this.codeMill = addChunks(scenery.mill);
     // The authored mill is fetched while the valley is already on screen, and takes the code-made one's place.
@@ -1026,17 +1030,19 @@ export class ValleyRenderer {
   }
 
   /** Fetches the town kit and returns, for each piece, the shapes and surfaces it is made of. Null if it cannot be had. */
-  private async loadTown(art: Art | null = null): Promise<Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>> | null> {
+  private async loadTown(art: Art | null = null): Promise<{ pieces: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>; lod1Pieces: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>> } | null> {
     try {
       const pieces = new Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>();
-      const take = (model: THREE.Object3D) => {
+      const lod1Pieces = new Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>();
+      const take = (model: THREE.Object3D, targetMap?: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>) => {
+        const map = targetMap ?? pieces;
         for (const node of model.children) {
           const parts: Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }> = [];
           node.traverse((o) => {
             const m = o as THREE.Mesh;
             if (m.isMesh) parts.push({ geometry: m.geometry, material: m.material as THREE.Material });
           });
-          if (parts.length) pieces.set(node.name, parts);
+          if (parts.length) map.set(node.name, parts);
         }
       };
       const model = await loadModel(`${MODEL_SET}town.gltf`);
@@ -1044,12 +1050,28 @@ export class ValleyRenderer {
       for (const name of KIT_HOUSES) if (!pieces.has(name)) throw new Error(`the kit has no ${name}`);
       this.townModel = model;
       this.models.push("granada/town");
+      // Load LOD1 town kit
+      try {
+        const townLod1 = await loadModel(`${MODEL_SET}town-lod1.gltf`);
+        take(townLod1, lod1Pieces);
+        this.models.push("granada/town-lod1");
+      } catch (e) {
+        this.modelFailures.push(`granada/town-lod1: ${e instanceof Error ? e.message : String(e)}`);
+      }
       // The larger pieces are a file of their own. Without it the hill keeps the wall and halls the valley makes.
       try {
         const larger = await loadModel(`${MODEL_SET}landmarks.gltf`);
         take(larger);
         this.landmarksModel = larger;
         this.models.push("granada/landmarks");
+        // Load LOD1 landmarks
+        try {
+          const landmarksLod1 = await loadModel(`${MODEL_SET}landmarks-lod1.gltf`);
+          take(landmarksLod1, lod1Pieces);
+          this.models.push("granada/landmarks-lod1");
+        } catch (e) {
+          this.modelFailures.push(`granada/landmarks-lod1: ${e instanceof Error ? e.message : String(e)}`);
+        }
         // The candidate's pieces, asked for by name, take the place of Set A's only once they have arrived whole.
         if (art !== "a") {
           for (const [piece, path] of Object.entries(art ? CANDIDATE_C[art] : PALACE)) {
@@ -1067,7 +1089,7 @@ export class ValleyRenderer {
       } catch (e) {
         this.modelFailures.push(`granada/landmarks: ${e instanceof Error ? e.message : String(e)}`);
       }
-      return pieces;
+      return { pieces, lod1Pieces };
     } catch (e) {
       this.modelFailures.push(`granada/town: ${e instanceof Error ? e.message : String(e)}`);
       return null;
@@ -1075,7 +1097,7 @@ export class ValleyRenderer {
   }
 
   /** Stands the kit's houses where the valley says: the ones built during play as meshes of their own, the rest in bulk. */
-  private standTown(town: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>, kit: KitPlacement[]): void {
+  private standTown(townData: { pieces: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>; lod1Pieces: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>> }, kit: KitPlacement[]): void {
     const at = new THREE.Object3D();
     const set = (p: KitPlacement) => {
       at.position.set(p.x, p.y, p.z);
@@ -1085,25 +1107,76 @@ export class ValleyRenderer {
       return at.matrix;
     };
     const washed = (m: THREE.Material) => m.name.startsWith("plaster");
-    for (const [piece, parts] of town) {
-      const standing = kit.filter((p) => p.piece === piece && p.lot === null);
-      for (const part of parts) {
-        if (standing.length === 0) break;
-        const im = new THREE.InstancedMesh(part.geometry, part.material, standing.length);
-        const colour = new THREE.Color();
-        standing.forEach((p, i) => {
-          im.setMatrixAt(i, set(p));
-          im.setColorAt(i, washed(part.material) ? colour.setRGB(p.tint[0], p.tint[1], p.tint[2]) : colour.setRGB(1, 1, 1));
-        });
-        im.castShadow = true;
-        im.receiveShadow = true;
-        im.frustumCulled = false;
-        this.scene.add(im);
+    // Store LOD1 pieces for spatial group LOD
+    this.lod1Pieces = townData.lod1Pieces;
+    // Create spatial groups (4x4 grid) for LOD switching
+    const GRID_SIZE = 4;
+    const bounds = { minX: Infinity, maxX: -Infinity, minZ: Infinity, maxZ: -Infinity };
+    for (const p of kit) {
+      bounds.minX = Math.min(bounds.minX, p.x);
+      bounds.maxX = Math.max(bounds.maxX, p.x);
+      bounds.minZ = Math.min(bounds.minZ, p.z);
+      bounds.maxZ = Math.max(bounds.maxZ, p.z);
+    }
+    const cellW = (bounds.maxX - bounds.minX) / GRID_SIZE;
+    const cellD = (bounds.maxZ - bounds.minZ) / GRID_SIZE;
+    // Group instances by spatial cell
+    const groups = new Map<string, KitPlacement[]>();
+    for (const p of kit) {
+      const gx = Math.min(GRID_SIZE - 1, Math.floor((p.x - bounds.minX) / cellW));
+      const gz = Math.min(GRID_SIZE - 1, Math.floor((p.z - bounds.minZ) / cellD));
+      const key = `${gx},${gz}`;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key)!.push(p);
+    }
+    // For each piece, create instanced meshes per group for LOD0 and LOD1
+    for (const [piece, parts] of townData.pieces) {
+      const lod1Parts = townData.lod1Pieces.get(piece);
+      for (const [groupKey, placements] of groups) {
+        const standing = placements.filter((p) => p.piece === piece && p.lot === null);
+        if (standing.length === 0) continue;
+        // LOD0 mesh
+        for (const part of parts) {
+          const im = new THREE.InstancedMesh(part.geometry, part.material, standing.length);
+          const colour = new THREE.Color();
+          standing.forEach((p, i) => {
+            im.setMatrixAt(i, set(p));
+            im.setColorAt(i, washed(part.material) ? colour.setRGB(p.tint[0], p.tint[1], p.tint[2]) : colour.setRGB(1, 1, 1));
+          });
+          im.castShadow = true;
+          im.receiveShadow = true;
+          im.frustumCulled = false;
+          im.userData.pieceName = piece;
+          im.userData.groupKey = groupKey;
+          im.userData.lodLevel = 0;
+          this.scene.add(im);
+          this.townInstances.push(im);
+        }
+        // LOD1 mesh (if available)
+        if (lod1Parts) {
+          for (const part of lod1Parts) {
+            const im = new THREE.InstancedMesh(part.geometry, part.material, standing.length);
+            const colour = new THREE.Color();
+            standing.forEach((p, i) => {
+              im.setMatrixAt(i, set(p));
+              im.setColorAt(i, washed(part.material) ? colour.setRGB(p.tint[0], p.tint[1], p.tint[2]) : colour.setRGB(1, 1, 1));
+            });
+            im.castShadow = true;
+            im.receiveShadow = true;
+            im.frustumCulled = false;
+            im.visible = false; // Start hidden, will be shown by LOD logic
+            im.userData.pieceName = piece;
+            im.userData.groupKey = groupKey;
+            im.userData.lodLevel = 1;
+            this.scene.add(im);
+            this.townInstances.push(im);
+          }
+        }
       }
     }
     // A house on a building lot appears when it is built, so each is its own.
     for (const p of kit.filter((k) => k.lot !== null)) {
-      const meshes = (town.get(p.piece) ?? []).map((part) => {
+      const meshes = (townData.pieces.get(p.piece) ?? []).map((part) => {
         const m = new THREE.Mesh(part.geometry, part.material);
         m.applyMatrix4(set(p));
         m.castShadow = true;
@@ -1761,6 +1834,49 @@ export class ValleyRenderer {
       const distant = this.camera.position.distanceTo(this.millModel.position) > 140;
       this.millModel.visible = !distant;
       if (this.millModelLod1) this.millModelLod1.visible = distant;
+    }
+    // Town kit spatial group LOD: switch groups by camera distance with dead band
+    if (this.lod1Pieces && this.townInstances.length > 0) {
+      const now = performance.now();
+      if (now - this.lastLodUpdate > 250) { // Update at most every 250ms
+        this.lastLodUpdate = now;
+        const threshold = 100; // meters
+        const deadBand = 20; // meters hysteresis
+        // Group instances by groupKey and lodLevel
+        const groups = new Map<string, { lod0: THREE.InstancedMesh[]; lod1: THREE.InstancedMesh[]; center: THREE.Vector3 }>();
+        for (const inst of this.townInstances) {
+          const key = inst.userData.groupKey;
+          const lodLevel = inst.userData.lodLevel;
+          if (!groups.has(key)) {
+            groups.set(key, { lod0: [], lod1: [], center: new THREE.Vector3() });
+          }
+          const group = groups.get(key)!;
+          if (lodLevel === 0) group.lod0.push(inst);
+          else group.lod1.push(inst);
+          // Calculate group center from first instance
+          if (group.lod0.length === 1 && group.lod1.length === 0) {
+            const matrix = new THREE.Matrix4();
+            matrix.fromArray(inst.instanceMatrix.array, 0);
+            const pos = new THREE.Vector3().setFromMatrixPosition(matrix);
+            group.center.copy(pos);
+          }
+        }
+        // Switch groups based on distance
+        for (const [key, group] of groups) {
+          const dist = this.camera.position.distanceTo(group.center);
+          const shouldUseLod1 = dist > threshold + deadBand;
+          const shouldUseLod0 = dist < threshold - deadBand;
+          // Apply hysteresis: only switch if clearly in one zone
+          if (shouldUseLod1) {
+            for (const im of group.lod0) im.visible = false;
+            for (const im of group.lod1) im.visible = true;
+          } else if (shouldUseLod0) {
+            for (const im of group.lod0) im.visible = true;
+            for (const im of group.lod1) im.visible = false;
+          }
+          // In dead band, keep current state
+        }
+      }
     }
     const carts = this.carts.instanceMatrix.array as Float32Array;
     for (let i = 0; i < CARTS; i++) {
