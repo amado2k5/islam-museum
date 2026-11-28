@@ -206,6 +206,10 @@ export class Stage {
   info(): ReturnType<ValleyRenderer["info"]> & { eased: number } {
     return { ...this.renderer.info(), eased: this.eased };
   }
+  /** Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1. */
+  debug(): ReturnType<ValleyRenderer["debug"]> {
+    return this.renderer.debug();
+  }
   screenOf(x: number, y: number, z: number): [number, number] | null {
     return this.renderer.screenOf(x, y, z);
   }
