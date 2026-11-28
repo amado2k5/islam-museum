@@ -28,6 +28,8 @@ open a new block on top with the new version and today's date.
   - Step 3 of the approved API tightening.
 
 ## v2.33.0 — 2026-11-28
+### Performance
+- **The palace on Granada's hill now has a lighter distance making.** `granada/p1/palace-lod1.gltf` is the palace decimated to half its triangles (69,620 → 34,810), made by the same `art:lods` script that already lighter the town, landmarks and mill. The spatial LOD swaps to it past the distance threshold and falls back to full detail if the file is missing. This also fixes a latent mismatch: the palace's LOD slot previously held a different, much smaller palace from the landmarks set. Far-view triangles dropped by about 104,000 in measurement; nothing a player sees up close changed.
 ### Tests
 - **The Golden Age board can now report its standing-gate facts.** A read-only `debug()` on the 3D stage answers only on localhost with `?debug=1`: per plot it returns the structure's bounding box, its lowest point, whether any of it reaches the ground datum, and the shadow-map settings. The new `tools/golden-age-standing-gates.ts` measures terrain contact, collisions between plots, real-click selection, shadows and duplicate placements, and writes the evidence under `docs/gaming/evidence/golden-age/standing-gates/`. All five gates pass; nothing a player sees changed.
 

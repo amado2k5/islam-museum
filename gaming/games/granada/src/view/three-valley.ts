@@ -1072,6 +1072,19 @@ export class ValleyRenderer {
         } catch (e) {
           this.modelFailures.push(`granada/landmarks-lod1: ${e instanceof Error ? e.message : String(e)}`);
         }
+        // The palace's own distance making, from the file the game actually stands (granada/p1), asked for
+        // only when that palace is the one wanted: `a` keeps the first set's palace, whose lighter making is
+        // the landmarks file's own, and a candidate has none. Optional either way — without it the palace is
+        // drawn whole at every range.
+        if (art === null) {
+          try {
+            const palaceLod1 = await loadModel("granada/p1/palace-lod1.gltf");
+            take(palaceLod1, lod1Pieces);
+            this.models.push("granada/palace-lod1");
+          } catch {
+            // No distance making: full detail at every range, as before.
+          }
+        }
         // The candidate's pieces, asked for by name, take the place of Set A's only once they have arrived whole.
         if (art !== "a") {
           for (const [piece, path] of Object.entries(art ? CANDIDATE_C[art] : PALACE)) {
@@ -1080,7 +1093,8 @@ export class ValleyRenderer {
               if (!candidate.children.some((n) => n.name === piece)) throw new Error(`the file has no ${piece}`);
               take(candidate);
               // A candidate piece has no LOD1 made for it; the Set A namesake is a different building.
-              lod1Pieces.delete(piece);
+              // The default palace is the exception: its lod1 is decimated from this very file.
+              if (path !== "granada/p1/palace.gltf") lod1Pieces.delete(piece);
               this.candidateModels.push(candidate);
               this.models.push(art ? `granada/${art}/${piece}` : `granada/${piece}`);
             } catch (e) {
