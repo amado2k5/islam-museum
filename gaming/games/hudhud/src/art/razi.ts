@@ -133,70 +133,73 @@ function windowOf(ctx: Ctx, rng: Rng, o: { x: number; y: number; w: number; h: n
 }
 
 /** The whole study behind the figures and the leaves, 2400 by 720 game pixels. */
-export function raziStudy(scale: number): Painted {
+export function raziStudy(scale: number, bare = false): Painted {
   const w = RZR_WORLD.width;
   const h = RZR_WORLD.height;
   const floor = RZR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-razi-study");
 
-  // The wall: warm plaster, a little darker low down, lit by the windows.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#e9d6b0"],
-    [0.6, "#d8bd8c"],
-    [1, "#c2a070"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 200; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.55) ? `rgba(255,244,220,${rng.range(0.04, 0.1)})` : `rgba(110,70,36,${rng.range(0.02, 0.05)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // A band of star tiles along the wall, as in the other rooms.
-  ctx.fillStyle = "#6b4222";
-  ctx.fillRect(0, 556, w, 54);
-  ctx.fillStyle = PAL.brass;
-  ctx.fillRect(0, 552, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? PAL.ochre : PAL.teal, PAL.cream);
-  // The floor: warm wooden boards.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#a87a4c"],
-    [1, "#6e4a2a"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(60,36,16,0.4)";
-  ctx.lineWidth = 1.6;
-  for (const y of [floor + 22, floor + 52, floor + 86]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
-  for (let x = 0; x < w; x += rng.range(120, 220)) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor + 22);
-    ctx.lineTo(x, floor + 52);
-    ctx.stroke();
-  }
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: warm plaster, a little darker low down, lit by the windows.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#e9d6b0"],
+      [0.6, "#d8bd8c"],
+      [1, "#c2a070"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 200; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.55) ? `rgba(255,244,220,${rng.range(0.04, 0.1)})` : `rgba(110,70,36,${rng.range(0.02, 0.05)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // A band of star tiles along the wall, as in the other rooms.
+    ctx.fillStyle = "#6b4222";
+    ctx.fillRect(0, 556, w, 54);
+    ctx.fillStyle = PAL.brass;
+    ctx.fillRect(0, 552, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? PAL.ochre : PAL.teal, PAL.cream);
+    // The floor: warm wooden boards.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#a87a4c"],
+      [1, "#6e4a2a"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(60,36,16,0.4)";
+    ctx.lineWidth = 1.6;
+    for (const y of [floor + 22, floor + 52, floor + 86]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
+    for (let x = 0; x < w; x += rng.range(120, 220)) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor + 22);
+      ctx.lineTo(x, floor + 52);
+      ctx.stroke();
+    }
 
-  // The windows, and the light they let fall across the wall and the floor.
-  for (const o of RZR_WINDOWS) {
-    windowOf(ctx, rng, o);
-    ctx.fillStyle = "rgba(255,236,200,0.14)";
-    ctx.beginPath();
-    ctx.moveTo(o.x, o.y + o.h);
-    ctx.lineTo(o.x + o.w, o.y + o.h);
-    ctx.lineTo(o.x + o.w + 140, floor + 60);
-    ctx.lineTo(o.x + 100, floor + 60);
-    ctx.closePath();
-    ctx.fill();
-  }
+    // The windows, and the light they let fall across the wall and the floor.
+    for (const o of RZR_WINDOWS) {
+      windowOf(ctx, rng, o);
+      ctx.fillStyle = "rgba(255,236,200,0.14)";
+      ctx.beginPath();
+      ctx.moveTo(o.x, o.y + o.h);
+      ctx.lineTo(o.x + o.w, o.y + o.h);
+      ctx.lineTo(o.x + o.w + 140, floor + 60);
+      ctx.lineTo(o.x + 100, floor + 60);
+      ctx.closePath();
+      ctx.fill();
+    }
 
+  }
   // The tall bookcase: its top and its two shelves are perches; the bundle of loose leaves is placed on its top by the scene.
   const sh = RZR_SHELF;
   ctx.fillStyle = linear(ctx, sh.x, 0, sh.x + sh.w, 0, [

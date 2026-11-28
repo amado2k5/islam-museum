@@ -7,7 +7,7 @@
 // bench, and the spare mould on top of the tall rack with the feather caught in it. What happens is decided in
 // sim/samarkandroom.ts and sim/paper.ts; how far a run is shown is the page's (ui/samarkand.ts). Nothing here writes text.
 import { paperChild as paintChild, papermaker as paintMaker, portrait } from "../art/cast";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { bellArt, cardArt, cardRing, cardShadow, materialArt, samarkandWorkshop, slotArt, spareMould, type CardMode } from "../art/samarkand-room";
 import { PAPER_STATES } from "../content/paper";
@@ -86,6 +86,10 @@ export class SamarkandScene extends RoomScene<SamarkandSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "samarkand-workshop", paint: () => samarkandWorkshop(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   private cardKey(id: string, mode: CardMode): string {
     return `card-${this.style}-${id}-${mode}`;

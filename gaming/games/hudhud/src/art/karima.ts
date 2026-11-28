@@ -49,117 +49,120 @@ function books(ctx: Ctx, rng: Rng, x: number, y: number, w: number): void {
 }
 
 /** The whole room behind the stands and the figures, 2400 by 720 game pixels. */
-export function karimaRoom(scale: number): Painted {
+export function karimaRoom(scale: number, bare = false): Painted {
   const w = KRR_WORLD.width;
   const h = KRR_WORLD.height;
   const floor = KRR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-karima-room");
 
-  // The wall: pale lime plaster, a little warmer near the window.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#efe4cc"],
-    [0.65, "#e2d2b0"],
-    [1, "#cdb68c"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 180; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.55) ? `rgba(255,248,230,${rng.range(0.04, 0.1)})` : `rgba(110,80,40,${rng.range(0.02, 0.05)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // A plain painted band low on the wall: two stripes and a row of small diamonds, no writing.
-  ctx.fillStyle = "#8a6a4a";
-  ctx.fillRect(0, 560, w, 50);
-  ctx.fillStyle = PAL.cream;
-  ctx.fillRect(0, 556, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 25; x < w; x += 50) {
-    ctx.beginPath();
-    ctx.moveTo(x, 572);
-    ctx.lineTo(x + 12, 585);
-    ctx.lineTo(x, 598);
-    ctx.lineTo(x - 12, 585);
-    ctx.closePath();
-    fillStroke(ctx, x % 100 === 25 ? PAL.teal : PAL.ochre, null);
-  }
-  // The floor: plain fired tiles, warm and worn.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#b58a5c"],
-    [1, "#7a5432"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(60,36,16,0.35)";
-  ctx.lineWidth = 1.6;
-  for (const y of [floor + 30, floor + 66]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
-  for (let x = 0; x < w; x += 64) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor);
-    ctx.lineTo(x - 10, h);
-    ctx.stroke();
-  }
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: pale lime plaster, a little warmer near the window.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#efe4cc"],
+      [0.65, "#e2d2b0"],
+      [1, "#cdb68c"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 180; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.55) ? `rgba(255,248,230,${rng.range(0.04, 0.1)})` : `rgba(110,80,40,${rng.range(0.02, 0.05)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // A plain painted band low on the wall: two stripes and a row of small diamonds, no writing.
+    ctx.fillStyle = "#8a6a4a";
+    ctx.fillRect(0, 560, w, 50);
+    ctx.fillStyle = PAL.cream;
+    ctx.fillRect(0, 556, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 25; x < w; x += 50) {
+      ctx.beginPath();
+      ctx.moveTo(x, 572);
+      ctx.lineTo(x + 12, 585);
+      ctx.lineTo(x, 598);
+      ctx.lineTo(x - 12, 585);
+      ctx.closePath();
+      fillStroke(ctx, x % 100 === 25 ? PAL.teal : PAL.ochre, null);
+    }
+    // The floor: plain fired tiles, warm and worn.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#b58a5c"],
+      [1, "#7a5432"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(60,36,16,0.35)";
+    ctx.lineWidth = 1.6;
+    for (const y of [floor + 30, floor + 66]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
+    for (let x = 0; x < w; x += 64) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor);
+      ctx.lineTo(x - 10, h);
+      ctx.stroke();
+    }
 
-  // The one window of light: a plain arch with a wooden lattice, and the light it lets fall across the wall and the floor.
-  const o = KRR_WINDOW;
-  const arch = () => {
+    // The one window of light: a plain arch with a wooden lattice, and the light it lets fall across the wall and the floor.
+    const o = KRR_WINDOW;
+    const arch = () => {
+      ctx.beginPath();
+      ctx.moveTo(o.x, o.y + o.h);
+      ctx.lineTo(o.x, o.y + o.w / 2);
+      ctx.arc(o.x + o.w / 2, o.y + o.w / 2, o.w / 2, Math.PI, 0);
+      ctx.lineTo(o.x + o.w, o.y + o.h);
+      ctx.closePath();
+    };
+    ctx.fillStyle = "rgba(255,240,205,0.18)";
     ctx.beginPath();
     ctx.moveTo(o.x, o.y + o.h);
-    ctx.lineTo(o.x, o.y + o.w / 2);
-    ctx.arc(o.x + o.w / 2, o.y + o.w / 2, o.w / 2, Math.PI, 0);
     ctx.lineTo(o.x + o.w, o.y + o.h);
+    ctx.lineTo(o.x + o.w + 220, floor + 70);
+    ctx.lineTo(o.x + 120, floor + 70);
     ctx.closePath();
-  };
-  ctx.fillStyle = "rgba(255,240,205,0.18)";
-  ctx.beginPath();
-  ctx.moveTo(o.x, o.y + o.h);
-  ctx.lineTo(o.x + o.w, o.y + o.h);
-  ctx.lineTo(o.x + o.w + 220, floor + 70);
-  ctx.lineTo(o.x + 120, floor + 70);
-  ctx.closePath();
-  ctx.fill();
-  ctx.save();
-  arch();
-  ctx.fillStyle = linear(ctx, 0, o.y, 0, o.y + o.h, [
-    [0, "#a9d2ea"],
-    [0.7, "#f3e7c6"],
-    [1, "#fff4d8"],
-  ]);
-  ctx.fill();
-  ctx.clip();
-  ctx.strokeStyle = "rgba(110,72,36,0.85)";
-  ctx.lineWidth = 3;
-  for (let x = o.x + o.w / 4; x < o.x + o.w - 4; x += o.w / 4) {
-    ctx.beginPath();
-    ctx.moveTo(x, o.y);
-    ctx.lineTo(x, o.y + o.h);
+    ctx.fill();
+    ctx.save();
+    arch();
+    ctx.fillStyle = linear(ctx, 0, o.y, 0, o.y + o.h, [
+      [0, "#a9d2ea"],
+      [0.7, "#f3e7c6"],
+      [1, "#fff4d8"],
+    ]);
+    ctx.fill();
+    ctx.clip();
+    ctx.strokeStyle = "rgba(110,72,36,0.85)";
+    ctx.lineWidth = 3;
+    for (let x = o.x + o.w / 4; x < o.x + o.w - 4; x += o.w / 4) {
+      ctx.beginPath();
+      ctx.moveTo(x, o.y);
+      ctx.lineTo(x, o.y + o.h);
+      ctx.stroke();
+    }
+    for (let y = o.y + 100; y < o.y + o.h; y += 60) {
+      ctx.beginPath();
+      ctx.moveTo(o.x, y);
+      ctx.lineTo(o.x + o.w, y);
+      ctx.stroke();
+    }
+    ctx.restore();
+    ctx.lineWidth = 14;
+    ctx.strokeStyle = "#8a5a30";
+    arch();
     ctx.stroke();
-  }
-  for (let y = o.y + 100; y < o.y + o.h; y += 60) {
-    ctx.beginPath();
-    ctx.moveTo(o.x, y);
-    ctx.lineTo(o.x + o.w, y);
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.5;
+    arch();
     ctx.stroke();
-  }
-  ctx.restore();
-  ctx.lineWidth = 14;
-  ctx.strokeStyle = "#8a5a30";
-  arch();
-  ctx.stroke();
-  ctx.strokeStyle = INK;
-  ctx.lineWidth = 2.5;
-  arch();
-  ctx.stroke();
-  board(ctx, o.x - 16, o.y + o.h, o.w + 32, 14, "#c08a52", "#8a5a30");
+    board(ctx, o.x - 16, o.y + o.h, o.w + 32, 14, "#c08a52", "#8a5a30");
 
+  }
   // A plain rug and the low cushions on the floor under the window.
   const cu = KRR_CUSHIONS;
   rounded(ctx, cu.x - 20, floor - 6, cu.w + 40, 16, 6);

@@ -57,120 +57,123 @@ function books(ctx: Ctx, rng: Rng, x: number, y: number, w: number): void {
 }
 
 /** The whole room behind the figures and the board's pieces, 2400 by 720 game pixels. */
-export function kindiRoom(scale: number): Painted {
+export function kindiRoom(scale: number, bare = false): Painted {
   const w = KDR_WORLD.width;
   const h = KDR_WORLD.height;
   const floor = KDR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-kindi-room");
 
-  // The wall by night: deep teal above, warm brown low down where the lamplight falls.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#0f2a36"],
-    [0.55, "#2a3238"],
-    [1, "#4a3424"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 260; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.5) ? `rgba(255,220,160,${rng.range(0.015, 0.04)})` : `rgba(0,10,20,${rng.range(0.03, 0.07)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // A band of star tiles along the wall, as in the other rooms, dimmed by the night.
-  ctx.fillStyle = "#3a2a1c";
-  ctx.fillRect(0, 556, w, 54);
-  ctx.fillStyle = PAL.brass;
-  ctx.fillRect(0, 552, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? "#8a4a2c" : PAL.tealDark, "#c8b896");
-  // The floor: stone slabs, darker by night.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#6a5c48"],
-    [1, "#2e281e"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(20,14,8,0.5)";
-  ctx.lineWidth = 1.6;
-  for (let x = -300; x < w + 300; x += 96) {
-    ctx.beginPath();
-    ctx.moveTo(x, floor);
-    ctx.lineTo(x + (x - 1200) * 0.3, h);
-    ctx.stroke();
-  }
-  for (const y of [floor + 30, floor + 70]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
-    ctx.stroke();
-  }
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall by night: deep teal above, warm brown low down where the lamplight falls.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#0f2a36"],
+      [0.55, "#2a3238"],
+      [1, "#4a3424"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 260; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.5) ? `rgba(255,220,160,${rng.range(0.015, 0.04)})` : `rgba(0,10,20,${rng.range(0.03, 0.07)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // A band of star tiles along the wall, as in the other rooms, dimmed by the night.
+    ctx.fillStyle = "#3a2a1c";
+    ctx.fillRect(0, 556, w, 54);
+    ctx.fillStyle = PAL.brass;
+    ctx.fillRect(0, 552, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 20; x < w; x += 50) starTile(ctx, x, 583, 17, x % 100 === 20 ? "#8a4a2c" : PAL.tealDark, "#c8b896");
+    // The floor: stone slabs, darker by night.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#6a5c48"],
+      [1, "#2e281e"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(20,14,8,0.5)";
+    ctx.lineWidth = 1.6;
+    for (let x = -300; x < w + 300; x += 96) {
+      ctx.beginPath();
+      ctx.moveTo(x, floor);
+      ctx.lineTo(x + (x - 1200) * 0.3, h);
+      ctx.stroke();
+    }
+    for (const y of [floor + 30, floor + 70]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
 
-  // The window on the night sky: deep blue, stars, a thin crescent, and a wooden lattice.
-  const o = KDR_WINDOW;
-  const open = () => {
+    // The window on the night sky: deep blue, stars, a thin crescent, and a wooden lattice.
+    const o = KDR_WINDOW;
+    const open = () => {
+      ctx.beginPath();
+      ctx.moveTo(o.x, o.y + o.h);
+      ctx.lineTo(o.x, o.y + 80);
+      ctx.arc(o.x + o.w / 2, o.y + 80, o.w / 2, Math.PI, 0);
+      ctx.lineTo(o.x + o.w, o.y + o.h);
+      ctx.closePath();
+    };
+    ctx.save();
+    open();
+    ctx.fillStyle = linear(ctx, 0, o.y, 0, o.y + o.h, [
+      [0, PAL.night],
+      [0.8, PAL.deep],
+      [1, "#2a4a6a"],
+    ]);
+    ctx.fill();
+    ctx.clip();
+    for (let i = 0; i < 46; i++) {
+      ctx.fillStyle = `rgba(255,240,200,${rng.range(0.4, 0.95)})`;
+      ctx.beginPath();
+      ctx.arc(o.x + rng.range(6, o.w - 6), o.y + rng.range(6, o.h - 40), rng.range(0.8, 2.2), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.beginPath();
+    ctx.arc(o.x + o.w * 0.68, o.y + 70, 22, Math.PI * 0.35, Math.PI * 1.65, false);
+    ctx.arc(o.x + o.w * 0.68 + 10, o.y + 70, 19, Math.PI * 1.62, Math.PI * 0.38, true);
+    ctx.closePath();
+    ctx.fillStyle = PAL.goldLight;
+    ctx.fill();
+    ctx.fillStyle = "#1a2a3a";
     ctx.beginPath();
     ctx.moveTo(o.x, o.y + o.h);
-    ctx.lineTo(o.x, o.y + 80);
-    ctx.arc(o.x + o.w / 2, o.y + 80, o.w / 2, Math.PI, 0);
+    ctx.quadraticCurveTo(o.x + o.w * 0.4, o.y + o.h - 46, o.x + o.w, o.y + o.h - 22);
     ctx.lineTo(o.x + o.w, o.y + o.h);
     ctx.closePath();
-  };
-  ctx.save();
-  open();
-  ctx.fillStyle = linear(ctx, 0, o.y, 0, o.y + o.h, [
-    [0, PAL.night],
-    [0.8, PAL.deep],
-    [1, "#2a4a6a"],
-  ]);
-  ctx.fill();
-  ctx.clip();
-  for (let i = 0; i < 46; i++) {
-    ctx.fillStyle = `rgba(255,240,200,${rng.range(0.4, 0.95)})`;
-    ctx.beginPath();
-    ctx.arc(o.x + rng.range(6, o.w - 6), o.y + rng.range(6, o.h - 40), rng.range(0.8, 2.2), 0, Math.PI * 2);
     ctx.fill();
-  }
-  ctx.beginPath();
-  ctx.arc(o.x + o.w * 0.68, o.y + 70, 22, Math.PI * 0.35, Math.PI * 1.65, false);
-  ctx.arc(o.x + o.w * 0.68 + 10, o.y + 70, 19, Math.PI * 1.62, Math.PI * 0.38, true);
-  ctx.closePath();
-  ctx.fillStyle = PAL.goldLight;
-  ctx.fill();
-  ctx.fillStyle = "#1a2a3a";
-  ctx.beginPath();
-  ctx.moveTo(o.x, o.y + o.h);
-  ctx.quadraticCurveTo(o.x + o.w * 0.4, o.y + o.h - 46, o.x + o.w, o.y + o.h - 22);
-  ctx.lineTo(o.x + o.w, o.y + o.h);
-  ctx.closePath();
-  ctx.fill();
-  ctx.strokeStyle = "rgba(50,34,20,0.85)";
-  ctx.lineWidth = 3;
-  for (let x = o.x + 36; x < o.x + o.w; x += 36) {
-    ctx.beginPath();
-    ctx.moveTo(x, o.y);
-    ctx.lineTo(x, o.y + o.h);
+    ctx.strokeStyle = "rgba(50,34,20,0.85)";
+    ctx.lineWidth = 3;
+    for (let x = o.x + 36; x < o.x + o.w; x += 36) {
+      ctx.beginPath();
+      ctx.moveTo(x, o.y);
+      ctx.lineTo(x, o.y + o.h);
+      ctx.stroke();
+    }
+    for (let y = o.y + 60; y < o.y + o.h; y += 46) {
+      ctx.beginPath();
+      ctx.moveTo(o.x, y);
+      ctx.lineTo(o.x + o.w, y);
+      ctx.stroke();
+    }
+    ctx.restore();
+    ctx.lineWidth = 14;
+    ctx.strokeStyle = "#5a3820";
+    open();
     ctx.stroke();
-  }
-  for (let y = o.y + 60; y < o.y + o.h; y += 46) {
-    ctx.beginPath();
-    ctx.moveTo(o.x, y);
-    ctx.lineTo(o.x + o.w, y);
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.5;
+    open();
     ctx.stroke();
-  }
-  ctx.restore();
-  ctx.lineWidth = 14;
-  ctx.strokeStyle = "#5a3820";
-  open();
-  ctx.stroke();
-  ctx.strokeStyle = INK;
-  ctx.lineWidth = 2.5;
-  open();
-  ctx.stroke();
-  board(ctx, o.x - 18, o.y + o.h, o.w + 36, 14, "#6a4428", "#3a2414");
+    board(ctx, o.x - 18, o.y + o.h, o.w + 36, 14, "#6a4428", "#3a2414");
 
+  }
   // The bookcase: its top and its two shelves are perches; the torn page is placed on its top by the scene.
   const bk = KDR_BOOKS;
   ctx.fillStyle = linear(ctx, bk.x, 0, bk.x + bk.w, 0, [
@@ -299,17 +302,20 @@ export function kindiRoom(scale: number): Painted {
   board(ctx, bs.x - 4, bs.y - 118, bs.w + 8, 10);
 
   brush(ctx, w, h, "kindi-room", { light: [0.27, 0.7], strength: 0.55, strokes: 2400, warm: "rgba(255,210,150,0.14)", cool: "rgba(0,10,30,0.3)" });
-  // Darker towards the ceiling and the far corner.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, 200, [
-    [0, "rgba(0,8,20,0.45)"],
-    [1, "rgba(0,8,20,0)"],
-  ]);
-  ctx.fillRect(0, 0, w, 200);
-  ctx.fillStyle = linear(ctx, w - 500, 0, w, 0, [
-    [0, "rgba(0,8,20,0)"],
-    [1, "rgba(0,8,20,0.3)"],
-  ]);
-  ctx.fillRect(w - 500, 0, 500, h);
+  // The shading of the wall goes with it.
+  if (!bare) {
+    // Darker towards the ceiling and the far corner.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, 200, [
+      [0, "rgba(0,8,20,0.45)"],
+      [1, "rgba(0,8,20,0)"],
+    ]);
+    ctx.fillRect(0, 0, w, 200);
+    ctx.fillStyle = linear(ctx, w - 500, 0, w, 0, [
+      [0, "rgba(0,8,20,0)"],
+      [1, "rgba(0,8,20,0.3)"],
+    ]);
+    ctx.fillRect(w - 500, 0, 500, h);
+  }
   return p;
 }
 

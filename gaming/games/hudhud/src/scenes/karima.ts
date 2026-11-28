@@ -6,7 +6,7 @@
 // the stack of spare copies on top of the bookcase with the feather between them. What happens is decided in
 // sim/karimaroom.ts and sim/collate.ts. No sacred place is drawn, and nothing here writes text.
 import { copyBoy as paintBoy, karima as paintKarima, portrait } from "../art/cast";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { cellArt, focusArt, karimaRoom, markArt, slipArt, stackArt, standsArt, standsBox } from "../art/karima";
 import { HELPER, SCHOLAR } from "../content/people";
@@ -68,6 +68,10 @@ export class KarimaScene extends RoomScene<KarimaSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "karima-room", paint: () => karimaRoom(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const s = this.host.state().collate;

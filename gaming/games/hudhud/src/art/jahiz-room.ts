@@ -82,122 +82,125 @@ function books(c: Ctx, rng: Rng, x: number, w: number, y: number): void {
 }
 
 /** The whole room behind the trays, the cards, the figures and the door, 2400 by 720 game pixels. */
-export function jahizRoom(scale: number): Painted {
+export function jahizRoom(scale: number, bare = false): Painted {
   const w = JZR_WORLD.width;
   const h = JZR_WORLD.height;
   const floor = JZR_WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-jahiz-room");
 
-  // The wall: pale plaster in the morning light, a little cooler near the ceiling.
-  ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
-    [0, "#5a6a62"],
-    [0.3, "#b7b08e"],
-    [1, "#ead9b0"],
-  ]);
-  ctx.fillRect(0, 0, w, floor);
-  for (let i = 0; i < 150; i++) {
-    const x = rng.range(0, w);
-    const y = rng.range(0, floor);
-    const r = rng.range(18, 80);
-    ctx.fillStyle = rng.chance(0.5) ? `rgba(255,248,220,${rng.range(0.03, 0.08)})` : `rgba(60,60,40,${rng.range(0.03, 0.06)})`;
-    ctx.beginPath();
-    ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
-    ctx.fill();
-  }
-  // The ceiling's beams.
-  board(ctx, 0, 0, w, 26, "#5a3418", PAL.woodDark);
-  for (let x = 40; x < w; x += 160) {
-    ctx.fillStyle = "rgba(42,26,18,0.5)";
-    ctx.fillRect(x, 26, 20, 10);
-  }
+  // Drawn bare (art/painted.ts), the room leaves out its wall, floor and window: the painted backdrop is behind it.
+  if (!bare) {
+    // The wall: pale plaster in the morning light, a little cooler near the ceiling.
+    ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
+      [0, "#5a6a62"],
+      [0.3, "#b7b08e"],
+      [1, "#ead9b0"],
+    ]);
+    ctx.fillRect(0, 0, w, floor);
+    for (let i = 0; i < 150; i++) {
+      const x = rng.range(0, w);
+      const y = rng.range(0, floor);
+      const r = rng.range(18, 80);
+      ctx.fillStyle = rng.chance(0.5) ? `rgba(255,248,220,${rng.range(0.03, 0.08)})` : `rgba(60,60,40,${rng.range(0.03, 0.06)})`;
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * rng.range(0.4, 0.9), rng.range(0, 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // The ceiling's beams.
+    board(ctx, 0, 0, w, 26, "#5a3418", PAL.woodDark);
+    for (let x = 40; x < w; x += 160) {
+      ctx.fillStyle = "rgba(42,26,18,0.5)";
+      ctx.fillRect(x, 26, 20, 10);
+    }
 
-  // The tall window on the garden: a rounded arch, the morning sky, and trees.
-  const wi = JZR_WINDOW;
-  const arch = () => {
-    ctx.beginPath();
-    ctx.moveTo(wi.x, wi.y + wi.h);
-    ctx.lineTo(wi.x, wi.y + wi.w / 2);
-    ctx.arc(wi.x + wi.w / 2, wi.y + wi.w / 2, wi.w / 2, Math.PI, 0);
-    ctx.lineTo(wi.x + wi.w, wi.y + wi.h);
-    ctx.closePath();
-  };
-  ctx.save();
-  arch();
-  ctx.fillStyle = linear(ctx, 0, wi.y, 0, wi.y + wi.h, [
-    [0, "#6fb2d8"],
-    [0.65, "#bfe0ea"],
-    [1, "#e8f0d8"],
-  ]);
-  ctx.fill();
-  ctx.clip();
-  // Two soft clouds, then the trees of the garden and the grass.
-  ctx.fillStyle = "rgba(255,255,255,0.75)";
-  for (const [cx, cy] of [[wi.x + 60, wi.y + 60], [wi.x + 160, wi.y + 92]] as const) {
-    ctx.beginPath();
-    ctx.ellipse(cx, cy, 34, 11, 0, 0, Math.PI * 2);
-    ctx.ellipse(cx + 18, cy - 8, 20, 10, 0, 0, Math.PI * 2);
+    // The tall window on the garden: a rounded arch, the morning sky, and trees.
+    const wi = JZR_WINDOW;
+    const arch = () => {
+      ctx.beginPath();
+      ctx.moveTo(wi.x, wi.y + wi.h);
+      ctx.lineTo(wi.x, wi.y + wi.w / 2);
+      ctx.arc(wi.x + wi.w / 2, wi.y + wi.w / 2, wi.w / 2, Math.PI, 0);
+      ctx.lineTo(wi.x + wi.w, wi.y + wi.h);
+      ctx.closePath();
+    };
+    ctx.save();
+    arch();
+    ctx.fillStyle = linear(ctx, 0, wi.y, 0, wi.y + wi.h, [
+      [0, "#6fb2d8"],
+      [0.65, "#bfe0ea"],
+      [1, "#e8f0d8"],
+    ]);
     ctx.fill();
-  }
-  const ground = wi.y + wi.h - 18;
-  tree(ctx, rng, wi.x + 50, ground, 90);
-  tree(ctx, rng, wi.x + 150, ground + 6, 120);
-  tree(ctx, rng, wi.x + 215, ground, 80);
-  ctx.fillStyle = "#7ab05a";
-  ctx.fillRect(wi.x, ground, wi.w, 30);
-  ctx.restore();
-  ctx.lineWidth = 14;
-  ctx.strokeStyle = "#c9a06a";
-  arch();
-  ctx.stroke();
-  ctx.lineWidth = 2.5;
-  ctx.strokeStyle = INK;
-  arch();
-  ctx.stroke();
-  // A single plain upright and crossbar in the opening.
-  ctx.strokeStyle = PAL.woodDark;
-  ctx.lineWidth = 5;
-  ctx.beginPath();
-  ctx.moveTo(wi.x + wi.w / 2, wi.y);
-  ctx.lineTo(wi.x + wi.w / 2, wi.y + wi.h);
-  ctx.moveTo(wi.x, wi.y + wi.h * 0.55);
-  ctx.lineTo(wi.x + wi.w, wi.y + wi.h * 0.55);
-  ctx.stroke();
-  board(ctx, wi.x - 14, wi.y + wi.h, wi.w + 28, 12);
-
-  // A plain painted band low on the wall: two stripes and a row of small circles, no writing.
-  ctx.fillStyle = "#3a6a8a";
-  ctx.fillRect(0, 576, w, 34);
-  ctx.fillStyle = PAL.cream;
-  ctx.fillRect(0, 572, w, 4);
-  ctx.fillRect(0, 610, w, 4);
-  for (let x = 25; x < w; x += 50) {
-    circle(ctx, x, 593, 7);
-    fillStroke(ctx, x % 100 === 25 ? PAL.ochre : PAL.cream, null);
-  }
-  // The floor: worn boards and a long plain rug under the bench.
-  ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
-    [0, "#9a7048"],
-    [1, "#5a3a22"],
-  ]);
-  ctx.fillRect(0, floor, w, h - floor);
-  ctx.strokeStyle = "rgba(60,36,16,0.35)";
-  ctx.lineWidth = 1.6;
-  for (const y of [floor + 30, floor + 64]) {
-    ctx.beginPath();
-    ctx.moveTo(0, y);
-    ctx.lineTo(w, y);
+    ctx.clip();
+    // Two soft clouds, then the trees of the garden and the grass.
+    ctx.fillStyle = "rgba(255,255,255,0.75)";
+    for (const [cx, cy] of [[wi.x + 60, wi.y + 60], [wi.x + 160, wi.y + 92]] as const) {
+      ctx.beginPath();
+      ctx.ellipse(cx, cy, 34, 11, 0, 0, Math.PI * 2);
+      ctx.ellipse(cx + 18, cy - 8, 20, 10, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    const ground = wi.y + wi.h - 18;
+    tree(ctx, rng, wi.x + 50, ground, 90);
+    tree(ctx, rng, wi.x + 150, ground + 6, 120);
+    tree(ctx, rng, wi.x + 215, ground, 80);
+    ctx.fillStyle = "#7ab05a";
+    ctx.fillRect(wi.x, ground, wi.w, 30);
+    ctx.restore();
+    ctx.lineWidth = 14;
+    ctx.strokeStyle = "#c9a06a";
+    arch();
     ctx.stroke();
-  }
-  rounded(ctx, JZR_BENCH.x - 30, floor + 8, JZR_BENCH.w + 60, 34, 6);
-  fillStroke(ctx, "#2f5a7a", INK, 1.6);
-  ctx.strokeStyle = "rgba(243,230,200,0.55)";
-  ctx.lineWidth = 3;
-  ctx.beginPath();
-  ctx.moveTo(JZR_BENCH.x - 20, floor + 25);
-  ctx.lineTo(JZR_BENCH.x + JZR_BENCH.w + 20, floor + 25);
-  ctx.stroke();
+    ctx.lineWidth = 2.5;
+    ctx.strokeStyle = INK;
+    arch();
+    ctx.stroke();
+    // A single plain upright and crossbar in the opening.
+    ctx.strokeStyle = PAL.woodDark;
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(wi.x + wi.w / 2, wi.y);
+    ctx.lineTo(wi.x + wi.w / 2, wi.y + wi.h);
+    ctx.moveTo(wi.x, wi.y + wi.h * 0.55);
+    ctx.lineTo(wi.x + wi.w, wi.y + wi.h * 0.55);
+    ctx.stroke();
+    board(ctx, wi.x - 14, wi.y + wi.h, wi.w + 28, 12);
 
+    // A plain painted band low on the wall: two stripes and a row of small circles, no writing.
+    ctx.fillStyle = "#3a6a8a";
+    ctx.fillRect(0, 576, w, 34);
+    ctx.fillStyle = PAL.cream;
+    ctx.fillRect(0, 572, w, 4);
+    ctx.fillRect(0, 610, w, 4);
+    for (let x = 25; x < w; x += 50) {
+      circle(ctx, x, 593, 7);
+      fillStroke(ctx, x % 100 === 25 ? PAL.ochre : PAL.cream, null);
+    }
+    // The floor: worn boards and a long plain rug under the bench.
+    ctx.fillStyle = linear(ctx, 0, floor, 0, h, [
+      [0, "#9a7048"],
+      [1, "#5a3a22"],
+    ]);
+    ctx.fillRect(0, floor, w, h - floor);
+    ctx.strokeStyle = "rgba(60,36,16,0.35)";
+    ctx.lineWidth = 1.6;
+    for (const y of [floor + 30, floor + 64]) {
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    }
+    rounded(ctx, JZR_BENCH.x - 30, floor + 8, JZR_BENCH.w + 60, 34, 6);
+    fillStroke(ctx, "#2f5a7a", INK, 1.6);
+    ctx.strokeStyle = "rgba(243,230,200,0.55)";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(JZR_BENCH.x - 20, floor + 25);
+    ctx.lineTo(JZR_BENCH.x + JZR_BENCH.w + 20, floor + 25);
+    ctx.stroke();
+
+  }
   // The two shelves of books on the wall over the bench, on brackets; the basket of spare cards is its own picture.
   const sh = JZR_SHELVES;
   for (const y of sh.boards) {

@@ -5,7 +5,7 @@
 // mark has their sign), the sign in Hudhud's beak, the two count boards, the bell that is rung to read the page, the torn
 // page on the bookcase and the feather under it. What happens is decided in sim/kindiroom.ts and sim/cipher.ts.
 import { KINDI_LOOK, messenger as paintMessenger, portrait, scholar as paintScholar } from "../art/cast";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { bell as paintBell, countBoard, kindiRoom, markArt, openingLine, signArt, slotArt, tile as paintTile, tokenBase, tornPage } from "../art/kindi";
 import { KDR_APPROACH, KDR_BELL, KDR_BOARD, KDR_COUNTS, KDR_LAMP, KDR_LAYOUT, KDR_PAGE, KDR_SHELF, KDR_START, KDR_WORLD, boardMarks, kdrThings, stripX, tileX, tokenX, type KdrSpeaker, type KdrThing } from "../content/kindi-room";
@@ -72,6 +72,10 @@ export class KindiScene extends RoomScene<KindiSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "kindi-room", paint: () => kindiRoom(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const v = this.host.view();

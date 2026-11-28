@@ -8,7 +8,7 @@
 import { cardGirl as paintGirl, jahiz as paintJahiz, portrait } from "../art/cast";
 import { bellArt, focusArt } from "../art/coffee-room";
 import { basketArt, cardArt, jahizRoom, signArt, trayArt } from "../art/jahiz-room";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { JZR_APPROACH, JZR_BASKET, JZR_BELL, JZR_CARD, JZR_START, JZR_TRAYS, JZR_WINDOW, JZR_WORLD, jzrLayout, jzrMarkers, jzrRoom, jzrThings, trayBox, type JzrThing } from "../content/jahiz-room";
 import { HELPER, SCHOLAR } from "../content/people";
@@ -59,6 +59,10 @@ export class JahizScene extends RoomScene<SortSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "jahiz-room", paint: () => jahizRoom(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const s = this.host.state();

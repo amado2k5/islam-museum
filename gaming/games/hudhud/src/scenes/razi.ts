@@ -7,7 +7,7 @@
 // the feather between its leaves. What happens is decided in sim/raziroom.ts and sim/leaves.ts; how far a binding is
 // shown is the page's (ui/razi.ts). Nothing medical is drawn, and nothing here writes text.
 import { RAZI_LOOK, leafChild as paintChild, portrait, scholar as paintScholar } from "../art/cast";
-import { glow } from "../art/kit";
+import { glow, type Painted } from "../art/kit";
 import * as props from "../art/props";
 import { LEAF_PAD, bindingFrame, knotArt, leafArt, leafBundle, leafRect, leafShadow, liftRing, raziStudy, slotArt, threadArt, type LeafMode } from "../art/razi";
 import { RZR_APPROACH, RZR_BUNDLE, RZR_DESK, RZR_FRAME, RZR_LAYOUT, RZR_LEAF, RZR_SLOT_H, RZR_START, RZR_WORLD, placeAt, rzrThings, type RzrSpeaker, type RzrThing } from "../content/razi-room";
@@ -88,6 +88,10 @@ export class RaziScene extends RoomScene<RaziSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "razi-study", paint: () => raziStudy(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   private leafKey(id: string, mode: LeafMode): string {
     return `leaf-${this.style}-${id}-${mode}`;

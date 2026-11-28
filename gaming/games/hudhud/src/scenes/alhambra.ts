@@ -80,6 +80,10 @@ export class AlhambraScene extends RoomScene<AlhambraSceneHost> {
     if (hit) this.goTo(hit.id);
   }
 
+  /** Drawn bare when the painted backdrop has come (art/painted.ts). */
+  protected override bareRoom(): { key: string; paint: () => Painted } {
+    return { key: "alhambra-court", paint: () => alhambraCourt(this.q.texture, true) };
+  }
   // ------------------------------------------------------------------------------------------ building
   protected build(look: { keeper: Keeper }): void {
     const c = this.host.view().state.channels;
