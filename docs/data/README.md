@@ -15,7 +15,7 @@ The static JSON API repeats the licence of each record in a `license` field. Att
 
 ## 2. Three ways to get the data
 
-Whole-collection downloads (every record, every connection, every class index and feature file) are attached to each GitHub release of the repository as `islam-museum-nodes.ndjson.gz`, `islam-museum-edges.ndjson.gz` and `islam-museum-api-bulk.tar.gz` (CC0; `.github/workflows/dataset-release-assets.yml`, from the release after 28 November 2026): `https://github.com/amado2k5/islam-museum/releases/latest`.
+**Since v3.0.0 (API tightening, `docs/engineering/90-api-tightening-analysis.md`) no API path returns a whole collection:** each whole-feature file (such as `/api/v1/ansab.json`), each class index and the two graph paths answer with a manifest of bounded shards, and the whole-map `search-synonyms.<lang>.json` files are no longer published (the search shards are). Whole-collection downloads (every record, every connection, every class index and feature file) are attached to each GitHub release of the repository as `islam-museum-nodes.ndjson.gz`, `islam-museum-edges.ndjson.gz` and `islam-museum-api-bulk.tar.gz` (CC0; `.github/workflows/dataset-release-assets.yml`, from the release after 28 November 2026): `https://github.com/amado2k5/islam-museum/releases/latest`.
 
 1. **Clone the repository** (the complete graph, with its history):
    ```bash
@@ -33,11 +33,12 @@ Whole-collection downloads (every record, every connection, every class index an
    | `https://api.islam.museum/api/v1/chains.json` | Succession chains: every `successor_of` relation with its sources (`edges`) and the maximal runs they form (`chains`); nothing inferred |
    | `https://api.islam.museum/api/v1/meta/counts.json` | Site-wide counts with their definitions: `wings` (records of the wing's own class), `halls` (records tagged with the wing, drafts included), `entities` |
    | `https://api.islam.museum/api/v1/meta/label-gaps.json` | Records a page has to name in another language than its own: published persons without an English label, and counts of records without an Arabic label by class |
-   | `https://api.islam.museum/api/v1/<class>/index.json` | Compact rows for every record of a class (id, labels, summaries, dates, coordinates, Wikidata id, review status) |
+   | `https://api.islam.museum/api/v1/<class>/index.json` | **Since v3.0.0 a manifest** (the same as `shards/class/<class>/manifest.json`) listing the shards of the class's compact rows (id, labels, summaries, dates, coordinates, Wikidata id, review status). The whole index is in `islam-museum-api-bulk.tar.gz` on every dataset release |
    | `https://api.islam.museum/api/v1/<class>/<slug>.json` | Full record: all data fields, resolved labels, outgoing `connections`, computed `related` list, licences |
-   | `https://api.islam.museum/api/v1/graph/nodes.ndjson` | Every node, one compact JSON object per line |
-   | `https://api.islam.museum/api/v1/graph/edges.ndjson` | Every forward edge, one JSON object per line (`from`, `to`, `type`, time span, sources) |
+   | `https://api.islam.museum/api/v1/graph/nodes.ndjson` | **Since v3.0.0 a JSON manifest** (not NDJSON) listing the node shards by class (`shards/graph/nodes/<key>.json`). The whole file, one compact JSON object per line, is `islam-museum-nodes.ndjson.gz` on every dataset release |
+   | `https://api.islam.museum/api/v1/graph/edges.ndjson` | **Since v3.0.0 a JSON manifest** listing the edge shards by the class of the `from` record (`shards/graph/edges/<key>.json`). The whole file, one forward edge per line (`from`, `to`, `type`, time span, sources), is `islam-museum-edges.ndjson.gz` on every dataset release |
    | `https://api.islam.museum/api/v1/graph/<class>/<slug>.json` | Two-hop neighbourhood of a record (at most 40 nodes) for network views |
+   | `https://api.islam.museum/api/v1/shards/graph/{nodes,edges}/manifest.json` | The graph dumps in shards by class, then slug prefix, at most 5 MB each |
    | `https://api.islam.museum/api/v1/shards/class/<class>/manifest.json` | Bounded view of `<class>/index.json` (since step 2 of `docs/engineering/90-api-tightening-analysis.md`): `total`, and `shards` (`key`, `href`, `count`); each shard `shards/class/<class>/<key>.json` holds the rows whose slug starts with its prefix, at most 5 MB. The whole index is unchanged |
    | `https://api.islam.museum/api/v1/shards/feature/<feature>/manifest.json` | Bounded view of a whole-feature file such as `ansab.json` or `ulama.json`: `total`, `shards` keyed by `section` and then slug prefix (`shards/feature/<feature>/<key>.json`, at most 5 MB each), small extra fields such as `subjects` inline and larger ones as files under `parts`. The whole file is unchanged |
    | `https://api.islam.museum/api/v1/themes/index.json` | The 130-odd themes with the ids of their entries |
