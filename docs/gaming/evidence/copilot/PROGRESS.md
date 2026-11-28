@@ -5,28 +5,28 @@ Pull request: not opened yet.
 
 ## Task A — string audit
 
-- Added the repeatable audit and regression test; ran it against all game and package string tables.
-- Applied certain fixes only. Placeholder mismatches, Arabic parenthetical faults and edge whitespace are all at zero.
-- The audit found zero placeholder mismatches, Arabic/Urdu parenthesis faults, edge whitespace faults, untranslated English, or unallowed script mixing. Six identical template/code strings are listed as allowed; the report lists 134 long strings whose keys identify an ARIA label, button, label or title, each with file and line, in [strings-audit.md](./strings-audit.md). No translation fixes were needed.
+- Added the repeatable audit and regression test; refreshed the audit after integrating `origin/main`.
+- No safe fixes were needed. Placeholder mismatches, Arabic/Urdu parenthesis faults, edge whitespace, untranslated English and unallowed script mixing are all at zero.
+- The report lists six allowed identical template/code strings and 134 long strings under UI-control keys (ARIA label, button, label or title), each with file and line, in [strings-audit.md](./strings-audit.md).
 - No game source files were edited.
 
 ## Task B — accessibility
 
 - Added axe-core as a gaming dev dependency and implemented the local Chrome scanner.
-- The first scan used the registry's source-tree path, not its release-host path, so its result was discarded. Corrected the scanner to use the release-host path and added a guard against leaving the local origin.
-- Valid result: 56 scans; 9 violations (the Lamp range control lacks a label in both languages and sizes, plus one Kalima phone target-size issue). Full rule, element, state and size details are in [axe-2026-11-28.md](./axe-2026-11-28.md). No game source was changed.
+- The scanner uses release-host routes and blocks requests outside the local origin.
+- Valid result after rebasing: 56 scans; 9 violations. Eight critical label findings are the Lamp range control in both languages, both sizes and both states ([app.ts:121](../../../../gaming/games/lamp/src/ui/app.ts#L121); the shared element helper's property assignment is [ui.ts:22](../../../../gaming/packages/daily/src/ui.ts#L22)). One serious phone target-size finding is the Kalima back link ([ui.ts:49](../../../../gaming/packages/daily/src/ui.ts#L49)). Full rule, element, state and size details are in [axe-2026-11-28.md](./axe-2026-11-28.md). No game or shared package source was changed.
 
 ## Task C — all game checks
 
-- The new command builds once and runs all nine existing checks sequentially on local hosts. The first complete run and table are in [all-checks-2026-11-28.md](./all-checks-2026-11-28.md); the command correctly exited non-zero for findings.
-- Leave for Claude (no existing check or game source was changed): Five Questions had 13 CSP `unsafe-eval` failures at [five-questions-play.ts:54](../../../../gaming/tools/five-questions-play.ts#L54) and [line 80](../../../../gaming/tools/five-questions-play.ts#L80); The Thread of Time had 9 at [thread-play.ts:55](../../../../gaming/tools/thread-play.ts#L55) and [line 91](../../../../gaming/tools/thread-play.ts#L91); the daily check reports 56 missing prototype labels at [daily-check.ts:36](../../../../gaming/tools/daily-check.ts#L36), although those games are released. Hudhud checks ran 869.9 seconds but produced no JSON summary; its report-writer is [hudhud-checks.ts:6730](../../../../gaming/tools/hudhud-checks.ts#L6730). The runner now preserves child-process failure details and reports zero runs when no summary exists.
+- The command builds once, then runs all nine existing checks sequentially against local release hosts; Hudhud receives `HUDHUD_RELEASE=1`. The post-rebase table is in [all-checks-2026-11-28.md](./all-checks-2026-11-28.md). It correctly exits non-zero when checks report problems.
+- The latest run found 2 Five Questions CSP `unsafe-eval` failures at [five-questions-play.ts:54](../../../../gaming/tools/five-questions-play.ts#L54) and [line 80](../../../../gaming/tools/five-questions-play.ts#L80); 8 Thread of Time CSP failures at [thread-play.ts:55](../../../../gaming/tools/thread-play.ts#L55) and [line 91](../../../../gaming/tools/thread-play.ts#L91); and 56 “no prototype label” findings at [daily-check.ts:36](../../../../gaming/tools/daily-check.ts#L36). Hudhud's browser suite ran 208 checks with 1 failure; a direct local rerun is in progress to retain the failed assertion and its location. No existing game or check source was edited.
 
 ## Task D — release sizes
 
-- The first sizing pass revealed that registry `page` values are source paths, not release-host routes. Reworked the tool to measure `/<game-id>/` on the local release host and recorded nine corrected baselines in [sizes-2026-11-28.md](./sizes-2026-11-28.md) and [copilot-sizes-baseline.json](../../../../gaming/tools/copilot-sizes-baseline.json).
-- Added the 10% first-move growth guard. The focused size test passed (2/2); the gzip total sums separately compressed files. The baseline and report will be regenerated after merging current `origin/main`, which changed Granada's source.
+- The tool measures `/<game-id>/` on the local release host and was rerun after integrating the Granada change from `origin/main`. It records nine current baselines in [sizes-2026-11-28.md](./sizes-2026-11-28.md) and [copilot-sizes-baseline.json](../../../../gaming/tools/copilot-sizes-baseline.json).
+- Added the 10% first-move growth guard; the focused regression tests pass. Gzip totals sum separately compressed files.
 
 ## Decisions
 
 - Used a new, uniquely named worktree because the proposal's suggested worktree path already exists as another clone; the existing directory was left untouched.
-- Kept the inherited Chrome scripts unchanged and run the new tools only against the local release host.
+- Kept existing game/check sources unchanged and ran browser tools only against local release hosts. No deployment was run.

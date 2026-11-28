@@ -5,7 +5,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { startLocalHost } from "./local-host";
 
-type Summary = { runs?: number | unknown[]; problems?: unknown[]; errors?: unknown[]; results?: Array<{ pass: boolean }>; failed?: unknown; consoleErrors?: number };
+type Summary = { runs?: number | unknown[]; problems?: unknown[]; errors?: unknown[]; results?: Array<{ pass: boolean; detail?: unknown }>; failed?: unknown; consoleErrors?: number };
 type CheckResult = { game: string; runs: number; problems: number; milliseconds: number; detail?: string };
 
 const gaming = resolve(fileURLToPath(new URL("..", import.meta.url)));
@@ -31,10 +31,10 @@ function summaryFromStdout(output: string): Summary | undefined {
   return undefined;
 }
 
-function run(name: string, command: string, args: string[], summaryPath?: string, fallbackRuns = 1): Promise<void> {
+function run(name: string, command: string, args: string[], summaryPath?: string, fallbackRuns = 1, childEnv: NodeJS.ProcessEnv = {}): Promise<void> {
   const started = Date.now();
   return new Promise((complete) => {
-    const child = spawn(command, args, { cwd: gaming, stdio: ["ignore", "pipe", "pipe"] });
+    const child = spawn(command, args, { cwd: gaming, stdio: ["ignore", "pipe", "pipe"], env: { ...process.env, ...childEnv } });
     const maxOutput = 64 * 1024 * 1024;
     let stdout = "";
     let stderr = "";
@@ -50,7 +50,7 @@ function run(name: string, command: string, args: string[], summaryPath?: string
     child.stdout.on("data", (chunk: string) => { stdout = collect(stdout, chunk); });
     child.stderr.on("data", (chunk: string) => { stderr = collect(stderr, chunk); });
     child.once("error", (error) => { spawnError = error; });
-    child.once("close", (status, signal) => {
+    child.once("close", (status) => {
       let summary: Summary | undefined = summaryFromStdout(stdout);
       let summaryIssue: string | undefined;
       if (summaryPath && !existsSync(summaryPath)) {
@@ -75,8 +75,13 @@ function run(name: string, command: string, args: string[], summaryPath?: string
         problems += summary.consoleErrors ?? 0;
       }
       if (spawnError || status !== 0) problems = Math.max(1, problems);
-      const processIssue = spawnError?.message ?? (status !== 0 ? (stderr || stdout).trim().slice(-800) || `Exited with signal ${signal}` : undefined);
-      const detail = [summaryIssue, processIssue].filter(Boolean).join("\n") || undefined;
+      const failures = [
+        ...(summary?.problems ?? []),
+        ...(summary?.errors ?? []),
+        ...(summary?.results?.filter((item) => !item.pass).map((item) => item.detail ?? item) ?? []),
+      ].slice(0, 10).map((item) => typeof item === "string" ? item : JSON.stringify(item) ?? String(item));
+      const processDetail = spawnError?.message ?? (status !== 0 ? (stderr || stdout).trim().slice(-800) || `Exited with code ${status}` : undefined);
+      const detail = [summaryIssue, ...failures, processDetail].filter(Boolean).join("\n") || undefined;
       results.push({
         game: name,
         runs: summary ? Array.isArray(summary.runs) ? summary.runs.length : summary.runs ?? summary.results?.length ?? fallbackRuns : 0,
@@ -89,9 +94,9 @@ function run(name: string, command: string, args: string[], summaryPath?: string
   });
 }
 
-async function tsxRun(name: string, tool: string, args: string[], summaryFile?: string, fallbackRuns = 1): Promise<void> {
+async function tsxRun(name: string, tool: string, args: string[], summaryFile?: string, fallbackRuns = 1, childEnv: NodeJS.ProcessEnv = {}): Promise<void> {
   const summaryPath = summaryFile ? resolve(out, summaryFile) : undefined;
-  await run(name, process.execPath, [tsx, "--tsconfig", "tsconfig.json", `tools/${tool}.ts`, ...args], summaryPath, fallbackRuns);
+  await run(name, process.execPath, [tsx, "--tsconfig", "tsconfig.json", `tools/${tool}.ts`, ...args], summaryPath, fallbackRuns, childEnv);
 }
 
 const buildStart = Date.now();
@@ -118,8 +123,8 @@ await tsxRun("The Thread of Time", "thread-play", [localBase, out], "thread-play
 await tsxRun("The Lantern", "lantern-play", [localBase, out], "lantern-play.json");
 await tsxRun("The Lamp of the Ages", "lamp-play", [localBase, out], "lamp-play.json");
 await tsxRun("Atlas", "atlas-play", [out, "en"]);
-await tsxRun("Hudhud play", "hudhud-play", [out, "en"], "en-medium-1920x1080-report.json");
-await tsxRun("Hudhud checks", "hudhud-checks", [out], "hudhud-checks.json");
+await tsxRun("Hudhud play", "hudhud-play", [out, "en"], "en-medium-1920x1080-report.json", 1, { HUDHUD_RELEASE: "1" });
+await tsxRun("Hudhud checks", "hudhud-checks", [out], "hudhud-checks.json", 1, { HUDHUD_RELEASE: "1" });
 await tsxRun("Daily games", "daily-check", [localBase, out], "daily-check.json");
 
 const rows = results.map((item) => `| ${item.game} | ${item.runs} | ${item.problems} | ${(item.milliseconds / 1000).toFixed(1)} s |`).join("\n");
@@ -129,13 +134,14 @@ const report = [
   "| Game | Runs | Problems | Time taken |",
   "|---|---:|---:|---:|",
   rows,
-  "",
-  ...results.filter((item) => item.detail).flatMap((item) => [`### ${item.game}`, "", item.detail!, ""]),
 ];
 const reportFile = resolve(repo, `docs/gaming/evidence/copilot/all-checks-${date}.md`);
 mkdirSync(resolve(reportFile, ".."), { recursive: true });
 writeFileSync(reportFile, `${report.join("\n").trimEnd()}\n`, "utf8");
 console.log(rows);
+for (const item of results.filter((result) => result.detail)) {
+  console.error(`\n${item.game}:\n${item.detail}`);
+}
 releaseHost?.close();
 rmSync(out, { recursive: true, force: true });
 if (results.some((item) => item.problems > 0)) process.exitCode = 1;
