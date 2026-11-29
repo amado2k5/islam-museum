@@ -1,14 +1,18 @@
 // Validates and prepares ChatGPT's Granada art manifest entries.
 // Usage: npm --prefix gaming run art:granada-intake
+import { artOutputs } from "./copilot-granada-art-outputs";
+import { inspectImage, sizeFromName } from "./copilot-art-status";
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { basename, dirname, extname, join, relative, resolve } from "node:path";
 import { spawnSync } from "node:child_process";
 
-const ART_ROOT = "/Users/ahmedabdelaal/Documents/islam-museum-game-art";
+const ART_ROOT = process.env.ART_ROOT ?? "/Users/ahmedabdelaal/Documents/islam-museum-game-art";
 const MANIFEST = join(ART_ROOT, "manifest.jsonl");
-const WEB_ROOT = join(ART_ROOT, "granada", "_web");
+const WEB_ROOT = process.env.ART_WEB_ROOT ?? join(ART_ROOT, "granada", "_web");
 const evidence = resolve(import.meta.dirname, "../../docs/gaming/evidence/copilot/granada");
+const sheetEvidence = process.env.ART_CONTACT_ROOT ?? evidence;
+mkdirSync(sheetEvidence, { recursive: true });
 mkdirSync(WEB_ROOT, { recursive: true });
 mkdirSync(evidence, { recursive: true });
 
@@ -21,30 +25,19 @@ const run = (cmd: string, args: string[]) => {
   if (r.status !== 0) throw new Error(`${cmd} ${args.join(" ")}: ${r.stderr || r.stdout}`);
 };
 const inspect = (path: string) => {
-  const code = [
-    "import sys,json",
-    "from PIL import Image",
-    "p=sys.argv[1]",
-    'im=Image.open(p).convert("RGBA")',
-    "w,h=im.size",
-    'a=im.getchannel("A")',
-    "pix=list(a.getdata())",
-    "opaque=[(x,y) for y in range(h) for x in range(w) if pix[y*w+x]>0]",
-    'print(json.dumps({"width":w,"height":h,"alpha":bool(opaque and len(opaque)<w*h),"transparent":len(opaque)<w*h,"corners":[a.getpixel((0,0)),a.getpixel((w-1,0)),a.getpixel((0,h-1)),a.getpixel((w-1,h-1))],"bbox":None if not opaque else (min(x for x,y in opaque),min(y for x,y in opaque),max(x for x,y in opaque),max(y for x,y in opaque))}))',
-  ].join("\n");
-  const r = spawnSync("python3", ["-c", code, path], { encoding: "utf8" });
-  if (r.status !== 0) throw new Error(`Pillow inspection failed for ${path}: ${r.stderr}`);
-  return JSON.parse(r.stdout) as { width: number; height: number; alpha: boolean; transparent: boolean; corners: number[]; bbox: number[] | null };
+  const info = inspectImage(path);
+  return { ...info, bbox: info.bbox?.map((n, i) => i >= 2 ? n - 1 : n) ?? null };
 };
 
 const entries: Entry[] = readFileSync(MANIFEST, "utf8").split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line));
 const groups = new Set(["GR-A", "GR-B", "GR-C", "GR-D", "GR-E", "GR-F", "GR-G", "GR-H"]);
-const selected = entries.filter((e) => e.path.startsWith("granada/") && e.group && groups.has(String(e.group)));
+const selected = [...new Map(entries.filter((e) => e.path.startsWith("granada/") && e.group && groups.has(String(e.group))).map(e => [e.path, e])).values()];
 const results: Result[] = [];
-const draftAssets: unknown[] = [];
+const inspected = new Set<string>();
 const draftByGroup = new Map<string, { id: string; title: string; files: unknown[] }>();
 
 for (const e of selected) {
+  artOutputs(e.path, 1, 1); // Validate paths before any disk access.
   const source = join(ART_ROOT, e.path);
   const faults: string[] = [];
   const repairs: string[] = [];
@@ -52,23 +45,27 @@ for (const e of selected) {
   else {
     if (e.sha256 && sha256(source) !== e.sha256) faults.push("sha256 mismatch");
     let info: ReturnType<typeof inspect>;
-    try { info = inspect(source); } catch (err) { faults.push(String(err)); continue; }
+    try { info = inspect(source); } catch (err) { faults.push(String(err)); results.push({ path: e.path, ok: false, faults, repairs }); continue; }
+    inspected.add(e.path);
     if (e.width !== undefined && info.width !== e.width) faults.push(`width ${info.width} != manifest ${e.width}`);
     if (e.height !== undefined && info.height !== e.height) faults.push(`height ${info.height} != manifest ${e.height}`);
     if (e.alpha === true) {
       if (!info.transparent) faults.push("alpha:true but no transparent pixels");
     }
+    const named = sizeFromName(e.path);
+    if (named && (named[0] !== info.width || named[1] !== info.height)) faults.push(`name size ${named.join("x")} != picture ${info.width}x${info.height}`);
+    if (e.alpha && info.corners.some(a => a !== 0) && !e.path.includes("/icons/")) faults.push(`corner alpha ${info.corners.join(",")} != 0,0,0,0`);
     const isIcon = e.path.includes("/icons/");
     const isCursor = e.path.includes("/icons/cursors/");
-    const isFrame = e.path.includes("/ui/frames/");
-    const isCrest = e.path.includes("/ui/crest/");
-    const isPlacement = e.path.includes("/ui/placement/");
+    if (!info.bbox) faults.push("image has no visible content");
+    if (isCursor && info.corners.some(a => a !== 0)) faults.push(`cursor corner alpha ${info.corners.join(",")} != 0,0,0,0`);
     if (isIcon) {
       if (info.width !== info.height) faults.push(`icon is not square: ${info.width}x${info.height}`);
-      if (info.bbox) {
+      if (info.bbox && !isCursor) {
         const bw = info.bbox[2] - info.bbox[0] + 1;
         const bh = info.bbox[3] - info.bbox[1] + 1;
         const fill = (bw * bh) / (info.width * info.height);
+        if (fill < 0.60) faults.push(`icon opaque bounding box fills ${(fill * 100).toFixed(1)}%, below 60%`);
         const badCorners = info.corners.some((a) => a !== 0);
         if (fill > 0.90 || badCorners) {
           repairs.push(`cropped to opaque box; padded to 80%; centred${badCorners ? "; transparent corners" : ""}`);
@@ -79,24 +76,13 @@ for (const e of selected) {
       const rel = e.path.slice("granada/".length).replace(/\.[^.]+$/, "");
       const outDir = join(WEB_ROOT, dirname(rel));
       mkdirSync(outDir, { recursive: true });
-      const sizes: number[][] = isCursor ? [[32,32]]
-        : isIcon ? [[128,128],[256,256]]
-        : isCrest ? [[256,256]]
-        : isPlacement ? [[512,512]]
-        : isFrame ? [[info.width,info.height]]
-        : e.path.includes("/catalogue/") ? [[384, 288]]
-        : e.path.includes("/chain/") ? [[384, 256]]
-        : e.path.includes("/field/") ? [[384, 384]]
-        : e.path.includes("/event/") ? [[1536, 864], [768, 432]]
-        : e.path.includes("/map/") ? [[3072, 2048], [1536, 1024]]
-        : [];
       const files: unknown[] = [];
-      for (const [width, height] of sizes) {
-        const suffix = isCursor ? "-32" : isCrest ? "-256" : isPlacement ? "-512" : isIcon ? (width === 128 ? "-128" : "-256") : "";
-        const destination = join(WEB_ROOT, `${rel}${suffix}${isCursor ? ".png" : ".webp"}`);
+      for (const output of artOutputs(e.path, info.width, info.height)) {
+        const { width, height } = output;
+        const destination = join(WEB_ROOT, output.path);
         let webpSource = source;
         if (repairs.length) {
-          const repairDir = "/tmp/granada-art-repairs";
+          const repairDir = join(WEB_ROOT, "_intake-repairs");
           mkdirSync(repairDir, { recursive: true });
           webpSource = join(repairDir, `${basename(rel)}-${width}x${height}.png`);
           const repairCode = [
@@ -121,7 +107,7 @@ for (const e of selected) {
           ].join("\n");
           run("python3", ["-c", repairCode, source, webpSource, String(width), String(height)]);
         }
-        if (isCursor) {
+        if (output.png) {
           const pngCode = [
             "import sys",
             "from PIL import Image",
@@ -147,7 +133,7 @@ for (const e of selected) {
 
 // Simple contact sheets for each icon group; both sizes and both backgrounds.
 const PythonSheet = [
-  "import sys,os",
+  "import sys,os,textwrap",
   "from PIL import Image,ImageDraw",
   "root,group,out,files=sys.argv[1],sys.argv[2],sys.argv[3],sys.argv[4:]",
   "icons=[]",
@@ -158,34 +144,39 @@ const PythonSheet = [
   " for px in (32,64):",
   "  cols=max(1,min(8,len(icons)))",
   "  rows=(len(icons)+cols-1)//cols",
-  "  canvas=(cols*(px+12)+12,rows*(px+24)+12)",
+  "  cellw=180; cellh=px+56",
+  "  canvas=(cols*cellw+12,rows*cellh+12)",
   "  sheet=Image.new('RGBA',canvas,bg)",
   "  d=ImageDraw.Draw(sheet)",
   "  for i,(p,im) in enumerate(icons):",
-  "   x=12+(i%cols)*(px+12); y=12+(i//cols)*(px+24)",
+  "   x=12+(i%cols)*cellw; y=12+(i//cols)*cellh",
   "   r=im.resize((px,px),Image.Resampling.LANCZOS)",
   "   sheet.alpha_composite(r,(x,y))",
-  "   d.text((x,y+px+2),os.path.basename(p),(255,255,255,255) if bg_name=='dark' else (29,43,42,255))",
+  "   label='\\n'.join(textwrap.wrap(os.path.basename(p),28))",
+  "   d.text((x,y+px+2),label,(255,255,255,255) if bg_name=='dark' else (29,43,42,255))",
   "  dest=os.path.join(out,f'contact-{group}-{bg_name}-{px}.png')",
   "  sheet.save(dest,'PNG')",
 ].join("\n");
 for (const group of groups) {
   const iconSources = selected
     .filter((e) => e.group === group && e.path.includes("/icons/"))
-    .map((e) => join(WEB_ROOT, e.path.slice("granada/".length).replace(/\.[^.]+$/, "-128.webp")))
+    .filter(e => inspected.has(e.path))
+    .map((e) => join(ART_ROOT, e.path))
     .filter((p) => existsSync(p));
   if (!iconSources.length) continue;
-  run("python3", ["-c", PythonSheet, ART_ROOT, group, evidence, ...iconSources]);
+  run("python3", ["-c", PythonSheet, ART_ROOT, group, sheetEvidence, ...iconSources]);
   for (const bg of ["dark", "cream"]) for (const px of [32, 64]) {
-    const png = join(evidence, `contact-${group}-${bg}-${px}.png`);
+    const png = join(sheetEvidence, `contact-${group}-${bg}-${px}.png`);
     if (existsSync(png) && statSync(png).size > 400_000) {
-      const webp = png.replace(/\\.png$/, ".webp");
+      const webp = png.replace(/\.png$/, ".webp");
       run("cwebp", ["-quiet", "-q", "80", png, "-o", webp]);
+      rmSync(png);
     }
   }
 }
 
+rmSync(join(WEB_ROOT, "_intake-repairs"), { recursive: true, force: true });
 writeFileSync(join(evidence, "manifest-draft.json"), JSON.stringify({ format: "im.play.art", version: 1, assets: [...draftByGroup.values()] }, null, 2));
-const md = ["# Granada art intake", "", `Manifest: ${MANIFEST}`, `Images selected: ${selected.length}`, "", ...results.map((r) => `- ${r.ok ? (r.repairs.length ? "OK (repaired)" : "OK") : "FAULT"} ${r.path}${r.faults.length ? ` — ${r.faults.join("; ")}` : r.repairs.length ? ` — ${r.repairs.join("; ")}` : ""}`)];
+const md = ["# Granada art intake", "", `Manifest: ${MANIFEST}`, `Images selected: ${selected.length}`, `Web outputs: ${WEB_ROOT}`, `Contact sheets: ${sheetEvidence}`, "Contact sheets show every readable source icon, including flagged images. Faulty sources are withheld from the manifest draft. Icon fill is bounding-box area divided by canvas area; cursor hotspots are preserved without recentering.", "", ...results.map((r) => `- ${r.ok ? (r.repairs.length ? "OK (repaired)" : "OK") : "FAULT"} ${r.path}${r.faults.length ? ` — ${r.faults.join("; ")}` : r.repairs.length ? ` — ${r.repairs.join("; ")}` : ""}`)];
 writeFileSync(join(evidence, "art-intake.md"), md.join("\n") + "\n");
 console.log(JSON.stringify({ selected: selected.length, faults: results.filter((r) => !r.ok).length, report: join(evidence, "art-intake.md") }, null, 2));

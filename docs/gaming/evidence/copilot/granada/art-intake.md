@@ -2,6 +2,9 @@
 
 Manifest: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl
 Images selected: 162
+Web outputs: /Users/ahmedabdelaal/Documents/islam-museum-campaign/output/art-and-checks-intake/web
+Contact sheets: /Users/ahmedabdelaal/Documents/islam-museum-campaign/output/art-and-checks-intake/contacts
+Contact sheets show every readable source icon, including flagged images. Faulty sources are withheld from the manifest draft. Icon fill is bounding-box area divided by canvas area; cursor hotspots are preserved without recentering.
 
 - OK (repaired) granada/icons/resources/treasury-1024x1024.png — cropped to opaque box; padded to 80%; centred
 - OK granada/icons/resources/food-1024x1024.png
@@ -28,20 +31,20 @@ Images selected: 162
 - OK granada/catalogue/house-courtyard-1024x768.png
 - OK granada/catalogue/house-with-arcade-1024x768.png
 - OK granada/catalogue/house-with-balcony-1024x768.png
-- OK granada/catalogue/residence-1024x768.png
+- FAULT granada/catalogue/residence-1024x768.png — corner alpha 1,0,0,0 != 0,0,0,0
 - OK granada/catalogue/wall-segment-1024x768.png
 - OK granada/catalogue/tower-1024x768.png
 - OK granada/catalogue/gate-1024x768.png
 - OK granada/catalogue/keep-1024x768.png
 - OK granada/catalogue/courtyard-1024x768.png
-- OK granada/catalogue/palace-wing-1024x768.png
+- FAULT granada/catalogue/palace-wing-1024x768.png — corner alpha 0,0,1,0 != 0,0,0,0
 - OK granada/catalogue/barbican-1024x768.png
 - OK granada/catalogue/watchtower-1024x768.png
 - OK granada/catalogue/granary-1024x768.png
 - OK granada/catalogue/threshing-floor-1024x768.png
-- OK granada/catalogue/oil-press-1024x768.png
+- FAULT granada/catalogue/oil-press-1024x768.png — corner alpha 0,0,1,0 != 0,0,0,0
 - OK granada/catalogue/irrigation-noria-1024x768.png
-- OK granada/catalogue/olive-terrace-1024x768.png
+- FAULT granada/catalogue/olive-terrace-1024x768.png — corner alpha 0,0,1,0 != 0,0,0,0
 - OK granada/catalogue/orchard-plot-1024x768.png
 - OK granada/catalogue/mulberry-plot-1024x768.png
 - OK granada/catalogue/beehives-1024x768.png
@@ -90,52 +93,52 @@ Images selected: 162
 - OK granada/reference/pottery-kiln-1672x941.png
 - OK granada/reference/three-arch-bridge-1672x941.png
 - OK granada/reference/town-mosque-exterior-1672x941.png
-- OK granada/icons/actions/build-1024x1024.png
-- OK granada/icons/actions/place-confirm-1024x1024.png
+- FAULT granada/icons/actions/build-1024x1024.png — icon opaque bounding box fills 59.8%, below 60%
+- FAULT granada/icons/actions/place-confirm-1024x1024.png — icon opaque bounding box fills 54.0%, below 60%
 - OK granada/icons/actions/cancel-1024x1024.png
 - OK granada/icons/actions/move-1024x1024.png
-- OK granada/icons/actions/rotate-1024x1024.png
+- FAULT granada/icons/actions/rotate-1024x1024.png — icon opaque bounding box fills 53.9%, below 60%
 - OK granada/icons/actions/demolish-1024x1024.png
-- OK granada/icons/actions/repair-1024x1024.png
-- OK granada/icons/actions/upgrade-1024x1024.png
+- FAULT granada/icons/actions/repair-1024x1024.png — icon opaque bounding box fills 58.0%, below 60%
+- FAULT granada/icons/actions/upgrade-1024x1024.png — icon opaque bounding box fills 46.2%, below 60%
 - OK granada/icons/actions/harvest-1024x1024.png
 - OK granada/icons/actions/manage-1024x1024.png
-- OK granada/icons/actions/details-1024x1024.png
-- OK granada/icons/actions/sell-1024x1024.png
-- OK granada/icons/actions/buy-1024x1024.png
-- OK granada/icons/actions/accept-contract-1024x1024.png
-- OK granada/icons/actions/decline-1024x1024.png
-- OK granada/icons/actions/assign-workers-1024x1024.png
-- OK granada/icons/actions/water-on-1024x1024.png
+- FAULT granada/icons/actions/details-1024x1024.png — icon opaque bounding box fills 53.2%, below 60%
+- FAULT granada/icons/actions/sell-1024x1024.png — icon opaque bounding box fills 53.1%, below 60%
+- FAULT granada/icons/actions/buy-1024x1024.png — icon opaque bounding box fills 48.2%, below 60%
+- FAULT granada/icons/actions/accept-contract-1024x1024.png — icon opaque bounding box fills 48.8%, below 60%
+- FAULT granada/icons/actions/decline-1024x1024.png — icon opaque bounding box fills 48.1%, below 60%
+- FAULT granada/icons/actions/assign-workers-1024x1024.png — icon opaque bounding box fills 57.4%, below 60%
+- FAULT granada/icons/actions/water-on-1024x1024.png — icon opaque bounding box fills 60.0%, below 60%
 - OK granada/icons/actions/water-off-1024x1024.png
-- OK granada/icons/actions/select-1024x1024.png
+- FAULT granada/icons/actions/select-1024x1024.png — icon opaque bounding box fills 36.4%, below 60%
 - OK granada/icons/actions/info-1024x1024.png
-- OK granada/icons/time/pause-1024x1024.png
-- OK granada/icons/time/play-1024x1024.png
-- OK granada/icons/time/fast-1024x1024.png
-- OK granada/icons/time/faster-1024x1024.png
+- FAULT granada/icons/time/pause-1024x1024.png — icon opaque bounding box fills 45.0%, below 60%
+- FAULT granada/icons/time/play-1024x1024.png — icon opaque bounding box fills 59.0%, below 60%
+- FAULT granada/icons/time/fast-1024x1024.png — icon opaque bounding box fills 54.8%, below 60%
+- FAULT granada/icons/time/faster-1024x1024.png — icon opaque bounding box fills 36.2%, below 60%
 - OK granada/icons/time/settings-1024x1024.png
-- OK granada/icons/time/sound-on-1024x1024.png
+- FAULT granada/icons/time/sound-on-1024x1024.png — icon opaque bounding box fills 59.7%, below 60%
 - OK granada/icons/time/sound-off-1024x1024.png
 - OK granada/icons/time/fullscreen-1024x1024.png
 - OK granada/icons/time/leave-fullscreen-1024x1024.png
-- OK granada/icons/time/close-1024x1024.png
-- OK granada/icons/time/collapse-1024x1024.png
-- OK granada/icons/time/expand-1024x1024.png
-- OK granada/icons/time/next-1024x1024.png
-- OK granada/icons/time/previous-1024x1024.png
+- FAULT granada/icons/time/close-1024x1024.png — icon opaque bounding box fills 55.5%, below 60%
+- FAULT granada/icons/time/collapse-1024x1024.png — icon opaque bounding box fills 47.4%, below 60%
+- FAULT granada/icons/time/expand-1024x1024.png — icon opaque bounding box fills 54.7%, below 60%
+- FAULT granada/icons/time/next-1024x1024.png — icon opaque bounding box fills 54.9%, below 60%
+- FAULT granada/icons/time/previous-1024x1024.png — icon opaque bounding box fills 53.8%, below 60%
 - OK granada/icons/catalogue-tabs/housing-1024x1024.png
-- OK granada/icons/catalogue-tabs/agriculture-1024x1024.png
-- OK granada/icons/catalogue-tabs/industry-1024x1024.png
-- OK granada/icons/catalogue-tabs/infrastructure-1024x1024.png
+- FAULT granada/icons/catalogue-tabs/agriculture-1024x1024.png — icon opaque bounding box fills 59.1%, below 60%
+- FAULT granada/icons/catalogue-tabs/industry-1024x1024.png — icon opaque bounding box fills 59.7%, below 60%
+- FAULT granada/icons/catalogue-tabs/infrastructure-1024x1024.png — icon opaque bounding box fills 59.1%, below 60%
 - OK granada/icons/catalogue-tabs/castle-1024x1024.png
-- OK granada/icons/catalogue-tabs/culture-1024x1024.png
+- FAULT granada/icons/catalogue-tabs/culture-1024x1024.png — icon opaque bounding box fills 59.8%, below 60%
 - OK granada/icons/catalogue-tabs/gardens-1024x1024.png
-- OK granada/icons/layers/economy-1024x1024.png
-- OK granada/icons/layers/agriculture-1024x1024.png
+- FAULT granada/icons/layers/economy-1024x1024.png — icon opaque bounding box fills 59.0%, below 60%
+- FAULT granada/icons/layers/agriculture-1024x1024.png — icon opaque bounding box fills 58.7%, below 60%
 - OK granada/icons/layers/infrastructure-1024x1024.png
 - OK granada/icons/layers/diplomacy-1024x1024.png
-- OK granada/icons/layers/defence-1024x1024.png
+- FAULT granada/icons/layers/defence-1024x1024.png — icon opaque bounding box fills 54.4%, below 60%
 - OK granada/icons/cursors/select-128x128.png
 - OK granada/icons/cursors/build-128x128.png
 - OK granada/icons/cursors/move-128x128.png
