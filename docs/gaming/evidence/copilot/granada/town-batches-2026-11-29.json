@@ -1,0 +1,216 @@
+{
+  "releaseCommit": "099f81b6c068ad5b35e2c6392f97a418747c2407",
+  "passed": true,
+  "wheelMotion": {
+    "before": [
+      -0.07793499999999981,
+      -0.07793499999999981
+    ],
+    "after": [
+      -0.11462000000000004,
+      -0.11462000000000004
+    ],
+    "passed": true
+  },
+  "snapshots": [
+    {
+      "name": "near",
+      "pose": {
+        "tx": 97.8646200429418,
+        "ty": 0,
+        "tz": 166.32002430709326,
+        "yaw": 0.5,
+        "pitch": 0.13,
+        "distance": 70
+      },
+      "info": {
+        "drawCalls": 444,
+        "triangles": 3500015,
+        "geometries": 271,
+        "textures": 87,
+        "cpuRenderMs": 3.100000023841858,
+        "engine": "three r187 webgpu",
+        "pixels": [
+          1500,
+          860
+        ],
+        "walkers": 14,
+        "atWork": 0,
+        "models": [
+          "granada/ground-atlas",
+          "granada/tile-lime-plaster-wall",
+          "granada/tile-clay-roof",
+          "granada/tile-timber-planks",
+          "granada/tile-rubble-stone-wall",
+          "granada/tile-rammed-earth-wall",
+          "granada/tile-river-water",
+          "granada/tile-canal-water",
+          "granada/sierra-strips",
+          "granada/town",
+          "granada/town-lod1",
+          "granada/landmarks",
+          "granada/landmarks-lod1",
+          "granada/palace-lod1",
+          "granada/palace",
+          "granada/catalogue-castle",
+          "granada/catalogue-castle-lod1",
+          "granada/catalogue-works",
+          "granada/catalogue-works-lod1",
+          "granada/sky-spring-morning",
+          "granada/mill",
+          "granada/animals/sheep",
+          "granada/animals/goat",
+          "granada/animals/horse",
+          "granada/animals/ox",
+          "granada/animals/donkey",
+          "granada/animals/camel",
+          "granada/mill-lod1"
+        ],
+        "modelFailures": [],
+        "eased": 0
+      },
+      "lod": {
+        "active": true,
+        "lod0Visible": 9,
+        "lod0Hidden": 95,
+        "lod1Visible": 100,
+        "lod1Hidden": 9
+      },
+      "faults": [],
+      "units": 12
+    },
+    {
+      "name": "far",
+      "pose": {
+        "tx": 0,
+        "ty": 200,
+        "tz": -300,
+        "yaw": 0.5,
+        "pitch": 0.5,
+        "distance": 500
+      },
+      "info": {
+        "drawCalls": 342,
+        "triangles": 4189523,
+        "geometries": 271,
+        "textures": 87,
+        "cpuRenderMs": 3.199999988079071,
+        "engine": "three r187 webgpu",
+        "pixels": [
+          1500,
+          860
+        ],
+        "walkers": 14,
+        "atWork": 0,
+        "models": [
+          "granada/ground-atlas",
+          "granada/tile-lime-plaster-wall",
+          "granada/tile-clay-roof",
+          "granada/tile-timber-planks",
+          "granada/tile-rubble-stone-wall",
+          "granada/tile-rammed-earth-wall",
+          "granada/tile-river-water",
+          "granada/tile-canal-water",
+          "granada/sierra-strips",
+          "granada/town",
+          "granada/town-lod1",
+          "granada/landmarks",
+          "granada/landmarks-lod1",
+          "granada/palace-lod1",
+          "granada/palace",
+          "granada/catalogue-castle",
+          "granada/catalogue-castle-lod1",
+          "granada/catalogue-works",
+          "granada/catalogue-works-lod1",
+          "granada/sky-spring-morning",
+          "granada/mill",
+          "granada/animals/sheep",
+          "granada/animals/goat",
+          "granada/animals/horse",
+          "granada/animals/ox",
+          "granada/animals/donkey",
+          "granada/animals/camel",
+          "granada/mill-lod1"
+        ],
+        "modelFailures": [],
+        "eased": 0
+      },
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 104,
+        "lod1Visible": 109,
+        "lod1Hidden": 0
+      },
+      "faults": [],
+      "units": 12
+    },
+    {
+      "name": "near-again",
+      "pose": {
+        "tx": 97.8646200429418,
+        "ty": 0,
+        "tz": 166.32002430709326,
+        "yaw": 0.5,
+        "pitch": 0.13,
+        "distance": 70
+      },
+      "info": {
+        "drawCalls": 444,
+        "triangles": 3500015,
+        "geometries": 271,
+        "textures": 87,
+        "cpuRenderMs": 3.200000047683716,
+        "engine": "three r187 webgpu",
+        "pixels": [
+          1500,
+          860
+        ],
+        "walkers": 14,
+        "atWork": 0,
+        "models": [
+          "granada/ground-atlas",
+          "granada/tile-lime-plaster-wall",
+          "granada/tile-clay-roof",
+          "granada/tile-timber-planks",
+          "granada/tile-rubble-stone-wall",
+          "granada/tile-rammed-earth-wall",
+          "granada/tile-river-water",
+          "granada/tile-canal-water",
+          "granada/sierra-strips",
+          "granada/town",
+          "granada/town-lod1",
+          "granada/landmarks",
+          "granada/landmarks-lod1",
+          "granada/palace-lod1",
+          "granada/palace",
+          "granada/catalogue-castle",
+          "granada/catalogue-castle-lod1",
+          "granada/catalogue-works",
+          "granada/catalogue-works-lod1",
+          "granada/sky-spring-morning",
+          "granada/mill",
+          "granada/animals/sheep",
+          "granada/animals/goat",
+          "granada/animals/horse",
+          "granada/animals/ox",
+          "granada/animals/donkey",
+          "granada/animals/camel",
+          "granada/mill-lod1"
+        ],
+        "modelFailures": [],
+        "eased": 0
+      },
+      "lod": {
+        "active": true,
+        "lod0Visible": 9,
+        "lod0Hidden": 95,
+        "lod1Visible": 100,
+        "lod1Hidden": 9
+      },
+      "faults": [],
+      "units": 12
+    }
+  ],
+  "errors": []
+}

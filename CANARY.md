@@ -15,6 +15,8 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Granada draws compatible static town surfaces together within each distance cell.** Geometry, per-house tints, shadows and distance switching are retained; transparent surfaces and building lots remain independent. The performance baseline stays unchanged.
+- **Granada checks now verify real renderer measurements and loaded UI art.** The gap tracker opens conditional market panels and records visibility; the performance guard requires every preset/size pair, compares the latest report, and reports changes over 15% without altering the baseline.
 - **The nine-game fit report now records every tested screen and menu.** A repeat run covered 72 window/full-screen cases at four desktop sizes plus 36 menu snapshots, with no clipped controls or text detected.
 - **Granada art intake preserves the game’s GR-H output names and sizes.** Cursors now appear in contact sheets; missing source faults are retained, the latest manifest entry is used, and future chain, field, event and map conversions keep the requested folders and distinct resolutions.
 - **Art completion is checked directly from source files.** The art-status tool inventories all 918 requested Granada, Hudhud, people and emblem images, lists missing files in brief order, computes hashes, and reports dimension, transparency, baseline and pose-size faults per group and character without relying on progress notes.
