@@ -35,6 +35,9 @@ open a new block on top with the new version and today's date.
 
   56 whole games for each, played with the art in place on this machine's local host, with no problem. The 15 files (290 KB) are recorded as `daily/decorations` and staged for the founder's media upload.
 
+### Tests
+- Granada: added Copilot north-star art intake, gap tracking, regression-matrix, string-audit and performance-guard tools for local Chrome verification; performance baselines cover 1280×800 and 1920×1080 at low, medium and high presets.
+
 ### Added
 - **Walkthrough films of Hudhud: The Atlas of Wonders, in Arabic and in English** (`marketing/hudhud-walkthrough/`, the founder's request of 28 November 2026). The scripts play the whole journey and film it frame by frame from a local release with its painted art: the opening story, choosing the explorer, the Atlas, all thirteen rooms with every puzzle solved and every door flown through, and the end.
   - **Narration:** a young girl's voice, in Modern Standard Arabic for one set and English for the other. There are real silences between her lines, which are placed only where she has something to say. Every line was written from what the screen shows at that moment.
