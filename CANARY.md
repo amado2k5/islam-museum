@@ -60,6 +60,7 @@ open a new block on top with the new version and today's date.
 - Granada reporting: recorded merged PR #8502 in the Copilot progress file.
 - Granada follow-ups: corrected the matrix tool cwd, mapped north-star selectors to real game elements, and added source-preserving icon repair plus refreshed 35-image art intake evidence.
 - Copilot art and checks: added cross-game art status, extended Granada GR-H art intake, refreshed gap/performance evidence and ran the 108-screen fit matrix.
+- Hudhud checks: added the cast inspector and 13-room fit coverage; chapter play, three-language accessibility, browser, 60-minute soak and 240-minute soak evidence was added.
 - Granada follow-up reporting: recorded merged PR #8504 and the F1–F3 verified counts.
 
 ### Added

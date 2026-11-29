@@ -56,7 +56,12 @@
     "measure": "tsx --tsconfig tsconfig.json tools/measure.ts",
     "hudhud:play": "tsx --tsconfig tsconfig.json tools/hudhud-play.ts",
     "hudhud:checks": "tsx --tsconfig tsconfig.json tools/hudhud-checks.ts",
+    "hudhud:chapter": "tsx --tsconfig tsconfig.json tools/hudhud-chapter-play.ts",
+    "hudhud:a11y": "tsx --tsconfig tsconfig.json tools/hudhud-a11y.ts",
+    "hudhud:soak": "tsx --tsconfig tsconfig.json tools/hudhud-soak.ts",
+    "hudhud:browsers": "tsx --tsconfig tsconfig.json tools/hudhud-browsers.ts",
     "hudhud:uat": "tsx --tsconfig tsconfig.json tools/hudhud-uat.ts",
+    "checks:hudhud-cast": "tsx --tsconfig tsconfig.json tools/copilot-hudhud-cast.ts",
     "platform:save": "tsx --tsconfig tsconfig.json tools/platform-save.ts",
     "platform:gate": "tsx --tsconfig tsconfig.json tools/platform-gate.ts",
     "lamp:records": "tsx --tsconfig tsconfig.json games/lamp/tools/build-records.ts"

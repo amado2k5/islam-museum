@@ -1,0 +1,2196 @@
+{
+ "base": "http://127.0.0.1:4340",
+ "release": "20261129-9baecacdfb0",
+ "commit": "9baecacdfb0167683a39decee572e9c413107aa3",
+ "ran": "2026-11-29T21:34:16.914Z",
+ "minutes": 60,
+ "cycles": 789,
+ "unfinished": 0,
+ "machine": "darwin arm64",
+ "note": "A pass on this machine is not a pass on the two reference machines (M1 Air 8 GB; Windows 11 i5-1135G7 8 GB). The first three minutes are treated as warm-up, matching the Granada soak pattern; raw minute-zero samples remain in the evidence.",
+ "samples": [
+  {
+   "minute": 0,
+   "cycles": 1,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 66224188,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 324,
+   "listeners": {
+    "registered": 91,
+    "live": 57,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 411,
+    "durationMs": 3432.7,
+    "meanMs": 8.352,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.4,
+    "maxMs": 22.6,
+    "minMs": 1.2,
+    "over16_7": 2,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.731
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 1,
+   "cycles": 14,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 71961076,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 546,
+    "live": 109,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3393.4,
+    "meanMs": 8.338,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.5,
+    "maxMs": 15.8,
+    "minMs": 0.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.939
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 2,
+   "cycles": 26,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 86593000,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 966,
+    "live": 157,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 228,
+    "durationMs": 3437.9,
+    "meanMs": 15.079,
+    "p50Ms": 12.1,
+    "p95Ms": 29.4,
+    "p99Ms": 41.7,
+    "maxMs": 89,
+    "minMs": 0.8,
+    "over16_7": 84,
+    "over33_3": 8,
+    "over50": 2,
+    "avgFps": 66.32
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 3,
+   "cycles": 37,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 92698724,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 1351,
+    "live": 201,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 279,
+    "durationMs": 3388.1,
+    "meanMs": 12.144,
+    "p50Ms": 9.4,
+    "p95Ms": 24.6,
+    "p99Ms": 36.9,
+    "maxMs": 90.4,
+    "minMs": 0.8,
+    "over16_7": 57,
+    "over33_3": 4,
+    "over50": 1,
+    "avgFps": 82.347
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 4,
+   "cycles": 50,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 73755032,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 1806,
+    "live": 253,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3398.5,
+    "meanMs": 8.33,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.3,
+    "maxMs": 10.1,
+    "minMs": 5.1,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.053
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 5,
+   "cycles": 63,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 72959472,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 2261,
+    "live": 305,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3390,
+    "meanMs": 8.329,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 10.7,
+    "minMs": 5.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.059
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 6,
+   "cycles": 76,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 73030424,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 2716,
+    "live": 357,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 409,
+    "durationMs": 3407.3,
+    "meanMs": 8.331,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.3,
+    "maxMs": 18,
+    "minMs": 0.6,
+    "over16_7": 1,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.036
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 7,
+   "cycles": 88,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 92937216,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 3136,
+    "live": 405,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 319,
+    "durationMs": 3390.4,
+    "meanMs": 10.628,
+    "p50Ms": 8.8,
+    "p95Ms": 22,
+    "p99Ms": 31.1,
+    "maxMs": 51.7,
+    "minMs": 1.3,
+    "over16_7": 34,
+    "over33_3": 2,
+    "over50": 1,
+    "avgFps": 94.089
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 8,
+   "cycles": 100,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74562132,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 3556,
+    "live": 453,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3400,
+    "meanMs": 8.333,
+    "p50Ms": 8.3,
+    "p95Ms": 8.8,
+    "p99Ms": 9.1,
+    "maxMs": 9.3,
+    "minMs": 7.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 9,
+   "cycles": 114,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74628792,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 4046,
+    "live": 509,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3389.3,
+    "meanMs": 8.328,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 9.4,
+    "minMs": 5.9,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.084
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 10,
+   "cycles": 127,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74974280,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 4501,
+    "live": 561,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 414,
+    "durationMs": 3470.3,
+    "meanMs": 8.382,
+    "p50Ms": 8.3,
+    "p95Ms": 9.3,
+    "p99Ms": 10.5,
+    "maxMs": 26.2,
+    "minMs": 2.7,
+    "over16_7": 1,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.298
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 11,
+   "cycles": 140,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74543876,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 4956,
+    "live": 613,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 405,
+    "durationMs": 3395.2,
+    "meanMs": 8.383,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 10.5,
+    "maxMs": 10.6,
+    "minMs": 6.3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.286
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 12,
+   "cycles": 152,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74917944,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 5376,
+    "live": 661,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3398.8,
+    "meanMs": 8.33,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 10.4,
+    "minMs": 5.3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.042
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 13,
+   "cycles": 165,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 73586008,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 5831,
+    "live": 713,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3399.2,
+    "meanMs": 8.331,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.2,
+    "maxMs": 15.2,
+    "minMs": 1.1,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.028
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 14,
+   "cycles": 178,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74444460,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 6286,
+    "live": 765,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3392.5,
+    "meanMs": 8.335,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.3,
+    "maxMs": 11.1,
+    "minMs": 6.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.971
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 15,
+   "cycles": 191,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75201948,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 6741,
+    "live": 817,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 409,
+    "durationMs": 3428.8,
+    "meanMs": 8.383,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.4,
+    "maxMs": 21.5,
+    "minMs": 3,
+    "over16_7": 1,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.284
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 16,
+   "cycles": 204,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 73943084,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 7196,
+    "live": 869,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 403,
+    "durationMs": 3393.8,
+    "meanMs": 8.421,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 10.6,
+    "maxMs": 13.2,
+    "minMs": 3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 118.746
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 17,
+   "cycles": 217,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 73722272,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 7651,
+    "live": 921,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 405,
+    "durationMs": 3405.3,
+    "meanMs": 8.408,
+    "p50Ms": 8.4,
+    "p95Ms": 10.2,
+    "p99Ms": 14.1,
+    "maxMs": 15,
+    "minMs": 0.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 118.932
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 18,
+   "cycles": 230,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74836436,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 8106,
+    "live": 973,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3396.8,
+    "meanMs": 8.325,
+    "p50Ms": 8.3,
+    "p95Ms": 8.8,
+    "p99Ms": 9.1,
+    "maxMs": 9.9,
+    "minMs": 5.8,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.113
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 19,
+   "cycles": 243,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74800908,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 8561,
+    "live": 1025,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3384.5,
+    "meanMs": 8.316,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.3,
+    "maxMs": 9.4,
+    "minMs": 1.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.254
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 20,
+   "cycles": 257,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75123640,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 9051,
+    "live": 1081,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3384.7,
+    "meanMs": 8.316,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 9.4,
+    "minMs": 1.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.247
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 21,
+   "cycles": 270,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74719616,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 9506,
+    "live": 1133,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3393.6,
+    "meanMs": 8.318,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.2,
+    "maxMs": 9.4,
+    "minMs": 4.3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.226
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 22,
+   "cycles": 283,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75770312,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 9961,
+    "live": 1185,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3389.5,
+    "meanMs": 8.328,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.3,
+    "maxMs": 9.4,
+    "minMs": 5.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.077
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 23,
+   "cycles": 296,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75689524,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 10416,
+    "live": 1237,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3388.6,
+    "meanMs": 8.326,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.3,
+    "maxMs": 9.4,
+    "minMs": 5.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.109
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 24,
+   "cycles": 310,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74736988,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 10906,
+    "live": 1293,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3397.9,
+    "meanMs": 8.328,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 9.7,
+    "minMs": 4.9,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.074
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 25,
+   "cycles": 323,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74233450,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 11361,
+    "live": 1345,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3401.1,
+    "meanMs": 8.336,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.4,
+    "maxMs": 14,
+    "minMs": 2.8,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.961
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 26,
+   "cycles": 336,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74892108,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 11816,
+    "live": 1397,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3390.3,
+    "meanMs": 8.33,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.4,
+    "maxMs": 9.7,
+    "minMs": 6.8,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.048
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 27,
+   "cycles": 350,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75219460,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 12306,
+    "live": 1453,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3383.1,
+    "meanMs": 8.312,
+    "p50Ms": 8.3,
+    "p95Ms": 8.8,
+    "p99Ms": 9.2,
+    "maxMs": 9.4,
+    "minMs": 0.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.304
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 28,
+   "cycles": 363,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75036956,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 12761,
+    "live": 1505,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3391.4,
+    "meanMs": 8.333,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 7.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.009
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 29,
+   "cycles": 376,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74272242,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 13216,
+    "live": 1557,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3393.2,
+    "meanMs": 8.337,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.3,
+    "maxMs": 10.2,
+    "minMs": 7.2,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.946
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 30,
+   "cycles": 390,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74923580,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 13706,
+    "live": 1613,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 406,
+    "durationMs": 3378.7,
+    "meanMs": 8.322,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 4.8,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.165
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 31,
+   "cycles": 403,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75451844,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 14161,
+    "live": 1665,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3386.5,
+    "meanMs": 8.321,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 9.5,
+    "minMs": 3.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.183
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 32,
+   "cycles": 416,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75209740,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 14616,
+    "live": 1717,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3387.9,
+    "meanMs": 8.324,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 9.8,
+    "minMs": 3.1,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.133
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 33,
+   "cycles": 430,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74891244,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 15106,
+    "live": 1773,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 406,
+    "durationMs": 3377.2,
+    "meanMs": 8.318,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 4.9,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.218
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 34,
+   "cycles": 443,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75224600,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 15561,
+    "live": 1825,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3388.8,
+    "meanMs": 8.326,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.3,
+    "maxMs": 9.7,
+    "minMs": 4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.102
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 35,
+   "cycles": 456,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75136524,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 16016,
+    "live": 1877,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 406,
+    "durationMs": 3383.7,
+    "meanMs": 8.334,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 7.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.987
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 36,
+   "cycles": 470,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75149680,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 16506,
+    "live": 1933,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3386.5,
+    "meanMs": 8.321,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.3,
+    "maxMs": 9.4,
+    "minMs": 4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.183
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 37,
+   "cycles": 483,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75338032,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 16961,
+    "live": 1985,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3384.3,
+    "meanMs": 8.315,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 9.9,
+    "minMs": 4.2,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.261
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 38,
+   "cycles": 496,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75093704,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 17416,
+    "live": 2037,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3390.4,
+    "meanMs": 8.33,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.2,
+    "maxMs": 10.3,
+    "minMs": 4.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.045
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 39,
+   "cycles": 510,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 74706816,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 17906,
+    "live": 2093,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 405,
+    "durationMs": 3371.1,
+    "meanMs": 8.324,
+    "p50Ms": 8.3,
+    "p95Ms": 9.3,
+    "p99Ms": 9.4,
+    "maxMs": 9.5,
+    "minMs": 4.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.139
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 40,
+   "cycles": 523,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75552840,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 18361,
+    "live": 2145,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3392.3,
+    "meanMs": 8.335,
+    "p50Ms": 8.3,
+    "p95Ms": 8.8,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 7.2,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.978
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 41,
+   "cycles": 536,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75507484,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 18816,
+    "live": 2197,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3393.5,
+    "meanMs": 8.317,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.2,
+    "maxMs": 9.4,
+    "minMs": 0.2,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.23
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 42,
+   "cycles": 550,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75435052,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 19306,
+    "live": 2253,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3385.1,
+    "meanMs": 8.317,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 4.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.233
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 43,
+   "cycles": 563,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 76020296,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 19761,
+    "live": 2305,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3401.2,
+    "meanMs": 8.336,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.3,
+    "maxMs": 9.7,
+    "minMs": 7.2,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.958
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 44,
+   "cycles": 576,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75806992,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 20216,
+    "live": 2357,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3390.1,
+    "meanMs": 8.329,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 9.4,
+    "minMs": 6,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.055
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 45,
+   "cycles": 589,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75408828,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 20671,
+    "live": 2409,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3389.8,
+    "meanMs": 8.329,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.1,
+    "maxMs": 9.6,
+    "minMs": 5.2,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.066
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 46,
+   "cycles": 603,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75689820,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 21161,
+    "live": 2465,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3394.1,
+    "meanMs": 8.319,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.209
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 47,
+   "cycles": 616,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75635520,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 21616,
+    "live": 2517,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 409,
+    "durationMs": 3409.8,
+    "meanMs": 8.337,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.3,
+    "maxMs": 11.5,
+    "minMs": 5.9,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.948
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 48,
+   "cycles": 629,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75788520,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 22071,
+    "live": 2569,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3391.8,
+    "meanMs": 8.334,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.2,
+    "maxMs": 9.4,
+    "minMs": 7.3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.995
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 49,
+   "cycles": 643,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 76487908,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 22561,
+    "live": 2625,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3385.3,
+    "meanMs": 8.318,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.4,
+    "maxMs": 9.4,
+    "minMs": 2,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.226
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 50,
+   "cycles": 656,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75665704,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 23016,
+    "live": 2677,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 406,
+    "durationMs": 3382.9,
+    "meanMs": 8.332,
+    "p50Ms": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 7.3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.015
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 51,
+   "cycles": 669,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75725700,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 23471,
+    "live": 2729,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3390.1,
+    "meanMs": 8.329,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 5.9,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.055
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 52,
+   "cycles": 683,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75823104,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 23961,
+    "live": 2785,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3396.8,
+    "meanMs": 8.325,
+    "p50Ms": 8.3,
+    "p95Ms": 8.8,
+    "p99Ms": 9.3,
+    "maxMs": 9.6,
+    "minMs": 5.9,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.113
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 53,
+   "cycles": 696,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75481500,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 24416,
+    "live": 2837,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3385.4,
+    "meanMs": 8.318,
+    "p50Ms": 8.3,
+    "p95Ms": 8.7,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 1.7,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.222
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 54,
+   "cycles": 709,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75966124,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 24871,
+    "live": 2889,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3385.6,
+    "meanMs": 8.318,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 4.3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.215
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 55,
+   "cycles": 723,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75825168,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 25361,
+    "live": 2945,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3400.4,
+    "meanMs": 8.334,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 12.5,
+    "minMs": 4.1,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.986
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 56,
+   "cycles": 736,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75266662,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 25816,
+    "live": 2997,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3390.8,
+    "meanMs": 8.331,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.4,
+    "maxMs": 9.5,
+    "minMs": 6,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.031
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 57,
+   "cycles": 749,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 76078012,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 26271,
+    "live": 3049,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3388.8,
+    "meanMs": 8.326,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.3,
+    "maxMs": 9.7,
+    "minMs": 4.1,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.102
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 58,
+   "cycles": 762,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75911264,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 26726,
+    "live": 3101,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3386.9,
+    "meanMs": 8.322,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 5.5,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.169
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 59,
+   "cycles": 776,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75529592,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 27216,
+    "live": 3157,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 408,
+    "durationMs": 3392.8,
+    "meanMs": 8.316,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.3,
+    "maxMs": 9.4,
+    "minMs": 3.1,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.255
+   },
+   "atlas": 10
+  },
+  {
+   "minute": 60,
+   "cycles": 789,
+   "questInfoCapturedAt": "end of last completed quest, before Atlas teardown",
+   "lastQuestDone": true,
+   "heapBytes": 75526552,
+   "heapLimitBytes": 4395630592,
+   "domNodes": 321,
+   "listeners": {
+    "registered": 27671,
+    "live": 3209,
+    "kinds": 69
+   },
+   "textures": 50,
+   "canvas": [
+    1280,
+    720
+   ],
+   "drawCalls": 17,
+   "frames": {
+    "frames": 407,
+    "durationMs": 3390.7,
+    "meanMs": 8.331,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.3,
+    "maxMs": 9.4,
+    "minMs": 6.8,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.034
+   },
+   "atlas": 10
+  }
+ ],
+ "verdict": {
+  "heap": {
+   "measured": true,
+   "warmUpMinutesExcluded": 3,
+   "firstAfterWarmUp": 92698724,
+   "last": 75526552,
+   "peak": 92937216,
+   "delta": -17172172,
+   "growthPercent": -18.5,
+   "levelsOff": true
+  },
+  "domNodes": {
+   "measured": true,
+   "warmUpMinutesExcluded": 3,
+   "firstAfterWarmUp": 321,
+   "last": 321,
+   "peak": 321,
+   "delta": 0,
+   "growthPercent": 0,
+   "levelsOff": true
+  },
+  "listeners": {
+   "measured": true,
+   "warmUpMinutesExcluded": 3,
+   "firstAfterWarmUp": 201,
+   "last": 3209,
+   "delta": 3008,
+   "levelsOff": false
+  },
+  "textures": {
+   "measured": true,
+   "warmUpMinutesExcluded": 3,
+   "firstAfterWarmUp": 50,
+   "last": 50,
+   "delta": 0,
+   "levelsOff": true
+  },
+  "frameTimes": {
+   "measuredSamples": 61,
+   "worstP95Ms": 29.4,
+   "worstP99Ms": 41.7,
+   "framesOver33Ms": 14,
+   "framesOver50Ms": 4,
+   "note": "frame samples come from the quest completed at each minute boundary; each covers only that scripted quest of a few seconds, not the whole minute"
+  }
+ },
+ "levelsOff": false,
+ "errors": []
+}
