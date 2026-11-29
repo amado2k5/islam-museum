@@ -311,3 +311,10 @@ button.journey-btn:hover, button.door-go:hover { background: #ffd070; }
    sentence in the objective stands out from the count above it. */
 .room-box .sheet-row button.on { border-color: var(--gold); background: #18407a; }
 .objective .stage-line { margin-block-start: 4px; color: var(--ivory); font-style: italic; }
+/* The painted art (art/painted.ts): used only once loaded, when the page has set these properties. */
+.painted-frames .talk { border: 22px solid transparent; border-image: var(--hh-frame) 160 / 22px round; background-clip: padding-box; }
+.painted-frames .hub button.primary, .painted-frames .talk button.primary { border: 10px solid transparent; border-image: var(--hh-button) 150 / 10px round; background-clip: padding-box; }
+.journey-sky { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 4; pointer-events: none; animation: hh-sky-out 1.6s ease-in 0.2s forwards; }
+.journey-sky.still { animation: none; }
+@keyframes hh-sky-out { from { opacity: 1; } to { opacity: 0; } }
+

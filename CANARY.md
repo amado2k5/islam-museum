@@ -14,6 +14,14 @@ open a new block on top with the new version and today's date.
 ---
 
 ## v3.0.0 — 2026-11-28
+### Changed
+- **Three of the daily games have painted decorations.** They are AI-made, and each shows only once it has loaded, so the games look as before until the media is uploaded. None of them sits behind text a player must read.
+  - **Five Questions:** a gold or green flourish under each answer, an emblem on the summary card, and a faint pattern on the page in light mode.
+  - **The Thread of Time:** each event carries its own bead, a different colour and shape, which moves with it.
+  - **The Lantern:** a painted lantern above the oil, lit while oil remains and dimmed when it runs out, and the hidden name in a card framed by a night garden.
+
+  56 whole games for each, played with the art in place on this machine's local host, with no problem. The 15 files (290 KB) are recorded as `daily/decorations` and staged for the founder's media upload.
+
 ### Fixed
 - **The Lamp of the Ages' time dial now has its name for screen readers.** The daily games' shared element helper set a label's `for` as a JavaScript property, which does nothing, so the dial's "Time dial" label was never linked to it, and a screen reader announced an unnamed slider. Found by an automated accessibility scan (axe, run by GitHub Copilot on this machine's local host). The games' own checks now also wait without evaluating text as code, which the games' security policy forbids, and the daily-games check expects the prototype label only on games still marked prototype.
 ### Breaking
@@ -26,6 +34,12 @@ open a new block on top with the new version and today's date.
   - **Unchanged:** `llms.txt`.
   - **Rolling back:** the founder redeploys the previous build.
   - Step 3 of the approved API tightening.
+
+### Tests
+- **Game quality checks now have a local string and accessibility audit, a sequential play-check runner, and per-game first-move size baselines.** The tools build and inspect local releases, retain findings for maintainers, and make the combined runner fail rather than hide a reported problem. No game code or hosted release changed.
+- **The QA evidence and release-size baseline now reflect the latest `main`.** The combined runner sends both Hudhud checks to the local release host and writes the requested results table; the refreshed scan and size report keep existing findings visible without changing game code.
+- **The QA evidence now includes the latest Hudhud artwork and the checks already fixed on `main`.** All ten sequential checks report zero problems, including 208 Hudhud browser checks. The 56-screen axe scan still reports one serious small-screen target-size issue on Kalima's back link; no game source was changed.
+- **The four-part gaming QA work is complete and merged in PR #8490.** Its progress report now records the final gates, while the sole remaining axe finding is documented for the game's owner to address.
 
 ## v2.33.0 — 2026-11-28
 ### Performance
@@ -40,6 +54,7 @@ open a new block on top with the new version and today's date.
 - **The API now offers every large whole-collection file in bounded parts as well.** Each class index (`/api/v1/<class>/index.json`) and each browser's whole file (such as `/api/v1/ansab.json`, 60 MB) now has a small manifest and parts of at most about 5 MB beside it, under `/api/v1/shards/class/<class>/` and `/api/v1/shards/feature/<feature>/`. Parts are split by section, then by the first letters of the record's id, so a change rewrites only the parts it touches. Nothing was removed or changed: every old file is still written exactly as before, and no page of the site reads any of these files. This is step 2 of the approved API tightening (`docs/engineering/90-api-tightening-analysis.md`). It is documented in the OpenAPI description, `docs/data/README.md` and the developers page. The developers page's two new lines are machine translations in all seven languages, not yet read by a person.
 
 ### Changed
+- **Hudhud's journey has painted skies, and its page has painted frames and medallions.** As the journey moves to the next room, the sky of that room's world shows over the stage for a moment and fades as the room comes in; players who ask for reduced motion see it still, for under a second. The talk box and the main buttons have a painted gold frame. The Atlas picture's ten medallions are painted, while their signs, rings, page marks and the places you press stay as they were. Ibn Battuta's inn has a painted camel. Six of the eight painted animals are not used yet: al-Jahiz's cards are other creatures, and swapping one in would change the puzzle. Like all the painted art, each piece appears only once it has loaded.
 - **Painted backdrops and doors in nine more Hudhud rooms, and painted faces in the talk.** Al-Kindi's library, al-Idrisi's map room, al-Razi's study, Karima's copying room, Ibn Battuta's inn, the coffee room, al-Jahiz's room, the Alhambra's court and the paper workshop of Samarkand now have a painted far layer behind the room, a painted frame in front, and painted closed and lit doors. Every perch, shelf, table and stand the rules use stays where it was, so play is unchanged. In the talk, the hoopoe and the explorer have painted faces. All ten scholars are shown painted at work and seen from behind, in place of their code-drawn faces, so no face of a named scholar is shown. Six of the young helpers and Ibn al-Haytham's cat have painted faces too. The rooms' painted middle layers and objects are not used, because they would repeat the things the player touches; the figures standing in the rooms stay code-drawn. As before, every picture is used only once it has loaded, so the game shows its code-drawn look without the media.
 - **Hudhud has its first painted art.** The hoopoe and the explorer are now painted pictures in every room: the bird flies, glides, walks, pecks and shows the mood it speaks with; the explorer has four looks, matched to the choice on the first screen. Al-Jazari's workshop, al-Tusi's observatory and al-Khwarizmi's room have painted backdrops: a far layer moving behind the room (with al-Jazari's elephant clock as a middle layer) and a painted frame in front. Ibn al-Haytham's workshop keeps its drawn backdrop, because its dark room and the picture on the wall are the puzzle itself. All four rooms have painted doors, and al-Jazari's carried parts and al-Khwarizmi's weights and scoop are painted. The perches, shelves and plinths the rules use stay where they were, so play is unchanged. The pictures are AI-made and imagined, judged and placed by Claude under the founder's authorisation of 28 November 2026; each room's note now says so, in seven languages, machine-translated and not yet read by a person. They are media served beside the release: without them, or until they load, the game shows its code-drawn look. Players who ask for reduced motion see one still pose, with no wing or walk cycling. The rooms' own figures, the talk portraits and the nine other rooms are still code-drawn.
 

@@ -2,7 +2,7 @@
 // choice gives, which files a room asks for, and how a painted object fits a drawn one's frame.
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { BIRD_FEET, BIRD_FLY, ROOM_ART, birdFrame, fitProp, keeperFrame, keeperLook, roomFiles } from "../art/painted";
+import { BIRD_FEET, BIRD_FLY, ROOM_ART, UI_ART, birdFrame, fitProp, journeySky, keeperFrame, keeperLook, roomFiles } from "../art/painted";
 
 const still = { air: false, gliding: false, running: false, calm: false, t: 0, mood: null, crest: false, peck: false };
 
@@ -87,6 +87,15 @@ describe("the painted rooms", () => {
       const code = readFileSync(new URL(`../scenes/${scene}.ts`, import.meta.url), "utf8");
       for (const speaker of Object.keys(room.faces ?? {})) expect(code.includes(`urls.${speaker} = portrait(`), `${scene}: ${speaker}`).toBe(true);
     }
+  });
+  it("has a sky for every world of the Atlas, the page's painted pieces, and every animal's box inside its picture", () => {
+    const manifest = JSON.parse(readFileSync(new URL("../../../../art/manifest.json", import.meta.url), "utf8")) as { assets: { id: string; files: { path: string }[] }[] };
+    const art = new Set(manifest.assets.find((a) => a.id === "hudhud/art")!.files.map((f) => f.path));
+    const path = (url: string) => url.slice(url.indexOf("hudhud/"));
+    for (let w = 1; w <= 10; w++) expect(art.has(path(journeySky(w))), `sky ${w}`).toBe(true);
+    for (const make of Object.values(UI_ART)) expect(art.has(path(make())), make()).toBe(true);
+    for (const room of Object.values(ROOM_ART))
+      for (const sp of Object.values(room.sprites ?? {})) expect(sp.box.x >= 0 && sp.box.y >= 0 && sp.box.x + sp.box.w <= 1254 && sp.box.y + sp.box.h <= 1254).toBe(true);
   });
   it("fits a painted object inside the drawn one's frame, standing on its bottom edge", () => {
     const at = fitProp({ x: 0, y: 0, w: 100, h: 200 }, 80, 80);

@@ -5,7 +5,7 @@ import { loadLabels, loadPack, namer, sharedStrings } from "../../../../packages
 import { recordUrl } from "../../../../packages/daily/src/pack";
 import { puzzleNumber } from "../../../../packages/daily/src/seed";
 import { dailyThread, rightPlaces, thread } from "../../../../packages/daily/src/thread";
-import { copyButton, el, fill, lang, num, ready, recordLink, shell, store, today } from "../../../../packages/daily/src/ui";
+import { copyButton, decoration, el, fill, lang, num, ready, recordLink, shell, store, today } from "../../../../packages/daily/src/ui";
 
 type G = Record<keyof typeof en, string>;
 interface Result { order: string[] }
@@ -44,7 +44,9 @@ async function main(): Promise<void> {
     const draw = () => {
       const marks = checked ? rightPlaces(mine, puzzle.order) : null;
       list.replaceChildren(...mine.map((id, i) => {
-        const body = el("div", {}, el("strong", {}, name(id)));
+        // Each event keeps its own painted bead (a different colour and shape) wherever it is moved.
+        const bead = decoration("bead", `thread-of-time/bead-${(puzzle.shown.findIndex((e) => e.id === id) % 8) + 1}.webp`);
+        const body = el("div", {}, el("strong", {}, bead, name(id)));
         if (marks) {
           body.append(el("div", { class: "year" }, year(id)), el("div", { class: marks[i] ? "ok" : "no" }, marks[i] ? t("right_place") : t("wrong_place", { n: num(puzzle.order.indexOf(id) + 1) })));
           if (line(id)) body.append(el("p", { class: "small" }, line(id)!));

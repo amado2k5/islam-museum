@@ -3087,7 +3087,7 @@
   {
    "id": "hudhud/art",
    "game": "hudhud",
-   "title": "Hudhud's painted art: the hoopoe (six flying frames, four walking, seven poses, and a portrait), the explorer's four looks (standing, two steps and a portrait each), the thirteen rooms of the journey (the front and far layers and a closed and a lit door for each, al-Jazari's middle layer, and the object sheets of al-Jazari's and al-Khwarizmi's rooms), and faces for the talk cropped from ten scholars at work seen from behind, four young helpers and the cat, scaled to webp",
+   "title": "Hudhud's painted art: the hoopoe (six flying frames, four walking, seven poses, and a portrait), the explorer's four looks (standing, two steps and a portrait each), the thirteen rooms of the journey (the front and far layers and a closed and a lit door for each, al-Jazari's middle layer, and the object sheets of al-Jazari's and al-Khwarizmi's rooms), and faces for the talk cropped from ten scholars at work seen from behind, four young helpers and the cat, the camel of Ibn Battuta's inn, the ten journey skies, the talk's frame, the main buttons' frame and the Atlas's medallion, scaled to webp",
    "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person or building, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/*). Scaled with cwebp (sprites to 512 pixels, doors to 512 by 768, room layers and object sheets at their size) on this machine",
    "licence": "the museum's media of its own, CC BY-SA 4.0",
    "surfaces": [],
@@ -3096,8 +3096,13 @@
    "placed": {},
    "materials": [],
    "triangles": 0,
-   "bytes": 8620108,
+   "bytes": 10014328,
    "files": [
+    {
+     "path": "hudhud/animals/camel.webp",
+     "bytes": 40608,
+     "sha256": "c48782482a999975c969a01975c6234f7af405b71a66dbada3bc85faeaa86bb2"
+    },
     {
      "path": "hudhud/animals/cat.webp",
      "bytes": 24510,
@@ -3262,6 +3267,56 @@
      "path": "hudhud/helpers/helper-4.webp",
      "bytes": 20228,
      "sha256": "178bc9fe837735d5efa39377596992c6bb9447dff4c30b3345985396e478b428"
+    },
+    {
+     "path": "hudhud/journey/sky-world-1.webp",
+     "bytes": 123088,
+     "sha256": "c5f3cd6df19fa34031c6cb36aa7778cb6a78848a7061df061f34a380e4e881c8"
+    },
+    {
+     "path": "hudhud/journey/sky-world-10.webp",
+     "bytes": 117288,
+     "sha256": "935d59df04d7dd8ec5420575adb679535cab11b6cbf0d4d438539ef2f4cc0083"
+    },
+    {
+     "path": "hudhud/journey/sky-world-2.webp",
+     "bytes": 145844,
+     "sha256": "f6f9395dab910066f4d7258c685fc45f420d04e49bc6ee538055456e900d044b"
+    },
+    {
+     "path": "hudhud/journey/sky-world-3.webp",
+     "bytes": 90644,
+     "sha256": "f3e61d040671e7e1e86719a8dae258ef197b83d521b11088ae89e5b4d8d7aa66"
+    },
+    {
+     "path": "hudhud/journey/sky-world-4.webp",
+     "bytes": 120858,
+     "sha256": "6cc2f16061e01d57e32937451265bc949935580128f9b35aaef1bf5e589454af"
+    },
+    {
+     "path": "hudhud/journey/sky-world-5.webp",
+     "bytes": 80510,
+     "sha256": "9b5ed64e9f5caed0210910e6afe3acccff2a4509bddf23507233103c12199b00"
+    },
+    {
+     "path": "hudhud/journey/sky-world-6.webp",
+     "bytes": 151174,
+     "sha256": "ed24d7636f299b57bcb7eb5f98da1a99550d97883ea2cc171e47655536563ea0"
+    },
+    {
+     "path": "hudhud/journey/sky-world-7.webp",
+     "bytes": 161384,
+     "sha256": "ee64de433b7930a65e9e13fe997a107a6ec748535fdad18e19daa9fec499bb91"
+    },
+    {
+     "path": "hudhud/journey/sky-world-8.webp",
+     "bytes": 88606,
+     "sha256": "3ae48f1cae43f5e787cc9819a3f186f84c4e1214c4ae5c4ece51201ed92bf432"
+    },
+    {
+     "path": "hudhud/journey/sky-world-9.webp",
+     "bytes": 104422,
+     "sha256": "7a7d89117f55b11ed4f7087d7bb2efe84c14e8ef85ff6e8ce4edc3e8d1577ee4"
     },
     {
      "path": "hudhud/keeper/a-portrait.webp",
@@ -3642,6 +3697,112 @@
      "path": "hudhud/rooms/samarkand-paper-workshop/foreground.webp",
      "bytes": 60026,
      "sha256": "c69385b0074a2e9dc7b860e9d7a2a7e4306c25c3449b17bf14e9adfb0aecde77"
+    },
+    {
+     "path": "hudhud/ui/button.webp",
+     "bytes": 66078,
+     "sha256": "93689d1984804117567ad4aae2bd7cdd5172e60989bd6a8a8ab0ae733fc5b6d0"
+    },
+    {
+     "path": "hudhud/ui/dialogue-frame.webp",
+     "bytes": 81794,
+     "sha256": "1e9bf4d4072d199359799b436431fc6d8fd24c05ffc13287d8e7f675db886738"
+    },
+    {
+     "path": "hudhud/ui/medallion.webp",
+     "bytes": 21922,
+     "sha256": "bd775e663d98b7e972c2d2e300cdb287b2a7462ab7f66bb9e230381433ecdbb6"
+    }
+   ]
+  },
+  {
+   "id": "daily/decorations",
+   "game": "daily",
+   "title": "The daily games' painted decorations: Five Questions' flourishes, emblem and page pattern; the Thread's eight beads; the Lantern's lit and unlit lantern and night garden, scaled to webp",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; judged and placed by Claude under the founder's authorisation of 28 November 2026. Prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (daily/*). Scaled with cwebp -q 80",
+   "licence": "the museum's media of its own, CC BY-SA 4.0",
+   "surfaces": [],
+   "sources": [],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 294158,
+   "files": [
+    {
+     "path": "daily/five-questions/background-pattern-tile.webp",
+     "bytes": 53032,
+     "sha256": "abb048418193587b4f9558072dd1c70a9a58344a094cea8eb2db2256e7e3b737"
+    },
+    {
+     "path": "daily/five-questions/card-back.webp",
+     "bytes": 5602,
+     "sha256": "891dbcba216be53e8f3239d91cee5be4343274dc3c0d8775197188ed58296bef"
+    },
+    {
+     "path": "daily/five-questions/card-correct-flourish.webp",
+     "bytes": 60278,
+     "sha256": "7a411fc9bd1f83abcb737b3a352e7c03e7a4e677fa3f9eec6ee25966952e23b3"
+    },
+    {
+     "path": "daily/five-questions/card-wrong-flourish.webp",
+     "bytes": 32228,
+     "sha256": "3e3d09cafbfa9af99323f508e73dd1064f351400b4b85c3ee2dc8b143467e40f"
+    },
+    {
+     "path": "daily/lantern/lantern-lit.webp",
+     "bytes": 14994,
+     "sha256": "cdacf3fe81e019e0ace0ba8d96d069d30054db382174af38ad37191623f7e60a"
+    },
+    {
+     "path": "daily/lantern/lantern-unlit.webp",
+     "bytes": 18692,
+     "sha256": "a98217d576bcc3bc7a59ca6b5e434659e02deb48e12baa8887ce9bf00c4878cb"
+    },
+    {
+     "path": "daily/lantern/night-garden-background.webp",
+     "bytes": 87086,
+     "sha256": "c7adb7860761ebc9067956ca86150455fdb58ca6afb5f70bb42736427664d538"
+    },
+    {
+     "path": "daily/thread-of-time/bead-1.webp",
+     "bytes": 3042,
+     "sha256": "3f3e55fcfd9f968c5e7072c2db8d02b029ff1cbc5c0798bc20caa9c6e9663097"
+    },
+    {
+     "path": "daily/thread-of-time/bead-2.webp",
+     "bytes": 2396,
+     "sha256": "08066c970d14e2a32f2706f34b90cb4e8f601fadc171dbe60c1a3ff39c481406"
+    },
+    {
+     "path": "daily/thread-of-time/bead-3.webp",
+     "bytes": 2768,
+     "sha256": "61f52905cd2649ae6cac6fb1fb2196e9acf0f9b95df148084bfff100c66a24c1"
+    },
+    {
+     "path": "daily/thread-of-time/bead-4.webp",
+     "bytes": 2942,
+     "sha256": "bcc7bcbef6092082dae7cb1dca1b761d3e97be8aa29e3ae85af1d7ce114e7c6a"
+    },
+    {
+     "path": "daily/thread-of-time/bead-5.webp",
+     "bytes": 2536,
+     "sha256": "1e694718520a62206429b1ce0fbe4b2accb371e66ed83139d6dd88e5c010251d"
+    },
+    {
+     "path": "daily/thread-of-time/bead-6.webp",
+     "bytes": 2428,
+     "sha256": "cb223a09dd70605fa1ceaebeee9b97322b285f295b4b261aa63fa3d15067e427"
+    },
+    {
+     "path": "daily/thread-of-time/bead-7.webp",
+     "bytes": 2702,
+     "sha256": "d288f26039ffefef2dc3b94969f7b2d27cb63d912739cee25fcdf06fd4c2c603"
+    },
+    {
+     "path": "daily/thread-of-time/bead-8.webp",
+     "bytes": 3432,
+     "sha256": "3326de432cfbd68f2e8d952e13b7597791d05a22438c9489dad863b999a34a17"
     }
    ]
   }
