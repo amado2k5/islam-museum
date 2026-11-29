@@ -110,6 +110,27 @@ IMAGES = [
         ],
         "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; draft, pending the founder's look. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (granada/ui/*, granada/loading/*). The scaling down is this machine's",
     },
+    {
+        "id": "golden-age/painted-skies",
+        "game": "golden-age",
+        "title": "The city's painted skies: spring clear, summer hazy, autumn evening and winter grey equirects, kept at 1774x887 webp",
+        "script": "make_ga_backdrop.py",
+        "files": [
+            "golden-age/sky-spring-clear-1774x887.webp",
+            "golden-age/sky-summer-hazy-1774x887.webp",
+            "golden-age/sky-autumn-evening-1774x887.webp",
+            "golden-age/sky-winter-grey-1774x887.webp",
+        ],
+        "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The paintings' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/sky/*-1774x887.png); the conversion to webp is this machine's",
+    },
+    {
+        "id": "golden-age/far-land",
+        "game": "golden-age",
+        "title": "The city's distant land: a palm groves and irrigated fields strip fading to desert hills, alpha above the horizon, kept at 2172x724 webp",
+        "script": "make_ga_backdrop.py",
+        "files": ["golden-age/far-land-palms-and-fields-2172x724.webp"],
+        "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The painting's prompt and checksum: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/terrain/far-land-palms-and-fields-2172x724.png); the conversion to webp is this machine's",
+    },
 ]
 SOURCES = HERE / "sources.json"
 

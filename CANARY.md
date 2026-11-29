@@ -45,6 +45,8 @@ open a new block on top with the new version and today's date.
 - **The QA evidence and release-size baseline now reflect the latest `main`.** The combined runner sends both Hudhud checks to the local release host and writes the requested results table; the refreshed scan and size report keep existing findings visible without changing game code.
 - **The QA evidence now includes the latest Hudhud artwork and the checks already fixed on `main`.** All ten sequential checks report zero problems, including 208 Hudhud browser checks. The 56-screen axe scan still reports one serious small-screen target-size issue on Kalima's back link; no game source was changed.
 - **The four-part gaming QA work is complete and merged in PR #8490.** Its progress report now records the final gates, while the sole remaining axe finding is documented for the game's owner to address.
+### Added
+- **The Golden Age's backdrop is now painted.** Each season shows its own AI-painted sky — spring clear, summer hazy, autumn evening, winter grey — on a dome that follows the camera, and a painted strip of palm groves, irrigated fields and desert hills stands on a ring round the city. Both are media beside the models: until the files arrive the game keeps the made sky and no ring, with one named fallback request and no error. Measured at the low horizon view: two extra draw calls, five extra textures across all four seasons, heap unchanged; evidence in `docs/gaming/evidence/golden-age/backdrop/`. The five files (about 297 KB) are recorded as `golden-age/painted-skies` and `golden-age/far-land`, staged for the founder's media upload.
 
 ## v2.33.0 — 2026-11-28
 ### Performance

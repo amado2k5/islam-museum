@@ -2904,6 +2904,73 @@
    ]
   },
   {
+   "id": "golden-age/painted-skies",
+   "game": "golden-age",
+   "title": "The city's painted skies: spring clear, summer hazy, autumn evening and winter grey equirects, kept at 1774x887 webp",
+   "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The paintings' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/sky/*-1774x887.png); the conversion to webp is this machine's",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/make_ga_backdrop.py",
+     "sha256": "4484829eb771539227417cd9a0ab7c9f2445f68333316a2b4db5905393e45f44"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 144388,
+   "files": [
+    {
+     "path": "golden-age/sky-spring-clear-1774x887.webp",
+     "bytes": 23380,
+     "sha256": "f98089eecf7717e95989db6f51bbdacfc9d9b6f175dde64d949e9c4f7464b4d1"
+    },
+    {
+     "path": "golden-age/sky-summer-hazy-1774x887.webp",
+     "bytes": 65850,
+     "sha256": "07a613f25bc3122a967b54e9f61a814c8823f6b16f2a1ed077cf46e1038fce0d"
+    },
+    {
+     "path": "golden-age/sky-autumn-evening-1774x887.webp",
+     "bytes": 34560,
+     "sha256": "2dec411ba52f2bd6a17a36628b8d542643406383991f38105cad709ce1e5b244"
+    },
+    {
+     "path": "golden-age/sky-winter-grey-1774x887.webp",
+     "bytes": 20598,
+     "sha256": "cae94da41dbf5e024ba997453c9a25d29cfe6d7ae34beac6661295f017be4eb6"
+    }
+   ]
+  },
+  {
+   "id": "golden-age/far-land",
+   "game": "golden-age",
+   "title": "The city's distant land: a palm groves and irrigated fields strip fading to desert hills, alpha above the horizon, kept at 2172x724 webp",
+   "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The painting's prompt and checksum: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/terrain/far-land-palms-and-fields-2172x724.png); the conversion to webp is this machine's",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/make_ga_backdrop.py",
+     "sha256": "4484829eb771539227417cd9a0ab7c9f2445f68333316a2b4db5905393e45f44"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 152242,
+   "files": [
+    {
+     "path": "golden-age/far-land-palms-and-fields-2172x724.webp",
+     "bytes": 152242,
+     "sha256": "9bcc6e21da0abf9b98ac37efbe52f97b5d766d84442e079a382c12b12d2256c7"
+    }
+   ]
+  },
+  {
    "id": "lamp/paintings",
    "game": "lamp",
    "title": "The Lamp of the Ages' paintings: title, five city scenes with two close-ups each, the brass lamp, its glow and six frames of smoke, and eight items, scaled to webp",
