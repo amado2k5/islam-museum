@@ -2,8 +2,8 @@
 {"id":"rail-eight","description":"The rail's eight navigation parts","kind":"panel","selector":"nav.rail"}
 {"id":"objectives-list","description":"The current objectives list","kind":"panel","selector":"#objectives"}
 {"id":"field-card","description":"A field card with harvest and selling controls","kind":"panel","selector":"#field-pop"}
-{"id":"market-table","description":"The market table with trends","kind":"panel","selector":"[data-part=\"market-table\"]"}
-{"id":"merchant-contract","description":"The merchant contract panel","kind":"panel","selector":"[data-part=\"contract\"]"}
+{"id":"market-table","description":"The market table with trends","kind":"panel","selector":"[data-part=\"market-table\"]","activate":"#tab-market"}
+{"id":"merchant-contract","description":"The merchant contract panel","kind":"panel","selector":"[data-part=\"contract\"]","activate":"#tab-market"}
 {"id":"production-chain","description":"The olive oil production chain strip","kind":"panel","selector":"#dock [data-part=\"chain\"]"}
 {"id":"catalogue-strip","description":"The seven-category construction catalogue","kind":"panel","selector":"[data-part=\"catalogue-strip\"]"}
 {"id":"regional-map","description":"The regional map with selectable layers","kind":"panel","selector":"#regiondock"}
@@ -15,7 +15,7 @@
 {"id":"waterfall","description":"The waterfall scene element","kind":"figure","selector":"#gr-waterfall"}
 {"id":"banners","description":"Town banners","kind":"art","selector":"#gr-banners"}
 {"id":"market-crowd","description":"The market crowd","kind":"figure","selector":"#gr-market-crowd"}
-{"id":"harvest-workers","description":"Workers at the harvest","kind":"figure","selector":"stage().debug().atWork"}
+{"id":"harvest-workers","description":"Workers at the harvest","kind":"figure","selector":"stage().info().atWork"}
 {"id":"palace","description":"The palace on the hill","kind":"model","selector":"stage().info().models.includes('granada/palace')"}
 {"id":"castle-construction","description":"The castle under construction","kind":"model","selector":"#gr-castle-construction"}
 {"id":"scaffolding","description":"Construction scaffolding","kind":"model","selector":"#gr-scaffolding"}

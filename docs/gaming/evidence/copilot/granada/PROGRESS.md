@@ -55,3 +55,12 @@
 - Rerun: 162 sources checked, 34 faults (four catalogue alpha corners and 30 GR-H icon bounding-box areas below 60%). Faulty sources withheld from the draft. 145 outputs have verified byte counts and SHA-256 hashes; eight source contact sheets refreshed outside git.
 - Output: /Users/ahmedabdelaal/Documents/islam-museum-campaign/output/art-and-checks-intake/. Shared source PNGs and shared _web exports are untouched.
 - Validation: 83 test files / 2,146 tests, typecheck, strings, release build and 41 Worker tests passed. No media files are staged.
+
+## 29 November 2026 — Codex C3 verification (merge blocked)
+
+- Based on merged C2 PR #8519. The six corrected north-star selectors are retained; conditional market panels are opened, loaded UI art and 3D are required, and zero active workers no longer count as workers present. Local release measurement: 12/21 elements present (57.1%) at 1500×860, with visibility and match counts recorded separately.
+- Performance: all six preset/size pairs sampled for 60 seconds after loading, with the actual counters recorder reset before play. Startup data, model list, loaded-model failures, stage debug and all required frame metrics are in perf-2026-11-29.json.
+- Both viewports: Low draw calls 480 → 727 (+51.46%); Medium 496 → 743 (+49.80%); High 849 → 1,315 (+54.89%). Triangles rose 3.54–4.88%; no model-load failures. This records current-release differences; it does not establish which asset or UI change caused them.
+- The baseline remains byte-for-byte unchanged (SHA-256 332450b6fea52e78c68e834bab05548316dc56d08004389c3964db7bd1821016). The corrected guard now reads the dated report and fails on growth above 15%, missing pairs or missing counters.
+- C3 is held locally: the supplied brief forbids merging failed checks; docs/ai-change-gates.md §5 also requires passing tests before pushing. The model/code owner must resolve or explicitly update the intentional baseline in their change. No baseline relaxation or game-code edits were made.
+- Final validation: 2,147 tests pass; the single integration performance guard fails on all six draw-call regressions. Typecheck, strings, release build and all 41 Worker tests pass. This is a measured failure, not a skipped check.
