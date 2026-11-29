@@ -1,0 +1,245 @@
+{
+  "present": 12,
+  "missing": 9,
+  "share": 0.5714285714285714,
+  "runtime": {
+    "width": 1500,
+    "height": 860,
+    "view": "3d",
+    "info": {
+      "drawCalls": 598,
+      "triangles": 4601207,
+      "geometries": 236,
+      "textures": 87,
+      "cpuRenderMs": 4.900000035762787,
+      "engine": "three r187 webgpu",
+      "pixels": [
+        1500,
+        703
+      ],
+      "walkers": 14,
+      "atWork": 0,
+      "models": [
+        "granada/ground-atlas",
+        "granada/tile-lime-plaster-wall",
+        "granada/tile-clay-roof",
+        "granada/tile-timber-planks",
+        "granada/tile-rubble-stone-wall",
+        "granada/tile-rammed-earth-wall",
+        "granada/tile-river-water",
+        "granada/tile-canal-water",
+        "granada/sierra-strips",
+        "granada/town",
+        "granada/town-lod1",
+        "granada/landmarks",
+        "granada/landmarks-lod1",
+        "granada/palace-lod1",
+        "granada/palace",
+        "granada/catalogue-castle",
+        "granada/catalogue-castle-lod1",
+        "granada/catalogue-works",
+        "granada/catalogue-works-lod1",
+        "granada/sky-spring-morning",
+        "granada/mill",
+        "granada/animals/sheep",
+        "granada/animals/goat",
+        "granada/animals/horse",
+        "granada/animals/ox",
+        "granada/animals/donkey",
+        "granada/animals/camel"
+      ],
+      "modelFailures": [],
+      "eased": 0
+    }
+  },
+  "results": [
+    {
+      "id": "top-resource-nine",
+      "description": "The top bar's nine resource figures",
+      "kind": "panel",
+      "selector": ".bar .stats .gr-icon",
+      "present": true,
+      "count": 8,
+      "visible": true
+    },
+    {
+      "id": "rail-eight",
+      "description": "The rail's eight navigation parts",
+      "kind": "panel",
+      "selector": "nav.rail",
+      "present": true,
+      "count": 1,
+      "visible": true
+    },
+    {
+      "id": "objectives-list",
+      "description": "The current objectives list",
+      "kind": "panel",
+      "selector": "#objectives",
+      "present": true,
+      "count": 1,
+      "visible": true
+    },
+    {
+      "id": "field-card",
+      "description": "A field card with harvest and selling controls",
+      "kind": "panel",
+      "selector": "#field-pop",
+      "present": true,
+      "count": 1,
+      "visible": false
+    },
+    {
+      "id": "market-table",
+      "description": "The market table with trends",
+      "kind": "panel",
+      "selector": "[data-part=\"market-table\"]",
+      "activate": "#tab-market",
+      "present": true,
+      "count": 1,
+      "visible": true
+    },
+    {
+      "id": "merchant-contract",
+      "description": "The merchant contract panel",
+      "kind": "panel",
+      "selector": "[data-part=\"contract\"]",
+      "activate": "#tab-market",
+      "present": true,
+      "count": 1,
+      "visible": true
+    },
+    {
+      "id": "production-chain",
+      "description": "The olive oil production chain strip",
+      "kind": "panel",
+      "selector": "#dock [data-part=\"chain\"]",
+      "present": true,
+      "count": 1,
+      "visible": true
+    },
+    {
+      "id": "catalogue-strip",
+      "description": "The seven-category construction catalogue",
+      "kind": "panel",
+      "selector": "[data-part=\"catalogue-strip\"]",
+      "present": true,
+      "count": 1,
+      "visible": true
+    },
+    {
+      "id": "regional-map",
+      "description": "The regional map with selectable layers",
+      "kind": "panel",
+      "selector": "#regiondock",
+      "present": true,
+      "count": 1,
+      "visible": true
+    },
+    {
+      "id": "security-panel",
+      "description": "The kingdom security panel",
+      "kind": "panel",
+      "selector": "#gr-security",
+      "present": false,
+      "count": 0,
+      "visible": false
+    },
+    {
+      "id": "season-panel",
+      "description": "The season and year panel",
+      "kind": "panel",
+      "selector": "#seasonbox",
+      "present": true,
+      "count": 1,
+      "visible": true
+    },
+    {
+      "id": "warning-banners",
+      "description": "Visible warning banners",
+      "kind": "panel",
+      "selector": "#banners .banner",
+      "present": true,
+      "count": 3,
+      "visible": true
+    },
+    {
+      "id": "port",
+      "description": "The port scene element",
+      "kind": "figure",
+      "selector": "#gr-port",
+      "present": false,
+      "count": 0,
+      "visible": false
+    },
+    {
+      "id": "ship",
+      "description": "The ship scene element",
+      "kind": "model",
+      "selector": "#gr-ship",
+      "present": false,
+      "count": 0,
+      "visible": false
+    },
+    {
+      "id": "waterfall",
+      "description": "The waterfall scene element",
+      "kind": "figure",
+      "selector": "#gr-waterfall",
+      "present": false,
+      "count": 0,
+      "visible": false
+    },
+    {
+      "id": "banners",
+      "description": "Town banners",
+      "kind": "art",
+      "selector": "#gr-banners",
+      "present": false,
+      "count": 0,
+      "visible": false
+    },
+    {
+      "id": "market-crowd",
+      "description": "The market crowd",
+      "kind": "figure",
+      "selector": "#gr-market-crowd",
+      "present": false,
+      "count": 0,
+      "visible": false
+    },
+    {
+      "id": "harvest-workers",
+      "description": "Workers at the harvest",
+      "kind": "figure",
+      "selector": "stage().info().atWork",
+      "present": false,
+      "detail": "workers active: 0"
+    },
+    {
+      "id": "palace",
+      "description": "The palace on the hill",
+      "kind": "model",
+      "selector": "stage().info().models.includes('granada/palace')",
+      "present": true
+    },
+    {
+      "id": "castle-construction",
+      "description": "The castle under construction",
+      "kind": "model",
+      "selector": "#gr-castle-construction",
+      "present": false,
+      "count": 0,
+      "visible": false
+    },
+    {
+      "id": "scaffolding",
+      "description": "Construction scaffolding",
+      "kind": "model",
+      "selector": "#gr-scaffolding",
+      "present": false,
+      "count": 0,
+      "visible": false
+    }
+  ]
+}
