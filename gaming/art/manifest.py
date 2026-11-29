@@ -29,6 +29,8 @@ ASSETS = [
     # The palace the game shows: the lighter making of the palace written as its own script, in a folder of its own
     # that borrows the first set's textures (art/derive_palace.py copies it there from the export).
     {"id": "granada/palace", "game": "granada", "title": "The palace on the hill, written as its own script (its lighter making)", "script": "blender/granada_palace_c.py", "folder": "granada/p1", "entry": "palace.gltf", "also": ["blender/author.py", "derive_palace.py"]},
+    # Its distance making: the same half-decimation the other LOD1s get, from the glTF the game stands.
+    {"id": "granada/palace-lod1", "game": "granada", "title": "The palace on the hill, lighter for the distance", "script": "blender/granada_lods.py", "folder": "granada/p1", "entry": "palace-lod1.gltf", "own_sources": True, "also": ["blender/granada_palace_c.py", "blender/author.py", "derive_palace.py"]},
     # Candidate C, an art set under evaluation and not the game's art: one palace, and two lighter makings of it.
     {"id": "granada/palace-c", "game": "granada", "title": "Candidate C (under evaluation): a palace written as its own script", "script": "blender/granada_palace_c.py", "folder": "granada/c", "entry": "palace.gltf", "evaluation": True, "also": ["blender/author.py"]},
     {"id": "granada/palace-c-lod1", "game": "granada", "title": "Candidate C (under evaluation): the palace, lighter", "script": "blender/granada_palace_c.py", "folder": "granada/c", "entry": "palace-lod1.gltf", "evaluation": True, "also": ["blender/author.py"]},
@@ -107,6 +109,48 @@ IMAGES = [
             "granada/title.webp",
         ],
         "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; draft, pending the founder's look. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (granada/ui/*, granada/loading/*). The scaling down is this machine's",
+    },
+    {
+        "id": "golden-age/painted-skies",
+        "game": "golden-age",
+        "title": "The city's painted skies: spring clear, summer hazy, autumn evening and winter grey equirects, kept at 1774x887 webp",
+        "script": "make_ga_backdrop.py",
+        "files": [
+            "golden-age/sky-spring-clear-1774x887.webp",
+            "golden-age/sky-summer-hazy-1774x887.webp",
+            "golden-age/sky-autumn-evening-1774x887.webp",
+            "golden-age/sky-winter-grey-1774x887.webp",
+        ],
+        "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The paintings' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/sky/*-1774x887.png); the conversion to webp is this machine's",
+    },
+    {
+        "id": "golden-age/far-land",
+        "game": "golden-age",
+        "title": "The city's distant land: a palm groves and irrigated fields strip fading to desert hills, alpha above the horizon, kept at 2172x724 webp",
+        "script": "make_ga_backdrop.py",
+        "files": ["golden-age/far-land-palms-and-fields-2172x724.webp"],
+        "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The painting's prompt and checksum: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/terrain/far-land-palms-and-fields-2172x724.png); the conversion to webp is this machine's",
+    },
+    {
+        "id": "golden-age/surfaces",
+        "game": "golden-age",
+        "title": "The district's painted surfaces: brick, plaster, ashlar, paving, earth, field, grass, three waters and the two glazes, kept at 1254px webp",
+        "script": "make_ga_textures.py",
+        "files": [
+            "golden-age/surface-brick-1254x1254.webp",
+            "golden-age/surface-plaster-1254x1254.webp",
+            "golden-age/surface-ashlar-1254x1254.webp",
+            "golden-age/surface-paving-1254x1254.webp",
+            "golden-age/surface-earth-1254x1254.webp",
+            "golden-age/surface-field-1254x1254.webp",
+            "golden-age/surface-grass-1254x1254.webp",
+            "golden-age/surface-canal-water-1254x1254.webp",
+            "golden-age/surface-silted-canal-water-1254x1254.webp",
+            "golden-age/surface-river-water-1254x1254.webp",
+            "golden-age/surface-turquoise-glaze-1254x1254.webp",
+            "golden-age/surface-cobalt-glaze-1254x1254.webp",
+        ],
+        "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The paintings' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/textures/*-1254x1254.png); the conversion to webp is this machine's",
     },
 ]
 SOURCES = HERE / "sources.json"

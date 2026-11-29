@@ -20,6 +20,7 @@ import type { Intent } from "../sim/move";
 import { unplaced, wrongOnes, type SortStyle } from "../sim/sort";
 import { afterDone, applySortRoom, keptAfter, newSortRoom, sortRoomGoals, type SortRoomCommand, type SortRoomHappened, type SortRoomSpec, type SortRoomState } from "../sim/sortroom";
 import en from "../../i18n/en.json";
+import { settleFocus, talkClosed, talkOpened } from "./talkfocus";
 
 type Key = Exclude<keyof typeof en, "_meta">;
 
@@ -363,12 +364,15 @@ export function sortRoom(host: SortRoomHost, spec: SortRoomPage): SortRoom {
   let typing = 0;
   let shownLine = "";
   function renderTalk(): void {
+    settleFocus(stage);
     const talk = state.talk;
     talkBox.hidden = !talk;
     if (!talk) {
       shownLine = "";
+      talkClosed(talkBox, thingList, stage);
       return;
     }
+    talkOpened(talkBox);
     const line = lineOf(rules.scripts, talk);
     const id = `${talk.script}/${talk.node}/${talk.line}`;
     const text = t(line.key as Key);

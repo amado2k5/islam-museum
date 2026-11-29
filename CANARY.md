@@ -15,6 +15,19 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Hudhud: The Atlas of Wonders is released as Chapter 1, the thirteen rooms that exist (13 of the 50 quests planned).** The founder asked for it on 28 November 2026. The game now calls itself "Chapter 1" in all seven languages, and the museum's games page names its first chapter among the finished games.
+  - **Keyboard fixes:** a keyboard player is no longer left on the page body when a conversation ends, when a room's list is drawn again, or when a room is solved. Focus goes back to the control that started it, or else to the door. The music volume slider is now at least 24 pixels tall.
+  - **How it was checked:** 28 whole journeys through all thirteen rooms were played with the keyboard alone on this machine's local host, in all seven languages, at two screen sizes, in light and dark. After every action the check looked at focus, contrast, target size, sideways scroll and console errors. After every room it reloaded the page to test the save, and it ran axe on each room. The release smoke check now expects no prototype label on a released game.
+  - **Not yet done:**
+    - no child has played it;
+    - no native reader has checked its languages;
+    - its history is still pending review (58 entries);
+    - it has not been tried on real devices beyond the development Mac.
+- **The Atlas is released, desktop only, as the founder ruled.** It is the daily game of five "where did this happen?" rounds on a globe, plus practice; its image rounds are not in it yet.
+  - **A keyboard player keeps their place:** after "Next round", focus now goes to the globe for the next pin, where it used to fall to the page.
+  - **Labels:** the prototype label is gone, and the museum's games page now names the Atlas among the finished games, in all seven languages.
+  - **How it was checked:** 28 whole days were played with the keyboard alone in all seven languages, at two desktop sizes, in light and dark, on this machine's local host, with no problem.
+  - **Not yet done:** no person has playtested it, no native speaker has read five of its languages, and it has been tried in Chrome only.
 - **Three of the daily games have painted decorations.** They are AI-made, and each shows only once it has loaded, so the games look as before until the media is uploaded. None of them sits behind text a player must read.
   - **Five Questions:** a gold or green flourish under each answer, an emblem on the summary card, and a faint pattern on the page in light mode.
   - **The Thread of Time:** each event carries its own bead, a different colour and shape, which moves with it.
@@ -43,7 +56,22 @@ open a new block on top with the new version and today's date.
   - **Rolling back:** the founder redeploys the previous build.
   - Step 3 of the approved API tightening.
 
+### Tests
+- **Game quality checks now have a local string and accessibility audit, a sequential play-check runner, and per-game first-move size baselines.** The tools build and inspect local releases, retain findings for maintainers, and make the combined runner fail rather than hide a reported problem. No game code or hosted release changed.
+- **The QA evidence and release-size baseline now reflect the latest `main`.** The combined runner sends both Hudhud checks to the local release host and writes the requested results table; the refreshed scan and size report keep existing findings visible without changing game code.
+- **The QA evidence now includes the latest Hudhud artwork and the checks already fixed on `main`.** All ten sequential checks report zero problems, including 208 Hudhud browser checks. The 56-screen axe scan still reports one serious small-screen target-size issue on Kalima's back link; no game source was changed.
+- **The four-part gaming QA work is complete and merged in PR #8490.** Its progress report now records the final gates, while the sole remaining axe finding is documented for the game's owner to address.
+### Added
+- **The Golden Age's backdrop is now painted.** Each season shows its own AI-painted sky — spring clear, summer hazy, autumn evening, winter grey — on a dome that follows the camera, and a painted strip of palm groves, irrigated fields and desert hills stands on a ring round the city. Both are media beside the models: until the files arrive the game keeps the made sky and no ring, with one named fallback request and no error. Measured at the low horizon view: two extra draw calls, five extra textures across all four seasons, heap unchanged; evidence in `docs/gaming/evidence/golden-age/backdrop/`. The five files (about 297 KB) are recorded as `golden-age/painted-skies` and `golden-age/far-land`, staged for the founder's media upload.
+- **The Golden Age's surfaces are painted now.** The twelve delivered textures — mud brick, lime plaster, fired brick, courtyard paving, packed-earth lanes, irrigated fields, palm-grove floor, river, canal and silted-canal water, and the turquoise and cobalt glazes — replace the generated maps at each material's own world scale, mirrored at their edges so the repeat has no seam. The glazes dress domes and trims only; the waters tint the canal and river colour nodes. Draw calls and triangles unmoved, ten more textures; evidence in `docs/gaming/evidence/golden-age/surfaces/`. The twelve files (about 6.1 MB) are recorded as `golden-age/surfaces`, staged for the founder's media upload.
+- **The Golden Age's animals are Granada's authored ones now.** The ox that pulls the carts, the donkey at grass and a new pair of camels grazing beside it wear the models drawn to the side-view references, fitted into the frames the code-made shapes occupied; a file that cannot be fetched is named and the made shape stays. Draw calls unmoved, about 21,000 more triangles; evidence in `docs/gaming/evidence/golden-age/animals/`. The building proportion check is documented as needing a person's eye in `docs/gaming/evidence/golden-age/proportions/`.
+
+### Data
+- **Tranco, 28 November 2026: #538,538.** The museum’s daily Tranco reading climbs 20,732 places in a day, from #559,270 on the list of 27 November to #538,538 on the list dated 28 November 2026 (list PY4VJ), read from the published full list of 4,315,077 domains before the API carried it. Forty-eight days after opening, the museum stands 4,071,429 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 27 November reading (#559,270, list 947L2) is recorded alongside it. The ranking log in `docs/status.md`, the evidence in `site/src/data/traffic.json` and the traffic page carry the new figures.
+
 ## v2.33.0 — 2026-11-28
+### Performance
+- **The palace on Granada's hill now has a lighter distance making.** `granada/p1/palace-lod1.gltf` is the palace decimated to half its triangles (69,620 → 34,810), made by the same `art:lods` script that already lighter the town, landmarks and mill. The spatial LOD swaps to it past the distance threshold and falls back to full detail if the file is missing. This also fixes a latent mismatch: the palace's LOD slot previously held a different, much smaller palace from the landmarks set. Far-view triangles dropped by about 104,000 in measurement; nothing a player sees up close changed.
 ### Tests
 - **The Golden Age board can now report its standing-gate facts.** A read-only `debug()` on the 3D stage answers only on localhost with `?debug=1`: per plot it returns the structure's bounding box, its lowest point, whether any of it reaches the ground datum, and the shadow-map settings. The new `tools/golden-age-standing-gates.ts` measures terrain contact, collisions between plots, real-click selection, shadows and duplicate placements, and writes the evidence under `docs/gaming/evidence/golden-age/standing-gates/`. All five gates pass; nothing a player sees changed.
 

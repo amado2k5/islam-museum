@@ -148,7 +148,8 @@ async function main(): Promise<void> {
       { class: "row spread" },
       // The ISO date is left-to-right text inside a right-to-left line, so it is isolated or it would be reordered.
       el("div", {}, el("h1", { textContent: strings.title }), el("div", { class: "kicker" }, state.mode === "daily" ? strings.daily : strings.practice, state.mode === "daily" ? " · " : null, state.mode === "daily" ? el("bdi", { dir: "ltr", textContent: state.key }) : null)),
-      el("span", { class: "badge", textContent: strings.prototype }),
+      // Released on 28 November 2026 by the founder's decision (docs/gaming/spec-production/release-status.json): no
+      // prototype label.
     );
   const dots = () => {
     const d = el("div", { class: "dots", role: "img", ariaLabel: t("round_of", { n: Math.min(state.at + 1, ROUNDS_PER_GAME), total: ROUNDS_PER_GAME }) });
@@ -238,6 +239,7 @@ async function main(): Promise<void> {
     const last = isOver(state);
     const next = el("button", {
       type: "button",
+      id: "next",
       class: "primary",
       textContent: last ? strings.finish : strings.next,
       onclick: () => {
@@ -302,10 +304,16 @@ async function main(): Promise<void> {
     // back to the control they were on (or, after the region hint is used up, to the submit button).
     const focused = document.activeElement instanceof HTMLElement && panel.contains(document.activeElement) ? document.activeElement.id : "";
     if (revealed) renderReveal();
-    else if (isOver(state)) renderSummary();
-    else {
+    else if (isOver(state)) {
+      renderSummary();
+      // After "Finish", the result is what to read next: focus its first button, never the page body.
+      if (focused === "next") panel.querySelector<HTMLElement>("button")?.focus();
+    } else {
       renderRound();
-      if (focused) (document.getElementById(focused) ?? document.getElementById("submit"))?.focus();
+      // After "Next round" the place to be is the globe, where the next pin is dropped; otherwise the control the
+      // player was on (or, after the region hint is used up, the submit button).
+      if (focused === "next") document.getElementById("globe")?.focus();
+      else if (focused) (document.getElementById(focused) ?? document.getElementById("submit"))?.focus();
     }
   }
 

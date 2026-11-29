@@ -85,13 +85,16 @@ describe("the strings", () => {
     for (const k of Object.keys(t).filter((x) => x.endsWith("_f"))) expect(typeof t[k.slice(0, -2)], k).toBe("string");
     for (const k of ["cover_choose", "keeper_girl", "keeper_boy"]) expect(t[k]!.trim().length, k).toBeGreaterThan(2);
   });
-  it("say on the page, in every language, that the game is a prototype, that the title is a working one, that the story is invented and that the pictures are a trial drawn by code", () => {
+  it("say on the page, in every language, that this is Chapter 1 (released 28 November 2026, no longer a prototype), that the title is a working one, that the story is invented and that the pictures are a trial drawn by code", () => {
     for (const lang of LANGS) {
       const t = table(lang);
-      for (const k of ["prototype", "working_title", "review_note", "art_note", "note_uncertain", "privacy"]) expect(t[k]!.trim().length, `${lang} ${k}`).toBeGreaterThan(3);
+      for (const k of ["chapter", "working_title", "review_note", "art_note", "note_uncertain", "privacy"]) expect(t[k]!.trim().length, `${lang} ${k}`).toBeGreaterThan(3);
+      expect(t.prototype, `${lang}: no prototype label`).toBeUndefined();
     }
     const app = readFileSync(resolve(__dirname, "..", "ui", "app.ts"), "utf8");
-    for (const k of ["prototype", "working_title", "review_note", "art_note", "note_uncertain", "privacy"]) expect(app.includes(`t("${k}")`), k).toBe(true);
+    for (const k of ["chapter", "working_title", "review_note", "art_note", "note_uncertain", "privacy"]) expect(app.includes(`t("${k}")`), k).toBe(true);
+    // Released as Chapter 1 on the founder's word (docs/gaming/spec-production/release-status.json): no prototype label.
+    expect(app.includes('t("prototype")')).toBe(false);
   });
   it("use no clock and no unseeded chance in the rules", () => {
     for (const f of ["sim/light.ts", "sim/chain.ts", "sim/move.ts", "sim/scene.ts", "narrative/dialogue.ts", "save/save.ts", "content/workshop.ts", "sim/clock.ts", "content/clock.ts", "sim/cipher.ts", "content/cipher.ts", "sim/algebra.ts", "content/algebra.ts"]) {

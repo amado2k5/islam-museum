@@ -100,6 +100,20 @@
       "name": "Tranco full list PY22J (2026-11-26), public download",
       "sha256": "4ac2e76a511e52cdb3ac07803592e19fc9f332a2e396ec5f59e2b98875af130d",
       "public": true
+    },
+    {
+      "id": "E15",
+      "kind": "public-download",
+      "name": "Tranco full list 947L2 (2026-11-27), public download",
+      "sha256": "92d4ea5e71a0fe7f6c0d96b428adb746eb65012732eaff02ba250f7405722ab3",
+      "public": true
+    },
+    {
+      "id": "E16",
+      "kind": "public-download",
+      "name": "Tranco full list PY4VJ (2026-11-28), public download",
+      "sha256": "8db3e87acb24b62f881f2f47de02e89cafb84d2698306969c78e7e31719a4784",
+      "public": true
     }
   ],
   "rankings": [
@@ -149,6 +163,30 @@
       "evidence": "E14",
       "status": "verified-file",
       "note": "Exact row '584023,islam.museum' in the full list PY22J of 4,319,577 domains (line 584023).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
+      "id": "tranco-2026-11-27",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 559270,
+      "exact": true,
+      "observed": "2026-11-27",
+      "evidence": "E15",
+      "status": "verified-file",
+      "note": "Exact row '559270,islam.museum' in the full list 947L2 of 4,316,401 domains (line 559270).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
+      "id": "tranco-2026-11-28",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 538538,
+      "exact": true,
+      "observed": "2026-11-28",
+      "evidence": "E16",
+      "status": "verified-file",
+      "note": "Exact row '538538,islam.museum' in the full list PY4VJ of 4,315,077 domains (line 538538).",
       "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
     },
     {
@@ -203,6 +241,16 @@
         {
           "date": "2026-11-26",
           "rank": 584023,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-11-27",
+          "rank": 559270,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-11-28",
+          "rank": 538538,
           "status": "verified-file"
         }
       ],

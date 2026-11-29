@@ -1,0 +1,231 @@
+{
+ "mode": "before",
+ "rows": [
+  {
+   "pose": "grazing",
+   "drawCalls": 85,
+   "triangles": 1738450,
+   "geometries": 40,
+   "textures": 58,
+   "cpuRenderMs": 1.4000000357627869,
+   "engine": "three r187 webgpu",
+   "pixels": [
+    1920,
+    1080
+   ],
+   "walkers": 22,
+   "modelFailures": [
+    "granada/animals/ox: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/ox.gltf\" responded with 404: Not Found",
+    "granada/animals/donkey: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/donkey.gltf\" responded with 404: Not Found",
+    "granada/animals/camel: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/camel.gltf\" responded with 404: Not Found"
+   ],
+   "frames": 419,
+   "animals": [
+    {
+     "name": "donkey-0",
+     "x": -1.3841709334264847,
+     "y": -1.0992490964132915,
+     "depth": 174.78433057077356,
+     "onScreen": false,
+     "px": -123.32926177978516,
+     "py": 0.6000000238418579,
+     "pz": 166.79847717285156
+    },
+    {
+     "name": "donkey-1",
+     "x": -0.15203400511605986,
+     "y": -0.9934832680618346,
+     "depth": 182.0447001979382,
+     "onScreen": true,
+     "px": -14.108884811401367,
+     "py": 0.6000000238418579,
+     "pz": 158.85101318359375
+    },
+    {
+     "name": "donkey-2",
+     "x": 0.8006438712199353,
+     "y": -1.2536882172086523,
+     "depth": 165.1657156075777,
+     "onScreen": false,
+     "px": 67.411376953125,
+     "py": 0.6000000238418579,
+     "pz": 177.32736206054688
+    },
+    {
+     "name": "camel-0",
+     "x": -0.5839306232872384,
+     "y": -1.181919004492356,
+     "depth": 169.50044252462834,
+     "onScreen": false,
+     "px": -50.45520782470703,
+     "py": 0.6000000238418579,
+     "pz": 172.58241271972656
+    },
+    {
+     "name": "camel-1",
+     "x": 1.1057215718628282,
+     "y": -1.0833157447840245,
+     "depth": 175.84081266053695,
+     "onScreen": false,
+     "px": 99.11499786376953,
+     "py": 0.6000000238418579,
+     "pz": 165.6420135498047
+    }
+   ]
+  },
+  {
+   "pose": "bank",
+   "drawCalls": 85,
+   "triangles": 1738450,
+   "geometries": 40,
+   "textures": 58,
+   "cpuRenderMs": 1.399999976158142,
+   "engine": "three r187 webgpu",
+   "pixels": [
+    1920,
+    1080
+   ],
+   "walkers": 22,
+   "modelFailures": [
+    "granada/animals/ox: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/ox.gltf\" responded with 404: Not Found",
+    "granada/animals/donkey: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/donkey.gltf\" responded with 404: Not Found",
+    "granada/animals/camel: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/camel.gltf\" responded with 404: Not Found"
+   ],
+   "frames": 512,
+   "animals": [
+    {
+     "name": "donkey-0",
+     "x": -3.117985007443095,
+     "y": -1.342351889888681,
+     "depth": 111.0175017483095,
+     "onScreen": false,
+     "px": -123.32926177978516,
+     "py": 0.6000000238418579,
+     "pz": 166.79847717285156
+    },
+    {
+     "name": "donkey-1",
+     "x": -1.3507513090512948,
+     "y": -1.7285539463603123,
+     "depth": 98.51555036659259,
+     "onScreen": false,
+     "px": -14.108884811401367,
+     "py": 0.6000000238418579,
+     "pz": 158.85101318359375
+    },
+    {
+     "name": "donkey-2",
+     "x": 0.24315398684234138,
+     "y": -3.2907828543419226,
+     "depth": 67.6836538743197,
+     "onScreen": false,
+     "px": 67.411376953125,
+     "py": 0.6000000238418579,
+     "pz": 177.32736206054688
+    },
+    {
+     "name": "camel-0",
+     "x": -2.241952565714153,
+     "y": -1.9354665611931443,
+     "depth": 92.90996416765947,
+     "onScreen": false,
+     "px": -50.45520782470703,
+     "py": 0.6000000238418579,
+     "pz": 172.58241271972656
+    },
+    {
+     "name": "camel-1",
+     "x": 1.1334150965462138,
+     "y": -2.971033323197414,
+     "depth": 72.31593266893162,
+     "onScreen": false,
+     "px": 99.11499786376953,
+     "py": 0.6000000238418579,
+     "pz": 165.6420135498047
+    }
+   ]
+  },
+  {
+   "pose": "lanes",
+   "drawCalls": 85,
+   "triangles": 1738450,
+   "geometries": 40,
+   "textures": 58,
+   "cpuRenderMs": 1.300000011920929,
+   "engine": "three r187 webgpu",
+   "pixels": [
+    1920,
+    1080
+   ],
+   "walkers": 22,
+   "modelFailures": [
+    "granada/animals/ox: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/ox.gltf\" responded with 404: Not Found",
+    "granada/animals/donkey: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/donkey.gltf\" responded with 404: Not Found",
+    "granada/animals/camel: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/camel.gltf\" responded with 404: Not Found"
+   ],
+   "frames": 602,
+   "animals": [
+    {
+     "name": "donkey-0",
+     "x": 3.2566972989355523,
+     "y": 7.615062309386223,
+     "depth": -74.28734321533226,
+     "onScreen": false,
+     "px": -123.32926177978516,
+     "py": 0.6000000238418579,
+     "pz": 166.79847717285156
+    },
+    {
+     "name": "donkey-1",
+     "x": 0.4078679485145315,
+     "y": 8.096524829237943,
+     "depth": -67.85770978583977,
+     "onScreen": false,
+     "px": -14.108884811401367,
+     "py": 0.6000000238418579,
+     "pz": 158.85101318359375
+    },
+    {
+     "name": "donkey-2",
+     "x": -1.5969844221837928,
+     "y": 7.092357032780013,
+     "depth": -82.80539002129532,
+     "onScreen": false,
+     "px": 67.411376953125,
+     "py": 0.6000000238418579,
+     "pz": 177.32736206054688
+    },
+    {
+     "name": "camel-0",
+     "x": 1.2533962737142723,
+     "y": 7.313960843634988,
+     "depth": -78.96664536712348,
+     "onScreen": false,
+     "px": -50.45520782470703,
+     "py": 0.6000000238418579,
+     "pz": 172.58241271972656
+    },
+    {
+     "name": "camel-1",
+     "x": -2.65066606284651,
+     "y": 7.679874192972362,
+     "depth": -73.3517444909109,
+     "onScreen": false,
+     "px": 99.11499786376953,
+     "py": 0.6000000238418579,
+     "pz": 165.6420135498047
+    }
+   ]
+  }
+ ],
+ "modelFailures": [
+  "granada/animals/ox: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/ox.gltf\" responded with 404: Not Found",
+  "granada/animals/donkey: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/donkey.gltf\" responded with 404: Not Found",
+  "granada/animals/camel: fetch for \"http://127.0.0.1:49981/media/models/granada/animals/camel.gltf\" responded with 404: Not Found"
+ ],
+ "errors": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ]
+}
