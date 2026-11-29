@@ -1,6 +1,17 @@
 {
-  "releaseCommit": "89cee55bc887c3b8a8c165c590dbe3ec152080ba",
+  "releaseCommit": "099f81b6c068ad5b35e2c6392f97a418747c2407",
   "passed": true,
+  "wheelMotion": {
+    "before": [
+      -0.07793499999999981,
+      -0.07793499999999981
+    ],
+    "after": [
+      -0.11462000000000004,
+      -0.11462000000000004
+    ],
+    "passed": true
+  },
   "snapshots": [
     {
       "name": "near",
@@ -13,11 +24,11 @@
         "distance": 70
       },
       "info": {
-        "drawCalls": 433,
-        "triangles": 3486433,
-        "geometries": 265,
+        "drawCalls": 444,
+        "triangles": 3500015,
+        "geometries": 271,
         "textures": 87,
-        "cpuRenderMs": 3.399999976158142,
+        "cpuRenderMs": 3.100000023841858,
         "engine": "three r187 webgpu",
         "pixels": [
           1500,
@@ -43,6 +54,8 @@
           "granada/palace",
           "granada/catalogue-castle",
           "granada/catalogue-castle-lod1",
+          "granada/catalogue-works",
+          "granada/catalogue-works-lod1",
           "granada/sky-spring-morning",
           "granada/mill",
           "granada/animals/sheep",
@@ -59,8 +72,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 9,
-        "lod0Hidden": 92,
-        "lod1Visible": 97,
+        "lod0Hidden": 95,
+        "lod1Visible": 100,
         "lod1Hidden": 9
       },
       "faults": [],
@@ -77,11 +90,11 @@
         "distance": 500
       },
       "info": {
-        "drawCalls": 338,
-        "triangles": 4183175,
-        "geometries": 265,
+        "drawCalls": 342,
+        "triangles": 4189523,
+        "geometries": 271,
         "textures": 87,
-        "cpuRenderMs": 2.899999976158142,
+        "cpuRenderMs": 3.199999988079071,
         "engine": "three r187 webgpu",
         "pixels": [
           1500,
@@ -107,6 +120,8 @@
           "granada/palace",
           "granada/catalogue-castle",
           "granada/catalogue-castle-lod1",
+          "granada/catalogue-works",
+          "granada/catalogue-works-lod1",
           "granada/sky-spring-morning",
           "granada/mill",
           "granada/animals/sheep",
@@ -123,8 +138,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 0,
-        "lod0Hidden": 101,
-        "lod1Visible": 106,
+        "lod0Hidden": 104,
+        "lod1Visible": 109,
         "lod1Hidden": 0
       },
       "faults": [],
@@ -141,11 +156,11 @@
         "distance": 70
       },
       "info": {
-        "drawCalls": 433,
-        "triangles": 3486433,
-        "geometries": 265,
+        "drawCalls": 444,
+        "triangles": 3500015,
+        "geometries": 271,
         "textures": 87,
-        "cpuRenderMs": 3.300000011920929,
+        "cpuRenderMs": 3.200000047683716,
         "engine": "three r187 webgpu",
         "pixels": [
           1500,
@@ -171,6 +186,8 @@
           "granada/palace",
           "granada/catalogue-castle",
           "granada/catalogue-castle-lod1",
+          "granada/catalogue-works",
+          "granada/catalogue-works-lod1",
           "granada/sky-spring-morning",
           "granada/mill",
           "granada/animals/sheep",
@@ -187,8 +204,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 9,
-        "lod0Hidden": 92,
-        "lod1Visible": 97,
+        "lod0Hidden": 95,
+        "lod1Visible": 100,
         "lod1Hidden": 9
       },
       "faults": [],

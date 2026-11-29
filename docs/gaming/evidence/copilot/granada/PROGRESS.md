@@ -87,3 +87,14 @@
 - Matched A/B/B/A at 1920×1080 Medium: p95 9.1 ms in all four samples. Reported JS heap is 190.8–191.0 MB before and 316.3–337.1 MB after: vertex batching trades memory for fewer submissions. The six-pair timing variability and culling tradeoff are retained in the evidence, not discarded.
 - All five final gates pass: 84 test files / 2,153 gaming tests, typecheck, seven-language strings, release build, and 41 Worker tests. Baseline checksum remains 332450b6fea52e78c68e834bab05548316dc56d08004389c3964db7bd1821016.
 - Review evidence: town-batching-2026-11-29.md, the before/after performance reports, town-batches-2026-11-29.json and frame-comparison-2026-11-29.json. PR/merge status is also recorded on the common board.
+
+### C3 integration with N3 before merge
+
+- PR #8522 opened, then held in draft while the newly merged N3 PR #8521 is integrated. The merge retains both N3 wheel fields and the batched mesh type; all new farm/industry source and model handling is preserved. Four new N3 model files were copied into this isolated checkout only.
+- The previously validated batched N2 samples are retained as `perf-2026-11-29-batched-pre-n3.json` and `.md`. Repeating all six measurements and the five gates on the combined revision; the camera check now also requires both N3 river wheels to keep rotating independently.
+
+### Final N3-integrated C3 validation — PR #8522
+
+- Runtime 099f81b6c068ad5b35e2c6392f97a418747c2407, with N3 #8521 retained: all six 60-second samples pass. Both viewports give Low 370 calls (−22.92% vs baseline), Medium 386 (−22.18%), High 628 (−26.03%); triangle growth stays below 12%, p95 9.0–9.3 ms, no model-load failures.
+- Near/far/near checks pass with 9/0/9 full-detail town meshes and 109 distance meshes far. Both N3 river wheels are verified independently rotating. The gap inventory remains 12/21.
+- All five gates passed again after integration: 84 test files / 2,153 gaming tests, typecheck, strings, release build and 41 Worker tests. The baseline is byte-for-byte unchanged. Final report: town-batching-2026-11-29.md; the memory tradeoff and pre-integration measurements are retained explicitly.

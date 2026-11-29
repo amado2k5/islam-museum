@@ -4,24 +4,24 @@
     "height": 800,
     "preset": "low",
     "loaded": {
-      "atMs": 4866,
+      "atMs": 2381,
       "frames": {
-        "frames": 201,
-        "durationMs": 4622.27,
-        "meanMs": 22.996,
-        "p50Ms": 8.4,
-        "p95Ms": 33.3,
-        "p99Ms": 91.7,
-        "maxMs": 2154,
-        "minMs": 7.5,
-        "over16_7": 18,
-        "over33_3": 10,
-        "over50": 9,
-        "avgFps": 43.485,
-        "longestUnder30FpsMs": 2229
+        "frames": 71,
+        "durationMs": 2316.8,
+        "meanMs": 32.631,
+        "p50Ms": 8.3,
+        "p95Ms": 32.5,
+        "p99Ms": 925.1,
+        "maxMs": 925.1,
+        "minMs": 7.4,
+        "over16_7": 6,
+        "over33_3": 3,
+        "over50": 3,
+        "avgFps": 30.646,
+        "longestUnder30FpsMs": 1633.4
       },
       "loops": 4,
-      "heapMb": 264.8,
+      "heapMb": 277.6,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
@@ -35,11 +35,11 @@
       },
       "provided": {
         "renderer": {
-          "drawCalls": 332,
-          "triangles": 1773987,
-          "geometries": 230,
+          "drawCalls": 350,
+          "triangles": 1800246,
+          "geometries": 236,
           "textures": 72,
-          "cpuRenderMs": 6,
+          "cpuRenderMs": 3,
           "engine": "three r187 webgpu",
           "pixels": [
             1280,
@@ -65,6 +65,8 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning"
           ],
           "modelFailures": [],
@@ -73,42 +75,42 @@
       }
     },
     "counters": {
-      "atMs": 65027,
+      "atMs": 62440,
       "frames": {
-        "frames": 6289,
-        "durationMs": 59998.2,
-        "meanMs": 9.54,
-        "p50Ms": 8.4,
-        "p95Ms": 17.1,
-        "p99Ms": 19.6,
-        "maxMs": 232.7,
-        "minMs": 5.8,
-        "over16_7": 474,
-        "over33_3": 5,
+        "frames": 7177,
+        "durationMs": 59995.2,
+        "meanMs": 8.359,
+        "p50Ms": 8.3,
+        "p95Ms": 9.2,
+        "p99Ms": 9.4,
+        "maxMs": 100,
+        "minMs": 6.5,
+        "over16_7": 3,
+        "over33_3": 1,
         "over50": 1,
-        "avgFps": 104.82,
-        "longestUnder30FpsMs": 232.7
+        "avgFps": 119.626,
+        "longestUnder30FpsMs": 100
       },
       "loops": 3,
-      "heapMb": 236.4,
+      "heapMb": 245.6,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
       },
       "intervals": 1,
       "workers": 0,
-      "listeners": 71,
+      "listeners": 253,
       "audio": {
         "contexts": 0,
         "nodesMade": 0
       },
       "provided": {
         "renderer": {
-          "drawCalls": 352,
-          "triangles": 1679805,
-          "geometries": 258,
+          "drawCalls": 370,
+          "triangles": 1706064,
+          "geometries": 264,
           "textures": 76,
-          "cpuRenderMs": 3.699999988079071,
+          "cpuRenderMs": 2.199999988079071,
           "engine": "three r187 webgpu",
           "pixels": [
             1280,
@@ -134,14 +136,16 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning",
-            "granada/mill",
             "granada/animals/sheep",
-            "granada/animals/camel",
             "granada/animals/goat",
             "granada/animals/horse",
             "granada/animals/ox",
             "granada/animals/donkey",
+            "granada/animals/camel",
+            "granada/mill",
             "granada/mill-lod1",
             "granada/sky-winter-overcast",
             "granada/sky-summer-midday",
@@ -378,8 +382,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 0,
-        "lod0Hidden": 101,
-        "lod1Visible": 106,
+        "lod0Hidden": 104,
+        "lod1Visible": 109,
         "lod1Hidden": 0
       },
       "shadows": {
@@ -397,24 +401,24 @@
     "height": 800,
     "preset": "medium",
     "loaded": {
-      "atMs": 4834,
+      "atMs": 2027,
       "frames": {
-        "frames": 263,
-        "durationMs": 4721.9,
-        "meanMs": 17.954,
+        "frames": 113,
+        "durationMs": 1999.034,
+        "meanMs": 17.691,
         "p50Ms": 8.3,
-        "p95Ms": 10.1,
-        "p99Ms": 84.3,
-        "maxMs": 2070.8,
-        "minMs": 7.4,
-        "over16_7": 10,
-        "over33_3": 6,
-        "over50": 5,
-        "avgFps": 55.698,
-        "longestUnder30FpsMs": 2145.7
+        "p95Ms": 17.6,
+        "p99Ms": 66.7,
+        "maxMs": 908.3,
+        "minMs": 7.3,
+        "over16_7": 6,
+        "over33_3": 4,
+        "over50": 2,
+        "avgFps": 56.527,
+        "longestUnder30FpsMs": 950
       },
       "loops": 4,
-      "heapMb": 346.4,
+      "heapMb": 345,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
@@ -428,11 +432,11 @@
       },
       "provided": {
         "renderer": {
-          "drawCalls": 348,
-          "triangles": 2104772,
-          "geometries": 230,
+          "drawCalls": 366,
+          "triangles": 2131031,
+          "geometries": 236,
           "textures": 83,
-          "cpuRenderMs": 6.100000023841858,
+          "cpuRenderMs": 2.900000035762787,
           "engine": "three r187 webgpu",
           "pixels": [
             1280,
@@ -458,6 +462,8 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning"
           ],
           "modelFailures": [],
@@ -466,42 +472,42 @@
       }
     },
     "counters": {
-      "atMs": 66163,
+      "atMs": 62096,
       "frames": {
-        "frames": 3268,
-        "durationMs": 59960.3,
-        "meanMs": 18.348,
-        "p50Ms": 17.4,
-        "p95Ms": 35.3,
-        "p99Ms": 44.1,
-        "maxMs": 174.5,
-        "minMs": 5.8,
-        "over16_7": 1901,
-        "over33_3": 251,
-        "over50": 12,
-        "avgFps": 54.503,
-        "longestUnder30FpsMs": 241.4
+        "frames": 7181,
+        "durationMs": 59995.2,
+        "meanMs": 8.355,
+        "p50Ms": 8.3,
+        "p95Ms": 9.3,
+        "p99Ms": 9.4,
+        "maxMs": 100.1,
+        "minMs": 7.2,
+        "over16_7": 4,
+        "over33_3": 1,
+        "over50": 1,
+        "avgFps": 119.693,
+        "longestUnder30FpsMs": 100.1
       },
       "loops": 3,
-      "heapMb": 332.4,
+      "heapMb": 334.6,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
       },
       "intervals": 1,
       "workers": 0,
-      "listeners": 487,
+      "listeners": 71,
       "audio": {
         "contexts": 0,
         "nodesMade": 0
       },
       "provided": {
         "renderer": {
-          "drawCalls": 368,
-          "triangles": 2010590,
-          "geometries": 258,
+          "drawCalls": 386,
+          "triangles": 2036849,
+          "geometries": 264,
           "textures": 87,
-          "cpuRenderMs": 3.300000011920929,
+          "cpuRenderMs": 2.399999976158142,
           "engine": "three r187 webgpu",
           "pixels": [
             1280,
@@ -527,6 +533,8 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning",
             "granada/mill",
             "granada/animals/sheep",
@@ -771,8 +779,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 0,
-        "lod0Hidden": 101,
-        "lod1Visible": 106,
+        "lod0Hidden": 104,
+        "lod1Visible": 109,
         "lod1Hidden": 0
       },
       "shadows": {
@@ -790,24 +798,24 @@
     "height": 800,
     "preset": "high",
     "loaded": {
-      "atMs": 4504,
+      "atMs": 2147,
       "frames": {
-        "frames": 238,
-        "durationMs": 4441.934,
-        "meanMs": 18.664,
+        "frames": 110,
+        "durationMs": 2099.3,
+        "meanMs": 19.085,
         "p50Ms": 8.3,
-        "p95Ms": 10.5,
-        "p99Ms": 87.2,
-        "maxMs": 2062.8,
-        "minMs": 7.4,
+        "p95Ms": 16.7,
+        "p99Ms": 75,
+        "maxMs": 1025,
+        "minMs": 7.3,
         "over16_7": 7,
-        "over33_3": 6,
-        "over50": 4,
-        "avgFps": 53.58,
-        "longestUnder30FpsMs": 2150
+        "over33_3": 4,
+        "over50": 2,
+        "avgFps": 52.398,
+        "longestUnder30FpsMs": 1066
       },
       "loops": 4,
-      "heapMb": 355.4,
+      "heapMb": 399.6,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
@@ -821,11 +829,11 @@
       },
       "provided": {
         "renderer": {
-          "drawCalls": 573,
-          "triangles": 4568623,
-          "geometries": 230,
+          "drawCalls": 598,
+          "triangles": 4601207,
+          "geometries": 236,
           "textures": 87,
-          "cpuRenderMs": 14.800000011920929,
+          "cpuRenderMs": 11.199999988079071,
           "engine": "three r187 webgpu",
           "pixels": [
             1280,
@@ -851,6 +859,8 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning"
           ],
           "modelFailures": [],
@@ -859,24 +869,24 @@
       }
     },
     "counters": {
-      "atMs": 67153,
+      "atMs": 63420,
       "frames": {
-        "frames": 2660,
-        "durationMs": 59992.1,
-        "meanMs": 22.553,
-        "p50Ms": 19.1,
-        "p95Ms": 45.7,
-        "p99Ms": 54.8,
-        "maxMs": 161.9,
-        "minMs": 5.7,
-        "over16_7": 1546,
-        "over33_3": 726,
-        "over50": 66,
-        "avgFps": 44.339,
-        "longestUnder30FpsMs": 959.5
+        "frames": 7181,
+        "durationMs": 59999.9,
+        "meanMs": 8.355,
+        "p50Ms": 8.3,
+        "p95Ms": 9,
+        "p99Ms": 9.3,
+        "maxMs": 100,
+        "minMs": 7.2,
+        "over16_7": 5,
+        "over33_3": 1,
+        "over50": 1,
+        "avgFps": 119.684,
+        "longestUnder30FpsMs": 100
       },
       "loops": 3,
-      "heapMb": 342.6,
+      "heapMb": 344.4,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
@@ -890,11 +900,11 @@
       },
       "provided": {
         "renderer": {
-          "drawCalls": 603,
-          "triangles": 4225435,
-          "geometries": 258,
+          "drawCalls": 628,
+          "triangles": 4258019,
+          "geometries": 264,
           "textures": 91,
-          "cpuRenderMs": 7.199999988079071,
+          "cpuRenderMs": 4.399999976158142,
           "engine": "three r187 webgpu",
           "pixels": [
             1280,
@@ -920,21 +930,23 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning",
             "granada/mill",
             "granada/animals/sheep",
             "granada/animals/goat",
-            "granada/animals/ox",
             "granada/animals/horse",
-            "granada/animals/donkey",
             "granada/animals/camel",
+            "granada/animals/ox",
+            "granada/animals/donkey",
             "granada/mill-lod1",
             "granada/sky-winter-overcast",
             "granada/sky-summer-midday",
             "granada/sky-autumn-afternoon"
           ],
           "modelFailures": [],
-          "eased": 1
+          "eased": 0
         }
       }
     },
@@ -1164,8 +1176,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 0,
-        "lod0Hidden": 101,
-        "lod1Visible": 106,
+        "lod0Hidden": 104,
+        "lod1Visible": 109,
         "lod1Hidden": 0
       },
       "shadows": {
@@ -1183,24 +1195,24 @@
     "height": 1080,
     "preset": "low",
     "loaded": {
-      "atMs": 3858,
+      "atMs": 1728,
       "frames": {
-        "frames": 170,
-        "durationMs": 3625.57,
-        "meanMs": 21.327,
-        "p50Ms": 8.4,
-        "p95Ms": 16.4,
-        "p99Ms": 162.6,
-        "maxMs": 1883.4,
-        "minMs": 6.1,
-        "over16_7": 7,
-        "over33_3": 5,
-        "over50": 3,
-        "avgFps": 46.889,
-        "longestUnder30FpsMs": 1951.6
+        "frames": 69,
+        "durationMs": 1634.168,
+        "meanMs": 23.684,
+        "p50Ms": 8.3,
+        "p95Ms": 16.6,
+        "p99Ms": 941.6,
+        "maxMs": 941.6,
+        "minMs": 7.4,
+        "over16_7": 3,
+        "over33_3": 3,
+        "over50": 2,
+        "avgFps": 42.223,
+        "longestUnder30FpsMs": 991.6
       },
       "loops": 3,
-      "heapMb": 288.9,
+      "heapMb": 277.4,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
@@ -1214,11 +1226,11 @@
       },
       "provided": {
         "renderer": {
-          "drawCalls": 332,
-          "triangles": 1773987,
-          "geometries": 230,
+          "drawCalls": 350,
+          "triangles": 1800246,
+          "geometries": 236,
           "textures": 72,
-          "cpuRenderMs": 5.599999964237213,
+          "cpuRenderMs": 2.899999976158142,
           "engine": "three r187 webgpu",
           "pixels": [
             1920,
@@ -1244,6 +1256,8 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning"
           ],
           "modelFailures": [],
@@ -1252,42 +1266,42 @@
       }
     },
     "counters": {
-      "atMs": 64131,
+      "atMs": 61802,
       "frames": {
-        "frames": 4570,
-        "durationMs": 59972.9,
-        "meanMs": 13.123,
-        "p50Ms": 8.9,
-        "p95Ms": 27.2,
-        "p99Ms": 38.6,
-        "maxMs": 231.4,
-        "minMs": 3.6,
-        "over16_7": 1365,
-        "over33_3": 104,
-        "over50": 24,
-        "avgFps": 76.201,
-        "longestUnder30FpsMs": 231.4
+        "frames": 7183,
+        "durationMs": 59991.4,
+        "meanMs": 8.352,
+        "p50Ms": 8.3,
+        "p95Ms": 9,
+        "p99Ms": 9.3,
+        "maxMs": 100,
+        "minMs": 7.2,
+        "over16_7": 4,
+        "over33_3": 1,
+        "over50": 1,
+        "avgFps": 119.734,
+        "longestUnder30FpsMs": 100
       },
       "loops": 3,
-      "heapMb": 259.3,
+      "heapMb": 244.8,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
       },
       "intervals": 1,
       "workers": 0,
-      "listeners": 672,
+      "listeners": 310,
       "audio": {
         "contexts": 0,
         "nodesMade": 0
       },
       "provided": {
         "renderer": {
-          "drawCalls": 352,
-          "triangles": 1679805,
-          "geometries": 258,
+          "drawCalls": 370,
+          "triangles": 1706064,
+          "geometries": 264,
           "textures": 76,
-          "cpuRenderMs": 3.600000023841858,
+          "cpuRenderMs": 2.5,
           "engine": "three r187 webgpu",
           "pixels": [
             1920,
@@ -1313,14 +1327,16 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning",
-            "granada/mill",
             "granada/animals/sheep",
             "granada/animals/goat",
             "granada/animals/horse",
             "granada/animals/ox",
             "granada/animals/donkey",
             "granada/animals/camel",
+            "granada/mill",
             "granada/mill-lod1",
             "granada/sky-winter-overcast",
             "granada/sky-summer-midday",
@@ -1557,8 +1573,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 0,
-        "lod0Hidden": 101,
-        "lod1Visible": 106,
+        "lod0Hidden": 104,
+        "lod1Visible": 109,
         "lod1Hidden": 0
       },
       "shadows": {
@@ -1576,24 +1592,24 @@
     "height": 1080,
     "preset": "medium",
     "loaded": {
-      "atMs": 4131,
+      "atMs": 1987,
       "frames": {
-        "frames": 245,
-        "durationMs": 4071.334,
-        "meanMs": 16.618,
-        "p50Ms": 8.6,
-        "p95Ms": 11.5,
-        "p99Ms": 75.634,
-        "maxMs": 1571.2,
-        "minMs": 7.3,
-        "over16_7": 9,
-        "over33_3": 6,
-        "over50": 5,
-        "avgFps": 60.177,
-        "longestUnder30FpsMs": 1625
+        "frames": 107,
+        "durationMs": 1940.9,
+        "meanMs": 18.139,
+        "p50Ms": 8.3,
+        "p95Ms": 16.7,
+        "p99Ms": 75.4,
+        "maxMs": 916.6,
+        "minMs": 7.6,
+        "over16_7": 6,
+        "over33_3": 3,
+        "over50": 2,
+        "avgFps": 55.129,
+        "longestUnder30FpsMs": 916.6
       },
       "loops": 4,
-      "heapMb": 348.3,
+      "heapMb": 352.1,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
@@ -1607,11 +1623,11 @@
       },
       "provided": {
         "renderer": {
-          "drawCalls": 348,
-          "triangles": 2104772,
-          "geometries": 230,
+          "drawCalls": 366,
+          "triangles": 2131031,
+          "geometries": 236,
           "textures": 83,
-          "cpuRenderMs": 4.399999976158142,
+          "cpuRenderMs": 4.5,
           "engine": "three r187 webgpu",
           "pixels": [
             1920,
@@ -1637,6 +1653,8 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning"
           ],
           "modelFailures": [],
@@ -1645,42 +1663,42 @@
       }
     },
     "counters": {
-      "atMs": 64415,
+      "atMs": 62054,
       "frames": {
-        "frames": 2567,
-        "durationMs": 59978.7,
-        "meanMs": 23.365,
-        "p50Ms": 24.8,
-        "p95Ms": 42.1,
-        "p99Ms": 52.3,
-        "maxMs": 141,
-        "minMs": 5.7,
-        "over16_7": 1851,
-        "over33_3": 545,
-        "over50": 35,
-        "avgFps": 42.799,
-        "longestUnder30FpsMs": 319.8
+        "frames": 7182,
+        "durationMs": 59998.9,
+        "meanMs": 8.354,
+        "p50Ms": 8.3,
+        "p95Ms": 9,
+        "p99Ms": 9.3,
+        "maxMs": 100,
+        "minMs": 7.2,
+        "over16_7": 5,
+        "over33_3": 1,
+        "over50": 1,
+        "avgFps": 119.702,
+        "longestUnder30FpsMs": 100
       },
       "loops": 3,
-      "heapMb": 322.8,
+      "heapMb": 329.1,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
       },
       "intervals": 1,
       "workers": 0,
-      "listeners": 77,
+      "listeners": 141,
       "audio": {
         "contexts": 0,
         "nodesMade": 0
       },
       "provided": {
         "renderer": {
-          "drawCalls": 368,
-          "triangles": 2010590,
-          "geometries": 258,
+          "drawCalls": 386,
+          "triangles": 2036849,
+          "geometries": 264,
           "textures": 87,
-          "cpuRenderMs": 5,
+          "cpuRenderMs": 2.399999976158142,
           "engine": "three r187 webgpu",
           "pixels": [
             1920,
@@ -1706,10 +1724,12 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning",
+            "granada/mill",
             "granada/animals/sheep",
             "granada/animals/goat",
-            "granada/mill",
             "granada/animals/horse",
             "granada/animals/ox",
             "granada/animals/donkey",
@@ -1950,8 +1970,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 0,
-        "lod0Hidden": 101,
-        "lod1Visible": 106,
+        "lod0Hidden": 104,
+        "lod1Visible": 109,
         "lod1Hidden": 0
       },
       "shadows": {
@@ -1969,42 +1989,42 @@
     "height": 1080,
     "preset": "high",
     "loaded": {
-      "atMs": 6563,
+      "atMs": 2086,
       "frames": {
-        "frames": 401,
-        "durationMs": 6284.07,
-        "meanMs": 15.671,
-        "p50Ms": 8.4,
-        "p95Ms": 10.6,
-        "p99Ms": 58.4,
-        "maxMs": 2371.5,
-        "minMs": 6.4,
-        "over16_7": 12,
-        "over33_3": 6,
-        "over50": 5,
-        "avgFps": 63.812,
-        "longestUnder30FpsMs": 2479.7
+        "frames": 107,
+        "durationMs": 2041.8,
+        "meanMs": 19.082,
+        "p50Ms": 8.3,
+        "p95Ms": 16.6,
+        "p99Ms": 66.6,
+        "maxMs": 1008.3,
+        "minMs": 7.4,
+        "over16_7": 5,
+        "over33_3": 4,
+        "over50": 2,
+        "avgFps": 52.405,
+        "longestUnder30FpsMs": 1050
       },
-      "loops": 3,
-      "heapMb": 339.8,
+      "loops": 4,
+      "heapMb": 342.3,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
       },
       "intervals": 1,
       "workers": 0,
-      "listeners": 59,
+      "listeners": 72,
       "audio": {
         "contexts": 0,
         "nodesMade": 0
       },
       "provided": {
         "renderer": {
-          "drawCalls": 573,
-          "triangles": 4568623,
-          "geometries": 230,
+          "drawCalls": 598,
+          "triangles": 4601207,
+          "geometries": 236,
           "textures": 87,
-          "cpuRenderMs": 21.399999976158142,
+          "cpuRenderMs": 5.200000047683716,
           "engine": "three r187 webgpu",
           "pixels": [
             1920,
@@ -2030,6 +2050,8 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning"
           ],
           "modelFailures": [],
@@ -2038,42 +2060,42 @@
       }
     },
     "counters": {
-      "atMs": 66872,
+      "atMs": 62180,
       "frames": {
-        "frames": 4674,
-        "durationMs": 60006.3,
-        "meanMs": 12.838,
-        "p50Ms": 8.9,
-        "p95Ms": 25.1,
-        "p99Ms": 50.8,
-        "maxMs": 241.1,
-        "minMs": 2.1,
-        "over16_7": 1147,
-        "over33_3": 137,
-        "over50": 48,
-        "avgFps": 77.892,
-        "longestUnder30FpsMs": 423.8
+        "frames": 7178,
+        "durationMs": 59995.3,
+        "meanMs": 8.358,
+        "p50Ms": 8.3,
+        "p95Ms": 9.1,
+        "p99Ms": 9.3,
+        "maxMs": 108.3,
+        "minMs": 7.2,
+        "over16_7": 6,
+        "over33_3": 1,
+        "over50": 1,
+        "avgFps": 119.643,
+        "longestUnder30FpsMs": 108.3
       },
       "loops": 3,
-      "heapMb": 325.5,
+      "heapMb": 324.9,
       "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
       "contexts": {
         "webgpu": 1
       },
       "intervals": 1,
       "workers": 0,
-      "listeners": 64,
+      "listeners": 77,
       "audio": {
         "contexts": 0,
         "nodesMade": 0
       },
       "provided": {
         "renderer": {
-          "drawCalls": 603,
-          "triangles": 4225435,
-          "geometries": 258,
+          "drawCalls": 628,
+          "triangles": 4258019,
+          "geometries": 264,
           "textures": 91,
-          "cpuRenderMs": 4.699999988079071,
+          "cpuRenderMs": 3.699999988079071,
           "engine": "three r187 webgpu",
           "pixels": [
             1920,
@@ -2099,14 +2121,16 @@
             "granada/palace",
             "granada/catalogue-castle",
             "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
             "granada/sky-spring-morning",
             "granada/mill",
             "granada/animals/sheep",
-            "granada/animals/camel",
             "granada/animals/goat",
             "granada/animals/horse",
             "granada/animals/ox",
             "granada/animals/donkey",
+            "granada/animals/camel",
             "granada/mill-lod1",
             "granada/sky-winter-overcast",
             "granada/sky-summer-midday",
@@ -2343,8 +2367,8 @@
       "lod": {
         "active": true,
         "lod0Visible": 0,
-        "lod0Hidden": 101,
-        "lod1Visible": 106,
+        "lod0Hidden": 104,
+        "lod1Visible": 109,
         "lod1Hidden": 0
       },
       "shadows": {

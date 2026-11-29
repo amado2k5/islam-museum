@@ -16,13 +16,22 @@ const browser = await chromium.launch({ channel: "chrome", headless: false,
   args: ["--mute-audio", "--window-size=1540,1000", "--force-device-scale-factor=1"] });
 const errors: string[] = [], snapshots: unknown[] = [];
 try {
-  const page = await (await browser.newContext({ viewport: { width: 1500, height: 860 }, deviceScaleFactor: 1 })).newPage();
+  const page = await (await browser.newContext({ viewport: { width: 1500, height: 860 }, deviceScaleFactor: 1, reducedMotion: "no-preference" })).newPage();
   page.on("pageerror", e => errors.push(String(e)));
   await page.goto(`${host.base}/granada/?lang=en&fresh=1&seed=7&music=off&q=high&debug=1`);
   await page.waitForFunction(() => Boolean((window as any).__GR__?.ready));
   await page.locator("#brief-start").click();
   await page.waitForFunction(() => (window as any).__GR__.threeD === "on", undefined, { timeout: 180_000 });
   await page.waitForFunction(() => (window as any).__GR__.stage().info().models.includes("granada/catalogue-castle-lod1"), undefined, { timeout: 60_000 });
+  const wheelBefore = await page.evaluate(() => (window as any).__GR__.stage().renderer.worksWheels.map((w: any) => w.rotation.x)) as number[];
+  await page.waitForFunction(before => {
+    const wheels = (window as any).__GR__.stage().renderer.worksWheels;
+    return wheels.length === 2 && wheels.every((w: any, i: number) => Math.abs(w.rotation.x - before[i]) > 0.01);
+  }, wheelBefore, { timeout: 15_000 });
+  const wheelAfter = await page.evaluate(() => (window as any).__GR__.stage().renderer.worksWheels.map((w: any) => w.rotation.x)) as number[];
+  const wheelMotion = { before: wheelBefore, after: wheelAfter,
+    passed: wheelBefore.length === 2 && wheelAfter.length === 2 && wheelAfter.every((angle, i) => Math.abs(angle - wheelBefore[i]) > 0.01) };
+  if (!wheelMotion.passed) throw new Error(`The N3 river wheels must remain independently animated: ${JSON.stringify(wheelMotion)}`);
   await page.locator("#view-photo").click();
   await page.locator("#photo-hide").click();
   const centres = await page.evaluate(() => {
@@ -82,7 +91,7 @@ try {
     if (name === "far" && result.lod.lod1Visible === 0) throw new Error("Far camera did not exercise distance geometry.");
   }
   if (errors.length) throw new Error(errors.join("\n"));
-  const report = { releaseCommit: host.manifest.commit, passed: true, snapshots, errors };
+  const report = { releaseCommit: host.manifest.commit, passed: true, wheelMotion, snapshots, errors };
   writeFileSync(resolve(root, `docs/gaming/evidence/copilot/granada/town-batches-${date}.json`), JSON.stringify(report, null, 2) + "\n");
   console.log(JSON.stringify(report));
 } finally { await browser.close(); host.close(); }
