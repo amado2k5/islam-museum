@@ -36,7 +36,8 @@ export interface AudioPrefs {
   /** 0 to 1. */
   volume: number;
 }
-export const DEFAULT_PREFS: AudioPrefs = { v: 1, music: true, volume: 0.45 };
+// Music starts low in every game (founder, 29 November 2026): 25% on the slider, about 6% of full loudness.
+export const DEFAULT_PREFS: AudioPrefs = { v: 1, music: true, volume: 0.25 };
 
 /** Reads saved preferences. Never throws; anything unreadable gives the defaults. */
 export function readPrefs(raw: string | null): AudioPrefs {
