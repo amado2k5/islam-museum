@@ -25,6 +25,7 @@ import { alhambraGoals, applyAlhambraRoom, keptAfter, newAlhambraRoom, type Alha
 import { AlhambraScene, type AlhambraSceneHost, type AlhambraView } from "../scenes/alhambra";
 import { channelsWords } from "./channels";
 import en from "../../i18n/en.json";
+import { settleFocus, talkClosed, talkOpened } from "./talkfocus";
 
 type Key = Exclude<keyof typeof en, "_meta">;
 export interface AlhambraHost {
@@ -281,12 +282,15 @@ export function alhambraRoom(host: AlhambraHost): AlhambraRoom {
   let typing = 0;
   let shownLine = "";
   function renderTalk(): void {
+    settleFocus(stage);
     const talk = state.talk;
     talkBox.hidden = !talk;
     if (!talk) {
       shownLine = "";
+      talkClosed(talkBox, thingList, stage);
       return;
     }
+    talkOpened(talkBox);
     const line = lineOf(AHR_SCRIPTS, talk);
     const id = `${talk.script}/${talk.node}/${talk.line}`;
     const text = t(line.key as Key);

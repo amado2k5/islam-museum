@@ -22,6 +22,7 @@ import { applyIdrisiRoom, idrisiGoals, keptAfter, newIdrisiRoom, type IdrisiComm
 import { IdrisiScene, type IdrisiSceneHost, type IdrisiView } from "../scenes/idrisi";
 import { edgesTable, seamsText } from "./sheets";
 import en from "../../i18n/en.json";
+import { settleFocus, talkClosed, talkOpened } from "./talkfocus";
 
 type Key = Exclude<keyof typeof en, "_meta">;
 export interface IdrisiHost {
@@ -279,12 +280,15 @@ export function idrisiRoom(host: IdrisiHost): IdrisiRoom {
   let typing = 0;
   let shownLine = "";
   function renderTalk(): void {
+    settleFocus(stage);
     const talk = state.talk;
     talkBox.hidden = !talk;
     if (!talk) {
       shownLine = "";
+      talkClosed(talkBox, thingList, stage);
       return;
     }
+    talkOpened(talkBox);
     const line = lineOf(ISR_SCRIPTS, talk);
     const id = `${talk.script}/${talk.node}/${talk.line}`;
     const text = t(line.key as Key);

@@ -1,0 +1,274 @@
+{
+ "ran": [
+  "2026-11-29T01:18:12.536Z",
+  "2026-11-29T01:18:19.227Z"
+ ],
+ "machine": "darwin arm64",
+ "host": "tools/local-host.ts over dist/release (build:release:media), this machine only",
+ "runs": 28,
+ "problems": [],
+ "axe": {
+  "findings": 0,
+  "tags": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21aa",
+   "wcag22aa"
+  ]
+ },
+ "actions": 13972,
+ "detail": [
+  {
+   "tag": "ar 1440x900 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 269
+  },
+  {
+   "tag": "en 1440x900 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 264
+  },
+  {
+   "tag": "ur 1440x900 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 259
+  },
+  {
+   "tag": "fr 1440x900 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 253
+  },
+  {
+   "tag": "es 1440x900 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 253
+  },
+  {
+   "tag": "tr 1440x900 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 257
+  },
+  {
+   "tag": "id 1440x900 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 257
+  },
+  {
+   "tag": "ar 1280x800 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 256
+  },
+  {
+   "tag": "en 1280x800 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 257
+  },
+  {
+   "tag": "ur 1280x800 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 253
+  },
+  {
+   "tag": "fr 1280x800 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 259
+  },
+  {
+   "tag": "es 1280x800 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 313
+  },
+  {
+   "tag": "tr 1280x800 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 320
+  },
+  {
+   "tag": "id 1280x800 light",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 330
+  },
+  {
+   "tag": "ar 1440x900 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 265
+  },
+  {
+   "tag": "en 1440x900 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 260
+  },
+  {
+   "tag": "ur 1440x900 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 258
+  },
+  {
+   "tag": "fr 1440x900 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 253
+  },
+  {
+   "tag": "es 1440x900 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 253
+  },
+  {
+   "tag": "tr 1440x900 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 258
+  },
+  {
+   "tag": "id 1440x900 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 257
+  },
+  {
+   "tag": "ar 1280x800 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 257
+  },
+  {
+   "tag": "en 1280x800 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 258
+  },
+  {
+   "tag": "ur 1280x800 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 254
+  },
+  {
+   "tag": "fr 1280x800 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 259
+  },
+  {
+   "tag": "es 1280x800 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 312
+  },
+  {
+   "tag": "tr 1280x800 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 316
+  },
+  {
+   "tag": "id 1280x800 dark",
+   "rooms": 13,
+   "actions": 499,
+   "contrast": 6.25,
+   "focusOnBody": 0,
+   "reloads": 12,
+   "seconds": 328
+  }
+ ]
+}

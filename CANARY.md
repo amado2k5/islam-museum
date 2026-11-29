@@ -15,6 +15,14 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Hudhud: The Atlas of Wonders is released as Chapter 1, the thirteen rooms that exist (13 of the 50 quests planned).** The founder asked for it on 28 November 2026. The game now calls itself "Chapter 1" in all seven languages, and the museum's games page names its first chapter among the finished games.
+  - **Keyboard fixes:** a keyboard player is no longer left on the page body when a conversation ends, when a room's list is drawn again, or when a room is solved. Focus goes back to the control that started it, or else to the door. The music volume slider is now at least 24 pixels tall.
+  - **How it was checked:** 28 whole journeys through all thirteen rooms were played with the keyboard alone on this machine's local host, in all seven languages, at two screen sizes, in light and dark. After every action the check looked at focus, contrast, target size, sideways scroll and console errors. After every room it reloaded the page to test the save, and it ran axe on each room. The release smoke check now expects no prototype label on a released game.
+  - **Not yet done:**
+    - no child has played it;
+    - no native reader has checked its languages;
+    - its history is still pending review (58 entries);
+    - it has not been tried on real devices beyond the development Mac.
 - **The Atlas is released, desktop only, as the founder ruled.** It is the daily game of five "where did this happen?" rounds on a globe, plus practice; its image rounds are not in it yet.
   - **A keyboard player keeps their place:** after "Next round", focus now goes to the globe for the next pin, where it used to fall to the page.
   - **Labels:** the prototype label is gone, and the museum's games page now names the Atlas among the finished games, in all seven languages.
