@@ -34,6 +34,10 @@ ASSETS = [
     # borrowed textures as the castle kit.
     {"id": "granada/catalogue-works", "game": "granada", "title": "The works kit: granary, threshing floor, oil press, noria, watermill, kiln, silk workshop, warehouse, carpenter's yard, beehives", "script": "blender/granada_works.py", "folder": "granada/ns", "entry": "catalogue-works.gltf", "kit": "catalogue-works.kit.json"},
     {"id": "granada/catalogue-works-lod1", "game": "granada", "title": "The works kit, lighter for the distance", "script": "blender/granada_lods.py", "folder": "granada/ns", "entry": "catalogue-works-lod1.gltf", "own_sources": True, "also": ["blender/granada_works.py"]},
+    # The culture catalogue: the town mosque, madrasa, bathhouse and library, the market hall and the gardens,
+    # same folder and borrowed textures as the castle and works kits.
+    {"id": "granada/catalogue-culture", "game": "granada", "title": "The culture kit: town mosque, madrasa, bathhouse, library, market hall, garden with pool, fountain court, orange court, pavilion, terraced garden", "script": "blender/granada_culture.py", "folder": "granada/ns", "entry": "catalogue-culture.gltf", "kit": "catalogue-culture.kit.json"},
+    {"id": "granada/catalogue-culture-lod1", "game": "granada", "title": "The culture kit, lighter for the distance", "script": "blender/granada_lods.py", "folder": "granada/ns", "entry": "catalogue-culture-lod1.gltf", "own_sources": True, "also": ["blender/granada_culture.py"]},
     # The palace the game shows: the lighter making of the palace written as its own script, in a folder of its own
     # that borrows the first set's textures (art/derive_palace.py copies it there from the export).
     {"id": "granada/palace", "game": "granada", "title": "The palace on the hill, written as its own script (its lighter making)", "script": "blender/granada_palace_c.py", "folder": "granada/p1", "entry": "palace.gltf", "also": ["blender/author.py", "derive_palace.py"]},
