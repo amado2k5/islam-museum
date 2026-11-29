@@ -131,6 +131,27 @@ IMAGES = [
         "files": ["golden-age/far-land-palms-and-fields-2172x724.webp"],
         "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The painting's prompt and checksum: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/terrain/far-land-palms-and-fields-2172x724.png); the conversion to webp is this machine's",
     },
+    {
+        "id": "golden-age/surfaces",
+        "game": "golden-age",
+        "title": "The district's painted surfaces: brick, plaster, ashlar, paving, earth, field, grass, three waters and the two glazes, kept at 1254px webp",
+        "script": "make_ga_textures.py",
+        "files": [
+            "golden-age/surface-brick-1254x1254.webp",
+            "golden-age/surface-plaster-1254x1254.webp",
+            "golden-age/surface-ashlar-1254x1254.webp",
+            "golden-age/surface-paving-1254x1254.webp",
+            "golden-age/surface-earth-1254x1254.webp",
+            "golden-age/surface-field-1254x1254.webp",
+            "golden-age/surface-grass-1254x1254.webp",
+            "golden-age/surface-canal-water-1254x1254.webp",
+            "golden-age/surface-silted-canal-water-1254x1254.webp",
+            "golden-age/surface-river-water-1254x1254.webp",
+            "golden-age/surface-turquoise-glaze-1254x1254.webp",
+            "golden-age/surface-cobalt-glaze-1254x1254.webp",
+        ],
+        "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The paintings' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/textures/*-1254x1254.png); the conversion to webp is this machine's",
+    },
 ]
 SOURCES = HERE / "sources.json"
 

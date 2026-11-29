@@ -132,6 +132,8 @@ export class BoardRenderer {
   private skyWanted: string | null = null;
   private skyFailed = false;
   private farLand: THREE.Mesh | null = null;
+  /** Rebuilds a water material's colour node once its painted textures are had; registered in makeWater. */
+  private readonly waterRepaint = new Map<SceneMaterialId, (paint: { river?: THREE.Texture; canal?: THREE.Texture; silt?: THREE.Texture }) => void>();
   private sun!: THREE.DirectionalLight;
   private hemi!: THREE.HemisphereLight;
   private season = -1;
@@ -305,6 +307,7 @@ export class BoardRenderer {
       this.disposables.push(m);
     }
     this.waterMaterial = this.materials.get("canalwater")!;
+    void this.loadSurfaces();
 
     // ---- Things drawn many times ----
     const propRng = new Rng(options.seed);
@@ -450,6 +453,20 @@ export class BoardRenderer {
     const clear = mix(deep, shallow, n3.r.sub(0.5).mul(4).add(blended.b.sub(0.55).mul(2.2)).clamp(0, 1));
     // Silt shows: a canal that needs clearing runs brown.
     m.colorNode = canal ? mix(clear, vec3(0.2, 0.13, 0.055), this.silt.mul(0.85)) : clear;
+    // The painted water joins when its files arrive: the colour node is rebuilt then, the waves, the depth
+    // shading and the silt rule unchanged. The gains return each painting's mean luminance to one, so the
+    // paintings add hue and detail without darkening or bleaching the water.
+    this.waterRepaint.set(spec.id, (paint) => {
+      const sample = (tex: THREE.Texture, tile: number, gain: number) => texture(tex, positionWorld.xz.div(tile)).rgb.mul(gain);
+      if (canal) {
+        if (!paint.canal || !paint.silt) return;
+        m.colorNode = mix(clear.mul(sample(paint.canal, 12, 10.7)), clear.mul(sample(paint.silt, 12, 15)), this.silt.mul(0.85));
+      } else {
+        if (!paint.river) return;
+        m.colorNode = clear.mul(sample(paint.river, 24, 8.5));
+      }
+      m.needsUpdate = true;
+    });
     m.ior = 1.33;
     // The sky is in the water: the scene's prefiltered environment answers at grazing angles, as in Granada,
     // where the same making measured well. Flat calm water would mirror it whole; the wave trains break it up.
@@ -546,6 +563,68 @@ export class BoardRenderer {
     } catch (e) {
       this.modelFailures.push(`golden-age/far-land: ${e instanceof Error ? e.message : String(e)}`);
     }
+  }
+
+  /**
+   * The district's painted surfaces. Each kind's file replaces its generated map at the same world scale — the
+   * texture repeats every tileMeters metres and mirrors at its edges, so the paintings have no seam. The two
+   * glazes dress domes and trims only; the three waters tint the canal and river colour nodes. The files are
+   * media beside the models like the skies; without them the generated surfaces stand and nothing complains
+   * beyond the requests themselves.
+   */
+  private async loadSurfaces(): Promise<void> {
+    if (!MODELS_AVAILABLE) return;
+    // kind → [file, tileMeters]; the tile metres are the generated textures' own, so painted and made surfaces
+    // cover the same ground. The glazes keep to domes and trims: glaze is the dome shells, startile the trims.
+    const SURFACES: Array<[TextureKind, string, number]> = [
+      ["plaster", "surface-plaster-1254x1254.webp", 4],
+      ["brick", "surface-brick-1254x1254.webp", 1.5],
+      ["ashlar", "surface-ashlar-1254x1254.webp", 2.4],
+      ["paving", "surface-paving-1254x1254.webp", 4],
+      ["earth", "surface-earth-1254x1254.webp", 6],
+      ["field", "surface-field-1254x1254.webp", 12],
+      ["grass", "surface-grass-1254x1254.webp", 8],
+      ["glaze", "surface-turquoise-glaze-1254x1254.webp", 2],
+      ["startile", "surface-cobalt-glaze-1254x1254.webp", 3.2],
+    ];
+    const WATERS = { river: "surface-river-water-1254x1254.webp", canal: "surface-canal-water-1254x1254.webp", silt: "surface-silted-canal-water-1254x1254.webp" } as const;
+    const load = async (file: string, tile: number): Promise<THREE.Texture> => {
+      const t = await new THREE.TextureLoader().loadAsync(modelUrl(`golden-age/${file}`));
+      t.colorSpace = THREE.SRGBColorSpace;
+      t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping;
+      t.repeat.set(1 / tile, 1 / tile);
+      t.minFilter = THREE.LinearMipmapLinearFilter;
+      t.magFilter = THREE.LinearFilter;
+      t.anisotropy = 8;
+      t.generateMipmaps = true;
+      t.needsUpdate = true;
+      this.disposables.push(t);
+      return t;
+    };
+    const results = await Promise.allSettled([...SURFACES.map(([k, f, t]) => load(f, t).then((tex) => [k, tex] as const)), ...Object.entries(WATERS).map(([k, f]) => load(f, 1).then((tex) => [k, tex] as const))]);
+    const had = new Map<string, THREE.Texture>();
+    const failures: string[] = [];
+    for (const r of results) {
+      if (r.status === "fulfilled") had.set(r.value[0], r.value[1]);
+      else failures.push(r.reason instanceof Error ? r.reason.message : String(r.reason));
+    }
+    if (failures.length) this.modelFailures.push(`golden-age/surfaces: ${failures.length} file(s) did not arrive`);
+    // The made surfaces keep their ground wherever a painting did not.
+    const painted = new Map<TextureKind, THREE.Texture>();
+    for (const [kind] of SURFACES) {
+      const tex = had.get(kind);
+      if (tex) painted.set(kind, tex);
+    }
+    for (const spec of MATERIALS) {
+      const tex = spec.texture ? painted.get(spec.texture) : undefined;
+      const m = this.materials.get(spec.id) as THREE.MeshStandardMaterial | undefined;
+      if (tex && m && "map" in m) {
+        m.map = tex;
+        m.needsUpdate = true;
+      }
+    }
+    const paint = { river: had.get("river"), canal: had.get("canal"), silt: had.get("silt") };
+    for (const repaint of this.waterRepaint.values()) repaint(paint);
   }
 
   /** Light, sky and haze for a season of the year. */

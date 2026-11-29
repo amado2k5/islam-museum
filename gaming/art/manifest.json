@@ -2971,6 +2971,87 @@
    ]
   },
   {
+   "id": "golden-age/surfaces",
+   "game": "golden-age",
+   "title": "The district's painted surfaces: brick, plaster, ashlar, paving, earth, field, grass, three waters and the two glazes, kept at 1254px webp",
+   "madeBy": "AI image (built-in image_gen), painted to the museum's brief; draft, pending the founder's look. The paintings' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (golden-age/textures/*-1254x1254.png); the conversion to webp is this machine's",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/make_ga_textures.py",
+     "sha256": "a4510136cffced6b9c34c5558a37620d9174b3290f6b31506a7550f2b4c06c1d"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 6148146,
+   "files": [
+    {
+     "path": "golden-age/surface-brick-1254x1254.webp",
+     "bytes": 582404,
+     "sha256": "0baf722dc1efa75ab66c0e0ef3a06fd17f5d51a54ddf99ee91e4479ec7f0a413"
+    },
+    {
+     "path": "golden-age/surface-plaster-1254x1254.webp",
+     "bytes": 572424,
+     "sha256": "a2aeed917d52641d415b25714e23954f22cf4e638ec75d3e1db860ae560da9b9"
+    },
+    {
+     "path": "golden-age/surface-ashlar-1254x1254.webp",
+     "bytes": 668696,
+     "sha256": "f7021f1365472c90b6a51864a23e1cac32fe9b36bd913688d89f371205149d0f"
+    },
+    {
+     "path": "golden-age/surface-paving-1254x1254.webp",
+     "bytes": 605736,
+     "sha256": "f7d7b0ecbee8fbf6bdfc6ccc66c5271e09de367d4cc11cc6e37c23f1e349bbab"
+    },
+    {
+     "path": "golden-age/surface-earth-1254x1254.webp",
+     "bytes": 772136,
+     "sha256": "ecd5a2937d3164a8fe23fd179f45d613a1ab9d8db5a3759b6308dc95035d812e"
+    },
+    {
+     "path": "golden-age/surface-field-1254x1254.webp",
+     "bytes": 706324,
+     "sha256": "4ecf5bbf481c5cdfd27e04c71d716b96f34fd3bf3493f67fe20d70b32671fbb1"
+    },
+    {
+     "path": "golden-age/surface-grass-1254x1254.webp",
+     "bytes": 790416,
+     "sha256": "df49bae844f5cce0db5c87860383392fde94977df9ae78c5041e20f277a8199a"
+    },
+    {
+     "path": "golden-age/surface-canal-water-1254x1254.webp",
+     "bytes": 130570,
+     "sha256": "9a6e4c91c043218edb96dac183029329b0dda759b486c1669fd589352fdb675c"
+    },
+    {
+     "path": "golden-age/surface-silted-canal-water-1254x1254.webp",
+     "bytes": 89430,
+     "sha256": "91516568a96a398e4c62b62939aa2909afefd7c114ca554df542186305fbc168"
+    },
+    {
+     "path": "golden-age/surface-river-water-1254x1254.webp",
+     "bytes": 476440,
+     "sha256": "63f56842ac5c4a12cefa346559e37318ef9bdba9d1758bf97e146212714f3dff"
+    },
+    {
+     "path": "golden-age/surface-turquoise-glaze-1254x1254.webp",
+     "bytes": 364306,
+     "sha256": "2cc8e6ec544be8d21f03756fce8382775eb2b25a5aae2bb5a89b128fd8931d92"
+    },
+    {
+     "path": "golden-age/surface-cobalt-glaze-1254x1254.webp",
+     "bytes": 389264,
+     "sha256": "2bdcabba1e5bba436e5d121633c6822fd4f81caa4e40b7425afb8cebcf32cc54"
+    }
+   ]
+  },
+  {
    "id": "lamp/paintings",
    "game": "lamp",
    "title": "The Lamp of the Ages' paintings: title, five city scenes with two close-ups each, the brass lamp, its glow and six frames of smoke, and eight items, scaled to webp",
