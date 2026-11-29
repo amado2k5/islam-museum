@@ -35,6 +35,8 @@ open a new block on top with the new version and today's date.
 
   56 whole games for each, played with the art in place on this machine's local host, with no problem. The 15 files (290 KB) are recorded as `daily/decorations` and staged for the founder's media upload.
 
+- **The gift shop has its own address now: shop.islam.museum.** The museum's gift shop moved from its islam-museum.myshopify.com address to shop.islam.museum, and every shop link on the site now points at the new address (the old address redirects to it). The landing page's gift-shop carousel also renames its first card to match the collection's new name in the shop itself, "Oud, Miswak, Pantry & Islamic Heritage" (Arabic: «العود والمسواك والمؤن والتراث الإسلامي»); the card's name in the site's other five languages keeps its existing translation until those are refreshed. The shop itself — its collections, its seven languages and its checkout — is unchanged; this change only points the museum's own pages at the shop's permanent home.
+
 ### Tests
 - Granada: added Copilot north-star art intake, gap tracking, regression-matrix, string-audit and performance-guard tools for local Chrome verification; performance baselines cover 1280×800 and 1920×1080 at low, medium and high presets.
 - Granada follow-up: fixed the GR-11 season matrix to derive seasons from the simulation day and rerun a fresh valley; the 29 November art intake and north-star gap reruns are recorded.
