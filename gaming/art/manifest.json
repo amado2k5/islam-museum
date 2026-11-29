@@ -6163,6 +6163,51 @@
    ]
   },
   {
+   "id": "hudhud/cast/cat",
+   "game": "hudhud",
+   "title": "The library cat: every painted pose on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any animal, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/cat/*). Normalised and packed on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/hudhud/cast.py",
+     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
+    },
+    {
+     "path": "art/hudhud/pack.ts",
+     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 2116798,
+   "files": [
+    {
+     "path": "hudhud/cast/cat.webp",
+     "bytes": 2105124,
+     "sha256": "c4031d87fe3bf2c774d9250759ad5cef25d29dd5f72026d7890f162e7d0b2a35"
+    },
+    {
+     "path": "hudhud/cast/cat.json",
+     "bytes": 3411,
+     "sha256": "2ca1035f4bfc457edb8dc933e39a221474d602969de235231462fc1fd6bc9643"
+    },
+    {
+     "path": "hudhud/cast/cat.manifest.json",
+     "bytes": 7987,
+     "sha256": "59d094436f27a3fa9182a190b5bedf83e980249c3dcdd7f383bc00b4e6637771"
+    },
+    {
+     "path": "hudhud/cast/cat.feet.json",
+     "bytes": 276,
+     "sha256": "607e98c6e8594b20a76d5d31663fa456c363a69b9347951f923336faefd96b16"
+    }
+   ]
+  },
+  {
    "id": "hudhud/cast/storykeeper-c",
    "game": "hudhud",
    "title": "Storykeeper C: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
