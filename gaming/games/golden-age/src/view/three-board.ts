@@ -18,7 +18,7 @@ import { CART_OX_JOINTS, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMe
 import { CAMERA_FOV, eyeOf, groundPoint, viewPoint, type CameraPose } from "./camera";
 import { BOARD, CHANNEL_HALF, PLOT, RIVER_LEVEL, plotCentre } from "./layout";
 import { AUTHORED_TYPES, extractBuilding, setAuthoredBuilding } from "./buildings";
-import { MODELS_AVAILABLE, disposeModel, loadModel } from "./models";
+import { MODELS_AVAILABLE, disposeModel, loadModel, modelUrl } from "./models";
 
 export type Quality = "low" | "high";
 export interface BoardRendererOptions {
@@ -124,6 +124,14 @@ export class BoardRenderer {
   private readonly disposables: Array<{ dispose(): void }> = [];
   private sky!: THREE.Mesh;
   private skies: THREE.BufferGeometry[] = [];
+  /** The painted sky dome and the season painting it wears, once fetched. */
+  private skyDome: THREE.Mesh | null = null;
+  private skyPaint: THREE.MeshBasicMaterial | null = null;
+  private readonly skyTex = new Map<string, THREE.Texture>();
+  private readonly skyLoading = new Set<string>();
+  private skyWanted: string | null = null;
+  private skyFailed = false;
+  private farLand: THREE.Mesh | null = null;
   private sun!: THREE.DirectionalLight;
   private hemi!: THREE.HemisphereLight;
   private season = -1;
@@ -250,6 +258,26 @@ export class BoardRenderer {
     scene.add(this.sky);
     scene.environment = environment.texture;
     scene.environmentIntensity = 0.55;
+
+    // ---- The painted sky: a dome that follows the camera, shown in place of the vertex-colour dome while its
+    // painting is had. The paintings are media beside the models, AI-made to the museum's brief (draft, pending the
+    // founder's look). Until the one a season asks for has arrived the made sky stays; once it has, the dome takes
+    // over. The lights and the environment keep the season's own values throughout — only the backdrop changes.
+    if (MODELS_AVAILABLE) {
+      const domeGeo = new THREE.SphereGeometry(3000, 48, 24);
+      const domeMat = new THREE.MeshBasicMaterial({ side: THREE.BackSide, fog: false, depthWrite: false, toneMapped: true });
+      const dome = new THREE.Mesh(domeGeo, domeMat);
+      dome.frustumCulled = false;
+      dome.renderOrder = -10;
+      dome.visible = false;
+      scene.add(dome);
+      this.skyDome = dome;
+      this.skyPaint = domeMat;
+      this.disposables.push(domeGeo, domeMat);
+      // The far land: the painted strip of palms, fields and desert hills on a ring round the city, its alpha
+      // taking the sky above the horizon. Media beside the models like the skies; the city stands without it.
+      void this.loadFarLand();
+    }
 
     // ---- Materials ----
     const maps = new Map<TextureKind, { map: THREE.DataTexture; normal: THREE.DataTexture }>();
@@ -429,6 +457,97 @@ export class BoardRenderer {
     return m;
   }
 
+  /** Which painting the sky should wear: the season's own, in the order SEASON_LIGHT lists them. */
+  private skyKey(): string | null {
+    if (!this.skyDome || this.skyFailed) return null;
+    return ["spring-clear", "summer-hazy", "autumn-evening", "winter-grey"][this.season] ?? "spring-clear";
+  }
+
+  /** Shows the wanted painting once it is had; the made sky stands in until then, and for good if it fails. */
+  private applySky(): void {
+    const key = this.skyKey();
+    this.skyWanted = key;
+    if (key === null) {
+      if (this.skyDome) this.skyDome.visible = false;
+      this.sky.visible = true;
+      return;
+    }
+    const t = this.skyTex.get(key);
+    if (t && this.skyPaint && this.skyDome) {
+      if (this.skyPaint.map !== t) {
+        this.skyPaint.map = t;
+        this.skyPaint.needsUpdate = true;
+      }
+      this.skyDome.visible = true;
+      this.sky.visible = false;
+      return;
+    }
+    if (!this.skyLoading.has(key)) {
+      this.skyLoading.add(key);
+      void this.loadSky(key).finally(() => this.skyLoading.delete(key));
+    }
+  }
+
+  private async loadSky(key: string): Promise<void> {
+    try {
+      const t = await new THREE.TextureLoader().loadAsync(modelUrl(`golden-age/sky-${key}-1774x887.webp`));
+      t.colorSpace = THREE.SRGBColorSpace;
+      t.wrapS = THREE.RepeatWrapping;
+      t.wrapT = THREE.ClampToEdgeWrapping;
+      t.minFilter = THREE.LinearMipmapLinearFilter;
+      t.magFilter = THREE.LinearFilter;
+      t.anisotropy = 4;
+      t.needsUpdate = true;
+      this.disposables.push(t);
+      this.skyTex.set(key, t);
+      // A painting that arrives after the season has moved on is kept for when its season comes back.
+      if (this.skyWanted === key) this.applySky();
+    } catch (e) {
+      this.skyFailed = true;
+      this.modelFailures.push(`golden-age/painted-skies: ${e instanceof Error ? e.message : String(e)}`);
+      if (this.skyDome) this.skyDome.visible = false;
+      this.sky.visible = true;
+    }
+  }
+
+  /**
+   * The painted far land on a ring round the city: palms, irrigated fields and desert hills fading into the
+   * distance. The strip's alpha is open above its horizon, so the band samples only the painting's lower part —
+   * the terrain — and the sky dome shows through over it. Unlit and unfogged, as the painting carries its own
+   * atmospheric distance; without the file nothing is added and nothing complains beyond the one request.
+   */
+  private async loadFarLand(): Promise<void> {
+    try {
+      const t = await new THREE.TextureLoader().loadAsync(modelUrl("golden-age/far-land-palms-and-fields-2172x724.webp"));
+      t.colorSpace = THREE.SRGBColorSpace;
+      // The strip is not seamless as delivered, so its edges are mirrored rather than repeated.
+      t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping;
+      // Only the painting's lower two fifths — the terrain and the haze of its horizon — is mapped on the band;
+      // above it the image is transparent and the sky dome answers.
+      t.repeat.set(2, 0.42);
+      t.offset.set(0, 0);
+      t.minFilter = THREE.LinearMipmapLinearFilter;
+      t.magFilter = THREE.LinearFilter;
+      t.anisotropy = 4;
+      t.needsUpdate = true;
+      this.disposables.push(t);
+      // A ring at 620 m: clear of the board and the river, inside the camera's far plane. Its foot stands below
+      // the ground so no gap shows between the city's edge and the hills.
+      const R = 620;
+      const H = 210;
+      const g = new THREE.CylinderGeometry(R, R, H, 64, 1, true);
+      const m = new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, side: THREE.BackSide, fog: false, toneMapped: true });
+      const ring = new THREE.Mesh(g, m);
+      ring.position.set(0, H / 2 - 30, -132);
+      ring.frustumCulled = false;
+      this.scene.add(ring);
+      this.farLand = ring;
+      this.disposables.push(g, m);
+    } catch (e) {
+      this.modelFailures.push(`golden-age/far-land: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  }
+
   /** Light, sky and haze for a season of the year. */
   setSeason(soy: number): void {
     if (soy === this.season) return;
@@ -446,6 +565,7 @@ export class BoardRenderer {
     fog.color = color(atm.fogColor);
     fog.density = atm.fogDensity;
     this.sky.geometry = this.skies[soy] ?? this.skies[0]!;
+    this.applySky();
     for (const id of ["litwindow", "lantern"] as const) {
       const m = this.materials.get(id) as THREE.MeshStandardMaterial | undefined;
       if (m) m.emissiveIntensity = atm.emissive * 3.2;
@@ -737,6 +857,7 @@ export class BoardRenderer {
     this.camera.position.set(x, y, z);
     this.camera.lookAt(pose.tx, 0, pose.tz);
     this.sky.position.copy(this.camera.position);
+    if (this.skyDome) this.skyDome.position.copy(this.camera.position);
   }
 
   /** The ground point under a place in the window (CSS pixels), or null above the horizon. */
@@ -888,7 +1009,7 @@ export class BoardRenderer {
    * aggregates one plot's chunks: `boundingBox` covers every chunk and prop, `baseHeight` is the lowest
    * vertex of the non-ground materials (earth, paving, grass, canal and river water are the ground itself).
    */
-  debug(): { plots: Array<{ name: string; type: string | null; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; meshBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; grounded: boolean; groundY: number; groundMin: number; props: PropInstance[] }>; shadows: { enabled: boolean; mapSize: [number, number] | null } } | null {
+  debug(): { plots: Array<{ name: string; type: string | null; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; meshBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; grounded: boolean; groundY: number; groundMin: number; props: PropInstance[] }>; shadows: { enabled: boolean; mapSize: [number, number] | null }; backdrop: { skyDome: boolean; skyPainted: boolean; wanted: string | null; farLand: { visible: boolean; inScene: boolean; children: number } | null } } | null {
     const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
     if (!isLocal || !new URLSearchParams(location.search).has("debug")) return null;
     const GROUND = new Set<SceneMaterialId>(["earth", "paving", "grass", "canalwater", "water"]);
@@ -950,7 +1071,7 @@ export class BoardRenderer {
       const boxMax = max[0] === -Infinity ? ([cx, 0, cz] as [number, number, number]) : max;
       plots.push({ name: `plot-${p}`, type: g.type ?? null, position: [cx, 0, cz], boundingBox: { min: boxMin, max: boxMax }, meshBox: empty ? { min: [cx, 0, cz], max: [cx, 0, cz] } : { min: mMin, max: mMax }, baseHeight: base === Infinity ? 0 : base, grounded, groundY: 0, groundMin: groundMin === Infinity ? 0 : groundMin, props: g.props });
     }
-    return { plots, shadows: { enabled: this.renderer.shadowMap.enabled, mapSize: [this.sun.shadow.mapSize.x, this.sun.shadow.mapSize.y] } };
+    return { plots, shadows: { enabled: this.renderer.shadowMap.enabled, mapSize: [this.sun.shadow.mapSize.x, this.sun.shadow.mapSize.y] }, backdrop: { skyDome: this.skyDome?.visible ?? false, skyPainted: this.skyDome ? !this.sky.visible : false, wanted: this.skyWanted, farLand: this.farLand ? { visible: this.farLand.visible, inScene: this.scene.children.includes(this.farLand), children: this.scene.children.length } : null } };
   }
 
   dispose(): void {
