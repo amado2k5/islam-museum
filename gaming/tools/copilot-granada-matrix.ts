@@ -75,9 +75,13 @@ for (const lang of ["en", "ar"]) {
   await page.screenshot({ path: resolve(out, `gr09-${lang}.png`) });
 
   r = await elapsed(async () => {
+    await page.goto(`${served.base}/games/granada/index.html?lang=${lang}&seed=7&music=off&fresh=1&view=plan&no3d=1`);
+    await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
+    await page.locator("#brief-start").click();
     const seasons = new Set<number>();
-    for (let i = 0; i < 4; i++) {
-      seasons.add(await page.evaluate("window.__GR__.state().season"));
+    for (let i = 0; i < 4 && !(await page.evaluate("Boolean(window.__GR__.state().outcome)")); i++) {
+      const day = await page.evaluate("window.__GR__.state().day") as number;
+      seasons.add(Math.floor(((day - 1) % 120) / 30));
       await page.evaluate("window.__GR__.days(30)");
     }
     return seasons.size === 4;

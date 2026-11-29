@@ -21,7 +21,17 @@ const run = (cmd: string, args: string[]) => {
   if (r.status !== 0) throw new Error(`${cmd} ${args.join(" ")}: ${r.stderr || r.stdout}`);
 };
 const inspect = (path: string) => {
-  const code = `import sys,hashlib,io,json\\nfrom PIL import Image\\np=sys.argv[1]\\nim=Image.open(p).convert("RGBA\")\\nw,h=im.size\\na=im.getchannel("A\")\\npix=list(a.getdata())\\nopaque=[(x,y) for y in range(h) for x in range(w) if pix[y*w+x]>0]\\nprint(json.dumps({"width":w,"height":h,"alpha":bool(opaque and len(opaque)<w*h),"transparent":len(opaque)<w*h,"corners":[a.getpixel((0,0)),a.getpixel((w-1,0)),a.getpixel((0,h-1)),a.getpixel((w-1,h-1))],"bbox":None if not opaque else (min(x for x,y in opaque),min(y for x,y in opaque),max(x for x,y in opaque),max(y for x,y in opaque))}))`;
+  const code = [
+    "import sys,json",
+    "from PIL import Image",
+    "p=sys.argv[1]",
+    'im=Image.open(p).convert("RGBA")',
+    "w,h=im.size",
+    'a=im.getchannel("A")',
+    "pix=list(a.getdata())",
+    "opaque=[(x,y) for y in range(h) for x in range(w) if pix[y*w+x]>0]",
+    'print(json.dumps({"width":w,"height":h,"alpha":bool(opaque and len(opaque)<w*h),"transparent":len(opaque)<w*h,"corners":[a.getpixel((0,0)),a.getpixel((w-1,0)),a.getpixel((0,h-1)),a.getpixel((w-1,h-1))],"bbox":None if not opaque else (min(x for x,y in opaque),min(y for x,y in opaque),max(x for x,y in opaque),max(y for x,y in opaque))}))',
+  ].join("\n");
   const r = spawnSync("python3", ["-c", code, path], { encoding: "utf8" });
   if (r.status !== 0) throw new Error(`Pillow inspection failed for ${path}: ${r.stderr}`);
   return JSON.parse(r.stdout) as { width: number; height: number; alpha: boolean; transparent: boolean; corners: number[]; bbox: number[] | null };
@@ -32,6 +42,7 @@ const groups = new Set(["GR-A", "GR-B", "GR-C", "GR-D", "GR-E", "GR-F", "GR-G"])
 const selected = entries.filter((e) => e.path.startsWith("granada/") && e.group && groups.has(String(e.group)));
 const results: Result[] = [];
 const draftAssets: unknown[] = [];
+const draftByGroup = new Map<string, { id: string; title: string; files: unknown[] }>();
 
 for (const e of selected) {
   const source = join(ART_ROOT, e.path);
@@ -76,14 +87,39 @@ for (const e of selected) {
         const digest = createHash("sha256").update(readFileSync(destination)).digest("hex");
         files.push({ path: `granada/ns-ui/${relative(WEB_ROOT, destination).replace(/\\\\/g, "/")}`, bytes: statSync(destination).size, sha256: digest });
       }
-      draftAssets.push({ id: `granada/${String(e.group).toLowerCase()}`, title: basename(rel), files });
+      const groupKey = String(e.group);
+      const existing = draftByGroup.get(groupKey);
+      if (existing) existing.files.push(...files);
+      else draftByGroup.set(groupKey, { id: `granada/ns-ui-${groupKey.toLowerCase()}`, title: `Granada north-star ${groupKey}`, files });
     }
   }
   results.push({ path: e.path, ok: faults.length === 0, faults });
 }
 
 // Simple contact sheets for each icon group; both sizes and both backgrounds.
-const PythonSheet = `import sys,os\\nfrom PIL import Image,ImageDraw\\nroot,group,out,files=sys.argv[1],sys.argv[2],sys.argv[3],sys.argv[4:]\\nicons=[]\\nfor p in files:\\n im=Image.open(p).convert("RGBA")\\n icons.append((p,im))\\nfor bg_name,bg in [('dark',(29,43,42,255)),('cream',(239,230,210,255))]:\\n for px in (32,64):\\n  cols=max(1,min(8,len(icons)))\\n  rows=(len(icons)+cols-1)//cols\\n  canvas=(cols*(px+12)+12,rows*(px+24)+12)\\n  sheet=Image.new("RGBA",canvas,bg)\\n  d=ImageDraw.Draw(sheet)\\n  for i,(p,im) in enumerate(icons):\\n   x=12+(i%cols)*(px+12); y=12+(i//cols)*(px+24); r=im.resize((px,px),Image.Resampling.LANCZOS); sheet.alpha_composite(r,(x,y)); d.text((x,y+px+2),os.path.basename(p),(255,255,255,255) if bg_name=='dark' else (29,43,42,255))\\n  dest=os.path.join(out,f"contact-{group}-{bg_name}-{px}.png")\\n  sheet.save(dest,"PNG")`;
+const PythonSheet = [
+  "import sys,os",
+  "from PIL import Image,ImageDraw",
+  "root,group,out,files=sys.argv[1],sys.argv[2],sys.argv[3],sys.argv[4:]",
+  "icons=[]",
+  "for p in files:",
+  " im=Image.open(p).convert('RGBA')",
+  " icons.append((p,im))",
+  "for bg_name,bg in [('dark',(29,43,42,255)),('cream',(239,230,210,255))]:",
+  " for px in (32,64):",
+  "  cols=max(1,min(8,len(icons)))",
+  "  rows=(len(icons)+cols-1)//cols",
+  "  canvas=(cols*(px+12)+12,rows*(px+24)+12)",
+  "  sheet=Image.new('RGBA',canvas,bg)",
+  "  d=ImageDraw.Draw(sheet)",
+  "  for i,(p,im) in enumerate(icons):",
+  "   x=12+(i%cols)*(px+12); y=12+(i//cols)*(px+24)",
+  "   r=im.resize((px,px),Image.Resampling.LANCZOS)",
+  "   sheet.alpha_composite(r,(x,y))",
+  "   d.text((x,y+px+2),os.path.basename(p),(255,255,255,255) if bg_name=='dark' else (29,43,42,255))",
+  "  dest=os.path.join(out,f'contact-{group}-{bg_name}-{px}.png')",
+  "  sheet.save(dest,'PNG')",
+].join("\n");
 for (const group of groups) {
   const iconSources = selected.filter((e) => e.group === group && e.path.includes("/icons/")).map((e) => join(ART_ROOT, e.path));
   if (!iconSources.length) continue;
@@ -97,7 +133,7 @@ for (const group of groups) {
   }
 }
 
-writeFileSync(join(evidence, "manifest-draft.json"), JSON.stringify({ format: "im.play.art", version: 1, assets: draftAssets }, null, 2));
+writeFileSync(join(evidence, "manifest-draft.json"), JSON.stringify({ format: "im.play.art", version: 1, assets: [...draftByGroup.values()] }, null, 2));
 const md = ["# Granada art intake", "", `Manifest: ${MANIFEST}`, `Images selected: ${selected.length}`, "", ...results.map((r) => `- ${r.ok ? "OK" : "FAULT"} ${r.path}${r.faults.length ? ` — ${r.faults.join("; ")}` : ""}`)];
 writeFileSync(join(evidence, "art-intake.md"), md.join("\n") + "\n");
 console.log(JSON.stringify({ selected: selected.length, faults: results.filter((r) => !r.ok).length, report: join(evidence, "art-intake.md") }, null, 2));
