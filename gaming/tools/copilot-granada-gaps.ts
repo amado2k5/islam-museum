@@ -17,13 +17,16 @@ await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
 await page.locator("#brief-start").click();
 await page.waitForFunction("window.__GR__.threeD !== 'pending'", undefined, { timeout: 180000 });
 const debug = await page.evaluate("window.__GR__.stage().debug()");
+const info = await page.evaluate("window.__GR__.stage().info()");
 const present: typeof elements = [];
 const missing: typeof elements = [];
 for (const e of elements) {
   let ok = false;
   if (e.selector.startsWith("stage().debug().")) {
     const key = e.selector.slice("stage().debug().".length);
-    if (key === "atWork") ok = Number((debug as any)?.atWork ?? 0) >= 0;
+    if (key === "atWork") ok = Number((info as any)?.atWork ?? 0) >= 0;
+    else if (key === "palace") ok = Boolean((debug as any)?.buildings?.some((b: {name:string}) => /palace/i.test(b.name)));
+    else if (key === "scaffolding" || key === "castleConstruction") ok = Boolean((debug as any)?.buildings?.some((b: {name:string}) => /scaffold|castle|construction/i.test(b.name)));
     else ok = (debug as any)?.[key] !== undefined;
   } else {
     ok = await page.locator(e.selector).count() > 0;
