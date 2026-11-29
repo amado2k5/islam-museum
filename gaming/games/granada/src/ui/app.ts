@@ -19,6 +19,7 @@ import type { ValleyLook } from "../view/three-valley";
 import { MODELS_AVAILABLE, modelUrl } from "../view/models";
 import { drawMap, setMapGhost } from "./map";
 import { NS_ART, NS_CURSORS, NS_FRAMES } from "./ns-art";
+import { dayOfYear } from "../sim/sky-clock";
 import { drawRegion, regionView, type RegionLayer, type RegionView } from "./region";
 import type { Stage } from "./stage";
 import { ESTATE, MARKET, STORE, heightAt } from "../view/valley";
@@ -33,7 +34,9 @@ type Strings = Record<Exclude<keyof typeof en, "_meta">, string>;
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"] as const;
 const LANG_NAMES: Record<string, string> = { ar: "العربية", en: "English", ur: "اردو", fr: "Français", es: "Español", tr: "Türkçe", id: "Indonesia" };
 const MUSEUM = "https://islam.museum";
-const DAY_MS = { 1: 1500, 2: 450 } as const;
+// How long a day of the game lasts: long enough at the steady pace to see a whole day and night pass, the five
+// prayers and the lights at dusk (founder, 29 November 2026; until then 1.5 s and 0.45 s, too quick for a clock).
+const DAY_MS = { 1: 24000, 2: 4000 } as const;
 type Tab = "valley" | "fields" | "works" | "market" | "ledger";
 
 type Child = Node | string | null | false | undefined;
@@ -146,6 +149,8 @@ async function main(): Promise<void> {
   const askedQuality = query.get("q");
   const quality: QualityChoice = isQuality(askedQuality) ? askedQuality : (keptQuality ?? "high");
   let speed: 0 | 1 | 2 = 0;
+  /** How far into the day the clock has run, in milliseconds of the current speed. */
+  let waited = 0;
   let tab: Tab = "valley";
   let selected: string | null = null;
   /** What the player is choosing ground for, and the ground being considered, in the valley's metres. */
@@ -358,6 +363,9 @@ async function main(): Promise<void> {
     if (state.outcome || photo) return;
     state = tick(sc, state);
     undoStack = [];
+    // A new day begins at dawn.
+    waited = 0;
+    pausedFraction = 0;
     for (const e of state.last?.events ?? []) {
       const text = eventText(e);
       if (text) say(text);
@@ -379,12 +387,54 @@ async function main(): Promise<void> {
   // Each figure has its painted icon beside it once the picture has loaded (loadArt); until then, or without it, none.
   const stat = (name: string, value: string, extra: Child = null, cls = "", icon = "") => h("div", { class: `stat ${cls}`, "data-stat": icon || null }, icon && art(`icons/resources/${icon}`, "gr-icon"), h("span", { class: "stat-name" }, name), h("span", { class: "stat-value" }, value), extra);
 
+  // ---- The game's calendar and clock ----------------------------------------------------------------------------
+  // Each game day stands for about three days of the year (a year of the game is 120 days), from 21 March: the first
+  // year is 1475 CE, as in the founder's target picture. The time of day runs from dawn to evening across a game day
+  // while the game plays, and stands still when it is paused (the clock below only moves while days pass).
+  const FIRST_YEAR = 1475;
+  // The clock runs the whole of each day, from 06:00 to 06:00 the next morning, so a game begins at dawn.
+  const DAY_START = 6;
+  const DAY_HOURS = 24;
+  const hourNow = (): number => (DAY_START + dayFraction() * DAY_HOURS) % 24;
+  const dateOf = (): Date => {
+    const d = new Date(Date.UTC(FIRST_YEAR + state.year - 1, 2, 21));
+    d.setUTCDate(d.getUTCDate() + Math.round(((state.day - 1) * 365) / 120));
+    return d;
+  };
+  const dayFraction = (): number => (speed === 0 ? pausedFraction : Math.min(0.999, waited / DAY_MS[speed]));
+  let pausedFraction = 0;
+  function clockText(): string {
+    const minutes = Math.floor((hourNow() * 60) / 10) * 10;
+    return `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
+  }
+  function dateText(): string {
+    const d = dateOf();
+    const fmt = (cal: string) => new Intl.DateTimeFormat(`${lang}-u-ca-${cal}-nu-latn`, { day: "numeric", month: "long", year: "numeric", era: cal === "gregory" ? "short" : undefined, timeZone: "UTC" }).format(d);
+    try {
+      return `${fmt("gregory")} · ${fmt("islamic-civil")}`;
+    } catch {
+      return fmt("gregory");
+    }
+  }
+  /** Moves the clock on the top bar without drawing the whole bar again, and gives the valley its hour. */
+  function tickClock(): void {
+    const el = document.getElementById("clock-time");
+    if (el) el.textContent = clockText();
+    stage?.setClock(hourNow(), dayOfYear(dateOf()));
+  }
+
   function renderBar(): void {
     const s = stocks(sc, state);
     const speedButton = (to: 0 | 1 | 2, key: string, glyph: Child) => h("button", { type: "button", class: `speed${speed === to ? " on" : ""}`, "aria-pressed": String(speed === to), title: t(key), "aria-label": t(key), onclick: () => setSpeed(to), id: `speed-${to}` }, glyph);
     bar.replaceChildren(
       h("div", { class: "brand" }, art("ui/crest/palace-on-hill", "gr-crest"), titleFont(h("h1", {}, t("title")), "granada", lang), h("p", {}, `${state.year > 1 ? `${t("year_n", { n: state.year })} · ` : ""}${t(titleKey())}`)),
-      h("div", { class: "when" }, h("strong", { id: "day-line" }, t("day_line", { season: t(`season_${s.season}`), day: s.dayOfSeason })), h("span", {}, t("days_left", { n: s.daysLeft }))),
+      h(
+        "div",
+        { class: "when", title: t("calendar_note") },
+        h("strong", { id: "day-line" }, t("day_line", { season: t(`season_${s.season}`), day: s.dayOfSeason }), " · ", h("span", { id: "clock-time", class: "clock-time" }, clockText())),
+        h("span", { id: "date-line", class: "date-line" }, dateText()),
+        h("span", {}, t("days_left", { n: s.daysLeft })),
+      ),
       h(
         "div",
         { class: "stats" },
@@ -1261,6 +1311,8 @@ async function main(): Promise<void> {
   }
 
   function render(): void {
+    // The valley always has the clock's hour, whatever drew the page again.
+    queueMicrotask(tickClock);
     // Keep the keyboard where it was: the panels are rebuilt whole.
     const focus = document.activeElement as HTMLElement | null;
     const keepId = focus?.id || null;
@@ -1293,7 +1345,11 @@ async function main(): Promise<void> {
     document.getElementById(`tab-${to}`)?.focus();
   };
   const setSpeed = (to: 0 | 1 | 2) => {
+    // The clock keeps its hour across a pause and a change of speed: the part of the day gone is carried over.
+    const was = speed;
+    if (was !== 0) pausedFraction = Math.min(0.999, waited / DAY_MS[was]);
     speed = state.outcome ? 0 : to;
+    if (speed !== 0) waited = pausedFraction * DAY_MS[speed];
     renderBar();
     document.getElementById(`speed-${speed}`)?.focus();
   };
@@ -1474,16 +1530,16 @@ async function main(): Promise<void> {
   }
 
   // ---- Time and keys ---------------------------------------------------------------------------------------------
-  let waited = 0;
   setInterval(() => {
     placeFieldPop();
-    // Time does not pass behind a dialog, in a hidden tab, or when paused.
+    // Time does not pass behind a dialog, in a hidden tab, or when paused: the clock on the top bar stands still too.
     if (speed === 0 || state.outcome || document.hidden || document.querySelector("dialog[open]")) return;
     waited += 100;
     if (waited >= DAY_MS[speed]) {
       waited = 0;
       nextDay();
     }
+    tickClock();
   }, 100);
   document.addEventListener("visibilitychange", () => {
     if (document.hidden && speed !== 0) setSpeed(0);

@@ -100,18 +100,31 @@ await page.keyboard.press("n");
 if ((await state()).day !== 27) await fail("the key n did not pass a day");
 
 // ---- The days pass on their own, and stop ----
+// A day lasts 4 s at the fast pace and 24 s at the steady one (since 29 November 2026, so a day and night and the
+// five prayers can be seen); the clock on the top bar shows the hour, and must move while time runs and stand still
+// when it is paused.
+const clock = () => game<string>("document.getElementById('clock-time')?.textContent ?? ''");
 await page.locator("#speed-2").click();
-await page.waitForFunction("window.__GR__.state().day >= 30", undefined, { timeout: 8000 });
+const clockAt = await clock();
+await page.waitForTimeout(900);
+if ((await clock()) === clockAt) await fail("the clock did not move while the days ran");
+await page.waitForFunction("window.__GR__.state().day >= 30", undefined, { timeout: 20_000 });
 await page.keyboard.press("p");
 const paused = (await state()).day;
+const pausedClock = await clock();
 await page.waitForTimeout(1200);
 if ((await state()).day !== paused) await fail("the days went on after a pause");
+if ((await clock()) !== pausedClock) await fail("the clock went on after a pause");
+if (!/^\d\d:\d\d$/.test(pausedClock)) await fail(`the clock does not show an hour: ${pausedClock}`);
+if (!/AH/.test(await game<string>("document.getElementById('date-line')?.textContent ?? ''")) && lang === "en") await fail("the date does not give the Hijri date");
 // And they do not pass while the help is open.
 await page.locator("#speed-2").click();
 await page.keyboard.press("h");
 const behind = (await state()).day;
+const behindClock = await clock();
 await page.waitForTimeout(1200);
 if ((await state()).day !== behind) await fail("the days passed behind the help");
+if ((await clock()) !== behindClock) await fail("the clock ran behind the help");
 // A signed change keeps its sign before its digits in every language, a right-to-left one included.
 const signed = await game<string[]>("[...document.querySelectorAll('.delta')].map((e) => getComputedStyle(e).direction)");
 if (signed.some((d) => d !== "ltr")) await fail(`a signed figure in the top bar is laid out ${signed.join(", ")}`);

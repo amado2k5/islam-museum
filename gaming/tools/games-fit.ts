@@ -1,10 +1,12 @@
 // Checks that every game fits the browser, in a window and in full screen: no button, heading, text, field or menu
+// lying under another panel where it cannot be seen or pressed, and none
 // cut off by the edge of the screen or of a panel, and no text truncated. A part that a panel scrolls to, or that the
 // page scrolls to downward, is reachable and passes; one hidden past a clipped edge, or past the right of the page,
 // fails. It looks at each game's first screen, then opens its menus (settings, help, pause, journal...) one at a time.
 // Local host only; a visible Chrome, since some games refuse a headless one.
 // Usage: npx tsx --tsconfig tsconfig.json tools/games-fit.ts [game ...]   (OUT=<folder> keeps a screenshot of each fault)
 import { chromium, type Page } from "playwright-core";
+import { leaveOpening } from "./hudhud-opening";
 import { serveWorkspace } from "./serve";
 
 const ALL = ["atlas", "five-questions", "golden-age", "granada", "hudhud", "kalima", "lamp", "lantern", "thread"];
@@ -62,6 +64,21 @@ const FIND_CUT = `(() => {
     const s = getComputedStyle(e);
     if (!cut && e.children.length === 0 && s.overflowX !== "visible" && e.scrollWidth > e.clientWidth + 1) cut = "text truncated";
     if (!cut && s.webkitLineClamp && s.webkitLineClamp !== "none" && e.scrollHeight > e.clientHeight + 1) cut = "text truncated";
+    // A control must be the topmost thing at its own middle, so it can be seen and pressed: not lying under a panel.
+    // One whose middle is scrolled out of its panel is reached by scrolling, and is left alone here.
+    if (!cut && e.matches("button, a[href], select, input, textarea, summary, [role=tab], [role=button]") && !e.disabled) {
+      const cx = (r.left + r.right) / 2, cy = (r.top + r.bottom) / 2;
+      let inView = cx >= 0 && cx < vw && cy >= 0 && cy < vh;
+      for (let a = e.parentElement; inView && a && a !== document.documentElement; a = a.parentElement) {
+        const s2 = getComputedStyle(a);
+        if (s2.display === "contents" || (s2.overflowX === "visible" && s2.overflowY === "visible")) continue;
+        const ar = a.getBoundingClientRect();
+        if (cx < ar.left || cx > ar.right || cy < ar.top || cy > ar.bottom) inView = false;
+      }
+      const hit = inView ? document.elementFromPoint(cx, cy) : null;
+      // A link that wraps onto two lines has its middle between the lines, on the paragraph around it: that is not a cover.
+      if (hit && hit !== e && !e.contains(hit) && !hit.contains(e) && !hit.closest(".toast, .toasts")) cut = "covered by " + name(hit);
+    }
     if (cut) out.push(name(e) + ": " + cut + " [" + [r.left, r.top, r.right, r.bottom].map(Math.round).join(",") + " in " + vw + "x" + vh + "]");
   }
   // The page itself must not run off to the side.
@@ -100,6 +117,38 @@ try {
             await page.waitForFunction("!!document.fullscreenElement", undefined, { timeout: 5000 }).catch(() => faults.push(`${where}: could not enter full screen`));
           }
           await look("first screen");
+          // The screens behind the first one: a dialog that opens the game is closed as a player closes it, then each
+          // part of the game's tabs is opened, and each game's own other views.
+          if (await page.evaluate("!!document.querySelector('dialog:modal')")) {
+            await page.keyboard.press("Escape");
+            await page.waitForTimeout(400);
+            await look("the game, its opening dialog closed");
+          }
+          const tabs = await page.locator("[role=tab]:visible").count();
+          for (let i = 0; i < Math.min(tabs, 8); i++) {
+            const tab = page.locator("[role=tab]:visible").nth(i);
+            const label = ((await tab.textContent()) ?? "").trim().replace(/\s+/g, " ").slice(0, 30);
+            await tab.click({ timeout: 3000 }).catch(() => undefined);
+            await look(`tab "${label}"`);
+          }
+          if (game === "granada") {
+            for (const [id, what] of [["#view-plan", "the plan"], ["#view-3d", "the 3D valley"]] as const) {
+              if (await page.locator(`${id}:visible`).count()) { await page.locator(id).click().catch(() => undefined); await page.waitForTimeout(1500); await look(what); }
+            }
+            if (await page.locator("#view-photo:visible").count()) {
+              await page.locator("#view-photo").click().catch(() => undefined);
+              await look("Photo Mode");
+              await page.keyboard.press("Escape");
+              await page.waitForTimeout(400);
+            }
+          }
+          if (game === "hudhud") await leaveOpening(page).catch(() => false);
+          if (game === "hudhud" && (await page.locator(".hub button.primary:visible").count())) {
+            await page.locator(".hub button.primary").click().catch(() => undefined);
+            await page.waitForTimeout(3000);
+            await page.evaluate("window.__HH__ && window.__HH__.command({ type: 'skip' })").catch(() => undefined);
+            await look("a quest");
+          }
           // Each menu in turn: open it, look, close it with Escape (and once more if it is still open).
           const names = await page.locator("button:visible").evaluateAll((bs) => bs.map((b) => (b.textContent ?? "").trim().replace(/\s+/g, " ")));
           for (const label of [...new Set(names)].filter((n) => MENU.test(n)).slice(0, 8)) {
@@ -127,7 +176,7 @@ try {
 }
 console.log(`\n${looked} screens looked at.`);
 if (faults.length) {
-  console.log(`${faults.length} things cut off:\n${faults.join("\n")}`);
+  console.log(`${faults.length} things cut off or covered:\n${faults.join("\n")}`);
   process.exit(1);
 }
-console.log("Every game fits, in a window and in full screen.");
+console.log("Every game fits, in a window and in full screen, and nothing is covered.");

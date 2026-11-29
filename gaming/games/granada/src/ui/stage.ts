@@ -62,6 +62,10 @@ export class Stage {
     return s;
   }
 
+  /** The game's clock: hour of solar time and day of the year (the sun, the night, the lights, the prayers). */
+  setClock(hour: number, day: number): void {
+    this.renderer.setClock(hour, day);
+  }
   setLook(look: ValleyLook): void {
     this.renderer.setLook(look);
   }

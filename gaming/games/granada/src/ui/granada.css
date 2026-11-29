@@ -374,3 +374,6 @@ button:has(> .btn-icon) .btn-icon { margin: 0; }
 :root.has-frame-progress-bar-fill-green progress::-webkit-progress-bar { background: transparent; }
 :root.has-frame-progress-bar-fill-green progress::-webkit-progress-value { background: var(--gr-frame-progress-bar-fill-green) center / 100% 100% no-repeat; border-radius: 5px; }
 :root.has-frame-progress-bar-fill-green progress::-moz-progress-bar { background: var(--gr-frame-progress-bar-fill-green) center / 100% 100% no-repeat; border-radius: 5px; }
+/* The clock and the two calendars on the top bar. The clock keeps its digits in place as it turns. */
+.clock-time { font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; }
+.date-line { font-size: 0.74rem; color: var(--ink-soft); }
