@@ -4,6 +4,7 @@
 import { LANGS, RTL, type Lang } from "./pack";
 import { isDate } from "./seed";
 import { walkthroughLink } from "../../platform/src/walkthrough";
+import { emblemImage, useEmblem } from "../../platform/src/emblem";
 
 export const query = new URLSearchParams(location.search);
 export const lang: Lang = (LANGS as readonly string[]).includes(query.get("lang") ?? "") ? (query.get("lang") as Lang) : "en";
@@ -64,6 +65,12 @@ export interface Shell {
 }
 /** Sets the page's language and direction and draws the header. `s` holds the game's strings and the shared ones. */
 /** `prototype` is the label shown beside the title while the game is a prototype; a released game passes none. */
+/** The game's walkthrough film, where one has been posted, on its own line under the name. */
+function walkthroughLine(game: string | undefined): HTMLElement[] {
+  const a = game ? walkthroughLink(game, lang) : null;
+  return a ? [el("p", { class: "walkthrough-line" }, a)] : [];
+}
+
 export function shell(o: { s: Strings; title: string; howto: string[]; prototype?: string; game?: string }): Shell {
   const s = o.s;
   document.documentElement.lang = lang;
@@ -79,13 +86,12 @@ export function shell(o: { s: Strings; title: string; howto: string[]; prototype
   });
   const header = el("header", { class: "top" },
     el("a", { class: "back", href: `https://islam.museum/${lang}/games/` }, el("span", { "aria-hidden": "true" }, RTL.includes(lang) ? "→ " : "← "), s.back),
-    // The game's walkthrough film, where one has been posted.
-    ...(o.game ? [walkthroughLink(o.game, lang)].filter((a): a is HTMLAnchorElement => a !== null) : []),
     select,
   );
   const help = el("details", { class: "howto" }, el("summary", {}, s.howto), el("ul", {}, ...o.howto.map((h) => el("li", {}, h))), el("p", { class: "small" }, s.free));
   const main = el("main", { id: "main", tabIndex: -1 });
-  app.replaceChildren(header, el("h1", {}, o.title, ...(o.prototype ? [" ", el("span", { class: "chip proto" }, o.prototype)] : [])), help, main, live);
+  if (o.game) useEmblem(o.game);
+  app.replaceChildren(header, el("h1", {}, ...(o.game ? [emblemImage(o.game)] : []), o.title, ...(o.prototype ? [" ", el("span", { class: "chip proto" }, o.prototype)] : [])), ...walkthroughLine(o.game), help, main, live);
   const skip = document.querySelector<HTMLAnchorElement>("a.skip");
   if (skip) skip.textContent = s.skip;
   return { main, say: (t) => { live.textContent = ""; setTimeout(() => (live.textContent = t), 30); } };

@@ -12,6 +12,9 @@ const T = ui(lang);
 const G = T.games;
 /** The games' own host in production. Each game is a folder of it and takes the page's language in its address. */
 const HOST = "https://games.islam.museum";
+/** Each game's painted emblem, served by the games host with the games' media (gaming/art/emblems.py makes it). It is a
+ * background, not an <img>, so that a card whose emblem is not yet on the host shows a plain tile, never a broken one. */
+const emblem = (id: string) => `background-image: url("${HOST}/media/models/emblems/${id}-128.webp"); background-image: image-set(url("${HOST}/media/models/emblems/${id}-128.webp") 1x, url("${HOST}/media/models/emblems/${id}-256.webp") 2x);`;
 /** In the registry's order. Each is labelled a prototype unless it is released (gaming/games/registry.json). */
 const RELEASED = new Set<string>(["atlas", "five-questions", "hudhud", "kalima", "lamp", "lantern", "thread"]);
 const GAMES = ["granada", "golden-age", "atlas", "hudhud", "five-questions", "kalima", "thread", "lantern", "lamp"] as const;
@@ -47,6 +50,7 @@ const paren = (text: string) => (lang === "ar" || lang === "ur" ? `\u2066(${text
           const item = G.items[id];
           return (
             <li class="g-card">
+              <span class="g-emblem" style={emblem(id)} aria-hidden="true"></span>
               <h3>{item.name}{!RELEASED.has(id) && <> <span class="g-tag ui">{G.prototype}</span></>}</h3>
               {item.tagline && <p class="ui muted g-tagline">{item.tagline}</p>}
               <p>{item.blurb}</p>
@@ -77,6 +81,9 @@ const paren = (text: string) => (lang === "ar" || lang === "ur" ? `\u2066(${text
 <style>
   .g-list { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
   .g-card { border: 1px solid var(--line, currentColor); border-radius: 10px; padding: 16px 18px; }
+  .g-card { display: grid; grid-template-columns: 72px 1fr; column-gap: 14px; align-content: start; }
+  .g-card > :not(.g-emblem) { grid-column: 2; }
+  .g-emblem { grid-row: 1 / span 2; inline-size: 72px; block-size: 72px; border-radius: 14px; background-size: contain; background-repeat: no-repeat; background-position: center; background-color: rgba(127, 127, 127, 0.12); }
   .g-card h3 { margin: 0 0 4px; }
   .g-tag { font-size: 0.72em; font-weight: 600; border: 1px solid currentColor; border-radius: 999px; padding: 1px 8px; margin-inline-start: 6px; white-space: nowrap; vertical-align: middle; }
   .g-tagline { margin: 0 0 8px; }

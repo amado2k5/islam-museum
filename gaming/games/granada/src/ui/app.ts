@@ -27,6 +27,7 @@ import { startGamepad } from "@im/platform/gamepad";
 import { installKeymap, type Action } from "@im/platform/keymap";
 import { keymapPanel } from "@im/platform/keymap-panel";
 import { advice, carryOver, chainView, foodToSpare, seasonFigures, warnings, catalogueRows, decisionRows, effectRows, fieldCards, marketRows, tradeView, questRows, riverOfYear, skyAhead, stocks, workRows, yesterday, type FieldCard, type WorkRow } from "./model";
+import { emblemImage, useEmblem } from "@im/platform/emblem";
 
 type Strings = Record<Exclude<keyof typeof en, "_meta">, string>;
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"] as const;
@@ -1336,6 +1337,7 @@ async function main(): Promise<void> {
     }
   }
   panelArt();
+  useEmblem("granada");
   /** The painted cursors and button frames (AI-made, draft): each set as a CSS variable once it has loaded, named
    * --gr-cursor-<name> and --gr-frame-<name>; the styles use them only where the root carries has-cursor-<name> or
    * has-frame-<name>, so a host without them keeps the plain cursors and buttons. */
@@ -1357,7 +1359,7 @@ async function main(): Promise<void> {
       "brief",
       titleArt(),
       h("p", { class: "kicker" }, t("subtitle")),
-      h("h2", {}, t(titleKey())),
+      h("h2", { class: "brief-title" }, emblemImage("granada"), t(titleKey())),
       h("p", {}, t(briefKey())),
       dailyOf && h("p", { class: "note", id: "daily-line" }, t("daily_line", { date: dailyOf })),
       notice && h("p", { class: "warnline" }, notice),
