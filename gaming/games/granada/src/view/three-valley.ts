@@ -21,6 +21,7 @@ import { CAMEL_LEGS, HORSE_LEGS, OX_LEGS, PERSON_LEGS, SHEEP_LEGS, basket, bird,
 import { ANIMAL_KINDS, extractAnimal, type AnimalKind } from "./animals";
 import { along, fieldTo, limbMatrix, route, walkGrid, walkOf, type Walk, type WalkGrid } from "./paths";
 import { MODELS_AVAILABLE, disposeModel, disposeSharedMaterials, loadModel, modelUrl } from "./models";
+import { batchTownInstances } from "./town-batches";
 /**
  * The folder of this game's models on the host. A file on the host is never replaced, so a set that changes gets a
  * new folder, and a release that is rolled back to still finds the set it was made for.
@@ -303,7 +304,7 @@ export class ValleyRenderer {
   private landmarksModel: THREE.Object3D | null = null;
   private candidateModels: THREE.Object3D[] = [];
   private millWheel: THREE.Object3D | null = null;
-  private townInstances: THREE.InstancedMesh[] = [];
+  private townInstances: THREE.Mesh[] = [];
   private townLodActive = false;
   private lastLodUpdate = 0;
   private readonly models: string[] = [];
@@ -1147,6 +1148,7 @@ export class ValleyRenderer {
 
   /** Stands the kit's houses where the valley says: the ones built during play as meshes of their own, the rest in bulk. */
   private standTown(townData: { pieces: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>; lod1Pieces: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>> }, kit: KitPlacement[]): void {
+    const instances: THREE.InstancedMesh[] = [];
     const at = new THREE.Object3D();
     const set = (p: KitPlacement) => {
       at.position.set(p.x, p.y, p.z);
@@ -1209,8 +1211,7 @@ export class ValleyRenderer {
           im.userData.pieceName = piece;
           im.userData.groupKey = groupKey;
           im.userData.lodCenter = centreOf(groupKey);
-          this.scene.add(im);
-          this.townInstances.push(im);
+          instances.push(im);
         }
         // LOD1 mesh (if available)
         if (lod1Parts) {
@@ -1232,12 +1233,15 @@ export class ValleyRenderer {
             im.userData.groupKey = groupKey;
             im.userData.lod1 = true;
             im.userData.lodCenter = centreOf(groupKey);
-            this.scene.add(im);
-            this.townInstances.push(im);
+            instances.push(im);
           }
         }
       }
     }
+    const batches = batchTownInstances(instances);
+    this.townInstances = batches.meshes;
+    this.scene.add(...batches.meshes);
+    this.disposables.push(...batches.owned);
     // A house on a building lot appears when it is built, so each is its own.
     for (const p of kit.filter((k) => k.lot !== null)) {
       const meshes = (townData.pieces.get(p.piece) ?? []).map((part) => {
@@ -1919,7 +1923,7 @@ export class ValleyRenderer {
         this.lastLodUpdate = now;
         const threshold = 100; // metres
         const deadBand = 20; // metres of hysteresis so a camera hovering at the line does not flicker
-        const units = new Map<string, { lod0: THREE.InstancedMesh[]; lod1: THREE.InstancedMesh[]; center: THREE.Vector3 }>();
+        const units = new Map<string, { lod0: THREE.Mesh[]; lod1: THREE.Mesh[]; center: THREE.Vector3 }>();
         for (const inst of this.townInstances) {
           const key = `${inst.userData.groupKey}|${inst.userData.pieceName}`;
           let unit = units.get(key);

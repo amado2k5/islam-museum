@@ -72,3 +72,10 @@
 - Evidence: docs/gaming/evidence/copilot/fit-2026-11-29.md and fit-2026-11-29.json. No FOR CLAUDE fault entry is needed.
 - Based on main d3335dbf895 (C2 merged); this change touches reports and release notes only.
 - Gaming tree matches the validated C2 tree (8002debc4e151a6bd05a495ea93770c338079b08). Independent final gates pass: 83 test files / 2,146 tests, typecheck, strings, release build and all 41 Worker tests.
+
+## 29 November 2026 — Codex C3 continuation: static town batching
+
+- The founder said “continue” after the remaining work was stated as resolving the regression, rerunning checks and merging C3. Non-impacting correction in `src/view/three-valley.ts`, the focused `src/view/town-batches.ts` helper and its tests; shared models and art remain untouched.
+- Profile: 443 visible town mesh submissions collapse into 106 material/cell batches; all 372,680 town triangles remain. The local Low startup sample falls from 727 to 352 total draw calls. Some additional offscreen triangles are submitted because culling now uses the material/cell bounds; the full six-pair triangle guard remains binding.
+- Five focused tests pass for transformed vertices, triangle counts, tints, UVs, shadows, LOD pairing (including singleton surfaces), transparent sorting and borrowed-resource ownership. Typecheck passes; the before/after screenshots retain the scene. Full measurements and release gates follow.
+- The original failed measurements are preserved as `perf-2026-11-29-before-batching.json` and `.md`; the fixed baseline is untouched.
