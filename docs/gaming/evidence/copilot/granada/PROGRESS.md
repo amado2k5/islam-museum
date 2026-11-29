@@ -24,6 +24,7 @@
 
 ## Granada follow-ups F1–F3 — 29 November 2026
 
+- PR: #8504 (merged)
 - F1: rerun on origin/main. Matrix fixed to run dedicated tools with `gaming/` as cwd. English and Arabic GR-01–GR-12 matrix rows pass, including the 5-minute soak.
 - F2: real selectors audited from `gaming/games/granada/src/ui/app.ts` and live `?debug=1`. The season is `#seasonbox`, the top bar is `header.bar`, and the palace is present in `stage().info().models`. Missing construction targets use `#gr-*` selectors. Share: 9/21 (42.9%).
 - F3: intake now repairs icon WebPs only—crop opaque box, pad and centre at 80%, transparent corners. Source PNGs remain untouched. Selected 35 images (GR-A plus GR-B): zero faults; 21 GR-A icons include 13 repairs and 14 GR-B catalogue pieces are OK. Manifest draft and 4 GR-A contact sheets refreshed.
