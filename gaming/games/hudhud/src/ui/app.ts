@@ -82,6 +82,7 @@ import { apply, beam, goals, newScene, restore, snapshot, type Command, type Hap
 import type { SceneHost } from "../scenes/workshop";
 import atlas from "../content/atlas.v1.json";
 import en from "../../i18n/en.json";
+import { replaceKeepingFocus, settleFocus, talkClosed, talkOpened } from "./talkfocus";
 
 type Strings = Record<Exclude<keyof typeof en, "_meta">, string>;
 type Key = keyof Strings;
@@ -115,7 +116,7 @@ async function main(): Promise<void> {
   const num = (n: number) => new Intl.NumberFormat(lang === "ar" ? "ar-EG" : lang === "ur" ? "ur-PK" : lang).format(n);
   document.documentElement.lang = lang;
   document.documentElement.dir = RTL.includes(lang) ? "rtl" : "ltr";
-  document.title = t("title");
+  document.title = `${t("title")} · ${t("chapter")}`;
   (document.querySelector(".skip") as HTMLElement).textContent = t("skip");
 
   // ---------------------------------------------------------------------------------------- what is kept
@@ -187,7 +188,7 @@ async function main(): Promise<void> {
   const fullBtn = el("button", { type: "button", textContent: t("btn_full"), hidden: !canFull, onclick: () => void (document.fullscreenElement ? document.exitFullscreen() : app.requestFullscreen().catch(() => undefined)) });
   document.addEventListener("fullscreenchange", () => (fullBtn.textContent = t(document.fullscreenElement ? "btn_full_exit" : "btn_full")));
   const musicBox = el("div", { class: "music-corner" });
-  const bar = el("header", { class: "bar" }, el("h1", { textContent: t("title") }), el("span", { class: "chip", textContent: t("working_title") }), el("span", { class: "chip proto", textContent: t("prototype") }), el("span", { class: "grow" }), musicBox, atlasBtn, fullBtn, pauseBtn, settingsBtn);
+  const bar = el("header", { class: "bar" }, el("h1", { textContent: t("title") }), el("span", { class: "chip", textContent: t("working_title") }), el("span", { class: "chip chapter", textContent: t("chapter") }), el("span", { class: "grow" }), musicBox, atlasBtn, fullBtn, pauseBtn, settingsBtn);
 
   const canvasBox = el("div", { class: "canvas-box" });
   const objective = el("div", { class: "objective" });
@@ -489,12 +490,15 @@ async function main(): Promise<void> {
   let typing = 0;
   let shownLine = "";
   function renderTalk(): void {
+    settleFocus(stage);
     const talk = state.talk;
     talkBox.hidden = !talk;
     if (!talk) {
       shownLine = "";
+      talkClosed(talkBox, thingList, stage);
       return;
     }
+    talkOpened(talkBox);
     const line = lineOf(SCRIPTS, talk);
     const id = `${talk.script}/${talk.node}/${talk.line}`;
     const text = lineText(line.who, line.key);
@@ -564,8 +568,8 @@ async function main(): Promise<void> {
     // Challenge is told only where the beam ends: which mirrors it met on the way is what the player works out.
     beamWords.textContent = style() === "challenge" ? t(end[tr.end]!) : `${names.length ? t("beam_path", { list: names.join(lang === "ar" || lang === "ur" ? "، " : ", ") }) : t("beam_none")} ${t(end[tr.end]!)}`;
     // Once the quest is done, the list holds one thing: the door.
-    if (state.done) thingList.replaceChildren(el("li", {}, el("button", { type: "button", textContent: t("jn_go_door"), onclick: () => moveOn() })));
-    else thingList.replaceChildren(
+    if (state.done) replaceKeepingFocus(thingList, el("li", {}, el("button", { type: "button", textContent: t("jn_go_door"), onclick: () => moveOn() })));
+    else replaceKeepingFocus(thingList, 
       ...THINGS.filter((k) => inPlay(k, state.puzzle) && !(k.kind === "feather" && g.feather)).map((k) => {
         const mirror = k.kind === "mirror" ? state.puzzle.mirrors.find((m) => `mirror-${m.id}` === k.id)! : null;
         const name = t(k.name as Key);
@@ -577,6 +581,7 @@ async function main(): Promise<void> {
           if (mirror || !scene) run({ type: "touch", id: k.id });
           else scene.goTo(k.id);
         } });
+        b.dataset.thing = k.id;
         return el("li", {}, b);
       }),
     );

@@ -21,6 +21,7 @@ import { ranked, used, type CipherStyle } from "../sim/cipher";
 import { applyKindiRoom, keptAfter, kindiGoals, newKindiRoom, type KindiCommand, type KindiHappened, type KindiState } from "../sim/kindiroom";
 import { KindiScene, type KindiSceneHost, type KindiView } from "../scenes/kindi";
 import en from "../../i18n/en.json";
+import { replaceKeepingFocus, settleFocus, talkClosed, talkOpened } from "./talkfocus";
 
 type Key = Exclude<keyof typeof en, "_meta">;
 export interface KindiHost {
@@ -302,12 +303,15 @@ export function kindiRoom(host: KindiHost): KindiRoom {
   let typing = 0;
   let shownLine = "";
   function renderTalk(): void {
+    settleFocus(stage);
     const talk = state.talk;
     talkBox.hidden = !talk;
     if (!talk) {
       shownLine = "";
+      talkClosed(talkBox, thingList, stage);
       return;
     }
+    talkOpened(talkBox);
     const line = lineOf(KDR_SCRIPTS, talk);
     const id = `${talk.script}/${talk.node}/${talk.line}`;
     const text = t(line.key as Key);
@@ -366,9 +370,9 @@ export function kindiRoom(host: KindiHost): KindiRoom {
     progress.textContent = counts;
     markLines.replaceChildren(...marks.map((m) => h("li", { textContent: t("kdr_mark_line", { mark: markName(m), sign: s.guess[m] ? signName(s.guess[m]!) : t("cf_not_yet") }) })));
     // Once the page reads, the list holds one thing: the door.
-    if (done) thingList.replaceChildren(h("li", {}, h("button", { type: "button", textContent: t("jn_go_door"), onclick: () => host.through() })));
+    if (done) replaceKeepingFocus(thingList, h("li", {}, h("button", { type: "button", textContent: t("jn_go_door"), onclick: () => host.through() })));
     else
-      thingList.replaceChildren(
+      replaceKeepingFocus(thingList, 
         ...things.map((k) => {
           const b = h("button", {
             type: "button",

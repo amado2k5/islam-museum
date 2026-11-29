@@ -21,6 +21,7 @@ import { isMarked, remaining, type CollateStyle } from "../sim/collate";
 import { afterDone, applyKarimaRoom, karimaGoals, keptAfter, newKarimaRoom, type KarimaCommand, type KarimaHappened, type KarimaState } from "../sim/karimaroom";
 import { KarimaScene, type KarimaSceneHost } from "../scenes/karima";
 import en from "../../i18n/en.json";
+import { settleFocus, talkClosed, talkOpened } from "./talkfocus";
 
 type Key = Exclude<keyof typeof en, "_meta">;
 export interface KarimaHost {
@@ -293,12 +294,15 @@ export function karimaRoom(host: KarimaHost): KarimaRoom {
   let typing = 0;
   let shownLine = "";
   function renderTalk(): void {
+    settleFocus(stage);
     const talk = state.talk;
     talkBox.hidden = !talk;
     if (!talk) {
       shownLine = "";
+      talkClosed(talkBox, thingList, stage);
       return;
     }
+    talkOpened(talkBox);
     const line = lineOf(KRR_SCRIPTS, talk);
     const id = `${talk.script}/${talk.node}/${talk.line}`;
     const text = t(line.key as Key);

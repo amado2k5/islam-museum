@@ -16,6 +16,10 @@ const host = await startLocalHost(releaseDir);
 const { base, releaseId, manifest, withMusic, withModels, bucket } = host;
 
 const problems: string[] = [];
+/** The prototype label follows the registry: a prototype must show it, and a game the founder has released must not
+ * (28 November 2026; before then every game was checked for it, so the released games failed here). */
+const labelProblem = (status: string, shown: boolean): string | null =>
+  status === "released" ? (shown ? "the prototype label is shown on a released game" : null) : shown ? null : "the prototype label is not shown";
 const report: Record<string, unknown> = { release: releaseId, base: "the games Worker's code over a folder bucket", pages: [] as unknown[] };
 
 // The host's own answers, asked for directly.
@@ -132,7 +136,7 @@ for (const game of manifest.games.filter((g) => g.page)) {
           await page.evaluate("window.__HH__.command({ type: 'skip' }); window.__HH__.touch('mirror-a');");
           const turns = (await page.evaluate("window.__HH__.state().turns")) as number;
           if (turns !== 1) errors.push(`turning a mirror left the count at ${turns}`);
-          if (!(await page.locator("header .chip.proto").isVisible())) errors.push("the prototype label is not shown");
+          { const label = labelProblem(game.status, await page.locator("header .chip.proto").isVisible()); if (label) errors.push(label); }
         }
         started3d = "not a 3D game";
       }
@@ -147,7 +151,7 @@ for (const game of manifest.games.filter((g) => g.page)) {
       if (hook.error) errors.push(`the game did not start: ${hook.error}`);
       else {
         if (!(hook.records && hook.records.length > 0)) errors.push("the day's puzzle names no museum record");
-        if (!(await page.locator("h1 .chip.proto").isVisible())) errors.push("the prototype label is not shown");
+        { const label = labelProblem(game.status, await page.locator("h1 .chip.proto").isVisible()); if (label) errors.push(label); }
         if (game.id === "five-questions") {
           await page.locator(".options button").first().click();
           if ((await page.locator("a.record").count()) < 1) errors.push("an answer did not show its museum record");
@@ -173,7 +177,7 @@ for (const game of manifest.games.filter((g) => g.page)) {
       if (hook.error) errors.push(`the game did not start: ${hook.error}`);
       else {
         if (hook.game !== "lamp" || !(hook.destinations && hook.destinations > 0)) errors.push(`the page reported ${JSON.stringify(hook)}`);
-        if (!(await page.locator("h1 .chip.proto").isVisible())) errors.push("the prototype label is not shown");
+        { const label = labelProblem(game.status, await page.locator("h1 .chip.proto").isVisible()); if (label) errors.push(label); }
         if ((await page.locator("a[href*='islam.museum']").count()) < 1) errors.push("no museum record is linked");
       }
       started3d = "not a 3D game";

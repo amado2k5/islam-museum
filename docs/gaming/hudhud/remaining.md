@@ -2,6 +2,8 @@
 
 _26 November 2026, brought up to date later that day (the third to twelfth trial quests, and what is public; the eleventh, the Alhambra and the dry fountain, and the twelfth, al-Razi's loose leaves, added 27 November 2026, and the thirteenth, Karima's copies, later that day, UTC; the rooms brought up to date the same day, when the thirteenth and last room of the journey, the paper workshop of Samarkand, was built). The founder asked, in chat: "what is remaining for this game to be fully completed with all its scenarios, game play, stories, features, graphics, with a gameplay for visitor that would last hours?" This page is the answer, kept current. The plan it measures against is [his instruction](owner-instruction-2026-11-26.md); the estimate is in [the design](design.md#how-big-this-is-said-plainly)._
 
+**28 November 2026: Chapter 1 is released.** The founder said "release hudhud as chapter 1 now". The thirteen rooms that exist are released as Chapter 1, 13 of the 50 quests planned ([evidence](../evidence/hudhud/release-2026-11-28.md)). Everything below still remains: the other 37 quests, voice, a played flight between rooms, and the things only people can do. No child has played it, no native reader has checked its languages, its 58 history entries are still pending review, and it has not been tried on real devices beyond the development Mac.
+
 ## Where it stands, in one table
 
 | | Asked for | Exists today |

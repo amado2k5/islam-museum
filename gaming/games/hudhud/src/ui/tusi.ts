@@ -21,6 +21,7 @@ import { COUPLE_SLACK, SIZES, type CoupleField, type CoupleStyle, type Shape } f
 import { TURNING_MS, afterTurn, applyTusiRoom, hasLever, keptAfter, newTusiRoom, tusiGoals, valueNow, type TusiCommand, type TusiHappened, type TusiState } from "../sim/tusiroom";
 import { TusiScene, type TusiSceneHost, type TusiView } from "../scenes/tusi";
 import en from "../../i18n/en.json";
+import { replaceKeepingFocus, settleFocus, talkClosed, talkOpened } from "./talkfocus";
 
 type Key = Exclude<keyof typeof en, "_meta">;
 export interface TusiHost {
@@ -309,12 +310,15 @@ export function tusiRoom(host: TusiHost): TusiRoom {
   let typing = 0;
   let shownLine = "";
   function renderTalk(): void {
+    settleFocus(stage);
     const talk = state.talk;
     talkBox.hidden = !talk;
     if (!talk) {
       shownLine = "";
+      talkClosed(talkBox, thingList, stage);
       return;
     }
+    talkOpened(talkBox);
     const line = lineOf(TSR_SCRIPTS, talk);
     const id = `${talk.script}/${talk.node}/${talk.line}`;
     const text = t(line.key as Key);
@@ -372,9 +376,9 @@ export function tusiRoom(host: TusiHost): TusiRoom {
     lastLine.textContent = c.last ? t("tsr_last", { shape: shapeName(c.last.shape) }) : t("tsr_last_none");
     countLine.textContent = counts;
     // Once the line is found, the list holds one thing: the door. While a turning is shown, the page's skip button.
-    if (done) thingList.replaceChildren(h("li", {}, h("button", { type: "button", textContent: t("jn_go_door"), onclick: () => host.through() })));
+    if (done) replaceKeepingFocus(thingList, h("li", {}, h("button", { type: "button", textContent: t("jn_go_door"), onclick: () => host.through() })));
     else
-      thingList.replaceChildren(
+      replaceKeepingFocus(thingList, 
         ...TSR_THINGS.filter((k) => k.kind !== "lever" || hasLever(c.offer, k.field!)).map((k) => {
           const b = h("button", {
             type: "button",
