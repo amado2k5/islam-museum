@@ -15,6 +15,11 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **The Atlas is released, desktop only, as the founder ruled.** It is the daily game of five "where did this happen?" rounds on a globe, plus practice; its image rounds are not in it yet.
+  - **A keyboard player keeps their place:** after "Next round", focus now goes to the globe for the next pin, where it used to fall to the page.
+  - **Labels:** the prototype label is gone, and the museum's games page now names the Atlas among the finished games, in all seven languages.
+  - **How it was checked:** 28 whole days were played with the keyboard alone in all seven languages, at two desktop sizes, in light and dark, on this machine's local host, with no problem.
+  - **Not yet done:** no person has playtested it, no native speaker has read five of its languages, and it has been tried in Chrome only.
 - **Three of the daily games have painted decorations.** They are AI-made, and each shows only once it has loaded, so the games look as before until the media is uploaded. None of them sits behind text a player must read.
   - **Five Questions:** a gold or green flourish under each answer, an emblem on the summary card, and a faint pattern on the page in light mode.
   - **The Thread of Time:** each event carries its own bead, a different colour and shape, which moves with it.
