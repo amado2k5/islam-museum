@@ -638,9 +638,10 @@ export interface KitPlacement {
  * Everything built in the valley. With `authoredTown` the houses are not made here: the places they stand are
  * returned in `kit`, for models made ahead of time. Everything else is the same either way, tree for tree.
  */
-export function buildScenery(seed: number, options: { authoredTown?: boolean; authoredHill?: boolean; authoredWorks?: boolean } = {}): Scenery {
+export function buildScenery(seed: number, options: { authoredTown?: boolean; authoredHill?: boolean; authoredWorks?: boolean; authoredCulture?: boolean } = {}): Scenery {
   const authored = options.authoredTown === true;
   const authoredWorks = options.authoredWorks === true;
+  const authoredCulture = options.authoredCulture === true;
   /** The hill's wall, towers, gate and palace, and the estate, are models too. */
   const authoredHill = options.authoredHill === true;
   const kit: KitPlacement[] = [];
@@ -657,8 +658,9 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
   const footprints: Array<{ x: number; z: number; r: number }> = [{ x: STORE[0], z: STORE[1], r: 19 }, { x: GRANARY[0], z: GRANARY[1], r: 16 }, ...HOUSE_LOTS.map((l) => ({ x: l.x, z: l.z, r: 12 })), { x: MOSQUE[0], z: MOSQUE[1] - 6, r: 20 }, { x: MILL[0], z: MILL[1] + 1.5, r: 12 }, { x: ESTATE.x, z: ESTATE.z, r: 21 }];
   const built = (x: number, z: number, margin = 0) => footprints.some((f) => Math.hypot(f.x - x, f.z - z) < f.r + margin);
 
-  // The mosque, its court to the north of the hall. The mill at the tail of the west branch, and its wheel.
-  mosque(set, frame(MOSQUE[0], y(MOSQUE[0], MOSQUE[1]), MOSQUE[1], Math.PI));
+  // The mosque, its court to the north of the hall. The mill at the tail of the west branch, and its wheel. With the
+  // culture kit arrived the mosque is a model like the rest, stood below; the code-made one is the fallback.
+  if (!authoredCulture) mosque(set, frame(MOSQUE[0], y(MOSQUE[0], MOSQUE[1]), MOSQUE[1], Math.PI));
   const millFrame = frame(MILL[0], y(MILL[0], MILL[1]), MILL[1], 0);
   const millSet = new MeshSet(4000);
   const milled = millHouse(millSet, millFrame);
@@ -820,6 +822,25 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
     kit.push({ piece: "works-wheel", x: 575, y: waterLevel(575) + 1.6, z: riverZ(575) + 8, yaw: 0, scale: 1, tint: [1, 1, 1], lot: null });
     kit.push({ piece: "works-wheel", x: 600, y: waterLevel(600) + 1.6, z: riverZ(600) + 6, yaw: 0, scale: 0.9, tint: [1, 1, 1], lot: null });
     for (const [fx, fz, fr] of [[565, 55, 10], [500, 50, 10], [540, 165, 9], [520, 160, 4], [500, 80, 8], [600, riverZ(600) + RIVER_HALF + 22, 8]] as const)
+      footprints.push({ x: fx, z: fz, r: fr });
+  }
+  // The culture kit's buildings: the mosque where the code-made one stood, the madrasa, bathhouse and library in
+  // the village, the market hall by the square's edge, and the gardens about them. The terraced garden climbs the
+  // slope west of the estate, its high side turned uphill.
+  if (authoredCulture) {
+    const culture = (piece: string, x: number, z: number, yaw = 0, scale = 1) =>
+      kit.push({ piece, x, y: y(x, z) - 0.15, z, yaw, scale, tint: [1, 1, 1], lot: null });
+    culture("town-mosque", MOSQUE[0], MOSQUE[1] - 6.5);
+    culture("madrasa", 185, 150, 0.2);
+    culture("bathhouse", 110, 225, 0.5);
+    culture("library", 218, 148, -0.3);
+    culture("market-hall", MARKET[0], MARKET[1] - 23);
+    culture("garden-with-pool", 150, 200, 0.3);
+    culture("fountain-court", 140, 175, 0.6);
+    culture("orange-court", 200, 240, 0.2);
+    culture("pavilion", 165, 188, 0.3);
+    culture("terraced-garden", 490, 170, -Math.PI / 2);
+    for (const [fx, fz, fr] of [[185, 150, 11], [110, 225, 8], [218, 148, 7], [MARKET[0], MARKET[1] - 23, 8], [150, 200, 12], [140, 175, 9], [200, 240, 10], [165, 188, 4], [490, 170, 11]] as const)
       footprints.push({ x: fx, z: fz, r: fr });
   }
   for (let i = 0; i < 9; i++) {
