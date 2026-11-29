@@ -8,7 +8,7 @@ import { REGION_HINT_COST, ROUNDS_PER_GAME, TOLERANCE_KM, centuryTally, dailyRou
 import { SAVE_KEY, emptySave, readSave, resumable, writeSave, type AtlasSave } from "../save";
 import { probeWebGPU } from "@im/kernel/capability";
 import { Globe, LAND } from "./globe";
-import { emblemImage, useEmblem } from "@im/platform/emblem";
+import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
 /** The game's emblem, made once and moved with the header when it is drawn again. */
 let emblemNode: HTMLImageElement | null = null;
 const gameEmblem = (): HTMLImageElement => {
@@ -157,7 +157,7 @@ async function main(): Promise<void> {
       "div",
       { class: "row spread" },
       // The ISO date is left-to-right text inside a right-to-left line, so it is isolated or it would be reordered.
-      el("div", {}, el("h1", {}, gameEmblem(), strings.title), el("div", { class: "kicker" }, state.mode === "daily" ? strings.daily : strings.practice, state.mode === "daily" ? " · " : null, state.mode === "daily" ? el("bdi", { dir: "ltr", textContent: state.key }) : null)),
+      el("div", {}, el("h1", {}, gameEmblem(), titleFont(el("span", { textContent: strings.title }), "atlas", lang)), el("div", { class: "kicker" }, state.mode === "daily" ? strings.daily : strings.practice, state.mode === "daily" ? " · " : null, state.mode === "daily" ? el("bdi", { dir: "ltr", textContent: state.key }) : null)),
       // Released on 28 November 2026 by the founder's decision (docs/gaming/spec-production/release-status.json): no
       // prototype label.
     );

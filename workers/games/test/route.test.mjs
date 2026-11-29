@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { CHANNEL_KEY, IMMUTABLE, PREFIX, RELEASE_ID, SHORT, cacheControl, contentType, mediaKey, parseChannel, parseRange, releaseKey, resolve, securityHeaders } from "../src/route.js";
+import { CHANNEL_KEY, IMMUTABLE, PREFIX, RELEASE_ID, SHORT, cacheControl, contentType, crossOrigin, mediaKey, parseChannel, parseRange, releaseKey, resolve, securityHeaders } from "../src/route.js";
 
 test("a folder answers with its index page, and a folder asked for without its slash is redirected", () => {
   assert.deepEqual(resolve("/"), { type: "file", path: "index.html" });
@@ -108,4 +108,14 @@ test("a span of bytes is read strictly", () => {
   assert.deepEqual(parseRange("bytes=0-99999", 1000), { offset: 0, length: 1000 });
   for (const bad of ["bytes=1000-", "bytes=500-100", "bytes=-0"]) assert.equal(parseRange(bad, 1000), "invalid", bad);
   for (const ignored of [null, undefined, "", "bytes=-", "bytes=a-b", "items=0-5", "bytes=0-5,10-15"]) assert.equal(parseRange(ignored, 1000), null, String(ignored));
+});
+
+test("only the title fonts are shared across origins, and only with the museum's own sites", () => {
+  assert.deepEqual(crossOrigin("media/models/fonts/granada-latin.woff2", "https://islam.museum"), { "access-control-allow-origin": "https://islam.museum", vary: "Origin" });
+  assert.deepEqual(crossOrigin("media/models/fonts/granada-latin.woff2", "https://uat.islam.museum"), { "access-control-allow-origin": "https://uat.islam.museum", vary: "Origin" });
+  assert.deepEqual(crossOrigin("media/models/fonts/granada-latin.woff2", "https://example.com"), { vary: "Origin" });
+  assert.deepEqual(crossOrigin("media/models/fonts/granada-latin.woff2", null), { vary: "Origin" });
+  assert.deepEqual(crossOrigin("media/models/emblems/granada-128.webp", "https://islam.museum"), {});
+  assert.deepEqual(crossOrigin("media/music/a.m4a", "https://islam.museum"), {});
+  assert.equal(contentType("media/models/fonts/granada-latin.woff2"), "font/woff2");
 });

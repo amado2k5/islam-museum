@@ -1,7 +1,7 @@
 // The games host: one Worker that answers https://games.islam.museum (and, as its UAT twin, uat-games.islam.museum)
 // from objects under games/ in the environment's own R2 bucket. It runs no game logic and keeps no state about a
 // visitor: a path comes in, one object goes out, with the headers the host decides.
-import { CHANNEL_KEY, MEDIA_CACHE, ROBOTS_DISALLOW_TEXT, cacheControl, contentType, mediaKey, parseChannel, parseRange, releaseKey, resolve, robotsDisallowed, securityHeaders } from "./route.js";
+import { CHANNEL_KEY, MEDIA_CACHE, ROBOTS_DISALLOW_TEXT, cacheControl, contentType, crossOrigin, mediaKey, parseChannel, parseRange, releaseKey, resolve, robotsDisallowed, securityHeaders } from "./route.js";
 
 /** How long one running copy of the Worker trusts the pointer before reading it again. A release is live everywhere within this time. */
 export const CHANNEL_TTL_MS = 30_000;
@@ -43,7 +43,7 @@ export default {
       const key = mediaKey(target.path);
       const whole = await env.GAMES_BUCKET.head(key);
       if (!whole) return respond(null, 404, { "cache-control": "no-store" });
-      const base = { "content-type": contentType(target.path), "cache-control": MEDIA_CACHE, etag: whole.httpEtag, "accept-ranges": "bytes" };
+      const base = { "content-type": contentType(target.path), "cache-control": MEDIA_CACHE, etag: whole.httpEtag, "accept-ranges": "bytes", ...crossOrigin(target.path, request.headers.get("origin")) };
       const range = parseRange(request.headers.get("range"), whole.size);
       if (range === "invalid") return respond(null, 416, { ...base, "content-range": `bytes */${whole.size}` });
       if (!range && request.headers.get("if-none-match") === whole.httpEtag) return respond(null, 304, base);

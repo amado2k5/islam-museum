@@ -37,8 +37,14 @@ const filmsOf = (id: string): { url: string; in: "en" | "ar" }[] => {
 };
 // A parenthesis round Arabic script is isolated in Arabic and Urdu, so that it is not mirrored (AGENTS.md).
 const paren = (text: string) => (lang === "ar" || lang === "ur" ? `\u2066(${text})\u2069` : `(${text})`);
+/** Each game's name in its own title font, served by the games host (gaming/art/title-fonts.py: OFL fonts cut to the
+ * letters of the name). Only the script this page's language needs is named; until a font has loaded, or if it is not
+ * on the host, the name keeps the site's own font. */
+const SCRIPT = lang === "ar" ? "arabic" : lang === "ur" ? "urdu" : "latin";
+const titleFaces = GAMES.map((id) => `@font-face { font-family: "im-title-${id}"; src: url("${HOST}/media/models/fonts/${id}-${SCRIPT}.woff2") format("woff2"); font-display: swap; }`).join("\n");
 ---
 <BaseLayout lang={lang} title={G.title} description={G.lede} path={`/${lang}/games/`}>
+  <style is:inline set:html={titleFaces}></style>
   <div data-pagefind-body>
   <PageHeader title={G.title} lede={G.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: G.title }]} crumbsLabel={T.entity.breadcrumb} />
 
@@ -51,7 +57,7 @@ const paren = (text: string) => (lang === "ar" || lang === "ur" ? `\u2066(${text
           return (
             <li class="g-card">
               <span class="g-emblem" style={emblem(id)} aria-hidden="true"></span>
-              <h3>{item.name}{!RELEASED.has(id) && <> <span class="g-tag ui">{G.prototype}</span></>}</h3>
+              <h3><span class="g-name" style={`font-family: "im-title-${id}", inherit;`}>{item.name}</span>{!RELEASED.has(id) && <> <span class="g-tag ui">{G.prototype}</span></>}</h3>
               {item.tagline && <p class="ui muted g-tagline">{item.tagline}</p>}
               <p>{item.blurb}</p>
               <p class="ui"><a class="g-play" href={`${HOST}/${id}/?lang=${lang}`} rel="noopener" aria-label={`${G.play}: ${item.name}`}>{G.play} <span aria-hidden="true">↗</span></a> <span class="muted">{G.opens}</span></p>

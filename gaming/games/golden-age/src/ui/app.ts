@@ -21,7 +21,7 @@ import { startGamepad } from "@im/platform/gamepad";
 import { installKeymap, type Action } from "@im/platform/keymap";
 import { keymapPanel } from "@im/platform/keymap-panel";
 import { TEXT_SIZES, applyTextSize, readTextSize, type TextSize } from "./text-size";
-import { emblemImage, useEmblem } from "@im/platform/emblem";
+import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
 /** The game's emblem, made once and moved with the header when it is drawn again. */
 let emblemNode: HTMLImageElement | null = null;
 const gameEmblem = (): HTMLImageElement => {
@@ -411,7 +411,7 @@ async function main(): Promise<void> {
     });
     swap(
       barMain,
-      el("div", { class: "brand" }, el("h1", {}, gameEmblem(), t("title")), el("span", { class: "sub" }, t(`scenario_${scenarioKind(scenario.id)}`), " · ", el("span", { class: "badge", textContent: t("prototype") }))),
+      el("div", { class: "brand" }, el("h1", {}, gameEmblem(), titleFont(el("span", { textContent: t("title") }), "golden-age", lang)), el("span", { class: "sub" }, t(`scenario_${scenarioKind(scenario.id)}`), " · ", el("span", { class: "badge", textContent: t("prototype") }))),
       el("div", { class: "when", id: "when" }, icon("season"), el("span", {}, el("strong", { textContent: t("calendar", { year: c.year, season: t(`season_${c.soy}`) }) }), el("small", { textContent: t("seasons_left", { n: g.seasonsLeft }) }))),
       el("div", { class: "stocks" }, ...chips),
     );
