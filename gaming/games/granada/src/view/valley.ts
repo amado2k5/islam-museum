@@ -745,6 +745,7 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
     crown.push([HILL.x + Math.cos(a) * rr * 1.25, HILL.z + Math.sin(a) * rr * 0.8]);
   }
   const wallTint: Rgb = [0.86, 0.6, 0.44];
+  const hillGate: { v: { x: number; z: number; yaw: number } | null } = { v: null };
   crown.forEach((p, i) => {
     const q = crown[(i + 1) % crown.length]!;
     if (!authoredHill) {
@@ -763,6 +764,7 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
       const wx = p[0] + (q[0] - p[0]) * t;
       const wz = p[1] + (q[1] - p[1]) * t;
       const gate = i === HILL_GATE && k === Math.floor(n / 2);
+      if (gate) hillGate.v = { x: wx, z: wz, yaw };
       kit.push({ piece: gate ? "gate" : "wall", x: wx, y: y(wx, wz) - 2.2, z: wz, yaw, scale: 1.25, sx: gate ? 1 : l / n / 12.5, tint: [1, 1, 1], lot: null });
       // Scaffolding against the outer face of the stretch beside the gate, where the wall is being raised.
       if (i === HILL_GATE - 1 && k >= n - 3) kit.push({ piece: "scaffold", x: wx + Math.sin(yaw) * 2.4, y: y(wx, wz) - 1.0, z: wz + Math.cos(yaw) * 2.4, yaw: yaw + Math.PI, scale: 1.2, tint: [1, 1, 1], lot: null });
@@ -771,8 +773,31 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
     kit.push({ piece: "tower", x: p[0], y: y(p[0], p[1]) - 2.5, z: p[1], yaw: (i / 14) * Math.PI * 2, scale: 1.5 + (i % 3) * 0.12, tint: [1, 1, 1], lot: null });
   });
   if (authoredHill) {
-    kit.push({ piece: "palace", x: HILL.x, y: y(HILL.x, HILL.z) - 0.4, z: HILL.z, yaw: -Math.PI / 2 - 0.25, scale: 1, tint: [1, 1, 1], lot: null });
+    const palaceYaw = -Math.PI / 2 - 0.25;
+    kit.push({ piece: "palace", x: HILL.x, y: y(HILL.x, HILL.z) - 0.4, z: HILL.z, yaw: palaceYaw, scale: 1, tint: [1, 1, 1], lot: null });
     kit.push({ piece: "estate", x: ESTATE.x, y: Math.min(y(ESTATE.x - 9, ESTATE.z - 13), y(ESTATE.x + 9, ESTATE.z + 13), y(ESTATE.x, ESTATE.z)) - 0.1, z: ESTATE.z, yaw: ESTATE.yaw, scale: 1, tint: [1, 1, 1], lot: null });
+    // The castle kit's buildings within the walls: the keep behind the palace, a courtyard before it, a wing to
+    // either side of the forecourt, and a watchtower on each flank. `f` is the palace's front direction, `u` its width.
+    const fx = Math.sin(palaceYaw), fz = Math.cos(palaceYaw);
+    const ux = Math.cos(palaceYaw), uz = -Math.sin(palaceYaw);
+    const castleAt = (dx: number, dz: number) => ({ x: HILL.x + dx, z: HILL.z + dz });
+    const at = (p: { x: number; z: number }) => y(p.x, p.z) - 0.4;
+    const keep = castleAt(-fx * 52, -fz * 52);
+    kit.push({ piece: "keep", x: keep.x, y: at(keep), z: keep.z, yaw: palaceYaw, scale: 1.5, tint: [1, 1, 1], lot: null });
+    const court = castleAt(fx * 58, fz * 58);
+    kit.push({ piece: "courtyard", x: court.x, y: at(court), z: court.z, yaw: palaceYaw, scale: 1, tint: [1, 1, 1], lot: null });
+    for (const s of [-1, 1]) {
+      const wing = castleAt(fx * 42 + ux * 58 * s, fz * 42 + uz * 58 * s);
+      kit.push({ piece: "palace-wing", x: wing.x, y: at(wing), z: wing.z, yaw: palaceYaw, scale: 1.25, tint: [1, 1, 1], lot: null });
+      const watch = castleAt(ux * 78 * s + fx * 15, uz * 78 * s + fz * 15);
+      kit.push({ piece: "watchtower", x: watch.x, y: at(watch), z: watch.z, yaw: Math.atan2(watch.x - HILL.x, watch.z - HILL.z), scale: 1.4, tint: [1, 1, 1], lot: null });
+    }
+    // The barbican stands outside the gate, its own gate in line with the wall's.
+    if (hillGate.v) {
+      const bx = hillGate.v.x + Math.sin(hillGate.v.yaw) * 8.5;
+      const bz = hillGate.v.z + Math.cos(hillGate.v.yaw) * 8.5;
+      kit.push({ piece: "barbican", x: bx, y: y(bx, bz) - 1.6, z: bz, yaw: hillGate.v.yaw, scale: 1.3, tint: [1, 1, 1], lot: null });
+    }
   }
   for (let i = 0; i < 9; i++) {
     const a = rng.range(0, Math.PI * 2);

@@ -38,7 +38,7 @@ const inspect = (path: string) => {
 };
 
 const entries: Entry[] = readFileSync(MANIFEST, "utf8").split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line));
-const groups = new Set(["GR-A", "GR-B", "GR-C", "GR-D", "GR-E", "GR-F", "GR-G"]);
+const groups = new Set(["GR-A", "GR-B", "GR-C", "GR-D", "GR-E", "GR-F", "GR-G", "GR-H"]);
 const selected = entries.filter((e) => e.path.startsWith("granada/") && e.group && groups.has(String(e.group)));
 const results: Result[] = [];
 const draftAssets: unknown[] = [];
@@ -59,6 +59,10 @@ for (const e of selected) {
       if (!info.transparent) faults.push("alpha:true but no transparent pixels");
     }
     const isIcon = e.path.includes("/icons/");
+    const isCursor = e.path.includes("/icons/cursors/");
+    const isFrame = e.path.includes("/ui/frames/");
+    const isCrest = e.path.includes("/ui/crest/");
+    const isPlacement = e.path.includes("/ui/placement/");
     if (isIcon) {
       if (info.width !== info.height) faults.push(`icon is not square: ${info.width}x${info.height}`);
       if (info.bbox) {
@@ -75,7 +79,11 @@ for (const e of selected) {
       const rel = e.path.slice("granada/".length).replace(/\.[^.]+$/, "");
       const outDir = join(WEB_ROOT, dirname(rel));
       mkdirSync(outDir, { recursive: true });
-      const sizes: number[][] = isIcon ? [[128, 128], [256, 256]]
+      const sizes: number[][] = isCursor ? [[32,32]]
+        : isIcon ? [[128,128],[256,256]]
+        : isCrest ? [[256,256]]
+        : isPlacement ? [[512,512]]
+        : isFrame ? [[info.width,info.height]]
         : e.path.includes("/catalogue/") ? [[384, 288]]
         : e.path.includes("/chain/") ? [[384, 256]]
         : e.path.includes("/field/") ? [[384, 384]]
@@ -84,8 +92,8 @@ for (const e of selected) {
         : [];
       const files: unknown[] = [];
       for (const [width, height] of sizes) {
-        const suffix = isIcon ? (width === 128 ? "-128" : "-256") : "";
-        const destination = join(WEB_ROOT, `${rel}${suffix}.webp`);
+        const suffix = isCursor ? "-32" : isCrest ? "-256" : isPlacement ? "-512" : isIcon ? (width === 128 ? "-128" : "-256") : "";
+        const destination = join(WEB_ROOT, `${rel}${suffix}${isCursor ? ".png" : ".webp"}`);
         let webpSource = source;
         if (repairs.length) {
           const repairDir = "/tmp/granada-art-repairs";
@@ -113,7 +121,18 @@ for (const e of selected) {
           ].join("\n");
           run("python3", ["-c", repairCode, source, webpSource, String(width), String(height)]);
         }
-        run("cwebp", ["-quiet", "-q", "80", ...(e.alpha ? ["-alpha_q", "90"] : []), webpSource, "-o", destination]);
+        if (isCursor) {
+          const pngCode = [
+            "import sys",
+            "from PIL import Image",
+            "src,dst,w,h=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4])",
+            'im=Image.open(src).convert("RGBA")',
+            "im.resize((w,h),Image.Resampling.LANCZOS).save(dst,'PNG')",
+          ].join("\n");
+          run("python3", ["-c", pngCode, webpSource, destination, String(width), String(height)]);
+        } else {
+          run("cwebp", ["-quiet", "-q", "80", ...(e.alpha ? ["-alpha_q", "90"] : []), "-resize", String(width), String(height), webpSource, "-o", destination]);
+        }
         const digest = createHash("sha256").update(readFileSync(destination)).digest("hex");
         files.push({ path: `granada/ns-ui/${relative(WEB_ROOT, destination).replace(/\\\\/g, "/")}`, bytes: statSync(destination).size, sha256: digest });
       }

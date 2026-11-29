@@ -35,3 +35,10 @@
 - Scope: the supplied C1–C4 implementation brief; internal tools/evidence only, non-impacting.
 - C1: static 918-file inventory, source-file inspection and per-character reports; six fixture tests cover missing files, failures, square names, pose measurements and hashes. GR-H source and work-pose naming assumptions are recorded in the inventory.
 - Full validation and PR: pending.
+
+## Copilot C1–C4 — 29 November 2026
+
+- C1: added `gaming/tools/copilot-art-status.ts`, `art:status`, `copilot-art-status.json` and a fixture test. Current totals: Granada 154/196, Hudhud characters 22/380, people 0/264, emblems 18/18. Reports: `docs/gaming/evidence/copilot/art-status-2026-11-29.md` and `docs/gaming/evidence/copilot/art-status.json`.
+- C2: GR-A, GR-B, GR-G and GR-H intake reran; 162 files selected, 0 intake faults. GR-H WebP/PNG outputs and manifest draft refreshed.
+- C3: gap share reran at 1500×860: 9/21 (42.9%). The six-pair performance rerun had no draw-call or triangle growth above 15%; the baseline was not changed.
+- C4: all nine games, four sizes, window and full screen passed; 108 screens looked at, 0 fit faults. Report: `docs/gaming/evidence/copilot/fit-2026-11-29.md`.

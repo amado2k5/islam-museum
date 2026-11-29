@@ -1,15 +1,15 @@
-{"id":"top-resource-nine","description":"The top bar's nine resource figures","kind":"panel","selector":"header.bar"}
+{"id":"top-resource-nine","description":"The top bar's nine resource figures","kind":"panel","selector":".bar .stats .gr-icon"}
 {"id":"rail-eight","description":"The rail's eight navigation parts","kind":"panel","selector":"nav.rail"}
 {"id":"objectives-list","description":"The current objectives list","kind":"panel","selector":"#objectives"}
 {"id":"field-card","description":"A field card with harvest and selling controls","kind":"panel","selector":"#field-pop"}
-{"id":"market-table","description":"The market table with trends","kind":"panel","selector":"#gr-market-table"}
+{"id":"market-table","description":"The market table with trends","kind":"panel","selector":"[data-part=\"market-table\"]"}
 {"id":"merchant-contract","description":"The merchant contract panel","kind":"panel","selector":"[data-part=\"contract\"]"}
-{"id":"production-chain","description":"The olive oil production chain strip","kind":"panel","selector":"[data-part=\"chain\"]"}
-{"id":"catalogue-strip","description":"The seven-category construction catalogue","kind":"panel","selector":"[data-part=\"catalogue\"]"}
-{"id":"regional-map","description":"The regional map with selectable layers","kind":"panel","selector":"svg.map"}
+{"id":"production-chain","description":"The olive oil production chain strip","kind":"panel","selector":"#dock [data-part=\"chain\"]"}
+{"id":"catalogue-strip","description":"The seven-category construction catalogue","kind":"panel","selector":"[data-part=\"catalogue-strip\"]"}
+{"id":"regional-map","description":"The regional map with selectable layers","kind":"panel","selector":"#regiondock"}
 {"id":"security-panel","description":"The kingdom security panel","kind":"panel","selector":"#gr-security"}
 {"id":"season-panel","description":"The season and year panel","kind":"panel","selector":"#seasonbox"}
-{"id":"warning-banners","description":"Visible warning banners","kind":"panel","selector":"[data-part=\"warnings\"]"}
+{"id":"warning-banners","description":"Visible warning banners","kind":"panel","selector":"#banners .banner"}
 {"id":"port","description":"The port scene element","kind":"figure","selector":"#gr-port"}
 {"id":"ship","description":"The ship scene element","kind":"model","selector":"#gr-ship"}
 {"id":"waterfall","description":"The waterfall scene element","kind":"figure","selector":"#gr-waterfall"}

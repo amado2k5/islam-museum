@@ -1116,6 +1116,28 @@ export class ValleyRenderer {
       } catch (e) {
         this.modelFailures.push(`granada/landmarks: ${e instanceof Error ? e.message : String(e)}`);
       }
+      // The castle kit: the hill's own wall, towers and gate, and the buildings within them. Its pieces take the
+      // names the wall grid already asks for, so they stand where the town kit's stood; without the file nothing changes.
+      try {
+        const castle = await loadModel("granada/ns/catalogue-castle.gltf");
+        take(castle);
+        // The grid asks for "wall"; the catalogue calls the piece wall-segment. The alias keeps the town kit's wall
+        // standing if the castle file never arrives.
+        const wall = pieces.get("wall-segment");
+        if (wall) pieces.set("wall", wall);
+        this.models.push("granada/catalogue-castle");
+        try {
+          const castleLod1 = await loadModel("granada/ns/catalogue-castle-lod1.gltf");
+          take(castleLod1, lod1Pieces);
+          const wallLod1 = lod1Pieces.get("wall-segment");
+          if (wallLod1) lod1Pieces.set("wall", wallLod1);
+          this.models.push("granada/catalogue-castle-lod1");
+        } catch (e) {
+          this.modelFailures.push(`granada/catalogue-castle-lod1: ${e instanceof Error ? e.message : String(e)}`);
+        }
+      } catch (e) {
+        this.modelFailures.push(`granada/catalogue-castle: ${e instanceof Error ? e.message : String(e)}`);
+      }
       return { pieces, lod1Pieces };
     } catch (e) {
       this.modelFailures.push(`granada/town: ${e instanceof Error ? e.message : String(e)}`);

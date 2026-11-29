@@ -17,7 +17,7 @@ argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 # (subdirectory of the models dir, asset names): the set of two, the landmarks and the mill in "2",
 # and the palace the game actually stands in "p1".
 ROOT = os.path.abspath(argv[0]) if argv else os.path.abspath("gaming/media/models/granada")
-JOBS = [("2", ["town", "landmarks", "mill"]), ("p1", ["palace"])]
+JOBS = [("2", ["town", "landmarks", "mill"]), ("p1", ["palace"]), ("ns", ["catalogue-castle"])]
 RATIO = 0.5
 
 
