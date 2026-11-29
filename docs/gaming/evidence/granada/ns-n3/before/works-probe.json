@@ -1,0 +1,251 @@
+{
+  "poses": {
+    "estate": {
+      "tx": 512,
+      "ty": 14,
+      "tz": 96,
+      "yaw": 0.4,
+      "pitch": 0.42,
+      "distance": 170
+    },
+    "river-noria": {
+      "tx": 575,
+      "ty": 12,
+      "tz": -152,
+      "yaw": -0.5,
+      "pitch": 0.4,
+      "distance": 110
+    },
+    "river-mill": {
+      "tx": 600,
+      "ty": 14,
+      "tz": -150,
+      "yaw": 0.9,
+      "pitch": 0.4,
+      "distance": 120
+    }
+  },
+  "result": {
+    "estate": {
+      "info": {
+        "drawCalls": 815,
+        "triangles": 3480305,
+        "geometries": 243,
+        "textures": 87,
+        "cpuRenderMs": 5.199999988079071,
+        "engine": "three r187 webgpu",
+        "pixels": [
+          1920,
+          941
+        ],
+        "walkers": 14,
+        "atWork": 0,
+        "models": [
+          "granada/ground-atlas",
+          "granada/tile-lime-plaster-wall",
+          "granada/tile-clay-roof",
+          "granada/tile-timber-planks",
+          "granada/tile-rubble-stone-wall",
+          "granada/tile-rammed-earth-wall",
+          "granada/tile-river-water",
+          "granada/tile-canal-water",
+          "granada/sierra-strips",
+          "granada/town",
+          "granada/town-lod1",
+          "granada/landmarks",
+          "granada/landmarks-lod1",
+          "granada/palace-lod1",
+          "granada/palace",
+          "granada/catalogue-castle",
+          "granada/catalogue-castle-lod1",
+          "granada/sky-spring-morning",
+          "granada/animals/sheep",
+          "granada/animals/horse",
+          "granada/animals/goat",
+          "granada/animals/ox",
+          "granada/animals/camel",
+          "granada/animals/donkey",
+          "granada/mill",
+          "granada/mill-lod1"
+        ],
+        "modelFailures": [
+          "granada/catalogue-works: fetch for \"http://127.0.0.1:51491/media/models/granada/ns/catalogue-works-MISSING.gltf\" responded with 404: Not Found"
+        ],
+        "eased": 0
+      },
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 445,
+        "lod1Visible": 443,
+        "lod1Hidden": 0
+      }
+    },
+    "river-noria": {
+      "info": {
+        "drawCalls": 772,
+        "triangles": 3546947,
+        "geometries": 243,
+        "textures": 87,
+        "cpuRenderMs": 5.400000035762787,
+        "engine": "three r187 webgpu",
+        "pixels": [
+          1920,
+          941
+        ],
+        "walkers": 14,
+        "atWork": 0,
+        "models": [
+          "granada/ground-atlas",
+          "granada/tile-lime-plaster-wall",
+          "granada/tile-clay-roof",
+          "granada/tile-timber-planks",
+          "granada/tile-rubble-stone-wall",
+          "granada/tile-rammed-earth-wall",
+          "granada/tile-river-water",
+          "granada/tile-canal-water",
+          "granada/sierra-strips",
+          "granada/town",
+          "granada/town-lod1",
+          "granada/landmarks",
+          "granada/landmarks-lod1",
+          "granada/palace-lod1",
+          "granada/palace",
+          "granada/catalogue-castle",
+          "granada/catalogue-castle-lod1",
+          "granada/sky-spring-morning",
+          "granada/animals/sheep",
+          "granada/animals/horse",
+          "granada/animals/goat",
+          "granada/animals/ox",
+          "granada/animals/camel",
+          "granada/animals/donkey",
+          "granada/mill",
+          "granada/mill-lod1"
+        ],
+        "modelFailures": [
+          "granada/catalogue-works: fetch for \"http://127.0.0.1:51491/media/models/granada/ns/catalogue-works-MISSING.gltf\" responded with 404: Not Found"
+        ],
+        "eased": 0
+      },
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 445,
+        "lod1Visible": 443,
+        "lod1Hidden": 0
+      }
+    },
+    "river-mill": {
+      "info": {
+        "drawCalls": 883,
+        "triangles": 3636666,
+        "geometries": 243,
+        "textures": 87,
+        "cpuRenderMs": 4.5,
+        "engine": "three r187 webgpu",
+        "pixels": [
+          1920,
+          941
+        ],
+        "walkers": 14,
+        "atWork": 0,
+        "models": [
+          "granada/ground-atlas",
+          "granada/tile-lime-plaster-wall",
+          "granada/tile-clay-roof",
+          "granada/tile-timber-planks",
+          "granada/tile-rubble-stone-wall",
+          "granada/tile-rammed-earth-wall",
+          "granada/tile-river-water",
+          "granada/tile-canal-water",
+          "granada/sierra-strips",
+          "granada/town",
+          "granada/town-lod1",
+          "granada/landmarks",
+          "granada/landmarks-lod1",
+          "granada/palace-lod1",
+          "granada/palace",
+          "granada/catalogue-castle",
+          "granada/catalogue-castle-lod1",
+          "granada/sky-spring-morning",
+          "granada/animals/sheep",
+          "granada/animals/horse",
+          "granada/animals/goat",
+          "granada/animals/ox",
+          "granada/animals/camel",
+          "granada/animals/donkey",
+          "granada/mill",
+          "granada/mill-lod1"
+        ],
+        "modelFailures": [
+          "granada/catalogue-works: fetch for \"http://127.0.0.1:51491/media/models/granada/ns/catalogue-works-MISSING.gltf\" responded with 404: Not Found"
+        ],
+        "eased": 0
+      },
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 445,
+        "lod1Visible": 443,
+        "lod1Hidden": 0
+      }
+    }
+  },
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}
