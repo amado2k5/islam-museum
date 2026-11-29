@@ -758,7 +758,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "0992ed1b9e058adb1856024c45f5c637f4bf15e37fd4d48ec632a18215229e22"
+     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
     }
    ],
    "objects": [
@@ -994,7 +994,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "0992ed1b9e058adb1856024c45f5c637f4bf15e37fd4d48ec632a18215229e22"
+     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
     }
    ],
    "objects": [
@@ -1186,7 +1186,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "0992ed1b9e058adb1856024c45f5c637f4bf15e37fd4d48ec632a18215229e22"
+     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
     }
    ],
    "objects": [
@@ -1640,7 +1640,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "0992ed1b9e058adb1856024c45f5c637f4bf15e37fd4d48ec632a18215229e22"
+     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
     }
    ],
    "objects": [
@@ -1708,12 +1708,12 @@
     "plaster_warm"
    ],
    "triangles": 5668,
-   "bytes": 7679293,
+   "bytes": 7692429,
    "files": [
     {
      "path": "granada/ns/catalogue-castle-lod1.gltf",
-     "bytes": 34881,
-     "sha256": "d44172291727a32c1431360a4e94a90a3aed56ad22f3dea3e330f6f25cd4524f"
+     "bytes": 48017,
+     "sha256": "cf6d78a372370a13da11bd81335eb2118e11d3541d2fe5de540cc458c89972ce"
     },
     {
      "path": "granada/ns/catalogue-castle-lod1.bin",
@@ -1839,6 +1839,578 @@
      "path": "granada/2/textures/plaster_warm_orm.jpg",
      "bytes": 102840,
      "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    }
+   ]
+  },
+  {
+   "id": "granada/catalogue-works",
+   "game": "granada",
+   "title": "The works kit: granary, threshing floor, oil press, noria, watermill, kiln, silk workshop, warehouse, carpenter's yard, beehives",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: photographs given to the public domain by Poly Haven, named in art/sources.json, where this machine had them; painted by the scripts where it did not",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own; the photographed surfaces stay public domain (CC0)",
+   "surfaces": [
+    "white_stucco_02",
+    "clay_roof_tiles_02",
+    "rustic_stone_wall_02",
+    "weathered_brown_planks",
+    "cobblestone_floor_04"
+   ],
+   "kit": {
+    "granary": {
+     "footprint": [
+      15.5,
+      9.5,
+      8.8
+     ],
+     "triangles": 612
+    },
+    "threshing-floor": {
+     "footprint": [
+      17.4,
+      17.4,
+      1.6
+     ],
+     "triangles": 396
+    },
+    "oil-press": {
+     "footprint": [
+      4.8,
+      3.8,
+      5.0
+     ],
+     "triangles": 312
+    },
+    "irrigation-noria": {
+     "footprint": [
+      5.8,
+      6.0,
+      4.2
+     ],
+     "triangles": 308
+    },
+    "works-wheel": {
+     "footprint": [
+      0.9,
+      5.8,
+      5.8
+     ],
+     "triangles": 2256
+    },
+    "watermill": {
+     "footprint": [
+      10.6,
+      7.6,
+      7.7
+     ],
+     "triangles": 696
+    },
+    "pottery-kiln": {
+     "footprint": [
+      5.4,
+      5.4,
+      5.6
+     ],
+     "triangles": 404
+    },
+    "silk-workshop": {
+     "footprint": [
+      13.5,
+      8.0,
+      6.7
+     ],
+     "triangles": 1280
+    },
+    "warehouse": {
+     "footprint": [
+      16.6,
+      12.4,
+      9.2
+     ],
+     "triangles": 612
+    },
+    "carpenter-yard": {
+     "footprint": [
+      8.4,
+      4.6,
+      3.6
+     ],
+     "triangles": 824
+    },
+    "beehives": {
+     "footprint": [
+      9.4,
+      1.6,
+      1.8
+     ],
+     "triangles": 520
+    }
+   },
+   "sources": [
+    {
+     "path": "art/blender/common.py",
+     "sha256": "0b9a4ce8ee3efeefb246c78301170bf03256d20d63d575f93ae57bda473a9915"
+    },
+    {
+     "path": "art/blender/kit.py",
+     "sha256": "2f6e06dd53a3dc19d3bae51a394ac41daab84200065391fbbffa096e76f31496"
+    },
+    {
+     "path": "art/blender/granada_works.py",
+     "sha256": "b9cae2336a7f469fbc0c095b66bcfe09b7891b125a9c021d7d73bc414b22ef70"
+    }
+   ],
+   "objects": [
+    "beehives",
+    "carpenter-yard",
+    "granary",
+    "irrigation-noria",
+    "oil-press",
+    "pottery-kiln",
+    "silk-workshop",
+    "threshing-floor",
+    "warehouse",
+    "watermill",
+    "works-wheel"
+   ],
+   "placed": {
+    "beehives": [
+     0,
+     0,
+     0
+    ],
+    "carpenter-yard": [
+     0,
+     0,
+     0
+    ],
+    "granary": [
+     0,
+     0,
+     0
+    ],
+    "irrigation-noria": [
+     0,
+     0,
+     0
+    ],
+    "oil-press": [
+     0,
+     0,
+     0
+    ],
+    "pottery-kiln": [
+     0,
+     0,
+     0
+    ],
+    "silk-workshop": [
+     0,
+     0,
+     0
+    ],
+    "threshing-floor": [
+     0,
+     0,
+     0
+    ],
+    "warehouse": [
+     0,
+     0,
+     0
+    ],
+    "watermill": [
+     0,
+     0,
+     0
+    ],
+    "works-wheel": [
+     0,
+     0,
+     0
+    ]
+   },
+   "materials": [
+    "wood",
+    "earth",
+    "dark",
+    "stone",
+    "plaster",
+    "plaster_warm",
+    "rooftile",
+    "plaster_red",
+    "cobble"
+   ],
+   "triangles": 8220,
+   "bytes": 7977530,
+   "files": [
+    {
+     "path": "granada/ns/catalogue-works.gltf",
+     "bytes": 53446,
+     "sha256": "85bb2825eef1a72fee455cdf06f2b8131d68c9ac5a6f4705cc51d1d071060271"
+    },
+    {
+     "path": "granada/ns/catalogue-works.bin",
+     "bytes": 861960,
+     "sha256": "5ed0466153e06dfc1083ba78f14f96de3852eeec446618a7f7b14a7e80e9903b"
+    },
+    {
+     "path": "granada/2/textures/wood_normal.jpg",
+     "bytes": 179091,
+     "sha256": "6ac9e49ad25245642fc98ccf97df5dc92f4838497d7af548b7e46b24fbccfeac"
+    },
+    {
+     "path": "granada/2/textures/wood_base.jpg",
+     "bytes": 275317,
+     "sha256": "f16f1bd4917b4feeb1cb4d83a33e150a328a2d350cfcc07df598c173489a88ef"
+    },
+    {
+     "path": "granada/2/textures/wood_orm.jpg",
+     "bytes": 267353,
+     "sha256": "f9cdb4ca17b3eb3872e439b735dabd25adad4d5eb63157262d551668f901b5c9"
+    },
+    {
+     "path": "granada/2/textures/earth_normal.jpg",
+     "bytes": 846968,
+     "sha256": "3ee29d1ca495c76828c014a66c13a9ec05f0bd665da3c7b1f7be3ed946751eac"
+    },
+    {
+     "path": "granada/2/textures/earth_base.jpg",
+     "bytes": 58651,
+     "sha256": "fec790700f42c06f61954f9618e9873568a8e6c1df20a1d6421886bdf2ef8fa4"
+    },
+    {
+     "path": "granada/2/textures/earth_orm.jpg",
+     "bytes": 107745,
+     "sha256": "b9aa37ef7f7107651e948df3c1289720ea5570a42a61fd7929c36746020654db"
+    },
+    {
+     "path": "granada/2/textures/stone_normal.jpg",
+     "bytes": 488747,
+     "sha256": "9f224159e3a5d3365635742e00efbe5db6c351a2b6941664dcdc6234f3b80fd7"
+    },
+    {
+     "path": "granada/2/textures/stone_base.jpg",
+     "bytes": 294472,
+     "sha256": "fd7c3ed9873471f4c25a823d3ca10568ce7bf246372b8a71765c039b3ca5b2e0"
+    },
+    {
+     "path": "granada/2/textures/stone_orm.jpg",
+     "bytes": 173326,
+     "sha256": "4b09ea633d3b0ee78ae63b1f453d18538b98cd92683121290f6061328ae5f899"
+    },
+    {
+     "path": "granada/2/textures/plaster_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_base.jpg",
+     "bytes": 276340,
+     "sha256": "caf8c028b10335a04eadb5bdadaac2ef633968d01e275b5db7f61a233401f2cf"
+    },
+    {
+     "path": "granada/2/textures/plaster_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_base.jpg",
+     "bytes": 251880,
+     "sha256": "681fc37ac4f7bb14d02724a7c89b929cc046f5794aa05519a7d73fbc8f8d073c"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/rooftile_normal.jpg",
+     "bytes": 362450,
+     "sha256": "a0985208d3db004d7544ef066014ef6b29815aa55e98d18db1c9f2c1ff1eae8f"
+    },
+    {
+     "path": "granada/2/textures/rooftile_base.jpg",
+     "bytes": 328786,
+     "sha256": "89636d288f5638b36166ad2fe462647c3f30aac0f8b4c9f2368ca120fc224f72"
+    },
+    {
+     "path": "granada/2/textures/rooftile_orm.jpg",
+     "bytes": 82064,
+     "sha256": "3608035f17a4564866003efe9619886c4a4ff7a53e88e16ba2718ad92476a8b5"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_base.jpg",
+     "bytes": 211514,
+     "sha256": "b5d7eb315e6e71db1e8e0657c9d2c55aac107011aea1dcbafd9fbb955ea2493c"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/cobble_normal.jpg",
+     "bytes": 373781,
+     "sha256": "171ee02cd9675e968278220eb0f88e568f5a34c1d364de42552061728d936822"
+    },
+    {
+     "path": "granada/2/textures/cobble_base.jpg",
+     "bytes": 359909,
+     "sha256": "d02c50cd27ed78794172bb6f1ecb8566e5e22bd8d2818006ab6eea48e01f38b4"
+    },
+    {
+     "path": "granada/2/textures/cobble_orm.jpg",
+     "bytes": 299550,
+     "sha256": "0f1385347145847e7ae1fe44720e34a107e8eeb8d8b5c601d6345ba3b96bd43c"
+    }
+   ]
+  },
+  {
+   "id": "granada/catalogue-works-lod1",
+   "game": "granada",
+   "title": "The works kit, lighter for the distance",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: photographs given to the public domain by Poly Haven, named in art/sources.json, where this machine had them; painted by the scripts where it did not",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own; the photographed surfaces stay public domain (CC0)",
+   "surfaces": [
+    "white_stucco_02",
+    "clay_roof_tiles_02",
+    "rustic_stone_wall_02",
+    "weathered_brown_planks",
+    "cobblestone_floor_04"
+   ],
+   "sources": [
+    {
+     "path": "art/blender/granada_works.py",
+     "sha256": "b9cae2336a7f469fbc0c095b66bcfe09b7891b125a9c021d7d73bc414b22ef70"
+    },
+    {
+     "path": "art/blender/granada_lods.py",
+     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
+    }
+   ],
+   "objects": [
+    "beehives",
+    "carpenter-yard",
+    "granary",
+    "irrigation-noria",
+    "oil-press",
+    "pottery-kiln",
+    "silk-workshop",
+    "threshing-floor",
+    "warehouse",
+    "watermill",
+    "works-wheel"
+   ],
+   "placed": {
+    "beehives": [
+     0,
+     0,
+     0
+    ],
+    "carpenter-yard": [
+     0,
+     0,
+     0
+    ],
+    "granary": [
+     0,
+     0,
+     0
+    ],
+    "irrigation-noria": [
+     0,
+     0,
+     0
+    ],
+    "oil-press": [
+     0,
+     0,
+     0
+    ],
+    "pottery-kiln": [
+     0,
+     0,
+     0
+    ],
+    "silk-workshop": [
+     0,
+     0,
+     0
+    ],
+    "threshing-floor": [
+     0,
+     0,
+     0
+    ],
+    "warehouse": [
+     0,
+     0,
+     0
+    ],
+    "watermill": [
+     0,
+     0,
+     0
+    ],
+    "works-wheel": [
+     0,
+     0,
+     0
+    ]
+   },
+   "materials": [
+    "wood",
+    "earth",
+    "dark",
+    "stone",
+    "plaster",
+    "plaster_warm",
+    "rooftile",
+    "plaster_red",
+    "cobble"
+   ],
+   "triangles": 4110,
+   "bytes": 7538288,
+   "files": [
+    {
+     "path": "granada/ns/catalogue-works-lod1.gltf",
+     "bytes": 53328,
+     "sha256": "860b2348336934be8046e22ff845e982bdc360e402c4616ed387583c3740b3e3"
+    },
+    {
+     "path": "granada/ns/catalogue-works-lod1.bin",
+     "bytes": 422836,
+     "sha256": "37198f3a8b41f814318cd183c1b092abc6489a50448c94a6dbd0b568481f9ac6"
+    },
+    {
+     "path": "granada/2/textures/wood_normal.jpg",
+     "bytes": 179091,
+     "sha256": "6ac9e49ad25245642fc98ccf97df5dc92f4838497d7af548b7e46b24fbccfeac"
+    },
+    {
+     "path": "granada/2/textures/wood_base.jpg",
+     "bytes": 275317,
+     "sha256": "f16f1bd4917b4feeb1cb4d83a33e150a328a2d350cfcc07df598c173489a88ef"
+    },
+    {
+     "path": "granada/2/textures/wood_orm.jpg",
+     "bytes": 267353,
+     "sha256": "f9cdb4ca17b3eb3872e439b735dabd25adad4d5eb63157262d551668f901b5c9"
+    },
+    {
+     "path": "granada/2/textures/earth_normal.jpg",
+     "bytes": 846968,
+     "sha256": "3ee29d1ca495c76828c014a66c13a9ec05f0bd665da3c7b1f7be3ed946751eac"
+    },
+    {
+     "path": "granada/2/textures/earth_base.jpg",
+     "bytes": 58651,
+     "sha256": "fec790700f42c06f61954f9618e9873568a8e6c1df20a1d6421886bdf2ef8fa4"
+    },
+    {
+     "path": "granada/2/textures/earth_orm.jpg",
+     "bytes": 107745,
+     "sha256": "b9aa37ef7f7107651e948df3c1289720ea5570a42a61fd7929c36746020654db"
+    },
+    {
+     "path": "granada/2/textures/stone_normal.jpg",
+     "bytes": 488747,
+     "sha256": "9f224159e3a5d3365635742e00efbe5db6c351a2b6941664dcdc6234f3b80fd7"
+    },
+    {
+     "path": "granada/2/textures/stone_base.jpg",
+     "bytes": 294472,
+     "sha256": "fd7c3ed9873471f4c25a823d3ca10568ce7bf246372b8a71765c039b3ca5b2e0"
+    },
+    {
+     "path": "granada/2/textures/stone_orm.jpg",
+     "bytes": 173326,
+     "sha256": "4b09ea633d3b0ee78ae63b1f453d18538b98cd92683121290f6061328ae5f899"
+    },
+    {
+     "path": "granada/2/textures/plaster_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_base.jpg",
+     "bytes": 276340,
+     "sha256": "caf8c028b10335a04eadb5bdadaac2ef633968d01e275b5db7f61a233401f2cf"
+    },
+    {
+     "path": "granada/2/textures/plaster_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_base.jpg",
+     "bytes": 251880,
+     "sha256": "681fc37ac4f7bb14d02724a7c89b929cc046f5794aa05519a7d73fbc8f8d073c"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/rooftile_normal.jpg",
+     "bytes": 362450,
+     "sha256": "a0985208d3db004d7544ef066014ef6b29815aa55e98d18db1c9f2c1ff1eae8f"
+    },
+    {
+     "path": "granada/2/textures/rooftile_base.jpg",
+     "bytes": 328786,
+     "sha256": "89636d288f5638b36166ad2fe462647c3f30aac0f8b4c9f2368ca120fc224f72"
+    },
+    {
+     "path": "granada/2/textures/rooftile_orm.jpg",
+     "bytes": 82064,
+     "sha256": "3608035f17a4564866003efe9619886c4a4ff7a53e88e16ba2718ad92476a8b5"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_base.jpg",
+     "bytes": 211514,
+     "sha256": "b5d7eb315e6e71db1e8e0657c9d2c55aac107011aea1dcbafd9fbb955ea2493c"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/cobble_normal.jpg",
+     "bytes": 373781,
+     "sha256": "171ee02cd9675e968278220eb0f88e568f5a34c1d364de42552061728d936822"
+    },
+    {
+     "path": "granada/2/textures/cobble_base.jpg",
+     "bytes": 359909,
+     "sha256": "d02c50cd27ed78794172bb6f1ecb8566e5e22bd8d2818006ab6eea48e01f38b4"
+    },
+    {
+     "path": "granada/2/textures/cobble_orm.jpg",
+     "bytes": 299550,
+     "sha256": "0f1385347145847e7ae1fe44720e34a107e8eeb8d8b5c601d6345ba3b96bd43c"
     }
    ]
   },
@@ -2015,7 +2587,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "0992ed1b9e058adb1856024c45f5c637f4bf15e37fd4d48ec632a18215229e22"
+     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
     }
    ],
    "objects": [

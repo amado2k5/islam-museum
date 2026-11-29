@@ -638,8 +638,9 @@ export interface KitPlacement {
  * Everything built in the valley. With `authoredTown` the houses are not made here: the places they stand are
  * returned in `kit`, for models made ahead of time. Everything else is the same either way, tree for tree.
  */
-export function buildScenery(seed: number, options: { authoredTown?: boolean; authoredHill?: boolean } = {}): Scenery {
+export function buildScenery(seed: number, options: { authoredTown?: boolean; authoredHill?: boolean; authoredWorks?: boolean } = {}): Scenery {
   const authored = options.authoredTown === true;
+  const authoredWorks = options.authoredWorks === true;
   /** The hill's wall, towers, gate and palace, and the estate, are models too. */
   const authoredHill = options.authoredHill === true;
   const kit: KitPlacement[] = [];
@@ -798,6 +799,28 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
       const bz = hillGate.v.z + Math.cos(hillGate.v.yaw) * 8.5;
       kit.push({ piece: "barbican", x: bx, y: y(bx, bz) - 1.6, z: bz, yaw: hillGate.v.yaw, scale: 1.3, tint: [1, 1, 1], lot: null });
     }
+  }
+  // The works kit's farm and industry buildings: the estate's stores and shops on the terraces, the threshing floor
+  // and kiln, and the noria and watermill where the river bends. The two wheels are kit pieces too, but the view
+  // turns them on their axles rather than standing them in bulk.
+  if (authoredWorks) {
+    const work = (piece: string, x: number, z: number, yaw = 0, scale = 1) =>
+      kit.push({ piece, x, y: y(x, z) - 0.15, z, yaw, scale, tint: [1, 1, 1], lot: null });
+    work("granary", 565, 55, 0.3, 1.15);
+    work("warehouse", 500, 50, -0.2, 1.1);
+    work("silk-workshop", 500, 80, 0.5, 1);
+    work("beehives", 500, 140, 0.2, 1);
+    work("carpenter-yard", 590, 140, -0.4, 1);
+    work("threshing-floor", 540, 165, 0, 1);
+    work("pottery-kiln", 520, 160, 0.7, 1);
+    work("oil-press", 575, 105, -0.3, 1);
+    work("irrigation-noria", 575, riverZ(575) + RIVER_HALF + 2);
+    work("watermill", 600, riverZ(600) + RIVER_HALF + 22);
+    // The wheels stand on their axles over the water, a little way out from their frames.
+    kit.push({ piece: "works-wheel", x: 575, y: waterLevel(575) + 1.6, z: riverZ(575) + 8, yaw: 0, scale: 1, tint: [1, 1, 1], lot: null });
+    kit.push({ piece: "works-wheel", x: 600, y: waterLevel(600) + 1.6, z: riverZ(600) + 6, yaw: 0, scale: 0.9, tint: [1, 1, 1], lot: null });
+    for (const [fx, fz, fr] of [[565, 55, 10], [500, 50, 10], [540, 165, 9], [520, 160, 4], [500, 80, 8], [600, riverZ(600) + RIVER_HALF + 22, 8]] as const)
+      footprints.push({ x: fx, z: fz, r: fr });
   }
   for (let i = 0; i < 9; i++) {
     const a = rng.range(0, Math.PI * 2);
