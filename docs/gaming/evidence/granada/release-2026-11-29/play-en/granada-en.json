@@ -1,0 +1,257 @@
+{
+ "lang": "en",
+ "map": {
+  "direction": "ltr",
+  "millFieldX": 135,
+  "oliveTerraceX": 747,
+  "firstLabelX": 798
+ },
+ "threeD": "on",
+ "models": {
+  "models": [
+   "granada/ground-atlas",
+   "granada/tile-lime-plaster-wall",
+   "granada/tile-clay-roof",
+   "granada/tile-timber-planks",
+   "granada/tile-rubble-stone-wall",
+   "granada/tile-rammed-earth-wall",
+   "granada/tile-river-water",
+   "granada/tile-canal-water",
+   "granada/sierra-strips",
+   "granada/town",
+   "granada/town-lod1",
+   "granada/landmarks",
+   "granada/landmarks-lod1",
+   "granada/palace-lod1",
+   "granada/palace",
+   "granada/sky-spring-morning",
+   "granada/animals/sheep",
+   "granada/animals/goat",
+   "granada/animals/camel",
+   "granada/animals/ox",
+   "granada/animals/horse",
+   "granada/animals/donkey",
+   "granada/mill",
+   "granada/mill-lod1"
+  ],
+  "modelFailures": []
+ },
+ "valley3d": {
+  "drawCalls": 849,
+  "triangles": 4819869,
+  "geometries": 190,
+  "textures": 81,
+  "cpuRenderMs": 4.399999976158142,
+  "engine": "three r187 webgpu",
+  "pixels": [
+   1440,
+   685
+  ],
+  "walkers": 14,
+  "atWork": 0,
+  "models": [
+   "granada/ground-atlas",
+   "granada/tile-lime-plaster-wall",
+   "granada/tile-clay-roof",
+   "granada/tile-timber-planks",
+   "granada/tile-rubble-stone-wall",
+   "granada/tile-rammed-earth-wall",
+   "granada/tile-river-water",
+   "granada/tile-canal-water",
+   "granada/sierra-strips",
+   "granada/town",
+   "granada/town-lod1",
+   "granada/landmarks",
+   "granada/landmarks-lod1",
+   "granada/palace-lod1",
+   "granada/palace",
+   "granada/sky-spring-morning",
+   "granada/animals/sheep",
+   "granada/animals/goat",
+   "granada/animals/camel",
+   "granada/animals/ox",
+   "granada/animals/horse",
+   "granada/animals/donkey",
+   "granada/mill",
+   "granada/mill-lod1"
+  ],
+  "modelFailures": [],
+  "eased": 0,
+  "frames": {
+   "frames": 360,
+   "durationMs": 3000.4,
+   "meanMs": 8.334,
+   "p50Ms": 8.3,
+   "p95Ms": 8.8,
+   "p99Ms": 9.1,
+   "maxMs": 9.3,
+   "minMs": 7.4,
+   "over16_7": 0,
+   "over33_3": 0,
+   "over50": 0,
+   "avgFps": 119.984
+  }
+ },
+ "harvestPeople": {
+  "before": 0,
+  "during": 20,
+  "after": 0
+ },
+ "building3d": [
+  {
+   "id": 1,
+   "what": "granary",
+   "x": 600,
+   "z": 250,
+   "done": false
+  }
+ ],
+ "photo": {
+  "bytes": 3164965,
+  "first": {
+   "geometries": 192,
+   "textures": 83,
+   "heap": 243
+  },
+  "before": {
+   "geometries": 192,
+   "textures": 84,
+   "heap": 198
+  },
+  "after": {
+   "geometries": 192,
+   "textures": 84,
+   "heap": 222
+  }
+ },
+ "trade": {
+  "olives": 49,
+  "runs": 9,
+  "contract": "settled",
+  "arrived": [
+   "delivered:oil-for-the-port:8",
+   "contract-kept:oil-for-the-port",
+   "sold-at-port:oil:1:19000"
+  ]
+ },
+ "chosen": true,
+ "ahead": {
+  "before": [
+   "The mill field begins to spoil in 16 days.",
+   "The households go hungry in 37 days.",
+   "The olive terrace begins to spoil in 81 days.",
+   "At the end of winter the store would hold 0 days of food; the valley is asked for 24."
+  ],
+  "after": [
+   "The households go hungry in 71 days.",
+   "The olive terrace begins to spoil in 82 days.",
+   "At the end of winter the store would hold 0 days of food; the valley is asked for 24."
+  ]
+ },
+ "region": {
+  "agriculture": [
+   "Fields under crop: 2 of 3",
+   "mill field: Wheat, 100% grown",
+   "olive terrace: Olives, 30% grown"
+  ],
+  "infrastructure": [
+   "The pool holds 150 of 300",
+   "Branches carrying water: 2 of 3",
+   "Room in the store: 200 of 420",
+   "Buildings finished by the steward: 0"
+  ],
+  "economy": [
+   "Carts to the port today: 0 of 60",
+   "The port can pay 6,000 dinars more",
+   "A contract is on offer at the port"
+  ]
+ },
+ "decision": {
+  "journal": 4
+ },
+ "estate": {
+  "said": "If nothing more is done: about 49, ripe in 30 days",
+  "came": {
+   "units": 49,
+   "days": 30
+  }
+ },
+ "building": {
+  "refused": "Something already stands there.",
+  "built": [
+   {
+    "id": 1,
+    "what": "house",
+    "x": 105,
+    "z": 161,
+    "done": true
+   },
+   {
+    "id": 2,
+    "what": "garden",
+    "x": 109,
+    "z": 190,
+    "done": true
+   }
+  ]
+ },
+ "campaign": {
+  "orders": 13,
+  "day": 121,
+  "outcome": {
+   "won": true,
+   "reasons": [],
+   "score": 1512
+  },
+  "quests": {
+   "q01-water": true,
+   "q02-harvest": true,
+   "q03-reserve": true,
+   "q04-home": true,
+   "q05-granary": true
+  },
+  "households": 70,
+  "welfare": 75
+ },
+ "yearTwo": {
+  "carried": {
+   "households": 70,
+   "treasury": 207200,
+   "placed": 0,
+   "capacity": 920
+  },
+  "two": {
+   "year": 2,
+   "day": 1,
+   "scenario": "merchants-of-malaga",
+   "households": 70,
+   "treasury": 207200,
+   "placed": 0,
+   "capacity": 920,
+   "outcome": null,
+   "quests": [
+    "m1-trade",
+    "m2-contracts",
+    "m3-households",
+    "m4-cistern",
+    "m5-reserve"
+   ]
+  },
+  "end": {
+   "day": 121,
+   "won": false,
+   "reasons": [
+    "m1-trade",
+    "m2-contracts",
+    "m3-households",
+    "m4-cistern",
+    "m5-reserve",
+    "welfare",
+    "households",
+    "reserve"
+   ]
+  }
+ },
+ "consoleErrors": [],
+ "screenshots": "/Users/ahmedabdelaal/Documents/GitHub/islam-museum/.claude/worktrees/distracted-wozniak-cc8c6f/docs/gaming/evidence/granada/release-2026-11-29/play-en"
+}

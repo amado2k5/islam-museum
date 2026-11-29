@@ -198,7 +198,8 @@ async function main(): Promise<void> {
   const rail = h("nav", { class: "rail", role: "tablist", "aria-label": t("rail_label") });
   const objectives = h("aside", { class: "objectives", id: "objectives", "aria-label": t("quests_title") });
   const side = h("aside", { class: "side", id: "side" });
-  const seasonBox = h("aside", { class: "seasonbox", id: "seasonbox", "aria-label": t("sky_title") });
+  // Reachable by Tab: in the 3D view it scrolls when the season and the river do not fit (WCAG 2.1.1).
+  const seasonBox = h("aside", { class: "seasonbox", id: "seasonbox", "aria-label": t("sky_title"), tabindex: "0" });
   // What is chosen in the valley, said beside it.
   const fieldPop = h("div", { class: "fieldpop", id: "field-pop", hidden: true });
   sceneBox.append(fieldPop);
@@ -778,10 +779,10 @@ async function main(): Promise<void> {
     const river = riverOfYear(state);
     const s = stocks(sc, state);
     return [
-      h("div", { class: "season-icons", "aria-hidden": "true" }),
       h(
         "section",
         { class: "card" },
+        h("div", { class: "season-icons", "aria-hidden": "true" }),
         h("p", { class: "season-line" }, h("strong", {}, t("day_line", { season: t(`season_${s.season}`), day: s.dayOfSeason })), ` · ${t("days_left", { n: s.daysLeft })}`),
         h("h2", {}, t("sky_title")),
         h("p", { class: "note" }, t("sky_note")),
@@ -1183,6 +1184,19 @@ async function main(): Promise<void> {
     img.src = url;
     return art;
   }
+
+  /** The painted panel border, divider and season picture (AI-made, draft). Each is set as a CSS variable only once it
+   * has loaded, so a host without the media keeps the plain panels and asks for nothing that is not there. */
+  function panelArt(): void {
+    if (!MODELS_AVAILABLE) return;
+    for (const [name, file] of [["--gr-divider", "divider.webp"], ["--gr-panel-border", "panel-border.webp"], ["--gr-season-icons", "season-icons.webp"]] as const) {
+      const url = modelUrl(`granada/${file}`);
+      const img = new Image();
+      img.onload = () => { document.documentElement.style.setProperty(name, `url("${url}")`); document.documentElement.classList.add(`has${name.slice(4)}`); };
+      img.src = url;
+    }
+  }
+  panelArt();
 
   function showBrief(): void {
     const d = dialog(
