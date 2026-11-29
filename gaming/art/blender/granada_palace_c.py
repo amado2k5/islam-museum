@@ -36,6 +36,12 @@ for arg in argv:
     else:
         positional.append(arg)
 set_detail(detail)
+if detail == "lod1":
+    # The palace's lighter making pays for its new finish within the figure the founder set for the game's
+    # ordinary view: a little fewer merlons, slimmer columns and cypresses. Everything stays legible at the
+    # distance this making is seen.
+    DETAIL.update({"merlon_gap_scale": 4.2, "merlon_caps": True, "arch_steps": 6, "column_segments": 4,
+                   "window_trim": "simple", "tree_subdivisions": 1, "cypress_segments": 4, "rafter_spacing": 2.4})
 out_dir = os.path.abspath(positional[0]) if positional else os.path.abspath("gaming/media/models/granada/c")
 preview_dir = os.path.abspath(positional[1]) if len(positional) > 1 else None
 
@@ -50,6 +56,60 @@ RED, WARM, WHITE = "plaster_red", "plaster_warm", "plaster"
 def faces(frame, w, d):
     """The four sides of a block w by d standing at the frame: (a frame on the side looking outward, its length)."""
     return [(frame.sub((0, -d / 2, 0), 0.0), w), (frame.sub((w / 2, 0, 0), math.pi / 2), d), (frame.sub((0, d / 2, 0), math.pi), w), (frame.sub((-w / 2, 0, 0), -math.pi / 2), d)]
+
+
+def carved_door(frame, x, width, height, y=-0.02):
+    """The finish of a doorway: a second, wider arch set back inside the door's own surround, so that the
+    opening reads as carved to a depth, with a sill before it and, up close, colonnettes on its jambs."""
+    arch_panel(frame, width + 1.7, height + 1.1, width + 0.5, height * 0.52, (x, y, -0.1), depth=0.1, material="stone")
+    frame.box((width + 0.9, 0.36, 0.16), (x, y - 0.18, 0.0), material="stone", bevel=0.02)
+    if detail == "full":
+        for s in (-1, 1):
+            column(frame, x + s * (width / 2 + 0.6), y - 0.08, -0.05, height * 0.6, radius=0.09)
+
+
+def timber_eave(frame, w, d, eave):
+    """A timber eave: a board course under the tiles on every side, the rafter ends showing up close, and a
+    block at each corner where the boards meet."""
+    for side, length in faces(frame.sub((0, 0, eave)), w, d):
+        side.box((length + 0.5, 0.34, 0.16), (0, -0.3, -0.1), material="wood")
+        if detail == "full":
+            n = max(2, int(length / DETAIL["rafter_spacing"]))
+            for i in range(n):
+                side.box((0.09, 0.5, 0.12), (-length / 2 + (i + 0.5) * length / n, -0.32, -0.13), material="wood")
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            frame.box((0.34, 0.34, 0.34), (sx * (w / 2 + 0.08), sy * (d / 2 + 0.08), eave - 0.12), material="wood", bevel=0.02)
+
+
+def parapet(frame, w, d, z, material=RED):
+    """A low wall walked on the edge of a flat roof, its top crenellated."""
+    for side, length in faces(frame.sub((0, 0, z)), w - 0.5, d - 0.5):
+        side.box((length, 0.3, 0.6), (0, 0.16, 0.3), material=material, bevel=0.02)
+        capped_merlons(side, length - 0.7, 0.16, 0.6, material=material, size=(0.55, 0.32, 0.55), gap=1.7)
+
+
+def rammed_wear(obj, seed=0.0):
+    """The red-earth walls are rammed earth: their construction lifts show as faint horizontal bands, a little
+    darker at each lift's foot, on the vertical faces only."""
+    import bmesh
+    from mathutils import Vector, noise
+    mesh = obj.data
+    bm = bmesh.new()
+    bm.from_mesh(mesh)
+    layer = bm.loops.layers.color.get("Col") or bm.loops.layers.color.new("Col")
+    names = [m.name for m in mesh.materials]
+    for f in bm.faces:
+        if not names or names[f.material_index] != "plaster_red" or abs(f.normal.z) > 0.5:
+            continue
+        for loop in f.loops:
+            p = loop.vert.co
+            lift = 0.5 + 0.5 * math.sin(p.z * math.pi / 1.15 + 1.8 * noise.noise(Vector((p.x * 0.21 + seed, p.y * 0.21, 0.0))))
+            k = 0.93 + 0.07 * lift
+            c = loop[layer]
+            loop[layer] = (min(1.0, c[0] * k), min(1.0, c[1] * k * 1.005), min(1.0, c[2] * k * 1.01), c[3])
+    bm.to_mesh(mesh)
+    bm.free()
 
 
 def tower(frame, w, d, h, wall=RED, quoins=False, windows="slits", pavilion=None, flag=False):
@@ -90,7 +150,7 @@ def tower(frame, w, d, h, wall=RED, quoins=False, windows="slits", pavilion=None
                 side.box((0.2, 0.08, 1.4), (s * length, -0.01, h - 4.6), material="dark")
                 side.box((0.5, 0.1, 0.14), (s * length, -0.03, h - 3.82), material="stone")
                 side.box((0.5, 0.12, 0.12), (s * length, -0.04, h - 5.36), material="stone")
-    if quoins and detail != "lod2":
+    if quoins and detail == "full":
         for sx in (-1, 1):
             for sy in (-1, 1):
                 z, k = 3.2, 0
@@ -157,6 +217,7 @@ def hall(frame, w, d, h, wall=WHITE, roof="hip", storeys=2, front="lattice", doo
                 x = -length / 2 + (i + 0.5) * length / n
                 if floor == 0 and door and index == 0 and i == n // 2:
                     arched_door(side, x, width=1.5, height=2.0)
+                    carved_door(side, x, 1.5, 2.0)
                 elif front == "twin" and floor == storeys - 1:
                     twin_window(side, x, z, width=1.3, height=1.6)
                 elif floor == 0:
@@ -165,11 +226,16 @@ def hall(frame, w, d, h, wall=WHITE, roof="hip", storeys=2, front="lattice", doo
                 else:
                     lattice(side, x, z, width=0.95, height=1.3)
     if roof == "hip":
-        return h + hip_roof(frame, w, d, h, pitch=pitch)
-    if roof == "gable":
-        return h + gable_roof(frame, w, d, h, wall=wall, pitch=pitch)
-    frame.box((w + 0.2, d + 0.2, 0.5), (0, 0, h + 0.25), material=wall, bevel=0.03)
-    return h + 0.5
+        top = h + hip_roof(frame, w, d, h, pitch=pitch)
+    elif roof == "gable":
+        top = h + gable_roof(frame, w, d, h, wall=wall, pitch=pitch)
+    else:
+        frame.box((w + 0.2, d + 0.2, 0.5), (0, 0, h + 0.25), material=wall, bevel=0.03)
+        frame.box((w + 0.44, d + 0.44, 0.16), (0, 0, h + 0.5), material="wood")
+        parapet(frame, w + 0.7, d + 0.7, h + 0.58)
+        return h + 1.05
+    timber_eave(frame, w, d, h)
+    return top
 
 
 # ---- the ring of walls: uneven, as a wall is that follows the edge of a ridge ----------------------------------
@@ -237,6 +303,7 @@ curtain((-23, -3), (-23, -22.5), 7.6, t=1.5)
 tower(root.sub((-23, 0.5, 0)), 7.0, 6.0, 12.5, windows="twin")
 ig = root.sub((-23, 0.5, 0), math.pi / 2).sub((0, -3.55, 0))
 arched_door(ig, 0, width=2.4, height=3.0, surround="stone")
+carved_door(ig, 0, 2.4, 3.0)
 keep_top = tower(root.sub((-36.5, -11.5, 0), math.radians(6)), 10.5, 10.5, 21.5, windows="twin", quoins=True, pavilion=(6.4, 6.4, 3.8))
 tower(root.sub((-41.5, 9.5, 0), math.radians(-5)), 6.2, 6.2, 25.5, windows="slits", quoins=True, pavilion=(3.6, 3.6, 3.0), flag=True)
 for k, (x, y, w, d, h) in enumerate(((-29.5, 13.5, 9.0, 5.0, 4.4), (-29.5, 7.0, 9.0, 4.6, 4.0), (-34.0, 2.0, 5.0, 8.0, 4.2), (-28.5, -17.5, 8.0, 5.0, 4.6))):
@@ -255,8 +322,8 @@ court.box((6.0, 22.0, 0.3), (0, 0, 0.31), material="stone", bevel=0.04)
 court.box((5.2, 21.2, 0.06), (0, 0, 0.47), material="water")
 for s in (-1, 1):
     court.box((1.3, 21.0, 1.0), (s * 4.6, 0, 0.75), material="green", bevel=0.12)
-    for k in range(4):
-        round_tree(court, s * 6.6, -8.0 + k * 5.4, 0.25, radius=1.0, material="green_olive", trunk=1.3)
+# The trees that stood between the pool and the side halls are gone: the cloister arcades added below
+# stand on that ground now, and a tree cannot grow through an arch.
 for y in (-11.6, 11.6):
     court.cylinder(0.9, 0.3, (0, y, 0.42), material="marble", segments=14)
     court.cylinder(0.14, 0.7, (0, y, 0.9), material="marble", segments=8)
@@ -276,6 +343,14 @@ hall(court.sub((0, -17.2, 0)), 19.0, 5.0, 10.6, wall=WHITE, roof="hip", storeys=
 # The long ranges at the sides, with their doors on the court.
 hall(court.sub((-11.2, 0.5, 0), math.pi / 2), 26.0, 6.6, 8.4, wall=WARM, roof="hip", storeys=2, front="twin")
 hall(court.sub((11.0, -1.0, 0), -math.pi / 2), 24.0, 6.2, 7.6, wall=WHITE, roof="hip", storeys=2, front="lattice")
+# Cloister walks against the long sides: an arcade on each hall's court face, broken at the hall door.
+# The west hall's front looks east into the court, the east hall's looks west.
+for frame_a, bays, bay, h_a, depth, band_a, x0s in (
+    (court.sub((-6.2, 0.5, 0), math.pi / 2), 5, 2.12, 4.4, 2.0, "tile_blue", (-7.3, 7.3)),
+    (court.sub((6.2, -1.0, 0), -math.pi / 2), 5, 1.86, 4.2, 2.0, "tile_green", (-6.65, 6.65)),
+):
+    for x0 in x0s:
+        arcade(frame_a, bays, bay, h_a, x0=x0, y=0.0, z=0.28, roof_depth=depth, band=band_a)
 
 # ---- the court of the fountain: arcades all round ------------------------------------------------------------
 FX, FY = 26.5, 3.0
@@ -341,6 +416,7 @@ for k in range(3):
 bf.box((0.8, 0.8, 3.0), (4.8, 2.6, 5.0), material=RED, bevel=0.03)
 bf.box((1.0, 1.0, 0.14), (4.8, 2.6, 6.55), material="clay")
 arched_door(bf.sub((0, -3.3, 0)), -2.0, width=1.1, height=1.8)
+carved_door(bf.sub((0, -3.3, 0)), -2.0, 1.1, 1.8)
 
 # ---- the garden terraces along the south-east, and trees wherever a yard has room ----------------------------
 gf = root.sub((31.0, -13.5, 0), math.radians(8))
@@ -394,6 +470,7 @@ def group_materials(obj):
 # ---- finish, weather, export ---------------------------------------------------------------------------------
 obj = p.build()
 weather(obj, ground=0.0, seed=14.75)
+rammed_wear(obj, seed=14.75)
 groups = [m.name for m in obj.data.materials]
 if detail != "full":
     groups = group_materials(obj)
