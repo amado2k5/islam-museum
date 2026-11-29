@@ -909,7 +909,9 @@ export class ValleyRenderer {
   private makeStandard(spec: MaterialSpec, maps: Map<TextureKind, { map: THREE.DataTexture; normal: THREE.DataTexture }>): THREE.Material {
     const tex = spec.texture ? maps.get(spec.texture) : undefined;
     // A painted tile that arrived answers its kind in place of the procedural albedo; the procedural normal stays.
-    const painted = spec.texture ? this.surfaceTiles.get(spec.texture) : undefined;
+    // Not on the roads ("earth"): the painted earth tile is a red-ochre rammed-earth wall, and on a road's ribbon it
+    // drew a red band across the valley. A road keeps its own sandy colour on the procedural earth.
+    const painted = spec.texture && spec.id !== "earth" ? this.surfaceTiles.get(spec.texture) : undefined;
     const m = new THREE.MeshStandardMaterial({ color: color(spec.color), roughness: spec.roughness, metalness: spec.metalness, vertexColors: true, map: painted ?? tex?.map ?? null, normalMap: tex?.normal ?? null });
     if (spec.emissive) {
       m.emissive = color(spec.emissive);
@@ -989,7 +991,10 @@ export class ValleyRenderer {
       // in linear light; the ratio is clamped so an odd texel cannot scar the hill.
       const grassLum = atlasPaint(this.groundAtlas, p, 30, float(5)).dot(vec3(0.299, 0.587, 0.114)).div(0.25).clamp(0.6, 1.5);
       const wildCol = attribute("color", "vec3");
-      let wild = wildCol.mul(grassLum);
+      // The hill and the edge country take a third of the dry-grass tile's own colour as well as its grain: by its
+      // brightness alone (until 29 November 2026) the pale points of the hill read as bare grey ground.
+      const grassPaint = atlasPaint(this.groundAtlas, p, 30, float(5));
+      let wild = mix(wildCol.mul(grassLum), grassPaint.mul(0.85), 0.35);
       // Roads and banks: the mask says where a dirt road or a river/pool bank is, the atlas's own slots say what
       // lies there — the road's ruts and the bank's mud-and-pebbles in place of the dry grass. The land's colour
       // still tints them, so a green bank stays green; where the two covers meet the stronger one answers.
@@ -998,8 +1003,14 @@ export class ValleyRenderer {
       const bankCover = surf.g;
       const cover = roadCover.max(bankCover);
       const roadW = roadCover.div(roadCover.add(bankCover).add(0.0001));
-      const surfacePaint = mix(atlasPaint(this.groundAtlas, p, 14, float(6)), atlasPaint(this.groundAtlas, p, 9, float(7)), roadW).mul(wildCol.div(vec3(0.3)).clamp(vec3(0.4), vec3(1.8)));
-      wild = mix(wild, surfacePaint, cover);
+      // The land's colour tints the road and the bank by its hue only, and only a little: multiplied in full (as it was
+      // until 29 November 2026) a bright hillside drove the ruts to a glowing red-orange band.
+      const wildHue = wildCol.div(wildCol.dot(vec3(0.299, 0.587, 0.114)).max(0.05)).clamp(vec3(0.5), vec3(1.6));
+      const surfacePaint = mix(atlasPaint(this.groundAtlas, p, 14, float(6)), atlasPaint(this.groundAtlas, p, 9, float(7)), roadW).mul(mix(vec3(1, 1, 1), wildHue, 0.25));
+      // The delivered road and bank tiles are a deep red-brown: they are taken nearer their own grey and a little
+      // lighter, so a road reads as a beaten track and not as a red band across the valley.
+      const surfaceSoft = mix(vec3(surfacePaint.dot(vec3(0.299, 0.587, 0.114))), surfacePaint, 0.45).mul(1.15);
+      wild = mix(wild, surfaceSoft, cover);
       colour = mix(wild, plotPaint, uv().x).mul(detail.colour);
     }
     m.colorNode = colour;

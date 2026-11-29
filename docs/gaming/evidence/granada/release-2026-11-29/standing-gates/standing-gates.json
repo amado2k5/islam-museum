@@ -1,0 +1,46 @@
+{
+  "terrain": {
+    "checked": 10,
+    "fails": [],
+    "tolerance": 0.05,
+    "worstGap": 0,
+    "detail": []
+  },
+  "collisions": {
+    "checked": 45,
+    "overlaps": []
+  },
+  "duplicates": [],
+  "selection": [
+    {
+      "target": "store",
+      "ok": true
+    },
+    {
+      "target": "market",
+      "ok": true
+    },
+    {
+      "target": "fields (3/3 clicked, 0 off-screen of 3)",
+      "ok": true
+    }
+  ],
+  "shadows": {
+    "enabled": true,
+    "sunCasts": true,
+    "mapSize": [
+      4096,
+      4096
+    ]
+  },
+  "lod": {
+    "active": true,
+    "lod0Visible": 0,
+    "lod0Hidden": 228,
+    "lod1Visible": 227,
+    "lod1Hidden": 0
+  },
+  "buildings": 10,
+  "errors": [],
+  "out": "/Users/ahmedabdelaal/Documents/GitHub/islam-museum/.claude/worktrees/distracted-wozniak-cc8c6f/docs/gaming/evidence/granada/release-2026-11-29/standing-gates"
+}

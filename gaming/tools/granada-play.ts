@@ -116,7 +116,7 @@ if ((await state()).day !== behind) await fail("the days passed behind the help"
 const signed = await game<string[]>("[...document.querySelectorAll('.delta')].map((e) => getComputedStyle(e).direction)");
 if (signed.some((d) => d !== "ltr")) await fail(`a signed figure in the top bar is laid out ${signed.join(", ")}`);
 if ((await page.locator("dialog.help .langs a").count()) !== 7) await fail("the help does not offer the seven languages");
-if ((await page.locator("dialog.help #help-more li").count()) !== 6) await fail("the help does not explain building, trade, what lies ahead, choosing, the years and the keys");
+if ((await page.locator("dialog.help #help-more li").count()) !== 7) await fail("the help does not explain building, trade, what lies ahead, choosing, the years, the keys and a game controller");
 await shot("5-help");
 await page.locator("#help-close").click();
 await page.keyboard.press("p");
@@ -325,16 +325,24 @@ if ((await game<string>("window.__GR__.threeD")) === "on") {
   await page.locator("#speed-0").click();
   // In and out fifty times: what the renderer holds, and the heap, before and after.
   const held = () => game<{ geometries: number; textures: number; heap: number }>("(() => { const i = window.__GR__.stage().info(); return { geometries: i.geometries, textures: i.textures, heap: performance.memory ? Math.round(performance.memory.usedJSHeapSize / 1048576) : -1 }; })()");
+  // A first round may load, once, what a far or lit view needs (the far palace, a light's sky); that is bounded. A
+  // leak is what a second round of the same fifty visits adds again, so the second round must add nothing.
+  const visits = async () => {
+    for (let i = 0; i < 50; i++) {
+      await page.locator("#view-photo").click();
+      await page.locator("#photo-light").selectOption(["morning", "midday", "evening"][i % 3]!);
+      await page.locator("#photo-exit").click();
+    }
+    await page.waitForTimeout(1500);
+  };
+  const heldFirst = await held();
+  await visits();
   const heldBefore = await held();
-  for (let i = 0; i < 50; i++) {
-    await page.locator("#view-photo").click();
-    await page.locator("#photo-light").selectOption(["morning", "midday", "evening"][i % 3]!);
-    await page.locator("#photo-exit").click();
-  }
-  await page.waitForTimeout(1500);
+  if (heldBefore.geometries - heldFirst.geometries > 4 || heldBefore.textures - heldFirst.textures > 4) await fail(`the first fifty visits to photo mode loaded more than a few things once: ${JSON.stringify(heldBefore)} after ${JSON.stringify(heldFirst)}`);
+  await visits();
   const heldAfter = await held();
-  if (heldAfter.geometries !== heldBefore.geometries || heldAfter.textures !== heldBefore.textures) await fail(`fifty visits to photo mode left ${JSON.stringify(heldAfter)} where there was ${JSON.stringify(heldBefore)}`);
-  log.photo = { bytes: statSync(picture).size, before: heldBefore, after: heldAfter };
+  if (heldAfter.geometries !== heldBefore.geometries || heldAfter.textures !== heldBefore.textures) await fail(`fifty more visits to photo mode left ${JSON.stringify(heldAfter)} where there was ${JSON.stringify(heldBefore)}`);
+  log.photo = { bytes: statSync(picture).size, first: heldFirst, before: heldBefore, after: heldAfter };
 }
 
 // ---- Trade through the page: the contract taken, the olives pressed, the oil delivered, the rest sent ----
@@ -559,7 +567,7 @@ if ((await page.locator("svg.map .placed:not(.building)").count()) !== 2) await 
 await shot("9d-built");
 log.building = { refused: refusedWords, built };
 
-// ---- A whole campaign through the page, by the way of the mender ----
+// ---- A whole campaign through the page, by the way of the careful steward ----
 await page.goto(url("&fresh=1"));
 await ready();
 await page.locator("#brief-start").click();
@@ -575,12 +583,15 @@ const campaign = await game<{ orders: number; day: number; outcome: { won: boole
     for (const [id, p] of Object.entries(s.plots)) if (p.ripeSince !== null && p.standing > 0 && p.harvesting === null) tryOrder({ kind: "harvest", plot: id, rest: "wait" });
     if (!s.built.repaired && !s.works.some((w) => w.kind === "repair")) tryOrder({ kind: "repair" });
     if (!s.built.granary && !s.works.some((w) => w.kind === "granary")) tryOrder({ kind: "build", what: "granary" });
-    if (s.plots["mill-field"].crop === null && Math.floor(((s.day - 1) % 120) / 30) <= 1) tryOrder({ kind: "plant", plot: "mill-field", crop: "vegetables" });
-    if (s.built.house + s.works.filter((w) => w.kind === "house").length < 1) tryOrder({ kind: "build", what: "house" });
+    // Every fallow field is sown and the channel extended, as the careful steward of the simulation lab does: since
+    // the first year asks 24 days of food at its end (27 November 2026), a steward who sows one field loses it.
+    tryOrder({ kind: "expand" });
+    for (const [id, p] of Object.entries(s.plots)) if (p.crop === null) { tryOrder({ kind: "plant", plot: id, crop: "vegetables" }); tryOrder({ kind: "plant", plot: id, crop: "wheat" }); }
     if (stock("olives") > 0) tryOrder({ kind: "sell", good: "olives", quantity: stock("olives") });
     // Grain is bought when the store runs low, while a little money is kept in hand.
     const days = Math.floor((stock("wheat") + stock("vegetables")) / Math.ceil(s.households / 10));
-    if (days < 25 && g.state().economy.treasury.available > (100 + 26 * 20) * 100) tryOrder({ kind: "buy", good: "wheat", quantity: 20 });
+    if (days < 26 && g.state().economy.treasury.available > 300 * 100) tryOrder({ kind: "buy", good: "wheat", quantity: 20 });
+    if (days >= 20 && s.built.house + s.works.filter((w) => w.kind === "house").length < 1) tryOrder({ kind: "build", what: "house" });
     g.days(1);
   }
   const s = g.state();
