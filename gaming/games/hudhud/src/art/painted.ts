@@ -17,18 +17,19 @@ export const PAINTED_ON = BASE !== "off" && BASE !== "";
 export const paintedUrl = (path: string): string => `${BASE.endsWith("/") ? BASE : `${BASE}/`}hudhud/${path}`;
 
 /** The bird's frames, and where its feet are in each (a fraction of the picture's height, from the top), measured
- * from the pictures' own transparency. The flying frames are centred on the body instead. */
+ * from the pictures' own transparency by gaming/art/hudhud/bird.py (ChatGPT's storybook hoopoe of 29 November 2026,
+ * every frame on one baseline). The flying frames are centred on the body instead. */
 export const BIRD_FEET: Record<string, number> = {
-  "crest-down": 0.851,
-  "crest-raised": 0.917,
-  happy: 0.953,
-  thinking: 0.933,
-  surprised: 0.926,
-  peck: 0.774,
-  "walk-1": 0.907,
-  "walk-2": 0.884,
-  "walk-3": 0.886,
-  "walk-4": 0.867,
+  "crest-down": 0.918,
+  "crest-raised": 0.918,
+  happy: 0.916,
+  thinking: 0.916,
+  surprised: 0.916,
+  peck: 0.918,
+  "walk-1": 0.916,
+  "walk-2": 0.918,
+  "walk-3": 0.918,
+  "walk-4": 0.918,
 };
 export const BIRD_FLY = ["fly-1", "fly-2", "fly-3", "fly-4", "fly-5", "fly-6"] as const;
 export const BIRD_FRAMES = [...Object.keys(BIRD_FEET), ...BIRD_FLY] as const;
