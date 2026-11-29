@@ -1,7 +1,9 @@
+## Done
+
 # Copilot games quality work
 
 Branch: `copilot/games-quality-20261128` (isolated worktree)
-Pull request: not opened yet.
+Pull request: [#8490](https://github.com/amado2k5/islam-museum/pull/8490) — merged 2026-11-29.
 
 ## Task A — string audit
 
