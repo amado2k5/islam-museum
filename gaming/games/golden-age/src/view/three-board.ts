@@ -14,7 +14,8 @@ import { awningMesh, boatMesh, cypressMesh, jarMesh, palmMesh, personBodyMesh, p
 import { skyDome, type Atmosphere } from "@im/worldkit/atmosphere";
 import type { TextureData, TextureKind } from "@im/worldkit/textures";
 import { PLOTS } from "../rules";
-import { CART_OX_JOINTS, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
+import { CART_OX_JOINTS, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, camelSpots, grazingCamelMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
+import { extractGrazer, extractOx, fitAnimal, fitLeg } from "./animals";
 import { CAMERA_FOV, eyeOf, groundPoint, viewPoint, type CameraPose } from "./camera";
 import { BOARD, CHANNEL_HALF, PLOT, RIVER_LEVEL, plotCentre } from "./layout";
 import { AUTHORED_TYPES, extractBuilding, setAuthoredBuilding } from "./buildings";
@@ -67,6 +68,7 @@ const SMOKE_CAP = SMOKE_SOURCES_CAP * SMOKE_PUFFS;
 /** The most carts the lanes carry: one to a market plot at most, and never more than this. */
 const CART_CAP = 3;
 const DONKEY_CAP = 3;
+const CAMEL_CAP = 2;
 /** The most lamp flames the markets light: one over every stall of the first market plots. */
 const LAMP_CAP = 160;
 
@@ -175,6 +177,9 @@ export class BoardRenderer {
   private cartRoutes: Array<{ z: number; speed: number; x0: number; phase: number }> = [];
   /** Donkeys at grass on the river side. */
   private donkeys!: THREE.InstancedMesh;
+  /** Camels at grass beside the donkeys on the river side. */
+  private camels!: THREE.InstancedMesh;
+  private camelsPlaced = false;
   /** Lamp flames over the market stalls: small warm unlit beads, which the bloom carries into a glow. */
   private lamps!: THREE.InstancedMesh;
   private walkerPlots: Array<[number, number]> = [];
@@ -210,6 +215,7 @@ export class BoardRenderer {
     // The authored public buildings start their journey now: the plots are drawn in code-made shape from the first
     // frame, and a building whose model arrives takes its place — the renderer rebuilds just the plots of its type.
     void this.loadAuthoredBuildings();
+    void this.loadAuthoredAnimals();
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -343,6 +349,7 @@ export class BoardRenderer {
     this.cartBeds = instanced(cartBedMesh(), "prop", CART_CAP, true, true);
     this.cartOxLegs = instanced(cartOxLegMesh(), "prop", CART_CAP * 4, true, true);
     this.donkeys = instanced(grazingDonkeyMesh(), "prop", DONKEY_CAP, true, true);
+    this.camels = instanced(grazingCamelMesh(), "prop", CAMEL_CAP, true, true);
     this.cartOx.count = 0;
     this.cartBeds.count = 0;
     this.cartOxLegs.count = 0;
@@ -350,6 +357,8 @@ export class BoardRenderer {
     const coats: Rgb[] = [[0.62, 0.6, 0.58], [0.5, 0.4, 0.3], [0.35, 0.32, 0.3]];
     for (let i = 0; i < DONKEY_CAP; i++) (this.donkeys.instanceColor!.array as Float32Array).set(coats[i % 3]!, i * 3);
     this.donkeys.instanceColor!.needsUpdate = true;
+    for (let i = 0; i < CAMEL_CAP; i++) (this.camels.instanceColor!.array as Float32Array).set(coats[(i + 1) % 3]!, i * 3);
+    this.camels.instanceColor!.needsUpdate = true;
     const flame = new THREE.MeshBasicMaterial({ color: new THREE.Color(2.6, 1.45, 0.5) });
     this.lamps = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.09, 1), flame, LAMP_CAP);
     this.lamps.count = 0;
@@ -718,6 +727,46 @@ export class BoardRenderer {
   }
 
   /**
+   * Fetches Granada's authored animals one file at a time — the ox that pulls the carts, the donkey at grass and
+   * the camel beside it, drawn to the side-view references. Each arrives fitted to the frame its code-made shape
+   * occupies, so the instances already placed stand it correctly; a file that cannot be fetched is named in
+   * modelFailures and the code-made shape stays.
+   */
+  private async loadAuthoredAnimals(): Promise<void> {
+    if (!MODELS_AVAILABLE) return;
+    const swap = (mesh: THREE.InstancedMesh, data: Parameters<typeof geometryOf>[0]) => {
+      const g = geometryOf(data);
+      this.disposables.push(g);
+      mesh.geometry = g;
+    };
+    try {
+      const model = await loadModel("granada/animals/ox.gltf");
+      const ox = extractOx(model);
+      disposeModel(model);
+      swap(this.cartOx, fitAnimal(ox.body, cartOxMesh()));
+      swap(this.cartOxLegs, fitLeg(ox.leg, cartOxLegMesh()));
+    } catch (e) {
+      this.modelFailures.push(`granada/animals/ox: ${e instanceof Error ? e.message : String(e)}`);
+    }
+    try {
+      const model = await loadModel("granada/animals/donkey.gltf");
+      const donkey = extractGrazer(model, "donkey");
+      disposeModel(model);
+      swap(this.donkeys, fitAnimal(donkey, grazingDonkeyMesh()));
+    } catch (e) {
+      this.modelFailures.push(`granada/animals/donkey: ${e instanceof Error ? e.message : String(e)}`);
+    }
+    try {
+      const model = await loadModel("granada/animals/camel.gltf");
+      const camel = extractGrazer(model, "camel");
+      disposeModel(model);
+      swap(this.camels, fitAnimal(camel, grazingCamelMesh()));
+    } catch (e) {
+      this.modelFailures.push(`granada/animals/camel: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  }
+
+  /**
    * Merges the board's dirty materials again from the plots' geometry, `budget` at most. Each material is one
    * mesh for the whole district: concatenating the plots' arrays costs a copy, and the mesh itself — the thing
    * the engine prepares for its passes — is made once and only ever written into.
@@ -873,6 +922,13 @@ export class BoardRenderer {
       grazingSpots(this.options.seed).forEach(([x, y, z, yaw], i) => instanceMatrix(a, i * 16, x, y, z, yaw, 1, 1, 1));
       this.donkeys.count = Math.min(DONKEY_CAP, 3);
       this.donkeys.instanceMatrix.needsUpdate = true;
+    }
+    if (!this.camelsPlaced) {
+      this.camelsPlaced = true;
+      const a = this.camels.instanceMatrix.array as Float32Array;
+      camelSpots(this.options.seed).forEach(([x, y, z, yaw], i) => instanceMatrix(a, i * 16, x, y, z, yaw, 1, 1, 1));
+      this.camels.count = Math.min(CAMEL_CAP, camelSpots(this.options.seed).length);
+      this.camels.instanceMatrix.needsUpdate = true;
     }
     // A lamp burns over every market stall: neither game has nightfall, so they burn at all hours and read
     // strongest in the dim seasons, as a bazaar's lamps do under the awnings in the afternoon.
@@ -1088,7 +1144,7 @@ export class BoardRenderer {
    * aggregates one plot's chunks: `boundingBox` covers every chunk and prop, `baseHeight` is the lowest
    * vertex of the non-ground materials (earth, paving, grass, canal and river water are the ground itself).
    */
-  debug(): { plots: Array<{ name: string; type: string | null; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; meshBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; grounded: boolean; groundY: number; groundMin: number; props: PropInstance[] }>; shadows: { enabled: boolean; mapSize: [number, number] | null }; backdrop: { skyDome: boolean; skyPainted: boolean; wanted: string | null; farLand: { visible: boolean; inScene: boolean; children: number } | null } } | null {
+  debug(): { plots: Array<{ name: string; type: string | null; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; meshBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; grounded: boolean; groundY: number; groundMin: number; props: PropInstance[] }>; shadows: { enabled: boolean; mapSize: [number, number] | null }; backdrop: { skyDome: boolean; skyPainted: boolean; wanted: string | null; farLand: { visible: boolean; inScene: boolean; children: number } | null }; animals: Array<{ name: string; x: number; y: number; depth: number; onScreen: boolean; px: number; py: number; pz: number }> } | null {
     const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
     if (!isLocal || !new URLSearchParams(location.search).has("debug")) return null;
     const GROUND = new Set<SceneMaterialId>(["earth", "paving", "grass", "canalwater", "water"]);
@@ -1150,7 +1206,17 @@ export class BoardRenderer {
       const boxMax = max[0] === -Infinity ? ([cx, 0, cz] as [number, number, number]) : max;
       plots.push({ name: `plot-${p}`, type: g.type ?? null, position: [cx, 0, cz], boundingBox: { min: boxMin, max: boxMax }, meshBox: empty ? { min: [cx, 0, cz], max: [cx, 0, cz] } : { min: mMin, max: mMax }, baseHeight: base === Infinity ? 0 : base, grounded, groundY: 0, groundMin: groundMin === Infinity ? 0 : groundMin, props: g.props });
     }
-    return { plots, shadows: { enabled: this.renderer.shadowMap.enabled, mapSize: [this.sun.shadow.mapSize.x, this.sun.shadow.mapSize.y] }, backdrop: { skyDome: this.skyDome?.visible ?? false, skyPainted: this.skyDome ? !this.sky.visible : false, wanted: this.skyWanted, farLand: this.farLand ? { visible: this.farLand.visible, inScene: this.scene.children.includes(this.farLand), children: this.scene.children.length } : null } };
+    const spots = (im: THREE.InstancedMesh, name: string) => {
+      const out: Array<{ name: string; x: number; y: number; depth: number; onScreen: boolean; px: number; py: number; pz: number }> = [];
+      const a = im.instanceMatrix.array as Float32Array;
+      for (let i = 0; i < im.count; i++) {
+        const [sx, sy, depth] = viewPoint(this.pose, a[i * 16 + 12]!, a[i * 16 + 13]!, a[i * 16 + 14]!, this.aspect);
+        out.push({ name: `${name}-${i}`, x: sx, y: sy, depth, onScreen: Math.abs(sx) < 1 && Math.abs(sy) < 1 && depth > 0, px: a[i * 16 + 12]!, py: a[i * 16 + 13]!, pz: a[i * 16 + 14]! });
+      }
+      return out;
+    };
+    const animals = [...spots(this.donkeys, "donkey"), ...spots(this.camels, "camel"), ...spots(this.cartOx, "ox")];
+    return { plots, shadows: { enabled: this.renderer.shadowMap.enabled, mapSize: [this.sun.shadow.mapSize.x, this.sun.shadow.mapSize.y] }, backdrop: { skyDome: this.skyDome?.visible ?? false, skyPainted: this.skyDome ? !this.sky.visible : false, wanted: this.skyWanted, farLand: this.farLand ? { visible: this.farLand.visible, inScene: this.scene.children.includes(this.farLand), children: this.scene.children.length } : null }, animals };
   }
 
   dispose(): void {
