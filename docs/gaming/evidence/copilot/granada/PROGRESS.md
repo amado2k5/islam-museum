@@ -47,3 +47,11 @@
 - Scanned 276/918 expected files: Granada 162/256, Hudhud 96/380, people 0/264, emblems 18/18; 203 files pass technical checks. Presence is reported separately from faults.
 - Opaque-pixel baseline/height means alpha 255; corner checks require exact alpha zero. Reports retain hashes and flag all affected poses without double-subtracting counts.
 - Verified 82 test files / 2,144 tests, typecheck, strings, release build and 41 Worker tests; source art is read-only. Merged upstream PR #8517 before validation; no baseline, game code or release-status changes.
+
+## 29 November 2026 — Codex C2 intake correction
+
+- C1 correction merged as PR #8518. This branch starts from updated main and preserves Copilot’s completed work.
+- Intake reads the latest manifest entry for each source, retains decode failures, checks named sizes and corners, and includes all readable source icons/cursors in contact sheets. GR-H filenames match the game; plural folders and distinct map/event sizes are covered by output-contract tests.
+- Rerun: 162 sources checked, 34 faults (four catalogue alpha corners and 30 GR-H icon bounding-box areas below 60%). Faulty sources withheld from the draft. 145 outputs have verified byte counts and SHA-256 hashes; eight source contact sheets refreshed outside git.
+- Output: /Users/ahmedabdelaal/Documents/islam-museum-campaign/output/art-and-checks-intake/. Shared source PNGs and shared _web exports are untouched.
+- Validation: 83 test files / 2,146 tests, typecheck, strings, release build and 41 Worker tests passed. No media files are staged.
