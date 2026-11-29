@@ -1043,6 +1043,27 @@ export function grazingDonkeyMesh(): MeshData {
   return b.build();
 }
 
+/** A camel at grass, standing like the donkey: body, hump, neck, head and legs in one, tinted per instance. */
+export function grazingCamelMesh(): MeshData {
+  const b = new MeshBuilder();
+  const f = frame(0, 0, 0);
+  const coat: Rgb = [1, 1, 1];
+  const shade: Rgb = [0.74, 0.74, 0.74];
+  const dark: Rgb = [0.32, 0.3, 0.28];
+  // The body lies along z, the hump over the shoulders, the neck rising ahead of it.
+  b.box(f, 0, 1.15, -0.15, 0.62, 0.66, 1.7, coat, 63, 0.85);
+  b.box(f, 0, 1.72, -0.28, 0.5, 0.28, 0.62, shade, 63);
+  b.box(f, 0, 1.62, 0.78, 0.3, 0.85, 0.34, coat, 63);
+  b.box(f, 0, 2.3, 0.98, 0.26, 0.4, 0.5, coat, 63);
+  for (const x of [-0.08, 0.08]) b.box(f, x, 2.5, 1.2, 0.05, 0.16, 0.06, dark, 63);
+  b.box(f, 0, 1.15, -1.05, 0.14, 0.5, 0.16, dark, 63);
+  for (const [x, z] of [[-0.2, 0.55], [0.2, 0.55], [-0.2, -0.6], [0.2, -0.6]] as const) {
+    b.box(f, x, 0.06, z, 0.13, 0.98, 0.13, shade, 63);
+    b.box(f, x, 0.03, z + 0.02, 0.15, 0.1, 0.17, dark, 63);
+  }
+  return b.build();
+}
+
 /** Where the donkeys graze on the river side of the district, and which way each faces: a fixed few, seeded. */
 export function grazingSpots(seed: number): Array<[number, number, number, number]> {
   const rng = new Rng(hash32("grazing", seed >>> 0));
@@ -1050,6 +1071,18 @@ export function grazingSpots(seed: number): Array<[number, number, number, numbe
   for (let i = 0; i < 3; i++) {
     const x = -120 + i * 96 + rng.range(-18, 18);
     const z = SOUTH_BANK + 14 + rng.range(0, 24);
+    spots.push([x, envHeight(x, z, seed), z, rng.range(0, 6.28)]);
+  }
+  return spots;
+}
+
+/** Where the camels graze beside the donkeys on the river side: a fixed pair, seeded. */
+export function camelSpots(seed: number): Array<[number, number, number, number]> {
+  const rng = new Rng(hash32("camel-grazing", seed >>> 0));
+  const spots: Array<[number, number, number, number]> = [];
+  for (let i = 0; i < 2; i++) {
+    const x = -60 + i * 150 + rng.range(-20, 20);
+    const z = SOUTH_BANK + 22 + rng.range(0, 20);
     spots.push([x, envHeight(x, z, seed), z, rng.range(0, 6.28)]);
   }
   return spots;
