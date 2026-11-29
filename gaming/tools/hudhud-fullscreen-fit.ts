@@ -2,7 +2,7 @@
 // world buttons under the book, and in a quest the picture and its touch pad, all above the screen's bottom edge.
 // The Mac's screen is emulated, so full screen fills exactly that size. Local host only; a visible Chrome.
 // Usage: npx tsx --tsconfig tsconfig.json tools/hudhud-fullscreen-fit.ts   (OUT=<folder> keeps the screenshots)
-import { chromium } from "playwright";
+import { chromium } from "playwright-core";
 import { leaveOpening } from "./hudhud-opening";
 import { forChecks, serveHudhud } from "./hudhud-serve";
 

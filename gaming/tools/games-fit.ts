@@ -4,7 +4,7 @@
 // fails. It looks at each game's first screen, then opens its menus (settings, help, pause, journal...) one at a time.
 // Local host only; a visible Chrome, since some games refuse a headless one.
 // Usage: npx tsx --tsconfig tsconfig.json tools/games-fit.ts [game ...]   (OUT=<folder> keeps a screenshot of each fault)
-import { chromium, type Page } from "playwright";
+import { chromium, type Page } from "playwright-core";
 import { serveWorkspace } from "./serve";
 
 const ALL = ["atlas", "five-questions", "golden-age", "granada", "hudhud", "kalima", "lamp", "lantern", "thread"];

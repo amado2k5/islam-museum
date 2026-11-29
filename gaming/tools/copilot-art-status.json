@@ -1,0 +1,53 @@
+{
+  "granada": {
+    "GR-A": {
+      "icons/resources": ["treasury","food","water","timber","stone","population","contentment","trade-income","security"],
+      "icons/rail": ["overview","economy","agriculture","construction","diplomacy","defence","first-person","photo-mode","ledger","journal","help"],
+      "icons/goods": ["wheat","olives","olive-oil","vegetables","timber","stone","silk","ceramics","oranges","almonds","sugar-cane","wool","salt-fish"],
+      "icons/map": ["port","capital","town","grove","field","orchard","quarry","mill","watchtower","mine","forest","objective","warning","trade-route"],
+      "icons/status": ["ok","warning","info","trend-up","trend-down","locked","working","water-flow"]
+    },
+    "GR-B": ["house-small","house-courtyard","house-with-arcade","house-with-balcony","residence","granary","threshing-floor","oil-press","irrigation-noria","olive-terrace","orchard-plot","mulberry-plot","beehives","watermill","pottery-kiln","silk-workshop","weaver","tannery-vats","carpenter-yard","warehouse","road-segment","three-arch-bridge","canal-sluice","reservoir","cistern","aqueduct-segment","port-quay","caravanserai","wall-segment","tower","gate","keep","courtyard","palace-wing","barbican","watchtower","town-mosque","madrasa","bathhouse","library","market-hall","garden-with-pool","fountain-court","orange-court","pavilion","terraced-garden"],
+    "GR-G": ["merchant-ship-side-view","small-fishing-boat","port-quay-with-cranes-and-warehouses","waterfall-into-canal","banners-on-poles","market-crowd-figures","worker-figures","ox-cart-side-view","arcaded-street","keep-tower","reservoir-and-noria","bathhouse-exterior","silk-workshop-interior","pottery-kiln","three-arch-bridge","town-mosque-exterior","almond-tree","mulberry-tree","pine-tree","vine-on-trellis"],
+    "GR-H": {
+      "icons/actions": ["accept-contract","assign-workers","build","buy","cancel","decline","demolish","details","harvest","info","manage","move","place-confirm","repair","rotate","select","sell","upgrade","water-off","water-on"],
+      "icons/time": ["close","collapse","expand","fast","faster","fullscreen","leave-fullscreen","next","pause","play","previous","settings","sound-off","sound-on"],
+      "icons/catalogue-tabs": ["agriculture","castle","culture","gardens","housing","industry","infrastructure"],
+      "icons/layers": ["agriculture","defence","diplomacy","economy","infrastructure"],
+      "icons/cursors": ["build","demolish","inspect","move","not-allowed","rotate","select"],
+      "ui/frames": ["button-gold","button-pressed","button-primary-green","card-thumb-frame","checkbox-off","checkbox-on","panel-header-band","progress-bar-fill-gold","progress-bar-fill-green","progress-bar-frame","slider-knob","slider-track","tab-active","tab-inactive","toast","tooltip","warning-banner"],
+      "ui/crest": ["palace-on-hill"],
+      "ui/placement": ["allowed","field-outline-glow","not-allowed","selection-ring"]
+    }
+  },
+  "hudhud": {
+    "characters": [
+      {"id":"hudhud","kind":"guide","poses":["idle","talk-a","talk-b","crest-up","fly-1","fly-2","fly-3","fly-4","perch","point-beak","pleased","surprised","walk-1","walk-2","walk-3","walk-4","peck","carry","think","fly-5","fly-6"]},
+      {"id":"storykeeper-a","kind":"storykeeper","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work","walk-side-1","walk-side-2","walk-side-3","walk-side-4","walk-back-1","walk-back-2","walk-back-3","walk-back-4","reach-door","step-through","turn-back","jump","crouch","carry","wave"]},
+      {"id":"storykeeper-b","kind":"storykeeper","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work","walk-side-1","walk-side-2","walk-side-3","walk-side-4","walk-back-1","walk-back-2","walk-back-3","walk-back-4","reach-door","step-through","turn-back","jump","crouch","carry","wave"]},
+      {"id":"storykeeper-c","kind":"storykeeper","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work","walk-side-1","walk-side-2","walk-side-3","walk-side-4","walk-back-1","walk-back-2","walk-back-3","walk-back-4","reach-door","step-through","turn-back","jump","crouch","carry","wave"]},
+      {"id":"cat","kind":"pet","poses":["idle","sleep","stretch","walk-1","walk-2","walk-3","walk-4","sit"]},
+      {"id":"ibn-al-haytham","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"al-jazari","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"nasir-al-din-al-tusi","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"al-khwarizmi","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"al-kindi","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"al-idrisi","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"al-razi","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"karima-al-marwaziyya","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"al-jahiz","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"ibn-battuta","kind":"scholar","poses":["idle","talk-a","talk-b","point","think","pleased","surprised","give","walk-1","walk-2","walk-3","walk-4","work"]},
+      {"id":"apprentice","kind":"light","poses":["idle","talk-a","talk-b","point","walk-1","walk-2","walk-3","walk-4"]},
+      {"id":"messenger","kind":"light","poses":["idle","talk-a","talk-b","point","walk-1","walk-2","walk-3","walk-4"]},
+      {"id":"helper","kind":"light","poses":["idle","talk-a","talk-b","point","walk-1","walk-2","walk-3","walk-4"]},
+      {"id":"girl","kind":"light","poses":["idle","talk-a","talk-b","point","walk-1","walk-2","walk-3","walk-4"]},
+      {"id":"boy","kind":"light","poses":["idle","talk-a","talk-b","point","walk-1","walk-2","walk-3","walk-4"]},
+      {"id":"maker","kind":"light","poses":["idle","talk-a","talk-b","point","walk-1","walk-2","walk-3","walk-4"]}
+    ]
+  },
+  "people": {
+    "granada": ["farmer-man","farmer-woman","harvester","olive-picker","water-carrier","mason","merchant","market-seller-woman","porter","elder-man","child-girl","child-boy"],
+    "golden-age": ["farmer-man","farmer-woman","harvester","olive-picker","water-carrier","mason","merchant","market-seller-woman","porter","elder-man","child-girl","child-boy"]
+  },
+  "emblems": ["granada","golden-age","hudhud","atlas","five-questions","kalima","lamp","lantern","thread"]
+}
