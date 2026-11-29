@@ -55,3 +55,11 @@
 - Rerun: 162 sources checked, 34 faults (four catalogue alpha corners and 30 GR-H icon bounding-box areas below 60%). Faulty sources withheld from the draft. 145 outputs have verified byte counts and SHA-256 hashes; eight source contact sheets refreshed outside git.
 - Output: /Users/ahmedabdelaal/Documents/islam-museum-campaign/output/art-and-checks-intake/. Shared source PNGs and shared _web exports are untouched.
 - Validation: 83 test files / 2,146 tests, typecheck, strings, release build and 41 Worker tests passed. No media files are staged.
+
+## 29 November 2026 — Codex C4 repeat fit check
+
+- Ran the requested games-fit command locally, visible Chrome, one browser at a time: 9 games × 4 sizes × window/full screen.
+- PASS: 72 initial cases plus 36 menu snapshots, 108 total; zero clipping faults. Reports include every snapshot and per-game menu counts, and explicitly limit the result to the tool’s initial-screen/menu coverage.
+- Evidence: docs/gaming/evidence/copilot/fit-2026-11-29.md and fit-2026-11-29.json. No FOR CLAUDE fault entry is needed.
+- Based on main d3335dbf895 (C2 merged); this change touches reports and release notes only.
+- Gaming tree matches the validated C2 tree (8002debc4e151a6bd05a495ea93770c338079b08). Independent final gates pass: 83 test files / 2,146 tests, typecheck, strings, release build and all 41 Worker tests.
