@@ -1,0 +1,305 @@
+{
+ "note": "One line per beat (room.beat, as rooms.ts names them). A beat without a line passes in silence. `mood` and `pause_after_ms` go to the ElevenLabs script (scripts/export_jsonl.mjs). Every fact is on screen when it is said.",
+ "lines": [
+  {
+   "id": "opening.panel-1",
+   "show": "Ooh, a game about a great big book! It says: the Atlas of Stories, asleep in a quiet museum.",
+   "mood": "curious"
+  },
+  {
+   "id": "opening.panel-2",
+   "show": "Oh no, a storm! Fifty pages blew out, across ten worlds.",
+   "mood": "surprised"
+  },
+  {
+   "id": "opening.panel-3",
+   "show": "And that's Hudhud, a hoopoe with an orange crest. I love his crest!",
+   "mood": "happy"
+  },
+  {
+   "id": "opening.panel-5",
+   "show": "So we bring a page home by understanding its story. The Atlas and the storm are made up, but the people are real.",
+   "mood": "thinking"
+  },
+  {
+   "id": "atlas.atlas",
+   "show": "This is the Atlas. Zero of fifty pages are home. Let's change that!",
+   "mood": "happy"
+  },
+  {
+   "id": "atlas.explorer",
+   "show": "I'll be the girl explorer. Now, begin the journey!",
+   "mood": "happy"
+  },
+  {
+   "id": "workshop.first-flight",
+   "show": "Wow, look at the room! One thin beam comes in by the shutter. We have to turn the mirrors and send it to the page.",
+   "mood": "surprised"
+  },
+  {
+   "id": "workshop.puzzle-start",
+   "show": "Okay. Which mirror first? I think the one in the middle.",
+   "mood": "thinking"
+  },
+  {
+   "id": "workshop.solved",
+   "show": "A chime! The ink is coming back!",
+   "mood": "surprised"
+  },
+  {
+   "id": "workshop.feather",
+   "show": "And one of Hudhud's feathers, blown out into the garden. Got it!",
+   "mood": "happy"
+  },
+  {
+   "id": "workshop.door-lit",
+   "show": "The door is lit. On to the next page!",
+   "mood": "happy"
+  },
+  {
+   "id": "couple.room-open",
+   "show": "Nasir al-Din al-Tusi's observatory. The page is going round and round with two circles!",
+   "mood": "curious"
+  },
+  {
+   "id": "couple.puzzle-start",
+   "show": "Levers set how the small circle turns, and the crank turns them. We need a straight line.",
+   "mood": "thinking"
+  },
+  {
+   "id": "couple.wrong-path",
+   "show": "Hmm, not a straight line. Let me change the levers.",
+   "mood": "thinking"
+  },
+  {
+   "id": "couple.solved",
+   "show": "Two circles turning, and they drew a straight line! How does that even work?",
+   "mood": "surprised"
+  },
+  {
+   "id": "clock.room-open",
+   "show": "Al-Jazari and the elephant clock! But the clock has stopped, with a page caught inside.",
+   "mood": "surprised"
+  },
+  {
+   "id": "clock.puzzle-start",
+   "show": "Pick up a part, then put it in its place on the clock.",
+   "mood": "calm"
+  },
+  {
+   "id": "clock.clock-running",
+   "show": "Now pull the lever, and...",
+   "mood": "curious"
+  },
+  {
+   "id": "clock.solved",
+   "show": "The gong! And the page came loose!",
+   "mood": "happy"
+  },
+  {
+   "id": "algebra.room-open",
+   "show": "Al-Khwarizmi's room. The page is folded inside a box that opens only for the right number.",
+   "mood": "curious",
+   "say": "Al-Khwaarizmee's room. The page is folded inside a box that opens only for the right number."
+  },
+  {
+   "id": "algebra.puzzle-start",
+   "show": "Restore, balance and share, until one thing equals a number. Like a puzzle with trays.",
+   "mood": "thinking"
+  },
+  {
+   "id": "algebra.slip",
+   "show": "Oops, a slip. Let me try the weights instead.",
+   "mood": "thinking"
+  },
+  {
+   "id": "algebra.solved",
+   "show": "The box is open!",
+   "mood": "happy"
+  },
+  {
+   "id": "cipher.room-open",
+   "show": "Al-Kindi's room. The storm turned the signs on this page into secret marks!",
+   "mood": "surprised"
+  },
+  {
+   "id": "cipher.puzzle-start",
+   "show": "Seven marks. I carry a sign in Hudhud's beak to each one, then ring the bell.",
+   "mood": "thinking"
+  },
+  {
+   "id": "cipher.puzzle-middle",
+   "show": "That reading failed. Some signs must be swapped.",
+   "mood": "thinking"
+  },
+  {
+   "id": "cipher.solved",
+   "show": "The page reads! Its own signs are back.",
+   "mood": "happy"
+  },
+  {
+   "id": "sheets.room-open",
+   "show": "Al-Idrisi's hall, with a giant map on the table. The sheets are all out of order.",
+   "mood": "curious"
+  },
+  {
+   "id": "sheets.puzzle-start",
+   "show": "I swap two sheets at a time, until every seam matches.",
+   "mood": "calm"
+  },
+  {
+   "id": "sheets.solved",
+   "show": "The map is in order, and the page is back in the book!",
+   "mood": "happy"
+  },
+  {
+   "id": "leaves.room-open",
+   "show": "Al-Razi's study. The leaves of a notebook are out of order.",
+   "mood": "curious"
+  },
+  {
+   "id": "leaves.puzzle-start",
+   "show": "They go from the head down to the foot. Head first, foot last.",
+   "mood": "thinking"
+  },
+  {
+   "id": "leaves.wrong-row",
+   "show": "Not bound yet. Some leaves are in the wrong place.",
+   "mood": "thinking"
+  },
+  {
+   "id": "leaves.solved",
+   "show": "Bound! The page is free again.",
+   "mood": "happy"
+  },
+  {
+   "id": "collate.room-open",
+   "show": "Karima al-Marwaziyya's room. The page was copied more than once, and the copies don't agree.",
+   "mood": "curious"
+  },
+  {
+   "id": "collate.puzzle-start",
+   "show": "Compare the copies sign by sign, and mark where one is different.",
+   "mood": "thinking"
+  },
+  {
+   "id": "collate.wrong-mark",
+   "show": "Oops, that one wasn't a slip. Take the mark away.",
+   "mood": "surprised"
+  },
+  {
+   "id": "collate.solved",
+   "show": "Every slip found!",
+   "mood": "happy"
+  },
+  {
+   "id": "route.room-open",
+   "show": "Ibn Battuta's inn. The page flew along a traveller's road, so we follow it, stop by stop.",
+   "mood": "curious",
+   "say": "Ibn Battoota's inn. The page flew along a traveller's road, so we follow it, stop by stop."
+  },
+  {
+   "id": "route.puzzle-start",
+   "show": "The record says: down the Red Sea to Yemen and Aden, then Zayla, Mogadishu, and East Africa.",
+   "mood": "calm",
+   "say": "The record says: down the Red Sea to Yemen and Aden, then Zaylah, Mogadishu, and East Africa."
+  },
+  {
+   "id": "route.wrong-bead",
+   "show": "Oh, wrong bead. And now the sentence is hidden!",
+   "mood": "surprised"
+  },
+  {
+   "id": "route.scroll",
+   "show": "The scroll reads it again. Phew.",
+   "mood": "calm"
+  },
+  {
+   "id": "route.solved",
+   "show": "The thread is complete!",
+   "mood": "happy"
+  },
+  {
+   "id": "coffee.room-open",
+   "show": "Coffee! Some cards are settled, some are tellings, and some are tales. How do we tell them apart?",
+   "mood": "curious"
+  },
+  {
+   "id": "coffee.puzzle-start",
+   "show": "Three shelves. Each card goes on the shelf for how sure the record is.",
+   "mood": "thinking"
+  },
+  {
+   "id": "coffee.wrong-showing",
+   "show": "Hmm, the bell says not yet. One card is on the wrong shelf.",
+   "mood": "thinking"
+  },
+  {
+   "id": "coffee.solved",
+   "show": "Every card on its shelf!",
+   "mood": "happy"
+  },
+  {
+   "id": "channels.room-open",
+   "show": "The Alhambra, at evening. So pretty! The page fell into a dry fountain.",
+   "mood": "surprised"
+  },
+  {
+   "id": "channels.puzzle-start",
+   "show": "Turn the stone pieces, a quarter at a time, until water reaches every basin.",
+   "mood": "thinking"
+  },
+  {
+   "id": "channels.puzzle-middle",
+   "show": "The water's coming... but it leaks here. Keep turning.",
+   "mood": "thinking"
+  },
+  {
+   "id": "channels.solved",
+   "show": "The water runs, and the page floats up out of the fountain!",
+   "mood": "happy"
+  },
+  {
+   "id": "sort.room-open",
+   "show": "Al-Jahiz, and animal cards that lost their groups.",
+   "mood": "curious",
+   "say": "Al-Jaahiz, and animal cards that lost their groups."
+  },
+  {
+   "id": "sort.puzzle-start",
+   "show": "Eight cards, and each goes in the tray of its group.",
+   "mood": "thinking"
+  },
+  {
+   "id": "sort.wrong-showing",
+   "show": "Not quite. Let me look again at each creature.",
+   "mood": "thinking"
+  },
+  {
+   "id": "sort.solved",
+   "show": "Every card in al-Jahiz's group!",
+   "mood": "happy",
+   "say": "Every card in al-Jaahiz's group!"
+  },
+  {
+   "id": "paper.room-open",
+   "show": "The last room! Samarqand. The page got soaked and torn, so we need a new sheet.",
+   "mood": "surprised"
+  },
+  {
+   "id": "paper.puzzle-start",
+   "show": "Swap the cards until the steps run from the rags to a smooth sheet.",
+   "mood": "thinking"
+  },
+  {
+   "id": "paper.solved",
+   "show": "A smooth sheet, and the page is whole again!",
+   "mood": "happy"
+  },
+  {
+   "id": "end.end",
+   "show": "Thirteen of fifty pages are home! Every page built so far. More are on their way. I can't wait.",
+   "mood": "happy"
+  }
+ ]
+}
