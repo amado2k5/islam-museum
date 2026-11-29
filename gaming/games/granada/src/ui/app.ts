@@ -215,13 +215,13 @@ async function main(): Promise<void> {
   const artLoaded = new Map<string, string>();
   const artAsked = new Set<string>();
   let artRedraw = false;
-  const ART_FILE: Record<string, string> = { icon: "-1024x1024-128.webp", catalogue: "-1024x768.webp" };
+  const ART_FILE: Record<string, string> = { icon: "-1024x1024-128.webp", catalogue: "-1024x768.webp", crest: "-1024x1024-256.webp" };
   const art = (path: string, cls: string): HTMLElement | null => {
     const url = artLoaded.get(path);
     if (url) return h("span", { class: cls, "aria-hidden": "true", style: `background-image: url("${url}")` });
     if (MODELS_AVAILABLE && NS_ART.has(path) && !artAsked.has(path)) {
       artAsked.add(path);
-      const src = modelUrl(`granada/ns-ui/${path}${path.startsWith("catalogue/") ? ART_FILE.catalogue : ART_FILE.icon}`);
+      const src = modelUrl(`granada/ns-ui/${path}${path.startsWith("catalogue/") ? ART_FILE.catalogue : path.startsWith("ui/crest/") ? ART_FILE.crest : ART_FILE.icon}`);
       const img = new Image();
       img.onload = () => {
         artLoaded.set(path, src);
@@ -382,7 +382,7 @@ async function main(): Promise<void> {
     const s = stocks(sc, state);
     const speedButton = (to: 0 | 1 | 2, key: string, glyph: Child) => h("button", { type: "button", class: `speed${speed === to ? " on" : ""}`, "aria-pressed": String(speed === to), title: t(key), "aria-label": t(key), onclick: () => setSpeed(to), id: `speed-${to}` }, glyph);
     bar.replaceChildren(
-      h("div", { class: "brand" }, h("h1", {}, t("title")), h("p", {}, `${state.year > 1 ? `${t("year_n", { n: state.year })} · ` : ""}${t(titleKey())} · `, h("span", { class: "tag" }, t("prototype")))),
+      h("div", { class: "brand" }, art("ui/crest/palace-on-hill", "gr-crest"), h("h1", {}, t("title")), h("p", {}, `${state.year > 1 ? `${t("year_n", { n: state.year })} · ` : ""}${t(titleKey())} · `, h("span", { class: "tag" }, t("prototype")))),
       h("div", { class: "when" }, h("strong", { id: "day-line" }, t("day_line", { season: t(`season_${s.season}`), day: s.dayOfSeason })), h("span", {}, t("days_left", { n: s.daysLeft }))),
       h(
         "div",

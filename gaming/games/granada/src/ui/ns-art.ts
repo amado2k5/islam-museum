@@ -115,6 +115,7 @@ export const NS_ART: ReadonlySet<string> = new Set([
   "icons/time/settings",
   "icons/time/sound-off",
   "icons/time/sound-on",
+  "ui/crest/palace-on-hill",
 ]);
 /** Cursors (32 px PNG, the tip at the top left) and panel frames (9-slice WebP), by file under granada/ns-ui/. */
 export const NS_CURSORS: ReadonlySet<string> = new Set([
@@ -130,7 +131,18 @@ export const NS_FRAMES: ReadonlySet<string> = new Set([
   "ui/frames/button-gold-1254x1254.webp",
   "ui/frames/button-pressed-1254x1254.webp",
   "ui/frames/button-primary-green-1254x1254.webp",
+  "ui/frames/card-thumb-frame-1024x768.webp",
+  "ui/frames/checkbox-off-256x256.webp",
+  "ui/frames/checkbox-on-256x256.webp",
   "ui/frames/panel-header-band-2172x240.webp",
+  "ui/frames/progress-bar-fill-gold-2172x120.webp",
+  "ui/frames/progress-bar-fill-green-2172x120.webp",
+  "ui/frames/progress-bar-frame-2172x120.webp",
+  "ui/frames/slider-knob-256x256.webp",
+  "ui/frames/slider-track-2172x120.webp",
   "ui/frames/tab-active-1254x627.webp",
   "ui/frames/tab-inactive-1254x627.webp",
+  "ui/frames/toast-1254x627.webp",
+  "ui/frames/tooltip-1254x627.webp",
+  "ui/frames/warning-banner-2172x300.webp",
 ]);

@@ -361,3 +361,16 @@ button:has(> .btn-icon) .btn-icon { margin: 0; }
 :root.has-frame-panel-header-band body.hud .card > h2:first-child { padding-block: 3px; padding-inline: 6px; border-style: solid; border-width: 0 40px; border-image: var(--gr-frame-panel-header-band) 0 330 fill / 0 40px stretch; }
 :root.has-cursor-select canvas.scene { cursor: var(--gr-cursor-select) 2 2, grab; }
 :root.has-cursor-build canvas.scene.placing, :root.has-cursor-build .map.placing { cursor: var(--gr-cursor-build) 2 2, crosshair; }
+/* The crest beside the title, the warning band, the toast, the picture frame and the painted bars (AI-made, draft). */
+.brand { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: center; }
+.brand > :not(.gr-crest) { grid-column: 2; }
+.gr-crest { grid-row: 1 / span 2; inline-size: 40px; block-size: 40px; background-size: contain; background-repeat: no-repeat; background-position: center; }
+:root.has-frame-warning-banner .banner { border: 0; border-style: solid; border-width: 8px 10px 8px 34px; border-image: var(--gr-frame-warning-banner) 40 40 40 150 fill / 8px 10px 8px 34px stretch; background: none; padding-inline-start: 4px; }
+:root.has-frame-warning-banner:dir(rtl) .banner { border-width: 8px 34px 8px 10px; }
+:root.has-frame-warning-banner .banner::before { display: none; }
+:root.has-frame-toast .toast { border: 10px solid transparent; border-image: var(--gr-frame-toast) 64 fill / 10px round; background: none; }
+:root.has-frame-card-thumb-frame .strip-pic:not(.none) { border: 5px solid transparent; border-image: var(--gr-frame-card-thumb-frame) 60 / 5px round; }
+:root.has-frame-progress-bar-fill-green progress { appearance: none; -webkit-appearance: none; border: 0; block-size: 10px; background: var(--gr-frame-progress-bar-frame, none) center / 100% 100% no-repeat, #1d2b2a; border-radius: 5px; }
+:root.has-frame-progress-bar-fill-green progress::-webkit-progress-bar { background: transparent; }
+:root.has-frame-progress-bar-fill-green progress::-webkit-progress-value { background: var(--gr-frame-progress-bar-fill-green) center / 100% 100% no-repeat; border-radius: 5px; }
+:root.has-frame-progress-bar-fill-green progress::-moz-progress-bar { background: var(--gr-frame-progress-bar-fill-green) center / 100% 100% no-repeat; border-radius: 5px; }
