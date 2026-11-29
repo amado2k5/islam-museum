@@ -1,14 +1,14 @@
 # Art status
 
-Date: 2026-11-29 (America/Toronto). Scanned: 2026-11-29T18:00:42.369Z.
+Date: 2026-11-29 (America/Toronto). Scanned: 2026-11-29T18:05:00.372Z.
 Root: /Users/ahmedabdelaal/Documents/islam-museum-game-art
 
-Present: 276/918; passing technical checks: 190.
+Present: 276/918; passing technical checks: 203.
 Counts describe files on disk, not visual approval. Corner checks apply only where transparency is required.
 
 - GR-H is referenced by the C1-C4 brief but absent from the named Granada brief. Its 75 explicit filenames and dimensions are transcribed from the existing campaign output/granada-production/plan.json, including all 17 frame sizes.
 - The people brief does not specify a filename for each work action; use the shared pose name work, matching the existing production convention.
-- Baseline and height checks measure all nonzero-alpha pixels, including props, flying, jumping and crouching poses; flagged results require visual review and are not automatic art rejection.
+- Baseline and height checks measure fully opaque (alpha 255) pixels, including props, flying, jumping and crouching poses; flagged results require visual review and are not automatic art rejection.
 
 ## GR-A: 21/55 present; 17 passing
 
@@ -376,12 +376,12 @@ None.
 | granada/ui/placement/selection-ring-1024x1024.png | 1024×1024 | 15b3da26227a795a5425a35d069745a751c3dcf0bd134ec67a146739fb74ade9 | OK |
 | granada/ui/placement/field-outline-glow-1024x1024.png | 1024×1024 | d624d25fa3fe62ad1b7fa2b132f27582b214894125c268f152a49e74096454d6 | OK |
 
-## HH-CHAR: 96/380 present; 18 passing
+## HH-CHAR: 96/380 present; 31 passing
 
 - hudhud: 26/26 present; 5 passing
-- storykeeper-a: 33/33 present; 5 passing
+- storykeeper-a: 33/33 present; 17 passing
 - storykeeper-b: 33/33 present; 5 passing
-- storykeeper-c: 4/33 present; 3 passing
+- storykeeper-c: 4/33 present; 4 passing
 - cat: 0/9 present; 0 passing
 - ibn-al-haytham: 0/18 present; 0 passing
 - al-jazari: 0/18 present; 0 passing
@@ -692,100 +692,100 @@ None.
 | File | Size | SHA-256 | Faults |
 |---|---|---|---|
 | hudhud/characters/hudhud/hudhud-sheet-2048x1024.png | 2048×1024 | 5f475dbbc6054245065ece114d1a654ecff6cb6eaeafceb8dc3520449a4ab73e | OK |
-| hudhud/characters/hudhud/hudhud-idle-1024x1536.png | 1024×1536 | 3a0e38d60bf05d2627ddfa0ac17ddf8414282d19825fbe041b55e33dce7cf865 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-talk-a-1024x1536.png | 1024×1536 | dfedb31336bfab3bef7b6e25d4f81685be456740bc78f0a9cd67b3bf1a69a1c1 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-talk-b-1024x1536.png | 1024×1536 | 265c669a23b4138e64c0b10dc37c3b95098bb8d44106553afc8567cf066d8270 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-crest-up-1024x1536.png | 1024×1536 | e47bdc7c5c8f6932d3d9d9be2873161d5dcb407a943b92aa91d746015937a3ee | lowest nonzero-alpha row 1531 (99.67%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-fly-1-1024x1536.png | 1024×1536 | 93753cd165835dd3ecb640ff120aac950a85a33ce15d00dccbfba738d48a75c9 | lowest nonzero-alpha row 1533 (99.80%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-fly-2-1024x1536.png | 1024×1536 | a02fdbf0419d5fb3c0695c1d3badbe213da79072ecc431a2fbe6f1dbe5947766 | lowest nonzero-alpha row 1534 (99.87%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-fly-3-1024x1536.png | 1024×1536 | 23914e78910b0de6b6dfdd1d4e7b893aa900dc3a287eb8321065bc451f178607 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-fly-4-1024x1536.png | 1024×1536 | f8da738031739a534efcd3a65ca72a953ae66258142bbecacabc90797f62f55b | lowest nonzero-alpha row 1521 (99.02%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-perch-1024x1536.png | 1024×1536 | 3dab5276cf455b1e3b15789715675a8cbe2aaa684ae4f1dbf667b114ee6592d0 | lowest nonzero-alpha row 1507 (98.11%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-point-beak-1024x1536.png | 1024×1536 | 616490e040dfeb8a1a66b3ac7bcb188cdd7979981e993fe22f272df2aeaceb09 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-pleased-1024x1536.png | 1024×1536 | 039c397a834a2a381d5af14f2d869ee79fc43f267ebf0ffda0a4eb45681e5b89 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-surprised-1024x1536.png | 1024×1536 | 92ca4b98c268513e91ea726719a8830fd6c0353adcbe29cc00449749a0d7abc0 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-walk-1-1024x1536.png | 1024×1536 | 82e0944d7ca2846019fc8fca045f104b51eb02d0ee6d11d70959d562f4ec39a2 | lowest nonzero-alpha row 1517 (98.76%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-walk-2-1024x1536.png | 1024×1536 | aae72c3945415dc5a29c1ecbe87124686bd226ab6c51cf26a6c843838ecad8a0 | character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-walk-3-1024x1536.png | 1024×1536 | 89948d8a9fddb3fb316dc84efdefff7db01addc6efdf5100cafad1fe18c790df | lowest nonzero-alpha row 1484 (96.61%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-walk-4-1024x1536.png | 1024×1536 | 7ca5ba36043f93b48af93612ad4fce4c2bca024436f74eacae125673fd9601f2 | lowest nonzero-alpha row 1520 (98.96%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-peck-1024x1536.png | 1024×1536 | 9febb608bdc72655ebed989a63864470eac69cb9014f34945fb3085d15068e8b | lowest nonzero-alpha row 1523 (99.15%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-carry-1024x1536.png | 1024×1536 | e308164aa0ab0baab8d0d9d529f1e74079eac7b53deb9de9c1bd8878cd6bfce6 | character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-think-1024x1536.png | 1024×1536 | eeaa0175a47a3b4962db12916b442af553012cff40191f2b3291a9bea1961ac3 | lowest nonzero-alpha row 1491 (97.07%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-fly-5-1024x1536.png | 1024×1536 | 86ca50dad2afc95508556665f42915a2c62c88db86cf8d13b6aeb249cdf3c42b | lowest nonzero-alpha row 1503 (97.85%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
-| hudhud/characters/hudhud/hudhud-fly-6-1024x1536.png | 1024×1536 | 1f6df8b43b458ef4dc2c7aba7e7cfa627fb835b401aef67010805ac554941e42 | lowest nonzero-alpha row 1511 (98.37%) is outside 94% ±2% of height; character pose heights 1189–1491px vary 25.40%, above 8% |
+| hudhud/characters/hudhud/hudhud-idle-1024x1536.png | 1024×1536 | 3a0e38d60bf05d2627ddfa0ac17ddf8414282d19825fbe041b55e33dce7cf865 | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-talk-a-1024x1536.png | 1024×1536 | dfedb31336bfab3bef7b6e25d4f81685be456740bc78f0a9cd67b3bf1a69a1c1 | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-talk-b-1024x1536.png | 1024×1536 | 265c669a23b4138e64c0b10dc37c3b95098bb8d44106553afc8567cf066d8270 | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-crest-up-1024x1536.png | 1024×1536 | e47bdc7c5c8f6932d3d9d9be2873161d5dcb407a943b92aa91d746015937a3ee | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-fly-1-1024x1536.png | 1024×1536 | 93753cd165835dd3ecb640ff120aac950a85a33ce15d00dccbfba738d48a75c9 | lowest opaque row 1413 (91.99%) is outside 94% ±2% of height; character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-fly-2-1024x1536.png | 1024×1536 | a02fdbf0419d5fb3c0695c1d3badbe213da79072ecc431a2fbe6f1dbe5947766 | lowest opaque row 1413 (91.99%) is outside 94% ±2% of height; character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-fly-3-1024x1536.png | 1024×1536 | 23914e78910b0de6b6dfdd1d4e7b893aa900dc3a287eb8321065bc451f178607 | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-fly-4-1024x1536.png | 1024×1536 | f8da738031739a534efcd3a65ca72a953ae66258142bbecacabc90797f62f55b | lowest opaque row 1410 (91.80%) is outside 94% ±2% of height; character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-perch-1024x1536.png | 1024×1536 | 3dab5276cf455b1e3b15789715675a8cbe2aaa684ae4f1dbf667b114ee6592d0 | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-point-beak-1024x1536.png | 1024×1536 | 616490e040dfeb8a1a66b3ac7bcb188cdd7979981e993fe22f272df2aeaceb09 | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-pleased-1024x1536.png | 1024×1536 | 039c397a834a2a381d5af14f2d869ee79fc43f267ebf0ffda0a4eb45681e5b89 | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-surprised-1024x1536.png | 1024×1536 | 92ca4b98c268513e91ea726719a8830fd6c0353adcbe29cc00449749a0d7abc0 | character pose heights 932–1064px vary 14.16%, above 8% |
+| hudhud/characters/hudhud/hudhud-walk-1-1024x1536.png | 1024×1536 | 82e0944d7ca2846019fc8fca045f104b51eb02d0ee6d11d70959d562f4ec39a2 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/hudhud/hudhud-walk-2-1024x1536.png | 1024×1536 | aae72c3945415dc5a29c1ecbe87124686bd226ab6c51cf26a6c843838ecad8a0 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/hudhud/hudhud-walk-3-1024x1536.png | 1024×1536 | 89948d8a9fddb3fb316dc84efdefff7db01addc6efdf5100cafad1fe18c790df | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/hudhud/hudhud-walk-4-1024x1536.png | 1024×1536 | 7ca5ba36043f93b48af93612ad4fce4c2bca024436f74eacae125673fd9601f2 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/hudhud/hudhud-peck-1024x1536.png | 1024×1536 | 9febb608bdc72655ebed989a63864470eac69cb9014f34945fb3085d15068e8b | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/hudhud/hudhud-carry-1024x1536.png | 1024×1536 | e308164aa0ab0baab8d0d9d529f1e74079eac7b53deb9de9c1bd8878cd6bfce6 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/hudhud/hudhud-think-1024x1536.png | 1024×1536 | eeaa0175a47a3b4962db12916b442af553012cff40191f2b3291a9bea1961ac3 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/hudhud/hudhud-fly-5-1024x1536.png | 1024×1536 | 86ca50dad2afc95508556665f42915a2c62c88db86cf8d13b6aeb249cdf3c42b | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/hudhud/hudhud-fly-6-1024x1536.png | 1024×1536 | 1f6df8b43b458ef4dc2c7aba7e7cfa627fb835b401aef67010805ac554941e42 | full figure has no opaque (alpha 255) pixels |
 | hudhud/characters/hudhud/hudhud-bust-neutral-768x768.png | 768×768 | 1bbc95793928a76cfd6cb123fb0163a5ac3aa87405d893943820393a14aef860 | OK |
 | hudhud/characters/hudhud/hudhud-bust-speaking-768x768.png | 768×768 | 4aaffce37bda93e90b729b58df26fb8d3c66f72704081ca5b0ed40a5a1e247df | OK |
 | hudhud/characters/hudhud/hudhud-bust-smiling-768x768.png | 768×768 | dfc61e735f625909f90ae1afec86c67ee19b785722167c8643404a5c2f81db23 | OK |
 | hudhud/characters/hudhud/hudhud-bust-thinking-768x768.png | 768×768 | 9e1cadd0cfbf1900ae514823cfe89cfbe70811ebf1721936ae406b28d6449294 | OK |
 | hudhud/characters/storykeeper-a/storykeeper-a-sheet-2048x1024.png | 2048×1024 | 9c3acec928ae892417a5e45617acf2daf18af732199ccccab20fd5abdabdd595 | OK |
-| hudhud/characters/storykeeper-a/storykeeper-a-idle-1024x1536.png | 1024×1536 | c764d211ac45fffe3034b5892e084b70e7d15a061210a1272f24de3ed78bf060 | lowest nonzero-alpha row 1487 (96.81%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-talk-a-1024x1536.png | 1024×1536 | a6fd14246253f9c0b7e87afbe8faa3ffff10cee3658dcded7f8a9e33a988aa6b | character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-talk-b-1024x1536.png | 1024×1536 | 558af6376e579fb41b2c2ee0d4864158de857ece206a1d996ce5f2576482c2f5 | lowest nonzero-alpha row 1501 (97.72%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-point-1024x1536.png | 1024×1536 | ba5960e41ad509fc8391eb3c30549899b90ccadf42edb4250295a29dba6af960 | lowest nonzero-alpha row 1501 (97.72%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-think-1024x1536.png | 1024×1536 | da8db625994cb5831ef841daac473ba8fb33d07b03f2f6a5f938fb51a3f88c22 | lowest nonzero-alpha row 1524 (99.22%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-pleased-1024x1536.png | 1024×1536 | 0f27c41ea4e85a5aa41ca9adc50765c23020f4e47c8fe8e3040aff91bc0e5a34 | character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-surprised-1024x1536.png | 1024×1536 | 1399b4247c431860c1c5ce86158a80c34bc88e26f09daf823211bd4e40927bd6 | lowest nonzero-alpha row 1478 (96.22%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-give-1024x1536.png | 1024×1536 | c85dff314451884547951ad47fc70a5aebbd057902a1176c83ec0b49c8f0ae4b | lowest nonzero-alpha row 1523 (99.15%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-1-1024x1536.png | 1024×1536 | 4ff298877a3de4da137e2cf24212793141a1de312a265740a2b00169208e861c | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-2-1024x1536.png | 1024×1536 | adf773ee843db13db6bca11ee851279246d2e6279d5ad98fb47c76eb39012efb | lowest nonzero-alpha row 1533 (99.80%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-3-1024x1536.png | 1024×1536 | ac8536f85a14dd37c273b6dbf03e9dfe9dc356fdb132efa30f18f73f8de96b7f | lowest nonzero-alpha row 1529 (99.54%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-4-1024x1536.png | 1024×1536 | 1fc8f695007eea9b13c53edd9757f1e1b5ca47b1f648bd3597f8f6a8eec60a31 | lowest nonzero-alpha row 1524 (99.22%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-work-1024x1536.png | 1024×1536 | 4fb58e11700162b771c362f731e7cd68563a9cfc65c0dde509abf66c58a3375c | lowest nonzero-alpha row 1523 (99.15%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-side-1-1024x1536.png | 1024×1536 | 0258a26783f86a18249f772ff86aeb0a6b17d5bd59634b71b99f7503e8320d35 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-side-2-1024x1536.png | 1024×1536 | c609e12db336ef1c068775e0b03c5f2ab43a27abb599e465c2e6707e98827f85 | lowest nonzero-alpha row 1524 (99.22%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-side-3-1024x1536.png | 1024×1536 | 998d3b067939d63f07cbf3da188743b56d20a50be78fc71681986d6a1ff8cd50 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-side-4-1024x1536.png | 1024×1536 | 5d77fa4b6ea67f27c7bbff785ea2a93c6e81b9f5e216d9cfa4bc7213b929e9b5 | lowest nonzero-alpha row 1507 (98.11%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-back-1-1024x1536.png | 1024×1536 | 3bcd0aeb0349b3cd72965685006d0b5462ba9221e5be1227b981bc0b9c214f75 | character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-back-2-1024x1536.png | 1024×1536 | 1a695c9f6d29d399de092a53dad679fd1ea038f60f9dffcad6d9bca324fe68fc | lowest nonzero-alpha row 1481 (96.42%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-back-3-1024x1536.png | 1024×1536 | b1741ace33547bb5bd4c17ce1099714671aad06e78b54a40c0fcd0e83e8565e8 | lowest nonzero-alpha row 1511 (98.37%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-walk-back-4-1024x1536.png | 1024×1536 | 42fc042c48dac6d32a67aebff06c998527f83e28ca05f27fb81f784f0d29b9b0 | lowest nonzero-alpha row 1524 (99.22%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-reach-door-1024x1536.png | 1024×1536 | b0d04147680e3bc6d0f7acef58488b02c5d1fe0e58158ddcf1e4c94fc0b026c7 | lowest nonzero-alpha row 1500 (97.66%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-step-through-1024x1536.png | 1024×1536 | 09b2828fea4fd4726293aa732684563ea60daef3b780a9a1d8eafe01d1ca62cb | lowest nonzero-alpha row 1530 (99.61%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-turn-back-1024x1536.png | 1024×1536 | afd8ac46dd52718b85839c65f8eab98f64a18654f938d3e0e5526d36587225e0 | lowest nonzero-alpha row 1510 (98.31%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-jump-1024x1536.png | 1024×1536 | 3b28f0f4ccd4ad85fd24840092dc8bd78423ef2ecba3142b4dd9c718e89d2fb7 | lowest nonzero-alpha row 1525 (99.28%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-crouch-1024x1536.png | 1024×1536 | 1ebe0c0ccd153a4fdb23e0d3a77e9c22f0e55e14d1ceadbf64ca1226d5348cd5 | lowest nonzero-alpha row 1513 (98.50%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-carry-1024x1536.png | 1024×1536 | 23677ded7db920eed9785689b2fad78847668436691d85401d3dd4b447b65aa9 | lowest nonzero-alpha row 1512 (98.44%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
-| hudhud/characters/storykeeper-a/storykeeper-a-wave-1024x1536.png | 1024×1536 | 44618e89e5d31a0b43d13225b52622dfcede98c5f7019ed3942686a82b0c3c45 | lowest nonzero-alpha row 1515 (98.63%) is outside 94% ±2% of height; character pose heights 1328–1505px vary 13.33%, above 8% |
+| hudhud/characters/storykeeper-a/storykeeper-a-idle-1024x1536.png | 1024×1536 | c764d211ac45fffe3034b5892e084b70e7d15a061210a1272f24de3ed78bf060 | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-talk-a-1024x1536.png | 1024×1536 | a6fd14246253f9c0b7e87afbe8faa3ffff10cee3658dcded7f8a9e33a988aa6b | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-talk-b-1024x1536.png | 1024×1536 | 558af6376e579fb41b2c2ee0d4864158de857ece206a1d996ce5f2576482c2f5 | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-point-1024x1536.png | 1024×1536 | ba5960e41ad509fc8391eb3c30549899b90ccadf42edb4250295a29dba6af960 | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-think-1024x1536.png | 1024×1536 | da8db625994cb5831ef841daac473ba8fb33d07b03f2f6a5f938fb51a3f88c22 | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-pleased-1024x1536.png | 1024×1536 | 0f27c41ea4e85a5aa41ca9adc50765c23020f4e47c8fe8e3040aff91bc0e5a34 | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-surprised-1024x1536.png | 1024×1536 | 1399b4247c431860c1c5ce86158a80c34bc88e26f09daf823211bd4e40927bd6 | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-give-1024x1536.png | 1024×1536 | c85dff314451884547951ad47fc70a5aebbd057902a1176c83ec0b49c8f0ae4b | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-1-1024x1536.png | 1024×1536 | 4ff298877a3de4da137e2cf24212793141a1de312a265740a2b00169208e861c | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-2-1024x1536.png | 1024×1536 | adf773ee843db13db6bca11ee851279246d2e6279d5ad98fb47c76eb39012efb | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-3-1024x1536.png | 1024×1536 | ac8536f85a14dd37c273b6dbf03e9dfe9dc356fdb132efa30f18f73f8de96b7f | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-4-1024x1536.png | 1024×1536 | 1fc8f695007eea9b13c53edd9757f1e1b5ca47b1f648bd3597f8f6a8eec60a31 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-work-1024x1536.png | 1024×1536 | 4fb58e11700162b771c362f731e7cd68563a9cfc65c0dde509abf66c58a3375c | OK |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-side-1-1024x1536.png | 1024×1536 | 0258a26783f86a18249f772ff86aeb0a6b17d5bd59634b71b99f7503e8320d35 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-side-2-1024x1536.png | 1024×1536 | c609e12db336ef1c068775e0b03c5f2ab43a27abb599e465c2e6707e98827f85 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-side-3-1024x1536.png | 1024×1536 | 998d3b067939d63f07cbf3da188743b56d20a50be78fc71681986d6a1ff8cd50 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-side-4-1024x1536.png | 1024×1536 | 5d77fa4b6ea67f27c7bbff785ea2a93c6e81b9f5e216d9cfa4bc7213b929e9b5 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-back-1-1024x1536.png | 1024×1536 | 3bcd0aeb0349b3cd72965685006d0b5462ba9221e5be1227b981bc0b9c214f75 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-back-2-1024x1536.png | 1024×1536 | 1a695c9f6d29d399de092a53dad679fd1ea038f60f9dffcad6d9bca324fe68fc | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-back-3-1024x1536.png | 1024×1536 | b1741ace33547bb5bd4c17ce1099714671aad06e78b54a40c0fcd0e83e8565e8 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-walk-back-4-1024x1536.png | 1024×1536 | 42fc042c48dac6d32a67aebff06c998527f83e28ca05f27fb81f784f0d29b9b0 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-reach-door-1024x1536.png | 1024×1536 | b0d04147680e3bc6d0f7acef58488b02c5d1fe0e58158ddcf1e4c94fc0b026c7 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-step-through-1024x1536.png | 1024×1536 | 09b2828fea4fd4726293aa732684563ea60daef3b780a9a1d8eafe01d1ca62cb | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-turn-back-1024x1536.png | 1024×1536 | afd8ac46dd52718b85839c65f8eab98f64a18654f938d3e0e5526d36587225e0 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-jump-1024x1536.png | 1024×1536 | 3b28f0f4ccd4ad85fd24840092dc8bd78423ef2ecba3142b4dd9c718e89d2fb7 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-crouch-1024x1536.png | 1024×1536 | 1ebe0c0ccd153a4fdb23e0d3a77e9c22f0e55e14d1ceadbf64ca1226d5348cd5 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-carry-1024x1536.png | 1024×1536 | 23677ded7db920eed9785689b2fad78847668436691d85401d3dd4b447b65aa9 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-a/storykeeper-a-wave-1024x1536.png | 1024×1536 | 44618e89e5d31a0b43d13225b52622dfcede98c5f7019ed3942686a82b0c3c45 | full figure has no opaque (alpha 255) pixels |
 | hudhud/characters/storykeeper-a/storykeeper-a-bust-neutral-768x768.png | 768×768 | 13f4295b880be6b72211ca1cbe14035d916310daf3ef2c05c4aded127dfac4db | OK |
 | hudhud/characters/storykeeper-a/storykeeper-a-bust-speaking-768x768.png | 768×768 | 1cd2aab273b2763008eca7de2923bdf67a1c5bef90c8a054ab6642563c3fbd9e | OK |
 | hudhud/characters/storykeeper-a/storykeeper-a-bust-smiling-768x768.png | 768×768 | 9da820465546b20508e493da625d0e9b851d9c728b0c569107adbf2441ae20bb | OK |
 | hudhud/characters/storykeeper-a/storykeeper-a-bust-thinking-768x768.png | 768×768 | ffb36a66df16223b3bef4de2bb9b42f0c1786ff5072b366a16634ac5608865b4 | OK |
 | hudhud/characters/storykeeper-b/storykeeper-b-sheet-2048x1024.png | 2048×1024 | f8b78289d177cd05e12ab52f6a785a46899e9959e52c5ce6ac8fa34a7c933eb6 | OK |
-| hudhud/characters/storykeeper-b/storykeeper-b-idle-1024x1536.png | 1024×1536 | c1e1419813f82ea5db1f01ec8ebe3ae633809f92351acb1b6e51efafbba80460 | lowest nonzero-alpha row 1479 (96.29%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-talk-a-1024x1536.png | 1024×1536 | 94b26c3c70a180927eebb14af90cb64d6365c05f33c3aba60a9dabee0aa95329 | lowest nonzero-alpha row 1504 (97.92%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-talk-b-1024x1536.png | 1024×1536 | 20a0f064de6731ac4094acb5fd1f6c2957f70d90bbd1ed9b64660450b7c90aa6 | character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-point-1024x1536.png | 1024×1536 | 8e91e9bb8ef52291cddfaff684192aa14550611f6dffa830bf16ac3cf9dbe12e | character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-think-1024x1536.png | 1024×1536 | 5516573d1fff8a8d589931b299d73ae6911b40866dba0840b04b521e604dedfd | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-pleased-1024x1536.png | 1024×1536 | 21b85e51cb5894d0d3b5a5f2ae888a391d0a8422d4f261226134a5c97b41f7a7 | lowest nonzero-alpha row 1485 (96.68%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-surprised-1024x1536.png | 1024×1536 | 2b7ed24daa7cf2590cbc12d86395e26753f7cef6067ef596af60cd350423a087 | lowest nonzero-alpha row 1502 (97.79%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-give-1024x1536.png | 1024×1536 | 659ce2309830871f1eb81935f9bc02b04780c38336cd4b704423e07a256abd4d | lowest nonzero-alpha row 1508 (98.18%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-1-1024x1536.png | 1024×1536 | 51f6880448528057fe81501dc2e35d83aa981039f7191f64903b9d46910ab3dc | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-2-1024x1536.png | 1024×1536 | dc7d66d47cacc32bca206e343647201fde0e8304a6cb0be44fbb5635f0726990 | lowest nonzero-alpha row 1527 (99.41%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-3-1024x1536.png | 1024×1536 | 06668f0a9da9960937cb857503908ea497cfe0af381b90121d3258a92c71e0e1 | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-4-1024x1536.png | 1024×1536 | 4499d7365cdbcdc8983b4f77ae91bea4809fa73446e267646a31af24f59626c0 | lowest nonzero-alpha row 1519 (98.89%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-work-1024x1536.png | 1024×1536 | 43cfedd502d2ac208feb883d2443bd2c3b61cbeaaea767096e3fe1122a3d3a9c | lowest nonzero-alpha row 1518 (98.83%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-side-1-1024x1536.png | 1024×1536 | f4dc1b743ece1ca706619df99cacf4c7f86fad01502e9728557011782d5fbc8c | lowest nonzero-alpha row 1534 (99.87%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-side-2-1024x1536.png | 1024×1536 | 71e8e991b2960e9d330784c059df566f632b26eb9dd2bb2d75a1554d40be2c9d | lowest nonzero-alpha row 1522 (99.09%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-side-3-1024x1536.png | 1024×1536 | f9c9f4f7268d9c212573fdf6f80596d13687e228dbee7cccb19db94a31c4ee3e | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-side-4-1024x1536.png | 1024×1536 | 4916b8058a29c5e9662cc454c10593b7c2a3c4826e1a02e079d8f27b1ff4cb97 | lowest nonzero-alpha row 1509 (98.24%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-back-1-1024x1536.png | 1024×1536 | 78022befc46057f308f18497044df8aa373ae9fec85a6fbf134cc0fdf0f7dba2 | lowest nonzero-alpha row 1527 (99.41%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-back-2-1024x1536.png | 1024×1536 | acd110ac81c106f21a641e8a7e39addb7b7f5bddaab5bdd3f34bb89dc500ea23 | character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-back-3-1024x1536.png | 1024×1536 | d09042aa88a15f356d2dc975f61dce78eeecd3377421b3c9d672d0c3be2749a4 | lowest nonzero-alpha row 1501 (97.72%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-walk-back-4-1024x1536.png | 1024×1536 | a3fdfa649b3652efb450286e76d583d0ce87bba5fbff734c34877020dc59cab3 | lowest nonzero-alpha row 1511 (98.37%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-reach-door-1024x1536.png | 1024×1536 | 8d129a4ed444d08cbe5d57b849a2f2b01dbf3c69908be13a543c02770fde276a | lowest nonzero-alpha row 1535 (99.93%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-step-through-1024x1536.png | 1024×1536 | da21f00fa7988998195e95fdb3ce4dcd04f5ac5a96ea49ea764288ba275e3d17 | lowest nonzero-alpha row 1500 (97.66%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-turn-back-1024x1536.png | 1024×1536 | 25a521a59fc37c45a04b1e3ce33f20af4f9d36a394e98b208fca2a528ab86611 | lowest nonzero-alpha row 1494 (97.27%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-jump-1024x1536.png | 1024×1536 | d450afa62babe2492b3cd26f6773e69dd82a73afd4aac1f5be8204adac034916 | lowest nonzero-alpha row 1529 (99.54%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-crouch-1024x1536.png | 1024×1536 | 110b4f63f32616477e3dc4a6d2cbda0a4523a069855ee8e7a7474c8510b1f359 | lowest nonzero-alpha row 1497 (97.46%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-carry-1024x1536.png | 1024×1536 | e243805066fbb7ac49ab29ce761b01fae26839bd72bf93b34c2418bff4151bed | lowest nonzero-alpha row 1487 (96.81%) is outside 94% ±2% of height; character pose heights 1211–1513px vary 24.94%, above 8% |
-| hudhud/characters/storykeeper-b/storykeeper-b-wave-1024x1536.png | 1024×1536 | af53b9e98ba233f133b2bf79d889136a89c5b509bef4601a0e48fd0cc86d8bc8 | character pose heights 1211–1513px vary 24.94%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-idle-1024x1536.png | 1024×1536 | c1e1419813f82ea5db1f01ec8ebe3ae633809f92351acb1b6e51efafbba80460 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-talk-a-1024x1536.png | 1024×1536 | 94b26c3c70a180927eebb14af90cb64d6365c05f33c3aba60a9dabee0aa95329 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-talk-b-1024x1536.png | 1024×1536 | 20a0f064de6731ac4094acb5fd1f6c2957f70d90bbd1ed9b64660450b7c90aa6 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-point-1024x1536.png | 1024×1536 | 8e91e9bb8ef52291cddfaff684192aa14550611f6dffa830bf16ac3cf9dbe12e | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-think-1024x1536.png | 1024×1536 | 5516573d1fff8a8d589931b299d73ae6911b40866dba0840b04b521e604dedfd | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-pleased-1024x1536.png | 1024×1536 | 21b85e51cb5894d0d3b5a5f2ae888a391d0a8422d4f261226134a5c97b41f7a7 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-surprised-1024x1536.png | 1024×1536 | 2b7ed24daa7cf2590cbc12d86395e26753f7cef6067ef596af60cd350423a087 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-give-1024x1536.png | 1024×1536 | 659ce2309830871f1eb81935f9bc02b04780c38336cd4b704423e07a256abd4d | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-1-1024x1536.png | 1024×1536 | 51f6880448528057fe81501dc2e35d83aa981039f7191f64903b9d46910ab3dc | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-2-1024x1536.png | 1024×1536 | dc7d66d47cacc32bca206e343647201fde0e8304a6cb0be44fbb5635f0726990 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-3-1024x1536.png | 1024×1536 | 06668f0a9da9960937cb857503908ea497cfe0af381b90121d3258a92c71e0e1 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-4-1024x1536.png | 1024×1536 | 4499d7365cdbcdc8983b4f77ae91bea4809fa73446e267646a31af24f59626c0 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-work-1024x1536.png | 1024×1536 | 43cfedd502d2ac208feb883d2443bd2c3b61cbeaaea767096e3fe1122a3d3a9c | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-side-1-1024x1536.png | 1024×1536 | f4dc1b743ece1ca706619df99cacf4c7f86fad01502e9728557011782d5fbc8c | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-side-2-1024x1536.png | 1024×1536 | 71e8e991b2960e9d330784c059df566f632b26eb9dd2bb2d75a1554d40be2c9d | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-side-3-1024x1536.png | 1024×1536 | f9c9f4f7268d9c212573fdf6f80596d13687e228dbee7cccb19db94a31c4ee3e | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-side-4-1024x1536.png | 1024×1536 | 4916b8058a29c5e9662cc454c10593b7c2a3c4826e1a02e079d8f27b1ff4cb97 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-back-1-1024x1536.png | 1024×1536 | 78022befc46057f308f18497044df8aa373ae9fec85a6fbf134cc0fdf0f7dba2 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-back-2-1024x1536.png | 1024×1536 | acd110ac81c106f21a641e8a7e39addb7b7f5bddaab5bdd3f34bb89dc500ea23 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-back-3-1024x1536.png | 1024×1536 | d09042aa88a15f356d2dc975f61dce78eeecd3377421b3c9d672d0c3be2749a4 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-walk-back-4-1024x1536.png | 1024×1536 | a3fdfa649b3652efb450286e76d583d0ce87bba5fbff734c34877020dc59cab3 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-reach-door-1024x1536.png | 1024×1536 | 8d129a4ed444d08cbe5d57b849a2f2b01dbf3c69908be13a543c02770fde276a | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-step-through-1024x1536.png | 1024×1536 | da21f00fa7988998195e95fdb3ce4dcd04f5ac5a96ea49ea764288ba275e3d17 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-turn-back-1024x1536.png | 1024×1536 | 25a521a59fc37c45a04b1e3ce33f20af4f9d36a394e98b208fca2a528ab86611 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-jump-1024x1536.png | 1024×1536 | d450afa62babe2492b3cd26f6773e69dd82a73afd4aac1f5be8204adac034916 | full figure has no opaque (alpha 255) pixels |
+| hudhud/characters/storykeeper-b/storykeeper-b-crouch-1024x1536.png | 1024×1536 | 110b4f63f32616477e3dc4a6d2cbda0a4523a069855ee8e7a7474c8510b1f359 | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-carry-1024x1536.png | 1024×1536 | e243805066fbb7ac49ab29ce761b01fae26839bd72bf93b34c2418bff4151bed | character pose heights 839–1282px vary 52.80%, above 8% |
+| hudhud/characters/storykeeper-b/storykeeper-b-wave-1024x1536.png | 1024×1536 | af53b9e98ba233f133b2bf79d889136a89c5b509bef4601a0e48fd0cc86d8bc8 | character pose heights 839–1282px vary 52.80%, above 8% |
 | hudhud/characters/storykeeper-b/storykeeper-b-bust-neutral-768x768.png | 768×768 | 6077175ca165f9f2023b082ad60a990ec5eb1aa221453545cbe7af34bd04542a | OK |
 | hudhud/characters/storykeeper-b/storykeeper-b-bust-speaking-768x768.png | 768×768 | ca0b915e591e4ff7763afde8358077ce7f62c8c8e18e25c2dde9f48e8db85c79 | OK |
 | hudhud/characters/storykeeper-b/storykeeper-b-bust-smiling-768x768.png | 768×768 | 2dd5a4902921f476b8560f2947557705e107ca31faf334efd96bd33c118211d4 | OK |
 | hudhud/characters/storykeeper-b/storykeeper-b-bust-thinking-768x768.png | 768×768 | 6b4db1e062149993bd8106aa2459be20e8acbccfbabd75c755e5053b87adb86c | OK |
 | hudhud/characters/storykeeper-c/storykeeper-c-sheet-2048x1024.png | 2048×1024 | 80fe75c706fe49283a4c3b8888e0981f5b151fd75054633559d6081a4d588ea9 | OK |
 | hudhud/characters/storykeeper-c/storykeeper-c-idle-1024x1536.png | 1024×1536 | 7fc860d62cd02e80bd3c08e6b63e7bbdba40b66599e60c28881b9895c28f7d3c | OK |
-| hudhud/characters/storykeeper-c/storykeeper-c-talk-a-1024x1536.png | 1024×1536 | 06d2c236c001ef91c5ed561dfd52b0aa0deb01bbad26c1f01cd89c00b026975e | lowest nonzero-alpha row 1499 (97.59%) is outside 94% ±2% of height |
+| hudhud/characters/storykeeper-c/storykeeper-c-talk-a-1024x1536.png | 1024×1536 | 06d2c236c001ef91c5ed561dfd52b0aa0deb01bbad26c1f01cd89c00b026975e | OK |
 | hudhud/characters/storykeeper-c/storykeeper-c-talk-b-1024x1536.png | 1024×1536 | 61978b6cf7e9378b2798bef5602c7fcc6e37f5c7464d400dec1d32d6b4f05919 | OK |
 
 ## PEOPLE granada: 0/132 present; 0 passing
