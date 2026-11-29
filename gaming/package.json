@@ -58,7 +58,8 @@
     "hudhud:uat": "tsx --tsconfig tsconfig.json tools/hudhud-uat.ts",
     "platform:save": "tsx --tsconfig tsconfig.json tools/platform-save.ts",
     "platform:gate": "tsx --tsconfig tsconfig.json tools/platform-gate.ts",
-    "lamp:records": "tsx --tsconfig tsconfig.json games/lamp/tools/build-records.ts"
+    "lamp:records": "tsx --tsconfig tsconfig.json games/lamp/tools/build-records.ts",
+    "art:status": "tsx --tsconfig tsconfig.json tools/copilot-art-status.ts"
   },
   "dependencies": {
     "@babylonjs/core": "9.37.2",
