@@ -108,6 +108,7 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - **Tranco, 28 November 2026: #538,538.** The museum’s daily Tranco reading climbs 20,732 places in a day, from #559,270 on the list of 27 November to #538,538 on the list dated 28 November 2026 (list PY4VJ), read from the published full list of 4,315,077 domains before the API carried it. Forty-eight days after opening, the museum stands 4,071,429 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 27 November reading (#559,270, list 947L2) is recorded alongside it. The ranking log in `docs/status.md`, the evidence in `site/src/data/traffic.json` and the traffic page carry the new figures.
+- **Tranco, 29 November 2026: #520,227.** The museum’s daily Tranco reading climbs 18,311 places in a day, from #538,538 on the list of 28 November to #520,227 on the list dated 29 November 2026 (list 648JX), read from the published full list of 4,315,705 domains before the API carried it. Forty-nine days after opening, the museum stands 4,089,740 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The ranking log in `docs/status.md`, the evidence in `site/src/data/traffic.json` and the traffic page carry the new figures.
 
 ## v2.33.0 — 2026-11-28
 ### Performance
