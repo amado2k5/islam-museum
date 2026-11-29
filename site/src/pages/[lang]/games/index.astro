@@ -16,7 +16,7 @@ const HOST = "https://games.islam.museum";
  * background, not an <img>, so that a card whose emblem is not yet on the host shows a plain tile, never a broken one. */
 const emblem = (id: string) => `background-image: url("${HOST}/media/models/emblems/${id}-128.webp"); background-image: image-set(url("${HOST}/media/models/emblems/${id}-128.webp") 1x, url("${HOST}/media/models/emblems/${id}-256.webp") 2x);`;
 /** In the registry's order. Each is labelled a prototype unless it is released (gaming/games/registry.json). */
-const RELEASED = new Set<string>(["atlas", "five-questions", "hudhud", "kalima", "lamp", "lantern", "thread"]);
+const RELEASED = new Set<string>(["atlas", "five-questions", "granada", "hudhud", "kalima", "lamp", "lantern", "thread"]);
 const GAMES = ["granada", "golden-age", "atlas", "hudhud", "five-questions", "kalima", "thread", "lantern", "lamp"] as const;
 /** Each game's walkthrough film on the museum's YouTube channel, where one has been posted. A copy of the games' own
  * table (gaming/packages/platform/src/walkthrough.ts), kept equal to it by scripts/games-page.test.ts. */
