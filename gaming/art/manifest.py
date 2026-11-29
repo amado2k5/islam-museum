@@ -26,6 +26,10 @@ ASSETS = [
     {"id": "granada/town-lod1", "game": "granada", "title": "The town's kit, lighter for the distance", "script": "blender/granada_lods.py", "folder": "granada/2", "entry": "town-lod1.gltf", "own_sources": True, "also": ["blender/granada_town.py"]},
     {"id": "granada/landmarks-lod1", "game": "granada", "title": "The larger pieces, lighter for the distance", "script": "blender/granada_lods.py", "folder": "granada/2", "entry": "landmarks-lod1.gltf", "own_sources": True, "also": ["blender/granada_landmarks.py"]},
     {"id": "granada/mill-lod1", "game": "granada", "title": "The watermill, lighter for the distance", "script": "blender/granada_lods.py", "folder": "granada/2", "entry": "mill-lod1.gltf", "own_sources": True, "also": ["blender/granada_mill.py"]},
+    # The castle catalogue: the hill's wall, towers and gate and the buildings within them, in a folder of its own
+    # that borrows the first set's textures (the glTFs name them ../2/textures/).
+    {"id": "granada/catalogue-castle", "game": "granada", "title": "The castle kit: wall, tower, gate, keep, courtyard, palace wing, barbican, watchtower", "script": "blender/granada_castle.py", "folder": "granada/ns", "entry": "catalogue-castle.gltf", "kit": "catalogue-castle.kit.json"},
+    {"id": "granada/catalogue-castle-lod1", "game": "granada", "title": "The castle kit, lighter for the distance", "script": "blender/granada_lods.py", "folder": "granada/ns", "entry": "catalogue-castle-lod1.gltf", "own_sources": True, "also": ["blender/granada_castle.py"]},
     # The palace the game shows: the lighter making of the palace written as its own script, in a folder of its own
     # that borrows the first set's textures (art/derive_palace.py copies it there from the export).
     {"id": "granada/palace", "game": "granada", "title": "The palace on the hill, written as its own script (its lighter making)", "script": "blender/granada_palace_c.py", "folder": "granada/p1", "entry": "palace.gltf", "also": ["blender/author.py", "derive_palace.py"]},
