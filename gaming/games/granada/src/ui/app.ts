@@ -20,6 +20,7 @@ import { MODELS_AVAILABLE, modelUrl } from "../view/models";
 import { drawMap, setMapGhost } from "./map";
 import { NS_ART, NS_CURSORS, NS_FRAMES } from "./ns-art";
 import { dayOfYear } from "../sim/sky-clock";
+import { DEFAULT_DIFFICULTY, DIFFICULTIES, applyDifficulty, isDifficulty, type Difficulty } from "../sim/difficulty";
 import { drawRegion, regionView, type RegionLayer, type RegionView } from "./region";
 import type { Stage } from "./stage";
 import { ESTATE, MARKET, STORE, heightAt } from "../view/valley";
@@ -80,6 +81,32 @@ async function main(): Promise<void> {
 
   // ---- The game ------------------------------------------------------------------------------------------------
   // The scenario in hand: the first year's for a new game, the saved game's own otherwise, the next when a year is won.
+  // The difficulty of this game: chosen on the opening card of a new game (easy unless another is chosen), kept with
+  // the save, and fixed until a new game is begun. A game saved before difficulties existed keeps medium's rules,
+  // which are the rules it was played under.
+  const LEVEL_KEY = "im.granada.difficulty.v1";
+  const keptLevel = (): Difficulty | null => {
+    try {
+      const v = localStorage.getItem(LEVEL_KEY);
+      return isDifficulty(v) ? v : null;
+    } catch {
+      return null;
+    }
+  };
+  // The address may name the difficulty a new game's card starts at (?difficulty=medium), as the checks do.
+  const askedLevel = query.get("difficulty");
+  let difficulty: Difficulty = isDifficulty(askedLevel) ? askedLevel : DEFAULT_DIFFICULTY;
+  const keepLevel = () => {
+    try {
+      localStorage.setItem(LEVEL_KEY, difficulty);
+    } catch {
+      // Without storage the choice holds for this visit.
+    }
+  };
+  /** A scenario as this game's difficulty makes it. */
+  const leveled = (base: Scenario): Scenario => applyDifficulty(base, difficulty);
+  /** True from the opening card of a new game until "Start" is pressed: the only time the two settings can change. */
+  let choosing = false;
   let sc: Scenario = WATER_FOR_THE_VALLEY;
   const titleKey = () => (sc.follows || sc.id === OPEN_VALLEY.id ? `scenario_${sc.id}` : "scenario_title");
   const briefKey = () => (sc.follows || sc.id === OPEN_VALLEY.id ? `brief_${sc.id}` : "brief_text");
@@ -114,7 +141,8 @@ async function main(): Promise<void> {
   const saved = query.has("fresh") || modeAsked === "daily" || modeAsked === "free" ? ({ status: "empty" } as const) : readSave(localStorage);
   if (saved.status === "ok" && scenarioById(saved.state.scenario)) {
     state = saved.state;
-    sc = scenarioById(state.scenario)!;
+    difficulty = keptLevel() ?? "medium";
+    sc = leveled(scenarioById(state.scenario)!);
     resumed = true;
     try {
       const kept = localStorage.getItem(YEAR_KEY);
@@ -131,8 +159,10 @@ async function main(): Promise<void> {
     if (saveLocked) notice = t("save_left_untouched");
     if (modeAsked === "free") sc = OPEN_VALLEY;
     if (modeAsked === "daily") dailyOf = today();
+    sc = leveled(sc);
     state = newVillage(sc, dailyOf ? dailySeed(dailyOf) : newSeed());
     keepYearStart();
+    choosing = !saveLocked;
   }
   // How much is spent on the picture: asked for in the address, or chosen before and kept on this device, or High.
   const QUALITIES = ["low", "medium", "high"] as const;
@@ -253,21 +283,7 @@ async function main(): Promise<void> {
   const music = new MusicPlayer({ base: MUSIC_BASE, first: "the-ancient-library", forceOff: query.get("music") === "off" || !MUSIC_AVAILABLE });
   const musicBox = MUSIC_AVAILABLE ? musicControl(music, await loadMusicStrings(lang), `${MUSEUM}/${lang}/backstage/`) : null;
 
-  // The picture's preset is chosen here. The valley is built once for a preset, so a change keeps the choice and
-  // opens the page again; the game in hand is saved and comes back where it was.
-  const qualitySelect = h("select", { id: "quality", "aria-label": t("quality_label") }, ...QUALITIES.map((q) => h("option", { value: q, selected: q === quality }, t(`quality_${q}`)))) as HTMLSelectElement;
-  qualitySelect.addEventListener("change", () => {
-    try {
-      localStorage.setItem(PREFS_KEY, JSON.stringify({ quality: qualitySelect.value }));
-    } catch {
-      // Without storage the choice still holds for this visit, through the address.
-    }
-    const next = new URL(location.href);
-    next.searchParams.set("q", qualitySelect.value);
-    next.searchParams.delete("fresh");
-    location.replace(next);
-  });
-  const qualityBox = query.has("no3d") ? null : h("label", { class: "quality" }, h("span", {}, t("quality_label")), qualitySelect);
+  // The picture's preset is chosen on the opening card of a new game, with the difficulty (setupPart), and kept.
 
   const say = (text: string) => {
     log.unshift(text);
@@ -457,7 +473,7 @@ async function main(): Promise<void> {
         h("button", { type: "button", class: "speed undo", id: "undo", title: t("undo_title"), disabled: undoStack.length === 0 || Boolean(state.outcome), onclick: () => undo() }, t("undo")),
         h("button", { type: "button", class: "speed step", id: "step", title: t("speed_step"), disabled: Boolean(state.outcome), onclick: () => nextDay() }, t("speed_step")),
       ),
-      h("div", { class: "menu" }, musicBox, qualityBox, h("button", { type: "button", id: "btn-help", onclick: () => showHelp() }, t("help"))),
+      h("div", { class: "menu" }, musicBox, h("button", { type: "button", id: "btn-help", onclick: () => showHelp() }, t("help"))),
     );
     const line = (name: string, g: NonNullable<typeof s.tomorrow>) => h("span", { class: "ahead-part" }, h("b", {}, `${name}: `), `${t("stock_dinars")} ${num(g.dinars)} · ${t("stock_food")} ${t("stock_days", { n: g.reserveDays })} · ${t("stock_welfare")} ${num(g.welfare)} · ${t("stock_pool")} ${num(g.pool)}`);
     ahead.replaceChildren(...([h("span", { class: "ahead-title" }, t("ahead_title")), s.tomorrow && line(t("tomorrow"), s.tomorrow), s.inTen && line(t("in_ten"), s.inTen), !saveOk && h("span", { class: "warnline" }, t("save_failed"))].filter(Boolean) as Node[]));
@@ -1421,8 +1437,70 @@ async function main(): Promise<void> {
       notice && h("p", { class: "warnline" }, notice),
       h("p", { class: "note" }, t("simulation_note")),
       h("p", { class: "note" }, `${t("brief_setting")}: `, museumLink("place/granada"), " · ", museumLink("polity/emirate-of-granada"), " · ", museumLink("place/sierra-nevada")),
-      h("button", { type: "button", class: "primary", id: "brief-start", onclick: () => d.close() }, resumed ? t("brief_resume") : t("brief_start")),
+      setupPart(),
+      h("button", { type: "button", class: "primary", id: "brief-start", onclick: () => startGame(d) }, resumed ? t("brief_resume") : t("brief_start")),
     );
+  }
+
+  // ---- The two settings of a game: graphics and difficulty ------------------------------------------------------
+  // Asked on the opening card of a new game, before it starts (founder, 29 November 2026: graphics high and easy play
+  // by default, and no change once the game has started). Afterwards the card says what they are, and they stand.
+  let chosenQuality: QualityChoice = quality;
+  function setupPart(): HTMLElement {
+    const has3d = !query.has("no3d");
+    if (!choosing) {
+      return h("p", { class: "note setup-fixed", id: "setup-fixed" }, t("setup_fixed", { graphics: t(`quality_${quality}`), difficulty: t(`difficulty_${difficulty}`) }));
+    }
+    const group = <T extends string>(name: string, legend: string, values: readonly T[], current: T, label: (v: T) => string, hint: (v: T) => string, pick: (v: T) => void) =>
+      h(
+        "fieldset",
+        { class: "setup-group", id: `setup-${name}` },
+        h("legend", {}, legend),
+        ...values.map((v) =>
+          h(
+            "label",
+            { class: "setup-option" },
+            h("input", { type: "radio", name: `setup-${name}`, value: v, checked: v === current, onchange: () => pick(v) }),
+            h("span", { class: "setup-name" }, label(v)),
+            h("span", { class: "note" }, hint(v)),
+          ),
+        ),
+      );
+    return h(
+      "div",
+      { class: "setup", id: "setup" },
+      h("h3", {}, t("setup_title")),
+      has3d && group("graphics", t("quality_label"), ["high", "medium", "low"] as const, chosenQuality, (v) => t(`quality_${v}`), (v) => t(`quality_${v}_hint`), (v) => (chosenQuality = v)),
+      group("difficulty", t("difficulty_label"), DIFFICULTIES, difficulty, (v) => t(`difficulty_${v}`), (v) => t(`difficulty_${v}_hint`), (v) => (difficulty = v)),
+      h("p", { class: "note" }, t("setup_note")),
+    );
+  }
+  /** "Start": the settings are fixed for this game. A new difficulty builds the valley afresh under its conditions; new
+   * graphics need the valley built again, so the page opens once more, with the game saved, at the new level. */
+  function startGame(d: HTMLDialogElement): void {
+    if (choosing) {
+      choosing = false;
+      keepLevel();
+      const base = scenarioById(state.scenario) ?? (sc.id === OPEN_VALLEY.id ? OPEN_VALLEY : WATER_FOR_THE_VALLEY);
+      sc = leveled(base);
+      state = newVillage(sc, state.seed);
+      keepYearStart();
+      keep();
+      if (chosenQuality !== quality) {
+        try {
+          localStorage.setItem(PREFS_KEY, JSON.stringify({ quality: chosenQuality }));
+        } catch {
+          // Without storage the address carries it.
+        }
+        const next = new URL(location.href);
+        next.searchParams.set("q", chosenQuality);
+        next.searchParams.delete("fresh");
+        location.replace(next);
+        return;
+      }
+      render();
+    }
+    d.close();
   }
   function showHelp(): void {
     let armed = false;
@@ -1503,21 +1581,24 @@ async function main(): Promise<void> {
   function begin(seed: number, first: Scenario = WATER_FOR_THE_VALLEY, daily: string | null = null): void {
     if (!saveLocked) clearSave(localStorage);
     dailyOf = daily;
-    sc = first;
+    sc = leveled(first);
     state = newVillage(sc, seed);
     keepYearStart();
+    // A new game: its two settings may be chosen again on its opening card.
+    choosing = true;
     freshPage();
   }
   /** The year in hand again, from its first morning: the first year fresh with the same weather, a later one as it began. */
   function again(): void {
     if (state.year === 1 || !yearStart) return begin(state.seed);
     state = JSON.parse(yearStart) as VillageState;
-    sc = scenarioById(state.scenario)!;
+    sc = leveled(scenarioById(state.scenario)!);
     freshPage();
   }
   /** On to the year that follows a won one, with the valley as it stands. */
   function goOn(): boolean {
-    const next = scenarioAfter(sc.id);
+    const base = scenarioAfter(sc.id);
+    const next = base ? leveled(base) : null;
     const carried = next ? nextYear(next, state) : null;
     if (!next || !carried) return false;
     sc = next;
@@ -1577,7 +1658,7 @@ async function main(): Promise<void> {
     e.preventDefault();
   });
 
-  const hook: Record<string, unknown> = { ready: true, lang, scenario: sc.id, state: () => state, speed: () => speed, tab: () => tab, music, saveOk: () => saveOk, order: (c: VillageCommand) => order(c), days: (n: number) => { for (let i = 0; i < n; i++) nextDay(); }, begin: (seed: number) => begin(seed), view: () => view, setView: (to: "3d" | "plan") => setView(to), stage: () => stage, threeD: "pending" };
+  const hook: Record<string, unknown> = { ready: true, lang, scenario: sc.id, difficulty: () => difficulty, state: () => state, speed: () => speed, tab: () => tab, music, saveOk: () => saveOk, order: (c: VillageCommand) => order(c), days: (n: number) => { for (let i = 0; i < n; i++) nextDay(); }, begin: (seed: number) => begin(seed), view: () => view, setView: (to: "3d" | "plan") => setView(to), stage: () => stage, threeD: "pending" };
   hook.quality = quality;
   hook.goOn = () => goOn();
   hook.undo = () => undo();

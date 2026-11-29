@@ -30,7 +30,7 @@ page.on("response", (r) => {
 // The authored models are media and are on a machine only if the art scripts were run there. Where they are, the
 // valley must take them up; where they are not, the page is told not to ask for them, and draws its own shapes.
 const haveModels = existsSync(resolve(import.meta.dirname, "../media/models/granada/2/mill.gltf"));
-const url = (extra = "", view = "&view=plan") => `${served.base}/games/granada/index.html?lang=${lang}&seed=7&music=off${haveModels ? "" : "&models=off"}${view}${extra}`;
+const url = (extra = "", view = "&view=plan") => `${served.base}/games/granada/index.html?difficulty=medium&lang=${lang}&seed=7&music=off${haveModels ? "" : "&models=off"}${view}${extra}`;
 const shot = (name: string) => page.screenshot({ path: resolve(out, `granada-${lang}-${name}.png`) });
 const fail = async (why: string): Promise<never> => {
   await shot("failure").catch(() => {});
@@ -218,7 +218,7 @@ if (threeD !== "on") {
 if (threeD === "on") {
   const context2 = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   const p2 = await context2.newPage();
-  await p2.goto(`${served.base}/games/granada/index.html?lang=${lang}&fresh=1&seed=7&music=off`);
+  await p2.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=${lang}&fresh=1&seed=7&music=off`);
   await p2.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
   await p2.locator("#brief-start").click();
   await p2.waitForFunction("window.__GR__.threeD === 'on'", undefined, { timeout: 120_000 });

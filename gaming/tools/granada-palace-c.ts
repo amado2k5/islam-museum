@@ -62,7 +62,7 @@ for (const size of sizesArg.split(",")) {
         if (m.type() === "error" && !m.text().includes("favicon")) errors.push(m.text());
       });
       const t0 = Date.now();
-      await page.goto(`${served.base}/games/granada/index.html?lang=en&fresh=1&seed=${SEED}&music=off&counters=1&q=${preset}${palaceArtQuery(set)}`);
+      await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=${SEED}&music=off&counters=1&q=${preset}${palaceArtQuery(set)}`);
       await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
       await page.locator("#brief-start").click();
       await page.waitForFunction("window.__GR__.threeD !== 'pending'", undefined, { timeout: 180_000 });
@@ -115,7 +115,7 @@ for (const size of sizesArg.split(",")) {
 report.machine = await (async () => {
   const page = await browser.newPage();
   // WebGPU is offered only to a page with an address of its own: a blank page has no adapter to name.
-  await page.goto(`${served.base}/games/granada/index.html?no3d`);
+  await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&no3d`);
   const m = await page.evaluate("(async () => { const a = navigator.gpu ? await navigator.gpu.requestAdapter() : null; const i = a ? a.info ?? {} : {}; return { userAgent: navigator.userAgent, cores: navigator.hardwareConcurrency, deviceMemoryGb: navigator.deviceMemory ?? null, gpu: a ? { vendor: i.vendor ?? '', architecture: i.architecture ?? '' } : 'no WebGPU adapter' }; })()");
   await page.close();
   return m;

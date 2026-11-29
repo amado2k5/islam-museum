@@ -42,7 +42,7 @@ const report: Record<string, unknown> = { mode, base, release: pointer.current, 
 
 // Granada: begin, let three days pass. Left on day 28 of the scenario's calendar.
 {
-  const page = await open("/granada/?lang=en&music=off&no3d=1");
+  const page = await open("/granada/?difficulty=medium&lang=en&music=off&no3d=1");
   await until(page, "Boolean(window.__GR__ && window.__GR__.ready)");
   if (mode === "make") {
     await page.locator("#brief-start").click();

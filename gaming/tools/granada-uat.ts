@@ -38,7 +38,7 @@ const channel = (await (await fetch(`${base}/_channel`)).json()) as { current: s
 const checks: Array<{ check: string; result: "pass" | "fail" | "absent"; detail?: unknown }> = [];
 const note = (check: string, result: "pass" | "fail" | "absent", detail?: unknown) => checks.push({ check, result, ...(detail === undefined ? {} : { detail }) });
 const open = async (extra = "") => {
-  await page.goto(`${base}/granada/?lang=${lang}&seed=7&music=off&fresh=1${extra}`);
+  await page.goto(`${base}/granada/?difficulty=medium&lang=${lang}&seed=7&music=off&fresh=1${extra}`);
   await until("Boolean(window.__GR__ && (window.__GR__.ready || window.__GR__.error))", 90_000);
   if (!(await game<boolean>("window.__GR__.ready"))) throw new Error(`the game did not start: ${await game<string>("window.__GR__.error")}`);
   await page.locator("#brief-start").click();

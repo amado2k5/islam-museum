@@ -24,7 +24,7 @@ const served = await serveWorkspace();
 const browser = await chromium.launch({ channel: "chrome", headless: false, args: ["--mute-audio", "--window-size=1500,1000", "--window-position=0,0"] });
 for (const lang of ["en", "ar"]) {
   const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
-  await page.goto(`${served.base}/games/granada/index.html?lang=${lang}&seed=7&music=off&fresh=1&view=plan&no3d=1`);
+  await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=${lang}&seed=7&music=off&fresh=1&view=plan&no3d=1`);
   await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
   await page.locator("#brief-start").click();
 
@@ -59,7 +59,7 @@ for (const lang of ["en", "ar"]) {
   r = await elapsed(async () => {
     await page.evaluate("window.__GR__.days(3)");
     const before = await page.evaluate("JSON.stringify(window.__GR__.state())");
-    await page.goto(`${served.base}/games/granada/index.html?lang=${lang}&seed=7&music=off&view=plan&no3d=1`);
+    await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=${lang}&seed=7&music=off&view=plan&no3d=1`);
     await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
     const after = await page.evaluate("JSON.stringify(window.__GR__.state())");
     return before === after;
@@ -75,7 +75,7 @@ for (const lang of ["en", "ar"]) {
   await page.screenshot({ path: resolve(out, `gr09-${lang}.png`) });
 
   r = await elapsed(async () => {
-    await page.goto(`${served.base}/games/granada/index.html?lang=${lang}&seed=7&music=off&fresh=1&view=plan&no3d=1`);
+    await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=${lang}&seed=7&music=off&fresh=1&view=plan&no3d=1`);
     await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
     await page.locator("#brief-start").click();
     const seasons = new Set<number>();

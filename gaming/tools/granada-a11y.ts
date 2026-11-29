@@ -47,7 +47,7 @@ for (const lang of langsArg.split(",")) {
   const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 })).newPage();
   const game = <T>(expression: string) => page.evaluate(expression) as Promise<T>;
   const open = async (extra: string) => {
-    await page.goto(`${served.base}/games/granada/index.html?lang=${lang}&seed=7&music=off&fresh=1${extra}`);
+    await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=${lang}&seed=7&music=off&fresh=1${extra}`);
     await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
   };
   // ---- On the plan: the page as it is for a player with no 3D, and for every assistive technology ----

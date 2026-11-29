@@ -26,7 +26,7 @@ for (const preset of presetsArg.split(",")) {
   page.on("console", (m) => {
     if (m.type() === "error" && !m.text().includes("favicon")) errors.push(m.text());
   });
-  await page.goto(`${served.base}/games/granada/index.html?lang=en&fresh=1&seed=7&music=off&counters=1&q=${preset}`);
+  await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&counters=1&q=${preset}`);
   await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
   await page.locator("#brief-start").click();
   await page.waitForFunction("window.__GR__.threeD !== 'pending'", undefined, { timeout: 120_000 });

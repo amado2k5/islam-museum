@@ -377,3 +377,11 @@ button:has(> .btn-icon) .btn-icon { margin: 0; }
 /* The clock and the two calendars on the top bar. The clock keeps its digits in place as it turns. */
 .clock-time { font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; }
 .date-line { font-size: 0.74rem; color: var(--ink-soft); }
+/* The two settings on the opening card of a new game. */
+.setup { display: grid; gap: 10px; border-block-start: 1px solid var(--line); padding-block-start: 10px; }
+.setup-group { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; display: grid; gap: 6px; margin: 0; }
+.setup-group legend { color: var(--accent); font-weight: 650; padding-inline: 4px; }
+.setup-option { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: start; cursor: pointer; }
+.setup-option input { margin-block-start: 5px; inline-size: 18px; block-size: 18px; accent-color: var(--accent); }
+.setup-option .note { grid-column: 2; }
+.setup-name { font-weight: 600; }

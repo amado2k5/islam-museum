@@ -8,7 +8,7 @@ import { serveWorkspace } from "./serve";
 const served = await serveWorkspace();
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 const page = await browser.newPage();
-const url = `${served.base}/games/granada/index.html?lang=en&seed=7&music=off&view=plan&no3d=1`;
+const url = `${served.base}/games/granada/index.html?difficulty=medium&lang=en&seed=7&music=off&view=plan&no3d=1`;
 await page.goto(`${url}&fresh=1`);
 await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
 const keys = ["im.granada.save.v1", "im.granada.save.v1.aside", "im.granada.save.v1.aside.2", "im.granada.save.v1.aside.3", "im.granada.save.v1.aside.4", "im.granada.yearstart.v1"];

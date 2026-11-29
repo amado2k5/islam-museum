@@ -17,7 +17,7 @@ const results: Array<Element & { present: boolean; count?: number; visible?: boo
 let runtime: unknown;
 try {
   const page = await (await browser.newContext({ viewport: { width: 1500, height: 860 }, deviceScaleFactor: 1 })).newPage();
-  await page.goto(`${served.base}/granada/?lang=en&seed=7&music=off&fresh=1&debug=1`);
+  await page.goto(`${served.base}/granada/?difficulty=medium&lang=en&seed=7&music=off&fresh=1&debug=1`);
   await page.waitForFunction(() => Boolean((window as any).__GR__?.ready));
   await page.locator("#brief-start").click();
   await page.waitForFunction(() => (window as any).__GR__.threeD !== "pending", undefined, { timeout: 180_000 });

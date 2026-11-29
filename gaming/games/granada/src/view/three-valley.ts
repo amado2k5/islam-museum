@@ -887,8 +887,10 @@ export class ValleyRenderer {
       this.disposables.push(geo, mat);
       return mesh;
     };
-    this.drift[2] = driftOf(2600, 1.1, [[0.85, 0.42, 0.12], [0.72, 0.3, 0.1], [0.9, 0.66, 0.2], [0.6, 0.38, 0.16]], "leaves");
-    this.drift[3] = driftOf(5200, 0.45, [[1, 1, 1], [0.94, 0.96, 1]], "snow");
+    // Fewer flakes and leaves at the lighter presets: the same weather, drawn more simply.
+    const airShare = { low: 0.35, medium: 0.65, high: 1 }[this.options.quality] ?? 1;
+    this.drift[2] = driftOf(Math.round(2600 * airShare), 1.1, [[0.85, 0.42, 0.12], [0.72, 0.3, 0.1], [0.9, 0.66, 0.2], [0.6, 0.38, 0.16]], "leaves");
+    this.drift[3] = driftOf(Math.round(5200 * airShare), 0.45, [[1, 1, 1], [0.94, 0.96, 1]], "snow");
     // Night lights: the windows of the village and of the scattered houses, candles in the mosque, and a lantern on
     // each cart. Small warm shapes that glow (they take the bloom where the preset has it); they show as night falls.
     const glowGeo = new THREE.BoxGeometry(0.7, 0.9, 0.12);
