@@ -1,7 +1,7 @@
 # Granada art intake
 
 Manifest: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl
-Images selected: 35
+Images selected: 87
 
 - OK (repaired) granada/icons/resources/treasury-1024x1024.png — cropped to opaque box; padded to 80%; centred
 - OK granada/icons/resources/food-1024x1024.png
@@ -38,3 +38,55 @@ Images selected: 35
 - OK granada/catalogue/barbican-1024x768.png
 - OK granada/catalogue/watchtower-1024x768.png
 - OK granada/catalogue/granary-1024x768.png
+- OK granada/catalogue/threshing-floor-1024x768.png
+- OK granada/catalogue/oil-press-1024x768.png
+- OK granada/catalogue/irrigation-noria-1024x768.png
+- OK granada/catalogue/olive-terrace-1024x768.png
+- OK granada/catalogue/orchard-plot-1024x768.png
+- OK granada/catalogue/mulberry-plot-1024x768.png
+- OK granada/catalogue/beehives-1024x768.png
+- OK granada/catalogue/watermill-1024x768.png
+- OK granada/catalogue/pottery-kiln-1024x768.png
+- OK granada/catalogue/weaver-1024x768.png
+- OK granada/catalogue/silk-workshop-1024x768.png
+- OK granada/catalogue/tannery-vats-1024x768.png
+- OK granada/catalogue/carpenter-yard-1024x768.png
+- OK granada/catalogue/warehouse-1024x768.png
+- OK granada/catalogue/road-segment-1024x768.png
+- OK granada/catalogue/three-arch-bridge-1024x768.png
+- OK granada/catalogue/canal-sluice-1024x768.png
+- OK granada/catalogue/reservoir-1024x768.png
+- OK granada/catalogue/cistern-1024x768.png
+- OK granada/catalogue/aqueduct-segment-1024x768.png
+- OK granada/catalogue/port-quay-1024x768.png
+- OK granada/catalogue/caravanserai-1024x768.png
+- OK granada/catalogue/town-mosque-1024x768.png
+- OK granada/catalogue/madrasa-1024x768.png
+- OK granada/catalogue/bathhouse-1024x768.png
+- OK granada/catalogue/library-1024x768.png
+- OK granada/catalogue/market-hall-1024x768.png
+- OK granada/catalogue/garden-with-pool-1024x768.png
+- OK granada/catalogue/fountain-court-1024x768.png
+- OK granada/catalogue/orange-court-1024x768.png
+- OK granada/catalogue/pavilion-1024x768.png
+- OK granada/catalogue/terraced-garden-1024x768.png
+- OK granada/reference/waterfall-into-canal-1672x941.png
+- OK granada/reference/almond-tree-1672x941.png
+- OK granada/reference/arcaded-street-1672x941.png
+- OK granada/reference/mulberry-tree-1672x941.png
+- OK granada/reference/pine-tree-1672x941.png
+- OK granada/reference/vine-on-trellis-1672x941.png
+- OK granada/reference/small-fishing-boat-1672x941.png
+- OK granada/reference/merchant-ship-side-view-1672x941.png
+- OK granada/reference/port-quay-with-cranes-and-warehouses-1672x941.png
+- OK granada/reference/banners-on-poles-1672x941.png
+- OK granada/reference/ox-cart-side-view-1672x941.png
+- OK granada/reference/market-crowd-figures-1672x941.png
+- OK granada/reference/worker-figures-1672x941.png
+- OK granada/reference/keep-tower-1672x941.png
+- OK granada/reference/reservoir-and-noria-1672x941.png
+- OK granada/reference/bathhouse-exterior-1672x941.png
+- OK granada/reference/silk-workshop-interior-1672x941.png
+- OK granada/reference/pottery-kiln-1672x941.png
+- OK granada/reference/three-arch-bridge-1672x941.png
+- OK granada/reference/town-mosque-exterior-1672x941.png

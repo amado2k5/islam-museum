@@ -15,6 +15,25 @@ const HOST = "https://games.islam.museum";
 /** In the registry's order. Each is labelled a prototype unless it is released (gaming/games/registry.json). */
 const RELEASED = new Set<string>(["atlas", "five-questions", "hudhud", "kalima", "lamp", "lantern", "thread"]);
 const GAMES = ["granada", "golden-age", "atlas", "hudhud", "five-questions", "kalima", "thread", "lantern", "lamp"] as const;
+/** Each game's walkthrough film on the museum's YouTube channel, where one has been posted. A copy of the games' own
+ * table (gaming/packages/platform/src/walkthrough.ts), kept equal to it by scripts/games-page.test.ts. */
+const WALKTHROUGHS: Record<string, { en?: string; ar?: string }> = {
+  hudhud: { en: "https://www.youtube.com/watch?v=IlKEojtJHnQ", ar: "https://www.youtube.com/watch?v=x96seYo6TAQ" },
+  thread: { en: "https://www.youtube.com/watch?v=mz6xCBB_Fqs" },
+  lantern: { en: "https://www.youtube.com/watch?v=_UtvhuDqDDs" },
+  "five-questions": { en: "https://www.youtube.com/watch?v=H5s2vZn5NHM" },
+  lamp: { en: "https://www.youtube.com/watch?v=Miy1b6d7x-M" },
+  kalima: { en: "https://www.youtube.com/watch?v=P754rAuxT5M" },
+};
+/** One film per card (founder rule, 29 November 2026): the Arabic film on the Arabic page, the English film on every
+ * other page, Urdu included; where a game has only one of the two, that one. Instructions: docs/gaming/walkthroughs.md. */
+const filmsOf = (id: string): { url: string; in: "en" | "ar" }[] => {
+  const f = WALKTHROUGHS[id] ?? {};
+  const pick: "en" | "ar" | null = lang === "ar" && f.ar ? "ar" : f.en ? "en" : f.ar ? "ar" : null;
+  return pick ? [{ url: f[pick]!, in: pick }] : [];
+};
+// A parenthesis round Arabic script is isolated in Arabic and Urdu, so that it is not mirrored (AGENTS.md).
+const paren = (text: string) => (lang === "ar" || lang === "ur" ? `\u2066(${text})\u2069` : `(${text})`);
 ---
 <BaseLayout lang={lang} title={G.title} description={G.lede} path={`/${lang}/games/`}>
   <div data-pagefind-body>
@@ -32,6 +51,11 @@ const GAMES = ["granada", "golden-age", "atlas", "hudhud", "five-questions", "ka
               {item.tagline && <p class="ui muted g-tagline">{item.tagline}</p>}
               <p>{item.blurb}</p>
               <p class="ui"><a class="g-play" href={`${HOST}/${id}/?lang=${lang}`} rel="noopener" aria-label={`${G.play}: ${item.name}`}>{G.play} <span aria-hidden="true">↗</span></a> <span class="muted">{G.opens}</span></p>
+              {filmsOf(id).length > 0 && (
+                <p class="ui g-films">{filmsOf(id).map((f) => (
+                  <a class="g-film" href={f.url} target="_blank" rel="noopener"><span aria-hidden="true">▶ </span>{G.watch} {paren(f.in === "en" ? G.film_in_en : G.film_in_ar)} · {G.film_on}</a>
+                ))}</p>
+              )}
             </li>
           );
         })}
@@ -58,4 +82,6 @@ const GAMES = ["granada", "golden-age", "atlas", "hudhud", "five-questions", "ka
   .g-tagline { margin: 0 0 8px; }
   .g-play { display: inline-block; font-weight: 700; padding: 8px 16px; min-height: 44px; box-sizing: border-box; border: 2px solid currentColor; border-radius: 8px; text-decoration: none; margin-inline-end: 10px; }
   .g-play:hover, .g-play:focus-visible { text-decoration: underline; }
+  .g-films { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0; }
+  .g-film { display: inline-flex; align-items: center; min-height: 44px; }
 </style>

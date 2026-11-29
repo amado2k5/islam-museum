@@ -18,6 +18,7 @@ import { installCounters } from "@im/kernel/counters";
 import type { ValleyLook } from "../view/three-valley";
 import { MODELS_AVAILABLE, modelUrl } from "../view/models";
 import { drawMap, setMapGhost } from "./map";
+import { NS_ART } from "./ns-art";
 import { drawRegion, regionView, type RegionLayer, type RegionView } from "./region";
 import type { Stage } from "./stage";
 import { ESTATE, MARKET, STORE, heightAt } from "../view/valley";
@@ -154,6 +155,10 @@ async function main(): Promise<void> {
   let speedBeforePhoto: 0 | 1 | 2 = 0;
   const preview: { season: number | null; rain: boolean | null; light: "morning" | "midday" | "evening" | null; lens: number } = { season: null, rain: null, light: null, lens: 38 };
   let regionLayer: RegionLayer = "economy";
+  /** The kind of building shown in the catalogue strip. */
+  let catalogueKind = "";
+  /** The painted catalogue picture for each thing the game can build, where its name differs. */
+  const CATALOGUE_ART: Record<string, string> = { house: "house-small", granary: "granary", garden: "garden-with-pool", cistern: "cistern" };
   /** A building chosen to look at: one the player placed, or one of the valley's own that opens a part of the game. */
   let picked: { what: "placed"; id: number } | { what: "store" | "market" | "press" } | null = null;
   let placing: string | null = null;
@@ -196,7 +201,7 @@ async function main(): Promise<void> {
   // is asked of the steward beside it, the part in hand on the other side, and the season in the corner. On the plan,
   // or in a window too small for that, the same four stand in one column beside the land.
   const rail = h("nav", { class: "rail", role: "tablist", "aria-label": t("rail_label") });
-  const objectives = h("aside", { class: "objectives", id: "objectives", "aria-label": t("quests_title") });
+  const objectives = h("aside", { class: "objectives", id: "objectives", "aria-label": t("quests_title"), tabindex: "0" });
   const side = h("aside", { class: "side", id: "side" });
   // Reachable by Tab: in the 3D view it scrolls when the season and the river do not fit (WCAG 2.1.1).
   const seasonBox = h("aside", { class: "seasonbox", id: "seasonbox", "aria-label": t("sky_title"), tabindex: "0" });
@@ -204,8 +209,40 @@ async function main(): Promise<void> {
   const fieldPop = h("div", { class: "fieldpop", id: "field-pop", hidden: true });
   sceneBox.append(fieldPop);
   const toasts = h("div", { class: "toasts", role: "log" });
+  // The painted north-star pictures (AI-made, draft): icons and catalogue pictures, in the games' media under
+  // granada/ns-ui/. Each is asked for once; a picture is drawn only once it has loaded, so a host without the media keeps
+  // the plain panels with no empty box and no error. A loaded picture redraws the panels once.
+  const artLoaded = new Map<string, string>();
+  const artAsked = new Set<string>();
+  let artRedraw = false;
+  const ART_FILE: Record<string, string> = { icon: "-1024x1024-128.webp", catalogue: "-1024x768.webp" };
+  const art = (path: string, cls: string): HTMLElement | null => {
+    const url = artLoaded.get(path);
+    if (url) return h("span", { class: cls, "aria-hidden": "true", style: `background-image: url("${url}")` });
+    if (MODELS_AVAILABLE && NS_ART.has(path) && !artAsked.has(path)) {
+      artAsked.add(path);
+      const src = modelUrl(`granada/ns-ui/${path}${path.startsWith("catalogue/") ? ART_FILE.catalogue : ART_FILE.icon}`);
+      const img = new Image();
+      img.onload = () => {
+        artLoaded.set(path, src);
+        // Pictures that arrive together redraw the panels once.
+        if (artRedraw) return;
+        artRedraw = true;
+        setTimeout(() => { artRedraw = false; render(); }, 120);
+      };
+      img.src = src;
+    }
+    return null;
+  };
   const photoBar = h("aside", { class: "photobar", id: "photobar", "aria-label": t("photo_title") });
-  app.append(bar, ahead, h("main", { class: "main" }, mapBox, h("div", { class: "column" }, rail, objectives, side, seasonBox)), toasts, photoBar);
+  // Where the north star puts them, in the 3D view with room: the warnings as banners over the land, the regional map in
+  // the lower corner, and along the bottom the oil's road and the catalogue of what can be built. Elsewhere (the plan, a
+  // small window) they stay inside the parts of the rail, as before, so that nothing is shown twice.
+  const banners = h("div", { class: "banners", id: "banners" });
+  // Each dock scrolls when its contents do not fit, so each can be reached by Tab (WCAG 2.1.1).
+  const regionDock = h("aside", { class: "regiondock", id: "regiondock", "aria-label": t("region_title"), tabindex: "0" });
+  const dock = h("section", { class: "dock", id: "dock", "aria-label": t("catalogue_title"), tabindex: "0" });
+  app.append(bar, ahead, h("main", { class: "main" }, mapBox, h("div", { class: "column" }, rail, objectives, side, seasonBox), banners, regionDock, dock), toasts, photoBar);
 
   const music = new MusicPlayer({ base: MUSIC_BASE, first: "the-ancient-library", forceOff: query.get("music") === "off" || !MUSIC_AVAILABLE });
   const musicBox = MUSIC_AVAILABLE ? musicControl(music, await loadMusicStrings(lang), `${MUSEUM}/${lang}/backstage/`) : null;
@@ -338,7 +375,8 @@ async function main(): Promise<void> {
     const up = then > now;
     return h("span", { class: `delta ${up ? "up" : "down"}` }, `${up ? "+" : "−"}${num(Math.abs(then - now))}`);
   };
-  const stat = (name: string, value: string, extra: Child = null, cls = "") => h("div", { class: `stat ${cls}` }, h("span", { class: "stat-name" }, name), h("span", { class: "stat-value" }, value), extra);
+  // Each figure has its painted icon beside it once the picture has loaded (loadArt); until then, or without it, none.
+  const stat = (name: string, value: string, extra: Child = null, cls = "", icon = "") => h("div", { class: `stat ${cls}`, "data-stat": icon || null }, icon && art(`icons/resources/${icon}`, "gr-icon"), h("span", { class: "stat-name" }, name), h("span", { class: "stat-value" }, value), extra);
 
   function renderBar(): void {
     const s = stocks(sc, state);
@@ -349,15 +387,15 @@ async function main(): Promise<void> {
       h(
         "div",
         { class: "stats" },
-        stat(t("stock_dinars"), num(s.dinars), delta(s.dinars, s.tomorrow?.dinars)),
-        stat(t("stock_food"), t("stock_days", { n: s.reserveDays }), delta(s.reserveDays, s.tomorrow?.reserveDays), s.reserveDays < 10 ? "warn" : ""),
-        stat(t("stock_households"), `${num(s.households)} / ${num(s.housing)}`, delta(s.households, s.tomorrow?.households)),
-        stat(t("stock_welfare"), num(s.welfare), delta(s.welfare, s.tomorrow?.welfare), s.welfare < 45 ? "warn" : ""),
-        stat(t("stock_pool"), `${num(s.pool)} / ${num(s.poolCapacity)}`, delta(s.pool, s.tomorrow?.pool)),
+        stat(t("stock_dinars"), num(s.dinars), delta(s.dinars, s.tomorrow?.dinars), "", "treasury"),
+        stat(t("stock_food"), t("stock_days", { n: s.reserveDays }), delta(s.reserveDays, s.tomorrow?.reserveDays), s.reserveDays < 10 ? "warn" : "", "food"),
+        stat(t("stock_households"), `${num(s.households)} / ${num(s.housing)}`, delta(s.households, s.tomorrow?.households), "", "population"),
+        stat(t("stock_welfare"), num(s.welfare), delta(s.welfare, s.tomorrow?.welfare), s.welfare < 45 ? "warn" : "", "contentment"),
+        stat(t("stock_pool"), `${num(s.pool)} / ${num(s.poolCapacity)}`, delta(s.pool, s.tomorrow?.pool), "", "water"),
         stat(t("stock_store"), `${num(s.storeUsed)} / ${num(s.storeRoom)}`, null, s.storeUsed >= s.storeRoom ? "warn" : ""),
-        sc.trade && stat(t("stock_trade"), `${s.trade30 > 0 ? "+" : ""}${num(s.trade30)}`),
-        stat(t("stock_timber"), num(s.timber)),
-        stat(t("stock_stone"), num(s.stone)),
+        sc.trade && stat(t("stock_trade"), `${s.trade30 > 0 ? "+" : ""}${num(s.trade30)}`, null, "", "trade-income"),
+        stat(t("stock_timber"), num(s.timber), null, "", "timber"),
+        stat(t("stock_stone"), num(s.stone), null, "", "stone"),
       ),
       h(
         "div",
@@ -505,13 +543,18 @@ async function main(): Promise<void> {
     stage?.setVisible(view === "3d");
     renderViewBar();
     if (view === "3d") stage?.setLook(lookOf());
-    if (picked && !placing) render();
     if (placing) {
       stage?.setPlacing(view === "3d");
       if (view === "plan" && !ghost) considerSite(...nearestSite(placing));
-      render();
     }
+    // The panels move between their places round the 3D valley and the column beside the plan.
+    render();
   }
+  // A window made larger or smaller may give the docks room, or take it away.
+  let wasDocked = false;
+  window.addEventListener("resize", () => {
+    if (docked() !== wasDocked) render();
+  });
 
   function renderMap(): void {
     if (stage && view === "3d") stage.setLook(lookOf());
@@ -729,9 +772,72 @@ async function main(): Promise<void> {
           ...(["households", "fields"] as const).map((who) => h("button", { type: "button", class: state.waterFirst === who ? "on" : "", "aria-pressed": String(state.waterFirst === who), id: `water-${who}`, onclick: () => order({ kind: "water-first", who }) }, t(`water_${who}`))),
         ),
       ),
-      warningsCard(),
-      regionCard(),
+      // Round the 3D valley these two stand in their own places (renderDocks); here only on the plan.
+      !docked() && warningsCard(),
+      !docked() && regionCard(),
     ];
+  }
+
+  /** True when the panels stand round the 3D valley with room for the north star's docks. */
+  function docked(): boolean {
+    // The docks need a large screen; on a laptop of 1440×900 or less they would cover the rail and the objectives.
+    return view === "3d" && !photo && matchMedia("(min-width: 1500px) and (min-height: 860px)").matches;
+  }
+
+  /** The north star's places round the valley: the warnings as banners, the regional map, the oil's road and the catalogue. */
+  function renderDocks(): void {
+    const on = docked();
+    wasDocked = on;
+    for (const d of [banners, regionDock, dock]) d.hidden = !on;
+    if (!on) {
+      banners.replaceChildren();
+      regionDock.replaceChildren();
+      dock.replaceChildren();
+      return;
+    }
+    const rows = warnings(sc, state);
+    banners.replaceChildren(
+      h(
+        "section",
+        { "data-part": "warnings", "aria-label": t("warn_title") },
+        h("ul", { class: "plain" }, ...rows.slice(0, 3).map((w) => h("li", { class: "banner", "data-warn": w.key }, art("icons/map/warning", "gr-icon") , h("span", {}, t(w.key, { days: w.days, field: w.field ? fieldName(w.field) : "", have: w.have ?? 0, want: w.want ?? 0 }))))),
+      ),
+    );
+    regionDock.replaceChildren(regionCard() as Node);
+    const chain = sc.trade ? chainCard() : false;
+    dock.replaceChildren(...([chain, catalogueStrip()].filter(Boolean) as Node[]));
+  }
+
+  /** The catalogue along the bottom, as in the north star: a tab for each kind, a picture for each thing that can be built. */
+  function catalogueStrip(): Child {
+    const rows = catalogueRows(sc, state);
+    if (rows.length === 0) return false;
+    const cats = [...new Set(rows.map((r) => r.category))];
+    if (!cats.includes(catalogueKind)) catalogueKind = cats[0]!;
+    return h(
+      "section",
+      { class: "card strip", "data-part": "catalogue-strip", "aria-label": t("catalogue_title") },
+      h("div", { class: "choice strip-tabs", role: "group", "aria-label": t("catalogue_title") }, ...cats.map((c) => h("button", { type: "button", id: `kind-${c}`, class: c === catalogueKind ? "on" : "", "aria-pressed": String(c === catalogueKind), onclick: () => { catalogueKind = c; render(); document.getElementById(`kind-${c}`)?.focus(); } }, art(`icons/catalogue-tabs/${c}`, "gr-icon"), t(`cat_${c}`)))),
+      h(
+        "ul",
+        { class: "plain strip-items" },
+        ...rows
+          .filter((r) => r.category === catalogueKind)
+          .map((r) =>
+            h(
+              "li",
+              {},
+              h(
+                "button",
+                { type: "button", class: `strip-item${placing === r.what ? " on" : ""}`, "data-strip": r.what, "aria-pressed": String(placing === r.what), disabled: !r.now.ok && placing !== r.what, title: r.now.ok ? t("place_choose") : refusal(r.now), onclick: () => { if (placing === r.what) stopPlacing(); else { if (tab !== "works") setTab("works"); startPlacing(r.what); } } },
+                art(`catalogue/${CATALOGUE_ART[r.what] ?? r.what}`, "strip-pic") ?? h("span", { class: "strip-pic none", "aria-hidden": "true" }),
+                h("b", {}, t(`place_${r.what}`)),
+                h("span", { class: "note" }, `${t("work_cost", { dinars: r.dinars })} · ${t("place_count", { have: r.placed, max: r.max })}`),
+              ),
+            ),
+          ),
+      ),
+    );
   }
 
   /** What is asked of the steward: the quests, each with how far it has got. */
@@ -911,24 +1017,54 @@ async function main(): Promise<void> {
   }
 
   function marketPanel(): Child[] {
-    const lots = (most: number) => [...new Set([1, 10, 50, most].filter((n) => n > 0 && n <= most))];
     const spare = foodToSpare(sc, state);
     return [
       h("section", { class: "card" }, h("h2", {}, t("market_title")), h("p", { class: "note" }, t("market_note")), sc.prices && h("p", { class: "note" }, t("market_note_moving")), h("p", { class: spare === 0 ? "why" : "note", "data-part": "food-to-spare" }, spare === 0 ? t("warn_no_food_to_spare", { goal: sc.goal.reserveDays }) : t("warn_food_to_spare", { n: num(spare), goal: sc.goal.reserveDays }))),
-      chainCard(),
-      ...marketRows(sc, state).map((m) =>
-        h(
-          "section",
-          { class: "card good" },
-          h("h2", {}, t(`good_${m.good}`)),
-          h("p", {}, `${t("market_have")}: ${num(m.have)}`),
-          h("p", { class: "note", "data-trend": m.trend, "data-demand": m.demand }, `${t(`market_trend_${m.trend}`)} ${t(`market_demand_${m.demand}`)}`),
-          h("div", { class: "trade" }, h("span", {}, `${t("market_buy_at")} ${num(m.ask)}`), ...lots(m.canBuy).map((n) => h("button", { type: "button", "data-act": `buy-${m.good}-${n}`, title: t("market_total", { total: n * m.ask }), onclick: () => order({ kind: "buy", good: m.good, quantity: n }) }, t("market_buy", { n })))),
-          h("div", { class: "trade" }, h("span", {}, `${t("market_sell_at")} ${num(m.bid)}`), ...lots(m.canSell).map((n) => h("button", { type: "button", "data-act": `sell-${m.good}-${n}`, title: t("market_total", { total: n * m.bid }), onclick: () => order({ kind: "sell", good: m.good, quantity: n }) }, t("market_sell", { n })))),
-        ),
-      ),
+      !docked() && chainCard(),
+      marketTable(),
       ...tradePanel(),
     ];
+  }
+
+  /** The market as the north star shows it: one table, a good to a row, what is held, the prices, the trend and the demand,
+   * and under each row its buy and sell orders. */
+  function marketTable(): Child {
+    const lots = (most: number) => [...new Set([1, 10, 50, most].filter((n) => n > 0 && n <= most))];
+    const rows = marketRows(sc, state);
+    return h(
+      "section",
+      { class: "card", "data-part": "market-table" },
+      h(
+        "table",
+        { class: "market-table" },
+        h("caption", { class: "visually-hidden" }, t("market_title")),
+        h("thead", {}, h("tr", {}, h("th", { scope: "col" }, t("market_col_good")), h("th", { scope: "col" }, t("market_have")), h("th", { scope: "col" }, t("market_buy_at")), h("th", { scope: "col" }, t("market_sell_at")), h("th", { scope: "col" }, t("market_col_trend")))),
+        ...rows.map((m) =>
+          h(
+            "tbody",
+            { class: "good", "data-good": m.good },
+            h(
+              "tr",
+              {},
+              h("th", { scope: "row" }, art(`icons/goods/${m.good}`, "gr-icon"), t(`good_${m.good}`)),
+              h("td", {}, num(m.have)),
+              h("td", {}, num(m.ask)),
+              h("td", {}, num(m.bid)),
+              h("td", { "data-trend": m.trend, "data-demand": m.demand }, h("span", { class: `trend ${m.trend}`, "aria-hidden": "true" }), `${t(`market_trend_${m.trend}`)} ${t(`market_demand_${m.demand}`)}`),
+            ),
+            h(
+              "tr",
+              { class: "orders" },
+              h(
+                "td",
+                { colspan: "5" },
+                h("div", { class: "trade" }, ...lots(m.canBuy).map((n) => h("button", { type: "button", "data-act": `buy-${m.good}-${n}`, title: t("market_total", { total: n * m.ask }), onclick: () => order({ kind: "buy", good: m.good, quantity: n }) }, t("market_buy", { n }))), ...lots(m.canSell).map((n) => h("button", { type: "button", "data-act": `sell-${m.good}-${n}`, title: t("market_total", { total: n * m.bid }), onclick: () => order({ kind: "sell", good: m.good, quantity: n }) }, t("market_sell", { n })))),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
   }
 
   /** The oil's road from the grove to the port: five steps in the order the goods travel, each with what stands there now and what can be done there. */
@@ -1109,7 +1245,9 @@ async function main(): Promise<void> {
   function renderSide(): void {
     const tabs: Tab[] = ["valley", "fields", "works", "market", "ledger"];
     const panel = tab === "valley" ? valleyPanel() : tab === "fields" ? fieldsPanel() : tab === "works" ? worksPanel() : tab === "market" ? marketPanel() : ledgerPanel();
-    rail.replaceChildren(...tabs.map((id) => h("button", { type: "button", role: "tab", id: `tab-${id}`, "aria-selected": String(tab === id), "aria-controls": "tabpanel", class: tab === id ? "on" : "", onclick: () => setTab(id) }, railIcon(id), h("span", {}, t(`tab_${id}`)))));
+    // The painted icon of each part once it has loaded, the drawn one until then.
+    const RAIL_ART: Record<Tab, string> = { valley: "overview", fields: "agriculture", works: "construction", market: "economy", ledger: "ledger" };
+    rail.replaceChildren(...tabs.map((id) => h("button", { type: "button", role: "tab", id: `tab-${id}`, "aria-selected": String(tab === id), "aria-controls": "tabpanel", class: tab === id ? "on" : "", onclick: () => setTab(id) }, art(`icons/rail/${RAIL_ART[id]}`, "gr-icon rail-art") ?? railIcon(id), h("span", {}, t(`tab_${id}`)))));
     objectives.replaceChildren(...(objectivesPanel().filter(Boolean) as Node[]));
     seasonBox.replaceChildren(...(seasonPanel().filter(Boolean) as Node[]));
     // On the plan a chosen building's card stands at the head of the part in hand; in 3D it stands beside the building.
@@ -1135,6 +1273,7 @@ async function main(): Promise<void> {
     renderBar();
     renderMap();
     renderSide();
+    renderDocks();
     renderFieldPop();
     map.classList.toggle("placing", placing !== null);
     showGhost();

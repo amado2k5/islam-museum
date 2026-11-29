@@ -84,6 +84,29 @@ export function musicControl(player: MusicPlayer, s: MusicStrings, aboutUrl: str
   body.className = "music-body";
   body.append(row, volumeRow, now, credit);
   root.append(summary, body);
+  // The panel opens under the button, lined up with its far edge; where that would run past a side of the screen (a
+  // button near the left of a wrapped bar), it is moved back inside, 8 px from the edge.
+  const fit = (): void => {
+    body.style.translate = "";
+    if (!root.open) return;
+    const r = body.getBoundingClientRect();
+    const right = document.documentElement.clientWidth - 8;
+    const shift = r.left < 8 ? 8 - r.left : r.right > right ? right - r.right : 0;
+    if (shift) body.style.translate = `${Math.round(shift)}px 0`;
+  };
+  root.addEventListener("toggle", fit);
+  window.addEventListener("resize", fit);
+  // Like any menu, it closes when the player clicks elsewhere or presses Escape, and the keyboard goes back to its button.
+  document.addEventListener("pointerdown", (e) => {
+    if (root.open && !root.contains(e.target as Node)) root.open = false;
+  });
+  root.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && root.open) {
+      root.open = false;
+      summary.focus();
+      e.stopPropagation();
+    }
+  });
 
   const draw = (st: MusicState) => {
     label.textContent = !st.available ? s.music_missing_short : st.on ? s.music_on : s.music_off;
