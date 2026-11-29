@@ -617,7 +617,7 @@ export function inLowerTown(x: number, z: number): number {
 /** The stretch of the hill's wall that has the gate in it: the one that looks down on the lower town. */
 const HILL_GATE = 6;
 /** The houses of the authored town kit (gaming/art/blender/granada_town.py), in the order they are dealt out. */
-export const KIT_HOUSES = ["house-a", "house-b", "house-c", "house-d"] as const;
+export const KIT_HOUSES = ["house-a", "house-b", "house-c", "house-d", "house-e", "house-f", "house-g", "house-h"] as const;
 /** One piece of the kit, set down: its front faces the way a frame of this yaw faces. */
 export interface KitPlacement {
   piece: string;
