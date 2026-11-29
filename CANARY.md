@@ -39,6 +39,7 @@ open a new block on top with the new version and today's date.
 - **Game quality checks now have a local string and accessibility audit, a sequential play-check runner, and per-game first-move size baselines.** The tools build and inspect local releases, retain findings for maintainers, and make the combined runner fail rather than hide a reported problem. No game code or hosted release changed.
 - **The QA evidence and release-size baseline now reflect the latest `main`.** The combined runner sends both Hudhud checks to the local release host and writes the requested results table; the refreshed scan and size report keep existing findings visible without changing game code.
 - **The QA evidence now includes the latest Hudhud artwork and the checks already fixed on `main`.** All ten sequential checks report zero problems, including 208 Hudhud browser checks. The 56-screen axe scan still reports one serious small-screen target-size issue on Kalima's back link; no game source was changed.
+- **The four-part gaming QA work is complete and merged in PR #8490.** Its progress report now records the final gates, while the sole remaining axe finding is documented for the game's owner to address.
 
 ## v2.33.0 — 2026-11-28
 ### Tests
