@@ -1,6 +1,6 @@
 """Granada: the LOD1 makings of the town set, the landmarks and the mill.
 
-Run:  blender --background --factory-startup --python gaming/art/blender/granada_lods.py -- <models dir>
+Run:  blender --background --factory-startup --python gaming/art/blender/granada_lods.py -- <granada models dir>
 
 Each asset is imported from its glTF, every mesh is decimated to half its triangles (the same temporary
 decimation the palace's lod2 uses), and the result is written beside it as <name>-lod1.gltf with the same
@@ -14,9 +14,11 @@ import sys
 import bpy
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
-models = os.path.abspath(argv[0]) if argv else os.path.abspath("gaming/media/models/granada/2")
+# (subdirectory of the models dir, asset names): the set of two, the landmarks and the mill in "2",
+# and the palace the game actually stands in "p1".
+ROOT = os.path.abspath(argv[0]) if argv else os.path.abspath("gaming/media/models/granada")
+JOBS = [("2", ["town", "landmarks", "mill"]), ("p1", ["palace"])]
 RATIO = 0.5
-SETS = ["town", "landmarks", "mill"]
 
 
 def triangles(obj):
@@ -27,8 +29,9 @@ def triangles(obj):
     return count
 
 
-def lodify(name):
+def lodify(sub, name):
     bpy.ops.wm.read_factory_settings(use_empty=True)
+    models = os.path.join(ROOT, sub)
     src = os.path.join(models, f"{name}.gltf")
     bpy.ops.import_scene.gltf(filepath=src)
     objects = [o for o in bpy.context.scene.objects if o.type == "MESH"]
@@ -65,5 +68,6 @@ def lodify(name):
         print(f"ART lods:   {obj.name}: {before[obj.name]} -> {after[obj.name]}", flush=True)
 
 
-for name in SETS:
-    lodify(name)
+for sub, names in JOBS:
+    for name in names:
+        lodify(sub, name)

@@ -14,11 +14,12 @@ import { awningMesh, boatMesh, cypressMesh, jarMesh, palmMesh, personBodyMesh, p
 import { skyDome, type Atmosphere } from "@im/worldkit/atmosphere";
 import type { TextureData, TextureKind } from "@im/worldkit/textures";
 import { PLOTS } from "../rules";
-import { CART_OX_JOINTS, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
+import { CART_OX_JOINTS, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, camelSpots, grazingCamelMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
+import { extractGrazer, extractOx, fitAnimal, fitLeg } from "./animals";
 import { CAMERA_FOV, eyeOf, groundPoint, viewPoint, type CameraPose } from "./camera";
 import { BOARD, CHANNEL_HALF, PLOT, RIVER_LEVEL, plotCentre } from "./layout";
 import { AUTHORED_TYPES, extractBuilding, setAuthoredBuilding } from "./buildings";
-import { MODELS_AVAILABLE, disposeModel, loadModel } from "./models";
+import { MODELS_AVAILABLE, disposeModel, loadModel, modelUrl } from "./models";
 
 export type Quality = "low" | "high";
 export interface BoardRendererOptions {
@@ -67,6 +68,7 @@ const SMOKE_CAP = SMOKE_SOURCES_CAP * SMOKE_PUFFS;
 /** The most carts the lanes carry: one to a market plot at most, and never more than this. */
 const CART_CAP = 3;
 const DONKEY_CAP = 3;
+const CAMEL_CAP = 2;
 /** The most lamp flames the markets light: one over every stall of the first market plots. */
 const LAMP_CAP = 160;
 
@@ -124,6 +126,16 @@ export class BoardRenderer {
   private readonly disposables: Array<{ dispose(): void }> = [];
   private sky!: THREE.Mesh;
   private skies: THREE.BufferGeometry[] = [];
+  /** The painted sky dome and the season painting it wears, once fetched. */
+  private skyDome: THREE.Mesh | null = null;
+  private skyPaint: THREE.MeshBasicMaterial | null = null;
+  private readonly skyTex = new Map<string, THREE.Texture>();
+  private readonly skyLoading = new Set<string>();
+  private skyWanted: string | null = null;
+  private skyFailed = false;
+  private farLand: THREE.Mesh | null = null;
+  /** Rebuilds a water material's colour node once its painted textures are had; registered in makeWater. */
+  private readonly waterRepaint = new Map<SceneMaterialId, (paint: { river?: THREE.Texture; canal?: THREE.Texture; silt?: THREE.Texture }) => void>();
   private sun!: THREE.DirectionalLight;
   private hemi!: THREE.HemisphereLight;
   private season = -1;
@@ -165,6 +177,9 @@ export class BoardRenderer {
   private cartRoutes: Array<{ z: number; speed: number; x0: number; phase: number }> = [];
   /** Donkeys at grass on the river side. */
   private donkeys!: THREE.InstancedMesh;
+  /** Camels at grass beside the donkeys on the river side. */
+  private camels!: THREE.InstancedMesh;
+  private camelsPlaced = false;
   /** Lamp flames over the market stalls: small warm unlit beads, which the bloom carries into a glow. */
   private lamps!: THREE.InstancedMesh;
   private walkerPlots: Array<[number, number]> = [];
@@ -200,6 +215,7 @@ export class BoardRenderer {
     // The authored public buildings start their journey now: the plots are drawn in code-made shape from the first
     // frame, and a building whose model arrives takes its place — the renderer rebuilds just the plots of its type.
     void this.loadAuthoredBuildings();
+    void this.loadAuthoredAnimals();
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -251,6 +267,26 @@ export class BoardRenderer {
     scene.environment = environment.texture;
     scene.environmentIntensity = 0.55;
 
+    // ---- The painted sky: a dome that follows the camera, shown in place of the vertex-colour dome while its
+    // painting is had. The paintings are media beside the models, AI-made to the museum's brief (draft, pending the
+    // founder's look). Until the one a season asks for has arrived the made sky stays; once it has, the dome takes
+    // over. The lights and the environment keep the season's own values throughout — only the backdrop changes.
+    if (MODELS_AVAILABLE) {
+      const domeGeo = new THREE.SphereGeometry(3000, 48, 24);
+      const domeMat = new THREE.MeshBasicMaterial({ side: THREE.BackSide, fog: false, depthWrite: false, toneMapped: true });
+      const dome = new THREE.Mesh(domeGeo, domeMat);
+      dome.frustumCulled = false;
+      dome.renderOrder = -10;
+      dome.visible = false;
+      scene.add(dome);
+      this.skyDome = dome;
+      this.skyPaint = domeMat;
+      this.disposables.push(domeGeo, domeMat);
+      // The far land: the painted strip of palms, fields and desert hills on a ring round the city, its alpha
+      // taking the sky above the horizon. Media beside the models like the skies; the city stands without it.
+      void this.loadFarLand();
+    }
+
     // ---- Materials ----
     const maps = new Map<TextureKind, { map: THREE.DataTexture; normal: THREE.DataTexture }>();
     for (const [kind, t] of textures) {
@@ -277,6 +313,7 @@ export class BoardRenderer {
       this.disposables.push(m);
     }
     this.waterMaterial = this.materials.get("canalwater")!;
+    void this.loadSurfaces();
 
     // ---- Things drawn many times ----
     const propRng = new Rng(options.seed);
@@ -312,6 +349,7 @@ export class BoardRenderer {
     this.cartBeds = instanced(cartBedMesh(), "prop", CART_CAP, true, true);
     this.cartOxLegs = instanced(cartOxLegMesh(), "prop", CART_CAP * 4, true, true);
     this.donkeys = instanced(grazingDonkeyMesh(), "prop", DONKEY_CAP, true, true);
+    this.camels = instanced(grazingCamelMesh(), "prop", CAMEL_CAP, true, true);
     this.cartOx.count = 0;
     this.cartBeds.count = 0;
     this.cartOxLegs.count = 0;
@@ -319,6 +357,8 @@ export class BoardRenderer {
     const coats: Rgb[] = [[0.62, 0.6, 0.58], [0.5, 0.4, 0.3], [0.35, 0.32, 0.3]];
     for (let i = 0; i < DONKEY_CAP; i++) (this.donkeys.instanceColor!.array as Float32Array).set(coats[i % 3]!, i * 3);
     this.donkeys.instanceColor!.needsUpdate = true;
+    for (let i = 0; i < CAMEL_CAP; i++) (this.camels.instanceColor!.array as Float32Array).set(coats[(i + 1) % 3]!, i * 3);
+    this.camels.instanceColor!.needsUpdate = true;
     const flame = new THREE.MeshBasicMaterial({ color: new THREE.Color(2.6, 1.45, 0.5) });
     this.lamps = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.09, 1), flame, LAMP_CAP);
     this.lamps.count = 0;
@@ -422,11 +462,178 @@ export class BoardRenderer {
     const clear = mix(deep, shallow, n3.r.sub(0.5).mul(4).add(blended.b.sub(0.55).mul(2.2)).clamp(0, 1));
     // Silt shows: a canal that needs clearing runs brown.
     m.colorNode = canal ? mix(clear, vec3(0.2, 0.13, 0.055), this.silt.mul(0.85)) : clear;
+    // The painted water joins when its files arrive: the colour node is rebuilt then, the waves, the depth
+    // shading and the silt rule unchanged. The gains return each painting's mean luminance to one, so the
+    // paintings add hue and detail without darkening or bleaching the water.
+    this.waterRepaint.set(spec.id, (paint) => {
+      const sample = (tex: THREE.Texture, tile: number, gain: number) => texture(tex, positionWorld.xz.div(tile)).rgb.mul(gain);
+      if (canal) {
+        if (!paint.canal || !paint.silt) return;
+        m.colorNode = mix(clear.mul(sample(paint.canal, 12, 10.7)), clear.mul(sample(paint.silt, 12, 15)), this.silt.mul(0.85));
+      } else {
+        if (!paint.river) return;
+        m.colorNode = clear.mul(sample(paint.river, 24, 8.5));
+      }
+      m.needsUpdate = true;
+    });
     m.ior = 1.33;
     // The sky is in the water: the scene's prefiltered environment answers at grazing angles, as in Granada,
     // where the same making measured well. Flat calm water would mirror it whole; the wave trains break it up.
     m.envMapIntensity = 3.2;
     return m;
+  }
+
+  /** Which painting the sky should wear: the season's own, in the order SEASON_LIGHT lists them. */
+  private skyKey(): string | null {
+    if (!this.skyDome || this.skyFailed) return null;
+    return ["spring-clear", "summer-hazy", "autumn-evening", "winter-grey"][this.season] ?? "spring-clear";
+  }
+
+  /** Shows the wanted painting once it is had; the made sky stands in until then, and for good if it fails. */
+  private applySky(): void {
+    const key = this.skyKey();
+    this.skyWanted = key;
+    if (key === null) {
+      if (this.skyDome) this.skyDome.visible = false;
+      this.sky.visible = true;
+      return;
+    }
+    const t = this.skyTex.get(key);
+    if (t && this.skyPaint && this.skyDome) {
+      if (this.skyPaint.map !== t) {
+        this.skyPaint.map = t;
+        this.skyPaint.needsUpdate = true;
+      }
+      this.skyDome.visible = true;
+      this.sky.visible = false;
+      return;
+    }
+    if (!this.skyLoading.has(key)) {
+      this.skyLoading.add(key);
+      void this.loadSky(key).finally(() => this.skyLoading.delete(key));
+    }
+  }
+
+  private async loadSky(key: string): Promise<void> {
+    try {
+      const t = await new THREE.TextureLoader().loadAsync(modelUrl(`golden-age/sky-${key}-1774x887.webp`));
+      t.colorSpace = THREE.SRGBColorSpace;
+      t.wrapS = THREE.RepeatWrapping;
+      t.wrapT = THREE.ClampToEdgeWrapping;
+      t.minFilter = THREE.LinearMipmapLinearFilter;
+      t.magFilter = THREE.LinearFilter;
+      t.anisotropy = 4;
+      t.needsUpdate = true;
+      this.disposables.push(t);
+      this.skyTex.set(key, t);
+      // A painting that arrives after the season has moved on is kept for when its season comes back.
+      if (this.skyWanted === key) this.applySky();
+    } catch (e) {
+      this.skyFailed = true;
+      this.modelFailures.push(`golden-age/painted-skies: ${e instanceof Error ? e.message : String(e)}`);
+      if (this.skyDome) this.skyDome.visible = false;
+      this.sky.visible = true;
+    }
+  }
+
+  /**
+   * The painted far land on a ring round the city: palms, irrigated fields and desert hills fading into the
+   * distance. The strip's alpha is open above its horizon, so the band samples only the painting's lower part —
+   * the terrain — and the sky dome shows through over it. Unlit and unfogged, as the painting carries its own
+   * atmospheric distance; without the file nothing is added and nothing complains beyond the one request.
+   */
+  private async loadFarLand(): Promise<void> {
+    try {
+      const t = await new THREE.TextureLoader().loadAsync(modelUrl("golden-age/far-land-palms-and-fields-2172x724.webp"));
+      t.colorSpace = THREE.SRGBColorSpace;
+      // The strip is not seamless as delivered, so its edges are mirrored rather than repeated.
+      t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping;
+      // Only the painting's lower two fifths — the terrain and the haze of its horizon — is mapped on the band;
+      // above it the image is transparent and the sky dome answers.
+      t.repeat.set(2, 0.42);
+      t.offset.set(0, 0);
+      t.minFilter = THREE.LinearMipmapLinearFilter;
+      t.magFilter = THREE.LinearFilter;
+      t.anisotropy = 4;
+      t.needsUpdate = true;
+      this.disposables.push(t);
+      // A ring at 620 m: clear of the board and the river, inside the camera's far plane. Its foot stands below
+      // the ground so no gap shows between the city's edge and the hills.
+      const R = 620;
+      const H = 210;
+      const g = new THREE.CylinderGeometry(R, R, H, 64, 1, true);
+      const m = new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, side: THREE.BackSide, fog: false, toneMapped: true });
+      const ring = new THREE.Mesh(g, m);
+      ring.position.set(0, H / 2 - 30, -132);
+      ring.frustumCulled = false;
+      this.scene.add(ring);
+      this.farLand = ring;
+      this.disposables.push(g, m);
+    } catch (e) {
+      this.modelFailures.push(`golden-age/far-land: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  }
+
+  /**
+   * The district's painted surfaces. Each kind's file replaces its generated map at the same world scale — the
+   * texture repeats every tileMeters metres and mirrors at its edges, so the paintings have no seam. The two
+   * glazes dress domes and trims only; the three waters tint the canal and river colour nodes. The files are
+   * media beside the models like the skies; without them the generated surfaces stand and nothing complains
+   * beyond the requests themselves.
+   */
+  private async loadSurfaces(): Promise<void> {
+    if (!MODELS_AVAILABLE) return;
+    // kind → [file, tileMeters]; the tile metres are the generated textures' own, so painted and made surfaces
+    // cover the same ground. The glazes keep to domes and trims: glaze is the dome shells, startile the trims.
+    const SURFACES: Array<[TextureKind, string, number]> = [
+      ["plaster", "surface-plaster-1254x1254.webp", 4],
+      ["brick", "surface-brick-1254x1254.webp", 1.5],
+      ["ashlar", "surface-ashlar-1254x1254.webp", 2.4],
+      ["paving", "surface-paving-1254x1254.webp", 4],
+      ["earth", "surface-earth-1254x1254.webp", 6],
+      ["field", "surface-field-1254x1254.webp", 12],
+      ["grass", "surface-grass-1254x1254.webp", 8],
+      ["glaze", "surface-turquoise-glaze-1254x1254.webp", 2],
+      ["startile", "surface-cobalt-glaze-1254x1254.webp", 3.2],
+    ];
+    const WATERS = { river: "surface-river-water-1254x1254.webp", canal: "surface-canal-water-1254x1254.webp", silt: "surface-silted-canal-water-1254x1254.webp" } as const;
+    const load = async (file: string, tile: number): Promise<THREE.Texture> => {
+      const t = await new THREE.TextureLoader().loadAsync(modelUrl(`golden-age/${file}`));
+      t.colorSpace = THREE.SRGBColorSpace;
+      t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping;
+      t.repeat.set(1 / tile, 1 / tile);
+      t.minFilter = THREE.LinearMipmapLinearFilter;
+      t.magFilter = THREE.LinearFilter;
+      t.anisotropy = 8;
+      t.generateMipmaps = true;
+      t.needsUpdate = true;
+      this.disposables.push(t);
+      return t;
+    };
+    const results = await Promise.allSettled([...SURFACES.map(([k, f, t]) => load(f, t).then((tex) => [k, tex] as const)), ...Object.entries(WATERS).map(([k, f]) => load(f, 1).then((tex) => [k, tex] as const))]);
+    const had = new Map<string, THREE.Texture>();
+    const failures: string[] = [];
+    for (const r of results) {
+      if (r.status === "fulfilled") had.set(r.value[0], r.value[1]);
+      else failures.push(r.reason instanceof Error ? r.reason.message : String(r.reason));
+    }
+    if (failures.length) this.modelFailures.push(`golden-age/surfaces: ${failures.length} file(s) did not arrive`);
+    // The made surfaces keep their ground wherever a painting did not.
+    const painted = new Map<TextureKind, THREE.Texture>();
+    for (const [kind] of SURFACES) {
+      const tex = had.get(kind);
+      if (tex) painted.set(kind, tex);
+    }
+    for (const spec of MATERIALS) {
+      const tex = spec.texture ? painted.get(spec.texture) : undefined;
+      const m = this.materials.get(spec.id) as THREE.MeshStandardMaterial | undefined;
+      if (tex && m && "map" in m) {
+        m.map = tex;
+        m.needsUpdate = true;
+      }
+    }
+    const paint = { river: had.get("river"), canal: had.get("canal"), silt: had.get("silt") };
+    for (const repaint of this.waterRepaint.values()) repaint(paint);
   }
 
   /** Light, sky and haze for a season of the year. */
@@ -446,6 +653,7 @@ export class BoardRenderer {
     fog.color = color(atm.fogColor);
     fog.density = atm.fogDensity;
     this.sky.geometry = this.skies[soy] ?? this.skies[0]!;
+    this.applySky();
     for (const id of ["litwindow", "lantern"] as const) {
       const m = this.materials.get(id) as THREE.MeshStandardMaterial | undefined;
       if (m) m.emissiveIntensity = atm.emissive * 3.2;
@@ -515,6 +723,46 @@ export class BoardRenderer {
       } catch (e) {
         this.modelFailures.push(`golden-age/${type}: ${e instanceof Error ? e.message : String(e)}`);
       }
+    }
+  }
+
+  /**
+   * Fetches Granada's authored animals one file at a time — the ox that pulls the carts, the donkey at grass and
+   * the camel beside it, drawn to the side-view references. Each arrives fitted to the frame its code-made shape
+   * occupies, so the instances already placed stand it correctly; a file that cannot be fetched is named in
+   * modelFailures and the code-made shape stays.
+   */
+  private async loadAuthoredAnimals(): Promise<void> {
+    if (!MODELS_AVAILABLE) return;
+    const swap = (mesh: THREE.InstancedMesh, data: Parameters<typeof geometryOf>[0]) => {
+      const g = geometryOf(data);
+      this.disposables.push(g);
+      mesh.geometry = g;
+    };
+    try {
+      const model = await loadModel("granada/animals/ox.gltf");
+      const ox = extractOx(model);
+      disposeModel(model);
+      swap(this.cartOx, fitAnimal(ox.body, cartOxMesh()));
+      swap(this.cartOxLegs, fitLeg(ox.leg, cartOxLegMesh()));
+    } catch (e) {
+      this.modelFailures.push(`granada/animals/ox: ${e instanceof Error ? e.message : String(e)}`);
+    }
+    try {
+      const model = await loadModel("granada/animals/donkey.gltf");
+      const donkey = extractGrazer(model, "donkey");
+      disposeModel(model);
+      swap(this.donkeys, fitAnimal(donkey, grazingDonkeyMesh()));
+    } catch (e) {
+      this.modelFailures.push(`granada/animals/donkey: ${e instanceof Error ? e.message : String(e)}`);
+    }
+    try {
+      const model = await loadModel("granada/animals/camel.gltf");
+      const camel = extractGrazer(model, "camel");
+      disposeModel(model);
+      swap(this.camels, fitAnimal(camel, grazingCamelMesh()));
+    } catch (e) {
+      this.modelFailures.push(`granada/animals/camel: ${e instanceof Error ? e.message : String(e)}`);
     }
   }
 
@@ -675,6 +923,13 @@ export class BoardRenderer {
       this.donkeys.count = Math.min(DONKEY_CAP, 3);
       this.donkeys.instanceMatrix.needsUpdate = true;
     }
+    if (!this.camelsPlaced) {
+      this.camelsPlaced = true;
+      const a = this.camels.instanceMatrix.array as Float32Array;
+      camelSpots(this.options.seed).forEach(([x, y, z, yaw], i) => instanceMatrix(a, i * 16, x, y, z, yaw, 1, 1, 1));
+      this.camels.count = Math.min(CAMEL_CAP, camelSpots(this.options.seed).length);
+      this.camels.instanceMatrix.needsUpdate = true;
+    }
     // A lamp burns over every market stall: neither game has nightfall, so they burn at all hours and read
     // strongest in the dim seasons, as a bazaar's lamps do under the awnings in the afternoon.
     const la = this.lamps.instanceMatrix.array as Float32Array;
@@ -737,6 +992,7 @@ export class BoardRenderer {
     this.camera.position.set(x, y, z);
     this.camera.lookAt(pose.tx, 0, pose.tz);
     this.sky.position.copy(this.camera.position);
+    if (this.skyDome) this.skyDome.position.copy(this.camera.position);
   }
 
   /** The ground point under a place in the window (CSS pixels), or null above the horizon. */
@@ -888,7 +1144,7 @@ export class BoardRenderer {
    * aggregates one plot's chunks: `boundingBox` covers every chunk and prop, `baseHeight` is the lowest
    * vertex of the non-ground materials (earth, paving, grass, canal and river water are the ground itself).
    */
-  debug(): { plots: Array<{ name: string; type: string | null; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; meshBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; grounded: boolean; groundY: number; groundMin: number; props: PropInstance[] }>; shadows: { enabled: boolean; mapSize: [number, number] | null } } | null {
+  debug(): { plots: Array<{ name: string; type: string | null; position: [number, number, number]; boundingBox: { min: [number, number, number]; max: [number, number, number] }; meshBox: { min: [number, number, number]; max: [number, number, number] }; baseHeight: number; grounded: boolean; groundY: number; groundMin: number; props: PropInstance[] }>; shadows: { enabled: boolean; mapSize: [number, number] | null }; backdrop: { skyDome: boolean; skyPainted: boolean; wanted: string | null; farLand: { visible: boolean; inScene: boolean; children: number } | null }; animals: Array<{ name: string; x: number; y: number; depth: number; onScreen: boolean; px: number; py: number; pz: number }> } | null {
     const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
     if (!isLocal || !new URLSearchParams(location.search).has("debug")) return null;
     const GROUND = new Set<SceneMaterialId>(["earth", "paving", "grass", "canalwater", "water"]);
@@ -950,7 +1206,17 @@ export class BoardRenderer {
       const boxMax = max[0] === -Infinity ? ([cx, 0, cz] as [number, number, number]) : max;
       plots.push({ name: `plot-${p}`, type: g.type ?? null, position: [cx, 0, cz], boundingBox: { min: boxMin, max: boxMax }, meshBox: empty ? { min: [cx, 0, cz], max: [cx, 0, cz] } : { min: mMin, max: mMax }, baseHeight: base === Infinity ? 0 : base, grounded, groundY: 0, groundMin: groundMin === Infinity ? 0 : groundMin, props: g.props });
     }
-    return { plots, shadows: { enabled: this.renderer.shadowMap.enabled, mapSize: [this.sun.shadow.mapSize.x, this.sun.shadow.mapSize.y] } };
+    const spots = (im: THREE.InstancedMesh, name: string) => {
+      const out: Array<{ name: string; x: number; y: number; depth: number; onScreen: boolean; px: number; py: number; pz: number }> = [];
+      const a = im.instanceMatrix.array as Float32Array;
+      for (let i = 0; i < im.count; i++) {
+        const [sx, sy, depth] = viewPoint(this.pose, a[i * 16 + 12]!, a[i * 16 + 13]!, a[i * 16 + 14]!, this.aspect);
+        out.push({ name: `${name}-${i}`, x: sx, y: sy, depth, onScreen: Math.abs(sx) < 1 && Math.abs(sy) < 1 && depth > 0, px: a[i * 16 + 12]!, py: a[i * 16 + 13]!, pz: a[i * 16 + 14]! });
+      }
+      return out;
+    };
+    const animals = [...spots(this.donkeys, "donkey"), ...spots(this.camels, "camel"), ...spots(this.cartOx, "ox")];
+    return { plots, shadows: { enabled: this.renderer.shadowMap.enabled, mapSize: [this.sun.shadow.mapSize.x, this.sun.shadow.mapSize.y] }, backdrop: { skyDome: this.skyDome?.visible ?? false, skyPainted: this.skyDome ? !this.sky.visible : false, wanted: this.skyWanted, farLand: this.farLand ? { visible: this.farLand.visible, inScene: this.scene.children.includes(this.farLand), children: this.scene.children.length } : null }, animals };
   }
 
   dispose(): void {

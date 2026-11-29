@@ -1,6 +1,6 @@
 # Atlas — The Historical World Challenge: state of the game
 
-_25 November 2026. Release status: **prototype** (specification scale: planned / prototype / alpha / candidate / validated / released). GDD: [`../spec-v2/games/atlas.md`](../spec-v2/games/atlas.md). Code: `gaming/games/atlas/`. Not on the site._
+_25 November 2026. Release status: **released** on 28 November 2026, on the founder's decision, as the daily location game on desktop only; the image rounds are not in it (evidence: [../evidence/atlas/release-2026-11-28.md](../evidence/atlas/release-2026-11-28.md)). GDD: [`../spec-v2/games/atlas.md`](../spec-v2/games/atlas.md). Code: `gaming/games/atlas/`. On the museum's games page._
 
 ## What exists
 
