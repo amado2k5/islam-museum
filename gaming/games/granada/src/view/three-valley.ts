@@ -53,6 +53,7 @@ const CANDIDATE_C: Record<Exclude<Art, "a">, Record<string, string>> = {
 const HILL_PIECES = ["wall", "tower", "gate", "scaffold", "crane", "palace", "estate"];
 /** The farm and industry kit's buildings; its wheel is turned by the view, not stood in bulk. */
 const WORKS_PIECES = ["granary", "threshing-floor", "oil-press", "irrigation-noria", "watermill", "pottery-kiln", "silk-workshop", "warehouse", "carpenter-yard", "beehives"];
+const CULTURE_PIECES = ["town-mosque", "madrasa", "bathhouse", "library", "market-hall", "garden-with-pool", "fountain-court", "orange-court", "pavilion", "terraced-garden"];
 import { BOUNDS, BRIDGE, MOSQUE, RIVER_HALF, riverZ } from "./valley";
 import { prayerTimes, sunAt, towardMosque, type Prayer } from "../sim/sky-clock";
 import { CHANNELS, ESTATE, FIELDS, GRANARY, HOUSE_LOTS, KIT_HOUSES, MARKET, PLOT_GRID, POOL, STORE, VILLAGE, broadTree, buildLand, buildRange, buildRiver, buildScenery, channelWater, cropSpots, cypressTree, fieldAt, fieldGround, heightAt, oliveTree, orchardTree, placedBuilding, plotTable, poolWater, poplarTree, surfaceMask, vegetablePlant, wheatTuft, type Chunk , type KitPlacement } from "./valley";
@@ -633,7 +634,8 @@ export class ValleyRenderer {
     const town = townData?.pieces ?? null;
     const hill = town !== null && HILL_PIECES.every((name) => town.has(name));
     const works = town !== null && WORKS_PIECES.every((name) => town.has(name));
-    const scenery = buildScenery(seed, { authoredTown: town !== null, authoredHill: hill, authoredWorks: works });
+    const culture = town !== null && CULTURE_PIECES.every((name) => town.has(name));
+    const scenery = buildScenery(seed, { authoredTown: town !== null, authoredHill: hill, authoredWorks: works, authoredCulture: culture });
     addChunks(scenery.chunks);
     this.meadowStone = addChunks(scenery.meadowChannel);
     this.houses = scenery.houses.map((h) => addChunks(h));
@@ -1257,6 +1259,22 @@ export class ValleyRenderer {
         }
       } catch (e) {
         this.modelFailures.push(`granada/catalogue-works: ${e instanceof Error ? e.message : String(e)}`);
+      }
+      // The culture kit: the town mosque, madrasa, bathhouse and library, the market hall and the gardens. Its
+      // town-mosque takes the place of the mosque the valley makes of boxes only when the whole file has arrived.
+      try {
+        const culture = await loadModel("granada/ns/catalogue-culture.gltf");
+        take(culture);
+        this.models.push("granada/catalogue-culture");
+        try {
+          const cultureLod1 = await loadModel("granada/ns/catalogue-culture-lod1.gltf");
+          take(cultureLod1, lod1Pieces);
+          this.models.push("granada/catalogue-culture-lod1");
+        } catch (e) {
+          this.modelFailures.push(`granada/catalogue-culture-lod1: ${e instanceof Error ? e.message : String(e)}`);
+        }
+      } catch (e) {
+        this.modelFailures.push(`granada/catalogue-culture: ${e instanceof Error ? e.message : String(e)}`);
       }
       return { pieces, lod1Pieces };
     } catch (e) {

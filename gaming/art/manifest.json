@@ -758,7 +758,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
+     "sha256": "5fd41201c6d99f6e5a0911867a7345225bc458856f36c20e867b2c7384206ceb"
     }
    ],
    "objects": [
@@ -994,7 +994,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
+     "sha256": "5fd41201c6d99f6e5a0911867a7345225bc458856f36c20e867b2c7384206ceb"
     }
    ],
    "objects": [
@@ -1186,7 +1186,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
+     "sha256": "5fd41201c6d99f6e5a0911867a7345225bc458856f36c20e867b2c7384206ceb"
     }
    ],
    "objects": [
@@ -1640,7 +1640,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
+     "sha256": "5fd41201c6d99f6e5a0911867a7345225bc458856f36c20e867b2c7384206ceb"
     }
    ],
    "objects": [
@@ -1708,12 +1708,12 @@
     "plaster_warm"
    ],
    "triangles": 5668,
-   "bytes": 7692429,
+   "bytes": 7679293,
    "files": [
     {
      "path": "granada/ns/catalogue-castle-lod1.gltf",
-     "bytes": 48017,
-     "sha256": "cf6d78a372370a13da11bd81335eb2118e11d3541d2fe5de540cc458c89972ce"
+     "bytes": 34881,
+     "sha256": "d44172291727a32c1431360a4e94a90a3aed56ad22f3dea3e330f6f25cd4524f"
     },
     {
      "path": "granada/ns/catalogue-castle-lod1.bin",
@@ -2195,7 +2195,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
+     "sha256": "5fd41201c6d99f6e5a0911867a7345225bc458856f36c20e867b2c7384206ceb"
     }
    ],
    "objects": [
@@ -2280,12 +2280,12 @@
     "cobble"
    ],
    "triangles": 4110,
-   "bytes": 7538288,
+   "bytes": 7523707,
    "files": [
     {
      "path": "granada/ns/catalogue-works-lod1.gltf",
-     "bytes": 53328,
-     "sha256": "860b2348336934be8046e22ff845e982bdc360e402c4616ed387583c3740b3e3"
+     "bytes": 38747,
+     "sha256": "230955fee2548d1ba56a81def0aa0a33fcec5f7fa72f8351a67ec4980d00e8d0"
     },
     {
      "path": "granada/ns/catalogue-works-lod1.bin",
@@ -2411,6 +2411,562 @@
      "path": "granada/2/textures/cobble_orm.jpg",
      "bytes": 299550,
      "sha256": "0f1385347145847e7ae1fe44720e34a107e8eeb8d8b5c601d6345ba3b96bd43c"
+    }
+   ]
+  },
+  {
+   "id": "granada/catalogue-culture",
+   "game": "granada",
+   "title": "The culture kit: town mosque, madrasa, bathhouse, library, market hall, garden with pool, fountain court, orange court, pavilion, terraced garden",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: photographs given to the public domain by Poly Haven, named in art/sources.json, where this machine had them; painted by the scripts where it did not",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own; the photographed surfaces stay public domain (CC0)",
+   "surfaces": [
+    "white_stucco_02",
+    "clay_roof_tiles_02",
+    "rustic_stone_wall_02",
+    "weathered_brown_planks",
+    "cobblestone_floor_04"
+   ],
+   "kit": {
+    "town-mosque": {
+     "footprint": [
+      19.0,
+      25.0,
+      24.0
+     ],
+     "triangles": 2588
+    },
+    "madrasa": {
+     "footprint": [
+      20.8,
+      18.8,
+      9.4
+     ],
+     "triangles": 1804
+    },
+    "bathhouse": {
+     "footprint": [
+      13.8,
+      9.8,
+      8.0
+     ],
+     "triangles": 796
+    },
+    "library": {
+     "footprint": [
+      12.6,
+      9.6,
+      8.5
+     ],
+     "triangles": 784
+    },
+    "market-hall": {
+     "footprint": [
+      14.5,
+      8.4,
+      4.8
+     ],
+     "triangles": 1000
+    },
+    "garden-with-pool": {
+     "footprint": [
+      23.2,
+      19.2,
+      6.8
+     ],
+     "triangles": 1300
+    },
+    "fountain-court": {
+     "footprint": [
+      18.0,
+      18.0,
+      5.6
+     ],
+     "triangles": 624
+    },
+    "orange-court": {
+     "footprint": [
+      19.2,
+      19.2,
+      4.6
+     ],
+     "triangles": 1304
+    },
+    "pavilion": {
+     "footprint": [
+      5.8,
+      5.8,
+      6.1
+     ],
+     "triangles": 380
+    },
+    "terraced-garden": {
+     "footprint": [
+      20.8,
+      17.6,
+      4.2
+     ],
+     "triangles": 1140
+    }
+   },
+   "sources": [
+    {
+     "path": "art/blender/common.py",
+     "sha256": "0b9a4ce8ee3efeefb246c78301170bf03256d20d63d575f93ae57bda473a9915"
+    },
+    {
+     "path": "art/blender/kit.py",
+     "sha256": "2f6e06dd53a3dc19d3bae51a394ac41daab84200065391fbbffa096e76f31496"
+    },
+    {
+     "path": "art/blender/granada_culture.py",
+     "sha256": "4df5bf232b43f0403617d7334dc27b3ad408bf5a739905665e121c0312415578"
+    }
+   ],
+   "objects": [
+    "bathhouse",
+    "fountain-court",
+    "garden-with-pool",
+    "library",
+    "madrasa",
+    "market-hall",
+    "orange-court",
+    "pavilion",
+    "terraced-garden",
+    "town-mosque"
+   ],
+   "placed": {
+    "bathhouse": [
+     0,
+     0,
+     0
+    ],
+    "fountain-court": [
+     0,
+     0,
+     0
+    ],
+    "garden-with-pool": [
+     0,
+     0,
+     0
+    ],
+    "library": [
+     0,
+     0,
+     0
+    ],
+    "madrasa": [
+     0,
+     0,
+     0
+    ],
+    "market-hall": [
+     0,
+     0,
+     0
+    ],
+    "orange-court": [
+     0,
+     0,
+     0
+    ],
+    "pavilion": [
+     0,
+     0,
+     0
+    ],
+    "terraced-garden": [
+     0,
+     0,
+     0
+    ],
+    "town-mosque": [
+     0,
+     0,
+     0
+    ]
+   },
+   "materials": [
+    "stone",
+    "plaster_red",
+    "dark",
+    "plaster",
+    "wood",
+    "cobble",
+    "water",
+    "leaf",
+    "plaster_warm",
+    "rooftile",
+    "earth"
+   ],
+   "triangles": 11720,
+   "bytes": 8310242,
+   "files": [
+    {
+     "path": "granada/ns/catalogue-culture.gltf",
+     "bytes": 53638,
+     "sha256": "f1739a5ef173b1bbee1c4c541273ade1636a38a497f8409c59da473fe46b000a"
+    },
+    {
+     "path": "granada/ns/catalogue-culture.bin",
+     "bytes": 1194480,
+     "sha256": "b7cebfcd8633382387b16b645d4506e6a667770935446a6beed0a793437e249a"
+    },
+    {
+     "path": "granada/2/textures/stone_normal.jpg",
+     "bytes": 488747,
+     "sha256": "9f224159e3a5d3365635742e00efbe5db6c351a2b6941664dcdc6234f3b80fd7"
+    },
+    {
+     "path": "granada/2/textures/stone_base.jpg",
+     "bytes": 294472,
+     "sha256": "fd7c3ed9873471f4c25a823d3ca10568ce7bf246372b8a71765c039b3ca5b2e0"
+    },
+    {
+     "path": "granada/2/textures/stone_orm.jpg",
+     "bytes": 173326,
+     "sha256": "4b09ea633d3b0ee78ae63b1f453d18538b98cd92683121290f6061328ae5f899"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_base.jpg",
+     "bytes": 211514,
+     "sha256": "b5d7eb315e6e71db1e8e0657c9d2c55aac107011aea1dcbafd9fbb955ea2493c"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/plaster_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_base.jpg",
+     "bytes": 276340,
+     "sha256": "caf8c028b10335a04eadb5bdadaac2ef633968d01e275b5db7f61a233401f2cf"
+    },
+    {
+     "path": "granada/2/textures/plaster_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/wood_normal.jpg",
+     "bytes": 179091,
+     "sha256": "6ac9e49ad25245642fc98ccf97df5dc92f4838497d7af548b7e46b24fbccfeac"
+    },
+    {
+     "path": "granada/2/textures/wood_base.jpg",
+     "bytes": 275317,
+     "sha256": "f16f1bd4917b4feeb1cb4d83a33e150a328a2d350cfcc07df598c173489a88ef"
+    },
+    {
+     "path": "granada/2/textures/wood_orm.jpg",
+     "bytes": 267353,
+     "sha256": "f9cdb4ca17b3eb3872e439b735dabd25adad4d5eb63157262d551668f901b5c9"
+    },
+    {
+     "path": "granada/2/textures/cobble_normal.jpg",
+     "bytes": 373781,
+     "sha256": "171ee02cd9675e968278220eb0f88e568f5a34c1d364de42552061728d936822"
+    },
+    {
+     "path": "granada/2/textures/cobble_base.jpg",
+     "bytes": 359909,
+     "sha256": "d02c50cd27ed78794172bb6f1ecb8566e5e22bd8d2818006ab6eea48e01f38b4"
+    },
+    {
+     "path": "granada/2/textures/cobble_orm.jpg",
+     "bytes": 299550,
+     "sha256": "0f1385347145847e7ae1fe44720e34a107e8eeb8d8b5c601d6345ba3b96bd43c"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_base.jpg",
+     "bytes": 251880,
+     "sha256": "681fc37ac4f7bb14d02724a7c89b929cc046f5794aa05519a7d73fbc8f8d073c"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/rooftile_normal.jpg",
+     "bytes": 362450,
+     "sha256": "a0985208d3db004d7544ef066014ef6b29815aa55e98d18db1c9f2c1ff1eae8f"
+    },
+    {
+     "path": "granada/2/textures/rooftile_base.jpg",
+     "bytes": 328786,
+     "sha256": "89636d288f5638b36166ad2fe462647c3f30aac0f8b4c9f2368ca120fc224f72"
+    },
+    {
+     "path": "granada/2/textures/rooftile_orm.jpg",
+     "bytes": 82064,
+     "sha256": "3608035f17a4564866003efe9619886c4a4ff7a53e88e16ba2718ad92476a8b5"
+    },
+    {
+     "path": "granada/2/textures/earth_normal.jpg",
+     "bytes": 846968,
+     "sha256": "3ee29d1ca495c76828c014a66c13a9ec05f0bd665da3c7b1f7be3ed946751eac"
+    },
+    {
+     "path": "granada/2/textures/earth_base.jpg",
+     "bytes": 58651,
+     "sha256": "fec790700f42c06f61954f9618e9873568a8e6c1df20a1d6421886bdf2ef8fa4"
+    },
+    {
+     "path": "granada/2/textures/earth_orm.jpg",
+     "bytes": 107745,
+     "sha256": "b9aa37ef7f7107651e948df3c1289720ea5570a42a61fd7929c36746020654db"
+    }
+   ]
+  },
+  {
+   "id": "granada/catalogue-culture-lod1",
+   "game": "granada",
+   "title": "The culture kit, lighter for the distance",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: photographs given to the public domain by Poly Haven, named in art/sources.json, where this machine had them; painted by the scripts where it did not",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own; the photographed surfaces stay public domain (CC0)",
+   "surfaces": [
+    "white_stucco_02",
+    "clay_roof_tiles_02",
+    "rustic_stone_wall_02",
+    "weathered_brown_planks",
+    "cobblestone_floor_04"
+   ],
+   "sources": [
+    {
+     "path": "art/blender/granada_culture.py",
+     "sha256": "4df5bf232b43f0403617d7334dc27b3ad408bf5a739905665e121c0312415578"
+    },
+    {
+     "path": "art/blender/granada_lods.py",
+     "sha256": "5fd41201c6d99f6e5a0911867a7345225bc458856f36c20e867b2c7384206ceb"
+    }
+   ],
+   "objects": [
+    "bathhouse",
+    "fountain-court",
+    "garden-with-pool",
+    "library",
+    "madrasa",
+    "market-hall",
+    "orange-court",
+    "pavilion",
+    "terraced-garden",
+    "town-mosque"
+   ],
+   "placed": {
+    "bathhouse": [
+     0,
+     0,
+     0
+    ],
+    "fountain-court": [
+     0,
+     0,
+     0
+    ],
+    "garden-with-pool": [
+     0,
+     0,
+     0
+    ],
+    "library": [
+     0,
+     0,
+     0
+    ],
+    "madrasa": [
+     0,
+     0,
+     0
+    ],
+    "market-hall": [
+     0,
+     0,
+     0
+    ],
+    "orange-court": [
+     0,
+     0,
+     0
+    ],
+    "pavilion": [
+     0,
+     0,
+     0
+    ],
+    "terraced-garden": [
+     0,
+     0,
+     0
+    ],
+    "town-mosque": [
+     0,
+     0,
+     0
+    ]
+   },
+   "materials": [
+    "stone",
+    "plaster_red",
+    "dark",
+    "plaster",
+    "wood",
+    "cobble",
+    "water",
+    "leaf",
+    "plaster_warm",
+    "rooftile",
+    "earth"
+   ],
+   "triangles": 5860,
+   "bytes": 7708198,
+   "files": [
+    {
+     "path": "granada/ns/catalogue-culture-lod1.gltf",
+     "bytes": 53414,
+     "sha256": "c7e37a2b7d733ebc053be91941d5fae642e589d6abcf3b32c65fc15d547c1512"
+    },
+    {
+     "path": "granada/ns/catalogue-culture-lod1.bin",
+     "bytes": 592660,
+     "sha256": "44948ff9db334c0940b9308644ad7b3793fc65c4ce5bd0203e7873593eeec8b2"
+    },
+    {
+     "path": "granada/2/textures/stone_normal.jpg",
+     "bytes": 488747,
+     "sha256": "9f224159e3a5d3365635742e00efbe5db6c351a2b6941664dcdc6234f3b80fd7"
+    },
+    {
+     "path": "granada/2/textures/stone_base.jpg",
+     "bytes": 294472,
+     "sha256": "fd7c3ed9873471f4c25a823d3ca10568ce7bf246372b8a71765c039b3ca5b2e0"
+    },
+    {
+     "path": "granada/2/textures/stone_orm.jpg",
+     "bytes": 173326,
+     "sha256": "4b09ea633d3b0ee78ae63b1f453d18538b98cd92683121290f6061328ae5f899"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_base.jpg",
+     "bytes": 211514,
+     "sha256": "b5d7eb315e6e71db1e8e0657c9d2c55aac107011aea1dcbafd9fbb955ea2493c"
+    },
+    {
+     "path": "granada/2/textures/plaster_red_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/plaster_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_base.jpg",
+     "bytes": 276340,
+     "sha256": "caf8c028b10335a04eadb5bdadaac2ef633968d01e275b5db7f61a233401f2cf"
+    },
+    {
+     "path": "granada/2/textures/plaster_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/wood_normal.jpg",
+     "bytes": 179091,
+     "sha256": "6ac9e49ad25245642fc98ccf97df5dc92f4838497d7af548b7e46b24fbccfeac"
+    },
+    {
+     "path": "granada/2/textures/wood_base.jpg",
+     "bytes": 275317,
+     "sha256": "f16f1bd4917b4feeb1cb4d83a33e150a328a2d350cfcc07df598c173489a88ef"
+    },
+    {
+     "path": "granada/2/textures/wood_orm.jpg",
+     "bytes": 267353,
+     "sha256": "f9cdb4ca17b3eb3872e439b735dabd25adad4d5eb63157262d551668f901b5c9"
+    },
+    {
+     "path": "granada/2/textures/cobble_normal.jpg",
+     "bytes": 373781,
+     "sha256": "171ee02cd9675e968278220eb0f88e568f5a34c1d364de42552061728d936822"
+    },
+    {
+     "path": "granada/2/textures/cobble_base.jpg",
+     "bytes": 359909,
+     "sha256": "d02c50cd27ed78794172bb6f1ecb8566e5e22bd8d2818006ab6eea48e01f38b4"
+    },
+    {
+     "path": "granada/2/textures/cobble_orm.jpg",
+     "bytes": 299550,
+     "sha256": "0f1385347145847e7ae1fe44720e34a107e8eeb8d8b5c601d6345ba3b96bd43c"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_normal.jpg",
+     "bytes": 505220,
+     "sha256": "70bb045b71c60430756bd0d4842b15128725eedea0958be8d0771c6ae3745672"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_base.jpg",
+     "bytes": 251880,
+     "sha256": "681fc37ac4f7bb14d02724a7c89b929cc046f5794aa05519a7d73fbc8f8d073c"
+    },
+    {
+     "path": "granada/2/textures/plaster_warm_orm.jpg",
+     "bytes": 102840,
+     "sha256": "358a637f65eb2cb46b972d66e77634fe933569295cb48e0163b3849e93ff9884"
+    },
+    {
+     "path": "granada/2/textures/rooftile_normal.jpg",
+     "bytes": 362450,
+     "sha256": "a0985208d3db004d7544ef066014ef6b29815aa55e98d18db1c9f2c1ff1eae8f"
+    },
+    {
+     "path": "granada/2/textures/rooftile_base.jpg",
+     "bytes": 328786,
+     "sha256": "89636d288f5638b36166ad2fe462647c3f30aac0f8b4c9f2368ca120fc224f72"
+    },
+    {
+     "path": "granada/2/textures/rooftile_orm.jpg",
+     "bytes": 82064,
+     "sha256": "3608035f17a4564866003efe9619886c4a4ff7a53e88e16ba2718ad92476a8b5"
+    },
+    {
+     "path": "granada/2/textures/earth_normal.jpg",
+     "bytes": 846968,
+     "sha256": "3ee29d1ca495c76828c014a66c13a9ec05f0bd665da3c7b1f7be3ed946751eac"
+    },
+    {
+     "path": "granada/2/textures/earth_base.jpg",
+     "bytes": 58651,
+     "sha256": "fec790700f42c06f61954f9618e9873568a8e6c1df20a1d6421886bdf2ef8fa4"
+    },
+    {
+     "path": "granada/2/textures/earth_orm.jpg",
+     "bytes": 107745,
+     "sha256": "b9aa37ef7f7107651e948df3c1289720ea5570a42a61fd7929c36746020654db"
     }
    ]
   },
@@ -2587,7 +3143,7 @@
     },
     {
      "path": "art/blender/granada_lods.py",
-     "sha256": "18506e4192be1cedeb07b1f22b8f61100f61230607c755f3d87f0477784fabcf"
+     "sha256": "5fd41201c6d99f6e5a0911867a7345225bc458856f36c20e867b2c7384206ceb"
     }
    ],
    "objects": [
@@ -5513,6 +6069,96 @@
      "path": "fonts/thread-urdu.woff2",
      "bytes": 17064,
      "sha256": "95203eb4eaf6f43cb2d66103bf460ea497cebc63a2c5f22638a833b4de455020"
+    }
+   ]
+  },
+  {
+   "id": "hudhud/cast/storykeeper-a",
+   "game": "hudhud",
+   "title": "Storykeeper A: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/storykeeper-a/*). Normalised and packed on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/hudhud/cast.py",
+     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
+    },
+    {
+     "path": "art/hudhud/pack.ts",
+     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 2044421,
+   "files": [
+    {
+     "path": "hudhud/cast/storykeeper-a.webp",
+     "bytes": 2000496,
+     "sha256": "10533e53ec3925fff7af3a091e5eb378887f43c190b281e948157d5d8da23579"
+    },
+    {
+     "path": "hudhud/cast/storykeeper-a.json",
+     "bytes": 13102,
+     "sha256": "bc688442cb9b6ffaa2880b9c1ce99c8629018a5b1584d51279874e09d63d14e4"
+    },
+    {
+     "path": "hudhud/cast/storykeeper-a.manifest.json",
+     "bytes": 30107,
+     "sha256": "bbd7bca93ee945305788a77ba5f3827e68375a195bdc9b7e93fd7a556876e12e"
+    },
+    {
+     "path": "hudhud/cast/storykeeper-a.feet.json",
+     "bytes": 716,
+     "sha256": "ec580bf8848c8a55aed22877d4307d02bfbad0edfe0f5e547ab88a51772f77a7"
+    }
+   ]
+  },
+  {
+   "id": "hudhud/cast/storykeeper-b",
+   "game": "hudhud",
+   "title": "Storykeeper B: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/storykeeper-b/*). Normalised and packed on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/hudhud/cast.py",
+     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
+    },
+    {
+     "path": "art/hudhud/pack.ts",
+     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 1991096,
+   "files": [
+    {
+     "path": "hudhud/cast/storykeeper-b.webp",
+     "bytes": 1947178,
+     "sha256": "f601876b3a604a4571ff620f454a306e823b1a59ced8b3bc2d93d323a5345967"
+    },
+    {
+     "path": "hudhud/cast/storykeeper-b.json",
+     "bytes": 13101,
+     "sha256": "b2aefcdecc74b2210ab6c0c55af390a9b13f71087db246ae040129ac13a2ab05"
+    },
+    {
+     "path": "hudhud/cast/storykeeper-b.manifest.json",
+     "bytes": 30102,
+     "sha256": "c1754a1f5ef91e6e379dbbf0f9514ce48d38f867a6d6f7b01aefd7ee5504592b"
+    },
+    {
+     "path": "hudhud/cast/storykeeper-b.feet.json",
+     "bytes": 715,
+     "sha256": "0562235b4bcd44eab0f99e39b5c1ca75efbce131eab8f3e00db52d3f519ef05c"
     }
    ]
   }
