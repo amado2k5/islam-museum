@@ -1,0 +1,50 @@
+{
+  "terrain": {
+    "checked": 10,
+    "fails": [],
+    "tolerance": 0.05,
+    "worstGap": 0,
+    "detail": []
+  },
+  "collisions": {
+    "checked": 45,
+    "overlaps": []
+  },
+  "duplicates": [],
+  "selection": [
+    {
+      "target": "store",
+      "ok": true
+    },
+    {
+      "target": "market",
+      "ok": true
+    },
+    {
+      "target": "fields (3/3 clicked, 0 off-screen of 3)",
+      "ok": true
+    }
+  ],
+  "shadows": {
+    "enabled": true,
+    "sunCasts": true,
+    "mapSize": [
+      4096,
+      4096
+    ]
+  },
+  "lod": {
+    "active": true,
+    "lod0Visible": 0,
+    "lod0Hidden": 228,
+    "lod1Visible": 227,
+    "lod1Hidden": 0
+  },
+  "buildings": 10,
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "out": "/Users/ahmedabdelaal/Documents/GitHub/islam-museum-devin-art/docs/gaming/evidence/granada/ns-palace-finish/before"
+}
