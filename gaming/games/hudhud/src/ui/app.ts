@@ -78,7 +78,7 @@ import { DEFAULT_PAD, PAD_ACTIONS, assignPad, type PadAction } from "../input/pa
 import { choicesOf, lineOf } from "../narrative/dialogue";
 import { ACTIONS, DEFAULT_KEYS, SAVE_KEY, assignKey, current, load, markPrologueSeen, recordQuest, store, type Action, type Journey, type Quality, type SaveFile, type Settings } from "../save/save";
 import { askToPersist, openStore, saveChannel } from "@im/platform/save/idb";
-import { emblemImage, useEmblem } from "@im/platform/emblem";
+import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
 import { openDurable, type Durable, type SaveStatus } from "../save/durable";
 import { apply, beam, goals, newScene, restore, snapshot, type Command, type Happened, type SceneState } from "../sim/scene";
 import type { SceneHost } from "../scenes/workshop";
@@ -190,7 +190,7 @@ async function main(): Promise<void> {
   const fullBtn = el("button", { type: "button", textContent: t("btn_full"), hidden: !canFull, onclick: () => void (document.fullscreenElement ? document.exitFullscreen() : app.requestFullscreen().catch(() => undefined)) });
   const musicBox = el("div", { class: "music-corner" });
   useEmblem("hudhud");
-  const bar = el("header", { class: "bar" }, el("h1", {}, emblemImage("hudhud"), t("title")), el("span", { class: "chip", textContent: t("working_title") }), el("span", { class: "chip chapter", textContent: t("chapter") }), el("span", { class: "grow" }), walkthroughLink("hudhud", lang), musicBox, atlasBtn, fullBtn, pauseBtn, settingsBtn);
+  const bar = el("header", { class: "bar" }, el("h1", {}, emblemImage("hudhud"), titleFont(el("span", { textContent: t("title") }), "hudhud", lang)), el("span", { class: "chip", textContent: t("working_title") }), el("span", { class: "chip chapter", textContent: t("chapter") }), el("span", { class: "grow" }), walkthroughLink("hudhud", lang), musicBox, atlasBtn, fullBtn, pauseBtn, settingsBtn);
   // In full screen the picture fills the height the title bar leaves. The bar wraps to two lines on a smaller screen,
   // so its real height is measured, not assumed: a fixed allowance cut the pad's buttons off the bottom on such Macs.
   const fitFull = (): void => app.style.setProperty("--hh-bar", `${Math.ceil(bar.getBoundingClientRect().height)}px`);

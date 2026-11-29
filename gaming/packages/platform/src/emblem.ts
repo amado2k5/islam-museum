@@ -47,3 +47,29 @@ export function emblemImage(game: string, className = "game-emblem"): HTMLImageE
   img.src = url(`${game}-128.webp`);
   return img;
 }
+
+/** The script a game's name is set in for a language, and so which of its title fonts it needs. */
+const SCRIPT: Record<string, "latin" | "arabic" | "urdu"> = { ar: "arabic", ur: "urdu" };
+const loadedFonts = new Map<string, Promise<boolean>>();
+
+/**
+ * Sets a game's name in its own title font (gaming/art/title-fonts.py: an OFL font cut to the letters of that name),
+ * once the font has loaded; until then, or without it, the name keeps the game's own font. Returns the element.
+ */
+export function titleFont<E extends HTMLElement>(element: E, game: string, lang: string): E {
+  if (!ON || typeof FontFace === "undefined") return element;
+  const script = SCRIPT[lang] ?? "latin";
+  const family = `im-title-${game}-${script}`;
+  let ready = loadedFonts.get(family);
+  if (!ready) {
+    const face = new FontFace(family, `url("${MEDIA.endsWith("/") ? MEDIA : `${MEDIA}/`}fonts/${game}-${script}.woff2") format("woff2")`, { display: "swap" });
+    ready = face.load().then((f) => (document.fonts.add(f), true), () => false);
+    loadedFonts.set(family, ready);
+  }
+  void ready.then((ok) => {
+    if (!ok) return;
+    element.style.fontFamily = `"${family}", ${getComputedStyle(element).fontFamily}`;
+    element.classList.add("has-title-font");
+  });
+  return element;
+}

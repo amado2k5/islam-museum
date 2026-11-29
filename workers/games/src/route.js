@@ -68,6 +68,18 @@ export function contentType(path) {
   return (dot >= 0 && CONTENT_TYPES[path.slice(dot).toLowerCase()]) || "application/octet-stream";
 }
 
+/** The museum's own sites, which may load the games' title fonts from this host (a font across origins needs it). */
+export const MUSEUM_ORIGINS = ["https://islam.museum", "https://uat.islam.museum"];
+/**
+ * The cross-origin headers for a media file: only the title fonts (media/models/fonts/) are shared, and only with the
+ * museum's own sites. Every font response says it varies with the asker, so a cache never hands one site's answer to
+ * another. Everything else gets nothing: the games' other media stay theirs.
+ */
+export function crossOrigin(path, origin) {
+  if (!path.startsWith(`${MEDIA_PATH}models/fonts/`)) return {};
+  return MUSEUM_ORIGINS.includes(origin) ? { "access-control-allow-origin": origin, vary: "Origin" } : { vary: "Origin" };
+}
+
 export const IMMUTABLE = "public, max-age=31536000, immutable";
 export const SHORT = "public, max-age=60";
 /** Files under assets/ carry the hash of their content in their name and never change; everything else is checked again within a minute. */

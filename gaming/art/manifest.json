@@ -4268,6 +4268,162 @@
      "sha256": "aa2fa5f3dc86e25acb3398876efece92cb7db5b89ba2b654fe5dd6744ec32b54"
     }
    ]
+  },
+  {
+   "id": "games/title-fonts",
+   "game": "all",
+   "title": "Each game's name in a font of its own character, cut down to the letters of that name in seven languages (WOFF2)",
+   "madeBy": "Fonts by their designers, from Google Fonts' repository (Cinzel, Cormorant Garamond, Baloo Bhaijaan 2, Reem Kufi, Amiri, Aref Ruqaa, Noto Nastaliq Urdu, Marcellus); cut down by art/title-fonts.py with fontTools on this machine",
+   "licence": "SIL Open Font License 1.1, each font's own; the licence texts are in art/font-licences/",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/title-fonts.py",
+     "sha256": "0a73306ee21229c46493c8755c0f3ac9fde4304b9c5cbc3b318e4e45a47bb7fe"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 282192,
+   "files": [
+    {
+     "path": "fonts/granada-latin.woff2",
+     "bytes": 3708,
+     "sha256": "3e3041f59e28918f0128ba5c1743a7f233c3d738f48891825e0f3344b6887f2a"
+    },
+    {
+     "path": "fonts/granada-arabic.woff2",
+     "bytes": 10368,
+     "sha256": "7fa0e1d3b599596c25b63df8b5a6abac1e805cd39994fdf68829d9541b2db648"
+    },
+    {
+     "path": "fonts/granada-urdu.woff2",
+     "bytes": 14640,
+     "sha256": "903054c6f71c54fc52883c45822add678714f5fbc4a0d5a56dd11ea155d70f8f"
+    },
+    {
+     "path": "fonts/golden-age-latin.woff2",
+     "bytes": 9544,
+     "sha256": "5d97cd79f6228d23a4538496d34d2675d72465d2aa3edb167d8a44da6b7a7dd9"
+    },
+    {
+     "path": "fonts/golden-age-arabic.woff2",
+     "bytes": 11120,
+     "sha256": "cde9fc02a1ee28465fafaa271427049ce650f0a3e0cdd26702b9c759e4354802"
+    },
+    {
+     "path": "fonts/golden-age-urdu.woff2",
+     "bytes": 18544,
+     "sha256": "99019017094d8dd93e930b479ffd0ddcb7bd8e2e1df4cd78aab17d96ade1a3e2"
+    },
+    {
+     "path": "fonts/hudhud-latin.woff2",
+     "bytes": 4988,
+     "sha256": "33344814cbd487f1449e07fb9032ed96a0554dd2cde0b9ce32648f7573516373"
+    },
+    {
+     "path": "fonts/hudhud-arabic.woff2",
+     "bytes": 5436,
+     "sha256": "c98c1ab7a3d1b4fe335d2ede0e2908537f8aaf18e4261458ba2cd46ef6904d04"
+    },
+    {
+     "path": "fonts/hudhud-urdu.woff2",
+     "bytes": 35536,
+     "sha256": "3e13d2419cffed4111c5f9495b27713265a75051310eab9d0b83df89efe5ca3f"
+    },
+    {
+     "path": "fonts/atlas-latin.woff2",
+     "bytes": 2008,
+     "sha256": "df47c8a5e595c58bdfb0f8ca2e32f0ca9073481221ea4e527eb81089481d641a"
+    },
+    {
+     "path": "fonts/atlas-arabic.woff2",
+     "bytes": 2140,
+     "sha256": "ff3676d3c7c8e2b9dfdb1410490b14c37d8136ed17d668a669a6ca7523985a4b"
+    },
+    {
+     "path": "fonts/atlas-urdu.woff2",
+     "bytes": 8064,
+     "sha256": "f0306708611df7dfddab1bf56fbdb4c15c5ab9b7e2ce799192ebc68282bda12e"
+    },
+    {
+     "path": "fonts/five-questions-latin.woff2",
+     "bytes": 4976,
+     "sha256": "3b67c4acb26c83e78705408fff5609988f57bba4cb1eecc08bdeee01e2b413c9"
+    },
+    {
+     "path": "fonts/five-questions-arabic.woff2",
+     "bytes": 3984,
+     "sha256": "57ec74ba42f52dc3d99cc6b30916f5550322135835cd04375a803732a86c920e"
+    },
+    {
+     "path": "fonts/five-questions-urdu.woff2",
+     "bytes": 15904,
+     "sha256": "2bc8c1bdf13eba5b4b4bb0391c2604f25c06ce3224e0a092537c077cdd4e25f0"
+    },
+    {
+     "path": "fonts/kalima-latin.woff2",
+     "bytes": 1684,
+     "sha256": "ea33fd8344f57cc3ec28ada718094d55fd9e4fc86f22926c314b7da6edd28daf"
+    },
+    {
+     "path": "fonts/kalima-arabic.woff2",
+     "bytes": 2688,
+     "sha256": "5e558bd9c6c0c919854e1fb20e13e684f0e412acefbcdde1ac770a4c9cb507e3"
+    },
+    {
+     "path": "fonts/kalima-urdu.woff2",
+     "bytes": 10476,
+     "sha256": "16c7f0b4a928739b6a93f1a8fcdef243b3eb16ca18b121915712b54b4634c32c"
+    },
+    {
+     "path": "fonts/lamp-latin.woff2",
+     "bytes": 12272,
+     "sha256": "9018e812b892e8ee9f0e5b95ee35032b116dca1c6e8d311d6bf1739de3221353"
+    },
+    {
+     "path": "fonts/lamp-arabic.woff2",
+     "bytes": 13284,
+     "sha256": "15db6f5d7b9464cd6ae39bade723b82a90ee05e1ebb3be78b534de531d1cd55b"
+    },
+    {
+     "path": "fonts/lamp-urdu.woff2",
+     "bytes": 29600,
+     "sha256": "28c601a48d717aa6ee9531b4a85a54b16d59631a3bc6925eed6d4796ae0dc2f5"
+    },
+    {
+     "path": "fonts/lantern-latin.woff2",
+     "bytes": 3752,
+     "sha256": "e4c0f8a9f72ce0a3a64a72b0df3b61d823051c1764d5e1735e7aca388cdd146a"
+    },
+    {
+     "path": "fonts/lantern-arabic.woff2",
+     "bytes": 2760,
+     "sha256": "0f7e02e50364d0e0d5bc82a972e5aad1ffbc77993b733f3304174a5148f1aee9"
+    },
+    {
+     "path": "fonts/lantern-urdu.woff2",
+     "bytes": 13824,
+     "sha256": "b3f6861f0cec93d8e771dfd192b1d93904d88c1da79cee5bf1a43836b733553f"
+    },
+    {
+     "path": "fonts/thread-latin.woff2",
+     "bytes": 13084,
+     "sha256": "6bce88071111ac2dd10c811b54d6b2c48d63849e7b37df3951d663c3c2fd2739"
+    },
+    {
+     "path": "fonts/thread-arabic.woff2",
+     "bytes": 10744,
+     "sha256": "7c4f369188983b276792c07d0daf0a1917b30e3fe9ca9e94e10e728fb9e43512"
+    },
+    {
+     "path": "fonts/thread-urdu.woff2",
+     "bytes": 17064,
+     "sha256": "95203eb4eaf6f43cb2d66103bf460ea497cebc63a2c5f22638a833b4de455020"
+    }
+   ]
   }
  ]
 }

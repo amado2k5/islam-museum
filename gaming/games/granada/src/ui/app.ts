@@ -27,7 +27,7 @@ import { startGamepad } from "@im/platform/gamepad";
 import { installKeymap, type Action } from "@im/platform/keymap";
 import { keymapPanel } from "@im/platform/keymap-panel";
 import { advice, carryOver, chainView, foodToSpare, seasonFigures, warnings, catalogueRows, decisionRows, effectRows, fieldCards, marketRows, tradeView, questRows, riverOfYear, skyAhead, stocks, workRows, yesterday, type FieldCard, type WorkRow } from "./model";
-import { emblemImage, useEmblem } from "@im/platform/emblem";
+import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
 
 type Strings = Record<Exclude<keyof typeof en, "_meta">, string>;
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"] as const;
@@ -383,7 +383,7 @@ async function main(): Promise<void> {
     const s = stocks(sc, state);
     const speedButton = (to: 0 | 1 | 2, key: string, glyph: Child) => h("button", { type: "button", class: `speed${speed === to ? " on" : ""}`, "aria-pressed": String(speed === to), title: t(key), "aria-label": t(key), onclick: () => setSpeed(to), id: `speed-${to}` }, glyph);
     bar.replaceChildren(
-      h("div", { class: "brand" }, art("ui/crest/palace-on-hill", "gr-crest"), h("h1", {}, t("title")), h("p", {}, `${state.year > 1 ? `${t("year_n", { n: state.year })} · ` : ""}${t(titleKey())} · `, h("span", { class: "tag" }, t("prototype")))),
+      h("div", { class: "brand" }, art("ui/crest/palace-on-hill", "gr-crest"), titleFont(h("h1", {}, t("title")), "granada", lang), h("p", {}, `${state.year > 1 ? `${t("year_n", { n: state.year })} · ` : ""}${t(titleKey())} · `, h("span", { class: "tag" }, t("prototype")))),
       h("div", { class: "when" }, h("strong", { id: "day-line" }, t("day_line", { season: t(`season_${s.season}`), day: s.dayOfSeason })), h("span", {}, t("days_left", { n: s.daysLeft }))),
       h(
         "div",

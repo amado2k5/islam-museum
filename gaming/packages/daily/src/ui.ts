@@ -4,7 +4,7 @@
 import { LANGS, RTL, type Lang } from "./pack";
 import { isDate } from "./seed";
 import { walkthroughLink } from "../../platform/src/walkthrough";
-import { emblemImage, useEmblem } from "../../platform/src/emblem";
+import { emblemImage, titleFont, useEmblem } from "../../platform/src/emblem";
 
 export const query = new URLSearchParams(location.search);
 export const lang: Lang = (LANGS as readonly string[]).includes(query.get("lang") ?? "") ? (query.get("lang") as Lang) : "en";
@@ -91,7 +91,7 @@ export function shell(o: { s: Strings; title: string; howto: string[]; prototype
   const help = el("details", { class: "howto" }, el("summary", {}, s.howto), el("ul", {}, ...o.howto.map((h) => el("li", {}, h))), el("p", { class: "small" }, s.free));
   const main = el("main", { id: "main", tabIndex: -1 });
   if (o.game) useEmblem(o.game);
-  app.replaceChildren(header, el("h1", {}, ...(o.game ? [emblemImage(o.game)] : []), o.title, ...(o.prototype ? [" ", el("span", { class: "chip proto" }, o.prototype)] : [])), ...walkthroughLine(o.game), help, main, live);
+  app.replaceChildren(header, el("h1", {}, ...(o.game ? [emblemImage(o.game), titleFont(el("span", { class: "game-name" }, o.title), o.game, lang)] : [o.title]), ...(o.prototype ? [" ", el("span", { class: "chip proto" }, o.prototype)] : [])), ...walkthroughLine(o.game), help, main, live);
   const skip = document.querySelector<HTMLAnchorElement>("a.skip");
   if (skip) skip.textContent = s.skip;
   return { main, say: (t) => { live.textContent = ""; setTimeout(() => (live.textContent = t), 30); } };
