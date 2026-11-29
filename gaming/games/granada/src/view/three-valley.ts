@@ -1149,6 +1149,7 @@ export class ValleyRenderer {
       const pieces = new Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>();
       const lod1Pieces = new Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>();
       const take = (model: THREE.Object3D, targetMap?: Map<string, Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }>>) => {
+        stripTangents(model);
         const map = targetMap ?? pieces;
         for (const node of model.children) {
           const parts: Array<{ geometry: THREE.BufferGeometry; material: THREE.Material }> = [];
@@ -1158,6 +1159,33 @@ export class ValleyRenderer {
           });
           if (parts.length) map.set(node.name, parts);
         }
+      };
+      // The kit's normals are mapped in screen space anyway once the tangent attribute is gone, and the
+      // attribute is a quarter of every baked vertex the town batches hold. Dropping it here keeps the
+      // houses, the singletons and the batches on the same shading path. Texture coordinates inside
+      // [0,1] are kept as 16-bit unorm, half the bytes, wherever they are sampled.
+      const unormUVs = (g: THREE.BufferGeometry) => {
+        const uv = g.getAttribute("uv") as THREE.BufferAttribute | undefined;
+        if (!uv) return;
+        let lo = Infinity, hi = -Infinity;
+        for (let i = 0; i < uv.count; i++) {
+          const u = uv.getX(i), v = uv.getY(i);
+          if (u < lo) lo = u; if (u > hi) hi = u;
+          if (v < lo) lo = v; if (v > hi) hi = v;
+        }
+        if (lo < 0 || hi > 1) return;
+        const q = new Uint16Array(uv.count * 2);
+        for (let i = 0; i < uv.count; i++) {
+          q[i * 2] = Math.round(uv.getX(i) * 65535);
+          q[i * 2 + 1] = Math.round(uv.getY(i) * 65535);
+        }
+        g.setAttribute("uv", new THREE.BufferAttribute(q, 2, true));
+      };
+      const stripTangents = (model: THREE.Object3D) => {
+        model.traverse((o) => {
+          const g = (o as THREE.Mesh).geometry as THREE.BufferGeometry | undefined;
+          if (g) { g.deleteAttribute("tangent"); unormUVs(g); }
+        });
       };
       const model = await loadModel(`${MODEL_SET}town.gltf`);
       take(model);
@@ -1404,6 +1432,23 @@ export class ValleyRenderer {
       this.scene.add(wheel);
       this.worksWheels.push(wheel);
     }
+    // The source primitives a batch was baked from are dead weight once their instances merged: the
+    // merged copy holds every vertex, and nothing in the scene reads them again. Strip their attributes
+    // so the arrays can be collected; the hollow geometry objects stay for teardown disposal. A primitive
+    // a house or a surviving instanced mesh still draws keeps every byte.
+    const live = new Set<THREE.BufferGeometry>();
+    for (const mesh of this.townInstances) live.add(mesh.geometry);
+    for (const meshes of Object.values(this.houses)) for (const mesh of meshes) live.add(mesh.geometry);
+    const strip = (parts: Array<{ geometry: THREE.BufferGeometry }>) => {
+      for (const { geometry } of parts) {
+        if (live.has(geometry)) continue;
+        for (const name of Object.keys(geometry.attributes)) geometry.deleteAttribute(name);
+        geometry.setIndex(null);
+        geometry.morphAttributes = {};
+      }
+    };
+    for (const parts of townData.pieces.values()) strip(parts);
+    for (const parts of townData.lod1Pieces.values()) strip(parts);
   }
 
   /** Seats a building's meshes so the lowest point of their joined box touches the lowest ground under its footprint. */
