@@ -28,3 +28,10 @@
 - F1: rerun on origin/main. Matrix fixed to run dedicated tools with `gaming/` as cwd. English and Arabic GR-01–GR-12 matrix rows pass, including the 5-minute soak.
 - F2: real selectors audited from `gaming/games/granada/src/ui/app.ts` and live `?debug=1`. The season is `#seasonbox`, the top bar is `header.bar`, and the palace is present in `stage().info().models`. Missing construction targets use `#gr-*` selectors. Share: 9/21 (42.9%).
 - F3: intake now repairs icon WebPs only—crop opaque box, pad and centre at 80%, transparent corners. Source PNGs remain untouched. Selected 35 images (GR-A plus GR-B): zero faults; 21 GR-A icons include 13 repairs and 14 GR-B catalogue pieces are OK. Manifest draft and 4 GR-A contact sheets refreshed.
+
+## Copilot C1–C4 — 29 November 2026
+
+- C1: added `gaming/tools/copilot-art-status.ts`, `art:status`, `copilot-art-status.json` and a fixture test. Current totals: Granada 154/196, Hudhud characters 22/380, people 0/264, emblems 18/18. Reports: `docs/gaming/evidence/copilot/art-status-2026-11-29.md` and `docs/gaming/evidence/copilot/art-status.json`.
+- C2: GR-A, GR-B, GR-G and GR-H intake reran; 162 files selected, 0 intake faults. GR-H WebP/PNG outputs and manifest draft refreshed.
+- C3: gap share reran at 1500×860: 9/21 (42.9%). The six-pair performance rerun had no draw-call or triangle growth above 15%; the baseline was not changed.
+- C4: all nine games, four sizes, window and full screen passed; 108 screens looked at, 0 fit faults. Report: `docs/gaming/evidence/copilot/fit-2026-11-29.md`.

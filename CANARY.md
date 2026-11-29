@@ -44,6 +44,7 @@ open a new block on top with the new version and today's date.
 - Granada follow-up: fixed the GR-11 season matrix to derive seasons from the simulation day and rerun a fresh valley; the 29 November art intake and north-star gap reruns are recorded.
 - Granada reporting: recorded merged PR #8502 in the Copilot progress file.
 - Granada follow-ups: corrected the matrix tool cwd, mapped north-star selectors to real game elements, and added source-preserving icon repair plus refreshed 35-image art intake evidence.
+- Copilot art and checks: added cross-game art status, extended Granada GR-H art intake, refreshed gap/performance evidence and ran the 108-screen fit matrix.
 - Granada follow-up reporting: recorded merged PR #8504 and the F1–F3 verified counts.
 
 ### Added
