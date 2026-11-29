@@ -29,9 +29,21 @@
 - F2: real selectors audited from `gaming/games/granada/src/ui/app.ts` and live `?debug=1`. The season is `#seasonbox`, the top bar is `header.bar`, and the palace is present in `stage().info().models`. Missing construction targets use `#gr-*` selectors. Share: 9/21 (42.9%).
 - F3: intake now repairs icon WebPs only—crop opaque box, pad and centre at 80%, transparent corners. Source PNGs remain untouched. Selected 35 images (GR-A plus GR-B): zero faults; 21 GR-A icons include 13 repairs and 14 GR-B catalogue pieces are OK. Manifest draft and 4 GR-A contact sheets refreshed.
 
+## 29 November 2026 — Codex isolated C1
+
+- User requested an isolated copy because Copilot is active; its worktree and uncommitted files are untouched.
+- Scope: the supplied C1–C4 implementation brief; internal tools/evidence only, non-impacting.
+- C1: static 918-file inventory, source-file inspection and per-character reports; six fixture tests cover missing files, failures, square names, pose measurements and hashes. GR-H source and work-pose naming assumptions are recorded in the inventory.
+- Full validation and PR: pending.
+
 ## Copilot C1–C4 — 29 November 2026
 
 - C1: added `gaming/tools/copilot-art-status.ts`, `art:status`, `copilot-art-status.json` and a fixture test. Current totals: Granada 154/196, Hudhud characters 22/380, people 0/264, emblems 18/18. Reports: `docs/gaming/evidence/copilot/art-status-2026-11-29.md` and `docs/gaming/evidence/copilot/art-status.json`.
 - C2: GR-A, GR-B, GR-G and GR-H intake reran; 162 files selected, 0 intake faults. GR-H WebP/PNG outputs and manifest draft refreshed.
 - C3: gap share reran at 1500×860: 9/21 (42.9%). The six-pair performance rerun had no draw-call or triangle growth above 15%; the baseline was not changed.
 - C4: all nine games, four sizes, window and full screen passed; 108 screens looked at, 0 fit faults. Report: `docs/gaming/evidence/copilot/fit-2026-11-29.md`.
+
+### C1 correction validation
+- Scanned 276/918 expected files: Granada 162/256, Hudhud 96/380, people 0/264, emblems 18/18; 203 files pass technical checks. Presence is reported separately from faults.
+- Opaque-pixel baseline/height means alpha 255; corner checks require exact alpha zero. Reports retain hashes and flag all affected poses without double-subtracting counts.
+- Verified 82 test files / 2,144 tests, typecheck, strings, release build and 41 Worker tests; source art is read-only. Merged upstream PR #8517 before validation; no baseline, game code or release-status changes.

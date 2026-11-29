@@ -1,186 +1,167 @@
-// Reads the art folders as truth and compares them with the campaign briefs.
-import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
-import { createHash } from "node:crypto";
-import { basename, join, resolve } from "node:path";
+// Disk is the source of completion; no manifest or progress file is read.
+// Requires python3 + Pillow, also used by the Granada art intake.
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
+import { basename, isAbsolute, join, relative, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
-export type ImageFault = { file: string; faults: string[] };
-export type StatusGroup = { id: string; done: number; expected: number; missing: string[]; faults: ImageFault[] };
-export type ArtStatus = { date: string; groups: StatusGroup[] };
+export interface ExpectedFile { path: string; transparent: boolean; character?: string }
+export interface ExpectedGroup { id: string; directories: string[]; files: ExpectedFile[] }
+export interface Inventory { version: number; sources: string[]; notes: string[]; groups: ExpectedGroup[] }
+export interface ImageInfo {
+  width: number; height: number; sha256: string; transparent: boolean;
+  corners: number[]; bbox: [number, number, number, number] | null;
+  opaqueBbox: [number, number, number, number] | null;
+}
+export interface FileStatus extends ExpectedFile {
+  exists: boolean; faults: string[]; image?: ImageInfo;
+}
+export interface Counts { expected: number; present: number; valid: number; missing: string[] }
+export interface CharacterStatus extends Counts { id: string; faults: Array<{ path: string; faults: string[] }> }
+export interface GroupStatus extends Counts {
+  id: string; files: FileStatus[]; unexpected: FileStatus[]; characters: CharacterStatus[];
+}
+export interface ArtStatus {
+  date: string; scannedAt: string; root: string; sources: string[]; notes: string[];
+  totals: Counts; groups: GroupStatus[];
+}
 
-const ART_ROOT = "/Users/ahmedabdelaal/Documents/islam-museum-game-art";
-const EXPECTED = JSON.parse(readFileSync(resolve(import.meta.dirname, "copilot-art-status.json"), "utf8")) as any;
+export const DEFAULT_ART_ROOT = "/Users/ahmedabdelaal/Documents/islam-museum-game-art";
+export const DEFAULT_EVIDENCE = resolve(import.meta.dirname, "../../docs/gaming/evidence/copilot");
+export const inventory = JSON.parse(readFileSync(new URL("./copilot-art-status.json", import.meta.url), "utf8")) as Inventory;
 
 export function sizeFromName(file: string): [number, number] | null {
-  const m = file.match(/(\d+)x(\d+)(?:\.png)?$/);
-  return m ? [Number(m[1]), Number(m[2])] : null;
+  const match = basename(file).match(/-(\d+)(?:x(\d+))?\.png$/i);
+  return match ? [Number(match[1]), Number(match[2] ?? match[1])] : null;
 }
 
-export function inspectImage(file: string): { width: number; height: number; sha: string; transparent: boolean; corners: number[]; bbox: number[] | null } {
-  if (!existsSync(file)) throw new Error(`missing ${file}`);
-  const code = [
-    "import sys,json",
-    "from PIL import Image",
-    "p=sys.argv[1]",
-    'im=Image.open(p).convert("RGBA")',
-    "w,h=im.size",
-    'a=im.getchannel("A")',
-    "opaque=[(x,y) for y in range(h) for x in range(w) if a.getpixel((x,y))>0]",
-    'print(json.dumps({"width":w,"height":h,"transparent":len(opaque)<w*h,"corners":[a.getpixel((0,0)),a.getpixel((w-1,0)),a.getpixel((0,h-1)),a.getpixel((w-1,h-1))],"bbox":None if not opaque else [min(x for x,y in opaque),min(y for x,y in opaque),max(x for x,y in opaque),max(y for x,y in opaque)]}))',
-  ].join("\n");
-  const r = spawnSync("python3", ["-c", code, file], { encoding: "utf8" });
-  if (r.status !== 0) throw new Error(r.stderr);
-  const i = JSON.parse(r.stdout);
-  const sha = createHash("sha256").update(readFileSync(file)).digest("hex");
-  return { ...i, sha };
+const INSPECT = `import sys,json,io,hashlib
+from PIL import Image
+with open(sys.argv[1], 'rb') as source: raw=source.read()
+with Image.open(io.BytesIO(raw)) as im:
+ im.load()
+ if im.format != 'PNG': raise ValueError('file is not a PNG')
+ a=im.convert('RGBA').getchannel('A')
+ w,h=im.size
+ print(json.dumps({'width':w,'height':h,'sha256':hashlib.sha256(raw).hexdigest(),'transparent':a.getextrema()[0]==0,'corners':[a.getpixel(p) for p in [(0,0),(w-1,0),(0,h-1),(w-1,h-1)]],'bbox':a.getbbox(),'opaqueBbox':a.point([0]*255+[255]).getbbox()}))
+`;
+
+export function inspectImage(file: string): ImageInfo {
+  // Decode and hash the same bytes, even while an art session is adding files.
+  const result = spawnSync("python3", ["-c", INSPECT, file], { maxBuffer: 1024 * 1024, timeout: 30_000 });
+  if (result.error || result.status !== 0) throw new Error(result.error?.message ?? result.stderr.toString().trim());
+  return JSON.parse(result.stdout.toString()) as ImageInfo;
 }
 
-function checkImage(file: string, expectedTransparent: boolean, baseline: boolean): string[] {
-  const faults: string[] = [];
-  const i = inspectImage(file);
-  const named = sizeFromName(file);
-  if (named && (named[0] !== i.width || named[1] !== i.height)) faults.push(`name size ${named[0]}x${named[1]} != picture ${i.width}x${i.height}`);
-  if (expectedTransparent) {
-    if (!i.transparent) faults.push("alpha is not real: no transparent pixels");
-    if (!i.corners.every((a) => a === 0)) faults.push(`corner alpha ${i.corners.join(",")} != 0,0,0,0`);
-  }
-  if (baseline && i.bbox) {
-    const bottomPct = (i.bbox[3] + 1) / i.height;
-    if (Math.abs(bottomPct - 0.94) > 0.02) faults.push(`feet baseline ${(bottomPct * 100).toFixed(1)}% is outside 94% ±2%`);
-  }
-  return faults;
+function inside(root: string, path: string): string {
+  const result = resolve(root, path), rel = relative(root, result);
+  if (isAbsolute(path) || rel === ".." || rel.startsWith("../")) throw new Error(`Inventory path escapes art root: ${path}`);
+  return result;
 }
 
-const groupFiles = (folder: string, names: string[], suffix: string): string[] =>
-  names.map((n) => join(folder, `${n}${suffix}`));
-
-function granadaGroups(root: string): StatusGroup[] {
-  const out: StatusGroup[] = [];
-  for (const [folder, map] of Object.entries(EXPECTED.granada["GR-A"] as Record<string, string[]>)) {
-    const files = groupFiles(join(root, folder), map, "-1024x1024.png");
-    out.push(statusGroup(`GR-A ${folder}`, files, true));
-  }
-  out.push(statusGroup("GR-B catalogue", groupFiles(join(root,"catalogue"), EXPECTED.granada["GR-B"], "-1024x768.png"), true));
-  out.push(statusGroup("GR-G reference", groupFiles(join(root,"reference"), EXPECTED.granada["GR-G"], "-1672x941.png"), false));
-  for (const [folder,names] of Object.entries(EXPECTED.granada["GR-H"] as Record<string,string[]>)) {
-    if (folder === "ui/frames") {
-      const dir=join(root,folder);
-      const files=existsSync(dir)?readdirSync(dir).filter((f)=>f.endsWith(".png")&&f!=="nine-slice.json").filter((f)=>names.some((n)=>f.startsWith(n+"-"))):[];
-      out.push(statusGroup(`GR-H ${folder}`, files.map((f)=>join(dir,f)), false));
-      continue;
-    }
-    const suffix = folder === "icons/cursors" ? "-128x128.png" : folder.startsWith("icons/") ? "-1024x1024.png"
-      : folder === "ui/crest" ? "-1024x1024.png"
-      : folder === "ui/placement" ? "-1024x1024.png"
-      : folder === "ui/frames" ? "-1024x1024.png" : "-1024x1024.png";
-    out.push(statusGroup(`GR-H ${folder}`, groupFiles(join(root,folder), names, suffix), folder !== "ui/frames"));
-  }
-  return out;
+function walk(root: string, folder: string): string[] {
+  const directory = inside(root, folder);
+  if (!existsSync(directory)) return [];
+  return readdirSync(directory, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name)).flatMap(entry => {
+    // QA, web exports and rejected originals are not requested source art. Never follow symlinks.
+    if (entry.name.startsWith("_") || entry.name.startsWith(".")) return [];
+    const path = relative(root, join(directory, entry.name)).replaceAll("\\", "/");
+    return entry.isDirectory() ? walk(root, path) : entry.isFile() && /\.png$/i.test(entry.name) ? [path] : [];
+  });
 }
 
-function statusGroup(id: string, expected: string[], transparent: boolean): StatusGroup {
-  const missing: string[] = [];
-  const faults: ImageFault[] = [];
-  for (const file of expected) {
-    if (!existsSync(file)) missing.push(file);
-    else {
-      const f = checkImage(file, transparent, false);
-      if (f.length) faults.push({ file, faults: f });
-    }
-  }
-  return { id, done: expected.length - missing.length - faults.length, expected: expected.length, missing, faults };
+function counts(files: FileStatus[]): Counts {
+  return { expected: files.length, present: files.filter(f => f.exists).length,
+    valid: files.filter(f => f.exists && !f.faults.length).length,
+    missing: files.filter(f => !f.exists).map(f => f.path) };
 }
 
-function hudhudGroups(root: string): StatusGroup[] {
-  const out: StatusGroup[] = [];
-  for (const c of EXPECTED.hudhud.characters as any[]) {
-    const folder = join(root, "hudhud","characters",c.id);
-    const files: string[] = [join(folder, `${c.id}-sheet-2048x1024.png`)];
-    for (const pose of c.poses) files.push(join(folder, `${c.id}-${pose}-1024x1536.png`));
-    if (c.kind === "scholar" || c.kind === "storykeeper" || c.kind === "guide" || c.kind === "light") {
-      const busts = c.kind === "light" ? ["neutral","speaking"] : ["neutral","speaking","smiling","thinking"];
-      for (const mood of busts) files.push(join(folder, `${c.id}-bust-${mood}-768x768.png`));
-    }
-    const doneFiles = files.filter((f) => existsSync(f));
-    const faults: ImageFault[] = [];
-    const heights: number[] = [];
-    for (const file of doneFiles) {
-      const f = checkImage(file, file.includes("-bust-") || file.includes("-1024x1536"), false);
-      if (f.includes("size") || f.length) faults.push({ file, faults: f });
-      if (file.includes("-1024x1536")) {
-        const i = inspectImage(file);
-        if (i.bbox) heights.push(i.bbox[3] - i.bbox[1] + 1);
-        const bottomPct = i.bbox ? (i.bbox[3] + 1) / i.height : 0;
-        if (Math.abs(bottomPct - 0.94) > 0.02) faults.push({ file, faults: [`feet baseline ${(bottomPct * 100).toFixed(1)}% is outside 94% ±2%`] });
+function fullFigure(file: string): boolean {
+  const size = sizeFromName(file);
+  return Boolean(size && ((size[0] === 1024 && size[1] === 1536) || (size[0] === 512 && size[1] === 768)));
+}
+
+export function buildArtStatus(root = DEFAULT_ART_ROOT, expected = inventory,
+  inspect: (file: string) => ImageInfo = inspectImage, now = new Date()): ArtStatus {
+  root = resolve(root);
+  const seen = new Set<string>();
+  const check = (file: ExpectedFile): FileStatus => {
+    const path = inside(root, file.path);
+    const result: FileStatus = { ...file, exists: existsSync(path), faults: [] };
+    if (!result.exists) return result;
+    try {
+      const info = result.image = inspect(path);
+      const size = sizeFromName(file.path);
+      if (!size) result.faults.push("filename has no size suffix");
+      else if (size[0] !== info.width || size[1] !== info.height)
+        result.faults.push(`name size ${size.join("x")} != picture ${info.width}x${info.height}`);
+      if (!info.bbox) result.faults.push("image has no visible content");
+      if (file.transparent) {
+        if (!info.transparent) result.faults.push("no alpha-zero pixels; transparent background required");
+        if (info.corners.some(a => a !== 0)) result.faults.push(`corner alpha ${info.corners.join(",")} != 0,0,0,0`);
       }
+      if (fullFigure(file.path) && !info.opaqueBbox) result.faults.push("full figure has no opaque (alpha 255) pixels");
+      if (fullFigure(file.path) && info.opaqueBbox) {
+        // Fully opaque pixels exclude near-transparent edge speckles. Pillow's bottom is exclusive.
+        const row = info.opaqueBbox[3] - 1, fraction = row / info.height;
+        if (Math.abs(fraction - 0.94) > 0.02)
+          result.faults.push(`lowest opaque row ${row} (${(fraction * 100).toFixed(2)}%) is outside 94% ±2% of height`);
+      }
+    } catch (error) { result.faults.push(`cannot inspect PNG: ${String(error)}`); }
+    return result;
+  };
+  const groups = expected.groups.map(group => {
+    for (const file of group.files) {
+      if (seen.has(file.path)) throw new Error(`Duplicate expected file: ${file.path}`);
+      seen.add(file.path);
     }
-    if (heights.length > 1) {
-      const lo = Math.min(...heights), hi = Math.max(...heights), median = heights.sort((a,b)=>a-b)[Math.floor(heights.length/2)]!;
-      if ((hi-lo)/median > 0.08) faults.push({ file: folder, faults: [`pose heights vary ${(hi-lo)/median*100 > 100 ? "over" : ""}${((hi-lo)/median*100).toFixed(1)}%`] });
-    }
-    const missing = files.filter((f) => !existsSync(f));
-    out.push({ id: `HH-CHAR ${c.id}`, done: doneFiles.length - faults.filter((x)=>x.file!==folder).length, expected: files.length, missing, faults });
-  }
-  return out;
+    const files = group.files.map(check);
+    const paths = new Set(group.files.map(f => f.path));
+    const unexpected = [...new Set(group.directories.flatMap(dir => walk(root, dir)))].filter(path => !paths.has(path))
+      .sort().map(path => check({ path, transparent: group.files.find(f => path.startsWith(f.path.slice(0, f.path.lastIndexOf("/") + 1)))?.transparent ?? false }));
+    const characterIds = [...new Set(group.files.flatMap(f => f.character ? [f.character] : []))];
+    const characters = characterIds.map(id => {
+      const poses = files.filter(f => f.character === id);
+      const figures = poses.filter(f => fullFigure(f.path) && f.image?.opaqueBbox);
+      if (figures.length > 1) {
+        const heights = figures.map(f => f.image!.opaqueBbox![3] - f.image!.opaqueBbox![1]);
+        const min = Math.min(...heights), max = Math.max(...heights);
+        // Pairwise: tallest may be at most 108% of shortest. A median could conceal an outlier.
+        if (max > min * 1.08) for (const file of figures)
+          file.faults.push(`character pose heights ${min}–${max}px vary ${((max / min - 1) * 100).toFixed(2)}%, above 8%`);
+      }
+      return { id, ...counts(poses), faults: poses.filter(f => f.faults.length).map(f => ({ path: f.path, faults: f.faults })) };
+    });
+    return { id: group.id, ...counts(files), files, unexpected, characters };
+  });
+  return { date: new Intl.DateTimeFormat("en-CA", { timeZone: "America/Toronto", year: "numeric", month: "2-digit", day: "2-digit" }).format(now),
+    scannedAt: now.toISOString(), root, sources: expected.sources, notes: expected.notes,
+    totals: counts(groups.flatMap(g => g.files)), groups };
 }
 
-function peopleGroups(root: string): StatusGroup[] {
-  const out: StatusGroup[] = [];
-  for (const game of ["granada","golden-age"]) {
-    const ids = (EXPECTED.people as any)[game] as string[];
-    const files: string[] = [];
-    for (const id of ids) {
-      files.push(join(root,"people",game,"sheets",`${id}-turnaround-2048x1024.png`));
-      for (const pose of ["front","side","back","walk-side-1","walk-side-2","walk-side-3","walk-side-4","work"]) files.push(join(root,"people",game,"sprites",`${id}-${pose}-512x768.png`));
-      files.push(join(root,"people",game,"faces",`${id}-front-512.png`), join(root,"people",game,"faces",`${id}-side-512.png`));
-    }
-    const missing=files.filter((f)=>!existsSync(f));
-    const faults:ImageFault[]=[];
-    for(const f of files.filter((f)=>existsSync(f))) {
-      const x=checkImage(f,true || f.includes("sprites") || f.includes("faces"),f.includes("512x768"));
-      if(x.length) faults.push({file:f,faults:x});
-    }
-    out.push({id:`PEOPLE ${game}`,done:files.length-missing.length-faults.length,expected:files.length,missing,faults});
+export function writeArtStatus(status: ArtStatus, evidence = DEFAULT_EVIDENCE): { md: string; json: string } {
+  mkdirSync(evidence, { recursive: true });
+  const lines = ["# Art status", "", `Date: ${status.date} (America/Toronto). Scanned: ${status.scannedAt}.`,
+    `Root: ${status.root}`, "", `Present: ${status.totals.present}/${status.totals.expected}; passing technical checks: ${status.totals.valid}.`,
+    "Counts describe files on disk, not visual approval. Corner checks apply only where transparency is required.", "",
+    ...status.notes.map(note => `- ${note}`), ""];
+  for (const group of status.groups) {
+    lines.push(`## ${group.id}: ${group.present}/${group.expected} present; ${group.valid} passing`, "");
+    for (const c of group.characters) lines.push(`- ${c.id}: ${c.present}/${c.expected} present; ${c.valid} passing`);
+    lines.push("", "### Missing (brief order)", "", ...(group.missing.length ? group.missing.map(path => `- ${path}`) : ["None."]), "",
+      "### Files on disk", "", "| File | Size | SHA-256 | Faults |", "|---|---|---|---|");
+    for (const f of [...group.files.filter(f => f.exists), ...group.unexpected])
+      lines.push(`| ${f.path}${group.unexpected.includes(f) ? " (unexpected; not counted)" : ""} | ${f.image ? `${f.image.width}×${f.image.height}` : "unreadable"} | ${f.image?.sha256 ?? "unavailable"} | ${f.faults.join("; ").replaceAll("|", "\\|") || "OK"} |`);
+    lines.push("");
   }
-  return out;
-}
-
-function emblemGroups(root: string): StatusGroup[] {
-  const files:string[]=[];
-  for(const id of EXPECTED.emblems as string[]) files.push(join(root,"emblems",`${id}-emblem-1024.png`),join(root,"emblems",`${id}-emblem-flat-1024.png`));
-  const missing=files.filter((f)=>!existsSync(f));
-  const faults:ImageFault[]=[];
-  for(const f of files.filter((f)=>existsSync(f))) {
-    const x=checkImage(f,true,false);
-    if(x.length) faults.push({file:f,faults:x});
-  }
-  return [{id:"EM emblems",done:files.length-missing.length-faults.length,expected:files.length,missing,faults}];
-}
-
-export function buildArtStatus(root=ART_ROOT):ArtStatus {
-  const date=new Date().toISOString().slice(0,10);
-  const groups=[...granadaGroups(join(root,"granada")),...hudhudGroups(root),...peopleGroups(root),...emblemGroups(root)];
-  return {date,groups};
-}
-
-export function writeArtStatus(status:ArtStatus):{md:string;json:string} {
-  const evidence=resolve(import.meta.dirname,"../../docs/gaming/evidence/copilot");
-  mkdirSync(evidence,{recursive:true});
-  const md=["# Art status", "", `Date: ${status.date}`, ""];
-  for(const g of status.groups) {
-    md.push(`## ${g.id}: ${g.done}/${g.expected}`);
-    if(g.missing.length) md.push(`Missing: ${g.missing.map((f)=>basename(f)).join(", ")}`);
-    for(const x of g.faults) md.push(`FAULT ${x.file}: ${x.faults.join("; ")}`);
-  }
-  const mdPath=resolve(evidence,`art-status-${status.date}.md`);
-  const jsonPath=resolve(evidence,"art-status.json");
-  writeFileSync(mdPath,md.join("\n")+"\n");
-  writeFileSync(jsonPath,JSON.stringify(status,null,2)+"\n");
-  return {md:mdPath,json:jsonPath};
+  const md = join(evidence, `art-status-${status.date}.md`), json = join(evidence, "art-status.json");
+  writeFileSync(md, lines.join("\n") + "\n");
+  writeFileSync(json, JSON.stringify(status, null, 2) + "\n");
+  return { md, json };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const status=buildArtStatus();
-  console.log(JSON.stringify(writeArtStatus(status),null,2));
+  const status = buildArtStatus(process.env.ART_ROOT ?? DEFAULT_ART_ROOT);
+  const output = writeArtStatus(status, process.env.ART_EVIDENCE ?? DEFAULT_EVIDENCE);
+  console.log(JSON.stringify({ ...output, present: status.totals.present, expected: status.totals.expected, valid: status.totals.valid }, null, 2));
 }
