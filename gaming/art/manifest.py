@@ -29,6 +29,8 @@ ASSETS = [
     # The palace the game shows: the lighter making of the palace written as its own script, in a folder of its own
     # that borrows the first set's textures (art/derive_palace.py copies it there from the export).
     {"id": "granada/palace", "game": "granada", "title": "The palace on the hill, written as its own script (its lighter making)", "script": "blender/granada_palace_c.py", "folder": "granada/p1", "entry": "palace.gltf", "also": ["blender/author.py", "derive_palace.py"]},
+    # Its distance making: the same half-decimation the other LOD1s get, from the glTF the game stands.
+    {"id": "granada/palace-lod1", "game": "granada", "title": "The palace on the hill, lighter for the distance", "script": "blender/granada_lods.py", "folder": "granada/p1", "entry": "palace-lod1.gltf", "own_sources": True, "also": ["blender/granada_palace_c.py", "blender/author.py", "derive_palace.py"]},
     # Candidate C, an art set under evaluation and not the game's art: one palace, and two lighter makings of it.
     {"id": "granada/palace-c", "game": "granada", "title": "Candidate C (under evaluation): a palace written as its own script", "script": "blender/granada_palace_c.py", "folder": "granada/c", "entry": "palace.gltf", "evaluation": True, "also": ["blender/author.py"]},
     {"id": "granada/palace-c-lod1", "game": "granada", "title": "Candidate C (under evaluation): the palace, lighter", "script": "blender/granada_palace_c.py", "folder": "granada/c", "entry": "palace-lod1.gltf", "evaluation": True, "also": ["blender/author.py"]},
