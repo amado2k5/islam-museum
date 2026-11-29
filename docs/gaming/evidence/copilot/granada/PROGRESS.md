@@ -64,3 +64,11 @@
 - The baseline remains byte-for-byte unchanged (SHA-256 332450b6fea52e78c68e834bab05548316dc56d08004389c3964db7bd1821016). The corrected guard now reads the dated report and fails on growth above 15%, missing pairs or missing counters.
 - C3 is held locally: the supplied brief forbids merging failed checks; docs/ai-change-gates.md §5 also requires passing tests before pushing. The model/code owner must resolve or explicitly update the intentional baseline in their change. No baseline relaxation or game-code edits were made.
 - Final validation: 2,147 tests pass; the single integration performance guard fails on all six draw-call regressions. Typecheck, strings, release build and all 41 Worker tests pass. This is a measured failure, not a skipped check.
+
+## 29 November 2026 — Codex C4 repeat fit check
+
+- Ran the requested games-fit command locally, visible Chrome, one browser at a time: 9 games × 4 sizes × window/full screen.
+- PASS: 72 initial cases plus 36 menu snapshots, 108 total; zero clipping faults. Reports include every snapshot and per-game menu counts, and explicitly limit the result to the tool’s initial-screen/menu coverage.
+- Evidence: docs/gaming/evidence/copilot/fit-2026-11-29.md and fit-2026-11-29.json. No FOR CLAUDE fault entry is needed.
+- Based on main d3335dbf895 (C2 merged); this change touches reports and release notes only.
+- Gaming tree matches the validated C2 tree (8002debc4e151a6bd05a495ea93770c338079b08). Independent final gates pass: 83 test files / 2,146 tests, typecheck, strings, release build and all 41 Worker tests.
