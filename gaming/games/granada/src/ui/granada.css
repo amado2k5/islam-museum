@@ -348,3 +348,16 @@ body.photo.photo-bare .photobar { display: none; }
 /* The painted title picture at the head of the brief: no text on it, so it reads the same in every language and
    direction. Hidden until the file has loaded (app.ts, titleArt). */
 .brief-title-art { block-size: clamp(120px, 26vh, 240px); margin: 0 0 8px; border-radius: 8px; background-size: cover; background-position: center; }
+
+/* The painted controls (AI-made, draft), used only once loaded (app.ts, controlArt). */
+.btn-icon { inline-size: 20px; block-size: 20px; margin-inline-end: 5px; }
+.speed .btn-icon { inline-size: 22px; block-size: 22px; margin: 0; }
+button:has(> .btn-icon) { display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+button:has(> .btn-icon) .btn-icon { margin: 0; }
+:root.has-frame-button-primary-green button.primary, :root.has-frame-button-primary-green .speed.on { border: 6px solid transparent; border-image: var(--gr-frame-button-primary-green) 90 / 6px round; background-clip: padding-box; }
+:root.has-frame-tab-active .strip-tabs button.on, :root.has-frame-tab-active .rail button.on { border: 6px solid transparent; border-image: var(--gr-frame-tab-active) 90 / 6px round; background-clip: padding-box; }
+/* The band's carved ends keep their width (about a seventh of the picture each) and only its middle stretches, so the
+   ornaments sit beside the title and never on it. */
+:root.has-frame-panel-header-band body.hud .card > h2:first-child { padding-block: 3px; padding-inline: 6px; border-style: solid; border-width: 0 40px; border-image: var(--gr-frame-panel-header-band) 0 330 fill / 0 40px stretch; }
+:root.has-cursor-select canvas.scene { cursor: var(--gr-cursor-select) 2 2, grab; }
+:root.has-cursor-build canvas.scene.placing, :root.has-cursor-build .map.placing { cursor: var(--gr-cursor-build) 2 2, crosshair; }
