@@ -50,6 +50,8 @@ const CANDIDATE_C: Record<Exclude<Art, "a">, Record<string, string>> = {
   c2: { palace: "granada/c/palace-lod2.gltf" },
 };
 const HILL_PIECES = ["wall", "tower", "gate", "scaffold", "crane", "palace", "estate"];
+/** The farm and industry kit's buildings; its wheel is turned by the view, not stood in bulk. */
+const WORKS_PIECES = ["granary", "threshing-floor", "oil-press", "irrigation-noria", "watermill", "pottery-kiln", "silk-workshop", "warehouse", "carpenter-yard", "beehives"];
 import { BOUNDS, BRIDGE, RIVER_HALF, riverZ } from "./valley";
 import { CHANNELS, ESTATE, FIELDS, GRANARY, HOUSE_LOTS, KIT_HOUSES, MARKET, PLOT_GRID, POOL, STORE, VILLAGE, broadTree, buildLand, buildRange, buildRiver, buildScenery, channelWater, cropSpots, cypressTree, fieldAt, fieldGround, heightAt, oliveTree, orchardTree, placedBuilding, plotTable, poolWater, poplarTree, surfaceMask, vegetablePlant, wheatTuft, type Chunk , type KitPlacement } from "./valley";
 
@@ -303,6 +305,8 @@ export class ValleyRenderer {
   private landmarksModel: THREE.Object3D | null = null;
   private candidateModels: THREE.Object3D[] = [];
   private millWheel: THREE.Object3D | null = null;
+  private worksWheel: THREE.Object3D | null = null;
+  private worksWheels: THREE.Object3D[] = [];
   private townInstances: THREE.InstancedMesh[] = [];
   private townLodActive = false;
   private lastLodUpdate = 0;
@@ -601,7 +605,8 @@ export class ValleyRenderer {
     const townData = options.models && MODELS_AVAILABLE ? await this.loadTown(options.art ?? null) : null;
     const town = townData?.pieces ?? null;
     const hill = town !== null && HILL_PIECES.every((name) => town.has(name));
-    const scenery = buildScenery(seed, { authoredTown: town !== null, authoredHill: hill });
+    const works = town !== null && WORKS_PIECES.every((name) => town.has(name));
+    const scenery = buildScenery(seed, { authoredTown: town !== null, authoredHill: hill, authoredWorks: works });
     addChunks(scenery.chunks);
     this.meadowStone = addChunks(scenery.meadowChannel);
     this.houses = scenery.houses.map((h) => addChunks(h));
@@ -1138,6 +1143,25 @@ export class ValleyRenderer {
       } catch (e) {
         this.modelFailures.push(`granada/catalogue-castle: ${e instanceof Error ? e.message : String(e)}`);
       }
+      // The works kit: the farm and industry buildings by the estate and on the river. Its wheel is not instanced —
+      // the game turns a clone of it at each axle the valley marks.
+      try {
+        const works = await loadModel("granada/ns/catalogue-works.gltf");
+        take(works);
+        pieces.delete("works-wheel");
+        this.worksWheel = works.getObjectByName("works-wheel") ?? null;
+        this.models.push("granada/catalogue-works");
+        try {
+          const worksLod1 = await loadModel("granada/ns/catalogue-works-lod1.gltf");
+          take(worksLod1, lod1Pieces);
+          lod1Pieces.delete("works-wheel");
+          this.models.push("granada/catalogue-works-lod1");
+        } catch (e) {
+          this.modelFailures.push(`granada/catalogue-works-lod1: ${e instanceof Error ? e.message : String(e)}`);
+        }
+      } catch (e) {
+        this.modelFailures.push(`granada/catalogue-works: ${e instanceof Error ? e.message : String(e)}`);
+      }
       return { pieces, lod1Pieces };
     } catch (e) {
       this.modelFailures.push(`granada/town: ${e instanceof Error ? e.message : String(e)}`);
@@ -1250,6 +1274,18 @@ export class ValleyRenderer {
       });
       this.settleOnGround(meshes);
       this.houses[p.lot!] = meshes;
+    }
+    // The works kit's wheels: a clone of the file's wheel at each axle the valley marks, turned in render().
+    for (const p of kit.filter((k) => k.piece === "works-wheel")) {
+      if (!this.worksWheel) break;
+      const wheel = this.worksWheel.clone();
+      wheel.position.set(p.x, p.y, p.z);
+      wheel.rotation.order = "YXZ";
+      wheel.rotation.y = p.yaw;
+      wheel.castShadow = true;
+      wheel.receiveShadow = true;
+      this.scene.add(wheel);
+      this.worksWheels.push(wheel);
     }
   }
 
@@ -1905,6 +1941,8 @@ export class ValleyRenderer {
       (this.millWheel ?? this.wheel).rotation.z -= dt * 0.7;
       if (this.millWheelLod1) this.millWheelLod1.rotation.z -= dt * 0.7;
     }
+    // The noria's and the watermill's wheels turn with the river, which never stops.
+    if (!still) for (const wheel of this.worksWheels) wheel.rotation.x -= dt * 0.55;
     // The mill's automatic LOD: past a field and a half the lighter making stands in for the whole one.
     if (this.millModel) {
       const distant = this.camera.position.distanceTo(this.millModel.position) > 140;
