@@ -38,6 +38,7 @@ open a new block on top with the new version and today's date.
 ### Tests
 - Granada: added Copilot north-star art intake, gap tracking, regression-matrix, string-audit and performance-guard tools for local Chrome verification; performance baselines cover 1280×800 and 1920×1080 at low, medium and high presets.
 - Granada follow-up: fixed the GR-11 season matrix to derive seasons from the simulation day and rerun a fresh valley; the 29 November art intake and north-star gap reruns are recorded.
+- Granada reporting: recorded merged PR #8502 in the Copilot progress file.
 
 ### Added
 - **Walkthrough films of Hudhud: The Atlas of Wonders, in Arabic and in English** (`marketing/hudhud-walkthrough/`, the founder's request of 28 November 2026). The scripts play the whole journey and film it frame by frame from a local release with its painted art: the opening story, choosing the explorer, the Atlas, all thirteen rooms with every puzzle solved and every door flown through, and the end.

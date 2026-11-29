@@ -16,6 +16,7 @@
 
 ## 29 November 2026 — follow-up rerun
 
+- PR: #8502 (merged)
 - Reran Task 1 after ChatGPT's GR-A work: 21 matching icons checked; 13 faults reported and 8 OK. Eight OK icons produced 16 WebP outputs; 4 contact sheets produced. Fault details are in `art-intake.md`.
 - Reran Task 3 after Devin's N8 merge: 5/21 present (23.8%), unchanged.
 - Fixed the GR-11 matrix bug: the check now derives the season from day and restarts a fresh valley before sampling. English and Arabic GR-11 now pass.
