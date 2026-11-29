@@ -40,6 +40,7 @@ open a new block on top with the new version and today's date.
 - Granada follow-up: fixed the GR-11 season matrix to derive seasons from the simulation day and rerun a fresh valley; the 29 November art intake and north-star gap reruns are recorded.
 - Granada reporting: recorded merged PR #8502 in the Copilot progress file.
 - Granada follow-ups: corrected the matrix tool cwd, mapped north-star selectors to real game elements, and added source-preserving icon repair plus refreshed 35-image art intake evidence.
+- Granada follow-up reporting: recorded merged PR #8504 and the F1–F3 verified counts.
 
 ### Added
 - **Walkthrough films of Hudhud: The Atlas of Wonders, in Arabic and in English** (`marketing/hudhud-walkthrough/`, the founder's request of 28 November 2026). The scripts play the whole journey and film it frame by frame from a local release with its painted art: the opening story, choosing the explorer, the Atlas, all thirteen rooms with every puzzle solved and every door flown through, and the end.
