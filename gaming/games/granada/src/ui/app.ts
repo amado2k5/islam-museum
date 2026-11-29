@@ -18,7 +18,7 @@ import { installCounters } from "@im/kernel/counters";
 import type { ValleyLook } from "../view/three-valley";
 import { MODELS_AVAILABLE, modelUrl } from "../view/models";
 import { drawMap, setMapGhost } from "./map";
-import { NS_ART } from "./ns-art";
+import { NS_ART, NS_CURSORS, NS_FRAMES } from "./ns-art";
 import { drawRegion, regionView, type RegionLayer, type RegionView } from "./region";
 import type { Stage } from "./stage";
 import { ESTATE, MARKET, STORE, heightAt } from "../view/valley";
@@ -380,7 +380,7 @@ async function main(): Promise<void> {
 
   function renderBar(): void {
     const s = stocks(sc, state);
-    const speedButton = (to: 0 | 1 | 2, key: string, glyph: string) => h("button", { type: "button", class: `speed${speed === to ? " on" : ""}`, "aria-pressed": String(speed === to), title: t(key), "aria-label": t(key), onclick: () => setSpeed(to), id: `speed-${to}` }, glyph);
+    const speedButton = (to: 0 | 1 | 2, key: string, glyph: Child) => h("button", { type: "button", class: `speed${speed === to ? " on" : ""}`, "aria-pressed": String(speed === to), title: t(key), "aria-label": t(key), onclick: () => setSpeed(to), id: `speed-${to}` }, glyph);
     bar.replaceChildren(
       h("div", { class: "brand" }, h("h1", {}, t("title")), h("p", {}, `${state.year > 1 ? `${t("year_n", { n: state.year })} · ` : ""}${t(titleKey())} · `, h("span", { class: "tag" }, t("prototype")))),
       h("div", { class: "when" }, h("strong", { id: "day-line" }, t("day_line", { season: t(`season_${s.season}`), day: s.dayOfSeason })), h("span", {}, t("days_left", { n: s.daysLeft }))),
@@ -400,9 +400,9 @@ async function main(): Promise<void> {
       h(
         "div",
         { class: "clock", role: "group", "aria-label": t("speed_label") },
-        speedButton(0, "speed_pause", "❚❚"),
-        speedButton(1, "speed_play", "▶"),
-        speedButton(2, "speed_fast", "▶▶"),
+        speedButton(0, "speed_pause", art("icons/time/pause", "gr-icon btn-icon") ?? "❚❚"),
+        speedButton(1, "speed_play", art("icons/time/play", "gr-icon btn-icon") ?? "▶"),
+        speedButton(2, "speed_fast", art("icons/time/fast", "gr-icon btn-icon") ?? "▶▶"),
         h("button", { type: "button", class: "speed undo", id: "undo", title: t("undo_title"), disabled: undoStack.length === 0 || Boolean(state.outcome), onclick: () => undo() }, t("undo")),
         h("button", { type: "button", class: "speed step", id: "step", title: t("speed_step"), disabled: Boolean(state.outcome), onclick: () => nextDay() }, t("speed_step")),
       ),
@@ -624,7 +624,7 @@ async function main(): Promise<void> {
   function placeCard(): Child[] {
     if (!picked) return [];
     const go = (to: Tab, key: string) => h("button", { type: "button", "data-pop": `open-${to}`, onclick: () => { picked = null; setTab(to); } }, t(key));
-    const close = h("button", { type: "button", "data-pop": "close", "aria-label": t("pop_close"), onclick: () => pick(null) }, "×");
+    const close = h("button", { type: "button", "data-pop": "close", "aria-label": t("pop_close"), onclick: () => pick(null) }, art("icons/time/close", "gr-icon btn-icon") ?? "×");
     if (picked.what === "placed") {
       const id = picked.id;
       const p = state.placed.find((x) => x.id === id);
@@ -751,7 +751,7 @@ async function main(): Promise<void> {
       "section",
       { class: "card", "data-part": "region" },
       h("h2", {}, t("region_title")),
-      h("div", { class: "choice", role: "group", "aria-label": t("region_layers") }, ...(["economy", "agriculture", "infrastructure"] as const).map((l) => h("button", { type: "button", id: `layer-${l}`, class: regionLayer === l ? "on" : "", "aria-pressed": String(regionLayer === l), onclick: () => { regionLayer = l; render(); } }, t(`layer_${l}`)))),
+      h("div", { class: "choice", role: "group", "aria-label": t("region_layers") }, ...(["economy", "agriculture", "infrastructure"] as const).map((l) => h("button", { type: "button", id: `layer-${l}`, class: regionLayer === l ? "on" : "", "aria-pressed": String(regionLayer === l), onclick: () => { regionLayer = l; render(); } }, art(`icons/layers/${l}`, "gr-icon btn-icon"), t(`layer_${l}`)))),
       sheet as unknown as HTMLElement,
       h("ul", { class: "plain", "data-layer": regionLayer }, ...v.facts[regionLayer].map((f) => h("li", {}, fact(f)))),
       h("p", { class: "note" }, `${t("region_note")} ${t("review_pending")}`),
@@ -933,7 +933,7 @@ async function main(): Promise<void> {
           h(
             "div",
             { class: "actions" },
-            ...(["wait", "sell"] as const).map((rest) => h("button", { type: "button", class: state.plots[f.id]!.harvesting === rest ? "on" : "", "data-act": `harvest-${rest}-${f.id}`, onclick: () => order({ kind: "harvest", plot: f.id, rest }) }, t(`act_harvest_${rest}`))),
+            ...(["wait", "sell"] as const).map((rest) => h("button", { type: "button", class: state.plots[f.id]!.harvesting === rest ? "on" : "", "data-act": `harvest-${rest}-${f.id}`, onclick: () => order({ kind: "harvest", plot: f.id, rest }) }, art(`icons/actions/${rest === "sell" ? "sell" : "harvest"}`, "gr-icon btn-icon"), t(`act_harvest_${rest}`))),
           ),
         f.sowable.length > 0 && h("div", { class: "actions" }, ...f.sowable.map((crop) => h("button", { type: "button", "data-act": `sow-${crop}-${f.id}`, onclick: () => order({ kind: "plant", plot: f.id, crop }) }, t("act_sow", { crop: t(`crop_${crop}`) })))),
       ),
@@ -965,7 +965,7 @@ async function main(): Promise<void> {
           h("h2", {}, t("site_title", { what: t(`place_${placing}`) })),
           h("p", { class: "note" }, t(view === "3d" ? "site_help_3d" : "site_help_plan")),
           h("p", { id: "site-status", class: "why", role: "status" }, t("site_none")),
-          h("div", { class: "actions" }, h("button", { type: "button", id: "site-build", "data-act": "site-build", disabled: true, onclick: () => ghost && buildAt(ghost.x, ghost.z) }, t("site_build")), h("button", { type: "button", id: "site-stop", "data-act": "site-stop", onclick: () => stopPlacing() }, t("site_stop"))),
+          h("div", { class: "actions" }, h("button", { type: "button", id: "site-build", "data-act": "site-build", disabled: true, onclick: () => ghost && buildAt(ghost.x, ghost.z) }, art("icons/actions/place-confirm", "gr-icon btn-icon"), t("site_build")), h("button", { type: "button", id: "site-stop", "data-act": "site-stop", onclick: () => stopPlacing() }, art("icons/actions/cancel", "gr-icon btn-icon"), t("site_stop"))),
         ),
       );
     let category = "";
@@ -982,7 +982,7 @@ async function main(): Promise<void> {
           h("p", { class: "note" }, cost),
           h("p", { class: "note" }, t("place_count", { have: r.placed, max: r.max })),
           ...r.underWay.map((pct) => h("label", { class: "gauge" }, h("span", {}, t("work_under_way", { pct })), h("progress", { max: 100, value: pct }))),
-          h("button", { type: "button", "data-act": `place-${r.what}`, disabled: !r.now.ok, "aria-pressed": String(placing === r.what), onclick: () => (placing === r.what ? stopPlacing() : startPlacing(r.what)) }, t("place_choose")),
+          h("button", { type: "button", "data-act": `place-${r.what}`, disabled: !r.now.ok, "aria-pressed": String(placing === r.what), onclick: () => (placing === r.what ? stopPlacing() : startPlacing(r.what)) }, art("icons/actions/build", "gr-icon btn-icon"), t("place_choose")),
           !r.now.ok && h("p", { class: "why" }, refusal(r.now)),
         ),
       );
@@ -1010,7 +1010,7 @@ async function main(): Promise<void> {
         h("p", { class: "note" }, cost),
         w.sites > 1 && h("p", { class: "note" }, t("work_built", { built: w.built, sites: w.sites })),
         w.progress !== null && h("label", { class: "gauge" }, h("span", {}, t("work_under_way", { pct: w.progress })), h("progress", { max: 100, value: w.progress })),
-        done ? h("p", { class: "done" }, t("work_done")) : h("button", { type: "button", "data-act": `work-${w.id}`, disabled: !w.now.ok, onclick: () => order(w.command) }, t("work_order")),
+        done ? h("p", { class: "done" }, t("work_done")) : h("button", { type: "button", "data-act": `work-${w.id}`, disabled: !w.now.ok, onclick: () => order(w.command) }, art("icons/actions/repair", "gr-icon btn-icon"), t("work_order")),
         !done && !w.now.ok && h("p", { class: "why" }, refusal(w.now)),
       );
     }
@@ -1058,7 +1058,7 @@ async function main(): Promise<void> {
               h(
                 "td",
                 { colspan: "5" },
-                h("div", { class: "trade" }, ...lots(m.canBuy).map((n) => h("button", { type: "button", "data-act": `buy-${m.good}-${n}`, title: t("market_total", { total: n * m.ask }), onclick: () => order({ kind: "buy", good: m.good, quantity: n }) }, t("market_buy", { n }))), ...lots(m.canSell).map((n) => h("button", { type: "button", "data-act": `sell-${m.good}-${n}`, title: t("market_total", { total: n * m.bid }), onclick: () => order({ kind: "sell", good: m.good, quantity: n }) }, t("market_sell", { n })))),
+                h("div", { class: "trade" }, ...lots(m.canBuy).map((n) => h("button", { type: "button", "data-act": `buy-${m.good}-${n}`, title: t("market_total", { total: n * m.ask }), onclick: () => order({ kind: "buy", good: m.good, quantity: n }) }, art("icons/actions/buy", "gr-icon btn-icon"), t("market_buy", { n }))), ...lots(m.canSell).map((n) => h("button", { type: "button", "data-act": `sell-${m.good}-${n}`, title: t("market_total", { total: n * m.bid }), onclick: () => order({ kind: "sell", good: m.good, quantity: n }) }, art("icons/actions/sell", "gr-icon btn-icon"), t("market_sell", { n })))),
               ),
             ),
           ),
@@ -1137,7 +1137,7 @@ async function main(): Promise<void> {
           h("h2", {}, t("contract_title")),
           h("p", {}, t("contract_terms", { units: c.units, good: t(`good_${c.good}`), revenue: c.revenue, costs: c.costs, penalty: c.penalty })),
           c.state === "offered" && (c.sendWithin > 0 ? h("p", {}, t("contract_days", { days: c.daysLeft })) : h("p", { class: "why" }, t("contract_passed"))),
-          c.state === "offered" && c.sendWithin > 0 && h("button", { type: "button", "data-act": `accept-${c.id}`, disabled: !c.canAccept, onclick: () => order({ kind: "accept", contract: c.id }) }, t("contract_accept")),
+          c.state === "offered" && c.sendWithin > 0 && h("button", { type: "button", "data-act": `accept-${c.id}`, disabled: !c.canAccept, onclick: () => order({ kind: "accept", contract: c.id }) }, art("icons/actions/accept-contract", "gr-icon btn-icon"), t("contract_accept")),
           c.state === "accepted" && h("p", {}, `${t("contract_progress", { have: c.delivered, want: c.units })}${c.onRoad > 0 ? ` ${t("contract_on_road", { n: c.onRoad })}` : ""} ${t("contract_days", { days: c.daysLeft })}`),
           c.state === "accepted" && c.delivered + c.onRoad < c.units && h("p", { class: c.sendWithin > 0 ? "note" : "why", "data-part": "send-within" }, c.sendWithin > 0 ? t("contract_send_within", { days: c.sendWithin }) : t("contract_too_late")),
           c.state === "accepted" &&
@@ -1217,9 +1217,9 @@ async function main(): Promise<void> {
       h(
         "div",
         { class: "actions" },
-        ...(ripe ? (["wait", "sell"] as const).map((rest) => h("button", { type: "button", class: state.plots[f.id]!.harvesting === rest ? "on" : "", "data-pop": `harvest-${rest}-${f.id}`, onclick: () => order({ kind: "harvest", plot: f.id, rest }) }, t(`act_harvest_${rest}`))) : []),
-        h("button", { type: "button", "data-pop": "details", onclick: () => setTab("fields") }, t("pop_details")),
-        h("button", { type: "button", "data-pop": "close", "aria-label": t("pop_close"), onclick: () => { selected = null; render(); } }, "×"),
+        ...(ripe ? (["wait", "sell"] as const).map((rest) => h("button", { type: "button", class: state.plots[f.id]!.harvesting === rest ? "on" : "", "data-pop": `harvest-${rest}-${f.id}`, onclick: () => order({ kind: "harvest", plot: f.id, rest }) }, art(`icons/actions/${rest === "sell" ? "sell" : "harvest"}`, "gr-icon btn-icon"), t(`act_harvest_${rest}`))) : []),
+        h("button", { type: "button", "data-pop": "details", onclick: () => setTab("fields") }, art("icons/actions/details", "gr-icon btn-icon"), t("pop_details")),
+        h("button", { type: "button", "data-pop": "close", "aria-label": t("pop_close"), onclick: () => { selected = null; render(); } }, art("icons/time/close", "gr-icon btn-icon") ?? "×"),
       ),
     ];
     fieldPop.replaceChildren(...(parts.filter(Boolean) as Node[]));
@@ -1336,6 +1336,21 @@ async function main(): Promise<void> {
     }
   }
   panelArt();
+  /** The painted cursors and button frames (AI-made, draft): each set as a CSS variable once it has loaded, named
+   * --gr-cursor-<name> and --gr-frame-<name>; the styles use them only where the root carries has-cursor-<name> or
+   * has-frame-<name>, so a host without them keeps the plain cursors and buttons. */
+  function controlArt(): void {
+    if (!MODELS_AVAILABLE) return;
+    for (const [kind, files] of [["cursor", NS_CURSORS], ["frame", NS_FRAMES]] as const)
+      for (const file of files) {
+        const name = file.split("/").pop()!.replace(/-\d+x\d+(-\d+)?\.(png|webp)$/, "");
+        const url = modelUrl(`granada/ns-ui/${file}`);
+        const img = new Image();
+        img.onload = () => { document.documentElement.style.setProperty(`--gr-${kind}-${name}`, `url("${url}")`); document.documentElement.classList.add(`has-${kind}-${name}`); };
+        img.src = url;
+      }
+  }
+  controlArt();
 
   function showBrief(): void {
     const d = dialog(
