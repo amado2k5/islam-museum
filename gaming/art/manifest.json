@@ -4067,6 +4067,207 @@
      "sha256": "3326de432cfbd68f2e8d952e13b7597791d05a22438c9489dad863b999a34a17"
     }
    ]
+  },
+  {
+   "id": "games/emblems",
+   "game": "all",
+   "title": "The games' emblems: one painted emblem per game and a flat one for the browser tab, scaled to webp and png",
+   "madeBy": "AI image (ChatGPT), painted to the museum's brief (islam-museum-campaign/games-emblems-chatgpt-2026-11-29.md); draft. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (group EM). The scaling down is this machine's",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/emblems.py",
+     "sha256": "149be1b45499fb25e2a1b33cff35d7050d4944dd20b498af717e0e052b735669"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 408224,
+   "files": [
+    {
+     "path": "emblems/atlas-256.webp",
+     "bytes": 21864,
+     "sha256": "90593ad1f3afe915a20523bb0d72d78cbb1f5dae7bc65b216440f898000c7956"
+    },
+    {
+     "path": "emblems/atlas-128.webp",
+     "bytes": 8630,
+     "sha256": "94f496471d7adfc44031a5f976af930cc9bc8088f3a3b91b1e51dd1f96b9541c"
+    },
+    {
+     "path": "emblems/atlas-icon-32.webp",
+     "bytes": 1822,
+     "sha256": "754a1615fc3b5084ede6fa00b1d1302962fe71cbcbdf654035462b9ad368e473"
+    },
+    {
+     "path": "emblems/atlas-icon-180.webp",
+     "bytes": 15634,
+     "sha256": "3b31dd630de3683a45f4d83f2ed043c5001c5374a3b4b46adb5aa7888c9a4842"
+    },
+    {
+     "path": "emblems/five-questions-256.webp",
+     "bytes": 19688,
+     "sha256": "bccf9e34970ee0a175903b31d09db53d692f06be48906f5f0070c226c007b580"
+    },
+    {
+     "path": "emblems/five-questions-128.webp",
+     "bytes": 8168,
+     "sha256": "aea4c38e9c64d1e6cf3231a958e54e8a4439534e67de0e3c154f99369c58b808"
+    },
+    {
+     "path": "emblems/five-questions-icon-32.webp",
+     "bytes": 1656,
+     "sha256": "ec9851b2bf9b17a9267044d56eb126daf4d73b93bf37e1f5f736d8e2c96d0366"
+    },
+    {
+     "path": "emblems/five-questions-icon-180.webp",
+     "bytes": 13744,
+     "sha256": "c671c93c7dda71a074527d2d3e9a4ae282eff9435e99ce381c1ff4a1594306eb"
+    },
+    {
+     "path": "emblems/golden-age-256.webp",
+     "bytes": 21374,
+     "sha256": "aa8a47f658292520bfe4f4986be2b97e4ad86503f8e3162215fef5c3c9f28e45"
+    },
+    {
+     "path": "emblems/golden-age-128.webp",
+     "bytes": 8476,
+     "sha256": "e22e27ea83d04b47810046867e3b0d7180c6586c84265ff2dedd2ea8359be659"
+    },
+    {
+     "path": "emblems/golden-age-icon-32.webp",
+     "bytes": 1896,
+     "sha256": "56532247fd34c6bf05a8e6cb1fd482ba4b94f1f13f89bf4345f4514c42d6f254"
+    },
+    {
+     "path": "emblems/golden-age-icon-180.webp",
+     "bytes": 14870,
+     "sha256": "13e86c3b738b6bb9b1954b3631802076d5507910fe863a55319621eb6cf7cd63"
+    },
+    {
+     "path": "emblems/granada-256.webp",
+     "bytes": 24420,
+     "sha256": "e76491a75bc0b283d40da8a301e5ad7f0ad8fc55c16234980de9db6ddea92cb1"
+    },
+    {
+     "path": "emblems/granada-128.webp",
+     "bytes": 8972,
+     "sha256": "cade6cacffcccea3027a02d26bae03dd41005befe118223bebd37c31959af497"
+    },
+    {
+     "path": "emblems/granada-icon-32.webp",
+     "bytes": 1878,
+     "sha256": "54059a09d677952757cbd87302f3209794fc71766ba7ce36b516613343126704"
+    },
+    {
+     "path": "emblems/granada-icon-180.webp",
+     "bytes": 16500,
+     "sha256": "f6c8daffd7306930bc453d371dbc4935bbee986f125be9a11a501b4af5c5e5e7"
+    },
+    {
+     "path": "emblems/hudhud-256.webp",
+     "bytes": 24430,
+     "sha256": "4e7a28ff7592e66e43adb790bee13915d1d695121a4602f6c350f5f8c78536bc"
+    },
+    {
+     "path": "emblems/hudhud-128.webp",
+     "bytes": 9452,
+     "sha256": "1db6c9b524b602da8d4c5955334f763431e9330bf2a6d430cd276de7e73d2db7"
+    },
+    {
+     "path": "emblems/hudhud-icon-32.webp",
+     "bytes": 2340,
+     "sha256": "de519c1badee8c150a70a4b79b7e6c01f2b1e05b91808e967b452c20403159eb"
+    },
+    {
+     "path": "emblems/hudhud-icon-180.webp",
+     "bytes": 17016,
+     "sha256": "5eed1f12baa3fe2fc0ad3d87b45e88a44d8c482f051c7e537d2f352a9c3fcb3e"
+    },
+    {
+     "path": "emblems/kalima-256.webp",
+     "bytes": 21372,
+     "sha256": "be4b4c56c1efcec329d505bbad9314643fd6ffbe92d808e515d56e773cc8daf2"
+    },
+    {
+     "path": "emblems/kalima-128.webp",
+     "bytes": 8420,
+     "sha256": "ad0900b49ddceef55ecd59a8d2c3503d04200cf7ca583e85a2a79f066ab51967"
+    },
+    {
+     "path": "emblems/kalima-icon-32.webp",
+     "bytes": 2178,
+     "sha256": "e00f252b139811514787f45388a13301b6f7d6492d5d6e6bddd8561f4b5ec9cb"
+    },
+    {
+     "path": "emblems/kalima-icon-180.webp",
+     "bytes": 14978,
+     "sha256": "9a7987083694de20c300c23166e31387d2248f95ec065ff802a18d5336615c96"
+    },
+    {
+     "path": "emblems/lamp-256.webp",
+     "bytes": 17306,
+     "sha256": "923dabd59537efc7b07438c7d78fcd6c3bf2f6a19341c4ec42f5fa41e793aa1e"
+    },
+    {
+     "path": "emblems/lamp-128.webp",
+     "bytes": 7488,
+     "sha256": "fb241b3d2fcc7b6ac026cf9f531e45d1e5575e34f8351cc12134ce06667ccb35"
+    },
+    {
+     "path": "emblems/lamp-icon-32.webp",
+     "bytes": 1578,
+     "sha256": "c88109d28212021788c0d0b21a07bf4b3e04c139495ae60735db300abe1fa044"
+    },
+    {
+     "path": "emblems/lamp-icon-180.webp",
+     "bytes": 12514,
+     "sha256": "c47f4729f1da2579f4814bf37bf9095380a4c8c3cd2963982ceaeac9c5f9c14d"
+    },
+    {
+     "path": "emblems/lantern-256.webp",
+     "bytes": 18498,
+     "sha256": "2839d91e28094cbd04db7747e735e802178f593f58d1c828ffdefcec279b7ad7"
+    },
+    {
+     "path": "emblems/lantern-128.webp",
+     "bytes": 7714,
+     "sha256": "a1838491bdb95568b2b303d96ce7a7a0a9f095b9457ba5d874431108ab79b0c2"
+    },
+    {
+     "path": "emblems/lantern-icon-32.webp",
+     "bytes": 1342,
+     "sha256": "e6efd2d1b62d1002c80bcebe4437b5ac5ccfffcd1e97b663b3e21e2f0c5ae188"
+    },
+    {
+     "path": "emblems/lantern-icon-180.webp",
+     "bytes": 13206,
+     "sha256": "a0ff2ef116f27ef0495f44810d4a8b820f5e23f37cc18beb132721bc0c2307c0"
+    },
+    {
+     "path": "emblems/thread-256.webp",
+     "bytes": 17832,
+     "sha256": "674f12a7804b8323fd854aa36d3a700fb4f41afe2b1d887f25f0fa9995ba8065"
+    },
+    {
+     "path": "emblems/thread-128.webp",
+     "bytes": 7170,
+     "sha256": "ef3068be5344613f81d2d05df22ab3932f8c26dbef1a1fff15f5554229c12cfc"
+    },
+    {
+     "path": "emblems/thread-icon-32.webp",
+     "bytes": 1294,
+     "sha256": "4bf6eb7bad1c806189c4b753c4860c91206e2592502c884fcec8cf7e9990c687"
+    },
+    {
+     "path": "emblems/thread-icon-180.webp",
+     "bytes": 12504,
+     "sha256": "aa2fa5f3dc86e25acb3398876efece92cb7db5b89ba2b654fe5dd6744ec32b54"
+    }
+   ]
   }
  ]
 }
