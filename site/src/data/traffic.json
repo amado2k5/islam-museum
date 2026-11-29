@@ -114,6 +114,13 @@
       "name": "Tranco full list PY4VJ (2026-11-28), public download",
       "sha256": "8db3e87acb24b62f881f2f47de02e89cafb84d2698306969c78e7e31719a4784",
       "public": true
+    },
+    {
+      "id": "E17",
+      "kind": "public-download",
+      "name": "Tranco full list 648JX (2026-11-29), public download",
+      "sha256": "2acfceb7e90be41aa24668cdbe208e59fbf00377d83d866cc3631e6039ce1664",
+      "public": true
     }
   ],
   "rankings": [
@@ -190,6 +197,18 @@
       "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
     },
     {
+      "id": "tranco-2026-11-29",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 520227,
+      "exact": true,
+      "observed": "2026-11-29",
+      "evidence": "E17",
+      "status": "verified-file",
+      "note": "Exact row '520227,islam.museum' in the full list 648JX of 4,315,705 domains (line 520227).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
       "id": "radar-top200k-2026-11-16_23",
       "provider": "Cloudflare Radar",
       "metric": "tier-inclusion",
@@ -251,6 +270,11 @@
         {
           "date": "2026-11-28",
           "rank": 538538,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-11-29",
+          "rank": 520227,
           "status": "verified-file"
         }
       ],
