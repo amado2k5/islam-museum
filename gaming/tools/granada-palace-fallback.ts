@@ -18,7 +18,7 @@ async function run(kind: "control" | "withheld"): Promise<Record<string, unknown
   const page = await context.newPage();
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(String(e)));
-  await page.goto(`${served.base}/games/granada/index.html?lang=en&fresh=1&seed=${SEED}&music=off&counters=1&q=medium${kind === "control" ? "&art=a" : ""}`);
+  await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=${SEED}&music=off&counters=1&q=medium${kind === "control" ? "&art=a" : ""}`);
   await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)", undefined, { timeout: 120_000 });
   await page.waitForFunction("window.__GR__.threeD !== 'pending'", undefined, { timeout: 180_000 });
   if ((await page.evaluate("window.__GR__.threeD")) !== "on") throw new Error("the valley did not start in 3D on this machine");

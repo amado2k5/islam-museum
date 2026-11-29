@@ -93,7 +93,7 @@ record("REL-03", in3d.length === ADDRESSES.length && without.length === ADDRESSE
 const MARK = "Historical review pending";
 {
   const seen: string[] = [];
-  let p = await open("/granada/?lang=en&fresh=1&music=off&no3d=1");
+  let p = await open("/granada/?difficulty=medium&lang=en&fresh=1&music=off&no3d=1");
   await p.waitForSelector("#brief-start", { timeout: 90_000 });
   if ((await p.locator("p.note").allInnerTexts()).some((t) => t.includes(MARK))) seen.push("Granada's brief");
   await p.context().close();

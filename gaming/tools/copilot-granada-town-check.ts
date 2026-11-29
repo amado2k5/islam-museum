@@ -18,7 +18,7 @@ const errors: string[] = [], snapshots: unknown[] = [];
 try {
   const page = await (await browser.newContext({ viewport: { width: 1500, height: 860 }, deviceScaleFactor: 1, reducedMotion: "no-preference" })).newPage();
   page.on("pageerror", e => errors.push(String(e)));
-  await page.goto(`${host.base}/granada/?lang=en&fresh=1&seed=7&music=off&q=high&debug=1`);
+  await page.goto(`${host.base}/granada/?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=high&debug=1`);
   await page.waitForFunction(() => Boolean((window as any).__GR__?.ready));
   await page.locator("#brief-start").click();
   await page.waitForFunction(() => (window as any).__GR__.threeD === "on", undefined, { timeout: 180_000 });

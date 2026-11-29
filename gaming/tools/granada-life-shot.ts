@@ -18,7 +18,7 @@ const page = await (await browser.newContext({ viewport: { width: 1920, height: 
 const errors: string[] = [];
 page.on("pageerror", (e) => errors.push(String(e)));
 page.on("console", (m) => { if (m.type() === "error" && !m.text().includes("favicon")) errors.push(m.text()); });
-await page.goto(served.base + "/games/granada/index.html?lang=en&fresh=1&seed=7&music=off&q=high" + (process.env.ART ? "&art=" + process.env.ART : ""));
+await page.goto(served.base + "/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=high" + (process.env.ART ? "&art=" + process.env.ART : ""));
 await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
 await page.locator("#brief-start").click();
 await page.waitForFunction("window.__GR__.threeD === 'on'", undefined, { timeout: 180000 });

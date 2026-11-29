@@ -18,7 +18,7 @@ try {
     const context = await browser.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
     try {
       const page = await context.newPage();
-      await page.goto(`${host.base}/granada/?lang=en&fresh=1&seed=7&music=off&q=medium&debug=1&counters=1`);
+      await page.goto(`${host.base}/granada/?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=medium&debug=1&counters=1`);
       await page.waitForFunction(() => Boolean((window as any).__GR__?.ready));
       await page.locator("#brief-start").click();
       await page.waitForFunction(() => (window as any).__GR__.threeD === "on", undefined, { timeout: 180_000 });

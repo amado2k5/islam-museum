@@ -59,7 +59,7 @@ async function use(selector: string, step: string, key = "Enter"): Promise<boole
   return false;
 }
 
-await page.goto(`${served.base}/games/granada/index.html?lang=${lang}&seed=7&music=off&fresh=1&view=plan&no3d=1`);
+await page.goto(`${served.base}/games/granada/index.html?difficulty=medium&lang=${lang}&seed=7&music=off&fresh=1&view=plan&no3d=1`);
 await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
 await page.evaluate(MARK);
 await use("#brief-start", "begin the year from the brief");

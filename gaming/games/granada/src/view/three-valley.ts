@@ -54,7 +54,8 @@ const HILL_PIECES = ["wall", "tower", "gate", "scaffold", "crane", "palace", "es
 /** The farm and industry kit's buildings; its wheel is turned by the view, not stood in bulk. */
 const WORKS_PIECES = ["granary", "threshing-floor", "oil-press", "irrigation-noria", "watermill", "pottery-kiln", "silk-workshop", "warehouse", "carpenter-yard", "beehives"];
 const CULTURE_PIECES = ["town-mosque", "madrasa", "bathhouse", "library", "market-hall", "garden-with-pool", "fountain-court", "orange-court", "pavilion", "terraced-garden"];
-import { BOUNDS, BRIDGE, RIVER_HALF, riverZ } from "./valley";
+import { BOUNDS, BRIDGE, MOSQUE, RIVER_HALF, riverZ } from "./valley";
+import { prayerTimes, sunAt, towardMosque, type Prayer } from "../sim/sky-clock";
 import { CHANNELS, ESTATE, FIELDS, GRANARY, HOUSE_LOTS, KIT_HOUSES, MARKET, PLOT_GRID, POOL, STORE, VILLAGE, broadTree, buildLand, buildRange, buildRiver, buildScenery, channelWater, cropSpots, cypressTree, fieldAt, fieldGround, heightAt, oliveTree, orchardTree, placedBuilding, plotTable, poolWater, poplarTree, surfaceMask, vegetablePlant, wheatTuft, type Chunk , type KitPlacement } from "./valley";
 
 export type Quality = "low" | "medium" | "high";
@@ -228,6 +229,9 @@ function atlasPaint(atlasTex: THREE.Texture, p: any, tileMeters: number, slot: a
   return texture(atlasTex, tileUV).rgb;
 }
 
+/** A window a little in front of a home, so it does not sink into the house it belongs to. */
+const hzOffset = (z: number, r: { range(a: number, b: number): number }): number => z + r.range(-2, 2);
+
 export class ValleyRenderer {
   private renderer!: THREE.WebGPURenderer;
   private readonly scene = new THREE.Scene();
@@ -235,6 +239,21 @@ export class ValleyRenderer {
   private pipeline: THREE.RenderPipeline | null = null;
   private readonly materials = new Map<SceneMaterialId, THREE.Material>();
   private readonly waterTime = uniform(0);
+  /** How much of the land lies under snow: 0 outside winter, 1 in winter (setSeason). */
+  private readonly snowCover = uniform(0);
+  /** What drifts through the air in each season: leaves in autumn, snow in winter; none in spring or summer. */
+  private drift: (THREE.InstancedMesh | null)[] = [null, null, null, null];
+  /** The game's clock: the hour of solar time and the day of the year, or null while no clock has been given. */
+  private clock: { hour: number; day: number; times: Record<Prayer, number> } | null = null;
+  /** 0 by day, 1 at full night: drives the lit windows, the candles and the lanterns. */
+  private night = 0;
+  /** Warm points of light: windows in the village, candles in the mosque, a lantern on each cart. */
+  private glows!: THREE.InstancedMesh;
+  private lanterns!: THREE.InstancedMesh;
+  private glowMat!: THREE.MeshBasicMaterial;
+  private lanternMat!: THREE.MeshBasicMaterial;
+  /** Each walker's way from home to the mosque's court, for the prayers. */
+  private mosqueRoutes: Walk[] = [];
   private readonly disposables: Array<{ dispose(): void }> = [];
   private sky!: SkyMesh;
   private sun!: THREE.DirectionalLight;
@@ -345,6 +364,13 @@ export class ValleyRenderer {
   private cartRoads: Array<ReadonlyArray<readonly [number, number]>> = [];
   private lastTime = 0;
   private rain!: THREE.LineSegments;
+  /** Each drift's own speed of fall and of sway, by season. */
+  private static readonly DRIFT_MOTION = [
+    { fall: 2.2, sway: 4, spin: 0.6 },
+    null,
+    { fall: 3.4, sway: 6, spin: 1.1 },
+    { fall: 1.6, sway: 2.5, spin: 0.2 },
+  ] as const;
   private readonly raycaster = new THREE.Raycaster();
 
   static async create(canvas: HTMLCanvasElement, textures: Map<TextureKind, TextureData>, options: ValleyOptions): Promise<ValleyRenderer> {
@@ -833,6 +859,69 @@ export class ValleyRenderer {
     this.rain.frustumCulled = false;
     scene.add(this.rain);
     this.disposables.push(ringGeo, ringMat, rainGeo, rainMat);
+    // The seasons in the air: one instanced mesh each, of small flat flakes at random angles that the whole cloud
+    // carries down and sideways (render). Leaves in autumn and snow in winter; nothing in spring or summer, so that
+    // nothing but snow ever looks like snow (founder, 29 November 2026: snow only in winter).
+    const driftOf = (count: number, size: number, colours: [number, number, number][], seedName: string) => {
+      const r = rng.fork(seedName);
+      const geo = new THREE.PlaneGeometry(size, size * 0.62);
+      const mat = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, transparent: true, opacity: 0.92, fog: true, depthWrite: false });
+      const mesh = new THREE.InstancedMesh(geo, mat, count);
+      const m4 = new THREE.Matrix4();
+      const q = new THREE.Quaternion();
+      const e = new THREE.Euler();
+      const c = new THREE.Color();
+      for (let i = 0; i < count; i++) {
+        e.set(r.range(0, Math.PI), r.range(0, Math.PI), r.range(0, Math.PI));
+        q.setFromEuler(e);
+        const k = r.range(0.7, 1.3);
+        m4.compose(new THREE.Vector3(r.range(-420, 560), r.range(0, 240), r.range(-260, 340)), q, new THREE.Vector3(k, k, k));
+        mesh.setMatrixAt(i, m4);
+        const [cr, cg, cb] = colours[Math.floor(r.range(0, colours.length))]!;
+        mesh.setColorAt(i, c.setRGB(cr, cg, cb, THREE.SRGBColorSpace));
+      }
+      mesh.instanceMatrix.needsUpdate = true;
+      mesh.instanceColor!.needsUpdate = true;
+      mesh.visible = false;
+      mesh.frustumCulled = false;
+      mesh.renderOrder = 4;
+      scene.add(mesh);
+      this.disposables.push(geo, mat);
+      return mesh;
+    };
+    // Fewer flakes and leaves at the lighter presets: the same weather, drawn more simply.
+    const airShare = { low: 0.35, medium: 0.65, high: 1 }[this.options.quality] ?? 1;
+    this.drift[2] = driftOf(Math.round(2600 * airShare), 1.1, [[0.85, 0.42, 0.12], [0.72, 0.3, 0.1], [0.9, 0.66, 0.2], [0.6, 0.38, 0.16]], "leaves");
+    this.drift[3] = driftOf(Math.round(5200 * airShare), 0.45, [[1, 1, 1], [0.94, 0.96, 1]], "snow");
+    // Night lights: the windows of the village and of the scattered houses, candles in the mosque, and a lantern on
+    // each cart. Small warm shapes that glow (they take the bloom where the preset has it); they show as night falls.
+    const glowGeo = new THREE.BoxGeometry(0.7, 0.9, 0.12);
+    this.glowMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 0.72, 0.36).multiplyScalar(3), transparent: true, opacity: 0, fog: true, toneMapped: false });
+    const spots: [number, number, number][] = [];
+    const gr = rng.fork("windows");
+    for (let i = 0; i < 64; i++) {
+      const [hx, hz] = this.homeOf(i);
+      spots.push([hx + gr.range(-2, 2), hzOffset(hz, gr), gr.range(0, Math.PI * 2)]);
+    }
+    for (const lot of HOUSE_LOTS) spots.push([lot.x + gr.range(-3, 3), lot.z + gr.range(-3, 3), gr.range(0, Math.PI * 2)]);
+    for (let i = 0; i < 10; i++) spots.push([MOSQUE[0] + gr.range(-6, 6), MOSQUE[1] + gr.range(-4, 4), gr.range(0, Math.PI * 2)]);
+    this.glows = new THREE.InstancedMesh(glowGeo, this.glowMat, spots.length);
+    spots.forEach(([x, z, yaw], i) => {
+      const m4 = new THREE.Matrix4().makeRotationY(yaw);
+      m4.setPosition(x, heightAt(x, z, seed) + gr.range(1.6, 3.4), z);
+      this.glows.setMatrixAt(i, m4);
+    });
+    this.glows.instanceMatrix.needsUpdate = true;
+    this.glows.visible = false;
+    this.glows.frustumCulled = false;
+    scene.add(this.glows);
+    const lanternGeo = new THREE.SphereGeometry(0.28, 8, 6);
+    this.lanternMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 0.66, 0.3).multiplyScalar(4), transparent: true, opacity: 0, fog: true, toneMapped: false });
+    this.lanterns = new THREE.InstancedMesh(lanternGeo, this.lanternMat, CARTS);
+    this.lanterns.visible = false;
+    this.lanterns.frustumCulled = false;
+    scene.add(this.lanterns);
+    this.disposables.push(glowGeo, this.glowMat, lanternGeo, this.lanternMat);
 
     // ---- After the picture is drawn: corners darkened where things meet (High), and a little glow (Medium and High) ----
     if (preset.occlusion || preset.glow) {
@@ -1021,6 +1110,12 @@ export class ValleyRenderer {
       wild = mix(wild, surfaceSoft, cover);
       colour = mix(wild, plotPaint, uv().x).mul(detail.colour);
     }
+    // Winter: snow lies on the hill and the high ground, and dusts the plain in patches. The patches come from the
+    // place itself, so the same ground is white every winter.
+    const height = smoothstep(6, 36, positionWorld.y);
+    const patch = smoothstep(-0.35, 0.55, sin(p.x.mul(0.11)).mul(sin(p.y.mul(0.13))).add(sin(p.x.mul(0.031).add(p.y.mul(0.027))).mul(0.5)).add(0.25));
+    const snowAmount = this.snowCover.mul(mix(float(0.16), float(0.96), height)).mul(mix(float(0.35), float(1), patch)).clamp(0, 1);
+    colour = mix(colour, vec3(0.86, 0.88, 0.92), snowAmount);
     m.colorNode = colour;
     m.normalNode = detail.normal;
     return m;
@@ -1582,6 +1677,9 @@ export class ValleyRenderer {
     this.sky.cloudDensity.value = skyOf.density;
     this.sky.sunPosition.value.set(...atm.sunDirection);
     this.applySky();
+    // Snow lies in winter, and each season has its own drift in the air (rain takes the place of snow).
+    this.snowCover.value = season === 3 ? 1 : 0;
+    this.showDrift();
     // The trees take the season's colours.
     for (const g of this.groves) {
       const base = TREE_TINT[g.kind][season] ?? TREE_TINT[g.kind][0]!;
@@ -1646,9 +1744,54 @@ export class ValleyRenderer {
     }
   }
 
+  /**
+   * The game's clock: the hour of solar time (0–24) and the day of the year. The sun moves with it, night falls and
+   * the lights come on, and the village goes to the mosque at the prayers. A light chosen for a picture in Photo
+   * Mode takes the clock's place while it is chosen. Cheap enough to call several times a second.
+   */
+  setClock(hour: number, day: number): void {
+    if (!this.clock || this.clock.day !== day) this.clock = { hour, day, times: prayerTimes(day) };
+    else this.clock.hour = hour;
+    if (this.lightPreview) return;
+    const sun = sunAt(day, hour);
+    const atm = SEASON_LIGHT[this.season] ?? SEASON_LIGHT[0]!;
+    // Daylight from the sun's height: full a little above the horizon, nothing a little below it; the warm colour of
+    // a low sun; and a faint blue of the moon and the stars at night, so the valley is dim, never black.
+    const up = Math.max(0, Math.min(1, (sun.elevation + 4) / 14));
+    const low = Math.max(0, Math.min(1, 1 - sun.elevation / 25));
+    this.night = Math.max(0, Math.min(1, (2 - sun.elevation) / 10));
+    const dir = sunFrom(sun.azimuth, Math.max(2, sun.elevation));
+    this.sunDirection = sun.elevation > 0 ? dir : sunFrom((sun.azimuth + 180) % 360, 35);
+    this.sun.color = color([atm.sunColor[0], atm.sunColor[1] * (1 - 0.25 * low), atm.sunColor[2] * (1 - 0.45 * low)]);
+    this.sun.intensity = sun.elevation > 0 ? atm.sunIntensity * up * (this.raining ? 0.42 : 1) : 0.35 * this.night;
+    if (sun.elevation <= 0) this.sun.color = color([0.55, 0.65, 0.95]);
+    this.hemi.intensity = atm.ambientIntensity * (this.raining ? 0.2 : 0.06) * (0.25 + 0.75 * up);
+    this.renderer.toneMappingExposure = atm.exposure * (0.45 + 0.55 * up);
+    this.sky.sunPosition.value.set(...dir);
+    if (this.skyPaint) this.skyPaint.color.setScalar(0.12 + 0.88 * up);
+    const fog = this.scene.fog as THREE.FogExp2;
+    fog.color = color([atm.fogColor[0] * (0.15 + 0.85 * up), atm.fogColor[1] * (0.17 + 0.83 * up), atm.fogColor[2] * (0.25 + 0.75 * up)]);
+    if (this.pose) {
+      this.shadowAt = "";
+      this.fitShadow(this.pose);
+    }
+    // The lights: off by day, coming on through dusk, full at night.
+    this.glows.visible = this.lanterns.visible = this.night > 0.02;
+    this.glowMat.opacity = this.lanternMat.opacity = this.night;
+  }
+
+  /** The season's drift is shown, the others hidden; on a day of rain the snow gives way to the rain. */
+  private showDrift(): void {
+    this.drift.forEach((d, i) => {
+      if (d) d.visible = i === this.season;
+    });
+  }
+
   /** Shows the valley as the game's state has it. */
   setLook(look: ValleyLook): void {
     this.setSeason(look.season);
+    // A summer day is never overcast, whatever the rules' weather says of the river.
+    if (this.season === 1) look = { ...look, rain: false };
     if (look.rain !== this.raining) {
       // A day of rain is overcast: the sun is dimmed, the sky closes over, and the light comes more from all round.
       this.raining = look.rain;
@@ -1659,7 +1802,10 @@ export class ValleyRenderer {
       this.sky.cloudCoverage.value = look.rain ? 0.9 : this.skyCover;
       this.applySky();
     }
-    this.rain.visible = look.rain;
+    // The weather the founder asked for (29 November 2026): rain falls in spring and autumn on the valley's rainy
+    // days, summer is always sunny, and in winter the snow falls instead of rain.
+    this.rain.visible = look.rain && (this.season === 0 || this.season === 2);
+    this.showDrift();
     // The pool rises and falls between its floor and its brim.
     this.poolMesh.position.y = this.poolFloor + 0.5 + 2.6 * Math.max(0, Math.min(1, look.pool));
     this.poolMesh.visible = look.pool > 0.02;
@@ -1778,6 +1924,8 @@ export class ValleyRenderer {
       const target = targets[i % Math.max(1, targets.length)] ?? [VILLAGE[0], VILLAGE[1]];
       this.walkRoutes.push(this.wayBetween(this.homeOf(i), target));
     }
+    // And each one's way to the mosque's court, north of its hall, for the prayers.
+    if (this.mosqueRoutes.length < this.walkers) for (let i = this.mosqueRoutes.length; i < this.walkers; i++) this.mosqueRoutes.push(this.wayBetween(this.homeOf(i), [MOSQUE[0] + ((i * 7) % 11) - 5, MOSQUE[1] - 14 + ((i * 5) % 7) - 3]));
 
     // A field that is being brought in has people at work in it: pickers at the olive trees, reapers in a line that
     // crosses the corn as it is cut. They are there because the harvest is, and go when it is done.
@@ -1938,6 +2086,15 @@ export class ValleyRenderer {
     const still = this.options.reducedMotion;
     this.waterTime.value = still ? 0 : timeSeconds;
     if (this.rain.visible && !still) this.rain.position.y = -((timeSeconds * 160) % 60);
+    // The season's drift falls and sways; the cloud is 240 m tall and wraps, so the fall never runs out. Held still
+    // where motion is reduced.
+    const d = this.drift[this.season];
+    const motion = ValleyRenderer.DRIFT_MOTION[this.season];
+    if (d && d.visible && motion && !still) {
+      d.position.y = -((timeSeconds * motion.fall) % 120);
+      d.position.x = Math.sin(timeSeconds * 0.23) * motion.sway;
+      d.rotation.y = Math.sin(timeSeconds * 0.11) * motion.spin * 0.05;
+    }
     // People: each goes out from the village to a place of work and back, at a walking pace.
     const body = this.bodies.instanceMatrix.array as Float32Array;
     const seed = this.options.seed;
@@ -1946,11 +2103,31 @@ export class ValleyRenderer {
     for (let i = 0; i < n; i++) {
       const walk = this.walkRoutes[i];
       if (!walk) continue;
-      // Out along the way and back, at a walking pace of a metre and a half a second, each in its own time.
-      const u = ((still ? 0 : timeSeconds) * 1.5) / walk.length + (i * 0.37) % 1;
-      const phase = ((u % 2) + 2) % 2;
-      along(walk, (phase > 1 ? 2 - phase : phase) * walk.length, at);
-      const heading = at.yaw + (phase > 1 ? Math.PI : 0);
+      // At a prayer, most of the village walks to the mosque before it, stays through it and walks home after it;
+      // a few keep at their work. At night, between the last prayer and the first, people are at home.
+      const prayer = this.clock ? towardMosque(this.clock.hour, this.clock.times) : null;
+      const goes = i % 5 !== 4;
+      let heading: number;
+      if (prayer && goes && this.mosqueRoutes[i]) {
+        const way = this.mosqueRoutes[i]!;
+        // Each sets off a little before or after the others, and they gather in the court.
+        const stagger = ((i * 0.13) % 0.25);
+        const f = Math.max(0, Math.min(1, prayer.going ? (prayer.at - stagger) / (1 - stagger) : prayer.at));
+        along(way, f * way.length, at);
+        heading = at.yaw + (prayer.going ? 0 : Math.PI);
+      } else if (this.night > 0.6 && (!prayer || !goes)) {
+        // Indoors: hidden below the ground at home.
+        const [hx, hz] = this.homeOf(i);
+        walkingMatrix(body, i * 16, hx, heightAt(hx, hz, seed) - 6, hz, 0, 0, 0.001);
+        this.strides[i] = 0;
+        continue;
+      } else {
+        // Out along the way and back, at a walking pace of a metre and a half a second, each in its own time.
+        const u = ((still ? 0 : timeSeconds) * 1.5) / walk.length + (i * 0.37) % 1;
+        const phase = ((u % 2) + 2) % 2;
+        along(walk, (phase > 1 ? 2 - phase : phase) * walk.length, at);
+        heading = at.yaw + (phase > 1 ? Math.PI : 0);
+      }
       const step = timeSeconds * 6 + i;
       const bob = still ? 0 : 0.04 * Math.abs(Math.sin(step));
       walkingMatrix(body, i * 16, at.x, heightAt(at.x, at.z, seed) + 0.05 + bob, at.z, heading, still ? 0 : 0.04 * Math.sin(step), 1.15);
@@ -2024,6 +2201,16 @@ export class ValleyRenderer {
       const ox = this.oxLegs.instanceMatrix.array as Float32Array;
       const swing = still ? 0 : 0.32 * Math.sin(timeSeconds * 3.2 + i);
       OX_LEGS.forEach((j, k) => limbMatrix(ox, (i * 4 + k) * 16, carts, i * 16, j[0], j[1], j[2], k === 0 || k === 3 ? swing : -swing));
+    }
+    // A lantern hangs at the front of each cart; it is lit at night.
+    if (this.lanterns.visible) {
+      const lan = this.lanterns.instanceMatrix.array as Float32Array;
+      for (let i = 0; i < CARTS; i++) {
+        const o = i * 16;
+        const fx = carts[o + 8]!, fz = carts[o + 10]!;
+        instanceMatrix(lan, o, carts[o + 12]! + fx * 2.2, carts[o + 13]! + 2.3, carts[o + 14]! + fz * 2.2, 0, 1, 1, 1);
+      }
+      this.lanterns.instanceMatrix.needsUpdate = true;
     }
     (this.oxen.instanceMatrix.array as Float32Array).set(carts);
     this.carts.instanceMatrix.needsUpdate = true;

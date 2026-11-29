@@ -14,7 +14,7 @@ const browser = await chromium.launch({ channel: "chrome", headless: false, args
 const page = await (await browser.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 })).newPage();
 const errors: string[] = [];
 page.on("pageerror", (e) => errors.push(String(e)));
-await page.goto(served.base + "/games/granada/index.html?lang=en&fresh=1&seed=7&music=off&q=high&debug=1");
+await page.goto(served.base + "/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=high&debug=1");
 await page.waitForFunction("Boolean(window.__GR__ && window.__GR__.ready)");
 await page.locator("#brief-start").click();
 await page.waitForFunction("window.__GR__.threeD === 'on'", undefined, { timeout: 180000 });
