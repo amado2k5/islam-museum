@@ -1,0 +1,349 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "preset": "medium",
+  "seed": 7,
+  "seconds": 30,
+  "warmupSeconds": 5,
+  "order": "before/after/after/before",
+  "samples": [
+    {
+      "name": "before",
+      "releaseCommit": "f6d1dc9799c8b0ffcfb052bac2dde50d8bb5a6be",
+      "counters": {
+        "atMs": 36973,
+        "frames": {
+          "frames": 3593,
+          "durationMs": 29991,
+          "meanMs": 8.347,
+          "p50Ms": 8.3,
+          "p95Ms": 9.1,
+          "p99Ms": 9.3,
+          "maxMs": 25.5,
+          "minMs": 7.3,
+          "over16_7": 3,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 119.803,
+          "longestUnder30FpsMs": 0
+        },
+        "loops": 3,
+        "heapMb": 191,
+        "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+        "contexts": {
+          "webgpu": 1
+        },
+        "intervals": 1,
+        "workers": 0,
+        "listeners": 173,
+        "audio": {
+          "contexts": 0,
+          "nodesMade": 0
+        },
+        "provided": {
+          "renderer": {
+            "drawCalls": 952,
+            "triangles": 2177186,
+            "geometries": 259,
+            "textures": 86,
+            "cpuRenderMs": 3.699999988079071,
+            "engine": "three r187 webgpu",
+            "pixels": [
+              1920,
+              923
+            ],
+            "walkers": 9,
+            "atWork": 0,
+            "models": [
+              "granada/ground-atlas",
+              "granada/tile-lime-plaster-wall",
+              "granada/tile-clay-roof",
+              "granada/tile-timber-planks",
+              "granada/tile-rubble-stone-wall",
+              "granada/tile-rammed-earth-wall",
+              "granada/tile-river-water",
+              "granada/tile-canal-water",
+              "granada/sierra-strips",
+              "granada/town",
+              "granada/town-lod1",
+              "granada/landmarks",
+              "granada/landmarks-lod1",
+              "granada/palace-lod1",
+              "granada/palace",
+              "granada/catalogue-castle",
+              "granada/catalogue-castle-lod1",
+              "granada/sky-spring-morning",
+              "granada/animals/sheep",
+              "granada/animals/goat",
+              "granada/animals/horse",
+              "granada/animals/ox",
+              "granada/animals/donkey",
+              "granada/animals/camel",
+              "granada/mill",
+              "granada/mill-lod1",
+              "granada/sky-winter-overcast",
+              "granada/sky-summer-midday",
+              "granada/sky-autumn-afternoon"
+            ],
+            "modelFailures": [],
+            "eased": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "after",
+      "releaseCommit": "89cee55bc887c3b8a8c165c590dbe3ec152080ba",
+      "counters": {
+        "atMs": 37110,
+        "frames": {
+          "frames": 3595,
+          "durationMs": 29999.8,
+          "meanMs": 8.345,
+          "p50Ms": 8.3,
+          "p95Ms": 9.1,
+          "p99Ms": 9.3,
+          "maxMs": 24.9,
+          "minMs": 7.3,
+          "over16_7": 3,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 119.834,
+          "longestUnder30FpsMs": 0
+        },
+        "loops": 3,
+        "heapMb": 337.1,
+        "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+        "contexts": {
+          "webgpu": 1
+        },
+        "intervals": 1,
+        "workers": 0,
+        "listeners": 307,
+        "audio": {
+          "contexts": 0,
+          "nodesMade": 0
+        },
+        "provided": {
+          "renderer": {
+            "drawCalls": 410,
+            "triangles": 2184468,
+            "geometries": 258,
+            "textures": 86,
+            "cpuRenderMs": 2.5,
+            "engine": "three r187 webgpu",
+            "pixels": [
+              1920,
+              923
+            ],
+            "walkers": 9,
+            "atWork": 0,
+            "models": [
+              "granada/ground-atlas",
+              "granada/tile-lime-plaster-wall",
+              "granada/tile-clay-roof",
+              "granada/tile-timber-planks",
+              "granada/tile-rubble-stone-wall",
+              "granada/tile-rammed-earth-wall",
+              "granada/tile-river-water",
+              "granada/tile-canal-water",
+              "granada/sierra-strips",
+              "granada/town",
+              "granada/town-lod1",
+              "granada/landmarks",
+              "granada/landmarks-lod1",
+              "granada/palace-lod1",
+              "granada/palace",
+              "granada/catalogue-castle",
+              "granada/catalogue-castle-lod1",
+              "granada/sky-spring-morning",
+              "granada/mill",
+              "granada/animals/sheep",
+              "granada/animals/goat",
+              "granada/animals/horse",
+              "granada/animals/ox",
+              "granada/animals/donkey",
+              "granada/animals/camel",
+              "granada/mill-lod1",
+              "granada/sky-winter-overcast",
+              "granada/sky-summer-midday",
+              "granada/sky-autumn-afternoon"
+            ],
+            "modelFailures": [],
+            "eased": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "after",
+      "releaseCommit": "89cee55bc887c3b8a8c165c590dbe3ec152080ba",
+      "counters": {
+        "atMs": 37027,
+        "frames": {
+          "frames": 3597,
+          "durationMs": 30000.3,
+          "meanMs": 8.34,
+          "p50Ms": 8.3,
+          "p95Ms": 9.1,
+          "p99Ms": 9.3,
+          "maxMs": 16.7,
+          "minMs": 7.3,
+          "over16_7": 2,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 119.899,
+          "longestUnder30FpsMs": 0
+        },
+        "loops": 3,
+        "heapMb": 316.3,
+        "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+        "contexts": {
+          "webgpu": 1
+        },
+        "intervals": 1,
+        "workers": 0,
+        "listeners": 90,
+        "audio": {
+          "contexts": 0,
+          "nodesMade": 0
+        },
+        "provided": {
+          "renderer": {
+            "drawCalls": 410,
+            "triangles": 2184468,
+            "geometries": 258,
+            "textures": 86,
+            "cpuRenderMs": 2.399999976158142,
+            "engine": "three r187 webgpu",
+            "pixels": [
+              1920,
+              923
+            ],
+            "walkers": 9,
+            "atWork": 0,
+            "models": [
+              "granada/ground-atlas",
+              "granada/tile-lime-plaster-wall",
+              "granada/tile-clay-roof",
+              "granada/tile-timber-planks",
+              "granada/tile-rubble-stone-wall",
+              "granada/tile-rammed-earth-wall",
+              "granada/tile-river-water",
+              "granada/tile-canal-water",
+              "granada/sierra-strips",
+              "granada/town",
+              "granada/town-lod1",
+              "granada/landmarks",
+              "granada/landmarks-lod1",
+              "granada/palace-lod1",
+              "granada/palace",
+              "granada/catalogue-castle",
+              "granada/catalogue-castle-lod1",
+              "granada/sky-spring-morning",
+              "granada/mill",
+              "granada/animals/sheep",
+              "granada/animals/goat",
+              "granada/animals/horse",
+              "granada/animals/ox",
+              "granada/animals/donkey",
+              "granada/animals/camel",
+              "granada/mill-lod1",
+              "granada/sky-winter-overcast",
+              "granada/sky-summer-midday",
+              "granada/sky-autumn-afternoon"
+            ],
+            "modelFailures": [],
+            "eased": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "before",
+      "releaseCommit": "f6d1dc9799c8b0ffcfb052bac2dde50d8bb5a6be",
+      "counters": {
+        "atMs": 37169,
+        "frames": {
+          "frames": 3594,
+          "durationMs": 29999.7,
+          "meanMs": 8.347,
+          "p50Ms": 8.3,
+          "p95Ms": 9.1,
+          "p99Ms": 9.3,
+          "maxMs": 25,
+          "minMs": 7.3,
+          "over16_7": 3,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 119.801,
+          "longestUnder30FpsMs": 0
+        },
+        "loops": 3,
+        "heapMb": 190.8,
+        "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+        "contexts": {
+          "webgpu": 1
+        },
+        "intervals": 1,
+        "workers": 0,
+        "listeners": 165,
+        "audio": {
+          "contexts": 0,
+          "nodesMade": 0
+        },
+        "provided": {
+          "renderer": {
+            "drawCalls": 952,
+            "triangles": 2177186,
+            "geometries": 259,
+            "textures": 86,
+            "cpuRenderMs": 3.699999988079071,
+            "engine": "three r187 webgpu",
+            "pixels": [
+              1920,
+              923
+            ],
+            "walkers": 9,
+            "atWork": 0,
+            "models": [
+              "granada/ground-atlas",
+              "granada/tile-lime-plaster-wall",
+              "granada/tile-clay-roof",
+              "granada/tile-timber-planks",
+              "granada/tile-rubble-stone-wall",
+              "granada/tile-rammed-earth-wall",
+              "granada/tile-river-water",
+              "granada/tile-canal-water",
+              "granada/sierra-strips",
+              "granada/town",
+              "granada/town-lod1",
+              "granada/landmarks",
+              "granada/landmarks-lod1",
+              "granada/palace-lod1",
+              "granada/palace",
+              "granada/catalogue-castle",
+              "granada/catalogue-castle-lod1",
+              "granada/sky-spring-morning",
+              "granada/animals/sheep",
+              "granada/animals/goat",
+              "granada/animals/horse",
+              "granada/animals/ox",
+              "granada/animals/donkey",
+              "granada/mill",
+              "granada/animals/camel",
+              "granada/mill-lod1",
+              "granada/sky-winter-overcast",
+              "granada/sky-summer-midday",
+              "granada/sky-autumn-afternoon"
+            ],
+            "modelFailures": [],
+            "eased": 0
+          }
+        }
+      }
+    }
+  ]
+}

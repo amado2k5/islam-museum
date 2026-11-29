@@ -79,3 +79,11 @@
 - Profile: 443 visible town mesh submissions collapse into 106 material/cell batches; all 372,680 town triangles remain. The local Low startup sample falls from 727 to 352 total draw calls. Some additional offscreen triangles are submitted because culling now uses the material/cell bounds; the full six-pair triangle guard remains binding.
 - Five focused tests pass for transformed vertices, triangle counts, tints, UVs, shadows, LOD pairing (including singleton surfaces), transparent sorting and borrowed-resource ownership. Typecheck passes; the before/after screenshots retain the scene. Full measurements and release gates follow.
 - The original failed measurements are preserved as `perf-2026-11-29-before-batching.json` and `.md`; the fixed baseline is untouched.
+
+### C3 correction validated — supersedes the earlier blocked state
+
+- All six 60-second samples now pass the unchanged 15% growth guard. Both viewports: Low 352 draw calls (−26.67% vs baseline), Medium 368 (−25.81%), High 603 (−28.98%). Triangle growth is 9.79%, 8.05%, and 5.42%; no model-load failures.
+- Near/far/near camera checks pass with no missing or overlapping distance units. The gap inventory remains 12/21 (57.1%). Five geometry/LOD/ownership invariant tests pass.
+- Matched A/B/B/A at 1920×1080 Medium: p95 9.1 ms in all four samples. Reported JS heap is 190.8–191.0 MB before and 316.3–337.1 MB after: vertex batching trades memory for fewer submissions. The six-pair timing variability and culling tradeoff are retained in the evidence, not discarded.
+- All five final gates pass: 84 test files / 2,153 gaming tests, typecheck, seven-language strings, release build, and 41 Worker tests. Baseline checksum remains 332450b6fea52e78c68e834bab05548316dc56d08004389c3964db7bd1821016.
+- Review evidence: town-batching-2026-11-29.md, the before/after performance reports, town-batches-2026-11-29.json and frame-comparison-2026-11-29.json. PR/merge status is also recorded on the common board.
