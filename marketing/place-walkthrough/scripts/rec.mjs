@@ -60,11 +60,16 @@ const ease = {
 };
 
 export class Rec {
-  static async open({ width, height, dpr = 1, lang = "en", kind = "mouse", colorScheme = "dark", quality = 92 }) {
-    const browser = await chromium.launch({ headless: true, args: ["--force-color-profile=srgb", "--hide-scrollbars", "--use-angle=metal", "--enable-gpu", "--ignore-gpu-blocklist"] });
+  // `channel` ("chrome") uses the installed Chrome; `asBrowser` gives the page that Chrome's own user agent without
+  // the word "Headless" and passes over the page's Content Security Policy so the pointer can be drawn (for a game
+  // whose device check refuses a headless browser; the page's code is not changed).
+  static async open({ width, height, dpr = 1, lang = "en", kind = "mouse", colorScheme = "dark", quality = 92, channel, asBrowser = false }) {
+    const browser = await chromium.launch({ headless: true, channel, args: ["--force-color-profile=srgb", "--hide-scrollbars", "--use-angle=metal", "--enable-gpu", "--ignore-gpu-blocklist"] });
+    let userAgent;
+    if (asBrowser) { const p = await browser.newPage(); userAgent = (await p.evaluate(() => navigator.userAgent)).replace("HeadlessChrome", "Chrome"); await p.close(); }
     const context = await browser.newContext({
       viewport: { width, height }, deviceScaleFactor: dpr, colorScheme, reducedMotion: "no-preference",
-      locale: lang === "ar" ? "ar" : "en-CA", hasTouch: false,
+      locale: lang === "ar" ? "ar" : "en-CA", hasTouch: false, ...(asBrowser ? { userAgent, bypassCSP: true } : {}),
     });
     await context.addInitScript(pointerInit, [kind, seekAnimations.toString()]);
     const page = await context.newPage();

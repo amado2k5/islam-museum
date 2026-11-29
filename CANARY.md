@@ -22,6 +22,14 @@ open a new block on top with the new version and today's date.
 
   56 whole games for each, played with the art in place on this machine's local host, with no problem. The 15 files (290 KB) are recorded as `daily/decorations` and staged for the founder's media upload.
 
+### Added
+- **Walkthrough films of Hudhud: The Atlas of Wonders, in Arabic and in English** (`marketing/hudhud-walkthrough/`, the founder's request of 28 November 2026). The scripts play the whole journey and film it frame by frame from a local release with its painted art: the opening story, choosing the explorer, the Atlas, all thirteen rooms with every puzzle solved and every door flown through, and the end.
+  - **Narration:** a young girl's voice, in Modern Standard Arabic for one set and English for the other. There are real silences between her lines, which are placed only where she has something to say. Every line was written from what the screen shows at that moment.
+  - **Shapes:** each language has a 16:9 film of the whole journey and a vertical highlights cut under three minutes with captions burned in.
+  - **Disclosure:** every end card and description says the narration is an AI-generated voice in a dramatised play-through, in Arabic too for the Arabic set, and that the game is a prototype with 13 of its 50 pages built.
+  - **Not in git:** the films themselves, which are not published.
+  - **Recorder:** the place-walkthrough recorder can now open the installed Chrome with its own user agent, for a game whose device check refuses a headless browser.
+
 ### Fixed
 - **The Lamp of the Ages' time dial now has its name for screen readers.** The daily games' shared element helper set a label's `for` as a JavaScript property, which does nothing, so the dial's "Time dial" label was never linked to it, and a screen reader announced an unnamed slider. Found by an automated accessibility scan (axe, run by GitHub Copilot on this machine's local host). The games' own checks now also wait without evaluating text as code, which the games' security policy forbids, and the daily-games check expects the prototype label only on games still marked prototype.
 ### Breaking

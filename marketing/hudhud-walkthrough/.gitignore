@@ -1,0 +1,10 @@
+# Recordings, voice, renders and the voice environment stay out of git (AGENTS.md: no media in the repository).
+.venv-kokoro/
+voice/
+footage/
+build/
+renders/
+scratch/
+*.wav
+*.mp4
+*.png
