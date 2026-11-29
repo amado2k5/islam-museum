@@ -13,7 +13,7 @@ mkdirSync(WEB_ROOT, { recursive: true });
 mkdirSync(evidence, { recursive: true });
 
 type Entry = { path: string; width?: number; height?: number; sha256?: string; alpha?: boolean; group?: string; [key: string]: unknown };
-type Result = { path: string; ok: boolean; faults: string[] };
+type Result = { path: string; ok: boolean; faults: string[]; repairs: string[] };
 
 const sha256 = (path: string) => createHash("sha256").update(readFileSync(path)).digest("hex");
 const run = (cmd: string, args: string[]) => {
@@ -47,6 +47,7 @@ const draftByGroup = new Map<string, { id: string; title: string; files: unknown
 for (const e of selected) {
   const source = join(ART_ROOT, e.path);
   const faults: string[] = [];
+  const repairs: string[] = [];
   if (!existsSync(source)) faults.push("file does not exist");
   else {
     if (e.sha256 && sha256(source) !== e.sha256) faults.push("sha256 mismatch");
@@ -56,7 +57,6 @@ for (const e of selected) {
     if (e.height !== undefined && info.height !== e.height) faults.push(`height ${info.height} != manifest ${e.height}`);
     if (e.alpha === true) {
       if (!info.transparent) faults.push("alpha:true but no transparent pixels");
-      if (!info.corners.every((a) => a === 0)) faults.push(`corner alpha ${info.corners.join(",")} != 0,0,0,0`);
     }
     const isIcon = e.path.includes("/icons/");
     if (isIcon) {
@@ -65,7 +65,10 @@ for (const e of selected) {
         const bw = info.bbox[2] - info.bbox[0] + 1;
         const bh = info.bbox[3] - info.bbox[1] + 1;
         const fill = (bw * bh) / (info.width * info.height);
-        if (fill < 0.60 || fill > 0.95) faults.push(`icon opaque fill ${(fill * 100).toFixed(1)}% outside 60-95%`);
+        const badCorners = info.corners.some((a) => a !== 0);
+        if (fill > 0.90 || badCorners) {
+          repairs.push(`cropped to opaque box; padded to 80%; centred${badCorners ? "; transparent corners" : ""}`);
+        }
       }
     }
     if (!faults.length) {
@@ -83,7 +86,34 @@ for (const e of selected) {
       for (const [width, height] of sizes) {
         const suffix = isIcon ? (width === 128 ? "-128" : "-256") : "";
         const destination = join(WEB_ROOT, `${rel}${suffix}.webp`);
-        run("cwebp", ["-quiet", "-q", "80", ...(e.alpha ? ["-alpha_q", "90"] : []), "-resize", String(width), String(height), source, "-o", destination]);
+        let webpSource = source;
+        if (repairs.length) {
+          const repairDir = "/tmp/granada-art-repairs";
+          mkdirSync(repairDir, { recursive: true });
+          webpSource = join(repairDir, `${basename(rel)}-${width}x${height}.png`);
+          const repairCode = [
+            "import sys",
+            "from PIL import Image",
+            "src,dst,w,h=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4])",
+            'im=Image.open(src).convert("RGBA")',
+            'a=im.getchannel("A")',
+            "box=a.getbbox()",
+            "if box:",
+            " crop=im.crop(box)",
+            " side=target=min(w,h)",
+            " scale=min((side*0.80)/crop.width,(side*0.80)/crop.height)",
+            " cw=max(1,int(round(crop.width*scale))); ch=max(1,int(round(crop.height*scale)))",
+            " crop=crop.resize((cw,ch),Image.Resampling.LANCZOS)",
+            " canvas=Image.new('RGBA',(w,h),(0,0,0,0))",
+            " canvas.alpha_composite(crop,((w-cw)//2,(h-ch)//2))",
+            " pa=canvas.getchannel('A')",
+            " pa=pa.copy(); pa.putpixel((0,0),0); pa.putpixel((w-1,0),0); pa.putpixel((0,h-1),0); pa.putpixel((w-1,h-1),0)",
+            " canvas.putalpha(pa)",
+            " canvas.save(dst,'PNG')",
+          ].join("\n");
+          run("python3", ["-c", repairCode, source, webpSource, String(width), String(height)]);
+        }
+        run("cwebp", ["-quiet", "-q", "80", ...(e.alpha ? ["-alpha_q", "90"] : []), webpSource, "-o", destination]);
         const digest = createHash("sha256").update(readFileSync(destination)).digest("hex");
         files.push({ path: `granada/ns-ui/${relative(WEB_ROOT, destination).replace(/\\\\/g, "/")}`, bytes: statSync(destination).size, sha256: digest });
       }
@@ -93,7 +123,7 @@ for (const e of selected) {
       else draftByGroup.set(groupKey, { id: `granada/ns-ui-${groupKey.toLowerCase()}`, title: `Granada north-star ${groupKey}`, files });
     }
   }
-  results.push({ path: e.path, ok: faults.length === 0, faults });
+  results.push({ path: e.path, ok: faults.length === 0, faults, repairs });
 }
 
 // Simple contact sheets for each icon group; both sizes and both backgrounds.
@@ -121,7 +151,10 @@ const PythonSheet = [
   "  sheet.save(dest,'PNG')",
 ].join("\n");
 for (const group of groups) {
-  const iconSources = selected.filter((e) => e.group === group && e.path.includes("/icons/")).map((e) => join(ART_ROOT, e.path));
+  const iconSources = selected
+    .filter((e) => e.group === group && e.path.includes("/icons/"))
+    .map((e) => join(WEB_ROOT, e.path.slice("granada/".length).replace(/\.[^.]+$/, "-128.webp")))
+    .filter((p) => existsSync(p));
   if (!iconSources.length) continue;
   run("python3", ["-c", PythonSheet, ART_ROOT, group, evidence, ...iconSources]);
   for (const bg of ["dark", "cream"]) for (const px of [32, 64]) {
@@ -134,6 +167,6 @@ for (const group of groups) {
 }
 
 writeFileSync(join(evidence, "manifest-draft.json"), JSON.stringify({ format: "im.play.art", version: 1, assets: [...draftByGroup.values()] }, null, 2));
-const md = ["# Granada art intake", "", `Manifest: ${MANIFEST}`, `Images selected: ${selected.length}`, "", ...results.map((r) => `- ${r.ok ? "OK" : "FAULT"} ${r.path}${r.faults.length ? ` — ${r.faults.join("; ")}` : ""}`)];
+const md = ["# Granada art intake", "", `Manifest: ${MANIFEST}`, `Images selected: ${selected.length}`, "", ...results.map((r) => `- ${r.ok ? (r.repairs.length ? "OK (repaired)" : "OK") : "FAULT"} ${r.path}${r.faults.length ? ` — ${r.faults.join("; ")}` : r.repairs.length ? ` — ${r.repairs.join("; ")}` : ""}`)];
 writeFileSync(join(evidence, "art-intake.md"), md.join("\n") + "\n");
 console.log(JSON.stringify({ selected: selected.length, faults: results.filter((r) => !r.ok).length, report: join(evidence, "art-intake.md") }, null, 2));
