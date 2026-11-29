@@ -1,0 +1,2402 @@
+[
+  {
+    "width": 1280,
+    "height": 800,
+    "preset": "low",
+    "loaded": {
+      "atMs": 2060,
+      "frames": {
+        "frames": 77,
+        "durationMs": 1991.6,
+        "meanMs": 25.865,
+        "p50Ms": 8.3,
+        "p95Ms": 41.6,
+        "p99Ms": 1150,
+        "maxMs": 1150,
+        "minMs": 7.5,
+        "over16_7": 7,
+        "over33_3": 5,
+        "over50": 3,
+        "avgFps": 38.662,
+        "longestUnder30FpsMs": 1208.4
+      },
+      "loops": 4,
+      "heapMb": 149.2,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 92,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 443,
+          "triangles": 2048657,
+          "geometries": 244,
+          "textures": 72,
+          "cpuRenderMs": 2.800000011920929,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1280,
+            647
+          ],
+          "walkers": 14,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "counters": {
+      "atMs": 62119,
+      "frames": {
+        "frames": 7197,
+        "durationMs": 59991.2,
+        "meanMs": 8.336,
+        "p50Ms": 8.3,
+        "p95Ms": 8.9,
+        "p99Ms": 9.2,
+        "maxMs": 16.7,
+        "minMs": 7.3,
+        "over16_7": 1,
+        "over33_3": 0,
+        "over50": 0,
+        "avgFps": 119.968,
+        "longestUnder30FpsMs": 0
+      },
+      "loops": 3,
+      "heapMb": 119.7,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 94,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 463,
+          "triangles": 2358379,
+          "geometries": 274,
+          "textures": 74,
+          "cpuRenderMs": 2.699999988079071,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1280,
+            647
+          ],
+          "walkers": 9,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning",
+            "granada/animals/sheep",
+            "granada/animals/goat",
+            "granada/animals/horse",
+            "granada/animals/ox",
+            "granada/animals/donkey",
+            "granada/animals/camel",
+            "granada/mill",
+            "granada/mill-lod1",
+            "granada/sky-winter-overcast",
+            "granada/sky-summer-midday"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "debug": {
+      "buildings": [
+        {
+          "name": "house-0",
+          "position": [
+            84,
+            6.494148915436495,
+            162
+          ],
+          "boundingBox": {
+            "min": [
+              78.05583851254767,
+              6.494148915436495,
+              156.55352580841162
+            ],
+            "max": [
+              89.97487159669886,
+              15.050654652741184,
+              167.6120430304432
+            ]
+          },
+          "baseHeight": 6.494148915436495,
+          "groundY": 6.580427296737044
+        },
+        {
+          "name": "house-1",
+          "position": [
+            126,
+            7.128061768792722,
+            158
+          ],
+          "boundingBox": {
+            "min": [
+              121.69753492323404,
+              7.128061768792722,
+              152.45708308400287
+            ],
+            "max": [
+              130.30246507676594,
+              21.658616769097897,
+              163.54291691599713
+            ]
+          },
+          "baseHeight": 7.128061768792722,
+          "groundY": 7.217777379162926
+        },
+        {
+          "name": "house-2",
+          "position": [
+            166,
+            7.680253407664342,
+            164
+          ],
+          "boundingBox": {
+            "min": [
+              156.20308304831013,
+              7.680253407664342,
+              156.52539906579622
+            ],
+            "max": [
+              175.6717785149235,
+              21.444590270228428,
+              170.75922803758326
+            ]
+          },
+          "baseHeight": 7.680253407664342,
+          "groundY": 7.832666998925874
+        },
+        {
+          "name": "house-3",
+          "position": [
+            46,
+            5.961638329511021,
+            168
+          ],
+          "boundingBox": {
+            "min": [
+              40.313166358946354,
+              5.961638329511021,
+              162.79291989766145
+            ],
+            "max": [
+              51.686833641053646,
+              16.04251662540946,
+              173.20708010233855
+            ]
+          },
+          "baseHeight": 5.961638329511021,
+          "groundY": 6.0589451184800245
+        },
+        {
+          "name": "house-4",
+          "position": [
+            206,
+            8.227521093076122,
+            170
+          ],
+          "boundingBox": {
+            "min": [
+              196.57987810956965,
+              8.227521093076122,
+              160.77386437411332
+            ],
+            "max": [
+              215.42012209757544,
+              19.669001419728648,
+              179.2261362955304
+            ]
+          },
+          "baseHeight": 8.227521093076122,
+          "groundY": 8.367933695822538
+        },
+        {
+          "name": "house-5",
+          "position": [
+            88,
+            6.439426326602331,
+            210
+          ],
+          "boundingBox": {
+            "min": [
+              78.69976848263035,
+              6.439426326602331,
+              200.69976848263033
+            ],
+            "max": [
+              97.30023151736965,
+              15.930570802539219,
+              219.30023151736967
+            ]
+          },
+          "baseHeight": 6.439426326602331,
+          "groundY": 6.562359585361696
+        },
+        {
+          "name": "house-6",
+          "position": [
+            130,
+            7.105660910867301,
+            206
+          ],
+          "boundingBox": {
+            "min": [
+              124.57061174223806,
+              7.105660910867301,
+              200.467641636472
+            ],
+            "max": [
+              135.42938825776193,
+              17.18653920676574,
+              210.75839328544347
+            ]
+          },
+          "baseHeight": 7.105660910867301,
+          "groundY": 7.195606530968707
+        },
+        {
+          "name": "house-7",
+          "position": [
+            170,
+            7.787055512563486,
+            212
+          ],
+          "boundingBox": {
+            "min": [
+              163.31631577601075,
+              7.787055512563486,
+              206.02333634450451
+            ],
+            "max": [
+              176.68368422398925,
+              19.429762641088267,
+              217.97666365549549
+            ]
+          },
+          "baseHeight": 7.787055512563486,
+          "groundY": 7.878165946667886
+        },
+        {
+          "name": "house-8",
+          "position": [
+            50,
+            5.976921777850128,
+            216
+          ],
+          "boundingBox": {
+            "min": [
+              42.0283859680993,
+              5.976921777850128,
+              208.4183165833566
+            ],
+            "max": [
+              58.02825106839655,
+              17.140487856989836,
+              223.3667558564277
+            ]
+          },
+          "baseHeight": 5.976921777850128,
+          "groundY": 6.08753283850072
+        },
+        {
+          "name": "house-9",
+          "position": [
+            210,
+            8.277113910538322,
+            218
+          ],
+          "boundingBox": {
+            "min": [
+              205.55278962202505,
+              8.277113910538322,
+              212.71490671621672
+            ],
+            "max": [
+              214.44721037797495,
+              20.929569965225824,
+              223.28509328378328
+            ]
+          },
+          "baseHeight": 8.277113910538322,
+          "groundY": 8.340999826816708
+        }
+      ],
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 540,
+        "lod1Visible": 116,
+        "lod1Hidden": 0
+      },
+      "shadows": {
+        "enabled": true,
+        "sunCasts": true,
+        "mapSize": [
+          1024,
+          1024
+        ]
+      }
+    }
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "preset": "medium",
+    "loaded": {
+      "atMs": 2308,
+      "frames": {
+        "frames": 115,
+        "durationMs": 2275,
+        "meanMs": 19.783,
+        "p50Ms": 8.3,
+        "p95Ms": 17.3,
+        "p99Ms": 75,
+        "maxMs": 1158.5,
+        "minMs": 7.5,
+        "over16_7": 7,
+        "over33_3": 4,
+        "over50": 2,
+        "avgFps": 50.549,
+        "longestUnder30FpsMs": 1158.5
+      },
+      "loops": 4,
+      "heapMb": 234.8,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 92,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 459,
+          "triangles": 2378096,
+          "geometries": 244,
+          "textures": 83,
+          "cpuRenderMs": 3,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1280,
+            647
+          ],
+          "walkers": 14,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "counters": {
+      "atMs": 62403,
+      "frames": {
+        "frames": 7198,
+        "durationMs": 60000.1,
+        "meanMs": 8.336,
+        "p50Ms": 8.3,
+        "p95Ms": 9.1,
+        "p99Ms": 9.3,
+        "maxMs": 16.7,
+        "minMs": 7.2,
+        "over16_7": 1,
+        "over33_3": 0,
+        "over50": 0,
+        "avgFps": 119.966,
+        "longestUnder30FpsMs": 0
+      },
+      "loops": 3,
+      "heapMb": 202.6,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 120,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 479,
+          "triangles": 2687818,
+          "geometries": 274,
+          "textures": 85,
+          "cpuRenderMs": 2.900000035762787,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1280,
+            647
+          ],
+          "walkers": 9,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning",
+            "granada/animals/sheep",
+            "granada/animals/goat",
+            "granada/animals/horse",
+            "granada/animals/ox",
+            "granada/animals/donkey",
+            "granada/mill",
+            "granada/animals/camel",
+            "granada/mill-lod1",
+            "granada/sky-winter-overcast",
+            "granada/sky-summer-midday"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "debug": {
+      "buildings": [
+        {
+          "name": "house-0",
+          "position": [
+            84,
+            6.494148915436495,
+            162
+          ],
+          "boundingBox": {
+            "min": [
+              78.05583851254767,
+              6.494148915436495,
+              156.55352580841162
+            ],
+            "max": [
+              89.97487159669886,
+              15.050654652741184,
+              167.6120430304432
+            ]
+          },
+          "baseHeight": 6.494148915436495,
+          "groundY": 6.580427296737044
+        },
+        {
+          "name": "house-1",
+          "position": [
+            126,
+            7.128061768792722,
+            158
+          ],
+          "boundingBox": {
+            "min": [
+              121.69753492323404,
+              7.128061768792722,
+              152.45708308400287
+            ],
+            "max": [
+              130.30246507676594,
+              21.658616769097897,
+              163.54291691599713
+            ]
+          },
+          "baseHeight": 7.128061768792722,
+          "groundY": 7.217777379162926
+        },
+        {
+          "name": "house-2",
+          "position": [
+            166,
+            7.680253407664342,
+            164
+          ],
+          "boundingBox": {
+            "min": [
+              156.20308304831013,
+              7.680253407664342,
+              156.52539906579622
+            ],
+            "max": [
+              175.6717785149235,
+              21.444590270228428,
+              170.75922803758326
+            ]
+          },
+          "baseHeight": 7.680253407664342,
+          "groundY": 7.832666998925874
+        },
+        {
+          "name": "house-3",
+          "position": [
+            46,
+            5.961638329511021,
+            168
+          ],
+          "boundingBox": {
+            "min": [
+              40.313166358946354,
+              5.961638329511021,
+              162.79291989766145
+            ],
+            "max": [
+              51.686833641053646,
+              16.04251662540946,
+              173.20708010233855
+            ]
+          },
+          "baseHeight": 5.961638329511021,
+          "groundY": 6.0589451184800245
+        },
+        {
+          "name": "house-4",
+          "position": [
+            206,
+            8.227521093076122,
+            170
+          ],
+          "boundingBox": {
+            "min": [
+              196.57987810956965,
+              8.227521093076122,
+              160.77386437411332
+            ],
+            "max": [
+              215.42012209757544,
+              19.669001419728648,
+              179.2261362955304
+            ]
+          },
+          "baseHeight": 8.227521093076122,
+          "groundY": 8.367933695822538
+        },
+        {
+          "name": "house-5",
+          "position": [
+            88,
+            6.439426326602331,
+            210
+          ],
+          "boundingBox": {
+            "min": [
+              78.69976848263035,
+              6.439426326602331,
+              200.69976848263033
+            ],
+            "max": [
+              97.30023151736965,
+              15.930570802539219,
+              219.30023151736967
+            ]
+          },
+          "baseHeight": 6.439426326602331,
+          "groundY": 6.562359585361696
+        },
+        {
+          "name": "house-6",
+          "position": [
+            130,
+            7.105660910867301,
+            206
+          ],
+          "boundingBox": {
+            "min": [
+              124.57061174223806,
+              7.105660910867301,
+              200.467641636472
+            ],
+            "max": [
+              135.42938825776193,
+              17.18653920676574,
+              210.75839328544347
+            ]
+          },
+          "baseHeight": 7.105660910867301,
+          "groundY": 7.195606530968707
+        },
+        {
+          "name": "house-7",
+          "position": [
+            170,
+            7.787055512563486,
+            212
+          ],
+          "boundingBox": {
+            "min": [
+              163.31631577601075,
+              7.787055512563486,
+              206.02333634450451
+            ],
+            "max": [
+              176.68368422398925,
+              19.429762641088267,
+              217.97666365549549
+            ]
+          },
+          "baseHeight": 7.787055512563486,
+          "groundY": 7.878165946667886
+        },
+        {
+          "name": "house-8",
+          "position": [
+            50,
+            5.976921777850128,
+            216
+          ],
+          "boundingBox": {
+            "min": [
+              42.0283859680993,
+              5.976921777850128,
+              208.4183165833566
+            ],
+            "max": [
+              58.02825106839655,
+              17.140487856989836,
+              223.3667558564277
+            ]
+          },
+          "baseHeight": 5.976921777850128,
+          "groundY": 6.08753283850072
+        },
+        {
+          "name": "house-9",
+          "position": [
+            210,
+            8.277113910538322,
+            218
+          ],
+          "boundingBox": {
+            "min": [
+              205.55278962202505,
+              8.277113910538322,
+              212.71490671621672
+            ],
+            "max": [
+              214.44721037797495,
+              20.929569965225824,
+              223.28509328378328
+            ]
+          },
+          "baseHeight": 8.277113910538322,
+          "groundY": 8.340999826816708
+        }
+      ],
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 540,
+        "lod1Visible": 116,
+        "lod1Hidden": 0
+      },
+      "shadows": {
+        "enabled": true,
+        "sunCasts": true,
+        "mapSize": [
+          2048,
+          2048
+        ]
+      }
+    }
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "preset": "high",
+    "loaded": {
+      "atMs": 2461,
+      "frames": {
+        "frames": 121,
+        "durationMs": 2425,
+        "meanMs": 20.041,
+        "p50Ms": 8.3,
+        "p95Ms": 16.7,
+        "p99Ms": 83.3,
+        "maxMs": 1232.6,
+        "minMs": 7.5,
+        "over16_7": 7,
+        "over33_3": 5,
+        "over50": 2,
+        "avgFps": 49.897,
+        "longestUnder30FpsMs": 1275
+      },
+      "loops": 4,
+      "heapMb": 242.5,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 92,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 698,
+          "triangles": 4843150,
+          "geometries": 244,
+          "textures": 87,
+          "cpuRenderMs": 5.399999976158142,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1280,
+            647
+          ],
+          "walkers": 14,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "counters": {
+      "atMs": 63150,
+      "frames": {
+        "frames": 7195,
+        "durationMs": 59991.1,
+        "meanMs": 8.338,
+        "p50Ms": 8.3,
+        "p95Ms": 9,
+        "p99Ms": 9.3,
+        "maxMs": 25,
+        "minMs": 7.3,
+        "over16_7": 2,
+        "over33_3": 0,
+        "over50": 0,
+        "avgFps": 119.934,
+        "longestUnder30FpsMs": 0
+      },
+      "loops": 3,
+      "heapMb": 211.8,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 94,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 728,
+          "triangles": 5307278,
+          "geometries": 274,
+          "textures": 89,
+          "cpuRenderMs": 4.800000011920929,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1280,
+            647
+          ],
+          "walkers": 9,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning",
+            "granada/mill",
+            "granada/animals/sheep",
+            "granada/animals/goat",
+            "granada/animals/horse",
+            "granada/animals/ox",
+            "granada/animals/donkey",
+            "granada/animals/camel",
+            "granada/mill-lod1",
+            "granada/sky-winter-overcast",
+            "granada/sky-summer-midday"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "debug": {
+      "buildings": [
+        {
+          "name": "house-0",
+          "position": [
+            84,
+            6.494148915436495,
+            162
+          ],
+          "boundingBox": {
+            "min": [
+              78.05583851254767,
+              6.494148915436495,
+              156.55352580841162
+            ],
+            "max": [
+              89.97487159669886,
+              15.050654652741184,
+              167.6120430304432
+            ]
+          },
+          "baseHeight": 6.494148915436495,
+          "groundY": 6.580427296737044
+        },
+        {
+          "name": "house-1",
+          "position": [
+            126,
+            7.128061768792722,
+            158
+          ],
+          "boundingBox": {
+            "min": [
+              121.69753492323404,
+              7.128061768792722,
+              152.45708308400287
+            ],
+            "max": [
+              130.30246507676594,
+              21.658616769097897,
+              163.54291691599713
+            ]
+          },
+          "baseHeight": 7.128061768792722,
+          "groundY": 7.217777379162926
+        },
+        {
+          "name": "house-2",
+          "position": [
+            166,
+            7.680253407664342,
+            164
+          ],
+          "boundingBox": {
+            "min": [
+              156.20308304831013,
+              7.680253407664342,
+              156.52539906579622
+            ],
+            "max": [
+              175.6717785149235,
+              21.444590270228428,
+              170.75922803758326
+            ]
+          },
+          "baseHeight": 7.680253407664342,
+          "groundY": 7.832666998925874
+        },
+        {
+          "name": "house-3",
+          "position": [
+            46,
+            5.961638329511021,
+            168
+          ],
+          "boundingBox": {
+            "min": [
+              40.313166358946354,
+              5.961638329511021,
+              162.79291989766145
+            ],
+            "max": [
+              51.686833641053646,
+              16.04251662540946,
+              173.20708010233855
+            ]
+          },
+          "baseHeight": 5.961638329511021,
+          "groundY": 6.0589451184800245
+        },
+        {
+          "name": "house-4",
+          "position": [
+            206,
+            8.227521093076122,
+            170
+          ],
+          "boundingBox": {
+            "min": [
+              196.57987810956965,
+              8.227521093076122,
+              160.77386437411332
+            ],
+            "max": [
+              215.42012209757544,
+              19.669001419728648,
+              179.2261362955304
+            ]
+          },
+          "baseHeight": 8.227521093076122,
+          "groundY": 8.367933695822538
+        },
+        {
+          "name": "house-5",
+          "position": [
+            88,
+            6.439426326602331,
+            210
+          ],
+          "boundingBox": {
+            "min": [
+              78.69976848263035,
+              6.439426326602331,
+              200.69976848263033
+            ],
+            "max": [
+              97.30023151736965,
+              15.930570802539219,
+              219.30023151736967
+            ]
+          },
+          "baseHeight": 6.439426326602331,
+          "groundY": 6.562359585361696
+        },
+        {
+          "name": "house-6",
+          "position": [
+            130,
+            7.105660910867301,
+            206
+          ],
+          "boundingBox": {
+            "min": [
+              124.57061174223806,
+              7.105660910867301,
+              200.467641636472
+            ],
+            "max": [
+              135.42938825776193,
+              17.18653920676574,
+              210.75839328544347
+            ]
+          },
+          "baseHeight": 7.105660910867301,
+          "groundY": 7.195606530968707
+        },
+        {
+          "name": "house-7",
+          "position": [
+            170,
+            7.787055512563486,
+            212
+          ],
+          "boundingBox": {
+            "min": [
+              163.31631577601075,
+              7.787055512563486,
+              206.02333634450451
+            ],
+            "max": [
+              176.68368422398925,
+              19.429762641088267,
+              217.97666365549549
+            ]
+          },
+          "baseHeight": 7.787055512563486,
+          "groundY": 7.878165946667886
+        },
+        {
+          "name": "house-8",
+          "position": [
+            50,
+            5.976921777850128,
+            216
+          ],
+          "boundingBox": {
+            "min": [
+              42.0283859680993,
+              5.976921777850128,
+              208.4183165833566
+            ],
+            "max": [
+              58.02825106839655,
+              17.140487856989836,
+              223.3667558564277
+            ]
+          },
+          "baseHeight": 5.976921777850128,
+          "groundY": 6.08753283850072
+        },
+        {
+          "name": "house-9",
+          "position": [
+            210,
+            8.277113910538322,
+            218
+          ],
+          "boundingBox": {
+            "min": [
+              205.55278962202505,
+              8.277113910538322,
+              212.71490671621672
+            ],
+            "max": [
+              214.44721037797495,
+              20.929569965225824,
+              223.28509328378328
+            ]
+          },
+          "baseHeight": 8.277113910538322,
+          "groundY": 8.340999826816708
+        }
+      ],
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 540,
+        "lod1Visible": 116,
+        "lod1Hidden": 0
+      },
+      "shadows": {
+        "enabled": true,
+        "sunCasts": true,
+        "mapSize": [
+          4096,
+          4096
+        ]
+      }
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "preset": "low",
+    "loaded": {
+      "atMs": 2640,
+      "frames": {
+        "frames": 103,
+        "durationMs": 2600,
+        "meanMs": 25.243,
+        "p50Ms": 8.3,
+        "p95Ms": 25.8,
+        "p99Ms": 116.7,
+        "maxMs": 1516.6,
+        "minMs": 7.4,
+        "over16_7": 6,
+        "over33_3": 5,
+        "over50": 3,
+        "avgFps": 39.615,
+        "longestUnder30FpsMs": 1550
+      },
+      "loops": 4,
+      "heapMb": 147.1,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 97,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 443,
+          "triangles": 2048657,
+          "geometries": 244,
+          "textures": 72,
+          "cpuRenderMs": 3,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1920,
+            927
+          ],
+          "walkers": 14,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "counters": {
+      "atMs": 62702,
+      "frames": {
+        "frames": 7138,
+        "durationMs": 60000.2,
+        "meanMs": 8.406,
+        "p50Ms": 8.3,
+        "p95Ms": 9.1,
+        "p99Ms": 9.3,
+        "maxMs": 33.3,
+        "minMs": 7.3,
+        "over16_7": 34,
+        "over33_3": 0,
+        "over50": 0,
+        "avgFps": 118.966,
+        "longestUnder30FpsMs": 0
+      },
+      "loops": 3,
+      "heapMb": 114.7,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 73,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 463,
+          "triangles": 2358379,
+          "geometries": 274,
+          "textures": 74,
+          "cpuRenderMs": 2.399999976158142,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1920,
+            927
+          ],
+          "walkers": 9,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning",
+            "granada/mill",
+            "granada/animals/camel",
+            "granada/animals/sheep",
+            "granada/animals/goat",
+            "granada/animals/horse",
+            "granada/animals/ox",
+            "granada/animals/donkey",
+            "granada/mill-lod1",
+            "granada/sky-winter-overcast",
+            "granada/sky-summer-midday"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "debug": {
+      "buildings": [
+        {
+          "name": "house-0",
+          "position": [
+            84,
+            6.494148915436495,
+            162
+          ],
+          "boundingBox": {
+            "min": [
+              78.05583851254767,
+              6.494148915436495,
+              156.55352580841162
+            ],
+            "max": [
+              89.97487159669886,
+              15.050654652741184,
+              167.6120430304432
+            ]
+          },
+          "baseHeight": 6.494148915436495,
+          "groundY": 6.580427296737044
+        },
+        {
+          "name": "house-1",
+          "position": [
+            126,
+            7.128061768792722,
+            158
+          ],
+          "boundingBox": {
+            "min": [
+              121.69753492323404,
+              7.128061768792722,
+              152.45708308400287
+            ],
+            "max": [
+              130.30246507676594,
+              21.658616769097897,
+              163.54291691599713
+            ]
+          },
+          "baseHeight": 7.128061768792722,
+          "groundY": 7.217777379162926
+        },
+        {
+          "name": "house-2",
+          "position": [
+            166,
+            7.680253407664342,
+            164
+          ],
+          "boundingBox": {
+            "min": [
+              156.20308304831013,
+              7.680253407664342,
+              156.52539906579622
+            ],
+            "max": [
+              175.6717785149235,
+              21.444590270228428,
+              170.75922803758326
+            ]
+          },
+          "baseHeight": 7.680253407664342,
+          "groundY": 7.832666998925874
+        },
+        {
+          "name": "house-3",
+          "position": [
+            46,
+            5.961638329511021,
+            168
+          ],
+          "boundingBox": {
+            "min": [
+              40.313166358946354,
+              5.961638329511021,
+              162.79291989766145
+            ],
+            "max": [
+              51.686833641053646,
+              16.04251662540946,
+              173.20708010233855
+            ]
+          },
+          "baseHeight": 5.961638329511021,
+          "groundY": 6.0589451184800245
+        },
+        {
+          "name": "house-4",
+          "position": [
+            206,
+            8.227521093076122,
+            170
+          ],
+          "boundingBox": {
+            "min": [
+              196.57987810956965,
+              8.227521093076122,
+              160.77386437411332
+            ],
+            "max": [
+              215.42012209757544,
+              19.669001419728648,
+              179.2261362955304
+            ]
+          },
+          "baseHeight": 8.227521093076122,
+          "groundY": 8.367933695822538
+        },
+        {
+          "name": "house-5",
+          "position": [
+            88,
+            6.439426326602331,
+            210
+          ],
+          "boundingBox": {
+            "min": [
+              78.69976848263035,
+              6.439426326602331,
+              200.69976848263033
+            ],
+            "max": [
+              97.30023151736965,
+              15.930570802539219,
+              219.30023151736967
+            ]
+          },
+          "baseHeight": 6.439426326602331,
+          "groundY": 6.562359585361696
+        },
+        {
+          "name": "house-6",
+          "position": [
+            130,
+            7.105660910867301,
+            206
+          ],
+          "boundingBox": {
+            "min": [
+              124.57061174223806,
+              7.105660910867301,
+              200.467641636472
+            ],
+            "max": [
+              135.42938825776193,
+              17.18653920676574,
+              210.75839328544347
+            ]
+          },
+          "baseHeight": 7.105660910867301,
+          "groundY": 7.195606530968707
+        },
+        {
+          "name": "house-7",
+          "position": [
+            170,
+            7.787055512563486,
+            212
+          ],
+          "boundingBox": {
+            "min": [
+              163.31631577601075,
+              7.787055512563486,
+              206.02333634450451
+            ],
+            "max": [
+              176.68368422398925,
+              19.429762641088267,
+              217.97666365549549
+            ]
+          },
+          "baseHeight": 7.787055512563486,
+          "groundY": 7.878165946667886
+        },
+        {
+          "name": "house-8",
+          "position": [
+            50,
+            5.976921777850128,
+            216
+          ],
+          "boundingBox": {
+            "min": [
+              42.0283859680993,
+              5.976921777850128,
+              208.4183165833566
+            ],
+            "max": [
+              58.02825106839655,
+              17.140487856989836,
+              223.3667558564277
+            ]
+          },
+          "baseHeight": 5.976921777850128,
+          "groundY": 6.08753283850072
+        },
+        {
+          "name": "house-9",
+          "position": [
+            210,
+            8.277113910538322,
+            218
+          ],
+          "boundingBox": {
+            "min": [
+              205.55278962202505,
+              8.277113910538322,
+              212.71490671621672
+            ],
+            "max": [
+              214.44721037797495,
+              20.929569965225824,
+              223.28509328378328
+            ]
+          },
+          "baseHeight": 8.277113910538322,
+          "groundY": 8.340999826816708
+        }
+      ],
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 540,
+        "lod1Visible": 116,
+        "lod1Hidden": 0
+      },
+      "shadows": {
+        "enabled": true,
+        "sunCasts": true,
+        "mapSize": [
+          1024,
+          1024
+        ]
+      }
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "preset": "medium",
+    "loaded": {
+      "atMs": 3780,
+      "frames": {
+        "frames": 235,
+        "durationMs": 3741.634,
+        "meanMs": 15.922,
+        "p50Ms": 8.3,
+        "p95Ms": 8.9,
+        "p99Ms": 50,
+        "maxMs": 1475.1,
+        "minMs": 7.4,
+        "over16_7": 7,
+        "over33_3": 5,
+        "over50": 2,
+        "avgFps": 62.807,
+        "longestUnder30FpsMs": 1475.1
+      },
+      "loops": 4,
+      "heapMb": 234,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 97,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 459,
+          "triangles": 2378096,
+          "geometries": 244,
+          "textures": 83,
+          "cpuRenderMs": 3.699999988079071,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1920,
+            927
+          ],
+          "walkers": 14,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "counters": {
+      "atMs": 63847,
+      "frames": {
+        "frames": 7105,
+        "durationMs": 59995.8,
+        "meanMs": 8.444,
+        "p50Ms": 8.3,
+        "p95Ms": 9.2,
+        "p99Ms": 16.3,
+        "maxMs": 25.5,
+        "minMs": 7.3,
+        "over16_7": 46,
+        "over33_3": 0,
+        "over50": 0,
+        "avgFps": 118.425,
+        "longestUnder30FpsMs": 0
+      },
+      "loops": 3,
+      "heapMb": 213.4,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 166,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 479,
+          "triangles": 2687818,
+          "geometries": 274,
+          "textures": 85,
+          "cpuRenderMs": 2.800000011920929,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1920,
+            927
+          ],
+          "walkers": 9,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning",
+            "granada/animals/sheep",
+            "granada/animals/goat",
+            "granada/animals/horse",
+            "granada/animals/ox",
+            "granada/animals/donkey",
+            "granada/animals/camel",
+            "granada/mill",
+            "granada/mill-lod1",
+            "granada/sky-winter-overcast",
+            "granada/sky-summer-midday"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "debug": {
+      "buildings": [
+        {
+          "name": "house-0",
+          "position": [
+            84,
+            6.494148915436495,
+            162
+          ],
+          "boundingBox": {
+            "min": [
+              78.05583851254767,
+              6.494148915436495,
+              156.55352580841162
+            ],
+            "max": [
+              89.97487159669886,
+              15.050654652741184,
+              167.6120430304432
+            ]
+          },
+          "baseHeight": 6.494148915436495,
+          "groundY": 6.580427296737044
+        },
+        {
+          "name": "house-1",
+          "position": [
+            126,
+            7.128061768792722,
+            158
+          ],
+          "boundingBox": {
+            "min": [
+              121.69753492323404,
+              7.128061768792722,
+              152.45708308400287
+            ],
+            "max": [
+              130.30246507676594,
+              21.658616769097897,
+              163.54291691599713
+            ]
+          },
+          "baseHeight": 7.128061768792722,
+          "groundY": 7.217777379162926
+        },
+        {
+          "name": "house-2",
+          "position": [
+            166,
+            7.680253407664342,
+            164
+          ],
+          "boundingBox": {
+            "min": [
+              156.20308304831013,
+              7.680253407664342,
+              156.52539906579622
+            ],
+            "max": [
+              175.6717785149235,
+              21.444590270228428,
+              170.75922803758326
+            ]
+          },
+          "baseHeight": 7.680253407664342,
+          "groundY": 7.832666998925874
+        },
+        {
+          "name": "house-3",
+          "position": [
+            46,
+            5.961638329511021,
+            168
+          ],
+          "boundingBox": {
+            "min": [
+              40.313166358946354,
+              5.961638329511021,
+              162.79291989766145
+            ],
+            "max": [
+              51.686833641053646,
+              16.04251662540946,
+              173.20708010233855
+            ]
+          },
+          "baseHeight": 5.961638329511021,
+          "groundY": 6.0589451184800245
+        },
+        {
+          "name": "house-4",
+          "position": [
+            206,
+            8.227521093076122,
+            170
+          ],
+          "boundingBox": {
+            "min": [
+              196.57987810956965,
+              8.227521093076122,
+              160.77386437411332
+            ],
+            "max": [
+              215.42012209757544,
+              19.669001419728648,
+              179.2261362955304
+            ]
+          },
+          "baseHeight": 8.227521093076122,
+          "groundY": 8.367933695822538
+        },
+        {
+          "name": "house-5",
+          "position": [
+            88,
+            6.439426326602331,
+            210
+          ],
+          "boundingBox": {
+            "min": [
+              78.69976848263035,
+              6.439426326602331,
+              200.69976848263033
+            ],
+            "max": [
+              97.30023151736965,
+              15.930570802539219,
+              219.30023151736967
+            ]
+          },
+          "baseHeight": 6.439426326602331,
+          "groundY": 6.562359585361696
+        },
+        {
+          "name": "house-6",
+          "position": [
+            130,
+            7.105660910867301,
+            206
+          ],
+          "boundingBox": {
+            "min": [
+              124.57061174223806,
+              7.105660910867301,
+              200.467641636472
+            ],
+            "max": [
+              135.42938825776193,
+              17.18653920676574,
+              210.75839328544347
+            ]
+          },
+          "baseHeight": 7.105660910867301,
+          "groundY": 7.195606530968707
+        },
+        {
+          "name": "house-7",
+          "position": [
+            170,
+            7.787055512563486,
+            212
+          ],
+          "boundingBox": {
+            "min": [
+              163.31631577601075,
+              7.787055512563486,
+              206.02333634450451
+            ],
+            "max": [
+              176.68368422398925,
+              19.429762641088267,
+              217.97666365549549
+            ]
+          },
+          "baseHeight": 7.787055512563486,
+          "groundY": 7.878165946667886
+        },
+        {
+          "name": "house-8",
+          "position": [
+            50,
+            5.976921777850128,
+            216
+          ],
+          "boundingBox": {
+            "min": [
+              42.0283859680993,
+              5.976921777850128,
+              208.4183165833566
+            ],
+            "max": [
+              58.02825106839655,
+              17.140487856989836,
+              223.3667558564277
+            ]
+          },
+          "baseHeight": 5.976921777850128,
+          "groundY": 6.08753283850072
+        },
+        {
+          "name": "house-9",
+          "position": [
+            210,
+            8.277113910538322,
+            218
+          ],
+          "boundingBox": {
+            "min": [
+              205.55278962202505,
+              8.277113910538322,
+              212.71490671621672
+            ],
+            "max": [
+              214.44721037797495,
+              20.929569965225824,
+              223.28509328378328
+            ]
+          },
+          "baseHeight": 8.277113910538322,
+          "groundY": 8.340999826816708
+        }
+      ],
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 540,
+        "lod1Visible": 116,
+        "lod1Hidden": 0
+      },
+      "shadows": {
+        "enabled": true,
+        "sunCasts": true,
+        "mapSize": [
+          2048,
+          2048
+        ]
+      }
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "preset": "high",
+    "loaded": {
+      "atMs": 2911,
+      "frames": {
+        "frames": 150,
+        "durationMs": 2875.8,
+        "meanMs": 19.172,
+        "p50Ms": 8.3,
+        "p95Ms": 9.4,
+        "p99Ms": 133.3,
+        "maxMs": 1382.9,
+        "minMs": 7.3,
+        "over16_7": 7,
+        "over33_3": 5,
+        "over50": 2,
+        "avgFps": 52.159,
+        "longestUnder30FpsMs": 1425.2
+      },
+      "loops": 4,
+      "heapMb": 250.2,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 97,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 698,
+          "triangles": 4843150,
+          "geometries": 244,
+          "textures": 87,
+          "cpuRenderMs": 4.800000011920929,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1920,
+            927
+          ],
+          "walkers": 14,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "counters": {
+      "atMs": 63039,
+      "frames": {
+        "frames": 7113,
+        "durationMs": 60000.2,
+        "meanMs": 8.435,
+        "p50Ms": 8.3,
+        "p95Ms": 9.2,
+        "p99Ms": 16.3,
+        "maxMs": 33.3,
+        "minMs": 7.3,
+        "over16_7": 42,
+        "over33_3": 0,
+        "over50": 0,
+        "avgFps": 118.55,
+        "longestUnder30FpsMs": 0
+      },
+      "loops": 3,
+      "heapMb": 227.1,
+      "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+      "contexts": {
+        "webgpu": 1
+      },
+      "intervals": 1,
+      "workers": 0,
+      "listeners": 135,
+      "audio": {
+        "contexts": 0,
+        "nodesMade": 0
+      },
+      "provided": {
+        "renderer": {
+          "drawCalls": 728,
+          "triangles": 5307278,
+          "geometries": 274,
+          "textures": 89,
+          "cpuRenderMs": 4.5,
+          "engine": "three r187 webgpu",
+          "pixels": [
+            1920,
+            927
+          ],
+          "walkers": 9,
+          "atWork": 0,
+          "models": [
+            "granada/ground-atlas",
+            "granada/tile-lime-plaster-wall",
+            "granada/tile-clay-roof",
+            "granada/tile-timber-planks",
+            "granada/tile-rubble-stone-wall",
+            "granada/tile-rammed-earth-wall",
+            "granada/tile-river-water",
+            "granada/tile-canal-water",
+            "granada/sierra-strips",
+            "granada/town",
+            "granada/town-lod1",
+            "granada/landmarks",
+            "granada/landmarks-lod1",
+            "granada/palace-lod1",
+            "granada/palace",
+            "granada/catalogue-castle",
+            "granada/catalogue-castle-lod1",
+            "granada/catalogue-works",
+            "granada/catalogue-works-lod1",
+            "granada/catalogue-culture",
+            "granada/catalogue-culture-lod1",
+            "granada/sky-spring-morning",
+            "granada/mill",
+            "granada/animals/sheep",
+            "granada/animals/goat",
+            "granada/animals/horse",
+            "granada/animals/ox",
+            "granada/animals/donkey",
+            "granada/animals/camel",
+            "granada/mill-lod1",
+            "granada/sky-winter-overcast",
+            "granada/sky-summer-midday"
+          ],
+          "modelFailures": [],
+          "eased": 0
+        }
+      }
+    },
+    "debug": {
+      "buildings": [
+        {
+          "name": "house-0",
+          "position": [
+            84,
+            6.494148915436495,
+            162
+          ],
+          "boundingBox": {
+            "min": [
+              78.05583851254767,
+              6.494148915436495,
+              156.55352580841162
+            ],
+            "max": [
+              89.97487159669886,
+              15.050654652741184,
+              167.6120430304432
+            ]
+          },
+          "baseHeight": 6.494148915436495,
+          "groundY": 6.580427296737044
+        },
+        {
+          "name": "house-1",
+          "position": [
+            126,
+            7.128061768792722,
+            158
+          ],
+          "boundingBox": {
+            "min": [
+              121.69753492323404,
+              7.128061768792722,
+              152.45708308400287
+            ],
+            "max": [
+              130.30246507676594,
+              21.658616769097897,
+              163.54291691599713
+            ]
+          },
+          "baseHeight": 7.128061768792722,
+          "groundY": 7.217777379162926
+        },
+        {
+          "name": "house-2",
+          "position": [
+            166,
+            7.680253407664342,
+            164
+          ],
+          "boundingBox": {
+            "min": [
+              156.20308304831013,
+              7.680253407664342,
+              156.52539906579622
+            ],
+            "max": [
+              175.6717785149235,
+              21.444590270228428,
+              170.75922803758326
+            ]
+          },
+          "baseHeight": 7.680253407664342,
+          "groundY": 7.832666998925874
+        },
+        {
+          "name": "house-3",
+          "position": [
+            46,
+            5.961638329511021,
+            168
+          ],
+          "boundingBox": {
+            "min": [
+              40.313166358946354,
+              5.961638329511021,
+              162.79291989766145
+            ],
+            "max": [
+              51.686833641053646,
+              16.04251662540946,
+              173.20708010233855
+            ]
+          },
+          "baseHeight": 5.961638329511021,
+          "groundY": 6.0589451184800245
+        },
+        {
+          "name": "house-4",
+          "position": [
+            206,
+            8.227521093076122,
+            170
+          ],
+          "boundingBox": {
+            "min": [
+              196.57987810956965,
+              8.227521093076122,
+              160.77386437411332
+            ],
+            "max": [
+              215.42012209757544,
+              19.669001419728648,
+              179.2261362955304
+            ]
+          },
+          "baseHeight": 8.227521093076122,
+          "groundY": 8.367933695822538
+        },
+        {
+          "name": "house-5",
+          "position": [
+            88,
+            6.439426326602331,
+            210
+          ],
+          "boundingBox": {
+            "min": [
+              78.69976848263035,
+              6.439426326602331,
+              200.69976848263033
+            ],
+            "max": [
+              97.30023151736965,
+              15.930570802539219,
+              219.30023151736967
+            ]
+          },
+          "baseHeight": 6.439426326602331,
+          "groundY": 6.562359585361696
+        },
+        {
+          "name": "house-6",
+          "position": [
+            130,
+            7.105660910867301,
+            206
+          ],
+          "boundingBox": {
+            "min": [
+              124.57061174223806,
+              7.105660910867301,
+              200.467641636472
+            ],
+            "max": [
+              135.42938825776193,
+              17.18653920676574,
+              210.75839328544347
+            ]
+          },
+          "baseHeight": 7.105660910867301,
+          "groundY": 7.195606530968707
+        },
+        {
+          "name": "house-7",
+          "position": [
+            170,
+            7.787055512563486,
+            212
+          ],
+          "boundingBox": {
+            "min": [
+              163.31631577601075,
+              7.787055512563486,
+              206.02333634450451
+            ],
+            "max": [
+              176.68368422398925,
+              19.429762641088267,
+              217.97666365549549
+            ]
+          },
+          "baseHeight": 7.787055512563486,
+          "groundY": 7.878165946667886
+        },
+        {
+          "name": "house-8",
+          "position": [
+            50,
+            5.976921777850128,
+            216
+          ],
+          "boundingBox": {
+            "min": [
+              42.0283859680993,
+              5.976921777850128,
+              208.4183165833566
+            ],
+            "max": [
+              58.02825106839655,
+              17.140487856989836,
+              223.3667558564277
+            ]
+          },
+          "baseHeight": 5.976921777850128,
+          "groundY": 6.08753283850072
+        },
+        {
+          "name": "house-9",
+          "position": [
+            210,
+            8.277113910538322,
+            218
+          ],
+          "boundingBox": {
+            "min": [
+              205.55278962202505,
+              8.277113910538322,
+              212.71490671621672
+            ],
+            "max": [
+              214.44721037797495,
+              20.929569965225824,
+              223.28509328378328
+            ]
+          },
+          "baseHeight": 8.277113910538322,
+          "groundY": 8.340999826816708
+        }
+      ],
+      "lod": {
+        "active": true,
+        "lod0Visible": 0,
+        "lod0Hidden": 540,
+        "lod1Visible": 116,
+        "lod1Hidden": 0
+      },
+      "shadows": {
+        "enabled": true,
+        "sunCasts": true,
+        "mapSize": [
+          4096,
+          4096
+        ]
+      }
+    }
+  }
+]
