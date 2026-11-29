@@ -3353,12 +3353,17 @@
    "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person or building, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/*). Scaled with cwebp (sprites to 512 pixels, doors to 512 by 768, room layers and object sheets at their size) on this machine",
    "licence": "the museum's media of its own, CC BY-SA 4.0",
    "surfaces": [],
-   "sources": [],
+   "sources": [
+    {
+     "path": "art/hudhud/bird.py",
+     "sha256": "49ec96b88b0a9965ec2bed500851491b4ff12f0961af39f460bd651b85e5fdec"
+    }
+   ],
    "objects": [],
    "placed": {},
    "materials": [],
    "triangles": 0,
-   "bytes": 10014328,
+   "bytes": 9882546,
    "files": [
     {
      "path": "hudhud/animals/camel.webp",
@@ -3372,93 +3377,93 @@
     },
     {
      "path": "hudhud/bird/carrying-object-in-beak.webp",
-     "bytes": 35640,
-     "sha256": "52a3b59a4c31d62e4d65a3f500301df924d0e0a964390cc1a28622b0de6ccb88"
+     "bytes": 23144,
+     "sha256": "4849a65fa65ed3f2230b67343ac3c7dfce13e649294d29d91306c49bc4e52cd3"
     },
     {
      "path": "hudhud/bird/crest-down.webp",
-     "bytes": 27222,
-     "sha256": "8e7b5b68392e74043c7b0d3f18974126803fb66541215674eceaa83a78b7e24a"
+     "bytes": 21334,
+     "sha256": "d1dbf617d80414441b26d05cdc4c89586825325fcc370e2d2ac438716c05758d"
     },
     {
      "path": "hudhud/bird/crest-raised.webp",
-     "bytes": 37060,
-     "sha256": "ad998688619a31f93d0ba6e4118ee3a727dae68164ca690359c5232e225c147a"
+     "bytes": 23834,
+     "sha256": "1c8cfc881c5494d35ab6d414cadc8adf10eec61d0f61b70eeed1e392a882e4d8"
     },
     {
      "path": "hudhud/bird/fly-1.webp",
-     "bytes": 30550,
-     "sha256": "41b11a5426d8286f2379c2d0d56225be899f141257f9588399e0c47f1e9b37ff"
+     "bytes": 32568,
+     "sha256": "364430cf5c9185dd54b54a57cf3478c3f3f327f9e464d5814cc12535ca7fd275"
     },
     {
      "path": "hudhud/bird/fly-2.webp",
-     "bytes": 26592,
-     "sha256": "2bcfa21ca008acdb68d4dc05023ece5048a3b6e3d380f62fa411ae1900a4ba9d"
+     "bytes": 25930,
+     "sha256": "3bff5408c3c79e2db9969d64a8199475630383fc9b8dfc7bc22356a9da532b7d"
     },
     {
      "path": "hudhud/bird/fly-3.webp",
-     "bytes": 28260,
-     "sha256": "bd9692b9b27de664d195f15461fe673dcda04d9c6aa83ebfab56e07ab6ef1b6f"
+     "bytes": 28412,
+     "sha256": "acf5aa07cf3655dd60b38ea5cb49b4ff203a3e77c6e21075f1bd8a6cdc8d9784"
     },
     {
      "path": "hudhud/bird/fly-4.webp",
-     "bytes": 28410,
-     "sha256": "a852867e50c06dda5950bc4ec6a49c335c168a3c17f86f93ff8bc1ce97e45cf2"
+     "bytes": 22222,
+     "sha256": "380be17eda46607b5a9f1fc2b60e8e64b6b5df0e926abbb9df3f5e779218aca5"
     },
     {
      "path": "hudhud/bird/fly-5.webp",
-     "bytes": 29154,
-     "sha256": "eb4acafefe03c46584f1a08a6e5d4e96d9b997b578bfed358448bc7640ec9a34"
+     "bytes": 24462,
+     "sha256": "dc89e4f239c591127b5d14d3f9c662684488c07385e0e4918398bfa4f91083e9"
     },
     {
      "path": "hudhud/bird/fly-6.webp",
-     "bytes": 31108,
-     "sha256": "4fbc75982b349be102dd976b704f0d5d2421dd048ee3f5a185ffb010e3e4e72f"
+     "bytes": 26670,
+     "sha256": "3fef5d2eb07d0937a204cafd2f71d2746e110a9bff7e5b1c06ee18bafc86d5f4"
     },
     {
      "path": "hudhud/bird/happy.webp",
-     "bytes": 42316,
-     "sha256": "317140d75c37f2557bcedf25e2fe1d4be852f21d2838877dfa80eba06dbee6f6"
+     "bytes": 21934,
+     "sha256": "f8591efd1ed300c0e8ef7a82244d60a65e70855540aa0a22392c3ca8c63fde45"
     },
     {
      "path": "hudhud/bird/peck.webp",
-     "bytes": 28058,
-     "sha256": "9039a07a145f89c3478fad8eaa312c78456d63ae74bbd1c3f20de3562fcc2580"
+     "bytes": 19690,
+     "sha256": "77f37aa5a4e1abf428d1ad6ab1bfa6c7db03847ef534e8759ee40a25ab1f1969"
     },
     {
      "path": "hudhud/bird/portrait.webp",
-     "bytes": 20806,
-     "sha256": "d50ad021021c5e4d081b7d6194f6fafbe25299e856c92b92dc0e0c1dacdf95b4"
+     "bytes": 14380,
+     "sha256": "44f79740a3ac2e55c1ec9c4cf75fa4c14fdeaf54152251e285285c5f2d570d62"
     },
     {
      "path": "hudhud/bird/surprised.webp",
-     "bytes": 33904,
-     "sha256": "1f1ae6b86c1a0c8f7824119febe1c14aad2819643f840f5b8eda3d09a1400d32"
+     "bytes": 28566,
+     "sha256": "9e2a4302ee7e629c370cbf337493bd8e2919d89e7984a0908857fecdd9324037"
     },
     {
      "path": "hudhud/bird/thinking.webp",
-     "bytes": 35184,
-     "sha256": "ff37125bedc5544c6d81288f1f5235fb3235e8a9eec84d43ff8faaec83fe2fb5"
+     "bytes": 23274,
+     "sha256": "1d3a44f98c162a1cd5578e0c983e32e4c7e997b492e2bbf96a2d5d8c05d12974"
     },
     {
      "path": "hudhud/bird/walk-1.webp",
-     "bytes": 32602,
-     "sha256": "ad5a81208d5e7e16d32f3d31af00e3bdac1e5eccf9ff3b5d77d9ac59f5456bdf"
+     "bytes": 22434,
+     "sha256": "53eb7d8f0286be85b1d89221fc0c9357e0ed6ead77f745fe9733d790d248e79a"
     },
     {
      "path": "hudhud/bird/walk-2.webp",
-     "bytes": 30482,
-     "sha256": "00e2103e6f08cbacaa0a21c5fa6b5604ef0641e1f892fae6507e8b481a8ecfe3"
+     "bytes": 21258,
+     "sha256": "4710b8c8644e05431ed792dfc04fcb8f496a8e0b2ef47b4a70479fa5eed05c5f"
     },
     {
      "path": "hudhud/bird/walk-3.webp",
-     "bytes": 30698,
-     "sha256": "bc22ed44f0dbd4ee13bbd721e3f1b06881fc671fa16b2563a7e373855993484a"
+     "bytes": 21842,
+     "sha256": "488064c265555293eb31e1d9d290c571a7a39065a8e930ae96605a796ceed9a0"
     },
     {
      "path": "hudhud/bird/walk-4.webp",
-     "bytes": 27886,
-     "sha256": "567b6415e47ed6061df5bff455896e20c76e6ad7bd3a0ae249e53b3df24f3778"
+     "bytes": 22196,
+     "sha256": "605f2466be724c7c9efa3cf9e0303889533c991184e869960f09dbb1bd336bb1"
     },
     {
      "path": "hudhud/figures/al-idrisi.webp",
