@@ -186,9 +186,16 @@ async function main(): Promise<void> {
   // has no full screen for a page (an iPhone), the button is not shown.
   const canFull = typeof document.documentElement.requestFullscreen === "function";
   const fullBtn = el("button", { type: "button", textContent: t("btn_full"), hidden: !canFull, onclick: () => void (document.fullscreenElement ? document.exitFullscreen() : app.requestFullscreen().catch(() => undefined)) });
-  document.addEventListener("fullscreenchange", () => (fullBtn.textContent = t(document.fullscreenElement ? "btn_full_exit" : "btn_full")));
   const musicBox = el("div", { class: "music-corner" });
   const bar = el("header", { class: "bar" }, el("h1", { textContent: t("title") }), el("span", { class: "chip", textContent: t("working_title") }), el("span", { class: "chip chapter", textContent: t("chapter") }), el("span", { class: "grow" }), musicBox, atlasBtn, fullBtn, pauseBtn, settingsBtn);
+  // In full screen the picture fills the height the title bar leaves. The bar wraps to two lines on a smaller screen,
+  // so its real height is measured, not assumed: a fixed allowance cut the pad's buttons off the bottom on such Macs.
+  const fitFull = (): void => app.style.setProperty("--hh-bar", `${Math.ceil(bar.getBoundingClientRect().height)}px`);
+  document.addEventListener("fullscreenchange", () => {
+    fullBtn.textContent = t(document.fullscreenElement ? "btn_full_exit" : "btn_full");
+    requestAnimationFrame(fitFull);
+  });
+  window.addEventListener("resize", () => { if (document.fullscreenElement) fitFull(); });
 
   const canvasBox = el("div", { class: "canvas-box" });
   const objective = el("div", { class: "objective" });
