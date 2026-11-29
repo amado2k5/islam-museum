@@ -1,0 +1,12 @@
+question: "May Hudhud: The Atlas of Wonders show AI-painted storybook figures of the scholars of its levels (Ibn al-Haytham, al-Jazari, al-Tusi, al-Khwarizmi, al-Kindi, al-Idrisi, al-Razi, Karima al-Marwaziyya, al-Jahiz, Ibn Battuta), where AGENTS.md says 'no AI-generated portraits'?"
+class: "content"
+lane: "gaming"
+options: ["keep the code-drawn figures", "allow AI-painted storybook imaginings in Hudhud, labelled as dramatised"]
+evidence:
+  - "Founder, in chat, 29 November 2026: asked for ChatGPT images of each level's main characters to replace the drawn ones, then, told of the rule, answered 'yes i agree, put them all in'."
+  - "Prompt: /Users/ahmedabdelaal/Documents/islam-museum-campaign/hudhud-characters-chatgpt-2026-11-29.md (outside git): storybook imaginings, no likeness, no writing, no prophets or Companions."
+  - "gaming/games/hudhud/src/art/cast.ts: the game already shows the scholar as 'an imagining', and the talk box marks the scholar's lines 'dramatized'."
+verdict: "Allowed for Hudhud only, by the founder's own word: the figures are storybook imaginings, never portraits, each shown with the game's dramatised note. The rule stands everywhere else, in the museum and in the other games; this is not a precedent."
+reversibility: "Fully reversible: the code-drawn cast stays in the game as the fallback and is shown whenever the pictures are absent."
+decided_by: "founder"
+recorded_by: "Claude Code (claude-sonnet-5-5), 29 November 2026"

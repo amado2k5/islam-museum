@@ -14,7 +14,9 @@ body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.5 system
 .skip { position: absolute; inset-inline-start: -999px; }
 .skip:focus { inset-inline-start: 8px; top: 8px; background: var(--card); padding: 8px; z-index: 9; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+/* The walkthrough film: a quiet link beside the language, a target of 44 px. */
+.top .walkthrough { margin-inline-start: auto; display: inline-flex; align-items: center; min-height: 44px; font-size: 0.92rem; }
 .top select { font: inherit; font-size: 16px; min-height: 44px; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
 a { color: var(--accent); }
 .back { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; }

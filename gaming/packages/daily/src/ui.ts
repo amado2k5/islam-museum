@@ -3,6 +3,7 @@
 // no download beyond the page and its pack, so it plays on any device with a current browser.
 import { LANGS, RTL, type Lang } from "./pack";
 import { isDate } from "./seed";
+import { walkthroughLink } from "../../platform/src/walkthrough";
 
 export const query = new URLSearchParams(location.search);
 export const lang: Lang = (LANGS as readonly string[]).includes(query.get("lang") ?? "") ? (query.get("lang") as Lang) : "en";
@@ -63,7 +64,7 @@ export interface Shell {
 }
 /** Sets the page's language and direction and draws the header. `s` holds the game's strings and the shared ones. */
 /** `prototype` is the label shown beside the title while the game is a prototype; a released game passes none. */
-export function shell(o: { s: Strings; title: string; howto: string[]; prototype?: string }): Shell {
+export function shell(o: { s: Strings; title: string; howto: string[]; prototype?: string; game?: string }): Shell {
   const s = o.s;
   document.documentElement.lang = lang;
   document.documentElement.dir = RTL.includes(lang) ? "rtl" : "ltr";
@@ -78,6 +79,8 @@ export function shell(o: { s: Strings; title: string; howto: string[]; prototype
   });
   const header = el("header", { class: "top" },
     el("a", { class: "back", href: `https://islam.museum/${lang}/games/` }, el("span", { "aria-hidden": "true" }, RTL.includes(lang) ? "→ " : "← "), s.back),
+    // The game's walkthrough film, where one has been posted.
+    ...(o.game ? [walkthroughLink(o.game, lang)].filter((a): a is HTMLAnchorElement => a !== null) : []),
     select,
   );
   const help = el("details", { class: "howto" }, el("summary", {}, s.howto), el("ul", {}, ...o.howto.map((h) => el("li", {}, h))), el("p", { class: "small" }, s.free));

@@ -46,4 +46,11 @@ describe("the Games landing page", () => {
     const layout = read("site/src/layouts/BaseLayout.astro");
     expect(layout.match(/href=\{`\/\$\{lang\}\/games\/`\}/g)?.length).toBe(2);
   });
+  it("lists the same walkthrough films as the games themselves", () => {
+    // Every YouTube film address, in order, from each side's table: the page may not drift from the games.
+    const films = (text: string) => [...text.matchAll(/"?([a-z-]+)"?: \{ (?:en: "(https:[^"]+)")?,? ?(?:ar: "(https:[^"]+)")? \}/g)].map((m) => `${m[1]} ${m[2] ?? ""} ${m[3] ?? ""}`);
+    const games = films(read("gaming/packages/platform/src/walkthrough.ts"));
+    expect(games.length).toBeGreaterThan(0);
+    expect(films(page)).toEqual(games);
+  });
 });

@@ -58,6 +58,7 @@ import { restoreCouple } from "../sim/couple";
 import { coupleQuest, type CoupleQuest } from "./couple";
 import { COFFEE_QUEST, COFFEE_SUBJECT, coffeeDef } from "../content/coffee";
 import { coffeeQuest, type CoffeeQuest } from "./coffee";
+import { walkthroughLink } from "@im/platform/walkthrough";
 import { CHANNELS_QUEST, CHANNELS_SUBJECT, channelsGrid } from "../content/channels";
 import { restoreChannels } from "../sim/channels";
 import { channelsQuest, type ChannelsQuest } from "./channels";
@@ -187,7 +188,7 @@ async function main(): Promise<void> {
   const canFull = typeof document.documentElement.requestFullscreen === "function";
   const fullBtn = el("button", { type: "button", textContent: t("btn_full"), hidden: !canFull, onclick: () => void (document.fullscreenElement ? document.exitFullscreen() : app.requestFullscreen().catch(() => undefined)) });
   const musicBox = el("div", { class: "music-corner" });
-  const bar = el("header", { class: "bar" }, el("h1", { textContent: t("title") }), el("span", { class: "chip", textContent: t("working_title") }), el("span", { class: "chip chapter", textContent: t("chapter") }), el("span", { class: "grow" }), musicBox, atlasBtn, fullBtn, pauseBtn, settingsBtn);
+  const bar = el("header", { class: "bar" }, el("h1", { textContent: t("title") }), el("span", { class: "chip", textContent: t("working_title") }), el("span", { class: "chip chapter", textContent: t("chapter") }), el("span", { class: "grow" }), walkthroughLink("hudhud", lang), musicBox, atlasBtn, fullBtn, pauseBtn, settingsBtn);
   // In full screen the picture fills the height the title bar leaves. The bar wraps to two lines on a smaller screen,
   // so its real height is measured, not assumed: a fixed allowance cut the pad's buttons off the bottom on such Macs.
   const fitFull = (): void => app.style.setProperty("--hh-bar", `${Math.ceil(bar.getBoundingClientRect().height)}px`);
