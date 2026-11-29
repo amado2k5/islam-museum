@@ -18,7 +18,7 @@ const triangleCount = (meshes: THREE.Mesh[]) => meshes.reduce((n, mesh) => n + (
 describe("static town surface batches", () => {
   it("reduces submissions while retaining transformed vertices, triangles, tints and shadows", () => {
     const material = new THREE.MeshStandardMaterial({ vertexColors: true });
-    const source = [standing(material, "house-a", 5, { colour: true, tint: new THREE.Color(0.2, 0.4, 0.6) }), standing(material, "house-b", 15, { colour: true })];
+    const source = [standing(material, "house-a", 5, { lod1: true, colour: true, tint: new THREE.Color(0.2, 0.4, 0.6) }), standing(material, "house-b", 15, { lod1: true, colour: true })];
     const before = source.map(m => [...m.geometry.attributes.position.array]);
     const { meshes } = batchTownInstances(source);
     expect(meshes).toHaveLength(1);
@@ -52,8 +52,9 @@ describe("static town surface batches", () => {
     const { meshes } = batchTownInstances(source);
     expect(triangleCount(meshes)).toBe(triangleCount(source));
     const paired = meshes.filter(m => m.userData.pieceName === "batch-paired");
-    expect(paired).toHaveLength(2);
-    expect(paired.filter(m => m.visible)).toHaveLength(1);
+    // Two full-detail meshes kept instanced, their distance making merged, and the unpaired full-details.
+    expect(paired).toHaveLength(3);
+    expect(paired.filter(m => m.visible)).toHaveLength(2);
     expect(paired.find(m => m.userData.lod1)?.visible).toBe(false);
     expect(meshes.find(m => m.userData.pieceName === "batch-full")?.visible).toBe(true);
     expect(meshes.find(m => m.userData.groupKey === "1,0")).toBe(source[6]);
@@ -64,8 +65,8 @@ describe("static town surface batches", () => {
     const stone = new THREE.MeshStandardMaterial();
     const differentStone = stone.clone();
     const a = standing(water, "pool-a", 0), b = standing(water, "pool-b", 4);
-    const c = standing(stone, "wall-a", 8), d = standing(differentStone, "wall-b", 12);
-    const e = standing(stone, "wall-c", 16);
+    const c = standing(stone, "wall-a", 8, { lod1: true }), d = standing(differentStone, "wall-b", 12);
+    const e = standing(stone, "wall-c", 16, { lod1: true });
     let disposed = 0;
     c.geometry.addEventListener("dispose", () => disposed++);
     stone.addEventListener("dispose", () => disposed++);
@@ -91,13 +92,14 @@ describe("static town surface batches", () => {
   });
 
   it("preserves every placement and UV when a source primitive has several instances", () => {
-    const material = new THREE.MeshStandardMaterial();
+    const material = new THREE.MeshStandardMaterial({ map: new THREE.Texture() });
     const many = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), material, 2);
     many.setMatrixAt(0, new THREE.Matrix4().makeTranslation(-10, 0, 0));
     many.setMatrixAt(1, new THREE.Matrix4().makeTranslation(10, 0, 0));
-    many.userData = { pieceName: "a", groupKey: "0,0", lodCenter: new THREE.Vector3() };
+    many.userData = { pieceName: "a", groupKey: "0,0", lod1: true, lodCenter: new THREE.Vector3() };
+    many.visible = false;
     many.castShadow = many.receiveShadow = true;
-    const other = standing(material, "b", 0);
+    const other = standing(material, "b", 0, { lod1: true });
     const { meshes } = batchTownInstances([many, other]);
     expect(meshes).toHaveLength(1);
     expect(triangleCount(meshes)).toBe(36);
