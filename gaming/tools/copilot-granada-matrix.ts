@@ -94,7 +94,7 @@ await browser.close();
 await served.close();
 
 const run = (name: string, args: string[]) => {
-  const r = spawnSync(name, args, { cwd: root, encoding: "utf8", timeout: 600_000 });
+  const r = spawnSync(name, args, { cwd: resolve(root, "gaming"), encoding: "utf8", timeout: 600_000 });
   return r.status === 0;
 };
 rows.push({ item: "GR-01 to GR-03, GR-06, GR-10, existing gates", pass: run("npx", ["tsx","--tsconfig","tsconfig.json","tools/granada-play.ts",resolve(out,"play-en"),"en"]), evidence: `matrix-${date}/play-en`, seconds: 0, reproduce: "Run granada-play.ts in English on local host" });

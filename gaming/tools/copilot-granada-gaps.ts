@@ -22,12 +22,17 @@ const present: typeof elements = [];
 const missing: typeof elements = [];
 for (const e of elements) {
   let ok = false;
-  if (e.selector.startsWith("stage().debug().")) {
+  if (e.selector.startsWith("stage().info().models.includes(")) {
+    const match = e.selector.match(/includes\(['\"]([^'\"]+)['\"]\)/);
+    ok = Boolean(match && Array.isArray((info as any)?.models) && (info as any).models.includes(match[1]));
+  } else if (e.selector.startsWith("stage().debug().")) {
     const key = e.selector.slice("stage().debug().".length);
     if (key === "atWork") ok = Number((info as any)?.atWork ?? 0) >= 0;
     else if (key === "palace") ok = Boolean((debug as any)?.buildings?.some((b: {name:string}) => /palace/i.test(b.name)));
     else if (key === "scaffolding" || key === "castleConstruction") ok = Boolean((debug as any)?.buildings?.some((b: {name:string}) => /scaffold|castle|construction/i.test(b.name)));
     else ok = (debug as any)?.[key] !== undefined;
+  } else if (e.selector === "stage().info().models") {
+    ok = Array.isArray((info as any)?.models) && (info as any).models.length > 0;
   } else {
     ok = await page.locator(e.selector).count() > 0;
   }
