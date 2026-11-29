@@ -85,6 +85,7 @@ for (const game of manifest.games.filter((g) => g.page)) {
         const day = (await page.evaluate("window.__GR__.state().day")) as number;
         if (day !== 26) errors.push(`a day did not pass: day ${day}`);
         if ((await page.locator("svg.map g.field").count()) !== 3) errors.push("the plan of the valley does not show its three fields");
+        { const label = labelProblem(game.status, await page.locator(".bar .brand .tag").isVisible()); if (label) errors.push(label); }
         // The 3D valley comes up after the page is playable. On a machine that can draw it, it must; it is drawn
         // under the release's content security policy, which is what this run is for.
         for (const end = Date.now() + 120_000; (await page.evaluate("window.__GR__.threeD")) === "pending"; ) {
