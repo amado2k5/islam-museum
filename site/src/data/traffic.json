@@ -121,6 +121,20 @@
       "name": "Tranco full list 648JX (2026-11-29), public download",
       "sha256": "2acfceb7e90be41aa24668cdbe208e59fbf00377d83d866cc3631e6039ce1664",
       "public": true
+    },
+    {
+      "id": "E18",
+      "kind": "public-download",
+      "name": "Tranco full list N2V3W (2026-11-30), public download",
+      "sha256": "220c1f4e0e447eecd772456c98d9771723da26308d7c92da29c5d9a8867442c6",
+      "public": true
+    },
+    {
+      "id": "E19",
+      "kind": "public-download",
+      "name": "Cisco Umbrella Top 1M list (2026-11-30), public download",
+      "sha256": "8952b16b43c7f3c25270fbd79656d922801b1ad5b8909460cc0a05184b404140",
+      "public": true
     }
   ],
   "rankings": [
@@ -209,6 +223,30 @@
       "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
     },
     {
+      "id": "tranco-2026-11-30",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 494099,
+      "exact": true,
+      "observed": "2026-11-30",
+      "evidence": "E18",
+      "status": "verified-file",
+      "note": "Exact row '494099,islam.museum' in the full list N2V3W of 4,370,676 domains (line 494099).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
+      "id": "umbrella-2026-11-30",
+      "provider": "Cisco Umbrella",
+      "metric": "rank",
+      "value": 787553,
+      "exact": true,
+      "observed": "2026-11-30",
+      "evidence": "E19",
+      "status": "verified-file",
+      "note": "Exact row '787553,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking).",
+      "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
+    },
+    {
       "id": "radar-top200k-2026-11-16_23",
       "provider": "Cloudflare Radar",
       "metric": "tier-inclusion",
@@ -275,6 +313,11 @@
         {
           "date": "2026-11-29",
           "rank": 520227,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-11-30",
+          "rank": 494099,
           "status": "verified-file"
         }
       ],
