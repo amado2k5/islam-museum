@@ -33,7 +33,7 @@ Nothing is deployed by an agent: both the games and the website go live at the f
 
 | Game | English | Arabic |
 |---|---|---|
-| Hudhud | `IlKEojtJHnQ` | `x96seYo6TAQ` |
+| Hudhud | `_-NxBchrjfA` (30 November 2026; was `IlKEojtJHnQ`) | `Yi7-P6x9CXI` (30 November 2026; was `x96seYo6TAQ`) |
 | The Thread of Time | `mz6xCBB_Fqs` | — |
 | The Lantern | `_UtvhuDqDDs` | — |
 | Five Questions | `H5s2vZn5NHM` | — |

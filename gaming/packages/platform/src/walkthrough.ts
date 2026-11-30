@@ -3,7 +3,7 @@
 // the website's games page (site/src/pages/[lang]/games/index.astro), and a test holds the two equal. Granada, The
 // Golden Age and Atlas have none yet (29 November 2026).
 export const WALKTHROUGHS: Readonly<Record<string, Partial<Record<"en" | "ar", string>>>> = {
-  hudhud: { en: "https://www.youtube.com/watch?v=IlKEojtJHnQ", ar: "https://www.youtube.com/watch?v=x96seYo6TAQ" },
+  hudhud: { en: "https://www.youtube.com/watch?v=_-NxBchrjfA", ar: "https://www.youtube.com/watch?v=Yi7-P6x9CXI" },
   thread: { en: "https://www.youtube.com/watch?v=mz6xCBB_Fqs" },
   lantern: { en: "https://www.youtube.com/watch?v=_UtvhuDqDDs" },
   "five-questions": { en: "https://www.youtube.com/watch?v=H5s2vZn5NHM" },
