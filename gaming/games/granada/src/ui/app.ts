@@ -601,7 +601,11 @@ async function main(): Promise<void> {
   function renderViewBar(): void {
     const button = (id: string, text: string, on: boolean, act: () => void) => h("button", { type: "button", id, class: on ? "on" : "", "aria-pressed": String(on), onclick: act }, text);
     const items: Node[] = [button("view-3d", t("view_3d"), view === "3d", () => setView("3d")), button("view-plan", t("view_plan"), view === "plan", () => setView("plan"))];
-    if (view === "3d") items.push(h("button", { type: "button", id: "view-overview", onclick: () => stage?.overview() }, t("view_overview")), h("button", { type: "button", id: "view-photo", onclick: () => enterPhoto() }, t("photo_enter")), h("span", { class: "viewhint" }, t("view_hint")));
+    // On-screen camera buttons: the same moves as the keys (plus and minus, Q and E, R and F, the arrows), for a
+    // player with no keyboard or who would rather click. Each sends its key to the valley.
+    const cam = (id: string, key: string, glyph: string) => h("button", { type: "button", id: `cam-${id}`, class: "cam", "aria-label": t(`cam_${id}`), title: t(`cam_${id}`), onclick: () => stage?.cameraKey(key) }, glyph);
+    const camPad = h("span", { class: "campad", role: "group", "aria-label": t("cam_group") }, cam("zoom_in", "+", "+"), cam("zoom_out", "-", "\u2212"), cam("turn_left", "q", "\u27F2"), cam("turn_right", "e", "\u27F3"), cam("higher", "r", "\u2197"), cam("lower", "f", "\u2198"), cam("north", "ArrowUp", "\u2191"), cam("south", "ArrowDown", "\u2193"), cam("west", "ArrowLeft", "\u2190"), cam("east", "ArrowRight", "\u2192"));
+    if (view === "3d") items.push(camPad, h("button", { type: "button", id: "view-overview", onclick: () => stage?.overview() }, t("view_overview")), h("button", { type: "button", id: "view-photo", onclick: () => enterPhoto() }, t("photo_enter")), h("span", { class: "viewhint" }, t("view_hint")));
     viewBar.replaceChildren(...items);
   }
   function setView(to: "3d" | "plan"): void {
@@ -1529,7 +1533,7 @@ async function main(): Promise<void> {
       h("label", { class: "quality" }, h("span", {}, t("text_size")), h("select", { id: "text-size", onchange: (e: Event) => applyTextSize((e.currentTarget as HTMLSelectElement).value as TextSize) }, ...(Object.keys(TEXT_SIZES) as TextSize[]).map((size) => h("option", { value: size, selected: size === readTextSize() }, t(`text_size_${size}`))))),
       // A game set aside by a build that could not read it, which this build can: it can be brought back.
       readAside(localStorage).status === "ok" && h("button", { type: "button", id: "bring-back", onclick: () => restoreAside(localStorage) && location.reload() }, t("save_bring_back")),
-      h("ul", { class: "plain", id: "help-more" }, ...(["help_ahead", "help_build", "help_trade", "help_choose", "help_years", "help_keys", "help_pad"] as const).filter((k) => k !== "help_build" || sc.catalogue).filter((k) => k !== "help_trade" || sc.trade).map((k) => h("li", {}, t(k)))),
+      h("ul", { class: "plain", id: "help-more" }, ...(["help_ahead", "help_build", "help_trade", "help_choose", "help_years", "help_keys", "help_view", "help_pad"] as const).filter((k) => k !== "help_build" || sc.catalogue).filter((k) => k !== "help_trade" || sc.trade).map((k) => h("li", {}, t(k)))),
       h("p", { class: "note" }, t("simulation_note")),
       h("h3", {}, t("language")),
       h("p", { class: "langs" }, ...LANGS.map((code) => h("a", { href: `?lang=${code}`, lang: code, "aria-current": code === lang ? "true" : undefined }, LANG_NAMES[code]!))),
