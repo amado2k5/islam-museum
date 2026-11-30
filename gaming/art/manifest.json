@@ -4460,6 +4460,119 @@
    ]
   },
   {
+   "id": "golden-age/mosque",
+   "game": "golden-age",
+   "title": "The district's Friday mosque: a walled court, arcades, a dome-hall and a minaret",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: photographs given to the public domain by Poly Haven, named in art/sources.json, where this machine had them; painted by the scripts where it did not",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own; the photographed surfaces stay public domain (CC0)",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/blender/common.py",
+     "sha256": "0b9a4ce8ee3efeefb246c78301170bf03256d20d63d575f93ae57bda473a9915"
+    },
+    {
+     "path": "art/blender/kit.py",
+     "sha256": "2f6e06dd53a3dc19d3bae51a394ac41daab84200065391fbbffa096e76f31496"
+    },
+    {
+     "path": "art/blender/golden_age_mosque.py",
+     "sha256": "3114f337f4602c8b6e47213d295c789c72ddfbe759dafc51f1a6cbad42013051"
+    }
+   ],
+   "objects": [
+    "mosque"
+   ],
+   "placed": {
+    "mosque": [
+     0,
+     -0.625,
+     -3
+    ]
+   },
+   "materials": [
+    "ashlar",
+    "water",
+    "glaze",
+    "plaster_dark",
+    "plaster",
+    "roof",
+    "startile",
+    "darkwood",
+    "brick",
+    "gold"
+   ],
+   "triangles": 6216,
+   "bytes": 444517,
+   "files": [
+    {
+     "path": "golden-age/mosque.gltf",
+     "bytes": 12797,
+     "sha256": "3a26276d68ef5fe19fc5ed8c75611fc0adf5032290e916104add09fa0765199a"
+    },
+    {
+     "path": "golden-age/mosque.bin",
+     "bytes": 431720,
+     "sha256": "920add7980001ba7ec91fe10fd56ba8753e508da45a3d5a857bd37a5c2e4d8ee"
+    }
+   ]
+  },
+  {
+   "id": "golden-age/mosque-lod1",
+   "game": "golden-age",
+   "title": "The Friday mosque, lighter for the distance",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: photographs given to the public domain by Poly Haven, named in art/sources.json, where this machine had them; painted by the scripts where it did not",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own; the photographed surfaces stay public domain (CC0)",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/blender/common.py",
+     "sha256": "0b9a4ce8ee3efeefb246c78301170bf03256d20d63d575f93ae57bda473a9915"
+    },
+    {
+     "path": "art/blender/kit.py",
+     "sha256": "2f6e06dd53a3dc19d3bae51a394ac41daab84200065391fbbffa096e76f31496"
+    },
+    {
+     "path": "art/blender/golden_age_mosque.py",
+     "sha256": "3114f337f4602c8b6e47213d295c789c72ddfbe759dafc51f1a6cbad42013051"
+    }
+   ],
+   "objects": [
+    "mosque-lod1"
+   ],
+   "placed": {
+    "mosque-lod1": [
+     0,
+     -0.625,
+     -3
+    ]
+   },
+   "materials": [
+    "ashlar",
+    "water",
+    "glaze",
+    "plaster",
+    "plaster_dark",
+    "roof",
+    "brick"
+   ],
+   "triangles": 1182,
+   "bytes": 90989,
+   "files": [
+    {
+     "path": "golden-age/mosque-lod1.gltf",
+     "bytes": 9209,
+     "sha256": "398d3f9c8112b2281067fa52024924ea6a2346c32e484516df297002edfb50aa"
+    },
+    {
+     "path": "golden-age/mosque-lod1.bin",
+     "bytes": 81780,
+     "sha256": "e7d64fdc1be60c2608738b543d669e290745fe7dca42f0b2c3ebb6cbfbe25769"
+    }
+   ]
+  },
+  {
    "id": "granada/ground-atlas",
    "game": "granada",
    "title": "The valley's painted ground detail: ploughed earth, green and ripe wheat, stubble, vegetable beds, dry grass, riverbank, dirt road, cobbles, in one atlas",
@@ -9542,7 +9655,7 @@
   {
    "id": "granada/trees",
    "game": "granada",
-   "title": "The trees kit: eight species — broad, citrus, almond, poplar, cypress, pine, olive and vine on its trellis — each a near and a far making, painted vertex colours in the code trees' convention",
+   "title": "The trees kit: eight species \u2014 broad, citrus, almond, poplar, cypress, pine, olive and vine on its trellis \u2014 each a near and a far making, painted vertex colours in the code trees' convention",
    "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: painted by the scripts",
    "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own",
    "surfaces": [],
