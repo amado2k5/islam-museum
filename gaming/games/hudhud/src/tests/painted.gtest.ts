@@ -2,7 +2,7 @@
 // choice gives, which files a room asks for, and how a painted object fits a drawn one's frame.
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { BIRD_FEET, BIRD_FLY, ROOM_ART, UI_ART, birdFrame, fitProp, journeySky, keeperFrame, keeperLook, roomFiles } from "../art/painted";
+import { BIRD_FEET, BIRD_FLY, ROOM_ART, UI_ART, birdFrame, castKeeperFrame, fitProp, talkPose, TALK_FADE, journeySky, keeperFrame, keeperLook, roomFiles } from "../art/painted";
 
 const still = { air: false, gliding: false, running: false, calm: false, t: 0, mood: null, crest: false, peck: false };
 
@@ -103,5 +103,43 @@ describe("the painted rooms", () => {
     const wide = fitProp({ x: 0, y: 0, w: 200, h: 100 }, 80, 80);
     expect(wide.y + wide.h).toBe(80);
     expect(wide.w).toBe(80);
+  });
+});
+
+describe("a speaker's gestures", () => {
+  it("opens with a gesture, then rests and gestures in turn, each pose held a second or more", () => {
+    for (const seed of [1, 2, 3, 7]) {
+      expect(talkPose(0, seed)).toBe("talk-a");
+      let last = talkPose(0, seed);
+      let since = 0;
+      const held: number[] = [];
+      const seen = new Set<string>();
+      for (let ms = 10; ms <= 20000; ms += 10) {
+        const p = talkPose(ms / 1000, seed);
+        seen.add(p);
+        if (p !== last) {
+          held.push(ms / 1000 - since);
+          since = ms / 1000;
+          last = p;
+        }
+      }
+      // No more five swaps a second: every pose is held at least a second, at most 1.6.
+      expect(held.length).toBeGreaterThan(8);
+      for (const s of held) expect(s).toBeGreaterThanOrEqual(0.99);
+      for (const s of held) expect(s).toBeLessThanOrEqual(1.61);
+      expect([...seen].sort()).toEqual(["rest", "talk-a", "talk-b"]);
+    }
+    // Two speakers are not in step.
+    const a = Array.from({ length: 100 }, (_, i) => talkPose(i / 5, 2)).join();
+    const b = Array.from({ length: 100 }, (_, i) => talkPose(i / 5, 3)).join();
+    expect(a).not.toBe(b);
+    expect(TALK_FADE).toBeGreaterThan(0.1);
+    expect(TALK_FADE).toBeLessThan(0.3);
+  });
+  it("gives the explorer the same calm talking, still when movement is kept still", () => {
+    expect(castKeeperFrame(false, 0, false, true, 0)).toBe("talk-a");
+    expect(["idle", "talk-a", "talk-b"]).toContain(castKeeperFrame(false, 0, false, true, 1.5));
+    expect(castKeeperFrame(false, 0, true, true, 0)).toBe("idle");
+    expect(castKeeperFrame(false, 0, false, false, 3)).toBe("idle");
   });
 });

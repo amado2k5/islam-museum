@@ -21,7 +21,7 @@ import { Rng } from "@im/kernel/prng";
 import { hudhud as paintHudhud, keeper as paintKeeper, portrait } from "../art/cast";
 import { DOOR_ART, doorArt } from "../art/corridor";
 import { glow, type Painted } from "../art/kit";
-import { BIRD_FEET, PAINTED_ON, ROOM_ART, birdFrame, castKeeperFrame, fitProp, keeperFrame, roomAtlases, roomFiles } from "../art/painted";
+import { BIRD_FEET, PAINTED_ON, ROOM_ART, TALK_FADE, birdFrame, castKeeperFrame, talkPose, fitProp, keeperFrame, roomAtlases, roomFiles } from "../art/painted";
 import * as props from "../art/props";
 import type { Cue } from "../audio/cues";
 import type { Mood } from "../narrative/dialogue";
@@ -127,6 +127,41 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
   }
   /** The explorer is drawn from the painted cast's atlas (every pose), not the earlier three pictures. */
   private keeperCast = false;
+  /** Each painted speaker's pose, the pose it is fading from, and when the fade began; and when it began to speak. */
+  private gestures = new Map<Img, { pose: string; prev: string; at: number; since: number | null; over: Img | null }>();
+  /**
+   * Shows `frame` on a painted figure, fading into it from the frame before over TALK_FADE seconds: the new pose is
+   * laid over the old one on a twin picture whose alpha rises, and becomes the figure's own frame once the fade ends.
+   * With movement kept still, the change is immediate.
+   */
+  private showPose(img: Img, frame: string, now: number, calm: boolean): void {
+    let g = this.gestures.get(img);
+    if (!g) {
+      g = { pose: frame, prev: frame, at: -1e9, since: null, over: null };
+      this.gestures.set(img, g);
+    }
+    if (frame !== g.pose) {
+      g.prev = g.pose;
+      g.pose = frame;
+      g.at = now;
+    }
+    const mix = calm ? 1 : Math.min(1, (now - g.at) / TALK_FADE);
+    if (mix >= 1) {
+      img.setFrame(g.pose);
+      this.castOrigin(img);
+      if (g.over) g.over.setVisible(false);
+      return;
+    }
+    img.setFrame(g.prev);
+    this.castOrigin(img);
+    if (!g.over) {
+      g.over = this.add.image(img.x, img.y, img.texture.key, g.pose);
+      (img.parentContainer ?? null)?.addAt(g.over, (img.parentContainer!.getIndex(img) as number) + 1);
+    }
+    const o = g.over;
+    o.setTexture(img.texture.key, g.pose).setPosition(img.x, img.y).setScale(img.scaleX, img.scaleY).setFlip(img.flipX, img.flipY).setVisible(true).setAlpha(mix);
+    this.castOrigin(o);
+  }
   /** A cast frame stands on its own feet line, measured into the atlas (its pivot). */
   private castOrigin(img: Img): void {
     const pivot = (img.frame.customData as { pivot?: { x: number; y: number } } | undefined)?.pivot;
@@ -698,16 +733,25 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     c.head.setAngle(Math.max(-14, Math.min(4, (mv.y - 30 - (floor - 170)) / 26)) + (speaking?.who === "keeper" ? Math.sin(t * 8) * 3 : 0));
     this.blink(c, c.head, "keeper-head", "keeper-headBlink", dt);
     // A painted figure talks while it is the one speaking, and rests otherwise.
+    const now = this.time.now / 1000;
+    const who = this.host.speaking?.()?.who;
+    let seed = 1;
     for (const [speaker, f] of Object.entries(this.figures)) {
+      seed++;
       if (!f.paint) continue;
-      const talking = !calm && this.host.speaking()?.who === speaker && f.paint.texture.has("talk-a");
-      f.paint.setFrame(talking ? (Math.floor(this.time.now / 200) % 2 === 0 ? "talk-a" : "talk-b") : f.rest);
-      this.castOrigin(f.paint);
+      const talking = !calm && who === speaker && f.paint.texture.has("talk-a");
+      const g = this.gestures.get(f.paint);
+      const since = talking ? (g?.since ?? now) : null;
+      const pose = talking ? talkPose(now - since!, seed) : "rest";
+      this.showPose(f.paint, pose === "rest" ? f.rest : pose, now, calm);
+      this.gestures.get(f.paint)!.since = since;
     }
     if (this.keeperPaint && this.keeperCast) {
-      const speakingNow = this.host.speaking?.()?.who;
-      this.keeperPaint.setFrame(castKeeperFrame(walking, c.walk, calm, speakingNow === "child" || speakingNow === "keeper", this.time.now / 1000));
-      this.castOrigin(this.keeperPaint);
+      const talking = who === "child" || who === "keeper";
+      const g = this.gestures.get(this.keeperPaint);
+      const since = talking ? (g?.since ?? now) : null;
+      this.showPose(this.keeperPaint, castKeeperFrame(walking, c.walk, calm, talking, talking ? now - since! : 0), now, calm || walking);
+      this.gestures.get(this.keeperPaint)!.since = since;
     } else if (this.keeperPaint) this.keeperPaint.setTexture(`pa:keeper:${keeperFrame(walking, c.walk, calm)}`);
   }
 
