@@ -2,7 +2,7 @@
 // it starts, High and Easy chosen at first; the choice changes the valley (Hard starts with less money than Easy);
 // once started both are fixed, the top bar has no quality menu, and a reloaded game shows them as fixed.
 // Local host only; a visible Chrome. Usage: npx tsx --tsconfig tsconfig.json tools/granada-setup.ts
-import { chromium } from "playwright";
+import { chromium } from "playwright-core";
 import { serveWorkspace } from "./serve";
 
 const served = await serveWorkspace();
