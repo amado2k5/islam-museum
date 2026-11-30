@@ -319,6 +319,30 @@ describe("what the panel says", () => {
     expect(plotInfo(built, plotOf(7, 5)).lines.some((l) => l.id === "mark_no_houses")).toBe(true);
   });
 
+  it("marks the houses with the season's hunger, fever and idleness, one mark a house, the gravest first", () => {
+    const s0 = newGame(S, 5);
+    // No season played yet: no people troubles to show.
+    expect(plotProblems(s0).some((p) => p.kind === "hunger" || p.kind === "fever" || p.kind === "idle")).toBe(false);
+    const s = step(S, s0, { type: "end-season" });
+    const r = s.last!;
+    // A house without water keeps its water mark, the graver one; the people troubles go on the others.
+    const dry = new Set(plotProblems(s).filter((p) => p.kind === "water").map((p) => p.plot));
+    const houses = s.plots.flatMap((b, p) => (b === "house" && !dry.has(p) ? [p] : []));
+    expect(houses.length).toBeGreaterThan(0);
+    const kinds = (st: typeof s) => new Map(plotProblems(st).filter((p) => ["hunger", "fever", "idle"].includes(p.kind)).map((p) => [p.plot, p]));
+    const hungry = kinds({ ...s, last: { ...r, hungerPermille: 250, events: ["fever"], welfareParts: { ...r.welfareParts, idle: -6 } } });
+    expect([...hungry.keys()].sort((a, b) => a - b)).toEqual(houses);
+    for (const p of hungry.values()) expect(p).toMatchObject({ kind: "hunger", line: { id: "mark_hunger", vars: { percent: 25 } } });
+    // Fever without hunger marks only the houses no working bath or hospital reaches (this district has neither).
+    const fever = kinds({ ...s, last: { ...r, hungerPermille: 0, events: ["fever"], welfareParts: { ...r.welfareParts, idle: 0 } } });
+    expect([...fever.values()].every((p) => p.kind === "fever")).toBe(true);
+    expect(fever.size).toBe(houses.length);
+    const idle = kinds({ ...s, last: { ...r, hungerPermille: 0, events: [], welfareParts: { ...r.welfareParts, idle: -6 } } });
+    expect([...idle.values()].every((p) => p.kind === "idle" && p.line.id === "mark_idle")).toBe(true);
+    const calm = kinds({ ...s, last: { ...r, hungerPermille: 0, events: [], welfareParts: { ...r.welfareParts, idle: 0 } } });
+    expect(calm.size).toBe(0);
+  });
+
   it("accounts for welfare cause by cause, all the way through a campaign", () => {
     const en = JSON.parse(readFileSync(new URL("../i18n/en.json", import.meta.url), "utf8")) as Record<string, string>;
     const policy = makePolicies(step).find((p) => p.name === "balanced")!;

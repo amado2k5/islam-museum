@@ -39,6 +39,12 @@ const PATHS: Record<string, string> = {
   endow: "M7 3h8l3 3v15H7zM15 3v3h3M10 10h5M10 13.5h5M12.5 17.5a1.6 1.6 0 1 0 0 0.1",
   nowater: "M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11M4.5 4.5l15 15",
   noreach: "M4 11l8-7l8 7M6 10v10h12V10M4.5 4.5l15 15",
+  // An empty bowl: the store did not feed everyone.
+  hunger: "M3 11h18a9 7 0 0 1-18 0M9 20h6M12 4v4M8 5v3M16 5v3",
+  // A drop of sweat on a brow and a thermometer: a fever.
+  fever: "M10 4a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0zM12 9v7",
+  // Folded hands, nothing to do: households without work.
+  idle: "M5 14h14M7 14v-3a2 2 0 0 1 4 0v3M13 14v-3a2 2 0 0 1 4 0v3M6 18h12",
   season: "M12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19",
 };
 

@@ -447,7 +447,9 @@ async function main(): Promise<void> {
         : null;
     const silt = state.canalCondition < 1000 ? el("div", { class: "card" }, el("p", { textContent: t("canal_condition", { percent: Math.round(state.canalCondition / 10) }) }), el("button", { type: "button", id: "clear-silt", disabled: !preview(state, { type: "clear-silt" }).ok, textContent: t("clear_silt", { cost: SILT_CLEAR_COST }), onclick: () => dispatch({ type: "clear-silt" }) })) : null;
     const info = plotInfo(state, cursorPlot);
-    const problems = plotProblems(state);
+    // Hunger, fever and idleness mark every house they touch over the district; the list names each once.
+    const all = plotProblems(state);
+    const problems = all.filter((pr, i) => (pr.kind !== "hunger" && pr.kind !== "fever" && pr.kind !== "idle") || all.findIndex((q) => q.kind === pr.kind) === i);
     const attention = problems.length
       ? el(
           "div",
@@ -793,9 +795,10 @@ async function main(): Promise<void> {
     ]);
   }
 
+  const MARK_ICON = { water: "nowater", reach: "noreach", hunger: "hunger", fever: "fever", idle: "idle" } as const;
   /** One marker for each plot with a problem. Where they sit is set every frame, from the camera. */
   function renderMarks(): void {
-    markNodes = stage ? plotProblems(state).map((pr) => ({ plot: pr.plot, node: el("div", { class: `mark ${pr.kind}` }, icon(pr.kind === "water" ? "nowater" : "noreach", 15)) })) : [];
+    markNodes = stage ? plotProblems(state).map((pr) => ({ plot: pr.plot, node: el("div", { class: `mark ${pr.kind}` }, icon(MARK_ICON[pr.kind], 15)) })) : [];
     marks.replaceChildren(...markNodes.map((m) => m.node));
     placeMarks();
   }
