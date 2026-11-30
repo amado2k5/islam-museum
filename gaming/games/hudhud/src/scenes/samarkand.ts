@@ -157,6 +157,7 @@ export class SamarkandScene extends RoomScene<SamarkandSceneHost> {
     const pm = paintMaker(ts);
     for (const [key, p] of Object.entries(pm)) T(`maker-${key}`, () => p);
     const sageBox = this.layer(m).setPosition(SMR_START.maker, SMR_WORLD.floor).setScale(0.86);
+    this.registerFigure("maker", sageBox);
     this.put(sageBox, "maker-body", 0, 2, 0.5, 1);
     const sArm = this.put(sageBox, "maker-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "maker-head", 4, -292, 0.5, 0.58);
