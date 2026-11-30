@@ -1,8 +1,9 @@
 // Each game's walkthrough film on the museum's YouTube channel (@islam_museum), where one has been made. A game
 // with no film shows no link. When a film is posted, follow docs/gaming/walkthroughs.md: its address goes here AND in
-// the website's games page (site/src/pages/[lang]/games/index.astro), and a test holds the two equal. Granada, The
-// Golden Age and Atlas have none yet (29 November 2026).
+// the website's games page (site/src/pages/[lang]/games/index.astro), and a test holds the two equal. Granada has its
+// English film (30 November 2026); The Golden Age and Atlas have none yet.
 export const WALKTHROUGHS: Readonly<Record<string, Partial<Record<"en" | "ar", string>>>> = {
+  granada: { en: "https://www.youtube.com/watch?v=22BQfNurrSk" },
   hudhud: { en: "https://www.youtube.com/watch?v=_-NxBchrjfA", ar: "https://www.youtube.com/watch?v=Yi7-P6x9CXI" },
   thread: { en: "https://www.youtube.com/watch?v=mz6xCBB_Fqs" },
   lantern: { en: "https://www.youtube.com/watch?v=_UtvhuDqDDs" },

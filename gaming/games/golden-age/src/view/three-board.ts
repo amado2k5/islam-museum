@@ -14,11 +14,11 @@ import { awningMesh, boatMesh, cypressMesh, jarMesh, palmMesh, personBodyMesh, p
 import { skyDome, type Atmosphere } from "@im/worldkit/atmosphere";
 import type { TextureData, TextureKind } from "@im/worldkit/textures";
 import { PLOTS } from "../rules";
-import { CART_OX_JOINTS, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, camelSpots, grazingCamelMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
+import { CART_OX_JOINTS, MOSQUE_AT, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, camelSpots, grazingCamelMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
 import { extractGrazer, extractOx, fitAnimal, fitLeg } from "./animals";
 import { CAMERA_FOV, eyeOf, groundPoint, viewPoint, type CameraPose } from "./camera";
 import { BOARD, CHANNEL_HALF, PLOT, RIVER_LEVEL, plotCentre } from "./layout";
-import { AUTHORED_TYPES, extractBuilding, setAuthoredBuilding } from "./buildings";
+import { AUTHORED_TYPES, extractBuilding, setAuthoredBuilding, type AuthoredPiece } from "./buildings";
 import { MODELS_AVAILABLE, disposeModel, loadModel, modelUrl } from "./models";
 
 export type Quality = "low" | "high";
@@ -158,6 +158,9 @@ export class BoardRenderer {
   private readonly silt = uniform(0);
   private canalDrop = 0;
   private river: THREE.Mesh | null = null;
+  /** The Friday mosque's meshes, near and far making; whichever the camera is close to is the one drawn. */
+  private mosqueNear: THREE.Mesh[] = [];
+  private mosqueFar: THREE.Mesh[] = [];
   private envProps: PropInstance[] = [];
   private readonly propMeshes = new Map<PropKind, THREE.InstancedMesh>();
   private bodies!: THREE.InstancedMesh;
@@ -216,6 +219,7 @@ export class BoardRenderer {
     // frame, and a building whose model arrives takes its place — the renderer rebuilds just the plots of its type.
     void this.loadAuthoredBuildings();
     void this.loadAuthoredAnimals();
+    void this.loadMosque();
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -668,7 +672,9 @@ export class BoardRenderer {
       mesh.receiveShadow = true;
       mesh.frustumCulled = false;
       this.scene.add(mesh);
-      if (chunk.material === "water") this.river = mesh;
+      // The river is the environment's own water sheet; the mosque's basin shares the material, not the name.
+      if (chunk.material === "water" && !this.river) this.river = mesh;
+      if (chunk.mosque) this.mosqueNear.push(mesh);
     }
     this.envProps = env.props;
     this.boatPaths = env.boats;
@@ -724,6 +730,66 @@ export class BoardRenderer {
         this.modelFailures.push(`golden-age/${type}: ${e instanceof Error ? e.message : String(e)}`);
       }
     }
+  }
+
+  /**
+   * Fetches the authored Friday mosque and its distance making, one file at a time. The code-made mosque the
+   * environment was built with stands until they arrive; a file that cannot be fetched is named in modelFailures
+   * and the code-made mosque stands on.
+   */
+  private async loadMosque(): Promise<void> {
+    if (!MODELS_AVAILABLE) return;
+    try {
+      const model = await loadModel("golden-age/mosque.gltf");
+      const near = extractBuilding(model, "mosque");
+      disposeModel(model);
+      let far: AuthoredPiece[] | null = null;
+      try {
+        const lod = await loadModel("golden-age/mosque-lod1.gltf");
+        far = extractBuilding(lod, "mosque-lod1");
+        disposeModel(lod);
+      } catch {
+        // The near making stands at every distance.
+      }
+      this.applyMosque(near, far ?? near);
+    } catch (e) {
+      this.modelFailures.push(`golden-age/mosque: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  }
+
+  /**
+   * Stands the authored mosque in place of the mosque chunks the environment carries, its pieces offset to the
+   * court's centre. The distance making is kept beside the near one and the camera's distance chooses between
+   * them; until a model has arrived the code-made chunks are the near making and there is no far one.
+   */
+  private applyMosque(near: AuthoredPiece[], far: AuthoredPiece[]): void {
+    for (const m of [...this.mosqueNear, ...this.mosqueFar]) {
+      this.scene.remove(m);
+      m.geometry.dispose();
+    }
+    this.mosqueNear = [];
+    this.mosqueFar = [];
+    const make = (pieces: AuthoredPiece[]): THREE.Mesh[] =>
+      pieces.map((piece) => {
+        const g = geometryOf(piece.mesh);
+        this.disposables.push(g);
+        const mesh = new THREE.Mesh(g, this.materials.get(piece.material)!);
+        mesh.position.set(MOSQUE_AT[0], 0, MOSQUE_AT[1]);
+        mesh.receiveShadow = true;
+        mesh.frustumCulled = false;
+        this.scene.add(mesh);
+        return mesh;
+      });
+    this.mosqueNear = make(near);
+    this.mosqueFar = make(far);
+    this.updateMosqueLod();
+  }
+
+  private updateMosqueLod(): void {
+    const d = Math.hypot(this.camera.position.x - MOSQUE_AT[0], this.camera.position.z - MOSQUE_AT[1]);
+    const far = this.mosqueFar.length > 0 && d > 380;
+    for (const m of this.mosqueNear) m.visible = !far;
+    for (const m of this.mosqueFar) m.visible = far;
   }
 
   /**
@@ -991,6 +1057,7 @@ export class BoardRenderer {
     const [x, y, z] = eyeOf(pose);
     this.camera.position.set(x, y, z);
     this.camera.lookAt(pose.tx, 0, pose.tz);
+    this.updateMosqueLod();
     this.sky.position.copy(this.camera.position);
     if (this.skyDome) this.skyDome.position.copy(this.camera.position);
   }

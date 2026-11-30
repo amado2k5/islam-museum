@@ -26,6 +26,8 @@ const MATERIAL_MAP: Record<string, MaterialId> = {
   roof: "roof",
   fabric: "fabric",
   lattice: "lattice",
+  // The mosque's ablution basin carries the game's canal water.
+  water: "canalwater",
 };
 
 export interface AuthoredPiece {
@@ -38,7 +40,7 @@ export interface AuthoredPiece {
  * ground, its front towards +Z). Throws if the file carries no primitive the game can use, so the caller keeps
  * the code-made building instead.
  */
-export function extractBuilding(model: THREE.Object3D, type: AuthoredType): AuthoredPiece[] {
+export function extractBuilding(model: THREE.Object3D, type: string): AuthoredPiece[] {
   model.updateMatrixWorld(true);
   const buckets = new Map<MaterialId, { positions: number[]; normals: number[]; uvs: number[]; colors: number[]; indices: number[] }>();
   const point = new THREE.Vector3();

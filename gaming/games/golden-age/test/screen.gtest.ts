@@ -215,6 +215,31 @@ describe("the board's geometry", () => {
     for (const p of env.props) expect(plotAt(p.x, p.z)).toBeNull();
     expect(buildEnvironment(7).props).toEqual(env.props);
   });
+
+  it("marks the mosque's chunks, and stands the authored mosque in their place when it is given", () => {
+    const env = buildEnvironment(7);
+    const mosque = env.chunks.filter((c) => c.mosque);
+    expect(mosque.length).toBeGreaterThan(0);
+    expect(mosque.some((c) => c.material === "glaze")).toBe(true);
+    // With the authored pieces the same flag marks them, so the renderer's swap finds them either way.
+    const tri = {
+      material: "plaster" as const,
+      mesh: {
+        positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+        normals: new Float32Array([0, 0, 1, 0, 0, 1, 0, 0, 1]),
+        uvs: new Float32Array([0, 0, 1, 0, 0, 1]),
+        colors: new Float32Array([1, 1, 1, 1, 1, 1, 1, 1, 1]),
+        indices: new Uint32Array([0, 1, 2]),
+      },
+    };
+    const art = buildEnvironment(7, [tri]);
+    const mosqueArt = art.chunks.filter((c) => c.mosque);
+    expect(mosqueArt).toHaveLength(1);
+    expect(mosqueArt[0]!.material).toBe("plaster");
+    // The court's four trees are props either way.
+    const trees = (e: typeof env) => e.props.filter((p) => p.kind === "tree" && Math.abs(p.x - MOSQUE_AT[0]) < 12 && Math.abs(p.z - MOSQUE_AT[1]) < 14).length;
+    expect(trees(art)).toBe(4);
+  });
 });
 
 describe("from the rules to the picture", () => {

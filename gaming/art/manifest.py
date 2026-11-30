@@ -58,6 +58,8 @@ ASSETS = [
     {"id": "golden-age/library", "game": "golden-age", "title": "A library's great hall: a tiled portal and a turquoise dome", "script": "blender/golden_age_buildings.py", "folder": "golden-age", "entry": "library.gltf"},
     {"id": "golden-age/school", "game": "golden-age", "title": "A school's teaching hall: an arcade of five bays and a plaster dome", "script": "blender/golden_age_buildings.py", "folder": "golden-age", "entry": "school.gltf"},
     {"id": "golden-age/hospital", "game": "golden-age", "title": "A hospital's main ward: two storeys behind an arcade", "script": "blender/golden_age_buildings.py", "folder": "golden-age", "entry": "hospital.gltf"},
+    {"id": "golden-age/mosque", "game": "golden-age", "title": "The district's Friday mosque: a walled court, arcades, a dome-hall and a minaret", "script": "blender/golden_age_mosque.py", "folder": "golden-age", "entry": "mosque.gltf"},
+    {"id": "golden-age/mosque-lod1", "game": "golden-age", "title": "The Friday mosque, lighter for the distance", "script": "blender/golden_age_mosque.py", "folder": "golden-age", "entry": "mosque-lod1.gltf"},
 ]
 # The painted ground-detail atlas is not a model: one image, made of the AI-painted tiles Codex delivered to the
 # museum's brief. It travels the same media path as the models, recorded here file by file like them.
