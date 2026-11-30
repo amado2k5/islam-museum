@@ -59,7 +59,7 @@ const CULTURE_PIECES = ["town-mosque", "madrasa", "bathhouse", "library", "marke
 const PORT_PIECES = ["port-quay", "warehouse-a", "fishing-boat-a", "fishing-boat-b"];
 import { BOUNDS, BRIDGE, MOSQUE, RIVER_HALF, riverZ } from "./valley";
 import { prayerTimes, sunAt, towardMosque, type Prayer } from "../sim/sky-clock";
-import { CHANNELS, ESTATE, FIELDS, GRANARY, HOUSE_LOTS, KIT_HOUSES, MARKET, PLOT_GRID, POOL, STORE, VILLAGE, broadTree, buildLand, buildRange, buildRiver, buildScenery, channelWater, cropSpots, cypressTree, fieldAt, fieldGround, heightAt, oliveTree, orchardTree, placedBuilding, plotTable, poolWater, poplarTree, surfaceMask, vegetablePlant, wheatTuft, type Chunk , type KitPlacement } from "./valley";
+import { CHANNELS, ESTATE, FIELDS, GRANARY, HOUSE_LOTS, KIT_HOUSES, MARKET, PLOT_GRID, POOL, STORE, VILLAGE, broadTree, buildLand, buildRange, buildRiver, buildScenery, channelWater, cropSpots, cypressTree, fieldAt, fieldGround, heightAt, oliveTree, orchardTree, placedBuilding, plotTable, poolWater, poplarTree, surfaceMask, vegetablePlant, waterLevel, wheatTuft, type Chunk , type KitPlacement } from "./valley";
 
 export type Quality = "low" | "medium" | "high";
 /**
@@ -361,6 +361,7 @@ export class ValleyRenderer {
   private readonly surfaceTiles = new Map<string, THREE.Texture>();
   /** The painted water tiles: the river's and the channels'. */
   private readonly waterTiles: { river: THREE.Texture | null; canal: THREE.Texture | null } = { river: null, canal: null };
+  private waterNormalTex: THREE.DataTexture | null = null;
   private disposed = false;
   private carts!: THREE.InstancedMesh;
   private flocks!: THREE.InstancedMesh;
@@ -537,6 +538,7 @@ export class ValleyRenderer {
     }
     const waterNormal = maps.get("water")?.normal;
     if (!waterNormal) throw new Error("the water texture is missing");
+    this.waterNormalTex = waterNormal;
     for (const spec of MATERIALS) {
       const m = spec.id === "water" || spec.id === "canalwater" ? this.makeWater(spec, waterNormal) : spec.id === "foliage" ? this.makeFoliage(spec, seed) : this.makeStandard(spec, maps);
       this.materials.set(spec.id, m);
@@ -640,6 +642,7 @@ export class ValleyRenderer {
       const w = channelWater(id, seed);
       this.channels.set(id, { head: add(w.head, "canalwater", false), tail: add(w.tail, "canalwater", false) });
     }
+    this.addWaterfall(seed);
 
     // ---- What is built ----
     // The town's houses are models made ahead of time, where the host has them; the valley is then built without
@@ -1643,6 +1646,70 @@ export class ValleyRenderer {
       const grain = texture(painted, p.div(canal ? 6 : 14).add(flow.mul(t.mul(0.015)))).rgb.dot(vec3(0.299, 0.587, 0.114)).div(canal ? 0.196 : 0.106).clamp(0.55, 1.45);
       m.colorNode = m.colorNode.mul(grain);
     }
+    m.ior = 1.33;
+    return m;
+  }
+
+  /**
+   * The fall where the intake leaves the river for the pool: a narrow curtain of scrolling water dropped from the
+   * river's south bank onto the channel, so the canal does not begin as if the river simply stopped. The sheet is
+   * built in place from the same heights the water meshes use; its foot is buried under the channel's surface.
+   */
+  private addWaterfall(seed: number): void {
+    if (!this.waterNormalTex) return;
+    const x = 140;
+    const top = waterLevel(x) - 0.05;
+    const bottom = Math.max(heightAt(x, -118, seed), heightAt(x, -112, seed), heightAt(x, -108, seed)) + 0.55;
+    const cols = 10;
+    const rows = 6;
+    const pos: number[] = [];
+    const uvA: number[] = [];
+    const idx: number[] = [];
+    for (let r = 0; r <= rows; r++) {
+      const t = r / rows;
+      for (let c = 0; c <= cols; c++) {
+        const u = c / cols - 0.5;
+        const flare = 1 + t * 0.15;
+        pos.push(x + u * 3.6 * flare, top + (bottom - top) * t, -123.1 + 2.7 * t - Math.sin(t * Math.PI) * 0.5);
+        uvA.push(c / cols, 1 - t);
+      }
+    }
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const a = r * (cols + 1) + c;
+        idx.push(a, a + cols + 1, a + 1, a + 1, a + cols + 1, a + cols + 2);
+      }
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+    g.setAttribute("uv", new THREE.Float32BufferAttribute(uvA, 2));
+    g.setIndex(idx);
+    g.computeVertexNormals();
+    const mesh = new THREE.Mesh(g, this.makeWaterfall(this.waterNormalTex));
+    mesh.castShadow = false;
+    mesh.receiveShadow = false;
+    this.scene.add(mesh);
+    this.disposables.push(g, mesh.material as THREE.Material);
+  }
+
+  /** The curtain's skin: the water's ripple normal, streaks and foam scrolling down the sheet with the fall. */
+  private makeWaterfall(normal: THREE.DataTexture): THREE.Material {
+    const m = new THREE.MeshPhysicalNodeMaterial({ roughness: 0.28, metalness: 0, side: THREE.DoubleSide });
+    m.envMapIntensity = 1.8;
+    const t = this.waterTime;
+    const uvx = uv();
+    const l1 = texture(normal, uvx.mul(vec2(1.6, 4.5)).add(vec2(0, t.mul(-2.4))));
+    const l2 = texture(normal, uvx.mul(vec2(3.5, 9)).add(vec2(0.37, t.mul(-3.6))));
+    const slope = l1.rg.mul(2).sub(1).add(l2.rg.mul(2).sub(1));
+    m.normalNode = normalMap(vec3(slope.x.mul(0.8), 1, slope.y.mul(0.8)).normalize().mul(0.5).add(0.5), vec2(1, 1));
+    // Broken vertical streaks sliding down the sheet, and a boil of foam where the water lands.
+    const down = uvx.y.mul(3.5).sub(t.mul(1.1));
+    const streak = smoothstep(0.45, 0.9, sin(down).mul(0.5).add(0.5).mul(0.6).add(sin(down.mul(2.7).add(1.3)).mul(0.5).add(0.5).mul(0.4)));
+    const boil = smoothstep(0.3, 0.02, uvx.y);
+    const lip = smoothstep(0.97, 1.0, uvx.y);
+    const body = mix(vec3(0.16, 0.34, 0.38), vec3(0.62, 0.76, 0.78), streak.mul(0.75).add(boil.mul(0.6)).clamp(0, 1));
+    m.colorNode = mix(body, vec3(0.85, 0.9, 0.9), boil.mul(0.85).add(lip.mul(0.4)).clamp(0, 1));
+    m.emissiveNode = vec3(0.5, 0.64, 0.78).mul(streak.mul(0.2).add(boil.mul(0.35)).clamp(0, 1));
     m.ior = 1.33;
     return m;
   }
