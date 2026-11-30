@@ -7527,7 +7527,15 @@
      ],
      "triangles": 412
     },
-    "town-farmer": {
+    "town-girl-teen": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "town-woman-young": {
      "footprint": [
       0.6,
       0.6,
@@ -7535,7 +7543,7 @@
      ],
      "triangles": 439
     },
-    "town-elder": {
+    "town-woman-market": {
      "footprint": [
       0.6,
       0.6,
@@ -7543,7 +7551,7 @@
      ],
      "triangles": 439
     },
-    "town-woman-a": {
+    "town-woman-mother": {
      "footprint": [
       0.6,
       0.6,
@@ -7551,7 +7559,15 @@
      ],
      "triangles": 504
     },
-    "town-woman-b": {
+    "town-woman-elder": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "town-woman-weaver": {
      "footprint": [
       0.6,
       0.6,
@@ -7559,37 +7575,21 @@
      ],
      "triangles": 504
     },
-    "town-child": {
+    "town-man-tall-thin": {
      "footprint": [
       0.6,
       0.6,
       1.8
      ],
-     "triangles": 376
+     "triangles": 349
     },
-    "town-traveller": {
+    "town-man-labourer": {
      "footprint": [
       0.6,
       0.6,
       1.8
      ],
-     "triangles": 439
-    },
-    "town-scribe": {
-     "footprint": [
-      0.6,
-      0.6,
-      1.8
-     ],
-     "triangles": 412
-    },
-    "town-waterer": {
-     "footprint": [
-      0.6,
-      0.6,
-      1.8
-     ],
-     "triangles": 439
+     "triangles": 349
     },
     "banner-geometric-red": {
      "footprint": [
@@ -7655,7 +7655,7 @@
     },
     {
      "path": "art/blender/granada_figures.py",
-     "sha256": "4ab6c17226ceccb904c3d5ae57962f7d6444cf0f6b81768da54806b438a33e98"
+     "sha256": "843393c9db111c6e51c546d96c735bdca67328438521f74aa6b6b0d734886853"
     }
    ],
    "objects": [
@@ -7666,14 +7666,14 @@
     "stall-jars",
     "stall-oranges",
     "stall-silk",
-    "town-child",
-    "town-elder",
-    "town-farmer",
-    "town-scribe",
-    "town-traveller",
-    "town-waterer",
-    "town-woman-a",
-    "town-woman-b",
+    "town-girl-teen",
+    "town-man-labourer",
+    "town-man-tall-thin",
+    "town-woman-elder",
+    "town-woman-market",
+    "town-woman-mother",
+    "town-woman-weaver",
+    "town-woman-young",
     "worker-carry",
     "worker-hoe",
     "worker-mason",
@@ -7716,42 +7716,42 @@
      0,
      0
     ],
-    "town-child": [
+    "town-girl-teen": [
      0,
      0,
      0
     ],
-    "town-elder": [
+    "town-man-labourer": [
      0,
      0,
      0
     ],
-    "town-farmer": [
+    "town-man-tall-thin": [
      0,
      0,
      0
     ],
-    "town-scribe": [
+    "town-woman-elder": [
      0,
      0,
      0
     ],
-    "town-traveller": [
+    "town-woman-market": [
      0,
      0,
      0
     ],
-    "town-waterer": [
+    "town-woman-mother": [
      0,
      0,
      0
     ],
-    "town-woman-a": [
+    "town-woman-weaver": [
      0,
      0,
      0
     ],
-    "town-woman-b": [
+    "town-woman-young": [
      0,
      0,
      0
@@ -7792,32 +7792,30 @@
     "pole",
     "goods_oranges",
     "goods_silk",
-    "robe_0.62_0.45_0.16",
-    "skin",
-    "robe_0.78_0.74_0.66",
-    "skin_c",
-    "robe_0.62_0.55_0.44",
-    "robe_0.34_0.26_0.18",
-    "robe_0.18_0.24_0.38",
-    "skin_b",
-    "robe_0.45_0.22_0.15",
-    "robe_0.32_0.40_0.26",
-    "tunic_0.42_0.20_0.14",
+    "tunic_0.55_0.48_0.38",
     "trouser",
-    "tunic_0.55_0.48_0.38"
+    "skin",
+    "skin_c",
+    "robe_0.78_0.74_0.66",
+    "robe_0.50_0.26_0.14",
+    "skin_b",
+    "robe_0.32_0.40_0.26",
+    "robe_0.18_0.24_0.38",
+    "robe_0.45_0.22_0.15",
+    "tunic_0.42_0.20_0.14"
    ],
-   "triangles": 6407,
-   "bytes": 765555,
+   "triangles": 6227,
+   "bytes": 797641,
    "files": [
     {
      "path": "granada/ns/figures.gltf",
-     "bytes": 252531,
-     "sha256": "ca3cc39098c9a3ea342193a2c2621f8876f2368f70a9401f17ca16786545182b"
+     "bytes": 277025,
+     "sha256": "f4c3e23e57196bc9670a36e277e27b954fdf8e56965434e4a014deeaf74a5937"
     },
     {
      "path": "granada/ns/figures.bin",
-     "bytes": 513024,
-     "sha256": "8ef71ff0b0288189d95892df9773975897dd9a7f8f1b28e29c7ab5e54df3a1e8"
+     "bytes": 520616,
+     "sha256": "716ef11334f509518e7af9be51d6e6d4bfa3520ff0999637447e63459d6fcf4a"
     }
    ]
   }

@@ -55,21 +55,23 @@ TUNICS = {
 }
 TROUSER = (0.30, 0.24, 0.17, 1)
 
-# name, work loop, robe/tunic colours, skin index, headgear ("cloth", "cap", "bare", "hood"), scale
+# name, work loop, robe colour, tunic colour, skin index, headgear ("cloth", "cap", "bare", "hood"),
+# scale, build ("slim" | "average" | "broad"), dress ("robe" | "tunic"). The townspeople are the eight the
+# founder's turnaround sheets name: six women and a girl among them, as the brief asks.
 FIGURES = [
-    ("worker-pick", "pick", "saffron", "undyed", 0, "cap", 1.0),
-    ("worker-carry", "carry", "rust", "madder", 1, "cloth", 1.0),
-    ("worker-hoe", "hoe", "sage", "undyed", 2, "bare", 1.0),
-    ("worker-mason", "mason", "brown", "undyed", 0, "cap", 1.05),
-    ("worker-sell", "sell", "indigo", "madder", 1, "cloth", 0.98),
-    ("town-farmer", "carry", "undyed", "undyed", 0, "cloth", 1.0),
-    ("town-elder", "sway", "white", "undyed", 2, "cloth", 0.97),
-    ("town-woman-a", "task", "madder", "undyed", 1, "hood", 0.95),
-    ("town-woman-b", "task", "sage", "undyed", 1, "hood", 0.93),
-    ("town-child", "sway", "saffron", "undyed", 0, "bare", 0.62),
-    ("town-traveller", "carry", "brown", "undyed", 2, "cloth", 1.0),
-    ("town-scribe", "task", "white", "undyed", 0, "cap", 0.99),
-    ("town-waterer", "hoe", "indigo", "undyed", 1, "cloth", 0.98),
+    ("worker-pick", "pick", "saffron", "undyed", 0, "cap", 1.0, "average", "tunic"),
+    ("worker-carry", "carry", "rust", "madder", 1, "cloth", 1.0, "average", "tunic"),
+    ("worker-hoe", "hoe", "sage", "undyed", 2, "bare", 1.0, "average", "tunic"),
+    ("worker-mason", "mason", "brown", "undyed", 0, "cap", 1.05, "broad", "tunic"),
+    ("worker-sell", "sell", "indigo", "madder", 1, "cloth", 0.98, "average", "tunic"),
+    ("town-girl-teen", "task", "saffron", "undyed", 0, "bare", 0.66, "slim", "tunic"),
+    ("town-woman-young", "task", "madder", "undyed", 1, "cloth", 0.95, "slim", "robe"),
+    ("town-woman-market", "carry", "rust", "madder", 1, "cloth", 0.97, "average", "robe"),
+    ("town-woman-mother", "task", "sage", "undyed", 2, "hood", 0.96, "broad", "robe"),
+    ("town-woman-elder", "sway", "white", "undyed", 2, "cloth", 0.93, "slim", "robe"),
+    ("town-woman-weaver", "task", "indigo", "undyed", 1, "hood", 0.94, "slim", "robe"),
+    ("town-man-tall-thin", "carry", "brown", "undyed", 0, "bare", 1.08, "slim", "tunic"),
+    ("town-man-labourer", "hoe", "undyed", "undyed", 2, "bare", 1.0, "broad", "tunic"),
 ]
 
 # The rig: (name, head xyz, tail xyz, parent). Root at the hips, the figure faces -Y, about 1.7 m tall.
@@ -206,10 +208,13 @@ def make_armature(name):
         if parent:
             eb.parent = arm_data.edit_bones[parent]
     bpy.ops.object.mode_set(mode="OBJECT")
+    # Pose bones default to quaternion rotation; the poses below are written as Euler, so switch them.
+    for pb in arm.pose.bones:
+        pb.rotation_mode = "XYZ"
     return arm
 
 
-def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale):
+def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average", dress="tunic"):
     import bmesh
     bm = bmesh.new()
     assign = Assigner(bm)
@@ -221,24 +226,25 @@ def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale):
     face_mat = []
 
     # Legs: thigh + shin per side (visible below the robe for workers, under a shorter skirt for robes).
-    robe_len = 0.62 if fid.startswith("town-") else 0.0
+    wid = {"slim": 0.85, "average": 1.0, "broad": 1.18}[build]
+    robe_len = 0.62 if dress == "robe" else 0.0
     for sx, tag in ((-1, "L"), (1, "R")):
-        tube(bm, assign, (sx * 0.09, 0, 0.52), (sx * 0.10, 0, 0.28), 0.075, 0.065, 7, f"th.{tag}", cap=False)
-        tube(bm, assign, (sx * 0.10, 0, 0.28), (sx * 0.10, 0, 0.05), 0.06, 0.045, 7, f"sh.{tag}", cap=True)
+        tube(bm, assign, (sx * 0.09 * wid, 0, 0.52), (sx * 0.10 * wid, 0, 0.28), 0.075, 0.065, 7, f"th.{tag}", cap=False)
+        tube(bm, assign, (sx * 0.10 * wid, 0, 0.28), (sx * 0.10 * wid, 0, 0.05), 0.06, 0.045, 7, f"sh.{tag}", cap=True)
     # The robe or the trousers+ tunic.
     if robe_len:
-        cone_skirt(bm, assign, 0.06, 1.02, 0.20 * scale, 0.13 * scale, "spine", 10)
-        ball(bm, assign, (0, 0, 1.16), 0.20, (1.15, 0.72, 0.62), 8, 4, "spine")
+        cone_skirt(bm, assign, 0.06, 1.02, 0.20 * scale * wid, 0.13 * scale * wid, "spine", 10)
+        ball(bm, assign, (0, 0, 1.16), 0.20, (1.15 * wid, 0.72, 0.62), 8, 4, "spine")
     else:
         for sx, tag in ((-1, "L"), (1, "R")):
-            tube(bm, assign, (sx * 0.10, 0, 0.52), (sx * 0.115, 0, 0.06), 0.085, 0.07, 7, f"th.{tag}", cap=False)
-        box(bm, assign, (0, 0, 0.78), (0.30, 0.20, 0.55), "spine")
-        cone_skirt(bm, assign, 0.55, 1.06, 0.17 * scale, 0.14 * scale, "spine", 9)
+            tube(bm, assign, (sx * 0.10 * wid, 0, 0.52), (sx * 0.115 * wid, 0, 0.06), 0.085, 0.07, 7, f"th.{tag}", cap=False)
+        box(bm, assign, (0, 0, 0.78), (0.30 * wid, 0.20, 0.55), "spine")
+        cone_skirt(bm, assign, 0.55, 1.06, 0.17 * scale * wid, 0.14 * scale * wid, "spine", 9)
     # Arms: upper + fore + hand per side.
     for sx, tag in ((-1, "L"), (1, "R")):
-        tube(bm, assign, (sx * 0.20, 0, 1.32), (sx * 0.235, 0, 1.04), 0.055, 0.048, 6, f"ua.{tag}", cap=False)
-        tube(bm, assign, (sx * 0.235, 0, 1.04), (sx * 0.25, 0, 0.76), 0.045, 0.038, 6, f"fa.{tag}", cap=False)
-        ball(bm, assign, (sx * 0.25, 0, 0.73), 0.045, (1, 1, 1.3), 6, 3, f"fa.{tag}")
+        tube(bm, assign, (sx * 0.20 * wid, 0, 1.32), (sx * 0.235 * wid, 0, 1.04), 0.055, 0.048, 6, f"ua.{tag}", cap=False)
+        tube(bm, assign, (sx * 0.235 * wid, 0, 1.04), (sx * 0.25 * wid, 0, 0.76), 0.045, 0.038, 6, f"fa.{tag}", cap=False)
+        ball(bm, assign, (sx * 0.25 * wid, 0, 0.73), 0.045, (1, 1, 1.3), 6, 3, f"fa.{tag}")
     # Head: skull + neck, then the headgear.
     tube(bm, assign, (0, 0, 1.30), (0, 0, 1.44), 0.05, 0.055, 7, "head", cap=False)
     ball(bm, assign, (0, 0, 1.55), 0.105, (0.92, 0.98, 1.05), 8, 4, "head")
@@ -427,9 +433,8 @@ def work_pose(kind):
 FRAMES = [1, 4, 7, 10, 13, 16, 19, 22, 25]
 
 all_objects = []
-for fid, work, robe_c, tunic_c, skin_i, gear, scale in FIGURES:
-    obj, mesh = make_figure(fid, work, ROBES[robe_c] if robe_c in ROBES else TUNICS[robe_c],
-                            TUNICS[tunic_c], skin_i, gear, scale)
+for fid, work, robe_c, tunic_c, skin_i, gear, scale, build, dress in FIGURES:
+    obj, mesh = make_figure(fid, work, ROBES[robe_c], TUNICS[tunic_c], skin_i, gear, scale, build, dress)
     arm = make_armature(f"{fid}-rig")
     # Parent mesh to armature with an armature modifier; scale the whole figure.
     obj.parent = arm
