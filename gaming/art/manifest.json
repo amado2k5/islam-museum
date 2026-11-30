@@ -7478,6 +7478,348 @@
      "sha256": "ca6ef07bed443f6335debbb655b9c7dd9f930444644fe9a7de56f1bce23855d1"
     }
    ]
+  },
+  {
+   "id": "granada/figures",
+   "game": "granada",
+   "title": "The figures kit: five workers and eight townspeople, skinned and animated, with banners on poles and market stalls",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: painted by the scripts",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own",
+   "surfaces": [],
+   "kit": {
+    "worker-pick": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 385
+    },
+    "worker-carry": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "worker-hoe": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "worker-mason": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 385
+    },
+    "worker-sell": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "town-farmer": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "town-elder": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "town-woman-a": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 504
+    },
+    "town-woman-b": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 504
+    },
+    "town-child": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 376
+    },
+    "town-traveller": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "town-scribe": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "town-waterer": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "banner-geometric-red": {
+     "footprint": [
+      0.2,
+      0.2,
+      3.4
+     ],
+     "triangles": 48
+    },
+    "banner-geometric-blue": {
+     "footprint": [
+      0.2,
+      0.2,
+      3.4
+     ],
+     "triangles": 48
+    },
+    "banner-geometric-gold": {
+     "footprint": [
+      0.2,
+      0.2,
+      3.4
+     ],
+     "triangles": 48
+    },
+    "banner-plain-linen": {
+     "footprint": [
+      0.2,
+      0.2,
+      3.4
+     ],
+     "triangles": 48
+    },
+    "stall-jars": {
+     "footprint": [
+      3.0,
+      2.0,
+      2.6
+     ],
+     "triangles": 240
+    },
+    "stall-oranges": {
+     "footprint": [
+      3.0,
+      2.0,
+      2.6
+     ],
+     "triangles": 240
+    },
+    "stall-silk": {
+     "footprint": [
+      3.0,
+      2.0,
+      2.6
+     ],
+     "triangles": 240
+    }
+   },
+   "sources": [
+    {
+     "path": "art/blender/common.py",
+     "sha256": "0b9a4ce8ee3efeefb246c78301170bf03256d20d63d575f93ae57bda473a9915"
+    },
+    {
+     "path": "art/blender/granada_figures.py",
+     "sha256": "4ab6c17226ceccb904c3d5ae57962f7d6444cf0f6b81768da54806b438a33e98"
+    }
+   ],
+   "objects": [
+    "banner-geometric-blue",
+    "banner-geometric-gold",
+    "banner-geometric-red",
+    "banner-plain-linen",
+    "stall-jars",
+    "stall-oranges",
+    "stall-silk",
+    "town-child",
+    "town-elder",
+    "town-farmer",
+    "town-scribe",
+    "town-traveller",
+    "town-waterer",
+    "town-woman-a",
+    "town-woman-b",
+    "worker-carry",
+    "worker-hoe",
+    "worker-mason",
+    "worker-pick",
+    "worker-sell"
+   ],
+   "placed": {
+    "banner-geometric-blue": [
+     0,
+     0,
+     0
+    ],
+    "banner-geometric-gold": [
+     0,
+     0,
+     0
+    ],
+    "banner-geometric-red": [
+     0,
+     0,
+     0
+    ],
+    "banner-plain-linen": [
+     0,
+     0,
+     0
+    ],
+    "stall-jars": [
+     0,
+     0,
+     0
+    ],
+    "stall-oranges": [
+     0,
+     0,
+     0
+    ],
+    "stall-silk": [
+     0,
+     0,
+     0
+    ],
+    "town-child": [
+     0,
+     0,
+     0
+    ],
+    "town-elder": [
+     0,
+     0,
+     0
+    ],
+    "town-farmer": [
+     0,
+     0,
+     0
+    ],
+    "town-scribe": [
+     0,
+     0,
+     0
+    ],
+    "town-traveller": [
+     0,
+     0,
+     0
+    ],
+    "town-waterer": [
+     0,
+     0,
+     0
+    ],
+    "town-woman-a": [
+     0,
+     0,
+     0
+    ],
+    "town-woman-b": [
+     0,
+     0,
+     0
+    ],
+    "worker-carry": [
+     0,
+     0,
+     0
+    ],
+    "worker-hoe": [
+     0,
+     0,
+     0
+    ],
+    "worker-mason": [
+     0,
+     0,
+     0
+    ],
+    "worker-pick": [
+     0,
+     0,
+     0
+    ],
+    "worker-sell": [
+     0,
+     0,
+     0
+    ]
+   },
+   "materials": [
+    "goods_geometric-blue",
+    "stall_wood",
+    "goods_geometric-gold",
+    "goods_geometric-red",
+    "goods_plain-linen",
+    "goods_jars",
+    "pole",
+    "goods_oranges",
+    "goods_silk",
+    "robe_0.62_0.45_0.16",
+    "skin",
+    "robe_0.78_0.74_0.66",
+    "skin_c",
+    "robe_0.62_0.55_0.44",
+    "robe_0.34_0.26_0.18",
+    "robe_0.18_0.24_0.38",
+    "skin_b",
+    "robe_0.45_0.22_0.15",
+    "robe_0.32_0.40_0.26",
+    "tunic_0.42_0.20_0.14",
+    "trouser",
+    "tunic_0.55_0.48_0.38"
+   ],
+   "triangles": 6407,
+   "bytes": 765555,
+   "files": [
+    {
+     "path": "granada/ns/figures.gltf",
+     "bytes": 252531,
+     "sha256": "ca3cc39098c9a3ea342193a2c2621f8876f2368f70a9401f17ca16786545182b"
+    },
+    {
+     "path": "granada/ns/figures.bin",
+     "bytes": 513024,
+     "sha256": "8ef71ff0b0288189d95892df9773975897dd9a7f8f1b28e29c7ab5e54df3a1e8"
+    }
+   ]
   }
  ]
 }
