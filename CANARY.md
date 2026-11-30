@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Hudhud art: the helper's painted figure is packed** (8 poses, 2 portraits, in the art manifest and the games-media draft); it joins the rooms with the other townspeople once all six are done.
 - **Hudhud art: the messenger's painted figure is packed** (8 poses, 2 portraits, in the art manifest and the games-media draft); it joins the rooms with the other townspeople once all six are done.
 - **Hudhud art: the apprentice's painted figure is packed** (an atlas of 8 poses and 2 portraits, in the art manifest and the games-media draft), ready to take the place of the code-drawn townsperson once all six townspeople are done.
 - **Hudhud: the painted cast in every room.** The explorer you choose (three painted storykeepers, now taller than the hoopoe), the cat and all ten scholars (Ibn al-Haytham, al-Jazari, al-Tusi, al-Khwarizmi, al-Kindi, al-Idrisi, al-Razi, Karima al-Marwaziyya, al-Jahiz, Ibn Battuta) now appear as the new storybook paintings, talking with their own mouth frames and shown by their painted portraits. Settings lets you change the explorer. The scholars are dramatised imaginings, never likenesses.

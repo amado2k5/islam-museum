@@ -6836,6 +6836,51 @@
      "sha256": "068cf8aeaaef668e70ec59249f2fa1b976d154d503b814b11bc35b9e1d2fbc10"
     }
    ]
+  },
+  {
+   "id": "hudhud/cast/helper",
+   "game": "hudhud",
+   "title": "Helper: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/helper/*). Normalised and packed on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/hudhud/cast.py",
+     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
+    },
+    {
+     "path": "art/hudhud/pack.ts",
+     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 2004760,
+   "files": [
+    {
+     "path": "hudhud/cast/helper.webp",
+     "bytes": 1990336,
+     "sha256": "4d1c0f7048a0d7e87c6caaa5a4883d9c4eca8f69378c4f5061616cf19aece615"
+    },
+    {
+     "path": "hudhud/cast/helper.json",
+     "bytes": 4225,
+     "sha256": "6aca0681f822d398f162f7069c46fb8a27143eca0675d563f15b31009f3ab6e8"
+    },
+    {
+     "path": "hudhud/cast/helper.manifest.json",
+     "bytes": 9917,
+     "sha256": "e04a1f811911fb855aaf77030eaf191574d95edf96e07ed87bc03b6aa7372bf3"
+    },
+    {
+     "path": "hudhud/cast/helper.feet.json",
+     "bytes": 282,
+     "sha256": "c130ea3270bae45e7fef2a113f5ca538038a1381d95e98e5097c140797315483"
+    }
+   ]
   }
  ]
 }
