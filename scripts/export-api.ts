@@ -834,7 +834,7 @@ export function featureApiData(c: Compiled): Record<string, { generated: string;
   out["heroes.json"] = { generated: c.generated, feature: "heroes-explorer", items: heroTrails };
   // Festivities and Themes Browser (docs/site/festivities.md): every festivity theme, its date window and its page, read from
   // the same files as the /[lang]/festivities/ pages (scripts/festivities.ts); the window is the switch the browser applies.
-  out["festivities.json"] = { generated: c.generated, feature: "festivities-browser", ...festivityApiData() };
+  out["festivities.json"] = { generated: c.generated, feature: "festivities-browser", ...festivityApiData(c) };
   const msg = messengerApiData(c, edgesFrom, byId);
   out["messengers.json"] = { generated: c.generated, feature: "messengers-browser", subjects: msg.subjects, items: msg.items };
   const muj = miracleApiData(c, edgesFrom, byId);

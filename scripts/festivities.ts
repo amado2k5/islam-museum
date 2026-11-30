@@ -10,9 +10,23 @@
 // the banner and the note on the front page, "archived" takes them off), and by `window` in the visitor's browser (the
 // script switches the theme on only between window.start and window.end, local date, so the museum returns to its usual
 // look on its own when the window closes, without a deploy).
-import { readFileSync, readdirSync } from "node:fs";
-import { p } from "./lib.js";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
 import { findBlocked } from "./lib/extremism.js";
+
+// The site bundles this file into its build (site/.astro/), where import.meta.url no longer points into scripts/, so the
+// repository root is found from the working directory, as site/src/lib/paths.ts does (Astro runs from site/, the
+// scripts and the tests from the root).
+function findRoot(): string {
+  let dir = resolve(process.cwd());
+  for (let i = 0; i < 5; i++) {
+    if (existsSync(join(dir, "schema", "predicates.yaml"))) return dir;
+    dir = dirname(dir);
+  }
+  throw new Error("festivities: cannot locate the repository root from " + process.cwd());
+}
+const ROOT = findRoot();
+const p = (...parts: string[]) => join(ROOT, ...parts);
 
 export const FEST_LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"] as const;
 export type FestLang = (typeof FEST_LANGS)[number];
@@ -79,6 +93,7 @@ export function validateFestivity(f: Festivity, file: string): string[] {
   if (`${f.slug}.json` !== file) at(`slug ${f.slug} does not match the file name`);
   if (!THEMES.has(f.theme)) at(`theme ${f.theme} has no skin site/public/shell/festivity/${f.theme}.css`);
   if (!["live", "scheduled", "archived"].includes(f.status)) at(`bad status ${f.status}`);
+  if (!f.record || !/^[a-z]+\/[a-z0-9-]+$/.test(f.record)) at("record must name the festivity's graph record (class/slug)");
   if (!DATE.test(f.day) || !DATE.test(f.window?.start) || !DATE.test(f.window?.end)) at("day and window dates must be YYYY-MM-DD");
   if (f.window.start > f.window.end) at("window.start is after window.end");
   for (const l of FEST_LANGS) {
@@ -127,11 +142,13 @@ export const festPath = (lang: string, slug?: string) => `/${lang}/festivities/$
 /** A language block, with English as the fallback for a language outside the seven (never expected: the loader checks). */
 export const tr = (o: Partial<Record<string, string>> | null | undefined, lang: string): string => (o ? o[lang] ?? o.en ?? "" : "");
 
-/** The /api/v1/festivities.json export: one row per festivity, with its titles, its window and its page in every language. */
-export function festivityApiData() {
+/** The /api/v1/festivities.json export: one row per festivity whose record is in the graph (a festivity is a front door
+ *  over the graph, never data of its own), with its titles, its window and its page in every language. */
+export function festivityApiData(graph?: { nodes: { id: string }[] }) {
   const r = festRegistry();
+  const ids = graph ? new Set(graph.nodes.map((n) => n.id)) : null;
   return {
-    items: festivities().map((f) => ({
+    items: festivities().filter((f) => !ids || (f.record !== null && ids.has(f.record))).map((f) => ({
       slug: f.slug,
       theme: f.theme,
       record: f.record,
