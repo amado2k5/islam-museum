@@ -18,6 +18,7 @@ const POSES: Record<string, { tx: number; tz: number; yaw: number; pitch: number
   top: { tx: -66, tz: -66, yaw: 0, pitch: 78 * deg, distance: 260 },
   river: { tx: -100, tz: -20, yaw: 1.1, pitch: 25 * deg, distance: 170 },
   people: { tx: 0, tz: -60, yaw: 0, pitch: 32 * deg, distance: 110 },
+  prayer: { tx: 0, tz: -300, yaw: 0, pitch: 30 * deg, distance: 120 },
 };
 const served = await serveWorkspace();
 const browser = await chromium.launch({ channel: "chrome", headless: false, args: [`--window-size=${w},${Number(h) + 90}`, "--window-position=0,0", "--force-device-scale-factor=1"] });

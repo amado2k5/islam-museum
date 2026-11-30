@@ -194,6 +194,8 @@ export class BoardRenderer {
   private readonly figureRigs = new Map<string, THREE.Object3D>();
   private figMixer: THREE.AnimationMixer | null = null;
   private figActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; walk?: { x0: number; z0: number; x1: number; z1: number; speed: number; phase: number } }> = [];
+  /** The mosque court's congregation: the imam, the rows and the muezzin, kept apart so a plot's reseed leaves them. */
+  private prayActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction }> = [];
   private figSig = "";
   private figTime = 0;
   private boats!: THREE.InstancedMesh;
@@ -799,18 +801,19 @@ export class BoardRenderer {
       // The plots may already stand: seed the roles now.
       this.figSig = "";
       this.seedFigures();
+      this.seedPrayer();
     } catch (e) {
       this.modelFailures.push(`golden-age/people: ${e instanceof Error ? e.message : String(e)}`);
     }
   }
 
-  /** Clones a kit figure rig, plants it on the ground, and starts its walk or work loop. */
-  private makeFigure(id: string, anim: string, x: number, z: number, yaw: number) {
+  /** Clones a kit figure rig, plants it on the ground (or a balcony, given `y`), and starts its loop. */
+  private makeFigure(id: string, anim: string, x: number, z: number, yaw: number, y = 0) {
     const src = this.figureRigs.get(id);
     const clip = this.figClips.find((c) => c.name === `${id}-${anim}`) ?? this.figClips.find((c) => c.name === `${id}-walk`);
     if (!src || !clip) return null;
     const root = cloneSkeleton(src);
-    root.position.set(x, 0, z);
+    root.position.set(x, y, z);
     root.rotation.y = yaw;
     this.scene.add(root);
     if (!this.figMixer) this.figMixer = new THREE.AnimationMixer(this.scene);
@@ -892,6 +895,42 @@ export class BoardRenderer {
     put("town-man-middle-aged", "task", -44, -46, -0.8);
     put("town-woman-weaver", "task", 88, -90, 2.2);
     put("town-man-elder", "sway", -132, -134, 0.4);
+  }
+
+  /**
+   * The Friday mosque's congregation, from the prayer sheets: the imam at the front of the court facing the
+   * prayer hall, the rows of worshippers behind him folding through qiyam, ruku', jalsa and sujud on the
+   * pray loop, and the muezzin on the minaret's balcony calling over the district. Seeded once — the court
+   * does not move with the plots.
+   */
+  private seedPrayer(): void {
+    if (this.prayActors.length || !this.figureRigs.size) return;
+    const [mx, mz] = MOSQUE_AT;
+    // The court's open floor lies between the fountain and the hall's arcade; the rows face the hall, north.
+    const row = (id: string, z: number, xs: number[]) => {
+      xs.forEach((dx, i) => {
+        const a = this.makeFigure(id, "pray", mx + dx, mz + z, Math.PI);
+        if (a) {
+          // Offsets so the rows do not fold in step, as a real congregation does not.
+          a.action.time = (i * 1.71 + z) % a.action.getClip().duration;
+          this.prayActors.push(a);
+        }
+      });
+    };
+    const a = this.makeFigure("imam", "pray", mx, mz - 11.3, Math.PI);
+    if (a) this.prayActors.push(a);
+    row("worshipper-man-a", -9.6, [-3, -1.5, 0, 1.5, 3]);
+    row("worshipper-man-b", -7.9, [-3, -1.5, 0, 1.5, 3]);
+    row("worshipper-woman", -6.2, [-3, -1.5, 0, 1.5, 3]);
+    row("worshipper-woman", -4.5, [-1.5, 0, 1.5]);
+    const boy = this.makeFigure("worshipper-boy", "pray", mx + 4.4, mz - 8.4, Math.PI);
+    if (boy) this.prayActors.push(boy);
+    // The muezzin on the balcony at the south-east corner, calling out over the district.
+    const call = this.makeFigure("muezzin", "call", mx + 21.5, mz + 18, 0, 22.25);
+    if (call) {
+      call.action.time = 3.2;
+      this.prayActors.push(call);
+    }
   }
 
   /**
@@ -1382,7 +1421,7 @@ export class BoardRenderer {
   info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; kitFigures: number; modelFailures: string[] } {
     const r = this.renderer.info.render as unknown as { drawCalls: number; triangles: number };
     const held = (this.renderer.info as unknown as { memory?: { geometries?: number; textures?: number } }).memory;
-    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.bodies.count, kitFigures: this.figActors.length, modelFailures: [...this.modelFailures] };
+    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.bodies.count, kitFigures: this.figActors.length + this.prayActors.length, modelFailures: [...this.modelFailures] };
   }
 
   /**
