@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { FEST_LANGS, contentProblems, festRegistry, festivities, festivityApiData, onFrontPage, validateFestivity } from "./festivities.js";
 import { p } from "./lib.js";
@@ -50,6 +50,23 @@ describe("festivities", () => {
     expect(contentProblems(JSON.stringify({ t: { ar: "نص (بين قوسين)" } }), "x.json").some((m) => m.includes("U+2066"))).toBe(true);
     expect(contentProblems(JSON.stringify({ t: { ar: "نص \u2066(بين قوسين)\u2069" } }), "x.json")).toEqual([]);
     expect(contentProblems(JSON.stringify({ t: { en: "a statement by Hezbollah" } }), "x.json").some((m) => m.includes("blocked"))).toBe(true);
+  });
+
+  it("keeps every theme to tokens: one shared layer, no selectors of a theme's own", () => {
+    const dir = p("site", "public", "shell", "festivity");
+    expect(existsSync(`${dir}/base.css`)).toBe(true);
+    const themes = readdirSync(dir).filter((f) => f.endsWith(".css") && f !== "base.css").map((f) => f.replace(/\.css$/, ""));
+    expect(themes.length).toBeGreaterThan(0);
+    for (const theme of themes) {
+      const css = readFileSync(`${dir}/${theme}.css`, "utf8").replace(/\/\*[\s\S]*?\*\//g, "");
+      const blocks = css.split("}").map((b) => b.trim()).filter(Boolean);
+      for (const b of blocks) {
+        const [selector, body] = b.split("{");
+        expect(selector.includes(`data-festivity="${theme}"`) && selector.includes(`data-fest-theme="${theme}"`), `${theme}: ${selector.trim()}`).toBe(true);
+        for (const decl of body.split(";").map((d) => d.trim()).filter(Boolean)) expect(decl.startsWith("--fest-"), `${theme}: ${decl.slice(0, 40)}`).toBe(true);
+      }
+    }
+    for (const f of all) if (existsSync(p("site", "src", "data", "festivity-art", `${f.theme}.svg`))) expect(readFileSync(p("site", "src", "data", "festivity-art", `${f.theme}.svg`), "utf8")).toContain("__UID__");
   });
 
   it("puts only live and scheduled festivities on the front page", () => {

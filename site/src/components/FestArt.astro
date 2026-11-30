@@ -1,40 +1,14 @@
 ---
-// A line drawing for a festivity: for the kuffiyeh theme, the Dome of the Rock between two olive branches over a band of
-// fishnet. Decorative only (aria-hidden); no figures. Other themes add their own drawing here, keyed by theme.
+// A theme's line drawing (docs/site/festivities.md): the SVG file site/src/data/festivity-art/<theme>.svg, read at build.
+// A theme without a drawing shows none. Decorative only (aria-hidden); __UID__ in the file is replaced so two drawings
+// on one page never share a pattern id. currentColor is the theme's ink.
+import { festArt } from "../../../scripts/festivities";
 interface Props { theme: string; class?: string; uid?: string }
 const { theme, class: cls = "", uid = "a" } = Astro.props;
-const net = `fa-net-${uid}`;
+const raw = festArt(theme);
+const svg = raw ? raw.replace(/<!--[\s\S]*?-->\s*/g, "").replace(/__UID__/g, `fa-${theme}-${uid}`).replace("<svg ", `<svg class="fest-art ${cls}" aria-hidden="true" focusable="false" `) : "";
 ---
-{theme === "kuffiyeh" && (
-  <svg class={`fest-art ${cls}`} viewBox="0 0 320 150" aria-hidden="true" focusable="false">
-    <defs>
-      <pattern id={net} width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0L10 10M10 0L0 10" stroke="currentColor" stroke-width="1.1" opacity=".55" /></pattern>
-    </defs>
-    <rect x="0" y="128" width="320" height="16" fill={`url(#${net})`} />
-    <path d="M0 128H320M0 144H320" stroke="currentColor" stroke-width="2" />
-    <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
-      <path d="M104 128V88H216V128" />
-      <path d="M104 88L118 80H202L216 88" />
-      <path d="M134 80V66H186V80" />
-    </g>
-    <path d="M134 66C134 30 186 30 186 66Z" fill="#c9a227" stroke="currentColor" stroke-width="2" />
-    <path d="M160 33V20" stroke="currentColor" stroke-width="2" />
-    <path d="M164 13a6 6 0 1 0 0 9a4.6 4.6 0 1 1 0-9Z" fill="#c9a227" />
-    <g fill="currentColor" opacity=".9">
-      {[116, 132, 148, 164, 180, 196].map((x) => <path d={`M${x} 124V106a6 6 0 0 1 12 0V124Z`} opacity=".22" />)}
-      <rect x="140" y="70" width="6" height="8" rx="3" opacity=".3" /><rect x="157" y="70" width="6" height="8" rx="3" opacity=".3" /><rect x="174" y="70" width="6" height="8" rx="3" opacity=".3" />
-    </g>
-    <g stroke="#007a3d" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M18 120C40 104 62 98 92 96" /><path d="M302 120C280 104 258 98 228 96" /></g>
-    <g fill="#007a3d">
-      {[[34, 110, -30], [50, 103, -20], [66, 99, -12], [80, 97, -6]].map(([x, y, r]) => <ellipse cx={x} cy={y - 6} rx="3.4" ry="8" transform={`rotate(${r} ${x} ${y - 6})`} />)}
-      {[[42, 112, 60], [58, 106, 70], [74, 103, 76]].map(([x, y, r]) => <ellipse cx={x} cy={y + 4} rx="3.2" ry="7.5" transform={`rotate(${r} ${x} ${y + 4})`} />)}
-      {[[286, 110, 30], [270, 103, 20], [254, 99, 12], [240, 97, 6]].map(([x, y, r]) => <ellipse cx={x} cy={y - 6} rx="3.4" ry="8" transform={`rotate(${r} ${x} ${y - 6})`} />)}
-      {[[278, 112, -60], [262, 106, -70], [246, 103, -76]].map(([x, y, r]) => <ellipse cx={x} cy={y + 4} rx="3.2" ry="7.5" transform={`rotate(${r} ${x} ${y + 4})`} />)}
-    </g>
-    <circle cx="88" cy="101" r="3.4" fill="#1b1b1b" /><circle cx="232" cy="101" r="3.4" fill="#1b1b1b" />
-    <g stroke-width="2.4" stroke-linecap="round"><path d="M8 8l6 6M14 8l-6 6" stroke="#ce1126" /><path d="M306 8l6 6M312 8l-6 6" stroke="#ce1126" /><path d="M22 8l6 6M28 8l-6 6" stroke="#007a3d" /><path d="M292 8l6 6M298 8l-6 6" stroke="#007a3d" /></g>
-  </svg>
-)}
-<style>
-  .fest-art { display: block; width: 100%; max-width: 420px; height: auto; margin-inline: auto; color: var(--fest-ink, #1b1b1b); }
+{svg && <Fragment set:html={svg} />}
+<style is:global>
+  .fest-art { display: block; width: 100%; max-width: 420px; height: auto; margin-inline: auto; color: var(--fest-ink, currentColor); }
 </style>

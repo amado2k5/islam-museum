@@ -30,7 +30,7 @@ const cfg = JSON.stringify({ hub: true, items: all.map((f) => ({ slug: f.slug, s
 const upcoming = R.upcoming.map((u) => ({ ...u, href: u.record && byId.has(u.record) ? href(lang, u.record) : null }));
 ---
 <BaseLayout lang={lang} title={U.hub_title} description={U.hub_lede} path={festPath(lang)}>
-  <Fragment slot="head">{themes.map((t) => <link rel="stylesheet" href={`/shell/festivity/${t}.css`} />)}</Fragment>
+  <Fragment slot="head"><link rel="stylesheet" href="/shell/festivity/base.css" />{themes.map((t) => <link rel="stylesheet" href={`/shell/festivity/${t}.css`} />)}</Fragment>
   <FestStyles />
   <header class="fh-hero" data-pagefind-body>
     <div class="wrap">

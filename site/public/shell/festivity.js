@@ -132,13 +132,19 @@
     if (!cfg.always) { banner(); note(); }
   }
 
-  var href = "/shell/festivity/" + item.theme + ".css";
-  var link = document.querySelector('link[href="' + href + '"]');
-  if (link) { apply(); return; }
-  link = document.createElement("link");
-  link.rel = "stylesheet";
-  link.href = href;
-  link.onload = apply;
-  link.onerror = function () { drop("[data-fest-ov]"); };
-  document.head.appendChild(link);
+  // the layer and the theme's tokens: inlined on the front page for a theme in its window, linked otherwise
+  if (document.querySelector("style[data-fest-css]")) { apply(); return; }
+  var pending = 0;
+  ["base", item.theme].forEach(function (name) {
+    var href = "/shell/festivity/" + name + ".css";
+    if (document.querySelector('link[href="' + href + '"]')) return;
+    pending++;
+    var link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = href;
+    link.onload = function () { if (--pending === 0) apply(); };
+    link.onerror = function () { drop("[data-fest-ov]"); };
+    document.head.appendChild(link);
+  });
+  if (pending === 0) apply();
 })();

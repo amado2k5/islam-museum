@@ -66,7 +66,8 @@ export function contentProblems(raw: string, file: string): string[] {
   for (const [path, s] of strings(JSON.parse(raw))) if (ARABIC_PAREN_UNISOLATED.test(s)) out.push(`${file}: ${path}: wrap Arabic-script parentheses in U+2066 ( ... ) U+2069 (AGENTS.md)`);
   return out;
 }
-const THEMES = new Set(readdirSync(p("site", "public", "shell", "festivity")).filter((f) => f.endsWith(".css")).map((f) => f.replace(/\.css$/, "")));
+// a theme is a token file next to the shared layer (base.css is the layer, not a theme)
+const THEMES = new Set(readdirSync(p("site", "public", "shell", "festivity")).filter((f) => f.endsWith(".css") && f !== "base.css").map((f) => f.replace(/\.css$/, "")));
 
 /** Every object that carries an "en" string must carry all seven languages (AGENTS.md: all seven languages, every kind of content). */
 function checkLangs(o: unknown, where: string, problems: string[]) {
@@ -138,6 +139,14 @@ export function festRegistry(): FestRegistry {
 
 /** The festivities whose theme the build puts on the front page (the browser still checks the window). */
 export const onFrontPage = () => festivities().filter((f) => f.status !== "archived");
+/** A theme's drawing (site/src/data/festivity-art/<theme>.svg), or null when the theme has none. */
+export function festArt(theme: string): string | null {
+  const file = p("site", "src", "data", "festivity-art", `${theme}.svg`);
+  return existsSync(file) ? readFileSync(file, "utf8") : null;
+}
+/** The theme layer and a theme's tokens, inlined into the front page so a theme in its window is painted from the first
+ *  frame (no flash, no shift); festivity pages and the browser link the same two files. */
+export const festCss = (name: string): string => readFileSync(p("site", "public", "shell", "festivity", `${name}.css`), "utf8");
 export const festPath = (lang: string, slug?: string) => `/${lang}/festivities/${slug ? `${slug}/` : ""}`;
 /** A language block, with English as the fallback for a language outside the seven (never expected: the loader checks). */
 export const tr = (o: Partial<Record<string, string>> | null | undefined, lang: string): string => (o ? o[lang] ?? o.en ?? "" : "");

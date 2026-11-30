@@ -17,16 +17,30 @@ Without JavaScript the front page keeps its usual look (no banner, no note, no f
 
 ## 2. How it is built
 
+**The pattern (design tokens, a theme manifest and a schedule).** The default theme is the museum's own look
+(`site/src/styles/global.css`), shown all year. An occasion theme never restyles the site itself: it only sets design
+tokens (CSS custom properties: colours, woven tiles, bands, stitches, an emblem), and one shared layer maps those tokens
+onto the site. An occasion is data: its dates, its theme's name and its texts. So the three kinds of change each touch
+their own files and nothing else:
+
+| You want | You add or edit | Code to change |
+|---|---|---|
+| A new occasion with a theme that exists (the Palestine day again in 2027, a second occasion in the kuffiyeh) | one file, `site/src/data/festivities/<slug>.json` (copy an existing one) | none |
+| A new look (Ramadan lanterns, an Eid crescent, a Mawlid rose …) | `site/public/shell/festivity/<theme>.css` (tokens only, about 30 lines, light and dark) and, if wanted, `site/src/data/festivity-art/<theme>.svg` (its drawing) | none |
+| A change to how every theme dresses the site (the frame, the card rings, the banner, the note) | once, in the shared layer | `base.css`, `FestStyles.astro` |
+
 | Piece | File |
 |---|---|
-| A festivity (dates, status, every text in seven languages, the lists on its page) | `site/src/data/festivities/<slug>.json` |
+| An occasion: dates, status, theme, every text in seven languages, the lists on its page | `site/src/data/festivities/<slug>.json` |
+| A theme: its tokens (no selectors of its own; `scripts/festivities.test.ts` enforces it) | `site/public/shell/festivity/<theme>.css` |
+| A theme's drawing (optional; `currentColor` is the theme's ink, `__UID__` its pattern id) | `site/src/data/festivity-art/<theme>.svg` |
+| The shared theme layer: frame, header band, hero, section bands, card rings, buttons; the token list | `site/public/shell/festivity/base.css` |
+| The shared look of the banner, the note, the buttons and the festivity cards | `site/src/components/FestStyles.astro` |
 | The browser's own strings and the occasions announced as coming | `site/src/data/festivities.json` |
-| Loader and checks (all seven languages, the dates, the theme file), the API rows | `scripts/festivities.ts` |
-| The front-page layer: banner, note, config | `site/src/components/FestivityFront.astro` (rendered at the top of `Landing.astro`) |
-| Shared look of banner, note, buttons, cards | `site/src/components/FestStyles.astro` |
-| The line drawing for a theme | `site/src/components/FestArt.astro` |
-| The switch: window check, stylesheet, frame, banner, note, idle timer | `site/public/shell/festivity.js` (plain file) |
-| A theme's skin | `site/public/shell/festivity/<theme>.css` (plain file) |
+| Loader and checks (seven languages, dates, theme file, record, Arabic parentheses, hard block), the API rows, the art and CSS readers | `scripts/festivities.ts` |
+| The front-page layer: the pre-paint switch, the inlined layer and tokens, banner, note, config | `site/src/components/FestivityFront.astro` (rendered at the top of `Landing.astro`) |
+| The drawing, for any theme | `site/src/components/FestArt.astro` |
+| The switch after load: frame, note, idle timer, past themes opened on purpose, the browser's regrouping | `site/public/shell/festivity.js` (plain file) |
 | Pages | `site/src/pages/[lang]/festivities/index.astro`, `[slug].astro` |
 | Open data | `/api/v1/festivities.json` (`scripts/export-api.ts`) |
 
@@ -53,7 +67,7 @@ The note is remembered for the visit only (`sessionStorage`, key `fest:seen:<slu
 
 1. **Write the record first** where the occasion is something the museum describes and the graph does not hold it yet (Ramadan, the Eids, the Mawlid and Ashura already have records: `concept/ramadan-month`, `practice/eid-al-fitr`, `practice/eid-al-adha`, `practice/mawlid-al-nabi`, `practice/ashura`). Contested occasions keep the museum's rules: Sunni frame first and labelled, a `perspectives` block where scholars differ (the Mawlid is one), no rulings in the museum's voice.
 2. **Copy `site/src/data/festivities/palestine-solidarity-day.json`** to `<slug>.json` and fill it: `theme` (an existing skin or a new one), `record`, `day`, `window`, `status`, `text.<lang>` for all seven languages with the same keys (the loader fails on a missing one), and the lists the page should show. Lists that do not fit the occasion can be left empty (`[]`): the page leaves an empty section out, and out of its "On this page" list.
-3. **A new skin** is one CSS file, `site/public/shell/festivity/<theme>.css`, that sets the variables `FestStyles.astro` reads (`--fest-ink`, `--fest-cloth`, `--fest-accent`, `--fest-accent-2`, and the pattern variables it wants) and styles the frame (`.fest-frame i`), the header band, the hero, the section bands and the card rings, scoped to `html[data-festivity="<theme>"]` and `[data-fest-theme="<theme>"]`. Add its drawing to `FestArt.astro` under the theme's key.
+3. **A new look** is one token file, `site/public/shell/festivity/<theme>.css`, scoped to `html[data-festivity="<theme>"]` and `[data-fest-theme="<theme>"]` (and a dark-mode block), setting the tokens listed at the top of `base.css`; any token left out falls back to the museum's own look. Copy `kuffiyeh.css`. Its drawing, if any, is `site/src/data/festivity-art/<theme>.svg` (copy `kuffiyeh.svg`). The theme's name in the occasion file is the file name. Nothing else changes.
 4. **Hijri occasions** move each year: set `day` and `window` from the Umm al-Qura conversion (`scripts/hijri/convert.ts`) and say in the record that the civil date is derived; the moon-sighting date may differ by a day, so give the window a day either side.
 5. Add a canary entry, run `npm run validate`, `npm test` and a sample build, and look at the front page at 390 px and at desktop width, in light and dark.
 
