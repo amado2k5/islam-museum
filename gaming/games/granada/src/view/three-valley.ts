@@ -311,6 +311,7 @@ export class ValleyRenderer {
   /** Live figure actors: a rig clone, the action it plays, and for carriers the way it walks. */
   private figActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk } }> = [];
   private marketActors: typeof this.figActors = [];
+  private lastHarvestSig = "";
   private marketSeeded = false;
   private legs!: THREE.InstancedMesh;
   private watchLegs!: THREE.InstancedMesh;
@@ -1346,6 +1347,9 @@ export class ValleyRenderer {
           if (skinned) this.figureRigs.set(node.name.replace(/-rig$/, ""), node);
           else this.figStatic.set(node.name, node);
         }
+        // The kit may arrive after the fields were already worked: seed the harvest's figures now.
+        this.lastHarvestSig = "";
+        this.seedHarvestFigures(this.workSpots, this.options.seed);
         this.models.push("granada/figures");
       } catch (e) {
         this.modelFailures.push(`granada/figures: ${e instanceof Error ? e.message : String(e)}`);
@@ -2362,7 +2366,7 @@ export class ValleyRenderer {
   /** Clones a kit figure rig, plants it, and starts its walk or work loop. Returns null without the kit. */
   private makeFigure(id: string, anim: string, x: number, z: number, yaw: number, seed: number, spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk }) {
     const src = this.figureRigs.get(id);
-    const clip = this.figClips.find((c) => c.name === `${id}-${anim}`);
+    const clip = this.figClips.find((c) => c.name === `${id}-${anim}`) ?? this.figClips.find((c) => c.name === `${id}-walk`);
     if (!src || !clip) return null;
     const root = cloneSkeleton(src);
     root.position.set(x, heightAt(x, z, seed) + 0.05, z);
@@ -2377,11 +2381,16 @@ export class ValleyRenderer {
 
   /** The harvest's people as the kit's skinned figures: a picker reaches, a reaper stoops, a carrier walks. */
   private seedHarvestFigures(spots: typeof this.workSpots, seed: number): void {
+    // setLook rebuilds the spots on every state change; reseeding clones every rig again and restarts every
+    // loop, so the figures only change when the spots themselves do.
+    const sig = spots.map((w) => `${w.x.toFixed(1)},${w.z.toFixed(1)},${w.yaw.toFixed(2)},${w.reach ? 1 : 0}${w.carrier ? 1 : 0}`).join(";");
+    if (sig === this.lastHarvestSig) return;
+    this.lastHarvestSig = sig;
     for (const a of this.figActors) this.scene.remove(a.root);
     this.figActors = [];
     if (!this.figureRigs.size) return;
     for (const w of spots) {
-      const id = w.reach ? "worker-pick" : w.carrier ? "worker-carry" : "worker-hoe";
+      const id = w.carrier ? "worker-carry" : w.reach ? "worker-pick" : "worker-hoe";
       const anim = w.carrier ? "walk" : w.reach ? "pick" : "hoe";
       const a = this.makeFigure(id, anim, w.x, w.z, w.yaw, seed, w);
       if (a) this.figActors.push(a);
@@ -2395,11 +2404,11 @@ export class ValleyRenderer {
     const places: Array<[string, string, number, number, number]> = [
       ["worker-sell", "sell", mx - 5, mz - 4, 0.4],
       ["worker-sell", "sell", mx + 6, mz + 3, -0.8],
-      ["town-woman-a", "task", mx - 8, mz + 5, 1.2],
-      ["town-woman-b", "task", mx + 8, mz - 5, -1.6],
-      ["town-elder", "sway", mx + 2, mz + 7, 2.6],
-      ["town-child", "sway", mx - 3, mz - 7, -2.4],
-      ["town-farmer", "carry", mx + 10, mz + 6, 0.9],
+      ["town-woman-market", "carry", mx - 8, mz + 5, 1.2],
+      ["town-woman-young", "task", mx + 8, mz - 5, -1.6],
+      ["town-woman-mother", "task", mx + 2, mz + 7, 2.6],
+      ["town-girl-teen", "task", mx - 3, mz - 7, -2.4],
+      ["town-man-labourer", "hoe", mx + 10, mz + 6, 0.9],
     ];
     for (const [id, anim, x, z, yaw] of places) {
       const a = this.makeFigure(id, anim, x, z, yaw, seed);
@@ -2617,11 +2626,11 @@ export class ValleyRenderer {
     return this.pixelRatioCap;
   }
 
-  info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; atWork: number; models: string[]; modelFailures: string[] } {
+  info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; atWork: number; kitFigures: number; models: string[]; modelFailures: string[] } {
     const r = this.renderer.info.render as unknown as { drawCalls: number; triangles: number };
     // What the renderer says it is holding. Null where this renderer does not keep the count.
     const held = (this.renderer.info as unknown as { memory?: { geometries?: number; textures?: number } }).memory;
-    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, models: [...this.models], modelFailures: [...this.modelFailures] };
+    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, kitFigures: this.figActors.length + this.marketActors.length, models: [...this.models], modelFailures: [...this.modelFailures] };
   }
 
   /** Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1. */
