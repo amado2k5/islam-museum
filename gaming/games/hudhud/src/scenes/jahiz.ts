@@ -121,6 +121,7 @@ export class JahizScene extends RoomScene<SortSceneHost> {
     const ga = paintGirl(ts);
     for (const [key, p] of Object.entries(ga)) T(`girl-${key}`, () => p);
     const gBox = this.layer(m).setPosition(JZR_START.girl, JZR_WORLD.floor + 8).setScale(0.74);
+    this.registerFigure("kid", gBox);
     this.put(gBox, "girl-leg", -14, -68, 0.5, 0);
     this.put(gBox, "girl-leg", 14, -68, 0.5, 0);
     this.put(gBox, "girl-body", 0, -180, 0.5, 0);

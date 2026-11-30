@@ -158,6 +158,7 @@ export class AlhambraScene extends RoomScene<AlhambraSceneHost> {
     const ga = paintGirl(ts);
     for (const [k, p] of Object.entries(ga)) T(`girl-${k}`, () => p);
     const gBox = this.layer(m).setPosition(AHR_START.girl, AHR_WORLD.floor + 8).setScale(0.74);
+    this.registerFigure("kid", gBox);
     this.put(gBox, "girl-leg", -14, -68, 0.5, 0);
     this.put(gBox, "girl-leg", 14, -68, 0.5, 0);
     this.put(gBox, "girl-body", 0, -180, 0.5, 0);
