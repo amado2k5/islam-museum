@@ -10,7 +10,7 @@ import { runLab } from "../src/lab";
 import { CHAPTERS, FAILING_CANAL, HOUSE_OF_BOOKS, SCENARIOS, WHAT_ENDURES } from "../src/scenarios";
 import { createHash } from "node:crypto";
 import { advice, aim, calendar, goals, ledger, overlay, plotInfo, plotProblems, project, researchList, showing, stocks, type Line } from "../src/ui/model";
-import { buildEnvironment, buildPlot, envHeight, lookKey, walkerPose, type PlotLook } from "../src/view/board";
+import { MOSQUE_AT, buildEnvironment, buildPlot, envHeight, lookKey, walkerPose, type PlotLook } from "../src/view/board";
 import { CAMERA_LIMITS, START_POSE, clampPose, eyeOf, groundPoint, pan, turn, viewPoint, zoom } from "../src/view/camera";
 import { ALL_LINKS, BOARD, CANAL_BED, HALF, LANE_HALF, QUAY, RIVER_LEVEL, canalMasks, dirTo, nearestLink, neighbour, plotAt, plotCentre, plotName, type Dir } from "../src/view/layout";
 import { looksOf } from "../src/view/looks";
@@ -204,7 +204,13 @@ describe("the board's geometry", () => {
     expect(envHeight(0, BOARD.z0, 7)).toBe(0);
     expect(envHeight(0, QUAY + 66, 7)).toBeLessThan(RIVER_LEVEL - 1);
     const env = buildEnvironment(7);
-    expect(env.chunks.map((c) => c.material)).toEqual(["terrain", "water"]);
+    expect(env.chunks.slice(0, 2).map((c) => c.material)).toEqual(["terrain", "water"]);
+    // The Friday mosque stands beyond the district's north edge in every district (founder's ruling, 30 November 2026).
+    for (const seed of [1, 7, 99]) {
+      const kinds = buildEnvironment(seed).chunks.slice(2).map((c) => c.material);
+      expect(kinds).toEqual(expect.arrayContaining(["plaster", "glaze", "brick"]));
+    }
+    expect(MOSQUE_AT[1]).toBeLessThan(BOARD.z0);
     expect(env.props.length).toBeGreaterThan(200);
     for (const p of env.props) expect(plotAt(p.x, p.z)).toBeNull();
     expect(buildEnvironment(7).props).toEqual(env.props);
