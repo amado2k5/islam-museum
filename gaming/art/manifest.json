@@ -7487,7 +7487,7 @@
   {
    "id": "granada/figures",
    "game": "granada",
-   "title": "The figures kit: five workers and eight townspeople, skinned and animated, with banners on poles and market stalls",
+   "title": "The figures kit: five workers, eight townspeople and the sixteen field, street and prayer roles of people/granada's sheets, skinned and animated, with banners on poles and market stalls",
    "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: painted by the scripts",
    "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own",
    "surfaces": [],
@@ -7596,6 +7596,134 @@
      ],
      "triangles": 349
     },
+    "role-farmer-man": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 385
+    },
+    "role-farmer-woman": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "role-harvester": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "role-olive-picker": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "role-water-carrier": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "role-merchant": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "role-porter": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "role-elder-man": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "role-child-boy": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "role-child-girl": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 376
+    },
+    "role-imam": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "role-muezzin": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "role-worshipper-man-a": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "role-worshipper-man-b": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 376
+    },
+    "role-worshipper-woman": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "role-worshipper-boy": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
     "banner-geometric-red": {
      "footprint": [
       0.2,
@@ -7660,7 +7788,7 @@
     },
     {
      "path": "art/blender/granada_figures.py",
-     "sha256": "843393c9db111c6e51c546d96c735bdca67328438521f74aa6b6b0d734886853"
+     "sha256": "297edc6197d01c16a5707077c587d7e547b1b236120a114806a65345eb405bf9"
     }
    ],
    "objects": [
@@ -7668,6 +7796,22 @@
     "banner-geometric-gold",
     "banner-geometric-red",
     "banner-plain-linen",
+    "role-child-boy",
+    "role-child-girl",
+    "role-elder-man",
+    "role-farmer-man",
+    "role-farmer-woman",
+    "role-harvester",
+    "role-imam",
+    "role-merchant",
+    "role-muezzin",
+    "role-olive-picker",
+    "role-porter",
+    "role-water-carrier",
+    "role-worshipper-boy",
+    "role-worshipper-man-a",
+    "role-worshipper-man-b",
+    "role-worshipper-woman",
     "stall-jars",
     "stall-oranges",
     "stall-silk",
@@ -7702,6 +7846,86 @@
      0
     ],
     "banner-plain-linen": [
+     0,
+     0,
+     0
+    ],
+    "role-child-boy": [
+     0,
+     0,
+     0
+    ],
+    "role-child-girl": [
+     0,
+     0,
+     0
+    ],
+    "role-elder-man": [
+     0,
+     0,
+     0
+    ],
+    "role-farmer-man": [
+     0,
+     0,
+     0
+    ],
+    "role-farmer-woman": [
+     0,
+     0,
+     0
+    ],
+    "role-harvester": [
+     0,
+     0,
+     0
+    ],
+    "role-imam": [
+     0,
+     0,
+     0
+    ],
+    "role-merchant": [
+     0,
+     0,
+     0
+    ],
+    "role-muezzin": [
+     0,
+     0,
+     0
+    ],
+    "role-olive-picker": [
+     0,
+     0,
+     0
+    ],
+    "role-porter": [
+     0,
+     0,
+     0
+    ],
+    "role-water-carrier": [
+     0,
+     0,
+     0
+    ],
+    "role-worshipper-boy": [
+     0,
+     0,
+     0
+    ],
+    "role-worshipper-man-a": [
+     0,
+     0,
+     0
+    ],
+    "role-worshipper-man-b": [
+     0,
+     0,
+     0
+    ],
+    "role-worshipper-woman": [
      0,
      0,
      0
@@ -7793,34 +8017,34 @@
     "goods_geometric-gold",
     "goods_geometric-red",
     "goods_plain-linen",
+    "tunic_0.55_0.48_0.38",
+    "trouser",
+    "skin",
+    "robe_0.45_0.22_0.15",
+    "skin_b",
+    "robe_0.78_0.74_0.66",
+    "skin_c",
+    "robe_0.32_0.40_0.26",
+    "robe_0.50_0.26_0.14",
     "goods_jars",
     "pole",
     "goods_oranges",
     "goods_silk",
-    "tunic_0.55_0.48_0.38",
-    "trouser",
-    "skin",
-    "skin_c",
-    "robe_0.78_0.74_0.66",
-    "robe_0.50_0.26_0.14",
-    "skin_b",
-    "robe_0.32_0.40_0.26",
     "robe_0.18_0.24_0.38",
-    "robe_0.45_0.22_0.15",
     "tunic_0.42_0.20_0.14"
    ],
-   "triangles": 6227,
-   "bytes": 797641,
+   "triangles": 12540,
+   "bytes": 1670245,
    "files": [
     {
      "path": "granada/ns/figures.gltf",
-     "bytes": 277025,
-     "sha256": "f4c3e23e57196bc9670a36e277e27b954fdf8e56965434e4a014deeaf74a5937"
+     "bytes": 580409,
+     "sha256": "085931688c26efa43fd2cc618f3eaa7cab75f29858076580499b6cea2e209b86"
     },
     {
      "path": "granada/ns/figures.bin",
-     "bytes": 520616,
-     "sha256": "716ef11334f509518e7af9be51d6e6d4bfa3520ff0999637447e63459d6fcf4a"
+     "bytes": 1089836,
+     "sha256": "6cc4557ef2d1d0b09ad22d9c81b4745b1fe60c66b6505d8ed2ded39752995141"
     }
    ]
   },
@@ -9316,7 +9540,7 @@
   {
    "id": "granada/trees",
    "game": "granada",
-   "title": "The trees kit: eight species — broad, citrus, almond, poplar, cypress, pine, olive and vine on its trellis — each a near and a far making, painted vertex colours in the code trees' convention",
+   "title": "The trees kit: eight species \u2014 broad, citrus, almond, poplar, cypress, pine, olive and vine on its trellis \u2014 each a near and a far making, painted vertex colours in the code trees' convention",
    "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: painted by the scripts",
    "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own",
    "surfaces": [],

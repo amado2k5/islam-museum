@@ -15,7 +15,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import clear_scene, export_gltf, triangles  # noqa: E402
+from common import clear_scene, export_gltf, render_preview, triangles  # noqa: E402
 from mathutils import Vector  # noqa: E402
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -70,8 +70,29 @@ FIGURES = [
     ("town-woman-mother", "task", "sage", "undyed", 2, "hood", 0.96, "broad", "robe"),
     ("town-woman-elder", "sway", "white", "undyed", 2, "cloth", 0.93, "slim", "robe"),
     ("town-woman-weaver", "task", "indigo", "undyed", 1, "hood", 0.94, "slim", "robe"),
-    ("town-man-tall-thin", "carry", "brown", "undyed", 0, "bare", 1.08, "slim", "tunic"),
-    ("town-man-labourer", "hoe", "undyed", "undyed", 2, "bare", 1.0, "broad", "tunic"),
+    ("town-man-tall-thin", "carry", "brown", "undyed", 0, "bare", 1.08, "slim", "tunic", ()),
+    ("town-man-labourer", "hoe", "undyed", "undyed", 2, "bare", 1.0, "broad", "tunic", ()),
+    # The twelve field and street roles of people/granada's sheets (Devin, 30 November 2026): each one's
+    # own build, colours and carried thing, placed by the valley at its work.
+    ("role-farmer-man", "hoe", "saffron", "undyed", 0, "cap", 1.0, "broad", "tunic", ()),
+    ("role-farmer-woman", "hoe", "madder", "undyed", 1, "cloth", 0.95, "slim", "robe", ()),
+    ("role-harvester", "cut", "rust", "undyed", 2, "bare", 1.02, "average", "tunic", ()),
+    ("role-olive-picker", "pick", "sage", "undyed", 0, "cloth", 0.97, "slim", "tunic", ()),
+    ("role-water-carrier", "carry", "indigo", "undyed", 1, "cloth", 1.0, "average", "tunic", (("jar", "spine"),)),
+    ("role-merchant", "sell", "madder", "undyed", 0, "cloth", 1.0, "average", "robe", ()),
+    ("role-porter", "carry", "brown", "undyed", 2, "bare", 1.05, "broad", "tunic", (("bale", "spine"),)),
+    ("role-elder-man", "sit", "white", "undyed", 2, "cloth", 0.9, "slim", "robe", ()),
+    ("role-child-boy", "play", "saffron", "undyed", 0, "bare", 0.52, "slim", "tunic", (("hoop", "fa.R"),)),
+    ("role-child-girl", "play", "madder", "undyed", 1, "bare", 0.5, "slim", "robe", (("hoop", "fa.R"),)),
+    # The prayer people of people/granada's pose sheets (Devin, 30 November 2026): the imam, the
+    # muezzin calling, and the worshippers who stand in the mosque court's rows. Their work loop
+    # is the prayer cycle or the call, not a task.
+    ("role-imam", "pray", "white", "undyed", 0, "cloth", 0.98, "average", "robe", ()),
+    ("role-muezzin", "call", "indigo", "undyed", 1, "cloth", 1.0, "slim", "tunic", ()),
+    ("role-worshipper-man-a", "pray", "madder", "undyed", 0, "bare", 1.0, "average", "tunic", ()),
+    ("role-worshipper-man-b", "pray", "sage", "undyed", 2, "bare", 1.02, "broad", "robe", ()),
+    ("role-worshipper-woman", "pray", "rust", "undyed", 1, "cloth", 0.95, "slim", "robe", ()),
+    ("role-worshipper-boy", "pray", "saffron", "undyed", 0, "bare", 0.56, "slim", "tunic", ()),
 ]
 
 # The rig: (name, head xyz, tail xyz, parent). Root at the hips, the figure faces -Y, about 1.7 m tall.
@@ -214,7 +235,7 @@ def make_armature(name):
     return arm
 
 
-def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average", dress="tunic"):
+def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average", dress="tunic", props=()):
     import bmesh
     bm = bmesh.new()
     assign = Assigner(bm)
@@ -259,6 +280,25 @@ def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average"
         ball(bm, assign, (0, -0.045, 1.56), 0.085, (0.9, 0.9, 0.95), 8, 4, "head")
     # bare: nothing extra
 
+    # What the figure carries, modelled into the same skin: a water jar on the shoulder, a bale on the
+    # back, a hoop in the hand. Its faces are the last ones made, so they can take their own material.
+    prop_start = len(bm.faces)
+    for prop, bone in props:
+        if prop == "jar":
+            ball(bm, assign, (0.16, 0.0, 1.42), 0.075, (1, 1, 1.25), 7, 4, bone)
+            tube(bm, assign, (0.16, 0.0, 1.50), (0.16, 0.0, 1.56), 0.028, 0.036, 6, bone, cap=True)
+        elif prop == "bale":
+            box(bm, assign, (0, 0.17, 1.10), (0.34, 0.20, 0.26), bone)
+        elif prop == "hoop":
+            r, seg = 0.22, 12
+            for i in range(seg):
+                a0 = i / seg * 2 * math.pi
+                a1 = (i + 1) / seg * 2 * math.pi
+                tube(bm, assign,
+                     (0.28 + r * math.cos(a0), -0.30, 0.45 + r * math.sin(a0)),
+                     (0.28 + r * math.cos(a1), -0.30, 0.45 + r * math.sin(a1)),
+                     0.018, 0.018, 5, bone, cap=False)
+
     bm.verts.ensure_lookup_table()
     bone_of = {i: assign.names[v[assign.layer]] for i, v in enumerate(bm.verts)}
     mesh = bpy.data.meshes.new(fid)
@@ -274,6 +314,7 @@ def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average"
     mesh.materials.append(robe_m)
     mesh.materials.append(trouser_m)
     mesh.materials.append(skin_m)
+    mesh.materials.append(mat("prop", (0.45, 0.32, 0.19, 1)))
     vgroup = {b: obj.vertex_groups.new(name=b) for b in set(bone_of.values())}
     for vi, bone in bone_of.items():
         vgroup[bone].add([vi], 1.0, "REPLACE")
@@ -283,7 +324,9 @@ def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average"
     for poly in mesh.polygons:
         bones = {bone_of.get(v) for v in poly.vertices}
         cz = sum(mesh.vertices[v].co.z for v in poly.vertices) / len(poly.vertices)
-        if bones & skin_bones:
+        if poly.index >= prop_start:
+            poly.material_index = 4
+        elif bones & skin_bones:
             poly.material_index = 3
         elif robe_len:
             poly.material_index = 1
@@ -416,6 +459,41 @@ def work_pose(kind):
             pb["head"].rotation_euler = (0.12 * s, 0.1 * c, 0)
             pb["th.L"].rotation_euler = (0.06 * s, 0, 0)
             pb["th.R"].rotation_euler = (-0.06 * s, 0, 0)
+        elif kind == "cut":  # the harvester's scythe: a long sweep low across the corn
+            sw = 0.9 * s
+            pb["ua.L"].rotation_euler = (0.55, 0, 0.55 * sw)
+            pb["ua.R"].rotation_euler = (0.55, 0, -0.55 * sw)
+            pb["fa.L"].rotation_euler = (0.35 + 0.25 * sw, 0, 0)
+            pb["fa.R"].rotation_euler = (0.35 - 0.25 * sw, 0, 0)
+            pb["spine"].rotation_euler = (0.3, 0, 0.3 * sw)
+            pb["head"].rotation_euler = (0.1, 0, -0.2 * sw)
+            pb["th.L"].rotation_euler = (0.1 * s, 0, 0)
+            pb["th.R"].rotation_euler = (-0.1 * s, 0, 0)
+        elif kind == "sit":  # the elder at rest: thighs forward, shins down, a slow sway
+            pb["th.L"].rotation_euler = (1.15, 0, 0.18)
+            pb["th.R"].rotation_euler = (1.15, 0, -0.18)
+            pb["sh.L"].rotation_euler = (-1.05, 0, -0.18)
+            pb["sh.R"].rotation_euler = (-1.05, 0, 0.18)
+            pb["spine"].rotation_euler = (0.1 + 0.05 * s, 0, 0.04 * c)
+            pb["spine"].location = (0, 0, -0.30 + 0.01 * s)
+            pb["head"].rotation_euler = (0.15 + 0.06 * s, 0.12 * c, 0)
+            pb["ua.L"].rotation_euler = (0.35, 0, -0.3)
+            pb["ua.R"].rotation_euler = (0.35, 0, 0.3)
+            pb["fa.L"].rotation_euler = (0.9, 0, 0)
+            pb["fa.R"].rotation_euler = (0.9, 0, 0)
+        elif kind == "play":  # children at a hoop: arms wide, quick little turns and hops
+            hop = abs(math.sin(2 * t))
+            pb["spine"].rotation_euler = (0.05 * s, 0.15 * c, 0.1 * s)
+            pb["spine"].location = (0, 0, 0.03 * hop)
+            pb["head"].rotation_euler = (0, 0.25 * s, 0)
+            pb["th.L"].rotation_euler = (0.45 * s, 0, 0.05)
+            pb["th.R"].rotation_euler = (-0.45 * s, 0, -0.05)
+            pb["sh.L"].rotation_euler = (-0.3 * s, 0, 0)
+            pb["sh.R"].rotation_euler = (0.3 * s, 0, 0)
+            pb["ua.L"].rotation_euler = (-0.9 - 0.4 * max(0, s), 0, -0.7)
+            pb["ua.R"].rotation_euler = (-0.9 - 0.4 * max(0, -s), 0, 0.7)
+            pb["fa.L"].rotation_euler = (0.5, 0, 0)
+            pb["fa.R"].rotation_euler = (0.5, 0, 0)
         else:  # sway: standing about, a small shift of weight
             pb["spine"].rotation_euler = (0.04 * s, 0.05 * c, 0.02 * s)
             pb["head"].rotation_euler = (0, 0.1 * s, 0)
@@ -430,10 +508,94 @@ def work_pose(kind):
     return pose
 
 
+# The prayer cycle is slower than a work loop — about 4.6 seconds a rak'a — so it is keyed on
+# its own frame list, every four frames, and the bones fold between the keys.
+PRAY_FRAMES = list(range(1, 113, 4))
+
+# Key poses of one rak'a at frames 1, 17, 29, 37, 57, 71, 91, 105 (then back to standing).
+# Each entry: spine pitch (forward is +), spine drop along the bone, head pitch, thigh pitch
+# (forward is −, verified on the rig), shin pitch (folds back under at large +), upper-arm
+# pitch (reach forward is −), forearm pitch, arm spread, and the root's drop toward the
+# ground — the hips must come down before the legs can fold into sujud and jalsa.
+PRAY_POSES = [
+    (0.05, 0.00, -0.05, 0.00, 0.00, -0.55, 1.20, 0.28, 0.00),  # qiyam: hands folded at the chest
+    (0.80, 0.00, 0.35, 0.00, 0.00, -0.50, 0.50, 0.15, 0.00),  # ruku': bowed, arms toward the knees
+    (0.05, 0.00, -0.05, 0.00, 0.00, -0.55, 1.20, 0.28, 0.00),  # qawma
+    (1.30, 0.20, 0.55, -0.95, 2.85, -1.25, 0.35, 0.12, 0.55),  # sujud: prostrate on the ground
+    (0.18, 0.10, 0.12, -0.85, 2.50, -0.45, 0.90, 0.30, 0.50),  # jalsa: sitting on the heels
+    (1.30, 0.20, 0.55, -0.95, 2.85, -1.25, 0.35, 0.12, 0.55),  # sujud again
+    (0.50, 0.10, 0.20, -0.50, 1.40, -0.90, 0.80, 0.20, 0.28),  # rising halfway up
+    (0.05, 0.00, -0.05, 0.00, 0.00, -0.55, 1.20, 0.28, 0.00),  # standing again; the loop wraps to qiyam
+]
+PRAY_AT = [1, 17, 29, 37, 57, 71, 91, 105]
+
+
+def _smooth(u):
+    return u * u * (3 - 2 * u)
+
+
+def pray_pose(arm, f):
+    """One rak'a of the prayer at frame f: the worshipper folds through qiyam, ruku',
+    sujud, jalsa and sujud again, then rises. The pose is blended between the key
+    poses above so every bone travels together."""
+    rest_pose(arm)
+    pb = arm.pose.bones
+    # Find the segment f falls in and blend its two key poses.
+    i = 0
+    while i < len(PRAY_AT) - 2 and f >= PRAY_AT[i + 1]:
+        i += 1
+    f0, f1 = PRAY_AT[i], PRAY_AT[i + 1]
+    u = _smooth(max(0.0, min(1.0, (f - f0) / max(1, f1 - f0))))
+    p0, p1 = PRAY_POSES[i], PRAY_POSES[i + 1]
+    (sp, sz, hd, th, sh, ua, fa, uz, rz) = [a + (b - a) * u for a, b in zip(p0, p1)]
+    sway = 0.02 * math.sin(f * 0.11)
+    pb["root"].location = (0, -rz, 0)
+    pb["root"].keyframe_insert("location", frame=f)
+    pb["spine"].rotation_euler = (sp + sway, 0, 0)
+    pb["spine"].location = (0, -sz, 0)
+    pb["head"].rotation_euler = (hd + 0.5 * sway, 0, 0)
+    pb["th.L"].rotation_euler = (th, 0, uz)
+    pb["th.R"].rotation_euler = (th, 0, -uz)
+    pb["sh.L"].rotation_euler = (sh, 0, -uz)
+    pb["sh.R"].rotation_euler = (sh, 0, uz)
+    pb["ua.L"].rotation_euler = (ua, 0, -uz)
+    pb["ua.R"].rotation_euler = (ua, 0, uz)
+    pb["fa.L"].rotation_euler = (fa, 0, 0)
+    pb["fa.R"].rotation_euler = (fa, 0, 0)
+    for name in pb.keys():
+        pb[name].keyframe_insert("rotation_euler", frame=f)
+    pb["spine"].keyframe_insert("location", frame=f)
+
+
+def call_pose(arm, f):
+    """The muezzin's call from the minaret's foot in the court: tall, the right arm
+    raised to the mouth, the head lifted, a slow sway — the adhan before the prayer."""
+    t = f / 28.0 * 2 * math.pi
+    s = math.sin(t)
+    c = math.cos(t)
+    rest_pose(arm)
+    pb = arm.pose.bones
+    pb["spine"].rotation_euler = (0.03 + 0.02 * s, 0.06 * c, 0.02 * s)
+    pb["head"].rotation_euler = (-0.12 - 0.05 * s, 0.15 * c, 0)
+    pb["ua.R"].rotation_euler = (-2.5 - 0.15 * s, 0, 0.35)
+    pb["fa.R"].rotation_euler = (-0.5 - 0.2 * max(0, s), 0, 0)
+    pb["ua.L"].rotation_euler = (0.45, 0, -0.55)
+    pb["fa.L"].rotation_euler = (-1.9, 0, 0)
+    pb["th.L"].rotation_euler = (0.02 * s, 0, 0.02)
+    pb["th.R"].rotation_euler = (-0.02 * s, 0, -0.02)
+    pb["sh.L"].rotation_euler = (0, 0, 0)
+    pb["sh.R"].rotation_euler = (0, 0, 0)
+    for name in pb.keys():
+        pb[name].keyframe_insert("rotation_euler", frame=f)
+    pb["spine"].keyframe_insert("location", frame=f)
+
+
 FRAMES = [1, 4, 7, 10, 13, 16, 19, 22, 25]
 
 all_objects = []
-for fid, work, robe_c, tunic_c, skin_i, gear, scale, build, dress in FIGURES:
+for row in FIGURES:
+    fid, work, robe_c, tunic_c, skin_i, gear, scale, build, dress = row[:9]
+    props = row[9] if len(row) > 9 else ()
     obj, mesh = make_figure(fid, work, ROBES[robe_c], TUNICS[tunic_c], skin_i, gear, scale, build, dress)
     arm = make_armature(f"{fid}-rig")
     # Parent mesh to armature with an armature modifier; scale the whole figure.
@@ -445,7 +607,12 @@ for fid, work, robe_c, tunic_c, skin_i, gear, scale, build, dress in FIGURES:
     # Actions: walk always; the figure's own work loop.
     wframes = FRAMES
     a1 = add_action(arm, f"{fid}-walk", walk_pose, wframes)
-    a2 = add_action(arm, f"{fid}-{work}", work_pose(work), wframes)
+    if work == "pray":
+        a2 = add_action(arm, f"{fid}-pray", pray_pose, PRAY_FRAMES)
+    elif work == "call":
+        a2 = add_action(arm, f"{fid}-call", call_pose, PRAY_FRAMES)
+    else:
+        a2 = add_action(arm, f"{fid}-{work}", work_pose(work), wframes)
     print("DBGACT", fid, "slot", arm.animation_data.action_slot)
     all_objects += [arm, obj]
     tri = triangles([obj])
@@ -538,4 +705,56 @@ with open(os.path.join(out_dir, "figures.kit.json"), "w") as fh:
     import json
     json.dump(kit, fh, indent=1)
     fh.write("\n")
+
+if preview:
+    # A contact sheet of the ten roles mid-loop, so a person can judge the new gaits and carried things.
+    ground = bpy.data.materials.new("preview-ground")
+    ground.use_nodes = True
+    ground.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.55, 0.62, 0.42, 1)
+    bpy.context.scene.frame_set(13)
+    bpy.context.view_layer.update()
+    # Pose sanity for the record: where the elder's head and feet rest, and a child's hoop hand.
+    for probe in ("role-elder-man-rig", "role-child-boy-rig", "role-harvester-rig"):
+        arm = bpy.data.objects[probe]
+        bpy.context.view_layer.objects.active = arm
+        for pb in arm.pose.bones:
+            if pb.name in ("head", "sh.L", "sh.R", "fa.R"):
+                print("POSE", probe, pb.name, tuple(round(v, 2) for v in (arm.matrix_world @ pb.head).to_3d()))
+    # And the prayer cycle's fold: the worshipper's head should stand tall at qiyam and
+    # reach the ground at sujud.
+    warm = bpy.data.objects["role-worshipper-man-a-rig"]
+    for f in (1, 20, 33, 47, 64, 80, 97, 110):
+        bpy.context.scene.frame_set(f)
+        bpy.context.view_layer.update()
+        h = warm.matrix_world @ warm.pose.bones["head"].head
+        r = warm.matrix_world @ warm.pose.bones["root"].head
+        print("PRAYF", f, "head", tuple(round(v, 2) for v in h), "root", tuple(round(v, 2) for v in r))
+    i = 0
+    for row in FIGURES:
+        arm = bpy.data.objects[f"{row[0]}-rig"]
+        if row[1] in ("pray", "call"):
+            arm.location = (0, -300, 0)  # out of the first sheet's frame
+            continue
+        if not row[0].startswith("role-"):
+            continue
+        col, rr = i % 5, i // 5
+        arm.location = ((col - 2) * 4.2, (rr - 0.5) * 5.0, 0)
+        i += 1
+    render_preview(preview, look_at=(0, 0, 1.0), distance=30, azimuth_deg=-20, elevation_deg=12, ground_material=ground, size=(1600, 900), samples=48)
+    print("ART figures: preview at", preview, flush=True)
+    # A second sheet mid-prostration, so the prayer poses can be judged too.
+    pray_path = preview.rsplit(".", 1)[0] + "-pray.png"
+    bpy.context.scene.frame_set(48)
+    bpy.context.view_layer.update()
+    i = 0
+    for row in FIGURES:
+        arm = bpy.data.objects[f"{row[0]}-rig"]
+        if row[1] in ("pray", "call"):
+            col = i % 3
+            arm.location = ((col - 1) * 4.5, -((i // 3) * 5.0), 0)
+            i += 1
+        else:
+            arm.location = (0, 300, 0)  # out of the prayer sheet's frame
+    render_preview(pray_path, look_at=(0, -4, 0.8), distance=22, azimuth_deg=-90, elevation_deg=10, ground_material=ground, size=(1200, 800), samples=48)
+    print("ART figures: prayer preview at", pray_path, flush=True)
 print("ART figures: exported", len(all_objects), "objects,", sum(i["triangles"] for i in MADE.values()), "triangles", flush=True)
