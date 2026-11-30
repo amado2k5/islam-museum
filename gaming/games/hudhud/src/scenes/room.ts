@@ -217,6 +217,17 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
   }
   /** The painted backdrop has replaced the drawn one: hide what belonged to the drawn window (its twinkling stars). */
   protected backdropShown(): void {}
+  /** Paints a wide picture again into the columns it was uploaded as (a painted wall that came after the room was built). */
+  protected repaintWide(key: string, p: Painted): void {
+    const ts = this.q.texture;
+    for (const col of this.columns.get(key) ?? []) {
+      const tex = this.textures.get(col.key) as Phaser.Textures.CanvasTexture;
+      const ctx = tex.getContext();
+      ctx.clearRect(0, 0, tex.width, tex.height);
+      ctx.drawImage(p.canvas, Math.round(col.x * ts), 0, tex.width, tex.height, 0, 0, tex.width, tex.height);
+      tex.refresh();
+    }
+  }
 
   // ------------------------------------------------------------------------------------------ building
   protected tex(key: string, make: () => Painted): string {

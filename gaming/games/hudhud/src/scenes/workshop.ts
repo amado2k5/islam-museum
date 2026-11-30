@@ -7,6 +7,7 @@
 // the parallax, so that the layout is in the game's 1280 by 720 pixels whatever the screen is.
 import { cat as paintCat, portrait, scholar as paintScholar } from "../art/cast";
 import { glow } from "../art/kit";
+import { paintedImage, paintedUrl } from "../art/painted";
 import * as props from "../art/props";
 import { ARCH, GARDEN_X, INTERIOR_W, foreground, garden, interior, leaves, sky, town, wallPicture } from "../art/world";
 import { ASSIST, DOOR, GRID, JAR, ROOM, START_AT, THINGS, WORLD, cellX, cellY, inPlay, solvedLean, type PlayStyle, type Speaker, type Thing } from "../content/workshop";
@@ -114,6 +115,12 @@ export class WorkshopScene extends RoomScene<SceneHost> {
     this.curtain.setScale(1 / ts, (WORLD.floor - ARCH.ledge + 8) / 500 / ts);
     this.wide("interior", () => interior(ts));
     this.putWide(m, "interior", 0, 0, 0);
+    // ChatGPT's painted wall (AI-made, draft), once it has loaded, under the puzzle's own drawn pieces (art/world.ts).
+    void paintedImage(paintedUrl("rooms/ibn-al-haytham-workshop/wall.webp")).then((img) => {
+      if (!img || !this.sys?.isActive()) return;
+      this.repaintWide("interior", interior(ts, img));
+      this.painted.backdrop = true;
+    });
     // Evening light spilling through the arch onto the floor, and the pinhole's small glare.
     this.spill = this.put(m, "glow", 1500, WORLD.floor + 30).setBlendMode(ADD);
     this.spill.setScale(3.4 / ts, 1 / ts).setAlpha(0.55).setTint(0xffc27a);
