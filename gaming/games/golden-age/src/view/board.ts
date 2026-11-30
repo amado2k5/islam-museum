@@ -859,8 +859,20 @@ export const MOSQUE_AT: readonly [number, number] = [0, BOARD.z0 - 34];
  * fountain and four trees, the prayer hall across the north side under a glazed dome, and a square minaret of
  * brick at the south-east corner, beside the gate that faces the district.
  */
-function mosque(set: MeshSet, props: PropInstance[]): void {
+function mosque(set: MeshSet, props: PropInstance[], art?: AuthoredPiece[] | null): void {
   const f = frame(MOSQUE_AT[0], 0, MOSQUE_AT[1]);
+  if (art) {
+    // The authored mosque (gaming/art/blender/golden_age_mosque.py) stands in the same frame; its pieces join the
+    // same per-material meshes the code-made geometry feeds, and the court's four trees stay the game's props.
+    for (const piece of art) set.of(piece.material, f).append(piece.mesh, f);
+  } else {
+    mosqueMade(set, f);
+  }
+  for (const [x, z] of [[-9, -4], [9, -4], [-9, 9], [9, 9]] as const) props.push({ kind: "tree", x: MOSQUE_AT[0] + x, y: 0.3, z: MOSQUE_AT[1] + z, yaw: x * 0.7 + z, scale: 0.85, color: [1, 1, 1] });
+}
+
+/** The code-made mosque, kept as the fallback for when the authored model is not at hand. */
+function mosqueMade(set: MeshSet, f: Frame): void {
   const W = 40;
   const D = 34;
   const wall = scale(LIME, 1.02);
@@ -893,15 +905,16 @@ function mosque(set: MeshSet, props: PropInstance[]): void {
   set.of("plaster", f).box(f, mx, 22, mz, 5.4, 0.5, 5.4, scale(wall, 1.05), BOX_SIDES, 0.85);
   set.of("plaster", f).box(f, mx, 22.5, mz, 3, 4.2, 3, wall, BOX_SIDES, 0.85);
   dome(set, f, mx, mz, 1.6, 26.7, "glaze", scale(TURQUOISE, 1.05), wall, 1.15, 0);
-  // The fountain for ablutions in the middle of the court, and four trees round it.
+  // The fountain for ablutions in the middle of the court.
   basin(set, f, 0, 2, 2.6);
-  for (const [x, z] of [[-9, -4], [9, -4], [-9, 9], [9, 9]] as const) props.push({ kind: "tree", x: MOSQUE_AT[0] + x, y: 0.3, z: MOSQUE_AT[1] + z, yaw: x * 0.7 + z, scale: 0.85, color: [1, 1, 1] });
 }
 
 // ---- The land around the district ----------------------------------------------------------------------------------------
 
 export interface Environment {
-  chunks: Array<{ material: SceneMaterialId; mesh: MeshData }>;
+  /** `mosque` marks the chunks the Friday mosque's meshes are made of, so the renderer can stand the authored
+   * model in their place (and its distance making) without touching the rest of the district. */
+  chunks: Array<{ material: SceneMaterialId; mesh: MeshData; mosque?: boolean }>;
   props: PropInstance[];
   /** Sailing boats: starting x, distance from the north bank, speed in metres a second (negative sails west). */
   boats: Array<{ x0: number; z: number; speed: number; phase: number }>;
@@ -935,7 +948,7 @@ export function envHeight(x: number, z: number, seed: number): number {
   return h;
 }
 
-export function buildEnvironment(seed: number): Environment {
+export function buildEnvironment(seed: number, mosqueArt?: AuthoredPiece[] | null): Environment {
   const rng = new Rng(hash32("environment", seed >>> 0));
   const halfWidth = 1210;
   const zMin = -1210;
@@ -995,8 +1008,8 @@ export function buildEnvironment(seed: number): Environment {
   }
   const boats = [0, 1, 2].map((i) => ({ x0: rng.range(-500, 500), z: QUAY + 34 + i * 30 + rng.range(-6, 6), speed: (i % 2 === 0 ? 1 : -1) * rng.range(2.2, 3.4), phase: rng.range(0, 6) }));
   const mosqueSet = new MeshSet(1e9);
-  mosque(mosqueSet, props);
-  const built = mosqueSet.chunks().map((c) => ({ material: c.material as SceneMaterialId, mesh: c.mesh }));
+  mosque(mosqueSet, props, mosqueArt ?? null);
+  const built = mosqueSet.chunks().map((c) => ({ material: c.material as SceneMaterialId, mesh: c.mesh, mosque: true }));
   return { chunks: [{ material: "terrain", mesh: b.build() }, { material: "water", mesh: waterB.build() }, ...built], props, boats, halfWidth };
 }
 
