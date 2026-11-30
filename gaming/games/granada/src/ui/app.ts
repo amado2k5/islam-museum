@@ -797,7 +797,7 @@ async function main(): Promise<void> {
       "section",
       { class: `card${rows.length ? " advice" : ""}`, "data-part": "warnings" },
       h("h2", {}, t("warn_title")),
-      rows.length === 0 ? h("p", { class: "note" }, t("warn_none")) : h("ul", { class: "plain" }, ...rows.map((w) => h("li", { "data-warn": w.key }, t(w.key, { days: w.days, field: w.field ? fieldName(w.field) : "", have: w.have ?? 0, want: w.want ?? 0 })))),
+      rows.length === 0 ? h("p", { class: "note" }, t("warn_none")) : h("ul", { class: "plain" }, ...rows.map((w) => h("li", { "data-warn": w.key }, art("icons/status/warning", "gr-icon"), t(w.key, { days: w.days, field: w.field ? fieldName(w.field) : "", have: w.have ?? 0, want: w.want ?? 0 })))),
       h("p", { class: "note" }, t("warn_note")),
     );
   }
@@ -812,7 +812,7 @@ async function main(): Promise<void> {
       // A place's name begins with a capital in the scripts that have them, whatever the record's spelling.
       return text.charAt(0).toLocaleUpperCase(lang) + text.slice(1);
     };
-    drawRegion(sheet, v, regionLayer, { from: (place, km, direction, city) => t("region_from", { place, km, direction: t(`dir_${direction}`), city }), title: t("region_title"), name, km: (n) => t("region_km", { n }), valley: t("region_valley"), coast: t("region_coast"), scale: t("region_km", { n: 50 }) });
+    drawRegion(sheet, v, regionLayer, { from: (place, km, direction, city) => t("region_from", { place, km, direction: t(`dir_${direction}`), city }), title: t("region_title"), name, km: (n) => t("region_km", { n }), valley: t("region_valley"), coast: t("region_coast"), scale: t("region_km", { n: 50 }), icon: (role) => { art(`icons/map/${role}`, ""); return artLoaded.get(`icons/map/${role}`) ?? null; } });
     const fact = (f: RegionView["facts"][RegionLayer][number]) => t(f.key, { ...f.values, ...(f.values.field ? { field: fieldName(String(f.values.field)), crop: t(`crop_${f.values.crop}`) } : {}) });
     return h(
       "section",
@@ -828,7 +828,7 @@ async function main(): Promise<void> {
   function valleyPanel(): Child[] {
     const a = advice(sc, state);
     return [
-      h("section", { class: "card advice" }, h("h2", {}, t("advice_title")), h("p", { id: "advice" }, t(a.key, { field: a.field ? fieldName(a.field) : "", days: a.days ?? 0 }))),
+      h("section", { class: "card advice" }, h("h2", {}, art("icons/status/info", "gr-icon"), t("advice_title")), h("p", { id: "advice" }, t(a.key, { field: a.field ? fieldName(a.field) : "", days: a.days ?? 0 }))),
       h(
         "section",
         { class: "card" },
@@ -1077,7 +1077,7 @@ async function main(): Promise<void> {
         h("p", { class: "note" }, cost),
         w.sites > 1 && h("p", { class: "note" }, t("work_built", { built: w.built, sites: w.sites })),
         w.progress !== null && h("label", { class: "gauge" }, h("span", {}, t("work_under_way", { pct: w.progress })), h("progress", { max: 100, value: w.progress })),
-        done ? h("p", { class: "done" }, t("work_done")) : h("button", { type: "button", "data-act": `work-${w.id}`, disabled: !w.now.ok, onclick: () => order(w.command) }, art("icons/actions/repair", "gr-icon btn-icon"), t("work_order")),
+        done ? h("p", { class: "done" }, art("icons/status/ok", "gr-icon"), t("work_done")) : h("button", { type: "button", "data-act": `work-${w.id}`, disabled: !w.now.ok, onclick: () => order(w.command) }, art("icons/actions/repair", "gr-icon btn-icon"), t("work_order")),
         !done && !w.now.ok && h("p", { class: "why" }, refusal(w.now)),
       );
     }

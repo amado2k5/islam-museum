@@ -95,6 +95,8 @@ export interface RegionLabels {
   valley: string;
   coast: string;
   scale: string;
+  /** The painted map icon for a role, once loaded; null while it is not. */
+  icon?: (role: string) => string | null;
 }
 /** Draws the region. One unit of the sheet is one kilometre; north is up. */
 export function drawRegion(root: SVGSVGElement, v: RegionView, layer: RegionLayer, labels: RegionLabels): void {
@@ -126,13 +128,16 @@ export function drawRegion(root: SVGSVGElement, v: RegionView, layer: RegionLaye
   }
   for (const p of v.places) {
     const g = svg("g", { class: `region-place ${p.role}`, "data-place": p.id });
-    if (p.role === "mountain") g.append(svg("path", { d: `M${X(p.x) - 7},${Y(p.y) + 4} L${X(p.x)},${Y(p.y) - 6} L${X(p.x) + 7},${Y(p.y) + 4} Z` }));
+    // A painted map icon where one has loaded (draft art); the drawn mark stays where none has.
+    const icon = p.role === "mountain" ? null : labels.icon?.(p.role === "capital" ? "capital" : "port") ?? null;
+    if (icon) g.append(svg("image", { href: icon, x: X(p.x) - 6, y: Y(p.y) - 6, width: 12, height: 12, "aria-hidden": "true" }));
+    else if (p.role === "mountain") g.append(svg("path", { d: `M${X(p.x) - 7},${Y(p.y) + 4} L${X(p.x)},${Y(p.y) - 6} L${X(p.x) + 7},${Y(p.y) + 4} Z` }));
     else if (p.role === "capital") g.append(svg("rect", { x: X(p.x) - 3.2, y: Y(p.y) - 3.2, width: 6.4, height: 6.4 }));
     else g.append(svg("circle", { cx: X(p.x), cy: Y(p.y), r: 3 }));
     g.append(svg("text", { x: X(p.x), y: Y(p.y) + (p.role === "mountain" ? 13 : -6), class: "region-name", "text-anchor": "middle" }, labels.name(p.id)));
     root.append(g);
   }
-  root.append(svg("g", { class: "region-valley", "data-place": "valley" }, svg("circle", { cx: X(v.valley.x), cy: Y(v.valley.y), r: 2.4 }), svg("text", { x: X(v.valley.x) - 5, y: Y(v.valley.y) + 2, class: "region-note", "text-anchor": "end" }, labels.valley)));
+  root.append(svg("g", { class: "region-valley", "data-place": "valley" }, labels.icon?.("field") ? svg("image", { href: labels.icon("field")!, x: X(v.valley.x) - 5, y: Y(v.valley.y) - 5, width: 10, height: 10, "aria-hidden": "true" }) : svg("circle", { cx: X(v.valley.x), cy: Y(v.valley.y), r: 2.4 }), svg("text", { x: X(v.valley.x) - 5, y: Y(v.valley.y) + 2, class: "region-note", "text-anchor": "end" }, labels.valley)));
   // A scale of fifty kilometres, and north.
   root.append(svg("g", { class: "region-scale" }, svg("path", { d: "M8,14 l50,0 m-50,-2 l0,4 m25,-4 l0,4 m25,-4 l0,4" }), svg("text", { x: 33, y: 9, class: "region-note", "text-anchor": "middle" }, labels.scale)));
   root.append(svg("g", { class: "region-north", "aria-hidden": "true" }, svg("path", { d: `M${x1 - x0 - 12},16 l4,-11 l4,11 l-4,-3 z` })));
