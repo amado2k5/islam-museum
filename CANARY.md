@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Granada shows ChatGPT's goods, map and status icons.** The 34 painted icons that passed the art intake (13 goods, 14 map marks, 8 status signs) are now in the list of pictures the game asks for. The market already shows the goods; the warnings and the steward's advice carry the warning and information signs, finished work carries the tick, and the region map draws the painted capital, port and valley marks in place of plain shapes. Without the media the game keeps its plain panels, as before. The pictures are AI-made drafts.
 - **Hudhud art: the boy's and the maker's painted figures are packed** (in the art manifest and the games-media draft). All six townspeople are now packed, ready to join the rooms.
 - **Hudhud art: the boy's and the maker's painted figures are packed** (an atlas of 8 poses and 2 portraits each, in the art manifest and the games-media draft); they join the rooms with the other townspeople once all six are done.
 - **Hudhud art: the girl's painted figure is packed, and the messenger re-packed** with ChatGPT's corrected neutral portrait (in the art manifest and the games-media draft); they join the rooms with the other townspeople once all six are done.
