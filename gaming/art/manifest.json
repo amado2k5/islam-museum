@@ -7487,7 +7487,7 @@
   {
    "id": "granada/figures",
    "game": "granada",
-   "title": "The figures kit: five workers and eight townspeople, skinned and animated, with banners on poles and market stalls",
+   "title": "The figures kit: five workers, eight townspeople and the ten field and street roles of people/granada's sheets, skinned and animated, with banners on poles and market stalls",
    "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: painted by the scripts",
    "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own",
    "surfaces": [],
@@ -7596,6 +7596,86 @@
      ],
      "triangles": 349
     },
+    "role-farmer-man": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 385
+    },
+    "role-farmer-woman": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "role-harvester": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "role-olive-picker": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "role-water-carrier": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "role-merchant": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "role-porter": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "role-elder-man": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "role-child-boy": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 349
+    },
+    "role-child-girl": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 376
+    },
     "banner-geometric-red": {
      "footprint": [
       0.2,
@@ -7660,7 +7740,7 @@
     },
     {
      "path": "art/blender/granada_figures.py",
-     "sha256": "843393c9db111c6e51c546d96c735bdca67328438521f74aa6b6b0d734886853"
+     "sha256": "7a648b356fcb58cf3d25617be561a902feddfc6f7cf01c726a2468e17d0c8067"
     }
    ],
    "objects": [
@@ -7809,18 +7889,18 @@
     "robe_0.45_0.22_0.15",
     "tunic_0.42_0.20_0.14"
    ],
-   "triangles": 6227,
-   "bytes": 797641,
+   "triangles": 10176,
+   "bytes": 1325123,
    "files": [
     {
      "path": "granada/ns/figures.gltf",
-     "bytes": 277025,
-     "sha256": "f4c3e23e57196bc9670a36e277e27b954fdf8e56965434e4a014deeaf74a5937"
+     "bytes": 465327,
+     "sha256": "838bcf55abe0bbb2310a773c1b15b3dae867e2ed0bf1afc9c61498fc3922282d"
     },
     {
      "path": "granada/ns/figures.bin",
-     "bytes": 520616,
-     "sha256": "716ef11334f509518e7af9be51d6e6d4bfa3520ff0999637447e63459d6fcf4a"
+     "bytes": 859796,
+     "sha256": "e00fa71fc82f4a2a2b95686bdae2144b7b8f37f40997af5a03276e062005c267"
     }
    ]
   },
