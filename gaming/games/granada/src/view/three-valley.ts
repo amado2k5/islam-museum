@@ -133,7 +133,7 @@ export const SEASON_LIGHT: Atmosphere[] = [
 /** The sky model is far brighter than the scene's lights are set for; it is drawn at this share of itself. */
 const SKY_GAIN = 0.55;
 
-type TreeKind = "broad" | "citrus" | "almond" | "poplar" | "cypress" | "scrub";
+type TreeKind = "broad" | "citrus" | "almond" | "poplar" | "cypress" | "scrub" | "vine";
 /** The colour of each kind of tree in spring, summer, autumn and winter. */
 const TREE_TINT: Record<TreeKind, Rgb[]> = {
   broad: [[0.2, 0.4, 0.1], [0.13, 0.3, 0.07], [0.5, 0.34, 0.07], [0.27, 0.23, 0.16]],
@@ -142,6 +142,8 @@ const TREE_TINT: Record<TreeKind, Rgb[]> = {
   poplar: [[0.27, 0.45, 0.12], [0.17, 0.36, 0.09], [0.72, 0.52, 0.08], [0.3, 0.26, 0.19]],
   cypress: [[0.05, 0.13, 0.06], [0.05, 0.13, 0.06], [0.05, 0.125, 0.06], [0.045, 0.115, 0.06]],
   scrub: [[0.12, 0.19, 0.075], [0.11, 0.17, 0.07], [0.12, 0.17, 0.07], [0.1, 0.15, 0.07]],
+  // A vine leafs like a broad tree; its trellis takes the same tint and reads as shaded wood.
+  vine: [[0.2, 0.4, 0.1], [0.13, 0.3, 0.07], [0.5, 0.34, 0.07], [0.27, 0.23, 0.16]],
 };
 interface Grove {
   kind: TreeKind;
@@ -304,6 +306,8 @@ export class ValleyRenderer {
   private strides = new Float32Array(0);
   /** The figures kit's skinned rigs by figure id, its clips, and the static props (banners, stalls). */
   private figuresModel: THREE.Object3D | null = null;
+  /** The trees kit's scene, kept for probes: its nodes are "<species>-lod<n>". */
+  private treesModel: THREE.Object3D | null = null;
   private figClips: THREE.AnimationClip[] = [];
   private figureRigs = new Map<string, THREE.Object3D>();
   private figStatic = new Map<string, THREE.Object3D>();
@@ -724,12 +728,21 @@ export class ValleyRenderer {
     grove("citrus", scenery.gardens, orchardTree(seed + 7, false), orchardTree(seed, true));
     grove("poplar", scenery.poplars, poplarTree(false), poplarTree(true));
     grove("cypress", scenery.cypresses, cypressTree(false), cypressTree(true));
+    // Vines on their trellises: the orchard tree stands in until the kit's vine arrives.
+    grove("vine", scenery.vines, orchardTree(seed + 9, false), orchardTree(seed, true));
     fill(instanced(palmMesh(rng.fork("palm")), "foliage", scenery.palms.length + 1, true), scenery.palms, 1, () => [0.62, 0.7, 0.5]);
     fill(instanced(stallMesh(rng.fork("stall")), "prop", scenery.stalls.length + 1, true), scenery.stalls);
     fill(instanced(awningMesh(), "fabric", scenery.stalls.length + 1, true), scenery.stalls, 1, (i) => (i % 3 === 0 ? [0.75, 0.2, 0.16] : i % 3 === 1 ? [0.16, 0.42, 0.5] : [0.86, 0.66, 0.24]));
     this.oliveSpots = scenery.olives;
     this.olives = instanced(oliveTree(seed), "foliage", scenery.olives.length + 1, true);
     fill(this.olives, scenery.olives);
+    // The trees kit may have arrived while the town loaded; now that the groves and the olives
+    // exist, swap their code-made geometry for the authored species.
+    if (this.treesModel) {
+      this.applyTreeKit(this.treesModel);
+      this.treesModel = null;
+      this.models.push("granada/trees");
+    }
 
     // Crops: places for wheat and for vegetables in each field that can be sown.
     const wheatGeo = wheatTuft();
@@ -1024,6 +1037,62 @@ export class ValleyRenderer {
     const lean = height.mul(height).mul(0.0035);
     m.positionNode = positionLocal.add(vec3(sin(this.waterTime.mul(1.3).add(phase)).mul(lean), 0, sin(this.waterTime.mul(0.9).add(phase.mul(0.6))).mul(lean).mul(0.7)));
     return m;
+  }
+
+  /** One of the trees kit's nodes as a BufferGeometry the foliage material can instance: position, normal and a three-channel vertex colour. */
+  private treeGeometry(model: THREE.Object3D, name: string): THREE.BufferGeometry | null {
+    const hits: THREE.Mesh[] = [];
+    model.traverse((o) => {
+      if ((o as THREE.Mesh).isMesh && o.name === name) hits.push(o as THREE.Mesh);
+    });
+    const found = hits[0];
+    if (!found) return null;
+    const src = found.geometry;
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", src.getAttribute("position")!);
+    g.setAttribute("normal", src.getAttribute("normal")!);
+    const col = src.getAttribute("color");
+    const count = src.getAttribute("position")!.count;
+    const rgb = new Float32Array(count * 3).fill(1);
+    if (col) for (let i = 0; i < count; i++) { rgb[i * 3] = col.getX(i); rgb[i * 3 + 1] = col.getY(i); rgb[i * 3 + 2] = col.getZ(i); }
+    g.setAttribute("color", new THREE.BufferAttribute(rgb, 3));
+    if (src.index) g.setIndex(src.index);
+    return g;
+  }
+
+  /**
+   * The trees kit arrived: every grove keeps its spots, matrices and seasonal tints and only changes
+   * its geometry — the near meshes take the species' lod0, the far ones its lod1. The code-made trees
+   * were the fallback until now; the olives, which stand outside the groves, take the olive's lod0.
+   */
+  private applyTreeKit(model: THREE.Object3D): void {
+    const SPECIES: Record<TreeKind, string> = { broad: "broad", citrus: "citrus", almond: "almond", poplar: "poplar", cypress: "cypress", scrub: "pine", vine: "vine" };
+    const cache = new Map<string, THREE.BufferGeometry | null>();
+    const geo = (name: string): THREE.BufferGeometry | null => {
+      if (!cache.has(name)) cache.set(name, this.treeGeometry(model, name));
+      return cache.get(name)!;
+    };
+    let swapped = 0;
+    for (const g of this.groves) {
+      const sp = SPECIES[g.kind];
+      const lod0 = geo(`${sp}-lod0`);
+      const lod1 = geo(`${sp}-lod1`);
+      if (!lod0 || !lod1) continue;
+      for (const [im, gg] of [[g.near, lod0], [g.far, lod1]] as const) {
+        const old = im.geometry;
+        im.geometry = gg;
+        old.dispose();
+      }
+      swapped++;
+    }
+    const olive = geo("olive-lod0");
+    if (olive && this.olives) {
+      const old = this.olives.geometry;
+      this.olives.geometry = olive;
+      old.dispose();
+      swapped++;
+    }
+    if (!swapped) this.modelFailures.push("granada/trees: no grove matched a kit node");
   }
 
   private makeStandard(spec: MaterialSpec, maps: Map<TextureKind, { map: THREE.DataTexture; normal: THREE.DataTexture }>): THREE.Material {
@@ -1361,6 +1430,14 @@ export class ValleyRenderer {
         this.models.push("granada/figures");
       } catch (e) {
         this.modelFailures.push(`granada/figures: ${e instanceof Error ? e.message : String(e)}`);
+      }
+      // The trees kit: eight species in near and far makings; the grove meshes keep their
+      // instance matrices and seasonal tints and only change their geometry.
+      try {
+        // The groves do not exist until buildScenery runs below; the kit is applied once they do.
+        this.treesModel = await loadModel("granada/ns/trees.gltf");
+      } catch (e) {
+        this.modelFailures.push(`granada/trees: ${e instanceof Error ? e.message : String(e)}`);
       }
       return { pieces, lod1Pieces };
     } catch (e) {

@@ -1,0 +1,704 @@
+[
+ {
+  "address": "http://127.0.0.1:58182/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=high&counters=1&music=off",
+  "seconds": 20,
+  "measured": "2026-11-30T05:28:26.549Z",
+  "browser": "chrome 158.0.8127.38",
+  "machine": {
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+   "cores": 16,
+   "deviceMemoryGb": 32,
+   "gpu": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": ""
+   },
+   "devicePixelRatio": 1,
+   "inner": [
+    1920,
+    1080
+   ]
+  },
+  "snapshot": {
+   "atMs": 28647,
+   "frames": {
+    "frames": 2400,
+    "durationMs": 19999.8,
+    "meanMs": 8.333,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 9.4,
+    "minMs": 7.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.001,
+    "longestUnder30FpsMs": 0
+   },
+   "loops": 3,
+   "heapMb": 238.5,
+   "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+   "contexts": {
+    "webgpu": 1
+   },
+   "intervals": 1,
+   "workers": 0,
+   "listeners": 70,
+   "audio": {
+    "contexts": 0,
+    "nodesMade": 0
+   },
+   "provided": {
+    "renderer": {
+     "drawCalls": 954,
+     "triangles": 6233052,
+     "geometries": 333,
+     "textures": 108,
+     "cpuRenderMs": 4.699999988079071,
+     "engine": "three r187 webgpu",
+     "pixels": [
+      1920,
+      909
+     ],
+     "walkers": 14,
+     "atWork": 0,
+     "kitFigures": 7,
+     "models": [
+      "granada/ground-atlas",
+      "granada/tile-lime-plaster-wall",
+      "granada/tile-clay-roof",
+      "granada/tile-timber-planks",
+      "granada/tile-rubble-stone-wall",
+      "granada/tile-rammed-earth-wall",
+      "granada/tile-river-water",
+      "granada/tile-canal-water",
+      "granada/sierra-strips",
+      "granada/town",
+      "granada/town-lod1",
+      "granada/landmarks",
+      "granada/landmarks-lod1",
+      "granada/palace-lod1",
+      "granada/palace",
+      "granada/catalogue-castle",
+      "granada/catalogue-castle-lod1",
+      "granada/catalogue-works",
+      "granada/catalogue-works-lod1",
+      "granada/catalogue-culture",
+      "granada/catalogue-culture-lod1",
+      "granada/port",
+      "granada/port-lod1",
+      "granada/figures",
+      "granada/trees",
+      "granada/sky-spring-morning",
+      "granada/animals/sheep",
+      "granada/animals/horse",
+      "granada/animals/goat",
+      "granada/animals/ox",
+      "granada/animals/donkey",
+      "granada/animals/camel",
+      "granada/mill",
+      "granada/mill-lod1"
+     ],
+     "modelFailures": [],
+     "eased": 0
+    }
+   }
+  },
+  "consoleErrors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "note": "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate.",
+  "preset": "high",
+  "width": 1920,
+  "height": 1080
+ },
+ {
+  "address": "http://127.0.0.1:58536/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=high&counters=1&music=off",
+  "seconds": 20,
+  "measured": "2026-11-30T05:31:24.174Z",
+  "browser": "chrome 158.0.8127.38",
+  "machine": {
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+   "cores": 16,
+   "deviceMemoryGb": 32,
+   "gpu": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": ""
+   },
+   "devicePixelRatio": 1,
+   "inner": [
+    1280,
+    800
+   ]
+  },
+  "snapshot": {
+   "atMs": 28641,
+   "frames": {
+    "frames": 2399,
+    "durationMs": 19991.6,
+    "meanMs": 8.333,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 9.3,
+    "minMs": 7.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120,
+    "longestUnder30FpsMs": 0
+   },
+   "loops": 3,
+   "heapMb": 227.4,
+   "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+   "contexts": {
+    "webgpu": 1
+   },
+   "intervals": 1,
+   "workers": 0,
+   "listeners": 65,
+   "audio": {
+    "contexts": 0,
+    "nodesMade": 0
+   },
+   "provided": {
+    "renderer": {
+     "drawCalls": 954,
+     "triangles": 6233052,
+     "geometries": 333,
+     "textures": 108,
+     "cpuRenderMs": 5,
+     "engine": "three r187 webgpu",
+     "pixels": [
+      1280,
+      629
+     ],
+     "walkers": 14,
+     "atWork": 0,
+     "kitFigures": 7,
+     "models": [
+      "granada/ground-atlas",
+      "granada/tile-lime-plaster-wall",
+      "granada/tile-clay-roof",
+      "granada/tile-timber-planks",
+      "granada/tile-rubble-stone-wall",
+      "granada/tile-rammed-earth-wall",
+      "granada/tile-river-water",
+      "granada/tile-canal-water",
+      "granada/sierra-strips",
+      "granada/town",
+      "granada/town-lod1",
+      "granada/landmarks",
+      "granada/landmarks-lod1",
+      "granada/palace-lod1",
+      "granada/palace",
+      "granada/catalogue-castle",
+      "granada/catalogue-castle-lod1",
+      "granada/catalogue-works",
+      "granada/catalogue-works-lod1",
+      "granada/catalogue-culture",
+      "granada/catalogue-culture-lod1",
+      "granada/port",
+      "granada/port-lod1",
+      "granada/figures",
+      "granada/trees",
+      "granada/sky-spring-morning",
+      "granada/animals/goat",
+      "granada/animals/sheep",
+      "granada/animals/ox",
+      "granada/animals/horse",
+      "granada/animals/donkey",
+      "granada/animals/camel",
+      "granada/mill",
+      "granada/mill-lod1"
+     ],
+     "modelFailures": [],
+     "eased": 0
+    }
+   }
+  },
+  "consoleErrors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "note": "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate.",
+  "preset": "high",
+  "width": 1280,
+  "height": 800
+ },
+ {
+  "address": "http://127.0.0.1:58292/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=low&counters=1&music=off",
+  "seconds": 20,
+  "measured": "2026-11-30T05:29:23.884Z",
+  "browser": "chrome 158.0.8127.38",
+  "machine": {
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+   "cores": 16,
+   "deviceMemoryGb": 32,
+   "gpu": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": ""
+   },
+   "devicePixelRatio": 1,
+   "inner": [
+    1280,
+    800
+   ]
+  },
+  "snapshot": {
+   "atMs": 28196,
+   "frames": {
+    "frames": 2399,
+    "durationMs": 19995.4,
+    "meanMs": 8.335,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.2,
+    "maxMs": 10.5,
+    "minMs": 7.3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.978,
+    "longestUnder30FpsMs": 0
+   },
+   "loops": 3,
+   "heapMb": 134.9,
+   "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+   "contexts": {
+    "webgpu": 1
+   },
+   "intervals": 1,
+   "workers": 0,
+   "listeners": 65,
+   "audio": {
+    "contexts": 0,
+    "nodesMade": 0
+   },
+   "provided": {
+    "renderer": {
+     "drawCalls": 611,
+     "triangles": 2540859,
+     "geometries": 333,
+     "textures": 93,
+     "cpuRenderMs": 3.400000035762787,
+     "engine": "three r187 webgpu",
+     "pixels": [
+      1280,
+      629
+     ],
+     "walkers": 14,
+     "atWork": 0,
+     "kitFigures": 7,
+     "models": [
+      "granada/ground-atlas",
+      "granada/tile-lime-plaster-wall",
+      "granada/tile-clay-roof",
+      "granada/tile-timber-planks",
+      "granada/tile-rubble-stone-wall",
+      "granada/tile-rammed-earth-wall",
+      "granada/tile-river-water",
+      "granada/tile-canal-water",
+      "granada/sierra-strips",
+      "granada/town",
+      "granada/town-lod1",
+      "granada/landmarks",
+      "granada/landmarks-lod1",
+      "granada/palace-lod1",
+      "granada/palace",
+      "granada/catalogue-castle",
+      "granada/catalogue-castle-lod1",
+      "granada/catalogue-works",
+      "granada/catalogue-works-lod1",
+      "granada/catalogue-culture",
+      "granada/catalogue-culture-lod1",
+      "granada/port",
+      "granada/port-lod1",
+      "granada/figures",
+      "granada/trees",
+      "granada/sky-spring-morning",
+      "granada/animals/sheep",
+      "granada/animals/goat",
+      "granada/animals/horse",
+      "granada/animals/ox",
+      "granada/animals/donkey",
+      "granada/animals/camel",
+      "granada/mill",
+      "granada/mill-lod1"
+     ],
+     "modelFailures": [],
+     "eased": 0
+    }
+   }
+  },
+  "consoleErrors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "note": "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate.",
+  "preset": "low",
+  "width": 1280,
+  "height": 800
+ },
+ {
+  "address": "http://127.0.0.1:58347/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=low&counters=1&music=off",
+  "seconds": 20,
+  "measured": "2026-11-30T05:29:53.651Z",
+  "browser": "chrome 158.0.8127.38",
+  "machine": {
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+   "cores": 16,
+   "deviceMemoryGb": 32,
+   "gpu": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": ""
+   },
+   "devicePixelRatio": 1,
+   "inner": [
+    1920,
+    1080
+   ]
+  },
+  "snapshot": {
+   "atMs": 28185,
+   "frames": {
+    "frames": 2400,
+    "durationMs": 20000.5,
+    "meanMs": 8.334,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.2,
+    "maxMs": 9.4,
+    "minMs": 7.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.997,
+    "longestUnder30FpsMs": 0
+   },
+   "loops": 3,
+   "heapMb": 137.1,
+   "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+   "contexts": {
+    "webgpu": 1
+   },
+   "intervals": 1,
+   "workers": 0,
+   "listeners": 70,
+   "audio": {
+    "contexts": 0,
+    "nodesMade": 0
+   },
+   "provided": {
+    "renderer": {
+     "drawCalls": 611,
+     "triangles": 2540859,
+     "geometries": 333,
+     "textures": 93,
+     "cpuRenderMs": 2.699999988079071,
+     "engine": "three r187 webgpu",
+     "pixels": [
+      1920,
+      909
+     ],
+     "walkers": 14,
+     "atWork": 0,
+     "kitFigures": 7,
+     "models": [
+      "granada/ground-atlas",
+      "granada/tile-lime-plaster-wall",
+      "granada/tile-clay-roof",
+      "granada/tile-timber-planks",
+      "granada/tile-rubble-stone-wall",
+      "granada/tile-rammed-earth-wall",
+      "granada/tile-river-water",
+      "granada/tile-canal-water",
+      "granada/sierra-strips",
+      "granada/town",
+      "granada/town-lod1",
+      "granada/landmarks",
+      "granada/landmarks-lod1",
+      "granada/palace-lod1",
+      "granada/palace",
+      "granada/catalogue-castle",
+      "granada/catalogue-castle-lod1",
+      "granada/catalogue-works",
+      "granada/catalogue-works-lod1",
+      "granada/catalogue-culture",
+      "granada/catalogue-culture-lod1",
+      "granada/port",
+      "granada/port-lod1",
+      "granada/figures",
+      "granada/trees",
+      "granada/sky-spring-morning",
+      "granada/animals/sheep",
+      "granada/animals/goat",
+      "granada/animals/horse",
+      "granada/animals/ox",
+      "granada/animals/donkey",
+      "granada/animals/camel",
+      "granada/mill",
+      "granada/mill-lod1"
+     ],
+     "modelFailures": [],
+     "eased": 0
+    }
+   }
+  },
+  "consoleErrors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "note": "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate.",
+  "preset": "low",
+  "width": 1920,
+  "height": 1080
+ },
+ {
+  "address": "http://127.0.0.1:58408/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=medium&counters=1&music=off",
+  "seconds": 20,
+  "measured": "2026-11-30T05:30:23.728Z",
+  "browser": "chrome 158.0.8127.38",
+  "machine": {
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+   "cores": 16,
+   "deviceMemoryGb": 32,
+   "gpu": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": ""
+   },
+   "devicePixelRatio": 1,
+   "inner": [
+    1280,
+    800
+   ]
+  },
+  "snapshot": {
+   "atMs": 28591,
+   "frames": {
+    "frames": 2399,
+    "durationMs": 19991.5,
+    "meanMs": 8.333,
+    "p50Ms": 8.3,
+    "p95Ms": 8.9,
+    "p99Ms": 9.1,
+    "maxMs": 9.3,
+    "minMs": 7.3,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.001,
+    "longestUnder30FpsMs": 0
+   },
+   "loops": 3,
+   "heapMb": 242.1,
+   "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+   "contexts": {
+    "webgpu": 1
+   },
+   "intervals": 1,
+   "workers": 0,
+   "listeners": 65,
+   "audio": {
+    "contexts": 0,
+    "nodesMade": 0
+   },
+   "provided": {
+    "renderer": {
+     "drawCalls": 629,
+     "triangles": 3003254,
+     "geometries": 333,
+     "textures": 104,
+     "cpuRenderMs": 2.699999988079071,
+     "engine": "three r187 webgpu",
+     "pixels": [
+      1280,
+      629
+     ],
+     "walkers": 14,
+     "atWork": 0,
+     "kitFigures": 7,
+     "models": [
+      "granada/ground-atlas",
+      "granada/tile-lime-plaster-wall",
+      "granada/tile-clay-roof",
+      "granada/tile-timber-planks",
+      "granada/tile-rubble-stone-wall",
+      "granada/tile-rammed-earth-wall",
+      "granada/tile-river-water",
+      "granada/tile-canal-water",
+      "granada/sierra-strips",
+      "granada/town",
+      "granada/town-lod1",
+      "granada/landmarks",
+      "granada/landmarks-lod1",
+      "granada/palace-lod1",
+      "granada/palace",
+      "granada/catalogue-castle",
+      "granada/catalogue-castle-lod1",
+      "granada/catalogue-works",
+      "granada/catalogue-works-lod1",
+      "granada/catalogue-culture",
+      "granada/catalogue-culture-lod1",
+      "granada/port",
+      "granada/port-lod1",
+      "granada/figures",
+      "granada/trees",
+      "granada/sky-spring-morning",
+      "granada/animals/sheep",
+      "granada/animals/goat",
+      "granada/animals/ox",
+      "granada/animals/horse",
+      "granada/animals/donkey",
+      "granada/animals/camel",
+      "granada/mill",
+      "granada/mill-lod1"
+     ],
+     "modelFailures": [],
+     "eased": 0
+    }
+   }
+  },
+  "consoleErrors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "note": "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate.",
+  "preset": "medium",
+  "width": 1280,
+  "height": 800
+ },
+ {
+  "address": "http://127.0.0.1:58468/games/granada/index.html?difficulty=medium&lang=en&fresh=1&seed=7&music=off&q=medium&counters=1&music=off",
+  "seconds": 20,
+  "measured": "2026-11-30T05:30:53.982Z",
+  "browser": "chrome 158.0.8127.38",
+  "machine": {
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+   "cores": 16,
+   "deviceMemoryGb": 32,
+   "gpu": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": ""
+   },
+   "devicePixelRatio": 1,
+   "inner": [
+    1920,
+    1080
+   ]
+  },
+  "snapshot": {
+   "atMs": 28606,
+   "frames": {
+    "frames": 2399,
+    "durationMs": 19991.5,
+    "meanMs": 8.333,
+    "p50Ms": 8.3,
+    "p95Ms": 9,
+    "p99Ms": 9.2,
+    "maxMs": 9.4,
+    "minMs": 7.4,
+    "over16_7": 0,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 120.001,
+    "longestUnder30FpsMs": 0
+   },
+   "loops": 3,
+   "heapMb": 279.3,
+   "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+   "contexts": {
+    "webgpu": 1
+   },
+   "intervals": 1,
+   "workers": 0,
+   "listeners": 101,
+   "audio": {
+    "contexts": 0,
+    "nodesMade": 0
+   },
+   "provided": {
+    "renderer": {
+     "drawCalls": 629,
+     "triangles": 3003254,
+     "geometries": 333,
+     "textures": 104,
+     "cpuRenderMs": 2.800000011920929,
+     "engine": "three r187 webgpu",
+     "pixels": [
+      1920,
+      909
+     ],
+     "walkers": 14,
+     "atWork": 0,
+     "kitFigures": 7,
+     "models": [
+      "granada/ground-atlas",
+      "granada/tile-lime-plaster-wall",
+      "granada/tile-clay-roof",
+      "granada/tile-timber-planks",
+      "granada/tile-rubble-stone-wall",
+      "granada/tile-rammed-earth-wall",
+      "granada/tile-river-water",
+      "granada/tile-canal-water",
+      "granada/sierra-strips",
+      "granada/town",
+      "granada/town-lod1",
+      "granada/landmarks",
+      "granada/landmarks-lod1",
+      "granada/palace-lod1",
+      "granada/palace",
+      "granada/catalogue-castle",
+      "granada/catalogue-castle-lod1",
+      "granada/catalogue-works",
+      "granada/catalogue-works-lod1",
+      "granada/catalogue-culture",
+      "granada/catalogue-culture-lod1",
+      "granada/port",
+      "granada/port-lod1",
+      "granada/figures",
+      "granada/trees",
+      "granada/sky-spring-morning",
+      "granada/animals/sheep",
+      "granada/animals/goat",
+      "granada/animals/horse",
+      "granada/animals/ox",
+      "granada/animals/donkey",
+      "granada/animals/camel",
+      "granada/mill",
+      "granada/mill-lod1"
+     ],
+     "modelFailures": [],
+     "eased": 0
+    }
+   }
+  },
+  "consoleErrors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "note": "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate.",
+  "preset": "medium",
+  "width": 1920,
+  "height": 1080
+ }
+]
