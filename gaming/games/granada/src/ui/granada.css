@@ -385,3 +385,9 @@ button:has(> .btn-icon) .btn-icon { margin: 0; }
 .setup-option input { margin-block-start: 5px; inline-size: 18px; block-size: 18px; accent-color: var(--accent); }
 .setup-option .note { grid-column: 2; }
 .setup-name { font-weight: 600; }
+/* ChatGPT's painted chain, field and year pictures (AI-made, draft): shown only once loaded. */
+.chain-pic { display: block; width: 100%; aspect-ratio: 3 / 2; background: center / cover no-repeat; border-radius: 6px; margin-bottom: 0.35rem; }
+.field-pic { display: block; width: 100%; aspect-ratio: 2 / 1; background: center / cover no-repeat; border-radius: 6px; margin-bottom: 0.5rem; }
+.outcome-pic { display: block; width: 100%; aspect-ratio: 16 / 9; background: center / cover no-repeat; border-radius: 8px; margin-bottom: 0.75rem; }
+/* Along the bottom dock of the 3D valley the steps are too small for a picture, and the catalogue must stay in view. */
+.dock .chain-pic { display: none; }

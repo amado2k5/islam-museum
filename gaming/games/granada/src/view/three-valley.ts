@@ -261,8 +261,6 @@ function atlasPaint(atlasTex: THREE.Texture, p: any, tileMeters: number, slot: a
   return texture(atlasTex, tileUV).rgb;
 }
 
-/** A window a little in front of a home, so it does not sink into the house it belongs to. */
-const hzOffset = (z: number, r: { range(a: number, b: number): number }): number => z + r.range(-2, 2);
 
 export class ValleyRenderer {
   private renderer!: THREE.WebGPURenderer;
@@ -283,6 +281,15 @@ export class ValleyRenderer {
   private glows!: THREE.InstancedMesh;
   private lanterns!: THREE.InstancedMesh;
   private glowMat!: THREE.MeshBasicMaterial;
+  private lamps!: THREE.InstancedMesh;
+  private lampMat!: THREE.MeshBasicMaterial;
+  private pools!: THREE.InstancedMesh;
+  private poolMat!: THREE.MeshBasicMaterial;
+  /** Each light's own moment (0–1): the share of the night's lights lit must reach it before it is lit. */
+  private lightAt = { windows: [] as number[], lamps: [] as number[], pools: [] as number[] };
+  private lightMatrices = { windows: [] as THREE.Matrix4[], lamps: [] as THREE.Matrix4[], pools: [] as THREE.Matrix4[] };
+  private litShare = -1;
+  private mosqueLit = false;
   private lanternMat!: THREE.MeshBasicMaterial;
   /** Each walker's way from home to the mosque's court, for the prayers. */
   private mosqueRoutes: Walk[] = [];
@@ -963,35 +970,110 @@ export class ValleyRenderer {
     const airShare = { low: 0.35, medium: 0.65, high: 1 }[this.options.quality] ?? 1;
     this.drift[2] = driftOf(Math.round(2600 * airShare), 1.1, [[0.85, 0.42, 0.12], [0.72, 0.3, 0.1], [0.9, 0.66, 0.2], [0.6, 0.38, 0.16]], "leaves");
     this.drift[3] = driftOf(Math.round(5200 * airShare), 0.45, [[1, 1, 1], [0.94, 0.96, 1]], "snow");
-    // Night lights: the windows of the village and of the scattered houses, candles in the mosque, and a lantern on
-    // each cart. Small warm shapes that glow (they take the bloom where the preset has it); they show as night falls.
-    const glowGeo = new THREE.BoxGeometry(0.7, 0.9, 0.12);
-    this.glowMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 0.72, 0.36).multiplyScalar(3), transparent: true, opacity: 0, fog: true, toneMapped: false });
-    const spots: [number, number, number][] = [];
+    // Night lights, as a Nasrid town of about 1475 was lit: candle and oil-lamp light in the small windows of the
+    // houses, set in their walls; a lamp hung by some doors, with a pool of warm light on the ground beneath it; lamps
+    // at the mosque's doors and in its court. Each light has its own hour to be lit and put out, so the town comes
+    // alight at dusk, grows dim late in the night, and wakes a little before dawn (setClock).
     const gr = rng.fork("windows");
-    for (let i = 0; i < 64; i++) {
-      const [hx, hz] = this.homeOf(i);
-      spots.push([hx + gr.range(-2, 2), hzOffset(hz, gr), gr.range(0, Math.PI * 2)]);
+    const windows: Array<{ m: THREE.Matrix4; at: number }> = [];
+    const lamps: Array<{ m: THREE.Matrix4; at: number }> = [];
+    const pools: Array<{ m: THREE.Matrix4; at: number }> = [];
+    const place = (x: number, y: number, z: number, yaw: number, sx = 1, sy = 1) => new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, yaw, 0)), new THREE.Vector3(sx, sy, 1));
+    // A house's size, from its piece's geometry in the kit; a modest house where there is no kit.
+    const sizeOf = new Map<string, THREE.Box3>();
+    if (townData) for (const [piece, parts] of townData.pieces) {
+      const box = new THREE.Box3();
+      for (const part of parts) {
+        part.geometry.computeBoundingBox();
+        box.union(part.geometry.boundingBox!);
+      }
+      sizeOf.set(piece, box);
     }
-    for (const lot of HOUSE_LOTS) spots.push([lot.x + gr.range(-3, 3), lot.z + gr.range(-3, 3), gr.range(0, Math.PI * 2)]);
-    for (let i = 0; i < 10; i++) spots.push([MOSQUE[0] + gr.range(-6, 6), MOSQUE[1] + gr.range(-4, 4), gr.range(0, Math.PI * 2)]);
-    this.glows = new THREE.InstancedMesh(glowGeo, this.glowMat, spots.length);
-    spots.forEach(([x, z, yaw], i) => {
-      const m4 = new THREE.Matrix4().makeRotationY(yaw);
-      m4.setPosition(x, heightAt(x, z, seed) + gr.range(1.6, 3.4), z);
-      this.glows.setMatrixAt(i, m4);
-    });
-    this.glows.instanceMatrix.needsUpdate = true;
-    this.glows.visible = false;
-    this.glows.frustumCulled = false;
-    scene.add(this.glows);
+    const houses: Array<{ x: number; y: number; z: number; yaw: number; s: number; box: THREE.Box3 }> = [];
+    for (const p of scenery.kit ?? []) {
+      if (!p.piece.startsWith("house")) continue;
+      const box = sizeOf.get(p.piece);
+      if (box) houses.push({ x: p.x, y: p.y, z: p.z, yaw: p.yaw, s: p.scale, box });
+    }
+    if (houses.length === 0) for (let i = 0; i < 64; i++) {
+      const [hx, hz] = this.homeOf(i);
+      houses.push({ x: hx, y: heightAt(hx, hz, seed), z: hz, yaw: gr.range(0, Math.PI * 2), s: 1, box: new THREE.Box3(new THREE.Vector3(-3, 0, -3), new THREE.Vector3(3, 4.5, 3)) });
+    }
+    for (const h of houses) {
+      const { min, max } = h.box;
+      const w = (max.x - min.x) * h.s;
+      const d = (max.z - min.z) * h.s;
+      const height = (max.y - min.y) * h.s;
+      const cos = Math.cos(h.yaw), sin = Math.sin(h.yaw);
+      // A point on the house, in its own frame (u across, v up, n out of a face), turned and set on the world.
+      const onHouse = (u: number, v: number, n: number, face: number) => {
+        // Faces: 0 front (+z), 1 back (-z), 2 side (+x).
+        const lx = face === 2 ? n : u;
+        const lz = face === 0 ? n : face === 1 ? -n : u;
+        return [h.x + lx * cos + lz * sin, h.y + min.y * h.s + v, h.z - lx * sin + lz * cos] as const;
+      };
+      const faceYaw = (face: number) => h.yaw + (face === 0 ? 0 : face === 1 ? Math.PI : Math.PI / 2);
+      // Two or three small windows on two walls, at the height of a lit room: a ground floor, or an upper one.
+      const count = 2 + (gr.range(0, 1) < 0.4 ? 1 : 0);
+      for (let k = 0; k < count; k++) {
+        const face = k === 0 ? 0 : gr.range(0, 1) < 0.5 ? 1 : 2;
+        const half = (face === 2 ? d : w) / 2;
+        const out = (face === 2 ? w : d) / 2 + 0.04;
+        const [x, y, z] = onHouse(gr.range(-half * 0.55, half * 0.55), Math.min(height * 0.72, gr.range(1.3, Math.max(1.6, height * 0.7))), out, face);
+        windows.push({ m: place(x, y, z, faceYaw(face), gr.range(0.45, 0.7), gr.range(0.6, 0.9)), at: gr.range(0, 1) });
+      }
+      // A lamp by the door of some houses, and its pool of light on the ground.
+      if (gr.range(0, 1) < 0.4) {
+        const [x, y, z] = onHouse(w * 0.28, 2.2, d / 2 + 0.3, 0);
+        lamps.push({ m: place(x, y, z, faceYaw(0)), at: gr.range(0, 0.6) });
+        const [gx, , gz] = onHouse(w * 0.2, 0, d / 2 + 1.6, 0);
+        pools.push({ m: new THREE.Matrix4().compose(new THREE.Vector3(gx, heightAt(gx, gz, seed) + 0.06, gz), new THREE.Quaternion().setFromEuler(new THREE.Euler(-Math.PI / 2, 0, 0)), new THREE.Vector3(1, 1, 1)), at: lamps[lamps.length - 1]!.at });
+      }
+    }
+    // The mosque: lamps at its doors and round its court, lit from dusk through the night prayer and again for Fajr.
+    for (let i = 0; i < 8; i++) {
+      const ang = (i / 8) * Math.PI * 2;
+      const x = MOSQUE[0] + Math.cos(ang) * 9, z = MOSQUE[1] - 10 + Math.sin(ang) * 7;
+      lamps.push({ m: place(x, heightAt(x, z, seed) + 2.6, z, 0), at: 0 });
+      pools.push({ m: new THREE.Matrix4().compose(new THREE.Vector3(x, heightAt(x, z, seed) + 0.06, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(-Math.PI / 2, 0, 0)), new THREE.Vector3(1, 1, 1)), at: 0 });
+    }
+    const warm = (k: number) => new THREE.Color(1, 0.7, 0.34).multiplyScalar(k);
+    const lightMesh = (geo: THREE.BufferGeometry, mat: THREE.Material, list: Array<{ m: THREE.Matrix4; at: number }>) => {
+      const mesh = new THREE.InstancedMesh(geo, mat, Math.max(1, list.length));
+      list.forEach((l, i) => mesh.setMatrixAt(i, l.m));
+      mesh.count = list.length;
+      mesh.instanceMatrix.needsUpdate = true;
+      mesh.visible = false;
+      mesh.frustumCulled = false;
+      scene.add(mesh);
+      return mesh;
+    };
+    const windowGeo = new THREE.PlaneGeometry(1, 1);
+    this.glowMat = new THREE.MeshBasicMaterial({ color: warm(2.6), transparent: true, opacity: 0, fog: true, toneMapped: false, side: THREE.DoubleSide });
+    this.glows = lightMesh(windowGeo, this.glowMat, windows);
+    const lampGeo = new THREE.SphereGeometry(0.22, 8, 6);
+    this.lampMat = new THREE.MeshBasicMaterial({ color: warm(4), transparent: true, opacity: 0, fog: true, toneMapped: false });
+    this.lamps = lightMesh(lampGeo, this.lampMat, lamps);
+    // The pool of light: a soft warm disc on the ground, brightest in the middle, added to what lies there.
+    const poolGeo = new THREE.CircleGeometry(4.2, 24);
+    const fall = new Float32Array(poolGeo.attributes.position!.count);
+    for (let i = 0; i < fall.length; i++) {
+      const x = poolGeo.attributes.position!.getX(i), y = poolGeo.attributes.position!.getY(i);
+      fall[i] = Math.max(0, 1 - Math.hypot(x, y) / 4.2) ** 2;
+    }
+    poolGeo.setAttribute("color", new THREE.BufferAttribute(new Float32Array([...fall].flatMap((f) => [f, f * 0.72, f * 0.4])), 3));
+    this.poolMat = new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: true, toneMapped: false });
+    this.pools = lightMesh(poolGeo, this.poolMat, pools);
+    this.lightAt = { windows: windows.map((l) => l.at), lamps: lamps.map((l) => l.at), pools: pools.map((l) => l.at) };
+    this.lightMatrices = { windows: windows.map((l) => l.m), lamps: lamps.map((l) => l.m), pools: pools.map((l) => l.m) };
+    this.disposables.push(windowGeo, this.glowMat, lampGeo, this.lampMat, poolGeo, this.poolMat);
     const lanternGeo = new THREE.SphereGeometry(0.28, 8, 6);
     this.lanternMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 0.66, 0.3).multiplyScalar(4), transparent: true, opacity: 0, fog: true, toneMapped: false });
     this.lanterns = new THREE.InstancedMesh(lanternGeo, this.lanternMat, CARTS);
     this.lanterns.visible = false;
     this.lanterns.frustumCulled = false;
     scene.add(this.lanterns);
-    this.disposables.push(glowGeo, this.glowMat, lanternGeo, this.lanternMat);
+    this.disposables.push(lanternGeo, this.lanternMat);
 
     // ---- After the picture is drawn: corners darkened where things meet (High), and a little glow (Medium and High) ----
     if (preset.occlusion || preset.glow) {
@@ -2047,9 +2129,36 @@ export class ValleyRenderer {
       this.shadowAt = "";
       this.fitShadow(this.pose);
     }
-    // The lights: off by day, coming on through dusk, full at night.
-    this.glows.visible = this.lanterns.visible = this.night > 0.02;
-    this.glowMat.opacity = this.lanternMat.opacity = this.night;
+    // The lights: off by day, coming on through dusk. Most windows are lit in the evening, fewer as the night goes on,
+    // a few late at night, and some again before the dawn prayer; the mosque's lamps burn from dusk to the night
+    // prayer and again for Fajr; the carts' lanterns whenever it is dark.
+    const lit = this.night > 0.02;
+    this.glows.visible = this.lamps.visible = this.pools.visible = this.lanterns.visible = lit;
+    this.glowMat.opacity = this.lampMat.opacity = this.lanternMat.opacity = this.night;
+    this.poolMat.opacity = 0.55 * this.night;
+    const h = hour < 12 ? hour + 24 : hour;
+    const share = !lit ? 0 : h < 21.5 ? 0.85 : h < 23.5 ? 0.6 : h < 26 ? 0.22 : h < 28 ? 0.1 : 0.45;
+    const mosqueLit = !lit ? false : (() => {
+      const t = this.clock!.times;
+      const now = hour;
+      return now >= t.maghrib - 0.3 && now <= t.isha + 1 ? true : now >= t.fajr - 0.6 && now <= t.fajr + 0.6;
+    })();
+    if (Math.abs(share - this.litShare) > 0.01 || mosqueLit !== this.mosqueLit) {
+      this.litShare = share;
+      this.mosqueLit = mosqueLit;
+      const hidden = new THREE.Matrix4().makeScale(0, 0, 0);
+      const mosqueFrom = (list: number[]) => list.length - 8;
+      const apply = (mesh: THREE.InstancedMesh, ats: number[], mats: THREE.Matrix4[], mosqueTail: boolean) => {
+        ats.forEach((at, i) => {
+          const isMosque = mosqueTail && i >= mosqueFrom(ats);
+          mesh.setMatrixAt(i, (isMosque ? mosqueLit : at < share) ? mats[i]! : hidden);
+        });
+        mesh.instanceMatrix.needsUpdate = true;
+      };
+      apply(this.glows, this.lightAt.windows, this.lightMatrices.windows, false);
+      apply(this.lamps, this.lightAt.lamps, this.lightMatrices.lamps, true);
+      apply(this.pools, this.lightAt.pools, this.lightMatrices.pools, true);
+    }
   }
 
   /** The season's drift is shown, the others hidden; on a day of rain the snow gives way to the rain. */
