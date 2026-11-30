@@ -148,6 +148,7 @@ export class AlhambraScene extends RoomScene<AlhambraSceneHost> {
     const ka = paintKeeper(ts);
     for (const [k, p] of Object.entries(ka)) T(`waterkeeper-${k}`, () => p);
     const sageBox = this.layer(m).setPosition(AHR_START.waterkeeper, AHR_WORLD.floor).setScale(0.86);
+    this.registerFigure("voice", sageBox);
     this.put(sageBox, "waterkeeper-body", 0, 2, 0.5, 1);
     const sArm = this.put(sageBox, "waterkeeper-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "waterkeeper-head", 4, -292, 0.5, 0.58);

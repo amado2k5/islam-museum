@@ -310,12 +310,29 @@ function book(ctx: Ctx, x: number, y: number, w: number, h: number, colour: stri
 
 /** The workshop: wall, floor, shelves, the shutter with its small hole, and the arch cut clean through. */
 export const INTERIOR_W = 1760;
-export function interior(scale: number): Painted {
+/**
+ * The painted wall (ChatGPT's workshop of 30 November 2026, AI-made, draft) laid under the puzzle's own pieces: its
+ * open arch is stretched onto the game's arch and its floor line onto the game's floor, so the garden behind and the
+ * shelves, books, stand and chest the rules use stay where they are. The source is 1961 by 802.
+ */
+function paintedWall(ctx: CanvasRenderingContext2D, img: CanvasImageSource & { width: number; height: number }): void {
+  const sx = [0, 1530 / 1961, 1830 / 1961, 1].map((f) => f * img.width);
+  const dx = [0, ARCH.left, ARCH.right, INTERIOR_W];
+  const sy = [0, (715 / 802) * img.height, img.height];
+  const dy = [0, WORLD.floor, WORLD.height];
+  for (let i = 0; i < 3; i++)
+    for (let j = 0; j < 2; j++) ctx.drawImage(img, sx[i]!, sy[j]!, sx[i + 1]! - sx[i]!, sy[j + 1]! - sy[j]!, dx[i]!, dy[j]!, dx[i + 1]! - dx[i]!, dy[j + 1]! - dy[j]!);
+  // The camera-obscura room is kept dim: the light is the beam's.
+  ctx.fillStyle = "rgba(8,14,34,0.38)";
+  ctx.fillRect(0, 0, INTERIOR_W, WORLD.height);
+}
+export function interior(scale: number, wall?: CanvasImageSource & { width: number; height: number }): Painted {
   const w = INTERIOR_W;
   const h = WORLD.height;
   const floor = WORLD.floor;
   const [p, ctx] = sheet(w, h, scale);
   const rng = new Rng("hudhud-room");
+  if (wall) return paintedInterior(p, ctx, wall);
   ctx.fillStyle = linear(ctx, 0, 0, 0, floor, [
     [0, "#0f3d48"],
     [0.55, "#1a6168"],
@@ -617,5 +634,54 @@ export function wallPicture(scale: number, skyP: Painted, townP: Painted): Paint
     [1, "rgba(0,0,0,0)"],
   ]);
   ctx.fillRect(0, 0, w, h);
+  return p;
+}
+
+/** The workshop on the painted wall: only the pieces the rules use are drawn over it, then the arch is cut through. */
+function paintedInterior(p: Painted, ctx: CanvasRenderingContext2D, wall: CanvasImageSource & { width: number; height: number }): Painted {
+  const floor = WORLD.floor;
+  paintedWall(ctx, wall);
+  // The small hole in the shutter the beam comes through (world 62, 270).
+  ctx.fillStyle = "#fff4c8";
+  ctx.beginPath();
+  ctx.arc(62, 270, 4, 0, Math.PI * 2);
+  ctx.fill();
+  // Shelves: every one is a perch (content/workshop.ts ROOM.perches).
+  shelf(ctx, 300, 338, 140);
+  shelf(ctx, 632, 338, 140);
+  shelf(ctx, 850, 238, 140);
+  shelf(ctx, 1180, 238, 140);
+  // The tower of books that stops the beam (grid 5,1: world 700, 270).
+  const colours = ["#8f2f2c", "#2b4fa3", "#2f8f5b", "#b8742f", "#5a2f6b", "#1d6f78"];
+  for (let i = 0, y = 338; i < 6; i++) {
+    const bh = 15 + (i % 3) * 3;
+    y -= bh;
+    book(ctx, 650 + ((i * 7) % 16), y, 92 - ((i * 5) % 18), bh, colours[i]!);
+  }
+  for (let i = 0; i < 4; i++) book(ctx, 860 + i * 15, 238 - 46 - (i % 2) * 6, 13, 46 + (i % 2) * 6, colours[(i + 2) % 6]!);
+  // The reading stand (world 1180 to 1330, top 540) and the cat's chest (world 1000 to 1120, top 568).
+  ctx.fillStyle = PAL.wood;
+  blob(ctx, [[1196, 540], [1314, 540], [1300, 560], [1284, floor], [1266, floor], [1256, 566], [1244, floor], [1226, floor], [1210, 560]]);
+  fillStroke(ctx, PAL.wood, INK, 2.2);
+  ctx.fillStyle = "#a8703c";
+  ctx.fillRect(1180, 536, 150, 10);
+  ctx.strokeRect(1180, 536, 150, 10);
+  ctx.fillStyle = linear(ctx, 0, 568, 0, floor, [[0, "#8a5a2e"], [1, "#4f3018"]]);
+  ctx.fillRect(1000, 572, 120, floor - 572);
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 2;
+  ctx.strokeRect(1000, 572, 120, floor - 572);
+  blob(ctx, [[998, 574], [1004, 560], [1116, 560], [1122, 574]]);
+  fillStroke(ctx, "#b8443c", INK, 2);
+  // The ledge over the arch (a perch at y 150).
+  ctx.fillStyle = "#8a5a2e";
+  ctx.fillRect(1470, ARCH.ledge, 180, 12);
+  ctx.strokeRect(1470, ARCH.ledge, 180, 12);
+  // Cut the arch clean through the wall, as the drawn room does.
+  ctx.save();
+  ctx.globalCompositeOperation = "destination-out";
+  archPath(ctx, 0);
+  ctx.fill();
+  ctx.restore();
   return p;
 }

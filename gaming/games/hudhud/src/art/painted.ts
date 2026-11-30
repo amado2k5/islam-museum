@@ -64,7 +64,7 @@ export function birdFrame(b: BirdNow): string {
 // One 2048 atlas per character, with every pose and four head-and-shoulders pictures, under hudhud/cast/. They take
 // the place of the drawn figures and of the earlier painted explorer once loaded; without them nothing changes.
 /** The characters whose atlases exist in the media. A character is added here when Devin's pack of it lands. */
-export const CAST_READY: ReadonlySet<string> = new Set(["storykeeper-a", "storykeeper-b", "storykeeper-c", "cat", "ibn-al-haytham", "al-jazari", "nasir-al-din-al-tusi", "al-khwarizmi", "al-kindi", "al-idrisi", "al-razi", "karima-al-marwaziyya", "al-jahiz", "ibn-battuta", "apprentice", "messenger", "helper", "girl", "boy", "maker"]);
+export const CAST_READY: ReadonlySet<string> = new Set(["storykeeper-a", "storykeeper-b", "storykeeper-c", "cat", "ibn-al-haytham", "al-jazari", "nasir-al-din-al-tusi", "al-khwarizmi", "al-kindi", "al-idrisi", "al-razi", "karima-al-marwaziyya", "al-jahiz", "ibn-battuta", "apprentice", "messenger", "helper", "girl", "boy", "maker", "archivist", "waterkeeper"]);
 export const castUrl = (id: string, ext: "webp" | "json"): string => paintedUrl(`cast/${id}.${ext}`);
 /** The three explorers, as the first screen offers them: A in teal, B in red, C in green. */
 export const EXPLORERS = [
@@ -88,8 +88,8 @@ export const ROOM_CAST: Record<string, Record<string, string>> = {
   samarkand: { maker: "maker" },
   // The children of the last three rooms take the painted girl and boy (invented townspeople, as they are).
   jahiz: { voice: "al-jahiz", kid: "girl" },
-  coffee: { kid: "boy" },
-  alhambra: { kid: "girl" },
+  coffee: { voice: "archivist", kid: "boy" },
+  alhambra: { voice: "waterkeeper", kid: "girl" },
 };
 /** Every atlas a room may load, by texture key: the explorer, and the room's characters that have come. */
 export function roomAtlases(scene: string, keeper: Keeper): Record<string, { image: string; json: string }> {

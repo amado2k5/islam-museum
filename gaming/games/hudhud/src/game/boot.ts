@@ -29,6 +29,21 @@ export function startRoom<S extends RoomScene<H>, H extends RoomHost>(parent: HT
   // As many pixels as the stage really shows, up to the limit of the chosen effects: never more than it can show.
   const shown = ((parent.clientWidth || WORLD.view.width) * (window.devicePixelRatio || 1)) / WORLD.view.width;
   const ratio = Math.min(Math.max(1, shown), QUALITY[quality].pixelRatio);
+  // Phaser adds listeners when a game starts that it never removes when the game is destroyed: "visibilitychange" on
+  // the page, "contextmenu" and "wheel" on its canvas. So every room opened left them behind (the four-hour soak of
+  // 30 November 2026 counted them growing for ever). Those added to the page or to a canvas while the game starts are
+  // noted here and removed when the room stops.
+  const noted: Array<[EventTarget, string, EventListenerOrEventListenerObject, boolean | EventListenerOptions | undefined]> = [];
+  const proto = EventTarget.prototype;
+  const realAdd = proto.addEventListener;
+  const noting = function (this: EventTarget, type: string, fn: EventListenerOrEventListenerObject | null, o?: boolean | AddEventListenerOptions) {
+    if (fn && (this === document || this instanceof HTMLCanvasElement)) noted.push([this, type, fn, typeof o === "object" ? { capture: o.capture } : o]);
+    return realAdd.call(this, type, fn as EventListenerOrEventListenerObject, o);
+  };
+  proto.addEventListener = noting;
+  const stopNoting = () => {
+    if (proto.addEventListener === noting) proto.addEventListener = realAdd;
+  };
   const game = new Phaser.Game({
     type: Phaser.WEBGL,
     parent,
@@ -44,6 +59,8 @@ export function startRoom<S extends RoomScene<H>, H extends RoomHost>(parent: HT
     fps: { target: 60 },
   });
   game.scene.add(key, Scene, true, { host });
+  // Phaser adds its page listener after READY, when the game starts its loop: noting stops at the first step.
+  game.events.once(Phaser.Core.Events.POST_STEP, stopNoting);
 
   let calls: number | null = null;
   let counting = 0;
@@ -80,6 +97,8 @@ export function startRoom<S extends RoomScene<H>, H extends RoomHost>(parent: HT
       game.canvas?.removeEventListener("webglcontextlost", lost);
       game.canvas?.removeEventListener("webglcontextrestored", restored);
       game.destroy(true);
+      stopNoting();
+      for (const [target, type, fn, o] of noted.splice(0)) target.removeEventListener(type, fn, o);
     },
   };
 }

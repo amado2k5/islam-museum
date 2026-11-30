@@ -104,6 +104,7 @@ export class CoffeeScene extends RoomScene<SortSceneHost> {
     const ka = paintArchivist(ts);
     for (const [key, p] of Object.entries(ka)) T(`archivist-${key}`, () => p);
     const sageBox = this.layer(m).setPosition(CQR_START.archivist, CQR_WORLD.floor).setScale(0.86);
+    this.registerFigure("voice", sageBox);
     this.put(sageBox, "archivist-body", 0, 2, 0.5, 1);
     const sArm = this.put(sageBox, "archivist-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "archivist-head", 4, -292, 0.5, 0.58);
