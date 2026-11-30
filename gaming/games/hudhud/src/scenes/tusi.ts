@@ -162,6 +162,7 @@ export class TusiScene extends RoomScene<TusiSceneHost> {
     const ga = paintCleaner(ts);
     for (const [k, p] of Object.entries(ga)) T(`girl-${k}`, () => p);
     const gBox = this.layer(m).setPosition(TSR_START.girl, TSR_WORLD.floor + 8).setScale(0.74);
+    this.registerFigure("girl", gBox);
     this.put(gBox, "girl-leg", -14, -68, 0.5, 0);
     this.put(gBox, "girl-leg", 14, -68, 0.5, 0);
     this.put(gBox, "girl-body", 0, -180, 0.5, 0);
