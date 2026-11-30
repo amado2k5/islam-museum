@@ -77,7 +77,8 @@ The root the paragraph below names, income that grows with households while no c
 | idle, tax-only, one building only (seven kinds), random | 0% each | 460 to 837 | | | | |
 
 - **Four ways to win, no rule broken, no cheap trick.** Every real strategy wins at least one campaign in three.
-- **Open finding, the main one: a trading city cannot lose this chapter.** The merchant wins all 1,000 campaigns and still ends with about 1,500 coins. The chapter is a decision for three kinds of player and a formality for the fourth.
+- **Update, 30 November 2026:** the merchant now wins 49.8% of 1,000 campaigns and ends with 607 coins on average; scholar 74.0%, balanced 41.5%, irrigator 23.8%. The finding below is history.
+- **Earlier finding (before 30 November): a trading city could not lose this chapter.** The merchant wins all 1,000 campaigns and still ends with about 1,500 coins. The chapter is a decision for three kinds of player and a formality for the fourth.
 - **What was tried.** Four sweeps in the lab. Raising the price of an endowment (to 30, 36 and 44 seasons of upkeep) or the number asked for (5, 6) took the other three strategies below one win in five long before it troubled the merchant. A shorter chapter (12 to 16 seasons) left only the merchant and the balanced player able to win. A start without a ready market or workshop did not change the merchant's result. A levy on every household, paid to the capital each season, left the merchant as the only possible winner, and was taken out again.
 - **Where the root is.** Tax and trade grow with the number of households and nothing that costs money grows with them, so a large district is rich whatever it does (a player who never acts ends this chapter with 1,264 coins). Chapter 2's "money piles up" is the same fact. Endowments give wealth something to become, but at any price the rest can afford they do not use it up. The repair belongs in the core economy, across all three chapters, and should follow a person's play, not precede it.
 
@@ -95,7 +96,8 @@ The root the paragraph below names, income that grows with households while no c
 
 - **All four strategies win at least one campaign in five, and none wins nine in ten.** This is the first scenario that meets the GDD's "at least three feasible winning strategies". No rule broke, every campaign ended, no probe won.
 - **How the numbers were chosen.** The first draft was far too easy (one strategy won 99%, and random play won twice in 300). Two sweeps of start and goal in the lab (length, intake, a starting bath, the learning and welfare goals; 60 seeds a cell) found the point above. The scripted players are the same ones as chapter 1's and were not changed to suit it.
-- **Open finding: money piles up.** The merchant ends with 699 coins on average, more than six times what it started with, and nothing to spend it on. Chapter 3's endowments were made to be that sink and are only partly one (see above).
+- **Update, 30 November 2026:** with half of a treasury above 200 sent to the capital, the merchant ends with 441 coins on average and the lab reports no finding (merchant 77.8%, balanced 71.5%, scholar 32.7%, irrigator 24.0%).
+- **Earlier finding: money piled up.** The merchant ended with 699 coins on average, more than six times what it started with, and nothing to spend it on. Chapter 3's endowments were made to be that sink and are only partly one (see above).
 - **Answered, 28 November 2026: the remittance.** Each season a district sends a fifth of whatever it holds above 200 coins on to the capital (`remittance` in `src/rules.ts`; the ledger shows it). The lab result before and after, over 1,000 campaigns per chapter, gives average coins at the end, with every win rate unchanged:
 
   | Chapter | merchant | balanced | idle |

@@ -19,6 +19,7 @@ open a new block on top with the new version and today's date.
 
 ### Changed
 - **The Golden Age is fairer to more ways of playing.** Chapter 1's welfare goal is now 60 (it was 62), so a steward who builds canals or schools first can win as well as one who trades or balances: the simulation lab now finds four viable strategies in every chapter and no cheap way to win. A full treasury also sends half (was a fifth) of what it holds above 200 coins to the capital, so a trading city no longer piles up coins it cannot use.
+- The Golden Age's state page now records the lab as it stands on 30 November 2026: chapter 3's merchant wins about half its campaigns, not all of them, and money no longer piles up in chapter 2. The older findings are kept, marked as history.
 
 ### Added
 - **Hudhud's walkthroughs now open the new films.** The walkthrough links, in the game and on the games page, point to the new films: English youtu.be/_-NxBchrjfA and Arabic youtu.be/Yi7-P6x9CXI, in place of the earlier ones. The game changes at the founder's next games deploy, the games page at the next site deploy.
