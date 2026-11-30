@@ -1,6 +1,8 @@
 // The shared content pack of the museum's small daily games (Five Questions, Kalima, The Thread of Time, The Lantern).
 // It is built from the museum's own records by packages/daily/tools/build-pack.ts and pinned in git (packages/daily/
 // data/), so a day's puzzle does not change when the museum's data does. Nothing here is fetched at run time.
+import { museumBase } from "../../platform/src/host";
+
 export const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"] as const;
 export type Lang = (typeof LANGS)[number];
 export const RTL: readonly Lang[] = ["ar", "ur"];
@@ -28,5 +30,5 @@ export interface WordFile {
 /** Per language: a record id's name and, when the record has one in this language, its first sentence. */
 export type PackLabels = Record<string, [string] | [string, string]>;
 
-/** The museum page of a record. */
-export const recordUrl = (lang: Lang, id: string): string => `https://islam.museum/${lang}/${id}/`;
+/** The museum page of a record, on the museum that belongs to this games host (../../platform/src/host.ts). */
+export const recordUrl = (lang: Lang, id: string): string => `${museumBase()}/${lang}/${id}/`;

@@ -22,6 +22,7 @@ import { installKeymap, type Action } from "@im/platform/keymap";
 import { keymapPanel } from "@im/platform/keymap-panel";
 import { TEXT_SIZES, applyTextSize, readTextSize, type TextSize } from "./text-size";
 import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
+import { museumBase, resolveLang } from "@im/platform/host";
 /** The game's emblem, made once and moved with the header when it is drawn again. */
 let emblemNode: HTMLImageElement | null = null;
 const gameEmblem = (): HTMLImageElement => {
@@ -45,7 +46,7 @@ const TINTS: Record<Tint, [number, number, number]> = { water: [0.08, 0.6, 0.72]
 const query = new URLSearchParams(location.search);
 // Asked to measure itself, the page counts its frames, memory and live resources from here on (kernel/counters.ts).
 const counters = query.has("counters") ? installCounters(window as never) : null;
-const lang: Lang = (LANGS as readonly string[]).includes(query.get("lang") ?? "") ? (query.get("lang") as Lang) : "en";
+const lang: Lang = resolveLang(LANGS) as Lang;
 applyTextSize(readTextSize(), false);
 // The chapter in hand. A saved game brings its own; `?scenario=` starts a new game in the one named.
 const today = (): string => query.get("date") ?? new Date().toISOString().slice(0, 10);
@@ -142,7 +143,7 @@ async function main(): Promise<void> {
   const planButton = el("button", { type: "button", id: "btn-plan", ariaPressed: "false", title: t("plan"), ariaLabel: t("plan"), onclick: () => togglePlan() }, icon("plan"), el("span", { textContent: t("plan") }));
   const helpButton = el("button", { type: "button", id: "btn-help", title: t("help"), ariaLabel: t("help"), onclick: () => showHelp() }, icon("help"), el("span", { textContent: t("help") }));
   const menu = el("div", { class: "menu" }, planButton, helpButton);
-  if (MUSIC_AVAILABLE) menu.prepend(musicControl(music, await loadMusicStrings(lang), `https://islam.museum/${lang}/backstage/`));
+  if (MUSIC_AVAILABLE) menu.prepend(musicControl(music, await loadMusicStrings(lang), `${museumBase()}/${lang}/backstage/`));
   bar.append(barMain, menu);
   const side = el("aside", { class: "side", id: "side" });
   const tools = el("nav", { class: "tools", id: "tools", ariaLabel: t("tools_label") });
@@ -163,7 +164,7 @@ async function main(): Promise<void> {
   const museumLink = (id: string | undefined): HTMLElement | null => {
     const record = id ? (links.records as Record<string, { label: Record<string, string> }>)[id] : undefined;
     if (!id || !record) return null;
-    return el("span", { class: "museum" }, `${t("museum_in")} `, el("a", { href: `https://islam.museum/${lang}/${id}/`, target: "_blank", rel: "noopener", title: t("museum_note"), textContent: record.label[lang] ?? record.label.en ?? id }));
+    return el("span", { class: "museum" }, `${t("museum_in")} `, el("a", { href: `${museumBase()}/${lang}/${id}/`, target: "_blank", rel: "noopener", title: t("museum_note"), textContent: record.label[lang] ?? record.label.en ?? id }));
   };
 
   /** Replaces a region's content and puts keyboard focus back on the control it was on. */
@@ -349,7 +350,7 @@ async function main(): Promise<void> {
       if (!record?.summary) return null;
       const told = el("p", { textContent: record.summary[lang] ?? record.summary.en ?? "" });
       told.dir = "auto";
-      return el("div", { class: "history" }, el("a", { href: `https://islam.museum/${lang}/${id}/`, target: "_blank", rel: "noopener", textContent: record.label[lang] ?? record.label.en ?? id }), told);
+      return el("div", { class: "history" }, el("a", { href: `${museumBase()}/${lang}/${id}/`, target: "_blank", rel: "noopener", textContent: record.label[lang] ?? record.label.en ?? id }), told);
     });
     const parts: Array<HTMLElement | null> = [
       el("p", { class: "kicker", textContent: CHAPTERS.some((c) => c.id === scenario.id) ? t("chapter", { n: CHAPTERS.findIndex((c) => c.id === scenario.id) + 1 }) : t(`mode_${scenarioKind(scenario.id)}`) }),

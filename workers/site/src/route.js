@@ -172,6 +172,19 @@ export function rewriteHost(location, rewrites) {
   return url.toString();
 }
 
+// Rewrites every absolute address in a text (an HTML body, a Content-Security-Policy value) whose host is
+// listed, the same pairs as rewriteHost. Only addresses are touched: a listed host is replaced when it follows
+// "://" (a scheme), so a bare mention of the host in prose is left alone. An environment with no rewrites
+// (production) gets the text back unchanged. This is what lets one build serve both environments: the games
+// page names the production games host (games.islam.museum) for its emblems, title fonts and Play links, and
+// the UAT Worker serves that page with the UAT games host (uat-games.islam.museum) in their place.
+export function rewriteBodyHosts(text, rewrites) {
+  if (!rewrites?.size || !text) return text;
+  let out = text;
+  for (const [from, to] of rewrites) out = out.split(`://${from}`).join(`://${to}`);
+  return out;
+}
+
 // A non-production environment must never be indexed: ROBOTS="disallow" in the wrangler
 // environment makes the Worker answer /robots.txt with a blanket Disallow and add an
 // X-Robots-Tag to every response. Production leaves ROBOTS unset and serves the site's own robots.txt.

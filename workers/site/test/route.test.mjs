@@ -147,6 +147,27 @@ test("host rewrites translate only the listed production hosts in absolute Locat
   assert.equal(robotsDisallowed({ ROBOTS: "allow" }), false);
 });
 
+test("body rewrites translate the listed hosts in addresses, and only in addresses", async () => {
+  const { parseHostRewrites, rewriteBodyHosts } = await import("../src/route.js");
+  const map = parseHostRewrites("api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum");
+  // The games page's Play link, emblem and title font all name the production games host.
+  const body = `<a href="https://games.islam.museum/granada/?lang=en">Play</a><style>@font-face { src: url("https://games.islam.museum/media/models/fonts/granada-latin.woff2"); }</style><p>The games live at games.islam.museum for everyone.</p>`;
+  const out = rewriteBodyHosts(body, map);
+  assert.ok(out.includes(`href="https://uat-games.islam.museum/granada/?lang=en"`));
+  assert.ok(out.includes(`url("https://uat-games.islam.museum/media/models/fonts/granada-latin.woff2")`));
+  // A bare mention of the host in prose is not an address and is left alone.
+  assert.ok(out.includes("The games live at games.islam.museum for everyone."));
+  // The Content-Security-Policy value is rewritten the same way.
+  const csp = "default-src 'self'; img-src 'self' https://games.islam.museum https://upload.wikimedia.org; font-src 'self' https://games.islam.museum";
+  const cspOut = rewriteBodyHosts(csp, map);
+  assert.ok(cspOut.includes("img-src 'self' https://uat-games.islam.museum https://upload.wikimedia.org"));
+  assert.ok(cspOut.includes("font-src 'self' https://uat-games.islam.museum"));
+  // No rewrites configured (production): the text comes back byte for byte.
+  assert.equal(rewriteBodyHosts(body, new Map()), body);
+  assert.equal(rewriteBodyHosts(body, parseHostRewrites(undefined)), body);
+  assert.equal(rewriteBodyHosts("", map), "");
+});
+
 test("a missing page gets the not-found page in its URL's language; other paths get the Arabic root page", () => {
   assert.equal(notFoundKey("/en/no-such-page/"), "en/404/index.html");
   assert.equal(notFoundKey("/ur/person/nobody/"), "ur/404/index.html");

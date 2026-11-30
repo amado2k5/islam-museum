@@ -3,6 +3,7 @@
 // and fetch the game only when it may play. A game passes its own strings and its own import, so that a bundler
 // sees them where they are.
 import { gate } from "./gate";
+import { museumBase, resolveLang } from "./host";
 import { openBackup, type Backup } from "./save/backup";
 import { openStore } from "./save/idb";
 import type { Needs, Reason } from "./preflight";
@@ -45,8 +46,7 @@ async function backedUp(game: string): Promise<Backup | null> {
 }
 
 export function behindTheGate(o: Behind): void {
-  const asked = new URLSearchParams(location.search).get("lang") ?? "";
-  const lang = LANGS.includes(asked) ? asked : "en";
+  const lang = resolveLang(LANGS);
   const root = document.createElement("div");
   o.app.before(root);
   const was = { lang: document.documentElement.lang, dir: document.documentElement.dir };
@@ -54,7 +54,7 @@ export function behindTheGate(o: Behind): void {
     root,
     lang,
     needs: o.needs,
-    museum: `https://islam.museum/${lang}/`,
+    museum: `${museumBase()}/${lang}/`,
     about: () => o.about(lang),
     refused: (reasons) => {
       o.app.style.display = "none";
