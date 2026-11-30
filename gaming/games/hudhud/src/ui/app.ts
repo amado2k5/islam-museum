@@ -1,7 +1,7 @@
 // Hudhud's page. The picture is a canvas; everything a player reads or presses is ordinary page built here: the
 // words of a conversation, the settings, the pause, the results and a list that says the whole scene in words and
 // lets it be played without the picture. The rules are in sim/ and are only called from here.
-import { PAINTED_ON, UI_ART, journeySky, paintedImage } from "../art/painted";
+import { FRAME_ART, PAINTED_ON, UI_ART, journeySky, paintedImage } from "../art/painted";
 import { loadMusicStrings, musicControl } from "@im/audio/control";
 import { MUSIC_AVAILABLE, MUSIC_BASE, MusicPlayer } from "@im/audio/player";
 import { Cues, type Cue } from "../audio/cues";
@@ -1690,6 +1690,16 @@ async function main(): Promise<void> {
       open: worlds.filter((w) => atlas.subjects.some((x) => x.world === w.id && BUILT[x.id] !== undefined)).map((w) => w.order),
     };
   };
+  /** A painted picture of the journey's frame, for the eye only (the words beside it say the same): it is shown once it
+   * has loaded and removed if it does not come, so that a page without the media keeps no empty box. */
+  function framePicture(src: string, cls: string): HTMLElement | null {
+    if (!PAINTED_ON) return null;
+    const img = el("img", { src, alt: "", className: `frame-art ${cls}`, decoding: "async", loading: "lazy" });
+    img.hidden = true;
+    img.onload = () => (img.hidden = false);
+    img.onerror = () => img.remove();
+    return img;
+  }
   function drawHub(): void {
     drawChoices();
     const quests = slot().quests;
@@ -1741,6 +1751,8 @@ async function main(): Promise<void> {
       el("p", { class: "progress", textContent: t("hub_progress", { n: num(home), total: num(atlas.subjects.length) }) }),
       // The journey comes first, where a player sees it without scrolling: the book and the worlds are for choosing freely.
       journeyBox,
+      // The Atlas's hall, painted: dark until the journey is done, then restored, with the end of Chapter 1 beside it.
+      ...[framePicture(FRAME_ART.hall(ended), "hall-art"), ended ? framePicture(FRAME_ART.end(), "hall-art") : null].filter((x): x is HTMLElement => x !== null),
       bookFigure,
       choose,
       el("p", { class: "small", textContent: t("cover_more") }),
