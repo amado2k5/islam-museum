@@ -21,7 +21,7 @@ import { Rng } from "@im/kernel/prng";
 import { hudhud as paintHudhud, keeper as paintKeeper, portrait } from "../art/cast";
 import { DOOR_ART, doorArt } from "../art/corridor";
 import { glow, type Painted } from "../art/kit";
-import { BIRD_FEET, PAINTED_ON, ROOM_ART, birdFrame, fitProp, keeperFrame, roomFiles } from "../art/painted";
+import { BIRD_FEET, PAINTED_ON, ROOM_ART, birdFrame, castKeeperFrame, fitProp, keeperFrame, roomAtlases, roomFiles } from "../art/painted";
 import * as props from "../art/props";
 import type { Cue } from "../audio/cues";
 import type { Mood } from "../narrative/dialogue";
@@ -119,6 +119,19 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
   protected painted = { bird: false, keeper: false, backdrop: false, doors: false, props: [] as string[], faces: [] as string[] };
   private birdPaint: Img | null = null;
   private keeperPaint: Img | null = null;
+  /** The room's own figures, by the speaker they talk as, for the painted cast to take their place once loaded. */
+  private figures: Record<string, { box: Box; rest: string; paint: Img | null; byWidth: boolean }> = {};
+  /** A room names the box of each of its figures (its scholar, its cat), and the frame it rests in. */
+  protected registerFigure(speaker: string, box: Box, rest = "idle", byWidth = false): void {
+    this.figures[speaker] = { box, rest, paint: null, byWidth };
+  }
+  /** The explorer is drawn from the painted cast's atlas (every pose), not the earlier three pictures. */
+  private keeperCast = false;
+  /** A cast frame stands on its own feet line, measured into the atlas (its pivot). */
+  private castOrigin(img: Img): void {
+    const pivot = (img.frame.customData as { pivot?: { x: number; y: number } } | undefined)?.pivot;
+    if (pivot) img.setOrigin(pivot.x, pivot.y);
+  }
   /** Seconds left of the peck the bird shows after touching something. */
   private peckT = 0;
   private loaded = new Set<string>();
@@ -338,6 +351,12 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     if (!PAINTED_ON) return;
     const files = roomFiles(this.sys.settings.key, look.keeper);
     for (const [key, url] of Object.entries(files)) if (!this.textures.exists(key)) this.load.image(key, url);
+    // The painted cast: one atlas per character (the explorer, and the room's own characters that have come).
+    for (const [key, a] of Object.entries(roomAtlases(this.sys.settings.key, look.keeper))) {
+      if (this.textures.exists(key)) this.textures.remove(key);
+      this.load.atlas(key, a.image, a.json);
+      files[key] = a.image;
+    }
     this.load.on(Phaser.Loader.Events.FILE_COMPLETE, (key: string) => this.loaded.add(key));
     this.load.once(Phaser.Loader.Events.COMPLETE, () => {
       if (!this.gone) this.applyPainted(files);
@@ -357,17 +376,55 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
       for (const part of [b.tail, b.body, b.wing, b.wingOpen, b.head, b.crest, b.legs]) part.setAlpha(0);
       this.painted.bird = true;
     }
-    // The explorer: one picture in place of the drawn parts.
-    if (all("pa:keeper:")) {
+    // The explorer: the painted cast's own atlas where it has come (every pose, on its feet line), or else the earlier
+    // painted picture, in place of the drawn parts.
+    if (have("pa:cast:keeper")) {
+      const c = this.child;
+      // The cast figure is 250 px tall in its frame; the explorer stands about 290 px in the room, about twice the bird (founder, 29 November 2026).
+      this.keeperPaint = this.add.image(0, -4, "pa:cast:keeper", "idle").setScale(290 / 250);
+      this.castOrigin(this.keeperPaint);
+      this.keeperCast = true;
+      c.box.add(this.keeperPaint);
+      for (const part of c.box.list as Img[]) if (part !== this.keeperPaint) part.setAlpha(0);
+      this.painted.keeper = true;
+    } else if (all("pa:keeper:")) {
       const c = this.child;
       this.keeperPaint = this.add.image(0, -4, "pa:keeper:stand").setOrigin(0.5, 0.985).setScale(262 / 512);
       c.box.add(this.keeperPaint);
       for (const part of c.box.list as Img[]) if (part !== this.keeperPaint) part.setAlpha(0);
       this.painted.keeper = true;
     }
-    // Faces for the talk: the bird's head, the explorer's, and the room's figure seen from behind.
+    // The room's figures: each character whose painted atlas has come stands in place of the drawn cut-out, as tall as
+    // the drawn one stood, on its own feet line.
+    for (const [speaker, f] of Object.entries(this.figures)) {
+      const key = `pa:cast:${speaker}`;
+      if (!have(key) || !this.textures.get(key).has(f.rest)) continue;
+      const drawn = f.box.getBounds();
+      const img = this.add.image(0, 0, key, f.rest);
+      this.castOrigin(img);
+      const pivot = (img.frame.customData as { pivot?: { y: number } } | undefined)?.pivot?.y ?? 0.94;
+      // A standing figure fills its frame from near the top to its feet line, and is sized by height; one lying down
+      // (the cat asleep) is low and wide, and is sized by width.
+      const k = f.byWidth ? drawn.width / Math.max(0.01, f.box.scaleX) / (img.frame.width * 0.8) : drawn.height / Math.max(0.01, f.box.scaleY) / (img.frame.height * (pivot - 0.08));
+      img.setScale(Math.max(0.2, k));
+      for (const part of f.box.list as Img[]) part.setAlpha(0);
+      f.box.add(img);
+      f.paint = img;
+    }
+    // Faces for the talk: the bird's head, the explorer's, and the room's figure seen from behind; and where the painted
+    // cast has come, each character's own head-and-shoulders picture, cut from its atlas.
     const faces: Record<string, string> = {};
     for (const [key, url] of Object.entries(files)) if (key.startsWith("pa:face:") && have(key)) faces[key.slice(8)] = url;
+    for (const key of Object.keys(files)) {
+      if (!key.startsWith("pa:cast:") || !have(key)) continue;
+      const speaker = key.slice(8);
+      const bust = this.textures.get(key).has("bust-smiling") ? "bust-smiling" : "bust-neutral";
+      if (!this.textures.get(key).has(bust)) continue;
+      const url = this.textures.getBase64(key, bust);
+      if (url) faces[speaker] = url;
+      // The explorer speaks in the talk as the child.
+      if (url && speaker === "keeper") faces.child = url;
+    }
     if (Object.keys(faces).length) {
       this.paintedFaces = faces;
       this.painted.faces = Object.keys(faces);
@@ -629,7 +686,18 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     c.head.y = -212 + (c.body.y + 180);
     c.head.setAngle(Math.max(-14, Math.min(4, (mv.y - 30 - (floor - 170)) / 26)) + (speaking?.who === "keeper" ? Math.sin(t * 8) * 3 : 0));
     this.blink(c, c.head, "keeper-head", "keeper-headBlink", dt);
-    if (this.keeperPaint) this.keeperPaint.setTexture(`pa:keeper:${keeperFrame(walking, c.walk, calm)}`);
+    // A painted figure talks while it is the one speaking, and rests otherwise.
+    for (const [speaker, f] of Object.entries(this.figures)) {
+      if (!f.paint) continue;
+      const talking = !calm && this.host.speaking()?.who === speaker && f.paint.texture.has("talk-a");
+      f.paint.setFrame(talking ? (Math.floor(this.time.now / 200) % 2 === 0 ? "talk-a" : "talk-b") : f.rest);
+      this.castOrigin(f.paint);
+    }
+    if (this.keeperPaint && this.keeperCast) {
+      const speakingNow = this.host.speaking?.()?.who;
+      this.keeperPaint.setFrame(castKeeperFrame(walking, c.walk, calm, speakingNow === "child" || speakingNow === "keeper", this.time.now / 1000));
+      this.castOrigin(this.keeperPaint);
+    } else if (this.keeperPaint) this.keeperPaint.setTexture(`pa:keeper:${keeperFrame(walking, c.walk, calm)}`);
   }
 
   // ------------------------------------------------------------------------------------------ measuring, leaving
@@ -659,6 +727,8 @@ export abstract class RoomScene<H extends RoomHost = RoomHost> extends Phaser.Sc
     this.loaded.clear();
     this.birdPaint = null;
     this.keeperPaint = null;
+    this.keeperCast = false;
+    this.figures = {};
     this.painted = { bird: false, keeper: false, backdrop: false, doors: false, props: [], faces: [] };
     this.paintedFaces = null;
     this.input.removeAllListeners();

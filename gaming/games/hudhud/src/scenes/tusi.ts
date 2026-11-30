@@ -155,6 +155,7 @@ export class TusiScene extends RoomScene<TusiSceneHost> {
     const sArm = this.put(sageBox, "tusi-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "tusi-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("tusi", sageBox);
     urls.tusi = portrait(1, { back: ta.body, head: ta.head }, "#2b4fa3").canvas.toDataURL("image/png");
 
     // The girl who cleans the instruments, an invented person, by the table.

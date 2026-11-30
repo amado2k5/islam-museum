@@ -189,6 +189,7 @@ export class WorkshopScene extends RoomScene<SceneHost> {
     const sArm = this.put(sageBox, "sage-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "sage-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("scholar", sageBox);
     urls.scholar = portrait(1, { back: sa.body, head: sa.head }, "#f2b94b").canvas.toDataURL("image/png");
 
     const ca = paintCat(ts);
@@ -198,6 +199,7 @@ export class WorkshopScene extends RoomScene<SceneHost> {
     this.put(catBox, "cat-body", 0, 0, 0.5, 1);
     const cHead = this.put(catBox, "cat-headSleep", 34, -40);
     this.puss = { box: catBox, head: cHead, tail: cTail, hop: 0 };
+    this.registerFigure("cat", catBox, "sleep", true);
     urls.cat = portrait(1, { head: ca.head }, "#e3c08a").canvas.toDataURL("image/png");
 
     this.buildKeeper(m, look, urls);

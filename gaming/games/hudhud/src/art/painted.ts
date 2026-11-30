@@ -60,6 +60,66 @@ export function birdFrame(b: BirdNow): string {
   return b.crest ? "crest-raised" : "crest-down";
 }
 
+// ---- The painted cast (ChatGPT's storybook sets of 29 November 2026, packed by gaming/art/hudhud/cast.py) ---------
+// One 2048 atlas per character, with every pose and four head-and-shoulders pictures, under hudhud/cast/. They take
+// the place of the drawn figures and of the earlier painted explorer once loaded; without them nothing changes.
+/** The characters whose atlases exist in the media. A character is added here when Devin's pack of it lands. */
+export const CAST_READY: ReadonlySet<string> = new Set(["storykeeper-a", "storykeeper-b", "storykeeper-c", "cat", "ibn-al-haytham", "al-jazari", "nasir-al-din-al-tusi", "al-khwarizmi", "al-kindi", "al-idrisi", "al-razi", "karima-al-marwaziyya", "al-jahiz", "ibn-battuta"]);
+export const castUrl = (id: string, ext: "webp" | "json"): string => paintedUrl(`cast/${id}.${ext}`);
+/** The three explorers, as the first screen offers them: A in teal, B in red, C in green. */
+export const EXPLORERS = [
+  { id: "storykeeper-a", outfit: 0, kind: 0 },
+  { id: "storykeeper-b", outfit: 1, kind: 1 },
+  { id: "storykeeper-c", outfit: 2, kind: 1 },
+] as const;
+/** The explorer a saved look plays as: by its outfit, which is the explorer the first screen chose. */
+export const explorerOf = (k: Keeper): string => EXPLORERS[((k.outfit % 3) + 3) % 3]!.id;
+/** In each room, the speakers whose painted character has come, by the character's id. */
+export const ROOM_CAST: Record<string, Record<string, string>> = {
+  workshop: { scholar: "ibn-al-haytham", cat: "cat" },
+  jazari: { jazari: "al-jazari" },
+  tusi: { tusi: "nasir-al-din-al-tusi" },
+  khwarizmi: { khwarizmi: "al-khwarizmi" },
+  kindi: { kindi: "al-kindi" },
+  idrisi: { idrisi: "al-idrisi" },
+  razi: { razi: "al-razi" },
+  karima: { karima: "karima-al-marwaziyya" },
+  jahiz: { voice: "al-jahiz" },
+  battuta: { ibn: "ibn-battuta" },
+};
+/** Every atlas a room may load, by texture key: the explorer, and the room's characters that have come. */
+export function roomAtlases(scene: string, keeper: Keeper): Record<string, { image: string; json: string }> {
+  const out: Record<string, { image: string; json: string }> = {};
+  const atlas = (id: string) => ({ image: castUrl(id, "webp"), json: castUrl(id, "json") });
+  const me = explorerOf(keeper);
+  if (CAST_READY.has(me)) out["pa:cast:keeper"] = atlas(me);
+  for (const [speaker, id] of Object.entries(ROOM_CAST[scene] ?? {})) if (CAST_READY.has(id)) out[`pa:cast:${speaker}`] = atlas(id);
+  return out;
+}
+/** One frame of a character's atlas as a picture for the page (the first screen's choice), or null without it. */
+export async function castFrameUrl(id: string, frame: string): Promise<string | null> {
+  if (!PAINTED_ON || !CAST_READY.has(id) || typeof fetch !== "function") return null;
+  try {
+    const map = (await (await fetch(castUrl(id, "json"))).json()) as { frames: Record<string, { frame: { x: number; y: number; w: number; h: number } }> };
+    const f = map.frames[frame]?.frame;
+    const img = await paintedImage(castUrl(id, "webp"));
+    if (!f || !img) return null;
+    const canvas = document.createElement("canvas");
+    canvas.width = f.w;
+    canvas.height = f.h;
+    canvas.getContext("2d")!.drawImage(img, f.x, f.y, f.w, f.h, 0, 0, f.w, f.h);
+    return canvas.toDataURL("image/webp", 0.9);
+  } catch {
+    return null;
+  }
+}
+/** The explorer's painted frame now: standing, a four-step walk, or talking; held still where movement is kept still. */
+export function castKeeperFrame(walking: boolean, walk: number, calm: boolean, talking: boolean, t: number): string {
+  if (walking && !calm) return `walk-${1 + (Math.floor(((walk % (Math.PI * 2)) + Math.PI * 2) / (Math.PI / 2)) % 4)}`;
+  if (talking && !calm) return Math.floor(t * 5) % 2 === 0 ? "talk-a" : "talk-b";
+  return "idle";
+}
+
 /** The explorer's four painted looks: a girl (c) and three boys, by the outfit chosen (teal, red, green). */
 export function keeperLook(k: Keeper): "a" | "b" | "c" | "d" {
   if (k.kind === 1) return "c";

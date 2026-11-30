@@ -114,6 +114,7 @@ export class JahizScene extends RoomScene<SortSceneHost> {
     const sArm = this.put(sageBox, "jahiz-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "jahiz-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("voice", sageBox);
     urls.voice = portrait(1, { back: ja.body, head: ja.head }, "#2f4a7a").canvas.toDataURL("image/png");
 
     // The girl who carries the cards, an invented person, between the window and al-Jahiz.

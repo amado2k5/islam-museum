@@ -158,6 +158,7 @@ export class KindiScene extends RoomScene<KindiSceneHost> {
     const sArm = this.put(sageBox, "kindi-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "kindi-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("kindi", sageBox);
     urls.kindi = portrait(1, { back: ka.body, head: ka.head }, "#3d3a7a").canvas.toDataURL("image/png");
 
     // The young messenger, an invented person, by the door.
