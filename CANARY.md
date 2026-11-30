@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Hudhud: the painted cast in every room.** The explorer you choose (three painted storykeepers, now taller than the hoopoe), the cat and all ten scholars (Ibn al-Haytham, al-Jazari, al-Tusi, al-Khwarizmi, al-Kindi, al-Idrisi, al-Razi, Karima al-Marwaziyya, al-Jahiz, Ibn Battuta) now appear as the new storybook paintings, talking with their own mouth frames and shown by their painted portraits. Settings lets you change the explorer. The scholars are dramatised imaginings, never likenesses.
 - **Granada draws compatible static town surfaces together within each distance cell.** Geometry, per-house tints, shadows and distance switching are retained; transparent surfaces and building lots remain independent. The performance baseline stays unchanged.
 - **Granada checks now verify real renderer measurements and loaded UI art.** The gap tracker opens conditional market panels and records visibility; the performance guard requires every preset/size pair, compares the latest report, and reports changes over 15% without altering the baseline.
 - **The nine-game fit report now records every tested screen and menu.** A repeat run covered 72 window/full-screen cases at four desktop sizes plus 36 menu snapshots, with no clipped controls or text detected.
@@ -108,6 +109,7 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - **Tranco, 28 November 2026: #538,538.** The museum’s daily Tranco reading climbs 20,732 places in a day, from #559,270 on the list of 27 November to #538,538 on the list dated 28 November 2026 (list PY4VJ), read from the published full list of 4,315,077 domains before the API carried it. Forty-eight days after opening, the museum stands 4,071,429 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 27 November reading (#559,270, list 947L2) is recorded alongside it. The ranking log in `docs/status.md`, the evidence in `site/src/data/traffic.json` and the traffic page carry the new figures.
+- **Tranco, 29 November 2026: #520,227.** The museum’s daily Tranco reading climbs 18,311 places in a day, from #538,538 on the list of 28 November to #520,227 on the list dated 29 November 2026 (list 648JX), read from the published full list of 4,315,705 domains before the API carried it. Forty-nine days after opening, the museum stands 4,089,740 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The ranking log in `docs/status.md`, the evidence in `site/src/data/traffic.json` and the traffic page carry the new figures.
 
 ## v2.33.0 — 2026-11-28
 ### Performance
