@@ -93,6 +93,11 @@ FIGURES = [
     ("role-worshipper-man-b", "pray", "sage", "undyed", 2, "bare", 1.02, "broad", "robe", ()),
     ("role-worshipper-woman", "pray", "rust", "undyed", 1, "cloth", 0.95, "slim", "robe", ()),
     ("role-worshipper-boy", "pray", "saffron", "undyed", 0, "bare", 0.56, "slim", "tunic", ()),
+    # The palace's nobles of people/granada's turnarounds (Devin, 30 November 2026): turban and
+    # gold-bordered robe for the man, veil and dark gown for the woman. The sheets give standing
+    # and walking only, so they keep the townspeople's sway loop in the court.
+    ("role-nobleman", "sway", "white", "madder", 0, "cloth", 1.0, "average", "robe", ()),
+    ("role-noblewoman", "sway", "indigo", "madder", 1, "cloth", 0.95, "slim", "robe", ()),
 ]
 
 # The rig: (name, head xyz, tail xyz, parent). Root at the hips, the figure faces -Y, about 1.7 m tall.
