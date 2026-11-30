@@ -257,7 +257,8 @@ async function main(): Promise<void> {
     if (url) return h("span", { class: cls, "aria-hidden": "true", style: `background-image: url("${url}")` });
     if (MODELS_AVAILABLE && NS_ART.has(path) && !artAsked.has(path)) {
       artAsked.add(path);
-      const src = modelUrl(`granada/ns-ui/${path}${path.startsWith("catalogue/") ? ART_FILE.catalogue : path.startsWith("ui/crest/") ? ART_FILE.crest : ART_FILE.icon}`);
+      // The chain, field and event pictures carry their size in their own names.
+      const src = modelUrl(`granada/ns-ui/${path}${/^(chains|fields|events)\//.test(path) ? ".webp" : path.startsWith("catalogue/") ? ART_FILE.catalogue : path.startsWith("ui/crest/") ? ART_FILE.crest : ART_FILE.icon}`);
       const img = new Image();
       img.onload = () => {
         artLoaded.set(path, src);
@@ -986,6 +987,7 @@ async function main(): Promise<void> {
       h(
         "section",
         { class: `card field-card${selected === f.id ? " selected" : ""}`, id: `card-${f.id}`, tabIndex: -1 },
+        art(`fields/${fieldArt(f)}-768x768`, "field-pic"),
         h("h2", {}, `${fieldName(f.id)} · ${f.crop ? t(`crop_${f.crop}`) : t("stage_fallow")}`),
         h("p", { class: "stage" }, t(`stage_${f.stage}`), f.spoilsIn !== null ? ` · ${f.spoilsIn > 0 ? t("field_spoils_in", { days: f.spoilsIn }) : t("field_spoiling")}` : ""),
         f.stage === "growing" && h("div", { class: "gauges" }, bar01(t("field_growth"), f.growth), bar01(t("field_water"), f.watered), bar01(t("field_hands"), f.tended)),
@@ -1138,7 +1140,9 @@ async function main(): Promise<void> {
   function chainCard(): Child {
     const c = chainView(sc, state);
     if (!c) return false;
-    const step = (id: string, title: string, text: string, ...actions: Child[]) => h("li", { class: "chain-step", "data-step": id }, h("b", {}, title), h("span", {}, text), ...actions);
+    // Each step with ChatGPT's painted vignette of it (AI-made, draft), once loaded.
+    const STEP_ART: Record<string, string> = { grove: "olive-oil-1-grove", press: "olive-oil-2-press", oil: "olive-oil-3-oil-jars", store: "olive-oil-4-warehouse", port: "olive-oil-5-export-ship" };
+    const step = (id: string, title: string, text: string, ...actions: Child[]) => h("li", { class: "chain-step", "data-step": id }, art(`chains/${STEP_ART[id]}-768x512`, "chain-pic"), h("b", {}, title), h("span", {}, text), ...actions);
     const grove = c.grove.state === "ripe" ? t("chain_grove_ripe", { n: num(c.grove.units) }) : c.grove.state === "growing" ? t("chain_grove_growing", { n: num(c.grove.units), days: c.grove.inDays }) : t("chain_grove_none");
     const harvesting = c.grove.field ? state.plots[c.grove.field]!.harvesting !== null : false;
     // The contract for what the press makes that is open now, in this year or carried from the last.
@@ -1535,6 +1539,13 @@ async function main(): Promise<void> {
       h("div", { class: "actions" }, restart, h("button", { type: "button", class: "primary", id: "help-close", onclick: () => d.close() }, t("close"))),
     );
   }
+  /** The painted field picture for a field as it stands: its crop and its stage. */
+  function fieldArt(f: FieldCard): string {
+    if (!f.crop || f.stage === "fallow") return "fallow";
+    if (f.crop === "vegetables") return "vegetables";
+    if (f.crop === "olives") return f.stage === "growing" || f.stage === "spent" ? "olive-estate-young" : "olive-estate-ripe";
+    return f.stage === "growing" ? "wheat-green" : f.stage === "spent" ? "wheat-stubble" : "wheat-ripe";
+  }
   function showOutcome(): void {
     const o = state.outcome;
     if (!o) return;
@@ -1542,6 +1553,7 @@ async function main(): Promise<void> {
     const why = (r: string) => (tasksOf(sc).some((x) => x.id === r) ? t(r) : r === "welfare" ? t("reason_welfare", { n: sc.goal.welfare }) : r === "households" ? t("reason_households") : t("reason_reserve", { n: sc.goal.reserveDays }));
     const d = dialog(
       `outcome ${o.won ? "won" : "lost"}`,
+      art(`events/${o.won ? "year-won" : "year-lost"}-1536x864`, "outcome-pic"),
       h("h2", { id: "outcome-title" }, o.won ? t("outcome_won") : t("outcome_lost")),
       h("p", { class: "score" }, t("outcome_score", { score: o.score })),
       !o.won && h("div", {}, h("p", {}, t("outcome_reasons")), h("ul", {}, ...o.reasons.map((r) => h("li", {}, why(r))))),
