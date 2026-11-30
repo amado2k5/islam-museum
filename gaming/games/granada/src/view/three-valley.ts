@@ -312,6 +312,11 @@ export class ValleyRenderer {
   private figActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk } }> = [];
   private marketActors: typeof this.figActors = [];
   private lastHarvestSig = "";
+  /** The landing's fishing boats, bobbing: each live instance's planted matrix and its own phase. */
+  private boatParts: Array<{ im: THREE.InstancedMesh; index: number; base: THREE.Matrix4; phase: number }> = [];
+  /** The market's banners stirring in the wind: the clone, its planted yaw and its own phase. */
+  private bannerStirrers: Array<{ o: THREE.Object3D; yaw: number; phase: number }> = [];
+  private readonly bobScratch = { bob: new THREE.Matrix4(), local: new THREE.Matrix4(), e: new THREE.Euler() };
   private marketSeeded = false;
   private legs!: THREE.InstancedMesh;
   private watchLegs!: THREE.InstancedMesh;
@@ -1453,6 +1458,21 @@ export class ValleyRenderer {
         }
       }
     }
+    // The fishing boats are the one town piece that moves: their live instances are kept aside so render()
+    // can rock them. Read before batching, which renames every survivor's piece for the LOD groups. (Their
+    // distance making stays baked — a bob is not seen from across the valley.)
+    this.boatParts = [];
+    for (const mesh of instances) {
+      if (!(mesh instanceof THREE.InstancedMesh) || mesh.userData.lod1) continue;
+      const piece = mesh.userData.pieceName as string;
+      if (!piece.startsWith("fishing-boat")) continue;
+      const arr = mesh.instanceMatrix.array as Float32Array;
+      for (let i = 0; i < mesh.count; i++) {
+        const base = new THREE.Matrix4();
+        base.fromArray(arr, i * 16);
+        this.boatParts.push({ im: mesh, index: i, base, phase: i * 1.7 + piece.length });
+      }
+    }
     const batches = batchTownInstances(instances);
     this.townInstances = batches.meshes;
     this.scene.add(...batches.meshes);
@@ -2234,6 +2254,28 @@ export class ValleyRenderer {
     const dt = this.lastTime ? Math.min(0.1, timeSeconds - this.lastTime) : 0;
     this.lastTime = timeSeconds;
     this.figMixer?.update(still ? 0 : dt);
+    // The landing's boats rock gentle on the river, and the market's banners stir — a matrix or a rotation
+    // each, nothing per-vertex.
+    if (!still && (this.boatParts.length || this.bannerStirrers.length)) {
+      const t = timeSeconds;
+      const { bob, local, e } = this.bobScratch;
+      const touched = new Set<THREE.InstancedMesh>();
+      for (const b of this.boatParts) {
+        const p = t * 0.9 + b.phase;
+        e.set(0.028 * Math.sin(p), 0, 0.02 * Math.sin(p * 0.7 + 1.3), "XYZ");
+        local.makeRotationFromEuler(e);
+        local.setPosition(0, 0.05 * Math.sin(p * 1.3), 0);
+        bob.multiplyMatrices(b.base, local);
+        b.im.setMatrixAt(b.index, bob);
+        touched.add(b.im);
+      }
+      for (const m of touched) m.instanceMatrix.needsUpdate = true;
+      for (const s of this.bannerStirrers) {
+        const p = t * 0.8 + s.phase;
+        s.o.rotation.y = s.yaw + 0.03 * Math.sin(p);
+        s.o.rotation.x = 0.018 * Math.sin(p * 1.6 + 0.7);
+      }
+    }
     if (this.wheelTurns && !still) {
       (this.millWheel ?? this.wheel).rotation.z -= dt * 0.7;
       if (this.millWheelLod1) this.millWheelLod1.rotation.z -= dt * 0.7;
@@ -2424,6 +2466,7 @@ export class ValleyRenderer {
       ["stall-oranges", mx + 4, mz - 1, -0.3],
       ["stall-silk", mx + 1, mz + 5, 1.4],
     ];
+    this.bannerStirrers = [];
     for (const [name, x, z, yaw] of props) {
       const src = this.figStatic.get(name);
       if (!src) continue;
@@ -2431,6 +2474,7 @@ export class ValleyRenderer {
       o.position.set(x, heightAt(x, z, seed), z);
       o.rotation.y = yaw;
       this.scene.add(o);
+      if (name.startsWith("banner-")) this.bannerStirrers.push({ o, yaw, phase: this.bannerStirrers.length * 1.3 });
     }
   }
 
