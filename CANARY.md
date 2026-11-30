@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **The games fit check knows the "window too small" page.** At 1280×800 and 1440×900 in a browser window, the page is smaller than Hudhud needs and the game says so; the check now records that and moves on, instead of waiting for a room that cannot open. These were the two "timing faults" Copilot left open; the game was behaving as designed.
 - **Hudhud's six townspeople are painted in their rooms.** The apprentice (al-Jazari), the girl (al-Tusi), the messenger (al-Kindi), the helper (al-Idrisi), the boy (Karima) and the papermaker (Samarkand) now stand as ChatGPT's storybook figures and speak with their painted faces, in place of the drawn cut-outs. Without the media the drawn ones stay. The pictures are AI-made drafts and imagine no real person.
 - **Granada shows ChatGPT's goods, map and status icons.** The 34 painted icons that passed the art intake (13 goods, 14 map marks, 8 status signs) are now in the list of pictures the game asks for. The market already shows the goods; the warnings and the steward's advice carry the warning and information signs, finished work carries the tick, and the region map draws the painted capital, port and valley marks in place of plain shapes. Without the media the game keeps its plain panels, as before. The pictures are AI-made drafts.
 - **Hudhud art: the boy's and the maker's painted figures are packed** (in the art manifest and the games-media draft). All six townspeople are now packed, ready to join the rooms.

@@ -160,7 +160,13 @@ try {
             ];
             for (const [room, starter] of starts) {
               await page.goto(`${served.base}/games/hudhud/index.html?lang=en&music=off&fresh=1`);
-              await page.waitForFunction("window.__HH__ && (window.__HH__.ready || window.__HH__.error)", undefined, { timeout: 30000 });
+              await page.waitForFunction("window.__HH__ && (window.__HH__.ready || window.__HH__.error || window.__HH__.unsupported)", undefined, { timeout: 30000 });
+              // A window smaller than the game needs (1280 by 800 of page) gets the game's own "too small" page, as
+              // designed: there is no room to open, and that page was looked at as the first screen.
+              if (await page.evaluate("!!(window.__HH__ && window.__HH__.unsupported)")) {
+                console.log(`${where}: the page is smaller than the game needs; it says so, and no room opens`);
+                break;
+              }
               await leaveOpening(page);
               if (starter) {
                 await page.waitForFunction((name) => typeof (window as any).__HH__?.[name] === "function", starter, { timeout: 30000 });
