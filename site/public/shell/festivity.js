@@ -45,17 +45,9 @@
   }
 
   function banner() {
-    var bar = document.querySelector('[data-fest-bar="' + item.slug + '"]');
+    // the banner is already in place (fixed at the top, its room reserved by the page's CSS); keep only this festivity's
     var others = document.querySelectorAll("[data-fest-bar]");
-    for (var i = 0; i < others.length; i++) if (others[i] !== bar) others[i].parentNode.removeChild(others[i]);
-    if (!bar) return;
-    // dock it at the very top, after the skip link so that stays the first thing a keyboard reaches
-    var skip = document.querySelector(".skip");
-    if (skip && skip.parentNode === document.body) skip.parentNode.insertBefore(bar, skip.nextSibling);
-    else document.body.insertBefore(bar, document.body.firstChild);
-    bar.classList.add("on");
-    var sticky = window.matchMedia && window.matchMedia("(min-width: 641px)").matches;
-    if (sticky) root.style.setProperty("--fest-bar-sticky", bar.offsetHeight + "px");
+    for (var i = 0; i < others.length; i++) if (others[i].getAttribute("data-fest-bar") !== item.slug) others[i].parentNode.removeChild(others[i]);
   }
 
   function whenLine(ov) {

@@ -41,7 +41,7 @@
 @media (max-width: 640px) { html[data-festivity="kuffiyeh"] { --kf-edge: 8px; } }
 
 /* ---- the frame: a kuffiyeh border round the four edges of the window ---- */
-html[data-festivity="kuffiyeh"] body { padding: var(--kf-edge); }
+html[data-festivity="kuffiyeh"] body { padding: calc(var(--kf-edge) + var(--fest-bar-h, 0px)) var(--kf-edge) var(--kf-edge); }
 .fest-frame { position: fixed; inset: 0; pointer-events: none; z-index: 60; }
 .fest-frame i { position: absolute; display: block; background-color: var(--kf-cloth); }
 .fest-frame i:nth-child(1), .fest-frame i:nth-child(2) { inset-inline: 0; height: var(--kf-edge); background-image: var(--kf-olive-h); background-size: auto 100%; background-repeat: repeat-x; }
@@ -55,9 +55,9 @@ html[data-festivity="kuffiyeh"] body { padding: var(--kf-edge); }
 }
 
 /* ---- the header and the banner sit inside the frame ---- */
-html[data-festivity="kuffiyeh"] .topbar { top: calc(var(--kf-edge) + var(--fest-bar-sticky, 0px)); border-bottom: 0; }
+html[data-festivity="kuffiyeh"] .topbar { top: calc(var(--kf-edge) + var(--fest-bar-h, 0px)); border-bottom: 0; }
 html[data-festivity="kuffiyeh"] .topbar::after { content: ""; position: absolute; inset-inline: 0; bottom: -6px; height: 6px; background: var(--kf-tatreez) repeat-x center / auto 100%, var(--kf-cloth); pointer-events: none; }
-html[data-festivity="kuffiyeh"] .fest-bar { top: var(--kf-edge); }
+html[data-festivity="kuffiyeh"] .fest-bar { top: var(--kf-edge); inset-inline: var(--kf-edge); }
 
 /* ---- the front page: hero, section bands and every card in a kuffiyeh ring ---- */
 html[data-festivity="kuffiyeh"] .lhero { background: var(--kf-olive-h) bottom center / auto 18px repeat-x, var(--kf-net-soft) center / 22px 22px repeat; padding-bottom: calc(2.4rem + 22px); }

@@ -6,17 +6,22 @@
 <style is:global>
   /* Base look of the festivity banner and note; the theme's skin (/shell/festivity/<theme>.css) sets the --fest-* and
      pattern variables. Scoped by class names, so nothing here touches the rest of the page. */
-  .fest-bar { position: relative; z-index: 55; background: #141414; color: #f6f3ec; font-size: .92rem; line-height: 1.4; }
-  .js .fest-bar:not(.on) { display: none; }
-  @media (min-width: 641px) { .fest-bar.on { position: sticky; top: 0; } }
-  .fest-bar-in { display: flex; align-items: center; gap: .7rem; max-width: 1200px; margin: 0 auto; padding: .45rem 1rem; }
-  .fest-bar p { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .7rem; }
-  .fest-bar-short { display: none; }
+  /* The banner is fixed at the top, and the page keeps its room from the first paint (html:has(.fest-bar)), so turning it
+     on moves nothing (no layout shift); when the script finds the date outside the window it removes the banner and the
+     room closes with it. One line at every width: the long sentence from 1200 px, the short title below. */
+  html:has(.fest-bar) { --fest-bar-h: 46px; }
+  html:has(.fest-bar) body { padding-top: var(--fest-bar-h); }
+  html:has(.fest-bar) .topbar { top: var(--fest-bar-h); }
+  .fest-bar { position: fixed; top: 0; inset-inline: 0; z-index: 55; height: var(--fest-bar-h, 46px); box-sizing: border-box; padding-bottom: 5px; background: #141414; color: #f6f3ec; font-size: .92rem; line-height: 1.4; }
+  .fest-bar-in { display: flex; align-items: center; gap: .7rem; height: 100%; max-width: 1240px; margin: 0 auto; padding: 0 1rem; }
+  .fest-bar p { margin: 0; min-width: 0; display: flex; align-items: baseline; gap: .7rem; white-space: nowrap; overflow: hidden; }
+  .fest-bar-text { overflow: hidden; text-overflow: ellipsis; }
+  .fest-bar-text, .fest-bar-long { display: none; }
   .fest-bar-arrow { display: inline-block; margin-inline-start: .35rem; }
-  .fest-bar a { color: #ffffff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+  .fest-bar a { color: #ffffff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
   .fest-bar a:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
-  .fest-bar::after { content: ""; display: block; height: 5px; background: linear-gradient(90deg, #000 0 33.3%, #f6f3ec 33.3% 66.6%, #007a3d 66.6%); }
-  @media (max-width: 640px) { .fest-bar { font-size: .9rem; } .fest-bar-text, .fest-bar-long { display: none; } .fest-bar-short { display: inline; } .fest-bar-in { padding-block: .5rem; } }
+  .fest-bar::after { content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 5px; background: linear-gradient(90deg, #000 0 33.3%, #f6f3ec 33.3% 66.6%, #007a3d 66.6%); }
+  @media (min-width: 1200px) { .fest-bar-text, .fest-bar-long { display: inline; } .fest-bar-short { display: none; } }
   .fest-flag { flex: 0 0 auto; position: relative; width: 30px; height: 20px; border-radius: 2px; background: linear-gradient(#000 0 33.4%, #ffffff 33.4% 66.6%, #007a3d 66.6%); box-shadow: 0 0 0 1px rgba(255, 255, 255, .5); overflow: hidden; }
   .fest-flag::before { content: ""; position: absolute; inset: 0; background: #ce1126; clip-path: polygon(0 0, 45% 50%, 0 100%); }
 

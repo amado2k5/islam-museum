@@ -7,12 +7,12 @@ _Opened 30 November 2026 on the founder's instruction (chat, 30 November 2026): 
 While a festivity's theme is on:
 
 - **The front page** (`/<lang>/`) wears the theme everywhere: a patterned frame round the four edges of the window, a band under the header, the hero and section dividers, and a patterned ring round every card (pathways, wings, explorers).
-- **A thin banner** is docked at the very top of the page (after the skip link) with the occasion's name and a link, "Click here to learn what it is and how we mark it", to the festivity's page. It is sticky on screens wider than 640 px and scrolls away on phones.
+- **A thin banner** is docked at the very top of the window (fixed, one line, 46 px) with the occasion's name and a link, "Click here to learn what it is and how we mark it", to the festivity's page; below 1200 px it shortens to the occasion's short name and "Learn more". Its room is reserved by the page's own CSS from the first paint (`html:has(.fest-bar)`), so it moves nothing when it appears; the header sticks below it.
 - **A full-page note** opens once per visit: the occasion, whether it is tomorrow, today or just past (worked out from the visitor's own date), what the museum is doing for it, and two buttons at the top and two at the bottom: *Return to the museum* (closes the note) and *Learn more* (the festivity's page). If nothing is touched for one minute (no pointer movement, key, scroll or touch inside the note) it closes by itself. Escape and a click on the dark surround close it too. It is a native `<dialog>` opened with `showModal()`, so focus stays inside it and returns to the page when it closes.
 - **The festivity's page** (`/<lang>/festivities/<slug>/`) is always dressed in its theme, with *Return to the museum* and *All festivities and themes* at the top and the bottom, and the note on coming theme pages (Ramadan, Eid al-Fitr, Eid al-Adha, the Prophet's Mawlid, Ashura and others) at the end.
 - **The Festivities and Themes Browser** (`/<lang>/festivities/`) lists the theme showing now, the coming ones and the earlier ones, each with its page and, while it is not archived, a *See it on the front page* link (`/<lang>/?festivity=<slug>`). Its card is the last one in the landing page's list of explorers.
 
-Without JavaScript the banner stays at the top of the page body (under the header), the note never opens and the front page keeps its usual look; the festivity's page is themed by its stylesheet and needs no script.
+Without JavaScript the banner stays at the top of the window, the note never opens and the front page keeps its usual look; the festivity's page is themed by its stylesheet and needs no script.
 
 ## 2. How it is built
 
