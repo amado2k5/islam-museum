@@ -54,6 +54,8 @@ const HILL_PIECES = ["wall", "tower", "gate", "scaffold", "crane", "palace", "es
 /** The farm and industry kit's buildings; its wheel is turned by the view, not stood in bulk. */
 const WORKS_PIECES = ["granary", "threshing-floor", "oil-press", "irrigation-noria", "watermill", "pottery-kiln", "silk-workshop", "warehouse", "carpenter-yard", "beehives"];
 const CULTURE_PIECES = ["town-mosque", "madrasa", "bathhouse", "library", "market-hall", "garden-with-pool", "fountain-court", "orange-court", "pavilion", "terraced-garden"];
+/** The port kit's river landing: the pieces the valley stands. The merchant ship, crane and second warehouse stay in the file, unplaced. */
+const PORT_PIECES = ["port-quay", "warehouse-a", "fishing-boat-a", "fishing-boat-b"];
 import { BOUNDS, BRIDGE, MOSQUE, RIVER_HALF, riverZ } from "./valley";
 import { prayerTimes, sunAt, towardMosque, type Prayer } from "../sim/sky-clock";
 import { CHANNELS, ESTATE, FIELDS, GRANARY, HOUSE_LOTS, KIT_HOUSES, MARKET, PLOT_GRID, POOL, STORE, VILLAGE, broadTree, buildLand, buildRange, buildRiver, buildScenery, channelWater, cropSpots, cypressTree, fieldAt, fieldGround, heightAt, oliveTree, orchardTree, placedBuilding, plotTable, poolWater, poplarTree, surfaceMask, vegetablePlant, wheatTuft, type Chunk , type KitPlacement } from "./valley";
@@ -635,7 +637,8 @@ export class ValleyRenderer {
     const hill = town !== null && HILL_PIECES.every((name) => town.has(name));
     const works = town !== null && WORKS_PIECES.every((name) => town.has(name));
     const culture = town !== null && CULTURE_PIECES.every((name) => town.has(name));
-    const scenery = buildScenery(seed, { authoredTown: town !== null, authoredHill: hill, authoredWorks: works, authoredCulture: culture });
+    const port = town !== null && PORT_PIECES.every((name) => town.has(name));
+    const scenery = buildScenery(seed, { authoredTown: town !== null, authoredHill: hill, authoredWorks: works, authoredCulture: culture, authoredPort: port });
     addChunks(scenery.chunks);
     this.meadowStone = addChunks(scenery.meadowChannel);
     this.houses = scenery.houses.map((h) => addChunks(h));
@@ -1303,6 +1306,22 @@ export class ValleyRenderer {
         }
       } catch (e) {
         this.modelFailures.push(`granada/catalogue-culture: ${e instanceof Error ? e.message : String(e)}`);
+      }
+      // The port kit: the river landing by the bridge — quay, one warehouse, two fishing boats. Without the file
+      // the bank stays empty meadow, as before.
+      try {
+        const portKit = await loadModel("granada/ns/port.gltf");
+        take(portKit);
+        this.models.push("granada/port");
+        try {
+          const portLod1 = await loadModel("granada/ns/port-lod1.gltf");
+          take(portLod1, lod1Pieces);
+          this.models.push("granada/port-lod1");
+        } catch (e) {
+          this.modelFailures.push(`granada/port-lod1: ${e instanceof Error ? e.message : String(e)}`);
+        }
+      } catch (e) {
+        this.modelFailures.push(`granada/port: ${e instanceof Error ? e.message : String(e)}`);
       }
       return { pieces, lod1Pieces };
     } catch (e) {
