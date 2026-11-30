@@ -344,6 +344,9 @@ export class ValleyRenderer {
   private marketActors: typeof this.figActors = [];
   /** The twelve roles of people/granada's sheets, placed at their work around the valley. */
   private roleActors: typeof this.figActors = [];
+  /** The mosque court's congregation: the imam, the rows of worshippers and the muezzin. */
+  private prayActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; muezzin?: boolean }> = [];
+  private prayerSeeded = false;
   private lastRoleSig = "";
   private lastLook: ValleyLook | null = null;
   private lastHarvestSig = "";
@@ -2369,6 +2372,7 @@ export class ValleyRenderer {
     const body = this.bodies.instanceMatrix.array as Float32Array;
     const seed = this.options.seed;
     if (this.figuresModel && !this.marketSeeded) this.seedMarket(seed);
+    if (this.figuresModel && !this.prayerSeeded) this.seedPrayer(seed);
     if (this.figuresModel && this.lastLook) this.seedRoles(this.lastLook, seed);
     const n = this.walkers;
     const at = { x: 0, z: 0, yaw: 0 };
@@ -2405,6 +2409,13 @@ export class ValleyRenderer {
       walkingMatrix(body, i * 16, at.x, heightAt(at.x, at.z, seed) + 0.05 + bob, at.z, heading, still ? 0 : 0.04 * Math.sin(step), 1.15);
       this.strides[i] = still ? 0 : 0.5 * Math.sin(step);
     }
+    // The mosque court's congregation: the muezzin calls through the approach to a prayer,
+    // and once it begins the imam and the rows fold through the rak'as facing the qibla —
+    // south, toward the hall and its mihrab. Hidden the rest of the day.
+    const prayerNow = this.clock ? towardMosque(this.clock.hour, this.clock.times) : null;
+    const praying = !!prayerNow && prayerNow.at === 1;
+    const calling = !!prayerNow && prayerNow.going;
+    for (const a of this.prayActors) a.root.visible = a.muezzin ? calling : praying;
     // The wheel, and the carts going out along the roads and back.
     const dt = this.lastTime ? Math.min(0.1, timeSeconds - this.lastTime) : 0;
     this.lastTime = timeSeconds;
@@ -2672,6 +2683,34 @@ export class ValleyRenderer {
     }
   }
 
+  /** The mosque court's congregation, seeded once with the kit: the imam in front, the men's
+   * rows, then the women's rows behind, all facing the qibla — south, toward the hall. The
+   * court's fountain stands east (x 152–157, z 118.5–121.5), so the rows keep west of it.
+   * The muezzin waits by the minaret in the court's north-west corner. */
+  private seedPrayer(seed: number): void {
+    this.prayerSeeded = true;
+    const row = (id: string, zs: number, xs: number[], anim = "pray") => {
+      xs.forEach((x, i) => {
+        const a = this.makeFigure(id, anim, x, zs, Math.PI, seed);
+        if (a) {
+          a.action.time = (i * 1.71 + zs) % a.action.getClip().duration;
+          this.prayActors.push({ root: a.root, action: a.action });
+        }
+      });
+    };
+    row("role-imam", 123.6, [150]);
+    row("role-worshipper-man-a", 121.9, [143, 145, 147, 149, 151]);
+    row("role-worshipper-man-b", 120.1, [143, 145, 147, 149, 151]);
+    row("role-worshipper-boy", 123.0, [156.5]);
+    row("role-worshipper-woman", 118.4, [143, 145, 147, 149, 151]);
+    row("role-worshipper-woman", 116.6, [143, 145, 147, 149, 151]);
+    const m = this.makeFigure("role-muezzin", "call", 146.8, 117.6, Math.PI, seed);
+    if (m) {
+      m.action.time = 3.2;
+      this.prayActors.push({ root: m.root, action: m.action, muezzin: true });
+    }
+  }
+
   /** The market's people and its banners and goods stalls, seeded once the kit is in. */
   private seedMarket(seed: number): void {
     this.marketSeeded = true;
@@ -2903,11 +2942,11 @@ export class ValleyRenderer {
     return this.pixelRatioCap;
   }
 
-  info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; atWork: number; kitFigures: number; models: string[]; modelFailures: string[] } {
+  info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; atWork: number; kitFigures: number; praying: boolean; models: string[]; modelFailures: string[] } {
     const r = this.renderer.info.render as unknown as { drawCalls: number; triangles: number };
     // What the renderer says it is holding. Null where this renderer does not keep the count.
     const held = (this.renderer.info as unknown as { memory?: { geometries?: number; textures?: number } }).memory;
-    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, kitFigures: this.figActors.length + this.marketActors.length + this.roleActors.length, models: [...this.models], modelFailures: [...this.modelFailures] };
+    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, kitFigures: this.figActors.length + this.marketActors.length + this.roleActors.length + this.prayActors.length, praying: this.prayActors.some((a) => a.root.visible && !a.muezzin), models: [...this.models], modelFailures: [...this.modelFailures] };
   }
 
   /** Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1. */
