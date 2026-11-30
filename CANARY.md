@@ -14,6 +14,9 @@ open a new block on top with the new version and today's date.
 ---
 
 ## v3.1.0 — 2026-11-30
+### Fixed
+- The site build no longer stops at the Human Development (Tanmiya) browser: its page now names its shelf inside `getStaticPaths`, as every other shelf page does, so Astro can build its pages.
+
 ### Added
 - **Hudhud's walkthroughs now open the new films.** The walkthrough links, in the game and on the games page, point to the new films: English youtu.be/_-NxBchrjfA and Arabic youtu.be/Yi7-P6x9CXI, in place of the earlier ones. The game changes at the founder's next games deploy, the games page at the next site deploy.
 - **The Golden Age: a Friday mosque in every district.** Following the founder's ruling of 30 November 2026 that the Golden Age has a mosque at all times, each district now has its Friday mosque just beyond its northern edge. It is an original, generic building, not a reconstruction: a walled court with arcades and an ablution fountain, a prayer hall under a turquoise dome, and a brick minaret by the gate. It stands in every chapter, in free play and in today's district. It is part of the land, not a plot, so play and the game's balance are unchanged. Games only; it goes live at the founder's next games deploy.
