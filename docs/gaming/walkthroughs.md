@@ -6,7 +6,7 @@ Whenever a game's walkthrough film is posted on the museum's YouTube channel (`@
 
 1. **In the game itself:** `gaming/packages/platform/src/walkthrough.ts`, the `WALKTHROUGHS` table. Put the film under the game's id, as `en` or `ar` by the film's own language.
    - Every game that uses it then shows the link in its header: the daily games through `packages/daily/src/ui.ts` (`shell`), and Hudhud in its bar.
-   - A game that does not show it yet gets the link the same way: call `walkthroughLink("<game-id>", lang)` where its header or menu is built. Granada, The Golden Age and Atlas do not show it yet, because they have no film.
+   - A game that does not show it yet gets the link the same way: call `walkthroughLink("<game-id>", lang)` where its header or menu is built. Granada shows it in its menu (30 November 2026); The Golden Age and Atlas do not yet, because they have no film.
 2. **On the website's games page:** `site/src/pages/[lang]/games/index.astro`, the `WALKTHROUGHS` copy. It must stay identical to the games' table; `scripts/games-page.test.ts` fails if the two differ.
 3. **The release note:** a line in `CANARY.md` naming the game and the film's language.
 
@@ -39,4 +39,5 @@ Nothing is deployed by an agent: both the games and the website go live at the f
 | Five Questions | `H5s2vZn5NHM` | — |
 | The Lamp of the Ages | `Miy1b6d7x-M` | — |
 | Kalima | `P754rAuxT5M` | — |
-| Granada, The Golden Age, Atlas | not made yet | not made yet |
+| Granada | `22BQfNurrSk` (30 November 2026) | recorded, not posted yet |
+| The Golden Age, Atlas | not made yet | not made yet |
