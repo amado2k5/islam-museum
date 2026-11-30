@@ -1,0 +1,1825 @@
+{
+  "date": "2026-11-29",
+  "rooms": [
+    {
+      "room": "workshop",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 50,
+        "textureKeys": [
+          "sky#0",
+          "sparkle",
+          "town-far#0",
+          "town-far#1",
+          "town-near#0",
+          "town-near#1",
+          "garden#0",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "curtain",
+          "interior#0",
+          "interior#1",
+          "wall-picture",
+          "shade",
+          "cord",
+          "jar",
+          "mirror",
+          "stand-72",
+          "stand-158",
+          "page-pale",
+          "page-ink",
+          "beam",
+          "rainbow",
+          "mote",
+          "feather",
+          "sage-body",
+          "sage-arm",
+          "sage-head",
+          "sage-headBlink",
+          "cat-body",
+          "cat-head",
+          "cat-headSleep",
+          "cat-tail",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "foreground",
+          "leaves"
+        ],
+        "textureBytes": 47529904,
+        "largestTextures": [
+          {
+            "key": "interior#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "sky#0",
+            "width": 1920,
+            "height": 1080,
+            "bytes": 8294400
+          },
+          {
+            "key": "garden#0",
+            "width": 1500,
+            "height": 1080,
+            "bytes": 6480000
+          },
+          {
+            "key": "town-near#0",
+            "width": 2045,
+            "height": 570,
+            "bytes": 4662600
+          },
+          {
+            "key": "town-far#0",
+            "width": 2045,
+            "height": 450,
+            "bytes": 3681000
+          }
+        ],
+        "objects": 129,
+        "tweens": 0,
+        "frames": {
+          "frames": 824,
+          "durationMs": 7048.9,
+          "meanMs": 8.554,
+          "p50Ms": 8.4,
+          "p95Ms": 11,
+          "p99Ms": 12.4,
+          "maxMs": 42.7,
+          "minMs": 2.2,
+          "over16_7": 2,
+          "over33_3": 1,
+          "over50": 0,
+          "avgFps": 116.898
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 13,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "jazari",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 42,
+        "textureKeys": [
+          "jazari-room#0",
+          "jazari-room#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "lever-base",
+          "lever",
+          "feather",
+          "part-float",
+          "part-falcon",
+          "part-dragon",
+          "part-vessel",
+          "part-bowl",
+          "part-bird",
+          "part-rider",
+          "ball",
+          "page-ink",
+          "jazari-body",
+          "jazari-arm",
+          "jazari-head",
+          "jazari-headBlink",
+          "app-leg",
+          "app-body",
+          "app-arm",
+          "app-head",
+          "app-headBlink",
+          "app-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "sparkle"
+        ],
+        "textureBytes": 19776420,
+        "largestTextures": [
+          {
+            "key": "jazari-room#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "jazari-room#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "jazari-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "door-dark",
+            "width": 165,
+            "height": 348,
+            "bytes": 229680
+          }
+        ],
+        "objects": 51,
+        "tweens": 0,
+        "frames": {
+          "frames": 816,
+          "durationMs": 6956.3,
+          "meanMs": 8.525,
+          "p50Ms": 8.4,
+          "p95Ms": 11.2,
+          "p99Ms": 13.8,
+          "maxMs": 30.1,
+          "minMs": 1,
+          "over16_7": 4,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 117.304
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 4,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "tusi",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 39,
+        "textureKeys": [
+          "tusi-room#0",
+          "tusi-room#1",
+          "glow",
+          "sparkle",
+          "door-dark",
+          "door-lit",
+          "lever-base-2",
+          "lever-dir",
+          "lever-base-3",
+          "lever-speed",
+          "lever-base-1",
+          "lever-size",
+          "crank",
+          "feather",
+          "page-ink",
+          "tusi-body",
+          "tusi-arm",
+          "tusi-head",
+          "tusi-headBlink",
+          "girl-leg",
+          "girl-body",
+          "girl-arm",
+          "girl-head",
+          "girl-headBlink",
+          "girl-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs"
+        ],
+        "textureBytes": 19165644,
+        "largestTextures": [
+          {
+            "key": "tusi-room#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "tusi-room#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "tusi-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "door-dark",
+            "width": 165,
+            "height": 348,
+            "bytes": 229680
+          }
+        ],
+        "objects": 57,
+        "tweens": 0,
+        "frames": {
+          "frames": 779,
+          "durationMs": 6758.8,
+          "meanMs": 8.676,
+          "p50Ms": 8.4,
+          "p95Ms": 12.3,
+          "p99Ms": 17.7,
+          "maxMs": 159.8,
+          "minMs": 1.7,
+          "over16_7": 10,
+          "over33_3": 2,
+          "over50": 1,
+          "avgFps": 115.257
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 6,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "khwarizmi",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 41,
+        "textureKeys": [
+          "khwarizmi-room#0",
+          "khwarizmi-room#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "tray-box",
+          "tray-box-hollow",
+          "tray-coin",
+          "tray-coin-hollow",
+          "weight-things",
+          "weight-number",
+          "scoop",
+          "feather",
+          "box-shut",
+          "box-open",
+          "page-ink",
+          "khwarizmi-body",
+          "khwarizmi-arm",
+          "khwarizmi-head",
+          "khwarizmi-headBlink",
+          "child-leg",
+          "child-body",
+          "child-arm",
+          "child-head",
+          "child-headBlink",
+          "child-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "sparkle"
+        ],
+        "textureBytes": 19196856,
+        "largestTextures": [
+          {
+            "key": "khwarizmi-room#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "khwarizmi-room#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "khwarizmi-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "door-dark",
+            "width": 165,
+            "height": 348,
+            "bytes": 229680
+          }
+        ],
+        "objects": 41,
+        "tweens": 0,
+        "frames": {
+          "frames": 834,
+          "durationMs": 7027.4,
+          "meanMs": 8.426,
+          "p50Ms": 8.3,
+          "p95Ms": 12.3,
+          "p99Ms": 14.4,
+          "maxMs": 85.8,
+          "minMs": 1.7,
+          "over16_7": 2,
+          "over33_3": 1,
+          "over50": 1,
+          "avgFps": 118.678
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 4,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "kindi",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 54,
+        "textureKeys": [
+          "kindi-room#0",
+          "kindi-room#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "mark-m1",
+          "mark-m2",
+          "mark-m3",
+          "mark-m4",
+          "mark-m5",
+          "mark-m6",
+          "mark-m7",
+          "sign-sun",
+          "sign-moon",
+          "sign-star",
+          "sign-wave",
+          "sign-leaf",
+          "sign-key",
+          "sign-feather",
+          "counts-sample-explorer-false",
+          "counts-message-explorer-false",
+          "opening",
+          "tile",
+          "slot-empty",
+          "slot-given",
+          "token-base",
+          "bell",
+          "feather",
+          "torn-page",
+          "kindi-body",
+          "kindi-arm",
+          "kindi-head",
+          "kindi-headBlink",
+          "messenger-leg",
+          "messenger-body",
+          "messenger-arm",
+          "messenger-head",
+          "messenger-headBlink",
+          "messenger-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "sparkle"
+        ],
+        "textureBytes": 20310600,
+        "largestTextures": [
+          {
+            "key": "kindi-room#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "kindi-room#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "kindi-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "counts-sample-explorer-false",
+            "width": 225,
+            "height": 354,
+            "bytes": 318600
+          }
+        ],
+        "objects": 105,
+        "tweens": 0,
+        "frames": {
+          "frames": 824,
+          "durationMs": 6895.8,
+          "meanMs": 8.369,
+          "p50Ms": 8.3,
+          "p95Ms": 11.1,
+          "p99Ms": 12.4,
+          "maxMs": 30.6,
+          "minMs": 2.6,
+          "over16_7": 1,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 119.493
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 5,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "idrisi",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 49,
+        "textureKeys": [
+          "idrisi-hall#0",
+          "idrisi-hall#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "sheet-explorer-1",
+          "sheet-explorer-2",
+          "sheet-explorer-3",
+          "sheet-explorer-4",
+          "sheet-explorer-5",
+          "sheet-explorer-6",
+          "sheet-explorer-7",
+          "sheet-explorer-8",
+          "sheet-explorer-9",
+          "sheet-explorer-10",
+          "sheet-explorer-11",
+          "sheet-explorer-12",
+          "sheet-shadow",
+          "lift-frame",
+          "seam-upright",
+          "seam-lying",
+          "lamp",
+          "feather",
+          "loose-stack",
+          "idrisi-body",
+          "idrisi-arm",
+          "idrisi-head",
+          "idrisi-headBlink",
+          "helper-leg",
+          "helper-body",
+          "helper-arm",
+          "helper-head",
+          "helper-headBlink",
+          "helper-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "sparkle"
+        ],
+        "textureBytes": 20104632,
+        "largestTextures": [
+          {
+            "key": "idrisi-hall#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "idrisi-hall#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "idrisi-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "door-dark",
+            "width": 165,
+            "height": 348,
+            "bytes": 229680
+          }
+        ],
+        "objects": 89,
+        "tweens": 0,
+        "frames": {
+          "frames": 794,
+          "durationMs": 6779.7,
+          "meanMs": 8.539,
+          "p50Ms": 8.3,
+          "p95Ms": 12.9,
+          "p99Ms": 16.7,
+          "maxMs": 58.3,
+          "minMs": 1.7,
+          "over16_7": 8,
+          "over33_3": 1,
+          "over50": 1,
+          "avgFps": 117.114
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 5,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "razi",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 61,
+        "textureKeys": [
+          "razi-study#0",
+          "razi-study#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "leaf-explorer-books-head-plain",
+          "leaf-explorer-books-head-held",
+          "leaf-explorer-books-head-stopped",
+          "leaf-explorer-own-head-plain",
+          "leaf-explorer-own-head-held",
+          "leaf-explorer-own-head-stopped",
+          "leaf-explorer-books-chest-plain",
+          "leaf-explorer-books-chest-held",
+          "leaf-explorer-books-chest-stopped",
+          "leaf-explorer-own-chest-plain",
+          "leaf-explorer-own-chest-held",
+          "leaf-explorer-own-chest-stopped",
+          "leaf-explorer-books-foot-plain",
+          "leaf-explorer-books-foot-held",
+          "leaf-explorer-books-foot-stopped",
+          "leaf-explorer-own-foot-plain",
+          "leaf-explorer-own-foot-held",
+          "leaf-explorer-own-foot-stopped",
+          "leaf-shadow-6",
+          "thread",
+          "leaf-ring-6",
+          "slot-6-0",
+          "slot-6-1",
+          "slot-6-2",
+          "slot-6-3",
+          "slot-6-4",
+          "slot-6-5",
+          "knot",
+          "binding-frame",
+          "feather",
+          "leaf-bundle",
+          "razi-body",
+          "razi-arm",
+          "razi-head",
+          "razi-headBlink",
+          "child-leg",
+          "child-body",
+          "child-arm",
+          "child-head",
+          "child-headBlink",
+          "child-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "sparkle"
+        ],
+        "textureBytes": 24724416,
+        "largestTextures": [
+          {
+            "key": "razi-study#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "razi-study#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "razi-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "leaf-explorer-books-head-plain",
+            "width": 256,
+            "height": 276,
+            "bytes": 282624
+          }
+        ],
+        "objects": 56,
+        "tweens": 0,
+        "frames": {
+          "frames": 796,
+          "durationMs": 6721.6,
+          "meanMs": 8.444,
+          "p50Ms": 8.4,
+          "p95Ms": 11.4,
+          "p99Ms": 15.1,
+          "maxMs": 18.5,
+          "minMs": 2.2,
+          "over16_7": 2,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 118.424
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 3,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "karima",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 54,
+        "textureKeys": [
+          "karima-room#0",
+          "karima-room#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "karima-stands-3#0",
+          "mark-0-hers",
+          "mark-1-dots",
+          "mark-2-dots",
+          "slip-16",
+          "cell-16-star-six-a",
+          "cell-16-wave-b",
+          "cell-16-ring-a",
+          "cell-16-leaf-b",
+          "cell-16-key-a",
+          "cell-16-triangle-b",
+          "cell-16-square-b",
+          "cell-16-crescent-left-a",
+          "cell-16-drop-b",
+          "cell-16-wave-a",
+          "cell-16-star-five-b",
+          "cell-16-leaf-a",
+          "cell-16-ring-b",
+          "cell-16-key-b",
+          "cell-16-lamp-a",
+          "cell-16-square-a",
+          "feather",
+          "spare-copies",
+          "karima-body",
+          "karima-arm",
+          "karima-head",
+          "karima-headBlink",
+          "boy-leg",
+          "boy-body",
+          "boy-arm",
+          "boy-head",
+          "boy-headBlink",
+          "boy-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "focus-16",
+          "sparkle"
+        ],
+        "textureBytes": 23942304,
+        "largestTextures": [
+          {
+            "key": "karima-room#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "karima-room#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "karima-stands-3#0",
+            "width": 1830,
+            "height": 624,
+            "bytes": 4567680
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "karima-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          }
+        ],
+        "objects": 134,
+        "tweens": 0,
+        "frames": {
+          "frames": 746,
+          "durationMs": 6590.7,
+          "meanMs": 8.835,
+          "p50Ms": 8.5,
+          "p95Ms": 13.3,
+          "p99Ms": 17.4,
+          "maxMs": 75,
+          "minMs": 1.5,
+          "over16_7": 9,
+          "over33_3": 1,
+          "over50": 1,
+          "avgFps": 113.19
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 4,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "battuta",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 64,
+        "textureKeys": [
+          "battuta-room#0",
+          "battuta-room#1",
+          "glow",
+          "lantern",
+          "camel",
+          "door-dark",
+          "door-lit",
+          "battuta-stand-8",
+          "thread",
+          "bead-last",
+          "bead-wrong",
+          "bead-0-off",
+          "bead-0-on",
+          "dots-1",
+          "bead-1-off",
+          "bead-1-on",
+          "dots-2",
+          "bead-2-off",
+          "bead-2-on",
+          "dots-3",
+          "bead-3-off",
+          "bead-3-on",
+          "dots-4",
+          "bead-4-off",
+          "bead-4-on",
+          "dots-5",
+          "bead-5-off",
+          "bead-5-on",
+          "dots-6",
+          "bead-6-off",
+          "bead-6-on",
+          "dots-7",
+          "bead-7-off",
+          "bead-7-on",
+          "dots-8",
+          "lectern",
+          "feather",
+          "saddlebag",
+          "ibn-body",
+          "ibn-arm",
+          "ibn-head",
+          "ibn-headBlink",
+          "child-leg",
+          "child-body",
+          "child-arm",
+          "child-head",
+          "child-headBlink",
+          "child-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "bead-focus",
+          "sparkle"
+        ],
+        "textureBytes": 23231988,
+        "largestTextures": [
+          {
+            "key": "battuta-room#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "battuta-room#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "battuta-stand-8",
+            "width": 840,
+            "height": 837,
+            "bytes": 2812320
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "ibn-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          }
+        ],
+        "objects": 66,
+        "tweens": 0,
+        "frames": {
+          "frames": 791,
+          "durationMs": 6757.8,
+          "meanMs": 8.543,
+          "p50Ms": 8.5,
+          "p95Ms": 12,
+          "p99Ms": 16,
+          "maxMs": 37.9,
+          "minMs": 0.7,
+          "over16_7": 4,
+          "over33_3": 1,
+          "over50": 0,
+          "avgFps": 117.05
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 5,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "coffee",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 43,
+        "textureKeys": [
+          "coffee-room#0",
+          "coffee-room#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "sign-0",
+          "sign-1",
+          "sign-2",
+          "bell",
+          "feather",
+          "box",
+          "card-ethiopia-1",
+          "card-husk-2",
+          "card-sufis-3",
+          "card-dhabhani-4",
+          "card-shadhili-5",
+          "card-goats-6",
+          "archivist-body",
+          "archivist-arm",
+          "archivist-head",
+          "archivist-headBlink",
+          "child-leg",
+          "child-body",
+          "child-arm",
+          "child-head",
+          "child-headBlink",
+          "child-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "focus",
+          "sparkle"
+        ],
+        "textureBytes": 19402164,
+        "largestTextures": [
+          {
+            "key": "coffee-room#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "coffee-room#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "archivist-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "door-dark",
+            "width": 165,
+            "height": 348,
+            "bytes": 229680
+          }
+        ],
+        "objects": 45,
+        "tweens": 0,
+        "frames": {
+          "frames": 794,
+          "durationMs": 6825.6,
+          "meanMs": 8.596,
+          "p50Ms": 8.4,
+          "p95Ms": 11.6,
+          "p99Ms": 16.2,
+          "maxMs": 28,
+          "minMs": 2.4,
+          "over16_7": 6,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 116.327
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 4,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "jahiz",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 45,
+        "textureKeys": [
+          "jahiz-room#0",
+          "jahiz-room#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "tray",
+          "sign-0",
+          "sign-1",
+          "bell",
+          "feather",
+          "basket",
+          "card-eagle-1",
+          "card-vulture-2",
+          "card-crow-3",
+          "card-bat-4",
+          "card-ostrich-5",
+          "card-locust-6",
+          "card-bee-7",
+          "card-fly-8",
+          "jahiz-body",
+          "jahiz-arm",
+          "jahiz-head",
+          "jahiz-headBlink",
+          "girl-leg",
+          "girl-body",
+          "girl-arm",
+          "girl-head",
+          "girl-headBlink",
+          "girl-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "focus",
+          "sparkle"
+        ],
+        "textureBytes": 19995264,
+        "largestTextures": [
+          {
+            "key": "jahiz-room#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "jahiz-room#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "jahiz-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "tray",
+            "width": 270,
+            "height": 462,
+            "bytes": 498960
+          }
+        ],
+        "objects": 48,
+        "tweens": 0,
+        "frames": {
+          "frames": 799,
+          "durationMs": 6742.6,
+          "meanMs": 8.439,
+          "p50Ms": 8.3,
+          "p95Ms": 11.9,
+          "p99Ms": 14.6,
+          "maxMs": 33.2,
+          "minMs": 1.3,
+          "over16_7": 3,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 118.5
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 5,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "alhambra",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 50,
+        "textureKeys": [
+          "alhambra-court#0",
+          "alhambra-court#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "spout-explorer-dry",
+          "spout-explorer-wet",
+          "piece-0",
+          "piece-1",
+          "piece-2",
+          "piece-3",
+          "piece-4",
+          "piece-5",
+          "piece-6",
+          "piece-7",
+          "piece-8",
+          "piece-9",
+          "piece-10",
+          "piece-11",
+          "piece-12",
+          "piece-13",
+          "piece-14",
+          "piece-15",
+          "atlas-page",
+          "feather",
+          "waterkeeper-body",
+          "waterkeeper-arm",
+          "waterkeeper-head",
+          "waterkeeper-headBlink",
+          "girl-leg",
+          "girl-body",
+          "girl-arm",
+          "girl-head",
+          "girl-headBlink",
+          "girl-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "sparkle"
+        ],
+        "textureBytes": 25262568,
+        "largestTextures": [
+          {
+            "key": "alhambra-court#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "alhambra-court#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "spout-explorer-dry",
+            "width": 660,
+            "height": 495,
+            "bytes": 1306800
+          },
+          {
+            "key": "spout-explorer-wet",
+            "width": 660,
+            "height": 495,
+            "bytes": 1306800
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          }
+        ],
+        "objects": 51,
+        "tweens": 0,
+        "frames": {
+          "frames": 791,
+          "durationMs": 6710.6,
+          "meanMs": 8.484,
+          "p50Ms": 8.4,
+          "p95Ms": 12,
+          "p99Ms": 14.8,
+          "maxMs": 29.4,
+          "minMs": 2.8,
+          "over16_7": 3,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 117.873
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 3,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    },
+    {
+      "room": "samarkand",
+      "where": {
+        "x": 250,
+        "y": 624,
+        "grounded": true,
+        "near": null
+      },
+      "painted": {
+        "bird": false,
+        "keeper": false,
+        "backdrop": false,
+        "doors": false,
+        "props": [],
+        "faces": []
+      },
+      "info": {
+        "renderer": "webgl",
+        "canvas": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1,
+        "textures": 71,
+        "textureKeys": [
+          "samarkand-workshop#0",
+          "samarkand-workshop#1",
+          "glow",
+          "door-dark",
+          "door-lit",
+          "card-explorer-cut-plain",
+          "card-explorer-cut-held",
+          "card-explorer-cut-stopped",
+          "card-explorer-pound-plain",
+          "card-explorer-pound-held",
+          "card-explorer-pound-stopped",
+          "card-explorer-size-plain",
+          "card-explorer-size-held",
+          "card-explorer-size-stopped",
+          "card-explorer-lift-plain",
+          "card-explorer-lift-held",
+          "card-explorer-lift-stopped",
+          "card-explorer-dry-plain",
+          "card-explorer-dry-held",
+          "card-explorer-dry-stopped",
+          "card-explorer-polish-plain",
+          "card-explorer-polish-held",
+          "card-explorer-polish-stopped",
+          "card-explorer-clean-bleach-plain",
+          "card-explorer-clean-bleach-held",
+          "card-explorer-clean-bleach-stopped",
+          "material-pieces",
+          "material-clean",
+          "material-white",
+          "material-pulp",
+          "material-sized",
+          "material-wet-sheet",
+          "material-dry-sheet",
+          "material-paper",
+          "card-shadow-7",
+          "card-ring-7",
+          "slot-7-0",
+          "slot-7-1",
+          "slot-7-2",
+          "slot-7-3",
+          "slot-7-4",
+          "slot-7-5",
+          "slot-7-6",
+          "bell",
+          "feather",
+          "spare-mould",
+          "maker-body",
+          "maker-arm",
+          "maker-head",
+          "maker-headBlink",
+          "child-leg",
+          "child-body",
+          "child-arm",
+          "child-head",
+          "child-headBlink",
+          "child-satchel",
+          "keeper-leg",
+          "keeper-body",
+          "keeper-arm",
+          "keeper-head",
+          "keeper-headBlink",
+          "keeper-satchel",
+          "bird-body",
+          "bird-tail",
+          "bird-wing",
+          "bird-wingOpen",
+          "bird-head",
+          "bird-headBlink",
+          "bird-crest",
+          "bird-legs",
+          "sparkle"
+        ],
+        "textureBytes": 25224048,
+        "largestTextures": [
+          {
+            "key": "samarkand-workshop#0",
+            "width": 2045,
+            "height": 1080,
+            "bytes": 8834400
+          },
+          {
+            "key": "samarkand-workshop#1",
+            "width": 1557,
+            "height": 1080,
+            "bytes": 6726240
+          },
+          {
+            "key": "glow",
+            "width": 384,
+            "height": 384,
+            "bytes": 589824
+          },
+          {
+            "key": "maker-body",
+            "width": 315,
+            "height": 405,
+            "bytes": 510300
+          },
+          {
+            "key": "card-explorer-cut-plain",
+            "width": 222,
+            "height": 276,
+            "bytes": 245088
+          }
+        ],
+        "objects": 57,
+        "tweens": 0,
+        "frames": {
+          "frames": 764,
+          "durationMs": 6607.7,
+          "meanMs": 8.649,
+          "p50Ms": 8.5,
+          "p95Ms": 11.4,
+          "p99Ms": 15.5,
+          "maxMs": 17.6,
+          "minMs": 1.6,
+          "over16_7": 5,
+          "over33_3": 0,
+          "over50": 0,
+          "avgFps": 115.623
+        },
+        "painted": {
+          "bird": false,
+          "keeper": false,
+          "backdrop": false,
+          "doors": false,
+          "props": [],
+          "faces": []
+        },
+        "drawCalls": 3,
+        "soundsStarted": 3,
+        "saved": false
+      },
+      "errors": []
+    }
+  ]
+}

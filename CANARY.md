@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **The games fit check knows the "window too small" page.** At 1280×800 and 1440×900 in a browser window, the page is smaller than Hudhud needs and the game says so; the check now records that and moves on, instead of waiting for a room that cannot open. These were the two "timing faults" Copilot left open; the game was behaving as designed.
 - **Hudhud's journey has its painted frame.** The five panels of the opening story are ChatGPT's storybook pictures; the Atlas shows its painted hall above the book, dark until the journey is done and then restored, with the end of Chapter 1 beside it; and the sky shown between rooms is now each world's wide strip of land and sky. The older journey skies leave the media list. Without the media the drawn panels stay. The pictures are AI-made drafts.
 - **Hudhud's six townspeople are painted in their rooms.** The apprentice (al-Jazari), the girl (al-Tusi), the messenger (al-Kindi), the helper (al-Idrisi), the boy (Karima) and the papermaker (Samarkand) now stand as ChatGPT's storybook figures and speak with their painted faces, in place of the drawn cut-outs. Without the media the drawn ones stay. The pictures are AI-made drafts and imagine no real person.
 - **Granada shows ChatGPT's goods, map and status icons.** The 34 painted icons that passed the art intake (13 goods, 14 map marks, 8 status signs) are now in the list of pictures the game asks for. The market already shows the goods; the warnings and the steward's advice carry the warning and information signs, finished work carries the tick, and the region map draws the painted capital, port and valley marks in place of plain shapes. Without the media the game keeps its plain panels, as before. The pictures are AI-made drafts.
@@ -61,6 +62,7 @@ open a new block on top with the new version and today's date.
 - Granada reporting: recorded merged PR #8502 in the Copilot progress file.
 - Granada follow-ups: corrected the matrix tool cwd, mapped north-star selectors to real game elements, and added source-preserving icon repair plus refreshed 35-image art intake evidence.
 - Copilot art and checks: added cross-game art status, extended Granada GR-H art intake, refreshed gap/performance evidence and ran the 108-screen fit matrix.
+- Hudhud checks: added the cast inspector and 13-room fit coverage; chapter play, three-language accessibility, browser, 60-minute soak and 240-minute soak evidence was added.
 - Granada follow-up reporting: recorded merged PR #8504 and the F1–F3 verified counts.
 
 ### Added

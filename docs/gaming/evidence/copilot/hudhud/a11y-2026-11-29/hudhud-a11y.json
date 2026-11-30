@@ -1,0 +1,9244 @@
+{
+ "base": "http://127.0.0.1:4340",
+ "release": "20261129-9baecacdfb0",
+ "commit": "9baecacdfb0167683a39decee572e9c413107aa3",
+ "ran": "2026-11-29T20:24:36.638Z",
+ "machine": "darwin arm64",
+ "note": "Machine scan only: not WCAG conformance and not a screen-reader test. A pass on this machine is not a pass on the two reference machines.",
+ "states": [
+  {
+   "state": "atlas",
+   "lang": "en",
+   "capture": "hudhud-a11y-en-atlas.png",
+   "title": "Hudhud: The Atlas of Wonders · Chapter 1",
+   "dir": "ltr",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "x": -9999,
+     "y": 0,
+     "w": 122,
+     "h": 24,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "x": 817,
+     "y": 14,
+     "w": 221,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "x": 1058,
+     "y": 14,
+     "w": 114,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "Pause",
+     "x": 1182,
+     "y": 14,
+     "w": 80,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "x": 1272,
+     "y": 14,
+     "w": 96,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "Begin the journey",
+     "x": 93,
+     "y": 195,
+     "w": 172,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "button",
+     "role": "button",
+     "name": "World 1: Sky, Stars and Time",
+     "x": 449,
+     "y": 788,
+     "w": 44,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "World 2: Machines, Numbers and Codes",
+     "x": 501,
+     "y": 788,
+     "w": 46,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "World 3: Light, Earth, Water and Maps",
+     "x": 555,
+     "y": 788,
+     "w": 46,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "World 4: Medicine and Care",
+     "x": 610,
+     "y": 788,
+     "w": 47,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "World 5: Books, Schools and Language",
+     "x": 664,
+     "y": 788,
+     "w": 46,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "button",
+     "role": "button",
+     "name": "World 6: Journeys and Maps",
+     "x": 719,
+     "y": 788,
+     "w": 47,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "World 7: Seas, Trade and Golden Books",
+     "x": 773,
+     "y": 788,
+     "w": 45,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "World 8: Cities, Builders and Civic Care",
+     "x": 827,
+     "y": 788,
+     "w": 47,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "button",
+     "role": "button",
+     "name": "World 9: Nature, Animals and Wonders",
+     "x": 882,
+     "y": 788,
+     "w": 47,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "button",
+     "role": "button",
+     "name": "World 10: Voices, Wisdom and Society",
+     "x": 936,
+     "y": 788,
+     "w": 55,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "button",
+     "role": "button",
+     "name": "A girl explorer",
+     "x": 566,
+     "y": 874,
+     "w": 146,
+     "h": 164,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "button",
+     "role": "button",
+     "name": "A boy explorer",
+     "x": 728,
+     "y": 874,
+     "w": 146,
+     "h": 164,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Nasir al-Din al-Tusi",
+     "x": 93,
+     "y": 1309,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 20,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Jazari and the elephant clock",
+     "x": 419,
+     "y": 1198,
+     "w": 278,
+     "h": 68,
+     "tabIndex": 0
+    },
+    {
+     "order": 21,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Khwarizmi",
+     "x": 419,
+     "y": 1274,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 22,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Kindi",
+     "x": 419,
+     "y": 1326,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 23,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Ibn al-Haytham",
+     "x": 744,
+     "y": 1198,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 24,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Idrisi",
+     "x": 744,
+     "y": 1385,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 25,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Razi",
+     "x": 1070,
+     "y": 1376,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 26,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Karima al-Marwaziyya",
+     "x": 93,
+     "y": 1735,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 27,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Ibn Battuta",
+     "x": 419,
+     "y": 1577,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 28,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Coffee's journey",
+     "x": 744,
+     "y": 1756,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 29,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: The Alhambra",
+     "x": 1070,
+     "y": 1668,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 30,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Jahiz",
+     "x": 93,
+     "y": 2030,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 31,
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Samarqand",
+     "x": 419,
+     "y": 2299,
+     "w": 278,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 32,
+     "tag": "button",
+     "role": "button",
+     "name": "Read the opening again",
+     "x": 617,
+     "y": 2463,
+     "w": 206,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 33,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 91,
+     "y": 2846,
+     "w": 104,
+     "h": 18,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "Skip to the game",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 104,
+     "h": 18
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 139,
+    "minRatio": 8.69,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "ariaLabel": null,
+     "text": "Skip to the game"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "Hudhud: The Atlas of Wonders",
+     "ariaLabel": null,
+     "text": "Hudhud: The Atlas of Wonders"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "ariaLabel": null,
+     "text": "Watch the walkthrough · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "ariaLabel": null,
+     "text": "Full screen"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Pause",
+     "ariaLabel": null,
+     "text": "Pause"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "ariaLabel": null,
+     "text": "Settings"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "The Atlas of Stories",
+     "ariaLabel": null,
+     "text": "The Atlas of Stories"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Begin the journey",
+     "ariaLabel": null,
+     "text": "Begin the journey"
+    },
+    {
+     "tag": "canvas",
+     "role": "img",
+     "name": "The open Atlas: ten worlds, five pages each. 0 of 50 pages are home.",
+     "ariaLabel": "The open Atlas: ten worlds, five pages each. 0 of 50 pages are home.",
+     "text": ""
+    },
+    {
+     "tag": "div",
+     "role": "group",
+     "name": "book-hint",
+     "ariaLabel": null,
+     "text": "12345678910"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 1: Sky, Stars and Time",
+     "ariaLabel": "World 1: Sky, Stars and Time",
+     "text": "1"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 2: Machines, Numbers and Codes",
+     "ariaLabel": "World 2: Machines, Numbers and Codes",
+     "text": "2"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 3: Light, Earth, Water and Maps",
+     "ariaLabel": "World 3: Light, Earth, Water and Maps",
+     "text": "3"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 4: Medicine and Care",
+     "ariaLabel": "World 4: Medicine and Care",
+     "text": "4"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 5: Books, Schools and Language",
+     "ariaLabel": "World 5: Books, Schools and Language",
+     "text": "5"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 6: Journeys and Maps",
+     "ariaLabel": "World 6: Journeys and Maps",
+     "text": "6"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 7: Seas, Trade and Golden Books",
+     "ariaLabel": "World 7: Seas, Trade and Golden Books",
+     "text": "7"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 8: Cities, Builders and Civic Care",
+     "ariaLabel": "World 8: Cities, Builders and Civic Care",
+     "text": "8"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 9: Nature, Animals and Wonders",
+     "ariaLabel": "World 9: Nature, Animals and Wonders",
+     "text": "9"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "World 10: Voices, Wisdom and Society",
+     "ariaLabel": "World 10: Voices, Wisdom and Society",
+     "text": "10"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "A girl explorer",
+     "ariaLabel": null,
+     "text": "A girl explorer"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "A boy explorer",
+     "ariaLabel": null,
+     "text": "A boy explorer"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 1: Sky, Stars and Time",
+     "ariaLabel": null,
+     "text": "World 1: Sky, Stars and Time"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Nasir al-Din al-Tusi",
+     "ariaLabel": null,
+     "text": "Play: Nasir al-Din al-Tusi"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 2: Machines, Numbers and Codes",
+     "ariaLabel": null,
+     "text": "World 2: Machines, Numbers and Codes"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Jazari and the elephant clock",
+     "ariaLabel": null,
+     "text": "Play: al-Jazari and the elephant clock"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Khwarizmi",
+     "ariaLabel": null,
+     "text": "Play: al-Khwarizmi"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Kindi",
+     "ariaLabel": null,
+     "text": "Play: al-Kindi"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 3: Light, Earth, Water and Maps",
+     "ariaLabel": null,
+     "text": "World 3: Light, Earth, Water and Maps"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Ibn al-Haytham",
+     "ariaLabel": null,
+     "text": "Play: Ibn al-Haytham"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Idrisi",
+     "ariaLabel": null,
+     "text": "Play: al-Idrisi"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 4: Medicine and Care",
+     "ariaLabel": null,
+     "text": "World 4: Medicine and Care"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Razi",
+     "ariaLabel": null,
+     "text": "Play: al-Razi"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 5: Books, Schools and Language",
+     "ariaLabel": null,
+     "text": "World 5: Books, Schools and Language"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Karima al-Marwaziyya",
+     "ariaLabel": null,
+     "text": "Play: Karima al-Marwaziyya"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 6: Journeys and Maps",
+     "ariaLabel": null,
+     "text": "World 6: Journeys and Maps"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Ibn Battuta",
+     "ariaLabel": null,
+     "text": "Play: Ibn Battuta"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 7: Seas, Trade and Golden Books",
+     "ariaLabel": null,
+     "text": "World 7: Seas, Trade and Golden Books"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Coffee's journey",
+     "ariaLabel": null,
+     "text": "Play: Coffee's journey"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 8: Cities, Builders and Civic Care",
+     "ariaLabel": null,
+     "text": "World 8: Cities, Builders and Civic Care"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: The Alhambra",
+     "ariaLabel": null,
+     "text": "Play: The Alhambra"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 9: Nature, Animals and Wonders",
+     "ariaLabel": null,
+     "text": "World 9: Nature, Animals and Wonders"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: al-Jahiz",
+     "ariaLabel": null,
+     "text": "Play: al-Jahiz"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "World 10: Voices, Wisdom and Society",
+     "ariaLabel": null,
+     "text": "World 10: Voices, Wisdom and Society"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play: Samarqand",
+     "ariaLabel": null,
+     "text": "Play: Samarqand"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Read the opening again",
+     "ariaLabel": null,
+     "text": "Read the opening again"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Museum note",
+     "ariaLabel": null,
+     "text": "Museum note"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Controls",
+     "ariaLabel": null,
+     "text": "Controls"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "Hudhud: There! A page of the Atlas blew in here. Its ink has gone pale.",
+     "ariaLabel": null,
+     "text": "Hudhud: There! A page of the Atlas blew in here. Its ink has gone pale."
+    }
+   ],
+   "counts": {
+    "tabbables": 33,
+    "buttons": 52,
+    "links": 3,
+    "sheets": 0
+   }
+  },
+  {
+   "state": "talk",
+   "lang": "en",
+   "capture": "hudhud-a11y-en-talk.png",
+   "title": "Hudhud: The Atlas of Wonders · Chapter 1",
+   "dir": "ltr",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "x": -9999,
+     "y": -635,
+     "w": 122,
+     "h": 24,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "x": 649,
+     "y": -621,
+     "w": 221,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "x": 890,
+     "y": -621,
+     "w": 158,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "x": 1058,
+     "y": -621,
+     "w": 114,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "Pause",
+     "x": 1182,
+     "y": -621,
+     "w": 80,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "x": 1272,
+     "y": -621,
+     "w": 96,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "The workshop, as a picture. The list after it says the same in words.",
+     "x": 133,
+     "y": -567,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "Next",
+     "x": 197,
+     "y": -447,
+     "w": 72,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "What was said",
+     "x": 277,
+     "y": -447,
+     "w": 141,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "Skip the talk",
+     "x": 426,
+     "y": -447,
+     "w": 125,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 746,
+     "y": 541,
+     "w": 104,
+     "h": 18,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "Skip to the game",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 104,
+     "h": 18
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 38,
+    "minRatio": 9.76,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "ariaLabel": null,
+     "text": "Skip to the game"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "Hudhud: The Atlas of Wonders",
+     "ariaLabel": null,
+     "text": "Hudhud: The Atlas of Wonders"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "ariaLabel": null,
+     "text": "Watch the walkthrough · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "ariaLabel": null,
+     "text": "Back to the Atlas"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "ariaLabel": null,
+     "text": "Full screen"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Pause",
+     "ariaLabel": null,
+     "text": "Pause"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "ariaLabel": null,
+     "text": "Settings"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "The workshop, as a picture. The list after it says the same in words.",
+     "ariaLabel": "The workshop, as a picture. The list after it says the same in words.",
+     "text": "◀▶Touch▲"
+    },
+    {
+     "tag": "div",
+     "role": "group",
+     "name": "HudhudThere! A page of the Atlas blew in here. Its ink has gone pale.There! A page of the Atlas blew in here. Its ink ha",
+     "ariaLabel": null,
+     "text": "HudhudThere! A page of the Atlas blew in here. Its ink has gone pale.There! A page of the Atlas blew"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Next",
+     "ariaLabel": null,
+     "text": "Next"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "What was said",
+     "ariaLabel": null,
+     "text": "What was said"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Skip the talk",
+     "ariaLabel": null,
+     "text": "Skip the talk"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "The scene in words",
+     "ariaLabel": null,
+     "text": "The scene in words"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 1, by the shutter: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 1, by the shutter: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 2, near the floor: leaning down to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 2, near the floor: leaning down to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 3, in the middle: laid flat, out of the beam's way",
+     "ariaLabel": null,
+     "text": "Turn mirror 3, in the middle: laid flat, out of the beam's way"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 4, on the high shelf: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 4, on the high shelf: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 5, above the page: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 5, above the page: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 6, under the books: laid flat, out of the beam's way",
+     "ariaLabel": null,
+     "text": "Turn mirror 6, under the books: laid flat, out of the beam's way"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to Ibn al-Haytham",
+     "ariaLabel": null,
+     "text": "Go to Ibn al-Haytham"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the workshop cat",
+     "ariaLabel": null,
+     "text": "Go to the workshop cat"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the Atlas page",
+     "ariaLabel": null,
+     "text": "Go to the Atlas page"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the curtain cord",
+     "ariaLabel": null,
+     "text": "Go to the curtain cord"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to a feather in the garden",
+     "ariaLabel": null,
+     "text": "Go to a feather in the garden"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Museum note",
+     "ariaLabel": null,
+     "text": "Museum note"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Controls",
+     "ariaLabel": null,
+     "text": "Controls"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "Hudhud: There! A page of the Atlas blew in here. Its ink has gone pale.",
+     "ariaLabel": null,
+     "text": "Hudhud: There! A page of the Atlas blew in here. Its ink has gone pale."
+    }
+   ],
+   "counts": {
+    "tabbables": 11,
+    "buttons": 52,
+    "links": 3,
+    "sheets": 0
+   }
+  },
+  {
+   "state": "settings-sheet",
+   "lang": "en",
+   "capture": "hudhud-a11y-en-settings-sheet.png",
+   "title": "Hudhud: The Atlas of Wonders · Chapter 1",
+   "dir": "ltr",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "x": -9999,
+     "y": 0,
+     "w": 122,
+     "h": 24,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "x": 649,
+     "y": 14,
+     "w": 221,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "x": 890,
+     "y": 14,
+     "w": 158,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "x": 1058,
+     "y": 14,
+     "w": 114,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "Pause",
+     "x": 1182,
+     "y": 14,
+     "w": 80,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "x": 1272,
+     "y": 14,
+     "w": 96,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "The workshop, as a picture. The list after it says the same in words.",
+     "x": 133,
+     "y": 68,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "Left",
+     "x": 147,
+     "y": 650,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "Right",
+     "x": 221,
+     "y": 650,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "Touch",
+     "x": 1128,
+     "y": 650,
+     "w": 91,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "Fly",
+     "x": 1229,
+     "y": 650,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 746,
+     "y": 1176,
+     "w": 104,
+     "h": 18,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "select",
+     "role": "combobox",
+     "name": "explorer",
+     "x": 615,
+     "y": 92,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "select",
+     "role": "combobox",
+     "name": "medium",
+     "x": 615,
+     "y": 237,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 619,
+     "y": 292,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 619,
+     "y": 332,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "input",
+     "role": "slider",
+     "name": "1",
+     "x": 617,
+     "y": 371,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "select",
+     "role": "combobox",
+     "name": "40",
+     "x": 615,
+     "y": 425,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "x": 615,
+     "y": 519,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 20,
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "x": 615,
+     "y": 571,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 21,
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "x": 615,
+     "y": 623,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 22,
+     "tag": "select",
+     "role": "combobox",
+     "name": "3",
+     "x": 615,
+     "y": 675,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 23,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.6",
+     "x": 617,
+     "y": 771,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 24,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "x": 617,
+     "y": 827,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 25,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "x": 617,
+     "y": 883,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 26,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 619,
+     "y": 940,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 27,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 619,
+     "y": 980,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 28,
+     "tag": "button",
+     "role": "button",
+     "name": "Left: ←, A. Change",
+     "x": 386,
+     "y": 1067,
+     "w": 171,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 29,
+     "tag": "button",
+     "role": "button",
+     "name": "Right: →, D. Change",
+     "x": 386,
+     "y": 1127,
+     "w": 181,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 30,
+     "tag": "button",
+     "role": "button",
+     "name": "Fly: Space, ↑, W. Change",
+     "x": 386,
+     "y": 1187,
+     "w": 219,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 31,
+     "tag": "button",
+     "role": "button",
+     "name": "Drop from a perch: ↓, S. Change",
+     "x": 386,
+     "y": 1247,
+     "w": 272,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 32,
+     "tag": "button",
+     "role": "button",
+     "name": "Touch: E, Enter. Change",
+     "x": 386,
+     "y": 1307,
+     "w": 209,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 33,
+     "tag": "button",
+     "role": "button",
+     "name": "Put the keys back as they were",
+     "x": 386,
+     "y": 1367,
+     "w": 260,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 34,
+     "tag": "button",
+     "role": "button",
+     "name": "Save now",
+     "x": 386,
+     "y": 1591,
+     "w": 105,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 35,
+     "tag": "button",
+     "role": "button",
+     "name": "Export save",
+     "x": 499,
+     "y": 1591,
+     "w": 121,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 36,
+     "tag": "button",
+     "role": "button",
+     "name": "Import save",
+     "x": 628,
+     "y": 1591,
+     "w": 121,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 37,
+     "tag": "button",
+     "role": "button",
+     "name": "Fly, and go on in a talk: button 1. Change",
+     "x": 386,
+     "y": 1693,
+     "w": 328,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 38,
+     "tag": "button",
+     "role": "button",
+     "name": "Back: button 2. Change",
+     "x": 386,
+     "y": 1753,
+     "w": 206,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 39,
+     "tag": "button",
+     "role": "button",
+     "name": "Touch: button 3. Change",
+     "x": 386,
+     "y": 1813,
+     "w": 214,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 40,
+     "tag": "button",
+     "role": "button",
+     "name": "Pause: button 10. Change",
+     "x": 386,
+     "y": 1873,
+     "w": 221,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 41,
+     "tag": "button",
+     "role": "button",
+     "name": "Put the keys back as they were",
+     "x": 386,
+     "y": 1933,
+     "w": 260,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 42,
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "x": 615,
+     "y": 2107,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 43,
+     "tag": "button",
+     "role": "button",
+     "name": "Close",
+     "x": 386,
+     "y": 2196,
+     "w": 80,
+     "h": 44,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "Skip to the game",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 104,
+     "h": 18
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 81,
+    "minRatio": 5.39,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "ariaLabel": null,
+     "text": "Skip to the game"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "Hudhud: The Atlas of Wonders",
+     "ariaLabel": null,
+     "text": "Hudhud: The Atlas of Wonders"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "ariaLabel": null,
+     "text": "Watch the walkthrough · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "ariaLabel": null,
+     "text": "Back to the Atlas"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "ariaLabel": null,
+     "text": "Full screen"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Pause",
+     "ariaLabel": null,
+     "text": "Pause"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "ariaLabel": null,
+     "text": "Settings"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "The workshop, as a picture. The list after it says the same in words.",
+     "ariaLabel": "The workshop, as a picture. The list after it says the same in words.",
+     "text": "◀▶Touch▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Left",
+     "ariaLabel": "Left",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Right",
+     "ariaLabel": "Right",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Touch",
+     "ariaLabel": null,
+     "text": "Touch"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Fly",
+     "ariaLabel": "Fly",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "The scene in words",
+     "ariaLabel": null,
+     "text": "The scene in words"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 1, by the shutter: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 1, by the shutter: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 2, near the floor: leaning down to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 2, near the floor: leaning down to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 3, in the middle: laid flat, out of the beam's way",
+     "ariaLabel": null,
+     "text": "Turn mirror 3, in the middle: laid flat, out of the beam's way"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 4, on the high shelf: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 4, on the high shelf: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 5, above the page: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 5, above the page: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 6, under the books: laid flat, out of the beam's way",
+     "ariaLabel": null,
+     "text": "Turn mirror 6, under the books: laid flat, out of the beam's way"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to Ibn al-Haytham",
+     "ariaLabel": null,
+     "text": "Go to Ibn al-Haytham"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the workshop cat",
+     "ariaLabel": null,
+     "text": "Go to the workshop cat"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the Atlas page",
+     "ariaLabel": null,
+     "text": "Go to the Atlas page"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the curtain cord",
+     "ariaLabel": null,
+     "text": "Go to the curtain cord"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to a feather in the garden",
+     "ariaLabel": null,
+     "text": "Go to a feather in the garden"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Museum note",
+     "ariaLabel": null,
+     "text": "Museum note"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Controls",
+     "ariaLabel": null,
+     "text": "Controls"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "Hudhud: There! A page of the Atlas blew in here. Its ink has gone pale.",
+     "ariaLabel": null,
+     "text": "Hudhud: There! A page of the Atlas blew in here. Its ink has gone pale."
+    },
+    {
+     "tag": "section",
+     "role": "dialog",
+     "name": "Settings",
+     "ariaLabel": "Settings",
+     "text": "SettingsWay of playingStoryExplorerChallengeStory: More flaps, a slower glide, and the mirrors that "
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Settings",
+     "ariaLabel": null,
+     "text": "Settings"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "explorer",
+     "ariaLabel": null,
+     "text": "StoryExplorerChallenge"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "medium",
+     "ariaLabel": null,
+     "text": "LowMediumHigh"
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "1",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "40",
+     "ariaLabel": null,
+     "text": "At onceSlowMediumFast"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "Your Storykeeper",
+     "ariaLabel": null,
+     "text": "Your Storykeeper"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "ariaLabel": null,
+     "text": "A girl explorerA boy explorer"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "ariaLabel": null,
+     "text": "Choice 1Choice 2Choice 3Choice 4"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "ariaLabel": null,
+     "text": "Choice 1Choice 2Choice 3"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "3",
+     "ariaLabel": null,
+     "text": "Choice 1Choice 2Choice 3Choice 4"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "Sound",
+     "ariaLabel": null,
+     "text": "Sound"
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.6",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "Keys",
+     "ariaLabel": null,
+     "text": "Keys"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Left: ←, A. Change",
+     "ariaLabel": null,
+     "text": "Left: ←, A. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Right: →, D. Change",
+     "ariaLabel": null,
+     "text": "Right: →, D. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Fly: Space, ↑, W. Change",
+     "ariaLabel": null,
+     "text": "Fly: Space, ↑, W. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Drop from a perch: ↓, S. Change",
+     "ariaLabel": null,
+     "text": "Drop from a perch: ↓, S. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Touch: E, Enter. Change",
+     "ariaLabel": null,
+     "text": "Touch: E, Enter. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Put the keys back as they were",
+     "ariaLabel": null,
+     "text": "Put the keys back as they were"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "Saving",
+     "ariaLabel": null,
+     "text": "Saving"
+    },
+    {
+     "tag": "p",
+     "role": "status",
+     "name": "Saved",
+     "ariaLabel": null,
+     "text": "Saved"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Save now",
+     "ariaLabel": null,
+     "text": "Save now"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Export save",
+     "ariaLabel": null,
+     "text": "Export save"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Import save",
+     "ariaLabel": null,
+     "text": "Import save"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "Gamepad buttons",
+     "ariaLabel": null,
+     "text": "Gamepad buttons"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Fly, and go on in a talk: button 1. Change",
+     "ariaLabel": null,
+     "text": "Fly, and go on in a talk: button 1. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Back: button 2. Change",
+     "ariaLabel": null,
+     "text": "Back: button 2. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Touch: button 3. Change",
+     "ariaLabel": null,
+     "text": "Touch: button 3. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Pause: button 10. Change",
+     "ariaLabel": null,
+     "text": "Pause: button 10. Change"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Put the keys back as they were",
+     "ariaLabel": null,
+     "text": "Put the keys back as they were"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "Save slot",
+     "ariaLabel": null,
+     "text": "Save slot"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "ariaLabel": null,
+     "text": "Slot 1Slot 2Slot 3"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Close",
+     "ariaLabel": null,
+     "text": "Close"
+    }
+   ],
+   "counts": {
+    "tabbables": 43,
+    "buttons": 67,
+    "links": 3,
+    "sheets": 1
+   },
+   "focusTrap": {
+    "sheetOpen": true,
+    "trapped": true,
+    "sequence": [
+     "in:select:StoryExplorerChallenge",
+     "in:select:LowMediumHigh",
+     "in:input:",
+     "in:input:",
+     "in:input:",
+     "in:select:At onceSlowMediumFast",
+     "in:select:A girl explorerA boy explorer",
+     "in:select:Choice 1Choice 2Choice 3Choice 4",
+     "in:select:Choice 1Choice 2Choice 3",
+     "in:select:Choice 1Choice 2Choice 3Choice 4",
+     "in:input:",
+     "in:input:",
+     "in:input:",
+     "in:input:"
+    ]
+   }
+  },
+  {
+   "state": "pause-sheet",
+   "lang": "en",
+   "capture": "hudhud-a11y-en-pause-sheet.png",
+   "title": "Hudhud: The Atlas of Wonders · Chapter 1",
+   "dir": "ltr",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "x": -9999,
+     "y": 0,
+     "w": 122,
+     "h": 24,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "x": 650,
+     "y": 14,
+     "w": 221,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "x": 890,
+     "y": 14,
+     "w": 158,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "x": 1059,
+     "y": 14,
+     "w": 114,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "Go on",
+     "x": 1183,
+     "y": 14,
+     "w": 79,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "x": 1272,
+     "y": 14,
+     "w": 96,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "The workshop, as a picture. The list after it says the same in words.",
+     "x": 133,
+     "y": 68,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "Left",
+     "x": 147,
+     "y": 650,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "Right",
+     "x": 221,
+     "y": 650,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "Touch",
+     "x": 1128,
+     "y": 650,
+     "w": 91,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "Fly",
+     "x": 1229,
+     "y": 650,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 746,
+     "y": 1176,
+     "w": 104,
+     "h": 18,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "Start the scene again",
+     "x": 386,
+     "y": 352,
+     "w": 190,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "Save now",
+     "x": 584,
+     "y": 352,
+     "w": 105,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "x": 697,
+     "y": 352,
+     "w": 96,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "button",
+     "role": "button",
+     "name": "Close",
+     "x": 386,
+     "y": 450,
+     "w": 80,
+     "h": 44,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "Skip to the game",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 104,
+     "h": 18
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 44,
+    "minRatio": 8.69,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "ariaLabel": null,
+     "text": "Skip to the game"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "Hudhud: The Atlas of Wonders",
+     "ariaLabel": null,
+     "text": "Hudhud: The Atlas of Wonders"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "ariaLabel": null,
+     "text": "Watch the walkthrough · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "ariaLabel": null,
+     "text": "Back to the Atlas"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "ariaLabel": null,
+     "text": "Full screen"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go on",
+     "ariaLabel": null,
+     "text": "Go on"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "ariaLabel": null,
+     "text": "Settings"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "The workshop, as a picture. The list after it says the same in words.",
+     "ariaLabel": "The workshop, as a picture. The list after it says the same in words.",
+     "text": "◀▶Touch▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Left",
+     "ariaLabel": "Left",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Right",
+     "ariaLabel": "Right",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Touch",
+     "ariaLabel": null,
+     "text": "Touch"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Fly",
+     "ariaLabel": "Fly",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "The scene in words",
+     "ariaLabel": null,
+     "text": "The scene in words"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 1, by the shutter: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 1, by the shutter: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 2, near the floor: leaning down to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 2, near the floor: leaning down to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 3, in the middle: laid flat, out of the beam's way",
+     "ariaLabel": null,
+     "text": "Turn mirror 3, in the middle: laid flat, out of the beam's way"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 4, on the high shelf: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 4, on the high shelf: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 5, above the page: leaning up to the right",
+     "ariaLabel": null,
+     "text": "Turn mirror 5, above the page: leaning up to the right"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Turn mirror 6, under the books: laid flat, out of the beam's way",
+     "ariaLabel": null,
+     "text": "Turn mirror 6, under the books: laid flat, out of the beam's way"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to Ibn al-Haytham",
+     "ariaLabel": null,
+     "text": "Go to Ibn al-Haytham"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the workshop cat",
+     "ariaLabel": null,
+     "text": "Go to the workshop cat"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the Atlas page",
+     "ariaLabel": null,
+     "text": "Go to the Atlas page"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to the curtain cord",
+     "ariaLabel": null,
+     "text": "Go to the curtain cord"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go to a feather in the garden",
+     "ariaLabel": null,
+     "text": "Go to a feather in the garden"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Museum note",
+     "ariaLabel": null,
+     "text": "Museum note"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Controls",
+     "ariaLabel": null,
+     "text": "Controls"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "Hudhud: There! A page of the Atlas blew in here. Its ink has gone pale.",
+     "ariaLabel": null,
+     "text": "Hudhud: There! A page of the Atlas blew in here. Its ink has gone pale."
+    },
+    {
+     "tag": "section",
+     "role": "dialog",
+     "name": "Paused",
+     "ariaLabel": "Paused",
+     "text": "PausedStart the scene againSave nowSettingsSavedClose"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Paused",
+     "ariaLabel": null,
+     "text": "Paused"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Start the scene again",
+     "ariaLabel": null,
+     "text": "Start the scene again"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Save now",
+     "ariaLabel": null,
+     "text": "Save now"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "ariaLabel": null,
+     "text": "Settings"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Close",
+     "ariaLabel": null,
+     "text": "Close"
+    }
+   ],
+   "counts": {
+    "tabbables": 16,
+    "buttons": 56,
+    "links": 3,
+    "sheets": 1
+   },
+   "focusTrap": {
+    "sheetOpen": true,
+    "trapped": true,
+    "sequence": [
+     "in:button:Start the scene again",
+     "in:button:Save now",
+     "in:button:Settings",
+     "in:button:Close",
+     "in:button:Start the scene again",
+     "in:button:Save now",
+     "in:button:Settings",
+     "in:button:Close",
+     "in:button:Start the scene again",
+     "in:button:Save now",
+     "in:button:Settings",
+     "in:button:Close",
+     "in:button:Start the scene again",
+     "in:button:Save now"
+    ]
+   }
+  },
+  {
+   "state": "results-sheet",
+   "lang": "en",
+   "capture": "hudhud-a11y-en-results-sheet.png",
+   "title": "Hudhud: The Atlas of Wonders · Chapter 1",
+   "dir": "ltr",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "x": -9999,
+     "y": -443,
+     "w": 122,
+     "h": 24,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "x": 649,
+     "y": -429,
+     "w": 221,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "x": 890,
+     "y": -429,
+     "w": 158,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "x": 1058,
+     "y": -429,
+     "w": 114,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "Pause",
+     "x": 1182,
+     "y": -429,
+     "w": 80,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "x": 1272,
+     "y": -429,
+     "w": 96,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "The workshop, as a picture. The list after it says the same in words.",
+     "x": 133,
+     "y": -375,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "Left",
+     "x": 147,
+     "y": 207,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "Right",
+     "x": 221,
+     "y": 207,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "Touch",
+     "x": 1128,
+     "y": 207,
+     "w": 91,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "Fly",
+     "x": 1229,
+     "y": 207,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "button",
+     "role": "button",
+     "name": "Go through the door",
+     "x": 152,
+     "y": 396,
+     "w": 192,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "Play again",
+     "x": 352,
+     "y": 396,
+     "w": 109,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "x": 470,
+     "y": 396,
+     "w": 158,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "a",
+     "role": "link",
+     "name": "In the museum: Ibn al-Haytham",
+     "x": 172,
+     "y": 1130,
+     "w": 227,
+     "h": 18,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "a",
+     "role": "link",
+     "name": "In the museum: The dark room",
+     "x": 172,
+     "y": 1160,
+     "w": 221,
+     "h": 18,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "a",
+     "role": "link",
+     "name": "In the museum: The Book of Optics",
+     "x": 172,
+     "y": 1190,
+     "w": 255,
+     "h": 18,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "button",
+     "role": "button",
+     "name": "Go through the door",
+     "x": 91,
+     "y": 1390,
+     "w": 603,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 746,
+     "y": 1692,
+     "w": 104,
+     "h": 18,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "Skip to the game",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "role": "link",
+     "name": "In the museum: Ibn al-Haytham",
+     "w": 227,
+     "h": 18
+    },
+    {
+     "role": "link",
+     "name": "In the museum: The dark room",
+     "w": 221,
+     "h": 18
+    },
+    {
+     "role": "link",
+     "name": "In the museum: The Book of Optics",
+     "w": 255,
+     "h": 18
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 104,
+     "h": 18
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 61,
+    "minRatio": 8.24,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Skip to the game",
+     "ariaLabel": null,
+     "text": "Skip to the game"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "Hudhud: The Atlas of Wonders",
+     "ariaLabel": null,
+     "text": "Hudhud: The Atlas of Wonders"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "Watch the walkthrough · YouTube",
+     "ariaLabel": null,
+     "text": "Watch the walkthrough · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "ariaLabel": null,
+     "text": "Back to the Atlas"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Full screen",
+     "ariaLabel": null,
+     "text": "Full screen"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Pause",
+     "ariaLabel": null,
+     "text": "Pause"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Settings",
+     "ariaLabel": null,
+     "text": "Settings"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "The workshop, as a picture. The list after it says the same in words.",
+     "ariaLabel": "The workshop, as a picture. The list after it says the same in words.",
+     "text": "◀▶Touch▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Left",
+     "ariaLabel": "Left",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Right",
+     "ariaLabel": "Right",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Touch",
+     "ariaLabel": null,
+     "text": "Touch"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Fly",
+     "ariaLabel": "Fly",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "The page is home, and the door is open",
+     "ariaLabel": null,
+     "text": "The page is home, and the door is open"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go through the door",
+     "ariaLabel": null,
+     "text": "Go through the door"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Play again",
+     "ariaLabel": null,
+     "text": "Play again"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Back to the Atlas",
+     "ariaLabel": null,
+     "text": "Back to the Atlas"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "The page is home",
+     "ariaLabel": null,
+     "text": "The page is home"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "Museum note",
+     "ariaLabel": null,
+     "text": "Museum note"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "In the museum: Ibn al-Haytham",
+     "ariaLabel": null,
+     "text": "In the museum: Ibn al-Haytham"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "In the museum: The dark room",
+     "ariaLabel": null,
+     "text": "In the museum: The dark room"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "In the museum: The Book of Optics",
+     "ariaLabel": null,
+     "text": "In the museum: The Book of Optics"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "The scene in words",
+     "ariaLabel": null,
+     "text": "The scene in words"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "Go through the door",
+     "ariaLabel": null,
+     "text": "Go through the door"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Museum note",
+     "ariaLabel": null,
+     "text": "Museum note"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "Controls",
+     "ariaLabel": null,
+     "text": "Controls"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "Hudhud: The door is open! Let us go through it.",
+     "ariaLabel": null,
+     "text": "Hudhud: The door is open! Let us go through it."
+    }
+   ],
+   "counts": {
+    "tabbables": 19,
+    "buttons": 45,
+    "links": 6,
+    "sheets": 0
+   },
+   "focusTrap": {
+    "sheetOpen": false,
+    "trapped": null,
+    "sequence": []
+   }
+  },
+  {
+   "state": "browser-errors",
+   "lang": "en",
+   "errors": []
+  },
+  {
+   "state": "atlas",
+   "lang": "ar",
+   "capture": "hudhud-a11y-ar-atlas.png",
+   "title": "هدهد: أطلس العجائب · الفصل الأول",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "x": 11354,
+     "y": 0,
+     "w": 85,
+     "h": 27,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "x": 406,
+     "y": 16,
+     "w": 153,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "x": 283,
+     "y": 14,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت",
+     "x": 171,
+     "y": 14,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "x": 72,
+     "y": 14,
+     "w": 89,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "ابدأ الرحلة",
+     "x": 1244,
+     "y": 209,
+     "w": 103,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ١: السماء والنجوم والزمن",
+     "x": 939,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٢: الآلات والأرقام والرموز",
+     "x": 886,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٣: الضوء والأرض والماء والخرائط",
+     "x": 834,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٤: الطب والعناية",
+     "x": 781,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٥: الكتب والمدارس واللغة",
+     "x": 728,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٦: الرحلات والخرائط",
+     "x": 676,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٧: البحار والتجارة والكتب الذهبية",
+     "x": 623,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٨: المدن والبنّاؤون والعناية بالمجتمع",
+     "x": 570,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٩: الطبيعة والحيوان والعجائب",
+     "x": 518,
+     "y": 811,
+     "w": 45,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ١٠: الأصوات والحكمة والمجتمع",
+     "x": 456,
+     "y": 811,
+     "w": 53,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "button",
+     "role": "button",
+     "name": "مستكشفة",
+     "x": 728,
+     "y": 903,
+     "w": 146,
+     "h": 167,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "button",
+     "role": "button",
+     "name": "مستكشف",
+     "x": 566,
+     "y": 903,
+     "w": 146,
+     "h": 167,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: نصير الدين الطوسي",
+     "x": 1070,
+     "y": 1364,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 20,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الجزري وساعة الفيل",
+     "x": 744,
+     "y": 1218,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 21,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الخوارزمي",
+     "x": 744,
+     "y": 1273,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 22,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الكندي",
+     "x": 744,
+     "y": 1329,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 23,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: ابن الهيثم",
+     "x": 419,
+     "y": 1218,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 24,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الإدريسي",
+     "x": 419,
+     "y": 1419,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 25,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الرازي",
+     "x": 93,
+     "y": 1437,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 26,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: كريمة المروزية",
+     "x": 1070,
+     "y": 1778,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 27,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: ابن بطوطة",
+     "x": 744,
+     "y": 1632,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 28,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: رحلة القهوة",
+     "x": 419,
+     "y": 1802,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 29,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: قصر الحمراء",
+     "x": 93,
+     "y": 1705,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 30,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الجاحظ",
+     "x": 1070,
+     "y": 2070,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 31,
+     "tag": "button",
+     "role": "button",
+     "name": "العب: سمرقند",
+     "x": 744,
+     "y": 2362,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 32,
+     "tag": "button",
+     "role": "button",
+     "name": "اقرأ البداية مرة أخرى",
+     "x": 643,
+     "y": 2540,
+     "w": 154,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 33,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 1248,
+     "y": 2933,
+     "w": 101,
+     "h": 19,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "w": 85,
+     "h": 27
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 19
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 139,
+    "minRatio": 8.69,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "ariaLabel": null,
+     "text": "انتقل إلى اللعبة"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "هدهد: أطلس العجائب",
+     "ariaLabel": null,
+     "text": "هدهد: أطلس العجائب"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "ariaLabel": null,
+     "text": "شاهد جولة اللعبة · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "ariaLabel": null,
+     "text": "ملء الشاشة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت",
+     "ariaLabel": null,
+     "text": "إيقاف مؤقت"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "ariaLabel": null,
+     "text": "الإعدادات"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "أطلس الحكايات",
+     "ariaLabel": null,
+     "text": "أطلس الحكايات"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ابدأ الرحلة",
+     "ariaLabel": null,
+     "text": "ابدأ الرحلة"
+    },
+    {
+     "tag": "canvas",
+     "role": "img",
+     "name": "الأطلس مفتوحًا: عشرة عوالم، وفي كل عالم خمس صفحات. عادت ٠ من ٥٠ صفحة إلى الأطلس.",
+     "ariaLabel": "الأطلس مفتوحًا: عشرة عوالم، وفي كل عالم خمس صفحات. عادت ٠ من ٥٠ صفحة إلى الأطلس.",
+     "text": ""
+    },
+    {
+     "tag": "div",
+     "role": "group",
+     "name": "book-hint",
+     "ariaLabel": null,
+     "text": "١٢٣٤٥٦٧٨٩١٠"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ١: السماء والنجوم والزمن",
+     "ariaLabel": "العالم ١: السماء والنجوم والزمن",
+     "text": "١"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٢: الآلات والأرقام والرموز",
+     "ariaLabel": "العالم ٢: الآلات والأرقام والرموز",
+     "text": "٢"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٣: الضوء والأرض والماء والخرائط",
+     "ariaLabel": "العالم ٣: الضوء والأرض والماء والخرائط",
+     "text": "٣"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٤: الطب والعناية",
+     "ariaLabel": "العالم ٤: الطب والعناية",
+     "text": "٤"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٥: الكتب والمدارس واللغة",
+     "ariaLabel": "العالم ٥: الكتب والمدارس واللغة",
+     "text": "٥"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٦: الرحلات والخرائط",
+     "ariaLabel": "العالم ٦: الرحلات والخرائط",
+     "text": "٦"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٧: البحار والتجارة والكتب الذهبية",
+     "ariaLabel": "العالم ٧: البحار والتجارة والكتب الذهبية",
+     "text": "٧"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٨: المدن والبنّاؤون والعناية بالمجتمع",
+     "ariaLabel": "العالم ٨: المدن والبنّاؤون والعناية بالمجتمع",
+     "text": "٨"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ٩: الطبيعة والحيوان والعجائب",
+     "ariaLabel": "العالم ٩: الطبيعة والحيوان والعجائب",
+     "text": "٩"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العالم ١٠: الأصوات والحكمة والمجتمع",
+     "ariaLabel": "العالم ١٠: الأصوات والحكمة والمجتمع",
+     "text": "١٠"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "مستكشفة",
+     "ariaLabel": null,
+     "text": "مستكشفة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "مستكشف",
+     "ariaLabel": null,
+     "text": "مستكشف"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ١: السماء والنجوم والزمن",
+     "ariaLabel": null,
+     "text": "العالم ١: السماء والنجوم والزمن"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: نصير الدين الطوسي",
+     "ariaLabel": null,
+     "text": "العب: نصير الدين الطوسي"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ٢: الآلات والأرقام والرموز",
+     "ariaLabel": null,
+     "text": "العالم ٢: الآلات والأرقام والرموز"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الجزري وساعة الفيل",
+     "ariaLabel": null,
+     "text": "العب: الجزري وساعة الفيل"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الخوارزمي",
+     "ariaLabel": null,
+     "text": "العب: الخوارزمي"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الكندي",
+     "ariaLabel": null,
+     "text": "العب: الكندي"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ٣: الضوء والأرض والماء والخرائط",
+     "ariaLabel": null,
+     "text": "العالم ٣: الضوء والأرض والماء والخرائط"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: ابن الهيثم",
+     "ariaLabel": null,
+     "text": "العب: ابن الهيثم"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الإدريسي",
+     "ariaLabel": null,
+     "text": "العب: الإدريسي"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ٤: الطب والعناية",
+     "ariaLabel": null,
+     "text": "العالم ٤: الطب والعناية"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الرازي",
+     "ariaLabel": null,
+     "text": "العب: الرازي"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ٥: الكتب والمدارس واللغة",
+     "ariaLabel": null,
+     "text": "العالم ٥: الكتب والمدارس واللغة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: كريمة المروزية",
+     "ariaLabel": null,
+     "text": "العب: كريمة المروزية"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ٦: الرحلات والخرائط",
+     "ariaLabel": null,
+     "text": "العالم ٦: الرحلات والخرائط"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: ابن بطوطة",
+     "ariaLabel": null,
+     "text": "العب: ابن بطوطة"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ٧: البحار والتجارة والكتب الذهبية",
+     "ariaLabel": null,
+     "text": "العالم ٧: البحار والتجارة والكتب الذهبية"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: رحلة القهوة",
+     "ariaLabel": null,
+     "text": "العب: رحلة القهوة"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ٨: المدن والبنّاؤون والعناية بالمجتمع",
+     "ariaLabel": null,
+     "text": "العالم ٨: المدن والبنّاؤون والعناية بالمجتمع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: قصر الحمراء",
+     "ariaLabel": null,
+     "text": "العب: قصر الحمراء"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ٩: الطبيعة والحيوان والعجائب",
+     "ariaLabel": null,
+     "text": "العالم ٩: الطبيعة والحيوان والعجائب"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: الجاحظ",
+     "ariaLabel": null,
+     "text": "العب: الجاحظ"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "العالم ١٠: الأصوات والحكمة والمجتمع",
+     "ariaLabel": null,
+     "text": "العالم ١٠: الأصوات والحكمة والمجتمع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب: سمرقند",
+     "ariaLabel": null,
+     "text": "العب: سمرقند"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اقرأ البداية مرة أخرى",
+     "ariaLabel": null,
+     "text": "اقرأ البداية مرة أخرى"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "ملاحظة من المتحف",
+     "ariaLabel": null,
+     "text": "ملاحظة من المتحف"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "التحكم",
+     "ariaLabel": null,
+     "text": "التحكم"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "هدهد: هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها.",
+     "ariaLabel": null,
+     "text": "هدهد: هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها."
+    }
+   ],
+   "counts": {
+    "tabbables": 33,
+    "buttons": 52,
+    "links": 3,
+    "sheets": 0
+   }
+  },
+  {
+   "state": "talk",
+   "lang": "ar",
+   "capture": "hudhud-a11y-ar-talk.png",
+   "title": "هدهد: أطلس العجائب · الفصل الأول",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "x": 11354,
+     "y": -680,
+     "w": 85,
+     "h": 27,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "x": 554,
+     "y": -664,
+     "w": 153,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "x": 396,
+     "y": -666,
+     "w": 138,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "x": 283,
+     "y": -666,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت",
+     "x": 171,
+     "y": -666,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "x": 72,
+     "y": -666,
+     "w": 89,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "x": 133,
+     "y": -609,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "التالي",
+     "x": 1168,
+     "y": -486,
+     "w": 76,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "ما قيل",
+     "x": 1089,
+     "y": -486,
+     "w": 71,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "تخطَّ الحديث",
+     "x": 976,
+     "y": -486,
+     "w": 105,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 593,
+     "y": 470,
+     "w": 101,
+     "h": 19,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "w": 85,
+     "h": 27
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 19
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 38,
+    "minRatio": 9.76,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "ariaLabel": null,
+     "text": "انتقل إلى اللعبة"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "هدهد: أطلس العجائب",
+     "ariaLabel": null,
+     "text": "هدهد: أطلس العجائب"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "ariaLabel": null,
+     "text": "شاهد جولة اللعبة · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "ariaLabel": null,
+     "text": "العودة إلى الأطلس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "ariaLabel": null,
+     "text": "ملء الشاشة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت",
+     "ariaLabel": null,
+     "text": "إيقاف مؤقت"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "ariaLabel": null,
+     "text": "الإعدادات"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "ariaLabel": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "text": "◀▶المس▲"
+    },
+    {
+     "tag": "div",
+     "role": "group",
+     "name": "هدهدهناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها.هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها.التاليما قيلتخطَّ ",
+     "ariaLabel": null,
+     "text": "هدهدهناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها.هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبره"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "التالي",
+     "ariaLabel": null,
+     "text": "التالي"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ما قيل",
+     "ariaLabel": null,
+     "text": "ما قيل"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "تخطَّ الحديث",
+     "ariaLabel": null,
+     "text": "تخطَّ الحديث"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "المشهد بالكلمات",
+     "ariaLabel": null,
+     "text": "المشهد بالكلمات"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 1، عند المصراع: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 1، عند المصراع: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 2، قرب الأرض: مائلة إلى الأسفل نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 2، قرب الأرض: مائلة إلى الأسفل نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 3، في الوسط: مبسوطة، بعيدًا عن طريق الشعاع",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 3، في الوسط: مبسوطة، بعيدًا عن طريق الشعاع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 4، على الرف العالي: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 4، على الرف العالي: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 5، فوق الصفحة: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 5، فوق الصفحة: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 6، تحت الكتب: مبسوطة، بعيدًا عن طريق الشعاع",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 6، تحت الكتب: مبسوطة، بعيدًا عن طريق الشعاع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى ابن الهيثم",
+     "ariaLabel": null,
+     "text": "اذهب إلى ابن الهيثم"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى قطة الورشة",
+     "ariaLabel": null,
+     "text": "اذهب إلى قطة الورشة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى صفحة الأطلس",
+     "ariaLabel": null,
+     "text": "اذهب إلى صفحة الأطلس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى حبل الستارة",
+     "ariaLabel": null,
+     "text": "اذهب إلى حبل الستارة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى ريشة في الحديقة",
+     "ariaLabel": null,
+     "text": "اذهب إلى ريشة في الحديقة"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "ملاحظة من المتحف",
+     "ariaLabel": null,
+     "text": "ملاحظة من المتحف"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "التحكم",
+     "ariaLabel": null,
+     "text": "التحكم"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "هدهد: هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها.",
+     "ariaLabel": null,
+     "text": "هدهد: هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها."
+    }
+   ],
+   "counts": {
+    "tabbables": 11,
+    "buttons": 52,
+    "links": 3,
+    "sheets": 0
+   }
+  },
+  {
+   "state": "settings-sheet",
+   "lang": "ar",
+   "capture": "hudhud-a11y-ar-settings-sheet.png",
+   "title": "هدهد: أطلس العجائب · الفصل الأول",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "x": 11354,
+     "y": 0,
+     "w": 85,
+     "h": 27,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "x": 554,
+     "y": 16,
+     "w": 153,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "x": 396,
+     "y": 14,
+     "w": 138,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "x": 283,
+     "y": 14,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت",
+     "x": 171,
+     "y": 14,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "x": 72,
+     "y": 14,
+     "w": 89,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "x": 133,
+     "y": 71,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "يسار",
+     "x": 147,
+     "y": 653,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "يمين",
+     "x": 221,
+     "y": 653,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "المس",
+     "x": 1146,
+     "y": 653,
+     "w": 73,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "حلّق",
+     "x": 1229,
+     "y": 653,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 593,
+     "y": 1150,
+     "w": 101,
+     "h": 19,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "select",
+     "role": "combobox",
+     "name": "explorer",
+     "x": 386,
+     "y": 97,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "select",
+     "role": "combobox",
+     "name": "medium",
+     "x": 386,
+     "y": 229,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 796,
+     "y": 284,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 796,
+     "y": 324,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "input",
+     "role": "slider",
+     "name": "1",
+     "x": 384,
+     "y": 363,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "select",
+     "role": "combobox",
+     "name": "40",
+     "x": 386,
+     "y": 417,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "x": 386,
+     "y": 514,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 20,
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "x": 386,
+     "y": 566,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 21,
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "x": 386,
+     "y": 618,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 22,
+     "tag": "select",
+     "role": "combobox",
+     "name": "3",
+     "x": 386,
+     "y": 670,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 23,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.6",
+     "x": 384,
+     "y": 769,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 24,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "x": 384,
+     "y": 825,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 25,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "x": 384,
+     "y": 881,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 26,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 796,
+     "y": 938,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 27,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 796,
+     "y": 978,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 28,
+     "tag": "button",
+     "role": "button",
+     "name": "يسار: ←, A. تغيير",
+     "x": 907,
+     "y": 1068,
+     "w": 147,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 29,
+     "tag": "button",
+     "role": "button",
+     "name": "يمين: →, D. تغيير",
+     "x": 910,
+     "y": 1132,
+     "w": 144,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 30,
+     "tag": "button",
+     "role": "button",
+     "name": "حلّق: Space, ↑, W. تغيير",
+     "x": 861,
+     "y": 1195,
+     "w": 193,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 31,
+     "tag": "button",
+     "role": "button",
+     "name": "النزول من المجثم: ↓, S. تغيير",
+     "x": 850,
+     "y": 1258,
+     "w": 204,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 32,
+     "tag": "button",
+     "role": "button",
+     "name": "المس: E, Enter. تغيير",
+     "x": 889,
+     "y": 1321,
+     "w": 165,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 33,
+     "tag": "button",
+     "role": "button",
+     "name": "أعد المفاتيح كما كانت",
+     "x": 900,
+     "y": 1384,
+     "w": 154,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 34,
+     "tag": "button",
+     "role": "button",
+     "name": "احفظ الآن",
+     "x": 962,
+     "y": 1606,
+     "w": 92,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 35,
+     "tag": "button",
+     "role": "button",
+     "name": "تصدير الحفظ",
+     "x": 842,
+     "y": 1606,
+     "w": 112,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 36,
+     "tag": "button",
+     "role": "button",
+     "name": "استيراد حفظ",
+     "x": 725,
+     "y": 1606,
+     "w": 108,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 37,
+     "tag": "button",
+     "role": "button",
+     "name": "الطيران، والمتابعة في الحديث: الزر ١. تغيير",
+     "x": 776,
+     "y": 1714,
+     "w": 278,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 38,
+     "tag": "button",
+     "role": "button",
+     "name": "رجوع: الزر ٢. تغيير",
+     "x": 906,
+     "y": 1777,
+     "w": 148,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 39,
+     "tag": "button",
+     "role": "button",
+     "name": "المس: الزر ٣. تغيير",
+     "x": 910,
+     "y": 1840,
+     "w": 144,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 40,
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت: الزر ١٠. تغيير",
+     "x": 861,
+     "y": 1904,
+     "w": 193,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 41,
+     "tag": "button",
+     "role": "button",
+     "name": "أعد المفاتيح كما كانت",
+     "x": 900,
+     "y": 1967,
+     "w": 154,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 42,
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "x": 386,
+     "y": 2131,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 43,
+     "tag": "button",
+     "role": "button",
+     "name": "إغلاق",
+     "x": 982,
+     "y": 2223,
+     "w": 72,
+     "h": 47,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "w": 85,
+     "h": 27
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 19
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 81,
+    "minRatio": 5.39,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "ariaLabel": null,
+     "text": "انتقل إلى اللعبة"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "هدهد: أطلس العجائب",
+     "ariaLabel": null,
+     "text": "هدهد: أطلس العجائب"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "ariaLabel": null,
+     "text": "شاهد جولة اللعبة · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "ariaLabel": null,
+     "text": "العودة إلى الأطلس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "ariaLabel": null,
+     "text": "ملء الشاشة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت",
+     "ariaLabel": null,
+     "text": "إيقاف مؤقت"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "ariaLabel": null,
+     "text": "الإعدادات"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "ariaLabel": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "text": "◀▶المس▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "يسار",
+     "ariaLabel": "يسار",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "يمين",
+     "ariaLabel": "يمين",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "المس",
+     "ariaLabel": null,
+     "text": "المس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "حلّق",
+     "ariaLabel": "حلّق",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "المشهد بالكلمات",
+     "ariaLabel": null,
+     "text": "المشهد بالكلمات"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 1، عند المصراع: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 1، عند المصراع: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 2، قرب الأرض: مائلة إلى الأسفل نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 2، قرب الأرض: مائلة إلى الأسفل نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 3، في الوسط: مبسوطة، بعيدًا عن طريق الشعاع",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 3، في الوسط: مبسوطة، بعيدًا عن طريق الشعاع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 4، على الرف العالي: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 4، على الرف العالي: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 5، فوق الصفحة: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 5، فوق الصفحة: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 6، تحت الكتب: مبسوطة، بعيدًا عن طريق الشعاع",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 6، تحت الكتب: مبسوطة، بعيدًا عن طريق الشعاع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى ابن الهيثم",
+     "ariaLabel": null,
+     "text": "اذهب إلى ابن الهيثم"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى قطة الورشة",
+     "ariaLabel": null,
+     "text": "اذهب إلى قطة الورشة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى صفحة الأطلس",
+     "ariaLabel": null,
+     "text": "اذهب إلى صفحة الأطلس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى حبل الستارة",
+     "ariaLabel": null,
+     "text": "اذهب إلى حبل الستارة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى ريشة في الحديقة",
+     "ariaLabel": null,
+     "text": "اذهب إلى ريشة في الحديقة"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "ملاحظة من المتحف",
+     "ariaLabel": null,
+     "text": "ملاحظة من المتحف"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "التحكم",
+     "ariaLabel": null,
+     "text": "التحكم"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "هدهد: هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها.",
+     "ariaLabel": null,
+     "text": "هدهد: هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها."
+    },
+    {
+     "tag": "section",
+     "role": "dialog",
+     "name": "الإعدادات",
+     "ariaLabel": "الإعدادات",
+     "text": "الإعداداتطريقة اللعبالحكايةالمستكشفالتحديالحكاية: رفرفات أكثر، وانسياب أبطأ، وتتوهج المرايا التي تحت"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "الإعدادات",
+     "ariaLabel": null,
+     "text": "الإعدادات"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "explorer",
+     "ariaLabel": null,
+     "text": "الحكايةالمستكشفالتحدي"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "medium",
+     "ariaLabel": null,
+     "text": "منخفضةمتوسطةعالية"
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "1",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "40",
+     "ariaLabel": null,
+     "text": "فورًابطيئةمتوسطةسريعة"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "حافظ الحكايات الخاص بك",
+     "ariaLabel": null,
+     "text": "حافظ الحكايات الخاص بك"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "ariaLabel": null,
+     "text": "مستكشفةمستكشف"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "ariaLabel": null,
+     "text": "الخيار ١الخيار ٢الخيار ٣الخيار ٤"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "ariaLabel": null,
+     "text": "الخيار ١الخيار ٢الخيار ٣"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "3",
+     "ariaLabel": null,
+     "text": "الخيار ١الخيار ٢الخيار ٣الخيار ٤"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "الصوت",
+     "ariaLabel": null,
+     "text": "الصوت"
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.6",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "المفاتيح",
+     "ariaLabel": null,
+     "text": "المفاتيح"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "يسار: ←, A. تغيير",
+     "ariaLabel": null,
+     "text": "يسار: ←, A. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "يمين: →, D. تغيير",
+     "ariaLabel": null,
+     "text": "يمين: →, D. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "حلّق: Space, ↑, W. تغيير",
+     "ariaLabel": null,
+     "text": "حلّق: Space, ↑, W. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "النزول من المجثم: ↓, S. تغيير",
+     "ariaLabel": null,
+     "text": "النزول من المجثم: ↓, S. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "المس: E, Enter. تغيير",
+     "ariaLabel": null,
+     "text": "المس: E, Enter. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أعد المفاتيح كما كانت",
+     "ariaLabel": null,
+     "text": "أعد المفاتيح كما كانت"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "الحفظ",
+     "ariaLabel": null,
+     "text": "الحفظ"
+    },
+    {
+     "tag": "p",
+     "role": "status",
+     "name": "حُفظ",
+     "ariaLabel": null,
+     "text": "حُفظ"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "احفظ الآن",
+     "ariaLabel": null,
+     "text": "احفظ الآن"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "تصدير الحفظ",
+     "ariaLabel": null,
+     "text": "تصدير الحفظ"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "استيراد حفظ",
+     "ariaLabel": null,
+     "text": "استيراد حفظ"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "أزرار ذراع التحكم",
+     "ariaLabel": null,
+     "text": "أزرار ذراع التحكم"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "الطيران، والمتابعة في الحديث: الزر ١. تغيير",
+     "ariaLabel": null,
+     "text": "الطيران، والمتابعة في الحديث: الزر ١. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "رجوع: الزر ٢. تغيير",
+     "ariaLabel": null,
+     "text": "رجوع: الزر ٢. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "المس: الزر ٣. تغيير",
+     "ariaLabel": null,
+     "text": "المس: الزر ٣. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت: الزر ١٠. تغيير",
+     "ariaLabel": null,
+     "text": "إيقاف مؤقت: الزر ١٠. تغيير"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أعد المفاتيح كما كانت",
+     "ariaLabel": null,
+     "text": "أعد المفاتيح كما كانت"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "خانة الحفظ",
+     "ariaLabel": null,
+     "text": "خانة الحفظ"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "ariaLabel": null,
+     "text": "الخانة ١الخانة ٢الخانة ٣"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "إغلاق",
+     "ariaLabel": null,
+     "text": "إغلاق"
+    }
+   ],
+   "counts": {
+    "tabbables": 43,
+    "buttons": 67,
+    "links": 3,
+    "sheets": 1
+   },
+   "focusTrap": {
+    "sheetOpen": true,
+    "trapped": true,
+    "sequence": [
+     "in:select:الحكايةالمستكشفالتحدي",
+     "in:select:منخفضةمتوسطةعالية",
+     "in:input:",
+     "in:input:",
+     "in:input:",
+     "in:select:فورًابطيئةمتوسطةسريعة",
+     "in:select:مستكشفةمستكشف",
+     "in:select:الخيار ١الخيار ٢الخيار ٣الخيار ٤",
+     "in:select:الخيار ١الخيار ٢الخيار ٣",
+     "in:select:الخيار ١الخيار ٢الخيار ٣الخيار ٤",
+     "in:input:",
+     "in:input:",
+     "in:input:",
+     "in:input:"
+    ]
+   }
+  },
+  {
+   "state": "pause-sheet",
+   "lang": "ar",
+   "capture": "hudhud-a11y-ar-pause-sheet.png",
+   "title": "هدهد: أطلس العجائب · الفصل الأول",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "x": 11354,
+     "y": 0,
+     "w": 85,
+     "h": 27,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "x": 510,
+     "y": 16,
+     "w": 153,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "x": 351,
+     "y": 14,
+     "w": 138,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "x": 239,
+     "y": 14,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "تابع",
+     "x": 171,
+     "y": 14,
+     "w": 58,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "x": 72,
+     "y": 14,
+     "w": 89,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "x": 133,
+     "y": 71,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "يسار",
+     "x": 147,
+     "y": 653,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "يمين",
+     "x": 221,
+     "y": 653,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "المس",
+     "x": 1146,
+     "y": 653,
+     "w": 73,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "حلّق",
+     "x": 1229,
+     "y": 653,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 593,
+     "y": 1150,
+     "w": 101,
+     "h": 19,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "ابدأ المشهد من جديد",
+     "x": 903,
+     "y": 350,
+     "w": 151,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "احفظ الآن",
+     "x": 803,
+     "y": 350,
+     "w": 92,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "x": 706,
+     "y": 350,
+     "w": 89,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "button",
+     "role": "button",
+     "name": "إغلاق",
+     "x": 982,
+     "y": 453,
+     "w": 72,
+     "h": 47,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "w": 85,
+     "h": 27
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 19
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 44,
+    "minRatio": 8.69,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "ariaLabel": null,
+     "text": "انتقل إلى اللعبة"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "هدهد: أطلس العجائب",
+     "ariaLabel": null,
+     "text": "هدهد: أطلس العجائب"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "ariaLabel": null,
+     "text": "شاهد جولة اللعبة · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "ariaLabel": null,
+     "text": "العودة إلى الأطلس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "ariaLabel": null,
+     "text": "ملء الشاشة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "تابع",
+     "ariaLabel": null,
+     "text": "تابع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "ariaLabel": null,
+     "text": "الإعدادات"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "ariaLabel": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "text": "◀▶المس▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "يسار",
+     "ariaLabel": "يسار",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "يمين",
+     "ariaLabel": "يمين",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "المس",
+     "ariaLabel": null,
+     "text": "المس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "حلّق",
+     "ariaLabel": "حلّق",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "المشهد بالكلمات",
+     "ariaLabel": null,
+     "text": "المشهد بالكلمات"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 1، عند المصراع: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 1، عند المصراع: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 2، قرب الأرض: مائلة إلى الأسفل نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 2، قرب الأرض: مائلة إلى الأسفل نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 3، في الوسط: مبسوطة، بعيدًا عن طريق الشعاع",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 3، في الوسط: مبسوطة، بعيدًا عن طريق الشعاع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 4، على الرف العالي: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 4، على الرف العالي: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 5، فوق الصفحة: مائلة إلى الأعلى نحو اليمين",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 5، فوق الصفحة: مائلة إلى الأعلى نحو اليمين"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "أدِر المرآة 6، تحت الكتب: مبسوطة، بعيدًا عن طريق الشعاع",
+     "ariaLabel": null,
+     "text": "أدِر المرآة 6، تحت الكتب: مبسوطة، بعيدًا عن طريق الشعاع"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى ابن الهيثم",
+     "ariaLabel": null,
+     "text": "اذهب إلى ابن الهيثم"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى قطة الورشة",
+     "ariaLabel": null,
+     "text": "اذهب إلى قطة الورشة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى صفحة الأطلس",
+     "ariaLabel": null,
+     "text": "اذهب إلى صفحة الأطلس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى حبل الستارة",
+     "ariaLabel": null,
+     "text": "اذهب إلى حبل الستارة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اذهب إلى ريشة في الحديقة",
+     "ariaLabel": null,
+     "text": "اذهب إلى ريشة في الحديقة"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "ملاحظة من المتحف",
+     "ariaLabel": null,
+     "text": "ملاحظة من المتحف"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "التحكم",
+     "ariaLabel": null,
+     "text": "التحكم"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "هدهد: هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها.",
+     "ariaLabel": null,
+     "text": "هدهد: هناك! صفحة من الأطلس طارت إلى هنا. وقد شحب حبرها."
+    },
+    {
+     "tag": "section",
+     "role": "dialog",
+     "name": "متوقفة مؤقتًا",
+     "ariaLabel": "متوقفة مؤقتًا",
+     "text": "متوقفة مؤقتًاابدأ المشهد من جديداحفظ الآنالإعداداتحُفظإغلاق"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "متوقفة مؤقتًا",
+     "ariaLabel": null,
+     "text": "متوقفة مؤقتًا"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ابدأ المشهد من جديد",
+     "ariaLabel": null,
+     "text": "ابدأ المشهد من جديد"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "احفظ الآن",
+     "ariaLabel": null,
+     "text": "احفظ الآن"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "ariaLabel": null,
+     "text": "الإعدادات"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "إغلاق",
+     "ariaLabel": null,
+     "text": "إغلاق"
+    }
+   ],
+   "counts": {
+    "tabbables": 16,
+    "buttons": 56,
+    "links": 3,
+    "sheets": 1
+   },
+   "focusTrap": {
+    "sheetOpen": true,
+    "trapped": true,
+    "sequence": [
+     "in:button:ابدأ المشهد من جديد",
+     "in:button:احفظ الآن",
+     "in:button:الإعدادات",
+     "in:button:إغلاق",
+     "in:button:ابدأ المشهد من جديد",
+     "in:button:احفظ الآن",
+     "in:button:الإعدادات",
+     "in:button:إغلاق",
+     "in:button:ابدأ المشهد من جديد",
+     "in:button:احفظ الآن",
+     "in:button:الإعدادات",
+     "in:button:إغلاق",
+     "in:button:ابدأ المشهد من جديد",
+     "in:button:احفظ الآن"
+    ]
+   }
+  },
+  {
+   "state": "results-sheet",
+   "lang": "ar",
+   "capture": "hudhud-a11y-ar-results-sheet.png",
+   "title": "هدهد: أطلس العجائب · الفصل الأول",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "x": 11354,
+     "y": -455,
+     "w": 85,
+     "h": 27,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "x": 554,
+     "y": -439,
+     "w": 153,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "x": 396,
+     "y": -441,
+     "w": 138,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "x": 283,
+     "y": -441,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت",
+     "x": 171,
+     "y": -441,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "x": 72,
+     "y": -441,
+     "w": 89,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "x": 133,
+     "y": -384,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "يسار",
+     "x": 147,
+     "y": 198,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "يمين",
+     "x": 221,
+     "y": 198,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "المس",
+     "x": 1146,
+     "y": 198,
+     "w": 73,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "حلّق",
+     "x": 1229,
+     "y": 198,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "button",
+     "role": "button",
+     "name": "اعبر الباب",
+     "x": 1186,
+     "y": 396,
+     "w": 102,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "العب مرة أخرى",
+     "x": 1057,
+     "y": 396,
+     "w": 120,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "x": 911,
+     "y": 396,
+     "w": 138,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "a",
+     "role": "link",
+     "name": "في المتحف: ابن الهيثم",
+     "x": 1143,
+     "y": 1168,
+     "w": 124,
+     "h": 19,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "a",
+     "role": "link",
+     "name": "في المتحف: الغرفة المظلمة",
+     "x": 1125,
+     "y": 1201,
+     "w": 143,
+     "h": 19,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "a",
+     "role": "link",
+     "name": "في المتحف: كتاب المناظر",
+     "x": 1129,
+     "y": 1234,
+     "w": 138,
+     "h": 19,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "button",
+     "role": "button",
+     "name": "اعبر الباب",
+     "x": 746,
+     "y": 1422,
+     "w": 603,
+     "h": 47,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 593,
+     "y": 1709,
+     "w": 101,
+     "h": 19,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "w": 85,
+     "h": 27
+    },
+    {
+     "role": "link",
+     "name": "في المتحف: ابن الهيثم",
+     "w": 124,
+     "h": 19
+    },
+    {
+     "role": "link",
+     "name": "في المتحف: الغرفة المظلمة",
+     "w": 143,
+     "h": 19
+    },
+    {
+     "role": "link",
+     "name": "في المتحف: كتاب المناظر",
+     "w": 138,
+     "h": 19
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 19
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 61,
+    "minRatio": 8.24,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "انتقل إلى اللعبة",
+     "ariaLabel": null,
+     "text": "انتقل إلى اللعبة"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "هدهد: أطلس العجائب",
+     "ariaLabel": null,
+     "text": "هدهد: أطلس العجائب"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "شاهد جولة اللعبة · YouTube",
+     "ariaLabel": null,
+     "text": "شاهد جولة اللعبة · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "ariaLabel": null,
+     "text": "العودة إلى الأطلس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ملء الشاشة",
+     "ariaLabel": null,
+     "text": "ملء الشاشة"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "إيقاف مؤقت",
+     "ariaLabel": null,
+     "text": "إيقاف مؤقت"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "الإعدادات",
+     "ariaLabel": null,
+     "text": "الإعدادات"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "ariaLabel": "الورشة في صورة. والقائمة التي بعدها تقول الشيء نفسه بالكلمات.",
+     "text": "◀▶المس▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "يسار",
+     "ariaLabel": "يسار",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "يمين",
+     "ariaLabel": "يمين",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "المس",
+     "ariaLabel": null,
+     "text": "المس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "حلّق",
+     "ariaLabel": "حلّق",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "الصفحة عادت إلى بيتها، والباب مفتوح",
+     "ariaLabel": null,
+     "text": "الصفحة عادت إلى بيتها، والباب مفتوح"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اعبر الباب",
+     "ariaLabel": null,
+     "text": "اعبر الباب"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العب مرة أخرى",
+     "ariaLabel": null,
+     "text": "العب مرة أخرى"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "العودة إلى الأطلس",
+     "ariaLabel": null,
+     "text": "العودة إلى الأطلس"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "الصفحة عادت إلى بيتها",
+     "ariaLabel": null,
+     "text": "الصفحة عادت إلى بيتها"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "ملاحظة من المتحف",
+     "ariaLabel": null,
+     "text": "ملاحظة من المتحف"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "في المتحف: ابن الهيثم",
+     "ariaLabel": null,
+     "text": "في المتحف: ابن الهيثم"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "في المتحف: الغرفة المظلمة",
+     "ariaLabel": null,
+     "text": "في المتحف: الغرفة المظلمة"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "في المتحف: كتاب المناظر",
+     "ariaLabel": null,
+     "text": "في المتحف: كتاب المناظر"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "المشهد بالكلمات",
+     "ariaLabel": null,
+     "text": "المشهد بالكلمات"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اعبر الباب",
+     "ariaLabel": null,
+     "text": "اعبر الباب"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "ملاحظة من المتحف",
+     "ariaLabel": null,
+     "text": "ملاحظة من المتحف"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "التحكم",
+     "ariaLabel": null,
+     "text": "التحكم"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "هدهد: الباب مفتوح! هيا نعبره.",
+     "ariaLabel": null,
+     "text": "هدهد: الباب مفتوح! هيا نعبره."
+    }
+   ],
+   "counts": {
+    "tabbables": 19,
+    "buttons": 45,
+    "links": 6,
+    "sheets": 0
+   },
+   "focusTrap": {
+    "sheetOpen": false,
+    "trapped": null,
+    "sequence": []
+   }
+  },
+  {
+   "state": "browser-errors",
+   "lang": "ar",
+   "errors": []
+  },
+  {
+   "state": "atlas",
+   "lang": "ur",
+   "capture": "hudhud-a11y-ur-atlas.png",
+   "title": "ہدہد: عجائبات کا اٹلس · پہلا باب",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "x": 11368,
+     "y": 0,
+     "w": 71,
+     "h": 32,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "x": 370,
+     "y": 18,
+     "w": 256,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "x": 241,
+     "y": 14,
+     "w": 108,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں",
+     "x": 161,
+     "y": 14,
+     "w": 71,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "x": 72,
+     "y": 14,
+     "w": 79,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "سفر شروع کریں",
+     "x": 1213,
+     "y": 230,
+     "w": 134,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 1: آسمان، ستارے اور وقت",
+     "x": 942,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 2: مشینیں، اعداد اور رمزیں",
+     "x": 888,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 3: روشنی، زمین، پانی اور نقشے",
+     "x": 835,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 4: طب اور نگہداشت",
+     "x": 782,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 5: کتابیں، مدرسے اور زبان",
+     "x": 729,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 6: سفر اور نقشے",
+     "x": 675,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 7: سمندر، تجارت اور سنہری کتابیں",
+     "x": 622,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 8: شہر، معمار اور شہری خدمت",
+     "x": 569,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 9: فطرت، جانور اور عجائبات",
+     "x": 516,
+     "y": 845,
+     "w": 45,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 10: آوازیں، حکمت اور معاشرہ",
+     "x": 453,
+     "y": 845,
+     "w": 55,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "button",
+     "role": "button",
+     "name": "کھوجی لڑکی",
+     "x": 728,
+     "y": 947,
+     "w": 146,
+     "h": 172,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "button",
+     "role": "button",
+     "name": "کھوجی لڑکا",
+     "x": 566,
+     "y": 947,
+     "w": 146,
+     "h": 172,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: نصیرالدین طوسی",
+     "x": 1070,
+     "y": 1448,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 20,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الجزری اور ہاتھی والی گھڑی",
+     "x": 744,
+     "y": 1285,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 21,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الخوارزمی",
+     "x": 744,
+     "y": 1345,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 22,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الکندی",
+     "x": 744,
+     "y": 1405,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 23,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: ابن الہیثم",
+     "x": 419,
+     "y": 1285,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 24,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الادریسی",
+     "x": 419,
+     "y": 1508,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 25,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الرازی",
+     "x": 93,
+     "y": 1529,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 26,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: کریمہ المروزیہ",
+     "x": 1070,
+     "y": 1906,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 27,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: ابن بطوطہ",
+     "x": 744,
+     "y": 1743,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 28,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: کافی کا سفر",
+     "x": 419,
+     "y": 1934,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 29,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: قصر الحمرا",
+     "x": 93,
+     "y": 1825,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 30,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الجاحظ",
+     "x": 1070,
+     "y": 2229,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 31,
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: سمرقند",
+     "x": 744,
+     "y": 2555,
+     "w": 278,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 32,
+     "tag": "button",
+     "role": "button",
+     "name": "آغاز دوبارہ پڑھیں",
+     "x": 657,
+     "y": 2754,
+     "w": 127,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 33,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 1248,
+     "y": 3214,
+     "w": 101,
+     "h": 40,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "w": 71,
+     "h": 32
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 40
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 139,
+    "minRatio": 8.69,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "ariaLabel": null,
+     "text": "کھیل پر جائیں"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "ہدہد: عجائبات کا اٹلس",
+     "ariaLabel": null,
+     "text": "ہدہد: عجائبات کا اٹلس"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "ariaLabel": null,
+     "text": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "ariaLabel": null,
+     "text": "پوری اسکرین"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں",
+     "ariaLabel": null,
+     "text": "روکیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "ariaLabel": null,
+     "text": "ترتیبات"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "داستانوں کا اٹلس",
+     "ariaLabel": null,
+     "text": "داستانوں کا اٹلس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "سفر شروع کریں",
+     "ariaLabel": null,
+     "text": "سفر شروع کریں"
+    },
+    {
+     "tag": "canvas",
+     "role": "img",
+     "name": "کھلا ہوا اٹلس: دس دنیائیں، ہر دنیا میں پانچ ورق۔ 50 میں سے 0 ورق گھر لوٹ آئے ہیں۔",
+     "ariaLabel": "کھلا ہوا اٹلس: دس دنیائیں، ہر دنیا میں پانچ ورق۔ 50 میں سے 0 ورق گھر لوٹ آئے ہیں۔",
+     "text": ""
+    },
+    {
+     "tag": "div",
+     "role": "group",
+     "name": "book-hint",
+     "ariaLabel": null,
+     "text": "12345678910"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 1: آسمان، ستارے اور وقت",
+     "ariaLabel": "دنیا 1: آسمان، ستارے اور وقت",
+     "text": "1"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 2: مشینیں، اعداد اور رمزیں",
+     "ariaLabel": "دنیا 2: مشینیں، اعداد اور رمزیں",
+     "text": "2"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 3: روشنی، زمین، پانی اور نقشے",
+     "ariaLabel": "دنیا 3: روشنی، زمین، پانی اور نقشے",
+     "text": "3"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 4: طب اور نگہداشت",
+     "ariaLabel": "دنیا 4: طب اور نگہداشت",
+     "text": "4"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 5: کتابیں، مدرسے اور زبان",
+     "ariaLabel": "دنیا 5: کتابیں، مدرسے اور زبان",
+     "text": "5"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 6: سفر اور نقشے",
+     "ariaLabel": "دنیا 6: سفر اور نقشے",
+     "text": "6"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 7: سمندر، تجارت اور سنہری کتابیں",
+     "ariaLabel": "دنیا 7: سمندر، تجارت اور سنہری کتابیں",
+     "text": "7"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 8: شہر، معمار اور شہری خدمت",
+     "ariaLabel": "دنیا 8: شہر، معمار اور شہری خدمت",
+     "text": "8"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 9: فطرت، جانور اور عجائبات",
+     "ariaLabel": "دنیا 9: فطرت، جانور اور عجائبات",
+     "text": "9"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دنیا 10: آوازیں، حکمت اور معاشرہ",
+     "ariaLabel": "دنیا 10: آوازیں، حکمت اور معاشرہ",
+     "text": "10"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھوجی لڑکی",
+     "ariaLabel": null,
+     "text": "کھوجی لڑکی"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھوجی لڑکا",
+     "ariaLabel": null,
+     "text": "کھوجی لڑکا"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 1: آسمان، ستارے اور وقت",
+     "ariaLabel": null,
+     "text": "دنیا 1: آسمان، ستارے اور وقت"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: نصیرالدین طوسی",
+     "ariaLabel": null,
+     "text": "کھیلیں: نصیرالدین طوسی"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 2: مشینیں، اعداد اور رمزیں",
+     "ariaLabel": null,
+     "text": "دنیا 2: مشینیں، اعداد اور رمزیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الجزری اور ہاتھی والی گھڑی",
+     "ariaLabel": null,
+     "text": "کھیلیں: الجزری اور ہاتھی والی گھڑی"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الخوارزمی",
+     "ariaLabel": null,
+     "text": "کھیلیں: الخوارزمی"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الکندی",
+     "ariaLabel": null,
+     "text": "کھیلیں: الکندی"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 3: روشنی، زمین، پانی اور نقشے",
+     "ariaLabel": null,
+     "text": "دنیا 3: روشنی، زمین، پانی اور نقشے"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: ابن الہیثم",
+     "ariaLabel": null,
+     "text": "کھیلیں: ابن الہیثم"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الادریسی",
+     "ariaLabel": null,
+     "text": "کھیلیں: الادریسی"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 4: طب اور نگہداشت",
+     "ariaLabel": null,
+     "text": "دنیا 4: طب اور نگہداشت"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الرازی",
+     "ariaLabel": null,
+     "text": "کھیلیں: الرازی"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 5: کتابیں، مدرسے اور زبان",
+     "ariaLabel": null,
+     "text": "دنیا 5: کتابیں، مدرسے اور زبان"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: کریمہ المروزیہ",
+     "ariaLabel": null,
+     "text": "کھیلیں: کریمہ المروزیہ"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 6: سفر اور نقشے",
+     "ariaLabel": null,
+     "text": "دنیا 6: سفر اور نقشے"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: ابن بطوطہ",
+     "ariaLabel": null,
+     "text": "کھیلیں: ابن بطوطہ"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 7: سمندر، تجارت اور سنہری کتابیں",
+     "ariaLabel": null,
+     "text": "دنیا 7: سمندر، تجارت اور سنہری کتابیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: کافی کا سفر",
+     "ariaLabel": null,
+     "text": "کھیلیں: کافی کا سفر"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 8: شہر، معمار اور شہری خدمت",
+     "ariaLabel": null,
+     "text": "دنیا 8: شہر، معمار اور شہری خدمت"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: قصر الحمرا",
+     "ariaLabel": null,
+     "text": "کھیلیں: قصر الحمرا"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 9: فطرت، جانور اور عجائبات",
+     "ariaLabel": null,
+     "text": "دنیا 9: فطرت، جانور اور عجائبات"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: الجاحظ",
+     "ariaLabel": null,
+     "text": "کھیلیں: الجاحظ"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "دنیا 10: آوازیں، حکمت اور معاشرہ",
+     "ariaLabel": null,
+     "text": "دنیا 10: آوازیں، حکمت اور معاشرہ"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کھیلیں: سمرقند",
+     "ariaLabel": null,
+     "text": "کھیلیں: سمرقند"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آغاز دوبارہ پڑھیں",
+     "ariaLabel": null,
+     "text": "آغاز دوبارہ پڑھیں"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "میوزیم کا نوٹ",
+     "ariaLabel": null,
+     "text": "میوزیم کا نوٹ"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "کنٹرول",
+     "ariaLabel": null,
+     "text": "کنٹرول"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "ہدہد: وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔",
+     "ariaLabel": null,
+     "text": "ہدہد: وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔"
+    }
+   ],
+   "counts": {
+    "tabbables": 33,
+    "buttons": 52,
+    "links": 3,
+    "sheets": 0
+   }
+  },
+  {
+   "state": "talk",
+   "lang": "ur",
+   "capture": "hudhud-a11y-ur-talk.png",
+   "title": "ہدہد: عجائبات کا اٹلس · پہلا باب",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "x": 11368,
+     "y": -748,
+     "w": 71,
+     "h": 32,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "x": 491,
+     "y": -730,
+     "w": 256,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "x": 360,
+     "y": -734,
+     "w": 112,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "x": 241,
+     "y": -734,
+     "w": 108,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں",
+     "x": 161,
+     "y": -734,
+     "w": 71,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "x": 72,
+     "y": -734,
+     "w": 79,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "x": 133,
+     "y": -672,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "اگلا",
+     "x": 1190,
+     "y": -544,
+     "w": 54,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "کیا کہا گیا",
+     "x": 1100,
+     "y": -544,
+     "w": 82,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "بات چیت چھوڑیں",
+     "x": 948,
+     "y": -544,
+     "w": 143,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 593,
+     "y": 518,
+     "w": 101,
+     "h": 40,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "w": 71,
+     "h": 32
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 40
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 38,
+    "minRatio": 9.76,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "ariaLabel": null,
+     "text": "کھیل پر جائیں"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "ہدہد: عجائبات کا اٹلس",
+     "ariaLabel": null,
+     "text": "ہدہد: عجائبات کا اٹلس"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "ariaLabel": null,
+     "text": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "ariaLabel": null,
+     "text": "اٹلس پر واپس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "ariaLabel": null,
+     "text": "پوری اسکرین"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں",
+     "ariaLabel": null,
+     "text": "روکیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "ariaLabel": null,
+     "text": "ترتیبات"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "ariaLabel": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "text": "◀▶چھوئیں▲"
+    },
+    {
+     "tag": "div",
+     "role": "group",
+     "name": "ہدہدوہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ ",
+     "ariaLabel": null,
+     "text": "ہدہدوہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔وہ دیکھو! اٹلس کا ا"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اگلا",
+     "ariaLabel": null,
+     "text": "اگلا"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کیا کہا گیا",
+     "ariaLabel": null,
+     "text": "کیا کہا گیا"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "بات چیت چھوڑیں",
+     "ariaLabel": null,
+     "text": "بات چیت چھوڑیں"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "منظر لفظوں میں",
+     "ariaLabel": null,
+     "text": "منظر لفظوں میں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 1، کھڑکی کے پٹ کے پاس: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 1، کھڑکی کے پٹ کے پاس: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 2، فرش کے قریب: دائیں طرف نیچے کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 2، فرش کے قریب: دائیں طرف نیچے کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 3، بیچ میں: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 3، بیچ میں: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 4، اونچی طاق پر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 4، اونچی طاق پر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 5، ورق کے اوپر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 5، ورق کے اوپر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 6، کتابوں کے نیچے: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 6، کتابوں کے نیچے: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ابن الہیثم کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "ابن الہیثم کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ورکشاپ کی بلی کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "ورکشاپ کی بلی کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس کا ورق کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "اٹلس کا ورق کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پردے کی ڈوری کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "پردے کی ڈوری کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "باغ میں پڑا ایک پر کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "باغ میں پڑا ایک پر کے پاس جائیں"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "میوزیم کا نوٹ",
+     "ariaLabel": null,
+     "text": "میوزیم کا نوٹ"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "کنٹرول",
+     "ariaLabel": null,
+     "text": "کنٹرول"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "ہدہد: وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔",
+     "ariaLabel": null,
+     "text": "ہدہد: وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔"
+    }
+   ],
+   "counts": {
+    "tabbables": 11,
+    "buttons": 52,
+    "links": 3,
+    "sheets": 0
+   }
+  },
+  {
+   "state": "settings-sheet",
+   "lang": "ur",
+   "capture": "hudhud-a11y-ur-settings-sheet.png",
+   "title": "ہدہد: عجائبات کا اٹلس · پہلا باب",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "x": 11368,
+     "y": 0,
+     "w": 71,
+     "h": 32,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "x": 491,
+     "y": 18,
+     "w": 256,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "x": 360,
+     "y": 14,
+     "w": 112,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "x": 241,
+     "y": 14,
+     "w": 108,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں",
+     "x": 161,
+     "y": 14,
+     "w": 71,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "x": 72,
+     "y": 14,
+     "w": 79,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "x": 133,
+     "y": 76,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "بائیں",
+     "x": 147,
+     "y": 658,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "دائیں",
+     "x": 221,
+     "y": 658,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں",
+     "x": 1131,
+     "y": 658,
+     "w": 88,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "اڑیں",
+     "x": 1229,
+     "y": 658,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 593,
+     "y": 1266,
+     "w": 101,
+     "h": 40,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "select",
+     "role": "combobox",
+     "name": "explorer",
+     "x": 386,
+     "y": 104,
+     "w": 439,
+     "h": 58,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "select",
+     "role": "combobox",
+     "name": "medium",
+     "x": 386,
+     "y": 263,
+     "w": 439,
+     "h": 58,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 796,
+     "y": 332,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 796,
+     "y": 372,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "input",
+     "role": "slider",
+     "name": "1",
+     "x": 384,
+     "y": 411,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "select",
+     "role": "combobox",
+     "name": "40",
+     "x": 386,
+     "y": 465,
+     "w": 439,
+     "h": 58,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "x": 386,
+     "y": 581,
+     "w": 439,
+     "h": 58,
+     "tabIndex": 0
+    },
+    {
+     "order": 20,
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "x": 386,
+     "y": 647,
+     "w": 439,
+     "h": 58,
+     "tabIndex": 0
+    },
+    {
+     "order": 21,
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "x": 386,
+     "y": 713,
+     "w": 439,
+     "h": 58,
+     "tabIndex": 0
+    },
+    {
+     "order": 22,
+     "tag": "select",
+     "role": "combobox",
+     "name": "3",
+     "x": 386,
+     "y": 779,
+     "w": 439,
+     "h": 58,
+     "tabIndex": 0
+    },
+    {
+     "order": 23,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.6",
+     "x": 384,
+     "y": 897,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 24,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "x": 384,
+     "y": 953,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 25,
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "x": 384,
+     "y": 1009,
+     "w": 439,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 26,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 796,
+     "y": 1066,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 27,
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "x": 796,
+     "y": 1106,
+     "w": 26,
+     "h": 26,
+     "tabIndex": 0
+    },
+    {
+     "order": 28,
+     "tag": "button",
+     "role": "button",
+     "name": "بائیں: ←, A۔ بدلیں",
+     "x": 907,
+     "y": 1201,
+     "w": 147,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 29,
+     "tag": "button",
+     "role": "button",
+     "name": "دائیں: →, D۔ بدلیں",
+     "x": 903,
+     "y": 1269,
+     "w": 151,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 30,
+     "tag": "button",
+     "role": "button",
+     "name": "اڑیں: Space, ↑, W۔ بدلیں",
+     "x": 856,
+     "y": 1337,
+     "w": 198,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 31,
+     "tag": "button",
+     "role": "button",
+     "name": "بیٹھنے کی جگہ سے اترنا: ↓, S۔ بدلیں",
+     "x": 834,
+     "y": 1405,
+     "w": 220,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 32,
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں: E, Enter۔ بدلیں",
+     "x": 871,
+     "y": 1473,
+     "w": 183,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 33,
+     "tag": "button",
+     "role": "button",
+     "name": "کلیدیں پہلے جیسی کر دیں",
+     "x": 889,
+     "y": 1541,
+     "w": 165,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 34,
+     "tag": "button",
+     "role": "button",
+     "name": "ابھی محفوظ کریں",
+     "x": 928,
+     "y": 1789,
+     "w": 126,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 35,
+     "tag": "button",
+     "role": "button",
+     "name": "محفوظ شدہ برآمد کریں",
+     "x": 775,
+     "y": 1789,
+     "w": 145,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 36,
+     "tag": "button",
+     "role": "button",
+     "name": "محفوظ شدہ درآمد کریں",
+     "x": 619,
+     "y": 1789,
+     "w": 148,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 37,
+     "tag": "button",
+     "role": "button",
+     "name": "اڑنا، اور بات چیت میں آگے بڑھنا: بٹن 1۔ بدلیں",
+     "x": 751,
+     "y": 1907,
+     "w": 303,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 38,
+     "tag": "button",
+     "role": "button",
+     "name": "پیچھے: بٹن 2۔ بدلیں",
+     "x": 916,
+     "y": 1975,
+     "w": 138,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 39,
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں: بٹن 3۔ بدلیں",
+     "x": 895,
+     "y": 2043,
+     "w": 159,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 40,
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں: بٹن 10۔ بدلیں",
+     "x": 894,
+     "y": 2111,
+     "w": 160,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 41,
+     "tag": "button",
+     "role": "button",
+     "name": "کلیدیں پہلے جیسی کر دیں",
+     "x": 889,
+     "y": 2179,
+     "w": 165,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 42,
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "x": 386,
+     "y": 2390,
+     "w": 439,
+     "h": 58,
+     "tabIndex": 0
+    },
+    {
+     "order": 43,
+     "tag": "button",
+     "role": "button",
+     "name": "بند کریں",
+     "x": 968,
+     "y": 2500,
+     "w": 86,
+     "h": 52,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "w": 71,
+     "h": 32
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 40
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    },
+    {
+     "role": "checkbox",
+     "name": "on",
+     "w": 26,
+     "h": 26
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 81,
+    "minRatio": 5.39,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "ariaLabel": null,
+     "text": "کھیل پر جائیں"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "ہدہد: عجائبات کا اٹلس",
+     "ariaLabel": null,
+     "text": "ہدہد: عجائبات کا اٹلس"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "ariaLabel": null,
+     "text": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "ariaLabel": null,
+     "text": "اٹلس پر واپس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "ariaLabel": null,
+     "text": "پوری اسکرین"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں",
+     "ariaLabel": null,
+     "text": "روکیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "ariaLabel": null,
+     "text": "ترتیبات"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "ariaLabel": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "text": "◀▶چھوئیں▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "بائیں",
+     "ariaLabel": "بائیں",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دائیں",
+     "ariaLabel": "دائیں",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں",
+     "ariaLabel": null,
+     "text": "چھوئیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اڑیں",
+     "ariaLabel": "اڑیں",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "منظر لفظوں میں",
+     "ariaLabel": null,
+     "text": "منظر لفظوں میں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 1، کھڑکی کے پٹ کے پاس: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 1، کھڑکی کے پٹ کے پاس: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 2، فرش کے قریب: دائیں طرف نیچے کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 2، فرش کے قریب: دائیں طرف نیچے کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 3، بیچ میں: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 3، بیچ میں: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 4، اونچی طاق پر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 4، اونچی طاق پر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 5، ورق کے اوپر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 5، ورق کے اوپر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 6، کتابوں کے نیچے: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 6، کتابوں کے نیچے: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ابن الہیثم کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "ابن الہیثم کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ورکشاپ کی بلی کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "ورکشاپ کی بلی کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس کا ورق کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "اٹلس کا ورق کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پردے کی ڈوری کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "پردے کی ڈوری کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "باغ میں پڑا ایک پر کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "باغ میں پڑا ایک پر کے پاس جائیں"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "میوزیم کا نوٹ",
+     "ariaLabel": null,
+     "text": "میوزیم کا نوٹ"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "کنٹرول",
+     "ariaLabel": null,
+     "text": "کنٹرول"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "ہدہد: وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔",
+     "ariaLabel": null,
+     "text": "ہدہد: وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔"
+    },
+    {
+     "tag": "section",
+     "role": "dialog",
+     "name": "ترتیبات",
+     "ariaLabel": "ترتیبات",
+     "text": "ترتیباتکھیلنے کا اندازکہانیکھوجیچیلنجکہانی: زیادہ پھڑپھڑاہٹ، آہستہ تیرنا، اور جن آئینوں کو گھمانا ہے"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "ترتیبات",
+     "ariaLabel": null,
+     "text": "ترتیبات"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "explorer",
+     "ariaLabel": null,
+     "text": "کہانیکھوجیچیلنج"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "medium",
+     "ariaLabel": null,
+     "text": "کمدرمیانےزیادہ"
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "1",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "40",
+     "ariaLabel": null,
+     "text": "فوراًآہستہدرمیانےتیز"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "آپ کا داستانوں کا رکھوالا",
+     "ariaLabel": null,
+     "text": "آپ کا داستانوں کا رکھوالا"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "ariaLabel": null,
+     "text": "کھوجی لڑکیکھوجی لڑکا"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "1",
+     "ariaLabel": null,
+     "text": "انتخاب 1انتخاب 2انتخاب 3انتخاب 4"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "ariaLabel": null,
+     "text": "انتخاب 1انتخاب 2انتخاب 3"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "3",
+     "ariaLabel": null,
+     "text": "انتخاب 1انتخاب 2انتخاب 3انتخاب 4"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "آواز",
+     "ariaLabel": null,
+     "text": "آواز"
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.6",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "slider",
+     "name": "0.8",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "input",
+     "role": "checkbox",
+     "name": "on",
+     "ariaLabel": null,
+     "text": ""
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "کلیدیں",
+     "ariaLabel": null,
+     "text": "کلیدیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "بائیں: ←, A۔ بدلیں",
+     "ariaLabel": null,
+     "text": "بائیں: ←, A۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دائیں: →, D۔ بدلیں",
+     "ariaLabel": null,
+     "text": "دائیں: →, D۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اڑیں: Space, ↑, W۔ بدلیں",
+     "ariaLabel": null,
+     "text": "اڑیں: Space, ↑, W۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "بیٹھنے کی جگہ سے اترنا: ↓, S۔ بدلیں",
+     "ariaLabel": null,
+     "text": "بیٹھنے کی جگہ سے اترنا: ↓, S۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں: E, Enter۔ بدلیں",
+     "ariaLabel": null,
+     "text": "چھوئیں: E, Enter۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کلیدیں پہلے جیسی کر دیں",
+     "ariaLabel": null,
+     "text": "کلیدیں پہلے جیسی کر دیں"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "محفوظ کرنا",
+     "ariaLabel": null,
+     "text": "محفوظ کرنا"
+    },
+    {
+     "tag": "p",
+     "role": "status",
+     "name": "محفوظ ہو گیا",
+     "ariaLabel": null,
+     "text": "محفوظ ہو گیا"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ابھی محفوظ کریں",
+     "ariaLabel": null,
+     "text": "ابھی محفوظ کریں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "محفوظ شدہ برآمد کریں",
+     "ariaLabel": null,
+     "text": "محفوظ شدہ برآمد کریں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "محفوظ شدہ درآمد کریں",
+     "ariaLabel": null,
+     "text": "محفوظ شدہ درآمد کریں"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "گیم پیڈ کے بٹن",
+     "ariaLabel": null,
+     "text": "گیم پیڈ کے بٹن"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اڑنا، اور بات چیت میں آگے بڑھنا: بٹن 1۔ بدلیں",
+     "ariaLabel": null,
+     "text": "اڑنا، اور بات چیت میں آگے بڑھنا: بٹن 1۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پیچھے: بٹن 2۔ بدلیں",
+     "ariaLabel": null,
+     "text": "پیچھے: بٹن 2۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں: بٹن 3۔ بدلیں",
+     "ariaLabel": null,
+     "text": "چھوئیں: بٹن 3۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں: بٹن 10۔ بدلیں",
+     "ariaLabel": null,
+     "text": "روکیں: بٹن 10۔ بدلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "کلیدیں پہلے جیسی کر دیں",
+     "ariaLabel": null,
+     "text": "کلیدیں پہلے جیسی کر دیں"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "محفوظ کرنے کی جگہ",
+     "ariaLabel": null,
+     "text": "محفوظ کرنے کی جگہ"
+    },
+    {
+     "tag": "select",
+     "role": "combobox",
+     "name": "0",
+     "ariaLabel": null,
+     "text": "جگہ 1جگہ 2جگہ 3"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "بند کریں",
+     "ariaLabel": null,
+     "text": "بند کریں"
+    }
+   ],
+   "counts": {
+    "tabbables": 43,
+    "buttons": 67,
+    "links": 3,
+    "sheets": 1
+   },
+   "focusTrap": {
+    "sheetOpen": true,
+    "trapped": true,
+    "sequence": [
+     "in:select:کہانیکھوجیچیلنج",
+     "in:select:کمدرمیانےزیادہ",
+     "in:input:",
+     "in:input:",
+     "in:input:",
+     "in:select:فوراًآہستہدرمیانےتیز",
+     "in:select:کھوجی لڑکیکھوجی لڑکا",
+     "in:select:انتخاب 1انتخاب 2انتخاب 3انتخاب 4",
+     "in:select:انتخاب 1انتخاب 2انتخاب 3",
+     "in:select:انتخاب 1انتخاب 2انتخاب 3انتخاب 4",
+     "in:input:",
+     "in:input:",
+     "in:input:",
+     "in:input:"
+    ]
+   }
+  },
+  {
+   "state": "pause-sheet",
+   "lang": "ur",
+   "capture": "hudhud-a11y-ur-pause-sheet.png",
+   "title": "ہدہد: عجائبات کا اٹلس · پہلا باب",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "x": 11368,
+     "y": 0,
+     "w": 71,
+     "h": 32,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "x": 523,
+     "y": 18,
+     "w": 256,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "x": 391,
+     "y": 14,
+     "w": 112,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "x": 273,
+     "y": 14,
+     "w": 108,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "جاری رکھیں",
+     "x": 161,
+     "y": 14,
+     "w": 102,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "x": 72,
+     "y": 14,
+     "w": 79,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "x": 133,
+     "y": 76,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "بائیں",
+     "x": 147,
+     "y": 658,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "دائیں",
+     "x": 221,
+     "y": 658,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں",
+     "x": 1131,
+     "y": 658,
+     "w": 88,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "اڑیں",
+     "x": 1229,
+     "y": 658,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 593,
+     "y": 1266,
+     "w": 101,
+     "h": 40,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "منظر دوبارہ شروع کریں",
+     "x": 892,
+     "y": 347,
+     "w": 162,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "ابھی محفوظ کریں",
+     "x": 758,
+     "y": 347,
+     "w": 126,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "x": 671,
+     "y": 347,
+     "w": 79,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "button",
+     "role": "button",
+     "name": "بند کریں",
+     "x": 968,
+     "y": 459,
+     "w": 86,
+     "h": 52,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "w": 71,
+     "h": 32
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 40
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 44,
+    "minRatio": 8.69,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "ariaLabel": null,
+     "text": "کھیل پر جائیں"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "ہدہد: عجائبات کا اٹلس",
+     "ariaLabel": null,
+     "text": "ہدہد: عجائبات کا اٹلس"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "ariaLabel": null,
+     "text": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "ariaLabel": null,
+     "text": "اٹلس پر واپس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "ariaLabel": null,
+     "text": "پوری اسکرین"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "جاری رکھیں",
+     "ariaLabel": null,
+     "text": "جاری رکھیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "ariaLabel": null,
+     "text": "ترتیبات"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "ariaLabel": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "text": "◀▶چھوئیں▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "بائیں",
+     "ariaLabel": "بائیں",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دائیں",
+     "ariaLabel": "دائیں",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں",
+     "ariaLabel": null,
+     "text": "چھوئیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اڑیں",
+     "ariaLabel": "اڑیں",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "منظر لفظوں میں",
+     "ariaLabel": null,
+     "text": "منظر لفظوں میں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 1، کھڑکی کے پٹ کے پاس: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 1، کھڑکی کے پٹ کے پاس: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 2، فرش کے قریب: دائیں طرف نیچے کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 2، فرش کے قریب: دائیں طرف نیچے کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 3، بیچ میں: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 3، بیچ میں: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 4، اونچی طاق پر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 4، اونچی طاق پر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 5، ورق کے اوپر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 5، ورق کے اوپر: دائیں طرف اوپر کو جھکا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "آئینہ 6، کتابوں کے نیچے: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں",
+     "ariaLabel": null,
+     "text": "آئینہ 6، کتابوں کے نیچے: چپٹا رکھا ہوا، کرن کے راستے سے ہٹا ہوا کو گھمائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ابن الہیثم کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "ابن الہیثم کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ورکشاپ کی بلی کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "ورکشاپ کی بلی کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس کا ورق کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "اٹلس کا ورق کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پردے کی ڈوری کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "پردے کی ڈوری کے پاس جائیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "باغ میں پڑا ایک پر کے پاس جائیں",
+     "ariaLabel": null,
+     "text": "باغ میں پڑا ایک پر کے پاس جائیں"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "میوزیم کا نوٹ",
+     "ariaLabel": null,
+     "text": "میوزیم کا نوٹ"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "کنٹرول",
+     "ariaLabel": null,
+     "text": "کنٹرول"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "ہدہد: وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔",
+     "ariaLabel": null,
+     "text": "ہدہد: وہ دیکھو! اٹلس کا ایک ورق اڑ کر یہاں آ گیا ہے۔ اس کی روشنائی پھیکی پڑ گئی ہے۔"
+    },
+    {
+     "tag": "section",
+     "role": "dialog",
+     "name": "رکا ہوا ہے",
+     "ariaLabel": "رکا ہوا ہے",
+     "text": "رکا ہوا ہےمنظر دوبارہ شروع کریںابھی محفوظ کریںترتیباتمحفوظ ہو گیابند کریں"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "رکا ہوا ہے",
+     "ariaLabel": null,
+     "text": "رکا ہوا ہے"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "منظر دوبارہ شروع کریں",
+     "ariaLabel": null,
+     "text": "منظر دوبارہ شروع کریں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ابھی محفوظ کریں",
+     "ariaLabel": null,
+     "text": "ابھی محفوظ کریں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "ariaLabel": null,
+     "text": "ترتیبات"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "بند کریں",
+     "ariaLabel": null,
+     "text": "بند کریں"
+    }
+   ],
+   "counts": {
+    "tabbables": 16,
+    "buttons": 56,
+    "links": 3,
+    "sheets": 1
+   },
+   "focusTrap": {
+    "sheetOpen": true,
+    "trapped": true,
+    "sequence": [
+     "in:button:منظر دوبارہ شروع کریں",
+     "in:button:ابھی محفوظ کریں",
+     "in:button:ترتیبات",
+     "in:button:بند کریں",
+     "in:button:منظر دوبارہ شروع کریں",
+     "in:button:ابھی محفوظ کریں",
+     "in:button:ترتیبات",
+     "in:button:بند کریں",
+     "in:button:منظر دوبارہ شروع کریں",
+     "in:button:ابھی محفوظ کریں",
+     "in:button:ترتیبات",
+     "in:button:بند کریں",
+     "in:button:منظر دوبارہ شروع کریں",
+     "in:button:ابھی محفوظ کریں"
+    ]
+   }
+  },
+  {
+   "state": "results-sheet",
+   "lang": "ur",
+   "capture": "hudhud-a11y-ur-results-sheet.png",
+   "title": "ہدہد: عجائبات کا اٹلس · پہلا باب",
+   "dir": "rtl",
+   "focusOrder": [
+    {
+     "order": 1,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "x": 11368,
+     "y": -472,
+     "w": 71,
+     "h": 32,
+     "tabIndex": 0
+    },
+    {
+     "order": 2,
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "x": 491,
+     "y": -454,
+     "w": 256,
+     "h": 44,
+     "tabIndex": 0
+    },
+    {
+     "order": 3,
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "x": 360,
+     "y": -458,
+     "w": 112,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 4,
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "x": 241,
+     "y": -458,
+     "w": 108,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 5,
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں",
+     "x": 161,
+     "y": -458,
+     "w": 71,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 6,
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "x": 72,
+     "y": -458,
+     "w": 79,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 7,
+     "tag": "div",
+     "role": "application",
+     "name": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "x": 133,
+     "y": -396,
+     "w": 1173,
+     "h": 660,
+     "tabIndex": 0
+    },
+    {
+     "order": 8,
+     "tag": "button",
+     "role": "button",
+     "name": "بائیں",
+     "x": 147,
+     "y": 186,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 9,
+     "tag": "button",
+     "role": "button",
+     "name": "دائیں",
+     "x": 221,
+     "y": 186,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 10,
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں",
+     "x": 1131,
+     "y": 186,
+     "w": 88,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 11,
+     "tag": "button",
+     "role": "button",
+     "name": "اڑیں",
+     "x": 1229,
+     "y": 186,
+     "w": 64,
+     "h": 64,
+     "tabIndex": 0
+    },
+    {
+     "order": 12,
+     "tag": "button",
+     "role": "button",
+     "name": "دروازے سے گزریں",
+     "x": 1122,
+     "y": 396,
+     "w": 165,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 13,
+     "tag": "button",
+     "role": "button",
+     "name": "دوبارہ کھیلیں",
+     "x": 1012,
+     "y": 396,
+     "w": 102,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 14,
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "x": 892,
+     "y": 396,
+     "w": 112,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 15,
+     "tag": "a",
+     "role": "link",
+     "name": "میوزیم میں: ابن الہیثم",
+     "x": 1145,
+     "y": 1285,
+     "w": 123,
+     "h": 40,
+     "tabIndex": 0
+    },
+    {
+     "order": 16,
+     "tag": "a",
+     "role": "link",
+     "name": "میوزیم میں: اندھیرا کمرہ",
+     "x": 1145,
+     "y": 1323,
+     "w": 123,
+     "h": 40,
+     "tabIndex": 0
+    },
+    {
+     "order": 17,
+     "tag": "a",
+     "role": "link",
+     "name": "میوزیم میں: کتاب المناظر",
+     "x": 1129,
+     "y": 1361,
+     "w": 138,
+     "h": 40,
+     "tabIndex": 0
+    },
+    {
+     "order": 18,
+     "tag": "button",
+     "role": "button",
+     "name": "دروازے سے گزریں",
+     "x": 746,
+     "y": 1577,
+     "w": 603,
+     "h": 52,
+     "tabIndex": 0
+    },
+    {
+     "order": 19,
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "x": 593,
+     "y": 1960,
+     "w": 101,
+     "h": 40,
+     "tabIndex": 0
+    }
+   ],
+   "smallTargets": [
+    {
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "w": 71,
+     "h": 32
+    },
+    {
+     "role": "link",
+     "name": "میوزیم میں: ابن الہیثم",
+     "w": 123,
+     "h": 40
+    },
+    {
+     "role": "link",
+     "name": "میوزیم میں: اندھیرا کمرہ",
+     "w": 123,
+     "h": 40
+    },
+    {
+     "role": "link",
+     "name": "میوزیم میں: کتاب المناظر",
+     "w": 138,
+     "h": 40
+    },
+    {
+     "role": "link",
+     "name": "islam.museum",
+     "w": 101,
+     "h": 40
+    }
+   ],
+   "lowContrast": [],
+   "contrastSummary": {
+    "measured": 61,
+    "minRatio": 8.24,
+    "maxRatio": 15.38,
+    "belowNormalText4_5": 0,
+    "method": "computed foreground colour composited over ancestor CSS backgrounds; canvas, images and gradients behind text are not measured"
+   },
+   "semantic": [
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل پر جائیں",
+     "ariaLabel": null,
+     "text": "کھیل پر جائیں"
+    },
+    {
+     "tag": "h1",
+     "role": "heading",
+     "name": "ہدہد: عجائبات کا اٹلس",
+     "ariaLabel": null,
+     "text": "ہدہد: عجائبات کا اٹلس"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube",
+     "ariaLabel": null,
+     "text": "کھیل کا تعارفی ویڈیو دیکھیں ⁦(انگریزی میں)⁩ · YouTube"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "ariaLabel": null,
+     "text": "اٹلس پر واپس"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "پوری اسکرین",
+     "ariaLabel": null,
+     "text": "پوری اسکرین"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "روکیں",
+     "ariaLabel": null,
+     "text": "روکیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "ترتیبات",
+     "ariaLabel": null,
+     "text": "ترتیبات"
+    },
+    {
+     "tag": "div",
+     "role": "application",
+     "name": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "ariaLabel": "ورکشاپ، ایک تصویر کی صورت میں۔ اس کے بعد والی فہرست وہی بات لفظوں میں کہتی ہے۔",
+     "text": "◀▶چھوئیں▲"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "بائیں",
+     "ariaLabel": "بائیں",
+     "text": "◀"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دائیں",
+     "ariaLabel": "دائیں",
+     "text": "▶"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "چھوئیں",
+     "ariaLabel": null,
+     "text": "چھوئیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اڑیں",
+     "ariaLabel": "اڑیں",
+     "text": "▲"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "ورق گھر لوٹ آیا، اور دروازہ کھلا ہے",
+     "ariaLabel": null,
+     "text": "ورق گھر لوٹ آیا، اور دروازہ کھلا ہے"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دروازے سے گزریں",
+     "ariaLabel": null,
+     "text": "دروازے سے گزریں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دوبارہ کھیلیں",
+     "ariaLabel": null,
+     "text": "دوبارہ کھیلیں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "اٹلس پر واپس",
+     "ariaLabel": null,
+     "text": "اٹلس پر واپس"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "ورق گھر لوٹ آیا",
+     "ariaLabel": null,
+     "text": "ورق گھر لوٹ آیا"
+    },
+    {
+     "tag": "h3",
+     "role": "heading",
+     "name": "میوزیم کا نوٹ",
+     "ariaLabel": null,
+     "text": "میوزیم کا نوٹ"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "میوزیم میں: ابن الہیثم",
+     "ariaLabel": null,
+     "text": "میوزیم میں: ابن الہیثم"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "میوزیم میں: اندھیرا کمرہ",
+     "ariaLabel": null,
+     "text": "میوزیم میں: اندھیرا کمرہ"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "میوزیم میں: کتاب المناظر",
+     "ariaLabel": null,
+     "text": "میوزیم میں: کتاب المناظر"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "منظر لفظوں میں",
+     "ariaLabel": null,
+     "text": "منظر لفظوں میں"
+    },
+    {
+     "tag": "button",
+     "role": "button",
+     "name": "دروازے سے گزریں",
+     "ariaLabel": null,
+     "text": "دروازے سے گزریں"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "میوزیم کا نوٹ",
+     "ariaLabel": null,
+     "text": "میوزیم کا نوٹ"
+    },
+    {
+     "tag": "h2",
+     "role": "heading",
+     "name": "کنٹرول",
+     "ariaLabel": null,
+     "text": "کنٹرول"
+    },
+    {
+     "tag": "a",
+     "role": "link",
+     "name": "islam.museum",
+     "ariaLabel": null,
+     "text": "islam.museum"
+    },
+    {
+     "tag": "div",
+     "role": "status",
+     "name": "ہدہد: دروازہ کھلا ہے! آؤ اس میں سے گزریں۔",
+     "ariaLabel": null,
+     "text": "ہدہد: دروازہ کھلا ہے! آؤ اس میں سے گزریں۔"
+    }
+   ],
+   "counts": {
+    "tabbables": 19,
+    "buttons": 45,
+    "links": 6,
+    "sheets": 0
+   },
+   "focusTrap": {
+    "sheetOpen": false,
+    "trapped": null,
+    "sequence": []
+   }
+  },
+  {
+   "state": "browser-errors",
+   "lang": "ur",
+   "errors": []
+  }
+ ]
+}
