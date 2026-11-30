@@ -86,6 +86,15 @@ test("only the model files the art manifest names, byte for byte, can be publish
   for (const path of ["../../ar/index.html", "/etc/passwd.jpg", "granada/../x.jpg", "granada/mill.js", "granada/mill.html", "mill.gltf", "granada__mill.gltf", "granada/Mill.gltf", "granada/.hidden.jpg", "granada//x.jpg"]) {
     assert.throws(() => modelsToPublish({ format: "im.play.art", assets: [{ id: "x", files: [{ path, bytes: 1, sha256: "0" }] }] }, "/m", () => gltf, () => true), /not a model file's path/, path);
   }
+  // The painted atlases and their maps, the cursors and the fonts are model files too, dotted names included.
+  for (const path of ["hudhud/cast/girl.webp", "hudhud/cast/girl.json", "hudhud/cast/girl.feet.json", "hudhud/cast/girl.manifest.json", "granada/ns-ui/icons/cursors/build-128x128-32.png", "fonts/granada-latin.woff2"]) {
+    const files = { [`/m/${path}`]: gltf };
+    const out = modelsToPublish({ format: "im.play.art", assets: [{ id: "x", files: [{ path, bytes: gltf.length, sha256: tracksToPublishSha(gltf) }] }] }, "/m", (p) => files[p], (p) => p in files);
+    assert.equal(out[0].file, path);
+  }
+  for (const path of ["hudhud/cast/girl..json", "hudhud/cast/.girl.json", "hudhud/cast/girl.json.js", "hudhud/cast/girl.svg", "fonts/x.woff"]) {
+    assert.throws(() => modelsToPublish({ format: "im.play.art", assets: [{ id: "x", files: [{ path, bytes: 1, sha256: "0" }] }] }, "/m", () => gltf, () => true), /not a model file's path/, path);
+  }
   assert.throws(() => modelsToPublish({ format: "im.play.art", assets: [] }, "/m"), /names no asset/);
   assert.throws(() => modelsToPublish({ tracks: [] }, "/m"), /names no asset/);
 });
