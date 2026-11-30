@@ -1,0 +1,28 @@
+id: source/wikipedia-milton-erickson
+class: source
+kind: reference_data
+type: web
+title: "Milton H. Erickson"
+label: { en: "Milton H. Erickson — English Wikipedia", ar: "ميلتون إريكسون — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن ميلتون إريكسون، مراجعة 28 أغسطس 2026: سيرة الطبيب النفسي ومؤسس التنويم العلاجي الحديث."
+  en: "English Wikipedia article on Milton H. Erickson, revision of 28 August 2026: biography of the psychiatrist and founder of modern medical hypnosis."
+  ur: "Milton H. Erickson پر انگریزی ویکیپیڈیا کا مضمون، 28 اگست 2026 کی نظرثانی: ماہر نفسیات اور جدید طبی تنویم کے بانی کی سوانح۔"
+  es: "Artículo de la Wikipedia en inglés sobre Milton H. Erickson, revisión del 28 de agosto de 2026: biografía del psiquiatra y fundador de la hipnosis médica moderna."
+  fr: "Article de Wikipédia en anglais sur Milton H. Erickson, révision du 28 août 2026 : biographie du psychiatre et fondateur de l'hypnose médicale moderne."
+  tr: "Milton H. Erickson hakkında İngilizce Wikipedia makalesi, 28 Ağustos 2026 incelemesi: psikiyatrist ve modern tıbbi hipnozun kurucusunun biyografisi."
+  id: "Artikel Wikipedia bahasa Inggris tentang Milton H. Erickson, ulasan 28 Agustus 2026: biografi psikiater dan pendiri hipnosis medis modern."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 28 August 2026"
+URL: "https://en.wikipedia.org/wiki/Milton_H._Erickson"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for biography facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+sources: [source/wikipedia-milton-erickson]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles #6-#11"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

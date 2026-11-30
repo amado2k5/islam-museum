@@ -1,0 +1,28 @@
+id: source/wikipedia-virginia-satir
+class: source
+kind: reference_data
+type: web
+title: "Virginia Satir"
+label: { en: "Virginia Satir — English Wikipedia", ar: "فرجينيا ساتير — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن فرجينيا ساتير، مراجعة 9 نوفمبر 2026: سيرة الأخصائية الاجتماعية ومؤسسة العلاج الأسري وكتابها Conjoint Family Therapy."
+  en: "English Wikipedia article on Virginia Satir, revision of 9 November 2026: biography of the social worker, family-therapy pioneer and author of Conjoint Family Therapy."
+  ur: "Virginia Satir پر انگریزی ویکیپیڈیا کا مضمون، 9 نومبر 2026 کی نظرثانی: سوشل ورکر، خاندانی علاج کی بانی اور Conjoint Family Therapy کی مصنفہ کی سوانح۔"
+  es: "Artículo de la Wikipedia en inglés sobre Virginia Satir, revisión del 9 de noviembre de 2026: biografía de la trabajadora social, pionera de la terapia familiar y autora de Conjoint Family Therapy."
+  fr: "Article de Wikipédia en anglais sur Virginia Satir, révision du 9 novembre 2026 : biographie de la travailleuse sociale, pionnière de la thérapie familiale et auteure de Conjoint Family Therapy."
+  tr: "Virginia Satir hakkında İngilizce Wikipedia makalesi, 9 Kasım 2026 incelemesi: sosyal hizmet uzmanı, aile terapisi öncüsü ve Conjoint Family Therapy yazarı olan kadının biyografisi."
+  id: "Artikel Wikipedia bahasa Inggris tentang Virginia Satir, ulasan 9 November 2026: biografi pekerja sosial, pelopor terapi keluarga, dan penulis Conjoint Family Therapy."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 9 November 2026"
+URL: "https://en.wikipedia.org/wiki/Virginia_Satir"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for biography facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+sources: [source/wikipedia-virginia-satir]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles #6-#11"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

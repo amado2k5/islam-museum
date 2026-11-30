@@ -1,0 +1,35 @@
+id: person/steve-andreas
+class: person
+tags: [tanmiya-browser, tanmiya-roots]
+label:
+  ar: "ستيف أندرياس"
+  en: "Steve Andreas"
+  ur: "اسٹیو اینڈریاس"
+  es: "Steve Andreas"
+  fr: "Steve Andreas"
+  tr: "Steve Andreas"
+  id: "Steve Andreas"
+names:
+  - { value: "John O. Stevens", kind: alternate }
+  - { value: "Steve Andreas", kind: full }
+gender: male
+born: { edtf: "1935", calendar: gregorian, precision: year }
+died: { edtf: "2018-09-07", calendar: gregorian, precision: day }
+roles: [writer, coach]
+regions: [americas-oceania]
+summary:
+  ar: "كاتب ومعالج جشتالتي ومطوّر بارز للبرمجة اللغوية العصبية؛ ولد باسم جون أو. ستيفنز، وجمع مع زوجته كونيراي مؤسستي NLP of Colorado وReal People Press اللتين نشرتا أمهات كتب باندلر وغرايندر، وساهم في تطوير بروتوكولات لما دون الحواس وإدمج حركة العين."
+  en: "Gestalt writer and developer of neuro-linguistic programming; born John O. Stevens, he and his wife Connirae founded NLP of Colorado and Real People Press, which published the most accessible Bandler and Grinder classics, and they pioneered submodality, grief-resolution and Eye Movement Integration protocols."
+  ur: "جشتالٹ مصنف اور نیورو لسانی پروگرامنگ کے اہم نمائندے؛ پیدائشی نام جان او۔ سٹیونز تھا، اس نے بیوی کونیرا کے ساتھ NLP of Colorado اور Real People Press کی بنیاد رکھی جس نے بینڈلر اور گرائنڈر کی مشہور کتابیں شائع کیں، اور ذیلی حسیات اور آنکھوں کی حرکت کے انضمام کی پروٹوکولز تیار کیں۔"
+  es: "Escritor gestalt y desarrollador destacado de la programación neurolingüística; nacido John O. Stevens, fundó con su esposa Connirae NLP of Colorado y Real People Press, que publicó los clásicos más accesibles de Bandler y Grinder, y desarrollaron protocolos de submodalidades, resolución del duelo e integración del movimiento ocular."
+  fr: "Écrivain gestalt et développeur majeur de la programmation neurolingistique ; né John O. Stevens, il a fondé avec son épouse Connirae NLP of Colorado et Real People Press, qui a publié les classiques les plus accessibles de Bandler et Grinder, et ils ont mis au point des protocoles de sous-modalités, de résolution du deuil et d'intégration des mouvements oculaires."
+  tr: "Gestalt yazarı ve nörolinguistik programlamanın önde gelen geliştiricisi; John O. Stevens adıyla doğdu, eşi Connirae ile NLP of Colorado ve Real People Press'i kurdu; bu yayınevi Bandler ve Grinder'ın en erişilebilir klasiklerini yayımladı ve altmodalite, yas çözümü ve göz hareketi entegrasyonu protokollerini geliştirdiler."
+  id: "Penulis Gestalt dan pengembang neuro-linguistic programming; lahir dengan nama John O. Stevens, ia bersama istrinya Connirae mendirikan NLP of Colorado dan Real People Press yang menerbitkan klasik Bandler dan Grinder paling mudah diakses, serta merintis protokol submodalitas, resolusi duka, dan Eye Movement Integration."
+sources: [source/wikipedia-steve-andreas, source/wikipedia-connirae-andreas, source/andreas-nlp-trainers, source/connirae-andreas-com]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profile #6"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

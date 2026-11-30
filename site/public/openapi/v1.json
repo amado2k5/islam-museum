@@ -1644,6 +1644,21 @@
         }
       }
     },
+    "/tanmiya.json": {
+      "get": {
+        "operationId": "getTanmiya",
+        "summary": "Human Development Browser dataset",
+        "description": "Since v3.0.0 this path returns a manifest, not the whole collection: {class|feature|graph, generated, source, total, shard_by, cap_bytes, shards: [{key, href, count}], parts?, dataset: {notice, release, doi, asset, download}}. Read the shards it lists (each at most about 5 MB), or download the whole file from the dataset release. Before: The Human Development Browser dataset (متصفح التنمية البشرية): neuro-linguistic programming and the human-development movement in the Arab and Muslim world — the method, its founders and trainers, the critics and fatwa bodies, the non-Muslim roots, the books and the institutions — each with computed section and edges.",
+        "responses": {
+          "200": {
+            "description": "Since v3.0.0 this path returns a manifest, not the whole collection: {class|feature|graph, generated, source, total, shard_by, cap_bytes, shards: [{key, href, count}], parts?, dataset: {notice, release, doi, asset, download}}. Read the shards it lists (each at most about 5 MB), or download the whole file from the dataset release. Before: The Human Development Browser dataset (متصفح التنمية البشرية): neuro-linguistic programming and the human-development movement in the Arab and Muslim world — the method, its founders and trainers, the critics and fatwa bodies, the non-Muslim roots, the books and the institutions — each with computed section and edges.",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
     "/shards/class/{class}/manifest.json": {
       "get": {
         "operationId": "getClassShardManifest",

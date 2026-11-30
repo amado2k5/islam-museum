@@ -1,0 +1,30 @@
+id: source/wikipedia-nlp-en
+class: source
+kind: reference_data
+type: web
+label:
+  ar: "البرمجة اللغوية العصبية — ويكيبيديا الإنجليزية"
+  en: "Neuro-linguistic programming — English Wikipedia"
+  ur: "نیورو لسانی پروگرامنگ — انگریزی ویکیپیڈیا"
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن علم البرمجة اللغوية العصبية؛ تُستخدم لوقائع الكيان فقط."
+  en: "English Wikipedia article on neuro-linguistic programming; used for entity facts only."
+  ur: "نیورو لسانی پروگرامنگ پر انگریزی ویکیپیڈیا کا مضمون؛ صرف ہستی کے حقائق کے لیے۔"
+  es: "Artículo de Wikipedia en inglés sobre la programación neurolingüística; se usa solo para datos de la entidad."
+  fr: "Article de Wikipédia en anglais sur la programmation neurolinguistique ; utilisé uniquement pour les faits de l'entité."
+  tr: "Nörolinguistik programlama hakkında İngilizce Vikipedi makalesi; yalnızca varlık gerçekleri için kullanılır."
+  id: "Artikel Wikipedia berbahasa Inggris tentang neuro-linguistic programming; hanya untuk fakta entitas."
+title: "Neuro-linguistic programming"
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English)"
+URL: "https://en.wikipedia.org/wiki/Neuro-linguistic_programming"
+language: en
+open_access: true
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }
+sources: [source/wikipedia-nlp-en]
+provenance:
+  layer: own-research
+  source: "URL cited in the arab_muslim_nlp_dossier.md roots profiles r1-r6"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p09

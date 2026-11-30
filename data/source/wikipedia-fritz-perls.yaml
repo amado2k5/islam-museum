@@ -1,0 +1,28 @@
+id: source/wikipedia-fritz-perls
+class: source
+kind: reference_data
+type: web
+title: "Fritz Perls"
+label: { en: "Fritz Perls — English Wikipedia", ar: "فريتز بيرلز — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن فريتز بيرلز ⁦(فريدريك سالومون بيرلز)⁩، مراجعة 19 أكتوبر 2026: سيرة الطبيب النفسي ومشارك تأسيس العلاج الجشتالتي."
+  en: "English Wikipedia article on Fritz Perls (Friedrich Salomon Perls), revision of 19 October 2026: biography of the psychiatrist and co-founder of Gestalt therapy."
+  ur: "Fritz Perls (Friedrich Salomon Perls) پر انگریزی ویکیپیڈیا کا مضمون، 19 اکتوبر 2026 کی نظرثانی: ماہر نفسیات اور گشتالت علاج کے شریک بانی کی سوانح۔"
+  es: "Artículo de la Wikipedia en inglés sobre Fritz Perls (Friedrich Salomon Perls), revisión del 19 de octubre de 2026: biografía del psiquiatra y cofundador de la terapia Gestalt."
+  fr: "Article de Wikipédia en anglais sur Fritz Perls (Friedrich Salomon Perls), révision du 19 octobre 2026 : biographie du psychiatre et cofondateur de la Gestalt-thérapie."
+  tr: "Fritz Perls (Friedrich Salomon Perls) hakkında İngilizce Wikipedia makalesi, 19 Ekim 2026 incelemesi: psikiyatrist ve Gestalt terapisinin ortak kurucusunun biyografisi."
+  id: "Artikel Wikipedia bahasa Inggris tentang Fritz Perls (Friedrich Salomon Perls), ulasan 19 Oktober 2026: biografi psikiater dan salah satu pendiri terapi Gestalt."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 19 October 2026"
+URL: "https://en.wikipedia.org/wiki/Fritz_Perls"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for biography facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+sources: [source/wikipedia-fritz-perls]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles #6-#11"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

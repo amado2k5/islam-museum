@@ -1,0 +1,28 @@
+id: source/wikipedia-steve-andreas
+class: source
+kind: reference_data
+type: web
+title: "Steve Andreas"
+label: { en: "Steve Andreas — English Wikipedia", ar: "ستيف أندرياس — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن ستيف أندرياس ⁦(جون أو. ستيفنز)⁩، مراجعة 2 سبتمبر 2026: سيرة المعالج الجشتالتي ومطور البرمجة اللغوية العصبية ومؤسس Real People Press."
+  en: "English Wikipedia article on Steve Andreas (born John O. Stevens), revision of 2 September 2026: biography of the Gestalt writer, NLP developer and co-founder of Real People Press."
+  ur: "اسٹیو اینڈریاس ⁦(پیدائشی نام جان او۔ سٹیونز)⁩ پر انگریزی ویکیپیڈیا کا مضمون، 2 ستمبر 2026 کی نظرثانی: جشتالٹ مصنف، NLP کے ڈویلپر اور Real People Press کے شریک بانی کی سوانح۔"
+  es: "Artículo de la Wikipedia en inglés sobre Steve Andreas (nacido John O. Stevens), revisión del 2 de septiembre de 2026: biografía del escritor gestalt, desarrollador de PNL y cofundador de Real People Press."
+  fr: "Article de Wikipédia en anglais sur Steve Andreas (né John O. Stevens), révision du 2 septembre 2026 : biographie de l'écrivain gestalt, développeur en PNL et cofondateur de Real People Press."
+  tr: "Steve Andreas (doğum adı John O. Stevens) hakkında İngilizce Wikipedia makalesi, 2 Eylül 2026 incelemesi: Gestalt yazarı, NLP geliştiricisi ve Real People Press'in ortak kurucusunun biyografisi."
+  id: "Artikel Wikipedia bahasa Inggris tentang Steve Andreas (lahir John O. Stevens), ulasan 2 September 2026: biografi penulis Gestalt, pengembang NLP, dan salah satu pendiri Real People Press."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 2 September 2026"
+URL: "https://en.wikipedia.org/wiki/Steve_Andreas"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for biography facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+sources: [source/wikipedia-steve-andreas]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles #6-#11"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

@@ -2640,6 +2640,10 @@ explore:
         les riches — compagnons fortunés, magnats et a'yan — et les récits de Qarun,
         de thésaurisation et de prodigalité.
       menu: Parcourir métaux, monnaie, bijoux et riches
+    tanmiya:
+      title: 'Navigateur du développement humain'
+      desc: 'La programmation neurolinguistique dans le monde arabe et musulman : fondateurs, formateurs, critiques, livres et institutions.'
+      menu: 'Parcourir les personnes, les livres et les débats de la PNL'
 by_values:
   Islamic tradition: la tradition islamique
   Sunni tradition: la tradition sunnite
@@ -13364,3 +13368,34 @@ games:
     lamp:
       name: "La Lampe des âges"
       blurb: "Tournez un cadran du temps et laissez une lampe du conte populaire vous mener à Bagdad, Cordoue, au Caire, à Samarcande et à Tombouctou : rencontrez des figures des notices du musée, répondez à leurs questions et portez des fiches de notices d'une époque à l'autre. Une première tranche en 2D."
+
+tanmiya:
+  title: 'Navigateur du développement humain'
+  lede: 'La programmation neurolinguistique et le mouvement de développement humain dans le monde arabe et musulman : les fondateurs californiens de la méthode et ses racines thérapeutiques, les premiers adeptes de la région et les formateurs qu''ils ont certifiés, les savants et instances de fatwa qui l''ont examiné, les livres qu''elle a produits et les institutions qui la portent — chaque notice citée à sa source.'
+  badge: Explorer
+  method_note: 'L''appartenance se lit dans la notice elle-même : chaque personne, ouvrage, groupe et concept versé par la voie tanmiya porte l''étiquette tanmiya-browser et une étiquette tanmiya-<section> nommant son rayon — fondateurs, formateurs, critiques, racines, ouvrages, institutions — calculée à la compilation en ces sections.'
+  route_title: 'Le chemin parcouru par la PNL'
+  route_note: 'Des fondateurs californiens, d''ouest en est : les racines, la méthode, les premiers adeptes, les formateurs, les institutions — et les critiques qui ont répondu.'
+  sections:
+    method:
+      title: 'La méthode'
+      desc: 'La programmation neurolinguistique et le cadre de développement humain sous lequel elle voyage.'
+    founders:
+      title: 'Les fondateurs'
+      desc: 'Les premiers praticiens arabes et musulmans à avoir introduit la PNL dans la région — médecins, écrivains et coachs qui ont formé les formateurs.'
+    trainers:
+      title: 'Les formateurs'
+      desc: 'Les praticiens certifiés et franchisés qui ont porté la méthode dans le Golfe, le Levant, l''Afrique du Nord, la Turquie, l''Iran, le sud et le sud-est asiatiques.'
+    critics:
+      title: 'Les critiques'
+      desc: 'Savant·es et instances de fatwa qui ont examiné les affirmations de la méthode et statué sur sa pratique.'
+    roots:
+      title: 'Les racines'
+      desc: 'Les cocreateurs non musulmans et les précurseurs thérapeutiques — Bandler, Grinder, Dilts, les Andreas, Erickson, Satir, Perls et le mouvement d''aide à soi qu''ils ont alimenté.'
+    works:
+      title: 'Les livres'
+      desc: 'Les manuels et best-sellers que le mouvement a produits, de The Structure of Magic aux adaptations arabes.'
+    institutions:
+      title: 'Les institutions'
+      desc: 'Les académies, réseaux de franchise, portails de fatwa et chaînes par lesquels la méthode est enseignée et débattue dans le monde musulman.'
+    curated: 'Notices sélectionnées'

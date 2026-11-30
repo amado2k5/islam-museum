@@ -1,0 +1,57 @@
+---
+// The tanmiya browser's signature view (docs/plan/97-human-development-browser.md): the route
+// neuro-linguistic programming travelled — the California co-creators, the therapeutic roots,
+// the first Arab-world adopters, the licensed trainers, the critics and the institutions — drawn
+// as one west-to-east flow whose nodes are the shelf's own sections, sized by the records the
+// build actually holds. Pure SVG + text, no script, RTL-safe (numbers are Latin digits).
+import { shelfItems } from "../../lib/shelves";
+import { ui, type Lang } from "../../lib/i18n";
+import { num } from "../../lib/nav";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = ui(lang);
+const G = (T as any).tanmiya;
+const items = shelfItems("tanmiya");
+const count = (section: string) => items.filter((i) => i.section === section).length;
+
+// Six stops west→east. `section` reads the shelf's own sections; `roots`/`method` records are the
+// west bank, `founders` the first landing, `trainers` the spread, `critics`/`institutions` the
+// institutions that answered, `works` the shelf of books beside the road.
+const stops = [
+  { id: "roots", ar: "الجذور", en: "Roots", sections: ["roots"] },
+  { id: "method", ar: "المنهج", en: "The method", sections: ["method"] },
+  { id: "founders", ar: "الرُّوّاد", en: "Founders", sections: ["founders"] },
+  { id: "trainers", ar: "المدرّبون", en: "Trainers", sections: ["trainers"] },
+  { id: "institutions", ar: "المؤسسات", en: "Institutions", sections: ["institutions"] },
+  { id: "critics", ar: "المناقشون", en: "Critics", sections: ["critics", "works", "curated"] },
+];
+const total = items.length;
+---
+<figure class="panel" style="margin:1.6rem 0;padding:18px 14px;overflow-x:auto" aria-labelledby="tanmiya-route-title">
+  <figcaption id="tanmiya-route-title" class="ui" style="font-weight:600;margin:0 0 10px">{G.route_title}</figcaption>
+  <svg viewBox="0 0 960 190" role="img" aria-label={G.route_title} style="min-width:640px;width:100%;height:auto;display:block" dir="ltr">
+    <defs>
+      <marker id="tanmiya-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0 0 L10 5 L0 10 z" fill="var(--gold)" />
+      </marker>
+    </defs>
+    {stops.map((s, k) => {
+      const n = s.sections.reduce((a, id) => a + count(id), 0);
+      const x = 70 + k * 164;
+      const y = 96;
+      const r = 10 + Math.min(26, Math.sqrt(n) * 3.2);
+      return (
+        <g>
+          {k < stops.length - 1 && (
+            <path d={`M${x + r + 6} ${y} L${x + 164 - r - 34} ${y}`} stroke="var(--gold)" stroke-width="2" fill="none" stroke-dasharray="5 6" marker-end="url(#tanmiya-arrow)" opacity=".8" />
+          )}
+          <circle cx={x} cy={y} r={r} fill="var(--card)" stroke="var(--gold)" stroke-width="2.5" />
+          <text x={x} y={y - r - 8} text-anchor="middle" font-size="12" font-weight="700" fill="var(--fg)">{num(n, lang)}</text>
+          <text x={x} y={y + r + 18} text-anchor="middle" font-size="13" font-weight="600" fill="var(--fg)">{lang === "ar" || lang === "ur" ? s.ar : s.en}</text>
+        </g>
+      );
+    })}
+    <text x="480" y="182" text-anchor="middle" font-size="11" fill="var(--muted)">{G.route_note}</text>
+  </svg>
+</figure>
