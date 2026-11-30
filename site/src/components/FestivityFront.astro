@@ -1,0 +1,67 @@
+---
+// The front page's festivity layer (docs/site/festivities.md): for each festivity whose file says "live" or "scheduled",
+// the thin banner docked at the top and the full-page note, plus the config /shell/festivity.js reads. The script switches a
+// theme on only inside its date window (the visitor's local date), so the build never reads the clock and the museum
+// returns to its usual look by itself. Nothing here is rendered for an archived festivity.
+import { festivities, festPath, festCss } from "../../../scripts/festivities";
+import FestArt from "./FestArt.astro";
+import FestStyles from "./FestStyles.astro";
+import type { Lang } from "../lib/i18n";
+const { lang } = Astro.props as { lang: Lang };
+// every festivity is in the config, so the Festivities and Themes Browser can open any of them on the front page on
+// purpose (?festivity=<slug>); only live and scheduled ones switch on by date ("auto") and carry a banner and a note
+const all = festivities();
+const items = all.filter((f) => f.status !== "archived");
+const cfg = JSON.stringify({ always: false, items: all.map((f) => ({ slug: f.slug, theme: f.theme, day: f.day, start: f.window.start, end: f.window.end, auto: f.status !== "archived" })) }).replace(/</g, "\\u003c");
+// Decided before the page paints, from the visitor's own date: html.fest-on reserves the banner's room and shows it, so
+// the page never jumps, whether the theme is on or has switched itself off. festivity.js does the rest after load.
+const PREPAINT = `(function(){try{var c=JSON.parse(document.getElementById("fest-config").textContent),d=new Date(),p=function(n){return(n<10?"0":"")+n},t=d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate()),q=null,s=null;try{q=new URLSearchParams(location.search).get("festivity")}catch(e){}if(q!=="off")for(var i=0;i<c.items.length;i++){var x=c.items[i];if(q?q===x.slug:(x.auto&&x.start<=t&&t<=x.end)){s=x;break}}if(s){var h=document.documentElement;h.setAttribute("data-fest-slug",s.slug);h.setAttribute("data-festivity",s.theme);if(s.auto)h.classList.add("fest-on")}}catch(e){}})();`;
+// The shared layer and the tokens of each theme that can switch on by date are inlined, so the theme is painted from the
+// first frame; a past theme opened on purpose loads the same files as links (festivity.js).
+const inlineCss = items.length ? [festCss("base"), ...[...new Set(items.map((f) => f.theme))].map(festCss)].join("\n") : "";
+const showRules = items.map((f) => `html.fest-on[data-fest-slug="${f.slug}"] .fest-bar[data-fest-bar="${f.slug}"]{display:block}`).join("");
+---
+{all.length > 0 && (
+  <>
+    <FestStyles />
+    <script type="application/json" id="fest-config" data-festivity-config set:html={cfg} />
+    <script is:inline set:html={PREPAINT} />
+    {inlineCss && <style data-fest-css set:html={inlineCss} />}
+    {showRules && <style set:html={showRules} />}
+    {items.map((f) => {
+      const t = f.text[lang] ?? f.text.en;
+      const page = festPath(lang, f.slug);
+      return (
+        <>
+          <div class="fest-bar" data-fest-bar={f.slug} role="region" aria-label={t.short}>
+            <div class="fest-bar-in">
+              <span class="fest-flag" aria-hidden="true"></span>
+              <p><span class="fest-bar-text">{t.banner}</span><strong class="fest-bar-short">{t.short}</strong><a href={page}><span class="fest-bar-long">{t.banner_link}</span><span class="fest-bar-short">{t.learn}</span><span class="flip fest-bar-arrow" aria-hidden="true">→</span></a></p>
+            </div>
+          </div>
+          <dialog class="fest-ov" data-fest-ov={f.slug} data-fest-theme={f.theme} aria-labelledby={`fest-ov-t-${f.slug}`} aria-describedby={`fest-ov-b-${f.slug}`}>
+            <div class="fest-ov-panel">
+              <div class="fest-ov-band" aria-hidden="true"></div>
+              <div class="fest-ov-actions">
+                <button type="button" class="fest-btn fest-btn-ghost" data-fest-close>{t.return}</button>
+                <a class="fest-btn fest-btn-solid" href={page}>{t.learn} <span class="flip" aria-hidden="true">→</span></a>
+              </div>
+              <FestArt theme={f.theme} uid={`ov-${f.slug}`} class="fest-ov-art" />
+              <p class="fest-ov-kicker ui">{t.ov_kicker}</p>
+              <h2 id={`fest-ov-t-${f.slug}`} class="fest-ov-title" tabindex="-1" data-fest-first>{t.title}</h2>
+              <p class="fest-ov-when" data-fest-when data-before={t.ov_before} data-tomorrow={t.ov_tomorrow} data-today={t.ov_today} data-after={t.ov_after}>{t.ov_before}</p>
+              <p class="fest-ov-body" id={`fest-ov-b-${f.slug}`}>{t.ov_body}</p>
+              <div class="fest-ov-actions">
+                <button type="button" class="fest-btn fest-btn-ghost" data-fest-close>{t.return}</button>
+                <a class="fest-btn fest-btn-solid" href={page}>{t.learn} <span class="flip" aria-hidden="true">→</span></a>
+              </div>
+              <p class="fest-ov-auto ui">{t.ov_auto}</p>
+              <div class="fest-ov-band fest-ov-band-b" aria-hidden="true"></div>
+            </div>
+          </dialog>
+        </>
+      );
+    })}
+    <script is:inline src="/shell/festivity.js" defer></script>
+  </>
+)}

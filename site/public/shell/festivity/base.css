@@ -1,0 +1,62 @@
+/* The festivity theme layer (docs/site/festivities.md, "How themes work"): written once, for every theme.
+   The default theme is the museum's own look (global.css); an occasion theme only changes design tokens. This file maps
+   those tokens onto the site: the frame round the window, the band under the header, the hero, the section bands, a
+   ring round every card and the buttons. A theme file (<theme>.css next to this one) sets only the tokens below, for
+   html[data-festivity="<theme>"] and [data-fest-theme="<theme>"], light and dark; it never adds a selector of its own
+   (scripts/festivities.test.ts checks it), so a new theme touches no code.
+
+   Tokens a theme sets (all optional; the museum's own colours are the fallback):
+     --fest-ink, --fest-cloth          the two colours of the cloth (text/lines and ground)
+     --fest-accent, --fest-accent-2    the accents (buttons' stitch, kicker, timeline dots)
+     --fest-edge, --fest-edge-sm       frame width on screens wider than 640 px and on phones
+     --fest-pattern, --fest-pattern-size        the main woven tile (frame on phones, card rings, swatches)
+     --fest-pattern-soft, --fest-pattern-soft-size   a faint version for large surfaces (hero, bands)
+     --fest-pattern-dark               the tile on the dark surround of the full-page note
+     --fest-band-h, --fest-band-v      a running border, horizontal and vertical (frame, hero foot)
+     --fest-stitch                     a small accent band (under the header, under headings, foot of the note)
+     --fest-stripes                    a stripe gradient (top of each section)
+     --fest-emblem                     the small emblem in the banner (a background value)
+     --fest-bar-stripe                 the stripe under the banner (a background value)
+*/
+
+html[data-festivity] { --fest-edge-now: var(--fest-edge, 12px); }
+@media (max-width: 640px) { html[data-festivity] { --fest-edge-now: var(--fest-edge-sm, 8px); } }
+
+/* ---- the frame round the four edges of the window ---- */
+html[data-festivity] body { padding: calc(var(--fest-edge-now) + var(--fest-bar-h, 0px)) var(--fest-edge-now) var(--fest-edge-now); }
+.fest-frame { position: fixed; inset: 0; pointer-events: none; z-index: 60; }
+.fest-frame i { position: absolute; display: block; background-color: var(--fest-cloth, var(--bg)); }
+.fest-frame i:nth-child(1), .fest-frame i:nth-child(2) { inset-inline: 0; height: var(--fest-edge-now); background-image: var(--fest-band-h, none); background-size: auto 100%; background-repeat: repeat-x; }
+.fest-frame i:nth-child(1) { top: 0; box-shadow: inset 0 -2px 0 var(--fest-ink, var(--fg)); }
+.fest-frame i:nth-child(2) { bottom: 0; box-shadow: inset 0 2px 0 var(--fest-ink, var(--fg)); }
+.fest-frame i:nth-child(3), .fest-frame i:nth-child(4) { inset-block: 0; width: var(--fest-edge-now); background-image: var(--fest-band-v, none); background-size: 100% auto; background-repeat: repeat-y; }
+.fest-frame i:nth-child(3) { left: 0; box-shadow: inset -2px 0 0 var(--fest-ink, var(--fg)); }
+.fest-frame i:nth-child(4) { right: 0; box-shadow: inset 2px 0 0 var(--fest-ink, var(--fg)); }
+@media (max-width: 640px) {
+  .fest-frame i { background-image: var(--fest-pattern, none) !important; background-size: var(--fest-edge-now) var(--fest-edge-now) !important; background-repeat: repeat !important; }
+}
+
+/* ---- the banner and the header sit inside the frame ---- */
+html[data-festivity] .fest-bar { top: var(--fest-edge-now); inset-inline: var(--fest-edge-now); }
+html[data-festivity] .topbar { top: calc(var(--fest-edge-now) + var(--fest-bar-h, 0px)); border-bottom: 0; }
+html[data-festivity] .topbar::after { content: ""; position: absolute; inset-inline: 0; bottom: -6px; height: 6px; background: var(--fest-stitch, none) repeat-x center / auto 100%, var(--fest-cloth, var(--bg)); pointer-events: none; }
+
+/* ---- the front page: hero, section bands, headings, and a ring round every card ---- */
+html[data-festivity] .lhero { background: var(--fest-band-h, none) bottom center / auto 18px repeat-x, var(--fest-pattern-soft, none) center / var(--fest-pattern-soft-size, 22px) var(--fest-pattern-soft-size, 22px) repeat; padding-bottom: calc(2.4rem + 22px); }
+html[data-festivity] main > section.block { background: var(--fest-stripes, none) top center / 100% 9px no-repeat; }
+html[data-festivity] main > section.block > .wrap { padding-top: 6px; }
+html[data-festivity] .sec-head h2::after { content: ""; display: block; width: 7.5rem; height: 12px; margin-top: .45rem; background: var(--fest-stitch, none) repeat-x 0 0 / auto 100%; }
+:is(html[data-festivity], [data-fest-theme]) :is(.xcard, .wing, .path, .fest-card), .fest-card[data-fest-theme] { position: relative; }
+:is(html[data-festivity], [data-fest-theme]) :is(.xcard, .wing, .path, .fest-card)::after, .fest-card[data-fest-theme]::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 5px; pointer-events: none;
+  background: var(--fest-pattern, none) 0 0 / 10px 10px repeat, var(--fest-cloth, var(--card));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude;
+}
+html[data-festivity] .band { background-image: var(--fest-pattern-soft, none); }
+html[data-festivity] .btn-lapis { background: var(--fest-ink); color: var(--fest-cloth); box-shadow: inset 0 -3px 0 var(--fest-accent); }
+html[data-festivity] .btn-outline { border-color: var(--fest-ink); box-shadow: inset 0 -3px 0 var(--fest-accent-2); }
+
+@media (prefers-reduced-motion: reduce) { .fest-frame, .fest-bar, .fest-ov { animation: none !important; transition: none !important; } }
+html[data-motion="reduce"] :is(.fest-frame, .fest-bar, .fest-ov) { animation: none !important; transition: none !important; }
+@media print { .fest-frame, .fest-bar, .fest-ov { display: none !important; } html[data-festivity] body { padding: 0 !important; } }

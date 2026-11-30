@@ -1007,7 +1007,7 @@ The full district at the end is about 1.56 million triangles and about 950 draw 
 | What "stemoven", the artist tag inside the six WAV masters, is | The games credit the suite as the museum's own, in the Backstage page's words. If a tool or a person should be credited, or has terms, it is recorded nowhere ([G-0007](adr/G-0007-music-and-audio.md)) |
 | Whether music should be on or off when a game is first opened | Default in force: on, starting at the first click, with one switch that silences every game |
 | The licence and publication of the SDK | Specification 07 reserves it |
-| A ruling on depicting places of worship as buildable or decorative objects in games | The reference district avoids the question by having none; a city builder will have to answer it |
+| A ruling on depicting places of worship as buildable or decorative objects in games | The reference district avoids the question by having none; a city builder will have to answer it. **Ruled, 30 November 2026:** the Golden Age has a mosque at all times; its Friday mosque stands beyond the district's north edge in every scenario |
 | Which people may be the subject of an Atlas question | Default in force: born 700 to 1900, or died 800 to 1950 ([G-0006](adr/G-0006-atlas-content-pack.md), rule 7). The earliest generations are out until he rules |
 | Whether Atlas's list of event kinds never asked is right | G-0006, rule 6 |
 | Whether V&A photographs (licence `VAM-NC`) may be shown in a game | The V&A's permission is for the museum's pages on its terms. Default in force: no; eight pictures wait on it ([G-0008](adr/G-0008-atlas-image-rounds.md), rule 3) |
