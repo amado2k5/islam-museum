@@ -6296,6 +6296,96 @@
      "sha256": "c0069d2238c8aab267e004c703d9914b2a72c17ef3ae66814e712170c4fbbfed"
     }
    ]
+  },
+  {
+   "id": "hudhud/cast/ibn-al-haytham",
+   "game": "hudhud",
+   "title": "Ibn al-Haytham: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/ibn-al-haytham/*). Normalised and packed on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/hudhud/cast.py",
+     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
+    },
+    {
+     "path": "art/hudhud/pack.ts",
+     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 2258241,
+   "files": [
+    {
+     "path": "hudhud/cast/ibn-al-haytham.webp",
+     "bytes": 2234524,
+     "sha256": "d9171c390625f2ee3e39305cb8a75fc1121232e0fb92f8cebaf7b9e7d6005072"
+    },
+    {
+     "path": "hudhud/cast/ibn-al-haytham.json",
+     "bytes": 7042,
+     "sha256": "75174a6f420f37221fa1db7a21191e7eb4d0318780bc1b41b592d8f324210d74"
+    },
+    {
+     "path": "hudhud/cast/ibn-al-haytham.manifest.json",
+     "bytes": 16291,
+     "sha256": "47f41815d23918857ae48675f7e7922094a987ef18fcf9ae34f7f85b3bf827f8"
+    },
+    {
+     "path": "hudhud/cast/ibn-al-haytham.feet.json",
+     "bytes": 384,
+     "sha256": "f055fc8945a68684438490f1d5ad62acb80ea63bf776ca4f26898cc0f57cfb68"
+    }
+   ]
+  },
+  {
+   "id": "hudhud/cast/al-jazari",
+   "game": "hudhud",
+   "title": "Al-Jazari: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/al-jazari/*). Normalised and packed on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/hudhud/cast.py",
+     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
+    },
+    {
+     "path": "art/hudhud/pack.ts",
+     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 2472166,
+   "files": [
+    {
+     "path": "hudhud/cast/al-jazari.webp",
+     "bytes": 2448478,
+     "sha256": "82cb70248addf6a9ddc1560d416b9a4e783e42c339d19be1ddd7f6e8f9729c49"
+    },
+    {
+     "path": "hudhud/cast/al-jazari.json",
+     "bytes": 7037,
+     "sha256": "7c46bce1e07d9b12755f0c2c267064bf292d2b461a2cfcce327da88f03622a76"
+    },
+    {
+     "path": "hudhud/cast/al-jazari.manifest.json",
+     "bytes": 16272,
+     "sha256": "fdca809fe5c63cda73868b514ccb8195b13fd12a1ea7af76f96b24bc7e62ce60"
+    },
+    {
+     "path": "hudhud/cast/al-jazari.feet.json",
+     "bytes": 379,
+     "sha256": "74a6ee661a5a0233a8f9fe232b5260bdea5549332a023cbc07911c7689adfa5f"
+    }
+   ]
   }
  ]
 }
