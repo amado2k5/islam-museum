@@ -12,6 +12,7 @@ import { LANGS, type Lang } from "../../../lib/i18n";
 
 const slug = "tanmiya";
 export function getStaticPaths() {
+  const slug = "tanmiya";
   const items = shelfItems(slug);
   return pagedStaticPaths(LANGS, SHELVES[slug].sections.map((id) => ({ id, count: items.filter((i) => i.section === id).length })));
 }
