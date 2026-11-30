@@ -127,6 +127,7 @@ open a new block on top with the new version and today's date.
 - **The roots shelf of the Human Development browser opens with the co-creators of neuro-linguistic programming** (packet tanmiya-p09): Bandler, Grinder, Dilts, DeLozier and Cameron-Bandler, each record cited to its source.
 - **The roots shelf gains its therapeutic ancestors** (packet tanmiya-p10): the Andreases, O'Connor, Robbins, Erickson, Satir and Perls, each record cited to its source.
 - **The Human Development browser gains its frame** (packet tanmiya-p11): the concepts of neuro-linguistic programming, human development and its Arab adaptation, six cornerstone books, and the training institutions named in the dossier.
+- **The cornerstone books name their authors** (packet tanmiya-p12): the six tanmiya works gain authors fields, Ernest Rossi joins the graph as Erickson's collaborator, and the six sources added beyond the dossier are re-verified and re-labelled.
 
 ### Fixed
 - **Hudhud art manifest order restored.** Re-packing the messenger had moved its entry to the end of the manifest, and the manifest test failed; the entry is back in its place and the test passes again.
