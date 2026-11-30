@@ -146,6 +146,7 @@ export class IdrisiScene extends RoomScene<IdrisiSceneHost> {
     const ha = paintHelper(ts);
     for (const [k, p] of Object.entries(ha)) T(`helper-${k}`, () => p);
     const cBox = this.layer(m).setPosition(ISR_START.helper, ISR_WORLD.floor + 8).setScale(0.74);
+    this.registerFigure("helper", cBox);
     this.put(cBox, "helper-leg", -14, -68, 0.5, 0);
     this.put(cBox, "helper-leg", 14, -68, 0.5, 0);
     this.put(cBox, "helper-body", 0, -180, 0.5, 0);
