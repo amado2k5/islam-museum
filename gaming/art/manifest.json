@@ -7818,6 +7818,271 @@
      "sha256": "716ef11334f509518e7af9be51d6e6d4bfa3520ff0999637447e63459d6fcf4a"
     }
    ]
+  },
+  {
+   "id": "granada/trees",
+   "game": "granada",
+   "title": "The trees kit: eight species \u2014 broad, citrus, almond, poplar, cypress, pine, olive and vine on its trellis \u2014 each a near and a far making, painted vertex colours in the code trees' convention",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: painted by the scripts",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/blender/common.py",
+     "sha256": "0b9a4ce8ee3efeefb246c78301170bf03256d20d63d575f93ae57bda473a9915"
+    },
+    {
+     "path": "art/blender/granada_trees.py",
+     "sha256": "e8cb36349a152d68ff84b07a8b78715e262f5cbb3147140a0214229068483ea6"
+    }
+   ],
+   "objects": [
+    "almond-lod0",
+    "almond-lod1",
+    "broad-lod0",
+    "broad-lod1",
+    "citrus-lod0",
+    "citrus-lod1",
+    "cypress-lod0",
+    "cypress-lod1",
+    "olive-lod0",
+    "olive-lod1",
+    "pine-lod0",
+    "pine-lod1",
+    "poplar-lod0",
+    "poplar-lod1",
+    "vine-lod0",
+    "vine-lod1"
+   ],
+   "placed": {
+    "almond-lod0": [
+     0,
+     0,
+     0
+    ],
+    "almond-lod1": [
+     0,
+     0,
+     0
+    ],
+    "broad-lod0": [
+     0,
+     0,
+     0
+    ],
+    "broad-lod1": [
+     0,
+     0,
+     0
+    ],
+    "citrus-lod0": [
+     0,
+     0,
+     0
+    ],
+    "citrus-lod1": [
+     0,
+     0,
+     0
+    ],
+    "cypress-lod0": [
+     0,
+     0,
+     0
+    ],
+    "cypress-lod1": [
+     0,
+     0,
+     0
+    ],
+    "olive-lod0": [
+     0,
+     0,
+     0
+    ],
+    "olive-lod1": [
+     0,
+     0,
+     0
+    ],
+    "pine-lod0": [
+     0,
+     0,
+     0
+    ],
+    "pine-lod1": [
+     0,
+     0,
+     0
+    ],
+    "poplar-lod0": [
+     0,
+     0,
+     0
+    ],
+    "poplar-lod1": [
+     0,
+     0,
+     0
+    ],
+    "vine-lod0": [
+     0,
+     0,
+     0
+    ],
+    "vine-lod1": [
+     0,
+     0,
+     0
+    ]
+   },
+   "kit": {
+    "almond-lod0": {
+     "footprint": [
+      4.01,
+      4.06,
+      4.67
+     ],
+     "triangles": 484
+    },
+    "almond-lod1": {
+     "footprint": [
+      4.56,
+      3.51,
+      3.74
+     ],
+     "triangles": 47
+    },
+    "broad-lod0": {
+     "footprint": [
+      6.33,
+      6.31,
+      6.45
+     ],
+     "triangles": 660
+    },
+    "broad-lod1": {
+     "footprint": [
+      6.46,
+      4.85,
+      5.3
+     ],
+     "triangles": 67
+    },
+    "citrus-lod0": {
+     "footprint": [
+      3.84,
+      3.72,
+      4.5
+     ],
+     "triangles": 584
+    },
+    "citrus-lod1": {
+     "footprint": [
+      4.94,
+      3.39,
+      4.06
+     ],
+     "triangles": 47
+    },
+    "cypress-lod0": {
+     "footprint": [
+      2.18,
+      9.21,
+      2.17
+     ],
+     "triangles": 304
+    },
+    "cypress-lod1": {
+     "footprint": [
+      3.23,
+      9.55,
+      2.65
+     ],
+     "triangles": 87
+    },
+    "olive-lod0": {
+     "footprint": [
+      5.16,
+      4.75,
+      6.21
+     ],
+     "triangles": 452
+    },
+    "olive-lod1": {
+     "footprint": [
+      5.7,
+      3.76,
+      4.68
+     ],
+     "triangles": 87
+    },
+    "pine-lod0": {
+     "footprint": [
+      3.0,
+      4.51,
+      3.0
+     ],
+     "triangles": 120
+    },
+    "pine-lod1": {
+     "footprint": [
+      3.61,
+      3.87,
+      2.96
+     ],
+     "triangles": 83
+    },
+    "poplar-lod0": {
+     "footprint": [
+      2.64,
+      13.83,
+      2.62
+     ],
+     "triangles": 424
+    },
+    "poplar-lod1": {
+     "footprint": [
+      4.18,
+      13.42,
+      3.43
+     ],
+     "triangles": 87
+    },
+    "vine-lod0": {
+     "footprint": [
+      3.32,
+      2.86,
+      2.42
+     ],
+     "triangles": 400
+    },
+    "vine-lod1": {
+     "footprint": [
+      3.8,
+      2.77,
+      3.12
+     ],
+     "triangles": 147
+    }
+   },
+   "materials": [
+    "leaf"
+   ],
+   "triangles": 4080,
+   "bytes": 401439,
+   "files": [
+    {
+     "path": "granada/ns/trees.gltf",
+     "bytes": 18671,
+     "sha256": "571199b57047206c4a9ff24b5140863776db78ca4a0fc21598c3f176349b87e5"
+    },
+    {
+     "path": "granada/ns/trees.bin",
+     "bytes": 382768,
+     "sha256": "eae3e07dd090a527dcf05ef45bc4e0f0d36c8b92cbe60547f166b7221722c418"
+    }
+   ]
   }
  ]
 }

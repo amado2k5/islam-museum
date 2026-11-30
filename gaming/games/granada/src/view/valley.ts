@@ -495,6 +495,8 @@ export interface Scenery {
   almonds: number[][];
   /** Fruit trees in the yards and lanes of the village. */
   gardens: number[][];
+  /** Vines on their trellises, beside every third garden tree. */
+  vines: number[][];
   /** Poplars along the river and some borders. */
   poplars: number[][];
   /** Low evergreen trees on the dry hills. */
@@ -951,6 +953,7 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
   const citrus: number[][] = [];
   const almonds: number[][] = [];
   const gardens: number[][] = [];
+  const vines: number[][] = [];
   const poplars: number[][] = [];
   const scrub: number[][] = [];
   const palms: number[][] = [];
@@ -1027,6 +1030,15 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
     const onSquare = x > 44 && x < 208 && z > 164 && z < 208;
     if (settled(x, z) > 0.6 && !onSquare && !built(x, z, 1.5) && !nearRoad(x, z) && fieldAt(x, z) === null && Math.hypot(x - MARKET[0], z - MARKET[1]) > 30) gardens.push(place(x, z, rng.range(0.7, 1.05)));
   }
+  // Grape vines on their trellises beside the village's fruit trees.
+  for (let i = 0; i < gardens.length; i += 3) {
+    const g = gardens[i]!;
+    const a = rng.range(0, Math.PI * 2);
+    const x = g[0]! + Math.cos(a) * 3.6;
+    const z = g[2]! + Math.sin(a) * 3.6;
+    if (built(x, z, 1.5) || nearRoad(x, z) || fieldAt(x, z) !== null) continue;
+    vines.push(place(x, z, rng.range(0.9, 1.2), rng.range(0, Math.PI * 2)));
+  }
   for (let i = 0; i < 70; i++) {
     const x = VILLAGE[0] + rng.range(-120, 160);
     const z = VILLAGE[1] + rng.range(-24, 60);
@@ -1097,12 +1109,12 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
   // The authored mill's wheel hangs 5.35 m from its centre (gaming/art/manifest.json); the code-made one 5.7 m.
   const millAt = { x: MILL[0], y: y(MILL[0], MILL[1]) - 0.1, z: MILL[1] + 0.35, yaw: 0 };
   // Whatever was planted before a building's ground was known is taken up again: nothing grows through a house.
-  for (const planted of [cypresses, trees, citrus, almonds, gardens, poplars, scrub, olives, palms]) {
+  for (const planted of [cypresses, trees, citrus, almonds, gardens, vines, poplars, scrub, olives, palms]) {
     const kept = planted.filter((p) => !built(p[0]!, p[2]!));
     planted.length = 0;
     planted.push(...kept);
   }
-  return { chunks, cypresses, trees, citrus, almonds, gardens, poplars, scrub, olives, palms, stalls, houses, kit, granary, meadowChannel, footprints, mill, millAt, wheel, cart: oxCart(), cartRoads: [roadLine(ROAD_WEST), roadLine(ROAD_EAST)], pastures, riderRoads: [roadLine(ROAD_EAST), roadLine(ROAD_NORTH), roadLine(ROAD_WEST)], guardWalks, gatePosts, triangles: tris(chunks) + tris(granary) + houses.reduce((n, h) => n + tris(h), 0) };
+  return { chunks, cypresses, trees, citrus, almonds, gardens, vines, poplars, scrub, olives, palms, stalls, houses, kit, granary, meadowChannel, footprints, mill, millAt, wheel, cart: oxCart(), cartRoads: [roadLine(ROAD_WEST), roadLine(ROAD_EAST)], pastures, riderRoads: [roadLine(ROAD_EAST), roadLine(ROAD_NORTH), roadLine(ROAD_WEST)], guardWalks, gatePosts, triangles: tris(chunks) + tris(granary) + houses.reduce((n, h) => n + tris(h), 0) };
 }
 
 // ---- Crops -------------------------------------------------------------------------------------------------------------

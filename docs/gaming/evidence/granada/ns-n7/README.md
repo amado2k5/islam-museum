@@ -33,3 +33,54 @@ of ~1.6 m over the ~3.2 m channel.
 
 Screenshots: `shots/granada-3d-proof-falls{,-bank,-pool}.png` (the `granada-shot.ts` sweep) — the fall reads
 as a short bright cascade into the intake; the river-side (`-bank`) view shows the lip under the surface.
+
+---
+
+# N7 — the authored trees (`granada/ns/trees.gltf`)
+
+The second piece of N7: the valley's trees are now authored meshes instead of code-built ones. Blender kit
+`gaming/art/blender/granada_trees.py` writes eight species — almond, broadleaf, citrus, cypress, olive, pine,
+poplar, vine — each as a named `lod0`/`lod1` pair (16 nodes, 11,196 verts, 3,783 tris total, 383 KB `.bin`),
+flat-shaded with a single vertex-coloured leaf material and a wood material. `granada/trees` is manifest
+asset 66; `trees.kit.json` records per-node footprints (3–14 m, matching the code trees' scale-1 sizes).
+
+## Game integration (`three-valley.ts`, `valley.ts`)
+
+- `valley.ts` gains `Scenery.vines`: a trellis spot beside every third village garden tree (~19 spots), so the
+  kit's vine has placements. `TreeKind` gains `"vine"`.
+- The kit loads inside `loadTown` (which runs before `buildScenery`), so the model is stashed and
+  `applyTreeKit` runs once the groves and olives exist: each grove's near `InstancedMesh` takes its species'
+  `lod0` geometry, the far one `lod1`, the standalone olives `olive-lod0`. Instance matrices, capacity and the
+  seasonal `instanceColor` tints are untouched — wind sway (`makeFoliage`'s `positionNode` + `instanceIndex`
+  phase) keeps working because only `im.geometry` changed. The code-made trees remain the fallback when the
+  fetch fails (`models=off` or a 404).
+- `treeGeometry` copies position/normal/colour into a fresh `BufferGeometry` (colour widened to RGB; the kit's
+  vertex colours carry the painted leaf/wood tones). The loaded scene is dropped afterwards.
+
+One ordering bug was found and fixed during verification: `applyTreeKit` originally ran inside `loadTown`,
+before `buildScenery` had populated `this.groves`, so it matched nothing; it now runs after the olives are
+filled.
+
+## Verified in a real browser (visible Chrome, `tools/granada-n7-trees.ts`)
+
+- `modelFailures: []`, `granada/trees` in `models`; every grove's instanced meshes now show the kit's vertex
+  counts (e.g. broad-lod0: 1,928 verts / 660 tris over 116 instances; almond-lod1: 47 tris over 226).
+- Screenshots `trees/{overview,olive-terraces,river-poplar,village-gardens,cypress-channels,scrub-hills}.png`
+  at 1920×909, no console errors.
+
+## Performance (`perf-2026-11-30-trees.json`, this machine, visible Chrome)
+
+| preset | size | p95 ms | heap MB | draw calls |
+|---|---|---|---|---|
+| low | 1280×800 | 8.9 | 134.9 | 611 |
+| low | 1920×1080 | 9.0 | 137.1 | 611 |
+| medium | 1280×800 | 8.9 | 242.1 | 629 |
+| medium | 1920×1080 | 9.0 | 279.3–284.0 | 629 |
+| high | 1280×800 | 8.9 | 227.4 | 954 |
+| high | 1920×1080 | 8.9 | 238.5 | 954 |
+
+Frame times are unchanged (p95 ≈ 9 ms everywhere, 0 frames over 16.7 ms). Draw calls are unchanged — the swap
+replaces geometry inside existing `InstancedMesh`es. Heap note: Medium @1920×1080 reads ~280 MB, ~21–26 MB above
+the same run with `trees.gltf` hidden (258 MB) and ~75 MB above `models=off` (207 MB); the pre-trees baseline
+on current main is already above the 250 MB target, so the overage is campaign-wide model growth, not this
+kit — flagged on the board for a later pass.
