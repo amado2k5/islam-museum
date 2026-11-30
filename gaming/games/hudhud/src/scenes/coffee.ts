@@ -114,6 +114,7 @@ export class CoffeeScene extends RoomScene<SortSceneHost> {
     const ca = paintChild(ts);
     for (const [key, p] of Object.entries(ca)) T(`child-${key}`, () => p);
     const cBox = this.layer(m).setPosition(CQR_START.child, CQR_WORLD.floor + 8).setScale(0.74);
+    this.registerFigure("kid", cBox);
     this.put(cBox, "child-leg", -14, -68, 0.5, 0);
     this.put(cBox, "child-leg", 14, -68, 0.5, 0);
     this.put(cBox, "child-body", 0, -180, 0.5, 0);

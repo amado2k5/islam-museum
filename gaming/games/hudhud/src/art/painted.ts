@@ -84,9 +84,12 @@ export const ROOM_CAST: Record<string, Record<string, string>> = {
   idrisi: { idrisi: "al-idrisi", helper: "helper" },
   razi: { razi: "al-razi" },
   karima: { karima: "karima-al-marwaziyya", boy: "boy" },
-  jahiz: { voice: "al-jahiz" },
   battuta: { ibn: "ibn-battuta" },
   samarkand: { maker: "maker" },
+  // The children of the last three rooms take the painted girl and boy (invented townspeople, as they are).
+  jahiz: { voice: "al-jahiz", kid: "girl" },
+  coffee: { kid: "boy" },
+  alhambra: { kid: "girl" },
 };
 /** Every atlas a room may load, by texture key: the explorer, and the room's characters that have come. */
 export function roomAtlases(scene: string, keeper: Keeper): Record<string, { image: string; json: string }> {
