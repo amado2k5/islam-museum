@@ -14,12 +14,13 @@ import { awningMesh, boatMesh, cypressMesh, jarMesh, palmMesh, personBodyMesh, p
 import { skyDome, type Atmosphere } from "@im/worldkit/atmosphere";
 import type { TextureData, TextureKind } from "@im/worldkit/textures";
 import { PLOTS, type BuildingType } from "../rules";
-import { CART_OX_JOINTS, MOSQUE_AT, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, camelSpots, grazingCamelMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
+import { CART_OX_JOINTS, MOSQUE_AT, QUARTER_CENTRE, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, camelSpots, grazingCamelMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
 import { extractGrazer, extractOx, fitAnimal, fitLeg } from "./animals";
 import { CAMERA_FOV, eyeOf, groundPoint, viewPoint, type CameraPose } from "./camera";
 import { BOARD, CHANNEL_HALF, PLOT, RIVER_LEVEL, plotCentre } from "./layout";
 import { AUTHORED_TYPES, extractBuilding, extractKit, setAuthoredBuilding, setAuthoredKit, type AuthoredPiece } from "./buildings";
 import { MODELS_AVAILABLE, disposeModel, loadModel, modelUrl } from "./models";
+import { clone as cloneSkeleton } from "three/addons/utils/SkeletonUtils.js";
 
 export type Quality = "low" | "high";
 export interface BoardRendererOptions {
@@ -187,6 +188,14 @@ export class BoardRenderer {
   private lamps!: THREE.InstancedMesh;
   private walkerPlots: Array<[number, number]> = [];
   private walkerCounts: number[] = new Array<number>(PLOTS).fill(0);
+  /** The people kit's skinned figures: rigs and clips from people.gltf, cloned actors at their work. */
+  private figuresModel: THREE.Object3D | null = null;
+  private figClips: THREE.AnimationClip[] = [];
+  private readonly figureRigs = new Map<string, THREE.Object3D>();
+  private figMixer: THREE.AnimationMixer | null = null;
+  private figActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; walk?: { x0: number; z0: number; x1: number; z1: number; speed: number; phase: number } }> = [];
+  private figSig = "";
+  private figTime = 0;
   private boats!: THREE.InstancedMesh;
   private boatPaths: Environment["boats"] = [];
   private envHalfWidth = 1000;
@@ -221,6 +230,7 @@ export class BoardRenderer {
     void this.loadAuthoredAnimals();
     void this.loadMosque();
     void this.loadDistrict();
+    void this.loadPeople();
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -663,6 +673,8 @@ export class BoardRenderer {
       const m = this.materials.get(id) as THREE.MeshStandardMaterial | undefined;
       if (m) m.emissiveIntensity = atm.emissive * 3.2;
     }
+    // Autumn's harvest joins the farmers in the fields.
+    this.seedFigures();
   }
 
   setEnvironment(env: Environment): void {
@@ -765,6 +777,121 @@ export class BoardRenderer {
     } catch (e) {
       this.modelFailures.push(`golden-age/district: ${e instanceof Error ? e.message : String(e)}`);
     }
+  }
+
+  /**
+   * Fetches the people kit — the district's skinned figures with their walk and work loops, made from
+   * people/golden-age's sheets (gaming/art/blender/golden_age_figures.py). The rigs are not kit pieces:
+   * they are cloned and animated, so they never go through the material merge. Without the file the lanes
+   * keep their code-made walkers and the fields stay empty, as before.
+   */
+  private async loadPeople(): Promise<void> {
+    if (!MODELS_AVAILABLE) return;
+    try {
+      const figs = await loadModel("golden-age/people.gltf");
+      this.figuresModel = figs;
+      this.figClips = (figs as unknown as { animations?: THREE.AnimationClip[] }).animations ?? [];
+      for (const node of figs.children) {
+        let skinned = false;
+        node.traverse((o) => { if ((o as THREE.SkinnedMesh).isSkinnedMesh) skinned = true; });
+        if (skinned) this.figureRigs.set(node.name.replace(/-rig$/, ""), node);
+      }
+      // The plots may already stand: seed the roles now.
+      this.figSig = "";
+      this.seedFigures();
+    } catch (e) {
+      this.modelFailures.push(`golden-age/people: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  }
+
+  /** Clones a kit figure rig, plants it on the ground, and starts its walk or work loop. */
+  private makeFigure(id: string, anim: string, x: number, z: number, yaw: number) {
+    const src = this.figureRigs.get(id);
+    const clip = this.figClips.find((c) => c.name === `${id}-${anim}`) ?? this.figClips.find((c) => c.name === `${id}-walk`);
+    if (!src || !clip) return null;
+    const root = cloneSkeleton(src);
+    root.position.set(x, 0, z);
+    root.rotation.y = yaw;
+    this.scene.add(root);
+    if (!this.figMixer) this.figMixer = new THREE.AnimationMixer(this.scene);
+    const action = this.figMixer.clipAction(clip, root);
+    action.setLoop(THREE.LoopRepeat, Infinity);
+    action.play();
+    return { root, action };
+  }
+
+  /**
+   * The district's people by role, from people/golden-age's sheets: farmers and the harvester in the
+   * fields, the olive picker in the orchard, the mason at a workshop, the merchant and seller at the
+   * market, the porter at the caravanserai, the water carrier walking his beat to the quay, the shepherd
+   * on the river bank and the children in the lanes. Reseeds only when what the plots are changes.
+   */
+  private seedFigures(): void {
+    if (!this.figureRigs.size) return;
+    const sig = `${this.season};` + this.plots.map((s) => `${s.geometry?.type ?? "-"}${(s.geometry?.props ?? []).filter((p) => p.kind === "stall").length}`).join(";");
+    if (sig === this.figSig) return;
+    this.figSig = sig;
+    for (const a of this.figActors) this.scene.remove(a.root);
+    this.figActors = [];
+    const face = (x: number, z: number, tx: number, tz: number) => Math.atan2(tx - x, tz - z);
+    const put = (id: string, anim: string, x: number, z: number, yaw: number, walk?: { x0: number; z0: number; x1: number; z1: number; speed: number; phase: number }) => {
+      const a = this.makeFigure(id, anim, x, z, yaw);
+      if (a) this.figActors.push({ ...a, walk });
+    };
+    let farms = 0;
+    let orchards = 0;
+    let markets = 0;
+    let workshops = 0;
+    let caravanserais = 0;
+    let childrenPlot: [number, number] | null = null;
+    for (let plot = 0; plot < PLOTS; plot++) {
+      const g = this.plots[plot]!.geometry;
+      const type = g?.type;
+      if (!type) continue;
+      const [cx, cz] = plotCentre(plot);
+      // The four quarters sit at the diagonals of the plot, a stride either side of the crossing.
+      if (type === "farm" && farms < 2) {
+        farms++;
+        put("farmer-man", "hoe", cx + QUARTER_CENTRE, cz - QUARTER_CENTRE, face(cx + QUARTER_CENTRE, cz - QUARTER_CENTRE, cx, cz));
+        put("farmer-woman", "hoe", cx - QUARTER_CENTRE, cz + QUARTER_CENTRE, face(cx - QUARTER_CENTRE, cz + QUARTER_CENTRE, cx, cz));
+        // The harvest is autumn's work: the reaper joins the farmers when the season turns.
+        if (this.season === 2) put("harvester", "cut", cx + QUARTER_CENTRE, cz + QUARTER_CENTRE, face(cx + QUARTER_CENTRE, cz + QUARTER_CENTRE, cx, cz));
+      } else if (type === "orchard" && orchards < 2) {
+        orchards++;
+        put("olive-picker", "gather", cx + QUARTER_CENTRE, cz - QUARTER_CENTRE, face(cx + QUARTER_CENTRE, cz - QUARTER_CENTRE, cx, cz));
+      } else if (type === "market" && markets < 2) {
+        markets++;
+        // The seller calls from behind her stall; the merchant weighs at the arcade's edge.
+        const stall = g!.props.find((p) => p.kind === "stall");
+        if (stall) put("market-seller-woman", "sell", stall.x - Math.sin(stall.yaw) * 1.4, stall.z - Math.cos(stall.yaw) * 1.4, stall.yaw);
+        put("merchant", "task", cx - QUARTER_CENTRE, cz - QUARTER_CENTRE, face(cx - QUARTER_CENTRE, cz - QUARTER_CENTRE, cx, cz));
+        put("town-woman-market", "carry", cx + QUARTER_CENTRE, cz - QUARTER_CENTRE, face(cx + QUARTER_CENTRE, cz - QUARTER_CENTRE, cx, cz));
+        put("town-man-labourer", "task", cx - QUARTER_CENTRE, cz + QUARTER_CENTRE, face(cx - QUARTER_CENTRE, cz + QUARTER_CENTRE, cx, cz));
+      } else if (type === "workshop" && workshops < 1) {
+        workshops++;
+        put("mason", "mason", cx + QUARTER_CENTRE, cz + QUARTER_CENTRE, face(cx + QUARTER_CENTRE, cz + QUARTER_CENTRE, cx, cz));
+      } else if (type === "caravanserai" && caravanserais < 1) {
+        caravanserais++;
+        put("porter", "sway", cx, cz + QUARTER_CENTRE, face(cx, cz + QUARTER_CENTRE, cx, cz));
+      } else if (type === "house" && !childrenPlot) {
+        childrenPlot = [cx, cz];
+      }
+    }
+    // The children in the lanes: the little ones at play by the first house's crossing, the older
+    // ones about their business at the market when there is one, else at the same crossing.
+    const [kx, kz] = childrenPlot ?? plotCentre(0);
+    put("child-boy", "play", kx - 3, kz - 20, 0.6);
+    put("child-girl", "play", kx + 3, kz - 23, -0.4);
+    put("toddler", "task", kx - 6, kz - 18, 2.4);
+    // The water carrier walks the river lane to the quay and back, the jar on his shoulder.
+    put("water-carrier", "walk", 0, 5, 0, { x0: 0, z0: 5, x1: 0, z1: -120, speed: 1.5, phase: 0 });
+    // The shepherd minds his flock on the river bank, the crook in hand.
+    put("shepherd", "sway", -88, 8.5, 0);
+    // A few townspeople about the lanes and the market square, so the district reads inhabited.
+    put("town-woman-young", "carry", 44, -46, 1.2);
+    put("town-man-middle-aged", "task", -44, -46, -0.8);
+    put("town-woman-weaver", "task", 88, -90, 2.2);
+    put("town-man-elder", "sway", -132, -134, 0.4);
   }
 
   /**
@@ -1055,6 +1182,8 @@ export class BoardRenderer {
       this.wheel.position.set(this.wheelAt.x, this.wheelAt.y, this.wheelAt.z);
       this.wheel.scale.setScalar(this.wheelAt.radius);
     }
+    // The people stand where the plots say: a new market, farm or workshop reseeds the roles.
+    this.seedFigures();
   }
 
   setHighlight(h: Highlight): void {
@@ -1156,6 +1285,22 @@ export class BoardRenderer {
       }
     }
     this.walkerLegs.instanceMatrix.needsUpdate = true;
+    // The people kit's figures: the mixer plays every work and walk loop; the carrier's root walks his beat.
+    if (this.figMixer) {
+      const dt = this.options.reducedMotion ? 0 : Math.min(0.1, timeSeconds - this.figTime);
+      this.figTime = timeSeconds;
+      this.figMixer.update(dt);
+      for (const a of this.figActors) {
+        const w = a.walk;
+        if (!w) continue;
+        const len = Math.hypot(w.x1 - w.x0, w.z1 - w.z0);
+        const u = this.options.reducedMotion ? 0.5 : ((timeSeconds * w.speed) / len + w.phase) % 2;
+        const k = u < 1 ? u : 2 - u;
+        const dir = u < 1 ? 1 : -1;
+        a.root.position.set(w.x0 + (w.x1 - w.x0) * k, 0, w.z0 + (w.z1 - w.z0) * k);
+        a.root.rotation.y = Math.atan2((w.x1 - w.x0) * dir, (w.z1 - w.z0) * dir);
+      }
+    }
     // Smoke: each puff climbs out of its chimney, swelling and paling, and is carried a little downwind as it goes.
     if (this.smokeMesh.count > 0) {
       const arr = this.smokeMesh.instanceMatrix.array as Float32Array;
@@ -1234,10 +1379,10 @@ export class BoardRenderer {
     this.camera.updateProjectionMatrix();
   }
 
-  info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; modelFailures: string[] } {
+  info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; kitFigures: number; modelFailures: string[] } {
     const r = this.renderer.info.render as unknown as { drawCalls: number; triangles: number };
     const held = (this.renderer.info as unknown as { memory?: { geometries?: number; textures?: number } }).memory;
-    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.bodies.count, modelFailures: [...this.modelFailures] };
+    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.bodies.count, kitFigures: this.figActors.length, modelFailures: [...this.modelFailures] };
   }
 
   /**
@@ -1322,6 +1467,8 @@ export class BoardRenderer {
   }
 
   dispose(): void {
+    this.figMixer?.stopAllAction();
+    if (this.figuresModel) disposeModel(this.figuresModel);
     for (const mesh of this.merged.values()) mesh.geometry.dispose();
     for (const d of this.disposables) d.dispose();
     this.pipeline?.dispose();
