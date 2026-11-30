@@ -330,7 +330,9 @@ for y in (-11.6, 11.6):
     court.cylinder(0.45, 0.14, (0, y, 1.3), material="marble", segments=12)
 # North: the portico, the hall, the tower.
 north = court.sub((0, 13.5, 0))                 # looking south into the court
-arcade(north, 7, 2.05, 6.2, y=0.0, z=0.25, roof_depth=3.2, middle_wider=0.9)
+# Two tiers now, as the courtyard sheet shows: the tall ground arcade, then a gallery over it.
+arcade(north, 7, 2.05, 6.2, y=0.0, z=0.25, roof_depth=0.0, middle_wider=0.9)
+arcade(north.sub((0, 0, 6.5)), 7, 1.8, 3.0, y=0.0, z=0.0, roof_depth=2.4, band=None)
 hall(court.sub((0, 19.0, 0)), 17.0, 4.6, 8.2, wall=WHITE, roof="hip", storeys=1, front="lattice", door=False)
 great = court.sub((0, 27.0, 0))
 great_top = tower(great, 14.5, 13.5, 27.0, windows="twin", quoins=True)

@@ -46,6 +46,7 @@ const doorHref = (b: (typeof bands)[number]) => (b.wing === "shabab" ? `/${lang}
       <li><a href={`/${lang}/learn/parents/`}><span class="ic" aria-hidden="true">🏠</span><span><h2>{E.parents_title}</h2><p>{E.parents_desc}</p></span></a></li>
       <li><a href={`/${lang}/learn/courses/`}><span class="ic" aria-hidden="true">📚</span><span><h2>{T.syllabus.title}</h2><p>{T.syllabus.lede}</p></span></a></li>
       <li><a href={`/${lang}/learn/trails/`}><span class="ic" aria-hidden="true">🗺</span><span><h2>{E.trails_title}</h2><p>{E.trails_desc}</p></span></a></li>
+      <li><a href={`https://games.islam.museum/hudhud/?lang=${lang}`} rel="noopener"><span class="ic" aria-hidden="true">🐦</span><span><h2>{E.hudhud_game_title}</h2><p>{E.hudhud_game_desc}</p></span></a></li>
     </ul>
 
     <FactStrip lang={lang} />

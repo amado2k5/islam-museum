@@ -1,0 +1,424 @@
+{
+  "quality": "high",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "rooms": [
+    {
+      "room": "workshop",
+      "openMs": 76,
+      "settledMs": 489,
+      "textures": 51,
+      "textureBytes": 84500864,
+      "textureMB": 80.6,
+      "drawCalls": 13,
+      "objects": 181,
+      "heapBytes": 106353801,
+      "benchSeconds": 8,
+      "frames": 1040,
+      "p50Ms": 8.3,
+      "p95Ms": 9.1,
+      "meanMs": 8.333,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "scholar",
+          "cat",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "tusi",
+      "openMs": 91,
+      "settledMs": 752,
+      "textures": 40,
+      "textureBytes": 34079936,
+      "textureMB": 32.5,
+      "drawCalls": 6,
+      "objects": 60,
+      "heapBytes": 57602525,
+      "benchSeconds": 8,
+      "frames": 1039,
+      "p50Ms": 8.3,
+      "p95Ms": 9.3,
+      "meanMs": 8.333,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "tusi",
+          "girl",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "jazari",
+      "openMs": 93,
+      "settledMs": 785,
+      "textures": 43,
+      "textureBytes": 35165760,
+      "textureMB": 33.5,
+      "drawCalls": 4,
+      "objects": 55,
+      "heapBytes": 60099866,
+      "benchSeconds": 8,
+      "frames": 1039,
+      "p50Ms": 8.3,
+      "p95Ms": 9.2,
+      "meanMs": 8.333,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [
+          "part-falcon",
+          "part-dragon",
+          "part-vessel"
+        ],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "jazari",
+          "apprentice",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "khwarizmi",
+      "openMs": 83,
+      "settledMs": 692,
+      "textures": 42,
+      "textureBytes": 34135424,
+      "textureMB": 32.6,
+      "drawCalls": 4,
+      "objects": 44,
+      "heapBytes": 57565812,
+      "benchSeconds": 8,
+      "frames": 1040,
+      "p50Ms": 8.3,
+      "p95Ms": 9.2,
+      "meanMs": 8.333,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [
+          "weight-things",
+          "weight-number",
+          "scoop"
+        ],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "khwarizmi",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "kindi",
+      "openMs": 103,
+      "settledMs": 769,
+      "textures": 55,
+      "textureBytes": 36115200,
+      "textureMB": 34.4,
+      "drawCalls": 5,
+      "objects": 108,
+      "heapBytes": 59734276,
+      "benchSeconds": 8,
+      "frames": 1040,
+      "p50Ms": 8.3,
+      "p95Ms": 9.3,
+      "meanMs": 8.333,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "kindi",
+          "child",
+          "messenger"
+        ]
+      }
+    },
+    {
+      "room": "idrisi",
+      "openMs": 85,
+      "settledMs": 734,
+      "textures": 50,
+      "textureBytes": 35749248,
+      "textureMB": 34.1,
+      "drawCalls": 5,
+      "objects": 92,
+      "heapBytes": 60817802,
+      "benchSeconds": 8,
+      "frames": 1041,
+      "p50Ms": 8.3,
+      "p95Ms": 9.3,
+      "meanMs": 8.332,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "idrisi",
+          "helper",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "razi",
+      "openMs": 91,
+      "settledMs": 684,
+      "textures": 62,
+      "textureBytes": 43951424,
+      "textureMB": 41.9,
+      "drawCalls": 2,
+      "objects": 59,
+      "heapBytes": 66700245,
+      "benchSeconds": 8,
+      "frames": 1039,
+      "p50Ms": 8.3,
+      "p95Ms": 9.4,
+      "meanMs": 8.333,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "razi",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "karima",
+      "openMs": 93,
+      "settledMs": 749,
+      "textures": 56,
+      "textureBytes": 42578432,
+      "textureMB": 40.6,
+      "drawCalls": 3,
+      "objects": 138,
+      "heapBytes": 65178666,
+      "benchSeconds": 8,
+      "frames": 1041,
+      "p50Ms": 8.3,
+      "p95Ms": 9.4,
+      "meanMs": 8.333,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "karima",
+          "boy",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "battuta",
+      "openMs": 100,
+      "settledMs": 689,
+      "textures": 65,
+      "textureBytes": 41308992,
+      "textureMB": 39.4,
+      "drawCalls": 5,
+      "objects": 69,
+      "heapBytes": 66626423,
+      "benchSeconds": 8,
+      "frames": 1040,
+      "p50Ms": 8.3,
+      "p95Ms": 9.3,
+      "meanMs": 8.332,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [
+          "camel"
+        ],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "ibn",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "coffee",
+      "openMs": 80,
+      "settledMs": 730,
+      "textures": 44,
+      "textureBytes": 34500416,
+      "textureMB": 32.9,
+      "drawCalls": 5,
+      "objects": 48,
+      "heapBytes": 59136075,
+      "benchSeconds": 8,
+      "frames": 1038,
+      "p50Ms": 8.3,
+      "p95Ms": 9.3,
+      "meanMs": 8.334,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "child",
+          "voice",
+          "kid"
+        ]
+      }
+    },
+    {
+      "room": "alhambra",
+      "openMs": 89,
+      "settledMs": 729,
+      "textures": 51,
+      "textureBytes": 44918912,
+      "textureMB": 42.8,
+      "drawCalls": 2,
+      "objects": 54,
+      "heapBytes": 77445728,
+      "benchSeconds": 8,
+      "frames": 1040,
+      "p50Ms": 8.3,
+      "p95Ms": 9.3,
+      "meanMs": 8.332,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "kid",
+          "child",
+          "voice"
+        ]
+      }
+    },
+    {
+      "room": "jahiz",
+      "openMs": 79,
+      "settledMs": 741,
+      "textures": 46,
+      "textureBytes": 35554816,
+      "textureMB": 33.9,
+      "drawCalls": 5,
+      "objects": 51,
+      "heapBytes": 73991555,
+      "benchSeconds": 8,
+      "frames": 1041,
+      "p50Ms": 8.3,
+      "p95Ms": 9.3,
+      "meanMs": 8.332,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "voice",
+          "kid",
+          "child"
+        ]
+      }
+    },
+    {
+      "room": "samarkand",
+      "openMs": 108,
+      "settledMs": 703,
+      "textures": 72,
+      "textureBytes": 44883168,
+      "textureMB": 42.8,
+      "drawCalls": 2,
+      "objects": 60,
+      "heapBytes": 77865946,
+      "benchSeconds": 8,
+      "frames": 1041,
+      "p50Ms": 8.3,
+      "p95Ms": 9.3,
+      "meanMs": 8.332,
+      "over16_7": 0,
+      "painted": {
+        "bird": true,
+        "keeper": true,
+        "backdrop": true,
+        "doors": true,
+        "props": [],
+        "faces": [
+          "hudhud",
+          "keeper",
+          "child",
+          "maker"
+        ]
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}
