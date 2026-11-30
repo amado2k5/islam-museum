@@ -6928,96 +6928,6 @@
    ]
   },
   {
-   "id": "hudhud/cast/boy",
-   "game": "hudhud",
-   "title": "Boy: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
-   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/boy/*). Normalised and packed on this machine",
-   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
-   "surfaces": [],
-   "sources": [
-    {
-     "path": "art/hudhud/cast.py",
-     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
-    },
-    {
-     "path": "art/hudhud/pack.ts",
-     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
-    }
-   ],
-   "objects": [],
-   "placed": {},
-   "materials": [],
-   "triangles": 0,
-   "bytes": 1873208,
-   "files": [
-    {
-     "path": "hudhud/cast/boy.webp",
-     "bytes": 1858962,
-     "sha256": "1fa8e146f341de117f4e15847dce03f9f9fc18df57794ddac0972046cf11ff37"
-    },
-    {
-     "path": "hudhud/cast/boy.json",
-     "bytes": 4222,
-     "sha256": "dc937f5e58707c8de83c46cd387836d29b019f9794e0e5f29b0f13f318ff22bb"
-    },
-    {
-     "path": "hudhud/cast/boy.manifest.json",
-     "bytes": 9745,
-     "sha256": "8b5d2120b61850eb862a1b8abcf682c7879351b6da10a6c8647c14a82e9c3db8"
-    },
-    {
-     "path": "hudhud/cast/boy.feet.json",
-     "bytes": 279,
-     "sha256": "d43ccd21ff5238fbd457721e83fd83f9415dbe43aeef8d9560a882a9f803162f"
-    }
-   ]
-  },
-  {
-   "id": "hudhud/cast/maker",
-   "game": "hudhud",
-   "title": "Maker: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
-   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/maker/*). Normalised and packed on this machine",
-   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
-   "surfaces": [],
-   "sources": [
-    {
-     "path": "art/hudhud/cast.py",
-     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
-    },
-    {
-     "path": "art/hudhud/pack.ts",
-     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
-    }
-   ],
-   "objects": [],
-   "placed": {},
-   "materials": [],
-   "triangles": 0,
-   "bytes": 1974695,
-   "files": [
-    {
-     "path": "hudhud/cast/maker.webp",
-     "bytes": 1960436,
-     "sha256": "769dfaf8261e953b28e44fce760f996e6ff6c40a6e0cc143fbc3598492e4a039"
-    },
-    {
-     "path": "hudhud/cast/maker.json",
-     "bytes": 4224,
-     "sha256": "fb008ebab868b17bec42f4a9e886a379d7f97efdae2d58414d0cd105b9ec7375"
-    },
-    {
-     "path": "hudhud/cast/maker.manifest.json",
-     "bytes": 9754,
-     "sha256": "0c70864b807dd3773a5a1a68dd15f1829d7b07760b858af4ada46a6007b5a863"
-    },
-    {
-     "path": "hudhud/cast/maker.feet.json",
-     "bytes": 281,
-     "sha256": "ca6ef07bed443f6335debbb655b9c7dd9f930444644fe9a7de56f1bce23855d1"
-    }
-   ]
-  },
-  {
    "id": "granada/port",
    "game": "granada",
    "title": "The port kit: quay, two warehouses, harbour crane, merchant ship and two fishing boats",
@@ -7476,6 +7386,96 @@
      "path": "granada/2/textures/earth_orm.jpg",
      "bytes": 107745,
      "sha256": "b9aa37ef7f7107651e948df3c1289720ea5570a42a61fd7929c36746020654db"
+    }
+   ]
+  },
+  {
+   "id": "hudhud/cast/boy",
+   "game": "hudhud",
+   "title": "Boy: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/boy/*). Normalised and packed on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/hudhud/cast.py",
+     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
+    },
+    {
+     "path": "art/hudhud/pack.ts",
+     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 1873369,
+   "files": [
+    {
+     "path": "hudhud/cast/boy.webp",
+     "bytes": 1858962,
+     "sha256": "1fa8e146f341de117f4e15847dce03f9f9fc18df57794ddac0972046cf11ff37"
+    },
+    {
+     "path": "hudhud/cast/boy.json",
+     "bytes": 4222,
+     "sha256": "dc937f5e58707c8de83c46cd387836d29b019f9794e0e5f29b0f13f318ff22bb"
+    },
+    {
+     "path": "hudhud/cast/boy.manifest.json",
+     "bytes": 9906,
+     "sha256": "18950b58733379084306f782eb575b9f57086ab568de1a922c2bc207b1f90995"
+    },
+    {
+     "path": "hudhud/cast/boy.feet.json",
+     "bytes": 279,
+     "sha256": "d43ccd21ff5238fbd457721e83fd83f9415dbe43aeef8d9560a882a9f803162f"
+    }
+   ]
+  },
+  {
+   "id": "hudhud/cast/maker",
+   "game": "hudhud",
+   "title": "Maker: every painted pose and talk bust on one scale and one baseline, packed into a single 2048 atlas by art/hudhud/cast.py + pack.ts, feet lines beside it",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/characters/maker/*). Normalised and packed on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0; the making is draft and awaits the founder's acceptance",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/hudhud/cast.py",
+     "sha256": "e660ead815575b01b36cf85408b67bb9b1dd104b78f8ba3b77dc90d70b55e696"
+    },
+    {
+     "path": "art/hudhud/pack.ts",
+     "sha256": "e99b5e1a13a612d624955110b28f9ff7b322a0aa5e53e0cde36d30c37477d101"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 1974856,
+   "files": [
+    {
+     "path": "hudhud/cast/maker.webp",
+     "bytes": 1960436,
+     "sha256": "769dfaf8261e953b28e44fce760f996e6ff6c40a6e0cc143fbc3598492e4a039"
+    },
+    {
+     "path": "hudhud/cast/maker.json",
+     "bytes": 4224,
+     "sha256": "fb008ebab868b17bec42f4a9e886a379d7f97efdae2d58414d0cd105b9ec7375"
+    },
+    {
+     "path": "hudhud/cast/maker.manifest.json",
+     "bytes": 9915,
+     "sha256": "f2e7554c8c848036efc971d6bfa8aa51501df44694245d76c039285f07571f92"
+    },
+    {
+     "path": "hudhud/cast/maker.feet.json",
+     "bytes": 281,
+     "sha256": "ca6ef07bed443f6335debbb655b9c7dd9f930444644fe9a7de56f1bce23855d1"
     }
    ]
   }
