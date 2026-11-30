@@ -4,7 +4,9 @@
 //
 // The district is fictional. The buildings are an original, generic vocabulary (flat roofs and parapets, pointed
 // arches, plaster, brick, glazed domes) and are not reconstructions of real buildings. There are no places of
-// worship among them: whether a game may show one is a question for the founder (docs/gaming/LEDGER.md).
+// worship among them on the plots. The founder ruled on 30 November 2026 that the Golden Age has a mosque at all
+// times: the district's Friday mosque stands just beyond its north edge in every scenario (mosque() below). It is
+// part of the land, not a plot, so the rules and the simulation lab never see it.
 import { Rng, fbm, hash32, latticeHash } from "@im/kernel/prng";
 import { BOX_NO_BOTTOM, BOX_SIDES, MeshBuilder, frame, subFrame, toWorld, type Frame, type MeshData, type Rgb, type Vec3 } from "@im/worldkit/mesh";
 import { CLOTH_TINTS, MeshSet, ROBE_TINTS, TURQUOISE, COBALT, WALL_TINTS, arcade, archPanel, door, house, pointedDome, roofShade, windowsOn, wing, type MaterialId } from "@im/worldkit/district/kit";
@@ -846,6 +848,56 @@ export function walkerPose(seed: number, plot: number, i: number, time: number):
 /** A robe colour for a figure, stable for the life of the figure. */
 export const walkerTint = (seed: number, plot: number, i: number): Rgb => ROBE_TINTS[Math.floor(latticeHash(plot * 7 + 3, i * 13 + 1, seed) * ROBE_TINTS.length)]!;
 
+// ---- The Friday mosque -----------------------------------------------------------------------------------------------
+
+/** Where the mosque's court centre stands: on the district's axis, just north of its far edge. */
+export const MOSQUE_AT: readonly [number, number] = [0, BOARD.z0 - 34];
+
+/**
+ * The district's Friday mosque, present in every scenario (founder's ruling, 30 November 2026): an original,
+ * generic building in the game's vocabulary, not a reconstruction. A walled court with arcades on three sides, a
+ * fountain and four trees, the prayer hall across the north side under a glazed dome, and a square minaret of
+ * brick at the south-east corner, beside the gate that faces the district.
+ */
+function mosque(set: MeshSet, props: PropInstance[]): void {
+  const f = frame(MOSQUE_AT[0], 0, MOSQUE_AT[1]);
+  const W = 40;
+  const D = 34;
+  const wall = scale(LIME, 1.02);
+  const roof = ROOF_TINT;
+  // The platform the whole mosque stands on.
+  set.of("ashlar", f).box(f, 0, -1.6, -3, W + 4, 1.95, D + 10, scale(STONE, 0.95), BOX_SIDES, 0.85);
+  set.of("paving", f).box(f, 0, 0.3, 0, W - 8, 0.06, D - 10, scale(STONE, 1.08), BOX_NO_BOTTOM, 0.9);
+  // The prayer hall across the north: arcaded towards the court, a dome over the bay before the mihrab wall.
+  const hallD = 14;
+  arcadeWing(set, subFrame(f, 0, 0, 0), 0, -D / 2 - hallD / 2 + 4, W, hallD, 7.2, wall, roof, 4.4);
+  dome(set, f, 0, -D / 2 - hallD / 2 + 3, 5.4, 7.2 + 0.85, "glaze", scale(TURQUOISE, 1.0), wall, 1.1, 1.6);
+  for (const x of [-12, 12]) dome(set, f, x, -D / 2 - hallD / 2 + 3, 2.3, 7.2 + 0.85, "glaze", scale(TURQUOISE, 0.92), wall, 1.0, 0.5);
+  // East and west arcades round the court.
+  for (const s of [-1, 1]) {
+    const wf = subFrame(f, s * (W / 2 - 3), 0, 2, s * (Math.PI / 2));
+    arcadeWing(set, wf, 0, 0, D - 6, 6, 5, wall, roof, 3.4);
+  }
+  // The south wall towards the district, with its gate.
+  const sf = subFrame(f, 0, 0, D / 2 + 1, Math.PI);
+  wing(set, sf, -12.5, 0, 15, 2, 5.4, wall, roof);
+  wing(set, sf, 12.5, 0, 15, 2, 5.4, wall, roof);
+  const g = set.of("plaster", f);
+  g.box(f, 0, 0, D / 2 + 1, 10, 8.4, 2.6, scale(wall, 1.04), BOX_SIDES, 0.85);
+  // The gate's tall opening, in shade.
+  g.box(f, 0, 0, D / 2 + 2.32, 4.2, 6.2, 0.05, [0.13, 0.1, 0.08], 1 | 2 | 8 | 16);
+  // The minaret: a square brick shaft, a balcony, a lantern and a small glazed cap.
+  const mx = W / 2 + 1.5;
+  const mz = D / 2 + 1;
+  set.of("brick", f).box(f, mx, -0.5, mz, 4.2, 22.5, 4.2, [0.78, 0.55, 0.38], BOX_SIDES, 0.85);
+  set.of("plaster", f).box(f, mx, 22, mz, 5.4, 0.5, 5.4, scale(wall, 1.05), BOX_SIDES, 0.85);
+  set.of("plaster", f).box(f, mx, 22.5, mz, 3, 4.2, 3, wall, BOX_SIDES, 0.85);
+  dome(set, f, mx, mz, 1.6, 26.7, "glaze", scale(TURQUOISE, 1.05), wall, 1.15, 0);
+  // The fountain for ablutions in the middle of the court, and four trees round it.
+  basin(set, f, 0, 2, 2.6);
+  for (const [x, z] of [[-9, -4], [9, -4], [-9, 9], [9, 9]] as const) props.push({ kind: "tree", x: MOSQUE_AT[0] + x, y: 0.3, z: MOSQUE_AT[1] + z, yaw: x * 0.7 + z, scale: 0.85, color: [1, 1, 1] });
+}
+
 // ---- The land around the district ----------------------------------------------------------------------------------------
 
 export interface Environment {
@@ -932,6 +984,7 @@ export function buildEnvironment(seed: number): Environment {
     const z = rng.range(-560, 420);
     const insideBoard = x > BOARD.x0 - 5 && x < BOARD.x1 + 5 && z > BOARD.z0 - 5 && z < QUAY + 1;
     if (insideBoard) continue;
+    if (Math.abs(x - MOSQUE_AT[0]) < 36 && Math.abs(z - MOSQUE_AT[1]) < 34) continue;
     const h = envHeight(x, z, seed);
     if (h < -0.15 || h > 9) continue;
     const bank = Math.min(Math.abs(z - (QUAY - 5)), Math.abs(z - (SOUTH_BANK + 5)));
@@ -941,7 +994,10 @@ export function buildEnvironment(seed: number): Environment {
     props.push({ kind, x, y: h, z, yaw: rng.range(0, 6.28), scale: rng.range(0.7, 1.15), color: [1, 1, 1] });
   }
   const boats = [0, 1, 2].map((i) => ({ x0: rng.range(-500, 500), z: QUAY + 34 + i * 30 + rng.range(-6, 6), speed: (i % 2 === 0 ? 1 : -1) * rng.range(2.2, 3.4), phase: rng.range(0, 6) }));
-  return { chunks: [{ material: "terrain", mesh: b.build() }, { material: "water", mesh: waterB.build() }], props, boats, halfWidth };
+  const mosqueSet = new MeshSet(1e9);
+  mosque(mosqueSet, props);
+  const built = mosqueSet.chunks().map((c) => ({ material: c.material as SceneMaterialId, mesh: c.mesh }));
+  return { chunks: [{ material: "terrain", mesh: b.build() }, { material: "water", mesh: waterB.build() }, ...built], props, boats, halfWidth };
 }
 
 /**
