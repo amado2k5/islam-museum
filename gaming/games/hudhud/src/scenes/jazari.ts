@@ -139,6 +139,7 @@ export class JazariScene extends RoomScene<JazariSceneHost> {
     const aa = paintApprentice(ts);
     for (const [k, p] of Object.entries(aa)) T(`app-${k}`, () => p);
     const aBox = this.layer(m).setPosition(JR_START.apprentice, JR_WORLD.floor + 8).setScale(0.74);
+    this.registerFigure("apprentice", aBox);
     this.put(aBox, "app-leg", -14, -68, 0.5, 0);
     this.put(aBox, "app-leg", 14, -68, 0.5, 0);
     this.put(aBox, "app-body", 0, -180, 0.5, 0);

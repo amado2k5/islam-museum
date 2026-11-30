@@ -165,6 +165,7 @@ export class KindiScene extends RoomScene<KindiSceneHost> {
     const ma = paintMessenger(ts);
     for (const [k, p] of Object.entries(ma)) T(`messenger-${k}`, () => p);
     const cBox = this.layer(m).setPosition(KDR_START.messenger, KDR_WORLD.floor + 8).setScale(0.74);
+    this.registerFigure("messenger", cBox);
     this.put(cBox, "messenger-leg", -14, -68, 0.5, 0);
     this.put(cBox, "messenger-leg", 14, -68, 0.5, 0);
     this.put(cBox, "messenger-body", 0, -180, 0.5, 0);

@@ -64,7 +64,7 @@ export function birdFrame(b: BirdNow): string {
 // One 2048 atlas per character, with every pose and four head-and-shoulders pictures, under hudhud/cast/. They take
 // the place of the drawn figures and of the earlier painted explorer once loaded; without them nothing changes.
 /** The characters whose atlases exist in the media. A character is added here when Devin's pack of it lands. */
-export const CAST_READY: ReadonlySet<string> = new Set(["storykeeper-a", "storykeeper-b", "storykeeper-c", "cat", "ibn-al-haytham", "al-jazari", "nasir-al-din-al-tusi", "al-khwarizmi", "al-kindi", "al-idrisi", "al-razi", "karima-al-marwaziyya", "al-jahiz", "ibn-battuta"]);
+export const CAST_READY: ReadonlySet<string> = new Set(["storykeeper-a", "storykeeper-b", "storykeeper-c", "cat", "ibn-al-haytham", "al-jazari", "nasir-al-din-al-tusi", "al-khwarizmi", "al-kindi", "al-idrisi", "al-razi", "karima-al-marwaziyya", "al-jahiz", "ibn-battuta", "apprentice", "messenger", "helper", "girl", "boy", "maker"]);
 export const castUrl = (id: string, ext: "webp" | "json"): string => paintedUrl(`cast/${id}.${ext}`);
 /** The three explorers, as the first screen offers them: A in teal, B in red, C in green. */
 export const EXPLORERS = [
@@ -77,15 +77,16 @@ export const explorerOf = (k: Keeper): string => EXPLORERS[((k.outfit % 3) + 3) 
 /** In each room, the speakers whose painted character has come, by the character's id. */
 export const ROOM_CAST: Record<string, Record<string, string>> = {
   workshop: { scholar: "ibn-al-haytham", cat: "cat" },
-  jazari: { jazari: "al-jazari" },
-  tusi: { tusi: "nasir-al-din-al-tusi" },
+  jazari: { jazari: "al-jazari", apprentice: "apprentice" },
+  tusi: { tusi: "nasir-al-din-al-tusi", girl: "girl" },
   khwarizmi: { khwarizmi: "al-khwarizmi" },
-  kindi: { kindi: "al-kindi" },
-  idrisi: { idrisi: "al-idrisi" },
+  kindi: { kindi: "al-kindi", messenger: "messenger" },
+  idrisi: { idrisi: "al-idrisi", helper: "helper" },
   razi: { razi: "al-razi" },
-  karima: { karima: "karima-al-marwaziyya" },
+  karima: { karima: "karima-al-marwaziyya", boy: "boy" },
   jahiz: { voice: "al-jahiz" },
   battuta: { ibn: "ibn-battuta" },
+  samarkand: { maker: "maker" },
 };
 /** Every atlas a room may load, by texture key: the explorer, and the room's characters that have come. */
 export function roomAtlases(scene: string, keeper: Keeper): Record<string, { image: string; json: string }> {

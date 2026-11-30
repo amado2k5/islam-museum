@@ -146,6 +146,7 @@ export class KarimaScene extends RoomScene<KarimaSceneHost> {
     const ba = paintBoy(ts);
     for (const [key, p] of Object.entries(ba)) T(`boy-${key}`, () => p);
     const bBox = this.layer(m).setPosition(KRR_START.boy, KRR_WORLD.floor + 8).setScale(0.74);
+    this.registerFigure("boy", bBox);
     this.put(bBox, "boy-leg", -14, -68, 0.5, 0);
     this.put(bBox, "boy-leg", 14, -68, 0.5, 0);
     this.put(bBox, "boy-body", 0, -180, 0.5, 0);
