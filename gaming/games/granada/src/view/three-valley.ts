@@ -163,6 +163,33 @@ function geometryOf(m: MeshData): THREE.BufferGeometry {
   g.setIndex(new THREE.BufferAttribute(m.indices, 1));
   return g;
 }
+/**
+ * The kit's normals are mapped in screen space anyway once the tangent attribute is gone, and the attribute is
+ * a quarter of every baked vertex the kits hold. Dropping it keeps every model on the same shading path.
+ * Texture coordinates inside [0,1] are kept as 16-bit unorm, half the bytes, wherever they are sampled.
+ */
+function stripTangents(model: THREE.Object3D): void {
+  model.traverse((o) => {
+    const g = (o as THREE.Mesh).geometry as THREE.BufferGeometry | undefined;
+    if (!g) return;
+    g.deleteAttribute("tangent");
+    const uv = g.getAttribute("uv") as THREE.BufferAttribute | undefined;
+    if (!uv) return;
+    let lo = Infinity, hi = -Infinity;
+    for (let i = 0; i < uv.count; i++) {
+      const u = uv.getX(i), v = uv.getY(i);
+      if (u < lo) lo = u; if (u > hi) hi = u;
+      if (v < lo) lo = v; if (v > hi) hi = v;
+    }
+    if (lo < 0 || hi > 1) return;
+    const q = new Uint16Array(uv.count * 2);
+    for (let i = 0; i < uv.count; i++) {
+      q[i * 2] = Math.round(uv.getX(i) * 65535);
+      q[i * 2 + 1] = Math.round(uv.getY(i) * 65535);
+    }
+    g.setAttribute("uv", new THREE.BufferAttribute(q, 2, true));
+  });
+}
 /** A figure's matrix: where it stands, the way it faces, and a lean to one side and the other as it walks. */
 function walkingMatrix(out: Float32Array, o: number, x: number, y: number, z: number, yaw: number, roll: number, k: number): void {
   const c = Math.cos(yaw);
@@ -1256,29 +1283,6 @@ export class ValleyRenderer {
       // attribute is a quarter of every baked vertex the town batches hold. Dropping it here keeps the
       // houses, the singletons and the batches on the same shading path. Texture coordinates inside
       // [0,1] are kept as 16-bit unorm, half the bytes, wherever they are sampled.
-      const unormUVs = (g: THREE.BufferGeometry) => {
-        const uv = g.getAttribute("uv") as THREE.BufferAttribute | undefined;
-        if (!uv) return;
-        let lo = Infinity, hi = -Infinity;
-        for (let i = 0; i < uv.count; i++) {
-          const u = uv.getX(i), v = uv.getY(i);
-          if (u < lo) lo = u; if (u > hi) hi = u;
-          if (v < lo) lo = v; if (v > hi) hi = v;
-        }
-        if (lo < 0 || hi > 1) return;
-        const q = new Uint16Array(uv.count * 2);
-        for (let i = 0; i < uv.count; i++) {
-          q[i * 2] = Math.round(uv.getX(i) * 65535);
-          q[i * 2 + 1] = Math.round(uv.getY(i) * 65535);
-        }
-        g.setAttribute("uv", new THREE.BufferAttribute(q, 2, true));
-      };
-      const stripTangents = (model: THREE.Object3D) => {
-        model.traverse((o) => {
-          const g = (o as THREE.Mesh).geometry as THREE.BufferGeometry | undefined;
-          if (g) { g.deleteAttribute("tangent"); unormUVs(g); }
-        });
-      };
       const model = await loadModel(`${MODEL_SET}town.gltf`);
       take(model);
       for (const name of KIT_HOUSES) if (!pieces.has(name)) throw new Error(`the kit has no ${name}`);
@@ -1616,6 +1620,7 @@ export class ValleyRenderer {
   private async loadMill(at: { x: number; y: number; z: number; yaw: number }): Promise<void> {
     try {
       const model = await loadModel(`${MODEL_SET}mill.gltf`);
+      stripTangents(model);
       if (this.disposed) return disposeModel(model);
       model.position.set(at.x, at.y, at.z);
       model.rotation.y = at.yaw;
@@ -1628,6 +1633,7 @@ export class ValleyRenderer {
       // The distance making stands ready beside it; render() shows whichever the camera's range asks for.
       try {
         const far = await loadModel(`${MODEL_SET}mill-lod1.gltf`);
+        stripTangents(far);
         if (this.disposed) return disposeModel(far);
         far.position.set(at.x, at.y, at.z);
         far.rotation.y = at.yaw;
