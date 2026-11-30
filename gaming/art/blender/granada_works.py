@@ -163,8 +163,13 @@ kiln.cylinder(2.4, 1.2, (0, 0, 0.6), (0, 0, 0), material="stone", segments=16, r
 kiln.cylinder(2.1, 1.6, (0, 0, 1.9), (0, 0, 0), material="plaster_red", segments=16, radius_top=1.5)
 kiln.cylinder(1.5, 1.2, (0, 0, 3.3), (0, 0, 0), material="plaster_red", segments=16, radius_top=0.7)
 kiln.cylinder(0.75, 0.9, (0, 0, 4.5), (0, 0, 0), material="stone", segments=12, radius_top=0.5)
-kiln.box((1.1, 0.2, 1.0), (0, -2.0, 1.1), material="dark", bevel=0.05)
-arch_ring(kiln, 0, -2.05, 1.7, 1.2, 0.25, material="stone")
+# Three firing arches across the curved front, their mouths following the belly, and a vent either side.
+for ax in (-1.5, 0.0, 1.5):
+    yf = -math.sqrt(max(2.26 ** 2 - ax * ax, 0.2)) - 0.03
+    kiln.box((0.62, 0.18, 0.8), (ax, yf + 0.1, 0.85), material="dark", bevel=0.03)
+    arch_ring(kiln, ax, yf - 0.05, 1.5, 0.95, 0.2, material="stone")
+for sx in (-1, 1):
+    kiln.box((0.14, 0.6, 0.55), (sx * 1.75, 0, 2.35), material="dark", bevel=0.02)
 for i in range(5):
     a = math.pi * (0.2 + 0.6 * i / 4)
     kiln.box((0.16, 0.34, 0.3), (math.cos(a) * 1.72, math.sin(a) * 1.72, 3.6 + math.sin(a) * 0.3), (0, 0, a), material="dark", bevel=0)
@@ -199,6 +204,14 @@ WW2, WD2, WH3 = 16.0, 10.0, 6.0
 BASE4 = 0.8
 wh2.box((WW2 + 0.4, WD2 + 0.4, BASE4), (0, 0, BASE4 / 2), material="stone", bevel=0.07)
 wh2.box((WW2, WD2, WH3), (0, 0, BASE4 + WH3 / 2), material="plaster_warm", bevel=0.05)
+# A jettied upper storey on a timber frame: the inn's galleried face, small windows, a pent eave.
+JZ = BASE4 + WH3 * 0.55
+wh2.box((WW2 + 0.7, WD2 + 0.6, 0.22), (0, 0.05, JZ), material="wood", bevel=0.02, grain=1)
+for i in range(7):
+    wx = -WW2 / 2 + 0.9 + i * (WW2 - 1.8) / 6
+    wh2.box((0.15, 0.15, JZ - BASE4 - 0.15), (wx, -WD2 / 2 - 0.18, BASE4 + (JZ - BASE4 - 0.15) / 2), material="wood", bevel=0.01, grain=1)
+for i in range(6):
+    cheap_opening(wh2, -WW2 / 2 + 1.3 + i * (WW2 - 2.6) / 5, -WD2 / 2 - 0.26, JZ + 1.0, 0.5, 0.65, facing=-1)
 for sx in (-1, 1):
     wh2.box((1.7, 0.16, 3.2), (sx * 0.9, -WD2 / 2 - 0.05, BASE4 + 1.6), material="wood", bevel=0.03, grain=2)
     wh2.box((1.7, 0.08, 0.4), (sx * 0.9, -WD2 / 2 - 0.08, BASE4 + 2.9), material="wood", bevel=0.02, grain=0)
