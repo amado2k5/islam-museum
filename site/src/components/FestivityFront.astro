@@ -1,0 +1,54 @@
+---
+// The front page's festivity layer (docs/site/festivities.md): for each festivity whose file says "live" or "scheduled",
+// the thin banner docked at the top and the full-page note, plus the config /shell/festivity.js reads. The script switches a
+// theme on only inside its date window (the visitor's local date), so the build never reads the clock and the museum
+// returns to its usual look by itself. Nothing here is rendered for an archived festivity.
+import { onFrontPage, festPath } from "../../../scripts/festivities";
+import FestArt from "./FestArt.astro";
+import FestStyles from "./FestStyles.astro";
+import type { Lang } from "../lib/i18n";
+const { lang } = Astro.props as { lang: Lang };
+const items = onFrontPage();
+const cfg = JSON.stringify({ always: false, items: items.map((f) => ({ slug: f.slug, theme: f.theme, day: f.day, start: f.window.start, end: f.window.end })) }).replace(/</g, "\\u003c");
+---
+{items.length > 0 && (
+  <>
+    <FestStyles />
+    {items.map((f) => {
+      const t = f.text[lang] ?? f.text.en;
+      const page = festPath(lang, f.slug);
+      return (
+        <>
+          <div class="fest-bar" data-fest-bar={f.slug} role="region" aria-label={t.short}>
+            <div class="fest-bar-in">
+              <span class="fest-flag" aria-hidden="true"></span>
+              <p><span class="fest-bar-text">{t.banner}</span><strong class="fest-bar-short">{t.short}</strong><a href={page}><span class="fest-bar-long">{t.banner_link}</span><span class="fest-bar-short">{t.learn}</span><span class="flip fest-bar-arrow" aria-hidden="true">→</span></a></p>
+            </div>
+          </div>
+          <dialog class="fest-ov" data-fest-ov={f.slug} data-fest-theme={f.theme} aria-labelledby={`fest-ov-t-${f.slug}`} aria-describedby={`fest-ov-b-${f.slug}`}>
+            <div class="fest-ov-panel">
+              <div class="fest-ov-band" aria-hidden="true"></div>
+              <div class="fest-ov-actions">
+                <button type="button" class="fest-btn fest-btn-ghost" data-fest-close>{t.return}</button>
+                <a class="fest-btn fest-btn-solid" href={page}>{t.learn} <span class="flip" aria-hidden="true">→</span></a>
+              </div>
+              <FestArt theme={f.theme} uid={`ov-${f.slug}`} class="fest-ov-art" />
+              <p class="fest-ov-kicker ui">{t.ov_kicker}</p>
+              <h2 id={`fest-ov-t-${f.slug}`} class="fest-ov-title" tabindex="-1" data-fest-first>{t.title}</h2>
+              <p class="fest-ov-when" data-fest-when data-before={t.ov_before} data-tomorrow={t.ov_tomorrow} data-today={t.ov_today} data-after={t.ov_after}>{t.ov_before}</p>
+              <p class="fest-ov-body" id={`fest-ov-b-${f.slug}`}>{t.ov_body}</p>
+              <div class="fest-ov-actions">
+                <button type="button" class="fest-btn fest-btn-ghost" data-fest-close>{t.return}</button>
+                <a class="fest-btn fest-btn-solid" href={page}>{t.learn} <span class="flip" aria-hidden="true">→</span></a>
+              </div>
+              <p class="fest-ov-auto ui">{t.ov_auto}</p>
+              <div class="fest-ov-band fest-ov-band-b" aria-hidden="true"></div>
+            </div>
+          </dialog>
+        </>
+      );
+    })}
+    <script type="application/json" data-festivity-config set:html={cfg} />
+    <script is:inline src="/shell/festivity.js" defer></script>
+  </>
+)}

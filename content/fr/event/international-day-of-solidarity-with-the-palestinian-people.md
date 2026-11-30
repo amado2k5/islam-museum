@@ -1,0 +1,32 @@
+---
+id: event/international-day-of-solidarity-with-the-palestinian-people
+lang: fr
+source_lang: en
+translators: ['Claude (claude-sonnet-5-5) machine translation, 2026-11-30, not yet read by a person']
+provenance: {generated_by: 'Claude Code subagent (claude-sonnet-5-5)', model: claude-sonnet-5-5, run: festivity-palestine-solidarity-2026, source: content/en/event/international-day-of-solidarity-with-the-palestinian-people.md}
+---
+
+## Résumé
+La Journée internationale de solidarité avec le peuple palestinien est une journée des Nations Unies célébrée chaque année le 29 novembre ou aux alentours. {cite:un-observances-palestinian-solidarity-day} L'Assemblée générale l'a demandée par sa résolution 32/40 B du 2 décembre 1977, et elle a été célébrée pour la première fois en 1978. {cite:un-observances-palestinian-solidarity-day} {cite:wikipedia-international-day-of-solidarity-with-the-palestinian-people-en}
+
+## Pourquoi le 29 novembre
+La date a été choisie parce que, le 29 novembre 1947, l'Assemblée générale a adopté la résolution 181 (II), connue sous le nom de résolution sur le partage, qui prévoyait un État arabe et un État juif en Palestine, Jérusalem constituant une entité distincte sous un régime international spécial. {cite:un-observances-palestinian-solidarity-day} La note d'information de l'Organisation des Nations Unies relève que, des deux États, un seul, Israël, a vu le jour jusqu'à présent. {cite:un-observances-palestinian-solidarity-day}
+
+## Qui l'a instituée
+La Journée est issue des travaux de l'Assemblée générale sur la question de Palestine. Le 10 novembre 1975, par sa résolution 3376 (XXX), l'Assemblée a créé le Comité pour l'exercice des droits inaliénables du peuple palestinien, dont le mandat repose sur les droits que l'Assemblée avait énumérés dans sa résolution 3236 (XXIX) du 22 novembre 1974. {cite:wikipedia-ceirpp-en} La résolution 32/40 B de 1977 a ensuite appelé à cette Journée annuelle, et la même année l'Assemblée a créé une Unité spéciale des droits des Palestiniens, rebaptisée Division des droits des Palestiniens en 1979, qui organise la commémoration en consultation avec le Comité. {cite:wikipedia-ceirpp-en} {cite:wikipedia-international-day-of-solidarity-with-the-palestinian-people-en} La résolution 34/65 D du 12 décembre 1979 a aussi demandé l'émission de timbres-poste commémoratifs à cette occasion. {cite:wikipedia-international-day-of-solidarity-with-the-palestinian-people-en}
+
+## À quoi sert cette journée
+Selon l'Organisation des Nations Unies, la Journée offre à la communauté internationale l'occasion de se concentrer sur le fait que la question de Palestine demeure non résolue et que le peuple palestinien n'a pas encore obtenu les droits que l'Assemblée générale a définis pour lui : l'autodétermination sans ingérence extérieure, l'indépendance et la souveraineté nationales, et le retour dans les foyers et vers les biens dont il a été déplacé. {cite:un-observances-palestinian-solidarity-day} L'Organisation des Nations Unies évalue à plus de huit millions le nombre de Palestiniens, qui vivent principalement dans le territoire palestinien occupé par Israël depuis 1967, y compris Jérusalem-Est, en Israël, dans les États arabes voisins et dans les camps de réfugiés de la région. {cite:un-observances-palestinian-solidarity-day}
+
+## Comment elle est célébrée
+Chaque année, le Comité tient une réunion spéciale au Siège de l'ONU à New York, à laquelle s'adressent le Secrétaire général, le Président de l'Assemblée générale, le Président du Conseil de sécurité et des représentants d'organes de l'ONU, d'organisations intergouvernementales et de la Palestine ; un message du Président de l'Autorité palestinienne est lu, et un porte-parole des organisations de la société civile accréditées auprès du Comité prend la parole. {cite:un-observances-palestinian-solidarity-day} Dans sa résolution 60/37 du 1er décembre 2005, l'Assemblée a demandé chaque année une exposition sur les droits des Palestiniens ou une manifestation culturelle avec la Mission d'observation permanente de la Palestine. {cite:un-observances-palestinian-solidarity-day} Des réunions ont aussi lieu aux offices des Nations Unies à Genève et à Vienne, et des gouvernements et des acteurs de la société civile du monde entier publient des messages de solidarité, tiennent des réunions, diffusent des documents et projettent des films. {cite:un-observances-palestinian-solidarity-day} Le jour même de la Journée en 2012, le 29 novembre, l'Assemblée générale a adopté la résolution 67/19, qui a accordé à la Palestine le statut d'État observateur non membre auprès de l'Organisation des Nations Unies. {cite:wikipedia-unga-resolution-67-19-en}
+
+## La commémoration de 2026
+Le Comité a tenu sa réunion spéciale de 2026 dans la salle du Conseil économique et social à New York le 23 novembre. Parmi les orateurs figuraient le président du Comité, Coly Seck du Sénégal, le Président de l'Assemblée générale, la Vice-Secrétaire générale Amina J. Mohammed et l'Observateur permanent de l'État de Palestine, Riyad Mansour, et des chefs d'État et de gouvernement d'Asie, d'Afrique, d'Europe et des Amériques ont envoyé des messages. {cite:unispal-2026-solidarity-day} L'Organisation de la coopération islamique a célébré la Journée à son siège de Djeddah le 28 novembre avec une exposition de photographies qui présentait notamment les lieux saints musulmans et chrétiens de Jérusalem. {cite:oic-palestinian-solidarity-day-2026} L'ONU Genève a tenu sa commémoration au Palais des Nations le 30 novembre. {cite:ungeneva-palestinian-solidarity-day-2026} Dans son message pour la Journée, le Secrétaire général António Guterres a écrit : « Le peuple palestinien a droit à la dignité, à la justice et à l'autodétermination. » {cite:un-observances-palestinian-solidarity-day}
+
+## Références
+- La page officielle des Nations Unies consacrée à la Journée, avec ses pages Contexte et Message. {cite:un-observances-palestinian-solidarity-day}
+- La page Question de Palestine de l'ONU pour la commémoration de 2026. {cite:unispal-2026-solidarity-day}
+- La page de l'ONU Genève pour 2026. {cite:ungeneva-palestinian-solidarity-day-2026}
+- Le communiqué de l'OCI du 28 novembre 2026. {cite:oic-palestinian-solidarity-day-2026}
+- Articles de Wikipédia en anglais, pour les dates seulement. {cite:wikipedia-international-day-of-solidarity-with-the-palestinian-people-en} {cite:wikipedia-ceirpp-en} {cite:wikipedia-unga-resolution-67-19-en}

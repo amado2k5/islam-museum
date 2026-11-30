@@ -1,0 +1,107 @@
+---
+// /festivities/ — the Festivities and Themes Browser (docs/site/festivities.md): every occasion the museum dresses for,
+// the one showing now, the ones coming and the earlier ones, each with its page; and the occasions announced as coming.
+// Data: site/src/data/festivities.json and site/src/data/festivities/<slug>.json (scripts/festivities.ts); the same list is
+// exported at /api/v1/festivities.json.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import FestArt from "../../../components/FestArt.astro";
+import FestStyles from "../../../components/FestStyles.astro";
+import { ui, LANGS, NUM_LOCALE, fmt, type Lang } from "../../../lib/i18n";
+import { href, byId } from "../../../lib/graph";
+import { festivities, festRegistry, festPath, tr } from "../../../../../scripts/festivities";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const R = festRegistry();
+const U = R.ui[lang];
+const all = festivities();
+const groups = [
+  { id: "now", title: U.now, items: all.filter((f) => f.status === "live") },
+  { id: "upcoming", title: U.upcoming, items: all.filter((f) => f.status === "scheduled") },
+  { id: "past", title: U.past, items: all.filter((f) => f.status === "archived") },
+];
+const themes = [...new Set(all.map((f) => f.theme))];
+const day = (iso: string) => {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Intl.DateTimeFormat(NUM_LOCALE[lang], { day: d ? "numeric" : undefined, month: m ? "long" : undefined, year: "numeric", timeZone: "UTC" }).format(new Date(Date.UTC(y, (m || 1) - 1, d || 1)));
+};
+const upcoming = R.upcoming.map((u) => ({ ...u, href: u.record && byId.has(u.record) ? href(lang, u.record) : null }));
+---
+<BaseLayout lang={lang} title={U.hub_title} description={U.hub_lede} path={festPath(lang)}>
+  <Fragment slot="head">{themes.map((t) => <link rel="stylesheet" href={`/shell/festivity/${t}.css`} />)}</Fragment>
+  <FestStyles />
+  <header class="fh-hero" data-pagefind-body>
+    <div class="wrap">
+      <p class="eyebrow">{U.hub_eyebrow}</p>
+      <h1>{U.hub_title}</h1>
+      <p class="fh-lede">{U.hub_lede}</p>
+      <p class="ui fh-back"><a class="btn btn-outline" href={`/${lang}/`}>{U.back}</a></p>
+    </div>
+  </header>
+
+  <div class="wrap fh-body">
+    {groups.filter((g) => g.items.length > 0 || g.id === "past").map((g) => (
+      <section class="fh-group" aria-labelledby={`fh-${g.id}`}>
+        <h2 id={`fh-${g.id}`}>{g.title}</h2>
+        {g.items.length === 0 && g.id === "past" && <p class="muted">{U.none_past}</p>}
+        {g.items.length > 0 && (
+          <ul class="fh-list" role="list">
+            {g.items.map((f) => {
+              const t = f.text[lang] ?? f.text.en;
+              return (
+                <li class="fest-card fh-card" data-fest-theme={f.theme}>
+                  <FestArt theme={f.theme} uid={`hub-${f.slug}`} class="fh-art" />
+                  <div class="fh-card-body">
+                    <p class="fh-kicker ui">{U.theme}: {f.theme} · {day(f.day)}</p>
+                    <h3><a href={festPath(lang, f.slug)}>{t.title}</a></h3>
+                    <p>{t.lede}</p>
+                    <p class="fh-window ui">{fmt(U.window, { start: day(f.window.start), end: day(f.window.end) })}</p>
+                    <p class="fh-actions ui">
+                      <a class="fest-btn fest-btn-solid" href={festPath(lang, f.slug)}>{U.open} <span class="flip" aria-hidden="true">→</span></a>
+                      {f.status !== "archived" && <a class="fest-btn fest-btn-ghost" href={`/${lang}/?festivity=${f.slug}`}>{U.preview}</a>}
+                    </p>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </section>
+    ))}
+
+    <section class="fh-future" aria-labelledby="fh-future" data-pagefind-body>
+      <h2 id="fh-future">{U.future_title}</h2>
+      <p>{U.future_body}</p>
+      <ul class="fh-chips ui" role="list">
+        {upcoming.map((u) => <li>{u.href ? <a href={u.href}>{tr(u.name, lang)}</a> : <span>{tr(u.name, lang)}</span>}</li>)}
+        <li><span>{U.future_more}</span></li>
+      </ul>
+    </section>
+
+    <section class="fh-how" aria-labelledby="fh-how">
+      <h2 id="fh-how">{U.how_title}</h2>
+      <p>{U.how_body}</p>
+      <p class="ui">{U.open_data}: <a href="/api/v1/festivities.json" dir="ltr">/api/v1/festivities.json</a></p>
+    </section>
+    <p class="ui fh-back"><a class="btn btn-lapis" href={`/${lang}/`}>{U.back}</a></p>
+  </div>
+</BaseLayout>
+<style>
+  .fh-hero { padding: clamp(28px, 5vh, 56px) 0 1.4rem; text-align: center; }
+  .fh-hero h1 { margin: .2rem 0 .6rem; }
+  .fh-lede { max-width: 62ch; margin: 0 auto 1rem; font-size: 1.08rem; }
+  .fh-back { margin: 1rem 0; text-align: center; }
+  .fh-body { padding-bottom: 3rem; }
+  .fh-group { margin: 1.6rem 0; }
+  .fh-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+  .fh-card { display: grid; grid-template-columns: minmax(160px, 260px) 1fr; gap: 1.2rem; align-items: center; background: var(--fest-cloth, var(--card)); color: var(--fest-ink, var(--fg)); border: 1px solid var(--line); border-radius: 18px; padding: 1.4rem; }
+  .fh-card h3 { margin: .2rem 0 .4rem; font-size: 1.35rem; }
+  .fh-card h3 a { color: inherit; }
+  .fh-kicker, .fh-window { font-size: .85rem; margin: 0; opacity: .9; }
+  .fh-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 0; }
+  .fh-future, .fh-how { margin: 2rem 0; padding: 1.4rem; border-radius: 18px; background: var(--panel); }
+  .fh-chips { list-style: none; padding: 0; margin: .8rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .fh-chips li > * { display: inline-block; padding: .35rem .85rem; border-radius: 999px; border: 1px solid var(--line); background: var(--card); }
+  @media (max-width: 700px) { .fh-card { grid-template-columns: 1fr; } }
+</style>

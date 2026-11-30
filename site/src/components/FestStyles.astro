@@ -1,0 +1,50 @@
+---
+// Shared look of the festivity banner, the full-page note, the buttons and the festivity cards, used by the front page
+// (FestivityFront.astro), the hub and each festivity page. The theme skin (/shell/festivity/<theme>.css) only sets the
+// --fest-* and pattern variables these rules read, so a new theme needs no new markup.
+---
+<style is:global>
+  /* Base look of the festivity banner and note; the theme's skin (/shell/festivity/<theme>.css) sets the --fest-* and
+     pattern variables. Scoped by class names, so nothing here touches the rest of the page. */
+  .fest-bar { position: relative; z-index: 55; background: #141414; color: #f6f3ec; font-size: .92rem; line-height: 1.4; }
+  .js .fest-bar:not(.on) { display: none; }
+  @media (min-width: 641px) { .fest-bar.on { position: sticky; top: 0; } }
+  .fest-bar-in { display: flex; align-items: center; gap: .7rem; max-width: 1200px; margin: 0 auto; padding: .45rem 1rem; }
+  .fest-bar p { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .7rem; }
+  .fest-bar-short { display: none; }
+  .fest-bar-arrow { display: inline-block; margin-inline-start: .35rem; }
+  .fest-bar a { color: #ffffff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+  .fest-bar a:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+  .fest-bar::after { content: ""; display: block; height: 5px; background: linear-gradient(90deg, #000 0 33.3%, #f6f3ec 33.3% 66.6%, #007a3d 66.6%); }
+  @media (max-width: 640px) { .fest-bar { font-size: .9rem; } .fest-bar-text, .fest-bar-long { display: none; } .fest-bar-short { display: inline; } .fest-bar-in { padding-block: .5rem; } }
+  .fest-flag { flex: 0 0 auto; position: relative; width: 30px; height: 20px; border-radius: 2px; background: linear-gradient(#000 0 33.4%, #ffffff 33.4% 66.6%, #007a3d 66.6%); box-shadow: 0 0 0 1px rgba(255, 255, 255, .5); overflow: hidden; }
+  .fest-flag::before { content: ""; position: absolute; inset: 0; background: #ce1126; clip-path: polygon(0 0, 45% 50%, 0 100%); }
+
+  .fest-ov { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background-color: #141414; background-image: var(--kf-net-light, none); color: var(--fest-ink, #1b1b1b); overflow: auto; overscroll-behavior: contain; }
+  .fest-ov[open] { display: grid; place-items: center; animation: fest-in .5s ease both; }
+  .fest-ov.closing { animation: fest-out .45s ease both; }
+  .fest-ov::backdrop { background: rgba(8, 8, 8, .78); }
+  html.fest-ov-open { overflow: hidden; }
+  @keyframes fest-in { from { opacity: 0; transform: scale(.985); } to { opacity: 1; transform: none; } }
+  @keyframes fest-out { to { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .fest-ov[open], .fest-ov.closing { animation: none; } }
+  .fest-ov-panel { position: relative; width: min(780px, calc(100% - 1.5rem)); margin: 1.25rem auto; padding: clamp(1rem, 3.2vw, 2.1rem); border: 10px solid transparent; border-radius: 22px; color: var(--fest-ink, #1b1b1b); background: linear-gradient(var(--fest-cloth, #f6f3ec), var(--fest-cloth, #f6f3ec)) padding-box, var(--kf-net, linear-gradient(#1b1b1b, #1b1b1b)) 0 0 / 12px 12px border-box; box-shadow: 0 24px 70px rgba(0, 0, 0, .55); text-align: center; }
+  .fest-ov-band { height: 20px; margin: -.4rem -.4rem .9rem; background: var(--kf-olive-h, none) center / auto 100% repeat-x; }
+  .fest-ov-band-b { margin: 1rem -.4rem -.4rem; height: 12px; background: var(--kf-tatreez, none) center / auto 100% repeat-x; }
+  .fest-ov-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin: .4rem 0 1rem; }
+  .fest-ov-actions + .fest-ov-auto { margin-top: -.2rem; }
+  .fest-btn { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; min-height: 44px; padding: .55rem 1.25rem; border-radius: 999px; font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; text-decoration: none; }
+  .fest-btn-solid { background: var(--fest-ink, #1b1b1b); color: var(--fest-cloth, #f6f3ec); border: 2px solid var(--fest-ink, #1b1b1b); box-shadow: inset 0 -3px 0 var(--fest-accent, #ce1126); }
+  .fest-btn-ghost { background: transparent; color: var(--fest-ink, #1b1b1b); border: 2px solid var(--fest-ink, #1b1b1b); box-shadow: inset 0 -3px 0 var(--fest-accent-2, #007a3d); }
+  .fest-btn:hover { filter: brightness(1.08); }
+  .fest-btn:focus-visible { outline: 3px solid var(--fest-accent, #ce1126); outline-offset: 3px; }
+  .fest-ov-art { max-width: 340px; margin-block: .2rem .4rem; }
+  .fest-ov-kicker { margin: 0; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 700; color: var(--fest-accent-2, #007a3d); }
+  html[data-theme="dark"] .fest-ov-kicker { color: #7fd1a3; }
+  .fest-ov-title { margin: .35rem 0 .5rem; font-size: clamp(1.45rem, 4.2vw, 2.3rem); line-height: 1.2; }
+  .fest-ov-title:focus { outline: none; }
+  .fest-ov-when { margin: 0 auto .8rem; max-width: 52ch; font-weight: 700; font-size: 1.08rem; }
+  .fest-ov-body { margin: 0 auto 1rem; max-width: 60ch; font-size: 1.02rem; line-height: 1.7; }
+  .fest-ov-auto { margin: 0; font-size: .82rem; opacity: .85; }
+  @media (max-width: 640px) { .fest-ov[open] { place-items: start center; } .fest-ov-panel { border-width: 7px; margin-block: .6rem; } .fest-btn { flex: 1 1 100%; } }
+</style>
