@@ -4573,6 +4573,222 @@
    ]
   },
   {
+   "id": "golden-age/district",
+   "game": "golden-age",
+   "title": "The district kit: the quarter pieces of every building type that was still plain geometry \u2014 houses, the farmstead, workshop hall and kilns, granary, caravanserai, mill, fountain, cistern, paper mill, dyehouse and observatory",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: photographs given to the public domain by Poly Haven, named in art/sources.json, where this machine had them; painted by the scripts where it did not",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own; the photographed surfaces stay public domain (CC0)",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/blender/common.py",
+     "sha256": "0b9a4ce8ee3efeefb246c78301170bf03256d20d63d575f93ae57bda473a9915"
+    },
+    {
+     "path": "art/blender/kit.py",
+     "sha256": "2f6e06dd53a3dc19d3bae51a394ac41daab84200065391fbbffa096e76f31496"
+    },
+    {
+     "path": "art/blender/golden_age_district.py",
+     "sha256": "c46121f14fda53ec51e588b537ec00290e5baa22e35283dc12e805f4358f277b"
+    }
+   ],
+   "objects": [
+    "caravanserai-range",
+    "caravanserai-stables",
+    "caravanserai-yard",
+    "cistern-vault",
+    "dyehouse-block",
+    "dyehouse-vats",
+    "farmhouse",
+    "fountain-kiosk",
+    "granary-floor",
+    "granary-store",
+    "granary-vaults",
+    "house-a",
+    "house-b",
+    "house-c",
+    "mill-house",
+    "observatory-rooms",
+    "observatory-tower",
+    "papermill-beater",
+    "papermill-dry",
+    "workshop-dyes",
+    "workshop-hall",
+    "workshop-kilns",
+    "workshop-store"
+   ],
+   "placed": {
+    "caravanserai-range": [
+     0,
+     2.425,
+     -6
+    ],
+    "caravanserai-stables": [
+     0,
+     1.625,
+     5.8
+    ],
+    "caravanserai-yard": [
+     0,
+     0.3,
+     0
+    ],
+    "cistern-vault": [
+     0,
+     0.8,
+     0
+    ],
+    "dyehouse-block": [
+     0,
+     1.825,
+     -4.6
+    ],
+    "dyehouse-vats": [
+     -4.5,
+     0.45,
+     -2
+    ],
+    "farmhouse": [
+     5.5,
+     1.375,
+     -5.7
+    ],
+    "fountain-kiosk": [
+     0,
+     1.625,
+     0
+    ],
+    "granary-floor": [
+     0,
+     0.07,
+     0
+    ],
+    "granary-store": [
+     -5.6,
+     1.375,
+     -6
+    ],
+    "granary-vaults": [
+     -4.3,
+     1.25,
+     -0.8
+    ],
+    "house-a": [
+     0,
+     2.425,
+     5.8
+    ],
+    "house-b": [
+     -4.75,
+     2.725,
+     1.6
+    ],
+    "house-c": [
+     0.3,
+     3.525,
+     0.6
+    ],
+    "mill-house": [
+     0,
+     2.525,
+     -4
+    ],
+    "observatory-rooms": [
+     0,
+     1.525,
+     0
+    ],
+    "observatory-tower": [
+     0,
+     3.575,
+     0
+    ],
+    "papermill-beater": [
+     0,
+     2.125,
+     -4.2
+    ],
+    "papermill-dry": [
+     -5,
+     1.7,
+     -3
+    ],
+    "workshop-dyes": [
+     -6.6,
+     0.375,
+     6.6
+    ],
+    "workshop-hall": [
+     -1.5,
+     2.125,
+     -4
+    ],
+    "workshop-kilns": [
+     -3.6,
+     0.65,
+     -2.4
+    ],
+    "workshop-store": [
+     -5.6,
+     1.425,
+     -6
+    ]
+   },
+   "materials": [
+    "plaster",
+    "roof",
+    "darkwood",
+    "lattice",
+    "ashlar",
+    "plaster_dark",
+    "canalwater",
+    "fabric40",
+    "fabric41",
+    "fabric42",
+    "fabric43",
+    "fabric44",
+    "fabric45",
+    "fabric60",
+    "fabric61",
+    "fabric62",
+    "fabric63",
+    "glaze",
+    "paving",
+    "fabric50",
+    "fabric52",
+    "fabric51",
+    "fabric10",
+    "fabric11",
+    "fabric12",
+    "fabric13",
+    "fabric14",
+    "fabric15",
+    "wood",
+    "fabric20",
+    "fabric30",
+    "fabric21",
+    "fabric31",
+    "fabric22",
+    "fabric32",
+    "brick"
+   ],
+   "triangles": 9928,
+   "bytes": 766902,
+   "files": [
+    {
+     "path": "golden-age/district.gltf",
+     "bytes": 116414,
+     "sha256": "eaff0a6332106063d7dac142403805b4d7080cf2aaaec059b2d3f81b6e8f526b"
+    },
+    {
+     "path": "golden-age/district.bin",
+     "bytes": 650488,
+     "sha256": "ff4809aa7ca5c2959556140102e0314f429a1fe7f361a9680303129d9693be36"
+    }
+   ]
+  },
+  {
    "id": "granada/ground-atlas",
    "game": "granada",
    "title": "The valley's painted ground detail: ploughed earth, green and ripe wheat, stubble, vegetable beds, dry grass, riverbank, dirt road, cobbles, in one atlas",
