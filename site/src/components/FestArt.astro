@@ -1,0 +1,14 @@
+---
+// A theme's line drawing (docs/site/festivities.md): the SVG file site/src/data/festivity-art/<theme>.svg, read at build.
+// A theme without a drawing shows none. Decorative only (aria-hidden); __UID__ in the file is replaced so two drawings
+// on one page never share a pattern id. currentColor is the theme's ink.
+import { festArt } from "../../../scripts/festivities";
+interface Props { theme: string; class?: string; uid?: string }
+const { theme, class: cls = "", uid = "a" } = Astro.props;
+const raw = festArt(theme);
+const svg = raw ? raw.replace(/<!--[\s\S]*?-->\s*/g, "").replace(/__UID__/g, `fa-${theme}-${uid}`).replace("<svg ", `<svg class="fest-art ${cls}" aria-hidden="true" focusable="false" `) : "";
+---
+{svg && <Fragment set:html={svg} />}
+<style is:global>
+  .fest-art { display: block; width: 100%; max-width: 420px; height: auto; margin-inline: auto; color: var(--fest-ink, currentColor); }
+</style>

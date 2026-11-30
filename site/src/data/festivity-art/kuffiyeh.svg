@@ -1,0 +1,15 @@
+<!-- Theme "kuffiyeh": the Dome of the Rock between two olive branches over a band of fishnet. Decorative, no figures. currentColor is the theme ink; __UID__ is replaced per use (FestArt.astro). -->
+<svg viewBox="0 0 320 150" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="__UID__" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0L10 10M10 0L0 10" stroke="currentColor" stroke-width="1.1" opacity=".55"/></pattern></defs>
+<rect x="0" y="128" width="320" height="16" fill="url(#__UID__)"/>
+<path d="M0 128H320M0 144H320" stroke="currentColor" stroke-width="2"/>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M104 128V88H216V128"/><path d="M104 88L118 80H202L216 88"/><path d="M134 80V66H186V80"/></g>
+<path d="M134 66C134 30 186 30 186 66Z" fill="#c9a227" stroke="currentColor" stroke-width="2"/>
+<path d="M160 33V20" stroke="currentColor" stroke-width="2"/>
+<path d="M164 13a6 6 0 1 0 0 9a4.6 4.6 0 1 1 0-9Z" fill="#c9a227"/>
+<g fill="currentColor" opacity=".9"><path d="M116 124V106a6 6 0 0 1 12 0V124Z" opacity=".22"/><path d="M132 124V106a6 6 0 0 1 12 0V124Z" opacity=".22"/><path d="M148 124V106a6 6 0 0 1 12 0V124Z" opacity=".22"/><path d="M164 124V106a6 6 0 0 1 12 0V124Z" opacity=".22"/><path d="M180 124V106a6 6 0 0 1 12 0V124Z" opacity=".22"/><path d="M196 124V106a6 6 0 0 1 12 0V124Z" opacity=".22"/><rect x="140" y="70" width="6" height="8" rx="3" opacity=".3"/><rect x="157" y="70" width="6" height="8" rx="3" opacity=".3"/><rect x="174" y="70" width="6" height="8" rx="3" opacity=".3"/></g>
+<g stroke="#007a3d" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M18 120C40 104 62 98 92 96"/><path d="M302 120C280 104 258 98 228 96"/></g>
+<g fill="#007a3d"><ellipse cx="34" cy="104" rx="3.4" ry="8" transform="rotate(-30 34 104)"/><ellipse cx="50" cy="97" rx="3.4" ry="8" transform="rotate(-20 50 97)"/><ellipse cx="66" cy="93" rx="3.4" ry="8" transform="rotate(-12 66 93)"/><ellipse cx="80" cy="91" rx="3.4" ry="8" transform="rotate(-6 80 91)"/><ellipse cx="42" cy="116" rx="3.2" ry="7.5" transform="rotate(60 42 116)"/><ellipse cx="58" cy="110" rx="3.2" ry="7.5" transform="rotate(70 58 110)"/><ellipse cx="74" cy="107" rx="3.2" ry="7.5" transform="rotate(76 74 107)"/><ellipse cx="286" cy="104" rx="3.4" ry="8" transform="rotate(30 286 104)"/><ellipse cx="270" cy="97" rx="3.4" ry="8" transform="rotate(20 270 97)"/><ellipse cx="254" cy="93" rx="3.4" ry="8" transform="rotate(12 254 93)"/><ellipse cx="240" cy="91" rx="3.4" ry="8" transform="rotate(6 240 91)"/><ellipse cx="278" cy="116" rx="3.2" ry="7.5" transform="rotate(-60 278 116)"/><ellipse cx="262" cy="110" rx="3.2" ry="7.5" transform="rotate(-70 262 110)"/><ellipse cx="246" cy="107" rx="3.2" ry="7.5" transform="rotate(-76 246 107)"/></g>
+<circle cx="88" cy="101" r="3.4" fill="#1b1b1b"/><circle cx="232" cy="101" r="3.4" fill="#1b1b1b"/>
+<g stroke-width="2.4" stroke-linecap="round"><path d="M8 8l6 6M14 8l-6 6" stroke="#ce1126"/><path d="M306 8l6 6M312 8l-6 6" stroke="#ce1126"/><path d="M22 8l6 6M28 8l-6 6" stroke="#007a3d"/><path d="M292 8l6 6M298 8l-6 6" stroke="#007a3d"/></g>
+</svg>

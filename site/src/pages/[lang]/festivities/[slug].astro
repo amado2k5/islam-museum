@@ -1,0 +1,318 @@
+---
+// /festivities/<slug>/ — one festivity's page, always dressed in its theme (docs/site/festivities.md). The page reads the
+// festivity file (site/src/data/festivities/<slug>.json) and the graph: the observance's own record, its sources and the
+// museum records it names. Every fact on the page is tied to a source record; headlines and outside sites are listed with
+// their own titles, in their own language.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import FestArt from "../../../components/FestArt.astro";
+import FestStyles from "../../../components/FestStyles.astro";
+import { ui, LANGS, NUM_LOCALE, ARABIC_SCRIPT, type Lang } from "../../../lib/i18n";
+import { href, byId, labelOf, summaryOf } from "../../../lib/graph";
+import { festivities, festRegistry, festPath, tr, type Festivity } from "../../../../../scripts/festivities";
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => festivities().map((f) => ({ params: { lang, slug: f.slug }, props: { lang, f } })));
+}
+const { lang, f } = Astro.props as { lang: Lang; f: Festivity };
+const T = ui(lang);
+const U = festRegistry().ui[lang];
+const t = f.text[lang] ?? f.text.en;
+const need = (id: string) => { const n = byId.get(id); if (!n) throw new Error(`festivity ${f.slug}: ${id} is not in the graph`); return n; };
+const record = f.record ? need(f.record) : null;
+const sources = (f.sources as string[]).map(need);
+const srcNo = new Map(sources.map((s: any, i: number) => [s.id, i + 1]));
+const related = (f.related as string[] ?? []).map(need);
+const museumBooks = (f.books_museum as string[] ?? []).map(need);
+const day = (iso: string) => {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Intl.DateTimeFormat(NUM_LOCALE[lang], { day: d ? "numeric" : undefined, month: m ? "long" : undefined, year: "numeric", timeZone: "UTC" }).format(new Date(Date.UTC(y, (m || 1) - 1, d || 1)));
+};
+const teaser = (s: string, n = 140) => (s.length > n ? s.slice(0, n).replace(/\s+\S*$/, "") + "…" : s);
+const dirOf = (l: string) => (ARABIC_SCRIPT.includes(l as Lang) || l === "ar" ? "rtl" : "ltr");
+const cfg = JSON.stringify({ always: true, items: [{ slug: f.slug, theme: f.theme, day: f.day, start: f.window.start, end: f.window.end }] }).replace(/</g, "\\u003c");
+const SECTIONS: [string, string][] = [
+  ["fest-story", t.s_story], ["fest-timeline", t.s_timeline], ["fest-founders", t.s_founders], ["fest-places", t.s_places], ["fest-voices", t.s_voices],
+  ["fest-news", t.s_news], ["fest-links", t.s_links], ["fest-books", t.s_books], ["fest-watch", t.s_watch], ["fest-social", t.s_social],
+  ["fest-actions", t.s_actions], ["fest-symbols", t.s_symbols], ["fest-museum", t.s_museum], ["fest-sources", t.s_sources],
+];
+const len = (k: string) => (Array.isArray(f[k]) ? f[k].length : 0);
+// a section with nothing to show is left out of the page and of the "On this page" list, so a theme fills only what fits it
+const HAS: Record<string, boolean> = {
+  "fest-story": true, "fest-timeline": len("timeline") > 0, "fest-founders": len("founders") > 0, "fest-places": len("places") > 0,
+  "fest-voices": !!f.quote || len("voices") > 0, "fest-news": len("news") > 0, "fest-links": len("links") > 0,
+  "fest-books": len("books_un") + len("books_museum") > 0, "fest-watch": len("watch") > 0, "fest-social": !!f.hashtag || len("social") > 0,
+  "fest-actions": len("actions") > 0, "fest-symbols": len("symbols") > 0, "fest-museum": len("related") > 0, "fest-sources": true,
+};
+const cite = (id: string | null | undefined) => (id && srcNo.has(id) ? srcNo.get(id) : null);
+const ld = { "@context": "https://schema.org", "@type": "WebPage", name: t.title, description: t.lede, inLanguage: lang, isPartOf: { "@type": "WebSite", name: "islam.museum", url: "https://islam.museum/" }, about: { "@type": "Event", name: t.title, startDate: f.day } };
+---
+<BaseLayout lang={lang} title={t.title} description={t.lede} path={festPath(lang, f.slug)} jsonld={ld}>
+  <Fragment slot="head"><link rel="stylesheet" href="/shell/festivity/base.css" /><link rel="stylesheet" href={`/shell/festivity/${f.theme}.css`} /></Fragment>
+  <FestStyles />
+  <div class="fest-page" data-fest-theme={f.theme} data-pagefind-body>
+    <nav class="fp-top ui" aria-label={U.hub_title}>
+      <a class="fest-btn fest-btn-ghost" href={`/${lang}/`}>{U.back}</a>
+      <a class="fest-btn fest-btn-solid" href={festPath(lang)}>{U.hub_link}</a>
+    </nav>
+
+    <header class="fp-hero">
+      <div class="fp-hero-in">
+        <div class="fest-ov-band" aria-hidden="true"></div>
+        <FestArt theme={f.theme} uid={`page-${f.slug}`} class="fp-art" />
+        <p class="fp-eyebrow ui">{t.eyebrow}</p>
+        <h1>{t.title}</h1>
+        <p class="fp-lede">{t.lede}</p>
+        <p class="fp-note">{t.museum_note}</p>
+        {record && <p class="ui"><a class="fest-btn fest-btn-solid" href={href(lang, record.id)}>{t.record_link} <span class="flip" aria-hidden="true">→</span></a></p>}
+        <div class="fest-ov-band fest-ov-band-b" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <nav class="fp-jump ui" aria-labelledby="fp-jump-h" data-pagefind-ignore>
+      <h2 id="fp-jump-h" class="fp-jump-h">{t.jump}</h2>
+      <ul role="list">{SECTIONS.filter(([id]) => HAS[id]).map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ul>
+    </nav>
+
+    <div class="fp-grid">
+      <section id="fest-story" class="fest-card fp-sec" aria-labelledby="fest-story-h">
+        <h2 id="fest-story-h">{t.s_story}</h2>
+        {(t.story as string[]).map((p) => <p>{p}</p>)}
+        <p class="fp-cites ui">{((f.story_sources as string[]) ?? []).map(cite).filter(Boolean).map((n) => <a class="fp-cite" href={`#src-${n}`}>[{n}]</a>)}</p>
+      </section>
+
+      {HAS["fest-timeline"] && (
+      <section id="fest-timeline" class="fest-card fp-sec" aria-labelledby="fest-timeline-h">
+        <h2 id="fest-timeline-h">{t.s_timeline}</h2>
+        <ol class="fp-tl" role="list">
+          {(f.timeline as any[]).map((e) => (
+            <li><time datetime={e.date}>{day(e.date)}</time><span>{tr(e.text, lang)} {cite(e.source) && <a class="fp-cite ui" href={`#src-${cite(e.source)}`}>[{cite(e.source)}]</a>}</span></li>
+          ))}
+        </ol>
+      </section>
+      )}
+
+      {HAS["fest-founders"] && (
+      <section id="fest-founders" class="fest-card fp-sec" aria-labelledby="fest-founders-h">
+        <h2 id="fest-founders-h">{t.s_founders}</h2>
+        <ul class="fp-defs" role="list">
+          {(f.founders as any[]).map((x) => <li><h3>{tr(x.name, lang)}</h3><p>{tr(x.text, lang)} {cite(x.source) && <a class="fp-cite ui" href={`#src-${cite(x.source)}`}>[{cite(x.source)}]</a>}</p></li>)}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-places"] && (
+      <section id="fest-places" class="fest-card fp-sec" aria-labelledby="fest-places-h">
+        <h2 id="fest-places-h">{t.s_places}</h2>
+        <ul class="fp-defs" role="list">
+          {(f.places as any[]).map((x) => (
+            <li><h3><a href={x.url} rel="noopener" target="_blank">{tr(x.place, lang)}</a></h3><p><time datetime={x.date} class="ui">{day(x.date)}</time> · {tr(x.text, lang)} {cite(x.source) && <a class="fp-cite ui" href={`#src-${cite(x.source)}`}>[{cite(x.source)}]</a>}</p></li>
+          ))}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-voices"] && (
+      <section id="fest-voices" class="fest-card fp-sec" aria-labelledby="fest-voices-h">
+        <h2 id="fest-voices-h">{t.s_voices}</h2>
+        {f.quote && (
+          <figure class="fp-quote">
+            <blockquote><p>{tr(f.quote.text, lang)}</p></blockquote>
+            <figcaption class="ui">{tr(f.quote.who, lang)} · {t.quote_note} {tr(f.quote.translated_note, lang)} {cite(f.quote.source) && <a class="fp-cite" href={`#src-${cite(f.quote.source)}`}>[{cite(f.quote.source)}]</a>}</figcaption>
+          </figure>
+        )}
+        <ul class="fp-voices" role="list">
+          {((f.voices as any[]) ?? []).map((v) => <li><strong>{tr(v.name, lang)}</strong><span>{tr(v.role, lang)} {cite(v.source) && <a class="fp-cite ui" href={`#src-${cite(v.source)}`}>[{cite(v.source)}]</a>}</span></li>)}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-news"] && (
+      <section id="fest-news" class="fest-card fp-sec fp-wide" aria-labelledby="fest-news-h" data-pagefind-ignore>
+        <h2 id="fest-news-h">{t.s_news}</h2>
+        <p class="muted fp-small">{t.news_note}</p>
+        <ul class="fp-news" role="list">
+          {(f.news as any[]).map((n) => (
+            <li><span class="fp-news-meta ui"><bdi>{n.outlet}</bdi> · <time datetime={n.date}>{day(n.date)}</time></span><a href={n.url} rel="noopener" target="_blank" lang={n.lang} dir={dirOf(n.lang)}>{n.title}</a></li>
+          ))}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-links"] && (
+      <section id="fest-links" class="fest-card fp-sec" aria-labelledby="fest-links-h">
+        <h2 id="fest-links-h">{t.s_links}</h2>
+        <ul class="fp-defs" role="list">
+          {(f.links as any[]).map((x) => <li><h3><a href={x.url} rel="noopener" target="_blank">{tr(x.name, lang)}</a></h3><p>{tr(x.text, lang)}</p></li>)}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-books"] && (
+      <section id="fest-books" class="fest-card fp-sec" aria-labelledby="fest-books-h">
+        <h2 id="fest-books-h">{t.s_books}</h2>
+        <h3 class="fp-sub">{t.books_un}</h3>
+        <ul class="fp-books" role="list">
+          {(f.books_un as any[]).map((b) => <li><a href={f.books_url} rel="noopener" target="_blank" lang="en" dir="ltr"><cite>{b.title}</cite></a>{b.text && <span> · {tr(b.text, lang)}</span>}</li>)}
+        </ul>
+        <h3 class="fp-sub">{t.books_museum}</h3>
+        <ul class="fp-books" role="list">
+          {museumBooks.map((n: any) => <li><a href={href(lang, n.id)}><cite>{labelOf(n, lang)}</cite></a><span> · {teaser(summaryOf(n, lang), 120)}</span></li>)}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-watch"] && (
+      <section id="fest-watch" class="fest-card fp-sec" aria-labelledby="fest-watch-h">
+        <h2 id="fest-watch-h">{t.s_watch}</h2>
+        <ul class="fp-defs" role="list">
+          {(f.watch as any[]).map((x) => <li><h3><a href={x.url} rel="noopener" target="_blank">{tr(x.name, lang)}</a></h3><p>{tr(x.text, lang)}</p></li>)}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-social"] && (
+      <section id="fest-social" class="fest-card fp-sec" aria-labelledby="fest-social-h">
+        <h2 id="fest-social-h">{t.s_social}</h2>
+        <p>{t.hashtag_note} <strong class="fp-tag" dir="ltr">{f.hashtag}</strong></p>
+        <p class="fp-small muted">{tr(f.social_owner, lang)}</p>
+        <ul class="fp-social ui" role="list">
+          {(f.social as any[]).map((s) => <li><a href={s.url} rel="noopener" target="_blank"><span>{s.network}</span> <bdi dir="ltr">{s.handle}</bdi></a></li>)}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-actions"] && (
+      <section id="fest-actions" class="fest-card fp-sec" aria-labelledby="fest-actions-h">
+        <h2 id="fest-actions-h">{t.s_actions}</h2>
+        <ol class="fp-actions" role="list">
+          {(f.actions as any[]).map((a) => <li>{a.url ? <a href={a.url} {...(a.url.startsWith("http") ? { rel: "noopener", target: "_blank" } : {})}>{tr(a.text, lang)}</a> : <span>{tr(a.text, lang)}</span>}</li>)}
+        </ol>
+      </section>
+      )}
+
+      {HAS["fest-symbols"] && (
+      <section id="fest-symbols" class="fest-card fp-sec fp-wide" aria-labelledby="fest-symbols-h">
+        <h2 id="fest-symbols-h">{t.s_symbols}</h2>
+        <p>{t.symbols_lede}</p>
+        <ul class="fp-symbols" role="list">
+          {(f.symbols as any[]).map((s) => (
+            <li><span class={`fp-sw fp-sw-${s.swatch ?? "pattern"}`} aria-hidden="true"></span><h3>{tr(s.name, lang)}</h3><p>{tr(s.text, lang)} {cite(s.source) && <a class="fp-cite ui" href={`#src-${cite(s.source)}`}>[{cite(s.source)}]</a>}</p></li>
+          ))}
+        </ul>
+      </section>
+      )}
+
+      {HAS["fest-museum"] && (
+      <section id="fest-museum" class="fest-card fp-sec fp-wide" aria-labelledby="fest-museum-h">
+        <h2 id="fest-museum-h">{t.s_museum}</h2>
+        <p>{t.museum_lede}</p>
+        <ul class="fp-rel" role="list" data-pagefind-ignore>
+          {related.map((n: any) => (
+            <li><a href={href(lang, n.id)}><span class="fp-rel-k ui">{T.class?.[n.class] ?? n.class}</span><strong>{labelOf(n, lang)}</strong><span class="fp-rel-s">{teaser(summaryOf(n, lang))}</span></a></li>
+          ))}
+        </ul>
+      </section>
+      )}
+
+      <section id="fest-sources" class="fest-card fp-sec fp-wide" aria-labelledby="fest-sources-h">
+        <h2 id="fest-sources-h">{t.s_sources}</h2>
+        <ol class="fp-sources" role="list">
+          {sources.map((s: any, i: number) => (
+            <li id={`src-${i + 1}`}><span class="ui">[{i + 1}]</span> <a href={href(lang, s.id)}>{labelOf(s, lang)}</a>{s.data?.URL && <> · <a href={s.data.URL} rel="noopener" target="_blank" class="ui">{new URL(s.data.URL).hostname.replace(/^www\./, "")}</a></>}</li>
+          ))}
+        </ol>
+        <p class="fp-small muted">{t.written}</p>
+      </section>
+    </div>
+
+    <section class="fp-future" aria-labelledby="fp-future-h">
+      <div class="fest-ov-band" aria-hidden="true"></div>
+      <h2 id="fp-future-h">{U.future_title}</h2>
+      <p>{U.future_body}</p>
+      <ul class="fp-chips ui" role="list">
+        {festRegistry().upcoming.map((u) => <li>{u.record && byId.has(u.record) ? <a href={href(lang, u.record)}>{tr(u.name, lang)}</a> : <span>{tr(u.name, lang)}</span>}</li>)}
+        <li><span>{U.future_more}</span></li>
+      </ul>
+    </section>
+
+    <nav class="fp-top fp-bottom ui" aria-label={U.hub_title}>
+      <a class="fest-btn fest-btn-ghost" href={`/${lang}/`}>{U.back}</a>
+      <a class="fest-btn fest-btn-solid" href={festPath(lang)}>{U.hub_link}</a>
+    </nav>
+  </div>
+  <script type="application/json" data-festivity-config set:html={cfg} />
+  <script is:inline src="/shell/festivity.js" defer></script>
+</BaseLayout>
+<style>
+  .fest-page { --fp-gap: clamp(.8rem, 2vw, 1.2rem); max-width: 1180px; margin: 0 auto; padding: 1rem clamp(.8rem, 3vw, 1.6rem) 3rem; color: var(--fg); }
+  .fp-top { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin: .6rem 0 1.2rem; }
+  .fp-bottom { margin-top: 2rem; }
+  .fp-hero-in { background: var(--fest-cloth, var(--card)); color: var(--fest-ink, var(--fg)); border-radius: 24px; padding: clamp(1.1rem, 4vw, 2.6rem); text-align: center; border: 12px solid transparent; background: linear-gradient(var(--fest-cloth, var(--card)), var(--fest-cloth, var(--card))) padding-box, var(--fest-pattern, linear-gradient(var(--line), var(--line))) 0 0 / 12px 12px border-box; }
+  .fp-hero h1 { margin: .3rem 0 .7rem; font-size: clamp(1.7rem, 5vw, 2.9rem); line-height: 1.15; }
+  .fp-art { max-width: 420px; }
+  .fp-eyebrow { margin: .4rem 0 0; font-weight: 700; letter-spacing: .05em; color: var(--fest-accent-2, var(--teal)); }
+  html[data-theme="dark"] .fp-eyebrow { color: #7fd1a3; }
+  .fp-lede { max-width: 64ch; margin: 0 auto .8rem; font-size: 1.12rem; line-height: 1.7; }
+  .fp-note { max-width: 64ch; margin: 0 auto 1rem; font-size: .98rem; opacity: .92; }
+  .fp-jump { margin: 1.4rem 0; padding: .9rem 1rem; border-radius: 16px; background: var(--panel); }
+  .fp-jump-h { font-size: .95rem; margin: 0 0 .5rem; }
+  .fp-jump ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem .5rem; }
+  .fp-jump a { display: inline-block; padding: .3rem .75rem; border-radius: 999px; border: 1px solid var(--line); background: var(--card); font-size: .9rem; }
+  .fp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--fp-gap); align-items: start; }
+  .fp-wide { grid-column: 1 / -1; }
+  .fp-sec { background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 20px; padding: clamp(1rem, 2.6vw, 1.6rem); scroll-margin-top: 6rem; }
+  .fp-sec h2 { margin: 0 0 .8rem; font-size: 1.35rem; }
+  .fp-sec h2::after { content: ""; display: block; width: 6rem; height: 10px; margin-top: .4rem; background: var(--fest-stitch, linear-gradient(var(--gold), var(--gold))) repeat-x 0 0 / auto 100%; }
+  .fp-sec p { line-height: 1.7; }
+  .fp-small { font-size: .9rem; }
+  .fp-cite { font-size: .8rem; text-decoration: none; vertical-align: super; }
+  .fp-tl { list-style: none; margin: 0; padding: 0; border-inline-start: 3px solid var(--fest-ink, var(--line)); }
+  .fp-tl li { position: relative; padding: 0 0 .9rem; padding-inline-start: 1.1rem; display: grid; gap: .1rem; }
+  .fp-tl li::before { content: ""; position: absolute; inset-inline-start: -8px; top: .35rem; width: 13px; height: 13px; border-radius: 50%; background: var(--fest-accent-2, var(--gold)); border: 2px solid var(--card); }
+  .fp-tl time { font-weight: 700; font-size: .92rem; }
+  .fp-defs { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+  .fp-defs h3 { margin: 0 0 .15rem; font-size: 1.05rem; }
+  .fp-defs p { margin: 0; }
+  .fp-quote { margin: 0 0 1rem; padding: 1rem 1.2rem; border-radius: 14px; background: var(--fest-cloth, var(--panel)); color: var(--fest-ink, var(--fg)); border-inline-start: 6px solid var(--fest-accent, var(--gold)); }
+  .fp-quote blockquote { margin: 0; font-size: 1.2rem; font-weight: 600; line-height: 1.5; }
+  .fp-quote figcaption { margin-top: .5rem; font-size: .88rem; }
+  .fp-voices { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+  .fp-voices li { display: grid; gap: .1rem; }
+  .fp-voices span { font-size: .95rem; }
+  .fp-news { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: .8rem; }
+  .fp-news li { display: grid; gap: .3rem; padding: .8rem .9rem; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); }
+  .fp-news-meta { font-size: .82rem; opacity: .9; }
+  .fp-news a { font-weight: 600; line-height: 1.45; }
+  .fp-sub { font-size: 1rem; margin: .4rem 0 .4rem; }
+  .fp-books { margin: 0 0 .8rem; padding-inline-start: 1.2rem; display: grid; gap: .45rem; }
+  .fp-tag { font-size: 1.15rem; }
+  .fp-social { list-style: none; margin: .4rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .fp-social a { display: inline-block; padding: .4rem .8rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); }
+  .fp-actions { margin: 0; padding-inline-start: 1.3rem; display: grid; gap: .55rem; }
+  .fp-symbols { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .9rem; }
+  .fp-symbols li { padding: .9rem; border-radius: 14px; background: var(--fest-cloth, var(--panel)); color: var(--fest-ink, var(--fg)); }
+  .fp-symbols h3 { margin: .5rem 0 .2rem; font-size: 1.05rem; }
+  .fp-symbols p { margin: 0; }
+  .fp-sw { display: block; height: 46px; border-radius: 10px; border: 2px solid var(--fest-ink, var(--line)); background-color: var(--fest-cloth, var(--card)); }
+  /* a symbol's swatch shows one of the theme's tokens ("swatch" in the festivity file) */
+  .fp-sw-pattern { background-image: var(--fest-pattern); background-size: var(--fest-pattern-size, 14px) var(--fest-pattern-size, 14px); }
+  .fp-sw-band { background-image: var(--fest-band-h); background-size: auto 26px; background-repeat: repeat-x; background-position: center; }
+  .fp-sw-stripes { background-image: var(--fest-stripes); background-size: 100% 9px; background-repeat: repeat-y; }
+  .fp-sw-pattern-stripes { background-image: var(--fest-pattern), var(--fest-stripes); background-size: 10px 10px, 100% 9px; }
+  .fp-sw-stitch { background-image: var(--fest-stitch); background-size: auto 18px; }
+  .fp-sw-emblem { background: var(--fest-emblem); }
+  .fp-rel { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .7rem; }
+  .fp-rel a { display: grid; gap: .2rem; height: 100%; padding: .8rem .9rem; border-radius: 14px; border: 1px solid var(--line); background: var(--bg); color: inherit; text-decoration: none; }
+  .fp-rel a:hover strong { text-decoration: underline; }
+  .fp-rel-k { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; opacity: .85; }
+  .fp-rel-s { font-size: .88rem; line-height: 1.45; opacity: .9; }
+  .fp-sources { margin: 0; padding: 0; list-style: none; display: grid; gap: .45rem; font-size: .92rem; }
+  .fp-sources li:target { background: var(--panel); border-radius: 8px; }
+  .fp-future { margin-top: 2rem; padding: clamp(1rem, 3vw, 1.8rem); border-radius: 22px; background: var(--fest-cloth, var(--panel)); color: var(--fest-ink, var(--fg)); text-align: center; }
+  .fp-future h2 { margin: .4rem 0 .5rem; }
+  .fp-future p { max-width: 64ch; margin: 0 auto; line-height: 1.7; }
+  .fp-chips { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+  .fp-chips li > * { display: inline-block; padding: .35rem .85rem; border-radius: 999px; border: 1px solid var(--fest-ink, var(--line)); }
+  .fp-chips a { color: inherit; }
+  @media (max-width: 760px) { .fp-grid { grid-template-columns: 1fr; } .fp-top .fest-btn { flex: 1 1 auto; } }
+</style>

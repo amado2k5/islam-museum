@@ -8,6 +8,7 @@ import { Compiled, Node } from "./build-graph.js";
 import { CLASSES, p } from "./lib.js";
 import { buildRelated } from "./derive.js";
 import { wingCounts } from "./wings.js";
+import { festivityApiData } from "./festivities.js";
 import { primaryYear, recordOfNode, SECTION_IDS, sectionsOf, taxonomy as modernTaxonomy, yearsOf, WINDOW_START_YEAR } from "./modern/sections.js";
 import { reachFormula, reachIndex, REACH_LISTS } from "./modern/reach.js";
 import { companionIndex, decadeKey } from "./companions.js";
@@ -831,6 +832,9 @@ export function featureApiData(c: Compiled): Record<string, { generated: string;
       review: n.data?.status?.review ?? null,
     }));
   out["heroes.json"] = { generated: c.generated, feature: "heroes-explorer", items: heroTrails };
+  // Festivities and Themes Browser (docs/site/festivities.md): every festivity theme, its date window and its page, read from
+  // the same files as the /[lang]/festivities/ pages (scripts/festivities.ts); the window is the switch the browser applies.
+  out["festivities.json"] = { generated: c.generated, feature: "festivities-browser", ...festivityApiData(c) };
   const msg = messengerApiData(c, edgesFrom, byId);
   out["messengers.json"] = { generated: c.generated, feature: "messengers-browser", subjects: msg.subjects, items: msg.items };
   const muj = miracleApiData(c, edgesFrom, byId);
