@@ -15,7 +15,7 @@ describe("walkthrough", () => {
     expect(walkthrough("kalima", "en")!.label).not.toContain("(");
   });
   it("shows nothing for a game with no film", () => {
-    expect(walkthrough("granada", "en")).toBeNull();
+    expect(walkthrough("atlas", "en")).toBeNull();
     expect(walkthrough("golden-age", "ar")).toBeNull();
   });
   it("links only to the museum's YouTube films", () => {

@@ -4,6 +4,7 @@
 // player's decisions (act), lets the days pass (tick), and keeps the game on the device (save.ts). Every control
 // is an ordinary button, so the whole game can be played with the keyboard, and the plan of the valley (ui/map.ts)
 // says in words what it shows in colour. A 3D valley will be drawn over the same state; it is not here yet.
+import { walkthroughLink } from "@im/platform/walkthrough";
 import en from "../../i18n/en.json";
 import records from "../../data/museum-records.v1.json";
 import { loadMusicStrings, musicControl } from "@im/audio/control";
@@ -475,7 +476,7 @@ async function main(): Promise<void> {
         h("button", { type: "button", class: "speed undo", id: "undo", title: t("undo_title"), disabled: undoStack.length === 0 || Boolean(state.outcome), onclick: () => undo() }, t("undo")),
         h("button", { type: "button", class: "speed step", id: "step", title: t("speed_step"), disabled: Boolean(state.outcome), onclick: () => nextDay() }, t("speed_step")),
       ),
-      h("div", { class: "menu" }, musicBox, h("button", { type: "button", id: "btn-help", onclick: () => showHelp() }, t("help"))),
+      h("div", { class: "menu" }, walkthroughLink("granada", lang), musicBox, h("button", { type: "button", id: "btn-help", onclick: () => showHelp() }, t("help"))),
     );
     const line = (name: string, g: NonNullable<typeof s.tomorrow>) => h("span", { class: "ahead-part" }, h("b", {}, `${name}: `), `${t("stock_dinars")} ${num(g.dinars)} · ${t("stock_food")} ${t("stock_days", { n: g.reserveDays })} · ${t("stock_welfare")} ${num(g.welfare)} · ${t("stock_pool")} ${num(g.pool)}`);
     ahead.replaceChildren(...([h("span", { class: "ahead-title" }, t("ahead_title")), s.tomorrow && line(t("tomorrow"), s.tomorrow), s.inTen && line(t("in_ten"), s.inTen), !saveOk && h("span", { class: "warnline" }, t("save_failed"))].filter(Boolean) as Node[]));

@@ -316,12 +316,23 @@ export function plotInfo(s: State, plot: number): PlotInfo {
 
 export interface PlotProblem {
   plot: number;
-  /** "water": a building that needs water has none in reach. "reach": a service with no houses to serve. */
-  kind: "water" | "reach";
+  /**
+   * "water": a building that needs water has none in reach. "reach": a service with no houses to serve.
+   * On houses, from the season just played: "hunger" (the store did not feed everyone), "fever" (a fever came and no
+   * working bath or hospital is in reach of this house), "idle" (households with no work in the district).
+   */
+  kind: "water" | "reach" | "hunger" | "fever" | "idle";
   line: Line;
 }
 export function plotProblems(s: State): PlotProblem[] {
   const out: PlotProblem[] = [];
+  const wet = wateredPlots(s);
+  const baths: number[] = [];
+  const hospitals: number[] = [];
+  for (let p = 0; p < PLOTS; p++) {
+    if (s.plots[p] === "bath" && servedByWater(wet, p)) baths.push(p);
+    if (s.plots[p] === "hospital") hospitals.push(p);
+  }
   for (let p = 0; p < PLOTS; p++) {
     const type = s.plots[p];
     if (!type) continue;
@@ -333,6 +344,14 @@ export function plotProblems(s: State): PlotProblem[] {
     }
     const idle = info.lines.find((l) => l.id === "mark_no_houses");
     if (idle) out.push({ plot: p, kind: "reach", line: idle });
+    // A house shows the season's people troubles, one mark each, the gravest first. They are district-wide in the
+    // rules, so every house carries hunger or idleness; fever only where no bath or hospital reaches.
+    if (type === "house" && s.last && s.households > 0) {
+      const r = s.last;
+      if (r.hungerPermille > 0) out.push({ plot: p, kind: "hunger", line: { id: "mark_hunger", vars: { percent: Math.round(r.hungerPermille / 10) } } });
+      else if (r.events.includes("fever") && !baths.some((b) => distance(p, b) <= BATH_REACH) && !hospitals.some((h) => distance(p, h) <= HOSPITAL_REACH)) out.push({ plot: p, kind: "fever", line: { id: "mark_fever" } });
+      else if (r.welfareParts.idle < 0) out.push({ plot: p, kind: "idle", line: { id: "mark_idle" } });
+    }
   }
   return out;
 }
