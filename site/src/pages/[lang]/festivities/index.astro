@@ -26,6 +26,7 @@ const day = (iso: string) => {
   const [y, m, d] = iso.split("-").map(Number);
   return new Intl.DateTimeFormat(NUM_LOCALE[lang], { day: d ? "numeric" : undefined, month: m ? "long" : undefined, year: "numeric", timeZone: "UTC" }).format(new Date(Date.UTC(y, (m || 1) - 1, d || 1)));
 };
+const cfg = JSON.stringify({ hub: true, items: all.map((f) => ({ slug: f.slug, start: f.window.start, end: f.window.end, status: f.status })) }).replace(/</g, "\\u003c");
 const upcoming = R.upcoming.map((u) => ({ ...u, href: u.record && byId.has(u.record) ? href(lang, u.record) : null }));
 ---
 <BaseLayout lang={lang} title={U.hub_title} description={U.hub_lede} path={festPath(lang)}>
@@ -41,32 +42,30 @@ const upcoming = R.upcoming.map((u) => ({ ...u, href: u.record && byId.has(u.rec
   </header>
 
   <div class="wrap fh-body">
-    {groups.filter((g) => g.items.length > 0 || g.id === "past").map((g) => (
-      <section class="fh-group" aria-labelledby={`fh-${g.id}`}>
+    {groups.map((g) => (
+      <section class="fh-group" aria-labelledby={`fh-${g.id}`} data-fest-group={g.id} hidden={g.items.length === 0 && g.id !== "past"}>
         <h2 id={`fh-${g.id}`}>{g.title}</h2>
-        {g.items.length === 0 && g.id === "past" && <p class="muted">{U.none_past}</p>}
-        {g.items.length > 0 && (
-          <ul class="fh-list" role="list">
-            {g.items.map((f) => {
-              const t = f.text[lang] ?? f.text.en;
-              return (
-                <li class="fest-card fh-card" data-fest-theme={f.theme}>
-                  <FestArt theme={f.theme} uid={`hub-${f.slug}`} class="fh-art" />
-                  <div class="fh-card-body">
-                    <p class="fh-kicker ui">{U.theme}: {f.theme} · {day(f.day)}</p>
-                    <h3><a href={festPath(lang, f.slug)}>{t.title}</a></h3>
-                    <p>{t.lede}</p>
-                    <p class="fh-window ui">{fmt(U.window, { start: day(f.window.start), end: day(f.window.end) })}</p>
-                    <p class="fh-actions ui">
-                      <a class="fest-btn fest-btn-solid" href={festPath(lang, f.slug)}>{U.open} <span class="flip" aria-hidden="true">→</span></a>
-                      {f.status !== "archived" && <a class="fest-btn fest-btn-ghost" href={`/${lang}/?festivity=${f.slug}`}>{U.preview}</a>}
-                    </p>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        )}
+        {g.id === "past" && <p class="muted" data-fest-empty hidden={g.items.length > 0}>{U.none_past}</p>}
+        <ul class="fh-list" role="list">
+          {g.items.map((f) => {
+            const t = f.text[lang] ?? f.text.en;
+            return (
+              <li class="fest-card fh-card" data-fest-theme={f.theme} data-fest-card data-start={f.window.start} data-end={f.window.end} data-status={f.status}>
+                <FestArt theme={f.theme} uid={`hub-${f.slug}`} class="fh-art" />
+                <div class="fh-card-body">
+                  <p class="fh-kicker ui">{U.theme}: {f.theme} · {day(f.day)}</p>
+                  <h3><a href={festPath(lang, f.slug)}>{t.title}</a></h3>
+                  <p>{t.lede}</p>
+                  <p class="fh-window ui">{fmt(U.window, { start: day(f.window.start), end: day(f.window.end) })}</p>
+                  <p class="fh-actions ui">
+                    <a class="fest-btn fest-btn-solid" href={festPath(lang, f.slug)}>{U.open} <span class="flip" aria-hidden="true">→</span></a>
+                    <a class="fest-btn fest-btn-ghost" href={`/${lang}/?festivity=${f.slug}`}>{U.preview}</a>
+                  </p>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
       </section>
     ))}
 
@@ -86,6 +85,8 @@ const upcoming = R.upcoming.map((u) => ({ ...u, href: u.record && byId.has(u.rec
     </section>
     <p class="ui fh-back"><a class="btn btn-lapis" href={`/${lang}/`}>{U.back}</a></p>
   </div>
+  <script type="application/json" data-festivity-config set:html={cfg} />
+  <script is:inline src="/shell/festivity.js" defer></script>
 </BaseLayout>
 <style>
   .fh-hero { padding: clamp(28px, 5vh, 56px) 0 1.4rem; text-align: center; }

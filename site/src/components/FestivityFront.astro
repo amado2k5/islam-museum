@@ -3,17 +3,27 @@
 // the thin banner docked at the top and the full-page note, plus the config /shell/festivity.js reads. The script switches a
 // theme on only inside its date window (the visitor's local date), so the build never reads the clock and the museum
 // returns to its usual look by itself. Nothing here is rendered for an archived festivity.
-import { onFrontPage, festPath } from "../../../scripts/festivities";
+import { festivities, festPath } from "../../../scripts/festivities";
 import FestArt from "./FestArt.astro";
 import FestStyles from "./FestStyles.astro";
 import type { Lang } from "../lib/i18n";
 const { lang } = Astro.props as { lang: Lang };
-const items = onFrontPage();
-const cfg = JSON.stringify({ always: false, items: items.map((f) => ({ slug: f.slug, theme: f.theme, day: f.day, start: f.window.start, end: f.window.end })) }).replace(/</g, "\\u003c");
+// every festivity is in the config, so the Festivities and Themes Browser can open any of them on the front page on
+// purpose (?festivity=<slug>); only live and scheduled ones switch on by date ("auto") and carry a banner and a note
+const all = festivities();
+const items = all.filter((f) => f.status !== "archived");
+const cfg = JSON.stringify({ always: false, items: all.map((f) => ({ slug: f.slug, theme: f.theme, day: f.day, start: f.window.start, end: f.window.end, auto: f.status !== "archived" })) }).replace(/</g, "\\u003c");
+// Decided before the page paints, from the visitor's own date: html.fest-on reserves the banner's room and shows it, so
+// the page never jumps, whether the theme is on or has switched itself off. festivity.js does the rest after load.
+const PREPAINT = `(function(){try{var c=JSON.parse(document.getElementById("fest-config").textContent),d=new Date(),p=function(n){return(n<10?"0":"")+n},t=d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate()),q=null,s=null;try{q=new URLSearchParams(location.search).get("festivity")}catch(e){}if(q!=="off")for(var i=0;i<c.items.length;i++){var x=c.items[i];if(q?q===x.slug:(x.auto&&x.start<=t&&t<=x.end)){s=x;break}}if(s){var h=document.documentElement;h.setAttribute("data-fest-slug",s.slug);if(s.auto)h.classList.add("fest-on")}}catch(e){}})();`;
+const showRules = items.map((f) => `html.fest-on[data-fest-slug="${f.slug}"] .fest-bar[data-fest-bar="${f.slug}"]{display:block}`).join("");
 ---
-{items.length > 0 && (
+{all.length > 0 && (
   <>
     <FestStyles />
+    <script type="application/json" id="fest-config" data-festivity-config set:html={cfg} />
+    <script is:inline set:html={PREPAINT} />
+    {showRules && <style set:html={showRules} />}
     {items.map((f) => {
       const t = f.text[lang] ?? f.text.en;
       const page = festPath(lang, f.slug);
@@ -48,7 +58,6 @@ const cfg = JSON.stringify({ always: false, items: items.map((f) => ({ slug: f.s
         </>
       );
     })}
-    <script type="application/json" data-festivity-config set:html={cfg} />
     <script is:inline src="/shell/festivity.js" defer></script>
   </>
 )}

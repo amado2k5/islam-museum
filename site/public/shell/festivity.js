@@ -1,12 +1,17 @@
 /* Festivity themes (docs/site/festivities.md). A plain file, so editing it never rewrites the pages.
    The page carries its candidates in <script type="application/json" data-festivity-config>:
-     { "always": false, "items": [{ "slug", "theme", "day", "start", "end" }] }
-   On the front page ("always": false) a theme is switched on only while the visitor's local date is inside its window
-   (start..end, inclusive), so the museum returns to its usual look by itself when the window closes; ?festivity=<slug>
-   previews a theme the page carries, ?festivity=off shows the plain page. On a festivity's own page ("always": true) the
-   theme is always on and there is no note.
+     { "always": false, "items": [{ "slug", "theme", "day", "start", "end", "auto" }] }   (the front page)
+     { "always": true, "items": [one festivity] }                                        (a festivity's own page)
+     { "hub": true, "items": [...] }                                                      (the Festivities and Themes Browser)
+   Front page: a theme with "auto" (status live or scheduled) is switched on only while the visitor's local date is inside
+   its window (start..end, inclusive), so the museum returns to its usual look by itself when the window closes. Any theme,
+   past ones included, can be opened on purpose with ?festivity=<slug> (the browser's "See it on the front page");
+   ?festivity=off shows the plain page. The same choice is made before the first paint by a few inline lines in
+   FestivityFront.astro (html.fest-on, data-fest-slug), so the banner's room never makes the page jump; this file loads the
+   theme's stylesheet, draws the frame and opens the note. Festivity page: the theme is always on, no note.
+   Hub: each card moves to "showing now", "coming" or "earlier" by the same dates.
    Nothing leaves the browser: no request but the theme's stylesheet, no cookie; the note is remembered for this visit only
-   (sessionStorage). Without JavaScript the banner stays where the build put it and the note never opens. */
+   (sessionStorage). Without JavaScript the front page stays as usual and the festivity pages keep their theme. */
 (function () {
   var cfgEl = document.querySelector("script[data-festivity-config]");
   if (!cfgEl) return;
@@ -22,11 +27,32 @@
   var force = null;
   try { force = new URLSearchParams(location.search).get("festivity"); } catch (e) {}
 
+  if (cfg.hub) { hub(); return; }
+
   var item = null;
   if (cfg.always) item = items[0];
   else if (force === "off") item = null;
   else if (force) item = items.filter(function (i) { return i.slug === force; })[0] || null;
-  else item = items.filter(function (i) { return i.start <= today && today <= i.end; })[0] || null;
+  else item = items.filter(function (i) { return i.auto !== false && i.start <= today && today <= i.end; })[0] || null;
+
+  // The Festivities and Themes Browser: put each card where today's date says it belongs (the build grouped by status).
+  function hub() {
+    var cards = document.querySelectorAll("[data-fest-card]");
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      var start = c.getAttribute("data-start"), end = c.getAttribute("data-end"), archived = c.getAttribute("data-status") === "archived";
+      var group = archived || today > end ? "past" : today < start ? "upcoming" : "now";
+      var list = document.querySelector('[data-fest-group="' + group + '"] ul');
+      if (list && c.parentNode !== list) list.appendChild(c);
+    }
+    var groups = document.querySelectorAll("[data-fest-group]");
+    for (var g = 0; g < groups.length; g++) {
+      var n = groups[g].querySelectorAll("[data-fest-card]").length;
+      var empty = groups[g].querySelector("[data-fest-empty]");
+      if (empty) empty.hidden = n > 0;
+      groups[g].hidden = n === 0 && !empty;
+    }
+  }
 
   var drop = function (sel) { var els = document.querySelectorAll(sel); for (var i = 0; i < els.length; i++) els[i].parentNode.removeChild(els[i]); };
   if (!item) { drop("[data-fest-bar]"); drop("[data-fest-ov]"); return; }
@@ -65,7 +91,7 @@
     var ov = document.querySelector('[data-fest-ov="' + item.slug + '"]');
     var all = document.querySelectorAll("[data-fest-ov]");
     for (var i = 0; i < all.length; i++) if (all[i] !== ov) all[i].parentNode.removeChild(all[i]);
-    if (!ov || cfg.always || typeof ov.showModal !== "function") return;
+    if (!ov || cfg.always || item.auto === false || typeof ov.showModal !== "function") return;
     var key = "fest:seen:" + item.slug;
     var seen = false;
     try { seen = sessionStorage.getItem(key) === "1"; } catch (e) {}
