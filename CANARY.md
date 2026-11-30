@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Hudhud art: the girl's painted figure is packed, and the messenger re-packed** with ChatGPT's corrected neutral portrait (in the art manifest and the games-media draft); they join the rooms with the other townspeople once all six are done.
 - **Hudhud art: the helper's painted figure is packed** (8 poses, 2 portraits, in the art manifest and the games-media draft); it joins the rooms with the other townspeople once all six are done.
 - **Hudhud art: the messenger's painted figure is packed** (8 poses, 2 portraits, in the art manifest and the games-media draft); it joins the rooms with the other townspeople once all six are done.
 - **Hudhud art: the apprentice's painted figure is packed** (an atlas of 8 poses and 2 portraits, in the art manifest and the games-media draft), ready to take the place of the code-drawn townsperson once all six townspeople are done.
@@ -77,6 +78,7 @@ open a new block on top with the new version and today's date.
   - **Recorder:** the place-walkthrough recorder can now open the installed Chrome with its own user agent, for a game whose device check refuses a headless browser.
 
 ### Fixed
+- **Hudhud art manifest order restored.** Re-packing the messenger had moved its entry to the end of the manifest, and the manifest test failed; the entry is back in its place and the test passes again.
 - **The daily games' header keeps the language menu on its line.** The walkthrough link now sits under the game's name rather than beside the menu.
 - **The music menu stays on the screen in every game.** In Granada it opened past the left edge of the window when the top bar wrapped. It now moves back inside the screen, and, like any menu, closes on Escape or a click elsewhere, giving the keyboard back to its button.
 - **Granada's scrolling panels can be reached by keyboard.** The objectives and the new docks scroll when they do not fit, and each now takes the Tab key (WCAG 2.1.1; axe: 32 states, no rule broken).
