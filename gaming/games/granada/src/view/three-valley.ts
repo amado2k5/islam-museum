@@ -280,6 +280,9 @@ export class ValleyRenderer {
   /** Warm points of light: windows in the village, candles in the mosque, a lantern on each cart. */
   private glows!: THREE.InstancedMesh;
   private lanterns!: THREE.InstancedMesh;
+  /** The lantern bodies the glow hangs in: a small cage on a hook at each cart's front, lit or not. */
+  private cartLanterns!: THREE.InstancedMesh;
+  private cartLanternCaps!: THREE.InstancedMesh;
   private glowMat!: THREE.MeshBasicMaterial;
   private lamps!: THREE.InstancedMesh;
   private lampMat!: THREE.MeshBasicMaterial;
@@ -349,6 +352,13 @@ export class ValleyRenderer {
   /** Live figure actors: a rig clone, the action it plays, and for carriers the way it walks. */
   private figActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk } }> = [];
   private marketActors: typeof this.figActors = [];
+  /** The twelve roles of people/granada's sheets, placed at their work around the valley. */
+  private roleActors: typeof this.figActors = [];
+  /** The mosque court's congregation: the imam, the rows of worshippers and the muezzin. */
+  private prayActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; muezzin?: boolean }> = [];
+  private prayerSeeded = false;
+  private lastRoleSig = "";
+  private lastLook: ValleyLook | null = null;
   private lastHarvestSig = "";
   /** The landing's fishing boats, bobbing: each live instance's planted matrix and its own phase. */
   private boatParts: Array<{ im: THREE.InstancedMesh; index: number; base: THREE.Matrix4; phase: number }> = [];
@@ -1067,6 +1077,18 @@ export class ValleyRenderer {
     this.lanterns.frustumCulled = false;
     scene.add(this.lanterns);
     this.disposables.push(lanternGeo, this.lanternMat);
+    // The lantern's body: an iron cage with a cap, hung at the cart's front where the glow sits by night.
+    const cageGeo = new THREE.CylinderGeometry(0.2, 0.24, 0.34, 6, 1, true);
+    const cageMat = new THREE.MeshStandardMaterial({ color: 0x2c2118, roughness: 0.55, metalness: 0.6, side: THREE.DoubleSide });
+    const capGeo = new THREE.ConeGeometry(0.26, 0.14, 6);
+    const capMat = new THREE.MeshStandardMaterial({ color: 0x3a2c1c, roughness: 0.7, metalness: 0.3 });
+    const cage = new THREE.InstancedMesh(cageGeo, cageMat, CARTS);
+    const cap = new THREE.InstancedMesh(capGeo, capMat, CARTS);
+    cage.frustumCulled = cap.frustumCulled = false;
+    scene.add(cage, cap);
+    this.cartLanterns = cage;
+    this.cartLanternCaps = cap;
+    this.disposables.push(cageGeo, cageMat, capGeo, capMat);
 
     // ---- After the picture is drawn: corners darkened where things meet (High), and a little glow (Medium and High) ----
     if (preset.occlusion || preset.glow) {
@@ -2163,7 +2185,7 @@ export class ValleyRenderer {
 
   /** Shows the valley as the game's state has it. */
   setLook(look: ValleyLook): void {
-    this.setSeason(look.season);
+    this.lastLook = look;    this.setSeason(look.season);
     // A summer day is never overcast, whatever the rules' weather says of the river.
     if (this.season === 1) look = { ...look, rain: false };
     if (look.rain !== this.raining) {
@@ -2474,6 +2496,8 @@ export class ValleyRenderer {
     const body = this.bodies.instanceMatrix.array as Float32Array;
     const seed = this.options.seed;
     if (this.figuresModel && !this.marketSeeded) this.seedMarket(seed);
+    if (this.figuresModel && !this.prayerSeeded) this.seedPrayer(seed);
+    if (this.figuresModel && this.lastLook) this.seedRoles(this.lastLook, seed);
     const n = this.walkers;
     const at = { x: 0, z: 0, yaw: 0 };
     for (let i = 0; i < n; i++) {
@@ -2509,6 +2533,13 @@ export class ValleyRenderer {
       walkingMatrix(body, i * 16, at.x, heightAt(at.x, at.z, seed) + 0.05 + bob, at.z, heading, still ? 0 : 0.04 * Math.sin(step), 1.15);
       this.strides[i] = still ? 0 : 0.5 * Math.sin(step);
     }
+    // The mosque court's congregation: the muezzin calls through the approach to a prayer,
+    // and once it begins the imam and the rows fold through the rak'as facing the qibla —
+    // south, toward the hall and its mihrab. Hidden the rest of the day.
+    const prayerNow = this.clock ? towardMosque(this.clock.hour, this.clock.times) : null;
+    const praying = !!prayerNow && prayerNow.at === 1;
+    const calling = !!prayerNow && prayerNow.going;
+    for (const a of this.prayActors) a.root.visible = a.muezzin ? calling : praying;
     // The wheel, and the carts going out along the roads and back.
     const dt = this.lastTime ? Math.min(0.1, timeSeconds - this.lastTime) : 0;
     this.lastTime = timeSeconds;
@@ -2601,15 +2632,25 @@ export class ValleyRenderer {
       const swing = still ? 0 : 0.32 * Math.sin(timeSeconds * 3.2 + i);
       OX_LEGS.forEach((j, k) => limbMatrix(ox, (i * 4 + k) * 16, carts, i * 16, j[0], j[1], j[2], k === 0 || k === 3 ? swing : -swing));
     }
-    // A lantern hangs at the front of each cart; it is lit at night.
-    if (this.lanterns.visible) {
+    // A lantern hangs at the front of each cart; its glow is lit at night.
+    {
       const lan = this.lanterns.instanceMatrix.array as Float32Array;
+      const cage = this.cartLanterns.instanceMatrix.array as Float32Array;
+      const cap = this.cartLanternCaps.instanceMatrix.array as Float32Array;
+      const one = new THREE.Matrix4();
       for (let i = 0; i < CARTS; i++) {
         const o = i * 16;
         const fx = carts[o + 8]!, fz = carts[o + 10]!;
-        instanceMatrix(lan, o, carts[o + 12]! + fx * 2.2, carts[o + 13]! + 2.3, carts[o + 14]! + fz * 2.2, 0, 1, 1, 1);
+        const lx = carts[o + 12]! + fx * 2.2, lz = carts[o + 14]! + fz * 2.2, ly = carts[o + 13]! + 2.05;
+        one.compose(new THREE.Vector3(lx, ly, lz), new THREE.Quaternion(), new THREE.Vector3(1, 1, 1));
+        one.toArray(cage, o);
+        one.compose(new THREE.Vector3(lx, ly + 0.24, lz), new THREE.Quaternion(), new THREE.Vector3(1, 1, 1));
+        one.toArray(cap, o);
+        if (this.lanterns.visible) instanceMatrix(lan, o, lx, carts[o + 13]! + 2.3, lz, 0, 1, 1, 1);
       }
-      this.lanterns.instanceMatrix.needsUpdate = true;
+      this.cartLanterns.instanceMatrix.needsUpdate = true;
+      this.cartLanternCaps.instanceMatrix.needsUpdate = true;
+      if (this.lanterns.visible) this.lanterns.instanceMatrix.needsUpdate = true;
     }
     (this.oxen.instanceMatrix.array as Float32Array).set(carts);
     this.carts.instanceMatrix.needsUpdate = true;
@@ -2619,9 +2660,9 @@ export class ValleyRenderer {
     // People at the harvest: the kit's skinned figures when it is in, else a picker reaches up and down,
     // a reaper stoops and rises, a carrier goes to the store and back drawn from primitives.
     let m = 0;
-    const kitFigures = this.figActors.length > 0;
+    const kitFigures = this.figActors.length > 0 || this.roleActors.length > 0;
     if (kitFigures) {
-      this.figActors.forEach((a, i) => {
+      [...this.figActors, ...this.roleActors].forEach((a, i) => {
         const w = a.spot;
         if (!w?.carrier || !w.walk) return;
         const u = ((still ? 0 : timeSeconds) * 1.3) / w.walk.length + (i * 0.29) % 1;
@@ -2691,10 +2732,122 @@ export class ValleyRenderer {
     this.figActors = [];
     if (!this.figureRigs.size) return;
     for (const w of spots) {
-      const id = w.carrier ? "worker-carry" : w.reach ? "worker-pick" : "worker-hoe";
-      const anim = w.carrier ? "walk" : w.reach ? "pick" : "hoe";
+      // The sheets' own roles where they fit: pickers reach into the olives, reapers cut the corn,
+      // carriers shoulder what they have cut — the porter of people/granada.
+      const id = w.carrier ? "role-porter" : w.reach ? "role-olive-picker" : "role-harvester";
+      const anim = w.carrier ? "walk" : w.reach ? "pick" : "cut";
       const a = this.makeFigure(id, anim, w.x, w.z, w.yaw, seed, w);
       if (a) this.figActors.push(a);
+    }
+  }
+
+  /** The valley's people by role, from people/granada's sheets: farmers and the olive picker at
+   * work in the fields, the water carrier between the river and the houses, the mason at a site
+   * going up, the merchant at the market and the porter at the landing, the elder sitting by the
+   * mosque, the children with their hoop in the street. Reseeds only when what they do changes. */
+  private seedRoles(look: ValleyLook, seed: number): void {
+    if (!this.figureRigs.size) return;
+    const portReady = this.models.includes("granada/port");
+    const sig = JSON.stringify([
+      Object.values(look.fields).map((f) => [f.crop, Math.round(f.growth * 20), Math.round(f.standing * 40), !!f.harvesting]),
+      look.houses, look.housesUnderWay, portReady,
+    ]);
+    if (sig === this.lastRoleSig) return;
+    this.lastRoleSig = sig;
+    for (const a of this.roleActors) this.scene.remove(a.root);
+    this.roleActors = [];
+    const places: Array<{ id: string; anim: string; x: number; z: number; yaw: number; spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk } }> = [];
+    // The fields: a farmer to a field while its crop stands untended by a harvest, the olive picker
+    // at the terrace's edge while the grove bears.
+    for (const [id, poly] of Object.entries(FIELDS)) {
+      const f = look.fields[id];
+      if (!f || !f.crop || f.standing <= 0.02 || f.harvesting) continue;
+      const at = (u: number, v: number): [number, number] => {
+        const ax = poly[0]![0] + (poly[1]![0] - poly[0]![0]) * u;
+        const az = poly[0]![1] + (poly[1]![1] - poly[0]![1]) * u;
+        const bx = poly[3]![0] + (poly[2]![0] - poly[3]![0]) * u;
+        const bz = poly[3]![1] + (poly[2]![1] - poly[3]![1]) * u;
+        return [ax + (bx - ax) * v, az + (bz - az) * v];
+      };
+      const facing = Math.atan2(poly[3]![0] - poly[0]![0], poly[3]![1] - poly[0]![1]);
+      if (id === "olive-terrace") {
+        if (f.crop === "olives") {
+          const [x, z] = at(0.5, -0.05);
+          places.push({ id: "role-olive-picker", anim: "pick", x, z, yaw: facing });
+        }
+      } else {
+        const [fx, fz] = at(0.32, -0.05);
+        const [gx, gz] = at(0.68, 1.05);
+        places.push({ id: "role-farmer-man", anim: "hoe", x: fx, z: fz, yaw: facing });
+        places.push({ id: "role-farmer-woman", anim: "hoe", x: gx, z: gz, yaw: facing + Math.PI });
+      }
+    }
+    // The mason where the next house is going up.
+    if (look.housesUnderWay > 0 && look.houses < HOUSE_LOTS.length) {
+      const lot = HOUSE_LOTS[look.houses]!;
+      places.push({ id: "worker-mason", anim: "mason", x: lot.x + 5, z: lot.z + 4, yaw: lot.yaw + 2.4 });
+    }
+    // The merchant at the market's edge, the elder sitting by the mosque's court.
+    places.push({ id: "role-merchant", anim: "sell", x: MARKET[0] - 4, z: MARKET[1] + 2, yaw: 0.9 });
+    places.push({ id: "role-elder-man", anim: "sit", x: MOSQUE[0] + 11, z: MOSQUE[1] - 9, yaw: -0.8 });
+    // The palace's nobles in the forecourt before the hill palace, when it stands: the man in
+    // his turban and gold-bordered robe, the woman in her veil and dark gown, facing the gate.
+    if (this.models.includes("granada/palace")) {
+      places.push({ id: "role-nobleman", anim: "sway", x: 876, z: -163, yaw: 1.35 });
+      places.push({ id: "role-noblewoman", anim: "sway", x: 879, z: -166, yaw: 1.2 });
+    }
+    // The children with their hoop in the street below the mosque.
+    places.push({ id: "role-child-boy", anim: "play", x: VILLAGE[0] - 16, z: VILLAGE[1] + 4, yaw: 0.6 });
+    places.push({ id: "role-child-girl", anim: "play", x: VILLAGE[0] - 12, z: VILLAGE[1] + 9, yaw: -0.4 });
+    // The water carrier walks the river bank to the village and back, the jar on his shoulder.
+    const riverEnd: [number, number] = [30, riverZ(30) + 26];
+    const homeEnd: [number, number] = [VILLAGE[0] - 24, VILLAGE[1] + 12];
+    const carrierWalk = this.wayBetween(riverEnd, homeEnd);
+    places.push({
+      id: "role-water-carrier", anim: "carry", x: riverEnd[0], z: riverEnd[1], yaw: 0,
+      spot: { x: riverEnd[0], z: riverEnd[1], yaw: 0, reach: false, carrier: true, to: homeEnd, walk: carrierWalk },
+    });
+    // The porter at the landing, between the quay and the warehouse, when the port kit stands.
+    if (portReady) {
+      const q: [number, number] = [34, riverZ(34) + 40];
+      const w: [number, number] = [34, riverZ(34) + 47];
+      const porterWalk = this.wayBetween(q, w);
+      places.push({
+        id: "role-porter", anim: "carry", x: q[0], z: q[1], yaw: Math.PI,
+        spot: { x: q[0], z: q[1], yaw: Math.PI, reach: false, carrier: true, to: w, walk: porterWalk },
+      });
+    }
+    for (const p of places) {
+      const a = this.makeFigure(p.id, p.anim, p.x, p.z, p.yaw, seed, p.spot);
+      if (a) this.roleActors.push(a);
+    }
+  }
+
+  /** The mosque court's congregation, seeded once with the kit: the imam in front, the men's
+   * rows, then the women's rows behind, all facing the qibla — south, toward the hall. The
+   * court's fountain stands east (x 152–157, z 118.5–121.5), so the rows keep west of it.
+   * The muezzin waits by the minaret in the court's north-west corner. */
+  private seedPrayer(seed: number): void {
+    this.prayerSeeded = true;
+    const row = (id: string, zs: number, xs: number[], anim = "pray") => {
+      xs.forEach((x, i) => {
+        const a = this.makeFigure(id, anim, x, zs, Math.PI, seed);
+        if (a) {
+          a.action.time = (i * 1.71 + zs) % a.action.getClip().duration;
+          this.prayActors.push({ root: a.root, action: a.action });
+        }
+      });
+    };
+    row("role-imam", 123.6, [150]);
+    row("role-worshipper-man-a", 121.9, [143, 145, 147, 149, 151]);
+    row("role-worshipper-man-b", 120.1, [143, 145, 147, 149, 151]);
+    row("role-worshipper-boy", 123.0, [156.5]);
+    row("role-worshipper-woman", 118.4, [143, 145, 147, 149, 151]);
+    row("role-worshipper-woman", 116.6, [143, 145, 147, 149, 151]);
+    const m = this.makeFigure("role-muezzin", "call", 146.8, 117.6, Math.PI, seed);
+    if (m) {
+      m.action.time = 3.2;
+      this.prayActors.push({ root: m.root, action: m.action, muezzin: true });
     }
   }
 
@@ -2703,7 +2856,7 @@ export class ValleyRenderer {
     this.marketSeeded = true;
     const [mx, mz] = MARKET;
     const places: Array<[string, string, number, number, number]> = [
-      ["worker-sell", "sell", mx - 5, mz - 4, 0.4],
+      ["role-merchant", "sell", mx - 5, mz - 4, 0.4],
       ["worker-sell", "sell", mx + 6, mz + 3, -0.8],
       ["town-woman-market", "carry", mx - 8, mz + 5, 1.2],
       ["town-woman-young", "task", mx + 8, mz - 5, -1.6],
@@ -2929,11 +3082,11 @@ export class ValleyRenderer {
     return this.pixelRatioCap;
   }
 
-  info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; atWork: number; kitFigures: number; models: string[]; modelFailures: string[] } {
+  info(): { drawCalls: number; triangles: number; geometries: number | null; textures: number | null; cpuRenderMs: number; engine: string; pixels: [number, number]; walkers: number; atWork: number; kitFigures: number; praying: boolean; models: string[]; modelFailures: string[] } {
     const r = this.renderer.info.render as unknown as { drawCalls: number; triangles: number };
     // What the renderer says it is holding. Null where this renderer does not keep the count.
     const held = (this.renderer.info as unknown as { memory?: { geometries?: number; textures?: number } }).memory;
-    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, kitFigures: this.figActors.length + this.marketActors.length, models: [...this.models], modelFailures: [...this.modelFailures] };
+    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, kitFigures: this.figActors.length + this.marketActors.length + this.roleActors.length + this.prayActors.length, praying: this.prayActors.some((a) => a.root.visible && !a.muezzin), models: [...this.models], modelFailures: [...this.modelFailures] };
   }
 
   /** Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1. */
