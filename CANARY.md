@@ -17,6 +17,9 @@ open a new block on top with the new version and today's date.
 ### Fixed
 - The site build no longer stops at the Human Development (Tanmiya) browser: its page now names its shelf inside `getStaticPaths`, as every other shelf page does, so Astro can build its pages.
 
+### Changed
+- **The Golden Age is fairer to more ways of playing.** Chapter 1's welfare goal is now 60 (it was 62), so a steward who builds canals or schools first can win as well as one who trades or balances: the simulation lab now finds four viable strategies in every chapter and no cheap way to win. A full treasury also sends half (was a fifth) of what it holds above 200 coins to the capital, so a trading city no longer piles up coins it cannot use.
+
 ### Added
 - **Hudhud's walkthroughs now open the new films.** The walkthrough links, in the game and on the games page, point to the new films: English youtu.be/_-NxBchrjfA and Arabic youtu.be/Yi7-P6x9CXI, in place of the earlier ones. The game changes at the founder's next games deploy, the games page at the next site deploy.
 - **The Golden Age: a Friday mosque in every district.** Following the founder's ruling of 30 November 2026 that the Golden Age has a mosque at all times, each district now has its Friday mosque just beyond its northern edge. It is an original, generic building, not a reconstruction: a walled court with arcades and an ablution fountain, a prayer hall under a turquoise dome, and a brick minaret by the gate. It stands in every chapter, in free play and in today's district. It is part of the land, not a plot, so play and the game's balance are unchanged. Games only; it goes live at the founder's next games deploy.
