@@ -1,0 +1,28 @@
+id: source/wikipedia-tony-robbins
+class: source
+kind: reference_data
+type: web
+title: "Tony Robbins"
+label: { en: "Tony Robbins — English Wikipedia", ar: "توني روبنز — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن توني روبنز ⁦(أنتوني ج. ماهافوريتش)⁩، مراجعة 27 نوفمبر 2026: سيرة المتحدث التحفيزي ومؤسس Robbins Research International وThe Anthony Robbins Foundation."
+  en: "English Wikipedia article on Tony Robbins (born Anthony J. Mahavoric), revision of 27 November 2026: biography of the motivational speaker and founder of Robbins Research International and the Anthony Robbins Foundation."
+  ur: "Tony Robbins ⁦(پیدائشی نام Anthony J. Mahavoric)⁩ پر انگریزی ویکیپیڈیا کا مضمون، 27 نومبر 2026 کی نظرثانی: محرک مقرر اور Robbins Research International اور Anthony Robbins Foundation کے بانی کی سوانح۔"
+  es: "Artículo de la Wikipedia en inglés sobre Tony Robbins (nacido Anthony J. Mahavoric), revisión del 27 de noviembre de 2026: biografía del orador motivacional y fundador de Robbins Research International y la Anthony Robbins Foundation."
+  fr: "Article de Wikipédia en anglais sur Tony Robbins (né Anthony J. Mahavoric), révision du 27 novembre 2026 : biographie du conférencier motivationnel et fondateur de Robbins Research International et de la Anthony Robbins Foundation."
+  tr: "Tony Robbins (doğum adı Anthony J. Mahavoric) hakkında İngilizce Wikipedia makalesi, 27 Kasım 2026 incelemesi: motivasyonel konuşmacı ve Robbins Research International ile Anthony Robbins Foundation'ın kurucusunun biyografisi."
+  id: "Artikel Wikipedia bahasa Inggris tentang Tony Robbins (lahir Anthony J. Mahavoric), ulasan 27 November 2026: biografi pembicara motivasi dan pendiri Robbins Research International serta Anthony Robbins Foundation."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 27 November 2026"
+URL: "https://en.wikipedia.org/wiki/Tony_Robbins"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for biography and institution facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+sources: [source/wikipedia-tony-robbins]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles #6-#11"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

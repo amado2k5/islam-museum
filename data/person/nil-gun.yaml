@@ -1,0 +1,41 @@
+id: person/nil-gun
+class: person
+tags: [tanmiya-browser, tanmiya-founders]
+label:
+  ar: "نيل غون"
+  en: "Nil Gün"
+  ur: "نل گون"
+  es: "Nil Gün"
+  fr: "Nil Gün"
+  tr: "Nil Gün"
+  id: "Nil Gün"
+names:
+  - { value: "Nil Gün", kind: full }
+  - { value: "نيل غون", kind: full }
+gender: female
+wings: [people, living]
+roles: [writer, coach, entrepreneur]
+regions: [anatolia-balkans]
+born:
+  edtf: "1952"
+  calendar: gregorian
+  precision: year
+  status: historical
+  note: "Born in 1952, per the Kuraldışı publisher author page."
+  sources: [source/kuraldisi-nil-gun]
+summary:
+  ar: "كاتبة ومدربة تركية، من رواد نشر البرمجة اللغوية العصبية في تركيا؛ بعد دراسة الصحافة في أنقرة وعمل طويل في كاليفورنيا، أسهمت في بناء منظومة «كورالديسي» للكتب وورش التطوير الذاتي، وألّفت «إن إل بي — دليل استخدام عقلك» (1999) وتدرّب في أكاديمية كورالديسي."
+  en: "Turkish author, NLP trainer and publisher, a pioneer of bringing neuro-linguistic programming to Turkish readers. After studying journalism in Ankara and spending fourteen years in California, she helped build the Kuraldışı publishing and academy ecosystem and wrote NLP: Your Brain's User Manual (1999)."
+  ur: "ترکی مصنفہ، NLP ٹرینر اور ناشر، ترکی میں نیورو لسانی پروگرامنگ کو پڑھنے والوں تک پہنچانے کی پیش روں میں سے ایک۔ انقرہ میں صحافت کی تعلیم اور کیلی فورنیا میں چودہ سال رہنے کے بعد انہوں نے «کورالديسي» کے کتابوں اور تربیتی ورکشاپوں کا نظام بنانے میں حصہ لیا اور «NLP — آپ کے ذہن کا رہنما» (1999) لکھی۔"
+  es: "Autora, formadora en PNL y editora turca, pionera en acercar la programación neurolingüística a los lectores turcos. Tras estudiar periodismo en Ankara y pasar catorce años en California, ayudó a construir el ecosistema editorial y formativo de Kuraldışı y escribió PNL: manual de uso de su cerebro (1999)."
+  fr: "Auteure, formatrice en PNL et éditrice turque, pionnière de l'introduction de la programmation neurolinguistique auprès des lecteurs turcs. Après des études de journalisme à Ankara et quatorze ans en Californie, elle a contribué à bâtir l'écosystème éditorial et formatif de Kuraldışı et écrit PNL : mode d'emploi de votre cerveau (1999)."
+  tr: "Türk yazar, NLP eğitmeni ve yayıncı; nörolinguistik programlamayı Türk okurlarına tanıtan öncülerden biri. Ankara'da gazetecilik eğitimi gördükten ve California'da on dört yıl yaşadıktan sonra Kuraldışı yayın ve eğitim ekosisteminin kurulmasına katkıda bulundu ve NLP - Zihninizi Kullanma Kılavuzu (1999) kitabını yazdı."
+  id: "Penulis, pelatih NLP, dan penerbit Turki, pelopor memperkenalkan neuro-linguistic programming kepada pembaca Turki. Setelah belajar jurnalistik di Ankara dan tinggal empat belas tahun di California, ia turut membangun ekosistem penerbitan dan akademi Kuraldışı serta menulis NLP - Panduan Penggunaan Otak Anda (1999)."
+sources: [source/kuraldisi-nil-gun, source/kuraldisi-nlp-course, source/dr-comtr-nil-gun-nlp-book, source/wikipedia-neuro-linguistic-programming-en]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md profile #14"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p02
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

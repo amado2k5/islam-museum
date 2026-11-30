@@ -1,0 +1,38 @@
+id: person/john-grinder
+class: person
+tags: [tanmiya-browser, tanmiya-roots]
+label:
+  ar: "جون غريندر"
+  en: "John Grinder"
+  ur: "جان گرائنڈر"
+  es: "John Grinder"
+  fr: "John Grinder"
+  tr: "John Grinder"
+  id: "John Grinder"
+names:
+  - { value: "John Thomas Grinder Jr.", kind: full }
+  - { value: "جون توماس گرائنڈر", kind: full }
+gender: male
+born:
+  edtf: "1940-01-10"
+  calendar: gregorian
+  precision: day
+  note: "Born 10 January 1940; living, per Wikipedia."
+summary:
+  ar: "لغوي ومشارك في تأسيس البرمجة اللغوية العصبية في جامعة كاليفورنيا سانتا كروز في سبعينيات القرن العشرين؛ حصل على الدكتوراه في اللسانيات في سان دييغو، وطوّر مع ريتشارد باندلر النموذج الوصفي والتحليل اللغوي للنماذج العلاجية، ثم أسس مع جوديث ديلوزير «الشيفرة الجديدة» لعلم البرمجة اللغوية العصبية."
+  en: "Linguist and co-creator of neuro-linguistic programming at the University of California, Santa Cruz, in the 1970s; he earned a PhD in linguistics at San Diego, developed the Meta Model and linguistic modelling of therapeutic styles with Richard Bandler, then co-created the 'New Code' of NLP with Judith DeLozier."
+  ur: "لسانیات کا ماہر اور نیورو لسانی پروگرامنگ کے شریک بانی؛ ستر کی دہائی میں یونیورسٹی آف کیلیفورنیا سانٹا کروز میں اور NLP سوسائٹی کے ذریعے تدریس کی۔"
+  es: "Lingüista y cocreador de la programación neurolingüística en la Universidad de California en Santa Cruz en los años setenta; doctorado en lingüística en San Diego, desarrolló con Richard Bandler el Meta Modelo y el modelado lingüístico de estilos terapéuticos, y luego creó con Judith DeLozier el «Nuevo Código» de la PNL."
+  fr: "Linguiste et cocreateur de la programmation neurolinguistique à l'université de Californie à Santa Cruz dans les années 1970 ; doctorat en linguistique à San Diego, il développa avec Richard Bandler le Méta-modèle et la modélisation linguistique des styles thérapeutiques, puis créa avec Judith DeLozier le « Nouveau code » de la PNL."
+  tr: "Dilbilimci ve 1970'lerde California Santa Cruz Üniversitesi'nde nörolinguistik programlamanın ortak yaratıcısı; San Diego'da dilbilim doktorası yaptı, Richard Bandler ile Meta Modeli ve terapötik üslupların dilbilimsel modellemesini geliştirdi, sonra Judith DeLozier ile NLP'nin 'Yeni Kod'unu yarattı."
+  id: "Ahli linguistik dan rekan pencipta neuro-linguistic programming di Universitas California, Santa Cruz, pada 1970-an; ia meraih doktor linguistik di San Diego, mengembangkan Meta Model dan pemodelan linguistik gaya terapeutik bersama Richard Bandler, lalu menciptakan 'Kode Baru' NLP bersama Judith DeLozier."
+roles: [coach, writer, influencer]
+regions: [americas-oceania]
+sources: [source/wikipedia-john-grinder-en, source/wikipedia-nlp-en, source/landsiedel-nlp-history, source/ukcpd-nlp-history]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md profile r2"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p09
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

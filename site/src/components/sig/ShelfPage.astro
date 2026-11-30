@@ -16,8 +16,8 @@ import { num } from "../../lib/nav";
 import { shelfItems, SHELVES } from "../../lib/shelves";
 import type { Node } from "../../../../scripts/build-graph";
 
-interface Props { lang: Lang; slug: string; pagedProps: PagedProps }
-const { lang, slug, pagedProps } = Astro.props;
+interface Props { lang: Lang; slug: string; pagedProps: PagedProps; viz?: any }
+const { lang, slug, pagedProps, viz: Viz } = Astro.props;
 const spec = SHELVES[slug];
 const items = shelfItems(slug);
 const T = ui(lang);
@@ -58,6 +58,8 @@ const searchText = (n: Node) =>
       <p class="muted" style="max-width:var(--measure)">{G.method_note}</p>
       <p class="ui muted">{S.api} <a href={`/api/v1/${slug}.json`}><bdi dir="ltr">/api/v1/{slug}.json</bdi></a></p>
     </div>
+
+    {paged.landing && Viz && <Viz lang={lang} />}
 
     <DraftMark lang={lang} legend />
     <section aria-labelledby="sections-title" style="margin-top:2rem">

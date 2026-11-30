@@ -2551,6 +2551,10 @@ explore:
         — compañeros acaudalados, magnates y a'yan — y los relatos de Qarun, del atesoramiento
         y la prodigalidad.
       menu: Explorar metales, moneda, joyas y ricos
+    tanmiya:
+      title: 'Navegador de desarrollo humano'
+      desc: 'La programación neurolingüística en el mundo árabe y musulmán: fundadores, formadores, críticos, libros e instituciones.'
+      menu: 'Explora las personas, los libros y los debates de la PNL'
 by_values:
   Islamic tradition: tradición islámica
   Sunni tradition: tradición suní
@@ -13314,3 +13318,34 @@ games:
     lamp:
       name: "La lámpara de las eras"
       blurb: "Gira un dial del tiempo y deja que una lámpara del cuento popular te lleve a Bagdad, Córdoba, El Cairo, Samarcanda y Tombuctú: conoce figuras de los registros del museo, responde sus preguntas y lleva fichas de registro de una época a otra. Una primera parte en 2D."
+
+tanmiya:
+  title: 'Navegador de desarrollo humano'
+  lede: 'La programación neurolingüística y el movimiento de desarrollo humano en el mundo árabe y musulmán: los fundadores del método en California y sus raíces terapéuticas, los primeros adeptos de la región y los formadores que certificaron, los ulemas y órganos de fetua que lo examinaron, los libros que produjo y las instituciones que lo sostienen — cada registro citado a su fuente.'
+  badge: Explorer
+  method_note: 'La pertenencia se lee del propio registro: cada persona, obra, grupo y concepto que el carril tanmiya ha incorporado lleva la etiqueta tanmiya-browser y una etiqueta tanmiya-<sección> que nombra su estante — fundadores, formadores, críticos, raíces, obras, instituciones — calculada en tiempo de compilación en estas secciones.'
+  route_title: 'El camino que recorrió la PNL'
+  route_note: 'De los fundadores de California de oeste a este: las raíces, el método, los primeros adeptos, los formadores, las instituciones — y los críticos que respondieron.'
+  sections:
+    method:
+      title: 'El método'
+      desc: 'La programación neurolingüística y el marco de desarrollo humano bajo el que viaja.'
+    founders:
+      title: 'Los fundadores'
+      desc: 'Los primeros practicantes árabes y musulmanes que llevaron la PNL a la región — médicos, escritores y coaches que formaron a los formadores.'
+    trainers:
+      title: 'Los formadores'
+      desc: 'Los practicantes certificados y de franquicia que llevaron el método por el Golfo, el Levante, el norte de África, Turquía, Irán, el sur y el sudeste asiático.'
+    critics:
+      title: 'Los críticos'
+      desc: 'Ulemas y órganos de fetua que examinaron las afirmaciones del método y dictaminaron sobre su práctica.'
+    roots:
+      title: 'Las raíces'
+      desc: 'Los cocreadores no musulmanes y los precursores terapéuticos — Bandler, Grinder, Dilts, los Andreas, Erickson, Satir, Perls y el movimiento de autoayuda que alimentaron.'
+    works:
+      title: 'Los libros'
+      desc: 'Los manuales y éxitos de venta que produjo el movimiento, de The Structure of Magic a las adaptaciones en árabe.'
+    institutions:
+      title: 'Las instituciones'
+      desc: 'Las academias, redes de franquicia, portales de fetua y canales por los que el método se enseña y se debate en el mundo musulmán.'
+    curated: 'Registros seleccionados'

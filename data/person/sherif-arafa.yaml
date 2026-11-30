@@ -1,0 +1,41 @@
+id: person/sherif-arafa
+class: person
+tags: [tanmiya-browser, tanmiya-founders]
+label:
+  ar: "شريف عرفة"
+  en: "Sherif Arafa"
+  ur: "شریف عرفہ"
+  es: "Sherif Arafa"
+  fr: "Sherif Arafa"
+  tr: "Şerif Arafa"
+  id: "Sherif Arafa"
+names:
+  - { value: "شريف عرفة", kind: full }
+  - { value: "Sherif Arafa", kind: full }
+gender: male
+born:
+  edtf: "1980-04-17"
+  calendar: gregorian
+  precision: day
+  status: historical
+  note: "Born 17 April 1980 in Egypt. No Hijri date is given in the dossier."
+  sources: [source/wikipedia-sherif-arafa-ar]
+roles: [writer, scholar, artist]
+regions: [egypt-nile, arab-world, arabia]
+wings: [people, living]
+summary:
+  ar: "كاتب وباحث وفنان كاريكاتير مصري، ولد سنة 1980. تدرّب في البرمجة اللغوية العصبية ونماذجها الجديدة تحت إشراف أحد مؤسسيها جون غرايندر، ثم تحوّل إلى علم النفس الإيجابي المبني على الأدلة بعد استنتاجه غياب الدعم التجريبي لافتراضات البرمجة. ألّف كتبًا رائجة منها «كيف تصبح إنسانًا؟» و«السعادة الواقعية»، ويعمل رسامًا كاريكاتيريًا لصحيفة الاتحاد الإماراتية."
+  en: "Egyptian author, researcher and political cartoonist, born in 1980. He trained in NLP and New Code NLP under NLP co-founder John Grinder, then turned to evidence-based positive psychology after concluding that NLP's core assumptions lacked rigorous empirical support. He has written bestselling books including 'Kayfa Tusbih Insanan?' and 'Al-Sa'ada al-Waqi'iya', and has worked as a cartoonist for the UAE paper Al-Ittihad."
+  ur: "مصری مصنف، محقق اور سیاسی کارٹون کھینچنے والا فنکار، جو 1980 میں پیدا ہوئے۔ انہوں نے NLP کے بانیوں میں سے ایک جان گراِنڈر کی نگرانی میں نیورو لسانی پروگرامنگ اور نیو کوڈ NLP کی تربیت پائی، پھر اس نتیجے پر کہ NLP کے بنیادی مفروضوں کی تجرباتی بنیاد نہیں تھی، ثبوت پر مبنی مثبت نفسیات کی طرف منتقل ہوئے۔ انہوں نے 'کیف تصبیح انساناً؟' اور 'السعادة الواقعیہ' جیسی فروخت پانے والی کتابیں لکھیں اور متحدہ امارات کے اخبار الاتحاد کے کارٹونسٹ رہے۔"
+  es: "Escritor, investigador y caricaturista político egipcio, nacido en 1980. Se formó en PNL y en el Nuevo Código PNL bajo la dirección del cofundador de la PNL John Grinder, y después se orientó hacia la psicología positiva basada en la evidencia al concluir que los supuestos centrales de la PNL carecían de respaldo empírico riguroso. Es autor de libros de gran venta como 'Kayfa Tusbih Insanan?' y 'Al-Sa'ada al-Waqi'iya', y trabaja como caricaturista del diario emiratí Al-Ittihad."
+  fr: "Écrivain, chercheur et caricaturiste politique égyptien, né en 1980. Il s'est formé à la PNL et à la Nouvelle Code PNL auprès du cofondateur de la PNL John Grinder, puis s'est tourné vers la psychologie positive fondée sur des preuves après avoir conclu que les postulats centraux de la PNL manquaient de soutien empirique rigoureux. Il est l'auteur de livres à succès comme « Kayfa Tusbih Insanan? » et « Al-Sa'ada al-Waqi'iya », et collabore comme caricaturiste au journal émirati Al-Ittihad."
+  tr: "Mısırlı yazar, araştırmacı ve siyasi karikatürist; 1980 doğumlu. NLP'nin ortak kurucularından John Grinder'ın yanında NLP ve Yeni Kod NLP eğitimi aldı, ardından NLP'nin temel varsayımlarının ampirik desteğinden yoksun olduğuna karar vererek kanıta dayalı olumlu psikolojiye yöneldi. 'Kayfa Tusbih Insanan?' ve 'Al-Sa'ada al-Waqi'iya' gibi çok satan kitapların yazarıdır ve BAE gazetesi Al-Ittihad'ın karikatüristidir."
+  id: "Penulis, peneliti, dan kartunis politik Mesir, lahir pada 1980. Ia mengikuti pelatihan NLP dan New Code NLP di bawah salah satu pendiri NLP, John Grinder, lalu beralih ke psikologi positif berbasis bukti setelah menyimpulkan bahwa asumsi inti NLP kekurangan dukungan empiris yang ketat. Ia menulis buku terlaris seperti 'Kayfa Tusbih Insanan?' dan 'Al-Sa'ada al-Waqi'iya', dan bekerja sebagai kartunis untuk surat kabar Uni Emirat Arab Al-Ittihad."
+sources: [source/wikipedia-sherif-arafa-ar, source/drsherif-about]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md profile #3"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-tanmiya-p01
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

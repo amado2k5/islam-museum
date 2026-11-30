@@ -2501,6 +2501,10 @@ explore:
         the rich — the wealthy companions, the magnates and a'yan — and the stories
         of Qarun, hoarding and extravagance.
       menu: Browse metals, money, jewels and the rich
+    tanmiya:
+      title: 'Human Development Browser'
+      desc: 'Neuro-linguistic programming in the Arab and Muslim world: the founders, trainers, critics, books and institutions.'
+      menu: 'Browse NLP''s people, books and debates'
 by_values:
   Islamic tradition: Islamic tradition
   Sunni tradition: Sunni tradition
@@ -12889,3 +12893,34 @@ games:
     lamp:
       name: "The Lamp of the Ages"
       blurb: "Turn a time dial and let a lamp from the folk tale take you to Baghdad, Cordoba, Cairo, Samarqand and Timbuktu: meet figures from the museum's records, answer their questions and carry record cards between the ages. A first 2D slice."
+
+tanmiya:
+  title: 'Human Development Browser'
+  lede: 'Neuro-linguistic programming and the human-development movement in the Arab and Muslim world: the method''s California founders and therapeutic roots, the first adopters in the region and the trainers they certified, the scholars and fatwa bodies who examined it, the books it produced and the institutions that carry it — every record cited to its source.'
+  badge: Explorer
+  method_note: 'Membership is read from the record itself: every person, work, group and concept the tanmiya lane has landed carries the tanmiya-browser tag and a tanmiya-<section> tag naming its shelf — founders, trainers, critics, roots, works, institutions — computed at build time into these sections.'
+  route_title: 'The road NLP travelled'
+  route_note: 'From the California founders west to east: the roots, the method, the first adopters, the trainers, the institutions — and the critics who answered.'
+  sections:
+    method:
+      title: 'The method'
+      desc: 'Neuro-linguistic programming and the human-development frame it travels under.'
+    founders:
+      title: 'The founders'
+      desc: 'The first Arab and Muslim practitioners who brought NLP into the region — physicians, writers and coaches who trained the trainers.'
+    trainers:
+      title: 'The trainers'
+      desc: 'The certified and franchise practitioners who carried the method through the Gulf, the Levant, North Africa, Turkey, Iran, South and Southeast Asia.'
+    critics:
+      title: 'The critics'
+      desc: 'Scholars and fatwa bodies who examined the method''s claims and ruled on its practice.'
+    roots:
+      title: 'The roots'
+      desc: 'The non-Muslim co-creators and therapeutic forebears — Bandler, Grinder, Dilts, the Andreases, Erickson, Satir, Perls and the self-help movement they fed.'
+    works:
+      title: 'The books'
+      desc: 'The manuals and bestsellers the movement produced, from The Structure of Magic to the Arabic adaptations.'
+    institutions:
+      title: 'The institutions'
+      desc: 'The academies, franchise networks, fatwa portals and channels through which the method is taught and contested in the Muslim world.'
+    curated: 'Curated records'

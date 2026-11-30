@@ -1,0 +1,36 @@
+id: group/islamqa
+class: group
+kind: institution
+tags: [tanmiya-browser, tanmiya-critics]
+label:
+  ar: "الإسلام سؤال وجواب"
+  en: "IslamQA"
+  ur: "اسلام سوال و جواب"
+  es: "IslamQA"
+  fr: "IslamQA"
+  tr: "İslam Soru Cevap (IslamQA)"
+  id: "IslamQA"
+summary:
+  ar: "مؤسسة فتاوى إلكترونية أسسها محمد صالح المنجد سنة 1996 وتنشر إجابات مرقّمة ومؤرّخة بلغات عدة؛ صارت من أكثر المراجع الإسلامية تداولًا في الفضاءين العربي والإنجليزي، ومنها فتاوى مبكرة ضد علم البرمجة اللغوية العصبية."
+  en: "An online fatwa institution founded by Muhammad Salih al-Munajjid in 1996 that publishes numbered, dated answers in several languages; it became one of the most widely cited Islamic rulings on NLP and related practices in Arabic and English Muslim online spaces."
+  ur: "محمد صالح المنجد کی 1996 میں قائم کردہ آن لائن فتویٰ ادارہ جو کئی زبانوں میں نمبر اور تاریخ کے ساتھ جوابات شائع کرتا ہے؛ نیورو لسانی پروگرامنگ اور متعلقہ موضوعات پر عربی اور انگریزی آن لائن مقامات میں زیادہ حوالہ دیے جانے والے اسلامی مراجع میں سے ایک بن گیا۔"
+  es: "Institución de fatuas en línea fundada por Muhammad Salih al-Munajjid en 1996, que publica respuestas numeradas y fechadas en varios idiomas; se convirtió en una de las fuentes islámicas más citadas sobre la PNL y prácticas afines en los espacios en línea musulmanes de habla árabe e inglesa."
+  fr: "Institution de fatwas en ligne fondée par Muhammad Salih al-Munajjid en 1996, qui publie des réponses numérotées et datées en plusieurs langues ; elle est devenue l'une des sources islamiques les plus citées sur la PNL et les pratiques associées dans les espaces musulmans arabophones et anglophones."
+  tr: "Muhammed Salih el-Münaccid'in 1996'da kurduğu çevrimiçi fetva kurumu; birkaç dilde numaralı ve tarihli yanıtlar yayımlar ve Arapça ile İngilizce Müslüman çevrimiçi alanlarda NLP ile ilgili uygulamalara dair en çok başvurulan İslami kaynaklardan biri haline geldi."
+  id: "Lembaga fatwa daring yang didirikan Muhammad Saleh Al-Munajjid pada 1996, menerbitkan jawaban bernomor dan bertanggal dalam beberapa bahasa; menjadi salah satu rujukan Islam paling banyak dikutip tentang NLP dan praktik terkait di ruang daring Muslim berbahasa Arab dan Inggris."
+founded:
+  edtf: "1996"
+  calendar: gregorian
+  precision: year
+  note: "Founded in 1996 by Muhammad Salih al-Munajjid, per the dossier and the Arabic Wikipedia article on him."
+made: { by_muslims: true, basis: documented }
+wings: [today]
+regions: [arabia, arab-world, global]
+sources: [source/islamqa, source/islamqa-181665, source/wikipedia-muhammad-salih-al-munajjid-ar]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md profile c4 (IslamQA profile)"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p08
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

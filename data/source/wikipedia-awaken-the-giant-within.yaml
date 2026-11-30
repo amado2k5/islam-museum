@@ -1,0 +1,28 @@
+id: source/wikipedia-awaken-the-giant-within
+class: source
+kind: reference_data
+type: web
+title: "Awaken the Giant Within"
+label: { en: "Awaken the Giant Within — English Wikipedia", ar: "Awaken the Giant Within — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن كتاب Awaken the Giant Within لتوني روبنز، مراجعة 8 نوفمبر 2026: بياناته ومبيعاته ودور تقنيات البرمجة اللغوية العصبية في محتواه."
+  en: "English Wikipedia article on Tony Robbins' Awaken the Giant Within, revision of 8 November 2026: bibliographic data, sales and the role of NLP techniques in its content."
+  ur: "Tony Robbins کی Awaken the Giant Within پر انگریزی ویکیپیڈیا کا مضمون، 8 نومبر 2026 کی نظرثانی: کتابیاتی تفصیلات، فروخت اور اس کے مواد میں NLP تکنیکوں کا کردار۔"
+  es: "Artículo de la Wikipedia en inglés sobre Awaken the Giant Within de Tony Robbins, revisión del 8 de noviembre de 2026: datos bibliográficos, ventas y el papel de las técnicas de la PNL en su contenido."
+  fr: "Article de Wikipédia en anglais sur Awaken the Giant Within de Tony Robbins, révision du 8 novembre 2026 : données bibliographiques, ventes et rôle des techniques de la PNL dans son contenu."
+  tr: "Tony Robbins'in Awaken the Giant Within kitabı hakkında İngilizce Wikipedia makalesi, 8 Kasım 2026 incelemesi: bibliyografik veriler, satışlar ve içeriğindeki NLP tekniklerinin rolü."
+  id: "Artikel Wikipedia bahasa Inggris tentang Awaken the Giant Within karya Tony Robbins, ulasan 8 November 2026: data bibliografis, penjualan, dan peran teknik NLP dalam isinya."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 8 November 2026"
+URL: "https://en.wikipedia.org/wiki/Awaken_the_Giant_Within"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for the book's publication and sales facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+sources: [source/wikipedia-awaken-the-giant-within]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles and comparison table (dossier lines 2180-2587)"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p11
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

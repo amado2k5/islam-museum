@@ -110,6 +110,7 @@ export const GET: APIRoute = () => {
     `- [Transactions and Personal-Status Fiqh Browser dataset](${SITE}/api/v1/muamalat.json) — inheritance and wills, marriage and its prohibitions, contracts, riba and gambling, lawful food, intoxicants and punishments, the fatwas and the sunnah chapters, with computed section and edges`,
     `- [Entering Islam Browser dataset](${SITE}/api/v1/dukhul.json) — the converts and their conversion events, modern reverts, those who left and the apostate-prophets, and the rulings of shahada, kufr and ridda, with computed section and edges`,
     `- [Metals, Money and the Wealthy Browser dataset](${SITE}/api/v1/maadin.json) — gold, silver and minerals; money and the sakk; jewellery; the rich and the a'yan, Qarun and the morality stories; rulings, fatwas and sunnah, with computed section and edges`,
+    `- [Human Development Browser dataset](${SITE}/api/v1/tanmiya.json) — neuro-linguistic programming in the Arab and Muslim world: the method, its founders and trainers, the critics and fatwa bodies, the non-Muslim roots, the books and the institutions, with computed section and edges`,
     "",
     "## Entries",
     ...realNodes.filter((n) => !["source", "media"].includes(n.class) && !(n.class === "passage" && n.data.unit === "ayah")).map((n) => `- [${labelOf(n, "en")} (${labelOf(n, "ar")})](${SITE}${href("en", n.id)}) — [ar](${SITE}${href("ar", n.id)}): ${summaryOf(n, "en") || summaryOf(n, "ar")}`),

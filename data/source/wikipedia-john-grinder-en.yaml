@@ -1,0 +1,30 @@
+id: source/wikipedia-john-grinder-en
+class: source
+kind: reference_data
+type: web
+label:
+  ar: "جون غريندر — ويكيبيديا الإنجليزية"
+  en: "John Grinder — English Wikipedia"
+  ur: "جان گرائنڈر — انگریزی ویکیپیڈیا"
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن جون غريندر؛ تُستخدم لوقائع الكيان فقط."
+  en: "English Wikipedia article on John Grinder; used for entity facts only."
+  ur: "جان گرائنڈر پر انگریزی ویکیپیڈیا کا مضمون؛ صرف ہستی کے حقائق کے لیے۔"
+  es: "Artículo de Wikipedia en inglés sobre John Grinder; se usa solo para datos de la entidad."
+  fr: "Article de Wikipédia en anglais sur John Grinder ; utilisé uniquement pour les faits de l'entité."
+  tr: "John Grinder hakkında İngilizce Vikipedi makalesi; yalnızca varlık gerçekleri için kullanılır."
+  id: "Artikel Wikipedia berbahasa Inggris tentang John Grinder; hanya untuk fakta entitas."
+title: "John Grinder"
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English)"
+URL: "https://en.wikipedia.org/wiki/John_Grinder"
+language: en
+open_access: true
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }
+sources: [source/wikipedia-john-grinder-en]
+provenance:
+  layer: own-research
+  source: "URL cited in the arab_muslim_nlp_dossier.md roots profiles r1-r6"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p09

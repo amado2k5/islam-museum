@@ -1,0 +1,28 @@
+id: source/wikipedia-connirae-andreas
+class: source
+kind: reference_data
+type: web
+title: "Connirae Andreas"
+label: { en: "Connirae Andreas — English Wikipedia", ar: "كونيراي أندرياس — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن كونيراي أندرياس، مراجعة 6 سبتمبر 2026: سيرة معالجة البرمجة اللغوية العصبية ومبتكرة Core Transformation وThe Wholeness Work."
+  en: "English Wikipedia article on Connirae Andreas, revision of 6 September 2026: biography of the NLP therapist and creator of Core Transformation and The Wholeness Work."
+  ur: "کونیرا اینڈریاس پر انگریزی ویکیپیڈیا کا مضمون، 6 ستمبر 2026 کی نظرثانی: NLP معالجہ کار اور Core Transformation اور The Wholeness Work کی بانی کی سوانح۔"
+  es: "Artículo de la Wikipedia en inglés sobre Connirae Andreas, revisión del 6 de septiembre de 2026: biografía de la terapeuta de PNL y creadora de Core Transformation y The Wholeness Work."
+  fr: "Article de Wikipédia en anglais sur Connirae Andreas, révision du 6 septembre 2026 : biographie de la thérapeute en PNL et créatrice de Core Transformation et The Wholeness Work."
+  tr: "Connirae Andreas hakkında İngilizce Wikipedia makalesi, 6 Eylül 2026 incelemesi: NLP terapisti ve Core Transformation ile The Wholeness Work'ün yaratıcısının biyografisi."
+  id: "Artikel Wikipedia bahasa Inggris tentang Connirae Andreas, ulasan 6 September 2026: biografi terapis NLP dan pencipta Core Transformation serta The Wholeness Work."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 6 September 2026"
+URL: "https://en.wikipedia.org/wiki/Connirae_Andreas"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for biography facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+sources: [source/wikipedia-connirae-andreas]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles #6-#11"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

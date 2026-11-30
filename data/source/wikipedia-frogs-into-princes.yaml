@@ -1,0 +1,28 @@
+id: source/wikipedia-frogs-into-princes
+class: source
+kind: reference_data
+type: web
+title: "Frogs into Princes"
+label: { en: "Frogs into Princes — English Wikipedia", ar: "Frogs into Princes — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن كتاب Frogs into Princes لريتشارد باندلر وجون غراینر وجوديث دولوزير، مراجعة 28 أبريل 2024: بياناته ومحتواه كمقدمة للبرمجة اللغوية العصبية."
+  en: "English Wikipedia article on Frogs into Princes by Richard Bandler, John Grinder and Judith DeLozier, revision of 28 April 2024: bibliographic data and its role as an NLP introduction."
+  ur: "Richard Bandler، John Grinder اور Judith DeLozier کی Frog into Princes پر انگریزی ویکیپیڈیا کا مضمون، 28 اپریل 2024 کی نظرثانی: کتابیاتی تفصیلات اور NLP تعارف میں کردار۔"
+  es: "Artículo de la Wikipedia en inglés sobre Frogs into Princes de Richard Bandler, John Grinder y Judith DeLozier, revisión del 28 de abril de 2024: datos bibliográficos y su papel como introducción a la PNL."
+  fr: "Article de Wikipédia en anglais sur Frogs into Princes de Richard Bandler, John Grinder et Judith DeLozier, révision du 28 avril 2024 : données bibliographiques et son rôle d'introduction à la PNL."
+  tr: "Richard Bandler, John Grinder ve Judith DeLozier'in Frogs into Princes kitabı hakkında İngilizce Wikipedia makalesi, 28 Nisan 2024 incelemesi: bibliyografik veriler ve NLP'ye girişteki rolü."
+  id: "Artikel Wikipedia bahasa Inggris tentang Frogs into Princes karya Richard Bandler, John Grinder, dan Judith DeLozier, ulasan 28 April 2024: data bibliografis dan perannya sebagai pengantar NLP."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 28 April 2024"
+URL: "https://en.wikipedia.org/wiki/Frogs_Into_Princes"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for the book's publication and content facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+sources: [source/wikipedia-frogs-into-princes]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles and comparison table (dossier lines 2180-2587)"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p11
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }
