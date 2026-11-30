@@ -106,13 +106,14 @@ export const TAX_PER_TEN = [1, 2, 3] as const;
 export const TAX_WELFARE = [0, 4, 11] as const;
 
 /**
- * A provincial district sends part of a full treasury on to the capital each season: a fifth of whatever it holds
- * above 200 coins. Below that it keeps everything. The lab (1,000 campaigns a chapter) found that coins beyond 200
+ * A provincial district sends part of a full treasury on to the capital each season: half of whatever it holds
+ * above 200 coins (a fifth until 30 November 2026, when the lab still found the merchant ending chapters 2 and 3
+ * above five times its start; at half, no strategy's win rate moved and the hoard fell by about 40%). Below that it keeps everything. The lab (1,000 campaigns a chapter) found that coins beyond 200
  * never decided a campaign: the score counts reserves up to 200 and no strategy's win rate changes with the
  * remittance. Without it, money piled up with nothing to spend it on.
  */
 export const REMIT_FREE = 200;
-export const REMIT_DIVISOR = 5;
+export const REMIT_DIVISOR = 2;
 export const remittance = (treasury: number): number => Math.floor(Math.max(0, treasury - REMIT_FREE) / REMIT_DIVISOR);
 
 export type EventKind = "drought" | "good-harvest" | "caravan" | "silting" | "fever";

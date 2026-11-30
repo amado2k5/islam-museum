@@ -6,6 +6,8 @@ import { plotOf, type Scenario } from "./rules";
  * The first scenario: an inherited district with an old, silted canal, two farms, four houses and a thin treasury.
  * Six years. The water network cannot carry both more farms and more people as it stands, and there is not money
  * for everything: canals bring resilience, markets bring coin, schools bring the knowledge that later unlocks both.
+ * The welfare goal is 60 (62 until 30 November 2026): at 62 the irrigator and the scholar fell just short and only
+ * two strategies won one campaign in five; at 60 all four do, and no probe wins (lab, 1,000 seeds).
  */
 export const FAILING_CANAL: Scenario = {
   id: "failing-canal",
@@ -28,7 +30,7 @@ export const FAILING_CANAL: Scenario = {
       [plotOf(1, 1), plotOf(1, 2)],
     ],
   },
-  goal: { households: 200, welfare: 62, knowledge: 200, steadySeasons: 4 },
+  goal: { households: 200, welfare: 60, knowledge: 200, steadySeasons: 4 },
   eventRate: 300,
 };
 
