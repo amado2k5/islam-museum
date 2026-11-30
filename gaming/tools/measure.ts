@@ -16,7 +16,7 @@ const height = Number(process.env.HEIGHT ?? 1080);
 const dpr = Number(process.env.DPR ?? 1);
 const served = target.startsWith("local:") ? await serveWorkspace() : null;
 const address = (served ? `${served.base}${target.slice(6)}` : target) + (target.includes("?") ? "&" : "?") + "counters=1&music=off";
-const browser = await chromium.launch({ channel: process.env.BROWSER ?? "chrome", headless: false, args: ["--mute-audio", `--window-size=${width + 40},${height + 140}`, "--window-position=0,0", `--force-device-scale-factor=${dpr}`] });
+const browser = await chromium.launch({ channel: process.env.BROWSER ?? "chrome", headless: false, args: ["--mute-audio", "--js-flags=--expose-gc", `--window-size=${width + 40},${height + 140}`, "--window-position=0,0", `--force-device-scale-factor=${dpr}`] });
 const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: dpr });
 const page = await context.newPage();
 const errors: string[] = [];
@@ -47,6 +47,10 @@ if (process.env.POSE) {
 }
 await page.evaluate(`${hook}.countersStartOver && ${hook}.countersStartOver()`);
 await page.waitForTimeout(seconds * 1000);
+await page.evaluate("window.gc && window.gc()");
+await page.waitForTimeout(500);
+await page.evaluate("window.gc && window.gc()");
+await page.waitForTimeout(500);
 const snapshot = await page.evaluate(`${hook}.counters()`);
 const machine = await page.evaluate("(async () => { const a = navigator.gpu ? await navigator.gpu.requestAdapter() : null; const i = a ? a.info ?? {} : {}; return { userAgent: navigator.userAgent, cores: navigator.hardwareConcurrency, deviceMemoryGb: navigator.deviceMemory ?? null, gpu: a ? { vendor: i.vendor ?? '', architecture: i.architecture ?? '', description: i.description ?? '' } : 'no WebGPU adapter', devicePixelRatio, inner: [innerWidth, innerHeight] }; })()");
 const report = { address, seconds, measured: new Date().toISOString(), browser: `${process.env.BROWSER ?? "chrome"} ${browser.version()}`, machine, snapshot, consoleErrors: errors, note: "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate." };
