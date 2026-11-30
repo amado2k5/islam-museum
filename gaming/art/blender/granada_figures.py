@@ -15,7 +15,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import clear_scene, export_gltf, triangles  # noqa: E402
+from common import clear_scene, export_gltf, render_preview, triangles  # noqa: E402
 from mathutils import Vector  # noqa: E402
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -70,8 +70,20 @@ FIGURES = [
     ("town-woman-mother", "task", "sage", "undyed", 2, "hood", 0.96, "broad", "robe"),
     ("town-woman-elder", "sway", "white", "undyed", 2, "cloth", 0.93, "slim", "robe"),
     ("town-woman-weaver", "task", "indigo", "undyed", 1, "hood", 0.94, "slim", "robe"),
-    ("town-man-tall-thin", "carry", "brown", "undyed", 0, "bare", 1.08, "slim", "tunic"),
-    ("town-man-labourer", "hoe", "undyed", "undyed", 2, "bare", 1.0, "broad", "tunic"),
+    ("town-man-tall-thin", "carry", "brown", "undyed", 0, "bare", 1.08, "slim", "tunic", ()),
+    ("town-man-labourer", "hoe", "undyed", "undyed", 2, "bare", 1.0, "broad", "tunic", ()),
+    # The twelve field and street roles of people/granada's sheets (Devin, 30 November 2026): each one's
+    # own build, colours and carried thing, placed by the valley at its work.
+    ("role-farmer-man", "hoe", "saffron", "undyed", 0, "cap", 1.0, "broad", "tunic", ()),
+    ("role-farmer-woman", "hoe", "madder", "undyed", 1, "cloth", 0.95, "slim", "robe", ()),
+    ("role-harvester", "cut", "rust", "undyed", 2, "bare", 1.02, "average", "tunic", ()),
+    ("role-olive-picker", "pick", "sage", "undyed", 0, "cloth", 0.97, "slim", "tunic", ()),
+    ("role-water-carrier", "carry", "indigo", "undyed", 1, "cloth", 1.0, "average", "tunic", (("jar", "spine"),)),
+    ("role-merchant", "sell", "madder", "undyed", 0, "cloth", 1.0, "average", "robe", ()),
+    ("role-porter", "carry", "brown", "undyed", 2, "bare", 1.05, "broad", "tunic", (("bale", "spine"),)),
+    ("role-elder-man", "sit", "white", "undyed", 2, "cloth", 0.9, "slim", "robe", ()),
+    ("role-child-boy", "play", "saffron", "undyed", 0, "bare", 0.52, "slim", "tunic", (("hoop", "fa.R"),)),
+    ("role-child-girl", "play", "madder", "undyed", 1, "bare", 0.5, "slim", "robe", (("hoop", "fa.R"),)),
 ]
 
 # The rig: (name, head xyz, tail xyz, parent). Root at the hips, the figure faces -Y, about 1.7 m tall.
@@ -214,7 +226,7 @@ def make_armature(name):
     return arm
 
 
-def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average", dress="tunic"):
+def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average", dress="tunic", props=()):
     import bmesh
     bm = bmesh.new()
     assign = Assigner(bm)
@@ -259,6 +271,25 @@ def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average"
         ball(bm, assign, (0, -0.045, 1.56), 0.085, (0.9, 0.9, 0.95), 8, 4, "head")
     # bare: nothing extra
 
+    # What the figure carries, modelled into the same skin: a water jar on the shoulder, a bale on the
+    # back, a hoop in the hand. Its faces are the last ones made, so they can take their own material.
+    prop_start = len(bm.faces)
+    for prop, bone in props:
+        if prop == "jar":
+            ball(bm, assign, (0.16, 0.0, 1.42), 0.075, (1, 1, 1.25), 7, 4, bone)
+            tube(bm, assign, (0.16, 0.0, 1.50), (0.16, 0.0, 1.56), 0.028, 0.036, 6, bone, cap=True)
+        elif prop == "bale":
+            box(bm, assign, (0, 0.17, 1.10), (0.34, 0.20, 0.26), bone)
+        elif prop == "hoop":
+            r, seg = 0.22, 12
+            for i in range(seg):
+                a0 = i / seg * 2 * math.pi
+                a1 = (i + 1) / seg * 2 * math.pi
+                tube(bm, assign,
+                     (0.28 + r * math.cos(a0), -0.30, 0.45 + r * math.sin(a0)),
+                     (0.28 + r * math.cos(a1), -0.30, 0.45 + r * math.sin(a1)),
+                     0.018, 0.018, 5, bone, cap=False)
+
     bm.verts.ensure_lookup_table()
     bone_of = {i: assign.names[v[assign.layer]] for i, v in enumerate(bm.verts)}
     mesh = bpy.data.meshes.new(fid)
@@ -274,6 +305,7 @@ def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average"
     mesh.materials.append(robe_m)
     mesh.materials.append(trouser_m)
     mesh.materials.append(skin_m)
+    mesh.materials.append(mat("prop", (0.45, 0.32, 0.19, 1)))
     vgroup = {b: obj.vertex_groups.new(name=b) for b in set(bone_of.values())}
     for vi, bone in bone_of.items():
         vgroup[bone].add([vi], 1.0, "REPLACE")
@@ -283,7 +315,9 @@ def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale, build="average"
     for poly in mesh.polygons:
         bones = {bone_of.get(v) for v in poly.vertices}
         cz = sum(mesh.vertices[v].co.z for v in poly.vertices) / len(poly.vertices)
-        if bones & skin_bones:
+        if poly.index >= prop_start:
+            poly.material_index = 4
+        elif bones & skin_bones:
             poly.material_index = 3
         elif robe_len:
             poly.material_index = 1
@@ -416,6 +450,41 @@ def work_pose(kind):
             pb["head"].rotation_euler = (0.12 * s, 0.1 * c, 0)
             pb["th.L"].rotation_euler = (0.06 * s, 0, 0)
             pb["th.R"].rotation_euler = (-0.06 * s, 0, 0)
+        elif kind == "cut":  # the harvester's scythe: a long sweep low across the corn
+            sw = 0.9 * s
+            pb["ua.L"].rotation_euler = (0.55, 0, 0.55 * sw)
+            pb["ua.R"].rotation_euler = (0.55, 0, -0.55 * sw)
+            pb["fa.L"].rotation_euler = (0.35 + 0.25 * sw, 0, 0)
+            pb["fa.R"].rotation_euler = (0.35 - 0.25 * sw, 0, 0)
+            pb["spine"].rotation_euler = (0.3, 0, 0.3 * sw)
+            pb["head"].rotation_euler = (0.1, 0, -0.2 * sw)
+            pb["th.L"].rotation_euler = (0.1 * s, 0, 0)
+            pb["th.R"].rotation_euler = (-0.1 * s, 0, 0)
+        elif kind == "sit":  # the elder at rest: thighs forward, shins down, a slow sway
+            pb["th.L"].rotation_euler = (1.15, 0, 0.18)
+            pb["th.R"].rotation_euler = (1.15, 0, -0.18)
+            pb["sh.L"].rotation_euler = (-1.05, 0, -0.18)
+            pb["sh.R"].rotation_euler = (-1.05, 0, 0.18)
+            pb["spine"].rotation_euler = (0.1 + 0.05 * s, 0, 0.04 * c)
+            pb["spine"].location = (0, 0, -0.30 + 0.01 * s)
+            pb["head"].rotation_euler = (0.15 + 0.06 * s, 0.12 * c, 0)
+            pb["ua.L"].rotation_euler = (0.35, 0, -0.3)
+            pb["ua.R"].rotation_euler = (0.35, 0, 0.3)
+            pb["fa.L"].rotation_euler = (0.9, 0, 0)
+            pb["fa.R"].rotation_euler = (0.9, 0, 0)
+        elif kind == "play":  # children at a hoop: arms wide, quick little turns and hops
+            hop = abs(math.sin(2 * t))
+            pb["spine"].rotation_euler = (0.05 * s, 0.15 * c, 0.1 * s)
+            pb["spine"].location = (0, 0, 0.03 * hop)
+            pb["head"].rotation_euler = (0, 0.25 * s, 0)
+            pb["th.L"].rotation_euler = (0.45 * s, 0, 0.05)
+            pb["th.R"].rotation_euler = (-0.45 * s, 0, -0.05)
+            pb["sh.L"].rotation_euler = (-0.3 * s, 0, 0)
+            pb["sh.R"].rotation_euler = (0.3 * s, 0, 0)
+            pb["ua.L"].rotation_euler = (-0.9 - 0.4 * max(0, s), 0, -0.7)
+            pb["ua.R"].rotation_euler = (-0.9 - 0.4 * max(0, -s), 0, 0.7)
+            pb["fa.L"].rotation_euler = (0.5, 0, 0)
+            pb["fa.R"].rotation_euler = (0.5, 0, 0)
         else:  # sway: standing about, a small shift of weight
             pb["spine"].rotation_euler = (0.04 * s, 0.05 * c, 0.02 * s)
             pb["head"].rotation_euler = (0, 0.1 * s, 0)
@@ -433,7 +502,9 @@ def work_pose(kind):
 FRAMES = [1, 4, 7, 10, 13, 16, 19, 22, 25]
 
 all_objects = []
-for fid, work, robe_c, tunic_c, skin_i, gear, scale, build, dress in FIGURES:
+for row in FIGURES:
+    fid, work, robe_c, tunic_c, skin_i, gear, scale, build, dress = row[:9]
+    props = row[9] if len(row) > 9 else ()
     obj, mesh = make_figure(fid, work, ROBES[robe_c], TUNICS[tunic_c], skin_i, gear, scale, build, dress)
     arm = make_armature(f"{fid}-rig")
     # Parent mesh to armature with an armature modifier; scale the whole figure.
@@ -538,4 +609,27 @@ with open(os.path.join(out_dir, "figures.kit.json"), "w") as fh:
     import json
     json.dump(kit, fh, indent=1)
     fh.write("\n")
+
+if preview:
+    # A contact sheet of the ten roles mid-loop, so a person can judge the new gaits and carried things.
+    ground = bpy.data.materials.new("preview-ground")
+    ground.use_nodes = True
+    ground.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.55, 0.62, 0.42, 1)
+    bpy.context.scene.frame_set(13)
+    bpy.context.view_layer.update()
+    # Pose sanity for the record: where the elder's head and feet rest, and a child's hoop hand.
+    for probe in ("role-elder-man-rig", "role-child-boy-rig", "role-harvester-rig"):
+        arm = bpy.data.objects[probe]
+        bpy.context.view_layer.objects.active = arm
+        for pb in arm.pose.bones:
+            if pb.name in ("head", "sh.L", "sh.R", "fa.R"):
+                print("POSE", probe, pb.name, tuple(round(v, 2) for v in (arm.matrix_world @ pb.head).to_3d()))
+    i = 0
+    for name in [r[0] for r in FIGURES if r[0].startswith("role-")]:
+        arm = bpy.data.objects[f"{name}-rig"]
+        col, row = i % 5, i // 5
+        arm.location = ((col - 2) * 4.2, (row - 0.5) * 5.0, 0)
+        i += 1
+    render_preview(preview, look_at=(0, 0, 1.0), distance=30, azimuth_deg=-20, elevation_deg=12, ground_material=ground, size=(1600, 900), samples=48)
+    print("ART figures: preview at", preview, flush=True)
 print("ART figures: exported", len(all_objects), "objects,", sum(i["triangles"] for i in MADE.values()), "triangles", flush=True)

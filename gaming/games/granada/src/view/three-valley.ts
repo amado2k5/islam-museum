@@ -342,6 +342,10 @@ export class ValleyRenderer {
   /** Live figure actors: a rig clone, the action it plays, and for carriers the way it walks. */
   private figActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk } }> = [];
   private marketActors: typeof this.figActors = [];
+  /** The twelve roles of people/granada's sheets, placed at their work around the valley. */
+  private roleActors: typeof this.figActors = [];
+  private lastRoleSig = "";
+  private lastLook: ValleyLook | null = null;
   private lastHarvestSig = "";
   /** The landing's fishing boats, bobbing: each live instance's planted matrix and its own phase. */
   private boatParts: Array<{ im: THREE.InstancedMesh; index: number; base: THREE.Matrix4; phase: number }> = [];
@@ -2054,7 +2058,7 @@ export class ValleyRenderer {
 
   /** Shows the valley as the game's state has it. */
   setLook(look: ValleyLook): void {
-    this.setSeason(look.season);
+    this.lastLook = look;    this.setSeason(look.season);
     // A summer day is never overcast, whatever the rules' weather says of the river.
     if (this.season === 1) look = { ...look, rain: false };
     if (look.rain !== this.raining) {
@@ -2365,6 +2369,7 @@ export class ValleyRenderer {
     const body = this.bodies.instanceMatrix.array as Float32Array;
     const seed = this.options.seed;
     if (this.figuresModel && !this.marketSeeded) this.seedMarket(seed);
+    if (this.figuresModel && this.lastLook) this.seedRoles(this.lastLook, seed);
     const n = this.walkers;
     const at = { x: 0, z: 0, yaw: 0 };
     for (let i = 0; i < n; i++) {
@@ -2510,9 +2515,9 @@ export class ValleyRenderer {
     // People at the harvest: the kit's skinned figures when it is in, else a picker reaches up and down,
     // a reaper stoops and rises, a carrier goes to the store and back drawn from primitives.
     let m = 0;
-    const kitFigures = this.figActors.length > 0;
+    const kitFigures = this.figActors.length > 0 || this.roleActors.length > 0;
     if (kitFigures) {
-      this.figActors.forEach((a, i) => {
+      [...this.figActors, ...this.roleActors].forEach((a, i) => {
         const w = a.spot;
         if (!w?.carrier || !w.walk) return;
         const u = ((still ? 0 : timeSeconds) * 1.3) / w.walk.length + (i * 0.29) % 1;
@@ -2582,10 +2587,88 @@ export class ValleyRenderer {
     this.figActors = [];
     if (!this.figureRigs.size) return;
     for (const w of spots) {
-      const id = w.carrier ? "worker-carry" : w.reach ? "worker-pick" : "worker-hoe";
-      const anim = w.carrier ? "walk" : w.reach ? "pick" : "hoe";
+      // The sheets' own roles where they fit: pickers reach into the olives, reapers cut the corn,
+      // carriers shoulder what they have cut — the porter of people/granada.
+      const id = w.carrier ? "role-porter" : w.reach ? "role-olive-picker" : "role-harvester";
+      const anim = w.carrier ? "walk" : w.reach ? "pick" : "cut";
       const a = this.makeFigure(id, anim, w.x, w.z, w.yaw, seed, w);
       if (a) this.figActors.push(a);
+    }
+  }
+
+  /** The valley's people by role, from people/granada's sheets: farmers and the olive picker at
+   * work in the fields, the water carrier between the river and the houses, the mason at a site
+   * going up, the merchant at the market and the porter at the landing, the elder sitting by the
+   * mosque, the children with their hoop in the street. Reseeds only when what they do changes. */
+  private seedRoles(look: ValleyLook, seed: number): void {
+    if (!this.figureRigs.size) return;
+    const portReady = this.models.includes("granada/port");
+    const sig = JSON.stringify([
+      Object.values(look.fields).map((f) => [f.crop, Math.round(f.growth * 20), Math.round(f.standing * 40), !!f.harvesting]),
+      look.houses, look.housesUnderWay, portReady,
+    ]);
+    if (sig === this.lastRoleSig) return;
+    this.lastRoleSig = sig;
+    for (const a of this.roleActors) this.scene.remove(a.root);
+    this.roleActors = [];
+    const places: Array<{ id: string; anim: string; x: number; z: number; yaw: number; spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk } }> = [];
+    // The fields: a farmer to a field while its crop stands untended by a harvest, the olive picker
+    // at the terrace's edge while the grove bears.
+    for (const [id, poly] of Object.entries(FIELDS)) {
+      const f = look.fields[id];
+      if (!f || !f.crop || f.standing <= 0.02 || f.harvesting) continue;
+      const at = (u: number, v: number): [number, number] => {
+        const ax = poly[0]![0] + (poly[1]![0] - poly[0]![0]) * u;
+        const az = poly[0]![1] + (poly[1]![1] - poly[0]![1]) * u;
+        const bx = poly[3]![0] + (poly[2]![0] - poly[3]![0]) * u;
+        const bz = poly[3]![1] + (poly[2]![1] - poly[3]![1]) * u;
+        return [ax + (bx - ax) * v, az + (bz - az) * v];
+      };
+      const facing = Math.atan2(poly[3]![0] - poly[0]![0], poly[3]![1] - poly[0]![1]);
+      if (id === "olive-terrace") {
+        if (f.crop === "olives") {
+          const [x, z] = at(0.5, -0.05);
+          places.push({ id: "role-olive-picker", anim: "pick", x, z, yaw: facing });
+        }
+      } else {
+        const [fx, fz] = at(0.32, -0.05);
+        const [gx, gz] = at(0.68, 1.05);
+        places.push({ id: "role-farmer-man", anim: "hoe", x: fx, z: fz, yaw: facing });
+        places.push({ id: "role-farmer-woman", anim: "hoe", x: gx, z: gz, yaw: facing + Math.PI });
+      }
+    }
+    // The mason where the next house is going up.
+    if (look.housesUnderWay > 0 && look.houses < HOUSE_LOTS.length) {
+      const lot = HOUSE_LOTS[look.houses]!;
+      places.push({ id: "worker-mason", anim: "mason", x: lot.x + 5, z: lot.z + 4, yaw: lot.yaw + 2.4 });
+    }
+    // The merchant at the market's edge, the elder sitting by the mosque's court.
+    places.push({ id: "role-merchant", anim: "sell", x: MARKET[0] - 4, z: MARKET[1] + 2, yaw: 0.9 });
+    places.push({ id: "role-elder-man", anim: "sit", x: MOSQUE[0] + 11, z: MOSQUE[1] - 9, yaw: -0.8 });
+    // The children with their hoop in the street below the mosque.
+    places.push({ id: "role-child-boy", anim: "play", x: VILLAGE[0] - 16, z: VILLAGE[1] + 4, yaw: 0.6 });
+    places.push({ id: "role-child-girl", anim: "play", x: VILLAGE[0] - 12, z: VILLAGE[1] + 9, yaw: -0.4 });
+    // The water carrier walks the river bank to the village and back, the jar on his shoulder.
+    const riverEnd: [number, number] = [30, riverZ(30) + 26];
+    const homeEnd: [number, number] = [VILLAGE[0] - 24, VILLAGE[1] + 12];
+    const carrierWalk = this.wayBetween(riverEnd, homeEnd);
+    places.push({
+      id: "role-water-carrier", anim: "carry", x: riverEnd[0], z: riverEnd[1], yaw: 0,
+      spot: { x: riverEnd[0], z: riverEnd[1], yaw: 0, reach: false, carrier: true, to: homeEnd, walk: carrierWalk },
+    });
+    // The porter at the landing, between the quay and the warehouse, when the port kit stands.
+    if (portReady) {
+      const q: [number, number] = [34, riverZ(34) + 40];
+      const w: [number, number] = [34, riverZ(34) + 47];
+      const porterWalk = this.wayBetween(q, w);
+      places.push({
+        id: "role-porter", anim: "carry", x: q[0], z: q[1], yaw: Math.PI,
+        spot: { x: q[0], z: q[1], yaw: Math.PI, reach: false, carrier: true, to: w, walk: porterWalk },
+      });
+    }
+    for (const p of places) {
+      const a = this.makeFigure(p.id, p.anim, p.x, p.z, p.yaw, seed, p.spot);
+      if (a) this.roleActors.push(a);
     }
   }
 
@@ -2594,7 +2677,7 @@ export class ValleyRenderer {
     this.marketSeeded = true;
     const [mx, mz] = MARKET;
     const places: Array<[string, string, number, number, number]> = [
-      ["worker-sell", "sell", mx - 5, mz - 4, 0.4],
+      ["role-merchant", "sell", mx - 5, mz - 4, 0.4],
       ["worker-sell", "sell", mx + 6, mz + 3, -0.8],
       ["town-woman-market", "carry", mx - 8, mz + 5, 1.2],
       ["town-woman-young", "task", mx + 8, mz - 5, -1.6],
@@ -2824,7 +2907,7 @@ export class ValleyRenderer {
     const r = this.renderer.info.render as unknown as { drawCalls: number; triangles: number };
     // What the renderer says it is holding. Null where this renderer does not keep the count.
     const held = (this.renderer.info as unknown as { memory?: { geometries?: number; textures?: number } }).memory;
-    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, kitFigures: this.figActors.length + this.marketActors.length, models: [...this.models], modelFailures: [...this.modelFailures] };
+    return { drawCalls: r.drawCalls, triangles: r.triangles, geometries: held?.geometries ?? null, textures: held?.textures ?? null, cpuRenderMs: this.cpuMs, engine: `three r${THREE.REVISION} webgpu`, pixels: [this.canvas.width, this.canvas.height], walkers: this.walkers, atWork: this.workSpots.length, kitFigures: this.figActors.length + this.marketActors.length + this.roleActors.length, models: [...this.models], modelFailures: [...this.modelFailures] };
   }
 
   /** Read-only debug info for standing gates. Active only on localhost/127.0.0.1 with ?debug=1. */
