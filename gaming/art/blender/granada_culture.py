@@ -75,6 +75,26 @@ def arch_ring(e, cx, y, spring, w, depth, material="stone"):
     e.prism(pts, depth, (cx, y, 0), (0, 0, 0), material=material)
 
 
+def arch_ring_side(e, cy, x_face, spring, w, depth, material="stone"):
+    """The same arch band turned a quarter: it spans y on an x-facing wall at `x_face`."""
+    ro, ri = w / 2 + 0.14, max(w / 2 - 0.02, 0.05)
+    n = 9
+    pts = [(math.cos(math.pi * k / n) * ro, spring + math.sin(math.pi * k / n) * ro) for k in range(n + 1)]
+    pts += [(math.cos(math.pi * k / n) * ri, spring + math.sin(math.pi * k / n) * ri) for k in range(n, -1, -1)]
+    e.prism(pts, depth, (x_face, cy, 0), (0, 0, math.pi / 2), material=material)
+
+
+def lattice_band(e, along, face_pos, z, half_w, face, n):
+    """`n` small pierced niches in a horizontal band either side of `along` at height z on a wall
+    whose face stands at `face_pos`. face is +1/-1 for a y-facing wall, +2/-2 for an x-facing wall."""
+    for i in range(n):
+        off = -half_w + half_w * 2 * (i + 0.5) / n
+        if abs(face) == 1:
+            cheap_opening(e, along + off, face_pos, z, 0.3, 0.62, facing=face)
+        else:
+            side_opening(e, along + off, face_pos, z, 0.3, 0.62, facing=face // 2)
+
+
 def raised_door(e, x, y_face, base, w, h, facing=-1, arch=False):
     """A board door standing on a `base`-high footing."""
     y = y_face + facing * 0.03
@@ -134,6 +154,28 @@ tm.box((4.6, 0.5, 5.4), (0, CD + 0.2, 2.7), material="plaster", bevel=0.04)
 raised_door(tm, 0, CD - 0.05, 0.0, 1.9, 2.5, facing=-1, arch=True)
 tm.box((HW - 0.6, CD - 0.4, 0.36), (0, CD / 2, 0.02), material="cobble", bevel=0)
 basin(tm, 4.6, CD / 2, 1.4)
+# Fountain jet over the basin: a slim stem, a small upper bowl and its water.
+tm.cylinder(0.1, 1.1, (4.6, CD / 2, 1.05), (0, 0, 0), material="stone", segments=8)
+tm.cylinder(0.5, 0.16, (4.6, CD / 2, 1.62), (0, 0, 0), material="stone", segments=10, radius_top=0.34)
+tm.cylinder(0.26, 0.05, (4.6, CD / 2, 1.73), (0, 0, 0), material="water", segments=10)
+# Blind arcades along the court's side walls: piers, round arches and a wall-top beam.
+for sx in (-1, 1):
+    xf = sx * (HW / 2 - 0.35)
+    for py in (1.0, 3.4, 5.8, 8.2, 10.4):
+        tm.box((0.55, 0.55, 3.3), (xf, py, 1.65), material="plaster", bevel=0.03)
+    for ay in (2.2, 4.6, 7.0, 9.2):
+        arch_ring_side(tm, ay, xf, 2.2, 1.9, 0.5)
+    tm.box((0.4, CD - 1.4, 0.3), (xf, CD / 2, 3.45), material="stone", bevel=0.02)
+# Piers and arches on the back wall either side of the gateway, with beams over them.
+for sx in (-1, 1):
+    for px in (2.9, 5.3, 7.7):
+        tm.box((0.5, 0.55, 3.3), (sx * px, CD - 0.25, 1.65), material="plaster", bevel=0.03)
+    for ax in (4.1, 6.5):
+        arch_ring(tm, sx * ax, CD - 0.25, 2.2, 1.9, 0.5)
+    tm.box((3.6, 0.4, 0.3), (sx * 6.3, CD - 0.2, 3.45), material="stone", bevel=0.02)
+# Orange trees in the court's corners and along its north edge, clear of the prayer rows.
+for tx, ty in ((-8.4, 4.8), (8.5, 4.5), (8.6, 10.4), (6.8, 10.2)):
+    orange(tm, tx, ty, 3.0)
 # The square minaret in the court's far corner: three stages, lantern, tiled cap, finial.
 mx, mz = -HW / 2 + 2.6, CD - 2.6
 for w, h, z0 in ((3.8, 9.0, 0.0), (3.4, 4.5, 9.0), (2.8, 3.4, 13.5)):
@@ -149,6 +191,11 @@ for sx in (-1, 1):
         side_opening(tm, mz, mx + sx * 1.72, 11.6, 0.5, 1.2, facing=sx)
         cheap_opening(tm, mx, mz + sy * 1.12, 19.4, 0.45, 0.9, facing=sy)
         side_opening(tm, mz, mx + sx * 1.12, 19.4, 0.45, 0.9, facing=sx)
+# Pierced-lattice bands across each stage: the minaret's brick screen work.
+for z, stage_half, spread, n in ((4.6, 1.9, 1.5, 5), (10.4, 1.7, 1.35, 4), (15.3, 1.4, 1.1, 3)):
+    for sy in (-1, 1):
+        lattice_band(tm, mx, mz + sy * stage_half, z, spread, sy, n)
+        lattice_band(tm, mz, mx + sy * stage_half, z, spread, sy * 2, n)
 pyramid(tm, 2.2, 1.9, (mx, mz, 20.65), material="rooftile")
 tm.cylinder(0.09, 1.3, (mx, mz, 23.2), (0, 0, 0), material="dark", segments=5, radius_top=0.05)
 finish("town-mosque", tm, (HW + 1.0, HD + CD + 1.0, 24.0))
@@ -184,6 +231,17 @@ for bx, by, w, d in ranges:
         for i in range(2):
             side_opening(md, -d / 2 + d * (i + 0.5) / 2, xf, 0.7 + MH - 1.5, 0.6, 0.9, facing=facing)
 raised_door(md, 0, -MD / 2, 0.7, 1.6, 2.4)
+# A portal iwan on each range's court face, its arch flanked by small lights.
+for sy, yf, yf_in, facing in ((-1, -4.0, -4.15, 1), (1, 4.0, 4.15, -1)):
+    arch_ring(md, 0, yf, 3.3, 2.3, 0.4)
+    md.box((1.7, 0.08, 2.6), (0, yf_in, 1.75), material="dark", bevel=0)
+    for sx in (-1, 1):
+        cheap_opening(md, sx * 3.5, yf, 2.7, 0.55, 0.9, facing=facing)
+for sx, xf, xf_in in ((-1, -5.0, -5.15), (1, 5.0, 5.15)):
+    arch_ring_side(md, 0, xf, 3.3, 2.0, 0.4)
+    md.box((0.08, 1.6, 2.6), (xf_in, 0, 1.75), material="dark", bevel=0)
+    for sy in (-1, 1):
+        side_opening(md, sy * 3.0, xf, 2.7, 0.55, 0.9, facing=-sx)
 # Tiled gable roofs on each range, ridges along the range's long axis.
 for bx, by, w, d in ranges:
     if abs(bx) < 1:
@@ -228,6 +286,14 @@ for sx in (-1, 1):
         li.prism(e_pts, 0.14, (xf + sx * 0.08, wy, 0), (0, math.pi / 2 if sx > 0 else -math.pi / 2, 0), material="wood")
         li.box((0.14, 1.3, 0.1), (xf + sx * 0.06, wy, 0.7 + LH - 2.55), material="stone", bevel=0)
 raised_door(li, 0, -LD / 2, 0.7, 1.3, 2.4, arch=True)
+# A matching portal on the rear face and stone quoins on all four corners.
+raised_door(li, 0, LD / 2, 0.7, 1.4, 2.4, facing=1, arch=True)
+for sx in (-1, 1):
+    for sy in (-1, 1):
+        li.box((0.55, 0.55, LH), (sx * (LW / 2 - 0.1), sy * (LD / 2 - 0.1), 0.7 + LH / 2), material="stone", bevel=0.04)
+# Timber eave bands along the wall tops front and back.
+for sy in (-1, 1):
+    li.box((LW + 0.4, 0.3, 0.3), (0, sy * (LD / 2 + 0.15), 0.7 + LH - 0.35), material="wood", bevel=0.02, grain=0)
 gable_ends(li, LW, LD, 0.7 + LH, 0, 0, material="plaster")
 roof_at(li, LW, LD, 0.7 + LH, 0, 0)
 finish("library", li, (LW + 0.6, LD + 0.6, 0.7 + LH + 2.2))
@@ -251,6 +317,11 @@ for i in range(6):
     mh.cylinder(0.22, 0.5, (-KW / 2 + 1.4 + i * 2.1, 0.6, 0.75), (0, 0, 0), material="stone", segments=8, radius_top=0.16)
 for i in range(3):
     mh.box((2.0, 0.5, 0.14), (-3 + i * 3.0, 1.8, 1.15), (0, 0.04 * (i % 2), 0), material="plaster_red", bevel=0.01, grain=1)
+# Striped canvas awnings slope over the arcade, one cloth to each bay, front edge low.
+for i in range(4):
+    cx = -KW / 2 + 0.7 + (i + 0.5) * (KW - 1.4) / 4
+    mh.box(((KW - 1.4) / 4 - 0.35, 1.7, 0.07), (cx, -2.45, 3.92), (0.34, 0, 0),
+           material="plaster_red" if i % 2 else "plaster_warm", bevel=0.01, grain=1)
 finish("market-hall", mh, (KW + 0.5, KD + 1.4, 4.8))
 
 # ---- garden-with-pool: a walled garden, cross paths, a long pool, cypresses and orange trees ----------------------------
