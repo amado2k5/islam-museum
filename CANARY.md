@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Every Hudhud character is now painted.** ChatGPT's archivist stands in the coffee room and its keeper of the water in the Alhambra's court, in place of the last two drawn figures; both are invented people. Their atlases are in the art manifest and the games-media draft.
 - **Hudhud no longer leaves listeners behind when a room closes.** The game engine added a page listener and two canvas listeners every time a room opened and never removed them; the four-hour stability run counted them growing to 12,669. Hudhud now removes them when the room stops: a six-minute check over 77 quests holds at 52, flat, with no errors.
 - **The children of al-Jahiz's room, the coffee room and the Alhambra are painted.** They take ChatGPT's painted girl and boy, so these rooms no longer mix a drawn child with painted figures. The coffee room's archivist and the Alhambra's keeper of the water still have their drawn look: ChatGPT has not drawn them yet, and a brief for them is with ChatGPT.
 - **The games fit check knows the "window too small" page.** At 1280×800 and 1440×900 in a browser window, the page is smaller than Hudhud needs and the game says so; the check now records that and moves on, instead of waiting for a room that cannot open. These were the two "timing faults" Copilot left open; the game was behaving as designed.
