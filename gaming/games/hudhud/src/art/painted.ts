@@ -64,7 +64,7 @@ export function birdFrame(b: BirdNow): string {
 // One 2048 atlas per character, with every pose and four head-and-shoulders pictures, under hudhud/cast/. They take
 // the place of the drawn figures and of the earlier painted explorer once loaded; without them nothing changes.
 /** The characters whose atlases exist in the media. A character is added here when Devin's pack of it lands. */
-export const CAST_READY: ReadonlySet<string> = new Set(["storykeeper-a", "storykeeper-b", "storykeeper-c", "cat", "ibn-al-haytham", "al-jazari", "nasir-al-din-al-tusi", "al-khwarizmi", "al-kindi", "al-idrisi", "al-razi", "karima-al-marwaziyya", "al-jahiz", "ibn-battuta"]);
+export const CAST_READY: ReadonlySet<string> = new Set(["storykeeper-a", "storykeeper-b", "storykeeper-c", "cat", "ibn-al-haytham", "al-jazari", "nasir-al-din-al-tusi", "al-khwarizmi", "al-kindi", "al-idrisi", "al-razi", "karima-al-marwaziyya", "al-jahiz", "ibn-battuta", "apprentice", "messenger", "helper", "girl", "boy", "maker"]);
 export const castUrl = (id: string, ext: "webp" | "json"): string => paintedUrl(`cast/${id}.${ext}`);
 /** The three explorers, as the first screen offers them: A in teal, B in red, C in green. */
 export const EXPLORERS = [
@@ -77,15 +77,19 @@ export const explorerOf = (k: Keeper): string => EXPLORERS[((k.outfit % 3) + 3) 
 /** In each room, the speakers whose painted character has come, by the character's id. */
 export const ROOM_CAST: Record<string, Record<string, string>> = {
   workshop: { scholar: "ibn-al-haytham", cat: "cat" },
-  jazari: { jazari: "al-jazari" },
-  tusi: { tusi: "nasir-al-din-al-tusi" },
+  jazari: { jazari: "al-jazari", apprentice: "apprentice" },
+  tusi: { tusi: "nasir-al-din-al-tusi", girl: "girl" },
   khwarizmi: { khwarizmi: "al-khwarizmi" },
-  kindi: { kindi: "al-kindi" },
-  idrisi: { idrisi: "al-idrisi" },
+  kindi: { kindi: "al-kindi", messenger: "messenger" },
+  idrisi: { idrisi: "al-idrisi", helper: "helper" },
   razi: { razi: "al-razi" },
-  karima: { karima: "karima-al-marwaziyya" },
-  jahiz: { voice: "al-jahiz" },
+  karima: { karima: "karima-al-marwaziyya", boy: "boy" },
   battuta: { ibn: "ibn-battuta" },
+  samarkand: { maker: "maker" },
+  // The children of the last three rooms take the painted girl and boy (invented townspeople, as they are).
+  jahiz: { voice: "al-jahiz", kid: "girl" },
+  coffee: { kid: "boy" },
+  alhambra: { kid: "girl" },
 };
 /** Every atlas a room may load, by texture key: the explorer, and the room's characters that have come. */
 export function roomAtlases(scene: string, keeper: Keeper): Record<string, { image: string; json: string }> {
@@ -237,12 +241,20 @@ export function fitProp(box: PropBox, w: number, h: number): { x: number; y: num
 }
 
 /** The sky of a world (1 to 10), shown for a moment as the journey goes on to a room of that world. */
-export const journeySky = (world: number): string => paintedUrl(`journey/sky-world-${world}.webp`);
+// ChatGPT's wide strips of each world's land and sky (29 November 2026), made for the flight between rooms.
+export const journeySky = (world: number): string => paintedUrl(`frame/sky-${world}.webp`);
 /** The painted pieces of the page around the game: the talk's frame, the main buttons' frame and the Atlas's medallion. */
 export const UI_ART = {
   frame: () => paintedUrl("ui/dialogue-frame.webp"),
   button: () => paintedUrl("ui/button.webp"),
   medallion: () => paintedUrl("ui/medallion.webp"),
+} as const;
+/** The frame of the journey (ChatGPT's storybook pictures of 29 November 2026, AI-made, draft): the five panels of the
+ * opening, the Atlas's hall dark and restored, and the end of Chapter 1 (each world's strip of sky is journeySky). */
+export const FRAME_ART = {
+  prologue: (n: number) => paintedUrl(`frame/prologue-${n}.webp`),
+  hall: (restored: boolean) => paintedUrl(`frame/${restored ? "atlas-hall-restored" : "atlas-hall"}.webp`),
+  end: () => paintedUrl("frame/chapter-1-end.webp"),
 } as const;
 /** A painted picture for the page, once it has loaded; null when the media are off or it did not come. */
 export function paintedImage(url: string): Promise<HTMLImageElement | null> {

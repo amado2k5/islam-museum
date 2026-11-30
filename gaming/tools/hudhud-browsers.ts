@@ -4,7 +4,7 @@
 // Usage: npx tsx --tsconfig tsconfig.json tools/hudhud-browsers.ts <base: "local" for the local host over dist/release (tools/local-host.ts); UAT and production are refused, or a local address> <out dir>
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { firefox, webkit, type BrowserType } from "playwright-core";
+import { chromium, firefox, webkit, type BrowserType } from "playwright-core";
 import { leaveOpening } from "./hudhud-opening";
 import { localBase } from "./local-host";
 
@@ -87,7 +87,44 @@ async function one(name: "firefox" | "webkit", type: BrowserType) {
 }
 
 const channel = (await (await fetch(`${base}/_channel`)).json()) as { current: string; commit: string };
-const browsers = [await one("firefox", firefox), await one("webkit", webkit)];
+const oneChromium = async (name: "chrome" | "edge", channel: "chrome" | "msedge") => {
+  const report: Record<string, unknown> = { browser: name, ran: new Date().toISOString(), base };
+  let browser;
+  try {
+    browser = await chromium.launch({ channel, headless: false });
+  } catch (error) {
+    report.blocked = `Playwright's ${name} browser binary is not installed or could not start. ${String(error).split("\n")[0]}`;
+    return report;
+  }
+  try {
+    report.version = browser.version();
+    const context = await browser.newContext({ viewport: { width: 1440, height: 810 } });
+    const page = await context.newPage();
+    const errors: string[] = [];
+    page.on("pageerror", (e) => errors.push(String(e)));
+    await page.goto(`${base}/hudhud/?lang=en&fresh=1&music=off`);
+    await page.waitForFunction(() => (window as any).__HH__ && ((window as any).__HH__.ready || (window as any).__HH__.error), undefined, { timeout: 30000 });
+    report.atlasReady = await page.evaluate(() => !!(window as any).__HH__?.ready);
+    report.openingSkipped = await leaveOpening(page);
+    await page.locator(".hub button.primary").click();
+    await page.waitForFunction(() => (window as any).__HH__?.where() !== null, undefined, { timeout: 30000 });
+    await page.waitForTimeout(900);
+    report.sceneOpened = await page.evaluate(() => (window as any).__HH__?.where() !== null);
+    await page.getByRole("button", { name: /Settings/i }).click();
+    report.settingsOpened = await page.locator(".sheet").isVisible();
+    report.consoleErrors = errors;
+  } finally {
+    await browser.close();
+  }
+  return report;
+};
+
+const browsers = [
+  await oneChromium("chrome", "chrome"),
+  await oneChromium("edge", "msedge"),
+  await one("firefox", firefox),
+  await one("webkit", webkit),
+];
 const report = {
   base,
   release: channel.current,
