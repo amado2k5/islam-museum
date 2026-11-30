@@ -1,6 +1,6 @@
 # Project status and how to resume
 
-_Last updated 29 November 2026._ Read this first in a new session, then `docs/plan/00-README.md` (the plan) and `CLAUDE.md` (the rules)._
+_Last updated 30 November 2026._ Read this first in a new session, then `docs/plan/00-README.md` (the plan) and `CLAUDE.md` (the rules)._
 
 ## Reach — the Tranco ranking log
 
@@ -30,8 +30,9 @@ Tranco (tranco-list.eu) is a research ranking of popular domains, recomputed dai
 | 2026-11-27 | 559,270 |
 | 2026-11-28 | 538,538 |
 | 2026-11-29 | 520,227 |
+| 2026-11-30 | 494,099 |
 
-Latest, checked 29 November 2026: **#520,227** on the list dated 29 November 2026 — up 18,311 places in a day from #538,538 (list of 28 November), and well inside the top 1,000,000 this log watches. The museum opened on 11 October 2026; 49 days later it stands 4,089,740 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 29 November rank was read from the published list file itself (list 648JX, the full list of 4,315,705 domains) before the API carried it.
+Latest, checked 30 November 2026: **#494,099** on the list dated 30 November 2026 — up 26,128 places in a day from #520,227 (list of 29 November), and well inside the top 1,000,000 this log watches. The museum opened on 11 October 2026; 50 days later it stands 4,115,868 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 30 November rank was read from the published list file itself (list N2V3W, the full list of 4,370,676 domains) before the API carried it.
 
 The wider reach evidence — Cloudflare visitor and request analytics, AI Crawl Control
 operator figures, referrals and the Singapore cloud-network investigation — lives in
