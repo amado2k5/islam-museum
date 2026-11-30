@@ -4,6 +4,7 @@
 // where it is. Nothing moves by itself, so there is nothing for reduced motion to stop. The story is fiction and the
 // last panel says so; the page that shows it (ui/app.ts) keeps the record that it was seen.
 import { PROLOGUE, drawPrologue, prologueCanvas, type PrologueView } from "../art/prologue";
+import { FRAME_ART, paintedImage } from "../art/painted";
 import en from "../../i18n/en.json";
 
 type Key = Exclude<keyof typeof en, "_meta">;
@@ -61,9 +62,28 @@ export function prologueScreen(host: PrologueHost): Prologue {
     h("div", { class: "row pro-nav" }, back, next, skip),
   );
 
+  // The painted panels, once loaded, take the place of the drawn ones (cut to the panel's shape from their middle);
+  // without them, or until they come, the drawn panel stays.
+  const paintedPanels: Array<HTMLImageElement | null> = [];
+  for (let i = 1; i <= total; i++) {
+    void paintedImage(FRAME_ART.prologue(i)).then((img) => {
+      paintedPanels[i] = img;
+      if (img && i === at && !node.hidden) paint();
+    });
+  }
+  function paint(): void {
+    const img = paintedPanels[at];
+    const c = img ? canvas.getContext("2d") : null;
+    if (!img || !c) return drawPrologue(canvas, at, { rtl: host.rtl, look: host.look() });
+    const want = canvas.width / canvas.height;
+    const sh = Math.min(img.naturalHeight, img.naturalWidth / want);
+    const sw = sh * want;
+    c.setTransform(1, 0, 0, 1, 0, 0);
+    c.drawImage(img, (img.naturalWidth - sw) / 2, (img.naturalHeight - sh) / 2, sw, sh, 0, 0, canvas.width, canvas.height);
+  }
   function go(n: number, focus = true): void {
     at = Math.min(total, Math.max(1, n));
-    drawPrologue(canvas, at, { rtl: host.rtl, look: host.look() });
+    paint();
     canvas.setAttribute("aria-label", t(`pro_alt_${at}` as Key));
     count.textContent = t("pro_counter", { n: host.num(at), total: host.num(total) });
     text.textContent = t(`pro_${at}` as Key);
