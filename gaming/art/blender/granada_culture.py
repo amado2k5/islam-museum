@@ -36,6 +36,13 @@ bsdf = leaf.node_tree.nodes["Principled BSDF"]
 bsdf.inputs["Base Color"].default_value = (0.16, 0.30, 0.10, 1)
 bsdf.inputs["Roughness"].default_value = 0.9
 materials["leaf"] = leaf
+# The hammam's teal glaze for the porch band: a plain painted colour like the leaf set.
+teal = bpy.data.materials.new("teal")
+teal.use_nodes = True
+tb = teal.node_tree.nodes["Principled BSDF"]
+tb.inputs["Base Color"].default_value = (0.05, 0.35, 0.38, 1)
+tb.inputs["Roughness"].default_value = 0.55
+materials["teal"] = teal
 made = {}
 
 
@@ -261,12 +268,26 @@ for (dx, dy, r, h) in [(-BW / 4, 0, 2.9, 3.4), (BW / 4, -BD / 6, 3.1, 4.6), (BW 
     bh.cylinder(r, h, (dx, dy, 0.6 + h / 2), (0, 0, 0), material="plaster_red", segments=14, radius_top=r * 0.55)
     bh.cylinder(r * 0.42, r * 0.5, (dx, dy, 0.6 + h + r * 0.22), (0, 0, 0), material="plaster_red", segments=12, radius_top=0.15)
 bh.cylinder(0.3, 1.8, (BW / 4, -BD / 6, 6.6), (0, 0, 0), material="dark", segments=8)
+# Star skylights crowning each dome: a stone drum and a dark octagonal opening.
+for dx, dy, r, h in [(-BW / 4, 0, 2.9, 3.4), (BW / 4, -BD / 6, 3.1, 4.6), (BW / 4, BD / 3, 2.5, 2.8)]:
+    sz = 0.6 + h + r * 0.42
+    bh.cylinder(0.3, 0.4, (dx, dy, sz), (0, 0, 0), material="stone", segments=8, radius_top=0.22)
+    bh.cylinder(0.16, 0.08, (dx, dy, sz + 0.22), (0, 0, 0), material="dark", segments=8)
 # A low plaster parapet round the roof deck carries the bath's small windows.
 for sy in (-1, 1):
     bh.box((BW, 0.3, 0.8), (0, sy * (BD / 2 - 0.15), 1.0), material="plaster", bevel=0.02)
 for sx in (-1, 1):
     bh.box((0.3, BD, 0.8), (sx * (BW / 2 - 0.15), 0, 1.0), material="plaster", bevel=0.02)
 raised_door(bh, BW / 2 - 1.2, -BD / 2 - 0.16, 0.6, 1.2, 2.0, facing=-1)
+# The hammam's front: a tiled porch on posts, its teal band over the horseshoe door, and brick
+# quoins at the base's corners.
+for px in (4.5, 6.1):
+    bh.box((0.22, 0.22, 2.3), (px, -BD / 2 - 0.1, 0.6 + 1.15), material="wood", bevel=0.02, grain=1)
+bh.box((2.6, 1.5, 0.12), (BW / 2 - 1.2, -BD / 2 + 0.35, 3.0), (0.18, 0, 0), material="rooftile", bevel=0.02)
+bh.box((2.4, 0.1, 0.42), (BW / 2 - 1.2, -BD / 2 - 0.05, 3.15), material="teal", bevel=0.02)
+for sx in (-1, 1):
+    for sy in (-1, 1):
+        bh.box((0.5, 0.5, 0.75), (sx * (BW / 2 + 0.1), sy * (BD / 2 + 0.1), 0.38), material="plaster_red", bevel=0.04)
 for i in range(3):
     cheap_opening(bh, -BW / 2 + 2 + i * 3, -BD / 2, 1.0, 0.5, 0.6, facing=-1)
 finish("bathhouse", bh, (BW + 0.8, BD + 0.8, 8.0))
