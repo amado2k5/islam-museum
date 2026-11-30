@@ -9,6 +9,7 @@ import { SAVE_KEY, emptySave, readSave, resumable, writeSave, type AtlasSave } f
 import { probeWebGPU } from "@im/kernel/capability";
 import { Globe, LAND } from "./globe";
 import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
+import { museumBase, resolveLang } from "@im/platform/host";
 /** The game's emblem, made once and moved with the header when it is drawn again. */
 let emblemNode: HTMLImageElement | null = null;
 const gameEmblem = (): HTMLImageElement => {
@@ -22,10 +23,10 @@ const gameEmblem = (): HTMLImageElement => {
 type Strings = Record<keyof typeof en, string>;
 const NUM_LOCALE: Record<Lang, string> = { ar: "ar-EG-u-nu-latn", en: "en-GB", ur: "ur-PK-u-nu-latn", fr: "fr-FR", es: "es-ES", tr: "tr-TR", id: "id-ID" };
 const RTL: Lang[] = ["ar", "ur"];
-const MUSEUM = "https://islam.museum";
+const MUSEUM = museumBase();
 
 const query = new URLSearchParams(location.search);
-const lang: Lang = (LANGS as readonly string[]).includes(query.get("lang") ?? "") ? (query.get("lang") as Lang) : "en";
+const lang: Lang = resolveLang(LANGS) as Lang;
 const todayUtc = (): string => query.get("date") ?? new Date().toISOString().slice(0, 10);
 
 /** Reads the save from this device. An unreadable or newer save is set aside under another key, never overwritten. */

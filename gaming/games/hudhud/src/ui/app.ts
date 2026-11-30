@@ -80,6 +80,7 @@ import { choicesOf, lineOf } from "../narrative/dialogue";
 import { ACTIONS, DEFAULT_KEYS, SAVE_KEY, assignKey, current, load, markPrologueSeen, recordQuest, store, type Action, type Journey, type Quality, type SaveFile, type Settings } from "../save/save";
 import { askToPersist, openStore, saveChannel } from "@im/platform/save/idb";
 import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
+import { museumBase, resolveLang } from "@im/platform/host";
 import { openDurable, type Durable, type SaveStatus } from "../save/durable";
 import { apply, beam, goals, newScene, restore, snapshot, type Command, type Happened, type SceneState } from "../sim/scene";
 import type { SceneHost } from "../scenes/workshop";
@@ -92,11 +93,11 @@ type Key = keyof Strings;
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"] as const;
 type Lang = (typeof LANGS)[number];
 const RTL: readonly string[] = ["ar", "ur"];
-const MUSEUM = "https://islam.museum";
+const MUSEUM = museumBase();
 const QUEST = WORKSHOP_QUEST;
 
 const query = new URLSearchParams(location.search);
-const lang: Lang = (LANGS as readonly string[]).includes(query.get("lang") ?? "") ? (query.get("lang") as Lang) : "en";
+const lang: Lang = resolveLang(LANGS) as Lang;
 // The hook is made by the door (ui/gate.ts) and filled here; opened without the door, the page makes its own.
 const hook: Record<string, unknown> = ((window as unknown as { __HH__?: Record<string, unknown> }).__HH__ ??= { ready: false, error: null });
 

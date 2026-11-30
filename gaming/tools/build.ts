@@ -79,8 +79,14 @@ await build({
   worker: { format: "es" },
 });
 
-// The root of the host and its not-found page carry no text: they hand the visitor to the museum.
-const away = `<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8" />\n    <meta name="robots" content="noindex" />\n    <meta http-equiv="refresh" content="0; url=${home}" />\n    <link rel="canonical" href="${home}" />\n    <title>islam.museum</title>\n  </head>\n  <body><a href="${home}">islam.museum</a></body>\n</html>\n`;
+// The root of the host and its not-found page carry no text: they hand the visitor to the museum's games page, in
+// the visitor's language — the one they last chose on the museum or in a game (the shared im-lang cookie), else
+// their browser's language, else English — and on the museum that belongs to this host (UAT games to the UAT
+// museum). The script is the games' language rule (packages/platform/src/host.ts) in miniature, small enough to
+// stand alone here; without JavaScript the refresh below sends the visitor to the museum's root as before, which
+// makes the same choice there.
+const stubScript = `(function(){var S=["ar","en","ur","fr","es","tr","id"],l="";try{var m=document.cookie.match(/(?:^|;\\s*)im-lang=([a-z]{2})/);if(m&&S.indexOf(m[1])>=0)l=m[1]}catch(e){}if(!l){var ns=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<ns.length;i++){var c=String(ns[i]).toLowerCase().split("-")[0];if(S.indexOf(c)>=0){l=c;break}}}if(!l)l="en";var h=location.hostname==="uat-games.islam.museum"?"https://uat.islam.museum":"https://islam.museum";location.replace(h+"/"+l+"/games/")})();`;
+const away = `<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8" />\n    <meta name="robots" content="noindex" />\n    <script>${stubScript}</script>\n    <meta http-equiv="refresh" content="1; url=${home}" />\n    <link rel="canonical" href="${home}" />\n    <title>islam.museum</title>\n  </head>\n  <body><a href="${home}">islam.museum</a></body>\n</html>\n`;
 writeFileSync(resolve(out, "index.html"), away);
 writeFileSync(resolve(out, "404.html"), away);
 

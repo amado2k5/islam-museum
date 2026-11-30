@@ -2,10 +2,9 @@
 // here, and only then fetches the game itself (the engine and everything else). On a phone, a small screen, an
 // unsupported browser or a device without the graphics, nothing heavy is downloaded and a plain page says why.
 import { gate } from "@im/platform/gate";
+import { museumBase, resolveLang } from "@im/platform/host";
 
-const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"];
-const asked = new URLSearchParams(location.search).get("lang") ?? "";
-const lang = LANGS.includes(asked) ? asked : "en";
+const lang = resolveLang();
 document.documentElement.lang = lang;
 document.documentElement.dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
 const hook = ((window as unknown as { __HH__?: Record<string, unknown> }).__HH__ ??= { ready: false, error: null });
@@ -13,7 +12,7 @@ const hook = ((window as unknown as { __HH__?: Record<string, unknown> }).__HH__
 void gate({
   root: document.getElementById("app")!,
   lang,
-  museum: `https://islam.museum/${lang}/`,
+  museum: `${museumBase()}/${lang}/`,
   about: async () => {
     const s = (await import(`../../i18n/${lang}.json`)).default as Record<string, string>;
     return { title: s.title!, text: [s.hub_note!, s.review_note!, s.privacy!] };

@@ -65,7 +65,10 @@ bucket_name = "islam-museum-uat"
 
 [env.uat.vars]
 # The build's /api/* rule (site/public/_redirects) points at the production API host; in UAT the
-# Worker rewrites that Location to the UAT bucket's domain (src/route.js, rewriteHost).
-HOST_REWRITES = "api.islam.museum=uat-api.islam.museum"
+# Worker rewrites that Location to the UAT bucket's domain (src/route.js, rewriteHost). The games
+# page likewise names the production games host; in UAT the Worker rewrites it in HTML bodies and
+# in the Content-Security-Policy (src/route.js, rewriteBodyHosts), so UAT's games page plays the
+# UAT games and loads their emblems and title fonts from the UAT games host.
+HOST_REWRITES = "api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum"
 # Never index UAT: /robots.txt answers "Disallow: /" and every response carries X-Robots-Tag: noindex.
 ROBOTS = "disallow"

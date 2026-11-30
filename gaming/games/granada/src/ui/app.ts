@@ -30,11 +30,12 @@ import { installKeymap, type Action } from "@im/platform/keymap";
 import { keymapPanel } from "@im/platform/keymap-panel";
 import { advice, carryOver, chainView, foodToSpare, seasonFigures, warnings, catalogueRows, decisionRows, effectRows, fieldCards, marketRows, tradeView, questRows, riverOfYear, skyAhead, stocks, workRows, yesterday, type FieldCard, type WorkRow } from "./model";
 import { emblemImage, titleFont, useEmblem } from "@im/platform/emblem";
+import { museumBase, resolveLang } from "@im/platform/host";
 
 type Strings = Record<Exclude<keyof typeof en, "_meta">, string>;
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"] as const;
 const LANG_NAMES: Record<string, string> = { ar: "العربية", en: "English", ur: "اردو", fr: "Français", es: "Español", tr: "Türkçe", id: "Indonesia" };
-const MUSEUM = "https://islam.museum";
+const MUSEUM = museumBase();
 // How long a day of the game lasts: long enough at the steady pace to see a whole day and night pass, the five
 // prayers and the lights at dusk (founder, 29 November 2026; until then 1.5 s and 0.45 s, too quick for a clock).
 const DAY_MS = { 1: 24000, 2: 4000 } as const;
@@ -64,7 +65,7 @@ async function main(): Promise<void> {
   const query = new URLSearchParams(location.search);
   // Asked to measure itself, the page counts its frames, memory and live resources from here on (kernel/counters.ts).
   const counters = query.has("counters") ? installCounters(window as never) : null;
-  const lang = (LANGS as readonly string[]).includes(query.get("lang") ?? "") ? query.get("lang")! : "en";
+  const lang = resolveLang(LANGS);
   const strings = (lang === "en" ? en : (await import(`../../i18n/${lang}.json`)).default) as Strings;
   const nf = new Intl.NumberFormat(`${lang}-u-nu-latn`);
   const num = (n: number) => nf.format(n);

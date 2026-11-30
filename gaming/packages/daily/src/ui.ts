@@ -3,11 +3,12 @@
 // no download beyond the page and its pack, so it plays on any device with a current browser.
 import { LANGS, RTL, type Lang } from "./pack";
 import { isDate } from "./seed";
+import { museumBase, resolveLang } from "../../platform/src/host";
 import { walkthroughLink } from "../../platform/src/walkthrough";
 import { emblemImage, titleFont, useEmblem } from "../../platform/src/emblem";
 
 export const query = new URLSearchParams(location.search);
-export const lang: Lang = (LANGS as readonly string[]).includes(query.get("lang") ?? "") ? (query.get("lang") as Lang) : "en";
+export const lang: Lang = resolveLang(LANGS) as Lang;
 /** Today in UTC: every player in the world gets the same puzzle on the same day. `?date=` is for testing only. */
 export const today = (): string => (isDate(query.get("date")) ? query.get("date")! : new Date().toISOString().slice(0, 10));
 const NUM_LOCALE: Record<Lang, string> = { ar: "ar-EG-u-nu-latn", en: "en-GB", ur: "ur-PK-u-nu-latn", fr: "fr-FR", es: "es-ES", tr: "tr-TR", id: "id-ID" };
@@ -85,7 +86,7 @@ export function shell(o: { s: Strings; title: string; howto: string[]; prototype
     location.search = query.toString();
   });
   const header = el("header", { class: "top" },
-    el("a", { class: "back", href: `https://islam.museum/${lang}/games/` }, el("span", { "aria-hidden": "true" }, RTL.includes(lang) ? "→ " : "← "), s.back),
+    el("a", { class: "back", href: `${museumBase()}/${lang}/games/` }, el("span", { "aria-hidden": "true" }, RTL.includes(lang) ? "→ " : "← "), s.back),
     select,
   );
   const help = el("details", { class: "howto" }, el("summary", {}, s.howto), el("ul", {}, ...o.howto.map((h) => el("li", {}, h))), el("p", { class: "small" }, s.free));

@@ -5,7 +5,7 @@
 // The two rule files are bundled at deploy time (scripts/bundle-rules.mjs writes
 // src/rules.generated.js): static assets consume _redirects and _headers themselves
 // and do not serve them, so they cannot be fetched through env.ASSETS.
-import { resolve, notFoundKey, parseRedirects, parseDynamicRedirects, matchDynamicRedirect, parseHeaders, headersFor, HTML_CACHE_CONTROL, redirectTo, redirectLocation, aliasTarget, parseHostRewrites, rewriteHost, robotsDisallowed, ROBOTS_DISALLOW_TEXT, ROBOTS_NOINDEX_TAG } from "./route.js";
+import { resolve, notFoundKey, parseRedirects, parseDynamicRedirects, matchDynamicRedirect, parseHeaders, headersFor, HTML_CACHE_CONTROL, redirectTo, redirectLocation, aliasTarget, parseHostRewrites, rewriteHost, rewriteBodyHosts, robotsDisallowed, ROBOTS_DISALLOW_TEXT, ROBOTS_NOINDEX_TAG } from "./route.js";
 import { redirectsText, headersText, aliasesText } from "./rules.generated.js";
 
 const rules = {
@@ -60,8 +60,28 @@ export default {
     if (request.method !== "GET" && request.method !== "HEAD") return env.ASSETS.fetch(request);
     const url = new URL(request.url);
     const { hostRewrites, noindex } = settingsFor(env);
-    const respond = (response) => {
-      const out = withHeaders(response, rules.headers, url.pathname);
+    const respond = async (response) => {
+      let out = withHeaders(response, rules.headers, url.pathname);
+      // An environment with host rewrites (UAT) also rewrites them inside HTML bodies and the
+      // Content-Security-Policy: the build names production hosts (the games page names
+      // games.islam.museum for its Play links, emblems and title fonts, and _headers allows
+      // that host only), and UAT must serve its own. Production configures no rewrites, so its
+      // responses pass through untouched. A rewritten body drops the source's etag: the bytes
+      // are no longer the object the etag was minted for.
+      if (hostRewrites.size) {
+        const headers = new Headers(out.headers);
+        const csp = headers.get("content-security-policy");
+        if (csp) headers.set("content-security-policy", rewriteBodyHosts(csp, hostRewrites));
+        const type = headers.get("content-type") ?? "";
+        if (request.method === "GET" && out.status === 200 && type.startsWith("text/html") && out.body) {
+          const text = rewriteBodyHosts(await out.text(), hostRewrites);
+          headers.delete("etag");
+          headers.delete("content-length");
+          out = new Response(text, { status: out.status, statusText: out.statusText, headers });
+        } else if (csp) {
+          out = new Response(out.body, { status: out.status, statusText: out.statusText, headers });
+        }
+      }
       if (!noindex) return out;
       const headers = new Headers(out.headers);
       headers.set("x-robots-tag", ROBOTS_NOINDEX_TAG);
