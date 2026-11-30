@@ -1,5 +1,6 @@
 id: person/naielah-ackbarali
 class: person
+tags: [tanmiya-browser, tanmiya-trainers]
 label: { ar: "نائلة أكبارالي", en: "Naielah Ackbarali", ur: "نائلہ اکبارالی", es: "Naielah Ackbarali", fr: "Naielah Ackbarali" }
 names:
   - { value: "Naielah Ackbarali", kind: full }
@@ -18,16 +19,16 @@ wings: [people, living]
 regions: [americas-oceania, andalus-europe]
 born: { edtf: "1980~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Contemporary Islamic author/educator" }
 relations:
-  - { type: born_in, target: place/trinidad-and-tobago, sources: [source/muslimacoaching-about, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling] }
-  - { type: lived_in, target: place/florida, sources: [source/muslimacoaching-about, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling] }
-  - { type: lived_in, target: place/syria, sources: [source/muslimacoaching-about, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling] }
-  - { type: lived_in, target: place/jordan, sources: [source/muslimacoaching-about, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling] }
+  - { type: born_in, target: place/trinidad-and-tobago, sources: [source/muslimacoaching-about, source/muslimacoaching-naielah, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling] }
+  - { type: lived_in, target: place/florida, sources: [source/muslimacoaching-about, source/muslimacoaching-naielah, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling] }
+  - { type: lived_in, target: place/syria, sources: [source/muslimacoaching-about, source/muslimacoaching-naielah, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling] }
+  - { type: lived_in, target: place/jordan, sources: [source/muslimacoaching-about, source/muslimacoaching-naielah, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling] }
 faith:
   - value: unknown
     basis: unknown
     note: "No consulted source names a madhhab or sect affiliation for her personally. Her own About page states that Muslima Coaching does not endorse any specific scholar or spiritual path (tariqa). IslamQA, which republishes her fiqh answers under its Hanafi section, says she studied Hanafi fiqh in Syria and in Jordan with Faraz Rabbani, and her menstruation guides present Hanafi rulings; studying and teaching a school's fiqh is not a personal affiliation attestation, so no school is recorded."
     sources: [source/muslimacoaching-about, source/islamqa-naielah-ackbarali]
-sources: [source/muslimacoaching-about, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling]
+sources: [source/muslimacoaching-about, source/muslimacoaching-naielah, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling]
 provenance:
   layer: own-research
   source: "Channel-batch row 321 ('Muslima Coaching') resolved under the no-skip rule to the platform's FOUNDER, Naielah Ackbarali. Chain: the platform's own About page styles her 'Founder & CEO' of Muslima Coaching; IslamQA's contributor note independently states that Muslimacoaching.com 'was founded by Ustadha Naielah Ackbarali'; and Inspired Muslim Women, of which Muslima Coaching became a division in 2022, states she founded the service in 2015. The record is built under her real name, not the platform title. Existence checks: name-fragment sweeps over data/person/ and data/source/ found no prior record; the Wikidata API returned 403 in this session, so the QID sweep ran via web search and no Wikipedia article or Wikidata item was found for her — no external_ids are recorded. No source publishes a birth date, so no born block is written. All sources checked 26 October 2026."
@@ -39,4 +40,4 @@ occupations:
     kind: secondary
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
-    sources: [source/muslimacoaching-about, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling]
+    sources: [source/muslimacoaching-about, source/muslimacoaching-naielah, source/islamqa-naielah-ackbarali, source/inspiredmuslimwomen-counseling]

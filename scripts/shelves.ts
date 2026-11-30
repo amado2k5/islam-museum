@@ -874,8 +874,20 @@ const maadinRule = (n: Node): string | null => {
 maadin.pick = specPick(maadin, (n) => maadinRule(n) !== null);
 maadin.sectionOf = (n) => maadinRule(n) ?? tagSection(maadin, n);
 
+/* ————— التنمية — Human Development: neuro-linguistic programming in the Arab & Muslim world —————
+   Tag-driven only (docs/plan/97-human-development-browser.md): every record the tanmiya lane lands
+   carries `tanmiya-browser` plus one `tanmiya-<section>` tag; nothing joins by rule. */
+const tanmiya: ShelfSpec = {
+  slug: "tanmiya",
+  tag: "tanmiya-browser",
+  sections: ["method", "founders", "trainers", "critics", "roots", "works", "institutions", "curated"],
+  pick: () => false,
+  sectionOf: () => "curated",
+};
+tanmiya.pick = specPick(tanmiya, () => false);
+
 export const SHELVES: Record<string, ShelfSpec> = {
-  imara, collection, tasawwuf, kalam, nisa, uhud, maahid, mawt, ulum, funun, aayad, himam, zakat, itq, hukm, atfal, masakin, muamalat, dukhul, maadin,
+  imara, collection, tasawwuf, kalam, nisa, uhud, maahid, mawt, ulum, funun, aayad, himam, zakat, itq, hukm, atfal, masakin, muamalat, dukhul, maadin, tanmiya,
 };
 
 export const SHELF_SLUGS = Object.keys(SHELVES);

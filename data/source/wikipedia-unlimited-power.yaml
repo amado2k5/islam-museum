@@ -1,0 +1,27 @@
+id: source/wikipedia-unlimited-power
+class: source
+kind: reference_data
+type: web
+title: "Unlimited Power"
+label: { en: "Unlimited Power — English Wikipedia", ar: "Unlimited Power — ويكيبيديا الإنجليزية" }
+summary:
+  ar: "مقالة ويكيبيديا الإنجليزية عن كتاب Unlimited Power لتوني روبنز، مراجعة 18 مايو 2025: بياناته ومحتواه ودوره في نشر تقنيات البرمجة اللغوية العصبية."
+  en: "English Wikipedia article on Tony Robbins' Unlimited Power, revision of 18 May 2025: bibliographic data, contents and its role in spreading NLP techniques."
+  ur: "Tony Robbins کی Unlimited Power پر انگریزی ویکیپیڈیا کا مضمون، 18 مئی 2025 کی نظرثانی: کتابیاتی تفصیلات، مواد اور NLP کی تکنیکوں کے پھیلاؤ میں کردار۔"
+  es: "Artículo de la Wikipedia en inglés sobre Unlimited Power de Tony Robbins, revisión del 18 de mayo de 2025: datos bibliográficos, contenido y su papel en la difusión de las técnicas de la PNL."
+  fr: "Article de Wikipédia en anglais sur Unlimited Power de Tony Robbins, révision du 18 mai 2025 : données bibliographiques, contenu et son rôle dans la diffusion des techniques de la PNL."
+  tr: "Tony Robbins'in Unlimited Power kitabı hakkında İngilizce Wikipedia makalesi, 18 Mayıs 2025 incelemesi: bibliyografik veriler, içerik ve NLP tekniklerinin yayılmasındaki rolü."
+  id: "Artikel Wikipedia bahasa Inggris tentang Unlimited Power karya Tony Robbins, ulasan 18 Mei 2025: data bibliografis, isi, dan perannya dalam penyebaran teknik NLP."
+author: [{ family: "Wikipedia contributors", given: "" }]
+publisher: "Wikipedia (English), revision of 18 May 2025"
+URL: "https://en.wikipedia.org/wiki/Unlimited_Power"
+language: en
+reliability_note: "Pointer for entity facts only (AGENTS.md, Wikipedia rule): used for the book's publication and content facts as the dossier cites it; revision timestamp read from the Wikipedia API on 24 November 2026."
+open_access: true
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profiles and comparison table (dossier lines 2180-2587)"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p11
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

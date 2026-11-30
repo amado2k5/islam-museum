@@ -1,0 +1,35 @@
+id: person/virginia-satir
+class: person
+tags: [tanmiya-browser, tanmiya-roots]
+label:
+  ar: "فرجينيا ساتير"
+  en: "Virginia Satir"
+  ur: "ورجینیا سیٹیر"
+  es: "Virginia Satir"
+  fr: "Virginia Satir"
+  tr: "Virginia Satir"
+  id: "Virginia Satir"
+names:
+  - { value: "Virginia Pagenkopf", kind: alternate }
+  - { value: "Virginia Satir", kind: full }
+gender: female
+born: { edtf: "1916-06-26", calendar: gregorian, precision: day }
+died: { edtf: "1988-09-10", calendar: gregorian, precision: day }
+roles: [scholar, writer]
+regions: [americas-oceania, arab-world]
+summary:
+  ar: "أخصائية اجتماعية إكلينيكية وأم العلاج الأسري؛ واحدة من ثلاثة معالجين نمذجهم باندلر وغراينر لصناعة البرمجة اللغوية العصبية، فبُني نموذجها الوصفي Meta Model على أنماطها اللغوية العفوية، وتُدرَّس أساليبها في العلاج الأسري والتواصل في الأدبيات العربية عن البرمجة اللغوية العصبية."
+  en: "Clinical social worker and 'mother of family therapy', one of the three therapists modeled by Bandler and Grinder to create NLP; her intuitive language patterns fed the Meta Model, and her conjoint family therapy and communication stances are taught in Arabic NLP literature as the pioneer of contemporary family therapy."
+  ur: "کلینیکل سوشل ورکر اور خاندانی علاج کی ماں؛ بینڈلر اور گرائنر نے NLP بنانے کے لیے جن تین معالجین کو نمونہ بنایا ان میں سے ایک، ان کے فطری لسانی نمونے Meta Model کی بنیاد بنے، اور عربی NLP ادب میں ان کی خاندانی علاج اور مواصلاتی اسلوب ہم عصر خاندانی علاج کی بانی کے طور پر پڑھائے جاتے ہیں۔"
+  es: "Trabajadora social clínica y 'madre de la terapia familiar', una de las tres terapeutas modeladas por Bandler y Grinder para crear la PNL; sus patrones lingüísticos intuitivos alimentaron el Modelo Meta, y su terapia familiar conjunta y posturas de comunicación se enseñan en la literatura árabe de PNL como pionera de la terapia familiar contemporánea."
+  fr: "Travailleuse sociale clinicienne et 'mère de la thérapie familiale', l'une des trois thérapeutes modélisées par Bandler et Grinder pour créer la PNL ; ses schémas langagiers intuitifs ont nourri le Modèle Meta, et sa thérapie familiale conjointe et ses postures de communication sont enseignées dans la littérature arabe de la PNL comme pionnière de la thérapie familiale contemporaine."
+  tr: "Klinik sosyal hizmet uzmanı ve 'aile terapisi annesi', NLP'yi yaratmak için Bandler ve Grinder'ın model aldığı üç terapistten biri; sezgisel dil kalıpları Meta Model'i besledi ve ortak aile terapisi ile iletişim duruşları Arap NLP literatüründe çağdaş aile terapisi öncüsü olarak öğretiliyor."
+  id: "Pekerja sosial klinis dan 'ibu terapi keluarga', salah satu dari tiga terapis yang dimodelkan Bandler dan Grinder untuk menciptakan NLP; pola bahasanya yang intuitif membentuk Meta Model, dan terapi keluarga bersama serta sikap komunikasinya diajarkan dalam literatur NLP berbahasa Arab sebagai pelopor terapi keluarga kontemporer."
+sources: [source/wikipedia-virginia-satir, source/goodtherapy-satir]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profile #10"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

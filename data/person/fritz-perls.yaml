@@ -1,0 +1,35 @@
+id: person/fritz-perls
+class: person
+tags: [tanmiya-browser, tanmiya-roots]
+label:
+  ar: "فريتز بيرلز"
+  en: "Fritz Perls"
+  ur: "فریٹز پرلز"
+  es: "Fritz Perls"
+  fr: "Fritz Perls"
+  tr: "Fritz Perls"
+  id: "Fritz Perls"
+names:
+  - { value: "Friedrich Salomon Perls", kind: full }
+  - { value: "Fritz Perls", kind: laqab }
+gender: male
+born: { edtf: "1893-07-08", calendar: gregorian, precision: day }
+died: { edtf: "1970-03-14", calendar: gregorian, precision: day }
+roles: [physician, scholar]
+regions: [andalus-europe, americas-oceania, arab-world]
+summary:
+  ar: "طبيب نفسي ومحلل نفسي ومشارك في تأسيس العلاج الجشتالتي؛ كان أول معالج نمذجه ريتشارد باندلر عند نشأة البرمجة اللغوية العصبية، فدخلت أساليبه في اللحظة الحاضرة والكراسي الفارغة وتنهيدة الجشتالت إلى مناهج NLP العربية، كما يذكرها الأدب العربي عن الجشتالت والبرمجة اللغوية العصبية."
+  en: "Psychiatrist, psychoanalyst and co-founder of Gestalt therapy; he was the very first therapist whose sessions Richard Bandler modeled at the birth of NLP, and his here-and-now focus, Empty Chair technique and somatic awareness entered NLP and are cited in Arabic NLP literature as the inventor of Gestalt therapy."
+  ur: "ماہر نفسیات، ماہر تحلیلِ نفسیات اور گشتالت علاج کے شریک بانی؛ وہ پہلا معالج تھا جس کے سیشنز رچرڈ بینڈلر نے NLP کے جنم پر نمونہ بنائے، اور اس کے حاضر لمحے پر توجہ، خالی کرسی کی تکنیک اور جسمانی شعور NLP میں داخل ہوئے؛ عربی NLP ادب اسے گشتالت علاج کا بانی کہتا ہے۔"
+  es: "Psiquiatra, psicoanalista y cofundador de la terapia Gestalt; fue el primer terapeuta cuyas sesiones modeló Richard Bandler en el nacimiento de la PNL, y su enfoque del aquí y ahora, la técnica de la silla vacía y la conciencia somática entraron en la PNL y son citados en la literatura árabe de PNL como el inventor de la terapia Gestalt."
+  fr: "Psychiatre, psychanalyste et cofondateur de la thérapie Gestalt ; il fut le tout premier thérapeute dont Richard Bandler modélisa les séances à la naissance de la PNL, et son attention au moment présent, sa technique de la chaise vide et sa conscience somatique entrèrent dans la PNL et sont citées dans la littérature arabe de la PNL comme l'inventeur de la Gestalt-thérapie."
+  tr: "Psikiyatrist, psikanalist ve Gestalt terapisinin ortak kurucusu; NLP'nin doğumunda Richard Bandler'ın model aldığı ilk terapist oydu ve şimdi ve burada odağı, Boş Sandalye tekniği ile bedensel farkındalığı NLP'ye girdi; Arap NLP literatürü onu Gestalt terapinin mucidi olarak anar."
+  id: "Psikiater, psikoanalis dan salah satu pendiri terapi Gestalt; ia adalah terapis pertama yang sesi-sesinya dimodelkan Richard Bandler saat kelahiran NLP, dan fokus saat-ini, teknik Kursi Kosong serta kesadaran somatiknya masuk ke NLP serta disebut dalam literatur NLP berbahasa Arab sebagai pencipta terapi Gestalt."
+sources: [source/wikipedia-fritz-perls, source/iempower-arabic-nlp-course]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profile #11"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }

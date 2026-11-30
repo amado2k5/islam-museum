@@ -1,0 +1,34 @@
+id: person/milton-erickson
+class: person
+tags: [tanmiya-browser, tanmiya-roots]
+label:
+  ar: "ميلتون إريكسون"
+  en: "Milton Erickson"
+  ur: "ملٹن ایریکسن"
+  es: "Milton Erickson"
+  fr: "Milton Erickson"
+  tr: "Milton Erickson"
+  id: "Milton Erickson"
+names:
+  - { value: "Milton Hyland Erickson", kind: full }
+gender: male
+born: { edtf: "1901-12-05", calendar: gregorian, precision: day }
+died: { edtf: "1980-03-25", calendar: gregorian, precision: day }
+roles: [physician, scholar]
+regions: [americas-oceania, arab-world]
+summary:
+  ar: "طبيب نفسي ومؤسس التنويم العلاجي الحديث؛ بعد إصابته بالشلل في شبابه طوّر أسلوباً غير مباشر قائماً على التلميح العلاجي واستثمار أعراض المراجع نفسه، وكان أحد ثلاثة معالجين نمذجهم باندلر وغراينر عند نشأة البرمجة اللغوية العصبية وأحد أركان نموذجها ميلتون."
+  en: "Psychiatrist and founder of modern medical hypnosis; after surviving polio in his youth he developed a permissive, indirect style of therapeutic suggestion and utilization of the client's own symptoms, and he was one of the three master therapists modeled by Bandler and Grinder at the birth of NLP and the source of its Milton Model."
+  ur: "ماہر نفسیات اور جدید طبی تنویم کے بانی؛ جوانی میں پولیو کے بعد اس نے بالواسطہ علاج اور مراجع کی علامات کے استعمال پر مبنی انداز تیار کیا، اور NLP کے جنم پر بینڈلر اور گرائنر نے اسے تین عظیم معالجین میں سے ایک کے طور پر نمونہ بنایا؛ NLP کا Milton Model اسی سے نکلا۔"
+  es: "Psiquiatra y fundador de la hipnosis médica moderna; tras sobrevivir a la polio en su juventud desarrolló un estilo permisivo e indirecto de sugestión terapéutica y utilización de los síntomas del propio cliente, y fue uno de los tres terapeutas maestros modelados por Bandler y Grinder en el nacimiento de la PNL y el origen de su Modelo Milton."
+  fr: "Psychiatre et fondateur de l'hypnose médicale moderne ; après avoir survécu à la polio dans sa jeunesse, il a développé un style permissif et indirect de suggestion thérapeutique et d'utilisation des symptômes du client, et il fut l'un des trois thérapeutes maîtres modélisés par Bandler et Grinder à la naissance de la PNL et l'origine de son Modèle Milton."
+  tr: "Psikiyatrist ve modern tıbbi hipnozun kurucusu; gençliğinde polio geçirdikten sonra izin verici, dolaylı bir terapötik öneri ve müşterinin kendi belirtilerinden yararlanma tarzı geliştirdi; NLP'nin doğumunda Bandler ve Grinder'ın model aldığı üç ustadan biri oldu ve Milton Model'in kaynağı oldu."
+  id: "Psikiater dan pendiri hipnosis medis modern; setelah selamat dari polio di masa mudanya ia mengembangkan gaya sugesti terapeutik permisif dan tidak langsung yang memanfaatkan gejala klien sendiri, dan ia menjadi salah satu dari tiga terapis master yang dimodelkan Bandler dan Grinder saat kelahiran NLP serta sumber Milton Model-nya."
+sources: [source/wikipedia-milton-erickson, source/gettherapybirmingham-erickson]
+provenance:
+  layer: own-research
+  source: "arab_muslim_nlp_dossier.md roots profile #9"
+  generated_by: "Devin (SWE-2 subagent)"
+  model: SWE-2
+  run: tanmiya-p10
+status: { review: draft, generated_by: "Devin (SWE-2 subagent)" }
