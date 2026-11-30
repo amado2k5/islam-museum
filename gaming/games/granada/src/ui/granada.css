@@ -67,6 +67,8 @@ h3 { font-size: 0.9rem; color: var(--ink-soft); margin-block-start: 10px; }
 .mapbox { padding: 12px; min-inline-size: 0; display: grid; gap: 8px; align-content: start; }
 .viewbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .viewbar button { padding: 4px 12px; min-block-size: 34px; }
+.campad { display: inline-flex; gap: 2px; direction: ltr; }
+.viewbar .campad button.cam { padding: 2px 0; min-inline-size: 34px; font-size: 1.05rem; line-height: 1; }
 .viewhint { font-size: 0.8rem; color: var(--ink-soft); }
 .scenebox { position: relative; }
 /* The land keeps its directions in every language. */
