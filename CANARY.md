@@ -18,6 +18,7 @@ open a new block on top with the new version and today's date.
 - The site build no longer stops at the Human Development (Tanmiya) browser: its page now names its shelf inside `getStaticPaths`, as every other shelf page does, so Astro can build its pages.
 
 ### Changed
+- **Hudhud's people talk more calmly.** A speaking figure, adult or child, used to swap its two talking pictures five times a second, so the hands jumped. Now a line opens with a gesture and the figure then rests and gestures in turn, each pose held one to one and a half seconds, fading from one pose into the next; two speakers are never in step. Players who ask for less motion still see a still figure.
 - **The Golden Age is fairer to more ways of playing.** Chapter 1's welfare goal is now 60 (it was 62), so a steward who builds canals or schools first can win as well as one who trades or balances: the simulation lab now finds four viable strategies in every chapter and no cheap way to win. A full treasury also sends half (was a fifth) of what it holds above 200 coins to the capital, so a trading city no longer piles up coins it cannot use.
 - The Golden Age's state page now records the lab as it stands on 30 November 2026: chapter 3's merchant wins about half its campaigns, not all of them, and money no longer piles up in chapter 2. The older findings are kept, marked as history.
 
