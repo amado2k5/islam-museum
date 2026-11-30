@@ -280,6 +280,9 @@ export class ValleyRenderer {
   /** Warm points of light: windows in the village, candles in the mosque, a lantern on each cart. */
   private glows!: THREE.InstancedMesh;
   private lanterns!: THREE.InstancedMesh;
+  /** The lantern bodies the glow hangs in: a small cage on a hook at each cart's front, lit or not. */
+  private cartLanterns!: THREE.InstancedMesh;
+  private cartLanternCaps!: THREE.InstancedMesh;
   private glowMat!: THREE.MeshBasicMaterial;
   private lamps!: THREE.InstancedMesh;
   private lampMat!: THREE.MeshBasicMaterial;
@@ -1074,6 +1077,18 @@ export class ValleyRenderer {
     this.lanterns.frustumCulled = false;
     scene.add(this.lanterns);
     this.disposables.push(lanternGeo, this.lanternMat);
+    // The lantern's body: an iron cage with a cap, hung at the cart's front where the glow sits by night.
+    const cageGeo = new THREE.CylinderGeometry(0.2, 0.24, 0.34, 6, 1, true);
+    const cageMat = new THREE.MeshStandardMaterial({ color: 0x2c2118, roughness: 0.55, metalness: 0.6, side: THREE.DoubleSide });
+    const capGeo = new THREE.ConeGeometry(0.26, 0.14, 6);
+    const capMat = new THREE.MeshStandardMaterial({ color: 0x3a2c1c, roughness: 0.7, metalness: 0.3 });
+    const cage = new THREE.InstancedMesh(cageGeo, cageMat, CARTS);
+    const cap = new THREE.InstancedMesh(capGeo, capMat, CARTS);
+    cage.frustumCulled = cap.frustumCulled = false;
+    scene.add(cage, cap);
+    this.cartLanterns = cage;
+    this.cartLanternCaps = cap;
+    this.disposables.push(cageGeo, cageMat, capGeo, capMat);
 
     // ---- After the picture is drawn: corners darkened where things meet (High), and a little glow (Medium and High) ----
     if (preset.occlusion || preset.glow) {
@@ -2617,15 +2632,25 @@ export class ValleyRenderer {
       const swing = still ? 0 : 0.32 * Math.sin(timeSeconds * 3.2 + i);
       OX_LEGS.forEach((j, k) => limbMatrix(ox, (i * 4 + k) * 16, carts, i * 16, j[0], j[1], j[2], k === 0 || k === 3 ? swing : -swing));
     }
-    // A lantern hangs at the front of each cart; it is lit at night.
-    if (this.lanterns.visible) {
+    // A lantern hangs at the front of each cart; its glow is lit at night.
+    {
       const lan = this.lanterns.instanceMatrix.array as Float32Array;
+      const cage = this.cartLanterns.instanceMatrix.array as Float32Array;
+      const cap = this.cartLanternCaps.instanceMatrix.array as Float32Array;
+      const one = new THREE.Matrix4();
       for (let i = 0; i < CARTS; i++) {
         const o = i * 16;
         const fx = carts[o + 8]!, fz = carts[o + 10]!;
-        instanceMatrix(lan, o, carts[o + 12]! + fx * 2.2, carts[o + 13]! + 2.3, carts[o + 14]! + fz * 2.2, 0, 1, 1, 1);
+        const lx = carts[o + 12]! + fx * 2.2, lz = carts[o + 14]! + fz * 2.2, ly = carts[o + 13]! + 2.05;
+        one.compose(new THREE.Vector3(lx, ly, lz), new THREE.Quaternion(), new THREE.Vector3(1, 1, 1));
+        one.toArray(cage, o);
+        one.compose(new THREE.Vector3(lx, ly + 0.24, lz), new THREE.Quaternion(), new THREE.Vector3(1, 1, 1));
+        one.toArray(cap, o);
+        if (this.lanterns.visible) instanceMatrix(lan, o, lx, carts[o + 13]! + 2.3, lz, 0, 1, 1, 1);
       }
-      this.lanterns.instanceMatrix.needsUpdate = true;
+      this.cartLanterns.instanceMatrix.needsUpdate = true;
+      this.cartLanternCaps.instanceMatrix.needsUpdate = true;
+      if (this.lanterns.visible) this.lanterns.instanceMatrix.needsUpdate = true;
     }
     (this.oxen.instanceMatrix.array as Float32Array).set(carts);
     this.carts.instanceMatrix.needsUpdate = true;
@@ -2765,6 +2790,12 @@ export class ValleyRenderer {
     // The merchant at the market's edge, the elder sitting by the mosque's court.
     places.push({ id: "role-merchant", anim: "sell", x: MARKET[0] - 4, z: MARKET[1] + 2, yaw: 0.9 });
     places.push({ id: "role-elder-man", anim: "sit", x: MOSQUE[0] + 11, z: MOSQUE[1] - 9, yaw: -0.8 });
+    // The palace's nobles in the forecourt before the hill palace, when it stands: the man in
+    // his turban and gold-bordered robe, the woman in her veil and dark gown, facing the gate.
+    if (this.models.includes("granada/palace")) {
+      places.push({ id: "role-nobleman", anim: "sway", x: 876, z: -163, yaw: 1.35 });
+      places.push({ id: "role-noblewoman", anim: "sway", x: 879, z: -166, yaw: 1.2 });
+    }
     // The children with their hoop in the street below the mosque.
     places.push({ id: "role-child-boy", anim: "play", x: VILLAGE[0] - 16, z: VILLAGE[1] + 4, yaw: 0.6 });
     places.push({ id: "role-child-girl", anim: "play", x: VILLAGE[0] - 12, z: VILLAGE[1] + 9, yaw: -0.4 });
