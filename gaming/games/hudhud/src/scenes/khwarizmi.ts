@@ -133,6 +133,7 @@ export class KhwarizmiScene extends RoomScene<KhwarizmiSceneHost> {
     const sArm = this.put(sageBox, "khwarizmi-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "khwarizmi-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("khwarizmi", sageBox);
     urls.khwarizmi = portrait(1, { back: ka.body, head: ka.head }, "#2f8f5b").canvas.toDataURL("image/png");
 
     // The child who carries the box, an invented person, by the plinth.

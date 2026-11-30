@@ -132,6 +132,7 @@ export class JazariScene extends RoomScene<JazariSceneHost> {
     const sArm = this.put(sageBox, "jazari-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "jazari-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("jazari", sageBox);
     urls.jazari = portrait(1, { back: ja.body, head: ja.head }, "#f2b94b").canvas.toDataURL("image/png");
 
     // The apprentice, an invented person, by the workbench.

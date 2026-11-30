@@ -327,3 +327,6 @@ button.journey-btn:hover, button.door-go:hover { background: #ffd070; }
 .journey-sky.still { animation: none; }
 @keyframes hh-sky-out { from { opacity: 1; } to { opacity: 0; } }
 
+
+/* The three painted explorers on the first screen: each by its own painted face. */
+.choose .explorer-face { display: block; inline-size: 96px; block-size: 96px; border-radius: 50%; object-fit: cover; background: rgba(255, 255, 255, 0.06); margin-inline: auto; }

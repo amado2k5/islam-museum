@@ -147,6 +147,7 @@ export class BattutaScene extends RoomScene<BattutaSceneHost> {
     const sArm = this.put(sageBox, "ibn-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "ibn-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("ibn", sageBox);
     urls.ibn = portrait(1, { back: ia.body, head: ia.head }, "#9a7048").canvas.toDataURL("image/png");
 
     // The child with the camel, an invented person, beside the camel's arch.

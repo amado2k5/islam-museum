@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.0.0 — 2026-11-28
 ### Changed
+- **Hudhud: the painted cast in every room.** The explorer you choose (three painted storykeepers, now taller than the hoopoe), the cat and all ten scholars (Ibn al-Haytham, al-Jazari, al-Tusi, al-Khwarizmi, al-Kindi, al-Idrisi, al-Razi, Karima al-Marwaziyya, al-Jahiz, Ibn Battuta) now appear as the new storybook paintings, talking with their own mouth frames and shown by their painted portraits. Settings lets you change the explorer. The scholars are dramatised imaginings, never likenesses.
 - **Granada draws compatible static town surfaces together within each distance cell.** Geometry, per-house tints, shadows and distance switching are retained; transparent surfaces and building lots remain independent. The performance baseline stays unchanged.
 - **Granada checks now verify real renderer measurements and loaded UI art.** The gap tracker opens conditional market panels and records visibility; the performance guard requires every preset/size pair, compares the latest report, and reports changes over 15% without altering the baseline.
 - **The nine-game fit report now records every tested screen and menu.** A repeat run covered 72 window/full-screen cases at four desktop sizes plus 36 menu snapshots, with no clipped controls or text detected.

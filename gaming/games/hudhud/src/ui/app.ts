@@ -59,6 +59,7 @@ import { coupleQuest, type CoupleQuest } from "./couple";
 import { COFFEE_QUEST, COFFEE_SUBJECT, coffeeDef } from "../content/coffee";
 import { coffeeQuest, type CoffeeQuest } from "./coffee";
 import { walkthroughLink } from "@im/platform/walkthrough";
+import { CAST_READY, EXPLORERS, castFrameUrl } from "../art/painted";
 import { CHANNELS_QUEST, CHANNELS_SUBJECT, channelsGrid } from "../content/channels";
 import { restoreChannels } from "../sim/channels";
 import { channelsQuest, type ChannelsQuest } from "./channels";
@@ -161,6 +162,8 @@ async function main(): Promise<void> {
     applyLook();
   };
   type Look = ReturnType<typeof slot>["keeper"];
+  /** The three painted explorers are offered where all three have come; otherwise the drawn girl and boy. */
+  const painted3 = EXPLORERS.every((x) => CAST_READY.has(x.id)) && PAINTED_ON;
   const setKeeper = (patch: Partial<Look>) => {
     save = { ...save, slots: save.slots.map((x, i) => (i === save.slot && x ? { ...x, keeper: { ...x.keeper, ...patch } } : x)) };
     keep();
@@ -704,10 +707,14 @@ async function main(): Promise<void> {
       field(t("set_text"), range(1, 1.6, 0.1, s.textScale, (v) => change({ textScale: v }))),
       field(t("set_speed"), select([[0, t("speed_instant")], [24, t("speed_slow")], [40, t("q_medium")], [80, t("speed_fast")]], s.textSpeed, (v) => change({ textSpeed: Number(v) }))),
       el("h3", { textContent: t("set_keeper") }),
-      field(t("keeper_kind"), select<number>([[1, t("keeper_girl")], [0, t("keeper_boy")]], k.kind, (v) => keeper({ kind: Number(v) }))),
-      field(t("keeper_skin"), pick(SKINS.length, k.skin, (v) => keeper({ skin: v }))),
-      field(t("keeper_outfit"), pick(OUTFITS.length, k.outfit, (v) => keeper({ outfit: v }))),
-      field(t("keeper_hair"), pick(HAIRS, k.hair, (v) => keeper({ hair: v }))),
+      ...(painted3
+        ? [field(t("cover_choose"), select<number>(EXPLORERS.map((x, i) => [x.outfit, t((["explorer_a", "explorer_b", "explorer_c"] as const)[i]!)] as [number, string]), ((k.outfit % 3) + 3) % 3, (v) => keeper({ outfit: Number(v), kind: EXPLORERS[Number(v)]!.kind })))]
+        : [
+            field(t("keeper_kind"), select<number>([[1, t("keeper_girl")], [0, t("keeper_boy")]], k.kind, (v) => keeper({ kind: Number(v) }))),
+            field(t("keeper_skin"), pick(SKINS.length, k.skin, (v) => keeper({ skin: v }))),
+            field(t("keeper_outfit"), pick(OUTFITS.length, k.outfit, (v) => keeper({ outfit: v }))),
+            field(t("keeper_hair"), pick(HAIRS, k.hair, (v) => keeper({ hair: v }))),
+          ]),
       el("h3", { textContent: t("set_sound") }),
       field(t("set_ambience"), vol("ambience")),
       field(t("set_voices"), vol("voices")),
@@ -1581,12 +1588,23 @@ async function main(): Promise<void> {
     if (pageRun) return { lit: false, where: null, bird: null, scene: "page" };
     return null;
   };
-  // The player chooses who they are: a girl or a boy, a young explorer of the museum.
+  // The player chooses who they are: one of the three painted explorers (founder's painted cast, 29 November 2026),
+  // each shown by its own painted face. Where the painted cast has not come, a girl or a boy drawn by code, as before.
   const choose = el("fieldset", { class: "choose" }, el("legend", { textContent: t("cover_choose") }));
   const explorerButtons: HTMLButtonElement[] = [];
+  const castFaces: Record<string, string> = {};
   const drawChoices = () => {
     const now = slot().keeper;
     explorerButtons.forEach((b, i) => {
+      if (painted3) {
+        const x = EXPLORERS[i]!;
+        const on = ((now.outfit % 3) + 3) % 3 === x.outfit;
+        b.setAttribute("aria-pressed", String(on));
+        const face = castFaces[x.id];
+        const pic = face ? el("img", { src: face, alt: "", width: 96, height: 96, className: "explorer-face" }) : el("span", { className: "explorer-face" });
+        b.replaceChildren(pic, el("span", { textContent: t((["explorer_a", "explorer_b", "explorer_c"] as const)[i]!) }));
+        return;
+      }
       const kind = i === 0 ? 1 : 0;
       b.setAttribute("aria-pressed", String(now.kind === kind));
       // Each face is drawn by the same code as the figure in the scene, in the look that would be played.
@@ -1595,10 +1613,24 @@ async function main(): Promise<void> {
       b.replaceChildren(portrait(1, { back: art.body, head: art.head }, now.kind === kind ? "#f2b94b" : "#3fa39b").canvas, el("span", { textContent: t(kind === 1 ? "keeper_girl" : "keeper_boy") }));
     });
   };
-  for (const kind of [1, 0]) {
-    const b = el("button", { type: "button", onclick: () => setKeeper({ kind, hair: kind === 1 ? 3 : 0 }) });
-    explorerButtons.push(b);
-    choose.append(b);
+  if (painted3) {
+    for (const x of EXPLORERS) {
+      const b = el("button", { type: "button", onclick: () => setKeeper({ kind: x.kind, outfit: x.outfit }) });
+      explorerButtons.push(b);
+      choose.append(b);
+      void castFrameUrl(x.id, "bust-smiling").then((u) => {
+        if (u) {
+          castFaces[x.id] = u;
+          drawChoices();
+        }
+      });
+    }
+  } else {
+    for (const kind of [1, 0]) {
+      const b = el("button", { type: "button", onclick: () => setKeeper({ kind, hair: kind === 1 ? 3 : 0 }) });
+      explorerButtons.push(b);
+      choose.append(b);
+    }
   }
   const again = el("button", { type: "button", class: "quiet", textContent: t("pro_reread"), onclick: () => readOpening(true) });
   again.dataset.opening = "again";

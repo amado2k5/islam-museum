@@ -164,6 +164,7 @@ export class RaziScene extends RoomScene<RaziSceneHost> {
     const sArm = this.put(sageBox, "razi-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "razi-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("razi", sageBox);
     urls.razi = portrait(1, { back: ra.body, head: ra.head }, "#8a5a3a").canvas.toDataURL("image/png");
 
     // The child who helps, an invented person, by the far end.

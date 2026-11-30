@@ -139,6 +139,7 @@ export class KarimaScene extends RoomScene<KarimaSceneHost> {
     const sArm = this.put(sageBox, "karima-arm", 62, -236, 0.5, 0.05);
     const sHead = this.put(sageBox, "karima-head", 4, -292, 0.5, 0.58);
     this.sage = { box: sageBox, arm: sArm, head: sHead, blink: 3, point: 0 };
+    this.registerFigure("karima", sageBox);
     urls.karima = portrait(1, { back: ka.body, head: ka.head }, "#2f6f6a").canvas.toDataURL("image/png");
 
     // The boy who carries the copies, an invented person, by the far end.
