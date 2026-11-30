@@ -638,10 +638,11 @@ export interface KitPlacement {
  * Everything built in the valley. With `authoredTown` the houses are not made here: the places they stand are
  * returned in `kit`, for models made ahead of time. Everything else is the same either way, tree for tree.
  */
-export function buildScenery(seed: number, options: { authoredTown?: boolean; authoredHill?: boolean; authoredWorks?: boolean; authoredCulture?: boolean } = {}): Scenery {
+export function buildScenery(seed: number, options: { authoredTown?: boolean; authoredHill?: boolean; authoredWorks?: boolean; authoredCulture?: boolean; authoredPort?: boolean } = {}): Scenery {
   const authored = options.authoredTown === true;
   const authoredWorks = options.authoredWorks === true;
   const authoredCulture = options.authoredCulture === true;
+  const authoredPort = options.authoredPort === true;
   /** The hill's wall, towers, gate and palace, and the estate, are models too. */
   const authoredHill = options.authoredHill === true;
   const kit: KitPlacement[] = [];
@@ -842,6 +843,22 @@ export function buildScenery(seed: number, options: { authoredTown?: boolean; au
     culture("terraced-garden", 490, 170, -Math.PI / 2);
     for (const [fx, fz, fr] of [[185, 150, 11], [110, 225, 8], [218, 148, 7], [MARKET[0], MARKET[1] - 23, 8], [150, 200, 12], [140, 175, 9], [200, 240, 10], [165, 188, 4], [490, 170, 11]] as const)
       footprints.push({ x: fx, z: fz, r: fr });
+  }
+  // The port kit's river landing on the south bank by the bridge: the quay along the water's edge, one warehouse
+  // behind it with its loading door to the quay, and two fishing boats on the water. The merchant ship and the
+  // harbour crane stay in the kit, unplaced — the river is no sea for them (Devin, 30 November 2026).
+  if (authoredPort) {
+    const qx = 34;
+    // The quay's middle: its water edge reaches the shore, its back stands on the bank. The piece's water side is
+    // its own +z, so yaw π turns it to face the river (north).
+    const qz = riverZ(qx) + 36;
+    const port = (piece: string, x: number, z: number, yaw: number, yy?: number) =>
+      kit.push({ piece, x, y: yy ?? y(x, z) - 0.15, z, yaw, scale: 1, tint: [1, 1, 1], lot: null });
+    port("port-quay", qx, qz, Math.PI, y(qx, qz + 6) - 1.0);
+    port("warehouse-a", qx, qz + 13.5, Math.PI);
+    port("fishing-boat-a", qx - 12, riverZ(qx - 12) + 4, Math.PI + 0.4, waterLevel(qx - 12));
+    port("fishing-boat-b", qx + 14, riverZ(qx + 14) + 6, Math.PI - 0.3, waterLevel(qx + 14));
+    footprints.push({ x: qx, z: qz + 1, r: 21 }, { x: qx, z: qz + 13.5, r: 9 });
   }
   for (let i = 0; i < 9; i++) {
     const a = rng.range(0, Math.PI * 2);
