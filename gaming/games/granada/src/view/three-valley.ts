@@ -22,6 +22,7 @@ import { ANIMAL_KINDS, extractAnimal, type AnimalKind } from "./animals";
 import { along, fieldTo, limbMatrix, route, walkGrid, walkOf, type Walk, type WalkGrid } from "./paths";
 import { MODELS_AVAILABLE, disposeModel, disposeSharedMaterials, loadModel, modelUrl } from "./models";
 import { batchTownInstances } from "./town-batches";
+import { clone as cloneSkeleton } from "three/addons/utils/SkeletonUtils.js";
 /**
  * The folder of this game's models on the host. A file on the host is never replaced, so a set that changes gets a
  * new folder, and a release that is rolled back to still finds the set it was made for.
@@ -301,6 +302,16 @@ export class ValleyRenderer {
   private walkRoutes: Walk[] = [];
   /** How far each person's legs swing this frame, by the index they are drawn at. */
   private strides = new Float32Array(0);
+  /** The figures kit's skinned rigs by figure id, its clips, and the static props (banners, stalls). */
+  private figuresModel: THREE.Object3D | null = null;
+  private figClips: THREE.AnimationClip[] = [];
+  private figureRigs = new Map<string, THREE.Object3D>();
+  private figStatic = new Map<string, THREE.Object3D>();
+  private figMixer: THREE.AnimationMixer | null = null;
+  /** Live figure actors: a rig clone, the action it plays, and for carriers the way it walks. */
+  private figActors: Array<{ root: THREE.Object3D; action: THREE.AnimationAction; spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk } }> = [];
+  private marketActors: typeof this.figActors = [];
+  private marketSeeded = false;
   private legs!: THREE.InstancedMesh;
   private watchLegs!: THREE.InstancedMesh;
   private horseLegs!: THREE.InstancedMesh;
@@ -1323,6 +1334,22 @@ export class ValleyRenderer {
       } catch (e) {
         this.modelFailures.push(`granada/port: ${e instanceof Error ? e.message : String(e)}`);
       }
+      // The figures kit: skinned people with walk and work loops, plus the market's banners and stalls.
+      // Its rigs are not kit pieces — they are cloned and animated, so they never go through take().
+      try {
+        const figs = await loadModel("granada/ns/figures.gltf");
+        this.figuresModel = figs;
+        this.figClips = (figs as unknown as { animations?: THREE.AnimationClip[] }).animations ?? [];
+        for (const node of figs.children) {
+          let skinned = false;
+          node.traverse((o) => { if ((o as THREE.SkinnedMesh).isSkinnedMesh) skinned = true; });
+          if (skinned) this.figureRigs.set(node.name.replace(/-rig$/, ""), node);
+          else this.figStatic.set(node.name, node);
+        }
+        this.models.push("granada/figures");
+      } catch (e) {
+        this.modelFailures.push(`granada/figures: ${e instanceof Error ? e.message : String(e)}`);
+      }
       return { pieces, lod1Pieces };
     } catch (e) {
       this.modelFailures.push(`granada/town: ${e instanceof Error ? e.message : String(e)}`);
@@ -2053,6 +2080,7 @@ export class ValleyRenderer {
     for (const s of spots) if (s.carrier) s.walk = this.wayBetween([s.x, s.z], s.to);
     this.workSpots = spots;
     const seedOfLand = this.options.seed;
+    this.seedHarvestFigures(spots, seedOfLand);
     const la = this.ladders.instanceMatrix.array as Float32Array;
     ladderAt.slice(0, 16).forEach((l, i) => bendingMatrix(la, i * 16, l[0]!, heightAt(l[0]!, l[2]!, seedOfLand), l[2]!, l[3]!, 0.32, 1));
     this.ladders.count = Math.min(16, ladderAt.length);
@@ -2162,6 +2190,7 @@ export class ValleyRenderer {
     // People: each goes out from the village to a place of work and back, at a walking pace.
     const body = this.bodies.instanceMatrix.array as Float32Array;
     const seed = this.options.seed;
+    if (this.figuresModel && !this.marketSeeded) this.seedMarket(seed);
     const n = this.walkers;
     const at = { x: 0, z: 0, yaw: 0 };
     for (let i = 0; i < n; i++) {
@@ -2200,6 +2229,7 @@ export class ValleyRenderer {
     // The wheel, and the carts going out along the roads and back.
     const dt = this.lastTime ? Math.min(0.1, timeSeconds - this.lastTime) : 0;
     this.lastTime = timeSeconds;
+    this.figMixer?.update(still ? 0 : dt);
     if (this.wheelTurns && !still) {
       (this.millWheel ?? this.wheel).rotation.z -= dt * 0.7;
       if (this.millWheelLod1) this.millWheelLod1.rotation.z -= dt * 0.7;
@@ -2281,9 +2311,22 @@ export class ValleyRenderer {
     this.oxen.instanceMatrix.needsUpdate = true;
     this.oxLegs.instanceMatrix.needsUpdate = true;
     this.moveLife(still ? 0 : timeSeconds, seed);
-    // People at the harvest: a picker reaches up and down, a reaper stoops and rises, a carrier goes to the store and back.
+    // People at the harvest: the kit's skinned figures when it is in, else a picker reaches up and down,
+    // a reaper stoops and rises, a carrier goes to the store and back drawn from primitives.
     let m = 0;
-    for (const w of this.workSpots) {
+    const kitFigures = this.figActors.length > 0;
+    if (kitFigures) {
+      this.figActors.forEach((a, i) => {
+        const w = a.spot;
+        if (!w?.carrier || !w.walk) return;
+        const u = ((still ? 0 : timeSeconds) * 1.3) / w.walk.length + (i * 0.29) % 1;
+        const phase = ((u % 2) + 2) % 2;
+        along(w.walk, (phase > 1 ? 2 - phase : phase) * w.walk.length, at);
+        a.root.position.set(at.x, heightAt(at.x, at.z, seed) + 0.05, at.z);
+        a.root.rotation.y = at.yaw + (phase > 1 ? Math.PI : 0);
+      });
+    }
+    for (const w of kitFigures ? [] : this.workSpots) {
       const o = (n + m) * 16;
       const beat = still ? 0 : timeSeconds * (w.reach ? 1.7 : 2.3) + m * 1.9;
       this.strides[n + m] = 0;
@@ -2314,6 +2357,72 @@ export class ValleyRenderer {
     if (this.pipeline) this.pipeline.render();
     else this.renderer.render(this.scene, this.camera);
     this.cpuMs = performance.now() - t0;
+  }
+
+  /** Clones a kit figure rig, plants it, and starts its walk or work loop. Returns null without the kit. */
+  private makeFigure(id: string, anim: string, x: number, z: number, yaw: number, seed: number, spot?: { x: number; z: number; yaw: number; reach: boolean; carrier: boolean; to: [number, number]; walk?: Walk }) {
+    const src = this.figureRigs.get(id);
+    const clip = this.figClips.find((c) => c.name === `${id}-${anim}`);
+    if (!src || !clip) return null;
+    const root = cloneSkeleton(src);
+    root.position.set(x, heightAt(x, z, seed) + 0.05, z);
+    root.rotation.y = yaw;
+    this.scene.add(root);
+    if (!this.figMixer) this.figMixer = new THREE.AnimationMixer(this.scene);
+    const action = this.figMixer.clipAction(clip, root);
+    action.setLoop(THREE.LoopRepeat, Infinity);
+    action.play();
+    return { root, action, spot };
+  }
+
+  /** The harvest's people as the kit's skinned figures: a picker reaches, a reaper stoops, a carrier walks. */
+  private seedHarvestFigures(spots: typeof this.workSpots, seed: number): void {
+    for (const a of this.figActors) this.scene.remove(a.root);
+    this.figActors = [];
+    if (!this.figureRigs.size) return;
+    for (const w of spots) {
+      const id = w.reach ? "worker-pick" : w.carrier ? "worker-carry" : "worker-hoe";
+      const anim = w.carrier ? "walk" : w.reach ? "pick" : "hoe";
+      const a = this.makeFigure(id, anim, w.x, w.z, w.yaw, seed, w);
+      if (a) this.figActors.push(a);
+    }
+  }
+
+  /** The market's people and its banners and goods stalls, seeded once the kit is in. */
+  private seedMarket(seed: number): void {
+    this.marketSeeded = true;
+    const [mx, mz] = MARKET;
+    const places: Array<[string, string, number, number, number]> = [
+      ["worker-sell", "sell", mx - 5, mz - 4, 0.4],
+      ["worker-sell", "sell", mx + 6, mz + 3, -0.8],
+      ["town-woman-a", "task", mx - 8, mz + 5, 1.2],
+      ["town-woman-b", "task", mx + 8, mz - 5, -1.6],
+      ["town-elder", "sway", mx + 2, mz + 7, 2.6],
+      ["town-child", "sway", mx - 3, mz - 7, -2.4],
+      ["town-farmer", "carry", mx + 10, mz + 6, 0.9],
+    ];
+    for (const [id, anim, x, z, yaw] of places) {
+      const a = this.makeFigure(id, anim, x, z, yaw, seed);
+      if (a) this.marketActors.push(a);
+    }
+    // Banners on poles at the square's edge and the goods stalls among the pitches.
+    const props: Array<[string, number, number, number]> = [
+      ["banner-geometric-red", mx - 12, mz - 9, 0.3],
+      ["banner-geometric-blue", mx + 12, mz - 8, -0.4],
+      ["banner-geometric-gold", mx - 11, mz + 9, 2.8],
+      ["banner-plain-linen", mx + 13, mz + 8, -2.2],
+      ["stall-jars", mx - 4, mz + 1, 0.2],
+      ["stall-oranges", mx + 4, mz - 1, -0.3],
+      ["stall-silk", mx + 1, mz + 5, 1.4],
+    ];
+    for (const [name, x, z, yaw] of props) {
+      const src = this.figStatic.get(name);
+      if (!src) continue;
+      const o = src.clone();
+      o.position.set(x, heightAt(x, z, seed), z);
+      o.rotation.y = yaw;
+      this.scene.add(o);
+    }
   }
 
   /** Where walker i lives: a place in the village, the same each time. */

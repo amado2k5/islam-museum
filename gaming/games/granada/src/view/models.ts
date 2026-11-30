@@ -171,6 +171,8 @@ export async function loadModel(path: string, anisotropy = 8): Promise<Object3D>
   const { GLTFLoader } = await import("three/addons/loaders/GLTFLoader.js");
   const gltf = await new GLTFLoader().loadAsync(modelUrl(path));
   shareLoadedMaterials(gltf.scene as unknown as Object3D, gltf as unknown as GltfRead, path, anisotropy);
+  // Clips ride on the scene so a caller that wants them (the figures kit) need not load the file twice.
+  (gltf.scene as unknown as { animations?: unknown }).animations = gltf.animations;
   return gltf.scene as unknown as Object3D;
 }
 

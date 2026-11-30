@@ -1,0 +1,536 @@
+"""Granada N6: the figures kit — five workers and eight townspeople, low detail, skinned.
+
+Each figure is one mesh (about 400 triangles) on an 11-bone armature — root, spine, head, two upper arms,
+two forearms, two thighs, two shins — inside the task's twelve-bone budget. Every body part is modelled as its
+own island and skinned rigidly to the bone it hangs from, so no weight painting is needed. Each figure carries
+two actions: "<id>-walk" and "<id>-<work>", the work loop one of pick (ladder), carry (basket), hoe, mason,
+sell (stall) for the workers and a shared sway/task loop for the townspeople.
+
+The rig faces Blender's -Y, which the glTF exporter turns to face the game's -Z like every other kit piece.
+Origins at the feet' middle, ground plane z = 0, about 1.7 m tall — the code-made person's measure.
+"""
+import bpy
+import math
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import clear_scene, export_gltf, triangles  # noqa: E402
+from mathutils import Vector  # noqa: E402
+
+argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+out_dir = os.path.abspath(argv[0]) if argv else os.path.abspath("gaming/media/models/granada/ns")
+preview = os.path.abspath(argv[1]) if len(argv) > 1 else None
+
+clear_scene()
+
+MADE = {}
+KIT = {"pieces": {}}
+
+
+def mat(name, rgba, rough=0.85, metal=0.0):
+    m = bpy.data.materials.get(name)
+    if m:
+        return m
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    bsdf = m.node_tree.nodes["Principled BSDF"]
+    bsdf.inputs["Base Color"].default_value = rgba
+    bsdf.inputs["Roughness"].default_value = rough
+    bsdf.inputs["Metallic"].default_value = metal
+    return m
+
+
+SKIN = [mat("skin", (0.52, 0.36, 0.25, 1)), mat("skin_b", (0.44, 0.30, 0.21, 1)), mat("skin_c", (0.36, 0.25, 0.18, 1))]
+WOOD = mat("wood_dark", (0.24, 0.16, 0.10, 1))
+
+ROBES = {
+    "undyed": (0.62, 0.55, 0.44, 1), "madder": (0.45, 0.22, 0.15, 1), "indigo": (0.18, 0.24, 0.38, 1),
+    "saffron": (0.62, 0.45, 0.16, 1), "sage": (0.32, 0.40, 0.26, 1), "rust": (0.50, 0.26, 0.14, 1),
+    "white": (0.78, 0.74, 0.66, 1), "brown": (0.34, 0.26, 0.18, 1),
+}
+TUNICS = {
+    "undyed": (0.55, 0.48, 0.38, 1), "madder": (0.42, 0.20, 0.14, 1), "indigo": (0.16, 0.22, 0.35, 1),
+    "saffron": (0.58, 0.42, 0.15, 1), "sage": (0.30, 0.38, 0.24, 1), "rust": (0.46, 0.24, 0.13, 1),
+}
+TROUSER = (0.30, 0.24, 0.17, 1)
+
+# name, work loop, robe/tunic colours, skin index, headgear ("cloth", "cap", "bare", "hood"), scale
+FIGURES = [
+    ("worker-pick", "pick", "saffron", "undyed", 0, "cap", 1.0),
+    ("worker-carry", "carry", "rust", "madder", 1, "cloth", 1.0),
+    ("worker-hoe", "hoe", "sage", "undyed", 2, "bare", 1.0),
+    ("worker-mason", "mason", "brown", "undyed", 0, "cap", 1.05),
+    ("worker-sell", "sell", "indigo", "madder", 1, "cloth", 0.98),
+    ("town-farmer", "carry", "undyed", "undyed", 0, "cloth", 1.0),
+    ("town-elder", "sway", "white", "undyed", 2, "cloth", 0.97),
+    ("town-woman-a", "task", "madder", "undyed", 1, "hood", 0.95),
+    ("town-woman-b", "task", "sage", "undyed", 1, "hood", 0.93),
+    ("town-child", "sway", "saffron", "undyed", 0, "bare", 0.62),
+    ("town-traveller", "carry", "brown", "undyed", 2, "cloth", 1.0),
+    ("town-scribe", "task", "white", "undyed", 0, "cap", 0.99),
+    ("town-waterer", "hoe", "indigo", "undyed", 1, "cloth", 0.98),
+]
+
+# The rig: (name, head xyz, tail xyz, parent). Root at the hips, the figure faces -Y, about 1.7 m tall.
+BONES = [
+    ("root", (0, 0, 0.92), (0, 0, 1.0), None),
+    ("spine", (0, 0, 1.0), (0, 0, 1.30), "root"),
+    ("head", (0, 0, 1.30), (0, 0, 1.52), "spine"),
+    ("ua.L", (-0.19, 0, 1.32), (-0.235, 0, 1.04), "spine"),
+    ("fa.L", (-0.235, 0, 1.04), (-0.25, 0, 0.76), "ua.L"),
+    ("ua.R", (0.19, 0, 1.32), (0.235, 0, 1.04), "spine"),
+    ("fa.R", (0.235, 0, 1.04), (0.25, 0, 0.76), "ua.R"),
+    ("th.L", (-0.09, 0, 0.94), (-0.10, 0, 0.52), "root"),
+    ("sh.L", (-0.10, 0, 0.52), (-0.10, 0, 0.05), "th.L"),
+    ("th.R", (0.09, 0, 0.94), (0.10, 0, 0.52), "root"),
+    ("sh.R", (0.10, 0, 0.52), (0.10, 0, 0.05), "th.R"),
+]
+
+
+class Assigner:
+    """Tags each bmesh vertex with its bone through an int layer, so the skin survives to_mesh."""
+    def __init__(self, bm):
+        self.layer = bm.verts.layers.int.new("bone")
+        self.names = []
+    def set(self, v, bone):
+        if bone not in self.names:
+            self.names.append(bone)
+        v[self.layer] = self.names.index(bone)
+
+
+def basis(p0, p1):
+    """Two axes perpendicular to the p0->p1 direction, for ring vertices."""
+    d = Vector(p1) - Vector(p0)
+    d.normalize()
+    up = Vector((0, 0, 1))
+    if abs(d.z) > 0.9:
+        up = Vector((0, 1, 0))
+    u = d.cross(up).normalized()
+    v = d.cross(u).normalized()
+    return d, u, v
+
+
+def tube(bm, assign, p0, p1, r0, r1, sides, bone, cap=True):
+    """A tapered cylinder between two points; every vertex goes to `bone`. Returns nothing."""
+    d, u, v = basis(p0, p1)
+    c0, c1 = Vector(p0), Vector(p1)
+    ring0 = [bm.verts.new(c0 + (u * math.cos(a) + v * math.sin(a)) * r0) for a in [2 * math.pi * i / sides for i in range(sides)]]
+    ring1 = [bm.verts.new(c1 + (u * math.cos(a) + v * math.sin(a)) * r1) for a in [2 * math.pi * i / sides for i in range(sides)]]
+    for i, a in enumerate(ring0):
+        b = ring0[(i + 1) % sides]
+        c = ring1[(i + 1) % sides]
+        e = ring1[i]
+        bm.faces.new([a, b, c, e])
+        for v in (a, b, c, e):
+            (assign.set(v, bone) if assign is not None else None)
+    if cap:
+        cbot = bm.verts.new(c0)
+        ctop = bm.verts.new(c1)
+        for i in range(sides):
+            bm.faces.new([cbot, ring0[i], ring0[(i + 1) % sides]])
+            bm.faces.new([ctop, ring1[(i + 1) % sides], ring1[i]])
+        for i in range(sides):
+            (assign.set(ring0[i], bone) if assign is not None else None)
+            (assign.set(ring1[i], bone) if assign is not None else None)
+        (assign.set(cbot, bone) if assign is not None else None)
+        (assign.set(ctop, bone) if assign is not None else None)
+
+
+def ball(bm, assign, centre, radius, scale, sides, rings, bone):
+    """A low-detail ellipsoid (icosphere-ish via rings of vertices)."""
+    cx, cy, cz = centre
+    pts = []
+    for j in range(rings + 1):
+        phi = math.pi * j / rings
+        row = []
+        for i in range(sides):
+            th = 2 * math.pi * i / sides
+            row.append(bm.verts.new((cx + radius * scale[0] * math.sin(phi) * math.cos(th),
+                                     cy + radius * scale[1] * math.sin(phi) * math.sin(th),
+                                     cz + radius * scale[2] * math.cos(phi))))
+        pts.append(row)
+    for j in range(rings):
+        for i in range(sides):
+            a = pts[j][i]
+            b = pts[j][(i + 1) % sides]
+            c = pts[j + 1][(i + 1) % sides]
+            d2 = pts[j + 1][i]
+            if j > 0 or True:
+                bm.faces.new([a, b, c, d2])
+                for v in (a, b, c, d2):
+                    (assign.set(v, bone) if assign is not None else None)
+    for i in range(sides):
+        (assign.set(pts[0][i], bone) if assign is not None else None)
+        (assign.set(pts[-1][i], bone) if assign is not None else None)
+
+
+def box(bm, assign, centre, size, bone):
+    x, y, z = centre
+    sx, sy, sz = size
+    verts = [bm.verts.new((x + dx * sx / 2, y + dy * sy / 2, z + dz * sz / 2)) for dx, dy, dz in
+             [(-1, -1, -1), (1, -1, -1), (1, 1, -1), (-1, 1, -1), (-1, -1, 1), (1, -1, 1), (1, 1, 1), (-1, 1, 1)]]
+    for f in [(0, 1, 2, 3), (4, 7, 6, 5), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (4, 0, 3, 7)]:
+        bm.faces.new([verts[i] for i in f])
+    for v in verts:
+        (assign.set(v, bone) if assign is not None else None)
+
+
+def cone_skirt(bm, assign, z0, z1, r_bottom, r_top, bone, sides=10):
+    """A robe or tunic: a truncated cone, open at the top under the torso."""
+    ring0 = [bm.verts.new((r_bottom * math.cos(2 * math.pi * i / sides), r_bottom * math.sin(2 * math.pi * i / sides), z0)) for i in range(sides)]
+    ring1 = [bm.verts.new((r_top * math.cos(2 * math.pi * i / sides), r_top * math.sin(2 * math.pi * i / sides), z1)) for i in range(sides)]
+    for i in range(sides):
+        a, b = ring0[i], ring0[(i + 1) % sides]
+        c, d = ring1[(i + 1) % sides], ring1[i]
+        bm.faces.new([a, b, c, d])
+        for v in (a, b, c, d):
+            (assign.set(v, bone) if assign is not None else None)
+    bot = bm.verts.new((0, 0, z0))
+    for i in range(sides):
+        bm.faces.new([bot, ring0[i], ring0[(i + 1) % sides]])
+        (assign.set(ring0[i], bone) if assign is not None else None)
+        (assign.set(bot, bone) if assign is not None else None)
+
+
+def make_armature(name):
+    arm_data = bpy.data.armatures.new(name)
+    arm = bpy.data.objects.new(name, arm_data)
+    bpy.context.scene.collection.objects.link(arm)
+    bpy.context.view_layer.objects.active = arm
+    bpy.ops.object.mode_set(mode="EDIT")
+    for bname, head, tail, parent in BONES:
+        eb = arm_data.edit_bones.new(bname)
+        eb.head = head
+        eb.tail = tail
+        if parent:
+            eb.parent = arm_data.edit_bones[parent]
+    bpy.ops.object.mode_set(mode="OBJECT")
+    return arm
+
+
+def make_figure(fid, work, robe_c, tunic_c, skin_i, gear, scale):
+    import bmesh
+    bm = bmesh.new()
+    assign = Assigner(bm)
+    robe_m = mat(f"robe_{robe_c[0]:.2f}_{robe_c[1]:.2f}_{robe_c[2]:.2f}", robe_c)
+    tunic_m = mat(f"tunic_{tunic_c[0]:.2f}_{tunic_c[1]:.2f}_{tunic_c[2]:.2f}", tunic_c)
+    trouser_m = mat("trouser", TROUSER)
+    skin_m = SKIN[skin_i]
+    # Materials get slots by index in face order of creation; record per-face material via a parallel list.
+    face_mat = []
+
+    # Legs: thigh + shin per side (visible below the robe for workers, under a shorter skirt for robes).
+    robe_len = 0.62 if fid.startswith("town-") else 0.0
+    for sx, tag in ((-1, "L"), (1, "R")):
+        tube(bm, assign, (sx * 0.09, 0, 0.52), (sx * 0.10, 0, 0.28), 0.075, 0.065, 7, f"th.{tag}", cap=False)
+        tube(bm, assign, (sx * 0.10, 0, 0.28), (sx * 0.10, 0, 0.05), 0.06, 0.045, 7, f"sh.{tag}", cap=True)
+    # The robe or the trousers+ tunic.
+    if robe_len:
+        cone_skirt(bm, assign, 0.06, 1.02, 0.20 * scale, 0.13 * scale, "spine", 10)
+        ball(bm, assign, (0, 0, 1.16), 0.20, (1.15, 0.72, 0.62), 8, 4, "spine")
+    else:
+        for sx, tag in ((-1, "L"), (1, "R")):
+            tube(bm, assign, (sx * 0.10, 0, 0.52), (sx * 0.115, 0, 0.06), 0.085, 0.07, 7, f"th.{tag}", cap=False)
+        box(bm, assign, (0, 0, 0.78), (0.30, 0.20, 0.55), "spine")
+        cone_skirt(bm, assign, 0.55, 1.06, 0.17 * scale, 0.14 * scale, "spine", 9)
+    # Arms: upper + fore + hand per side.
+    for sx, tag in ((-1, "L"), (1, "R")):
+        tube(bm, assign, (sx * 0.20, 0, 1.32), (sx * 0.235, 0, 1.04), 0.055, 0.048, 6, f"ua.{tag}", cap=False)
+        tube(bm, assign, (sx * 0.235, 0, 1.04), (sx * 0.25, 0, 0.76), 0.045, 0.038, 6, f"fa.{tag}", cap=False)
+        ball(bm, assign, (sx * 0.25, 0, 0.73), 0.045, (1, 1, 1.3), 6, 3, f"fa.{tag}")
+    # Head: skull + neck, then the headgear.
+    tube(bm, assign, (0, 0, 1.30), (0, 0, 1.44), 0.05, 0.055, 7, "head", cap=False)
+    ball(bm, assign, (0, 0, 1.55), 0.105, (0.92, 0.98, 1.05), 8, 4, "head")
+    if gear == "cloth":
+        cone_skirt(bm, assign, 1.50, 1.66, 0.125, 0.02, "head", 9)
+        ball(bm, assign, (0, 0.005, 1.645), 0.03, (1, 1, 0.8), 6, 3, "head")
+    elif gear == "cap":
+        cone_skirt(bm, assign, 1.60, 1.70, 0.095, 0.06, "head", 8)
+        box(bm, assign, (0, -0.10, 1.60), (0.16, 0.02, 0.03), "head")
+    elif gear == "hood":
+        ball(bm, assign, (0, 0.01, 1.58), 0.125, (0.95, 1.0, 1.0), 8, 4, "head")
+        ball(bm, assign, (0, -0.045, 1.56), 0.085, (0.9, 0.9, 0.95), 8, 4, "head")
+    # bare: nothing extra
+
+    bm.verts.ensure_lookup_table()
+    bone_of = {i: assign.names[v[assign.layer]] for i, v in enumerate(bm.verts)}
+    mesh = bpy.data.meshes.new(fid)
+    bm.normal_update()
+    bm.to_mesh(mesh)
+    bm.free()
+    # Materials: robe/tunic parts share the figure's two colours by face count order is unreliable —
+    # instead paint by vertex group is not possible; use two material slots and assign by face centre z/x.
+    # Simpler: give every face the tunic material, then re-tag robe faces (skirt region) — detect by vert bone.
+    obj = bpy.data.objects.new(fid, mesh)
+    bpy.context.scene.collection.objects.link(obj)
+    mesh.materials.append(tunic_m)
+    mesh.materials.append(robe_m)
+    mesh.materials.append(trouser_m)
+    mesh.materials.append(skin_m)
+    vgroup = {b: obj.vertex_groups.new(name=b) for b in set(bone_of.values())}
+    for vi, bone in bone_of.items():
+        vgroup[bone].add([vi], 1.0, "REPLACE")
+    # Slots: 0 tunic, 1 robe, 2 trouser, 3 skin. Head and hands are skin; a worker's legs are
+    # trouser and the rest tunic; a townsman's whole body is the robe.
+    skin_bones = {"head", "fa.L", "fa.R"}
+    for poly in mesh.polygons:
+        bones = {bone_of.get(v) for v in poly.vertices}
+        cz = sum(mesh.vertices[v].co.z for v in poly.vertices) / len(poly.vertices)
+        if bones & skin_bones:
+            poly.material_index = 3
+        elif robe_len:
+            poly.material_index = 1
+        elif cz < 0.62:
+            poly.material_index = 2
+        else:
+            poly.material_index = 0
+    print("DBG", fid, "n", len(bone_of), "names", len(assign.names), "vgs", [g.name for g in obj.vertex_groups][:12], "mod", [m.type for m in obj.modifiers])
+    obj["figure"] = fid
+    obj["work"] = work
+    return obj, mesh
+
+
+def key(bone_pb, frame, rot=None, loc=None):
+    if rot is not None:
+        bone_pb.rotation_euler = rot
+        bone_pb.keyframe_insert("rotation_euler", frame=frame)
+    if loc is not None:
+        bone_pb.location = loc
+        bone_pb.keyframe_insert("location", frame=frame)
+
+
+def add_action(arm, name, pose_fn, frames):
+    act = bpy.data.actions.new(name)
+    arm.animation_data_create()
+    arm.animation_data.action = act
+    for f in frames:
+        bpy.context.scene.frame_set(f)
+        pose_fn(arm, f)
+    try:
+        arm.animation_data.action_slot = act.slots[0]
+    except Exception:
+        pass
+    arm.animation_data.action = None
+    track = arm.animation_data.nla_tracks.new()
+    track.name = name
+    track.strips.new(name, 1, act)
+    return act
+
+
+def rest_pose(arm):
+    for pb in arm.pose.bones:
+        pb.rotation_euler = (0, 0, 0)
+        pb.location = (0, 0, 0)
+
+
+def walk_pose(arm, f):
+    t = f / 25.0 * 2 * math.pi
+    s = math.sin(t)
+    c = math.cos(t)
+    rest_pose(arm)
+    pb = arm.pose.bones
+    pb["th.L"].rotation_euler = (0.5 * s, 0, 0.03)
+    pb["th.R"].rotation_euler = (-0.5 * s, 0, -0.03)
+    pb["sh.L"].rotation_euler = (-0.35 * s, 0, 0.02)
+    pb["sh.R"].rotation_euler = (0.35 * s, 0, -0.02)
+    pb["ua.L"].rotation_euler = (-0.3 * s, 0, 0)
+    pb["ua.R"].rotation_euler = (0.3 * s, 0, 0)
+    pb["fa.L"].rotation_euler = (0.35 + 0.15 * c, 0, 0)
+    pb["fa.R"].rotation_euler = (0.35 - 0.15 * c, 0, 0)
+    pb["spine"].rotation_euler = (0.06 * math.sin(2 * t), 0.04 * s, 0)
+    pb["spine"].location = (0, 0, 0.015 * math.sin(2 * t))
+    pb["head"].rotation_euler = (-0.03 * math.sin(2 * t), 0, 0)
+    for name in ["th.L", "th.R", "sh.L", "sh.R", "ua.L", "ua.R", "fa.L", "fa.R", "spine", "head"]:
+        pb[name].keyframe_insert("rotation_euler", frame=f)
+    pb["spine"].keyframe_insert("location", frame=f)
+
+
+def work_pose(kind):
+    def pose(arm, f):
+        t = f / 24.0 * 2 * math.pi
+        s = math.sin(t)
+        c = math.cos(t)
+        rest_pose(arm)
+        pb = arm.pose.bones
+        if kind == "pick":  # reaching up a ladder, alternating hands
+            up = -1.9 - 0.35 * math.sin(2 * t)
+            pb["ua.L"].rotation_euler = (up + 0.4 * max(0, s), 0, -0.25)
+            pb["ua.R"].rotation_euler = (up + 0.4 * max(0, -s), 0, 0.25)
+            pb["fa.L"].rotation_euler = (0.5 + 0.3 * max(0, s), 0, 0)
+            pb["fa.R"].rotation_euler = (0.5 + 0.3 * max(0, -s), 0, 0)
+            pb["spine"].rotation_euler = (0.12 * s, 0, 0.06 * s)
+            pb["th.L"].rotation_euler = (0.15 * s, 0, 0)
+            pb["th.R"].rotation_euler = (-0.15 * s, 0, 0)
+        elif kind == "carry":  # basket held in front, a walking sway
+            pb["ua.L"].rotation_euler = (-1.15, 0, -0.2)
+            pb["ua.R"].rotation_euler = (-1.15, 0, 0.2)
+            pb["fa.L"].rotation_euler = (0.9, 0, 0)
+            pb["fa.R"].rotation_euler = (0.9, 0, 0)
+            pb["spine"].rotation_euler = (0.18, 0.08 * s, 0)
+            pb["head"].rotation_euler = (-0.08, 0, 0)
+            pb["th.L"].rotation_euler = (0.3 * s, 0, 0)
+            pb["th.R"].rotation_euler = (-0.3 * s, 0, 0)
+            pb["sh.L"].rotation_euler = (-0.2 * s, 0, 0)
+            pb["sh.R"].rotation_euler = (0.2 * s, 0, 0)
+        elif kind == "hoe":  # chopping down and drawing back
+            rock = 0.35 * s
+            pb["ua.L"].rotation_euler = (0.85 - rock, 0, -0.15)
+            pb["ua.R"].rotation_euler = (0.85 - rock, 0, 0.15)
+            pb["fa.L"].rotation_euler = (0.25 + rock * 0.6, 0, 0)
+            pb["fa.R"].rotation_euler = (0.25 + rock * 0.6, 0, 0)
+            pb["spine"].rotation_euler = (0.28 * s, 0, 0)
+            pb["head"].rotation_euler = (0.15 * s, 0, 0)
+            pb["th.L"].rotation_euler = (0.12 * s, 0, 0)
+            pb["th.R"].rotation_euler = (-0.12 * s, 0, 0)
+        elif kind == "mason":  # one arm taps stone, the other braces
+            tap = -0.5 - 0.9 * max(0, s)
+            pb["ua.R"].rotation_euler = (tap, 0, 0.2)
+            pb["ua.L"].rotation_euler = (-0.7, 0, -0.35)
+            pb["fa.R"].rotation_euler = (0.4 + 0.3 * max(0, s), 0, 0)
+            pb["fa.L"].rotation_euler = (1.1, 0, 0)
+            pb["spine"].rotation_euler = (0.22 + 0.08 * s, 0, 0)
+            pb["head"].rotation_euler = (0.3, 0, 0)
+            pb["th.L"].rotation_euler = (0.1 * s, 0, 0)
+            pb["th.R"].rotation_euler = (-0.1 * s, 0, 0)
+        elif kind == "sell":  # presenting the stall's goods, a small wave
+            wave = math.sin(4 * t)
+            pb["ua.R"].rotation_euler = (-1.35, 0, 0.3)
+            pb["ua.L"].rotation_euler = (-0.5, 0, -0.5)
+            pb["fa.R"].rotation_euler = (0.4 + 0.35 * wave, 0, 0)
+            pb["fa.L"].rotation_euler = (1.4, 0, 0)
+            pb["spine"].rotation_euler = (0.05, -0.1 * s, 0)
+            pb["head"].rotation_euler = (0.05, 0.15 * s, 0)
+        elif kind == "task":  # townsfolk's shared work: a bend and a reach, unhurried
+            pb["ua.L"].rotation_euler = (0.5 + 0.3 * s, 0, -0.2)
+            pb["ua.R"].rotation_euler = (0.2 - 0.2 * s, 0, 0.2)
+            pb["fa.L"].rotation_euler = (0.6 + 0.3 * max(0, s), 0, 0)
+            pb["fa.R"].rotation_euler = (0.5, 0, 0)
+            pb["spine"].rotation_euler = (0.22 + 0.06 * s, 0, 0)
+            pb["head"].rotation_euler = (0.12 * s, 0.1 * c, 0)
+            pb["th.L"].rotation_euler = (0.06 * s, 0, 0)
+            pb["th.R"].rotation_euler = (-0.06 * s, 0, 0)
+        else:  # sway: standing about, a small shift of weight
+            pb["spine"].rotation_euler = (0.04 * s, 0.05 * c, 0.02 * s)
+            pb["head"].rotation_euler = (0, 0.1 * s, 0)
+            pb["th.L"].rotation_euler = (0.03 * s, 0, 0)
+            pb["th.R"].rotation_euler = (-0.03 * s, 0, 0)
+            pb["ua.L"].rotation_euler = (0.05 * s, 0, 0)
+            pb["ua.R"].rotation_euler = (-0.05 * s, 0, 0)
+        for name in pb.keys():
+            pb[name].keyframe_insert("rotation_euler", frame=f)
+        pb["spine"].keyframe_insert("location", frame=f)
+
+    return pose
+
+
+FRAMES = [1, 4, 7, 10, 13, 16, 19, 22, 25]
+
+all_objects = []
+for fid, work, robe_c, tunic_c, skin_i, gear, scale in FIGURES:
+    obj, mesh = make_figure(fid, work, ROBES[robe_c] if robe_c in ROBES else TUNICS[robe_c],
+                            TUNICS[tunic_c], skin_i, gear, scale)
+    arm = make_armature(f"{fid}-rig")
+    # Parent mesh to armature with an armature modifier; scale the whole figure.
+    obj.parent = arm
+    obj.matrix_parent_inverse = arm.matrix_world.inverted()
+    mod = obj.modifiers.new("armature", "ARMATURE")
+    mod.object = arm
+    obj.scale = (scale, scale, scale)
+    # Actions: walk always; the figure's own work loop.
+    wframes = FRAMES
+    a1 = add_action(arm, f"{fid}-walk", walk_pose, wframes)
+    a2 = add_action(arm, f"{fid}-{work}", work_pose(work), wframes)
+    print("DBGACT", fid, "slot", arm.animation_data.action_slot)
+    all_objects += [arm, obj]
+    tri = triangles([obj])
+    MADE[fid] = {"object": obj, "triangles": tri, "footprint": (0.6, 0.6, 1.8)}
+    print(f"ART figures: {fid}: {tri} triangles", flush=True)
+
+# Banners on poles and market stalls with goods — simple pieces of the same kit.
+def banner(fid, kind):
+    """A pole with a geometric banner, or a market stall with goods. Static, low detail."""
+    import bmesh
+    bm = bmesh.new()
+    pole_m = mat("pole", (0.30, 0.22, 0.14, 1))
+    goods_m = mat(f"goods_{kind}", {
+        "geometric-red": (0.55, 0.16, 0.12, 1), "geometric-blue": (0.15, 0.28, 0.45, 1),
+        "geometric-gold": (0.60, 0.45, 0.15, 1), "plain-linen": (0.72, 0.66, 0.55, 1),
+        "jars": (0.45, 0.30, 0.18, 1), "oranges": (0.72, 0.38, 0.10, 1), "silk": (0.62, 0.20, 0.30, 1),
+    }[kind])
+    wood_m = mat("stall_wood", (0.32, 0.22, 0.13, 1))
+    if kind in ("jars", "oranges", "silk"):
+        # A market stall: four posts, a counter, a sloped awning, goods heaped on the counter.
+        for sx in (-1, 1):
+            for sz in (-1, 1):
+                tube(bm, None, (sx * 1.3, sz * 0.8, 0), (sx * 1.3, sz * 0.8, 2.1), 0.05, 0.04, 5, "pole", cap=True)
+        box(bm, None, (0, 0, 0.95), (2.6, 1.6, 0.1), "counter")
+        # awning: two sloped quads meeting at a shallow ridge
+        for sgn in (-1, 1):
+            q = [bm.verts.new(p) for p in [(-1.5, sgn * -1.0, 2.1), (1.5, sgn * -1.0, 2.1), (1.5, 0.0, 2.55), (-1.5, 0.0, 2.55)]] if sgn < 0 else \
+                [bm.verts.new(p) for p in [(-1.5, 0.0, 2.55), (1.5, 0.0, 2.55), (1.5, 1.0, 2.1), (-1.5, 1.0, 2.1)]]
+            bm.faces.new(q)
+        # goods: three mounds (jars, oranges, silk bolts read by colour)
+        for gx, gy, gr in ((-0.8, -0.25, 0.32), (0.0, 0.25, 0.30), (0.8, -0.15, 0.34)):
+            ball(bm, None, (gx, gy, 1.18), gr, (1.2, 0.9, 0.7), 8, 3, "goods")
+    else:
+        # banner: pole, crossbar, hanging cloth (two faces so it reads from both sides).
+        tube(bm, None, (0, 0, 0), (0, 0, 3.4), 0.045, 0.035, 6, "pole", cap=True)
+        tube(bm, None, (-0.85, 0, 3.3), (0.85, 0, 3.3), 0.03, 0.03, 5, "pole", cap=True)
+        q = [bm.verts.new(p) for p in [(-0.78, 0, 3.28), (0.78, 0, 3.28), (0.68, 0, 1.55), (-0.68, 0, 1.55)]]
+        bm.faces.new(q)
+        for i, p in enumerate(q):
+            q[i] = bm.verts.new((p.co.x, -0.02, p.co.z))
+        bm.faces.new(list(reversed(q)))
+    mesh = bpy.data.meshes.new(fid)
+    bm.normal_update()
+    bm.to_mesh(mesh)
+    bm.free()
+    obj = bpy.data.objects.new(fid, mesh)
+    bpy.context.scene.collection.objects.link(obj)
+    mesh.materials.append(goods_m)
+    mesh.materials.append(pole_m if kind in ("jars", "oranges", "silk") else wood_m)
+    mesh.materials.append(wood_m)
+    # Slots: 0 goods/cloth, 1 wood(pole for banners), 2 stall wood — assign by height/role is
+    # overkill for props: banners are all cloth except pole; stalls wood except goods.
+    if kind in ("jars", "oranges", "silk"):
+        # Reorder: stall wood = slot 1, goods = slot 0 already; posts/counter/awning should be wood.
+        for poly in mesh.polygons:
+            cz = sum(mesh.vertices[v].co.z for v in poly.vertices) / len(poly.vertices)
+            if cz > 1.05:  # goods mounds only
+                poly.material_index = 0
+            else:
+                poly.material_index = 1
+    else:
+        for poly in mesh.polygons:
+            cz = sum(mesh.vertices[v].co.z for v in poly.vertices) / len(poly.vertices)
+            poly.material_index = 0 if cz < 3.0 else 1
+    obj["piece"] = fid
+    return obj
+
+
+for kind in ["geometric-red", "geometric-blue", "geometric-gold", "plain-linen"]:
+    o = banner(f"banner-{kind}", kind)
+    tri = triangles([o])
+    MADE[f"banner-{kind}"] = {"object": o, "triangles": tri, "footprint": (0.2, 0.2, 3.4)}
+    all_objects.append(o)
+for kind in ["jars", "oranges", "silk"]:
+    o = banner(f"stall-{kind}", kind)
+    tri = triangles([o])
+    MADE[f"stall-{kind}"] = {"object": o, "triangles": tri, "footprint": (3.0, 2.0, 2.6)}
+    all_objects.append(o)
+
+# Export.
+os.makedirs(out_dir, exist_ok=True)
+export_gltf(os.path.join(out_dir, "figures.gltf"), all_objects)
+
+# kit.json
+kit = {"pieces": {}}
+for name, info in MADE.items():
+    fp = info["footprint"]
+    kit["pieces"][name] = {"footprint": [round(fp[0], 2), round(fp[1], 2), round(fp[2], 2)], "triangles": info["triangles"]}
+with open(os.path.join(out_dir, "figures.kit.json"), "w") as fh:
+    import json
+    json.dump(kit, fh, indent=1)
+    fh.write("\n")
+print("ART figures: exported", len(all_objects), "objects,", sum(i["triangles"] for i in MADE.values()), "triangles", flush=True)
