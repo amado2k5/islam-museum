@@ -1,9 +1,9 @@
 # Granada art intake
 
 Manifest: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl
-Images selected: 162
-Web outputs: /Users/ahmedabdelaal/Documents/islam-museum-campaign/output/art-and-checks-intake/web
-Contact sheets: /Users/ahmedabdelaal/Documents/islam-museum-campaign/output/art-and-checks-intake/contacts
+Images selected: 196
+Web outputs: /Users/ahmedabdelaal/Documents/islam-museum-game-art/granada/_web
+Contact sheets: /Users/ahmedabdelaal/Documents/GitHub/islam-museum/.claude/worktrees/distracted-wozniak-cc8c6f/docs/gaming/evidence/copilot/granada
 Contact sheets show every readable source icon, including flagged images. Faulty sources are withheld from the manifest draft. Icon fill is bounding-box area divided by canvas area; cursor hotspots are preserved without recentering.
 
 - OK (repaired) granada/icons/resources/treasury-1024x1024.png — cropped to opaque box; padded to 80%; centred
@@ -168,3 +168,37 @@ Contact sheets show every readable source icon, including flagged images. Faulty
 - OK granada/ui/placement/not-allowed-1024x1024.png
 - OK granada/ui/placement/selection-ring-1024x1024.png
 - OK granada/ui/placement/field-outline-glow-1024x1024.png
+- OK (repaired) granada/icons/goods/olives-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/olive-oil-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/vegetables-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/timber-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/stone-1024x1024.png — cropped to opaque box; padded to 80%; centred; transparent corners
+- OK (repaired) granada/icons/goods/silk-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/ceramics-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/oranges-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/almonds-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/sugar-cane-1024x1024.png — cropped to opaque box; padded to 80%; centred; transparent corners
+- OK (repaired) granada/icons/goods/wool-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/goods/salt-fish-1024x1024.png — cropped to opaque box; padded to 80%; centred; transparent corners
+- OK (repaired) granada/icons/map/port-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/capital-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/town-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/grove-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/field-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/orchard-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/quarry-1024x1024.png — cropped to opaque box; padded to 80%; centred; transparent corners
+- OK (repaired) granada/icons/map/mill-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/watchtower-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/mine-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/forest-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/objective-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/warning-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/map/trade-route-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/status/ok-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/status/warning-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/status/info-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/status/trend-up-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/status/trend-down-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/status/locked-1024x1024.png — cropped to opaque box; padded to 80%; centred
+- OK (repaired) granada/icons/status/working-1024x1024.png — cropped to opaque box; padded to 80%; centred; transparent corners
+- OK (repaired) granada/icons/status/water-flow-1024x1024.png — cropped to opaque box; padded to 80%; centred
