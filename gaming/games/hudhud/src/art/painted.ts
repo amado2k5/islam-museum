@@ -237,12 +237,20 @@ export function fitProp(box: PropBox, w: number, h: number): { x: number; y: num
 }
 
 /** The sky of a world (1 to 10), shown for a moment as the journey goes on to a room of that world. */
-export const journeySky = (world: number): string => paintedUrl(`journey/sky-world-${world}.webp`);
+// ChatGPT's wide strips of each world's land and sky (29 November 2026), made for the flight between rooms.
+export const journeySky = (world: number): string => paintedUrl(`frame/sky-${world}.webp`);
 /** The painted pieces of the page around the game: the talk's frame, the main buttons' frame and the Atlas's medallion. */
 export const UI_ART = {
   frame: () => paintedUrl("ui/dialogue-frame.webp"),
   button: () => paintedUrl("ui/button.webp"),
   medallion: () => paintedUrl("ui/medallion.webp"),
+} as const;
+/** The frame of the journey (ChatGPT's storybook pictures of 29 November 2026, AI-made, draft): the five panels of the
+ * opening, the Atlas's hall dark and restored, and the end of Chapter 1 (each world's strip of sky is journeySky). */
+export const FRAME_ART = {
+  prologue: (n: number) => paintedUrl(`frame/prologue-${n}.webp`),
+  hall: (restored: boolean) => paintedUrl(`frame/${restored ? "atlas-hall-restored" : "atlas-hall"}.webp`),
+  end: () => paintedUrl("frame/chapter-1-end.webp"),
 } as const;
 /** A painted picture for the page, once it has loaded; null when the media are off or it did not come. */
 export function paintedImage(url: string): Promise<HTMLImageElement | null> {

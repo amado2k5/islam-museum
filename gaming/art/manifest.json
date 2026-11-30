@@ -4991,7 +4991,7 @@
   {
    "id": "hudhud/art",
    "game": "hudhud",
-   "title": "Hudhud's painted art: the hoopoe (six flying frames, four walking, seven poses, and a portrait), the explorer's four looks (standing, two steps and a portrait each), the thirteen rooms of the journey (the front and far layers and a closed and a lit door for each, al-Jazari's middle layer, and the object sheets of al-Jazari's and al-Khwarizmi's rooms), and faces for the talk cropped from ten scholars at work seen from behind, four young helpers and the cat, the camel of Ibn Battuta's inn, the ten journey skies, the talk's frame, the main buttons' frame and the Atlas's medallion, scaled to webp",
+   "title": "Hudhud's painted art: the hoopoe (six flying frames, four walking, seven poses, and a portrait), the explorer's four looks (standing, two steps and a portrait each), the thirteen rooms of the journey (the front and far layers and a closed and a lit door for each, al-Jazari's middle layer, and the object sheets of al-Jazari's and al-Khwarizmi's rooms), and faces for the talk cropped from ten scholars at work seen from behind, four young helpers and the cat, the camel of Ibn Battuta's inn, the ten wide skies shown between rooms, the talk's frame, the main buttons' frame and the Atlas's medallion, scaled to webp",
    "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person or building, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/*). Scaled with cwebp (sprites to 512 pixels, doors to 512 by 768, room layers and object sheets at their size) on this machine",
    "licence": "the museum's media of its own, CC BY-SA 4.0",
    "surfaces": [],
@@ -5005,7 +5005,7 @@
    "placed": {},
    "materials": [],
    "triangles": 0,
-   "bytes": 9882546,
+   "bytes": 11263916,
    "files": [
     {
      "path": "hudhud/animals/camel.webp",
@@ -5176,56 +5176,6 @@
      "path": "hudhud/helpers/helper-4.webp",
      "bytes": 20228,
      "sha256": "178bc9fe837735d5efa39377596992c6bb9447dff4c30b3345985396e478b428"
-    },
-    {
-     "path": "hudhud/journey/sky-world-1.webp",
-     "bytes": 123088,
-     "sha256": "c5f3cd6df19fa34031c6cb36aa7778cb6a78848a7061df061f34a380e4e881c8"
-    },
-    {
-     "path": "hudhud/journey/sky-world-10.webp",
-     "bytes": 117288,
-     "sha256": "935d59df04d7dd8ec5420575adb679535cab11b6cbf0d4d438539ef2f4cc0083"
-    },
-    {
-     "path": "hudhud/journey/sky-world-2.webp",
-     "bytes": 145844,
-     "sha256": "f6f9395dab910066f4d7258c685fc45f420d04e49bc6ee538055456e900d044b"
-    },
-    {
-     "path": "hudhud/journey/sky-world-3.webp",
-     "bytes": 90644,
-     "sha256": "f3e61d040671e7e1e86719a8dae258ef197b83d521b11088ae89e5b4d8d7aa66"
-    },
-    {
-     "path": "hudhud/journey/sky-world-4.webp",
-     "bytes": 120858,
-     "sha256": "6cc2f16061e01d57e32937451265bc949935580128f9b35aaef1bf5e589454af"
-    },
-    {
-     "path": "hudhud/journey/sky-world-5.webp",
-     "bytes": 80510,
-     "sha256": "9b5ed64e9f5caed0210910e6afe3acccff2a4509bddf23507233103c12199b00"
-    },
-    {
-     "path": "hudhud/journey/sky-world-6.webp",
-     "bytes": 151174,
-     "sha256": "ed24d7636f299b57bcb7eb5f98da1a99550d97883ea2cc171e47655536563ea0"
-    },
-    {
-     "path": "hudhud/journey/sky-world-7.webp",
-     "bytes": 161384,
-     "sha256": "ee64de433b7930a65e9e13fe997a107a6ec748535fdad18e19daa9fec499bb91"
-    },
-    {
-     "path": "hudhud/journey/sky-world-8.webp",
-     "bytes": 88606,
-     "sha256": "3ae48f1cae43f5e787cc9819a3f186f84c4e1214c4ae5c4ece51201ed92bf432"
-    },
-    {
-     "path": "hudhud/journey/sky-world-9.webp",
-     "bytes": 104422,
-     "sha256": "7a7d89117f55b11ed4f7087d7bb2efe84c14e8ef85ff6e8ce4edc3e8d1577ee4"
     },
     {
      "path": "hudhud/keeper/a-portrait.webp",
@@ -5621,6 +5571,56 @@
      "path": "hudhud/ui/medallion.webp",
      "bytes": 21922,
      "sha256": "bd775e663d98b7e972c2d2e300cdb287b2a7462ab7f66bb9e230381433ecdbb6"
+    },
+    {
+     "path": "hudhud/frame/sky-1.webp",
+     "bytes": 229854,
+     "sha256": "c30a6b22f618a9202752331cf675dffd8d38f7582b652afeb8c3623bfa187da1"
+    },
+    {
+     "path": "hudhud/frame/sky-10.webp",
+     "bytes": 247174,
+     "sha256": "84da1f02931e8e6bba1529f6bab817f15b1b232fbbf89a91eaff4b9e996d1fdf"
+    },
+    {
+     "path": "hudhud/frame/sky-2.webp",
+     "bytes": 255014,
+     "sha256": "6c1457af0b33def012cb9258da525b91aeb583fb95e16a9ef83f77b8bc3c8c5e"
+    },
+    {
+     "path": "hudhud/frame/sky-3.webp",
+     "bytes": 245818,
+     "sha256": "0a724939c1ad078632349f170fc3aa14d320374267ce5495d0d5d632dba3e89e"
+    },
+    {
+     "path": "hudhud/frame/sky-4.webp",
+     "bytes": 250872,
+     "sha256": "6c9d42a38818efe67fccb57b30a43a52c395ba0d13603b3fc98eb80d7e945cbb"
+    },
+    {
+     "path": "hudhud/frame/sky-5.webp",
+     "bytes": 278692,
+     "sha256": "ca810679d0750ab867e8b98b631495eea64d1ed9e3e4569c49f0bda007bb130b"
+    },
+    {
+     "path": "hudhud/frame/sky-6.webp",
+     "bytes": 293870,
+     "sha256": "ec7868f0c9f21bcc7efdb60a9d847ce1796c52b5e106bfdc571e8bca7398d759"
+    },
+    {
+     "path": "hudhud/frame/sky-7.webp",
+     "bytes": 251326,
+     "sha256": "4352e13f822a08252a85e403ab697d984fa0c719e905c69f2791cef92e808c5c"
+    },
+    {
+     "path": "hudhud/frame/sky-8.webp",
+     "bytes": 280978,
+     "sha256": "ca90a1cf550edacc060724fb59f8180ef238403f26559fa1e611180d1f2cf09d"
+    },
+    {
+     "path": "hudhud/frame/sky-9.webp",
+     "bytes": 231590,
+     "sha256": "2b98d31bb89d5f80a71034b4b65cb073bd31e2ba5bdd2e639f045a01fd4d9b34"
     }
    ]
   },
@@ -7816,6 +7816,62 @@
      "path": "granada/ns/figures.bin",
      "bytes": 520616,
      "sha256": "716ef11334f509518e7af9be51d6e6d4bfa3520ff0999637447e63459d6fcf4a"
+    }
+   ]
+  },
+  {
+   "id": "hudhud/frame",
+   "game": "hudhud",
+   "title": "Hudhud's frame of the journey: the five panels of the opening story, the Atlas's hall dark and restored, and the end of Chapter 1, scaled to webp",
+   "madeBy": "AI image (ChatGPT Codex), painted to the museum's brief; imagined, not a likeness of any person or building, judged and placed by Claude under the founder's authorisation of 28 November 2026. The images' prompts and checksums: /Users/ahmedabdelaal/Documents/islam-museum-game-art/manifest.jsonl (hudhud/*). Scaled with Pillow to 1600 by 900 (the skies to 1920 by 540) on this machine",
+   "licence": "the museum's media of its own, CC BY-SA 4.0",
+   "surfaces": [],
+   "sources": [],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 2579732,
+   "files": [
+    {
+     "path": "hudhud/frame/atlas-hall-restored.webp",
+     "bytes": 370006,
+     "sha256": "c8a63cb2ac56c601342244f43a6dbbc0f9a1624577b09c0c4a807cb1e6d639a8"
+    },
+    {
+     "path": "hudhud/frame/atlas-hall.webp",
+     "bytes": 359496,
+     "sha256": "08bbb63fab0b0150ba3727ad242fc43f54844b8606787af56c6f25b16fad4387"
+    },
+    {
+     "path": "hudhud/frame/chapter-1-end.webp",
+     "bytes": 325908,
+     "sha256": "aa2115d9188900e72449f52ade38b4f46f0566ff3e1c3f5cf9b97971feabbc46"
+    },
+    {
+     "path": "hudhud/frame/prologue-1.webp",
+     "bytes": 326294,
+     "sha256": "72cef900ad0e727b4abfd390952c51e0b8852222470cd5bb46e06f33f47b99e6"
+    },
+    {
+     "path": "hudhud/frame/prologue-2.webp",
+     "bytes": 363836,
+     "sha256": "f545d9134b268b47e39fe9306218c68d58eda94cd5b6ceb2e63c4ced2a511342"
+    },
+    {
+     "path": "hudhud/frame/prologue-3.webp",
+     "bytes": 264116,
+     "sha256": "7593280905eebf19d1ca50f304ecce07e1e066e999c3748e62d482bbf48671e6"
+    },
+    {
+     "path": "hudhud/frame/prologue-4.webp",
+     "bytes": 322180,
+     "sha256": "abd6624178e68ab846d39bb232b9e43f8d6115cfdee287bec4958e2f8279cc67"
+    },
+    {
+     "path": "hudhud/frame/prologue-5.webp",
+     "bytes": 247896,
+     "sha256": "40ef09bd12cb5163dc6ada1ed494b3f2cf4c6bff2cc60308d7ba453c2e1532b5"
     }
    ]
   }
