@@ -16,7 +16,7 @@ Three chapters, "The Failing Canal", "The House of Books" and "What Endures", wi
 
 **Research** costs knowledge and there is not enough for everything (360 in all, against a goal of 200): lined canals then a water wheel for water; crop rotation for food; paper then medicine for learning and health.
 
-**Winning and losing, chapter 1 ("The Failing Canal").** 24 seasons, from 56 households on an old silted canal with 130 coins. Won by ending with at least 200 households, 200 knowledge learned, a treasury not in debt, and welfare at 62 or more for the last four seasons. Lost after three seasons in a row in debt, or three in unrest; the count is visible from the first. A game that ends short of the goal is "ended", not lost.
+**Winning and losing, chapter 1 ("The Failing Canal").** 24 seasons, from 56 households on an old silted canal with 130 coins. Won by ending with at least 200 households, 200 knowledge learned, a treasury not in debt, and welfare at 60 or more for the last four seasons (62 until 30 November 2026; see the lab below). Lost after three seasons in a row in debt, or three in unrest; the count is visible from the first. A game that ends short of the goal is "ended", not lost.
 
 **Chapter 2 ("The House of Books").** 20 seasons, from an authored district that works: 130 households, six houses, five farms, a school, a bath, a market and a granary on a clear canal, 110 coins. Paper is already known, so the library can be built at once. Won by ending with at least 280 households, 480 learning (the district starts with 70, the cost of paper), a treasury not in debt and welfare at 66 or more for the last four seasons. What makes it a different problem from chapter 1: more than half the households have no work, schools and libraries cost upkeep every season and employ few, and the canal carries less than a district twice the size needs, so lined canals and the water wheel, which are themselves learning, are how it gets more. A chapter starts from its own authored district, not from the city the player built in the one before.
 
@@ -77,7 +77,8 @@ The root the paragraph below names, income that grows with households while no c
 | idle, tax-only, one building only (seven kinds), random | 0% each | 460 to 837 | | | | |
 
 - **Four ways to win, no rule broken, no cheap trick.** Every real strategy wins at least one campaign in three.
-- **Open finding, the main one: a trading city cannot lose this chapter.** The merchant wins all 1,000 campaigns and still ends with about 1,500 coins. The chapter is a decision for three kinds of player and a formality for the fourth.
+- **Update, 30 November 2026:** the merchant now wins 49.8% of 1,000 campaigns and ends with 607 coins on average; scholar 74.0%, balanced 41.5%, irrigator 23.8%. The finding below is history.
+- **Earlier finding (before 30 November): a trading city could not lose this chapter.** The merchant wins all 1,000 campaigns and still ends with about 1,500 coins. The chapter is a decision for three kinds of player and a formality for the fourth.
 - **What was tried.** Four sweeps in the lab. Raising the price of an endowment (to 30, 36 and 44 seasons of upkeep) or the number asked for (5, 6) took the other three strategies below one win in five long before it troubled the merchant. A shorter chapter (12 to 16 seasons) left only the merchant and the balanced player able to win. A start without a ready market or workshop did not change the merchant's result. A levy on every household, paid to the capital each season, left the merchant as the only possible winner, and was taken out again.
 - **Where the root is.** Tax and trade grow with the number of households and nothing that costs money grows with them, so a large district is rich whatever it does (a player who never acts ends this chapter with 1,264 coins). Chapter 2's "money piles up" is the same fact. Endowments give wealth something to become, but at any price the rest can afford they do not use it up. The repair belongs in the core economy, across all three chapters, and should follow a person's play, not precede it.
 
@@ -95,7 +96,8 @@ The root the paragraph below names, income that grows with households while no c
 
 - **All four strategies win at least one campaign in five, and none wins nine in ten.** This is the first scenario that meets the GDD's "at least three feasible winning strategies". No rule broke, every campaign ended, no probe won.
 - **How the numbers were chosen.** The first draft was far too easy (one strategy won 99%, and random play won twice in 300). Two sweeps of start and goal in the lab (length, intake, a starting bath, the learning and welfare goals; 60 seeds a cell) found the point above. The scripted players are the same ones as chapter 1's and were not changed to suit it.
-- **Open finding: money piles up.** The merchant ends with 699 coins on average, more than six times what it started with, and nothing to spend it on. Chapter 3's endowments were made to be that sink and are only partly one (see above).
+- **Update, 30 November 2026:** with half of a treasury above 200 sent to the capital, the merchant ends with 441 coins on average and the lab reports no finding (merchant 77.8%, balanced 71.5%, scholar 32.7%, irrigator 24.0%).
+- **Earlier finding: money piled up.** The merchant ended with 699 coins on average, more than six times what it started with, and nothing to spend it on. Chapter 3's endowments were made to be that sink and are only partly one (see above).
 - **Answered, 28 November 2026: the remittance.** Each season a district sends a fifth of whatever it holds above 200 coins on to the capital (`remittance` in `src/rules.ts`; the ledger shows it). The lab result before and after, over 1,000 campaigns per chapter, gives average coins at the end, with every win rate unchanged:
 
   | Chapter | merchant | balanced | idle |
@@ -124,7 +126,8 @@ The root the paragraph below names, income that grows with households while no c
 
 - **No rule broke** in 14,000 campaigns or in 60 more of random play from hostile starting stocks. Every campaign ended.
 - **No cheap trick wins.**
-- **Open finding: only two strategies are comfortably viable.** The GDD asks for at least three. Scholar and irrigator win about one campaign in eight; both fall short on welfare in the final year. Recorded, not tuned away: now that there is a screen, a person playing it is how to tell whether the scripted players are being less sensible than a person would be.
+- **Resolved 30 November 2026: four strategies are viable.** The welfare goal moved from 62 to 60, the point the irrigator and the scholar were missing by. In 1,000 seeds: balanced 83.6%, merchant 47.0%, irrigator 41.9%, scholar 31.5%; no probe wins, none breaks a rule, every campaign ends. The capital's share of a full treasury also rose from a fifth to half of what lies above 200: the merchant now ends chapter 2 with 441 coins (was 563) and chapter 3 with 607 (was 980), and no strategy's win rate moved. The lab reports no finding on any chapter.
+- **Earlier finding (before 30 November): only two strategies were comfortably viable.** The GDD asks for at least three. Scholar and irrigator win about one campaign in eight; both fall short on welfare in the final year. Recorded, not tuned away: now that there is a screen, a person playing it is how to tell whether the scripted players are being less sensible than a person would be.
 
 ## Known defects and limits
 
