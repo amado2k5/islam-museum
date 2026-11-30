@@ -2765,6 +2765,12 @@ export class ValleyRenderer {
     // The merchant at the market's edge, the elder sitting by the mosque's court.
     places.push({ id: "role-merchant", anim: "sell", x: MARKET[0] - 4, z: MARKET[1] + 2, yaw: 0.9 });
     places.push({ id: "role-elder-man", anim: "sit", x: MOSQUE[0] + 11, z: MOSQUE[1] - 9, yaw: -0.8 });
+    // The palace's nobles in the forecourt before the hill palace, when it stands: the man in
+    // his turban and gold-bordered robe, the woman in her veil and dark gown, facing the gate.
+    if (this.models.includes("granada/palace")) {
+      places.push({ id: "role-nobleman", anim: "sway", x: 876, z: -163, yaw: 1.35 });
+      places.push({ id: "role-noblewoman", anim: "sway", x: 879, z: -166, yaw: 1.2 });
+    }
     // The children with their hoop in the street below the mosque.
     places.push({ id: "role-child-boy", anim: "play", x: VILLAGE[0] - 16, z: VILLAGE[1] + 4, yaw: 0.6 });
     places.push({ id: "role-child-girl", anim: "play", x: VILLAGE[0] - 12, z: VILLAGE[1] + 9, yaw: -0.4 });
