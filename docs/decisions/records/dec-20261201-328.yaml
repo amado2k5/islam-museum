@@ -1,0 +1,30 @@
+id: dec-20261201-328
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 9cd3238c1137
+lane: "microsd-books"
+class: "classification"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "How should the work page present the book's lists of the Prophet's special traits and of matters of the unseen (for example that he cast no shadow, that flies did not land on him, that three of his six paternal aunts believed, that eight things do not perish), which are the book's own catechism answers rather than the museum's findings?"
+options:
+  - "report each list as the book's answer, attributed to the book with its page, no verdict and no endorsement"
+  - "leave the contested items out of the page"
+evidence:
+  - "source/hayat-al-islam-azhar-2025 pp. 52, 55, 59-62"
+  - "AGENTS.md voice rule (describe, never prescribe; attribute the judgement)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.888,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
