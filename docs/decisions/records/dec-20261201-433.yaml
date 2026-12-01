@@ -1,0 +1,41 @@
+id: dec-20261201-433
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: ab2b3be80e55
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "The book reports a disagreement among Sunni jurists on whether a worshipper unable to recite the Arabic may recite its meaning in another language in prayer: Abu Hanifa's reported earlier permission and his reported retraction, the view of his two companions for the unable, and the majority view (al-Nawawi naming the Shafi'is, Malik, Ahmad and Dawud) that it is never allowed. Should the work page set these out in a perspectives block, each position attributed as the author reports it, Sunni positions first, without a museum verdict?"
+options:
+  - "set the positions out in a perspectives block, attributed, no verdict; no academic view is added because the source gives none"
+  - "report only the author's own conclusion"
+evidence:
+  - "p. 67: the disagreement concerns the ruling, not what the name Qur'an denotes"
+  - "p. 80: 'ولذلك رجع الإمام أبو حنيفة عن قوله بجواز القراءة في الصلاة بغير الألفاظ العربية ... للقادر'"
+  - "p. 81: al-Hidaya: 'وجه قولهما ... إلا أن عند العجز يكتفى بالمعنى كالإيماء'"
+  - "p. 88: al-Majmu' of al-Nawawi: 'مذهبنا أنه لا يجوز ... وبه قال جماهير العلماء منهم مالك وأحمد وداود'"
+status: decided
+step: rule
+decision: "contested topics use the perspectives block: Sunni position(s) first, then the academic view, then any other view — each cited and labelled, no verdict in the museum's voice"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-perspectives): AGENTS.md (voice and scope)."
+rule: "AGENTS.md (voice and scope)"
+rule_id: "rule-perspectives"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-perspectives
+chain:
+  depth: 0
+  root_id: "rule:rule-perspectives"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "2f90b5bd484a2e15"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-perspectives"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
