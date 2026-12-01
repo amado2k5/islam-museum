@@ -19,6 +19,8 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
+born: { edtf: "0788", hijri: "0172", calendar: julian, precision: year, note: "From Wikidata Q5897714 (P569, a statement with a reference: P248=Q113504685), item revision 2558219293, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+died: { edtf: "0872", hijri: "0258", calendar: julian, precision: year, note: "From Wikidata Q5897714 (P570, a statement with a reference: P248=Q113504685), item revision 2558219293, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/nishapur, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q131350)" }
 sources: [source/al-aalam, source/wikidata]

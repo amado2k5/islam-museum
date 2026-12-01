@@ -19,9 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1728-03-27", hijri: "1140-08-15", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136168859 (P569, a statement with a reference: P248=Q36578), item revision 2570636512, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+died: { edtf: "1782-10-24", hijri: "1196-11-17", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136168859 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mehmed-emin-efendi-kazasker), item revision 2570636512, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136168859
 provenance:

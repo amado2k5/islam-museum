@@ -18,11 +18,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/colonial-era]
+born: { edtf: "1811-02-01", hijri: "1226-01-07", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q3658437 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mutercim-rusdu-pasa), item revision 2562649442, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 died: { edtf: "1882", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/sinop, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q599416)" }
   - { type: died_in, target: place/manisa, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q147089)" }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
 external_ids:
   wikidata: Q3658437
 provenance:

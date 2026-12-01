@@ -19,10 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1505~", calendar: gregorian, precision: year, note: "From Wikidata Q136121795 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mustafa-b-ali-el-muvakkit), item revision 2462227695, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 died: { edtf: "1571", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi (Mustafa b. Ali) Confirmed on 13 November 2026 against Wikidata Q136121795 (P570, a statement with a reference), item revision 2462227695.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136121795
 provenance:
