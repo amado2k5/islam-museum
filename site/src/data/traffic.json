@@ -135,6 +135,12 @@
       "name": "Cisco Umbrella Top 1M list (2026-11-30), public download",
       "sha256": "8952b16b43c7f3c25270fbd79656d922801b1ad5b8909460cc0a05184b404140",
       "public": true
+    },
+    {
+      "id": "E20",
+      "kind": "founder-screenshot",
+      "name": "Cloudflare Radar domain page for islam.museum \u2014 Ranking: Top 100K domains (last 7 days), read 2026-12-01",
+      "public": true
     }
   ],
   "rankings": [
@@ -257,6 +263,19 @@
       "evidence": "E11",
       "status": "verified-file",
       "note": "Domain present in the unordered global top-200,000 list; exact rank unknown (row position in the CSV is alphabetical, not a rank).",
+      "url": "https://radar.cloudflare.com/domains/domain/islam.museum"
+    },
+    {
+      "id": "radar-top100k-2026-12-01",
+      "provider": "Cloudflare Radar",
+      "metric": "tier-inclusion",
+      "tier_max": 100000,
+      "value": null,
+      "exact": false,
+      "observed": "2026-12-01",
+      "evidence": "E20",
+      "status": "verified-repo-log",
+      "note": "Radar domain profile (Details \u2192 Ranking) read 2026-12-01 shows 'Top 100K domains' over the last 7 days; exact rank not published. Up from the top-200,000 tier recorded for 2026-11-16/23.",
       "url": "https://radar.cloudflare.com/domains/domain/islam.museum"
     },
     {
