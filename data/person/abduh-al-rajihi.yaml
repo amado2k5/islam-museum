@@ -14,9 +14,11 @@ summary:
   id: "Abduh Al-Rajihi, penulis buku “Aplikasi Morfologi”; dan ringkasan penelitian yang diserahkan ke museum menyatakan tanggal kematiannya sebagai berikut: wafat tahun 2010 M {cite:wikipedia-ar-abduh-al-rajihi}."
 wings: [people]
 themes: [linguistics]
-died: { edtf: "2010", calendar: gregorian, precision: year, status: tradition, derived: true, note: "Date from a research summary supplied to the museum, pages not opened (founder approval 21 Nov 2026) {cite:wikipedia-ar-abduh-al-rajihi}." }
+born: { edtf: "1937", calendar: gregorian, precision: year, status: historical, note: "Year from the TDV İslâm Ansiklopedisi article 'RÂCİHÎ, Abduh' by Ömer İshakoğlu (https://islamansiklopedisi.org.tr/racihi-abduh, read 1 December 2026), which heads the entry with his dates.", sources: [source/tdv-racihi-abduh] }
+died: { edtf: "2010-04-26", hijri: "1431-05-12", calendar: gregorian, status: historical, precision: day, derived: true, note: "Date from a research summary supplied to the museum, pages not opened (founder approval 21 Nov 2026) {cite:wikipedia-ar-abduh-al-rajihi}. Day from the TDV İslâm Ansiklopedisi article 'RÂCİHÎ, Abduh' by Ömer İshakoğlu (https://islamansiklopedisi.org.tr/racihi-abduh, read 1 December 2026); the year agrees with the earlier date. The Hijri date is a tabular conversion (derived).", sources: [source/tdv-racihi-abduh] }
 relations:
   - { type: authored, target: work/al-tatbiq-al-sarfi, sources: [source/wikipedia-ar-abduh-al-rajihi] }
+  - { type: died_in, target: place/alexandria, sources: [source/tdv-racihi-abduh] }
 provenance: { layer: own-research, source: "Research summary supplied to the museum (Gemini research file arabic_linguistic_canon_60_books.md); the cited pages were not opened by the museum; founder approval to use it without re-verification, 21 Nov 2026, in chat.", generated_by: "Claude Code", model: claude-sonnet-5-5, run: arabiyya-browser-books-2 }
-sources: [source/wikipedia-ar-abduh-al-rajihi]
+sources: [source/wikipedia-ar-abduh-al-rajihi, source/tdv-racihi-abduh]
 status: { review: published, completeness: 1, generated_by: "Claude Code (claude-sonnet-5-5); written from a research summary supplied to the museum, cited pages not opened, founder approval 21 Nov 2026; not read by a human; translations are machine translations by the same model" }
