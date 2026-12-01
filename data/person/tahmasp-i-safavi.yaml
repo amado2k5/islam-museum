@@ -21,13 +21,13 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
-born: { edtf: "1514", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Agrees with Wikidata Q298410 (P569, a statement without a reference), item revision 2560908718, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1576", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Agrees with Wikidata Q298410 (P570, a statement without a reference), item revision 2560908718, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1514-02-22", hijri: "0919-12-26", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Agrees with Wikidata Q298410 (P569, a statement without a reference), item revision 2560908718, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'TAHMASB' by Tufan Gündüz (https://islamansiklopedisi.org.tr/tahmasb, read 1 December 2026): 26 Dhu al-Hijja 919 (22 February 1514), at Shahabad near Isfahan; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-tahmasb, source/wikidata] }
+died: { edtf: "1576-05-14", hijri: "0984-02-15", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Agrees with Wikidata Q298410 (P570, a statement without a reference), item revision 2560908718, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'TAHMASB' by Tufan Gündüz (https://islamansiklopedisi.org.tr/tahmasb, read 1 December 2026): 15 Safar 984 (14 May 1576), when he was poisoned amid the struggle for power among the princes and the Qizilbash Turkmen that began after he fell ill in 1574; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-tahmasb, source/wikidata] }
 relations:
-  - { type: born_in, target: place/shahabad-isfahan, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5853894)" }
+  - { type: born_in, target: place/shahabad-isfahan, sources: [source/wikidata, source/tdv-tahmasb], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5853894)" }
   - { type: died_in, target: place/qazvin, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q181578)" }
   - { type: buried_in, target: place/imam-reza-shrine, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q1791841)" }
-sources: [source/tarikh-islam-hasan-ibrahim, source/nomisma, source/wikidata, source/dawlat-uthmaniyya-salabi]
+sources: [source/tarikh-islam-hasan-ibrahim, source/nomisma, source/wikidata, source/dawlat-uthmaniyya-salabi, source/tdv-tahmasb]
 external_ids:
   wikidata: Q298410
   nomisma: "shah_tahmasp"
