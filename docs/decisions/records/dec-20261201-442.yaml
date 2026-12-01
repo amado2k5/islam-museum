@@ -1,0 +1,46 @@
+id: dec-20261201-442
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 6171f3511d35
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "The book is a Hanafi jurist's fatwa-treatise on which practices introduced after the Prophet's time are blameworthy innovations: he holds that a newly introduced practice takes one of the five legal rulings and is blameworthy only when it falls under a prohibition, and applies this to the tarqiya before the Friday sermon, reading Surat al-Kahf aloud, the adhan before the preacher, voices raised with funerals, relaying the imam's takbir, blessings on the Prophet after the adhan, the Friday reminder calls, mawlids, the mahmal and kiswa processions and smoking in a Qur'an gathering; he reports the Hanafi and Shafi'i disagreements and the earlier scholars on the mawlid (Abu Shama, al-Suyuti, Ibn Hajar, and Umar al-Lakhmi who called it blameworthy). How should the work page frame this?"
+options:
+  - "attribute every ruling to the author; a perspectives block on whether every practice introduced after the Prophet's time is a blameworthy innovation, the author's fivefold view and the stricter view he answers both given as Sunni positions with no verdict; the school disagreements he reports described as he reports them; leave out and log his examples that name or point to a sectarian group, his statements that holders of some views disbelieved, his remarks on the motives of those he answers, his disparaging words for common people, for some who call themselves Sufis and for smokers, and the reference to expelling Jews and Christians"
+  - "state the author's rulings in the museum's voice"
+  - "describe only the chapter structure"
+evidence:
+  - "pp. 38-50: linguistic bid'a takes the five rulings; the legal (blameworthy) bid'a is what falls under a general prohibition"
+  - "p. 35: 'بعض العلماء أفتى بأن هذه الأشياء بدعة محدثة'"
+  - "pp. 98-100: Abu Shama, al-Suyuti, Ibn Hajar on the mawlid; Umar al-Lakhmi 'ألف كتابا ... إن عمل المولد بدعة مذمومة'"
+  - "pp. 40-43: examples tied to a group named in the editors' notes, and 'كفر صريح'"
+  - "p. 50: remarks on motives ('حبا في الشهرة ... شبكة يصطاد بها حطام الدنيا')"
+  - "p. 74: a charge of unbelief for mocking the sunna"
+  - "pp. 63, 112, 115: disparaging words for common people's dhikr, for some who call themselves Sufis, and for smokers"
+  - "AGENTS.md: contested topics use the perspectives block; describe, never prescribe"
+status: decided
+step: rule
+decision: "a person's tradition/madhhab/sect is attested only by cited biographical evidence, in descending strength: explicit self-designation; an explicit rijal/tabaqat label («حنفي»/«شافعي»/«شيعي»/«معتزلي»…); inclusion in a single-school tabaqat; the person's own works; rijal-corpus membership and narrator relations; teachers/students/isnads; geography/era as context only, never proof. A judge, model or dataset recommendation (local LLM, islamlab, Wikidata, any aggregator) is a proposal, never an attestation — it may corroborate but cannot satisfy the source requirement alone, and disagreements are audited harder than agreements. Contested markers («يُرمى بالتشيع», «مائل إلى», accusation tags) stay contested/unverified — never flatten to a definitive label. Name, family, birthplace and assumed milieu never count. Doubt resolves to unknown/unverified."
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-tradition-attestation): docs/decisions/tradition-taxonomy.md (evidence hierarchy + defect-tag vocabulary, Muse+Gemini research merged 8 Nov 2026) + rule-faith-two-source + rule-faith-basis."
+rule: "docs/decisions/tradition-taxonomy.md (evidence hierarchy + defect-tag vocabulary, Muse+Gemini research merged 8 Nov 2026) + rule-faith-two-source + rule-faith-basis"
+rule_id: "rule-tradition-attestation"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-tradition-attestation
+chain:
+  depth: 0
+  root_id: "rule:rule-tradition-attestation"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "fa60778479d3bc8e"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-tradition-attestation"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
