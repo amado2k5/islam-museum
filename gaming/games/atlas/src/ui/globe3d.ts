@@ -4,7 +4,10 @@
 //
 // The sphere is seen without perspective and turned by view/sphere.ts, which a test holds to the 2D globe's own
 // projection, so the two canvases are one picture. The map on it is painted here from the same coastline the 2D
-// globe draws (land only, no borders, no names): nothing is downloaded and no photograph of the Earth is used.
+// globe draws (land only, no borders, no names) unless the host serves the globe's own pictures (atlas/globe in
+// the games' media, made from Natural Earth by art/make_atlas_globe.py): then the land carries its shaded relief
+// and its rivers, with the graticule and the coast drawn over it as the painted map had them. No photograph of
+// the Earth is used either way.
 import * as THREE from "three/webgpu";
 import { geoEquirectangular, geoGraticule10, geoPath, type GeoPermissibleObjects } from "d3-geo";
 import { Rng } from "@im/kernel/prng";
@@ -15,6 +18,47 @@ export interface SphereShow extends SphereView {
   height: number;
 }
 const SPACE = 0x070d18;
+
+// Where the games' media is served from, as the emblem and the music already read it; "off" or empty means nowhere.
+const ENV = (import.meta as unknown as { env?: Record<string, string | undefined> }).env;
+const MODELS = ENV?.VITE_MODELS_BASE ?? "/media/models/";
+const MODELS_ON = MODELS !== "off" && MODELS !== "";
+const globeFile = (file: string): string => `${MODELS.endsWith("/") ? MODELS : `${MODELS}/`}atlas/globe/${file}`;
+
+const loadImage = (src: string): Promise<HTMLImageElement> =>
+  new Promise((done, fail) => {
+    const img = new Image();
+    img.onload = () => done(img);
+    img.onerror = () => fail(new Error(`no ${src}`));
+    img.src = src;
+  });
+
+/** Draws the graticule and the coast over a map picture, as the painted map drew them. */
+function decorate(ctx: CanvasRenderingContext2D, land: GeoPermissibleObjects, width: number): void {
+  const path = geoPath(geoEquirectangular().translate([width / 2, width / 4]).scale(width / (2 * Math.PI)), ctx);
+  const k = width / 4096;
+  ctx.beginPath();
+  path(geoGraticule10());
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.09)";
+  ctx.lineWidth = 1.4 * k;
+  ctx.stroke();
+  // Paler water along every coast, as a soft edge and not as bands: it is a drawing of a coast, and no depth is known.
+  for (const [w, a, blur] of [[34, 0.2, 12], [12, 0.2, 4]] as const) {
+    ctx.filter = `blur(${blur * k}px)`;
+    ctx.beginPath();
+    path(land);
+    ctx.strokeStyle = `rgba(150, 210, 235, ${a})`;
+    ctx.lineJoin = "round";
+    ctx.lineWidth = w * k;
+    ctx.stroke();
+  }
+  ctx.filter = "none";
+  ctx.beginPath();
+  path(land);
+  ctx.strokeStyle = "#a9976c";
+  ctx.lineWidth = 1.6 * k;
+  ctx.stroke();
+}
 
 /** Paints the world on a flat sheet, Greenwich at its middle and north at its top. */
 function paint(land: GeoPermissibleObjects, width: number, kind: "colour" | "roughness"): HTMLCanvasElement {
@@ -94,13 +138,11 @@ export class Sphere3D {
     this.renderer = renderer;
 
     // A map of 8,192 across stays sharp when the globe is brought close; a device short of memory gets half of that.
+    // The served pictures come in 4096 and 2048 across, the same split on memory; where they are not served the map
+    // is painted as it always was.
     const memory = (navigator as { deviceMemory?: number }).deviceMemory;
-    const width = memory !== undefined && memory < 8 ? 4096 : 8192;
-    this.mapWidth = width;
-    const colour = new THREE.CanvasTexture(paint(land, width, "colour"));
-    colour.colorSpace = THREE.SRGBColorSpace;
-    colour.anisotropy = 8;
-    colour.wrapS = THREE.RepeatWrapping;
+    const small = memory !== undefined && memory < 8;
+    const colour = (MODELS_ON ? await this.servedColour(land, small ? "2048x1024" : "4096x2048") : null) ?? this.paintedColour(land, small ? 4096 : 8192);
     const rough = new THREE.CanvasTexture(paint(land, 2048, "roughness"));
     rough.wrapS = THREE.RepeatWrapping;
     const material = new THREE.MeshStandardMaterial({ map: colour, roughnessMap: rough, roughness: 1, metalness: 0 });
@@ -136,6 +178,39 @@ export class Sphere3D {
     this.scene.add(stars);
     this.disposables.push(quad, starMaterial);
     this.camera.position.set(0, 0, 30000);
+  }
+
+  /** The globe's served pictures — shaded-relief land and its rivers — with the graticule and coast over them. */
+  private async servedColour(land: GeoPermissibleObjects, size: string): Promise<THREE.CanvasTexture | null> {
+    try {
+      const [colour, rivers] = await Promise.all([loadImage(globeFile(`colour-${size}.webp`)), loadImage(globeFile(`rivers-${size}.webp`))]);
+      const canvas = document.createElement("canvas");
+      canvas.width = colour.naturalWidth;
+      canvas.height = colour.naturalHeight;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return null;
+      ctx.drawImage(colour, 0, 0);
+      ctx.drawImage(rivers, 0, 0);
+      decorate(ctx, land, canvas.width);
+      this.mapWidth = canvas.width;
+      const texture = new THREE.CanvasTexture(canvas);
+      texture.colorSpace = THREE.SRGBColorSpace;
+      texture.anisotropy = 8;
+      texture.wrapS = THREE.RepeatWrapping;
+      return texture;
+    } catch {
+      return null;
+    }
+  }
+
+  /** The map painted here, as the globe has always drawn it. */
+  private paintedColour(land: GeoPermissibleObjects, width: number): THREE.CanvasTexture {
+    this.mapWidth = width;
+    const texture = new THREE.CanvasTexture(paint(land, width, "colour"));
+    texture.colorSpace = THREE.SRGBColorSpace;
+    texture.anisotropy = 8;
+    texture.wrapS = THREE.RepeatWrapping;
+    return texture;
   }
 
   /** Draws the Earth as the 2D globe above it is looking at it. */
