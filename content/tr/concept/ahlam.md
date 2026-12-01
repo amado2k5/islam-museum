@@ -23,11 +23,11 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ## Kur'an'da
 تذكر الأحلام في القرآن في مواضع شتى:
 
-- **قصة يوسف**: رؤيا الصغير بالكواكب والشمس والقمر، ونهي يعقوب عن إخبار الإخوة بها [[passage/quran-12-4|يوسف 4]] [[passage/quran-12-5|5]]، ورؤيا الفتيين في السجن [[passage/quran-12-36|36]]، ورؤيا الملك وما قيل له «أضغاث أحلام» [[passage/quran-12-43|43]] [[passage/quran-12-44|44]]، وقول يعقوب «هذا تأويل رؤياي من قبل قد جعلها ربي حقا» [[passage/quran-12-100|100]].
-- **رؤيا إبراهيم**: «إني أرى في المنام أني أذبحك» و«قد صدقت الرؤيا» [[passage/quran-37-102|الصافات 102]] [[passage/quran-37-105|105]].
-- **رؤيا النبي المحققة**: البشارة برؤيا بدر [[passage/quran-48-27|الفتح 27]]، و«الرؤيا التي أريناك إلا فتنة للناس» [[passage/quran-17-60|الإسراء 60]]، و«إذ يريكهم الله في منامك قليلا» [[passage/quran-8-43|الأنفال 43]].
-- **النوم والنائم**: «ومنامكم بالليل والنهار» [[passage/quran-30-23|الروم 23]]، و«والتي لم تمت في منامها» [[passage/quran-39-42|الزمر 42]].
-- **الأحلام الباطلة**: «أضغاث أحلام» على لسان المشركين [[passage/quran-21-5|الأنبياء 5]]، و«أم تأمرهم أحلامهم بهذا» [[passage/quran-52-32|الطور 32]].
+- **قصة يوسف**: رؤيا الصغير بالكواكب والشمس والقمر، ونهي يعقوب عن إخبار الإخوة بها [[passage/quran-12-4|يوسف 4]] [[passage/quran-12-5|5]]، ورؤيا الفتيين في السجن [[passage/quran-12-36|36]]، ورؤيا الملك وما قيل له «أضغاث أحلام» [[passage/quran-12-43|43]] [[passage/quran-12-44|44]]، وقول يعقوب Yusuf'un eski rüyasının gerçekleştiğini söylemesi hakkındaki ayet [[passage/quran-12-100|100]].
+- **رؤيا إبراهيم**: «إني أرى في المنام أني أذبحك» وAllah'ın İbrahim'e rüyayı yerine getirdiğini ve iyilik edenleri ödüllendirdiğini bildirmesi hakkındaki ayet [[passage/quran-37-102|الصافات 102]] [[passage/quran-37-105|105]].
+- **رؤيا النبي المحققة**: البشارة برؤيا بدر [[passage/quran-48-27|الفتح 27]]، وAllah'ın insanlar için bir imtihan kıldığı rüya hakkındaki ayet [[passage/quran-17-60|الإسراء 60]]، وAllah'ın Peygamber'e düşmanı rüyasında az göstermesi hakkındaki ayet [[passage/quran-8-43|الأنفال 43]].
+- **النوم والنائم**: gece ve gündüz uyumanın Allah'ın âyetlerinden olması hakkındaki ayet [[passage/quran-30-23|الروم 23]]، وAllah'ın ruhları ölümde ve uykuda alması hakkındaki ayet [[passage/quran-39-42|الزمر 42]].
+- **الأحلام الباطلة**: «أضغاث أحلام» على لسان المشركين [[passage/quran-21-5|الأنبياء 5]]، وbu sözü söylemelerine akıllarının mı yol açtığını soran ayet hakkındaki ayet [[passage/quran-52-32|الطور 32]].
 
 {cite:tanzil-quran}
 
@@ -44,8 +44,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 - **رؤيا خالد بن الوليد**: أتاه في المنام فأمره بالتعوذ [[passage/muwatta-31-2737|الموطأ 2737]].
 
 ## التعبير وعلم الأحلام
-كان أهل العلم يفسرون الرؤيا عند أهلها، كما في قصة يوسف التي سئل فيها الملك أصحابه «أفتوني في رؤياي إن كنتم للرؤيا تعبرون» [[passage/quran-12-43|يوسف 43]]. ولهذا الباب كتب مستقلة أشهرها [[work/tafsir-al-ahlam-ibn-sirin|تفسير الأحلام]] المنسوب إلى [[person/muhammad-ibn-sirin|ابن سيرين]]، ويراجع المتحف مناظرته في [[concept/tafsir-al-ahlam-al-yawm|تفسير الأحلام اليوم]] وفتوى [[work/fatwa-islamweb-dreaming-of-blasphemy|رؤيا سب الذات الإلهية]].
+كان أهل العلم يفسرون الرؤيا عند أهلها، كما في قصة يوسف التي سئل فيها الملك أصحابه kralın danışmanlarından rüyasını yorumlamalarını istemesi hakkındaki ayet [[passage/quran-12-43|يوسف 43]]. ولهذا الباب كتب مستقلة أشهرها [[work/tafsir-al-ahlam-ibn-sirin|تفسير الأحلام]] المنسوب إلى [[person/muhammad-ibn-sirin|ابن سيرين]]، ويراجع المتحف مناظرته في [[concept/tafsir-al-ahlam-al-yawm|تفسير الأحلام اليوم]] وفتوى [[work/fatwa-islamweb-dreaming-of-blasphemy|رؤيا سب الذات الإلهية]].
 
 ## Perspektifler
 - **أهل السنة والجماعة:** الرؤيا الصادقة من الله، والحلم من الشيطان، وحديث النفس من النفس؛ ولا يُبنى على الحلم حكم شرعي.
-- **المفسرون:** فسّر بعضهم قوله «أفتوني في رؤياي إن كنتم للرؤيا تعبرون» في قصة يوسف [[passage/quran-12-43|القرآن 12:43]] بأنه إشارة إلى أن الرؤيا كانت معروفة بالتعبير في تلك الأزمنة.
+- **المفسرون:** فسّر بعضهم قوله kralın danışmanlarından rüyasını yorumlamalarını istemesi hakkındaki ayet في قصة يوسف [[passage/quran-12-43|القرآن 12:43]] بأنه إشارة إلى أن الرؤيا كانت معروفة بالتعبير في تلك الأزمنة.

@@ -10,12 +10,12 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Les anges d'Ibrahim sont les invités qui lui ont donné de bonnes nouvelles de la naissance d'Ishaq puis de la naissance de Ya'qub, comme dans [[passage/quran-11-69|Hud 69]], [[passage/quran-15-51|Al-Hijr 51]] et [[passage/quran-51-24|Adh-Dhariyat 24]]. Ils comptent parmi les plus clairement ce qui est issu des rencontres des anges avec les humains dans le Coran {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## L'histoire dans le Coran
-- [[passage/quran-11-69|Hud 69]] : « Et en effet, nos messagers vinrent à Ibrahim avec de bonnes nouvelles. Ils dirent : Paix » — et en elle la venue des messagers de Dieu à Ibrahim avec la bonne nouvelle {cite:tanzil-quran}.
-- [[passage/quran-11-70|Hud 70]] : « Mais lorsqu'ils virent que leurs mains ne l'atteignaient pas, ils les trouvèrent étranges et ressentirent leur peur ; ils dirent : N'ayez pas peur » — et dans celui-ci les visages des invités {cite:tanzil-quran}.
-- [[passage/quran-11-71|Hud 71]] : « Et sa femme était debout, alors elle rit, et Nous lui avons donné de bonnes nouvelles d'Ishaq et après Ishaq, Ya'qub » — et dans celles-ci les bonnes nouvelles de la naissance d'Ishaq et de la naissance de Ya'qub expressément {cite:tanzil-quran}.
+- [[passage/quran-11-69|Hud 69]] — et en elle la venue des messagers de Dieu à Ibrahim avec la bonne nouvelle {cite:tanzil-quran}.
+- [[passage/quran-11-70|Hud 70]] — et dans celui-ci les visages des invités {cite:tanzil-quran}.
+- [[passage/quran-11-71|Hud 71]] — et dans celles-ci les bonnes nouvelles de la naissance d'Ishaq et de la naissance de Ya'qub expressément {cite:tanzil-quran}.
 - [[passage/quran-15-51|Al-Hijr 51]], [[passage/quran-15-52|Al-Hijr 52]] et [[passage/quran-15-53|Al-Hijr 53]] : la répétition de l'histoire dans Al-Hijr, et dans eux « les invités d'honneur d'Ibrahim » et « Nous vous donnons de bonnes nouvelles d'un garçon savant » {cite:tanzil-quran}.
 - [[passage/quran-51-24|Adh-Dhariyat 24]] à [[passage/quran-51-30|Adh-Dhariyat 30]] : dans Adh-Dhariyat, et dans eux « les invités honorables d'Ibrahim » et « Nous lui avons donné de bonnes nouvelles d'un garçon indulgent » et « Ainsi a dit ton Seigneur : Il est le Sage, le Sage » {cite:tanzil-quran}.
-- [[passage/quran-29-31|Al-'Ankabut 31]] : « Et quand Nos messagers vinrent à Ibrahim avec de bonnes nouvelles » — et dans ce contexte un autre contexte des bonnes nouvelles d'Ibrahim {cite:tanzil-quran}.
+- [[passage/quran-29-31|Al-'Ankabut 31]] — et dans ce contexte un autre contexte des bonnes nouvelles d'Ibrahim {cite:tanzil-quran}.
 
 ## Dans les hadiths
 - Dans le récit d'al-Boukhari, Ibrahim accueillit ses invités et massacra pour eux un veau grasson, et que ces invités lui annoncièrent de bonnes nouvelles d'une naissance {cite:sahih-al-bukhari}.
@@ -24,7 +24,7 @@ Les anges d'Ibrahim sont les invités qui lui ont donné de bonnes nouvelles de 
 
 ## Ce qu'ils ont annoncé
 - « Un garçon indulgent » et « un garçon savis » dans Al-Hijr et Adh-Dhariyat, et « Ishaq » expressément dans Hud {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- « Et après Ishaq, Ya'qub » dans [[passage/quran-11-71|Hud 71]] — c'est-à-dire que les bonnes nouvelles couvraient le nouveau-né et celui né après lui {cite:tanzil-quran}.
+- le verset sur l'annonce à l'épouse d'Abraham d'Isaac puis de Jacob dans [[passage/quran-11-71|Hud 71]] — c'est-à-dire que les bonnes nouvelles couvraient le nouveau-né et celui né après lui {cite:tanzil-quran}.
 - Et en tafsir, « un garçon indulgent » est Ishaq, et « Ya'qub » est celui de sa progéniture {cite:tafsir-ibn-kathir}.
 
 ## Avec les exégètes

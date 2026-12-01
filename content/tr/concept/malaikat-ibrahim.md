@@ -10,12 +10,12 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 İbrahim'in melekleri, İshaq'ın doğumunun ve ardından Yakup'un doğumunun müjdesini ona ileden misafirlerdir; örneğin [[passage/quran-11-69|Hud 69]], [[passage/quran-15-51|El-Hijr 51]] ve [[passage/quran-51-24|Adh-Dhariyat 24]]'te olduğu gibi. Kur'an'da {cite:tanzil-quran} ve {cite:tafsir-ibn-kathir} melekler ile insanlar arasındaki en açık karşılaşmalar arasındadırlar.
 
 ## Kur'an'daki Hikaye
-- [[passage/quran-11-69|Hud 69]]: "Ve gerçekten de elçilerimiz İbrahim müjdeyle geldi; 'Selam' dediler" — ve bu, Allah'ın elçilerinin İbrahim'e müjdeyle gelişidir {cite:tanzil-quran}.
-- [[passage/quran-11-70|Hud 70]]: "Ellerinin O'na ulaşmadığını görünce reddettiler; korktular. Dediler ki, 'Korkmayın.'" — Ve içinde misafirlerin yüzleri vardır {cite:tanzil-quran}.
-- [[passage/quran-11-71|Hud 71]]: "Ve karısı ayağa kalktı ve güldü, böylece ona İshak ve Yakup'un halefi hakkında mutlu müjde verdik" — ve içinde İshak'ın doğumunun ve Yakup'un doğumunun açık iyi haberi vardır {cite:tanzil-quran}.
+- [[passage/quran-11-69|Hud 69]] — ve bu, Allah'ın elçilerinin İbrahim'e müjdeyle gelişidir {cite:tanzil-quran}.
+- [[passage/quran-11-70|Hud 70]] — Ve içinde misafirlerin yüzleri vardır {cite:tanzil-quran}.
+- [[passage/quran-11-71|Hud 71]] — ve içinde İshak'ın doğumunun ve Yakup'un doğumunun açık iyi haberi vardır {cite:tanzil-quran}.
 - [[passage/quran-15-51|El-Hicr 51]], [[passage/quran-15-52|Al-Hijr 52]] ve [[passage/quran-15-53|Al-Hijr 53]]: Hikâye Al-Hijr'de tekrar edilir; "ve İbrahim'in misafiri onurlu" ve "Gerçekten de size bilgili bir çocuk hakkında iyi haberler veriyoruz" {cite:tanzil-quran} yer alır.
 - [[passage/quran-51-24|Adh-Dhariyat 24]] 'ten [[passage/quran-51-30|Adh-Dhariyat 30]]'a: Adh-Dhariyat'ta "İbrahim'in onurlu misafiri", "Ona sabırlı bir çocuk müjdesi verdik" ve "Rabbiniz böyle buyurdu; gerçekten de O Bilge, Bilen'dir" {cite:tanzil-quran} yer alır.
-- [[passage/quran-29-31|El-Ankabut 31]]: "Ve elçilerimiz İbrahim müjdeyi getirdiğinde" — ve burada İbrahim'in müjdesinin başka bir bağlamı da yer alır {cite:tanzil-quran}.
+- [[passage/quran-29-31|El-Ankabut 31]] — ve burada İbrahim'in müjdesinin başka bir bağlamı da yer alır {cite:tanzil-quran}.
 
 ## Hadislerde
 - El-Buhari'nin rivayetinde, İbrahim misafirlerini ağırladı ve onlar için şişman bir buzağı kurban etti, misafirler ona yeni doğan bir bebeğin müjdesini verdiler {cite:sahih-al-bukhari}.
@@ -24,7 +24,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Vaaz verdikleri
 - "Ghulam Haleem" ve "Ghulam Alim" El-Hijr ve El-Dhariyat'ta, "İshaq" ise Hud'da {cite:tanzil-quran} {cite:tafsir-ibn-kathir} açıkça yer almaktadır.
-- "Ve İshak Yakup'un arkasından" Hud [[passage/quran-11-71|71]] 'de — yani iyi haber, yeni doğan ve ondan sonra doğan kişiyi kapsıyordu {cite:tanzil-quran}.
+- İbrahim'in eşine İshak'ın ve ondan sonra Yakub'un müjdelenmesi hakkındaki ayet Hud [[passage/quran-11-71|71]] 'de — yani iyi haber, yeni doğan ve ondan sonra doğan kişiyi kapsıyordu {cite:tanzil-quran}.
 - Tafsir'de 'nazik bir çocuk' İshaq'tır ve 'Yakup' onun soyundan gelendir {cite:tafsir-ibn-kathir}.
 
 ## Yorumculara göre
