@@ -1,0 +1,36 @@
+id: dec-20261201-387
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 72f5572f81de
+lane: "microsd-books"
+class: "create-entity"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "Should work records be created for five books by Muhammad Bakhit al-Muti'i whose titles name the Qur'an, using only the title, press and printing year given in the editors' list of his works (source/durari-bahiyya-ahsan-al-qira-azhar-2025, pp. 21-24, list nos. 3, 6, 25, 27, 28), with no description of their contents, no Qur'an text, no verse references and no subject beyond the title?"
+options:
+  - "create the five work records as bibliographic cards: title, press and year as printed, authored relation on person/muhammad-bakhit-mutii, nothing on their contents"
+  - "hold the five titles for the founder"
+evidence:
+  - "p. 21 no. 3: 'حسن البيان في إزالة بعض شبه وردت على القرآن', Matba'at Dar al-Salam, Cairo, 1314 AH"
+  - "p. 21 no. 6: 'الكلمات الحسان في الحروف السبعة وجمع القرآن', al-Matba'a al-Khayriyya 1323/1905"
+  - "p. 23 no. 25: 'تنبيه العقول الإنسانية لما في آيات القرآن من العلوم الكونية والعمرانية', Matba'at al-Sa'ada, year printed as 1924 with the Hijri sign"
+  - "p. 24 no. 27: 'حجة الله على خليقته في بيان حقيقة القرآن وحكم كتابته وترجمته', al-Matba'a al-Yusufiyya, Egypt, 1350/1932"
+  - "p. 24 no. 28: 'توفيق الرحمن للتوفيق بين ما قاله علماء الهيئة وما وجد في الأحاديث الصحيحة وآيات القرآن', Matba'at al-Sa'ada 1341 AH"
+  - "none of the five titles has a work record on main"
+status: founder-docket
+step: policy-gate
+decision: "Qur'an text is never agent-decided"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-quran"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-quran
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-quran"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
