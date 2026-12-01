@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/al-aalam]
+died: { edtf: "1732", calendar: gregorian, precision: year, note: "From Wikidata Q136109301 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/tarsusi-mehmed-efendi), item revision 2462227352, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136109301
 provenance:

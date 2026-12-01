@@ -771,3 +771,35 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-13 | subijavi died 1748 gregorian year <- Wikidata Q136129608 P570 rev 2462227767 refs P854=https://islamansiklopedisi.org.tr/sobicevi
 2026-11-30 | web-wikidata-dates-13 | sulayman-baqirghani born 1091 julian year <- Wikidata Q4076179 P569 rev 2570717957 refs P248=Q36578
 2026-11-30 | web-wikidata-dates-13 | suleyman-celebi born 1351 gregorian year <- Wikidata Q637541 P569 rev 2568221203 refs P248=Q1798125, P854=https://libris.kb.se/katalogisering/97mqzvzt4th6v4v, P854=https://islamansiklopedisi.org.tr/suleyman-celebi-dede
+2026-11-30 | web-wikidata-dates-14 | suleyman-zati died 1761-12-19 (1175-05-22 AH, derived) gregorian day <- Wikidata Q136101775 P570 rev 2462226580 refs P854=https://islamansiklopedisi.org.tr/suleyman-zati
+2026-11-30 | web-wikidata-dates-14 | suleyman-zati born 1684 gregorian year <- Wikidata Q136101775 P569 rev 2462226580 refs P854=https://islamansiklopedisi.org.tr/suleyman-zati
+2026-11-30 | web-wikidata-dates-14 | sutcuzade-isa-efendi died 1637 gregorian year <- Wikidata Q135512243 P570 rev 2462222737 refs P854=https://islamansiklopedisi.org.tr/isa-efendi-sutcuzade
+2026-11-30 | web-wikidata-dates-14 | taha-abd-al-baqi-surur born 1897 gregorian year <- Wikidata Q100259832 P569 rev 2574630764 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-14 | tahira-qurrat-al-ayn born 1817~ gregorian year <- Wikidata Q255221 P569 rev 2571598808 refs P248=Q62101826, P248=Q62100481, P248=Q62100940, P248=Q1350003, P248=Q62099888
+2026-11-30 | web-wikidata-dates-14 | tarafa-ibn-al-abd born 0543~ gregorian year <- Wikidata Q1047131 P569 rev 2574065215 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-14 | tarhoncu-ahmed-pasha born 1592 gregorian year <- Wikidata Q7685991 P569 rev 2562626393 refs P854=https://islamansiklopedisi.org.tr/tarhuncu-ahmed-pasa
+2026-11-30 | web-wikidata-dates-14 | tarsusi-mehmed-efendi died 1732 gregorian year <- Wikidata Q136109301 P570 rev 2462227352 refs P854=https://islamansiklopedisi.org.tr/tarsusi-mehmed-efendi
+2026-11-30 | web-wikidata-dates-14 | tophaneli-mahmud-nuri died 1669 gregorian year <- Wikidata Q135264081 P570 rev 2462222403 refs P854=https://islamansiklopedisi.org.tr/mahmud-nuri-tophaneli
+2026-11-30 | web-wikidata-dates-14 | tophaneli-mahmud-nuri born 1589 gregorian year <- Wikidata Q135264081 P569 rev 2462222403 refs P854=https://islamansiklopedisi.org.tr/mahmud-nuri-tophaneli
+2026-11-30 | web-wikidata-dates-14 | tunuslu-husayn-pasha died 1739-05-25 (1152-02-16 AH, derived) gregorian day <- Wikidata Q136333578 P570 rev 2490401217 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-14 | tunuslu-husayn-pasha born 1705-07-12 (1117-03-20 AH, derived) gregorian day <- Wikidata Q136333578 P569 rev 2490401217 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-14 | ubaydallah-ibn-ahmad-sahib-al-ard died 0993 julian year <- Wikidata Q69785396 P570 rev 2471374545 refs P854=https://freepages.rootsweb.com/~naqobatulasyrof/family/main/des/d11.htm#i15
+2026-11-30 | web-wikidata-dates-14 | uchunju-darwish-ali died 1786 gregorian year <- Wikidata Q136148936 P570 rev 2527289236 refs P854=https://islamansiklopedisi.org.tr/dervis-ali-ucuncu
+2026-11-30 | web-wikidata-dates-14 | uchunju-darwish-ali born 1724 gregorian year <- Wikidata Q136148936 P569 rev 2527289236 refs P854=https://islamansiklopedisi.org.tr/dervis-ali-ucuncu
+2026-11-30 | web-wikidata-dates-14 | urfi-mahmud-aga died 1778 gregorian year <- Wikidata Q136126067 P570 rev 2462227721 refs P854=https://islamansiklopedisi.org.tr/orfi-mahmud-aga
+2026-11-30 | web-wikidata-dates-14 | urfi-mahmud-aga born 1704 gregorian year <- Wikidata Q136126067 P569 rev 2462227721 refs P854=https://islamansiklopedisi.org.tr/orfi-mahmud-aga
+2026-11-30 | web-wikidata-dates-14 | uryani-osman-efendi died 1755 gregorian year <- Wikidata Q136121675 P570 rev 2462227655 refs P854=https://islamansiklopedisi.org.tr/uryani-osman-efendi
+2026-11-30 | web-wikidata-dates-14 | usshakizade-ibrahim-hasib died 1724 gregorian year <- Wikidata Q113775557 P570 rev 2572333541 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-14 | usshakizade-ibrahim-hasib born 1664 gregorian year <- Wikidata Q113775557 P569 rev 2572333541 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-14 | vahyi died 1718-07-20 (1130-08-21 AH, derived) gregorian day <- Wikidata Q136099405 P570 rev 2462226222 refs P854=https://islamansiklopedisi.org.tr/vahyi
+2026-11-30 | web-wikidata-dates-14 | vahyi born 1660-05 gregorian month <- Wikidata Q136099405 P569 rev 2462226222 refs P854=https://islamansiklopedisi.org.tr/vahyi
+2026-11-30 | web-wikidata-dates-14 | valihi died 1588 gregorian year <- Wikidata Q135264061 P570 rev 2462222396 refs P854=https://islamansiklopedisi.org.tr/valihi
+2026-11-30 | web-wikidata-dates-14 | vani-mehmed-efendi born 1592 gregorian year <- Wikidata Q124432996 P569 rev 2462187852 refs P854=https://islamansiklopedisi.org.tr/mehmed-efendi-vani
+2026-11-30 | web-wikidata-dates-14 | vehbi-osman-celebi died 1680 gregorian year <- Wikidata Q136093596 P570 rev 2462225095 refs P854=https://islamansiklopedisi.org.tr/vehbi-osman-celebi
+2026-11-30 | web-wikidata-dates-14 | vujudi died 1612 gregorian year <- Wikidata Q135458539 P570 rev 2462221412 refs P854=https://islamansiklopedisi.org.tr/vucudi
+2026-11-30 | web-wikidata-dates-14 | vusuli-celebi born 1523 gregorian year <- Wikidata Q135518859 P569 rev 2462223379 refs P854=https://islamansiklopedisi.org.tr/vusuli-celebi
+2026-11-30 | web-wikidata-dates-14 | yahya-ibn-adi born 0893 gregorian year <- Wikidata Q3571334 P569 rev 2533408782 refs P248=Q19938912, P248=Q101207543, P248=Q60909659, P248=Q84353965, P248=Q96071920
+2026-11-30 | web-wikidata-dates-14 | yahya-ibn-al-husayn-ibn-al-qasim died 1687 (1099 AH, refine-date qualifier) gregorian year <- Wikidata Q141150165 P570 rev 2563907739 refs P854=https://www.ibnalarabi.com/tarajim/tarjamat.php?id=7417
+2026-11-30 | web-wikidata-dates-14 | yahya-ibn-al-husayn-ibn-al-qasim born 1626 (1035 AH, refine-date qualifier) gregorian year <- Wikidata Q141150165 P569 rev 2563907739 refs P854=https://www.ibnalarabi.com/tarajim/tarjamat.php?id=7417
+2026-11-30 | web-wikidata-dates-14 | yakubzade-mehmed-efendi died 1666-11-15 (1077-05-17 AH, derived) gregorian day <- Wikidata Q136093621 P570 rev 2462225137 refs P854=https://islamansiklopedisi.org.tr/mehmed-efendi-yakubzade
+2026-11-30 | web-wikidata-dates-14 | yaqub-al-mansur-al-muwahhidi born 1160 julian year <- Wikidata Q455739 P569 rev 2532504918 refs P248=Q50358336, P248=Q41705771
