@@ -1,0 +1,43 @@
+id: dec-20261201-315
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 89041518905c
+lane: "web-sources"
+class: "identity"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "Lane web-sources (30 Nov 2026): may an existing person record that authored a work in our graph be linked to an OpenITI author identifier (external_ids.openiti plus source/openiti-corpus, facts-only, registered family) when the OpenITI release metadata (OpenITI_metadata_2025-1-9.tsv) lists, under exactly one non-pseudo author URI, a book whose Arabic title equals or begins with the Arabic title of a work our person authored, AND either the URI's Hijri death year equals our recorded Hijri death year or the corpus author name equals our Arabic label (diacritics folded); candidates with a year conflict, a pseudo author, two museum records on one URI or two URIs are held and not linked. The earlier strict rule (label equals corpus name AND year equals) linked 108 persons on 14 Nov 2026."
+options:
+  - "link under the title-plus-year-or-name rule, hold conflicts and duplicates"
+  - "link only under the earlier strict rule"
+  - "hold all for the founder"
+evidence:
+  - "data/source/openiti-corpus.yaml reliability_note (strict rule)"
+  - "dec-20261114-277 (founder approval of lane B OpenITI registration)"
+  - "schema/external-id-patterns.yaml openiti pattern"
+  - "AGENTS.md: reuse before you create; external ids where the match is unambiguous"
+  - "92 candidates from the matcher, of which 70 have year-equal plus title-equal under a single URI"
+status: decided
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

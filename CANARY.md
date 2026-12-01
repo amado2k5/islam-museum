@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Data
+- **Ten more scholars now carry their OpenITI author identifier, and fifteen of their books carry the matching OpenITI text identifier.** Among them are al-Ash'ari, Abu Ishaq al-Shirazi, al-Shatibi, Abu Nu'aym al-Isfahani and Abd al-Haqq Dihlawi. Each link was read from the OpenITI release metadata (2025.1.9): the corpus author's Hijri death year matches ours and one of their books in our graph has the same Arabic title in the corpus, so readers and tools can go from the card to the machine-readable text.
 - **Kastamonu Province now carries a second, cited source from the iDAI.gazetteer.** It is tied to the gazetteer's own administrative-unit record, so it no longer rests on a single Wikidata line. Its existing coordinates and sources stay as they were.
 ### Fixed
 - **The Golden Age's sheets take the keyboard with them.** Help, the chapter brief and the end of a chapter now put focus on their first control when they open, so the first Tab stays inside the sheet (found by the release check of 1 December 2026).
