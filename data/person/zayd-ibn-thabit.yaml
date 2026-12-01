@@ -5,8 +5,8 @@ label: { en: "Zayd ibn Thabit", ar: "زيد بن ثابت" , ur: "زید بن ث
 names:
   - { kind: full, lang: ar, value: "زيد بن ثابت بن الضحاك الخزرجي" }
 gender: male
-born: { edtf: "0611~", calendar: julian, precision: year, status: tradition, note: "About eleven years old at the Hijra.", sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0665", hijri: "0045", calendar: julian, precision: year, status: debated, derived: true, note: "45 AH per the majority; also 42, 43, 51, 52 or 55 — Abu Hurayra mourned him as the learned man of this umma (al-Isaba p. 510); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+born: { edtf: "0611~", calendar: julian, precision: year, status: tradition, note: "About eleven years old at the Hijra. The TDV İslâm Ansiklopedisi article 'ZEYD b. SÂBİT' by Bünyamin Erul (https://islamansiklopedisi.org.tr/zeyd-b-sabit, read 1 December 2026) gives his birth in Medina eleven years before the hijra (611).", sources: [source/tdv-zeyd-b-sabit, source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0665", hijri: "0045", calendar: julian, precision: year, status: debated, derived: true, note: "45 AH per the majority; also 42, 43, 51, 52 or 55 — Abu Hurayra mourned him as the learned man of this umma (al-Isaba p. 510); CE year converted from the Hijri. The TDV İslâm Ansiklopedisi article 'ZEYD b. SÂBİT' by Bünyamin Erul (https://islamansiklopedisi.org.tr/zeyd-b-sabit, read 1 December 2026) heads the entry with 45/665 marked uncertain (\"[?]\") and records reports of 45, 51 or 55; the article is not cited for the death date, which stays as it is.", sources: [source/ibn-hajar-isaba] }
 roles: [companion, scholar]
 traditions: [sunni]
 summary:
@@ -28,7 +28,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md)." }
 relations:
-  - { type: born_in, target: place/medina }
+  - { type: born_in, target: place/medina, sources: [source/tdv-zeyd-b-sabit] }
   - { type: died_in, target: place/medina }
   - { type: member_of, target: group/khazraj }
   - { type: member_of, target: group/ansar }
@@ -41,7 +41,7 @@ relations:
 external_ids:
   wikidata: Q144302
   viaf: "70496365"
-sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/fihrist-ibn-al-nadim, source/sahih-al-bukhari, source/ibn-hajar-isaba, source/encyclopaedia-of-islam-2, source/wikidata]
+sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/fihrist-ibn-al-nadim, source/sahih-al-bukhari, source/ibn-hajar-isaba, source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-zeyd-b-sabit]
 importance: 1
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 

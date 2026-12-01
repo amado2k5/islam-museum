@@ -9,8 +9,8 @@ names:
   - { kind: nisba, lang: ar, value: "الزرعي" }
   - { kind: nisba, lang: ar, value: "الدمشقي" }
 gender: male
-born: { edtf: "1292-01-29", hijri: "0691-02-07", calendar: julian, precision: day, status: tradition, derived: true, sources: [source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993], note: "٧ صفر ٦٩١هـ/٢٩ يناير ١٢٩٢م {cite:encyclopaedia-of-islam-2 vol. 3 p. 853}؛ سنة ٦٩١ {cite:durar-kamina-jil-1993 3/400}؛ التحويل مشتق." }
-died: { edtf: "1350-09-16~", hijri: "0751-07-13", calendar: julian, precision: day, status: tradition, derived: true, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2], note: "في ثالث عشر رجب ٧٥١هـ {cite:durar-kamina-jil-1993 3/403}؛ وعند EI2: ٢٣ رجب ٧٥١هـ/٢٦ سبتمبر ١٣٥٠م {cite:encyclopaedia-of-islam-2 vol. 3 p. 855}؛ التحويل مشتق." }
+born: { edtf: "1292-01-29", hijri: "0691-02-07", calendar: julian, precision: day, status: tradition, derived: true, note: "٧ صفر ٦٩١هـ/٢٩ يناير ١٢٩٢م {cite:encyclopaedia-of-islam-2 vol. 3 p. 853}؛ سنة ٦٩١ {cite:durar-kamina-jil-1993 3/400}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'İBN KAYYİM el-CEVZİYYE' by H. Yunus Apaydın and Yusuf Şevki Yavuz (https://islamansiklopedisi.org.tr/ibn-kayyim-el-cevziyye, read 1 December 2026) gives the same day, 7 Safar 691 (29 January 1292), probably in Damascus.", sources: [source/tdv-ibn-kayyim-el-cevziyye, source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993] }
+died: { edtf: "1350-09-16~", hijri: "0751-07-13", calendar: julian, precision: day, status: tradition, derived: true, note: "في ثالث عشر رجب ٧٥١هـ {cite:durar-kamina-jil-1993 3/403}؛ وعند EI2: ٢٣ رجب ٧٥١هـ/٢٦ سبتمبر ١٣٥٠م {cite:encyclopaedia-of-islam-2 vol. 3 p. 855}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'İBN KAYYİM el-CEVZİYYE' by H. Yunus Apaydın and Yusuf Şevki Yavuz (https://islamansiklopedisi.org.tr/ibn-kayyim-el-cevziyye, read 1 December 2026) gives the same day, 13 Rajab 751 (16 September 1350), with burial beside his mother in the Bab al-Saghir cemetery in Damascus.", sources: [source/tdv-ibn-kayyim-el-cevziyye, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
 roles: [scholar, jurist, preacher]
 traditions: [sunni]
 summary:
@@ -30,9 +30,9 @@ story_roles:
   - { role: jurist, status: tradition, sources: [source/encyclopaedia-of-islam-2] }
   - { role: preacher, status: tradition, sources: [source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993] }
 relations:
-  - { type: buried_in, target: place/bab-al-saghir-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: born_in, target: place/damascus, sources: [source/encyclopaedia-of-islam-2] }
-  - { type: died_in, target: place/damascus, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
+  - { type: buried_in, target: place/bab-al-saghir-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibn-kayyim-el-cevziyye] }
+  - { type: born_in, target: place/damascus, sources: [source/encyclopaedia-of-islam-2, source/tdv-ibn-kayyim-el-cevziyye] }
+  - { type: died_in, target: place/damascus, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/tdv-ibn-kayyim-el-cevziyye] }
   - { type: student_of, target: person/ibn-taymiyya, sources: [source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993] }
   - { type: student_of, target: person/safi-al-din-al-hindi, sources: [source/durar-kamina-jil-1993] }
   - { type: authored, target: work/ilam-al-muwaqqiin, sources: [source/kashf-zunun-furqan] }
@@ -54,7 +54,7 @@ external_ids:
   wikidata: Q119679
   viaf: "56722174"
   openiti: "0751IbnQayyimJawziyya"
-sources: [source/kashf-zunun-furqan, source/assabile-omar-abdelkafy, source/assabile-tareq-al-suwaidan, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/al-bidaya-wal-nihaya, source/assabile-abu-ishaq-alheweny, source/assabile-abd-al-rahman-mansour, source/wikidata, source/openiti-corpus]
+sources: [source/kashf-zunun-furqan, source/assabile-omar-abdelkafy, source/assabile-tareq-al-suwaidan, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/al-bidaya-wal-nihaya, source/assabile-abu-ishaq-alheweny, source/assabile-abd-al-rahman-mansour, source/wikidata, source/openiti-corpus, source/tdv-ibn-kayyim-el-cevziyye]
 provenance:
   layer: own-research
   source: "Encyclopaedia of Islam 2nd ed. vol. 3, printed pp. 853-855, art. IBN KAYYIM AL-DJAWZIYYA (F. de la Granja) — harvest OCR; Ibn Hajar, al-Durar al-Kamina, Dar al-Jil 1993, j.3 pp. 400-403, entry 1067 (harvest OCR); kashf al-zunun; assabile omar-abdelkafy sharh-ketab; assabile al-mubdioune ep15 lecture (2026-10 transcription)"
