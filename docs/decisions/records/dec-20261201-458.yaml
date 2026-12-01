@@ -1,0 +1,43 @@
+id: dec-20261201-458
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: b0aebde5f091
+lane: "microsd-books"
+class: "date"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "How should the author's death date and the treatise's composition year be recorded, when the edition gives the death as 11 Dhu al-Qa'da 1204 AH and the composition year as 1189 AH, both in the Hijri calendar only, and al-Zirikli prints the death as 1204 AH with 1790 CE beside it?"
+options:
+  - "record the death with the Hijri day from the edition and the Gregorian year exactly as al-Zirikli prints it, and give the composition year in Hijri in the prose only, converting nothing"
+  - "convert the Hijri dates to Gregorian"
+  - "leave the dates out"
+evidence:
+  - "edition p. 31 (image): 'توفي في الحادي عشر من شهر ذي القعدة سنة (1204هـ)، ودفن بقرافة المجاورين بالقاهرة'"
+  - "edition p. 1: 'المتوفى سنة 1204هـ'"
+  - "edition p. 33 (image) and p. 65: written in 1189 AH, the author's own statement"
+  - "edition p. 17: born in the 12th century AH; no biographer gives the date"
+  - "al-Zirikli vol. 3 p. 131: '(000 - 1204 ه = 000 - 1790 م)'"
+status: decided
+step: rule
+decision: "never invent a date: EDTF + Hijri string + calendar + precision; conversions marked derived; one source is enough, a doubt is flagged honestly"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-dates): AGENTS.md (dates rule)."
+rule: "AGENTS.md (dates rule)"
+rule_id: "rule-dates"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-dates
+chain:
+  depth: 0
+  root_id: "rule:rule-dates"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e975bc0f8e7c7148"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-dates"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
