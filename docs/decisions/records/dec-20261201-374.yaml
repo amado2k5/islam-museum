@@ -1,0 +1,40 @@
+id: dec-20261201-374
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: f27d38ce9c45
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "For the concept page on logic, two cited sources describe its standing: the 2025 al-Azhar foreword to Risala fi al-Mu'arrifat praises logic and lists Azhar scholars who wrote on it, and al-Ghazali's al-Munqidh says logic neither affirms nor denies anything in religion and is of the same kind as the theologians' study of proofs, while warning that admirers of logic may wrongly trust the philosophers' metaphysics. Other Sunni scholars are known to have opposed the study of logic, but no source for that view has been read in this run. How should the page present the standing of logic?"
+options:
+  - "report each source's view attributed to it (the foreword's praise, al-Ghazali's view and his warning), say plainly that the study of logic was debated among Muslim scholars without naming unread critics or giving a verdict, and leave out al-Ghazali's takfir and tabdi' judgments on the philosophers"
+  - "report only the definition and contents of logic, with no account of its standing"
+evidence:
+  - "source/risala-fi-al-muarrifat-azhar-2025 foreword pp. 5-7 (al-Jundi): logic governs thought; Azhar authors on logic listed; al-Farabi's Ihsa' al-Ulum quoted on logic"
+  - "source/munqidh-ghazali-site-2002 pp. 16-17: al-Ghazali on al-mantiqiyyat (no bearing on religion by negation or affirmation; same kind as the theologians' study of proofs; a harm for those who trust the philosophers' metaphysics because of it)"
+  - "precedent: microsd-muarrifat-1 foreword framing (characterisation of logic's critics left out)"
+status: decided
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
