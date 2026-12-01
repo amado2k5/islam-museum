@@ -5,7 +5,8 @@ names:
   - { kind: full, lang: ar, value: "مراد الثالث بن سليم الثاني" }
 gender: male
 roles: [ruler, caliph]
-died: { edtf: "1595-01-16", calendar: julian, precision: day, status: tradition, sources: [source/dawlat-uthmaniyya-salabi], note: "توفي ١٦ كانون الثاني ١٥٩٥م عن نحو ٤٩ عاماً ودُفن في فناء آيا صوفيا." }
+born: { edtf: "1546-07-04", hijri: "0953-05-05", calendar: julian, precision: day, status: historical, note: "Day from the TDV İslâm Ansiklopedisi article 'MURAD III' by Bekir Kütükoğlu (https://islamansiklopedisi.org.tr/murad-iii, read 1 December 2026): 5 Jumada al-Ula 953 (4 July 1546), at the Bozdağ summer pasture while his father Selim II was governor of Saruhan at Manisa. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-murad-iii] }
+died: { edtf: "1595-01-16", calendar: julian, precision: day, status: tradition, note: "توفي ١٦ كانون الثاني ١٥٩٥م عن نحو ٤٩ عاماً ودُفن في فناء آيا صوفيا. The TDV İslâm Ansiklopedisi article 'MURAD III' by Bekir Kütükoğlu (https://islamansiklopedisi.org.tr/murad-iii, read 1 December 2026) gives 6 Jumada al-Ula 1003 (17 January 1595), with burial in the Hagia Sophia precinct; the value here is kept and the article's day is recorded beside it.", sources: [source/dawlat-uthmaniyya-salabi] }
 summary:
   ar: "السلطان مراد الثالث ⁦(٩٨٢–١٠٠٣هـ/١٥٧٤–١٥٩٥م)⁩؛ اهتم بفنون العلم والأدب والشعر وأتقن التركية والعربية والفارسية ومال إلى التصوف. من أول أعماله أمرٌ بمنع شرب الخمور فثار الإنكشاريون واضطروه لرفع الأمر — علامة مبكرة على ضعف الدولة. في عهده صارت بولونيا تحت الحماية العثمانية سنة ٩٨٣هـ، وقُطعت مفازات القوقاز وفُتحت تفليس والكرج سنة ٩٨٥هـ ودخل العثمانيون تبريز سنة ٩٩٣هـ، وصالح الشاه عباس على التنازل عن تلك البلاد وعلى ألا يُسبَّ الخلفاء الراشدون في مملكته. واقترح مراد على السعديين في رجب ٩٨٨هـ/سبتمبر ١٥٨٠م — في رسالتين — عقد تحالف عسكري ضد الإسبان بثلاثمائة غراب سلطاني وجيش عثماني تُستفتح به بلاد الأندلس، ثم لما استعد المنصور للمواجهة وقارب اتفاقاً مع إسبانيا قبل مراد الأمر الواقع وأمر قلج علي بالتخلي عن المغرب {cite:dawlat-uthmaniyya-salabi p. 270-271}. وفي عهده قُتل الصدر الأعظم صوقللي محمد باشا بدسائس الحاشية ففتح موته باباً للشر في تنصيب الصدور وعزلهم. وتوفي في ١٦ كانون الثاني ١٥٩٥م عن نحو تسعة وأربعين عاماً ودُفن في فناء آيا صوفيا {cite:dawlat-uthmaniyya-salabi p. 292-294}."
   en: "Murad III (r. 982–1003/1574–1595) — trilingual poet-sultan; saw Poland placed under Ottoman protection, Tiflis and Tabriz taken from the Safavids, and in two Rajab 988/September 1580 letters offered the Sa'dids 300 sultanic galleys and an army to recover al-Andalus — then, facing al-Mansur's readiness and his near-agreement with Spain, ordered Uluj Ali to stand down {cite:dawlat-uthmaniyya-salabi p. 270-271}. Sokollu's assassination in his reign opened the era of palace-made grand viziers. Buried in Hagia Sophia's courtyard {cite:dawlat-uthmaniyya-salabi p. 292-294}."
@@ -23,11 +24,12 @@ relations:
   - { type: successor_of, target: person/selim-ii-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: born_in, target: place/manisa, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q147089)" }
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
+  - { type: buried_in, target: building/hagia-sophia, sources: [source/tdv-murad-iii] }
 external_ids:
   nomisma: "murad_iii"
   wikidata: Q159934
   viaf: "266879898"
-sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata, source/tdv-murad-iii]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 292-294"
