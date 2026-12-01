@@ -17,24 +17,30 @@ summary:
 roles: [scholar, writer]
 wings: [people]
 born:
-  edtf: "1889"
+  edtf: "1889-12-15"
+  hijri: "1307-04-21"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-mahmoud-abu-rayya]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'EBÛ REYYE' by Nûreddîn Itr and M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ebu-reyye, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-ebu-reyye, source/wikipedia-mahmoud-abu-rayya]
 died:
-  edtf: "1970"
+  edtf: "1970-12-11"
+  hijri: "1390-10-12"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-mahmoud-abu-rayya]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'EBÛ REYYE' by Nûreddîn Itr and M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ebu-reyye, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-ebu-reyye, source/wikipedia-mahmoud-abu-rayya]
 relations: []
 faith:
   - value: sunni
     basis: documented
     note: "Egyptian scholar trained in Sunni sciences; his radical critique of hadith transmission was contested by scholars but he remained within the fold of Islamic scholarship per the record."
     sources: [source/wikipedia-mahmoud-abu-rayya]
-sources: [source/wikipedia-mahmoud-abu-rayya]
+sources: [source/wikipedia-mahmoud-abu-rayya, source/tdv-ebu-reyye]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
