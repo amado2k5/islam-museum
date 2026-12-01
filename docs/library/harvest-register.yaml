@@ -991,9 +991,9 @@ books:
     physical: {pages: 144}
     ocr: {state: complete, failed_pages: 144, unzipped_location: ocr/al-azhar-magmaa/أهل القبلة كلهم موحدون.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-144]}
+    ingestion: {state: ingested, graph_ids: [work/ahl-al-qibla-kulluhum-muwahhidun, source/ahl-al-qibla-azhar-2025, person/muhammad-zaki-ibrahim]}
+    completion: ingested
     unverified:
     - author
     - edition
