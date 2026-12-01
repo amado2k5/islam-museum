@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
-sources: [source/al-aalam, source/biblissima]
+sources: [source/al-aalam, source/biblissima, source/tdv-hazin-ali-b-muhammed]
 external_ids:
   wikidata: Q17521123
   biblissima: "Q16866"
@@ -32,7 +32,10 @@ provenance:
 status:
   review: draft
   completeness: 1
-born: { edtf: "1279", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi / Ibn Hajar (al-Durar al-Kamina 3/209; d. 741 AH) Confirmed on 13 November 2026 against Wikidata Q17521123 (P569, a statement with a reference), item revision 2567800821.", sources: [source/wikidata] }
-died: { edtf: "1341", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi / Ibn Hajar (al-Durar al-Kamina 3/209; d. 741 AH) Confirmed on 13 November 2026 against Wikidata Q17521123 (P570, a statement with a reference), item revision 2567800821.", sources: [source/wikidata] }
+born: { edtf: "1279", hijri: "0678", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi / Ibn Hajar (al-Durar al-Kamina 3/209; d. 741 AH) Confirmed on 13 November 2026 against Wikidata Q17521123 (P569, a statement with a reference), item revision 2567800821. The TDV İslâm Ansiklopedisi article 'HÂZİN, Ali b. Muhammed' by Ali Eroğlu (https://islamansiklopedisi.org.tr/hazin-ali-b-muhammed, read 1 December 2026) gives 678 (1279), at Baghdad.", sources: [source/tdv-hazin-ali-b-muhammed, source/wikidata] }
+died: { edtf: "1341-01-19", hijri: "0741-07-30", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-Dhahabi / Ibn Hajar (al-Durar al-Kamina 3/209; d. 741 AH) Confirmed on 13 November 2026 against Wikidata Q17521123 (P570, a statement with a reference), item revision 2567800821. Day from the TDV İslâm Ansiklopedisi article 'HÂZİN, Ali b. Muhammed' by Ali Eroğlu (https://islamansiklopedisi.org.tr/hazin-ali-b-muhammed, read 1 December 2026): the end of Rajab 741 (19 January 1341), at Aleppo, where he was buried in the Sufis' cemetery; the year agrees with the earlier date. The article prints the Gregorian day and the Hijri month; the Hijri day here (the 30th) is derived by the tabular conversion, which gives 19 January 1341 in the Julian calendar.", sources: [source/tdv-hazin-ali-b-muhammed, source/wikidata] }
 relations:
-  - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/al-aalam, source/tdv-hazin-ali-b-muhammed], confidence: low }
+  - { type: born_in, target: place/baghdad, sources: [source/tdv-hazin-ali-b-muhammed] }
+  - { type: lived_in, target: place/damascus, sources: [source/tdv-hazin-ali-b-muhammed] }
+  - { type: died_in, target: place/aleppo, sources: [source/tdv-hazin-ali-b-muhammed] }

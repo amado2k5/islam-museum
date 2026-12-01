@@ -11,16 +11,16 @@ summary:
   id: "Menurut al-Baladhuri: Khalid ibn al-Walid mengirimnya ke Banqia, di mana ia bertemu dengan kuda-kuda orang asing yang menunggang Farrakhabnadhaz, mengalahkan mereka, membunuh Farrakhbandhadh, dan mundur saat ia terluka di Ain al-Tamar, yang menyebabkan ia meninggal—konon Khalid bertemu Farrakhbandhadh sendiri dan kabar gembira bersamanya—dan ia telah bersaksi untuk Khuraim ibn Aws di atas putri Baqila bersama Muhammad ibn Maslamah."
 wings: [people]
 gender: male
-died: { edtf: "0633~", calendar: julian, precision: year, status: tradition, derived: true, note: "مات بعين التمر من جراحته سنة 12 ⁦(البلاذري ص 342)⁩. التحويل مشتق." }
+died: { edtf: "0633~", hijri: "0012", calendar: julian, precision: year, status: tradition, derived: true, note: "مات بعين التمر من جراحته سنة 12 ⁦(البلاذري ص 342)⁩. التحويل مشتق. The TDV İslâm Ansiklopedisi article 'BEŞÎR b. SA‘D' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/besir-b-sad, read 1 December 2026) prints 12 (633) in its heading and says that he fell as a martyr in Khalid ibn al-Walid's campaign of Ayn al-Tamr, after the Iraq campaign of 633.", sources: [source/tdv-besir-b-sad] }
 relations:
-  - { type: died_in, target: place/ayn-al-tamr, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: died_in, target: place/ayn-al-tamr, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-besir-b-sad] }
   - { type: participated_in, target: event/baniqya-sulh, role: "المبعوث الأول المقتول جراحته", sources: [source/futuh-buldan-maarif-1407] }
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 342"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-27
-sources: [source/futuh-buldan-maarif-1407, source/wikidata]
+sources: [source/futuh-buldan-maarif-1407, source/wikidata, source/tdv-besir-b-sad]
 external_ids:
   wikidata: Q124744455
   viaf: "152855353"

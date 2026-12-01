@@ -20,12 +20,13 @@ wings: [people]
 tags: [arabiyya-browser, arabiyya-scholars]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-born: { edtf: "802", hijri: "0186", calendar: julian, precision: year, derived: true, note: "186 AH / 802 as printed in al-Zirikli, al-A'lam, entry Ibn al-Sikkit (vol. 8 p. 195, OpenITI page tag PageV08P195), read 14 Nov 2026; agrees with Wikidata Q6533780 (P569, revision 2547943809).", sources: [source/al-aalam, source/wikidata] }
-died: { edtf: "858", hijri: "0244", calendar: julian, precision: year, derived: true, note: "244 AH / 858 in al-A'lam (same entry); al-Dhahabi, Siyar a'lam al-nubala' (summary of deaths by year, year 244 AH) lists Ya'qub ibn al-Sikkit under 244, read 14 Nov 2026. Identity check: this card is Ya'qub ibn Ishaq ibn al-Sikkit, not Ibn al-Quff (d. 685 AH), a mismatch that came from an earlier web-source batch.", sources: [source/al-aalam, source/siyar-alam-nubala, source/wikidata] }
+born: { edtf: "802", hijri: "0186", calendar: julian, precision: year, derived: true, note: "186 AH / 802 as printed in al-Zirikli, al-A'lam, entry Ibn al-Sikkit (vol. 8 p. 195, OpenITI page tag PageV08P195), read 14 Nov 2026; agrees with Wikidata Q6533780 (P569, revision 2547943809). The TDV İslâm Ansiklopedisi article 'İBNÜ’s-SİKKÎT' by Nasuhi Ünal Karaarslan (https://islamansiklopedisi.org.tr/ibnus-sikkit, read 1 December 2026) says that he was born at Baghdad in about 186 (802); the year here agrees, and the article's approximate form is recorded beside it.", sources: [source/al-aalam, source/wikidata] }
+died: { edtf: "0858-10-17", hijri: "0244-07-05", calendar: julian, precision: day, derived: true, note: "244 AH / 858 in al-A'lam (same entry); al-Dhahabi, Siyar a'lam al-nubala' (summary of deaths by year, year 244 AH) lists Ya'qub ibn al-Sikkit under 244, read 14 Nov 2026. Identity check: this card is Ya'qub ibn Ishaq ibn al-Sikkit, not Ibn al-Quff (d. 685 AH), a mismatch that came from an earlier web-source batch. Day from the TDV İslâm Ansiklopedisi article 'İBNÜ’s-SİKKÎT' by Nasuhi Ünal Karaarslan (https://islamansiklopedisi.org.tr/ibnus-sikkit, read 1 December 2026): 5 Rajab 244 (17 October 858), when he was killed on the orders of the caliph al-Mutawakkil; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibnus-sikkit, source/al-aalam, source/siyar-alam-nubala, source/wikidata] }
 relations:
-  - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibnus-sikkit] }
   - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/siyar-alam-nubala, source/nihayat-al-arab-nuwayri-vol3-scan, source/wikidata]
+  - { type: lived_in, target: place/baghdad, sources: [source/tdv-ibnus-sikkit] }
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/siyar-alam-nubala, source/nihayat-al-arab-nuwayri-vol3-scan, source/wikidata, source/tdv-ibnus-sikkit]
 external_ids:
   wikidata: Q6533780
   viaf: "90074394"
