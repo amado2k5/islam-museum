@@ -2,30 +2,38 @@ id: dec-20261201-323
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: 4f258b05e02d
+question_hash: 6818e1e35245
 lane: "microsd-books"
-class: "source-admission"
+class: "inclusion"
 modality: "repo"
-domain: "sources"
+domain: "safety"
 mode: "conservative"
-question: "Should the 2025 first edition of al-Tuhfa al-Mardiyya fi al-Aqa'id al-Tawhidiyya, published by al-Azhar's Islamic Research Academy in its Ihya' al-Turath series (48 pages, legal deposit 2025/20347), read through its local Apple Vision OCR text, be admitted as a primary source record for the work, its author and its contents, citing the printed page numbers (which equal the PDF pages), with a reliability note that the OCR garbles the ISBN and some verse numbers?"
+question: "Should a new person record be created for Ali ibn Mustafa ibn Ali al-Mushayrifi, the author of al-Tuhfa al-Mardiyya, whose only known facts come from his own colophon (name, Shafi'i school, al-Mushayrifi by town, book finished 1 Jumada al-Akhira 1349 AH), with faith recorded as sunni-shafii on the basis self-identified from his words 'al-Shafi'i madhhaban', no birth or death date, and the publisher's note that no biography of him was found?"
 options:
-  - "admit as a primary source with a reliability note; record the deposit number, not the garbled ISBN"
-  - "do not admit"
+  - "create the person record with only the colophon facts, faith sunni-shafii basis self-identified, cited to p. 46"
+  - "do not create a person record; name the author only in the work's prose"
 evidence:
-  - "/Volumes/exmicroSD/islam-museum-harvest/ocr/al-azhar-magmaa (title page p.1, cataloguing page p.2)"
-  - "docs/sources-policy.md"
-  - "docs/agents/publication-standard.md"
+  - "source/tuhfa-mardiyya-azhar-2025 p. 46 (colophon), p. 11 (publisher's note)"
+  - "AGENTS.md (a person's faith is recorded only with its basis)"
 status: decided
-step: safe-default
-decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
-confidence: 0.4
+step: rule
+decision: "a person's faith is recorded only on two independent sources attesting it for the person himself; office, headship, descent, movement membership, infobox-only values, teacher lineages and aggregator rows never count; where sources say only 'Shia' and context supports a branch, the founder's mapping gives shia-twelver documented with the mapping stated — otherwise unknown"
+confidence: 0.9
 reversible: true
-rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
-needs_precedent: true
+rationale: "Answered by a standing repository rule (rule-faith-two-source): Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')."
+rule: "Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')"
+rule_id: "rule-faith-two-source"
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.895,"top_precedent_id":"dec-20261108-181","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
+derived_from:
+  - rule:rule-faith-two-source
+chain:
+  depth: 0
+  root_id: "rule:rule-faith-two-source"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "90b397badcd6b30d"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-faith-two-source"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -37,7 +37,8 @@ relations:
   - { type: translated_as, target: work/de-motu-stellarum-plato-tiburtinus, sources: [source/nallino-albatenii-opus-astronomicum] }
   - { type: has_commentary, target: work/jala-al-adhhan-fi-zij-al-battani, sources: [source/nallino-albatenii-opus-astronomicum] }
   - { type: exemplifies, target: concept/zij, sources: [source/nallino-albatenii-opus-astronomicum] }
-sources: [source/nallino-albatenii-opus-astronomicum, source/zij-sabi-nallino-byblion]
+openiti_uri: "0317IbnJabirBattani.Zij"
+sources: [source/nallino-albatenii-opus-astronomicum, source/zij-sabi-nallino-byblion, source/openiti-corpus]
 provenance:
   layer: own-research
   source: "source/nallino-albatenii-opus-astronomicum Latin preface scan pp. 17–71; source/zij-sabi-nallino-byblion scan pp. 1–7"

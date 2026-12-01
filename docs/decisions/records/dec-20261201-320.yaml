@@ -2,19 +2,20 @@ id: dec-20261201-320
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: a58490e4457b
+question_hash: 132ad942f6eb
 lane: "microsd-books"
-class: "content-framing"
+class: "source-admission"
 modality: "repo"
-domain: "safety"
+domain: "sources"
 mode: "conservative"
-question: "When the work page for al-Munqidh min al-Dalal describes the author's judgements (that the philosophers are to be declared unbelievers on three questions and innovators on seventeen, his account of the people of ta'lim, and his report that Ibn Sina allowed himself wine as medicine), should these be written as the author's attributed statements as neutral docent description, with no verdict from the museum?"
+question: "Should a digital Arabic text of al-Ghazali's al-Munqidh min al-Dalal, prepared in 2002 for an al-Ghazali website from the al-Warraq text and compared against the 1988 Dar al-Kutub al-Ilmiyya edition (ed. Ahmad Shams al-Din) and the Ayyad and Saliba edition, be admitted as a source record for the work's own content, with its PDF page numbers as citations and a reliability note saying the edition is a web compilation?"
 options:
-  - "write each as the author's own attributed statement, cited to the page, no museum verdict"
-  - "leave these judgements out of the page"
+  - "admit as a primary-text source with a reliability note naming the compilers and the two printed editions it was compared with"
+  - "do not admit; wait for a printed edition"
 evidence:
-  - "AGENTS.md Voice and scope"
-  - "docs/agents/content-standards.md"
+  - "/Volumes/exmicroSD/islam-museum-harvest/books/munqidh-ghazali (p.52 editor's note)"
+  - "docs/sources-policy.md"
+  - "docs/agents/publication-standard.md"
 status: decided
 step: rule
 decision: "never guess an external id: if the QID or identifier cannot be confirmed from a live source, omit the field and state the gap in provenance — the wave-1 fail-closed precedent"

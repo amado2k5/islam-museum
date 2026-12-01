@@ -2,39 +2,30 @@ id: dec-20261201-324
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: 5e59e646f89d
+question_hash: 4f258b05e02d
 lane: "microsd-books"
-class: "content-framing"
+class: "source-admission"
 modality: "repo"
-domain: "safety"
+domain: "sources"
 mode: "conservative"
-question: "The book defines God's unlikeness to created things as having no place, above or below, and the 2025 publisher's bracketed note says that texts whose surface suggests likeness must be turned from their apparent meaning by consensus of the salaf and khalaf, against the anthropomorphists. Should the work page report this as the book's and publisher's own attributed position, without a museum verdict, and point to the existing museum page on the salaf and khalaf approaches to such attributes for the other positions, rather than labelling the book with a named theological school the source does not name?"
+question: "Should the 2025 first edition of al-Tuhfa al-Mardiyya fi al-Aqa'id al-Tawhidiyya, published by al-Azhar's Islamic Research Academy in its Ihya' al-Turath series (48 pages, legal deposit 2025/20347), read through its local Apple Vision OCR text, be admitted as a primary source record for the work, its author and its contents, citing the printed page numbers (which equal the PDF pages), with a reliability note that the OCR garbles the ISBN and some verse numbers?"
 options:
-  - "report as the book's and publisher's attributed position, link the salaf-and-khalaf page, name no school the source does not name"
-  - "leave the note out of the page"
+  - "admit as a primary source with a reliability note; record the deposit number, not the garbled ISBN"
+  - "do not admit"
 evidence:
-  - "source/tuhfa-mardiyya-azhar-2025 p. 19, p. 30, pp. 33-34"
-  - "AGENTS.md Voice and scope (contested topics, describe and attribute)"
-  - "concept/divine-attributes-salaf-and-khalaf"
+  - "/Volumes/exmicroSD/islam-museum-harvest/ocr/al-azhar-magmaa (title page p.1, cataloguing page p.2)"
+  - "docs/sources-policy.md"
+  - "docs/agents/publication-standard.md"
 status: decided
-step: rule
-decision: "reuse before create: check existing records, aliases, stubs and wanted lists first; a duplicate becomes an alias of the richer entity; at most 25 entities per batch; Arabic label+summary required with en+ur in the same commit; every entity cites sources"
-confidence: 0.85
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
 reversible: true
-rationale: "Answered by a standing repository rule (rule-create-entity): AGENTS.md (graph in git + sources + language rules)."
-rule: "AGENTS.md (graph in git + sources + language rules)"
-rule_id: "rule-create-entity"
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-derived_from:
-  - rule:rule-create-entity
-chain:
-  depth: 0
-  root_id: "rule:rule-create-entity"
-  root_kind: "rule"
-  root_expires_at: null
-  derived_rule_hash: "e9afe3e5b93562ce"
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-create-entity"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.895,"top_precedent_id":"dec-20261108-181","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
