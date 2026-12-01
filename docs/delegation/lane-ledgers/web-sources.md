@@ -512,3 +512,34 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-4 | bolevi-isa-efendi died 1715-09-21 (1127-09-22 AH, derived) gregorian day <- Wikidata Q135512302 P570 rev 2462223315 refs P854=https://islamansiklopedisi.org.tr/bolevi-isa-efendi
 2026-11-30 | web-wikidata-dates-4 | bolevi-isa-efendi born 1637 gregorian year <- Wikidata Q135512302 P569 rev 2462223315 refs P854=https://islamansiklopedisi.org.tr/bolevi-isa-efendi
 2026-11-30 | web-wikidata-dates-4 | bostan-celebi born 1498 gregorian year <- Wikidata Q136121748 P569 rev 2480610490 refs P854=https://islamansiklopedisi.org.tr/bostan-celebi
+2026-11-30 | web-wikidata-dates-5 | bunyamin-ayashi died 1520 gregorian year <- Wikidata Q136333631 P570 rev 2490399771 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-5 | catalsakal-mustafa-efendi died 1709-09-12 (1121-07-07 AH, derived) gregorian day <- Wikidata Q136093642 P570 rev 2462226114 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-catalsakal
+2026-11-30 | web-wikidata-dates-5 | cavuszade-cemalettin born 1870-12-28 (1287-10-04 AH, derived) gregorian day <- Wikidata Q1262170 P569 rev 2521446332 refs P248=Q19938912, P854=https://islamansiklopedisi.org.tr/mehmed-cemaleddin-causevic
+2026-11-30 | web-wikidata-dates-5 | chalak-ahmed-efendi died 1711 gregorian year <- Wikidata Q136126061 P570 rev 2462227719 refs P854=https://islamansiklopedisi.org.tr/ahmed-efendi-calak
+2026-11-30 | web-wikidata-dates-5 | chalak-ahmed-efendi born 1641 gregorian year <- Wikidata Q136126061 P569 rev 2462227719 refs P854=https://islamansiklopedisi.org.tr/ahmed-efendi-calak
+2026-11-30 | web-wikidata-dates-5 | comlekcizade-receb-celebi died 1692 gregorian year <- Wikidata Q136099448 P570 rev 2462226282 refs P854=https://islamansiklopedisi.org.tr/receb-celebi-comlekcizade
+2026-11-30 | web-wikidata-dates-5 | corlulu-zarifi died 1604~ gregorian year <- Wikidata Q136099374 P570 rev 2462226183 refs P854=https://islamansiklopedisi.org.tr/zarifi-corlulu
+2026-11-30 | web-wikidata-dates-5 | corlulu-zarifi born 1558 gregorian year <- Wikidata Q136099374 P569 rev 2462226183 refs P854=https://islamansiklopedisi.org.tr/zarifi-corlulu
+2026-11-30 | web-wikidata-dates-5 | damadzade-ahmed-efendi born 1665 gregorian year <- Wikidata Q116615933 P569 rev 2462151890 refs P854=https://islamansiklopedisi.org.tr/damadzade-ahmed-efendi
+2026-11-30 | web-wikidata-dates-5 | darwish-ahmed died 1715 gregorian year <- Wikidata Q136198263 P570 rev 2462223922 refs P854=https://islamansiklopedisi.org.tr/dervis-ahmed
+2026-11-30 | web-wikidata-dates-5 | darwish-mehmed died 1566 gregorian year <- Wikidata Q136126184 P570 rev 2462227734 refs P854=https://islamansiklopedisi.org.tr/dervis-mehmed
+2026-11-30 | web-wikidata-dates-5 | darwish-mehmed born 1520 gregorian year <- Wikidata Q136126184 P569 rev 2462227734 refs P854=https://islamansiklopedisi.org.tr/dervis-mehmed
+2026-11-30 | web-wikidata-dates-5 | darwish-shams-al-din died 1513 gregorian year <- Wikidata Q136168765 P570 rev 2462228672 refs P854=https://islamansiklopedisi.org.tr/dervis-semseddin
+2026-11-30 | web-wikidata-dates-5 | davud-i-qarsi died 1765-08 gregorian month <- Wikidata Q136109274 P570 rev 2462226721 refs P854=https://islamansiklopedisi.org.tr/davud-i-karsi
+2026-11-30 | web-wikidata-dates-5 | durmushzade-ahmed-efendi born 1665 gregorian year <- Wikidata Q136126063 P569 rev 2462227717 refs P854=https://islamansiklopedisi.org.tr/ahmed-efendi-durmuszade
+2026-11-30 | web-wikidata-dates-5 | dursun-bey died 1491~ gregorian year <- Wikidata Q136147667 P570 rev 2462227391 refs P854=https://islamansiklopedisi.org.tr/dursun-bey
+2026-11-30 | web-wikidata-dates-5 | dursun-bey born 1426 gregorian year <- Wikidata Q136147667 P569 rev 2462227391 refs P854=https://islamansiklopedisi.org.tr/dursun-bey
+2026-11-30 | web-wikidata-dates-5 | ebezade-mustafa-efendi died 1710 gregorian year <- Wikidata Q136099431 P570 rev 2462226247 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-ebezade
+2026-11-30 | web-wikidata-dates-5 | eginli-numan-efendi died 1755-01-18 (1168-04-04 AH, derived) gregorian day <- Wikidata Q136121739 P570 rev 2462227675 refs P854=https://islamansiklopedisi.org.tr/numan-efendi-eginli
+2026-11-30 | web-wikidata-dates-5 | emin-hilmi-efendi born 1831 gregorian year <- Wikidata Q130316179 P569 rev 2536826647 refs P854=https://islamansiklopedisi.org.tr/emin-hilmi-efendi
+2026-11-30 | web-wikidata-dates-5 | enis-mevlevi died 1746 gregorian year <- Wikidata Q136101528 P570 rev 2462226562 refs P854=https://islamansiklopedisi.org.tr/enis-mevlevi
+2026-11-30 | web-wikidata-dates-5 | eshrefzade-izzeddin-efendi died 1740-11-03 (1153-08-13 AH, derived) gregorian day <- Wikidata Q135670307 P570 rev 2462224731 refs P854=https://islamansiklopedisi.org.tr/izzeddin-efendi-esrefzade
+2026-11-30 | web-wikidata-dates-5 | eshrefzade-izzeddin-efendi born 1672 gregorian year <- Wikidata Q135670307 P569 rev 2462224731 refs P854=https://islamansiklopedisi.org.tr/izzeddin-efendi-esrefzade
+2026-11-30 | web-wikidata-dates-5 | evliya-celebi died 1682 gregorian year <- Wikidata Q202308 P570 rev 2574633603 refs P248=Q36578, P248=Q29861311, P854=https://islamansiklopedisi.org.tr/evliya-celebi, P248=Q101552639, P248=Q101552642, P248=Q105192847, P248=Q746368, P248=Q18029622
+2026-11-30 | web-wikidata-dates-5 | fakhr-al-mulk-ibn-khalaf born 0965 (0354 AH, refine-date qualifier) gregorian year <- Wikidata Q5431565 P569 rev 2533542600 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-5 | fakhr-i-jahan-khanum died 1858 gregorian year <- Wikidata Q5801372 P570 rev 2470237983 refs P854=https://digitalorientalist.com/2020/12/11/fingernail-art-three-dimensional-calligraphy-and-drawing-in-19th-century/
+2026-11-30 | web-wikidata-dates-5 | fasih-ahmed-dede died 1669 gregorian year <- Wikidata Q136198274 P570 rev 2462223933 refs P854=https://islamansiklopedisi.org.tr/fasih-ahmed-dede
+2026-11-30 | web-wikidata-dates-5 | ferdi died 1709-01-13 (1120-11-02 AH, derived) gregorian day <- Wikidata Q135679420 P570 rev 2554129293 refs P854=https://islamansiklopedisi.org.tr/ferdi
+2026-11-30 | web-wikidata-dates-5 | feyzullah-efendi-sani died 1745-03-04 (1158-01-30 AH, derived) gregorian day <- Wikidata Q116615866 P570 rev 2462151877 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade
+2026-11-30 | web-wikidata-dates-5 | feyzullah-efendi-sani born 1679 gregorian year <- Wikidata Q116615866 P569 rev 2462151877 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade
+2026-11-30 | web-wikidata-dates-5 | firdevsi-i-rumi born 1453 gregorian year <- Wikidata Q1418706 P569 rev 2572975738 refs P248=Q36578

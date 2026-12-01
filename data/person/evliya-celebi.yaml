@@ -22,6 +22,7 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
 born: { edtf: "1611", hijri: "1020", calendar: julian, precision: year, status: tradition, note: "'born in the reign of Sultan Ahmed I, on the 10th of Moharrem 1020 (A.D. 1611)' (Hammer, Narrative vol. 1, scan p.9); EDTF year as given by Hammer", sources: [source/evliya-narrative-hammer-v1] }
+died: { edtf: "1682", calendar: gregorian, precision: year, note: "From Wikidata Q202308 (P570, a statement with a reference: P248=Q36578, P248=Q29861311, P854=https://islamansiklopedisi.org.tr/evliya-celebi, P248=Q101552639, P248=Q101552642, P248=Q105192847, P248=Q746368, P248=Q18029622), item revision 2574633603, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 themes: [travel]
 relations:
   - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
