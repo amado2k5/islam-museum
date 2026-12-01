@@ -103,6 +103,10 @@ Run as an orchestrator. If your tool runs subagents, hand each unit of work to a
   - The card classes (exhibit, screen, course, question, listing, language) get the fuller sourced card text their convention asks for (copy the shape of an existing full one), not an essay.
 - **Suspected duplicates** (same label and Wikidata id as another record): list them in `logs/duplicates.tsv` as merge proposals for the founder and write no prose for them.
 
+## Lessons from the pilot
+
+Read and follow the section "Lessons from the pilot" in `docs/agents/lanes/prose-gaps.md`. It lists the errors that verifiers found in the first packets: neighbouring entries, dropped hedges, scan pages, filler. Your verifier and the cross-check will look for each one.
+
 ## Gates, every packet
 
 1. `npm run check:packet -- <packet dir>`.

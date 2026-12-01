@@ -72,6 +72,10 @@ Run as an orchestrator. Hand each unit of work to a subagent on the cheapest mod
   - **Card-only records:** geo-point places whose card only locates a birthplace or a battle site. They are reported separately and never counted as full.
   - **Suspected duplicates:** list them in `logs/duplicates.tsv` as merge proposals for the founder, and write no prose for them.
 
+## Lessons from the pilot
+
+Read and follow the section "Lessons from the pilot" in `docs/agents/lanes/prose-gaps.md`. It lists the errors that verifiers found in the first packets: neighbouring entries, dropped hedges, scan pages, filler. Your verifier and the cross-check will look for each one.
+
 ## Gates, every packet
 
 1. `npm run check:packet -- <packet dir>`.
