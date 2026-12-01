@@ -16,7 +16,7 @@ names:
   - { kind: alternate, lang: en, value: "Shayba ibn Hashim" }
 gender: male
 born: { edtf: "0497~", calendar: julian, precision: year, status: tradition, note: "Very approximate; the chronology of the Prophet's grandfather is not firmly recorded.", sources: [source/ibn-ishaq-guillaume] }
-died: { edtf: "0578~", calendar: julian, precision: year, status: tradition, note: "Traditionally when the Prophet was about eight years old.", sources: [source/ibn-ishaq-guillaume] }
+died: { edtf: "0578~", calendar: julian, precision: year, status: tradition, note: "Traditionally when the Prophet was about eight years old. The TDV İslâm Ansiklopedisi article 'ABDÜLMUTTALİB' by H. Ahmet Sezikli (https://islamansiklopedisi.org.tr/abdulmuttalib, read 1 December 2026) prints his death as 577 and, following the common report, places it in Mecca at the age of eighty-two, with burial in al-Mu'alla (the Hajun cemetery) beside his ancestor Qusayy.", sources: [source/tdv-abdulmuttalib, source/ibn-ishaq-guillaume] }
 roles: []
 summary:
   en: "The Prophet Muhammad's grandfather and guardian, a leading elder of Quraysh remembered in tradition for restoring the well of Zamzam and leading Mecca at the time of Abraha's campaign."
@@ -42,15 +42,16 @@ relations:
   - { type: participated_in, target: event/redigging-of-zamzam }
   - { type: spouse_of, target: person/fatima-bint-amr }
   - { type: child_of, target: person/salma-bint-amr }
-  - { type: born_in, target: place/medina, note: "Tradition places his birth in Yathrib, his mother's town." }
-  - { type: died_in, target: place/mecca }
+  - { type: born_in, target: place/medina, note: "Tradition places his birth in Yathrib, his mother's town.", sources: [source/tdv-abdulmuttalib] }
+  - { type: died_in, target: place/mecca, sources: [source/tdv-abdulmuttalib] }
   - { type: child_of, target: person/hashim-ibn-abd-manaf }
   - { type: member_of, target: group/banu-hashim }
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/year-of-the-elephant-and-birth, role: led-mecca-during-the-campaign, sources: [source/ibn-ishaq-guillaume] }
+  - { type: buried_in, target: place/jannat-al-mualla, sources: [source/tdv-abdulmuttalib] }
 external_ids:
   wikidata: Q380479
-sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1953-mecca, source/muruj-al-dhahab, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/talqih-fuhum-ahl-al-athr]
+sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1953-mecca, source/muruj-al-dhahab, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/talqih-fuhum-ahl-al-athr, source/tdv-abdulmuttalib]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:
