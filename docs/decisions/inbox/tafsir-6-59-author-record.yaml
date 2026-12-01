@@ -1,0 +1,6 @@
+question: "Should a new person record be created for Ahmad Abd al-Raziq Shamikh, author of a 1351 AH treatise on al-An'am 59 presented for al-Azhar's specialisation examination, with roles scholar, faith and school left unset, and every fact cited to the 2025 Islamic Research Academy edition, which is the only source found for him?"
+class: "identity"
+lane: "microsd-books"
+options: ["create person/ahmad-abd-al-raziq-shamikh (faith and school unset, one source)", "do not create a person record; name him in the work prose only"]
+evidence: ["no existing record: data/person has no entry with the name شامخ; no alias found", "title page p. 1: 'تأليف الأستاذ الشيخ أحمد عبد الرازق شامخ من علماء الأزهر الشريف'", "p. 11 n. 1: the editors found no biography of him in the sources available to them, except that he was in the tafsir and hadith branch of the Faculty of Usul al-Din in Cairo and finished the treatise in 1351 AH", "p. 19: he wrote it for the final examination of al-Azhar's specialisation section, tafsir and hadith branch", "precedent: person/muhammad-muhammad-madkur (azhar-063, same series; created with faith unset under dec-20261201-405)"]
+proposed_action: "create the person record with faith and school unset"
