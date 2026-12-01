@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang memasukkan ihdad untuk wanita lanjut usia dan tentang penghilangan perhiasan yang sulit dilepas, [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa ihaddad berlaku untuk semua orang dan perhiasan dihapus. {cite:binbaz fatwa 4001}
+Sebuah pertanyaan tentang memasukkan ihdad untuk wanita lanjut usia dan tentang penghilangan perhiasan yang sulit dilepas, [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa ihaddad berlaku untuk semua orang dan perhiasan dihapus. {cite:binbaz fatwa 4001}
 
 ## Pertanyaannya
 

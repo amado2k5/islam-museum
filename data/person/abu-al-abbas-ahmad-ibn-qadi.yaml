@@ -31,7 +31,7 @@ occupations:
     sources: [source/dawlat-uthmaniyya-salabi]
 relations:
   - { type: lived_in, target: place/algiers, note: "From text: of Algiers", sources: [source/dawlat-uthmaniyya-salabi], confidence: low }
-  - { type: corresponded_with, target: person/selim-i-ottoman, sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: corresponded_with, target: person/selim-i-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
 sources: [source/dawlat-uthmaniyya-salabi]
 provenance:
   layer: own-research

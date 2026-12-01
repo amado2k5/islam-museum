@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang intervensi seorang wanita ketika suaminya mendisiplinkan anak-anaknya, Ibn Baz [[person/ibn-baz-abd-al-aziz|menjawab]] bahwa dia harus campur tangan dengan bijak dan baik jika suami terlalu berlebihan dalam mendisiplinkan, sebaiknya dalam kasus di mana anak-anak tidak hadir. Adapun disiplin yang tepat, dia tidak boleh campur tangan tetapi harus membantu suaminya. {cite:binbaz fatwa 4120}
+Sebuah pertanyaan tentang intervensi seorang wanita ketika suaminya mendisiplinkan anak-anaknya, Ibn Baz [[person/abd-al-aziz-ibn-baz|menjawab]] bahwa dia harus campur tangan dengan bijak dan baik jika suami terlalu berlebihan dalam mendisiplinkan, sebaiknya dalam kasus di mana anak-anak tidak hadir. Adapun disiplin yang tepat, dia tidak boleh campur tangan tetapi harus membantu suaminya. {cite:binbaz fatwa 4120}
 
 ## Pertanyaannya
 

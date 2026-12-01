@@ -5,7 +5,7 @@ source_lang: ar
 translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-In 922 AH the Ottomans under [[person/selim-i-ottoman|Selim]] defeated the army of al-Ghawri at Marj Dabiq, north of Aleppo, and then entered Egypt. {cite:shadharat-dhahab p. 518, 531}
+In 922 AH the Ottomans under [[person/selim-i-uthmani|Selim]] defeated the army of al-Ghawri at Marj Dabiq, north of Aleppo, and then entered Egypt. {cite:shadharat-dhahab p. 518, 531}
 
 ## The battle
 Ibn al-Imad says that the battle was in a place called Marj Dabiq on the fifteenth of Rajab, and that al-Ghawri's army was routed by the stratagem of Khayr Bak, and al-Ghawri disappeared. {cite:shadharat-dhahab p. 518, 531}

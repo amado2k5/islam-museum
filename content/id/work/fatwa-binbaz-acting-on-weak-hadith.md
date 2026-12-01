@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Pertanyaan singkat tentang bertindak atas hadits lemah, di mana [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa 'lemah' adalah tingkat yang keputusannya bervariasi. {cite:binbaz fatwa 1014}
+Pertanyaan singkat tentang bertindak atas hadits lemah, di mana [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa 'lemah' adalah tingkat yang keputusannya bervariasi. {cite:binbaz fatwa 1014}
 
 ## Pertanyaannya
 

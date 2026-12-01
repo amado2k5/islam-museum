@@ -6,7 +6,7 @@ translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/event/battle-chaldiran-920.md" }
 ---
 ## Visión general
-El libro de al-Sallabi sobre el Estado otomano dice que el sultán [[person/selim-i-ottoman|Selim I]] comprendió que el plan del sah Ismail de los safávidas era demorarse hasta que llegara el invierno, de modo que se apresuró a poner en marcha el conflicto. {cite:dawlat-uthmaniyya-salabi p. 181}
+El libro de al-Sallabi sobre el Estado otomano dice que el sultán [[person/selim-i-uthmani|Selim I]] comprendió que el plan del sah Ismail de los safávidas era demorarse hasta que llegara el invierno, de modo que se apresuró a poner en marcha el conflicto. {cite:dawlat-uthmaniyya-salabi p. 181}
 
 ## La batalla
 Selim llegó a la llanura de Chaldiran en agosto de 1514 d. C. y ocupó las posiciones importantes y las alturas. Infligió una gran derrota al ejército safávida, y Ismail huyó. Selim entró en Tabriz, la capital de los safávidas. {cite:dawlat-uthmaniyya-salabi p. 181}

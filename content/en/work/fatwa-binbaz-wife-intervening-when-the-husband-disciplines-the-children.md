@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question about a wife intervening when her husband disciplines his children, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that she may intervene with wisdom and a good manner when the husband is excessive in discipline, preferably when the children are not present, but that she should not intervene in appropriate discipline and should rather support him in it. {cite:binbaz fatwa 4120}
+A question about a wife intervening when her husband disciplines his children, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that she may intervene with wisdom and a good manner when the husband is excessive in discipline, preferably when the children are not present, but that she should not intervene in appropriate discipline and should rather support him in it. {cite:binbaz fatwa 4120}
 
 ## The question
 

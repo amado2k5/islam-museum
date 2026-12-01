@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Bilimsel yöntemlerle filtreleniyorsa saf olmayan su hakkında bir soru. [[person/ibn-baz-abd-al-aziz|İbn Baz]] çok su ile az miktarda su arasında ayrım yapmıştır. {cite:binbaz fatwa 2476}
+Bilimsel yöntemlerle filtreleniyorsa saf olmayan su hakkında bir soru. [[person/abd-al-aziz-ibn-baz|İbn Baz]] çok su ile az miktarda su arasında ayrım yapmıştır. {cite:binbaz fatwa 2476}
 
 ## Soru
 

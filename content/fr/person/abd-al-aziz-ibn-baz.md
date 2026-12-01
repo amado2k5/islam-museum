@@ -25,3 +25,7 @@ Ses œuvres les plus connues sont Majmu' Fatawa wa Maqalat Mutanawwi'a (30 volum
 ## Controverse et place
 
 On se souvient de lui comme de la plus haute référence en matière de fatwa et de la norme officielle de l'Arabie saoudite ; certains avis furent critiqués dans d'autres milieux islamiques — comme l'autorisation de troupes étrangères pendant la crise du Golfe et certains avis sociaux — ; le musée consigne les deux sans verdict.{cite:wikipedia-abd-al-aziz-ibn-baz}
+
+## Aussi dans l'Encyclopédie des savants et des lettrés
+
+Abd al-Aziz ibn Abdallah ibn Abd al-Rahman ibn Muhammad ibn Abdallah Al Baz, un érudit saoudien né à Riyad en 1330 H (1912 apr. J.-C.). Une maladie affecta ses yeux durant ses premières études. {cite:mawsuat-a3lam-ulama-adaba}

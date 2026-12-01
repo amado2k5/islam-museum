@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/marj-dabiq-922.md}
 ---
 ## Ringkasan
-Pada tahun 922 H, Ottoman yang dipimpin oleh [[person/selim-i-ottoman|Selim]] mengalahkan tentara Ghuri di Marj Dabiq utara Aleppo, lalu memasuki Mesir. {cite:shadharat-dhahab p. 518, 531}
+Pada tahun 922 H, Ottoman yang dipimpin oleh [[person/selim-i-uthmani|Selim]] mengalahkan tentara Ghuri di Marj Dabiq utara Aleppo, lalu memasuki Mesir. {cite:shadharat-dhahab p. 518, 531}
 
 ## Insiden
 Ibn al-Imad menyebutkan bahwa pertempuran terjadi di tempat bernama Marj Dabiq pada tanggal lima belas Rajab, dan pasukan al-Ghuri dikalahkan oleh konspirasi Khayr Bey sehingga al-Ghuri kalah. {cite:shadharat-dhahab p. 518, 531}

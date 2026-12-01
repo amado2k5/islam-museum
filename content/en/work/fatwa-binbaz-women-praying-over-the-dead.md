@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question on women attending funerals, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] distinguished praying over the deceased from following the bier to the cemetery. {cite:binbaz fatwa 4012}
+A question on women attending funerals, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] distinguished praying over the deceased from following the bier to the cemetery. {cite:binbaz fatwa 4012}
 
 ## The question
 

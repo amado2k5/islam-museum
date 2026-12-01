@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Pertanyaan tentang ghusl dan wudhu di kolam air tergenang di pedesaan, di mana [[person/ibn-baz-abd-al-aziz|Ibn Baz membedakan]] antara kemurnian air dan kelayakan mandi di dalamnya. {cite:binbaz fatwa 1915}
+Pertanyaan tentang ghusl dan wudhu di kolam air tergenang di pedesaan, di mana [[person/abd-al-aziz-ibn-baz|Ibn Baz membedakan]] antara kemurnian air dan kelayakan mandi di dalamnya. {cite:binbaz fatwa 1915}
 
 ## Pertanyaannya
 

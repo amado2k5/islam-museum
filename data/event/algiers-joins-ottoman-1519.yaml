@@ -17,7 +17,7 @@ date:
   start: { edtf: "1519", hijri: "0925", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/dawlat-uthmaniyya-salabi] }
 relations:
   - { type: had_participant, target: person/khayr-al-din-barbarossa, sources: [source/dawlat-uthmaniyya-salabi] }
-  - { type: had_participant, target: person/selim-i-ottoman, sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: had_participant, target: person/selim-i-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: related_to, target: person/abu-al-abbas-ahmad-ibn-qadi, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: occurred_at, target: place/algiers, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: during_reign, target: person/selim-i-uthmani, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }

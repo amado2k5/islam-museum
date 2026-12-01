@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Une question concernait un suppliant disant : « Ô Dieu, accorde-moi cela par la bénédiction de telle ou telle personne, ou par la bénédiction du Coran ». [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit qu’il n’y avait aucun mal à cela si telle ou telle personne avait joué un rôle dans l’affaire ; autrement, c’était un mensonge. Il ajouta que chercher un moyen par la lecture et la mémorisation du Coran n’était pas nuisible, car c’était chercher un moyen par la parole de Dieu. {cite:binbaz fatwa 4070}
+Une question concernait un suppliant disant : « Ô Dieu, accorde-moi cela par la bénédiction de telle ou telle personne, ou par la bénédiction du Coran ». [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit qu’il n’y avait aucun mal à cela si telle ou telle personne avait joué un rôle dans l’affaire ; autrement, c’était un mensonge. Il ajouta que chercher un moyen par la lecture et la mémorisation du Coran n’était pas nuisible, car c’était chercher un moyen par la parole de Dieu. {cite:binbaz fatwa 4070}
 
 ## La question
 

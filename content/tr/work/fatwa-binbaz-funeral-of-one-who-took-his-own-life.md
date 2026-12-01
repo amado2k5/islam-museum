@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Kendini öldüren birinin yıkanıp onun için namaz kılmasıyla ilgili bir soruya [[person/ibn-baz-abd-al-aziz|İbn Baz]] onun yıkanması, namaz kılınması ve Müslümanlarla birlikte gömülmesi gerektiğini söyledi. {cite:binbaz fatwa 4006}
+Kendini öldüren birinin yıkanıp onun için namaz kılmasıyla ilgili bir soruya [[person/abd-al-aziz-ibn-baz|İbn Baz]] onun yıkanması, namaz kılınması ve Müslümanlarla birlikte gömülmesi gerektiğini söyledi. {cite:binbaz fatwa 4006}
 
 ## Soru
 

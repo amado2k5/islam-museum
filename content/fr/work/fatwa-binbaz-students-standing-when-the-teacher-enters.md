@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Un enseignant posa une question à Ibn Baz, dont les élèves se levaient à son entrée, ce qu'il désapprouvait. [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit que se lever pour honorer une personne entrant dans la classe est interdit par la Sunna et, à tout le moins, fortement déconseillé ; l'enseignant ne peut ni l'approuver ni l'ordonner, mais doit l'interdire. En revanche, se lever pour serrer la main, saluer quelqu'un ou l'asseoir est permis. {cite:binbaz fatwa 4065}
+Un enseignant posa une question à Ibn Baz, dont les élèves se levaient à son entrée, ce qu'il désapprouvait. [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit que se lever pour honorer une personne entrant dans la classe est interdit par la Sunna et, à tout le moins, fortement déconseillé ; l'enseignant ne peut ni l'approuver ni l'ordonner, mais doit l'interdire. En revanche, se lever pour serrer la main, saluer quelqu'un ou l'asseoir est permis. {cite:binbaz fatwa 4065}
 
 ## La question
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Un jeune homme souhaitant se marier interrogea [[person/ibn-baz-abd-al-aziz|le cheikh Ibn Baz sur la légalité du mariage et la manière d'aborder le sujet avec son épouse]]. Il répondit que le contrat repose sur le tuteur, le marié et deux témoins, qu'une dot est fixée, mentionna les recommandations pour la nuit de noces et exposa la règle concernant les rapports sexuels pendant la grossesse. {cite:binbaz fatwa 4055}
+Un jeune homme souhaitant se marier interrogea [[person/abd-al-aziz-ibn-baz|le cheikh Ibn Baz sur la légalité du mariage et la manière d'aborder le sujet avec son épouse]]. Il répondit que le contrat repose sur le tuteur, le marié et deux témoins, qu'une dot est fixée, mentionna les recommandations pour la nuit de noces et exposa la règle concernant les rapports sexuels pendant la grossesse. {cite:binbaz fatwa 4055}
 
 ## La question
 

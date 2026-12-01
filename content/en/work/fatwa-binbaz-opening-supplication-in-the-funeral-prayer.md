@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question whether the opening supplication (du'a al-istiftah) is obligatory in the prayer over the dead, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that the funeral prayer is a lightened prayer in which, according to what the scholars state, there is no opening supplication, and that the closer view in his judgement is to omit it even though some scholars hold otherwise. {cite:binbaz fatwa 4020}
+A question whether the opening supplication (du'a al-istiftah) is obligatory in the prayer over the dead, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that the funeral prayer is a lightened prayer in which, according to what the scholars state, there is no opening supplication, and that the closer view in his judgement is to omit it even though some scholars hold otherwise. {cite:binbaz fatwa 4020}
 
 ## The question
 

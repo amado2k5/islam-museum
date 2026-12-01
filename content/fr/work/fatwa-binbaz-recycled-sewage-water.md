@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Question posée par un employé d'hôpital concernant les eaux usées recyclées, dont la décision, selon [[person/ibn-baz-abd-al-aziz|Ibn Baz]], dépendait de la disparition des traces d'impuretés. {cite:binbaz fatwa 3123}
+Question posée par un employé d'hôpital concernant les eaux usées recyclées, dont la décision, selon [[person/abd-al-aziz-ibn-baz|Ibn Baz]], dépendait de la disparition des traces d'impuretés. {cite:binbaz fatwa 3123}
 
 ## La question
 

@@ -5,7 +5,7 @@ source_lang: ar
 translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-The battle of al-Ridaniyya, 923 AH (1517 CE), between the Ottoman sultan [[person/selim-i-ottoman|Selim I]] and the Mamluks under Tuman Bay, ended with the fall of the Mamluk state. {cite:dawlat-uthmaniyya-salabi p.186-187}
+The battle of al-Ridaniyya, 923 AH (1517 CE), between the Ottoman sultan [[person/selim-i-uthmani|Selim I]] and the Mamluks under Tuman Bay, ended with the fall of the Mamluk state. {cite:dawlat-uthmaniyya-salabi p.186-187}
 
 ## Its cause
 al-Sallabi relates that Selim sent to Tuman Bay asking him to obey the Ottoman state. The Mamluks mocked his messenger and then killed him, so Selim decided on war and marched toward Egypt. {cite:dawlat-uthmaniyya-salabi p.186-187}

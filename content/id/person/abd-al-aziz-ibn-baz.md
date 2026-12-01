@@ -20,3 +20,7 @@ Karya-karya terkenalnya adalah "Majmu' Fatawa wa Maqalat Mu'ta'una" (30 jilid) d
 ## Kontroversi dan statusnya
 
 Perlu dicatat bahwa ia adalah otoritas tertinggi dan otoritas fatwa resmi di Arab Saudi; beberapa fatwa-nya—seperti mengizinkan masuknya kekuatan asing ke dalam krisis Teluk dan beberapa keputusan sosial—telah dikritik di kalangan Islam lain; museum mencatat kedua deskripsi tersebut tanpa putusan. {cite:wikipedia-abd-al-aziz-ibn-baz}
+
+## Juga dalam Ensiklopedia Ulama dan Sastrawan
+
+Abdulaziz bin Abdullah bin Abdulrahman bin Muhammad bin Abdullah Al Baz, seorang ulama Saudi yang lahir di Riyadh pada tahun 1330 H (1912 M). Ia menderita penyakit mata selama studi awalnya. {cite:mawsuat-a3lam-ulama-adaba}

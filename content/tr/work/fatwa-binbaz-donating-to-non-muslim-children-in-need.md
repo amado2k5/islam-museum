@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Bir okuyucunun, [[person/ibn-baz-abd-al-aziz|İbn Baz'ın dünyanın]] çocuklarına milliyetleri veya dinleri ne olursa olsun bağış yapılmasına izin verdiği önceki fetvaya itiraz. İbn Baz, kastedilen anlamın, koruma verilenlerin, antlaşma yapanların ve ateşkes olanların çocukları arasındaki zayıflar olduğunu, savaşçıların çocukları olmadığını ve onlara iyilik yapmanın, güvenle emanet edilirse izin verilebileceğini, ancak zayıf Müslümanların öncelikli olduğunu yanıtladı. {cite:binbaz fatwa 4100}
+Bir okuyucunun, [[person/abd-al-aziz-ibn-baz|İbn Baz'ın dünyanın]] çocuklarına milliyetleri veya dinleri ne olursa olsun bağış yapılmasına izin verdiği önceki fetvaya itiraz. İbn Baz, kastedilen anlamın, koruma verilenlerin, antlaşma yapanların ve ateşkes olanların çocukları arasındaki zayıflar olduğunu, savaşçıların çocukları olmadığını ve onlara iyilik yapmanın, güvenle emanet edilirse izin verilebileceğini, ancak zayıf Müslümanların öncelikli olduğunu yanıtladı. {cite:binbaz fatwa 4100}
 
 ## Soru
 

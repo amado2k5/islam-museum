@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang pengulangan doa pemakaman atas almarhum, [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa diperbolehkan jika jemaat setuju untuk berdoa untuknya. {cite:binbaz fatwa 4007}
+Sebuah pertanyaan tentang pengulangan doa pemakaman atas almarhum, [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa diperbolehkan jika jemaat setuju untuk berdoa untuknya. {cite:binbaz fatwa 4007}
 
 ## Pertanyaannya
 

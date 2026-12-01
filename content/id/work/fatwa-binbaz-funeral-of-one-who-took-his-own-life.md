@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang membasuh seseorang yang bunuh diri dan berdoa untuknya, [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa dia harus dimandikan, berdoa, dan dikuburkan bersama Muslim. {cite:binbaz fatwa 4006}
+Sebuah pertanyaan tentang membasuh seseorang yang bunuh diri dan berdoa untuknya, [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa dia harus dimandikan, berdoa, dan dikuburkan bersama Muslim. {cite:binbaz fatwa 4006}
 
 ## Pertanyaannya
 

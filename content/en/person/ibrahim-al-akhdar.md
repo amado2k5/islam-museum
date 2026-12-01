@@ -21,7 +21,7 @@ He also read with Amir ibn al-Sayyid Uthman and Ahmad ibn Abd al-Aziz al-Zayyat,
 
 He began as a teacher in industrial education, then taught at the Ubayy ibn Ka'b school for Qur'an memorisation in Medina, and became an imam at the Masjid al-Haram. He was appointed assistant professor in the Faculty of the Qur'an and the Faculty of Da'wa at the Islamic University, and taught at the Imam University's institute for da'wa. From 1406 AH he shared the imamate of the Prophet's Mosque for nine years. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
-The article says he was among a group of scholars who proposed to [[person/ibn-baz-abd-al-aziz|Abd al-Aziz ibn Baz]] that a Faculty of the Qur'an, teaching the readings, be founded at the Islamic University. {cite:wikipedia-ibrahim-al-akhdar-ar}
+The article says he was among a group of scholars who proposed to [[person/abd-al-aziz-ibn-baz|Abd al-Aziz ibn Baz]] that a Faculty of the Qur'an, teaching the readings, be founded at the Islamic University. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
 ## Activities
 

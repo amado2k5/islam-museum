@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Cenaze namazında açılış namazının zorunluluğu hakkında sorulan [[person/ibn-baz-abd-al-aziz|İbn Baz, cenaze]] namazının hafifletildiğini ve bilginlere göre açık namazın gerekmediğini, en yakın yaklaşımın açılış namazını açmamak olduğunu, bazı alimler karşı çıksa bile, yanıtladı. {cite:binbaz fatwa 4020}
+Cenaze namazında açılış namazının zorunluluğu hakkında sorulan [[person/abd-al-aziz-ibn-baz|İbn Baz, cenaze]] namazının hafifletildiğini ve bilginlere göre açık namazın gerekmediğini, en yakın yaklaşımın açılış namazını açmamak olduğunu, bazı alimler karşı çıksa bile, yanıtladı. {cite:binbaz fatwa 4020}
 
 ## Soru
 

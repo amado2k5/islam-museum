@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Mağrib'in son rekâtında İmam ile karşılaşan önceki bir kişinin sorusunda, [[person/ibn-baz-abd-al-aziz|İbn Baz İmam]] selamından sonra ikinci bir rek'et okuyacağını, sonra ilk Taşahhud için oturacağını, ardından El-Fatiha ile üçüncü rekât için ayağa kalkacağını söyledi. {cite:binbaz fatwa 4085}
+Mağrib'in son rekâtında İmam ile karşılaşan önceki bir kişinin sorusunda, [[person/abd-al-aziz-ibn-baz|İbn Baz İmam]] selamından sonra ikinci bir rek'et okuyacağını, sonra ilk Taşahhud için oturacağını, ardından El-Fatiha ile üçüncü rekât için ayağa kalkacağını söyledi. {cite:binbaz fatwa 4085}
 
 ## Soru
 

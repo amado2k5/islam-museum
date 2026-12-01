@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question whether semen is ritually pure or impure, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that on the correct view it is pure, on the strength of Aisha's hadith about scraping it dry from the Prophet's garment and because it is the origin of the human being, who is pure. {cite:binbaz fatwa 4045}
+A question whether semen is ritually pure or impure, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that on the correct view it is pure, on the strength of Aisha's hadith about scraping it dry from the Prophet's garment and because it is the origin of the human being, who is pure. {cite:binbaz fatwa 4045}
 
 ## The question
 

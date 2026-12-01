@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre la intervención de la esposa cuando su marido disciplina a sus hijos, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que puede intervenir con sabiduría y buenos modales cuando el marido se excede en la disciplina, preferiblemente cuando los niños no están presentes, pero que no debe intervenir en la disciplina apropiada, sino más bien apoyarlo en ella. {cite:binbaz fatwa 4120}
+Una pregunta sobre la intervención de la esposa cuando su marido disciplina a sus hijos, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que puede intervenir con sabiduría y buenos modales cuando el marido se excede en la disciplina, preferiblemente cuando los niños no están presentes, pero que no debe intervenir en la disciplina apropiada, sino más bien apoyarlo en ella. {cite:binbaz fatwa 4120}
 
 ## La pregunta
 

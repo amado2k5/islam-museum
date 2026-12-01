@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Meninin saflığı mı kirliliği hakkında bir soru; [[person/ibn-baz-abd-al-aziz|İbn Baz]], Peygamber'in giysisinden kurutulma hadisine dayanarak meninin doğru görüşe göre saf olduğunu ve bunun saf bir kişinin kökeni olduğunu belirtmiştir. {cite:binbaz fatwa 4045}
+Meninin saflığı mı kirliliği hakkında bir soru; [[person/abd-al-aziz-ibn-baz|İbn Baz]], Peygamber'in giysisinden kurutulma hadisine dayanarak meninin doğru görüşe göre saf olduğunu ve bunun saf bir kişinin kökeni olduğunu belirtmiştir. {cite:binbaz fatwa 4045}
 
 ## Soru
 

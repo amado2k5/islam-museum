@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang kemurnian atau ketidakmurnian semen, di mana [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa air mani menurut pendapat yang benar adalah murni, berdasarkan hadits Aisha tentang menggosoknya kering dari pakaian Nabi, dan karena itu adalah asal mula orang suci. {cite:binbaz fatwa 4045}
+Sebuah pertanyaan tentang kemurnian atau ketidakmurnian semen, di mana [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa air mani menurut pendapat yang benar adalah murni, berdasarkan hadits Aisha tentang menggosoknya kering dari pakaian Nabi, dan karena itu adalah asal mula orang suci. {cite:binbaz fatwa 4045}
 
 ## Pertanyaannya
 

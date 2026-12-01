@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-À une question concernant la visite des malades et la participation aux funérailles par une personne en retraite spirituelle (i'tikaf), [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit qu'il n'y avait pas de mal à cela lorsque cela se déroulait dans sa mosquée, mais qu'en dehors de ce cadre, la Sunna pour la personne en retraite spirituelle était de ne pas sortir pour rendre visite aux malades ou assister à des funérailles. {cite:binbaz fatwa 4110}
+À une question concernant la visite des malades et la participation aux funérailles par une personne en retraite spirituelle (i'tikaf), [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit qu'il n'y avait pas de mal à cela lorsque cela se déroulait dans sa mosquée, mais qu'en dehors de ce cadre, la Sunna pour la personne en retraite spirituelle était de ne pas sortir pour rendre visite aux malades ou assister à des funérailles. {cite:binbaz fatwa 4110}
 
 ## La question
 

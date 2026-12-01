@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Un joven que deseaba casarse preguntó cómo se contrae un matrimonio legal y cómo dirigirse a su futura esposa. [[person/ibn-baz-abd-al-aziz|El jeque Ibn Baz]] respondió que el contrato recae sobre el tutor, el novio y dos testigos, que existe una dote conocida, mencionó lo que se recomienda para la noche de bodas y expuso la norma sobre las relaciones sexuales durante el embarazo. {cite:binbaz fatwa 4055}
+Un joven que deseaba casarse preguntó cómo se contrae un matrimonio legal y cómo dirigirse a su futura esposa. [[person/abd-al-aziz-ibn-baz|El jeque Ibn Baz]] respondió que el contrato recae sobre el tutor, el novio y dos testigos, que existe una dote conocida, mencionó lo que se recomienda para la noche de bodas y expuso la norma sobre las relaciones sexuales durante el embarazo. {cite:binbaz fatwa 4055}
 
 ## La pregunta
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre la donación de la recompensa de la recitación del Corán a los muertos, en la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] expuso el desacuerdo y sostuvo que es mejor dejarlo así, en favor de la caridad y la súplica. {cite:binbaz fatwa 4002}
+Una pregunta sobre la donación de la recompensa de la recitación del Corán a los muertos, en la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] expuso el desacuerdo y sostuvo que es mejor dejarlo así, en favor de la caridad y la súplica. {cite:binbaz fatwa 4002}
 
 ## La pregunta
 

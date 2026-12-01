@@ -19,3 +19,7 @@ His best-known works are Majmu' Fatawa wa Maqalat Mutanawwi'a (30 volumes) and h
 ## Controversy and standing
 
 He is remembered as Saudi Arabia's highest fatwa reference and official standard; some rulings were criticised in other Islamic circles — such as permitting foreign troops during the Gulf crisis and some social rulings — the museum records both without a verdict.{cite:wikipedia-abd-al-aziz-ibn-baz}
+
+## Also in the Encyclopaedia of Arab scholars and writers
+
+Abd al-Aziz ibn Abdallah ibn Abd al-Rahman ibn Muhammad ibn Abdallah Al Baz, a Saudi scholar born in Riyadh in 1330 AH (1912 CE). An illness affected his eyes during his early studies. {cite:mawsuat-a3lam-ulama-adaba}

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Une brève question sur la conduite à tenir face à un hadith faible, à laquelle [[person/ibn-baz-abd-al-aziz|Ibn Baz]] a répondu que le terme « faible » recouvre des degrés ayant des règles différentes. {cite:binbaz fatwa 1014}
+Une brève question sur la conduite à tenir face à un hadith faible, à laquelle [[person/abd-al-aziz-ibn-baz|Ibn Baz]] a répondu que le terme « faible » recouvre des degrés ayant des règles différentes. {cite:binbaz fatwa 1014}
 
 ## La question
 

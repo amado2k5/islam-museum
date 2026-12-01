@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Zorunluluktan merhumun tabuta konulması ve onunla birlikte gömülmesi hakkında bir soru; [[person/ibn-baz-abd-al-aziz|Şeyh İbn Baz, merhumun tabuttan]] çıkarılıp mezara konulduğunu ve çıkarılmasının zararı yoksa mezara konduğunu söyledi. Eğer insanlara zarar veriyor ve kokusunu alıyorlarsa, tabutta gömmek yeterlidir. {cite:binbaz fatwa 4015}
+Zorunluluktan merhumun tabuta konulması ve onunla birlikte gömülmesi hakkında bir soru; [[person/abd-al-aziz-ibn-baz|Şeyh İbn Baz, merhumun tabuttan]] çıkarılıp mezara konulduğunu ve çıkarılmasının zararı yoksa mezara konduğunu söyledi. Eğer insanlara zarar veriyor ve kokusunu alıyorlarsa, tabutta gömmek yeterlidir. {cite:binbaz fatwa 4015}
 
 ## Soru
 

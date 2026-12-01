@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Question relative au traitement scientifique des eaux impures, dans laquelle [[person/ibn-baz-abd-al-aziz|Ibn Baz]] faisait la distinction entre grandes et petites quantités. {cite:binbaz fatwa 2476}
+Question relative au traitement scientifique des eaux impures, dans laquelle [[person/abd-al-aziz-ibn-baz|Ibn Baz]] faisait la distinction entre grandes et petites quantités. {cite:binbaz fatwa 2476}
 
 ## La question
 

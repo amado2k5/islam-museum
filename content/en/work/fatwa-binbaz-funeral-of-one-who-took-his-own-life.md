@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question on washing and praying over a person who took his own life, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that he is washed, prayed over and buried among the Muslims. {cite:binbaz fatwa 4006}
+A question on washing and praying over a person who took his own life, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that he is washed, prayed over and buried among the Muslims. {cite:binbaz fatwa 4006}
 
 ## The question
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Hastayı ziyaret etmek ve cenazeye katılmak hakkında bir soruya [[person/ibn-baz-abd-al-aziz|İbn Baz cemiinde bulunmasının caiz olduğunu]] söyledi; aksi takdirde, iklafı yapan kişinin Sünneti hastayı ziyaret etmemek veya cenazeye katılmamaktır. {cite:binbaz fatwa 4110}
+Hastayı ziyaret etmek ve cenazeye katılmak hakkında bir soruya [[person/abd-al-aziz-ibn-baz|İbn Baz cemiinde bulunmasının caiz olduğunu]] söyledi; aksi takdirde, iklafı yapan kişinin Sünneti hastayı ziyaret etmemek veya cenazeye katılmamaktır. {cite:binbaz fatwa 4110}
 
 ## Soru
 

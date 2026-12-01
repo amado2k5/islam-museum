@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Öğrencileri içeri girince onun için ayağa kalkıp hoşlanmayan bir öğretmenin sorusuna [[person/ibn-baz-abd-al-aziz|Ibn Baz şöyle]] yanıtladı: Sünnet'te saygı nedeniyle içe kapanmanın yasak olduğunu, bu yüzden en azının şiddetli hoşnutsuzluk olduğunu söyledi. Öğretmenin onu sevmesi veya emredebilmesi yasaktır, aksine yasaktır. El sıkışmak, yüzünü çevirmek veya içeride oturmak için ayağa kalkmak izinlidir. {cite:binbaz fatwa 4065}
+Öğrencileri içeri girince onun için ayağa kalkıp hoşlanmayan bir öğretmenin sorusuna [[person/abd-al-aziz-ibn-baz|Ibn Baz şöyle]] yanıtladı: Sünnet'te saygı nedeniyle içe kapanmanın yasak olduğunu, bu yüzden en azının şiddetli hoşnutsuzluk olduğunu söyledi. Öğretmenin onu sevmesi veya emredebilmesi yasaktır, aksine yasaktır. El sıkışmak, yüzünü çevirmek veya içeride oturmak için ayağa kalkmak izinlidir. {cite:binbaz fatwa 4065}
 
 ## Soru
 

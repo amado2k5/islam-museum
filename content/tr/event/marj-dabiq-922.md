@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/marj-dabiq-922.md}
 ---
 ## Özet
-922 Hicri yılında, Selim liderliğindeki Osmanlılar [[person/selim-i-ottoman|]], Halep'in kuzeyindeki Marj Dabiq'te Ghuri ordusunu yendi ve ardından Mısır'a girdi. {cite:shadharat-dhahab p. 518, 531}
+922 Hicri yılında, Selim liderliğindeki Osmanlılar [[person/selim-i-uthmani|]], Halep'in kuzeyindeki Marj Dabiq'te Ghuri ordusunu yendi ve ardından Mısır'a girdi. {cite:shadharat-dhahab p. 518, 531}
 
 ## Olay
 İbn el-İmad, savaşın Rajab'ın on beşinde Marj Dabiq adlı bir yerde gerçekleştiğini, el-Ghuri'nin ordusunun Khayr Bey'in komplosuyla yenildiğini ve el-Ghuri'nin kaybedildiğini belirtir. {cite:shadharat-dhahab p. 518, 531}

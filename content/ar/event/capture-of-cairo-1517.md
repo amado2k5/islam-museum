@@ -5,7 +5,7 @@ source_lang: ar
 translators: []
 ---
 ## موجز
-دخول [[person/selim-i-ottoman|سليم الأول]] مصر سنة 923هـ/1517م بعد [[event/battle-ridaniyya-923|وقعة الريدانية]]، وفيه انقضت دولة الجراكسة {cite:shadharat-dhahab p. 531}.
+دخول [[person/selim-i-uthmani|سليم الأول]] مصر سنة 923هـ/1517م بعد [[event/battle-ridaniyya-923|وقعة الريدانية]]، وفيه انقضت دولة الجراكسة {cite:shadharat-dhahab p. 531}.
 
 ## قبل الدخول
 يروي المؤرخ سلاحثور، صاحب مخطوطة «فتح نامه ديار العرب» وكان مصاحباً لسليم، أن سليم كان يبكي في مسجد الصخرة بالقدس بكاءً حاراً وصلى صلاة الحاجة داعياً الله أن يفتح عليه مصر {cite:dawlat-uthmaniyya-salabi p. 188}.

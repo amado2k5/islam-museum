@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang air tidak murni jika disaring melalui metode ilmiah. [[person/ibn-baz-abd-al-aziz|Ibn Baz membedakan]] antara banyak air dan sedikit air. {cite:binbaz fatwa 2476}
+Sebuah pertanyaan tentang air tidak murni jika disaring melalui metode ilmiah. [[person/abd-al-aziz-ibn-baz|Ibn Baz membedakan]] antara banyak air dan sedikit air. {cite:binbaz fatwa 2476}
 
 ## Pertanyaannya
 

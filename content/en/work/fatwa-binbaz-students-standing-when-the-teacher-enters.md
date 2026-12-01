@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question from a teacher whose pupils stand up for him when he enters, which he dislikes, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that standing up for a person who enters, by way of honouring him, is forbidden in the Sunna and is at the least strongly disliked; the teacher may neither like it nor order it but must forbid it, while rising to shake hands, to meet someone or to seat him is unobjectionable. {cite:binbaz fatwa 4065}
+A question from a teacher whose pupils stand up for him when he enters, which he dislikes, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that standing up for a person who enters, by way of honouring him, is forbidden in the Sunna and is at the least strongly disliked; the teacher may neither like it nor order it but must forbid it, while rising to shake hands, to meet someone or to seat him is unobjectionable. {cite:binbaz fatwa 4065}
 
 ## The question
 

@@ -10,7 +10,7 @@ provenance:
   source: content/en/event/battle-chaldiran-920.md
 ---
 ## Vue d'ensemble
-Le livre d'al-Sallabi sur l'État ottoman dit que le sultan [[person/selim-i-ottoman|Selim Ier]] comprit que le plan du shah Ismail des Safavides était de temporiser jusqu'à l'arrivée de l'hiver ; il se hâta donc d'engager le conflit. {cite:dawlat-uthmaniyya-salabi p. 181}
+Le livre d'al-Sallabi sur l'État ottoman dit que le sultan [[person/selim-i-uthmani|Selim Ier]] comprit que le plan du shah Ismail des Safavides était de temporiser jusqu'à l'arrivée de l'hiver ; il se hâta donc d'engager le conflit. {cite:dawlat-uthmaniyya-salabi p. 181}
 
 ## La bataille
 Selim atteignit la plaine de Tchaldiran en août 1514 apr. J.-C. et occupa les positions importantes et les hauteurs. Il infligea une grande défaite à l'armée safavide, et Ismail s'enfuit. Selim entra à Tabriz, la capitale des Safavides. {cite:dawlat-uthmaniyya-salabi p. 181}

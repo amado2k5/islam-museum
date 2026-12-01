@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-La question de l'obligation de l'invocation initiale (du'a al-istiftah) dans la prière pour les défunts a été posée. [[person/ibn-baz-abd-al-aziz|Ibn Baz]] a répondu que la prière funéraire est une prière allégée qui, selon l'avis des savants, ne comporte pas d'invocation initiale, et que l'opinion la plus juste, selon lui, est de l'omettre, même si certains savants sont d'un avis contraire. {cite:binbaz fatwa 4020}
+La question de l'obligation de l'invocation initiale (du'a al-istiftah) dans la prière pour les défunts a été posée. [[person/abd-al-aziz-ibn-baz|Ibn Baz]] a répondu que la prière funéraire est une prière allégée qui, selon l'avis des savants, ne comporte pas d'invocation initiale, et que l'opinion la plus juste, selon lui, est de l'omettre, même si certains savants sont d'un avis contraire. {cite:binbaz fatwa 4020}
 
 ## La question
 

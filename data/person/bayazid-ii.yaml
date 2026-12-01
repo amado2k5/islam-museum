@@ -25,7 +25,7 @@ relations:
   - { type: child_of, target: person/mehmed-ii, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: sibling_of, target: person/jem-sultan, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: opposed, target: person/jem-sultan, sources: [source/dawlat-uthmaniyya-salabi] }
-  - { type: parent_of, target: person/selim-i-ottoman, sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: parent_of, target: person/selim-i-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
 external_ids:
   nomisma: "bayezid_ii_veli"
   wikidata: Q165983

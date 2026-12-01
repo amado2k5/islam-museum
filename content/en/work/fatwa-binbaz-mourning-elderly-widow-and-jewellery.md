@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question on whether mourning applies to an elderly widow and on removing jewellery that is hard to take off, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that mourning applies to all and the jewellery is removed. {cite:binbaz fatwa 4001}
+A question on whether mourning applies to an elderly widow and on removing jewellery that is hard to take off, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that mourning applies to all and the jewellery is removed. {cite:binbaz fatwa 4001}
 
 ## The question
 

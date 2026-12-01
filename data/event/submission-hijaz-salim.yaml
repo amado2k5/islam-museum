@@ -18,7 +18,7 @@ date:
 relations:
   - { type: occurred_at, target: place/mecca }
   - { type: had_participant, target: person/sharif-barakat, role: "شريف مكة", sources: [source/dawlat-uthmaniyya-salabi] }
-  - { type: had_participant, target: person/selim-i-ottoman, role: "السلطان", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: had_participant, target: person/selim-i-uthmani, role: "السلطان", sources: [source/dawlat-uthmaniyya-salabi] }
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 191"

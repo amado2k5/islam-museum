@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-"Situs Ibn Baz" adalah situs Islam yang mengumpulkan warisan ilmiah Sheikh [[person/ibn-baz-abd-al-aziz|Abdul Aziz bin Baz]] dan seruannya, untuk menjadi referensi komprehensif bagi fatwa-fatwanya serta jawaban atas pertanyaan masyarakat dan isu-isu Muslim. {cite:wikipedia-binbaz-website-ar}
+"Situs Ibn Baz" adalah situs Islam yang mengumpulkan warisan ilmiah Sheikh [[person/abd-al-aziz-ibn-baz|Abdul Aziz bin Baz]] dan seruannya, untuk menjadi referensi komprehensif bagi fatwa-fatwanya serta jawaban atas pertanyaan masyarakat dan isu-isu Muslim. {cite:wikipedia-binbaz-website-ar}
 
 ## Awal Mula
 

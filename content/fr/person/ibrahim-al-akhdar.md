@@ -22,7 +22,7 @@ Il lut également avec Amir ibn al-Sayyid Uthman et Ahmad ibn Abd al-Aziz al-Zay
 
 Il commença comme enseignant en éducation industrielle, puis enseigna à l'école Ubayy ibn Ka'b pour la mémorisation du Coran à Médine, et devint imam à la mosquée al-Haram. Il fut nommé professeur assistant à la Faculté du Coran et à la Faculté de Da'wa à l'Université islamique, et enseigna à l'institut de da'wa de l'Université Imam. À partir de 1406 H, il partagea l'imamat de la mosquée du Prophète pendant neuf ans. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
-L'article indique qu'il faisait partie d'un groupe de chercheurs qui proposèrent à [[person/ibn-baz-abd-al-aziz|Abd al-Aziz ibn Baz]] qu'une Faculté du Coran, enseignant ces lectures, soit fondée à l'Université islamique. {cite:wikipedia-ibrahim-al-akhdar-ar}
+L'article indique qu'il faisait partie d'un groupe de chercheurs qui proposèrent à [[person/abd-al-aziz-ibn-baz|Abd al-Aziz ibn Baz]] qu'une Faculté du Coran, enseignant ces lectures, soit fondée à l'Université islamique. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
 ## Activités
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang mendedikasikan hadiah membaca Al-Qur'an kepada almarhum, di mana [[person/ibn-baz-abd-al-aziz|Ibn Baz]] menyebutkan perselisihan tersebut dan percaya bahwa lebih baik meninggalkan itu dan membatasinya pada amal dan permohonan. {cite:binbaz fatwa 4002}
+Sebuah pertanyaan tentang mendedikasikan hadiah membaca Al-Qur'an kepada almarhum, di mana [[person/abd-al-aziz-ibn-baz|Ibn Baz]] menyebutkan perselisihan tersebut dan percaya bahwa lebih baik meninggalkan itu dan membatasinya pada amal dan permohonan. {cite:binbaz fatwa 4002}
 
 ## Pertanyaannya
 

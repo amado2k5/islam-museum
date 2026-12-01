@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-chaldiran-920.md}
 ---
 ## Özet
-El-Sallabi'nin Osmanlı İmparatorluğu üzerine kitabında, Sultan [[person/selim-i-ottoman|I. Selim'in]], Şah İsmail Safevi'nin planının kış gelene kadar yavaşlamak olduğunu fark ettiğini ve bu yüzden çatışmayı hızla tırmandırdığını belirtir. {cite:dawlat-uthmaniyya-salabi p. 181}
+El-Sallabi'nin Osmanlı İmparatorluğu üzerine kitabında, Sultan [[person/selim-i-uthmani|I. Selim'in]], Şah İsmail Safevi'nin planının kış gelene kadar yavaşlamak olduğunu fark ettiğini ve bu yüzden çatışmayı hızla tırmandırdığını belirtir. {cite:dawlat-uthmaniyya-salabi p. 181}
 
 ## Muharebe
 Selim, Ağustos 1514'te Celdiran çölüne ulaştı ve önemli yerler ile plato bölgelerini işgal etti. Safevi ordusuna ağır bir yenilgi yaşattı ve İsmail kaçtı. Selim, Safevilerin başkenti Tebriz'e girdi. {cite:dawlat-uthmaniyya-salabi p. 181}

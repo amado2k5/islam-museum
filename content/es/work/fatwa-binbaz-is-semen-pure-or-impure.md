@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre si el semen es ritualmente puro o impuro, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que, según la interpretación correcta, es puro, basándose en el hadiz de Aisha sobre rasparlo hasta secarlo de la vestimenta del Profeta y porque es el origen del ser humano, que es puro. {cite:binbaz fatwa 4045}
+Una pregunta sobre si el semen es ritualmente puro o impuro, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que, según la interpretación correcta, es puro, basándose en el hadiz de Aisha sobre rasparlo hasta secarlo de la vestimenta del Profeta y porque es el origen del ser humano, que es puro. {cite:binbaz fatwa 4045}
 
 ## La pregunta
 

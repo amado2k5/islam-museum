@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question on gifting the reward of Qur'an recitation to the dead, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] set out the disagreement and held that it is better left, in favour of charity and supplication. {cite:binbaz fatwa 4002}
+A question on gifting the reward of Qur'an recitation to the dead, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] set out the disagreement and held that it is better left, in favour of charity and supplication. {cite:binbaz fatwa 4002}
 
 ## The question
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang mengunjungi orang sakit dan menghadiri pemakaman, [[person/ibn-baz-abd-al-aziz|Ibn Baz]] menjawab bahwa diperbolehkan jika dia berada di masjidnya; jika tidak, Sunnah bagi yang menjalankan i'tikaf adalah tidak mengunjungi pasien atau menghadiri pemakaman. {cite:binbaz fatwa 4110}
+Sebuah pertanyaan tentang mengunjungi orang sakit dan menghadiri pemakaman, [[person/abd-al-aziz-ibn-baz|Ibn Baz]] menjawab bahwa diperbolehkan jika dia berada di masjidnya; jika tidak, Sunnah bagi yang menjalankan i'tikaf adalah tidak mengunjungi pasien atau menghadiri pemakaman. {cite:binbaz fatwa 4110}
 
 ## Pertanyaannya
 

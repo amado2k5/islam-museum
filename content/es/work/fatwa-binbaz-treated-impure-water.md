@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una cuestión sobre el agua impura tratada por medios científicos, en la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] distinguió entre grandes y pequeñas cantidades. {cite:binbaz fatwa 2476}
+Una cuestión sobre el agua impura tratada por medios científicos, en la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] distinguió entre grandes y pequeñas cantidades. {cite:binbaz fatwa 2476}
 
 ## La pregunta
 

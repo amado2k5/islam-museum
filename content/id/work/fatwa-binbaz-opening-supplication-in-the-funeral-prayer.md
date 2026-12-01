@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang kewajiban doa pembuka dalam doa pemakaman untuk almarhum, [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa doa pemakaman bersifat ringan dan menurut para sarjana tidak memerlukan doa eksplisit, dan pendekatan terdekat adalah tidak membuka doa pembukaan, meskipun beberapa sarjana menentangnya. {cite:binbaz fatwa 4020}
+Sebuah pertanyaan tentang kewajiban doa pembuka dalam doa pemakaman untuk almarhum, [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa doa pemakaman bersifat ringan dan menurut para sarjana tidak memerlukan doa eksplisit, dan pendekatan terdekat adalah tidak membuka doa pembukaan, meskipun beberapa sarjana menentangnya. {cite:binbaz fatwa 4020}
 
 ## Pertanyaannya
 

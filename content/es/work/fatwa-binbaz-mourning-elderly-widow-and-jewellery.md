@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre si el luto se aplica a una viuda anciana y sobre la retirada de joyas difíciles de quitar, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que el luto se aplica a todos y que las joyas se retiran. {cite:binbaz fatwa 4001}
+Una pregunta sobre si el luto se aplica a una viuda anciana y sobre la retirada de joyas difíciles de quitar, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que el luto se aplica a todos y que las joyas se retiran. {cite:binbaz fatwa 4001}
 
 ## La pregunta
 

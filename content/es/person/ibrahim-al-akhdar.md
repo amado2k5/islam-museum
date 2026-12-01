@@ -22,7 +22,7 @@ También leyó con Amir ibn al-Sayyid Uthman y Ahmad ibn Abd al-Aziz al-Zayyat, 
 
 Comenzó como profesor de educación industrial, luego enseñó en la escuela Ubayy ibn Ka'b para la memorización del Corán en Medina y se convirtió en imán en la Mezquita al-Haram. Fue nombrado profesor adjunto en la Facultad del Corán y en la Facultad de Da'wa de la Universidad Islámica, y enseñó en el instituto de da'wa de la Universidad Imá. Desde 1406 H compartió el imamado de la Mezquita del Profeta durante nueve años. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
-El artículo dice que formó parte de un grupo de eruditos que propusieron a [[person/ibn-baz-abd-al-aziz|Abd al-Aziz ibn Baz]] que se fundara una Facultad del Corán que impartira las lecturas en la Universidad Islámica. {cite:wikipedia-ibrahim-al-akhdar-ar}
+El artículo dice que formó parte de un grupo de eruditos que propusieron a [[person/abd-al-aziz-ibn-baz|Abd al-Aziz ibn Baz]] que se fundara una Facultad del Corán que impartira las lecturas en la Universidad Islámica. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
 ## Actividades
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-À la question de savoir si le deuil s'applique à une veuve âgée et s'il faut retirer des bijoux difficiles à enlever, [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit que le deuil s'applique à tous et que les bijoux doivent être retirés. {cite:binbaz fatwa 4001}
+À la question de savoir si le deuil s'applique à une veuve âgée et s'il faut retirer des bijoux difficiles à enlever, [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit que le deuil s'applique à tous et que les bijoux doivent être retirés. {cite:binbaz fatwa 4001}
 
 ## La question
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Une question portait sur l'expression « tu m'as aidé après Dieu » à laquelle [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit qu'il n'y avait pas de mal à cela, de même qu'avec « sans Dieu et ensuite toi », et que ce qui était interdit était de joindre les deux par « et », comme dans « sans Dieu et toi ». {cite:binbaz fatwa 4050}
+Une question portait sur l'expression « tu m'as aidé après Dieu » à laquelle [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit qu'il n'y avait pas de mal à cela, de même qu'avec « sans Dieu et ensuite toi », et que ce qui était interdit était de joindre les deux par « et », comme dans « sans Dieu et toi ». {cite:binbaz fatwa 4050}
 
 ## La question
 

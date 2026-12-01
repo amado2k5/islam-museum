@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question about saying to a person 'you helped me with this after God', in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that there is no harm in it, as with 'were it not for God and then you', and that what is forbidden is joining the two with 'and', as in 'were it not for God and you'. {cite:binbaz fatwa 4050}
+A question about saying to a person 'you helped me with this after God', in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that there is no harm in it, as with 'were it not for God and then you', and that what is forbidden is joining the two with 'and', as in 'were it not for God and you'. {cite:binbaz fatwa 4050}
 
 ## The question
 

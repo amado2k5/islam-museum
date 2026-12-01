@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question about a supplicant saying 'O God, grant me this matter by the blessing of so-and-so, or by the blessing of the Qur'an', in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that there is no harm in it if so-and-so had a part in the matter, otherwise it is a falsehood, and that seeking a means through one's reading and memorisation of the Qur'an does no harm, since it is seeking a means through God's speech. {cite:binbaz fatwa 4070}
+A question about a supplicant saying 'O God, grant me this matter by the blessing of so-and-so, or by the blessing of the Qur'an', in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that there is no harm in it if so-and-so had a part in the matter, otherwise it is a falsehood, and that seeking a means through one's reading and memorisation of the Qur'an does no harm, since it is seeking a means through God's speech. {cite:binbaz fatwa 4070}
 
 ## The question
 

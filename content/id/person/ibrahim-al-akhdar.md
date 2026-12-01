@@ -22,7 +22,7 @@ Ia juga belajar di bawah Amer ibn al-Sayyid Uthman dan Ahmad ibn Abdul Aziz al-Z
 
 Ia memulai sebagai guru pendidikan industri, kemudian sebagai guru di Sekolah Hafalan Al-Qur'an Abu ibn di Madinah, dan kemudian sebagai imam di Masjid Agung. Ia diangkat sebagai asisten profesor di Fakultas Al-Qur'an dan Fakultas Da'wah di Universitas Islam, serta mengajar di Institut Ilmiah Da'wah yang berafiliasi dengan Universitas Imam. Sejak tahun 1406 H, ia telah berpartisipasi selama sembilan tahun dalam memimpin shalat di Masjid Nabi. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
-Artikel tersebut menyebutkan bahwa ia bersama sekelompok sheikh yang menyarankan kepada [[person/ibn-baz-abd-al-aziz|Abdul Aziz bin Baz untuk]] mendirikan sebuah Sekolah Al-Qur'an dan mengajar bacaan Al-Qur'an di Universitas Islam di sana. {cite:wikipedia-ibrahim-al-akhdar-ar}
+Artikel tersebut menyebutkan bahwa ia bersama sekelompok sheikh yang menyarankan kepada [[person/abd-al-aziz-ibn-baz|Abdul Aziz bin Baz untuk]] mendirikan sebuah Sekolah Al-Qur'an dan mengajar bacaan Al-Qur'an di Universitas Islam di sana. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
 ## Kegiatannya
 

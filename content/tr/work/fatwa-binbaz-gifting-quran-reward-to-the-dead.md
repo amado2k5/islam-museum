@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Kur'an okuma ödülünün merhuma adanmasıyla ilgili bir soru; [[person/ibn-baz-abd-al-aziz|İbn Baz]] bu anlaşmazlığı dile getirmiş ve bunu bırakıp sadece hayırseverlik ve dua ile sınırlamanın daha uygun olduğuna inanmıştır. {cite:binbaz fatwa 4002}
+Kur'an okuma ödülünün merhuma adanmasıyla ilgili bir soru; [[person/abd-al-aziz-ibn-baz|İbn Baz]] bu anlaşmazlığı dile getirmiş ve bunu bırakıp sadece hayırseverlik ve dua ile sınırlamanın daha uygun olduğuna inanmıştır. {cite:binbaz fatwa 4002}
 
 ## Soru
 

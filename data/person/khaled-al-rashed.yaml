@@ -27,7 +27,7 @@ born:
   sources: [source/wikipedia-khaled-al-rashed-en, source/wikipedia-khaled-al-rashed-ar]
 relations:
   - { type: born_in, target: place/saudi-arabia, confidence: low, note: "Place link mined from the record's own note text; pending verification.", sources: [source/wikipedia-khaled-al-rashed-en, source/wikipedia-khaled-al-rashed-ar] }
-  - { type: student_of, target: person/ibn-baz-abd-al-aziz, sources: [source/wikipedia-khaled-al-rashed-ar] }
+  - { type: student_of, target: person/abd-al-aziz-ibn-baz, sources: [source/wikipedia-khaled-al-rashed-ar] }
 faith:
   - value: sunni
     basis: documented

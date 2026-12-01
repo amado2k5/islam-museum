@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta breve sobre cómo actuar basándose en un hadiz débil, en la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que "débil" abarca grados con diferentes dictámenes. {cite:binbaz fatwa 1014}
+Una pregunta breve sobre cómo actuar basándose en un hadiz débil, en la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que "débil" abarca grados con diferentes dictámenes. {cite:binbaz fatwa 1014}
 
 ## La pregunta
 

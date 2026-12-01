@@ -6,7 +6,7 @@ translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally
 provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/marj-dabiq-922.md}
 ---
 ## Vue d'ensemble
-En 922 H, les Ottomans, sous le commandement de [[person/selim-i-ottoman|Selim]], ont vaincu l’armée d’al-Ghawri à Marj Dabiq, au nord d’Alep, puis sont entrés en Égypte. {cite:shadharat-dhahab p. 518, 531}
+En 922 H, les Ottomans, sous le commandement de [[person/selim-i-uthmani|Selim]], ont vaincu l’armée d’al-Ghawri à Marj Dabiq, au nord d’Alep, puis sont entrés en Égypte. {cite:shadharat-dhahab p. 518, 531}
 
 ## La bataille
 Ibn al-Imad rapporte que la bataille eut lieu à Marj Dabiq, le 15 du mois de Rajab, et que l’armée d’al-Ghawri fut mise en déroute grâce à la stratégie de Khayr Bak, et qu’al-Ghawri disparut. {cite:shadharat-dhahab p. 518, 531}

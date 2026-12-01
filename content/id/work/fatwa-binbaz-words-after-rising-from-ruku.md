@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang formula terbaik setelah bangkit dari membungkuk, [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa semua formula yang disebutkan diperbolehkan. {cite:binbaz fatwa 1245}
+Sebuah pertanyaan tentang formula terbaik setelah bangkit dari membungkuk, [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa semua formula yang disebutkan diperbolehkan. {cite:binbaz fatwa 1245}
 
 ## Pertanyaannya
 

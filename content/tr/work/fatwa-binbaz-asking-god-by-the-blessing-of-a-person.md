@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Çağıranın sözü hakkında bir soru: Ey Allah, bana bu işi falancının ya da Kur'an'ın bereketiyle ver. [[person/ibn-baz-abd-al-aziz|İbn Baz şöyle bir]] sebep varsa zarar yoktur; aksi takdirde yalan olduğunu söyledi. Kur'an'ı okuyup ezberleyerek aracılık etmek zarar vermez çünkü bu, Allah'ın sözleriyle yapılan bir aracılıktır. {cite:binbaz fatwa 4070}
+Çağıranın sözü hakkında bir soru: Ey Allah, bana bu işi falancının ya da Kur'an'ın bereketiyle ver. [[person/abd-al-aziz-ibn-baz|İbn Baz şöyle bir]] sebep varsa zarar yoktur; aksi takdirde yalan olduğunu söyledi. Kur'an'ı okuyup ezberleyerek aracılık etmek zarar vermez çünkü bu, Allah'ın sözleriyle yapılan bir aracılıktır. {cite:binbaz fatwa 4070}
 
 ## Soru
 

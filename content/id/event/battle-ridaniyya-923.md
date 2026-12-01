@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/battle-ridaniyya-923.md}
 ---
 ## Ringkasan
-Pertempuran Ridaniya terjadi pada tahun 923 H (1517 M) antara Sultan Ottoman [[person/selim-i-ottoman|Selim I]] dan Mamluk yang dipimpin oleh Tuman Bey, berakhir dengan jatuhnya negara Mamluk. {cite:dawlat-uthmaniyya-salabi p.186-187}
+Pertempuran Ridaniya terjadi pada tahun 923 H (1517 M) antara Sultan Ottoman [[person/selim-i-uthmani|Selim I]] dan Mamluk yang dipimpin oleh Tuman Bey, berakhir dengan jatuhnya negara Mamluk. {cite:dawlat-uthmaniyya-salabi p.186-187}
 
 ## disebabkan olehnya
 Al-Sallabi menceritakan bahwa Sulaymi mengirim surat kepada Tuman Bey memintanya tunduk kepada Kekaisaran Ottoman. Bangsa Mamluk mengejek utusannya lalu membunuhnya, sehingga Suleim memutuskan untuk berperang dan berbaris menuju Mesir. {cite:dawlat-uthmaniyya-salabi p.186-187}

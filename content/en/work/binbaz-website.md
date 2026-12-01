@@ -9,7 +9,7 @@ translators: []
 
 ## Summary
 
-The Ibn Baz website gathers the scholarly legacy and da'wa of Shaykh [[person/ibn-baz-abd-al-aziz|Abd al-Aziz ibn Baz]], as a single reference for his fatwas and his answers to people's questions and to Muslim causes. {cite:wikipedia-binbaz-website-ar}
+The Ibn Baz website gathers the scholarly legacy and da'wa of Shaykh [[person/abd-al-aziz-ibn-baz|Abd al-Aziz ibn Baz]], as a single reference for his fatwas and his answers to people's questions and to Muslim causes. {cite:wikipedia-binbaz-website-ar}
 
 ## Early years
 
