@@ -19,11 +19,12 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/modern-era]
+born: { edtf: "1889-01-12", hijri: "1306-05-10", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q1147544 (P569, a statement with a reference: P248=Q19938912, P248=Q36578), item revision 2576095130, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 died: { edtf: "1965", precision: year, status: tradition, derived: true }
 relations:
   - { type: died_in, target: place/rabwah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/rabwah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q1147544
 provenance:
