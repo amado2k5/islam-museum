@@ -2,11 +2,29 @@
 id: polity/saadi-dynasty
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/polity/saadi-dynasty.md" }
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/en/polity/saadi-dynasty.md"}
 ---
-## Visión general
-La dinastía saadí, una casa gobernante fundada en 1549 d. C. y extinguida en 1659 d. C. {cite:wikidata}
+## Resumen
+Los sa'díes, o Banu Sa'd, fueron una dinastía sharifiana que gobernó Marruecos desde mediados del siglo X/XVI hasta alrededor de 1070/1659, según el artículo «Sa'dids» de la Encyclopaedia of Islam, segunda edición. El artículo recoge que los Banu Sa'd afirmaban venir originalmente de Yanbu' en la Tihama del Hiyaz y descender del Profeta, y dice que, fuera cual fuera su origen, llevaban el título de sharif. Entraron en la historia de Marruecos a comienzos del siglo X/XVI, cuando la última dinastía gobernante de origen bereber, los Banu Wattas, estaba en decadencia. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
 
-## Lo que no se cubre aquí
-Las dos fechas proceden de Wikidata, y esa es una sola fuente; se necesita una segunda fuente. Los datos no contienen hasta ahora ningún sultán ni ningún acontecimiento.
+## Orígenes y fundación
+Desde el siglo VIII/XIV los Banu Sa'd vivieron en el valle del Draa, en Tagmadart, y en el siglo siguiente se asentaron en Sus, en Tidsi. El primero de ellos que desempeñó un papel político fue Abu 'Abd Allah Muhammad b. 'Abd al-Rahman al-Qa'im bi-amr Allah, un hombre piadoso y discípulo de al-Yazuli, con verdadero prestigio entre las tribus vecinas, que en 916/1510 fue nombrado jefe de la guerra santa contra los portugueses asentados en Agadir. Tras su muerte en 923/1517-1518, sus dos hijos se repartieron el poder: Ahmad al-A'raÿ al norte del Atlas y Muhammad al-Sheij en Sus; el artículo considera que ambos fueron los verdaderos fundadores de la dinastía sa'dí, la primera dinastía sharifiana que tomó el poder en Marruecos. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
+
+En 930/1524 los dos sharifes tomaron [[place/marrakesh|Marrakech]], matando al emir hintata que la ocupaba; al-A'raÿ se convirtió en jefe del nuevo estado con Marrakech como capital, y la tumba de al-Yazuli fue trasladada allí. En 1530 wattasíes y sa'díes acordaron una frontera entre sus dos reinos, desde Umm al-Rabi' hasta el wadi al-'Abid; en 1537 los sharifes tomaron Tafilalt. En 948/1541 Muhammad al-Sheij tomó [[place/agadir|Agadir]] a los portugueses; una disputa con su hermano por el botín terminó en 950/1543 con el destierro de al-A'raÿ a Tafilalt. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
+
+## La conquista de Marruecos
+Muhammad al-Sheij tomó [[place/fes|Fez]] en enero de 1549 y se convirtió en el único gobernante de Marruecos; después de eso los portugueses abandonaron Arcila y al-Qasr al-Saghir. Un ejército sharifiano entró en Tremecén el 23 de Yumada I de 957/9 de junio de 1550, pero en febrero de 1551 el ejército del bajá de Argel la tomó y se mantuvo bajo control otomano; el Muluya pasó a ser la frontera entre Marruecos y la regencia argelina. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+Muhammad al-Sheij fue asesinado por uno de los miembros de su guardia turca el 29 de Dhu 'l-Qa'da de 964/23 de octubre de 1557, y al-A'raÿ fue ejecutado en Marrakech más o menos en la misma época; le sucedió su hijo 'Abd Allah al-Gálib bi-llah. El artículo dice que al-Gálib siguió una política antiturca y mantuvo la paz con España, lo que le granjeó la hostilidad de los jeques de las zawiyas, cuya influencia crecía en todo el Magreb. Murió en 981/1574. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## La batalla de los tres reyes
+Su tío 'Abd al-Malik entró en Fez el 10 de Dhu 'l-Hiyya de 983/11 de marzo de 1576 con una fuerza turco-argelina, mientras que su sobrino Muhammad obtuvo la ayuda de príncipes cristianos, sobre todo del rey de Portugal, don Sebastián. El 4 de agosto de 1578, cerca del wadi al-Majazin, los dos pretendientes marroquíes y el rey de Portugal murieron en la batalla conocida como batalla de los tres reyes, que según el artículo despertó en Marruecos una oleada de conciencia nacional. El vencedor fue otro hermano de al-Gálib, [[person/ahmad-al-mansur-al-sadi|Ahmad al-Mansur]], que se convirtió en sultán. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## El reinado de Ahmad al-Mansur
+El artículo califica su reinado como uno de los más importantes y más largos de la historia marroquí. Reorganizó el país y estableció relaciones diplomáticas con el Imperio otomano, España, Portugal e Inglaterra; en 993/1585 comerciantes ingleses fundaron la Barbary Company. En 1591, el bajá Yawdar, al mando de tropas sharifianas, entró en Gao y luego en Tombuctú, y en 994/1596 el Sudán occidental estaba bajo dominio sa'dí, pagando un tributo anual de oro sudanés a Marrakech. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## División y caída
+Tras la muerte de Ahmad por la peste, sus hijos Zaydan y Abu Faris fueron proclamados sultanes en Fez y Marrakech, y un tercero, al-Ma'mun, se proclamó sultán en Fez en 1604, lo que dio inicio a las luchas fratricidas que llevaron a la disolución de la dinastía. Al-Ma'mun cedió Larache a España a cambio de su ayuda, y las tropas españolas la ocuparon el 20 de noviembre de 1610; el artículo dice que esto le hizo perder toda oportunidad de recuperar su trono, y fue asesinado en 1022/1613. En 1021/1612 el líder religioso Abu Mahalli atacó a Zaydan, que huyó a Safi con setenta y tres cajas de libros árabes cargadas en un barco francés que los españoles interceptaron y declararon botín de guerra; los libros fueron depositados más tarde en El Escorial. Los jeques de las zawiyas y la llegada de los moriscos expulsados de España, que establecieron en Rabat una república independiente, hicieron que la autoridad de Zaydan fuera en gran medida teórica; murió en 1036/1627. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724-725}
+
+El último soberano sa'dí, Ahmad al-'Abbas, fue asesinado en 1069/1659. Marruecos fue entonces disputado entre los sharifes de Tafilalt, los 'alawíes y los dila'íes del Atlas; estos últimos fueron derrotados de forma decisiva en 1079/1668 y los [[polity/alawi-dynasty-morocco|'alawíes]] sucedieron a los sa'díes. El artículo sostiene que los primeros sharifes fueron destacados hombres de estado que impulsaron la vida cultural y artística, y que Marrakech conserva todavía monumentos religiosos del periodo: las mezquitas de Bab Dukkala y de los Mouassin, la tumba de al-Yazuli, la madraza de Ben Yusuf y los mausoleos sa'díes. {cite:encyclopaedia-of-islam-2 vol. 8 p. 725}

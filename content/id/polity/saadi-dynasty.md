@@ -2,12 +2,29 @@
 id: polity/saadi-dynasty
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/polity/saadi-dynasty.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/ar/polity/saadi-dynasty.md"}
 ---
-
 ## Ringkasan
-Dinasti Saadian adalah dinasti penguasa yang muncul pada tahun 1549 M dan berakhir pada tahun 1659 M. {cite:wikidata}
+Sa'diyah, atau Bani Sa'd, adalah dinasti syarifiyah yang memerintah Maroko dari pertengahan abad ke-10 H/ke-16 M hingga sekitar 1070 H/1659 M, menurut artikel "Sa'dids" dalam Encyclopaedia of Islam edisi kedua. Artikel itu mencatat bahwa Bani Sa'd mengklaim berasal dari Yanbu' di Tihamah, Hijaz, dan merupakan keturunan Nabi, serta menyatakan bahwa apa pun asal-usulnya mereka memegang gelar sharif. Mereka memasuki sejarah Maroko pada awal abad ke-10 H/ke-16 M, ketika dinasti penguasa terakhir berasal dari Berber, yakni Bani Wattas, sedang mengalami kemerosotan. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
 
-## Apa yang tidak disebutkan di sini
-Kedua tanggal berasal dari Wikidata dan sumbernya sama; diperlukan sumber tambahan. Sejauh ini belum ada sultan atau peristiwa dalam data.
+## Asal-usul dan pendirian
+Sejak abad ke-8 H/ke-14 M Bani Sa'd tinggal di lembah Draa di Tagmadart, dan pada abad berikutnya mereka menetap di Sus, di Tidsi. Orang pertama dari mereka yang berperan dalam politik adalah Abu 'Abd Allah Muhammad bin 'Abd al-Rahman al-Qa'im bi-amr Allah, seorang saleh dan murid al-Jazuli yang memiliki wibawa di antara kabilah-kabilah tetangga; pada 916 H/1510 M ia diangkat sebagai panglima perang melawan Portugis yang menetap di Agadir. Setelah wafatnya pada 923 H/1517-1518 M, dua putranya membagi kekuasaannya: Ahmad al-A'raj di utara Atlas dan Muhammad al-Syaikh di Sus; artikel itu menyebut keduanya sebagai pendiri sesungguhnya dinasti Sa'diyah, dinasti syarifiyah pertama yang berkuasa di Maroko. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
+
+Pada 930 H/1524 M kedua syarif merebut [[place/marrakesh|Marrakesh]], membunuh amir Hintata yang menduduki kota itu; al-A'raj menjadi kepala negara baru dengan Marrakesh sebagai ibu kota, dan makam al-Jazuli dipindahkan ke sana. Pada 1530 M Wattasiyah dan Sa'diyah menyepakati batas antara kedua kerajaan mereka, dari Umm al-Rabi' hingga Wadi al-'Abid, dan pada 1537 M kedua syarif menguasai Tafilalt. Pada 948 H/1541 M Muhammad al-Syaikh merebut [[place/agadir|Agadir]] dari Portugis; perselisihan dengan saudaranya atas rampasan perang berakhir pada 950 H/1543 M dengan pembuangan al-A'raj ke Tafilalt. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
+
+## Penaklukan Maroko
+Muhammad al-Syaikh merebut [[place/fes|Fes]] pada Januari 1549 M dan menjadi satu-satunya penguasa Maroko, setelah itu Portugis meninggalkan Arzila dan al-Qasr al-Saghir. Pasukan syarifi memasuki Tlemcen pada 23 Jumada I 957 H/9 Juni 1550 M, tetapi pada Februari 1551 M pasukan pasha Aljir merebutnya dan kota itu tetap berada di bawah kendali Utsmani; Sungai Moulouya menjadi batas antara Maroko dan wilayah Aljazair. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+Muhammad al-Syaikh dibunuh oleh salah seorang pengawal Turkinya pada 29 Dzulqa'dah 964 H/23 Oktober 1557 M, dan al-A'raj dihukum mati di Marrakesh kira-kira pada waktu yang sama; putranya, Abdullah al-Gholib billah, menggantikannya. Artikel itu menyatakan bahwa al-Gholib menjalankan kebijakan anti-Turki dan menjaga perdamaian dengan Spanyol, yang membuatnya dimusuhi para syekh zawiyah, yang pengaruhnya tengah tumbuh di seluruh Maghrib. Ia wafat pada 981 H/1574 M. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## Pertempuran Tiga Raja
+Pamannya, Abd al-Malik, memasuki Fes pada 10 Dzulhijjah 983 H/11 Maret 1576 M dengan pasukan Turki-Aljazair, sementara keponakannya, Muhammad, memperoleh bantuan para pangeran Kristen, terutama raja Portugal Don Sebastian. Pada 4 Agustus 1578 M, di dekat Wadi al-Makhazin, kedua pengklaim Maroko dan raja Portugal tewas dalam pertempuran yang dikenal sebagai Pertempuran Tiga Raja; artikel itu menyatakan bahwa peristiwa tersebut membangkitkan gelombang kesadaran nasional di Maroko. Pemenangnya adalah saudara al-Gholib yang lain, [[person/ahmad-al-mansur-al-sadi|Ahmad al-Mansur]], yang kemudian menjadi sultan. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## Masa Ahmad al-Mansur
+Artikel itu menyebut masa pemerintahannya sebagai salah satu yang paling penting dan terpanjang dalam sejarah Maroko. Ia menata ulang negeri itu dan membangun hubungan diplomatik dengan kekaisaran Utsmani, Spanyol, Portugal, dan Inggris; pada 993 H/1585 M pedagang Inggris mendirikan Barbary Company. Pada 1591 M Pasha Jawdar, memimpin pasukan syarifi, memasuki Gao lalu Timbuktu, dan pada 994 H/1596 M Sudan Barat berada di bawah dominasi Sa'diyah, membayar upeti tahunan berupa emas Sudan ke Marrakesh. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## Perpecahan dan kejatuhan
+Setelah Ahmad wafat karena wabah, putra-putranya, Zaydan dan Abu Faris, diproklamasikan sebagai sultan di Fes dan Marrakesh, dan saudara ketiga, al-Ma'mun, diumumkan sebagai sultan di Fes pada 1604 M, memulai perang saudara yang akhirnya membawa kehancuran dinasti. Al-Ma'mun menyerahkan Larache kepada Spanyol sebagai imbalan bantuan, dan pasukan Spanyol menduduki kota itu pada 20 November 1610 M; artikel itu menyatakan hal ini menghilangkan setiap peluang baginya untuk kembali ke takhta, dan ia dibunuh pada 1022 H/1613 M. Pada 1021 H/1612 M pemimpin agama Abu Mahalli menyerang Zaydan, yang melarikan diri ke Safi bersama tujuh puluh tiga peti buku Arab yang dimuat di kapal Prancis; kapal itu dihentikan Spanyol dan dianggap sebagai rampasan perang, dan buku-buku itu kemudian disimpan di Escorial. Kehadiran para syekh zawiyah dan Morisco yang diusir dari Spanyol, yang mendirikan republik merdeka di Rabat, membuat otoritas Zaydan hanya bersifat teoretis; ia wafat pada 1036 H/1627 M. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724-725}
+
+Sultan Sa'diyah terakhir, Ahmad al-Abbas, dibunuh pada 1069 H/1659 M. Maroko kemudian diperebutkan oleh para syarif Tafilalt, Alawiyah, dan Dila'iyah dari Atlas; Dila'iyah dikalahkan secara menentukan pada 1079 H/1668 M, dan [[polity/alawi-dynasty-morocco|Alawiyah]] menggantikan Sa'diyah. Artikel itu menyatakan bahwa para syarif awal adalah negarawan menonjol yang mendorong kehidupan budaya dan seni, dan Marrakesh masih menyimpan peninggalan keagamaan dari masa itu, di antaranya masjid Bab Dukkala dan al-Mawasin, makam al-Jazuli, Madrasah Ibn Yusuf, serta makam-makam Sa'diyah. {cite:encyclopaedia-of-islam-2 vol. 8 p. 725}

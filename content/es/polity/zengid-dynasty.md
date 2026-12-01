@@ -2,11 +2,26 @@
 id: polity/zengid-dynasty
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/polity/zengid-dynasty.md" }
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/en/polity/zengid-dynasty.md"}
 ---
-## Visión general
-La dinastía zangí, una casa reinante fundada en 1127 d. C. y terminada en 1250 d. C., con su capital en [[place/damascus|Damasco]]. {cite:wikidata}
+## Resumen
+Los zengíes fueron una dinastía turcomana que gobernó Siria, Diyar Mudar y Diyar Rabi'a desde 521-522/1127-1128, en la tradición turcomana-selyúcida de soberanía familiar colectiva: en [[place/aleppo|Alepo]] hasta 579/1183, en [[place/mosul|al-Mawsil]] hasta 631/1233, con pequeñas ramas en Sindyar, Yazirat Ibn 'Umar y Shahrazur. Así lo recoge el artículo «Zangids» de la Encyclopaedia of Islam, segunda edición. {cite:encyclopaedia-of-islam-2 vol. 11 p. 452}
 
-## Datación
-Las dos fechas proceden solo de Wikidata, y hace falta una segunda fuente antes de confiar en ellas. El Estado pertenece a la época de las Cruzadas, los ayubíes y los mamelucos, según la clasificación del museo. {cite:wikidata}
+## El fundador y 'Imad al-Din Zangi
+El antepasado Aksunkur, comandante mameluco turco al servicio del sultán selyúcida Malik Shah, fue nombrado gobernador de Alepo en 480/1087-1088 y ejecutado en 487/1094 durante las guerras de sucesión. Su hijo mayor y epónimo de la dinastía, [[person/imad-al-din-zangi|Zangi]], se crió en la corte de los gobernadores de al-Mawsil; en Rabi' II de 520/abril de 1126 el sultán le encomendó el gobierno militar de Bagdad e Irak. Tras el asesinato de al-Bursuki, el sultán le dio las posesiones de este, al-Mawsil, Alepo y partes de la Yazira, con el título de atabeg. Zangi tomó posesión de su territorio en 521-522/1127-1128, y en 523/1129 el sultán Mahmud lo reconoció como «rey de Occidente». {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+Lanzó cuatro campañas contra los buríes de Damasco entre 523/1129 y 533-534/1139-1140 sin llegar a tomar [[place/damascus|Damasco]], aunque ganó Hama y Homs. Se apoderó de fortalezas entre Antioquía y Alepo y, en el apogeo de su poder en 539/1144, conquistó al-Ruha (Edesa), capital del condado cruzado de Edesa, lo que provocó la Segunda Cruzada y le granjeó una gran reputación entre los historiadores musulmanes. Tras su muerte en 541/1146 sus hijos repartieron sus tierras: Sayf al-Din Gazi tomó al-Mawsil y la Yazira, y Nur al-Din Mahmud, Siria y al-Ruha. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+## Nur al-Din y Alepo
+En julio de 1148 los líderes de la Segunda Cruzada atacaron Damasco y después levantaron el asedio. En safar de 544/junio de 1149 [[person/nur-al-din-mahmud-ibn-zangi|Nur al-Din]] logró una victoria decisiva sobre los cruzados cerca de Inab, donde murió Raimundo de Antioquía. Conquistó Damasco en safar de 549/abril de 1154 y extendió su dominio hasta Bosra y Salj'ad. En Rabi' II de 564/enero de 1169 Shirkuh, comandante del ejército de Nur al-Din, se convirtió en señor de Egipto como visir del califa fatimí; y tras la muerte del último fatimí, al-'Adid, el 10 de Muharram de 567/12-13 de septiembre de 1171, [[person/salah-al-din-yusuf-ibn-ayyub|Saladino]] cambió la jutba y la moneda a favor de Nur al-Din y del califa abasí, restableciendo la supremacía suní en Egipto. Nur al-Din conquistó la Yazira en 566/1170-1171. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+Nur al-Din murió el 11 de Shawwal de 569/15 de mayo de 1174. El artículo afirma que fundó instituciones urbanas, madrasas y hospitales, restauró las fortificaciones de las ciudades y ciudadelas de Alepo, Damasco y al-Mawsil, y fue protector de la ortodoxia suní en detrimento de la población y las instituciones chiíes. Le sucedió su hijo al-Salih Isma'il, de once años; Saladino tomó Damasco y Hama en 570/1174 y, tras una victoria en Shawwal de 571/abril de 1176, puso fin a la ficción de la soberanía de al-Salih sobre él. Al-Salih murió en Rayab de 577/1181, y en safar de 579/junio de 1183, en su primera campaña en la Yazira, Saladino tomó Alepo a Zangi II a cambio de Sindyar. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453-454}
+
+## El principado de al-Mawsil
+Tras la muerte de Zangi, Sayf al-Din Gazi se convirtió en jefe de la familia. El artículo señala que la política de la rama de al-Mawsil buscaba el equilibrio de poderes y se centraba en el desarrollo económico y cultural del principado; Gazi, sus sucesores y la élite de al-Mawsil fueron mecenas de la arquitectura y el arte, y benefactores de las instituciones religiosas y de los ulemas. Las dos expediciones de Saladino a la Yazira en 578-579/1182-1183 y 581/1185-1186 fragmentaron el reino zengí en cinco principados, todos los cuales reconocían la soberanía ayubí en la jutba y la moneda. {cite:encyclopaedia-of-islam-2 vol. 11 p. 454}
+
+El principado de Sindyar pasó a al-Ashraf Musa en Yumada I de 617/julio de 1220, y Lu'lu' de al-Mawsil absorbió el principado de Yazirat Ibn 'Umar en 649/1251. Arslán Shah III, príncipe zengí de Shahrazur, murió el 14 de Sha'ban de 642/15 de enero de 1245; Shahrazur se entregó a un emir del califa y fue conquistada por los mongoles cuatro meses después. {cite:encyclopaedia-of-islam-2 vol. 11 p. 455}
+
+## Legado
+El artículo sostiene que, tras un siglo y medio de dominio beduino y de declive urbano en Siria y en el norte de Mesopotamia, los zengíes, tras la conquista selyúcida, restablecieron una estructura política basada en las ciudades: reconstruyeron las ciudades devastadas, fundaron instituciones urbanas y religiosas, promovieron el islam suní allí donde antes había prevalecido el chiismo y sentaron las bases institucionales sobre las que pudieron construir los ayubíes y los mamelucos. {cite:encyclopaedia-of-islam-2 vol. 11 p. 455}

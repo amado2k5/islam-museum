@@ -2,11 +2,22 @@
 id: polity/rasulid-dynasty
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/polity/rasulid-dynasty.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/en/polity/rasulid-dynasty.md"}
 ---
-## Vue d'ensemble
-La dynastie Rasulide, une maison régnante fondée en 1229 ap. J.-C. et qui s'est achevée en 1454 ap. J.-C. {cite:wikidata}
+## Aperçu
+Les Rasulides furent une dynastie sunnite du Yémen, nommée d'après Muhammad b. Harun, qui reçut le surnom de Rasul (« messager ») sous un calife abbasside au VIe/XIIe siècle pour sa fiabilité et son efficacité comme émissaire confidentiel, selon l'article « Rasulids » de l'Encyclopaedia of Islam, deuxième édition. {cite:encyclopaedia-of-islam-2 vol. 8 p. 455} L'article rapporte que les historiens et généalogistes rasulides revendiquaient une ascendance arabe et appelaient la famille Ghassanides, une branche des Azd, mais juge plus probable que la famille était à l'origine de Mendjik, une tribu turque oghouze. {cite:encyclopaedia-of-islam-2 vol. 8 p. 455}
 
-## Non couvert ici
-Les deux dates proviennent de Wikidata, et c'est une seule source ; une seconde source est nécessaire. Les données ne contiennent ni sultans ni événements jusqu'à présent.
+## Naissance de l'État
+La famille s'installa en Irak, puis en Syrie et enfin en Égypte, où elle attira l'attention des Ayyoubides. Des émirs rasulides entrèrent au Yémen, soit avec la conquête de Turanshah en 567/1173, soit avec son successeur Tughtakin en 579/1183. Nur al-Din 'Umar b. 'Ali était un détenteur de fief sous le pouvoir ayyoubide ; lorsque le dernier Ayyoubide, al-Malik al-Mas'ud, quitta le Yémen en 626/1228-1229, il ne trouva personne d'autre que Nur al-Din 'Umar pour le remplacer comme lieutenant ; aucun autre Ayyoubide ne mit plus jamais les pieds au Yémen. Nur al-Din 'Umar fit allégeance aux Ayyoubides jusqu'en 632/1235, date à laquelle il reçut un diplôme officiel du calife abbasside al-Mustansir, que l'article tient pour le véritable commencement de l'État rasulide indépendant du sud de l'Arabie. {cite:encyclopaedia-of-islam-2 vol. 8 p. 455}
+
+## Territoire et âge d'or
+Les Rasulides héritèrent de ce que les Ayyoubides avaient conquis et contrôlé : la Tihama et les hautes terres du sud jusqu'à Sanaa ; les imams zaydites conservèrent la majeure partie des terres au nord de Sanaa, et la ville fut souvent disputée entre eux et les Rasulides sunnites. L'article affirme que la période postérieure à 632/1235 fut sans conteste la plus brillante de l'histoire médiévale du pays, la maison régnante comptant un grand nombre d'intellectuels doués qui apportèrent un effort savant à un pays déjà très instruit. {cite:encyclopaedia-of-islam-2 vol. 8 p. 456}
+
+Al-Mansur 'Umar, premier sultan, s'occupa de Sanaa jusqu'à sa mort en 647/1249 ; il avait concédé la ville en fief à son neveu Asad al-Din Muhammad et avait signé un traité de paix avec les zaydites en 628/1230. Al-Mansur 'Umar fut tué au combat près de Ta'izz en 647/1249 par une bande de mamelouks, et l'historien de cour rasulide al-Khazraji n'hésite pas à désigner Asad al-Din Muhammad. Son fils al-Muzaffar Yusuf rétablit le contrôle de la Tihama et du Sud, remplaça Asad al-Din à Sanaa en 658/1260 par 'Alam al-Din al-Sha'bi, puis régna depuis sa capitale, Ta'izz, sur un Yémen jouissant d'une paix, d'une stabilité et d'un éclat sans égal. Le territoire rasulide fut le plus vaste jusqu'en 694/1295, atteignant le Hadramawt et le sud de l'Arabie jusqu'à Zafar, près de Salala, en Oman. {cite:encyclopaedia-of-islam-2 vol. 8 p. 456}
+
+## Déclin
+Après la mort d'al-Muzaffar en 694/1295, une longue lignée de ses descendants directs régna ; après la mort de 'Alam al-Din al-Sha'bi en 682/1283, Sanaa ne revint plus longtemps aux Rasulides, et la maison souffrit de tribus rebelles et d'émirs envieux. Lorsque al-Nasir Ahmad mourut en 827/1424, après avoir relevé la fortune de la maison et reçu de riches présents jusqu'en Chine, la dynastie s'effondra rapidement : les sultans se succédèrent, les mamelouks se révoltèrent à plusieurs reprises et la peste frappa le pays. Avec la chute d'[[place/aden|Aden]] aux mains des Tahirides en 858/1454 et la reddition de l'émir rasulide qui s'y trouvait, la dynastie prit fin. {cite:encyclopaedia-of-islam-2 vol. 8 p. 456}
+
+## Monnaies et monuments
+De nombreuses monnaies rasulides nous sont parvenues, couvrant au moins les années 634/1236 à environ 842/1438, frappées à Aden, Ta'izz, Zabid, al-Mahdjam et d'autres villes ; la marque monétaire était un poisson pour Aden, un oiseau pour Zabid, un lion pour al-Mahdjam et un homme assis pour Ta'izz. Les Rasulides furent aussi de grands bâtisseurs, et à Ta'izz on peut encore voir la Jami' al-Muzaffar, du nom du deuxième sultan al-Malik al-Muzaffar, ainsi que l'Ashrafiyya. {cite:encyclopaedia-of-islam-2 vol. 8 p. 456}

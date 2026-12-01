@@ -9,3 +9,5 @@ Written by Claude only. Lane document: [`../agents/lanes/prose-gaps.md`](../agen
 - **1 Dec 2026, packet 2 (persons):** 19 records from Ibn Khallikan's Wafayat (one from al-A'lam), 168 quoted facts all passing the quote check, 15 full and 4 partial, about 13 minutes, 245k tokens. Notes for the brief: OpenITI `PageVnnPnnn` markers end a page; TDV-hinted rows need web access.
 - claude-person-2: 19 person records enriched (ar, en) from Ibn Khallikan and al-Zirikli
 - claude-person-1: 21 person records enriched (ar, en); 4 sent to Gemini
+- claude-misc-1: 14 polity records enriched (ar, en) from EI2; 0 to Gemini
+- claude-person-3: 17 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad, Ibn al-Athir, al-Khatib, Ibn Hajar and the Zaydi Sirat al-Hadi; 8 records sent to Gemini; 9 TDV-only rows skipped

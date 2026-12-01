@@ -2,8 +2,11 @@
 id: person/humayun-mughal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/humayun-mughal.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-3-mt, source: "content/ar/person/humayun-mughal.md"}
 ---
 ## Genel Bakış
-Hindistan Kralı Sultan Hümayun bin Babur Şah; ölümünün nedeni bir çatıdan düşmesiydi. Ölümünü Farsça bir kronikçi olarak yazdı: "Hümayun Badşah çatıdan düştü" — Al-Nur'da {cite:shadharat-dhahab p. 333-334}.
+Sultan Hümayun ibn Babür Şah, Hindistan kralı; ölümünün sebebi bir çatıdan düşmesiydi. Ölümü için tarih düşüren Farsça mısra şöyleydi: «همايون بادشاه از بام افتاد» — bunu en-Nûr'da söylediği aktarılır. {cite:shadharat-dhahab p. 333-334}.
+
+## Şezerâtü'z-Zeheb'de
+İbn İmad, Sultan Hümayun ibn Babür'ün ölümünü 962 H. olayları arasında kaydeder. Ölümünün sebebinin bir çatıdan düşmesi olduğunu söyler ve ölümünün tarihini Farsça bir tarih düşürenin "Hümayun Padişah az bam uftad" (Kral Hümayun çatıdan düştü) dediğini aktarır; bunu en-Nûru's-Sâfir kitabından aldığını belirtir. {cite:shadharat-dhahab vol. 10 p. 483}

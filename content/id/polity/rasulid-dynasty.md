@@ -2,12 +2,22 @@
 id: polity/rasulid-dynasty
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/polity/rasulid-dynasty.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/ar/polity/rasulid-dynasty.md"}
 ---
-
 ## Ringkasan
-Negara Apostolik adalah dinasti penguasa yang muncul pada tahun 1229 M dan berakhir pada tahun 1454 M. {cite:wikidata}
+Rasulid adalah dinasti Sunni yang berkuasa di Yaman, dinamai menurut Muhammad bin Harun, yang memperoleh julukan Rasul ("utusan") pada masa seorang khalifah Abbasiyah di abad ke-6 H/ke-12 M karena kejujuran dan kecakapannya sebagai utusan rahasia, menurut artikel "Rasulids" dalam Encyclopaedia of Islam edisi kedua. {cite:encyclopaedia-of-islam-2 vol. 8 p. 455} Artikel itu mencatat bahwa sejarawan dan ahli silsilah Rasulid mengklaim keturunan Arab dan menyebut keluarga itu Ghassaniyah, cabang dari al-Azd, tetapi menilai lebih mungkin bahwa asal keluarga itu adalah Mendjik, suku Turki Oghuz. {cite:encyclopaedia-of-islam-2 vol. 8 p. 455}
 
-## Apa yang tidak disebutkan di sini
-Kedua tanggal berasal dari Wikidata dan sumbernya sama; diperlukan sumber tambahan. Sejauh ini belum ada sultan atau peristiwa dalam data.
+## Berdirinya negara
+Keluarga itu pindah ke Irak, lalu Suriah, dan akhirnya Mesir, tempat mereka menarik perhatian dinasti Ayyubiyah. Beberapa pangeran Rasulid masuk ke Yaman, baik bersama penaklukan Turan Syah pada 567 H/1173 M maupun bersama penggantinya Tughtakin pada 579 H/1183 M. Nur al-Din 'Umar bin 'Ali adalah pemegang iqta' di bawah kekuasaan Ayyubiyah, dan ketika penguasa Ayyubiyah terakhir, al-Malik al-Mas'ud, meninggalkan Yaman pada 626 H/1228-1229 M, ia tidak menemukan siapa pun selain Nur al-Din 'Umar sebagai wakilnya; tidak ada Ayyubiyah lain yang pernah menginjakkan kaki di Yaman sesudahnya. Nur al-Din 'Umar menunjukkan kesetiaan kepada Ayyubiyah hingga 632 H/1235 M, ketika ia menerima surat pengangkatan resmi dari khalifah Abbasiyah al-Mustansir; artikel itu menganggapnya sebagai awal yang sesungguhnya bagi negara Rasulid yang merdeka di Arabia bagian selatan. {cite:encyclopaedia-of-islam-2 vol. 8 p. 455}
+
+## Wilayah dan masa keemasan
+Rasulid mewarisi apa yang ditaklukkan dan dikuasai Ayyubiyah: Tihamah dan dataran tinggi selatan hingga Sana'a; imam-imam Zaidi tetap menguasai sebagian besar tanah di utara Sana'a, dan kota itu sering diperebutkan antara mereka dan kaum Sunni Rasulid. Artikel itu menyatakan bahwa periode setelah 632 H/1235 M tanpa diragukan adalah masa paling gemilang dalam sejarah abad pertengahan Yaman, karena di kalangan keluarga penguasa terdapat banyak cendekiawan berbakat yang mencurahkan upaya ilmiah di negeri yang sudah terpelajar. {cite:encyclopaedia-of-islam-2 vol. 8 p. 456}
+
+Al-Mansur 'Umar, sultan pertama, sibuk dengan urusan Sana'a hingga wafatnya pada 647 H/1249 M; ia telah menetapkan Sana'a sebagai iqta' bagi keponakannya Asad al-Din Muhammad dan menandatangani perjanjian damai dengan kaum Zaidi pada 628 H/1230 M. Al-Mansur 'Umar dibunuh di al-Janad dekat Ta'izz pada 647 H/1249 M oleh sekelompok mamluk, dan sejarawan istana Rasulid, al-Khazraji, tanpa ragu menunjuk Asad al-Din Muhammad. Putranya, al-Muzaffar Yusuf, mengembalikan kendali atas Tihamah dan selatan, menggantikan Asad al-Din di Sana'a pada 658 H/1260 M dengan 'Alam al-Din al-Sya'bi, lalu memerintah dari ibu kotanya Ta'izz sebuah Yaman yang menikmati kedamaian, stabilitas dan kegemilangan yang tiada banding. Wilayah Rasulid mencapai luas terbesarnya hingga 694 H/1295 M, meliputi Hadramaut dan Arabia selatan hingga Zafar dekat Salalah di Oman. {cite:encyclopaedia-of-islam-2 vol. 8 p. 456}
+
+## Kemunduran
+Setelah al-Muzaffar wafat pada 694 H/1295 M, sederet panjang keturunan langsungnya memerintah; setelah 'Alam al-Din al-Sya'bi wafat pada 682 H/1283 M, Sana'a tidak pernah lagi lama berada di tangan Rasulid, dan dinasti itu dilanda suku-suku pemberontak serta amir-amir yang dengki. Ketika al-Nasir Ahmad wafat pada 827 H/1424 M, setelah memulihkan keberuntungan dinasti dan menerima hadiah-hadiah berharga dari negeri sejauh Tiongkok, dinasti itu runtuh dengan cepat: sultan datang dan pergi, mamluk berulang kali memberontak, dan wabah menyerang negeri itu. Dengan jatuhnya [[place/aden|Aden]] ke tangan Tahiriyah pada 858 H/1454 M dan penyerahan amir Rasulid di sana, dinasti ini berakhir. {cite:encyclopaedia-of-islam-2 vol. 8 p. 456}
+
+## Koin dan bangunan
+Banyak koin Rasulid masih terpelihara, mencakup setidaknya dari 634 H/1236 M hingga sekitar 842 H/1438 M, dicetak di Aden, Ta'izz, Zabid, al-Mahdjam, dan kota-kota lain; tanda cetakannya ikan untuk Aden, burung untuk Zabid, singa untuk al-Mahdjam, dan seorang pria duduk untuk Ta'izz. Rasulid juga pembangun besar, dan di Ta'izz masih dapat dilihat Jami' al-Muzaffar, dinamai menurut sultan kedua al-Malik al-Muzaffar, serta al-Asyrafiyya. {cite:encyclopaedia-of-islam-2 vol. 8 p. 456}

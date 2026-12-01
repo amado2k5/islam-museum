@@ -2,11 +2,26 @@
 id: polity/zengid-dynasty
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/polity/zengid-dynasty.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/ar/polity/zengid-dynasty.md"}
 ---
 ## Ringkasan
-Dinasti Zengid adalah keluarga penguasa yang muncul pada tahun 1127 M dan berakhir pada tahun 1250 M, dengan ibu kotanya [[place/damascus|di Damaskus]]. {cite:wikidata}
+Zengi adalah dinasti Turkmen yang memerintah Suriah, Diyar Mudar dan Diyar Rabi'ah sejak 521-522 H/1127-1128 M, dalam tradisi kedaulatan keluarga kolektif Turkmen-Seljuk: di [[place/aleppo|Aleppo]] hingga 579 H/1183 M, dan di [[place/mosul|Mosul]] hingga 631 H/1233 M, dengan cabang-cabang kecil di Sinjar, Jazirat Ibn Umar dan Syahrazur. Demikian dinyatakan dalam artikel "Zangids" dalam Encyclopaedia of Islam edisi kedua. {cite:encyclopaedia-of-islam-2 vol. 11 p. 452}
 
-## Sejarah
-Kedua tanggal tersebut hanya berasal dari Wikidata. Sumber tambahan diperlukan sebelum mengandalkannya. Negara ini terletak pada masa Perang Salib, Ayyubiyah, dan Mamluk, menurut klasifikasi museum. {cite:wikidata}
+## Leluhur pendiri dan 'Imad al-Din
+Kakek pertama, Aq Sunqur, adalah komandan mamluk Turki dalam dinas sultan Seljuk Malik Syah; ia diangkat sebagai gubernur Aleppo pada 480 H/1087-1088 M dan dieksekusi pada 487 H/1094 M dalam perang suksesi. Putra sulungnya, yang namanya menjadi nama dinasti, [[person/imad-al-din-zangi|Zangi]], dibesarkan di istana para gubernur Mosul; pada Rabi' II 520 H/April 1126 M sultan memberinya jabatan gubernur militer Baghdad dan Irak. Setelah pembunuhan al-Bursuki, sultan memberinya harta al-Bursuki: Mosul, Aleppo dan sebagian Jazirah, dengan gelar atabeg. Zangi menguasai wilayahnya pada 521-522 H/1127-1128 M, dan pada 523 H/1129 M Sultan Mahmud mengakuinya sebagai "raja Barat". {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+Ia melancarkan empat kampanye melawan Buri di Damaskus antara 523 H/1129 M dan 533-534 H/1139-1140 M, dan tidak pernah berhasil merebut [[place/damascus|Damaskus]], meskipun ia merebut Hama dan Homs. Ia menguasai benteng-benteng di antara Antiokhia dan Aleppo, dan pada puncak kekuasaannya pada 539 H/1144 M ia menaklukkan al-Ruha (Edessa), ibu kota County Edessa milik Salib, yang menyebabkan Perang Salib Kedua dan membuatnya mendapat reputasi besar di kalangan sejarawan Muslim. Setelah wafatnya pada 541 H/1146 M, putra-putranya membagi wilayahnya: Sayf al-Din Ghazi memperoleh Mosul dan Jazirah, dan Nur al-Din Mahmud memperoleh Suriah dan al-Ruha. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+## Nur al-Din dan Aleppo
+Pada Juli 1148 M para pemimpin Perang Salib Kedua menyerang Damaskus lalu mengangkat pengepungan. Pada Safar 544 H/Juni 1149 M [[person/nur-al-din-mahmud-ibn-zangi|Nur al-Din]] meraih kemenangan menentukan atas pasukan Salib dekat Inab, tempat Raymond, pangeran Antiokhia, tewas. Ia menaklukkan Damaskus pada Safar 549 H/April 1154 M dan memperluas kekuasaannya hingga Busra dan Salkhad. Pada Rabi' II 564 H/Januari 1169 M Syirkuh, panglima pasukan Nur al-Din, menjadi penguasa Mesir sebagai wazir khalifah Fatimiyah; dan setelah khalifah Fatimiyah terakhir, al-'Adid, wafat pada 10 Muharram 567 H/12-13 September 1171 M, [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] mengubah khutbah dan sikka demi Nur al-Din dan khalifah Abbasiyah, sehingga memulihkan supremasi Sunni di Mesir. Nur al-Din menaklukkan Jazirah pada 566 H/1170-1171 M. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+Nur al-Din wafat pada 11 Syawal 569 H/15 Mei 1174 M. Artikel itu menyatakan bahwa ia mendirikan lembaga-lembaga kota, madrasah dan rumah sakit, membangun kembali benteng kota-kota dan kubu-kubu Aleppo, Damaskus dan Mosul, serta menjadi pelindung ortodoksi Sunni dengan mengorbankan penduduk dan lembaga-lembaga Syiah. Putranya, al-Salih Isma'il, menggantikannya ketika berusia sebelas tahun; Salah al-Din merebut Damaskus dan Hama pada 570 H/1174 M, dan setelah kemenangan pada Syawal 571 H/April 1176 M ia mengakhiri fiksi kedaulatan al-Salih atasnya. Al-Salih wafat pada Rajab 577 H/1181 M, dan pada Safar 579 H/Juni 1183 M, dalam ekspedisi pertamanya ke Jazirah, Salah al-Din merebut Aleppo dari Zangi II sebagai ganti Sinjar. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453-454}
+
+## Kemirzaan Mosul
+Setelah wafat Zangi, Sayf al-Din Ghazi menjadi kepala keluarga. Artikel itu menyatakan bahwa kebijakan cabang Mosul berupaya menjaga keseimbangan kekuatan dan memusatkan perhatian pada pembangunan ekonomi dan budaya emirat; Ghazi, para penerusnya, dan elit Mosul adalah pelindung arsitektur dan seni serta dermawan lembaga-lembaga keagamaan dan para ulama. Dua ekspedisi Salah al-Din ke Jazirah pada 578-579 H/1182-1183 M dan 581 H/1185-1186 M memecah kerajaan Zengi menjadi lima kemirzaan, yang semuanya mengakui kedaulatan Ayyubiyah dalam khutbah dan sikka. {cite:encyclopaedia-of-islam-2 vol. 11 p. 454}
+
+Emirat Sinjar berpindah ke al-Asyraf Musa pada Jumada I 617 H/Juli 1220 M, dan Lu'lu' dari Mosul menggabungkan emirat Jazirah Ibn Umar pada 649 H/1251 M. Arslan Syah III, emir Zengi di Syahrazur, wafat pada 14 Sya'ban 642 H/15 Januari 1245 M; Syahrazur diberikan kepada seorang amir khalifah dan ditaklukkan Mongol empat bulan kemudian. {cite:encyclopaedia-of-islam-2 vol. 11 p. 455}
+
+## Warisan
+Artikel itu menyatakan bahwa setelah satu setengah abad dominasi Badui dan kemunduran kota-kota di Suriah dan Mesopotamia utara, kaum Zengi, mengikuti penaklukan Seljuk, mengembalikan struktur politik yang berbasis kota: mereka membangun kembali kota-kota yang hancur, mendirikan lembaga perkotaan dan keagamaan, mempromosikan Islam Sunni di tempat-tempat yang sebelumnya didominasi Syiah, serta meletakkan fondasi kelembagaan yang kemudian dapat dibangun oleh Ayyubiyah dan Mamluk. {cite:encyclopaedia-of-islam-2 vol. 11 p. 455}
