@@ -20,7 +20,8 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam, source/fihrist-ibn-al-nadim]
+died: { edtf: "0976", hijri: "0366", calendar: gregorian, precision: year, note: "From Wikidata Q12188361 (P570, a statement with a reference: P248=Q113504685), item revision 2560159436, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/fihrist-ibn-al-nadim, source/wikidata]
 external_ids:
   wikidata: Q12188361
 provenance:

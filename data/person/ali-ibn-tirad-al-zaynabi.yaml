@@ -16,6 +16,7 @@ wings: [people]
 roles: [vizier]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
+born: { edtf: "1070", hijri: "0462", calendar: gregorian, precision: year, note: "From Wikidata Q11905018 (P569, a statement with a reference: P248=Q113504685), item revision 2562714629, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 died:
   edtf: "1144-02~"
   hijri: "0538-09"
@@ -33,7 +34,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch102
 external_ids: { wikidata: "Q11905018" }
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wikidata]
 status:
   review: published
   completeness: 3
