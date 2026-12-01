@@ -17,6 +17,7 @@ wings: [people]
 roles: [jurist, scholar]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
+born: { edtf: "1058-12", calendar: julian, precision: month, note: "From Wikidata Q3147456 (P569, a statement with a reference: P248=Q3294867, P248=Q36578), item revision 2490510017, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died:
   edtf: "1126~"
   hijri: "0520~"
@@ -33,7 +34,7 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-113
 external_ids: { wikidata: "Q3147456" }
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wikidata]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/faqih

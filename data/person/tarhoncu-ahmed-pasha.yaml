@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1592", calendar: gregorian, precision: year, note: "From Wikidata Q7685991 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/tarhuncu-ahmed-pasa), item revision 2562626393, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1653", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q7685991 (P570, a statement without a reference), item revision 2562626393, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }

@@ -18,9 +18,10 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/mongol-post-mongol]
+died: { edtf: "1404-02-05", hijri: "0806-07-23", calendar: julian, precision: day, derived: true, note: "From Wikidata Q141270709 (P570, a statement with a reference: P248=Q125914513), item revision 2559516120, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/zabid, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q141270709
 provenance:

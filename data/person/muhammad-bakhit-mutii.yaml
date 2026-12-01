@@ -25,24 +25,23 @@ regions:
 periods:
 - period/modern-era
 born:
-  edtf: '1854'
-  hijri: '1271'
+  edtf: '1854-10-02'
+  hijri: '1271-01-10'
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
   derived: false
-  note: 'al-Zirikli, al-A''lam, 15th ed. 2002, vol. 6 p. 50: 1271 to 1354 AH = 1854 to 1935 CE; agrees with the card.'
-  sources: &id001
-  - source/alam-zirikli-dar-al-ilm-2002
+  note: 'The 2025 al-Azhar edition of his treatises prints both calendars: born 10 Muharram 1271 AH, corresponding to 2 October 1854, at the village of al-Qati''a, which he renamed al-Muti''a, Abu Tij district, Asyut (editors'' biography p. 14). al-Zirikli, al-A''lam, 15th ed. 2002, vol. 6 p. 50 gives the years 1271 AH / 1854 CE, which agree.'
+  sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025, source/alam-zirikli-dar-al-ilm-2002]
 died:
-  edtf: '1935'
-  hijri: '1354'
+  edtf: '1935-10-18'
+  hijri: '1354-07-20'
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
   derived: false
-  note: 'al-Zirikli, al-A''lam, 15th ed. 2002, vol. 6 p. 50: 1271 to 1354 AH = 1854 to 1935 CE; agrees with the card.'
-  sources: *id001
+  note: 'The 2025 al-Azhar edition prints both calendars: died in Cairo on 20 Rajab 1354 AH, corresponding to 18 October 1935; funeral prayer at al-Azhar led by Muhammad Mustafa al-Maraghi (editors'' biography p. 29). al-Zirikli, al-A''lam vol. 6 p. 50 gives the years 1354 AH / 1935 CE, which agree.'
+  sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025, source/alam-zirikli-dar-al-ilm-2002]
 occupations:
   - job: job/mufti
     kind: primary
@@ -55,6 +54,37 @@ occupations:
     note: "merge-map link from role 'scholar', Job Browser linking wave 47"
     sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 relations:
+- { type: authored, target: work/al-durari-al-bahiyya-mutii, note: "Completed 28 Muharram 1307 AH (p. 53); he signs it 'Muhammad Bakhit al-Muti'i al-Hanafi' (p. 33).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/ahsan-al-qira-fi-salat-al-jumua, note: "He signs it 'Muhammad ibn Bakhit al-Muti'i al-Hanafi at al-Azhar' (p. 71).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/irshad-al-umma-ila-ahkam-al-hukm-bayna-ahl-al-dhimma, note: "Listed among his works by the editors (p. 20, no. 2).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/al-ajwiba-al-misriyya-an-al-asila-al-tunisiyya, note: "Listed among his works by the editors (p. 21, no. 9).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/irshad-ahl-al-milla-ila-ithbat-al-ahilla, note: "Listed among his works by the editors (p. 22, no. 11).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/al-badr-al-sati-ala-jam-al-jawami, note: "Listed among his works by the editors (p. 22, no. 12).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/ahsan-al-kalam-fima-yataallaq-bil-sunna-wal-bida, note: "Listed among his works by the editors (p. 22, no. 16).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/tathir-al-fuad-min-danas-al-itiqad, note: "Listed among his works by the editors (p. 23, no. 23).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/haqiqat-al-islam-wa-usul-al-hukm, note: "Listed among his works by the editors (p. 23, no. 24).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/sullam-al-wusul-li-sharh-nihayat-al-sul, note: "Listed among his works by the editors (p. 24, no. 26).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/hashiya-ala-sharh-al-dardir-ala-al-kharida-al-bahiyya, note: "Listed among his works by the editors (p. 20, no. 1).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/al-qawl-al-jami-fi-al-talaq-al-bidi-wal-mutatabi, note: "Listed among his works by the editors (p. 21, no. 4).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/izahat-al-wahm-wa-izalat-al-ishtibah, note: "Listed among his works by the editors (p. 21, no. 5).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/al-qawl-al-mufid-ala-wasilat-al-abid, note: "Listed among his works by the editors (p. 21, no. 7).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/hall-al-ramz-an-muamma-al-lughz, note: "Listed among his works by the editors (p. 21, no. 10).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/irshad-al-ibad-ila-al-waqf-ala-al-awlad, note: "Listed among his works by the editors (p. 22, no. 13).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/al-kalimat-al-tayyibat-fi-al-mathur-an-al-isra-wal-miraj, note: "Listed among his works by the editors (p. 22, no. 14).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/irshad-al-qari-wal-sami-ila-anna-al-talaq, note: "Listed among his works by the editors (p. 22, no. 15).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/mutanawal-sabil-allah-fi-masarif-al-zakat, note: "Listed among his works by the editors (p. 22, no. 17).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/al-jawab-al-shafi-fi-ibahat-al-taswir-al-futughrafi, note: "Listed among his works by the editors (p. 23, no. 18).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/raf-al-ighlaq-an-mashru-al-zawaj-wal-talaq, note: "Listed among his works by the editors (p. 23, no. 20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/muhadara-fi-nizam-al-waqf, note: "Listed among his works by the editors (p. 23, no. 21).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/al-murhafat-al-yamaniyya, note: "Listed among his works by the editors (p. 23, no. 22).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/al-fatawa-al-fiqhiyya-mutii, note: "Listed among his works by the editors (p. 24, no. 29).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/bughyat-ahl-al-diraya-min-khatm-kitab-al-hidaya, note: "Listed among his works by the editors (p. 24, no. 30).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: student_of, target: person/jamal-al-din-al-afghani, note: "Last in the editors' list of his eighteen teachers (pp. 17-18); al-Zirikli also says he became connected with al-Afghani.", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025, source/alam-zirikli-dar-al-ilm-2002] }
+- { type: teacher_of, target: person/muhammad-al-tahir-ibn-ashur, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: teacher_of, target: person/muhammad-mustafa-al-maraghi, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: teacher_of, target: person/mahmoud-shaltut, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: teacher_of, target: person/muhammad-ibn-jafar-al-kattani, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: teacher_of, target: person/abd-al-hayy-al-kattani, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
 - type: died_in
   target: place/cairo
   sources:
@@ -65,6 +95,7 @@ sources:
 - source/al-aalam
 - source/wikidata
 - source/alam-zirikli-dar-al-ilm-2002
+- source/durari-bahiyya-ahsan-al-qira-azhar-2025
 external_ids:
   wikidata: Q6151627
   viaf: '68905503'

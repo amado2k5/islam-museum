@@ -16,6 +16,7 @@ roles: [sultan]
 wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [maghreb]
+born: { edtf: "1419", calendar: julian, precision: year, note: "From Wikidata Q307564 (P569, a statement with a reference: P248=Q46002746, P248=Q106060198), item revision 2553831453, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1465-05~", hijri: "0869-09", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي رمضان 869 {cite:shadharat-dhahab p. 310}", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
@@ -25,7 +26,7 @@ provenance:
   run: prose-fill-persons-batch78
 external_ids:
   wikidata: Q307564
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wikidata]
 status:
   review: published
   completeness: 3

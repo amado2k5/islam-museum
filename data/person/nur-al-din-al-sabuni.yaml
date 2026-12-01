@@ -29,10 +29,11 @@ occupations:
 relations:
   - { type: born_in, target: place/bukhara, sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "Wikidata P19 (Q5764); al-Zirikli, al-A'lam, vol. 1 p. 253: born in Bukhara" }
   - { type: died_in, target: place/bukhara, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "al-Zirikli, al-A'lam, vol. 1 p. 253: died in Bukhara" }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/openiti-corpus]
 external_ids:
   wikidata: Q25451999
   viaf: "95676099"
+  openiti: "0580NurDinSabuni"
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, 15th ed. 2002, entry read in full from the local OpenITI text"

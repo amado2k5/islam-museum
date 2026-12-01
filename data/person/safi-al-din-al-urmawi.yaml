@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/mongol-post-mongol]
+born: { edtf: "1216~", calendar: gregorian, precision: year, note: "From Wikidata Q980179 (P569, a statement with a reference: P854=http://www.setar.info/index.php?limitstart=6&, P248=Q36578, P854=http://www.academia.edu/8447879/Arabian_and_Turkish_tuning_systems), item revision 2553994039, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 died: { edtf: "1294", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/urmia, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q179665)" }

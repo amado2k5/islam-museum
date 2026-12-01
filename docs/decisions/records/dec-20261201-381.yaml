@@ -1,0 +1,41 @@
+id: dec-20261201-381
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 3f9a86bbfa37
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "Should the work record for 'Kayfa Ta'tamir wa-Tahujj?' carry a composition date of Ramadan 1375 AH / April 1956 CE (precision month), given that the author's own preface is signed in Cairo with both dates and his closing page repeats the Hijri month and year?"
+options:
+  - "put composed 1956-04 (hijri Ramadan 1375, precision month, status historical) on the work record, citing the edition"
+  - "put composed 1956 (hijri 1375, precision year)"
+  - "leave the work record without a date and report it in prose only"
+evidence:
+  - "preface p. 19: 'عبد العزيز محمد عيسى، القاهرة في: رمضان سنة 1375هـ، ابريل سنة 1956م' (checked on the page image)"
+  - "closing p. 64: 'القاهرة في شهر رمضان سنة 1375هـ' (checked on the page image)"
+  - "the source prints both calendars itself; no conversion is made"
+status: decided
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

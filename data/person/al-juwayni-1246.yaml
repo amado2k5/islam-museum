@@ -19,7 +19,9 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/mongol-post-mongol]
-sources: [source/al-aalam]
+born: { edtf: "1246", hijri: "0644", calendar: julian, precision: year, note: "From Wikidata Q124821453 (P569, a statement with a reference: P248=Q113504685), item revision 2556024934, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+died: { edtf: "1322", hijri: "0722", calendar: julian, precision: year, note: "From Wikidata Q124821453 (P570, a statement with a reference: P248=Q113504685), item revision 2556024934, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q124821453
 provenance:

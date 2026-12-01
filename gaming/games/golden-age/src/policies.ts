@@ -3,7 +3,7 @@
 // works, whether one cheap trick beats everything, and whether the rules can be driven into a broken state.
 // None of them cheats: each asks preview() what is legal, as the interface does.
 import { Rng } from "@im/kernel/prng";
-import { BUILDINGS, BUILDING_TYPES, ENDOWABLE, endowCost, FARM_YIELD, FARM_YIELD_ROTATION, GRID_H, GRID_W, PLOTS, RESEARCH, RESEARCH_IDS, distance, has, housingCapacity, intakeCapacity, jobs, plotOf, preview, servedByWater, wateredPlots, xyOf, type BuildingType, type Command, type ResearchId, type Scenario, type State } from "./rules";
+import { BUILDINGS, BUILDING_TYPES, ENDOWABLE, endowCost, FARM_YIELD, FARM_YIELD_ROTATION, GRID_H, GRID_W, PLOTS, RESEARCH, RESEARCH_IDS, distance, has, housingCapacity, intakeCapacity, jobs, plotOf, preview, servedByWater, wateredPlots, xyOf, type BuildingType, type Command, type ResearchId, type Scenario, type State, type UpgradeOf } from "./rules";
 
 export interface Policy {
   name: string;
@@ -128,7 +128,33 @@ const REAL = ["irrigator", "merchant", "scholar", "balanced"];
 const ENDOW_RESERVE = 60;
 
 export function makePolicies(step: (scenario: Scenario, s: State, c: Command) => State): Policy[] {
-  return corePolicies(step).map((p) => (REAL.includes(p.name) ? { ...p, plan: (sc: Scenario, s: State, rng: Rng) => withEndowments(sc, s, p.plan(sc, s, rng), step) } : p));
+  return corePolicies(step).map((p) => (REAL.includes(p.name) ? { ...p, plan: (sc: Scenario, s: State, rng: Rng) => withEndowments(sc, s, withUpgrade(sc, s, p.plan(sc, s, rng), step, p.name), step) } : p));
+}
+
+/** Coins a strategy keeps in hand before it pays for an upgrade. */
+export const UPGRADE_RESERVE = 120;
+/** What each strategy improves first, when it has coins to spare: its own kind of building, then the rest. */
+const UPGRADE_ORDER: Record<string, UpgradeOf[]> = {
+  irrigator: ["farm", "granary", "house", "bath", "market", "school", "workshop"],
+  merchant: ["market", "workshop", "house", "granary", "farm", "bath", "school"],
+  scholar: ["school", "house", "bath", "farm", "granary", "market", "workshop"],
+  balanced: ["house", "farm", "market", "school", "bath", "granary", "workshop"],
+};
+/** A real strategy upgrades at most one building a season, after its own commands, keeping UPGRADE_RESERVE in hand. */
+function withUpgrade(scenario: Scenario, start: State, plan: Command[], step: (scenario: Scenario, s: State, c: Command) => State, name: string): Command[] {
+  const own = plan.filter((c) => c.type !== "end-season");
+  const s = own.reduce((acc, c) => step(scenario, acc, c), start);
+  const out: Command[] = [...own];
+  for (const kind of UPGRADE_ORDER[name] ?? []) {
+    const plot = s.plots.findIndex((b, p) => b === kind && !(s.upgraded ?? []).includes(p));
+    if (plot < 0) continue;
+    const cmd: Command = { type: "upgrade", plot };
+    const pv = preview(s, cmd);
+    if (pv.ok && s.treasury - pv.cost >= UPGRADE_RESERVE) out.push(cmd);
+    break;
+  }
+  if (plan.some((c) => c.type === "end-season")) out.push({ type: "end-season" });
+  return out;
 }
 
 /**

@@ -18,7 +18,7 @@ wings: [people]
 themes: [refugees-migrants-diaspora]
 periods: [period/prophetic-era]
 regions: [arabia, east-africa]
-died: { edtf: "0634", hijri: "0013", calendar: julian, precision: year, status: debated, derived: true, note: "Martyred at Marj al-Saffar per Ibn Ishaq, Khalifa and al-Zubayr, or at Ajnadayn per Musa ibn Uqba and Urwa — which came first is disputed (al-Isaba p. 369); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+died: { edtf: "0634", hijri: "0013", calendar: julian, precision: year, status: debated, derived: true, note: "Martyred at Marj al-Saffar per Ibn Ishaq, Khalifa and al-Zubayr, or at Ajnadayn per Musa ibn Uqba and Urwa — which came first is disputed (al-Isaba p. 369); CE year converted from the Hijri. The TDV İslâm Ansiklopedisi article 'HÂLİD b. SAÎD' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/halid-b-said, read 1 December 2026) heads the entry with 14/635 marked uncertain (\"[?]\"); it reports his death with two of his brothers at Ajnadayn (13/634), a report that he commanded at Marj al-Suffar and was killed on the day of his marriage to Umm Hakim in Muharram 14 (March 635), and a weaker report of Yarmuk (15/636). The article is not cited for the death date, which stays as it is.", sources: [source/ibn-hajar-isaba] }
 story_roles:
   - { role: companion, status: tradition, note: "يذكره ابن إسحاق في فصل مهاجرة الحبشة ⁦(ص3)⁩", sources: [source/ibn-hisham-saqqa] }
 faith:
@@ -41,7 +41,7 @@ relations:
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 3, 229", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch54" , localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-fourth-40-stories-2026-11-04","source":"Urdu label and concise summary restated from this existing Arabic/English museum record and its defined sources; no new facts or source-page research."}}
 external_ids:
   wikidata: Q1110702
-sources: [source/ibn-hisham-saqqa, source/ibn-hajar-isaba]
+sources: [source/ibn-hisham-saqqa, source/ibn-hajar-isaba, source/tdv-halid-b-said]
 status: { review: published, completeness: 3 }
 
 education:

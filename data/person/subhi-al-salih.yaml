@@ -21,20 +21,23 @@ born:
   calendar: gregorian
   precision: year
   status: historical
-  sources: [source/wikipedia-subhi-al-salih]
+  sources: [source/tdv-subhi-es-salih, source/wikipedia-subhi-al-salih]
 died:
-  edtf: "1986"
+  edtf: "1986-10-07"
+  hijri: "1407-02-02"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-subhi-al-salih]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'SUBHÎ es-SÂLİH' by İbrahim Hatiboğlu (https://islamansiklopedisi.org.tr/subhi-es-salih, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-subhi-es-salih, source/wikipedia-subhi-al-salih]
 relations: []
 faith:
   - value: unknown
     basis: unknown
     note: "Lebanese Sunni scholar of hadith and Qur'anic sciences. This attestation is preserved here, but under the two-independent-sources rule for modern figures a single source does not settle a school or order, so the value is recorded as unknown."
     sources: [source/wikipedia-subhi-al-salih]
-sources: [source/wikipedia-subhi-al-salih]
+sources: [source/wikipedia-subhi-al-salih, source/tdv-subhi-es-salih]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"

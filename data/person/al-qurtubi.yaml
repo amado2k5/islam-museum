@@ -11,7 +11,7 @@ names:
 roles: [scholar]
 gender: male
 traditions: [sunni]
-died: { edtf: "1273-04-29", hijri: "0671-10-09", calendar: julian, precision: day, status: tradition, derived: true, note: "ليلة الاثنين التاسع من شوال سنة ٦٧١هـ بمنية ابن خصيب {cite:nafh-tib-maqqari 2/211}؛ التحويل الميلادي مشتق.", sources: [source/nafh-tib-maqqari, source/shadharat-dhahab, source/siyar-alam-nubala] }
+died: { edtf: "1273-04-29", hijri: "0671-10-09", calendar: julian, precision: day, status: tradition, derived: true, note: "ليلة الاثنين التاسع من شوال سنة ٦٧١هـ بمنية ابن خصيب {cite:nafh-tib-maqqari 2/211}؛ التحويل الميلادي مشتق. The TDV İslâm Ansiklopedisi article 'KURTUBÎ, Muhammed b. Ahmed' by Tayyar Altıkulaç (https://islamansiklopedisi.org.tr/kurtubi-muhammed-b-ahmed, read 1 December 2026) gives the same day, 9 Shawwal 671 (29 April 1273), at Munyat Bani Khasib, where he was buried; his grave was moved in 1971 to a tomb in the mosque built in his name.", sources: [source/tdv-kurtubi-muhammed-b-ahmed, source/nafh-tib-maqqari, source/shadharat-dhahab, source/siyar-alam-nubala] }
 story_roles:
   - { role: scholar, status: tradition, sources: [source/shadharat-dhahab, source/encyclopaedia-of-islam-2] }
   - { role: jurist, status: tradition, sources: [source/encyclopaedia-of-islam-2] }
@@ -27,13 +27,13 @@ wings: [people]
 regions: [andalus-europe, egypt-nile]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
-  - { type: born_in, target: place/cordoba, sources: [source/encyclopaedia-of-islam-2, source/nafh-tib-maqqari] }
-  - { type: died_in, target: place/munyat-ibn-al-khasib, sources: [source/nafh-tib-maqqari, source/shadharat-dhahab, source/siyar-alam-nubala] }
+  - { type: born_in, target: place/cordoba, sources: [source/encyclopaedia-of-islam-2, source/nafh-tib-maqqari, source/tdv-kurtubi-muhammed-b-ahmed] }
+  - { type: died_in, target: place/munyat-ibn-al-khasib, sources: [source/nafh-tib-maqqari, source/shadharat-dhahab, source/siyar-alam-nubala, source/tdv-kurtubi-muhammed-b-ahmed] }
   - { type: participated_in, target: event/al-qurtubi-departs-andalus, sources: [source/nafh-tib-maqqari, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/al-qurtubi-studies-alexandria-656, sources: [source/nafh-tib-maqqari] }
   - { type: participated_in, target: event/al-qurtubi-settles-munya-660, sources: [source/siyar-alam-nubala] }
   - { type: participated_in, target: event/al-qurtubi-composes-jami-670, sources: [source/nafh-tib-maqqari] }
-sources: [source/shadharat-dhahab, source/nafh-tib-maqqari, source/siyar-alam-nubala, source/encyclopaedia-of-islam-2, source/jami-ahkam-quran-resala-v1, source/viaf-cluster-67271375]
+sources: [source/shadharat-dhahab, source/nafh-tib-maqqari, source/siyar-alam-nubala, source/encyclopaedia-of-islam-2, source/jami-ahkam-quran-resala-v1, source/viaf-cluster-67271375, source/tdv-kurtubi-muhammed-b-ahmed]
 external_ids:
   wikidata: Q1151805
   viaf: "67271375"

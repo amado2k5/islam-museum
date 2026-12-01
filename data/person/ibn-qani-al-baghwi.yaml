@@ -25,6 +25,8 @@ occupations:
     status: historical
     note: "merge-map link from role 'muhaddith', Job Browser linking wave 38"
     sources: [source/al-aalam, source/wikidata]
+born: { edtf: "0829", hijri: "0214", calendar: julian, precision: year, note: "From Wikidata Q12177806 (P569, a statement with a reference: P248=Q12194101), item revision 2565196225, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+died: { edtf: "0929", hijri: "0317", calendar: julian, precision: year, note: "From Wikidata Q12177806 (P570, a statement with a reference: P248=Q12194101), item revision 2565196225, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

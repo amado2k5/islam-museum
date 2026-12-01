@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1591", calendar: gregorian, precision: year, note: "From Wikidata Q6073533 (P569, a statement with a reference: P248=Q21527102), item revision 2490417233, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1655-03-01", hijri: "1065-04-22", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q6073533 (P570, a statement with a reference: P248=Q21527102), item revision 2490417233, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q6073533
 provenance:

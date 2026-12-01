@@ -6,7 +6,7 @@ names:
 gender: male
 roles: [mystic, scholar]
 traditions: [sunni]
-born: { edtf: "1078", hijri: "0470", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1078", hijri: "0470", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'ABDÜLKĀDİR-i GEYLÂNÎ' by Süleyman Uludağ (https://islamansiklopedisi.org.tr/abdulkadir-i-geylani, read 1 December 2026) gives 470 (1077), in the village of Nayf in Gilan, south-west of the Caspian; the Hijri year agrees, the value here is kept and the article's reading is recorded beside it.", sources: [source/mawsuat-a3lam-ulama-adaba] }
 died:
   edtf: "1166-02~"
   hijri: "0561-04"
@@ -14,7 +14,8 @@ died:
   precision: month
   status: tradition
   derived: true
-  note: "مات بعد عتمة ليلة السبت عاشر ربيع الآخر وصلى عليه ولده عبد الوهاب ودفن في رواق مدرسته وبلغ تسعين سنة {cite:shadharat-dhahab p. 682}؛ سنة 561هـ {cite:mawsuat-a3lam-ulama-adaba}؛ التحويل مشتق."
+  note: "مات بعد عتمة ليلة السبت عاشر ربيع الآخر وصلى عليه ولده عبد الوهاب ودفن في رواق مدرسته وبلغ تسعين سنة {cite:shadharat-dhahab p. 682}؛ سنة 561هـ {cite:mawsuat-a3lam-ulama-adaba}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'ABDÜLKĀDİR-i GEYLÂNÎ' by Süleyman Uludağ (https://islamansiklopedisi.org.tr/abdulkadir-i-geylani, read 1 December 2026) prints 561/1166 and places his death in Baghdad."
+  sources: [source/tdv-abdulkadir-i-geylani]
 summary:
   ar: "من كبار مشايخ التصوف السني، ونُسب إلى جيلان، وكان له أثر كبير في الوعظ والإرشاد."
   en: "One of the major masters of Sunni Sufism, named after Gilan. He had a large influence on preaching and spiritual guidance."
@@ -34,7 +35,7 @@ external_ids:
   biblissima: "Q12223"
   openiti: "0561CabdQadirJilani"
   viaf: "71359982"
-sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab, source/assabile-tareq-al-suwaidan, source/biblissima, source/openiti-corpus, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab, source/assabile-tareq-al-suwaidan, source/biblissima, source/openiti-corpus, source/wikidata, source/tdv-abdulkadir-i-geylani]
 importance: 2
 status:
   review: published
@@ -47,3 +48,5 @@ provenance:
   run: prose-fill-persons-batch47
 relations:
   - { type: lived_in, target: place/gilan, note: "Place association from the person's nisba/name ⁦(الجيلاني)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab, source/assabile-tareq-al-suwaidan], confidence: low }
+  - { type: born_in, target: place/gilan, sources: [source/tdv-abdulkadir-i-geylani] }
+  - { type: died_in, target: place/baghdad, sources: [source/tdv-abdulkadir-i-geylani] }

@@ -86,7 +86,7 @@ gates:
       no_negation: true
       reason: "money is never autonomous — negation tricks must not disarm this gate"
     - id: nd-outreach
-      pattern: "outreach|send.{0,25}(e-?mail|letter|message)|submit|file application|nomination|partnership|commission|unesco|unicef|dpga|icde|unhcr|oic|islamic world league|apply for|application (for|to)|partner(ship)? with|membership|accredit|award|grant|funding|ارسل|أرسل|راسل|تواصل|قدّم|تقديم"
+      pattern: "outreach|send.{0,25}(e-?mail|letter|message)|submit|file application|nomination|partnership|commission|\\b(unesco|unicef|dpga|icde|unhcr|oic)\\b|islamic world league|apply for|application (for|to)|partner(ship)? with|membership|accredit|\\bawards?\\b|\\bgrants?\\b|funding|ارسل|أرسل|راسل|تواصل|قدّم|تقديم"
       no_negation: true
       reason: "external communications, commissions and commitments are founder-only — negation tricks must not disarm this gate"
     - id: nd-license-change

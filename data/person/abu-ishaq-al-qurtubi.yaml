@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [andalus-europe]
 periods: [period/abbasid-early]
-sources: [source/al-aalam]
+died: { edtf: "0863", hijri: "0249", calendar: julian, precision: year, note: "From Wikidata Q130397392 (P570, a statement with a reference: P248=Q122197128), item revision 2512944138, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q130397392
 provenance:

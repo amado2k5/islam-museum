@@ -19,10 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+died: { edtf: "1655-01", calendar: gregorian, precision: month, note: "From Wikidata Q136099499 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/bedri-mehmed-efendi), item revision 2462226312, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/gaziantep, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136099499
 provenance:

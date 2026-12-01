@@ -26,8 +26,8 @@ wings: [people]
 regions: [levant-iraq, persia-central-asia]
 periods: [period/mongol-post-mongol]
 themes: [sects-and-schools, creed]
-born: { edtf: "1250", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Safadi (al-Wafi) Confirmed on 13 November 2026 against Wikidata Q290506 (P569, a statement with a reference), item revision 2562470509.", sources: [source/wikidata] }
-died: { edtf: "1325", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Safadi (al-Wafi) Confirmed on 13 November 2026 against Wikidata Q290506 (P570, a statement with a reference), item revision 2562470509.", sources: [source/wikidata] }
+born: { edtf: "1250", hijri: "0648", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Safadi (al-Wafi) Confirmed on 13 November 2026 against Wikidata Q290506 (P569, a statement with a reference), item revision 2562470509. The TDV İslâm Ansiklopedisi article 'HİLLÎ, İbnü’l-Mutahhar' by Mustafa Öz (https://islamansiklopedisi.org.tr/hilli-ibnul-mutahhar, read 1 December 2026) gives 27 or 29 Ramadan 648 (23 or 25 December 1250), in Hilla; the Hijri year is the one the article prints.", sources: [source/tdv-hilli-ibnul-mutahhar, source/wikidata] }
+died: { edtf: "1325", hijri: "0726", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Safadi (al-Wafi) Confirmed on 13 November 2026 against Wikidata Q290506 (P570, a statement with a reference), item revision 2562470509. The TDV İslâm Ansiklopedisi article 'HİLLÎ, İbnü’l-Mutahhar' by Mustafa Öz (https://islamansiklopedisi.org.tr/hilli-ibnul-mutahhar, read 1 December 2026) gives 20 or 21 Muharram 726 (27 or 28 December 1325), in Hilla, with burial at Najaf; the Hijri year is the one the article prints.", sources: [source/tdv-hilli-ibnul-mutahhar, source/wikidata] }
 occupations:
   - job: job/alim
     kind: primary
@@ -48,12 +48,16 @@ occupations:
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (levant-iraq) is attested; broad-region edge flagged for review.", sources: [source/minhaj-sunna-shamela, source/al-aalam], confidence: low }
   - { type: authored, target: work/minhaj-al-karamah, sources: [source/minhaj-sunna-shamela] }
+  - { type: born_in, target: place/hilla, sources: [source/tdv-hilli-ibnul-mutahhar] }
+  - { type: died_in, target: place/hilla, sources: [source/tdv-hilli-ibnul-mutahhar] }
+  - { type: buried_in, target: place/najaf, sources: [source/tdv-hilli-ibnul-mutahhar] }
 sensitivity: contested
-sources: [source/minhaj-sunna-shamela, source/al-aalam, source/biblissima, source/wikidata]
+sources: [source/minhaj-sunna-shamela, source/al-aalam, source/biblissima, source/wikidata, source/openiti-corpus, source/tdv-hilli-ibnul-mutahhar]
 external_ids:
   wikidata: Q290506
   biblissima: "Q803"
   viaf: "32056992"
+  openiti: "0726CallamaHilli"
 provenance:
   layer: own-research
   source: "منهاج السنة، نسخة الشاملة ص 17، 19، 51، 61–62، 90–93 ⁦(للتعريف بكتابه وموقف ابن تيمية منه)⁩؛ بطاقة أولية سابقة من ويكي بيانات مع إحالة إلى الأعلام لم تُقرأ على الصفحة"

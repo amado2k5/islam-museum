@@ -1,0 +1,31 @@
+id: dec-20261201-392
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 94be4e530eac
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "The treatise's closing line (in the edited text and on the plate of the manuscript's last page) dates it Friday 11 Rajab 1356 AH and states the Gregorian equivalent 17 September 1937; the title page says it was presented to al-Azhar in 1356 AH / 1937 CE. May the work's composed date be recorded as 1937-09-17 with Hijri 1356-07-11, both as printed by the source?"
+options:
+  - "record composed 1937-09-17 / 1356-07-11, day precision, both printed by the source, no conversion made"
+  - "record the year only (1937 / 1356)"
+evidence:
+  - "p. 108: 'يوم الجمعة الحادي عشر من رجب سنة ست وخمسين وثلثمائة وألف هجرية الموافق ١٧ سبتمبر سنة ١٩٣٧م'"
+  - "p. 22 (manuscript plate, last page): the same date in the author's hand"
+  - "p. 1: 'قدم هذه الرسالة للأزهر الشريف سنة ١٣٥٦هـ/ ١٩٣٧م'"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.804,"top_precedent_id":"dec-20261108-174","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

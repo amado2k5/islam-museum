@@ -22,8 +22,8 @@ summary:
 wings: [people]
 regions: [egypt-nile, levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1284-04-11~", hijri: "0683-02-01", calendar: julian, precision: day, status: tradition, derived: true, note: "أول صفر ٦٨٣هـ بسبك العبيد {cite:durar-kamina-jil-1993 3/63}؛ وقيل صفر ٦٨٣هـ/أبريل ١٢٨٤م {cite:encyclopaedia-of-islam-2 vol. 9 p. 744}؛ التحويل مشتق.", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
-died: { edtf: "1355-06-16~", hijri: "0756-06-03", calendar: julian, precision: day, status: tradition, derived: true, note: "ثالث جمادى الآخرة ٧٥٦هـ بالقاهرة ودُفن بسعيد السعداء {cite:durar-kamina-jil-1993 3/70}؛ وقيل جمادى الثانية ٧٥٦هـ/يونيو ١٣٥٥م {cite:encyclopaedia-of-islam-2 vol. 9 p. 744}؛ التحويل مشتق.", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
+born: { edtf: "1284-04-11~", hijri: "0683-02-01", calendar: julian, precision: day, status: tradition, derived: true, note: "أول صفر ٦٨٣هـ بسبك العبيد {cite:durar-kamina-jil-1993 3/63}؛ وقيل صفر ٦٨٣هـ/أبريل ١٢٨٤م {cite:encyclopaedia-of-islam-2 vol. 9 p. 744}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'SÜBKÎ, Takıyyüddin' by Bilal Aybakan (https://islamansiklopedisi.org.tr/subki-takiyyuddin, read 1 December 2026) gives 3 Safar 683 (21 April 1284), at Subk al-Abid, one of the villages of the Minufiyya south-west of the Nile delta; the value here is kept and the article's reading is recorded beside it.", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
+died: { edtf: "1355-06-16~", hijri: "0756-06-03", calendar: julian, precision: day, status: tradition, derived: true, note: "ثالث جمادى الآخرة ٧٥٦هـ بالقاهرة ودُفن بسعيد السعداء {cite:durar-kamina-jil-1993 3/70}؛ وقيل جمادى الثانية ٧٥٦هـ/يونيو ١٣٥٥م {cite:encyclopaedia-of-islam-2 vol. 9 p. 744}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'SÜBKÎ, Takıyyüddin' by Bilal Aybakan (https://islamansiklopedisi.org.tr/subki-takiyyuddin, read 1 December 2026) gives the same Hijri day, 3 Jumada al-Akhira 756, as 15 June 1355, in Cairo a few days after he arrived there, with burial in the Bab al-Nasr cemetery; the value here is kept and the article's reading is recorded beside it.", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
 relations:
   - { type: participated_in, target: event/birth-al-subki-683, role: "المولود", sources: [source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993] }
   - { type: participated_in, target: event/al-subki-studies-egypt-700, role: "الطالب", sources: [source/al-bidaya-wal-nihaya, source/siyar-alam-nubala] }
@@ -38,9 +38,9 @@ relations:
   - { type: participated_in, target: event/taj-al-din-qadi-756, role: "الوالد النازل عن المنصب", sources: [source/al-bidaya-wal-nihaya] }
   - { type: participated_in, target: event/al-subki-leaves-damascus-756, role: "المسافر", sources: [source/al-bidaya-wal-nihaya] }
   - { type: participated_in, target: event/death-al-subki-756, role: "المتوفَّى", sources: [source/al-bidaya-wal-nihaya, source/durar-kamina-jil-1993] }
-  - { type: died_in, target: place/cairo, sources: [source/durar-kamina-jil-1993] }
+  - { type: died_in, target: place/cairo, sources: [source/durar-kamina-jil-1993, source/tdv-subki-takiyyuddin] }
   - { type: lived_in, target: place/damascus, sources: [source/siyar-alam-nubala-abyari, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/al-bidaya-wal-nihaya, source/siyar-alam-nubala] }
-sources: [source/siyar-alam-nubala-abyari, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/al-bidaya-wal-nihaya, source/siyar-alam-nubala, source/biblissima, source/openiti-corpus, source/wikidata]
+sources: [source/siyar-alam-nubala-abyari, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/al-bidaya-wal-nihaya, source/siyar-alam-nubala, source/biblissima, source/openiti-corpus, source/wikidata, source/tdv-subki-takiyyuddin]
 external_ids:
   wikidata: Q12202948
   biblissima: "Q106025"

@@ -34,7 +34,8 @@ relations:
   - { type: member_of, target: group/maliki-madhhab, sources: [source/muwafaqat-draz-ilmiyya] }
   - { type: authored, target: work/al-muwafaqat, sources: [source/muwafaqat-draz-ilmiyya, source/muwafaqat-mashhur-ibn-affan-v1] }
   - { type: authored, target: work/al-itisam-al-shatibi, sources: [source/muwafaqat-draz-ilmiyya] }
-sources: [source/muwafaqat-draz-ilmiyya, source/muwafaqat-mashhur-ibn-affan-v1]
+external_ids: { openiti: "0790IbnMusaGharnatiShatibi" }
+sources: [source/muwafaqat-draz-ilmiyya, source/muwafaqat-mashhur-ibn-affan-v1, source/openiti-corpus]
 provenance:
   layer: own-research
   source: "muwafaqat-draz-ilmiyya pp. 1, 3-10; muwafaqat-mashhur-ibn-affan-v1 pp. 1, 9-12"

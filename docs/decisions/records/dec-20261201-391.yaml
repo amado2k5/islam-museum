@@ -1,0 +1,42 @@
+id: dec-20261201-391
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: d7709d440b1c
+lane: "microsd-books"
+class: "faith"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Should a new person record be created for Abd al-Sadiq Mustafa Salama, author of this 1937 treatise on childhood, using only the biography in the 2025 al-Azhar edition (given to the editors by his son), and what faith or school label, if any, should it carry? The biography says he took part in the Supreme Council for Islamic Affairs on Shafi'i fiqh but does not call him a Shafi'i, and no second source is known."
+options:
+  - "create the record; faith unknown with the reason noted; report the Shafi'i fiqh committee work as a fact of his career only"
+  - "create the record with faith sunni and school shafii"
+  - "do not create a record"
+evidence:
+  - "p. 13: born in Tilbana village, Minya al-Qamh district, Sharqiyya; Zagazig religious institute; first graduating class of the Faculty of Shari'a in Cairo; teacher then shaykh of the Cairo religious institute; inspector-general of Arabic and religious sciences; al-Azhar's delegate at the Ministry of Education for Islamic-education curricula; 'شارك في أعمال المجلس الأعلى للشئون الإسلامية عن الفقه الشافعي'"
+  - "p. 13 n. 1: the data were supplied by his son Mustafa Abd al-Sadiq"
+  - "p. 14: died 18 January 1983 aged about seventy-four (no birth year printed)"
+  - "no existing person record matches the name"
+status: decided
+step: rule
+decision: "a person's faith is recorded only on two independent sources attesting it for the person himself; office, headship, descent, movement membership, infobox-only values, teacher lineages and aggregator rows never count; where sources say only 'Shia' and context supports a branch, the founder's mapping gives shia-twelver documented with the mapping stated — otherwise unknown"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-faith-two-source): Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')."
+rule: "Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')"
+rule_id: "rule-faith-two-source"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-faith-two-source
+chain:
+  depth: 0
+  root_id: "rule:rule-faith-two-source"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "90b397badcd6b30d"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-faith-two-source"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -19,10 +19,11 @@ roles: [ruler, military-leader]
 wings: [people]
 periods: [period/colonial-era]
 regions: [anatolia-balkans]
+born: { edtf: "1730", calendar: gregorian, precision: year, note: "From Wikidata Q6424690 (P569, a statement with a reference: P248=Q58357743), item revision 2562752086, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1800", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6424690 (P570, a statement with a reference), item revision 2562752086.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/sicill-i-osmani] }
-sources: [source/sicill-i-osmani]
+sources: [source/sicill-i-osmani, source/wikidata]
 external_ids:
   wikidata: Q6424690
 provenance:

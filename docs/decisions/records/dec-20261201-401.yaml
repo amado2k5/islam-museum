@@ -1,0 +1,33 @@
+id: dec-20261201-401
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: de1d21d7ff22
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "autonomous"
+question: "Should the al-Azhar Islamic Research Academy reprint of 'Sunnat al-Rasul' by Muhammad al-Hafiz al-Tijani (al-Silsila al-Ilmiyya, legal deposit 2017/27752, 120 pp.), a book defending the authority of the Prophet's Sunna and tracing how hadith was written down and compiled, with a 1969 preface by Abd al-Halim Mahmud, read from a fresh local OCR of the PDF on the microSD, be admitted as a new source record and cited by a new work record and a new person record for its author?"
+options:
+  - "admit as a source record (status.review draft until a second reader) and cite it"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-072; the PDF text layer is glyph-substituted, so a new Apple Vision OCR was made (121 pages)"
+  - "cataloguing p. 3: subjects 'السنة في القرآن الكريم'، 'أمر الله بطاعة رسوله'، 'من لا يأخذ إلا بالقرآن'; 120 pp., 20 cm; deposit 2017/27752"
+  - "pp. 12-13: preface by Abd al-Halim Mahmud dated Ramadan 1389 / November 1969"
+  - "pp. 16-18: the author's nineteen topics, from the obligation to follow the Sunna to the writing of hadith, the Companions' and Successors' care for it, its compilation and the ranks of narrators"
+  - "precedents: microsd-najat-al-ruh-1, microsd-marhalat-al-tufula-1 (same publisher; source entered as draft)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.86,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

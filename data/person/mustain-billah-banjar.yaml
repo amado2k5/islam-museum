@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [southeast-asia]
 periods: [period/gunpowder-empires]
+died: { edtf: "1638", calendar: gregorian, precision: year, note: "From Wikidata Q19752264 (P570, a statement with a reference: P854=https://www.kompas.com/stori/read/2021/05/11/141137979/raja-raja-kesultanan-banjar?page=all#page2), item revision 2297230074, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: buried_in, target: place/south-kalimantan, sources: [source/wikidata], confidence: low, note: "Wikidata Q106282142 ('Tomb of  Sultan Musta'in Billah'), located in South Kalimantan" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q19752264
 provenance:

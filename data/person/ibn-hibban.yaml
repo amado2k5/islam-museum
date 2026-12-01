@@ -19,7 +19,8 @@ summary:
   ur: "ابو حاتم محمد بن حبان البستی، ماہر حدیث ⁦(متوفی 354ھ)⁩، الانواع کے مصنف اور تنقید و توثیق پر دو کتابوں کے مصنف۔ الذہبی کا میزان الاعتدال اسے اپنے زمانے کے ائمہ میں سے ایک کہتا ہے، جس نے 300 کے آخر میں علم حاصل کیا، شام، حجاز، مصر، عراق، جزیرہ اور خراسان میں لکھا، سمرقند کے قاضی کے طور پر خدمات انجام دیں، اور علم طب، فلکیات، علم الٰہیات اور قانون کا علم رکھتے تھے۔ اس میں ریکارڈ کیا گیا ہے کہ اس کے خلاف کیا کیا گیا تھا - اس کا 'حد' کا انکار اور اس کا کہنا 'نبوت علم اور عمل ہے' - اور سجستان سے اس کا اخراج۔"
   tr: "Ebu Hatim Muhammed bin Hibban el-Busti el-Hafız (ö. 354 Ahri), 'El-Anva''' kitabının yazarı ve Al-Jarh wa al-Ta'dil kitaplarının yazarıdır. El-Dhahabi, 'Mizan el-Tidal'da onu zamanının önde gelen alimlerinden biri olarak tanımlar; üç yüzün başında bilgi arayan, Şam, Hicaz, Mısır, Irak, Cezira ve Horasan'da yazan ve Semerkand'ın hakimi olarak görev yapmıştır. Hadis bilgisinin başında tıp, astronomi, teoloji ve fıkıh bilgisine sahipti. Hududun inkârı ve 'Peygamberlik bilgi ve eylemdir' ifadesiyle ilgili ondan ne aldığını ve bunun sonucunda Sijistan'dan kovulmasını belirtir {cite:mizan-itidal-bijawi-v3, s. 506-508}."
   id: "Abu Hatim Muhammad ibn Hibban al-Busti al-Hafiz (wafat 354 H), penulis 'Al-Anwa'' dan penulis buku Al-Jarh wa al-Ta'dil. Al-Dhahabi menggambarkannya dalam 'Mizan al-I'tidal' sebagai salah satu ulama terkemuka pada zamannya, mencari pengetahuan di depan tiga ratus orang, menulis di Levant, Hejaz, Mesir, Irak, Jazira, dan Khorasan, serta menjabat sebagai hakim Samarkand. Ia memiliki pengetahuan dalam bidang kedokteran, astronomi, teologi, dan fiih di puncak pengetahuan hadis. Ia menyebutkan apa yang ia ambil dari Theodor mengenai penolakan hudud dan pernyataannya 'Kenabian adalah pengetahuan dan tindakan,' serta pengusiran yang diakibatkannya dari Sijistan {cite:mizan-itidal-bijawi-v3, hlm. 506-508}."
-died: { hijri: "0354", edtf: "0965", calendar: julian, precision: year, status: tradition, derived: true, note: "الذهبي: مات سنة أربع وخمسين وثلثمائة {cite:mizan-itidal-bijawi-v3 p. 508}؛ التحويل مشتق.", sources: [source/mizan-itidal-bijawi-v3] }
+born: { edtf: "0883", calendar: gregorian, precision: year, note: "From Wikidata Q4794354 (P569, a statement with a reference: P248=Q19938912), item revision 2572734123, read on 30 November 2026 through the Wikidata Query Service. The TDV İslâm Ansiklopedisi article 'İBN HİBBÂN' by Mehmet Ali Sönmez (https://islamansiklopedisi.org.tr/ibn-hibban, read 1 December 2026) gives 277 (890), at Bust in Sijistan; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "0965-10-20", hijri: "0354-10-21", calendar: julian, precision: day, status: tradition, derived: true, note: "الذهبي: مات سنة أربع وخمسين وثلثمائة {cite:mizan-itidal-bijawi-v3 p. 508}؛ التحويل مشتق. Day from the TDV İslâm Ansiklopedisi article 'İBN HİBBÂN' by Mehmet Ali Sönmez (https://islamansiklopedisi.org.tr/ibn-hibban, read 1 December 2026): 21 Shawwal 354 (20 October 965), at Bust, with burial in the hadith school near his house; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibn-hibban, source/mizan-itidal-bijawi-v3] }
 faith:
   - value: sunni
     basis: debated
@@ -52,6 +53,8 @@ relations:
   - { type: student_of, target: person/al-hasan-ibn-sufyan-al-nasawi, sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
   - { type: student_of, target: person/abu-khalifa-al-jumhi, note: "أكثر عنه بالعراق {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 52}", sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
   - { type: lived_in, target: place/nasa, note: "خرج إلى قضائها بعد سنة 334هـ {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 53}", sources: [source/sahih-ibn-hibban-shakir-maarif-v1] }
+  - { type: born_in, target: place/bust, sources: [source/tdv-ibn-hibban] }
+  - { type: died_in, target: place/bust, sources: [source/tdv-ibn-hibban] }
 perspectives:
   - tradition: sunni
     id: sunni-dhahabi
@@ -72,7 +75,7 @@ perspectives:
     holders: [person/al-ansari-al-harawi-abd-allah]
     sources: [source/mizan-itidal-bijawi-v3]
 sensitivity: contested
-sources: [source/wafayat-ayan, source/mizan-itidal-bijawi-v3, source/sahih-ibn-hibban-shakir-maarif-v1, source/openiti-corpus, source/wikidata]
+sources: [source/wafayat-ayan, source/mizan-itidal-bijawi-v3, source/sahih-ibn-hibban-shakir-maarif-v1, source/openiti-corpus, source/wikidata, source/tdv-ibn-hibban]
 external_ids:
   wikidata: Q4794354
   openiti: "0354IbnHibbanBusti"

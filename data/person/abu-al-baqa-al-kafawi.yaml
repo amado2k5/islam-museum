@@ -27,6 +27,7 @@ periods:
 sources:
 - source/al-aalam
 - source/alam-zirikli-dar-al-ilm-2002
+- source/wikidata
 external_ids:
   wikidata: Q28713555
 provenance:
@@ -38,6 +39,7 @@ provenance:
 status:
   review: draft
   completeness: 3
+born: { edtf: "1619", calendar: gregorian, precision: year, note: "From Wikidata Q28713555 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ebul-beka-el-kefevi, P248=Q54919), item revision 2572976295, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died:
   edtf: '1683'
   calendar: gregorian

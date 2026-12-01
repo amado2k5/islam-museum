@@ -29,6 +29,7 @@ relations:
 - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/tarikh-ibn-khaldun-ibar, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/sira-hadi-ila-al-haqq], confidence: low }
 - { type: "founder_of", target: "polity/rassid-dynasty", note: "أول الداعين بصعدة للإمامة الزيدية", sources: [source/tarikh-ibn-khaldun-ibar] }
 - { type: "member_of", target: "group/zaydiyya", note: "إمام الزيدية بصعدة", sources: [source/tarikh-ibn-khaldun-ibar] }
+born: { edtf: "0859", calendar: gregorian, precision: year, note: "From Wikidata Q2745413 (P569, a statement with a reference: P248=Q3294867), item revision 2548793938, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "0911~", hijri: "0298", calendar: julian, precision: year, status: tradition, derived: true, note: "وفاة الهادي في ذي الحجة؛ نص «تاريخ الخلفاء» المقروء آلياً «سنة ثمان ومئتين» والمقصود ٢٩٨هـ/٩١١م كما في خلاصة المادة الإنجليزية — يحتاج تحققاً من نسخة مطبوعة {cite:tarikh-khulafa-minhaj-1434 p. 794}." }
 sources:
 - source/tarikh-ibn-khaldun-ibar

@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
+born: { edtf: "1605", calendar: gregorian, precision: year, note: "From Wikidata Q136093627 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/yusuf-dede-efendi), item revision 2462225139, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1670", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Sicill-i Osmani (Mehmed Sureyya) Confirmed on 13 November 2026 against Wikidata Q136093627 (P570, a statement with a reference), item revision 2462225139.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/ottoman-empire, confidence: low, note: "Ottoman-era figure of the Anatolia-Balkans world (regions: anatolia-balkans); no specific city attested in consulted sources.", sources: [source/al-aalam] }

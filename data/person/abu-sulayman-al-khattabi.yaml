@@ -13,8 +13,8 @@ names:
 roles: [muhaddith, faqih, scholar]
 traditions: [sunni]
 gender: male
-born: { hijri: "0319-07", edtf: "0931-07~", calendar: julian, precision: month, status: tradition, derived: true, note: "«ولد في رجب سنة 319هـ في بلدة بست» — ترجمة الخطابي في ط. دار ابن حزم ج1 ص 14؛ التحويل مشتق.", sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
-died: { hijri: "0388", edtf: "0998~", calendar: julian, precision: year, status: tradition, derived: true, note: "«وتوفي فيها سنة 388هـ» أي في بست — ج1 ص 14؛ والصفحة الأولى تكتب «388–319هـ»؛ التحويل مشتق.", sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
+born: { hijri: "0319-07", edtf: "0931-07~", calendar: julian, precision: month, status: tradition, derived: true, note: "«ولد في رجب سنة 319هـ في بلدة بست» — ترجمة الخطابي في ط. دار ابن حزم ج1 ص 14؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'HATTÂBÎ' by Salih Karacabey (https://islamansiklopedisi.org.tr/hattabi, read 1 December 2026) gives Rajab 319 (August 931), at Bust near Kabul; the Hijri month agrees, the value here is kept and the article's reading is recorded beside it.", sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
+died: { edtf: "0998-04-17", hijri: "0388-04-16", calendar: julian, precision: day, status: tradition, derived: true, note: "«وتوفي فيها سنة 388هـ» أي في بست — ج1 ص 14؛ والصفحة الأولى تكتب «388–319هـ»؛ التحويل مشتق. Day from the TDV İslâm Ansiklopedisi article 'HATTÂBÎ' by Salih Karacabey (https://islamansiklopedisi.org.tr/hattabi, read 1 December 2026): 16 Rabi' al-Akhir 388 (17 April 998), at Bust; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-hattabi, source/sunan-abi-dawud-ibn-hazm-1997-v1] }
 summary:
   ar: "حمد بن محمد بن إبراهيم بن الخطاب البستي، أبو سليمان الخطابي ⁦(319–388هـ)⁩، من ولد زيد بن الخطاب، محدث فقيه أديب لغوي شاعر من بست في بلاد كابل؛ أخذ اللغة والأدب عن أبي عمر الزاهد وإسماعيل الصفار وأبي جعفر الرزاز، والفقه عن القفال الشاشي، وروى عنه الحاكم النيسابوري، وصنّف «معالم السنن» على سنن أبي داود و«أعلام السنن» على البخاري و«غريب الحديث» وغيرها {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13-14}."
   en: "Hamd ibn Muhammad ibn Ibrahim ibn al-Khattab of Bust, Abu Sulayman al-Khattabi (319–388 AH), a descendant of Zayd ibn al-Khattab, was a hadith scholar, jurist, man of letters, philologist and poet from Bust in the land of Kabul; he learned language and letters from Abu 'Umar al-Zahid, Isma'il al-Saffar and Abu Ja'far al-Razzaz and law from al-Qaffal al-Shashi, al-Hakim al-Nisaburi transmitted from him, and he wrote Ma'alim al-Sunan on Abu Dawud's Sunan, A'lam al-Sunan on al-Bukhari, Gharib al-Hadith and other works {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13-14}."
@@ -46,8 +46,8 @@ occupations:
     sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1, source/al-aalam, source/wikidata]
 
 relations:
-  - { type: born_in, target: place/bust, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
-  - { type: died_in, target: place/bust, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
+  - { type: born_in, target: place/bust, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1, source/tdv-hattabi] }
+  - { type: died_in, target: place/bust, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1, source/tdv-hattabi] }
   - { type: authored, target: work/maalim-al-sunan, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
   - { type: student_of, target: person/ghulam-thalab, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1], note: "أخذ اللغة والأدب عن أبي عمر الزاهد، ج1 ص 13" }
   - { type: student_of, target: person/al-qaffal-al-shashi, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1], note: "أخذ الفقه عن القفال الشاشي، ج1 ص 13" }
@@ -56,10 +56,11 @@ relations:
   - { type: traveled_to, target: place/hijaz, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
   - { type: traveled_to, target: place/khurasan, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
   - { type: traveled_to, target: place/transoxiana, sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1] }
-sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1, source/al-aalam, source/wikidata]
+sources: [source/sunan-abi-dawud-ibn-hazm-1997-v1, source/al-aalam, source/wikidata, source/openiti-corpus, source/tdv-hattabi]
 external_ids:
   wikidata: Q12178032
   viaf: "90039338"
+  openiti: "0388AbuSulaymanKhattabi"
 provenance:
   layer: own-research
   source: "Notice of al-Khattabi in Sunan Abi Dawud, Dar Ibn Hazm 1997 vol. 1 pp. 13–14, with pp. 1, 10, 84 (printed = PDF pages); first card from Wikidata and al-Zirikli's al-A'lam (not read on the page)"

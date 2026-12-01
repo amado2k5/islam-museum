@@ -19,10 +19,11 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
+died: { edtf: "0993", calendar: julian, precision: year, note: "From Wikidata Q69785396 (P570, a statement with a reference: P854=https://freepages.rootsweb.com/~naqobatulasyrof/family/main/des/d11.htm#i15), item revision 2471374545, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/basra, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q48195)" }
   - { type: died_in, target: place/ard-abd-allah, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q8076298)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q69785396
 provenance:

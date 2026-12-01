@@ -59,13 +59,14 @@ faith:
     sources:
       - source/wikidata-abul-fadl-bayhaqi
 
-external_ids: { wikidata: "Q2620460", viaf: "42237263" }
+external_ids: { wikidata: "Q2620460", viaf: "42237263", openiti: "0470AbuFadlBayhaqi" }
 
 sources:
   - source/wikipedia-abul-fadl-bayhaqi-en
   - source/wikipedia-abul-fadl-bayhaqi-fa
   - source/wikidata-abul-fadl-bayhaqi
   - source/wikidata
+  - source/openiti-corpus
 
 provenance:
   layer: own-research

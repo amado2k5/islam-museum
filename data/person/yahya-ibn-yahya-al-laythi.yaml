@@ -17,8 +17,8 @@ summary:
 wings: [people]
 themes: [scripture-and-its-sciences]
 regions: [andalus-europe, maghreb]
-born: { hijri: "0152", calendar: julian, precision: year, status: historical, note: "عنوان الطبعة: ⁦(١٥٢ - ٢٣٤هـ)⁩. يحتاج إلى مصدر ثانٍ.", sources: [source/muwatta-maruf-1997] }
-died: { hijri: "0234", calendar: julian, precision: year, status: historical, note: "عنوان الطبعة يُقرأ بالتعرف الضوئي (OCR) ٢٤٤؛ الأرجح ٢٣٤هـ. يُتحقَّق من الرقم المطبوع قبل الاعتماد عليه.", sources: [source/muwatta-maruf-1997] }
+born: { hijri: "0152", calendar: julian, precision: year, status: historical, note: "عنوان الطبعة: ⁦(١٥٢ - ٢٣٤هـ)⁩. يحتاج إلى مصدر ثانٍ. The TDV İslâm Ansiklopedisi article 'YAHYÂ b. YAHYÂ el-LEYSÎ' by Ali Hakan Çavuşoğlu (https://islamansiklopedisi.org.tr/yahya-b-yahya-el-leysi, read 1 December 2026) gives his birth around 150 (767); the value here is kept.", sources: [source/muwatta-maruf-1997] }
+died: { edtf: "0849", hijri: "0234", calendar: julian, precision: year, status: historical, note: "عنوان الطبعة يُقرأ بالتعرف الضوئي (OCR) ٢٤٤؛ الأرجح ٢٣٤هـ. يُتحقَّق من الرقم المطبوع قبل الاعتماد عليه. The TDV İslâm Ansiklopedisi article 'YAHYÂ b. YAHYÂ el-LEYSÎ' by Ali Hakan Çavuşoğlu (https://islamansiklopedisi.org.tr/yahya-b-yahya-el-leysi, read 1 December 2026) prints his death as 234/849 and places it in Jumada al-Akhira or Rajab 234 (January or February 849); the Gregorian year is the one the article prints.", sources: [source/tdv-yahya-b-yahya-el-leysi, source/muwatta-maruf-1997] }
 relations:
   - { type: student_of, target: person/malik-ibn-anas, sources: [source/muwatta-maruf-1997] }
   - { type: lived_in, target: place/medina, sources: [source/nafh-tib-maqqari, source/muwatta-maruf-1997] }
@@ -26,7 +26,7 @@ provenance: { layer: own-research, source: "Muwatta, ed. Ma'ruf (1997), vol. 1, 
 external_ids:
   wikidata: Q8046936
   viaf: "51314957"
-sources: [source/nafh-tib-maqqari, source/muwatta-maruf-1997, source/wikidata]
+sources: [source/nafh-tib-maqqari, source/muwatta-maruf-1997, source/wikidata, source/tdv-yahya-b-yahya-el-leysi]
 status: { review: draft, completeness: 1, generated_by: "Claude (Haiku 5.5); death year must be checked against the printed page ⁦(OCR reads ٢٤٤)⁩; needs_source born, died (CLAUDE.md dual-source rule)" }
 occupations:
   - job: job/muhaddith

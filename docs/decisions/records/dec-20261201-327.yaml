@@ -1,0 +1,31 @@
+id: dec-20261201-327
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: ecfe344f0dea
+lane: "assabile"
+class: "content"
+modality: "repo"
+domain: "process"
+mode: "autonomous"
+question: "Lane assabile, series wagdy-ghoneim/el-futuhat-el-islameya ep09-ep10: the lecturer digresses into present-day matters: a comparison of the jizya with present-day European income tax and a polemic against the modern idea of citizenship (ep09 00:13:00-00:14:00), a prayer about present-day fighting (ep09 00:21:30), and remarks on the 1990s war crimes in Bosnia (ep10 00:10:00). Should these windows be left out of the prose and recorded as exclusions for the founder, as in the earlier packets of this series?"
+options:
+  - "leave out and record as exclusions"
+  - "summarise them neutrally"
+evidence:
+  - "docs/agents/content-safety.md"
+  - "docs/agents/audio-video-harvest.md §2 (modern political digressions excluded)"
+  - "precedent: assabile-wagdy-ghoneim-futuhat-1 manifest (modern digressions excluded and recorded)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.868,"top_precedent_id":"ruling-docs-delegation-education-progress-md-2","top_precedent_status":"founder-ruled","founder_resolution":null,"founder_override":false,"calibration_weight":1}

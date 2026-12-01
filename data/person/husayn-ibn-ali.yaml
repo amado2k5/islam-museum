@@ -13,8 +13,8 @@ label: { en: Husayn ibn Ali, ar: الحسين بن علي, ur: "الحسين ب�
 names:
   - { kind: full, lang: ar, value: الحسين بن علي بن أبي طالب }
 gender: male
-born: { edtf: "0626-01~", hijri: "0004-03~", calendar: julian, precision: month, status: tradition, note: "Traditionally Sha'ban 4 AH (about January 626 CE).", sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0680-10-10", hijri: "0061-01-10", calendar: julian, precision: day, status: historical, note: "Killed at Karbala on 10 Muharram 61 AH (10 October 680 CE, Julian calendar).", sources: [source/madelung-1997, source/watt-1956-medina] }
+born: { edtf: "0626-01~", hijri: "0004-03~", calendar: julian, precision: month, status: tradition, note: "Traditionally Sha'ban 4 AH (about January 626 CE). The TDV İslâm Ansiklopedisi article 'HÜSEYİN' by Ethem Ruhi Fığlalı and İlyas Üzüm (https://islamansiklopedisi.org.tr/huseyin, read 1 December 2026) gives 5 Sha'ban 4 (10 January 626), in Medina; the value here is kept and the article's reading is recorded beside it.", sources: [source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0680-10-10", hijri: "0061-01-10", calendar: julian, precision: day, status: historical, note: "Killed at Karbala on 10 Muharram 61 AH (10 October 680 CE, Julian calendar). The TDV İslâm Ansiklopedisi article 'HÜSEYİN' by Ethem Ruhi Fığlalı and İlyas Üzüm (https://islamansiklopedisi.org.tr/huseyin, read 1 December 2026) gives the same day, 10 Muharram 61 (10 October 680), at Karbala.", sources: [source/tdv-huseyin, source/madelung-1997, source/watt-1956-medina] }
 roles: [companion]
 traditions: [sunni, shia-twelver]
 summary:
@@ -37,8 +37,8 @@ faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md). He is also the third Imam of Twelver Shia; see perspectives." }
 relations:
   - { type: buried_in, target: building/imam-husayn-shrine, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: born_in, target: place/medina }
-  - { type: died_in, target: place/karbala }
+  - { type: born_in, target: place/medina, sources: [source/tdv-huseyin] }
+  - { type: died_in, target: place/karbala, sources: [source/tdv-huseyin] }
   - { type: buried_in, target: place/karbala }
   - { type: child_of, target: person/ali-ibn-abi-talib }
   - { type: child_of, target: person/fatima }
@@ -75,7 +75,7 @@ external_ids:
   wikidata: Q112128
   viaf: "89661385"
   biblissima: Q231800
-sources: [source/umayyad-birth-to-fall-2006, source/ibn-sad-tabaqat-bewley, source/madelung-1997, source/momen-1985, source/watt-1956-medina, source/muruj-al-dhahab, source/khudari-umayyad-state, source/bakr-umayyad-state-1134715, source/sahih-muslim, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/assabile-tareq-al-suwaidan, source/assabile-abd-al-rahman-mansour, source/encyclopaedia-of-islam-2, source/wikidata, source/biblissima]
+sources: [source/umayyad-birth-to-fall-2006, source/ibn-sad-tabaqat-bewley, source/madelung-1997, source/momen-1985, source/watt-1956-medina, source/muruj-al-dhahab, source/khudari-umayyad-state, source/bakr-umayyad-state-1134715, source/sahih-muslim, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/assabile-tareq-al-suwaidan, source/assabile-abd-al-rahman-mansour, source/encyclopaedia-of-islam-2, source/wikidata, source/biblissima, source/tdv-huseyin]
 importance: 1
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:

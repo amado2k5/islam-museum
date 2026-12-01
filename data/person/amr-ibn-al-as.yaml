@@ -14,7 +14,7 @@ names:
   - { kind: full, lang: ar, value: "عمرو بن العاص بن وائل السهمي" }
 gender: male
 born: { edtf: "0573~", calendar: julian, precision: year, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0663~", calendar: julian, precision: year, status: tradition, note: "Died in Egypt about 43 AH, where he was governor.", sources: [source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0663~", hijri: "0043", calendar: julian, precision: year, status: tradition, note: "Died in Egypt about 43 AH, where he was governor. The TDV İslâm Ansiklopedisi article 'AMR b. ÂS' by Ahmet Önkal (https://islamansiklopedisi.org.tr/amr-b-as, read 1 December 2026) prints his death as 43/664 and places it in Egypt on a day of Id al-Fitr, past the age of ninety; the Hijri year is the one the article prints.", sources: [source/tdv-amr-b-as, source/ibn-sad-tabaqat-bewley] }
 roles: [companion, general, politician]
 traditions: [sunni]
 summary:
@@ -50,8 +50,8 @@ occupations:
     sources: [source/tdv-elci]
 relations:
   - { type: participated_in, target: event/expedition-of-dhat-al-salasil, role: "أمير الغزوة؛ صلى بالناس بعد تنازل أبي عبيدة", sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq] }
-  - { type: born_in, target: place/mecca }
-  - { type: died_in, target: place/misr }
+  - { type: born_in, target: place/mecca, sources: [source/tdv-amr-b-as] }
+  - { type: died_in, target: place/misr, sources: [source/tdv-amr-b-as] }
   - { type: member_of, target: group/quraysh }
   - { type: fought, target: group/early-muslims, start: { edtf: "0625" }, end: { edtf: "0629" }, sources: [source/ibn-ishaq-guillaume] }
   - { type: participated_in, target: event/battle-of-uhud, role: meccan-side, sources: [source/ibn-ishaq-guillaume] }
@@ -62,7 +62,7 @@ relations:
 external_ids:
   wikidata: Q314781
   viaf: "1106303"
-sources: [source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/ibn-ishaq-guillaume, source/muruj-al-dhahab, source/ibn-hisham-saqqa, source/nihayat-al-arab-nuwayri-vol3-scan, source/assabile-omar-abdelkafy, source/encyclopaedia-of-islam-2, source/assabile-abu-ishaq-alheweny, source/assabile-tareq-al-suwaidan, source/fadail-sahaba-ahmad-wasi-allah-1999, source/wikidata]
+sources: [source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/ibn-ishaq-guillaume, source/muruj-al-dhahab, source/ibn-hisham-saqqa, source/nihayat-al-arab-nuwayri-vol3-scan, source/assabile-omar-abdelkafy, source/encyclopaedia-of-islam-2, source/assabile-abu-ishaq-alheweny, source/assabile-tareq-al-suwaidan, source/fadail-sahaba-ahmad-wasi-allah-1999, source/wikidata, source/tdv-amr-b-as]
 importance: 1
 status: { review: published, completeness: 3, generated_by: "Devin; 2026-10-11; EI2 account added 2026-10-25 (batch ei2-b012 part 2)" }
 provenance:

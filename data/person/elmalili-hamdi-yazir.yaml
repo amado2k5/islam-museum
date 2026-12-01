@@ -21,20 +21,23 @@ born:
   calendar: gregorian
   precision: year
   status: historical
-  sources: [source/wikipedia-elmalili-hamdi-yazir]
+  sources: [source/tdv-elmalili-muhammed-hamdi, source/wikipedia-elmalili-hamdi-yazir]
 died:
-  edtf: "1942"
+  edtf: "1942-05-27"
+  hijri: "1361-05-11"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-elmalili-hamdi-yazir]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'ELMALILI MUHAMMED HAMDİ' by Yusuf Şevki Yavuz (https://islamansiklopedisi.org.tr/elmalili-muhammed-hamdi, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-elmalili-muhammed-hamdi, source/wikipedia-elmalili-hamdi-yazir]
 relations: []
 faith:
   - value: sunni
     basis: documented
     note: "Ottoman-Turkish Sunni scholar, exegete and member of parliament."
     sources: [source/wikipedia-elmalili-hamdi-yazir]
-sources: [source/wikipedia-elmalili-hamdi-yazir]
+sources: [source/wikipedia-elmalili-hamdi-yazir, source/tdv-elmalili-muhammed-hamdi]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"

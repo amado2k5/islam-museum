@@ -18,12 +18,12 @@ summary:
 wings: [people]
 themes: [scripture-and-its-sciences, development-of-law-theology-institutions]
 regions: [arabia]
-born: { hijri: "0093", edtf: "0711~", calendar: julian, precision: year, status: historical, derived: true, note: "ولد بالمدينة سنة ثلاث وتسعين ⁦(من مقدمة المحقق؛ التحويل إلى الميلادي مشتق)⁩.", sources: [source/muwatta-maruf-1997, source/siyar-alam-nubala-ideas-house] }
-died: { hijri: "0179", edtf: "0795~", calendar: julian, precision: year, status: historical, derived: true, note: "توفي سنة 179هـ ⁦(من مقدمة المحقق؛ التحويل إلى الميلادي مشتق)⁩.", sources: [source/muwatta-maruf-1997, source/siyar-alam-nubala-ideas-house] }
+born: { hijri: "0093", edtf: "0711~", calendar: julian, precision: year, status: historical, derived: true, note: "ولد بالمدينة سنة ثلاث وتسعين ⁦(من مقدمة المحقق؛ التحويل إلى الميلادي مشتق)⁩. The TDV İslâm Ansiklopedisi article 'MÂLİK b. ENES' by Ahmet Özel (https://islamansiklopedisi.org.tr/malik-b-enes, read 1 December 2026) gives his birth in 93 (712) and records other reports placing it between 90 and 98 (709–717); the value here is kept.", sources: [source/muwatta-maruf-1997, source/siyar-alam-nubala-ideas-house] }
+died: { hijri: "0179", edtf: "0795~", calendar: julian, precision: year, status: historical, derived: true, note: "توفي سنة 179هـ ⁦(من مقدمة المحقق؛ التحويل إلى الميلادي مشتق)⁩. The TDV İslâm Ansiklopedisi article 'MÂLİK b. ENES' by Ahmet Özel (https://islamansiklopedisi.org.tr/malik-b-enes, read 1 December 2026) gives his death in Medina on 14 Rabi' al-Awwal 179 (7 June 795), with burial in the Baqi' cemetery, and records other reported days; the year is kept at year precision.", sources: [source/tdv-malik-b-enes, source/muwatta-maruf-1997, source/siyar-alam-nubala-ideas-house] }
 relations:
   - { type: born_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: buried_in, target: place/al-baqi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: died_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-malik-b-enes] }
+  - { type: buried_in, target: place/al-baqi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-malik-b-enes] }
   - { type: authored, target: work/muwatta-malik, sources: [source/muwatta-maruf-1997] }
   - { type: founder_of, target: group/maliki-madhhab, sources: [source/duha-islam] }
 provenance: { layer: own-research, source: "Muwatta, ed. Ma'ruf (1997), vol. 1, editor's introduction, PDF pp. 5–6", generated_by: "Claude (Haiku 5.5) from Apple Vision OCR", run: "muwatta-v1-batch-1", canon: "EI2 vol. 6, article Malik b. Anas, PDF pp. 282-285, written by Claude Sonnet 5.5, run canon-cornerstones-21", lead_deepened: "Lead section deepened to 150-250 words, Arabic and English, only from sources this record already cited (Grand Tour mission, run grand-tour-2026-11-11; Claude Code, claude-fable-5-2). AI text awaiting a human read; sentence-by-sentence evidence in docs/fable-run/prose-evidence/." }
@@ -31,7 +31,7 @@ external_ids:
   wikidata: Q312299
   openiti: "0179MalikIbnAnas"
   viaf: "340144647693192036125"
-sources: [source/fihrist-ibn-al-nadim, source/muwatta-maruf-1997, source/siyar-alam-nubala-ideas-house, source/umayyad-birth-to-fall-2006, source/assabile-omar-abdelkafy, source/encyclopaedia-of-islam-2, source/openiti-corpus, source/wikidata]
+sources: [source/fihrist-ibn-al-nadim, source/muwatta-maruf-1997, source/siyar-alam-nubala-ideas-house, source/umayyad-birth-to-fall-2006, source/assabile-omar-abdelkafy, source/encyclopaedia-of-islam-2, source/openiti-corpus, source/wikidata, source/tdv-malik-b-enes]
 education:
   did_you_know:
     ar: "وُلد مالك بالمدينة وأخذ عن علمائها ودرّس فيها حتى مات سنة ١٧٩هـ؛ وسُمّي المذهب المالكي باسمه."

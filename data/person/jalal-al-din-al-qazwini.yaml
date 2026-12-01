@@ -24,11 +24,12 @@ died: { edtf: "1338", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/mosul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/durar-kamina-jil-1993, source/biblissima, source/wikidata]
+sources: [source/al-aalam, source/durar-kamina-jil-1993, source/biblissima, source/wikidata, source/openiti-corpus]
 external_ids:
   wikidata: Q12187054
   biblissima: "Q12207"
   viaf: "27296672"
+  openiti: "0739JalalDinQazwini"
 provenance:
   layer: own-research
   source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"

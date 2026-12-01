@@ -12,9 +12,11 @@ summary:
   id: "Menurut al-Baladhuri: Muhammad ibn Sirin ibn Sirin, yang ditawan di gereja Ain al-Tamr bersama saudara-saudaranya Yahya, Anas, dan Ma'bad—kakak sulungnya—yang merupakan mantan Anas ibn Malik al-Ansari. Menurut al-Mas'udi, ia meninggal seratus malam setelah al-Hasan al-Basri pada tahun 100 H pada usia delapan puluh satu tahun. Sirin adalah mantan Anas ibn Malik, dan putranya adalah lima saudara—Muhammad, Sa'id, Yahya, Khalid, dan Anas—semuanya menceritakan Sunan {sitasi:Muruj-al-Dhahab, hlm. 192}. Buku tersebut menyebutkan bahwa al-Hasan al-Basri dulu memberinya prioritas atas yang lain, dan Amr ibn Dinar mengatakan ia belum pernah melihat merak. Ayyub al-Sakhtiyani menjawab bahwa jika Ibn Sirin melihatnya, ia tidak akan mengatakan hal itu. {sitasi:Salabi-Umayyad-State-2020 hlm.282-283}"
 wings: [people]
 gender: male
-died: { hijri: "0110", edtf: "0728~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة عشر ومائة وهو ابن سبع وسبعين سنة ⁦(PDF ص47)⁩. الملخص أعلاه عن المسعودي يقول ابن إحدى وثمانين؛ الاختلاف في العمر مسجل.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+born: { edtf: "0654", hijri: "0034", calendar: julian, precision: year, status: tradition, note: "Year from the TDV İslâm Ansiklopedisi article 'İBN SÎRÎN' by Ahmet Yücel (https://islamansiklopedisi.org.tr/ibn-sirin, read 1 December 2026): 34 (654), in Basra; it also records reports of 31 (651) and 33 (653). The Hijri year is the one the article prints.", sources: [source/tdv-ibn-sirin] }
+died: { hijri: "0110", edtf: "0728~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة عشر ومائة وهو ابن سبع وسبعين سنة ⁦(PDF ص47)⁩. الملخص أعلاه عن المسعودي يقول ابن إحدى وثمانين؛ الاختلاف في العمر مسجل. The TDV İslâm Ansiklopedisi article 'İBN SÎRÎN' by Ahmet Yücel (https://islamansiklopedisi.org.tr/ibn-sirin, read 1 December 2026) gives 9 Shawwal 110 (15 January 729); the Hijri year agrees, the value here is kept and the article's reading is recorded beside it.", sources: [source/tabaqat-fuqaha-abbas-1981] }
 relations:
   - { type: child_of, target: person/sirin-father-of-ibn-sirin, sources: [source/futuh-buldan-maarif-1407] }
+  - { type: born_in, target: place/basra, sources: [source/tdv-ibn-sirin] }
 
   - { type: lived_in, target: place/ayn-al-tamr, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/salabi-umayyad-state-2020] }
 provenance:
@@ -25,6 +27,7 @@ provenance:
 external_ids:
   wikidata: Q2620027
   viaf: "79112004"
-sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/salabi-umayyad-state-2020, source/tabaqat-fuqaha-abbas-1981, source/assabile-omar-abdelkafy, source/wikidata]
+  openiti: "0110IbnSirin"
+sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/salabi-umayyad-state-2020, source/tabaqat-fuqaha-abbas-1981, source/assabile-omar-abdelkafy, source/wikidata, source/openiti-corpus, source/tdv-ibn-sirin]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }

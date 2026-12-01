@@ -19,9 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1589", calendar: gregorian, precision: year, note: "From Wikidata Q135264081 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mahmud-nuri-tophaneli), item revision 2462222403, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1669", calendar: gregorian, precision: year, note: "From Wikidata Q135264081 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mahmud-nuri-tophaneli), item revision 2462222403, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135264081
 provenance:

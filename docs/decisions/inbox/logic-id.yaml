@@ -1,0 +1,6 @@
+question: "The record person/ibn-sina lists concept/logic among his disciplines, but no record exists at that id, so the link is dangling. A new concept record for the discipline of logic (Arabic ilm al-mantiq) is to be written from the 2025 al-Azhar edition of Risala fi al-Mu'arrifat and al-Ghazali's al-Munqidh. Should the record be created at the id that is already referenced, concept/logic, with the Arabic label 'علم المنطق', or at a new id concept/ilm-al-mantiq (which would leave the existing link dangling unless it is also changed)?"
+class: "identity"
+lane: "microsd-books"
+options: ["create the record at concept/logic, the id already referenced by person/ibn-sina; Arabic label علم المنطق; no new id, no alias needed", "create concept/ilm-al-mantiq and repoint person/ibn-sina's discipline to it"]
+evidence: ["data/person/ibn-sina.yaml line 20: disciplines: [concept/medicine, concept/falsafa, concept/logic]", "no file data/concept/logic.yaml and no concept with an ilm-al-mantiq or mantiq id on origin/main (checked 1 Dec 2026)", "AGENTS.md: IDs are class/slug, immutable; reuse before you create"]
+proposed_action: "create concept/logic (reuse the referenced id)"

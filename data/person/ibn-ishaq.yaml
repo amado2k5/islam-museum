@@ -15,6 +15,7 @@ summary:
 wings: [people]
 gender: male
 roles: [historian, scholar]
+born: { edtf: "0704", calendar: gregorian, precision: year, note: "From Wikidata Q334847 (P569, a statement with a reference: P248=Q13550863, P248=Q19938912), item revision 2569958007, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { hijri: "0151", edtf: "0768", calendar: julian, precision: year, status: debated, derived: true, note: "الذهبي: مات سنة إحدى وخمسين ومائة، وقيل بعدها بسنة {cite:mizan-itidal-bijawi-v3 p. 475}؛ المسعودي: سنة خمسين ومائة، ويقال إحدى، ويقال اثنتين وخمسين {cite:muruj-al-dhahab p. 293}. التحويل إلى الميلادي مشتق.", sources: [source/mizan-itidal-bijawi-v3, source/muruj-al-dhahab] }
 relations:
   - { type: lived_in, target: place/ayn-al-tamr, confidence: low, note: "Associated with عين التمر per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
@@ -47,8 +48,8 @@ provenance:
   generated_by: "Devin (SWE-2 Medium); Claude Code (OCR-harvest worker F)"
   model: "SWE-2 Medium; claude-opus-5-5"
   run: prose-fill-persons-batch30, ocr-harvest-2026-11-04
-external_ids: { wikidata: "Q334847", viaf: "4972197" }
-sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/mizan-itidal-bijawi-v3, source/sahih-sira-umari-ulum-hikam-1994, source/wikidata]
+external_ids: { wikidata: "Q334847", viaf: "4972197", openiti: "0151IbnIshaq" }
+sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/mizan-itidal-bijawi-v3, source/sahih-sira-umari-ulum-hikam-1994, source/wikidata, source/openiti-corpus]
 importance: 2
 status:
   review: published

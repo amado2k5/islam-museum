@@ -5,8 +5,8 @@ names:
   - { kind: full, lang: ar, value: "مصطفى الثاني بن محمد الرابع" }
 gender: male
 roles: [ruler, caliph]
-born: { edtf: "1664~", hijri: "1074", calendar: julian, precision: year, status: tradition, sources: [source/dawlat-uthmaniyya-salabi] }
-died: { edtf: "1703", hijri: "1115", calendar: julian, precision: year, status: tradition, sources: [source/dawlat-uthmaniyya-salabi], note: "عزله الإنكشارية وتوفي بعد أربعة أشهر في التاسعة والثلاثين." }
+born: { edtf: "1664~", hijri: "1074", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'MUSTAFA II' by Abdülkadir Özcan (https://islamansiklopedisi.org.tr/mustafa-ii, read 1 December 2026) gives 8 Dhu al-Qa'da 1074 (2 June 1664), in Edirne.", sources: [source/tdv-mustafa-ii, source/dawlat-uthmaniyya-salabi] }
+died: { edtf: "1703", hijri: "1115", calendar: julian, precision: year, status: tradition, note: "عزله الإنكشارية وتوفي بعد أربعة أشهر في التاسعة والثلاثين. The TDV İslâm Ansiklopedisi article 'MUSTAFA II' by Abdülkadir Özcan (https://islamansiklopedisi.org.tr/mustafa-ii, read 1 December 2026) prints 1115/1703 and places his death at Edirne, probably on 20 Sha'ban 1115 (29 December 1703), about five months after his deposition, with burial at his father's feet in the tomb of Turhan Sultan near the Yeni Cami; the day, which the article gives only as probable, is not adopted, and the place of death linked here is kept.", sources: [source/tdv-mustafa-ii, source/dawlat-uthmaniyya-salabi] }
 summary:
   ar: "السلطان مصطفى الثاني ⁦(١١٠٦–١١١٥هـ/١٦٩٤–١٧٠٣م)⁩؛ ولد عام ١٠٧٤هـ وتولى الخلافة بعد عمه أحمد الثاني. في عهده بدأ تراجع المد الإسلامي عن ديار أوروبا الشرقية، ووقّعت معاهدة كارلوفتس عام ١١١٠هـ/١٦٩٩م التي انسحب بموجبها العثمانيون من بلاد المجر وإقليم ترانسلفانيا، وأصبحت كل الدول التي كانت تدفع الجزية ممتنعة من دفعها. وكان التنازل عن الأراضي بداية الانسحاب العثماني من أوروبا وانتقالاً إلى عصر التفكك. ويعزو الصلابي التراجع إلى ضعف الإيمان وضعف روح الجهاد، وهو تفسير المؤلف. وعلى أثر تدخل الإنكشارية ومطالبتهم بعزل الصدور ورفض السلطان ذلك قرروا عزله، فتوفي بعد أربعة أشهر وكان في التاسعة والثلاثين {cite:dawlat-uthmaniyya-salabi p. 310}."
   en: "Mustafa II (r. 1106–1115/1694–1703) — the sultan of Karlowitz: Hungary and Transylvania lost, the tributary powers stopped paying, and the Ottoman retreat from Europe began. Deposed by the Janissaries, dead within four months at 39 {cite:dawlat-uthmaniyya-salabi p. 310}."
@@ -22,13 +22,13 @@ relations:
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/ahmad-ii-uthmani, sources: [source/sicill-i-osmani] }
   - { type: child_of, target: person/mehmed-iv-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
-  - { type: born_in, target: place/edirne, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q43387)" }
+  - { type: born_in, target: place/edirne, sources: [source/wikidata, source/tdv-mustafa-ii], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q43387)" }
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
 external_ids:
   wikidata: Q199659
   nomisma: "mustafa_ii"
   viaf: "267881385"
-sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata, source/tdv-mustafa-ii]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 310"

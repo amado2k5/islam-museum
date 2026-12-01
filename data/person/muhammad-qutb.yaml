@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/modern-era]
+born: { edtf: "1919-04-26", hijri: "1337-07-26", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q2614690 (P569, a statement with a reference: P248=Q101207543, P248=Q36578), item revision 2576015438, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 died: { edtf: "2014", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/musha, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3868503)" }

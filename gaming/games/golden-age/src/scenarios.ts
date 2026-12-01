@@ -264,6 +264,7 @@ export function carriedStart(next: Scenario, from: State): Scenario {
       intake: Math.max(from.intake, next.start.intake),
       researched,
       canalCondition: from.canalCondition,
+      upgraded: [...(from.upgraded ?? [])],
     },
   };
 }

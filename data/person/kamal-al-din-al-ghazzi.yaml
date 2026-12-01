@@ -30,6 +30,7 @@ occupations:
     status: historical
     note: "merge-map link from role 'historian', Job Browser linking wave 47"
     sources: [source/al-aalam, source/wikidata]
+died: { edtf: "1799", calendar: gregorian, precision: year, note: "From Wikidata Q105356914 (P570, a statement with a reference: P248=Q47757534), item revision 2523064654, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

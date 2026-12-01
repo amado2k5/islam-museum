@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/colonial-era]
+born: { edtf: "1808", calendar: gregorian, precision: year, note: "From Wikidata Q8061969 (P569, a statement with a reference: P248=Q3294867), item revision 2567230377, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1876", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }

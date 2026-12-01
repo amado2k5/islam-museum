@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/gunpowder-empires]
+born: { edtf: "1522", calendar: julian, precision: year, note: "From Wikidata Q733598 (P569, a statement with a reference: P248=Q19938912), item revision 2568222067, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1570", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/safad, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q188336)" }

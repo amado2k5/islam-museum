@@ -40,6 +40,7 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/al-aalam]
+born: { edtf: "1735~", calendar: gregorian, precision: year, note: "From Wikidata Q6809541 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/yesari-mehmed-esad), item revision 2520991609, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 died: { edtf: "1798", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6809541 (P570, a statement with a reference), item revision 2520991609.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/istanbul, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/al-aalam] }

@@ -1,0 +1,40 @@
+id: dec-20261201-373
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 59d10e299dc3
+lane: "microsd-books"
+class: "identity"
+modality: "repo"
+domain: "i18n"
+mode: "conservative"
+question: "The record person/ibn-sina lists concept/logic among his disciplines, but no record exists at that id, so the link is dangling. A new concept record for the discipline of logic (Arabic ilm al-mantiq) is to be written from the 2025 al-Azhar edition of Risala fi al-Mu'arrifat and al-Ghazali's al-Munqidh. Should the record be created at the id that is already referenced, concept/logic, with the Arabic label 'علم المنطق', or at a new id concept/ilm-al-mantiq (which would leave the existing link dangling unless it is also changed)?"
+options:
+  - "create the record at concept/logic, the id already referenced by person/ibn-sina; Arabic label علم المنطق; no new id, no alias needed"
+  - "create concept/ilm-al-mantiq and repoint person/ibn-sina's discipline to it"
+evidence:
+  - "data/person/ibn-sina.yaml line 20: disciplines: [concept/medicine, concept/falsafa, concept/logic]"
+  - "no file data/concept/logic.yaml and no concept with an ilm-al-mantiq or mantiq id on origin/main (checked 1 Dec 2026)"
+  - "AGENTS.md: IDs are class/slug, immutable; reuse before you create"
+status: decided
+step: rule
+decision: "never guess an external id: if the QID or identifier cannot be confirmed from a live source, omit the field and state the gap in provenance — the wave-1 fail-closed precedent"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-external-id-failclosed): wave-2 commit: 'the gap is stated in the provenance rather than guessed'."
+rule: "wave-2 commit: 'the gap is stated in the provenance rather than guessed'"
+rule_id: "rule-external-id-failclosed"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-external-id-failclosed
+chain:
+  depth: 0
+  root_id: "rule:rule-external-id-failclosed"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "eaa12b9883294568"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-external-id-failclosed"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

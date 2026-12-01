@@ -17,8 +17,8 @@ roles: [ruler, military]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia, levant-iraq]
-born: { edtf: "0993~", precision: year, status: tradition, derived: true, note: "born about 993 per the standard accounts", sources: [source/tarikh-islam-hasan-ibrahim] }
-died: { edtf: "1063~", hijri: "0455~", calendar: julian, precision: year, status: tradition, derived: true, note: "مات بالري بعد زواجه بابنة القائم سنة 455هـ {cite:shadharat-dhahab p. 303}", sources: [source/shadharat-dhahab] }
+born: { edtf: "0993~", precision: year, status: tradition, derived: true, note: "born about 993 per the standard accounts. The TDV İslâm Ansiklopedisi article 'TUĞRUL BEY' by Faruk Sümer (https://islamansiklopedisi.org.tr/tugrul-bey, read 1 December 2026) gives his birth at Jand on the Syr Darya and reasons that, as he died at about seventy, he can be said to have been born in 385 (995); the value here is kept and the article's reading is recorded beside it.", sources: [source/tarikh-islam-hasan-ibrahim] }
+died: { edtf: "1063-09-04", hijri: "0455-09-08", calendar: julian, precision: day, status: tradition, derived: true, note: "مات بالري بعد زواجه بابنة القائم سنة 455هـ {cite:shadharat-dhahab p. 303}. Day from the TDV İslâm Ansiklopedisi article 'TUĞRUL BEY' by Faruk Sümer (https://islamansiklopedisi.org.tr/tugrul-bey, read 1 December 2026): 8 Ramadan 455 (4 September 1063), at Rayy, aged about seventy, with burial in his own tomb there (the Tughril tower); the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms. The place of death linked here is kept.", sources: [source/tdv-tugrul-bey, source/shadharat-dhahab] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ج3، سنين 350–600)⁩"
@@ -33,7 +33,8 @@ relations:
   - { type: participated_in, target: event/tughril-entry-baghdad-447, role: "السلطان الداخل", sources: [source/kamil-ibn-al-athir] }
   - { type: participated_in, target: event/battle-of-ray-1059, role: "السلطان الغالب", sources: [source/tarikh-islam-hasan-ibrahim] }
   - { type: died_in, target: place/tajrish, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q1019120)" }
-sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi, source/kamil-ibn-al-athir, source/tarikh-islam-hasan-ibrahim, source/nomisma, source/wikidata]
+  - { type: born_in, target: place/jand, sources: [source/tdv-tugrul-bey] }
+sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi, source/kamil-ibn-al-athir, source/tarikh-islam-hasan-ibrahim, source/nomisma, source/wikidata, source/tdv-tugrul-bey]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 kids:

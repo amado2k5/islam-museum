@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1667-11-06", hijri: "1078-05-19", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q135458483 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mehmed-zeyni-efendi), item revision 2389530984, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+died: { edtf: "1751-10-20", hijri: "1164-11-30", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q135458483 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mehmed-zeyni-efendi), item revision 2389530984, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135458483
 provenance:

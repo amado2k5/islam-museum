@@ -19,6 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/modern-era]
+born: { edtf: "1873", hijri: "1290", calendar: gregorian, precision: year, note: "From Wikidata Q125098648 (P569, a statement with a reference: P248=Q113504685), item revision 2556027673, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+died: { edtf: "1953-10-12", hijri: "1373-02-04", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q125098648 (P570, a statement with a reference: P248=Q113504685), item revision 2556027673, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q125098648

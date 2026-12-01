@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [maghreb]
 periods: [period/modern-era]
-sources: [source/al-aalam]
+born: { edtf: "1836", calendar: gregorian, precision: year, note: "From Wikidata Q130297829 (P569, a statement with a reference: P854=https://shamela.ws/book/13846/1390#p1), item revision 2533161611, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q130297829
 provenance:

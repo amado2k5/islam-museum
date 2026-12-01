@@ -1,0 +1,43 @@
+id: dec-20261201-399
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: cc4972c59f74
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "The treatise is an eighteenth-century Sunni creed and Sufi manual. It lists what the author counts as unbelief, sets out Sufi dhikr manners such as picturing one's shaykh during remembrance, and promises worldly and otherworldly benefits of dhikr including saints' wonders; the 2025 foreword presents its publication as an answer to what it calls a wave of attacks on Sufism, and the biography reports wonders attributed to the author by his biographers. How should the work page and the person summary describe this content?"
+options:
+  - "describe every teaching as the author's (he teaches, he lists, he counts), the wonders as his biographers' accounts and the attack-on-Sufism framing as the 2025 foreword writer's; no rulings in the museum's voice and no verdict on the practices"
+  - "leave the Sufi-practice sections out of the page"
+  - "describe the contents without attribution"
+evidence:
+  - "text pp. 80-81: the list of what the author counts as unbelief"
+  - "text pp. 88-91: the twenty-five manners of dhikr, including 'وأنْ يُخيِّلَ خَيالَ شَيخِه بينَ عينَيه'"
+  - "text pp. 92-98: forty benefits of dhikr, among them subjection of land and sea and answered prayer"
+  - "foreword p. 7: the treatise presented as answering a wave of attack on Sufism"
+  - "biography p. 14: wonders reported by his student Umar al-Attar"
+status: decided
+step: rule
+decision: "a person's faith is recorded only on two independent sources attesting it for the person himself; office, headship, descent, movement membership, infobox-only values, teacher lineages and aggregator rows never count; where sources say only 'Shia' and context supports a branch, the founder's mapping gives shia-twelver documented with the mapping stated — otherwise unknown"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-faith-two-source): Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')."
+rule: "Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')"
+rule_id: "rule-faith-two-source"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-faith-two-source
+chain:
+  depth: 0
+  root_id: "rule:rule-faith-two-source"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "90b397badcd6b30d"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-faith-two-source"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1705-07-12", hijri: "1117-03-20", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136333578 (P569, a statement with a reference: P248=Q21527102), item revision 2490401217, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+died: { edtf: "1739-05-25", hijri: "1152-02-16", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136333578 (P570, a statement with a reference: P248=Q21527102), item revision 2490401217, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/heraklion, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q160544)" }
   - { type: died_in, target: place/tunis, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q3572)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136333578
 provenance:

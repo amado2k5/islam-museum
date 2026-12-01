@@ -23,10 +23,10 @@ periods: [period/buyid-seljuk-fatimid-era]
 themes: [sects-and-schools, creed]
 faith:
 - { value: sunni, basis: tradition, note: "Ash'ari theologian and Maliki jurist per the biographical tradition {cite:encyclopaedia-of-islam-2 vol. 1 p. 1018}" }
-died: { edtf: "1013-06-05", hijri: "0403-11-23", calendar: julian, precision: day, status: historical, note: "٢٣ ذو القعدة ٤٠٣/٥ يونيو ١٠١٣؛ التاريخان مصرَّحان {cite:encyclopaedia-of-islam-2 vol. 1 p. 1018} {cite:wafayat-ayan}.", sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan] }
+died: { edtf: "1013-06-05", hijri: "0403-11-23", calendar: julian, precision: day, status: historical, note: "٢٣ ذو القعدة ٤٠٣/٥ يونيو ١٠١٣؛ التاريخان مصرَّحان {cite:encyclopaedia-of-islam-2 vol. 1 p. 1018} {cite:wafayat-ayan}. The TDV İslâm Ansiklopedisi article 'BÂKILLÂNÎ' by Şerafettin Gölcük (https://islamansiklopedisi.org.tr/bakillani, read 1 December 2026) gives the same day, Saturday 23 Dhu al-Qa'da 403 (5 June 1013), in Baghdad; he was first buried in his house and later moved to the Bab Harb cemetery beside Ahmad b. Hanbal.", sources: [source/tdv-bakillani, source/encyclopaedia-of-islam-2, source/wafayat-ayan] }
 relations:
   - { type: born_in, target: place/basra, sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan] }
-  - { type: died_in, target: place/baghdad, sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan] }
+  - { type: died_in, target: place/baghdad, sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan, source/tdv-bakillani] }
   - { type: student_of, target: person/ibn-mujahid-al-tai, sources: [source/shadharat-dhahab] }
   - { type: authored, target: work/al-insaf-baqillani, sources: [source/encyclopaedia-of-islam-2] }
   - { type: authored, target: work/tamhid-al-dalail, sources: [source/encyclopaedia-of-islam-2] }
@@ -37,10 +37,11 @@ relations:
   - { type: participated_in, target: event/baqillani-mujaddid-fourth-century, role: "المجدد المعدود", sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/death-al-baqillani-403, role: "المتوفَّى", sources: [source/wafayat-ayan, source/encyclopaedia-of-islam-2] }
   - {type: wrote_about, target: concept/sharia, sources: [source/encyclopaedia-of-islam-2], note: 'The sharia record''s own prose: al-Baqillani asked whether a prophet confirms or abrogates the law of an earlier one (EI2 vol. 9 p. 335). Audit S12, 13 Nov 2026.'}
-sources: [source/viaf-cluster-54946644, source/wafayat-ayan, source/shadharat-dhahab, source/encyclopaedia-of-islam-2]
+sources: [source/viaf-cluster-54946644, source/wafayat-ayan, source/shadharat-dhahab, source/encyclopaedia-of-islam-2, source/openiti-corpus, source/tdv-bakillani]
 external_ids:
   viaf: "54946644"
   wikidata: Q2608002
+  openiti: "0403AbuBakrBaqillani"
 provenance:
   layer: own-research
   source: "Ibn Khallikan, Wafayat al-A'yan, ed. Ihsan Abbas, vol. 4, notice no. 580; shadharat-dhahab vol. 3, s.a. 403, printed pp. 169-170; Encyclopaedia of Islam 2nd ed. vol. 1 (A-B), printed pp. 1018-1019, art. al-Bakillani (R. J. McCarthy), and p. 233, art. Adud al-Dawla"

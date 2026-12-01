@@ -1,0 +1,30 @@
+id: dec-20261201-343
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 268ad3315da3
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "content"
+mode: "conservative"
+question: "The foreword of the 2025 al-Azhar edition of Risala fi al-Mu'arrifat describes people who discourage the study of logic in disparaging terms. Should the work page report that characterisation, or report only that the foreword defends the study of logic and lists Azhar scholars who wrote on it?"
+options:
+  - "report the defence of logic and the list of Azhar authors neutrally; leave the disparaging characterisation of logic's critics out"
+  - "report the characterisation, attributed to the foreword"
+evidence:
+  - "foreword p. 6: 'ولم يلتفتوا أبدا إلى من يزهد فيه، أو يستدعي مقالات قديمة باطلة تصد عن سبيله؛ ففعله هذا غطاء يستر به جهله وكسله'"
+  - "precedent: microsd-sifat-al-kalam-1 polemic framing (classifications of other groups left out)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.868,"top_precedent_id":"dec-20261108-159","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

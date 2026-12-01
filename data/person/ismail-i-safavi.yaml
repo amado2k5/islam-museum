@@ -21,6 +21,8 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
+born: { edtf: "1487-07-17", hijri: "0892-07-16", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q214559 (P569, a statement with a reference: P248=Q5375741, P248=Q3407324, P248=Q2664168, P248=Q1789619), item revision 2567618018, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+died: { edtf: "1524-05-23", hijri: "0930-07-09", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q214559 (P570, a statement with a reference: P248=Q5375741, P248=Q3407324, P248=Q2664168), item revision 2567618018, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/ardabil, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/tabriz, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

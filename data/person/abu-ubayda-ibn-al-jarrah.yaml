@@ -14,8 +14,8 @@ label: { en: "Abu Ubayda ibn al-Jarrah", fr: "Abu Ubayda ibn al-Jarrah", ar: "أ
 names:
   - { kind: full, lang: ar, value: "عامر بن عبد الله بن الجراح" }
 gender: male
-born: { edtf: "0583~", calendar: julian, precision: year, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0639", hijri: "0018", calendar: julian, precision: year, status: tradition, derived: true, note: "Died of the plague of Amwas on his way to Bayt al-Maqdis and was buried at Fahl in the Jordan, aged forty-one (al-Isaba pp. 754-756); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+born: { edtf: "0583~", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'EBÛ UBEYDE b. CERRÂH' by Ahmet Önkal (https://islamansiklopedisi.org.tr/ebu-ubeyde-b-cerrah, read 1 December 2026) gives his birth in Mecca forty years before the hijra (583) and corrects the record of a birth in 571 in Jerusalem.", sources: [source/tdv-ebu-ubeyde-b-cerrah, source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0639", hijri: "0018", calendar: julian, precision: year, status: tradition, derived: true, note: "Died of the plague of Amwas on his way to Bayt al-Maqdis and was buried at Fahl in the Jordan, aged forty-one (al-Isaba pp. 754-756); CE year converted from the Hijri. The TDV İslâm Ansiklopedisi article 'EBÛ UBEYDE b. CERRÂH' by Ahmet Önkal (https://islamansiklopedisi.org.tr/ebu-ubeyde-b-cerrah, read 1 December 2026) gives his death in 18 (639), in the Amwas plague, at the village of Amta near Baysan, where he was buried.", sources: [source/tdv-ebu-ubeyde-b-cerrah, source/ibn-hajar-isaba] }
 roles: [companion, general]
 traditions: [sunni]
 summary:
@@ -41,7 +41,7 @@ labelled:
 relations:
   - { type: participated_in, target: event/sariyya-of-abu-ubayda-to-sif-al-bahr, role: "أمير السرية؛ قسم التمر تمرة تمرة", sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/expedition-of-dhat-al-salasil, role: "قائد المدد؛ تنازل عن الإمرة لعمرو امتثالاً لقول النبي: لا تختلفا", sources: [source/ibn-hisham-saqqa] }
-  - { type: born_in, target: place/mecca }
+  - { type: born_in, target: place/mecca, sources: [source/tdv-ebu-ubeyde-b-cerrah] }
   - { type: died_in, target: place/amwas }
   - { type: member_of, target: group/quraysh }
   - { type: member_of, target: group/early-muslims }
@@ -55,7 +55,7 @@ relations:
 external_ids:
   wikidata: Q747731
   viaf: "36020481"
-sources: [source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/ibn-hisham-saqqa, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sahih-muslim, source/encyclopaedia-of-islam-2, source/assabile-mosaad-anwar, source/ibn-hajar-isaba, source/wikidata]
+sources: [source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/ibn-hisham-saqqa, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sahih-muslim, source/encyclopaedia-of-islam-2, source/assabile-mosaad-anwar, source/ibn-hajar-isaba, source/wikidata, source/tdv-ebu-ubeyde-b-cerrah]
 importance: 1
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:
