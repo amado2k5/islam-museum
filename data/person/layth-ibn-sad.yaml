@@ -12,9 +12,10 @@ summary:
   id: "Al-Layth ibn Sa'd al-Fahmi al-Masri, seorang ahli hukum dan ulama hadis Mesir pada abad kedua; menurut al-Baladhuri: Abd al-Malik ibn Salih, gubernur perbatasan, menulis kepadanya bersama para ahli hukum zamannya mengenai rakyat Siprus ketika mereka menyebabkan insiden. Ia mengeluarkan fatwa yang menyatakan bahwa mereka dituduh menipu umat Islam dan menasihati orang Romawi, serta mereka harus melepaskan perjanjian mereka dan pertimbangkan Sunnah perjanjian. — Siapa pun yang ingin bergabung dengan tanah Muslim adalah dhimmi di hadapannya, dan siapa pun yang ingin bergabung dengan tanah Romawi menarik diri darinya, dan siapa pun yang bertahan dalam perang tetap tinggal — mengutip firman Tuhan tentang meninggalkan perjanjian sama saat takut dikhianati. Menurut Ibn al-Nadim, dia termasuk pengikut Malik dan mengikuti ajarannya, kemudian dia menulis kepada Malik dan menanyainya. Dia menulis sebuah buku tentang sejarah dan sebuah buku tentang masalah hukum {cite:Fihrist-ibn-al-Nadim p. 281}"
 wings: [people]
 periods: [period/abbasid-early]
-died: { hijri: "0175", edtf: "0791~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات في النصف من شعبان يوم الخميس سنة خمس وسبعين ومائة ⁦(PDF ص42)⁩. حاشية الطبعة تذكر قراءة «خمس وتسعين»؛ مصدر ثان مطلوب.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+born: { edtf: "0713-05", hijri: "0094-08", calendar: julian, precision: month, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'LEYS b. SA‘D' by Şükrü Özen (https://islamansiklopedisi.org.tr/leys-b-sad, read 1 December 2026) gives Sha'ban 94 (May 713), at the village of Qarqashanda in the district of Tukh, Qalyubiyya, near Cairo, and records reports of 92 (711) or 93; the Hijri month is the one the article prints, which the tabular conversion places in May 713 (Julian).", sources: [source/tdv-leys-b-sad] }
+died: { edtf: "0791-12-16", hijri: "0175-08-14", calendar: julian, precision: day, status: tradition, derived: true, note: "الشيرازي: مات في النصف من شعبان يوم الخميس سنة خمس وسبعين ومائة ⁦(PDF ص42)⁩. حاشية الطبعة تذكر قراءة «خمس وتسعين»؛ مصدر ثان مطلوب. Day from the TDV İslâm Ansiklopedisi article 'LEYS b. SA‘D' by Şükrü Özen (https://islamansiklopedisi.org.tr/leys-b-sad, read 1 December 2026): 14 Sha'ban 175 (16 December 791), with the funeral prayer led by the governor of Egypt and burial in the Lesser Qarafa south of Cairo; it notes that Ibn Sa'd gives 14 Sha'ban 165 (3 April 782). The year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-leys-b-sad, source/tabaqat-fuqaha-abbas-1981] }
 relations:
-  - { type: born_in, target: place/qarqashandah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/qarqashandah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-leys-b-sad] }
   - { type: died_in, target: place/al-fustat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: student_of, target: person/muhammad-ibn-shihab-al-zuhri, role: "كتب من علمه كثيراً ⁦(PDF ص42)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: participated_in, target: event/fuqaha-consulta-on-cyprus, role: "أفتى بالنبذ مع نظرة سنة", sources: [source/futuh-buldan-maarif-1407] }
@@ -26,5 +27,5 @@ provenance:
 external_ids:
   wikidata: Q2813852
   viaf: "5741801"
-sources: [source/fihrist-ibn-al-nadim, source/futuh-buldan-maarif-1407, source/tabaqat-fuqaha-abbas-1981, source/wikidata]
+sources: [source/fihrist-ibn-al-nadim, source/futuh-buldan-maarif-1407, source/tabaqat-fuqaha-abbas-1981, source/wikidata, source/tdv-leys-b-sad]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
