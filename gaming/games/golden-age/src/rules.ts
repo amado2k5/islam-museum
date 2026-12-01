@@ -66,6 +66,30 @@ export const BUILDINGS: Record<BuildingType, BuildingSpec> = {
   // An observatory keeps the calendar and teaches the sky: learning every season, whoever lives near it.
   observatory: { cost: 100, upkeep: 5, workers: 4, water: 0, needs: "paper" },
 };
+/**
+ * Upgrades (1 December 2026): seven buildings can be improved in place, once, for a price and a coin more of upkeep a
+ * season. With the seventeen buildings and lined canals they make the 25 "buildings and upgrades" the design asks for.
+ * What each does is in runSeason and housingCapacity; the names the player sees are in the game's strings.
+ */
+export type UpgradeOf = "house" | "farm" | "market" | "school" | "bath" | "granary" | "workshop";
+export const UPGRADES: Record<UpgradeOf, { cost: number; upkeep: number }> = {
+  // A courtyard house: a second storey round its court; it holds 10 households more.
+  house: { cost: 30, upkeep: 1 },
+  // A farm with a waterwheel lifting water to its higher fields: a third more grain when watered.
+  farm: { cost: 35, upkeep: 1 },
+  // A covered market (a qaysariyya): it serves 25 households more a season.
+  market: { cost: 45, upkeep: 1 },
+  // A school that keeps a teacher's endowed books: 3 more learning a season while the city is paid and fed.
+  school: { cost: 50, upkeep: 1 },
+  // A great bath, with a second hall: it reaches one plot further.
+  bath: { cost: 40, upkeep: 1 },
+  // A vaulted granary: it stores 120 more.
+  granary: { cost: 30, upkeep: 0 },
+  // A guild workshop: with water, it brings 2 trade a season when the district has a market.
+  workshop: { cost: 45, upkeep: 1 },
+};
+export const UPGRADABLE = Object.keys(UPGRADES) as UpgradeOf[];
+export const isUpgraded = (s: State, plot: number): boolean => (s.upgraded ?? []).includes(plot);
 /** Grain a watered, fully staffed farm brings in at a full harvest (spring and autumn); summer and winter bring far less. */
 export const FARM_YIELD = 60;
 export const FARM_YIELD_ROTATION = 78;
@@ -139,6 +163,8 @@ export interface Scenario {
     researched?: ResearchId[];
     /** Thousandths of full flow the canals start at; 600 (silted) when not given. */
     canalCondition?: number;
+    /** Plots already upgraded (a chapter carried on from a city). */
+    upgraded?: number[];
   };
   goal: { households: number; welfare: number; knowledge: number; steadySeasons: number; /** Public buildings that must be endowed by the end. */ endowments?: number };
   /** Thousandths: chance each season that a new event is put on the horizon. */
@@ -173,6 +199,8 @@ export interface State {
   canals: number[];
   /** Plots whose building has been endowed, in the order endowed. */
   endowed: number[];
+  /** Plots whose building has been upgraded, in the order upgraded. Absent in a game saved before upgrades. */
+  upgraded?: number[];
   /** Endowing is open in this game (copied from the scenario, so a command can be judged from the state alone). */
   mayEndow: boolean;
   /** Thousandths of full capacity the canals run at (silt lowers it). */
@@ -248,6 +276,7 @@ export type Command =
   | { type: "research"; id: ResearchId | null }
   | { type: "clear-silt" }
   | { type: "endow"; plot: number }
+  | { type: "upgrade"; plot: number }
   | { type: "borrow" }
   | { type: "end-season" };
 
@@ -338,10 +367,12 @@ export function jobs(s: State): number {
   return n;
 }
 
+/** True when a working bath reaches the house: BATH_REACH, one plot further from a great bath. */
+export const reachedByBath = (s: State, house: number, baths: number[]): boolean => baths.some((b) => distance(house, b) <= BATH_REACH + (isUpgraded(s, b) ? 1 : 0));
 export function housingCapacity(s: State, wet = wateredPlots(s)): number {
   const baths = plotsOf(s, "bath").filter((b) => servedByWater(wet, b));
   let cap = 0;
-  for (const h of plotsOf(s, "house")) cap += servedByWater(wet, h) && within(h, baths, BATH_REACH) ? HOUSE_CAPACITY_SERVED : HOUSE_CAPACITY;
+  for (const h of plotsOf(s, "house")) cap += (servedByWater(wet, h) && reachedByBath(s, h, baths) ? HOUSE_CAPACITY_SERVED : HOUSE_CAPACITY) + (isUpgraded(s, h) ? 10 : 0);
   return cap;
 }
 
@@ -359,7 +390,7 @@ export function intakeCapacity(s: State, season = s.season): number {
 export interface Preview {
   ok: boolean;
   /** Why not, as a stable code the interface translates. */
-  reason?: "over" | "occupied" | "empty" | "not-researched" | "no-funds" | "not-adjacent" | "exists" | "not-connected" | "off-map" | "already-researched" | "needs-research" | "no-silt" | "same" | "not-here" | "not-endowable" | "already-endowed" | "endowed" | "loan-open";
+  reason?: "over" | "occupied" | "empty" | "not-researched" | "no-funds" | "not-adjacent" | "exists" | "not-connected" | "off-map" | "already-researched" | "needs-research" | "no-silt" | "same" | "not-here" | "not-endowable" | "already-endowed" | "endowed" | "loan-open" | "not-upgradable" | "already-upgraded";
   cost: number;
 }
 const no = (reason: NonNullable<Preview["reason"]>, cost = 0): Preview => ({ ok: false, reason, cost });
@@ -400,6 +431,15 @@ export function preview(s: State, cmd: Command): Preview {
       if (!ENDOWABLE.includes(type)) return no("not-endowable");
       const cost = endowCost(type);
       if (s.endowed.includes(cmd.plot)) return no("already-endowed", cost);
+      return s.treasury < cost ? no("no-funds", cost) : { ok: true, cost };
+    }
+    case "upgrade": {
+      if (!onMap(cmd.plot)) return no("off-map");
+      const type = s.plots[cmd.plot];
+      if (!type) return no("empty");
+      if (!(UPGRADABLE as string[]).includes(type)) return no("not-upgradable");
+      const cost = UPGRADES[type as UpgradeOf].cost;
+      if (isUpgraded(s, cmd.plot)) return no("already-upgraded", cost);
       return s.treasury < cost ? no("no-funds", cost) : { ok: true, cost };
     }
     case "tax":
@@ -478,10 +518,12 @@ function runSeason(s: State, scenario: Scenario): State {
   if (has(s, "crop-rotation")) perFarm = FARM_YIELD_ROTATION;
   let harvestRate: number = HARVEST[soy];
   if (events.includes("good-harvest")) harvestRate = Math.floor((harvestRate * 1350) / 1000);
-  const wateredFarms = farms.filter((p) => servedByWater(wet, p)).length;
-  const dryFarms = farms.length - wateredFarms;
+  // An upgraded farm counts a third more when watered (in thousandths of a farm).
+  const watered = farms.filter((p) => servedByWater(wet, p));
+  const wateredPermille = watered.reduce((n, p) => n + (isUpgraded(s, p) ? 1333 : 1000), 0);
+  const dryFarms = farms.length - watered.length;
   // A farm without a canal still grows a little on rain.
-  const fieldHarvest = Math.floor((((wateredFarms * perFarm * share[1]) / 1000 + dryFarms * Math.floor(perFarm / 4)) * harvestRate * staffing) / 1_000_000);
+  const fieldHarvest = Math.floor((((Math.floor((wateredPermille * perFarm) / 1000) * share[1]) / 1000 + dryFarms * Math.floor(perFarm / 4)) * harvestRate * staffing) / 1_000_000);
   // Watered orchards give half a field's full harvest, the same in every season.
   const orchardHarvest = Math.floor((orchards.filter((p) => servedByWater(wet, p)).length * Math.floor(perFarm / 2) * share[1] * staffing) / 1_000_000);
   const harvest = fieldHarvest + orchardHarvest;
@@ -489,7 +531,7 @@ function runSeason(s: State, scenario: Scenario): State {
   const eaten = Math.min(grain, s.households);
   grain -= eaten;
   const hungerPermille = s.households === 0 ? 0 : Math.floor(((s.households - eaten) * 1000) / s.households);
-  const storage = 80 + 160 * granaries.length;
+  const storage = 80 + 160 * granaries.length + 120 * granaries.filter((p) => isUpgraded(s, p)).length;
   // What cannot be stored is sold at once, cheaply; a tenth of what is stored spoils unless there is a granary.
   const surplus = Math.max(0, grain - storage);
   const sold = surplus;
@@ -506,16 +548,19 @@ function runSeason(s: State, scenario: Scenario): State {
   // Goods: a workshop within reach of a market, with water and labour, doubles what that market's customers spend.
   const supplied = markets.filter((m) => [...workshops, ...dyehouses].some((w) => distance(m, w) <= GOODS_REACH && servedByWater(wet, w))).length;
   const goods = markets.length === 0 ? 0 : Math.floor((supplied * share[2] * staffing) / (markets.length * 1000));
-  const customers = Math.min(servedByMarket * householdsPerHouse, markets.length * MARKET_CAPACITY);
+  const customers = Math.min(servedByMarket * householdsPerHouse, markets.length * MARKET_CAPACITY + 25 * markets.filter((p) => isUpgraded(s, p)).length);
   let trade = Math.floor((customers * (260 + (goods * 340) / 1000) * staffing) / 1_000_000);
   if (events.includes("caravan")) trade = Math.floor((trade * 1500) / 1000) + (markets.length > 0 ? 8 : 0);
   // Each caravanserai, where there is a market for its traders, brings trade every season, and more with a caravan.
   if (markets.length > 0) trade += Math.floor((caravanserais.length * (events.includes("caravan") ? 16 : 6) * staffing) / 1000);
+  // A guild workshop with water brings trade of its own where the district has a market.
+  if (markets.length > 0) trade += Math.floor((2 * workshops.filter((p) => isUpgraded(s, p) && servedByWater(wet, p)).length * staffing) / 1000);
   const tax = Math.floor((s.households * TAX_PER_TEN[s.tax]) / 10);
   // Surplus sold as flour from a working mill fetches more than grain.
   const sales = Math.floor(sold / (grinding ? 3 : 5));
   let upkeep = s.canals.length * CANAL_UPKEEP;
   for (const t of BUILDING_TYPES) upkeep += BUILDINGS[t].upkeep * of(t).length;
+  for (const p of s.upgraded ?? []) if (s.plots[p]) upkeep += UPGRADES[s.plots[p] as UpgradeOf]?.upkeep ?? 0;
   // An endowed building's upkeep is paid by its endowment.
   for (const p of s.endowed) if (s.plots[p]) upkeep -= BUILDINGS[s.plots[p]!].upkeep;
   // The loan is repaid before anything else is reckoned, whatever the season brought.
@@ -529,7 +574,7 @@ function runSeason(s: State, scenario: Scenario): State {
   const taught = houses.filter((h) => within(h, schools, SCHOOL_REACH)).length;
   let knowledgeGained = 0;
   if (paid && fed) {
-    knowledgeGained = Math.floor((taught * 1800 * staffing) / 1_000_000) + (taught > 0 ? 1 : 0) + schools.length;
+    knowledgeGained = Math.floor((taught * 1800 * staffing) / 1_000_000) + (taught > 0 ? 1 : 0) + schools.length + 3 * schools.filter((p) => isUpgraded(s, p)).length;
     if (libraries.length > 0) knowledgeGained = Math.floor((knowledgeGained * (1000 + 450 * Math.min(2, libraries.length))) / 1000);
     // An observatory teaches whatever the houses: three learning a season each, up to two.
     knowledgeGained += 3 * Math.min(2, observatories.length);
@@ -555,7 +600,7 @@ function runSeason(s: State, scenario: Scenario): State {
   }
 
   // Welfare: what the season was like, and the city moves a third of the way toward it.
-  const bathed = houses.filter((h) => within(h, baths.filter((b) => servedByWater(wet, b)), BATH_REACH)).length;
+  const bathed = houses.filter((h) => reachedByBath(s, h, baths.filter((b) => servedByWater(wet, b)))).length;
   const healed = houses.filter((h) => within(h, hospitals, HOSPITAL_REACH)).length;
   const cover = (n: number) => (houses.length === 0 ? 0 : Math.floor((n * 1000) / houses.length));
   const housed = housingCapacity(s, wet);
@@ -664,6 +709,7 @@ export function newGame(scenario: Scenario, seed: number): State {
     plots,
     canals: scenario.start.canals.map(([a, b]) => linkKey(a, b)),
     endowed: [],
+    upgraded: [...(scenario.start.upgraded ?? [])],
     mayEndow: scenario.endowments === true,
     canalCondition: scenario.start.canalCondition ?? 600,
     intake: scenario.start.intake,
@@ -695,7 +741,7 @@ export function step(scenario: Scenario, s: State, cmd: Command): State {
       const plots = [...s.plots];
       const refund = Math.floor(BUILDINGS[plots[cmd.plot]!].cost / 4);
       plots[cmd.plot] = null;
-      return { ...s, plots, treasury: s.treasury + refund };
+      return { ...s, plots, treasury: s.treasury + refund, upgraded: (s.upgraded ?? []).filter((q) => q !== cmd.plot) };
     }
     case "tax":
       return { ...s, tax: cmd.level };
@@ -706,6 +752,8 @@ export function step(scenario: Scenario, s: State, cmd: Command): State {
       return { ...s, canalCondition: 1000, treasury: s.treasury - p.cost };
     case "endow":
       return { ...s, endowed: [...s.endowed, cmd.plot], treasury: s.treasury - p.cost };
+    case "upgrade":
+      return { ...s, upgraded: [...(s.upgraded ?? []), cmd.plot], treasury: s.treasury - p.cost };
     case "borrow":
       return { ...s, treasury: s.treasury + LOAN_SUM, loanOwed: LOAN_SUM, loanEach: LOAN_SUM / LOAN_SEASONS };
     case "end-season":
@@ -727,6 +775,9 @@ export function score(scenario: Scenario, s: State): number {
 /** Checks that must hold in every state the rules can reach. Returns what is broken (empty when sound). */
 export function invariants(s: State): string[] {
   const bad: string[] = [];
+  const up = s.upgraded ?? [];
+  if (new Set(up).size !== up.length) bad.push("a plot upgraded twice");
+  for (const p of up) if (!s.plots[p] || !(UPGRADABLE as string[]).includes(s.plots[p]!)) bad.push(`plot ${p} is upgraded but holds no upgradable building`);
   const int = (name: string, v: number) => {
     if (!Number.isSafeInteger(v)) bad.push(`${name} is not a whole number: ${v}`);
   };
