@@ -19,6 +19,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1488", calendar: gregorian, precision: year, note: "From Wikidata Q130375024 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/sinan-efendi), item revision 2462204045, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1578-04-20", hijri: "0986-02-02", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q130375024 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/sinan-efendi), item revision 2462204045, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/erbaa, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q650569)" }
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
