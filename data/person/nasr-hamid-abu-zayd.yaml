@@ -17,24 +17,31 @@ summary:
 roles: [philosopher, professor]
 wings: [people]
 born:
-  edtf: "1943"
+  edtf: "1943-07-10"
+  hijri: "1362-07-07"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-nasr-hamid-abu-zayd]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'EBÛ ZEYD, Nasr Hâmid' by Mehmet Emin Maşalı (https://islamansiklopedisi.org.tr/ebu-zeyd-nasr-hamid, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-ebu-zeyd-nasr-hamid, source/wikipedia-nasr-hamid-abu-zayd]
 died:
-  edtf: "2010"
+  edtf: "2010-07-05"
+  hijri: "1431-07-23"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-nasr-hamid-abu-zayd]
-relations: []
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'EBÛ ZEYD, Nasr Hâmid' by Mehmet Emin Maşalı (https://islamansiklopedisi.org.tr/ebu-zeyd-nasr-hamid, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-ebu-zeyd-nasr-hamid, source/wikipedia-nasr-hamid-abu-zayd]
+relations:
+  - { type: died_in, target: place/cairo, sources: [source/tdv-ebu-zeyd-nasr-hamid] }
 faith:
   - value: unknown
     basis: unknown
     note: "Publicly self-identified Muslim scholar; a 1995 Egyptian court declared him an apostate — the museum records his own attested faith and notes the contest. The subject is Muslim by self-description and public context; no school or tradition is stated, so the value is recorded as unknown."
     sources: [source/wikipedia-nasr-hamid-abu-zayd]
-sources: [source/wikipedia-nasr-hamid-abu-zayd]
+sources: [source/wikipedia-nasr-hamid-abu-zayd, source/tdv-ebu-zeyd-nasr-hamid]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"

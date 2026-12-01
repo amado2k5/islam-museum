@@ -17,24 +17,30 @@ summary:
 roles: [scholar]
 wings: [people]
 born:
-  edtf: "1875"
+  edtf: "1875-11-26"
+  hijri: "1292-10-27"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-anwar-shah-kashmiri]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'KEŞMÎRÎ' by Abdulhamit Birışık and Khalid Zafarullah Daudi (https://islamansiklopedisi.org.tr/kesmiri, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-kesmiri, source/wikipedia-anwar-shah-kashmiri]
 died:
-  edtf: "1933"
+  edtf: "1933-05-28"
+  hijri: "1352-02-03"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-anwar-shah-kashmiri]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'KEŞMÎRÎ' by Abdulhamit Birışık and Khalid Zafarullah Daudi (https://islamansiklopedisi.org.tr/kesmiri, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-kesmiri, source/wikipedia-anwar-shah-kashmiri]
 relations: []
 faith:
   - value: sunni
     basis: documented
     note: "Indian Deobandi Sunni hadith scholar."
     sources: [source/wikipedia-anwar-shah-kashmiri]
-sources: [source/wikipedia-anwar-shah-kashmiri]
+sources: [source/wikipedia-anwar-shah-kashmiri, source/tdv-kesmiri]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
