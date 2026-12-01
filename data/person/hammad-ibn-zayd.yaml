@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [muhaddith, scholar]
 traditions: [sunni]
-born: { edtf: "0717", hijri: "0098", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "0795", hijri: "0179", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "0717", hijri: "0098", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'HAMMÂD b. ZEYD' by Tayyar Altıkulaç (https://islamansiklopedisi.org.tr/hammad-b-zeyd, read 1 December 2026) gives 98 (717), after most of the sources, and records the reports of 99 (718) and 97 (716).", sources: [source/tdv-hammad-b-zeyd, source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0795-12-06", hijri: "0179-09-19", calendar: julian, precision: day, status: tradition, note: "Day from the TDV İslâm Ansiklopedisi article 'HAMMÂD b. ZEYD' by Tayyar Altıkulaç (https://islamansiklopedisi.org.tr/hammad-b-zeyd, read 1 December 2026): 19 Ramadan 179 (6 December 795), with the funeral prayer led by the governor of Basra, Ishaq ibn Sulayman ibn Ali al-Hashimi; it also records the date 17 Ramadan 177 (26 December 793); the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-hammad-b-zeyd, source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "محدّث بصري من أتقى الحفاظ وأعدلهم، حفظ أربعة آلاف حديث، وكان ضريرا."
   en: "A hadith scholar of Basra, described as among the most pious and reliable memorizers. He memorized four thousand hadiths and was blind."
@@ -25,11 +25,11 @@ story_roles:
 relations:
   - { type: born_in, target: place/basra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/basra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: lived_in, target: place/basra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: lived_in, target: place/basra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-hammad-b-zeyd] }
 external_ids:
   wikidata: Q12208659
   viaf: "57043403"
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/tdv-hammad-b-zeyd]
 status:
   review: published
   completeness: 3

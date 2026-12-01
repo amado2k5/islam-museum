@@ -32,7 +32,7 @@ inventions:
     note: "Al-Bahir preserves Karaji's attributed coefficient rule; not an additional qualifying Sunni inventor. Youthful composition precedes reported1163 conversion, later revisions possible."
     sources: [source/samawal-mactutor, source/samawal-dsb]
 tags: [tibb-browser, tibb-tibb]
-sources: [source/sezgin-gas-v-mathematik, source/samawal-mactutor, source/samawal-dsb, source/karaji-mactutor]
+sources: [source/sezgin-gas-v-mathematik, source/samawal-mactutor, source/samawal-dsb, source/karaji-mactutor, source/tdv-semevel-el-magribi]
 external_ids:
   wikidata: Q1821848
 provenance:
@@ -47,7 +47,7 @@ status:
   review: draft
   completeness: 1
 born: { edtf: "1130", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli) Confirmed on 13 November 2026 against Wikidata Q1821848 (P569, a statement with a reference), item revision 2563697604.", sources: [source/wikidata] }
-died: { edtf: "1180", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli) Confirmed on 13 November 2026 against Wikidata Q1821848 (P570, a statement with a reference), item revision 2563697604.", sources: [source/wikidata] }
+died: { edtf: "1180", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli) Confirmed on 13 November 2026 against Wikidata Q1821848 (P570, a statement with a reference), item revision 2563697604. The TDV İslâm Ansiklopedisi article 'SEMEV’EL el-MAĞRİBÎ' by İhsan Fazlıoğlu (https://islamansiklopedisi.org.tr/semevel-el-magribi, read 1 December 2026) prints about 570 (1175) in its heading and says that he spent most of his life at Baghdad, Mosul, Diyarbakir and Maragha and died at Maragha as a famous physician; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 occupations:
   - job: job/alim
     kind: primary
@@ -67,3 +67,4 @@ occupations:
 
 relations:
   - { type: lived_in, target: place/maghreb, note: "Place association from the person's nisba/name ⁦(المغربي)⁩; denotes association, not proven residence.", sources: [source/sezgin-gas-v-mathematik, source/samawal-mactutor, source/samawal-dsb, source/karaji-mactutor], confidence: low }
+  - { type: died_in, target: place/maragha, sources: [source/tdv-semevel-el-magribi] }

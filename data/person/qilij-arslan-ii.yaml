@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/buyid-seljuk-fatimid-era]
-died: { edtf: "1192", hijri: "0588", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Kilidj Arslan II) Confirmed on 13 November 2026 against Wikidata Q58982 (P570, a statement with a reference), item revision 2553922904. al-Safadi, al-Wafi, vol. 24 pp. 202-203, and Ibn al-Imad, Shadharat al-Dhahab, vol. 6 p. 484 (year 588 AH notice), both give 588 AH = 1192 CE by the museum's conversion, agreeing with the card.", sources: [source/wikidata, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab] }
+died: { edtf: "1192-08-26", hijri: "0588-08-15", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2 (Kilidj Arslan II) Confirmed on 13 November 2026 against Wikidata Q58982 (P570, a statement with a reference), item revision 2553922904. al-Safadi, al-Wafi, vol. 24 pp. 202-203, and Ibn al-Imad, Shadharat al-Dhahab, vol. 6 p. 484 (year 588 AH notice), both give 588 AH = 1192 CE by the museum's conversion, agreeing with the card. Day from the TDV İslâm Ansiklopedisi article 'KILICARSLAN II' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/kilicarslan-ii, read 1 December 2026): 15 Sha'ban 588 (26 August 1192); he fell ill while besieging Aksaray with Ghiyath al-Din Kaykhusraw, and his body was taken to Konya and buried in the tomb beside the mosque built by Sultan Mas'ud; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-kilicarslan-ii, source/wikidata, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab] }
 relations:
   - { type: born_in, target: place/konya, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q79857); neither al-Safadi nor Ibn al-Imad names a birthplace" }
   - { type: buried_in, target: place/al-eddin-mosque, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q2620007)" }
@@ -31,7 +31,7 @@ relations:
   - { type: ruler_of, target: place/sivas, confidence: high, note: "al-Safadi, vol. 24 pp. 202-203, and Ibn al-Imad, vol. 6 p. 484: Sivas among his lands", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab] }
   - { type: ruler_of, target: place/malatya, confidence: high, note: "al-Safadi, vol. 24 pp. 202-203, and Ibn al-Imad, vol. 6 p. 484: Malatya among his lands", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab] }
   - { type: child_of, target: person/masud-i-rumi, confidence: high, note: "al-Safadi, vol. 24 pp. 202-203: Qilij Arslan ibn Mas'ud ibn Qilij Arslan ibn Sulayman ibn Qutlumush, the same line as the card of Mas'ud I", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000] }
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab]
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab, source/tdv-kilicarslan-ii]
 external_ids:
   wikidata: Q58982
   viaf: "38399311"

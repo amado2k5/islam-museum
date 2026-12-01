@@ -10,8 +10,8 @@ names:
   - { kind: full, lang: ar, value: "آغا محمد خان بن محمد حسن خان القاجاري" }
 roles: [sultan]
 gender: male
-born: { edtf: "1742", hijri: "1155", calendar: julian, precision: year, status: tradition, derived: false, note: "Born 1155/1742, EI2.", sources: [source/encyclopaedia-of-islam-2] }
-died: { edtf: "1797", hijri: "1211~", calendar: julian, precision: year, status: tradition, derived: true, note: "Assassinated 1797, EI2; Hijri derived.", sources: [source/encyclopaedia-of-islam-2] }
+born: { edtf: "1742", hijri: "1155", calendar: julian, precision: year, status: tradition, derived: false, note: "Born 1155/1742, EI2. The TDV İslâm Ansiklopedisi article 'AĞA MUHAMMED ŞAH' by Faruk Sümer (https://islamansiklopedisi.org.tr/aga-muhammed-sah, read 1 December 2026) gives 15 Sha'ban 1154 (26 October 1741); the value here is kept and the article's reading is recorded beside it.", sources: [source/encyclopaedia-of-islam-2] }
+died: { edtf: "1797-06-17", hijri: "1211-12-21", calendar: gregorian, precision: day, status: tradition, derived: true, note: "Assassinated 1797, EI2; Hijri derived. Day from the TDV İslâm Ansiklopedisi article 'AĞA MUHAMMED ŞAH' by Faruk Sümer (https://islamansiklopedisi.org.tr/aga-muhammed-sah, read 1 December 2026): 21 Dhu al-Hijja 1211 (17 June 1797), when, having taken Shusha in Karabakh, he was killed by three men of his personal service; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date.", sources: [source/tdv-aga-muhammed-sah, source/encyclopaedia-of-islam-2] }
 summary:
   ar: "مؤسس الأسرة القاجارية في إيران، وُلد سنة 1155هـ/1742م، وأُخصي في صباه بأمر عادل شاه ابن أخي نادر شاه، وبعد مقتل أبيه سنة 1758 صار زعيم القاجاريين، ونقل عاصمته إلى طهران سنة 1785، ثم تُوّج شاهًا سنة 1796، واغتيل سنة 1797 {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}."
   en: "Founder of the Qajar dynasty of Persia, born 1155/1742. As a child he was castrated on the order of 'Adil Shah, Nadir Shah's nephew, and after his father's murder in 1758 he became chief of the Qajars. He made Tehran his capital in 1785, executed Luft 'Ali Khan in 1794, was crowned in 1796 and was assassinated in 1797 {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}."
@@ -23,7 +23,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
-sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-hasan-ibrahim, source/wikidata]
+sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-aga-muhammed-sah]
 external_ids:
   wikidata: Q324974
   viaf: "30469576"

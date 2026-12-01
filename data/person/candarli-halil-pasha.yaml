@@ -21,11 +21,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-died: { edtf: "1453", calendar: julian, precision: year, status: tradition, derived: true, note: "سنة قتله على البطاقة الأولية؛ تحتاج تحقيقاً على الصفحة", sources: [source/shadharat-dhahab] }
+died: { edtf: "1453", hijri: "0857", calendar: julian, precision: year, status: tradition, derived: true, note: "سنة قتله على البطاقة الأولية؛ تحتاج تحقيقاً على الصفحة. The TDV İslâm Ansiklopedisi article 'ÇANDARLI HALİL PAŞA' by M. Münir Aktepe (https://islamansiklopedisi.org.tr/candarli-halil-pasa, read 1 December 2026) prints 857 (1453) in its heading and says that, the day after the conquest of Istanbul, Mehmed II dismissed and arrested him on 30 May 1453, and that he was executed forty days later in the dungeon of Edirne or of Istanbul; his grave was later moved by his son Ibrahim Pasha to his tomb on Yeniçarşı street in Iznik.", sources: [source/tdv-candarli-halil-pasa, source/shadharat-dhahab] }
 relations:
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: participated_in, target: event/conquest-constantinople-857, role: "الوزير المعارض للاستمرار", sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/shadharat-dhahab, source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/shadharat-dhahab, source/dawlat-uthmaniyya-salabi, source/wikidata, source/tdv-candarli-halil-pasa]
 external_ids:
   wikidata: Q1572451
   viaf: "39297815"
