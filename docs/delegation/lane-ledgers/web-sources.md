@@ -325,3 +325,14 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-openiti-3 | al-safadi -> 0764Safadi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-wafi-bil-wafayat 0764Safadi.WafiBiWafayat
 2026-11-30 | web-openiti-3 | al-sakhawi -> 0902Sakhawi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-daw-al-lami 0902Sakhawi.DawLamic; work/fath-al-mughith 0902Sakhawi.FathMughith; work/al-jawahir-wa-al-durar 0902Sakhawi.JawahirWaDurar
 2026-11-30 | web-openiti-3 | al-sirafi -> 0368AbuSacidSirafi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sharh-kitab-sibawayh-al-sirafi 0368AbuSacidSirafi.SharhKitabSibawayhi
+2026-11-30 | web-openiti-4 | al-tabarani -> 0360Tabarani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-mujam-al-saghir 0360Tabarani.MucjamSaghir
+2026-11-30 | web-openiti-4 | al-wahidi -> 0468IbnAhmadWahidiNaysaburi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-4 | al-zamakhshari -> 0538JarAllahZamakhshari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/asas-al-balagha 0538JarAllahZamakhshari.AsasBalagha; work/al-mufassal-fi-sanat-al-irab 0538JarAllahZamakhshari.MufassalFiSuncatIcrab
+2026-11-30 | web-openiti-4 | ali-al-qari -> 1014MullaCaliQari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/jam-wasail-shamail 1014MullaCaliQari.JamcWasail; work/mirqat-al-mafatih 1014MullaCaliQari.MirqatMafatih
+2026-11-30 | web-openiti-4 | badr-al-din-al-damamini -> 0827BadrDinDamaminiMakhzumi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-uyun-al-ghamiza 0827BadrDinDamaminiMakhzumi.CuyunGhamiza
+2026-11-30 | web-openiti-4 | burhan-al-din-al-marghinani -> 0593BurhanDinFarghaniMarghinani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/bidayat-al-mubtadi 0593BurhanDinFarghaniMarghinani.Bidaya; work/al-hidayah-marghinani 0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya
+2026-11-30 | web-openiti-4 | ibn-abd-al-hakam -> 0257IbnCabdHakam (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/futuh-misr 0257IbnCabdHakam.FutuhMisr
+2026-11-30 | web-openiti-4 | ibn-abidin -> 1252IbnCabidinDimashqi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/radd-al-muhtar 1252IbnCabidinDimashqi.RaddMukhtar
+2026-11-30 | web-openiti-4 | ibn-al-athir-al-jazri -> 0606IbnAthirMajdDin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-4 | ibn-al-athir-izz-al-din -> 0630IbnAthirCizzDin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-kamil-fi-al-tarikh 0630IbnAthirCizzDin.Kamil
+2026-11-30 | web-openiti-4 | ibn-al-mulaqqin -> 0804IbnMulaqqin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-badr-al-munir 0804IbnMulaqqin.BadrMunir

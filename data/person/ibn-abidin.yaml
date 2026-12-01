@@ -31,7 +31,8 @@ relations:
   - { type: authored, target: work/nashr-al-urf, sources: [source/radd-al-muhtar-bulaq-v4] }
   - { type: authored, target: work/tanbih-al-ruqud, sources: [source/radd-al-muhtar-bulaq-v4] }
   - { type: member_of, target: group/hanafi-madhhab, sources: [source/radd-al-muhtar-scan-v3] }
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/radd-al-muhtar-scan-v3, source/radd-al-muhtar-bulaq-v4]
+external_ids: { openiti: "1252IbnCabidinDimashqi" }
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/radd-al-muhtar-scan-v3, source/radd-al-muhtar-bulaq-v4, source/openiti-corpus]
 status:
   review: published
   completeness: 3
