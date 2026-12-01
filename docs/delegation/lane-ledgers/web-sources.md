@@ -336,3 +336,14 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-openiti-4 | ibn-al-athir-al-jazri -> 0606IbnAthirMajdDin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
 2026-11-30 | web-openiti-4 | ibn-al-athir-izz-al-din -> 0630IbnAthirCizzDin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-kamil-fi-al-tarikh 0630IbnAthirCizzDin.Kamil
 2026-11-30 | web-openiti-4 | ibn-al-mulaqqin -> 0804IbnMulaqqin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-badr-al-munir 0804IbnMulaqqin.BadrMunir
+2026-11-30 | web-openiti-5 | ibn-al-nafis -> 0687IbnNafis (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sharh-tashrih-al-qanun 0687IbnNafis.SharhTashrihQanun
+2026-11-30 | web-openiti-5 | ibn-al-salah -> 0643IbnSalahShahrazuri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/adab-al-mufti-wal-mustafti 0643IbnSalahShahrazuri.AdabMuftiWaMustafti; work/siyanat-sahih-muslim 0643IbnSalahShahrazuri.SiyanatSahihMuslim; work/tabaqat-al-fuqaha-al-shafiiyya 0643IbnSalahShahrazuri.TabaqatFuqaha
+2026-11-30 | web-openiti-5 | ibn-al-tiqtaqa -> 0709IbnTiqtaqa (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-fakhri-adab-sultaniyya 0709IbnTiqtaqa.FakhriFiAdab
+2026-11-30 | web-openiti-5 | ibn-atiyah-al-andalusi -> 0541IbnCatiyyaAndalusi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/tafsir-ibn-atiyya 0541IbnCatiyyaAndalusi.MuharrarWajiz
+2026-11-30 | web-openiti-5 | ibn-batta-al-ukbari-ubayd-allah -> 0387IbnBattaCukbari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ibana-al-kubra-ibn-batta 0387IbnBattaCukbari.IbanaKubra
+2026-11-30 | web-openiti-5 | ibn-hajar-al-asqalani -> 0852IbnHajarCasqalani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-isaba-fi-tamyiz-al-sahaba 0852IbnHajarCasqalani.IsabaFiTamyiz; work/raf-al-isr-qudat-misr 0852IbnHajarCasqalani.RafcIsr
+2026-11-30 | web-openiti-5 | ibn-hazm -> 0456IbnHazm (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-ihkam-fi-usul-al-ahkam 0456IbnHazm.IhkamFiUsulAhkam; work/tawq-al-hamama 0456IbnHazm.TawqHamama
+2026-11-30 | web-openiti-5 | ibn-ishaq -> 0151IbnIshaq (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-5 | ibn-majah -> 0273IbnMaja (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sunan-ibn-majah 0273IbnMaja.Sunan
+2026-11-30 | web-openiti-5 | al-sakkaki -> 0626IbnMuhammadKhwarazmiSakkaki (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/miftah-al-ulum 0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum
+2026-11-30 | web-openiti-5 | ibn-aqil-baha-al-din -> 0769IbnCaqilBahaDinMisri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sharh-ibn-aqil 0769IbnCaqilBahaDinMisri.SharhCalaAlfiyya

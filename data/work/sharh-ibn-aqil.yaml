@@ -12,7 +12,8 @@ summary:
   id: "Kartu pendahuluan untuk komentar Ibn Aqil atas Alfiyyah karya Ibn Malik, komentar paling terkenal atas teks tata bahasa; sumber-sumbernya di halaman tersebut belum ditinjau."
 wings: []
 tags: [arabiyya-browser, arabiyya-books]
-sources: [source/al-aalam, source/wikipedia-sharh-ibn-aqil-ar, source/shamela-sharh-ibn-aqil]
+openiti_uri: "0769IbnCaqilBahaDinMisri.SharhCalaAlfiyya"
+sources: [source/al-aalam, source/wikipedia-sharh-ibn-aqil-ar, source/shamela-sharh-ibn-aqil, source/openiti-corpus]
 external_ids: { wikidata: "Q12218496" }
 relations:
   - { type: commentary_on, target: work/alfiyya-ibn-malik, note: "Named in the title of the work as listed in the research summary supplied to the museum.", sources: [source/wikipedia-sharh-ibn-aqil-ar] }
