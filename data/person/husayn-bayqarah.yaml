@@ -21,13 +21,13 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/mongol-post-mongol]
-born: { edtf: "1438", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Agrees with Wikidata Q537570 (P569, a statement without a reference), item revision 2564759382, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1506", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Confirmed on 13 November 2026 against Wikidata Q537570 (P570, a statement with a reference), item revision 2564759382.", sources: [source/wikidata] }
+born: { edtf: "1438", hijri: "0842", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Agrees with Wikidata Q537570 (P569, a statement without a reference), item revision 2564759382, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'HÜSEYİN BAYKARA' by Hamid Algar and Ali Alparslan (https://islamansiklopedisi.org.tr/huseyin-baykara, read 1 December 2026) gives Muharram 842 (June-July 1438), at Herat.", sources: [source/tdv-huseyin-baykara, source/wikidata] }
+died: { edtf: "1506", hijri: "0911", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Confirmed on 13 November 2026 against Wikidata Q537570 (P570, a statement with a reference), item revision 2564759382. The TDV İslâm Ansiklopedisi article 'HÜSEYİN BAYKARA' by Hamid Algar and Ali Alparslan (https://islamansiklopedisi.org.tr/huseyin-baykara, read 1 December 2026) gives 11 Dhu al-Hijja 911 (5 May 1506), at a place called Baba Ilahi on the road to Herat, while on campaign against Muhammad Shaybani Khan; his body was brought to Herat and buried in the tomb built earlier. The tabular conversion of that Hijri day gives 5 May 1506 (Julian). The year agrees; the day is not adopted because the Wikidata item (WDQS export of 1 December 2026) gives 4 May 1506.", sources: [source/tdv-huseyin-baykara, source/wikidata] }
 relations:
-  - { type: born_in, target: place/harat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/harat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-huseyin-baykara] }
   - { type: buried_in, target: place/mousallah-complex, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: buried_in, target: place/harat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/tarikh-islam-hasan-ibrahim, source/nomisma, source/wikidata, source/encyclopaedia-of-islam-2]
+  - { type: buried_in, target: place/harat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-huseyin-baykara] }
+sources: [source/tarikh-islam-hasan-ibrahim, source/nomisma, source/wikidata, source/encyclopaedia-of-islam-2, source/tdv-huseyin-baykara]
 external_ids:
   wikidata: Q537570
   nomisma: "sultan_husayn_mirza_in_khurasan"
