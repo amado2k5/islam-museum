@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q28714637
 provenance:
@@ -31,6 +31,7 @@ provenance:
 status:
   review: draft
   completeness: 1
+born: { edtf: "1040~", calendar: julian, precision: year, note: "From Wikidata Q28714637 (P569, a statement with a reference: P248=Q109453654, P854=https://referenceworks.brillonline.com/entries/christian-muslim-relations-i/abu-l-qasim-al-ansari-COM_25893), item revision 2563533360, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 died: { edtf: "1118", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Subki, Tabaqat al-Shafi'iyya al-Kubra; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q28714637 (P570, a statement with a reference), item revision 2563533360.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/medina, note: "Place association from the person's nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }

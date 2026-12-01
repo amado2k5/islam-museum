@@ -14,6 +14,7 @@ roles: [ruler]
 wings: [people]
 periods: [period/umayyad]
 regions: [andalus-europe]
+born: { edtf: "0685~", calendar: julian, precision: year, note: "From Wikidata Q307133 (P569, a statement with a reference: P248=Q2720582), item revision 2564390425, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 died: { edtf: "716", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Iftitah al-Andalus (Ibn al-Qutiyya: d. 97 AH) Confirmed on 13 November 2026 against Wikidata Q307133 (P570, a statement with a reference), item revision 2564390425.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/seville, note: "From text: أهل إشبيلية ثاروا على المسلمي", sources: [source/nafh-tib-maqqari, source/salabi-umayyad-state-2020], confidence: low }
@@ -24,5 +25,5 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-nafh-tib-batch-23
 external_ids: { wikidata: "Q307133" }
-sources: [source/nafh-tib-maqqari, source/salabi-umayyad-state-2020]
+sources: [source/nafh-tib-maqqari, source/salabi-umayyad-state-2020, source/wikidata]
 status: { review: draft, completeness: 2, generated_by: "en label draft (Claude Haiku 5.5, batch 1); Devin (SWE-2 High)" }

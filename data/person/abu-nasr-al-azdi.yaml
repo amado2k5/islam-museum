@@ -19,7 +19,9 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam]
+born: { edtf: "0917", hijri: "0305", calendar: gregorian, precision: year, note: "From Wikidata Q125099625 (P569, a statement with a reference: P248=Q113504685), item revision 2466203363, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+died: { edtf: "0967-10-15", hijri: "0356-11-03", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q125099625 (P570, a statement with a reference: P248=Q113504685), item revision 2466203363, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q125099625
 provenance:

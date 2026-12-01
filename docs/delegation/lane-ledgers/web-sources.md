@@ -396,3 +396,31 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-openiti-10 | nur-al-din-al-sabuni -> 0580NurDinSabuni (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
 2026-11-30 | web-openiti-10 | qazi-said-qumi -> 1107QadiSacidQummi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
 2026-11-30 | web-openiti-10 | siraj-al-din-al-urmawi -> 0682SirajDinUrmawi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-wikidata-dates-1 | abd-al-aziz-ibn-musa born 0685~ julian year <- Wikidata Q307133 P569 rev 2564390425 refs P248=Q2720582
+2026-11-30 | web-wikidata-dates-1 | abd-al-haqq-ii-marinid born 1419 julian year <- Wikidata Q307564 P569 rev 2553831453 refs P248=Q46002746, P248=Q106060198
+2026-11-30 | web-wikidata-dates-1 | abd-al-qadir-gadikzade died 1773 gregorian year <- Wikidata Q136192504 P570 rev 2462223877 refs P854=https://islamansiklopedisi.org.tr/gedikzade-abdulkadir
+2026-11-30 | web-wikidata-dates-1 | abd-al-qadir-gadikzade born 1727 gregorian year <- Wikidata Q136192504 P569 rev 2462223877 refs P854=https://islamansiklopedisi.org.tr/gedikzade-abdulkadir
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahim-al-burai born 1368 julian year <- Wikidata Q12184381 P569 rev 2533513986 refs P854=https://yemen-press.net/article7263.html
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahman-abu-muhammad-al-alawi died 1414 (0817 AH, refine-date qualifier) julian year <- Wikidata Q141270542 P570 rev 2559516110 refs P854=https://tarajm.com/people/98994
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahman-al-adhrai died 1465-04 julian month <- Wikidata Q124662407 P570 rev 2569737160 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahman-ibn-mahdi born 0752 gregorian year <- Wikidata Q12222770 P569 rev 2557430978 refs P248=Q4115217, P854=http://dx.doi.org/10.1163/1875-9831_isla_SIM_0067
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahman-ibn-muhammad-ibn-fahd-al-sadhan died 2022-06-16 (1443-11-17 AH, derived) gregorian day <- Wikidata Q141441230 P570 rev 2559519447 refs P854=https://www.alriyadh.com/1956791
+2026-11-30 | web-wikidata-dates-1 | abd-al-razzaq-al-sanani born 0744 (0126 AH, refine-date qualifier) julian year <- Wikidata Q8084038 P569 rev 2560188566 refs P248=Q188915, P854=http://uli.nli.org.il/F/?func=find-b&local_base=NLX10&find_code=UID&request=987007277426605171, P248=Q47757534, P248=Q18912790, P854=https://id.loc.gov/authorities/n88179879
+2026-11-30 | web-wikidata-dates-1 | abd-al-salam-al-laqani born 1563 julian year <- Wikidata Q60565006 P569 rev 2573167346 refs P248=Q105488572
+2026-11-30 | web-wikidata-dates-1 | abd-allah-ibn-al-mubarak born 0736 gregorian year <- Wikidata Q4666111 P569 rev 2554164752 refs P248=Q36578, P248=Q101207543
+2026-11-30 | web-wikidata-dates-1 | abu-al-baqa-al-kafawi born 1619 gregorian year <- Wikidata Q28713555 P569 rev 2572976295 refs P854=https://islamansiklopedisi.org.tr/ebul-beka-el-kefevi, P248=Q54919
+2026-11-30 | web-wikidata-dates-1 | abu-al-muzaffar-al-samani born 1035 julian year <- Wikidata Q12177831 P569 rev 2572143176 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-1 | abu-al-qasim-al-ansari born 1040~ julian year <- Wikidata Q28714637 P569 rev 2563533360 refs P248=Q109453654, P854=https://referenceworks.brillonline.com/entries/christian-muslim-relations-i/abu-l-qasim-al-ansari-COM_25893
+2026-11-30 | web-wikidata-dates-1 | abu-ali-al-farisi born 0901 gregorian year <- Wikidata Q12178297 P569 rev 2538634350 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-1 | abu-bakr-al-khallal born 0848 gregorian year <- Wikidata Q12177861 P569 rev 2564958018 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-1 | abu-firas-al-hamdani died 0968 (0357 AH, refine-date qualifier) gregorian year <- Wikidata Q481409 P570 rev 2576184577 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-1 | abu-hafs-umar-al-alawi died 1304-07-17 (0703-12-13 AH, derived) julian day <- Wikidata Q141260613 P570 rev 2539591419 refs P248=Q139900531
+2026-11-30 | web-wikidata-dates-1 | abu-hatim-muhammad-al-razi born 0811 gregorian year <- Wikidata Q4670207 P569 rev 2572621329 refs P248=Q60909659
+2026-11-30 | web-wikidata-dates-1 | abu-inan-faris born 1329 julian year <- Wikidata Q336990 P569 rev 2474729437 refs P248=Q46002746, P248=Q106060198, P248=Q3294867, P248=Q36578
+2026-11-30 | web-wikidata-dates-1 | abu-ishaq-al-qurtubi died 0863 (0249 AH, refine-date qualifier) julian year <- Wikidata Q130397392 P570 rev 2512944138 refs P248=Q122197128
+2026-11-30 | web-wikidata-dates-1 | abu-jafar-al-khazin died 0971~ julian year <- Wikidata Q2991000 P570 rev 2566775874 refs P248=Q547473, P248=Q28970153
+2026-11-30 | web-wikidata-dates-1 | abu-jafar-al-khazin born 0900~ julian year <- Wikidata Q2991000 P569 rev 2566775874 refs P248=Q547473
+2026-11-30 | web-wikidata-dates-1 | abu-l-faraj-al-isfahani born 0897 (0284 AH, refine-date qualifier) julian year <- Wikidata Q335599 P569 rev 2564816564 refs P248=Q113504685, P248=Q4239850, P248=Q28960636, P248=Q26236389, P248=Q84635000
+2026-11-30 | web-wikidata-dates-1 | abu-nasr-al-azdi died 0967-10-15 (0356-11-03 AH, derived) gregorian day <- Wikidata Q125099625 P570 rev 2466203363 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-1 | abu-nasr-al-azdi born 0917 (0305 AH, refine-date qualifier) gregorian year <- Wikidata Q125099625 P569 rev 2466203363 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-1 | abu-shuja-al-isfahani born 1042 gregorian year <- Wikidata Q3603851 P569 rev 2571735606 refs P248=Q54919
