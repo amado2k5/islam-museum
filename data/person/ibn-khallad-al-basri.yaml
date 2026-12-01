@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
+died: { edtf: "0933~", calendar: julian, precision: year, note: "From Wikidata Q111630441 (P570, a statement with a reference: P854=https://www.google.fr/books/edition/Histoire_de_la_philosophie_en_Islam/I0ANAAAAIAAJ?hl=fr&gbpv=1&dq=badawi+histoire+de+la+philosophie+en+islam&printsec=frontcover), item revision 2462202869, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q111630441
 provenance:

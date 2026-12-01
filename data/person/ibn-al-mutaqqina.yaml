@@ -25,6 +25,8 @@ occupations:
     status: historical
     note: "merge-map link from role 'jurist', Job Browser linking wave 44"
     sources: [source/al-aalam, source/wikidata]
+born: { edtf: "1104", calendar: gregorian, precision: year, note: "From Wikidata Q16126369 (P569, a statement with a reference: P248=Q54919, P248=Q101207543), item revision 2566473683, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1181", calendar: gregorian, precision: year, note: "From Wikidata Q16126369 (P570, a statement with a reference: P248=Q54919, P248=Q101207543), item revision 2566473683, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata]
