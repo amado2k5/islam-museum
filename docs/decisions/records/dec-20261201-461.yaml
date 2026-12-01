@@ -1,0 +1,40 @@
+id: dec-20261201-461
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 2cf505d7d6fa
+lane: "assabile"
+class: "content"
+modality: "repo"
+domain: "process"
+mode: "conservative"
+question: "Lane assabile, Wagdy Ghoneim el-souloukeyat episode 6: before the verse on men's guardianship over women the machine transcript has him name a different sura from the one the verse belongs to, a name that sounds close to the right one, so it may be a transcription slip rather than his own words. Should the prose link the verse by its correct reference without stating the sura name heard in the transcript, and record the reading in the lane ledger for a listening check?"
+options:
+  - "link the verse correctly, do not state the uncertain sura name, record it in the ledger"
+  - "state the sura name as the lecturer's own attribution"
+evidence:
+  - "el-souloukeyat ep06 00:18:30 (the transcript names a sura whose name differs from the right one by a few sounds, then gives the wording of 4:34)"
+  - "Precedent in this series: dec-20261201-455 (two uncertain attributions in garbled windows not stated, listed for a listening check)"
+  - "Reversible: the attribution can be added after a human listens to the window"
+status: decided
+step: rule
+decision: "an unrecognised wing defaults to Ideas; an entity belonging to several wings shows every wing — never force one"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-wing-default): Method page doctrine (site commit 6 Nov 2026)."
+rule: "Method page doctrine (site commit 6 Nov 2026)"
+rule_id: "rule-wing-default"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-wing-default
+chain:
+  depth: 0
+  root_id: "rule:rule-wing-default"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "dd20e485b2325a88"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-wing-default"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
