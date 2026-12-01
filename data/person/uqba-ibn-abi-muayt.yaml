@@ -5,7 +5,7 @@ names:
   - { kind: full, lang: ar, value: "عقبة بن أبي معيط بن عمرو بن أمية" }
 gender: male
 born: { edtf: "0570~", calendar: julian, precision: decade, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0624-03", calendar: julian, precision: month, status: historical, note: "Taken captive at Badr and executed on the return march, March 624 CE.", sources: [source/ibn-ishaq-guillaume, source/watt-1953-mecca] }
+died: { edtf: "0624-03", calendar: julian, precision: month, status: historical, note: "Taken captive at Badr and executed on the return march, March 624 CE. The TDV İslâm Ansiklopedisi article 'UKBE b. EBÛ MUAYT' by İsmail Yiğit (https://islamansiklopedisi.org.tr/ukbe-b-ebu-muayt, read 1 December 2026) prints 2/624 and gives his capture at Badr by Abdullah b. Salama and his execution as a prisoner at Irq al-Zubya or al-Safra', by Asim b. Thabit or Ali; it does not place his death at Badr itself.", sources: [source/tdv-ukbe-b-ebu-muayt, source/ibn-ishaq-guillaume, source/watt-1953-mecca] }
 roles: []
 traditions: []
 summary:
@@ -34,7 +34,7 @@ relations:
   - { type: participated_in, target: event/battle-of-badr, role: meccan-side, sources: [source/ibn-ishaq-guillaume] }
 external_ids:
   wikidata: Q4120630
-sources: [source/ibn-ishaq-guillaume, source/watt-1953-mecca, source/ibn-sad-tabaqat-bewley, source/sahih-al-bukhari]
+sources: [source/ibn-ishaq-guillaume, source/watt-1953-mecca, source/ibn-sad-tabaqat-bewley, source/sahih-al-bukhari, source/tdv-ukbe-b-ebu-muayt]
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 
 education:
