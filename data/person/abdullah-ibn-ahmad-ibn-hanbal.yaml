@@ -24,9 +24,23 @@ wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
 born:
-  { edtf: "0828~", hijri: "0213", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة 213هـ؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.41}", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
+  edtf: "0828~"
+  hijri: "0213"
+  calendar: julian
+  precision: year
+  status: tradition
+  derived: true
+  note: "ولد سنة 213هـ؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.41}. The TDV İslâm Ansiklopedisi article 'ABDULLAH b. AHMED b. HANBEL' by Salahattin Polat (https://islamansiklopedisi.org.tr/abdullah-b-ahmed-b-hanbel, read 1 December 2026) gives 213 (828), at Baghdad."
+  sources: [source/tdv-abdullah-b-ahmed-b-hanbel, source/fadail-sahaba-ahmad-wasi-allah-1999]
 died:
-  { edtf: "0903~", hijri: "0290", calendar: julian, precision: year, status: tradition, derived: true, note: "مات سنة 290هـ عن الخلال؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.42}", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
+  edtf: "0903~"
+  hijri: "0290"
+  calendar: julian
+  precision: year
+  status: tradition
+  derived: true
+  note: "مات سنة 290هـ عن الخلال؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.42}. The TDV İslâm Ansiklopedisi article 'ABDULLAH b. AHMED b. HANBEL' by Salahattin Polat (https://islamansiklopedisi.org.tr/abdullah-b-ahmed-b-hanbel, read 1 December 2026) prints 290 (903) in its heading and says he died at Baghdad aged seventy-seven, like his father, with burial by his will in the Bab al-Tin cemetery."
+  sources: [source/tdv-abdullah-b-ahmed-b-hanbel, source/fadail-sahaba-ahmad-wasi-allah-1999]
 faith:
   - { value: sunni-hanbali, basis: documented, note: "ابن الإمام أحمد وراوي كتبه؛ مترجم في طبقات الحنابلة.", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
 relations:
@@ -36,7 +50,9 @@ relations:
   - { type: sibling_of, target: person/salih-ibn-ahmad-ibn-hanbal, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
   - { type: lived_in, target: place/baghdad, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
   - {type: authored, target: work/al-sunnah-ibn-hanbal, sources: [source/sunna-abdullah-ahmad-hamdan-1441], note: 'Stated in the summary of work/al-sunnah-ibn-hanbal: "by Abu Abd al-Rahman Abd Allah, son of Imam Ahmad ibn Hanbal"'}
-sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/al-aalam, source/wikidata, source/openiti-corpus]
+  - { type: born_in, target: place/baghdad, sources: [source/tdv-abdullah-b-ahmed-b-hanbel] }
+  - { type: died_in, target: place/baghdad, sources: [source/tdv-abdullah-b-ahmed-b-hanbel] }
+sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/al-aalam, source/wikidata, source/openiti-corpus, source/tdv-abdullah-b-ahmed-b-hanbel]
 external_ids:
   wikidata: Q12223448
   viaf: "2857339"
