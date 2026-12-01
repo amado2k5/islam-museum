@@ -925,9 +925,9 @@ books:
     physical: {pages: 150}
     ocr: {state: complete, failed_pages: 150, unzipped_location: ocr/al-azhar-magmaa/أحسن الكلام فيما يتعلق بالسنة والبدعة.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-150]}
+    ingestion: {state: ingested, graph_ids: [work/ahsan-al-kalam-fima-yataallaq-bil-sunna-wal-bida, source/ahsan-al-kalam-azhar-2025]}
+    completion: ingested
     unverified:
     - author
     - edition
