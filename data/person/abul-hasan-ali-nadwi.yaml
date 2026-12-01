@@ -17,24 +17,28 @@ summary:
 roles: [scholar, writer]
 wings: [people]
 born:
-  edtf: "1914"
+  edtf: "1914-11-24"
+  hijri: "1333-01-06"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-abul-hasan-ali-nadwi]
+  note: "Day from the TDV İslâm Ansiklopedisi article 'NEDVÎ, Ebü’l-Hasan' by Abdulhamit Birışık (https://islamansiklopedisi.org.tr/nedvi-ebul-hasan, read 1 December 2026); the year agrees with the earlier source. The Hijri date is the one the article gives."
+  sources: [source/tdv-nedvi-ebul-hasan, source/wikipedia-abul-hasan-ali-nadwi]
 died:
-  edtf: "1999"
+  edtf: "1999-12-31"
+  hijri: "1420-09-23"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-abul-hasan-ali-nadwi]
+  note: "Day from the TDV İslâm Ansiklopedisi article 'NEDVÎ, Ebü’l-Hasan' by Abdulhamit Birışık (https://islamansiklopedisi.org.tr/nedvi-ebul-hasan, read 1 December 2026); the year agrees with the earlier source. The Hijri date is the one the article gives."
+  sources: [source/tdv-nedvi-ebul-hasan, source/wikipedia-abul-hasan-ali-nadwi]
 relations: []
 faith:
   - value: unknown
     basis: unknown
     note: "Documented as a Sunni scholar by role and oeuvre. This attestation is preserved here, but under the two-independent-sources rule for modern figures a single source does not settle a school or order, so the value is recorded as unknown."
     sources: [source/wikipedia-abul-hasan-ali-nadwi]
-sources: [source/wikipedia-abul-hasan-ali-nadwi]
+sources: [source/wikipedia-abul-hasan-ali-nadwi, source/tdv-nedvi-ebul-hasan]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
