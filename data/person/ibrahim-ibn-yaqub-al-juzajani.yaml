@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia, levant-iraq]
 periods: [period/abbasid-fragmentation]
-died: { edtf: "873", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal / al-Mizzi Confirmed on 13 November 2026 against Wikidata Q5984794 (P570, a statement with a reference), item revision 2561842781.", sources: [source/wikidata] }
+died: { edtf: "873", hijri: "0259", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal / al-Mizzi Confirmed on 13 November 2026 against Wikidata Q5984794 (P570, a statement with a reference), item revision 2561842781. The TDV İslâm Ansiklopedisi article 'CÛZCÂNÎ, Ebû İshak' by İsmail Lütfi Çakan (https://islamansiklopedisi.org.tr/cuzcani-ebu-ishak, read 1 December 2026) gives the beginning of Dhu al-Qa'da 259 (September 873), at Damascus.", sources: [source/tdv-cuzcani-ebu-ishak, source/wikidata] }
 occupations:
   - job: job/muhaddith
     kind: primary
@@ -27,9 +27,10 @@ occupations:
     note: "merge-map link from role 'muhaddith', Job Browser linking wave 33"
     sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 relations:
-  - { type: born_in, target: place/guzgan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+  - { type: born_in, target: place/guzgan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-cuzcani-ebu-ishak] }
+  - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-cuzcani-ebu-ishak] }
+  - { type: lived_in, target: place/damascus, sources: [source/tdv-cuzcani-ebu-ishak] }
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-cuzcani-ebu-ishak]
 external_ids:
   wikidata: Q5984794
   viaf: "51527411"
