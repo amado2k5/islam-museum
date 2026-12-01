@@ -1,5 +1,5 @@
 // From the rules' state to what each plot should look like. This is the only place the view reads the rules.
-import { BATH_REACH, PLOTS, distance, has, seasonOfYear, servedByWater, wateredPlots, xyOf, type BuildingType, type State } from "../rules";
+import { BATH_REACH, PLOTS, distance, has, isUpgraded, seasonOfYear, servedByWater, wateredPlots, xyOf, type BuildingType, type State } from "../rules";
 import type { PlotLook } from "./board";
 import { canalMasks } from "./layout";
 
@@ -36,6 +36,7 @@ export function looksOf(s: State): { looks: PlotLook[]; walkers: number[] } {
       rotation: has(s, "crop-rotation"),
       wheel: p === wheelPlot,
       endowed: s.endowed.includes(p),
+      upgraded: isUpgraded(s, p),
     });
     walkers.push(type === null || s.households === 0 ? 0 : type === "house" ? Math.max(1, Math.min(12, Math.round(perHouse / 3))) : FIGURES[type]);
   }
