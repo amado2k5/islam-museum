@@ -2,38 +2,30 @@ id: dec-20261201-327
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: 6e859fa9bd41
-lane: "microsd-books"
-class: "inclusion"
+question_hash: ecfe344f0dea
+lane: "assabile"
+class: "content"
 modality: "repo"
-domain: "safety"
-mode: "conservative"
-question: "Should a new person record be created for Muhammad Awwad al-Sandabasti, the author of Hayat al-Islam, whose only known facts come from the 2025 edition (name on the title page p. 1 and cataloguing data p. 2; his note that he wrote part of the book in the Prophet's Rawda in 1321 AH, p. 63), with faith left unknown because no two independent sources attest it, and no birth or death date?"
+domain: "process"
+mode: "autonomous"
+question: "Lane assabile, series wagdy-ghoneim/el-futuhat-el-islameya ep09-ep10: the lecturer digresses into present-day matters: a comparison of the jizya with present-day European income tax and a polemic against the modern idea of citizenship (ep09 00:13:00-00:14:00), a prayer about present-day fighting (ep09 00:21:30), and remarks on the 1990s war crimes in Bosnia (ep10 00:10:00). Should these windows be left out of the prose and recorded as exclusions for the founder, as in the earlier packets of this series?"
 options:
-  - "create the person record with only the edition's facts, faith unknown"
-  - "do not create a person record; name the author only in the work's prose"
+  - "leave out and record as exclusions"
+  - "summarise them neutrally"
 evidence:
-  - "source/hayat-al-islam-azhar-2025 pp. 1, 2, 63"
-  - "AGENTS.md (a person's faith is recorded only with its basis, never inferred)"
+  - "docs/agents/content-safety.md"
+  - "docs/agents/audio-video-harvest.md §2 (modern political digressions excluded)"
+  - "precedent: assabile-wagdy-ghoneim-futuhat-1 manifest (modern digressions excluded and recorded)"
 status: decided
-step: rule
-decision: "a person's faith is recorded only with its cited basis, never inferred; absent a basis, omit the field or mark it unknown — contested cases use labelled perspectives, Sunni first"
-confidence: 0.85
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
 reversible: true
-rationale: "Answered by a standing repository rule (rule-faith-basis): AGENTS.md + docs/scope.md."
-rule: "AGENTS.md + docs/scope.md"
-rule_id: "rule-faith-basis"
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-derived_from:
-  - rule:rule-faith-basis
-chain:
-  depth: 0
-  root_id: "rule:rule-faith-basis"
-  root_kind: "rule"
-  root_expires_at: null
-  derived_rule_hash: "adaa81aaea8303a4"
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-faith-basis"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.868,"top_precedent_id":"ruling-docs-delegation-education-progress-md-2","top_precedent_status":"founder-ruled","founder_resolution":null,"founder_override":false,"calibration_weight":1}
