@@ -19,8 +19,8 @@ roles: [ruler, military-leader]
 wings: [people]
 periods: [period/colonial-era]
 regions: [anatolia-balkans]
-died: { hijri: "1237", edtf: "1822~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة ١٢٣٧هـ/١٨٢١–١٨٢٢م ودُفن في سليوري قاپي {cite:sicill-i-osmani vol. 1}", sources: [source/sicill-i-osmani] }
-sources: [source/sicill-i-osmani, source/wikidata]
+died: { hijri: "1237", edtf: "1822~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة ١٢٣٧هـ/١٨٢١–١٨٢٢م ودُفن في سليوري قاپي {cite:sicill-i-osmani vol. 1}. The TDV İslâm Ansiklopedisi article 'TEPEDELENLİ ALİ PAŞA' by Kemal Beydilli (https://islamansiklopedisi.org.tr/tepedelenli-ali-pasa, read 1 December 2026) gives 14 February 1822, killed resisting with arms when men entered his room at the Pandeleimon monastery on the lake of Ioannina; his head was brought to Istanbul on 24 February and buried outside Silivrikapi, and his headless body was buried at Ioannina in the precinct of the Fethiye mosque beside his wife Emine. The year agrees; the day is not adopted because the Wikidata item (WDQS export of 1 December 2026) gives 5 February 1822.", sources: [source/tdv-tepedelenli-ali-pasa, source/sicill-i-osmani] }
+sources: [source/sicill-i-osmani, source/wikidata, source/tdv-tepedelenli-ali-pasa]
 external_ids:
   wikidata: Q297285
   viaf: "54956638"
@@ -36,3 +36,4 @@ status:
   generated_by: "Devin (SWE-2 Medium)"
 relations:
   - { type: lived_in, target: place/france, note: "From text: French (nationality adjective); broad association, flagged for review.", sources: [source/sicill-i-osmani], confidence: low }
+  - { type: lived_in, target: place/ioannina, sources: [source/tdv-tepedelenli-ali-pasa] }

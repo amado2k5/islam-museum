@@ -1,0 +1,43 @@
+id: dec-20261201-447
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 95bda31b6f83
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "autonomous"
+question: "Should the 2025 al-Azhar Islamic Research Academy edition of Muhammad Zaki Ibrahim's Ahl al-Qibla Kulluhum Muwahhidun (Ihya' al-Turath 7/12, second edition, 144 pp., foreword by Muhammad Abd al-Dayim al-Jundi), read in full from a fresh Apple Vision OCR of the microSD PDF with the cataloguing card checked on the page image, be admitted as a new source record and cited for a new work page for this book?"
+options:
+  - "admit the edition as a new source record at the lower tier until a second reader, and cite it for a new work page"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-006"
+  - "title page p. 1: al-Azhar, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath (7/12), year 7 book 12, 1447 AH / 2025; author 'فضيلة الشيخ محمد زكي إبراهيم، رائد العشيرة المحمدية'"
+  - "card p. 2 (page image): second edition 1447 AH = 2025, 17.5 x 25 cm, 144 pp., deposit 2024/29907, ISBN 978-977-205-673-6 (check digit valid)"
+  - "p. 7: the book is the paper the author gave to al-Azhar's World Conference for Islamic Da'wa, 24 Rajab 1408 AH = 13 March 1988"
+  - "no work or source record for this title on origin/main (searched by Arabic title)"
+  - "precedents: dec-20261201-436 (azhar-025), dec-20261201-440 (azhar-003), same series"
+status: decided
+step: rule
+decision: "every feature is graph + API + search: records stay in the one graph, the class is exported in the static API, pages are search-indexed, and the feature is registered in docs/site/browsers.md, the plan index, the roadmap, docs/agents/lanes.md and docs/status.md — label anything submission-impacting"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-feature-graph-api-search): AGENTS.md (every feature is graph, API and search) + docs/ai-change-gates.md §3."
+rule: "AGENTS.md (every feature is graph, API and search) + docs/ai-change-gates.md §3"
+rule_id: "rule-feature-graph-api-search"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-feature-graph-api-search
+chain:
+  depth: 0
+  root_id: "rule:rule-feature-graph-api-search"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "af27b5d5f4b70b48"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-feature-graph-api-search"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

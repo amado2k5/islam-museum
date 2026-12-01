@@ -1,0 +1,40 @@
+id: dec-20261201-449
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: e010e8583a90
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "The book is a paper written for a conference held in March 1988; the edition prints both calendars for that conference (24 Rajab 1408 AH = 13 March 1988) and the author says he wrote it for the conference to be held in early March 1988. Should the work page record its composition as the year 1988 with the Hijri year 1408, both as printed, at year precision?"
+options:
+  - "record composition as 1988 / 1408 AH at year precision, both printed in the edition, nothing converted"
+  - "record no composition date and give the conference date in prose only"
+evidence:
+  - "p. 7 (foreword): 'المؤتمر العالمي للدعوة الإسلامية المنعقد بمجمع البحوث الإسلامية بالأزهر الشريف في 24 رجب 1408 هـ = 13 مارس 1988م ... بحث عنوانه أهل القبلة كلهم موحدون، وهو الكتاب الذي بين أيدينا'"
+  - "p. 45 (author's introduction): al-Azhar asked him for a paper for the conference 'في أوائل شهر مارس 1988م'"
+  - "p. 116-117: the author refers to Jad al-Haqq's call 'منذ عامين' and an editors' note says 'وقت كتابة الإمام الرائد لهذا البحث'"
+status: decided
+step: rule
+decision: "never invent a date: EDTF + Hijri string + calendar + precision; conversions marked derived; one source is enough, a doubt is flagged honestly"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-dates): AGENTS.md (dates rule)."
+rule: "AGENTS.md (dates rule)"
+rule_id: "rule-dates"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-dates
+chain:
+  depth: 0
+  root_id: "rule:rule-dates"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e975bc0f8e7c7148"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-dates"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

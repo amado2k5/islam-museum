@@ -1,0 +1,35 @@
+id: dec-20261201-448
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 6e8ffbe946e8
+lane: "microsd-books"
+class: "identity"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "Should a new person record be created for the author Muhammad Zaki Ibrahim (also printed as Muhammad Zaki al-Din Ibrahim), founder and leader of the Sufi association al-Ashira al-Muhammadiyya in Cairo, with his birth and death dates as the edition's biography prints them, and with his faith, legal school and Sufi path left unset because only this one edition states them?"
+options:
+  - "create the person record at the lower tier with birth and death as printed (birth marked disputed), faith, school and path left unset and given only in prose with the citation"
+  - "create the person record with school and path set from the edition alone"
+  - "do not create a person record; name the author in prose only"
+evidence:
+  - "no person record for this name on origin/main (searched 'محمد زكي إبراهيم', 'زكي الدين إبراهيم', 'العشيرة المحمدية', 'zaki-ibrahim')"
+  - "p. 11: biography says sources differ on his birth year and the most likely is 22/8/1906, corresponding to 3 Rajab 1324"
+  - "p. 42: died at three in the morning, Wednesday 16 Jumada al-Akhira 1419 AH, corresponding to 7 October 1998"
+  - "p. 19: Hanafi in fiqh; p. 36: took the Shadhili path from his father; p. 33: founded al-Ashira al-Muhammadiyya officially"
+  - "p. 11 n.: biography sources cited by the editors include Usama al-Azhari's Jamharat A'lam al-Azhar (2019); person/usama-al-azhari exists on main"
+  - "precedent dec-20261201-437 (author record at the lower tier, faith unset)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.85,"top_precedent_id":"dec-20261108-157","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
