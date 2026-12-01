@@ -803,3 +803,9 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-14 | yahya-ibn-al-husayn-ibn-al-qasim born 1626 (1035 AH, refine-date qualifier) gregorian year <- Wikidata Q141150165 P569 rev 2563907739 refs P854=https://www.ibnalarabi.com/tarajim/tarjamat.php?id=7417
 2026-11-30 | web-wikidata-dates-14 | yakubzade-mehmed-efendi died 1666-11-15 (1077-05-17 AH, derived) gregorian day <- Wikidata Q136093621 P570 rev 2462225137 refs P854=https://islamansiklopedisi.org.tr/mehmed-efendi-yakubzade
 2026-11-30 | web-wikidata-dates-14 | yaqub-al-mansur-al-muwahhidi born 1160 julian year <- Wikidata Q455739 P569 rev 2532504918 refs P248=Q50358336, P248=Q41705771
+2026-11-30 | web-wikidata-dates-15 | yesari-mehmed-esad born 1735~ gregorian year <- Wikidata Q6809541 P569 rev 2520991609 refs P854=https://islamansiklopedisi.org.tr/yesari-mehmed-esad
+2026-11-30 | web-wikidata-dates-15 | yusuf-al-shirbini born 1591 gregorian year <- Wikidata Q22933452 P569 rev 2574193957 refs P248=Q47757534
+2026-11-30 | web-wikidata-dates-15 | yusuf-dede-efendi born 1605 gregorian year <- Wikidata Q136093627 P569 rev 2462225139 refs P854=https://islamansiklopedisi.org.tr/yusuf-dede-efendi
+2026-11-30 | web-wikidata-dates-15 | yusuf-kamil-pasha born 1808 gregorian year <- Wikidata Q8061969 P569 rev 2567230377 refs P248=Q3294867
+2026-11-30 | web-wikidata-dates-15 | zaynab-bint-khuzayma born 0595 julian year <- Wikidata Q144394 P569 rev 2569963057 refs P248=Q1074931
+2026-11-30 | web-wikidata-dates-15 | zaynab-bint-radi-al-din-al-amiri born 1504 gregorian year <- Wikidata Q134081006 P569 rev 2357648350 refs P248=Q115886021
