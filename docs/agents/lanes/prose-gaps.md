@@ -75,6 +75,29 @@ All three agents work through subagents, each on the cheapest model that does it
 
 A tier one step lower is kept when its packets pass the checks and the judge deletes no more sentences. At most one live subagent per sub-lane. A subagent is retired at about two hours or when its context is heavy, and a fresh one starts from the resume point in the agent's progress file.
 
+## Lessons from the pilot (1 December 2026): rules for all three agents
+
+The first three Claude packets (54 records) were each checked by a separate verifier against the source texts. What they found is now binding on every agent:
+
+1. **The dossier comes from the source, before any prose, with verbatim quotes.** A dossier made from the draft proves nothing: packet 1's verifier rebuilt it and still made about 60 corrections in 21 records.
+2. **One entry is one subject.** Never take a fact, a date or a footnote from the neighbouring entry of a dictionary or encyclopedia. Abu al-Zinad was given his son's death date and books that way. Ibn Tufayl was given a footnote of the previous entry, and in the OpenITI al-A'lam text footnotes follow their entry.
+3. **Keep the source's hedges.** قيل، يقال، زعم، والله أعلم and alternative dates stay as hedges, attributed: "it is said", "some say". Turning them into flat statements was the most frequent error, in 6 of 19 records.
+4. **Printed pages only.**
+   - The EI2 OCR `[pNNN]` markers are scan pages, and the offset to the printed page changes from article to article even within one volume. Read the printed number or running head near the passage every time. An article with no printed number is cited by entry (s.v.).
+   - An OpenITI `PageVnnPnnn` marker ends its page: a passage is on the page of the next marker after it.
+   - A sentence that runs past a page cites the range.
+   - Every `{cite:}` carries a page or an entry.
+5. **No filler.** No sentence about the museum, its card, its data or what a source does not say. Every sentence states a sourced fact.
+6. **Name partisan sources.** A Zaydi biography or any sectarian source is named as such wherever the prose reports its view or praise.
+7. **Source and record disagree.** When the source's date differs from the record's data, write the source's figure, attributed. Log the difference in the manifest and leave the data unchanged.
+8. **Blocked-name false positive.** The Yemeni tribe "Banu Hamas" trips the blocked-organisation scan: write "a local tribe", never the string.
+9. **Dynasties and polities: EI2 first.** The Encyclopaedia of Islam has an article for most of them, even where the triage hint says to try TDV or to research.
+
+The measured pace, per packet of about 15–25 records:
+- drafting 13–17 minutes (Sonnet);
+- verifying 5–40 minutes (Sonnet), less when the dossier carries quotes;
+- translating about 15 minutes (Haiku).
+
 ## The per-record route
 
 1. **Triage.** The script, run by each agent in its own worktree and into its own folder, gives each record a route:
