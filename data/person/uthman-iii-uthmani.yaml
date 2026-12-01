@@ -21,8 +21,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-born: { edtf: "1699", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; EI2 Agrees with Wikidata Q199825 (P569, a statement without a reference), item revision 2567599081, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1757", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; EI2 Agrees with Wikidata Q199825 (P570, a statement without a reference), item revision 2567599081, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1699-01-03", hijri: "1110-07-01", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; EI2 Agrees with Wikidata Q199825 (P569, a statement without a reference), item revision 2567599081, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'OSMAN III' by Fikret Sarıcaoğlu (https://islamansiklopedisi.org.tr/osman-iii, read 1 December 2026): 1 Rajab 1110 (3 January 1699), in the palace at Edirne; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date.", sources: [source/tdv-osman-iii, source/wikidata] }
+died: { edtf: "1757-10-30", hijri: "1171-02-16", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; EI2 Agrees with Wikidata Q199825 (P570, a statement without a reference), item revision 2567599081, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'OSMAN III' by Fikret Sarıcaoğlu (https://islamansiklopedisi.org.tr/osman-iii, read 1 December 2026): 16 Safar 1171 (30 October 1757), with burial in the tomb of Turhan Valide Sultan at the Yeni Cami rather than in his own tomb at the Nuruosmaniye; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date.", sources: [source/tdv-osman-iii, source/wikidata] }
 occupations:
   - job: job/sultan
     kind: primary
@@ -37,10 +37,10 @@ occupations:
 relations:
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/mahmud-i-uthmani, sources: [source/sicill-i-osmani] }
-  - { type: born_in, target: place/edirne, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q43387)" }
+  - { type: born_in, target: place/edirne, sources: [source/wikidata, source/tdv-osman-iii], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q43387)" }
   - { type: buried_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q406)" }
-  - { type: buried_in, target: building/new-mosque-istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q911720)" }
-sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
+  - { type: buried_in, target: building/new-mosque-istanbul, sources: [source/wikidata, source/tdv-osman-iii], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q911720)" }
+sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata, source/tdv-osman-iii]
 external_ids:
   wikidata: Q199825
   nomisma: "osman_iii"
