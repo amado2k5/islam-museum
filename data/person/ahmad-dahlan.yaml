@@ -35,8 +35,8 @@ born:
   precision: day
   status: historical
   derived: true
-  note: "Gregorian date from English and Arabic Wikipedia and Wikidata; the Hijri year is converter-derived."
-  sources: [source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar, source/wikidata-ahmad-dahlan]
+  note: "Gregorian date from English and Arabic Wikipedia and Wikidata; the Hijri year is converter-derived. The TDV İslâm Ansiklopedisi article 'DAHLÂN, Kiai Hacı Ahmed' by H. M. Bukhari Lubis (https://islamansiklopedisi.org.tr/dahlan-kiai-haci-ahmed, read 1 December 2026) gives 1868 in its heading and places his birth at Yogyakarta in Central Java, in a devout family."
+  sources: [source/tdv-dahlan-kiai-haci-ahmed, source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar, source/wikidata-ahmad-dahlan]
 died:
   edtf: "1923-02-23"
   hijri: "1341"
@@ -44,17 +44,18 @@ died:
   precision: day
   status: historical
   derived: true
-  note: "Gregorian date from English and Arabic Wikipedia and Wikidata; the Hijri year is converter-derived. The earlier skeleton record carried only the year 1923 from the book source, which is kept in the sources list."
-  sources: [source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar, source/wikidata-ahmad-dahlan]
+  note: "Gregorian date from English and Arabic Wikipedia and Wikidata; the Hijri year is converter-derived. The earlier skeleton record carried only the year 1923 from the book source, which is kept in the sources list. The TDV İslâm Ansiklopedisi article 'DAHLÂN, Kiai Hacı Ahmed' by H. M. Bukhari Lubis (https://islamansiklopedisi.org.tr/dahlan-kiai-haci-ahmed, read 1 December 2026) gives the same day, 23 February 1923."
+  sources: [source/tdv-dahlan-kiai-haci-ahmed, source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar, source/wikidata-ahmad-dahlan]
 relations:
   - { type: lived_in, target: place/mecca, note: "From text: studied in Mecca", sources: [source/tarikh-islam-hasan-ibrahim, source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar, source/wikidata-ahmad-dahlan] }
   - { type: lived_in, target: place/mecca, sources: [source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar] }
+  - { type: born_in, target: place/yogyakarta, sources: [source/tdv-dahlan-kiai-haci-ahmed] }
 faith:
   - value: unknown
     basis: unknown
     note: "Neither the English nor the Arabic article names a school for him; the Arabic article notes he studied in Mecca with a teacher of the Shafi'i school, which is his teacher's affiliation, not his. Wikidata gives only Islam. Not recorded as sunni until a second source confirms it."
     sources: [source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar, source/wikidata-ahmad-dahlan]
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar, source/wikidata-ahmad-dahlan, source/wikidata, source/oxford-dictionary-of-islam]
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikipedia-ahmad-dahlan-en, source/wikipedia-ahmad-dahlan-ar, source/wikidata-ahmad-dahlan, source/wikidata, source/oxford-dictionary-of-islam, source/tdv-dahlan-kiai-haci-ahmed]
 external_ids:
   wikidata: Q4695300
   viaf: "3658611"
