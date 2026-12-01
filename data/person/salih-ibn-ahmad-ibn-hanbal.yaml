@@ -19,13 +19,13 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-born: { edtf: "818", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q18325461 (P569, a statement without a reference), item revision 2567767180, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "879", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q18325461 (P570, a statement with a reference), item revision 2567767180.", sources: [source/wikidata] }
+born: { edtf: "818", hijri: "0203", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q18325461 (P569, a statement without a reference), item revision 2567767180, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'SÂLİH b. AHMED b. HANBEL' by Ferhat Koca (https://islamansiklopedisi.org.tr/salih-b-ahmed-b-hanbel, read 1 December 2026) gives 203 (818), at Baghdad.", sources: [source/tdv-salih-b-ahmed-b-hanbel, source/wikidata] }
+died: { edtf: "879", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q18325461 (P570, a statement with a reference), item revision 2567767180. The TDV İslâm Ansiklopedisi article 'SÂLİH b. AHMED b. HANBEL' by Ferhat Koca (https://islamansiklopedisi.org.tr/salih-b-ahmed-b-hanbel, read 1 December 2026) gives 266 (880), at Isfahan, where he was qadi; it notes that some sources record 265 (879) and judges 266 the more accurate since he died aged sixty-three; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 relations:
-  - { type: born_in, target: place/baghdad, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1530)" }
-  - { type: died_in, target: place/isfahan, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q42053)" }
+  - { type: born_in, target: place/baghdad, sources: [source/wikidata, source/tdv-salih-b-ahmed-b-hanbel], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1530)" }
+  - { type: died_in, target: place/isfahan, sources: [source/wikidata, source/tdv-salih-b-ahmed-b-hanbel], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q42053)" }
   - { type: buried_in, target: place/toghchi-district, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q5737608)" }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-salih-b-ahmed-b-hanbel]
 external_ids:
   wikidata: Q18325461
   viaf: "90060909"
