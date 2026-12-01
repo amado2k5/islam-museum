@@ -14,6 +14,6 @@ Konumu: Suredeki 123 ayetten 97. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmu�
 
 **97. ayetin yorumu (s. 466)**
 
-Ve [[passage/quran-11-97|11:97]] 'de "Firavun ve halkına," yani askerlerinin ve takipçilerinin soylularına "ve onlar Firavun'un emrini takip ettiler," yani Firavun ve halkı Musa'nın birliğini reddetti, Musa'nın Tanrı'dan getirdiğini kabul etmedi ve Firavun'un emrini yerine Tanrı'nın emrini yerine ona uydu, Musa'yı reddetti ve getirdiklerini reddetti. Ve Tanrı der ki, "Ve Firavun doğruluğu emretmedi," yani Firavun'un halkını Musa'yı iyiliğe inkar etmekte ya da doğruluğa yönlendirmekte değil, onu cehennem ateşine atmak için yönlendirdi. {cite:tafsir-tabari-shakir-v15 p. 466}
+Ve [[passage/quran-11-97|11:97]] 'de (Musa'nın Firavun ve ileri gelenlerine gönderilmesi; onların Firavun'un emrine uyması hakkındaki ayet) yani askerlerinin ve takipçilerinin soylularına "ve onlar Firavun'un emrini takip ettiler," yani Firavun ve halkı Musa'nın birliğini reddetti, Musa'nın Tanrı'dan getirdiğini kabul etmedi ve Firavun'un emrini yerine Tanrı'nın emrini yerine ona uydu, Musa'yı reddetti ve getirdiklerini reddetti. Ve Tanrı der ki, "Ve Firavun doğruluğu emretmedi," yani Firavun'un halkını Musa'yı iyiliğe inkar etmekte ya da doğruluğa yönlendirmekte değil, onu cehennem ateşine atmak için yönlendirdi. {cite:tafsir-tabari-shakir-v15 p. 466}
 
 Bu ifadeler, al-Tabari'nin seçimleri ve kendisi için verdiği deliller, editörün kenar notları ve notlarıyla birlikte ilettiğim gibidir ve müze tarafından bunlar hakkında herhangi bir karar verilmemiştir.

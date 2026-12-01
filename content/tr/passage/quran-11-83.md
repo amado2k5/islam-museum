@@ -14,7 +14,7 @@ Konumu: Suredeki 123 ayetten 83. ayet. Metin Mushaf Tazl al-Mujmad'dan korunmuş
 
 **83. ayetin yorumu (s. 437-443)**
 
-Ve [[passage/quran-11-83|11:83']] te "Rabbinle işaretlenmiş" ifadesiyle ilgili olarak El-Tabari şöyle der: 'Allah tarafından işaretlenmiş, Allah bilir.' 'El-Mesume' taşların sıfatıdır, bu yüzden iddialı olarak kullanılmıştır. Mücahid'den 18440, 18441 ve 18442 tarihli rivayetler: 'Mesum' işaretlidir. {cite:tafsir-tabari-shakir-v15 p. 437}
+Ve [[passage/quran-11-83|11:83']] te (helak edilenler için Allah katında işaretlenmiş taşlar hakkındaki ayet) ifadesiyle ilgili olarak El-Tabari şöyle der: 'Allah tarafından işaretlenmiş, Allah bilir.' 'El-Mesume' taşların sıfatıdır, bu yüzden iddialı olarak kullanılmıştır. Mücahid'den 18440, 18441 ve 18442 tarihli rivayetler: 'Mesum' işaretlidir. {cite:tafsir-tabari-shakir-v15 p. 437}
 
 Mücahid'den 18443 riwayeti de benzerdir. İbn Jureyj şöyle demiştir: Yeryüzünün taşları onlar gibi değildir; 18444 Qatada ve İkrime'den rivayet: etrafı kırmızılıkla çevrili; ve 18445 Qatada'dan: Bilinen bir işareti vardır ve bazıları bunun taşların etrafında kırmızı bir serpiyle çevrili taşlar olduğunu, sizin taşlarınıza benzemeyeceğini bildirmiştir; ve 18446 Al-Rabi'den rivayet: üzerinde çizgiler vardır; ve Al-Suddi'den 18447 rivayeti: mühürlü işaret. "Ve onlar kötü yapanlardan uzak değiller" ifadesine gelince, Allah Qureyş'in müşriklərini tehdit eder: Peki bu taşlar nedir ki, ey Muhammed, Lut halkının müşrikləri arasında yağdırdığın taşlar nedir, eğer pişmanlıklarından tövbe etmezlerse onları yağdırmazlar? {cite:tafsir-tabari-shakir-v15 p. 438}
 

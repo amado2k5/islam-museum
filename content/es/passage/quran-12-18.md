@@ -13,7 +13,7 @@ Su ubicación: versículo 18 de 111 versículos en la sura. El texto se conserva
 
 **Comentario sobre el versículo 18 (págs. 579-586)**
 
-En [[passage/quran-12-18|12:18]], al-Tabari dice: «le trajeron su camisa con sangre falsa»; Dios la llamó falsa porque quienes trajeron la camisa con la sangre mintieron y le dijeron a Jacob que era la sangre de José, cuando no era la suya, sino la de un cabrito, según se dijo. Informe 18843, de Mujahid: sangre de cabrito, el editor da notas sobre un narrador de la cadena; informes 18844, 18845 y 18846, de Mujahid: la sangre de un cabrito, de una oveja. {cite:tafsir-tabari-shakir-v15 p. 579}
+En [[passage/quran-12-18|12:18]], al-Tabari dice: (sobre la camisa de José manchada con sangre falsa); Dios la llamó falsa porque quienes trajeron la camisa con la sangre mintieron y le dijeron a Jacob que era la sangre de José, cuando no era la suya, sino la de un cabrito, según se dijo. Informe 18843, de Mujahid: sangre de cabrito, el editor da notas sobre un narrador de la cadena; informes 18844, 18845 y 18846, de Mujahid: la sangre de un cabrito, de una oveja. {cite:tafsir-tabari-shakir-v15 p. 579}
 
 Informe 18847, de Mujahid: la sangre era falsa, no de José; 18848, de Ibn Jurayj de Mujahid, y 18849, de Ibn Abbas: sangre de cabrito; 18850, de al-Suddi: sacrificaron un cabrito, untaron la camisa con su sangre y fueron a su padre; Jacob dijo, si este lobo fue misericordioso, ¿cómo comió su carne y no rasgó su camisa? Oh hijo mío, José, lo que te hicieron los hijos de las esclavas; 18851, 18852 y 18853, de Ibn Abbas: si una bestia lo hubiera comido, habría rasgado la camisa; 18854, de al-Hasan: la camisa de José fue llevada a Jacob y él la miró y vio el rastro de sangre {cite:tafsir-tabari-shakir-v15 p. 580}
 

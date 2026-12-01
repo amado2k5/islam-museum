@@ -29,7 +29,7 @@ Al-Tabari sostiene que la versión más sólida es: «Luego decretó el plazo de
 
 El editor hace referencia a los volúmenes anteriores 8, 6 y 5 para los términos "término" y "fijo".
 
-Luego, «aún dudas»: aún dudas del poder de aquel que fue capaz de crear los cielos y la tierra, oscurecer la noche e iluminar el día, y crearte del barro hasta hacerte como eres, para hacerte de nuevo después de tu muerte y tu paso, y para traerte a la existencia después de que no eras nada. «Miriya» en árabe significa duda, como ya demostró con pruebas. Informe 13070, de Ibn Zayd: «tamtarun» significa duda, y recitó [[passage/quran-11-17|11:17]], «en duda sobre ello»; 13071, de al-Suddi, lo mismo. {cite:tafsir-tabari-shakir-v11 p. 260}
+Luego, «aún dudas»: aún dudas del poder de aquel que fue capaz de crear los cielos y la tierra, oscurecer la noche e iluminar el día, y crearte del barro hasta hacerte como eres, para hacerte de nuevo después de tu muerte y tu paso, y para traerte a la existencia después de que no eras nada. «Miriya» en árabe significa duda, como ya demostró con pruebas. Informe 13070, de Ibn Zayd: «tamtarun» significa duda, y recitó [[passage/quran-11-17|11:17]] (sobre quien se apoya en una prueba clara de su Señor, seguida de un testigo de Él); 13071, de al-Suddi, lo mismo. {cite:tafsir-tabari-shakir-v11 p. 260}
 
 El editor dice que el texto impreso agregó un "wa" en "and on his creating you", lo cual es un error evidente, ya que "on his creating you" se une a "you doubt the power of him who was able" y se refiere a "doubting" a los volúmenes 6 y 3.
 

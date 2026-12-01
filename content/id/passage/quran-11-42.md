@@ -14,6 +14,6 @@ Lokasinya: Ayat 42 dari 123 ayat dalam surat. Teks ini disimpan dari Mushaf Tazi
 
 **Penafsiran Ayat 42 (hlm. 331)**
 
-Dan dalam [[passage/quran-11-42|11:42]] al-Tabari berkata: "Dan ia berlayar bersama mereka," artinya bahtera berlayar bersama Nuh dan mereka yang bersamanya di dalamnya, "dalam gelombang seperti gunung, dan Nuh memanggil anaknya," Yam "dan dia terisolasi" darinya, tetapi bahtera tidak ikut dengannya. "Oh anakku, berkunjunglah bersama kami," bahtera itu, "dan janganlah bersama orang-orang kafir." {cite:tafsir-tabari-shakir-v15 p. 331}
+Dan dalam [[passage/quran-11-42|11:42]] al-Tabari berkata: (ayat tentang bahtera Nuh yang berlayar membawa penumpangnya di tengah ombak) artinya bahtera berlayar bersama Nuh dan mereka yang bersamanya di dalamnya, "dalam gelombang seperti gunung, dan Nuh memanggil anaknya," Yam "dan dia terisolasi" darinya, tetapi bahtera tidak ikut dengannya. "Oh anakku, berkunjunglah bersama kami," bahtera itu, "dan janganlah bersama orang-orang kafir." {cite:tafsir-tabari-shakir-v15 p. 331}
 
 Pernyataan-pernyataan ini seperti yang telah saya sampaikan, bersama dengan pilihan dan bukti al-Tabari untuknya, adalah catatan pinggir editor dan anotasinya, dan museum tidak memutuskan hal itu sendiri.

@@ -14,7 +14,7 @@ Lokasinya: ayat 95 dari 123 dalam surat. Teks ini disimpan dari Mushaf Tazil al-
 
 **Penafsiran ayat 95 (hlm. 464-465)**
 
-Dan dalam [[passage/quran-11-95|11:95]] "seolah-olah mereka tidak makmur di sana," ia berkata: seolah-olah umat Shu'ayb, yang telah dihancurkan Allah dengan hukuman-Nya, tidak hidup ketika mereka menjadi gelisah di rumah mereka sebelum itu dan tidak tinggal di sana, dari ucapan mereka, "Aku bernyanyi di tempat ini dan itu jika aku tinggal di sana," dan ia mengutip sebuah ayat dari Al-Nabigha dan merujuk peneliti pada penjelasannya seperti yang telah disebutkan sebelumnya. Dan narasi tahun 18528 dari Ibn Abbas dan 18529 serta 18530 dari Qatadah: seolah-olah mereka tidak tinggal di sana. {cite:tafsir-tabari-shakir-v15 p. 465}
+Dan dalam [[passage/quran-11-95|11:95]] (ayat tentang kebinasaan penduduk Madyan seakan tak pernah tinggal di negeri mereka) ia berkata: seolah-olah umat Shu'ayb, yang telah dihancurkan Allah dengan hukuman-Nya, tidak hidup ketika mereka menjadi gelisah di rumah mereka sebelum itu dan tidak tinggal di sana, dari ucapan mereka, "Aku bernyanyi di tempat ini dan itu jika aku tinggal di sana," dan ia mengutip sebuah ayat dari Al-Nabigha dan merujuk peneliti pada penjelasannya seperti yang telah disebutkan sebelumnya. Dan narasi tahun 18528 dari Ibn Abbas dan 18529 serta 18530 dari Qatadah: seolah-olah mereka tidak tinggal di sana. {cite:tafsir-tabari-shakir-v15 p. 465}
 
 Dan perkataan-Nya, "Bukankah Dia jauh dari Midian seperti Dia menjauhkan Thamud?" berarti bahwa Allah tidak menyingkirkan Madyan dari rahmat-Nya dengan memaksakan murka kepada mereka, sama seperti Dia menjauhkan Thamud dari rahmat-Nya kepada mereka dengan menurunkan murka-Nya kepada mereka. {cite:tafsir-tabari-shakir-v15 p. 465}
 

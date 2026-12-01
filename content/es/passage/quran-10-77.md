@@ -13,6 +13,6 @@ Su ubicación: versículo 77 de 109 versículos en la sura. El texto se conserva
 
 **Comentario sobre el versículo 77 (pág. 156)**
 
-En [[passage/quran-10-77|10:77]], las palabras «y los magos no prosperan» significan que los magos no tienen éxito ni permanecen. El editor se refiere al comentario anterior sobre «prosperar». {cite:tafsir-tabari-shakir-v15 p. 156}
+En [[passage/quran-10-77|10:77]], las palabras (sobre la respuesta de Moisés a quienes llamaron hechicería a la verdad) significan que los magos no tienen éxito ni permanecen. El editor se refiere al comentario anterior sobre «prosperar». {cite:tafsir-tabari-shakir-v15 p. 156}
 
 Estas declaraciones se presentan tal como fueron transmitidas; las elecciones y los argumentos son de al-Tabari, las notas y los rastreos de fuentes son del editor, y el museo no emite ningún veredicto.
