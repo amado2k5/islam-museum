@@ -156,6 +156,8 @@ export const HONORIFIC = /(peace be upon him|\bpbuh\b|\(saw\)|ﷺ|صلى الل�
 // What a source text may put right before ﷺ: Muhammad's name or his titles, in Arabic, Urdu and English.
 export const SALAWAT_BESIDE = /(محمد|أحمد|احمد|مصطف[ىیٰے]+|النبي|رسول الله|رسوله|پیغمبر|رسول|نبی|Muhammad|Prophet|Messenger)[\s(!)\u2066-\u2069]*$/;
 /** Every string of a record, including the keys textFields skips (text, provenance). */
+// a brace token with a short keyword and a colon, as {cite:…} is written and as machine translation left it
+const CITE_LIKE = /\{([^{}:：\n]{1,25})[:：]([^{}\n]*)\}/g;
 export function* allStrings(o: any, path = ""): Generator<[string, string]> {
   if (typeof o === "string") yield [path, o];
   else if (Array.isArray(o)) for (let i = 0; i < o.length; i++) yield* allStrings(o[i], `${path}[${i}]`);
@@ -470,6 +472,14 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
     // a matter for the page renderer, not for the stored text.
     const frozenQuranPassage = entity.class === "passage" && entity.work === "work/quran";
     if (!frozenQuranPassage) for (const [path, s] of allStrings(entity)) if (ARABIC_PAREN_UNISOLATED.test(s)) err(file, `${path}: wrap Arabic-script parentheses in U+2066 ... U+2069 (AGENTS.md)`);
+    // {cite:…} tokens in a record's strings (summaries, exhibit rooms, …): machine translation once turned thousands of
+    // them into "{alıntı:…}", "{حوالہ:…}", "{cita:…}" or translated the source slug, and the page then shows the raw token
+    // (lane prose-gaps, track 0, dec-20261201-477; repaired by scripts/repair/cite_tokens.py). A warning while the last
+    // strings the repair could not match are re-translated; it becomes an error once none is left.
+    if (!frozenQuranPassage) for (const [path, s] of allStrings(entity)) for (const m of s.matchAll(CITE_LIKE)) {
+      if (m[1] !== "cite") warn(file, `${path}: "${m[0].slice(0, 48)}" is a translated citation token, not {cite:…} (scripts/repair/cite_tokens.py)`);
+      else { const slug = /^([a-z0-9-]+)(?=\s|$)/.exec(m[2]); if (!slug || !known.has(`source/${slug[1]}`)) warn(file, `${path}: {cite:${m[2].slice(0, 40)}} does not resolve to a source`); }
+    }
 
     // dates
     for (const [path, d] of walkDates(entity)) {
