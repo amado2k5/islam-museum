@@ -1,0 +1,40 @@
+id: dec-20261201-447
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 2d0ec3c81362
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "The book argues that everyone who faces the qibla and says the two testimonies is a believer in God's oneness and must not be declared an unbeliever or polytheist for a sin, a disagreement or an interpretation. It gathers twenty-eight hadiths, quotes Ibn Taymiyya, Ibn al-Qayyim and Ibn Qudama against declaring Muslims unbelievers or innovators, reprints Salama al-Azzami's argument that verses revealed about idolaters must not be applied to Muslims who seek intercession, discusses the hadith of the umma's division with a fatwa of Shaykh al-Azhar Jad al-Haqq, and ends with a history of attempts to unite Egypt's Islamic associations and sections on Shi'i groups and on Christian fellow citizens. How should the work page frame this contested subject?"
+options:
+  - "attribute every claim to the author or to the scholar he quotes; a perspectives block on who among the people of the qibla may be declared outside Islam: the author's position, the distinction he quotes from Ibn Taymiyya and Ibn al-Qayyim between a statement and a specific person, and the stricter view he answers described neutrally in its own terms, all without a verdict; the Christian fellow citizens section described as he argues it; leave out and log his labels for the people he answers, his charges and dismissive words against groups and named scholars, his accounts of Shi'i and other groups (keeping only, attributed, that he counts the Imami and Zaydi Shi'a among Muslims and cites Shaykh Shaltut's fatwa), his charges against associations in the history chapter, the comparison with Jews in an editors' note, his remarks on the Dajjal and the Mahdi, and the dated population statistics"
+  - "state the author's position in the museum's voice"
+  - "describe only the chapter structure"
+evidence:
+  - "p. 8: plan of six chapters"
+  - "pp. 79-87: Ibn Taymiyya and Ibn al-Qayyim quoted (Majmu' al-Fatawa 3/229, 7/685, 23/345, 35/103; Madarij al-Salikin 1/347): a statement may be unbelief while the specific person is not declared an unbeliever until the proof is established"
+  - "p. 88: Ibn Qudama, Lum'at al-I'tiqad p. 38"
+  - "pp. 93-97: al-Azzami, al-Barahin al-Sati'a pp. 387-390"
+  - "pp. 104-106: Jad al-Haqq's fatwa on the 73 sects"
+  - "pp. 55, 65 n., 69 n., 76, 79, 88, 94, 113-116, 119-127: labels for the people he answers and dismissive words"
+  - "pp. 121-126: sections on Shi'i groups with charges against several of them"
+  - "p. 46 n.: comparison with Jews"
+  - "p. 89 nn.: Dajjal and Mahdi"
+  - "pp. 131-132: population statistics of the author's time"
+  - "AGENTS.md: contested topics use the perspectives block; describe, never prescribe; a person's faith only with its basis"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.933,"top_precedent_id":"dec-20261108-179","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
