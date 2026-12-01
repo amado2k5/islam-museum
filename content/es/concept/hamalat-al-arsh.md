@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 Los Portadores del Trono son los ángeles a quienes se les confía el Trono divino; glorifican con alabanzas a su Señor y buscan el perdón de los creyentes, como en [[passage/quran-40-7|Ghafir 7]], [[passage/quran-69-17|Al-Haqqa 17]] y [[passage/quran-35-1|Fatir 1]]. Se encuentran entre los ángeles más importantes en su posición, y su número es ocho en el relato más famoso de la tradición {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## En el Corán
-- [[passage/quran-40-7|Ghafir 7]]: "Quienes llevan el Trono y quienes lo rodean glorifican con la alabanza de su Señor y creen en Él y buscan el perdón de quienes han creído" — y en él su descripción con llevar, sostener, glorificar y buscar el perdón {cite:tanzil-quran}.
+- [[passage/quran-40-7|Ghafir 7]] — y en él su descripción con llevar, sostener, glorificar y buscar el perdón {cite:tanzil-quran}.
 - [[passage/quran-69-17|Al-Haqqa 17]]: "Y tu Señor es Dios, quien creó los cielos y la tierra en seis días, y luego se estableció sobre el Trono" — y en tafsir "se estableció" sobre el Trono después de crearlo, y los portadores del Trono son aquellos a quienes se les confió {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-35-1|Fatir 1]]: "Alabado sea Dios, el Creador de los cielos y de la tierra" — y en él que los ángeles son los mensajeros de Dios que llevan la revelación y el Trono {cite:tanzil-quran}.
+- [[passage/quran-35-1|Fatir 1]] — y en él que los ángeles son los mensajeros de Dios que llevan la revelación y el Trono {cite:tanzil-quran}.
 - [[passage/quran-69-35|Al-Haqqa 35]] y [[passage/quran-85-15|Al-Buruj 15]] en el contexto del Trono y el dominio — y en ellos escenas sin nombrar {cite:tanzil-quran}.
 
 ## En hadices y tradiciones

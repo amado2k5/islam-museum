@@ -9,8 +9,8 @@ translators: ["Devin (SWE-2 High), draft translation"]
 Malik is the name that came in hadith for the angel who is the keeper of Hell, as narrated by al-Tirmidhi, Musnad Ahmad and others. The Qur'an mentions the keepers of Hell without naming them in one explicit place: [[passage/quran-39-71|Az-Zumar 71]], and Ibn Kathir joins between what is narrated in hadith and the Qur'an's leaving unnamed, making the keeper of the Fire Malik {cite:tafsir-ibn-kathir}.
 
 ## In the Qur'an
-- [[passage/quran-39-71|Az-Zumar 71]]: "and those who disbelieved are driven to Hell in groups... and He says to them, 'O keepers of it, did your messengers not come to you...'" — and in it "keepers of it" (khazana-ha) is a plural and not a singular, and on this Ibn Kathir said that the keeper of the Fire is Malik in hadith {cite:tafsir-ibn-kathir}.
-- [[passage/quran-32-11|As-Sajda 11]]: "Say: the angel of death who is entrusted with you will take you, then to your Lord you will return" — the mention here is of the Angel of Death, not of the keeper of the Fire, but it establishes that for every matter of the Hereafter there is one entrusted {cite:tanzil-quran}.
+- [[passage/quran-39-71|Az-Zumar 71]] — and in it "keepers of it" (khazana-ha) is a plural and not a singular, and on this Ibn Kathir said that the keeper of the Fire is Malik in hadith {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|As-Sajda 11]] — the mention here is of the Angel of Death, not of the keeper of the Fire, but it establishes that for every matter of the Hereafter there is one entrusted {cite:tanzil-quran}.
 - [[passage/quran-74-48|Al-Muddaththir 48]], [[passage/quran-56-52|Al-Waqi'a 52]], and [[passage/quran-56-53|Al-Waqi'a 53]] in the context of the recompense of the disbelievers — and in them are scenes of punishment without the naming of a keeper {cite:tanzil-quran}.
 
 ## In hadith

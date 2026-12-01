@@ -9,9 +9,9 @@ translators: ["Devin (SWE-2 High), draft translation"]
 The Throne-bearers are the angels entrusted with carrying the divine Throne; they glorify with praise of their Lord and seek forgiveness for the believers, as in [[passage/quran-40-7|Ghafir 7]], [[passage/quran-69-17|Al-Haqqa 17]], and [[passage/quran-35-1|Fatir 1]]. They are among the greatest of the angels in station, and their number is eight on the most famous report in the tradition {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## In the Qur'an
-- [[passage/quran-40-7|Ghafir 7]]: "Those who carry the Throne and those around it glorify with the praise of their Lord and believe in Him and seek forgiveness for those who have believed" — and in it their description with carrying, bearing, glorifying and seeking forgiveness {cite:tanzil-quran}.
+- [[passage/quran-40-7|Ghafir 7]] — and in it their description with carrying, bearing, glorifying and seeking forgiveness {cite:tanzil-quran}.
 - [[passage/quran-69-17|Al-Haqqa 17]]: "And your Lord is God who created the heavens and the earth in six days, then established Himself upon the Throne" — and in tafsir "established Himself" upon the Throne after creating it, and the Throne-bearers are those entrusted with it {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-35-1|Fatir 1]]: "Praise be to God, the Originator of the heavens and the earth" — and in it that the angels are God's messengers who carry revelation and the Throne {cite:tanzil-quran}.
+- [[passage/quran-35-1|Fatir 1]] — and in it that the angels are God's messengers who carry revelation and the Throne {cite:tanzil-quran}.
 - [[passage/quran-69-35|Al-Haqqa 35]] and [[passage/quran-85-15|Al-Buruj 15]] in the context of the Throne and the dominion — and in them scenes without naming {cite:tanzil-quran}.
 
 ## In hadith and traditions

@@ -14,10 +14,10 @@ The angels are God's servants of light who carry out His commands; among them Ji
 - "Malak" in the lexicon is a subtle luminous body, and "mala'ika" is its plural, and their dwelling is the heavens {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14974}.
 
 ## In the Qur'an
-- "And when your Lord said to the angels: I am placing a vicegerent on earth" [[passage/quran-2-30|Al-Baqara 30]] — in it God's address to the angels {cite:tanzil-quran}.
-- "So when I had fashioned him and breathed into him of My spirit, fall prostrate to him * so the angels prostrated, all of them together" [[passage/quran-15-29|Al-Hijr 29]] — in it their prostration to Adam {cite:tanzil-quran}.
+- the verse on God informing the angels that He would place a successor on earth [[passage/quran-2-30|Al-Baqara 30]] — in it God's address to the angels {cite:tanzil-quran}.
+- the verse on the angels' prostration to Adam and Iblis's refusal [[passage/quran-15-29|Al-Hijr 29]] — in it their prostration to Adam {cite:tanzil-quran}.
 - "We glorify You with praise" [[passage/quran-38-69|Sad 69]] — in it their glorification {cite:tanzil-quran}.
-- "Those who bear the Throne and those around it glorify their Lord with praise and believe in Him and seek forgiveness for those who believe" [[passage/quran-40-7|Ghafir 7]] — in it their bearing of the Throne {cite:tanzil-quran}.
+- the verse on the bearers of the Throne glorifying God and seeking forgiveness for the believers [[passage/quran-40-7|Ghafir 7]] — in it their bearing of the Throne {cite:tanzil-quran}.
 - "Every soul has a guardian over it" [[passage/quran-82-11|Al-Infitar 11]] — in it their guarding of souls {cite:tanzil-quran}.
 
 ## In hadith

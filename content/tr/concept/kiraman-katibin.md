@@ -13,8 +13,8 @@ Asil yazıcılar, hizmetkârların eylemlerini kaydetmekle görevli meleklerdir;
 - [[passage/quran-82-10|Al-Infitar 10]]: "Ve vurucu hakkında ne biliyorsun? * O delici bir yıldızdır" — ve yorumda, forvet ya yıldız ya da kraldır.
 - [[passage/quran-82-11|Al-Infitar 11]]: "Her ruhun savunulan şey üzerinde bir koruyucusu vardır" — burada her ruhun melekler arasından bir koruyucusu vardır {cite:tanzil-quran}.
 - [[passage/quran-82-12|Al-Infitrar 12]]: "Peki nereye gidiyorsunuz?" — bu da hesap verebilirlik sorusunu gündeme getiriyor.
-- [[passage/quran-86-4|Terik 4]]: "Her ruhun sahip olduğu şey üzerinde bir koruyucu vardır" — ve tefsirde, vasi onu yazmakla görevli kraldır {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-50-17|Kanon 17]] ve [[passage/quran-50-18|Kanon 18]]: "İki alıcı sağda ve solda toplandığında otururlar * Sadece bir bekçi hazır olduğu söylenir" — ve içinde alıcılar, gözleyiciler ve izleyiciler yer alır {cite:tanzil-quran}.
+- [[passage/quran-86-4|Terik 4]] — ve tefsirde, vasi onu yazmakla görevli kraldır {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|Kanon 17]] ve [[passage/quran-50-18|Kanon 18]] — ve içinde alıcılar, gözleyiciler ve izleyiciler yer alır {cite:tanzil-quran}.
 - [[passage/quran-54-52|El-Kamar 52]], [[passage/quran-69-18|El-Haqqa 18]] ve [[passage/quran-69-19|El-Haqqa 19]], iki kralın Kıyamet Günü'ndeki tanıklığı bağlamında {cite:tanzil-quran}.
 
 ## Hadislerde

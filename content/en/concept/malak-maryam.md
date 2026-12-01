@@ -10,9 +10,9 @@ Maryam's angel is the angel who appeared to her as a well-proportioned man and g
 
 ## The story in the Qur'an
 - [[passage/quran-19-16|Maryam 16]]: "And mention in the Book, Maryam, when she withdrew from her people to an eastern place * Then she withdrew from them, so he carried her, and she withdrew to a nearby place" — and in it the story of Maryam {cite:tanzil-quran}.
-- [[passage/quran-19-17|Maryam 17]]: "So We sent to her Our spirit, and he assumed for her the likeness of a well-proportioned man" — and in it the angel's assuming human form for her {cite:tanzil-quran}.
+- [[passage/quran-19-17|Maryam 17]] — and in it the angel's assuming human form for her {cite:tanzil-quran}.
 - [[passage/quran-19-18|Maryam 18]], [[passage/quran-19-19|Maryam 19]], [[passage/quran-19-20|Maryam 20]], [[passage/quran-19-21|Maryam 21]], and [[passage/quran-19-22|Maryam 22]]: in the context of Maryam's story and the glad tidings {cite:tanzil-quran}.
-- [[passage/quran-3-42|Al 'Imran 42]]: "When the angels said: O Maryam, indeed God gives you glad tidings of a word from Him whose name is the Messiah, 'Isa son of Maryam" — and in it the glad tidings of 'Isa {cite:tanzil-quran}.
+- [[passage/quran-3-42|Al 'Imran 42]] — and in it the glad tidings of 'Isa {cite:tanzil-quran}.
 - [[passage/quran-3-43|Al 'Imran 43]], [[passage/quran-3-44|Al 'Imran 44]], [[passage/quran-3-45|Al 'Imran 45]], [[passage/quran-3-46|Al 'Imran 46]], and [[passage/quran-3-47|Al 'Imran 47]]: in the context of Maryam's story in Al 'Imran {cite:tanzil-quran}.
 
 ## In hadith
@@ -21,7 +21,7 @@ Maryam's angel is the angel who appeared to her as a well-proportioned man and g
 
 ## What he announced to her
 - "A word from Him whose name is the Messiah, 'Isa son of Maryam" in [[passage/quran-3-42|Al 'Imran 42]] — that is, 'Isa {cite:tanzil-quran}.
-- "That He grants you a pure boy" in [[passage/quran-19-19|Maryam 19]] — that is, 'Isa {cite:tanzil-quran}.
+- the verse on Gabriel's announcement to Mary of a pure boy in [[passage/quran-19-19|Maryam 19]] — that is, 'Isa {cite:tanzil-quran}.
 - And in tafsir the angel who assumed form for her is Jibril {cite:tafsir-ibn-kathir}.
 
 ## With the exegetes

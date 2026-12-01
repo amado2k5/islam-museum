@@ -10,9 +10,9 @@ translators: []
 
 ## القصة في القرآن
 - [[passage/quran-19-16|مريم 16]] إلى [[passage/quran-19-22|مريم 22]]: قصة مريم في سورة مريم، وفيها انتباذها من أهلها ولقاء الروح ومجيء المخاض {cite:tanzil-quran}.
-- [[passage/quran-19-17|مريم 17]]: «فأرسلنا إليها روحنا فتمثل لها بشراً سوياً» — وفيها تمثل الملك لها بشراً سوياً {cite:tanzil-quran}.
+- [[passage/quran-19-17|مريم 17]] — وفيها تمثل الملك لها بشراً سوياً {cite:tanzil-quran}.
 - [[passage/quran-19-18|مريم 18]] و[[passage/quran-19-19|مريم 19]] و[[passage/quran-19-20|مريم 20]] و[[passage/quran-19-21|مريم 21]] و[[passage/quran-19-22|مريم 22]]: في سياق قصة مريم والبشارة {cite:tanzil-quran}.
-- [[passage/quran-3-42|آل عمران 42]]: «إذ قالت الملائكة يا مريم إن الله يبشرك بكلمة منه اسمه المسيح عيسى ابن مريم» — وفيها البشارة بيسوع {cite:tanzil-quran}.
+- [[passage/quran-3-42|آل عمران 42]] — وفيها البشارة بيسوع {cite:tanzil-quran}.
 - [[passage/quran-3-43|آل عمران 43]] و[[passage/quran-3-44|آل عمران 44]] و[[passage/quran-3-45|آل عمران 45]] و[[passage/quran-3-46|آل عمران 46]] و[[passage/quran-3-47|آل عمران 47]]: في سياق قصة مريم في آل عمران {cite:tanzil-quran}.
 
 ## في الحديث
@@ -21,7 +21,7 @@ translators: []
 
 ## ما بشّرها به
 - «بكلمة منه اسمه المسيح عيسى ابن مريم» في [[passage/quran-3-42|آل عمران 42]] — أي عيسى {cite:tanzil-quran}.
-- «أن يهب لك غلاماً زكياً» في [[passage/quran-19-19|مريم 19]] — أي عيسى {cite:tanzil-quran}.
+- بشارة جبريل لمريم بغلام طاهر في [[passage/quran-19-19|مريم 19]] — أي عيسى {cite:tanzil-quran}.
 - وفي التفسير أن الملك الذي تمثل لها هو جبريل {cite:tafsir-ibn-kathir}.
 
 ## عند المفسرين

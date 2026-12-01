@@ -15,10 +15,10 @@ Para malaikat adalah hamba Allah yang melaksanakan perintah-Nya, termasuk Gabrie
 - "Raja" dalam bahasa adalah tubuh yang halus dan bercahaya, dan malaikat adalah jamaknya, serta tempat tinggal mereka adalah surga {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14974}.
 
 ## Dalam Al-Qur'an
-- "Dan [ingat] ketika Tuhanmu berkata kepada malaikat, 'Sesungguhnya, Aku akan menjadikan pengganti di bumi.'" [[passage/quran-2-30|Al-Baqarah 30]] — Di mana Allah berbicara kepada para malaikat {cite:tanzil-quran}.
-- "Maka ketika Aku telah meratakan dan menghembuskan roh-Ku ke dalam-Nya, mereka sujud di hadapan-Nya, * Dan para malaikat semuanya sujud bersama-sama" [[passage/quran-15-29|(Al-Hijr 29)]] — dan di dalamnya mereka sujud kepada Adam {cite:tanzil-quran}.
+- ayat tentang pemberitahuan Allah kepada para malaikat bahwa Dia akan menjadikan khalifah di bumi [[passage/quran-2-30|Al-Baqarah 30]] — Di mana Allah berbicara kepada para malaikat {cite:tanzil-quran}.
+- ayat tentang sujudnya para malaikat kepada Adam dan penolakan Iblis [[passage/quran-15-29|(Al-Hijr 29)]] — dan di dalamnya mereka sujud kepada Adam {cite:tanzil-quran}.
 - "Sesungguhnya, kami memuji-Mu" [[passage/quran-38-69|hlm. 69]] — di mana mereka memuliakan mereka {cite:tanzil-quran}.
-- "Mereka yang memegang Takhta dan orang-orang di sekitarnya memuliakan pujian kepada Tuhan mereka, percaya kepada-Nya, dan memohon ampun bagi mereka yang percaya" [[passage/quran-40-7|Ghafir 7]] — dan di dalamnya adalah mereka memegang Takhta {cite:tanzil-quran}.
+- ayat tentang pemikul Arasy yang bertasbih dan memohonkan ampun bagi orang beriman [[passage/quran-40-7|Ghafir 7]] — dan di dalamnya adalah mereka memegang Takhta {cite:tanzil-quran}.
 - "Setiap jiwa memiliki pelindung atasnya" [[passage/quran-82-11|Al-Infitra 11]] — di mana mereka melestarikan jiwa {cite:tanzil-quran}.
 
 ## Dalam Hadis

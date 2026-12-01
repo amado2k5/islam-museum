@@ -6,11 +6,11 @@ translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## Overview
-The Angel of Death is the angel entrusted with taking souls, and he was named in the Qur'an by his explicit name once: [[passage/quran-32-11|As-Sajda 11]] "Say: the angel of death who is entrusted with you will take you, then to your Lord you will return." He is the one who takes souls when they die, and who descends with the angels upon the believers at their death throes, as in [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}.
+The Angel of Death is the angel entrusted with taking souls, and he was named in the Qur'an by his explicit name once: [[passage/quran-32-11|As-Sajda 11]] (on the angel entrusted with taking souls at death) He is the one who takes souls when they die, and who descends with the angels upon the believers at their death throes, as in [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}.
 
 ## In the Qur'an
-- [[passage/quran-32-11|As-Sajda 11]]: "Say: the angel of death who is entrusted with you will take you" — and in it the naming of the Angel of Death expressly, and in it "entrusted with you" meaning entrusted with taking your souls {cite:tanzil-quran}.
-- [[passage/quran-41-30|Fussilat 30]]: "Those who say: Our Lord is God, then remain steadfast — the angels descend upon them: do not fear and do not grieve, and receive glad tidings of Paradise" — and in the tafsir the angels here are in the place of the death throes, and among them is the Angel of Death {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|As-Sajda 11]] — and in it the naming of the Angel of Death expressly, and in it "entrusted with you" meaning entrusted with taking your souls {cite:tanzil-quran}.
+- [[passage/quran-41-30|Fussilat 30]] — and in the tafsir the angels here are in the place of the death throes, and among them is the Angel of Death {cite:tafsir-ibn-kathir}.
 - [[passage/quran-6-61|Al-An'am 61]], [[passage/quran-39-42|Az-Zumar 42]], and [[passage/quran-47-27|Muhammad 27]] in the context of the taking of souls and God taking them — and in them that the taking is by God's hand, and the Angel of Death is His instrument {cite:tanzil-quran}.
 - [[passage/quran-16-32|Al-Nahl 32]] and [[passage/quran-82-10|Al-Infitar 10]] in the writing of deeds — no direct connection to the Angel of Death.
 

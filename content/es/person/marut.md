@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## ¿Quién es Marut?
-Marut y Harut son los dos nombres en la narrativa mágica de Babilonia de la sura al-Baqarah, en el verso sobre quienes siguieron lo que los demonios recitaban sobre el reino de Salomón, y luego 'Salomón no descreyó, sino los demonios no creyeron, enseñando brujería a la gente' [[passage/quran-2-102|al-Baqarah 102]].
+Marut y Harut son los dos nombres en la narrativa mágica de Babilonia de la sura al-Baqarah, en el verso sobre quienes siguieron lo que los demonios recitaban sobre el reino de Salomón, y luego el versículo sobre la inocencia de Salomón, los demonios enseñando magia a la gente y la historia de los dos ángeles en Babilonia [[passage/quran-2-102|al-Baqarah 102]].
 
 ## La diferencia exegética sobre su naturaleza
 Los exegetas discrepaban sobre quiénes eran Marut y su compañero: Ibn Kathir y otros los consideraban dos ángeles enviados a Babilonia para poner a prueba al pueblo; la tradición añade que enseñaban brujería hasta que Dios los castigaba, mientras que otros decían que eran genios o humanos; la literatura de Tafsir detalla «lo que los demonios recitaban sobre el reino de Salomón» y los libros mágicos atribuidos a la edad de Salomón {cite:tafsir-ibn-kathir} {cite:tanzil-quran}.

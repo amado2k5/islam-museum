@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 ---
 
 ## L'ordre de se prosterner
-Dieu dit aux anges qu'il créerait l'humanité et savait ce qu'ils ne feraient pas, et leur ordonna de se prosterner devant Adam ; ils se prosternèrent tous sauf Iblis, qui dit : « Je suis meilleur que lui ; Tu m'as créé de feu et tu l'as créé d'argile » [[passage/quran-2-30|al-Baqarah 30]] [[passage/quran-7-11|al-A'raf 11]].
+Dieu dit aux anges qu'il créerait l'humanité et savait ce qu'ils ne feraient pas, et leur ordonna de se prosterner devant Adam ; ils se prosternèrent tous sauf Iblis, qui dit le verset sur l'argument d'Iblis d'avoir été créé de feu et Adam d'argile [[passage/quran-2-30|al-Baqarah 30]] [[passage/quran-7-11|al-A'raf 11]].
 
 ## Le refus et l'expulsion d'Iblis
-Dieu dit à Iblis : « Qu'est-ce qui t'a empêché de te prosterner devant ce que J'ai créé de Mes mains ? » et il répondit : « Je suis meilleur que lui » ; il jura par Sa puissance d'égarer Adam et toute sa descendance, et fut expulsé et maudit, n'ayant de pouvoir que sur ceux qu'Il avait choisis ; Dieu lui dit : « Descends de là ; il ne t'appartient pas d'être arrogant en cela » [[passage/quran-7-12|al-A'raf 12]] [[passage/quran-15-32|al-Hijr 32]].
+Dieu dit à Iblis : « Qu'est-ce qui t'a empêché de te prosterner devant ce que J'ai créé de Mes mains ? » et il répondit : « Je suis meilleur que lui » ; il jura par Sa puissance d'égarer Adam et toute sa descendance, et fut expulsé et maudit, n'ayant de pouvoir que sur ceux qu'Il avait choisis ; Dieu lui dit le verset sur la prétention d'Iblis d'être meilleur qu'Adam parce qu'il est fait de feu [[passage/quran-7-12|al-A'raf 12]] [[passage/quran-15-32|al-Hijr 32]].
 
 ## Les chuchotements et la désobéissance
 Alors Satan leur chuchota à l'oreille et les retira de l'arbre, et leur nudité leur apparut ; il dit : « Votre Seigneur ne vous a interdit cet arbre que de peur que vous ne deveniez des anges ou que vous ne deveniez immortels », et ils invoquèrent leur Seigneur : « Notre Seigneur, nous avons commis une injustice envers nous-mêmes ; si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons certainement parmi les perdants. » [[passage/quran-7-20|al-A'raf 20]] [[passage/quran-20-121|Ta Ha 121]].

@@ -15,10 +15,10 @@ Los ángeles son los siervos de la luz de Dios que cumplen sus mandamientos; ent
 - "Malak" en el léxico es un cuerpo luminoso sutil, y "mala'ika" es su plural, y su morada son los cielos {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14974}.
 
 ## En el Corán
-- "Y cuando vuestro Señor dijo a los ángeles: Pongo un vicegerente en la tierra" [[passage/quran-2-30|Al-Baqara 30]] — en él la dirección de Dios a los ángeles {cite:tanzil-quran}.
-- "Así que cuando le había moldeado y soplado en él mi espíritu, prostrótate ante él * así se postraron los ángeles, todos juntos" [[passage/quran-15-29|Al-Hijr 29]] — en él su postración ante Adán {cite:tanzil-quran}.
+- el versículo sobre el anuncio de Dios a los ángeles de que pondría un sucesor en la tierra [[passage/quran-2-30|Al-Baqara 30]] — en él la dirección de Dios a los ángeles {cite:tanzil-quran}.
+- el versículo sobre la postración de los ángeles ante Adán y la negativa de Iblís [[passage/quran-15-29|Al-Hijr 29]] — en él su postración ante Adán {cite:tanzil-quran}.
 - "Te glorificamos con alabanza" [[passage/quran-38-69|Triste 69]] — en él su glorificación {cite:tanzil-quran}.
-- "Quienes llevan el Trono y quienes lo rodean glorifiquen a su Señor con alabanza, creen en Él y buscan perdón para quienes creen" [[passage/quran-40-7|Ghafir 7]] — en él su porte del Trono {cite:tanzil-quran}.
+- el versículo sobre los portadores del Trono que glorifican a Dios e imploran perdón por los creyentes [[passage/quran-40-7|Ghafir 7]] — en él su porte del Trono {cite:tanzil-quran}.
 - "Cada alma tiene un guardián sobre ella" [[passage/quran-82-11|Al-Infitar 11]] — en él su custodia de almas {cite:tanzil-quran}.
 
 ## En los hadices

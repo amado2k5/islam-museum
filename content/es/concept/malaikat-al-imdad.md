@@ -11,8 +11,8 @@ Los ángeles del refuerzo son los ángeles que descendieron para ayudar y fortal
 
 ## En el Corán
 - [[passage/quran-8-9|Al-Anfal 9]] y [[passage/quran-8-12|Al-Anfal 12]]: «cuando pediste ayuda a tu Señor y Él te respondió: Te reforzaré con mil ángeles, fila tras fila» — en ellos el refuerzo en Badr con mil ángeles {cite:tanzil-quran}.
-- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]] y [[passage/quran-3-125|Al 'Imran 125]]: "Y Dios realmente os ayudó en Badr mientras estabais débiles... cuando dijo a los creyentes: ¿no os basta que vuestro Señor os reforcen con tres mil ángeles, enviados abajo?» — en ellos la promesa de refuerzo con los tres mil {cite:tanzil-quran}.
-- [[passage/quran-9-25|At-Tawba 25]] y [[passage/quran-9-26|At-Tawba 26]]: «Dios os ha concedido la victoria... en el día de Hunayn, cuando vuestros grandes números os agradaron... así Dios envió su tranquilidad sobre Su Mensajero y los creyentes, y bajó ejércitos que no visteis, y castigó a los que no creyeron» — en ellos el refuerzo en Hunayn {cite:tanzil-quran}.
+- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]] y [[passage/quran-3-125|Al 'Imran 125]]: el versículo sobre la victoria de Badr y el refuerzo de los creyentes por los ángeles — en ellos la promesa de refuerzo con los tres mil {cite:tanzil-quran}.
+- [[passage/quran-9-25|At-Tawba 25]] y [[passage/quran-9-26|At-Tawba 26]] — en ellos el refuerzo en Hunayn {cite:tanzil-quran}.
 - [[passage/quran-9-40|At-Tawba 40]]: «y si no hubiera sido por un decreto de Dios que te precedió, habrías sido tocado con un gran castigo por lo que tomaste» — en él una referencia a la victoria de Dios {cite:tanzil-quran}.
 
 ## En los hadices

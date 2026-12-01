@@ -13,8 +13,8 @@ Les Nobles Registraires sont les anges chargés d'écrire les actes des serviteu
 - [[passage/quran-82-10|Al-Infitar 10]] : « Et qu'est-ce qui te fera savoir ce qu'est al-Tariq ? * C'est une étoile perçante » — et al-Tariq dans Tafsir est une planète ou un ange.
 - [[passage/quran-82-11|Al-Infitar 11]] : « En effet, pour chaque âme il y a un gardien » — et en ce texte chaque âme a un gardien des anges {cite:tanzil-quran}.
 - [[passage/quran-82-12|Al-Infitar 12]] : « Alors, où allez-vous ? » — et dans cette question la question du règlement de comptes.
-- [[passage/quran-86-4|At-Tariq 4]] : « En effet, pour chaque âme il y a un gardien » — et dans Tafsir le gardien est l'ange chargé de l'écrire {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-50-17|Qaf 17]] et [[passage/quran-50-18|Qaf 18]] : « Quand les deux receveurs reçoivent, à droite et à gauche, assis prêts * Il ne prononce pas un mot mais avec lui il y a un observateur, un attente » — et en eux les deux receveurs, les observateurs et les prêts {cite:tanzil-quran}.
+- [[passage/quran-86-4|At-Tariq 4]] — et dans Tafsir le gardien est l'ange chargé de l'écrire {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|Qaf 17]] et [[passage/quran-50-18|Qaf 18]] — et en eux les deux receveurs, les observateurs et les prêts {cite:tanzil-quran}.
 - [[passage/quran-54-52|Al-Qamar 52]], [[passage/quran-69-18|Al-Haqqa 18]] et [[passage/quran-69-19|Al-Haqqa 19]] dans le contexte du témoignage des deux anges lors du Jour de la Résurrection {cite:tanzil-quran}.
 
 ## Dans les hadiths

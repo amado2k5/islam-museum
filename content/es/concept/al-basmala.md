@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-basmala.md}
 ---
 ## Resumen
-La basmala es la fórmula «En el nombre de Dios, el Misericordioso, el Compasivo», con la que se abre el Corán y con la que el creyente inicia sus actos. Sha'rawi sostiene que el Corán descendió atado al nombre de Dios, y que la primera palabra revelada, «leído en el nombre de tu Señor» ([[passage/quran-96-1|Al-Alaq 1]]), hace que el lector comience donde Dios quiso. {cite:tafsir-sharawi-khawatir-scan p.41}
+La basmala es la fórmula «En el nombre de Dios, el Misericordioso, el Compasivo», con la que se abre el Corán y con la que el creyente inicia sus actos. Sha'rawi sostiene que el Corán descendió atado al nombre de Dios, y que la primera palabra revelada, el versículo sobre la primera orden de la revelación al Profeta, de leer en nombre de su Señor ([[passage/quran-96-1|Al-Alaq 1]]), hace que el lector comience donde Dios quiso. {cite:tafsir-sharawi-khawatir-scan p.41}
 
 ## Buscando ayuda y elogios
 Sha'rawi separa la basmala de la alabanza: la basmala busca el poder de Dios para lo que una persona no puede hacer, y la alabanza da gracias a Dios por lo que Él ha hecho. El nombre divino en la basmala reúne cada atributo de perfección, así que uno busca ayuda en él en cada acto. {cite:tafsir-sharawi-khawatir-scan p.46} {cite:tafsir-sharawi-khawatir-scan p.52}

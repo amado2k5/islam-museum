@@ -10,8 +10,8 @@ The angels of reinforcement are the angels who descended to aid and strengthen t
 
 ## In the Qur'an
 - [[passage/quran-8-9|Al-Anfal 9]] and [[passage/quran-8-12|Al-Anfal 12]]: "when you sought help from your Lord and He answered you: I will reinforce you with a thousand angels, rank upon rank" — in them the reinforcement at Badr with a thousand angels {cite:tanzil-quran}.
-- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]], and [[passage/quran-3-125|Al 'Imran 125]]: "And God indeed aided you at Badr while you were weak... when He said to the believers: is it not enough for you that your Lord should reinforce you with three thousand angels, sent down?" — in them the promise of reinforcement with the three thousand {cite:tanzil-quran}.
-- [[passage/quran-9-25|At-Tawba 25]] and [[passage/quran-9-26|At-Tawba 26]]: "God has indeed granted you victory... on the day of Hunayn when your great numbers pleased you... so God sent down His tranquility upon His Messenger and the believers, and sent down hosts you did not see, and punished those who disbelieved" — in them the reinforcement at Hunayn {cite:tanzil-quran}.
+- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]], and [[passage/quran-3-125|Al 'Imran 125]] — in them the promise of reinforcement with the three thousand {cite:tanzil-quran}.
+- [[passage/quran-9-25|At-Tawba 25]] and [[passage/quran-9-26|At-Tawba 26]] — in them the reinforcement at Hunayn {cite:tanzil-quran}.
 - [[passage/quran-9-40|At-Tawba 40]]: "and had it not been for a decree from God that preceded, you would have been touched with a great punishment for what you took" — in it a reference to God's victory {cite:tanzil-quran}.
 
 ## In hadith

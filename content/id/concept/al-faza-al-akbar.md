@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Kepanikan terbesar adalah ungkapan Al-Qur'an dalam Surah Al-Anbiya: "Kepanikan terbesar tidak akan membuat mereka berduka, dan malaikat-malaikat akan menerima mereka. Inilah Hari Kalian yang dijanjikan kepadamu." ([[passage/quran-21-103|Panik Terbesar]] {cite:tafsir-ibn-kathir}.
+Kepanikan terbesar adalah ungkapan Al-Qur'an dalam Surah Al-Anbiya: ayat tentang orang-orang saleh dilindungi dari kengerian terbesar dan disambut malaikat dengan kabar gembira ([[passage/quran-21-103|Panik Terbesar]] {cite:tafsir-ibn-kathir}.
 
 ## Dalam interpretasi
 Para komentator berbeda pendapat dalam penamaannya: dikatakan sebagai teror terbesar pada Hari Kebangkitan, yang lain mengatakan itu adalah hembusan napas, dan dikatakan kengerian pengumpulan secara umum; makna bulat adalah bahwa mereka yang mendahului mereka dari Allah Yang Maha Indah tidak akan bersedih oleh kengerian itu {cite:tafsir-ibn-kathir}, {cite:mufhim-qurtubi-v7}, {cite:tafsir-tabari-shakir-v16}.

@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Les anges de Zakariya sont ceux qui l'ont appelé dans le mihrab avec les bonnes nouvelles de Yahya, comme dans [[passage/quran-3-39|Al 'Imran 39]], [[passage/quran-19-2|Maryam 2]], [[passage/quran-21-89|Al-Anbiya' 89]] et [[passage/quran-21-90|Al-Anbiya' 90]]. Ils comptent parmi les plus clairement ce qui est issu des rencontres des anges avec les humains dans le Coran {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## L'histoire dans le Coran
-- [[passage/quran-3-39|Al 'Imran 39]] : « Alors Zakariya appela son Seigneur et dit : Mon Seigneur, accorde-moi de Toi de la bonne progéniture ; en effet Tu es l'Auditeur de la supplication » — et dans cette phrase Zakariya appelle son Seigneur par supplication {cite:tanzil-quran}.
-- [[passage/quran-3-40|Al 'Imran 40]] : « Alors les anges l'appelèrent alors qu'il se tenait en prière dans le mihrab » — et dans celui-ci, l'appel des anges à lui pendant qu'il se tenait en prière dans le mihrab {cite:tanzil-quran}.
-- [[passage/quran-3-41|Al 'Imran 41]] : « Il dit : Mon Seigneur, mes os se sont en effet affaiblis » — et dans ce texte la raison de son incapacité {cite:tanzil-quran}.
+- [[passage/quran-3-39|Al 'Imran 39]] — et dans cette phrase Zakariya appelle son Seigneur par supplication {cite:tanzil-quran}.
+- [[passage/quran-3-40|Al 'Imran 40]] — et dans celui-ci, l'appel des anges à lui pendant qu'il se tenait en prière dans le mihrab {cite:tanzil-quran}.
+- [[passage/quran-3-41|Al 'Imran 41]] — et dans ce texte la raison de son incapacité {cite:tanzil-quran}.
 - [[passage/quran-19-2|Maryam 2]] à [[passage/quran-19-15|Maryam 15]] : l'histoire de Zakariya dans la sourate Maryam, et dans celle-ci son venue à Maryam avec miséricorde {cite:tanzil-quran}.
 - [[passage/quran-21-89|Al-Anbiya' 89]] et [[passage/quran-21-90|Al-Anbiya' 90]] : « Mais lorsqu'il vint à lui, son Seigneur l'appela : Ô Zakariya, nous te donnons la bonne nouvelle d'un fils nommé Yahya » — et en elle les bonnes nouvelles de Yahya expressément {cite:tanzil-quran}.
 

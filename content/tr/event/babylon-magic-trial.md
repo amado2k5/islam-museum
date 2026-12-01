@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ayette ne belirtiliyor?
-Kur'an, Yahudilerin ve Hristiyanların takipçilerini kınama bağlamında şöyle buyurmaktadır: “Süleyman inkâr etmedi, fakat cinler inkâr ettiler; insanlara sihir ve Babil'de Harut ve Marut adlı iki meleğe vahyedilenleri öğrettiler. Fakat onlar, ‘Biz sadece bir imtihanız, inkâr etmeyin’ demeden kimseye öğretmediler.” ([[passage/quran-2-102|Bakara 102]])
+Kur'an, Yahudilerin ve Hristiyanların takipçilerini kınama bağlamında Süleyman'ın küfürden uzak oluşunu, şeytanların insanlara sihir öğretmesini ve Babil'deki iki meleğin haberini anlatmaktadır. ([[passage/quran-2-102|Bakara 102]])
 
 ## Sınavın anlamı
 [[passage/quran-2-102|Bakara Suresi 102]]. ayet bağlamında, “Kim Allah'a sımsıkı bağlanırsa, doğru yola hidayet edilmiş olur” buyurmuştur.

@@ -9,11 +9,11 @@ translators: []
 سجود الملائكة لآدم هو السجود الذي أمر الله به الملائكة حين خلق آدم وأسكنه الجنة، كما في [[passage/quran-2-34|البقرة 34]] و[[passage/quran-7-11|الأعراف 11]] و[[passage/quran-15-29|الحجر 29]] و[[passage/quran-17-61|الإسراء 61]]. هو من أوضح ما ورد من لقاءات الملائكة بالبشر في القرآن {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## في القرآن
-- [[passage/quran-2-30|البقرة 30]]: «وإذ قال ربك للملائكة إني جاعل في الأرض خليفة» — وفيها خطاب الله للملائكة {cite:tanzil-quran}.
+- [[passage/quran-2-30|البقرة 30]] — وفيها خطاب الله للملائكة {cite:tanzil-quran}.
 - [[passage/quran-2-31|البقرة 31]] و[[passage/quran-2-32|البقرة 32]] و[[passage/quran-2-33|البقرة 33]] و[[passage/quran-2-34|البقرة 34]]: في سياق خلق آدم وإسكانه الجنة وأمر الملائكة بالسجود له {cite:tanzil-quran}.
-- [[passage/quran-7-11|الأعراف 11]] و[[passage/quran-7-12|الأعراف 12]]: «ولما قلنا للملائكة اسجدوا لآدم فسجدوا إلا إبليس أبى» — وفيها سجود الملائكة وامتناع إبليس {cite:tanzil-quran}.
-- [[passage/quran-15-29|الحجر 29]] و[[passage/quran-15-30|الحجر 30]] و[[passage/quran-15-31|الحجر 31]]: «فلما سويته ونفخت فيه من روحي فقعوا له ساجدين * فسجد الملائكة كلهم أجمعون * إلا إبليس أبى أن يكون مع الساجدين» {cite:tanzil-quran}.
-- [[passage/quran-17-61|الإسراء 61]]: «وإذ قلنا للملائكة اسجدوا لآدم فسجدوا إلا إبليس قال أأسجد لمن خلقت طيناً» {cite:tanzil-quran}.
+- [[passage/quran-7-11|الأعراف 11]] و[[passage/quran-7-12|الأعراف 12]] — وفيها سجود الملائكة وامتناع إبليس {cite:tanzil-quran}.
+- [[passage/quran-15-29|الحجر 29]] و[[passage/quran-15-30|الحجر 30]] و[[passage/quran-15-31|الحجر 31]]: ⁦(في سجود الملائكة لآدم وإباء إبليس)⁩ {cite:tanzil-quran}.
+- [[passage/quran-17-61|الإسراء 61]]: ⁦(في سجود الملائكة لآدم وإباء إبليس لأنه خلق من نار)⁩ {cite:tanzil-quran}.
 - [[passage/quran-18-50|الكهف 50]] و[[passage/quran-20-116|طه 116]] و[[passage/quran-38-71|ص 71]] و[[passage/quran-38-72|ص 72]] و[[passage/quran-38-73|ص 73]] و[[passage/quran-38-74|ص 74]] و[[passage/quran-38-75|ص 75]] و[[passage/quran-38-76|ص 76]]: في سياق امتناع إبليس وذمه {cite:tanzil-quran}.
 
 ## في الحديث

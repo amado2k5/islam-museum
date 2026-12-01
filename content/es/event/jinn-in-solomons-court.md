@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local m
 El Corán relata que Salomón le dijo a su pueblo, una vez que los genios habían escrito para él todo lo que les había ordenado, y menciona que los genios trabajaban para él en todo lo que él deseara: altas construcciones, esculturas y grandes cuencos similares a depósitos; también que algunos de ellos se dedicaban a la pesca para él en el mar y otros a cualquier otra tarea que el rey deseara {cite:tanzil-quran} [[passage/quran-34-12|Saba’ 12]].
 
 ## La voz de los genios
-En la narración de Sheba, Salomón escucha la voz de un genio que le promete: “Te lo traeré antes de que tu mirada regrese” —refiriéndose al traslado del trono de Bilqis—, y Salomón se asombra y dice: “Esto es una gracia de mi Señor, para ponerme a prueba y ver si soy agradecido o no” [[passage/quran-27-39|al-Naml 39]] [[passage/quran-27-40|al-Naml 40]].
+En la narración de Sheba, Salomón escucha la voz de un genio que le promete: “Te lo traeré antes de que tu mirada regrese” —refiriéndose al traslado del trono de Bilqis—, y Salomón se asombra y dice el versículo sobre la promesa de un poderoso yinn de traer el trono de la reina antes de que Salomón se levantara de su asiento [[passage/quran-27-39|al-Naml 39]] [[passage/quran-27-40|al-Naml 40]].
 
 ## En la sura Sad
 La sura Sad relata que ejércitos de genios, hombres y aves fueron puestos a trabajar para Salomón, y que ellos “trabajaban para él en todo lo que él deseara: altas construcciones, esculturas y grandes cuencos similares a depósitos” [[passage/quran-38-36|Sad 36]] [[passage/quran-38-37|Sad 37]].

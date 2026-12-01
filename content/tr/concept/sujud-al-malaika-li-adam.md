@@ -10,11 +10,11 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Meleklerin Adem'e secdede etmesi, Tanrı'nın Adem'i yaratıp cennete yerleştirdiğinde meleklere gerçekleştirmelerini emrettiği secdedir; yani [[passage/quran-2-34|Al-Baqarah 34]] و [[passage/quran-7-11|Gümrük 11]] و [[passage/quran-15-29|El-Hijr 29]] و [[passage/quran-17-61|El-İsra 61]]. Kur'an'da meleklerin insanlarla buluşmalarına yapılan en açık referanslardan biridir. {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Kur'an'da
-- [[passage/quran-2-30|El-Bekarah 30]]: "Ve [unutma] Rabbin meleklere şöyle dediğinde: 'Yeryüzünde bir vekil yapacağım.'" — İşte bu, Allah'ın meleklere yaptığı hitabdır. {cite:tanzil-quran}.
+- [[passage/quran-2-30|El-Bekarah 30]] — İşte bu, Allah'ın meleklere yaptığı hitabdır. {cite:tanzil-quran}.
 - [[passage/quran-2-31|Al-Baqarah 31]] و [[passage/quran-2-32|El-Bekarah 32]] و [[passage/quran-2-33|El-Bekara 33]] و [[passage/quran-2-34|Al-Baqarah 34]]: Adem'in yaratılışı, cennette yaşaması ve meleklerin ona secde etmeleri emri bağlamında {cite:tanzil-quran}.
-- [[passage/quran-7-11|Gümrük 11]] و [[passage/quran-7-12|Gümrük 12]]: "Ve biz meleklere, 'Adem'e secde edin' dediğimizde, onlar secde etti, sadece İblis reddetti." — Ve bunda, meleklerin secdesi ve İblis reddi {cite:tanzil-quran}.
-- [[passage/quran-15-29|El-Hijr 29]] و [[passage/quran-15-30|Al-Hajar 30]] و [[passage/quran-15-31|Hicr 31]]: "Bunu yapıp ruhumu içine üflediğimde, onlar onun önünde secde ederek yere çöktüler * Böylece tüm melekler birlikte secde etti * İblis hariç, o secdecilerle birlikte olmayı reddetti." {cite:tanzil-quran}.
-- [[passage/quran-17-61|El-İsra 61]]: "Ve meleklere, 'Adem'e secde et,' dediğimizde, onlar sadece İblis secdede oldular. O dedi ki, 'Kilden yarattığın kişiye secde edeyim mi?'" {cite:tanzil-quran}.
+- [[passage/quran-7-11|Gümrük 11]] و [[passage/quran-7-12|Gümrük 12]] — Ve bunda, meleklerin secdesi ve İblis reddi {cite:tanzil-quran}.
+- [[passage/quran-15-29|El-Hijr 29]] و [[passage/quran-15-30|Al-Hajar 30]] و [[passage/quran-15-31|Hicr 31]]: (meleklerin Âdem'e secde etmesi ve İblis'in kaçınması hakkındaki ayet) {cite:tanzil-quran}.
+- [[passage/quran-17-61|El-İsra 61]]: (meleklerin Âdem'e secdesi ve İblis'in kendi aslını gerekçe göstererek kaçınması hakkındaki ayet) {cite:tanzil-quran}.
 - [[passage/quran-18-50|Mağara 50]] و [[passage/quran-20-116|Taha 116]] و [[passage/quran-38-71|ص 71]] و [[passage/quran-38-72|ص 72]] و [[passage/quran-38-73|ص 73]] و [[passage/quran-38-74|ص 74]] و [[passage/quran-38-75|ص 75]] و [[passage/quran-38-76|ص 76]]: İblis'in reddi ve suçlaması bağlamında {cite:tanzil-quran}.
 
 ## Hadislerde

@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Malik adalah nama yang disebutkan dalam hadis untuk raja bendahara Neraka, seperti yang diceritakan oleh al-Tirmidhi, Musnad Ahmad, dan lainnya. Al-Qur'an menyebutkan harta Neraka tanpa menyebutkannya secara eksplisit: [[passage/quran-39-71|Az-Zumar 71]]. Ibn Kathir menggabungkan narasi dalam hadits dengan ibu jari Al-Qur'an dan menganggap penjaga api adalah Malik {cite:tafsir-ibn-kathir}.
 
 ## Dalam Al-Qur'an
-- [[passage/quran-39-71|Az-Zumar 71]]: "Dan mereka yang tidak percaya akan diusir ke Neraka dalam kelompok-kelompok..." Dan dia berkata kepada mereka, "Penjaganya, janganlah utusan datang kepadamu..." — Dan dalam frasa ini adalah "hartanya," yang berarti hartanya, yang merupakan bentuk jamak, bukan tunggal, dan Ibn Kathir berkata bahwa bendahara api adalah Malik dalam hadis {cite:tafsir-ibn-kathir}.
-- [[passage/quran-32-11|Sujud 11]]: "Katakanlah, 'Malaikat Kematian, yang telah dipercayakan kepadamu, akan membawa engkau pergi; maka kepada Tuhanmu engkau akan dikembalikan'" — penyebutan di sini merujuk pada Malaikat Kematian, bukan pada penjaga Api, tetapi menetapkan bahwa setiap urusan akhirat memiliki {cite:tanzil-quran} yang ditetapkan.
+- [[passage/quran-39-71|Az-Zumar 71]] Dan dia berkata kepada mereka, "Penjaganya, janganlah utusan datang kepadamu..." — Dan dalam frasa ini adalah "hartanya," yang berarti hartanya, yang merupakan bentuk jamak, bukan tunggal, dan Ibn Kathir berkata bahwa bendahara api adalah Malik dalam hadis {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|Sujud 11]] — penyebutan di sini merujuk pada Malaikat Kematian, bukan pada penjaga Api, tetapi menetapkan bahwa setiap urusan akhirat memiliki {cite:tanzil-quran} yang ditetapkan.
 - [[passage/quran-74-48|Al-Muddathir 48]], [[passage/quran-56-52|Al-Waqi'a 52]], dan [[passage/quran-56-53|Al-Waqi'a 53]] dalam konteks hukuman bagi kaum kafir — dan mereka memuat adegan hukuman tanpa nama Khazin {cite:tanzil-quran}.
 
 ## Dalam Hadis

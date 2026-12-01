@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Malik es el nombre que aparece en el hadiz para el ángel que es el guardián del Infierno, narrado por al-Tirmidhi, Musnad Ahmad y otros. El Corán menciona a los guardianes del Infierno sin nombrarlos en un lugar explícito: [[passage/quran-39-71|Az-Zumar 71]], e Ibn Kathir se une entre lo narrado en el hadiz y la partida sin nombre del Corán, haciendo del guardián del Fuego Malik {cite:tafsir-ibn-kathir}.
 
 ## En el Corán
-- [[passage/quran-39-71|Az-Zumar 71]]: "y los que no creen son llevados al infierno en grupos... y les dice: 'Oh guardianes de él, ¿no vinieron vuestros mensajeros a vosotros...'" — y en él "guardianes de él" (khazana-ha) es plural y no singular, y en esto Ibn Kathir dijo que el guardián del fuego es Malik en hadiz {cite:tafsir-ibn-kathir}.
-- [[passage/quran-32-11|As-Sajda 11]]: «Di: el ángel de la muerte al que se te ha confiado te llevará, y luego volverás a tu Señor — aquí se menciona al Ángel de la Muerte, no al guardián del Fuego, pero establece que para todo asunto del Más allá hay uno {cite:tanzil-quran}.
+- [[passage/quran-39-71|Az-Zumar 71]] — y en él "guardianes de él" (khazana-ha) es plural y no singular, y en esto Ibn Kathir dijo que el guardián del fuego es Malik en hadiz {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|As-Sajda 11]] — aquí se menciona al Ángel de la Muerte, no al guardián del Fuego, pero establece que para todo asunto del Más allá hay uno {cite:tanzil-quran}.
 - [[passage/quran-74-48|Al-Muddaththir 48]], [[passage/quran-56-52|Al-Waqi'a 52]] y [[passage/quran-56-53|Al-Waqi'a 53]] en el contexto de la recompensa de los incrédulos — y en ellas hay escenas de castigo sin el nombre de un guardián {cite:tanzil-quran}.
 
 ## En los hadices

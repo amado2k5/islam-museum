@@ -14,7 +14,7 @@ El-Nasi': İslam öncesi dönemin insanları, kutsal ayları savaş ve ticaret i
 Bu manipülasyon, Hicra'nın onuncu yılındaki Hac hacının gerçekliğine denk gelmesine kadar devam etti; Peygamber Veda Hacını ve ayları orijinal sistemine {cite:mubarakpuri-raheeq} göre gerçekleştirdi.
 
 ## Kur'an'da
-Yüce Allah şöyle dedi: "Gerçekten kadın sadece kâr artmasıdır. Kâr olanlar, Allah'ın yasakladığı bir bekleme süresini üstlenmek için bunu genel olarak yasak yapar ve genel olarak yasaklarlar." ([[passage/quran-9-37|Tevbe 37]]) {cite:mubarakpuri-raheeq}.
+Yüce Allah şöyle dedi: haram ayı erteleme uygulaması; Allah'ın haram kıldığını helal sayan küfürde bir artış hakkındaki ayet ([[passage/quran-9-37|Tevbe 37]]) {cite:mubarakpuri-raheeq}.
 
 ## Genç ziyaretçiler için
 İnsanlar kutsal ayların sırasını istedikleri zaman değiştirirlerdi, bu yüzden Kur'an ayları sabit sayılarına göre belirledi ve bu sayı hiç değişmezdi.

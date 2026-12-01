@@ -12,7 +12,7 @@ Mika'il is the angel charged with provision, rain and vegetation in the view of 
 "Mika'il" with tanwin on the mīm, a fatha on the kāf and a sukūn on the alif; it is also said "Mīkāl" in another reading. The scholars differed on its derivation: some said it is non-Arabic or Aramaic in origin, and some said from "maka" meaning strength; no settled Arabic derivation is found in the tradition as in "Jibril" {cite:tafsir-ibn-kathir}.
 
 ## In the Qur'an
-- He is mentioned by name in only one verse: {whoever is an enemy to God and His angels and His messengers and Jibril and Mīkāl} [[passage/quran-2-98|Al-Baqara 98]]; and it is read "Mīkā'īl", "Mīkāl" and "Mīkā'īl" in the readings.
+- He is mentioned by name in only one verse: the warning against enmity toward God, His angels, His messengers, Jibril and Mīkāl [[passage/quran-2-98|Al-Baqara 98]]; and it is read "Mīkā'īl", "Mīkāl" and "Mīkā'īl" in the readings.
 - No act of his is known in the Qur'an by name; rather his charge is known from books of tafsir and hadith: in the exegetes' view he is the angel of provision and rain {cite:tafsir-ibn-kathir}.
 
 ## In hadith and reports

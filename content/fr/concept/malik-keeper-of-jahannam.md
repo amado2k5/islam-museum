@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Malik est le nom qui est apparu dans les hadiths pour l'ange qui est le gardien de l'Enfer, comme le racontent al-Tirmidhi, Musnad Ahmad et d'autres. Le Coran mentionne les gardiens de l'Enfer sans les nommer à un endroit précis : [[passage/quran-39-71|Az-Zumar 71]], et Ibn Kathir s'interpose entre ce qui est narré dans le hadith et le départ non nommé du Coran, faisant du gardien du Feu Malik {cite:tafsir-ibn-kathir}.
 
 ## Dans le Coran
-- [[passage/quran-39-71|Az-Zumar 71]] : « et ceux qui ne croient pas sont chassés en groupe en enfer... et Il leur dit : 'Ô gardiens de celui-ci, vos messagers ne vous sont-ils pas venus...' » — et dans ce texte « gardiens de ce feu » (khazana-ha) est un pluriel et non un singulier, et à ce sujet Ibn Kathir dit que le gardien du Feu est Malik dans le hadith {cite:tafsir-ibn-kathir}.
-- [[passage/quran-32-11|As-Sajda 11]] : « Dis : l'ange de la mort qui t'est confié te prendra, et à ton Seigneur tu retourneras » — la mention ici porte sur l'Ange de la Mort, non sur le gardien du Feu, mais elle établit que pour chaque affaire de l'Au-delà il y en a une seule confiée {cite:tanzil-quran}.
+- [[passage/quran-39-71|Az-Zumar 71]] — et dans ce texte « gardiens de ce feu » (khazana-ha) est un pluriel et non un singulier, et à ce sujet Ibn Kathir dit que le gardien du Feu est Malik dans le hadith {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|As-Sajda 11]] — la mention ici porte sur l'Ange de la Mort, non sur le gardien du Feu, mais elle établit que pour chaque affaire de l'Au-delà il y en a une seule confiée {cite:tanzil-quran}.
 - [[passage/quran-74-48|Al-Muddaththir 48]], [[passage/quran-56-52|Al-Waqi'a 52]] et [[passage/quran-56-53|Al-Waqi'a 53]] dans le contexte de la récompense des mécréants — et dans ces lieux figurent des scènes de punition sans la désignation d'un gardien {cite:tanzil-quran}.
 
 ## Dans les hadiths

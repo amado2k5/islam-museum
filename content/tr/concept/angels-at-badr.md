@@ -10,10 +10,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Kur'an, Bedr gününde meleklerin sağlanmasından bahsederken [[person/rashid-rida|, Ridha]] [[passage/quran-8-9|Enfal Suresi 9]]'dan [[passage/quran-8-14|14']] e kadar olan ayetlerin yorumlarını sunar: Melekler savaştı mı, yoksa onların sağlanması sadece iyi haber ve kalplerin güçlendirilmesi miydi? {cite:tafsir-manar-v09 p.512}
 
 ## Kur'an'da
-- [[passage/quran-8-9|El-Enfal 9]]: "Rabbine yardım için yalvardığında, O sana cevap verdi. Gerçekten de seni bin melekle güçlendireceğim, onları takip edeceğim" — ve bu melekte Bedr'e bin melek {cite:tanzil-quran} verilmiştir.
-- [[passage/quran-8-12|El-Enfal 12]]: "Rabbiniz meleklere şöyle vahamet etti: 'Gerçekten ben sizinleyim, iman edenler, sağlam kalın. İnfir olmayanların kalplerine korku salırım.'" — Onda Allah meleklere onlarla olduğunu vahyetti {cite:tanzil-quran}.
+- [[passage/quran-8-9|El-Enfal 9]] — ve bu melekte Bedr'e bin melek {cite:tanzil-quran} verilmiştir.
+- [[passage/quran-8-12|El-Enfal 12]] — Onda Allah meleklere onlarla olduğunu vahyetti {cite:tanzil-quran}.
 - [[passage/quran-8-56|El-Enfal 56]]: "Gerçekten de kâfir olanlar, Allah'ın yolundan sapmak için mal-varlıklarını harcarlar..." — Ve bu bağlamda savaş {cite:tanzil-quran}.
-- [[passage/quran-3-123|El-İmran 123]], [[passage/quran-3-124|İmran 124]] ve [[passage/quran-3-125|İmran 125]]: "Ve Allah size Bedr'de aşağılanırken yardım etti..." Müminlere, 'Rabbinizin size üç bin meleği peygamber olarak güçlendirmesi yetmiyor mu?' derken—ve bu vaatte üç bin erzak vaat etti. {cite:tanzil-quran}.
+- [[passage/quran-3-123|El-İmran 123]], [[passage/quran-3-124|İmran 124]] ve [[passage/quran-3-125|İmran 125]] Müminlere, 'Rabbinizin size üç bin meleği peygamber olarak güçlendirmesi yetmiyor mu?' derken—ve bu vaatte üç bin erzak vaat etti. {cite:tanzil-quran}.
 
 ## Hadislerde
 - El-Buhari'nin Bedr Günü'nü anlatan rivayetinde: "Gerçekten Allah seni bin melekle destekleyecektir" {cite:sahih-al-bukhari}.

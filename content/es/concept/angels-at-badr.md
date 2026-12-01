@@ -10,10 +10,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 El Corán habla del refuerzo de los ángeles en el día de Badr, y [[person/rashid-rida|Rida]] presenta en su tafsir de [[passage/quran-8-9|Al-Anfal 9]] a [[passage/quran-8-14|14]] el desacuerdo de los exegetas: ¿lucharon los ángeles o fue su refuerzo una buena noticia y un fortalecimiento de corazones? {cite:tafsir-manar-v09 p.512}
 
 ## En el Corán
-- [[passage/quran-8-9|Al-Anfal 9]]: «cuando pediste ayuda a tu Señor y Él te respondió: Te reforzaré con mil ángeles, fila tras fila» — en ella el refuerzo en Badr con mil ángeles {cite:tanzil-quran}.
-- [[passage/quran-8-12|Al-Anfal 12]]: «cuando tu Señor reveló a los ángeles: Yo estoy contigo, así firmes a los que creen; Arrojaré terror en los corazones de los que no creen» — en ello Dios reveló a los ángeles que estaba con ellos {cite:tanzil-quran}.
+- [[passage/quran-8-9|Al-Anfal 9]] — en ella el refuerzo en Badr con mil ángeles {cite:tanzil-quran}.
+- [[passage/quran-8-12|Al-Anfal 12]] — en ello Dios reveló a los ángeles que estaba con ellos {cite:tanzil-quran}.
 - [[passage/quran-8-56|Al-Anfal 56]]: «los que no creen gastan su riqueza para apartar el camino de Dios...» — en el contexto de la guerra {cite:tanzil-quran}.
-- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]] y [[passage/quran-3-125|Al 'Imran 125]]: "Y Dios realmente os ayudó en Badr mientras estabais débiles... cuando dijo a los creyentes: ¿no os basta que vuestro Señor os reforcen con tres mil ángeles, enviados abajo?» — en ellos la promesa de refuerzo con los tres mil {cite:tanzil-quran}.
+- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]] y [[passage/quran-3-125|Al 'Imran 125]]: el versículo sobre la victoria de Badr y el refuerzo de los creyentes por los ángeles — en ellos la promesa de refuerzo con los tres mil {cite:tanzil-quran}.
 
 ## En los hadices
 - En una narración de al-Bukhari sobre la descripción del día de Badr, "Dios te reforzó con mil ángeles" {cite:sahih-al-bukhari}.

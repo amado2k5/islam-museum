@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Al-Raqib y al-Atid son los nombres de dos ángeles que escriben la obra del siervo, a su derecha y a su izquierda, como en [[passage/quran-50-17|Qad 17]] y [[passage/quran-50-18|Qad 18]]. Y en los hadices se les nombraban expresamente por ambos nombres, y se describían como que estaban sobre el cuello del siervo y no lo dejaban {cite:jami-al-tirmidhi} {cite:sunan-abi-dawud}.
 
 ## En el Corán
-- [[passage/quran-50-17|Qaf 17]]: «Cuando reciben los dos receptores, a la derecha y a la izquierda, sentados listos» — y en él los dos ángeles reciben a la derecha y a la izquierda del siervo {cite:tanzil-quran}.
-- [[passage/quran-50-18|Qaf 18]]: "No pronuncia ni una palabra, sino que con él hay un vigilante, un vigilante" — y en ella "vigilante" (raqib) y "listo" (atid) con ambos nombres, y son los mismos que los flautistas {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|Qaf 17]] — y en él los dos ángeles reciben a la derecha y a la izquierda del siervo {cite:tanzil-quran}.
+- [[passage/quran-50-18|Qaf 18]] — y en ella "vigilante" (raqib) y "listo" (atid) con ambos nombres, y son los mismos que los flautistas {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 - Y en tafsir "los dos receptores" son al-Raqib y al-Atid, y escriben cada palabra {cite:tafsir-ibn-kathir}.
 
 ## En los hadices

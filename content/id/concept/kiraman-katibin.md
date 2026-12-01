@@ -13,8 +13,8 @@ Para ahli Taurat mulia adalah malaikat yang dipercayakan untuk mencatat perbuata
 - [[passage/quran-82-10|Al-Infitar 10]]: "Dan apa yang kamu tahu tentang penyerang? * Dia adalah bintang yang tajam" — dan dalam interpretasi, penyerang adalah bintang atau raja.
 - [[passage/quran-82-11|Al-Infitar 11]]: "Setiap jiwa memiliki pelindung atas apa yang dipegangnya" — di mana setiap jiwa memiliki pelindung dari antara para malaikat {cite:tanzil-quran}.
 - [[passage/quran-82-12|Al-Infitrar 12]]: "Jadi, ke mana Anda pergi?" — yang menimbulkan pertanyaan tentang akuntabilitas.
-- [[passage/quran-86-4|At-Tariq 4]]: "Setiap jiwa memiliki pelindung atas apa yang dimilikinya" — dan dalam tafsir, penjaga adalah raja yang dipercayakan untuk menulisnya {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-50-17|Kanon 17]] dan [[passage/quran-50-18|Kanon 18]]: "Ketika dua penerima berkumpul di kanan dan kiri mereka duduk * Tidak ada kata yang diucapkan kecuali bahwa dia memiliki seorang pengawas yang siap mengawasi" — dan di dalamnya terdapat penerima, pengamat, dan pengawas {cite:tanzil-quran}.
+- [[passage/quran-86-4|At-Tariq 4]] — dan dalam tafsir, penjaga adalah raja yang dipercayakan untuk menulisnya {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|Kanon 17]] dan [[passage/quran-50-18|Kanon 18]] — dan di dalamnya terdapat penerima, pengamat, dan pengawas {cite:tanzil-quran}.
 - [[passage/quran-54-52|Al-Qamar 52]], [[passage/quran-69-18|Al-Haqqa 18]], dan [[passage/quran-69-19|Al-Haqqa 19]] dalam konteks kesaksian kedua raja pada Hari Penghakiman {cite:tanzil-quran}.
 
 ## Dalam Hadis

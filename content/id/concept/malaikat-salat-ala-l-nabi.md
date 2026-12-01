@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Malaikat doa kepada Nabi adalah malaikat yang selalu mengirimkan berkat kepada Nabi, seperti dalam [[passage/quran-33-56|Al-Ahzab 56]] : "Sesungguhnya, Allah dan malaikat-Nya mengirimkan berkah kepada Nabi." Mereka adalah contoh paling jelas dari perbuatan malaikat yang disebutkan dalam Al-Qur'an {cite:tanzil-quran} dan {cite:tafsir-ibn-kathir}.
+Malaikat doa kepada Nabi adalah malaikat yang selalu mengirimkan berkat kepada Nabi, seperti dalam [[passage/quran-33-56|Al-Ahzab 56]] : (ayat tentang Allah dan para malaikat-Nya bershalawat kepada Nabi) Mereka adalah contoh paling jelas dari perbuatan malaikat yang disebutkan dalam Al-Qur'an {cite:tanzil-quran} dan {cite:tafsir-ibn-kathir}.
 
 ## Dalam Al-Qur'an
-- [[passage/quran-33-56|Al-Ahzab 56]]: "Sesungguhnya, Allah dan malaikat-Nya mengirimkan berkat kepada Nabi. Wahai kalian yang beriman, kirimkanlah berkah kepada-Nya dan berikanlah damai" — di mana Allah dan malaikat-Nya mengirimkan berkah kepada Nabi {cite:tanzil-quran}.
+- [[passage/quran-33-56|Al-Ahzab 56]] — di mana Allah dan malaikat-Nya mengirimkan berkah kepada Nabi {cite:tanzil-quran}.
 - Dalam Tafsir, 'doa' berasal dari Allah sebagai rahmat dan rahmat-Nya, dan dari malaikat adalah doa untuk rahmat dan berkat-Nya {cite:tafsir-ibn-kathir}.
 - Dalam narasi lain, "malaikat" dalam ayat tersebut adalah mereka yang mengirimkan berkat kepada Nabi setiap saat {cite:sahih-muslim}.
 

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Harut kimdir?
-Harut ve Marut, Babil'deki büyü hikayesinde bahsedilen iki isimdir; O'nun Süleyman'ın saltanatına kadar şeytanların okuduğuna inananları anlatan "Süleyman inkar etmedi, şeytanlar kâr ettiler, insanlara büyü öğrettiler" ([[passage/quran-2-102|Al-Baqarah 102]]) sözüyle.
+Harut ve Marut, Babil'deki büyü hikayesinde bahsedilen iki isimdir; O'nun Süleyman'ın saltanatına kadar şeytanların okuduğuna inananları anlatan Süleyman'ın küfürden uzak oluşu, şeytanların insanlara sihir öğretmesi ve Babil'deki iki melek hakkındaki ayet ([[passage/quran-2-102|Al-Baqarah 102]]) sözüyle.
 
 ## Özellikleri ile ilgili yorum farklılıkları
 Yorumcular Harut ve yoldaşlarının kökeni konusunda farklı görüşler sergiler: İbn Kathir ve diğerleri, onların insanları sınamak için Babil'e gönderilmiş krallar olduğunu savunurlar. Tanrı onları cezalandırana kadar büyü öğrettikleri, bazıları ise cinler veya insanlar arasında olduklarını söyler. Yorumlar, "ve Süleyman'ın hükümdarlığı sırasında şeytanların söylediklerini takip ettiler" ifadesini detaylandırır ve Süleyman zamanına atfedilen sihirli kitaplara atıfta bulunur {cite:tafsir-ibn-kathir} {cite:tanzil-quran}.

@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[passage/quran-97-4|Kadir Suresi 4'te]] belirtildiği gibi, Rablerinin izniyle her emri yerine getirerek o gece inenlerdir : "Melekler ve Ruh iner." Bunlar, Kur'an'da meleklerin en açık şekilde tarif edilen eylemleri arasındadır {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+[[passage/quran-97-4|Kadir Suresi 4'te]] belirtildiği gibi, Rablerinin izniyle her emri yerine getirerek o gece inenlerdir : (meleklerin ve Ruh'un Kadir gecesinde Rablerinin izniyle inmesi hakkındaki ayet) Bunlar, Kur'an'da meleklerin en açık şekilde tarif edilen eylemleri arasındadır {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Kur'an'da
-- [[passage/quran-97-1|Al-Qadr 1]], [[passage/quran-97-2|Al-Qadr 2]], [[passage/quran-97-3|Al-Qadr 3]], [[passage/quran-97-4|Al-Qadr 4]] ve [[passage/quran-97-5|Al-Qadr 5]] : “Melekler ve Ruh, Rablerinin izniyle her iş için inerler. Selam olsun” {cite:tanzil-quran} diye buyurulan Al-Qadr Suresi'nin tamamı.
+- [[passage/quran-97-1|Al-Qadr 1]], [[passage/quran-97-2|Al-Qadr 2]], [[passage/quran-97-3|Al-Qadr 3]], [[passage/quran-97-4|Al-Qadr 4]] ve [[passage/quran-97-5|Al-Qadr 5]] : (Kadir gecesinin tan yeri ağarana dek selâm oluşu hakkındaki ayet) {cite:tanzil-quran} diye buyurulan Al-Qadr Suresi'nin tamamı.
 - Yorumda ise “Ruh” burada Cebrail’dir ve melekler her emirle iner {cite:tafsir-ibn-kathir}.
 - Bir rivayette ise ayette geçen “melekler”, yeryüzündeki insanlara barış getirenlerdir {cite:tafsir-ibn-kathir}.
 

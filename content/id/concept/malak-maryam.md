@@ -11,9 +11,9 @@ Malaikat Maria adalah raja yang muncul kepadanya sebagai manusia dan memberinya 
 
 ## Kisah dalam Al-Qur'an
 - [[passage/quran-19-16|Maria 16]] sampai [[passage/quran-19-22|Maria 22]]: Kisah Maria dalam Surah Maryam, termasuk penolakannya dari keluarganya, pertemuan Roh, dan datangnya kerja keras {cite:tanzil-quran}.
-- [[passage/quran-19-17|Maria 17]]: "Maka Kami mengutus Roh Kami kepadanya, dan dia dapat muncul di hadapannya sebagai orang benar" — dan dalam dirinya, kerajaan tampak kepadanya sebagai manusia yang sempurna {cite:tanzil-quran}.
+- [[passage/quran-19-17|Maria 17]] — dan dalam dirinya, kerajaan tampak kepadanya sebagai manusia yang sempurna {cite:tanzil-quran}.
 - [[passage/quran-19-18|Maria 18]], [[passage/quran-19-19|Maria 19]], [[passage/quran-19-20|Maria 20]], [[passage/quran-19-21|Maria 21]], Maria [[passage/quran-19-22|22]]: Dalam konteks kisah Maria dan Kabar Sukacita {cite:tanzil-quran}.
-- [[passage/quran-3-42|Al-Imran 42]]: "Ketika para malaikat berkata, 'Ya Maria, Allah memberimu kabar baik tentang sebuah firman dari-Nya; nama-Nya adalah Mesias Yesus, putra Maria.'" — dan di dalamnya terdapat kabar baik tentang Yesus {cite:tanzil-quran}.
+- [[passage/quran-3-42|Al-Imran 42]] — dan di dalamnya terdapat kabar baik tentang Yesus {cite:tanzil-quran}.
 - [[passage/quran-3-43|Al-Imran 43]], [[passage/quran-3-44|Al-Imran 44]], [[passage/quran-3-45|Al-Imran 45]], [[passage/quran-3-46|Al-Imran 46]], Al-Imran 47 [[passage/quran-3-47|: Dalam konteks kisah Maria dalam Al-Imran {cite:tanzil-quran}]].
 
 ## Dalam Hadis
@@ -22,7 +22,7 @@ Malaikat Maria adalah raja yang muncul kepadanya sebagai manusia dan memberinya 
 
 ## Apa yang dia berikan padanya kabar baik
 - "Dengan firman dari-Nya, nama-Nya adalah Kristus, Yesus, putra Maria." Dalam [[passage/quran-3-42|Al-Imran 42]] — yaitu, Yesus {cite:tanzil-quran}.
-- "Bahwa Dia akan memberimu seorang anak laki-laki yang suci" dalam [[passage/quran-19-19|Maria 19]] — yang berarti Yesus {cite:tanzil-quran}.
+- ayat tentang kabar Jibril kepada Maryam tentang seorang anak laki-laki yang suci dalam [[passage/quran-19-19|Maria 19]] — yang berarti Yesus {cite:tanzil-quran}.
 - Dalam interpretasi, raja yang mewakilinya adalah Gabriel {cite:tafsir-ibn-kathir}.
 
 ## Menurut para komentator

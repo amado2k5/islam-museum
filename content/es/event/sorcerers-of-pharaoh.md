@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local m
 El faraón reunió a sus hechiceros y les dijo: “Reúnan para mí a todos los hechiceros más eruditos”. Se encontraron en el lugar y momento establecidos, y les preguntó: “¿Creen en aquel en quien creían antes, o creen en mí?”. Arrojaron sus cuerdas y sus bastones ante Moisés, y la gente vio lo que parecía ser magia moviéndose por sí sola [[passage/quran-7-113|al-A’raf 113]] [[passage/quran-7-116|al-A’raf 116]].
 
 ## El bastón de Moisés
-Entonces Moisés lanzó su bastón, y este devoró lo que ellos habían traído como magia; los hechiceros comprendieron que era obra de un rey, no de mortales, y dijeron: “Creemos en el Señor de Aarón y Moisés” [[passage/quran-7-120|al-A’raf 120]] [[passage/quran-20-70|Ta Ha 70]].
+Entonces Moisés lanzó su bastón, y este devoró lo que ellos habían traído como magia; los hechiceros comprendieron que era obra de un rey, no de mortales, y dijeron el versículo sobre la fe de los magos en el Señor de Aarón y Moisés tras ver la señal [[passage/quran-7-120|al-A’raf 120]] [[passage/quran-20-70|Ta Ha 70]].
 
 ## La fe bajo amenaza
 El faraón los amenazó con la crucifixión si no permanecían firmes en su apoyo; ellos respondieron: “Nunca preferiremos a ti sobre nuestros signos”, se postraron ante Dios, voluntariamente e involuntariamente, y el Corán registra que fueron de los primeros del pueblo del faraón en creer [[passage/quran-7-120|al-A’raf 120]] [[passage/quran-7-126|al-A’raf 126]].

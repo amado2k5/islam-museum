@@ -28,5 +28,5 @@ El-Sarraj, Sufilere karşı olanları iki gruba ayırır: bazıları sözlerinin
 - **Al-Shuhud (İkinci Tanıklık)**: Ezan sırasında 'ölüm bıçaklaması' ve köpekler havladığında 'Labbayk wa Saadik' dediğini duydum — kelimeleri alay olarak yorumladı.
 - **El-Nuri (İkinci Cevap)**: Müezzinin Allah'ı düşüncesizce anmaya ve ödül almaya kıskandığını, köpeğin ve her şeyin gösteriş yapmadan övgü verdiğini — sözü halkı arasında anlamına geri döndürdüğünü açıkladı.
 - **Tanıklar (Üçüncü Tanıklık)**: "Dün evimde Tanrı ile birlikteydim."
-- **El-Nuri (Üçüncü Cevap)**: [[passage/quran-50-16|16. ayetteki yakınlık]] ayetini alıntıladı — "Ve biz ona şah damarından daha yakınız" — Halife şöyle dedi: Nasıl isterseniz konuşun, o da hepsi ağlayana kadar konuştu.
+- **El-Nuri (Üçüncü Cevap)**: [[passage/quran-50-16|16. ayetteki yakınlık]] ayetini alıntıladı — (insanın yaratılışı, nefsinin fısıldadıklarını Allah'ın bilmesi ve ona çok yakın olması hakkındaki ayet) — Halife şöyle dedi: Nasıl isterseniz konuşun, o da hepsi ağlayana kadar konuştu.
 - **Ghulam Khalil (Samnun ve yoldaşlarına karşı)**: Bir kadın konseyinden zorla çıkarıldıktan sonra Samnun şöyle ifade verdi: "Bunlar sapkınlar ve kanları boynumda." Sultan, boyunlarının dövülmesini emretti, ta ki Allah onları kurtarana kadar. {cite:luma-sarraj-jadir-dar-al-fath p.546-553}
