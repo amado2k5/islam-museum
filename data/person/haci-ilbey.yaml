@@ -18,9 +18,10 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
+died: { edtf: "1363", calendar: julian, precision: year, note: "From Wikidata Q5637431 (P570, a statement with a reference: P854=http://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=922), item revision 2490866631, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/bal-kesir, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
 external_ids:
   wikidata: Q5637431
 provenance:
