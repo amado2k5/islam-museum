@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import * as THREE from "three/webgpu";
-import { AUTHORED_TYPES, authoredBuilding, extractBuilding, setAuthoredBuilding, type AuthoredType } from "../src/view/buildings";
+import { AUTHORED_TYPES, authoredBuilding, authoredPiece, extractBuilding, extractKit, setAuthoredBuilding, setAuthoredKit, type AuthoredType } from "../src/view/buildings";
 import { buildPlot, type PlotLook } from "../src/view/board";
 
 const look = (over: Partial<PlotLook>): PlotLook => ({ type: null, canal: 0, served: false, bathed: false, soy: 0, lined: false, rotation: false, wheel: false, ...over });
@@ -68,5 +68,55 @@ describe("the authored public buildings", () => {
       const total = piece.reduce((n, p) => n + tris(p.mesh), 0);
       expect(total).toBeLessThanOrEqual(4000);
     }
+  });
+});
+
+describe("the district kit", () => {
+  /** A stand-in kit file: one named group a piece, its primitives carrying the Blender material names. */
+  function fakeKit(entries: Record<string, Array<[string, number, number, number]>>): THREE.Object3D {
+    const root = new THREE.Group();
+    for (const [name, mats] of Object.entries(entries)) {
+      const piece = new THREE.Group();
+      piece.name = name;
+      for (const [m, r, g, b] of mats) {
+        const mesh = new THREE.Mesh(new THREE.BoxGeometry(2, 2, 2), new THREE.MeshStandardMaterial({ name: m }));
+        (mesh.material as THREE.MeshStandardMaterial).color.setRGB(r, g, b);
+        piece.add(mesh);
+      }
+      root.add(piece);
+    }
+    return root;
+  }
+
+  it("reads its named pieces apart, digit-suffixed materials folded into the game's own", () => {
+    const kit = extractKit(fakeKit({
+      "house-a": [["plaster", 0.8, 0.7, 0.6], ["fabric12", 0.9, 0.4, 0.1], ["plaster_dark", 0.6, 0.5, 0.4]],
+      "workshop-kilns": [["brick", 0.9, 0.6, 0.4]],
+      empty: [["unobtainium", 1, 0, 1]],
+    }));
+    expect([...kit.keys()].sort()).toEqual(["house-a", "workshop-kilns"]);
+    // plaster and plaster_dark share the game's plaster, so they land in one piece.
+    expect(kit.get("house-a")!.map((p) => p.material).sort()).toEqual(["fabric", "plaster"]);
+    // A file with nothing usable at all throws, so the caller keeps the code-made shapes.
+    expect(() => extractKit(fakeKit({ empty: [["unobtainium", 1, 0, 1]] }))).toThrow(/no usable pieces/);
+  });
+
+  it("a registered piece stands in a house plot's quarters, and the plot can build itself again", () => {
+    const procedural = buildPlot(4, 11, look({ type: "house" }));
+    const piece = extractBuilding(fakeModel([["plaster", 0.85, 0.8, 0.7]]), "house");
+    setAuthoredKit(new Map([
+      ["house-a", piece], ["house-b", piece], ["house-c", piece],
+      ["farmhouse", piece], ["workshop-hall", piece], ["workshop-kilns", piece], ["workshop-dyes", piece], ["workshop-store", piece],
+      ["granary-vaults", piece], ["granary-floor", piece], ["granary-store", piece],
+      ["caravanserai-range", piece], ["caravanserai-yard", piece], ["caravanserai-stables", piece],
+      ["mill-house", piece], ["fountain-kiosk", piece], ["cistern-vault", piece],
+      ["papermill-beater", piece], ["papermill-dry", piece], ["dyehouse-block", piece], ["dyehouse-vats", piece],
+      ["observatory-tower", piece], ["observatory-rooms", piece],
+    ]));
+    const withArt = buildPlot(4, 11, look({ type: "house" }));
+    expect(withArt.triangles).not.toBe(procedural.triangles);
+    const again = withArt.rebuild();
+    expect(again.triangles).toBe(withArt.triangles);
+    expect(authoredPiece("house-a")).not.toBeNull();
   });
 });

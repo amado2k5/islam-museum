@@ -12,7 +12,7 @@ import { BOX_NO_BOTTOM, BOX_SIDES, MeshBuilder, frame, subFrame, toWorld, type F
 import { CLOTH_TINTS, MeshSet, ROBE_TINTS, TURQUOISE, COBALT, WALL_TINTS, arcade, archPanel, door, house, pointedDome, roofShade, windowsOn, wing, type MaterialId } from "@im/worldkit/district/kit";
 import type { SceneMaterialId } from "@im/worldkit/district/generate";
 import { GRID_W, xyOf, type BuildingType } from "../rules";
-import { authoredBuilding, type AuthoredPiece } from "./buildings";
+import { authoredBuilding, authoredPiece, type AuthoredPiece } from "./buildings";
 import { BOARD, CANAL_BED, CANAL_LEVEL, CHANNEL_HALF, DIR_STEP, HALF, LANE_HALF, PLOT, QUAY, RIVER_LEVEL, RIVER_WIDTH, plotCentre, type Dir } from "./layout";
 
 // ---- What the generator is told about a plot -------------------------------------------------------------------------
@@ -167,6 +167,14 @@ type QuarterBuilder = (set: MeshSet, props: Props, f: Frame, rng: Rng, look: Plo
 
 const quarterHouse: QuarterBuilder = (set, props, f, rng, look) => {
   const h = QUARTER_HALF;
+  // The district kit's three houses: the pair, the courtyard house and the taller town house.
+  const art = authoredPiece(rng.chance(0.38) ? "house-b" : rng.chance(0.6) ? "house-a" : "house-c");
+  if (art) {
+    authored(set, f, art, 0, 0);
+    if (look.served) props.add(rng.chance(0.5) ? "palm-a" : "palm-b", f, rng.range(-2, 2), -h + 1.4, rng.range(0, 6), rng.range(0.6, 0.8));
+    if (look.bathed) props.add("tree", f, h - 1.2, -h + 1.6, rng.range(0, 6), rng.range(0.45, 0.6));
+    return;
+  }
   if (rng.chance(0.38)) {
     // Two narrower houses side by side.
     for (const side of [-1, 1]) {
@@ -223,7 +231,9 @@ const quarterFarm: QuarterBuilder = (set, props, f, rng, look, qi) => {
   }
   if (farmhouse) {
     const wall = scale(WALL_TINTS[3]!, rng.range(0.9, 1.05));
-    block(set, subFrame(f, h - 4.2, 0, -h + 4), rng, 0, 0, 6.4, 5.6, 3.1, wall, ROOF_TINT, 0.1);
+    const art = authoredPiece("farmhouse");
+    if (art) authored(set, f, art, 0, 0);
+    else block(set, subFrame(f, h - 4.2, 0, -h + 4), rng, 0, 0, 6.4, 5.6, 3.1, wall, ROOF_TINT, 0.1);
     // A stack of straw and a pair of palms by the house.
     set.of("fabric", f).revolve(f, h - 9.4, 0, -h + 3.2, (t) => [1.5 * Math.cos((t * Math.PI) / 2), 1.9 * Math.sin((t * Math.PI) / 2)], 9, 4, [0.95, 0.78, 0.4], [1.1, 0.92, 0.5]);
     props.add("palm-a", f, h - 1.2, -h + 8.2, rng.range(0, 6), rng.range(0.7, 0.9));
@@ -286,25 +296,37 @@ const quarterWorkshop: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const wall = scale(WALL_TINTS[rng.pick([1, 3, 7])]!, rng.range(0.9, 1.02));
   up(set.of("earth", f), f, -h - 0.6, -h - 0.6, h + 0.6, h + 0.6, 0.03, [0.74, 0.64, 0.5]);
   if (qi === 0) {
+    const art = authoredPiece("workshop-hall");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     block(set, f, rng, -1.5, -h + 5.2, 13, 9, 4.6, wall, ROOF_TINT, 0.15);
     // A lean-to on posts along the side.
     const wd = set.of("wood", f);
     for (const z of [-h + 2, -h + 8.4]) wd.box(f, h - 0.9, 0, z, 0.18, 2.9, 0.18, [0.5, 0.4, 0.3], BOX_SIDES);
     wd.box(f, h - 2.6, 2.9, -h + 5.2, 4.2, 0.14, 7.4, [0.62, 0.5, 0.36], 63);
+    }
   } else if (qi === 1) {
     // Two kilns and their fuel.
+    const art = authoredPiece("workshop-kilns");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     const br = set.of("brick", f);
     for (const [x, z, r] of [[-3.6, -2.4, 2.9], [3.4, 1.2, 2.4]] as const) {
       br.cylinder(f, x, 0, z, r, r, 1.3, 14, [0.9, 0.62, 0.44], false);
       br.revolve(f, x, 1.3, z, (t) => [r * Math.cos((t * Math.PI) / 2) * (1 - 0.18 * t), r * 1.05 * Math.sin((t * Math.PI) / 2)], 14, 6, [0.92, 0.64, 0.45], [0.5, 0.36, 0.28]);
       br.cylinder(f, x, 1.3 + r * 0.98, z, 0.42, 0.34, 0.9, 8, [0.4, 0.3, 0.24], true, [0.08, 0.07, 0.06]);
-      // A kiln at work smokes from its vent; a workshop without water in reach stands cold.
-      if (look.served) props.addSmoke(f, x, 1.3 + r * 0.98 + 0.95, z, r / 2.4);
     }
     const wd = set.of("wood", f);
     for (let i = 0; i < 3; i++) wd.box(f, -h + 2.2 + i * 2.3, 0, h - 2.4, 1.9, 0.9 + 0.3 * (i % 2), 3.2, [0.6, 0.46, 0.3], BOX_NO_BOTTOM, 0.75);
+    }
+    // A kiln at work smokes from its vent; a workshop without water in reach stands cold.
+    if (look.served) for (const [x, z, r] of [[-3.6, -2.4, 2.9], [3.4, 1.2, 2.4]] as const) props.addSmoke(f, x, 1.3 + r * 0.98 + 0.95, z, r / 2.4);
   } else if (qi === 2) {
     // Dye vats, and cloth drying on lines.
+    const art = authoredPiece("workshop-dyes");
+    if (art) {
+      authored(set, f, art, 0, 0);
+    } else {
     const st = set.of("ashlar", f);
     const dyes: Rgb[] = [CLOTH_TINTS[0]!, CLOTH_TINTS[1]!, CLOTH_TINTS[2]!, CLOTH_TINTS[3]!, CLOTH_TINTS[5]!, CLOTH_TINTS[6]!];
     for (let i = 0; i < 6; i++) {
@@ -323,11 +345,16 @@ const quarterWorkshop: QuarterBuilder = (set, props, f, rng, look, qi) => {
       face(fb, f, -h + 1.4, z, h - 1.4, z, 0.7, 2.5, scale(c, 1.3));
       face(fb, f, h - 1.4, z, -h + 1.4, z, 0.7, 2.5, c);
     }
+    }
   } else {
+    const art = authoredPiece("workshop-store");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     block(set, f, rng, -h + 3.6, -h + 3.2, 6.4, 5.4, 3.2, wall, ROOF_TINT, 0.1);
-    for (let i = 0; i < 14; i++) props.add("jar", f, 1 + (i % 5) * 1.5, -h + 1.2 + Math.floor(i / 5) * 1.5, rng.range(0, 6), rng.range(0.9, 1.25), JAR_TINT);
     const wd = set.of("wood", f);
     for (let i = 0; i < 4; i++) wd.box(f, -h + 2 + i * 3.6, 0, h - 2.6, 3, 0.5 + 0.35 * ((i + 1) % 2), 2.2, [0.58, 0.44, 0.28], BOX_NO_BOTTOM, 0.75);
+    }
+    for (let i = 0; i < 14; i++) props.add("jar", f, 1 + (i % 5) * 1.5, -h + 1.2 + Math.floor(i / 5) * 1.5, rng.range(0, 6), rng.range(0.9, 1.25), JAR_TINT);
   }
 };
 
@@ -417,20 +444,32 @@ const quarterGranary: QuarterBuilder = (set, props, f, rng, _look, qi) => {
   up(set.of("earth", f), f, -h - 0.6, -h - 0.6, h + 0.6, h + 0.6, 0.03, [0.8, 0.7, 0.54]);
   if (qi < 2) {
     // Two long vaulted stores side by side, their doors on the lane.
+    const art = authoredPiece("granary-vaults");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     const b = set.of("plaster", f);
     for (const side of [-1, 1]) {
       vault(b, f, side * 4.3, -0.8, 7.2, 2 * h - 2.2, 3.1, scale(wall, side === 1 ? 1 : 0.95));
-      door(set, f, side * 4.3, h - 1.9, 0, wall);
     }
+    }
+    for (const side of [-1, 1]) door(set, f, side * 4.3, h - 1.9, 0, wall);
   } else if (qi === 2) {
     // The threshing floor, with heaps of grain.
+    const art = authoredPiece("granary-floor");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     set.of("paving", f).cylinder(f, 0, 0, 0, 7.2, 7.2, 0.14, 24, [0.9, 0.84, 0.7], true);
     const g = set.of("fabric", f);
     for (const [x, z, r] of [[-2.6, -1.8, 2.1], [2.4, 0.6, 1.7], [-0.4, 3.2, 1.4]] as const) g.revolve(f, x, 0.14, z, (t) => [r * (1 - t), r * 0.72 * t], 12, 3, [1.2, 0.98, 0.5], [1.35, 1.12, 0.6]);
+    }
   } else {
+    const art = authoredPiece("granary-store");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     block(set, f, rng, -h + 3.6, -h + 3.2, 6.4, 5.6, 3.1, wall, ROOF_TINT, 0.1);
     const sk = set.of("fabric", f);
     for (let i = 0; i < 9; i++) sk.box(f, 1.2 + (i % 3) * 1.5, Math.floor(i / 6) * 0.55, -h + 1.4 + (Math.floor(i / 3) % 2) * 1.1, 1.2, 0.55, 0.8, [0.9, 0.8, 0.6], 63, 0.8);
+    }
     for (let i = 0; i < 8; i++) props.add("jar", f, -h + 1.2 + i * 1.5, h - 1.6, rng.range(0, 6), rng.range(1, 1.3), JAR_TINT);
   }
 };
@@ -534,18 +573,28 @@ const quarterCaravanserai: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const wall = scale(STONE, rng.range(0.92, 1.0));
   if (qi < 2) {
     // The lodging ranges round the yard, arcaded on the inner side, with a tall arched gate on the lane.
+    const art = authoredPiece("caravanserai-range");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     wing(set, f, 0, -h + 3.2, 2 * h - 1.2, 5.6, 5.2, wall, ROOF_TINT);
-    door(set, f, 0, -h + 6.0, 0, wall);
     arcadeWing(set, subFrame(f, 0, -h + 7.4, 0, 0), 0, 0, 2 * h - 3, 2.6, 3.4, scale(wall, 0.97), ROOF_TINT, 2.4);
+    }
+    door(set, f, 0, -h + 6.0, 0, wall);
   } else if (qi === 2) {
     // The yard: paving, a basin for the animals, and bales of goods.
     up(set.of("paving", f), f, -h, -h, h, h, 0.05, [0.9, 0.84, 0.72]);
+    const art = authoredPiece("caravanserai-yard");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     basin(set, f, 0, 0, 2.0);
     const g = set.of("fabric", f);
     for (let i = 0; i < 6; i++) g.box(f, -h + 2 + (i % 3) * 1.6, Math.floor(i / 3) * 0.7, h - 2.6, 1.3, 0.7, 1.0, CLOTH_TINTS[i % CLOTH_TINTS.length]!, 63, 0.85);
+    }
   } else {
     // Stables under a long roof, open to the yard.
-    wing(set, f, 0, h - 3.4, 2 * h - 1.2, 5.2, 3.6, scale(WALL_TINTS[3]!, 0.95), ROOF_TINT);
+    const art = authoredPiece("caravanserai-stables");
+    if (art) authored(set, f, art, 0, 0);
+    else wing(set, f, 0, h - 3.4, 2 * h - 1.2, 5.2, 3.6, scale(WALL_TINTS[3]!, 0.95), ROOF_TINT);
     props.add("tree", f, -h + 2.4, -h + 2.4, rng.range(0, 6), look.served ? 0.7 : 0.5);
   }
 };
@@ -555,7 +604,10 @@ const quarterMill: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const wall = scale(LIME, rng.range(0.9, 1.0));
   if (qi === 0 || qi === 1) {
     // The mill house over its race, with the wheel at its side: it turns only when water reaches the plot.
-    block(set, f, rng, qi === 0 ? -1 : 1, -h + 5.2, 8.4, 8.6, 5.4, wall, ROOF_TINT, 0.15);
+    // The authored house is modelled centred on the lane; the code-made block sits a metre off centre.
+    const art = authoredPiece("mill-house");
+    if (art) authored(set, f, art, qi === 0 ? -1 : 1, 0);
+    else block(set, f, rng, qi === 0 ? -1 : 1, -h + 5.2, 8.4, 8.6, 5.4, wall, ROOF_TINT, 0.15);
     const w = set.of("wood", f);
     const wx = qi === 0 ? h - 1.6 : -h + 1.6;
     for (let k = 0; k < 8; k++) {
@@ -578,11 +630,16 @@ const quarterFountain: QuarterBuilder = (set, props, f, rng, look, qi) => {
   up(set.of("paving", f), f, -h, -h, h, h, 0.05, [0.92, 0.88, 0.78]);
   if (qi === 0) {
     // The fountain house: a small domed kiosk with a basin at its window, open to the street.
+    const art = authoredPiece("fountain-kiosk");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     const wall = scale(LIME, rng.range(0.94, 1.02));
     wing(set, f, 0, 0, 6, 6, 3.6, wall, ROOF_TINT);
     dome(set, f, 0, 0, 2.6, 3.6, "glaze", scale(TURQUOISE, 1.0), wall, 0.95, 0.6);
     basin(set, f, 0, 4.2, 1.4);
-    up(set.of("canalwater", f), f, -1, 3.4, 1, 5, look.served ? 0.4 : 0.02, [1, 1, 1]);
+    }
+    // The authored basin carries its own water; the code-made one takes the canal's plane.
+    if (!art) up(set.of("canalwater", f), f, -1, 3.4, 1, 5, look.served ? 0.4 : 0.02, [1, 1, 1]);
   } else {
     for (const [x, z] of [[-4, -4], [4, 4]] as const) props.add(rng.chance(0.5) ? "palm-a" : "palm-b", f, x, z, rng.range(0, 6), rng.range(0.55, 0.75));
   }
@@ -592,9 +649,13 @@ const quarterCistern: QuarterBuilder = (set, props, f, rng, _look, qi) => {
   const h = QUARTER_HALF;
   if (qi < 2) {
     // The cistern: a long vaulted roof barely above the ground, with steps going down to the water.
+    const art = authoredPiece("cistern-vault");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     const b = set.of("plaster", f);
     vault(b, f, 0, 0, 2 * h - 2, 2 * h - 3, 2.2, scale(STONE, rng.range(0.92, 1.0)));
     set.of("ashlar", f).box(f, 0, 0, h - 1.4, 3, 0.6, 1.6, STONE, BOX_SIDES, 0.85);
+    }
   } else {
     up(set.of("earth", f), f, -h, -h, h, h, 0.03, [0.82, 0.74, 0.58]);
     props.add("tree", f, 0, 0, rng.range(0, 6), 0.6);
@@ -606,13 +667,19 @@ const quarterPapermill: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const wall = scale(WALL_TINTS[rng.pick([0, 2, 4])]!, 0.98);
   if (qi === 0 || qi === 1) {
     // The beating house over its race, and the drying lofts with their open sides.
-    block(set, f, rng, 0, -h + 5, 2 * h - 3, 8, 4.6, wall, ROOF_TINT, 0.1);
+    const art = authoredPiece("papermill-beater");
+    if (art) authored(set, f, art, 0, 0);
+    else block(set, f, rng, 0, -h + 5, 2 * h - 3, 8, 4.6, wall, ROOF_TINT, 0.1);
     up(set.of("canalwater", f), f, -h + 1, -h + 0.4, h - 1, -h + 1.6, look.served ? 0.3 : 0.02, [1, 1, 1]);
   } else {
     // Sheets hung to dry on lines in the yard.
     up(set.of("earth", f), f, -h, -h, h, h, 0.03, [0.84, 0.76, 0.6]);
+    const art = authoredPiece("papermill-dry");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     const sheet = set.of("fabric", f);
     for (let r = 0; r < 3; r++) for (let i = 0; i < 6; i++) sheet.box(f, -5 + i * 2, 1.2, -3 + r * 3, 1.4, 1.0, 0.04, [0.97, 0.95, 0.88], 63, 0.9);
+    }
   }
 };
 
@@ -627,15 +694,22 @@ const quarterDyehouse: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const h = QUARTER_HALF;
   const wall = scale(WALL_TINTS[rng.pick([1, 3, 5])]!, 0.97);
   if (qi < 2) {
-    block(set, f, rng, 0, -h + 4.6, 2 * h - 3, 7.6, 4, wall, ROOF_TINT, 0.12);
+    const art = authoredPiece("dyehouse-block");
+    if (art) authored(set, f, art, 0, 0);
+    else block(set, f, rng, 0, -h + 4.6, 2 * h - 3, 7.6, 4, wall, ROOF_TINT, 0.12);
   } else {
     // The vats, each its own colour, and cloth drying on lines above the yard.
     up(set.of("paving", f), f, -h, -h, h, h, 0.05, [0.86, 0.8, 0.7]);
+    const art = authoredPiece("dyehouse-vats");
+    if (art) authored(set, f, art, 0, 0);
     const colours: Rgb[] = [[0.5, 0.1, 0.12], [0.1, 0.22, 0.5], [0.8, 0.62, 0.12], [0.18, 0.42, 0.22]];
     colours.forEach((c, i) => {
-      set.of("ashlar", f).cylinder(f, -4.5 + i * 3, 0, -2, 1.1, 1.1, 0.9, 12, STONE, true);
+      if (!art) {
+        set.of("ashlar", f).cylinder(f, -4.5 + i * 3, 0, -2, 1.1, 1.1, 0.9, 12, STONE, true);
+        set.of("fabric", f).box(f, -4.5 + i * 3, 2.2, 3, 2.4, 1.6, 0.05, c, 63, 0.9);
+      }
+      // The dye itself stays the game's own water, tinted to the vat.
       up(set.of("canalwater", f), f, -5.3 + i * 3, -2.8, -3.7 + i * 3, -1.2, look.served ? 0.92 : 0.3, c);
-      set.of("fabric", f).box(f, -4.5 + i * 3, 2.2, 3, 2.4, 1.6, 0.05, c, 63, 0.9);
     });
   }
 };
@@ -645,13 +719,21 @@ const quarterObservatory: QuarterBuilder = (set, props, f, rng, _look, qi) => {
   const wall = scale(LIME, rng.range(0.94, 1.02));
   if (qi === 0) {
     // The tower with its dome, and the great quadrant beside it.
+    const art = authoredPiece("observatory-tower");
+    if (art) authored(set, f, art, 0, 0);
+    else {
     wing(set, f, 0, 0, 8, 8, 7.5, wall, ROOF_TINT);
     dome(set, f, 0, 0, 3.6, 7.5, "glaze", scale(COBALT, 1.1), wall, 1.0, 0.7);
+    // The great quadrant beside the tower; the authored piece carries its own.
     set.of("ashlar", f).box(f, h - 2.4, 0, 0, 0.8, 6.5, 6, STONE, BOX_SIDES, 0.9);
+    }
   } else {
     up(set.of("paving", f), f, -h, -h, h, h, 0.05, [0.9, 0.86, 0.78]);
-    if (qi === 1) block(set, f, rng, 0, 0, 9, 7, 3.4, wall, ROOF_TINT, 0.1);
-    else props.add("tree", f, 0, 0, rng.range(0, 6), 0.6);
+    if (qi === 1) {
+      const art = authoredPiece("observatory-rooms");
+      if (art) authored(set, f, art, 0, 0);
+      else block(set, f, rng, 0, 0, 9, 7, 3.4, wall, ROOF_TINT, 0.1);
+    } else props.add("tree", f, 0, 0, rng.range(0, 6), 0.6);
   }
 };
 

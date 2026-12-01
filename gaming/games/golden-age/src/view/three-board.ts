@@ -13,12 +13,12 @@ import { MATERIALS, type MaterialSpec, type SceneMaterialId } from "@im/worldkit
 import { awningMesh, boatMesh, cypressMesh, jarMesh, palmMesh, personBodyMesh, personHeadMesh, stallMesh, treeMesh, wheelMesh } from "@im/worldkit/district/kit";
 import { skyDome, type Atmosphere } from "@im/worldkit/atmosphere";
 import type { TextureData, TextureKind } from "@im/worldkit/textures";
-import { PLOTS } from "../rules";
+import { PLOTS, type BuildingType } from "../rules";
 import { CART_OX_JOINTS, MOSQUE_AT, WALKER_LEG_JOINTS, cartBedMesh, cartOxLegMesh, cartOxMesh, camelSpots, grazingCamelMesh, grazingDonkeyMesh, grazingSpots, walkerBodyMesh, walkerLegMesh, walkerPose, walkerTint, type Environment, type PlotGeometry, type PropInstance, type PropKind, type WaterRect } from "./board";
 import { extractGrazer, extractOx, fitAnimal, fitLeg } from "./animals";
 import { CAMERA_FOV, eyeOf, groundPoint, viewPoint, type CameraPose } from "./camera";
 import { BOARD, CHANNEL_HALF, PLOT, RIVER_LEVEL, plotCentre } from "./layout";
-import { AUTHORED_TYPES, extractBuilding, setAuthoredBuilding, type AuthoredPiece } from "./buildings";
+import { AUTHORED_TYPES, extractBuilding, extractKit, setAuthoredBuilding, setAuthoredKit, type AuthoredPiece } from "./buildings";
 import { MODELS_AVAILABLE, disposeModel, loadModel, modelUrl } from "./models";
 
 export type Quality = "low" | "high";
@@ -220,6 +220,7 @@ export class BoardRenderer {
     void this.loadAuthoredBuildings();
     void this.loadAuthoredAnimals();
     void this.loadMosque();
+    void this.loadDistrict();
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -729,6 +730,40 @@ export class BoardRenderer {
       } catch (e) {
         this.modelFailures.push(`golden-age/${type}: ${e instanceof Error ? e.message : String(e)}`);
       }
+    }
+  }
+
+  /**
+   * The building types whose quarters the district kit stands pieces in — every type that was still plain
+   * geometry. Orchard and the empty quarter stay procedural: they are trees and ruins, not buildings.
+   */
+  private static readonly DISTRICT_TYPES: readonly BuildingType[] = [
+    "house", "farm", "workshop", "granary", "caravanserai", "mill", "fountain", "cistern", "papermill", "dyehouse", "observatory",
+  ];
+
+  /**
+   * Fetches the district kit — one file whose objects are the quarter pieces of every building type that was
+   * still plain geometry. Each piece that arrives takes the place of its code-made shape in the plots of its
+   * type, which are built again exactly as they were; a file that cannot be fetched is named in modelFailures
+   * and the code-made shapes stand on.
+   */
+  private async loadDistrict(): Promise<void> {
+    if (!MODELS_AVAILABLE) return;
+    try {
+      const model = await loadModel("golden-age/district.gltf");
+      setAuthoredKit(extractKit(model));
+      disposeModel(model);
+      let rebuilt = false;
+      for (let plot = 0; plot < PLOTS; plot++) {
+        const g = this.plots[plot]!.geometry;
+        if (!g?.type || !BoardRenderer.DISTRICT_TYPES.includes(g.type)) continue;
+        this.setPlot(plot, g.rebuild());
+        rebuilt = true;
+      }
+      // The props of a rebuilt quarter can change (a kiln's smoke, a house's tree), so the lists refresh.
+      if (rebuilt) this.commit();
+    } catch (e) {
+      this.modelFailures.push(`golden-age/district: ${e instanceof Error ? e.message : String(e)}`);
     }
   }
 

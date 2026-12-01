@@ -26,9 +26,15 @@ const MATERIAL_MAP: Record<string, MaterialId> = {
   roof: "roof",
   fabric: "fabric",
   lattice: "lattice",
+  paving: "paving",
+  canalwater: "canalwater",
+  litwindow: "litwindow",
   // The mosque's ablution basin carries the game's canal water.
   water: "canalwater",
 };
+
+/** A material name's game material: the exact name, or the name less any trailing count (fabric12 → fabric). */
+const materialId = (name: string): MaterialId | undefined => MATERIAL_MAP[name] ?? MATERIAL_MAP[name.replace(/\d+$/, "")];
 
 export interface AuthoredPiece {
   material: MaterialId;
@@ -41,10 +47,15 @@ export interface AuthoredPiece {
  * the code-made building instead.
  */
 export function extractBuilding(model: THREE.Object3D, type: string): AuthoredPiece[] {
-  model.updateMatrixWorld(true);
+  return extractPieces(model, type);
+}
+
+/** The primitives under one root, as one mesh a game material, colours baked into the vertices. */
+function extractPieces(root: THREE.Object3D, label: string): AuthoredPiece[] {
+  root.updateMatrixWorld(true);
   const buckets = new Map<MaterialId, { positions: number[]; normals: number[]; uvs: number[]; colors: number[]; indices: number[] }>();
   const point = new THREE.Vector3();
-  model.traverse((o) => {
+  root.traverse((o) => {
     const mesh = o as THREE.Mesh;
     if (!mesh.isMesh) return;
     const materials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
@@ -53,7 +64,7 @@ export function extractBuilding(model: THREE.Object3D, type: string): AuthoredPi
     const groups = geometry.groups.length ? geometry.groups : [{ start: 0, count: geometry.index ? geometry.index.count : geometry.getAttribute("position").count, materialIndex: 0 }];
     for (const group of groups) {
       const material = materials[Math.min(group.materialIndex ?? 0, materials.length - 1)] as THREE.Material;
-      const id = MATERIAL_MAP[material?.name ?? ""];
+      const id = materialId(material?.name ?? "");
       if (!id) continue;
       let bucket = buckets.get(id);
       if (!bucket) {
@@ -104,7 +115,25 @@ export function extractBuilding(model: THREE.Object3D, type: string): AuthoredPi
       },
     });
   }
-  if (!out.length) throw new Error(`the file has no usable ${type}`);
+  if (!out.length) throw new Error(`the file has no usable ${label}`);
+  return out;
+}
+
+/**
+ * A kit file's pieces, one entry a top-level object by its name (`house-a`, `workshop-kilns`, ...). A piece
+ * whose primitives the game cannot use is skipped; a file with nothing usable at all throws.
+ */
+export function extractKit(model: THREE.Object3D): Map<string, AuthoredPiece[]> {
+  model.updateMatrixWorld(true);
+  const out = new Map<string, AuthoredPiece[]>();
+  for (const child of model.children) {
+    try {
+      out.set(child.name, extractPieces(child, child.name));
+    } catch {
+      // A piece with nothing usable is skipped; the code-made shape stands in its place.
+    }
+  }
+  if (!out.size) throw new Error("the file has no usable pieces");
   return out;
 }
 
@@ -122,4 +151,21 @@ export function authoredBuilding(type: AuthoredType): AuthoredPiece[] | null {
 /** Registers a building's authored pieces. The renderer calls this when the model arrives. */
 export function setAuthoredBuilding(type: AuthoredType, pieces: AuthoredPiece[]): void {
   registry.set(type, pieces);
+}
+
+// ---- The district kit ---------------------------------------------------------------------------------------------------
+// The quarter pieces of every building type that was still plain geometry (gaming/art/blender/
+// golden_age_district.py), keyed by the object's name in district.gltf. orchard and the empty quarter stay
+// procedural: they are trees and ruins, not buildings.
+
+const kitRegistry = new Map<string, AuthoredPiece[]>();
+
+/** The authored pieces of a district-kit slot, or null while they are not here. */
+export function authoredPiece(name: string): AuthoredPiece[] | null {
+  return kitRegistry.get(name) ?? null;
+}
+
+/** Registers the district kit's pieces. The renderer calls this when the model arrives. */
+export function setAuthoredKit(pieces: Map<string, AuthoredPiece[]>): void {
+  for (const [name, parts] of pieces) kitRegistry.set(name, parts);
 }
