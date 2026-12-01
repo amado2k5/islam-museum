@@ -31,15 +31,15 @@ born:
   precision: year
   status: debated
   derived: false
-  note: "Born in Bukhara in 1886, the year given by the English, Russian and Uzbek articles. The year is contested: Fitrat himself stated 1884 (reported by the English article from Allworth), the Russian article notes 1885 as an alternative, the Uzbek infobox gives 1887, and Wikidata carries competing year-precision values for 1885 and 1886. No source consulted gives a Hijri pairing, so no hijri value is recorded."
-  sources: [source/wikipedia-fitrat-en, source/wikipedia-fitrat-ru, source/wikipedia-fitrat-uz, source/wikidata-fitrat]
+  note: "Born in Bukhara in 1886, the year given by the English, Russian and Uzbek articles. The year is contested: Fitrat himself stated 1884 (reported by the English article from Allworth), the Russian article notes 1885 as an alternative, the Uzbek infobox gives 1887, and Wikidata carries competing year-precision values for 1885 and 1886. No source consulted gives a Hijri pairing, so no hijri value is recorded. The TDV İslâm Ansiklopedisi article 'FITRAT, Abdürraûf' by Cezmi Eraslan (https://islamansiklopedisi.org.tr/fitrat-abdurrauf, read 1 December 2026) prints 1886 in its heading and says that he was born at Bukhara into a merchant family."
+  sources: [source/tdv-fitrat-abdurrauf, source/wikipedia-fitrat-en, source/wikipedia-fitrat-ru, source/wikipedia-fitrat-uz, source/wikidata-fitrat]
 died:
   edtf: "1938-10-04"
   calendar: gregorian
   precision: day
   status: historical
   derived: false
-  note: "Executed in Tashkent on 4 October 1938 during the Great Purge. The English article states from archival documents that the execution was carried out on 4 October 1938, the day before his conviction, and the Russian and Uzbek articles concur; Wikidata's 5 October 1938 is not followed. No source consulted gives a Hijri pairing, so no hijri value is recorded."
+  note: "Executed in Tashkent on 4 October 1938 during the Great Purge. The English article states from archival documents that the execution was carried out on 4 October 1938, the day before his conviction, and the Russian and Uzbek articles concur; Wikidata's 5 October 1938 is not followed. No source consulted gives a Hijri pairing, so no hijri value is recorded. The TDV İslâm Ansiklopedisi article 'FITRAT, Abdürraûf' by Cezmi Eraslan (https://islamansiklopedisi.org.tr/fitrat-abdurrauf, read 1 December 2026) says that in the campaign of 1937-1938 he was accused as a separatist and bourgeois nationalist and condemned to death, and that nothing more was heard of him after 1938; its heading prints 1886 to after 1938. The day here is kept."
   sources: [source/wikipedia-fitrat-en, source/wikipedia-fitrat-ru, source/wikipedia-fitrat-uz]
 faith:
   - value: unknown
@@ -50,11 +50,11 @@ relations:
   - type: born_in
     target: place/bukhara
     note: "Born in Bukhara, then in the Emirate of Bukhara."
-    sources: [source/wikipedia-fitrat-en, source/wikipedia-fitrat-ru, source/wikipedia-fitrat-uz]
+    sources: [source/wikipedia-fitrat-en, source/wikipedia-fitrat-ru, source/wikipedia-fitrat-uz, source/tdv-fitrat-abdurrauf]
   - type: lived_in
     target: place/istanbul
     note: "Studied in Istanbul in the early 1910s, attending the Vaizin madrasah founded in December 1912, where contact with Islamic reformism shaped his early essays."
-    sources: [source/wikipedia-fitrat-en]
+    sources: [source/wikipedia-fitrat-en, source/tdv-fitrat-abdurrauf]
   - type: student_of
     target: person/mahmudkhodja-behbudiy
     note: "The English article states that Mahmudkhodja Behbudiy was a mentor to Fitrat (Encyclopaedia Iranica); Fitrat published in Behbudiy's journal Oyina, and Behbudiy wrote a foreword to his Bayonoti sayyohi hindi and translated it into Russian."
@@ -63,7 +63,8 @@ relations:
     target: person/sadriddin-ayni
     note: "The English article records that Fitrat's advocacy of Latinisation in 1921 provoked resistance from fellow activists including Sadriddin Ayni."
     sources: [source/wikipedia-fitrat-en]
-sources: [source/wikipedia-fitrat-en, source/wikipedia-fitrat-ru, source/wikipedia-fitrat-uz, source/wikidata-fitrat, source/wikidata]
+  - { type: lived_in, target: place/tashkent, sources: [source/tdv-fitrat-abdurrauf] }
+sources: [source/wikipedia-fitrat-en, source/wikipedia-fitrat-ru, source/wikipedia-fitrat-uz, source/wikidata-fitrat, source/wikidata, source/tdv-fitrat-abdurrauf]
 external_ids:
   wikidata: Q317907
   viaf: "22366376"
