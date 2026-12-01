@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Siapa Harut?
-Harut dan Marut adalah dua nama yang disebutkan dalam kisah sihir di Babilonia dalam Surah Al-Baqarah, dalam perkataan-Nya, Yang Dimuliakan, tentang mereka yang mengikuti apa yang dibacakan setan hingga pemerintahan Salomo, lalu perkataan-Nya, "Dan Salomo tidak berkhianat, tetapi iblis-iblis yang tidak percaya, mengajarkan manusia sihir" ([[passage/quran-2-102|Al-Baqarah 102]]).
+Harut dan Marut adalah dua nama yang disebutkan dalam kisah sihir di Babilonia dalam Surah Al-Baqarah, dalam perkataan-Nya, Yang Dimuliakan, tentang mereka yang mengikuti apa yang dibacakan setan hingga pemerintahan Salomo, lalu perkataan-Nya, ayat tentang pembebasan Sulaiman dari kekufuran, setan yang mengajarkan sihir dan kisah dua malaikat di Babilonia ([[passage/quran-2-102|Al-Baqarah 102]]).
 
 ## Perbedaan interpretasi terkait atribut mereka
 Para komentator berbeda pendapat mengenai asal-usul Harut dan para rekannya: Ibn Kathir dan lainnya berpendapat bahwa mereka adalah raja yang dikirim ke Babilonia untuk menguji manusia. Diceritakan bahwa mereka mengajarkan sihir sampai Tuhan menghukum mereka, sementara yang lain mengatakan mereka termasuk jin atau manusia. Komentar-komentar tersebut memperluas frasa "dan mereka mengikuti apa yang dibacakan setan selama pemerintahan Salomo," mengutip buku-buku sihir yang dikaitkan dengan zaman Salomo {cite:tafsir-ibn-kathir} {cite:tanzil-quran}.

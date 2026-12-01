@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 Les porteurs du Trône sont les anges chargés de porter le Trône divin ; ils glorifient leur Seigneur par leurs louanges et implorent son pardon pour les croyants, comme dans [[passage/quran-40-7|Ghafir 7]], [[passage/quran-69-17|Al-Haqqa 17]] et [[passage/quran-35-1|Fatir 1]]. Ils figurent parmi les plus grands anges en rang, et leur nombre est de huit dans le récit le plus célèbre de la tradition {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Dans le Coran
-- [[passage/quran-40-7|Ghafir 7]]: "Ceux qui portent le Trône et ceux qui l'entourent glorifient avec la louange de leur Seigneur et croient en Lui et recherchent le pardon pour ceux qui ont cru" — et dans ce texte leur description avec porter, supporter, glorifier et rechercher le pardon {cite:tanzil-quran}.
+- [[passage/quran-40-7|Ghafir 7]] — et dans ce texte leur description avec porter, supporter, glorifier et rechercher le pardon {cite:tanzil-quran}.
 - [[passage/quran-69-17|Al-Haqqa 17]]: "Et votre Seigneur est Dieu qui a créé les cieux et la terre en six jours, puis s'est établi sur le Trône" — et dans le tafsir "s'est établi" sur le Trône après l'avoir créé, et les porteurs du Trône sont ceux qui en ont la charge {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-35-1|Fatir 1]] : « Louange à Dieu, Créateur des cieux et de la terre » — et en cela les anges sont les messagers de Dieu qui portent la révélation et le Trône {cite:tanzil-quran}.
+- [[passage/quran-35-1|Fatir 1]] — et en cela les anges sont les messagers de Dieu qui portent la révélation et le Trône {cite:tanzil-quran}.
 - [[passage/quran-69-35|Al-Haqqa 35]] et [[passage/quran-85-15|Al-Buruj 15]] dans le contexte du Trône et du royaume — et dans ces scènes sans les nommer {cite:tanzil-quran}.
 
 ## Dans les hadiths et les traditions

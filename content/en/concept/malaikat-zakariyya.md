@@ -9,9 +9,9 @@ translators: ["Devin (SWE-2 High), draft translation"]
 Zakariya's angels are those who called to him in the mihrab with the glad tidings of Yahya, as in [[passage/quran-3-39|Al 'Imran 39]], [[passage/quran-19-2|Maryam 2]], [[passage/quran-21-89|Al-Anbiya' 89]], and [[passage/quran-21-90|Al-Anbiya' 90]]. They are among the clearest of what came of meetings of angels with humans in the Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## The story in the Qur'an
-- [[passage/quran-3-39|Al 'Imran 39]]: "So Zakariya called upon his Lord and said: My Lord, grant me from You good offspring; indeed You are the Hearer of supplication" — and in it Zakariya's calling upon his Lord with supplication {cite:tanzil-quran}.
-- [[passage/quran-3-40|Al 'Imran 40]]: "So the angels called to him while he was standing in prayer in the mihrab" — and in it the angels' calling to him while he was standing in prayer in the mihrab {cite:tanzil-quran}.
-- [[passage/quran-3-41|Al 'Imran 41]]: "He said: My Lord, indeed my bones have weakened" — and in it the reason for his incapacity {cite:tanzil-quran}.
+- [[passage/quran-3-39|Al 'Imran 39]] — and in it Zakariya's calling upon his Lord with supplication {cite:tanzil-quran}.
+- [[passage/quran-3-40|Al 'Imran 40]] — and in it the angels' calling to him while he was standing in prayer in the mihrab {cite:tanzil-quran}.
+- [[passage/quran-3-41|Al 'Imran 41]] — and in it the reason for his incapacity {cite:tanzil-quran}.
 - [[passage/quran-19-2|Maryam 2]] to [[passage/quran-19-15|Maryam 15]]: the story of Zakariya in surah Maryam, and in it his coming to Maryam with mercy {cite:tanzil-quran}.
 - [[passage/quran-21-89|Al-Anbiya' 89]] and [[passage/quran-21-90|Al-Anbiya' 90]]: "But when he came to him, his Lord called to him: O Zakariya, We give you glad tidings of a son whose name is Yahya" — and in it the glad tidings of Yahya expressly {cite:tanzil-quran}.
 

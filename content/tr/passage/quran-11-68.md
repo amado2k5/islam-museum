@@ -14,6 +14,6 @@ Konumu: Suredeki 123 ayetten 68. ayet. Metin Mushaf Tazil al-Mujaddam'dan korunm
 
 **68. Ayetin Yorumu (s. 381)**
 
-Ve 11:68 [[passage/quran-11-68|' de]] el-Taberi şöyle der: "Sanki hiç yaşamamışlar," yani hiç yaşamamış ya da orada hiç yaşamamış gibi; ve İbn Abbas ile Katadah'ın 18295 ve 18296 rivayetleri şöyle der: Sanki orada hiç yaşamamışlar. "Gerçekten de Semud Rablerine inanmadı" yani Rabbilerinin işaretlerine inanmadılar ve onları reddettiler, "Gerçekten de Semud için bir mesafe" yani Allah, Semud'u ceza için uzaklaştırmadı. Araştırmacı, "zengin" ve "mesafe" yorumuna atıfta bulunuyor. {cite:tafsir-tabari-shakir-v15 p. 381}
+Ve 11:68 [[passage/quran-11-68|' de]] el-Taberi şöyle der: (Semud'un sanki yurtlarında hiç yaşamamış gibi yok olması hakkındaki ayet) yani hiç yaşamamış ya da orada hiç yaşamamış gibi; ve İbn Abbas ile Katadah'ın 18295 ve 18296 rivayetleri şöyle der: Sanki orada hiç yaşamamışlar. "Gerçekten de Semud Rablerine inanmadı" yani Rabbilerinin işaretlerine inanmadılar ve onları reddettiler, "Gerçekten de Semud için bir mesafe" yani Allah, Semud'u ceza için uzaklaştırmadı. Araştırmacı, "zengin" ve "mesafe" yorumuna atıfta bulunuyor. {cite:tafsir-tabari-shakir-v15 p. 381}
 
 Bu ifadeler, al-Tabari'nin seçimleri ve kendisi için verdiği deliller, editörün kenar notları ve notlarıyla birlikte ilettiğim gibidir ve müze tarafından bunlar hakkında herhangi bir karar verilmemiştir.

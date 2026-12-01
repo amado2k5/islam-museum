@@ -6,10 +6,10 @@ translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## Overview
-The angels of the Night of Decree are the angels who descend on the Night of Decree by their Lord's permission with every matter of peace, as in [[passage/quran-97-4|Al-Qadr 4]] "the angels and the Spirit descend". They are among the clearest reported works of the angels in the Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+The angels of the Night of Decree are the angels who descend on the Night of Decree by their Lord's permission with every matter of peace, as in [[passage/quran-97-4|Al-Qadr 4]] (on the angels together with the Spirit coming down on the Night of Qadr by their Lord's leave). They are among the clearest reported works of the angels in the Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## In the Qur'an
-- [[passage/quran-97-1|Al-Qadr 1]], [[passage/quran-97-2|Al-Qadr 2]], [[passage/quran-97-3|Al-Qadr 3]], [[passage/quran-97-4|Al-Qadr 4]], and [[passage/quran-97-5|Al-Qadr 5]]: the whole surah of Al-Qadr, in which "the angels and the Spirit descend by their Lord's permission with every matter of peace" {cite:tanzil-quran}.
+- [[passage/quran-97-1|Al-Qadr 1]], [[passage/quran-97-2|Al-Qadr 2]], [[passage/quran-97-3|Al-Qadr 3]], [[passage/quran-97-4|Al-Qadr 4]], and [[passage/quran-97-5|Al-Qadr 5]]: the whole surah of Al-Qadr, in which (on the peace of the Night of Power until the break of dawn) {cite:tanzil-quran}.
 - In the tafsir, "the Spirit" here is Jibril, and the angels descend with every matter {cite:tafsir-ibn-kathir}.
 - In a narration, "the angels" in the verse are those who descend with peace upon the people of the earth {cite:tafsir-ibn-kathir}.
 

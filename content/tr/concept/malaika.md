@@ -36,7 +36,7 @@ Tahawiyya inancı sabit bir ifadeyle geldi: "Meleklere, peygamberlere ve elçile
 - Ne yemezler, ne içerler, ne evlenirler, ne uyumarlar, ne doğururlar, ne de doğarlar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14975}.
 - Taklit etme yetenekleri vardır — insan formunu alırlar, Allah izin verirse, tıpkı Cebrail ile Meryem ve Cebrail'in Peygamber ile bedevi formundaki hikayesi gibi {cite:sahih-muslim} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14976}.
 - Kur'an'da anlatılan kanatları, kaderleri ve meseleleri vardır ve vahyden bulutlara, eylem yazmaktan ruh almaya kadar farklı davranışları vardır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14976}.
-- Onlar, kutsal hadiste olduğu gibi: "Ve sadece doğruyu söylerler" ve Kur'an literatüründe: "O'nun emriyle hareket ederken O'nu konuşmazlar" gibi sözde ya da eylemde Allah'tan önce olduklarını düşünmüyorlar mı? [[passage/quran-21-27|Al-Anbiya 27]].
+- Onlar, kutsal hadiste olduğu gibi: "Ve sadece doğruyu söylerler" ve Kur'an literatüründe: meleklerin Allah'tan önce söz söylememesi ve yalnızca O'nun emriyle iş görmesi gibi sözde ya da eylemde Allah'tan önce olduklarını düşünmüyorlar mı? [[passage/quran-21-27|Al-Anbiya 27]].
 
 ## Kur'an ve Hadislerdeki Görevleri
 Yorumcular, Kur'an'daki meleklerin işlevlerini derlemişlerdir; bunlar arasında: Tahtı taşımak, Adem'e secde etmek, vahiy yoluyla mesaj iletmek, yazmak, ezberlemek, merhametle ve yağmurla inmek, borazan çalmak, Ölüm Meleği, Cennet ve Cehennemin bekçisi, destek melekleri, Peygamber'e dua etmek ve yeryüzü yolculuğu anma toplantılarında {cite:tafsir-ibn-kathir} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:27:30}.

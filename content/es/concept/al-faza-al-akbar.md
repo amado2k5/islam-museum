@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Visión general
-El Mayor Terror es una frase coránica en surat al-Anbiya': 'el Mayor Terror no los entristecerá; los ángeles los recibirán — este es tu día en que te fue prometido' [[passage/quran-21-103|el versículo del Mayor Terror]] {cite:tafsir-ibn-kathir}.
+El Mayor Terror es una frase coránica en surat al-Anbiya' sobre los justos libres del mayor espanto y recibidos por los ángeles con buenas nuevas [[passage/quran-21-103|el versículo del Mayor Terror]] {cite:tafsir-ibn-kathir}.
 
 ## En exégesis
 Los exegetas difieren en su referente exacto — el mayor susto del día, la explosión en sí o el terror de la reunión en general — aunque coinciden en que aquellos por quienes ha precedido lo mejor de Dios no se entristecen por ello {cite:tafsir-ibn-kathir} {cite:mufhim-qurtubi-v7} {cite:tafsir-tabari-shakir-v16}.

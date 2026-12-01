@@ -13,9 +13,9 @@ Al-Ghazali defines prohibition (hazr) as that for which the address came requiri
 
 ## In the Qur'an
 The Qur'an table places under this section the verses that name prohibition:
-- The verses "it has been made unlawful for you" and "He has only made unlawful for you": [[passage/quran-2-173|al-Baqara 173]], [[passage/quran-4-23|al-Nisa' 23]], [[passage/quran-5-3|al-Ma'ida 3]], [[passage/quran-5-96|al-Ma'ida 96]] and [[passage/quran-16-115|al-Nahl 115]].
+- The verses "it has been made unlawful for you" and the verse on the list of forbidden foods: [[passage/quran-2-173|al-Baqara 173]], [[passage/quran-4-23|al-Nisa' 23]], [[passage/quran-5-3|al-Ma'ida 3]], [[passage/quran-5-96|al-Ma'ida 96]] and [[passage/quran-16-115|al-Nahl 115]].
 - What God has made unlawful: the commandments in [[passage/quran-6-151|al-An'am 151]], the indecencies, sin and wrongful aggression in [[passage/quran-7-33|al-A'raf 33]], usury in [[passage/quran-2-275|al-Baqara 275]], and the soul that God has made sacred in [[passage/quran-17-33|al-Isra' 33]] and [[passage/quran-25-68|al-Furqan 68]].
-- "It is not lawful for you": [[passage/quran-2-229|al-Baqara 229]], [[passage/quran-4-19|al-Nisa' 19]] and [[passage/quran-33-52|al-Ahzab 52]].
+- the verse on the provision on a husband taking back what he gave his wife at divorce: [[passage/quran-2-229|al-Baqara 229]], [[passage/quran-4-19|al-Nisa' 19]] and [[passage/quran-33-52|al-Ahzab 52]].
 - The prohibition of making unlawful what God has not made unlawful: [[passage/quran-5-87|al-Ma'ida 87]], [[passage/quran-7-32|al-A'raf 32]], [[passage/quran-10-59|Yunus 59]], [[passage/quran-16-116|al-Nahl 116]] and [[passage/quran-66-1|al-Tahrim 1]].
 
 The text of each verse is in its own entry, from the Tanzil text, and is not written here.

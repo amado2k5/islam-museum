@@ -10,7 +10,7 @@ provenance:
   source: content/en/concept/al-basmala.md
 ---
 ## Résumé
-La basmala est la formule « Au nom de Dieu, le Miséricordieux, le Compatissant », par laquelle s’ouvre le Coran et par laquelle le croyant commence ses actes. Sha’rawi estime que le Coran est descendu lié au nom de Dieu et que le premier mot révélé, « lis au nom de ton Seigneur » ([[passage/quran-96-1|Al-‘Alaq 1]]), fait commencer le lecteur là où Dieu l’a voulu. {cite:tafsir-sharawi-khawatir-scan p.41}
+La basmala est la formule « Au nom de Dieu, le Miséricordieux, le Compatissant », par laquelle s’ouvre le Coran et par laquelle le croyant commence ses actes. Sha’rawi estime que le Coran est descendu lié au nom de Dieu et que le premier mot révélé, le verset sur le premier ordre de la révélation au Prophète, de lire au nom de son Seigneur ([[passage/quran-96-1|Al-‘Alaq 1]]), fait commencer le lecteur là où Dieu l’a voulu. {cite:tafsir-sharawi-khawatir-scan p.41}
 
 ## Demander de l’aide et louer
 Sha’rawi distingue la basmala de la louange : la basmala sollicite la puissance de Dieu pour ce qu’une personne ne peut accomplir, et la louange remercie Dieu de ce qu’Il a accompli. Le nom divin dans la basmala réunit tous les attributs de perfection, si bien qu’on recherche par lui de l’aide dans chaque acte. {cite:tafsir-sharawi-khawatir-scan p.46} {cite:tafsir-sharawi-khawatir-scan p.52}

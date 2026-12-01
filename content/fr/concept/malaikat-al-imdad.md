@@ -11,8 +11,8 @@ Les anges du renforcement sont les anges qui sont descendus pour aider et renfor
 
 ## Dans le Coran
 - [[passage/quran-8-9|Al-Anfal 9]] et [[passage/quran-8-12|Al-Anfal 12]] : « lorsque vous avez demandé de l'aide à votre Seigneur et qu'Il vous a répondu : Je vous renforcerai par mille anges, rang après rang » — en eux le renforcement à Badr avec mille anges {cite:tanzil-quran}.
-- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]] et [[passage/quran-3-125|Al 'Imran 125]] : « Et Dieu vous aida en effet à Badr alors que vous étiez faibles... quand Il dit aux croyants : ne vous suffit-il pas que votre Seigneur vous renforce avec trois mille anges, envoyés ? » — en eux la promesse de renforcement avec les trois mille {cite:tanzil-quran}.
-- [[passage/quran-9-25|At-Tawba 25]] et [[passage/quran-9-26|At-Tawba 26]] : « Dieu vous a en effet accordé la victoire... le jour de Hunayn, lorsque votre grand nombre vous plaisit... ainsi Dieu envoya sa tranquillité sur Son Messager et les croyants, et envoya des troupes que vous ne voyez pas, et punit ceux qui ne croyaient pas » — en eux le renfort à Hunayn {cite:tanzil-quran}.
+- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]] et [[passage/quran-3-125|Al 'Imran 125]] — en eux la promesse de renforcement avec les trois mille {cite:tanzil-quran}.
+- [[passage/quran-9-25|At-Tawba 25]] et [[passage/quran-9-26|At-Tawba 26]] — en eux le renfort à Hunayn {cite:tanzil-quran}.
 - [[passage/quran-9-40|At-Tawba 40]] : « et s'il n'y avait pas eu un décret de Dieu qui t'a précédé, tu aurais été touché par un grand châtiment pour ce que tu as pris » — une référence à la victoire de Dieu {cite:tanzil-quran}.
 
 ## Dans les hadiths

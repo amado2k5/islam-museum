@@ -13,9 +13,9 @@ El-Gazali, yasak, eylemi için ceza bildirimi ile terk edilmesini gerektiren sö
 
 ## Kur'an'da
 Kur'an tablosu bu bölümün altında yasaklar olarak adlandırılan ayetleri koyar:
-- "Sana yasak oldu" ve "Sadece sana yasak oldu" ayetleri: [[passage/quran-2-173|El-Bekarah 173]], [[passage/quran-4-23|En-Nisa 23]], [[passage/quran-5-3|El-Meyida 3]], [[passage/quran-5-96|El-Meyda 96]] ve [[passage/quran-16-115|En-Nehl 115]].
+- "Sana yasak oldu" ve haram kılınan yiyeceklerin sayılması hakkındaki ayet ayetleri: [[passage/quran-2-173|El-Bekarah 173]], [[passage/quran-4-23|En-Nisa 23]], [[passage/quran-5-3|El-Meyida 3]], [[passage/quran-5-96|El-Meyda 96]] ve [[passage/quran-16-115|En-Nehl 115]].
 - Allah'ın yasakladığı şeyler: El-En [[passage/quran-6-151|'151'de El-Vesiya]], El-Erif 33'te [[passage/quran-7-33|Ahlaksızlık, Günah ve Zulüm]], El-Bekarah 275 [[passage/quran-2-275|'te Tefecilik]] ve Allah'ın El-İsra 33 [[passage/quran-17-33|ve]] El-Furkan 68 [[passage/quran-25-68|'de yasakladığı ruh]].
-- "Sizin için yasal değildir": [[passage/quran-2-229|El-Bakarah 229]], [[passage/quran-4-19|En-Nisa 19]], [[passage/quran-33-52|El-Ahzab 52]].
+- boşanmada kadına verilenin geri alınmasına dair hüküm hakkındaki ayet: [[passage/quran-2-229|El-Bakarah 229]], [[passage/quran-4-19|En-Nisa 19]], [[passage/quran-33-52|El-Ahzab 52]].
 - Allah'ın yasaklamadığı şeylerin yasaklanmasının yasaklanması: [[passage/quran-5-87|El-Medye 87]], [[passage/quran-7-32|El-Âraf 32]], [[passage/quran-10-59|Yunus 59]], [[passage/quran-16-116|En-Nahl 116]] ve [[passage/quran-66-1|Tahrim 1]].
 
 Kaydındaki her ayetin metni vahiy metninden alınmıştır ve burada yazılmamıştır.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Qui est Harut ?
-Harut et Marut sont les deux noms dans le récit magique de Babylone de la sourate al-Baqarah, dans le verset consacré à ceux qui suivaient ce que les démons récitaient sur le royaume de Salomon, puis « Salomon ne croyait pas, mais les démons n'y croyaient pas, enseignant la sorcellerie » [[passage/quran-2-102|al-Baqarah 102]].
+Harut et Marut sont les deux noms dans le récit magique de Babylone de la sourate al-Baqarah, dans le verset consacré à ceux qui suivaient ce que les démons récitaient sur le royaume de Salomon, puis le verset sur l'innocence de Salomon, les démons enseignant la magie aux gens et l'histoire des deux anges à Babylone [[passage/quran-2-102|al-Baqarah 102]].
 
 ## La différence exégétique autour de leur nature
 Les exégètes différaient sur l'identité d'Harut et de son compagnon : Ibn Kathir et d'autres les considéraient comme deux anges envoyés à Babylone pour tester le peuple ; la tradition ajoute qu'ils enseignaient la sorcellerie jusqu'à ce que Dieu les punisse, tandis que d'autres affirmaient qu'ils étaient des djinns ou des humains ; la littérature Tafsir détaille « ce que les démons récitaient sur le royaume de Salomon » et les livres de magie attribués à l'âge de Salomon {cite:tafsir-ibn-kathir} {cite:tanzil-quran}.

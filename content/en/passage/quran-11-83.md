@@ -12,7 +12,7 @@ Its place: verse 83 of 123 verses in the surah. The text is kept in the frozen T
 
 **Commentary on verse 83 (pp. 437-443)**
 
-On [[passage/quran-11-83|11:83]], 'marked with your Lord', al-Tabari says: marked with God, who marked them; 'marked' describes the stones, hence its accusative. Reports 18440, 18441 and 18442, from Mujahid: marked. {cite:tafsir-tabari-shakir-v15 p. 437}
+On [[passage/quran-11-83|11:83]] (on the stones marked with their owners' names by God for those destroyed), al-Tabari says: marked with God, who marked them; 'marked' describes the stones, hence its accusative. Reports 18440, 18441 and 18442, from Mujahid: marked. {cite:tafsir-tabari-shakir-v15 p. 437}
 
 Report 18443, from Mujahid, likewise, Ibn Jurayj adding that they do not resemble earthly stones; 18444, from Qatada and Ikrima: ringed, with a trace of redness; 18445, from Qatada: bearing a known mark, and someone who saw them said they were ringed stones with a trace of redness, unlike your stones; 18446, from al-Rabi': marked with lines; 18447, from al-Suddi: sealed. As for 'and they are not far from the wrongdoers', God threatens the polytheists of Quraysh: these stones sent on Lot's people are not far from the polytheists of your people, Muhammad, if they do not repent of their polytheism. {cite:tafsir-tabari-shakir-v15 p. 438}
 

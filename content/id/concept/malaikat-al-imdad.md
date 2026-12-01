@@ -11,8 +11,8 @@ Malaikat pendukung adalah malaikat yang turun untuk mendukung dan menstabilkan u
 
 ## Dalam Al-Qur'an
 - [[passage/quran-8-9|Al-Anfal 9]] dan [[passage/quran-8-12|Al-Anfal 12]]: "Ketika kamu memohon pertolongan kepada Tuhanmu, Dia menjawab kamu. Sesungguhnya, Aku akan memperkuatmu dengan seribu malaikat yang mengejar" — dan dalam itu Badr dibekalkan seribu malaikat {cite:tanzil-quran}.
-- [[passage/quran-3-123|Al-Imran 123]], [[passage/quran-3-124|Al-Imran 124]], dan [[passage/quran-3-125|Al-Imran 125]]: "Dan Allah pasti telah menolongmu di Badr saat kamu dihina..." Ketika Dia berkata kepada orang beriman, 'Bukankah cukup bagi kalian bahwa Tuhanmu memperkuat kalian dengan tiga ribu malaikat sebagai utusan?'—dan dalam surat itu Dia berjanji tiga ribu bekal makanan. {cite:tanzil-quran}.
-- [[passage/quran-9-25|At-Tawbah 25]] dan [[passage/quran-9-26|At-Tawbah 26]]: "Sesungguhnya, Allah telah menghormati kamu... Pada hari Hunayn, ketika keramaianmu berkenan... Maka Allah mengirimkan ketenangan-Nya kepada Rasul-Nya dan orang-orang beriman, menurunkan prajurit yang tidak kamu lihat, dan menghukum mereka yang kafir." — Dan di dalamnya terdapat ketentuan Hunayn {cite:tanzil-quran}.
+- [[passage/quran-3-123|Al-Imran 123]], [[passage/quran-3-124|Al-Imran 124]], dan [[passage/quran-3-125|Al-Imran 125]] Ketika Dia berkata kepada orang beriman, 'Bukankah cukup bagi kalian bahwa Tuhanmu memperkuat kalian dengan tiga ribu malaikat sebagai utusan?'—dan dalam surat itu Dia berjanji tiga ribu bekal makanan. {cite:tanzil-quran}.
+- [[passage/quran-9-25|At-Tawbah 25]] dan [[passage/quran-9-26|At-Tawbah 26]] — Dan di dalamnya terdapat ketentuan Hunayn {cite:tanzil-quran}.
 - [[passage/quran-9-40|At-Tawbah 40]]: "Dan jika bukan karena Kitab dari Allah, maka hukuman berat telah menimpa kamu atas apa yang kamu ambil" — yang merujuk pada pertolongan Allah {cite:tanzil-quran}.
 
 ## Dalam Hadis

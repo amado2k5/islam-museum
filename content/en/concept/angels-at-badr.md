@@ -9,10 +9,10 @@ translators: ["Devin (SWE-2 High), draft translation"]
 The Qur'an speaks of the reinforcement of the angels on the day of Badr, and [[person/rashid-rida|Rida]] presents in his tafsir of [[passage/quran-8-9|Al-Anfal 9]] to [[passage/quran-8-14|14]] the exegetes' disagreement: did the angels fight, or was their reinforcement good news and a strengthening of hearts? {cite:tafsir-manar-v09 p.512}
 
 ## In the Qur'an
-- [[passage/quran-8-9|Al-Anfal 9]]: "when you sought help from your Lord and He answered you: I will reinforce you with a thousand angels, rank upon rank" — in it the reinforcement at Badr with a thousand angels {cite:tanzil-quran}.
-- [[passage/quran-8-12|Al-Anfal 12]]: "when your Lord revealed to the angels: I am with you, so steady those who believe; I will cast terror into the hearts of those who disbelieve" — in it that God revealed to the angels that He was with them {cite:tanzil-quran}.
+- [[passage/quran-8-9|Al-Anfal 9]] — in it the reinforcement at Badr with a thousand angels {cite:tanzil-quran}.
+- [[passage/quran-8-12|Al-Anfal 12]] — in it that God revealed to the angels that He was with them {cite:tanzil-quran}.
 - [[passage/quran-8-56|Al-Anfal 56]]: "those who disbelieve spend their wealth to bar from God's way..." — in it the context of the war {cite:tanzil-quran}.
-- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]], and [[passage/quran-3-125|Al 'Imran 125]]: "And God indeed aided you at Badr while you were weak... when He said to the believers: is it not enough for you that your Lord should reinforce you with three thousand angels, sent down?" — in them the promise of reinforcement with the three thousand {cite:tanzil-quran}.
+- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]], and [[passage/quran-3-125|Al 'Imran 125]] — in them the promise of reinforcement with the three thousand {cite:tanzil-quran}.
 
 ## In hadith
 - In a narration of al-Bukhari on the description of the day of Badr "God reinforced you with a thousand angels" {cite:sahih-al-bukhari}.

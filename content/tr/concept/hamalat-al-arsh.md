@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Taht taşıyıcıları, İlahi Tahtı taşımakla görevlendirilmiş meleklerdir. [[passage/quran-40-7|Gafir 7]], [[passage/quran-69-17|Al-Haqqah 17]] ve [[passage/quran-35-1|Fatir 1]]'de olduğu gibi, Rablerini övgüyle yüceltirler ve müminler için bağışlanma dilerler. Onlar, mertebe bakımından en büyük melekler arasındadır ve hadiste bilindiği üzere sayıları sekizdir {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Kur'an'da
-- [[passage/quran-40-7|Gafir 7]]: “Taht taşıyanlar ve tahtın etrafındakiler Rablerini övgüyle yüceltirler, O'na iman ederler ve iman edenler için bağışlanma dilerler” — ve bunda onların taşıma, taşıma, yüceltme ve bağışlanma dileme şeklinde tanımlandıkları görülmektedir {cite:tanzil-quran}.
+- [[passage/quran-40-7|Gafir 7]] — ve bunda onların taşıma, taşıma, yüceltme ve bağışlanma dileme şeklinde tanımlandıkları görülmektedir {cite:tanzil-quran}.
 - [[passage/quran-69-17|El-Hakka 17]]: “Şüphesiz Rabbiniz Allah’tır ki, gökleri ve yeri altı günde yarattı ve sonra Arş’a yerleşti.” — Tefsirde ise, “Arş’ı yarattıktan sonra üzerine yerleşti” ve Arş’ı taşıyanlar, ona emanet edilenlerdir. {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-35-1|Fatir 1]]: “Hamd olsun göklerin ve yerin yaratıcısı olan Allah’a” — ve onda melekler Allah’ın elçileridir, vahyi ve tahtı taşırlar {cite:tanzil-quran}.
+- [[passage/quran-35-1|Fatir 1]] — ve onda melekler Allah’ın elçileridir, vahyi ve tahtı taşırlar {cite:tanzil-quran}.
 - [[passage/quran-69-35|Al-Haqqah 35]] ve [[passage/quran-85-15|Al-Buruj 15]] Taht ve Krallık bağlamında — ve bunlarda isim verilmeyen sahneler vardır {cite:tanzil-quran}.
 
 ## Hadis ve rivayetlerde

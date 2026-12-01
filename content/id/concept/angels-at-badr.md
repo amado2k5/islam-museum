@@ -10,10 +10,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Qur'an membahas tentang penyediaan para malaikat pada Hari Badr, dan [[person/rashid-rida|Ridha]] menyajikan penafsiran [[passage/quran-8-9|Surah Al-Anfal 9]] sampai [[passage/quran-8-14|14]] mengenai berbagai penafsiran para komentator: Apakah para malaikat berperang, atau apakah penyediaan mereka hanya membawa kabar baik dan penguatan hati? {cite:tafsir-manar-v09 p.512}
 
 ## Dalam Al-Qur'an
-- [[passage/quran-8-9|Al-Anfal 9]]: "Ketika kamu memohon bantuan kepada Tuhanmu, Dia menjawabmu. Memang, Aku akan memperkuatmu dengan seribu malaikat yang mengejar mereka" — dan dalam itu Badr diberikan seribu malaikat {cite:tanzil-quran}.
-- [[passage/quran-8-12|Al-Anfal 12]]: "Ketika Tuhanmu mengilhami para malaikat, 'Sesungguhnya, Aku menyertai kamu, maka tetaplah teguh bagi mereka yang percaya. Aku akan menakutkan hati mereka yang tidak percaya.'" — Dalam itu, Allah menyatakan kepada para malaikat bahwa Dia menyertai mereka {cite:tanzil-quran}.
+- [[passage/quran-8-9|Al-Anfal 9]] — dan dalam itu Badr diberikan seribu malaikat {cite:tanzil-quran}.
+- [[passage/quran-8-12|Al-Anfal 12]] — Dalam itu, Allah menyatakan kepada para malaikat bahwa Dia menyertai mereka {cite:tanzil-quran}.
 - [[passage/quran-8-56|Al-Anfal 56]]: "Sesungguhnya, mereka yang kafir menghabiskan kekayaannya untuk menghindari jalan Allah..." — Dan di dalamnya terdapat konteks perang {cite:tanzil-quran}.
-- [[passage/quran-3-123|Al-Imran 123]], [[passage/quran-3-124|Al-Imran 124]], dan [[passage/quran-3-125|Al-Imran 125]]: "Dan Allah pasti telah menolongmu di Badr saat kamu dihina..." Ketika Dia berkata kepada orang beriman, 'Bukankah cukup bagi kalian bahwa Tuhanmu memperkuat kalian dengan tiga ribu malaikat sebagai utusan?'—dan dalam surat itu Dia berjanji tiga ribu bekal makanan. {cite:tanzil-quran}.
+- [[passage/quran-3-123|Al-Imran 123]], [[passage/quran-3-124|Al-Imran 124]], dan [[passage/quran-3-125|Al-Imran 125]] Ketika Dia berkata kepada orang beriman, 'Bukankah cukup bagi kalian bahwa Tuhanmu memperkuat kalian dengan tiga ribu malaikat sebagai utusan?'—dan dalam surat itu Dia berjanji tiga ribu bekal makanan. {cite:tanzil-quran}.
 
 ## Dalam Hadis
 - Dalam riwayat Al-Bukhari yang menggambarkan Hari Badr: "Sesungguhnya, Allah akan menopangmu dengan seribu malaikat" {cite:sahih-al-bukhari}.

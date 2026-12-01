@@ -7,11 +7,11 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Ölüm Meleği, ruhları almakla görevlendirilen Melektir ve Kur'an'da açıkça bir kez adı geçmektedir: [[passage/quran-32-11|Es-Sajda 11]]: "De ki, 'Sana emanet eden Ölüm Meleği seni alacak; sonra Rabbine geri döneceksin.'" O, ruhları öldüklerinde alan ve meleklerle birlikte ölümlerinde müminlerin üzerine inen Kişidir; [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}'da belirtildiği gibi.
+Ölüm Meleği, ruhları almakla görevlendirilen Melektir ve Kur'an'da açıkça bir kez adı geçmektedir: [[passage/quran-32-11|Es-Sajda 11]]: (canları almakla görevli ölüm meleği hakkındaki ayet) O, ruhları öldüklerinde alan ve meleklerle birlikte ölümlerinde müminlerin üzerine inen Kişidir; [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}'da belirtildiği gibi.
 
 ## Kur'an'da
-- [[passage/quran-32-11|Secde 11]]: "Diyelim ki, size emanet edilen Ölüm Meleği ruhlarınızı alacak" — burada Ölüm Meleği açıkça adı geçmektedir ve burada "ve hepiniz sizi alacaksınız" ifadesi vardır, yani ruhlarınızı almak emanet edilmiştir {cite:tanzil-quran}.
-- [[passage/quran-41-30|Fussilat 30]]: "Gerçekten de, 'Rabbimiz Allah'tır' diyenlere ve sonra sadık kalanlar, melekler üzerlerine iner ve şöyle derler: 'Korkmayın ve üzülmeyin, cennetten iyi haberler verin.'" — Tafsir'de, melekler ölüm yerindedir ve aralarında Ölüm Meleği de vardır {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|Secde 11]] — burada Ölüm Meleği açıkça adı geçmektedir ve burada "ve hepiniz sizi alacaksınız" ifadesi vardır, yani ruhlarınızı almak emanet edilmiştir {cite:tanzil-quran}.
+- [[passage/quran-41-30|Fussilat 30]] — Tafsir'de, melekler ölüm yerindedir ve aralarında Ölüm Meleği de vardır {cite:tafsir-ibn-kathir}.
 - [[passage/quran-6-61|El-An'61]], [[passage/quran-39-42|Az-Zumar 42]] ve [[passage/quran-47-27|Muhammed 27]], ruhların ölümü ve Allah tarafından öldürülmesi bağlamında — ölüm Allah'ın elindedir ve ölüm meleği O'nun aracıdır {cite:tanzil-quran}.
 - [[passage/quran-16-32|Bees 32]] ve [[passage/quran-82-10|Break-in 10]] Acts Writing'de — Ölüm Kralı ile doğrudan bağlantısı yok.
 

@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Malik, cehennem hazinedarının kralının hadislerinde adı geçmektedir; el-Tirmidi, Musnad Ahmed ve diğerleri tarafından rivayet edilmiştir. Kur'an, cehennem hazinesinden tek bir açık yerde bahsetmeden bahseder: [[passage/quran-39-71|Ez-Zumar 71]]. İbn Kathir, hadislerdeki rivayeti Kur'an'ın başparmağı ile birleştirir ve ateşin bekçisini Malik {cite:tafsir-ibn-kathir} olarak kabul eder.
 
 ## Kur'an'da
-- [[passage/quran-39-71|Az-Zumar 71]]: "Ve kâfir olanlar gruplar halinde cehenneme sürülecek..." Ve onlara dedi ki, "Bekçisi, size elçiler gelmesin..." — Ve bu ifadede "hazinesi" anlamına gelir, yani hazinesi anlamında, ki bu çoğul, tekil değil, bir biçimdir ve İbn Kathir ateşin hazinedarının hadislerde {cite:tafsir-ibn-kathir} Malik'tir olduğunu söylemiştir.
-- [[passage/quran-32-11|Secde 11]]: "Söyle, 'Sana emanet edilen Ölüm Meleği seni götürecek; sonra Rabbine geri döneceksin'" — burada bahsedildiği Ölüm Meleği'ne atıfta bulunur, ateşin bekçisine değil, ancak ahiretin her işinin bir {cite:tanzil-quran} olduğunu belirtir.
+- [[passage/quran-39-71|Az-Zumar 71]] Ve onlara dedi ki, "Bekçisi, size elçiler gelmesin..." — Ve bu ifadede "hazinesi" anlamına gelir, yani hazinesi anlamında, ki bu çoğul, tekil değil, bir biçimdir ve İbn Kathir ateşin hazinedarının hadislerde {cite:tafsir-ibn-kathir} Malik'tir olduğunu söylemiştir.
+- [[passage/quran-32-11|Secde 11]] — burada bahsedildiği Ölüm Meleği'ne atıfta bulunur, ateşin bekçisine değil, ancak ahiretin her işinin bir {cite:tanzil-quran} olduğunu belirtir.
 - [[passage/quran-74-48|Al-Muddathir 48]], [[passage/quran-56-52|Al-Waqi'a 52]] ve [[passage/quran-56-53|Al-Waqi'a 53]], kâfirlerin cezalandırılması bağlamında — ve Khazin adı olmadan ceza sahneleri içerirler {cite:tanzil-quran}.
 
 ## Hadislerde

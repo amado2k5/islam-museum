@@ -15,10 +15,10 @@ Melekler, Tanrı'nın ışıktan gelen hizmetkarlarıdır ve O'nun emirlerini ye
 - 'Al-Malik' dilde ince, parlak bir beden anlamına gelir; melekler çoğuludur ve onların ikametgahı göklerdir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14974}.
 
 ## Kur'an'da
-- "Ve [hatırlat, [anın], Rabbin meleklere, 'Gerçekten yeryüzünde bir varis yapacağım.'" [[passage/quran-2-30|El-Bakarah 30]] — Burada Allah'ın meleklere hitabı {cite:tanzil-quran}.
-- "Bunu yapıp ruhumu içine üflediğimde, onlar onun önünde secde ettiler, * Ve tüm melekler birlikte secde ettiler" ([[passage/quran-15-29|El-Hijr 29]]) — ve bunda Adem'e secdeleri vardır {cite:tanzil-quran}.
+- Allah'ın meleklere yeryüzünde bir halife kılacağını bildirmesi hakkındaki ayet [[passage/quran-2-30|El-Bakarah 30]] — Burada Allah'ın meleklere hitabı {cite:tanzil-quran}.
+- meleklerin Âdem'e secde etmesi ve İblis'in kaçınması hakkındaki ayet ([[passage/quran-15-29|El-Hijr 29]]) — ve bunda Adem'e secdeleri vardır {cite:tanzil-quran}.
 - "Gerçekten Seni Övüyoruz" [[passage/quran-38-69|s. 69]] — bu da onların yüceltilmesi {cite:tanzil-quran}.
-- "Tahtı taşıyanlar ve çevresindekiler Rablerinin övgüsünü yüceltir, O'na inanır ve iman edenlerden af diler" ([[passage/quran-40-7|Ghafir 7]]) — ve tahtta onlar da bu şekilde bulunur {cite:tanzil-quran}.
+- arşı taşıyanların tesbih edip müminler için bağışlanma dilemesi hakkındaki ayet ([[passage/quran-40-7|Ghafir 7]]) — ve tahtta onlar da bu şekilde bulunur {cite:tanzil-quran}.
 - "Her ruh, üzerinde ne varsa onun koruyucusudur" [[passage/quran-82-11|Al-Infitar 11]] — ve içinde ruhlarını korumaları vardır {cite:tanzil-quran}.
 
 ## Hadislerde

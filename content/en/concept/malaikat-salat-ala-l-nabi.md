@@ -6,10 +6,10 @@ translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## Overview
-The angels who bless the Prophet are the angels who bless the Prophet at every moment, as in [[passage/quran-33-56|Al-Ahzab 56]] "God and His angels bless the Prophet". They are among the clearest reported works of the angels in the Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+The angels who bless the Prophet are the angels who bless the Prophet at every moment, as in [[passage/quran-33-56|Al-Ahzab 56]] (on God and His angels honouring the Prophet with their blessing). They are among the clearest reported works of the angels in the Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## In the Qur'an
-- [[passage/quran-33-56|Al-Ahzab 56]]: "God and His angels bless the Prophet; O you who believe, bless him and greet him with a worthy greeting" — in it that God and His angels bless the Prophet {cite:tanzil-quran}.
+- [[passage/quran-33-56|Al-Ahzab 56]] — in it that God and His angels bless the Prophet {cite:tanzil-quran}.
 - In the tafsir, "blessing" from God is His mercy and favour, and from the angels it is supplication for him of mercy and blessing {cite:tafsir-ibn-kathir}.
 - In a narration, "the angels" in the verse are those who bless the Prophet at every moment {cite:sahih-muslim}.
 

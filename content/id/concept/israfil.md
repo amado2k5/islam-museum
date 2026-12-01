@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Israfil adalah raja yang ditugaskan untuk meniup terompet, sebagaimana ditemukan dalam kitab-kitab tafsir dan hadits. Ia tidak disebutkan dalam Al-Qur'an; sebaliknya, terompet dan tiupan di atasnya muncul di tempat-tempat seperti [[passage/quran-39-68|Az-Zumar 68]], [[passage/quran-78-18|An-Naba 18]], [[passage/quran-101-1|Al-Qari'ah 1]], dan [[passage/quran-82-1|Al-Infitar 1]]. Nama 'Israfil' diceritakan dalam kitab tafsir dan hadits, bukan dalam Al-Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Dalam Al-Qur'an
-- [[passage/quran-39-68|Az-Zumar 68]]: "Dan Dia meniup terompet, dan siapa pun yang ada di langit dan siapa pun di bumi dipukul kecuali yang Allah kehendaki. Kemudian Dia meniup lagi terompet, dan lihatlah, mereka berdiri melihat" — dan di dalamnya terdapat dua tiup {cite:tanzil-quran}.
-- [[passage/quran-78-18|An-Naba 18]]: "Pada hari terompet akan ditiup, dan kamu akan datang dalam kerumunan" — dan di dalamnya terompet akan ditiup {cite:tanzil-quran}.
+- [[passage/quran-39-68|Az-Zumar 68]] — dan di dalamnya terdapat dua tiup {cite:tanzil-quran}.
+- [[passage/quran-78-18|An-Naba 18]] — dan di dalamnya terompet akan ditiup {cite:tanzil-quran}.
 - [[passage/quran-101-1|Al-Qari'ah 1]], [[passage/quran-101-2|Al-Qari'ah 2]], [[passage/quran-101-3|Al-Qari'ah 3]], [[passage/quran-101-4|Al-Qari'ah 4]], dan [[passage/quran-101-5|Al-Qari'ah 5]]: Surah Al-Qari'ah tentang tiupan dan petir {cite:tanzil-quran}.
 - [[passage/quran-82-1|Al-Infitar 1]], [[passage/quran-82-2|Al-Infitar 2]], [[passage/quran-82-3|Al-Infitar 3]], dan [[passage/quran-82-4|Al-Infitar 4]]: dalam Al-Infitar, yang mencakup "ketika langit terbelah" dan "Ketika bintang-bintang menggelap" {cite:tanzil-quran}.
 - [[passage/quran-69-13|Al-Haqqa 13]], [[passage/quran-69-14|Al-Haqqa 14]], [[passage/quran-69-15|Al-Haqqa 15]], dan [[passage/quran-69-16|Al-Haqqa 16]]: dalam Haqqah, dan terdapat adegan kebangkitan {cite:tanzil-quran}.

@@ -14,6 +14,6 @@ Lokasinya: Ayat 77 dari 109 dalam surat. Teks ini disimpan dari Mushaf Tazil al-
 
 **Penafsiran Ayat 77 (hlm. 156)**
 
-Dan dalam [[passage/quran-10-77|10:77]] perkataan-Nya, "Dan para penyihir tidak berhasil," yang berarti para penyihir tidak berhasil maupun bertahan. Peneliti merujuk pada interpretasi "keberhasilan" seperti yang disebutkan sebelumnya. {cite:tafsir-tabari-shakir-v15 p. 156}
+Dan dalam [[passage/quran-10-77|10:77]] perkataan-Nya (ayat tentang jawaban Musa kepada orang yang menyebut kebenaran sebagai sihir) yang berarti para penyihir tidak berhasil maupun bertahan. Peneliti merujuk pada interpretasi "keberhasilan" seperti yang disebutkan sebelumnya. {cite:tafsir-tabari-shakir-v15 p. 156}
 
 Pernyataan-pernyataan ini seperti yang telah saya sampaikan, bersama dengan pilihan dan bukti al-Tabari untuknya, adalah catatan pinggir editor dan anotasinya, dan museum tidak memutuskan hal itu sendiri.

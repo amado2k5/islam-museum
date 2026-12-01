@@ -10,11 +10,11 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Sujud para malaikat kepada Adam adalah sujud yang diperintahkan Allah kepada para malaikat untuk dilakukan ketika Dia menciptakan Adam dan menempatkannya di Surga, seperti dalam [[passage/quran-2-34|Al-Baqarah 34]] و [[passage/quran-7-11|Bea Cukai 11]] و [[passage/quran-15-29|Al-Hijr 29]] و [[passage/quran-17-61|Al-Isra 61]]. Ini adalah salah satu referensi paling jelas tentang pertemuan malaikat dengan manusia dalam Al-Quran. {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Dalam Al-Qur'an
-- [[passage/quran-2-30|Al-Baqarah 30]]: "Dan [sebutkan] ketika Tuhanmu berkata kepada para malaikat, 'Sesungguhnya, Aku akan menjadikan di bumi ini sebagai pengganti.'" — Dan dalam hal ini adalah ucapan Allah kepada para malaikat {cite:tanzil-quran}.
+- [[passage/quran-2-30|Al-Baqarah 30]] — Dan dalam hal ini adalah ucapan Allah kepada para malaikat {cite:tanzil-quran}.
 - [[passage/quran-2-31|Al-Baqarah 31]] و [[passage/quran-2-32|Al-Baqarah 32]] و [[passage/quran-2-33|Al-Baqarah 33]] و [[passage/quran-2-34|Al-Baqarah 34]]: Dalam konteks penciptaan Adam, kediamannya di Surga, dan perintah para malaikat untuk sujud kepada-Nya {cite:tanzil-quran}.
-- [[passage/quran-7-11|Bea Cukai 11]] و [[passage/quran-7-12|Bea Cukai 12]]: "Dan ketika Kami berkata kepada para malaikat, 'Sujud kepada Adam,' mereka bersujud kecuali Iblis, yang menolak." — Dan dalam hal ini, sujud para malaikat dan penolakan Iblis {cite:tanzil-quran}.
-- [[passage/quran-15-29|Al-Hijr 29]] و [[passage/quran-15-30|Al-Hajar 30]] و [[passage/quran-15-31|Al-Hijr 31]]: "Setelah Aku melakukannya dan menghembuskan napas ke dalamnya dari roh-Ku, mereka bersujud di hadapan-Nya * Maka semua malaikat bersujud bersama * Kecuali Iblis, yang menolak bersama para penghukung." {cite:tanzil-quran}.
-- [[passage/quran-17-61|Al-Isra 61]]: "Dan ketika Kami berkata kepada malaikat, 'Sujudlah kepada Adam,' mereka sujud kecuali Iblis. Dia berkata, 'Haruskah aku sujud kepada siapa yang Engkau ciptakan dari tanah liat?'" {cite:tanzil-quran}.
+- [[passage/quran-7-11|Bea Cukai 11]] و [[passage/quran-7-12|Bea Cukai 12]] — Dan dalam hal ini, sujud para malaikat dan penolakan Iblis {cite:tanzil-quran}.
+- [[passage/quran-15-29|Al-Hijr 29]] و [[passage/quran-15-30|Al-Hajar 30]] و [[passage/quran-15-31|Al-Hijr 31]]: (ayat tentang sujudnya para malaikat kepada Adam dan penolakan Iblis) {cite:tanzil-quran}.
+- [[passage/quran-17-61|Al-Isra 61]]: (ayat tentang sujud malaikat kepada Adam dan penolakan Iblis dengan alasan asal penciptaannya) {cite:tanzil-quran}.
 - [[passage/quran-18-50|Gua 50]] و [[passage/quran-20-116|Taha 116]] و [[passage/quran-38-71|ص 71]] و [[passage/quran-38-72|ص 72]] و [[passage/quran-38-73|ص 73]] و [[passage/quran-38-74|ص 74]] و [[passage/quran-38-75|ص 75]] و [[passage/quran-38-76|ص 76]]: Dalam konteks penolakan Iblis dan kesalahannya {cite:tanzil-quran}.
 
 ## Dalam Hadis

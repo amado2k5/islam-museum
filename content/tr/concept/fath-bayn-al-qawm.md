@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/fath-bayn-al-qawm.md}
 ---
 ## Özet
-Şueyb'in Suresi [[passage/quran-7-89|El-A'raf 89'daki]] 'Aramızda ve halkımız arasında gerçeği açın' [[person/rashid-rida|adlı duasında Ridha]], burada fetihin iki grup arasında yargı ve ayrılık olduğunu, iki grup arasındaki her fetihin yargı anlamına geldiğini ve bundan zafer olduğunu savunur. {cite:tafsir-manar-v09 p.9}
+Şueyb'in Suresi [[passage/quran-7-89|El-A'raf 89'daki]] Allah'ın kendisi ile kavmi arasında hükmetmesini isteyen [[person/rashid-rida|adlı duasında Ridha]], burada fetihin iki grup arasında yargı ve ayrılık olduğunu, iki grup arasındaki her fetihin yargı anlamına geldiğini ve bundan zafer olduğunu savunur. {cite:tafsir-manar-v09 p.9}
 
 ## İbn Abbas'ın Etkisi
 Ridha, [[person/abdullah-ibn-abbas|İbn Abbas'tan]] bu duanın anlamını, Dhi Yazan'ın kızının kocasına "Gel, seninle konuşacağım" dediğini ve bir bedevi kadının kocasına "Aramızda kal, fatih" dediğini duyana kadar anladığını anlatır. Gelenek, erken yorumcular İbn el-Anbari ve el-Bayhaki tarafından anlatılmış, açılışı 'dava' olarak yorumlamışlardır. {cite:tafsir-manar-v09 p.9}

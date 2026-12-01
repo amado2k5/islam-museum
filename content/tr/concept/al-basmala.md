@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-basmala.md}
 ---
 ## Özet
-Basmele, "En Rahmetli, En Merhametli Allah'ın adıyla" ifadesidir; bu ifade Kur'an'ın açılışı ve müminlerin eylemleriyle başlar. El-Şaarawi, Kur'an'ın Allah'ın adıyla birlikte indirildiğine ve ilk vahiyin 'Rabbinin adıyla oku' ([[passage/quran-96-1|El-'Alak 1]]) olduğuna inanır; bu nedenle okuyan Allah'ın amaçladığı en baştan başlar. {cite:tafsir-sharawi-khawatir-scan p.41}
+Basmele, "En Rahmetli, En Merhametli Allah'ın adıyla" ifadesidir; bu ifade Kur'an'ın açılışı ve müminlerin eylemleriyle başlar. El-Şaarawi, Kur'an'ın Allah'ın adıyla birlikte indirildiğine ve ilk vahiyin vahyin ilk emri olarak Peygambere Rabbinin adıyla okumasının emredilmesi hakkındaki ayet ([[passage/quran-96-1|El-'Alak 1]]) olduğuna inanır; bu nedenle okuyan Allah'ın amaçladığı en baştan başlar. {cite:tafsir-sharawi-khawatir-scan p.41}
 
 ## Yardım ve övgü arıyorum
 El-Şaravi, Basmala ile El-Hemd arasında ayrım yapar: Basmale, insan kapasitesinin ötesinde konularda Allah'ın gücünden yardım isterken, övgü Tanrı'nın yaptıkları için şükrandır. Basmele'deki 'Majeste' kelimesi mükemmellik özelliklerini kapsar, bu yüzden her eylemde aranır. {cite:tafsir-sharawi-khawatir-scan p.46} {cite:tafsir-sharawi-khawatir-scan p.52}

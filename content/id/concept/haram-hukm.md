@@ -13,9 +13,9 @@ Al-Ghazali mendefinisikan larangan sebagai apa yang disebutkan dalam wacana yang
 
 ## Dalam Al-Qur'an
 Tabel Al-Qur'an menempatkan di bawah bagian ini ayat-ayat yang disebut larangan:
-- Ayat-ayat "Telah dilarang bagimu" dan "Hanya dilarang bagimu": [[passage/quran-2-173|Al-Baqarah 173]], [[passage/quran-4-23|An-Nisa 23]], [[passage/quran-5-3|Al-Ma'idah 3]], [[passage/quran-5-96|Al-Ma'idah 96]], dan [[passage/quran-16-115|An-Nahl 115]].
+- Ayat-ayat "Telah dilarang bagimu" dan ayat tentang daftar makanan yang diharamkan: [[passage/quran-2-173|Al-Baqarah 173]], [[passage/quran-4-23|An-Nisa 23]], [[passage/quran-5-3|Al-Ma'idah 3]], [[passage/quran-5-96|Al-Ma'idah 96]], dan [[passage/quran-16-115|An-Nahl 115]].
 - Apa yang Allah larang: Al-Wasiya dalam [[passage/quran-6-151|Al-An'am 151]], Ketidakbermoralan, Dosa, dan Penindasan dalam [[passage/quran-7-33|Al-A'raf 33]], Riba dalam [[passage/quran-2-275|Al-Baqarah 275]], dan jiwa yang telah dilarang Allah dalam [[passage/quran-17-33|Al-Isra 33]] dan [[passage/quran-25-68|Al-Furqan 68]].
-- "Tidak sah bagi kalian": [[passage/quran-2-229|Al-Baqarah 229]], [[passage/quran-4-19|An-Nisa 19]], [[passage/quran-33-52|Al-Ahzab 52]].
+- ayat tentang ketentuan tentang mengambil kembali pemberian kepada istri saat cerai: [[passage/quran-2-229|Al-Baqarah 229]], [[passage/quran-4-19|An-Nisa 19]], [[passage/quran-33-52|Al-Ahzab 52]].
 - Larangan melarang apa yang tidak dilarang Allah: [[passage/quran-5-87|Al-Ma'idah 87]], [[passage/quran-7-32|Al-A'raf 32]], [[passage/quran-10-59|Yunus 59]], [[passage/quran-16-116|An-Nahl 116]], dan [[passage/quran-66-1|Tahrim 1]].
 
 Teks setiap ayat dalam catatannya berasal dari teks wahyu dan tidak tertulis di sini.

@@ -13,6 +13,6 @@ Il s'agit du verset 77 sur 109 de la sourate. Le texte est conservé dans le mus
 
 **Commentaire sur le verset 77 (p. 156)**
 
-Au [[passage/quran-10-77|verset 10:77]], les mots « et les magiciens ne prospèrent pas » signifient que les magiciens échouent et ne perdurent pas. L’éditeur fait référence au commentaire précédent sur le terme « prospérer ». {cite:tafsir-tabari-shakir-v15 p. 156}
+Au [[passage/quran-10-77|verset 10:77]], les mots (sur la réponse de Moïse à ceux qui qualifiaient la vérité de sorcellerie) signifient que les magiciens échouent et ne perdurent pas. L’éditeur fait référence au commentaire précédent sur le terme « prospérer ». {cite:tafsir-tabari-shakir-v15 p. 156}
 
 Ces déclarations sont données telles qu'elles ont été transmises ; les choix et les arguments sont ceux d'al-Tabari, les notes et les recherches de sources sont celles de l'éditeur, et le musée ne porte aucun jugement.

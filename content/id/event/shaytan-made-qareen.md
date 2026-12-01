@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Cerita
-Allah memberitahu dalam Surah Az-Zukhruf bahwa siapa pun yang berpaling dari ingatan kepada Yang Maha Penyayang, Setan akan menjadi teman baginya, sehingga ketika Hari Kebangkitan tiba, sahabatnya akan berkata kepada sahabatnya, "Andai saja jarak antara kami dan kamu ada setelah dua timur" — artinya seandainya jarak antara kita sama jauh dengan dua timur dan barat — dan akan dikatakan kepadanya, "Betapa malangnya sahabat" {cite:tanzil-quran} [[passage/quran-43-36|Az-Zukhruf 36]], [[passage/quran-43-38|Az-Zukhruf 38]]; dan dalam Surah An-Nisa: "Dan siapa pun yang memiliki Setan sebagai teman - malang adalah sahabat" {cite:tanzil-quran} [[passage/quran-4-38|An-Nisa 38]].
+Allah memberitahu dalam Surah Az-Zukhruf bahwa siapa pun yang berpaling dari ingatan kepada Yang Maha Penyayang, Setan akan menjadi teman baginya, sehingga ketika Hari Kebangkitan tiba, sahabatnya akan berkata kepada sahabatnya, "Andai saja jarak antara kami dan kamu ada setelah dua timur" — artinya seandainya jarak antara kita sama jauh dengan dua timur dan barat — dan akan dikatakan kepadanya, "Betapa malangnya sahabat" {cite:tanzil-quran} [[passage/quran-43-36|Az-Zukhruf 36]], [[passage/quran-43-38|Az-Zukhruf 38]]; dan dalam Surah An-Nisa: ayat tentang celaan bagi orang yang berinfak karena riya dan tidak beriman kepada hari akhir {cite:tanzil-quran} [[passage/quran-4-38|An-Nisa 38]].
 
 ## Makna
 Dalam ayat-ayat ini, dikatakan bahwa siapa pun yang berpaling dari ingatan Allah akan memiliki teman di antara iblis yang menemani dan menyesatkannya, dan sahabat itu adalah orang yang temannya akan meminta maaf kepadanya pada Hari Kebangkitan {cite:tanzil-quran}.

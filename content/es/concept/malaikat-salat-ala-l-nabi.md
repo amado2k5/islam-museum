@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Visión general
-Los ángeles que bendicen al Profeta son los ángeles que bendicen al Profeta en cada momento, como en [[passage/quran-33-56|Al-Ahzab 56]] "Dios y sus ángeles bendigan al Profeta". Están entre las obras más claras de los ángeles relatadas en el Corán {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+Los ángeles que bendicen al Profeta son los ángeles que bendicen al Profeta en cada momento, como en [[passage/quran-33-56|Al-Ahzab 56]] (sobre Dios y Sus ángeles que bendicen al Profeta). Están entre las obras más claras de los ángeles relatadas en el Corán {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## En el Corán
-- [[passage/quran-33-56|Al-Ahzab 56]]: «Dios y sus ángeles bendigan al Profeta; Oh vosotros que creéis, bendicid y saludadle con un saludo digno» — en él Dios y sus ángeles bendigan al Profeta {cite:tanzil-quran}.
+- [[passage/quran-33-56|Al-Ahzab 56]] — en él Dios y sus ángeles bendigan al Profeta {cite:tanzil-quran}.
 - En el tafsir, la "bendición" de Dios es Su misericordia y su favor, y de los ángeles es una súplica de misericordia y bendición por él {cite:tafsir-ibn-kathir}.
 - En una narración, "los ángeles" del versículo son aquellos que bendecen al Profeta en cada momento {cite:sahih-muslim}.
 

@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 İsrafil, tefsir ve hadis kitaplarında görüldüğü üzere, borazayı çalmakla görevlendirilen kraldır. Kur'an'da adı geçmemiştir; aksine, borazanlar ve onlara [[passage/quran-39-68|üflemeler Az-Zumar 68]], [[passage/quran-78-18|An-Naba 18]], [[passage/quran-101-1|El-Kari'ah 1]] ve [[passage/quran-82-1|El-Infitar 1 gibi yerlerde geçer]]. 'İsrafil' adı Kur'an'da {cite:tanzil-quran} {cite:tafsir-ibn-kathir} değil, tefsir ve hadis kitaplarında anlatılmıştır.
 
 ## Kur'an'da
-- [[passage/quran-39-68|Az-Zumar 68]]: "Ve borazayı çaldı ve göklerde ve yerde kim varsa, Allah kimlerin isterse vuruldu. Sonra ona bir darbe daha üfledi ve işte baktılar" — ve içinde iki üfleme vardır {cite:tanzil-quran}.
-- [[passage/quran-78-18|An-Naba 18]]: "Trompet çalacağı gün ve kalabalık halinde geleceksiniz" — ve orada trompet çalınacak {cite:tanzil-quran}.
+- [[passage/quran-39-68|Az-Zumar 68]] — ve içinde iki üfleme vardır {cite:tanzil-quran}.
+- [[passage/quran-78-18|An-Naba 18]] — ve orada trompet çalınacak {cite:tanzil-quran}.
 - [[passage/quran-101-1|El-Kariya 1]], [[passage/quran-101-2|El-Kari'ah 2]], [[passage/quran-101-3|El-Kari'ah 3]], [[passage/quran-101-4|El-Qariya 4]] ve [[passage/quran-101-5|El-Kari'ah 5]]: Üfleme ve yıldırım üzerine El-Kariya suresi {cite:tanzil-quran}.
 - [[passage/quran-82-1|Al-Infitar 1]], [[passage/quran-82-2|Al-Infitar 2]], [[passage/quran-82-3|Al-Infitar 3]] ve [[passage/quran-82-4|Al-Infitar 4]]: Al-Infitar içinde, "gökyüzü bölündüğünde" ve "yıldızlar karardığında" {cite:tanzil-quran} içerir.
 - [[passage/quran-69-13|El-Haqqa 13]], [[passage/quran-69-14|El-Haqqa 14]], [[passage/quran-69-15|El-Haqqa 15]] ve [[passage/quran-69-16|El-Haqqa 16]]: Haqqah'ta yer alır ve diriliş sahnelerini içerir {cite:tanzil-quran}.

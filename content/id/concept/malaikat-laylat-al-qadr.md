@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Malaikat Laylat al-Qadr adalah malaikat yang turun pada Malam Perintah atas izin Tuhan mereka untuk setiap urusan damai, seperti dalam [[passage/quran-97-4|Qadr 4]]: "Malaikat dan Roh turun." Mereka adalah contoh paling jelas dari tindakan malaikat yang disebutkan dalam Al-Qur'an {cite:tanzil-quran} dan {cite:tafsir-ibn-kathir}.
+Malaikat Laylat al-Qadr adalah malaikat yang turun pada Malam Perintah atas izin Tuhan mereka untuk setiap urusan damai, seperti dalam [[passage/quran-97-4|Qadr 4]]: (ayat tentang turunnya para malaikat dan Ruh pada malam Qadar dengan izin Tuhan mereka) Mereka adalah contoh paling jelas dari tindakan malaikat yang disebutkan dalam Al-Qur'an {cite:tanzil-quran} dan {cite:tafsir-ibn-kathir}.
 
 ## Dalam Al-Qur'an
-- [[passage/quran-97-1|Al-Qadr 1]], [[passage/quran-97-2|Al-Qadr 2]], [[passage/quran-97-3|Qadr 3]], [[passage/quran-97-4|Qadr 4]], dan [[passage/quran-97-5|Qadr 5]]: Seluruh Surah Al-Qadr, di mana "malaikat dan Roh turun atas izin Tuhan mereka mengenai setiap hal, damai" {cite:tanzil-quran}.
+- [[passage/quran-97-1|Al-Qadr 1]], [[passage/quran-97-2|Al-Qadr 2]], [[passage/quran-97-3|Qadr 3]], [[passage/quran-97-4|Qadr 4]], dan [[passage/quran-97-5|Qadr 5]]: Seluruh Surah Al-Qadr, di mana (ayat tentang kesejahteraan malam Qadar hingga terbit fajar) {cite:tanzil-quran}.
 - Dalam Tafsir, 'Roh' di sini adalah Gabriel, dan para malaikat turun bersama setiap materi {cite:tafsir-ibn-kathir}.
 - Dalam narasi lain, "malaikat" dalam ayat itu adalah mereka yang menurunkan damai kepada umat bumi {cite:tafsir-ibn-kathir}.
 

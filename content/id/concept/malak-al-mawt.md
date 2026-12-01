@@ -7,11 +7,11 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Malaikat Maut adalah Malaikat yang dipercayakan untuk mengambil jiwa, dan pernah disebut secara eksplisit dalam Al-Qur'an: [[passage/quran-32-11|As-Sajda 11]]: "Katakanlah, 'Malaikat Maut yang mempercayakan kepadamu akan membawamu; maka kepada Tuhanmu engkau akan dikembalikan.'" Dialah yang mengambil jiwa saat kematian mereka dan turun bersama malaikat kepada orang beriman saat kematian mereka, seperti yang disebutkan dalam [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}.
+Malaikat Maut adalah Malaikat yang dipercayakan untuk mengambil jiwa, dan pernah disebut secara eksplisit dalam Al-Qur'an: [[passage/quran-32-11|As-Sajda 11]]: (ayat tentang malaikat maut yang ditugaskan mencabut nyawa) Dialah yang mengambil jiwa saat kematian mereka dan turun bersama malaikat kepada orang beriman saat kematian mereka, seperti yang disebutkan dalam [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}.
 
 ## Dalam Al-Qur'an
-- [[passage/quran-32-11|Sujud 11]]: "Katakanlah, Malaikat Maut yang telah dipercayakan kepada kalian akan mengambil jiwa kalian" — di mana Malaikat Maut secara eksplisit disebutkan, dan di dalamnya tertulis "dan kalian semua akan mengambil kalian," yang berarti dipercayakan untuk mengambil jiwa kalian {cite:tanzil-quran}.
-- [[passage/quran-41-30|Fussilat 30]]: "Sesungguhnya, mereka yang berkata, 'Tuhan kami adalah Allah' lalu tetap teguh, malaikat akan turun kepada mereka, [berkata], 'Janganlah takut dan jangan bersedih, tetapi berikanlah kabar baik tentang Surga.'" — Dalam Tafsir, malaikat di sini berada di tempat kematian, dan di antara mereka ada Malaikat Maut {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|Sujud 11]] — di mana Malaikat Maut secara eksplisit disebutkan, dan di dalamnya tertulis "dan kalian semua akan mengambil kalian," yang berarti dipercayakan untuk mengambil jiwa kalian {cite:tanzil-quran}.
+- [[passage/quran-41-30|Fussilat 30]] — Dalam Tafsir, malaikat di sini berada di tempat kematian, dan di antara mereka ada Malaikat Maut {cite:tafsir-ibn-kathir}.
 - [[passage/quran-6-61|Al-An'am 61]], [[passage/quran-39-42|Az-Zumar 42]], dan [[passage/quran-47-27|Muhammad 27]] dalam konteks kematian jiwa dan kematian mereka oleh Allah — di mana kematian ada di tangan Tuhan, dan Malaikat kematian adalah alat-Nya {cite:tanzil-quran}.
 - [[passage/quran-16-32|Bees 32]] dan [[passage/quran-82-10|Break-in 10]] dalam Acts Writing — tidak ada hubungan langsung dengan King of Death.
 

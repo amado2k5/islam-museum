@@ -13,8 +13,8 @@ Los Registradores Nobles son los ángeles encargados de escribir las hazañas de
 - [[passage/quran-82-10|Al-Infitar 10]]: "Y qué te hará saber qué es al-Tariq * Es una estrella penetrante" — y al-Tariq en tafsir es un planeta o un ángel.
 - [[passage/quran-82-11|Al-Infitar 11]]: «En efecto, para cada alma hay un guardián» — y en él cada alma tiene un guardián de los ángeles {cite:tanzil-quran}.
 - [[passage/quran-82-12|Al-Infitar 12]]: «¿Entonces a dónde vas?» — y en ella la cuestión del ajuste de cuentas.
-- [[passage/quran-86-4|At-Tariq 4]]: «En efecto, para cada alma hay un guardián» — y en tafsir el guardián es el ángel encargado de escribirlo {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-50-17|Qaf 17]] y [[passage/quran-50-18|Qaf 18]]: "Cuando los dos receptores reciben, a la derecha y a la izquierda, sentados listos * No pronuncia ni una palabra, pero con él hay un vigilante, un listo" — y en ellos los dos receptores, los vigilantes y los listos {cite:tanzil-quran}.
+- [[passage/quran-86-4|At-Tariq 4]] — y en tafsir el guardián es el ángel encargado de escribirlo {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|Qaf 17]] y [[passage/quran-50-18|Qaf 18]] — y en ellos los dos receptores, los vigilantes y los listos {cite:tanzil-quran}.
 - [[passage/quran-54-52|Al-Qamar 52]], [[passage/quran-69-18|Al-Haqqa 18]] y [[passage/quran-69-19|Al-Haqqa 19]] en el contexto del testimonio de los dos ángeles en el Día de la Resurrección {cite:tanzil-quran}.
 
 ## En los hadices

@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Para pembawa Takhta adalah malaikat yang dipercayakan untuk membawa Takhta Ilahi, yang memuliakan pujian Tuhan mereka dan memohon pengampunan bagi para orang beriman, seperti yang disebutkan dalam [[passage/quran-40-7|Ghafir 7]], [[passage/quran-69-17|Al-Haqqah 17]], dan [[passage/quran-35-1|Fatir 1]]. Mereka termasuk malaikat terbesar dalam bentuk tubuh, berjumlah delapan menurut riwayat terkenal {cite:tanzil-quran} dan {cite:tafsir-ibn-kathir}.
 
 ## Dalam Al-Qur'an
-- [[passage/quran-40-7|Ghafir 7]]: "Mereka yang memegang Takhta dan orang-orang di sekitarnya memuliakan pujian kepada Tuhan mereka dan percaya kepada-Nya serta memohon ampun bagi mereka yang percaya" — di mana mereka digambarkan sebagai hamil, hamil, memuliakan, dan mencari pengampunan {cite:tanzil-quran}.
+- [[passage/quran-40-7|Ghafir 7]] — di mana mereka digambarkan sebagai hamil, hamil, memuliakan, dan mencari pengampunan {cite:tanzil-quran}.
 - [[passage/quran-69-17|Al-Haqqah 17]]: "Dan sesungguhnya Tuhanmu adalah Allah, yang menciptakan langit dan bumi dalam enam hari, lalu menegakkan diri-Nya di atas Takhta" — dan dalam Tafsir, Dia "menetapkan" di atas Takhta setelah penciptaan-Nya, dan pembawa Takhta adalah mereka yang dipercayakan {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-35-1|Fatir 1]]: "Puji bagi Allah, Pencipta langit dan bumi" — di mana para malaikat adalah utusan Allah yang membawa wahyu dan Takhta {cite:tanzil-quran}.
+- [[passage/quran-35-1|Fatir 1]] — di mana para malaikat adalah utusan Allah yang membawa wahyu dan Takhta {cite:tanzil-quran}.
 - [[passage/quran-69-35|Al-Haqqa 35]] dan [[passage/quran-85-15|Al-Zuruj 15]] dalam konteks takhta dan kerajaan — dan di dalamnya terdapat adegan tanpa nama {cite:tanzil-quran}.
 
 ## Dalam Hadits dan Tradisi

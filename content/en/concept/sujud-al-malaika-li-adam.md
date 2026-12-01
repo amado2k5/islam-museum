@@ -9,11 +9,11 @@ translators: ["Devin (SWE-2 High), draft translation"]
 The prostration of the angels to Adam is the prostration God commanded the angels when He created Adam and settled him in Paradise, as in [[passage/quran-2-34|Al-Baqara 34]], [[passage/quran-7-11|Al-A'raf 11]], [[passage/quran-15-29|Al-Hijr 29]], and [[passage/quran-17-61|Al-Isra' 61]]. It is among the clearest reported meetings of angels with humans in the Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## In the Qur'an
-- [[passage/quran-2-30|Al-Baqara 30]]: "And when your Lord said to the angels: I am placing a vicegerent on earth" — in it God's address to the angels {cite:tanzil-quran}.
+- [[passage/quran-2-30|Al-Baqara 30]] — in it God's address to the angels {cite:tanzil-quran}.
 - [[passage/quran-2-31|Al-Baqara 31]], [[passage/quran-2-32|Al-Baqara 32]], [[passage/quran-2-33|Al-Baqara 33]], and [[passage/quran-2-34|Al-Baqara 34]]: in the context of creating Adam, settling him in Paradise, and commanding the angels to prostrate to him {cite:tanzil-quran}.
-- [[passage/quran-7-11|Al-A'raf 11]] and [[passage/quran-7-12|Al-A'raf 12]]: "And when We said to the angels: prostrate to Adam, and they prostrated except Iblis who refused" — in it the angels' prostration and Iblis's refusal {cite:tanzil-quran}.
-- [[passage/quran-15-29|Al-Hijr 29]], [[passage/quran-15-30|Al-Hijr 30]], and [[passage/quran-15-31|Al-Hijr 31]]: "So when I had fashioned him and breathed into him of My spirit, fall prostrate to him * So the angels prostrated, all of them together * except Iblis who refused to be with the prostrating" {cite:tanzil-quran}.
-- [[passage/quran-17-61|Al-Isra' 61]]: "And when We said to the angels: prostrate to Adam, and they prostrated except Iblis who said: shall I prostrate to one You created of clay?" {cite:tanzil-quran}.
+- [[passage/quran-7-11|Al-A'raf 11]] and [[passage/quran-7-12|Al-A'raf 12]] — in it the angels' prostration and Iblis's refusal {cite:tanzil-quran}.
+- [[passage/quran-15-29|Al-Hijr 29]], [[passage/quran-15-30|Al-Hijr 30]], and [[passage/quran-15-31|Al-Hijr 31]]: (on the angels' prostration to Adam and Iblis's refusal) {cite:tanzil-quran}.
+- [[passage/quran-17-61|Al-Isra' 61]]: (on the angels' prostration to Adam and Iblis's refusal on the ground of his origin) {cite:tanzil-quran}.
 - [[passage/quran-18-50|Al-Kahf 50]], [[passage/quran-20-116|Ta Ha 116]], [[passage/quran-38-71|Sad 71]], [[passage/quran-38-72|Sad 72]], [[passage/quran-38-73|Sad 73]], [[passage/quran-38-74|Sad 74]], [[passage/quran-38-75|Sad 75]], and [[passage/quran-38-76|Sad 76]]: in the context of Iblis's refusal and his blame {cite:tanzil-quran}.
 
 ## In hadith

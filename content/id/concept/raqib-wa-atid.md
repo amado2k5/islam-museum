@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Raqib dan Al-Atid adalah nama untuk dua raja yang menulis perbuatan seorang pelayan, baik di kanan maupun kirinya, seperti pada [[passage/quran-50-17|abad ke-17]] dan [[passage/quran-50-18|ke-18]]. Dalam hadits, mereka secara eksplisit disebut dengan dua nama tersebut, dan digambarkan seperti di leher budak yang tersisa {cite:jami-al-tirmidhi} {cite:sunan-abi-dawud}.
 
 ## Dalam Al-Qur'an
-- [[passage/quran-50-17|Ayat 17]]: "Maka dua penerima akan menerima di kanan dan kiri" — di mana kedua malaikat menerima dari kanan dan kiri hamba {cite:tanzil-quran}.
-- [[passage/quran-50-18|Q18]]: "Siapa pun yang mengucapkan satu kata kecuali bahwa dia memiliki seorang pengawas yang siap bersamanya" — dan di dalamnya terdapat "pengawas" dan "siap" dengan kedua nama, yang merupakan juru tulis yang sama {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|Ayat 17]] — di mana kedua malaikat menerima dari kanan dan kiri hamba {cite:tanzil-quran}.
+- [[passage/quran-50-18|Q18]] — dan di dalamnya terdapat "pengawas" dan "siap" dengan kedua nama, yang merupakan juru tulis yang sama {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 - Dalam Tafsir, 'penerima' adalah Watcher dan Watcher, dan mereka menuliskan setiap pernyataan {cite:tafsir-ibn-kathir}.
 
 ## Dalam Hadis

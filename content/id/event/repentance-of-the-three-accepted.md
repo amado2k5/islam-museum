@@ -24,7 +24,7 @@ Kemudian ia berangkat memimpin shalat Nabi, dan orang-orang menyambutnya dengan 
 Ketika dia menyapa, Nabi berkata kepadanya, wajahnya bersinar dengan sukacita: "Bersukacitalah atas hari-hari baik yang telah berlalu sejak ibumu melahirkanmu." Ka'b berkata: Apakah aman bagimu, wahai Rasulullah, atau dari Allah? Dia berkata: Lebih baik dari Allah. Ketika Nabi bersukacita, seolah-olah wajahnya adalah sepotong bulan. {cite:ibn-hisham-saqqa 4/180}
 
 ## Ayat
-Allah mewahyukan dua ayat tentang mereka yang disebutkan oleh Ibn Ishaq: [[passage/quran-9-117|At-Tawbah 117]] dan [[passage/quran-9-118|At-Tawbah 118]], dan Dia sampai pada kutipan "pada firman-Nya, 'Bersama orang yang benar,' yaitu [[passage/quran-9-119|Tawbah 119]]." {cite:ibn-hisham-saqqa 4/181}
+Allah mewahyukan dua ayat tentang mereka yang disebutkan oleh Ibn Ishaq: [[passage/quran-9-117|At-Tawbah 117]] dan [[passage/quran-9-118|At-Tawbah 118]], dan Dia sampai pada kutipan ayat tentang seruan bertakwa kepada Allah dan bersama orang-orang jujur, yaitu [[passage/quran-9-119|Tawbah 119]]. {cite:ibn-hisham-saqqa 4/181}
 
 ## Makna 'Khalafu'
 Ka'b berkata bahwa apa yang Allah katakan tentang 'berhasil' bukanlah untuk menunda pertempuran, tetapi untuk menggantikan mereka dan menunda urusan mereka dari mereka yang telah disumpahkan, diminta maaf, dan diterima dari-Nya. {cite:ibn-hisham-saqqa 4/181}

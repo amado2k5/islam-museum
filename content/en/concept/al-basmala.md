@@ -5,7 +5,7 @@ source_lang: ar
 translators: [draft, machine-assisted, not yet reviewed]
 ---
 ## Summary
-The basmala is the formula "In the name of God, the Merciful, the Compassionate", with which the Quran opens and with which the believer begins his acts. Sha'rawi holds that the Quran came down bound to God's name, and that the first word revealed, "read in the name of your Lord" ([[passage/quran-96-1|Al-Alaq 1]]), makes the reader begin where God intended. {cite:tafsir-sharawi-khawatir-scan p.41}
+The basmala is the formula "In the name of God, the Merciful, the Compassionate", with which the Quran opens and with which the believer begins his acts. Sha'rawi holds that the Quran came down bound to God's name, and that the first word revealed, the verse on the first command of revelation to the Prophet, to recite in his Lord's name ([[passage/quran-96-1|Al-Alaq 1]]), makes the reader begin where God intended. {cite:tafsir-sharawi-khawatir-scan p.41}
 
 ## Seeking help and praise
 Sha'rawi separates the basmala from praise: the basmala seeks God's power for what a person cannot do, and praise thanks God for what He has done. The divine name in the basmala gathers every attribute of perfection, so one seeks help by it in every act. {cite:tafsir-sharawi-khawatir-scan p.46} {cite:tafsir-sharawi-khawatir-scan p.52}

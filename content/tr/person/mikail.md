@@ -13,7 +13,7 @@ Mikail, çoğu yorumcuya göre besin, su ve bitkilerle emanet edilmiş kraldır.
 "Mika'il" meemde tanween, kaf'ta fetha ve alifte sukoon ile birlikte farklı bir dilde "Mikal" deniyordu. Bilginler kökeni konusunda farklı görüşlere sahipti: yabancı ya da Aramice kökenli olduğu söyleniyor, "Makka" yani güç anlamına geliyor; mirasta "Jibril" {cite:tafsir-ibn-kathir} gibi kesin bir Arapça kökeni bulunmamaktadır.
 
 ## Kur'an'da
-- İsim yalnızca bir ayette geçer: {"Allah'a, Meleklerine, Elçilerine ve Cebrail ile Mikayıl'a düşman olan"} ([[passage/quran-2-98|El-Baqarah 98]]); ve "Mikael", "Mikael" ve "Mikael" okumalarda okunur.
+- İsim yalnızca bir ayette geçer: {Allah'a, meleklere, peygamberlere, Cebrail ve Mikail'e düşmanlık edenlere yönelik uyarı hakkındaki ayet} ([[passage/quran-2-98|El-Baqarah 98]]); ve "Mikael", "Mikael" ve "Mikael" okumalarda okunur.
 - Kur'an'da onun için adı bilinmeyen bir fiil yoktur; aksine, onun eylemi tefsir ve hadis kitaplarından bilinir: yorumculara göre o, geçim ve zenginliğin kralıdır {cite:tafsir-ibn-kathir}.
 
 ## Hadislerde ve Geleneklerde

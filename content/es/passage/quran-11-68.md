@@ -13,6 +13,6 @@ Su ubicación: versículo 68 de 123 versículos en la sura. El texto se conserva
 
 **Comentario sobre el versículo 68 (pág. 381)**
 
-En [[passage/quran-11-68|11:68]], al-Tabari dice: «como si nunca hubieran vivido en ella» significa como si nunca hubieran habitado en ella ni la hubieran construido; informes 18295 y 18296, de Ibn Abbas y Qatada: como si nunca hubieran vivido en ella. «Ciertamente, Thamud descreyó de su Señor» significa que descreyeron de los signos de su Señor y los rechazaron; «¡Fuera con Thamud!» significa que Dios aleje a Thamud, para que les llegue el castigo. El editor se refiere a los comentarios anteriores sobre «vivir» y «distancia». {cite:tafsir-tabari-shakir-v15 p. 381}
+En [[passage/quran-11-68|11:68]], al-Tabari dice: (sobre la ruina de Zamud, como si nunca hubieran habitado sus hogares) significa como si nunca hubieran habitado en ella ni la hubieran construido; informes 18295 y 18296, de Ibn Abbas y Qatada: como si nunca hubieran vivido en ella. «Ciertamente, Thamud descreyó de su Señor» significa que descreyeron de los signos de su Señor y los rechazaron; «¡Fuera con Thamud!» significa que Dios aleje a Thamud, para que les llegue el castigo. El editor se refiere a los comentarios anteriores sobre «vivir» y «distancia». {cite:tafsir-tabari-shakir-v15 p. 381}
 
 Estas declaraciones se presentan tal como fueron transmitidas; las elecciones y los argumentos son de al-Tabari, las notas y los rastreos de fuentes son del editor, y el museo no emite ningún veredicto.

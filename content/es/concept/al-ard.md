@@ -10,4 +10,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 La exhibición es el escenario del Día en el que la creación se presenta a Dios para su ajuste de cuentas y recompensa: 'deténlos; deben ser cuestionados' [[passage/quran-37-24|, el versículo de]] detención {cite:tafsir-ibn-kathir}.
 
 ## En los textos
-El Corán los muestra presentados en filas: «y se presentan a tu Señor en filas — habéis venido a Nosotros porque os creamos la primera vez», [[passage/quran-18-48|el versículo de exhibición por rangos]]. En el hadiz Dios hace que los siervos se pongan delante de Él hasta que el sudor los frena y les llega a los oídos {cite:sahih-muslim} {cite:sahih-al-bukhari}.
+El Corán los muestra presentados en filas el versículo sobre las criaturas presentadas ante su Señor en filas, como Él las creó al principio, [[passage/quran-18-48|el versículo de exhibición por rangos]]. En el hadiz Dios hace que los siervos se pongan delante de Él hasta que el sudor los frena y les llega a los oídos {cite:sahih-muslim} {cite:sahih-al-bukhari}.

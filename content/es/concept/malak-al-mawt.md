@@ -7,11 +7,11 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Visión general
-El Ángel de la Muerte es el ángel encargado de tomar almas, y fue nombrado en el Corán por su nombre explícito una vez: [[passage/quran-32-11|As-Sajda 11]] : "Di: el ángel de la muerte que te ha sido confiado te llevará, y luego volverás a tu Señor." Él es quien toma las almas cuando mueren, y quien desciende con los ángeles sobre los creyentes en sus últimos estertores, como en [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}.
+El Ángel de la Muerte es el ángel encargado de tomar almas, y fue nombrado en el Corán por su nombre explícito una vez: [[passage/quran-32-11|As-Sajda 11]] : (sobre el ángel de la muerte encargado de recoger las almas) Él es quien toma las almas cuando mueren, y quien desciende con los ángeles sobre los creyentes en sus últimos estertores, como en [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}.
 
 ## En el Corán
-- [[passage/quran-32-11|As-Sajda 11]]: "Di: el ángel de la muerte al que se te ha confiado te tomará" — y en él el nombre expreso del Ángel de la Muerte, y en él "confiado a ti", lo que significa encargado de tomar vuestras almas {cite:tanzil-quran}.
-- [[passage/quran-41-30|Fussilat 30]]: "Los que dicen: Nuestro Señor es Dios, permaneced firmes — los ángeles descenden sobre ellos: no temáis ni duelecéis, y recibid las buenas noticias del Paraíso" — y en el tafsir los ángeles aquí están en lugar de las convulsiones de la muerte, y entre ellos está el Ángel de la Muerte {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|As-Sajda 11]] — y en él el nombre expreso del Ángel de la Muerte, y en él "confiado a ti", lo que significa encargado de tomar vuestras almas {cite:tanzil-quran}.
+- [[passage/quran-41-30|Fussilat 30]] — y en el tafsir los ángeles aquí están en lugar de las convulsiones de la muerte, y entre ellos está el Ángel de la Muerte {cite:tafsir-ibn-kathir}.
 - [[passage/quran-6-61|Al-An'am 61]], [[passage/quran-39-42|Az-Zumar 42]] y [[passage/quran-47-27|Mahoma 27]] en el contexto de la toma de almas y que Dios las toma — y en ellos que la toma es por mano de Dios, y el Ángel de la Muerte es Su instrumento {cite:tanzil-quran}.
 - [[passage/quran-16-32|Al-Nahl 32]] y [[passage/quran-82-10|Al-Infitar 10]] en la redacción de los hechos — sin conexión directa con el Ángel de la Muerte.
 

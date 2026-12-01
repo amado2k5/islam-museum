@@ -28,7 +28,7 @@ Al-Tabari holds the soundest to be the saying: then he decreed the term of life 
 
 The editor refers for "term" and "fixed" to earlier volumes 8, 6 and 5.
 
-Then "yet you doubt": yet you doubt the power of him who was able to create the heavens and the earth, darken the night and light the day, and create you from clay until he made you as you are, to make you anew after your death and passing and to bring you into being after you were nothing. "Miriya" in Arab speech is doubt, as he showed earlier with evidence. Report 13070, from Ibn Zayd: "tamtarun" is doubt, and he recited [[passage/quran-11-17|11:17]], "in doubt about it"; 13071, from al-Suddi, the same. {cite:tafsir-tabari-shakir-v11 p. 260}
+Then "yet you doubt": yet you doubt the power of him who was able to create the heavens and the earth, darken the night and light the day, and create you from clay until he made you as you are, to make you anew after your death and passing and to bring you into being after you were nothing. "Miriya" in Arab speech is doubt, as he showed earlier with evidence. Report 13070, from Ibn Zayd: "tamtarun" is doubt, and he recited [[passage/quran-11-17|11:17]] (on the one resting on clear evidence from his Lord, who is followed by a supporting witness); 13071, from al-Suddi, the same. {cite:tafsir-tabari-shakir-v11 p. 260}
 
 The editor says the printed text added a "wa" in "and on his creating you", which is a plain error, since "on his creating you" attaches to "you doubt the power of him who was able", and refers for "doubting" to volumes 6 and 3.
 
