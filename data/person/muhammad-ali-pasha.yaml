@@ -3,8 +3,8 @@ class: person
 label: { ar: "محمد علي باشا" }
 gender: male
 roles: [ruler]
-born: { edtf: "1769~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "في المطبوع تاريخ مولده مشوش؛ الشائع ١٧٦٩م {cite:al-aalam tarjama}." }
-died: { edtf: "1849", calendar: gregorian, precision: year, status: tradition, derived: true, note: "ت ١٢٦٥هـ بالإسكندرية؛ التحويل مشتق {cite:al-aalam tarjama}." }
+born: { edtf: "1769~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "في المطبوع تاريخ مولده مشوش؛ الشائع ١٧٦٩م {cite:al-aalam tarjama}. The TDV İslâm Ansiklopedisi article 'KAVALALI MEHMED ALİ PAŞA' by Muhammed Hanefi Kutluoğlu (https://islamansiklopedisi.org.tr/kavalali-mehmed-ali-pasa, read 1 December 2026) gives 1183 (1769) or 1184 (1770), at Kavala; the value here is kept and the article's reading is recorded beside it." }
+died: { edtf: "1849-08-02", hijri: "1265-09-13", calendar: gregorian, precision: day, status: tradition, derived: true, note: "ت ١٢٦٥هـ بالإسكندرية؛ التحويل مشتق {cite:al-aalam tarjama}. Day from the TDV İslâm Ansiklopedisi article 'KAVALALI MEHMED ALİ PAŞA' by Muhammed Hanefi Kutluoğlu (https://islamansiklopedisi.org.tr/kavalali-mehmed-ali-pasa, read 1 December 2026): 2 August 1849, in Alexandria, with burial in the courtyard of the new mosque he had built in the Citadel of Cairo; the year agrees with the earlier date. The Hijri date is a tabular conversion (derived).", sources: [source/tdv-kavalali-mehmed-ali-pasa] }
 summary:
   ar: "محمد علي باشا، توفي سنة ١٢٦٥هـ/١٨٤٩م، مؤسس الأسرة العلوية في مصر، وُلد في قولة في أواخر ستينيات القرن الثامن عشر وصار والياً عثمانياً على مصر من ١٨٠٥ إلى ١٨٤٨م بعد صراع مع المماليك وأعيان القاهرة. أنهى قوة المماليك سنة ١٨١١م، وأقام احتكارات زراعية وصناعة ومدارس وبعثات، وأرسل أبناءه إلى الحجاز والسودان واليونان والشام، حتى فرضت الدول الأوروبية تسوية سنة ١٨٤٠م وأقرّ له السلطان حكماً وراثياً على مصر سنة ١٨٤١م. وتوفي في الإسكندرية سنة ١٨٤٩م ودُفن في جامع القلعة، وتقول دائرة المعارف الإسلامية إن حصيلة إصلاحاته مختلطة."
   en: "Muhammad Ali Pasha (d. 1265 AH/1849 CE), founder of Egypt's Muhammad Ali dynasty, was born in Kavala in the late 1760s and became Ottoman governor of Egypt from 1805 to 1848 after contests with the Mamluks and Cairo's notables. He ended Mamluk power in 1811, built agricultural monopolies, factories, schools and student missions, and sent his sons to the Hijaz, the Sudan, Greece and Syria, until the European powers imposed a settlement in 1840 and the sultan confirmed hereditary rule in Egypt in 1841. He died in Alexandria and was buried in the Citadel mosque; the Encyclopaedia of Islam calls the balance sheet of his reforms mixed."
@@ -21,12 +21,12 @@ external_ids:
   nomisma: "mehmed_(muhammad)_ali"
   viaf: "29512610"
 relations:
-  - { type: born_in, target: place/kavala, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q187352)" }
-  - { type: died_in, target: place/alexandria, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q87)" }
-  - { type: buried_in, target: place/muhammad-ali-mosque, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q652046)" }
+  - { type: born_in, target: place/kavala, sources: [source/wikidata, source/tdv-kavalali-mehmed-ali-pasa], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q187352)" }
+  - { type: died_in, target: place/alexandria, sources: [source/wikidata, source/tdv-kavalali-mehmed-ali-pasa], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q87)" }
+  - { type: buried_in, target: place/muhammad-ali-mosque, sources: [source/wikidata, source/tdv-kavalali-mehmed-ali-pasa], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q652046)" }
   - { type: lived_in, target: place/egypt-eyalet, sources: [source/wikidata], confidence: low, note: "Wikidata P937 work location (Wikidata Q491507)" }
   - { type: lived_in, target: place/ottoman-empire, sources: [source/wikidata], confidence: low, note: "Wikidata P937 work location (Wikidata Q12560)" }
-sources: [source/al-aalam, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata]
+sources: [source/al-aalam, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata, source/tdv-kavalali-mehmed-ali-pasa]
 provenance:
   layer: own-research
   source: "الأعلام للزركلي ⁦(ط2 القاهرة)⁩ ترجمة محمد علي الكبير"

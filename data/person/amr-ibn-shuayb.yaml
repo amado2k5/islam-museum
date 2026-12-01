@@ -19,8 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/umayyad]
-died: { hijri: "0118", edtf: "0736", calendar: julian, precision: year, status: tradition, derived: true, note: "الذهبي: توفي بالطائف سنة ثمان عشرة ومائة {cite:mizan-itidal-bijawi-v3 p. 268}؛ التحويل مشتق.", sources: [source/mizan-itidal-bijawi-v3] }
-sources: [source/al-aalam, source/tahdhib-tahdhib, source/mizan-itidal-bijawi-v3, source/wikidata]
+died: { hijri: "0118", edtf: "0736", calendar: julian, precision: year, status: tradition, derived: true, note: "الذهبي: توفي بالطائف سنة ثمان عشرة ومائة {cite:mizan-itidal-bijawi-v3 p. 268}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'AMR b. ŞUAYB' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/amr-b-suayb, read 1 December 2026) prints 118/736 and places his death at Taif.", sources: [source/tdv-amr-b-suayb, source/mizan-itidal-bijawi-v3] }
+sources: [source/al-aalam, source/tahdhib-tahdhib, source/mizan-itidal-bijawi-v3, source/wikidata, source/tdv-amr-b-suayb]
 external_ids:
   wikidata: Q107380250
   viaf: "44202067"
@@ -35,5 +35,5 @@ status:
   review: draft
   completeness: 3
 relations:
-  - { type: died_in, target: place/taif, note: "From text: توفي بالطائف سنة ثمان عشرة ومائة {ci", sources: [source/al-aalam, source/tahdhib-tahdhib, source/mizan-itidal-bijawi-v3] }
+  - { type: died_in, target: place/taif, note: "From text: توفي بالطائف سنة ثمان عشرة ومائة {ci", sources: [source/al-aalam, source/tahdhib-tahdhib, source/mizan-itidal-bijawi-v3, source/tdv-amr-b-suayb] }
 tags: [jinn-devils-browser, jd-devils]

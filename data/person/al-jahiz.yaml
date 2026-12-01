@@ -21,8 +21,8 @@ names:
   - { kind: full, lang: ar, value: "أبو عثمان عمرو بن بحر بن محبوب الكناني الليثي الجاحظ" }
 roles: [writer, scholar]
 traditions: [sunni]
-born: { edtf: "0767~", hijri: "0150", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba], note: "موسوعة أعلام العلماء والأدباء نحو ١٥٠هـ/٧٦٧م؛ وموسوعة الإسلام تجعل مولده بالبصرة نحو ١٦٠هـ/٧٧٦م {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}." }
-died: { edtf: "0869", hijri: "0255", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan, source/muruj-al-dhahab], note: "ابن خلكان: وفاته بالبصرة سنة ٢٥٥هـ وقد نيف على تسعين سنة {cite:wafayat-ayan p. 405}؛ والمسعودي: بالبصرة في المحرم سنة ٢٥٥هـ وقيل ٢٥٦هـ {cite:muruj-al-dhahab p. 568}." }
+born: { edtf: "0767~", hijri: "0150", calendar: julian, precision: year, status: tradition, note: "موسوعة أعلام العلماء والأدباء نحو ١٥٠هـ/٧٦٧م؛ وموسوعة الإسلام تجعل مولده بالبصرة نحو ١٦٠هـ/٧٧٦م {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}. The TDV İslâm Ansiklopedisi article 'CÂHİZ' by Ramazan Şeşen and Yusuf Şevki Yavuz (https://islamansiklopedisi.org.tr/cahiz, read 1 December 2026) gives an estimate only: between 150 and 160 (767–777), in Basra; the value here is kept and the article's reading is recorded beside it.", sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0869", hijri: "0255", calendar: julian, precision: year, status: tradition, note: "ابن خلكان: وفاته بالبصرة سنة ٢٥٥هـ وقد نيف على تسعين سنة {cite:wafayat-ayan p. 405}؛ والمسعودي: بالبصرة في المحرم سنة ٢٥٥هـ وقيل ٢٥٦هـ {cite:muruj-al-dhahab p. 568}. The TDV İslâm Ansiklopedisi article 'CÂHİZ' by Ramazan Şeşen and Yusuf Şevki Yavuz (https://islamansiklopedisi.org.tr/cahiz, read 1 December 2026) gives Muharram 255 (January 869), in Basra, at about ninety-five.", sources: [source/tdv-cahiz, source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan, source/muruj-al-dhahab] }
 themes: [literature, history-writing-and-social-thought]
 periods: [period/abbasid-early]
 regions: [levant-iraq]
@@ -41,7 +41,7 @@ wings: [people]
 relations:
   - { type: authored, target: work/akhlaq-al-muluk-jahiz, sources: [source/kashf-zunun-furqan] }
   - { type: born_in, target: place/basra, sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan] }
-  - { type: died_in, target: place/basra, sources: [source/wafayat-ayan, source/muruj-al-dhahab] }
+  - { type: died_in, target: place/basra, sources: [source/wafayat-ayan, source/muruj-al-dhahab, source/tdv-cahiz] }
   - { type: participated_in, target: event/jahiz-imamate-works-200, role: "المصنف المستحسَن", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/jahiz-zayyat-fall-233, role: "الملازم لابن الزيات", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/jahiz-mutawakkil-audience, role: "المعروض مؤدباً", sources: [source/muruj-al-dhahab, source/wafayat-ayan] }
@@ -59,7 +59,7 @@ provenance:
 external_ids:
   wikidata: Q293497
   openiti: "0255Jahiz"
-sources: [source/fihrist-ibn-al-nadim, source/muruj-al-dhahab, source/kashf-zunun-furqan, source/mawsuat-a3lam-ulama-adaba, source/juha-nawadir-kubra-djuwaydi, source/wafayat-ayan, source/encyclopaedia-of-islam-2, source/hayawan-jahiz-ilmiyya-2003-v1, source/openiti-corpus]
+sources: [source/fihrist-ibn-al-nadim, source/muruj-al-dhahab, source/kashf-zunun-furqan, source/mawsuat-a3lam-ulama-adaba, source/juha-nawadir-kubra-djuwaydi, source/wafayat-ayan, source/encyclopaedia-of-islam-2, source/hayawan-jahiz-ilmiyya-2003-v1, source/openiti-corpus, source/tdv-cahiz]
 importance: 1
 status: { review: published, completeness: 2, generated_by: "Devin (SWE-2 Medium); enriched by Claude Code (OCR-harvest worker G)" }
 occupations:
