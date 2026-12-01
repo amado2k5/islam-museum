@@ -1,0 +1,25 @@
+id: person/afifi-ibrahim-sahsah
+class: person
+label: { ar: "عفيفي إبراهيم صحصاح", en: "Afifi Ibrahim Sahsah", ur: "عفیفی ابراہیم صحصاح", fr: "Afifi Ibrahim Sahsah", es: "Afifi Ibrahim Sahsah", tr: "Afîfî İbrâhim Sahsâh", id: "Afifi Ibrahim Sahsah" }
+summary:
+  ar: "عفيفي إبراهيم صحصاح، كاتب «رسالة في إثبات صفة الكلام لله تعالى» التي كتبها متقدمًا للامتحان النهائي لقسم التخصص، ويطبع غلاف نشرتها أنه قدّمها للأزهر سنة 1356–1357هـ؛ تصفه نشرة مجمع البحوث الإسلامية سنة 2025 بأنه «من علماء الأزهر الشريف»، ويقول محققوها إنهم لم يقفوا له على ترجمة في المصادر المتاحة لهم، ويوقّع مقدمته باسم «شعبة العقيدة والمنطق»."
+  en: "Afifi Ibrahim Sahsah, author of Risala fi Ithbat Sifat al-Kalam lillah Ta'ala, which he wrote as a candidate for the final examination of the specialisation section and, as the edition's title page prints, presented to al-Azhar in 1356–1357 AH. The Islamic Research Academy's 2025 edition calls him 'one of the scholars of al-Azhar', its editors say they found no biography of him in the sources available to them, and he signs his introduction under 'Section of Creed and Logic'."
+  ur: "عفیفی ابراہیم صحصاح، «رسالۃ فی اثبات صفۃ الکلام للہ تعالیٰ» کے مصنف، جو انہوں نے قسمِ تخصص کے آخری امتحان کے امیدوار کی حیثیت سے لکھا اور، جیسا کہ اشاعت کا سرورق چھاپتا ہے، 1356–1357ھ میں الازہر کو پیش کیا۔ مجمع البحوث الاسلامیہ کا 2025 کا ایڈیشن انہیں «علمائے ازہر میں سے» کہتا ہے، اس کے محققین کہتے ہیں کہ انہیں دستیاب مصادر میں ان کا ترجمہ نہیں ملا، اور وہ اپنے مقدمے پر «شعبۂ عقیدہ و منطق» کے تحت دستخط کرتے ہیں۔"
+  fr: "Afifi Ibrahim Sahsah, auteur de la Risala fi Ithbat Sifat al-Kalam lillah Ta'ala, qu'il écrivit comme candidat à l'examen final de la section de spécialisation et présenta à al-Azhar, selon la page de titre de l'édition, en 1356-1357 H. L'édition de 2025 de l'Académie de recherche islamique le dit « l'un des savants d'al-Azhar », ses éditeurs déclarent n'avoir trouvé aucune notice biographique sur lui dans les sources à leur disposition, et il signe son introduction sous la mention « Section du credo et de la logique »."
+  es: "Afifi Ibrahim Sahsah, autor de la Risala fi Ithbat Sifat al-Kalam lillah Ta'ala, que escribió como candidato al examen final de la sección de especialización y presentó a al-Azhar, según imprime la portada de la edición, en 1356-1357 H. La edición de 2025 de la Academia de Investigación Islámica lo llama «uno de los sabios de al-Azhar», sus editores dicen no haber hallado biografía suya en las fuentes a su alcance, y firma su introducción bajo «Sección de Credo y Lógica»."
+  tr: "Afîfî İbrâhim Sahsâh; ihtisas bölümünün bitirme sınavına aday olarak yazdığı ve neşrin kapağının bastığına göre 1356-1357'de Ezher'e sunduğu Risâle fî İsbâti Sıfati'l-Kelâm lillâhi Teâlâ'nın yazarı. İslâmî Araştırmalar Akademisi'nin 2025 baskısı onu «Ezher âlimlerinden» diye anar; neşredenler eldeki kaynaklarda onun biyografisini bulamadıklarını söyler; girişini «Akaid ve Mantık Şubesi» ibaresiyle imzalar."
+  id: "Afifi Ibrahim Sahsah, penulis Risala fi Ithbat Sifat al-Kalam lillah Ta'ala, yang ia tulis sebagai peserta ujian akhir bagian spesialisasi dan, menurut halaman judul edisinya, diserahkan kepada al-Azhar pada 1356-1357 H. Edisi Majma' al-Buhuth al-Islamiyya 2025 menyebutnya «salah seorang ulama al-Azhar», para pentahkiknya menyatakan tidak menemukan biografinya dalam sumber yang tersedia bagi mereka, dan ia menandatangani pendahuluannya di bawah «Bagian Akidah dan Logika»."
+gender: male
+wings: [people]
+faith:
+  - { value: unknown, basis: unknown, note: "The treatise argues for the position it calls that of Ahl al-Sunna and prefers al-Ash'ari's view on hearing divine speech (p. 99), but the author never names his own school, and the only source is the 2025 edition; the faith rule needs two independent sources, so the value is left unknown (decision engine, rule-faith-two-source, 1 Dec 2026).", sources: [source/risala-ithbat-sifat-al-kalam-azhar-2025] }
+relations:
+  - { type: authored, target: work/risala-fi-ithbat-sifat-al-kalam, sources: [source/risala-ithbat-sifat-al-kalam-azhar-2025] }
+sources: [source/risala-ithbat-sifat-al-kalam-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/risala-ithbat-sifat-al-kalam-azhar-2025, title page p. 1, cataloguing p. 2, editors' note p. 13, author's introduction pp. 25-26, closing p. 114"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-ithbat-al-kalam-1
+status: { review: published, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }
