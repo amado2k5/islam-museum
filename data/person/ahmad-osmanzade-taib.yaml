@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/tdv-osmanzade-ahmed-taib]
 external_ids:
   wikidata: Q6050133
   viaf: "90747345"
@@ -32,6 +32,9 @@ provenance:
 status:
   review: draft
   completeness: 1
-died: { edtf: "1724", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Bursali Mehmed Tahir Confirmed on 13 November 2026 against Wikidata Q6050133 (P570, a statement with a reference), item revision 2495341496.", sources: [source/wikidata] }
+died: { edtf: "1724-05-25", hijri: "1136-09-02", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: Bursali Mehmed Tahir Confirmed on 13 November 2026 against Wikidata Q6050133 (P570, a statement with a reference), item revision 2495341496. Day from the TDV İslâm Ansiklopedisi article 'OSMANZÂDE AHMED TÂİB' by Abdülkadir Özcan (https://islamansiklopedisi.org.tr/osmanzade-ahmed-taib, read 1 December 2026): 2 Ramadan 1136 (25 May 1724), poisoned on the order of the governor of Egypt shortly after his dismissal as judge of Egypt, and buried in the Hazra-i Haseneyn tomb at Cairo. The year agrees with the earlier date, and the Wikidata item (WDQS export of 1 December 2026) gives the same day. The Hijri date is the one the article prints, and the tabular conversion gives the same Gregorian day.", sources: [source/tdv-osmanzade-ahmed-taib, source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, note: "From text: Ottoman (nationality adjective); broad association, flagged for review.", sources: [source/dawlat-uthmaniyya-salabi], confidence: low }
+  - { type: lived_in, target: place/istanbul, sources: [source/tdv-osmanzade-ahmed-taib] }
+  - { type: lived_in, target: place/aleppo, sources: [source/tdv-osmanzade-ahmed-taib] }
+  - { type: buried_in, target: place/cairo, sources: [source/tdv-osmanzade-ahmed-taib] }

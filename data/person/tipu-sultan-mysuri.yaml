@@ -21,12 +21,12 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
-born: { edtf: "1750", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam (EI2) Confirmed on 13 November 2026 against Wikidata Q10088 (P569, a statement with a reference), item revision 2564627532.", sources: [source/wikidata] }
-died: { edtf: "1799", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam (EI2) Confirmed on 13 November 2026 against Wikidata Q10088 (P570, a statement with a reference), item revision 2564627532.", sources: [source/wikidata] }
+born: { edtf: "1750", hijri: "1163", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam (EI2) Confirmed on 13 November 2026 against Wikidata Q10088 (P569, a statement with a reference), item revision 2564627532. The TDV İslâm Ansiklopedisi article 'TÎPÛ SULTAN' by Azmi Özcan (https://islamansiklopedisi.org.tr/tipu-sultan, read 1 December 2026) gives 1163 (1750), at Devanahalli in the present-day Bangalore region.", sources: [source/tdv-tipu-sultan, source/wikidata] }
+died: { edtf: "1799-05-04", hijri: "1213-11-29", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam (EI2) Confirmed on 13 November 2026 against Wikidata Q10088 (P570, a statement with a reference), item revision 2564627532. Day from the TDV İslâm Ansiklopedisi article 'TÎPÛ SULTAN' by Azmi Özcan (https://islamansiklopedisi.org.tr/tipu-sultan, read 1 December 2026): 29 Dhu al-Qa'da 1213 (4 May 1799), killed when he was defeated in the battle of Srirangapatnam, where his tomb stands. The year agrees with the earlier date, and the Wikidata item (WDQS export of 1 December 2026) gives the same day. The Hijri date is the one the article prints, and the tabular conversion gives the same Gregorian day.", sources: [source/tdv-tipu-sultan, source/wikidata] }
 relations:
-  - { type: born_in, target: place/devanahalli, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q2087756)" }
+  - { type: born_in, target: place/devanahalli, sources: [source/wikidata, source/tdv-tipu-sultan], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q2087756)" }
   - { type: lived_in, target: place/karnataka, sources: [source/wikidata], confidence: low, note: "Wikidata P551 residence (Wikidata Q1185)" }
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata]
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-tipu-sultan]
 external_ids:
   wikidata: Q10088
   viaf: "7368495"
