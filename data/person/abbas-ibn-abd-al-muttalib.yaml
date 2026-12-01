@@ -14,8 +14,8 @@ names:
   - { kind: full, lang: ar, value: العباس بن عبد المطلب بن هاشم }
   - { kind: kunya, lang: ar-Latn, value: Abu al-Fadl }
 gender: male
-born: { edtf: "0568~", calendar: julian, precision: year, status: tradition, note: "Approximate; sources differ on the year.", sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0653~", hijri: "0033~", calendar: julian, precision: year, status: tradition, note: "Died in Medina in 32 or 33 AH.", sources: [source/ibn-sad-tabaqat-bewley] }
+born: { edtf: "0568~", calendar: julian, precision: year, status: tradition, note: "Approximate; sources differ on the year. The TDV İslâm Ansiklopedisi article 'ABBAS' by the DİA editors (https://islamansiklopedisi.org.tr/abbas--sahabi, read 1 December 2026) gives his birth two or three years before the Prophet's.", sources: [source/tdv-abbas-sahabi, source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0653~", hijri: "0033~", calendar: julian, precision: year, status: tradition, note: "Died in Medina in 32 or 33 AH. The TDV İslâm Ansiklopedisi article 'ABBAS' by the DİA editors (https://islamansiklopedisi.org.tr/abbas--sahabi, read 1 December 2026) prints his death as 32/653, in Medina at about eighty-eight (or eighty-six).", sources: [source/tdv-abbas-sahabi, source/ibn-sad-tabaqat-bewley] }
 roles: [companion, merchant]
 traditions: [sunni]
 summary:
@@ -40,7 +40,7 @@ faith:
   - { value: sunni, basis: tradition, start: { edtf: "0630~" }, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md)." }
 relations:
   - { type: born_in, target: place/mecca }
-  - { type: died_in, target: place/medina }
+  - { type: died_in, target: place/medina, sources: [source/tdv-abbas-sahabi] }
   - { type: child_of, target: person/abd-al-muttalib }
   - { type: sibling_of, target: person/abu-talib }
   - { type: sibling_of, target: person/hamza }
@@ -52,7 +52,7 @@ relations:
 external_ids:
   wikidata: Q293599
   viaf: "101369997"
-sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/mubarakpuri-raheeq, source/ibn-hisham-saqqa, source/sahih-al-bukhari, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/fadail-sahaba-ahmad-wasi-allah-1999, source/wikidata]
+sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/mubarakpuri-raheeq, source/ibn-hisham-saqqa, source/sahih-al-bukhari, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/fadail-sahaba-ahmad-wasi-allah-1999, source/wikidata, source/tdv-abbas-sahabi]
 importance: 2
 status: { review: published, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:

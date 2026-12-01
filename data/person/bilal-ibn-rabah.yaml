@@ -13,8 +13,8 @@ label: { en: "Bilal ibn Rabah", ar: "بلال بن رباح" , ur: "بلال ب�
 names:
   - { kind: laqab, lang: ar-Latn, value: "Bilal al-Habashi (Bilal the Abyssinian)" }
 gender: male
-born: { edtf: "0580~", calendar: julian, precision: decade, status: tradition, note: "Born to an enslaved Abyssinian mother in Mecca; date approximate.", sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0640", hijri: "0020", calendar: julian, precision: year, status: debated, derived: true, note: "Died in Syria in Umar's time (al-Bukhari); Ibn Bukayr says the plague of Amwas, Amr ibn Ali fixes 20 AH, and Ibn Zabr places him at Darayya while Ibn Manda has him buried at Aleppo (al-Isaba pp. 164-165); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+born: { edtf: "0580~", calendar: julian, precision: decade, status: tradition, note: "Born to an enslaved Abyssinian mother in Mecca; date approximate. The TDV İslâm Ansiklopedisi article 'BİLÂL-i HABEŞÎ' by Mustafa Fayda (https://islamansiklopedisi.org.tr/bilal-i-habesi, read 1 December 2026) gives his birth about forty years before the hijra (around 581), as a slave of Abyssinian origin, at al-Sarat or in Mecca among the Jumah clan.", sources: [source/tdv-bilal-i-habesi, source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0640", hijri: "0020", calendar: julian, precision: year, status: debated, derived: true, note: "Died in Syria in Umar's time (al-Bukhari); Ibn Bukayr says the plague of Amwas, Amr ibn Ali fixes 20 AH, and Ibn Zabr places him at Darayya while Ibn Manda has him buried at Aleppo (al-Isaba pp. 164-165); CE year converted from the Hijri. The TDV İslâm Ansiklopedisi article 'BİLÂL-i HABEŞÎ' by Mustafa Fayda (https://islamansiklopedisi.org.tr/bilal-i-habesi, read 1 December 2026) prints his death as 20/641, in his sixties, in Damascus (or Aleppo or Darayya), with burial in the Bab al-Saghir cemetery.", sources: [source/tdv-bilal-i-habesi, source/ibn-hajar-isaba] }
 roles: [companion]
 traditions: [sunni]
 summary:
@@ -40,7 +40,7 @@ labelled:
 relations:
   - { type: born_in, target: place/kingdom-of-aksum, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: buried_in, target: place/bab-al-saghir-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: buried_in, target: place/bab-al-saghir-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-bilal-i-habesi] }
   - { type: participated_in, target: event/sariyya-of-abd-al-rahman-ibn-awf-to-dumat-al-jandal, role: "دفع اللواء إلى ابن عوف بأمر النبي", sources: [source/ibn-hisham-saqqa] }
   - { type: born_in, target: place/mecca }
   - { type: member_of, target: group/early-muslims }
@@ -53,7 +53,7 @@ relations:
 external_ids:
   wikidata: Q493136
   viaf: "137836635"
-sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume, source/muruj-al-dhahab, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-saqqa, source/assabile-omar-abdelkafy, source/assabile-abd-al-rahman-mansour, source/assabile-mosaad-anwar, source/assabile-mustafa-hosny, source/usd-ghaba, source/ibn-hajar-isaba, source/encyclopaedia-of-islam-2, source/wikidata]
+sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume, source/muruj-al-dhahab, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-al-bukhari, source/sahih-muslim, source/ibn-hisham-saqqa, source/assabile-omar-abdelkafy, source/assabile-abd-al-rahman-mansour, source/assabile-mosaad-anwar, source/assabile-mustafa-hosny, source/usd-ghaba, source/ibn-hajar-isaba, source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-bilal-i-habesi]
 importance: 1
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:
