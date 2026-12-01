@@ -2,12 +2,20 @@
 id: person/abu-al-zinad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-al-zinad.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-1-mt, source: "content/ar/person/abu-al-zinad.md"}
 ---
 ## Özet
-Abdullah ibn Dhakwan Abu al-Zinad, Medine'nin üçüncü sınıf hukukçularından biri ve babası Abu Lu'lu'ah'ın kardeşi Dhakwan'dı. {cite:fihrist-ibn-al-nadim p. 315}
+Abdullah b. Zekvân Ebü'z-Zinâd, Medine fakihlerindendir; Rumle bint Şeybe'nin azadlısıdır. Künyesi Ebû Abdurrahman'dır ve Zekvân'ın Ebû Lü'lü'nün kardeşi olduğu söylenir. {cite:tabaqat-fuqaha-abbas-1981 p. 62-63}
 
-El-Şirazi, Medine Divanı'nda Hişam bin Abdülmelik [[place/medina|'i ziyaret]] ettiğini ve Malik'in ondan fıkıh öğrendiğini belirtmiştir. İbn el-Nadim'e göre, Miras Kitabı ve Medine'nin Yedi Hukukçusunun Görüşleri ve Anlaşmazlıkları Kitabı'nı yazmıştır. {cite:fihrist-ibn-al-nadim p. 315}
+Şîrâzî, onun [[place/medina|Medine]] divanının hesaplarıyla Hişâm b. Abdülmelik'in yanına gittiğini aktarır ve vefatını Hicri 130 olarak verir. {cite:tabaqat-fuqaha-abbas-1981 p. 62-63}
 
-El-Şirazi'ye {cite:tabaqat-fuqaha-abbas-1981} göre 130 Hicri'de öldü, İbn el-Nadim metni ise oğlu Abdurrahman'ın 174 Hicri yılında Bağdat'ta öldüğünden bahseder; bu nedenle ek bir kaynak gereklidir.
+İbnü'n-Nedîm, oğlu Abdurrahman b. Ebî'z-Zinâd'ı, babasının adının Abdullah b. Zekvân olduğunu belirterek, hadis âlimi fakihler arasında anar; Bağdat'ta Hicri 174 yılında öldüğünü ve Ferâiz kitabı ile Medineli yedi fakihin görüşleri ve aralarındaki ihtilaflar hakkındaki bir eseri bulunduğunu kaydeder. {cite:fihrist-ibn-al-nadim p. 315}
+
+## «el-A'lâm»daki kaydı
+Zirikli onu Abdullah b. Zekvân el-Kureşî el-Medenî (65–131 H. / 684–748 M.) olarak kaydeder ve büyük hadis âlimlerinden biri sayar. Leys b. Sa'd'ın, Ebü'z-Zinâd'ı üç yüz talebenin, fıkıh, ilim, şiir ve sarf öğrencilerinin arkasından giderken gördüğünü söylediğini nakleder; [[person/sufyan-ibn-uyayna|Süfyân]] da onu hadiste «müminlerin emiri» diye anarmış. Ebü'z-Zinâd denildiğinde kızar, Ebû Abdurrahman künyesini tercih edermiş. {cite:al-aalam vol. 4 p. 84-85}
+
+Zirikli ayrıca Mus'ab ez-Zübeyrî'den naklen onun Medine'nin fakihi, yazı ve hesapta usta bir kişi olduğunu, Medine divanının hesaplarıyla [[person/hisham-ibn-abd-al-malik|Hişâm]]'a gittiğini, Medine'de birden öldüğünü, hadiste güvenilir, Arapça'da bilgili ve fasih olduğunu aktarır. {cite:al-aalam vol. 4 p. 84-85}
+
+## Ölüm yılı
+Kaynaklar ölüm yılı konusunda bir yıllık farklılık gösterir: Şîrâzî'de 130, Zirikli'de 131. Bu fark rivayetlerin kabul edebileceği bir farktır; bu nedenle iki rivayet de tercih yapılmadan birlikte verilmiştir.

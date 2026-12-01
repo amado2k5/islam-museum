@@ -2,8 +2,13 @@
 id: person/ibrahim-ibn-khalaf-ibn-tarif
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibrahim-ibn-khalaf-ibn-tarif.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-1-mt, source: "content/en/person/ibrahim-ibn-khalaf-ibn-tarif.md"}
 ---
-## Visión general
-Ibrahim ibn Khalaf ibn Tarif, de [[group/banu-tarif|Al Tarif]], fue el hombre que dirigió la lucha contra [[person/al-hadi-yahya-al-rassi|al-Hadi]] entre los Banu Tarif y otros yemeníes que lo apoyaban. {cite:sira-hadi-ila-al-haqq p.20} Se enfrentó a al-Hadi en [[place/al-rahba-sanaa|al-Rahba]] con fuerzas numerosas mientras Abd al-Hakim ibn Ahmad ibn Ya'fur estaba en Sana'a; lucharon, al-Hadi prevaleció, los derrotó y mató a varios, y los últimos llegaron a un lugar que el texto menciona como Zahr, al que la nota al pie del editor se refiere como Sifat Jazirat al-Arab. {cite:sira-hadi-ila-al-haqq p.20} Véase [[event/battle-of-al-rahba-288]].
+## Resumen
+Ibrahim ibn Khalaf ibn Tarif pertenecía a los [[group/banu-tarif|Al Tarif]] y fue quien encabezó la lucha contra [[person/al-hadi-yahya-al-rassi|al-Hadi]], junto con los hombres de los Banu Tarif y otros yemeníes que lo apoyaban. {cite:sira-hadi-ila-al-haqq p.17} Se enfrentó a al-Hadi en [[place/al-rahba-sanaa|al-Rahba]] con una fuerza numerosa, mientras Abd al-Hakim ibn Ahmad ibn Ya'fur estaba en Sanaa; combatieron, al-Hadi los derrotó y mató a varios, y los demás se dirigieron a Zahr. {cite:sira-hadi-ila-al-haqq p.17} Véase [[event/battle-of-al-rahba-288]]. Todo el relato procede de la Sira zaidí de al-Hadi ila al-Haqq, obra de los partidarios del imam, de modo que sus críticas a Ibn Jalaf son las de ese bando.
+
+## Tal como la describe la Sira
+La Sira cuenta que llegó al autor la noticia de que entró en un país llamado Jayshan y lo entregó a las tropas que lo acompañaban; muchas mujeres fueron capturadas, algunas fueron llevadas a La Meca y vendidas, y permitió la fornicación a sus hombres; añade que la historia de los Al Tarif, contada uno por uno, llenaría el libro. {cite:sira-hadi-ila-al-haqq p.202}
+
+También afirma que dijo a un grupo, entre ellos los Jafatim, que provocaran disturbios cuando la gente estuviera ocupada con la oración del viernes; mientras al-Hadi predicaba desde el púlpito, los Jafatim e Ibn Jarrah pusieron las manos en el equipaje de sus hombres y lo saquearon. {cite:sira-hadi-ila-al-haqq p.205}

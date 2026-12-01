@@ -2,8 +2,11 @@
 id: person/ali-ibn-isa-al-rummani
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ali-ibn-isa-al-rummani.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-2-mt, source: "content/ar/person/ali-ibn-isa-al-rummani.md"}
 ---
-## Ringkasan
-Abu al-Hasan Ali ibn Isa al-Rummani, al-Sari al-Rifa, adalah tetangganya di pasar yang haus, dan ia sering melewati al-Rumani saat duduk di pintunya, duduk di sampingnya, berbicara dengannya, dan memanggilnya. Al-Sarri bahkan berkata ia akan mencari perlindungan dengan mengikuti dia; ia menulis sebuah buku tentang mukjizat dan juga menulis buku. {cite:fihrist-ibn-al-nadim p. 189}
+## Ikhtisar
+Abu al-Hasan Ali bin Isa al-Rummani. Al-Sarri al-Raffa adalah tetangganya di Pasar al-'Athsy, dan ia sering melewatinya ketika ia duduk di depan pintu rumahnya; ia memanggilnya untuk duduk, berbincang dengannya, hingga al-Sarri menganut paham Mu'tazilah mengikutinya. Ia menulis sebuah kitab tentang kemukjizatan al-Qur'an dan karya-karya lainnya {cite:fihrist-ibn-al-nadim p. 189}.
+
+## Dalam Entri Ibnu Khallikan
+Ibnu Khallikan menyebutnya sebagai Abu al-Hasan Ali bin Isa bin Ali bin Abdullah al-Rummani, ahli nahwu dan teolog, salah seorang imam yang masyhur {cite:wafayat-ayan vol. 3 p. 299}. Ia menyebutkan bahwa ia menggabungkan ilmu kalam dan bahasa Arab, dan bahwa ia menulis tafsir Al-Qur'an {cite:wafayat-ayan vol. 3 p. 299}. Ia belajar adab dari Ibnu Duraid dan Ibnu al-Sarraj {cite:wafayat-ayan vol. 3 p. 299}. Abu al-Qasim al-Tanukhi, Abu Muhammad al-Jauhari dan lainnya meriwayatkan darinya {cite:wafayat-ayan vol. 3 p. 299}. Ia lahir di Baghdad pada tahun 296 H, dan keluarganya berasal dari Samarra {cite:wafayat-ayan vol. 3 p. 299}. Ia wafat pada malam Ahad, 11 Jumadil Awal 384 H, atau 382 H menurut riwayat lain {cite:wafayat-ayan vol. 3 p. 299}. Tentang nisbahnya ia menyebutkan bahwa bisa jadi merujuk kepada delima dan penjualannya, atau kepada Qasr al-Rummani di Wasit, dan al-Sam'ani tidak menjelaskan yang mana {cite:wafayat-ayan vol. 3 p. 299}.

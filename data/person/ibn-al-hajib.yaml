@@ -27,5 +27,5 @@ relations:
   - { type: buried_in, target: place/alexandria, sources: [source/shadharat-dhahab] }
   - { type: student_of, target: person/izz-al-din-ibn-abd-al-salam, sources: [source/shadharat-dhahab] }
 external_ids: { wikidata: "Q6533412", viaf: "29665940", openiti: "0646IbnCumarIbnHajibKurdi" }
-sources: [source/shadharat-dhahab, source/wikidata, source/openiti-corpus]
+sources: [source/shadharat-dhahab, source/wikidata, source/openiti-corpus, source/wafayat-ayan]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
