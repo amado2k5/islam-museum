@@ -19,9 +19,11 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
+born: { edtf: "1249", calendar: gregorian, precision: year, note: "From Wikidata Q28100701 (P569, a statement with a reference: P248=Q54919), item revision 2517554871, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1340", calendar: gregorian, precision: year, note: "From Wikidata Q28100701 (P570, a statement with a reference: P248=Q54919), item revision 2517554871, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q28100701
 provenance:

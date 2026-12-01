@@ -572,3 +572,29 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-6 | ibn-al-banna born 1256-12-29 (0654-12-10 AH, derived) julian day <- Wikidata Q293608 P569 rev 2567946405 refs P248=Q547473
 2026-11-30 | web-wikidata-dates-6 | ibn-al-haj-al-billifiqi born 1281 julian year <- Wikidata Q108758330 P569 rev 2533319282 refs P248=Q36578
 2026-11-30 | web-wikidata-dates-6 | ibn-al-mudhhib died 1052 (0444 AH, refine-date qualifier) gregorian year <- Wikidata Q124745923 P570 rev 2441027159 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-al-mutaqqina died 1181 gregorian year <- Wikidata Q16126369 P570 rev 2566473683 refs P248=Q54919, P248=Q101207543
+2026-11-30 | web-wikidata-dates-7 | ibn-al-mutaqqina born 1104 gregorian year <- Wikidata Q16126369 P569 rev 2566473683 refs P248=Q54919, P248=Q101207543
+2026-11-30 | web-wikidata-dates-7 | ibn-al-sarraj born 0875 julian year <- Wikidata Q26849011 P569 rev 2535304335 refs P248=Q113869358
+2026-11-30 | web-wikidata-dates-7 | ibn-al-tilmidh born 1073~ (0465 AH, refine-date qualifier) gregorian year <- Wikidata Q2843364 P569 rev 2573006543 refs P248=Q13550863, P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-amir-al-shami born 0630 (0008 AH, refine-date qualifier) gregorian year <- Wikidata Q5671436 P569 rev 2562406177 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-bajja born 1095~ julian year <- Wikidata Q11362 P569 rev 2575292045 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-bassam born 1058 gregorian year <- Wikidata Q1400251 P569 rev 2554051948 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-dawud-al-hilli died 1340 gregorian year <- Wikidata Q28100701 P570 rev 2517554871 refs P248=Q54919
+2026-11-30 | web-wikidata-dates-7 | ibn-dawud-al-hilli born 1249 gregorian year <- Wikidata Q28100701 P569 rev 2517554871 refs P248=Q54919
+2026-11-30 | web-wikidata-dates-7 | ibn-faraj-historian died 1602 (1010 AH, refine-date qualifier) gregorian year <- Wikidata Q129394030 P570 rev 2533518608 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-furak born 0941~ julian year <- Wikidata Q12177901 P569 rev 2569997588 refs P248=Q23833686
+2026-11-30 | web-wikidata-dates-7 | ibn-hibban born 0883 gregorian year <- Wikidata Q4794354 P569 rev 2572734123 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-7 | ibn-ishaq born 0704 gregorian year <- Wikidata Q334847 P569 rev 2569958007 refs P248=Q13550863, P248=Q19938912
+2026-11-30 | web-wikidata-dates-7 | ibn-jan died 1672 (1083 AH, refine-date qualifier) gregorian year <- Wikidata Q124832067 P570 rev 2462188817 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-kamal-pasha born 1469-05-15 (0873-11-03 AH, derived) julian day <- Wikidata Q449254 P569 rev 2567270292 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-7 | ibn-kannan born 1663 gregorian year <- Wikidata Q29360046 P569 rev 2533308841 refs P854=https://islamansiklopedisi.org.tr/ibn-kennan
+2026-11-30 | web-wikidata-dates-7 | ibn-khallad-al-basri died 0933~ julian year <- Wikidata Q111630441 P570 rev 2462202869 refs P854=https://www.google.fr/books/edition/Histoire_de_la_philosophie_en_Islam/I0ANAAAAIAAJ?hl=fr&gbpv=1&dq=badawi+histoire+de+la+philosophie+en+islam&printsec=frontcover
+2026-11-30 | web-wikidata-dates-7 | ibn-majah born 0824 (0209 AH, refine-date qualifier) julian year <- Wikidata Q381469 P569 rev 2571580152 refs P248=Q80217221, P248=Q101207543, P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-malik-al-jayyani born 1204 (0600 AH, refine-date qualifier) julian year <- Wikidata Q716704 P569 rev 2565604137 refs P248=Q101207543, P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-nujaym born 1520 (0926 AH, refine-date qualifier) gregorian year <- Wikidata Q25539411 P569 rev 2573105524 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-qani-al-baghwi died 0929 (0317 AH, refine-date qualifier) julian year <- Wikidata Q12177806 P570 rev 2565196225 refs P248=Q12194101
+2026-11-30 | web-wikidata-dates-7 | ibn-qani-al-baghwi born 0829 (0214 AH, refine-date qualifier) julian year <- Wikidata Q12177806 P569 rev 2565196225 refs P248=Q12194101
+2026-11-30 | web-wikidata-dates-7 | ibn-rushd-al-jadd born 1058-12 julian month <- Wikidata Q3147456 P569 rev 2490510017 refs P248=Q3294867, P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-sabin born 1217 gregorian year <- Wikidata Q2719051 P569 rev 2571537350 refs P248=Q101207543, P248=Q96071920, P854=http://www.pdcnet.org/collection/show?id=islamicphil_2012_0008_0094_0109&file_type=pdf
+2026-11-30 | web-wikidata-dates-7 | ibn-samun born 0912 (0300 AH, refine-date qualifier) gregorian year <- Wikidata Q97224321 P569 rev 2574608605 refs P248=Q36578, P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-wakil-al-aqlishi died 1154-11-11 (0549-09-03 AH, derived) julian day <- Wikidata Q55997606 P570 rev 2533163242 refs P248=Q60909659

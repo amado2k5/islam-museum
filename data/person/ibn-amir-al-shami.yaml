@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/umayyad]
+born: { edtf: "0630", hijri: "0008", calendar: gregorian, precision: year, note: "From Wikidata Q5671436 (P569, a statement with a reference: P248=Q113504685), item revision 2562406177, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with Damascus per the record's own summary text; relation type pending review.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q5671436
 provenance:
