@@ -4,8 +4,8 @@ label: { ar: "ابن ماجه", en: "Ibn Majah", es: "Ibn Majah", fr: "Ibn Majah
 names:
   - { kind: full, lang: ar, value: "أبو عبد الله محمد بن يزيد القزويني" }
 gender: male
-born: { edtf: "0824", hijri: "0209", calendar: julian, precision: year, note: "From Wikidata Q381469 (P569, a statement with a reference: P248=Q80217221, P248=Q101207543, P248=Q36578), item revision 2571580152, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
-died: { edtf: "0887~", hijri: "0273", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/sunan-ibn-majah] }
+born: { edtf: "0824", hijri: "0209", calendar: julian, precision: year, note: "From Wikidata Q381469 (P569, a statement with a reference: P248=Q80217221, P248=Q101207543, P248=Q36578), item revision 2571580152, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier. The TDV İslâm Ansiklopedisi article 'İBN MÂCE' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ibn-mace, read 1 December 2026) gives 209 (824).", sources: [source/tdv-ibn-mace, source/wikidata] }
+died: { edtf: "0887-02-19", hijri: "0273-09-21", calendar: julian, precision: day, status: tradition, derived: true, note: "Day from the TDV İslâm Ansiklopedisi article 'İBN MÂCE' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ibn-mace, read 1 December 2026): 21 Ramadan 273 (19 February 887); it judges the report of 275 (889) wrong. The year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibn-mace, source/sunan-ibn-majah] }
 roles: [scholar]
 traditions: [sunni]
 summary:
@@ -27,7 +27,7 @@ external_ids:
   wikidata: Q381469
   viaf: "73824880"
   openiti: "0273IbnMaja"
-sources: [source/sunan-ibn-majah, source/wikidata, source/oxford-dictionary-of-islam, source/openiti-corpus]
+sources: [source/sunan-ibn-majah, source/wikidata, source/oxford-dictionary-of-islam, source/openiti-corpus, source/tdv-ibn-mace]
 provenance:
   layer: own-research
   source: "Sunan Ibn Majah source record (Abd al-Baqi edition, author d. 273 AH)"
