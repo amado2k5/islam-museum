@@ -1,0 +1,31 @@
+id: dec-20261201-418
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 4fff3c579503
+lane: "qiraat"
+class: "content"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "The founder asked for a browser of «قراءات القرآن والرسم الإملائي والخطوط والتنقيط». Should the browser carry only those four named subjects literally (canonical readings, ordinary/imla'i spelling, scripts, dotting), or also the subjects the sources treat as inseparable from them: the seven ahruf, the readers and transmitters, the collection of the Qur'an and the codices, and the 'Uthmanic rasm as a whole?"
+options:
+  - "literal four subjects only"
+  - "seven topics: ahruf, readings, readers, codex, rasm, naqt, khatt — with ritual-prayer recitation, abrogation (naskh) and general writing kept out"
+  - "everything about reciting or writing in any sense"
+evidence:
+  - "docs/plan/60-qiraat-browser.md §7 (the agent chose the second option: the sources discuss imla'i spelling only as the alternative to the 'Uthmanic rasm, and the readings only through their readers, the ahruf report and the codices; reversible by removing a topic from QIRAAT_TOPICS and its tags)"
+  - "docs/engineering/52-qiraat-browser-requirements.md §0"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.683,"top_precedent_id":"ruling-docs-delegation-modern-figures-progress-md-87","top_precedent_status":"founder-ruled","founder_resolution":null,"founder_override":false,"calibration_weight":1}

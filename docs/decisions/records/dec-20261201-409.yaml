@@ -1,0 +1,55 @@
+id: dec-20261201-409
+kind: override
+date: 2026-12-01
+expires_at: 2027-12-01
+question_hash: ba3aa408f653
+lane: microsd-books
+class: create-entity
+modality: repo
+domain: sources
+mode: autonomous
+question: Should the lane create a work record, a source record and a person record for Ali Muhammad Hasan al-Ammari's book Hawl I'jaz al-Qur'an (al-Azhar Islamic Research Academy, deposit 2017/27364, 104 pp.), a study of the inimitability of the Qur'an, describing the book's chapters and the author's arguments in the museum's prose, attributed to him, with Qur'anic verses only as passage links and no Qur'an text typed?
+options:
+  - create the work, source and person records with attributed prose on the book's arguments, verses only as passage links
+  - hold the book for the founder
+evidence:
+  - "p. 1-2 title pages: 'حول إعجاز القرآن', 'الأستاذ الدكتور علي العماري من كبار علماء الأزهر الشريف (ت ١٤١٩ه / ١٩٩٨م)'"
+  - "p. 3 catalogue card: 'العماري، علي حسن', 'حول إعجاز القرآن', '١٠٤ ص', deposit '٢٠١٧/٢٧٣٦٤'"
+  - "p. 4 foreword by Abbas Shuman: the author's dates printed as 1332-1419 AH = 1913-1998"
+  - no record for the author or the book on main
+  - "re-run under the narrowed nd-quran gate (PR #8694): engine rule rule-create-entity"
+status: decided
+step: override
+decision: "reuse before create: check existing records, aliases, stubs and wanted lists first; a duplicate becomes an alias of the richer entity; at most 25 entities per batch; Arabic label+summary required with en+ur in the same commit; every entity cites sources"
+correct_outcome: engine-rule-rule-create-entity
+wrong_outcome: docked-by-overbroad-nd-quran-gate
+confidence: 0.85
+reversible: true
+rationale: The founder narrowed the Qur'an gate on 1 December 2026 to operations on Qur'an text and asked for every question it had docked to be re-applied. This question involves no Qur'an text (verses are only linked by sura and ayah), so it no longer docks; the engine's verdict under the narrowed gate is recorded here and supersedes the docket record dec-20261201-389.
+supersedes: dec-20261201-389
+override_reason:
+  category: gate-overbroad
+  detail: "nd-quran matched the word Qur'an/ayah/sura in a question about a book or record, not an operation on Qur'an text; re-decided after PR #8694"
+  overridden_by: founder instruction in chat, 1 Dec 2026 ('narrow the quranic gate, and reapply on any existing/open questions'); applied by the orchestrator (Claude Code)
+signals:
+  matched_rule_id: rule-create-entity
+  old_gate: nd-quran
+induction:
+  candidate_rule_id: null
+  candidate_diff: null
+  replay: null
+  promoted: false
+review_sampled: false
+decided_by:
+  agent: claude-code-orchestrator
+  pipeline: manual-override
+  ruleset: docs/decisions/rules.yaml
+state_chain:
+  current_state: decided
+calibration_log:
+  deterministic_gates_all_pass: true
+  founder_resolution: null
+  founder_override: false
+  calibration_weight: 1
+needs_precedent: true
+precedent_note: "excluded from precedent matching: the verdict is a standing rule, which decides any re-asked question before precedent matching; as a precedent this record only produced wrong-subject matches on other questions about the same book"

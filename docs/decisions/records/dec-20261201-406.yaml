@@ -1,0 +1,56 @@
+id: dec-20261201-406
+kind: override
+date: 2026-12-01
+expires_at: 2027-12-01
+question_hash: ebaa3023c7a1
+lane: microsd-books
+class: date-conflict
+modality: repo
+domain: dates
+mode: conservative
+question: Should the work record for Madkur's treatise on Qur'an 22:52 carry the completion date the treatise itself prints, 9 Muharram 1348 AH corresponding to 16 June 1929 CE (precision day), given that the edition's title page and the editors' note give the same year 1348 AH / 1929 CE?
+options:
+  - put composed 1929-06-16 (hijri 9 Muharram 1348, precision day, status historical) on the work record, citing the edition
+  - put composed 1929 (hijri 1348, precision year)
+  - leave the work record without a date and report the years in prose only
+evidence:
+  - "closing p. 85 (checked on the page image): 'وقد كان الفراغ من هذه الرسالة في اليوم التاسع من شهر المحرم سنة 1348هـ الموافق 16 من شهر يونيه سنة 1929م'"
+  - "title page p. 1 (page image): 'قدم هذه الرسالة للأزهر الشريف سنة (1348هـ - 1929م)'"
+  - "editors' note p. 14: 'أنه قد كتبها سنة (1348هـ = 1929م)'"
+  - the source prints both calendars itself; no conversion is made
+  - "re-run under the narrowed nd-quran gate (PR #8694): engine safe-default"
+status: decided
+step: override
+decision: hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass
+correct_outcome: engine-safe-default
+wrong_outcome: docked-by-overbroad-nd-quran-gate
+confidence: 0.4
+reversible: true
+rationale: The founder narrowed the Qur'an gate on 1 December 2026 to operations on Qur'an text and asked for every question it had docked to be re-applied. This question involves no Qur'an text (verses are only linked by sura and ayah), so it no longer docks; the engine's verdict under the narrowed gate is recorded here and supersedes the docket record dec-20261201-356.
+supersedes: dec-20261201-356
+override_reason:
+  category: gate-overbroad
+  detail: "nd-quran matched the word Qur'an/ayah/sura in a question about a book or record, not an operation on Qur'an text; re-decided after PR #8694"
+  overridden_by: founder instruction in chat, 1 Dec 2026 ('narrow the quranic gate, and reapply on any existing/open questions'); applied by the orchestrator (Claude Code)
+signals:
+  matched_rule_id: null
+  old_gate: nd-quran
+induction:
+  candidate_rule_id: null
+  candidate_diff: null
+  replay: null
+  promoted: false
+review_sampled: false
+decided_by:
+  agent: claude-code-orchestrator
+  pipeline: manual-override
+  ruleset: docs/decisions/rules.yaml
+state_chain:
+  current_state: decided
+calibration_log:
+  deterministic_gates_all_pass: true
+  founder_resolution: null
+  founder_override: false
+  calibration_weight: 1
+needs_precedent: true
+precedent_note: "excluded from precedent matching: a safe-default verdict means no rule or precedent covered the question, so it is not authority for other questions"

@@ -1,0 +1,34 @@
+id: dec-20261201-414
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 42172d3dba11
+lane: "omar-abdelkafy"
+class: "content"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Sensitivity label for a lecture-series record: work/albuyout-alamena (Omar Abdelkafy, Assabile, 'Safe Homes') episodes 1 to 3 hold the lecturer's own opinions on disputed matters (the Qur'anic use of 'zawj' and 'imra'a', women driving and the law of obedience houses, a psychological examination before marriage, men's gold rings, the origin of the engagement custom, and an unsourced word-count statistic). Set sensitivity: contested on the record and mark each such point as the lecturer's view, per the audio-video harvest method rules 2 and 3 of 25 Oct 2026 and the precedent of work/silsilat-ebadu-al-rahman?"
+options:
+  - "set sensitivity: contested and mark each such point as the lecturer's view"
+  - "no sensitivity label"
+  - "leave the opinion passages out"
+evidence:
+  - "docs/agents/audio-video-harvest.md, 'Include everything, and categorise it', rules 2 and 3 (founder, 25 Oct 2026): opinions are included, labelled as the speaker's view; sensitivity: contested on a record that holds disputed matter"
+  - "docs/decisions/inbox/assabile-ebadu-sensitivity-contested.yaml: the same question answered with rule-harvest-include for work/silsilat-ebadu-al-rahman"
+  - "Reversible: one YAML field and inline labels in three prose files"
+status: founder-docket
+step: policy-gate
+decision: "money is never autonomous — negation tricks must not disarm this gate"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-spend"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-spend
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-spend"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

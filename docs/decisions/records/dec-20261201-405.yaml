@@ -1,0 +1,56 @@
+id: dec-20261201-405
+kind: override
+date: 2026-12-01
+expires_at: 2027-12-01
+question_hash: d18a0964692e
+lane: microsd-books
+class: faith-label
+modality: repo
+domain: safety
+mode: conservative
+question: Should a new person record be created for Muhammad Muhammad Madkur, author of a treatise explaining Qur'an 22:52 written as a final-year student of the specialisation section of the School of Shari'a Judiciary, when the only source is the 2025 al-Azhar edition, whose editors say they found no biography of him; and what faith or school value should it carry?
+options:
+  - create the record with faith unknown, citing the single source
+  - create the record with a faith or school value
+  - do not create a person record
+evidence:
+  - "title page p. 1: 'تأليف الأستاذ الشيخ محمد محمد مدكور من علماء الأزهر الشريف'"
+  - "cataloguing p. 2: 'مدكور، محمد محمد'"
+  - "p. 14 note 1: 'لم نقف له على ترجمة، إلا ما ذكره في الرسالة أنه قد كتبها سنة (1348هـ = 1929م) وهو طالب في قسم التخصص بالسنة النهائية بمدرسة القضاء الشرعي'"
+  - no statement of school or creed by the author in the text; no second independent source found
+  - "re-run under the narrowed nd-quran gate (PR #8694): engine rule rule-faith-two-source"
+status: decided
+step: override
+decision: a person's faith is recorded only on two independent sources attesting it for the person himself; office, headship, descent, movement membership, infobox-only values, teacher lineages and aggregator rows never count; where sources say only 'Shia' and context supports a branch, the founder's mapping gives shia-twelver documented with the mapping stated — otherwise unknown
+correct_outcome: engine-rule-rule-faith-two-source
+wrong_outcome: docked-by-overbroad-nd-quran-gate
+confidence: 0.9
+reversible: true
+rationale: The founder narrowed the Qur'an gate on 1 December 2026 to operations on Qur'an text and asked for every question it had docked to be re-applied. This question involves no Qur'an text (verses are only linked by sura and ayah), so it no longer docks; the engine's verdict under the narrowed gate is recorded here and supersedes the docket record dec-20261201-355.
+supersedes: dec-20261201-355
+override_reason:
+  category: gate-overbroad
+  detail: "nd-quran matched the word Qur'an/ayah/sura in a question about a book or record, not an operation on Qur'an text; re-decided after PR #8694"
+  overridden_by: founder instruction in chat, 1 Dec 2026 ('narrow the quranic gate, and reapply on any existing/open questions'); applied by the orchestrator (Claude Code)
+signals:
+  matched_rule_id: rule-faith-two-source
+  old_gate: nd-quran
+induction:
+  candidate_rule_id: null
+  candidate_diff: null
+  replay: null
+  promoted: false
+review_sampled: false
+decided_by:
+  agent: claude-code-orchestrator
+  pipeline: manual-override
+  ruleset: docs/decisions/rules.yaml
+state_chain:
+  current_state: decided
+calibration_log:
+  deterministic_gates_all_pass: true
+  founder_resolution: null
+  founder_override: false
+  calibration_weight: 1
+needs_precedent: true
+precedent_note: "excluded from precedent matching: the verdict is a standing rule, which decides any re-asked question before precedent matching; as a precedent this record only produced wrong-subject matches on other questions about the same book"
