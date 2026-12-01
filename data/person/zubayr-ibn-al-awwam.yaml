@@ -5,8 +5,8 @@ names:
   - { kind: full, lang: ar, value: "الزبير بن العوام بن خويلد بن أسد القرشي الأسدي" }
   - { kind: kunya, lang: ar, value: "أبو عبد الله" }
 gender: male
-born: { edtf: "0594~", calendar: julian, precision: year, status: tradition, sources: [source/tabaqat-ibn-sad] }
-died: { edtf: "0656-12", hijri: "0036", calendar: julian, precision: month, status: tradition, note: "قُتل في وادي السباء بعد انصرافه عن معركة الجمل؛ خارج نطاق قسم بدر.", sources: [source/tabaqat-ibn-sad, source/ibn-hisham-sira] }
+born: { edtf: "0594~", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'ZÜBEYR b. AVVÂM' by Mehmet Efendioğlu (https://islamansiklopedisi.org.tr/zubeyr-b-avvam, read 1 December 2026) gives his birth in Mecca in 594 or 595.", sources: [source/tdv-zubeyr-b-avvam, source/tabaqat-ibn-sad] }
+died: { edtf: "0656-12", hijri: "0036", calendar: julian, precision: month, status: tradition, note: "قُتل في وادي السباء بعد انصرافه عن معركة الجمل؛ خارج نطاق قسم بدر. The TDV İslâm Ansiklopedisi article 'ZÜBEYR b. AVVÂM' by Mehmet Efendioğlu (https://islamansiklopedisi.org.tr/zubeyr-b-avvam, read 1 December 2026) prints his death as 36/656.", sources: [source/tdv-zubeyr-b-avvam, source/tabaqat-ibn-sad, source/ibn-hisham-sira] }
 roles: [companion, commander]
 traditions: [sunni]
 summary:
@@ -34,13 +34,13 @@ relations:
   - { type: member_of, target: group/early-muslims }
   - { type: participated_in, target: event/battle-of-badr, role: "قيادة الميمنة؛ من فريق استطلاع الغلامين", sources: [source/mubarakpuri-raheeq] }
   - { type: member_of, target: group/sahaba, sources: [source/tabaqat-ibn-sad]}
-  - { type: born_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5806)" }
+  - { type: born_in, target: place/mecca, sources: [source/wikidata, source/tdv-zubeyr-b-avvam], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5806)" }
   - { type: died_in, target: place/basra, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q48195)" }
   - { type: buried_in, target: building/zubayr-ibn-al-awwam-mosque-basra, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q65082165)" }
 external_ids:
   wikidata: Q293565
   viaf: "96960699"
-sources: [source/sallabi-ali-vol2, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tabaqat-ibn-sad, source/muruj-al-dhahab, source/assabile-abu-ishaq-alheweny, source/assabile-mosaad-anwar, source/encyclopaedia-of-islam-2, source/wikidata]
+sources: [source/sallabi-ali-vol2, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tabaqat-ibn-sad, source/muruj-al-dhahab, source/assabile-abu-ishaq-alheweny, source/assabile-mosaad-anwar, source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-zubeyr-b-avvam]
 provenance: { canon: "Encyclopaedia of Islam 2nd ed. vol. 11, article al-Zubayr b. al-Awwam, PDF pages 578-580, written by Claude Sonnet 5.5, run canon-cornerstones-22", layer: own-research, source: "al-Sallabi's Ali (vol. 2), al-Raheeq al-Makhtum, Ibn Hisham, Ibn Sa'd's Tabaqat and al-Mas'udi's Muruj al-Dhahab (earlier record by Devin); section on Abu Ishaq al-Heweny's madrassat-al-hayat (Assabile transcripts pass5-qwen) added in run assabile-egypt-heweny-1 by Claude Code (claude-opus-5-5)", generated_by: "Devin (earlier record); Claude Code (claude-opus-5-5) for the Assabile section", model: claude-opus-5-5, run: assabile-egypt-heweny-1 , localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-40-subjects-2026-11-04","source":"Urdu title and concise summary restated from this record’s existing Arabic and English metadata and cited sources; no new factual claims."}}
 importance: 1
 status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 205, 210)" }

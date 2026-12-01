@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata, source/tdv-murad-iv]
 external_ids:
   nomisma: "murad_iv"
   wikidata: Q174762
@@ -36,8 +36,8 @@ importance: 2
 status:
   review: published
   completeness: 3
-born: { edtf: "1612", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; EI2 Confirmed on 13 November 2026 against Wikidata Q174762 (P569, a statement with a reference), item revision 2567308485.", sources: [source/wikidata] }
-died: { edtf: "1640", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; EI2 Agrees with Wikidata Q174762 (P570, a statement without a reference), item revision 2567308485, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1612-07-27", hijri: "1021-05-28", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; EI2 Confirmed on 13 November 2026 against Wikidata Q174762 (P569, a statement with a reference), item revision 2567308485. Day from the TDV İslâm Ansiklopedisi article 'MURAD IV' by Ziya Yılmazer and Nuri Özcan (https://islamansiklopedisi.org.tr/murad-iv, read 1 December 2026): 28 Jumada al-Ula 1021 (27 July 1612), in Istanbul; the year agrees with the earlier date. The Hijri date is the one the article prints.", sources: [source/tdv-murad-iv, source/wikidata] }
+died: { edtf: "1640-02-08", hijri: "1049-10-15", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; EI2 Agrees with Wikidata Q174762 (P570, a statement without a reference), item revision 2567308485, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'MURAD IV' by Ziya Yılmazer and Nuri Özcan (https://islamansiklopedisi.org.tr/murad-iv, read 1 December 2026): Thursday 15 Shawwal 1049 (8 February 1640), after the evening prayer; the year agrees with the earlier date. The Hijri date is the one the article prints.", sources: [source/tdv-murad-iv, source/wikidata] }
 occupations:
   - job: job/sultan
     kind: primary

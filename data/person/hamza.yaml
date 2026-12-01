@@ -14,8 +14,8 @@ names:
   - { kind: full, lang: ar, value: حمزة بن عبد المطلب بن هاشم }
   - { kind: kunya, lang: ar-Latn, value: Abu Umara }
 gender: male
-born: { edtf: "0568~", calendar: julian, precision: year, status: tradition, note: "Tradition makes him close in age to the Prophet; the year is approximate.", sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0625-03", hijri: "0003-10", calendar: julian, precision: month, status: tradition, note: "Killed at Uhud in Shawwal 3 AH (about March 625 CE).", sources: [source/ibn-ishaq-guillaume, source/watt-1956-medina] }
+born: { edtf: "0568~", calendar: julian, precision: year, status: tradition, note: "Tradition makes him close in age to the Prophet; the year is approximate. The TDV İslâm Ansiklopedisi article 'HAMZA' by Hüseyin Algül (https://islamansiklopedisi.org.tr/hamza, read 1 December 2026) gives his birth in Mecca in 569 or 570; the value here is kept.", sources: [source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0625-03", hijri: "0003-10", calendar: julian, precision: month, status: tradition, note: "Killed at Uhud in Shawwal 3 AH (about March 625 CE). The TDV İslâm Ansiklopedisi article 'HAMZA' by Hüseyin Algül (https://islamansiklopedisi.org.tr/hamza, read 1 December 2026) prints his death as 3/625, at the battle of Uhud, killed by Wahshi b. Harb.", sources: [source/tdv-hamza, source/ibn-ishaq-guillaume, source/watt-1956-medina] }
 roles: [companion]
 traditions: [sunni, shia-twelver]
 summary:
@@ -42,7 +42,7 @@ labelled:
   - { label: { en: "Master of the Martyrs", ar: "سيد الشهداء" }, by: "Islamic tradition", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
   - { type: died_in, target: place/uhud, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: born_in, target: place/mecca }
+  - { type: born_in, target: place/mecca, sources: [source/tdv-hamza] }
   - { type: died_in, target: place/uhud }
   - { type: buried_in, target: place/uhud }
   - { type: child_of, target: person/abd-al-muttalib }
@@ -56,7 +56,7 @@ relations:
 external_ids:
   wikidata: Q770033
   viaf: "45933621"
-sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/mubarakpuri-raheeq, source/talqih-fuhum-ahl-al-athr, source/zad-al-maad, source/sahih-al-bukhari, source/encyclopaedia-of-islam-2, source/wikidata]
+sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/mubarakpuri-raheeq, source/talqih-fuhum-ahl-al-athr, source/zad-al-maad, source/sahih-al-bukhari, source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-hamza]
 importance: 1
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:
