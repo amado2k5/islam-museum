@@ -1,0 +1,41 @@
+id: dec-20261201-438
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 37bbd750ff2b
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "The edition prints only a Hijri year for the treatise, 1358 AH (title page, editors' note, manuscript cover), and no Gregorian year. Should the work record's composed date be the Hijri year 1358 at year precision with no Gregorian year computed?"
+options:
+  - "hijri 1358, year precision, no Gregorian year computed"
+  - "compute the Gregorian year and mark it derived"
+evidence:
+  - "p. 1 title page: presented to al-Azhar 1358 AH"
+  - "p. 11 n. 1: presented in 1358 AH"
+  - "p. 14 manuscript cover: 1358 هجرية"
+  - "precedent dec-20261201-424 (rule-dates, hijri only, year precision)"
+status: decided
+step: rule
+decision: "never invent a date: EDTF + Hijri string + calendar + precision; conversions marked derived; one source is enough, a doubt is flagged honestly"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-dates): AGENTS.md (dates rule)."
+rule: "AGENTS.md (dates rule)"
+rule_id: "rule-dates"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-dates
+chain:
+  depth: 0
+  root_id: "rule:rule-dates"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e975bc0f8e7c7148"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-dates"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -1,0 +1,45 @@
+id: dec-20261201-439
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: c9b7d84db049
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "The treatise argues, in the Ash'ari kalam tradition, that God is free of direction, place, body, time, union and indwelling, and sets out three ways Sunni scholars read the scriptural texts about God's attributes (consigning the meaning to God, interpreting, and abstaining) as all acceptable. It reports opposing views (those who affirmed a direction or a body, the Karramiyya, Christian doctrines of union and indwelling, dualists) and answers them. How should the work page frame this: the author's arguments attributed to him, the three Sunni ways set out as he presents them in a perspectives block with no verdict in the museum's voice, opposing doctrines described neutrally as the book reports them, and his and the editors' disparaging group labels, his charge that holders of a view disbelieved, the comparison of a group with another faith community, and the claim that another community's scripture was altered all left out and logged?"
+options:
+  - "attribute every argument to the author; perspectives block for the three Sunni ways as he presents them, no verdict; describe opposing doctrines neutrally; leave out the labels, the charge of disbelief, the comparison and the alteration claim, and log them"
+  - "state the author's conclusions in the museum's voice"
+  - "describe only the chapter structure"
+evidence:
+  - "pp. 22-23 plan of twelve chapters"
+  - "pp. 53-66: the scriptural texts are read either by consigning their meaning to God, which the author calls the way of the Salaf, or by detailed interpretation, the way of the Khalaf, or by abstaining; p. 63: 'these are the views of Ahl al-Sunna; one may hold any of them'"
+  - "p. 45, p. 70: the author's label for opponents; p. 47 names two schools that did not share his position"
+  - "p. 60: a charge that whoever thinks of God so 'has disbelieved'"
+  - "p. 46 and editors' foreword p. 8: comparison with another faith community"
+  - "p. 96: claim of alteration of the Gospel"
+  - "AGENTS.md: contested topics use the perspectives block; describe, never prescribe"
+status: decided
+step: rule
+decision: "contested topics use the perspectives block: Sunni position(s) first, then the academic view, then any other view — each cited and labelled, no verdict in the museum's voice"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-perspectives): AGENTS.md (voice and scope)."
+rule: "AGENTS.md (voice and scope)"
+rule_id: "rule-perspectives"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-perspectives
+chain:
+  depth: 0
+  root_id: "rule:rule-perspectives"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "2f90b5bd484a2e15"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-perspectives"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
