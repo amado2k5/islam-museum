@@ -19,9 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1527", calendar: gregorian, precision: year, note: "From Wikidata Q136121816 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ali-celebi-hisim), item revision 2462227699, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1584", calendar: gregorian, precision: year, note: "From Wikidata Q136121816 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ali-celebi-hisim), item revision 2462227699, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: died_in, target: place/marash, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136121816
 provenance:

@@ -544,3 +544,31 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-5 | feyzullah-efendi-sani born 1679 gregorian year <- Wikidata Q116615866 P569 rev 2462151877 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade
 2026-11-30 | web-wikidata-dates-5 | firdevsi-i-rumi born 1453 gregorian year <- Wikidata Q1418706 P569 rev 2572975738 refs P248=Q36578
 2026-12-01 | web-wikidata-dates-fix-1 | al-jarmuzi born/died and al-walwalji died reverted (Wikidata item is a namesake; QID lead for review); abu-jafar-al-khazin died 971~ marked debated beside the summary's c. 1010
+2026-11-30 | web-wikidata-dates-6 | fitnat-hanim born 1725 gregorian year <- Wikidata Q5455458 P569 rev 2567788941 refs P248=Q22811588
+2026-11-30 | web-wikidata-dates-6 | ghazzi-ahmed-efendi died 1738-01-27 (1150-10-06 AH, derived) gregorian day <- Wikidata Q136198265 P570 rev 2462223929 refs P854=https://islamansiklopedisi.org.tr/gazzi-ahmed-efendi
+2026-11-30 | web-wikidata-dates-6 | ghazzi-ahmed-efendi born 1644 gregorian year <- Wikidata Q136198265 P569 rev 2462223929 refs P854=https://islamansiklopedisi.org.tr/gazzi-ahmed-efendi
+2026-11-30 | web-wikidata-dates-6 | haci-ilbey died 1363 julian year <- Wikidata Q5637431 P570 rev 2490866631 refs P854=http://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=922
+2026-11-30 | web-wikidata-dates-6 | hadim-gurcu-mehmed-pasha born 1536 julian year <- Wikidata Q3820151 P569 rev 2562752165 refs P248=Q58357743
+2026-11-30 | web-wikidata-dates-6 | hamad-ibn-thuwayni born 1857 gregorian year <- Wikidata Q561747 P569 rev 2554056411 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-6 | hamidizade-jalili born 1488 gregorian year <- Wikidata Q136099406 P569 rev 2462226218 refs P854=https://islamansiklopedisi.org.tr/celili-hamidizade
+2026-11-30 | web-wikidata-dates-6 | hammuda-pasha-egir died 1782-05-31 (1196-06-18 AH, derived) gregorian day <- Wikidata Q136141315 P570 rev 2462227380 refs P854=https://islamansiklopedisi.org.tr/hammude-pasa
+2026-11-30 | web-wikidata-dates-6 | hammuda-pasha-egir born 1759-12-09 (1173-04-18 AH, derived) gregorian day <- Wikidata Q136141315 P569 rev 2462227380 refs P854=https://islamansiklopedisi.org.tr/hammude-pasa
+2026-11-30 | web-wikidata-dates-6 | hamza-ibn-turgut-aydini died 1571-07 gregorian month <- Wikidata Q136121531 P570 rev 2462227583 refs P854=https://islamansiklopedisi.org.tr/hamza-b-turgut-aydini
+2026-11-30 | web-wikidata-dates-6 | hasan-i-sabbah born 1037 (0428 AH, refine-date qualifier) julian year <- Wikidata Q124745907 P569 rev 2553822131 refs P248=Q113504685, P248=Q1139550, P854=http://www.iranicaonline.org/articles/hasan-sabbah, P854=https://web.archive.org/web/20240516003231/https://www.aljazeera.net/encyclopedia/2024/3/16/%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D8%B2%D8%B9%D9%8A%D9%85-%D8%B7%D8%A7%D8%A6%D9%81%D8%A9-%D8%A7%D9%84%D8%AD%D8%B4%D8%A7%D8%B4%D9%8A%D9%86
+2026-11-30 | web-wikidata-dates-6 | hasanbeyzade-ahmed-pasha born 1575 gregorian year <- Wikidata Q136174895 P569 rev 2462228722 refs P854=https://islamansiklopedisi.org.tr/hasanbeyzade-ahmed-pasa
+2026-11-30 | web-wikidata-dates-6 | hashimi-amir-osman-efendi born 1513 gregorian year <- Wikidata Q136108996 P569 rev 2462226659 refs P854=https://islamansiklopedisi.org.tr/hasimi-emir-osman-efendi
+2026-11-30 | web-wikidata-dates-6 | hayali-yi-evvel died 1524 gregorian year <- Wikidata Q136099381 P570 rev 2509113597 refs P854=https://islamansiklopedisi.org.tr/hayali-i-evvel
+2026-11-30 | web-wikidata-dates-6 | haydar-al-amuli born 1320 (0720 AH, refine-date qualifier) julian year <- Wikidata Q3128841 P569 rev 2572975538 refs P248=Q1139550
+2026-11-30 | web-wikidata-dates-6 | henry-corbin born 1903-04-14 (1321-01-16 AH, derived) gregorian day <- Wikidata Q467015 P569 rev 2557919072 refs P248=Q19938912, P248=Q100324112, P248=Q746368, P248=Q504063, P248=Q101207543, P248=Q29861311
+2026-11-30 | web-wikidata-dates-6 | hisham-ibn-al-kalbi born 0737 gregorian year <- Wikidata Q716228 P569 rev 2574805558 refs P248=Q101207543
+2026-11-30 | web-wikidata-dates-6 | hisim-ali-celebi died 1584 gregorian year <- Wikidata Q136121816 P570 rev 2462227699 refs P854=https://islamansiklopedisi.org.tr/ali-celebi-hisim
+2026-11-30 | web-wikidata-dates-6 | hisim-ali-celebi born 1527 gregorian year <- Wikidata Q136121816 P569 rev 2462227699 refs P854=https://islamansiklopedisi.org.tr/ali-celebi-hisim
+2026-11-30 | web-wikidata-dates-6 | hocazade-mehmed-enveri died 1695 gregorian year <- Wikidata Q136093634 P570 rev 2462225142 refs P854=https://islamansiklopedisi.org.tr/mehmed-enveri-hocazade
+2026-11-30 | web-wikidata-dates-6 | hunnad-ibn-al-sari born 0769 (0152 AH, refine-date qualifier) gregorian year <- Wikidata Q12250101 P569 rev 2565187299 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-6 | husam-al-din-bursawi died 1632 gregorian year <- Wikidata Q136355229 P570 rev 2490377019 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-6 | husamzade-mustafa-efendi died 1488 gregorian year <- Wikidata Q135468734 P570 rev 2462229904 refs P854=https://islamansiklopedisi.org.tr/husamzade-mustafa-efendi
+2026-11-30 | web-wikidata-dates-6 | ibn-abd-al-razzaq-efendi died 1726 (1138 AH, refine-date qualifier) gregorian year <- Wikidata Q124747799 P570 rev 2462190759 refs P854=https://islamansiklopedisi.org.tr/ibn-abdurrezzak, P248=Q113504685
+2026-11-30 | web-wikidata-dates-6 | ibn-abi-al-isba born 1198 julian year <- Wikidata Q27665721 P569 rev 2533235039 refs P854=https://al-maktaba.org/author/808
+2026-11-30 | web-wikidata-dates-6 | ibn-al-banna born 1256-12-29 (0654-12-10 AH, derived) julian day <- Wikidata Q293608 P569 rev 2567946405 refs P248=Q547473
+2026-11-30 | web-wikidata-dates-6 | ibn-al-haj-al-billifiqi born 1281 julian year <- Wikidata Q108758330 P569 rev 2533319282 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-6 | ibn-al-mudhhib died 1052 (0444 AH, refine-date qualifier) gregorian year <- Wikidata Q124745923 P570 rev 2441027159 refs P248=Q113504685
