@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/tdv-ramhurmuzi]
 external_ids:
   wikidata: Q7288767
 provenance:
@@ -31,6 +31,7 @@ provenance:
 status:
   review: draft
   completeness: 1
-died: { edtf: "971", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q7288767 (P570, a statement with a reference), item revision 2566525388.", sources: [source/wikidata] }
+died: { edtf: "971", hijri: "0360", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q7288767 (P570, a statement with a reference), item revision 2566525388. The TDV İslâm Ansiklopedisi article 'RÂMHÜRMÜZÎ' by İbrahim Hatiboğlu (https://islamansiklopedisi.org.tr/ramhurmuzi, read 1 December 2026) gives 360 (971), the view of most sources, at Ramhurmuz, where he spent his last years.", sources: [source/tdv-ramhurmuzi, source/wikidata] }
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: died_in, target: place/ramhurmuz, sources: [source/tdv-ramhurmuzi] }

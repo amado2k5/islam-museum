@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/mongol-post-mongol]
-sources: [source/al-aalam, source/biblissima, source/wikidata]
+sources: [source/al-aalam, source/biblissima, source/wikidata, source/tdv-ali-sir-nevai]
 external_ids:
   wikidata: Q503340
   biblissima: "Q812"
@@ -41,7 +41,7 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/al-aalam]
-born: { edtf: "1441", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Habib al-Siyar (Khwandamir) Confirmed on 13 November 2026 against Wikidata Q503340 (P569, a statement with a reference), item revision 2568789529.", sources: [source/wikidata] }
-died: { edtf: "1501", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Habib al-Siyar (Khwandamir) Confirmed on 13 November 2026 against Wikidata Q503340 (P570, a statement with a reference), item revision 2568789529.", sources: [source/wikidata] }
+born: { edtf: "1441-02-09", hijri: "0844-09-17", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Habib al-Siyar (Khwandamir) Confirmed on 13 November 2026 against Wikidata Q503340 (P569, a statement with a reference), item revision 2568789529. Day from the TDV İslâm Ansiklopedisi article 'ALİ ŞÎR NEVÂÎ' by Günay Kut (https://islamansiklopedisi.org.tr/ali-sir-nevai, read 1 December 2026): 17 Ramadan 844 (9 February 1441), at Herat; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ali-sir-nevai, source/wikidata] }
+died: { edtf: "1501-01-03", hijri: "0906-06-13", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Habib al-Siyar (Khwandamir) Confirmed on 13 November 2026 against Wikidata Q503340 (P570, a statement with a reference), item revision 2568789529. Day from the TDV İslâm Ansiklopedisi article 'ALİ ŞÎR NEVÂÎ' by Günay Kut (https://islamansiklopedisi.org.tr/ali-sir-nevai, read 1 December 2026): 13 Jumada al-Akhira 906 (3 January 1501), at Herat, three days after he collapsed while greeting Husayn Bayqara on 31 December 1500, buried in the tomb he had built beside the Qudsiyya mosque; the year agrees with the earlier date. Both dates are the ones the article prints; the tabular conversion gives 4 January 1501 (Julian), a one-day difference usual between the tabular and the observed calendar, so the printed day is kept.", sources: [source/tdv-ali-sir-nevai, source/wikidata] }
 relations:
   - { type: lived_in, target: place/herat, note: "Place association from the person's nisba/name ⁦(الهروي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }

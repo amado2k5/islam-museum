@@ -20,11 +20,11 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
 born: { edtf: "1662", calendar: gregorian, precision: year, note: "From Wikidata Q805549 (P569, a statement with a reference: P248=Q18785969), item revision 2562649861, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-died: { edtf: "1712", precision: year, status: tradition, derived: true }
+died: { edtf: "1712-09", hijri: "1124", precision: month, status: tradition, derived: true, calendar: gregorian, note: "Month from the TDV İslâm Ansiklopedisi article 'BALTACI MEHMED PAŞA' by M. Münir Aktepe (https://islamansiklopedisi.org.tr/baltaci-mehmed-pasa, read 1 December 2026): September 1712, on Lemnos, where he had been sent in July 1712, and buried in the burial ground where Niyazi-i Misri lies; the heading prints 1124 (1712), which agrees with the earlier date. The article prints no Hijri month; only the Hijri year as printed is given.", sources: [source/tdv-baltaci-mehmed-pasa] }
 relations:
-  - { type: born_in, target: place/osmanc-k, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/lemnos, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+  - { type: born_in, target: place/osmanc-k, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-baltaci-mehmed-pasa] }
+  - { type: died_in, target: place/lemnos, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-baltaci-mehmed-pasa] }
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/tdv-baltaci-mehmed-pasa]
 external_ids:
   wikidata: Q805549
   viaf: "34291841"

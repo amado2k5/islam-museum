@@ -19,13 +19,13 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/mongol-post-mongol]
-born: { edtf: "1298", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar Confirmed on 13 November 2026 against Wikidata Q12178189 (P569, a statement with a reference), item revision 2533245671. al-Zirikli, al-A'lam, vol. 4 p. 96, prints 694 AH = 1294 CE; the card year is kept.", sources: [source/wikidata] }
-died: { edtf: "1367", hijri: "0769", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar Confirmed on 13 November 2026 against Wikidata Q12178189 (P570, a statement with a reference), item revision 2533245671. al-Zirikli, al-A'lam, vol. 4 p. 96, prints 769 AH = 1367 CE, agreeing with the card.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
+born: { edtf: "1298", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar Confirmed on 13 November 2026 against Wikidata Q12178189 (P569, a statement with a reference), item revision 2533245671. al-Zirikli, al-A'lam, vol. 4 p. 96, prints 694 AH = 1294 CE; the card year is kept. The TDV İslâm Ansiklopedisi article 'İBN AKĪL, Bahâeddin' by Mehmet Sami Benli (https://islamansiklopedisi.org.tr/ibn-akil-bahaeddin, read 1 December 2026) gives 698 (1299), at Balis near Aleppo, and records that a birth at Cairo and the years 694 (1294) and 700 (1301) are also reported; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1367-11-17", hijri: "0769-03-23", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-Durar Confirmed on 13 November 2026 against Wikidata Q12178189 (P570, a statement with a reference), item revision 2533245671. al-Zirikli, al-A'lam, vol. 4 p. 96, prints 769 AH = 1367 CE, agreeing with the card. Day from the TDV İslâm Ansiklopedisi article 'İBN AKĪL, Bahâeddin' by Mehmet Sami Benli (https://islamansiklopedisi.org.tr/ibn-akil-bahaeddin, read 1 December 2026), which follows Ibn al-Jazari: 23 Rabi' al-Awwal 769 (17 November 1367), at Cairo, on his return from the pilgrimage, buried beside the tomb of Imam al-Shafi'i; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibn-akil-bahaeddin, source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
   - { type: born_in, target: place/cairo, confidence: high, note: "al-Zirikli, al-A'lam, vol. 4 p. 96: his birth and death were in Cairo", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-  - { type: died_in, target: place/cairo, confidence: high, note: "al-Zirikli, al-A'lam, vol. 4 p. 96", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/openiti-corpus]
+  - { type: died_in, target: place/cairo, confidence: high, note: "al-Zirikli, al-A'lam, vol. 4 p. 96", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-akil-bahaeddin] }
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/openiti-corpus, source/tdv-ibn-akil-bahaeddin]
 external_ids:
   wikidata: Q12178189
   viaf: "25413131"
