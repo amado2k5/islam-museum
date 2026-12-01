@@ -5,8 +5,8 @@ names:
   - { kind: full, lang: ar, value: "سليمان بن سليم الأول" }
 gender: male
 roles: [ruler, military, caliph]
-born: { edtf: "1494~", hijri: "0900~", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد بطرابزون سنة 900هـ تقريباً {cite:dawlat-uthmaniyya-salabi}", sources: [source/dawlat-uthmaniyya-salabi] }
-died: { edtf: "1566", hijri: "0974", calendar: julian, precision: year, status: tradition, sources: [source/dawlat-uthmaniyya-salabi] }
+born: { edtf: "1494~", hijri: "0900~", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد بطرابزون سنة 900هـ تقريباً {cite:dawlat-uthmaniyya-salabi} The TDV İslâm Ansiklopedisi article 'SÜLEYMAN I' by Feridun Emecen and Coşkun Ak (https://islamansiklopedisi.org.tr/suleyman-i, read 1 December 2026) gives 6 Safar 900 (6 November 1494) in Trabzon and notes that other sources give other dates; the value here is kept.", sources: [source/dawlat-uthmaniyya-salabi] }
+died: { edtf: "1566", hijri: "0974", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'SÜLEYMAN I' by Feridun Emecen and Coşkun Ak (https://islamansiklopedisi.org.tr/suleyman-i, read 1 December 2026) gives the night of 20–21 Safar 974 (6–7 September 1566), in the field at the siege of Szigetvár; the year is kept at year precision.", sources: [source/tdv-suleyman-i, source/dawlat-uthmaniyya-salabi] }
 summary:
   ar: "السلطان العاشر والأشهر من سلاطين آل عثمان، حكم من ٩٢٦ إلى ٩٧٤هـ/١٥٢٠–١٥٦٦م وهو أطول حكم في التاريخ العثماني. ولد في طرابزون وتولى العرش دون منازع، وقاد بنفسه ثلاث عشرة حملة منها عشر في أوروبا، فأخذ بلغراد ورودس وهزم المجريين في موهاكس وحاصر فيينا. ويُذكر في تقاليد الترك بالقانوني لما اتصل بعهده من تنظيم القانون السلطاني إلى جانب الشريعة بعون المفتي أبي السعود، وعُرف في الغرب بالعظيم، وبنى معه سنان مجمع السليمانية. توفي في خيمته أثناء حصار سيكتوار سنة ٩٧٤هـ/١٥٦٦م."
   en: "The tenth and most illustrious Ottoman sultan, who reigned 926–974 AH / 1520–1566 CE, the longest reign in Ottoman history. Born in Trabzon, he came to the throne without a rival and led thirteen imperial campaigns in person, ten of them in Europe, taking Belgrade and Rhodes, defeating the Hungarians at Mohács and besieging Vienna. Turkish tradition remembers him as Kanuni, the lawgiver, for ordering the sultanic kanun beside the shari'a with the help of the mufti Abu al-Su'ud, while the West called him the Magnificent; the architect Sinan built the Süleymaniye complex for him. He died in his tent during the siege of Szigetvár in 974 AH / 1566 CE."
@@ -25,13 +25,13 @@ relations:
   - { type: participated_in, target: event/conquest-of-belgrade-1521, role: "السلطان القائد", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-mohacs-932, role: "السلطان القائد", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/capture-of-baghdad-1534, role: "السلطان القائد", sources: [source/dawlat-uthmaniyya-salabi] }
-  - { type: born_in, target: place/trabzon, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q45301)" }
-  - { type: died_in, target: place/szigetv-r, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q373542)" }
+  - { type: born_in, target: place/trabzon, sources: [source/wikidata, source/tdv-suleyman-i], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q45301)" }
+  - { type: died_in, target: place/szigetv-r, sources: [source/wikidata, source/tdv-suleyman-i], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q373542)" }
 external_ids:
   wikidata: Q8474
   nomisma: "suleyman_i_kanuni"
   viaf: "89743257"
-sources: [source/dawlat-uthmaniyya-salabi, source/assabile-tareq-al-suwaidan, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata, source/oxford-dictionary-of-islam]
+sources: [source/dawlat-uthmaniyya-salabi, source/assabile-tareq-al-suwaidan, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata, source/oxford-dictionary-of-islam, source/tdv-suleyman-i]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 200-202"
