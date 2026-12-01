@@ -16,8 +16,8 @@ roles: [scholar]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
-died: { edtf: "1176-01-25", hijri: "0571-07-11", calendar: julian, precision: day, status: tradition, derived: true, note: "حادي عشر رجب {cite:tarikh-islam-dhahabi p. 82}؛ 11 Rajab 571/25 January 1176، مقبرة باب الصغير {cite:encyclopaedia-of-islam-2 vol. 3 p. 746}", sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
-born: { edtf: "1105~", hijri: "0499", calendar: julian, precision: year, status: tradition, derived: true, note: "مستهل 499هـ {cite:tarikh-islam-dhahabi p. 71}؛ opening of 499/Sept-Oct 1105 {cite:encyclopaedia-of-islam-2 vol. 3 p. 745}", sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
+died: { edtf: "1176-01-25", hijri: "0571-07-11", calendar: julian, precision: day, status: tradition, derived: true, note: "حادي عشر رجب {cite:tarikh-islam-dhahabi p. 82}؛ 11 Rajab 571/25 January 1176، مقبرة باب الصغير {cite:encyclopaedia-of-islam-2 vol. 3 p. 746}. The TDV İslâm Ansiklopedisi article 'İBN ASÂKİR, Ebü’l-Kāsım' by Mustafa Sabri Küçükaşcı and Cengiz Tomar (https://islamansiklopedisi.org.tr/ibn-asakir-ebul-kasim, read 1 December 2026) gives the same day, 11 Rajab 571 (25 January 1176), after Saladin's entry into Damascus; the sultan attended the funeral prayer and he was buried beside his father in the Bab al-Saghir cemetery.", sources: [source/tdv-ibn-asakir-ebul-kasim, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
+born: { edtf: "1105~", hijri: "0499", calendar: julian, precision: year, status: tradition, derived: true, note: "مستهل 499هـ {cite:tarikh-islam-dhahabi p. 71}؛ opening of 499/Sept-Oct 1105 {cite:encyclopaedia-of-islam-2 vol. 3 p. 745}. The TDV İslâm Ansiklopedisi article 'İBN ASÂKİR, Ebü’l-Kāsım' by Mustafa Sabri Küçükaşcı and Cengiz Tomar (https://islamansiklopedisi.org.tr/ibn-asakir-ebul-kasim, read 1 December 2026) gives Muharram 499 (September 1105), in Damascus.", sources: [source/tdv-ibn-asakir-ebul-kasim, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
 provenance:
   layer: own-research
   source: "al-Dhahabi, Tarikh al-Islam s.a. 571, printed pp. 71-82 (harvest OCR); EI2 vol. 3 art. Ibn 'Asakir (N. Elisséeff), printed pp. 745-746; Shadharat al-Dhahab printed p. 719-720"
@@ -25,7 +25,7 @@ provenance:
   model: "SWE-2 Medium"
   run: explorer-ibn-asakir-1
 relations:
-  - { type: born_in, target: place/damascus, sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
+  - { type: born_in, target: place/damascus, sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2, source/tdv-ibn-asakir-ebul-kasim] }
   - { type: died_in, target: place/damascus, sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
   - { type: student_of, target: person/al-sain-hibat-allah-ibn-asakir, sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
   - { type: student_of, target: person/asad-al-mayhani, sources: [source/encyclopaedia-of-islam-2], note: "سمع من دروسه بالنظامية ببغداد ٥٢٠هـ {cite:encyclopaedia-of-islam-2 vol. 3 p. 746}" }
@@ -45,11 +45,12 @@ relations:
   - { type: participated_in, target: event/death-of-nur-al-din-569, sources: [source/encyclopaedia-of-islam-2], role: "شاهد وفاته" }
   - { type: participated_in, target: event/salah-al-din-damascus-570, sources: [source/encyclopaedia-of-islam-2], role: "حاضر دخول صلاح الدين" }
   - { type: participated_in, target: event/ibn-asakir-death-571, sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
+  - { type: buried_in, target: place/bab-al-saghir-cemetery, sources: [source/tdv-ibn-asakir-ebul-kasim] }
 external_ids:
   wikidata: Q565665
   biblissima: "Q16855"
   openiti: "0571IbnCasakir"
   viaf: "40179029"
-sources: [source/shadharat-dhahab, source/kashf-zunun-furqan, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2, source/biblissima, source/openiti-corpus, source/wikidata]
+sources: [source/shadharat-dhahab, source/kashf-zunun-furqan, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2, source/biblissima, source/openiti-corpus, source/wikidata, source/tdv-ibn-asakir-ebul-kasim]
 importance: 2
 status: { review: published, completeness: 3, generated_by: "Devin (SWE-2 Medium)" }

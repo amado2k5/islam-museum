@@ -21,13 +21,13 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
-born: { edtf: "1569", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Encyclopaedia of Islam Confirmed on 13 November 2026 against Wikidata Q83653 (P569, a statement with a reference), item revision 2568222703.", sources: [source/wikidata] }
-died: { edtf: "1627", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Encyclopaedia of Islam Confirmed on 13 November 2026 against Wikidata Q83653 (P570, a statement with a reference), item revision 2568222703.", sources: [source/wikidata] }
+born: { edtf: "1569", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Encyclopaedia of Islam Confirmed on 13 November 2026 against Wikidata Q83653 (P569, a statement with a reference), item revision 2568222703. The TDV İslâm Ansiklopedisi article 'CİHANGİR' by Enver Konukçu (https://islamansiklopedisi.org.tr/cihangir, read 1 December 2026) gives 30 August 1569, at Fatehpur (Sikri) south-west of Agra.", sources: [source/tdv-cihangir, source/wikidata] }
+died: { edtf: "1627-11-07", hijri: "1037-02-27", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2 / Encyclopaedia of Islam Confirmed on 13 November 2026 against Wikidata Q83653 (P570, a statement with a reference), item revision 2568222703. Day from the TDV İslâm Ansiklopedisi article 'CİHANGİR' by Enver Konukçu (https://islamansiklopedisi.org.tr/cihangir, read 1 December 2026): 27 Safar 1037 (7 November 1627), on the Rajauri–Bhimbar road while returning to Lahore on his doctors' advice, with burial at Shahdara on the Ravi at Lahore; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian date agrees with the tabular conversion.", sources: [source/tdv-cihangir, source/wikidata] }
 relations:
-  - { type: born_in, target: place/fatehpur-sikri, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/fatehpur-sikri, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-cihangir] }
   - { type: died_in, target: place/rajauri, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: buried_in, target: building/jahangir-tomb, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-hasan-ibrahim, source/wikidata]
+  - { type: buried_in, target: building/jahangir-tomb, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-cihangir] }
+sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-cihangir]
 external_ids:
   wikidata: Q83653
   viaf: "38320916"
