@@ -49,11 +49,12 @@ relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (levant-iraq) is attested; broad-region edge flagged for review.", sources: [source/minhaj-sunna-shamela, source/al-aalam], confidence: low }
   - { type: authored, target: work/minhaj-al-karamah, sources: [source/minhaj-sunna-shamela] }
 sensitivity: contested
-sources: [source/minhaj-sunna-shamela, source/al-aalam, source/biblissima, source/wikidata]
+sources: [source/minhaj-sunna-shamela, source/al-aalam, source/biblissima, source/wikidata, source/openiti-corpus]
 external_ids:
   wikidata: Q290506
   biblissima: "Q803"
   viaf: "32056992"
+  openiti: "0726CallamaHilli"
 provenance:
   layer: own-research
   source: "منهاج السنة، نسخة الشاملة ص 17، 19، 51، 61–62، 90–93 ⁦(للتعريف بكتابه وموقف ابن تيمية منه)⁩؛ بطاقة أولية سابقة من ويكي بيانات مع إحالة إلى الأعلام لم تُقرأ على الصفحة"
