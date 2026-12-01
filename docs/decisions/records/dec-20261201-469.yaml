@@ -1,0 +1,35 @@
+id: dec-20261201-469
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 0371097e8026
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "The book, a survey of the six hadith collections by an Azhari scholar, contains passages that judge other groups: harsh wording about those who deny the Sunna, a quoted comparison of Muslim chains of transmission with Jewish and Christian transmission, dismissive wording about modern critics, an author's call that scholars should prepare to fight, and the words al-Nasa'i is reported to have said about Mu'awiya before he was beaten in Damascus. Should the work page report the book's account of hadith history and the six collections in neutral attributed wording and leave these passages out?"
+options:
+  - "report the book's survey attributed to the author; state that he held the Sunna to be a binding source and that some held otherwise without his judgement of them; give the later editors' note on that point; leave out the comparison with other faith communities, the dismissive wording, the call to fight and the reported words about Mu'awiya, saying only that al-Nasa'i was attacked in Damascus over a question on the merits of Mu'awiya"
+  - "report all passages as printed"
+evidence:
+  - "pp. 20-23: wording about those who limit themselves to the Qur'an and about some sects"
+  - "pp. 41-42: Ibn Hazm's comparison of Muslim transmission with Jewish and Christian transmission (al-Fasl 1:285)"
+  - "pp. 47, 79, 100: dismissive wording about critics, orientalists and missionaries"
+  - "pp. 62, 136: exhortation that scholars ready themselves to fight"
+  - "p. 134: the question about Mu'awiya's merits and the reply attributed to al-Nasa'i"
+  - "p. 19 n.: the reprint's note that the author's endorsement of al-Shawkani does not hold absolutely"
+  - "precedents: microsd-khatimat-al-bukhari-1 framing (dec-20261201-459), microsd-mabhath-al-qadaya-1 (dec-20261201-465)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.872,"top_precedent_id":"D-128a","top_precedent_status":"agent-ruled-delegated","founder_resolution":null,"founder_override":false,"calibration_weight":1}
