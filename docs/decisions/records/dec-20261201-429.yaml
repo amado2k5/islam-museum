@@ -1,0 +1,43 @@
+id: dec-20261201-429
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: cd4e66eee96f
+lane: "assabile"
+class: "content"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "Lane assabile, series wagdy-ghoneim/el-futuhat-el-islameya: the archive's episodes 47 to 51 are separate audio files (different hashes) but they do not continue from episode 46; they return to topics the work record already covers from earlier episodes (episode 47 and 48 the days of al-Qadisiyya told in episodes 26 to 28, episode 49 Khalid ibn al-Walid after al-Hira, episode 50 the Sasanian court of Khosrow Parviz, episode 51 a conquest in the year 20). Should they be mined into the same work record in archive order as further episodes, each cited to its own episode and window and labelled as the lecturer returning to an earlier topic, with only new details added and repeated material summarised briefly, rather than skipped?"
+options:
+  - "mine in archive order, labelled as a return to earlier topics, new details only, repeats summarised briefly"
+  - "skip episodes 47-51 as repeats"
+evidence:
+  - "ep47.txt 00:00:30: the lecturer says the previous lesson stopped at the failure of the negotiations between Rustam and Sa'd's delegations"
+  - "ep48.txt 00:01:00 begins with 14 Sha'ban 15 AH, the day after Armath"
+  - "ep49.txt 00:00:30 Khalid after the conquest of al-Hira; ep50.txt 00:00:30 Shirin, Khosrow Parviz's favourite wife; ep51.txt 00:01:00 the year 20 AH"
+  - "episode meta files: input sha256 differ from episodes 26-28"
+  - "AGENTS.md rich first pass; docs/agents/audio-video-harvest.md §2 every sentence cited to episode and timestamp"
+  - "harvest-register lists the series as 51 episodes"
+status: decided
+step: rule
+decision: "lanes process every queue item in order — nobody is skipped; what cannot be built is logged unidentifiable or held with its reason, never passed over silently"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-nothing-skipped): Method page: 'lanes and waves with nobody skipped' + modern-figures §2 no-skip rule."
+rule: "Method page: 'lanes and waves with nobody skipped' + modern-figures §2 no-skip rule"
+rule_id: "rule-nothing-skipped"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-nothing-skipped
+chain:
+  depth: 0
+  root_id: "rule:rule-nothing-skipped"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "8cd6d3205d3a5bf4"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-nothing-skipped"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
