@@ -1,0 +1,33 @@
+id: dec-20261201-384
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: d08e48c40f2e
+lane: "microsd-books"
+class: "relation-direction"
+modality: "repo"
+domain: "content"
+mode: "autonomous"
+question: "Should the new work record for al-Muti'i's 'al-Badr al-Sati' ala Jam' al-Jawami' fi Usul al-Fiqh' carry a commentary_on relation to the existing work/jam-al-jawami (Taj al-Din al-Subki's summary in legal theory), given that the title names that book and its discipline, and should the 'Sullam al-Wusul li-Sharh Nihayat al-Sul' record carry no such relation because the only work on main called Nihayat al-Sul is Ibn al-Shatir's astronomy book?"
+options:
+  - "add commentary_on work/jam-al-jawami to al-Badr al-Sati'; add no commentary relation to Sullam al-Wusul (name the base text in the summary only)"
+  - "add no commentary relations at all"
+  - "add both relations"
+evidence:
+  - "p. 22 no. 12: 'البدر الساطع على جمع الجوامع في أصول الفقه'"
+  - "work/jam-al-jawami label 'جمع الجوامع', summary: Taj al-Din al-Subki's summary in usul al-fiqh"
+  - "p. 24 no. 26: 'سلم الوصول لشرح نهاية السول'"
+  - "work/nihayat-sul-ibn-shatir is 'نهاية السول في تصحيح الأصول', an astronomy work by Ibn al-Shatir, not a legal-theory text"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.871,"top_precedent_id":"dec-20261111-236","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
