@@ -1,0 +1,42 @@
+id: dec-20261201-421
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: ac8844dfdd85
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "The treatise's subject is the disputed report known as the story of the gharaniq, which the author rejects while reporting that Ibn Hajar al-Asqalani held it to have a basis. How should the work page present the two positions: as a perspectives block giving the author's position (with al-Qadi Iyad, Ibn al-Arabi and al-Ibriz) and Ibn Hajar's position as the author and editors report it, each attributed and cited, with no verdict in the museum's voice; or should the page state the author's conclusion as the museum's own?"
+options:
+  - "perspectives block: both positions attributed and cited, Sunni positions only, no verdict in the museum's voice; the report's wording is described, not reproduced"
+  - "state the author's conclusion as the museum's own"
+  - "leave the debate out and describe only the structure of the treatise"
+evidence:
+  - "p. 15: the editors say the author sets out two camps, refuters led by al-Qadi Iyad and affirmers led by Ibn Hajar al-Asqalani and those who followed him, and sides with Iyad"
+  - "pp. 50-51: Ibn Hajar (Fath al-Bari) as the author reports him: the many chains show the story has a basis"
+  - "pp. 40-41, 54-56: al-Qadi Iyad (al-Shifa), Ibn al-Arabi (Ahkam al-Qur'an), al-Ibriz"
+  - "AGENTS.md: contested topics use the perspectives block, no verdict"
+status: decided
+step: rule
+decision: "any source may be read and its facts enter data/ with a citation; Wikipedia and Wikidata are pointers for entity facts taken from a recorded revision — never sources for prose or a work's content; media only from the licence whitelist"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-source-admission): docs/sources-policy.md + docs/agents/source-families.md."
+rule: "docs/sources-policy.md + docs/agents/source-families.md"
+rule_id: "rule-source-admission"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-source-admission
+chain:
+  depth: 0
+  root_id: "rule:rule-source-admission"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "7b67445514dde851"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-source-admission"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
