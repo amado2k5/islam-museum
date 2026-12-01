@@ -13,14 +13,14 @@ gender: male
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq, egypt-nile]
-born: { edtf: "1301-06-12", hijri: "0700-10-03", calendar: julian, precision: day, status: historical, derived: true, note: "ولد بدمشق في ثالث شوال سنة ٧٠٠هـ {cite:durar-kamina-jil-1993 1/331} = ١٢ يونيو ١٣٠١م {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}؛ التحويل مشتق.", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
-died: { edtf: "1349-03-01", hijri: "0749-12-09", calendar: julian, precision: day, status: historical, derived: true, note: "مات بحمى ربع يوم عرفة، ٩ ذي الحجة ٧٤٩هـ {cite:durar-kamina-jil-1993 1/333} = ١ مارس ١٣٤٩م {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}؛ التحويل مشتق.", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
+born: { edtf: "1301-06-12", hijri: "0700-10-03", calendar: julian, precision: day, status: historical, derived: true, note: "ولد بدمشق في ثالث شوال سنة ٧٠٠هـ {cite:durar-kamina-jil-1993 1/331} = ١٢ يونيو ١٣٠١م {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'İBN FAZLULLAH el-ÖMERÎ' by Abdülazîz el-Alevî (https://islamansiklopedisi.org.tr/ibn-fazlullah-el-omeri, read 1 December 2026) gives the same Hijri day, 3 Shawwal 700, as 11 June 1301, in Damascus; the value here is kept and the article's reading is recorded beside it.", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
+died: { edtf: "1349-03-01", hijri: "0749-12-09", calendar: julian, precision: day, status: historical, derived: true, note: "مات بحمى ربع يوم عرفة، ٩ ذي الحجة ٧٤٩هـ {cite:durar-kamina-jil-1993 1/333} = ١ مارس ١٣٤٩م {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'İBN FAZLULLAH el-ÖMERÎ' by Abdülazîz el-Alevî (https://islamansiklopedisi.org.tr/ibn-fazlullah-el-omeri, read 1 December 2026) gives the same Hijri day, 9 Dhu al-Hijja 749, as 28 February 1349, in Damascus, of the plague, which he caught on the day of Arafa after turning back from the pilgrimage when his wife died near Jerusalem; the value here is kept and the article's reading is recorded beside it.", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
 relations:
   - { type: authored, target: work/masalik-al-absar, sources: [source/umari-masalik-1924] }
   - { type: authored, target: work/al-tarif-bil-mustalah-al-sharif, sources: [source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993] }
   - { type: child_of, target: person/muhyi-al-din-yahya-ibn-fadl-allah, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
-  - { type: born_in, target: place/damascus, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
-  - { type: died_in, target: place/damascus, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
+  - { type: born_in, target: place/damascus, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/tdv-ibn-fazlullah-el-omeri] }
+  - { type: died_in, target: place/damascus, sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/tdv-ibn-fazlullah-el-omeri] }
   - { type: participated_in, target: event/birth-ibn-fadl-allah-umari-700, role: "المولود", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/umari-cairo-chancery-729, role: "معين والده", sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/umari-sultan-anger-737, role: "المعزول", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
@@ -37,7 +37,7 @@ external_ids:
   biblissima: "Q521"
   openiti: "0749IbnFadlAllahCumari"
   viaf: "82873343"
-sources: [source/umari-masalik-1924, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/biblissima, source/openiti-corpus, source/wikidata]
+sources: [source/umari-masalik-1924, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/biblissima, source/openiti-corpus, source/wikidata, source/tdv-ibn-fazlullah-el-omeri]
 status: { review: published, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
 provenance:
   layer: own-research
