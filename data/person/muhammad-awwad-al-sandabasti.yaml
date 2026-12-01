@@ -1,0 +1,26 @@
+id: person/muhammad-awwad-al-sandabasti
+class: person
+label: { ar: "محمد عواد السندبسطي", en: "Muhammad Awwad al-Sandabasti", ur: "محمد عواد السندبسطی", fr: "Muhammad Awwad al-Sandabasti", es: "Muhammad Awwad al-Sandabasti", tr: "Muhammed Avvâd es-Sendebestî", id: "Muhammad Awwad al-Sandabasti" }
+summary:
+  ar: "مؤلف «حياة الإسلام في معرفة صفات الله عز وجل وصفات رسوله الأعظم»، رسالة في العقيدة والشمائل على طريقة السؤال والجواب، يذكر في خاتمتها أنه كتب بعضها في الروضة النبوية سنة 1321هـ؛ ونشرها مجمع البحوث الإسلامية بالأزهر سنة 2025 ولقّبه على غلافها «الأستاذ الشيخ»."
+  en: "Author of Hayat al-Islam fi Ma'rifat Sifat Allah wa-Sifat Rasulihi al-A'zam, a question-and-answer primer of creed and of the Prophet's qualities; in its closing note he says he wrote part of it in the Prophet's Rawda in 1321 AH. Al-Azhar's Islamic Research Academy published it in 2025, styling him 'al-Ustadh al-Shaykh' on the title page."
+  ur: "«حیاۃ الاسلام فی معرفۃ صفات اللہ عز وجل وصفات رسولہ الاعظم» کے مصنف، جو عقیدہ اور شمائل پر سوال و جواب کی صورت میں ایک رسالہ ہے؛ اس کے اختتامیے میں وہ لکھتے ہیں کہ اس کا کچھ حصہ انہوں نے 1321ھ میں روضۂ نبوی میں لکھا۔ الازہر کے مجمع البحوث الاسلامیہ نے اسے 2025 میں شائع کیا اور سرورق پر انہیں «الاستاذ الشیخ» لکھا۔"
+  fr: "Auteur de Hayat al-Islam fi Ma'rifat Sifat Allah wa-Sifat Rasulihi al-A'zam, un abrégé de croyance et de qualités du Prophète par questions et réponses ; dans sa note finale il dit en avoir écrit une partie dans la Rawda du Prophète en 1321 H. L'Académie de recherche islamique d'al-Azhar l'a publié en 2025, en le nommant « al-Ustadh al-Shaykh » sur la page de titre."
+  es: "Autor de Hayat al-Islam fi Ma'rifat Sifat Allah wa-Sifat Rasulihi al-A'zam, un compendio de credo y de las cualidades del Profeta en preguntas y respuestas; en su nota final dice que escribió parte de él en la Rawda del Profeta en 1321 H. La Academia de Investigación Islámica de al-Azhar lo publicó en 2025, llamándolo «al-Ustadh al-Shaykh» en la portada."
+  tr: "Hayâtü'l-İslâm fî Ma'rifeti Sıfâtillâh ve Sıfâti Resûlihi'l-A'zam'ın yazarı; akide ve Peygamber'in vasıflarını soru-cevap yoluyla anlatan bu risalenin sonunda bir kısmını 1321 yılında Ravza-i Nebeviyye'de yazdığını söyler. Ezher İslâmî Araştırmalar Akademisi eseri 2025'te yayımlamış ve kapakta onu «el-Üstâz eş-Şeyh» diye anmıştır."
+  id: "Penulis Hayat al-Islam fi Ma'rifat Sifat Allah wa-Sifat Rasulihi al-A'zam, risalah tanya-jawab tentang akidah dan sifat-sifat Nabi; dalam catatan penutupnya ia menyebut menulis sebagian darinya di Raudhah Nabi pada 1321 H. Majma' al-Buhuth al-Islamiyya al-Azhar menerbitkannya pada 2025 dan menyebutnya «al-Ustadh al-Syaikh» di halaman judul."
+gender: male
+wings: [people]
+floruit: { hijri: "1321", precision: year, status: historical, note: "Year in which he says he wrote part of his book in the Prophet's Rawda (p. 63). No birth or death date is known; no Gregorian year is printed in the source.", sources: [source/hayat-al-islam-azhar-2025] }
+faith:
+  - { value: unknown, basis: unknown, note: "The edition gives no statement of his school or creed beyond the book itself; the faith rule needs two independent sources, so the value is left unknown (decision engine, rule-faith-basis, 30 Nov 2026).", sources: [source/hayat-al-islam-azhar-2025] }
+relations:
+  - { type: authored, target: work/hayat-al-islam-fi-marifat-sifat-allah, sources: [source/hayat-al-islam-azhar-2025] }
+sources: [source/hayat-al-islam-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/hayat-al-islam-azhar-2025, title page p. 1, cataloguing data p. 2, colophon p. 63"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-hayat-al-islam-1
+status: { review: published, completeness: 1, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }
