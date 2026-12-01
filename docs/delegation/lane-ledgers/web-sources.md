@@ -717,3 +717,29 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-11 | qazzaz-hasan-celebi died 1720 gregorian year <- Wikidata Q136099438 P570 rev 2462226257 refs P854=https://islamansiklopedisi.org.tr/hasan-celebi-kazzaz
 2026-11-30 | web-wikidata-dates-11 | rajab-al-bursi born 1342 gregorian year <- Wikidata Q7285581 P569 rev 2566409324 refs P248=Q36578
 2026-11-30 | web-wikidata-dates-11 | ramazan-ibn-ismail died 1680 gregorian year <- Wikidata Q135512319 P570 rev 2506174606 refs P854=https://islamansiklopedisi.org.tr/ramazan-b-ismail
+2026-11-30 | web-wikidata-dates-12 | ramiz-historian died 1788-06-13 (1202-09-09 AH, derived) gregorian day <- Wikidata Q135311867 P570 rev 2555196892 refs P854=https://islamansiklopedisi.org.tr/ramiz
+2026-11-30 | web-wikidata-dates-12 | ramiz-historian born 1735 gregorian year <- Wikidata Q135311867 P569 rev 2555196892 refs P854=https://islamansiklopedisi.org.tr/ramiz
+2026-11-30 | web-wikidata-dates-12 | rashid-al-din-sinan born 1130 gregorian year <- Wikidata Q124746531 P569 rev 2575052247 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-12 | revani born 1475 gregorian year <- Wikidata Q2146751 P569 rev 2550870762 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-12 | ridai-mahmud-baba-efendi died 1579-08 gregorian month <- Wikidata Q136109292 P570 rev 2462227343 refs P854=https://islamansiklopedisi.org.tr/rizai-mahmud-baba-efendi
+2026-11-30 | web-wikidata-dates-12 | ruhi-celebi died 1522 gregorian year <- Wikidata Q136332151 P570 rev 2490406594 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-12 | rusheni-omer-dede born 1407 gregorian year <- Wikidata Q6043644 P569 rev 2422418876 refs P854=https://islamansiklopedisi.org.tr/dede-omer-ruseni
+2026-11-30 | web-wikidata-dates-12 | sabanzade-mehmed-efendi died 1708 gregorian year <- Wikidata Q135468867 P570 rev 2462229920 refs P854=https://islamansiklopedisi.org.tr/mehmed-efendi-sabanzade
+2026-11-30 | web-wikidata-dates-12 | sabit-alauddin-uzicanin born 1650 gregorian year <- Wikidata Q12746860 P569 rev 2572513803 refs P248=Q3294867
+2026-11-30 | web-wikidata-dates-12 | sachal-sarmast born 1739 gregorian year <- Wikidata Q732446 P569 rev 2569077019 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-12 | sadi-yi-jem died 1482-09-01 (0887-07-08 AH, derived) gregorian day <- Wikidata Q136099409 P570 rev 2462226225 refs P854=https://islamansiklopedisi.org.tr/sadi-i-cem
+2026-11-30 | web-wikidata-dates-12 | sadid-al-din-al-kashghari born 1232~ julian year <- Wikidata Q12215635 P569 rev 2556914376 refs P854=https://id.loc.gov/authorities/names/nr93009196.html
+2026-11-30 | web-wikidata-dates-12 | safi-al-din-al-urmawi born 1216~ gregorian year <- Wikidata Q980179 P569 rev 2553994039 refs P854=http://www.setar.info/index.php?limitstart=6&, P248=Q36578, P854=http://www.academia.edu/8447879/Arabian_and_Turkish_tuning_systems
+2026-11-30 | web-wikidata-dates-12 | sahl-ibn-sad-al-saidi died 0710 (0091 AH, refine-date qualifier) gregorian year <- Wikidata Q7399677 P570 rev 2564449355 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-12 | said-ibn-abi-aruba born 0689 gregorian year <- Wikidata Q2228675 P569 rev 2534213884 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-12 | said-ibn-jubayr born 0665 gregorian year <- Wikidata Q1842675 P569 rev 2573159085 refs P248=Q101207543
+2026-11-30 | web-wikidata-dates-12 | saidullah-banjar died 1660 gregorian year <- Wikidata Q10975742 P570 rev 2306840647 refs P854=https://www.kompas.com/stori/read/2021/04/14/135847779/kesultanan-banjar-sejarah-sistem-pemerintahan-dan-masa-kejayaan?page=all
+2026-11-30 | web-wikidata-dates-12 | salah-al-din-al-usaqi born 1717 gregorian year <- Wikidata Q113827947 P569 rev 2574071880 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-12 | salih-al-buhuti died 1709 (1121 AH, refine-date qualifier) gregorian year <- Wikidata Q124746658 P570 rev 2474828987 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-12 | salim-al-naqqash born 1850 gregorian year <- Wikidata Q16119744 P569 rev 2573074846 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-12 | salim-poet born 1688-04 gregorian month <- Wikidata Q136108977 P569 rev 2576483501 refs P854=https://islamansiklopedisi.org.tr/salim
+2026-11-30 | web-wikidata-dates-12 | sani-hasan-uskudari died 1732 gregorian year <- Wikidata Q135264097 P570 rev 2462222416 refs P854=https://islamansiklopedisi.org.tr/hasan-uskudari-sani
+2026-11-30 | web-wikidata-dates-12 | sarigorez-nur-al-din-efendi died 1522 gregorian year <- Wikidata Q136109299 P570 rev 2462227347 refs P854=https://islamansiklopedisi.org.tr/sarigorez-nureddin-efendi
+2026-11-30 | web-wikidata-dates-12 | sariya-al-rifai died 2025-01-06 (1446-07-06 AH, derived) gregorian day <- Wikidata Q22688212 P570 rev 2526756482 refs P854=https://www.syria.tv/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84-%D8%B9%D9%86-%D8%B9%D9%85%D8%B1-77-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B
+2026-11-30 | web-wikidata-dates-12 | sayyid-ali-sultan died 1402 gregorian year <- Wikidata Q6042953 P570 rev 2518648596 refs P248=Q1201876, P248=Q60909659
+2026-11-30 | web-wikidata-dates-12 | sayyid-ali-sultan born 1310 gregorian year <- Wikidata Q6042953 P569 rev 2518648596 refs P248=Q1201876, P248=Q60909659

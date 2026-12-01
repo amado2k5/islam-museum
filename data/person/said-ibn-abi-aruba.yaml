@@ -12,6 +12,7 @@ summary:
 periods: [period/abbasid-early]
 wings: [people]
 external_ids: { wikidata: "Q2228675", viaf: "79478588" }
+born: { edtf: "0689", calendar: gregorian, precision: year, note: "From Wikidata Q2228675 (P569, a statement with a reference: P248=Q36578), item revision 2534213884, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "773", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q2228675 (P570, a statement with a reference), item revision 2534213884.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/basra, sources: [source/futuh-buldan-maarif-1407] }
