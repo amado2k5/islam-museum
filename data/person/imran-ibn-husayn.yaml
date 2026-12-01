@@ -20,11 +20,12 @@ summary:
 wings: [people]
 regions: [arabia, levant-iraq]
 periods: [period/prophetic-era, period/rashidun]
-died: { edtf: "672", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal / al-Mizzi Confirmed on 13 November 2026 against Wikidata Q6008261 (P570, a statement with a reference), item revision 2550258735.", sources: [source/wikidata] }
+died: { edtf: "672", hijri: "0052", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal / al-Mizzi Confirmed on 13 November 2026 against Wikidata Q6008261 (P570, a statement with a reference), item revision 2550258735. The TDV İslâm Ansiklopedisi article 'İMRÂN b. HUSAYN' by Ali Yardım (https://islamansiklopedisi.org.tr/imran-b-husayn, read 1 December 2026) prints 52 (672) in its heading and says that, after leaving his official post, he spent his life teaching hadith in the mosque of Basra and died at Basra in that year.", sources: [source/tdv-imran-b-husayn, source/wikidata] }
 relations:
   - { type: born_in, target: place/mecca, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - {confidence: low, note: Associated with البصرة per the record's own summary text; relation type pending review., sources: [source/futuh-buldan-maarif-1407], target: place/basra, type: lived_in}
-sources: [source/al-aalam, source/rijal-hawl-al-rasul-muqattam-1994, source/futuh-buldan-maarif-1407]
+  - { type: died_in, target: place/basra, sources: [source/tdv-imran-b-husayn] }
+sources: [source/al-aalam, source/rijal-hawl-al-rasul-muqattam-1994, source/futuh-buldan-maarif-1407, source/tdv-imran-b-husayn]
 external_ids:
   wikidata: Q6008261
 provenance:

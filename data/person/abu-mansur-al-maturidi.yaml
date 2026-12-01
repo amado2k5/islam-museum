@@ -22,7 +22,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam, source/wikidata, source/oxford-dictionary-of-islam]
+sources: [source/al-aalam, source/wikidata, source/oxford-dictionary-of-islam, source/tdv-maturidi]
 external_ids:
   wikidata: Q12827721
   viaf: "72145067131266630830"
@@ -37,8 +37,8 @@ importance: 2
 status:
   review: draft
   completeness: 1
-born: { edtf: "853~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam); EI2 Confirmed on 13 November 2026 against Wikidata Q12827721 (P569, a statement with a reference), item revision 2567382480.", sources: [source/wikidata] }
-died: { edtf: "944~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam); EI2 Confirmed on 13 November 2026 against Wikidata Q12827721 (P570, a statement with a reference), item revision 2567382480.", sources: [source/wikidata] }
+born: { edtf: "853~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam); EI2 Confirmed on 13 November 2026 against Wikidata Q12827721 (P569, a statement with a reference), item revision 2567382480. The TDV İslâm Ansiklopedisi article 'MÂTÜRÎDÎ' by Şükrü Özen (https://islamansiklopedisi.org.tr/maturidi, read 1 December 2026) says that his birth date is not known with certainty and, from the death of his teacher Muhammad ibn Muqatil al-Razi in 248 (862), estimates that he was born around the middle of the first half of the third (ninth) century and lived nearly a hundred years; the value here is kept.", sources: [source/wikidata] }
+died: { edtf: "944~", hijri: "0333", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam); EI2 Confirmed on 13 November 2026 against Wikidata Q12827721 (P570, a statement with a reference), item revision 2567382480. The TDV İslâm Ansiklopedisi article 'MÂTÜRÎDÎ' by Şükrü Özen (https://islamansiklopedisi.org.tr/maturidi, read 1 December 2026) gives 333 (944) after al-Qurashi, who reports it from his teachers, a date later scholars adopted; it notes the readings 332 and 336 (947), and burial in the Chakardiza cemetery of Samarkand.", sources: [source/tdv-maturidi, source/wikidata] }
 occupations:
   - job: job/mutakallim
     kind: primary
@@ -52,3 +52,4 @@ occupations:
     sources: [source/al-aalam, source/wikidata, source/oxford-dictionary-of-islam]
 relations:
   - { type: lived_in, target: place/samarqand, note: "Place association from the person's nisba/name ⁦(السمرقندي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: buried_in, target: place/samarqand, sources: [source/tdv-maturidi] }
