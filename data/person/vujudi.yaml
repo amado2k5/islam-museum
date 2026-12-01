@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+died: { edtf: "1612", calendar: gregorian, precision: year, note: "From Wikidata Q135458539 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/vucudi), item revision 2462221412, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/karaman, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q262579)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135458539
 provenance:

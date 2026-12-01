@@ -16,6 +16,7 @@ roles: [caliph]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb, andalus-europe]
+born: { edtf: "1160", calendar: julian, precision: year, note: "From Wikidata Q455739 (P569, a statement with a reference: P248=Q50358336, P248=Q41705771), item revision 2532504918, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1199~", hijri: "0595~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي بمراكش", sources: [source/wafayat-ayan] }
 provenance:
   layer: own-research
