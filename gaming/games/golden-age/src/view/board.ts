@@ -158,7 +158,7 @@ class Props {
 // and the crossroads is at the (+, +) corner. `h` is the half-size of the buildable square.
 
 const QUARTER_HALF = (HALF - LANE_HALF - 1.4) / 2;
-const QUARTER_CENTRE = LANE_HALF + 0.7 + QUARTER_HALF;
+export const QUARTER_CENTRE = LANE_HALF + 0.7 + QUARTER_HALF;
 const ROOF_TINT: Rgb = [0.72, 0.64, 0.5];
 const LIME: Rgb = [0.86, 0.82, 0.72];
 const STONE: Rgb = [0.8, 0.72, 0.58];

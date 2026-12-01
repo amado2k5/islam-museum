@@ -18,6 +18,8 @@ export const modelUrl = (path: string, base: string = MODELS_BASE): string => `$
 export async function loadModel(path: string): Promise<Object3D> {
   const { GLTFLoader } = await import("three/addons/loaders/GLTFLoader.js");
   const gltf = await new GLTFLoader().loadAsync(modelUrl(path));
+  // Skinned kits carry their clips beside the scene, as Granada's loader leaves them.
+  (gltf.scene as unknown as { animations?: unknown }).animations = gltf.animations;
   return gltf.scene as unknown as Object3D;
 }
 
