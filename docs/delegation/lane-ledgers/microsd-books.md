@@ -221,3 +221,10 @@ Lane file + CANARY updated. Branch agent/microsd-books-b3. Next queue: medicine/
 - exclusion (microsd-sifat-al-kalam-1): ISBN — garbled in the OCR of p. 2; legal deposit number recorded
 - exclusion (microsd-sifat-al-kalam-1): Gregorian dates for 1335 and 1355 AH — the source prints none
 - register (microsd-books, 30 Nov 2026): azhar-004, -009, -012, -013, -014, -015, -017, -018, -034, -038, -044, -056, -085, -093, -095, -096, -097, -099, -100, -101 marked mined/ingested; each already has its source record on main, checked to be the edition of the file on the drive (publisher Majma' al-Buhuth al-Islamiyya, except azhar-015, whose file is itself the Dar al-Shuruq 2001 print that source/al-ishaat-al-kadhiba-azhar records)
+- 2026-12-01 | microsd-muarrifat-1 | azhar-061 pp. 1-104 read in full | work/risala-fi-al-muarrifat, source/risala-fi-al-muarrifat-azhar-2025, person/muhammad-abd-al-halim-al-safti new (labels and summaries in 7 languages, work prose ar/en/ur/fr/es/tr/id) | book finished
+- exclusion (microsd-muarrifat-1): faith/school label for the author — one source, no statement of school or creed (rule-faith-two-source); faith unknown
+- exclusion (microsd-muarrifat-1): the foreword's disparaging description of those who discourage the study of logic (p. 6) — engine safe-default; defence of logic reported neutrally
+- exclusion (microsd-muarrifat-1): records/links for al-Khabisi, al-Sabban, Muhammad al-Dasuqi al-Burhami, Ibn Ya'qub al-Maghribi, al-Dawani, Muhammad Qish and the works al-Shamsiyya, Tahdhib al-Mantiq, Ihsa' al-Ulum, al-Tajrid al-Shafi — no records on main; named in prose only
+- exclusion (microsd-muarrifat-1): identification of 'ra'is al-qawm' (p. 92) with Ibn Sina — not named in the text; translated literally
+- exclusion (microsd-muarrifat-1): editors' scammony dosage footnote (p. 67) and the 'Abyssinian' example (p. 64) — editorial gloss and an example not needed; left out
+- exclusion (microsd-muarrifat-1): ISBN — garbled in the OCR of p. 2; legal deposit number recorded
