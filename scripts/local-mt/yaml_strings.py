@@ -18,6 +18,7 @@ import argparse, glob, json, os, re, sys, zipfile
 from xml.sax.saxutils import escape
 
 import yaml
+from cite_guard import guard as cite_guard  # keeps {cite:...} tokens intact (dec-20261201-477)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MARK = re.compile(r"^#### (\d+) ####$")
@@ -119,7 +120,8 @@ def build_roots(a):
 
 
 def clean_translation(t, src, a):
-    why = None
+    t, why = cite_guard(src, t)
+    if why: return None, why
     if HONORIFIC.search(t): why = "honorific"
     elif QURAN_BRACKETS.search(t): why = "Qur'an brackets"
     elif len(ARABIC.findall(t)) > max(4, len(t) * 0.5): why = "still in Arabic"

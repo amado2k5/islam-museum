@@ -17,6 +17,7 @@ Left out on purpose: the Qur'an passage records (frozen, guarded by a commit hoo
 import argparse, collections, glob, json, os, re, sys, zipfile
 from xml.sax.saxutils import escape
 import yaml
+from cite_guard import guard as cite_guard  # keeps {cite:...} tokens intact (dec-20261201-477)
 
 Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -182,6 +183,8 @@ for n, en in enumerate(strings, 1):
     if L == "id": t = re.sub(r"\s*\(\s*(?:semoga )?keselamatan(?: dan (?:kesejahteraan|berkah))?(?: semoga)? (?:terlimpah )?(?:atas|kepada)(?:nya| mereka)\s*\)|,\s*semoga\s+keselamatan\s+(?:terlimpah )?atas(?:nya| mereka)|\s*\(\s*s\.?\s*a\.?\s*w\.?\s*\)", "", t, flags=re.I)
     if L == "fr": t = re.sub(r"\s*\((?:que )?(?:la )?paix(?: et (?:les )?bénédictions(?: (?:de Dieu|d['’]Allah))?)? (?:soi(?:en)?t )?sur (?:lui|elle|eux)\)|,\s*(?:que )?(?:la )?paix(?: et (?:les )?bénédictions(?: (?:de Dieu|d['’]Allah))?)? (?:soi(?:en)?t )?sur (?:lui|elle|eux)", "", t, flags=re.I)
     t = re.sub(r"\s+([,.;:)])", r"\1", t) if L != "ur" else t
+    t, why = cite_guard(en, t)
+    if why: bad[why] += 1; continue
     if not t: why = "missing"
     elif HONORIFIC.search(t): why = "typed honorific"
     elif "﴿" in t or "﴾" in t: why = "Qur'an brackets"
