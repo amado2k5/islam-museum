@@ -20,11 +20,13 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
-died: { edtf: "945", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi) Confirmed on 13 November 2026 against Wikidata Q12228408 (P570, a statement with a reference), item revision 2554340987.", sources: [source/wikidata] }
+died: { edtf: "945", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi) Confirmed on 13 November 2026 against Wikidata Q12228408 (P570, a statement with a reference), item revision 2554340987. The TDV İslâm Ansiklopedisi article 'HIRAKĪ' by Şükrü Özen (https://islamansiklopedisi.org.tr/hiraki, read 1 December 2026) prints 334/946 in its heading and says that he died at Damascus and was buried in the Bab al-Saghir cemetery near the graves of the martyrs, opposite the Jarrah mosque; it holds the report that he died at Baghdad to be mistaken, since his student Ibn Batta visited his grave at Damascus. The Hijri year 334 runs from August 945 to August 946; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/baghdad, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1530)" }
-  - { type: buried_in, target: place/bab-al-saghir-cemetery, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q96372940)" }
-sources: [source/al-aalam, source/wikidata]
+  - { type: buried_in, target: place/bab-al-saghir-cemetery, sources: [source/wikidata, source/tdv-hiraki], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q96372940)" }
+  - { type: died_in, target: place/damascus, sources: [source/tdv-hiraki] }
+  - { type: lived_in, target: place/baghdad, sources: [source/tdv-hiraki] }
+sources: [source/al-aalam, source/wikidata, source/tdv-hiraki]
 external_ids:
   wikidata: Q12228408
   viaf: "796145857880623020968"
