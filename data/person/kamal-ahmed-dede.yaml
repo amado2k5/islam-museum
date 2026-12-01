@@ -19,11 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1527", calendar: gregorian, precision: year, note: "From Wikidata Q136198302 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/kemal-ahmed-dede), item revision 2462223950, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1616", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q136198302 (P570, a statement with a reference), item revision 2462223950.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/aksehir, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136198302
 provenance:

@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [maghreb, west-africa-sahel]
 periods: [period/gunpowder-empires]
+born: { edtf: "1562", calendar: julian, precision: year, note: "From Wikidata Q2474917 (P569, a statement with a reference: P248=Q100743334, P854=https://www.dipalme.org/Servicios/IEA/edba.nsf/xlecturabiografias.xsp?ref=542), item revision 2550477643, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1605", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Sudan Confirmed on 13 November 2026 against Wikidata Q2474917 (P570, a statement with a reference), item revision 2550477643.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/cuevas-del-almanzora, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

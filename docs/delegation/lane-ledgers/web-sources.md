@@ -628,3 +628,32 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-8 | jalalzade-muhyiddin-amasi died 1581 gregorian year <- Wikidata Q136093815 P570 rev 2462226126 refs P854=https://islamansiklopedisi.org.tr/celalzade-muhyiddin-amasi
 2026-11-30 | web-wikidata-dates-8 | jamal-al-din-al-masri born 1160 julian year <- Wikidata Q22933910 P569 rev 2554050787 refs P248=Q122197128
 2026-11-30 | web-wikidata-dates-8 | jamal-al-din-ushshaqi died 1751 gregorian year <- Wikidata Q136355475 P570 rev 2501483682 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-9 | jamal-halwati died 1494 gregorian year <- Wikidata Q6052983 P570 rev 2522108883 refs P854=https://islamansiklopedisi.org.tr/cemal-i-halveti
+2026-11-30 | web-wikidata-dates-9 | jamali-poet died 1481 gregorian year <- Wikidata Q136101779 P570 rev 2469258444 refs P854=https://islamansiklopedisi.org.tr/cemali
+2026-11-30 | web-wikidata-dates-9 | jamali-poet born 1412 gregorian year <- Wikidata Q136101779 P569 rev 2469258444 refs P854=https://islamansiklopedisi.org.tr/cemali
+2026-11-30 | web-wikidata-dates-9 | jildeki died 1561 gregorian year <- Wikidata Q136109228 P570 rev 2462226687 refs P854=https://islamansiklopedisi.org.tr/cildeki
+2026-11-30 | web-wikidata-dates-9 | jizyadarzade-ahmed-baha-al-din died 1794-04-02 (1208-09-01 AH, derived) gregorian day <- Wikidata Q136198299 P570 rev 2462223944 refs P854=https://islamansiklopedisi.org.tr/cizyedarzade-ahmed-bahaeddin
+2026-11-30 | web-wikidata-dates-9 | jizyadarzade-ahmed-baha-al-din born 1741 gregorian year <- Wikidata Q136198299 P569 rev 2462223944 refs P854=https://islamansiklopedisi.org.tr/cizyedarzade-ahmed-bahaeddin
+2026-11-30 | web-wikidata-dates-9 | judar-pasha born 1562 julian year <- Wikidata Q2474917 P569 rev 2550477643 refs P248=Q100743334, P854=https://www.dipalme.org/Servicios/IEA/edba.nsf/xlecturabiografias.xsp?ref=542
+2026-11-30 | web-wikidata-dates-9 | junaid-qadri died 1581 julian year <- Wikidata Q134155682 P570 rev 2512561784 refs P854=https://archive.org/details/SocioCulturalHistoryOfSubahOfAllahabadUnderTheMughals/page/n201/mode/1up?q=Junaid
+2026-11-30 | web-wikidata-dates-9 | kaab-ibn-malik born 0600 gregorian year <- Wikidata Q12234969 P569 rev 2533360851 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-9 | kamal-ahmed-dede born 1527 gregorian year <- Wikidata Q136198302 P569 rev 2462223950 refs P854=https://islamansiklopedisi.org.tr/kemal-ahmed-dede
+2026-11-30 | web-wikidata-dates-9 | kamal-al-din-al-ghazzi died 1799 gregorian year <- Wikidata Q105356914 P570 rev 2523064654 refs P248=Q47757534
+2026-11-30 | web-wikidata-dates-9 | karaoglan-mustafa-efendi died 1717 gregorian year <- Wikidata Q136093623 P570 rev 2462225136 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-karaoglan
+2026-11-30 | web-wikidata-dates-9 | katibzade-mehmed-refi born 1680 gregorian year <- Wikidata Q135264083 P569 rev 2462222402 refs P854=https://islamansiklopedisi.org.tr/katibzade-mehmed-refi
+2026-11-30 | web-wikidata-dates-9 | kayserili-mehmed-aga died 1742 gregorian year <- Wikidata Q128756684 P570 rev 2462197576 refs P854=https://islamansiklopedisi.org.tr/mehmed-aga-kayserili
+2026-11-30 | web-wikidata-dates-9 | kaysunizade-hekimbashi born 1497 gregorian year <- Wikidata Q134975376 P569 rev 2462219744 refs P854=https://islamansiklopedisi.org.tr/kaysunizade
+2026-11-30 | web-wikidata-dates-9 | kazabadi died 1750-04-03 (1163-04-25 AH, derived) gregorian day <- Wikidata Q135468712 P570 rev 2462229900 refs P854=https://islamansiklopedisi.org.tr/kazabadi
+2026-11-30 | web-wikidata-dates-9 | khalifezade-tahir-efendi died 1774 gregorian year <- Wikidata Q136099413 P570 rev 2462226231 refs P854=https://islamansiklopedisi.org.tr/tahir-efendi-halifezade
+2026-11-30 | web-wikidata-dates-9 | khalili-poet born 1407 julian year <- Wikidata Q19918101 P569 rev 2571288926 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-9 | khatib-i-ayasofya died 1575 gregorian year <- Wikidata Q135468752 P570 rev 2462229909 refs P854=https://islamansiklopedisi.org.tr/hatib-i-ayasofya
+2026-11-30 | web-wikidata-dates-9 | khatib-uthmani died 1378 gregorian year <- Wikidata Q136121623 P570 rev 2462227603 refs P854=https://islamansiklopedisi.org.tr/osmani-hatib
+2026-11-30 | web-wikidata-dates-9 | khatib-uthmani born 1317 gregorian year <- Wikidata Q136121623 P569 rev 2462227603 refs P854=https://islamansiklopedisi.org.tr/osmani-hatib
+2026-11-30 | web-wikidata-dates-9 | khatiboghlu died 1435~ gregorian year <- Wikidata Q136198314 P570 rev 2462223962 refs P854=https://islamansiklopedisi.org.tr/hatiboglu
+2026-11-30 | web-wikidata-dates-9 | khatiboghlu born 1375 gregorian year <- Wikidata Q136198314 P569 rev 2462223962 refs P854=https://islamansiklopedisi.org.tr/hatiboglu
+2026-11-30 | web-wikidata-dates-9 | khatibzade-muhyiddin-mehmed died 1534-05-15 (0940-10-21 AH, derived) gregorian day <- Wikidata Q135468892 P570 rev 2462229929 refs P854=https://islamansiklopedisi.org.tr/muhyiddin-mehmed-hatibzade
+2026-11-30 | web-wikidata-dates-9 | khayali-gulshani born 1485 gregorian year <- Wikidata Q136359146 P569 rev 2490373373 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-9 | kirmasti died 1514 gregorian year <- Wikidata Q135468724 P570 rev 2572237092 refs P854=https://islamansiklopedisi.org.tr/kirmasti
+2026-11-30 | web-wikidata-dates-9 | koca-yusuf-pasha born 1730 gregorian year <- Wikidata Q6424690 P569 rev 2562752086 refs P248=Q58357743
+2026-11-30 | web-wikidata-dates-9 | kogacizade-mehmed-efendi died 1617 gregorian year <- Wikidata Q136099418 P570 rev 2462226235 refs P854=https://islamansiklopedisi.org.tr/mehmed-efendi-kogacizade
+2026-11-30 | web-wikidata-dates-9 | kurd-efendi born 1525 gregorian year <- Wikidata Q136354144 P569 rev 2490379509 refs P248=Q21527102
