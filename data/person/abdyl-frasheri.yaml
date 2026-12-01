@@ -37,7 +37,7 @@ born:
   precision: day
   status: historical
   derived: true
-  note: "Place: Frashër, Ottoman Albania (now Albania) — Born at Frashër in 1839; the year is agreed everywhere. CONFLICT: the Albanian, English (lead) and Arabic articles give 1 June 1839, which the record follows; the German and Turkish articles and Wikidata (Q317988, day precision) give 17 August 1839. Both variants are recorded; the Hijri year is derived by tabular conversion (1839 opened in 1255 AH)."
+  note: "Place: Frashër, Ottoman Albania (now Albania) — Born at Frashër in 1839; the year is agreed everywhere. CONFLICT: the Albanian, English (lead) and Arabic articles give 1 June 1839, which the record follows; the German and Turkish articles and Wikidata (Q317988, day precision) give 17 August 1839. Both variants are recorded; the Hijri year is derived by tabular conversion (1839 opened in 1255 AH). The TDV İslâm Ansiklopedisi article 'FRAŞİRİ, Abdül' by Muhammed Aruçi (https://islamansiklopedisi.org.tr/frasiri-abdul, read 1 December 2026) gives 29 August 1839, at the village of Frashër in the kaza of Përmet, sanjak of Gjirokastër, vilayet of Janina; the value here is kept and the article's reading is recorded beside it."
   sources: [source/wikipedia-abdyl-frasheri-sq, source/wikipedia-abdyl-frasheri-en, source/wikidata-abdyl-frasheri]
 
 died:
@@ -47,7 +47,7 @@ died:
   precision: day
   status: historical
   derived: true
-  note: "Place: Istanbul, Ottoman Empire (now Türkiye) — Died at Istanbul in 1892. CONFLICT: the Albanian, English and Arabic articles give 23 October 1892, which the record follows; the German and Turkish articles and Wikidata give 11 October 1892. His remains were brought to Albania in 1978 for the League of Prizren's centenary. The Hijri year is derived by tabular conversion."
+  note: "Place: Istanbul, Ottoman Empire (now Türkiye) — Died at Istanbul in 1892. CONFLICT: the Albanian, English and Arabic articles give 23 October 1892, which the record follows; the German and Turkish articles and Wikidata give 11 October 1892. His remains were brought to Albania in 1978 for the League of Prizren's centenary. The Hijri year is derived by tabular conversion. The TDV İslâm Ansiklopedisi article 'FRAŞİRİ, Abdül' by Muhammed Aruçi (https://islamansiklopedisi.org.tr/frasiri-abdul, read 1 December 2026) gives 11 October 1892, at Istanbul, with burial in the cemetery of the Şahkulu Bektashi lodge at Merdivenköy, and says that in 1978 he was declared a people's hero and his remains were moved to Tirana; the value here is kept and the article's reading is recorded beside it."
   sources: [source/wikipedia-abdyl-frasheri-sq, source/wikipedia-abdyl-frasheri-en, source/wikidata-abdyl-frasheri]
 
 relations:
@@ -66,9 +66,9 @@ relations:
   - type: died_in
     target: place/istanbul
     note: "Died at Istanbul on 23 October 1892 (German and Turkish articles and Wikidata: 11 October 1892 — see the died note)."
-    sources: [source/wikipedia-abdyl-frasheri-sq, source/wikidata-abdyl-frasheri]
+    sources: [source/wikipedia-abdyl-frasheri-sq, source/wikidata-abdyl-frasheri, source/tdv-frasiri-abdul]
 
-sources: [source/wikidata-abdyl-frasheri, source/wikipedia-abdyl-frasheri-ar, source/wikipedia-abdyl-frasheri-en, source/wikipedia-abdyl-frasheri-sq, source/wikidata]
+sources: [source/wikidata-abdyl-frasheri, source/wikipedia-abdyl-frasheri-ar, source/wikipedia-abdyl-frasheri-en, source/wikipedia-abdyl-frasheri-sq, source/wikidata, source/tdv-frasiri-abdul]
 
 external_ids:
   wikidata: Q317988
