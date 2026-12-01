@@ -14,7 +14,7 @@ Konumu: Suredeki 123 ayetten 79. ayet. Metin Mushaf Tazil al-Mujaddam'dan korunm
 
 **79. ayetin yorumu (s. 417-418)**
 
-Ve 11:78 [[passage/quran-11-78|' de]], "Aranızda sağduyulu bir adam yok mu?" ifadesiyle ilgili olarak şöyle der: Aranızda, ahlaksızlığı bir misafirden çıkarmaya çalışanları engelleyen ve onları bundan alıkoyan sağduyulu bir adam yok mu? Ve İbn İshak'tan 18384 tarihli rivayet: Hangi adam gerçeği bilir ve kötülüğü engeller? {cite:tafsir-tabari-shakir-v15 p. 417}
+Ve 11:78 [[passage/quran-11-78|' de]] (Lut'un kavmi içinde akıllı ve doğru bir adam bulunmadığına sitem etmesi hakkındaki ayet) ifadesiyle ilgili olarak şöyle der: Aranızda, ahlaksızlığı bir misafirden çıkarmaya çalışanları engelleyen ve onları bundan alıkoyan sağduyulu bir adam yok mu? Ve İbn İshak'tan 18384 tarihli rivayet: Hangi adam gerçeği bilir ve kötülüğü engeller? {cite:tafsir-tabari-shakir-v15 p. 417}
 
 Ve [[passage/quran-11-79|11:79'da]] El-Taberi şöyle der: Lut halkı Lut'a dedi ki, 'Ey Lut, kızlarına ne hakkımız olduğunu öğrendin, çünkü onlar bizim eşimiz değil.' Ve İbn İshaq'tan 18385 riwayeti: eşlerin anlamı. Ve O'nun sözü: 'Ve gerçekten ne istediğimizi biliyorsun,' diyordu; yani ihtiyacımız kızlarınızdan başka bir şeye ve istediğimiz şey O'nun yasakladığı şeydir; ve 18386'daki Al-Suddi'den rivayet: Adam istiyoruz; ve 18387 yılında İbn İshak'tan rivayet: Arzumuz başka bir şeydir. Onlar onun sözlerini durdurmadıklarında ya da reddetmediklerinde, kızlarının işlerinden kendilerine sunulanlardan hiçbir şey kabul etmeyince, dedi ki: 'Keşke sizinle gücüm olsaydı ya da zor bir köşede sığınabilseydim.' {cite:tafsir-tabari-shakir-v15 p. 417}
 

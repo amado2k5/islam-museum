@@ -13,7 +13,7 @@ Su ubicación: versículo 83 de 123 versículos en la sura. El texto se conserva
 
 **Comentario sobre el versículo 83 (págs. 437-443)**
 
-En [[passage/quran-11-83|11:83]], «marcadas con tu Señor», al-Tabari dice: marcadas con Dios, quien las marcó; «marcadas» describe las piedras, de ahí su acusativo. Reportes 18440, 18441 y 18442, de Mujahid: marcadas. {cite:tafsir-tabari-shakir-v15 p. 437}
+En [[passage/quran-11-83|11:83]] (sobre las piedras marcadas por Dios para los destruidos), al-Tabari dice: marcadas con Dios, quien las marcó; «marcadas» describe las piedras, de ahí su acusativo. Reportes 18440, 18441 y 18442, de Mujahid: marcadas. {cite:tafsir-tabari-shakir-v15 p. 437}
 
 Informe 18443, de Mujahid, asimismo, Ibn Jurayj añade que no se parecen a piedras terrenales; 18444, de Qatada e Ikrima: anilladas, con un rastro de rojez; 18445, de Qatada: con una marca conocida, y alguien que las vio dijo que eran piedras anilladas con un rastro de rojez, a diferencia de tus piedras; 18446, de al-Rabi': marcadas con líneas; 18447, de al-Suddi: selladas. En cuanto a «y no están lejos de los malhechores», Dios amenaza a los politeístas de Quraysh: estas piedras enviadas al pueblo de Lot no están lejos de los politeístas de tu pueblo, Muhammad, si no se arrepienten de su politeísmo. {cite:tafsir-tabari-shakir-v15 p. 438}
 

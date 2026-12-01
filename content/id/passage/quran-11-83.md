@@ -14,7 +14,7 @@ Lokasinya: ayat 83 dari 123 dalam surat. Teks ini disimpan dari Mushaf Tazl al-M
 
 **Penafsiran ayat 83 (hlm. 437-443)**
 
-Dan dalam [[passage/quran-11-83|11:83]] mengenai frasa "ditandai dengan Tuhanmu," Al-Tabari berkata: 'Ditandai dengan Allah, Allah mengetahuinya.' 'Al-Masoumah' adalah kata sifat batu, itulah sebabnya kata itu bersifat akusatif. Narasi 18440, 18441, dan 18442 dari Mujahid: 'Masoomah' adalah tanda yang ditandai. {cite:tafsir-tabari-shakir-v15 p. 437}
+Dan dalam [[passage/quran-11-83|11:83]] mengenai frasa (ayat tentang batu-batu bertanda dari Allah bagi mereka yang dibinasakan) Al-Tabari berkata: 'Ditandai dengan Allah, Allah mengetahuinya.' 'Al-Masoumah' adalah kata sifat batu, itulah sebabnya kata itu bersifat akusatif. Narasi 18440, 18441, dan 18442 dari Mujahid: 'Masoomah' adalah tanda yang ditandai. {cite:tafsir-tabari-shakir-v15 p. 437}
 
 Dan narasi 18443 dari Mujahid serupa. Ibn Jurayj berkata: Batu-batu di bumi tidak seperti mereka; narasi 18444 dari Qatadah dan Ikrimah: dikelilingi oleh cipratan merah; dan narasi 18445 dari Qatadah: Ada tanda terkenal, dan beberapa melaporkan bahwa itu batu yang dikelilingi taburan merah tidak seperti batu-mu; dan narasi 18446 dari Al-Rabi': ada garis-garis; dan narasi 18447 dari Al-Suddi: tanda tersegel. Adapun ungkapan "Dan mereka tidak jauh dari para pelaku kesalahan," Allah mengancam para politeis Quraiyah: Dan apa batu-batu yang Engkau hujankan ke atas umat Lot di antara para politeis umatmu, wahai Muhammad, jauh dari menurunkannya jika mereka tidak bertobat dari politeisme mereka? {cite:tafsir-tabari-shakir-v15 p. 438}
 

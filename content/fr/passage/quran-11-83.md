@@ -13,7 +13,7 @@ Il s'agit du verset 83 sur 123 dans la sourate. Le texte est conservé dans le m
 
 **Commentaire sur le verset 83 (pp. 437-443)**
 
-Sur le [[passage/quran-11-83|verset 11:83]], « marqués par ton Seigneur », al-Tabari dit : marqués par Dieu, qui les a marqués ; « marqués » décrit les pierres, d'où l'accusatif. Rapports 18440, 18441 et 18442, d'après Mujahid : marqués. {cite:tafsir-tabari-shakir-v15 p. 437}
+Sur le [[passage/quran-11-83|verset 11:83]] (sur les pierres marquées par Dieu pour ceux qui furent détruits), al-Tabari dit : marqués par Dieu, qui les a marqués ; « marqués » décrit les pierres, d'où l'accusatif. Rapports 18440, 18441 et 18442, d'après Mujahid : marqués. {cite:tafsir-tabari-shakir-v15 p. 437}
 
 Le récit 18443, rapporté par Mujahid, ainsi que celui d'Ibn Jurayj, précise qu'elles ne ressemblent pas à des pierres terrestres ; le récit 18444, rapporté par Qatada et Ikrima, les décrit comme cerclées et présentant une trace de rougeur ; le récit 18445, rapporté par Qatada, les décrit comme portant une marque connue, et quelqu'un qui les a vues a déclaré qu'il s'agissait de pierres cerclées avec une trace de rougeur, contrairement à vos pierres ; le récit 18446, rapporté par al-Rabi', les décrit comme marquées de lignes ; le récit 18447, rapporté par al-Suddi, les décrit comme scellées. Quant à l'affirmation « et elles ne sont pas loin des injustes », Dieu menace les polythéistes de Quraysh : ces pierres envoyées au peuple de Lot ne sont pas loin des polythéistes de ton peuple, ô Muhammad, s'ils ne se repentent pas de leur polythéisme. {cite:tafsir-tabari-shakir-v15 p. 438}
 

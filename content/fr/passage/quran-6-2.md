@@ -29,7 +29,7 @@ Al-Tabari considère que la version la plus juste est celle-ci : « Puis Il a d�
 
 L'éditeur renvoie aux volumes précédents 8, 6 et 5 pour les termes «terme» et «fixed».
 
-Puis « et pourtant vous doutez » : vous doutez pourtant du pouvoir de Celui qui a créé les cieux et la terre, obscurci la nuit et éclairé le jour, et vous a façonnés d’argile jusqu’à votre état actuel, pour vous recréer après votre mort et votre passage, et pour vous faire exister après que vous n’existiez pas. « Miriya » en arabe signifie doute, comme il l’a démontré précédemment. Rapport 13070, d’Ibn Zayd : « tamtarun » signifie doute, et il a récité [[passage/quran-11-17|11:17]], « dans le doute à ce sujet » ; 13071, d’al-Suddi, même chose. {cite:tafsir-tabari-shakir-v11 p. 260}
+Puis « et pourtant vous doutez » : vous doutez pourtant du pouvoir de Celui qui a créé les cieux et la terre, obscurci la nuit et éclairé le jour, et vous a façonnés d’argile jusqu’à votre état actuel, pour vous recréer après votre mort et votre passage, et pour vous faire exister après que vous n’existiez pas. « Miriya » en arabe signifie doute, comme il l’a démontré précédemment. Rapport 13070, d’Ibn Zayd : « tamtarun » signifie doute, et il a récité [[passage/quran-11-17|11:17]] (sur celui qui s'appuie sur une preuve claire de son Seigneur, suivie d'un témoin venu de Lui) ; 13071, d’al-Suddi, même chose. {cite:tafsir-tabari-shakir-v11 p. 260}
 
 L'éditeur explique que le texte imprimé a ajouté un « wa » dans « and on his creating you », ce qui est une erreur manifeste, puisque « on his creating you » se rattache à « you doubt the power of him who was able », et renvoie pour « doubting » aux volumes 6 et 3.
 

@@ -12,7 +12,7 @@ Its place: verse 18 of 111 verses in the surah. The text is kept in the frozen T
 
 **Commentary on verse 18 (pp. 579-586)**
 
-On [[passage/quran-12-18|12:18]] al-Tabari says: 'they brought his shirt with false blood'; God called it false because those who brought the shirt with the blood on it lied and told Jacob it was Joseph's blood, when it was not his but the blood of a kid, it was said. Report 18843, from Mujahid: kid's blood, the editor giving notes on a narrator of the chain; reports 18844, 18845 and 18846, from Mujahid: the blood of a kid, a sheep. {cite:tafsir-tabari-shakir-v15 p. 579}
+On [[passage/quran-12-18|12:18]] al-Tabari says: (on Joseph's shirt smeared with false blood); God called it false because those who brought the shirt with the blood on it lied and told Jacob it was Joseph's blood, when it was not his but the blood of a kid, it was said. Report 18843, from Mujahid: kid's blood, the editor giving notes on a narrator of the chain; reports 18844, 18845 and 18846, from Mujahid: the blood of a kid, a sheep. {cite:tafsir-tabari-shakir-v15 p. 579}
 
 Report 18847, from Mujahid: the blood was false, not Joseph's; 18848, from Ibn Jurayj from Mujahid, and 18849, from Ibn Abbas: kid's blood; 18850, from al-Suddi: they slaughtered a kid of the goats, smeared the shirt with its blood, and came to their father; Jacob said, if this wolf was merciful, how did it eat his flesh and not tear his shirt? Oh my son, Joseph, what the sons of slave women did to you; 18851, 18852 and 18853, from Ibn Abbas: had a beast eaten him it would have torn the shirt; 18854, from al-Hasan: Joseph's shirt was brought to Jacob and he looked at it and saw the trace of blood {cite:tafsir-tabari-shakir-v15 p. 580}
 

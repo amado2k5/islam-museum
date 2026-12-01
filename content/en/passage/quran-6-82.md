@@ -22,7 +22,7 @@ Abu Jafar said: the better of the two views is that of those who said this is Go
 
 The editor says the printed text has "at first" in a different word and he kept the manuscript's, which is entirely right, meaning "first".
 
-The interpreters differed over the sense God meant by "and did not mix their belief with wrong". Some said: associating others. 13476, from Abdullah ibn Mas'ud: when this verse came down it weighed on the companions of God's messenger, and God's messenger said: do you not see what Luqman said, [[passage/quran-31-13|31:13]], "associating others is a great wrong"? 13477: Ibn Idris related it first from his father from Aban ibn Taghlib from al-A'mash, then heard it from al-A'mash himself. {cite:tafsir-tabari-shakir-v11 p. 494}
+The interpreters differed over the sense God meant by "and did not mix their belief with wrong". Some said: associating others. 13476, from Abdullah ibn Mas'ud: when this verse came down it weighed on the companions of God's messenger, and God's messenger said: do you not see what Luqman said, [[passage/quran-31-13|31:13]] (on Luqman's counsel to his son to avoid associating partners with God, a grave wrong)? 13477: Ibn Idris related it first from his father from Aban ibn Taghlib from al-A'mash, then heard it from al-A'mash himself. {cite:tafsir-tabari-shakir-v11 p. 494}
 
 The editor says Abdullah ibn Mas'ud's report through al-A'mash is related by Abu Jafar through chains numbered 13476 to 13483, that al-Bukhari related it in his Sahih and Muslim through Abdullah ibn Idris, Abu Mu'awiya and Waki, al-Tirmidhi in the commentary through Isa ibn Yunus, and Ahmad by several chains in his Musnad, and that Muslim mentioned report 13477 too.
 

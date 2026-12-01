@@ -14,6 +14,6 @@ Konumu: surede 109 ayetten 77. ayet. Metin Mushaf Tazl al-Mujmad'dan korunmuş o
 
 **77. ayetin yorumu (s. 156)**
 
-Ve [[passage/quran-10-77|10:77]] ayetinde şöyle buyruluyor: «Büyücüler başarılı olamaz» yani büyücüler başarılı olamazlar ve varlıkları devam etmez. Müfessir bunu daha önce geçen 'başarı' yorumuna göndermekte. {cite:tafsir-tabari-shakir-v15 p. 156}
+Ve [[passage/quran-10-77|10:77]] ayetinde şöyle buyruluyor: (Musa'nın hakka sihir diyenlere cevabı hakkındaki ayet) yani büyücüler başarılı olamazlar ve varlıkları devam etmez. Müfessir bunu daha önce geçen 'başarı' yorumuna göndermekte. {cite:tafsir-tabari-shakir-v15 p. 156}
 
 Bu sözler aktarıldığı gibi, Taberî’nin tercihleri ve delilleri burada, müverrihin notları ve doğrulamaları da burada, müzede bununla ilgili bir hüküm yok.

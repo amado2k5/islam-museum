@@ -14,6 +14,6 @@ Konumu: surede 109 ayetten 80. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş 
 
 **80. ayetin yorumu (s. 159)**
 
-Ve [[passage/quran-10-80|10:80]] ayetinde şöyle deniyor: «Büyücüler geldiğinde» Firavun Musa'ya dedi ki: «Atın, ne atıyorsanız!» iplerinizi ve değneklerinizi. Ve sözde bir kısmı atlanmış, adı geçmemiştir; o da şudur: «Büyücüler yanlarına getirildi, büyücüler geldiğinde», yalnızca «Büyücüler geldiğinde» demesi yeterlidir; aynı şekilde «Ne atıyorsanız atın» ifadesinden sonra da atlanmış bir kısım vardır, o da şudur: «İplerini ve değneklerini attılar, attıktan sonra Musa dedi ki», görünen sözün anlamı yeterlidir. {cite:tafsir-tabari-shakir-v15 p. 159}
+Ve [[passage/quran-10-80|10:80]] ayetinde şöyle deniyor: (sihirbazların gelişi ve Musa'nın ellerindekini atmalarını istemesi hakkındaki ayet) Firavun Musa'ya dedi ki: «Atın, ne atıyorsanız!» iplerinizi ve değneklerinizi. Ve sözde bir kısmı atlanmış, adı geçmemiştir; o da şudur: «Büyücüler yanlarına getirildi, büyücüler geldiğinde», yalnızca «Büyücüler geldiğinde» demesi yeterlidir; aynı şekilde «Ne atıyorsanız atın» ifadesinden sonra da atlanmış bir kısım vardır, o da şudur: «İplerini ve değneklerini attılar, attıktan sonra Musa dedi ki», görünen sözün anlamı yeterlidir. {cite:tafsir-tabari-shakir-v15 p. 159}
 
 Bu sözler böyle nakledilmiş, Tebari'nin seçtikleri ve delilleri de öyledir, müellifin dipnotları ve yaptığı kaynak gösterimler bunları destekler, bu konuda müze için bir hüküm yoktur.

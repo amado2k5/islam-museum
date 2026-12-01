@@ -30,7 +30,7 @@ El-Taberi, en doğru görüşün şudur: Sonra bu dünyevi yaşamın süresini y
 
 (Editör, "Al-Ajd" ve "Masma"da daha önce sekizinci, altıncı ve beşinci ciltlerde bahsedilen şeylere atıfta bulunuyor).
 
-Sonra 'o zaman yoruldun' diye açıklar: Sonra gökleri ve yeri, gecenin karanlığını, gündüz ışığını yaratan ve sizi kilden yaratan, ölüm ve yok oluştan sonra ve yok oluşundan sonra yaratan Tanrı'nın yeteneğinden şüphe edersiniz. Arapların dilinde 'meria' şüphe anlamına gelir ve bu, önceki kanıtlarla netleştirilmiştir. 13070'te İbn Zeyd'den: 'ölçüyorsun' şüphedir, [[passage/quran-11-17|11:17'de]] 'Meriye minha' şüphe anlamına gelir, 13071'de El-Suddi'den benzer bir ifade vardır. {cite:tafsir-tabari-shakir-v11 p. 260}
+Sonra 'o zaman yoruldun' diye açıklar: Sonra gökleri ve yeri, gecenin karanlığını, gündüz ışığını yaratan ve sizi kilden yaratan, ölüm ve yok oluştan sonra ve yok oluşundan sonra yaratan Tanrı'nın yeteneğinden şüphe edersiniz. Arapların dilinde 'meria' şüphe anlamına gelir ve bu, önceki kanıtlarla netleştirilmiştir. 13070'te İbn Zeyd'den: 'ölçüyorsun' şüphedir, [[passage/quran-11-17|11:17'de]] (Rabbinden açık bir delile dayanan ve ardından O'ndan bir şahit gelen kişinin durumu hakkındaki ayet) şüphe anlamına gelir, 13071'de El-Suddi'den benzer bir ifade vardır. {cite:tafsir-tabari-shakir-v11 p. 260}
 
 (Editör, basılı baskının 'and ala insha'ahu' kelimesine waw eklediğini açıklar; bu yanlış çünkü 'ala insha'iku' ifadesi 'kaderinde olan kişinin gücünden şüphe edersin' ifadesiyle ilgilidir ve 'al-imtra'da altıncı ve üçüncü bölümlere atıfta bulunur).
 

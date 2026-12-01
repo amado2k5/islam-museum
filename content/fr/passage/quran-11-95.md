@@ -13,7 +13,7 @@ Il s'agit du verset 95 sur 123 dans la sourate. Le texte est conservé dans le m
 
 **Commentaire sur le verset 95 (pp. 464-465)**
 
-Au verset [[passage/quran-11-95|11:95]], « comme s’ils n’y avaient jamais vécu », al-Tabari dit : comme si le peuple de Shu’ayb, que Dieu a anéanti par Son châtiment, n’avait jamais habité ses maisons avant d’y périr, ni n’y avait jamais résidé, d’après l’expression « j’ai vécu en tel lieu » signifiant y avoir habité ; il cite un verset d’al-Nabigha, et l’éditeur se réfère à son explication plus haut. Rapports 18528, d’Ibn Abbas, et 18529 et 18530, de Qatada : comme s’ils n’y avaient jamais vécu. {cite:tafsir-tabari-shakir-v15 p. 465}
+Au verset [[passage/quran-11-95|11:95]] (sur la ruine du peuple de Madian, comme s'il n'avait jamais habité ses demeures), al-Tabari dit : comme si le peuple de Shu’ayb, que Dieu a anéanti par Son châtiment, n’avait jamais habité ses maisons avant d’y périr, ni n’y avait jamais résidé, d’après l’expression « j’ai vécu en tel lieu » signifiant y avoir habité ; il cite un verset d’al-Nabigha, et l’éditeur se réfère à son explication plus haut. Rapports 18528, d’Ibn Abbas, et 18529 et 18530, de Qatada : comme s’ils n’y avaient jamais vécu. {cite:tafsir-tabari-shakir-v15 p. 465}
 
 Quant à l'expression « envoyez Madian, comme Thamud fut chassé », cela signifie que Dieu éloigna Madian de sa miséricorde en exerçant sa vengeance sur eux, comme Thamud avant eux avait été éloigné de sa miséricorde par la venue de sa colère. {cite:tafsir-tabari-shakir-v15 p. 465}
 
