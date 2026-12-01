@@ -14,3 +14,10 @@ Written by Claude only. Lane document: [`../agents/lanes/prose-gaps.md`](../agen
 - claude-person-4: 11 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad and Ibn Khallikan; 3 records sent to Gemini
 - claude-misc-2: 10 records enriched (ar, en) from EI2 (6 polity, 4 group); 0 to Gemini
 - claude-person-5: 21 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad and Ibn Khallikan; 2 located entries skipped (already covered or mislocated)
+- claude-misc-3: 14 records enriched (ar, en) from EI2 (7 polity, 7 group); 0 to Gemini
+- claude-misc-4: 19 records enriched (ar, en) from EI2 (10 polity, 9 group); 0 to Gemini
+- claude-misc-5: 9 records enriched (ar, en) from EI2 (8 polity, 1 group); 2 sent to Gemini (polity/justanid-dynasty, group/deobandiyya)
+- claude-person-6: 25 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad and Ibn Khallikan; 4 located rows skipped (2 already covered, 1 namesake, 1 neighbouring entry)
+- claude-person-7: 25 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad and Ibn Khallikan; 14 new pages; 7 placeholder summaries replaced
+- claude-person-g1: 9 person records enriched (ar, en) from Gemini dossiers; 14 new source records; cited by entry (no page opened by the worker)
+- claude-person-g2: 4 person records enriched (ar, en) from Gemini dossiers; 8 new source records; wagdy-ghoneim partial; cited by entry

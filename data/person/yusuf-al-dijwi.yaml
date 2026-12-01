@@ -21,7 +21,7 @@ regions: [egypt-nile]
 relations:
   - { type: authored, target: work/khulasat-ilm-al-wad, sources: [source/khulasat-ilm-al-wad-azhar-2025] }
   - { type: student_of, target: person/salim-al-bishri, sources: [source/khulasat-ilm-al-wad-azhar-2025] }
-sources: [source/khulasat-ilm-al-wad-azhar-2025]
+sources: [source/khulasat-ilm-al-wad-azhar-2025, source/al-aalam]
 provenance:
   layer: own-research
   source: "source/khulasat-ilm-al-wad-azhar-2025, biography pp. 11-15, foreword p. 6, cover p. 1"

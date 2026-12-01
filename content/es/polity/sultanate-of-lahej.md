@@ -1,0 +1,18 @@
+---
+id: polity/sultanate-of-lahej
+lang: es
+source_lang: en
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-4-mt, source: "content/en/polity/sultanate-of-lahej.md"}
+---
+## Resumen
+Según el artículo «Lahdj» de la Encyclopaedia of Islam, 2.ª edición, Lahdj (en la forma coloquial Lahij) es una ciudad y una zona del suroeste de Arabia, situada unas 25 millas al noroeste de Adén, entre los dos afluentes del Wadi Tuban, al-Wadi al-Kabir y al-Wadi al-Saghir. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} Desde 1141/1728 fue la capital de un territorio en manos de la casa de los abdalíes. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj}
+
+## La zona
+En los primeros tiempos islámicos y en la Edad Media, Lahdj abarcaba toda una zona al norte y noroeste de Adén y formaba un feudo conjunto con Abyan. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} A finales del siglo XIX el sultán de Lahdj ocupó el territorio de Subayha, de modo que el sultanato se compuso de la Lahdj histórica y del territorio de Subayha. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} Los genealogistas relacionan el nombre con los himyaritas, con Lahdj b. Wa'il b. al-Gawth b. Qahtan. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj}
+
+## Lahdj en los primeros tiempos islámicos y medievales
+Tras la conquista islámica del Yemen, Lahdj pasó con él a los omeyas y después a los abasíes. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} En 203/818-819 el califa al-Ma'mun nombró a Muhammad b. Abd Allah b. Ziyad gobernador del Yemen; fundó la dinastía ziyadí y construyó Zabid. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} Lahdj, junto con Adén, Abyan, Hadramaut y al-Shihr, pasó a los Banu Ma'n en la época de los esclavos abisinios que gobernaban el territorio ziyadí cuando la dinastía llegó a su fin. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} En 454/1062-1063 Adén cayó bajo el ismaelí Ali b. Muhammad al-Sulayhi; tras su muerte en 473/1080-1081, su hijo al-Mukarram Ahmad instaló a los dos zurayíes, al-Abbas y al-Mas'ud, como gobernantes de Adén y la zona vecina. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} Los zurayíes siguieron en el poder hasta que los ayubíes entraron en el Yemen en 569/1173. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} Lahdj quedó después bajo los ayubíes (569-626/1173-1228), los rasulíes (626-858/1228-1454) y los tahiríes (858 - hacia 954/1454 - hacia 1547). {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} En 945/1538 Sulayman Pachá, gobernador turco de Suez, tomó Adén con una flota, y los turcos mantuvieron la zona hasta que dejaron el Yemen a los imames zaidíes en 1045/1635. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj}
+
+## El sultanato abdalí
+En 1141/1728 el jefe tribal abdalí Fadl b. Ali se independizó de los zaidíes e hizo de Lahdj la capital de su territorio. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} La zona permaneció bajo la casa abdalí hasta la evacuación británica del suroeste de Arabia en 1967. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} Cuando los británicos, bajo el capitán S. B. Haines, llegaron en 1839, el sultán de Lahdj controlaba también Adén, que fue cedida al gobierno de Bombay. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj} En el acuerdo de 1959 que inauguró la Federación de los Emiratos del Sur, el sultán Fadl b. Ali, gobernante del estado de mayor rango del Protectorado de Adén Occidental, ocupó la cartera de ministro federal de Defensa hasta el colapso de la federación en 1967. {cite:encyclopaedia-of-islam-2 vol. 5 s.v. Lahdj}

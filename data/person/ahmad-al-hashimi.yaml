@@ -20,5 +20,5 @@ relations:
   - { type: authored, target: work/jawahir-al-balagha, sources: [source/archive-org-mizan-al-dhahab] }
 provenance: { layer: own-research, source: "Research summary supplied to the museum (Gemini research file arabic_linguistic_canon_60_books.md); the cited pages were not opened by the museum; founder approval to use it without re-verification, 21 Nov 2026, in chat.", generated_by: "Claude Code", model: claude-sonnet-5-5, run: arabiyya-browser-books-2 }
 external_ids: { openiti: "1362AhmadHashimi" }
-sources: [source/archive-org-mizan-al-dhahab, source/openiti-corpus]
+sources: [source/archive-org-mizan-al-dhahab, source/openiti-corpus, source/al-aalam]
 status: { review: published, completeness: 1, generated_by: "Claude Code (claude-sonnet-5-5); written from a research summary supplied to the museum, cited pages not opened, founder approval 21 Nov 2026; not read by a human; translations are machine translations by the same model" }

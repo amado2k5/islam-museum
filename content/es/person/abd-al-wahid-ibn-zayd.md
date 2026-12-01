@@ -2,10 +2,11 @@
 id: person/abd-al-wahid-ibn-zayd
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abd-al-wahid-ibn-zayd.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/en/person/abd-al-wahid-ibn-zayd.md"}
 ---
-## Visión general
-Abu Ubayda Abd al-Wahid ibn Zayd al-Basri, asceta, ejemplo y predicador, fue descrito como el jeque de los fieles de Basora. Transmitió enseñanzas de [[person/al-hasan-al-basri|al-Hasan al-Basri]] y [[person/ata-ibn-abi-rabah|Ata ibn Abi Rabah]]. La "Enciclopedia de las biografías de eruditos y hombres de letras" indica que falleció en el año 177 de la Hégira. {cite:mawsuat-a3lam-ulama-adaba}
+## Resumen
+Abu Ubayda Abd al-Wahid ibn Zayd al-Basri, asceta, modelo y predicador, descrito como el jeque de los devotos de Basora. Transmitió de [[person/al-hasan-al-basri|al-Hasan al-Basri]] y de [[person/ata-ibn-abi-rabah|Ata ibn Abi Rabah]]. La «Enciclopedia de biografías de sabios y literatos» fija su muerte en el año 177 AH. {cite:mawsuat-a3lam-ulama-adaba}
 
-Los datos no van más allá; se necesita una segunda fuente.
+## En el Shadharat al-Dhahab
+Ibn al-Imad recoge entre los sucesos del año 177 AH la muerte de Abd al-Wahid ibn Zayd al-Basri, el asceta, y dice que se afirmaba que rezó la oración del alba con las abluciones de la oración de la noche durante cuarenta años. {cite:shadharat-dhahab vol. 2 p. 346} Entre sus sermones cita: «¿No os avergonzáis de lo mucho que lleváis sin avergonzaros?» {cite:shadharat-dhahab vol. 2 p. 346} Afirma que transmitió de al-Hasan y de otros, y que su hadiz es desechado, atribuyendo esa afirmación al Al-Ibar. {cite:shadharat-dhahab vol. 2 p. 346}

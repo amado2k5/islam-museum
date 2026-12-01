@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لسعيد بن منصور الخراساني، محدث القرن التاسع صاحب السنن، توفي سنة ٨٤٢م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Sa'id ibn Mansur al-Khurasani, the ninth-century muhaddith author of the Sunan, d. 842; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de Sa'id ibn Mansur al-Khurasani, autor de los Sunan y muhaddith del siglo IX, fallecido en 842; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de projet pour Sa'id ibn Mansur al-Khurasani, l'auteur muhaddith du IXe siècle du Sunan, mort en 842; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "سنن کے نویں صدی کے محدث مصنف سعید بن منصور الخراسانی کے لیے ڈرافٹ کارڈ۔ 842; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Dokuzuncu yüzyılın hadis âlimi ve Sünan'ın yazarı Sa'id bin Mansur al-Khurasani'nin ön kartı; biyografik kitaplarda kendisinden bahsedilir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan oleh Sa'id ibn Mansur al-Khurasani, seorang ulama hadis abad kesembilan dan penulis Sunan, yang meninggal pada tahun 842 M; buku biografi menyebutnya, dan biografinya belum ditinjau di halaman tersebut."
+  ar: "أبو عثمان سعيد بن منصور الخراساني، حافظ صاحب «السنن»، جاور بمكة وبها مات في رمضان سنة 227هـ، وكان من الثقات المشهورين {cite:shadharat-dhahab vol. 3 p. 126-127}."
+  en: "Abu Uthman Sa'id ibn Mansur al-Khurasani, a hafiz and author of the Sunan, who stayed on in Mecca and died there in Ramadan 227 AH, counted among the well-known reliable narrators {cite:shadharat-dhahab vol. 3 p. 126-127}."
+  es: "Abu Uthman Sa'id ibn Mansur al-Khurasani, hafiz y autor del Sunan, que permaneció en La Meca y murió allí en Ramadán de 227 AH, considerado entre los transmisores fiables y conocidos {cite:shadharat-dhahab vol. 3 p. 126-127}."
+  fr: "Abu Uthman Sa'id ibn Mansur al-Khurasani, hafiz et auteur du Sunan, qui séjourna à La Mecque et y mourut en Ramadan 227 AH, compté parmi les garants réputés dignes de confiance {cite:shadharat-dhahab vol. 3 p. 126-127}."
+  ur: "ابو عثمان سعید بن منصور الخراسانی، «السنن» کے مصنف حافظ، جنھوں نے مکہ میں مجاوری اختیار کی اور رمضان 227ھ میں وہیں فوت ہوئے، مشہور ثقہ راویوں میں شمار ہوتے ہیں {cite:shadharat-dhahab vol. 3 p. 126-127}۔"
+  tr: "Ebu Osman Sa'id bin Mansur el-Horasânî, «es-Sünen» sahibi hafız; Mekke'de mücavir kaldı ve orada 227 H. Ramazan'ında vefat etti; tanınmış güvenilir ravilerden sayılır {cite:shadharat-dhahab vol. 3 p. 126-127}."
+  id: "Abu Utsman Sa'id bin Mansur al-Khurasani, al-Hafiz dan pengarang as-Sunan, yang bermukim di Mekah dan wafat di sana pada bulan Ramadhan 227 H., dan termasuk perawi tepercaya yang terkenal {cite:shadharat-dhahab vol. 3 p. 126-127}."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
@@ -23,7 +23,7 @@ died: { edtf: "842", hijri: "0227", calendar: gregorian, precision: year, derive
 relations:
   - { type: born_in, target: place/jawzjan, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q183036)" }
   - { type: died_in, target: place/mecca, sources: [source/wikidata, source/tdv-said-b-mansur], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q5806)" }
-sources: [source/al-aalam, source/wikidata, source/tdv-said-b-mansur]
+sources: [source/al-aalam, source/wikidata, source/tdv-said-b-mansur, source/shadharat-dhahab]
 external_ids:
   wikidata: Q16118794
   viaf: "88343070"
@@ -34,5 +34,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0049
 status:
-  review: draft
+  review: published
   completeness: 1

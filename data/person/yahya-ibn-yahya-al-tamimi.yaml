@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية ليحيى بن يحيى التميمي، من رواة الحديث؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Yahya ibn Yahya al-Tamimi, a hadith transmitter; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Yahya ibn Yahya al-Tamimi, transmisor de hadices; su entrada aún no ha sido verificada en la página."
-  fr: "Fiche provisoire de Yahya ibn Yahya al-Tamimi, transmetteur de hadiths; son entrée n'est pas encore vérifiée sur la page."
-  ur: "یحییٰ بن یحییٰ التمیمی کے لیے ڈرافٹ کارڈ، ایک حدیث ٹرانسمیٹر؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Hadis anlatıcılarından Yahya ibn Yahya al-Tamimi tarafından hazırlanmış ön kart; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu awal oleh Yahya ibn Yahya al-Tamimi, salah satu narator hadits; biografinya belum ditinjau di halaman tersebut."
+  ar: "يحيى بن يحيى بن بكير التميمي الحنظلي، أبو زكريا النيسابوري، إمام في الحديث ثقة، يصفه ابن العماد بشيخ خراسان، وتوفي سنة 226هـ {cite:al-aalam vol. 8 p. 176} {cite:shadharat-dhahab vol. 3 p. 120}."
+  en: "Yahya ibn Yahya ibn Bukayr al-Tamimi al-Hanzali, Abu Zakariyya al-Naysaburi, a reliable imam in hadith whom Ibn al-Imad calls the shaykh of Khurasan; he died in 226 AH {cite:al-aalam vol. 8 p. 176} {cite:shadharat-dhahab vol. 3 p. 120}."
+  es: "Yahya ibn Yahya ibn Bukayr al-Tamimi al-Hanzali, Abu Zakariyya al-Naysaburi, imam fiable en hadiz a quien Ibn al-Imad llama shayj de Jurasán; murió en 226 AH {cite:al-aalam vol. 8 p. 176} {cite:shadharat-dhahab vol. 3 p. 120}."
+  fr: "Yahya ibn Yahya ibn Bukayr al-Tamimi al-Hanzali, Abu Zakariyya al-Naysaburi, imam fiable en hadith que Ibn al-Imad appelle le cheikh du Khurasan ; il mourut en 226 AH {cite:al-aalam vol. 8 p. 176} {cite:shadharat-dhahab vol. 3 p. 120}."
+  ur: "یحییٰ بن یحییٰ بن بکیر التمیمی الحنظلی، ابو زکریا النیشاپوری، حدیث میں ثقہ امام، جنھیں ابن العماد خراسان کا شیخ کہتے ہیں، اور انھوں نے 226ھ میں وفات پائی {cite:al-aalam vol. 8 p. 176} {cite:shadharat-dhahab vol. 3 p. 120}۔"
+  tr: "Yahya bin Yahya bin Bükeyr et-Temîmî el-Hanzelî, Ebu Zekeriyya en-Nisâbûrî; hadiste güvenilir bir imam; İbnü'l-İmad onu Horasan şeyhi olarak anar ve 226 H.'de vefat etti {cite:al-aalam vol. 8 p. 176} {cite:shadharat-dhahab vol. 3 p. 120}."
+  id: "Yahya bin Yahya bin Bukair at-Tamimi al-Hanzali, Abu Zakariyya an-Naisaburi, imam hadis yang tepercaya, yang oleh Ibnu al-Imad disebut syaikh Khurasan; ia wafat pada tahun 226 H. {cite:al-aalam vol. 8 p. 176} {cite:shadharat-dhahab vol. 3 p. 120}."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 born: { edtf: "759", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi) Confirmed on 13 November 2026 against Wikidata Q12251700 (P569, a statement with a reference), item revision 2553316343.", sources: [source/wikidata] }
 died: { edtf: "841", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi) Confirmed on 13 November 2026 against Wikidata Q12251700 (P570, a statement with a reference), item revision 2553316343.", sources: [source/wikidata] }
 relations:
@@ -33,5 +33,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1

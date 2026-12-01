@@ -1,0 +1,18 @@
+---
+id: polity/ramadanid-emirate
+lang: id
+source_lang: ar
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-4-mt, source: "content/ar/polity/ramadanid-emirate.md"}
+---
+## Ringkasan
+Ramadaniyah (Ramadan Oghullari) adalah keluarga Turkmen yang memerintah sebuah kepangeranan kecil di Anatolia di sekitar Adana, menurut artikel "Ramadan Oghullari" dalam Ensiklopedia Islam, edisi ke-2. Artikel itu menyebut bahwa sejarah awal mereka, seperti sejarah sebagian besar bey kecil Anatolia (muluk al-tawaif), diselimuti ketidakjelasan. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari}
+
+## Asal dan wilayah
+Menurut tradisi yang dilaporkan artikel ini, keluarga Turkmen tersebut datang dari Asia Tengah ke Anatolia pada masa Ertugrul dan menetap di wilayah Adana, tempat mereka membangun kekuasaan. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Wilayahnya meliputi distrik Adana, Sis, Ayas, sebagian wilayah Turkmen Warsak, dan Tarsus. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Artikel ini menanggalkan pangeran yang paling awal dikenal, Mir Ahmad b. Ramadan, pada 780-819/1379-1416, dan menyatakan bahwa tidak ada yang pasti diketahui tentang pendiri sebenarnya, Ramadan Bey. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari}
+
+## Pangeran-pangeran awal
+Ibrahim Bey menggantikan Mir Ahmad; artikel ini memberi masa pemerintahannya 819-830/1416-1427, dan mencatat bahwa beberapa orang, seperti Mehmed Nuzhet Bey, menempatkan awalnya sejak 810 dan akhirnya pada 819. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Dikatakan bahwa ia dilengserkan sebelum wafatnya (831) oleh saudaranya Izz al-Din Hamza Bey, yang memerintah sejak 830, dan bahwa dua saudara lain, Mehmed Bey dan Ali, tampaknya memerintah bersama setelahnya. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Tahun-tahun berikutnya tidak jelas; artikel ini hanya mengetahui bahwa Dawud, putra Ibrahim, gugur pada 885/1480 dalam pertempuran dekat Diyarbakır dan dimakamkan di Aleppo. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari}
+
+## Abad kesepuluh dan vasalitas Utsmani
+Catatan sejarah menjadi lebih jelas dengan putra Dawud, Ghars al-Din Khalil, yang dikenal dari prasasti bertanggal 898, 900, 906 dan 913; ia memerintah selama 34 tahun bersama saudaranya Mahmud Bey dan gugur dalam pertempuran pada 916/1510. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Putranya, Piri Mehmed Pasha, digambarkan menonjol sebagai vasal Utsmani; ia melawan pemberontak Ic-eli pada Syakban 934/Mei 1528 dan ikut serta dalam perang saudara antara pangeran Bayezid dan Selim di Konya pada Mei 1559. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Ia wafat pada 972/1568 di ibu kotanya, Adana; ia sama-sama menguasai bahasa Persia dan Turki dan menyusun sebuah diwan. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Putranya, Derwish Bey, yang pernah menjadi mutasarrif Tarsus semasa ayahnya hidup, menjadi gubernur Adana setelahnya tetapi wafat muda pada 986/1578. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Ia digantikan oleh kakaknya yang tertua, Ibrahim Bey, yang sebelumnya menjabat sebagai sancak beyi Ayntab, dan memerintah hingga wafatnya pada 994/1586 atau 997/1589. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Putranya, Mehmed, dan putra Mehmed, Pir Mansur, tampaknya masih memiliki sebagian kekuasaan hingga 1017/1608-1609. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari}

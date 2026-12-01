@@ -2,12 +2,16 @@
 id: person/izz-al-din-farrukhshah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/izz-al-din-farrukhshah.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-7-mt, source: "content/ar/person/izz-al-din-farrukhshah.md"}
 ---
-## Özet
-Izzeddin Farkhşah, [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din'in]] yeğeni. İbn al-Athir'e göre, işin çoğu 575 Hicri yılında yas günü yapılmıştır. {cite:kamil-ibn-al-athir p.95-96}
+## Genel Bakış
+İzzeddin Ferruhşah, [[person/salah-al-din-yusuf-ibn-ayyub|Selahaddin]]'in yeğeni. İbnü'l-Esir'e göre 575 H.'deki «Mahâdatü'l-Ahzân» gününde işin büyük kısmı ona düşmüştü. {cite:kamil-ibn-al-athir p.95-96}
 
-O anda el-Mutanabbi'nin iki ayetini hatırladığını ve bunun ölümü gözünde önemsiz kıldığını ve zaferin sebebinin bu olduğunu anlattı. {cite:kamil-ibn-al-athir p.95-96}
+## Beyit Hikâyesi
+Kendisinden naklen İbnü'l-Esir, o hâlde Mütenebbî'nin iki beytini hatırladığını; böylece ölüm gözünde küçüldüğü için kendini ona attığını ve zaferin sebebinin de bu olduğunu aktarır. {cite:kamil-ibn-al-athir p.95-96}
 
-Khedat al-Ahzan Muharebesi [[event/battle-ford-of-sorrows-575|'ne ve]] Şakif'in fethine [[event/conquest-shaqif-578|katıldı. {cite:kamil-ibn-al-athir}]]
+İzzeddin, [[event/battle-ford-of-sorrows-575|Mahâdatü'l-Ahzân Muharebesi]] ve [[event/conquest-shaqif-578|Şakîf'in fethi]]ne katıldı. {cite:kamil-ibn-al-athir}
+
+## Şezerâtü'z-Zeheb'de
+İbnü'l-İmad onu 578 H. ölümleri arasında anar: İzzeddin Ferruhşah bin Şehenşah bin Eyyub bin Şâzî; Bâlbek sahibi ve oradaki hükümdar el-Melikü'l-Emced'in babası, amcası Selahaddin'in Dımaşk'taki naibi. {cite:shadharat-dhahab vol. 6 p. 431} Onu iyilik, ihsan, tevazu ve edep sahibi olarak niteler; et-Tâcü'l-Kindî ile özel bir yakınlığı vardı. {cite:shadharat-dhahab vol. 6 p. 431} Dımaşk'ta vefat etti ve meydana bakan medresesinin yanındaki kubbeli türbesine, Cemaziyelevvel ayında defnedildi. {cite:shadharat-dhahab vol. 6 p. 431-432} Hama sahibi Takıyyüddin'in kardeşi olduğunu ve güzel şiirleri bulunduğunu da ekler. {cite:shadharat-dhahab vol. 6 p. 432}

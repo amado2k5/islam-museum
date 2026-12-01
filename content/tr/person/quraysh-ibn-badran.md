@@ -2,10 +2,13 @@
 id: person/quraysh-ibn-badran
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/quraysh-ibn-badran.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/ar/person/quraysh-ibn-badran.md"}
 ---
-## Özet
-Kureyş bin Badran ibn el-Muqallid el-Aqili, [[group/banu-uqayl|Banu Akil]] Emiri ve Kurvaş [[person/qarwash-ibn-al-muqallad|'tan sonra Musul'un]] hükümdarı İbn el-Muqallid 444 Hicri'dir. {cite:muntazam-ibn-al-jawzi j.8 p.489-490}
+## Genel Bakış
+Kureyş ibn Bedrân ibn el-Mukallad el-Ukaylî, [[group/banu-uqayl|Benî Ukayl]]'in emiri ve H. 444'te [[person/qarwash-ibn-al-muqallad|Karvâş ibn el-Mukallad]]'den sonra Musul'un sahibi. {cite:muntazam-ibn-al-jawzi j.8 p.489-490}
 
-İbn el-Cavazi, Cazire topraklarını istilacılardan koruduğunu ve Halife el-Kaim'e karşı isyan ettiğinde el-Basasiri'yi desteklediğini belirtir. {cite:muntazam-ibn-al-jawzi j.8 p.489-490}
+İbnü'l-Cevzî, onun Cezire topraklarını Guzzlara karşı koruduğunu ve halife el-Kâim'e karşı ayaklanan el-Besâsîrî'ye karşı çıktığını aktarır. {cite:muntazam-ibn-al-jawzi j.8 p.489-490}
+
+## Şezerâtü'z-Zeheb'de
+İbnü'l-İmad, H. 453 yılının olayları arasında Musul sahibi Ebu'l-Meâlî Kureyş ibn Bedrân ibn Mukallad ibn el-Müseyyeb el-Ukaylî'den söz eder ve on yıl hüküm sürdüğünü söyler. {cite:shadharat-dhahab vol. 5 p. 227} Amcası Karvâş ibn Mukallad'ı esir olarak boğazladığını ve elli bir yaşında veba ile öldüğünü anlatır. {cite:shadharat-dhahab vol. 5 p. 227} Yerine oğlu Şerefüddevle Müslim geçti; İbnü'l-İmad'a göre o, Rebîa ve Mudar diyarlarını ve Halep'i aldı, Dımaşk'ı kuşattı ve neredeyse onu ele geçirecekti. {cite:shadharat-dhahab vol. 5 p. 227}

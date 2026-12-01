@@ -2,13 +2,21 @@
 id: person/roger-of-sicily
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/roger-of-sicily.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-g-mt, source: "content/ar/person/roger-of-sicily.md"}
 ---
 ## Özet
-Sicilya'nın hükümdarı Rajar, İbn Haldun'un {cite:tarikh-ibn-khaldun-ibar p.1635-1636} bahsettiği üzere, El-Muizz bin Badis devletinin çağdaşı ve oğluydu.
+Sicilya sahibi Roger, İbn Haldun'un andığı üzere el-Muizz ibn Badîs ve oğlunun devletinin çağdaşıdır. {cite:tarikh-ibn-khaldun-ibar p.1635-1636}.
 
-## Mahdia
-Filosu, 543 Hicri'de üç yüz gemiyle Mahdia'ya çıktı ve Jurji ibn Mihail el-Antaki'nin gemide olduğu bir yer vardı. Tüm kıyı topraklarının kontrolünü ele geçirdi ve halkına 'el-Jari' {cite:tarikh-ibn-khaldun-ibar p.1635-1636} adı verilen cizyayı dayattı.
+## Hükümdarlığı
+Al-İdrîsî hakkındaki Cambridge kitabının girişi, Roger II'yi (1095-1154 M.) Sicilya'nın Norman kralı olarak tanımlar. {cite:cambridge-king-idrisi-intro-2024 s.v. Introduction: The Life, Times, and Works of al-Idrisi}
 
-Bu durum, Almohadların Şeyhi Abdül-Mümin'e kadar {cite:tarikh-ibn-khaldun-ibar p.1635-1636} böyle kaldı.
+## Mehdiye
+Filoları 543 hicri yılında üç yüz gemiyle [[place/al-mahdiyya|Mehdiye]]'ye indi; komutanlığını Antakyalı Circi ibn Mîhâîl yapıyordu. Sahil bölgesinin tamamını ele geçirdi ve halkına «el-Cizye» adı verilen «el-Cerî» vergisini koydu. {cite:tarikh-ibn-khaldun-ibar p.1635-1636}.
+
+Hüsam el-Hanfavî'nin, İbnü'l-Esîr'den aktararak yaptığı çalışmasına göre, Mehdiye'ye yapılan bir Norman saldırısı 517 hicri yılında, yani 1123-1124 M. yıllarında püskürtüldü. Ardından Roger'in kuvvetleri, [[place/ifriqiya|İfrikiye]]'de yıllarca süren bir kıtlıktan yararlanarak 543 hicri yılında, yani 1148-1149 M. yıllarında Mehdiye'yi ele geçirdi; oranın hükümdarı, Zirîlerin son hükümdarı el-Hasan ibn Ali kaçtı. {cite:alukah-hifnawi-zirids-normans-2014 s.v. دور ذرية المعز بن باديس في مواجهة الحملات الصليبية النورمانية}
+
+Durum, Muvahhidler'in şeyhi Abdülmü'min onları kurtarana kadar böyle sürdü. {cite:tarikh-ibn-khaldun-ibar p.1635-1636}.
+
+## Ona Olan Hamisi El-İdrisî
+Girişe göre, Sicilya'da yaşayan Müslüman coğrafyacı Ebu Abdullah Muhammed [[person/al-idrisi-muhammad-ibn-abd-allah|el-İdrîsî]], on ikinci yüzyılın ortasında «Nüzhetü'l-müştâk fî ihtirâki'l-âfâk» adlı coğrafya kitabını yazdı; bu eser bugün «Tabula Rogeriana» yani «Roger'in Kitabı» olarak da bilinir ve Roger onun hamisi olmuştur. {cite:cambridge-king-idrisi-intro-2024 s.v. Introduction: The Life, Times, and Works of al-Idrisi}

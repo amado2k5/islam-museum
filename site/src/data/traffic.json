@@ -135,6 +135,26 @@
       "name": "Cisco Umbrella Top 1M list (2026-11-30), public download",
       "sha256": "8952b16b43c7f3c25270fbd79656d922801b1ad5b8909460cc0a05184b404140",
       "public": true
+    },
+    {
+      "id": "E20",
+      "kind": "public-download",
+      "name": "Tranco full list JZYLY (2026-12-01), public download",
+      "sha256": "b4aaad0ba07ebaf5da80ddeb536aa299bc3e38f3d2f3112484b8bc6017c3bbc5",
+      "public": true
+    },
+    {
+      "id": "E21",
+      "kind": "public-download",
+      "name": "Cisco Umbrella Top 1M list (2026-12-01), public download",
+      "sha256": "13fbe081cae9354007a13a01f49c86d084ab5c3a9aaf26b106a6993501eebf6a",
+      "public": true
+    },
+    {
+      "id": "E22",
+      "kind": "founder-screenshot",
+      "name": "Cloudflare Radar domain page for islam.museum \u2014 Ranking: Top 100K domains (last 7 days), read 2026-12-01",
+      "public": true
     }
   ],
   "rankings": [
@@ -235,6 +255,18 @@
       "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
     },
     {
+      "id": "tranco-2026-12-01",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 470128,
+      "exact": true,
+      "observed": "2026-12-01",
+      "evidence": "E20",
+      "status": "verified-file",
+      "note": "Exact row '470128,islam.museum' in the full list JZYLY of 4,282,346 domains (line 470128).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
       "id": "umbrella-2026-11-30",
       "provider": "Cisco Umbrella",
       "metric": "rank",
@@ -244,6 +276,18 @@
       "evidence": "E19",
       "status": "verified-file",
       "note": "Exact row '787553,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking).",
+      "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
+    },
+    {
+      "id": "umbrella-2026-12-01",
+      "provider": "Cisco Umbrella",
+      "metric": "rank",
+      "value": 633088,
+      "exact": true,
+      "observed": "2026-12-01",
+      "evidence": "E21",
+      "status": "verified-file",
+      "note": "Exact row '633088,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking).",
       "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
     },
     {
@@ -257,6 +301,19 @@
       "evidence": "E11",
       "status": "verified-file",
       "note": "Domain present in the unordered global top-200,000 list; exact rank unknown (row position in the CSV is alphabetical, not a rank).",
+      "url": "https://radar.cloudflare.com/domains/domain/islam.museum"
+    },
+    {
+      "id": "radar-top100k-2026-12-01",
+      "provider": "Cloudflare Radar",
+      "metric": "tier-inclusion",
+      "tier_max": 100000,
+      "value": null,
+      "exact": false,
+      "observed": "2026-12-01",
+      "evidence": "E22",
+      "status": "verified-repo-log",
+      "note": "Radar domain profile (Details \u2192 Ranking) read 2026-12-01 shows 'Top 100K domains' over the last 7 days; exact rank not published. Up from the top-200,000 tier recorded for 2026-11-16/23.",
       "url": "https://radar.cloudflare.com/domains/domain/islam.museum"
     },
     {
@@ -318,6 +375,11 @@
         {
           "date": "2026-11-30",
           "rank": 494099,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-12-01",
+          "rank": 470128,
           "status": "verified-file"
         }
       ],

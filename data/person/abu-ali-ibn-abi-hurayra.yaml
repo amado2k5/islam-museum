@@ -20,7 +20,7 @@ relations:
   - { type: lived_in, target: place/baghdad, note: "From text: taught in Baghdad", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/ahmad-ibn-umar-ibn-surayj, role: "درس على أبي العباس ابن سريج ⁦(PDF ص59)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/abu-ishaq-ibrahim-al-marwazi, role: "درس على أبي إسحاق ⁦(PDF ص59)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص59–61"

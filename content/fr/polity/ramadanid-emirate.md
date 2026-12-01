@@ -1,0 +1,18 @@
+---
+id: polity/ramadanid-emirate
+lang: fr
+source_lang: en
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-4-mt, source: "content/en/polity/ramadanid-emirate.md"}
+---
+## Aperçu
+Les Ramadanides (Ramadan Oghullari) étaient une famille turkmène qui gouverna une petite principauté d'Anatolie autour d'Adana, selon l'article « Ramadan Oghullari » de l'Encyclopaedia of Islam, 2e édition. L'article indique que leur histoire ancienne, comme celle de la plupart des petits begs anatoliens (muluk al-tawa'if), est enveloppée d'obscurité. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari}
+
+## Origine et territoire
+Selon la tradition, rapporte l'article, cette famille turkmène vint d'Asie centrale en Anatolie au temps d'Ertugrul et s'établit dans la région d'Adana, où elle fonda sa puissance. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Son territoire comprenait les districts d'Adana, de Sis, d'Ayas, une partie du territoire des Turkmènes warsak et Tarse. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} L'article date le premier prince connu, Mir Ahmad b. Ramadan, de 780-819/1379-1416, et indique que l'on ne sait rien de certain du véritable fondateur, Ramadan Beg. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari}
+
+## Les premiers princes
+Ibrahim Beg succéda à Mir Ahmad ; l'article donne son règne comme 819-830/1416-1427 et note que certains, comme Mehmed Nuzhet Bey, en font débuter le règne dès 810 et le terminer en 819. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Il aurait été déposé avant sa mort (831) par son frère Izz al-Din Hamza Beg, qui régna à partir de 830, et deux autres frères, Mehmed Beg et Ali, semblent avoir régné conjointement après lui. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Les années suivantes sont obscures ; l'article sait seulement que Dawud, fils d'Ibrahim, tomba en 885/1480 dans une bataille près de Diyarbakır et fut enterré à Alep. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari}
+
+## Le Xe siècle et la vassalité ottomane
+Les archives deviennent plus claires avec le fils de Dawud, Ghars al-Din Khalil, connu par des inscriptions datées de 898, 900, 906 et 913 ; il régna pendant 34 ans avec son frère Mahmud Beg et mourut au combat en 916/1510. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Son fils Piri Mehmed Pacha est décrit comme s'étant distingué en vassal des Ottomans, combattant les rebelles de Ic-eli en chaban 934/mai 1528 et participant à la guerre civile entre les princes Bayezid et Selim près de Konya en mai 1559. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Il mourut en 972/1568 dans sa capitale, Adana ; il maîtrisait également le persan et le turc et composa un dīwān. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Son fils Derwish Beg, qui avait été mutesarrif de Tarse du vivant de son père, devint gouverneur d'Adana après lui, mais mourut jeune en 986/1578. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Il fut remplacé par son frère aîné, Ibrahim Beg, qui avait été auparavant sandjak beyi d'Ayntab, et qui gouverna jusqu'à sa mort en 994/1586 ou 997/1589. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari} Son fils Mehmed et le fils de celui-ci, Pir Mansur, semblent avoir conservé un certain pouvoir jusqu'en 1017/1608-1609. {cite:encyclopaedia-of-islam-2 vol. 8 s.v. Ramadan Oghullari}
