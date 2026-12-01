@@ -1,0 +1,31 @@
+id: dec-20261201-345
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 3f2778e700ba
+lane: "assabile"
+class: "identity"
+modality: "repo"
+domain: "process"
+mode: "autonomous"
+question: "Is the Persian commander Bahman Jadhawayh, called Dhu al-Hajib, whom the lecturer describes in episode 21 of Wagdy Ghoneim's al-Futuhat al-Islamiyya, the same person as the existing record person/dhu-al-hajib-mardanshah, so that the work record may link his name to that record? No new record and no merge of two records is proposed; the only change is a link from the work prose to the existing person record."
+options:
+  - "one person: link the name to person/dhu-al-hajib-mardanshah"
+  - "not shown to be one person: leave the name unlinked"
+evidence:
+  - "Lecture ep21 00:01:30-00:03:00 (machine transcript): Bahman Jadhawayh was the Persian commander at the battle of the Bridge (23 Sha'ban 13); he was called Dhu al-Hajib because his eyebrows were very thick and he bound them up out of pride to lift them from his eyes; he was killed at al-Qadisiyya by al-Qa'qa' ibn Amr al-Tamimi."
+  - "person/dhu-al-hajib-mardanshah on main, summary.ar: 'قائد فارسي بعثته الفرس إلى العرب يوم الجسر ... سُمي ذا الحاجب لأنه كان يعضب حاجبيه ليرفعهما عن عينه كبراً ... وعند المسعودي هو بهمن بن جاذويه بارز القعقاع بن عمرو يوم أغواث ... فقتله' {cite:muruj-al-dhahab p. 610}; al-Baladhuri: Anushirwan named him Bahman"
+  - "Matching facts: same battle (the Bridge), same role (Persian commander), same epithet and same explanation of it (brows bound up out of pride), same name (Bahman / Bahman ibn Jadhawayh in al-Mas'udi), same death (killed by al-Qa'qa' ibn Amr, at al-Qadisiyya / its day of Aghwath). No conflicting fact found."
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.765,"top_precedent_id":"dec-20261108-157","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
