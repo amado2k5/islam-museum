@@ -2355,9 +2355,9 @@ books:
     physical: {pages: 151}
     ocr: {state: complete, failed_pages: 151, unzipped_location: ocr/al-azhar-magmaa/رسالة في علوم البلاغة نشأتها مؤلفاتها طريقة تدريسها.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-151]}
+    ingestion: {state: ingested, graph_ids: [work/risala-fi-ulum-al-balagha-bakr, source/risala-fi-ulum-al-balagha-azhar-2025, person/abd-al-aziz-bakr]}
+    completion: ingested
     unverified:
     - author
     - edition

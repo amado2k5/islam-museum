@@ -354,3 +354,4 @@ Lane file + CANARY updated. Branch agent/microsd-books-b3. Next queue: medicine/
 - exclusion (microsd-khatimat-al-bukhari-1): engine mismatch on the source-admission question — the engine answered with rule-feature-graph-api-search (site features), not on point; conservative course: edition and work page held at the lower tier
 2026-12-01 | microsd-mabhath-al-qadaya-1 | azhar-070 pp. 1-151 read in full | work, source, person new | book finished
 2026-12-01 | microsd-fi-rihab-al-sunna-1 | azhar-080 PDF pp. 1-153 read in full | work, source, person new | book finished
+2026-12-01 | microsd-ulum-al-balagha-1 | azhar-068 PDF pp. 1-151 read in full | work, source, person new | book finished

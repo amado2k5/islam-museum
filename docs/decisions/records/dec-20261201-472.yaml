@@ -1,0 +1,44 @@
+id: dec-20261201-472
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 7ee42d7612e3
+lane: "microsd-books"
+class: "faith-label"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Should a new person record be created for Abd al-Aziz Bakr, the author named on the title page of this treatise on Arabic rhetoric, when the editors say they found no biography of him in any source available to them except that he was in the teaching specialisation at the Faculty of Arabic Language in Cairo and finished the treatise in 1356 AH / 1937; and what faith or school value should it carry?"
+options:
+  - "create the record with faith unknown and no birth or death dates, citing the single source"
+  - "create the record with a faith or school value"
+  - "do not create a person record"
+evidence:
+  - "title page p. 1 (image): 'تأليف الأستاذ الشيخ عبد العزيز بكر'"
+  - "card p. 2 (image): 'بكر، عبد العزيز'"
+  - "p. 11 n. 1 (image): 'لم نقف للمؤلف على ترجمة في أي من المصادر المتاحة لنا، سوى أنه كان بتخصص التدريس بكلية اللغة العربية بالقاهرة، وأنه انتهى من هذه الرسالة سنة (1356هـ=1937م)'"
+  - "p. 21: the final examination of the teaching specialisation was the occasion of the study"
+  - "no statement of school or creed for the author himself; no second source"
+  - "precedents: person/muhammad-muhammad-abu-shuhba (dec-20261201-467)"
+status: decided
+step: rule
+decision: "a person's faith is recorded only on two independent sources attesting it for the person himself; office, headship, descent, movement membership, infobox-only values, teacher lineages and aggregator rows never count; where sources say only 'Shia' and context supports a branch, the founder's mapping gives shia-twelver documented with the mapping stated — otherwise unknown"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-faith-two-source): Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')."
+rule: "Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')"
+rule_id: "rule-faith-two-source"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-faith-two-source
+chain:
+  depth: 0
+  root_id: "rule:rule-faith-two-source"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "90b397badcd6b30d"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-faith-two-source"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
