@@ -2,11 +2,28 @@
 id: polity/khwarazmian-empire
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/polity/khwarazmian-empire.md" }
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-2-mt, source: "content/en/polity/khwarazmian-empire.md" }
 ---
-## Visión general
-El imperio corasmio, fundado en 1077 d. C. y extinguido en 1231 d. C. {cite:wikidata}
+## Resumen
+Jwarazmshah era el antiguo título de los gobernantes de Jwarezm, usado con regularidad en el período islámico temprano hasta las invasiones mongolas, y de forma esporádica después, según el artículo «Khwarazm-Shahs» de la Encyclopaedia of Islam, segunda edición. El artículo distingue cuatro dinastías con este título; la cuarta y más brillante, que comenzó en 490/1097 y terminó en 628/1231, hizo que Jwarezm fuera durante un tiempo el centro del imperio militar más poderoso del mundo islámico oriental, en las décadas entre el declive de los grandes selyúcidas y la aparición de los mongoles. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
 
-## No se trata aquí
-Las dos fechas proceden de Wikidata, que es una sola fuente. Los datos no contienen hasta ahora ni gobernantes ni acontecimientos.
+## Las tres primeras dinastías
+Al-Biruni menciona una primera línea, los afrigíes, que comenzó en 305 d. C. y duró hasta que los ma'múníes los derrocaron en 385/995; el artículo considera sospechosa su lista de veintidós gobernantes y duda de su fiabilidad respecto al Jwarezm preislámico. Los samaníes habían extendido su autoridad sobre Jwarezm a comienzos del siglo IV de la hégira (siglo X). {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Abu al-Abbas Ma'mun b. Muhammad, emir de Gurgandj, derrocó a los afrigíes de Kath en 385/995, mató al último shah y fundó una segunda línea de jwarazmshahs de corta duración, de 385 a 408/995 a 1017. La corte ma'múní de Gurgandj se convirtió en un centro de saber y en un polo de atracción para eruditos y literatos de todo el Oriente islámico; alrededor de Ma'mun II estaban el filósofo Ibn Sina, Abu Sahl al-Masihi, el matemático Abu Nasr al-Iraq y el médico Abu al-Jayr al-Hasan b. al-Jammar. En las ruinas de Kunya Urgench hay un alminar con una inscripción que dice que Ma'mun II ordenó construirlo en 401/1011. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## Gaznávidas y selyúcidas
+En 405/1014, Mahmud de Gazna exigió a Ma'mun II que colocara el nombre del sultán en la jutba; cuando Ma'mun fue asesinado en 407/1017, en una reacción nacional contra su sumisión, Mahmud invadió, derrotó a las fuerzas locales en Hazarasp y llevó muchos cautivos a Gazna. Desde 408/1017 Jwarezm formó parte del imperio gaznávida; Mahmud nombró a su comandante esclavo Abu Sa'id Altuntash gobernador con el título de Jwarezm-Shah, y Altuntash y sus dos hijos formaron la breve tercera dinastía, 408-432/1017-1041. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Altuntash murió en combate luchando junto a Mahmud contra el karajánida Alitigin en 423/1032; su hijo Harun, que había buscado una alianza con los turcomanos selyúcidas, fue asesinado por instigación de Mas'ud en 425/1034, y su hermano Isma'il Jandan fue expulsado en 432/1041 por el jefe oghuz Shah Malik. Después, Toghril y Chaghri expulsaron a Shah Malik en 433/1042, y Jwarezm quedó incorporado a los dominios selyúcidas. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## La cuarta dinastía
+El soldado esclavo selyúcida Ekinchi b. Qochqar fue nombrado con el título efectivo de Jwarezm-Shah en 490/1097 y murió ese mismo año; el gobernador de Jurasán concedió el cargo y el título a Qutb al-Din Muhammad, hijo de Anushtigin, a quien Malik Shah había nombrado gobernador titular al menos de Jwarezm. Su nombramiento inaugura la cuarta dinastía. Qutb al-Din Muhammad gobernó de 490/1097 a 521/1127 como vasallo fiel del sultán Sanyar; su hijo Ala al-Din Atsiz, de 521 a 551/1127 a 1156, fue el verdadero fundador del esplendor de la dinastía, pues buscó una autonomía jwarazmí efectiva mientras seguía nominalmente sometido a Sanyar hasta el final. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Il-Arslan, de 551 a 567/1156 a 1172, y sus sucesores gozaron de mayor libertad de acción tras la muerte de Sanyar y el derrumbe del poder selyúcida en el este; los karakitais reclamaron la soberanía sobre Jwarezm, pero intervinieron poco mientras el tributo se enviara con regularidad. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## Tekish, Muhammad y el final
+Los shahs alcanzaron nuevas cotas bajo Ala al-Din Tekish, de 567 a 596/1172 a 1200, que contuvo a los guríes en Jurasán y provocó el fin definitivo del gran sultanato selyúcida en el oeste de Persia, al derrotar en 590/1194 a Toghril b. Arslan, el último de la línea. En 595/1199 el califa al-Nasir invistió formalmente a Tekish con el sultanato de Irak (Persia occidental), Jurasán y Turquestán; pero cuando murió al año siguiente, la población de Yibal se levantó y masacró a las odiadas tropas jwarazmíes, cuyos ejércitos, que incluían numerosos turcomanos de la estepa, algunos todavía paganos, se habían ganado una reputación poco envidiable de crueldad y barbarie en Persia. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Su hijo Ala al-Din Muhammad, de 596 a 617/1200 a 1220, tomó parte de los territorios guríes tras la muerte del sultán gurí, mató a Uzman Jan de Samarcanda antes de 608/1212 y heredó la herencia karajánida en Transoxiana. Denunció a al-Nasir como incapaz de gobernar, proclamó un antcalifa alí de oposición, y comenzó a marchar sobre Bagdad; pero violentas tormentas de nieve detuvieron a sus fuerzas en Kurdistán y Luristán durante el invierno de 614/1217-1218. El avance de los mongoles coincidió con sus últimos años, y bajo su hijo Yalal al-Din Mingburnu, de 617 a 628/1220 a 1231, condujo a la caída y completa desintegración de este imperio extenso pero transitorio. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}

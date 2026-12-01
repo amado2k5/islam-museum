@@ -2,12 +2,15 @@
 id: person/al-bara-ibn-marur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-bara-ibn-marur.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-5-mt, source: "content/ar/person/al-bara-ibn-marur.md"}
 ---
 ## Özet
-Ebu Bişr el-Bara' ibn Ma'rur bin Sakhr el-Sulami el-Khazraci, Banu Selame'nin ustası ve [[event/pledges-of-aqaba|Akeba'nın İkinci Yemini'nde Ensar heyetinin]] başkanı. {cite:mubarakpuri-raheeq}
+Ebû Beşîr el-Berâ ibn Ma'rûr ibn Sahr es-Sulemî el-Hazrecî, Benî Selime'nin reisi ve [[event/pledges-of-aqaba|İkinci Akabe Biatı]]'nda Ensâr heyetinin şeyhi. {cite:mubarakpuri-raheeq}
 
-El-Bara', Peygamber ve amcası [[person/abbas-ibn-abd-al-muttalib|Abbas bin Abdül-Mutlib]] 'den önce Akeba gecesinde halkın sözcüsü ve hatibiydi. Peygamber'in elini tuttu ve şöyle dedi: "Evet, ve seni hakikatle peygamber olarak gönderen, seni yasak olanlardan koruyalım, o yüzden bize itaat et, ey Allah'ın Elçisi. Allah'a yemin ederim, biz savaş cemi'yiz ve çevre karılarıyız, bunu nesilden nesile miras aldık." Peygamber, onu kendi halkının lideri olarak seçti, Banu Selamı. {cite:mubarakpuri-raheeq}
+Akabe gecesinde Peygamber ile amcası [[person/abbas-ibn-abd-al-muttalib|Abbâs ibn Abdülmuttalib]]'in huzurunda, el-Berâ kavmin hatibi ve adlarına konuşan kişiydi. Peygamber'in elini tutup şöyle dedi: "Evet, seni hakla peygamber olarak gönderen Allah'a yemin olsun ki, bizi ezarımızı koruduğumuz şeyden koruyacağız. Ey Allah'ın Resûlü, bizden biat al; zira Allah'a yemin olsun ki biz savaş adamlarıyız ve kılıç ehliyiz; bunu büyükten büyüğe miras aldık." Peygamber onu kavmi Benî Selime'ye nakib olarak seçti. {cite:mubarakpuri-raheeq}
 
-El-Bara, Peygamber'in göçmen olarak gelişinden bir ay önce Sefer'de Medine'de öldü. Mezar ile Kabe'ye karşı durmasını ve servetinin üçte birini Allah'ın Elçisi'ne bağışlamasını emretti. Peygamber, önünde onun için dua etti ve mezarını emrettiği gibi karşıladı. {cite:mubarakpuri-raheeq}
+El-Berâ, Peygamber'in hicretle Medine'ye gelmesinden bir ay önce, Safer ayında Medine'de vefat etti. Kabrinin Kâbe'ye yönelmesini ve malının üçte birinin Allah'ın Resûlü'ne verilmesini vasiyet etmişti. Peygamber geldiğinde onun cenaze namazını kıldı ve vasiyet ettiği gibi kabrine yönelerek durdu. {cite:mubarakpuri-raheeq}
+
+## El-A'lâm'da Tercümesi
+Ziriklî, el-Berâ ibn Ma'rûr ibn Sahr el-Hazrecî el-Ensârî'yi tercüme eder; onu sahabi ve en akıllı, öne çıkan kişilerden biri olarak tanıtır; Akabe'de bulunduğunu ve Ensâr'ın on iki nakibinden biri olduğunu söyler. {cite:al-aalam vol. 2 p. 47} Akabe gecesinde yetmiş Ensâr Allah'ın Resûlü ile buluşup ona biat ettiğinde, konuşan ilk kişinin el-Berâ olduğunu ve nakiblerden hicretten bir ay önce vefat eden ilk kişinin de o olduğunu anlatır. {cite:al-aalam vol. 2 p. 47}

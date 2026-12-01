@@ -12,7 +12,7 @@ relations:
   - { type: died_in, target: place/adra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/adra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 external_ids: { wikidata: "Q1112943" }
-sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab]
+sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/al-aalam]
 provenance:
   layer: own-research
   source: "الطبري، تاريخ الرسل والملوك؛ المسعودي، مروج الذهب"

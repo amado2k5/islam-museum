@@ -2,10 +2,16 @@
 id: person/ibn-battal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-4-mt, source: "content/ar/person/ibn-battal.md"}
 ---
-
 ## خلاصہ
-الإمام الحافظ ابو الحسن علی بن خلف بن بطال مالکی، حدیث پر کتاب «الاعتصام» کے مصنف۔ {cite:kashf-zunun-furqan p. 469}
+امام حافظ ابو الحسن علی بن خلف بن بطال المالکی، حدیث میں کتاب «الاعتصام» کے مصنف۔ {cite:kashf-zunun-furqan p. 469}
 
-ان کی طرف کتاب [[work/al-itisam-ibn-battal|الاعتصام]] منسوب ہے۔ میوزیم کے ڈیٹا میں ان کی زندگی کی تاریخیں تصدیق شدہ نہیں ہیں، اس کے لیے ایک اور ماخذ درکار ہے۔ {cite:kashf-zunun-furqan p. 469}
+کتاب [[work/al-itisam-ibn-battal|الاعتصام]] ان کی طرف منسوب ہے۔ ان کی زندگی کی تاریخیں میوزیم کے ڈیٹا میں دستاویزی نہیں ہیں، اور انہیں ایک اضافی ماخذ کی ضرورت ہے۔ {cite:kashf-zunun-furqan p. 469}
+
+## الزرکلی کا اندراج
+الزرکلی علی بن خلف بن عبد الملک بن بطال، ابو الحسن کا ترجمہ کرتے ہیں، انہیں قرطبہ کا محدث کہتے ہیں اور ان کی وفات 449 ہجری ⁦(1057ء)⁩ قرار دیتے ہیں۔ {cite:al-aalam vol. 4 p. 285} وہ ان کی مخطوطہ «شرح البخاری» کا ذکر کرتے ہیں: اس کا پہلا، تیسرا اور چوتھا حصہ الأزہریہ لائبریری میں ہے، دوسرا حصہ، جو 776 ہجری میں نقل ہوا، فاس کی القرویین لائبریری میں ہے، پانچواں اور آخری حصہ چستر بیٹی میں ہے، اور اس کا ایک ٹکڑا استنبول میں ہے۔ {cite:al-aalam vol. 4 p. 285}
+
+## شذرات الذہب میں
+ابن العماد انہیں 449 ہجری کے واقعات میں «شرح البخاری» کے مؤلف کے طور پر ذکر کرتے ہیں، ابو الحسن علی بن خلف بن عبد الملک بن البطال القرطبی، اور کہتے ہیں کہ انہوں نے ابو المطرف القنازعی اور یونس بن عبد اللہ القاضی سے روایت کیا، اور وہ صفر میں فوت ہوئے۔ {cite:shadharat-dhahab vol. 5 p. 214}

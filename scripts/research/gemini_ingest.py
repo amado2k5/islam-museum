@@ -35,7 +35,23 @@ def load_csv(path):
     if m:
         text = m.group(1)
     lines = [l for l in text.splitlines() if l.strip() and not l.startswith("Rows answered")]
-    return list(csv.DictReader(lines))
+    rows = list(csv.reader(lines))
+    if not rows:
+        return []
+    head, out = rows[0], []
+    n = len(head)
+    for r in rows[1:]:
+        if len(r) == n + 1:
+            # Gemini sometimes gives the publisher and the article title as two fields: put them back in source_title
+            # when the url then sits one place to the right (seen in batch 20261201-claude-person-001)
+            ui = head.index("url") if "url" in head else -1
+            if ui >= 0 and r[ui + 1].startswith("http") and not r[ui].startswith("http"):
+                st = head.index("source_title")
+                r = r[:st] + [f"{r[st]}: {r[st + 1]}".strip(": ")] + r[st + 2:]
+        if len(r) < n:
+            r = r + [""] * (n - len(r))
+        out.append(dict(zip(head, r[:n])))
+    return out
 
 
 def main():

@@ -2,12 +2,28 @@
 id: polity/khwarazmian-empire
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/polity/khwarazmian-empire.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-2-mt, source: "content/ar/polity/khwarazmian-empire.md" }
 ---
-
 ## Ringkasan
-Kekaisaran Khwarazmian didirikan pada tahun 1077 M dan berakhir pada tahun 1231 M. {cite:wikidata}
+Khwarazmshah adalah gelar kuno bagi penguasa Khwarazm, yang digunakan secara teratur pada masa Islam awal hingga invasi Mongol dan secara sporadis sesudahnya, menurut artikel "Khwarazm-Shahs" dalam Encyclopaedia of Islam edisi kedua. Artikel itu membedakan empat dinasti yang memakai gelar ini; yang keempat dan paling gemilang, yang dimulai pada 490 H/1097 M dan berakhir pada 628 H/1231 M, untuk sementara waktu menjadikan Khwarazm pusat kekaisaran militer paling kuat di dunia Islam timur pada dekade-dekade antara kemunduran Seljuk Agung dan kemunculan Mongol. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
 
-## Apa yang tidak disebutkan di sini
-Kedua tanggal berasal dari Wikidata dan sumbernya sama; diperlukan sumber tambahan. Sejauh ini belum ada juri atau peristiwa dalam data.
+## Tiga dinasti pertama
+Al-Biruni menyebut sebuah dinasti pertama, Afrighid, yang dimulai pada tahun 305 M dan bertahan hingga Ma'mun digulingkan pada 385 H/995 M. Artikel itu meragukan daftarnya yang berisi dua puluh dua penguasa, serta keandalannya mengenai Khwarazm sebelum Islam. Samaniyah telah memperluas kekuasaan mereka atas Khwarazm pada awal abad keempat Hijriah/kesepuluh Masehi. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Abu al-Abbas Ma'mun b. Muhammad, amir Gurgandj, menggulingkan Afrighid di Kath pada 385 H/995 M dan membunuh syah terakhir mereka, lalu mendirikan dinasti kedua Khwarazmshah yang berumur pendek, 385-408 H/995-1017 M. Istana Ma'mun di Gurgandj menjadi pusat ilmu pengetahuan dan tempat berkumpulnya para ulama serta sastrawan dari seluruh dunia Islam timur; di sekitar Ma'mun II terdapat filsuf Ibnu Sina, Abu Sahl al-Masihi, matematikawan Abu Nasr al-Iraq, dan dokter Abu al-Khayr al-Hasan b. al-Khammar. Di reruntuhan Kunya Urgench terdapat sebuah menara dengan prasasti yang menyebutkan bahwa Ma'mun II memerintahkan pembangunannya pada 401 H/1011 M. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## Ghaznawi dan Seljuk
+Pada 405 H/1014 M Mahmud dari Ghazna menuntut agar Ma'mun II mencantumkan namanya sebagai sultan dalam khutbah. Ketika Ma'mun dibunuh pada 407 H/1017 M dalam reaksi nasional terhadap sikap tunduknya, Mahmud menyerbu, mengalahkan pasukan setempat di Hazarasp, dan membawa banyak tawanan ke Ghazna. Sejak 408 H/1017 M Khwarazm menjadi bagian dari kekaisaran Ghaznawi; Mahmud mengangkat komandan budaknya, Abu Sa'id Altuntash, sebagai gubernur dengan gelar Khwarazmshah. Altuntash dan kedua putranya membentuk dinasti ketiga yang singkat, 408-432 H/1017-1041 M. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Altuntash tewas dalam pertempuran ketika berperang bersama Mahmud melawan Qarakhanid pada 423 H/1032 M. Putranya Harun, yang telah mencari aliansi dengan kaum Turkmen Seljuk, dibunuh atas hasutan Mas'ud pada 425 H/1034 M; saudaranya Isma'il Khandan diusir pada 432 H/1041 M oleh pemimpin Oghuz, Shah Malik. Kemudian Toghril dan Chaghri mengusir Shah Malik pada 433 H/1042 M, dan Khwarazm bergabung dengan wilayah Seljuk. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## Dinasti keempat
+Budak prajurit Seljuk Ekinchi b. Qochqar diangkat dengan gelar Khwarazmshah yang sebenarnya pada 490 H/1097 M dan terbunuh pada tahun yang sama. Gubernur Khurasan memberikan jabatan dan gelar itu kepada Qutb al-Din Muhammad, putra Anushtigin, yang oleh Malik Shah diangkat sebagai gubernur bergelar setidaknya atas Khwarazm. Pengangkatannya memulai dinasti keempat. Qutb al-Din Muhammad memerintah dari 490 H/1097 M hingga 521 H/1127 M sebagai bawahan yang setia kepada Sultan Sanjar; putranya Ala al-Din Atsiz, 521-551 H/1127-1156 M, adalah pendiri sebenarnya kejayaan dinasti ini, yang berusaha mencapai otonomi Khwarazm secara nyata sementara secara nominal tetap tunduk kepada Sanjar hingga akhir. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Il-Arslan, 551-567 H/1156-1172 M, dan para penerusnya memiliki kebebasan bertindak yang lebih besar setelah wafatnya Sanjar dan runtuhnya kekuasaan Seljuk di timur; Kara Khitay mengklaim kedaulatan atas Khwarazm tetapi jarang campur tangan selama upeti dikirim secara teratur. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## Tekish, Muhammad dan akhir
+Para syah mencapai puncak kekuatan mereka di bawah Ala al-Din Tekish, 567-596 H/1172-1200 M, yang membendung Ghuriyah di Khurasan dan mengakhiri secara final sultanat Seljuk Agung di Persia barat, dengan mengalahkan Toghril b. Arslan, penguasa terakhir dinasti itu, pada 590 H/1194 M. Pada 595 H/1199 M khalifah al-Nasir secara resmi menganugerahkan kepada Tekish sultanat Irak (Persia barat), Khurasan dan Turkistan, tetapi ketika ia wafat tahun berikutnya penduduk Jibal bangkit dan membantai pasukan Khwarazm yang dibenci; pasukan itu, termasuk banyak Turkmen stepa, sebagian masih menganut paganisme, telah memperoleh reputasi buruk atas kekejaman dan kebiadaban di Persia. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Putranya, Ala al-Din Muhammad, 596-617 H/1200-1220 M, mengambil sebagian wilayah Ghuriyah setelah kematian sultan Ghuri, membunuh Utsman Khan di Samarkand pada 608 H/1212 M, dan mewarisi warisan Qarakhanid di Transoxania. Ia menolak al-Nasir sebagai tidak layak memerintah, mengangkat seorang Alawi sebagai khalifah tandingan, dan mulai berbaris ke Baghdad; tetapi badai salju yang dahsyat menghentikan pasukannya di Kurdistan dan Luristan pada musim dingin 614 H/1217-1218 M. Kedatangan Mongol bersamaan dengan tahun-tahun terakhirnya, dan di bawah putranya Jalal al-Din Mingburnu, 617-628 H/1220-1231 M, hal itu berujung pada runtuhnya dan kehancuran total kekaisaran yang luas namun sementara ini. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}

@@ -11,3 +11,6 @@ Written by Claude only. Lane document: [`../agents/lanes/prose-gaps.md`](../agen
 - claude-person-1: 21 person records enriched (ar, en); 4 sent to Gemini
 - claude-misc-1: 14 polity records enriched (ar, en) from EI2; 0 to Gemini
 - claude-person-3: 17 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad, Ibn al-Athir, al-Khatib, Ibn Hajar and the Zaydi Sirat al-Hadi; 8 records sent to Gemini; 9 TDV-only rows skipped
+- claude-person-4: 11 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad and Ibn Khallikan; 3 records sent to Gemini
+- claude-misc-2: 10 records enriched (ar, en) from EI2 (6 polity, 4 group); 0 to Gemini
+- claude-person-5: 21 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad and Ibn Khallikan; 2 located entries skipped (already covered or mislocated)

@@ -43,7 +43,7 @@ You are a careful research assistant for islam.museum, an open, free, all-digita
 OUTPUT (follow exactly)
 1. One CSV, in a single code block, with this header and nothing else before it:
    {out_header}
-2. One row per fact. Many rows per id are expected: give every fact a source can support for the "need" list.
+2. One row per fact, with EXACTLY 13 fields, in the header's order: never split one field into two (the publisher and the article title go together in source_title, as "Publisher: Title"). Many rows per id are expected: aim for 8 to 15 facts per id wherever the sources allow, covering every item of the "need" list a source supports; three or four facts per id is too few for a museum page.
    - fact_en: the fact in your own words, at most 60 words.
    - source_author, source_title, edition_or_year, volume, page_or_entry: the source you read. For a dictionary or encyclopedia give the entry headword in page_or_entry if you have no page.
    - url: the page you opened, if online. accessed: today's date.

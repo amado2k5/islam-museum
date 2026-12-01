@@ -13,12 +13,12 @@ wings: [people]
 periods: [period/abbasid-early]
 died: { edtf: "818", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari" }
 relations:
-  - { type: lived_in, target: place/armenia, confidence: low, note: "Associated with أرمينية per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
-  - { type: participated_in, target: event/khuzayma-land-survey, role: "سّان المساحة", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: lived_in, target: place/armenia, confidence: low, note: "Associated with أرمينية per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407, source/al-aalam, source/shadharat-dhahab] }
+  - { type: participated_in, target: event/khuzayma-land-survey, role: "سّان المساحة", sources: [source/futuh-buldan-maarif-1407, source/al-aalam, source/shadharat-dhahab] }
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 296"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-18
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

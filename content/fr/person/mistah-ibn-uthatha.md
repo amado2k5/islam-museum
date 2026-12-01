@@ -2,12 +2,18 @@
 id: person/mistah-ibn-uthatha
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mistah-ibn-uthatha.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-5-mt, source: "content/en/person/mistah-ibn-uthatha.md"}
 ---
-## Résumé
-Mistah ibn Uthatha ibn Abbad ibn al-Muttalib ibn Abd Manaf al-Qurashi al-Muttalibi — son nom était Awf et Mistah son surnom ; un compagnon Badri des premiers précurseurs et des émigrés. {cite:mubarakpuri-raheeq}
+## Présentation
+Mistah ibn Uthatha ibn Abbad ibn al-Muttalib ibn Abd Manaf al-Qurashi al-Muttalibi, dont le nom était Awf et Mistah son surnom ; un Compagnon de Badr, parmi les premiers devanciers et les émigrés. {cite:mubarakpuri-raheeq}
 
-Mistah était pauvre et parent d'Abu Bakr al-Siddiq — sa mère était fille de la tante maternelle d'Abu Bakr — donc Abu Bakr dépensait pour lui pour sa pauvreté, sa hijra et sa parenté. Lorsque l'affaire de l'Ifk survint, son pied glissa et il s'y jeta avec ceux qui se jetèrent, et on le fouette avec le hadd. {cite:sahih-al-bukhari}
+Mistah était pauvre et parent d'Abu Bakr al-Siddiq — sa mère était la fille de la tante maternelle d'Abu Bakr — si bien qu'Abu Bakr subvenait à ses besoins en raison de sa pauvreté, de son émigration et de sa parenté. Lorsque survint l'affaire de l'Ifk, son pied glissa et il s'engagea dans cette affaire avec ceux qui s'y engagèrent ; il reçut la peine légale (hadd). {cite:sahih-al-bukhari}
 
-Abu Bakr jura de ne plus jamais dépenser pour lui, ce qui lui fit reprocher et pardonner sa parole à la sourate al-Nur — « que ceux qui sont abondants parmi vous ne jurent pas de donner aux proches, aux pauvres et aux émigrants sur le chemin de Dieu ; qu'ils pardonnent et négligent — ne souhaitez-vous pas que Dieu vous pardonne ? » Abu Bakr dit : « Oui, par Dieu, nous souhaitons que Tu nous pardonnes », et lui rétablit son allocation et la doubla. Mistah assista aux batailles et mourut à Médine l'an 34 de l'hijra. {cite:sahih-al-bukhari}
+Abu Bakr jura alors de ne plus rien lui donner ; Dieu fit descendre, en reproche et en pardon à son égard, [[passage/quran-24-22|le verset 22 de la sourate al-Nur]], qui exhorte les gens de grâce et d'aisance à pardonner, à passer outre et à ne pas cesser de donner à leurs proches. Abu Bakr dit : « Oui, par Dieu, nous voulons que Tu nous pardonnes », et il lui rétablit son allocation en la doublant. Mistah prit part aux combats et mourut à Médine en l'an 34 de l'hégire. {cite:sahih-al-bukhari}
+
+## L'entrée d'al-Zirikli
+L'entrée d'al-Zirikli sur Mistah ibn Uthatha ibn Abbad ibn al-Muttalib ibn Abd Manaf, de Quraysh, Abu Abbad, le présente comme un Compagnon, l'un des nobles courageux, et situe sa vie de 22 ans avant l'hégire à 34 AH (601 à 654 apr. J.-C.). {cite:al-aalam vol. 7 p. 215} Il dit que son nom était Awf, qu'il reçut le surnom de Mistah et que ce surnom prévalut ; que sa mère était la fille de la tante maternelle d'Abu Bakr ; et qu'Abu Bakr le soutenait en raison de cette parenté. {cite:al-aalam vol. 7 p. 215}
+
+## La calomnie et l'allocation
+Al-Zirikli rapporte que le Prophète fit infliger le hadd à Mistah avec ceux qui participèrent aux propos calomnieux à propos d'Aisha, qu'Abu Bakr jura de ne plus rien lui donner, et qu'un verset fut révélé ([[passage/quran-24-22|sourate al-Nur, verset 22]]), après quoi Abu Bakr reprit son soutien. {cite:al-aalam vol. 7 p. 215} Il ajoute que le Prophète lui accorda cinquante wasq de produits à Khaybar, et que Mistah fut présent avec lui à Badr, à Uhud et à toutes les expéditions. {cite:al-aalam vol. 7 p. 215}

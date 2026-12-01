@@ -21,7 +21,7 @@ relations:
   - { type: lived_in, target: place/medina, sources: [source/kamil-ibn-al-athir] }
   - {type: authored, target: work/hamasa-qays-ibn-al-khatim-taanatu-ibn-abd-al-qays, sources: [source/hamasa-abu-tammam-ed-1916], note: 'Stated in the summary of work/hamasa-qays-ibn-al-khatim-taanatu-ibn-abd-al-qays: "Qays ibn al-Khatim said"'}
 external_ids: { wikidata: Q12233989 }
-sources: [source/kamil-ibn-al-athir, source/wikidata-qays-ibn-al-khatim]
+sources: [source/kamil-ibn-al-athir, source/wikidata-qays-ibn-al-khatim, source/al-aalam]
 provenance:
   layer: own-research
   source: "الكامل في التاريخ لابن الأثير — الحرب بين بني عمرو بن عوف، ص492"
