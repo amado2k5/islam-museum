@@ -29,5 +29,6 @@ provenance:
   model: claude-opus-5-5
   run: "lib-kashf-batch-6; ocr-harvest-2026-11-04"
 external_ids: { wikidata: "Q12182337" }
-sources: [source/kashf-zunun-furqan, source/ilam-muwaqqiin-ibn-jawzi-v6]
+openiti_uri: "0751IbnQayyimJawziyya.AclamMuwaqqicin"
+sources: [source/kashf-zunun-furqan, source/ilam-muwaqqiin-ibn-jawzi-v6, source/openiti-corpus]
 status: { review: published, completeness: 3, generated_by: "Claude Code (OCR-harvest worker C)" }
