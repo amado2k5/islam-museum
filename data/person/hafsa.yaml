@@ -4,8 +4,8 @@ label: { en: Hafsa bint Umar, ar: حفصة بنت عمر , ur: "حفصہ بنت 
 names:
   - { kind: full, lang: ar, value: حفصة بنت عمر بن الخطاب }
 gender: female
-born: { edtf: "0605~", calendar: julian, precision: year, status: tradition, note: "Approximate; tradition places her birth before the mission began.", sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0665", hijri: "0045", calendar: julian, precision: year, status: tradition, note: "Traditionally Sha'ban 45 AH (about October–November 665 CE). يذكر الكتاب أنها توفيت في شعبان سنة 45هـ ونزل في قبرها عبد الله وعاصم ولدا عمر ⁦(نساء حول الرسول ص83)⁩.", sources: [source/ibn-sad-tabaqat-bewley, source/nisa-hawl-alrasul] }
+born: { edtf: "0605~", calendar: julian, precision: year, status: tradition, note: "Approximate; tradition places her birth before the mission began. The TDV İslâm Ansiklopedisi article 'HAFSA' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/hafsa, read 1 December 2026) gives her birth in Mecca in 605.", sources: [source/tdv-hafsa, source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0665", hijri: "0045", calendar: julian, precision: year, status: tradition, note: "Traditionally Sha'ban 45 AH (about October–November 665 CE). يذكر الكتاب أنها توفيت في شعبان سنة 45هـ ونزل في قبرها عبد الله وعاصم ولدا عمر ⁦(نساء حول الرسول ص83)⁩. The TDV İslâm Ansiklopedisi article 'HAFSA' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/hafsa, read 1 December 2026) heads the entry with 45/665 marked uncertain (\"[?]\"); it reports her death in Sha'ban 45 (October 665) in Medina. The article is not cited for the death date, which stays as it is.", sources: [source/ibn-sad-tabaqat-bewley, source/nisa-hawl-alrasul] }
 roles: [companion, scholar]
 traditions: [sunni]
 summary:
@@ -28,7 +28,7 @@ faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md)." }
 relations:
   - { type: buried_in, target: place/al-baqi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: born_in, target: place/mecca }
+  - { type: born_in, target: place/mecca, sources: [source/tdv-hafsa] }
   - { type: died_in, target: place/medina }
   - { type: child_of, target: person/umar-ibn-al-khattab }
   - { type: child_of, target: person/zaynab-bint-mazun, note: "أمها زينب بنت مظعون أخت عثمان بن مظعون ⁦(نساء حول الرسول ص74)⁩.", sources: [source/nisa-hawl-alrasul] }
@@ -40,7 +40,7 @@ relations:
 external_ids:
   wikidata: Q263791
   viaf: "176968919"
-sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume, source/mubarakpuri-raheeq, source/nisa-hawl-alrasul, source/sahih-al-bukhari, source/assabile-tareq-al-suwaidan, source/encyclopaedia-of-islam-2, source/wikidata]
+sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume, source/mubarakpuri-raheeq, source/nisa-hawl-alrasul, source/sahih-al-bukhari, source/assabile-tareq-al-suwaidan, source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-hafsa]
 importance: 1
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11; Nisa' Hawl al-Rasul pp. 74-83 added by Devin (SWE-2 High), lib-nisa-hawl-rasul" }
 
