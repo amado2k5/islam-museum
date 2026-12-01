@@ -21,14 +21,14 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
-born: { edtf: "1577", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Nur Djahan); Encyclopaedia Iranica Confirmed on 13 November 2026 against Wikidata Q541530 (P569, a statement with a reference), item revision 2565556802.", sources: [source/wikidata] }
-died: { edtf: "1645", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Nur Djahan); Encyclopaedia Iranica Agrees with Wikidata Q541530 (P570, a statement without a reference), item revision 2565556802, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1577", hijri: "0985", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Nur Djahan); Encyclopaedia Iranica Confirmed on 13 November 2026 against Wikidata Q541530 (P569, a statement with a reference), item revision 2565556802. The TDV İslâm Ansiklopedisi article 'NURCİHAN' by Iqtidar Husain Siddiqui (https://islamansiklopedisi.org.tr/nurcihan, read 1 December 2026) gives 985 (1577), at Kandahar.", sources: [source/tdv-nurcihan, source/wikidata] }
+died: { edtf: "1645", hijri: "1055", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Nur Djahan); Encyclopaedia Iranica Agrees with Wikidata Q541530 (P570, a statement without a reference), item revision 2565556802, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'NURCİHAN' by Iqtidar Husain Siddiqui (https://islamansiklopedisi.org.tr/nurcihan, read 1 December 2026) prints 1055 (1645) in its heading; it says she lived under watch after Shah Jahan came to the throne and at her death was buried in the tomb she had built for herself near Jahangir's tomb.", sources: [source/tdv-nurcihan, source/wikidata] }
 relations:
   - { type: child_of, target: person/mirza-ghiyas-beg }
-  - { type: born_in, target: place/kandahar, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q45604)" }
+  - { type: born_in, target: place/kandahar, sources: [source/wikidata, source/tdv-nurcihan], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q45604)" }
   - { type: died_in, target: place/lahore, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q11739)" }
-  - { type: buried_in, target: place/tomb-of-nur-jahan, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q17026183)" }
-sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-hasan-ibrahim, source/wikidata]
+  - { type: buried_in, target: place/tomb-of-nur-jahan, sources: [source/wikidata, source/tdv-nurcihan], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q17026183)" }
+sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-nurcihan]
 external_ids:
   wikidata: Q541530
   viaf: "10649806"
