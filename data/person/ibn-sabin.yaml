@@ -3,6 +3,7 @@ class: person
 label: { ar: "ابن سبعين" }
 names:
   - { value: "عبد الحق بن إبراهيم بن محمد بن نصر", kind: full }
+born: { edtf: "1217", calendar: gregorian, precision: year, note: "From Wikidata Q2719051 (P569, a statement with a reference: P248=Q101207543, P248=Q96071920, P854=http://www.pdcnet.org/collection/show?id=islamicphil_2012_0008_0094_0109&file_type=pdf), item revision 2571537350, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1271~", hijri: "0669", calendar: julian, precision: year, status: tradition, derived: true, note: "وفاته بمكة سنة تسع وستين وستمائة {cite:shadharat-dhahab p. 574}." }
 gender: male
 summary:

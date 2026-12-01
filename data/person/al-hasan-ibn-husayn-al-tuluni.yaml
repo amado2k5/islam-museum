@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
-sources: [source/al-aalam]
+born: { edtf: "1432", hijri: "0836", calendar: gregorian, precision: year, note: "From Wikidata Q113723321 (P569, a statement with a reference: P248=Q113504685, P854=https://islamansiklopedisi.org.tr/hasan-et-tuluni, P248=Q36578, P248=Q108895273), item revision 2556643794, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q113723321
 provenance:

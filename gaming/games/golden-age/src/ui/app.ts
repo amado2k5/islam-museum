@@ -40,7 +40,7 @@ const LANG_NAMES: Record<Lang, string> = { ar: "العربية", en: "English", 
 const NUM_LOCALE: Record<Lang, string> = { ar: "ar-EG-u-nu-latn", en: "en-GB", ur: "ur-PK-u-nu-latn", fr: "fr-FR", es: "es-ES", tr: "tr-TR", id: "id-ID" };
 const RTL: Lang[] = ["ar", "ur"];
 const PREFS_KEY = "im.golden-age.prefs.v1";
-const TOOLS: Tool[] = ["inspect", "canal", ...BUILDING_TYPES, "demolish"];
+const TOOLS: Tool[] = ["inspect", "canal", ...BUILDING_TYPES, "upgrade", "demolish"];
 /** Linear colours of the planning overlay. */
 const TINTS: Record<Tint, [number, number, number]> = { water: [0.08, 0.6, 0.72], "new-water": [0.3, 1, 0.9], reach: [1, 0.74, 0.22], "served-house": [0.25, 1, 0.45], "unserved-house": [1, 0.3, 0.2] };
 
@@ -107,6 +107,7 @@ async function main(): Promise<void> {
   const line = (l: Line): string => {
     const vars: Vars = { ...(l.vars ?? {}) };
     if (typeof vars.research === "string") vars.research = t(`research_${vars.research}`);
+    if (typeof vars.upgrade === "string") vars.upgrade = t(`upgrade_${vars.upgrade}`);
     return t(l.id, vars);
   };
   const toolName = (tool: Tool): string => (isBuilding(tool) ? t(`building_${tool}`) : t(`tool_${tool}`));
@@ -152,6 +153,8 @@ async function main(): Promise<void> {
   const viewctl = el("div", { class: "viewctl", id: "viewctl" });
   const plan = el("section", { class: "plan", id: "plan", hidden: true, ariaLabel: t("plan_title") });
   const helpDialog = el("dialog", { class: "sheet", id: "help" });
+  /** A sheet opened takes the keyboard to its first control, so the first Tab stays inside it (release check, 1 December 2026). */
+  const focusFirst = (d: HTMLDialogElement) => ((d.querySelector("button.primary:not([disabled])") ?? d.querySelector("button:not([disabled]), a[href], select, input, [tabindex='0']")) as HTMLElement | null)?.focus({ preventScroll: true });
   const outcomeDialog = el("dialog", { class: "sheet", id: "outcome" });
   const briefDialog = el("dialog", { class: "sheet", id: "brief" });
   hud.append(bar, side, tools, actions, viewctl, plan, helpDialog, outcomeDialog, briefDialog);
@@ -282,6 +285,7 @@ async function main(): Promise<void> {
     else if (cmd.type === "demolish") toast(t("toast_cleared", { name: whatIs(before.plots[cmd.plot] ?? null) }));
     else if (cmd.type === "canal") toast(t("toast_canal", { n: servedCount(state) }), "good");
     else if (cmd.type === "endow") toast(t("toast_endowed", { name: whatIs(state.plots[cmd.plot] ?? null) }), "good");
+    else if (cmd.type === "upgrade") toast(t("toast_upgraded", { name: t(`upgrade_${state.plots[cmd.plot]}`) }), "good");
     else if (cmd.type === "end-season") seasonNews(before);
     renderAll();
     if (before.outcome === "playing" && state.outcome !== "playing") showOutcome();
@@ -379,6 +383,7 @@ async function main(): Promise<void> {
     ];
     briefDialog.replaceChildren(...parts.filter((n): n is HTMLElement => n !== null));
     if (!briefDialog.open) briefDialog.showModal();
+    focusFirst(briefDialog);
     document.getElementById("brief-begin")?.focus();
   }
   function setTool(next: Tool): void {
@@ -560,7 +565,7 @@ async function main(): Promise<void> {
       const needs = isBuilding(tl) ? BUILDINGS[tl].needs : undefined;
       const locked = Boolean(needs && !state.researched.includes(needs));
       const poor = cost !== null && state.treasury < cost;
-      const key = tl === "inspect" ? "I" : tl === "canal" ? "C" : tl === "demolish" ? "X" : tl === "endow" ? "T" : i - 2 < 10 ? String((i - 1) % 10) : "";
+      const key = tl === "inspect" ? "I" : tl === "canal" ? "C" : tl === "demolish" ? "X" : tl === "endow" ? "T" : tl === "upgrade" ? "G" : i - 2 < 10 ? String((i - 1) % 10) : "";
       const title = locked && needs ? t("locked", { research: t(`research_${needs}`) }) : `${toolName(tl)}${cost !== null ? ` · ${t("cost", { cost })}` : ""}`;
       return el("button", { type: "button", id: `tool-${tl}`, class: `tool${locked ? " locked" : ""}${poor ? " poor" : ""}`, ariaPressed: String(tool === tl), ariaDisabled: String(locked), title, onclick: () => setTool(tl) }, icon(tl), el("span", { class: "name", textContent: toolName(tl) }), cost !== null ? ltr(String(cost), "cost") : el("span", { class: "cost" }), el("kbd", { textContent: key, ariaHidden: "true" } as Props<"kbd">));
     });
@@ -732,6 +737,7 @@ async function main(): Promise<void> {
     };
     draw();
     helpDialog.showModal();
+    focusFirst(helpDialog);
     document.getElementById("help-close")?.focus();
   }
   /** Reloads with changed query parameters (language, graphics). The game is saved, so it comes back as it was. */
@@ -770,6 +776,7 @@ async function main(): Promise<void> {
       } })),
     );
     if (!outcomeDialog.open) outcomeDialog.showModal();
+    focusFirst(outcomeDialog);
     say(`${t(`outcome_${state.outcome}`)}. ${t(`outcome_${state.outcome}_text`)}`);
     tab = "ledger";
     renderSide();
@@ -799,7 +806,7 @@ async function main(): Promise<void> {
     const info = plotInfo(state, at);
     if (!isBuilding(tool)) {
       const refused = tool !== "inspect" && a.preview && !a.preview.ok ? el("p", { class: "bad", textContent: t(`reason_${a.preview.reason}`) }) : null;
-      const price = tool === "endow" && info.type && a.preview?.ok ? ` · ${t("cost", { cost: endowCost(info.type) })}` : "";
+      const price = (tool === "endow" || tool === "upgrade") && info.type && a.preview?.ok ? ` · ${t("cost", { cost: a.preview.cost })}` : "";
       showTip(pointer[0], pointer[1], `${plotName(at)} · ${whatIs(info.type)}${price}`, [el("ul", { class: "lines" }, ...info.lines.map(lineNode)), refused]);
       return;
     }
@@ -854,6 +861,7 @@ async function main(): Promise<void> {
     else if (k === "c") setTool("canal");
     else if (k === "x") setTool("demolish");
     else if (k === "t" && state.mayEndow) setTool("endow");
+    else if (k === "g") setTool("upgrade");
     else if (k === "u") undo();
     else if (k === "m") togglePlan();
     else if (k === "o") stage?.overview();

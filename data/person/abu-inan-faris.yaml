@@ -17,6 +17,7 @@ summary:
 gender: male
 roles: [sultan]
 traditions: [sunni]
+born: { edtf: "1329", calendar: julian, precision: year, note: "From Wikidata Q336990 (P569, a statement with a reference: P248=Q46002746, P248=Q106060198, P248=Q3294867, P248=Q36578), item revision 2474729437, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1358", hijri: "0759", calendar: julian, precision: year, status: tradition, derived: true, note: "قتله وزيره سنة 759هـ على مشهور التواريخ؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 relations:
 - type: traveled_to
@@ -38,6 +39,7 @@ external_ids: { wikidata: "Q336990" }
 sources:
 - source/tarikh-ibn-khaldun-ibar
 - source/encyclopaedia-of-islam-2
+- source/wikidata
 provenance:
   layer: own-research
   source: ابن خلدون، العبر — أخبار واقعة القيروان وخلع أبي عنان أباه، ص1762 ⁦(المجلد السادس، طبعة هيليوبوليس)⁩

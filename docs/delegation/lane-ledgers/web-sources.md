@@ -294,3 +294,307 @@ EXCLUSION (proposal for the founder): khalid-ibn-said-ibn-al-as, mahmud-khattab-
 2026-11-15 | c3-viaf-4 | held, not linked: al-nuwayri (Wikidata P214 2593041 heading 1278-1322/32 vs Wikidata 1279-1333; P214 79124695 returned no record); al-baghdadi-abd-al-qahir-ibn-tahir (27356820, name only, no dates in cluster); al-jahiz (11070, heading birth 776 vs card 767); hasan-ibn-ali (125394708, heading 0624-0670 vs card 0625-0670); ibn-atiyah-al-andalusi (81960837, heading 1088-1147/48 vs Wikidata death 1146; card dates not checked).
 2026-11-15 | c3-viaf-4 | no VIAF id on the Wikidata item: abdullah-ibn-unays, aban-ibn-said-ibn-al-as, hatib-ibn-abi-baltaa, malik-al-ashtar, mustafa-hosny. No Wikidata id on the card and no VIAF search run: abu-ishaq-al-shirazi, ali-ibn-muhammad-ibn-ubaydallah-al-abbasi, amr-ibn-al-ahtam, farwa-ibn-musayk, ibn-al-abbar, ibn-qadi-shuhba, ibn-sayyid-al-nas, muhammad-ibn-sulayman-al-kufi.
 EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-tahir, al-jahiz, hasan-ibn-ali, ibn-atiyah-al-andalusi - VIAF cluster read but dates disagree with the card, or the cluster carries no dates; left unlinked for the founder or a later check
+2026-11-30 | web-openiti-1 | abd-al-haqq-dihlawi -> 1052CabdHaqqDihlawi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/lamaat-al-tanqih-sharh-mishkat 1052CabdHaqqDihlawi.LumcatTanqih
+2026-11-30 | web-openiti-1 | abdullah-ibn-ahmad-ibn-hanbal -> 0290IbnAhmadIbnHanbal (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-sunnah-ibn-hanbal 0290IbnAhmadIbnHanbal.Sunna
+2026-11-30 | web-openiti-1 | abu-ishaq-al-shatibi -> 0790IbnMusaGharnatiShatibi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-muwafaqat 0790IbnMusaGharnatiShatibi.Muwafaqat
+2026-11-30 | web-openiti-1 | abu-ishaq-al-shirazi -> 0476AbuIshaqShirazi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-luma-fi-usul-al-fiqh 0476AbuIshaqShirazi.LumacFiUsulFiqh; work/al-muhadhdhab-fiqh-shafii 0476AbuIshaqShirazi.MuhadhdhabFiFiqh; work/tabaqat-fuqaha 0476AbuIshaqShirazi.TabaqatFuqaha; work/al-tanbih-fi-al-fiqh-al-shafii 0476AbuIshaqShirazi.TanbihFiFiqhShafici
+2026-11-30 | web-openiti-1 | abu-nuaym-al-asbahani-ahmad -> 0430AbuNucaymIsbahani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/marifat-al-sahaba-abi-nuaym 0430AbuNucaymIsbahani.MacrifatSahaba
+2026-11-30 | web-openiti-1 | abu-sulayman-al-khattabi -> 0388AbuSulaymanKhattabi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/maalim-al-sunan 0388AbuSulaymanKhattabi.MacalimSunan
+2026-11-30 | web-openiti-1 | abu-ubayd-al-qasim-ibn-sallam -> 0224QasimIbnSallam (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-amthal-al-saira 0224QasimIbnSallam.Amthal
+2026-11-30 | web-openiti-1 | abu-yala-al-farra -> 0458AbuYaclaIbnFarra (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-ahkam-al-sultaniyya-abu-yala 0458AbuYaclaIbnFarra.AhkamSultaniyya
+2026-11-30 | web-openiti-1 | ahmad-al-hashimi -> 1362AhmadHashimi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/jawahir-al-balagha 1362AhmadHashimi.JawahirBalagha; work/mizan-al-dhahab 1362AhmadHashimi.MizanDhahab
+2026-11-30 | web-openiti-1 | al-ashari -> 0324Ashcari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-ibana-ashari 0324Ashcari.Ibana; work/maqalat-islamiyyin 0324Ashcari.MaqalatIslamiyyin
+2026-11-30 | web-openiti-2 | al-baghdadi-abd-al-qahir-ibn-tahir -> 0429IbnTahirBaghdadi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-farq-bayna-al-firaq 0429IbnTahirBaghdadi.FarqBaynaFiraq
+2026-11-30 | web-openiti-2 | al-baladhuri -> 0279Baladhuri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ansab-al-ashraf 0279Baladhuri.AnsabAshraf; work/futuh-buldan 0279Baladhuri.FutuhBuldan
+2026-11-30 | web-openiti-2 | al-baqillani -> 0403AbuBakrBaqillani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ijaz-al-quran-baqillani 0403AbuBakrBaqillani.IcjazQuran; work/al-insaf-baqillani 0403AbuBakrBaqillani.Insaf
+2026-11-30 | web-openiti-2 | al-battani -> 0317IbnJabirBattani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-zij-al-sabi 0317IbnJabirBattani.Zij
+2026-11-30 | web-openiti-2 | al-baydawi-abd-allah-ibn-umar -> 0685NasirDinBaydawi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/anwar-al-tanzil 0685NasirDinBaydawi.AnwarTanzil
+2026-11-30 | web-openiti-2 | al-bazzar-abu-bakr-ahmad-ibn-amr -> 0292AbuBakrBazzar (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/musnad-al-bazzar 0292AbuBakrBazzar.BahrZakhkhar
+2026-11-30 | web-openiti-2 | al-bukhari -> 0256Bukhari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-tarikh-al-kabir 0256Bukhari.TarikhKabir
+2026-11-30 | web-openiti-2 | al-dhahabi -> 0748Dhahabi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/mizan-al-itidal 0748Dhahabi.MizanIctidal; work/siyar-alam-nubala 0748Dhahabi.SiyarAclamNubala; work/tarikh-islam-dhahabi 0748Dhahabi.TarikhIslam
+2026-11-30 | web-openiti-2 | al-ghazali-abu-hamid -> 0505Ghazali (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-iqtisad-fil-itiqad 0505Ghazali.Iqtisad
+2026-11-30 | web-openiti-2 | al-hakim-al-nisaburi -> 0405HakimNaysaburi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-mustadrak-ala-al-sahihayn 0405HakimNaysaburi.Mustadrak
+2026-11-30 | web-openiti-3 | al-hamdani -> 0334IbnHaikHamdani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-iklil-hamdani 0334IbnHaikHamdani.Iklil; work/sifat-jazirat-al-arab 0334IbnHaikHamdani.SifatJaziratCarab
+2026-11-30 | web-openiti-3 | al-idrisi-muhammad-ibn-abd-allah -> 0560SharifIdrisi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/nuzhat-al-mushtaq 0560SharifIdrisi.NuzhatMushtaq
+2026-11-30 | web-openiti-3 | al-jassas -> 0370IbnCaliJassas (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ahkam-al-quran-jassas 0370IbnCaliJassas.AhkamQuran
+2026-11-30 | web-openiti-3 | al-kulayni -> 0329IbnYacqubKulayni (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-kafi 0329IbnYacqubKulayni.Kafi
+2026-11-30 | web-openiti-3 | al-lalakai -> 0418HibatAllahLalikai (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-3 | al-maqrizi -> 0845Maqrizi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/imta-al-asma-maqrizi 0845Maqrizi.ImtacAsmac
+2026-11-30 | web-openiti-3 | al-nawawi -> 0676Nawawi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/arbaun-nawawi 0676Nawawi.ArbacunaNawawiyya
+2026-11-30 | web-openiti-3 | al-nuwayri -> 0733Nuwayri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/nihayat-al-arab-fi-funun-al-adab 0733Nuwayri.NihayatArab
+2026-11-30 | web-openiti-3 | al-safadi -> 0764Safadi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-wafi-bil-wafayat 0764Safadi.WafiBiWafayat
+2026-11-30 | web-openiti-3 | al-sakhawi -> 0902Sakhawi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-daw-al-lami 0902Sakhawi.DawLamic; work/fath-al-mughith 0902Sakhawi.FathMughith; work/al-jawahir-wa-al-durar 0902Sakhawi.JawahirWaDurar
+2026-11-30 | web-openiti-3 | al-sirafi -> 0368AbuSacidSirafi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sharh-kitab-sibawayh-al-sirafi 0368AbuSacidSirafi.SharhKitabSibawayhi
+2026-11-30 | web-openiti-4 | al-tabarani -> 0360Tabarani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-mujam-al-saghir 0360Tabarani.MucjamSaghir
+2026-11-30 | web-openiti-4 | al-wahidi -> 0468IbnAhmadWahidiNaysaburi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-4 | al-zamakhshari -> 0538JarAllahZamakhshari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/asas-al-balagha 0538JarAllahZamakhshari.AsasBalagha; work/al-mufassal-fi-sanat-al-irab 0538JarAllahZamakhshari.MufassalFiSuncatIcrab
+2026-11-30 | web-openiti-4 | ali-al-qari -> 1014MullaCaliQari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/jam-wasail-shamail 1014MullaCaliQari.JamcWasail; work/mirqat-al-mafatih 1014MullaCaliQari.MirqatMafatih
+2026-11-30 | web-openiti-4 | badr-al-din-al-damamini -> 0827BadrDinDamaminiMakhzumi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-uyun-al-ghamiza 0827BadrDinDamaminiMakhzumi.CuyunGhamiza
+2026-11-30 | web-openiti-4 | burhan-al-din-al-marghinani -> 0593BurhanDinFarghaniMarghinani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/bidayat-al-mubtadi 0593BurhanDinFarghaniMarghinani.Bidaya; work/al-hidayah-marghinani 0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya
+2026-11-30 | web-openiti-4 | ibn-abd-al-hakam -> 0257IbnCabdHakam (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/futuh-misr 0257IbnCabdHakam.FutuhMisr
+2026-11-30 | web-openiti-4 | ibn-abidin -> 1252IbnCabidinDimashqi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/radd-al-muhtar 1252IbnCabidinDimashqi.RaddMukhtar
+2026-11-30 | web-openiti-4 | ibn-al-athir-al-jazri -> 0606IbnAthirMajdDin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-4 | ibn-al-athir-izz-al-din -> 0630IbnAthirCizzDin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-kamil-fi-al-tarikh 0630IbnAthirCizzDin.Kamil
+2026-11-30 | web-openiti-4 | ibn-al-mulaqqin -> 0804IbnMulaqqin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-badr-al-munir 0804IbnMulaqqin.BadrMunir
+2026-11-30 | web-openiti-5 | ibn-al-nafis -> 0687IbnNafis (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sharh-tashrih-al-qanun 0687IbnNafis.SharhTashrihQanun
+2026-11-30 | web-openiti-5 | ibn-al-salah -> 0643IbnSalahShahrazuri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/adab-al-mufti-wal-mustafti 0643IbnSalahShahrazuri.AdabMuftiWaMustafti; work/siyanat-sahih-muslim 0643IbnSalahShahrazuri.SiyanatSahihMuslim; work/tabaqat-al-fuqaha-al-shafiiyya 0643IbnSalahShahrazuri.TabaqatFuqaha
+2026-11-30 | web-openiti-5 | ibn-al-tiqtaqa -> 0709IbnTiqtaqa (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-fakhri-adab-sultaniyya 0709IbnTiqtaqa.FakhriFiAdab
+2026-11-30 | web-openiti-5 | ibn-atiyah-al-andalusi -> 0541IbnCatiyyaAndalusi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/tafsir-ibn-atiyya 0541IbnCatiyyaAndalusi.MuharrarWajiz
+2026-11-30 | web-openiti-5 | ibn-batta-al-ukbari-ubayd-allah -> 0387IbnBattaCukbari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ibana-al-kubra-ibn-batta 0387IbnBattaCukbari.IbanaKubra
+2026-11-30 | web-openiti-5 | ibn-hajar-al-asqalani -> 0852IbnHajarCasqalani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-isaba-fi-tamyiz-al-sahaba 0852IbnHajarCasqalani.IsabaFiTamyiz; work/raf-al-isr-qudat-misr 0852IbnHajarCasqalani.RafcIsr
+2026-11-30 | web-openiti-5 | ibn-hazm -> 0456IbnHazm (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-ihkam-fi-usul-al-ahkam 0456IbnHazm.IhkamFiUsulAhkam; work/tawq-al-hamama 0456IbnHazm.TawqHamama
+2026-11-30 | web-openiti-5 | ibn-ishaq -> 0151IbnIshaq (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-5 | ibn-majah -> 0273IbnMaja (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sunan-ibn-majah 0273IbnMaja.Sunan
+2026-11-30 | web-openiti-5 | al-sakkaki -> 0626IbnMuhammadKhwarazmiSakkaki (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/miftah-al-ulum 0626IbnMuhammadKhwarazmiSakkaki.MiftahCulum
+2026-11-30 | web-openiti-5 | ibn-aqil-baha-al-din -> 0769IbnCaqilBahaDinMisri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sharh-ibn-aqil 0769IbnCaqilBahaDinMisri.SharhCalaAlfiyya
+2026-11-30 | web-openiti-6 | ibn-qayyim-al-jawziyya -> 0751IbnQayyimJawziyya (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ilam-al-muwaqqiin 0751IbnQayyimJawziyya.AclamMuwaqqicin; work/badai-al-fawaid 0751IbnQayyimJawziyya.BadaicFawaid; work/madarij-al-salikin 0751IbnQayyimJawziyya.MadarijSalikin; work/tuhfat-al-mawdud 0751IbnQayyimJawziyya.TuhfatMawdud
+2026-11-30 | web-openiti-6 | ibn-rajab -> 0795IbnRajabHanbali (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/fath-al-bari-ibn-rajab 0795IbnRajabHanbali.FathBariFiSharhSahihBukhari; work/jami-ulum-hikam 0795IbnRajabHanbali.JamicCulumWaHikam; work/lataif-al-maarif 0795IbnRajabHanbali.LataifMacarif
+2026-11-30 | web-openiti-6 | ibn-sayyid-al-nas -> 0734IbnSayyidNas (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/uyun-al-athar 0734IbnSayyidNas.CuyunAthar
+2026-11-30 | web-openiti-6 | ibn-tufayl -> 0581IbnTufayl (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/hayy-ibn-yaqzan 0581IbnTufayl.HayyIbnYaqzan
+2026-11-30 | web-openiti-6 | ibn-usfur-al-ishbili -> 0669IbnCusfurHadramiIshbili (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-mumti-fi-al-tasrif 0669IbnCusfurHadramiIshbili.MumticKabirFiTasrif
+2026-11-30 | web-openiti-6 | jamal-al-din-al-mizzi -> 0742Mizzi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/tahdhib-al-kamal 0742Mizzi.TahdhibKamal; work/tuhfat-al-ashraf 0742Mizzi.TuhfatAshraf
+2026-11-30 | web-openiti-6 | khalifa-ibn-khayyat -> 0240IbnKhayyatCusfuri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-6 | mahmud-al-alusi -> 1270ShihabDinAlusi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ruh-al-maani 1270ShihabDinAlusi.RuhMacani
+2026-11-30 | web-openiti-6 | muhammad-ibn-ismail-al-sanani -> 1182IbnIsmacilSancani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/subul-al-salam 1182IbnIsmacilSancani.SubulSalam
+2026-11-30 | web-openiti-7 | muhammad-ibn-sad -> 0230IbnSacd (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-tabaqat-al-kubra-ibn-sad 0230IbnSacd.TabaqatKubra
+2026-11-30 | web-openiti-7 | muhibb-al-din-al-tabari -> 0694MuhibbDinTabari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-riyad-al-nadira 0694MuhibbDinTabari.RiyadNadira
+2026-11-30 | web-openiti-7 | mujir-al-din-al-ulaymi -> 0927Culaymi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-uns-al-jalil 0927Culaymi.UnsJalil
+2026-11-30 | web-openiti-7 | muslim-ibn-al-hajjaj -> 0261Muslim (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sahih-muslim 0261Muslim.Sahih
+2026-11-30 | web-openiti-7 | taj-al-din-al-subki -> 0771TajDinSubki (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/tabaqat-al-shafiiyya-al-kubra 0771TajDinSubki.TabaqatShaficiyyaKubra
+2026-11-30 | web-openiti-7 | yaqut-al-hamawi -> 0626YaqutHamawi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/mujam-al-buldan 0626YaqutHamawi.MucjamBuldan
+2026-11-30 | web-openiti-7 | ibn-al-hajib -> 0646IbnCumarIbnHajibKurdi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-kafiya-ibn-al-hajib 0646IbnCumarIbnHajibKurdi.KafiyaFiCilmNahw; work/al-shafiya-fi-ilm-al-tasrif 0646IbnCumarIbnHajibKurdi.ShafiyaFiCilmTasrif
+2026-11-30 | web-openiti-7 | ibn-jinni -> 0392IbnJinniMawsili (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-al-arud-ibn-jinni 0392IbnJinniMawsili.Carud
+2026-11-30 | web-openiti-7 | ibn-faris -> 0395IbnFarisQazwini (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-sahibi-fi-fiqh-al-lugha 0395IbnFarisQazwini.Sahibi
+2026-11-30 | web-openiti-7 | abd-al-qahir-al-jurjani -> 0471CabdQahirJurjani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/asrar-al-balagha 0471CabdQahirJurjani.AsrarBalagha; work/dalail-al-ijaz-al-jurjani 0471CabdQahirJurjani.DalailIcjaz
+2026-11-30 | web-openiti-7 | rashid-al-din-hamadani -> 0718RashidDinTabib (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/jami-al-tawarikh 0718RashidDinTabib.JamicTawarikh; work/miftah-al-tafasir 0718RashidDinTabib.MiftahTafasir
+2026-11-30 | web-openiti-9 | abu-hayyan-al-gharnati -> 0745AbuHayyanGharnati (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/irtishaf-al-darab 0745AbuHayyanGharnati.Irtishaf
+2026-11-30 | web-openiti-9 | ahmad-amin -> 1373AhmadAmin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/duha-al-islam 1373AhmadAmin.DuhaIslam; work/fajr-al-islam 1373AhmadAmin.FajrIslam
+2026-11-30 | web-openiti-9 | al-allama-al-hilli -> 0726CallamaHilli (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/minhaj-al-karamah 0726CallamaHilli.MinhajKarama
+2026-11-30 | web-openiti-9 | amr-ibn-kulthum -> 0001CamrIbnKulthum (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/muallaqat-amr-ibn-kulthum 0001CamrIbnKulthum.Mucallaqa
+2026-11-30 | web-openiti-9 | ibn-abi-asim -> 0287IbnAbiCasim (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-al-sunna-ibn-abi-asim 0287IbnAbiCasim.Sunna
+2026-11-30 | web-openiti-9 | ibn-al-haytham -> 0430IbnHaytham (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-al-manazir 0430IbnHaytham.Manazir
+2026-11-30 | web-openiti-9 | muhammad-ibn-abd-al-hadi-al-sindi -> 1138IbnCabdHadiNurDinSindi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/hashiyat-sindi-nasai 1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai
+2026-11-30 | web-openiti-9 | sibawayh -> 0180Sibawayhi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-sibawayh 0180Sibawayhi.KitabSibawayhi
+2026-11-30 | web-openiti-9 | jalal-al-din-al-qazwini -> 0739JalalDinQazwini (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-idah-fi-ulum-al-balagha 0739JalalDinQazwini.IdahFiCulumBalagha
+2026-11-30 | web-openiti-9 | rashid-rida -> 1354RashidRida (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/tafsir-al-manar 1354RashidRida.Manar
+2026-11-30 | web-openiti-10 | abdullah-al-nadim -> 1314CabdAllahNadim (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | abu-al-fath-al-karajki -> 0449AbuFathKarajiki (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | abu-yala-al-mawsili -> 0307AbuYaclaMawsili (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | abul-fadl-bayhaqi -> 0470AbuFadlBayhaqi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | ahmed-lutfi-al-sayyid -> 1382AhmadLutfiSayyid (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | al-samhudi -> 0911Samhudi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | ala-al-dawla-al-simnani -> 0736CalaDawlaSimnani (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | awhadi -> 0738AwhadiMaraghi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | ibn-arafa -> 0803IbnCarafaWarghami (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | ishaq-ibn-rahwayh -> 0238IbnRahawayh (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | jalal-al-din-rumi -> 0672JalalDinRumi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | khaythama-ibn-sulayman-al-atrabulusi -> 0343IbnSulaymanAtrabulusi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | muhammad-hayat-al-sindi -> 1163MuhammadHayatSindi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | muhammad-ibn-sirin -> 0110IbnSirin (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | muhammad-mahdi-al-naraqi -> 1209MuhammadMahdiNaraqi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | najm-al-din-al-katibi -> 0675NajmDinKatibiQazwini (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | nur-al-din-al-sabuni -> 0580NurDinSabuni (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | qazi-said-qumi -> 1107QadiSacidQummi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | siraj-al-din-al-urmawi -> 0682SirajDinUrmawi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-wikidata-dates-1 | abd-al-aziz-ibn-musa born 0685~ julian year <- Wikidata Q307133 P569 rev 2564390425 refs P248=Q2720582
+2026-11-30 | web-wikidata-dates-1 | abd-al-haqq-ii-marinid born 1419 julian year <- Wikidata Q307564 P569 rev 2553831453 refs P248=Q46002746, P248=Q106060198
+2026-11-30 | web-wikidata-dates-1 | abd-al-qadir-gadikzade died 1773 gregorian year <- Wikidata Q136192504 P570 rev 2462223877 refs P854=https://islamansiklopedisi.org.tr/gedikzade-abdulkadir
+2026-11-30 | web-wikidata-dates-1 | abd-al-qadir-gadikzade born 1727 gregorian year <- Wikidata Q136192504 P569 rev 2462223877 refs P854=https://islamansiklopedisi.org.tr/gedikzade-abdulkadir
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahim-al-burai born 1368 julian year <- Wikidata Q12184381 P569 rev 2533513986 refs P854=https://yemen-press.net/article7263.html
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahman-abu-muhammad-al-alawi died 1414 (0817 AH, refine-date qualifier) julian year <- Wikidata Q141270542 P570 rev 2559516110 refs P854=https://tarajm.com/people/98994
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahman-al-adhrai died 1465-04 julian month <- Wikidata Q124662407 P570 rev 2569737160 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahman-ibn-mahdi born 0752 gregorian year <- Wikidata Q12222770 P569 rev 2557430978 refs P248=Q4115217, P854=http://dx.doi.org/10.1163/1875-9831_isla_SIM_0067
+2026-11-30 | web-wikidata-dates-1 | abd-al-rahman-ibn-muhammad-ibn-fahd-al-sadhan died 2022-06-16 (1443-11-17 AH, derived) gregorian day <- Wikidata Q141441230 P570 rev 2559519447 refs P854=https://www.alriyadh.com/1956791
+2026-11-30 | web-wikidata-dates-1 | abd-al-razzaq-al-sanani born 0744 (0126 AH, refine-date qualifier) julian year <- Wikidata Q8084038 P569 rev 2560188566 refs P248=Q188915, P854=http://uli.nli.org.il/F/?func=find-b&local_base=NLX10&find_code=UID&request=987007277426605171, P248=Q47757534, P248=Q18912790, P854=https://id.loc.gov/authorities/n88179879
+2026-11-30 | web-wikidata-dates-1 | abd-al-salam-al-laqani born 1563 julian year <- Wikidata Q60565006 P569 rev 2573167346 refs P248=Q105488572
+2026-11-30 | web-wikidata-dates-1 | abd-allah-ibn-al-mubarak born 0736 gregorian year <- Wikidata Q4666111 P569 rev 2554164752 refs P248=Q36578, P248=Q101207543
+2026-11-30 | web-wikidata-dates-1 | abu-al-baqa-al-kafawi born 1619 gregorian year <- Wikidata Q28713555 P569 rev 2572976295 refs P854=https://islamansiklopedisi.org.tr/ebul-beka-el-kefevi, P248=Q54919
+2026-11-30 | web-wikidata-dates-1 | abu-al-muzaffar-al-samani born 1035 julian year <- Wikidata Q12177831 P569 rev 2572143176 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-1 | abu-al-qasim-al-ansari born 1040~ julian year <- Wikidata Q28714637 P569 rev 2563533360 refs P248=Q109453654, P854=https://referenceworks.brillonline.com/entries/christian-muslim-relations-i/abu-l-qasim-al-ansari-COM_25893
+2026-11-30 | web-wikidata-dates-1 | abu-ali-al-farisi born 0901 gregorian year <- Wikidata Q12178297 P569 rev 2538634350 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-1 | abu-bakr-al-khallal born 0848 gregorian year <- Wikidata Q12177861 P569 rev 2564958018 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-1 | abu-firas-al-hamdani died 0968 (0357 AH, refine-date qualifier) gregorian year <- Wikidata Q481409 P570 rev 2576184577 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-1 | abu-hafs-umar-al-alawi died 1304-07-17 (0703-12-13 AH, derived) julian day <- Wikidata Q141260613 P570 rev 2539591419 refs P248=Q139900531
+2026-11-30 | web-wikidata-dates-1 | abu-hatim-muhammad-al-razi born 0811 gregorian year <- Wikidata Q4670207 P569 rev 2572621329 refs P248=Q60909659
+2026-11-30 | web-wikidata-dates-1 | abu-inan-faris born 1329 julian year <- Wikidata Q336990 P569 rev 2474729437 refs P248=Q46002746, P248=Q106060198, P248=Q3294867, P248=Q36578
+2026-11-30 | web-wikidata-dates-1 | abu-ishaq-al-qurtubi died 0863 (0249 AH, refine-date qualifier) julian year <- Wikidata Q130397392 P570 rev 2512944138 refs P248=Q122197128
+2026-11-30 | web-wikidata-dates-1 | abu-jafar-al-khazin died 0971~ julian year <- Wikidata Q2991000 P570 rev 2566775874 refs P248=Q547473, P248=Q28970153
+2026-11-30 | web-wikidata-dates-1 | abu-jafar-al-khazin born 0900~ julian year <- Wikidata Q2991000 P569 rev 2566775874 refs P248=Q547473
+2026-11-30 | web-wikidata-dates-1 | abu-l-faraj-al-isfahani born 0897 (0284 AH, refine-date qualifier) julian year <- Wikidata Q335599 P569 rev 2564816564 refs P248=Q113504685, P248=Q4239850, P248=Q28960636, P248=Q26236389, P248=Q84635000
+2026-11-30 | web-wikidata-dates-1 | abu-nasr-al-azdi died 0967-10-15 (0356-11-03 AH, derived) gregorian day <- Wikidata Q125099625 P570 rev 2466203363 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-1 | abu-nasr-al-azdi born 0917 (0305 AH, refine-date qualifier) gregorian year <- Wikidata Q125099625 P569 rev 2466203363 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-1 | abu-shuja-al-isfahani born 1042 gregorian year <- Wikidata Q3603851 P569 rev 2571735606 refs P248=Q54919
+2026-11-30 | web-wikidata-dates-2 | abu-sulayman-al-sijistani born 0912~ julian year <- Wikidata Q3303997 P569 rev 2547290758 refs P248=Q113869358
+2026-11-30 | web-wikidata-dates-2 | abu-talib-al-zaynabi died 1118-06-10 (0512-02-18 AH, derived) julian day <- Wikidata Q125098306 P570 rev 2442549657 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-2 | abu-talib-al-zaynabi born 1029 (0420 AH, refine-date qualifier) gregorian year <- Wikidata Q125098306 P569 rev 2442549657 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-2 | abu-yahya-ibn-abd-al-haqq born 1207 julian year <- Wikidata Q335461 P569 rev 2553831450 refs P248=Q106060198, P248=Q46002746
+2026-11-30 | web-wikidata-dates-2 | abu-zakariya-al-hafsi born 1203 gregorian year <- Wikidata Q29480 P569 rev 2564841508 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-2 | afzal-khan-shirazi born 1570~ julian year <- Wikidata Q98399069 P569 rev 2530797984 refs P854=https://www.iranicaonline.org/articles/afzal-khan-title-of-molla-sokrallah-sirazi-mughal-court-official-ca
+2026-11-30 | web-wikidata-dates-2 | aga-yusuf-pasha born 1652 gregorian year <- Wikidata Q3555450 P569 rev 2568044963 refs P248=Q58357743
+2026-11-30 | web-wikidata-dates-2 | ahmad-ibn-hasan-al-nahwi died 1769 gregorian year <- Wikidata Q56707627 P570 rev 2544691963 refs P248=Q111309344
+2026-11-30 | web-wikidata-dates-2 | ahmad-ibn-muhammad-al-zakari born 1836 gregorian year <- Wikidata Q130297829 P569 rev 2533161611 refs P854=https://shamela.ws/book/13846/1390#p1
+2026-11-30 | web-wikidata-dates-2 | ahmad-ibn-qasim-al-buni born 1653 (1063 AH, refine-date qualifier) gregorian year <- Wikidata Q16119152 P569 rev 2574441391 refs P248=Q113504685, P854=https://islamansiklopedisi.org.tr/buni-ahmed-b-kasim
+2026-11-30 | web-wikidata-dates-2 | ahmad-ibn-umar-ibn-surayj born 0863~ (0249 AH, refine-date qualifier) julian year <- Wikidata Q6535970 P569 rev 2572206453 refs P854=https://books.google.fr/books?id=jLFHch63Zq8C&pg=PA88
+2026-11-30 | web-wikidata-dates-2 | ahmad-ii-uthmani born 1643-02-25 (1052-12-06 AH, derived) gregorian day <- Wikidata Q199660 P569 rev 2565439404 refs P248=Q3407324, P248=Q1789619
+2026-11-30 | web-wikidata-dates-2 | ahmad-monshi-qomi died 1606 gregorian year <- Wikidata Q5954332 P570 rev 2573226186 refs P248=Q13219454
+2026-11-30 | web-wikidata-dates-2 | ahmed-kashfi-efendi died 1747 gregorian year <- Wikidata Q136198256 P570 rev 2462223917 refs P854=https://islamansiklopedisi.org.tr/ahmed-kesfi-efendi
+2026-11-30 | web-wikidata-dates-2 | ahmed-kashfi-efendi born 1683 gregorian year <- Wikidata Q136198256 P569 rev 2462223917 refs P854=https://islamansiklopedisi.org.tr/ahmed-kesfi-efendi
+2026-11-30 | web-wikidata-dates-2 | ahmed-munir-baha-al-din died 1769-05 gregorian month <- Wikidata Q136332175 P570 rev 2490404978 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-2 | ahmed-pasha-egir died 1747 gregorian year <- Wikidata Q136332176 P570 rev 2530800944 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-2 | ahmed-wafqi-efendi died 1748 gregorian year <- Wikidata Q136332182 P570 rev 2490403540 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-2 | aisha-al-bauniyya born 1455 gregorian year <- Wikidata Q12222083 P569 rev 2533515577 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-2 | al-baghdadi-abd-al-qahir-ibn-tahir born 0961~ (0350 AH, refine-date qualifier) julian year <- Wikidata Q557366 P569 rev 2561149184 refs P248=Q1139550
+2026-11-30 | web-wikidata-dates-2 | al-bandarmahwi died 1758 (1172 AH, refine-date qualifier) gregorian year <- Wikidata Q12184232 P570 rev 2533226259 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-2 | al-battani born 0858~ julian year <- Wikidata Q11079 P569 rev 2557808094 refs P854=https://books.google.cat/books?id=VUWno1sOwnUC&pg=PA78, P854=https://books.google.cat/books?id=N3l4Rngj4B0C&pg=PA38
+2026-11-30 | web-wikidata-dates-2 | al-bundari died 1245 gregorian year <- Wikidata Q5949576 P570 rev 2567624634 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-2 | al-bundari born 1190 gregorian year <- Wikidata Q5949576 P569 rev 2567624634 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-2 | al-buqai-ibrahim died 1480 (0885 AH, refine-date qualifier) julian year <- Wikidata Q12198099 P570 rev 2567993127 refs P248=Q1798125, P248=Q113504685
+2026-11-30 | web-wikidata-dates-2 | al-fazari born 0746 julian year <- Wikidata Q584679 P569 rev 2567767039 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-2 | al-hadi-yahya-al-rassi born 0859 gregorian year <- Wikidata Q2745413 P569 rev 2548793938 refs P248=Q3294867
+2026-11-30 | web-wikidata-dates-2 | al-hasan-al-basri born 0642 gregorian year <- Wikidata Q293500 P569 rev 2567332291 refs P248=Q1165538, P248=Q1340194, P248=Q36578, P248=Q237227, P248=Q1139550
+2026-11-30 | web-wikidata-dates-3 | al-hasan-ibn-husayn-al-tuluni born 1432 (0836 AH, refine-date qualifier) gregorian year <- Wikidata Q113723321 P569 rev 2556643794 refs P248=Q113504685, P854=https://islamansiklopedisi.org.tr/hasan-et-tuluni, P248=Q36578, P248=Q108895273
+2026-11-30 | web-wikidata-dates-3 | al-hawshabi died 1922 (1340 AH, refine-date qualifier) gregorian year <- Wikidata Q125098819 P570 rev 2556028359 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-husayn-ibn-ali-al-maghribi born 0980 (0370 AH, refine-date qualifier) julian year <- Wikidata Q11903945 P569 rev 2521443044 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-jarmuzi died 1667-06-20 (1077-12-27 AH, derived) gregorian day <- Wikidata Q12185495 P570 rev 2544515607 refs P854=https://islamansiklopedisi.org.tr/
+2026-11-30 | web-wikidata-dates-3 | al-jarmuzi born 1595 gregorian year <- Wikidata Q12185495 P569 rev 2544515607 refs P854=https://islamansiklopedisi.org.tr/
+2026-11-30 | web-wikidata-dates-3 | al-juwayni-1246 died 1322 (0722 AH, refine-date qualifier) julian year <- Wikidata Q124821453 P570 rev 2556024934 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-juwayni-1246 born 1246 (0644 AH, refine-date qualifier) julian year <- Wikidata Q124821453 P569 rev 2556024934 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-manla-al-kurdi died 1667 (1077 AH, refine-date qualifier) gregorian year <- Wikidata Q130300560 P570 rev 2556650592 refs P854=https://shamela.ws/book/13846/1395#p1
+2026-11-30 | web-wikidata-dates-3 | al-mudliji died 1356 (0757 AH, refine-date qualifier) gregorian year <- Wikidata Q12178760 P570 rev 2574009087 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-mudliji born 1292 (0691 AH, refine-date qualifier) gregorian year <- Wikidata Q12178760 P569 rev 2574009087 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-mutamid-ibn-abbad born 1040 julian year <- Wikidata Q299578 P569 rev 2559566731 refs P248=Q19938912, P248=Q24326922
+2026-11-30 | web-wikidata-dates-3 | al-nayrizi born 0865~ julian year <- Wikidata Q2988556 P569 rev 2572648471 refs P248=Q547473, P248=Q3462918
+2026-11-30 | web-wikidata-dates-3 | al-qaffal-al-marwazi born 0939 gregorian year <- Wikidata Q25453545 P569 rev 2533239907 refs P248=Q54919
+2026-11-30 | web-wikidata-dates-3 | al-salt-ibn-malik died 0889 gregorian year <- Wikidata Q22930879 P570 rev 2568457481 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-3 | al-sari-al-raffa died 0976 (0366 AH, refine-date qualifier) gregorian year <- Wikidata Q12188361 P570 rev 2560159436 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-shammari died 1775 (1189 AH, refine-date qualifier) gregorian year <- Wikidata Q124832024 P570 rev 2556025009 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-silafi born 1085 gregorian year <- Wikidata Q12178070 P569 rev 2567825784 refs P248=Q19938912, P248=Q54919
+2026-11-30 | web-wikidata-dates-3 | al-suhayli born 1114 gregorian year <- Wikidata Q4703267 P569 rev 2574334652 refs P248=Q101207543
+2026-11-30 | web-wikidata-dates-3 | al-unqari died 1953-10-12 (1373-02-04 AH, derived) gregorian day <- Wikidata Q125098648 P570 rev 2556027673 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-unqari born 1873 (1290 AH, refine-date qualifier) gregorian year <- Wikidata Q125098648 P569 rev 2556027673 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-walwalji died 1145 (0540 AH, refine-date qualifier) gregorian year <- Wikidata Q31303103 P570 rev 2535515918 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | ala-al-din-al-samarqandi born 1095 gregorian year <- Wikidata Q31303123 P569 rev 2574279640 refs P248=Q3294867, P248=Q36578, P248=Q47757534
+2026-11-30 | web-wikidata-dates-3 | ala-al-din-fanari died 1497 gregorian year <- Wikidata Q136148937 P570 rev 2462227456 refs P854=https://islamansiklopedisi.org.tr/fenari-alaeddin
+2026-11-30 | web-wikidata-dates-3 | ali-ibn-al-mugrab-al-uyuni born 1176 gregorian year <- Wikidata Q4725311 P569 rev 2575800180 refs P248=Q101207543, P248=Q60909659
+2026-11-30 | web-wikidata-dates-3 | ali-ibn-hammud-al-nasir born 0965 (0354 AH, refine-date qualifier) gregorian year <- Wikidata Q1273086 P569 rev 2532175368 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | ali-ibn-tirad-al-zaynabi born 1070 (0462 AH, refine-date qualifier) gregorian year <- Wikidata Q11905018 P569 rev 2562714629 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | ali-ibn-yunus-al-munajjim born 0950~ julian year <- Wikidata Q459921 P569 rev 2568007095 refs P248=Q746368
+2026-11-30 | web-wikidata-dates-3 | ali-munshi died 1733 gregorian year <- Wikidata Q136148953 P570 rev 2462227465 refs P854=https://islamansiklopedisi.org.tr/ali-munsi
+2026-11-30 | web-wikidata-dates-3 | ali-riza-pasha born 1860 gregorian year <- Wikidata Q1388930 P569 rev 2562649731 refs P248=Q3294867
+2026-11-30 | web-wikidata-dates-4 | ali-shirughani died 1714 gregorian year <- Wikidata Q136333729 P570 rev 2490393799 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | aloys-musil born 1868-06-30 (1285-03-09 AH, derived) gregorian day <- Wikidata Q695730 P569 rev 2564162549 refs P248=Q130368343, P854=https://tritius.kmol.cz/authority/741515, P248=Q13550863, P248=Q101207543, P248=Q107456632, P248=Q237227, P248=Q115101618, P854=https://www.enkm.cz/alois-musil, P248=Q19938912, P248=Q125023568, P854=https://aleph.vkol.cz/F/?func=find-c&ccl_term=sys=000001114&local_base=svk04
+2026-11-30 | web-wikidata-dates-4 | altunjuzade died 1524 gregorian year <- Wikidata Q136148959 P570 rev 2462227467 refs P854=https://islamansiklopedisi.org.tr/altuncuzade
+2026-11-30 | web-wikidata-dates-4 | altunjuzade born 1451 gregorian year <- Wikidata Q136148959 P569 rev 2462227467 refs P854=https://islamansiklopedisi.org.tr/altuncuzade
+2026-11-30 | web-wikidata-dates-4 | amalric-i born 1136 julian year <- Wikidata Q311808 P569 rev 2575723991 refs P248=Q746368, P248=Q136450325, P248=Q5375741
+2026-11-30 | web-wikidata-dates-4 | amin-al-din-al-abhari born 1286 gregorian year <- Wikidata Q136333639 P569 rev 2490398954 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | amjazada-koprulu-husayn-pasha born 1644 gregorian year <- Wikidata Q460204 P569 rev 2562650899 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-4 | amr-ibn-said-ibn-al-as born 0624 (0003 AH, refine-date qualifier) gregorian year <- Wikidata Q22688930 P569 rev 2522103679 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-4 | aqujili died 1669 (1080 AH, refine-date qualifier) gregorian year <- Wikidata Q124772464 P570 rev 2492321673 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-4 | ashrafzade-ahmed-diya-al-din died 1784 gregorian year <- Wikidata Q136169321 P570 rev 2528272345 refs P854=https://islamansiklopedisi.org.tr/esrefzade-ahmed-ziyaeddin
+2026-11-30 | web-wikidata-dates-4 | ashrafzade-ahmed-diya-al-din born 1748 gregorian year <- Wikidata Q136169321 P569 rev 2528272345 refs P854=https://islamansiklopedisi.org.tr/esrefzade-ahmed-ziyaeddin
+2026-11-30 | web-wikidata-dates-4 | aswad-darwish-ali died 1614 gregorian year <- Wikidata Q136148934 P570 rev 2462227445 refs P854=https://islamansiklopedisi.org.tr/dervis-ali-esved
+2026-11-30 | web-wikidata-dates-4 | ayas-aga died 1487 gregorian year <- Wikidata Q136126013 P570 rev 2462227705 refs P854=https://islamansiklopedisi.org.tr/ayas-aga
+2026-11-30 | web-wikidata-dates-4 | ayuplu-hasan-pasha died 1724-02 gregorian month <- Wikidata Q136108995 P570 rev 2462226655 refs P854=https://islamansiklopedisi.org.tr/hasan-pasa-eyuplu
+2026-11-30 | web-wikidata-dates-4 | ayuplu-hasan-pasha born 1657 gregorian year <- Wikidata Q136108995 P569 rev 2462226655 refs P854=https://islamansiklopedisi.org.tr/hasan-pasa-eyuplu
+2026-11-30 | web-wikidata-dates-4 | ayyubizade-mustafa died 1707-07-06 (1119-04-05 AH, derived) gregorian day <- Wikidata Q136359187 P570 rev 2490369980 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | ayyubizade-mustafa born 1651 gregorian year <- Wikidata Q136359187 P569 rev 2490369980 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | ayyubzade-mehmed died 1716-06-06 (1128-06-15 AH, derived) gregorian day <- Wikidata Q136359186 P570 rev 2490370459 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | baba-naqqash died 1475 gregorian year <- Wikidata Q136128787 P570 rev 2462227750 refs P854=https://islamansiklopedisi.org.tr/baba-nakkas
+2026-11-30 | web-wikidata-dates-4 | badre-alam-merathi born 1898 gregorian year <- Wikidata Q97224771 P569 rev 2574608314 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-4 | balim-sultan born 1457 gregorian year <- Wikidata Q4853232 P569 rev 2509944794 refs P854=https://islamansiklopedisi.org.tr/balim-sultan
+2026-11-30 | web-wikidata-dates-4 | baltaji-mehmed-pasha born 1662 gregorian year <- Wikidata Q805549 P569 rev 2562649861 refs P248=Q18785969
+2026-11-30 | web-wikidata-dates-4 | bandirmali-hamit-efendi died 1726 gregorian year <- Wikidata Q135512398 P570 rev 2462223330 refs P854=https://islamansiklopedisi.org.tr/bandirmali-hamid-efendi
+2026-11-30 | web-wikidata-dates-4 | barghash-ibn-said-al-busaidi born 1837 gregorian year <- Wikidata Q703018 P569 rev 2571786176 refs P248=Q18785969
+2026-11-30 | web-wikidata-dates-4 | bayazid-khalifa died 1516 gregorian year <- Wikidata Q136128805 P570 rev 2462227755 refs P854=https://islamansiklopedisi.org.tr/bayezid-halife
+2026-11-30 | web-wikidata-dates-4 | bedri-mehmed-efendi died 1655-01 gregorian month <- Wikidata Q136099499 P570 rev 2462226312 refs P854=https://islamansiklopedisi.org.tr/bedri-mehmed-efendi
+2026-11-30 | web-wikidata-dates-4 | bekayi died 1595-01-13 (1003-05-02 AH, derived) gregorian day <- Wikidata Q135679268 P570 rev 2571138667 refs P854=https://islamansiklopedisi.org.tr/bekayi
+2026-11-30 | web-wikidata-dates-4 | bekayi born 1500 gregorian year <- Wikidata Q135679268 P569 rev 2571138667 refs P854=https://islamansiklopedisi.org.tr/bekayi
+2026-11-30 | web-wikidata-dates-4 | bolevi-isa-efendi died 1715-09-21 (1127-09-22 AH, derived) gregorian day <- Wikidata Q135512302 P570 rev 2462223315 refs P854=https://islamansiklopedisi.org.tr/bolevi-isa-efendi
+2026-11-30 | web-wikidata-dates-4 | bolevi-isa-efendi born 1637 gregorian year <- Wikidata Q135512302 P569 rev 2462223315 refs P854=https://islamansiklopedisi.org.tr/bolevi-isa-efendi
+2026-11-30 | web-wikidata-dates-4 | bostan-celebi born 1498 gregorian year <- Wikidata Q136121748 P569 rev 2480610490 refs P854=https://islamansiklopedisi.org.tr/bostan-celebi
+2026-11-30 | web-wikidata-dates-5 | bunyamin-ayashi died 1520 gregorian year <- Wikidata Q136333631 P570 rev 2490399771 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-5 | catalsakal-mustafa-efendi died 1709-09-12 (1121-07-07 AH, derived) gregorian day <- Wikidata Q136093642 P570 rev 2462226114 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-catalsakal
+2026-11-30 | web-wikidata-dates-5 | cavuszade-cemalettin born 1870-12-28 (1287-10-04 AH, derived) gregorian day <- Wikidata Q1262170 P569 rev 2521446332 refs P248=Q19938912, P854=https://islamansiklopedisi.org.tr/mehmed-cemaleddin-causevic
+2026-11-30 | web-wikidata-dates-5 | chalak-ahmed-efendi died 1711 gregorian year <- Wikidata Q136126061 P570 rev 2462227719 refs P854=https://islamansiklopedisi.org.tr/ahmed-efendi-calak
+2026-11-30 | web-wikidata-dates-5 | chalak-ahmed-efendi born 1641 gregorian year <- Wikidata Q136126061 P569 rev 2462227719 refs P854=https://islamansiklopedisi.org.tr/ahmed-efendi-calak
+2026-11-30 | web-wikidata-dates-5 | comlekcizade-receb-celebi died 1692 gregorian year <- Wikidata Q136099448 P570 rev 2462226282 refs P854=https://islamansiklopedisi.org.tr/receb-celebi-comlekcizade
+2026-11-30 | web-wikidata-dates-5 | corlulu-zarifi died 1604~ gregorian year <- Wikidata Q136099374 P570 rev 2462226183 refs P854=https://islamansiklopedisi.org.tr/zarifi-corlulu
+2026-11-30 | web-wikidata-dates-5 | corlulu-zarifi born 1558 gregorian year <- Wikidata Q136099374 P569 rev 2462226183 refs P854=https://islamansiklopedisi.org.tr/zarifi-corlulu
+2026-11-30 | web-wikidata-dates-5 | damadzade-ahmed-efendi born 1665 gregorian year <- Wikidata Q116615933 P569 rev 2462151890 refs P854=https://islamansiklopedisi.org.tr/damadzade-ahmed-efendi
+2026-11-30 | web-wikidata-dates-5 | darwish-ahmed died 1715 gregorian year <- Wikidata Q136198263 P570 rev 2462223922 refs P854=https://islamansiklopedisi.org.tr/dervis-ahmed
+2026-11-30 | web-wikidata-dates-5 | darwish-mehmed died 1566 gregorian year <- Wikidata Q136126184 P570 rev 2462227734 refs P854=https://islamansiklopedisi.org.tr/dervis-mehmed
+2026-11-30 | web-wikidata-dates-5 | darwish-mehmed born 1520 gregorian year <- Wikidata Q136126184 P569 rev 2462227734 refs P854=https://islamansiklopedisi.org.tr/dervis-mehmed
+2026-11-30 | web-wikidata-dates-5 | darwish-shams-al-din died 1513 gregorian year <- Wikidata Q136168765 P570 rev 2462228672 refs P854=https://islamansiklopedisi.org.tr/dervis-semseddin
+2026-11-30 | web-wikidata-dates-5 | davud-i-qarsi died 1765-08 gregorian month <- Wikidata Q136109274 P570 rev 2462226721 refs P854=https://islamansiklopedisi.org.tr/davud-i-karsi
+2026-11-30 | web-wikidata-dates-5 | durmushzade-ahmed-efendi born 1665 gregorian year <- Wikidata Q136126063 P569 rev 2462227717 refs P854=https://islamansiklopedisi.org.tr/ahmed-efendi-durmuszade
+2026-11-30 | web-wikidata-dates-5 | dursun-bey died 1491~ gregorian year <- Wikidata Q136147667 P570 rev 2462227391 refs P854=https://islamansiklopedisi.org.tr/dursun-bey
+2026-11-30 | web-wikidata-dates-5 | dursun-bey born 1426 gregorian year <- Wikidata Q136147667 P569 rev 2462227391 refs P854=https://islamansiklopedisi.org.tr/dursun-bey
+2026-11-30 | web-wikidata-dates-5 | ebezade-mustafa-efendi died 1710 gregorian year <- Wikidata Q136099431 P570 rev 2462226247 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-ebezade
+2026-11-30 | web-wikidata-dates-5 | eginli-numan-efendi died 1755-01-18 (1168-04-04 AH, derived) gregorian day <- Wikidata Q136121739 P570 rev 2462227675 refs P854=https://islamansiklopedisi.org.tr/numan-efendi-eginli
+2026-11-30 | web-wikidata-dates-5 | emin-hilmi-efendi born 1831 gregorian year <- Wikidata Q130316179 P569 rev 2536826647 refs P854=https://islamansiklopedisi.org.tr/emin-hilmi-efendi
+2026-11-30 | web-wikidata-dates-5 | enis-mevlevi died 1746 gregorian year <- Wikidata Q136101528 P570 rev 2462226562 refs P854=https://islamansiklopedisi.org.tr/enis-mevlevi
+2026-11-30 | web-wikidata-dates-5 | eshrefzade-izzeddin-efendi died 1740-11-03 (1153-08-13 AH, derived) gregorian day <- Wikidata Q135670307 P570 rev 2462224731 refs P854=https://islamansiklopedisi.org.tr/izzeddin-efendi-esrefzade
+2026-11-30 | web-wikidata-dates-5 | eshrefzade-izzeddin-efendi born 1672 gregorian year <- Wikidata Q135670307 P569 rev 2462224731 refs P854=https://islamansiklopedisi.org.tr/izzeddin-efendi-esrefzade
+2026-11-30 | web-wikidata-dates-5 | evliya-celebi died 1682 gregorian year <- Wikidata Q202308 P570 rev 2574633603 refs P248=Q36578, P248=Q29861311, P854=https://islamansiklopedisi.org.tr/evliya-celebi, P248=Q101552639, P248=Q101552642, P248=Q105192847, P248=Q746368, P248=Q18029622
+2026-11-30 | web-wikidata-dates-5 | fakhr-al-mulk-ibn-khalaf born 0965 (0354 AH, refine-date qualifier) gregorian year <- Wikidata Q5431565 P569 rev 2533542600 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-5 | fakhr-i-jahan-khanum died 1858 gregorian year <- Wikidata Q5801372 P570 rev 2470237983 refs P854=https://digitalorientalist.com/2020/12/11/fingernail-art-three-dimensional-calligraphy-and-drawing-in-19th-century/
+2026-11-30 | web-wikidata-dates-5 | fasih-ahmed-dede died 1669 gregorian year <- Wikidata Q136198274 P570 rev 2462223933 refs P854=https://islamansiklopedisi.org.tr/fasih-ahmed-dede
+2026-11-30 | web-wikidata-dates-5 | ferdi died 1709-01-13 (1120-11-02 AH, derived) gregorian day <- Wikidata Q135679420 P570 rev 2554129293 refs P854=https://islamansiklopedisi.org.tr/ferdi
+2026-11-30 | web-wikidata-dates-5 | feyzullah-efendi-sani died 1745-03-04 (1158-01-30 AH, derived) gregorian day <- Wikidata Q116615866 P570 rev 2462151877 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade
+2026-11-30 | web-wikidata-dates-5 | feyzullah-efendi-sani born 1679 gregorian year <- Wikidata Q116615866 P569 rev 2462151877 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade
+2026-11-30 | web-wikidata-dates-5 | firdevsi-i-rumi born 1453 gregorian year <- Wikidata Q1418706 P569 rev 2572975738 refs P248=Q36578
+2026-12-01 | web-wikidata-dates-fix-1 | al-jarmuzi born/died and al-walwalji died reverted (Wikidata item is a namesake; QID lead for review); abu-jafar-al-khazin died 971~ marked debated beside the summary's c. 1010
+2026-11-30 | web-wikidata-dates-6 | fitnat-hanim born 1725 gregorian year <- Wikidata Q5455458 P569 rev 2567788941 refs P248=Q22811588
+2026-11-30 | web-wikidata-dates-6 | ghazzi-ahmed-efendi died 1738-01-27 (1150-10-06 AH, derived) gregorian day <- Wikidata Q136198265 P570 rev 2462223929 refs P854=https://islamansiklopedisi.org.tr/gazzi-ahmed-efendi
+2026-11-30 | web-wikidata-dates-6 | ghazzi-ahmed-efendi born 1644 gregorian year <- Wikidata Q136198265 P569 rev 2462223929 refs P854=https://islamansiklopedisi.org.tr/gazzi-ahmed-efendi
+2026-11-30 | web-wikidata-dates-6 | haci-ilbey died 1363 julian year <- Wikidata Q5637431 P570 rev 2490866631 refs P854=http://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=922
+2026-11-30 | web-wikidata-dates-6 | hadim-gurcu-mehmed-pasha born 1536 julian year <- Wikidata Q3820151 P569 rev 2562752165 refs P248=Q58357743
+2026-11-30 | web-wikidata-dates-6 | hamad-ibn-thuwayni born 1857 gregorian year <- Wikidata Q561747 P569 rev 2554056411 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-6 | hamidizade-jalili born 1488 gregorian year <- Wikidata Q136099406 P569 rev 2462226218 refs P854=https://islamansiklopedisi.org.tr/celili-hamidizade
+2026-11-30 | web-wikidata-dates-6 | hammuda-pasha-egir died 1782-05-31 (1196-06-18 AH, derived) gregorian day <- Wikidata Q136141315 P570 rev 2462227380 refs P854=https://islamansiklopedisi.org.tr/hammude-pasa
+2026-11-30 | web-wikidata-dates-6 | hammuda-pasha-egir born 1759-12-09 (1173-04-18 AH, derived) gregorian day <- Wikidata Q136141315 P569 rev 2462227380 refs P854=https://islamansiklopedisi.org.tr/hammude-pasa
+2026-11-30 | web-wikidata-dates-6 | hamza-ibn-turgut-aydini died 1571-07 gregorian month <- Wikidata Q136121531 P570 rev 2462227583 refs P854=https://islamansiklopedisi.org.tr/hamza-b-turgut-aydini
+2026-11-30 | web-wikidata-dates-6 | hasan-i-sabbah born 1037 (0428 AH, refine-date qualifier) julian year <- Wikidata Q124745907 P569 rev 2553822131 refs P248=Q113504685, P248=Q1139550, P854=http://www.iranicaonline.org/articles/hasan-sabbah, P854=https://web.archive.org/web/20240516003231/https://www.aljazeera.net/encyclopedia/2024/3/16/%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D8%B2%D8%B9%D9%8A%D9%85-%D8%B7%D8%A7%D8%A6%D9%81%D8%A9-%D8%A7%D9%84%D8%AD%D8%B4%D8%A7%D8%B4%D9%8A%D9%86
+2026-11-30 | web-wikidata-dates-6 | hasanbeyzade-ahmed-pasha born 1575 gregorian year <- Wikidata Q136174895 P569 rev 2462228722 refs P854=https://islamansiklopedisi.org.tr/hasanbeyzade-ahmed-pasa
+2026-11-30 | web-wikidata-dates-6 | hashimi-amir-osman-efendi born 1513 gregorian year <- Wikidata Q136108996 P569 rev 2462226659 refs P854=https://islamansiklopedisi.org.tr/hasimi-emir-osman-efendi
+2026-11-30 | web-wikidata-dates-6 | hayali-yi-evvel died 1524 gregorian year <- Wikidata Q136099381 P570 rev 2509113597 refs P854=https://islamansiklopedisi.org.tr/hayali-i-evvel
+2026-11-30 | web-wikidata-dates-6 | haydar-al-amuli born 1320 (0720 AH, refine-date qualifier) julian year <- Wikidata Q3128841 P569 rev 2572975538 refs P248=Q1139550
+2026-11-30 | web-wikidata-dates-6 | henry-corbin born 1903-04-14 (1321-01-16 AH, derived) gregorian day <- Wikidata Q467015 P569 rev 2557919072 refs P248=Q19938912, P248=Q100324112, P248=Q746368, P248=Q504063, P248=Q101207543, P248=Q29861311
+2026-11-30 | web-wikidata-dates-6 | hisham-ibn-al-kalbi born 0737 gregorian year <- Wikidata Q716228 P569 rev 2574805558 refs P248=Q101207543
+2026-11-30 | web-wikidata-dates-6 | hisim-ali-celebi died 1584 gregorian year <- Wikidata Q136121816 P570 rev 2462227699 refs P854=https://islamansiklopedisi.org.tr/ali-celebi-hisim
+2026-11-30 | web-wikidata-dates-6 | hisim-ali-celebi born 1527 gregorian year <- Wikidata Q136121816 P569 rev 2462227699 refs P854=https://islamansiklopedisi.org.tr/ali-celebi-hisim
+2026-11-30 | web-wikidata-dates-6 | hocazade-mehmed-enveri died 1695 gregorian year <- Wikidata Q136093634 P570 rev 2462225142 refs P854=https://islamansiklopedisi.org.tr/mehmed-enveri-hocazade
+2026-11-30 | web-wikidata-dates-6 | hunnad-ibn-al-sari born 0769 (0152 AH, refine-date qualifier) gregorian year <- Wikidata Q12250101 P569 rev 2565187299 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-6 | husam-al-din-bursawi died 1632 gregorian year <- Wikidata Q136355229 P570 rev 2490377019 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-6 | husamzade-mustafa-efendi died 1488 gregorian year <- Wikidata Q135468734 P570 rev 2462229904 refs P854=https://islamansiklopedisi.org.tr/husamzade-mustafa-efendi
+2026-11-30 | web-wikidata-dates-6 | ibn-abd-al-razzaq-efendi died 1726 (1138 AH, refine-date qualifier) gregorian year <- Wikidata Q124747799 P570 rev 2462190759 refs P854=https://islamansiklopedisi.org.tr/ibn-abdurrezzak, P248=Q113504685
+2026-11-30 | web-wikidata-dates-6 | ibn-abi-al-isba born 1198 julian year <- Wikidata Q27665721 P569 rev 2533235039 refs P854=https://al-maktaba.org/author/808
+2026-11-30 | web-wikidata-dates-6 | ibn-al-banna born 1256-12-29 (0654-12-10 AH, derived) julian day <- Wikidata Q293608 P569 rev 2567946405 refs P248=Q547473
+2026-11-30 | web-wikidata-dates-6 | ibn-al-haj-al-billifiqi born 1281 julian year <- Wikidata Q108758330 P569 rev 2533319282 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-6 | ibn-al-mudhhib died 1052 (0444 AH, refine-date qualifier) gregorian year <- Wikidata Q124745923 P570 rev 2441027159 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-al-mutaqqina died 1181 gregorian year <- Wikidata Q16126369 P570 rev 2566473683 refs P248=Q54919, P248=Q101207543
+2026-11-30 | web-wikidata-dates-7 | ibn-al-mutaqqina born 1104 gregorian year <- Wikidata Q16126369 P569 rev 2566473683 refs P248=Q54919, P248=Q101207543
+2026-11-30 | web-wikidata-dates-7 | ibn-al-sarraj born 0875 julian year <- Wikidata Q26849011 P569 rev 2535304335 refs P248=Q113869358
+2026-11-30 | web-wikidata-dates-7 | ibn-al-tilmidh born 1073~ (0465 AH, refine-date qualifier) gregorian year <- Wikidata Q2843364 P569 rev 2573006543 refs P248=Q13550863, P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-amir-al-shami born 0630 (0008 AH, refine-date qualifier) gregorian year <- Wikidata Q5671436 P569 rev 2562406177 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-bajja born 1095~ julian year <- Wikidata Q11362 P569 rev 2575292045 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-bassam born 1058 gregorian year <- Wikidata Q1400251 P569 rev 2554051948 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-dawud-al-hilli died 1340 gregorian year <- Wikidata Q28100701 P570 rev 2517554871 refs P248=Q54919
+2026-11-30 | web-wikidata-dates-7 | ibn-dawud-al-hilli born 1249 gregorian year <- Wikidata Q28100701 P569 rev 2517554871 refs P248=Q54919
+2026-11-30 | web-wikidata-dates-7 | ibn-faraj-historian died 1602 (1010 AH, refine-date qualifier) gregorian year <- Wikidata Q129394030 P570 rev 2533518608 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-furak born 0941~ julian year <- Wikidata Q12177901 P569 rev 2569997588 refs P248=Q23833686
+2026-11-30 | web-wikidata-dates-7 | ibn-hibban born 0883 gregorian year <- Wikidata Q4794354 P569 rev 2572734123 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-7 | ibn-ishaq born 0704 gregorian year <- Wikidata Q334847 P569 rev 2569958007 refs P248=Q13550863, P248=Q19938912
+2026-11-30 | web-wikidata-dates-7 | ibn-jan died 1672 (1083 AH, refine-date qualifier) gregorian year <- Wikidata Q124832067 P570 rev 2462188817 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-kamal-pasha born 1469-05-15 (0873-11-03 AH, derived) julian day <- Wikidata Q449254 P569 rev 2567270292 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-7 | ibn-kannan born 1663 gregorian year <- Wikidata Q29360046 P569 rev 2533308841 refs P854=https://islamansiklopedisi.org.tr/ibn-kennan
+2026-11-30 | web-wikidata-dates-7 | ibn-khallad-al-basri died 0933~ julian year <- Wikidata Q111630441 P570 rev 2462202869 refs P854=https://www.google.fr/books/edition/Histoire_de_la_philosophie_en_Islam/I0ANAAAAIAAJ?hl=fr&gbpv=1&dq=badawi+histoire+de+la+philosophie+en+islam&printsec=frontcover
+2026-11-30 | web-wikidata-dates-7 | ibn-majah born 0824 (0209 AH, refine-date qualifier) julian year <- Wikidata Q381469 P569 rev 2571580152 refs P248=Q80217221, P248=Q101207543, P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-malik-al-jayyani born 1204 (0600 AH, refine-date qualifier) julian year <- Wikidata Q716704 P569 rev 2565604137 refs P248=Q101207543, P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-nujaym born 1520 (0926 AH, refine-date qualifier) gregorian year <- Wikidata Q25539411 P569 rev 2573105524 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-qani-al-baghwi died 0929 (0317 AH, refine-date qualifier) julian year <- Wikidata Q12177806 P570 rev 2565196225 refs P248=Q12194101
+2026-11-30 | web-wikidata-dates-7 | ibn-qani-al-baghwi born 0829 (0214 AH, refine-date qualifier) julian year <- Wikidata Q12177806 P569 rev 2565196225 refs P248=Q12194101
+2026-11-30 | web-wikidata-dates-7 | ibn-rushd-al-jadd born 1058-12 julian month <- Wikidata Q3147456 P569 rev 2490510017 refs P248=Q3294867, P248=Q36578
+2026-11-30 | web-wikidata-dates-7 | ibn-sabin born 1217 gregorian year <- Wikidata Q2719051 P569 rev 2571537350 refs P248=Q101207543, P248=Q96071920, P854=http://www.pdcnet.org/collection/show?id=islamicphil_2012_0008_0094_0109&file_type=pdf
+2026-11-30 | web-wikidata-dates-7 | ibn-samun born 0912 (0300 AH, refine-date qualifier) gregorian year <- Wikidata Q97224321 P569 rev 2574608605 refs P248=Q36578, P248=Q113504685
+2026-11-30 | web-wikidata-dates-7 | ibn-wakil-al-aqlishi died 1154-11-11 (0549-09-03 AH, derived) julian day <- Wikidata Q55997606 P570 rev 2533163242 refs P248=Q60909659

@@ -11,6 +11,7 @@ import {
   GOODS_REACH,
   HOSPITAL_REACH,
   HOUSE_CAPACITY,
+  UPGRADABLE,
   HOUSE_CAPACITY_SERVED,
   MARKET_CAPACITY,
   MARKET_REACH,
@@ -260,6 +261,7 @@ export function plotInfo(s: State, plot: number): PlotInfo {
   const lines: Line[] = [];
   const near = (t: BuildingType, reach: number, needsWater = false) => of(s, t).some((b) => distance(plot, b) <= reach && (!needsWater || servedByWater(wet, b)));
   const reached = (reach: number) => houses.filter((h) => distance(plot, h) <= reach).length;
+  if (type && (s.upgraded ?? []).includes(plot)) lines.push({ id: "info_upgraded", vars: { upgrade: type }, tone: "good" });
   lines.push(served ? { id: "info_water_yes", tone: "good" } : { id: "info_water_no", tone: type === null || type === "market" || type === "school" || type === "granary" || type === "library" ? undefined : "warn" });
   switch (type) {
     case null:
@@ -358,7 +360,7 @@ export function plotProblems(s: State): PlotProblem[] {
 
 // ---- The planning overlay: which plots to tint for a tool ----------------------------------------------------------------
 
-export type Tool = "inspect" | "canal" | "demolish" | "endow" | BuildingType;
+export type Tool = "inspect" | "canal" | "demolish" | "endow" | "upgrade" | BuildingType;
 export const isBuilding = (tool: Tool): tool is BuildingType => (BUILDING_TYPES as string[]).includes(tool);
 export type Tint = "water" | "reach" | "served-house" | "unserved-house" | "new-water";
 
@@ -370,6 +372,14 @@ export function overlay(s: State, tool: Tool, hover: number | null, link: [numbe
   if (tool === "inspect" || tool === "demolish") return [];
   const wet = wateredPlots(s);
   const tinted = new Map<number, Tint>();
+  if (tool === "upgrade") {
+    // What is upgraded already, and what could be.
+    for (let p = 0; p < PLOTS; p++) {
+      const b = s.plots[p];
+      if (b && (UPGRADABLE as string[]).includes(b)) tinted.set(p, (s.upgraded ?? []).includes(p) ? "served-house" : "reach");
+    }
+    return [...tinted.entries()];
+  }
   if (tool === "endow") {
     // What is endowed already, and what could be.
     for (let p = 0; p < PLOTS; p++) {
@@ -421,7 +431,7 @@ export function aim(s: State, tool: Tool, plot: number | null, link: [number, nu
     return { command, preview: preview(s, command), dug: aFirst ? [link[0], link[1]] : [link[1], link[0]] };
   }
   if (plot === null) return { command: null, preview: null, dug: null };
-  const command: Command = tool === "demolish" ? { type: "demolish", plot } : tool === "endow" ? { type: "endow", plot } : { type: "build", building: tool, plot };
+  const command: Command = tool === "demolish" ? { type: "demolish", plot } : tool === "endow" ? { type: "endow", plot } : tool === "upgrade" ? { type: "upgrade", plot } : { type: "build", building: tool, plot };
   return { command, preview: preview(s, command), dug: null };
 }
 

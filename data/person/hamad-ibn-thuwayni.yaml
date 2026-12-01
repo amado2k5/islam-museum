@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [east-africa]
 periods: [period/colonial-era]
+born: { edtf: "1857", calendar: gregorian, precision: year, note: "From Wikidata Q561747 (P569, a statement with a reference: P248=Q19938912), item revision 2554056411, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1896", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/muscat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

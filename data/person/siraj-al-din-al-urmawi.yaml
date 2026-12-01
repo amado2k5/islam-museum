@@ -26,10 +26,11 @@ relations:
   - { type: died_in, target: place/konya, sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "Wikidata P20 place of death (Wikidata Q79857); al-Zirikli, al-A'lam, vol. 7 p. 166: died in the city of Konya" }
   - { type: lived_in, target: place/damascus, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "al-Zirikli, al-A'lam, vol. 7 p. 166: settled in Damascus" }
   - { type: lived_in, target: place/mosul, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium, note: "al-Zirikli, al-A'lam, vol. 7 p. 166: he studied in Mosul" }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/openiti-corpus]
 external_ids:
   wikidata: Q2784660
   viaf: "4026337"
+  openiti: "0682SirajDinUrmawi"
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, 15th ed. 2002, entry read in full from the local OpenITI text"

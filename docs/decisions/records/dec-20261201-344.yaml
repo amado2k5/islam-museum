@@ -1,0 +1,31 @@
+id: dec-20261201-344
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: d4e2e3993b32
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Should the 2025 al-Azhar Islamic Research Academy edition of Risala fi al-Mu'arrifat by Muhammad Abd al-Halim al-Safti (Silsilat Ihya' al-Turath 7/2, edited from the author's autograph in the library of the Faculty of Usul al-Din, foreword by Muhammad Abd al-Dayim al-Jundi, 104 pp., read in full from its Apple Vision OCR text on the microSD) be admitted as a new source record and cited by a new work record and a new person record?"
+options:
+  - "admit as a source record (status.review draft until a second reader) and cite it"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-061"
+  - "pages 1-104 read; title page p. 1, cataloguing p. 2, foreword pp. 5-9, manuscript and method pp. 11-12, manuscript images pp. 14-17, edited text pp. 21-98, editors' references pp. 99-101, contents pp. 103-104"
+  - "precedent: microsd-sifat-al-kalam-1 (dec-20261201-336), same series and publisher"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.838,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -1,6 +1,6 @@
 id: person/ahmad-amin
 aliases: [person/ahmed-amin]   # the same person filed twice; merged 17 Nov 2026 (ulama wave repair), the id still resolves
-external_ids: { wikidata: "Q2762564" }
+external_ids: { wikidata: "Q2762564", openiti: "1373AhmadAmin" }
 class: person
 label: { ar: "أحمد أمين", en: "Ahmad Amin", fr: "Ahmad Amin", es: "Ahmad Amin", ur: "احمد امین" }
 names:
@@ -29,7 +29,7 @@ faith:
     basis: unknown
     note: "Public figure within the Muslim world; al-Azhar-educated Egyptian intellectual; no sourced renunciation. The subject is Muslim by self-description and public context; no school or tradition is stated, so the value is recorded as unknown."
     sources: [source/wikipedia-ahmed-amin]
-sources: [source/duha-islam, source/encyclopaedia-of-islam-2, source/fajr-al-islam-dar-al-kitab-al-arabi-1969, source/wikidata-ahmad-amin, source/wikipedia-ahmed-amin]
+sources: [source/duha-islam, source/encyclopaedia-of-islam-2, source/fajr-al-islam-dar-al-kitab-al-arabi-1969, source/wikidata-ahmad-amin, source/wikipedia-ahmed-amin, source/openiti-corpus]
 provenance:
   layer: own-research
   source: "ضحى الإسلام لأحمد أمين ⁦(ط مؤسسة هنداوي)⁩"

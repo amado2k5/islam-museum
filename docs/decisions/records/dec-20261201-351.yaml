@@ -1,0 +1,34 @@
+id: dec-20261201-351
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 33f3b33bc6ba
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "media"
+mode: "conservative"
+question: "Al-Bayyumi's study and the foreword in 'Buhuth Islamiyya' characterise orientalists, Western 'priests', atheists and the Western media in disparaging terms, and Draz's riba paper says a text in the Torah restricting the ban on interest to the Hebrews is the cause of interest's survival in the world. Should the work page report these characterisations, or report only the arguments about Draz's scholarship, peace among religions and the law of loans, leaving the labels for other groups and the judgement on another religion's scripture out?"
+options:
+  - "report the arguments neutrally; leave the characterisations and the judgement on the Torah text out"
+  - "report them, attributed to al-Bayyumi, the foreword and Draz"
+evidence:
+  - "p. 26: mission students who write 'under suspicious guidance' to please orientalist supervisors"
+  - "p. 30: 'كهنة الغرب يختلقون مصادر زائفة'"
+  - "p. 31: 'اجترأ الملاحدة على تصوير الأديان'"
+  - "p. 7: Western media's distortion of Islam"
+  - "p. 77: the Torah text 'سببا ... في بقاء التعامل بالربا في العالم إلى اليوم'"
+  - "precedents: microsd-sifat-al-kalam-1, microsd-muarrifat-1 (classifications and characterisations of other groups left out)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.925,"top_precedent_id":"ruling-docs-delegation-library-tafsir-tabari-shakir-md-52","top_precedent_status":"founder-ruled","founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -3,7 +3,7 @@ class: place
 kind: province
 label: { en: "Kastamonu Province", ar: "ولاية قسطمونة", es: "Provincia de Kastamonu", fr: "Province de Kastamonu", ur: "کاسٹامونو صوبہ", tr: "Kasdemona Eyaleti", id: "Provinsi Kasdemona" }
 summary:
-  en: "Province in north-central Turkey."
+  en: "Province in north-central Turkey, recorded by the iDAI.gazetteer as an administrative unit named Kastamonu (Provinz) {cite:idai-gazetteer 2225037}."
   ar: "محافظة تُعرف بالإنجليزية باسم Kastamonu Province."
   es: "Provincia en el centro-norte de Turquía."
   fr: "Province du centre-nord de la Turquie."
@@ -15,5 +15,6 @@ regions: [anatolia-balkans]
 coordinates: [41.5194, 33.6897]
 coordinate_precision: approx
 coordinate_note: "Representative point from the Wikidata item."
-external_ids: { wikidata: "Q483191" }
+external_ids: { wikidata: "Q483191", idai: "2225037" }
+sources: [source/wikidata, source/idai-gazetteer]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

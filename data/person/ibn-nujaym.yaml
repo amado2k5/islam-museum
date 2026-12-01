@@ -18,6 +18,7 @@ summary:
   ur: "ابن نجیم - 'سمندر، عالم، اپنی عمر کا منفرد، تصدیق کرنے والوں اور مفتیوں کی مہر'؛ قاسم ب کا شاگرد قطلوبغہ اور الکراکی؛ البحر الرائق شرح کنز الدقائق، الاشبہ والنظیر، شرح المنار، لب الصل، ہزار اصول فوائد الزینیہ؛ بدھ 970 رجب کو وفات پائی۔ 358}۔"
   tr: "Şeyh Zain al-Din bin İbrahim el-Masri el-Hanafi, döneminin bilgin, eşsiz ve bilge, uygulayan alimlerin başı, erdemlilerin rol modeli ve araştırmacılar ile müftülerin mührü olan biri; alim Kasım bin Kutlubgha, el-Burhan el-Karaki, el-Emin bin Abdül-Al ve diğerlerinin yanında eğitim aldı. Hanefi fikıhında en başından itibaren risaleler, olaylar ve olaylar yazdı ve el-Kanz el-Reyiq'i açıkladı; bu adı el-Bahr el-Raiq İcara kitabı, el-Eşbah vel-Nazeir kitabı, Sharh al-Manar prensipler kitabı, İbn el-Humam'ın 'Ludb al-Usul' (ilkelerin kurtuluşuyla kısaltılmış) kitabı, binlerce ilke içeren Hanefi fıkhatı 'Al-Fawa'id al-Zainiya' kitabı, el-Hidayah üzerine bir şerh, Cami'l-Fusululin üzerine kenar tefsiri ve diğerlerine ulaştı; 978 Hicri yılında, Rajab Çarşamba sabahı vefat etti."
   id: "Sheikh Zain al-Din bin Ibrahim al-Masri al-Hanafi, imam ulama, bijaksana dan unik pada zamannya, pemimpin para ulama yang bertaat, panutan bagi para peluhur, serta lambang para peneliti dan mufti; ia belajar di bawah bimbingan ulama Qasim ibn Qutlubgha, al-Burhan al-Karaki, al-Amin ibn Abd al-Aal, dan lainnya. Ia menulis risalah, kejadian, dan peristiwa dalam yurisprudensi Hanafi sejak awal, dan menjelaskan al-Kanz al-Rayiq, yang ia sebut al-Bahr al-Raiq, yang mencapai akhir kitab Ijarah, kitab al-Ashbah wal-Naza'ir, buku Sharh al-Manar dalam prinsip, buku 'Ludb al-Usul' (diringkas oleh pembebasan prinsip-prinsip) oleh Ibn al-Humam, buku 'Al-Fawa'id al-Zainiya' dalam yurisprudensi Hanafi, yang memuat seribu prinsip lebih, komentar tentang al-Hidayah, komentar marginal tentang Jami' al-Fusululin, dan lainnya; ia meninggal pada pagi hari Rabu, Rajab pada tahun 978 H."
+born: { edtf: "1520", hijri: "0926", calendar: gregorian, precision: year, note: "From Wikidata Q25539411 (P569, a statement with a reference: P248=Q36578), item revision 2573105524, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 died: { edtf: "1563-02~", hijri: "0970-07", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي ضحى الأربعاء من رجب 970؛ التحويل مشتق {cite:shadharat-dhahab p. 358}", sources: [source/shadharat-dhahab] }
 relations:
   - { type: born_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
@@ -29,7 +30,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch92
 external_ids: { wikidata: "Q25539411" }
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wikidata]
 status:
   review: published
   completeness: 3

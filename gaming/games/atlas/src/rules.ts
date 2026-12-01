@@ -148,3 +148,56 @@ export function centuryTally(s: AtlasState): { right: number; made: number } {
 export function shareMarks(s: AtlasState): string {
   return s.results.map((r) => (r.points >= 900 ? "●" : r.points >= 500 ? "◐" : r.points > 0 ? "○" : "·")).join(" ");
 }
+
+/**
+ * Practice by era or by region (the GDD's regional and era modes, 1 December 2026). An era is a span of Common Era
+ * years; a region is the museum region of the round's place. Only choices that can fill a whole game are offered.
+ */
+export const ERAS: ReadonlyArray<readonly [number, number]> = [
+  [1, 899],
+  [900, 1199],
+  [1200, 1499],
+  [1500, 1799],
+  [1800, 2100],
+];
+export interface PracticeChoice {
+  /** Index into ERAS, or null for any era. */
+  era: number | null;
+  /** Museum region slug, or null for any region. */
+  region: string | null;
+}
+export function practiceFilter(pack: AtlasPack, c: PracticeChoice): (r: PackRound) => boolean {
+  const span = c.era === null ? null : ERAS[c.era];
+  return (r) => (!span || (r.year >= span[0] && r.year <= span[1])) && (c.region === null || pack.places[r.place]?.region === c.region);
+}
+/** Places a choice can draw on: a choice with fewer than a game's worth is not offered. */
+export function practicePlaces(pack: AtlasPack, c: PracticeChoice): number {
+  const f = practiceFilter(pack, c);
+  return new Set(pack.rounds.filter(f).map((r) => r.place)).size;
+}
+/** The regions that can fill a practice game on their own, most places first. */
+export function practiceRegions(pack: AtlasPack): string[] {
+  const n = new Map<string, Set<number>>();
+  for (const r of pack.rounds) {
+    const g = pack.places[r.place]?.region;
+    if (!g) continue;
+    if (!n.has(g)) n.set(g, new Set());
+    n.get(g)!.add(r.place);
+  }
+  return [...n].filter(([, s]) => s.size >= ROUNDS_PER_GAME).sort((a, b) => b[1].size - a[1].size || a[0].localeCompare(b[0])).map(([g]) => g);
+}
+
+/**
+ * The archive of past days (1 December 2026): the `n` days before `todayIso`, newest first, never before the pack's
+ * schedule begins and never a day still to come.
+ */
+export function pastDays(pack: AtlasPack, todayIso: string, n = 14): string[] {
+  const out: string[] = [];
+  const [y, m, d] = todayIso.split("-").map(Number);
+  for (let k = 1; k <= n; k++) {
+    const iso = new Date(Date.UTC(y!, m! - 1, d! - k)).toISOString().slice(0, 10);
+    if (daysBetween(pack.schedule.start, iso) < 0) break;
+    out.push(iso);
+  }
+  return out;
+}

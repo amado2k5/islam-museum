@@ -25,9 +25,11 @@ occupations:
     status: historical
     note: "merge-map link from role 'shaykh-al-islam', Job Browser linking wave"
     sources: [source/dawlat-uthmaniyya-salabi]
+born: { edtf: "1679", calendar: gregorian, precision: year, note: "From Wikidata Q116615866 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade), item revision 2462151877, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1745-03-04", hijri: "1158-01-30", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q116615866 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade), item revision 2462151877, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
 external_ids:
   wikidata: Q116615866
 provenance:

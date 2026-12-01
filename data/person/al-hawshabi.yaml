@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/modern-era]
-sources: [source/al-aalam]
+died: { edtf: "1922", hijri: "1340", calendar: gregorian, precision: year, note: "From Wikidata Q125098819 (P570, a statement with a reference: P248=Q113504685), item revision 2556028359, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q125098819
 provenance:

@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/abbasid-fragmentation]
-sources: [source/bosworth-new-islamic-dynasties-1996]
+died: { edtf: "0889", calendar: gregorian, precision: year, note: "From Wikidata Q22930879 (P570, a statement with a reference: P248=Q36578), item revision 2568457481, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+sources: [source/bosworth-new-islamic-dynasties-1996, source/wikidata]
 external_ids:
   wikidata: Q22930879
 provenance:

@@ -30,6 +30,7 @@ occupations:
     status: historical
     note: "merge-map link from role 'historian', Job Browser linking wave 45"
     sources: [source/al-aalam, source/wikidata]
+born: { edtf: "1281", calendar: julian, precision: year, note: "From Wikidata Q108758330 (P569, a statement with a reference: P248=Q36578), item revision 2533319282, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/velefique, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/almeria, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

@@ -36,9 +36,10 @@ occupations:
 relations:
   - { type: born_in, target: place/naraq, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q644686)" }
   - { type: died_in, target: place/najaf, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q168193)" }
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/wikishia-mulla-mahdi-naraqi]
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/wikishia-mulla-mahdi-naraqi, source/openiti-corpus]
 external_ids:
   wikidata: Q6400779
+  openiti: "1209MuhammadMahdiNaraqi"
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, 15th ed. 2002, entry read in full from the local OpenITI text"

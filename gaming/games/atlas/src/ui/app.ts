@@ -1,10 +1,11 @@
 // The Atlas screen: one panel beside the globe. It holds no rules: every decision is src/rules.ts, and this file
 // only shows state, collects a guess and stores the result on this device.
+import { Effects } from "@im/audio/effects";
 import { loadMusicStrings, musicControl } from "@im/audio/control";
 import { MUSIC_AVAILABLE, MUSIC_BASE, MusicPlayer } from "@im/audio/player";
 import en from "../../i18n/en.json";
 import { LANGS, decodePack, type AtlasPack, type Lang, type PackFile, type PackLabels } from "../pack";
-import { REGION_HINT_COST, ROUNDS_PER_GAME, TOLERANCE_KM, centuryTally, dailyRounds, isOver, maxPoints, newGame, practiceRounds, shareMarks, step, totalPoints, type AtlasState, type GameMode } from "../rules";
+import { ERAS, MAX_ROUND_POINTS, REGION_HINT_COST, ROUNDS_PER_GAME, TOLERANCE_KM, centuryTally, pastDays, practiceFilter, practicePlaces, practiceRegions, type PracticeChoice, dailyRounds, isOver, maxPoints, newGame, practiceRounds, shareMarks, step, totalPoints, type AtlasState, type GameMode } from "../rules";
 import { SAVE_KEY, emptySave, readSave, resumable, writeSave, type AtlasSave } from "../save";
 import { probeWebGPU } from "@im/kernel/capability";
 import { Globe, LAND } from "./globe";
@@ -124,6 +125,19 @@ async function main(): Promise<void> {
   const zoom = el("div", { class: "zoom" }, el("button", { type: "button", textContent: "+", ariaLabel: strings.zoom_in, onclick: () => globe.zoomBy(1.4) }), el("button", { type: "button", textContent: "−", ariaLabel: strings.zoom_out, onclick: () => globe.zoomBy(1 / 1.4) }));
   document.getElementById("app")!.append(zoom);
   // The soundtrack is the museum's own. Atlas opens with "Fourteen Centuries" and the suite follows in order.
+  // Sound effects, made in the browser (the shared kit of @im/audio/effects): a chime for a close guess, a soft tap for
+  // a far one, water for a miss, and a closing chord at the end. Their own switch, kept with the other games'.
+  const effects = new Effects();
+  const effectsBtn = el("button", { type: "button", id: "effects-toggle", textContent: effects.on ? strings.effects_on : strings.effects_off });
+  effectsBtn.addEventListener("click", () => {
+    effects.set(!effects.on);
+    effectsBtn.setAttribute("aria-pressed", String(effects.on));
+    effectsBtn.textContent = effects.on ? strings.effects_on : strings.effects_off;
+    if (effects.on) effects.play("tap");
+  });
+  effectsBtn.setAttribute("aria-pressed", String(effects.on));
+  const effectsBox = el("div", { class: "effects-corner" }, effectsBtn);
+  document.getElementById("app")!.append(effectsBox);
   const music = new MusicPlayer({ base: MUSIC_BASE, first: "fourteen-centuries", forceOff: query.get("music") === "off" || !MUSIC_AVAILABLE });
   if (MUSIC_AVAILABLE) {
     const musicBox = el("div", { class: "music-corner" });
@@ -131,6 +145,12 @@ async function main(): Promise<void> {
     document.getElementById("app")!.append(musicBox);
   }
 
+  // Practice by era or region: from the address (?era=0..4, ?region=<slug>) or the end screen's choice.
+  const eraAsked = query.has("era") ? Number(query.get("era")) : NaN;
+  const choice: PracticeChoice = { era: Number.isInteger(eraAsked) && eraAsked >= 0 && eraAsked < ERAS.length ? eraAsked : null, region: query.get("region") || null };
+  const regionsOffered = practiceRegions(pack);
+  if (choice.region && !regionsOffered.includes(choice.region)) choice.region = null;
+  const choiceFills = () => practicePlaces(pack, choice) >= ROUNDS_PER_GAME;
   const start = (mode: GameMode) => {
     if (mode === "daily") {
       const date = todayUtc();
@@ -139,7 +159,8 @@ async function main(): Promise<void> {
     } else {
       save.practice += 1;
       storeSave(save);
-      state = newGame(pack, "practice", `p${save.practice}`, practiceRounds(pack, `${save.practice}:${todayUtc()}`));
+      const narrowed = (choice.era !== null || choice.region !== null) && choiceFills();
+      state = newGame(pack, "practice", `p${save.practice}`, practiceRounds(pack, `${save.practice}:${todayUtc()}`, narrowed ? practiceFilter(pack, choice) : undefined));
     }
     century = null;
     revealed = false;
@@ -153,6 +174,33 @@ async function main(): Promise<void> {
     }
   };
 
+  /** Past days: each earlier day's challenge can be played or looked back on; a day played shows its score. */
+  const archive = () => {
+    const days = pastDays(pack, new Date().toISOString().slice(0, 10));
+    if (!days.length) return null;
+    const link = (iso: string) => {
+      const played = save.daily[iso];
+      const href = `?lang=${lang}&date=${iso}`;
+      return el("li", {}, el("a", { href }, el("bdi", { dir: "ltr", textContent: iso })), played && isOver(played) ? el("span", { class: "note", textContent: ` · ${t("of_max", { points: num(totalPoints(played)), max: num(maxPoints(played)) })}` }) : null);
+    };
+    return el("details", { class: "archive" }, el("summary", { textContent: strings.past_days }), el("ul", { class: "plain" }, ...days.map(link)));
+  };
+  /** The practice game's era and region, chosen on the end screen. A choice too narrow for a game is said so. */
+  const practiceOptions = () => {
+    const note = el("p", { class: "note", id: "practice-few", hidden: choiceFills(), textContent: strings.practice_too_few });
+    const sync = () => {
+      note.hidden = choiceFills();
+      const go = document.getElementById("practice-go") as HTMLButtonElement | null;
+      if (go) go.disabled = !choiceFills();
+    };
+    const era = el("select", { id: "practice-era", onchange: (e: Event) => { const v = (e.target as HTMLSelectElement).value; choice.era = v === "" ? null : Number(v); sync(); } },
+      el("option", { value: "", textContent: strings.any_era }),
+      ...ERAS.map(([a, b], i) => { const o = el("option", { value: String(i), textContent: t("century_range", { from: year(a), to: year(b), ce: labels.terms.ce }) }); if (choice.era === i) o.selected = true; return o; }));
+    const region = el("select", { id: "practice-region", onchange: (e: Event) => { const v = (e.target as HTMLSelectElement).value; choice.region = v || null; sync(); } },
+      el("option", { value: "", textContent: strings.any_region }),
+      ...regionsOffered.map((g) => { const o = el("option", { value: g, textContent: labels.regions[g] ?? g }); if (choice.region === g) o.selected = true; return o; }));
+    return el("div", { class: "row gap practice-options" }, el("label", {}, strings.practice_era, " ", era), el("label", {}, strings.practice_region, " ", region), note);
+  };
   const header = () =>
     el(
       "div",
@@ -232,6 +280,8 @@ async function main(): Promise<void> {
           const p = globe.getPin();
           if (!p) return;
           state = step(pack, state, { type: "guess", lat: p[0], lon: p[1], century });
+          const got = state.results[state.results.length - 1]?.points ?? 0;
+          effects.play(isOver(state) ? "season" : got >= MAX_ROUND_POINTS * 0.6 ? "coin" : got > 0 ? "tap" : "water");
           persist();
           revealed = true;
           globe.reveal(place.lat, place.lon);
@@ -304,7 +354,9 @@ async function main(): Promise<void> {
       el("div", { class: "marks", textContent: shareMarks(state), role: "img", ariaLabel: t("of_max", { points: num(totalPoints(state)), max: num(maxPoints(state)) }) }),
       tally.made > 0 ? el("p", { class: "note", textContent: t("centuries_right", { right: tally.right, made: tally.made }) }) : null,
       state.mode === "daily" ? el("p", { class: "note", textContent: strings.played_today }) : null,
-      el("div", { class: "row gap" }, state.mode === "daily" ? share : null, el("button", { type: "button", textContent: state.mode === "daily" ? strings.play_practice : strings.new_practice, onclick: () => start("practice") }), state.mode === "practice" ? el("button", { type: "button", textContent: strings.play_daily, onclick: () => start("daily") }) : null),
+      practiceOptions(),
+      archive(),
+      el("div", { class: "row gap" }, state.mode === "daily" ? share : null, el("button", { type: "button", id: "practice-go", textContent: state.mode === "daily" ? strings.play_practice : strings.new_practice, onclick: () => start("practice") }), state.mode === "practice" ? el("button", { type: "button", textContent: strings.play_daily, onclick: () => start("daily") }) : null),
       el("p", { class: "note", textContent: strings.sourced }),
       el("p", { class: "note", textContent: strings.local_score }),
     );

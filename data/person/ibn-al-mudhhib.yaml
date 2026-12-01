@@ -9,6 +9,7 @@ label:
 roles: [muhaddith]
 gender: male
 born: { edtf: "0966~", hijri: "0355", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة 355هـ؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.35}", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
+died: { edtf: "1052", hijri: "0444", calendar: gregorian, precision: year, note: "From Wikidata Q124745923 (P570, a statement with a reference: P248=Q113504685), item revision 2441027159, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 summary:
   ar: "الحسن بن علي بن محمد التميمي أبو علي ابن المذهب ⁦(355–444هـ)⁩، راوي مسند الإمام أحمد وواعظ بغدادي؛ توفي سنة 444هـ ⁦(1052م)⁩."
   en: "Al-Hasan Ibn al-Mudhhib (966–1052), Baghdadi transmitter of Imam Ahmad's Musnad and preacher."
@@ -20,7 +21,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/al-aalam, source/fadail-sahaba-ahmad-wasi-allah-1999]
+sources: [source/al-aalam, source/fadail-sahaba-ahmad-wasi-allah-1999, source/wikidata]
 external_ids:
   wikidata: Q124745923
 provenance:

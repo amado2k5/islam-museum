@@ -1,22 +1,44 @@
 id: work/al-munqidh-min-al-dalal
 class: work
 kind: book
-label: { ar: "المنقذ من الضلال", en: "Al-Munqidh min al-Dalal", es: "Al-Munqidh min al-Dalal", fr: "Al-Munqidh min al-Dalal", ur: "المنقد من الدلال", tr: "Yanlış Yönlendirmeden Kurtarıcı", id: "Sang Penyelamat dari Kekeliruan" }
+label: { ar: "المنقذ من الضلال", en: "Al-Munqidh min al-Dalal (Deliverance from Error)", es: "Al-Munqidh min al-Dalal (La liberación del error)", fr: "Al-Munqidh min al-Dalal (Erreur et délivrance)", ur: "المنقذ من الضلال", tr: "el-Munkız mine'd-Dalâl (Dalâletten Kurtuluş)", id: "Al-Munqidh min al-Dalal (Penyelamat dari Kesesatan)" }
 summary:
-  ar: "بطاقة أولية للمنقذ من الضلال للغزالي، سيرته العقلية ودفاعه عن التصوف؛ لم تُراجع مصادره على الصفحة بعد."
-  en: "Draft card for al-Ghazali's al-Munqidh min al-dalal, his intellectual memoir and defense of the Sufi path; its sources are not yet checked on the page."
-  es: "Boceto de ficha para al-Munqidh min al-dalal de al-Ghazali, su memoria intelectual y defensa del camino sufí; sus fuentes aún no han sido verificadas en la página."
-  fr: "Fiche de brouillon pour al-Munqidh min al-dalal d'al-Ghazali, ses mémoires intellectuelles et sa défense de la voie soufie; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "الغزالی کے المنقد من الدلال کے لیے ڈرافٹ کارڈ، ان کی فکری یادداشت اور صوفی راہ کے دفاع؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "Al-Ghazali'nin yanlış yönlendirmesinden kurtarıcı için ön kart, entelektüel biyografisi ve Sufizm savunusu; sayfadaki kaynaklar henüz gözden geçirilmedi."
-  id: "Kartu awal untuk penyelamat dari kekeliruan oleh Al-Ghazali, biografi intelektualnya dan pembelaan terhadap Sufisme; sumber-sumbernya di halaman belum ditinjau."
+  ar: "رسالة الغزالي في حكاية طلبه اليقين: شكّه في الحس والعقل، وامتحانه الكلام والفلسفة ومذهب التعليم، واختياره طريق الصوفية، وخروجه من بغداد سنة 488هـ، وعودته إلى التدريس في نيسابور سنة 499هـ."
+  en: "Al-Ghazali's account of his search for certainty: his doubt of the senses and of reason, his testing of kalam, philosophy and the doctrine of ta'lim, his choice of the Sufi path, his departure from Baghdad in 488 AH and his return to teaching at Nishapur in 499 AH."
+  ur: "الغزالی کا رسالہ جس میں وہ یقین کی تلاش بیان کرتے ہیں: حس اور عقل میں ان کا شک، علم کلام، فلسفہ اور مذہب تعلیم کی جانچ، صوفیہ کی راہ کا انتخاب، 488ھ میں بغداد سے روانگی اور 499ھ میں نیشاپور میں تدریس کی طرف واپسی۔"
+  fr: "Le récit par al-Ghazali de sa quête de la certitude : son doute envers les sens et la raison, son examen du kalam, de la philosophie et de la doctrine du ta'lim, son choix de la voie soufie, son départ de Bagdad en 488 H et son retour à l'enseignement à Nichapour en 499 H."
+  es: "El relato de al-Ghazali de su búsqueda de la certeza: su duda sobre los sentidos y la razón, su examen del kalam, la filosofía y la doctrina del ta'lim, su elección de la vía sufí, su salida de Bagdad en 488 H y su regreso a la enseñanza en Nishapur en 499 H."
+  tr: "Gazâlî'nin kesinlik arayışını anlattığı risale: duyulara ve akla dair şüphesi, kelâmı, felsefeyi ve ta'lîm mezhebini sınaması, sûfîlerin yolunu seçmesi, 488'de Bağdat'tan ayrılışı ve 499'da Nişabur'da derse dönüşü."
+  id: "Risalah al-Ghazali tentang pencariannya akan keyakinan: keraguannya terhadap indra dan akal, pengujiannya atas ilmu kalam, filsafat dan mazhab ta'lim, pilihannya atas jalan kaum sufi, kepergiannya dari Bagdad pada 488 H dan kembalinya mengajar di Nisyapur pada 499 H."
 wings: []
-sources: [source/al-aalam]
+relations:
+  - { type: authored_by, target: person/al-ghazali-abu-hamid, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: critic_of, target: concept/falsafa, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: concept/ilm-al-kalam, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: concept/tasawwuf, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: concept/nubuwwa, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: concept/tajdid, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: work/tahafut-al-falasifa, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: work/faysal-al-tafriqa, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: work/al-qistas-al-mustaqim, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: work/kimiya-i-saadat, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: work/qut-al-qulub, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: work/rasail-ikhwan-al-safa, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: person/ibn-sina, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: person/al-farabi, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: person/aristutalis, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: person/al-harith-al-muhasibi, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: person/ahmad-ibn-hanbal, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: place/baghdad, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: place/damascus, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: place/jerusalem, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: mentions, target: place/nishapur, sources: [source/munqidh-ghazali-site-2002] }
+sources: [source/al-aalam, source/munqidh-ghazali-site-2002]
 external_ids: { wikidata: "Q6417961" }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; work attested — entry not yet checked on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+  source: "source/munqidh-ghazali-site-2002, pp. 1-52 (labels, summaries and relations); earlier card: Wikidata candidate (wikidata-import-wave2, Devin SWE-2 High)"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-munqidh-1
+status: { review: published, completeness: 3, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }

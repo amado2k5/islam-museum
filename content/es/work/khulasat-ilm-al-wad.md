@@ -1,0 +1,49 @@
+---
+id: work/khulasat-ilm-al-wad
+lang: es
+source_lang: ar
+translators: ['microsd-books lane (Claude Code subagent, claude-sonnet-5-5)']
+provenance: {generated_by: 'microsd-books lane (Claude Code subagent)', model: claude-sonnet-5-5, run: microsd-khulasat-wad-1, source: 'source/khulasat-ilm-al-wad-azhar-2025, pp. 1-64'}
+---
+## En resumen
+*Khulasat Ilm al-Wad* («Compendio de la ciencia de la institución del lenguaje») es un tratado didáctico de [[person/yusuf-al-dijwi|Yusuf al-Dijwi]] sobre el *ilm al-wad'*, la ciencia que estudia cómo una palabra árabe se asigna a su significado. Lo escribió en 1917 para los alumnos de los institutos religiosos; presentado al comité de libros de [[building/al-azhar|al-Azhar]], fue aprobado el 13 de febrero de 1920 e incluido en el programa de al-Azhar y sus institutos {cite:khulasat-ilm-al-wad-azhar-2025 p. 1} {cite:khulasat-ilm-al-wad-azhar-2025 p. 13} {cite:khulasat-ilm-al-wad-azhar-2025 p. 17}. La Academia de Investigación Islámica lo reeditó en 1447 H / 2025 {cite:khulasat-ilm-al-wad-azhar-2025 p. 1} {cite:khulasat-ilm-al-wad-azhar-2025 p. 2}.
+
+## Su lugar en la ciencia del wad'
+El prólogo de la edición cuenta el ilm al-wad' entre las ciencias árabes y dice que su importancia está en ser base para comprender las ciencias lingüísticas y religiosas, la teoría jurídica y la lógica {cite:khulasat-ilm-al-wad-azhar-2025 p. 5}. Señala *al-Risala al-Adudiyya* de [[person/adud-al-din-al-iji|Adud al-Din al-Iji]] (m. 756 H) como la piedra angular del campo, muy comentada: entre sus comentarios están los de [[person/ali-qushji|Ala' al-Din al-Qushji]] (m. 879 H) y de Abu al-Qasim al-Laythi al-Samarqandi (m. 888 H), este último glosado por Muhammad ibn Ahmad ibn Arafa al-Dasuqi y por Shams al-Din Muhammad ibn Salim al-Hifnawi, jeque de al-Azhar (m. 1181 H) {cite:khulasat-ilm-al-wad-azhar-2025 p. 6}. En el propio texto, al-Dijwi remite al tratado de al-Adud sobre el sentido de los demostrativos, los relativos, los pronombres y las partículas {cite:khulasat-ilm-al-wad-azhar-2025 p. 40}.
+
+En su prefacio, al-Dijwi dice que escribió el compendio para los alumnos de los institutos religiosos, con mucha explicación y verificación para que el alumno captara los secretos de las cuestiones y el espíritu de las reglas; no lo ató a una redacción fija, para que aprendiera a partir del sentido comprendido y no de frases memorizadas, y siguió el programa de esos institutos {cite:khulasat-ilm-al-wad-azhar-2025 p. 17}.
+
+## Definición y divisiones
+Al-Dijwi define el *wad'* como la asignación de una palabra a un significado de modo que quien conoce esa asignación entienda de ella el significado, y la ciencia del wad' como el estudio de la palabra árabe según que su asignación sea individual o genérica, particular o general. En nota dice que explicar el sentido literal y el figurado, o los significados de las palabras, es tarea lexicográfica y no utilidad de esta ciencia, contra el parecer de algunos {cite:khulasat-ilm-al-wad-azhar-2025 p. 18}. Divide luego el wad' de varias maneras:
+
+- **Individual y genérico**: individual cuando se considera la palabra misma, como *Zayd* e *insan* (ser humano); genérico cuando la palabra cae bajo una regla general, como cuando toda palabra del patrón *fa'il* se asigna a una persona con un acto atribuido a ella. Los derivados, las figuras, las metonimias y las expresiones compuestas son de asignación genérica {cite:khulasat-ilm-al-wad-azhar-2025 p. 19} {cite:khulasat-ilm-al-wad-azhar-2025 p. 20} {cite:khulasat-ilm-al-wad-azhar-2025 p. 21}.
+- **Literal e interpretativo**: literal cuando la palabra significa por sí misma, interpretativo cuando significa mediante un indicio; las figuras y metonimias son, pues, interpretativas, y la asignación interpretativa es siempre genérica {cite:khulasat-ilm-al-wad-azhar-2025 p. 23}.
+- **Según el significado asignado**: particular para particular, general para general y general para particular {cite:khulasat-ilm-al-wad-azhar-2025 p. 25}.
+- **Universal y particular** según lo significado: cuatro clases de palabras significan un universal (el nombre verbal, el nombre genérico, el verbo y el derivado) y cinco un particular (nombres propios de personas, demostrativos, pronombres, relativos y partículas) {cite:khulasat-ilm-al-wad-azhar-2025 p. 31} {cite:khulasat-ilm-al-wad-azhar-2025 p. 40}.
+
+Trata después del nombre genérico, el derivado, las diferencias entre el verbo y los demás derivados, los nombres determinados e indeterminados y las partículas {cite:khulasat-ilm-al-wad-azhar-2025 p. 33} {cite:khulasat-ilm-al-wad-azhar-2025 p. 34} {cite:khulasat-ilm-al-wad-azhar-2025 p. 38} {cite:khulasat-ilm-al-wad-azhar-2025 p. 42} {cite:khulasat-ilm-al-wad-azhar-2025 p. 47}.
+
+## El «compendio excelente»: siete clases de wad'
+Al-Dijwi dice que el programa del alumno termina aquí y añade un «compendio excelente» con el espíritu de todas las divisiones, en el que el wad' tiene siete clases {cite:khulasat-ilm-al-wad-azhar-2025 p. 51} {cite:khulasat-ilm-al-wad-azhar-2025 p. 52}:
+
+1. Individual, literal, particular para particular: nombres propios de personas y, según una opinión, nombres propios de géneros.
+2. Literal, individual, general para general: nombres verbales y sus nombres, nombres genéricos.
+3. Literal, individual, general para un significado particular: demostrativos, relativos, pronombres y partículas.
+4. Genérico, literal, particular para particular: casi inexistente, ilustrado solo con ejemplos hipotéticos.
+5. Genérico, literal, general para general: los derivados en raíz y patrón, salvo el patrón del verbo, y las expresiones compuestas de toda clase.
+6. Genérico, literal, general para particular: los patrones verbales, el nombre con el artículo *al-*, el vocativo, el dual, el plural, el diminutivo y el adjetivo de relación.
+7. Interpretativo y general, siempre genérico: figuras y metonimias.
+
+Advierte que el compendio sigue la opinión y el método habitual de los sabios tardíos, y que los antiguos incluían en lo general-para-general lo que los tardíos clasifican como general-para-particular, categoría que no aceptaban {cite:khulasat-ilm-al-wad-azhar-2025 p. 53}.
+
+## Las notas finales
+Al-Dijwi termina con notas sobre cuestiones discutidas, exponiendo las opiniones y dando su preferencia {cite:khulasat-ilm-al-wad-azhar-2025 p. 53} {cite:khulasat-ilm-al-wad-azhar-2025 p. 55}:
+
+- **Los nombres de las ciencias**: ¿nombres genéricos o nombres propios de géneros? Responde a dos objeciones: basta un conocimiento general para asignar un nombre propio, como un hombre nombra al hijo que va a nacer, y una ciencia queda fijada por la unidad de su objeto y de su fin {cite:khulasat-ilm-al-wad-azhar-2025 p. 53} {cite:khulasat-ilm-al-wad-azhar-2025 p. 54} {cite:khulasat-ilm-al-wad-azhar-2025 p. 55}.
+- **Nombre genérico y nombre propio de género**: adopta la opinión de al-Sabban: la quididad tiene un aspecto de determinación en sí y otro de generalidad; quien asignó miró al primero en el nombre propio de género y al segundo en el nombre genérico {cite:khulasat-ilm-al-wad-azhar-2025 p. 55}.
+- **El nombre indeterminado**: aquel cuyo significado no existe fuera de la mente, como el *anqa'* y el ogro, se asigna a un significado mental; cuando sus individuos existen fuera, hay tres opiniones: el significado exterior, el mental o ambos {cite:khulasat-ilm-al-wad-azhar-2025 p. 59}.
+- **Palabras asignadas a sí mismas**: expone la opinión de [[person/saad-al-din-al-taftazani|al-Sa'd al-Taftazani]], para quien las palabras se asignan a sus significados por intención y a sí mismas por extensión, y la respuesta de [[person/al-sharif-al-jurjani-ali-ibn-muhammad|al-Sayyid al-Sharif al-Jurjani]], según la cual los sonidos sin sentido serían palabras asignadas; la opinión de al-Sayyid, dice, es la preferida por los sabios verificadores {cite:khulasat-ilm-al-wad-azhar-2025 p. 59} {cite:khulasat-ilm-al-wad-azhar-2025 p. 60}.
+- **Quién instituyó el lenguaje**: da las dos opiniones, Dios o los seres humanos, y dice que la disputa concierne a los nombres genéricos como «hombre» y «león», no a los nombres propios como Zayd, Egipto o Bagdad, que todos atribuyen a los hombres. Su opinión es que el ser humano fue al principio inspirado con algunos nombres, o los recibió por revelación, según sus necesidades, y luego fue creando las palabras que eligió; por eso el léxico crece con la civilización y los oficios, y muchos inventos modernos carecen de nombre árabe {cite:khulasat-ilm-al-wad-azhar-2025 p. 60} {cite:khulasat-ilm-al-wad-azhar-2025 p. 61}. En nota cita a algunos sabios para quienes enseñar a Adán «todos los nombres» significa que Dios le otorgó Sus propios nombres, y considera muy improbable que se trate de los nombres de todas las cosas e inventos futuros {cite:khulasat-ilm-al-wad-azhar-2025 p. 61}.
+
+## La edición
+La edición apareció en la serie de la Academia *al-Buhuth al-Islamiyya* como noveno libro de su quincuagésimo séptimo año, en una primera impresión de sesenta y cuatro páginas {cite:khulasat-ilm-al-wad-azhar-2025 p. 1} {cite:khulasat-ilm-al-wad-azhar-2025 p. 2}. El secretario general de la Academia, Muhammad Abd al-Dayim al-Jundi, escribió el prólogo el 17 de yumada al-ula de 1447 H / 8 de noviembre de 2025; sostiene que esta ciencia debería volver a los planes de estudio de las facultades de ciencias religiosas y árabes, y dice que la publicación responde al llamamiento del [[person/ahmed-el-tayeb|jeque de al-Azhar Ahmad al-Tayyib]] {cite:khulasat-ilm-al-wad-azhar-2025 p. 5} {cite:khulasat-ilm-al-wad-azhar-2025 p. 8} {cite:khulasat-ilm-al-wad-azhar-2025 p. 9}. Precede al texto una biografía del autor, que según la edición procede de *al-Ghayth al-Marwi* de su sobrino Abd al-Rafi' al-Dijwi y de la *Jamharat A'lam al-Azhar al-Sharif* de Usama al-Azhari {cite:khulasat-ilm-al-wad-azhar-2025 p. 11} {cite:khulasat-ilm-al-wad-azhar-2025 p. 15}.

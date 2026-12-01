@@ -1,0 +1,25 @@
+id: person/ibrahim-umar-masud
+class: person
+label: { ar: "إبراهيم عمر مسعود", en: "Ibrahim Umar Mas'ud", ur: "ابراہیم عمر مسعود", fr: "Ibrahim Umar Mas'ud", es: "Ibrahim Umar Mas'ud", tr: "İbrâhim Ömer Mes'ûd", id: "Ibrahim Umar Mas'ud" }
+summary:
+  ar: "إبراهيم عمر مسعود، كاتب «رسالة في تحقيق صفة الكلام» التي كتبها وهو طالب في السنة الثالثة من تخصص التوحيد بكلية أصول الدين بالأزهر، رسالةً لنهاية قسم التخصص؛ تصفه نشرة مجمع البحوث الإسلامية سنة 2025 بأنه «من علماء الأزهر الشريف»، ويقول محققوها إنهم لم يجدوا له ترجمة في المصادر المتاحة لهم، ويختم رسالته بقوله إنه ممن يعتقد مذهب الأشاعرة."
+  en: "Ibrahim Umar Mas'ud, author of Risala fi Tahqiq Sifat al-Kalam, which he wrote as a third-year student of the tawhid specialisation at al-Azhar's Faculty of Usul al-Din, as the thesis required at the end of the specialisation. The Islamic Research Academy's 2025 edition calls him 'one of the scholars of al-Azhar' and its editors say they found no biography of him in the sources available to them; he ends the treatise by saying that he holds the doctrine of the Ash'aris."
+  ur: "ابراہیم عمر مسعود، «رسالۃ فی تحقیق صفۃ الکلام» کے مصنف، جو انہوں نے الازہر کے کلیہ اصول الدین میں تخصصِ توحید کے تیسرے سال کے طالب علم کی حیثیت سے تخصص کے اختتام پر لازمی رسالے کے طور پر لکھا۔ مجمع البحوث الاسلامیہ کا 2025 کا ایڈیشن انہیں «علمائے ازہر میں سے» کہتا ہے، اور اس کے محققین کہتے ہیں کہ انہیں دستیاب مصادر میں ان کا کوئی ترجمہ نہیں ملا؛ وہ رسالہ اس بات پر ختم کرتے ہیں کہ وہ اشاعرہ کے مذہب کے قائل ہیں۔"
+  fr: "Ibrahim Umar Mas'ud, auteur de la Risala fi Tahqiq Sifat al-Kalam, qu'il écrivit en troisième année de la spécialisation en tawhid à la Faculté d'Usul al-Din d'al-Azhar, comme mémoire exigé en fin de spécialisation. L'édition de 2025 de l'Académie de recherche islamique le dit « l'un des savants d'al-Azhar », et ses éditeurs déclarent n'avoir trouvé aucune notice biographique sur lui dans les sources à leur disposition ; il conclut le traité en disant qu'il professe la doctrine des ash'arites."
+  es: "Ibrahim Umar Mas'ud, autor de la Risala fi Tahqiq Sifat al-Kalam, que escribió como estudiante de tercer año de la especialidad de tawhid en la Facultad de Usul al-Din de al-Azhar, como tesis exigida al final de la especialidad. La edición de 2025 de la Academia de Investigación Islámica lo llama «uno de los sabios de al-Azhar» y sus editores dicen no haber hallado biografía suya en las fuentes a su alcance; cierra el tratado diciendo que profesa la doctrina de los asharíes."
+  tr: "İbrâhim Ömer Mes'ûd; Ezher Usûlüddin Fakültesi'nde tevhid ihtisasının üçüncü yılında, ihtisasın sonunda istenen tez olarak yazdığı Risâle fî Tahkîki Sıfati'l-Kelâm'ın yazarı. İslâmî Araştırmalar Akademisi'nin 2025 baskısı onu «Ezher âlimlerinden» diye anar; neşredenler eldeki kaynaklarda onun hakkında bir biyografi bulamadıklarını söyler; risaleyi Eş'arî mezhebine inananlardan olduğunu söyleyerek bitirir."
+  id: "Ibrahim Umar Mas'ud, penulis Risala fi Tahqiq Sifat al-Kalam, yang ia tulis sebagai mahasiswa tahun ketiga spesialisasi tauhid di Fakultas Ushuluddin al-Azhar, sebagai risalah wajib di akhir spesialisasi. Edisi Majma' al-Buhuth al-Islamiyya 2025 menyebutnya «salah seorang ulama al-Azhar» dan para pentahkiknya menyatakan tidak menemukan biografinya dalam sumber yang tersedia bagi mereka; ia menutup risalahnya dengan mengatakan bahwa ia termasuk orang yang meyakini mazhab Asy'ariyah."
+gender: male
+wings: [people]
+faith:
+  - { value: unknown, basis: unknown, note: "He writes at the end of the treatise that he holds the doctrine of the Ash'aris (p. 93; also on the autograph's last page, p. 16). This is a single source, and the faith rule needs two independent sources, so the value is left unknown (decision engine, rule-faith-two-source, 30 Nov 2026); his own words are reported in the summary.", sources: [source/risala-tahqiq-sifat-al-kalam-azhar-2025] }
+relations:
+  - { type: authored, target: work/risala-fi-tahqiq-sifat-al-kalam, sources: [source/risala-tahqiq-sifat-al-kalam-azhar-2025] }
+sources: [source/risala-tahqiq-sifat-al-kalam-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/risala-tahqiq-sifat-al-kalam-azhar-2025, title page p. 1, cataloguing p. 2, note p. 11, cover image p. 14, opening of the text p. 19, closing p. 93"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-sifat-al-kalam-1
+status: { review: published, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }

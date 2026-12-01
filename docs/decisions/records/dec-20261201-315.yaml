@@ -1,0 +1,41 @@
+id: dec-20261201-315
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 5cc7635ad65c
+lane: "assabile"
+class: "content"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Lane assabile, series wagdy-ghoneim/el-futuhat-el-islameya ep01-ep02: the lecturer argues, speaking for himself, that the early conquests were legitimate because the earth belongs to God and His law must be established on it, that da.wa (preaching) spreads by persuasion and there is no compulsion in religion, and that a people who refused both Islam and the jizya were fought. Should the work record describe this stated view, attributed to the lecturer as his account with links to the scriptural passages he cites (references only, no typed text), without endorsing or judging it in the museum's own narration, rather than leaving it out?"
+options:
+  - "describe and attribute the lecturer's view, no verdict"
+  - "leave the view out of the prose"
+evidence:
+  - "AGENTS.md Voice and scope: describe, never prescribe; contested topics are attributed"
+  - "docs/agents/lanes/assabile-egypt.md: speakers whose views are contested are described and attributed, never judged"
+  - "docs/agents/audio-video-harvest.md §2 opinions and rants"
+  - "precedent: landed work/ghazawat-el-nabi and work/solok-al-muslim-al-multazim (jihad described as the lecturer's account)"
+status: decided
+step: rule
+decision: "an unrecognised wing defaults to Ideas; an entity belonging to several wings shows every wing — never force one"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-wing-default): Method page doctrine (site commit 6 Nov 2026)."
+rule: "Method page doctrine (site commit 6 Nov 2026)"
+rule_id: "rule-wing-default"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-wing-default
+chain:
+  depth: 0
+  root_id: "rule:rule-wing-default"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "dd20e485b2325a88"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-wing-default"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

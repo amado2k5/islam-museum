@@ -4,6 +4,7 @@ label: { ar: "ابن ماجه", en: "Ibn Majah", es: "Ibn Majah", fr: "Ibn Majah
 names:
   - { kind: full, lang: ar, value: "أبو عبد الله محمد بن يزيد القزويني" }
 gender: male
+born: { edtf: "0824", hijri: "0209", calendar: julian, precision: year, note: "From Wikidata Q381469 (P569, a statement with a reference: P248=Q80217221, P248=Q101207543, P248=Q36578), item revision 2571580152, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 died: { edtf: "0887~", hijri: "0273", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/sunan-ibn-majah] }
 roles: [scholar]
 traditions: [sunni]
@@ -25,7 +26,8 @@ relations:
 external_ids:
   wikidata: Q381469
   viaf: "73824880"
-sources: [source/sunan-ibn-majah, source/wikidata, source/oxford-dictionary-of-islam]
+  openiti: "0273IbnMaja"
+sources: [source/sunan-ibn-majah, source/wikidata, source/oxford-dictionary-of-islam, source/openiti-corpus]
 provenance:
   layer: own-research
   source: "Sunan Ibn Majah source record (Abd al-Baqi edition, author d. 273 AH)"

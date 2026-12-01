@@ -29,7 +29,8 @@ relations:
   - { type: lived_in, target: place/tripoli-greece, confidence: low, note: "Associated with Tripoli per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids:
   wikidata: Q63930705
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  openiti: "0343IbnSulaymanAtrabulusi"
+sources: [source/mawsuat-a3lam-ulama-adaba, source/openiti-corpus]
 status:
   review: published
   completeness: 3

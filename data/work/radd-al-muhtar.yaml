@@ -39,7 +39,8 @@ relations:
   - { type: rules_on, target: concept/urf, sources: [source/radd-al-muhtar-bulaq-v4] }
   - { type: mentions, target: work/nashr-al-urf, sources: [source/radd-al-muhtar-bulaq-v4] }
   - { type: mentions, target: work/tanbih-al-ruqud, sources: [source/radd-al-muhtar-bulaq-v4] }
-sources: [source/radd-al-muhtar-scan-v3, source/radd-al-muhtar-bulaq-v4, source/al-aalam]
+openiti_uri: "1252IbnCabidinDimashqi.RaddMukhtar"
+sources: [source/radd-al-muhtar-scan-v3, source/radd-al-muhtar-bulaq-v4, source/al-aalam, source/openiti-corpus]
 external_ids: { wikidata: "Q7280050" }
 provenance:
   layer: own-research

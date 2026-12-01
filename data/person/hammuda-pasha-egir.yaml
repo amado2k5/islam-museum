@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1759-12-09", hijri: "1173-04-18", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136141315 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/hammude-pasa), item revision 2462227380, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+died: { edtf: "1782-05-31", hijri: "1196-06-18", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136141315 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/hammude-pasa), item revision 2462227380, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/tunis, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/tunis, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136141315
 provenance:

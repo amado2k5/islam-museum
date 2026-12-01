@@ -16,6 +16,7 @@ roles: [scholar, writer]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq, persia-central-asia]
+born: { edtf: "0897", hijri: "0284", calendar: julian, precision: year, note: "From Wikidata Q335599 (P569, a statement with a reference: P248=Q113504685, P248=Q4239850, P248=Q28960636, P248=Q26236389, P248=Q84635000), item revision 2564816564, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 died: { edtf: "0967~", hijri: "0356~", calendar: julian, precision: year, status: tradition, derived: true, note: "356هـ {cite:kashf-zunun-furqan p. 527}", sources: [source/kashf-zunun-furqan] }
 provenance:
   layer: own-research
@@ -23,7 +24,7 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-kashf-zunun-batch-5
 external_ids: { wikidata: "Q335599" }
-sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2]
+sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2, source/wikidata]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/isfahan, note: "Place association from the person's nisba/name (isfahani); denotes association, not proven residence.", sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2], confidence: low }

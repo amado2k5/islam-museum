@@ -19,10 +19,11 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/gunpowder-empires]
+died: { edtf: "1726", hijri: "1138", calendar: gregorian, precision: year, note: "From Wikidata Q124747799 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ibn-abdurrezzak, P248=Q113504685), item revision 2462190759, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q124747799
 provenance:
