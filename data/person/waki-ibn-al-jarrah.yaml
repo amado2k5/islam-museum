@@ -20,7 +20,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/tdv-veki-b-cerrah]
 external_ids:
   wikidata: Q12251200
 provenance:
@@ -32,7 +32,8 @@ provenance:
 status:
   review: draft
   completeness: 1
-born: { edtf: "746", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Tahdhib al-Kamal Agrees with Wikidata Q12251200 (P569, a statement without a reference), item revision 2557357712, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "812", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q12251200 (P570, a statement with a reference), item revision 2557357712.", sources: [source/wikidata] }
+born: { edtf: "746", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Tahdhib al-Kamal Agrees with Wikidata Q12251200 (P569, a statement without a reference), item revision 2557357712, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'VEKÎ‘ b. CERRÂH' by Mehmet Emin Özafşar (https://islamansiklopedisi.org.tr/veki-b-cerrah, read 1 December 2026) gives 128 or 129 (746-747); the value here is kept and the article's two readings are recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "0812-09-21", hijri: "0197-01-10", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q12251200 (P570, a statement with a reference), item revision 2557357712. Day from the TDV İslâm Ansiklopedisi article 'VEKÎ‘ b. CERRÂH' by Mehmet Emin Özafşar (https://islamansiklopedisi.org.tr/veki-b-cerrah, read 1 December 2026): 10 Muharram 197 (21 September 812), at Fayd between Kufa and Mecca, on his way home from the pilgrimage of 196; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-veki-b-cerrah, source/wikidata] }
 relations:
   - { type: lived_in, target: place/kufa, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/fayd, sources: [source/tdv-veki-b-cerrah] }

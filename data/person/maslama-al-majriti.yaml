@@ -20,11 +20,11 @@ wings: [people]
 regions: [andalus-europe]
 periods: [period/buyid-seljuk-fatimid-era]
 themes: [mathematics, astronomy-and-timekeeping, chemistry-and-alchemy]
-died: { edtf: "1007", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 223: 398 AH = 1007 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+died: { edtf: "1007", hijri: "0398", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 223: 398 AH = 1007 CE. The TDV İslâm Ansiklopedisi article 'MECRÎTÎ' by Ömer Mahir Alper (https://islamansiklopedisi.org.tr/mecriti, read 1 December 2026) prints 398 (1007) in its heading and says he died at Cordoba.", sources: [source/tdv-mecriti, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
-  - { type: born_in, target: place/majrit, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/majrit, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mecriti] }
   - { type: died_in, target: place/majrit, note: "Al-Zirikli, al-A'lam vol. 7 p. 223: born and died at Majrit (Madrid); the card had Cordoba.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
-sources: [source/fihrist-ibn-al-nadim, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/fihrist-ibn-al-nadim, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-mecriti]
 external_ids:
   wikidata: Q783253
   viaf: "100277971"
