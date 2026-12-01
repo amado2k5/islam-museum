@@ -62,7 +62,7 @@ jobs:
   media:
     name: ${{ inputs.action }} ${{ inputs.kind }} (${{ inputs.environment }})
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 75  # 15 cut an upload of ~830 files off at 246 (run 46543541492, 1 December 2026)
     environment: ${{ inputs.environment }}
     steps:
       - name: Only the repository owner or an admin may start this workflow
