@@ -1849,9 +1849,9 @@ books:
     physical: {pages: 125}
     ocr: {state: complete, failed_pages: 125, unzipped_location: ocr/al-azhar-magmaa/تصحيح المفاهيم أميرية مرتب.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-125]}
+    ingestion: {state: ingested, graph_ids: [work/tashih-al-mafahim, source/tashih-al-mafahim-azhar-2018]}
+    completion: ingested
     unverified:
     - author
     - edition
