@@ -26,7 +26,8 @@ relations:
   - { type: born_in, target: place/mecca, sources: [source/riyad-nadira-dar-al-gharb-1996] }
   - { type: authored, target: work/al-riyad-al-nadira, sources: [source/riyad-nadira-ilmiyya-1984] }
   - { type: traveled_to, target: place/yemen, role: "أقام عند الملك المظفر نحو سنتين", sources: [source/riyad-nadira-dar-al-gharb-1996] }
-sources: [source/shadharat-dhahab, source/riyad-nadira-dar-al-gharb-1996, source/riyad-nadira-ilmiyya-1984]
+external_ids: { openiti: "0694MuhibbDinTabari" }
+sources: [source/shadharat-dhahab, source/riyad-nadira-dar-al-gharb-1996, source/riyad-nadira-ilmiyya-1984, source/openiti-corpus]
 status:
   review: published
   completeness: 3

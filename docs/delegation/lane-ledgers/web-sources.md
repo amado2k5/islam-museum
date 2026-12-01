@@ -356,3 +356,14 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-openiti-6 | khalifa-ibn-khayyat -> 0240IbnKhayyatCusfuri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: none
 2026-11-30 | web-openiti-6 | mahmud-al-alusi -> 1270ShihabDinAlusi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ruh-al-maani 1270ShihabDinAlusi.RuhMacani
 2026-11-30 | web-openiti-6 | muhammad-ibn-ismail-al-sanani -> 1182IbnIsmacilSancani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/subul-al-salam 1182IbnIsmacilSancani.SubulSalam
+2026-11-30 | web-openiti-7 | muhammad-ibn-sad -> 0230IbnSacd (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-tabaqat-al-kubra-ibn-sad 0230IbnSacd.TabaqatKubra
+2026-11-30 | web-openiti-7 | muhibb-al-din-al-tabari -> 0694MuhibbDinTabari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-riyad-al-nadira 0694MuhibbDinTabari.RiyadNadira
+2026-11-30 | web-openiti-7 | mujir-al-din-al-ulaymi -> 0927Culaymi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-uns-al-jalil 0927Culaymi.UnsJalil
+2026-11-30 | web-openiti-7 | muslim-ibn-al-hajjaj -> 0261Muslim (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/sahih-muslim 0261Muslim.Sahih
+2026-11-30 | web-openiti-7 | taj-al-din-al-subki -> 0771TajDinSubki (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/tabaqat-al-shafiiyya-al-kubra 0771TajDinSubki.TabaqatShaficiyyaKubra
+2026-11-30 | web-openiti-7 | yaqut-al-hamawi -> 0626YaqutHamawi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/mujam-al-buldan 0626YaqutHamawi.MucjamBuldan
+2026-11-30 | web-openiti-7 | ibn-al-hajib -> 0646IbnCumarIbnHajibKurdi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-kafiya-ibn-al-hajib 0646IbnCumarIbnHajibKurdi.KafiyaFiCilmNahw; work/al-shafiya-fi-ilm-al-tasrif 0646IbnCumarIbnHajibKurdi.ShafiyaFiCilmTasrif
+2026-11-30 | web-openiti-7 | ibn-jinni -> 0392IbnJinniMawsili (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-al-arud-ibn-jinni 0392IbnJinniMawsili.Carud
+2026-11-30 | web-openiti-7 | ibn-faris -> 0395IbnFarisQazwini (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-sahibi-fi-fiqh-al-lugha 0395IbnFarisQazwini.Sahibi
+2026-11-30 | web-openiti-7 | abd-al-qahir-al-jurjani -> 0471CabdQahirJurjani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/asrar-al-balagha 0471CabdQahirJurjani.AsrarBalagha; work/dalail-al-ijaz-al-jurjani 0471CabdQahirJurjani.DalailIcjaz
+2026-11-30 | web-openiti-7 | rashid-al-din-hamadani -> 0718RashidDinTabib (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/jami-al-tawarikh 0718RashidDinTabib.JamicTawarikh; work/miftah-al-tafasir 0718RashidDinTabib.MiftahTafasir
