@@ -19,19 +19,19 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-ibn-kudame-ebul-ferec]
 external_ids:
   wikidata: Q25452443
   viaf: "17128810"
 status:
   review: draft
   completeness: 3
-born: { edtf: "1200", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi: Shams al-Din Confirmed on 13 November 2026 against Wikidata Q25452443 (P569, a statement with a reference), item revision 2567500384.", sources: [source/wikidata] }
-died: { edtf: "1283", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi: Shams al-Din Confirmed on 13 November 2026 against Wikidata Q25452443 (P570, a statement with a reference), item revision 2567500384.", sources: [source/wikidata] }
+born: { edtf: "1200", hijri: "0597-01", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi: Shams al-Din Confirmed on 13 November 2026 against Wikidata Q25452443 (P569, a statement with a reference), item revision 2567500384. The TDV İslâm Ansiklopedisi article 'İBN KUDÂME, Ebü’l-Ferec' by Ferhat Koca (https://islamansiklopedisi.org.tr/ibn-kudame-ebul-ferec, read 1 December 2026) gives Muharram 597 (October 1200), at Damascus, and notes that some sources give Shawwal 597 (July 1201).", sources: [source/tdv-ibn-kudame-ebul-ferec, source/wikidata] }
+died: { edtf: "1283-07-27", hijri: "0682-04-29", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi: Shams al-Din Confirmed on 13 November 2026 against Wikidata Q25452443 (P570, a statement with a reference), item revision 2567500384. Day from the TDV İslâm Ansiklopedisi article 'İBN KUDÂME, Ebü’l-Ferec' by Ferhat Koca (https://islamansiklopedisi.org.tr/ibn-kudame-ebul-ferec, read 1 December 2026): the last day of Rabi' II 682 (27 July 1283), with burial in the Qasiyun cemetery beside his father; the article notes al-Dhahabi's other date of 9 Jumada I (5 August) and holds al-Nu'aymi's last day of Rabi' I (28 June) to be a slip. The year agrees with the earlier date. The Hijri day number (29, the last day of the month) is derived by tabular conversion; the Gregorian-era date is Julian.", sources: [source/tdv-ibn-kudame-ebul-ferec, source/wikidata] }
 relations:
-  - { type: born_in, target: place/damascus, note: "Wikidata Q3766 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - { type: born_in, target: place/damascus, note: "Wikidata Q3766 (P19); corroboration recommended.", sources: [source/wikidata, source/tdv-ibn-kudame-ebul-ferec], confidence: medium }
   - { type: died_in, target: place/damascus, note: "Wikidata Q3766 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
-  - { type: buried_in, target: place/mount-qasioun, note: "Wikidata Q1261879 (P119); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - { type: buried_in, target: place/mount-qasioun, note: "Wikidata Q1261879 (P119); corroboration recommended.", sources: [source/wikidata, source/tdv-ibn-kudame-ebul-ferec], confidence: medium }
   - { type: lived_in, target: place/mamluk-sultanate-of-egypt, note: "Wikidata Q282428 (P27); corroboration recommended.", sources: [source/wikidata], confidence: medium }
 provenance:
   layer: own-research

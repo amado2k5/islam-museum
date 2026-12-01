@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
-died: { edtf: "886", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q55978646 (P570, a statement with a reference), item revision 2568416571.", sources: [source/wikidata] }
+born: { edtf: "0809", hijri: "0193", calendar: julian, precision: year, status: historical, note: "Year from the TDV İslâm Ansiklopedisi article 'HANBEL b. İSHAK' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/hanbel-b-ishak, read 1 December 2026), which gives 193 (809).", sources: [source/tdv-hanbel-b-ishak] }
+died: { edtf: "886", hijri: "0273-05", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q55978646 (P570, a statement with a reference), item revision 2568416571. The TDV İslâm Ansiklopedisi article 'HANBEL b. İSHAK' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/hanbel-b-ishak, read 1 December 2026) gives Jumada I 273 (October 886), at Wasit.", sources: [source/tdv-hanbel-b-ishak, source/wikidata] }
 occupations:
   - job: job/muhaddith
     kind: primary
@@ -28,8 +29,9 @@ occupations:
     sources: [source/al-aalam, source/wikidata]
 relations:
   - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/wasit, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/wikidata]
+  - { type: died_in, target: place/wasit, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-hanbel-b-ishak] }
+  - { type: lived_in, target: place/baghdad, sources: [source/tdv-hanbel-b-ishak] }
+sources: [source/al-aalam, source/wikidata, source/tdv-hanbel-b-ishak]
 external_ids:
   wikidata: Q55978646
   viaf: "19666316"
