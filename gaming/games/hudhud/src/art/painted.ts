@@ -117,10 +117,32 @@ export async function castFrameUrl(id: string, frame: string): Promise<string | 
     return null;
   }
 }
-/** The explorer's painted frame now: standing, a four-step walk, or talking; held still where movement is kept still. */
-export function castKeeperFrame(walking: boolean, walk: number, calm: boolean, talking: boolean, t: number): string {
+/**
+ * A speaking figure's pose, `elapsed` seconds after it began to speak. Founder's note (30 November 2026): the hands
+ * jumped, because a speaker swapped its two talking pictures five times a second. Now a line opens with a gesture,
+ * and the figure then rests and gestures in turn, each pose held 1 to 1.6 seconds (the lengths vary by `seed`, so two
+ * speakers are not in step), and the room fades from one pose into the next over TALK_FADE seconds.
+ * "rest" means the figure's own resting frame.
+ */
+export const TALK_FADE = 0.18;
+const TALK_ORDER = ["talk-a", "rest", "talk-b", "talk-a", "rest", "talk-b", "rest"] as const;
+export type TalkPose = (typeof TALK_ORDER)[number];
+export function talkPose(elapsed: number, seed: number): TalkPose {
+  let t = 0;
+  for (let i = 0; i < 400; i++) {
+    const f = Math.sin(seed * 12.9898 + i * 78.233) * 43758.5453;
+    t += 1 + 0.6 * (f - Math.floor(f));
+    if (elapsed < t) return TALK_ORDER[i % TALK_ORDER.length]!;
+  }
+  return "rest";
+}
+/** The explorer's painted frame now: standing, a four-step walk, or talking (by talkPose); still where movement is kept still. */
+export function castKeeperFrame(walking: boolean, walk: number, calm: boolean, talking: boolean, talkElapsed: number): string {
   if (walking && !calm) return `walk-${1 + (Math.floor(((walk % (Math.PI * 2)) + Math.PI * 2) / (Math.PI / 2)) % 4)}`;
-  if (talking && !calm) return Math.floor(t * 5) % 2 === 0 ? "talk-a" : "talk-b";
+  if (talking && !calm) {
+    const p = talkPose(talkElapsed, 7);
+    return p === "rest" ? "idle" : p;
+  }
   return "idle";
 }
 
