@@ -1,0 +1,28 @@
+id: person/abd-al-aziz-bakr
+class: person
+label: { ar: "عبد العزيز بكر", en: "Abd al-Aziz Bakr", ur: "عبد العزیز بکر", fr: "Abd al-Aziz Bakr", es: "Abd al-Aziz Bakr", tr: "Abdülazîz Bekr", id: "Abd al-Aziz Bakr" }
+names:
+  - { value: "عبد العزيز بكر", kind: full, lang: ar }
+  - { value: "Abd al-Aziz Bakr", kind: full, lang: en }
+summary:
+  ar: "عبد العزيز بكر، أزهري كتب «رسالة في علوم البلاغة: نشأتها، مؤلفاتها، طريقة تدريسها» وقدّمها للأزهر سنة 1356هـ - 1937م، ويسميه غلافها «الأستاذ الشيخ». يقول محققو طبعة مجمع البحوث الإسلامية إنهم لم يقفوا له على ترجمة في أي مصدر متاح لهم، سوى أنه كان في تخصص التدريس بكلية اللغة العربية بالقاهرة، ويقول هو إن الامتحان النهائي لذلك التخصص كان مناسبة بحثه."
+  en: "Abd al-Aziz Bakr, an Azhari who wrote Risala fi Ulum al-Balagha: Nash'atuha, Mu'allafatuha, Tariqat Tadrisiha and presented it to al-Azhar in 1356 AH - 1937; its title page calls him 'al-Ustadh al-Shaykh'. The editors of the Islamic Research Academy edition say they found no biography of him in any source available to them, except that he was in the teaching specialisation at the Faculty of Arabic Language in Cairo, and he himself says that the final examination of that specialisation was the occasion of his study."
+  ur: "عبد العزیز بکر، ایک ازہری جنہوں نے «رسالہ فی علوم البلاغہ: نشأتہا، مؤلفاتہا، طریقۃ تدریسہا» لکھا اور 1356ھ - 1937ء میں الازہر کو پیش کیا؛ اس کا سرورق انہیں «الاستاذ الشیخ» کہتا ہے۔ مجمع البحوث الاسلامیہ کے ایڈیشن کے محققین کہتے ہیں کہ انہیں دستیاب کسی ماخذ میں ان کا ترجمہ نہیں ملا، سوائے اس کے کہ وہ قاہرہ کے کلیۃ اللغۃ العربیۃ میں تخصصِ تدریس میں تھے؛ اور وہ خود کہتے ہیں کہ اسی تخصص کا آخری امتحان ان کی تحقیق کا موقع بنا۔"
+  fr: "Abd al-Aziz Bakr, azharite qui écrivit la Risala fi Ulum al-Balagha : Nash'atuha, Mu'allafatuha, Tariqat Tadrisiha et la présenta à al-Azhar en 1356 H - 1937 ; la page de titre l'appelle « al-Ustadh al-Shaykh ». Les éditeurs de l'Académie de recherche islamique disent n'avoir trouvé sa biographie dans aucune source à leur portée, sinon qu'il suivait la spécialisation d'enseignement à la Faculté de langue arabe du Caire, et lui-même dit que l'examen final de cette spécialisation fut l'occasion de son étude."
+  es: "Abd al-Aziz Bakr, azharí que escribió la Risala fi Ulum al-Balagha: Nash'atuha, Mu'allafatuha, Tariqat Tadrisiha y la presentó a al-Azhar en 1356 H - 1937; la portada lo llama «al-Ustadh al-Shaykh». Los editores de la Academia de Investigación Islámica dicen no haber hallado su biografía en ninguna fuente a su alcance, salvo que cursaba la especialización docente en la Facultad de Lengua Árabe de El Cairo, y él mismo dice que el examen final de esa especialización fue la ocasión de su estudio."
+  tr: "Abdülazîz Bekr, Risâle fî Ulûmi'l-Belâğa: Neş'etuhâ, Müellefâtuhâ, Tarîkatu Tedrîsihâ adlı eseri yazıp 1356 / 1937'de Ezher'e sunan Ezherli; kitabın kapağı onu \"el-Üstâz eş-Şeyh\" diye anar. İslâmî Araştırmalar Akademisi baskısının neşredenleri, Kahire'deki Arap Dili Fakültesi'nde öğretmenlik ihtisasında bulunması dışında, ulaşabildikleri hiçbir kaynakta onun biyografisini bulamadıklarını söyler; kendisi de bu ihtisasın son sınavının araştırmasına vesile olduğunu belirtir."
+  id: "Abd al-Aziz Bakr, seorang Azhari yang menulis Risala fi Ulum al-Balagha: Nash'atuha, Mu'allafatuha, Tariqat Tadrisiha dan mengajukannya kepada al-Azhar pada 1356 H - 1937; halaman judulnya menyebutnya \"al-Ustadh al-Shaykh\". Para penyunting edisi Majma' al-Buhuth al-Islamiyya mengatakan tidak menemukan biografinya dalam sumber apa pun yang tersedia bagi mereka, kecuali bahwa ia berada di spesialisasi keguruan di Fakultas Bahasa Arab di Kairo, dan ia sendiri mengatakan bahwa ujian akhir spesialisasi itu menjadi kesempatan penelitiannya."
+gender: male
+wings: [people]
+faith:
+  - { value: unknown, basis: unknown, note: "The only source read is the 2025 al-Azhar edition of his treatise, whose editors say they found no biography of him; it gives no statement of his own school or creed, and the faith rule needs two independent sources attesting it for the person himself, so the value is left unknown (decision engine, rule-faith-two-source, 1 Dec 2026). No birth or death dates are known from this source.", sources: [source/risala-fi-ulum-al-balagha-azhar-2025] }
+relations:
+  - { type: authored, target: work/risala-fi-ulum-al-balagha-bakr, note: "Title page: 'تأليف الأستاذ الشيخ عبد العزيز بكر'; card: 'بكر، عبد العزيز' (edition pp. 1-2).", sources: [source/risala-fi-ulum-al-balagha-azhar-2025] }
+sources: [source/risala-fi-ulum-al-balagha-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/risala-fi-ulum-al-balagha-azhar-2025, title page p. 1, card p. 2, p. 11 with n. 1, p. 21"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-ulum-al-balagha-1
+status: { review: draft, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }

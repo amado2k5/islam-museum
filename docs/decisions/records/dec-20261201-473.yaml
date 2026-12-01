@@ -1,0 +1,33 @@
+id: dec-20261201-473
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 0c95867a4596
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "The title page says the treatise was presented to al-Azhar in 1356 AH - 1937, the editors' note says the author finished it in 1356 AH = 1937, the manuscript cover shows the same two years, the author mentions a Ministry of Education curriculum before 1935, and the edition and its foreword are dated 1447 AH / 2025 (17 Jumada al-Ula 1447 / 8 November 2025). How should these dates be recorded?"
+options:
+  - "record the composition year with both printed years, converting nothing; give the edition year from the title page and card; leave the author's birth and death unknown; give the other dates in prose as printed"
+  - "derive more precise dates or the author's life dates"
+evidence:
+  - "title page p. 1 (image): '(1356هـ - 1937م)' and '1447هـ - 2025م'"
+  - "p. 11 n. 1 (image): 'انتهى من هذه الرسالة سنة (1356هـ=1937م)'"
+  - "p. 14: manuscript cover with 1356 and 1937"
+  - "p. 10: foreword dated '17 جمادى الأولى 1447هـ' and '8 نوفمبر 2025م'"
+  - "p. 123: 'كان منهج الوزارة قبل سنة 1935م يقضي بالبدء بدراسة البيان قبل دراسة المعاني'"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.875,"top_precedent_id":"dec-20261108-153","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
