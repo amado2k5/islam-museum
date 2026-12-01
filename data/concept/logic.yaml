@@ -1,0 +1,45 @@
+id: concept/logic
+class: concept
+kind: discipline
+label:
+  ar: "علم المنطق"
+  en: "Logic (ilm al-mantiq)"
+  ur: "علمِ منطق"
+  fr: "La logique (ilm al-mantiq)"
+  es: "La lógica (ilm al-mantiq)"
+  tr: "Mantık ilmi"
+  id: "Ilmu mantik"
+summary:
+  ar: "علم المنطق علم يضبط طرق الفكر في اكتساب المجهول من المعلوم، في التصور بالتعريف وفي التصديق بالبرهان: تعريفه وغايته في تصدير نشرة الأزهر لرسالة في المعرفات وفي المنقذ من الضلال للغزالي، والكليات الخمس وأقسام التعريف كما يشرحها محمد عبد الحليم الصفتي، ومكانه في التدريس الأزهري، وما قيل في صلته بالدين."
+  en: "Logic is the science that disciplines how the unknown is reached from the known, in conception through definition and in assent through demonstration: its definition and purpose in the foreword to al-Azhar's edition of Risala fi al-Mu'arrifat and in al-Ghazali's al-Munqidh, the five universals and the kinds of definition as Muhammad Abd al-Halim al-Safti explains them, its place in teaching at al-Azhar, and what has been said about its bearing on religion."
+  ur: "علمِ منطق وہ علم ہے جو معلوم سے نامعلوم تک پہنچنے کے طریقوں کو منضبط کرتا ہے، تصور میں تعریف کے ذریعے اور تصدیق میں برہان کے ذریعے: رسالہ فی المعرفات کے الازہر ایڈیشن کے پیش لفظ اور الغزالی کی المنقذ میں اس کی تعریف اور مقصد، محمد عبد الحلیم الصفتی کی وضاحت کے مطابق کلیاتِ خمسہ اور تعریف کی قسمیں، الازہر کی تدریس میں اس کا مقام، اور دین سے اس کے تعلق کے بارے میں جو کہا گیا۔"
+  fr: "La logique est la science qui règle la manière d'atteindre l'inconnu à partir du connu, dans la conception par la définition et dans l'assentiment par la démonstration : sa définition et sa finalité dans la préface de l'édition d'al-Azhar de la Risala fi al-Mu'arrifat et dans al-Munqidh d'al-Ghazali, les cinq universaux et les espèces de définition selon Muhammad Abd al-Halim al-Safti, sa place dans l'enseignement d'al-Azhar, et ce qui a été dit de son rapport à la religion."
+  es: "La lógica es la ciencia que ordena cómo se alcanza lo desconocido a partir de lo conocido, en la concepción mediante la definición y en el asentimiento mediante la demostración: su definición y finalidad en el prólogo de la edición de al-Azhar de la Risala fi al-Mu'arrifat y en al-Munqidh de al-Ghazali, los cinco universales y las clases de definición según Muhammad Abd al-Halim al-Safti, su lugar en la enseñanza de al-Azhar y lo que se ha dicho sobre su relación con la religión."
+  tr: "Mantık, bilinmeyene bilinenden ulaşmanın yollarını, tasavvurda tanımla ve tasdikte burhanla düzenleyen ilimdir: Risâle fi'l-Muarrifât'ın Ezher baskısının önsözünde ve Gazzâlî'nin el-Munkız'ında tanımı ve amacı, Muhammed Abdülhalîm es-Sıftî'nin açıkladığı beş tümel ve tanım çeşitleri, Ezher öğretimindeki yeri ve dinle ilişkisi hakkında söylenenler."
+  id: "Mantik adalah ilmu yang menertibkan cara mencapai yang belum diketahui dari yang sudah diketahui, dalam tasawur melalui definisi dan dalam tasdik melalui burhan: definisi dan tujuannya dalam kata pengantar edisi al-Azhar atas Risala fi al-Mu'arrifat dan dalam al-Munqidh karya al-Ghazali, lima universal dan jenis-jenis definisi menurut Muhammad Abd al-Halim al-Safti, tempatnya dalam pengajaran al-Azhar, dan apa yang dikatakan tentang hubungannya dengan agama."
+wings: [ideas]
+themes: [philosophy-and-logic]
+relations:
+  - { type: related_to, target: work/risala-fi-al-muarrifat, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: work/al-munqidh-min-al-dalal, sources: [source/munqidh-ghazali-site-2002] }
+  - { type: related_to, target: work/al-sullam-al-munawraq, note: "Commentaries on it are among the editors' references (pp. 99-101).", sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: concept/falsafa, note: "Al-Ghazali counts logic among the sciences of the philosophers (al-Munqidh p. 16).", sources: [source/munqidh-ghazali-site-2002] }
+  - { type: related_to, target: concept/ilm-al-kalam, note: "Al-Ghazali says logic is of the same kind as the theologians' study of proofs (al-Munqidh pp. 16-17).", sources: [source/munqidh-ghazali-site-2002] }
+  - { type: related_to, target: person/aristutalis, note: "Credited by al-Ghazali with arranging logic (al-Munqidh p. 14).", sources: [source/munqidh-ghazali-site-2002] }
+  - { type: related_to, target: person/al-farabi, sources: [source/risala-fi-al-muarrifat-azhar-2025, source/munqidh-ghazali-site-2002] }
+  - { type: related_to, target: person/muhammad-abd-al-halim-al-safti, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: person/qutb-al-din-al-razi, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: person/al-sharif-al-jurjani-ali-ibn-muhammad, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: person/saad-al-din-al-taftazani, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: person/hasan-al-attar, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: person/al-kharashi, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: person/al-bajuri-ibrahim-ibn-muhammad, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+  - { type: related_to, target: person/ali-al-adawi-al-saidi, sources: [source/risala-fi-al-muarrifat-azhar-2025] }
+sources: [source/risala-fi-al-muarrifat-azhar-2025, source/munqidh-ghazali-site-2002]
+provenance:
+  layer: own-research
+  source: "source/risala-fi-al-muarrifat-azhar-2025 (foreword pp. 5-9, manuscript cover p. 14, text pp. 21-98, editors' references pp. 99-101); source/munqidh-ghazali-site-2002 pp. 14, 16-18"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-concept-logic-1
+status: { review: published, completeness: 3, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5); written from the cited sources; translations by the same model" }
