@@ -1,0 +1,33 @@
+id: dec-20261201-435
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 9ece0e544492
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "autonomous"
+question: "Should the 2025 al-Azhar Islamic Research Academy edition of Risala fi Mabahith al-Qadaya min Ilm al-Mantiq by Faraj Abd al-Salam Muhammad (Silsilat Ihya' al-Turath 7/35, edited from a manuscript in the library of the Faculty of Usul al-Din in Cairo, foreword by Muhammad Abd al-Dayim al-Jundi, 128 pp., read from a fresh Apple Vision OCR of the microSD PDF with the title, cataloguing and manuscript-description pages checked on the page images) be admitted as a new source record and cited by a new work record and a new person record?"
+options:
+  - "admit as a source record (status.review draft until a second reader) and cite it"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-069"
+  - "title page p. 1, cataloguing p. 2 (deposit 2025/30932, ISBN 978-977-205-759-7, 128 pp.), foreword pp. 5-8, manuscript description and method p. 9, manuscript images pp. 11-15, edited text pp. 19-125, contents pp. 127-128"
+  - "precedent: microsd-muarrifat-1 (dec-20261201-344), same series, publisher and faculty"
+status: founder-docket
+step: policy-gate
+decision: "review-status escalation is founder/pipeline only"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-review-status"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-review-status
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-review-status"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
