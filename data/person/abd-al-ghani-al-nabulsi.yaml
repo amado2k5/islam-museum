@@ -20,19 +20,19 @@ wings: [people]
 regions: [levant-iraq]
 periods: [period/gunpowder-empires]
 themes: [spirituality-and-sufism]
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/wikidata]
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/wikidata, source/tdv-nablusi-abdulgani-b-ismail]
 external_ids:
   wikidata: Q4164547
   viaf: "96969918"
 status:
   review: draft
   completeness: 3
-born: { edtf: "1641", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Silk al-Durar (al-Muradi: 1050–1143 AH) Confirmed on 13 November 2026 against Wikidata Q4164547 (P569, a statement with a reference), item revision 2568798336.", sources: [source/wikidata] }
-died: { edtf: "1731", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Silk al-Durar (al-Muradi: 1050–1143 AH) Confirmed on 13 November 2026 against Wikidata Q4164547 (P570, a statement with a reference), item revision 2568798336.", sources: [source/wikidata] }
+born: { edtf: "1641-03-17", hijri: "1050-12-04", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: Silk al-Durar (al-Muradi: 1050–1143 AH) Confirmed on 13 November 2026 against Wikidata Q4164547 (P569, a statement with a reference), item revision 2568798336. Day from the TDV İslâm Ansiklopedisi article 'NABLUSÎ, Abdülganî b. İsmâil' by Ahmet Özel (https://islamansiklopedisi.org.tr/nablusi-abdulgani-b-ismail, read 1 December 2026): 4 Dhu al-Hijja 1050 (17 March 1641), at Damascus, the date reported from Nabulsi himself; the article notes that most old and new biographical sources give 5 Dhu al-Hijja (18 March). The year agrees with the earlier date. The Hijri date is the one the article prints, and the tabular conversion gives the same Gregorian day.", sources: [source/tdv-nablusi-abdulgani-b-ismail, source/wikidata] }
+died: { edtf: "1731-03-04", hijri: "1143-08-24", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: Silk al-Durar (al-Muradi: 1050–1143 AH) Confirmed on 13 November 2026 against Wikidata Q4164547 (P570, a statement with a reference), item revision 2568798336. Day from the TDV İslâm Ansiklopedisi article 'NABLUSÎ, Abdülganî b. İsmâil' by Ahmet Özel (https://islamansiklopedisi.org.tr/nablusi-abdulgani-b-ismail, read 1 December 2026): 24 Sha'ban 1143 (4 March 1731), at Damascus, with burial in his house. The year agrees with the earlier date. The Hijri date is the one the article prints, and the tabular conversion gives the same Gregorian day.", sources: [source/tdv-nablusi-abdulgani-b-ismail, source/wikidata] }
 relations:
   - { type: lived_in, target: place/nablus, note: "Place association from the person's nisba/name ⁦(النابلسي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
-  - { type: born_in, target: place/damascus, note: "Al-Zirikli, al-A'lam vol. 4 pp. 32-33: born and raised in Damascus.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
-  - { type: died_in, target: place/damascus, note: "Al-Zirikli, al-A'lam vol. 4 pp. 32-33: settled in Damascus and died there.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - { type: born_in, target: place/damascus, note: "Al-Zirikli, al-A'lam vol. 4 pp. 32-33: born and raised in Damascus.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-nablusi-abdulgani-b-ismail], confidence: medium }
+  - { type: died_in, target: place/damascus, note: "Al-Zirikli, al-A'lam vol. 4 pp. 32-33: settled in Damascus and died there.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-nablusi-abdulgani-b-ismail], confidence: medium }
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, 15th ed. 2002, entry read in full from the local OpenITI text"
