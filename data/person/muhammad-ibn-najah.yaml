@@ -18,9 +18,10 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/mongol-post-mongol]
+died: { edtf: "1282", hijri: "0681", calendar: julian, precision: year, note: "From Wikidata Q141260536 (P570, a statement with a reference: P248=Q139900531), item revision 2539586317, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
   - { type: ruled_over, target: place/yemen, sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q141260536
 provenance:

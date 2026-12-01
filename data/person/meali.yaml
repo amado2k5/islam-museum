@@ -19,12 +19,13 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1490", calendar: gregorian, precision: year, note: "From Wikidata Q135472253 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/meali), item revision 2573712118, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1535", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Turk Edebiyati Confirmed on 13 November 2026 against Wikidata Q135472253 (P570, a statement with a reference), item revision 2506174821.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/gelibolu, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135472253
 provenance:

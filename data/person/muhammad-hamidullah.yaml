@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/modern-era]
+born: { edtf: "1908-02-19", hijri: "1326-01-17", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q981811 (P569, a statement with a reference: P248=Q36578, P248=Q101207543, P248=Q19938912), item revision 2554057941, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 died: { edtf: "2002", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/hyderabad, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1361)" }

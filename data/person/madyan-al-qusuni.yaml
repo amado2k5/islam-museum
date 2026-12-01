@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/gunpowder-empires]
+born: { edtf: "1562", calendar: julian, precision: year, note: "From Wikidata Q105338234 (P569, a statement with a reference: P854=http://shiaonlinelibrary.com/%D8%A7%D9%84%D9%83%D8%AA%D8%A8/3402_%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D8%A7%D9%85-%D8%AE%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B2%D8%B1%D9%83%D9%84%D9%8A-%D8%AC-%D9%A7/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_197), item revision 2533353654, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1634", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Khulasat al-Athar Agrees with Wikidata Q105338234 (P570, a statement without a reference), item revision 2533353654, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/qus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

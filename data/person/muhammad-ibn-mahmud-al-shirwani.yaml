@@ -20,7 +20,8 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
 tags: [tibb-browser, tibb-tibb]
-sources: [source/al-aalam]
+died: { edtf: "1451", calendar: gregorian, precision: year, note: "From Wikidata Q135458558 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/sirvani-muhammed-b-mahmud), item revision 2572311572, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135458558
 provenance:

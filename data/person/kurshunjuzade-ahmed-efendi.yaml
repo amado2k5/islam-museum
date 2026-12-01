@@ -20,10 +20,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1622", calendar: gregorian, precision: year, note: "From Wikidata Q136126039 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ahmed-efendi-kursuncuzade), item revision 2527287755, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1708", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tuhfe-i Hattatin Confirmed on 13 November 2026 against Wikidata Q136126039 (P570, a statement with a reference), item revision 2527287755.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136126039
 provenance:
