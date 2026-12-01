@@ -1,0 +1,29 @@
+id: person/muhammad-ali-shath
+class: person
+label: { ar: "محمد علي شعث", en: "Muhammad Ali Sha'th", ur: "محمد علی شعث", fr: "Muhammad Ali Sha'th", es: "Muhammad Ali Sha'th", tr: "Muhammed Ali Şa's", id: "Muhammad Ali Sha'th" }
+names:
+  - { value: "محمد علي شعث", kind: full, lang: ar }
+  - { value: "محمد علي شعت", kind: alternate, lang: ar }
+  - { value: "Muhammad Ali Sha'th", kind: full, lang: en }
+summary:
+  ar: "محمد علي شعث، كاتب «رسالة في مبحث القضايا من علم المنطق» التي قدّمها للأزهر في العام الدراسي 1350-1351هـ؛ تصفه نشرة مجمع البحوث الإسلامية سنة 2025 بأنه «من علماء الأزهر الشريف»، ويصفه تصديرها بأنه من علماء الأزهر المغمورين، ويقول محققوها إنهم لم يقفوا له على ترجمة سوى أنه كان بكلية أصول الدين بالقاهرة وأنه انتهى من الرسالة سنة 1350-1351هـ. ويُكتب اسمه «شعت» في بطاقة الفهرسة وعلى غلاف مخطوطته."
+  en: "Muhammad Ali Sha'th, author of Risala fi Mabhath al-Qadaya min Ilm al-Mantiq, a treatise on propositions in logic that he presented to al-Azhar in the academic year 1350-1351 AH. The Islamic Research Academy's 2025 edition calls him 'one of the scholars of al-Azhar' and its foreword 'one of the little-known scholars of al-Azhar'; its editors say they found no biography of him beyond his being at the Faculty of Usul al-Din in Cairo and finishing the treatise in 1350-1351 AH. His name is written Sha't on the cataloguing card and on the cover of his manuscript."
+  ur: "محمد علی شعث، «رسالۃ فی مبحث القضایا من علم المنطق» کے مصنف، جو انہوں نے تعلیمی سال 1350-1351ھ میں الازہر کو پیش کیا۔ مجمع البحوث الاسلامیہ کی 2025ء کی اشاعت انہیں «الازہر کے علما میں سے» اور اس کا پیش لفظ «الازہر کے گمنام علما میں سے» کہتا ہے؛ محققین کہتے ہیں کہ انہیں ان کا کوئی ترجمہ نہیں ملا سوائے اس کے کہ وہ قاہرہ میں کلیۂ اصول الدین سے وابستہ تھے اور انہوں نے یہ رسالہ 1350-1351ھ میں مکمل کیا۔ فہرست سازی کے کارڈ اور ان کے مخطوطے کے سرورق پر نام «شعت» لکھا ہے۔"
+  fr: "Muhammad Ali Sha'th, auteur de la Risala fi Mabhath al-Qadaya min Ilm al-Mantiq, traité sur les propositions en logique qu'il présenta à al-Azhar au cours de l'année universitaire 1350-1351 H. L'édition de 2025 de l'Académie de recherche islamique le dit « l'un des savants d'al-Azhar » et sa préface « l'un des savants peu connus d'al-Azhar » ; ses éditeurs disent n'avoir trouvé aucune biographie de lui, sinon qu'il appartenait à la Faculté d'Usul al-Din du Caire et acheva le traité en 1350-1351 H. Son nom est écrit Sha't sur la fiche de catalogage et sur la couverture de son manuscrit."
+  es: "Muhammad Ali Sha'th, autor de la Risala fi Mabhath al-Qadaya min Ilm al-Mantiq, tratado sobre las proposiciones en lógica que presentó a al-Azhar en el curso académico 1350-1351 H. La edición de 2025 de la Academia de Investigación Islámica lo llama «uno de los sabios de al-Azhar» y su prólogo «uno de los sabios poco conocidos de al-Azhar»; sus editores dicen no haber hallado biografía suya, salvo que pertenecía a la Facultad de Usul al-Din de El Cairo y que terminó el tratado en 1350-1351 H. Su nombre se escribe Sha't en la ficha de catalogación y en la cubierta de su manuscrito."
+  tr: "Muhammed Ali Şa's, 1350-1351 öğretim yılında Ezher'e sunduğu mantıkta önermelere dair Risâle fî Mebhasi'l-Kazâyâ min İlmi'l-Mantık'ın müellifi. İslâmî Araştırmalar Akademisi'nin 2025 baskısı onu \"Ezher âlimlerinden\", takdimi ise \"Ezher'in az tanınan âlimlerinden\" diye anar; muhakkikler, Kahire'deki Usûlüddin Fakültesi'nde bulunduğu ve risaleyi 1350-1351'de tamamladığı dışında biyografisine rastlamadıklarını söyler. Adı katalog kartında ve yazmasının kapağında Şa't diye yazılmıştır."
+  id: "Muhammad Ali Sha'th, penulis Risala fi Mabhath al-Qadaya min Ilm al-Mantiq, risalah tentang proposisi dalam ilmu mantik yang ia ajukan kepada al-Azhar pada tahun ajaran 1350-1351 H. Terbitan Majma' al-Buhuth al-Islamiyya tahun 2025 menyebutnya \"salah seorang ulama al-Azhar\" dan kata pengantarnya \"salah seorang ulama al-Azhar yang kurang dikenal\"; para pentahkik menyatakan tidak menemukan biografinya selain bahwa ia berada di Fakultas Ushuluddin di Kairo dan menyelesaikan risalah itu pada 1350-1351 H. Namanya ditulis Sha't pada kartu katalog dan sampul naskahnya."
+gender: male
+wings: [people]
+faith:
+  - { value: unknown, basis: unknown, note: "The only source is the 2025 al-Azhar edition, which calls him one of the scholars of al-Azhar and gives no statement of school or creed; the faith rule needs two independent sources attesting it for the person himself, so the value is left unknown (decision engine, rule-faith-two-source, 1 Dec 2026).", sources: [source/mabhath-al-qadaya-azhar-2025] }
+relations:
+  - { type: authored, target: work/risalat-mabhath-al-qadaya-shath, note: "Title page: 'تأليف الأستاذ الشيخ محمد علي شعث'; the manuscript is in his own hand (edition pp. 1, 11).", sources: [source/mabhath-al-qadaya-azhar-2025] }
+sources: [source/mabhath-al-qadaya-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/mabhath-al-qadaya-azhar-2025, title page p. 1, cataloguing p. 2, foreword p. 8, note p. 11, manuscript cover p. 15"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-mabhath-al-qadaya-1
+status: { review: draft, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }
