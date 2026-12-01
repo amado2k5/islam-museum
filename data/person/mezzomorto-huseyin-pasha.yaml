@@ -19,12 +19,13 @@ roles: [admiral]
 wings: [people]
 periods: [period/gunpowder-empires]
 regions: [anatolia-balkans, maghreb]
-died: { hijri: "1113", edtf: "1701-07-21", calendar: julian, precision: day, status: tradition, derived: true, note: "١٤ صفر ١١١٣هـ/٢١ يوليو ١٧٠١م وهو في منصة القبطان باشا {cite:sicill-i-osmani vol. 3, 'Hüseyin Paşa (Mezemorta)'}", sources: [source/sicill-i-osmani] }
+died: { hijri: "1113", edtf: "1701-07-21", calendar: julian, precision: day, status: tradition, derived: true, note: "١٤ صفر ١١١٣هـ/٢١ يوليو ١٧٠١م وهو في منصة القبطان باشا {cite:sicill-i-osmani vol. 3, 'Hüseyin Paşa (Mezemorta)'}. The TDV İslâm Ansiklopedisi article 'MEZEMORTA HÜSEYİN PAŞA' by İdris Bostan (https://islamansiklopedisi.org.tr/mezemorta-huseyin-pasa, read 1 December 2026) prints 1113/1701 in its heading and says that he probably died on 15 Rabi' I 1113 (20 August 1701) on the island of Pare, during his last Mediterranean campaign, and that the news of his burial at Chios reached Istanbul on 24 Rabi' I (29 August); it also notes a report placing his grave at Euboea. The Hijri year agrees with the value here; the day kept here is the one Sicill-i Osmani gives, and the article's reading is recorded beside it.", sources: [source/sicill-i-osmani] }
 relations:
   - { type: born_in, target: place/majorca, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/lesbos, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/paros, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/sicill-i-osmani]
+  - { type: lived_in, target: place/algiers, sources: [source/tdv-mezemorta-huseyin-pasa] }
+sources: [source/sicill-i-osmani, source/tdv-mezemorta-huseyin-pasa]
 external_ids:
   wikidata: Q3133071
 provenance:

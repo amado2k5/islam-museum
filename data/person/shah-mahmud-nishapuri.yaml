@@ -20,8 +20,8 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
-died: { edtf: "1565", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam]
+died: { edtf: "1565", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'ŞAH MAHMÛD NÎSÂBÛRÎ' by Muhittin Serin (https://islamansiklopedisi.org.tr/sah-mahmud-nisaburi, read 1 December 2026) prints 972/1564 and says that he died at Mashhad, where he had lived for twenty years, and was buried beside his teacher Sultan Ali Mashhadi. The Hijri year 972 runs from August 1564 to July 1565; the value here is kept and the article's reading is recorded beside it." }
+sources: [source/al-aalam, source/tdv-sah-mahmud-nisaburi]
 external_ids:
   wikidata: Q5944332
 provenance:
@@ -41,3 +41,6 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/nishapur, confidence: low, note: "Association inferred from the nisba in the name 'Shah Mahmud Nishapuri'; specific residence not individually documented.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/mashhad, sources: [source/tdv-sah-mahmud-nisaburi] }
+  - { type: lived_in, target: place/mashhad, sources: [source/tdv-sah-mahmud-nisaburi] }
+  - { type: lived_in, target: place/tabriz, sources: [source/tdv-sah-mahmud-nisaburi] }
