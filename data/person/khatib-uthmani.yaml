@@ -19,9 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
+born: { edtf: "1317", calendar: gregorian, precision: year, note: "From Wikidata Q136121623 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/osmani-hatib), item revision 2462227603, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1378", calendar: gregorian, precision: year, note: "From Wikidata Q136121623 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/osmani-hatib), item revision 2462227603, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136121623
 provenance:
