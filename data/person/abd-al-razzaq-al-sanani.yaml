@@ -19,9 +19,9 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/umayyad]
-born: { edtf: "0744", hijri: "0126", calendar: julian, precision: year, note: "From Wikidata Q8084038 (P569, a statement with a reference: P248=Q188915, P854=http://uli.nli.org.il/F/?func=find-b&local_base=NLX10&find_code=UID&request=987007277426605171, P248=Q47757534, P248=Q18912790, P854=https://id.loc.gov/authorities/n88179879), item revision 2560188566, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
-died: { edtf: "0827", precision: year, status: tradition, derived: true }
-sources: [source/siyar-alam-nubala-abyari, source/taqrib-al-tahdhib, source/thiqat-ibn-hibban, source/viaf-cluster-90054173, source/wikidata]
+born: { edtf: "0744", hijri: "0126", calendar: julian, precision: year, note: "From Wikidata Q8084038 (P569, a statement with a reference: P248=Q188915, P854=http://uli.nli.org.il/F/?func=find-b&local_base=NLX10&find_code=UID&request=987007277426605171, P248=Q47757534, P248=Q18912790, P854=https://id.loc.gov/authorities/n88179879), item revision 2560188566, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier. The TDV İslâm Ansiklopedisi article 'ABDÜRREZZÂK es-SAN‘ÂNÎ' by Ali Akyüz (https://islamansiklopedisi.org.tr/abdurrezzak-es-sanani, read 1 December 2026) gives 126 (743-44), at San'a.", sources: [source/tdv-abdurrezzak-es-sanani, source/wikidata] }
+died: { edtf: "0827", hijri: "0211", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'ABDÜRREZZÂK es-SAN‘ÂNÎ' by Ali Akyüz (https://islamansiklopedisi.org.tr/abdurrezzak-es-sanani, read 1 December 2026) prints 211 (826-27) in its heading; the Hijri year is added as printed.", sources: [source/tdv-abdurrezzak-es-sanani] }
+sources: [source/siyar-alam-nubala-abyari, source/taqrib-al-tahdhib, source/thiqat-ibn-hibban, source/viaf-cluster-90054173, source/wikidata, source/tdv-abdurrezzak-es-sanani]
 external_ids:
   wikidata: Q8084038
   viaf: "90054173"
@@ -36,3 +36,4 @@ status:
   completeness: 3
 relations:
   - { type: lived_in, target: place/sanaa, note: "Place association from the person's nisba/name ⁦(الصنعاني)⁩; denotes association, not proven residence.", sources: [source/siyar-alam-nubala-abyari, source/taqrib-al-tahdhib, source/thiqat-ibn-hibban], confidence: low }
+  - { type: born_in, target: place/sanaa, sources: [source/tdv-abdurrezzak-es-sanani] }

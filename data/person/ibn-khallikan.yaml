@@ -32,10 +32,12 @@ roles: [judge, scholar, writer]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
-born: { edtf: "1211~", hijri: "0608~", calendar: julian, precision: year, status: tradition, derived: true, note: "بأربل 608هـ {cite:shadharat-dhahab p. 379}", sources: [source/shadharat-dhahab] }
-died: { edtf: "1282-10~", hijri: "0681-07", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في رجب سنة إحدى وثمانين ودفن بالصالحية {cite:shadharat-dhahab p. 379, 641}", sources: [source/shadharat-dhahab] }
+born: { edtf: "1211-09-22", hijri: "0608-04-11", calendar: julian, precision: day, status: tradition, derived: true, note: "بأربل 608هـ {cite:shadharat-dhahab p. 379}. Day from the TDV İslâm Ansiklopedisi article 'İBN HALLİKÂN' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/ibn-hallikan, read 1 December 2026): 11 Rabi' al-Akhir 608 (22 September 1211), at Erbil; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibn-hallikan, source/shadharat-dhahab] }
+died: { edtf: "1282-10-30", hijri: "0681-07-26", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي في رجب سنة إحدى وثمانين ودفن بالصالحية {cite:shadharat-dhahab p. 379, 641}. Day from the TDV İslâm Ansiklopedisi article 'İBN HALLİKÂN' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/ibn-hallikan, read 1 December 2026): 26 Rajab 681 (30 October 1282), at Damascus, with burial at the foot of Mount Qasiyun; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibn-hallikan, source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with Damascus per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - { type: born_in, target: place/irbil, sources: [source/tdv-ibn-hallikan] }
+  - { type: died_in, target: place/damascus, sources: [source/tdv-ibn-hallikan] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ج5، سنين 601–700)⁩"
@@ -46,7 +48,7 @@ external_ids:
   biblissima: Q512
   openiti: "0681IbnKhallikan"
   viaf: "49372318"
-sources: [source/shadharat-dhahab, source/mawsuat-a3lam-ulama-adaba, source/biblissima, source/openiti-corpus, source/wikidata]
+sources: [source/shadharat-dhahab, source/mawsuat-a3lam-ulama-adaba, source/biblissima, source/openiti-corpus, source/wikidata, source/tdv-ibn-hallikan]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 occupations:
