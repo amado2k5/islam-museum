@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/dawlat-uthmaniyya-salabi]
+born: { edtf: "1653", hijri: "1063", calendar: gregorian, precision: year, note: "From Wikidata Q16119152 (P569, a statement with a reference: P248=Q113504685, P854=https://islamansiklopedisi.org.tr/buni-ahmed-b-kasim), item revision 2574441391, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
 external_ids:
   wikidata: Q16119152
 provenance:
