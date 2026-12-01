@@ -24,7 +24,8 @@ relations:
   - { type: mentions, target: group/khawarij, sources: [source/farq-bayn-al-firaq-khisht-ibn-sina] }
   - { type: mentions, target: group/mutazila, sources: [source/farq-bayn-al-firaq-khisht-ibn-sina] }
   - { type: mentions, target: group/murjia, sources: [source/farq-bayn-al-firaq-khisht-ibn-sina] }
-sources: [source/farq-bayn-al-firaq-khisht-ibn-sina, source/farq-bayn-al-firaq-tawfiqiyya, source/al-aalam]
+openiti_uri: "0429IbnTahirBaghdadi.FarqBaynaFiraq"
+sources: [source/farq-bayn-al-firaq-khisht-ibn-sina, source/farq-bayn-al-firaq-tawfiqiyya, source/al-aalam, source/openiti-corpus]
 external_ids: { wikidata: "Q19454950" }
 provenance:
   layer: own-research

@@ -17,6 +17,7 @@ wings: []
 relations:
   - { type: related_to, target: person/al-dhahabi, note: "author", sources: [source/tarikh-islam-dhahabi] }
   - { type: related_to, target: concept/ritha-wal-nay, note: "its death notices are mined by the Elegy and Death-Announcement Browser", sources: [source/tarikh-islam-dhahabi] }
-sources: [source/tarikh-islam-dhahabi]
+openiti_uri: "0748Dhahabi.TarikhIslam"
+sources: [source/tarikh-islam-dhahabi, source/openiti-corpus]
 provenance: { layer: own-research, source: "source record source/tarikh-islam-dhahabi (the OCR scans on the harvest drive, scan folder list and volume titles); al-Dhahabi's dates and lineage from person/al-dhahabi", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "ritha-browser-works-1" }
 status: { review: published, completeness: 2, generated_by: "Claude (claude-sonnet-5-5); structure read from the scan folder titles and the source record, no quotation" }
