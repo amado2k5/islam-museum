@@ -19,15 +19,15 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1155", hijri: "0550", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala. Ibn Khallikan gives 550 AH by supposition, noting that the man wrote in his own hand that his birth was in 550 {cite:wafayat-ayan vol. 3 p. 135}; 550 AH began in March 1155, agreeing with the card.", sources: [source/wafayat-ayan] }
-died: { edtf: "1223", hijri: "0620", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala. Ibn Khallikan gives Wednesday 10 Rajab 620 AH {cite:wafayat-ayan vol. 3 p. 135}, agreeing with the card.", sources: [source/wafayat-ayan] }
+born: { edtf: "1155", hijri: "0550", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala. Ibn Khallikan gives 550 AH by supposition, noting that the man wrote in his own hand that his birth was in 550 {cite:wafayat-ayan vol. 3 p. 135}; 550 AH began in March 1155, agreeing with the card. The TDV İslâm Ansiklopedisi article 'İBN ASÂKİR, Ebû Mansûr' by Cengiz Kallek (https://islamansiklopedisi.org.tr/ibn-asakir-ebu-mansur, read 1 December 2026) gives Rajab 550 (September 1155).", sources: [source/tdv-ibn-asakir-ebu-mansur, source/wafayat-ayan] }
+died: { edtf: "1223", hijri: "0620", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala. Ibn Khallikan gives Wednesday 10 Rajab 620 AH {cite:wafayat-ayan vol. 3 p. 135}, agreeing with the card. The TDV İslâm Ansiklopedisi article 'İBN ASÂKİR, Ebû Mansûr' by Cengiz Kallek (https://islamansiklopedisi.org.tr/ibn-asakir-ebu-mansur, read 1 December 2026) gives 10 Rajab 620 (9 August 1223), at Damascus, with burial in the Sufiyya cemetery. The year agrees; the day is not adopted because the Wikidata item (WDQS export of 1 December 2026) gives 15 August 1223, while the tabular conversion of the article's Hijri date gives 9 August (Julian), that is 16 August in the proleptic Gregorian calendar.", sources: [source/tdv-ibn-asakir-ebu-mansur, source/wafayat-ayan] }
 relations:
   - { type: born_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source. Ibn Khallikan gives no birthplace.", sources: [source/wikidata] }
-  - { type: died_in, target: place/damascus, confidence: high, note: "Ibn Khallikan, Wafayat al-A'yan, vol. 3 p. 135: died at Damascus", sources: [source/wafayat-ayan, source/wikidata] }
-  - { type: buried_in, target: place/sufism-cemetery, confidence: medium, note: "Ibn Khallikan, vol. 3 p. 135, says he visited the grave many times in the Sufi cemeteries outside Damascus; the identification with this place record is from Wikidata", sources: [source/wafayat-ayan, source/wikidata] }
-  - { type: lived_in, target: place/jerusalem, confidence: medium, note: "Ibn Khallikan, vol. 3 p. 135: taught in Jerusalem for a time", sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/damascus, confidence: high, note: "Ibn Khallikan, Wafayat al-A'yan, vol. 3 p. 135: died at Damascus", sources: [source/wafayat-ayan, source/wikidata, source/tdv-ibn-asakir-ebu-mansur] }
+  - { type: buried_in, target: place/sufism-cemetery, confidence: medium, note: "Ibn Khallikan, vol. 3 p. 135, says he visited the grave many times in the Sufi cemeteries outside Damascus; the identification with this place record is from Wikidata", sources: [source/wafayat-ayan, source/wikidata, source/tdv-ibn-asakir-ebu-mansur] }
+  - { type: lived_in, target: place/jerusalem, confidence: medium, note: "Ibn Khallikan, vol. 3 p. 135: taught in Jerusalem for a time", sources: [source/wafayat-ayan, source/tdv-ibn-asakir-ebu-mansur] }
   - { type: related_to, target: person/ibn-asakir, confidence: high, note: "Ibn Khallikan, vol. 3 p. 135: nephew (brother's son) of the hafiz Abu al-Qasim Ali ibn Asakir, author of Tarikh Dimashq", sources: [source/wafayat-ayan] }
-sources: [source/al-aalam, source/wikidata, source/wafayat-ayan]
+sources: [source/al-aalam, source/wikidata, source/wafayat-ayan, source/tdv-ibn-asakir-ebu-mansur]
 external_ids:
   wikidata: Q25452530
   viaf: "20068655"
