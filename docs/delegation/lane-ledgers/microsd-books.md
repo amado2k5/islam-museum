@@ -307,3 +307,4 @@ Lane file + CANARY updated. Branch agent/microsd-books-b3. Next queue: medicine/
 2026-12-01 | microsd-tashih-al-mafahim-1 | azhar-045 pp. 1-125 read in full | work, source new | book finished; framing question docked (nd-spend), three articles' positions left out
 2026-12-01 | microsd-tafsir-22-52-1 | azhar-063 pp. 1-95 read in full | work, source, person new | book finished; un-held after the narrowed Qur'an gate (overrides dec-20261201-404..406)
 2026-12-01 | microsd-tafsir-6-59-1 | azhar-064 pp. 1-119 read in full (new Apple Vision OCR) | work, source, person new | book finished; un-held under override dec-20261201-407
+2026-12-01 | microsd-hawl-ijaz-1 | azhar-049 pp. 1-105 read in full (new Apple Vision OCR) | work, source, person new | book finished; un-held under override dec-20261201-409

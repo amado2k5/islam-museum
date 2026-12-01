@@ -1,0 +1,42 @@
+id: dec-20261201-427
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 741b41f94244
+lane: "microsd-books"
+class: "faith"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Should the new person record for Ali Muhammad Hasan al-Ammari, the Azhar professor of rhetoric who wrote Hawl I'jaz al-Qur'an, leave faith and school unset, because the only source in hand is the 2017 Islamic Research Academy edition, whose foreword gives his dates, posts and doctorate but states no creed or legal school?"
+options:
+  - "leave faith and school unset (one source, no explicit statement)"
+  - "set faith from the edition's description of him as a senior Azhar scholar"
+evidence:
+  - "p. 1 cover: 'الأستاذ الدكتور علي العماري من كبار علماء الأزهر الشريف (ت: ١٤١٩هـ - ١٩٩٨م)'"
+  - "p. 4 foreword by Abbas Shuman: 'الدكتور علي محمد حسن العماري (١٣٣٢ - ١٤١٩ه = ١٩١٣ - ١٩٩٨م)'"
+  - "p. 5: taught in the religious institutes and al-Azhar University, then at Omdurman and Umm al-Qura; doctorate in rhetoric, Faculty of Arabic Language, Cairo, 1967"
+  - "no second source found; no existing person record (data/person has no entry for العماري)"
+  - "rule-faith-two-source: faith only with two sources or an explicit statement"
+status: decided
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
