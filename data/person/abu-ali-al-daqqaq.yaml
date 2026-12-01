@@ -20,7 +20,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/risala-qushayriyya-minhaj-2017]
+sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/risala-qushayriyya-minhaj-2017, source/tdv-dekkak-ebu-ali]
 external_ids:
   wikidata: Q5683355
 provenance:
@@ -32,6 +32,7 @@ provenance:
 status:
   review: published
   completeness: 1
-died: { edtf: "1015", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Qushayri, al-Risala; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q5683355 (P570, a statement with a reference), item revision 2566511544.", sources: [source/wikidata] }
+died: { edtf: "1015", hijri: "0405", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Qushayri, al-Risala; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q5683355 (P570, a statement with a reference), item revision 2566511544. The TDV İslâm Ansiklopedisi article 'DEKKĀK, Ebû Ali' by Recep Uslu (https://islamansiklopedisi.org.tr/dekkak-ebu-ali, read 1 December 2026) prints 405 (1015) in its heading and says, after al-Qushayri, that he died after a long illness.", sources: [source/tdv-dekkak-ebu-ali, source/wikidata] }
 relations:
   - { type: lived_in, target: place/nishapur, note: "Place association from the person's nisba/name ⁦(النيسابوري)⁩; denotes association, not proven residence.", sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/risala-qushayriyya-minhaj-2017], confidence: low }
+  - { type: born_in, target: place/nishapur, sources: [source/tdv-dekkak-ebu-ali] }

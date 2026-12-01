@@ -15,17 +15,17 @@ born:
   precision: day
   status: tradition
   derived: true
-  sources: [source/encyclopaedia-of-islam-2]
-  note: "EI2 gives 17 Ramadan 762 AH (21 July 1361) at 'Aynṭab."
+  note: "EI2 gives 17 Ramadan 762 AH (21 July 1361) at 'Aynṭab. The TDV İslâm Ansiklopedisi article 'AYNÎ, Bedreddin' by Ali Osman Koçkuzu (https://islamansiklopedisi.org.tr/ayni-bedreddin, read 1 December 2026) gives 17 (or 26) Ramadan 762 (21 July 1361), at Ayntab (Gaziantep); the day here agrees with its first reading."
+  sources: [source/tdv-ayni-bedreddin, source/encyclopaedia-of-islam-2]
 died:
   edtf: "1451-12-28"
-  hijri: "0855"
+  hijri: "0855-12-04"
   calendar: julian
   precision: day
   status: tradition
   derived: true
-  sources: [source/encyclopaedia-of-islam-2]
-  note: "EI2 gives 4 Dhu l-Hijja 855 AH (28 December 1451). An earlier unverified draft card gave 1453; that date is not kept as a primary account."
+  note: "EI2 gives 4 Dhu l-Hijja 855 AH (28 December 1451). An earlier unverified draft card gave 1453; that date is not kept as a primary account. The TDV İslâm Ansiklopedisi article 'AYNÎ, Bedreddin' by Ali Osman Koçkuzu (https://islamansiklopedisi.org.tr/ayni-bedreddin, read 1 December 2026) gives the same day, 4 Dhu al-Hijja 855 (28 December 1451), with burial in the madrasa he had founded, al-Madrasa al-Ayniyya; the Hijri day is the one the article prints, and the tabular conversion confirms its Gregorian-era date as Julian."
+  sources: [source/tdv-ayni-bedreddin, source/encyclopaedia-of-islam-2]
 summary:
   ar: "بدر الدين محمود بن أحمد العيني، فقيه حنفي وقاضي قضاة الحنفية في القاهرة، ومحتسبها وناظر أحباسها، وصاحب «عمدة القاري» شرح صحيح البخاري، وُلد بعينتاب سنة 762هـ ⁦(1361م)⁩ وتوفي سنة 855هـ ⁦(1451م)⁩ {cite:encyclopaedia-of-islam-2 vol. 1 p. 839-840}."
   en: "Badr al-Din Mahmud b. Ahmad al-'Ayni, Hanafi scholar, chief Hanafi qadi and muhtasib of Cairo, and author of the commentary on al-Bukhari, 'Umdat al-Qari. Born at 'Aynṭab in 762 AH (1361), he died in 855 AH (1451) {cite:encyclopaedia-of-islam-2 vol. 1 p. 839-840}."
@@ -38,7 +38,7 @@ wings: [people]
 regions: [egypt-nile, levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
-  - { type: born_in, target: place/gaziantep, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/gaziantep, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ayni-bedreddin] }
   - { type: born_in, target: place/gaziantep, note: "عين تاب، على ثلاث مراحل من حلب", sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: died_in, target: place/cairo, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: student_of, target: person/abd-al-rahim-al-iraqi, note: "سمع عليه صحيح البخاري بقلعة الجبل سنة 788", sources: [source/umdat-qari-ilmiyya-2001-v1] }
@@ -51,7 +51,7 @@ relations:
   - { type: authored, target: work/umdat-al-qari, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: authored, target: work/al-binaya-sharh-al-hidaya, sources: [source/umdat-qari-ilmiyya-2001-v1] }
   - { type: authored, target: work/nukhab-al-afkar, sources: [source/umdat-qari-ilmiyya-2001-v1] }
-sources: [source/encyclopaedia-of-islam-2, source/shadharat-dhahab, source/daw-lami-jil-1992, source/umdat-qari-ilmiyya-2001-v1, source/biblissima, source/openiti-corpus, source/wikidata]
+sources: [source/encyclopaedia-of-islam-2, source/shadharat-dhahab, source/daw-lami-jil-1992, source/umdat-qari-ilmiyya-2001-v1, source/biblissima, source/openiti-corpus, source/wikidata, source/tdv-ayni-bedreddin]
 external_ids:
   wikidata: Q257745
   biblissima: "Q2052"
