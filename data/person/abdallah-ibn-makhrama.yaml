@@ -19,8 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam, source/ibn-hajar-isaba]
-died: { edtf: "0634", hijri: "0012", calendar: julian, precision: year, status: tradition, derived: true, note: "Martyred at al-Yamama aged about thirty (al-Isaba p. 941); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+sources: [source/al-aalam, source/ibn-hajar-isaba, source/tdv-abdullah-b-mahreme]
+died: { edtf: "0634", hijri: "0012", calendar: julian, precision: year, status: tradition, derived: true, note: "Martyred at al-Yamama aged about thirty (al-Isaba p. 941); CE year converted from the Hijri. The TDV İslâm Ansiklopedisi article 'ABDULLAH b. MAHREME' by Kemal Sandıkçı (https://islamansiklopedisi.org.tr/abdullah-b-mahreme, read 1 December 2026) prints 12/633 in its heading and says that he fell at the battle of al-Yamama aged forty-one; the Hijri year agrees with the value here, whose Gregorian year and the age of about thirty from al-Isaba are kept, and the article's readings are recorded beside them.", sources: [source/ibn-hajar-isaba] }
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
   - { type: member_of, target: group/sahaba, sources: [source/al-aalam]}
@@ -28,6 +28,7 @@ relations:
   - { type: member_of, target: group/muhajirun, note: "al-Isaba p. 941", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-badr, note: "al-Isaba p. 941", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-yamama, note: "al-Isaba p. 941", sources: [source/ibn-hajar-isaba] }
+  - { type: died_in, target: place/al-yamama, sources: [source/tdv-abdullah-b-mahreme] }
 external_ids:
   wikidata: Q12223592
 provenance:
