@@ -310,3 +310,4 @@ Lane file + CANARY updated. Branch agent/microsd-books-b3. Next queue: medicine/
 2026-12-01 | microsd-hawl-ijaz-1 | azhar-049 pp. 1-105 read in full (new Apple Vision OCR) | work, source, person new | book finished; un-held under override dec-20261201-409
 2026-12-01 | microsd-mutii-works-4 | azhar-024 pp. 21, 23-24 (editors' list of works nos. 3, 6, 25, 27, 28) read on page images | 5 new work records (draft) + 5 authored relations on person/muhammad-bakhit-mutii | al-Muti'i's list complete; un-held under override dec-20261201-408
 2026-12-01 | microsd-kawakib-1 | azhar-036 pp. 1-120 read in full (forced Apple Vision OCR) | work, source, person new | book finished; un-held under override dec-20261201-410
+2026-12-01 | microsd-sunnat-al-rasul-2 | azhar-072 PDF pp. 26-27, 30, 114-118 re-read | work/sunnat-al-rasul prose extended in 7 languages | follow-up under override dec-20261201-411
