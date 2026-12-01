@@ -15,7 +15,7 @@ summary:
   es: "'Abd Allah ibn Zayd ibn 'Abd Rabbih al-Ansari al-Khazraji, de Banu al-Harith ibn al-Khazraj, Abu Muhammad, el Compañero del sueño de la llamada a la oración; estuvo en al-'Aqaba, Badr y todas las campañas, vio el adhan en su sueño en el año 1 después de que se construyó la mezquita, por lo que el Profeta hizo que Bilal lo llamara, llevó el estandarte de Banu al-Harith ibn al-Khazraj en la conquista de La Meca, y murió en Medina en el año 32 AH a la edad de sesenta y cuatro años, 'Uthman dirigiendo su oración fúnebre {cite:istiab-alam-2002 p. 404-405}."
   tr: "Beni Harith bin Al-Khazraj kabilesinden Abdullah bin Zaid bin Abd Rabbo Al-Ansari Al-Khazraji, Ebu Muhammed, ezanı gören kişi; Akabe'yi, Bedir'i ve tüm savaşları gördü ve Mescid'in inşasından bir yıl sonra rüyasında ezanı gördü. Bunun üzerine Peygamber, Bilal'e ezan okumasını emretti ve o da fetih gününde Beni Harith bin Al-Khazraj'ın sancağını taşıdı. Hicri 32 yılında altmış dört yaşında Medine'de vefat etti ve Osman onun için dua etti. {cite:istiab-alam-2002 s. 404-405}"
   id: "Abdullah bin Zaid bin Abd Rabbo Al-Ansari Al-Khazraji, dari Bani Al-Harith bin Al-Khazraj, Abu Muhammad, orang yang mendapat penglihatan tentang azan; dia menyaksikan Al-Aqaba, Badr dan semua pertempuran, dan dia melihat azan dalam mimpi pada tahun pertama setelah pembangunan masjid, sehingga Nabi memerintahkan Bilal untuk mengumandangkan azan bersamanya, dan dia membawa panji Bani Al-Harith bin Al-Khazraj pada hari penaklukan, dan dia meninggal di Madinah pada tahun 32 Hijriah pada usia enam puluh empat tahun, dan Utsman mendoakannya {cite:istiab-alam-2002 p. 404-405}."
-died: { edtf: "0652/0653", hijri: "0032", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي بالمدينة سنة اثنتين وثلاثين وهو ابن أربع وستين، وصلى عليه عثمان {cite:istiab-alam-2002 p. 405}؛ المقابل الميلادي مشتق.", sources: [source/istiab-alam-2002] }
+died: { edtf: "0652/0653", hijri: "0032", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي بالمدينة سنة اثنتين وثلاثين وهو ابن أربع وستين، وصلى عليه عثمان {cite:istiab-alam-2002 p. 405}؛ المقابل الميلادي مشتق. The TDV İslâm Ansiklopedisi article 'ABDULLAH b. ZEYD b. SA‘LEBE' by İsmail Lütfi Çakan (https://islamansiklopedisi.org.tr/abdullah-b-zeyd-b-salebe, read 1 December 2026) prints 32/653 in its heading and says that he died at Medina in the caliphate of Uthman, aged about sixty-four, Uthman leading his funeral prayer; it regards as weak the report that he fell at Uhud.", sources: [source/tdv-abdullah-b-zeyd-b-salebe, source/istiab-alam-2002] }
 wings: [people]
 themes: [worship-and-the-pillars]
 regions: [arabia]
@@ -25,7 +25,7 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md)." }
 relations:
-  - { type: died_in, target: place/medina, note: "From text: توفي بالمدينة سنة 32هـ ابن أربع وستي", sources: [source/istiab-alam-2002, source/al-aalam] }
+  - { type: died_in, target: place/medina, note: "From text: توفي بالمدينة سنة 32هـ ابن أربع وستي", sources: [source/istiab-alam-2002, source/al-aalam, source/tdv-abdullah-b-zeyd-b-salebe] }
   - { type: died_in, target: place/medina, note: "From text: died in Medina", sources: [source/istiab-alam-2002] }
   - { type: member_of, target: group/banu-al-harith-al-khazraj, sources: [source/istiab-alam-2002] }
   - { type: participated_in, target: event/second-pledge-of-aqaba, note: "شهد العقبة {cite:istiab-alam-2002 p. 404}", sources: [source/istiab-alam-2002] }
@@ -37,7 +37,7 @@ relations:
   - { type: member_of, target: group/ansar, sources: [source/istiab-alam-2002, source/al-aalam] }
 external_ids:
   wikidata: Q19800747
-sources: [source/istiab-alam-2002, source/al-aalam]
+sources: [source/istiab-alam-2002, source/al-aalam, source/tdv-abdullah-b-zeyd-b-salebe]
 provenance:
   layer: own-research
   source: "al-Isti'ab (Dar al-A'lam 2002) pp. 404-405, entry 1379 with the editor's note; earlier Devin Wikidata card"

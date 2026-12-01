@@ -22,14 +22,16 @@ summary:
 wings: [people]
 regions: [maghreb]
 periods: [period/buyid-seljuk-fatimid-era]
-died: { edtf: "1130", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q455925 (P570, a statement with a reference), item revision 2558176343.", sources: [source/wikidata] }
+died: { edtf: "1130", hijri: "0524", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q455925 (P570, a statement with a reference), item revision 2558176343. The TDV İslâm Ansiklopedisi article 'İBN TÛMERT' by Arif Aytekin (https://islamansiklopedisi.org.tr/ibn-tumert, read 1 December 2026) gives 14 Ramadan 524 (21 August 1130), a few months after the Almohad defeat before Marrakesh, and says that his companions kept his death secret for three years and that he was buried at Tinmallal. The year agrees; the day is not adopted because the Wikidata item (WDQS export of 1 December 2026) gives 20 August 1130.", sources: [source/tdv-ibn-tumert, source/wikidata] }
 relations:
   - { type: born_in, target: place/igiliz, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/tinmel, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - {confidence: low, note: وفي شذرات الذهب هو المصمودي البربري المدعي أنه علوي حسني وأنه المهدي رحل إلى المشرق ولقي الغزالي وطائفة وحصل ف, sources: [source/shadharat-dhahab], target: place/bejaia, type: ruled_over}
   - {confidence: low, note: 'ar: ''إمام المصامدة وصاحب دولة الموحدين المشتهر بالمهدي، أصله من هرغة؛ نزل تلمسان وحج ودخل العراق ولقي جلة العل', sources: [source/tarikh-ibn-khaldun-ibar], target: place/bejaia, type: lived_in}
   - {confidence: low, note: 'ar: ''إمام المصامدة وصاحب دولة الموحدين المشتهر بالمهدي، أصله من هرغة؛ نزل تلمسان وحج ودخل العراق ولقي جلة العل', sources: [source/tarikh-ibn-khaldun-ibar], target: place/iraq, type: lived_in}
-sources: [source/tarikh-islam-hasan-ibrahim, source/shadharat-dhahab, source/tarikh-ibn-khaldun-ibar, source/wikidata]
+  - { type: buried_in, target: place/tinmel, sources: [source/tdv-ibn-tumert] }
+  - { type: lived_in, target: place/tinmel, sources: [source/tdv-ibn-tumert] }
+sources: [source/tarikh-islam-hasan-ibrahim, source/shadharat-dhahab, source/tarikh-ibn-khaldun-ibar, source/wikidata, source/tdv-ibn-tumert]
 external_ids:
   wikidata: Q455925
   viaf: "90060230"
