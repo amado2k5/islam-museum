@@ -16,7 +16,7 @@ summary:
   es: "Sudayy ibn 'Ajlan ibn Wahb, Abu Umama al-Bahili, conocido por su kunya, sin desacuerdo sobre su nombre; un narrador prolífico cuyos hadices están mayormente con los sirios, vivió en Egipto, luego en Hims, y murió allí en el año 81 AH a la edad de noventa y un años, o en el 86; para Ibn 'Uyayna fue el último Compañero que quedó en Siria {cite:istiab-alam-2002 p. 348, 772}; dirigió partidas de incursión en la conquista de Siria, y Yazid ibn Abi Sufyan lo envió a al-'Araba, donde derrotó a los bizantinos {cite:futuh-buldan-maarif-1407 p.151-152}."
   tr: "Suday ibn Ajlan ibn Wahb, Ebu Umame el-Bahili, lakabı ona çok yakışmıştı ve ismi konusunda hiçbir ihtilaf yoktu; en çok hadis rivayet edenlerden biriydi ve hadislerinin çoğu Suriyeliler arasındaydı. Önce Mısır'da, sonra Humus'ta yaşadı ve Hicri 81 yılında doksan bir yaşında orada vefat etti, 86 yılında öldüğü de söylenir. İbn Uyaynah'a göre, Levant'ta kalan son Sahabe'ydi {kaynak:istiab-alam-2002 s. 348, 772}; ve Levant'ın fethinde yapılan baskınların komutanlarından biriydi. Yezid ibn Abi Sufyan onu Arabah'a gönderdi ve Romalıları yendi {kaynak:futuh-buldan-maarif-1407 s.151-152}."
   id: "Suday ibn Ajlan ibn Wahb, Abu Umamah al-Bahili, julukannya lebih dikenal luas dan tidak ada perbedaan pendapat mengenai namanya; beliau adalah salah satu perawi hadits yang paling produktif dan sebagian besar haditsnya berasal dari kalangan Suriah. Beliau tinggal di Mesir, kemudian di Homs dan meninggal di sana pada tahun 81 H pada usia sembilan puluh satu tahun, dan dikatakan juga pada tahun 86. Menurut Ibn Uyaynah, beliau adalah Sahabat terakhir yang tetap tinggal di Levant {cite:istiab-alam-2002 hlm. 348, 772}; dan beliau adalah salah satu komandan penyerangan dalam penaklukan Levant. Yazid ibn Abi Sufyan mengirimnya ke Arabah dan beliau mengalahkan bangsa Romawi {cite:futuh-buldan-maarif-1407 hlm. 151-152}."
-died: { edtf: "0700/0701", hijri: "0081", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 81هـ وهو ابن 91 سنة، ويقال سنة 86 {cite:istiab-alam-2002 p. 348, 772}؛ المقابل الميلادي مشتق.", sources: [source/istiab-alam-2002] }
+died: { edtf: "0700/0701", hijri: "0081", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 81هـ وهو ابن 91 سنة، ويقال سنة 86 {cite:istiab-alam-2002 p. 348, 772}؛ المقابل الميلادي مشتق. The TDV İslâm Ansiklopedisi article 'EBÛ ÜMÂME' by Kemal Sandıkçı (https://islamansiklopedisi.org.tr/ebu-umame, read 1 December 2026) gives 86 (705), at Homs, aged 106, and records 81 (700), 82 (701) and even 91 as other dates; the value here is kept and the article's reading is recorded beside it.", sources: [source/istiab-alam-2002] }
 wings: [people]
 regions: [arabia, levant-iraq, egypt-nile]
 periods: [period/prophetic-era, period/rashidun, period/umayyad]
@@ -27,11 +27,11 @@ faith:
 relations:
   - { type: lived_in, target: place/misr, note: "From text: lived in Egypt", sources: [source/istiab-alam-2002, source/futuh-buldan-maarif-1407, source/al-aalam] }
   - { type: lived_in, target: place/homs, note: "سكن حمص ومات بها {cite:istiab-alam-2002 p. 348, 772}", sources: [source/istiab-alam-2002] }
-  - { type: died_in, target: place/homs, sources: [source/istiab-alam-2002] }
+  - { type: died_in, target: place/homs, sources: [source/istiab-alam-2002, source/tdv-ebu-umame] }
   - { type: member_of, target: group/sahaba, sources: [source/istiab-alam-2002] }
 external_ids:
   wikidata: Q4670407
-sources: [source/istiab-alam-2002, source/futuh-buldan-maarif-1407, source/al-aalam]
+sources: [source/istiab-alam-2002, source/futuh-buldan-maarif-1407, source/al-aalam, source/tdv-ebu-umame]
 provenance:
   layer: own-research
   source: "al-Isti'ab (Dar al-A'lam 2002) p. 348 entry 1227 and p. 772 entry 2811; Futuh al-Buldan (Ma'arif 1407) pp. 151-152 (merged record abu-umama-al-sudayy); Devin Wikidata card"

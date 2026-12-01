@@ -16,12 +16,13 @@ summary:
 wings: [people]
 periods: [period/gunpowder-empires]
 regions: [egypt-nile, arabia, south-asia]
-died: { edtf: "1547", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q3826903 (P570, a statement without a reference), item revision 2562649347, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1547", hijri: "0954", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q3826903 (P570, a statement without a reference), item revision 2562649347, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'SÜLEYMAN PAŞA, Hadım' by Erhan Afyoncu (https://islamansiklopedisi.org.tr/suleyman-pasa-hadim, read 1 December 2026) gives the middle of Sha'ban 954 (late September 1547), at Malkara, after a two-year inquiry; the Hijri year is added as printed.", sources: [source/tdv-suleyman-pasa-hadim, source/wikidata] }
 relations:
   - { type: ruler_of, target: place/misr, sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: died_in, target: place/malkara, sources: [source/tdv-suleyman-pasa-hadim] }
 external_ids:
   wikidata: Q3826903
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/tdv-suleyman-pasa-hadim]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 196"
