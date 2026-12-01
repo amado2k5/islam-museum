@@ -19,12 +19,13 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam]
-born: { edtf: "591~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isaba); Ibn Sa'd" }
-died: { edtf: "627", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isaba); Ibn Sa'd Confirmed on 13 November 2026 against Wikidata Q12239307 (P570, a statement with a reference), item revision 2533516366.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/tdv-muhriz-b-nadle]
+born: { edtf: "591~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isaba); Ibn Sa'd. The TDV İslâm Ansiklopedisi article 'MUHRİZ b. NADLE' by Mehmet Efendioğlu (https://islamansiklopedisi.org.tr/muhriz-b-nadle, read 1 December 2026) gives about 590, at Mecca; the value here is kept and the article's reading is recorded beside it." }
+died: { edtf: "627", hijri: "0006", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isaba); Ibn Sa'd Confirmed on 13 November 2026 against Wikidata Q12239307 (P570, a statement with a reference), item revision 2533516366. The TDV İslâm Ansiklopedisi article 'MUHRİZ b. NADLE' by Mehmet Efendioğlu (https://islamansiklopedisi.org.tr/muhriz-b-nadle, read 1 December 2026) gives 6 (627): he was killed while riding with the advance party sent after Uyayna ibn Hisn's raiders, who had driven off the Prophet's camels from the pasture at al-Ghaba near Medina; his body was taken to Medina and buried in the Baqi' cemetery.", sources: [source/tdv-muhriz-b-nadle, source/wikidata] }
 relations:
   - { type: traveled_to, target: place/badr, sources: [source/al-aalam] }
   - { type: member_of, target: group/sahaba, sources: [source/al-aalam] }
+  - { type: born_in, target: place/mecca, sources: [source/tdv-muhriz-b-nadle] }
 external_ids:
   wikidata: Q12239307
 provenance:

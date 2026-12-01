@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam, source/biblissima, source/wikidata]
+sources: [source/al-aalam, source/biblissima, source/wikidata, source/tdv-abdurrahman-es-sufi]
 external_ids:
   wikidata: Q11075
   biblissima: Q16843
@@ -41,7 +41,7 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/al-aalam]
-born: { edtf: "903", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab Suwar al-Kawakib; Siyar A'lam al-Nubala (291–376 AH) Agrees with Wikidata Q11075 (P569, a statement without a reference), item revision 2567364930, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "986", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab Suwar al-Kawakib; Siyar A'lam al-Nubala (291–376 AH) Agrees with Wikidata Q11075 (P570, a statement without a reference), item revision 2567364930, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "903", hijri: "0291", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab Suwar al-Kawakib; Siyar A'lam al-Nubala (291–376 AH) Agrees with Wikidata Q11075 (P569, a statement without a reference), item revision 2567364930, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ABDURRAHMAN es-SÛFÎ' by Cengiz Aydın (https://islamansiklopedisi.org.tr/abdurrahman-es-sufi, read 1 December 2026) gives 291 (903), at Rayy.", sources: [source/tdv-abdurrahman-es-sufi, source/wikidata] }
+died: { edtf: "986", hijri: "0376", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab Suwar al-Kawakib; Siyar A'lam al-Nubala (291–376 AH) Agrees with Wikidata Q11075 (P570, a statement without a reference), item revision 2567364930, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ABDURRAHMAN es-SÛFÎ' by Cengiz Aydın (https://islamansiklopedisi.org.tr/abdurrahman-es-sufi, read 1 December 2026) prints 376 (986) in its heading.", sources: [source/tdv-abdurrahman-es-sufi, source/wikidata] }
 relations:
   - { type: lived_in, target: place/rayy, note: "Place association from the person's nisba/name ⁦(الرازي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
