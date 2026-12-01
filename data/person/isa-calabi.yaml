@@ -21,16 +21,17 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
-died: { edtf: "1403", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q1085744 (P570, a statement without a reference), item revision 2457811956, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1403", hijri: "0806", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q1085744 (P570, a statement without a reference), item revision 2457811956, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ÎSÂ ÇELEBİ' by Nezihi Aykut (https://islamansiklopedisi.org.tr/isa-celebi, read 1 December 2026) prints 806 (1403) in its heading; it records that Mehmed Çelebi's men caught him in a bath at Eskişehir and strangled him, that the Spanish envoy Clavijo wrote in September 1403 that he was no longer alive, and that his body was buried at Bursa beside his father.", sources: [source/tdv-isa-celebi, source/wikidata] }
 relations:
   - { type: born_in, target: place/k-tahya, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/eski-ehir, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: died_in, target: place/eski-ehir, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-isa-celebi] }
   - { type: child_of, target: person/bayazid-i-yildirim, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: sibling_of, target: person/sulayman-calabi-prince, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: sibling_of, target: person/muhammad-i-jalabi, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: sibling_of, target: person/musa-ibn-bayezid, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/fetret-interregnum, role: "المتنازع في بروسة", sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/dawlat-uthmaniyya-salabi]
+  - { type: buried_in, target: place/bursa, sources: [source/tdv-isa-celebi] }
+sources: [source/dawlat-uthmaniyya-salabi, source/tdv-isa-celebi]
 external_ids:
   wikidata: Q1085744
 provenance:

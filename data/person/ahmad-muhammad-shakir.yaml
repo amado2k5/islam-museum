@@ -19,8 +19,9 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/modern-era]
-died: { edtf: "1958", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam, source/assabile-abu-ishaq-alheweny, source/wikidata]
+born: { edtf: "1892", calendar: gregorian, precision: year, status: historical, note: "Year from the heading of the TDV İslâm Ansiklopedisi article 'AHMED MUHAMMED ŞÂKİR' by Mahmûd Muhammed et-Tanâhî (https://islamansiklopedisi.org.tr/ahmed-muhammed-sakir, read 1 December 2026), which places his birth at Cairo.", sources: [source/tdv-ahmed-muhammed-sakir] }
+died: { edtf: "1958-06-14", hijri: "1377-11-27", precision: day, status: tradition, derived: true, calendar: gregorian, note: "Day from the TDV İslâm Ansiklopedisi article 'AHMED MUHAMMED ŞÂKİR' by Mahmûd Muhammed et-Tanâhî (https://islamansiklopedisi.org.tr/ahmed-muhammed-sakir, read 1 December 2026): 27 Dhu al-Qa'da 1377 (14 June 1958), at Cairo; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion falls one day later, within the usual range.", sources: [source/tdv-ahmed-muhammed-sakir] }
+sources: [source/al-aalam, source/assabile-abu-ishaq-alheweny, source/wikidata, source/tdv-ahmed-muhammed-sakir]
 external_ids:
   wikidata: Q2827448
   viaf: "64157411"
@@ -35,3 +36,5 @@ status:
   completeness: 3
 relations:
   - { type: lived_in, target: place/tirmidh, note: "Place association from the person's nisba/name ⁦(الترمذي)⁩; denotes association, not proven residence.", sources: [source/al-aalam, source/assabile-abu-ishaq-alheweny], confidence: low }
+  - { type: born_in, target: place/cairo, sources: [source/tdv-ahmed-muhammed-sakir] }
+  - { type: died_in, target: place/cairo, sources: [source/tdv-ahmed-muhammed-sakir] }
