@@ -9,6 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 ## Visión general
 Jalinus es el líder de un grupo de persas que lucharon contra Abu Ubayda en el Éufrates, en la batalla del Puente. Los musulmanes fueron derrotados en esa batalla tras la destrucción del puente. {cite:muruj-al-dhahab p. 604}
 
-Al-Mas'udi atribuye a Jalinus un dicho sobre el amor: que surge entre dos personas sensatas porque se asemejan en la razón, y no surge entre dos necios. {cite:muruj-al-dhahab p. 360}
-
-Nota: en las fuentes, el nombre en sí apunta al médico griego, y los datos del museo agrupan ambos informes bajo un mismo nombre. Para distinguirlos, se necesita una fuente adicional.
+Nota: este registro es el del comandante persa; el médico griego tiene su propio registro: [[person/galen|Galeno]].

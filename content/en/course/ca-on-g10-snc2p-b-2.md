@@ -18,7 +18,7 @@ Look at how [[person/ibn-sina|Ibn Sina]] sorts the body in the Canon. He defines
 The record of anatomy has no passage in which Ibn Sina says why he wrote this section. What it shows is that he names a use for each part. He counts cartilage to stand between the hard and the soft and to serve as support for joints and the sinews of muscles {cite:canon-ibn-sina-print-v1 pp.36-38}, and the nerve as the part by which sensation and movement are completed {cite:canon-ibn-sina-print-v1 pp.36-38}. He calls the composite organs instruments of the soul in movements and actions {cite:canon-ibn-sina-print-v1 pp.36-37}. In this account each part is named together with what it is for.
 
 ## How do we know?
-Ask how the author knew what he describes. [[person/ibn-al-nafis|Ibn al-Nafis]] says that he did not perform dissection himself, for religious reasons and because compassion prevented him {cite:sharh-tashrih-qanun-print p.1}. For the forms of the inner organs he relied on what earlier writers described, especially [[person/jalinus|Galen]], and for their functions he relied on observation {cite:sharh-tashrih-qanun-print p.1}. By his own account, then, what his commentary says about the form of the inner organs is what others had described.
+Ask how the author knew what he describes. [[person/ibn-al-nafis|Ibn al-Nafis]] says that he did not perform dissection himself, for religious reasons and because compassion prevented him {cite:sharh-tashrih-qanun-print p.1}. For the forms of the inner organs he relied on what earlier writers described, especially [[person/galen|Galen]], and for their functions he relied on observation {cite:sharh-tashrih-qanun-print p.1}. By his own account, then, what his commentary says about the form of the inner organs is what others had described.
 
 ## Think about it
 Ibn al-Nafis says he took the forms of the inner organs from earlier writers and their functions from observation {cite:sharh-tashrih-qanun-print p.1}. Take a position and answer the strongest objection to it: which would you trust more for what a body part is for, a description taken from an earlier writer or one based on observation, and why?
@@ -27,7 +27,7 @@ Ibn al-Nafis says he took the forms of the inner organs from earlier writers and
 - [[concept/anatomy|Anatomy]]: the Canon's list of the simple organs, and what each is for.
 - [[person/ibn-sina|Ibn Sina]]: the author of the Canon, whose scheme the record sets out.
 - [[person/ibn-al-nafis|Ibn al-Nafis]]: who explained that scheme in a commentary and says how he worked.
-- [[person/jalinus|Galen]]: the earlier writer Ibn al-Nafis relied on for the forms of the organs.
+- [[person/galen|Galen]]: the earlier writer Ibn al-Nafis relied on for the forms of the organs.
 
 ## Try this
 Read about [[concept/anatomy|anatomy]] in the Canon. Make a table of the parts the record names, with a column for what each is for.

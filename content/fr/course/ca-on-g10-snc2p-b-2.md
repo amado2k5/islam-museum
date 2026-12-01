@@ -19,7 +19,7 @@ Regardez comment [[person/ibn-sina|Ibn Sina]] trie le corps dans le Canon. Il d�
 Le registre de l'anatomie ne contient aucun passage dans lequel Ibn Sina explique pourquoi il a écrit cette section. Ce qu'il montre, c'est qu'il désigne une utilisation pour chaque partie. Il compte le cartilage comme se plaçant entre le dur et le mou et servant de support aux articulations et aux tendons des muscles {cite:canon-ibn-sina-print-v1 pp.36-38}, et le nerf comme partie par laquelle sensation et mouvement sont complétés {cite:canon-ibn-sina-print-v1 pp.36-38}. Il appelle les organes composites instruments de l'âme dans les mouvements et les actions {cite:canon-ibn-sina-print-v1 pp.36-37}. Dans ce récit, chaque partie est nommée en fonction de son sert.
 
 ## Comment le savons-nous ?
-Demandez comment l'auteur savait ce qu'il décrit. [[person/ibn-al-nafis|Ibn al-Nafis]] dit qu'il n'a pas lui-même pratiqué la dissection, pour des raisons religieuses et parce que la compassion l'en empêchait {cite:sharh-tashrih-qanun-print p.1}. Pour les formes des organes internes, il s'appuyait sur ce que décrivaient les auteurs antérieurs, en particulier [[person/jalinus|Galen]], et pour leurs fonctions il s'appuyait sur l'observation {cite:sharh-tashrih-qanun-print p.1}. Selon son propre récit, donc, ce que son commentaire dit sur la forme des organes internes est ce que d'autres avaient décrit.
+Demandez comment l'auteur savait ce qu'il décrit. [[person/ibn-al-nafis|Ibn al-Nafis]] dit qu'il n'a pas lui-même pratiqué la dissection, pour des raisons religieuses et parce que la compassion l'en empêchait {cite:sharh-tashrih-qanun-print p.1}. Pour les formes des organes internes, il s'appuyait sur ce que décrivaient les auteurs antérieurs, en particulier [[person/galen|Galen]], et pour leurs fonctions il s'appuyait sur l'observation {cite:sharh-tashrih-qanun-print p.1}. Selon son propre récit, donc, ce que son commentaire dit sur la forme des organes internes est ce que d'autres avaient décrit.
 
 ## Pense-y
 Ibn al-Nafis dit qu'il a pris les formes des organes internes provenant d'auteurs antérieurs et leurs fonctions d'observation {cite:sharh-tashrih-qanun-print p.1}. Prenez position et répondez à l'objection la plus forte : à laquelle feriez-vous davantage confiance pour ce à quoi sert une partie du corps, une description tirée d'un auteur antérieur ou basée sur l'observation, et pourquoi ?
@@ -28,7 +28,7 @@ Ibn al-Nafis dit qu'il a pris les formes des organes internes provenant d'auteur
 - [[concept/anatomy|Anatomie]] : la liste du Canon des organes simples, et à quoi sert chacun.
 - [[person/ibn-sina|Ibn]] Sina : l'auteur du Canon, dont le schéma expose les archives.
 - [[person/ibn-al-nafis|Ibn al-Nafis]] : qui expliqua ce schéma dans un commentaire et raconte comment il travaillait.
-- [[person/jalinus|Galen]] : l'écrivain antérieur Ibn al-Nafis s'appuyait sur les formes des organes.
+- [[person/galen|Galen]] : l'écrivain antérieur Ibn al-Nafis s'appuyait sur les formes des organes.
 
 ## Essaie ça
 Lisez sur [[concept/anatomy|l'anatomie]] dans le Canon. Faites un tableau des parties nommées par les enregistrements, avec une colonne indiquant à quoi servent chacune.

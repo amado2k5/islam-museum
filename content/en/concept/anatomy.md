@@ -8,7 +8,7 @@ translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 Anatomy is knowledge of the structure, forms and functions of the body's organs. In Ibn Sina's scheme it is one of the topics of [[concept/medicine|medicine]]. [[person/ibn-al-nafis|Ibn al-Nafis]] presented its topics in his commentary on the "Canon" {cite:sharh-tashrih-qanun-print p.1}.
 
 ## Reliance on earlier authorities
-Ibn al-Nafis says that he did not perform dissection himself, for religious reasons and because compassion prevented him. For the forms of the inner organs he relied on what earlier writers described, especially [[person/jalinus|Galen]], and for their functions he relied on observation {cite:sharh-tashrih-qanun-print p.1}.
+Ibn al-Nafis says that he did not perform dissection himself, for religious reasons and because compassion prevented him. For the forms of the inner organs he relied on what earlier writers described, especially [[person/galen|Galen]], and for their functions he relied on observation {cite:sharh-tashrih-qanun-print p.1}.
 
 ## In the Canon: the nature of the organ and its divisions
 In the fifth teaching of the first part of Book I of the "Canon", [[person/ibn-sina|Ibn Sina]] defines the organ as a body generated from the first temperament of the humours, and divides it into simple and composite: the simple is what shares the whole in name and definition in any part taken from it, like flesh, bone and nerve — these are called organs of similar parts — while the composite is what does not, like the hand and the face, and is called an instrumental organ because it is an instrument of the soul in movements and actions {cite:canon-ibn-sina-print-v1 pp.36-37}.
