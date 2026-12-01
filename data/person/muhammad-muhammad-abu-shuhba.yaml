@@ -1,0 +1,30 @@
+id: person/muhammad-muhammad-abu-shuhba
+class: person
+label: { ar: "محمد محمد أبو شهبة", en: "Muhammad Muhammad Abu Shuhba", ur: "محمد محمد ابو شہبہ", fr: "Muhammad Muhammad Abu Shuhba", es: "Muhammad Muhammad Abu Shuhba", tr: "Muhammed Muhammed Ebû Şehbe", id: "Muhammad Muhammad Abu Shuhba" }
+names:
+  - { value: "محمد محمد أبو شهبة", kind: full, lang: ar }
+  - { value: "أبو رضا", kind: kunya, lang: ar }
+  - { value: "Muhammad Muhammad Abu Shuhba", kind: full, lang: en }
+summary:
+  ar: "محمد محمد أبو شهبة، عالم أزهري في الحديث تصفه إعادة طبع مجمع البحوث الإسلامية لكتابه «في رحاب السنة» بأنه «من كبار علماء الأزهر الشريف»، وتذكر وفاته سنة 1403هـ / 1983م. وقّع مقدمة الكتاب بكنية «أبو رضا»، ويذكر فيه أنه كُلّف بتدريس موضوعات من صحيح مسلم في كلية أصول الدين بجامعة الأزهر، فشرح بعضها في ثلاثة أجزاء صغيرة."
+  en: "Muhammad Muhammad Abu Shuhba, an Azhari scholar of hadith whom the Islamic Research Academy's reprint of his Fi Rihab al-Sunna calls 'one of the senior scholars of al-Azhar' and whose death it gives as 1403 AH / 1983. He signed the book's introduction with the kunya Abu Rida, and says in it that he was assigned to teach topics from Sahih Muslim at the Faculty of Usul al-Din of al-Azhar University and commented on some of them in three small parts."
+  ur: "محمد محمد ابو شہبہ، حدیث کے ازہری عالم، جنہیں مجمع البحوث الاسلامیہ کی ان کی کتاب «فی رحاب السنہ» کی دوبارہ اشاعت «الازہر کے کبار علما میں سے» کہتی ہے اور ان کی وفات 1403ھ / 1983ء بتاتی ہے۔ انہوں نے کتاب کے مقدمے پر کنیت «ابو رضا» سے دستخط کیے، اور اس میں بتاتے ہیں کہ انہیں جامعہ الازہر کے کلیۂ اصول الدین میں صحیح مسلم کے بعض موضوعات پڑھانے کی ذمہ داری ملی تو انہوں نے ان میں سے بعض کی شرح تین چھوٹے حصوں میں لکھی۔"
+  fr: "Muhammad Muhammad Abu Shuhba, savant azharite du hadith que la réimpression de son Fi Rihab al-Sunna par l'Académie de recherche islamique dit « l'un des grands savants d'al-Azhar » et dont elle donne la mort en 1403 H / 1983. Il signa l'introduction du livre de la kunya Abu Rida, et y dit qu'il fut chargé d'enseigner des thèmes du Sahih de Muslim à la Faculté d'Usul al-Din de l'Université d'al-Azhar et qu'il en commenta certains en trois petits fascicules."
+  es: "Muhammad Muhammad Abu Shuhba, sabio azharí del hadiz a quien la reimpresión de su Fi Rihab al-Sunna por la Academia de Investigación Islámica llama «uno de los grandes sabios de al-Azhar» y cuya muerte sitúa en 1403 H / 1983. Firmó la introducción del libro con la kunya Abu Rida, y dice en ella que se le encargó enseñar temas del Sahih de Muslim en la Facultad de Usul al-Din de la Universidad de al-Azhar y que comentó algunos en tres pequeños fascículos."
+  tr: "Muhammed Muhammed Ebû Şehbe, İslâmî Araştırmalar Akademisi'nin Fî Rihâbi's-Sünne adlı kitabının yeni baskısında \"Ezher'in büyük âlimlerinden\" diye anılan ve vefatı 1403 / 1983 olarak verilen Ezherli hadis âlimi. Kitabın mukaddimesini Ebû Rıza künyesiyle imzalamış; orada Ezher Üniversitesi Usûlüddin Fakültesi'nde Sahîh-i Müslim'den konular okutmakla görevlendirildiğini ve bunların bir kısmını üç küçük cüzde şerh ettiğini söyler."
+  id: "Muhammad Muhammad Abu Shuhba, ulama hadis al-Azhar yang oleh cetak ulang Majma' al-Buhuth al-Islamiyya atas bukunya Fi Rihab al-Sunna disebut \"salah seorang ulama besar al-Azhar\" dan wafatnya disebut pada 1403 H / 1983. Ia menandatangani mukadimah buku itu dengan kunyah Abu Rida, dan di dalamnya menyebut bahwa ia ditugasi mengajarkan tema-tema dari Sahih Muslim di Fakultas Ushuluddin Universitas al-Azhar lalu mensyarah sebagiannya dalam tiga jilid kecil."
+gender: male
+wings: [people]
+died: { edtf: "1983", hijri: "1403", calendar: gregorian, precision: year, status: historical, derived: false, note: "Both years printed on the title pages of the 2017 reprint (pp. 1-2); nothing converted.", sources: [source/fi-rihab-al-sunna-azhar-2017] }
+faith:
+  - { value: unknown, basis: unknown, note: "The only source read is the al-Azhar reprint of his book, which calls him one of the senior scholars of al-Azhar and gives no statement of his own school or creed; the faith rule needs two independent sources attesting it for the person himself, so the value is left unknown (decision engine, rule-faith-two-source, 1 Dec 2026).", sources: [source/fi-rihab-al-sunna-azhar-2017] }
+relations:
+  - { type: authored, target: work/fi-rihab-al-sunna-abu-shuhba, note: "Title pages: 'الأستاذ الدكتور محمد محمد أبو شهبة'; the introduction is signed 'كتبه أبو رضا محمد محمد أبو شهبة' (edition pp. 1-2, 13).", sources: [source/fi-rihab-al-sunna-azhar-2017] }
+sources: [source/fi-rihab-al-sunna-azhar-2017]
+provenance:
+  layer: own-research
+  source: "source/fi-rihab-al-sunna-azhar-2017, title pages pp. 1-2, introduction p. 13, p. 106, conclusions p. 151"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-fi-rihab-al-sunna-1
+status: { review: draft, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }

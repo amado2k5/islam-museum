@@ -2619,9 +2619,9 @@ books:
     physical: {pages: 153}
     ocr: {state: complete, failed_pages: 153, unzipped_location: ocr/al-azhar-magmaa/في_رحاب_السنة.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-153]}
+    ingestion: {state: ingested, graph_ids: [work/fi-rihab-al-sunna-abu-shuhba, source/fi-rihab-al-sunna-azhar-2017, person/muhammad-muhammad-abu-shuhba]}
+    completion: ingested
     unverified:
     - author
     - edition
