@@ -21,16 +21,16 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
-born: { edtf: "1487-07-17", hijri: "0892-07-16", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q214559 (P569, a statement with a reference: P248=Q5375741, P248=Q3407324, P248=Q2664168, P248=Q1789619), item revision 2567618018, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
-died: { edtf: "1524-05-23", hijri: "0930-07-09", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q214559 (P570, a statement with a reference: P248=Q5375741, P248=Q3407324, P248=Q2664168), item revision 2567618018, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+born: { edtf: "1487-07-17", hijri: "0892-07-16", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q214559 (P569, a statement with a reference: P248=Q5375741, P248=Q3407324, P248=Q2664168, P248=Q1789619), item revision 2567618018, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived). The TDV İslâm Ansiklopedisi article 'ŞAH İSMÂİL' by Tufan Gündüz (https://islamansiklopedisi.org.tr/sah-ismail, read 1 December 2026) gives 25 Rajab 892 (17 July 1487), at Ardabil; by the tabular conversion its Gregorian-era date is Julian and its Hijri day differs from the one here, so the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1524-05-23", hijri: "0930-07-09", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q214559 (P570, a statement with a reference: P248=Q5375741, P248=Q3407324, P248=Q2664168), item revision 2567618018, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived). The TDV İslâm Ansiklopedisi article 'ŞAH İSMÂİL' by Tufan Gündüz (https://islamansiklopedisi.org.tr/sah-ismail, read 1 December 2026) gives 19 Rajab 930 (23 May 1524), at Tabriz, with burial at Ardabil where his forebears lie; by the tabular conversion its Gregorian-era date is Julian and its Hijri day differs from the one here, so the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 relations:
-  - { type: born_in, target: place/ardabil, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/tabriz, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/ardabil, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-sah-ismail] }
+  - { type: died_in, target: place/tabriz, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-sah-ismail] }
   - { type: buried_in, target: building/khaneqah-sheikh-safi-ardabil, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: founder_of, target: polity/safavid-iran, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: opposed, target: person/selim-i-ottoman, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-chaldiran-920, role: "المهزوم", sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/tarikh-islam-hasan-ibrahim, source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/tarikh-islam-hasan-ibrahim, source/dawlat-uthmaniyya-salabi, source/wikidata, source/tdv-sah-ismail]
 external_ids:
   wikidata: Q214559
   viaf: "3785262"
