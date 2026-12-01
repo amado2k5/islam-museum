@@ -1,0 +1,36 @@
+id: dec-20261201-470
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 962760b39076
+lane: "assabile"
+class: "content"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Lane assabile, Wagdy Ghoneim el-souloukeyat episode 8 (the committed Muslim woman with her husband): the lecturer teaches a wife's duties as he sees them, including the verse on men's guardianship over women, the hadith that if anyone were to be told to bow down to another it would be the wife to her husband, the hadith of the woman who came on behalf of the women and was told that a wife's good companionship with her husband equals the men's deeds, asking his permission before going out or fasting voluntarily, and obedience only in what is lawful. Should the record describe these teachings neutrally as his own, with the verses linked, no endorsement or judgement in the museum's voice, while his recitation of the rest of the guardianship verse and his brief remarks on marital intimacy stay as pointers only, as in episode 6?"
+options:
+  - "describe these teachings neutrally, attributed to him, verses linked, intimacy and the rest of the guardianship verse as pointers only"
+  - "leave these teachings out and list them as exclusions"
+evidence:
+  - "el-souloukeyat ep08 00:22:30-00:24:00 (permission to go out, voluntary fasting, admitting no one to his house without his permission)"
+  - "el-souloukeyat ep08 00:25:30-00:27:00 (the women's envoy hadith; machine transcript, garbled)"
+  - "el-souloukeyat ep08 00:27:30-00:28:00 (the guardianship verse recited)"
+  - "el-souloukeyat ep08 00:28:30 (the bowing-down hadith; he says bowing down is due to God alone)"
+  - "el-souloukeyat ep08 00:30:00-00:31:00 (brief remarks on intimacy, held as in episode 6)"
+  - "el-souloukeyat ep08 00:32:30-00:34:00 (no obedience to a creature in disobedience to God)"
+  - "AGENTS.md voice rule: describe, never prescribe, no rulings in the museum's voice; packets 1-7 of this series attribute every ruling to the lecturer"
+  - "Reversible: the paragraphs can be removed or reframed later"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.904,"top_precedent_id":"dec-20261108-157","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
