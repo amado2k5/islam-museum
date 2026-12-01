@@ -7,7 +7,7 @@ gender: male
 roles: [mystic]
 traditions: [sunni]
 born: { edtf: "0804", hijri: "0188", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "0875", hijri: "0261", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0875", hijri: "0261", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'BÂYEZÎD-i BİSTÂMÎ' by Süleyman Uludağ (https://islamansiklopedisi.org.tr/bayezid-i-bistami, read 1 December 2026) gives 234 (848) with a query mark in its heading, and reports that al-Qushayri gives 234 (848) and 261 (875) and prefers the latter, that al-Harawi also holds 261 more correct, and that al-Sulami records both; the value here is kept and the article's reading is recorded beside it.", sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "من جهابذة التصوف الإسلامي، وكان أثره كبيرا في معاصريه ومن جاء بعده."
   en: "One of the great figures of Islamic Sufism, whose influence was large on his contemporaries and later generations."
@@ -24,9 +24,10 @@ story_roles:
   - { role: saint, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: born_in, target: place/bastam, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: buried_in, target: place/bastam, sources: [source/tdv-bayezid-i-bistami] }
 external_ids:
   wikidata: Q380241
-sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2, source/talbis-iblis-muniriyya-1928, source/luma-sarraj-jadir-dar-al-fath, source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2, source/talbis-iblis-muniriyya-1928, source/luma-sarraj-jadir-dar-al-fath, source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988, source/tdv-bayezid-i-bistami]
 importance: 2
 status:
   review: published

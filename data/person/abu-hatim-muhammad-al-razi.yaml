@@ -16,15 +16,16 @@ summary:
   ur: "ابو حاتم محمد بن ادریس الرازی الہندلی - نقلی نقائص اور راوی تنقید کا ایک معروف حدیث کا ماہر؛ اس کا خیال تھا کہ وہ حدیث کی تلاش میں ایک ہزار فرسخ سے زیادہ پیدل سفر کرچکا ہے، اور جب بصرہ میں اس کی رقم ختم ہوگئی تو اس نے اپنے کپڑے بیچ دیے اور تین دن تک بھوکے شیخوں کا معائنہ کرتے رہے۔ وفات 277 {حوالہ:منتظم ابن الجوزی ص۔ 107-108}۔"
   tr: "Hadis âlimlerinin önde gelenlerinden, hadislerin kusurları, eleştiri ve tasdik ilmi konusunda bilgili olan Ebu Hatim Muhammed ibn İdris ibn el-Mundhir el-Hanzali el-Razi, Enes ibn Ayad, Ebu Zeyd el-Nehvi ve daha birçok kişiden hadis rivayet etmiştir. Yunus ibn Abd el-A'la ve el-Rabi' ibn Süleyman el-Miseri de ondan rivayet etmişlerdir. Bağdat'a gelmiş ve orada hadis rivayet etmiştir; İbrahim el-Harbi, İbn Abi el-Dünye ve el-Mahamili de ondan rivayet etmişlerdir. Şöyle derdi: \"Hadis aramak için yola çıktım ve bin fersahtan fazla yürüdüğümü saydım.\" Basra'da masrafları tükenince elbiselerini satıp arkadaşıyla birlikte üç gün aç bir şekilde şeyhleri dolaştı. Bu yıl, yani 277 yılında vefat etti. {cite:muntazam-ibn-al-jawzi s. 107-108}."
   id: "Abu Hatim Muhammad ibn Idris ibn al-Mundhir al-Hanzali al-Razi, salah satu ulama hadits terkemuka yang berpengetahuan tentang kekurangan hadits dan ilmu kritik serta otentikasi, mendengar hadits dari Anas ibn Ayad, Abu Zayd al-Nahwi, dan banyak lainnya. Yunus ibn Abd al-A’la dan al-Rabi’ ibn Sulayman al-Misri meriwayatkan hadits darinya. Beliau datang ke Baghdad dan meriwayatkan hadits di sana, dan Ibrahim al-Harbi, Ibn Abi al-Dunya, dan al-Mahamili meriwayatkan hadits darinya. Beliau biasa berkata, “Aku pergi mencari hadits, dan aku menghitung bahwa aku berjalan kaki lebih dari seribu farsakh.” Pengeluarannya di Basra habis hingga ia menjual pakaiannya dan berkeliling bersama temannya menemui para syekh dalam keadaan lapar selama tiga hari. Beliau wafat pada tahun ini, yaitu tahun 277. {kutip:muntazam-ibn-al-jawzi hal. 107-108}."
-born: { edtf: "0811", calendar: gregorian, precision: year, note: "From Wikidata Q4670207 (P569, a statement with a reference: P248=Q60909659), item revision 2572621329, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+born: { edtf: "0811", hijri: "0195", calendar: gregorian, precision: year, note: "From Wikidata Q4670207 (P569, a statement with a reference: P248=Q60909659), item revision 2572621329, read on 30 November 2026 through the Wikidata Query Service. The TDV İslâm Ansiklopedisi article 'EBÛ HÂTİM er-RÂZÎ, Muhammed b. İdrîs' by İbrahim Canan (https://islamansiklopedisi.org.tr/ebu-hatim-er-razi-muhammed-b-idris, read 1 December 2026) gives 195 (810-11), at Rayy; the Hijri year is added as printed.", sources: [source/tdv-ebu-hatim-er-razi-muhammed-b-idris, source/wikidata] }
 died:
   hijri: "0277"
   status: tradition
-  sources: [source/muntazam-ibn-al-jawzi, source/tabaqat-shafiiyya-subki]
+  note: "The TDV İslâm Ansiklopedisi article 'EBÛ HÂTİM er-RÂZÎ, Muhammed b. İdrîs' by İbrahim Canan (https://islamansiklopedisi.org.tr/ebu-hatim-er-razi-muhammed-b-idris, read 1 December 2026) gives Sha'ban 277 (November 890), at Rayy, and records a report of 275 (888) at Baghdad."
+  sources: [source/tdv-ebu-hatim-er-razi-muhammed-b-idris, source/muntazam-ibn-al-jawzi, source/tabaqat-shafiiyya-subki]
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
-sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/tabaqat-shafiiyya-subki, source/wikidata]
+sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/tabaqat-shafiiyya-subki, source/wikidata, source/tdv-ebu-hatim-er-razi-muhammed-b-idris]
 external_ids:
   wikidata: Q4670207
   viaf: "79482708"
@@ -39,3 +40,5 @@ status:
   completeness: 1
 relations:
   - { type: lived_in, target: place/rayy, note: "Place association from the person's nisba/name ⁦(الرازي)⁩; denotes association, not proven residence.", sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/tabaqat-shafiiyya-subki], confidence: low }
+  - { type: born_in, target: place/rayy, sources: [source/tdv-ebu-hatim-er-razi-muhammed-b-idris] }
+  - { type: died_in, target: place/rayy, sources: [source/tdv-ebu-hatim-er-razi-muhammed-b-idris] }
