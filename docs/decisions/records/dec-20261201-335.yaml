@@ -1,0 +1,40 @@
+id: dec-20261201-335
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: a20d5130bbe1
+lane: "microsd-books"
+class: "faith-label"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Should a new person record be created for Ibrahim Umar Mas'ud, author of Risala fi Tahqiq Sifat al-Kalam, whom the 2025 al-Azhar edition calls 'one of the scholars of al-Azhar' (title page) and a third-year student of the tawhid specialisation at the Faculty of Usul al-Din (p. 19), whose editors found no biography of him (p. 11 note 1), and who writes at the end of the text 'I am one of those who hold the doctrine of the Ash'aris' (p. 93); and what faith or school value should it carry?"
+options:
+  - "create the record with faith unknown and report his self-description as his own words, citing the single source"
+  - "create the record with faith muslim / school Ash'ari from his self-description"
+  - "do not create a person record"
+evidence:
+  - "single source: the 2025 edition (title page p. 1, cataloguing p. 2, note p. 11, opening p. 19, closing p. 93, autograph last page p. 16)"
+  - "no second independent source found; no Wikidata or biographical dictionary entry known"
+status: decided
+step: rule
+decision: "a person's faith is recorded only on two independent sources attesting it for the person himself; office, headship, descent, movement membership, infobox-only values, teacher lineages and aggregator rows never count; where sources say only 'Shia' and context supports a branch, the founder's mapping gives shia-twelver documented with the mapping stated — otherwise unknown"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-faith-two-source): Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')."
+rule: "Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')"
+rule_id: "rule-faith-two-source"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-faith-two-source
+chain:
+  depth: 0
+  root_id: "rule:rule-faith-two-source"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "90b397badcd6b30d"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-faith-two-source"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
