@@ -17,24 +17,31 @@ summary:
 roles: [philosopher, writer]
 wings: [people]
 born:
-  edtf: "1905"
+  edtf: "1905-01-28"
+  hijri: "1322-11-22"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-malek-bennabi]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'MÂLİK b. NEBÎ' by Saîd Murâd (https://islamansiklopedisi.org.tr/malik-b-nebi, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-malik-b-nebi, source/wikipedia-malek-bennabi]
 died:
-  edtf: "1973"
+  edtf: "1973-10-31"
+  hijri: "1393-10-04"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-malek-bennabi]
-relations: []
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'MÂLİK b. NEBÎ' by Saîd Murâd (https://islamansiklopedisi.org.tr/malik-b-nebi, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-malik-b-nebi, source/wikipedia-malek-bennabi]
+relations:
+  - { type: born_in, target: place/constantine, sources: [source/tdv-malik-b-nebi] }
 faith:
   - value: unknown
     basis: unknown
     note: "Algerian Muslim civilizational thinker; public figure within the Muslim world, no sourced renunciation. The subject is Muslim by self-description and public context; no school or tradition is stated, so the value is recorded as unknown."
     sources: [source/wikipedia-malek-bennabi]
-sources: [source/wikipedia-malek-bennabi]
+sources: [source/wikipedia-malek-bennabi, source/tdv-malik-b-nebi]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
