@@ -2,20 +2,19 @@ id: dec-20261201-343
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: d4e2e3993b32
+question_hash: 268ad3315da3
 lane: "microsd-books"
-class: "source-admission"
+class: "framing"
 modality: "repo"
-domain: "sources"
+domain: "content"
 mode: "conservative"
-question: "Should the 2025 al-Azhar Islamic Research Academy edition of Risala fi al-Mu'arrifat by Muhammad Abd al-Halim al-Safti (Silsilat Ihya' al-Turath 7/2, edited from the author's autograph in the library of the Faculty of Usul al-Din, foreword by Muhammad Abd al-Dayim al-Jundi, 104 pp., read in full from its Apple Vision OCR text on the microSD) be admitted as a new source record and cited by a new work record and a new person record?"
+question: "The foreword of the 2025 al-Azhar edition of Risala fi al-Mu'arrifat describes people who discourage the study of logic in disparaging terms. Should the work page report that characterisation, or report only that the foreword defends the study of logic and lists Azhar scholars who wrote on it?"
 options:
-  - "admit as a source record (status.review draft until a second reader) and cite it"
-  - "do not admit; leave the book unmined"
+  - "report the defence of logic and the list of Azhar authors neutrally; leave the disparaging characterisation of logic's critics out"
+  - "report the characterisation, attributed to the foreword"
 evidence:
-  - "harvest register azhar-061"
-  - "pages 1-104 read; title page p. 1, cataloguing p. 2, foreword pp. 5-9, manuscript and method pp. 11-12, manuscript images pp. 14-17, edited text pp. 21-98, editors' references pp. 99-101, contents pp. 103-104"
-  - "precedent: microsd-sifat-al-kalam-1 (dec-20261201-336), same series and publisher"
+  - "foreword p. 6: 'ولم يلتفتوا أبدا إلى من يزهد فيه، أو يستدعي مقالات قديمة باطلة تصد عن سبيله؛ ففعله هذا غطاء يستر به جهله وكسله'"
+  - "precedent: microsd-sifat-al-kalam-1 polemic framing (classifications of other groups left out)"
 status: decided
 step: safe-default
 decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
@@ -28,4 +27,4 @@ decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.838,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.868,"top_precedent_id":"dec-20261108-159","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

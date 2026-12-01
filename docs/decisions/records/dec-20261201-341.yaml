@@ -2,40 +2,42 @@ id: dec-20261201-341
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: 0d44db786475
+question_hash: 36bc3b7c9d25
 lane: "microsd-books"
-class: "date-conflict"
+class: "faith-label"
 modality: "repo"
-domain: "dates"
+domain: "safety"
 mode: "conservative"
-question: "Should the work record for Risala fi al-Mu'arrifat carry a composition date of 1357 AH / 1938 CE (precision year), given that the edition's title page prints both years and its foreword and editors' note print 1938?"
+question: "Should a new person record be created for Muhammad Abd al-Halim al-Safti, author of Risala fi al-Mu'arrifat, a logic thesis written for al-Azhar's Faculty of Usul al-Din, when the only source is the 2025 al-Azhar edition, whose editors say they found no biography of him; and what faith or school value should it carry?"
 options:
-  - "put composed 1938 (hijri 1357, precision year, status historical) on the work record, citing the edition"
-  - "leave the work record without a date and report the years in prose only"
+  - "create the record with faith unknown, citing the single source"
+  - "create the record with a faith or school value"
+  - "do not create a person record"
 evidence:
-  - "title page p. 1: 'قدم هذه الرسالة للأزهر الشريف سنة 1357 هـ 1938م'"
-  - "foreword p. 7: 'ألفها سنة (1938م)، وقدمها لكلية أصول الدين بالقاهرة حينئذ'"
-  - "editors' note p. 11: 'سوى أنه قدم هذه الرسالة للأزهر الشريف سنة (1938م)'"
-  - "the source prints both calendars itself; no conversion is made"
+  - "title page p. 1: 'الأستاذ الشيخ محمد عبد الحليم الصفتي من علماء الأزهر الشريف'"
+  - "cataloguing p. 2: 'الصفتي، محمد عبد الحليم'"
+  - "p. 11 note 1: 'لم نقف على ترجمة للمؤلف سوى أنه قدم هذه الرسالة للأزهر الشريف سنة (1938م)'"
+  - "manuscript cover p. 14: 'شعبة التوحيد والمنطق'"
+  - "no statement of school or creed by the author in the text; no second independent source found"
 status: decided
 step: rule
-decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+decision: "a person's faith is recorded only on two independent sources attesting it for the person himself; office, headship, descent, movement membership, infobox-only values, teacher lineages and aggregator rows never count; where sources say only 'Shia' and context supports a branch, the founder's mapping gives shia-twelver documented with the mapping stated — otherwise unknown"
 confidence: 0.9
 reversible: true
-rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
-rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
-rule_id: "rule-conflict-preserve"
+rationale: "Answered by a standing repository rule (rule-faith-two-source): Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')."
+rule: "Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')"
+rule_id: "rule-faith-two-source"
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
 derived_from:
-  - rule:rule-conflict-preserve
+  - rule:rule-faith-two-source
 chain:
   depth: 0
-  root_id: "rule:rule-conflict-preserve"
+  root_id: "rule:rule-faith-two-source"
   root_kind: "rule"
   root_expires_at: null
-  derived_rule_hash: "61927c0670fafcde"
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
+  derived_rule_hash: "90b397badcd6b30d"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-faith-two-source"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -2,29 +2,40 @@ id: dec-20261201-342
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: 268ad3315da3
+question_hash: 0d44db786475
 lane: "microsd-books"
-class: "framing"
+class: "date-conflict"
 modality: "repo"
-domain: "content"
+domain: "dates"
 mode: "conservative"
-question: "The foreword of the 2025 al-Azhar edition of Risala fi al-Mu'arrifat describes people who discourage the study of logic in disparaging terms. Should the work page report that characterisation, or report only that the foreword defends the study of logic and lists Azhar scholars who wrote on it?"
+question: "Should the work record for Risala fi al-Mu'arrifat carry a composition date of 1357 AH / 1938 CE (precision year), given that the edition's title page prints both years and its foreword and editors' note print 1938?"
 options:
-  - "report the defence of logic and the list of Azhar authors neutrally; leave the disparaging characterisation of logic's critics out"
-  - "report the characterisation, attributed to the foreword"
+  - "put composed 1938 (hijri 1357, precision year, status historical) on the work record, citing the edition"
+  - "leave the work record without a date and report the years in prose only"
 evidence:
-  - "foreword p. 6: 'ولم يلتفتوا أبدا إلى من يزهد فيه، أو يستدعي مقالات قديمة باطلة تصد عن سبيله؛ ففعله هذا غطاء يستر به جهله وكسله'"
-  - "precedent: microsd-sifat-al-kalam-1 polemic framing (classifications of other groups left out)"
+  - "title page p. 1: 'قدم هذه الرسالة للأزهر الشريف سنة 1357 هـ 1938م'"
+  - "foreword p. 7: 'ألفها سنة (1938م)، وقدمها لكلية أصول الدين بالقاهرة حينئذ'"
+  - "editors' note p. 11: 'سوى أنه قدم هذه الرسالة للأزهر الشريف سنة (1938م)'"
+  - "the source prints both calendars itself; no conversion is made"
 status: decided
-step: safe-default
-decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
-confidence: 0.4
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
 reversible: true
-rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
-needs_precedent: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.868,"top_precedent_id":"dec-20261108-159","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -19,7 +19,9 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/sezgin-gas-v-mathematik]
+born: { edtf: "0900~", calendar: julian, precision: year, note: "From Wikidata Q2991000 (P569, a statement with a reference: P248=Q547473), item revision 2566775874, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
+died: { edtf: "0971~", calendar: julian, precision: year, note: "From Wikidata Q2991000 (P570, a statement with a reference: P248=Q547473, P248=Q28970153), item revision 2566775874, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
+sources: [source/sezgin-gas-v-mathematik, source/wikidata]
 external_ids:
   wikidata: Q2991000
 provenance:
