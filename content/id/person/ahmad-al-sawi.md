@@ -2,8 +2,13 @@
 id: person/ahmad-al-sawi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ahmad-al-sawi.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/ar/person/ahmad-al-sawi.md"}
 ---
-## Ringkasan
-Ahmad ibn Muhammad al-Khalluti, yang dikenal sebagai al-Sawi, adalah seorang ahli hukum Maliki yang belajar di bawah bimbingan al-Dardir dan al-Desouqi, dan dikaitkan dengan 'Sa' al-Hijar di bagian barat Mesir, dan meninggal di Madinah. Di antara karyanya terdapat sebuah marginalia tentang Tafsir al-Jalalayn, dan komentar marginal atas komentar al-Dardir li Aqrab al-Masalik. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1630}
+## Ikhtisar
+Ahmad bin Muhammad al-Khalwati, yang dikenal dengan nama al-Shawi, adalah seorang ahli fikih Maliki. Ia berguru kepada ad-Dardir dan ad-Dasuqi. Nisbahnya merujuk kepada "Sha' al-Hajar" di Gharbiyah, Mesir, dan ia wafat di Madinah. Di antara karyanya adalah hasyiah atas tafsir al-Jalalain dan hasyiah atas syarah ad-Dardir terhadap Aqrab al-Masalik. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1630}
+
+## Entri az-Zirikli
+Az-Zirikli menulis biografi Ahmad bin Muhammad al-Khalwati yang dikenal sebagai al-Shawi. Ia menentukan masa hidupnya dari tahun 1175 hingga 1241 H (1761 hingga 1825 M) dan menggambarkannya sebagai ahli fikih Maliki. {cite:al-aalam vol. 1 p. 246} Ia menyebutkan bahwa nisbahnya merujuk kepada "Sha' al-Hajar" di wilayah Gharbiyah, Mesir, dan bahwa ia wafat di Madinah. {cite:al-aalam vol. 1 p. 246}
+
+Karyanya antara lain hasyiah atas tafsir al-Jalalain yang sudah dicetak, hasyiah atas beberapa kitab Syaikh Ahmad ad-Dardir dalam fikih Maliki, dan al-Fara'id as-Sunniyyah, syarah atas qasidah Hamziyyah al-Bushiri yang berupa naskah tulisan tangan di Dar al-Kutub. {cite:al-aalam vol. 1 p. 246}

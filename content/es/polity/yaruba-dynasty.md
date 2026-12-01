@@ -1,0 +1,18 @@
+---
+id: polity/yaruba-dynasty
+lang: es
+source_lang: en
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-5-mt, source: "content/en/polity/yaruba-dynasty.md"}
+---
+## Visión general
+Los ya'rubíes, según el artículo «Ya'rubids» de la Encyclopaedia of Islam, segunda edición, fueron una dinastía que gobernó Omán, sobre todo desde al-Rustaq, pero también desde Djabrin y al-Hazm, hacia 1024-1164/1615-1749. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} El artículo señala que las versiones difieren sobre la fecha en que el primer imam de la dinastía, Nasir b. Murshid, recibió el juramento de lealtad: al-Salimi sugiere 1024/1615, mientras que el biógrafo de Nasir, Ibn Jalfan b. Qaysar, y el autor del Kashf al-ghumma, Sirhan b. Sa'id b. Sirhan, dan 1034/1624. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Los orígenes de la dinastía no están del todo claros: Wilkinson supone que eran de los nabahina, pero cita otra tradición que los hace de los azd. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292}
+
+## El poder naval
+El artículo dice que el siglo XI de la hégira (XVII) vio a Omán libre de fuerzas externas y unido, con sus gobernantes libres para seguir una política naval activa contra los portugueses y una expansión ultramarina, sobre todo en África oriental, hasta que Omán se convirtió en la gran potencia marítima del océano Índico, ocupando la posición de los portugueses. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Las ganancias comerciales se reinvirtieron en intereses comerciales y en la construcción de fortalezas-palacio en el interior. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292}
+
+## Los imames
+El sucesor de Nasir, Sultan b. Sayf I (1059-1091/1649-1680), inició el proceso construyendo la enorme fortaleza circular de Nizwa. Su hijo Bal'arab (1091-1104/1680-1692) levantó la fortaleza de Djabrin, magníficamente decorada, y reactivó las tierras de cultivo de su entorno. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} El hermano de Bal'arab, Sayf b. Sultan I (1104-1123/1692-1711), presidió el cénit del poder naval omaní: se tomaron Mombasa, Kilwa y Pemba, se obligó a los persas a conceder el derecho de entrada al golfo, y Sayf reparó diecisiete grandes canales de riego (aflaj) y plantó extensos palmerales y cocoteros. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Su hijo, el sultán II (1123-1133/1711-1719), extendió el poder omaní ultramarino con la conquista de Baréin y construyó la fortaleza de al-Hazm, que se convirtió en su residencia. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292}
+
+## Agitación y fin
+El artículo dice que el Estado ya'rubí se había convertido en una sociedad de ricos comerciantes y terratenientes que explotaban a una clase de campesinos y esclavos. A la muerte del sultán en 1133/1719 solo quedó un menor, Sayf II; los ulemas, incapaces de soportar por más tiempo la política de sucesión dinástica, presentaron a su propio candidato, y siguió una confusa guerra civil. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Sayf volvió al imamato en 1141/1728; sus posteriores intrigas con los persas, a quienes permitió entrar en la política interna omaní y en la lucha por el imamato, empeoraron la situación, y murió en 1156/1743. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Finalmente el poder pasó a Ahmad b. Sa'id, a quien Sayf había nombrado wali de Sohar y que expulsó definitivamente a los persas; Ahmad pertenecía a los Al Bu Sa'id, que, según el autor del artículo, han gobernado Omán hasta hoy. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292}

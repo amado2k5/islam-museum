@@ -2,16 +2,19 @@
 id: person/masruq-ibn-al-ajda
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/masruq-ibn-al-ajda.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/ar/person/masruq-ibn-al-ajda.md"}
 ---
-## Özet
-Mesruk ibn el-Ecda' ibn Malik ibn Umeyye el-Hamdani, enstimali Tabi'inlerden biridir; rivayet edilen hadisler ve okumaya odaklanır. {cite:mawsuat-a3lam-ulama-adaba}
+## Genel Bakış
+Mesrûk ibn el-Ecda' ibn Mâlik ibn Umeyye el-Hemdânî, büyük tâbiîlerdendir; hadis rivayet etti ve kıraate özen gösterdi. {cite:mawsuat-a3lam-ulama-adaba}
 
-Onun soyunda birçok kunya ve söz vardır. {cite:mawsuat-a3lam-ulama-adaba}
+Soyu ve künyesi hakkında çeşitli görüşler vardır. {cite:mawsuat-a3lam-ulama-adaba}
 
-## İstek ve Roman
-Abdullah bin Mas'ud [[person/abdullah-ibn-masud|'un yanında eğitim aldı]]. {cite:tabaqat-fuqaha-abbas-1981}
+## Öğrenimi ve rivayeti
+[[person/abdullah-ibn-masud|Abdullah ibn Mes'ûd]]'dan ilim aldı. {cite:tabaqat-fuqaha-abbas-1981}
 
-## Ölüm
-Ansiklopedi, onun 63 Hicri (683 MS) yılında ölümünden bahseder; bu gelenek olarak yaygın olarak kullanılır. {cite:mawsuat-a3lam-ulama-adaba}
+## Vefatı
+Ansiklopedi, yaygın rivayete göre vefatını H. 63 (M. 683) olarak verir. {cite:mawsuat-a3lam-ulama-adaba}
+
+## Şezerâtü'z-Zeheb'de
+İbnü'l-İmad, H. 63 yılının olayları arasında Mesrûk el-Ecda' el-Hemdânî'nin vefatını anar ve onu fakih, âbid ve İbn Mes'ûd'un talebesi olarak niteler. {cite:shadharat-dhahab vol. 1 p. 285} Ayaklarında şişme oluncaya kadar namaz kıldığını, hacca gittiğinde secdede olmaktan başka uyumadığını söyler. {cite:shadharat-dhahab vol. 1 p. 285} Şa'bî'den naklen, onun ilim talebinde ondan daha istekli birini görmediğini ve fetvada Şüreyh'ten daha bilgili olduğunu aktarır. {cite:shadharat-dhahab vol. 1 p. 285}

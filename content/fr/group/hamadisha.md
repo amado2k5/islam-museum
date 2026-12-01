@@ -1,0 +1,18 @@
+---
+id: group/hamadisha
+lang: fr
+source_lang: en
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-4-mt, source: "content/en/group/hamadisha.md"}
+---
+## Aperçu
+Les Hamadsha (localement Hmadsha) sont membres d'une confrérie religieuse (tariqa) lâchement organisée, qui fait remonter son héritage spirituel à deux saints marocains de la fin du XVIIe et du début du XVIIIe siècle, selon l'article « Hamadsha » du Supplément à l'Encyclopaedia of Islam, 2e édition. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Les deux saints sont Sidi Abu al-Hasan Ali b. Hamdush (m. 1131/1718-1719 ou 1135/1722-1723) et Sidi Ahmad Dghughi. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha}
+
+## Les deux saints
+L'article indique que l'on sait peu de chose historiquement sur les deux saints, et que leurs vies, comme celles d'autres saints populaires d'Afrique du Nord, sont riches en légendes. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Sidi Ali, généralement reconnu comme le maître de Sidi Ahmad, aurait tiré son enseignement d'Abd al-Salam b. Mashish et de son élève Abu al-Hasan al-Shadhili. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Sidi Ali passa des années à l'université al-Qarawiyyin de Fès. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Les deux saints sont enterrés sur le versant sud du Jabal Zarhun, à environ seize miles de Meknès, et leurs sanctuaires font l'objet de pèlerinages individuels et collectifs. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Le moussem annuel a lieu les sixième et septième jours après la fête de la naissance du Prophète (mawlid). {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha}
+
+## L'organisation
+Les Hamadsha sont en fait membres de l'une ou l'autre de deux confréries distinctes mais étroitement apparentées, souvent confondues : les Allaliyyin, disciples de Sidi Ali, et les Dghughiyyin, disciples de Sidi Ahmad. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Draque estima leur nombre en 1938 à 3 400, chiffre que l'article qualifie sans doute de trop bas. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Les membres se répartissent en trois classes ; la première est celle des awlad al-sayyid, qui se réclament de descendre du saint ancêtre et vivent principalement dans le village où il est enterré. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha}
+
+## La hadra et la guérison
+L'article dit que les Hamadsha sont célèbres pour se taillader la tête au couteau ou à la hache pendant la transe. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Leur cérémonie principale ressemble à celles des Isawa et d'autres : récitation de litanies populaires, puis une hadra ou danse de transe au son des tambours et du hautbois, d'abord une transe légère (hal), puis une transe plus profonde (jedhba). {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} L'article affirme que la hadra n'est pas comprise comme une union mystique ou une communion avec Dieu, et que la baraka du saint est tenue pour responsable du hal. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} La jedhba est habituellement interprétée comme une possession par un djinn ou, plus souvent, par une djinniyya. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha} Les Hamadsha servent surtout de guérisseurs à ceux qui ont été frappés ou possédés par les djinns. {cite:encyclopaedia-of-islam-2 vol. 12 Suppl. s.v. Hamadsha}

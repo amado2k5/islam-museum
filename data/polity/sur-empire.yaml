@@ -10,13 +10,13 @@ label:
   tr: "Suriye Devleti (Hindistan)"
   id: "Negara Suriah (India)"
 summary:
-  ar: "بطاقة أولية للدولة السورية في الهند، إمبراطورية شير شاه سوري الأفغانية التي حكمت شمال الهند من ١٥٤٠ إلى ١٥٥٦م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Sur Empire, Sher Shah Suri's Afghan state ruling northern India from 1540 to 1556; its sources are not yet checked on the page."
-  es: "Boceto de ficha del Imperio Sur, el estado afgano de Sher Shah Suri que gobernó el norte de la India desde 1540 hasta 1556; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour l'empire Sur, l'État afghan de Sher Shah Suri qui régnait sur le nord de l'Inde de 1540 à 1556; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "سور سلطنت کے لیے ڈرافٹ کارڈ، شیر شاہ سوری کی افغان ریاست جو 1540 سے 1556 تک شمالی ہندوستان پر حکومت کرتی تھی۔ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "Hindistan'daki Suriye devleti, Şer Şah Suri'nin Afgan imparatorluğu hakkında ön bir kart; bu imparatorluk, 1540'tan 1556'ya kadar kuzey Hindistan'ı yönetmiştir; sayfadaki kaynakları henüz incelenmemiştir."
-  id: "Kartu awal negara Suriah di India, kekaisaran Afghanistan di bawah Sher Shah Suri, yang memerintah India utara dari tahun 1540 hingga 1556 M; sumber-sumbernya di halaman tersebut belum ditinjau."
+  ar: "آل سور أسرة أفغانية حكمت سلطنة دلهي نحو 947-962هـ/1540-1555م، أسسها شير شاه سور، وانهارت في فوضى بعد وفاة إسلام شاه فعاد المغولي همايون إلى دلهي."
+  en: "The Surs were an Afghan line of Delhi sultans, about 947-62/1540-55, founded by Shir Shah Sur; after Islam Shah's death the state collapsed into anarchy and the Mughal Humayun returned to Delhi."
+  es: "Los sures fueron una línea afgana de sultanes de Delhi, hacia 947-62/1540-55, fundada por Shir Shah Sur; tras la muerte de Islam Shah el estado se hundió en la anarquía y el mogol Humayun regresó a Delhi."
+  fr: "Les Sur furent une lignée afghane de sultans de Delhi, vers 947-62/1540-55, fondée par Shir Shah Sur ; après la mort d'Islam Shah, l'État sombra dans l'anarchie et le Moghol Humayun regagna Delhi."
+  ur: "سور خاندان افغان نسل کی دہلی سلطنت تھی جو تقریباً 947-962ھ/1540-1555ء تک قائم رہی؛ اسے شیر شاہ سور نے قائم کیا، اور اسلام شاہ کی وفات کے بعد ریاست افراتفری میں بکھر گئی اور مغل ہمایوں دہلی واپس آ گیا۔"
+  tr: "Sûrlar, yaklaşık 947-962/1540-1555 yılları arasında Delhi sultanlığını yöneten bir Afgan sülalesiydi; kurucusu Şir Şah Sûr'du; İslâm Şâh'ın ölümünden sonra devlet anarşiye sürüklendi ve Moğol Hümâyûn Delhi'ye geri döndü."
+  id: "Dinasti Sur adalah garis keturunan sultan Delhi dari Afghanistan yang berkuasa sekitar 947-962 H/1540-1555 M, didirikan oleh Sher Shah Sur; setelah wafatnya Islam Shah, negara runtuh ke dalam anarki dan Humayun dari Mughal kembali ke Delhi."
 wings: [time]
 periods: [period/gunpowder-empires]
 regions: [south-asia]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q373650
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: {review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"}

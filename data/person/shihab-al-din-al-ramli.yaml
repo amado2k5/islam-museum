@@ -9,18 +9,18 @@ label:
 roles: [faqih]
 gender: male
 summary:
-  ar: "بطاقة أولية لشهاب الدين الرملي، فقيه الشافعية بمصر وأبو شمس الدين؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Shihab al-Din al-Ramli, the Egyptian Shafi'i jurist and father of Shams al-Din; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Shihab al-Din al-Ramli, jurista egipcio shafi'í y padre de Shams al-Din; su entrada aún no ha sido verificada en la página."
-  fr: "Fiche de candidature pour Shihab al-Din al-Ramli, juriste égyptien chaféite et père de Shams al-Din; son entrée n'est pas encore cochée sur la page."
-  ur: "مصری شافعی فقیہ اور شمس الدین کے والد شہاب الدین الرملی کے لیے ڈرافٹ کارڈ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Mısır'da Şafii hukukçu olan Şihabeddin el-Ramli ve Ebu Şemseddin tarafından hazırlanmış ön kart; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan oleh Shihab al-Din al-Ramli, seorang ahli hukum Shafi'i di Mesir, dan Abu Shams al-Din; biografinya belum ditinjau di halaman tersebut."
+  ar: "شهاب الدين أحمد الرملي المنوفي المصري الأنصاري، فقيه شافعي انتهت إليه الرئاسة في العلوم الشرعية بمصر، أخذ عن القاضي زكريا وأخذ عنه ابنه محمد والخطيب الشربيني؛ يذكره ابن العماد في وفيات سنة 957هـ {cite:shadharat-dhahab vol. 10 p. 454-455}."
+  en: "Shihab al-Din Ahmad al-Ramli al-Munufi, the Shafi'i jurist to whom leadership in the religious sciences in Egypt passed; he studied under Qadi Zakariyya and taught his son Muhammad and al-Khatib al-Shirbini; Ibn al-Imad records his death in 957 AH {cite:shadharat-dhahab vol. 10 p. 454-455}."
+  es: "Shihab al-Din Ahmad al-Ramli al-Munufi, jurista shafií a quien llegó la dirección de las ciencias religiosas en Egipto; estudió con el qadi Zakariyya y enseñó a su hijo Muhammad y a al-Jatib al-Shirbini; Ibn al-Imad registra su muerte en 957 AH {cite:shadharat-dhahab vol. 10 p. 454-455}."
+  fr: "Shihab al-Din Ahmad al-Ramli al-Munufi, juriste chaféite à qui revint la direction des sciences religieuses en Égypte ; il étudia auprès du cadi Zakariyya et forma son fils Muhammad et al-Khatib al-Shirbini ; Ibn al-Imad enregistre sa mort en 957 AH {cite:shadharat-dhahab vol. 10 p. 454-455}."
+  ur: "شہاب الدین احمد الرملی المنوفی المصری الانصاری، شافعی فقیہ جن کے پاس مصر میں شرعی علوم کی سربراہی آئی؛ انھوں نے قاضی زکریا سے پڑھا اور ان سے ان کے بیٹے محمد اور خطیب الشربینی نے پڑھا؛ ابن العماد نے انھیں 957ھ کی وفیات میں درج کیا ہے {cite:shadharat-dhahab vol. 10 p. 454-455}۔"
+  tr: "Mısır'da dinî ilimlerin başkanlığının kendisine geçtiği Şafii fakihi Şihâbüddin er-Remlî el-Menûfî el-Mısrî el-Ensârî; Kadı Zekeriyya'dan okudu, oğlu Muhammed ile Hatib eş-Şirbînî ondan ders aldı; İbnü'l-İmad onu 957 H. yılı ölümleri arasında anar {cite:shadharat-dhahab vol. 10 p. 454-455}."
+  id: "Shihab al-Din Ahmad ar-Ramli al-Munufi al-Misri al-Anshari asy-Syafi'i, fakih Syafi'i yang kepemimpinan ilmu-ilmu syariat di Mesir berpindah kepadanya; ia belajar kepada Qadhi Zakariyya, dan darinya belajar putranya Muhammad dan al-Khatib asy-Syirbini; Ibnu al-Imad mencatat wafatnya pada tahun 957 H. {cite:shadharat-dhahab vol. 10 p. 454-455}."
 wings: [people]
 regions: [egypt-nile]
 periods: [period/gunpowder-empires]
 died: { edtf: "1550", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q12219176
 provenance:
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 occupations:
   - job: job/faqih

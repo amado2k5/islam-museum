@@ -10,13 +10,13 @@ label:
   tr: "Al-Anaziyun"
   id: "Al-Anaziyun"
 summary:
-  ar: "بطاقة أولية للعنازيين، الأسرة الكردية السنية التي حكمت كرمانشاه ودينور من ٩٩٠ إلى ١١١٧م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Annazids, the Sunni Kurdish house that ruled Kermanshah and Dinavar from 990 to 1117; its sources are not yet checked on the page."
-  es: "Boceto de ficha de los Annazids, la casa kurda sunita que gobernó Kermanshah y Dinavar desde 990 hasta 1117; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour les Annazides, la maison kurde sunnite qui a régné sur Kermanshah et Dinavar de 990 à 1117; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "انازیڈز کے لیے ڈرافٹ کارڈ، سنی کرد گھر جس نے کرمانشاہ اور دیناور پر 990 سے 1117 تک حکومت کی۔ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "990'dan 1117'ye kadar Kermanşah ve Dinavar'ı yöneten Sünni Kürt ailesi Anaziler için ön hazırlık kartı; sayfadaki kaynakları henüz gözden geçirilmemiştir."
-  id: "Kartu awal untuk Anazi, keluarga Sunni Kurdi yang memerintah Kermanshah dan Dinavar dari tahun 990 hingga 1117 M; sumbernya di halaman tersebut belum ditinjau."
+  ar: "العنازيون أسرة تعدّها دائرة المعارف الإسلامية كردية، حكمت منطقة الحدود بين العراق وإيران نحو 381-511هـ/991-1117م من حلوان، وأربك الغزّ والسلاجقة حياتها في القرن الخامس الهجري."
+  en: "The Annazids, whom the Encyclopaedia of Islam counts as a Kurdish dynasty, ruled the Iraq-Iran frontier region about 381-511/991-1117 from Hulwan; the Ghuzz and the Saljuqs disorganised their rule in the 5th/11th century."
+  es: "Los anázidas, a quienes la Encyclopaedia of Islam considera una dinastía kurda, gobernaron la región fronteriza entre Irak e Irán hacia 381-511/991-1117 desde Hulwan; los ghuzz y los selyúcidas desorganizaron su gobierno en el siglo V de la hégira (XI)."
+  fr: "Les Annazides, que l'Encyclopaedia of Islam compte parmi les dynasties kurdes, régnèrent sur la région frontalière Irak-Iran vers 381-511/991-1117 depuis Hulwan ; les Ghuzz et les Seldjoukides désorganisèrent leur pouvoir au Ve siècle de l'hégire (XIe siècle)."
+  ur: "انازیڈز، جنہیں دائرۃ المعارف الاسلامیہ ایک کرد خاندان شمار کرتی ہے، نے تقریباً 381-511ھ/991-1117ء میں حلوان سے عراق-ایران سرحدی علاقے پر حکومت کی؛ پانچویں صدی ہجری/گیارہویں صدی عیسوی میں غز اور سلجوقیوں نے ان کے اقتدار کو درہم برہم کر دیا۔"
+  tr: "Annazidler, Ansiklopedi of İslam'ın Kürt bir hanedanı saydığı bu aile, yaklaşık 381-511/991-1117 yılları arasında Hulvân'dan Irak-İran sınır bölgesini yönetti; beşinci/on birinci yüzyılda Guzlar ve Selçuklular yönetimlerini düzensizleştirdi."
+  id: "Anazid, yang oleh Ensiklopedia Islam dianggap sebagai dinasti Kurdi, memerintah wilayah perbatasan Irak-Iran sekitar tahun 381-511 H/991-1117 M dari Hulwan; orang Ghuzz dan Saljuk mengacaukan pemerintahan mereka pada abad ke-5 H/ke-11 M."
 wings: [time]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/kamil-ibn-al-athir]
+sources: [source/kamil-ibn-al-athir, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q564671
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: {review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"}

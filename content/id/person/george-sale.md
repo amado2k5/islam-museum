@@ -2,8 +2,11 @@
 id: person/george-sale
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/george-sale.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-7-mt, source: "content/ar/person/george-sale.md"}
 ---
-## Ikhtisar
-Orientalis dan Penerjemah Inggris dari Makna Al-Qur'an. Zaqzouq menyebutkan bahwa pengantar terjemahan bahasa Inggrisnya—yang berasal dari tahun 1736 M—menyatakan bahwa Nabi adalah penulis Al-Qur'an, bahwa pengantar ini memiliki pengaruh panjang terhadap tulisan-tulisan Eropa, dan bahwa Seal digambarkan sebagai setengah Muslim. Ini adalah putusan dari kitab yang dikaitkan dengannya.
+## Gambaran Umum
+Orientalis dan penerjemah Inggris untuk makna-makna Al-Qur'an. Zaqzuq mencatat bahwa pengantar terjemahan Inggrisnya — yang menurut buku itu bertarikh 1736 — menegaskan bahwa Nabi adalah pengarang Al-Qur'an, bahwa pengantar ini berpengaruh lama dalam tulisan-tulisan Eropa, dan bahwa Sale digambarkan sebagai "setengah Muslim". Ini adalah penilaian buku tersebut, yang dinisbatkan kepadanya.
+
+## Dalam al-A'lam karya al-Zirikli
+Al-Zirikli menempatkan hidupnya antara 1091 dan 1149 H. (1680 hingga 1736 M.) dan menyebutnya orientalis Inggris yang berprofesi sebagai pengacara. {cite:al-aalam vol. 2 p. 145} Ia mengatakan bahwa Sale belajar bahasa Arab dan memperoleh koleksi naskah berbahasa Arab yang besar, serta begitu tertarik pada sejarah Islam hingga ia digambarkan sebagai "setengah Muslim". {cite:al-aalam vol. 2 p. 145} Ia menulis terjemahan Al-Qur'an dalam bahasa Inggris, yang oleh al-Zirikli disebut sebagai upaya pertama menerjemahkannya secara utuh ke dalam bahasa itu. {cite:al-aalam vol. 2 p. 146}

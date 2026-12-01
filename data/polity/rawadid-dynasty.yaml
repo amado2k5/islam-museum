@@ -10,13 +10,13 @@ label:
   tr: "Al-Ruwadiya"
   id: "Al-Ruwadiya"
 summary:
-  ar: "بطاقة أولية للروادية، الأسرة العربية الأزدية التي حكمت أذربيجان وأرمينيا من ٩٥٥ إلى ١٠٧١م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Rawadids, the Arab Azdi dynasty ruling Azerbaijan and Armenia from 955 to 1071; its sources are not yet checked on the page."
-  es: "Boceto de ficha de los Rawadids, la dinastía árabe Azdi que gobernó Azerbaiyán y Armenia desde 955 hasta 1071; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour les Rawadids, la dynastie arabe Azdi qui régna sur l'Azerbaïdjan et l'Arménie de 955 à 1071; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "955 سے 1071 تک آذربائیجان اور آرمینیا پر حکمرانی کرنے والے عرب ایزدی خاندان کے روادیوں کے لیے ڈرافٹ کارڈ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "955'ten 1071'e kadar Azerbaycan ve Ermenistan'ı yöneten Azdi Arap hanedanı Rawadiyya için ön kart; sayfadaki kaynakları henüz incelenmemiştir."
-  id: "Kartu awal untuk Rawadiyya, dinasti Arab Azdi yang memerintah Azerbaijan dan Armenia dari tahun 955 hingga 1071 M; sumber-sumbernya di halaman tersebut belum ditinjau."
+  ar: "الروادية أسرة صغيرة حكمت شمال غربي فارس في القرنين الرابع والخامس الهجريين، عربية أزدية الأصل تكرّدت في أذربيجان، وجعلها السلاجقة تابعة لهم بعد سنة 446هـ/1054م."
+  en: "The Rawwadids were a minor dynasty of north-western Persia in the 4th-5th/10th-11th centuries, of Azdi Arab stock but Kurdicised in Adharbaydjan; the Saljuqs made them vassals after 446/1054."
+  es: "Los rawwadíes fueron una dinastía menor del noroeste de Persia en los siglos IV-V de la hégira (X-XI), de estirpe árabe azdí pero kurdizada en Azerbaiyán; los selyúcidas los convirtieron en vasallos después de 446/1054."
+  fr: "Les Rawwadides furent une dynastie mineure du nord-ouest de la Perse aux IVe-Ve siècles de l'hégire (Xe-XIe siècles), d'origine arabe azdite mais kurdisée en Adharbaydjan ; les Seldjoukides en firent des vassaux après 446/1054."
+  ur: "الرّوّادیہ شمال مغربی فارس کا ایک چھوٹا خاندان تھا جو چوتھی اور پانچویں صدی ہجری/دسویں اور گیارہویں صدی عیسوی میں حکمران رہا؛ ازدی عرب نسل کا یہ خاندان آذربائیجان میں کرد ہو گیا، اور سلجوقیوں نے 446ھ/1054ء کے بعد انہیں اپنا باج گزار بنا لیا۔"
+  tr: "Ravvâdiyye, dördüncü-beşinci hicri/onuncu-on birinci yüzyıllarda kuzeybatı Pers'te hüküm süren küçük bir hanedandı; Ezdî Arap kökenliydi ama Azerbaycan'da Kürtleşti; Selçuklular 446/1054'ten sonra onları kendilerine bağlı kıldı."
+  id: "Rawwadid adalah dinasti kecil yang memerintah Persia barat laut pada abad ke-4-5 H/ke-10-11 M; berasal dari keturunan Arab Azdi tetapi menjadi Kurdi di Azerbaijan; kaum Saljuk menjadikan mereka bawahan setelah 446 H/1054 M."
 wings: [time]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/tarikh-ibn-khaldun-ibar]
+sources: [source/tarikh-ibn-khaldun-ibar, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q2032672
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: {review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"}

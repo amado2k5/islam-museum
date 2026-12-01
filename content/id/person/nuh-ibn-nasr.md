@@ -2,10 +2,11 @@
 id: person/nuh-ibn-nasr
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/nuh-ibn-nasr.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-7-mt, source: "content/ar/person/nuh-ibn-nasr.md"}
 ---
-## Ringkasan
-Nuh ibn Nasr al-Samani. Menurut 'Al-Fihrist' karya Ibn al-Nadim, ayahnya Nasr ibn Ahmad meninggal setelah bergabung dengan misi al-Nasafi. Nuh mengumpulkan para ahli hukum, membawa al-Nasafi, dan berdebat dengannya. Kemudian al-Nasafi, para pengkhotbah utama, dan pemimpin terkemuka mereka di antara pemimpin Nasfi yang bergabung dalam panggilan itu dibunuh. {cite:fihrist-ibn-al-nadim p.266}
+## Gambaran Umum
+Nuh bin Nasr as-Samani. Menurut kitab «al-Fihrist» karya Ibnu an-Nadim, ayahnya, Nasr bin Ahmad, telah masuk ke dalam dakwah an-Nasafi; Nuh mengumpulkan para fukaha, menghadirkan an-Nasafi, dan mereka berdebat dengannya. Kemudian an-Nasafi serta para pemimpin dai dan tokoh-tokohnya dibunuh, termasuk sebagian panglima Nasr yang telah masuk ke dalam dakwah itu. {cite:fihrist-ibn-al-nadim p.266}
 
-Tahun lahir dan kematiannya tidak disebutkan dalam data museum dan memerlukan sumber tambahan.
+## Dalam al-A'lam karya al-Zirikli
+Al-Zirikli menyebutnya Nuh bin Nasr bin Ahmad as-Samani, Abu Muhammad, seorang amir yang memerintah Transoksiana; ia memegang kekuasaan itu setelah wafatnya ayahnya pada tahun 331 H. dan tinggal di Bukhara, ibu kota emirat. {cite:al-aalam vol. 8 p. 51} Ia menyebutkan bahwa pada masanya terjadi fitnah dan kekacauan, yang menyebabkan emirat hilang darinya lalu kembali kepadanya. {cite:al-aalam vol. 8 p. 51} Ia berpendapat bahwa riwayat-riwayat tentangnya menunjukkan ia sabar menghadapi penderitaan dan teliti dalam perkara-perkara pelik, dan ia wafat di Bukhara pada tahun 343 H. (954 M.). {cite:al-aalam vol. 8 p. 51}

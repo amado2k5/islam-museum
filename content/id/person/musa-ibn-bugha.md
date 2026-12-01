@@ -2,14 +2,17 @@
 id: person/musa-ibn-bugha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/musa-ibn-bugha.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/ar/person/musa-ibn-bugha.md"}
 ---
-## Ringkasan
-Musa ibn Bagha adalah salah satu pemimpin era Abbasiyah awal. Al-Baladhuri menyebutkan bahwa ia mengangkat al-Mu'tazz di gunung itu, mengirimnya ke Qom untuk melawan Talibid yang muncul di Tabaristan, yang kemudian ia taklukkan secara paksa dan membunuh banyak penduduknya. {cite:futuh-buldan-maarif-1407 p.440-443}
+## Ikhtisar
+Musa bin Bugha adalah salah seorang panglima masa awal Abbasiyah. Al-Baladzuri menyebutkan bahwa ia adalah gubernur al-Mu'tazz atas wilayah Jabal, dan bahwa ia dikirim ke Qum untuk memerangi kaum Thalibiyin yang muncul di Thabaristan; ia menaklukkannya dengan paksa dan membunuh banyak penduduknya. {cite:futuh-buldan-maarif-1407 p.440-443}
 
-Al-Mas'udi menceritakan bahwa Al-Muhtadi membawanya bersama Baykyal untuk melawan Masur al-Shari, dan mereka saling bertukar surat tentang pembunuhan satu sama lain sampai mereka mengetahui masalah itu dan kembali. Disebutkan bahwa ia tidak ikut serta dalam pembunuhan Al-Muhdi oleh Turki. {cite:muruj-al-dhahab p. 559-560}
+Al-Mas'udi meriwayatkan bahwa al-Muhtadi mengirimnya bersama Bayakbal untuk memerangi Musawwar asy-Syari; keduanya saling bertukar surat tentang pembunuhan salah satu dari mereka oleh yang lain, hingga mereka mengetahui hal itu lalu kembali. Ia menyebutkan bahwa Musa tidak ikut serta dalam tindakan orang-orang Turki membunuh al-Muhtadi. {cite:muruj-al-dhahab p. 559-560}
 
-Al-Mas'udi menambahkan bahwa ia meninggal pada tahun 264 H, dan seorang penyair memujinya tetapi tidak menjangkau apa pun, sehingga ia menulis puisi tentangnya yang penuh kebanggaan hingga kematiannya. {cite:muruj-al-dhahab p. 576-577}
+Al-Mas'udi menambahkan bahwa ia wafat pada tahun 264 H, dan bahwa seorang penyair yang memujinya tetapi tidak diberi apa pun lalu menggubah syair yang mengejek kematiannya. {cite:muruj-al-dhahab p. 576-577}
 
-Catatan: Periode yang tercatat dalam data mencakup "dewasa" dan memerlukan tinjauan.
+## Dalam Syadzarat al-Dzahab
+Ibnu al-Imad mencatat wafatnya amir Musa bin Bugha al-Kabir di antara peristiwa tahun 264 H, dan mengatakan bahwa ia termasuk panglima-panglima besar dan pemberani seperti ayahnya. {cite:shadharat-dhahab vol. 3 p. 277}
+
+Catatan: periode yang tercatat untuknya dalam data mencakup "ar-Rasyidun", dan perlu ditinjau kembali.

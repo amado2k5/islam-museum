@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لفخر الدين عثمان بن علي الزيلعي، فقيه حنفي الصومال صاحب «تبيين الحقائق» في القرن الرابع عشر، توفي سنة ١٣٤٢م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Fakhr al-Din Uthman ibn Ali al-Zayla'i, the fourteenth-century Hanafi jurist of Somaliland author of Tabyin al-Haqa'iq, d. 1342; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar para Fakhr al-Din Uthman ibn Ali al-Zayla'i, jurista hanafí del siglo XIV de Somalilandia, autor de Tabyin al-Haqa'iq, fallecido en 1342; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de projet pour Fakhr al-Din Uthman ibn Ali al-Zayla'i, juriste hanafite du XIVe siècle originaire du Somaliland et auteur de Tabyin al-Haqa'iq, mort en 1342; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "فخرالدین عثمان ابن علی الزائلی کے لیے مسودہ کارڈ، چودھویں صدی کے صومالی لینڈ کے حنفی فقیہ، تابعین الحقائق کے مصنف، ڈی۔ 1342; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "14. yüzyılda ölen, Somali'den Hanefi hukukçu ve 'Tabyin al-Haqaiq' adlı eserin yazarı Fakhr al-Din Osman ibn Ali el-Zayla'i'nin ön kartı; kendisi Ma'jam al-A'lam tarafından anılmakta ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan oleh Fakhr al-Din Uthman ibn Ali al-Zayla'i, seorang ahli hukum Hanafi dari Somalia dan penulis 'Tabyin al-Haqaiq' pada abad ke-14, yang meninggal pada tahun 1342 M; ia dikenang oleh Ma'jam al-A'lam dan biografinya belum pernah ditinjau di halaman tersebut."
+  ar: "فخر الدين عثمان بن علي بن محجن الزيلعي، فقيه حنفي قدم القاهرة سنة 705هـ فأفتى ودرّس وتوفي فيها، وله «تبيين الحقائق في شرح كنز الدقائق» {cite:al-aalam vol. 4 p. 210}."
+  en: "Fakhr al-Din Uthman ibn Ali ibn Mihjan al-Zayla'i, a Hanafi jurist who came to Cairo in 705 AH, issued fatwas and taught there and died in the city; author of Tabyin al-Haqa'iq, a commentary on Kanz al-Daqa'iq {cite:al-aalam vol. 4 p. 210}."
+  es: "Fakhr al-Din Uthman ibn Ali ibn Mihjan al-Zayla'i, jurista hanafí que llegó a El Cairo en 705 AH, dictó fatuas y enseñó allí, y murió en la ciudad; autor del Tabyin al-Haqa'iq, comentario del Kanz al-Daqa'iq {cite:al-aalam vol. 4 p. 210}."
+  fr: "Fakhr al-Din Uthman ibn Ali ibn Mihjan al-Zayla'i, juriste hanafite arrivé au Caire en 705 AH, où il rendit des fatwas, enseigna et mourut ; auteur du Tabyin al-Haqa'iq, commentaire du Kanz al-Daqa'iq {cite:al-aalam vol. 4 p. 210}."
+  ur: "فخر الدین عثمان بن علی بن محجن الزیلعی، حنفی فقیہ جو 705ھ میں قاہرہ آئے، وہاں فتوے دیے اور درس دیا اور وہیں فوت ہوئے؛ «تبیین الحقائق فی شرح کنز الدقائق» کے مصنف {cite:al-aalam vol. 4 p. 210}۔"
+  tr: "Fahreddin Osman bin Ali bin Mihcen ez-Zeylaî, 705 H.'de Kahire'ye gelen, orada fetva verip ders okutan ve orada vefat eden Hanefi bir fakih; «Tebyînü'l-Hakâik fi Şerhi Kenzi'd-Dekâik»in yazarı {cite:al-aalam vol. 4 p. 210}."
+  id: "Fakhr al-Din Utsman bin Ali bin Mihjan az-Zaila'i, seorang fakih Hanafi yang datang ke Kairo pada tahun 705 H., berfatwa dan mengajar di sana, dan wafat di kota itu; pengarang Tabyin al-Haqa'iq, syarah atas Kanz ad-Daqa'iq {cite:al-aalam vol. 4 p. 210}."
 wings: [people]
 regions: [east-africa]
 periods: [period/mongol-post-mongol]
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0043
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "1342", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar al-Kamina (Ibn Hajar); al-A'lam Agrees with Wikidata Q7902728 (P570, a statement without a reference), item revision 2556900513, read on 13 November 2026.", sources: [source/wikidata] }
 relations:

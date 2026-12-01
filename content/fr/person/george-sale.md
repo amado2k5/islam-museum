@@ -2,8 +2,11 @@
 id: person/george-sale
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/george-sale.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-7-mt, source: "content/en/person/george-sale.md"}
 ---
-## Vue d'ensemble
-L'orientaliste et traducteur anglais des significations du Coran. Zaqzuq rapporte que l'introduction à sa traduction anglaise — datée par le livre de 1736 — affirmait que le Prophète était l'auteur du Coran, que cette introduction avait eu un effet durable sur l'écriture européenne, et que Sale était décrit comme à moitié musulman. Ce sont des jugements sur le livre, qui lui sont attribués.
+## Aperçu
+L'orientaliste et traducteur anglais des sens du Coran. Zaqzuq rapporte que l'introduction de sa traduction anglaise — que le livre date de 1736 — affirmait que le Prophète est l'auteur du Coran, que cette introduction eut une longue influence sur les écrits européens, et que Sale fut décrit comme « à moitié musulman ». Ce sont des jugements du livre, qui lui sont attribués.
+
+## Chez al-Zirikli, dans son al-A'lam
+Al-Zirikli fait courir sa vie de 1091 à 1149 AH (1680 à 1736 apr. J.-C.) et le présente comme un orientaliste anglais qui exerçait le métier d'avocat. {cite:al-aalam vol. 2 p. 145} Il dit qu'il apprit l'arabe et réunit une riche collection de manuscrits arabes, et qu'il s'intéressa tant à l'histoire de l'islam qu'il fut décrit comme « à moitié musulman ». {cite:al-aalam vol. 2 p. 145} Il rédigea une traduction anglaise du Coran, qu'al-Zirikli considère comme la première tentative de le traduire intégralement dans cette langue. {cite:al-aalam vol. 2 p. 146}

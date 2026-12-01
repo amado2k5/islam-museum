@@ -2,8 +2,11 @@
 id: person/george-sale
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/george-sale.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-7-mt, source: "content/en/person/george-sale.md"}
 ---
-## Visión general
-El orientalista y traductor inglés de los significados del Corán, Zaqzuq, relata que la introducción a su traducción inglesa —fechada en 1736 según el libro— afirmaba que el Profeta era el autor del Corán, que esta introducción tuvo una gran influencia en la literatura europea y que Salé era descrito como medio musulmán. Estos son juicios sobre el libro, atribuidos a él.
+## Resumen
+Orientalista y traductor inglés de los significados del Corán. Zaqzuq recoge que la introducción de su traducción inglesa — que el libro fecha en 1736 — afirmaba que el Profeta era el autor del Corán, que esa introducción tuvo un largo efecto en los escritos europeos, y que Sale fue descrito como «medio musulmán». Son juicios del libro, atribuidos a él.
+
+## En el al-A'lam de al-Zirikli
+Al-Zirikli fecha su vida entre 1091 y 1149 AH (1680 a 1736 d. C.) y lo describe como un orientalista inglés que ejercía la abogacía. {cite:al-aalam vol. 2 p. 145} Dice que aprendió árabe y reunió una gran colección de manuscritos en esa lengua, y que se interesó tanto por la historia del islam que fue descrito como «medio musulmán». {cite:al-aalam vol. 2 p. 145} Escribió una traducción inglesa del Corán, que al-Zirikli considera el primer intento de traducirlo completo a esa lengua. {cite:al-aalam vol. 2 p. 146}
