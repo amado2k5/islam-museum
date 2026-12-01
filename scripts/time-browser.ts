@@ -99,7 +99,9 @@ export function buildRecords(nodes: GraphNode[], topic: Topic): Record_[] {
   }
   return records.map(({ n, pos }) => {
     // Citation markers ({cite:...}) belong to the entity page, not to the stop card.
-    const plain = (x: string) => x.replace(/\{cite:[^}]*\}/g, '').replace(/\s+/g, ' ').trim()
+    // Sourcing markers ((needs_source), isolate-wrapped too) stay in the data but never reach a page: the same pattern as
+    // NEEDS_SOURCE in site/src/lib/graph.ts (check:site failed on time-browser/all for zakariyya, 1 December 2026).
+    const plain = (x: string) => x.replace(/\u2066?\(\s*needs_source(?:[^()]|\([^()]*\))*\)\u2069?|\bneeds_source\b/g, '').replace(/\{cite:[^}]*\}/g, '').replace(/\s+/g, ' ').replace(/\s+([.,،؛:;!?])/g, '$1').trim()
     const summary: Record<string, string> = { ar: plain(n.summary.ar ?? ''), en: plain(n.summary.en ?? '') }
     if (n.summary.ur) summary.ur = plain(n.summary.ur)
     if (n.summary.fr) summary.fr = plain(n.summary.fr)
