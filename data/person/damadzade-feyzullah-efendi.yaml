@@ -19,12 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-born: { edtf: "1699", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q116615932 (P569, a statement with a reference), item revision 2462151888.", sources: [source/wikidata] }
-died: { edtf: "1761", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q116615932 (P570, a statement with a reference), item revision 2462151888.", sources: [source/wikidata] }
+born: { edtf: "1699", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q116615932 (P569, a statement with a reference), item revision 2462151888. The TDV İslâm Ansiklopedisi article 'FEYZULLAH EFENDİ, Damadzâde' by Mehmet İpşirli (https://islamansiklopedisi.org.tr/feyzullah-efendi-damadzade, read 1 December 2026) gives 1112 (1700), at Bursa, during his father's term as judge there. The Hijri year 1112 runs from June 1700 to June 1701; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1761-12-27", hijri: "1175-05-30", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q116615932 (P570, a statement with a reference), item revision 2462151888. Day from the TDV İslâm Ansiklopedisi article 'FEYZULLAH EFENDİ, Damadzâde' by Mehmet İpşirli (https://islamansiklopedisi.org.tr/feyzullah-efendi-damadzade, read 1 December 2026): 30 Jumada I 1175 (27 December 1761), after the years out of office he spent at his mansion at Sütlüce; he was buried in the lodge (dergah) he had built there. The year agrees with the earlier date, and the Wikidata item (WDQS export of 1 December 2026) gives the same day. The Hijri date is the one the article prints, and the tabular conversion gives the same Gregorian day.", sources: [source/tdv-feyzullah-efendi-damadzade, source/wikidata] }
 relations:
-  - { type: born_in, target: place/bursa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/dawlat-uthmaniyya-salabi]
+  - { type: born_in, target: place/bursa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-feyzullah-efendi-damadzade] }
+  - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-feyzullah-efendi-damadzade] }
+sources: [source/dawlat-uthmaniyya-salabi, source/tdv-feyzullah-efendi-damadzade]
 external_ids:
   wikidata: Q116615932
 provenance:

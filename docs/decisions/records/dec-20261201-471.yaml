@@ -2,42 +2,41 @@ id: dec-20261201-471
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: 012f545c2bb3
-lane: "microsd-books"
-class: "source-admission"
+question_hash: f5d5e507b459
+lane: "assabile"
+class: "content"
 modality: "repo"
-domain: "sources"
+domain: "process"
 mode: "conservative"
-question: "Should the al-Azhar Islamic Research Academy edition of Risala fi Ulum al-Balagha: Nash'atuha, Mu'allafatuha, Tariqat Tadrisiha by Abd al-Aziz Bakr (Ihya' al-Turath series 7/13, first edition 1447 AH / 2025, 152 pp.), a treatise on the origins of Arabic rhetoric, a survey of its classical and modern books and a plan for teaching it, edited from the author's own manuscript and read in full from a fresh Apple Vision OCR of the microSD PDF with the title page, cataloguing card and key pages checked on the page images, be admitted as a new source record and cited for a new work page and a new author record?"
+question: "Lane assabile, Wagdy Ghoneim el-souloukeyat episode 9 (the committed Muslim with his children): the lecturer relates the hadith on teaching children the prayer at seven, disciplining them over it at ten and separating their beds, and later says that striking a child for the sake of upbringing is permissible in his view while harming a child (the transcript may say humiliating), even one who has done wrong, is not. Should the record mention the prayer hadith and his distinction between upbringing and humiliation neutrally as his own, with no endorsement or judgement in the museum's voice, while any fuller account of physical discipline stays a pointer only, as in episodes 6 and 8?"
 options:
-  - "admit the edition as a new source record at the lower tier and cite it for a new work page and author record"
-  - "do not admit; leave the book unmined"
+  - "mention the hadith and his distinction neutrally, attributed to him, fuller account of physical discipline as a pointer only"
+  - "leave both out and list them as exclusions"
 evidence:
-  - "harvest register azhar-068"
-  - "title page p. 1 (image): 'الأزهر الشريف، مجمع البحوث الإسلامية، سلسلة إحياء التراث (7/13)'; 'رسالة في علوم البلاغة: نشأتها - مؤلفاتها - طريقة تدريسها'; 'تأليف الأستاذ الشيخ عبد العزيز بكر'; 'قدم هذه الرسالة للأزهر الشريف سنة (1356هـ - 1937م)'; '1447هـ - 2025م'"
-  - "card p. 2 (image): 'بكر، عبد العزيز'; first edition 1447/2025; 17.5 x 25 cm; 152 pp.; deposit 2024/29945; ISBN 978-977-205-684-2 (check digit valid)"
-  - "p. 11 (image): manuscript in the library of the Faculty of Arabic Language, special no. 270, in the author's hand, 92 pages"
-  - "no work, source or person record for this title or author on origin/main (searched by Arabic title and 'عبد العزيز بكر')"
-  - "precedents: dec-20261201-447, -456, -462, -466 (same publisher, lower tier)"
+  - "el-souloukeyat ep09 00:22:30-00:23:00 and 00:34:30 (the prayer hadith: seven, ten, separate beds; machine transcript, partly garbled)"
+  - "el-souloukeyat ep09 00:50:00-00:51:30 (not harming children even when they err; a degree of upbringing and a degree of harm, machine transcript unclear; he says striking for upbringing is permissible)"
+  - "AGENTS.md voice rule: describe, never prescribe, no rulings in the museum's voice; packets 1-8 of this series attribute every ruling to the lecturer"
+  - "dec-20261201-460 and dec-20261201-470 held marital discipline and intimacy as pointers only"
+  - "Reversible: the sentences can be removed or reframed later"
 status: decided
 step: rule
-decision: "every feature is graph + API + search: records stay in the one graph, the class is exported in the static API, pages are search-indexed, and the feature is registered in docs/site/browsers.md, the plan index, the roadmap, docs/agents/lanes.md and docs/status.md — label anything submission-impacting"
+decision: "children's content follows the children's wing rulebook: flagged_for_kids marks eligibility, sensitive topics get child_review, and leveled sections are sprouts/explorers/scholars inside the prose file"
 confidence: 0.85
 reversible: true
-rationale: "Answered by a standing repository rule (rule-feature-graph-api-search): AGENTS.md (every feature is graph, API and search) + docs/ai-change-gates.md §3."
-rule: "AGENTS.md (every feature is graph, API and search) + docs/ai-change-gates.md §3"
-rule_id: "rule-feature-graph-api-search"
+rationale: "Answered by a standing repository rule (rule-kids-wing): docs/education + E5 leveled batches (founder-approved leveled-200 list)."
+rule: "docs/education + E5 leveled batches (founder-approved leveled-200 list)"
+rule_id: "rule-kids-wing"
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
 derived_from:
-  - rule:rule-feature-graph-api-search
+  - rule:rule-kids-wing
 chain:
   depth: 0
-  root_id: "rule:rule-feature-graph-api-search"
+  root_id: "rule:rule-kids-wing"
   root_kind: "rule"
   root_expires_at: null
-  derived_rule_hash: "af27b5d5f4b70b48"
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-feature-graph-api-search"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
+  derived_rule_hash: "e56a73ad43d83821"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-kids-wing"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
