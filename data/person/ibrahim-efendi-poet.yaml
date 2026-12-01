@@ -19,12 +19,13 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-born: { edtf: "1591", calendar: gregorian, precision: year, note: "From Wikidata Q6073533 (P569, a statement with a reference: P248=Q21527102), item revision 2490417233, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-died: { edtf: "1655-03-01", hijri: "1065-04-22", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q6073533 (P570, a statement with a reference: P248=Q21527102), item revision 2490417233, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+born: { edtf: "1591", hijri: "1000", calendar: gregorian, precision: year, note: "From Wikidata Q6073533 (P569, a statement with a reference: P248=Q21527102), item revision 2490417233, read on 30 November 2026 through the Wikidata Query Service. The TDV İslâm Ansiklopedisi article 'İBRÂHİM EFENDİ, Olanlar Şeyhi' by Nihat Azamat (https://islamansiklopedisi.org.tr/ibrahim-efendi-olanlar-seyhi, read 1 December 2026) gives 1000 (1591-92), at Eğridere in the sanjak of Köstendil, in present-day Bulgaria. The Hijri year 1000 runs from October 1591 to October 1592, which holds the year here.", sources: [source/tdv-ibrahim-efendi-olanlar-seyhi, source/wikidata] }
+died: { edtf: "1655-03-01", hijri: "1065-04-22", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q6073533 (P570, a statement with a reference: P248=Q21527102), item revision 2490417233, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived). The TDV İslâm Ansiklopedisi article 'İBRÂHİM EFENDİ, Olanlar Şeyhi' by Nihat Azamat (https://islamansiklopedisi.org.tr/ibrahim-efendi-olanlar-seyhi, read 1 December 2026) gives 22 Rabi' II 1065 (1 March 1655), the same day, and says that he was buried in the graveyard of his lodge at Aksaray in Istanbul, his tomb being moved to the courtyard of the Murad Pasha mosque when the lodge was demolished in 1957.", sources: [source/tdv-ibrahim-efendi-olanlar-seyhi, source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/wikidata]
+  - { type: lived_in, target: place/istanbul, sources: [source/tdv-ibrahim-efendi-olanlar-seyhi] }
+sources: [source/al-aalam, source/wikidata, source/tdv-ibrahim-efendi-olanlar-seyhi]
 external_ids:
   wikidata: Q6073533
 provenance:
