@@ -1,0 +1,33 @@
+id: person/muhammad-muhammad-madkur
+class: person
+label:
+  ar: "محمد محمد مدكور"
+  en: "Muhammad Muhammad Madkur"
+  ur: "محمد محمد مدکور"
+  fr: "Muhammad Muhammad Madkur"
+  es: "Muhammad Muhammad Madkur"
+  tr: "Muhammed Muhammed Medkûr"
+  id: "Muhammad Muhammad Madkur"
+roles: [scholar]
+gender: male
+summary:
+  ar: "من علماء الأزهر كما تصفه صفحة عنوان نشرة 2025، كتب رسالة في تفسير آية الحج 52 سنة 1348هـ/1929م وهو طالب في السنة النهائية بقسم التخصص في مدرسة القضاء الشرعي؛ ويقول محققو رسالته إنهم لم يقفوا له على ترجمة."
+  en: "Described on the title page of the 2025 edition as one of the scholars of al-Azhar, he wrote a treatise on the explanation of al-Hajj 52 in 1348 AH / 1929 as a final-year student of the specialisation section of the School of Shari'a Judiciary; the editors of his treatise say they found no biography of him."
+  ur: "2025ء کی اشاعت کے سرورق پر انہیں علمائے ازہر میں شمار کیا گیا ہے؛ انہوں نے 1348ھ / 1929ء میں مدرسۃ القضاء الشرعی کے قسمِ تخصص کے آخری سال کے طالب کی حیثیت سے الحج 52 کی تفسیر پر ایک رسالہ لکھا؛ ان کے رسالے کے محققین کہتے ہیں کہ انہیں ان کا کوئی ترجمہ نہیں ملا۔"
+  fr: "Présenté sur la page de titre de l'édition de 2025 comme l'un des savants d'al-Azhar, il écrivit un traité sur l'explication d'al-Hajj 52 en 1348 H / 1929, étudiant de dernière année de la section de spécialisation de l'École de la magistrature charaïque ; les éditeurs de son traité disent n'avoir trouvé aucune notice biographique sur lui."
+  es: "Presentado en la portada de la edición de 2025 como uno de los sabios de al-Azhar, escribió un tratado sobre la explicación de al-Hajj 52 en 1348 H / 1929, siendo estudiante de último año de la sección de especialización de la Escuela de Judicatura Sharí; los editores de su tratado dicen no haber hallado ninguna biografía suya."
+  tr: "2025 baskısının kapağında Ezher âlimlerinden biri olarak anılır; 1348 / 1929'da Şer'î Kadılık Mektebi ihtisas kısmının son sınıf öğrencisiyken Hac 52 tefsiri üzerine bir risale yazdı; risalesini neşredenler onun hakkında bir biyografi bulamadıklarını söyler."
+  id: "Disebut di halaman judul edisi 2025 sebagai salah seorang ulama al-Azhar; ia menulis risalah tentang tafsir al-Hajj 52 pada 1348 H / 1929 saat menjadi mahasiswa tingkat akhir bagian takhassus di Sekolah Peradilan Syariat; para pentahkik risalahnya mengatakan tidak menemukan biografinya."
+wings: [people]
+regions: [egypt-nile]
+periods: [period/modern-era]
+relations:
+  - { type: authored, target: work/tafsir-wa-ma-arsalna-madkur, sources: [source/tafsir-wa-ma-arsalna-azhar-2025] }
+sources: [source/tafsir-wa-ma-arsalna-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/tafsir-wa-ma-arsalna-azhar-2025, pp. 1, 2, 14, 20, 27, 85"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-tafsir-22-52-1
+status: { review: published, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }

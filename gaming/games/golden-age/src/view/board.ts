@@ -34,9 +34,11 @@ export interface PlotLook {
   wheel: boolean;
   /** The building here has been endowed: a banner and an inscribed stone stand at its crossing. */
   endowed?: boolean;
+  /** The building here has been upgraded (rules.ts UPGRADES): one recognisable change inside the plot. */
+  upgraded?: boolean;
 }
 
-export const lookKey = (l: PlotLook): string => `${l.type ?? "-"}|${l.canal}|${l.served ? 1 : 0}${l.bathed ? 1 : 0}${l.lined ? 1 : 0}${l.rotation ? 1 : 0}${l.wheel ? 1 : 0}${l.endowed ? 1 : 0}|${l.type === "farm" ? l.soy : 0}`;
+export const lookKey = (l: PlotLook): string => `${l.type ?? "-"}|${l.canal}|${l.served ? 1 : 0}${l.bathed ? 1 : 0}${l.lined ? 1 : 0}${l.rotation ? 1 : 0}${l.wheel ? 1 : 0}${l.endowed ? 1 : 0}${l.upgraded ? 1 : 0}|${l.type === "farm" ? l.soy : 0}`;
 
 export type PropKind = "palm-a" | "palm-b" | "tree" | "cypress" | "awning" | "stall" | "jar";
 export interface PropInstance {
@@ -165,8 +167,13 @@ const STONE: Rgb = [0.8, 0.72, 0.58];
 
 type QuarterBuilder = (set: MeshSet, props: Props, f: Frame, rng: Rng, look: PlotLook, qi: number) => void;
 
-const quarterHouse: QuarterBuilder = (set, props, f, rng, look) => {
+const quarterHouse: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const h = QUARTER_HALF;
+  // The upgraded house: one quarter becomes a courtyard house with a second storey round its court.
+  if (look.upgraded && qi === 0) {
+    courtyardHouse(set, props, f, rng, look);
+    return;
+  }
   // The district kit's three houses: the pair, the courtyard house and the taller town house.
   const art = authoredPiece(rng.chance(0.38) ? "house-b" : rng.chance(0.6) ? "house-a" : "house-c");
   if (art) {
@@ -206,6 +213,8 @@ const CROP_HEIGHT = [0.42, 0.3, 0.5, 0.08] as const;
 
 const quarterFarm: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const h = QUARTER_HALF + 0.5;
+  // The upgraded farm: a noria at the field's canal edge, in the quarter that canal arm borders.
+  if (look.upgraded && qi === noriaQuarter(look)) upgradeNoria(set, f);
   const b = set.of("field", f);
   const strips = 7;
   const w = (2 * h) / strips;
@@ -247,8 +256,10 @@ function authored(set: MeshSet, f: Frame, pieces: AuthoredPiece[], lx: number, l
   for (const piece of pieces) set.of(piece.material, af).append(piece.mesh, af);
 }
 
-const quarterMarket: QuarterBuilder = (set, props, f, rng, _look, qi) => {
+const quarterMarket: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const h = QUARTER_HALF;
+  // The upgraded market: a covered market — a vaulted canopy over the open yard's stalls.
+  if (look.upgraded && qi === 1) upgradeMarketCanopy(set, f);
   up(set.of("paving", f), f, -h - 0.6, -h - 0.6, h + 0.6, h + 0.6, 0.04, [0.92, 0.86, 0.74]);
   const wall = scale(WALL_TINTS[rng.int(0, 2)]!, rng.range(0.92, 1.05));
   if (qi % 2 === 0) {
@@ -293,6 +304,8 @@ const JAR_TINT: Rgb = [1, 1, 1];
 
 const quarterWorkshop: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const h = QUARTER_HALF;
+  // The upgraded workshop: a guild workshop — a third kiln and a hanging sign.
+  if (look.upgraded && qi === 1) upgradeWorkshopGuild(set, f);
   const wall = scale(WALL_TINTS[rng.pick([1, 3, 7])]!, rng.range(0.9, 1.02));
   up(set.of("earth", f), f, -h - 0.6, -h - 0.6, h + 0.6, h + 0.6, 0.03, [0.74, 0.64, 0.5]);
   if (qi === 0) {
@@ -382,6 +395,8 @@ function basin(set: MeshSet, f: Frame, x: number, z: number, r: number): void {
 
 const quarterSchool: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const h = QUARTER_HALF;
+  // The upgraded school: a small book room with a tiled lintel, in the court quarter.
+  if (look.upgraded && qi === 1) upgradeBookRoom(set, f, rng);
   const wall = scale(LIME, rng.range(0.94, 1.04));
   if (qi === 0) {
     // The teaching hall: an arcaded front and a plaster dome.
@@ -403,6 +418,8 @@ const quarterSchool: QuarterBuilder = (set, props, f, rng, look, qi) => {
 
 const quarterBath: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const h = QUARTER_HALF;
+  // The upgraded bath: a great bath — a second, smaller dome in the courtyard quarter.
+  if (look.upgraded && qi === 3) upgradeBathDome(set, f, rng);
   const wall = scale(LIME, rng.range(0.9, 1.0));
   if (qi === 0) {
     // The hot room: a square hall under one broad dome with four small ones at the corners.
@@ -438,8 +455,10 @@ const quarterBath: QuarterBuilder = (set, props, f, rng, look, qi) => {
   }
 };
 
-const quarterGranary: QuarterBuilder = (set, props, f, rng, _look, qi) => {
+const quarterGranary: QuarterBuilder = (set, props, f, rng, look, qi) => {
   const h = QUARTER_HALF;
+  // The upgraded granary: a vaulted granary — barrel vaults behind the threshing floor.
+  if (look.upgraded && qi === 2) upgradeGranaryVaults(set, f);
   const wall = scale(WALL_TINTS[rng.pick([0, 3, 5])]!, 0.98);
   up(set.of("earth", f), f, -h - 0.6, -h - 0.6, h + 0.6, h + 0.6, 0.03, [0.8, 0.7, 0.54]);
   if (qi < 2) {
@@ -736,6 +755,152 @@ const quarterObservatory: QuarterBuilder = (set, props, f, rng, _look, qi) => {
     } else props.add("tree", f, 0, 0, rng.range(0, 6), 0.6);
   }
 };
+
+// ---- The upgrades (rules.ts UPGRADES, 1 December 2026) --------------------------------------------------------------
+// One recognisable change a kind, inside the plot's footprint, in the same kit and palette: original and generic,
+// never a reconstruction. Each is drawn in one quarter of the plot; `look.upgraded` is the only thing that calls these.
+
+/** The upgraded house quarter: a courtyard house with a second storey round its court. */
+function courtyardHouse(set: MeshSet, props: Props, f: Frame, rng: Rng, look: PlotLook): void {
+  const wall = scale(WALL_TINTS[rng.int(0, 2)]!, rng.range(0.9, 1.05));
+  const roofTint = scale([0.74, 0.66, 0.52], rng.range(0.85, 1.05));
+  const w = 15.0;
+  const d = 13.6;
+  const t = 4.1;
+  const cz = 0.3;
+  // Back and side wings carry the second storey; the front wing onto the lane stays lower.
+  wing(set, f, 0, cz - d / 2 + t / 2, w, t, 6.5, wall, roofTint);
+  wing(set, f, -w / 2 + t / 2, cz, t, d - 2 * t, 6.2, scale(wall, 0.98), roofTint);
+  wing(set, f, w / 2 - t / 2, cz, t, d - 2 * t, 6.2, scale(wall, 0.98), roofTint);
+  wing(set, f, 0, cz + d / 2 - t / 2, w, t, 4.9, scale(wall, 1.02), roofTint);
+  for (const [sx, sz, sw, sd, st] of [
+    [0, cz - d / 2 + t / 2, w, t, 2],
+    [-w / 2 + t / 2, cz, t, d - 2 * t, 2],
+    [w / 2 - t / 2, cz, t, d - 2 * t, 2],
+    [0, cz + d / 2 - t / 2, w, t, 1],
+  ] as const) {
+    for (let s = 0; s < 4; s++) windowsOn(set, f, rng, sx, sz, sw, sd, st, s, 0.22, true);
+  }
+  door(set, f, rng.range(-w / 4, w / 4), cz + d / 2, 0, wall);
+  // The court: paving, a tree where water reaches, a palm by the wall.
+  const cw = w - 2 * t;
+  const cd = d - 2 * t;
+  const P = (x: number, z: number): Vec3 => toWorld(f, x, 0.06, z);
+  set.of("paving", f).quad(P(-cw / 2, cz + cd / 2), P(cw / 2, cz + cd / 2), P(cw / 2, cz - cd / 2), P(-cw / 2, cz - cd / 2), [0.85, 0.8, 0.7]);
+  const [tx, , tz] = toWorld(f, 0, 0, cz);
+  if (look.served) props.list.push({ kind: "tree", x: tx, y: 0, z: tz, yaw: rng.range(0, 6), scale: rng.range(0.5, 0.7), color: [1, 1, 1] });
+  if (look.served) props.add(rng.chance(0.5) ? "palm-a" : "palm-b", f, -w / 2 + 1.2, cz - d / 2 + 1.4, rng.range(0, 6), rng.range(0.6, 0.85));
+  dome(set, f, w / 2 - t / 2, cz - d / 2 + t / 2, 1.5, 7.35, "glaze", scale(TURQUOISE, 0.95), wall, 1.0, 0.5);
+}
+
+/** The quarter a farm's waterwheel stands in: the one whose canal arm leaves the crossing, else the first. */
+const noriaQuarter = (look: PlotLook): number => (look.canal ? 31 - Math.clz32(look.canal & -look.canal) : 0);
+
+/** The upgraded farm: a noria at the field's canal edge — a wheel on a timber frame half-dipping into a pond. */
+function upgradeNoria(set: MeshSet, f: Frame): void {
+  const h = QUARTER_HALF + 0.5;
+  const cx = h - 3.4;
+  const cz = h - 3.2;
+  // The pond the wheel dips into, at the quarter's inner corner by the crossing's water.
+  up(set.of("canalwater", f), f, cx - 2.8, cz - 1.9, cx + 0.6, cz + 1.7, 0.1, [1, 1, 1]);
+  // A short channel from the pond toward the crossing.
+  up(set.of("canalwater", f), f, cx + 0.6, cz - 0.7, h - 0.7, cz + 1.1, 0.08, [1, 1, 1]);
+  const wd = set.of("wood", f);
+  const wood: Rgb = [0.5, 0.4, 0.3];
+  for (const s of [-1, 1]) {
+    wd.box(f, cx + s * 1.6, 0, cz - 0.5, 0.22, 3.5, 0.22, wood, BOX_SIDES);
+    wd.box(f, cx + s * 1.6, 0, cz + 1.7, 0.22, 3.1, 0.22, wood, BOX_SIDES);
+  }
+  wd.box(f, cx, 3.4, cz + 0.6, 3.6, 0.24, 0.3, wood, 63);
+  const r = 1.9;
+  for (let k = 0; k < 8; k++) {
+    const a = (k / 8) * Math.PI * 2;
+    wd.box(f, cx, 2.0 + Math.sin(a) * r - 0.13, cz + Math.cos(a) * r, 0.5, 0.28, 0.3, [0.56, 0.42, 0.26], 63, 0.8);
+  }
+  wd.cylinder(f, cx, 1.85, cz, 0.26, 0.26, 0.5, 8, [0.42, 0.3, 0.18], true);
+}
+
+/** The curved top of a market canopy: the same half-round profile vault() draws, without its walls. */
+function canopyRoof(b: MeshBuilder, f: Frame, cx: number, cz: number, w: number, len: number, wallH: number, c: Rgb): void {
+  const n = 10;
+  const r = w / 2;
+  const z0 = cz - len / 2;
+  const z1 = cz + len / 2;
+  const P = (x: number, y: number, z: number): Vec3 => toWorld(f, x, y, z);
+  for (let i = 0; i < n; i++) {
+    const a0 = (Math.PI * i) / n;
+    const a1 = (Math.PI * (i + 1)) / n;
+    const xa = cx + r * Math.cos(a0);
+    const ya = wallH + r * 0.9 * Math.sin(a0);
+    const xb = cx + r * Math.cos(a1);
+    const yb = wallH + r * 0.9 * Math.sin(a1);
+    b.quad(P(xa, ya, z1), P(xa, ya, z0), P(xb, yb, z0), P(xb, yb, z1), scale(c, 0.95 + 0.1 * Math.sin((a0 + a1) / 2)));
+  }
+}
+
+/** The upgraded market: a covered market — an open-sided barrel canopy on posts over the yard's stalls. */
+function upgradeMarketCanopy(set: MeshSet, f: Frame): void {
+  const wallH = 3.3;
+  const w = 9.0;
+  const len = 15.6;
+  const zc = -2.4;
+  const vf = subFrame(f, 0, 0, zc, Math.PI / 2);
+  const c = scale(WALL_TINTS[1]!, 0.95);
+  canopyRoof(set.of("plaster", vf), vf, 0, 0, w, len, wallH, c);
+  const wd = set.of("wood", vf);
+  const wood: Rgb = [0.52, 0.4, 0.3];
+  for (const s of [-1, 1]) {
+    for (let z = -len / 2 + 1.4; z <= len / 2 - 0.9; z += 3.1) wd.box(vf, s * (w / 2 - 0.45), 0, z, 0.22, wallH, 0.22, wood, BOX_SIDES);
+    wd.box(vf, s * (w / 2 - 0.45), wallH - 0.15, 0, 0.26, 0.26, len - 1.6, wood, 63);
+  }
+}
+
+/** The upgraded school: a small book room with a tiled lintel, in the court quarter. */
+function upgradeBookRoom(set: MeshSet, f: Frame, rng: Rng): void {
+  const wall = scale(LIME, rng.range(0.95, 1.05));
+  const cx = -2.6;
+  const cz = -2.2;
+  const w = 4.4;
+  const d = 3.8;
+  wing(set, f, cx, cz, w, d, 3.1, wall, ROOF_TINT);
+  door(set, f, cx, cz + d / 2, 0, wall);
+  windowsOn(set, f, rng, cx, cz, w, d, 1, 2, 0.4, false);
+  // The endowed books' mark: a band of start tile over the door.
+  set.of("startile", f).box(f, cx, 2.45, cz + d / 2 + 0.04, 2.7, 0.5, 0.09, [1, 1, 1], 1 | 2 | 8 | 16);
+}
+
+/** The upgraded bath: a second, smaller dome — a domed pavilion in the courtyard quarter. */
+function upgradeBathDome(set: MeshSet, f: Frame, rng: Rng): void {
+  const wall = scale(LIME, rng.range(0.92, 1.02));
+  dome(set, f, 0, -QUARTER_HALF + 1.6, 1.9, 0.3, "glaze", scale(TURQUOISE, rng.range(0.95, 1.1)), wall, 1.0, 2.4);
+  door(set, f, 0, -QUARTER_HALF + 1.6 + 1.95, 0, wall);
+}
+
+/** The upgraded granary: barrel vaults — two more stores behind the threshing floor. */
+function upgradeGranaryVaults(set: MeshSet, f: Frame): void {
+  const b = set.of("plaster", f);
+  const wall = scale(WALL_TINTS[3]!, 0.96);
+  for (const sx of [-1, 1]) vault(b, f, sx * 3.4, -6.2, 4.4, 5.2, 2.7, wall);
+}
+
+/** The upgraded workshop: a guild workshop — a third kiln and a hanging sign on a post. */
+function upgradeWorkshopGuild(set: MeshSet, f: Frame): void {
+  const br = set.of("brick", f);
+  const x = 6.5;
+  const z = -5.6;
+  const r = 1.9;
+  br.cylinder(f, x, 0, z, r, r, 1.15, 12, [0.9, 0.62, 0.44], false);
+  br.revolve(f, x, 1.15, z, (t) => [r * Math.cos((t * Math.PI) / 2) * (1 - 0.18 * t), r * 1.05 * Math.sin((t * Math.PI) / 2)], 12, 5, [0.92, 0.64, 0.45], [0.5, 0.36, 0.28]);
+  br.cylinder(f, x, 1.15 + r * 0.98, z, 0.4, 0.32, 0.85, 8, [0.4, 0.3, 0.24], true, [0.08, 0.07, 0.06]);
+  // The guild's sign: a post with a bracket and a hanging cloth, by the new kiln.
+  const wd = set.of("wood", f);
+  const wood: Rgb = [0.5, 0.4, 0.3];
+  wd.box(f, x + 2.6, 0, z - 1.9, 0.18, 3.4, 0.18, wood, BOX_SIDES);
+  wd.box(f, x + 1.9, 3.2, z - 1.9, 1.6, 0.16, 0.16, wood, 63);
+  const cloth = set.of("fabric", f);
+  face(cloth, f, x + 1.5, z - 1.9, x + 2.3, z - 1.9, 1.9, 3.15, scale(TURQUOISE, 1.3));
+  face(cloth, f, x + 2.3, z - 1.9, x + 1.5, z - 1.9, 1.9, 3.15, scale(TURQUOISE, 0.95));
+}
 
 const QUARTERS: Record<BuildingType, QuarterBuilder> = {
   house: quarterHouse,
