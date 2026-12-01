@@ -17,7 +17,8 @@ regions: [levant-iraq]
 authors: [person/al-kulayni]
 external_ids:
   wikidata: Q2632318
-sources: [source/duha-islam]
+openiti_uri: "0329IbnYacqubKulayni.Kafi"
+sources: [source/duha-islam, source/openiti-corpus]
 relations:
   - { type: mentions, target: group/jafari-madhhab, sources: [source/duha-islam] }
 provenance:

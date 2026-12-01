@@ -24,11 +24,13 @@ provenance:
   model: "claude-haiku-5-5"
   run: "lib-jami-ulum-hikam-batch-1; harvest-wave1-arbaun-nawawi"
   canon: "Encyclopaedia of Islam 2, vol. 7 al-Nawawi (PDF p. 1096) and vol. 3 Hadith (PDF p. 33), written by Claude Sonnet 5.5, run canon-cornerstones-21"
+openiti_uri: "0676Nawawi.ArbacunaNawawiyya"
 sources:
   - source/ibn-rajab-jami-ulum-hikam
   - source/dar-al-salam-arbaeen-bakri
   - source/arbaeen-nawawi-zelfi-ibn-rajab
   - source/arbaeen-nawawi-plain-2021
   - source/encyclopaedia-of-islam-2
+  - source/openiti-corpus
 importance: 1
 status: { review: published, completeness: 3, generated_by: "Devin (SWE-2 High); article and structure enriched by Claude Haiku 5.5 from the Dar al-Salam scan" }
