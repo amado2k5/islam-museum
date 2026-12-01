@@ -20,13 +20,14 @@ wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
 born: { edtf: "1561~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica Agrees with Wikidata Q3315763 (P569, a statement without a reference), item revision 2558943490, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1631", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica Confirmed on 13 November 2026 against Wikidata Q3315763 (P570, a statement with a reference), item revision 2558943490.", sources: [source/wikidata] }
+died: { edtf: "1631", hijri: "1041", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica Confirmed on 13 November 2026 against Wikidata Q3315763 (P570, a statement with a reference), item revision 2558943490. The TDV İslâm Ansiklopedisi article 'DÂMÂD, Muhammed Bâkır' by Mustafa Öz (https://islamansiklopedisi.org.tr/damad-muhammed-bakir, read 1 December 2026) gives 1041 (1631), on a journey to visit the shrines of Iraq, between Najaf and Karbala, with burial at Najaf, and notes that some sources give 1040 (1630).", sources: [source/tdv-damad-muhammed-bakir, source/wikidata] }
 relations:
   - { type: born_in, target: place/gorgan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: building/imam-ali-shrine, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: lived_in, target: place/isfahan, sources: [source/tdv-damad-muhammed-bakir] }
 faith:
 - { value: shia-twelver, basis: tradition, note: "Safavid Imami philosopher per the biographical tradition" }
-sources: [source/al-aalam, source/oxford-dictionary-of-islam]
+sources: [source/al-aalam, source/oxford-dictionary-of-islam, source/tdv-damad-muhammed-bakir]
 external_ids:
   wikidata: Q3315763
 provenance:

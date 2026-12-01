@@ -19,11 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-died: { edtf: "1662", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Sicill-i Osmani (Mehmed Sureyya) Confirmed on 13 November 2026 against Wikidata Q136109177 (P570, a statement with a reference), item revision 2462226676.", sources: [source/wikidata] }
+died: { edtf: "1662", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Sicill-i Osmani (Mehmed Sureyya) Confirmed on 13 November 2026 against Wikidata Q136109177 (P570, a statement with a reference), item revision 2462226676. The TDV İslâm Ansiklopedisi article 'YÜMNÎ' by Sadık Erdem (https://islamansiklopedisi.org.tr/yumni, read 1 December 2026) prints 1073 (1663) in its heading and says that he died while holding office at Kili, under Eski Zagra in Rumelia; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 relations:
-  - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }
+  - { type: born_in, target: place/istanbul, sources: [source/wikidata, source/tdv-yumni], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }
   - { type: died_in, target: place/stara-zagora, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q170415)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/tdv-yumni]
 external_ids:
   wikidata: Q136109177
 provenance:
