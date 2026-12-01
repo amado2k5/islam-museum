@@ -23,7 +23,8 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 relations:
   - { type: authored_by, target: person/al-baqillani, sources: [source/encyclopaedia-of-islam-2] }
-sources: [source/encyclopaedia-of-islam-2]
+openiti_uri: "0403AbuBakrBaqillani.IcjazQuran"
+sources: [source/encyclopaedia-of-islam-2, source/openiti-corpus]
 provenance:
   layer: own-research
   source: "Encyclopaedia of Islam 2nd ed. vol. 1 (A-B), printed pp. 1018-1019, art. al-Bakillani (R. J. McCarthy)"

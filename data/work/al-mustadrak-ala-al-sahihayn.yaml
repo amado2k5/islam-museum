@@ -27,5 +27,6 @@ provenance:
   generated_by: "Claude Code (OCR-harvest worker A)"
   model: claude-opus-5-5
   run: ocr-harvest-2026-11-04
-sources: [source/mustadrak-haramayn-1997-v1, source/mustadrak-ilmiyya-ata-v3, source/mustadrak-nizamiyya-1341-v3, source/mustadrak-tasil-2014-v9, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2, source/wafayat-ayan]
+openiti_uri: "0405HakimNaysaburi.Mustadrak"
+sources: [source/mustadrak-haramayn-1997-v1, source/mustadrak-ilmiyya-ata-v3, source/mustadrak-nizamiyya-1341-v3, source/mustadrak-tasil-2014-v9, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2, source/wafayat-ayan, source/openiti-corpus]
 status: { review: published, completeness: 3, generated_by: "Claude Code (OCR-harvest worker A); rewritten from a Devin record (run explorer-al-hakim-1)" }

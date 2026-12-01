@@ -30,7 +30,8 @@ relations:
   - { type: mentions, target: person/ibn-arabi-muhyi-al-din, sources: [source/mizan-itidal-bijawi-v3] }
   - { type: mentions, target: person/ikrima-mawla-ibn-abbas, sources: [source/mizan-itidal-bijawi-v3] }
   - { type: mentions, target: concept/jarh-wa-tadil, sources: [source/mizan-itidal-azimabadi-v1] }
-sources: [source/mizan-itidal-bijawi-v3, source/mizan-itidal-azimabadi-v1, source/mizan-itidal-azimabadi-v2]
+openiti_uri: "0748Dhahabi.MizanIctidal"
+sources: [source/mizan-itidal-bijawi-v3, source/mizan-itidal-azimabadi-v1, source/mizan-itidal-azimabadi-v2, source/openiti-corpus]
 provenance:
   layer: own-research
   source: "mizan-itidal-azimabadi-v1 PDF pp. 5–8 (author's introduction, read in two scans); mizan-itidal-azimabadi-v2 PDF pp. 688–689; mizan-itidal-bijawi-v3 printed pp. 3, 93–97, 468–475, 498–499, 506–508, 659–666, 681–683"
