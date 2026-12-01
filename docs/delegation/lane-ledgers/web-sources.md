@@ -598,3 +598,33 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-7 | ibn-sabin born 1217 gregorian year <- Wikidata Q2719051 P569 rev 2571537350 refs P248=Q101207543, P248=Q96071920, P854=http://www.pdcnet.org/collection/show?id=islamicphil_2012_0008_0094_0109&file_type=pdf
 2026-11-30 | web-wikidata-dates-7 | ibn-samun born 0912 (0300 AH, refine-date qualifier) gregorian year <- Wikidata Q97224321 P569 rev 2574608605 refs P248=Q36578, P248=Q113504685
 2026-11-30 | web-wikidata-dates-7 | ibn-wakil-al-aqlishi died 1154-11-11 (0549-09-03 AH, derived) julian day <- Wikidata Q55997606 P570 rev 2533163242 refs P248=Q60909659
+2026-11-30 | web-wikidata-dates-8 | ibrahim-al-harbi born 0814 (0198 AH, refine-date qualifier) julian year <- Wikidata Q6532342 P569 rev 2539565897 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-8 | ibrahim-al-jazri died 1309 (0709 AH, refine-date qualifier) julian year <- Wikidata Q12181565 P570 rev 2512613771 refs P248=Q122197128
+2026-11-30 | web-wikidata-dates-8 | ibrahim-bej died 1571-06-09 (0979-01-05 AH, derived) gregorian day <- Wikidata Q11710904 P570 rev 2574220432 refs P854=https://www.ipsb.nina.gov.pl/a/biografia/joachim-strasz-hodrowaz-ur-pocz-xvi-w-zm-1571-dragoman-osmanski
+2026-11-30 | web-wikidata-dates-8 | ibrahim-bey born 1735 gregorian year <- Wikidata Q2637668 P569 rev 2554168904 refs P248=Q46002746
+2026-11-30 | web-wikidata-dates-8 | ibrahim-efendi-poet died 1655-03-01 (1065-04-22 AH, derived) gregorian day <- Wikidata Q6073533 P570 rev 2490417233 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-8 | ibrahim-efendi-poet born 1591 gregorian year <- Wikidata Q6073533 P569 rev 2490417233 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-8 | ibrahim-i-uthmani born 1615-11-05 (1024-10-13 AH, derived) gregorian day <- Wikidata Q168776 P569 rev 2565405839 refs P248=Q237227
+2026-11-30 | web-wikidata-dates-8 | ibrahim-ibn-al-ashtar born 0642 (0021 AH, refine-date qualifier) julian year <- Wikidata Q11926382 P569 rev 2438940085 refs P854=https://web.archive.org/web/20181013174625/http://mzarat.net/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A8%D9%86-%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1_1250.htm
+2026-11-30 | web-wikidata-dates-8 | ibrahim-ibn-ayyash-al-basri died 0996 julian year <- Wikidata Q111659732 P570 rev 2542229362 refs P854=https://books.google.fr/books?id=UCoEAzqezJgC&pg=PA45&lpg=PA45&dq=al-zubair+ibn+abd+al-wahid+al-Asadabadi&source=bl&ots=fyZhRRKjk5&sig=ACfU3U3Pvj-8iz6VKew11gSooekMVqCJ6w&hl=fr&sa=X&ved=2ahUKEwjKi6m_yaD3AhUJyoUKHZYZB2QQ6AF6BAgiEAM#v=onepage&q=al-zubair%20ibn%20abd%20al-wahid%20al-Asadabadi&f=false
+2026-11-30 | web-wikidata-dates-8 | ibrahim-ibn-hamdan-al-taghlibi died 0921 julian year <- Wikidata Q28713373 P570 rev 2455588242 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-8 | imam-darvish-ali died 1715 gregorian year <- Wikidata Q135451564 P570 rev 2462221332 refs P854=https://islamansiklopedisi.org.tr/dervis-ali-imam
+2026-11-30 | web-wikidata-dates-8 | imam-mehmed-efendi died 1728-09 gregorian month <- Wikidata Q116615927 P570 rev 2462151885 refs P854=https://islamansiklopedisi.org.tr/mehmed-efendi-imam-i-sultani
+2026-11-30 | web-wikidata-dates-8 | ismail-belig died 1729-04-22 (1141-09-23 AH, derived) gregorian day <- Wikidata Q135512282 P570 rev 2462222750 refs P854=https://islamansiklopedisi.org.tr/belig-ismail
+2026-11-30 | web-wikidata-dates-8 | ismail-belig born 1668-06-10 (1078-12-29 AH, derived) gregorian day <- Wikidata Q135512282 P569 rev 2462222750 refs P854=https://islamansiklopedisi.org.tr/belig-ismail
+2026-11-30 | web-wikidata-dates-8 | ismail-i-safavi died 1524-05-23 (0930-07-09 AH, derived) gregorian day <- Wikidata Q214559 P570 rev 2567618018 refs P248=Q5375741, P248=Q3407324, P248=Q2664168
+2026-11-30 | web-wikidata-dates-8 | ismail-i-safavi born 1487-07-17 (0892-07-16 AH, derived) gregorian day <- Wikidata Q214559 P569 rev 2567618018 refs P248=Q5375741, P248=Q3407324, P248=Q2664168, P248=Q1789619
+2026-11-30 | web-wikidata-dates-8 | ismail-ibn-ibrahim-ibn-abd-al-samad died 1404-02-05 (0806-07-23 AH, derived) julian day <- Wikidata Q141270709 P570 rev 2559516120 refs P248=Q125914513
+2026-11-30 | web-wikidata-dates-8 | ismail-zuhdu died 1731 gregorian year <- Wikidata Q135512267 P570 rev 2527287927 refs P854=https://islamansiklopedisi.org.tr/ismail-zuhdu-eski
+2026-11-30 | web-wikidata-dates-8 | ismet-mehmed-efendi died 1747 gregorian year <- Wikidata Q135670215 P570 rev 2527288993 refs P854=https://islamansiklopedisi.org.tr/ismet-mehmed-efendi
+2026-11-30 | web-wikidata-dates-8 | ispirizade-ahmed-efendi died 1730-10-13 (1143-03-30 AH, derived) gregorian day <- Wikidata Q135512279 P570 rev 2462222745 refs P854=https://islamansiklopedisi.org.tr/ispirizade-ahmed-efendi
+2026-11-30 | web-wikidata-dates-8 | ivaz-efendi born 1498 gregorian year <- Wikidata Q135670279 P569 rev 2462224727 refs P854=https://islamansiklopedisi.org.tr/ivaz-efendi
+2026-11-30 | web-wikidata-dates-8 | izz-al-din-aybak born 1205 julian year <- Wikidata Q327441 P569 rev 2561337790 refs P854=https://historica.fandom.com/wiki/Aybak
+2026-11-30 | web-wikidata-dates-8 | izzet-ali-pasha died 1734 gregorian year <- Wikidata Q136099557 P570 rev 2462226332 refs P854=https://islamansiklopedisi.org.tr/izzet-ali-pasa
+2026-11-30 | web-wikidata-dates-8 | izzet-ali-pasha born 1692 gregorian year <- Wikidata Q136099557 P569 rev 2462226332 refs P854=https://islamansiklopedisi.org.tr/izzet-ali-pasa
+2026-11-30 | web-wikidata-dates-8 | izzeti-mehmed-efendi died 1681-10-26 (1092-10-13 AH, derived) gregorian day <- Wikidata Q136099558 P570 rev 2462226328 refs P854=https://islamansiklopedisi.org.tr/izzeti-mehmed-efendi
+2026-11-30 | web-wikidata-dates-8 | izzeti-mehmed-efendi born 1629 gregorian year <- Wikidata Q136099558 P569 rev 2462226328 refs P854=https://islamansiklopedisi.org.tr/izzeti-mehmed-efendi
+2026-11-30 | web-wikidata-dates-8 | jafer-bey-admiral died 1520 gregorian year <- Wikidata Q136108982 P570 rev 2462226636 refs P854=https://islamansiklopedisi.org.tr/cafer-bey
+2026-11-30 | web-wikidata-dates-8 | jalalzade-muhyiddin-amasi died 1581 gregorian year <- Wikidata Q136093815 P570 rev 2462226126 refs P854=https://islamansiklopedisi.org.tr/celalzade-muhyiddin-amasi
+2026-11-30 | web-wikidata-dates-8 | jamal-al-din-al-masri born 1160 julian year <- Wikidata Q22933910 P569 rev 2554050787 refs P248=Q122197128
+2026-11-30 | web-wikidata-dates-8 | jamal-al-din-ushshaqi died 1751 gregorian year <- Wikidata Q136355475 P570 rev 2501483682 refs P248=Q21527102

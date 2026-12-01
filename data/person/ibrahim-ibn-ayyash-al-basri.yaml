@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
+died: { edtf: "0996", calendar: julian, precision: year, note: "From Wikidata Q111659732 (P570, a statement with a reference: P854=https://books.google.fr/books?id=UCoEAzqezJgC&pg=PA45&lpg=PA45&dq=al-zubair+ibn+abd+al-wahid+al-Asadabadi&source=bl&ots=fyZhRRKjk5&sig=ACfU3U3Pvj-8iz6VKew11gSooekMVqCJ6w&hl=fr&sa=X&ved=2ahUKEwjKi6m_yaD3AhUJyoUKHZYZB2QQ6AF6BAgiEAM#v=onepage&q=al-zubair%20ibn%20abd%20al-wahid%20al-Asadabadi&f=false), item revision 2542229362, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q111659732
 provenance:
