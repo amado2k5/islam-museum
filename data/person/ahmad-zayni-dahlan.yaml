@@ -19,9 +19,9 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/colonial-era]
-born: { edtf: "1817", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 1 pp. 129-130: 1232 AH = 1817 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-died: { edtf: "1886", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 1 pp. 129-130: 1304 AH = 1886 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+born: { edtf: "1817", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 1 pp. 129-130: 1232 AH = 1817 CE. The TDV İslâm Ansiklopedisi article 'DAHLÂN, Ahmed b. Zeynî' by İrfan Aycan (https://islamansiklopedisi.org.tr/dahlan-ahmed-b-zeyni, read 1 December 2026) gives 1232 (1816), at Mecca. The Hijri year 1232 runs from November 1816 to November 1817; the value here is kept and the article's reading is recorded beside it.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+died: { edtf: "1886", hijri: "1304", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 1 pp. 129-130: 1304 AH = 1886 CE. The TDV İslâm Ansiklopedisi article 'DAHLÂN, Ahmed b. Zeynî' by İrfan Aycan (https://islamansiklopedisi.org.tr/dahlan-ahmed-b-zeyni, read 1 December 2026) prints 1304/1886 in its heading and says that he died at Medina in 1886, the year he followed the Sharif of Mecca Awn al-Rafiq there.", sources: [source/tdv-dahlan-ahmed-b-zeyni, source/alam-zirikli-dar-al-ilm-2002] }
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-dahlan-ahmed-b-zeyni]
 external_ids:
   wikidata: Q12178897
   viaf: "90057069"
@@ -36,5 +36,6 @@ status:
   completeness: 3
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
-  - { type: born_in, target: place/mecca, confidence: medium, note: "Al-Zirikli, al-A'lam vol. 1 pp. 129-130: born in Mecca.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-  - { type: died_in, target: place/medina, confidence: medium, note: "Al-Zirikli, al-A'lam vol. 1 pp. 129-130: died in Medina.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - { type: born_in, target: place/mecca, confidence: medium, note: "Al-Zirikli, al-A'lam vol. 1 pp. 129-130: born in Mecca.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-dahlan-ahmed-b-zeyni] }
+  - { type: died_in, target: place/medina, confidence: medium, note: "Al-Zirikli, al-A'lam vol. 1 pp. 129-130: died in Medina.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-dahlan-ahmed-b-zeyni] }
+  - { type: lived_in, target: place/mecca, sources: [source/tdv-dahlan-ahmed-b-zeyni] }
