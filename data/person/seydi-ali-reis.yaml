@@ -20,11 +20,11 @@ wings: [people]
 regions: [anatolia-balkans, south-asia]
 periods: [period/gunpowder-empires]
 born: { edtf: "1498", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q2672296 (P569, a statement with a reference), item revision 2526133671.", sources: [source/wikidata] }
-died: { edtf: "1563", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Agrees with Wikidata Q2672296 (P570, a statement without a reference), item revision 2526133671, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1563", hijri: "0970", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Agrees with Wikidata Q2672296 (P570, a statement without a reference), item revision 2526133671, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'SEYDİ ALİ REİS' by Mahmut Ak (https://islamansiklopedisi.org.tr/seydi-ali-reis, read 1 December 2026) gives 2 Jumada I 970 (28 December 1562), the date it prints in the Julian reckoning; the tabular conversion gives 28 December 1562 (Julian), which is 7 January 1563 in the Gregorian calendar, the year and calendar recorded here and the day the Wikidata item gives.", sources: [source/tdv-seydi-ali-reis, source/wikidata] }
 relations:
-  - { type: born_in, target: place/galata, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q501817)" }
+  - { type: born_in, target: place/galata, sources: [source/wikidata, source/tdv-seydi-ali-reis], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q501817)" }
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-seydi-ali-reis]
 external_ids:
   wikidata: Q2672296
   viaf: "57904854"

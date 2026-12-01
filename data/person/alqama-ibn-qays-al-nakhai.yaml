@@ -13,13 +13,14 @@ summary:
 wings: [people]
 themes: [scripture-and-its-sciences]
 regions: [levant-iraq]
-died: { hijri: "0062", edtf: "0681~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة اثنتين وستين ⁦(PDF ص42)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+died: { hijri: "0062", edtf: "0681~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة اثنتين وستين ⁦(PDF ص42)⁩. The TDV İslâm Ansiklopedisi article 'ALKAME b. KAYS' by Ahmet Özel (https://islamansiklopedisi.org.tr/alkame-b-kays, read 1 December 2026) gives 62 (682), at Kufa, and notes that the sources also give 61, 63, 65 or 72. The Hijri year agrees with the value here; 62 runs from September 681 to August 682.", sources: [source/tdv-alkame-b-kays, source/tabaqat-fuqaha-abbas-1981] }
 relations:
-  - { type: lived_in, target: place/kufa, note: "From text: من فقهاء الكوفة من التابعين", sources: [source/tabaqat-fuqaha-abbas-1981], confidence: low }
+  - { type: lived_in, target: place/kufa, note: "From text: من فقهاء الكوفة من التابعين", sources: [source/tabaqat-fuqaha-abbas-1981, source/tdv-alkame-b-kays], confidence: low }
   - { type: student_of, target: person/abdullah-ibn-masud, sources: [source/tabaqat-fuqaha-abbas-1981] }
+  - { type: died_in, target: place/kufa, sources: [source/tdv-alkame-b-kays] }
 external_ids:
   wikidata: Q2840135
-sources: [source/tabaqat-fuqaha-abbas-1981]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/tdv-alkame-b-kays]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص41–43"
