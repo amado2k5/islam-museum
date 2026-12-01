@@ -2,35 +2,42 @@ id: dec-20261201-466
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: 962760b39076
-lane: "assabile"
-class: "content"
+question_hash: 3f0a1dc7f7f7
+lane: "microsd-books"
+class: "source-admission"
 modality: "repo"
 domain: "sources"
 mode: "conservative"
-question: "Lane assabile, Wagdy Ghoneim el-souloukeyat episode 8 (the committed Muslim woman with her husband): the lecturer teaches a wife's duties as he sees them, including the verse on men's guardianship over women, the hadith that if anyone were to be told to bow down to another it would be the wife to her husband, the hadith of the woman who came on behalf of the women and was told that a wife's good companionship with her husband equals the men's deeds, asking his permission before going out or fasting voluntarily, and obedience only in what is lawful. Should the record describe these teachings neutrally as his own, with the verses linked, no endorsement or judgement in the museum's voice, while his recitation of the rest of the guardianship verse and his brief remarks on marital intimacy stay as pointers only, as in episode 6?"
+question: "Should the al-Azhar Islamic Research Academy reprint of Fi Rihab al-Sunna: al-Kutub al-Sihah al-Sitta by Muhammad Muhammad Abu Shuhba (al-Silsila al-Ilmiyya, legal deposit 2017, 152 pp.), a survey of the place of the Sunna, the history of hadith writing and the six hadith collections and their authors, read in full from a fresh Apple Vision OCR of the microSD PDF with the title pages, cataloguing card and key pages checked on the page images, be admitted as a new source record and cited for a new work page and a new author record?"
 options:
-  - "describe these teachings neutrally, attributed to him, verses linked, intimacy and the rest of the guardianship verse as pointers only"
-  - "leave these teachings out and list them as exclusions"
+  - "admit the edition as a new source record at the lower tier and cite it for a new work page and author record"
+  - "do not admit; leave the book unmined"
 evidence:
-  - "el-souloukeyat ep08 00:22:30-00:24:00 (permission to go out, voluntary fasting, admitting no one to his house without his permission)"
-  - "el-souloukeyat ep08 00:25:30-00:27:00 (the women's envoy hadith; machine transcript, garbled)"
-  - "el-souloukeyat ep08 00:27:30-00:28:00 (the guardianship verse recited)"
-  - "el-souloukeyat ep08 00:28:30 (the bowing-down hadith; he says bowing down is due to God alone)"
-  - "el-souloukeyat ep08 00:30:00-00:31:00 (brief remarks on intimacy, held as in episode 6)"
-  - "el-souloukeyat ep08 00:32:30-00:34:00 (no obedience to a creature in disobedience to God)"
-  - "AGENTS.md voice rule: describe, never prescribe, no rulings in the museum's voice; packets 1-7 of this series attribute every ruling to the lecturer"
-  - "Reversible: the paragraphs can be removed or reframed later"
+  - "harvest register azhar-080"
+  - "title page p. 1 (image): Majma' al-Buhuth al-Islamiyya, al-Silsila al-Ilmiyya; 'في رحاب السنة: الكتب الصحاح الستة'; 'الأستاذ الدكتور محمد محمد أبو شهبة، من كبار علماء الأزهر الشريف (ت: 1403هـ - 1983م)'"
+  - "p. 2 (image): supervision by Muhyi al-Din Afifi Ahmad, Secretary General of the Academy"
+  - "card p. 3 (image): 152 pp., 20 cm, deposit 2017/27487, ISBN 978-977-5001-77-1 (check digit valid)"
+  - "no work, source or person record for this title or author on origin/main (searched by Arabic title, 'أبو شهبة', 'Shuhba', 'Shahba')"
+  - "precedents: dec-20261201-447, -452, -456, -462 (same publisher, lower tier)"
 status: decided
-step: safe-default
-decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
-confidence: 0.4
+step: rule
+decision: "every feature is graph + API + search: records stay in the one graph, the class is exported in the static API, pages are search-indexed, and the feature is registered in docs/site/browsers.md, the plan index, the roadmap, docs/agents/lanes.md and docs/status.md — label anything submission-impacting"
+confidence: 0.85
 reversible: true
-rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
-needs_precedent: true
+rationale: "Answered by a standing repository rule (rule-feature-graph-api-search): AGENTS.md (every feature is graph, API and search) + docs/ai-change-gates.md §3."
+rule: "AGENTS.md (every feature is graph, API and search) + docs/ai-change-gates.md §3"
+rule_id: "rule-feature-graph-api-search"
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.904,"top_precedent_id":"dec-20261108-157","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
+derived_from:
+  - rule:rule-feature-graph-api-search
+chain:
+  depth: 0
+  root_id: "rule:rule-feature-graph-api-search"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "af27b5d5f4b70b48"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-feature-graph-api-search"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
