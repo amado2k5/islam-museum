@@ -28,7 +28,8 @@ born:
   precision: year
   status: tradition
   derived: true
-  note: "ولد ببعلبك حال ولاية أبيه عليها؛ توفي وله بضع وسبعون سنة؛ التحويل مشتق {cite:shadharat-dhahab p. 64}."
+  note: "ولد ببعلبك حال ولاية أبيه عليها؛ توفي وله بضع وسبعون سنة؛ التحويل مشتق {cite:shadharat-dhahab p. 64}. The TDV İslâm Ansiklopedisi article 'el-MELİKÜ’l-ÂDİL I' by Ramazan Şeşen (https://islamansiklopedisi.org.tr/el-melikul-adil-i, read 1 December 2026) gives Muharram 540 (July 1145), in Damascus or Baalbek."
+  sources: [source/tdv-el-melikul-adil-i]
 died:
   edtf: "1218-08-20~"
   hijri: "0615-06-07"
@@ -36,11 +37,11 @@ died:
   precision: day
   status: tradition
   derived: true
-  note: "سابع جمادى الآخرة 615هـ بعلاقين وهو في نوبة دمياط وعمره خمس وسبعون سنة وشهور وحُمل فدفن بتربته بدمشق {cite:kamil-ibn-al-athir}؛ وتذكر الشذرات أنه توفي في سابع جمادى الآخرة وله بضع وسبعون سنة {cite:shadharat-dhahab p. 64}؛ التحويل مشتق."
+  note: "سابع جمادى الآخرة 615هـ بعلاقين وهو في نوبة دمياط وعمره خمس وسبعون سنة وشهور وحُمل فدفن بتربته بدمشق {cite:kamil-ibn-al-athir}؛ وتذكر الشذرات أنه توفي في سابع جمادى الآخرة وله بضع وسبعون سنة {cite:shadharat-dhahab p. 64}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'el-MELİKÜ’l-ÂDİL I' by Ramazan Şeşen (https://islamansiklopedisi.org.tr/el-melikul-adil-i, read 1 December 2026) gives the same Hijri day, 7 Jumada al-Akhira 615, as 31 August 1218, at the Alikin camp near Damascus while Damietta was under siege; he was buried the next day in the citadel of Damascus and later in his tomb in the garden of the Adiliyya madrasa. The value here is kept, the place of death linked here is kept, and the article's reading is recorded beside it."
 relations:
   - { type: born_in, target: place/baalbek, note: "From text: ولد ببعلبك حال ولاية أبيه عليها", sources: [source/khitat-maqrizi-1998, source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/shadharat-dhahab, source/encyclopaedia-of-islam-2] }
   - { type: died_in, target: place/dimyat, sources: [source/shadharat-dhahab] }
-  - { type: buried_in, target: place/damascus, sources: [source/shadharat-dhahab] }
+  - { type: buried_in, target: place/damascus, sources: [source/shadharat-dhahab, source/tdv-el-melikul-adil-i] }
 provenance:
   layer: own-research
   source: "تاريخ الخلفاء للسيوطي ⁦(ط المنهاج 1434هـ/2013م)⁩ ص 694–704"
@@ -51,5 +52,5 @@ provenance:
 external_ids:
   wikidata: Q285133
   nomisma: "al-'adil_sayf_al-din_abu_bakr_i_ibn_ayyub"
-sources: [source/khitat-maqrizi-1998, source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/shadharat-dhahab, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata-al-malik-al-adil-ayyub]
+sources: [source/khitat-maqrizi-1998, source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/shadharat-dhahab, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata-al-malik-al-adil-ayyub, source/tdv-el-melikul-adil-i]
 status: { review: published, completeness: 3, generated_by: "Claude Haiku 5.5; the takeover of Egypt, his death and burial, and the Adili diwan are read from al-Maqrizi's Khitat (local scan, pp. 291, 643); the Ibn al-Athir and Suyuti accounts keep their citations. The place of death differs: Ibn al-Athir has Alaqin, the Khitat has Alfin (p. 643); the record keeps the Ibn al-Athir place" }

@@ -1,0 +1,31 @@
+id: dec-20261201-398
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: cf9d7f43980f
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "The author's colophon, as copied by his student in the King Saud University manuscript, says he finished the treatise at the afternoon call to prayer on Saturday with five days left of Rajab 1204 AH, and the copyist finished the fair copy at the end of that Rajab; the editors add that this end of Rajab was Thursday 30 Rajab 1204. No Gregorian date is printed. How should the work's composed date be recorded?"
+options:
+  - "record composed 1204 AH at year precision, Hijri only, no Gregorian computed; the printed day wording in the note and the prose"
+  - "record the day as 1204-07-25 AH"
+  - "leave the date out"
+evidence:
+  - "edition p. 55: 'قال مؤلِّفه: وكان الفراغ منها أذان عصر السبت لخمس إن بقين من رجب سنة (١٢٠٤) من هجرته ... وكان الفراغ من تبييضها سلْخ رجب المذكور' with n. 1: 'أي: في يوم الخميس، الموافق ٣٠ رجب (١٢٠٤هـ)'"
+  - "edition p. 52: the al-Azhar copy's marginal glosses were completed by the copyist at the end of Sha'ban 1210"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.844,"top_precedent_id":"dec-20261108-174","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

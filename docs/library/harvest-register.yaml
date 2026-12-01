@@ -3015,9 +3015,9 @@ books:
     physical: {pages: 120}
     ocr: {state: complete, failed_pages: 120, unzipped_location: ocr/al-azhar-magmaa/نجاة الروح وكنز الفتوح.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-120]}
+    ingestion: {state: ingested, graph_ids: [work/najat-al-ruh-wa-kanz-al-futuh, source/najat-al-ruh-azhar-2025, person/ali-ibn-abd-al-barr-al-wanai]}
+    completion: ingested
     unverified:
     - author
     - edition

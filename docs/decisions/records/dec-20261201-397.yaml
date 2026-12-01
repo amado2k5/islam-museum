@@ -1,0 +1,42 @@
+id: dec-20261201-397
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 0f8fc274f586
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "The sources disagree on the year al-Wana'i died. The 2025 edition says he died in Medina with eight or nine days left of Muharram 1211 AH, and that his student Muhammad Salih al-Rayyis gave 21 Muharram 1211; it notes al-Habshi once says 1210, that al-Kattani, Brockelmann and al-Zirikli say 1212 AH / 1797 CE aged 42, and calls Sarkis's c. 1206 an oversight. Al-A'lam itself prints 1170-1212 AH = 1756-1797 CE. Which death year should the person record carry, and how should the others be shown?"
+options:
+  - "record died 1211 AH at year precision (Hijri only, no Gregorian computed) as the edition's reading from his students, with 1212 AH / 1797 CE (al-Zirikli, al-Kattani, Brockelmann), 1210 (al-Habshi once) and c. 1206 (Sarkis) in the note and the prose"
+  - "record died 1212 AH / 1797 CE as printed by al-A'lam, with 1211 in the note"
+  - "leave the death year blank and give all readings in prose"
+evidence:
+  - "edition p. 43: 'توفي الوَنَائي في المدينة المنوَّرة، لثمان أو تسع بقين من شهر محرَّم سنة (١٢١١هـ)، ودُفِن في البقيع' (notes: Uqud al-La'al p. 112; Nuzhat al-Fikr 2/255; Thabat al-Kuzbari p. 325)"
+  - "edition p. 43: 'وذكر تلميذه محمد صالح الريِّس أنَّه توفي يوم ٢١ محرم سنة (١٢١١هـ)' (Iqd al-Yawaqit p. 335)"
+  - "edition p. 44: al-Habshi in one place 1210; al-Kattani, Brockelmann and al-Zirikli 1212 AH / 1797 CE aged forty-two; 'وسها سركيس' c. 1206"
+  - "al-A'lam vol. 4 p. 298: '(1170 - 1212 ه = 1756 - 1797 م)'"
+status: decided
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
