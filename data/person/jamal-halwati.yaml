@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
+died: { edtf: "1494", calendar: gregorian, precision: year, note: "From Wikidata Q6052983 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/cemal-i-halveti), item revision 2522108883, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/aksaray-q182025, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

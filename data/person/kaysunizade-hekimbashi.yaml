@@ -18,12 +18,13 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1497", calendar: gregorian, precision: year, note: "From Wikidata Q134975376 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/kaysunizade), item revision 2462219744, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1569", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q134975376 (P570, a statement with a reference), item revision 2462219744.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 tags: [tibb-browser, tibb-tibb]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q134975376
 provenance:
