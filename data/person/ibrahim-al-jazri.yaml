@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
+died: { edtf: "1309", hijri: "0709", calendar: julian, precision: year, note: "From Wikidata Q12181565 (P570, a statement with a reference: P248=Q122197128), item revision 2512613771, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q12181565
 provenance:
