@@ -19,13 +19,13 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/colonial-era]
-born: { edtf: "1852", precision: year, status: tradition, derived: true }
-died: { edtf: "1927", precision: year, status: tradition, derived: true }
+born: { edtf: "1852-12", hijri: "1269-02", precision: month, status: tradition, derived: true, calendar: gregorian, note: "Month from the TDV İslâm Ansiklopedisi article 'SEHÂRENPÛRÎ, Halîl Ahmed' by Mehmet Özşenel (https://islamansiklopedisi.org.tr/seharenpuri-halil-ahmed, read 1 December 2026): Safar 1269 (December 1852), at the town of Nanauta in Saharanpur; the year agrees with the earlier date. The Hijri month is the one the article prints; the tabular conversion puts the start of Safar 1269 on 14 November 1852, so the month runs into December.", sources: [source/tdv-seharenpuri-halil-ahmed] }
+died: { edtf: "1927-10-12", hijri: "1346-04-15", precision: day, status: tradition, derived: true, calendar: gregorian, note: "Day from the TDV İslâm Ansiklopedisi article 'SEHÂRENPÛRÎ, Halîl Ahmed' by Mehmet Özşenel (https://islamansiklopedisi.org.tr/seharenpuri-halil-ahmed, read 1 December 2026): 15 Rabi' al-Akhir 1346 (12 October 1927), at Medina, where he had stayed after the pilgrimage, with burial in the Baqi' cemetery; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date.", sources: [source/tdv-seharenpuri-halil-ahmed] }
 relations:
-  - { type: born_in, target: place/nanauta, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/nanauta, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-seharenpuri-halil-ahmed] }
+  - { type: died_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-seharenpuri-halil-ahmed] }
   - { type: buried_in, target: place/al-baqi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-seharenpuri-halil-ahmed]
 external_ids:
   wikidata: Q6399686
   viaf: "27248767"
