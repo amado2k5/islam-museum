@@ -20,9 +20,9 @@ wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
 themes: [spirituality-and-sufism]
-born: { edtf: "0937-04~", hijri: "0325-06-10", calendar: julian, precision: month, status: tradition, derived: true, sources: [source/tabaqat-sufiyya-sulami-khanji-1986], note: "Tuesday 10 Jumada al-Akhira 325 AH per his pupil al-Khashshab; the editor equates it with 16 April 936; the tabular conversion gives late April 937 (derived); Abd al-Ghafir al-Farisi gives 330 AH {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 17}." }
-died: { edtf: "1021-11~", hijri: "0412-08", calendar: julian, precision: month, status: tradition, derived: true, note: "في وفيات شعبان ٤١٢ {cite:muntazam-ibn-al-jawzi j.8 p.348}." }
-sources: [source/shadharat-dhahab, source/muntazam-ibn-al-jawzi, source/tabaqat-sufiyya-sulami-khanji-1986, source/wikidata]
+born: { edtf: "0937-04~", hijri: "0325-06-10", calendar: julian, precision: month, status: tradition, derived: true, note: "Tuesday 10 Jumada al-Akhira 325 AH per his pupil al-Khashshab; the editor equates it with 16 April 936; the tabular conversion gives late April 937 (derived); Abd al-Ghafir al-Farisi gives 330 AH {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 17}. The TDV İslâm Ansiklopedisi article 'SÜLEMÎ, Muhammed b. Hüseyin' by Süleyman Uludağ (https://islamansiklopedisi.org.tr/sulemi-muhammed-b-huseyin, read 1 December 2026) gives 325 (937), at Nishapur; the more precise date here is kept.", sources: [source/tabaqat-sufiyya-sulami-khanji-1986] }
+died: { edtf: "1021-11-12", hijri: "0412-08-03", calendar: julian, precision: day, status: tradition, derived: true, note: "في وفيات شعبان ٤١٢ {cite:muntazam-ibn-al-jawzi j.8 p.348}. Day from the TDV İslâm Ansiklopedisi article 'SÜLEMÎ, Muhammed b. Hüseyin' by Süleyman Uludağ (https://islamansiklopedisi.org.tr/sulemi-muhammed-b-huseyin, read 1 December 2026): 3 Sha'ban 412 (12 November 1021), at Nishapur; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-sulemi-muhammed-b-huseyin] }
+sources: [source/shadharat-dhahab, source/muntazam-ibn-al-jawzi, source/tabaqat-sufiyya-sulami-khanji-1986, source/wikidata, source/tdv-sulemi-muhammed-b-huseyin]
 aliases: [person/abu-abd-al-rahman-al-sulami]
 external_ids:
   wikidata: Q293651
@@ -37,4 +37,5 @@ status:
   review: published
   completeness: 2
 relations:
-  - { type: born_in, target: place/nishapur, note: "From text: born in Nishapur", sources: [source/tabaqat-sufiyya-sulami-khanji-1986] }
+  - { type: born_in, target: place/nishapur, note: "From text: born in Nishapur", sources: [source/tabaqat-sufiyya-sulami-khanji-1986, source/tdv-sulemi-muhammed-b-huseyin] }
+  - { type: died_in, target: place/nishapur, sources: [source/tdv-sulemi-muhammed-b-huseyin] }

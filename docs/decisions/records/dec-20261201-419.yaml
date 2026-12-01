@@ -1,0 +1,33 @@
+id: dec-20261201-419
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 4efad48465f3
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "Should the al-Azhar Islamic Research Academy anthology 'Tashih al-Mafahim' (Correcting Concepts; Silsilat Majma' al-Buhuth al-Islamiyya, year 49, 1439 AH / 2018, legal deposit 2018/1632, 126 pp.), nine articles by al-Azhar scholars reprinted from Majallat al-Azhar on faith, justice, social solidarity, the meaning of contested terms, women's inheritance, the fixed penalties, youth and extremism, and secret marriage, read from a fresh local OCR of the PDF on the microSD, be admitted as a new source record and cited by a new work record describing the anthology?"
+options:
+  - "admit as a source record (status.review draft until a second reader) and cite it"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-045; the PDF text layer is glyph-substituted from p. 3, so a new Apple Vision OCR was made (125 pages); title page and cataloguing card checked on the page images"
+  - "p. 1: 'تصحيح المفاهيم، بقلم مجموعة من العلماء، إشراف أ.د/ محيي الدين عفيفي أحمد'; series year 49, 1439 AH / 2018"
+  - "p. 2 cataloguing: 'مجموعة من علماء الأزهر الشريف'; subjects removal of doubts about the meanings of terms, faith and atheism, social solidarity; 126 pp., 20 cm; deposit 2018/1632; ISBN 978-977-205-268-4"
+  - "contents p. 125: Mahmud Shaltut, Muhammad Abd Allah Daraz, Muhammad Abu Zahra, Abbas Shuman, Muhammad Imara (two articles), Abd al-Halim Hifni, Abd al-Munsif Mahmud Abd al-Fattah, Hamid Ali Zaqzuq"
+  - "precedents: microsd-najat-al-ruh-1, microsd-sunnat-al-rasul-1 (same publisher; source entered as draft)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.874,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

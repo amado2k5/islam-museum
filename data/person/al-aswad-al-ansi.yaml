@@ -7,7 +7,7 @@ names:
   - { kind: laqab, lang: ar, value: "ذو الحمار" }
 gender: male
 born: { edtf: "0580~", calendar: julian, precision: decade, status: tradition, sources: [source/tabari-donner-1993] }
-died: { edtf: "0632-05~", hijri: "0011-03~", calendar: julian, precision: month, status: historical, note: "Killed in San'a by Fayruz al-Daylami and Yemeni notables; the tradition places his death days before the Prophet's.", sources: [source/tabari-donner-1993, source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0632-05~", hijri: "0011-03~", calendar: julian, precision: month, status: historical, note: "Killed in San'a by Fayruz al-Daylami and Yemeni notables; the tradition places his death days before the Prophet's. The TDV İslâm Ansiklopedisi article 'ESVED el-ANSÎ' by Hüseyin Algül (https://islamansiklopedisi.org.tr/esved-el-ansi, read 1 December 2026) records that he was killed on 8 Rabi' al-Awwal 11 (3 June 632), five days before the Prophet's death, and gives another report in which the news reached Medina later; the month here is kept.", sources: [source/tdv-esved-el-ansi, source/tabari-donner-1993, source/ibn-sad-tabaqat-bewley] }
 roles: [politician]
 traditions: []
 summary:
@@ -35,7 +35,7 @@ relations:
   - { type: ruled_over, target: place/yemen, start: { edtf: "0632" }, end: { edtf: "0632" }, sources: [source/tabari-donner-1993] }
 external_ids:
   wikidata: Q1658041
-sources: [source/tabari-donner-1993, source/watt-1956-medina, source/ibn-sad-tabaqat-bewley]
+sources: [source/tabari-donner-1993, source/watt-1956-medina, source/ibn-sad-tabaqat-bewley, source/tdv-esved-el-ansi]
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 
 provenance:

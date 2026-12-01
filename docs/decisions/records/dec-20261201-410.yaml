@@ -1,0 +1,56 @@
+id: dec-20261201-410
+kind: override
+date: 2026-12-01
+expires_at: 2027-12-01
+question_hash: 4029ff661e7a
+lane: microsd-books
+class: source-admission
+modality: repo
+domain: sources
+mode: conservative
+question: Should the al-Azhar Islamic Research Academy first edition of 'al-Kawakib bayn al-Istilah al-Ilmi wal-Isti'mal al-Qur'ani wa-ma fihi min I'jaz' by Muhammad Mahmud Abd al-Majid al-A'raj (1445 AH / 2024 CE, 120 pp.), a conference paper comparing the scientific term 'planets' with the Qur'an's use of the word and arguing for i'jaz in it, be admitted as a new source and described in a new work record and a new person record, with the author's readings of verses reported as his and verses linked, never typed?
+options:
+  - admit as a source record (status.review draft) and describe the work, the author's tafsir readings attributed
+  - hold the book for the founder
+  - do not admit
+evidence:
+  - harvest register azhar-036; fresh Apple Vision OCR (120 pages)
+  - "title p. 1: 'الكواكب بين الاصطلاح العلمي والاستعمال القرآني وما فيه من إعجاز، إعداد دكتور محمد محمود عبد المجيد الأعرج، مدرس التفسير وعلوم القرآن ... بحث مقدم إلى المؤتمر الدولي الحادي عشر'"
+  - "cataloguing p. 2: first edition 1445/2024, 120 pp., deposit 2024/10428, ISBN 978-977-205-627-9"
+  - the same lane's tafsir-of-a-verse books azhar-063 and azhar-064 docked on the nd-quran gate
+  - "re-run under the narrowed nd-quran gate (PR #8694): engine safe-default"
+status: decided
+step: override
+decision: hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass
+correct_outcome: engine-safe-default
+wrong_outcome: docked-by-overbroad-nd-quran-gate
+confidence: 0.4
+reversible: true
+rationale: The founder narrowed the Qur'an gate on 1 December 2026 to operations on Qur'an text and asked for every question it had docked to be re-applied. This question involves no Qur'an text (verses are only linked by sura and ayah), so it no longer docks; the engine's verdict under the narrowed gate is recorded here and supersedes the docket record dec-20261201-394.
+supersedes: dec-20261201-394
+override_reason:
+  category: gate-overbroad
+  detail: "nd-quran matched the word Qur'an/ayah/sura in a question about a book or record, not an operation on Qur'an text; re-decided after PR #8694"
+  overridden_by: founder instruction in chat, 1 Dec 2026 ('narrow the quranic gate, and reapply on any existing/open questions'); applied by the orchestrator (Claude Code)
+signals:
+  matched_rule_id: null
+  old_gate: nd-quran
+induction:
+  candidate_rule_id: null
+  candidate_diff: null
+  replay: null
+  promoted: false
+review_sampled: false
+decided_by:
+  agent: claude-code-orchestrator
+  pipeline: manual-override
+  ruleset: docs/decisions/rules.yaml
+state_chain:
+  current_state: decided
+calibration_log:
+  deterministic_gates_all_pass: true
+  founder_resolution: null
+  founder_override: false
+  calibration_weight: 1
+needs_precedent: true
+precedent_note: "excluded from precedent matching: a safe-default verdict means no rule or precedent covered the question, so it is not authority for other questions"

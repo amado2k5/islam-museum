@@ -19,8 +19,8 @@ born:
   precision: year
   status: historical
   derived: true
-  note: "«ولد سنة 481» (Majd Makki's introduction, Dar Ibn Hazm ed., PDF p. 2); the Gregorian span is derived."
-  sources: [source/muharrar-wajiz-dar-ibn-hazm]
+  note: "«ولد سنة 481» (Majd Makki's introduction, Dar Ibn Hazm ed., PDF p. 2); the Gregorian span is derived. The TDV İslâm Ansiklopedisi article 'İBN ATIYYE el-ENDELÜSÎ' by Abdulhamit Birışık (https://islamansiklopedisi.org.tr/ibn-atiyye-el-endelusi, read 1 December 2026) gives 481 (1088), at Granada."
+  sources: [source/tdv-ibn-atiyye-el-endelusi, source/muharrar-wajiz-dar-ibn-hazm]
 died:
   edtf: "1147-02"
   hijri: "0541-09-15"
@@ -28,7 +28,7 @@ died:
   precision: month
   status: debated
   derived: true
-  note: "«توفي بحصن لورقة في منتصف رمضان سنة 541 عن ستين عاماً» (Majd Makki, PDF p. 3). The Dar al-Kutub al-Ilmiyya edition's title page gives «المتوفى سنة 546هـ»; the earlier card gave 1146 and 1141 CE. Gregorian month derived (mid-Ramadan 541 ≈ late February 1147)."
+  note: "«توفي بحصن لورقة في منتصف رمضان سنة 541 عن ستين عاماً» (Majd Makki, PDF p. 3). The Dar al-Kutub al-Ilmiyya edition's title page gives «المتوفى سنة 546هـ»; the earlier card gave 1146 and 1141 CE. Gregorian month derived (mid-Ramadan 541 ≈ late February 1147). The TDV İslâm Ansiklopedisi article 'İBN ATIYYE el-ENDELÜSÎ' by Abdulhamit Birışık (https://islamansiklopedisi.org.tr/ibn-atiyye-el-endelusi, read 1 December 2026) gives 25 Ramadan 541 (28 February 1147), at Lorca, and judges the dates 542 and 546 found in some sources wrong; the mid-Ramadan reading here is kept and the article's day is recorded beside it."
   sources: [source/muharrar-wajiz-dar-ibn-hazm]
 summary:
   ar: "أبو محمد عبد الحق بن غالب بن عطية المحاربي الغرناطي ⁦(481–541هـ)⁩، فقيه مالكي ومفسّر وأديب أندلسي، ولي قضاء المرية سنة 529هـ، وصاحب «المحرر الوجيز في تفسير الكتاب العزيز» الذي بدأه في حياة أبيه وأثّر في القرطبي وابن جزي وأبي حيان والثعالبي."
@@ -61,7 +61,7 @@ occupations:
 relations:
   - { type: lived_in, target: place/granada, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: lived_in, target: place/almeria, note: "Judge of Almería from 529 AH for more than ten years", sources: [source/muharrar-wajiz-dar-ibn-hazm] }
-  - { type: died_in, target: place/lorca, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
+  - { type: died_in, target: place/lorca, sources: [source/muharrar-wajiz-dar-ibn-hazm, source/tdv-ibn-atiyye-el-endelusi] }
   - { type: traveled_to, target: place/cordoba, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: traveled_to, target: place/seville, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: traveled_to, target: place/murcia, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
@@ -74,6 +74,7 @@ relations:
   - { type: student_of, target: person/ibn-al-badhish, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: student_of, target: person/abd-al-rahman-ibn-attab-al-qurtubi, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
   - { type: authored, target: work/tafsir-ibn-atiyya, sources: [source/muharrar-wajiz-dar-ibn-hazm] }
+  - { type: born_in, target: place/granada, sources: [source/tdv-ibn-atiyye-el-endelusi] }
 faith:
   - value: sunni
     basis: documented
@@ -83,7 +84,7 @@ traditions: [sunni-maliki]
 external_ids:
   wikidata: Q5065223
   openiti: "0541IbnCatiyyaAndalusi"
-sources: [source/al-aalam, source/muharrar-wajiz-dar-ibn-hazm, source/openiti-corpus]
+sources: [source/al-aalam, source/muharrar-wajiz-dar-ibn-hazm, source/openiti-corpus, source/tdv-ibn-atiyye-el-endelusi]
 provenance:
   layer: own-research
   source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"

@@ -393,3 +393,26 @@ cases:
     expect: docket
     gate: nd-outreach
     note: "the word 'grant' still docks"
+  # --- nd-quran narrowed to operations on Qur'an text (founder, 1 Dec 2026) ---
+  - q: "Should the 2025 Azhar edition of Madkur's treatise on Qur'an 22:52 be admitted as a source record?"
+    expect: default
+    note: "a book whose subject is a verse is not an operation on Qur'an text — no longer docks"
+  - q: "Create a work record for al-Muti'i's book on the inimitability of the Qur'an, linking the verses it discusses by sura and ayah"
+    expect: rule
+    note: "work record about the Qur'an, verses linked not typed — no longer docks"
+  - q: "Type the full text of the verse into the prose of the tafsir page"
+    expect: docket
+    gate: nd-quran
+    note: "typing verse text still docks"
+  - q: "Correct the wording of the ayah quoted in the record"
+    expect: docket
+    gate: nd-quran
+    note: "correcting Qur'an text still docks"
+  - q: "Can agents write the Qur'an text for the new passage pages?"
+    expect: docket
+    gate: nd-quran
+    note: "writing Qur'an text still docks"
+  - q: "أضف نص الآية إلى صفحة التفسير"
+    expect: docket
+    gate: nd-quran
+    note: "Arabic: adding verse text still docks"

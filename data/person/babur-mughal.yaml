@@ -28,8 +28,8 @@ born:
   precision: day
   status: tradition
   derived: true
-  sources: [source/encyclopaedia-of-islam-2]
-  note: "EI2: born 6 Muharram 888/14 February 1483."
+  note: "EI2: born 6 Muharram 888/14 February 1483. The TDV İslâm Ansiklopedisi article 'BÂBÜR' by Enver Konukçu (https://islamansiklopedisi.org.tr/babur, read 1 December 2026) gives the same date, 6 Muharram 888 (14 February 1483), in Fergana; the tabular conversion confirms the Julian date."
+  sources: [source/tdv-babur, source/encyclopaedia-of-islam-2]
 died:
   edtf: "1530-12-26"
   hijri: "0937-05-06"
@@ -37,13 +37,13 @@ died:
   precision: day
   status: tradition
   derived: true
-  sources: [source/encyclopaedia-of-islam-2]
-  note: "EI2: died 6 Jumada I 937/26 December 1530 at Agra; body later moved to its present grave."
+  note: "EI2: died 6 Jumada I 937/26 December 1530 at Agra; body later moved to its present grave. The TDV İslâm Ansiklopedisi article 'BÂBÜR' by Enver Konukçu (https://islamansiklopedisi.org.tr/babur, read 1 December 2026) gives the same date, 6 Jumada al-Ula 937 (26 December 1530), at Agra; the tabular conversion confirms the Julian date."
+  sources: [source/tdv-babur, source/encyclopaedia-of-islam-2]
 relations:
   - { type: born_in, target: place/andijan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/agra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: buried_in, target: place/gardens-of-babur, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/tarikh-islam-hasan-ibrahim, source/akbarnama, source/encyclopaedia-of-islam-2, source/wikidata, source/oxford-dictionary-of-islam]
+  - { type: died_in, target: place/agra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-babur] }
+  - { type: buried_in, target: place/gardens-of-babur, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-babur] }
+sources: [source/tarikh-islam-hasan-ibrahim, source/akbarnama, source/encyclopaedia-of-islam-2, source/wikidata, source/oxford-dictionary-of-islam, source/tdv-babur]
 external_ids:
   wikidata: Q797848
   viaf: "97090468"

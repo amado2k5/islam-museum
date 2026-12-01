@@ -14,8 +14,8 @@ names:
 roles: [jurist, scholar, writer]
 gender: male
 traditions: [sunni]
-born: { hijri: "0511-07-08", edtf: "1117", calendar: julian, precision: day, status: tradition, derived: true, note: "After the afternoon prayer on Monday 8 Rajab 511 AH, as al-Laknawi reports in Mudhayyalat al-Diraya; the editor rejects al-Zirikli's 530 AH (hidaya-bakdash-v1 p. 16). Gregorian year derived.", sources: [source/hidaya-bakdash-v1] }
-died: { hijri: "0593-12-14", edtf: "1197", calendar: julian, precision: day, status: tradition, derived: true, note: "Night of Tuesday 14 Dhu al-Hijja 593 AH (hidaya-bakdash-v1 p. 16). Gregorian year derived.", sources: [source/hidaya-bakdash-v1] }
+born: { hijri: "0511-07-08", edtf: "1117", calendar: julian, precision: day, status: tradition, derived: true, note: "After the afternoon prayer on Monday 8 Rajab 511 AH, as al-Laknawi reports in Mudhayyalat al-Diraya; the editor rejects al-Zirikli's 530 AH (hidaya-bakdash-v1 p. 16). Gregorian year derived. The TDV İslâm Ansiklopedisi article 'MERGĪNÂNÎ, Burhâneddin' by Ferhat Koca (https://islamansiklopedisi.org.tr/merginani-burhaneddin, read 1 December 2026) gives his birth at the village of Rishtan near Marghinan in the Fergana region, and only as a report transmitted by al-Laknawi the date 8 Rajab 511 (5 November 1117); it judges al-Zirikli's 530 (1136) wrong.", sources: [source/hidaya-bakdash-v1] }
+died: { edtf: "1197-10-28", hijri: "0593-12-14", calendar: julian, precision: day, status: tradition, derived: true, note: "Night of Tuesday 14 Dhu al-Hijja 593 AH (hidaya-bakdash-v1 p. 16). Gregorian year derived. The TDV İslâm Ansiklopedisi article 'MERGĪNÂNÎ, Burhâneddin' by Ferhat Koca (https://islamansiklopedisi.org.tr/merginani-burhaneddin, read 1 December 2026) gives the same Hijri day, 14 Dhu al-Hijja 593 (28 October 1197), with burial at Samarkand; the Gregorian day is the article's, which the tabular conversion confirms as Julian.", sources: [source/tdv-merginani-burhaneddin, source/hidaya-bakdash-v1] }
 summary:
   ar: "برهان الدين أبو الحسن علي بن أبي بكر المرغيناني ⁦(511-593هـ)⁩، فقيه حنفي من مرغينان في فرغانة بما وراء النهر، صاحب «بداية المبتدي» وشرحيه «كفاية المنتهي» و«الهداية»، و«التجنيس والمزيد» وغيرها. تفقّه على أبيه وعلى الصدر الشهيد ابن مازة ونجم الدين عمر النسفي وغيرهم، وحج سنة 544هـ، وتوفي سنة 593هـ ودُفن في سمرقند قرب تربة المحمّدين. {cite:hidaya-bakdash-v1 p.16} {cite:hidaya-bakdash-v1 p.17} {cite:hidaya-bakdash-v1 p.22} {cite:hidaya-bakdash-v1 p.23} {cite:hidaya-bakdash-v1 p.24}"
   en: "Burhan al-Din Abu al-Hasan Ali ibn Abi Bakr al-Marghinani (511-593 AH), a Hanafi jurist from Marghinan in Farghana, Transoxiana, author of Bidayat al-Mubtadi and its two commentaries Kifayat al-Muntahi and al-Hidaya, of al-Tajnis wa-l-Mazid and other works. He studied with his father, with al-Sadr al-Shahid Ibn Maza, Najm al-Din Umar al-Nasafi and others, made the pilgrimage in 544 AH, and died in 593 AH; he was buried in Samarqand near the Turbat al-Muhammadin."
@@ -41,11 +41,11 @@ occupations:
     sources: [source/hidaya-bakdash-v1, source/shadharat-dhahab, source/biblissima, source/viaf-cluster-6339279]
 relations:
   - { type: born_in, target: place/margilan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: born_in, target: place/rishton, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/rishton, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-merginani-burhaneddin] }
   - { type: born_in, target: place/dushanbe, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/bukhara, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: born_in, target: place/farghana, role: "مرغينان من بلاد فرغانة ⁦(ص16)⁩", sources: [source/hidaya-bakdash-v1] }
-  - { type: buried_in, target: place/samarqand, sources: [source/hidaya-bakdash-v1] }
+  - { type: buried_in, target: place/samarqand, sources: [source/hidaya-bakdash-v1, source/tdv-merginani-burhaneddin] }
   - { type: student_of, target: person/umar-ibn-abd-al-aziz-sadr-al-shahid, sources: [source/hidaya-bakdash-v1] }
   - { type: student_of, target: person/umar-al-nasafi, sources: [source/hidaya-bakdash-v1] }
   - { type: student_of, target: person/qadi-khan, role: "per Ibn al-Shihna, Nihayat al-Nihaya, as cited by the editor (p. 23)", sources: [source/hidaya-bakdash-v1] }
@@ -54,7 +54,7 @@ relations:
   - { type: authored, target: work/kifayat-al-muntahi, sources: [source/hidaya-bakdash-v1] }
   - { type: authored, target: work/al-tajnis-wal-mazid, sources: [source/hidaya-bakdash-v1] }
   - { type: member_of, target: group/hanafi-madhhab, sources: [source/hidaya-bakdash-v1] }
-sources: [source/hidaya-bakdash-v1, source/shadharat-dhahab, source/biblissima, source/viaf-cluster-6339279, source/openiti-corpus]
+sources: [source/hidaya-bakdash-v1, source/shadharat-dhahab, source/biblissima, source/viaf-cluster-6339279, source/openiti-corpus, source/tdv-merginani-burhaneddin]
 external_ids:
   wikidata: Q4998760
   viaf: "6339279"

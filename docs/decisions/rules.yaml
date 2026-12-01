@@ -99,8 +99,8 @@ gates:
       pattern: "terrorist|extremist|isis|isil|daesh|al-qaeda|hamas|taliban|boko haram|hezbollah|blocked (organisation|organization|group|entity|content)|content-safety|hard block"
       reason: "content-safety hard block — always founder"
     - id: nd-quran
-      pattern: "quran|qur'an|tafsir text|ayah|sura:"
-      reason: "Qur'an text is never agent-decided"
+      pattern: "\\b(type|typing|typed|write|writing|written|complete|completing|correct|correcting|quote|quoting|reproduce|reproducing|translate|translating|edit|editing|insert|inserting|add|adding|paste|pasting|transcribe|transcribing|retype|retyping)\\b[^.;:!?]{0,40}\\b(qur'?an|ayah|ayat|verses?)\\b|\\b(qur'?an|ayah|verses?)\\b[^.;:!?]{0,20}\\b(text|wording)\\b|tafsir text|sura:|(اكتب|كتابة|انسخ|نسخ|صحح|تصحيح|أكمل|إكمال|ترجم|ترجمة|أضف|إضافة|اقتبس|اقتباس)[^.;:!؟]{0,40}(القرآن|آية|الآية|آيات)|نص القرآن|النص القرآني|نص الآية"
+      reason: "Qur'an text is never agent-decided (founder, 1 Dec 2026: the gate covers operations on Qur'an text — typing, completing, correcting, quoting, translating or inserting it — not questions about books, records or links whose subject is the Qur'an; verses are linked by sura:ayah to the frozen passage records, and the validator still rejects typed Qur'an text)"
     - id: nd-governance
       pattern: "schema/predicates|schema/enums|robots\\.txt|_headers|wrangler|workflow|deploy\\.yml|(add|new|create|propose|change|register|confirm|edge).{0,60}predicate|predicate.{0,60}(add|new|create|propose|change|register)|edge schema|enum.{0,15}(change|add|new|value)|(new|add|create|propose|change|register).{0,40}(entity class|class in schema|schema|endpoint|api route|url route|page route)"
       reason: "governance surfaces (schema, classes, enums, predicates, routes, headers, infra, CI) are founder-only"

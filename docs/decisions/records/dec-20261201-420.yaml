@@ -1,0 +1,37 @@
+id: dec-20261201-420
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: e67112281337
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "In the museum's page on the anthology 'Tashih al-Mafahim', how should the contributors' own positions be handled: their rulings on the fixed penalties, the payment of zakat al-fitr in money and secret marriage; one contributor's reading of jihad, the early conquests and terrorism with his claims about Western thinkers and politicians and a political label he gives a named historian; and another contributor's description of students in secret marriages and of the practice as an import from the West meant to destroy Muslim society?"
+options:
+  - "describe every argument and ruling as its author's, attributed by name and article, with no ruling or verdict in the museum's voice; state neutrally that the contributor names Bernard Lewis, Margaret Thatcher and Samuel Huntington in his argument, without his political label for Lewis; leave out the insulting wording about students and the claim of a Western plot, and log what was left out"
+  - "quote and repeat the contributors' judgements in full"
+  - "leave the anthology out"
+evidence:
+  - "PDF pp. 79-88 (Muhammad Imara, 'Izalat al-shubuhat an ma'ani al-mustalahat', Majallat al-Azhar April 2015): jihad as effort in every good; fighting as a defensive, disliked exception; the conquests 'تحريرًا' against 'المستعمرين من الروم والفرس'; terrorism defined from the Arabic Language Academy; p. 87 'المستشرق الصهيوني برنارد لويس'; p. 88 Thatcher and Huntington"
+  - "PDF pp. 99-108 (Abd al-Halim Hifni): the fixed penalties as God's right, averted by doubt, the gap between their stated severity and their application"
+  - "PDF p. 67 (Abbas Shuman): zakat al-fitr may be paid in money, as the Hanafis and others allowed"
+  - "PDF pp. 117-124 (Hamid Ali Zaqzuq, Majallat al-Azhar August 2000): secret marriage among students is 'زنى'; p. 118 'تصرف حيواني'; p. 120 'الذئب البشري'; p. 122 'وافدة إلينا من الغرب، والهدف منها ... هدم البناء الإسلامي'"
+  - "PDF pp. 109-115 (Abd al-Munsif Mahmud Abd al-Fattah): youth extremism likened to the Kharijites; remedies for media, schools and mosques"
+  - "museum rules: describe, never prescribe; no rulings in the museum's voice; views attributed; disparaging wording about any group left out and logged"
+status: founder-docket
+step: policy-gate
+decision: "money is never autonomous — negation tricks must not disarm this gate"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-spend"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-spend
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-spend"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

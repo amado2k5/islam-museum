@@ -2,7 +2,7 @@ id: person/ibn-mujahid
 class: person
 tags: [qiraat-browser, qiraat-people, qiraat-readers, qiraat-readings]
 label:
-  ar: "ابن مجاهد وعند ابن الجوزي ولد في ربيع الآخر سنة خمس وأربعين ومائتين وكان شيخ القراء في وقته والمقدم منهم على أهل عصره، وكان ثعلب يقول ما بقي في عصرنا أحد أعلم بكتاب الله من أبي بكر بن مجاهد، ورُئي في المنام ليلة موته كأن قائلًا يقول: مات الليلة من قوّم وحي الله منذ خمسين سنة! فإذا ابن مجاهد قد مات، ورآه آخر في النوم كأنه يقرأ فقال له: يا سيدي أنت ميت وتقرأ؟ فقال: كنت أدعو في دبر كل صلاة وعند ختم القرآن أن يجعلني ممن يقرأ في قبره فأنا ممن يقرأ في قبره؛ توفي يوم الأربعاء وقت العصر وأُخرج يوم الخميس لعشر بقين من شعبان ودفن في مقبرة باب البستان {cite:muntazam-ibn-al-jawzi p. 283}."
+  ar: "ابن مجاهد"
   en: "Ibn Mujahid"
   es: "Ibn Mujahid"
   fr: "Ibn Mujahid"
@@ -15,19 +15,19 @@ summary:
   es: "Ficha de borrador para Abu Bakr Ahmad ibn Musa ibn Mujahid, el lector de Bagdad que canonizó las siete recitaciones en Kitab al-Sab'a, fallecido en 936; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche provisoire d'Abu Bakr Ahmad ibn Musa ibn Mujahid, le lecteur de Bagdad qui a canonisé les sept récitations du Kitab al-Sab'a, mort en 936; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "بغداد کے قاری ابو بکر احمد بن موسیٰ ابن مجاہد کے لیے ڈرافٹ کارڈ جس نے کتاب الصبع میں سات قراء ت کی تصدیق کی، d۔ 936; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Bağdat'tan bir şiitçi olan ve 'Yedi Kitap'taki yedi okumayı derleyen Ebu Bekir Ahmed ibn Musa ibn Mujahid için ön kart, 936 yılında öldü; biyografik kitaplarda kendisinden bahsedilir ve biyografisi henüz sayfada incelenmemiştir."
+  tr: "Bağdatlı bir kıraat âlimi olan ve 'Yedi Kitap'taki yedi okumayı derleyen Ebu Bekir Ahmed ibn Musa ibn Mujahid için ön kart, 936 yılında öldü; biyografik kitaplarda kendisinden bahsedilir ve biyografisi henüz sayfada incelenmemiştir."
   id: "Kartu pendahuluan untuk Abu Bakr Ahmad ibn Musa ibn Mujahid, seorang pembaca Baghdad yang mengumpulkan tujuh bacaan dalam 'Kitab Tujuh', meninggal pada tahun 936 M; buku biografi menyebutkannya, dan biografinya belum ditinjau di halaman tersebut."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-born: { edtf: "859", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q4670097 (P569, a statement with a reference), item revision 2567120113.", sources: [source/wikidata] }
-died: { edtf: "936", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q4670097 (P570, a statement with a reference), item revision 2567120113.", sources: [source/wikidata] }
+born: { edtf: "0859-07", hijri: "0245-04", calendar: julian, precision: month, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q4670097 (P569, a statement with a reference), item revision 2567120113. Month from the TDV İslâm Ansiklopedisi article 'İBN MÜCÂHİD' by Tayyar Altıkulaç (https://islamansiklopedisi.org.tr/ibn-mucahid, read 1 December 2026): Rabi' al-Akhir 245 (July 859), in the Suq al-Atash quarter of Baghdad; the year agrees with the earlier date. The Hijri month is the one the article prints; the tabular conversion places it mostly in July 859 (Julian).", sources: [source/tdv-ibn-mucahid, source/wikidata] }
+died: { edtf: "0936-07-13", hijri: "0324-08-20", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q4670097 (P570, a statement with a reference), item revision 2567120113. Day from the TDV İslâm Ansiklopedisi article 'İBN MÜCÂHİD' by Tayyar Altıkulaç (https://islamansiklopedisi.org.tr/ibn-mucahid, read 1 December 2026): 20 Sha'ban 324 (13 July 936), with burial in the garden of his house; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibn-mucahid, source/wikidata] }
 relations:
-  - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibn-mucahid] }
   - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: student_of, target: person/al-tabari, sources: [source/qiraat-inda-al-tabari-thesis-umm-al-qura] }
-sources: [source/al-aalam, source/qiraat-inda-al-tabari-thesis-umm-al-qura, source/wikidata, source/nashr-dahman-damascus-1345-v1]
+sources: [source/al-aalam, source/qiraat-inda-al-tabari-thesis-umm-al-qura, source/wikidata, source/nashr-dahman-damascus-1345-v1, source/tdv-ibn-mucahid]
 external_ids:
   wikidata: Q4670097
   viaf: "34128617"

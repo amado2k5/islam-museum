@@ -45,7 +45,7 @@ born:
   precision: year
   status: historical
   derived: false
-  note: "Born at Mbacké in Baol in 1853; the English article dates it 'on the outskirts of 1270 A.H. (around 1853 A.D.)' — the Hijri year is the English article's own, not a conversion — and the French, Arabic and Urdu articles and Wikidata (year precision) all give 1853. CONFLICT: a birth year of 1850 is also attested in the scholarship — in the title of Fernand Dumont's thesis 'Essai sur la pensée religieuse d'Amadou Bamba (1850-1927)', listed in the French article's bibliography, in the Encyclopedia of World Biography's entry ('Amadou Bamba (1850-1927)') and in the English Wikipedia article on the Mouride order itself; the record follows 1853, the year of all four biographical articles consulted and of Wikidata, and records the 1850 variant here. Birthplace as recorded: Mbacké (Mbacké-Baol), kingdom of Baol, Senegal."
+  note: "Born at Mbacké in Baol in 1853; the English article dates it 'on the outskirts of 1270 A.H. (around 1853 A.D.)' — the Hijri year is the English article's own, not a conversion — and the French, Arabic and Urdu articles and Wikidata (year precision) all give 1853. CONFLICT: a birth year of 1850 is also attested in the scholarship — in the title of Fernand Dumont's thesis 'Essai sur la pensée religieuse d'Amadou Bamba (1850-1927)', listed in the French article's bibliography, in the Encyclopedia of World Biography's entry ('Amadou Bamba (1850-1927)') and in the English Wikipedia article on the Mouride order itself; the record follows 1853, the year of all four biographical articles consulted and of Wikidata, and records the 1850 variant here. Birthplace as recorded: Mbacké (Mbacké-Baol), kingdom of Baol, Senegal. The TDV İslâm Ansiklopedisi article 'AHMEDÜ BAMBA' by Rıza Kurtuluş (https://islamansiklopedisi.org.tr/ahmedu-bamba, read 1 December 2026) gives 1850 in its heading, at the village of M'Backé in Baol founded by his great-grandfather; the value here is kept and the article's reading is recorded beside it."
   sources: [source/wikipedia-amadou-bamba-en, source/wikipedia-amadou-bamba-fr, source/wikipedia-amadou-bamba-ar, source/wikidata-amadou-bamba]
 
 died:
@@ -55,8 +55,8 @@ died:
   precision: day
   status: historical
   derived: true
-  note: "Died at his home in Diourbel on 19 July 1927 (the French article: 'le mardi 19 juillet 1927'; Wikidata gives the same day), and was buried the next day at Touba in his house, now attached to the Great Mosque of Touba; his tomb is a pilgrimage site. The English and Arabic articles give the year 1927. The Hijri year is derived by tabular conversion (19 July 1927 falls in Muharram 1346 AH). Place of death as recorded: Diourbel, Senegal; buried at Touba."
-  sources: [source/wikipedia-amadou-bamba-fr, source/wikidata-amadou-bamba, source/wikipedia-amadou-bamba-en]
+  note: "Died at his home in Diourbel on 19 July 1927 (the French article: 'le mardi 19 juillet 1927'; Wikidata gives the same day), and was buried the next day at Touba in his house, now attached to the Great Mosque of Touba; his tomb is a pilgrimage site. The English and Arabic articles give the year 1927. The Hijri year is derived by tabular conversion (19 July 1927 falls in Muharram 1346 AH). Place of death as recorded: Diourbel, Senegal; buried at Touba. The TDV İslâm Ansiklopedisi article 'AHMEDÜ BAMBA' by Rıza Kurtuluş (https://islamansiklopedisi.org.tr/ahmedu-bamba, read 1 December 2026) gives the same day, 19 July 1927, with burial at Touba."
+  sources: [source/tdv-ahmedu-bamba, source/wikipedia-amadou-bamba-fr, source/wikidata-amadou-bamba, source/wikipedia-amadou-bamba-en]
 
 occupations:
   - job: job/sufi-shaykh
@@ -71,12 +71,13 @@ occupations:
     sources: [source/wikipedia-amadou-bamba-en, source/wikipedia-amadou-bamba-fr, source/wikipedia-amadou-bamba-ar, source/wikidata-amadou-bamba, source/wikipedia-amadou-bamba-ur, source/wikidata]
 relations:
   - { type: lived_in, target: place/bilad-al-sudan, note: "Place association from the person's nisba/name ⁦(سنغالي)⁩; denotes association, not proven residence.", sources: [source/wikipedia-amadou-bamba-en, source/wikipedia-amadou-bamba-fr, source/wikipedia-amadou-bamba-ar, source/wikidata-amadou-bamba, source/wikipedia-amadou-bamba-ur], confidence: low }
+  - { type: buried_in, target: place/touba, sources: [source/tdv-ahmedu-bamba] }
 
 external_ids:
   wikidata: Q452264
   viaf: "46802353"
 
-sources: [source/wikipedia-amadou-bamba-en, source/wikipedia-amadou-bamba-fr, source/wikipedia-amadou-bamba-ar, source/wikidata-amadou-bamba, source/wikipedia-amadou-bamba-ur, source/wikidata]
+sources: [source/wikipedia-amadou-bamba-en, source/wikipedia-amadou-bamba-fr, source/wikipedia-amadou-bamba-ar, source/wikidata-amadou-bamba, source/wikipedia-amadou-bamba-ur, source/wikidata, source/tdv-ahmedu-bamba]
 
 provenance:
   layer: own-research

@@ -1849,9 +1849,9 @@ books:
     physical: {pages: 125}
     ocr: {state: complete, failed_pages: 125, unzipped_location: ocr/al-azhar-magmaa/تصحيح المفاهيم أميرية مرتب.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-125]}
+    ingestion: {state: ingested, graph_ids: [work/tashih-al-mafahim, source/tashih-al-mafahim-azhar-2018]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2245,9 +2245,9 @@ books:
     physical: {pages: 95}
     ocr: {state: complete, failed_pages: 95, unzipped_location: ocr/al-azhar-magmaa/رسالة في تفسير قوله تعالى وما أرسلنا من قبلك من رسول ولا نبي.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-95]}
+    ingestion: {state: ingested, graph_ids: [work/tafsir-wa-ma-arsalna-madkur, source/tafsir-wa-ma-arsalna-azhar-2025, person/muhammad-muhammad-madkur]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -22110,7 +22110,7 @@ audio_series:
     episodes_audio: 51
     episodes_transcribed: 51
     transcript: { pass: pass5-qwen, model: "oddadmix/qwen3-asr-1.7b-arabic-dialectal-v2", state: complete, run_dates: "2026-11-09..2026-11-09" }
-    mining: { state: partial, episodes_mined: 42, ranges: "1-42", held: null, basis: "pass5-qwen transcripts; packets assabile-wagdy-ghoneim-futuhat-N (lane assabile, 30 Nov 2026)" }
+    mining: { state: partial, episodes_mined: 43, ranges: "1-43", held: null, basis: "pass5-qwen transcripts; packets assabile-wagdy-ghoneim-futuhat-N (lane assabile, 30 Nov 2026)" }
     ingestion: { state: partial, prs: [], ledger: "docs/delegation/assabile-egypt-progress.md", work_id: work/el-futuhat-el-islameya }
     checksums_file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/SHA256SUMS"
     episodes:
@@ -22156,7 +22156,7 @@ audio_series:
       - { n: 40, title: null, page_url: "https://www.assabile.com/wagdy-ghoneim/lessons/el-futuhat-el-islameya/episode-40", file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/ep40.mp3", format: mp3, duration: "37:18", bytes: 2241648, sha256: "250c243ce68e46bbcf4ccf7e4206d9bb5a4f254264e649d5a1bbdf39d9a81c22", on_drive: true, from: "https://media.assabile.com/assabile/lessons_8234632432/mp3/wagdi-ghoneim/363-8361-a7fd2aa07603.mp3", downloaded: "2026-11-01", transcript: "pass5-qwen", mining: landed }
       - { n: 41, title: null, page_url: "https://www.assabile.com/wagdy-ghoneim/lessons/el-futuhat-el-islameya/episode-41", file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/ep41.mp3", format: mp3, duration: "42:15", bytes: 2538864, sha256: "3d52dde54e58b8981c65f2f1a7bdb626af82db03f3030e74ac16b7bfce6622fc", on_drive: true, from: "https://media.assabile.com/assabile/lessons_8234632432/mp3/wagdi-ghoneim/363-8362-2e054c8ab0ab.mp3", downloaded: "2026-11-01", transcript: "pass5-qwen", mining: landed }
       - { n: 42, title: null, page_url: "https://www.assabile.com/wagdy-ghoneim/lessons/el-futuhat-el-islameya/episode-42", file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/ep42.mp3", format: mp3, duration: "28:56", bytes: 1740528, sha256: "f7a08c89de7e2f4687efdff11af1ef350ba4f3a115355f30084973bdc849c9be", on_drive: true, from: "https://media.assabile.com/assabile/lessons_8234632432/mp3/wagdi-ghoneim/363-8363-526b4a9a7b97.mp3", downloaded: "2026-11-01", transcript: "pass5-qwen", mining: landed }
-      - { n: 43, title: null, page_url: "https://www.assabile.com/wagdy-ghoneim/lessons/el-futuhat-el-islameya/episode-43", file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/ep43.mp3", format: mp3, duration: "16:30", bytes: 994032, sha256: "9a3f6ddf3c9fbcf371edfbc954c61d3615d75a36a3f52c8d02bed223fb9f0956", on_drive: true, from: "https://media.assabile.com/assabile/lessons_8234632432/mp3/wagdi-ghoneim/363-8364-0943b6cebd7a.mp3", downloaded: "2026-11-01", transcript: "pass5-qwen", mining: null }
+      - { n: 43, title: null, page_url: "https://www.assabile.com/wagdy-ghoneim/lessons/el-futuhat-el-islameya/episode-43", file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/ep43.mp3", format: mp3, duration: "16:30", bytes: 994032, sha256: "9a3f6ddf3c9fbcf371edfbc954c61d3615d75a36a3f52c8d02bed223fb9f0956", on_drive: true, from: "https://media.assabile.com/assabile/lessons_8234632432/mp3/wagdi-ghoneim/363-8364-0943b6cebd7a.mp3", downloaded: "2026-11-01", transcript: "pass5-qwen", mining: landed }
       - { n: 44, title: null, page_url: "https://www.assabile.com/wagdy-ghoneim/lessons/el-futuhat-el-islameya/episode-44", file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/ep44.mp3", format: mp3, duration: "56:44", bytes: 3408048, sha256: "c4d397ded3f37c0870f6ab2b416f34d6db63d58a95b4c9c6dc5272f6fd2299cb", on_drive: true, from: "https://media.assabile.com/assabile/lessons_8234632432/mp3/wagdi-ghoneim/363-8365-1cc911c17717.mp3", downloaded: "2026-11-01", transcript: "pass5-qwen", mining: null }
       - { n: 45, title: null, page_url: "https://www.assabile.com/wagdy-ghoneim/lessons/el-futuhat-el-islameya/episode-45", file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/ep45.mp3", format: mp3, duration: "48:45", bytes: 2929392, sha256: "7f4c9c7a34b20fae3bc1df4b776f23396b9795b882966bc1efe7fad9eb2d8945", on_drive: true, from: "https://media.assabile.com/assabile/lessons_8234632432/mp3/wagdi-ghoneim/363-8366-9e67e344939e.mp3", downloaded: "2026-11-01", transcript: "pass5-qwen", mining: null }
       - { n: 46, title: null, page_url: "https://www.assabile.com/wagdy-ghoneim/lessons/el-futuhat-el-islameya/episode-46", file: "raw/assabile/wagdy-ghoneim/el-futuhat-el-islameya/ep46.mp3", format: mp3, duration: "41:25", bytes: 2488752, sha256: "a18bc60e6c56cb03a59ca0413968501ef6877509de84b1c1b1e57c81b2e18e82", on_drive: true, from: "https://media.assabile.com/assabile/lessons_8234632432/mp3/wagdi-ghoneim/363-8367-7f16a724e5a5.mp3", downloaded: "2026-11-01", transcript: "pass5-qwen", mining: null }

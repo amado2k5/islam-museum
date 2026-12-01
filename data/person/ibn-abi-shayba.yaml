@@ -20,12 +20,12 @@ wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
 themes: [scripture-and-its-sciences]
-born: { edtf: "776", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q6532914 (P569, a statement with a reference), item revision 2550312445.", sources: [source/wikidata] }
-died: { edtf: "849", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q6532914 (P570, a statement with a reference), item revision 2550312445.", sources: [source/wikidata] }
+born: { edtf: "776", hijri: "0159", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q6532914 (P569, a statement with a reference), item revision 2550312445. The TDV İslâm Ansiklopedisi article 'İBN EBÛ ŞEYBE, Ebû Bekir' by Ali Yardım (https://islamansiklopedisi.org.tr/ibn-ebu-seybe-ebu-bekir, read 1 December 2026) gives 159 (776), at Kufa; the Hijri year is added as printed.", sources: [source/tdv-ibn-ebu-seybe-ebu-bekir, source/wikidata] }
+died: { edtf: "0849-08-02", hijri: "0235-01-08", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q6532914 (P570, a statement with a reference), item revision 2550312445. Day from the TDV İslâm Ansiklopedisi article 'İBN EBÛ ŞEYBE, Ebû Bekir' by Ali Yardım (https://islamansiklopedisi.org.tr/ibn-ebu-seybe-ebu-bekir, read 1 December 2026): 8 Muharram 235 (2 August 849); the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibn-ebu-seybe-ebu-bekir, source/wikidata] }
 relations:
-  - { type: born_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibn-ebu-seybe-ebu-bekir] }
   - { type: died_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/wafayat-ayan, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/wafayat-ayan, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-seybe-ebu-bekir]
 external_ids:
   wikidata: Q6532914
   viaf: "20010618"

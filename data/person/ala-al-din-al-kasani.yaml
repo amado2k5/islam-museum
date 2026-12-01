@@ -14,7 +14,7 @@ names:
 roles: [jurist, scholar, writer]
 gender: male
 traditions: [sunni]
-died: { hijri: "0587-07-10", edtf: "1191", calendar: julian, precision: day, status: tradition, derived: true, note: "Ibn al-Adim, from Khalifa ibn Sulayman: he died on Sunday 10 Rajab 587 AH after the noon prayer, as quoted in the editors' introduction (badai-sanai-ilmiyya-v1 p. 76). Gregorian year derived.", sources: [source/badai-sanai-ilmiyya-v1] }
+died: { edtf: "1191-08-03", hijri: "0587-07-10", calendar: julian, precision: day, status: tradition, derived: true, note: "Ibn al-Adim, from Khalifa ibn Sulayman: he died on Sunday 10 Rajab 587 AH after the noon prayer, as quoted in the editors' introduction (badai-sanai-ilmiyya-v1 p. 76). Gregorian year derived. The TDV İslâm Ansiklopedisi article 'KÂSÂNÎ' by Ferhat Koca (https://islamansiklopedisi.org.tr/kasani, read 1 December 2026) gives the same Hijri day, 10 Rajab 587 (3 August 1191), at Aleppo, with burial beside his wife's grave to the right of the Maqam Ibrahim; the Gregorian day is the article's, which the tabular conversion confirms as Julian.", sources: [source/tdv-kasani, source/badai-sanai-ilmiyya-v1] }
 summary:
   ar: "علاء الدين أبو بكر بن مسعود بن أحمد الكاساني، الملقّب «ملك العلماء»، فقيه حنفي نسبته إلى كاسان وراء الشاش، تفقّه على علاء الدين السمرقندي وصنّف «بدائع الصنائع» وزوّجه شيخه ابنته الفقيهة فاطمة، ثم جاء رسولاً من ملك الروم إلى نور الدين محمود بحلب، فولّاه التدريس بالمدرسة الحلاوية، وبها أقام حتى مات سنة 587هـ ودفن عند زوجته بظاهر حلب. {cite:badai-sanai-ilmiyya-v1 p.74} {cite:badai-sanai-ilmiyya-v1 p.75} {cite:badai-sanai-ilmiyya-v1 p.76}"
   en: "Ala' al-Din Abu Bakr ibn Mas'ud ibn Ahmad al-Kasani, called 'King of the Scholars', a Hanafi jurist from Kasan beyond al-Shash, studied with Ala' al-Din al-Samarqandi, wrote Bada'i' al-Sana'i' and married his teacher's learned daughter Fatima; he later came as an envoy of the ruler of Rum to Nur al-Din Mahmud at Aleppo, who appointed him to teach at the Halawiyya madrasa, where he stayed until his death in 587 AH; he was buried beside his wife outside Aleppo."
@@ -39,14 +39,14 @@ occupations:
     note: "merge-map link from role 'scholar', Job Browser linking wave 34"
     sources: [source/badai-sanai-ilmiyya-v1, source/al-aalam, source/openiti-corpus, source/wikidata]
 relations:
-  - { type: born_in, target: place/kasan, role: "nisba to Kasan beyond al-Shash (editors' note p. 74); birthplace not stated", sources: [source/badai-sanai-ilmiyya-v1] }
+  - { type: born_in, target: place/kasan, role: "nisba to Kasan beyond al-Shash (editors' note p. 74); birthplace not stated", sources: [source/badai-sanai-ilmiyya-v1, source/tdv-kasani] }
   - { type: student_of, target: person/ala-al-din-al-samarqandi, sources: [source/badai-sanai-ilmiyya-v1] }
   - { type: spouse_of, target: person/fatima-al-samarqandi, sources: [source/badai-sanai-ilmiyya-v1] }
   - { type: lived_in, target: place/aleppo, sources: [source/badai-sanai-ilmiyya-v1] }
-  - { type: died_in, target: place/aleppo, sources: [source/badai-sanai-ilmiyya-v1] }
+  - { type: died_in, target: place/aleppo, sources: [source/badai-sanai-ilmiyya-v1, source/tdv-kasani] }
   - { type: authored, target: work/badai-al-sanai, sources: [source/badai-sanai-ilmiyya-v1] }
   - { type: member_of, target: group/hanafi-madhhab, sources: [source/badai-sanai-ilmiyya-v1] }
-sources: [source/badai-sanai-ilmiyya-v1, source/al-aalam, source/openiti-corpus, source/wikidata]
+sources: [source/badai-sanai-ilmiyya-v1, source/al-aalam, source/openiti-corpus, source/wikidata, source/tdv-kasani]
 external_ids:
   wikidata: Q12227537
   openiti: "0587IbnMascudCalaDinKasani"

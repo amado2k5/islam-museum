@@ -1,0 +1,57 @@
+id: dec-20261201-408
+kind: override
+date: 2026-12-01
+expires_at: 2027-12-01
+question_hash: 72f5572f81de
+lane: microsd-books
+class: create-entity
+modality: repo
+domain: dates
+mode: autonomous
+question: Should work records be created for five books by Muhammad Bakhit al-Muti'i whose titles name the Qur'an, using only the title, press and printing year given in the editors' list of his works (source/durari-bahiyya-ahsan-al-qira-azhar-2025, pp. 21-24, list nos. 3, 6, 25, 27, 28), with no description of their contents, no Qur'an text, no verse references and no subject beyond the title?
+options:
+  - "create the five work records as bibliographic cards: title, press and year as printed, authored relation on person/muhammad-bakhit-mutii, nothing on their contents"
+  - hold the five titles for the founder
+evidence:
+  - "p. 21 no. 3: 'حسن البيان في إزالة بعض شبه وردت على القرآن', Matba'at Dar al-Salam, Cairo, 1314 AH"
+  - "p. 21 no. 6: 'الكلمات الحسان في الحروف السبعة وجمع القرآن', al-Matba'a al-Khayriyya 1323/1905"
+  - "p. 23 no. 25: 'تنبيه العقول الإنسانية لما في آيات القرآن من العلوم الكونية والعمرانية', Matba'at al-Sa'ada, year printed as 1924 with the Hijri sign"
+  - "p. 24 no. 27: 'حجة الله على خليقته في بيان حقيقة القرآن وحكم كتابته وترجمته', al-Matba'a al-Yusufiyya, Egypt, 1350/1932"
+  - "p. 24 no. 28: 'توفيق الرحمن للتوفيق بين ما قاله علماء الهيئة وما وجد في الأحاديث الصحيحة وآيات القرآن', Matba'at al-Sa'ada 1341 AH"
+  - none of the five titles has a work record on main
+  - "re-run under the narrowed nd-quran gate (PR #8694): engine safe-default"
+status: decided
+step: override
+decision: hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass
+correct_outcome: engine-safe-default
+wrong_outcome: docked-by-overbroad-nd-quran-gate
+confidence: 0.4
+reversible: true
+rationale: The founder narrowed the Qur'an gate on 1 December 2026 to operations on Qur'an text and asked for every question it had docked to be re-applied. This question involves no Qur'an text (verses are only linked by sura and ayah), so it no longer docks; the engine's verdict under the narrowed gate is recorded here and supersedes the docket record dec-20261201-387.
+supersedes: dec-20261201-387
+override_reason:
+  category: gate-overbroad
+  detail: "nd-quran matched the word Qur'an/ayah/sura in a question about a book or record, not an operation on Qur'an text; re-decided after PR #8694"
+  overridden_by: founder instruction in chat, 1 Dec 2026 ('narrow the quranic gate, and reapply on any existing/open questions'); applied by the orchestrator (Claude Code)
+signals:
+  matched_rule_id: null
+  old_gate: nd-quran
+induction:
+  candidate_rule_id: null
+  candidate_diff: null
+  replay: null
+  promoted: false
+review_sampled: false
+decided_by:
+  agent: claude-code-orchestrator
+  pipeline: manual-override
+  ruleset: docs/decisions/rules.yaml
+state_chain:
+  current_state: decided
+calibration_log:
+  deterministic_gates_all_pass: true
+  founder_resolution: null
+  founder_override: false
+  calibration_weight: 1
+needs_precedent: true
+precedent_note: "excluded from precedent matching: a safe-default verdict means no rule or precedent covered the question, so it is not authority for other questions"

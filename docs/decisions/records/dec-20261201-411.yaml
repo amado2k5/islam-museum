@@ -1,0 +1,58 @@
+id: dec-20261201-411
+kind: override
+date: 2026-12-01
+expires_at: 2027-12-01
+question_hash: fb9c4561ed92
+lane: microsd-books
+class: framing
+modality: repo
+domain: content
+mode: autonomous
+question: In the museum's page on 'Sunnat al-Rasul', a 1969 book arguing that the Prophet's Sunna must be followed alongside the Qur'an, how should the author's harsh judgements on people who accept only the Qur'an, his chapter title about the envy of 'the enemies of Islam', and his remarks about other religious communities and orientalists be handled?
+options:
+  - describe the book's arguments as the author's, say neutrally that he judges such readers harshly and attribute the chapter title to him in quotation, and leave out his labels for named groups and his comparison of other scriptures, logging what was left out
+  - quote and repeat his judgements in full
+  - leave the book out
+evidence:
+  - "PDF pp. 26-27 (printed 17-18): on one who claims to understand the Qur'an better than the Prophet, the author writes 'فلا شك في ردته وأنه عدو الله ورسوله'; on one claiming prophethood 'فهو كافر'"
+  - "PDF p. 30 (printed 21): 'فإن قالوا: لم يبين، فقد كفروا'"
+  - "PDF p. 39 (printed 30): remarks on what 'الشعوبية' and 'الشيعة' dislike in the hadith"
+  - "PDF p. 41 (printed 32): likens such readers to 'ذوي الحقد من المستشرقين ... المأجورين على الإسلام'"
+  - "PDF pp. 114-116 (printed 105-107): chapter 'حسد أعداء الإسلام للمسلمين في ضبط كلام نبيهم', contrasting the hadith critics' method with the transmission of the Gospels and the Torah"
+  - "museum rules: describe, never prescribe; never write 'enemy of Islam' in the museum's voice; attribute judgements; disparaging wording about groups left out and logged"
+  - "re-run under the narrowed nd-quran gate (PR #8694): engine safe-default"
+status: decided
+step: override
+decision: hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass
+correct_outcome: engine-safe-default
+wrong_outcome: docked-by-overbroad-nd-quran-gate
+confidence: 0.4
+reversible: true
+rationale: The founder narrowed the Qur'an gate on 1 December 2026 to operations on Qur'an text and asked for every question it had docked to be re-applied. This question involves no Qur'an text (verses are only linked by sura and ayah), so it no longer docks; the engine's verdict under the narrowed gate is recorded here and supersedes the docket record dec-20261201-403.
+supersedes: dec-20261201-403
+override_reason:
+  category: gate-overbroad
+  detail: "nd-quran matched the word Qur'an/ayah/sura in a question about a book or record, not an operation on Qur'an text; re-decided after PR #8694"
+  overridden_by: founder instruction in chat, 1 Dec 2026 ('narrow the quranic gate, and reapply on any existing/open questions'); applied by the orchestrator (Claude Code)
+signals:
+  matched_rule_id: null
+  old_gate: nd-quran
+induction:
+  candidate_rule_id: null
+  candidate_diff: null
+  replay: null
+  promoted: false
+review_sampled: false
+decided_by:
+  agent: claude-code-orchestrator
+  pipeline: manual-override
+  ruleset: docs/decisions/rules.yaml
+state_chain:
+  current_state: decided
+calibration_log:
+  deterministic_gates_all_pass: true
+  founder_resolution: null
+  founder_override: false
+  calibration_weight: 1
+needs_precedent: true
+precedent_note: "excluded from precedent matching: a safe-default verdict means no rule or precedent covered the question, so it is not authority for other questions"

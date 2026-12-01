@@ -13,7 +13,7 @@ gender: male
 wings: [people]
 periods: [period/rashidun]
 regions: [levant-iraq]
-died: { hijri: "0082", edtf: "0701~", calendar: julian, precision: year, status: debated, derived: true, note: "الشيرازي عن المدائني: مات سنة اثنتين وثمانين ⁦(PDF ص43)⁩؛ وعن الأشعث أنه عاش مائة وعشرين سنة.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+died: { hijri: "0082", edtf: "0701~", calendar: julian, precision: year, status: debated, derived: true, note: "الشيرازي عن المدائني: مات سنة اثنتين وثمانين ⁦(PDF ص43)⁩؛ وعن الأشعث أنه عاش مائة وعشرين سنة. The TDV İslâm Ansiklopedisi article 'KĀDÎ ŞÜREYH' by Şükrü Özen (https://islamansiklopedisi.org.tr/kadi-sureyh, read 1 December 2026) gives 80 (699) with a query mark in its heading, a death in 78 (697) or 80 (699) in its text, and notes that the sources give dates between 76 and 99; the value here is kept and the article's reading is recorded beside it.", sources: [source/tabaqat-fuqaha-abbas-1981] }
 external_ids:
   wikidata: Q12218718
   viaf: "90061381"
@@ -26,5 +26,5 @@ provenance:
   source: "تاريخ الخلفاء للسيوطي ⁦(ط المنهاج 1434هـ/2013م)⁩ ص 306–307"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-6
-sources: [source/tarikh-khulafa-minhaj-1434, source/tabaqat-fuqaha-abbas-1981, source/sallabi-ali-vol1, source/wikidata]
+sources: [source/tarikh-khulafa-minhaj-1434, source/tabaqat-fuqaha-abbas-1981, source/sallabi-ali-vol1, source/wikidata, source/tdv-kadi-sureyh]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

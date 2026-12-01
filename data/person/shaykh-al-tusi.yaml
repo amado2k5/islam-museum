@@ -7,8 +7,8 @@ names:
   - { kind: nisba, lang: ar, value: "الطوسي" }
   - { kind: laqab, lang: ar, value: "شيخ الطائفة" }
 gender: male
-born: { edtf: "0995-09~", hijri: "0385-09", calendar: julian, precision: month, status: tradition, derived: true, note: "ولد بطوس في رمضان ٣٨٥هـ/٩٩٥م {cite:encyclopaedia-of-islam-2 vol. 10 p. 744}؛ التحويل مشتق.", sources: [source/encyclopaedia-of-islam-2, source/al-aalam] }
-died: { edtf: "1067-11~", hijri: "0460-01", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بالمشهد المبارك بالنجف في المحرم سنة ٤٦٠هـ {cite:tarikh-islam-dhahabi p. 490}؛ الإنكليزية تعطي ٤٥٩ أو ٤٦٠هـ {cite:encyclopaedia-of-islam-2 vol. 10 p. 745}؛ التحويل مشتق.", sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
+born: { edtf: "0995-09~", hijri: "0385-09", calendar: julian, precision: month, status: tradition, derived: true, note: "ولد بطوس في رمضان ٣٨٥هـ/٩٩٥م {cite:encyclopaedia-of-islam-2 vol. 10 p. 744}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'TÛSÎ, Ebû Ca‘fer' by Mustafa Öz (https://islamansiklopedisi.org.tr/tusi-ebu-cafer, read 1 December 2026) gives Ramadan 385 (October 995), at Tus in Khurasan; the Hijri month agrees, the Gregorian month here is kept and the article's reading is recorded beside it.", sources: [source/encyclopaedia-of-islam-2, source/al-aalam] }
+died: { edtf: "1067-12-02", hijri: "0460-01-22", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي بالمشهد المبارك بالنجف في المحرم سنة ٤٦٠هـ {cite:tarikh-islam-dhahabi p. 490}؛ الإنكليزية تعطي ٤٥٩ أو ٤٦٠هـ {cite:encyclopaedia-of-islam-2 vol. 10 p. 745}؛ التحويل مشتق. Day from the TDV İslâm Ansiklopedisi article 'TÛSÎ, Ebû Ca‘fer' by Mustafa Öz (https://islamansiklopedisi.org.tr/tusi-ebu-cafer, read 1 December 2026): 22 Muharram 460 (2 December 1067), with burial at Najaf; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-tusi-ebu-cafer, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
 roles: [scholar, writer, theologian, jurist]
 summary:
   ar: "أبو جعفر محمد بن الحسن بن علي الطوسي، شيخ الطائفة وعلّامة الإمامية؛ ولد بطوس سنة ٣٨٥هـ/٩٩٥م وقدم بغداد سنة ٤٠٨هـ فلازم الشيخ المفيد ثم كان أبرز تلاميذ الشريف المرتضى وخلفه في رئاسة الشيعة سنة ٤٣٦هـ، وقرّبه الخليفة القائم فجعله على أعلى كرسي للكلام بالعاصمة، وصارت داره بالكرخ مركز الإمامية العلمي حتى أحرقت داره ومكتبته سنة ٤٤٩هـ فلجأ إلى النجف وبها توفي سنة ٤٦٠هـ ودُفن فيها؛ له «التبيان» و«التهذيب» و«الاستبصار» و«الفهرست» و«الرجال» {cite:encyclopaedia-of-islam-2 vol. 10 pp. 744-745} {cite:tarikh-islam-dhahabi p. 490-491}."
@@ -57,15 +57,16 @@ relations:
   - { type: participated_in, target: event/sunni-adhan-restoration-448, role: "هرب ونهبت داره وأحرقت كتبه", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: participated_in, target: event/tusi-refuge-najaf-449, role: "اللاجئ إلى النجف", sources: [source/muntazam-ibn-al-jawzi, source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/death-shaykh-al-tusi-460, role: "المتوفى بالمشهد", sources: [source/tarikh-islam-dhahabi] }
-  - { type: born_in, target: place/tus, sources: [source/encyclopaedia-of-islam-2] }
+  - { type: born_in, target: place/tus, sources: [source/encyclopaedia-of-islam-2, source/tdv-tusi-ebu-cafer] }
   - { type: died_in, target: place/najaf, sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/baghdad, sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-dhahabi, source/muntazam-ibn-al-jawzi, source/al-aalam, source/musawat-atabat] }
   - { type: lived_in, target: place/najaf, sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-dhahabi, source/muntazam-ibn-al-jawzi, source/al-aalam, source/musawat-atabat] }
+  - { type: buried_in, target: place/najaf, sources: [source/tdv-tusi-ebu-cafer] }
 external_ids:
   wikidata: Q4116347
   openiti: "0460ShaykhTusi"
   viaf: "111538165"
-sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-dhahabi, source/muntazam-ibn-al-jawzi, source/al-aalam, source/musawat-atabat, source/openiti-corpus, source/wikidata]
+sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-dhahabi, source/muntazam-ibn-al-jawzi, source/al-aalam, source/musawat-atabat, source/openiti-corpus, source/wikidata, source/tdv-tusi-ebu-cafer]
 provenance:
   layer: own-research
   source: "Encyclopaedia of Islam 2nd ed. vol. 10 art. AL-TUSI, MUHAMMAD B. AL-HASAN B. 'ALI printed pp. 744-745 (harvest OCR); al-Dhahabi, Tarikh al-Islam s.a. 460 printed pp. 490-491 (harvest OCR); al-Muntazam j.8 pp. 514, 521; al-Zirikli, al-A'lam; Mawsu'at al-Atabat"
