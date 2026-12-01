@@ -1,0 +1,32 @@
+id: dec-20261201-465
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 391a49e24772
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "content"
+mode: "conservative"
+question: "The foreword of the 2025 al-Azhar edition of Risala fi Mabhath al-Qadaya defends the study of logic and answers scholars who held it forbidden, calling their view unfounded and born of not knowing the subject; and the classical examples in the treatise include sentences that assign a colour to whole peoples. Should the work page report the foreword's defence of logic as the foreword's own position, leave out its wording about those scholars, and leave out the examples about peoples?"
+options:
+  - "report the foreword's defence of logic and its distinction between logic and logic mixed with ancient Greek philosophy, attributed to the foreword; say that some scholars held the study forbidden, without the foreword's judgement of them; leave the examples about peoples out"
+  - "report the foreword's wording about those scholars and the examples as printed"
+evidence:
+  - "foreword p. 6: 'وإني أعيذك أن تقف عند بعض العبارات المحرمة لعلم المنطق؛ فإن محلها المنطق المخلوط بالفلسفة اليونانية القديمة'"
+  - "foreword p. 7: 'قلنا: كلامهم ممنوع، وناشئ عن الجهل بحقيقة المحكوم عليه'"
+  - "treatise pp. 68, 71-72, 77-78, 80-84, 87, 91, 93: stock examples in the modal tables that pair a people with a colour"
+  - "precedent: microsd-muarrifat-1 framing (characterisation of critics of logic left out)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.862,"top_precedent_id":"ruling-docs-delegation-library-tafsir-tabari-shakir-md-52","top_precedent_status":"founder-ruled","founder_resolution":null,"founder_override":false,"calibration_weight":1}

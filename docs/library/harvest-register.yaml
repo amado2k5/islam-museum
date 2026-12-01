@@ -2399,9 +2399,9 @@ books:
     physical: {pages: 151}
     ocr: {state: complete, failed_pages: 151, unzipped_location: ocr/al-azhar-magmaa/رسالة في مبحث القضايا في علم المنطق.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-151]}
+    ingestion: {state: ingested, graph_ids: [work/risalat-mabhath-al-qadaya-shath, source/mabhath-al-qadaya-azhar-2025, person/muhammad-ali-shath]}
+    completion: ingested
     unverified:
     - author
     - edition

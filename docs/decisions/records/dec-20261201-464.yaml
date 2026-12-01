@@ -1,0 +1,41 @@
+id: dec-20261201-464
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 4eded2d2544e
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "Should the work record for Risala fi Mabhath al-Qadaya by Muhammad Ali Sha'th carry a composition date when the edition prints only an academic year in the Hijri calendar, 1350-1351 AH, and no Gregorian year?"
+options:
+  - "give the Hijri academic year 1350-1351 AH in prose and in the note only, with no converted Gregorian year and no composed field"
+  - "put a composed field with a converted Gregorian year"
+evidence:
+  - "title page p. 1 (image): 'قدم هذه الرسالة للأزهر الشريف سنة 1350 - 1351هـ'"
+  - "foreword p. 8: presented to al-Azhar in the academic year 1350-1351 AH"
+  - "p. 11 n. 1: finished in 1350-1351 AH; manuscript cover p. 15 (image): 'سنة 1350 - 1351 هجرية'"
+  - "no Gregorian year is printed anywhere in the edition"
+status: decided
+step: rule
+decision: "never invent a date: EDTF + Hijri string + calendar + precision; conversions marked derived; one source is enough, a doubt is flagged honestly"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-dates): AGENTS.md (dates rule)."
+rule: "AGENTS.md (dates rule)"
+rule_id: "rule-dates"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-dates
+chain:
+  depth: 0
+  root_id: "rule:rule-dates"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e975bc0f8e7c7148"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-dates"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
