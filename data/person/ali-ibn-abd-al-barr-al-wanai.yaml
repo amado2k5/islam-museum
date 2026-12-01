@@ -17,6 +17,7 @@ faith:
   - { value: sunni-shafii, basis: documented, note: "Two sources attest his Shafi'i school: the 2025 edition ('Shafi'i in madhhab', p. 10; 'among the best-known Shafi'is of his age', p. 12) and al-Zirikli's al-A'lam ('a Shafi'i Azhari jurist', vol. 4 p. 298). The edition alone calls him Ash'ari in creed and Khalwati-Naqshbandi in Sufi affiliation (p. 10), so those labels are given only as its statements, and no order membership is recorded (decision engine, rule-faith-two-source, 1 Dec 2026).", sources: [source/najat-al-ruh-azhar-2025, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: authored, target: work/najat-al-ruh-wa-kanz-al-futuh, sources: [source/najat-al-ruh-azhar-2025, source/alam-zirikli-dar-al-ilm-2002] }
+  - { type: authored, target: work/al-ijaz-fi-al-majaz-wanai, note: "The 2025 editors found no biographer who names this treatise among his works; the attribution rests on the cover of one al-Azhar manuscript and on the author naming himself in the opening of both (edition pp. 49-51, 75).", sources: [source/al-ijaz-fi-al-majaz-azhar-2025] }
   - { type: born_in, target: place/cairo, sources: [source/najat-al-ruh-azhar-2025] }
   - { type: lived_in, target: place/mecca, note: "Travelled to Mecca in 1203 AH and stayed about three years; on Thursday 22 Dhu al-Hijja 1207 he gave a licence to the people of Mecca (edition p. 13).", sources: [source/najat-al-ruh-azhar-2025] }
   - { type: lived_in, target: place/medina, note: "Settled in Medina around 1210 AH until his death (edition p. 13); a student asked him for a licence there in Rabi' al-Awwal 1210 (p. 33).", sources: [source/najat-al-ruh-azhar-2025] }
@@ -26,10 +27,10 @@ relations:
   - { type: student_of, target: person/murtada-al-zabidi, role: "Met him in 1190 AH, heard hadith from him and took the Naqshbandi path from him (edition pp. 25-26).", sources: [source/najat-al-ruh-azhar-2025, source/alam-zirikli-dar-al-ilm-2002] }
   - { type: student_of, target: person/sulayman-al-bujayrami, sources: [source/najat-al-ruh-azhar-2025] }
   - { type: teacher_of, target: person/abd-al-rahman-al-jabarti, role: "Al-Jabarti heard from him and received his general licence (edition p. 29).", sources: [source/najat-al-ruh-azhar-2025] }
-sources: [source/najat-al-ruh-azhar-2025, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/najat-al-ruh-azhar-2025, source/alam-zirikli-dar-al-ilm-2002, source/al-ijaz-fi-al-majaz-azhar-2025]
 provenance:
   layer: own-research
-  source: "source/najat-al-ruh-azhar-2025, title p. 1, biography pp. 9-44 (birth p. 10, travels p. 13, teachers pp. 18-27, students pp. 27-34, works pp. 35-43, death pp. 43-44); source/alam-zirikli-dar-al-ilm-2002 vol. 4 p. 298"
+  source: "source/najat-al-ruh-azhar-2025, title p. 1, biography pp. 9-44 (birth p. 10, travels p. 13, teachers pp. 18-27, students pp. 27-34, works pp. 35-43, death pp. 43-44); source/alam-zirikli-dar-al-ilm-2002 vol. 4 p. 298; source/al-ijaz-fi-al-majaz-azhar-2025, pp. 1, 49-51, 75 (authored relation added in run microsd-ijaz-fil-majaz-1)"
   generated_by: "microsd-books lane (Claude Code subagent)"
   model: claude-sonnet-5-5
   run: microsd-najat-al-ruh-1

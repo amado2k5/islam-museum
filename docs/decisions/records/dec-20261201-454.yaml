@@ -1,0 +1,42 @@
+id: dec-20261201-454
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 265ffca14373
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "The older manuscript's colophon says the work was finished on 18 Safar 1211 AH and was copied from the author's handwriting, and the editors call it a copy made in his lifetime, while the same edition prefers a death date in late Muharram 1211 AH; should the work carry a date of composition, or should both dates stay in the prose only, as printed?"
+options:
+  - "record no composition date; give the two colophon dates and the death readings in the prose as printed, attributed, with nothing converted"
+  - "record 1211 AH as the composition year"
+evidence:
+  - "p. 56 and p. 58 (images): manuscript z colophon 'وكان الفراغ من تعليقه لثمانية عشر يوما مضت من شهر صفر ... سنة 1211 ... نقلته من خط المؤلف'"
+  - "p. 57: the editors say manuscript z was copied in the author's lifetime from his copy"
+  - "p. 58: manuscript h finished Monday 10 Ramadan 1212 AH by Muhammad Yahya al-Ushbuli"
+  - "p. 43: death in Medina with eight or nine days left of Muharram 1211 AH; p. 44: other readings 1210 and 1212"
+  - "p. 60: the editors say the second copy was made a year after his death on the preferred date 1211"
+status: decided
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

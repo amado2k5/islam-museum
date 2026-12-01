@@ -1,0 +1,37 @@
+id: dec-20261201-452
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 1db45c28ac96
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "autonomous"
+question: "Should the 2025 al-Azhar Islamic Research Academy edition of Ali ibn Abd al-Barr al-Wana'i's al-I'jaz fi al-Majaz, his own commentary on his short text al-Durra al-Saniyya on figurative language (Ihya' al-Turath 7/10, first edition, 151 pp.), read in full from a fresh Apple Vision OCR of the microSD PDF with the title page, cataloguing card and manuscript descriptions checked on the page images, be admitted as a new source record and cited for a new work page for this treatise?"
+options:
+  - "admit the edition as a new source record at the lower tier and cite it for a new work page"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-016"
+  - "title page p. 1 (image): al-Azhar, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath (7/10), year 7 book 10, 1447 AH - 2025; author 'علي بن عبد البر الونائي (المتوفى سنة 1211هـ)'"
+  - "card p. 2 (image): first edition 1447 AH = 2025, 17.5 x 25 cm, 151 pp., deposit 2025/29909, ISBN 978-977-205-732-0 (check digit valid)"
+  - "pp. 56-60 (images): edited from two al-Azhar Library manuscripts, 31 balagha / 856 and 2633 balagha / 68258"
+  - "no work or source record for this title on origin/main (searched by Arabic title)"
+  - "the author already has a person record (person/ali-ibn-abd-al-barr-al-wanai)"
+  - "precedents: dec-20261201-436, -440, -447 (same series, lower tier)"
+status: rejected
+step: hard-reject
+decision: "no figurative depictions of prophets (licence rule)"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "hr-figurative"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:hr-figurative
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["hr-figurative"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
