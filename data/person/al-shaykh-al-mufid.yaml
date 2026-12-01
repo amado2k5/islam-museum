@@ -21,7 +21,7 @@ regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
 faith:
 - { value: shia-twelver, basis: tradition, note: "head of the Imami school of Baghdad per the biographical tradition" }
-sources: [source/shadharat-dhahab, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/shadharat-dhahab, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-mufid-seyh]
 external_ids:
   wikidata: Q2462345
   viaf: "93264821"
@@ -34,7 +34,9 @@ provenance:
 status:
   review: draft
   completeness: 3
-born: { edtf: "948", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 21: 336 AH = 947 CE; 336 AH runs from 947 into 948, so the card's 948 is kept." }
-died: { edtf: "1022", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 21: 413 AH = 1022 CE.", sources: [source/wikidata] }
+born: { edtf: "948", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 21: 336 AH = 947 CE; 336 AH runs from 947 into 948, so the card's 948 is kept. The TDV İslâm Ansiklopedisi article 'MÜFÎD, Şeyh' by Avni İlhan (https://islamansiklopedisi.org.tr/mufid-seyh, read 1 December 2026) gives, after his contemporary Ibn al-Nadim and his student Abu Ja'far al-Tusi, 338 (949-50), at Ukbara north-east of Baghdad, and says the reports of 333 (945) and 336 (947-48) were not accepted; the value here is kept and the article's reading is recorded beside it." }
+died: { edtf: "1022-11-30", hijri: "0413-09-03", calendar: julian, precision: day, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 21: 413 AH = 1022 CE. Day from the TDV İslâm Ansiklopedisi article 'MÜFÎD, Şeyh' by Avni İlhan (https://islamansiklopedisi.org.tr/mufid-seyh, read 1 December 2026): 3 Ramadan 413 (30 November 1022), at Baghdad, with burial near the grave of Muhammad al-Jawad; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-mufid-seyh, source/wikidata] }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: born_in, target: place/ukbara, sources: [source/tdv-mufid-seyh] }
+  - { type: died_in, target: place/baghdad, sources: [source/tdv-mufid-seyh] }

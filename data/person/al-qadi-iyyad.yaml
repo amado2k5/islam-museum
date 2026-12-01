@@ -18,8 +18,8 @@ roles: [judge, scholar]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [maghreb, andalus-europe]
-born: { edtf: "1083~", hijri: "0476~", calendar: julian, precision: year, status: tradition, derived: true, note: "476هـ {cite:shadharat-dhahab p. 619}؛ في الترجمة المنقولة عن الديباج في طبعة دار الكتب العلمية للشفا: بسبتة في شعبان سنة «ست وتسعين وأربعمائة» كما قرأها التعرف الضوئي، وهي مخالفة لما في الشذرات {cite:al-shifa-ilmiyya-shumunni p.5}", sources: [source/shadharat-dhahab] }
-died: { edtf: "1149~", hijri: "0544~", calendar: julian, precision: year, status: tradition, derived: true, note: "544هـ {cite:shadharat-dhahab p. 619}؛ بمراكش في جمادى الآخرة، وقيل في رمضان، سنة 544هـ، ودفن بباب إيلان {cite:al-shifa-ilmiyya-shumunni p.5}", sources: [source/shadharat-dhahab, source/al-shifa-ilmiyya-shumunni] }
+born: { edtf: "1083-12", hijri: "0476-08", calendar: julian, precision: month, status: tradition, derived: true, note: "476هـ {cite:shadharat-dhahab p. 619}؛ في الترجمة المنقولة عن الديباج في طبعة دار الكتب العلمية للشفا: بسبتة في شعبان سنة «ست وتسعين وأربعمائة» كما قرأها التعرف الضوئي، وهي مخالفة لما في الشذرات {cite:al-shifa-ilmiyya-shumunni p.5}. Month from the TDV İslâm Ansiklopedisi article 'KĀDÎ İYÂZ' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/kadi-iyaz, read 1 December 2026): the middle of Sha'ban 476 (late December 1083), at Ceuta; the year agrees with the earlier date. The Hijri month is the one the article prints; the tabular conversion puts 15 Sha'ban 476 on 28 December 1083 (Julian).", sources: [source/tdv-kadi-iyaz, source/shadharat-dhahab] }
+died: { edtf: "1149-10-14", hijri: "0544-06-09", calendar: julian, precision: day, status: tradition, derived: true, note: "544هـ {cite:shadharat-dhahab p. 619}؛ بمراكش في جمادى الآخرة، وقيل في رمضان، سنة 544هـ، ودفن بباب إيلان {cite:al-shifa-ilmiyya-shumunni p.5}. Day from the TDV İslâm Ansiklopedisi article 'KĀDÎ İYÂZ' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/kadi-iyaz, read 1 December 2026): 9 Jumada al-Akhira 544 (14 October 1149), at Marrakesh, where he fell ill on arrival, with burial at Bab Aylan; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-kadi-iyaz, source/shadharat-dhahab, source/al-shifa-ilmiyya-shumunni] }
 relations:
   - { type: lived_in, target: place/ceuta, note: "From text: judge of Ceuta", sources: [source/shadharat-dhahab, source/kashf-zunun-furqan, source/al-shifa-ilmiyya-shumunni] }
   - { type: authored, target: work/al-ilam-fi-hudud-al-ahkam, sources: [source/kashf-zunun-furqan] }
@@ -29,8 +29,8 @@ relations:
   - { type: student_of, target: person/abu-bakr-ibn-al-arabi-qadi, sources: [source/al-shifa-ilmiyya-shumunni] }
   - { type: student_of, target: person/al-maziri, role: "إجازة بالمكاتبة", sources: [source/al-shifa-ilmiyya-shumunni] }
   - { type: student_of, target: person/al-tartushi, role: "إجازة", sources: [source/al-shifa-ilmiyya-shumunni] }
-  - { type: born_in, target: place/ceuta, sources: [source/al-shifa-ilmiyya-shumunni] }
-  - { type: died_in, target: place/marrakesh, sources: [source/al-shifa-ilmiyya-shumunni] }
+  - { type: born_in, target: place/ceuta, sources: [source/al-shifa-ilmiyya-shumunni, source/tdv-kadi-iyaz] }
+  - { type: died_in, target: place/marrakesh, sources: [source/al-shifa-ilmiyya-shumunni, source/tdv-kadi-iyaz] }
   - { type: lived_in, target: place/granada, role: "قاضيها سنة 531هـ", sources: [source/al-shifa-ilmiyya-shumunni] }
   - { type: traveled_to, target: place/cordoba, role: "رحلة طلب العلم سنة 509هـ", sources: [source/al-shifa-ilmiyya-shumunni] }
 provenance:
@@ -44,7 +44,7 @@ external_ids:
   viaf: "100258069"
   biblissima: "Q16875"
   openiti: "0544QadiCiyad"
-sources: [source/shadharat-dhahab, source/kashf-zunun-furqan, source/al-shifa-ilmiyya-shumunni, source/biblissima, source/openiti-corpus, source/viaf-cluster-100258069]
+sources: [source/shadharat-dhahab, source/kashf-zunun-furqan, source/al-shifa-ilmiyya-shumunni, source/biblissima, source/openiti-corpus, source/viaf-cluster-100258069, source/tdv-kadi-iyaz]
 status: { review: published, completeness: 3, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/qadi

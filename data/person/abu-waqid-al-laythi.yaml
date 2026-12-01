@@ -19,8 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam, source/taqrib-al-tahdhib, source/ibn-hajar-isaba]
-died: { edtf: "0687", hijri: "0068", calendar: julian, precision: year, status: debated, derived: true, note: "Al-Waqidi reports 68 AH aged seventy-five, another report gives 85 AH, and al-Bukhari places his death in Mu'awiya's caliphate (al-Isaba p. 1797); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+sources: [source/al-aalam, source/taqrib-al-tahdhib, source/ibn-hajar-isaba, source/tdv-ebu-vakid-el-leysi]
+died: { edtf: "0687", hijri: "0068", calendar: julian, precision: year, status: debated, derived: true, note: "Al-Waqidi reports 68 AH aged seventy-five, another report gives 85 AH, and al-Bukhari places his death in Mu'awiya's caliphate (al-Isaba p. 1797); CE year converted from the Hijri. The TDV İslâm Ansiklopedisi article 'EBÛ VÂKID el-LEYSÎ' by Asri Çubukcu (https://islamansiklopedisi.org.tr/ebu-vakid-el-leysi, read 1 December 2026) prints 68 (687-88) in its heading and says that he spent the last year of his life at Mecca, died there and was buried in the Muhajirun cemetery; it records reports that he died in 65 (684-85), aged sixty-five, seventy, seventy-five or eighty-five.", sources: [source/tdv-ebu-vakid-el-leysi, source/ibn-hajar-isaba] }
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam, source/taqrib-al-tahdhib, source/ibn-hajar-isaba], confidence: low }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hajar-isaba]}
@@ -28,6 +28,7 @@ relations:
   - { type: participated_in, target: event/battle-of-hunayn, note: "al-Isaba p. 1797", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/expedition-to-tabuk, note: "al-Isaba p. 1797", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-yarmuk, note: "the Yarmuk story is his, per al-Zuhri (al-Isaba p. 1797)", sources: [source/ibn-hajar-isaba] }
+  - { type: died_in, target: place/mecca, sources: [source/tdv-ebu-vakid-el-leysi] }
 external_ids:
   wikidata: Q12186021
 provenance:
