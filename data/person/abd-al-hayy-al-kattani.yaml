@@ -21,20 +21,25 @@ born:
   calendar: gregorian
   precision: year
   status: historical
+  note: "The TDV İslâm Ansiklopedisi article 'KETTÂNÎ, Muhammed Abdülhay' by Ahmet Özel (https://islamansiklopedisi.org.tr/kettani-muhammed-abdulhay, read 1 December 2026) gives 1303 AH (1886); the value here is kept from the earlier source and the article's reading is recorded beside it, not adopted."
   sources: [source/wikipedia-abd-al-hayy-al-kattani]
 died:
-  edtf: "1962"
+  edtf: "1962-09-28"
+  hijri: "1382-04-28"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-abd-al-hayy-al-kattani]
-relations: []
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'KETTÂNÎ, Muhammed Abdülhay' by Ahmet Özel (https://islamansiklopedisi.org.tr/kettani-muhammed-abdulhay, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-kettani-muhammed-abdulhay, source/wikipedia-abd-al-hayy-al-kattani]
+relations:
+  - { type: died_in, target: place/paris, sources: [source/tdv-kettani-muhammed-abdulhay] }
 faith:
   - value: sunni
     basis: documented
     note: "Moroccan Sunni hadith scholar of the Kattani family of Fez."
     sources: [source/wikipedia-abd-al-hayy-al-kattani]
-sources: [source/wikipedia-abd-al-hayy-al-kattani]
+sources: [source/wikipedia-abd-al-hayy-al-kattani, source/tdv-kettani-muhammed-abdulhay]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"

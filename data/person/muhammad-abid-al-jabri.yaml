@@ -21,20 +21,26 @@ born:
   calendar: gregorian
   precision: year
   status: historical
+  note: "The TDV İslâm Ansiklopedisi article 'CÂBİRÎ, Muhammed Âbid' by Muhammed Coşkun (https://islamansiklopedisi.org.tr/cabiri-muhammed-abid, read 1 December 2026) gives 27 December 1936 at Figuig; the value here is kept from the earlier source and the article's reading is recorded beside it, not adopted."
   sources: [source/wikipedia-muhammad-abid-al-jabri]
 died:
-  edtf: "2010"
+  edtf: "2010-05-03"
+  hijri: "1431-05-19"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-muhammad-abid-al-jabri]
-relations: []
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'CÂBİRÎ, Muhammed Âbid' by Muhammed Coşkun (https://islamansiklopedisi.org.tr/cabiri-muhammed-abid, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-cabiri-muhammed-abid, source/wikipedia-muhammad-abid-al-jabri]
+relations:
+  - { type: born_in, target: place/figuig, sources: [source/tdv-cabiri-muhammed-abid] }
+  - { type: died_in, target: place/casablanca, sources: [source/tdv-cabiri-muhammed-abid] }
 faith:
   - value: unknown
     basis: unknown
     note: "public figure within the Muslim world; no sourced renunciation. The subject is Muslim by self-description and public context; no school or tradition is stated, so the value is recorded as unknown."
     sources: [source/wikipedia-muhammad-abid-al-jabri]
-sources: [source/wikipedia-muhammad-abid-al-jabri]
+sources: [source/wikipedia-muhammad-abid-al-jabri, source/tdv-cabiri-muhammed-abid]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"

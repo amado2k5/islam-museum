@@ -1,0 +1,42 @@
+id: dec-20261201-373
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 7b3f0d44fe20
+lane: "web-sources"
+class: "source-admission"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "Lane web-sources (1 Dec 2026): for a person record whose only source is a Wikipedia page, may we add the TDV İslâm Ansiklopedisi article about that person as a second, independent source, when the article's heading name matches our record's name and the article's death year matches our recorded death year within one year? Each article gets its own data/source/tdv-<article-slug>.yaml record (title, author, volume, print year, URL, a reliability note and a seven-language summary of the facts it states), the person record gains it in sources, and its born/died blocks cite it where the article states the same year; where the article gives the full day in the same year, the year is refined to that day with a derived Hijri date and a note naming the article; where the article's year differs from ours, our value stays and the article's reading is written in the date note, attributed, without overwriting; born_in, died_in relations are added only when the article names a city that already has a place record. Records with no name-and-year agreement get no link and are logged as leads."
+options:
+  - "add the TDV article source and its agreeing facts as above; keep differing readings as attributed notes; log non-matches as leads"
+  - "hold all for the founder"
+evidence:
+  - "scripts/harvest/sources.yaml and docs/agents/source-families.md: TDV İslâm Ansiklopedisi is a registered scholarly reference (130 data/source records already cite islamansiklopedisi.org.tr; docs/library/harvest-register.yaml web-cited-islamansiklopedisi-org-tr)"
+  - "docs/agents/publication-standard.md: one cited source is enough for a fact"
+  - "AGENTS.md Sources: dates as EDTF + Hijri string + calendar + precision; conversions marked derived"
+  - "islamansiklopedisi.org.tr/robots.txt: User-agent * Allow /"
+  - "Task brief (orchestrator, 1 Dec 2026): identity = name AND death year within one year, a work we hold, or the nisba/place"
+status: decided
+step: rule
+decision: "log the item unidentifiable with every search recorded in the progress file — never guess a name, never invent an identity; a channel publishing under a name only gets a record under that publishing name"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-unidentifiable): modern-figures lane no-skip rule + logged-unidentifiable precedent (Umat Muslim, the-muslim-mum)."
+rule: "modern-figures lane no-skip rule + logged-unidentifiable precedent (Umat Muslim, the-muslim-mum)"
+rule_id: "rule-unidentifiable"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-unidentifiable
+chain:
+  depth: 0
+  root_id: "rule:rule-unidentifiable"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "f9b9b80bce275c0a"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-unidentifiable"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
