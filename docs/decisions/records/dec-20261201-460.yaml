@@ -1,0 +1,32 @@
+id: dec-20261201-460
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 95a738c29d90
+lane: "assabile"
+class: "content"
+modality: "repo"
+domain: "process"
+mode: "conservative"
+question: "Lane assabile, Wagdy Ghoneim el-souloukeyat episode 6 (the committed Muslim with his wife): the lecturer explains, from the Qur'an verse on a wife's estrangement, a sequence of admonition, then turning away from her in bed, then a light blow that leaves no mark and never on the face, and he strongly condemns men who harm their wives; he also speaks briefly and decorously about lawful marital intimacy and its limits. Should the record describe these teachings neutrally as his own, with the verses linked and no endorsement or judgement in the museum's voice, as it does for the rest of the series?"
+options:
+  - "describe both teachings neutrally, attributed to him, verses linked, no endorsement"
+  - "leave both teachings out and list them as exclusions"
+evidence:
+  - "el-souloukeyat ep06 00:45:00-00:49:00 (the estrangement verse, admonition, turning away in bed, a light blow not on the face, the hadith forbidding striking the face, condemnation of men who harm their wives)"
+  - "el-souloukeyat ep06 00:26:00-00:28:00 (he says the topic is awkward; the menstruation verse and the tilth verse with a hadith explaining it)"
+  - "AGENTS.md voice rule: describe, never prescribe, no rulings in the museum's voice; packets 1-5 of this series attribute every ruling to the lecturer"
+  - "Reversible: the paragraphs can be removed or reframed later"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.956,"top_precedent_id":"dec-20261113-275","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
