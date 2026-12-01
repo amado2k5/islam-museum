@@ -20,13 +20,13 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
 themes: [spirituality-and-sufism]
-born: { edtf: "1226", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q3043486 (P569, a statement with a reference), item revision 2567774086.", sources: [source/wikidata] }
-died: { edtf: "1312", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q3043486 (P570, a statement with a reference), item revision 2567774086.", sources: [source/wikidata] }
+born: { edtf: "1226-04-25", hijri: "0623-04-25", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q3043486 (P569, a statement with a reference), item revision 2567774086. Day from the TDV İslâm Ansiklopedisi article 'SULTAN VELED' by Veyis Değirmençay (https://islamansiklopedisi.org.tr/sultan-veled, read 1 December 2026): 25 Rabi' II 623 (25 April 1226), at Larende (Karaman). The year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-sultan-veled, source/wikidata] }
+died: { edtf: "1312", hijri: "0712", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q3043486 (P570, a statement with a reference), item revision 2567774086. The TDV İslâm Ansiklopedisi article 'SULTAN VELED' by Veyis Değirmençay (https://islamansiklopedisi.org.tr/sultan-veled, read 1 December 2026) gives 10 Rajab 712 (11 November 1312), at Konya, with burial to the right of his father; the tabular conversion of that Hijri day gives 11 November 1312 (Julian). The year agrees; the day is not adopted because the Wikidata item (WDQS export of 1 December 2026) gives 27 November 1312.", sources: [source/tdv-sultan-veled, source/wikidata] }
 relations:
-  - { type: born_in, target: place/karaman, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q262579)" }
-  - { type: died_in, target: place/konya, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q79857)" }
+  - { type: born_in, target: place/karaman, sources: [source/wikidata, source/tdv-sultan-veled], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q262579)" }
+  - { type: died_in, target: place/konya, sources: [source/wikidata, source/tdv-sultan-veled], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q79857)" }
   - { type: buried_in, target: place/konya-province, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q81551)" }
-sources: [source/al-aalam, source/biblissima]
+sources: [source/al-aalam, source/biblissima, source/tdv-sultan-veled]
 external_ids:
   wikidata: Q3043486
   biblissima: "Q317147"

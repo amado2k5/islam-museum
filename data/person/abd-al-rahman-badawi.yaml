@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [philosopher, writer]
 traditions: [sunni]
-born: { edtf: "1917", hijri: "1336", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "2002", hijri: "1423", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1917-02-04", hijri: "1335-04-11", calendar: gregorian, precision: day, status: tradition, derived: true, note: "Day from the TDV İslâm Ansiklopedisi article 'BEDEVÎ, Abdurrahman' by M. Cüneyt Kaya (https://islamansiklopedisi.org.tr/bedevi-abdurrahman, read 1 December 2026): 4 February 1917, at the village of Sharabas near Damietta. The year agrees with the earlier date. The Hijri date is derived by tabular conversion (the earlier Hijri year 1336 does not match this day).", sources: [source/tdv-bedevi-abdurrahman, source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "2002-07-25", hijri: "1423-05-15", calendar: gregorian, precision: day, status: tradition, derived: true, note: "Day from the TDV İslâm Ansiklopedisi article 'BEDEVÎ, Abdurrahman' by M. Cüneyt Kaya (https://islamansiklopedisi.org.tr/bedevi-abdurrahman, read 1 December 2026): 25 July 2002, about four months after he was brought to Cairo from Paris following an illness. The year agrees with the earlier date. The Hijri date is derived by tabular conversion.", sources: [source/tdv-bedevi-abdurrahman, source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "أستاذ فلسفة مصري ومن أهم مؤرخي الفلسفة العربية، ساهم في إرساء الدرس الفلسفي في العالم العربي."
   en: "An Egyptian professor of philosophy and one of the most important historians of Arab philosophy. He helped establish philosophical study in the Arab world."
@@ -25,7 +25,7 @@ story_roles:
 external_ids:
   wikidata: Q2223815
   viaf: "61541234"
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/tdv-bedevi-abdurrahman]
 status:
   review: published
   completeness: 3
@@ -43,3 +43,6 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
 relations:
   - { type: lived_in, target: place/misr, note: "Place association from the person's nisba/name ⁦(مصري)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: died_in, target: place/cairo, sources: [source/tdv-bedevi-abdurrahman] }
+  - { type: lived_in, target: place/cairo, sources: [source/tdv-bedevi-abdurrahman] }
+  - { type: lived_in, target: place/paris, sources: [source/tdv-bedevi-abdurrahman] }
