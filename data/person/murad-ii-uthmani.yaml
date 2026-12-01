@@ -5,6 +5,7 @@ names:
   - { kind: full, lang: ar, value: "مراد بن محمد الأول" }
 gender: male
 roles: [ruler, military]
+born: { edtf: "1404-06", calendar: julian, precision: month, note: "From Wikidata Q131394 (P569, a statement with a reference: P248=Q746368, P248=Q5375741, P854=https://www.britannica.com/biography/Murad-II), item revision 2574370054, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1451", hijri: "0855", calendar: julian, precision: year, status: tradition, derived: true, note: "خلفه ابنه محمد الفاتح في ١٦ محرم ٨٥٥هـ؛ التحويل مشتق {cite:dawlat-uthmaniyya-salabi p. 87}." }
 summary:
   ar: "السلطان مراد الثاني ⁦(٨٢٤–٨٥٥هـ/١٤٢١–١٤٥١م)⁩؛ تولى أمر الدولة بعد وفاة أبيه محمد جلبي وعمره لا يزيد على ثمانية عشر سنة، وكان محباً للجهاد والدعوة إلى الإسلام في ربوع أوروبا، معروفاً لدى رعيته بالتقوى والعدالة والشفقة. قضى على تمرد عمه مصطفى الذي دعمه الإمبراطور البيزنطي مانويل الثاني فحاصر غاليبولي، فقبض عليه مراد وقدمه للمشنقة، ثم احتل سالونيك ودخلها عنوة في مارس ٨٣٣هـ/١٤٣١م فصارت جزءاً لا يتجزأ من الدولة العثمانية، وأخضع إقليم ولاشيا بجزية سنوية وجدّد ملك الصب ولاءه للسلطان {cite:dawlat-uthmaniyya-salabi p. 77-79}. عقد صلح سيزجادن لعشر سنين مع المجريين سنة ٨٤٨هـ/١٤٤٤م وأقسم على القرآن كما أقسم ملكهم على الإنجيل، ثم نزل عن السلطنة لابنه محمد واعتزل في مغنيسيا، فلما حرض الكاردينال سيزاريني والبابا أوجين الرابع النصارى على نقض العهد عاد ليقود الجيش فنقل الأسطول الجنوي أربعين ألفاً من آسيا إلى أوروبا بدينار لكل جندي، ورفع المعاهدة المنقوضة على رأس رمح، وقاتل الملك لاديسلاس وجهاً لوجه حتى أسقطه عن جواده بضربة رمح فنُصبت وقعة وارنه {cite:dawlat-uthmaniyya-salabi p. 80-82}. ثم عاد إلى عزلته فنزل عن العرش مرة ثانية، حتى ثار الانكشارية في أدرنة فعاد ليقبض على زمام الأمر وبقي على العرش إلى آخر حياته، وكانت له الغلبة في قوصوه الثانية سنة ٨٥٢هـ/١٤٤٨م {cite:dawlat-uthmaniyya-salabi p. 82-83}. كان يعقد للشعراء مجلساً يومين في الأسبوع ويرافقونه في جهاده، ويرسل لأهلي الحرمين وبيت المقدس ثلاثة آلاف وخمس مئة دينار كل عام، وتوفي في قصر أدرنه عن عمر يناهز سبعة وأربعين عاماً ودُفن بجانب جامع مرادية ببورصة تنفيذاً لوصيته {cite:dawlat-uthmaniyya-salabi p. 83-85}."
@@ -30,7 +31,7 @@ relations:
 external_ids:
   wikidata: Q131394
   nomisma: "murad_ii"
-sources: [source/dawlat-uthmaniyya-salabi, source/nomisma]
+sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 77-79"

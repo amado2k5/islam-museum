@@ -55,6 +55,8 @@ occupations:
     note: "merge-map link from role 'scholar', Job Browser linking wave 47"
     sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 relations:
+- { type: authored, target: work/al-durari-al-bahiyya-mutii, note: "Completed 28 Muharram 1307 AH (p. 53); he signs it 'Muhammad Bakhit al-Muti'i al-Hanafi' (p. 33).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: authored, target: work/ahsan-al-qira-fi-salat-al-jumua, note: "He signs it 'Muhammad ibn Bakhit al-Muti'i al-Hanafi at al-Azhar' (p. 71).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
 - type: died_in
   target: place/cairo
   sources:
@@ -65,6 +67,7 @@ sources:
 - source/al-aalam
 - source/wikidata
 - source/alam-zirikli-dar-al-ilm-2002
+- source/durari-bahiyya-ahsan-al-qira-azhar-2025
 external_ids:
   wikidata: Q6151627
   viaf: '68905503'

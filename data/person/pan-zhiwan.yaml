@@ -25,6 +25,7 @@ periods:
 - period/gunpowder-empires
 sources:
 - source/al-aalam
+- source/wikidata
 external_ids:
   wikidata: Q13668252
 provenance:
@@ -36,6 +37,7 @@ provenance:
 status:
   review: draft
   completeness: 1
+born: { edtf: "1849", calendar: gregorian, precision: year, note: "From Wikidata Q13668252 (P569, a statement with a reference: P248=Q13407958), item revision 2307134506, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1900~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Records of Chinese Hui Calligraphers Confirmed on 13 November 2026 against Wikidata Q13668252 (P570, a statement with a reference), item revision 2307134506.", sources: [source/wikidata] }
 relations:
 - type: lived_in

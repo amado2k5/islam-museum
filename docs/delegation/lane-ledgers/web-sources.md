@@ -686,3 +686,34 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-10 | muhammad-hamidullah born 1908-02-19 (1326-01-17 AH, derived) gregorian day <- Wikidata Q981811 P569 rev 2554057941 refs P248=Q36578, P248=Q101207543, P248=Q19938912
 2026-11-30 | web-wikidata-dates-10 | muhammad-ibn-mahmud-al-shirwani died 1451 gregorian year <- Wikidata Q135458558 P570 rev 2572311572 refs P854=https://islamansiklopedisi.org.tr/sirvani-muhammed-b-mahmud
 2026-11-30 | web-wikidata-dates-10 | muhammad-ibn-najah died 1282 (0681 AH, refine-date qualifier) julian year <- Wikidata Q141260536 P570 rev 2539586317 refs P248=Q139900531
+2026-11-30 | web-wikidata-dates-11 | muhammad-ibn-yahya-al-dhuhli died 0872 (0258 AH, refine-date qualifier) julian year <- Wikidata Q5897714 P570 rev 2558219293 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-11 | muhammad-ibn-yahya-al-dhuhli born 0788 (0172 AH, refine-date qualifier) julian year <- Wikidata Q5897714 P569 rev 2558219293 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-11 | muhammad-qutb born 1919-04-26 (1337-07-26 AH, derived) gregorian day <- Wikidata Q2614690 P569 rev 2576015438 refs P248=Q101207543, P248=Q36578
+2026-11-30 | web-wikidata-dates-11 | muhdhab-al-din-al-rumi died 1225 julian year <- Wikidata Q60160909 P570 rev 2533404409 refs P854=http://islamport.com/w/trj/Web/1004/2517.htm
+2026-11-30 | web-wikidata-dates-11 | muhyi-al-din-al-maghribi born 1220~ julian year <- Wikidata Q2474377 P569 rev 2569188390 refs P248=Q547473
+2026-11-30 | web-wikidata-dates-11 | munsi died 1592-10-08 (1001-01-01 AH, derived) gregorian day <- Wikidata Q136121732 P570 rev 2428598066 refs P854=https://islamansiklopedisi.org.tr/munsi
+2026-11-30 | web-wikidata-dates-11 | murad-ii-uthmani born 1404-06 julian month <- Wikidata Q131394 P569 rev 2574370054 refs P248=Q746368, P248=Q5375741, P854=https://www.britannica.com/biography/Murad-II
+2026-11-30 | web-wikidata-dates-11 | mustafa-i-uthmani died 1639-01-20 (1048-09-15 AH, derived) gregorian day <- Wikidata Q174798 P570 rev 2576027247 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-11 | mustafa-ibn-ali-al-muwaqqit born 1505~ gregorian year <- Wikidata Q136121795 P569 rev 2462227695 refs P854=https://islamansiklopedisi.org.tr/mustafa-b-ali-el-muvakkit
+2026-11-30 | web-wikidata-dates-11 | mustafa-iii-uthmani born 1717-01-28 (1129-02-14 AH, derived) gregorian day <- Wikidata Q199484 P569 rev 2575555713 refs P248=Q5375741, P248=Q1789619, P248=Q2664168, P248=Q237227
+2026-11-30 | web-wikidata-dates-11 | mustafa-sami-bey died 1734-03 gregorian month <- Wikidata Q136099831 P570 rev 2462226392 refs P854=https://islamansiklopedisi.org.tr/mustafa-sami-bey
+2026-11-30 | web-wikidata-dates-11 | mustain-billah-banjar died 1638 gregorian year <- Wikidata Q19752264 P570 rev 2297230074 refs P854=https://www.kompas.com/stori/read/2021/05/11/141137979/raja-raja-kesultanan-banjar?page=all#page2
+2026-11-30 | web-wikidata-dates-11 | muterjim-rushdi-pasha born 1811-02-01 (1226-01-07 AH, derived) gregorian day <- Wikidata Q3658437 P569 rev 2562649442 refs P854=https://islamansiklopedisi.org.tr/mutercim-rusdu-pasa
+2026-11-30 | web-wikidata-dates-11 | nasir-al-din-al-tusi born 1201-02-18 (0597-05-12 AH, derived) julian day <- Wikidata Q302835 P569 rev 2574174861 refs P248=Q547473, P248=Q113504685
+2026-11-30 | web-wikidata-dates-11 | nazim-mustafa-efendi died 1696-08-01 (1108-01-02 AH, derived) gregorian day <- Wikidata Q136093606 P570 rev 2462225111 refs P854=https://islamansiklopedisi.org.tr/nazim-mustafa-efendi
+2026-11-30 | web-wikidata-dates-11 | nazim-mustafa-efendi born 1600 gregorian year <- Wikidata Q136093606 P569 rev 2462225111 refs P854=https://islamansiklopedisi.org.tr/nazim-mustafa-efendi
+2026-11-30 | web-wikidata-dates-11 | nazira-ibrahim-efendi died 1774 gregorian year <- Wikidata Q136193866 P570 rev 2462223890 refs P854=https://islamansiklopedisi.org.tr/nazira-ibrahim-efendi
+2026-11-30 | web-wikidata-dates-11 | nazira-ibrahim-efendi born 1693 gregorian year <- Wikidata Q136193866 P569 rev 2462223890 refs P854=https://islamansiklopedisi.org.tr/nazira-ibrahim-efendi
+2026-11-30 | web-wikidata-dates-11 | niksari-hasan-pasha died 1424 gregorian year <- Wikidata Q136121464 P570 rev 2462227580 refs P854=https://islamansiklopedisi.org.tr/hasan-pasa-niksari
+2026-11-30 | web-wikidata-dates-11 | niksari-hasan-pasha born 1349 gregorian year <- Wikidata Q136121464 P569 rev 2462227580 refs P854=https://islamansiklopedisi.org.tr/hasan-pasa-niksari
+2026-11-30 | web-wikidata-dates-11 | nusayba-bint-kab died 0634~ (0013 AH, refine-date qualifier) julian year <- Wikidata Q4115264 P570 rev 2573703318 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-11 | omer-faik-efendi born 1855 gregorian year <- Wikidata Q104793212 P569 rev 2389530241 refs P854=https://islamansiklopedisi.org.tr/faik-efendi-omer
+2026-11-30 | web-wikidata-dates-11 | pan-zhiwan born 1849 gregorian year <- Wikidata Q13668252 P569 rev 2307134506 refs P248=Q13407958
+2026-11-30 | web-wikidata-dates-11 | pirizade-ibrahim died 1688-08-14 (1099-10-16 AH, derived) gregorian day <- Wikidata Q136330851 P570 rev 2490415515 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-11 | pirizade-ibrahim born 1613 gregorian year <- Wikidata Q136330851 P569 rev 2490415515 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-11 | qadi-askar-mehmed-emin-efendi died 1782-10-24 (1196-11-17 AH, derived) gregorian day <- Wikidata Q136168859 P570 rev 2570636512 refs P854=https://islamansiklopedisi.org.tr/mehmed-emin-efendi-kazasker
+2026-11-30 | web-wikidata-dates-11 | qadi-askar-mehmed-emin-efendi born 1728-03-27 (1140-08-15 AH, derived) gregorian day <- Wikidata Q136168859 P569 rev 2570636512 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-11 | qarabash-wali born 1611 gregorian year <- Wikidata Q136359169 P569 rev 2490372357 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-11 | qazzaz-hasan-celebi died 1720 gregorian year <- Wikidata Q136099438 P570 rev 2462226257 refs P854=https://islamansiklopedisi.org.tr/hasan-celebi-kazzaz
+2026-11-30 | web-wikidata-dates-11 | rajab-al-bursi born 1342 gregorian year <- Wikidata Q7285581 P569 rev 2566409324 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-11 | ramazan-ibn-ismail died 1680 gregorian year <- Wikidata Q135512319 P570 rev 2506174606 refs P854=https://islamansiklopedisi.org.tr/ramazan-b-ismail
