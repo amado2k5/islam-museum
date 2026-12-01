@@ -19,11 +19,13 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/modern-era]
-died: { edtf: "1952", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 6 p. 129: 1371 AH = 1952 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+died: { edtf: "1952-08-11", hijri: "1371-11-20", calendar: gregorian, precision: day, derived: true, note: "Al-Zirikli, al-A'lam vol. 6 p. 129: 1371 AH = 1952 CE. Day from the TDV İslâm Ansiklopedisi article 'ZÂHİD KEVSERÎ' by Yusuf Şevki Yavuz and Ebubekir Sifil (https://islamansiklopedisi.org.tr/zahid-kevseri, read 1 December 2026): 11 August 1952, at Cairo. The year agrees with the earlier date. The Hijri date is derived by tabular conversion.", sources: [source/tdv-zahid-kevseri, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
-  - { type: born_in, target: place/d-zce, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q206885)" }
-  - { type: died_in, target: place/cairo, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q85)" }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+  - { type: born_in, target: place/d-zce, sources: [source/wikidata, source/tdv-zahid-kevseri], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q206885)" }
+  - { type: died_in, target: place/cairo, sources: [source/wikidata, source/tdv-zahid-kevseri], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q85)" }
+  - { type: lived_in, target: place/istanbul, sources: [source/tdv-zahid-kevseri] }
+  - { type: lived_in, target: place/cairo, sources: [source/tdv-zahid-kevseri] }
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-zahid-kevseri]
 external_ids:
   wikidata: Q4702676
   viaf: "102409193"
@@ -36,4 +38,4 @@ provenance:
 status:
   review: draft
   completeness: 3
-born: { edtf: "1879", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 6 p. 129: 1296 AH = 1879 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+born: { edtf: "1879-09-16", hijri: "1296-09-29", calendar: gregorian, precision: day, derived: true, note: "Al-Zirikli, al-A'lam vol. 6 p. 129: 1296 AH = 1879 CE. Day from the TDV İslâm Ansiklopedisi article 'ZÂHİD KEVSERÎ' by Yusuf Şevki Yavuz and Ebubekir Sifil (https://islamansiklopedisi.org.tr/zahid-kevseri, read 1 December 2026): 16 September 1879, at the village of Hacıhasan (later Çalıcuma, today Karaçalı) in Düzce. The year agrees with the earlier date. The Hijri date is derived by tabular conversion.", sources: [source/tdv-zahid-kevseri, source/alam-zirikli-dar-al-ilm-2002] }
