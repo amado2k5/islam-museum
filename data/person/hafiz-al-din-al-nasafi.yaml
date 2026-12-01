@@ -16,7 +16,7 @@ summary:
   fr: "Abu al-Barakat Hafiz al-Din 'Abd Allah ibn Ahmad ibn Mahmud al-Nasafi, juriste hanafi, théoricien du droit et exégète, du nom de Nasaf dans l'Ouzbékistan actuel, décédé en 710 AH (ou 701); il a étudié avec Shams al-A'imma al-Kardari, Khwaharzada et Hamid al-Din al-Darir, a enseigné Husam al-Din al-Sighnaqi et a écrit Madarik al-Tanzil, Kanz al-Daqa'iq, al-Manar avec son commentaire, al-Kafi et 'Umdat al-'Aqa'id { citer: tafsir-nasafi-tahqiq-2018-v1 p. 11-12}."
   tr: "Hanefi hukukçusu, usuli ve tefsiri Ebu el-Barakat Hafızdin Abdullah ibn Mahmud el-Nasafi, günümüz Özbekistan'ında Nasaf'a atfedilen ve 710 Hicri yılında, bazılarına göre 701 Hicri yılında vefat etmiştir. Şemsül-İmmah el-Kurdari, kardeşleri ve Hamid al-Din el-Darir'in yanında eğitim görmüştür. Hüsameddin el-Sagnaqi'nin yanında eğitim almış, 'Madarik el-Tanzil', 'Kanz al-Daqa'iq', 'al-Manar' ve onun tefsiri, 'al-Kafi' ile 'Umdat al-'Aqa'id' (atıf:tafsir-nasafi-tahqiq-2018-v1, s. 11-12} adlı eserleri yazmıştır."
   id: "Abu al-Barakat Hafiz al-Din Abdullah ibn Ahmad ibn Mahmoud al-Nasafi, seorang ahli hukum Hanafi, usuli, dan penafsir yang dikaitkan dengan Nasaf di Uzbekistan saat ini, wafat pada tahun 710 H, atau beberapa mengatakan 701 H. Ia belajar di bawah bimbingan Shams al-Immah al-Kurdari, saudara-saudaranya, dan Hamid al-Din al-Darir. Ia belajar di bawah bimbingan Hussam al-Din al-Saghnaqi, menulis 'Madarik al-Tanzil', 'Kanz al-Daqa'iq', 'al-Manar' dan komentarnya, 'al-Kafi', dan 'Umdat al-'Aqa'id' {cite:tafsir-nasafi-tahqiq-2018-v1, hlm. 11-12}."
-died: { edtf: "1310/1311", hijri: "0710", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 710هـ، وقيل 701هـ، نقلاً عن «الفوائد البهية» {cite:tafsir-nasafi-tahqiq-2018-v1 p. 11}؛ المقابل الميلادي مشتق.", sources: [source/tafsir-nasafi-tahqiq-2018-v1] }
+died: { edtf: "1310/1311", hijri: "0710", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 710هـ، وقيل 701هـ، نقلاً عن «الفوائد البهية» {cite:tafsir-nasafi-tahqiq-2018-v1 p. 11}؛ المقابل الميلادي مشتق. The TDV İslâm Ansiklopedisi article 'NESEFÎ, Ebü’l-Berekât' by Murteza Bedir (https://islamansiklopedisi.org.tr/nesefi-ebul-berekat, read 1 December 2026) prints 710 (1310) in its heading and says that he came to Baghdad in 710 (1310) and died the same year on his way home at Izeh (today Malamir) in Khuzistan, where he was buried; it notes that al-Qurashi gives 701 (1301) and Katib Celebi 711 (1311), while most sources agree on 710.", sources: [source/tdv-nesefi-ebul-berekat, source/tafsir-nasafi-tahqiq-2018-v1] }
 wings: [people]
 themes: [scripture-and-its-sciences]
 regions: [persia-central-asia]
@@ -24,14 +24,17 @@ periods: [period/mongol-post-mongol]
 faith:
   - { value: sunni-hanafi, basis: documented, note: "فقيه حنفي ينتصر لمذهبه في التفسير {cite:tafsir-nasafi-tahqiq-2018-v1 p. 11, 15}", sources: [source/tafsir-nasafi-tahqiq-2018-v1] }
 relations:
-  - { type: died_in, target: place/izeh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: born_in, target: place/nasaf, note: "ينسب إليها {cite:tafsir-nasafi-tahqiq-2018-v1 p. 11}", sources: [source/tafsir-nasafi-tahqiq-2018-v1] }
+  - { type: died_in, target: place/izeh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-nesefi-ebul-berekat] }
+  - { type: born_in, target: place/nasaf, note: "ينسب إليها {cite:tafsir-nasafi-tahqiq-2018-v1 p. 11}", sources: [source/tafsir-nasafi-tahqiq-2018-v1, source/tdv-nesefi-ebul-berekat] }
   - { type: student_of, target: person/ali-ibn-muhammad-hamid-al-din-al-darir, sources: [source/tafsir-nasafi-tahqiq-2018-v1] }
   - { type: member_of, target: group/hanafi-madhhab, sources: [source/tafsir-nasafi-tahqiq-2018-v1] }
+  - { type: buried_in, target: place/izeh, sources: [source/tdv-nesefi-ebul-berekat] }
+  - { type: lived_in, target: place/bukhara, sources: [source/tdv-nesefi-ebul-berekat] }
+  - { type: lived_in, target: place/kerman, sources: [source/tdv-nesefi-ebul-berekat] }
 external_ids:
   wikidata: Q12223449
   viaf: "79506400"
-sources: [source/tafsir-nasafi-tahqiq-2018-v1, source/shadharat-dhahab, source/wikidata]
+sources: [source/tafsir-nasafi-tahqiq-2018-v1, source/shadharat-dhahab, source/wikidata, source/tdv-nesefi-ebul-berekat]
 provenance:
   layer: own-research
   source: "Madarik al-Tanzil, Dar Tahqiq al-Kitab 2018 vol. 1, editor's introduction pp. 11-12 (citing al-Fawa'id al-Bahiyya, al-Jawahir al-Mudiyya, al-Durar al-Kamina, al-Manhal al-Safi, Kashf al-Zunun); earlier Devin Wikidata card"
