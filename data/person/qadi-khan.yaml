@@ -19,10 +19,10 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-died: { edtf: "1196", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli) Confirmed on 13 November 2026 against Wikidata Q25550086 (P570, a statement with a reference), item revision 2567015072.", sources: [source/wikidata] }
+died: { edtf: "1196-08-12", hijri: "0592-09-15", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli) Confirmed on 13 November 2026 against Wikidata Q25550086 (P570, a statement with a reference), item revision 2567015072. Day from the TDV İslâm Ansiklopedisi article 'KĀDÎHAN' by Ahmet Özel (https://islamansiklopedisi.org.tr/kadihan, read 1 December 2026): 15 Ramadan 592 (12 August 1196); the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-kadihan, source/wikidata] }
 relations:
   - { type: born_in, target: place/zg-n, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q765887)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/tdv-kadihan]
 external_ids:
   wikidata: Q25550086
 provenance:
