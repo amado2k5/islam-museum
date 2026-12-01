@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Anatomi, vücut organlarının yapısı, biçimleri ve faydaları hakkında bilgi edinmektir ve [[concept/medicine|İbn Sina]]'ya göre tıbbi konulardan [[person/ibn-al-nafis|biridir. İbn el-Nafis]], tartışmalarını 'Kanon' üzerine yaptığı yorumda sunmuştur. {cite:sharh-tashrih-qanun-print p.1}
 
 ## Başvuru sahiplerine güvenin
-İbn el-Nafis, anatomiyi dini nedenlerle ve merhametin engellediği için kendisinin yapmadığını belirtir. Özellikle [[person/jalinus|Galen'in tarif ettiği iç organ imgelerine]] dayandı ve faydalarında gözleme dayandı. {cite:sharh-tashrih-qanun-print p.1}
+İbn el-Nafis, anatomiyi dini nedenlerle ve merhametin engellediği için kendisinin yapmadığını belirtir. Özellikle [[person/galen|Galen'in tarif ettiği iç organ imgelerine]] dayandı ve faydalarında gözleme dayandı. {cite:sharh-tashrih-qanun-print p.1}
 
 ## 'Hukuk'ta: Üyenin Doğası ve Kategorileri
 İlk sanatın beşinci dersinde, 'Kanon'un ilk kitabında, [[person/ibn-sina|İbn Sina]] bir organı, humor mizacının ilk mizacından doğan bir beden olarak tanımlar ve onu tekil ve bileşik olarak ikiye ayırır: tekil, parçasının isim ve sınırda bütünü paylaştığı organdır; örneğin et, kemik ve sinir. Bu organlara benzer parçalar denirken, el veya yüz gibi bileşik parçalar öyle değildir. Bunlara, ruhun hareketlerinde ve eylemlerinde {cite:canon-ibn-sina-print-v1 pp.36-37} araçları oldukları için mekanik organlar olarak adlandırılırlar.

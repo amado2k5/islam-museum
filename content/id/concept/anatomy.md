@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Anatomi adalah studi tentang struktur, bentuk, dan fungsi organ tubuh, dan merupakan salah satu cabang [[concept/medicine|ilmu kedokteran]] menurut Ibnu Sina. [[person/ibn-al-nafis|Ibnu al-Nafis menyampaikan]] topiknya dalam komentarnya tentang "Kitab Hukum Kedokteran." {cite:sharh-tashrih-qanun-print p.1}
 
 ## Ketergantungan Pelamar
-Ibn al-Nafis menyatakan bahwa ia sendiri tidak melakukan pembedahan, karena alasan agama dan karena rasa iba mencegahnya untuk melakukannya. Ia mengandalkan deskripsi para pendahulunya, terutama [[person/jalinus|Galen]], mengenai organ dalam, dan pada pengamatan terhadap fungsinya. {cite:sharh-tashrih-qanun-print p.1}
+Ibn al-Nafis menyatakan bahwa ia sendiri tidak melakukan pembedahan, karena alasan agama dan karena rasa iba mencegahnya untuk melakukannya. Ia mengandalkan deskripsi para pendahulunya, terutama [[person/galen|Galen]], mengenai organ dalam, dan pada pengamatan terhadap fungsinya. {cite:sharh-tashrih-qanun-print p.1}
 
 ## Dalam "Hukum": Sifat organ dan pembagiannya
 Dalam ajaran kelima dari seni pertama dalam buku pertama “The Canon,” [[person/ibn-sina|Ibnu Sina mendefinisikan]] organ sebagai tubuh yang dihasilkan dari temperamen pertama humor, dan ia membaginya menjadi sederhana dan kompleks: yang sederhana adalah yang bagian yang diambilnya memiliki kesamaan dengan keseluruhan dalam nama dan definisi, seperti daging, tulang, dan saraf, dan organ-organ ini disebut organ bagian serupa, dan yang kompleks adalah yang bagiannya tidak seperti itu, seperti tangan dan wajah, dan disebut organ instrumental karena merupakan instrumen jiwa dalam gerakan dan tindakan {cite:canon-ibn-sina-print-v1 pp.36-37}.
