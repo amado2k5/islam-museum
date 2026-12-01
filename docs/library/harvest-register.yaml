@@ -1937,9 +1937,9 @@ books:
     physical: {pages: 105}
     ocr: {state: complete, failed_pages: 105, unzipped_location: ocr/al-azhar-magmaa/حول_إعجاز_القرآن.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-105]}
+    ingestion: {state: ingested, graph_ids: [work/hawl-ijaz-al-quran-ammari, source/hawl-ijaz-al-quran-azhar-2017, person/ali-al-ammari]}
+    completion: ingested
     unverified:
     - author
     - edition
