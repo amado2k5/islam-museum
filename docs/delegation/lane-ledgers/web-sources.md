@@ -377,3 +377,22 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-openiti-9 | sibawayh -> 0180Sibawayhi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-sibawayh 0180Sibawayhi.KitabSibawayhi
 2026-11-30 | web-openiti-9 | jalal-al-din-al-qazwini -> 0739JalalDinQazwini (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-idah-fi-ulum-al-balagha 0739JalalDinQazwini.IdahFiCulumBalagha
 2026-11-30 | web-openiti-9 | rashid-rida -> 1354RashidRida (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/tafsir-al-manar 1354RashidRida.Manar
+2026-11-30 | web-openiti-10 | abdullah-al-nadim -> 1314CabdAllahNadim (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | abu-al-fath-al-karajki -> 0449AbuFathKarajiki (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | abu-yala-al-mawsili -> 0307AbuYaclaMawsili (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | abul-fadl-bayhaqi -> 0470AbuFadlBayhaqi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | ahmed-lutfi-al-sayyid -> 1382AhmadLutfiSayyid (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | al-samhudi -> 0911Samhudi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | ala-al-dawla-al-simnani -> 0736CalaDawlaSimnani (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | awhadi -> 0738AwhadiMaraghi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | ibn-arafa -> 0803IbnCarafaWarghami (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | ishaq-ibn-rahwayh -> 0238IbnRahawayh (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | jalal-al-din-rumi -> 0672JalalDinRumi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | khaythama-ibn-sulayman-al-atrabulusi -> 0343IbnSulaymanAtrabulusi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | muhammad-hayat-al-sindi -> 1163MuhammadHayatSindi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | muhammad-ibn-sirin -> 0110IbnSirin (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | muhammad-mahdi-al-naraqi -> 1209MuhammadMahdiNaraqi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | najm-al-din-al-katibi -> 0675NajmDinKatibiQazwini (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | nur-al-din-al-sabuni -> 0580NurDinSabuni (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | qazi-said-qumi -> 1107QadiSacidQummi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
+2026-11-30 | web-openiti-10 | siraj-al-din-al-urmawi -> 0682SirajDinUrmawi (strict rule: name + year match, OpenITI_metadata_2025-1-9.tsv); works: none
