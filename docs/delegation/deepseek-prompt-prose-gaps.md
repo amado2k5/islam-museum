@@ -70,7 +70,7 @@ Run as an orchestrator. If your tool runs subagents, hand each unit of work to a
 ## How to write each record
 
 1. **Take rows** from your triage table, `prose-gaps/deepseek/triage/<class>.tsv`. Run Claude's triage script in your own clone into your own folder once it lands on `main`. Until then, use `npm run enrichment-queue -- --gap prose.missing.ar --class event`, then `prose.partial`. Claim each batch of up to 25 in `docs/library/enrichment/claims.yaml` before writing.
-2. **Dossier first.** Write `prose-gaps/deepseek/dossiers/<class>/<slug>.yaml`: the facts, each with its source, volume and page or entry, or URL.
+2. **Dossier first, from the source, never from a draft.** Write `prose-gaps/deepseek/dossiers/<class>/<slug>.yaml`: the facts, each with `source`, `loc`, and either `text_file` (path under the harvest root) with a verbatim `quote` of 5–25 words, or a `url` (format: `scripts/research/quote_check.py`). Run `python3 scripts/research/quote_check.py <dossier>` until it passes.
    - Read the source; never write from memory.
    - Before Gemini, also try the Encyclopaedia of Islam, 2nd edition, OCR'd on the harvest drive (`books/encyclopaedia-of-islam-2/<volume>/book.txt`, headword index `entries.jsonl`, source record `source/encyclopaedia-of-islam-2`; the academic view, labelled as such where views differ).
    - Wikipedia and Wikidata may give dates, places and identifiers, never prose.
@@ -106,10 +106,11 @@ Run as an orchestrator. If your tool runs subagents, hand each unit of work to a
 ## Gates, every packet
 
 1. `npm run check:packet -- <packet dir>`.
-2. Every `{cite:}` resolves, and every cited fact is in the dossier.
-3. One call per packet to the local judge (`qwen3.5:27b`, `docs/decisions/JUDGE-SETUP.md`). Delete the sentences the dossier does not support; never rewrite them.
-4. **Cross-check ring.** You re-verify one packet in twenty of Claude's. Read it from `prose-gaps/claude/packets/verified/`, and write your report to `prose-gaps/deepseek/cross-check/<packet>.md`. Devin checks one in twenty of yours and writes its reports in its own folder. Read them and fix what they find.
-5. **Land** from your own clone:
+2. `python3 scripts/research/quote_check.py <your dossiers for the packet>`: every quote is in its source text.
+3. Every `{cite:}` resolves, and every cited fact is in the dossier.
+4. One call per packet to the local judge (`qwen3.5:27b`, `docs/decisions/JUDGE-SETUP.md`). Delete the sentences the dossier does not support; never rewrite them.
+5. **Cross-check ring.** You re-verify one packet in twenty of Claude's. Read it from `prose-gaps/claude/packets/verified/`, and write your report to `prose-gaps/deepseek/cross-check/<packet>.md`. Devin checks one in twenty of yours and writes its reports in its own folder. Read them and fix what they find.
+6. **Land** from your own clone:
    - merge `origin/main`;
    - run `npm run graph`, `npm run coverage` and `npm run validate` (0 errors);
    - open one pull request per train against `main` and merge it.

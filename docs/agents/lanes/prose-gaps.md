@@ -86,10 +86,13 @@ A tier one step lower is kept when its packets pass the checks and the judge del
    - In-hand records: the agent writes the dossier from the source into its own folder.
    - Research records: the agent appends the row to its `gemini-requests/` and later reads the answer from Claude's `gemini-dossiers/<agent>/`.
    - Dossiers never go into git.
+
+   The dossier is written **before** any prose, from the source text, never from a draft (the pilot of 1 December 2026 showed why: a dossier made from the prose proves nothing). Each fact carries `source`, `loc`, and either `text_file` (the path, under the harvest root, of the text read) with a verbatim `quote` of 5–25 words, or a `url`. `python3 scripts/research/quote_check.py <dossier>` must pass before drafting. Format in that script's docstring.
 3. **Draft** Arabic, then English, from the dossier only, in the class's house structure (gold example `content/ar/event/expedition-of-al-sawiq.md`), every fact with its `{cite:}`. As long as the evidence allows; never padded. A record that cannot reach the full bar stays partial and is logged with the reason.
 4. **Machine translation,** by each agent for its own packets: Urdu, Turkish and Indonesian from Arabic; French and Spanish from English. It goes through `docs/engineering/63-translation-by-document-files.md` with `LOCAL_MT_HOME` set to the agent's own `mt/` folder, and with the token guard.
 5. **Verify** (no human):
    - `npm run check:packet`;
+   - `scripts/research/quote_check.py` on the packet's dossiers: every quote is in its source text;
    - every `{cite:}` resolves, and every cited fact is in the dossier;
    - the local judge deletes the sentences the dossier does not support;
    - for persons, the source entry's death year matches the record's;
