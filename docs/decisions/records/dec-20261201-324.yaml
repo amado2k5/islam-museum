@@ -1,0 +1,31 @@
+id: dec-20261201-324
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 4f258b05e02d
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Should the 2025 first edition of al-Tuhfa al-Mardiyya fi al-Aqa'id al-Tawhidiyya, published by al-Azhar's Islamic Research Academy in its Ihya' al-Turath series (48 pages, legal deposit 2025/20347), read through its local Apple Vision OCR text, be admitted as a primary source record for the work, its author and its contents, citing the printed page numbers (which equal the PDF pages), with a reliability note that the OCR garbles the ISBN and some verse numbers?"
+options:
+  - "admit as a primary source with a reliability note; record the deposit number, not the garbled ISBN"
+  - "do not admit"
+evidence:
+  - "/Volumes/exmicroSD/islam-museum-harvest/ocr/al-azhar-magmaa (title page p.1, cataloguing page p.2)"
+  - "docs/sources-policy.md"
+  - "docs/agents/publication-standard.md"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.895,"top_precedent_id":"dec-20261108-181","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
