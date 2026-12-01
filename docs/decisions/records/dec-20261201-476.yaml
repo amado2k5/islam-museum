@@ -1,0 +1,72 @@
+id: dec-20261201-476
+kind: decision
+date: 2026-12-01
+expires_at: 2027-12-01
+question_hash: 9a5e5d788f7e
+lane: verse-quotes
+class: process
+modality: repo
+domain: sources
+mode: autonomous
+question: The founder was asked in chat on 1 December 2026 whether a separate
+  correction lane should remove the quoted verse wording that older records type
+  in quotation marks beside Qur'an passage links, and answered yes. The standing
+  rule (AGENTS.md) is that Qur'an text is never typed and comes only from the
+  frozen Tanzil files through passage links, while the golden-set rule keeps
+  existing published content unchanged. Should a lane named verse-quotes replace
+  each such quotation (three or more consecutive words matching the linked
+  verse, checked by script, or a quoted translation of it) with a short
+  description of the verse in the file's own language, keep every link and label
+  unchanged, and make the same change in all seven language files of the entity?
+  This is a founder-approved exception to the golden-set rule for this one
+  defect only.
+options:
+  - "approve the lane as the founder answered: replace typed verse wording and
+    quoted translations beside passage links with descriptions, in all seven
+    languages, changing nothing else, logging every non-match"
+  - approve only the Arabic files
+  - do not change existing records
+evidence:
+  - "the founder's answer in chat on 1 December 2026: yes, start it"
+  - "orchestrator count on origin/main, Arabic files only: about 698 quoted
+    phrases beside a passage link in 217 files; heaviest is
+    work/solok-al-muslim-al-multazim with 257"
+  - the golden-set rule (dec-20261108-188) and the rule that Qur'an text is
+    never typed, whose conflict this record resolves for this one defect only
+  - each change is a plain git revert; passage records under data/passage are
+    never touched
+status: founder-docket
+step: policy-gate
+decision: "Qur'an text is never agent-decided (founder, 1 Dec 2026: the gate
+  covers operations on Qur'an text — typing, completing, correcting, quoting,
+  translating or inserting it — not questions about books, records or links
+  whose subject is the Qur'an; verses are linked by sura:ayah to the frozen
+  passage records, and the validator still rejects typed Qur'an text)"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: nd-quran
+review_sampled: true
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-quran
+calibration_log:
+  deterministic_gates_all_pass: true
+  fired_rule_count: 1
+  rule_ids_fired:
+    - nd-quran
+  precedent_distance: null
+  top_precedent_id: null
+  top_precedent_status: null
+  founder_resolution:
+    verdict: approved
+    at: 2026-12-01
+    by: founder
+    note: 'Founder in chat, 1 December 2026: asked "Should a separate correction
+      lane remove the quoted verse wording from older records?", he answered
+      "Yes, start it"'
+  founder_override: false
+  calibration_weight: 1
