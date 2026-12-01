@@ -1101,9 +1101,9 @@ books:
     physical: {pages: 114}
     ocr: {state: complete, failed_pages: 114, unzipped_location: ocr/al-azhar-magmaa/الإسراء والمعراج.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-isra-wal-miraj-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1343,9 +1343,9 @@ books:
     physical: {pages: 109}
     ocr: {state: complete, failed_pages: 109, unzipped_location: ocr/al-azhar-magmaa/الحرية فى الإسلام.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-hurriyya-fi-al-islam-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1959,9 +1959,9 @@ books:
     physical: {pages: 64}
     ocr: {state: complete, failed_pages: 64, unzipped_location: ocr/al-azhar-magmaa/حياة الإسلام في معرفة صفات الله عزوجل وصفات رسوله الأعظم.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: ['pp. 1-64']}
+    ingestion: {state: ingested, ledger: [docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [work/hayat-al-islam-fi-marifat-sifat-allah, source/hayat-al-islam-azhar-2025, person/muhammad-awwad-al-sandabasti]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2421,9 +2421,9 @@ books:
     physical: {pages: 53}
     ocr: {state: complete, failed_pages: 53, unzipped_location: ocr/al-azhar-magmaa/سفير الاسلام إلى سائر الأقوام.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/sufara-al-islam-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2465,9 +2465,9 @@ books:
     physical: {pages: 80}
     ocr: {state: complete, failed_pages: 80, unzipped_location: ocr/al-azhar-magmaa/سنن الله في المجتمع من خلال القرآن محمد الصادق عرجون الأميرية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/sunan-allah-fi-al-mujtama-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2641,9 +2641,9 @@ books:
     physical: {pages: 57}
     ocr: {state: complete, failed_pages: 57, unzipped_location: ocr/al-azhar-magmaa/قضية السنة.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/qadiyat-al-sunna-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2883,9 +2883,9 @@ books:
     physical: {pages: 87}
     ocr: {state: complete, failed_pages: 87, unzipped_location: ocr/al-azhar-magmaa/مكانة السنة فى بيان الاحكام الاسلامية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/makanat-al-sunna-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2927,9 +2927,9 @@ books:
     physical: {pages: 58}
     ocr: {state: complete, failed_pages: 58, unzipped_location: ocr/al-azhar-magmaa/من قضايا المال و العمل.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/min-qadaya-al-mal-wal-amal-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
