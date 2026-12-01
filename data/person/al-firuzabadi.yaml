@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia, arabia]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/shadharat-dhahab, source/biblissima, source/wikidata]
+sources: [source/shadharat-dhahab, source/biblissima, source/wikidata, source/dia-firuzabadi]
 external_ids:
   wikidata: Q4115262
   biblissima: "Q12187"
@@ -33,8 +33,8 @@ provenance:
 status:
   review: published
   completeness: 3
-born: { edtf: "1329", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sakhawi (al-Daw') Confirmed on 13 November 2026 against Wikidata Q4115262 (P569, a statement with a reference), item revision 2556813729.", sources: [source/wikidata] }
-died: { edtf: "1414", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sakhawi (al-Daw') Confirmed on 13 November 2026 against Wikidata Q4115262 (P570, a statement with a reference), item revision 2556813729.", sources: [source/wikidata] }
+born: { edtf: "1329", hijri: "0729", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sakhawi (al-Daw') Confirmed on 13 November 2026 against Wikidata Q4115262 (P569, a statement with a reference), item revision 2556813729. The TDV İslâm Ansiklopedisi article 'FÎRÛZÂBÂDÎ' by Hulusi Kılıç (https://islamansiklopedisi.org.tr/firuzabadi, read 1 December 2026) gives Rabi' II or Jumada II 729 (February or April 1329), at Kazerun near Shiraz.", sources: [source/dia-firuzabadi, source/wikidata] }
+died: { edtf: "1414", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sakhawi (al-Daw') Confirmed on 13 November 2026 against Wikidata Q4115262 (P570, a statement with a reference), item revision 2556813729. The TDV İslâm Ansiklopedisi article 'FÎRÛZÂBÂDÎ' by Hulusi Kılıç (https://islamansiklopedisi.org.tr/firuzabadi, read 1 December 2026) gives 20 Shawwal 817 (2 January 1415), at Zabid, with burial in the tomb of Shaykh Isma'il ibn Ibrahim al-Jabarti, founder of the Jabartiyya order; its heading prints 817/1415, and the tabular conversion of that day gives 2 January 1415 (Julian). The value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 occupations:
   - job: job/grammarian
     kind: primary
@@ -43,3 +43,5 @@ occupations:
     sources: [source/shadharat-dhahab, source/biblissima, source/wikidata]
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: born_in, target: place/kazarun, sources: [source/dia-firuzabadi] }
+  - { type: died_in, target: place/zabid, sources: [source/dia-firuzabadi] }
