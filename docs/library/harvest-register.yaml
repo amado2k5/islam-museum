@@ -2553,9 +2553,9 @@ books:
     physical: {pages: 74}
     ocr: {state: complete, failed_pages: 74, unzipped_location: ocr/al-azhar-magmaa/عودة القدس.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
+    mining: {state: mined, ranges_mined: [pp. 1-74]}
     ingestion: {state: none}
-    completion: ocr_done
+    completion: mined
     unverified:
     - author
     - edition
@@ -2564,7 +2564,7 @@ books:
     - physical.offset
     - publisher
     - year
-    notes: needs OCR zip (ocr_archive none); OCR text kept under ocr/ at the harvest root as .txt; page coverage not checked; ledger (azhar-academy-progress.md) says all 104 PDFs OCRed with 0 failures
+    notes: needs OCR zip (ocr_archive none); OCR text kept under ocr/ at the harvest root as .txt; page coverage not checked; ledger (azhar-academy-progress.md) says all 104 PDFs OCRed with 0 failures; all pages read 2026-12-01 (fresh Apple Vision OCR in books/al-azhar-magmaa/عودة القدس/forced-ocr/); HELD by the microsd-books lane, no records (modern-conflict thesis, engine safe-default hold); see packets/drafting/microsd-awdat-al-quds-1/NOTE.md and docs/delegation/lane-ledgers/microsd-books.md
   - id: azhar-078
     title: فاطمةُ بنتُ محمدٍ
     category: al-azhar-magmaa
@@ -2707,9 +2707,9 @@ books:
     physical: {pages: 87}
     ocr: {state: complete, failed_pages: 87, unzipped_location: ocr/al-azhar-magmaa/كيف_تعتمر_وتحج.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-87]}
+    ingestion: {state: ingested, graph_ids: [work/kayfa-tatamir-wa-tahujj, source/kayfa-tatamir-wa-tahujj-azhar-2018, person/abd-al-aziz-muhammad-isa]}
+    completion: ingested
     unverified:
     - author
     - edition
