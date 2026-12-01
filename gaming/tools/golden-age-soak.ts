@@ -3,7 +3,8 @@
 // renderer's own counts (draw calls, triangles, geometries and textures held) and the browser's heap and listeners
 // are written down. The question it answers: does the district's constant rebuilding leak geometry, textures or
 // memory, or do the counts level off? Evidence, not a gate: it measures this machine only.
-// Usage: npx tsx --tsconfig tsconfig.json tools/golden-age-soak.ts <out dir> [minutes=10]
+// Usage: npx tsx --tsconfig tsconfig.json tools/golden-age-soak.ts <out dir> [minutes=10] [base url]
+// A base url (a local release host, tools/local-host.ts) soaks the built game; without one the workspace is served.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { chromium } from "playwright-core";
@@ -13,13 +14,14 @@ import { step, type Command, type State } from "../games/golden-age/src/rules";
 import { FAILING_CANAL } from "../games/golden-age/src/scenarios";
 import { serveWorkspace } from "./serve";
 
-const [outArg, minutesArg = "10"] = process.argv.slice(2);
-if (!outArg) throw new Error("usage: golden-age-soak.ts <out dir> [minutes=10]");
+const [outArg, minutesArg = "10", baseArg] = process.argv.slice(2);
+if (!outArg) throw new Error("usage: golden-age-soak.ts <out dir> [minutes=10] [base url]");
 const out = resolve(outArg);
 mkdirSync(out, { recursive: true });
 const SEED = 3;
 const MINUTES = Number(minutesArg);
-const served = await serveWorkspace();
+const served = baseArg ? null : await serveWorkspace();
+const pageUrl = baseArg ?? `${served!.base}/games/golden-age/index.html`;
 const browser = await chromium.launch({ channel: "chrome", headless: false, args: ["--mute-audio", "--window-size=1960,1160", "--window-position=0,0", "--force-device-scale-factor=1"] });
 const page = await (await browser.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 })).newPage();
 const errors: string[] = [];
@@ -33,7 +35,7 @@ type Hook = {
 };
 const ga = <T>(fn: (h: Hook, arg: never) => T, arg?: unknown): Promise<T> => page.evaluate(([f, a]) => (0, eval)(`(${f})`)((window as unknown as { __GA__: Hook }).__GA__, a), [fn.toString(), arg] as const) as Promise<T>;
 
-await page.goto(`${served.base}/games/golden-age/index.html?lang=en&music=off&q=high&seed=${SEED}&counters`);
+await page.goto(`${pageUrl}?lang=en&music=off&q=high&seed=${SEED}&counters`);
 await page.waitForFunction(() => (window as unknown as { __GA__?: { ready?: boolean } }).__GA__?.ready, undefined, { timeout: 60000 });
 const begin = page.locator("#brief-begin");
 if (await begin.count()) await begin.click();
@@ -89,5 +91,5 @@ const report = {
 };
 writeFileSync(resolve(out, "golden-age-soak.json"), `${JSON.stringify(report, null, 1)}\n`);
 await browser.close();
-await served.close();
+await served?.close();
 console.log(JSON.stringify(report, null, 1));

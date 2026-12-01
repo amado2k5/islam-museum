@@ -890,7 +890,10 @@ async function main(): Promise<void> {
       return pa && pb ? [(pa[0] + pb[0]) / 2, (pa[1] + pb[1]) / 2] : null;
     },
   };
-  if (counters) hook.counters = () => counters.snapshot();
+  if (counters) {
+    hook.counters = () => counters.snapshot();
+    counters.provide("renderer", () => stage?.info() ?? null);
+  }
   window.__GA__ = hook;
   bootText.textContent = t("boot_check");
   try {
