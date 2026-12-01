@@ -1,0 +1,26 @@
+id: person/abd-al-aziz-muhammad-isa
+class: person
+label: { ar: "عبد العزيز محمد عيسى", en: "Abd al-Aziz Muhammad Isa", ur: "عبد العزیز محمد عیسیٰ", fr: "Abd al-Aziz Muhammad Isa", es: "Abd al-Aziz Muhammad Isa", tr: "Abdülazîz Muhammed Îsâ", id: "Abd al-Aziz Muhammad Isa" }
+summary:
+  ar: "عبد العزيز محمد عيسى، كاتب «كيف تعتمر وتحج؟»، الرسالة الموجزة في كيفية العمرة والحج وزيارة المسجد النبوي التي وقّعها بالقاهرة في رمضان 1375هـ الموافق أبريل 1956م؛ تصفه نشرة مجمع البحوث الإسلامية سنة 2018 بأنه من كبار علماء الأزهر الشريف، وتطبع سنة وفاته 1415هـ الموافقة 1994م، ولا تذكر له ترجمة غير ذلك."
+  en: "Abd al-Aziz Muhammad Isa, author of Kayfa Ta'tamir wa-Tahujj?, the short guide to the umra, the hajj and the visit to the Prophet's Mosque that he signed in Cairo in Ramadan 1375 AH, April 1956. The Islamic Research Academy's 2018 edition describes him as one of the senior scholars of al-Azhar and prints his death year as 1415 AH / 1994 CE, and gives no other biography."
+  ur: "عبد العزیز محمد عیسیٰ، «کیف تعتمر وتحج؟» کے مصنف، جو عمرہ، حج اور مسجدِ نبوی کی زیارت پر وہ مختصر رہنما رسالہ ہے جس پر انہوں نے قاہرہ میں رمضان 1375ھ، اپریل 1956ء میں دستخط کیے۔ مجمع البحوث الاسلامیہ کی 2018ء کی اشاعت انہیں الازہر کے کبار علما میں سے بتاتی ہے اور ان کی وفات کا سال 1415ھ / 1994ء درج کرتی ہے، اور اس کے سوا کوئی ترجمہ نہیں دیتی۔"
+  fr: "Abd al-Aziz Muhammad Isa, auteur de Kayfa Ta'tamir wa-Tahujj ?, court guide de la 'umra, du hajj et de la visite de la Mosquée du Prophète qu'il signa au Caire en ramadan 1375 H, avril 1956. L'édition de 2018 de l'Académie de recherche islamique le présente comme l'un des grands savants d'al-Azhar et imprime l'année de sa mort, 1415 H / 1994, sans autre biographie."
+  es: "Abd al-Aziz Muhammad Isa, autor de Kayfa Ta'tamir wa-Tahujj?, breve guía de la umra, el hajj y la visita a la Mezquita del Profeta que firmó en El Cairo en ramadán de 1375 H, abril de 1956. La edición de 2018 de la Academia de Investigación Islámica lo describe como uno de los grandes sabios de al-Azhar e imprime el año de su muerte, 1415 H / 1994, sin otra biografía."
+  tr: "Abdülazîz Muhammed Îsâ; Kahire'de Ramazan 1375, Nisan 1956'da imzaladığı, umre, hac ve Mescid-i Nebevî ziyaretine dair kısa rehber Keyfe Ta'temiru ve Tehuccu?'nun yazarı. İslâmî Araştırmalar Akademisi'nin 2018 baskısı onu Ezher'in büyük âlimlerinden biri olarak tanıtır ve vefat yılını 1415 / 1994 olarak verir; başka bir biyografi vermez."
+  id: "Abd al-Aziz Muhammad Isa, penulis Kayfa Ta'tamir wa-Tahujj?, panduan singkat tentang umrah, haji dan ziarah ke Masjid Nabawi yang ia tandatangani di Kairo pada Ramadan 1375 H, April 1956. Edisi 2018 Majma' al-Buhuth al-Islamiyya menyebutnya salah seorang ulama besar al-Azhar dan mencantumkan tahun wafatnya, 1415 H / 1994, tanpa biografi lain."
+gender: male
+wings: [people]
+died: { edtf: "1994", hijri: "1415", calendar: gregorian, precision: year, status: historical, sources: [source/kayfa-tatamir-wa-tahujj-azhar-2018], note: "Cover of the 2018 edition: '⁦(ت: 1415هـ - 1994م)⁩' (p. 1, checked on the page image). Both calendars are printed by the source." }
+faith:
+  - { value: unknown, basis: unknown, note: "One source only (the 2018 al-Azhar reprint), which calls him one of the senior scholars of al-Azhar but states no school or creed; the faith rule needs two independent sources attesting it for the person himself, so the value is left unknown (decision engine, rule-faith-two-source, 1 Dec 2026).", sources: [source/kayfa-tatamir-wa-tahujj-azhar-2018] }
+relations:
+  - { type: authored, target: work/kayfa-tatamir-wa-tahujj, sources: [source/kayfa-tatamir-wa-tahujj-azhar-2018] }
+sources: [source/kayfa-tatamir-wa-tahujj-azhar-2018]
+provenance:
+  layer: own-research
+  source: "source/kayfa-tatamir-wa-tahujj-azhar-2018, cover p. 1, title p. 2, cataloguing p. 3, signed preface p. 19, closing p. 64"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-kayfa-tatamir-1
+status: { review: published, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }
