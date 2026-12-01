@@ -8,8 +8,8 @@ label:
   ur: "اتسیز، خوارزمشاہ"
 roles: [ruler]
 gender: male
-born: { edtf: "1098~", calendar: julian, precision: year, status: tradition, sources: [source/encyclopaedia-of-islam-2], note: "EI2 gives about 1098 (the figure is partly garbled in the scan)" }
-died: { edtf: "1156-07-30", hijri: "0551", calendar: julian, precision: day, status: tradition, sources: [source/encyclopaedia-of-islam-2], note: "9 Jumada II 551 AH (30 July 1156) at Khabushan on the Atrek, per EI2 {cite:encyclopaedia-of-islam-2 vol. 1 p. 798-799}." }
+born: { edtf: "1098~", calendar: julian, precision: year, status: tradition, note: "EI2 gives about 1098 (the figure is partly garbled in the scan). The TDV İslâm Ansiklopedisi article 'ATSIZ b. MUHAMMED' by Faruk Sümer (https://islamansiklopedisi.org.tr/atsiz-b-muhammed, read 1 December 2026) gives Rajab 490 (June-July 1097). The value here is kept and the article's reading is recorded beside it.", sources: [source/encyclopaedia-of-islam-2] }
+died: { edtf: "1156-07-30", hijri: "0551", calendar: julian, precision: day, status: tradition, note: "9 Jumada II 551 AH (30 July 1156) at Khabushan on the Atrek, per EI2 {cite:encyclopaedia-of-islam-2 vol. 1 p. 798-799}. The TDV İslâm Ansiklopedisi article 'ATSIZ b. MUHAMMED' by Faruk Sümer (https://islamansiklopedisi.org.tr/atsiz-b-muhammed, read 1 December 2026) gives the same day, 9 Jumada II 551 (30 July 1156), at Khabushan after a stroke.", sources: [source/tdv-atsiz-b-muhammed, source/encyclopaedia-of-islam-2] }
 summary:
   ar: "بطاقة أولية لعلاء الدين أتسز، خوارزمشاه الذي استقل بمملكته عن السلاجقة وحارب السلطان سنجر حتى هزمه، توفي سنة ١١٥٦م؛ تذكره معاجم الدول الإسلامية ولم تُراجع ترجمته على الصفحة بعد."
   en: "Draft card for Ala al-Din Atsiz, the Khwarazmshah who made his realm independent of the Seljuks and warred with Sultan Sanjar, d. 1156; the dynastic handbook entry is not yet checked on the page."
@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/bosworth-new-islamic-dynasties-1996, source/encyclopaedia-of-islam-2]
+sources: [source/bosworth-new-islamic-dynasties-1996, source/encyclopaedia-of-islam-2, source/tdv-atsiz-b-muhammed]
 external_ids:
   wikidata: Q889571
 provenance:

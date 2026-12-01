@@ -19,10 +19,10 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
-died: { edtf: "1240", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi (Baba Ishak) Agrees with Wikidata Q1057767 (P570, a statement without a reference), item revision 2525000584, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1240", hijri: "0637", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi (Baba Ishak) Agrees with Wikidata Q1057767 (P570, a statement without a reference), item revision 2525000584, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'BABA İSHAK' by Ahmet Yaşar Ocak (https://islamansiklopedisi.org.tr/baba-ishak, read 1 December 2026) prints 637 (1240) in its heading and says that he was killed in the battle on the plain of Malya, north-east of Kırşehir, where the Seljuk army defeated the Babais.", sources: [source/tdv-baba-ishak, source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Associated with الأناضول per the record's own summary text; relation type pending review.", sources: [source/kamil-ibn-al-athir] }
-sources: [source/kamil-ibn-al-athir]
+sources: [source/kamil-ibn-al-athir, source/tdv-baba-ishak]
 external_ids:
   wikidata: Q1057767
 provenance:
