@@ -6,8 +6,8 @@ names:
   - { kind: full, lang: ar, value: "عمرو بن هشام بن المغيرة المخزومي" }
   - { kind: laqab, lang: ar-Latn, value: "Abu al-Hakam (as his own people called him)" }
 gender: male
-born: { edtf: "0570~", calendar: julian, precision: decade, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0624-03-13", hijri: "0002-09-17", calendar: julian, precision: day, status: historical, note: "Killed at Badr, 17 Ramadan 2 AH (13 March 624 CE).", sources: [source/ibn-ishaq-guillaume, source/watt-1953-mecca] }
+born: { edtf: "0570~", calendar: julian, precision: decade, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'EBÛ CEHİL' by Mehmet Ali Kapar (https://islamansiklopedisi.org.tr/ebu-cehil, read 1 December 2026) gives his birth in Mecca about 570.", sources: [source/tdv-ebu-cehil, source/ibn-sad-tabaqat-bewley] }
+died: { edtf: "0624-03-13", hijri: "0002-09-17", calendar: julian, precision: day, status: historical, note: "Killed at Badr, 17 Ramadan 2 AH (13 March 624 CE). The TDV İslâm Ansiklopedisi article 'EBÛ CEHİL' by Mehmet Ali Kapar (https://islamansiklopedisi.org.tr/ebu-cehil, read 1 December 2026) prints his death as 2/624 and places it in the battle of Badr.", sources: [source/tdv-ebu-cehil, source/ibn-ishaq-guillaume, source/watt-1953-mecca] }
 roles: [politician]
 traditions: []
 summary:
@@ -31,8 +31,8 @@ faith:
 labelled:
   - { label: { en: "Abu Jahl ('Father of Ignorance') — the Muslims' name for him; his own people called him Abu al-Hakam, 'Father of Wisdom'", ar: "أبو جهل" }, by: "the Muslim community, polemically reversing his honorific", status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
 relations:
-  - { type: born_in, target: place/mecca }
-  - { type: died_in, target: place/badr }
+  - { type: born_in, target: place/mecca, sources: [source/tdv-ebu-cehil] }
+  - { type: died_in, target: place/badr, sources: [source/tdv-ebu-cehil] }
   - { type: child_of, target: person/hisham-ibn-al-mughira }
   - { type: member_of, target: group/banu-makhzum }
   - { type: member_of, target: group/quraysh }
@@ -46,7 +46,7 @@ external_ids:
   wikidata: Q334995
   viaf: "63740421"
 sensitivity: polemical
-sources: [source/ansab-al-ashraf, source/ibn-ishaq-guillaume, source/watt-1953-mecca, source/ibn-sad-tabaqat-bewley, source/encyclopaedia-of-islam-2, source/assabile-omar-abdelkafy, source/wikidata]
+sources: [source/ansab-al-ashraf, source/ibn-ishaq-guillaume, source/watt-1953-mecca, source/ibn-sad-tabaqat-bewley, source/encyclopaedia-of-islam-2, source/assabile-omar-abdelkafy, source/wikidata, source/tdv-ebu-cehil]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:

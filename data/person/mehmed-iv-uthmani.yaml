@@ -5,7 +5,8 @@ names:
   - { kind: full, lang: ar, value: "محمد الرابع بن إبراهيم الأول" }
 gender: male
 roles: [ruler, caliph]
-born: { edtf: "1642~", hijri: "1051", calendar: julian, precision: year, status: tradition, sources: [source/dawlat-uthmaniyya-salabi] }
+born: { edtf: "1642~", hijri: "1051", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'MEHMED IV' by Abdülkadir Özcan (https://islamansiklopedisi.org.tr/mehmed-iv, read 1 December 2026) gives his birth in Istanbul on 30 Ramadan 1051 (2 January 1642).", sources: [source/tdv-mehmed-iv, source/dawlat-uthmaniyya-salabi] }
+died: { edtf: "1693-01-06", hijri: "1104-04-28", calendar: gregorian, precision: day, status: historical, note: "Day from the TDV İslâm Ansiklopedisi article 'MEHMED IV' by Abdülkadir Özcan (https://islamansiklopedisi.org.tr/mehmed-iv, read 1 December 2026): 28 Rabi' al-Akhir 1104 (6 January 1693), in Edirne; his body was taken to Istanbul and buried in the tomb of his mother Turhan Sultan near the Yeni Cami. The Hijri date is the one the article prints; the heading gives 1104/1693.", sources: [source/tdv-mehmed-iv] }
 summary:
   ar: "محمد الرابع هو السلطان العثماني التاسع عشر، حكم من 1058هـ إلى 1099هـ، 1648 إلى 1687م، وتولى العرش وهو في السابعة. شهد عهده حكم الوزراء الكوبريلليين وفتح كريت، ثم حصار فيينا الثاني الفاشل سنة 1094هـ/1683م وضياع معظم المجر. وخُلع في 2 محرم 1099هـ، 8 نوفمبر 1687م، بعد ثورة الجند عقب هزيمة موهاج، وتوفي في أدرنة سنة 1104هـ/1693م."
   en: "Mehmed IV, the nineteenth Ottoman sultan, reigned 1058 to 1099 AH, 1648 to 1687 CE, and came to the throne at seven. His reign saw the Köprülü viziers, the conquest of Crete, the failed second siege of Vienna in 1683 and the loss of most of Hungary. He was deposed on 2 Muharram 1099, 8 November 1687, after a troop revolt following the defeat at Mohács, and died at Edirne in 1693."
@@ -20,15 +21,15 @@ regions: [anatolia-balkans]
 relations:
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/sicill-i-osmani] }
   - { type: successor_of, target: person/ibrahim-i-uthmani, sources: [source/sicill-i-osmani] }
-  - { type: born_in, target: place/constantinople, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/edirne, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: buried_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/constantinople, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mehmed-iv] }
+  - { type: died_in, target: place/edirne, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mehmed-iv] }
+  - { type: buried_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mehmed-iv] }
   - { type: child_of, target: person/ibrahim-i-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
 external_ids:
   wikidata: Q170514
   nomisma: "mehmed_iv_avci"
   viaf: "26008719"
-sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata, source/tdv-mehmed-iv]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 307-308"

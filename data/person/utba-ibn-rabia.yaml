@@ -6,7 +6,7 @@ names:
   - { kind: full, lang: ar, value: "عتبة بن ربيعة بن عبد شمس" }
 gender: male
 born: { edtf: "0565~", calendar: julian, precision: decade, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0624-03-13", hijri: "0002-09-17", calendar: julian, precision: day, status: historical, note: "Killed at Badr, 17 Ramadan 2 AH.", sources: [source/ibn-ishaq-guillaume] }
+died: { edtf: "0624-03-13", hijri: "0002-09-17", calendar: julian, precision: day, status: historical, note: "Killed at Badr, 17 Ramadan 2 AH. The TDV İslâm Ansiklopedisi article 'UTBE b. REBÎA' by Adnan Demircan (https://islamansiklopedisi.org.tr/utbe-b-rebia, read 1 December 2026) prints his death as 2/624 and says he was killed at Badr, aged about seventy, in the single combat before the battle.", sources: [source/tdv-utbe-b-rebia, source/ibn-ishaq-guillaume] }
 roles: []
 traditions: []
 summary:
@@ -29,13 +29,13 @@ faith:
   - { value: arabian-polytheism, basis: documented, sources: [source/watt-1953-mecca] }
 relations:
   - { type: born_in, target: place/mecca }
-  - { type: died_in, target: place/badr }
+  - { type: died_in, target: place/badr, sources: [source/tdv-utbe-b-rebia] }
   - { type: member_of, target: group/banu-abd-shams }
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/battle-of-badr, role: meccan-side, sources: [source/ibn-ishaq-guillaume] }
 external_ids:
   wikidata: Q3457432
-sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley]
+sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/tdv-utbe-b-rebia]
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 
 provenance:
