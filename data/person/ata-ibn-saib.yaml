@@ -19,14 +19,14 @@ summary:
   ur: "عطاء بن السائب ابن زید الثقفی، ابو زید آف کوفہ ⁦(م 136ھ)⁩، جانشینوں کے ایک عالم اور کوفہ کے ماہر قرآن قاریوں میں سے ایک، جس نے ابو عبدالرحمٰن السلمی کو تلاوت کی۔ الذہبی کا میزان الاعتدال اسے ایک قابل اعتماد آدمی کی مثال کے طور پر پیش کرتا ہے جس کی یادداشت زندگی کے آخر میں بدل گئی: ناقدین نے اس بات کو قبول کیا جیسے شعبی، الثوری اور حماد بن زید جیسے ابتدائی طالب علموں نے ان سے سنا، اور بعد کے طالب علموں نے جو کچھ سنا اس کو روک دیا۔ وہ بنو لیث کے مؤکل عطا بن السائب الخشال نہیں ہیں، جن کا ذکر البلادوری نے بلخ میں کیا ہے۔"
   tr: "Ata ibn al-Sa'ib ibn Zayd al-Thaqafi, Ebu Zayd al-Kufi (ö. yaklaşık 136 H) Tabi'in âlimlerinden ve Kufe'nin seçkin okurlarından biri olarak, Abu Abd al-Rahman al-Sulami'nin yanında okunmuştur. Al-Dhahabi, 'Mizan al-I'tidal'da onu, sonraki hafızası ve zayıf hafızası ile değişen güvenilirlik örneği olarak anmıştır. Eleştirmenler, Şube, al-Thawri ve Hammad ibn Zayd gibi eski kişilerin ondan duyduklarını kabul etmeye ve sonraki alimlerin ondan duyduklarına odaklanmaya başladılar {alıntı:mizan-itidal-bijawi-v3, s. 70-73}. O, Banu al-Layth'ın özgür adamı 'Ata ibn al-Sa'ib al-Khashal'dan farklıdır; el-Baladhuri'nin Balkh'ın fethi kitabında bahsettiği kişidir."
   id: "Ata ibn al-Sa'ib ibn Zayd al-Thaqafi, Abu Zayd al-Kufi (wafat sekitar tahun 136 H), salah satu ulama Tabi'in dan pembaca Kufa yang terkemuka, membacakan di bawah Abu Abd al-Rahman al-Sulami. Al-Dhahabi menyebutnya dalam 'Mizan al-I'tidal' sebagai contoh kepercayaan yang berubah seiring ingatan dan ingatannya yang buruk di kemudian hari. Para kritikus mulai menerima apa yang didengar oleh para leluhur seperti Shu'bah, al-Thawri, dan Hammad ibn Zayd darinya, dan menenggelamkan apa yang didengar para sarjana kemudian darinya {cite:mizan-itidal-bijawi-v3, hlm. 70-73}. Ia berbeda dengan 'Ata ibn al-Sa'ib al-Khashal,' mantan Banu al-Layth, yang disebutkan oleh al-Baladhuri dalam penaklukan Balkh."
-died: { hijri: "0136", edtf: "0753", calendar: julian, precision: year, status: tradition, derived: true, note: "الذهبي: بقي إلى سنة ست وثلاثين ومائة، فيكون قد شارف مائة سنة {cite:mizan-itidal-bijawi-v3 p. 71}؛ التحويل مشتق.", sources: [source/mizan-itidal-bijawi-v3] }
+died: { hijri: "0136", edtf: "0753", calendar: julian, precision: year, status: tradition, derived: true, note: "الذهبي: بقي إلى سنة ست وثلاثين ومائة، فيكون قد شارف مائة سنة {cite:mizan-itidal-bijawi-v3 p. 71}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'ATÂ b. SÂİB' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ata-b-saib, read 1 December 2026) gives 136 (753), the year Ibn Sa'd records, and notes that 133, 134 and 137 are also put forward.", sources: [source/tdv-ata-b-saib, source/mizan-itidal-bijawi-v3] }
 wings: [people]
 regions: [levant-iraq]
 periods: [period/umayyad]
 themes: [scripture-and-its-sciences]
 relations:
   - { type: student_of, target: person/abu-abd-al-rahman-al-sulami-al-muqri, sources: [source/mizan-itidal-bijawi-v3] }
-  - { type: lived_in, target: place/kufa, sources: [source/mizan-itidal-bijawi-v3] }
+  - { type: lived_in, target: place/kufa, sources: [source/mizan-itidal-bijawi-v3, source/tdv-ata-b-saib] }
 perspectives:
   - tradition: sunni
     id: sunni-ikhtilat
@@ -46,7 +46,7 @@ perspectives:
       en: "Yahya ibn Ma'in: not a proof; his hadith is weak except what comes through Shu'ba and Sufyan."
     holders: [person/yahya-ibn-main]
     sources: [source/mizan-itidal-bijawi-v3]
-sources: [source/al-aalam, source/mizan-itidal-bijawi-v3]
+sources: [source/al-aalam, source/mizan-itidal-bijawi-v3, source/tdv-ata-b-saib]
 external_ids:
   wikidata: "Q12227349"
 provenance:

@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [andalus-europe]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam, source/encyclopaedia-of-islam-2, source/wikidata]
+sources: [source/al-aalam, source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-ebu-ishak-el-ilbiri]
 external_ids:
   wikidata: Q11903899
   viaf: "90044898"
@@ -32,7 +32,7 @@ provenance:
 status:
   review: draft
   completeness: 1
-born: { edtf: "985~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Bashkuwal, al-Sila; al-Zirikli, al-A'lam" }
-died: { edtf: "1067", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Bashkuwal, al-Sila; al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q11903899 (P570, a statement with a reference), item revision 2567909819.", sources: [source/wikidata] }
+born: { edtf: "985~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Bashkuwal, al-Sila; al-Zirikli, al-A'lam. The TDV İslâm Ansiklopedisi article 'EBÛ İSHAK el-İLBÎRÎ' by Muhammed Süveysî (https://islamansiklopedisi.org.tr/ebu-ishak-el-ilbiri, read 1 December 2026) says that his birth date is not known for certain, but since he studied with Ibn Abi Zamanin (d. 399/1008) he was presumably born late in the fourth (tenth) century." }
+died: { edtf: "1067", hijri: "0459", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Bashkuwal, al-Sila; al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q11903899 (P570, a statement with a reference), item revision 2567909819. The TDV İslâm Ansiklopedisi article 'EBÛ İSHAK el-İLBÎRÎ' by Muhammed Süveysî (https://islamansiklopedisi.org.tr/ebu-ishak-el-ilbiri, read 1 December 2026) gives the end of 459 (1067).", sources: [source/tdv-ebu-ishak-el-ilbiri, source/wikidata] }
 relations:
-  - { type: lived_in, target: place/granada, note: "From text: فقيه غرناطة في القرن الحادي عش", sources: [source/al-aalam, source/encyclopaedia-of-islam-2], confidence: low }
+  - { type: lived_in, target: place/granada, note: "From text: فقيه غرناطة في القرن الحادي عش", sources: [source/al-aalam, source/encyclopaedia-of-islam-2, source/tdv-ebu-ishak-el-ilbiri], confidence: low }

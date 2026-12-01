@@ -16,17 +16,17 @@ summary:
   fr: "Abd al-Rahman ibn Abd Allah ibn Abd al-Hakam ibn A'yan ibn Layth, dit Abu al-Qasim, était un historien égyptien spécialiste des hadiths et l'auteur de Futuh Misr wa-l-Maghrib. Son éditeur rapporte qu'il serait né vers 187 AH, mort à al-Fustat en 257 AH et enterré auprès de son père, près du tombeau d'al-Shafi'i. Il serait le plus ancien historien de l'Égypte islamique dont les œuvres nous soient parvenues."
   tr: "Abd al-Rahman ibn Abdullah ibn Abd al-Hakam ibn A'yan ibn Layth, Ebu el-Kasım, hadis halkından Mısırlı bir tarihçi ve 'Futuh Misr wa al-Maghrib' adlı eserin yazarıydı. Kitabının editörü, yaklaşık 187 Hicri yılında doğduğunu ve 257 Hicri yılında Fustat'ta öldüğünü, babasının yanına el-Şafii'nin mezarının yakınında gömüldüğünü ve eserleri {cite:futuh-misr-amir-1999 intro s. c} tarihine ulaşan en yaşlı İslam Mısır tarihçisi olduğunu belirtir."
   id: "Abd al-Rahman ibn Abdullah ibn Abd al-Hakam ibn A'yan ibn Layth, Abu al-Qasim, adalah seorang sejarawan Mesir dari kalangan hadis dan penulis 'Futuh Misr wa al-Maghrib'. Editor bukunya menyebutkan bahwa ia lahir sekitar tahun 187 H dan meninggal di Fustat pada tahun 257 H, dimakamkan di samping ayahnya dekat makam al-Shafi'i, dan bahwa ia adalah sejarawan Islam Mesir tertua yang karya-karyanya telah mencapai {cite:futuh-misr-amir-1999 intro hlm. c}."
-born: { hijri: "0187", edtf: "0803~", calendar: julian, precision: year, status: tradition, derived: true, note: "المحقق: «ولد حوالى سنة 187 هجرية» ⁦(المقدمة ص ج)⁩؛ التحويل مشتق.", sources: [source/futuh-misr-amir-1999] }
-died: { hijri: "0257", edtf: "0871", calendar: julian, precision: year, status: tradition, note: "المحقق: توفي في الفسطاط عام 257هـ/871م ⁦(المقدمة ص ج)⁩.", sources: [source/futuh-misr-amir-1999] }
+born: { hijri: "0187", edtf: "0803~", calendar: julian, precision: year, status: tradition, derived: true, note: "المحقق: «ولد حوالى سنة 187 هجرية» ⁦(المقدمة ص ج)⁩؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'İBN ABDÜLHAKEM, Ebü’l-Kāsım' by Nadir Özkuyumcu (https://islamansiklopedisi.org.tr/ibn-abdulhakem-ebul-kasim, read 1 December 2026) gives 182 (798) or 187 (803), at Fustat; the value here matches the second reading.", sources: [source/futuh-misr-amir-1999] }
+died: { hijri: "0257", edtf: "0871", calendar: julian, precision: year, status: tradition, note: "المحقق: توفي في الفسطاط عام 257هـ/871م ⁦(المقدمة ص ج)⁩. The TDV İslâm Ansiklopedisi article 'İBN ABDÜLHAKEM, Ebü’l-Kāsım' by Nadir Özkuyumcu (https://islamansiklopedisi.org.tr/ibn-abdulhakem-ebul-kasim, read 1 December 2026) gives Muharram 257 (December 870), at Fustat, where he was buried beside the tomb of Imam al-Shafi'i; the Hijri year agrees, and the article's Gregorian date is recorded beside the year here.", sources: [source/futuh-misr-amir-1999] }
 relations:
-  - { type: died_in, target: place/al-fustat, sources: [source/futuh-misr-amir-1999] }
+  - { type: died_in, target: place/al-fustat, sources: [source/futuh-misr-amir-1999, source/tdv-ibn-abdulhakem-ebul-kasim] }
   - { type: child_of, target: person/abdallah-ibn-abd-al-hakam, sources: [source/futuh-misr-amir-1999] }
   - { type: sibling_of, target: person/muhammad-ibn-abd-allah-ibn-abd-al-hakam, sources: [source/futuh-misr-amir-1999] }
   - { type: authored, target: work/futuh-misr, sources: [source/futuh-misr-amir-1999] }
 wings: [people]
 regions: [egypt-nile]
 periods: [period/abbasid-early]
-sources: [source/futuh-misr-amir-1999, source/al-aalam, source/fihrist-ibn-al-nadim, source/wikidata, source/openiti-corpus]
+sources: [source/futuh-misr-amir-1999, source/al-aalam, source/fihrist-ibn-al-nadim, source/wikidata, source/openiti-corpus, source/tdv-ibn-abdulhakem-ebul-kasim]
 external_ids:
   wikidata: Q798589
   viaf: "293418583"
