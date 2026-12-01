@@ -61,7 +61,8 @@ Run as an orchestrator. Hand each unit of work to a subagent on the cheapest mod
   1. the TDV İslâm Ansiklopedisi article, matched through the record's own Wikidata item, the way the `web-sources` TDV packets do it: one `data/source/` record per article, with the name and dates checked against the article;
   2. Archnet;
   3. the heritage registers assessed in `docs/delegation/web-sources-progress.md`;
-  4. the books on the harvest drive (Freely, Kuran, Yılmaz).
+  4. the Encyclopaedia of Islam, 2nd edition, OCR'd on the harvest drive (`books/encyclopaedia-of-islam-2/<volume>/book.txt`, headword index `entries.jsonl`, source record `source/encyclopaedia-of-islam-2`; the academic view, labelled as such where views differ);
+  5. the books on the harvest drive (Freely, Kuran, Yılmaz).
 
   Wikipedia and Wikidata may give dates, places and identifiers, never prose.
 - **Places** come from Yaqut's Mu'jam al-Buldan and al-Idrisi's Nuzhat al-Mushtaq (both on the drive). Check that the entry is the same place: the old `place/darband` record merged two different places.

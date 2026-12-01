@@ -154,7 +154,7 @@ Planning assumption only, to be replaced by the pilot's numbers: at 10–25 reco
 
 ## 8. Files this plan touches once approved
 
-- **New scripts:** `scripts/research/triage.ts`, `scripts/research/gemini_build.py`, `scripts/research/gemini_ingest.py`, `scripts/repair/cite_tokens.py`.
+- **New scripts:** `scripts/research/triage.py`, `scripts/research/gemini_build.py`, `scripts/research/gemini_ingest.py`, `scripts/repair/cite_tokens.py`.
 - **Token guard** in `scripts/local-mt/` (build and import).
 - **A validator rule** in `scripts/validate.ts` (a `{word:` token that is not `{cite:` in any language).
 - **Lane rows** in `docs/agents/lanes.md` (one `prose-gaps` row) and `docs/status.md`.

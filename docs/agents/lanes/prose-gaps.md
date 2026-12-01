@@ -80,7 +80,7 @@ A tier one step lower is kept when its packets pass the checks and the judge del
 1. **Triage.** The script, run by each agent in its own worktree and into its own folder, gives each record a route:
    - `card-only`;
    - `in-hand`: the source is reachable (a fatwa URL; Yaqut or al-Idrisi for a place; a dictionary entry whose dates match, for a person; an encyclopedia article reached from the Wikidata id);
-   - `research`: Gemini;
+   - `research`: first the TDV or Archnet article reached through the Wikidata id and the Encyclopaedia of Islam, 2nd edition, OCR'd on the harvest drive (`books/encyclopaedia-of-islam-2/<volume>/book.txt`, headword index `entries.jsonl`, source record `source/encyclopaedia-of-islam-2`; the academic view, labelled as such where views differ), then Gemini;
    - `duplicate`: a merge proposal for the founder; no prose.
 2. **Dossier.** The facts, each with its source, volume and page or entry, or URL.
    - In-hand records: the agent writes the dossier from the source into its own folder.

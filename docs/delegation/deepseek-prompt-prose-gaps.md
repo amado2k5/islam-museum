@@ -72,6 +72,7 @@ Run as an orchestrator. If your tool runs subagents, hand each unit of work to a
 1. **Take rows** from your triage table, `prose-gaps/deepseek/triage/<class>.tsv`. Run Claude's triage script in your own clone into your own folder once it lands on `main`. Until then, use `npm run enrichment-queue -- --gap prose.missing.ar --class event`, then `prose.partial`. Claim each batch of up to 25 in `docs/library/enrichment/claims.yaml` before writing.
 2. **Dossier first.** Write `prose-gaps/deepseek/dossiers/<class>/<slug>.yaml`: the facts, each with its source, volume and page or entry, or URL.
    - Read the source; never write from memory.
+   - Before Gemini, also try the Encyclopaedia of Islam, 2nd edition, OCR'd on the harvest drive (`books/encyclopaedia-of-islam-2/<volume>/book.txt`, headword index `entries.jsonl`, source record `source/encyclopaedia-of-islam-2`; the academic view, labelled as such where views differ).
    - Wikipedia and Wikidata may give dates, places and identifiers, never prose.
    - Before you use a chronicle's entry, check that it is the same event or person as the record: the same year and place. If it is not, it is not your source.
 3. **No source found:** append the row to `prose-gaps/deepseek/gemini-requests/<class>.tsv` (columns `id`, `label_ar`, `label_en`, `wikidata`, `known`, `need`). Claude runs it through Gemini and writes the answer to `prose-gaps/claude/gemini-dossiers/deepseek/<class>/<slug>.yaml`. Read it from there and draft when it appears.
