@@ -1,0 +1,46 @@
+id: dec-20261201-477
+kind: decision
+date: 2026-12-01
+expires_at: 2027-12-01
+question_hash: 13c2fbe5c1d7
+lane: prose-gaps
+class: process
+modality: repo
+domain: governance
+mode: conservative
+question: "Claude Code proposed on 1 December 2026, at the founder's request, a plan to fill every empty and thin prose page without a human in the loop (docs/delegation/prose-gaps-plan.md): research first and entity first (a triage script routes each record to a source already in hand, to Gemini research by CSV, to card-only, or to a duplicate proposal), drafting in Arabic and English from a dossier of cited facts, machine translation of the other five languages through the document-file route, automated verification (scoped check, cite check, local grounding judge, a persons identity gate, cross-vendor sampling), and self-landing lanes; a first track repairs the cite tokens broken by machine translation (at least 16,605 in 7,156 data records) and adds a token guard and a validator rule. Work is split by class between Claude (tooling, Gemini, persons, works, events, concepts, groups, polities, practices, periods, journeys) and Devin (alignment of group B, the machine-translation stage, buildings, places, objects and the card classes). The founder was asked to decide: (1) card-only scope for geo-point places, short fatwa cards and the card classes, reported separately and never counted as full, nothing deleted; (2) the Gemini route, the founder's signed-in Gemini driven by Claude in Chrome first, the API under a spend cap only if the browser is the rate limiter; (3) three Claude workers and Devin in parallel instead of one agent at a time; (4) approval of the plan, making its lanes standing lanes. The founder answered in chat: \"Yes, approve\"."
+options:
+  - approve the plan with the recommendations (card-only yes, Gemini in the founder's browser first, three Claude workers and Devin in parallel)
+  - approve with changes
+  - do not approve
+evidence:
+  - "Founder approval in chat, 1 December 2026: \"Yes, approve\", answering the question \"Do you approve the plan with my recommendations: card scope yes, your browser's Gemini first, and three Claude workers plus Devin in parallel?\""
+  - docs/delegation/prose-gaps-plan.md (the approved plan, measured on origin/main 9a8ffc44c4f)
+  - "Non-impacting: prose is added to existing records; no record is created, removed or merged"
+  - "Reversible: docs, scripts and additive prose; the card-only rule changes only how completion is reported"
+  - "Founder instructions in chat the same day, after the approval: \"on claude use subagents and make them on the lowest possible models that can do the job and for devin instruct it to use subagents too\"; \"besides devin, also add deepseek and give it a prompt and instruct it to work also but without overlapping with claude or devin and for all they should use their own worktree and own folders\". Applied: the split is three-way by class (docs/agents/lanes/prose-gaps.md), with a brief for DeepSeek (docs/delegation/deepseek-prompt-prose-gaps.md)"
+status: founder-docket
+step: founder-reserved
+decision: approved by the founder in chat
+confidence: n/a
+reversible: true
+rationale: "Founder approval in chat, quoted in the question and evidence."
+review_sampled: true
+decided_by:
+  agent: Claude Code (Claude Opus 5.5)
+  pipeline: founder approval in chat, recorded by hand
+  ruleset: docs/ai-change-gates.md section 1
+calibration_log:
+  deterministic_gates_all_pass: true
+  fired_rule_count: 0
+  rule_ids_fired: []
+  precedent_distance: null
+  top_precedent_id: dec-20261114-284
+  top_precedent_status: founder-ruled
+  founder_resolution:
+    verdict: approved
+    at: 2026-12-01
+    by: founder
+    note: 'Founder approval in chat, 1 December 2026: "Yes, approve" (the plan with the recommendations on card-only scope, the Gemini route and parallel lanes)'
+  founder_override: false
+  calibration_weight: 1
