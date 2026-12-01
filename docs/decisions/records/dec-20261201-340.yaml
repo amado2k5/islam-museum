@@ -1,0 +1,41 @@
+id: dec-20261201-340
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 3f632359a89e
+lane: "web-sources"
+class: "dates"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "Lane web-sources (30 Nov 2026): may a person record that has no died (or no born) field gain one from its own Wikidata item (the QID already on the record) when, at the item revision recorded in docs/audit/data/dates-wikidata-ledger.json, the P570 (or P569) statement has a single value at its best rank and carries a reference other than an import from a Wikimedia project (P248 stated in or P854 reference URL), the item's label agrees with our label, the Gregorian or Julian date is written as EDTF with its calendar and the Wikidata precision, the Hijri string is a derived conversion only when the precision is day, the note names the QID, property and revision, and source/wikidata is cited; statements with two or more differing values, no reference, or only an import reference are not used and are left as gaps."
+options:
+  - "add the referenced single-value date as above, leave the rest as gaps"
+  - "hold all for the founder"
+evidence:
+  - "docs/delegation/wikipedia-broad-rule-proposal.md (founder approval 26 Oct 2026: Wikidata facts from a recorded revision, cited and ledgered)"
+  - "AGENTS.md Sources: Wikipedia and Wikidata are sources for entity facts including dates; conversions marked derived"
+  - "docs/audit/data/dates-wikidata-ledger.json (13 Nov 2026 pass, 3904 entries)"
+  - "data/source/wikidata.yaml reliability_note"
+status: decided
+step: rule
+decision: "never guess an external id: if the QID or identifier cannot be confirmed from a live source, omit the field and state the gap in provenance — the wave-1 fail-closed precedent"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-external-id-failclosed): wave-2 commit: 'the gap is stated in the provenance rather than guessed'."
+rule: "wave-2 commit: 'the gap is stated in the provenance rather than guessed'"
+rule_id: "rule-external-id-failclosed"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-external-id-failclosed
+chain:
+  depth: 0
+  root_id: "rule:rule-external-id-failclosed"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "eaa12b9883294568"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-external-id-failclosed"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
