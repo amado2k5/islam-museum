@@ -2201,9 +2201,9 @@ books:
     physical: {pages: 104}
     ocr: {state: complete, failed_pages: 104, unzipped_location: ocr/al-azhar-magmaa/رسالة في المعرفات.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-104]}
+    ingestion: {state: ingested, graph_ids: [work/risala-fi-al-muarrifat, source/risala-fi-al-muarrifat-azhar-2025, person/muhammad-abd-al-halim-al-safti]}
+    completion: ingested
     unverified:
     - author
     - edition
