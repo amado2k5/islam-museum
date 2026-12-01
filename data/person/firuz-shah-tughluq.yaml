@@ -21,11 +21,11 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/mongol-post-mongol]
-born: { edtf: "1309", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam Agrees with Wikidata Q455442 (P569, a statement without a reference), item revision 2532453183, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1388", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam Confirmed on 13 November 2026 against Wikidata Q455442 (P570, a statement with a reference), item revision 2532453183.", sources: [source/wikidata] }
+born: { edtf: "1309", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam Agrees with Wikidata Q455442 (P569, a statement without a reference), item revision 2532453183, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'FÎRÛZ ŞAH TUĞLUK' by Orhan F. Köprülü (https://islamansiklopedisi.org.tr/firuz-sah-tugluk, read 1 December 2026) gives 707 (1307); the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1388", hijri: "0790", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam Confirmed on 13 November 2026 against Wikidata Q455442 (P570, a statement with a reference), item revision 2532453183. The TDV İslâm Ansiklopedisi article 'FÎRÛZ ŞAH TUĞLUK' by Orhan F. Köprülü (https://islamansiklopedisi.org.tr/firuz-sah-tugluk, read 1 December 2026) prints 790 (1388) in its heading and says that his grave is at Hauz Khas near Delhi.", sources: [source/tdv-firuz-sah-tugluk, source/wikidata] }
 relations:
   - { type: lived_in, target: place/delhi, confidence: low, note: "Associated with دلهي per the record's own summary text; relation type pending review.", sources: [source/tarikh-islam-hasan-ibrahim] }
-sources: [source/tarikh-islam-hasan-ibrahim, source/biblissima]
+sources: [source/tarikh-islam-hasan-ibrahim, source/biblissima, source/tdv-firuz-sah-tugluk]
 external_ids:
   wikidata: Q455442
   biblissima: "Q232279"
