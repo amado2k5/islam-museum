@@ -1,0 +1,41 @@
+id: dec-20261201-400
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: dc243749e3e2
+lane: "microsd-books"
+class: "identity"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "Are the birth year 1856 and death year 1923 on the person record person/muhammad-abd-al-daim-al-jundi the dates of the same man the record describes, and if not, should those two date fields be removed from the record (keeping the record, its name and everything else unchanged) with a note saying the values were withdrawn because they belong to someone else?"
+options:
+  - "remove born and died from the record, add a note that they were withdrawn, keep the record otherwise unchanged"
+  - "keep the dates as they are"
+evidence:
+  - "the record describes the Secretary-General of the Islamic Research Academy of al-Azhar who wrote the foreword of the 2025 reprint of 'Usul al-tarbiya wa-l-ta'lim fi l-Qur'an al-karim wa-l-Sunna al-nabawiyya' (source/usul-al-tarbiya-azhar)"
+  - "page image of that book, PDF p. 10 (printed p. 10), checked 1 Dec 2026: signature 'أ.د/ محمد عبد الدايم الجندي، الأمين العام لمجمع البحوث الإسلامية' dated 'تحريرًا في: 18 جمادى الأولى 1447هـ / 9 نوفمبر 2025م' — a man signing in November 2025 cannot have died in 1923"
+  - "the dates were added by a bulk date-enrichment commit (140db05eade, 9 Nov 2026) with the note 'Date-enrichment pass; source: al-A'lam'; they are marked derived and cite no page"
+  - "al-Zirikli, al-A'lam (local OpenITI text, Shamela0012286): no entry for Muhammad Abd al-Da'im al-Jundi; no al-Jundi entry there carries 1856-1923 (entries found: Amin b. Khalid 1766-1841, Amin b. Muhammad 1814-1878, Muhammad Abd al-Hadi 1873-1944, Ali b. al-Sayyid 1900-1973, Muhammad Salim 1881-1955, Muhyi al-Din b. Hafiz 1880-1956), so the values match neither this man nor a traceable entry"
+status: decided
+step: rule
+decision: "exclusion is a ruling, not an absence to fill: an item excluded from the catalogue stays excluded unless a new founder ruling reverses it — do not resurrect it; a judge that helpfully re-adds an excluded person has made a worse error than a wrong field value"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-excluded-absent): Muse doctrine §3.4: Hasdai ibn Shaprut, Raja Todar Mal, Birbal excluded — 'inclusion itself was the error'."
+rule: "Muse doctrine §3.4: Hasdai ibn Shaprut, Raja Todar Mal, Birbal excluded — 'inclusion itself was the error'"
+rule_id: "rule-excluded-absent"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-excluded-absent
+chain:
+  depth: 0
+  root_id: "rule:rule-excluded-absent"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "ec87bda98fac849e"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-excluded-absent"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
