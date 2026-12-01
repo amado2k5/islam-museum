@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/gunpowder-empires]
-died: { edtf: "1765", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Ibn Bishr ('Unwan al-Majd) Agrees with Wikidata Q1319659 (P570, a statement without a reference), item revision 2564050172, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1765-09-16", hijri: "1179-03-30", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2; Ibn Bishr ('Unwan al-Majd) Agrees with Wikidata Q1319659 (P570, a statement without a reference), item revision 2564050172, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'MUHAMMED b. SUÛD' by Seyyid Muhammed eş-Şâhid (https://islamansiklopedisi.org.tr/muhammed-b-suud, read 1 December 2026): 30 Rabi' al-Awwal 1179 (16 September 1765), at Diriyah, where he was buried; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date.", sources: [source/tdv-muhammed-b-suud, source/wikidata] }
 occupations:
   - job: job/emir
     kind: primary
@@ -31,8 +31,8 @@ occupations:
 relations:
   - { type: born_in, target: place/diriyah, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q277505)" }
   - { type: buried_in, target: place/al-oud-cemetery, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q4165313)" }
-  - { type: died_in, target: place/diriyah, confidence: medium, note: "Al-Zirikli, al-A'lam vol. 6 p. 138: died in Diriyah.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+  - { type: died_in, target: place/diriyah, confidence: medium, note: "Al-Zirikli, al-A'lam vol. 6 p. 138: died in Diriyah.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-muhammed-b-suud] }
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-muhammed-b-suud]
 external_ids:
   wikidata: Q1319659
   viaf: "78360252"

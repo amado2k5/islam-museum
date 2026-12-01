@@ -19,13 +19,13 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
 themes: [spirituality-and-sufism]
-born: { edtf: "1352", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q3777281 (P569, a statement without a reference), item revision 2554181542, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1430", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q3777281 (P570, a statement without a reference), item revision 2554181542, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1352", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q3777281 (P569, a statement without a reference), item revision 2554181542, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'HACI BAYRÂM-ı VELÎ' by Nihat Azamat (https://islamansiklopedisi.org.tr/haci-bayram-i-veli, read 1 December 2026) says that he was born at Ankara in the first half of the fourteenth century, in the reign of Orhan Gazi, and reports Mehmet Ali Ayni's estimate of 753 (1352); the value here is kept.", sources: [source/wikidata] }
+died: { edtf: "1430", hijri: "0833", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q3777281 (P570, a statement without a reference), item revision 2554181542, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'HACI BAYRÂM-ı VELÎ' by Nihat Azamat (https://islamansiklopedisi.org.tr/haci-bayram-i-veli, read 1 December 2026) gives 833 (1430), at Ankara, at an age of about ninety, with burial beside the mosque named after him that he had built a few years before his death.", sources: [source/tdv-haci-bayram-i-veli, source/wikidata] }
 relations:
-  - { type: born_in, target: place/ankara, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/ankara, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/ankara, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-haci-bayram-i-veli] }
+  - { type: died_in, target: place/ankara, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-haci-bayram-i-veli] }
   - { type: buried_in, target: place/ankara, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-haci-bayram-i-veli]
 external_ids:
   wikidata: Q3777281
   viaf: "45245263"

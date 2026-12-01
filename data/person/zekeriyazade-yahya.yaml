@@ -25,18 +25,20 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
 born:
-  edtf: "1561"
-  hijri: "0969"
-  precision: year
+  edtf: "1561-10"
+  hijri: "0969-02"
+  precision: month
   status: debated
-  sources: [source/teis-seyhulislam-yahya, source/wikipedia-zekeriyazade-yahya-efendi]
-  note: "The birth year is debated: the TEIS entry gives 960/1552 in some sources and 969/1561 in others, and follows the testimony of contemporaries for 1561; the Turkish article likewise gives 1561, at Istanbul. The German article's 1552 (at Ankara) is the same 960 AH reading under another conversion and is not followed; the queue's 1553 is that same year again. The record follows 969/1561."
+  calendar: julian
+  note: "The birth year is debated: the TEIS entry gives 960/1552 in some sources and 969/1561 in others, and follows the testimony of contemporaries for 1561; the Turkish article likewise gives 1561, at Istanbul. The German article's 1552 (at Ankara) is the same 960 AH reading under another conversion and is not followed; the queue's 1553 is that same year again. The record follows 969/1561. Month from the TDV İslâm Ansiklopedisi article 'YAHYÂ EFENDİ, Zekeriyyâzâde' by Bayram Ali Kaya (https://islamansiklopedisi.org.tr/yahya-efendi-zekeriyyazade, read 1 December 2026): Safar 969 (October 1561), at Istanbul, with the report of 960 (1553) noted beside it; the year agrees with the earlier date. The Hijri month is the one the article prints; the tabular conversion puts the start of Safar 969 on 11 October 1561 (Julian)."
+  sources: [source/tdv-yahya-efendi-zekeriyyazade, source/teis-seyhulislam-yahya, source/wikipedia-zekeriyazade-yahya-efendi]
 died:
-  edtf: "1644"
-  hijri: "1053"
-  precision: year
-  sources: [source/teis-seyhulislam-yahya, source/wikipedia-zekeriyazade-yahya-efendi]
-  note: "Died at Istanbul on 18 Dhu'l-Hijja 1053 / 27 February 1644 (TEIS), still holding the Shaykh al-Islamate in his third term, and was buried in the cemetery of his father Bayramzade Zekeriya Efendi's medrese by Sultan Selim."
+  edtf: "1644-02-27"
+  hijri: "1053-12-18"
+  precision: day
+  calendar: gregorian
+  note: "Died at Istanbul on 18 Dhu'l-Hijja 1053 / 27 February 1644 (TEIS), still holding the Shaykh al-Islamate in his third term, and was buried in the cemetery of his father Bayramzade Zekeriya Efendi's medrese by Sultan Selim. Day from the TDV İslâm Ansiklopedisi article 'YAHYÂ EFENDİ, Zekeriyyâzâde' by Bayram Ali Kaya (https://islamansiklopedisi.org.tr/yahya-efendi-zekeriyyazade, read 1 December 2026): 18 Dhu al-Hijja 1053 (27 February 1644), after his health had failed under the slanders and accusations of Sultan Ibrahim's reign, with burial in the cemetery of the madrasa his father had built near the Sultan Selim mosque at Fatih Çarşamba; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date."
+  sources: [source/tdv-yahya-efendi-zekeriyyazade, source/teis-seyhulislam-yahya, source/wikipedia-zekeriyazade-yahya-efendi]
 occupations:
   - job: job/alim
     kind: primary
@@ -60,10 +62,10 @@ occupations:
     sources: [source/wikipedia-zekeriyazade-yahya-efendi, source/wikipedia-de-zekeriyazade-yahya, source/teis-seyhulislam-yahya, source/wikidata-zekeriyazade-yahya, source/dawlat-uthmaniyya-salabi]
 relations:
   - {type: child_of, target: person/bayramzade-zekeriya-efendi, sources: [source/teis-seyhulislam-yahya, source/wikipedia-zekeriyazade-yahya-efendi]}
-  - {type: born_in, target: place/istanbul, sources: [source/teis-seyhulislam-yahya, source/wikipedia-zekeriyazade-yahya-efendi]}
+  - {type: born_in, target: place/istanbul, sources: [source/teis-seyhulislam-yahya, source/wikipedia-zekeriyazade-yahya-efendi, source/tdv-yahya-efendi-zekeriyyazade]}
   - {type: died_in, target: place/istanbul, sources: [source/teis-seyhulislam-yahya, source/wikipedia-zekeriyazade-yahya-efendi]}
   - {type: buried_in, target: place/istanbul, sources: [source/teis-seyhulislam-yahya]}
-sources: [source/wikipedia-zekeriyazade-yahya-efendi, source/wikipedia-de-zekeriyazade-yahya, source/teis-seyhulislam-yahya, source/wikidata-zekeriyazade-yahya, source/dawlat-uthmaniyya-salabi]
+sources: [source/wikipedia-zekeriyazade-yahya-efendi, source/wikipedia-de-zekeriyazade-yahya, source/teis-seyhulislam-yahya, source/wikidata-zekeriyazade-yahya, source/dawlat-uthmaniyya-salabi, source/tdv-yahya-efendi-zekeriyyazade]
 external_ids:
   wikidata: Q187243
 provenance:

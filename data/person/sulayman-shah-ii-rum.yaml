@@ -20,10 +20,10 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
-died: { edtf: "1204", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam (EI2) Agrees with Wikidata Q61595 (P570, a statement without a reference), item revision 2553980302, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1204-07-06", hijri: "0600-11-06", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Encyclopaedia of Islam (EI2) Agrees with Wikidata Q61595 (P570, a statement without a reference), item revision 2553980302, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'SÜLEYMAN ŞAH II' by Selim Kaya (https://islamansiklopedisi.org.tr/suleyman-sah-ii, read 1 December 2026): 6 Dhu al-Qa'da 600 (6 July 1204), with burial at Konya in the tomb adjoining the Alaeddin Mosque; the article notes that the sources differ on the cause and place of his death (Ibn Bibi: at Konya, of grief after his Georgian campaign; another report: of colic somewhere between Malatya and Konya); the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-suleyman-sah-ii, source/wikidata] }
 relations:
-  - { type: buried_in, target: place/al-eddin-mosque, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q2620007)" }
-sources: [source/kamil-ibn-al-athir, source/nomisma, source/wikidata]
+  - { type: buried_in, target: place/al-eddin-mosque, sources: [source/wikidata, source/tdv-suleyman-sah-ii], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q2620007)" }
+sources: [source/kamil-ibn-al-athir, source/nomisma, source/wikidata, source/tdv-suleyman-sah-ii]
 external_ids:
   wikidata: Q61595
   nomisma: "rukn_al-din_sulayman_ii"
