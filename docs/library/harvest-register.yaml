@@ -1783,9 +1783,9 @@ books:
     physical: {pages: 107}
     ocr: {state: complete, failed_pages: 107, unzipped_location: ocr/al-azhar-magmaa/بحوث إسلامية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-107]}
+    ingestion: {state: ingested, graph_ids: [work/buhuth-islamiyya-draz, source/buhuth-islamiyya-draz-azhar-2017, person/muhammad-abd-allah-draz]}
+    completion: ingested
     unverified:
     - author
     - edition
