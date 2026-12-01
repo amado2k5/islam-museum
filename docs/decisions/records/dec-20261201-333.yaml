@@ -1,0 +1,39 @@
+id: dec-20261201-333
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 9b6f9e72e94e
+lane: "microsd-books"
+class: "inclusion"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Should a new person record be created for Muhammad Abu al-Su'ud al-Siba'i al-Adawi (died 1268 AH per the edition's title page and biography), author of Bidayat al-Murid, with faith and school left unknown because the Maliki and Khalwati labels come from one source (the 2025 edition's title page and biography), a student_of relation to Abd Allah al-Sharqawi stated by that biography, and no birth date?"
+options:
+  - "create the person record with the edition's facts, faith unknown, student_of person/abd-allah-al-sharqawi"
+  - "do not create a person record; name the author only in the work's prose"
+evidence:
+  - "source/bidayat-al-murid-azhar-2025 pp. 1, 2, 11-16"
+  - "AGENTS.md (a person's faith is recorded only with its basis, never inferred)"
+status: decided
+step: rule
+decision: "a person's tradition/madhhab/sect is attested only by cited biographical evidence, in descending strength: explicit self-designation; an explicit rijal/tabaqat label («حنفي»/«شافعي»/«شيعي»/«معتزلي»…); inclusion in a single-school tabaqat; the person's own works; rijal-corpus membership and narrator relations; teachers/students/isnads; geography/era as context only, never proof. A judge, model or dataset recommendation (local LLM, islamlab, Wikidata, any aggregator) is a proposal, never an attestation — it may corroborate but cannot satisfy the source requirement alone, and disagreements are audited harder than agreements. Contested markers («يُرمى بالتشيع», «مائل إلى», accusation tags) stay contested/unverified — never flatten to a definitive label. Name, family, birthplace and assumed milieu never count. Doubt resolves to unknown/unverified."
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-tradition-attestation): docs/decisions/tradition-taxonomy.md (evidence hierarchy + defect-tag vocabulary, Muse+Gemini research merged 8 Nov 2026) + rule-faith-two-source + rule-faith-basis."
+rule: "docs/decisions/tradition-taxonomy.md (evidence hierarchy + defect-tag vocabulary, Muse+Gemini research merged 8 Nov 2026) + rule-faith-two-source + rule-faith-basis"
+rule_id: "rule-tradition-attestation"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-tradition-attestation
+chain:
+  depth: 0
+  root_id: "rule:rule-tradition-attestation"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "fa60778479d3bc8e"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-tradition-attestation"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
