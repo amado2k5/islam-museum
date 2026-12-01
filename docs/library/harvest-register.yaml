@@ -947,9 +947,9 @@ books:
     physical: {pages: 224}
     ocr: {state: complete, failed_pages: 224, unzipped_location: ocr/al-azhar-magmaa/أصول التربية والتعليم في القرآن الكريم والسنة النبوية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/usul-al-tarbiya-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1057,9 +1057,9 @@ books:
     physical: {pages: 159}
     ocr: {state: complete, failed_pages: 159, unzipped_location: ocr/al-azhar-magmaa/الأزهر في الف عام.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/azhar-thousand-years-awf]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1123,9 +1123,9 @@ books:
     physical: {pages: 203}
     ocr: {state: complete, failed_pages: 203, unzipped_location: ocr/al-azhar-magmaa/الإسلام عقيدة وشريعة.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-islam-aqida-wa-shariah-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1145,9 +1145,9 @@ books:
     physical: {pages: 152}
     ocr: {state: complete, failed_pages: 152, unzipped_location: ocr/al-azhar-magmaa/الإسلام فطرة الله.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-islam-fitrat-allah-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1167,9 +1167,9 @@ books:
     physical: {pages: 126}
     ocr: {state: complete, failed_pages: 126, unzipped_location: ocr/al-azhar-magmaa/الإسلام كما يراه الأوروبيون.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-islam-kama-yarahu-al-urubiyyun-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1189,9 +1189,9 @@ books:
     physical: {pages: 244}
     ocr: {state: complete, failed_pages: 244, unzipped_location: ocr/al-azhar-magmaa/الإشاعات الكاذبة وكيف حاربها الإسلام.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-ishaat-al-kadhiba-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1233,9 +1233,9 @@ books:
     physical: {pages: 212}
     ocr: {state: complete, failed_pages: 212, unzipped_location: ocr/al-azhar-magmaa/الاستشراق والخلفية الفكرية للصراع الحضاري.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-istishraq-wal-khalfiyya-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1255,9 +1255,9 @@ books:
     physical: {pages: 153}
     ocr: {state: complete, failed_pages: 153, unzipped_location: ocr/al-azhar-magmaa/الاسلام دين عام خالد.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-islam-din-amm-khalid-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1607,9 +1607,9 @@ books:
     physical: {pages: 188}
     ocr: {state: complete, failed_pages: 188, unzipped_location: ocr/al-azhar-magmaa/القدس بين اليهودية والإسلام.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-quds-bayn-al-yahudiyya-wal-islam-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1695,9 +1695,9 @@ books:
     physical: {pages: 148}
     ocr: {state: complete, failed_pages: 148, unzipped_location: ocr/al-azhar-magmaa/المتون العلمية وأثرها في التربية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/al-mutun-al-ilmiyya-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -1827,9 +1827,9 @@ books:
     physical: {pages: 139}
     ocr: {state: complete, failed_pages: 139, unzipped_location: ocr/al-azhar-magmaa/بيت المقدس في الاسلام.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/bayt-al-maqdis-fi-al-islam-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2091,9 +2091,9 @@ books:
     physical: {pages: 170}
     ocr: {state: complete, failed_pages: 170, unzipped_location: ocr/al-azhar-magmaa/رحلة الإمام الأكبر إلى إندونسيا.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/rihla-imam-akbar-indonesia-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2223,9 +2223,9 @@ books:
     physical: {pages: 96}
     ocr: {state: complete, failed_pages: 96, unzipped_location: ocr/al-azhar-magmaa/رسالة في تحقيق صفة الكلام.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-96]}
+    ingestion: {state: ingested, graph_ids: [work/risala-fi-tahqiq-sifat-al-kalam, source/risala-tahqiq-sifat-al-kalam-azhar-2025, person/ibrahim-umar-masud]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2729,9 +2729,9 @@ books:
     physical: {pages: 198}
     ocr: {state: complete, failed_pages: 198, unzipped_location: ocr/al-azhar-magmaa/محمد القائد الأعلى عبد المجيد هندي.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/muhammad-qaid-al-aala-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2905,9 +2905,9 @@ books:
     physical: {pages: 383}
     ocr: {state: complete, failed_pages: 383, unzipped_location: ocr/al-azhar-magmaa/من الفلسفة اليونانية إلى الفلسفة الحديثة.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/min-al-falsafa-al-yunaniyya-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2949,9 +2949,9 @@ books:
     physical: {pages: 216}
     ocr: {state: complete, failed_pages: 216, unzipped_location: ocr/al-azhar-magmaa/منهج القرآن في بناء المجتمع  .txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/azhar-quran-building-society-shaltut]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2971,9 +2971,9 @@ books:
     physical: {pages: 57}
     ocr: {state: complete, failed_pages: 57, unzipped_location: ocr/al-azhar-magmaa/منهج توثيق السنة النبوية الشريفة.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/manhaj-tawthiq-al-sunna-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2993,9 +2993,9 @@ books:
     physical: {pages: 291}
     ocr: {state: complete, failed_pages: 291, unzipped_location: ocr/al-azhar-magmaa/مهمة الاسلام.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/muhimmat-al-islam-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -3037,9 +3037,9 @@ books:
     physical: {pages: 117}
     ocr: {state: complete, failed_pages: 117, unzipped_location: ocr/al-azhar-magmaa/نشأة الفقه الاجتهادي وأطواره.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/nashat-al-fiqh-al-ijtihadi-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -3059,9 +3059,9 @@ books:
     physical: {pages: 545}
     ocr: {state: complete, failed_pages: 545, unzipped_location: ocr/al-azhar-magmaa/نظرات فى التجديد.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/nazarat-fi-al-tajdid-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -3081,9 +3081,9 @@ books:
     physical: {pages: 176}
     ocr: {state: complete, failed_pages: 176, unzipped_location: ocr/al-azhar-magmaa/نظرات في الاسلام .txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined}
+    ingestion: {state: ingested, graph_ids: [source/nazarat-fi-al-islam-azhar]}
+    completion: ingested
     unverified:
     - author
     - edition
