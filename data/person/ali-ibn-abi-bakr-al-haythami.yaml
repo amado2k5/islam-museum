@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/mongol-post-mongol]
-sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/wikidata]
+sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/wikidata, source/tdv-heysemi]
 external_ids:
   wikidata: Q4725309
   viaf: "90041302"
@@ -32,7 +32,8 @@ provenance:
 status:
   review: published
   completeness: 1
-born: { edtf: "1335", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Agrees with Wikidata Q4725309 (P569, a statement without a reference), item revision 2559132654, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1405", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Agrees with Wikidata Q4725309 (P570, a statement without a reference), item revision 2559132654, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1335", hijri: "0735-07", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Agrees with Wikidata Q4725309 (P569, a statement without a reference), item revision 2559132654, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'HEYSEMÎ' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/heysemi, read 1 December 2026) gives Rajab 735 (March 1335), in the Sahra between Fustat and the Muqattam hills in Egypt.", sources: [source/tdv-heysemi, source/wikidata] }
+died: { edtf: "1405-03-31", hijri: "0807-09-29", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Agrees with Wikidata Q4725309 (P570, a statement without a reference), item revision 2559132654, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'HEYSEMÎ' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/heysemi, read 1 December 2026): 29 Ramadan 807 (31 March 1405), at Cairo, buried outside the Bab al-Barqiyya; the article holds that the 19 Ramadan found in some sources comes from a misreading. The year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-heysemi, source/wikidata] }
 relations:
-  - { type: lived_in, target: place/cairo, note: "From text: of Cairo", sources: [source/shadharat-dhahab, source/daw-lami-jil-1992], confidence: low }
+  - { type: lived_in, target: place/cairo, note: "From text: of Cairo", sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/tdv-heysemi], confidence: low }
+  - { type: died_in, target: place/cairo, sources: [source/tdv-heysemi] }
