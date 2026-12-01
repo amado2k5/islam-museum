@@ -5,8 +5,8 @@ names:
   - { kind: full, lang: ar, value: "يوسف بن الزكي عبد الرحمن بن يوسف بن علي بن عبد الملك بن أبي الزهر القضاعي الكلبي المزي" }
   - { kind: kunya, lang: ar, value: "أبو الحجاج" }
 gender: male
-born: { edtf: "1256-05-07~", hijri: "0654-04-10", calendar: julian, precision: day, status: tradition, derived: true, sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993] }
-died: { edtf: "1341-07-28~", hijri: "0742-02-12", calendar: julian, precision: day, status: tradition, derived: true, sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993] }
+born: { edtf: "1256-05-07~", hijri: "0654-04-10", calendar: julian, precision: day, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'MİZZÎ, Yûsuf b. Abdurrahman' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/mizzi-yusuf-b-abdurrahman, read 1 December 2026) gives the same day, 10 Rabi' al-Akhir 654 (7 May 1256), near Aleppo.", sources: [source/tdv-mizzi-yusuf-b-abdurrahman, source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993] }
+died: { edtf: "1341-07-28~", hijri: "0742-02-12", calendar: julian, precision: day, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'MİZZÎ, Yûsuf b. Abdurrahman' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/mizzi-yusuf-b-abdurrahman, read 1 December 2026) says he caught the plague in Damascus on 12 Safar 742 (28 July 1341), the day held here, and died within a few days; the value here is kept and the article's reading is recorded beside it.", sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993] }
 roles: [scholar, muhaddith]
 traditions: [sunni]
 summary:
@@ -22,9 +22,9 @@ themes: [scripture-and-its-sciences]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq, egypt-nile]
 relations:
-  - { type: buried_in, target: place/sufism-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: born_in, target: place/aleppo, sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
-  - { type: died_in, target: place/damascus, sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993] }
+  - { type: buried_in, target: place/sufism-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mizzi-yusuf-b-abdurrahman] }
+  - { type: born_in, target: place/aleppo, sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/tdv-mizzi-yusuf-b-abdurrahman] }
+  - { type: died_in, target: place/damascus, sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993, source/tdv-mizzi-yusuf-b-abdurrahman] }
   - { type: student_of, target: person/al-nawawi, sources: [source/durar-kamina-jil-1993] }
   - { type: authored, target: work/tahdhib-al-kamal, sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
   - { type: authored, target: work/tuhfat-al-ashraf, sources: [source/encyclopaedia-of-islam-2, source/tarikh-islam-dhahabi] }
@@ -40,7 +40,7 @@ external_ids:
   wikidata: Q3607449
   viaf: "16163574"
   openiti: "0742Mizzi"
-sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993, source/tabaqat-shafiiyya-subki, source/encyclopaedia-of-islam-2, source/al-bidaya-wal-nihaya, source/wikidata, source/openiti-corpus]
+sources: [source/tarikh-islam-dhahabi, source/durar-kamina-jil-1993, source/tabaqat-shafiiyya-subki, source/encyclopaedia-of-islam-2, source/al-bidaya-wal-nihaya, source/wikidata, source/openiti-corpus, source/tdv-mizzi-yusuf-b-abdurrahman]
 provenance:
   layer: own-research
   source: "al-Dhahabi, Tarikh al-Islam (Dhayl) s.a. 742, printed pp. 486-493 (harvest OCR); Ibn Hajar, al-Durar al-Kamina (Dar al-Jil 1993) 4/457-461 (harvest OCR); Encyclopaedia of Islam 2nd ed. vol. 7 art. al-Mizzi (G.H.A. Juynboll), printed pp. 240-241; Taj al-Din al-Subki, Tabaqat al-Shafi'iyya al-Kubra j.10 printed pp. 395-430 (harvest scan); Ibn Kathir, al-Bidaya wa-l-Nihaya s.a. 740 p. 204"
