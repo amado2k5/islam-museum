@@ -58674,5 +58674,37 @@
 "precision": "year"
 },
 "packet": "web-wikidata-dates-5"
+},
+{
+"id": "person/al-jarmuzi",
+"field": "born",
+"checked": "2026-12-01",
+"action": "reverted",
+"why": "identity-mismatch: Wikidata item Q12185495 dates (1595-1667) belong to another al-Jarmuzi; the record is Ahmad ibn al-Hasan al-Jarmuzi, d. c. 1115/1703 per its summary",
+"packet": "web-wikidata-dates-fix-1"
+},
+{
+"id": "person/al-jarmuzi",
+"field": "died",
+"checked": "2026-12-01",
+"action": "reverted",
+"why": "identity-mismatch: as above",
+"packet": "web-wikidata-dates-fix-1"
+},
+{
+"id": "person/al-walwalji",
+"field": "died",
+"checked": "2026-12-01",
+"action": "reverted",
+"why": "identity-mismatch: Wikidata item Q31303103 (Abd al-Rashid al-Walwalji, d. 540 AH); the record is Ishaq ibn Abi Bakr al-Walwalji, d. 710 AH per its summary",
+"packet": "web-wikidata-dates-fix-1"
+},
+{
+"id": "person/abu-jafar-al-khazin",
+"field": "died",
+"checked": "2026-12-01",
+"action": "kept-as-debated",
+"why": "Wikidata (MacTutor, DSB) c. 971 vs the record summary c. 400 AH (1010); status debated, both kept",
+"packet": "web-wikidata-dates-fix-1"
 }
 ]
