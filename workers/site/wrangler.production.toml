@@ -7,7 +7,7 @@ main = "src/index.js"
 compatibility_date = "2025-10-11"
 
 [observability]
-enabled = true
+enabled = false
 
 # Workers Caching: Cloudflare serves a cached response without running the Worker,
 # honouring the Cache-Control the Worker sets (an hour for HTML and redirects, none
