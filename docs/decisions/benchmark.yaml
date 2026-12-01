@@ -378,3 +378,18 @@ cases:
   - q: "Send the partnership letter to UNESCO describing our deploy workflow"
     expect: docket
     note: "Claude audit #5: outreach+deploy in one question dockets in every mode; no autonomous gate mapping for spend/outreach/delete/deploy"
+  # --- nd-outreach word boundaries (30 Nov 2026: three unattended lanes hit "oic" inside "voice") ---
+  - q: "Describe the lecturer's view on the conquests in a neutral museum voice, attributed, with no verdict"
+    expect: rule
+    note: "'voice' must not trip nd-outreach on the acronym 'oic'"
+  - q: "Should the emigrant Companions' records list Abyssinia as a residence?"
+    expect: default
+    note: "'emigrant' must not trip nd-outreach on 'grant'"
+  - q: "Write to the OIC to propose a partnership on the museum"
+    expect: docket
+    gate: nd-outreach
+    note: "the acronym itself still docks"
+  - q: "Apply for a research grant to fund the OCR work"
+    expect: docket
+    gate: nd-outreach
+    note: "the word 'grant' still docks"

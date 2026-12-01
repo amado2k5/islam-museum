@@ -153,6 +153,8 @@ async function main(): Promise<void> {
   const viewctl = el("div", { class: "viewctl", id: "viewctl" });
   const plan = el("section", { class: "plan", id: "plan", hidden: true, ariaLabel: t("plan_title") });
   const helpDialog = el("dialog", { class: "sheet", id: "help" });
+  /** A sheet opened takes the keyboard to its first control, so the first Tab stays inside it (release check, 1 December 2026). */
+  const focusFirst = (d: HTMLDialogElement) => ((d.querySelector("button.primary:not([disabled])") ?? d.querySelector("button:not([disabled]), a[href], select, input, [tabindex='0']")) as HTMLElement | null)?.focus({ preventScroll: true });
   const outcomeDialog = el("dialog", { class: "sheet", id: "outcome" });
   const briefDialog = el("dialog", { class: "sheet", id: "brief" });
   hud.append(bar, side, tools, actions, viewctl, plan, helpDialog, outcomeDialog, briefDialog);
@@ -381,6 +383,7 @@ async function main(): Promise<void> {
     ];
     briefDialog.replaceChildren(...parts.filter((n): n is HTMLElement => n !== null));
     if (!briefDialog.open) briefDialog.showModal();
+    focusFirst(briefDialog);
     document.getElementById("brief-begin")?.focus();
   }
   function setTool(next: Tool): void {
@@ -734,6 +737,7 @@ async function main(): Promise<void> {
     };
     draw();
     helpDialog.showModal();
+    focusFirst(helpDialog);
     document.getElementById("help-close")?.focus();
   }
   /** Reloads with changed query parameters (language, graphics). The game is saved, so it comes back as it was. */
@@ -772,6 +776,7 @@ async function main(): Promise<void> {
       } })),
     );
     if (!outcomeDialog.open) outcomeDialog.showModal();
+    focusFirst(outcomeDialog);
     say(`${t(`outcome_${state.outcome}`)}. ${t(`outcome_${state.outcome}_text`)}`);
     tab = "ledger";
     renderSide();

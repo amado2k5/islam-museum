@@ -31,7 +31,7 @@ provenance:
   source: "المنتظم لابن الجوزي ⁦(ط حيدرآباد 1357، ج8، وفيات سنة 458)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
   run: lib-muntazam-350-474-batch25
-sources: [source/muntazam-ibn-al-jawzi, source/kashf-zunun-furqan, source/shadharat-dhahab, source/wikidata]
+sources: [source/muntazam-ibn-al-jawzi, source/kashf-zunun-furqan, source/shadharat-dhahab, source/wikidata, source/openiti-corpus]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
 occupations:
   - job: job/qadi
@@ -46,4 +46,4 @@ relations:
   - {confidence: medium, note: Wikidata Q1530 (P20); corroboration recommended., sources: [source/wikidata], target: place/baghdad, type: died_in}
   - {confidence: medium, note: Wikidata Q191075 (P20); corroboration recommended., sources: [source/wikidata], target: place/baghdad-governorate, type: died_in}
   - {sources: [source/kashf-zunun-furqan], target: work/al-ahkam-al-sultaniyya-abu-yala, type: authored}
-external_ids: {wikidata: Q6534226, viaf: "90053393" }
+external_ids: { wikidata: Q6534226, viaf: "90053393", openiti: "0458AbuYaclaIbnFarra" }

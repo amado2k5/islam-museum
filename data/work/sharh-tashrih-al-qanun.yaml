@@ -23,7 +23,8 @@ external_ids: { wikidata: "Q18205558" }
 inventions:
   - { invention: invention/pulmonary-circulation, relation: first-describes, sources: [source/west-2008-ibn-al-nafis] }
 tags: [tibb-browser, tibb-tashrih]
-sources: [source/sharh-tashrih-qanun-print, source/west-2008-ibn-al-nafis]
+openiti_uri: "0687IbnNafis.SharhTashrihQanun"
+sources: [source/sharh-tashrih-qanun-print, source/west-2008-ibn-al-nafis, source/openiti-corpus]
 provenance:
   layer: own-research
   source: "Sharh Tashrih al-Qanun, preface and scan pages 1, 7, 9, 35 (digital copy)"

@@ -32,7 +32,8 @@ relations:
   - { type: relies_on, target: work/kifayat-al-muntahi, sources: [source/hidaya-bakdash-v1] }
   - { type: relies_on, target: work/al-jami-al-saghir-fi-al-fiqh, sources: [source/hidaya-bakdash-v1] }
   - { type: relies_on, target: work/mukhtasar-al-quduri, sources: [source/hidaya-bakdash-v1] }
-sources: [source/hidaya-bakdash-v1, source/al-aalam]
+openiti_uri: "0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya"
+sources: [source/hidaya-bakdash-v1, source/al-aalam, source/openiti-corpus]
 external_ids: { wikidata: "Q12194651" }
 provenance:
   layer: own-research

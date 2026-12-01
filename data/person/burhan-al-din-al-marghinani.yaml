@@ -54,11 +54,12 @@ relations:
   - { type: authored, target: work/kifayat-al-muntahi, sources: [source/hidaya-bakdash-v1] }
   - { type: authored, target: work/al-tajnis-wal-mazid, sources: [source/hidaya-bakdash-v1] }
   - { type: member_of, target: group/hanafi-madhhab, sources: [source/hidaya-bakdash-v1] }
-sources: [source/hidaya-bakdash-v1, source/shadharat-dhahab, source/biblissima, source/viaf-cluster-6339279]
+sources: [source/hidaya-bakdash-v1, source/shadharat-dhahab, source/biblissima, source/viaf-cluster-6339279, source/openiti-corpus]
 external_ids:
   wikidata: Q4998760
   viaf: "6339279"
   biblissima: "Q16853"
+  openiti: "0593BurhanDinFarghaniMarghinani"
 provenance:
   layer: own-research
   source: "hidaya-bakdash-v1 pp. 8, 14-35 (editor's biography of al-Marghinani); earlier Wikidata card"

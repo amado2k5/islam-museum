@@ -13,7 +13,8 @@ summary:
 wings: []
 relations:
   - { type: authored_by, target: person/ibn-qayyim-al-jawziyya, sources: [source/kashf-zunun-furqan] }
-sources: [source/kashf-zunun-furqan, source/al-aalam]
+openiti_uri: "0751IbnQayyimJawziyya.TuhfatMawdud"
+sources: [source/kashf-zunun-furqan, source/al-aalam, source/openiti-corpus]
 external_ids: { wikidata: "Q12202205" }
 provenance:
   layer: own-research

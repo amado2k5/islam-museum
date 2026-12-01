@@ -186,3 +186,18 @@ export function practiceRegions(pack: AtlasPack): string[] {
   }
   return [...n].filter(([, s]) => s.size >= ROUNDS_PER_GAME).sort((a, b) => b[1].size - a[1].size || a[0].localeCompare(b[0])).map(([g]) => g);
 }
+
+/**
+ * The archive of past days (1 December 2026): the `n` days before `todayIso`, newest first, never before the pack's
+ * schedule begins and never a day still to come.
+ */
+export function pastDays(pack: AtlasPack, todayIso: string, n = 14): string[] {
+  const out: string[] = [];
+  const [y, m, d] = todayIso.split("-").map(Number);
+  for (let k = 1; k <= n; k++) {
+    const iso = new Date(Date.UTC(y!, m! - 1, d! - k)).toISOString().slice(0, 10);
+    if (daysBetween(pack.schedule.start, iso) < 0) break;
+    out.push(iso);
+  }
+  return out;
+}

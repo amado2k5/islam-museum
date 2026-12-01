@@ -178,6 +178,71 @@
      "sha256": "0a115827914a1cd8773ee8aed84f69417171d501c376882f04b74ec3c898b052"
     }
    ]
+  },
+  {
+   "id": "natural-earth/ne2-50m-lc-sr-w",
+   "name": "Natural Earth II with Shaded Relief and Water, 1:50m (10,800 x 5,400 equirectangular)",
+   "authors": [
+    "Natural Earth (NACIS)"
+   ],
+   "licence": "public domain",
+   "page": "https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-2/",
+   "from": "naturalearthdata.com, taken from the author's raster archive github.com/nvkelso/natural-earth-raster (50m_rasters/NE2_50M_LC_SR_W/), downloaded 1 December 2026",
+   "downloaded": "2026-12-01",
+   "resolution": "10,800 x 5,400 px",
+   "file": {
+    "file": "NE2_50M_LC_SR_W.tif",
+    "bytes": 175047028,
+    "sha256": "d8616f4753a9d4cb2e02e8e1e577c103f6009c5962a07a1e445d36507c3ca52a"
+   }
+  },
+  {
+   "id": "natural-earth/ne-50m-land",
+   "name": "Natural Earth 1:50m land (coastline polygons)",
+   "authors": [
+    "Natural Earth (NACIS)"
+   ],
+   "licence": "public domain",
+   "page": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+   "from": "naturalearthdata.com S3 mirror (naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip), downloaded 1 December 2026",
+   "downloaded": "2026-12-01",
+   "file": {
+    "file": "ne_50m_land.zip",
+    "bytes": 457183,
+    "sha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162"
+   }
+  },
+  {
+   "id": "natural-earth/ne-50m-rivers-lake-centerlines",
+   "name": "Natural Earth 1:50m rivers and lake centerlines",
+   "authors": [
+    "Natural Earth (NACIS)"
+   ],
+   "licence": "public domain",
+   "page": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/",
+   "from": "naturalearthdata.com S3 mirror (naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip), downloaded 1 December 2026",
+   "downloaded": "2026-12-01",
+   "file": {
+    "file": "ne_50m_rivers_lake_centerlines.zip",
+    "bytes": 504454,
+    "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56"
+   }
+  },
+  {
+   "id": "natural-earth/ne-50m-lakes",
+   "name": "Natural Earth 1:50m lakes",
+   "authors": [
+    "Natural Earth (NACIS)"
+   ],
+   "licence": "public domain",
+   "page": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-lakes/",
+   "from": "naturalearthdata.com S3 mirror (naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip), downloaded 1 December 2026",
+   "downloaded": "2026-12-01",
+   "file": {
+    "file": "ne_50m_lakes.zip",
+    "bytes": 252615,
+    "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3"
+   }
   }
  ]
 }

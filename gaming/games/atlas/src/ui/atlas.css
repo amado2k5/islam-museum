@@ -62,3 +62,8 @@ a { color: #9fd0ff; }
   .zoom { inset-block-end: auto; inset-block-start: 64px; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; transition: none !important; } }
+
+/* The sound effects switch, beside the music's. */
+.effects-corner { position: absolute; inset-block-start: 64px; inset-inline-end: 16px; }
+.effects-corner button { padding: 6px 12px; min-block-size: 34px; background: var(--panel); color: inherit; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 10px; font: inherit; cursor: pointer; }
+.effects-corner button[aria-pressed="false"] { opacity: 0.8; }

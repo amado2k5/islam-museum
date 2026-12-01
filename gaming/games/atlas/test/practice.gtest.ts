@@ -26,3 +26,18 @@ describe("practice by era and region", () => {
     for (const i of practiceRounds(pack, "r", practiceFilter(pack, { era: null, region: g }))) expect(pack.places[pack.rounds[i]!.place]!.region).toBe(g);
   });
 });
+
+import { pastDays } from "../src/rules";
+describe("the archive of past days", () => {
+  it("lists earlier days newest first, never before the schedule starts", () => {
+    const start = pack.schedule.start;
+    const [y, m, d] = start.split("-").map(Number);
+    const later = new Date(Date.UTC(y!, m! - 1, d! + 20)).toISOString().slice(0, 10);
+    const days = pastDays(pack, later, 14);
+    expect(days).toHaveLength(14);
+    expect(days[0]! > days[13]!).toBe(true);
+    expect(days.every((x) => x < later && x >= start)).toBe(true);
+    const early = new Date(Date.UTC(y!, m! - 1, d! + 3)).toISOString().slice(0, 10);
+    expect(pastDays(pack, early, 14)).toHaveLength(3);
+  });
+});
