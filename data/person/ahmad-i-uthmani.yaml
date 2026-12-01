@@ -10,8 +10,8 @@ names:
   - { kind: full, lang: ar, value: "أحمد بن محمد الثالث" }
 roles: [sultan, caliph]
 gender: male
-born: { edtf: "1590", hijri: "0998", calendar: julian, precision: year, status: tradition, derived: false, note: "Born 22 Jumada I 998/18 April 1590 at Manisa, EI2.", sources: [source/encyclopaedia-of-islam-2] }
-died: { edtf: "1617", hijri: "1026", calendar: julian, precision: year, status: tradition, derived: false, note: "Died 23 Dhu'l-Qa'da 1026/22 November 1617, EI2.", sources: [source/encyclopaedia-of-islam-2] }
+born: { edtf: "1590", hijri: "0998", calendar: julian, precision: year, status: tradition, derived: false, note: "Born 22 Jumada I 998/18 April 1590 at Manisa, EI2. The TDV İslâm Ansiklopedisi article 'AHMED I' by Mücteba İlgürel (https://islamansiklopedisi.org.tr/ahmed-i, read 1 December 2026) gives 28 April 1590, at Manisa, while his father Mehmed III was governor of Saruhan; the year agrees, and its day differs from the day given earlier in this note.", sources: [source/tdv-ahmed-i, source/encyclopaedia-of-islam-2] }
+died: { edtf: "1617", hijri: "1026", calendar: julian, precision: year, status: tradition, derived: false, note: "Died 23 Dhu'l-Qa'da 1026/22 November 1617, EI2. The TDV İslâm Ansiklopedisi article 'AHMED I' by Mücteba İlgürel (https://islamansiklopedisi.org.tr/ahmed-i, read 1 December 2026) gives 22 November 1617, aged twenty-eight, after a stomach illness of fifty-one days.", sources: [source/tdv-ahmed-i, source/encyclopaedia-of-islam-2] }
 summary:
   ar: "أحمد الأول، السلطان العثماني الرابع عشر، ابن محمد الثالث، ولد في مَنيسا سنة 998هـ/1590م، وتولى سنة 1012هـ/1603م، وباني جامع السلطان أحمد في الميدان بإسطنبول، وتوفي سنة 1026هـ/1617م بعد مرض دام شهرين {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}."
   en: "Ahmed I, the fourteenth Ottoman sultan and son of Mehmed III, born at Manisa in 998/1590 and succeeded in 1012/1603. He built the Sultan Ahmed mosque at the Atmeydani in Istanbul, and died in 1026/1617 after a two-month illness {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}."
@@ -23,7 +23,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2, source/nomisma, source/wikidata, source/tdv-ahmed-i]
 external_ids:
   wikidata: Q114749
   nomisma: "ahmed_i"
@@ -54,5 +54,6 @@ relations:
   - { type: successor_of, target: person/mehmed-iii-uthmani, sources: [source/sicill-i-osmani] }
   - { type: lived_in, target: place/anatolia, note: "From text: Ottoman (nationality adjective); broad association, flagged for review.", sources: [source/dawlat-uthmaniyya-salabi, source/encyclopaedia-of-islam-2], confidence: low }
   - {type: commissioned, target: building/blue-mosque, sources: [source/freely-ottoman-architecture-2011], note: 'Stated in the summary of building/blue-mosque: "Ahmed I directed the architect Mehmet Agha to begin it in 1609"'}
+  - { type: born_in, target: place/manisa, sources: [source/tdv-ahmed-i] }
 story_roles:
   - { role: ruler, toward: polity/ottoman-empire, start: { edtf: "1603", calendar: julian, precision: year }, end: { edtf: "1617", calendar: julian, precision: year }, status: historical, sources: [source/sicill-i-osmani] }
