@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 Israfil est l'ange chargé de sonner de la trompette, selon les ouvrages d'exégèse coranique (tafsir) et de hadiths. Il n'est pas nommément cité dans le Coran ; en revanche, la trompette et le fait d'en sonner sont mentionnés dans des ouvrages tels que [[passage/quran-39-68|Az-Zumar 68]], [[passage/quran-78-18|An-Naba 18]], [[passage/quran-101-1|Al-Qari'a 1]] et [[passage/quran-82-1|Al-Infitar 1]]. Le nom « Israfil » est rapporté dans les ouvrages d'exégèse coranique et de hadiths, mais pas dans le Coran. {cite:tanzil-quran} {cite:tafsir-ibn-kathir}
 
 ## Dans le Coran
-- [[passage/quran-39-68|Az-Zumar 68]]: "et la trompette sonne, et quiconque est dans les cieux et sur la terre est frappé, sauf celui que Dieu veut, alors elle sonne à nouveau et ils se lèvent en regardant" — en elle les deux coups {cite:tanzil-quran}.
-- [[passage/quran-78-18|An-Naba 18]]: "un jour où la trompette est sonnée et où vous sortez en groupes" — en sonnant de la trompette {cite:tanzil-quran}.
+- [[passage/quran-39-68|Az-Zumar 68]] — en elle les deux coups {cite:tanzil-quran}.
+- [[passage/quran-78-18|An-Naba 18]] — en sonnant de la trompette {cite:tanzil-quran}.
 - [[passage/quran-101-1|Al-Qari'a 1]], [[passage/quran-101-2|Al-Qari'a 2]], [[passage/quran-101-3|Al-Qari'a 3]], [[passage/quran-101-4|Al-Qari'a 4]] et [[passage/quran-101-5|Al-Qari'a 5]] : la sourate d'Al-Qari'a sur le souffle et la frappe {cite:tanzil-quran}.
 - [[passage/quran-82-1|Al-Infitar 1]], [[passage/quran-82-2|Al-Infitar 2]], [[passage/quran-82-3|Al-Infitar 3]], et [[passage/quran-82-4|Al-Infitar 4]] : sur la fente, dans laquelle « quand le ciel est fendu » et « quand les étoiles sont dispersées » {cite:tanzil-quran}.
 - [[passage/quran-69-13|Al-Haqqa 13]], [[passage/quran-69-14|Al-Haqqa 14]], [[passage/quran-69-15|Al-Haqqa 15]], et [[passage/quran-69-16|Al-Haqqa 16]] : sur la Résurrection, dans laquelle se trouvent des scènes du Jour du Jugement {cite:tanzil-quran}.

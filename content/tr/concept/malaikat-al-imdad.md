@@ -11,8 +11,8 @@ Destek melekleri, El-Enfal 9 [[passage/quran-8-9|]], El-Enfal 12, [[passage/qura
 
 ## Kur'an'da
 - [[passage/quran-8-9|El-Enfal 9]] ve [[passage/quran-8-12|El-Enfal 12]]: "Rabbinizden yardım istediğinizde, O size cevap verdi. Gerçekten de sizi bin melekle güçlendireceğim" — ve bu melekte Bedir'e bin melek {cite:tanzil-quran} verilir.
-- [[passage/quran-3-123|El-İmran 123]], [[passage/quran-3-124|İmran 124]] ve [[passage/quran-3-125|İmran 125]]: "Ve Allah size Bedr'de aşağılanırken yardım etti..." Müminlere, 'Rabbinizin size üç bin meleği peygamber olarak güçlendirmesi yetmiyor mu?' derken—ve bu vaatte üç bin erzak vaat etti. {cite:tanzil-quran}.
-- [[passage/quran-9-25|Tevbe 25]] ve [[passage/quran-9-26|Et-Tavbe 26]]: "Gerçekten Allah sizi onurlandırdı... Hunayn gününde, kalabalık sizi memnun ettiğinde... Allah selamını Resulu'na ve müminlere gönderdi, görmediğiniz askerleri indirdi ve kâfirleri cezalandırdı." — Ve bu Hunayn {cite:tanzil-quran}.
+- [[passage/quran-3-123|El-İmran 123]], [[passage/quran-3-124|İmran 124]] ve [[passage/quran-3-125|İmran 125]] Müminlere, 'Rabbinizin size üç bin meleği peygamber olarak güçlendirmesi yetmiyor mu?' derken—ve bu vaatte üç bin erzak vaat etti. {cite:tanzil-quran}.
+- [[passage/quran-9-25|Tevbe 25]] ve [[passage/quran-9-26|Et-Tavbe 26]] — Ve bu Hunayn {cite:tanzil-quran}.
 - [[passage/quran-9-40|Tevbe 40]]: "Ve Allah'tan bir Kitap olmasaydı, aldığınız şey yüzünden size büyük bir ceza gelmiş olurdu" — bu Allah'ın yardımına işaret eder {cite:tanzil-quran}.
 
 ## Hadislerde

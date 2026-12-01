@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Dalam Al-Qur'an
-Al-Qur'an tidak menyebutkan jenis-jenis jin, tetapi menyebutkannya secara kolektif di banyak tempat. Al-Qur'an menyebutkan 'iblis' dalam kisah hoopoe Salomo ketika seorang jin berkata kepadanya, 'Aku akan membawanya kepadamu sebelum kamu bangkit dari tempatmu.' ([[passage/quran-27-39|An-Naml 39]]).
+Al-Qur'an tidak menyebutkan jenis-jenis jin, tetapi menyebutkannya secara kolektif di banyak tempat. Al-Qur'an menyebutkan 'iblis' dalam kisah hoopoe Salomo ketika seorang jin berkata kepadanya, ayat tentang janji seorang jin perkasa membawa singgasana sang Ratu sebelum Sulaiman bangkit dari duduknya ([[passage/quran-27-39|An-Naml 39]]).
 
 ## Dalam Hadits dan Biografi
 Orang-orang dari laporan dan ahli hukum menganggap jin sebagai tipe: raksasa adalah yang paling keras dan hebat, iblis disebutkan dalam catatan kuno, ghoul berkeliaran dalam penyendirian, dan cambuk serta halusinasi termasuk ribuan mereka. Mereka memberikan setiap tipe tempat tinggal dan temperamen {cite:muruj-al-dhahab} {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.

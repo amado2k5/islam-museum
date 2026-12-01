@@ -11,9 +11,9 @@ L'ange de Maryam est l'ange qui lui est apparu comme un homme bien proportionné
 
 ## L'histoire dans le Coran
 - [[passage/quran-19-16|Maryam 16]] : « Et mentionnez dans le Livre Maryam, lorsqu'elle se retira de son peuple vers un lieu oriental * Puis elle se retira d'eux, alors il la porta, et elle se retira vers un lieu voisin » — et dans celui-ci l'histoire de Maryam {cite:tanzil-quran}.
-- [[passage/quran-19-17|Mariam 17]] : « Alors nous lui avons envoyé notre esprit, et il a pris pour elle l'image d'un homme bien proportionné » — et dans cette apparence l'ange prenant forme humaine pour elle {cite:tanzil-quran}.
+- [[passage/quran-19-17|Mariam 17]] — et dans cette apparence l'ange prenant forme humaine pour elle {cite:tanzil-quran}.
 - [[passage/quran-19-18|Maryam 18]], [[passage/quran-19-19|Maryam 19]], [[passage/quran-19-20|Maryam 20]], [[passage/quran-19-21|Maryam 21]] et [[passage/quran-19-22|Maryam 22]] : dans le contexte de l'histoire de Maryam et des bonnes nouvelles {cite:tanzil-quran}.
-- [[passage/quran-3-42|Al 'Imran 42]] : « Quand les anges dirent : Ô Marie, en effet Dieu vous donne de bonnes nouvelles d'une parole de Celui dont le nom est le Messie, 'Isa fils de Marie' » — et en elle les bonnes nouvelles d''Isa {cite:tanzil-quran}.
+- [[passage/quran-3-42|Al 'Imran 42]] — et en elle les bonnes nouvelles d''Isa {cite:tanzil-quran}.
 - [[passage/quran-3-43|Al 'Imran 43]], [[passage/quran-3-44|Al 'Imran 44]], [[passage/quran-3-45|Al 'Imran 45]], [[passage/quran-3-46|Al 'Imran 46]] et [[passage/quran-3-47|Al 'Imran 47]] : dans le contexte de l'histoire de Maryam dans Al 'Imran {cite:tanzil-quran}.
 
 ## Dans les hadiths
@@ -22,7 +22,7 @@ L'ange de Maryam est l'ange qui lui est apparu comme un homme bien proportionné
 
 ## Ce qu'il lui annonça
 - « Une parole de Celui dont le nom est le Messie, 'Isa fils de Maryam' » dans [[passage/quran-3-42|Al 'Imran 42]] — c'est-à-dire, 'Isa {cite:tanzil-quran}.
-- « Qu'Il vous accorde un garçon pur » dans [[passage/quran-19-19|Maryam 19]] — c'est-à-dire 'Isa {cite:tanzil-quran}.
+- le verset sur l'annonce de Gabriel à Marie d'un garçon pur dans [[passage/quran-19-19|Maryam 19]] — c'est-à-dire 'Isa {cite:tanzil-quran}.
 - Et dans Tafsir, l'ange qui a pris forme pour elle est Jibril {cite:tafsir-ibn-kathir}.
 
 ## Avec les exégètes

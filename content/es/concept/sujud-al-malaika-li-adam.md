@@ -10,11 +10,11 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 La postración de los ángeles ante Adán es la postración que Dios ordenó a los ángeles cuando creó a Adán y lo asentó en el Paraíso, como en [[passage/quran-2-34|Al-Baqara 34]], [[passage/quran-7-11|Al-A'raf 11]], [[passage/quran-15-29|Al-Hijr 29]] y [[passage/quran-17-61|Al-Isra' 61]]. Es uno de los encuentros más claros de ángeles con humanos en el Corán {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## En el Corán
-- [[passage/quran-2-30|Al-Baqara 30]]: "Y cuando vuestro Señor dijo a los ángeles: Pongo un vicegerente en la tierra" — en él la dirección de Dios a los ángeles {cite:tanzil-quran}.
+- [[passage/quran-2-30|Al-Baqara 30]] — en él la dirección de Dios a los ángeles {cite:tanzil-quran}.
 - [[passage/quran-2-31|Al-Baqara 31]], [[passage/quran-2-32|Al-Baqara 32]], [[passage/quran-2-33|Al-Baqara 33]] y [[passage/quran-2-34|Al-Baqara 34]]: en el contexto de crear a Adán, establecerlo en el Paraíso y ordenar a los ángeles que se poststren ante él {cite:tanzil-quran}.
-- [[passage/quran-7-11|Al-A'raf 11]] y [[passage/quran-7-12|Al-A'raf 12]]: "Y cuando dijimos a los ángeles: prostratos ante Adán, y se postraron excepto Iblis, que se negó" — en ello la postración de los ángeles y la negativa de Iblis {cite:tanzil-quran}.
-- [[passage/quran-15-29|Al-Hijr 29]], [[passage/quran-15-30|Al-Hijr 30]] y [[passage/quran-15-31|Al-Hijr 31]]: "Así que cuando le había moldeado y solado en él mi espíritu, prostrad ante él * Así se postraron los ángeles, todos juntos * excepto Iblis, que se negó a estar con los postrados" {cite:tanzil-quran}.
-- [[passage/quran-17-61|Al-Isra' 61]]: "Y cuando dijimos a los ángeles: prostratos ante Adán, y ellos se postraron excepto Iblis, que dijo: ¿me prosternaré ante aquel que Hayas creado de barro?" {cite:tanzil-quran}.
+- [[passage/quran-7-11|Al-A'raf 11]] y [[passage/quran-7-12|Al-A'raf 12]] — en ello la postración de los ángeles y la negativa de Iblis {cite:tanzil-quran}.
+- [[passage/quran-15-29|Al-Hijr 29]], [[passage/quran-15-30|Al-Hijr 30]] y [[passage/quran-15-31|Al-Hijr 31]]: (sobre la postración de los ángeles ante Adán y la negativa de Iblís) {cite:tanzil-quran}.
+- [[passage/quran-17-61|Al-Isra' 61]]: (sobre la postración de los ángeles ante Adán y la negativa de Iblís por su origen) {cite:tanzil-quran}.
 - [[passage/quran-18-50|Al-Kahf 50]], [[passage/quran-20-116|Ta Ha 116]], [[passage/quran-38-71|Sad 71]], [[passage/quran-38-72|Sad 72]], [[passage/quran-38-73|Sad 73]], [[passage/quran-38-74|Sad 74]], [[passage/quran-38-75|Sad 75]] y [[passage/quran-38-76|Sad 76]]: en el contexto de la negativa de Iblis y su culpa {cite:tanzil-quran}.
 
 ## En los hadices

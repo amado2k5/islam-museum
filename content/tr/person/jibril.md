@@ -13,11 +13,11 @@ Cebrail, vahiyle emanet edilmiş melektir; Müslümanlar arasında 'güvenilir' 
 "Jibril" (jim üzerinde bir fetha), birleşik ba üzerine bir sukun ve ra'da bir kasra ile birlikte "Jibril" ve "Jibril" olarak da anlatılır. Bilginler türevi konusunda farklı görüşler sergiler: bazıları onu güç ve hizmetkarlık anlamına gelen "Jabr"dan türemiştir, bu yüzden "Jibra'il" (Yüce Olan'a tapan anlamına gelir); diğerleri ise yabancı veya Aramice bir isim olduğunu söyler. Yorumcular arasında en bilinen isim, "Jibril" olarak birleşik bir baa {cite:tafsir-ibn-kathir} ile telaffuz etmeleridir.
 
 ## Kur'an'da
-- Açıkça düşmanlık ayetinde adı geçmiştir: {"Allah'a, Meleklerine, Elçilerine, Cebrail ve Mikail'e düşman olan"} ([[passage/quran-2-98|El-Baqarah 98]]), bir yerde Mikail ile birlikte anılır, başka yerlerde ise genellikle unvanıyla anılır, isimle değil.
+- Açıkça düşmanlık ayetinde adı geçmiştir: {Allah'a, meleklere, peygamberlere, Cebrail ve Mikail'e düşmanlık edenlere yönelik uyarı hakkındaki ayet} ([[passage/quran-2-98|El-Baqarah 98]]), bir yerde Mikail ile birlikte anılır, başka yerlerde ise genellikle unvanıyla anılır, isimle değil.
 - Kur'an'daki tanımları: Kur'an'ı Peygamber'in {cite:tanzil-quran} kalbine indiren "Güvenilir Ruh" — [[passage/quran-26-193|Ash-Shu'ara 193]], [[passage/quran-81-19|At-Takiwir 19]], [[passage/quran-81-20|At-Takwir 20]], [[passage/quran-81-21|Et-Taqvir 21]], [[passage/quran-69-4|El-Kari'ah 4]], [[passage/quran-69-5|El-Kariya 5]].
 - Mi'raj sahneleri: [[passage/quran-17-64|El-İsra 64]] (Ve Rabbimden ayrılmaz — Gabriel denir, başkaları da başka der) ve "Gerçekten Ferman Gecesi'nde indirdik" [[passage/quran-97-4|(Kadir 4)]] bağlamında, "Ruh ile" ile birlikte Ferman [[concept/malaikat-laylat-al-qadr|Gecesi'nin melekleri tarafından]] gelinecektir.
-- "Hiçbir insanın O'na vahy yoluyla ya da bir örtü arkasından konuşması gerekir, ya da O bir elçi gönderir ve İzniyle istediğini vahiy eder." [[passage/quran-42-51|Ash-Şura 51]] — Tafsir'de elçi Cebrail'dir.
-- "Gerçekten de, 'Rabbimiz Allah'tır' diyen ve sonra kararlı kalanlar, melekler üzerlerine iner ve şöyle derler: 'Korkmayın ve üzülmeyin, cennetin müjdesini verin.'" [[passage/quran-41-30|Fussilat 30]] — bazılarına göre, onların kastettiği şey Cebrayıl ve onun yanındakilerdir.
+- Allah'ın insanla konuşma yolları: vahiy, perde arkasından veya elçi aracılığıyla hakkındaki ayet [[passage/quran-42-51|Ash-Şura 51]] — Tafsir'de elçi Cebrail'dir.
+- istikamet üzere olanlara meleklerin inip güven ve müjde vermesi hakkındaki ayet [[passage/quran-41-30|Fussilat 30]] — bazılarına göre, onların kastettiği şey Cebrayıl ve onun yanındakilerdir.
 
 ## Hadislerde ve Biyografide
 - **İnanç Hadisleri**: Bir adam Peygamber'e İslam, iman, mükemmellik, Saat ve onun işaretleri hakkında sordu. Peygamber şöyle dedi: "Bu, sana dinini öğretmeye gelen Cebrail'dir." Ömer onların sorusuna ve inancına şaşırdıklarını, çünkü Cebrail'in onlara vahiy getirdiğini bildiklerini rivayet etti {cite:sahih-muslim}.
@@ -30,7 +30,7 @@ Cebrail, vahiyle emanet edilmiş melektir; Müslümanlar arasında 'güvenilir' 
 - **Güvenilirlik**: Kur'an ve hadislerde 'Amin' olarak adlandırılır ve Allah onu Kur'an resimlerinde {cite:tanzil-quran} İbrahim, Musa ve İsa'ya — [[passage/quran-19-17|Meryem]] 17 (Ruhumuz — bir sözüne göre), [[passage/quran-11-69|Hud]] 69 (İbrahim'in misafirleri) göndermiştir.
 
 ## Nitelikleri ve Rütbesi
-- "Güvenilir Ruh" {cite:tanzil-quran} ve "güçlü" sözünde "Gerçekten de, bu soylu bir Elçinin sözüdür * Güce sahip" ([[passage/quran-81-19|At-Takwir, s. 19]]) — Tafsir'de güçlü olan Cebrail'dir.
+- "Güvenilir Ruh" {cite:tanzil-quran} ve "güçlü" sözünde bu sözün güçlü, değerli bir elçinin sözü olarak nitelenmesi hakkındaki ayet ([[passage/quran-81-19|At-Takwir, s. 19]]) — Tafsir'de güçlü olan Cebrail'dir.
 - Yorumcuların çoğunluğu arasında baş melek ve en onurlu olanıdır {cite:tafsir-ibn-kathir}; Bazı erken dönem bilginler onu 'En Yüksek Toplantı'da görmüştür.
 - Kendisinden rivayet edilir ki, "Ben Allah'ın, Senin Peygamberin ve Elçi'nin kuluyum" şeklinde, Peygamber'in onunla konuşmasında olduğu gibi ne yeer ne içir {cite:sahih-al-bukhari}.
 - Tefsir kitaplarında, Tanrı'nın onu vahyi taşımak için güvenilir ve yüksek statüsü nedeniyle seçtiği belirtilir {cite:tafsir-ibn-kathir} {cite:qisas-al-anbiya-ibn-kathir-farmawi-1997}.

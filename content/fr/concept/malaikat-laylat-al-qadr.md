@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Vue d'ensemble
-Les anges de la Nuit du Décret sont les anges qui descendent sur la Nuit du Décret avec la permission de leur Seigneur avec toute question de paix, comme dans [[passage/quran-97-4|Al-Qadr 4]] « les anges et l'Esprit descendent ». Ils comptent parmi les œuvres les plus claires rapportées des anges dans le Coran {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+Les anges de la Nuit du Décret sont les anges qui descendent sur la Nuit du Décret avec la permission de leur Seigneur avec toute question de paix, comme dans [[passage/quran-97-4|Al-Qadr 4]] (sur la descente des anges et de l'Esprit durant la nuit du Destin avec la permission de leur Seigneur). Ils comptent parmi les œuvres les plus claires rapportées des anges dans le Coran {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Dans le Coran
-- [[passage/quran-97-1|Al-Qadr 1]], [[passage/quran-97-2|Al-Qadr 2]], [[passage/quran-97-3|Al-Qadr 3]], [[passage/quran-97-4|Al-Qadr 4]] et [[passage/quran-97-5|Al-Qadr 5]] : toute la sourate d'Al-Qadr, dans laquelle « les anges et l'Esprit descendent avec la permission de leur Seigneur avec toute question de paix » {cite:tanzil-quran}.
+- [[passage/quran-97-1|Al-Qadr 1]], [[passage/quran-97-2|Al-Qadr 2]], [[passage/quran-97-3|Al-Qadr 3]], [[passage/quran-97-4|Al-Qadr 4]] et [[passage/quran-97-5|Al-Qadr 5]] : toute la sourate d'Al-Qadr, qui évoque la descente des anges et de l'Esprit durant la nuit du Destin avec la permission de leur Seigneur {cite:tanzil-quran}.
 - Dans le tafsir, « l'Esprit » ici est Jibril, et les anges descendent avec chaque matière {cite:tafsir-ibn-kathir}.
 - Dans une narration, « les anges » dans le verset sont ceux qui descendent avec paix sur les peuples de la terre {cite:tafsir-ibn-kathir}.
 

@@ -13,9 +13,9 @@ Al-Ghazali définit l'interdiction (hazr) comme ce dont le discours est venu exi
 
 ## Dans le Coran
 Le tableau coranique place sous cette section les versets qui nomment l'interdiction :
-- Les versets « il vous a été interdit » et « il ne vous a interdit que » : [[passage/quran-2-173|al-Baqara 173]], [[passage/quran-4-23|al-Nisa' 23]], [[passage/quran-5-3|al-Ma'ida 3]], [[passage/quran-5-96|al-Ma'ida 96]] et [[passage/quran-16-115|al-Nahl 115]].
+- Les versets « il vous a été interdit » et le verset sur l'énumération des aliments interdits : [[passage/quran-2-173|al-Baqara 173]], [[passage/quran-4-23|al-Nisa' 23]], [[passage/quran-5-3|al-Ma'ida 3]], [[passage/quran-5-96|al-Ma'ida 96]] et [[passage/quran-16-115|al-Nahl 115]].
 - Ce que Dieu a interdit : les commandements en [[passage/quran-6-151|al-An'am 151]], les turpitudes, le péché et l'agression injuste en [[passage/quran-7-33|al-A'raf 33]], l'usure en [[passage/quran-2-275|al-Baqara 275]], et l'âme que Dieu a rendue sacrée en [[passage/quran-17-33|al-Isra' 33]] et [[passage/quran-25-68|al-Furqan 68]].
-- « Il ne vous est pas licite » : [[passage/quran-2-229|al-Baqara 229]], [[passage/quran-4-19|al-Nisa' 19]] et [[passage/quran-33-52|al-Ahzab 52]].
+- le verset sur la règle sur le fait de reprendre ce qu'on a donné à son épouse lors du divorce : [[passage/quran-2-229|al-Baqara 229]], [[passage/quran-4-19|al-Nisa' 19]] et [[passage/quran-33-52|al-Ahzab 52]].
 - L'interdiction de rendre illicite ce que Dieu n'a pas rendu illicite : [[passage/quran-5-87|al-Ma'ida 87]], [[passage/quran-7-32|al-A'raf 32]], [[passage/quran-10-59|Yunus 59]], [[passage/quran-16-116|al-Nahl 116]] et [[passage/quran-66-1|al-Tahrim 1]].
 
 Le texte de chaque verset se trouve dans sa propre notice, d'après le texte de Tanzil, et n'est pas écrit ici.

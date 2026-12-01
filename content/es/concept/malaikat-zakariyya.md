@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Los ángeles de Zakariya son aquellos que le llamaron en el mihrab con las buenas noticias de Yahya, como en [[passage/quran-3-39|Al 'Imran 39]], [[passage/quran-19-2|Maryam 2]], [[passage/quran-21-89|Al-Anbiya' 89]] y [[passage/quran-21-90|Al-Anbiya' 90]]. Están entre los más claros de lo que surgió de encuentros de ángeles con humanos en el Corán {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## La historia en el Corán
-- [[passage/quran-3-39|Al 'Imran 39]]: "Entonces Zakariya invocó a su Señor y dijo: Señor mío, concédeme de ti buena descendencia; en verdad eres el Oyente de la súplica" — y en ella Zakariya invoca a su Señor con súplica {cite:tanzil-quran}.
-- [[passage/quran-3-40|Al 'Imran 40]]: «Así que los ángeles le llamaron mientras estaba de pie en oración en el mihrab» — y en él los ángeles le llamaron mientras estaba de pie en oración en el mihrab {cite:tanzil-quran}.
-- [[passage/quran-3-41|Al 'Imran 41]]: "Dijo: Señor, en verdad mis huesos se han debilitado" — y en él la razón de su incapacidad {cite:tanzil-quran}.
+- [[passage/quran-3-39|Al 'Imran 39]] — y en ella Zakariya invoca a su Señor con súplica {cite:tanzil-quran}.
+- [[passage/quran-3-40|Al 'Imran 40]] — y en él los ángeles le llamaron mientras estaba de pie en oración en el mihrab {cite:tanzil-quran}.
+- [[passage/quran-3-41|Al 'Imran 41]] — y en él la razón de su incapacidad {cite:tanzil-quran}.
 - [[passage/quran-19-2|Maryam 2]] a [[passage/quran-19-15|Maryam 15]]: la historia de Zakariya en la sura Maryam, y en ella su llegada a Maryam con misericordia {cite:tanzil-quran}.
 - [[passage/quran-21-89|Al-Anbiya' 89]] y [[passage/quran-21-90|Al-Anbiya' 90]]: "Pero cuando vino a él, su Señor le llamó: Oh Zakariya, te damos la buena noticia de un hijo llamado Yahya" — y en ellas las buenas noticias de Yahya expresamente {cite:tanzil-quran}.
 

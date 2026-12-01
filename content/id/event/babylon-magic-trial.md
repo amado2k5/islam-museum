@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Apa yang disebutkan dalam ayat
-Al-Qur'an, dalam konteks mengutuk para pengikut Yahudi dan Kristen, berkata: "Salomo tidak berkhianat, tetapi iblis tidak percaya; mereka mengajarkan manusia sihir dan apa yang telah diwahyukan kepada dua malaikat di Babel, Harut dan Marut. Dan mereka tidak mengajar siapa pun sampai mereka berkata, 'Kami hanyalah ujian, jadi janganlah tidak percaya.'" ([[passage/quran-2-102|Al-Baqarah 102]]).
+Al-Qur'an, dalam konteks mengutuk para pengikut Yahudi dan Kristen, berbicara tentang pembebasan Sulaiman dari kekufuran, setan yang mengajarkan sihir kepada manusia, dan kisah dua malaikat di Babilonia. ([[passage/quran-2-102|Al-Baqarah 102]]).
 
 ## Makna ujian
-"Kita hanyalah ujian," artinya mengajarkan sihir adalah ujian bagi manusia: siapa pun yang mencarinya tidak percaya dan tidak taat, dan siapa pun yang lebih memilih agamanya daripada sihir adalah petunjuk. Allah berkata, "Dan siapa pun yang berpegang teguh kepada Allah memang telah diarahkan ke jalan yang lurus" dalam konteks ayat-ayat [[passage/quran-2-102|Al-Baqarah 102]].
+Pengakuan kedua malaikat bahwa mereka hanyalah ujian bagi manusia berarti mengajarkan sihir adalah ujian bagi manusia: siapa pun yang mencarinya tidak percaya dan tidak taat, dan siapa pun yang lebih memilih agamanya daripada sihir adalah petunjuk. Allah berkata, "Dan siapa pun yang berpegang teguh kepada Allah memang telah diarahkan ke jalan yang lurus" dalam konteks ayat-ayat [[passage/quran-2-102|Al-Baqarah 102]].
 
 ## Harut dan Marut
 Nama 'Harut dan Marut' adalah dua nama yang disebutkan di atas; mereka memiliki dua catatan independen dalam browser, dan register konseptual 'Harut dan Marut' menggabungkan cerita mereka dengan buku interpretasi yang berbeda dalam deskripsi antara raja, jin, dan in {cite:tafsir-ibn-kathir}.

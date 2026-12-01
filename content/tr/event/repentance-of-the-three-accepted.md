@@ -24,7 +24,7 @@ Sonra Peygamber'e namaz kıldırmak için yola çıktı ve insanlar onu karşıl
 Peygamber, Ka'b'ı selamladığında, yüzü sevinçle parlayarak ona, "Annen seni doğurduğundan beri yaşadığın en güzel günde sevin," dedi. Ka'b, "Ey Allah'ın Resulü, bu senden mi, yoksa Allah'tan mı?" diye sordu. Peygamber, "Allah'tandır," diye cevap verdi. Peygamber sevinince yüzü ay gibi parladı. {cite:ibn-hisham-saqqa 4/180}
 
 ## ayetler
-Ve Allah, İbn İshak'ın zikrettiği, onlar hakkında iki ayet indirdi: [[passage/quran-9-117|Tevbe 117]] ve [[passage/quran-9-118|Tevbe 118]]. Ve o, “Doğru sözlülerle birlikte olun” sözüne kadar olan kısmı, yani [[passage/quran-9-119|Tevbe 119. ayeti zikretti]]. {cite:ibn-hisham-saqqa 4/181}
+Ve Allah, İbn İshak'ın zikrettiği, onlar hakkında iki ayet indirdi: [[passage/quran-9-117|Tevbe 117]] ve [[passage/quran-9-118|Tevbe 118]]. Ve o, Allah'tan sakınıp doğrularla birlikte olma çağrısı hakkındaki ayet sözüne kadar olan kısmı, yani [[passage/quran-9-119|Tevbe 119. ayeti zikretti]]. {cite:ibn-hisham-saqqa 4/181}
 
 ## "Geride bırakıldılar" ifadesinin anlamı
 Ka'b, Allah'ın "onları geride bırakması" hakkında söylediklerinin, seferden geri kalmalarından değil, Allah'ın onları geride bırakıp meselelerini kendisine yemin eden ve özür dileyenlere bırakmasından ve onların özürlerini kabul etmesinden kaynaklandığını söyledi. {cite:ibn-hisham-saqqa 4/181}

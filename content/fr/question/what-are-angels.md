@@ -15,10 +15,10 @@ Les anges sont les serviteurs de la lumière de Dieu qui exécutent Ses commande
 - « Malak » dans le lexique est un corps subtilement lumineux, et « mala'ika » est son pluriel, leur demeure étant les cieux {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14974}.
 
 ## Dans le Coran
-- « Et lorsque ton Seigneur dit aux anges : Je place un vice-régent sur la terre » [[passage/quran-2-30|Al-Baqara 30]] — dans celui-ci l'adresse de Dieu aux anges {cite:tanzil-quran}.
-- « Ainsi, quand je l'eus façonné et soufflé en lui mon esprit, prosterne-toi devant lui * ainsi les anges se prosternèrent, tous ensemble » [[passage/quran-15-29|Al-Hijr 29]] — dans ce texte leur prosternation à Adam {cite:tanzil-quran}.
+- le verset sur l'annonce de Dieu aux anges de l'établissement d'un vicaire sur terre [[passage/quran-2-30|Al-Baqara 30]] — dans celui-ci l'adresse de Dieu aux anges {cite:tanzil-quran}.
+- le verset sur la prosternation des anges devant Adam et le refus d'Iblis [[passage/quran-15-29|Al-Hijr 29]] — dans ce texte leur prosternation à Adam {cite:tanzil-quran}.
 - « Nous Te glorifions avec la louange » [[passage/quran-38-69|Triste 69]] — y glorification {cite:tanzil-quran}.
-- « Ceux qui portent le Trône et ceux qui l'entourent glorifient leur Seigneur par leurs louanges, croient en Lui et cherchent le pardon pour ceux qui croient » [[passage/quran-40-7|Ghafir 7]] — en celui-ci leur porte du Trône {cite:tanzil-quran}.
+- le verset sur les porteurs du Trône qui glorifient Dieu et demandent pardon pour les croyants [[passage/quran-40-7|Ghafir 7]] — en celui-ci leur porte du Trône {cite:tanzil-quran}.
 - « Chaque âme a un gardien au-dessus d'elle » [[passage/quran-82-11|Al-Infitar 11]] — dans ce texte leur garde des âmes {cite:tanzil-quran}.
 
 ## Dans les hadiths

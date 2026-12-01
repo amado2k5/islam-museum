@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Kur'an'da
-Kur'an cinlerin türlerini belirtmez, ancak birçok yerde topluca bahseder. Süleyman'ın hoopoe hikayesindeki 'şeytan'dan bahseder; bir cin, 'Yerinden kalkmadan önce onu sana getireceğim.' demiştir ([[passage/quran-27-39|An-Naml 39]]).
+Kur'an cinlerin türlerini belirtmez, ancak birçok yerde topluca bahseder. Süleyman'ın hoopoe hikayesindeki 'şeytan'dan bahseder; bir cin, melikenin tahtını getirmeyi üstlenmiştir ([[passage/quran-27-39|An-Naml 39]]).
 
 ## Hadislerde ve Biyografide
 Rapor halkı ve hukukçular cinleri tip olarak kabul ederdi: dev en sert ve büyüktür, iblis eski anlatımlarda geçer, hortlaklar inzivada dolaşır ve kırbaçlar ile halüsinasyonlar binlercesidir. Her tipe bir yuva ve bir mizac {cite:muruj-al-dhahab} {cite:fiqh-mawsua-kuwaitiyya-noor-v3} atadılar.

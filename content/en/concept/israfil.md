@@ -9,8 +9,8 @@ translators: ["Devin (SWE-2 High), draft translation"]
 Israfil is the angel charged with blowing the trumpet, according to books of tafsir and hadith. He is not named in the Qur'an; rather the trumpet and blowing in it are mentioned in places such as [[passage/quran-39-68|Az-Zumar 68]], [[passage/quran-78-18|An-Naba 18]], [[passage/quran-101-1|Al-Qari'a 1]], and [[passage/quran-82-1|Al-Infitar 1]]. The name "Israfil" is related in books of tafsir and hadith, not in the Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## In the Qur'an
-- [[passage/quran-39-68|Az-Zumar 68]]: "and the trumpet is blown, and whoever is in the heavens and on earth is struck, except whom God wills, then it is blown again and they stand up looking" — in it the two blasts {cite:tanzil-quran}.
-- [[passage/quran-78-18|An-Naba 18]]: "a day when the trumpet is blown and you come forth in groups" — in it blowing the trumpet {cite:tanzil-quran}.
+- [[passage/quran-39-68|Az-Zumar 68]] — in it the two blasts {cite:tanzil-quran}.
+- [[passage/quran-78-18|An-Naba 18]] — in it blowing the trumpet {cite:tanzil-quran}.
 - [[passage/quran-101-1|Al-Qari'a 1]], [[passage/quran-101-2|Al-Qari'a 2]], [[passage/quran-101-3|Al-Qari'a 3]], [[passage/quran-101-4|Al-Qari'a 4]], and [[passage/quran-101-5|Al-Qari'a 5]]: the surah of Al-Qari'a on the blast and the striking {cite:tanzil-quran}.
 - [[passage/quran-82-1|Al-Infitar 1]], [[passage/quran-82-2|Al-Infitar 2]], [[passage/quran-82-3|Al-Infitar 3]], and [[passage/quran-82-4|Al-Infitar 4]]: on the cleaving, in which "when the heaven is cleft" and "when the stars are scattered" {cite:tanzil-quran}.
 - [[passage/quran-69-13|Al-Haqqa 13]], [[passage/quran-69-14|Al-Haqqa 14]], [[passage/quran-69-15|Al-Haqqa 15]], and [[passage/quran-69-16|Al-Haqqa 16]]: on the Resurrection, in which are scenes of the Day of Judgment {cite:tanzil-quran}.

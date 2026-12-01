@@ -7,11 +7,11 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Vue d'ensemble
-L'Ange de la Mort est l'ange chargé de prendre les âmes, et il a été nommé dans le Coran par son nom explicite une fois : [[passage/quran-32-11|As-Sajda 11]] « Dis : l'ange de la mort qui t'est confié te prendra, puis à ton Seigneur tu retourneras. » C'est lui qui prend les âmes lorsqu'elles meurent, et qui descend avec les anges sur les croyants dans leurs derniers affrements, comme dans [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}.
+L'Ange de la Mort est l'ange chargé de prendre les âmes, et il a été nommé dans le Coran par son nom explicite une fois : [[passage/quran-32-11|As-Sajda 11]] (sur l'ange de la mort chargé de reprendre les âmes) C'est lui qui prend les âmes lorsqu'elles meurent, et qui descend avec les anges sur les croyants dans leurs derniers affrements, comme dans [[passage/quran-41-30|Fussilat 30]] {cite:tanzil-quran}.
 
 ## Dans le Coran
-- [[passage/quran-32-11|As-Sajda 11]] : « Dis : l'ange de la mort qui t'est confié te prendra » — et dans ce texte le nom expressé de l'Ange de la Mort, et dans celui-ci « confié à toi » signifiant chargé de prendre tes âmes {cite:tanzil-quran}.
-- [[passage/quran-41-30|Fussilat 30]] : « Ceux qui disent : Notre Seigneur est Dieu, restez alors fidèles — les anges descendent sur eux : n'ayez pas peur, ne vous attristez pas, et recevez de bonnes nouvelles du Paradis » — et dans le tafsir, les anges ici sont à la place des derniers affrements, parmi lesquels se trouve l'Ange de la Mort {cite:tafsir-ibn-kathir}.
+- [[passage/quran-32-11|As-Sajda 11]] — et dans ce texte le nom expressé de l'Ange de la Mort, et dans celui-ci « confié à toi » signifiant chargé de prendre tes âmes {cite:tanzil-quran}.
+- [[passage/quran-41-30|Fussilat 30]] — et dans le tafsir, les anges ici sont à la place des derniers affrements, parmi lesquels se trouve l'Ange de la Mort {cite:tafsir-ibn-kathir}.
 - [[passage/quran-6-61|Al-An'am 61]], [[passage/quran-39-42|Az-Zumar 42]], et [[passage/quran-47-27|Muhammad 27]] dans le contexte de la prise des âmes et de la prise par Dieu — et dans eux que la prise est par la main de Dieu, et que l'Ange de la Mort est Son instrument {cite:tanzil-quran}.
 - [[passage/quran-16-32|Al-Nahl 32]] et [[passage/quran-82-10|Al-Infitar 10]] dans la rédaction des actes — aucun lien direct avec l'Ange de la Mort.
 

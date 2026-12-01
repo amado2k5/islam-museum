@@ -9,8 +9,8 @@ translators: ["Devin (SWE-2 High), draft translation"]
 Al-Raqib and al-Atid are the names of two angels who write the servant's deed, on his right and on his left, as in [[passage/quran-50-17|Qaf 17]] and [[passage/quran-50-18|Qaf 18]]. And in hadith they were named by the two names expressly, and described as being upon the servant's neck and not leaving him {cite:jami-al-tirmidhi} {cite:sunan-abi-dawud}.
 
 ## In the Qur'an
-- [[passage/quran-50-17|Qaf 17]]: "When the two receivers receive, on the right and on the left, sitting ready" — and in it the two angels receiving on the servant's right and left {cite:tanzil-quran}.
-- [[passage/quran-50-18|Qaf 18]]: "He utters not a word but with him is a watcher, a ready one" — and in it "watcher" (raqib) and "ready" (atid) by the two names, and they are the same as the recorders {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|Qaf 17]] — and in it the two angels receiving on the servant's right and left {cite:tanzil-quran}.
+- [[passage/quran-50-18|Qaf 18]] — and in it "watcher" (raqib) and "ready" (atid) by the two names, and they are the same as the recorders {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 - And in tafsir "the two receivers" are al-Raqib and al-Atid, and they write every word {cite:tafsir-ibn-kathir}.
 
 ## In hadith

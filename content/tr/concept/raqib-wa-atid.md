@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 El-Rakib ve El-Atid, 17 [[passage/quran-50-17|. ve]] 18. yüzyıllarda [[passage/quran-50-18|olduğu gibi, sağında ve solunda bir hizmetçinin işlerini yazan iki kralın isimleridir]]. Hadislerde ise açıkça bu iki isimle anılırlar ve kölenin boynunda kalan {cite:jami-al-tirmidhi} olarak tanımlanırlar {cite:sunan-abi-dawud}.
 
 ## Kur'an'da
-- [[passage/quran-50-17|17. ayet]]: "O zaman iki alıcı sağdan ve soldan alacak" — burada iki melek hizmetkârın sağından ve solundan alır {cite:tanzil-quran}.
-- [[passage/quran-50-18|S18]]: "Bir kelime söylerse, yanında olmaya hazır bir gözcüsü vardır" — ve bu isimde "gözeten" ve "hazır" kelimeleri vardır; bunlar aynı yazıcılardır {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|17. ayet]] — burada iki melek hizmetkârın sağından ve solundan alır {cite:tanzil-quran}.
+- [[passage/quran-50-18|S18]] — ve bu isimde "gözeten" ve "hazır" kelimeleri vardır; bunlar aynı yazıcılardır {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 - Tafsir'de 'alıcılar' İzci ve İzleyicidir ve her ifadeyi {cite:tafsir-ibn-kathir} not ederler.
 
 ## Hadislerde

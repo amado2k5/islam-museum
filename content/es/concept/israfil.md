@@ -10,8 +10,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 Israfil es el ángel encargado de tocar la trompeta, según los libros de tafsir y hadiz. No se le nombra en el Corán; más bien, la trompeta y el tocarla se mencionan en lugares como [[passage/quran-39-68|Az-Zumar 68]], [[passage/quran-78-18|An-Naba 18]], [[passage/quran-101-1|Al-Qari'a 1]] y [[passage/quran-82-1|Al-Infitar 1]]. El nombre "Israfil" se menciona en libros de tafsir y hadiz, no en el Corán {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## En el Corán
-- [[passage/quran-39-68|Az-Zumar 68]]: "y se toca la trompeta, y quien está en los cielos y en la tierra es golpeado, excepto quien Dios quiere, entonces se toca otra vez y se ponen de pie mirando" — en él los dos toques {cite:tanzil-quran}.
-- [[passage/quran-78-18|An-Naba 18]]: "un día en que se toca la trompeta y salís en grupos" — en él se toca la trompeta {cite:tanzil-quran}.
+- [[passage/quran-39-68|Az-Zumar 68]] — en él los dos toques {cite:tanzil-quran}.
+- [[passage/quran-78-18|An-Naba 18]] — en él se toca la trompeta {cite:tanzil-quran}.
 - [[passage/quran-101-1|Al-Qari'a 1]], [[passage/quran-101-2|Al-Qari'a 2]], [[passage/quran-101-3|Al-Qari'a 3]], [[passage/quran-101-4|Al-Qari'a 4]] y [[passage/quran-101-5|Al-Qari'a 5]]: la sura de Al-Qari'a sobre la explosión y el golpe {cite:tanzil-quran}.
 - [[passage/quran-82-1|Al-Infitar 1]], [[passage/quran-82-2|Al-Infitar 2]], [[passage/quran-82-3|Al-Infitar 3]] y [[passage/quran-82-4|Al-Infitar 4]]: sobre la hendidura, en la que "cuando el cielo se hende" y "cuando las estrellas se dispersan" {cite:tanzil-quran}.
 - [[passage/quran-69-13|Al-Haqqa 13]], [[passage/quran-69-14|Al-Haqqa 14]], [[passage/quran-69-15|Al-Haqqa 15]] y [[passage/quran-69-16|Al-Haqqa 16]]: sobre la Resurrección, en la que se muestran escenas del Día del Juicio {cite:tanzil-quran}.

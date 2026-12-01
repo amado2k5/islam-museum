@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Vue d'ensemble
-Les anges qui bénissent le Prophète sont les anges qui bénissent le Prophète à chaque instant, comme dans [[passage/quran-33-56|Al-Ahzab 56]] « Dieu et ses anges bénissent le Prophète ». Ils comptent parmi les œuvres les plus claires rapportées des anges dans le Coran {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+Les anges qui bénissent le Prophète sont les anges qui bénissent le Prophète à chaque instant, comme dans [[passage/quran-33-56|Al-Ahzab 56]] (sur Dieu et Ses anges qui prient sur le Prophète). Ils comptent parmi les œuvres les plus claires rapportées des anges dans le Coran {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Dans le Coran
-- [[passage/quran-33-56|Al-Ahzab 56]] : « Dieu et ses anges bénissent le Prophète ; Ô vous qui croyez, bénissez-le et saluez-le d'un salut digne » — en ce qui Dieu et ses anges bénissent le Prophète {cite:tanzil-quran}.
+- [[passage/quran-33-56|Al-Ahzab 56]] — en ce qui Dieu et ses anges bénissent le Prophète {cite:tanzil-quran}.
 - Dans le tafsir, la « bénédiction » de Dieu est Sa miséricorde et Sa faveur, et de la part des anges c'est une supplication de miséricorde et de bénédiction pour lui {cite:tafsir-ibn-kathir}.
 - Dans une narration, « les anges » dans le verset sont ceux qui bénissent le Prophète à chaque instant {cite:sahih-muslim}.
 

@@ -24,7 +24,7 @@ Puis il se mit en route vers le Prophète, le peuple l'accueillant avec des nouv
 Quand il l'avait salué, le Prophète dit, le visage brillant de joie : « Réjouis-toi du plus beau jour qui soit passé sur toi depuis que ta mère t'a mis au monde. » Ka'b dit : est-ce de toi, Messager de Dieu, ou de Dieu ? Il dit : de Dieu. Quand le Prophète se réjouit, son visage était comme un morceau de lune. {cite:ibn-hisham-saqqa 4/180}
 
 ## Les couplets
-Dieu leur envoya deux versets que Ibn Ishaq rapporte : [[passage/quran-9-117|al-Tawba 117]] et [[passage/quran-9-118|al-Tawba 118]] ; sa citation allait à « et soyez avec les fidèles » — [[passage/quran-9-119|al-Tawba 119]]. {cite:ibn-hisham-saqqa 4/181}
+Dieu leur envoya deux versets que Ibn Ishaq rapporte : [[passage/quran-9-117|al-Tawba 117]] et [[passage/quran-9-118|al-Tawba 118]] ; sa citation allait à l'appel à craindre Dieu et à être avec les sincères — [[passage/quran-9-119|al-Tawba 119]]. {cite:ibn-hisham-saqqa 4/181}
 
 ## La signification de « différé »
 Ka'b a dit que la mention par Dieu de leur « différend » n'était pas pour qu'ils soient restés en arrière de l'expédition, mais pour que Dieu les ait différés et reporté leur affaire, à l'exception de ceux qui lui juraient, s'excusaient et avaient été acceptés. {cite:ibn-hisham-saqqa 4/181}

@@ -23,7 +23,7 @@ Then he set off toward the Prophet, the people meeting him with tidings — "rej
 When he had greeted him the Prophet said, his face gleaming with joy: "rejoice at the best day that has passed over you since your mother bore you." Ka'b said: is it from you, Messenger of God, or from God? He said: from God. When the Prophet rejoiced his face was like a piece of the moon. {cite:ibn-hisham-saqqa 4/180}
 
 ## The verses
-God sent down on them two verses Ibn Ishaq records: [[passage/quran-9-117|al-Tawba 117]] and [[passage/quran-9-118|al-Tawba 118]]; his quotation ran to "and be with the truthful" — [[passage/quran-9-119|al-Tawba 119]]. {cite:ibn-hisham-saqqa 4/181}
+God sent down on them two verses Ibn Ishaq records: [[passage/quran-9-117|al-Tawba 117]] and [[passage/quran-9-118|al-Tawba 118]]; his quotation ran to the call to fear God and to keep company with the truthful — [[passage/quran-9-119|al-Tawba 119]]. {cite:ibn-hisham-saqqa 4/181}
 
 ## The meaning of "deferred"
 Ka'b said God's mention of their being "deferred" was not for their staying behind from the expedition, but for God's deferring them and postponing their case apart from those who swore to him, excused themselves and were accepted. {cite:ibn-hisham-saqqa 4/181}

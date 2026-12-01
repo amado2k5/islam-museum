@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## En el Corán
-El Corán no clasifica a los genios en especies, sino que los menciona colectivamente en muchos lugares, y nombra al 'ifrit' en la historia de la pupa de Salomón cuando un ifrit de los genios le dijo: 'Te lo traeré antes de que te levantes de tu lugar', [[passage/quran-27-39|al-Naml 39]].
+El Corán no clasifica a los genios en especies, sino que los menciona colectivamente en muchos lugares, y nombra al 'ifrit' en la historia de la pupa de Salomón cuando un ifrit de los genios le dijo el versículo sobre la promesa de un poderoso yinn de traer el trono de la reina antes de que Salomón se levantara de su asiento, [[passage/quran-27-39|al-Naml 39]].
 
 ## En el hadiz y la biografía del Profeta
 Cronistas y juristas enumeraron tipos de genios: el marid el más fuerte, el ifrit en los informes antiguos, el ghul que ronda lugares solitarios, y los si'lat y hallas entre sus tribus; a cada tipo se le asignó una vivienda y temperamento {cite:muruj-al-dhahab} {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.

@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[passage/quran-33-56|Ahzab Suresi 56'da]] belirtildiği gibi, sürekli olarak ona salavat getirenlerdir : "Şüphesiz Allah ve melekleri Peygamber'e salavat getirirler." Bu, Kur'an'da zikredilen meleklerin eylemlerine dair en açık örneklerden biridir {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+[[passage/quran-33-56|Ahzab Suresi 56'da]] belirtildiği gibi, sürekli olarak ona salavat getirenlerdir : (Allah'ın ve meleklerinin Peygamber'e salat etmesi hakkındaki ayet) Bu, Kur'an'da zikredilen meleklerin eylemlerine dair en açık örneklerden biridir {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Kur'an'da
-- [[passage/quran-33-56|El-Ahzab 56]] : “Şüphesiz Allah ve melekleri Peygambere salavat getirirler. Ey iman edenler, siz de ona salavat getirin ve ona layık bir selam verin.” — Ve bunda Allah ve meleklerinin Peygambere salavat getirmesi vardır {cite:tanzil-quran}.
+- [[passage/quran-33-56|El-Ahzab 56]] — Ve bunda Allah ve meleklerinin Peygambere salavat getirmesi vardır {cite:tanzil-quran}.
 - Tefsire göre, Tanrı'dan gelen "dua", O'nun merhameti ve lütfudur; meleklerden gelen ise O'na merhamet ve bereket için yapılan yalvarıştır {cite:tafsir-ibn-kathir}.
 - Bir rivayette ise ayette geçen “melekler”, her zaman Peygamber için dua edenlerdir {cite:sahih-muslim}.
 

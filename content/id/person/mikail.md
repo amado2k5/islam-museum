@@ -13,7 +13,7 @@ Mikhael adalah raja yang dipercayakan dengan makanan, air, dan tanaman menurut m
 "Mika'il" dengan tanween pada meem, fatha pada kaf, dan sukoon pada alif, dan disebut "Mikal" dalam bahasa yang berbeda. Para sarjana berbeda pendapat mengenai asal-usulnya: dikatakan berasal dari luar negeri atau berasal dari Aram, dan dikatakan berasal dari "Makka," yang berarti kekuatan; tidak ditemukan turunan Arab yang mapan dalam warisan seperti pada "Jibril" {cite:tafsir-ibn-kathir}.
 
 ## Dalam Al-Qur'an
-- Nama ini hanya disebutkan dalam satu ayat: {"Siapa pun yang menjadi musuh Allah dan malaikat-Nya dan utusan-Nya dan Jibril dan Mikhael"} ([[passage/quran-2-98|Al-Baqarah 98]]); dan "Mikael," "Mikael," dan "Mikhael" dibaca dalam bacaan.
+- Nama ini hanya disebutkan dalam satu ayat: {ayat tentang peringatan terhadap permusuhan kepada Allah, para malaikat, rasul-rasul, Jibril dan Mikail} ([[passage/quran-2-98|Al-Baqarah 98]]); dan "Mikael," "Mikael," dan "Mikhael" dibaca dalam bacaan.
 - Tidak ada kata kerja yang diketahui dalam Al-Qur'an untuk namanya; sebaliknya, keberhasilannya diketahui dari kitab-kitab tafsir dan hadits: menurut para komentator, dia adalah raja kehidupan dan kekayaan {cite:tafsir-ibn-kathir}.
 
 ## Dalam Hadits dan Tradisi

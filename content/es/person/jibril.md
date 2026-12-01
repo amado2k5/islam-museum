@@ -13,11 +13,11 @@ Jibril es el ángel encargado de la revelación, conocido entre los musulmanes c
 «Jibril», con fatha en la jim, sukūn en la ba' sencilla y kasra en la ra'; también se transmite como «Jibrā'īl» y «Jibrīl». Los sabios discreparon sobre su derivación: unos lo derivaron de «jabr», que significa fuerza y servidumbre, y dijeron que «Jibrā'īl» quiere decir el siervo del Dios Poderoso; otros dijeron que es un nombre no árabe o arameo. La opinión más común entre los exegetas es que lo leen «Jibrā'īl», con la ba' sencilla {cite:tafsir-ibn-kathir}.
 
 ## En el Corán
-- Se le nombra explícitamente en la aleya de la enemistad: {whoever is an enemy to God and His angels and His messengers and Jibril and Mīkāl} [[passage/quran-2-98|Al-Baqara 98]], y se le menciona junto a Mika'il en un lugar; en muchos otros pasajes se le menciona por su descripción y no por su nombre.
+- Se le nombra explícitamente en la aleya de la enemistad: la advertencia contra la enemistad hacia Dios, Sus ángeles, Sus mensajeros, Jibril y Mīkāl [[passage/quran-2-98|Al-Baqara 98]], y se le menciona junto a Mika'il en un lugar; en muchos otros pasajes se le menciona por su descripción y no por su nombre.
 - Sus descripciones coránicas: «el Espíritu Santo» que hizo descender el Corán sobre el corazón del Profeta {cite:tanzil-quran} — [[passage/quran-26-193|Al-Shu'ara' 193]], [[passage/quran-81-19|At-Takwir 19]], [[passage/quran-81-20|At-Takwir 20]], [[passage/quran-81-21|At-Takwir 21]], [[passage/quran-69-4|Al-Qari'a 4]], [[passage/quran-69-5|Al-Qari'a 5]].
 - Escenas del Mi'raj: [[passage/quran-17-64|Al-Isra' 64]] («y nada se oculta a mi Señor»: se dice que es Jibril, se dice que es otro), y se le menciona en el contexto de «lo hicimos descender en la Noche del Decreto» [[passage/quran-97-4|Al-Qadr 4]] junto con «y el Espíritu», como se verá en [[concept/malaikat-laylat-al-qadr|los ángeles de la Noche del Decreto]].
-- «No es dado a ningún ser humano que Dios le hable sino por revelación o desde detrás de un velo, o que envíe un mensajero que revele, con Su permiso, lo que Él quiere» [[passage/quran-42-51|Al-Shura 51]]: en el tafsir este mensajero es Jibril.
-- «Quienes dijeron: nuestro Señor es Dios, y luego se mantuvieron firmes, los ángeles descienden sobre ellos: no temáis ni os apenéis, y recibid la buena nueva del Paraíso» [[passage/quran-41-30|Fussilat 30]]: según la opinión de un grupo, los aludidos son Jibril y quienes están con él.
+- el versículo sobre las formas en que Dios habla a los hombres: inspiración, tras un velo o mediante un mensajero [[passage/quran-42-51|Al-Shura 51]]: en el tafsir este mensajero es Jibril.
+- el versículo sobre los ángeles que descienden sobre los firmes con sosiego y buenas nuevas [[passage/quran-41-30|Fussilat 30]]: según la opinión de un grupo, los aludidos son Jibril y quienes están con él.
 
 ## En el hadiz y la sira
 - **El hadiz de la fe**: un hombre se presentó ante el Profeta y le preguntó por el islam, la fe, la excelencia, la Hora y sus señales; el Profeta dijo: «Este es Jibril, que ha venido a enseñaros vuestra religión»; Umar relató que se extrañaron de que preguntara y a la vez confirmara, pues sabían que era Jibril, quien solía traerles la revelación {cite:sahih-muslim}.
@@ -30,7 +30,7 @@ Jibril es el ángel encargado de la revelación, conocido entre los musulmanes c
 - **La fidelidad**: es a quien se llama «el Fiel» en el Corán y el hadiz, y Dios lo envió a los amigos íntimos Ibrahim, Musa e Isa en los relatos coránicos {cite:tanzil-quran} — [[passage/quran-19-17|Maryam 17]] («nuestro espíritu», según una opinión), [[passage/quran-11-69|Hud 69]] (los huéspedes de Ibrahim).
 
 ## Sus atributos y su rango
-- «El Espíritu Santo» {cite:tanzil-quran}, y «poderoso» en «es la palabra de un noble mensajero * dotado de fuerza» [[passage/quran-81-19|At-Takwir 19]]: en el tafsir el dotado de fuerza es Jibril.
+- «El Espíritu Santo» {cite:tanzil-quran}, y «poderoso» en la descripción del mensaje como palabra de un noble mensajero dotado de fuerza [[passage/quran-81-19|At-Takwir 19]]: en el tafsir el dotado de fuerza es Jibril.
 - Es el jefe de los ángeles según la opinión de la mayoría de los exegetas, el más noble de ellos en rango {cite:tafsir-ibn-kathir}; algunos sabios de los primeros tiempos lo contaron entre la «Asamblea Suprema».
 - Se transmite de él que dijo «Soy siervo de Dios y Su mensajero y vuestro mensajero» en sus distintas formas, y que no come ni bebe, como en su diálogo con el Profeta {cite:sahih-al-bukhari}.
 - En los libros de tafsir se menciona que Dios lo eligió para portar la revelación por su fidelidad y su alta posición {cite:tafsir-ibn-kathir} {cite:qisas-al-anbiya-ibn-kathir-farmawi-1997}.

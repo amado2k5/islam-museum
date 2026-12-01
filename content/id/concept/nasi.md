@@ -14,7 +14,7 @@ Orang-orang sebelum Islam biasa maju satu bulan dan menunda bulan berikutnya; me
 Manipulasi ini berlanjut hingga Haji tahun kesepuluh Hijrah sesuai dengan kenyataannya, karena Nabi melaksanakan Ibadah Akhir dan bulan-bulan sesuai dengan sistem asal {cite:mubarakpuri-raheeq}.
 
 ## Dalam Al-Qur'an
-Allah Yang Maha Kuasa berfirman: "Sesungguhnya, wanita hanyalah peningkatan dalam ketidakpercayaan. Dengan itu, mereka yang tidak beriman menjadikan itu sah secara umum dan melarangnya secara umum, sehingga mereka dapat menempuh masa tunggu yang telah dilarang Allah." ([[passage/quran-9-37|At-Tawbah 37]]) {cite:mubarakpuri-raheeq}.
+Allah Yang Maha Kuasa berfirman: ayat tentang penundaan bulan haram, tambahan kekufuran yang menghalalkan apa yang Allah haramkan ([[passage/quran-9-37|At-Tawbah 37]]) {cite:mubarakpuri-raheeq}.
 
 ## Untuk pengunjung muda
 Orang-orang akan mengubah urutan bulan-bulan suci kapan pun mereka mau, sehingga Al-Qur'an menetapkan bulan-bulan sesuai dengan jumlah tetap yang tidak pernah berubah.

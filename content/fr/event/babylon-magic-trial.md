@@ -10,10 +10,10 @@ provenance:
   source: content/en/event/babylon-magic-trial.md
 ---
 ## Ce que dit le verset
-Dans un contexte de blâme envers les suiveurs des juifs et des chrétiens, le Coran dit, selon le sens : « Salomon ne fut pas mécréant, mais les démons furent mécréants, enseignant aux gens la sorcellerie, et ce qui fut descendu sur les deux anges à Babylone, Harut et Marut ; et ils n'enseignent à personne sans dire : nous ne sommes qu'une épreuve, ne mécroie donc pas » [[passage/quran-2-102|al-Baqarah 102]].
+Dans un contexte de blâme envers les suiveurs des juifs et des chrétiens, le Coran parle de l'innocence de Salomon, des démons qui enseignent la sorcellerie aux gens et de l'histoire des deux anges à Babylone [[passage/quran-2-102|al-Baqarah 102]].
 
 ## Le sens de l'épreuve
-« Nous ne sommes qu'une épreuve » signifie que l'enseignement de la sorcellerie était un test pour les gens : celui qui la recherchait mécroyait et péchait, et celui qui préférait sa religion à la sorcellerie restait dans la bonne direction ; Dieu dit, dans les versets environnants, « quiconque s'attache fermement à Dieu est guidé vers un droit chemin » [[passage/quran-2-102|al-Baqarah 102]].
+Le fait que les deux anges se disent une épreuve pour les gens signifie que l'enseignement de la sorcellerie était un test pour les gens : celui qui la recherchait mécroyait et péchait, et celui qui préférait sa religion à la sorcellerie restait dans la bonne direction ; Dieu dit, dans les versets environnants, « quiconque s'attache fermement à Dieu est guidé vers un droit chemin » [[passage/quran-2-102|al-Baqarah 102]].
 
 ## Harut et Marut
 Les noms « Harut et Marut » sont ceux sur qui descendit ce qui est mentionné ; ils ont leurs propres notices dans ce musée, et la notice de concept « Harut et Marut » rassemble leur histoire avec les ouvrages de tafsir qui divergent sur leur nature d'anges, de djinns ou d'humains {cite:tafsir-ibn-kathir}.

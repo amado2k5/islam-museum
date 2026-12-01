@@ -24,7 +24,7 @@ Luego se dirigió hacia el Profeta, y el pueblo le recibió con noticias — «r
 Cuando le saludó, el Profeta dijo, con el rostro brillando de alegría: "Regocijaos por el mejor día que haya pasado sobre vosotros desde que vuestra madre os dio a luz." Ka'b dijo: ¿es de ti, Mensajero de Dios, o de Dios? Dijo: de Dios. Cuando el Profeta se regocijó, su rostro era como un pedazo de luna. {cite:ibn-hisham-saqqa 4/180}
 
 ## Los versos
-Dios les envió dos versículos que Ibn Ishaq registra: [[passage/quran-9-117|al-Tawba 117]] y [[passage/quran-9-118|al-Tawba 118]]; su cita fue "y estad con los verdaderos" — [[passage/quran-9-119|al-Tawba 119]]. {cite:ibn-hisham-saqqa 4/181}
+Dios les envió dos versículos que Ibn Ishaq registra: [[passage/quran-9-117|al-Tawba 117]] y [[passage/quran-9-118|al-Tawba 118]]; su cita fue el versículo sobre la llamada a temer a Dios y estar con los veraces — [[passage/quran-9-119|al-Tawba 119]]. {cite:ibn-hisham-saqqa 4/181}
 
 ## El significado de "diferido"
 Ka'b dijo que la mención de Dios de que estaban "aplazados" no era para que se quedaran atrás de la expedición, sino para que Dios los aplazara y pospusiera su caso aparte de aquellos que le juraron lealdad, se excusaron y fueron aceptados. {cite:ibn-hisham-saqqa 4/181}

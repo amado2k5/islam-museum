@@ -12,8 +12,8 @@ The Noble Recorders are the angels entrusted with writing the deeds of servants,
 - [[passage/quran-82-10|Al-Infitar 10]]: "And what will make you know what al-Tariq is * It is a piercing star" — and al-Tariq in tafsir is a planet or an angel.
 - [[passage/quran-82-11|Al-Infitar 11]]: "Indeed, for every soul there is a guardian" — and in it that every soul has a guardian of the angels {cite:tanzil-quran}.
 - [[passage/quran-82-12|Al-Infitar 12]]: "So where are you going?" — and in it the question of reckoning.
-- [[passage/quran-86-4|At-Tariq 4]]: "Indeed, for every soul there is a guardian" — and in tafsir the guardian is the angel entrusted with writing it {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- [[passage/quran-50-17|Qaf 17]] and [[passage/quran-50-18|Qaf 18]]: "When the two receivers receive, on the right and on the left, sitting ready * He utters not a word but with him is a watcher, a ready one" — and in them the two receivers, the watchers and the ready ones {cite:tanzil-quran}.
+- [[passage/quran-86-4|At-Tariq 4]] — and in tafsir the guardian is the angel entrusted with writing it {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+- [[passage/quran-50-17|Qaf 17]] and [[passage/quran-50-18|Qaf 18]] — and in them the two receivers, the watchers and the ready ones {cite:tanzil-quran}.
 - [[passage/quran-54-52|Al-Qamar 52]], [[passage/quran-69-18|Al-Haqqa 18]], and [[passage/quran-69-19|Al-Haqqa 19]] in the context of the testimony of the two angels on the Day of Resurrection {cite:tanzil-quran}.
 
 ## In hadith

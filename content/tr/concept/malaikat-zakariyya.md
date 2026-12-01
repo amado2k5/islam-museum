@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Zekeriya'nın melekleri, Yahya'nın müjdesini kutsal mekânda çağırdığı kişilerdir; örneğin [[passage/quran-3-39|İmran 39]], [[passage/quran-19-2|Meryem 2]], [[passage/quran-21-89|El-Enbiya 89]] ve [[passage/quran-21-90|El-Enbiya 90 ailelerinde]]. Kur'an'da {cite:tanzil-quran} ve {cite:tafsir-ibn-kathir} melekler ile insanlar arasındaki en açık karşılaşmalar arasındadırlar.
 
 ## Kur'an'daki Hikaye
-- [[passage/quran-3-39|El-İmran 39]]: "Sonra Zekeriye Rabbine seslendi. O dedi ki, 'Rabbim, Kendinden iyi nesil ver bana. Gerçekten de sen dua Eden'sin.'" — Bu sözlerde Zekeriye, Rabbini yalvarmaya çağırır {cite:tanzil-quran}.
-- [[passage/quran-3-40|Al-Imran 40]]: "Melekler, o kutsal mekânda dua ederken onu çağırdı" — ve orada melekler onu çağırdı, o da kutsal mekânda dua ederken {cite:tanzil-quran}.
-- [[passage/quran-3-41|El-İmran 41]]: "Rabbim dedi ki, 'Gerçekten kemiklerim benden zayıflamıştır'" — ve bu, yetersizliğimin sebebidir {cite:tanzil-quran}.
+- [[passage/quran-3-39|El-İmran 39]] — Bu sözlerde Zekeriye, Rabbini yalvarmaya çağırır {cite:tanzil-quran}.
+- [[passage/quran-3-40|Al-Imran 40]] — ve orada melekler onu çağırdı, o da kutsal mekânda dua ederken {cite:tanzil-quran}.
+- [[passage/quran-3-41|El-İmran 41]] — ve bu, yetersizliğimin sebebidir {cite:tanzil-quran}.
 - [[passage/quran-19-2|Meryem 2]] 'den [[passage/quran-19-15|Meryem 15]]'e: Meryem Suresi'nde Zekeriya'nın Meryem'e merhametle geldiği hikaye {cite:tanzil-quran}.
 - [[passage/quran-21-89|El-Enbiye 89]] ve [[passage/quran-21-90|El-Enbiya 90]]: "Rab'bi ona geldiğinde, 'Ey Zekeriya, gerçekten sana Yuhanna adında bir oğul hakkında iyi müjde veriyoruz,' dedi." — Burada Yahya'nın müjdesi açıkça anılır {cite:tanzil-quran}.
 

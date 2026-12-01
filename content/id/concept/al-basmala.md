@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/al-basmala.md}
 ---
 ## Ringkasan
-Basmala adalah ungkapan "Dalam nama Allah, Yang Maha Penyayang, Yang Maha Penyayang," yang merupakan pembukaan Al-Qur'an dan perbuatan orang beriman dimulai. Al-Shaarawi percaya bahwa Al-Qur'an diwahyukan bersamaan dengan nama Allah, dan wahyu pertama adalah 'Bacalah atas nama Tuhanmu' ([[passage/quran-96-1|Al-'Alaq 1]]), sehingga pembaca dimulai dari awal yang dikehendaki Allah. {cite:tafsir-sharawi-khawatir-scan p.41}
+Basmala adalah ungkapan "Dalam nama Allah, Yang Maha Penyayang, Yang Maha Penyayang," yang merupakan pembukaan Al-Qur'an dan perbuatan orang beriman dimulai. Al-Shaarawi percaya bahwa Al-Qur'an diwahyukan bersamaan dengan nama Allah, dan wahyu pertama adalah ayat tentang perintah pertama wahyu kepada Nabi untuk membaca dengan nama Tuhannya ([[passage/quran-96-1|Al-'Alaq 1]]), sehingga pembaca dimulai dari awal yang dikehendaki Allah. {cite:tafsir-sharawi-khawatir-scan p.41}
 
 ## Mencari bantuan dan pujian
 Al-Sha'rawi membedakan antara Basmala dan Al-Hamd: Basmala mencari pertolongan dari kuasa Tuhan dalam hal-hal di luar kemampuan manusia, sementara pujian adalah rasa syukur kepada Tuhan atas apa yang telah Dia lakukan. Kata 'Keagungan' dalam Basmala mencakup sifat-sifat kesempurnaan, sehingga dicari dalam setiap tindakan. {cite:tafsir-sharawi-khawatir-scan p.46} {cite:tafsir-sharawi-khawatir-scan p.52}

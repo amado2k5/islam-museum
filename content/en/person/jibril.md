@@ -12,11 +12,11 @@ Jibril is the angel charged with revelation, known among Muslims as "the Trustwo
 "Jibril" with a fatha on the jim, a sukūn on the single ba', and a kasra on the ra'; it is also narrated as "Jibrā'īl" and "Jibrīl". The scholars differed on its derivation: some derived it from "jabr" meaning strength and servanthood, saying "Jibrā'īl" means the servant of the Mighty God; others said it is a non-Arabic or Aramaic name. The more common view among the exegetes is that they read it "Jibrā'īl" with the single ba' {cite:tafsir-ibn-kathir}.
 
 ## In the Qur'an
-- He is named explicitly in the verse of enmity: {whoever is an enemy to God and His angels and His messengers and Jibril and Mīkāl} [[passage/quran-2-98|Al-Baqara 98]], and he is mentioned with Mika'il in one place; in many other places he is mentioned by his description, not his name.
+- He is named explicitly in the verse of enmity: the warning against enmity toward God, His angels, His messengers, Jibril and Mīkāl [[passage/quran-2-98|Al-Baqara 98]], and he is mentioned with Mika'il in one place; in many other places he is mentioned by his description, not his name.
 - His Qur'anic descriptions: "the Holy Spirit" who brought the Qur'an down upon the Prophet's heart {cite:tanzil-quran} — [[passage/quran-26-193|Al-Shu'ara' 193]], [[passage/quran-81-19|At-Takwir 19]], [[passage/quran-81-20|At-Takwir 20]], [[passage/quran-81-21|At-Takwir 21]], [[passage/quran-69-4|Al-Qari'a 4]], [[passage/quran-69-5|Al-Qari'a 5]].
 - Scenes of the Mi'raj: [[passage/quran-17-64|Al-Isra' 64]] ("and nothing is hidden from my Lord" — said to be Jibril, said to be another), and he is mentioned in the context of "We sent it down on the Night of Decree" [[passage/quran-97-4|Al-Qadr 4]] with "and the Spirit", as will come in [[concept/malaikat-laylat-al-qadr|the angels of the Night of Decree]].
-- "It is not for any human to speak to God except by revelation or from behind a veil, or He sends a messenger who reveals by His permission what He wills" [[passage/quran-42-51|Al-Shura 51]] — in the tafsir this messenger is Jibril.
-- "Those who said: our Lord is God, then remained steadfast, the angels descend upon them: do not fear and do not grieve, and give good tidings of Paradise" [[passage/quran-41-30|Fussilat 30]] — in a group's view the ones meant are Jibril and those with him.
+- the verse on the modes of divine address: direct inspiration, a veil in between, or an envoy sent [[passage/quran-42-51|Al-Shura 51]] — in the tafsir this messenger is Jibril.
+- the verse on angels descending on the steadfast with reassurance and good news [[passage/quran-41-30|Fussilat 30]] — in a group's view the ones meant are Jibril and those with him.
 
 ## In hadith and sira
 - **The hadith of faith**: a man came to the Prophet and asked about Islam, faith, excellence, the Hour and its signs; the Prophet said: "This is Jibril, who has come to you to teach you your religion"; Umar related that they wondered at his asking and his affirming, for they knew he was Jibril who used to bring them revelation {cite:sahih-muslim}.
@@ -29,7 +29,7 @@ Jibril is the angel charged with revelation, known among Muslims as "the Trustwo
 - **The trustworthiness**: he is the one named "the Trustworthy" in the Qur'an and hadith, and God sent him to the intimate friends Ibrahim, Musa and Isa in the Qur'anic accounts {cite:tanzil-quran} — [[passage/quran-19-17|Maryam 17]] ("our spirit" — in a view), [[passage/quran-11-69|Hud 69]] (the guests of Ibrahim).
 
 ## His attributes and rank
-- "The Holy Spirit" {cite:tanzil-quran}, and "mighty" in "it is the word of a noble messenger * of strength" [[passage/quran-81-19|At-Takwir 19]] — in the tafsir the one of strength is Jibril.
+- "The Holy Spirit" {cite:tanzil-quran}, and "mighty" in the description of the message as the word of a noble messenger endowed with power [[passage/quran-81-19|At-Takwir 19]] — in the tafsir the one of strength is Jibril.
 - He is the chief of the angels in the view of the majority of exegetes, the noblest of them in rank {cite:tafsir-ibn-kathir}; some of the early scholars counted him among the "Most High Assembly".
 - It is narrated from him that he said "I am the servant of God and His messenger and your messenger" in his various forms, and that he neither eats nor drinks as in his dialogue with the Prophet {cite:sahih-al-bukhari}.
 - In books of tafsir it is mentioned that God chose him to bear revelation because of his trustworthiness and high standing {cite:tafsir-ibn-kathir} {cite:qisas-al-anbiya-ibn-kathir-farmawi-1997}.

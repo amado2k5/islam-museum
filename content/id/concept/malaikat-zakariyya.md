@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Malaikat Zakharia adalah mereka yang memanggilnya di tempat suci dengan kabar baik tentang Yahya, seperti dalam [[passage/quran-3-39|Al Imran 39]] و [[passage/quran-19-2|Maryam 2]] و [[passage/quran-21-89|Al-Anbiya 89]] و [[passage/quran-21-90|Al-Anbiya 90]]. Mereka termasuk pertemuan paling jelas antara malaikat dan manusia dalam Al-Qur'an. {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Kisah dalam Al-Qur'an
-- [[passage/quran-3-39|Al Imran 39]]: "Lalu Zakariya memanggil Tuhannya, berkata, 'Tuhanku, berikanlah aku keturunan yang baik dari-Mu. Sesungguhnya, Engkau adalah Pendengar permohonan.'" — Dalam surat itu, Zakharia memanggil Tuhannya untuk memohon. {cite:tanzil-quran}.
-- [[passage/quran-3-40|Al Imran 40]]: "Para malaikat memanggilnya saat dia berdiri dan berdoa di ruang kudus" — dan di dalamnya para malaikat memanggilnya saat dia berdiri dan berdoa di tempat suci {cite:tanzil-quran}.
-- [[passage/quran-3-41|Al Imran 41]]: "Tuhanku berkata, 'Memang, tulangku telah melemah dariku.'" — Dan di sinilah penyebab ketidakmampuanku {cite:tanzil-quran}.
+- [[passage/quran-3-39|Al Imran 39]] — Dalam surat itu, Zakharia memanggil Tuhannya untuk memohon. {cite:tanzil-quran}.
+- [[passage/quran-3-40|Al Imran 40]] — dan di dalamnya para malaikat memanggilnya saat dia berdiri dan berdoa di tempat suci {cite:tanzil-quran}.
+- [[passage/quran-3-41|Al Imran 41]] — Dan di sinilah penyebab ketidakmampuanku {cite:tanzil-quran}.
 - [[passage/quran-19-2|Maryam 2]] Ke [[passage/quran-19-15|Maryam 15]]: Kisah Zakharia dalam Surah Maryam, di mana ia meninggalkan Maria dengan belas kasihan {cite:tanzil-quran}.
 - [[passage/quran-21-89|Al-Anbiya 89]] و [[passage/quran-21-90|Al-Anbiya 90]]: "Ketika Tuhan-Nya datang kepadanya, Dia memanggil, berkata, 'Wahai Zakharia, sungguh kami memberimu kabar baik tentang seorang putra bernama Yahya.'" — Dan di dalamnya tertulis kabar bahagia yang jelas dari Yahya {cite:tanzil-quran}.
 
