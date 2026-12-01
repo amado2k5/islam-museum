@@ -367,3 +367,13 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-openiti-7 | ibn-faris -> 0395IbnFarisQazwini (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-sahibi-fi-fiqh-al-lugha 0395IbnFarisQazwini.Sahibi
 2026-11-30 | web-openiti-7 | abd-al-qahir-al-jurjani -> 0471CabdQahirJurjani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/asrar-al-balagha 0471CabdQahirJurjani.AsrarBalagha; work/dalail-al-ijaz-al-jurjani 0471CabdQahirJurjani.DalailIcjaz
 2026-11-30 | web-openiti-7 | rashid-al-din-hamadani -> 0718RashidDinTabib (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/jami-al-tawarikh 0718RashidDinTabib.JamicTawarikh; work/miftah-al-tafasir 0718RashidDinTabib.MiftahTafasir
+2026-11-30 | web-openiti-9 | abu-hayyan-al-gharnati -> 0745AbuHayyanGharnati (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/irtishaf-al-darab 0745AbuHayyanGharnati.Irtishaf
+2026-11-30 | web-openiti-9 | ahmad-amin -> 1373AhmadAmin (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/duha-al-islam 1373AhmadAmin.DuhaIslam; work/fajr-al-islam 1373AhmadAmin.FajrIslam
+2026-11-30 | web-openiti-9 | al-allama-al-hilli -> 0726CallamaHilli (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/minhaj-al-karamah 0726CallamaHilli.MinhajKarama
+2026-11-30 | web-openiti-9 | amr-ibn-kulthum -> 0001CamrIbnKulthum (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/muallaqat-amr-ibn-kulthum 0001CamrIbnKulthum.Mucallaqa
+2026-11-30 | web-openiti-9 | ibn-abi-asim -> 0287IbnAbiCasim (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-al-sunna-ibn-abi-asim 0287IbnAbiCasim.Sunna
+2026-11-30 | web-openiti-9 | ibn-al-haytham -> 0430IbnHaytham (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-al-manazir 0430IbnHaytham.Manazir
+2026-11-30 | web-openiti-9 | muhammad-ibn-abd-al-hadi-al-sindi -> 1138IbnCabdHadiNurDinSindi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/hashiyat-sindi-nasai 1138IbnCabdHadiNurDinSindi.HashiyaCalaNasai
+2026-11-30 | web-openiti-9 | sibawayh -> 0180Sibawayhi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/kitab-sibawayh 0180Sibawayhi.KitabSibawayhi
+2026-11-30 | web-openiti-9 | jalal-al-din-al-qazwini -> 0739JalalDinQazwini (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-idah-fi-ulum-al-balagha 0739JalalDinQazwini.IdahFiCulumBalagha
+2026-11-30 | web-openiti-9 | rashid-rida -> 1354RashidRida (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/tafsir-al-manar 1354RashidRida.Manar
