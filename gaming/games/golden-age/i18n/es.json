@@ -345,5 +345,18 @@
  "mark_hunger": "Hambre: la estación pasada al {percent} % de los hogares les faltó grano.",
  "mark_fever": "Fiebre: llegó la estación pasada, y ningún baño ni hospital en uso alcanza esta casa.",
  "mark_idle": "Brazos ociosos: no hay trabajo en el distrito para cada hogar.",
- "carry_on": "Seguir con tu ciudad: {name}"
+ "carry_on": "Seguir con tu ciudad: {name}",
+ "tool_upgrade": "Mejorar",
+ "desc_upgrade": "Mejora en su sitio, una vez, una casa, una granja, un mercado, una escuela, un baño, un granero o un taller: cada uno a su manera, por un precio y, en la mayoría, una moneda más de mantenimiento por estación. Derribarlo pierde la mejora.",
+ "toast_upgraded": "{name}: hecho.",
+ "reason_not-upgradable": "Solo se pueden mejorar una casa, una granja, un mercado, una escuela, un baño, un granero o un taller.",
+ "reason_already-upgraded": "Ya está mejorado.",
+ "info_upgraded": "Mejorado: {upgrade}.",
+ "upgrade_house": "una casa con patio (10 hogares más)",
+ "upgrade_farm": "una granja con noria (un tercio más de grano si se riega)",
+ "upgrade_market": "un mercado cubierto (25 hogares más atendidos)",
+ "upgrade_school": "una escuela con libros donados (3 de saber más por estación)",
+ "upgrade_bath": "un gran baño (llega una parcela más allá)",
+ "upgrade_granary": "un granero abovedado (120 más de reserva)",
+ "upgrade_workshop": "un taller gremial (2 de comercio más por estación)"
 }
