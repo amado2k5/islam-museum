@@ -1,0 +1,31 @@
+id: dec-20261201-376
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: f4b6f1a9137a
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Khulasat Ilm al-Wad takes sides in scholarly disputes inside the discipline: it prefers the later scholars' view (al-Adud and al-Sayyid al-Sharif) that pronouns, demonstratives, relatives and particles are particular in coinage, against the earlier scholars and al-Taftazani; it calls some later refinements forced, and it tells the student not to follow the Azhar scholar Ibn Qasim al-Abbadi on one point. Should the concept page report these as al-Dijwi's attributed positions, setting out both sides of each dispute, without the page itself choosing a side and without his dismissive wording?"
+options:
+  - "set out both sides of each dispute, attribute the preference to al-Dijwi, no verdict in the museum's voice, leave out the dismissive wording about other scholars"
+  - "report only al-Dijwi's preferred view"
+evidence:
+  - "source/khulasat-ilm-al-wad-azhar-2025 pp. 26-28 and 50 n. 1: the earlier scholars and al-Sa'd versus al-Adud and al-Sayyid"
+  - "p. 29: the later scholars' additions described as forced"
+  - "p. 45 n. 1: advice not to be captive to Ibn Qasim on the coinage of the indefinite noun"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.903,"top_precedent_id":"dec-20261108-190","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

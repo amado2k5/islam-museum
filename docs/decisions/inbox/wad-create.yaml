@@ -1,0 +1,6 @@
+question: "No concept record exists on main for the Arabic discipline ilm al-wad' (the study of how Arabic words were assigned to their meanings). The existing concept/wad is a different topic (wa'd, the pre-Islamic burial of infant girls) and concept/iwad is unrelated. Should a new concept record concept/ilm-al-wad be created for the discipline, written from Yusuf al-Dijwi's Khulasat Ilm al-Wad (2025 al-Azhar edition), and linked to the existing work, its author and the scholars the book discusses?"
+class: "create-entity"
+lane: "microsd-books"
+options: ["create concept/ilm-al-wad with related_to links to work/khulasat-ilm-al-wad, person/yusuf-al-dijwi, person/adud-al-din-al-iji, person/saad-al-din-al-taftazani, person/al-sharif-al-jurjani-ali-ibn-muhammad, concept/ilm-al-nahw and concept/ilm-al-balagha", "no concept record; keep the discipline described only on the work page"]
+evidence: ["data/concept/wad.yaml label: الوأد (Wa'd, infant burial) — a different topic", "no data/concept/ilm-al-wad.yaml on origin/main (checked 1 Dec 2026)", "source/khulasat-ilm-al-wad-azhar-2025 p. 18: definition of wad' and of ilm al-wad'; foreword p. 5: an Arabic science underlying the linguistic and shari'a sciences, usul and logic"]
+proposed_action: "create concept/ilm-al-wad"
