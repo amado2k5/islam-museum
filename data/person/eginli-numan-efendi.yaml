@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+died: { edtf: "1755-01-18", hijri: "1168-04-04", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136121739 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/numan-efendi-eginli), item revision 2462227675, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/erzincan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136121739
 provenance:

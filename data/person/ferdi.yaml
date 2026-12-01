@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+died: { edtf: "1709-01-13", hijri: "1120-11-02", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q135679420 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ferdi), item revision 2554129293, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135679420
 provenance:

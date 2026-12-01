@@ -30,10 +30,12 @@ occupations:
     status: historical
     note: "merge-map link from role 'poet', Job Browser linking wave 21"
     sources: [source/al-aalam]
+born: { edtf: "1672", calendar: gregorian, precision: year, note: "From Wikidata Q135670307 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/izzeddin-efendi-esrefzade), item revision 2462224731, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1740-11-03", hijri: "1153-08-13", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q135670307 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/izzeddin-efendi-esrefzade), item revision 2462224731, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/bursa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135670307
 provenance:

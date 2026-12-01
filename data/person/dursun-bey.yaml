@@ -18,9 +18,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
+born: { edtf: "1426", calendar: gregorian, precision: year, note: "From Wikidata Q136147667 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/dursun-bey), item revision 2462227391, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1491~", calendar: gregorian, precision: year, note: "From Wikidata Q136147667 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/dursun-bey), item revision 2462227391, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 relations:
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136147667
 provenance:
