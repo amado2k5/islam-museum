@@ -4789,6 +4789,521 @@
    ]
   },
   {
+   "id": "golden-age/people",
+   "game": "golden-age",
+   "title": "The district's people: the roles of people/golden-age's sheets \u2014 farmers, harvester, olive picker, water carrier, mason, merchant, seller, porter, shepherd, children and townspeople, plus the mosque's imam, muezzin and worshippers \u2014 skinned and animated",
+   "madeBy": "the shapes: this repository's own scripts, run in Blender. The surfaces: photographs given to the public domain by Poly Haven, named in art/sources.json, where this machine had them; painted by the scripts where it did not",
+   "licence": "the scripts: MIT, with the code; what they make: CC BY-SA 4.0, with the museum's media of its own; the photographed surfaces stay public domain (CC0)",
+   "surfaces": [],
+   "kit": {
+    "farmer-man": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 471
+    },
+    "farmer-woman": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 471
+    },
+    "harvester": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 452
+    },
+    "olive-picker": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 497
+    },
+    "water-carrier": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 519
+    },
+    "mason": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 424
+    },
+    "merchant": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "market-seller-woman": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 497
+    },
+    "porter": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 451
+    },
+    "shepherd": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 472
+    },
+    "child-boy": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 505
+    },
+    "child-girl": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 507
+    },
+    "toddler": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 385
+    },
+    "child-boy-teen": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 397
+    },
+    "child-girl-teen": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 451
+    },
+    "town-man-labourer": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 385
+    },
+    "town-man-middle-aged": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "town-man-stout": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "town-man-tall-thin": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 451
+    },
+    "town-man-elder": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 499
+    },
+    "town-woman-middle-aged": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "town-woman-elder": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 499
+    },
+    "town-woman-market": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 497
+    },
+    "town-woman-mother": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "town-woman-weaver": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "town-woman-young": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 519
+    },
+    "imam": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "muezzin": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 412
+    },
+    "worshipper-man-a": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "worshipper-man-b": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "worshipper-woman": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 439
+    },
+    "worshipper-boy": {
+     "footprint": [
+      0.6,
+      0.6,
+      1.8
+     ],
+     "triangles": 385
+    }
+   },
+   "sources": [
+    {
+     "path": "art/blender/common.py",
+     "sha256": "0b9a4ce8ee3efeefb246c78301170bf03256d20d63d575f93ae57bda473a9915"
+    },
+    {
+     "path": "art/blender/kit.py",
+     "sha256": "2f6e06dd53a3dc19d3bae51a394ac41daab84200065391fbbffa096e76f31496"
+    },
+    {
+     "path": "art/blender/golden_age_figures.py",
+     "sha256": "273fe918d1486004f192224fe33f205fb3b983b13b20b5d5bf12bda8fca0f9a8"
+    }
+   ],
+   "objects": [
+    "child-boy",
+    "child-boy-teen",
+    "child-girl",
+    "child-girl-teen",
+    "farmer-man",
+    "farmer-woman",
+    "harvester",
+    "imam",
+    "market-seller-woman",
+    "mason",
+    "merchant",
+    "muezzin",
+    "olive-picker",
+    "porter",
+    "shepherd",
+    "toddler",
+    "town-man-elder",
+    "town-man-labourer",
+    "town-man-middle-aged",
+    "town-man-stout",
+    "town-man-tall-thin",
+    "town-woman-elder",
+    "town-woman-market",
+    "town-woman-middle-aged",
+    "town-woman-mother",
+    "town-woman-weaver",
+    "town-woman-young",
+    "water-carrier",
+    "worshipper-boy",
+    "worshipper-man-a",
+    "worshipper-man-b",
+    "worshipper-woman"
+   ],
+   "placed": {
+    "child-boy": [
+     0,
+     0,
+     0
+    ],
+    "child-boy-teen": [
+     0,
+     0,
+     0
+    ],
+    "child-girl": [
+     0,
+     0,
+     0
+    ],
+    "child-girl-teen": [
+     0,
+     0,
+     0
+    ],
+    "farmer-man": [
+     0,
+     0,
+     0
+    ],
+    "farmer-woman": [
+     0,
+     0,
+     0
+    ],
+    "harvester": [
+     0,
+     0,
+     0
+    ],
+    "imam": [
+     0,
+     0,
+     0
+    ],
+    "market-seller-woman": [
+     0,
+     0,
+     0
+    ],
+    "mason": [
+     0,
+     0,
+     0
+    ],
+    "merchant": [
+     0,
+     0,
+     0
+    ],
+    "muezzin": [
+     0,
+     0,
+     0
+    ],
+    "olive-picker": [
+     0,
+     0,
+     0
+    ],
+    "porter": [
+     0,
+     0,
+     0
+    ],
+    "shepherd": [
+     0,
+     0,
+     0
+    ],
+    "toddler": [
+     0,
+     0,
+     0
+    ],
+    "town-man-elder": [
+     0,
+     0,
+     0
+    ],
+    "town-man-labourer": [
+     0,
+     0,
+     0
+    ],
+    "town-man-middle-aged": [
+     0,
+     0,
+     0
+    ],
+    "town-man-stout": [
+     0,
+     0,
+     0
+    ],
+    "town-man-tall-thin": [
+     0,
+     0,
+     0
+    ],
+    "town-woman-elder": [
+     0,
+     0,
+     0
+    ],
+    "town-woman-market": [
+     0,
+     0,
+     0
+    ],
+    "town-woman-middle-aged": [
+     0,
+     0,
+     0
+    ],
+    "town-woman-mother": [
+     0,
+     0,
+     0
+    ],
+    "town-woman-weaver": [
+     0,
+     0,
+     0
+    ],
+    "town-woman-young": [
+     0,
+     0,
+     0
+    ],
+    "water-carrier": [
+     0,
+     0,
+     0
+    ],
+    "worshipper-boy": [
+     0,
+     0,
+     0
+    ],
+    "worshipper-man-a": [
+     0,
+     0,
+     0
+    ],
+    "worshipper-man-b": [
+     0,
+     0,
+     0
+    ],
+    "worshipper-woman": [
+     0,
+     0,
+     0
+    ]
+   },
+   "materials": [
+    "tunic_0.55_0.48_0.38",
+    "trouser",
+    "skin",
+    "prop_wood",
+    "tunic_0.30_0.38_0.24",
+    "robe_0.45_0.22_0.15",
+    "skin_b",
+    "prop_cloth",
+    "tunic_0.72_0.68_0.60",
+    "robe_0.62_0.55_0.44",
+    "robe_0.62_0.45_0.16",
+    "skin_c",
+    "prop_iron",
+    "hat_straw",
+    "robe_0.78_0.74_0.66",
+    "tunic_0.16_0.22_0.35",
+    "robe_0.32_0.40_0.26",
+    "prop_stone",
+    "robe_0.18_0.24_0.38",
+    "tunic_0.58_0.42_0.15",
+    "prop_clay",
+    "tunic_0.42_0.20_0.14",
+    "robe_0.50_0.26_0.14"
+   ],
+   "triangles": 14509,
+   "bytes": 1939146,
+   "files": [
+    {
+     "path": "golden-age/people.gltf",
+     "bytes": 655422,
+     "sha256": "cd89f51e240429fde464c2e266f57ab50575be4574093d2b1658ef99fa660d64"
+    },
+    {
+     "path": "golden-age/people.bin",
+     "bytes": 1283724,
+     "sha256": "3d9fb35e8314df17ebb09ed78a6958dc593076b84c80f404fefe6cf8180925c3"
+    }
+   ]
+  },
+  {
    "id": "granada/ground-atlas",
    "game": "granada",
    "title": "The valley's painted ground detail: ploughed earth, green and ripe wheat, stubble, vegetable beds, dry grass, riverbank, dirt road, cobbles, in one atlas",
