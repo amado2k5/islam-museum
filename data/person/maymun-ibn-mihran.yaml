@@ -14,9 +14,9 @@ roles: [scholar, judge]
 gender: male
 wings: [people]
 regions: [levant-iraq]
-born: { hijri: "0037", edtf: "0657~", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam, vol. 7 p. 342 (read in full from the OpenITI text, 14 Nov 2026): 37 AH = 657 CE; the Wikidata item Q16120871 also gives 657.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+born: { hijri: "0037", edtf: "0657~", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam, vol. 7 p. 342 (read in full from the OpenITI text, 14 Nov 2026): 37 AH = 657 CE; the Wikidata item Q16120871 also gives 657. The TDV İslâm Ansiklopedisi article 'MEYMÛN b. MİHRÂN' by Halit Ünal (https://islamansiklopedisi.org.tr/meymun-b-mihran, read 1 December 2026) gives 40 (660-61); the value here is kept and the article's reading is recorded beside it.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
 periods: [period/umayyad]
-died: { hijri: "0117", edtf: "0735~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة سبع عشرة ومائة، وكان من سبي اصطخر ⁦(PDF ص41)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+died: { hijri: "0117", edtf: "0735~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة سبع عشرة ومائة، وكان من سبي اصطخر ⁦(PDF ص41)⁩. The TDV İslâm Ansiklopedisi article 'MEYMÛN b. MİHRÂN' by Halit Ünal (https://islamansiklopedisi.org.tr/meymun-b-mihran, read 1 December 2026) gives 117 (735), at Raqqa, and records 116 as another reported year.", sources: [source/tdv-meymun-b-mihran, source/tabaqat-fuqaha-abbas-1981] }
 occupations:
   - job: job/alim
     kind: primary
@@ -30,13 +30,15 @@ occupations:
     sources: [source/futuh-buldan-maarif-1407, source/tabaqat-fuqaha-abbas-1981, source/salabi-umayyad-state-2020, source/alam-zirikli-dar-al-ilm-2002]
 relations:
   - { type: lived_in, target: place/mihran, confidence: low, note: "Associated with مهران per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
-  - { type: lived_in, target: place/raqqa, note: "al-Zirikli, al-A'lam vol. 7 p. 342: he settled at al-Raqqa and became the scholar and leading man of the Jazira.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - { type: lived_in, target: place/raqqa, note: "al-Zirikli, al-A'lam vol. 7 p. 342: he settled at al-Raqqa and became the scholar and leading man of the Jazira.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-meymun-b-mihran], confidence: medium }
+  - { type: lived_in, target: place/kufa, sources: [source/tdv-meymun-b-mihran] }
+  - { type: died_in, target: place/raqqa, sources: [source/tdv-meymun-b-mihran] }
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 236"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-13
-sources: [source/futuh-buldan-maarif-1407, source/tabaqat-fuqaha-abbas-1981, source/salabi-umayyad-state-2020, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/futuh-buldan-maarif-1407, source/tabaqat-fuqaha-abbas-1981, source/salabi-umayyad-state-2020, source/alam-zirikli-dar-al-ilm-2002, source/tdv-meymun-b-mihran]
 external_ids:
   wikidata: Q16120871
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High); merged with person/al-ruqi and enriched by Claude Code (corr-p4, claude-sonnet-5-5)" }

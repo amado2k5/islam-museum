@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [andalus-europe]
 periods: [period/abbasid-fragmentation]
-sources: [source/nafh-tib-maqqari, source/wikidata]
+sources: [source/nafh-tib-maqqari, source/wikidata, source/tdv-abdurrahman-v]
 external_ids:
   wikidata: Q307458
   viaf: "281804635"
@@ -32,11 +32,11 @@ provenance:
 status:
   review: draft
   completeness: 1
-born: { edtf: "1001", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Bayan al-Mughrib (Ibn Idhari: Caliph of Cordoba Agrees with Wikidata Q307458 (P569, a statement without a reference), item revision 2568631628, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1024", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Bayan al-Mughrib (Ibn Idhari: Caliph of Cordoba Agrees with Wikidata Q307458 (P570, a statement without a reference), item revision 2568631628, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1001", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Bayan al-Mughrib (Ibn Idhari: Caliph of Cordoba Agrees with Wikidata Q307458 (P569, a statement without a reference), item revision 2568631628, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ABDURRAHMAN V' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/abdurrahman-v, read 1 December 2026) gives 392 (1002), born to a slave woman named Ghaya; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1024-01-18", hijri: "0414-11-04", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-Bayan al-Mughrib (Ibn Idhari: Caliph of Cordoba Agrees with Wikidata Q307458 (P570, a statement without a reference), item revision 2568631628, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'ABDURRAHMAN V' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/abdurrahman-v, read 1 December 2026): 18 January 1024, when he was caught in the furnace room of the bath where he was hiding and killed before al-Mustakfi; the heading prints 414 (1024), which agrees with the earlier date. The article prints no Hijri day; the Hijri day here is derived by the tabular conversion.", sources: [source/tdv-abdurrahman-v, source/wikidata] }
 relations:
   - { type: ruled_over, target: polity/umayyads-of-cordoba, sources: [source/bayan-mughrib-idhari] }
   - { type: successor_of, target: person/abd-al-rahman-iv-al-murtada, sources: [source/bayan-mughrib-idhari] }
-  - { type: ruler_of, target: place/cordoba, note: "From text: caliph of Cordoba", sources: [source/nafh-tib-maqqari] }
+  - { type: ruler_of, target: place/cordoba, note: "From text: caliph of Cordoba", sources: [source/nafh-tib-maqqari, source/tdv-abdurrahman-v] }
 story_roles:
   - { role: ruler, toward: polity/umayyads-of-cordoba, start: { edtf: "1023", calendar: julian, precision: year }, end: { edtf: "1024", calendar: julian, precision: year }, status: historical, sources: [source/bayan-mughrib-idhari] }

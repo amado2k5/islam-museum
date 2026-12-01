@@ -20,8 +20,8 @@ summary:
   id: "Ahmad ibn Muhammad al-Shamani, seorang ulama hadis, penafsir, dan ahli tata bahasa asal Aleksandria dari era Konstantinus, wafat di Kairo pada tahun 872 H (1468 M)."
 wings: [people]
 traditions: [sunni]
-born: { edtf: "1399", hijri: "0801-09", calendar: julian, precision: year, status: tradition, derived: true, note: "في العشر الأخير من رمضان سنة 801هـ بالإسكندرية؛ التحويل مشتق {cite:al-shifa-ilmiyya-shumunni p.6}", sources: [source/al-shifa-ilmiyya-shumunni] }
-died: { edtf: "1468", hijri: "0872-12-17", calendar: julian, precision: year, status: tradition, derived: true, note: "ليلة الأحد سابع عشر ذي الحجة سنة 872هـ بمنزله في تربة قانباي الجركسي بالقاهرة ودفن بها؛ التحويل مشتق {cite:al-shifa-ilmiyya-shumunni p.7}", sources: [source/al-shifa-ilmiyya-shumunni] }
+born: { edtf: "1399", hijri: "0801-09", calendar: julian, precision: year, status: tradition, derived: true, note: "في العشر الأخير من رمضان سنة 801هـ بالإسكندرية؛ التحويل مشتق {cite:al-shifa-ilmiyya-shumunni p.6}. The TDV İslâm Ansiklopedisi article 'ŞÜMÜNNÎ' by Ahmet Özel (https://islamansiklopedisi.org.tr/sumunni, read 1 December 2026) gives Ramadan 801 (May 1399), at Alexandria.", sources: [source/tdv-sumunni, source/al-shifa-ilmiyya-shumunni] }
+died: { edtf: "1468", hijri: "0872-12-17", calendar: julian, precision: year, status: tradition, derived: true, note: "ليلة الأحد سابع عشر ذي الحجة سنة 872هـ بمنزله في تربة قانباي الجركسي بالقاهرة ودفن بها؛ التحويل مشتق {cite:al-shifa-ilmiyya-shumunni p.7}. The TDV İslâm Ansiklopedisi article 'ŞÜMÜNNÎ' by Ahmet Özel (https://islamansiklopedisi.org.tr/sumunni, read 1 December 2026) gives 27 Dhu al-Hijja 872 (18 July 1468), at Cairo, and holds that the 17 Dhu al-Hijja found in some sources must be an error, since his students al-Suyuti and al-Sakhawi give the 27th; the day here is kept and the article's reading is recorded beside it.", sources: [source/al-shifa-ilmiyya-shumunni] }
 occupations:
   - job: job/muhaddith
     kind: primary
@@ -37,10 +37,10 @@ occupations:
 relations:
   - { type: authored, target: work/muzil-al-khafa-an-alfaz-al-shifa, sources: [source/al-shifa-ilmiyya-shumunni] }
   - { type: born_in, target: place/alexandria, sources: [source/al-shifa-ilmiyya-shumunni] }
-  - { type: died_in, target: place/cairo, sources: [source/al-shifa-ilmiyya-shumunni] }
+  - { type: died_in, target: place/cairo, sources: [source/al-shifa-ilmiyya-shumunni, source/tdv-sumunni] }
 regions: [egypt-nile]
 periods: [period/mongol-post-mongol]
-sources: [source/al-aalam, source/al-shifa-ilmiyya-shumunni]
+sources: [source/al-aalam, source/al-shifa-ilmiyya-shumunni, source/tdv-sumunni]
 external_ids:
   wikidata: Q28713188
 provenance:
