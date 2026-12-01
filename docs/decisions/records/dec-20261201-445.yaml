@@ -1,0 +1,34 @@
+id: dec-20261201-445
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 9fb58f76ef32
+lane: "assabile"
+class: "content"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "Sensitivity label for a new lecture-series record: work/el-souloukeyat (Wagdy Ghoneim, Assabile, the conduct of the committed Muslim) tape 1 holds the lecturer's own rulings on matters where scholars differ (which goods a Muslim merchant may sell, such as statues and cosmetics, whether a higher price for sale on credit is lawful, images in shop advertising, Qur'an verses used in shop slogans). Set sensitivity contested on the record and give each such point as the lecturer's view, as was done for work/albuyout-alamena?"
+options:
+  - "set sensitivity contested and give each such point as the lecturer's view"
+  - "no sensitivity label"
+  - "leave the opinion passages out"
+evidence:
+  - "docs/agents/audio-video-harvest.md rules 2 and 3 (founder, 25 Oct 2026): opinions are included, labelled as the speaker's view; sensitivity contested on a record that holds disputed matter"
+  - "docs/decisions/inbox/assabile-albuyout-sensitivity-contested.yaml (same question for work/albuyout-alamena)"
+  - "Reversible: one field and inline attribution in the prose files"
+status: founder-docket
+step: policy-gate
+decision: "money is never autonomous — negation tricks must not disarm this gate"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-spend"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-spend
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-spend"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
