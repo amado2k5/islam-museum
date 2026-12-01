@@ -19,11 +19,14 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-born: { edtf: "1097~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica Confirmed on 13 November 2026 against Wikidata Q4025793 (P569, a statement with a reference), item revision 2533281534.", sources: [source/wikidata] }
-died: { edtf: "1169", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica" }
+born: { edtf: "1097~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica Confirmed on 13 November 2026 against Wikidata Q4025793 (P569, a statement with a reference), item revision 2533281534. The TDV İslâm Ansiklopedisi article 'BEYHAKĪ, Ali b. Zeyd' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/beyhaki-ali-b-zeyd, read 1 December 2026) gives 27 Sha'ban 493 (7 July 1100), at Sabzavar in Bayhaq, and holds the 499 (1105-1106) in Yaqut's Mu'jam al-udaba a copyist's error. The value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1169", hijri: "0565", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica. The TDV İslâm Ansiklopedisi article 'BEYHAKĪ, Ali b. Zeyd' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/beyhaki-ali-b-zeyd, read 1 December 2026) prints 565 (1169) in its heading and says that he died at Bayhaq in 1169.", sources: [source/tdv-beyhaki-ali-b-zeyd] }
 relations:
   - { type: lived_in, target: place/khorasan, confidence: low, note: "Associated with خراسان per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab, source/wikidata]
+  - { type: born_in, target: place/sabzevar, sources: [source/tdv-beyhaki-ali-b-zeyd] }
+  - { type: died_in, target: place/bayhaq, sources: [source/tdv-beyhaki-ali-b-zeyd] }
+  - { type: lived_in, target: place/nishapur, sources: [source/tdv-beyhaki-ali-b-zeyd] }
+sources: [source/shadharat-dhahab, source/wikidata, source/tdv-beyhaki-ali-b-zeyd]
 external_ids:
   wikidata: Q4025793
   viaf: "100331923"
