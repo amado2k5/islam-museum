@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+died: { edtf: "1765-08", calendar: gregorian, precision: month, note: "From Wikidata Q136109274 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/davud-i-karsi), item revision 2462226721, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136109274
 provenance:
