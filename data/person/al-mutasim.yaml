@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/nomisma, source/wikidata, source/tdv-mutasim-billah]
+sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/nomisma, source/wikidata, source/tdv-mutasim-billah, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q284550
   nomisma: "al-mu'tasim_billah"
@@ -34,7 +34,7 @@ provenance:
   run: wikidata-import-0005
 importance: 2
 status:
-  review: draft
+  review: published
   completeness: 1
 born: { edtf: "796", hijri: "0180", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284550 (P569, a statement with a reference), item revision 2568061096. The TDV İslâm Ansiklopedisi article 'MU‘TASIM-BİLLÂH' by Casim Avcı (https://islamansiklopedisi.org.tr/mutasim-billah, read 1 December 2026) gives 10 Sha'ban 180 (18 October 796), in Baghdad, and records a report of 179 (795); the Hijri year is the one the article prints.", sources: [source/tdv-mutasim-billah, source/wikidata] }
 died: { edtf: "842", hijri: "0227", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284550 (P570, a statement with a reference), item revision 2568061096. The TDV İslâm Ansiklopedisi article 'MU‘TASIM-BİLLÂH' by Casim Avcı (https://islamansiklopedisi.org.tr/mutasim-billah, read 1 December 2026) gives 18 Rabi' al-Awwal 227 (5 January 842), in Samarra, after an illness that began on 1 Muharram 227 (21 October 841); the Hijri year is the one the article prints.", sources: [source/tdv-mutasim-billah, source/wikidata] }

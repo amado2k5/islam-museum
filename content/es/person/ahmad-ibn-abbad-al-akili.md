@@ -2,8 +2,13 @@
 id: person/ahmad-ibn-abbad-al-akili
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ahmad-ibn-abbad-al-akili.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-1-mt, source: "content/en/person/ahmad-ibn-abbad-al-akili.md"}
 ---
-## Visión general
-Ahmad ibn Abbad al-Akili, conocido por su destreza ecuestre, respondió a los elogios de [[person/muhammad-ibn-bihar-al-hamdani|Muhammad ibn Bihar al-Hamdani]] hacia [[person/al-hadi-yahya-al-rassi|al-Hadi]] afirmando que nadie maneja la lanza con tanta destreza como Abu al-Husayn. {cite:sira-hadi-ila-al-haqq p.67} Véase [[event/al-hadi-march-from-saada-to-najran-284]]. El nombre aparece tal como se imprime, comprobado en la imagen de la página.
+## Resumen
+Ahmad ibn Abbad al-Akili es recordado como jinete. Cuando Muhammad ibn Bihar al-Hamdani elogió la destreza ecuestre de [[person/al-hadi-yahya-al-rassi|al-Hadi]], respondió que nadie manejaba la lanza como Abu al-Husayn. {cite:sira-hadi-ila-al-haqq p.64} Véanse [[person/muhammad-ibn-bihar-al-hamdani]] y [[event/al-hadi-march-from-saada-to-najran-284]].
+
+## La discordia en Sa'da
+La Sira de al-Hadi ila al-Haqq, obra de los partidarios zaidíes del imam, relata que estalló un combate en Sa'da entre los hombres de Ibn Abbad al-Akili y los Banu Hamza; al-Hadi ordenó a la gente que no abandonara su lugar, y murieron tres hombres. Luego los Banu Sa'd cargaron contra los Akili, los expulsaron y quemaron algunas de sus casas. {cite:sira-hadi-ila-al-haqq p.153} Al día siguiente al-Zubayr al-Kalbi, al-Walid ibn Hayyan y otros pidieron salvoconducto para los Akili, y al-Hadi lo concedió; le llevaron a Abbad al-Akili y a los principales de Rabi'a, pero Ahmad ibn Abbad se quedó atrás y se dirigió a un lugar suyo llamado Alaf, una montaña donde se fortifican. {cite:sira-hadi-ila-al-haqq p.154} Véase [[event/ahmad-ibn-abbad-al-akili-leaves-saada-and-writes-to-al-hadi-286]].
+
+Las páginas leídas no dan su linaje ni su muerte.

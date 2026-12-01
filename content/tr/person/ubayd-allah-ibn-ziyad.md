@@ -2,12 +2,19 @@
 id: person/ubayd-allah-ibn-ziyad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ubayd-allah-ibn-ziyad.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-1-mt, source: "content/ar/person/ubayd-allah-ibn-ziyad.md"}
 ---
 ## Özet
-Ubeyd Allah ibn Ziyad adı, altmış yılındaki Kufe raporlarında geçer. Hükümdarlığı sırasında, Müslüman ibn Aqil'e ihanet eden Hani ibn Urve, İbn Ziyad'ın özgür bırakılanlarından biri tarafından öldürüldü. {cite:tabari-tarikh-abu-al-fadl j.5 p.362} {cite:tabari-tarikh-abu-al-fadl j.5 p.379}
+Mes'ûdî'nin aktardığına göre Yezid, Ubeydullah b. Ziyad'a Kûfe'nin valiliğini bildiren bir yazı göndermiş; o da Basra'dan hızla yola çıkıp Kûfe'ye ulaşmış, ailesi ve hizmetkârlarıyla birlikte, yüzünü örten siyah bir sarık takmış, katır üzerinde girmiştir. Halk, Hüseyin'in geleceğini bekliyor ve bu düşünceyle ona selam veriyordu. Yüzündeki örtüyü kaldırınca, sarayda kapanmış olan [[person/al-numan-ibn-bashir|Nu'mân b. Beşîr]] onu tanıdı ve kapıyı açtı; halk «İbn Merciyâne» diye bağırıp ona çakıl taşları attı. {cite:muruj-al-dhahab vol. 1 p. 372} Hânî b. Urve'nin yüzüne bir değnekle vurup burnunu kırdı ve kaşını yardı; sonra onun çarşıya çıkarılıp boynunun vurulmasını emretti. {cite:muruj-al-dhahab vol. 1 p. 372} {cite:muruj-al-dhahab vol. 1 p. 373}
 
-Al-Baladhuri'nin Al-Futuh adlı eseri, eleştirmen Davud'un üzerinde alışılmadık bir isim bulunan bir dirhem gördüğünü belirtmiştir. {cite:futuh-buldan-maarif-1407}
+Belâzürî'nin «Fütûhu'l-Buldân» adlı eserinde, Dâvûd en-Nâkid'in üzerinde Ubeydullah b. Ziyad'ın adı bulunan, daha önce benzeri görülmemiş tuhaf bir dirhem gördüğünü ve sarrafların bunu kabul etmediğini söylediği kaydedilir. {cite:futuh-buldan-maarif-1407 p.600}
 
-Al-Mas'udi, Küfe'ye siyah bir sarıkla katır üzerinde girdiğini ve insanların onu Hüseyin sandığını bildirir. El-Nu'man bin Beşîr onu tanıdığında, peçeyi açtı ve Hani bin Urva ona bir çubukla vurup burnunu kırdı. {cite:muruj-al-dhahab p.56}
+## «el-A'lâm»daki kaydı
+Zirikli onu Ubeydullah b. Ziyad b. Ebîhi (28–67 H. / 648–686 M.) olarak tanımlar; Basra'da doğan, cesur ve hatip bir fatih vali. Muâviye onu 53 yılında Horasan'a vali atadı; develerle nehri geçip Buhara dağlarına ulaştı, Râmîsen'i ve Bîkend'in yarısını fethetti; yanındakilerden birinin, kendisinden daha yiğit birini görmediğini söylediğini nakleder. İki yıl Horasan'da kaldıktan sonra Muâviye, onu 55 yılında Basra emiri olarak oraya nakletti; burada Harîciler ile savaştı ve onlara karşı sert davrandı. {cite:al-aalam vol. 4 p. 192}
+
+## Yezid döneminde
+Zirikli, Yezid'in 60 yılında onu görevinde bıraktığını, Yezid'in ona Hüseyin b. Ali'nin Irak'a doğru yola çıktığını yazdığını, bu yüzden gözcü ve karakolları yerleştirip uyanık olmasını, yalnızca kendisine saldıranlarla savaşmasını söylediğini aktarır. Ayrıca [[person/husayn-ibn-ali|Hüseyin]]'in öldürülmesinin onun zamanında ve eliyle gerçekleştiğini söyler. {cite:al-aalam vol. 4 p. 192} Bkz. [[event/battle-of-karbala]].
+
+## Sonu
+Zirikli, Yezid'in 65 yılında ölmesinden sonra Basra halkının Ubeydullah'a biat ettiğini, ardından ona karşı ayaklandığını; onun gizlenerek dolaşıp Şam'a kaçtığını anlatır. Sonra Irak'a dönmek için yola çıktı; Hüseyin'in intikamını almak isteyen bir ordu ile [[person/ibrahim-ibn-al-ashtar|İbrâhîm b. el-Eşter]] ona yetişti. İkisi, [[place/mosul|Musul]] topraklarındaki «Hâzır»da çarpıştı; Ubeydullah'ın adamları dağıldı ve İbn el-Eşter onu öldürdü. Düşmanları, annesine nispetle onu «İbn Merciyâne» diye anıyordu. {cite:al-aalam vol. 4 p. 193} Bkz. [[event/battle-of-khazir]] ve [[person/marjana]].

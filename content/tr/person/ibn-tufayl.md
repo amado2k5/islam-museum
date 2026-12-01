@@ -2,13 +2,14 @@
 id: person/ibn-tufayl
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-tufayl.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-2-mt, source: "content/ar/person/ibn-tufayl.md"}
 ---
-## Özet
-Endülüslü filozof, Ebu Bekir Muhammed ibn Abdülmelik ibn el-Tufeyl. 581 Hicri'de, yani 1185 yılında öldü. {cite:al-aalam p.937}
+## Genel Bakış
+Ebu Bekr Muhammed ibn Abdülmelik ibn Tufeyl, Endülüslü bir filozof. 581 H. yılında öldü; bu, 1185 M. yılına denk gelir {cite:al-aalam p.937}.
 
-## Kitaplar
-El-Zerkali kitapları arasında "Hayy ibn Yaqzan" adlı basılı risale ve "Doğu Bilgeliğinin Sırları" adlı basılı eserlerden bahseder. {cite:al-aalam p.937} Bkz. [[work/hayy-ibn-yaqzan|Hayy ibn Yaqzan]].
+## Eserleri
+Ez-Ziriklî, eserleri arasında basılmış olan "Hayy ibn Yakzân" risalesini ve basılmış olan "Esrârü'l-Hikmeti'l-Meşrikiyye" (Doğu Hikmetinin Sırları) adlı eseri sayar {cite:al-aalam p.937}. Bkz. [[work/hayy-ibn-yaqzan|Hayy ibn Yaqzan]].
 
-Burada bahsedilmeyen şey: doğumu ve yaşlıları. Ek bir kaynak gerekir.
+## Ez-Ziriklî'nin el-A'lâm'ında
+Ez-Ziriklî onun adını Muhammed ibn Abdülmelik ibn Muhammed ibn Tufeyl el-Kaysî el-Endülüsî, Ebu Bekr, filozof olarak verir; hayatını 494-581 H. (1100-1185 M.) arasına tarihlendirir {cite:al-aalam vol. 6 p. 249}. Vâdiyâş'ta doğduğunu, Gırnata'da tıp okuyup oranın valisine hizmet ettiğini söyler {cite:al-aalam vol. 6 p. 249}. Ardından 558 H.'de Muvahhid sultanı Ebu Ya'kub Yusuf'un hekimi oldu ve Merakeş'te ölene kadar bu görevde kaldı; sultan cenazesine katıldı {cite:al-aalam vol. 6 p. 249}. Felsefi kıssa "Hayy ibn Yakzân"ın yazarıdır {cite:al-aalam vol. 6 p. 249}. Ez-Ziriklî, el-Merrâkuşî'den naklen, Müminlerin Emiri Ebu Ya'kub'un ona çok düşkün ve sevgi besleyen biri olduğunu aktarır {cite:al-aalam vol. 6 p. 249}. Ayrıca tıpta, 7700'den fazla beyitlik recez biçiminde bir manzume yazmıştır; Ez-Ziriklî bunu Fas'taki el-Karaviyyîn kütüphanesinde görmüştür {cite:al-aalam vol. 6 p. 249}. Onunla İbn Rüşd arasında karşılıklı sohbetler ve tartışmalar olmuş, İbn Rüşd bunları bir kitapta toplamıştır {cite:al-aalam vol. 6 p. 249}.
