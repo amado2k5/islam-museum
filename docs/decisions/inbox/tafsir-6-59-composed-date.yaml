@@ -1,0 +1,6 @@
+question: "The edition prints only a Hijri date for the treatise's completion, Sunday 18 Ramadan 1351 AH, with no Gregorian date. Should the work record's composed date be the Hijri year 1351 at year precision with the printed day in the note and no Gregorian year, or should a Gregorian year be computed?"
+class: "date-conflict"
+lane: "microsd-books"
+options: ["hijri 1351, year precision, printed day in the note, no Gregorian year computed", "hijri 1351-09-18 at day precision, no Gregorian", "compute the Gregorian year and mark it derived"]
+evidence: ["p. 103 (edited text) and p. 16 (image of the manuscript's last page): finished on Sunday 18 Ramadan 1351 AH, written out in words", "p. 1 title page: presented to al-Azhar in 1351 AH", "p. 11 n. 1: the editors give 1351 AH", "lane discipline: no computed years; precedents work/najat-al-ruh (dec. safe-default, year precision) and work/hayat-al-islam (hijri only)"]
+proposed_action: "hijri 1351 at year precision; day in the note; no Gregorian year"

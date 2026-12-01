@@ -1,0 +1,42 @@
+id: dec-20261201-426
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: f099a9e73c6c
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "content"
+mode: "conservative"
+question: "The treatise's author, in his own voice, describes some people of his time in Egypt who claim knowledge of the unseen in disparaging terms, and calls the philosophers' denial of God's knowledge of particulars false. Should the work page report these as the author's attributed views in neutral wording and leave out his disparaging characterisation of the contemporaries and their followers?"
+options:
+  - "report both points as the author's attributed views in neutral wording; leave the disparaging characterisation of the contemporaries and their followers out"
+  - "report the characterisations as written, attributed to the author"
+  - "leave both passages out"
+evidence:
+  - "pp. 54-55 (author's voice, gist): in this age, groups in Egypt claim unseen knowledge while committing grave sins; he contrasts them with al-An'am-adjacent verses Yunus 62-64 as the measure of true sainthood, and speaks harshly of them and their followers"
+  - "pp. 74-75 and 79 (author's voice): the verse shows God knows particulars, against the philosophers who deny it, whose view he calls false"
+  - "pp. 47-49: al-Zamakhshari's view denying the saints' unveiling, and the answers to it, both attributed"
+  - "precedents: tafsir-22-52-polemic-framing (dec-20261201-422) and microsd-sifat-al-kalam-1 (group labels left out, arguments reported)"
+status: decided
+step: rule
+decision: "modern figures are admitted by the lane's reach threshold — a published present-day reach figure from a citable source; below threshold the name stays a queue lead, not a record"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-reach-threshold): Method page: 'reach thresholds for modern figures'."
+rule: "Method page: 'reach thresholds for modern figures'"
+rule_id: "rule-reach-threshold"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-reach-threshold
+chain:
+  depth: 0
+  root_id: "rule:rule-reach-threshold"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "ef1ae2331bd32b63"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-reach-threshold"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
