@@ -1,0 +1,32 @@
+id: dec-20261201-431
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 986235a3f200
+lane: "microsd-books"
+class: "faith"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Should the new person record for Muhammad Mahmud Abd al-Majid al-A'raj, a lecturer in tafsir at al-Azhar's Faculty of Islamic and Arabic Studies for Women in Kafr al-Shaykh who wrote al-Kawakib, leave faith and school unset, because the only source in hand is his own 2024 conference paper, which gives his post but no creed, legal school or dates?"
+options:
+  - "leave faith and school unset (one source, no explicit statement); no birth or death dates"
+  - "set faith from his post at an al-Azhar faculty"
+evidence:
+  - "p. 1 title page and p. 12 signature: 'دكتور/ محمد محمود عبد المجيد الأعرج، مدرس التفسير وعلوم القرآن بكلية الدراسات الإسلامية والعربية للبنات بكفر الشيخ'"
+  - "p. 2 cataloguing card: 'الأعرج، محمد محمود عبد المجيد'; no dates"
+  - "no second source found; no existing person record (data/person has no entry for this name)"
+  - "rule-faith-two-source: faith only with two sources or an explicit statement"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.747,"top_precedent_id":"dec-20261108-157","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

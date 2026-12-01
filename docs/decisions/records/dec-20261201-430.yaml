@@ -1,0 +1,44 @@
+id: dec-20261201-430
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 2d7cfae6f7e0
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "In the museum's page on al-A'raj's conference paper al-Kawakib, which argues that the Qur'an's use of the word for planets agrees with modern astronomy and that the sounds of the letters of the word tell a planet's life story, should every such claim be reported only as the author's own reading with no verdict, the general debate on scientific readings left to the existing contested concept page it links to, his own caveat that he does not assert these readings as the verses' meaning reported, his dismissive words about people who disagree left out, and the out-of-date figures he copies from older references not restated as fact?"
+options:
+  - "report every claim as the author's, no verdict, link the contested concept page, report his caveat, leave out the dismissive words, do not restate dated figures; log the omissions"
+  - "leave the claims out and describe only the book's structure"
+evidence:
+  - "p. 8: the author says that when he treats scientific i'jaz in a verse he does not assert that reading as the verse's meaning, since theories change; it is enough that the text can bear it"
+  - "pp. 64-66 and 102: the letters of the word are said to tell the planet's life story ('i'jaz of naming')"
+  - "pp. 75, 89-90, 97-98, 100: the verses of al-An'am, Yusuf, al-Nur and al-Saffat said to agree with modern astronomy centuries before it"
+  - "p. 90: those who still dispute heliocentrism called rigid-minded; p. 78: 'none disputes it but deniers'; p. 71: the Meccan idol-worship called absurd"
+  - "p. 26: moon counts for the planets (Jupiter 12, Saturn 9, Uranus 4, Neptune 4) copied from a 2009 dictionary"
+  - "existing record concept/al-ijaz-al-ilmi (sensitivity: contested) holds the debate with attributed perspectives"
+  - "p. 107: the author lists Musa'id al-Tayyar's evaluative book on scientific i'jaz in his bibliography, citing it only for a reading of al-Takwir 15-16 (p. 87)"
+status: decided
+step: rule
+decision: "contested topics use the perspectives block: Sunni position(s) first, then the academic view, then any other view — each cited and labelled, no verdict in the museum's voice"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-perspectives): AGENTS.md (voice and scope)."
+rule: "AGENTS.md (voice and scope)"
+rule_id: "rule-perspectives"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-perspectives
+chain:
+  depth: 0
+  root_id: "rule:rule-perspectives"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "2f90b5bd484a2e15"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-perspectives"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

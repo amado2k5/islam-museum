@@ -1651,9 +1651,9 @@ books:
     physical: {pages: 120}
     ocr: {state: complete, failed_pages: 120, unzipped_location: ocr/al-azhar-magmaa/الكواكب بين الاصطلاح العلمي والاستعمال القرآني وما فيه من إعجاز.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-120]}
+    ingestion: {state: ingested, graph_ids: [work/al-kawakib-bayn-al-istilah-al-ilmi-araj, source/al-kawakib-azhar-2024, person/muhammad-mahmud-abd-al-majid-al-araj]}
+    completion: ingested
     unverified:
     - author
     - edition
