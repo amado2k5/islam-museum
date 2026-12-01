@@ -21,15 +21,15 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
-born: { edtf: "1688", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica (Nader Shah Afshar) Confirmed on 13 November 2026 against Wikidata Q192868 (P569, a statement with a reference), item revision 2558178699.", sources: [source/wikidata] }
-died: { edtf: "1747", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica (Nader Shah Afshar) Confirmed on 13 November 2026 against Wikidata Q192868 (P570, a statement with a reference), item revision 2558178699.", sources: [source/wikidata] }
+born: { edtf: "1688", hijri: "1100-01", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica (Nader Shah Afshar) Confirmed on 13 November 2026 against Wikidata Q192868 (P569, a statement with a reference), item revision 2558178699. The TDV İslâm Ansiklopedisi article 'NÂDİR ŞAH' by Azmi Özcan (https://islamansiklopedisi.org.tr/nadir-sah--iran, read 1 December 2026) gives Muharram 1100 (November 1688), at the village of Dastgird in Khorasan.", sources: [source/tdv-nadir-sah-iran, source/wikidata] }
+died: { edtf: "1747-06-20", hijri: "1160-06-11", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica (Nader Shah Afshar) Confirmed on 13 November 2026 against Wikidata Q192868 (P570, a statement with a reference), item revision 2558178699. Day from the TDV İslâm Ansiklopedisi article 'NÂDİR ŞAH' by Azmi Özcan (https://islamansiklopedisi.org.tr/nadir-sah--iran, read 1 December 2026): 11 Jumada II 1160 (20 June 1747), killed in his tent at Fathabad by a group of his commanders; his tomb is at Mashhad. The year agrees with the earlier date. The Hijri date is the one the article prints, and the tabular conversion gives the same Gregorian day.", sources: [source/tdv-nadir-sah-iran, source/wikidata] }
 relations:
-  - { type: born_in, target: place/dastgerd, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5226890)" }
+  - { type: born_in, target: place/dastgerd, sources: [source/wikidata, source/tdv-nadir-sah-iran], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5226890)" }
   - { type: died_in, target: place/quchan, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q765793)" }
   - { type: buried_in, target: place/nader-shah-mausoleum, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q5957084)" }
   - { type: lived_in, target: place/afsharid-iran, sources: [source/wikidata], confidence: low, note: "Wikidata P937 work location (Wikidata Q63149558)" }
   - { type: lived_in, target: place/persian-empire, sources: [source/wikidata], confidence: low, note: "Wikidata P937 work location (Wikidata Q83311)" }
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata]
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-nadir-sah-iran]
 external_ids:
   wikidata: Q192868
   viaf: "16017634"
