@@ -11038,6 +11038,47 @@
      "sha256": "d1cd400ebc69f45826a962b648af6cba1c54e081ce7412c0bbd65553c61e4f81"
     }
    ]
+  },
+  {
+   "id": "atlas/globe",
+   "game": "atlas",
+   "title": "The lit globe's land: Natural Earth II shaded-relief colours desaturated under the game's own sea, the 1:50m rivers and lakes on transparency \u2014 4096x2048 and 2048x1024 webp",
+   "madeBy": "Natural Earth (public domain): NE2_50M_LC_SR_W shaded relief and water, ne_50m_land, ne_50m_rivers_lake_centerlines and ne_50m_lakes; desaturated, recomposited and converted by art/make_atlas_globe.py. Downloads, licences and checksums: art/sources.json",
+   "licence": "the source data: public domain (Natural Earth); the conversions: the museum's media of its own",
+   "surfaces": [],
+   "sources": [
+    {
+     "path": "art/make_atlas_globe.py",
+     "sha256": "582d52755a9ca41595258ab072397121d7908bdcf6b40a0069269d7d80c83a15"
+    }
+   ],
+   "objects": [],
+   "placed": {},
+   "materials": [],
+   "triangles": 0,
+   "bytes": 1105810,
+   "files": [
+    {
+     "path": "atlas/globe/colour-4096x2048.webp",
+     "bytes": 704314,
+     "sha256": "81ed44baa8e94845f3c44a5f787f617e9dd405d5bc37123547c255599446c110"
+    },
+    {
+     "path": "atlas/globe/rivers-4096x2048.webp",
+     "bytes": 124746,
+     "sha256": "f3d45bea926bbbca61a3b84b9f988740ea1dd064fb1ec19bfeaeb3625e4919af"
+    },
+    {
+     "path": "atlas/globe/colour-2048x1024.webp",
+     "bytes": 223016,
+     "sha256": "52f748f1f971d30a5ec323de22cf26f77f16cfd8c77564695403c72e700cd123"
+    },
+    {
+     "path": "atlas/globe/rivers-2048x1024.webp",
+     "bytes": 53734,
+     "sha256": "e99778039a831f5af14131a226d38e919445c396458e8917690d67a730c53bbf"
+    }
+   ]
   }
  ]
 }
