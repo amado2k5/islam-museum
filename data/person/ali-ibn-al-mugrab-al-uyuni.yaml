@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/al-aalam]
+born: { edtf: "1176", calendar: gregorian, precision: year, note: "From Wikidata Q4725311 (P569, a statement with a reference: P248=Q101207543, P248=Q60909659), item revision 2575800180, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q4725311
 provenance:

@@ -452,3 +452,32 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-2 | al-fazari born 0746 julian year <- Wikidata Q584679 P569 rev 2567767039 refs P248=Q36578
 2026-11-30 | web-wikidata-dates-2 | al-hadi-yahya-al-rassi born 0859 gregorian year <- Wikidata Q2745413 P569 rev 2548793938 refs P248=Q3294867
 2026-11-30 | web-wikidata-dates-2 | al-hasan-al-basri born 0642 gregorian year <- Wikidata Q293500 P569 rev 2567332291 refs P248=Q1165538, P248=Q1340194, P248=Q36578, P248=Q237227, P248=Q1139550
+2026-11-30 | web-wikidata-dates-3 | al-hasan-ibn-husayn-al-tuluni born 1432 (0836 AH, refine-date qualifier) gregorian year <- Wikidata Q113723321 P569 rev 2556643794 refs P248=Q113504685, P854=https://islamansiklopedisi.org.tr/hasan-et-tuluni, P248=Q36578, P248=Q108895273
+2026-11-30 | web-wikidata-dates-3 | al-hawshabi died 1922 (1340 AH, refine-date qualifier) gregorian year <- Wikidata Q125098819 P570 rev 2556028359 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-husayn-ibn-ali-al-maghribi born 0980 (0370 AH, refine-date qualifier) julian year <- Wikidata Q11903945 P569 rev 2521443044 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-jarmuzi died 1667-06-20 (1077-12-27 AH, derived) gregorian day <- Wikidata Q12185495 P570 rev 2544515607 refs P854=https://islamansiklopedisi.org.tr/
+2026-11-30 | web-wikidata-dates-3 | al-jarmuzi born 1595 gregorian year <- Wikidata Q12185495 P569 rev 2544515607 refs P854=https://islamansiklopedisi.org.tr/
+2026-11-30 | web-wikidata-dates-3 | al-juwayni-1246 died 1322 (0722 AH, refine-date qualifier) julian year <- Wikidata Q124821453 P570 rev 2556024934 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-juwayni-1246 born 1246 (0644 AH, refine-date qualifier) julian year <- Wikidata Q124821453 P569 rev 2556024934 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-manla-al-kurdi died 1667 (1077 AH, refine-date qualifier) gregorian year <- Wikidata Q130300560 P570 rev 2556650592 refs P854=https://shamela.ws/book/13846/1395#p1
+2026-11-30 | web-wikidata-dates-3 | al-mudliji died 1356 (0757 AH, refine-date qualifier) gregorian year <- Wikidata Q12178760 P570 rev 2574009087 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-mudliji born 1292 (0691 AH, refine-date qualifier) gregorian year <- Wikidata Q12178760 P569 rev 2574009087 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-mutamid-ibn-abbad born 1040 julian year <- Wikidata Q299578 P569 rev 2559566731 refs P248=Q19938912, P248=Q24326922
+2026-11-30 | web-wikidata-dates-3 | al-nayrizi born 0865~ julian year <- Wikidata Q2988556 P569 rev 2572648471 refs P248=Q547473, P248=Q3462918
+2026-11-30 | web-wikidata-dates-3 | al-qaffal-al-marwazi born 0939 gregorian year <- Wikidata Q25453545 P569 rev 2533239907 refs P248=Q54919
+2026-11-30 | web-wikidata-dates-3 | al-salt-ibn-malik died 0889 gregorian year <- Wikidata Q22930879 P570 rev 2568457481 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-3 | al-sari-al-raffa died 0976 (0366 AH, refine-date qualifier) gregorian year <- Wikidata Q12188361 P570 rev 2560159436 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-shammari died 1775 (1189 AH, refine-date qualifier) gregorian year <- Wikidata Q124832024 P570 rev 2556025009 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-silafi born 1085 gregorian year <- Wikidata Q12178070 P569 rev 2567825784 refs P248=Q19938912, P248=Q54919
+2026-11-30 | web-wikidata-dates-3 | al-suhayli born 1114 gregorian year <- Wikidata Q4703267 P569 rev 2574334652 refs P248=Q101207543
+2026-11-30 | web-wikidata-dates-3 | al-unqari died 1953-10-12 (1373-02-04 AH, derived) gregorian day <- Wikidata Q125098648 P570 rev 2556027673 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-unqari born 1873 (1290 AH, refine-date qualifier) gregorian year <- Wikidata Q125098648 P569 rev 2556027673 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | al-walwalji died 1145 (0540 AH, refine-date qualifier) gregorian year <- Wikidata Q31303103 P570 rev 2535515918 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | ala-al-din-al-samarqandi born 1095 gregorian year <- Wikidata Q31303123 P569 rev 2574279640 refs P248=Q3294867, P248=Q36578, P248=Q47757534
+2026-11-30 | web-wikidata-dates-3 | ala-al-din-fanari died 1497 gregorian year <- Wikidata Q136148937 P570 rev 2462227456 refs P854=https://islamansiklopedisi.org.tr/fenari-alaeddin
+2026-11-30 | web-wikidata-dates-3 | ali-ibn-al-mugrab-al-uyuni born 1176 gregorian year <- Wikidata Q4725311 P569 rev 2575800180 refs P248=Q101207543, P248=Q60909659
+2026-11-30 | web-wikidata-dates-3 | ali-ibn-hammud-al-nasir born 0965 (0354 AH, refine-date qualifier) gregorian year <- Wikidata Q1273086 P569 rev 2532175368 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | ali-ibn-tirad-al-zaynabi born 1070 (0462 AH, refine-date qualifier) gregorian year <- Wikidata Q11905018 P569 rev 2562714629 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-3 | ali-ibn-yunus-al-munajjim born 0950~ julian year <- Wikidata Q459921 P569 rev 2568007095 refs P248=Q746368
+2026-11-30 | web-wikidata-dates-3 | ali-munshi died 1733 gregorian year <- Wikidata Q136148953 P570 rev 2462227465 refs P854=https://islamansiklopedisi.org.tr/ali-munsi
+2026-11-30 | web-wikidata-dates-3 | ali-riza-pasha born 1860 gregorian year <- Wikidata Q1388930 P569 rev 2562649731 refs P248=Q3294867

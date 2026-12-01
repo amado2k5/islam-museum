@@ -25,7 +25,7 @@ wings: [people]
 regions: [persia-central-asia, levant-iraq]
 periods: [period/abbasid-early]
 themes: [mathematics, astronomy-and-timekeeping]
-sources: [source/sezgin-gas-v-mathematik]
+sources: [source/sezgin-gas-v-mathematik, source/wikidata]
 external_ids:
   wikidata: Q2988556
 provenance:
@@ -37,6 +37,7 @@ provenance:
 status:
   review: draft
   completeness: 1
+born: { edtf: "0865~", calendar: julian, precision: year, note: "From Wikidata Q2988556 (P569, a statement with a reference: P248=Q547473, P248=Q3462918), item revision 2572648471, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 died: { edtf: "922~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Nadim (al-Fihrist) Confirmed on 13 November 2026 against Wikidata Q2988556 (P570, a statement with a reference), item revision 2563737807.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/sezgin-gas-v-mathematik], confidence: low }
