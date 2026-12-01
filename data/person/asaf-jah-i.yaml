@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata]
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-nizamulmulk-asafcah]
 external_ids:
   wikidata: Q29896
   viaf: "122299638"
@@ -45,7 +45,7 @@ occupations:
     status: historical
     note: "merge-map link from role 'emir', Job Browser linking wave 29"
     sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata]
-born: { edtf: "1671", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Nizam al-Mulk Asaf Jah I) Agrees with Wikidata Q29896 (P569, a statement without a reference), item revision 2562783742, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1748", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Nizam al-Mulk Asaf Jah I) Agrees with Wikidata Q29896 (P570, a statement without a reference), item revision 2562783742, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1671-08-20", hijri: "1082-04-14", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2 (Nizam al-Mulk Asaf Jah I) Agrees with Wikidata Q29896 (P569, a statement without a reference), item revision 2562783742, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'NİZÂMÜLMÜLK ÂSAFCÂH' by Iqtidar Husain Siddiqui (https://islamansiklopedisi.org.tr/nizamulmulk-asafcah, read 1 December 2026): 14 Rabi' al-Akhir 1082 (20 August 1671), in India, probably at Agra; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date.", sources: [source/tdv-nizamulmulk-asafcah, source/wikidata] }
+died: { edtf: "1748-06-02", hijri: "1161-06-04", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2 (Nizam al-Mulk Asaf Jah I) Agrees with Wikidata Q29896 (P570, a statement without a reference), item revision 2562783742, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'NİZÂMÜLMÜLK ÂSAFCÂH' by Iqtidar Husain Siddiqui (https://islamansiklopedisi.org.tr/nizamulmulk-asafcah, read 1 December 2026): 4 Jumada al-Akhira 1161 (2 June 1748); the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion falls one day earlier, within the usual range.", sources: [source/tdv-nizamulmulk-asafcah, source/wikidata] }
 relations:
   - { type: lived_in, target: place/india, note: "Only the record-level region (south-asia) is attested; broad-region edge flagged for review.", sources: [source/tarikh-islam-hasan-ibrahim], confidence: low }

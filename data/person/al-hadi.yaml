@@ -22,7 +22,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/tarikh-khalifa-umari-1985, source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/wikidata, source/nomisma]
+sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/tarikh-khalifa-umari-1985, source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/wikidata, source/nomisma, source/tdv-hadi-ilelhak]
 external_ids:
   wikidata: Q293490
   nomisma: "al-hadi"
@@ -35,12 +35,13 @@ provenance:
 status:
   review: published
   completeness: 1
-died: { edtf: "786", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari Confirmed on 13 November 2026 against Wikidata Q293490 (P570, a statement with a reference), item revision 2557928079.", sources: [source/wikidata] }
+died: { edtf: "0786-09-15", hijri: "0170-03-16", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-Tabari Confirmed on 13 November 2026 against Wikidata Q293490 (P570, a statement with a reference), item revision 2557928079. Day from the TDV İslâm Ansiklopedisi article 'HÂDÎ-İLELHAK' by Nahide Bozkurt (https://islamansiklopedisi.org.tr/hadi-ilelhak, read 1 December 2026): 16 Rabi' al-Awwal 170 (15 September 786), at Isabadh, where he was buried; it records reports of the 10th, 14th or 18th of the month, and that some historians hold his mother al-Khayzuran had him killed while others speak of an illness. The year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-hadi-ilelhak, source/wikidata] }
 relations:
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-mahdi, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: born_in, target: place/sirwan, note: "Wikidata Q133570299 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: lived_in, target: place/baghdad, note: "Court/dynasty seat inferred from dynastic affiliation in record; flagged for review.", sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/tarikh-khalifa-umari-1985, source/futuh-buldan-maarif-1407, source/muruj-al-dhahab], confidence: low }
+  - { type: buried_in, target: place/isabadh, sources: [source/tdv-hadi-ilelhak] }
 story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate, start: { edtf: "785", calendar: julian, precision: year }, end: { edtf: "786", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
