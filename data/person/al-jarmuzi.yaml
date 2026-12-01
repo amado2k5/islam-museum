@@ -19,7 +19,9 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/gunpowder-empires]
-sources: [source/al-aalam]
+born: { edtf: "1595", calendar: gregorian, precision: year, note: "From Wikidata Q12185495 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/), item revision 2544515607, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1667-06-20", hijri: "1077-12-27", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q12185495 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/), item revision 2544515607, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q12185495
 provenance:

@@ -16,6 +16,7 @@ roles: [scholar, writer]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe, maghreb]
+born: { edtf: "1114", calendar: gregorian, precision: year, note: "From Wikidata Q4703267 (P569, a statement with a reference: P248=Q101207543), item revision 2574334652, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1185~", hijri: "0581~", calendar: julian, precision: year, status: tradition, derived: true, note: "581هـ {cite:shadharat-dhahab p. 752}", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
