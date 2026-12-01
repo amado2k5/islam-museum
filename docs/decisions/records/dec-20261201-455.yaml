@@ -1,0 +1,41 @@
+id: dec-20261201-455
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 1a8a60b1c6c6
+lane: "assabile"
+class: "content"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Lane assabile, Wagdy Ghoneim el-souloukeyat tape 17 (the Muslim as a driver): in two places the machine transcript seems to name an unusual source for a text he quotes, but the audio wording is garbled there, so it is not certain he really said it. For the verse on calamities striking only by God's leave the transcript gives a different sura from the one it belongs to, and for the saying about sharing a spare mount and spare provisions the transcript puts the words in the mouth of an earlier prophet instead of Muhammad. Should the prose link the verse by its correct reference and describe the saying as a hadith without stating either uncertain attribution, recording both in the lane ledger as possible misattributions to be checked by listening?"
+options:
+  - "state neither uncertain attribution in the prose, link the verse correctly, record both in the ledger for a listening check"
+  - "state both attributions as the lecturer's own"
+evidence:
+  - "el-souloukeyat ep04 00:28:30 (transcript gives a different sura before the wording of 64:11)"
+  - "el-souloukeyat ep04 00:44:00 (transcript names an earlier prophet before the spare-mount hadith; the same window is garbled)"
+  - "Earlier practice in this series: a clearly heard misattribution is kept as the lecturer's own and flagged in the ledger (packet assabile-wagdy-ghoneim-souloukeyat-3, verse 41:33)"
+  - "Reversible: the attributions can be added after a human listens to the two windows"
+status: decided
+step: rule
+decision: "where there is doubt the classification is unknown/unclassified — doubt is not establishment; a name-basis or single weak attestation never settles a sensitive field; record the contested readings preserved in the note"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-doubt-unknown): founder doubt rule, 24 Oct 2026 (docs/agents/lanes/modern-figures.md §3; revert commit 'founder re-review' 1 Nov 2026: 'the doubt rule is absolute')."
+rule: "founder doubt rule, 24 Oct 2026 (docs/agents/lanes/modern-figures.md §3; revert commit 'founder re-review' 1 Nov 2026: 'the doubt rule is absolute')"
+rule_id: "rule-doubt-unknown"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-doubt-unknown
+chain:
+  depth: 0
+  root_id: "rule:rule-doubt-unknown"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "130a72c82f4c270d"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-doubt-unknown"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
