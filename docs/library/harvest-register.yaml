@@ -881,9 +881,9 @@ books:
     physical: {pages: 120}
     ocr: {state: complete, failed_pages: 120, unzipped_location: ocr/al-azhar-magmaa/14هداية الملة الحنفية إلى الآداب الزوجية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-120]}
+    ingestion: {state: ingested, graph_ids: [work/hidayat-al-milla-al-hanifiyya, source/hidayat-al-milla-al-hanifiyya-azhar-2025, person/abd-al-wahid-abu-al-dhahab]}
+    completion: ingested
     unverified:
     - author
     - edition

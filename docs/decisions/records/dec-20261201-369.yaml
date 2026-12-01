@@ -1,0 +1,45 @@
+id: dec-20261201-369
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: ceda5b4e4a14
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "The author of 'Hidayat al-Milla al-Hanifiyya ila al-Adab al-Zawjiyya' writes that a woman's proper state is to be kept hidden at home, that the right of divorce belongs to the man because of his firmness and fuller reason set against the woman's deficiency in these, that women of his time who unveil have left modesty, that people who let engaged couples mix only claim to be civilised, and that a mother who helps her daughter steal from her husband falls below a dog. How should the museum's page on the book present these lines?"
+options:
+  - "describe the book's positions and attribute them to the author as his, with no verdict; report the editors' own qualifying note; leave out the disparaging generalisations about women and the insults, and log what was left out"
+  - "quote the lines in full, attributed to the author"
+  - "leave the chapters on the wife's duties and on plural marriage out of the page"
+evidence:
+  - "p. 40: 'إن الشأن في المرأة أن تكون مخبأة ومحجوبة في المنزل'"
+  - "p. 40 n. 2 (editors): 'وليس المقصود منعها من العمل والسفر، وذلك على وفق الضوابط الشرعية'"
+  - "p. 41: 'لما فيه من الحزم والعزم وشدة ضبط النفس عند الشدائد، وكمال العقل والقوة' and 'مع نقصها فيما ذكر'"
+  - "pp. 30-31 and 73: remarks on those who 'claim to be people of civilisation' and on women who call unveiling civilisation"
+  - "p. 105: 'سقطا عن منزلة الكلب'"
+  - "p. 77 (author): the wife is 'not a commodity in the husband's hand'; p. 76: 'marriage is not built on despotism'"
+  - "AGENTS.md voice rule: describe, never prescribe; attribute judgements"
+status: decided
+step: rule
+decision: "an unrecognised wing defaults to Ideas; an entity belonging to several wings shows every wing — never force one"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-wing-default): Method page doctrine (site commit 6 Nov 2026)."
+rule: "Method page doctrine (site commit 6 Nov 2026)"
+rule_id: "rule-wing-default"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-wing-default
+chain:
+  depth: 0
+  root_id: "rule:rule-wing-default"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "dd20e485b2325a88"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-wing-default"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
