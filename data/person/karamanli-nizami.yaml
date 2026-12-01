@@ -19,11 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
-died: { edtf: "1473", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6067913 (P570, a statement with a reference), item revision 2507699217.", sources: [source/wikidata] }
+died: { edtf: "1473", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6067913 (P570, a statement with a reference), item revision 2507699217. The TDV İslâm Ansiklopedisi article 'KARAMANLI NİZÂMÎ' by A. Azmi Bilgin (https://islamansiklopedisi.org.tr/karamanli-nizami, read 1 December 2026) says that his date of death is unknown and that he is thought to have died between 874 and 878 (1469-1473), on his way to Istanbul; it notes that Sehi Bey has him die at Konya, which the other sources do not say. The value here, the last year of that range, is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 relations:
-  - { type: born_in, target: place/konya, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/konya, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-karamanli-nizami] }
   - { type: died_in, target: place/konya, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/tdv-karamanli-nizami]
 external_ids:
   wikidata: Q6067913
 provenance:
