@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [maghreb, egypt-nile]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/al-aalam, source/alam-zirikli-1927-v2, source/wikidata]
+sources: [source/al-aalam, source/alam-zirikli-1927-v2, source/wikidata, source/tdv-sazeli]
 external_ids:
   wikidata: Q2704613
   viaf: "100384308"
@@ -32,7 +32,7 @@ provenance:
 status:
   review: draft
   completeness: 3
-born: { edtf: "1196", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Tarikh al-Islam; Encyclopaedia of Islam 2nd Ed. Confirmed on 13 November 2026 against Wikidata Q2704613 (P569, a statement with a reference), item revision 2533525261.", sources: [source/wikidata] }
-died: { edtf: "1258", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Tarikh al-Islam; Encyclopaedia of Islam 2nd Ed. Confirmed on 13 November 2026 against Wikidata Q2704613 (P570, a statement with a reference), item revision 2533525261.", sources: [source/wikidata] }
+born: { edtf: "1196", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Tarikh al-Islam; Encyclopaedia of Islam 2nd Ed. Confirmed on 13 November 2026 against Wikidata Q2704613 (P569, a statement with a reference), item revision 2533525261. The TDV İslâm Ansiklopedisi article 'ŞÂZELÎ' by Ahmet Murat Özel (https://islamansiklopedisi.org.tr/sazeli, read 1 December 2026) gives 593 (1197), at Ghumara near Ceuta; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1258", hijri: "0656", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Tarikh al-Islam; Encyclopaedia of Islam 2nd Ed. Confirmed on 13 November 2026 against Wikidata Q2704613 (P570, a statement with a reference), item revision 2533525261. The TDV İslâm Ansiklopedisi article 'ŞÂZELÎ' by Ahmet Murat Özel (https://islamansiklopedisi.org.tr/sazeli, read 1 December 2026) prints 656 (1258) in its heading and says that he left Cairo for the pilgrimage in Shawwal 656 (October 1258) with some of his disciples and died towards dawn one night at Humaythira, in the Aydhab region, after naming Abu al-Abbas al-Mursi his successor.", sources: [source/tdv-sazeli, source/wikidata] }
 relations:
   - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }

@@ -19,9 +19,9 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/abbasid-early]
-born: { edtf: "0785", precision: year, status: tradition, derived: true }
-died: { edtf: "0860", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
+born: { edtf: "0785", hijri: "0169", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'RESSÎ' by Muhammed Aruçi (https://islamansiklopedisi.org.tr/ressi, read 1 December 2026) gives 169 (785), at Medina.", sources: [source/tdv-ressi] }
+died: { edtf: "0860", hijri: "0246", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'RESSÎ' by Muhammed Aruçi (https://islamansiklopedisi.org.tr/ressi, read 1 December 2026) prints 246 (860) in its heading and says he spent the rest of his life in the mountainous area called al-Rass near Dhu al-Hulayfa, where he wrote most of his works, taught Zaydis who came from Kufa and Tabaristan, and died.", sources: [source/tdv-ressi] }
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/tdv-ressi]
 external_ids:
   wikidata: Q3207222
 status:
@@ -41,3 +41,4 @@ occupations:
     sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 relations:
   - { type: lived_in, target: place/medina, note: "Al-Zirikli, al-A'lam vol. 5 p. 171: lived in the mountains of Qudus on the outskirts of Medina.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - { type: born_in, target: place/medina, sources: [source/tdv-ressi] }

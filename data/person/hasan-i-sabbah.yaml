@@ -16,8 +16,8 @@ roles: [ruler, theologian]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
-born: { edtf: "1037", hijri: "0428", calendar: julian, precision: year, note: "From Wikidata Q124745907 (P569, a statement with a reference: P248=Q113504685, P248=Q1139550, P854=http://www.iranicaonline.org/articles/hasan-sabbah, P854=https://web.archive.org/web/20240516003231/https://www.aljazeera.net/encyclopedia/2024/3/16/%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D8%B2%D8%B9%D9%8A%D9%85-%D8%B7%D8%A7%D8%A6%D9%81%D8%A9-%D8%A7%D9%84%D8%AD%D8%B4%D8%A7%D8%B4%D9%8A%D9%86), item revision 2553822131, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
-died: { edtf: "1124~", hijri: "0518~", calendar: julian, precision: year, status: tradition, derived: true, note: "518هـ {cite:shadharat-dhahab p. 538}", sources: [source/shadharat-dhahab] }
+born: { edtf: "1037", hijri: "0428", calendar: julian, precision: year, note: "From Wikidata Q124745907 (P569, a statement with a reference: P248=Q113504685, P248=Q1139550, P854=http://www.iranicaonline.org/articles/hasan-sabbah, P854=https://web.archive.org/web/20240516003231/https://www.aljazeera.net/encyclopedia/2024/3/16/%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D8%B2%D8%B9%D9%8A%D9%85-%D8%B7%D8%A7%D8%A6%D9%81%D8%A9-%D8%A7%D9%84%D8%AD%D8%B4%D8%A7%D8%B4%D9%8A%D9%86), item revision 2553822131, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier. The TDV İslâm Ansiklopedisi article 'HASAN SABBÂH' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/hasan-sabbah, read 1 December 2026) reports 438 (1046-47) or 445 (1053-54), at Qom, and adds that in his own account he wrote that he was born at Rayy; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1124-05-23", hijri: "0518-04-06", calendar: julian, precision: day, status: tradition, derived: true, note: "518هـ {cite:shadharat-dhahab p. 538}. Day from the TDV İslâm Ansiklopedisi article 'HASAN SABBÂH' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/hasan-sabbah, read 1 December 2026): 6 Rabi' al-Akhir 518 (23 May 1124), at the castle of Alamut, where he had been active without a break for thirty-five years; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-hasan-sabbah, source/shadharat-dhahab] }
 relations:
   - { type: born_in, target: place/qumm, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: building/hassan-sabbah-mausoleum, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
@@ -34,6 +34,6 @@ provenance:
   run: lib-shadharat-batch-21
 external_ids:
   wikidata: Q124745907
-sources: [source/shadharat-dhahab, source/assabile-tareq-al-suwaidan, source/wikidata]
+sources: [source/shadharat-dhahab, source/assabile-tareq-al-suwaidan, source/wikidata, source/tdv-hasan-sabbah]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }

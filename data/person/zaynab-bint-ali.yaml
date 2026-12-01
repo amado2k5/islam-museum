@@ -5,8 +5,8 @@ names:
   - { kind: full, lang: ar, value: زينب بنت علي بن أبي طالب }
   - { kind: laqab, lang: ar-Latn, value: "Zaynab al-Kubra" }
 gender: female
-born: { edtf: "0626~", calendar: julian, precision: year, status: tradition, note: "Traditionally born in Medina shortly after her brother Husayn; the exact year is not certain. يذكر الكتاب مولدها قبل خمس سنوات من وفاة جدها وأنها سميت تيمناً بخالتها زينب بنت رسول الله ⁦(نساء حول الرسول ص441)⁩.", sources: [source/ibn-sad-tabaqat-bewley, source/nisa-hawl-alrasul] }
-died: { edtf: "0682~", calendar: julian, precision: year, status: tradition, note: "Reports differ on the year and on whether she died in Damascus, Cairo or Medina; Cairo tradition gives about 682 CE.", sources: [source/ibn-sad-tabaqat-bewley, source/momen-1985] }
+born: { edtf: "0626~", calendar: julian, precision: year, status: tradition, note: "Traditionally born in Medina shortly after her brother Husayn; the exact year is not certain. يذكر الكتاب مولدها قبل خمس سنوات من وفاة جدها وأنها سميت تيمناً بخالتها زينب بنت رسول الله ⁦(نساء حول الرسول ص441)⁩. The TDV İslâm Ansiklopedisi article 'ZEYNEB bint ALİ' by Halit Özkan (https://islamansiklopedisi.org.tr/zeyneb-bint-ali, read 1 December 2026) gives, by the common view, 5 Sha'ban 5 (January 627), at Medina, and refers to other views; the value here is kept and the article's reading is recorded beside it.", sources: [source/ibn-sad-tabaqat-bewley, source/nisa-hawl-alrasul] }
+died: { edtf: "0682~", calendar: julian, precision: year, status: tradition, note: "Reports differ on the year and on whether she died in Damascus, Cairo or Medina; Cairo tradition gives about 682 CE. The TDV İslâm Ansiklopedisi article 'ZEYNEB bint ALİ' by Halit Özkan (https://islamansiklopedisi.org.tr/zeyneb-bint-ali, read 1 December 2026) gives 62 (682) with a query mark in its heading and records reports that she died on 14 Rajab 62 (29 March 682) or in 65 (684), at Cairo, Damascus or Medina; the value here is kept and the article's reading is recorded beside it.", sources: [source/ibn-sad-tabaqat-bewley, source/momen-1985] }
 roles: [companion]
 traditions: [sunni, shia-twelver]
 summary:
@@ -35,11 +35,11 @@ relations:
   - { type: member_of, target: group/banu-hashim }
   - { type: participated_in, target: event/karbala, role: survivor-taken-captive, sources: [source/momen-1985] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-sad-tabaqat-bewley]}
-  - { type: born_in, target: place/medina }
+  - { type: born_in, target: place/medina, sources: [source/tdv-zeyneb-bint-ali] }
   - { type: died_in, target: place/damascus, sources: [source/ibn-sad-tabaqat-bewley, source/momen-1985] }
 external_ids:
   wikidata: Q1111208
-sources: [source/ibn-sad-tabaqat-bewley, source/momen-1985, source/nisa-hawl-alrasul, source/oxford-dictionary-of-islam]
+sources: [source/ibn-sad-tabaqat-bewley, source/momen-1985, source/nisa-hawl-alrasul, source/oxford-dictionary-of-islam, source/tdv-zeyneb-bint-ali]
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:
   layer: own-research
