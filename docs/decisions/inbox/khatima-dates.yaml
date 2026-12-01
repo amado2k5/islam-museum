@@ -1,0 +1,7 @@
+question: "How should the author's death date and the treatise's composition year be recorded, when the edition gives the death as 11 Dhu al-Qa'da 1204 AH and the composition year as 1189 AH, both in the Hijri calendar only, and al-Zirikli prints the death as 1204 AH with 1790 CE beside it?"
+class: "date"
+lane: "microsd-books"
+options: ["record the death with the Hijri day from the edition and the Gregorian year exactly as al-Zirikli prints it, and give the composition year in Hijri in the prose only, converting nothing", "convert the Hijri dates to Gregorian", "leave the dates out"]
+evidence: ["edition p. 31 (image): 'توفي في الحادي عشر من شهر ذي القعدة سنة (1204هـ)، ودفن بقرافة المجاورين بالقاهرة'", "edition p. 1: 'المتوفى سنة 1204هـ'", "edition p. 33 (image) and p. 65: written in 1189 AH, the author's own statement", "edition p. 17: born in the 12th century AH; no biographer gives the date", "al-Zirikli vol. 3 p. 131: '(000 - 1204 ه = 000 - 1790 م)'"]
+proposed_action: "record the death with the edition's Hijri day and al-Zirikli's printed Gregorian year, give the composition year 1189 AH in prose only, and convert nothing"
+notes: "Engine answered rule-dates. Applied: died carries the edition's Hijri day 1204-11-11 and al-Zirikli's printed Gregorian year 1790 (vol. 3 p. 131), nothing converted; no birth field; composition year 1189 AH in prose only."
