@@ -1,0 +1,41 @@
+id: dec-20261201-357
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 7c970e313fe6
+lane: "web-sources"
+class: "dates"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "Lane web-sources (1 Dec 2026): 194 person records have no born (or no died) field, and their own Wikidata item (the QID already in the record's external ids) gives that date only at century precision (Wikidata precision 7), with a reference that is not a Wikimedia import. Wikidata stores such a value as a single year (for example 1500) and the year can be read as either the century ending in that year or the one beginning with it. May the lane add these as century-precision dates (EDTF with unspecified digits, precision century, source/wikidata, the QID, property and revision in the note), or should they stay gaps until a TDV or book source gives the century?"
+options:
+  - "leave them as gaps until a TDV or book source gives the century"
+  - "add them as century-precision dates from Wikidata"
+evidence:
+  - "Wikidata time values at precision 7 are stored as a year such as +1500-00-00; the help page for the time datatype notes that users enter century values inconsistently (1500 or 1501 for the same century)"
+  - "docs/delegation/wikipedia-broad-rule-proposal.md (Wikidata facts from a recorded revision, cited and ledgered)"
+  - "AGENTS.md Sources: never invent a date"
+  - "data/person/ibrahim-ibn-abdallah-physician.yaml carries born 15XX / died 16XX from Wikidata century values (one earlier case)"
+status: decided
+step: rule
+decision: "never guess an external id: if the QID or identifier cannot be confirmed from a live source, omit the field and state the gap in provenance — the wave-1 fail-closed precedent"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-external-id-failclosed): wave-2 commit: 'the gap is stated in the provenance rather than guessed'."
+rule: "wave-2 commit: 'the gap is stated in the provenance rather than guessed'"
+rule_id: "rule-external-id-failclosed"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-external-id-failclosed
+chain:
+  depth: 0
+  root_id: "rule:rule-external-id-failclosed"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "eaa12b9883294568"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-external-id-failclosed"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -12,6 +12,7 @@ summary:
 gender: male
 wings: [people]
 periods: [period/abbasid-fragmentation]
+born: { edtf: "0875", calendar: julian, precision: year, note: "From Wikidata Q26849011 (P569, a statement with a reference: P248=Q113869358), item revision 2535304335, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "929", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam Confirmed on 13 November 2026 against Wikidata Q26849011 (P570, a statement with a reference), item revision 2535304335.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
@@ -23,7 +24,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch40
 external_ids: { wikidata: "Q26849011" }
-sources: [source/wafayat-ayan]
+sources: [source/wafayat-ayan, source/wikidata]
 status:
   review: published
   completeness: 3

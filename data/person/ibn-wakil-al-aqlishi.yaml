@@ -25,6 +25,7 @@ occupations:
     status: historical
     note: "merge-map link from role 'linguist', Job Browser linking wave 48"
     sources: [source/al-aalam, source/wikidata]
+died: { edtf: "1154-11-11", hijri: "0549-09-03", calendar: julian, precision: day, derived: true, note: "From Wikidata Q55997606 (P570, a statement with a reference: P248=Q60909659), item revision 2533163242, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: died_in, target: place/qus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 sources: [source/al-aalam, source/wikidata]
