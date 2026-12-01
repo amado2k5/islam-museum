@@ -6,7 +6,7 @@ names:
 gender: male
 roles: [muhaddith, scholar]
 traditions: [sunni]
-born: { edtf: "0666", hijri: "0046", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "0666", hijri: "0046", calendar: julian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'AMR b. DÎNÂR' by Mustafa Uzunpostalcı (https://islamansiklopedisi.org.tr/amr-b-dinar, read 1 December 2026) gives 45 (665) or 46 (666); the value here matches the second reading.", sources: [source/tdv-amr-b-dinar, source/mawsuat-a3lam-ulama-adaba] }
 died: { edtf: "0743", hijri: "0126", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "من أعلام التابعين، وشيخ الحرم المكي في عصره، ومن رواة الحديث الكبار. ويذكر الكتاب أن عمرو بن دينار قال إنه ما رأى مثل طاوس، في سياق ذكر علماء البصرة ومكة في عهد عمر بن عبد العزيز. {cite:salabi-umayyad-state-2020 p.282}"
@@ -24,7 +24,7 @@ story_roles:
   - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids:
   wikidata: Q28714851
-sources: [source/mawsuat-a3lam-ulama-adaba, source/salabi-umayyad-state-2020]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/salabi-umayyad-state-2020, source/tdv-amr-b-dinar]
 status:
   review: published
   completeness: 3
@@ -42,4 +42,4 @@ occupations:
     note: "The DİA entry lists Amr ibn Dinar among the Successors who served hadith learning in Mecca, with Mujahid and Ata ibn Abi Rabah. The entry gives no date."
     sources: [source/tdv-hadis]
 relations:
-  - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(المكي)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba, source/salabi-umayyad-state-2020], confidence: low }
+  - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(المكي)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba, source/salabi-umayyad-state-2020, source/tdv-amr-b-dinar], confidence: low }

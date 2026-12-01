@@ -1,8 +1,8 @@
 id: person/barkiyaruq
 class: person
 label: { ar: "بركيا روق", en: "Barkiyaruq", es: "Barkiyaruq", fr: "Barkiyaruq", ur: "برقیاروق" }
-born: { edtf: "1081~", hijri: "0474", calendar: julian, precision: year, status: tradition, derived: true, note: "قام في السلطنة اثنتي عشرة سنة قبل وفاته سنة 498 {cite:wafayat-ayan}." }
-died: { edtf: "1105~", hijri: "0498", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في الثاني عشر من شعبان سنة 498 ببروجرد {cite:wafayat-ayan}؛ وفي الشذرات ثاني عشر ربيع الآخر وقيل ربيع الأول ببروجرد {cite:shadharat-dhahab p. 408}." }
+born: { edtf: "1081-06", hijri: "0474-01", calendar: julian, precision: month, status: tradition, derived: true, note: "قام في السلطنة اثنتي عشرة سنة قبل وفاته سنة 498 {cite:wafayat-ayan}. Month from the TDV İslâm Ansiklopedisi article 'BERKYARUK' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/berkyaruk, read 1 December 2026): Muharram 474 (June 1081), at Isfahan, son of Sultan Malikshah and Zubayda Khatun; the year agrees with the earlier date. The Hijri month is the one the article prints; the tabular conversion puts the start of Muharram 474 on 11 June 1081 (Julian).", sources: [source/tdv-berkyaruk] }
+died: { edtf: "1105~", hijri: "0498", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في الثاني عشر من شعبان سنة 498 ببروجرد {cite:wafayat-ayan}؛ وفي الشذرات ثاني عشر ربيع الآخر وقيل ربيع الأول ببروجرد {cite:shadharat-dhahab p. 408}. The TDV İslâm Ansiklopedisi article 'BERKYARUK' by Abdülkerim Özaydın (https://islamansiklopedisi.org.tr/berkyaruk, read 1 December 2026) gives 2 Rabi' al-Akhir 498 (22 December 1104), near Burujird, on his way back to Isfahan after sending his son to Baghdad, with burial at Isfahan in the tomb where his forebears lay; the value here, which follows a later month of 498, is kept and the article's reading is recorded beside it." }
 summary:
   ar: "أبو المظفر بركيا روق الملقب ركن الدين بن السلطان ملكشاه بن ألب أرسلان بن داود بن ميكائيل بن سلجوق، من ملوك السلاجقة؛ كان مسعوداً عالي الهمة، تولى السلطنة بعد أبيه نحو اثنتي عشرة سنة، وتوفي في الثاني عشر من شعبان سنة ثمان وتسعين وأربعمائة ببروجرد {cite:wafayat-ayan}."
   en: "Rukn al-Din Abu al-Muzaffar Barkiyaruq b. Malikshah — Seljuk sultan for some twelve years; died 12 Sha'ban 498 at Borujerd {cite:wafayat-ayan}."
@@ -15,7 +15,8 @@ gender: male
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 relations:
-  - { type: born_in, target: place/isfahan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/isfahan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-berkyaruk] }
+  - { type: buried_in, target: place/isfahan, sources: [source/tdv-berkyaruk] }
 provenance:
   layer: own-research
   source: "وفيات الأعيان لابن خلكان — المسح المحلي المقروء بآبل فيجن ⁦(الجزء الأول)⁩"
@@ -25,7 +26,7 @@ provenance:
 external_ids:
   wikidata: Q387011
   viaf: "46461028"
-sources: [source/wafayat-ayan, source/shadharat-dhahab, source/wikidata]
+sources: [source/wafayat-ayan, source/shadharat-dhahab, source/wikidata, source/tdv-berkyaruk]
 status:
   review: published
   completeness: 3

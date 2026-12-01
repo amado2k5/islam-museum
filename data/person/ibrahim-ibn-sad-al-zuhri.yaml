@@ -19,12 +19,12 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/abbasid-early]
-born: { edtf: "0726", precision: year, status: tradition, derived: true, note: "Born 108 AH (Abdallah ibn Ahmad ibn Hanbal, from a son of the man): al-Mizzi, Tahdhib al-Kamal, Bashshar Awwad Ma'ruf ed., vol. 2 p. 92, entry 174; 108 AH begins in 726. Read 14 November 2026; the earlier 727 came from al-A'lam and Wikidata.", sources: [source/tahdhib-al-kamal-mizzi] }
-died: { edtf: "0799", precision: year, status: tradition, derived: true, note: "Died 183 AH (Ali ibn al-Madini, Khalifa ibn Khayyat, Ibn Sa'd and Ibn Abi Khaythama), 182 or 183 AH (Muhammad ibn al-Muthanna) or 184 AH (Ibn Ufayr): al-Mizzi, Tahdhib al-Kamal, vol. 2 p. 92, entry 174. 183 AH begins in February 799. Read 14 November 2026; the earlier 800 came from al-A'lam and Wikidata.", sources: [source/tahdhib-al-kamal-mizzi] }
+born: { edtf: "0726", hijri: "0108", precision: year, status: tradition, derived: true, note: "Born 108 AH (Abdallah ibn Ahmad ibn Hanbal, from a son of the man): al-Mizzi, Tahdhib al-Kamal, Bashshar Awwad Ma'ruf ed., vol. 2 p. 92, entry 174; 108 AH begins in 726. Read 14 November 2026; the earlier 727 came from al-A'lam and Wikidata. The TDV İslâm Ansiklopedisi article 'İBRÂHİM b. SA‘D' by Ali Toksarı (https://islamansiklopedisi.org.tr/ibrahim-b-sad, read 1 December 2026) gives 108 (726), at Medina.", sources: [source/tdv-ibrahim-b-sad, source/tahdhib-al-kamal-mizzi] }
+died: { edtf: "0799", hijri: "0183", precision: year, status: tradition, derived: true, note: "Died 183 AH (Ali ibn al-Madini, Khalifa ibn Khayyat, Ibn Sa'd and Ibn Abi Khaythama), 182 or 183 AH (Muhammad ibn al-Muthanna) or 184 AH (Ibn Ufayr): al-Mizzi, Tahdhib al-Kamal, vol. 2 p. 92, entry 174. 183 AH begins in February 799. Read 14 November 2026; the earlier 800 came from al-A'lam and Wikidata. The TDV İslâm Ansiklopedisi article 'İBRÂHİM b. SA‘D' by Ali Toksarı (https://islamansiklopedisi.org.tr/ibrahim-b-sad, read 1 December 2026) gives 183 (799), at Baghdad, and records that 182 (798), 184 and 185 are also reported.", sources: [source/tdv-ibrahim-b-sad, source/tahdhib-al-kamal-mizzi] }
 relations:
-  - { type: born_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/tahdhib-al-kamal-mizzi]
+  - { type: born_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibrahim-b-sad] }
+  - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibrahim-b-sad] }
+sources: [source/al-aalam, source/tahdhib-al-kamal-mizzi, source/tdv-ibrahim-b-sad]
 external_ids:
   wikidata: Q12181692
 provenance:
