@@ -21,20 +21,24 @@ born:
   calendar: gregorian
   precision: year
   status: historical
-  sources: [source/wikipedia-habib-al-rahman-al-azami]
+  sources: [source/tdv-azami-habiburrahman, source/wikipedia-habib-al-rahman-al-azami]
 died:
-  edtf: "1992"
+  edtf: "1992-03-15"
+  hijri: "1412-09-11"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-habib-al-rahman-al-azami]
-relations: []
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'A‘ZAMÎ, Habîbürrahman' by Mehmet Özşenel (https://islamansiklopedisi.org.tr/azami-habiburrahman, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-azami-habiburrahman, source/wikipedia-habib-al-rahman-al-azami]
+relations:
+  - { type: born_in, target: place/mau, sources: [source/tdv-azami-habiburrahman] }
 faith:
   - value: unknown
     basis: unknown
     note: "Indian Sunni hadith scholar associated with Deobandi scholarly circles. This attestation is preserved here, but under the two-independent-sources rule for modern figures a single source does not settle a school or order, so the value is recorded as unknown."
     sources: [source/wikipedia-habib-al-rahman-al-azami]
-sources: [source/wikipedia-habib-al-rahman-al-azami]
+sources: [source/wikipedia-habib-al-rahman-al-azami, source/tdv-azami-habiburrahman]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
