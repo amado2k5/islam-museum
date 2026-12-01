@@ -1,0 +1,43 @@
+id: dec-20261201-393
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 5d02cdcf45ff
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "The 1937 treatise has a chapter on differences between girls and boys in speech, play and school performance, and later the author says girls' practical schooling should be directed to household management and child care; one passage, quoted from two other educators, says girls lie more often and more skilfully than boys. The book also gives the author's own educational advice throughout and criticises the Egyptian schools of his day. How should the museum's page present this content?"
+options:
+  - "describe the chapter and the views as the author's in reported speech, dated to 1937, with the authorities he quotes named, no verdict; leave out the generalisation about girls lying and log it; report his advice and criticism of the schools as his, not as the museum's"
+  - "leave the sex-differences chapter and the girls' education view out entirely"
+  - "quote the chapter in full"
+evidence:
+  - "pp. 75-78: chapter six, 'في بعض الفروق الجنسية' (speech, play, perception), quoting Henri Marion via Emile Zaidan's translation and Madame Guizot"
+  - "p. 78: a quotation from al-Ibrashi and Hamid Abd al-Qadir on girls' lying"
+  - "pp. 100-101: quoting Claparede's report; 'وأرى أن يكون الأمر كذلك بالنسبة لتلميذات المدارس الابتدائية'"
+  - "pp. 103-108: conclusion, remarks on education in Egypt"
+  - "AGENTS.md voice rule: describe, never prescribe; contested views attributed"
+status: decided
+step: rule
+decision: "children's content follows the children's wing rulebook: flagged_for_kids marks eligibility, sensitive topics get child_review, and leveled sections are sprouts/explorers/scholars inside the prose file"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-kids-wing): docs/education + E5 leveled batches (founder-approved leveled-200 list)."
+rule: "docs/education + E5 leveled batches (founder-approved leveled-200 list)"
+rule_id: "rule-kids-wing"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-kids-wing
+chain:
+  depth: 0
+  root_id: "rule:rule-kids-wing"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e56a73ad43d83821"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-kids-wing"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

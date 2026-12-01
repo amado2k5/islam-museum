@@ -1,0 +1,35 @@
+id: dec-20261201-394
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 4029ff661e7a
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Should the al-Azhar Islamic Research Academy first edition of 'al-Kawakib bayn al-Istilah al-Ilmi wal-Isti'mal al-Qur'ani wa-ma fihi min I'jaz' by Muhammad Mahmud Abd al-Majid al-A'raj (1445 AH / 2024 CE, 120 pp.), a conference paper comparing the scientific term 'planets' with the Qur'an's use of the word and arguing for i'jaz in it, be admitted as a new source and described in a new work record and a new person record, with the author's readings of verses reported as his and verses linked, never typed?"
+options:
+  - "admit as a source record (status.review draft) and describe the work, the author's tafsir readings attributed"
+  - "hold the book for the founder"
+  - "do not admit"
+evidence:
+  - "harvest register azhar-036; fresh Apple Vision OCR (120 pages)"
+  - "title p. 1: 'الكواكب بين الاصطلاح العلمي والاستعمال القرآني وما فيه من إعجاز، إعداد دكتور محمد محمود عبد المجيد الأعرج، مدرس التفسير وعلوم القرآن ... بحث مقدم إلى المؤتمر الدولي الحادي عشر'"
+  - "cataloguing p. 2: first edition 1445/2024, 120 pp., deposit 2024/10428, ISBN 978-977-205-627-9"
+  - "the same lane's tafsir-of-a-verse books azhar-063 and azhar-064 docked on the nd-quran gate"
+status: founder-docket
+step: policy-gate
+decision: "Qur'an text is never agent-decided"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-quran"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-quran
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-quran"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
