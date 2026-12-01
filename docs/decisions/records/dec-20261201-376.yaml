@@ -2,20 +2,20 @@ id: dec-20261201-376
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: f4b6f1a9137a
+question_hash: ea3caee3009b
 lane: "microsd-books"
-class: "framing"
+class: "create-entity"
 modality: "repo"
-domain: "safety"
+domain: "i18n"
 mode: "conservative"
-question: "Khulasat Ilm al-Wad takes sides in scholarly disputes inside the discipline: it prefers the later scholars' view (al-Adud and al-Sayyid al-Sharif) that pronouns, demonstratives, relatives and particles are particular in coinage, against the earlier scholars and al-Taftazani; it calls some later refinements forced, and it tells the student not to follow the Azhar scholar Ibn Qasim al-Abbadi on one point. Should the concept page report these as al-Dijwi's attributed positions, setting out both sides of each dispute, without the page itself choosing a side and without his dismissive wording?"
+question: "No concept record exists on main for the Arabic discipline ilm al-wad' (the study of how Arabic words were assigned to their meanings). The existing concept/wad is a different topic (wa'd, the pre-Islamic burial of infant girls) and concept/iwad is unrelated. Should a new concept record concept/ilm-al-wad be created for the discipline, written from Yusuf al-Dijwi's Khulasat Ilm al-Wad (2025 al-Azhar edition), and linked to the existing work, its author and the scholars the book discusses?"
 options:
-  - "set out both sides of each dispute, attribute the preference to al-Dijwi, no verdict in the museum's voice, leave out the dismissive wording about other scholars"
-  - "report only al-Dijwi's preferred view"
+  - "create concept/ilm-al-wad with related_to links to work/khulasat-ilm-al-wad, person/yusuf-al-dijwi, person/adud-al-din-al-iji, person/saad-al-din-al-taftazani, person/al-sharif-al-jurjani-ali-ibn-muhammad, concept/ilm-al-nahw and concept/ilm-al-balagha"
+  - "no concept record; keep the discipline described only on the work page"
 evidence:
-  - "source/khulasat-ilm-al-wad-azhar-2025 pp. 26-28 and 50 n. 1: the earlier scholars and al-Sa'd versus al-Adud and al-Sayyid"
-  - "p. 29: the later scholars' additions described as forced"
-  - "p. 45 n. 1: advice not to be captive to Ibn Qasim on the coinage of the indefinite noun"
+  - "data/concept/wad.yaml label: الوأد (Wa'd, infant burial) — a different topic"
+  - "no data/concept/ilm-al-wad.yaml on origin/main (checked 1 Dec 2026)"
+  - "source/khulasat-ilm-al-wad-azhar-2025 p. 18: definition of wad' and of ilm al-wad'; foreword p. 5: an Arabic science underlying the linguistic and shari'a sciences, usul and logic"
 status: decided
 step: safe-default
 decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
@@ -28,4 +28,4 @@ decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.903,"top_precedent_id":"dec-20261108-190","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.738,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
