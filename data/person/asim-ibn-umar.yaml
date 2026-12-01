@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/umayyad]
-sources: [source/al-aalam, source/taqrib-al-tahdhib]
+sources: [source/al-aalam, source/taqrib-al-tahdhib, source/tdv-asim-b-omer-b-hattab]
 external_ids:
   wikidata: Q4806987
 provenance:
@@ -31,6 +31,7 @@ provenance:
 status:
   review: draft
   completeness: 3
-died: { edtf: "690~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala) Agrees with Wikidata Q4806987 (P570, a statement without a reference), item revision 2533213469, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "690~", hijri: "0070", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala) Agrees with Wikidata Q4806987 (P570, a statement without a reference), item revision 2533213469, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ÂSIM b. ÖMER b. HATTÂB' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/asim-b-omer-b-hattab, read 1 December 2026) prints 70 (689) in its heading and places his death at al-Rabadha, three years before that of his elder brother Abd Allah; the Hijri year 70 runs into the following Gregorian year, so the approximate year here is kept.", sources: [source/tdv-asim-b-omer-b-hattab, source/wikidata] }
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam, source/taqrib-al-tahdhib], confidence: low }
+  - { type: died_in, target: place/al-rabadha, sources: [source/tdv-asim-b-omer-b-hattab] }

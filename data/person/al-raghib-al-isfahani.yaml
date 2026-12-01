@@ -20,7 +20,7 @@ wings: [people]
 themes: [scripture-and-its-sciences, ethics-and-character]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-died: { hijri: "0412-04", edtf: "1021-06~", calendar: julian, precision: month, status: tradition, derived: true, note: "رجّح جواهرجي في مجلة مجمع دمشق أنه توفي في ربيع الآخر ٤١٢هـ وعدّه محقق كشف الظنون بحثاً معتمداً؛ وعند المتأخرين: ٤٠٢هـ ⁦(حاشية تاريخ حكماء الإسلام)⁩، ٤٥٢هـ ⁦(أسعد طلس)⁩، والقرن السادس/١١٠٨م ⁦(حاجي خليفة والأعلام)⁩. التحويل مشتق.", sources: [source/kashf-zunun-furqan] }
+died: { hijri: "0412-04", edtf: "1021-06~", calendar: julian, precision: month, status: tradition, derived: true, note: "رجّح جواهرجي في مجلة مجمع دمشق أنه توفي في ربيع الآخر ٤١٢هـ وعدّه محقق كشف الظنون بحثاً معتمداً؛ وعند المتأخرين: ٤٠٢هـ ⁦(حاشية تاريخ حكماء الإسلام)⁩، ٤٥٢هـ ⁦(أسعد طلس)⁩، والقرن السادس/١١٠٨م ⁦(حاجي خليفة والأعلام)⁩. التحويل مشتق. The TDV İslâm Ansiklopedisi article 'RÂGIB el-İSFAHÂNÎ' by Ömer Kara and Anar Gafarov (https://islamansiklopedisi.org.tr/ragib-el-isfahani, read 1 December 2026) says his date of death is very uncertain: most classical sources give none, later ones give dates from 322 (934) to 690 (1291), and it concludes that he died in the first quarter of the eleventh century; the month here is kept.", sources: [source/kashf-zunun-furqan] }
 relations:
   - { type: born_in, target: place/isfahan, note: "وطنه أصفهان ولا دليل على أنه فارقها {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}", sources: [source/encyclopaedia-of-islam-2] }
   - { type: lived_in, target: place/isfahan, note: "لا دليل صحيح على أنه زار بغداد أو فارق أصفهان {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}", sources: [source/encyclopaedia-of-islam-2] }
@@ -35,7 +35,7 @@ relations:
   - { type: participated_in, target: event/raghib-writes-dabbi-390, sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/raghib-mufradat-quran-405, sources: [source/encyclopaedia-of-islam-2] }
   - { type: participated_in, target: event/raghib-dies-412, sources: [source/kashf-zunun-furqan] }
-sources: [source/encyclopaedia-of-islam-2, source/kashf-zunun-furqan, source/al-aalam, source/wikidata]
+sources: [source/encyclopaedia-of-islam-2, source/kashf-zunun-furqan, source/al-aalam, source/wikidata, source/dia-ragib]
 external_ids:
   wikidata: Q4115571
   viaf: "74003220"
