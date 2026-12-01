@@ -17,24 +17,30 @@ summary:
 roles: [scholar]
 wings: [people]
 born:
-  edtf: "1852"
+  edtf: "1852-12"
+  hijri: "1269-02"
   calendar: gregorian
-  precision: year
+  precision: month
   status: historical
-  sources: [source/wikipedia-khalil-ahmad-saharanpuri]
+  note: "Month from the TDV İslâm Ansiklopedisi article 'SEHÂRENPÛRÎ, Halîl Ahmed' by Mehmet Özşenel (https://islamansiklopedisi.org.tr/seharenpuri-halil-ahmed, read 1 December 2026); the year agrees with the earlier source. The Hijri date is the one the article gives."
+  sources: [source/tdv-seharenpuri-halil-ahmed, source/wikipedia-khalil-ahmad-saharanpuri]
 died:
-  edtf: "1927"
+  edtf: "1927-10-12"
+  hijri: "1346-04-15"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-khalil-ahmad-saharanpuri]
-relations: []
+  note: "Day from the TDV İslâm Ansiklopedisi article 'SEHÂRENPÛRÎ, Halîl Ahmed' by Mehmet Özşenel (https://islamansiklopedisi.org.tr/seharenpuri-halil-ahmed, read 1 December 2026); the year agrees with the earlier source. The Hijri date is the one the article gives."
+  sources: [source/tdv-seharenpuri-halil-ahmed, source/wikipedia-khalil-ahmad-saharanpuri]
+relations:
+  - { type: born_in, target: place/nanauta, sources: [source/tdv-seharenpuri-halil-ahmed] }
+  - { type: died_in, target: place/medina, sources: [source/tdv-seharenpuri-halil-ahmed] }
 faith:
   - value: sunni
     basis: documented
     note: "Indian Deobandi Sunni hadith scholar."
     sources: [source/wikipedia-khalil-ahmad-saharanpuri]
-sources: [source/wikipedia-khalil-ahmad-saharanpuri]
+sources: [source/wikipedia-khalil-ahmad-saharanpuri, source/tdv-seharenpuri-halil-ahmed]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
