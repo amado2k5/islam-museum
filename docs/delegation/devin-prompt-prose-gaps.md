@@ -66,7 +66,7 @@ Run as an orchestrator. Hand each unit of work to a subagent on the cheapest mod
 
   Wikipedia and Wikidata may give dates, places and identifiers, never prose.
 - **Places** come from Yaqut's Mu'jam al-Buldan and al-Idrisi's Nuzhat al-Mushtaq (both on the drive). Check that the entry is the same place: the old `place/darband` record merged two different places.
-- **Dossier first.** Write `prose-gaps/devin/dossiers/<class>/<slug>.yaml`: the facts, each with its source, volume and page or entry, or URL. Then write Arabic, then English, from the dossier, in the class's house structure, every fact with its `{cite:}`. Never pad. A record whose evidence is too thin stays partial and is logged with the reason.
+- **Dossier first, from the source, never from a draft.** Write `prose-gaps/devin/dossiers/<class>/<slug>.yaml`: the facts, each with `source`, `loc`, and either `text_file` (path under the harvest root) with a verbatim `quote` of 5–25 words, or a `url` (format: `scripts/research/quote_check.py`). Run the quote check until it passes. Then write Arabic, then English, from the dossier, in the class's house structure, every fact with its `{cite:}`. Never pad. A record whose evidence is too thin stays partial and is logged with the reason.
 - **No source found.** Append the row to `prose-gaps/devin/gemini-requests/<class>.tsv` (columns `id`, `label_ar`, `label_en`, `wikidata`, `known`, `need`). Claude runs it through Gemini and writes the answer to `prose-gaps/claude/gemini-dossiers/devin/<class>/<slug>.yaml`. Read it from there and draft when it appears.
 - **Leave out:**
   - **Card-only records:** geo-point places whose card only locates a birthplace or a battle site. They are reported separately and never counted as full.
@@ -75,10 +75,11 @@ Run as an orchestrator. Hand each unit of work to a subagent on the cheapest mod
 ## Gates, every packet
 
 1. `npm run check:packet -- <packet dir>`.
-2. Every `{cite:}` resolves, and every cited fact is in the dossier.
-3. One call per packet to the local judge (`qwen3.5:27b`, `docs/decisions/JUDGE-SETUP.md`). Delete the sentences the dossier does not support; never rewrite them.
-4. **Cross-check ring.** You re-verify one packet in twenty of DeepSeek's. Read it from `prose-gaps/deepseek/packets/verified/`, and write your report to `prose-gaps/devin/cross-check/<packet>.md`. Claude checks one in twenty of yours and writes its reports in its own folder. Read them and fix what they find.
-5. **Land** from your own clone:
+2. `python3 scripts/research/quote_check.py <your dossiers for the packet>`: every quote is in its source text.
+3. Every `{cite:}` resolves, and every cited fact is in the dossier.
+4. One call per packet to the local judge (`qwen3.5:27b`, `docs/decisions/JUDGE-SETUP.md`). Delete the sentences the dossier does not support; never rewrite them.
+5. **Cross-check ring.** You re-verify one packet in twenty of DeepSeek's. Read it from `prose-gaps/deepseek/packets/verified/`, and write your report to `prose-gaps/devin/cross-check/<packet>.md`. Claude checks one in twenty of yours and writes its reports in its own folder. Read them and fix what they find.
+6. **Land** from your own clone:
    - merge `origin/main`;
    - run `npm run graph`, `npm run coverage` and `npm run validate` (0 errors);
    - open one pull request per train and merge it.
