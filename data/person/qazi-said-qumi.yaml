@@ -63,9 +63,10 @@ relations:
   - {type: born_in, target: place/qumm, sources: [source/iranica-qazi-said-qomi]}
   - {type: died_in, target: place/qumm, sources: [source/wikipedia-fa-qazi-said-qumi, source/wikinoor-qazi-said-qumi]}
   - {type: buried_in, target: place/qumm, sources: [source/wikipedia-fa-qazi-said-qumi]}
-sources: [source/wikipedia-qazi-said-qomi, source/wikipedia-fa-qazi-said-qumi, source/iranica-qazi-said-qomi, source/wikinoor-qazi-said-qumi, source/wikidata-qazi-said-qumi, source/al-aalam]
+sources: [source/wikipedia-qazi-said-qomi, source/wikipedia-fa-qazi-said-qumi, source/iranica-qazi-said-qomi, source/wikinoor-qazi-said-qumi, source/wikidata-qazi-said-qumi, source/al-aalam, source/openiti-corpus]
 external_ids:
   wikidata: Q3412455
+  openiti: "1107QadiSacidQummi"
 provenance:
   layer: own-research
   source: "Replaces the Devin wikidata-import draft stub at the same slug; identity follows Wikidata Q3412455. All statements were checked against the registered sources read in full (Encyclopaedia Iranica, the English and Persian Wikipedia articles, and the WikiNoor entry); al-Aʿlām is retained as an unread pointer from the stub. The stub's provenance claim that he studied under Mir Fendereski is attested by no text read — Fendereski died in 1640, the year of Qumi's birth — and was dropped; the prose notes it as refused."

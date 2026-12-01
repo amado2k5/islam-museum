@@ -25,9 +25,10 @@ relations:
   - { type: born_in, target: place/tunis, note: "Al-Zirikli, al-A'lam vol. 7 p. 43: born in Tunis.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
   - { type: died_in, target: place/tunis, note: "Al-Zirikli, al-A'lam vol. 7 p. 43: died in Tunis.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
   - { type: lived_in, target: place/tunis, note: "Al-Zirikli, al-A'lam vol. 7 p. 43: imam, preacher and mufti of the Great Mosque of Tunis.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
-sources: [source/al-aalam, source/al-mutun-al-ilmiyya-azhar, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/al-mutun-al-ilmiyya-azhar, source/alam-zirikli-dar-al-ilm-2002, source/openiti-corpus]
 external_ids:
   wikidata: Q3147436
+  openiti: "0803IbnCarafaWarghami"
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, 15th ed. 2002, entry read in full from the local OpenITI text"
