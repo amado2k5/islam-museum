@@ -24,7 +24,7 @@ summary:
 wings: [people]
 regions: [arabia, persia-central-asia]
 periods: [period/abbasid-early]
-sources: [source/wafayat-ayan, source/kamil-ibn-al-athir, source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab]
+sources: [source/wafayat-ayan, source/kamil-ibn-al-athir, source/tabari-tarikh-abu-al-fadl, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/tdv-ali-er-riza]
 external_ids:
   wikidata: Q25105
 provenance:
@@ -36,7 +36,7 @@ provenance:
 status:
   review: published
   completeness: 3
-died: { edtf: "818", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Agrees with Wikidata Q25105 (P570, a statement without a reference), item revision 2561585457, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "0818-09-05", hijri: "0203-02-29", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Agrees with Wikidata Q25105 (P570, a statement without a reference), item revision 2561585457, read on 13 November 2026. Day from the TDV İslâm Ansiklopedisi article 'ALİ er-RIZÂ' by Ahmet Saim Kılavuz (https://islamansiklopedisi.org.tr/ali-er-riza, read 1 December 2026): 29 Safar 203 (5 September 818), at the town of Nuqan in the district of Tus, three days after falling ill on the road with the caliph al-Ma'mun; the article gives the reports of the cause (too many grapes, or, in Shi'i sources and another report, a poisoned pomegranate) and says that al-Ma'mun led his funeral prayer and buried him beside his father Harun al-Rashid, the place being later named Mashhad. The year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms, and the Wikidata item's 9 September 818 (WDQS export of 1 December 2026) is the same day in the proleptic Gregorian calendar.", sources: [source/tdv-ali-er-riza, source/wikidata] }
 occupations:
   - job: job/imam
     kind: primary
@@ -48,6 +48,9 @@ relations:
   - {confidence: high, note: Died poisoned at Tus and buried there per al-Masudi., sources: [source/muruj-al-dhahab], target: place/tus, type: died_in}
   - {confidence: high, note: Buried at Tus., sources: [source/muruj-al-dhahab], target: place/tus, type: buried_in}
   - {confidence: low, note: Made heir-apparent at al-Mamun's court at Marw., sources: [source/tarikh-khulafa-minhaj-1434, source/tabari-tarikh-abu-al-fadl], target: place/merv, type: traveled_to}
+  - { type: lived_in, target: place/medina, sources: [source/tdv-ali-er-riza] }
+  - { type: lived_in, target: place/merv, sources: [source/tdv-ali-er-riza] }
+  - { type: buried_in, target: place/mashhad, sources: [source/tdv-ali-er-riza] }
 tags:
 - bayt-browser
 - bayt-ahl
