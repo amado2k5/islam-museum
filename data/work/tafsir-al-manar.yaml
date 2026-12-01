@@ -24,5 +24,6 @@ provenance:
   generated_by: "Claude Haiku 5.5"
   model: claude-haiku-5-5
   run: "lib-exp-modern-muslim-writers manar-1-6 batch 1"
-sources: [source/tafsir-manar-v01]
+openiti_uri: "1354RashidRida.Manar"
+sources: [source/tafsir-manar-v01, source/openiti-corpus]
 status: { review: draft, completeness: 1, generated_by: "library-expansion (Claude Haiku 5.5); volume 1 only, volumes 2-6 not yet read" }
