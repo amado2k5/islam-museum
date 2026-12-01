@@ -1,0 +1,39 @@
+id: source/hawl-ijaz-al-quran-azhar-2017
+class: source
+kind: primary
+type: book
+label:
+  ar: "حول إعجاز القرآن — علي العماري ⁦(مجمع البحوث الإسلامية، رقم الإيداع 2017)⁩"
+  en: "Hawl I'jaz al-Qur'an — Ali al-Ammari (Islamic Research Academy, deposit 2017)"
+  ur: "حول اعجاز القرآن — علی العماری ⁦(مجمع البحوث الاسلامیہ، ایداع 2017)⁩"
+  fr: "Hawl I'jaz al-Qur'an — Ali al-Ammari (Académie de recherche islamique, dépôt 2017)"
+  es: "Hawl I'jaz al-Qur'an — Ali al-Ammari (Academia de Investigación Islámica, depósito 2017)"
+  tr: "Havle İ'câzi'l-Kur'ân — Ali el-Ammârî (İslâmî Araştırmalar Akademisi, depo 2017)"
+  id: "Hawl I'jaz al-Qur'an — Ali al-Ammari (Majma' al-Buhuth al-Islamiyya, deposit 2017)"
+summary:
+  ar: "نشرة مجمع البحوث الإسلامية بالأزهر لكتاب «حول إعجاز القرآن» لعلي العماري في السلسلة العلمية، بإشراف الأمين العام محيي الدين عفيفي أحمد وتقديم وكيل الأزهر عباس شومان، 104 صفحات، رقم الإيداع 2017/27364، بلا رقم دولي."
+  en: "Al-Azhar Islamic Research Academy edition of Ali al-Ammari's Hawl I'jaz al-Qur'an in its scholarly series, under the supervision of the Secretary-General Muhyi al-Din Afifi Ahmad, with a foreword by the Deputy of al-Azhar Abbas Shuman, 104 pages, legal deposit 2017/27364, no ISBN."
+  ur: "ازہر کے مجمع البحوث الاسلامیہ کی جانب سے علی العماری کی «حول اعجاز القرآن» کی اشاعت، علمی سلسلے میں، سیکرٹری جنرل محیی الدین عفیفی احمد کی نگرانی اور وکیلِ ازہر عباس شومان کے پیش لفظ کے ساتھ، 104 صفحات، ایداع نمبر 2017/27364، آئی ایس بی این کے بغیر۔"
+  fr: "Édition par l'Académie de recherche islamique d'al-Azhar du Hawl I'jaz al-Qur'an d'Ali al-Ammari dans sa série scientifique, sous la supervision du secrétaire général Muhyi al-Din Afifi Ahmad, avec une préface du vice-recteur d'al-Azhar Abbas Shuman, 104 pages, dépôt légal 2017/27364, sans ISBN."
+  es: "Edición de la Academia de Investigación Islámica de al-Azhar del Hawl I'jaz al-Qur'an de Ali al-Ammari en su serie científica, bajo la supervisión del secretario general Muhyi al-Din Afifi Ahmad, con prólogo del vicerrector de al-Azhar Abbas Shuman, 104 páginas, depósito legal 2017/27364, sin ISBN."
+  tr: "Ezher İslâmî Araştırmalar Akademisi'nin, Ali el-Ammârî'nin Havle İ'câzi'l-Kur'ân'ını ilmî dizisinde, genel sekreter Muhyiddin Afîfî Ahmed'in gözetiminde ve Ezher vekili Abbas Şûmân'ın takdimiyle yayımladığı baskı, 104 sayfa, depo numarası 2017/27364, ISBN'siz."
+  id: "Terbitan Majma' al-Buhuth al-Islamiyya al-Azhar atas Hawl I'jaz al-Qur'an karya Ali al-Ammari dalam seri ilmiahnya, di bawah pengawasan Sekretaris Jenderal Muhyi al-Din Afifi Ahmad, dengan kata pengantar Wakil al-Azhar Abbas Shuman, 104 halaman, nomor deposit 2017/27364, tanpa ISBN."
+title: "حول إعجاز القرآن"
+author:
+  - { family: "العماري", given: "علي محمد حسن" }
+edition: "السلسلة العلمية، مجمع البحوث الإسلامية"
+issued:
+  date-parts:
+    - [2017]
+publisher: "الأزهر الشريف، مجمع البحوث الإسلامية، القاهرة"
+language: ar
+open_access: true
+reliability_note: "Read from the al-Azhar Islamic Research Academy PDF on the microSD (raw/library, harvest register id azhar-049; 105 PDF pages). The PDF text layer is font-garbled, so the whole book was re-OCR'd locally with Apple Vision into the book's forced-ocr folder and read in full. The PDF page is cited throughout; the printed page number is the PDF page minus 7 from the preface on (the contents list prints the preface at p. 3, which is PDF p. 10; PDF p. 52 prints 45, p. 92 prints 85, p. 102 prints 95). The cover (p. 1), the title page (p. 2), the cataloguing card (p. 3) and the foreword's dates (p. 4) were read on the page images. The card gives the author as 'al-Ammari, Ali Hasan', 104 pp., 20 cm, legal deposit 2017/27364, no ISBN and no edition year; its three subject headings are titles of hadith reports unrelated to this book, a printing error recorded as printed. The book prints no date of composition."
+sources: [source/hawl-ijaz-al-quran-azhar-2017]
+provenance:
+  layer: copyrighted-reference
+  source: "PDF and fresh Apple Vision OCR, pp. 1-105 (cover p. 1, title p. 2, cataloguing p. 3, foreword pp. 4-6, preface pp. 10-15, chapters pp. 16-103, contents p. 104)"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-hawl-ijaz-1
+status: { review: draft, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }
