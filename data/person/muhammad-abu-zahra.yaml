@@ -19,11 +19,13 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/modern-era]
-died: { edtf: "1974", precision: year, status: tradition, derived: true }
-born: { edtf: "1898", calendar: gregorian, precision: year, derived: true, note: "1316 AH = 1898 CE as printed in the entry; source: al-Zirikli, al-A'lam, 15th ed. 2002, vol. 6 pp. 25-26", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+died: { edtf: "1974-04-11", hijri: "1394-03-18", precision: day, status: tradition, derived: true, calendar: gregorian, note: "Day from the TDV İslâm Ansiklopedisi article 'MUHAMMED EBÛ ZEHRE' by Saffet Köse (https://islamansiklopedisi.org.tr/muhammed-ebu-zehre, read 1 December 2026): 11 April 1974. The year agrees with the earlier date. The Hijri date is derived by tabular conversion.", sources: [source/tdv-muhammed-ebu-zehre] }
+born: { edtf: "1898-03-29", hijri: "1315-11-06", calendar: gregorian, precision: day, derived: true, note: "1316 AH = 1898 CE as printed in the entry; source: al-Zirikli, al-A'lam, 15th ed. 2002, vol. 6 pp. 25-26. Day from the TDV İslâm Ansiklopedisi article 'MUHAMMED EBÛ ZEHRE' by Saffet Köse (https://islamansiklopedisi.org.tr/muhammed-ebu-zehre, read 1 December 2026): 29 March 1898, at al-Mahalla al-Kubra in the middle of the Nile delta. The year agrees with the earlier date. The Hijri date is derived by tabular conversion (the earlier Hijri year 1316 does not match this day).", sources: [source/tdv-muhammed-ebu-zehre, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: born_in, target: place/misr, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q79)" }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/oxford-dictionary-of-islam]
+  - { type: born_in, target: place/el-mahalla-el-kubra, sources: [source/tdv-muhammed-ebu-zehre] }
+  - { type: lived_in, target: place/cairo, sources: [source/tdv-muhammed-ebu-zehre] }
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/oxford-dictionary-of-islam, source/tdv-muhammed-ebu-zehre]
 external_ids:
   wikidata: Q718677
   viaf: "201126558"

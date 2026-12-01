@@ -21,12 +21,13 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
-born: { edtf: "1643", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Bahadur Shah I) Confirmed on 13 November 2026 against Wikidata Q544228 (P569, a statement with a reference), item revision 2545329066.", sources: [source/wikidata] }
-died: { edtf: "1712", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Bahadur Shah I) Confirmed on 13 November 2026 against Wikidata Q544228 (P570, a statement with a reference), item revision 2545329066.", sources: [source/wikidata] }
+born: { edtf: "1643-10-14", hijri: "1053-07-30", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2 (Bahadur Shah I) Confirmed on 13 November 2026 against Wikidata Q544228 (P569, a statement with a reference), item revision 2545329066. Day from the TDV İslâm Ansiklopedisi article 'BAHADIR ŞAH I' by Ahmet Taşağıl (https://islamansiklopedisi.org.tr/bahadir-sah-i, read 1 December 2026): 14 October 1643, at Burhanpur in the Deccan. The year agrees with the earlier date. The Hijri date is derived by tabular conversion.", sources: [source/tdv-bahadir-sah-i, source/wikidata] }
+died: { edtf: "1712", hijri: "1124", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Bahadur Shah I) Confirmed on 13 November 2026 against Wikidata Q544228 (P570, a statement with a reference), item revision 2545329066. The TDV İslâm Ansiklopedisi article 'BAHADIR ŞAH I' by Ahmet Taşağıl (https://islamansiklopedisi.org.tr/bahadir-sah-i, read 1 December 2026) gives 20 Muharram 1124 (28 February 1712), at Lahore, to which he had returned after taking Sirhind in January 1711; the tabular conversion of that Hijri day gives the same Gregorian day. The year agrees; the day is not adopted because the Wikidata item (WDQS export of 1 December 2026) gives 27 February 1712.", sources: [source/tdv-bahadir-sah-i, source/wikidata] }
 relations:
-  - { type: died_in, target: place/lahore, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: died_in, target: place/lahore, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-bahadir-sah-i] }
   - { type: buried_in, target: building/moti-masjid-mehrauli, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata]
+  - { type: born_in, target: place/burhanpur, sources: [source/tdv-bahadir-sah-i] }
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-bahadir-sah-i]
 external_ids:
   wikidata: Q544228
   viaf: "314901452"
