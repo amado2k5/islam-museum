@@ -20,7 +20,7 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
 themes: [spirituality-and-sufism]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-asik-pasa]
 external_ids:
   wikidata: Q6351002
   viaf: "283578116"
@@ -33,7 +33,7 @@ provenance:
 status:
   review: draft
   completeness: 1
-born: { edtf: "1272", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi (Asik Pasa) Agrees with Wikidata Q6351002 (P569, a statement without a reference), item revision 2566394557, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1332", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi (Asik Pasa) Agrees with Wikidata Q6351002 (P570, a statement without a reference), item revision 2566394557, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1272", hijri: "0670", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi (Asik Pasa) Agrees with Wikidata Q6351002 (P569, a statement without a reference), item revision 2566394557, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ÂŞIK PAŞA' by Günay Kut and Ahmet Yaşar Ocak (https://islamansiklopedisi.org.tr/asik-pasa, read 1 December 2026) gives 670 (1272), at Kırşehir.", sources: [source/tdv-asik-pasa, source/wikidata] }
+died: { edtf: "1332", hijri: "0733", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi (Asik Pasa) Agrees with Wikidata Q6351002 (P570, a statement without a reference), item revision 2566394557, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ÂŞIK PAŞA' by Günay Kut and Ahmet Yaşar Ocak (https://islamansiklopedisi.org.tr/asik-pasa, read 1 December 2026) gives 13 Safar 733 (3 November 1332), at Kırşehir, where he fell ill on his way back from Egypt to Amasya; his tomb stands on a hill north-east of the town. The year agrees with the value here; the day is not adopted because the Wikidata item (WDQS export of 1 December 2026) gives the year 1333.", sources: [source/tdv-asik-pasa, source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, note: "From text: Turkish (nationality adjective); broad association, flagged for review.", sources: [source/al-aalam], confidence: low }
