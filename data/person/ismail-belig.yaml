@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1668-06-10", hijri: "1078-12-29", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q135512282 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/belig-ismail), item revision 2462222750, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+died: { edtf: "1729-04-22", hijri: "1141-09-23", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q135512282 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/belig-ismail), item revision 2462222750, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/bursa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/bursa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135512282
 provenance:

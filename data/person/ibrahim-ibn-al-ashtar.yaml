@@ -15,6 +15,7 @@ wings: [people]
 themes: [wars-and-campaigns]
 periods: [period/umayyad]
 regions: [levant-iraq]
+born: { edtf: "0642", hijri: "0021", calendar: julian, precision: year, note: "From Wikidata Q11926382 (P569, a statement with a reference: P854=https://web.archive.org/web/20181013174625/http://mzarat.net/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A8%D9%86-%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1_1250.htm), item revision 2438940085, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 died: { edtf: "691", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q11926382 (P570, a statement without a reference), item revision 2438940085, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/medina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
@@ -24,5 +25,5 @@ relations:
   - { type: lived_in, target: place/mosul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 provenance: { layer: own-research, source: "al-Mas'udi, Muruj al-dhahab, ed. Mar'i (2005)", generated_by: "Claude (Haiku 5.5)" }
 external_ids: { wikidata: "Q11926382" }
-sources: [source/muruj-mari-2005, source/bakr-umayyad-state-1134715, source/khudari-umayyad-state]
+sources: [source/muruj-mari-2005, source/bakr-umayyad-state-1134715, source/khudari-umayyad-state, source/wikidata]
 status: { review: draft, completeness: 1, generated_by: "Claude (Haiku 5.5); single source: Mar'i ed. (2005) juz' cited in summary" }
