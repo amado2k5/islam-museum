@@ -21,12 +21,12 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
 themes: [images-and-figural-art]
-born: { edtf: "1642", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q5963076 (P569, a statement with a reference), item revision 2567844942.", sources: [source/wikidata] }
-died: { edtf: "1698", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q5963076 (P570, a statement with a reference), item revision 2567844942.", sources: [source/wikidata] }
+born: { edtf: "1642", hijri: "1052", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q5963076 (P569, a statement with a reference), item revision 2567844942. The TDV İslâm Ansiklopedisi article 'HÂFIZ OSMAN' by M. Uğur Derman (https://islamansiklopedisi.org.tr/hafiz-osman, read 1 December 2026) gives 1052 (1642), at Istanbul.", sources: [source/tdv-hafiz-osman, source/wikidata] }
+died: { edtf: "1698-12-03", hijri: "1110-05-29", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q5963076 (P570, a statement with a reference), item revision 2567844942. Day from the TDV İslâm Ansiklopedisi article 'HÂFIZ OSMAN' by M. Uğur Derman (https://islamansiklopedisi.org.tr/hafiz-osman, read 1 December 2026): 29 Jumada al-Ula 1110 (3 December 1698), at his house in the Sancaktar quarter of Kocamustafapaşa, with burial in the cemetery of the Sünbül Efendi lodge; the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date.", sources: [source/tdv-hafiz-osman, source/wikidata] }
 relations:
-  - { type: born_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-hafiz-osman] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-hafiz-osman]
 external_ids:
   wikidata: Q5963076
   viaf: "76726278"

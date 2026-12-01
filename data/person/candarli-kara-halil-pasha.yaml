@@ -19,10 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
-died: { edtf: "1387", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q1572401 (P570, a statement without a reference), item revision 2562649686, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1387", hijri: "0789", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Agrees with Wikidata Q1572401 (P570, a statement without a reference), item revision 2562649686, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ÇANDARLI KARA HALİL HAYREDDİN PAŞA' by M. Münir Aktepe (https://islamansiklopedisi.org.tr/candarli-kara-halil-hayreddin-pasa, read 1 December 2026) prints 789 (1387) in its heading and says that he fell ill at Yenice-i Vardar and died soon after at Serres, and that his elder son Ali Pasha brought his body to Iznik and buried it outside the Lefke gate.", sources: [source/tdv-candarli-kara-halil-hayreddin-pasa, source/wikidata] }
 relations:
-  - { type: died_in, target: place/serres, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/dawlat-uthmaniyya-salabi]
+  - { type: died_in, target: place/serres, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-candarli-kara-halil-hayreddin-pasa] }
+  - { type: buried_in, target: place/iznik, sources: [source/tdv-candarli-kara-halil-hayreddin-pasa] }
+sources: [source/dawlat-uthmaniyya-salabi, source/tdv-candarli-kara-halil-hayreddin-pasa]
 external_ids:
   wikidata: Q1572401
 provenance:
