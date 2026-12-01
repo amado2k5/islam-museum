@@ -2245,9 +2245,9 @@ books:
     physical: {pages: 95}
     ocr: {state: complete, failed_pages: 95, unzipped_location: ocr/al-azhar-magmaa/رسالة في تفسير قوله تعالى وما أرسلنا من قبلك من رسول ولا نبي.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-95]}
+    ingestion: {state: ingested, graph_ids: [work/tafsir-wa-ma-arsalna-madkur, source/tafsir-wa-ma-arsalna-azhar-2025, person/muhammad-muhammad-madkur]}
+    completion: ingested
     unverified:
     - author
     - edition

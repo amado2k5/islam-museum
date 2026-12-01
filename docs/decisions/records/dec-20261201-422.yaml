@@ -1,0 +1,41 @@
+id: dec-20261201-422
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: b90aea8ca971
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "content"
+mode: "autonomous"
+question: "The foreword of the 2025 edition of Madkur's treatise characterises orientalists and those who follow them in disparaging terms, and the treatise reports earlier scholars who attribute the gharaniq report to the fabrication of 'zanadiqa'. Should the work page report these characterisations, or report only the argument about the chain and the doctrine of the prophets' protection, leaving the labels for other groups out?"
+options:
+  - "report the arguments neutrally; leave the disparaging characterisation of orientalists and the 'zanadiqa' attributions out"
+  - "report the characterisations, attributed to the foreword and to the scholars quoted"
+evidence:
+  - "foreword p. 6 (OCR garbled; gist): orientalists and those who follow their path, described as weak of mind, raise doubts against the station of prophethood"
+  - "p. 37: Ibn Khuzayma, via al-Razi, said the story was fabricated by the zanadiqa"
+  - "p. 56: Abu Mansur al-Maturidi, via al-Ibriz, on Satan's suggestion to his allies among the zanadiqa"
+  - "precedents: microsd-sifat-al-kalam-1 and microsd-muarrifat-1 polemic framing (classifications of other groups left out)"
+status: decided
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
