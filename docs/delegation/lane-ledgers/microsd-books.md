@@ -207,3 +207,9 @@ Lane file + CANARY updated. Branch agent/microsd-books-b3. Next queue: medicine/
 - exclusion (microsd-hayat-al-islam-1): Gregorian year for 1321 AH and a death date for the author — the source prints neither; the foreword's prayer for mercy (p. 8) is reported as such
 - exclusion (microsd-hayat-al-islam-1): lineage names as printed in the OCR of p. 54 ('Qusayy ibn Hakim') — not checked against the page image; the page gives only 'back to Adnan' and 'through Amina bint Wahb'
 - exclusion (microsd-hayat-al-islam-1): theological school label for the book — the source names none; the foreword's 'by the standards of Ahl al-Sunna' is quoted as the foreword's words
+- 2026-11-30 | microsd-bidayat-al-murid-1 | azhar-043 pp. 1-72 read (edited text, introduction, biography in full; footnotes in part) | work/bidayat-al-murid-fi-ilm-al-tawhid, source/bidayat-al-murid-azhar-2025, person/muhammad-abu-al-suud-al-sibai new (labels and summaries in 7 languages, work prose ar/en/ur/fr/es/tr/id) | book finished
+- exclusion (microsd-bidayat-al-murid-1): Maliki and Khalwati labels as faith/school for the author — one source (the 2025 edition); faith unknown, labels reported in the summary as the edition's
+- exclusion (microsd-bidayat-al-murid-1): footnote classifications of other views as unbelief, sin or error (pp. 34, 47) and the matn's 'misguided' on claims to see God awake (p. 51) — voice rule, no verdicts in the museum's voice
+- exclusion (microsd-bidayat-al-murid-1): records or relations for persons named only in the biography (Salih, Ahmad and Raghib al-Siba'i, Ibrahim and Muhammad Imam al-Saqqa, Mustafa al-Uqbawi, Muhammad al-Amir) — no records on main, one source each; named in prose
+- exclusion (microsd-bidayat-al-murid-1): ISBN — incomplete in the OCR of p. 2; legal deposit number recorded
+- exclusion (microsd-bidayat-al-murid-1): Gregorian dates for 1220, 1256, 1268 AH — the source prints none
