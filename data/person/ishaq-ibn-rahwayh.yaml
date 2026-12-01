@@ -18,7 +18,7 @@ wings: [people]
 periods: [period/abbasid-early]
 regions: [persia-central-asia]
 relations:
-  - { type: born_in, target: place/merv, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/merv, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibn-rahuye] }
   - { type: died_in, target: place/nishapur, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 provenance:
   layer: own-research
@@ -26,13 +26,13 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch44
-born: { hijri: "0161", edtf: "0778~", calendar: julian, precision: year, status: debated, derived: true, note: "الشيرازي: ولد سنة إحدى وستين ومائة، وقيل سنة ست وستين ومائة ⁦(PDF ص50؛ قراءة الصورة: «ست وستين»، وكانت قراءة OCR «ست وستان»)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
-died: { hijri: "0238", edtf: "0853~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات بنيسابور سنة ثمان وثلاثين ومائتين ⁦(PDF ص50)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981, source/duha-islam] }
+born: { hijri: "0161", edtf: "0778~", calendar: julian, precision: year, status: debated, derived: true, note: "الشيرازي: ولد سنة إحدى وستين ومائة، وقيل سنة ست وستين ومائة ⁦(PDF ص50؛ قراءة الصورة: «ست وستين»، وكانت قراءة OCR «ست وستان»)⁩. The TDV İslâm Ansiklopedisi article 'İBN RÂHÛYE' by Abdullah Aydınlı (https://islamansiklopedisi.org.tr/ibn-rahuye, read 1 December 2026) gives 161 (778), in Merv, and records reports of 163 (780) and 166 (783).", sources: [source/tdv-ibn-rahuye, source/tabaqat-fuqaha-abbas-1981] }
+died: { edtf: "0853-01-29", hijri: "0238-08-14", calendar: julian, precision: day, status: tradition, derived: true, note: "الشيرازي: مات بنيسابور سنة ثمان وثلاثين ومائتين ⁦(PDF ص50)⁩. Day from the TDV İslâm Ansiklopedisi article 'İBN RÂHÛYE' by Abdullah Aydınlı (https://islamansiklopedisi.org.tr/ibn-rahuye, read 1 December 2026): 14 Sha'ban 238 (29 January 853); it judges a report of 243 (857) unsound. The year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibn-rahuye, source/tabaqat-fuqaha-abbas-1981, source/duha-islam] }
 external_ids:
   wikidata: Q439344
   viaf: "34846359"
   openiti: "0238IbnRahawayh"
-sources: [source/fihrist-ibn-al-nadim, source/muruj-al-dhahab, source/tabaqat-fuqaha-abbas-1981, source/duha-islam, source/wikidata, source/openiti-corpus]
+sources: [source/fihrist-ibn-al-nadim, source/muruj-al-dhahab, source/tabaqat-fuqaha-abbas-1981, source/duha-islam, source/wikidata, source/openiti-corpus, source/tdv-ibn-rahuye]
 importance: 2
 status:
   review: published

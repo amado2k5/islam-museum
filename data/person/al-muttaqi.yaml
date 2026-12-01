@@ -22,15 +22,16 @@ provenance:
 external_ids:
   nomisma: "al-muttaqi_lillah"
   wikidata: Q284759
-sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi, source/nomisma, source/wikidata-al-muttaqi]
+sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi, source/nomisma, source/wikidata-al-muttaqi, source/tdv-muttaki-lillah]
 status:
   review: published
   completeness: 3
 born: { edtf: "908", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa" }
-died: { edtf: "968", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa" }
+died: { edtf: "968", hijri: "0357", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Khulafa. The TDV İslâm Ansiklopedisi article 'MÜTTAKĪ-LİLLÂH' by Ahmet Güner (https://islamansiklopedisi.org.tr/muttaki-lillah, read 1 December 2026) gives Sha'ban 357 (July 968), after twenty-five years in custody following his removal, with burial at Harim al-Tahiri in western Baghdad; the Hijri year is the one the article prints.", sources: [source/tdv-muttaki-lillah] }
 relations:
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/al-radi-billah, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/raqqa, note: "Place association from the person's nisba/name ⁦(الرقي)⁩; denotes association, not proven residence.", sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi], confidence: low }
+  - { type: buried_in, target: place/baghdad, sources: [source/tdv-muttaki-lillah] }
 story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate, start: { edtf: "940", calendar: julian, precision: year }, end: { edtf: "944", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
