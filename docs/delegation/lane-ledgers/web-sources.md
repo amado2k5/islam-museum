@@ -304,3 +304,13 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-openiti-1 | abu-yala-al-farra -> 0458AbuYaclaIbnFarra (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-ahkam-al-sultaniyya-abu-yala 0458AbuYaclaIbnFarra.AhkamSultaniyya
 2026-11-30 | web-openiti-1 | ahmad-al-hashimi -> 1362AhmadHashimi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/jawahir-al-balagha 1362AhmadHashimi.JawahirBalagha; work/mizan-al-dhahab 1362AhmadHashimi.MizanDhahab
 2026-11-30 | web-openiti-1 | al-ashari -> 0324Ashcari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-ibana-ashari 0324Ashcari.Ibana; work/maqalat-islamiyyin 0324Ashcari.MaqalatIslamiyyin
+2026-11-30 | web-openiti-2 | al-baghdadi-abd-al-qahir-ibn-tahir -> 0429IbnTahirBaghdadi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-farq-bayna-al-firaq 0429IbnTahirBaghdadi.FarqBaynaFiraq
+2026-11-30 | web-openiti-2 | al-baladhuri -> 0279Baladhuri (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ansab-al-ashraf 0279Baladhuri.AnsabAshraf; work/futuh-buldan 0279Baladhuri.FutuhBuldan
+2026-11-30 | web-openiti-2 | al-baqillani -> 0403AbuBakrBaqillani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/ijaz-al-quran-baqillani 0403AbuBakrBaqillani.IcjazQuran; work/al-insaf-baqillani 0403AbuBakrBaqillani.Insaf
+2026-11-30 | web-openiti-2 | al-battani -> 0317IbnJabirBattani (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-zij-al-sabi 0317IbnJabirBattani.Zij
+2026-11-30 | web-openiti-2 | al-baydawi-abd-allah-ibn-umar -> 0685NasirDinBaydawi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/anwar-al-tanzil 0685NasirDinBaydawi.AnwarTanzil
+2026-11-30 | web-openiti-2 | al-bazzar-abu-bakr-ahmad-ibn-amr -> 0292AbuBakrBazzar (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/musnad-al-bazzar 0292AbuBakrBazzar.BahrZakhkhar
+2026-11-30 | web-openiti-2 | al-bukhari -> 0256Bukhari (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-tarikh-al-kabir 0256Bukhari.TarikhKabir
+2026-11-30 | web-openiti-2 | al-dhahabi -> 0748Dhahabi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/mizan-al-itidal 0748Dhahabi.MizanIctidal; work/siyar-alam-nubala 0748Dhahabi.SiyarAclamNubala; work/tarikh-islam-dhahabi 0748Dhahabi.TarikhIslam
+2026-11-30 | web-openiti-2 | al-ghazali-abu-hamid -> 0505Ghazali (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-iqtisad-fil-itiqad 0505Ghazali.Iqtisad
+2026-11-30 | web-openiti-2 | al-hakim-al-nisaburi -> 0405HakimNaysaburi (year + title match, OpenITI_metadata_2025-1-9.tsv); works: work/al-mustadrak-ala-al-sahihayn 0405HakimNaysaburi.Mustadrak
