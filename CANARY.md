@@ -14,6 +14,8 @@ open a new block on top with the new version and today's date.
 ---
 
 ## v3.1.0 — 2026-11-30
+### Data
+- **Kastamonu Province now carries a second, cited source from the iDAI.gazetteer.** It is tied to the gazetteer's own administrative-unit record, so it no longer rests on a single Wikidata line. Its existing coordinates and sources stay as they were.
 ### Fixed
 - **The Golden Age's sheets take the keyboard with them.** Help, the chapter brief and the end of a chapter now put focus on their first control when they open, so the first Tab stays inside the sheet (found by the release check of 1 December 2026).
 - **The Time Browser's full list no longer shows a sourcing marker.** A record's "(needs_source)" note, kept in the data as an honest sourcing annotation, reached the text of the Time Browser's "all" pages (Zakariyya's summary), and the whole-site check stopped the build. The Time Browser now strips these markers the way every other page does.
