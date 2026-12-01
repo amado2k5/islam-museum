@@ -11,8 +11,8 @@ roles: [scholar, writer]
 wings: [people]
 periods: [period/contemporary-era]
 regions: [egypt-nile]
-born: { edtf: "1917", hijri: "1336", calendar: gregorian, precision: year, status: historical, note: "ولدت سنة 1336هـ الموافق سنة 1917م، بقلمه في خطبه ج1 ص 13", sources: [source/khutab-al-ghazali-dar-al-itisam-vol1] }
-died: { edtf: "1996", precision: year, status: tradition, derived: true }
+born: { edtf: "1917", hijri: "1336", calendar: gregorian, precision: year, status: historical, note: "ولدت سنة 1336هـ الموافق سنة 1917م، بقلمه في خطبه ج1 ص 13. The TDV İslâm Ansiklopedisi article 'MUHAMMED el-GAZZÂLÎ' by Muhammed 'İmare (https://islamansiklopedisi.org.tr/muhammed-el-gazzali, read 1 December 2026) gives 22 September 1917, in the village of Naklat al-Inab in the Buhayra province of Egypt; the Gregorian year agrees, and the Hijri year held here, from his own writing, is kept; the article's reading is recorded beside it.", sources: [source/khutab-al-ghazali-dar-al-itisam-vol1] }
+died: { edtf: "1996-03-09", hijri: "1416-10-18", precision: day, status: tradition, derived: true, note: "Day from the TDV İslâm Ansiklopedisi article 'MUHAMMED el-GAZZÂLÎ' by Muhammed 'İmare (https://islamansiklopedisi.org.tr/muhammed-el-gazzali, read 1 December 2026): 9 March 1996, in Riyadh during a meeting he was attending, with burial in al-Baqi' in Medina; the year agrees with the earlier date. The Hijri date is a tabular conversion (derived). The place of death linked here is kept.", sources: [source/tdv-muhammed-el-gazzali] }
 provenance:
   layer: own-research
   source: "الإسلام والمناهج الاشتراكية، نهضة مصر، الطبعة الرابعة، 2005 ⁦(صفحة العنوان p2 ودراسة p5)⁩. تاريخ الميلاد والوفاة لم يرد في الكتاب ولم يُضف: يحتاج إلى مصدرين."
@@ -21,9 +21,10 @@ provenance:
   run: "lib-exp-batch-1"
 relations:
   - { type: authored, target: work/khutab-muhammad-al-ghazali, sources: [source/khutab-al-ghazali-dar-al-itisam-vol1] }
-  - { type: born_in, target: place/nekla-el-enab, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q12248881)" }
+  - { type: born_in, target: place/nekla-el-enab, sources: [source/wikidata, source/tdv-muhammed-el-gazzali], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q12248881)" }
   - { type: died_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q5806)" }
-sources: [source/islam-wal-manahij-nahdat-misr-2005, source/al-aalam, source/assabile-omar-abdelkafy, source/khutab-al-ghazali-dar-al-itisam-vol1, source/wikipedia-king-faisal-prize-en, source/viaf-cluster-110015800]
+  - { type: buried_in, target: place/al-baqi, sources: [source/tdv-muhammed-el-gazzali] }
+sources: [source/islam-wal-manahij-nahdat-misr-2005, source/al-aalam, source/assabile-omar-abdelkafy, source/khutab-al-ghazali-dar-al-itisam-vol1, source/wikipedia-king-faisal-prize-en, source/viaf-cluster-110015800, source/tdv-muhammed-el-gazzali]
 honours:
   - { award: award/king-faisal-prize, category: service-to-islam, result: won, year: 1989, sources: [source/wikipedia-king-faisal-prize-en] }
 external_ids:
