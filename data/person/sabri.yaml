@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/tdv-sabri]
 external_ids:
   wikidata: Q136099396
 provenance:
@@ -31,6 +31,8 @@ provenance:
 status:
   review: draft
   completeness: 1
-died: { edtf: "1645~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q136099396 (P570, a statement with a reference), item revision 2559596581.", sources: [source/wikidata] }
+died: { edtf: "1645", hijri: "1055", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q136099396 (P570, a statement with a reference), item revision 2559596581. The TDV İslâm Ansiklopedisi article 'SABRÎ' by Sadık Erdem (https://islamansiklopedisi.org.tr/sabri, read 1 December 2026) prints 1055 (1645) in its heading and says that he died at Istanbul and was buried near the Emir Buhari lodge outside Edirnekapi, while Mehmed Süreyya puts his grave at Eyüp.", sources: [source/tdv-sabri, source/wikidata] }
 relations:
   - { type: lived_in, target: place/sabra, confidence: low, note: "Association inferred from the nisba 'صبري'; specific birthplace or residence is not individually documented.", sources: [source/al-aalam] }
+  - { type: born_in, target: place/edirne, sources: [source/tdv-sabri] }
+  - { type: died_in, target: place/istanbul, sources: [source/tdv-sabri] }
