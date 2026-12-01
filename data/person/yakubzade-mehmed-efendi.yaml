@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/al-aalam]
+died: { edtf: "1666-11-15", hijri: "1077-05-17", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136093621 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mehmed-efendi-yakubzade), item revision 2462225137, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 relations:
   - { type: lived_in, target: place/ottoman-empire, confidence: low, note: "Ottoman-era figure of the Anatolia-Balkans world (regions: anatolia-balkans); no specific city attested in consulted sources.", sources: [source/al-aalam] }
 external_ids:

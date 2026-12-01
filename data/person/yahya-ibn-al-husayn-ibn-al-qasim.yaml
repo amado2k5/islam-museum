@@ -19,6 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/gunpowder-empires]
+born: { edtf: "1626", hijri: "1035", calendar: gregorian, precision: year, note: "From Wikidata Q141150165 (P569, a statement with a reference: P854=https://www.ibnalarabi.com/tarajim/tarjamat.php?id=7417), item revision 2563907739, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+died: { edtf: "1687", hijri: "1099", calendar: gregorian, precision: year, note: "From Wikidata Q141150165 (P570, a statement with a reference: P854=https://www.ibnalarabi.com/tarajim/tarjamat.php?id=7417), item revision 2563907739, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/yemen-region, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q2152974)" }
 sources: [source/al-aalam, source/wikidata]

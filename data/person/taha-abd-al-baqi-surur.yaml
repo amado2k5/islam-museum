@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/modern-era]
+born: { edtf: "1897", calendar: gregorian, precision: year, note: "From Wikidata Q100259832 (P569, a statement with a reference: P248=Q36578), item revision 2574630764, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1962", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli) Confirmed on 13 November 2026 against Wikidata Q100259832 (P570, a statement with a reference), item revision 2547113204.", sources: [source/wikidata] }
 relations:
   - { type: died_in, target: place/cairo, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q85)" }
