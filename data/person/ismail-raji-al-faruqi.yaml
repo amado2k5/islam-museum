@@ -17,24 +17,31 @@ summary:
 roles: [philosopher, professor]
 wings: [people]
 born:
-  edtf: "1921"
+  edtf: "1921-01-21"
+  hijri: "1339-05-11"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-ismail-raji-al-faruqi]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'FÂRÛKĪ, İsmâil Râcî' by İlhan Kutluer (https://islamansiklopedisi.org.tr/faruki-ismail-raci, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-faruki-ismail-raci, source/wikipedia-ismail-raji-al-faruqi]
 died:
-  edtf: "1986"
+  edtf: "1986-05-27"
+  hijri: "1406-09-18"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-ismail-raji-al-faruqi]
-relations: []
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'FÂRÛKĪ, İsmâil Râcî' by İlhan Kutluer (https://islamansiklopedisi.org.tr/faruki-ismail-raci, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-faruki-ismail-raci, source/wikipedia-ismail-raji-al-faruqi]
+relations:
+  - { type: born_in, target: place/yafa, sources: [source/tdv-faruki-ismail-raci] }
 faith:
   - value: unknown
     basis: unknown
     note: "Public figure within the Muslim world; Palestinian-American scholar of Islam. No sourced renunciation. The subject is Muslim by self-description and public context; no school or tradition is stated, so the value is recorded as unknown."
     sources: [source/wikipedia-ismail-raji-al-faruqi]
-sources: [source/wikipedia-ismail-raji-al-faruqi]
+sources: [source/wikipedia-ismail-raji-al-faruqi, source/tdv-faruki-ismail-raci]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
