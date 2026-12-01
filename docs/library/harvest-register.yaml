@@ -2685,9 +2685,9 @@ books:
     physical: {pages: 128}
     ocr: {state: complete, failed_pages: 128, unzipped_location: ocr/al-azhar-magmaa/كتاب حجة الله على خليقته.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-128]}
+    ingestion: {state: ingested, graph_ids: [work/hujjat-allah-ala-khaliqatihi, source/hujjat-allah-ala-khaliqatihi-azhar-2025]}
+    completion: ingested
     unverified:
     - author
     - edition
