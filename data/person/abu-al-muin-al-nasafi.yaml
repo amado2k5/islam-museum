@@ -20,7 +20,7 @@ wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
 themes: [creed, sects-and-schools]
-sources: [source/shadharat-dhahab, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/shadharat-dhahab, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-nesefi-ebul-muin]
 external_ids:
   wikidata: Q25451679
   viaf: "69239686"
@@ -33,8 +33,10 @@ provenance:
 status:
   review: draft
   completeness: 1
-died: { edtf: "1114", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Qurashi, al-Jawahir al-Mudiyya; al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q25451679 (P570, a statement with a reference), item revision 2555646545.", sources: [source/wikidata] }
+born: { edtf: "1047", hijri: "0438", calendar: julian, precision: year, status: historical, note: "From the TDV İslâm Ansiklopedisi article 'NESEFÎ, Ebü’l-Muîn' by Yusuf Şevki Yavuz (https://islamansiklopedisi.org.tr/nesefi-ebul-muin, read 1 December 2026): born in 438 (1047) at Nasaf.", sources: [source/tdv-nesefi-ebul-muin] }
+died: { edtf: "1114", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Qurashi, al-Jawahir al-Mudiyya; al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q25451679 (P570, a statement with a reference), item revision 2555646545. The TDV İslâm Ansiklopedisi article 'NESEFÎ, Ebü’l-Muîn' by Yusuf Şevki Yavuz (https://islamansiklopedisi.org.tr/nesefi-ebul-muin, read 1 December 2026) gives 25 Dhu al-Hijja 508 (22 May 1115), as related by Najm al-Din al-Nasafi, most probably at Bukhara; its heading prints 508/1115. The tabular conversion of that day gives 22 May 1115 (Julian). The value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/samarqand, note: "al-Zirikli: he was in Samarqand.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/bukhara, note: "al-Zirikli: he settled in Bukhara.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/nasaf, note: "Place association from the person's nisba/name ⁦(النسفي)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: born_in, target: place/nasaf, sources: [source/tdv-nesefi-ebul-muin] }

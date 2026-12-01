@@ -19,12 +19,14 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1420", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw al-Lami (al-Sakhawi) Agrees with Wikidata Q4117458 (P569, a statement without a reference), item revision 2555883559, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1520", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw al-Lami (al-Sakhawi) Confirmed on 13 November 2026 against Wikidata Q4117458 (P570, a statement with a reference), item revision 2555883559.", sources: [source/wikidata] }
+born: { edtf: "1420", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw al-Lami (al-Sakhawi) Agrees with Wikidata Q4117458 (P569, a statement without a reference), item revision 2555883559, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'ZEKERİYYÂ el-ENSÂRÎ' by Ahmet Özel and Cengiz Kallek (https://islamansiklopedisi.org.tr/zekeriyya-el-ensari, read 1 December 2026) gives 824 (1421), at Suneyka between Bilbeis and Abbasiya in the east of Egypt, after Ibn Iyas and Ibn al-Himsi; it adds that al-Ghazzi, from his father, records 823 (1420) and that al-Sakhawi gives 826 (1423). The value here, which matches al-Ghazzi's reading, is kept.", sources: [source/wikidata] }
+died: { edtf: "1520-11-14", hijri: "0926-12-03", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-Daw al-Lami (al-Sakhawi) Confirmed on 13 November 2026 against Wikidata Q4117458 (P570, a statement with a reference), item revision 2555883559. Day from the TDV İslâm Ansiklopedisi article 'ZEKERİYYÂ el-ENSÂRÎ' by Ahmet Özel and Cengiz Kallek (https://islamansiklopedisi.org.tr/zekeriyya-el-ensari, read 1 December 2026): Wednesday 3 Dhu al-Hijja 926 (14 November 1520), at Cairo, as recorded by Ibn Iyas, who attended his funeral; the article rejects al-Ghazzi's 3 Dhu al-Qa'da, the 4 Dhu al-Hijja of al-Shamma' and al-Aydarus, and al-Aydarus's year 925. The year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-zekeriyya-el-ensari, source/wikidata] }
 relations:
   - { type: born_in, target: place/al-hilmiyya, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q12201430)" }
-  - { type: died_in, target: place/cairo, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q85)" }
-sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/biblissima, source/wikidata]
+  - { type: died_in, target: place/cairo, sources: [source/wikidata, source/tdv-zekeriyya-el-ensari], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q85)" }
+  - { type: lived_in, target: place/cairo, sources: [source/tdv-zekeriyya-el-ensari] }
+  - { type: buried_in, target: place/al-qarafa, sources: [source/tdv-zekeriyya-el-ensari] }
+sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/biblissima, source/wikidata, source/tdv-zekeriyya-el-ensari]
 external_ids:
   wikidata: Q4117458
   biblissima: "Q293"
