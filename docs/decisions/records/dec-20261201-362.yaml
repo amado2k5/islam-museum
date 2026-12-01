@@ -1,0 +1,45 @@
+id: dec-20261201-362
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: f764fba7f552
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "content"
+mode: "autonomous"
+question: "In 'Risala fi Ithbat Sifat al-Kalam' the author and the edition use disparaging labels for other groups: a historical sketch that calls the views of early sects deviant and names a Jewish convert as the origin of one of them, a note saying the Hanbalis of the debate are people Ahmad ibn Hanbal is free of, a line citing a report about them as proof of their ignorance, the remark that the views of three groups count for nothing, a line that Christians became unbelievers by adding eternals, the foreword's quotation calling critics of kalam devils, and an editors' note saying al-Adud took his view from the Hashwiyya. Should the work page report these, or report each school's position and argument neutrally and leave the labels out?"
+options:
+  - "report positions and arguments neutrally, attribute the author's conclusions to him, leave the labels and characterisations out"
+  - "report the labels, attributed to the author, the foreword and the editors"
+evidence:
+  - "p. 22: the account of Abd Allah ibn Saba and of rafd at Siffin as 'أول عقائد الزيغ'"
+  - "p. 60 n. 1: 'وهو وأصحابه برآء منهم'"
+  - "p. 61: 'وكفى شاهدا على جهلهم'"
+  - "p. 65: 'ولا عبرة بكلام الحشوية والكرامية والحنابلة'"
+  - "p. 34: 'وقد كفرت النصارى بزيادة قديمين'"
+  - "p. 7 (foreword quoting al-Sanusi): 'فهو شيطان إنس'"
+  - "p. 112 n. 1: al-Adud's view 'سرى إليه من الحشوية'"
+  - "precedents: microsd-sifat-al-kalam-1, microsd-bidayat-al-murid-1, microsd-buhuth-islamiyya-1"
+status: decided
+step: rule
+decision: "a person's tradition/madhhab/sect is attested only by cited biographical evidence, in descending strength: explicit self-designation; an explicit rijal/tabaqat label («حنفي»/«شافعي»/«شيعي»/«معتزلي»…); inclusion in a single-school tabaqat; the person's own works; rijal-corpus membership and narrator relations; teachers/students/isnads; geography/era as context only, never proof. A judge, model or dataset recommendation (local LLM, islamlab, Wikidata, any aggregator) is a proposal, never an attestation — it may corroborate but cannot satisfy the source requirement alone, and disagreements are audited harder than agreements. Contested markers («يُرمى بالتشيع», «مائل إلى», accusation tags) stay contested/unverified — never flatten to a definitive label. Name, family, birthplace and assumed milieu never count. Doubt resolves to unknown/unverified."
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-tradition-attestation): docs/decisions/tradition-taxonomy.md (evidence hierarchy + defect-tag vocabulary, Muse+Gemini research merged 8 Nov 2026) + rule-faith-two-source + rule-faith-basis."
+rule: "docs/decisions/tradition-taxonomy.md (evidence hierarchy + defect-tag vocabulary, Muse+Gemini research merged 8 Nov 2026) + rule-faith-two-source + rule-faith-basis"
+rule_id: "rule-tradition-attestation"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-tradition-attestation
+chain:
+  depth: 0
+  root_id: "rule:rule-tradition-attestation"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "fa60778479d3bc8e"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-tradition-attestation"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
