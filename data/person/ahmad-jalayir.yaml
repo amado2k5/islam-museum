@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq, persia-central-asia]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/alam-zirikli-dar-al-ilm-2002, source/bosworth-new-islamic-dynasties-1996, source/nomisma]
+sources: [source/alam-zirikli-dar-al-ilm-2002, source/bosworth-new-islamic-dynasties-1996, source/nomisma, source/tdv-ahmed-celayir]
 external_ids:
   wikidata: Q1070476
   nomisma: "sultan_ahmad_ibn_uways"
@@ -32,7 +32,7 @@ provenance:
 status:
   review: draft
   completeness: 3
-died: { hijri: "0813", edtf: "1410", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica; al-A'lam vol. 1 p. 101 gives 813 AH = 1410 CE, agreeing.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+died: { hijri: "0813", edtf: "1410", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica; al-A'lam vol. 1 p. 101 gives 813 AH = 1410 CE, agreeing. The TDV İslâm Ansiklopedisi article 'AHMED CELÂYİR' by Faruk Sümer (https://islamansiklopedisi.org.tr/ahmed-celayir, read 1 December 2026) prints 813 (1410) in its heading and says that Qara Yusuf defeated and killed him in the battle near the village of Asad by Tabriz (1410).", sources: [source/tdv-ahmed-celayir, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: died_in, target: place/baghdad, note: "al-Zirikli, al-A'lam, vol. 1 p. 101: captured and strangled at Baghdad", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/tabriz, note: "al-Zirikli, al-A'lam, vol. 1 p. 101: he grew up in Tabriz", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }

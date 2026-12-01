@@ -1,0 +1,31 @@
+id: dec-20261201-425
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 996a5b4ef86d
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "The cataloguing page of this 2025 edition prints legal deposit 2025/30440 and ISBN 978-977-205-745-0, which are exactly the numbers printed on the cataloguing page of a different book in the same series, Madkur's treatise on al-Hajj 52, already recorded as source/tafsir-wa-ma-arsalna-azhar-2025. Should the new source record carry that ISBN in its ISBN field, or leave the field empty and record both numbers as printed in the reliability note with the duplication flagged?"
+options:
+  - "leave the ISBN field empty; record deposit and ISBN as printed in the reliability note and flag that the same numbers are printed for azhar-063"
+  - "put the ISBN in the field as printed"
+evidence:
+  - "azhar-064 p. 2 (page image): رقم الإيداع 2025/30440؛ الترقيم الدولي 978-977-205-745-0؛ عدد الصفحات 119"
+  - "azhar-063 p. 2 (page image): the same deposit number and ISBN, 96 pages"
+  - "source/tafsir-wa-ma-arsalna-azhar-2025 on main carries ISBN 978-977-205-745-0"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.783,"top_precedent_id":"ruling-docs-delegation-library-tafsir-tabari-shakir-md-52","top_precedent_status":"founder-ruled","founder_resolution":null,"founder_override":false,"calibration_weight":1}

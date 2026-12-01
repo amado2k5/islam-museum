@@ -2267,9 +2267,9 @@ books:
     physical: {pages: 119}
     ocr: {state: complete, failed_pages: 119, unzipped_location: ocr/al-azhar-magmaa/رسالة في تفسير قوله وعنده مفاتح الغيب.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-119]}
+    ingestion: {state: ingested, graph_ids: [work/tafsir-wa-indahu-mafatih-al-ghayb-shamikh, source/tafsir-wa-indahu-mafatih-al-ghayb-azhar-2025, person/ahmad-abd-al-raziq-shamikh]}
+    completion: ingested
     unverified:
     - author
     - edition

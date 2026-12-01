@@ -1,8 +1,8 @@
 id: person/al-qadi-al-fadil
 class: person
 label: { ar: "القاضي الفاضل", en: "al-Qadi al-Fadil", fr: "al-Qadi al-Fadil", es: "al-Qadi al-Fadil", ur: "القدی الفاضل" }
-born: { edtf: "1140", hijri: "0535", calendar: julian, precision: year, status: tradition, derived: true, note: "مولده في المحرم سنة ثلاث وثلاثين وخمسمائة بالقاهرة {cite:wafayat-ayan}." }
-died: { edtf: "1200", hijri: "0596", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ليلة الأربعاء سابع شهر ربيع الآخر سنة ست وتسعين وخمسمائة بالقاهرة فجأة ودفن في تربته سفح المقطم في القرافة الصغرى، وقرأ ابن خلكان تاريخ وفاته على الرخام المخيط حول القبر {cite:wafayat-ayan}." }
+born: { edtf: "1140", hijri: "0535", calendar: julian, precision: year, status: tradition, derived: true, note: "مولده في المحرم سنة ثلاث وثلاثين وخمسمائة بالقاهرة {cite:wafayat-ayan}. The TDV İslâm Ansiklopedisi article 'KĀDÎ el-FÂZIL' by Ramazan Şeşen (https://islamansiklopedisi.org.tr/kadi-el-fazil, read 1 December 2026) gives 15 Jumada al-Akhira 529 (2 April 1135), at Ascalon; the value here is kept and the article's reading is recorded beside it." }
+died: { edtf: "1200-01-26", hijri: "0596-04-07", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ليلة الأربعاء سابع شهر ربيع الآخر سنة ست وتسعين وخمسمائة بالقاهرة فجأة ودفن في تربته سفح المقطم في القرافة الصغرى، وقرأ ابن خلكان تاريخ وفاته على الرخام المخيط حول القبر {cite:wafayat-ayan}. Day from the TDV İslâm Ansiklopedisi article 'KĀDÎ el-FÂZIL' by Ramazan Şeşen (https://islamansiklopedisi.org.tr/kadi-el-fazil, read 1 December 2026): 7 Rabi' al-Akhir 596 (26 January 1200), at Cairo, with burial in the Lesser Qarafa at the foot of the Muqattam; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-kadi-el-fazil] }
 summary:
   ar: "أبو علي عبد الرحيم بن القاضي الأشرف بهاء الدين علي اللخمي العسقلاني المولد المصري الدار، المعروف بالقاضي الفاضل الملقب مجير الدين؛ وزر للسلطان صلاح الدين في صناعة الإنشاء وفاق المتقدمين وله فيه الغرائب مع الإكثار، ومسودات رسائله في المجلدات؛ وبنى بالقاهرة مدرسة بدرب ملوخية استفتح التدريس بها سنة اثنتين وخمسمائة؛ وتوفي بالقاهرة ليلة الأربعاء سابع ربيع الآخر سنة ست وتسعين وخمسمائة ودفن في تربته سفح المقطم بالقرافة الصغرى {cite:wafayat-ayan}."
   en: "al-Qadi al-Fadil Abd al-Rahim al-Baysani (535–596) — Salah al-Din's chancellor of correspondence, master of insha'; built a madrasa at Darb Malukhiya; Ibn Khallikan visited his grave at Muqattam {cite:wafayat-ayan}."
@@ -24,7 +24,7 @@ provenance:
 external_ids:
   wikidata: Q11903820
   viaf: "75448604"
-sources: [source/wafayat-ayan, source/wikidata]
+sources: [source/wafayat-ayan, source/wikidata, source/tdv-kadi-el-fazil]
 status: { review: published, completeness: 3 }
 occupations:
   - job: job/vizier
@@ -33,4 +33,4 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/wafayat-ayan]
 relations:
-  - { type: died_in, target: place/cairo, note: "From text: توفي بالقاهرة ليلة الأربعاء سابع ربي", sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/cairo, note: "From text: توفي بالقاهرة ليلة الأربعاء سابع ربي", sources: [source/wafayat-ayan, source/tdv-kadi-el-fazil] }

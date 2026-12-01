@@ -1,0 +1,33 @@
+id: dec-20261201-423
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 038dcc4a20d4
+lane: "microsd-books"
+class: "identity"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "Should a new person record be created for Ahmad Abd al-Raziq Shamikh, author of a 1351 AH treatise on al-An'am 59 presented for al-Azhar's specialisation examination, with roles scholar, faith and school left unset, and every fact cited to the 2025 Islamic Research Academy edition, which is the only source found for him?"
+options:
+  - "create person/ahmad-abd-al-raziq-shamikh (faith and school unset, one source)"
+  - "do not create a person record; name him in the work prose only"
+evidence:
+  - "no existing record: data/person has no entry with the name شامخ; no alias found"
+  - "title page p. 1: 'تأليف الأستاذ الشيخ أحمد عبد الرازق شامخ من علماء الأزهر الشريف'"
+  - "p. 11 n. 1: the editors found no biography of him in the sources available to them, except that he was in the tafsir and hadith branch of the Faculty of Usul al-Din in Cairo and finished the treatise in 1351 AH"
+  - "p. 19: he wrote it for the final examination of al-Azhar's specialisation section, tafsir and hadith branch"
+  - "precedent: person/muhammad-muhammad-madkur (azhar-063, same series; created with faith unset under dec-20261201-405)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.834,"top_precedent_id":"ruling-docs-delegation-library-tafsir-tabari-shakir-md-52","top_precedent_status":"founder-ruled","founder_resolution":null,"founder_override":false,"calibration_weight":1}
