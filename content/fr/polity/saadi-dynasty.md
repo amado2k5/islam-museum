@@ -2,11 +2,29 @@
 id: polity/saadi-dynasty
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/polity/saadi-dynasty.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/en/polity/saadi-dynasty.md"}
 ---
-## Vue d'ensemble
-La dynastie Saadi, une maison régnante fondée en 1549 ap. J.-C. et qui prit fin en 1659 ap. J.-C. {cite:wikidata}
+## Aperçu
+Les Sa'diens, ou Banu Sa'd, furent une dynastie chérifienne qui régna sur le Maroc du milieu du Xe/XVIe siècle jusque vers 1070/1659, selon l'article « Sa'dids » de l'Encyclopaedia of Islam, deuxième édition. L'article rapporte que les Banu Sa'd affirmaient venir à l'origine de Yanbu' dans la Tihama du Hijaz et descendre du Prophète, et il dit que, quelle que soit leur origine, ils portaient le titre de chérif. Ils entrèrent dans l'histoire du Maroc au début du Xe/XVIe siècle, alors que la dernière dynastie régnante d'origine berbère, les Banu Wattas, était en déclin. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
 
-## Non couvert ici
-Les deux dates proviennent de Wikidata, et c'est une seule source ; une seconde source est nécessaire. Les données ne contiennent ni sultans ni événements jusqu'à présent.
+## Origines et fondation
+À partir du VIIIe/XIVe siècle, les Banu Sa'd vécurent dans la vallée du Drâa, à Tagmadart, puis, au siècle suivant, s'établirent dans le Sous, à Tidsi. Le premier d'entre eux à jouer un rôle politique fut Abu 'Abd Allah Muhammad b. 'Abd al-Rahman al-Qa'im bi-amr Allah, homme pieux et disciple de al-Jazuli, qui jouissait d'un réel prestige auprès des tribus voisines ; il fut nommé en 916/1510 chef de la guerre sainte contre les Portugais établis à Agadir. Après sa mort en 923/1517-1518, ses deux fils se partagèrent son pouvoir : Ahmad al-A'raj au nord de l'Atlas, et Muhammad al-Shaykh dans le Sous ; l'article considère ces deux hommes comme les véritables fondateurs de la dynastie sa'dienne, première dynastie chérifienne à prendre le pouvoir au Maroc. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
+
+En 930/1524, les deux chérifs s'emparèrent de [[place/marrakesh|Marrakech]], tuant l'amir hintata qui la tenait ; al-A'raj devint le chef du nouvel État avec Marrakech pour capitale, et la tombe d'al-Jazuli y fut transférée. En 1530, Wattassides et Sa'diens convinrent d'une frontière entre leurs deux royaumes, de Umm al-Rabi' à l'oued al-'Abid ; en 1537, les chérifs prirent le Tafilalt. En 948/1541, Muhammad al-Shaykh prit [[place/agadir|Agadir]] aux Portugais ; une querelle avec son frère au sujet du butin s'acheva en 950/1543 par l'exil d'al-A'raj au Tafilalt. {cite:encyclopaedia-of-islam-2 vol. 8 p. 723}
+
+## La conquête du Maroc
+Muhammad al-Shaykh prit [[place/fes|Fès]] en janvier 1549 et devint le seul maître du Maroc ; les Portugais abandonnèrent alors Arzila et al-Qasr al-Saghir. Une armée chérifienne entra à Tlemcen le 23 Jumada I 957/9 juin 1550, mais en février 1551 l'armée du pacha d'Alger s'en empara et la ville resta sous contrôle ottoman ; la Moulouya devint la frontière entre le Maroc et la régence d'Alger. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+Muhammad al-Shaykh fut assassiné par l'un de ses gardes turcs le 29 Dhu 'l-Qa'da 964/23 octobre 1557, et al-A'raj fut exécuté à Marrakech à peu près à la même époque ; son fils 'Abd Allah al-Ghalib bi-llah lui succéda. L'article affirme qu'al-Ghalib mena une politique hostile aux Turcs et maintint la paix avec l'Espagne, ce qui lui valut l'hostilité des cheikhs des zawiya, dont l'influence grandissait dans tout le Maghreb. Il mourut en 981/1574. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## La bataille des trois rois
+Son oncle 'Abd al-Malik entra à Fès le 10 Dhu 'l-Hijja 983/11 mars 1576 avec une force turco-algérienne, tandis que son neveu Muhammad obtint le soutien de princes chrétiens, surtout du roi du Portugal, don Sébastien. Le 4 août 1578, près de l'oued al-Makhazin, les deux prétendants marocains et le roi du Portugal périrent dans la bataille connue sous le nom de bataille des trois rois ; l'article affirme qu'elle suscita au Maroc une vague de conscience nationale. Le vainqueur fut un autre frère d'al-Ghalib, [[person/ahmad-al-mansur-al-sadi|Ahmad al-Mansur]], qui devint sultan. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## Le règne d'Ahmad al-Mansur
+L'article juge son règne l'un des plus importants et des plus longs de l'histoire marocaine. Il réorganisa le pays et établit des relations diplomatiques avec l'Empire ottoman, l'Espagne, le Portugal et l'Angleterre ; en 993/1585, des marchands anglais fondèrent la Barbary Company. En 1591, le pacha Jawdar, à la tête de troupes chérifiennes, entra à Gao puis à Tombouctou, et en 994/1596 le Soudan occidental était sous domination sa'dienne, versant chaque année à Marrakech un tribut d'or soudanais. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724}
+
+## Division et chute
+Après la mort d'Ahmad de la peste, ses fils Zaydan et Abu Faris furent proclamés sultans à Fès et à Marrakech, et un troisième, al-Ma'mun, se fit proclamer à Fès en 1604, ce qui ouvrit les guerres fratricides qui conduisirent à la dissolution de la dynastie. Al-Ma'mun céda Larache à l'Espagne en échange de son aide, et les troupes espagnoles y entrèrent le 20 novembre 1610 ; l'article affirme que cela lui fit perdre toute chance de regagner son trône, et il fut assassiné en 1022/1613. En 1021/1612, le chef religieux Abu Mahalli attaqua Zaydan, qui s'enfuit à Safi avec soixante-treize caisses de livres arabes chargées sur un navire français que les Espagnols arrêtèrent et déclarèrent butin de guerre ; les livres furent ensuite déposés à l'Escurial. Les cheikhs des zawiya et l'arrivée des morisques expulsés d'Espagne, qui établirent à Rabat une république indépendante, rendirent l'autorité de Zaydan largement théorique ; il mourut en 1036/1627. {cite:encyclopaedia-of-islam-2 vol. 8 p. 724-725}
+
+Le dernier souverain sa'dien, Ahmad al-'Abbas, fut assassiné en 1069/1659. Le Maroc fut alors disputé entre les chorfa du Tafilalt, les 'Alawides et les Dila'iyya de l'Atlas ; ces derniers furent défaits de manière décisive en 1079/1668 et les [[polity/alawi-dynasty-morocco|'Alawides]] succédèrent aux Sa'diens. L'article affirme que les premiers chérifs furent des hommes d'État éminents qui encouragèrent la vie culturelle et artistique, et que Marrakech conserve encore des monuments religieux de la période : les mosquées de Bab Dukkala et des Mouassin, le tombeau d'al-Jazuli, la medersa Ben Youssef et les mausolées sa'diens. {cite:encyclopaedia-of-islam-2 vol. 8 p. 725}

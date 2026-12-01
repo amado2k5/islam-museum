@@ -1,0 +1,24 @@
+---
+id: polity/sayyid-dynasty-delhi
+lang: id
+source_lang: ar
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/ar/polity/sayyid-dynasty-delhi.md"}
+---
+## Ringkasan
+Sayyid adalah dinasti raja-raja Indo-Muslim di [[place/delhi|Delhi]] yang menyusul Tughluq dan mendahului Lodi, dan memerintah Delhi sekitar tiga puluh tujuh tahun, 817-855 H/1414-1451 M, menurut artikel "Sayyids" dalam Encyclopaedia of Islam edisi kedua. Empat penguasa termasuk di dalamnya: Khidr Khan (817-824 H/1414-1421 M), Mubarak Syah (824-837 H/1421-1434 M), Muhammad bin Farid (837-847 H/1434-1443 M), dan 'Ala' al-Din 'Alam Syah (847-855 H/1443-1451 M). {cite:encyclopaedia-of-islam-2 vol. 9 p. 118}
+
+## Nasab dan kebangkitan
+Artikel itu menyatakan bahwa klaim mereka atas nasab sayyid tampaknya dikarang dengan cerdik untuk memperkuat kedudukan mereka, karena tidak ada dukungan ras atau oligarki. Sejarawan sezaman, pengarang Tarikh-i Mubarak-Syahi, memberi dua alasan bagi klaim itu, yang oleh artikel itu dinilai lemah: bahwa Sayyid Jalal al-Din Bukhari, seorang wali Suhrawardi terkemuka dari Multan, pernah menyebut ayah Khidr, Malik Sulayman, sebagai sayyid, dan bahwa Khidr memiliki sifat-sifat moral seorang sayyid. {cite:encyclopaedia-of-islam-2 vol. 9 p. 118}
+
+Khidr Khan adalah putra Malik Sulayman, yang merupakan anak angkat Malik Nasir al-Mulk Mardan Dawlat, seorang amir berpengaruh pada masa Firuz Syah Tughluq. Di bawah Tughluq akhir, Khidr menjadi muqta' Multan tetapi dicopot pada 798 H/1395-1396 M setelah bertengkar dengan Sarang Khan, saudara Mallu Iqbal Khan. Ketika [[person/timur-lang|Timur]] menduduki Delhi, ia menyerahkan pemerintahannya kepada Khidr, dan ketika berangkat, ia juga mempercayakan Multan dan Dipalpur kepadanya. Khidr memasuki Siri pada 17 Rabi' I 817 H/6 Juni 1414 M dan naik takhta; tujuh tahun pemerintahannya sebagian besar dihabiskan untuk memadamkan pemberontakan dan menangani para bangsawan yang membangkang. Ia puas dengan gelar Rayat-i a'la, berpura-pura memerintah atas nama Timur, yang namanya dan kemudian nama putranya Syah Rukh disebutkan dalam khutbah. Ia wafat pada 17 Jumada I 824 H/20 Mei 1421 M, dan menurut Firisytah, orang-orang berkabung dengan mengenakan pakaian hitam. {cite:encyclopaedia-of-islam-2 vol. 9 p. 118}
+
+## Mubarak Syah dan Muhammad Syah
+Mubarak Syah, yang menggantikan ayahnya, menghadapi pemberontakan Jasrath Khokar dan Tughan Ra'is, berkampanye di Katehr dan Kampil, dan harus menghadapi Sultan Ibrahim Syarqi dari Jaunpur. Ia dibunuh pada 9 Rajab 837 H/19 Februari 1434 M ketika bersiap untuk salat Jumat, setelah tujuh belas tahun operasi militer tanpa henti di Katehr, Mewat, dan timur laut; terlepas dari kelemahan administrasinya, menurut Firisytah ia adalah "pangeran yang terpelajar". {cite:encyclopaedia-of-islam-2 vol. 9 p. 118-119}
+
+Muhammad Syah naik takhta dengan persetujuan para amir, malik, ulama, imam, sayyid, dan kadi, dan membunuh sebagian amir budak Mubarak yang terlibat dalam pembunuhan raja. Ketika beberapa ulama dan amir mengundang Mahmud I Khalji dari Malwa ke Delhi, ia memanggil Bahlul Lodi dari Samana, dan Mahmud kembali setelah pertempuran hari pertama. Pada 845 H/1441 M Muhammad Syah memberikan Dipalpur dan Lahore kepada Bahlul, yang kemudian bermusuhan dan berbaris menuju Delhi. Muhammad Syah wafat pada 847 H/1443 M dan putranya, 'Ala' al-Din 'Alam Syah, meninggalkan Delhi pada 1448 dan menetap di Badaun, sementara Bahlul Lodi menguasai Delhi. {cite:encyclopaedia-of-islam-2 vol. 9 p. 119}
+
+## Pemerintahan dan arsitektur
+'Alam Syah memerintah Badaun hingga wafatnya pada 883 H/1478 M, dan keluarga yang menelusuri keturunan darinya di Badaun dikenal sebagai Sayyid Khidr-Khani. Artikel itu menilai dinasti ini sebagai titik balik dalam sejarah India abad pertengahan, yang menunjukkan tahap keruntuhan monarki terpusat: visi politik para penguasanya terbatas pada wilayah sekitar 200 mil di sekeliling Delhi, dan wewenang mereka, seperti kata pepatah, hanya berlaku "dari Delhi hingga Palam". Artikel itu mengutip Bihamad Khani bahwa perintah-perintah Syah Rukh dilaksanakan di Delhi selama sekitar empat puluh tahun, bahwa jubah kehormatan dan panji-panji datang dari Herat, dan bahwa sikka serta khutbah atas nama Timur dan putranya. {cite:encyclopaedia-of-islam-2 vol. 9 p. 119}
+
+Khidr Khan mendirikan Khidrabad dan Mubarak Syah mendirikan Mubarakabad di tepi Yamuna, dan tidak ada sisa arkeologis dari kedua kota itu yang bertahan. Hanya makam-makam dari masa itu yang tersisa; artikel itu menerima sebutan arsitektur makam (maqbara), dan lebih dari lima puluh makam besar milik para bangsawan dibangun, sementara tidak ada masjid jami' besar yang dibangun. {cite:encyclopaedia-of-islam-2 vol. 9 p. 119}

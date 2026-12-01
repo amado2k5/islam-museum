@@ -15,12 +15,33 @@ moving the packets to landed/ is done after the merge (--mark-landed <packet dir
 """
 import json
 import os
+import re
 import shutil
 import sys
 
 import yaml
 
 LANGS = ("ar", "en", "ur", "fr", "es", "tr", "id")
+
+
+ARABIC_PAREN = re.compile(r"(?<!\u2066)\(([^()\n]*[\u0600-\u06FF][^()\n]*)\)(?!\u2069)")
+
+
+def isolate_frontmatter(path):
+    """Wrap Arabic-script parentheticals in the frontmatter of a prose file in U+2066 ... U+2069 (AGENTS.md rule of
+    6 Nov 2026). check:packet looks at the body only, so provenance lines written in Arabic slipped through twice."""
+    raw = open(path, encoding="utf8").read()
+    if not raw.startswith("---"):
+        return False
+    end = raw.find("\n---", 3)
+    if end < 0:
+        return False
+    fm = raw[:end]
+    new = ARABIC_PAREN.sub("\u2066(\\1)\u2069", fm)
+    if new != fm:
+        open(path, "w", encoding="utf8").write(new + raw[end:])
+        return True
+    return False
 
 
 def packet_files(pdir):
@@ -112,6 +133,8 @@ def main(argv):
         for full, rel in packet_files(pdir):
             os.makedirs(os.path.dirname(rel) or ".", exist_ok=True)
             shutil.copyfile(full, rel)
+            if rel.endswith(".md") and isolate_frontmatter(rel):
+                print("wrapped Arabic parentheses in the frontmatter of", rel)
             staged.add(rel)
         c = m.get("canary") or {}
         if c.get("text"):

@@ -1,0 +1,24 @@
+---
+id: polity/sayyid-dynasty-delhi
+lang: fr
+source_lang: en
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/en/polity/sayyid-dynasty-delhi.md"}
+---
+## Aperçu
+Les Sayyides furent une dynastie de rois indo-musulmans à [[place/delhi|Delhi]], qui succéda aux Tughluqides et précéda les Lodis, et régna pendant environ trente-sept ans, de 817/1414 à 855/1451, selon l'article « Sayyids » de l'Encyclopaedia of Islam, deuxième édition. Quatre souverains appartinrent à cette dynastie : Khidr Khan (817-824/1414-1421), Mubarak Shah (824-837/1421-1434), Muhammad b. Farid (837-847/1434-1443) et 'Ala' al-Din 'Alam Shah (847-855/1443-1451). {cite:encyclopaedia-of-islam-2 vol. 9 p. 118}
+
+## Ascendance et ascension
+L'article affirme que leur prétention à une descendance sayyide semble avoir été habilement inventée pour consolider leur position en l'absence de tout soutien racial ou oligarchique. La Tarikh-i Mubarak-Shahi, chronique contemporaine, donne deux raisons à cette prétention, que l'article juge fragiles : Sayyid Jalal al-Din Bukhari, éminent saint suhrawardi de Multan, avait une fois qualifié de sayyid le père de Khidr, le malik Sulayman, et Khidr possédait les qualités morales d'un sayyid. {cite:encyclopaedia-of-islam-2 vol. 9 p. 118}
+
+Khidr Khan était le fils du malik Sulayman, fils adoptif du malik Nasir al-Mulk Mardan Dawlat, un amir influent de Firuz Shah Tughluk. Sous les derniers Tughluqides, Khidr devint muqta' de Multan, mais fut démis en 798/1395-1396 après une querelle avec Sarang Khan, frère de Mallu Iqbal Khan. Lorsque [[person/timur-lang|Tamerlan]] occupa Delhi, il lui confia son gouvernement, et en partant lui confia aussi Multan et Dipalpur. Khidr entra à Siri le 17 Rabi' I 817/6 juin 1414 et monta sur le trône ; ses sept années de règne furent consacrées pour l'essentiel à réprimer des révoltes et à traiter avec des nobles rebelles. Il se contenta du titre de Rayat-i a'la, feignant de gouverner au nom de Tamerlan, dont le nom, puis celui de son fils Shah Rukh, figurait dans le prône. Il mourut le 17 Jumada I 824/20 mai 1421 et, selon Firishta, le peuple porta le deuil en s'habillant de noir. {cite:encyclopaedia-of-islam-2 vol. 9 p. 118}
+
+## Mubarak Shah et Muhammad Shah
+Mubarak Shah, qui succéda à son père, eut à faire face aux révoltes de Jasrath Khokar et de Tughan Ra'is, mena des campagnes à Katehr et à Kampil, et dut composer avec le sultan Ibrahim Sharqi de Jaunpur. Il fut assassiné le 9 Rajab 837/19 février 1434 alors qu'il se préparait à la prière du vendredi, après dix-sept ans d'opérations militaires incessantes à Katehr, au Mewat et dans le nord-est ; ses insuffisances administratives mises à part, dit Firishta, c'était un « prince cultivé ». {cite:encyclopaedia-of-islam-2 vol. 9 p. 118-119}
+
+Muhammad Shah monta sur le trône avec l'assentiment des amirs, des maliks, des 'ulama, des imams, des sayyids et des qadis, et fit mettre à mort certains amirs esclaves de Mubarak, impliqués dans le régicide. Lorsque quelques 'ulama et amirs invitèrent à Delhi Mahmud Ier Khalji du Malwa, il appela Bahlul Lodi de Samana, et Mahmud rebroussa chemin après la bataille du premier jour. En 845/1441, Muhammad Shah donna Dipalpur et Lahore à Bahlul, qui se retourna contre lui et marcha sur Delhi. Muhammad Shah mourut en 847/1443 ; son fils 'Ala' al-Din 'Alam Shah quitta Delhi en 1448 pour s'établir à Badaun, et Bahlul Lodi prit possession de Delhi. {cite:encyclopaedia-of-islam-2 vol. 9 p. 119}
+
+## Gouvernement et architecture
+'Alam Shah régna sur Badaun jusqu'à sa mort en 883/1478, et les familles qui se réclamaient de lui à Badaun furent connues sous le nom de sayyids khidr-khanis. L'article juge la dynastie charnière dans l'histoire médiévale de l'Inde, signalant une étape dans le démembrement de la monarchie centralisée : la vision politique de ses souverains se limitait à quelque deux cents milles autour de Delhi, et leur autorité ne s'étendait, comme le disait le proverbe, que « de Delhi à Palam ». Il rapporte, d'après Bihamid Khani, que les ordres de Shah Rukh furent appliqués à Delhi pendant une quarantaine d'années, que les robes d'honneur et les étendards venaient de Hérat, et que la monnaie et le prône étaient au nom de Timur et de son fils. {cite:encyclopaedia-of-islam-2 vol. 9 p. 119}
+
+Khidr Khan fonda Khidrabad et Mubarak Shah Mubarakabad sur les rives de la Jamuna ; il ne subsiste aucun vestige archéologique de ces deux villes. Seuls les tombeaux de la période survivent ; l'article accepte la désignation d'architecture funéraire (maqbara), plus de cinquante grands tombeaux ayant été élevés pour des nobles, et aucune grande mosquée de congrégation ne fut bâtie. {cite:encyclopaedia-of-islam-2 vol. 9 p. 119}

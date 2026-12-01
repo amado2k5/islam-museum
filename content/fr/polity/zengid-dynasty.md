@@ -2,11 +2,26 @@
 id: polity/zengid-dynasty
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/polity/zengid-dynasty.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-1-mt, source: "content/en/polity/zengid-dynasty.md"}
 ---
-## Vue d'ensemble
-La dynastie Zengide, une maison régnante fondée en 1127 ap. J.-C. et prélevée fin en 1250 ap. J.-C., avec sa capitale [[place/damascus|à Damas]]. {cite:wikidata}
+## Aperçu
+Les Zengides furent une dynastie turkmène qui régna sur la Syrie, le Diyar Mudar et le Diyar Rabi'a à partir de 521-522/1127-1128, dans la tradition turkmène-seldjoukide de souveraineté familiale collective : à [[place/aleppo|Alep]] jusqu'en 579/1183, à [[place/mosul|al-Mawsil]] jusqu'en 631/1233, avec de petites branches à Sindjar, Djazirat Ibn 'Umar et Shahrazur. Tel est le récit de l'article « Zangids » de l'Encyclopaedia of Islam, deuxième édition. {cite:encyclopaedia-of-islam-2 vol. 11 p. 452}
 
-## Datation
-Les deux dates proviennent uniquement de Wikidata, et une seconde source est nécessaire avant de s'y appuyer. L'État appartient à l'époque des Croisades, des Ayyoubides et des Mamelouks, selon la classification du musée. {cite:wikidata}
+## Le fondateur et 'Imad al-Din Zangi
+L'ancêtre Aksunkur, commandant mamelouk turc au service du sultan seldjoukide Malik Shah, fut nommé gouverneur d'Alep en 480/1087-1088 et exécuté en 487/1094 pendant les guerres de succession. Son fils aîné, éponyme de la dynastie, [[person/imad-al-din-zangi|Zangi]], fut élevé à la cour des gouverneurs d'al-Mawsil ; en Rabi' II 520/avril 1126, le sultan lui confia le gouvernorat militaire de Bagdad et de l'Irak. Après l'assassinat d'al-Bursuki, le sultan lui donna les possessions de celui-ci, al-Mawsil, Alep et des parties de la Jazira, avec le titre d'atabak. Zangi prit possession de son domaine en 521-522/1127-1128, et en 523/1129 le sultan Mahmud le reconnut « roi de l'Occident ». {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+Il lança quatre campagnes contre les Burides de Damas entre 523/1129 et 533-534/1139-1140 sans jamais prendre [[place/damascus|Damas]], bien qu'il conquît Hama et Homs. Il s'empara de forteresses entre Antioche et Alep et, à l'apogée de sa puissance en 539/1144, conquit al-Ruha (Édesse), capitale du comté croisé d'Édesse, ce qui provoqua la deuxième croisade et lui valut une réputation éclatante chez les historiens musulmans. Après sa mort en 541/1146, ses fils se partagèrent ses terres : Sayf al-Din Ghazi prit al-Mawsil et la Jazira, et Nur al-Din Mahmud la Syrie et al-Ruha. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+## Nur al-Din et Alep
+En juillet 1148, les chefs de la deuxième croisade attaquèrent Damas puis levèrent le siège. En safar 544/juin 1149, [[person/nur-al-din-mahmud-ibn-zangi|Nur al-Din]] remporta une victoire décisive sur les croisés près d'Inab, où Raymond d'Antioche fut tué. Il conquit Damas en safar 549/avril 1154 et étendit son royaume jusqu'à Bosra et Salkhad. En Rabi' II 564/janvier 1169, Shirkuh, commandant de l'armée de Nur al-Din, devint maître de l'Égypte en qualité de wazir du calife fatimide ; et après la mort du dernier Fatimide, al-'Adid, le 10 Muharram 567/12-13 septembre 1171, [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] changea le prône et la monnaie au profit de Nur al-Din et du calife abbasside, rétablissant ainsi la suprématie sunnite en Égypte. Nur al-Din conquit la Jazira en 566/1170-1171. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453}
+
+Nur al-Din mourut le 11 Shawwal 569/15 mai 1174. L'article affirme qu'il fonda des institutions urbaines, des madrasas et des hôpitaux, restaura les fortifications des villes et des citadelles d'Alep, de Damas et d'al-Mawsil, et fut le protecteur de l'orthodoxie sunnite au détriment de la population et des institutions chiites. Son fils al-Salih Isma'il lui succéda à onze ans ; Salah al-Din prit Damas et Hama en 570/1174, et après une victoire en Shawwal 571/avril 1176 mit fin à la fiction de la suzeraineté d'al-Salih. Al-Salih mourut en Rajab 577/1181, et en safar 579/juin 1183, lors de sa première campagne dans la Jazira, Salah al-Din prit Alep à Zangi II en échange de Sindjar. {cite:encyclopaedia-of-islam-2 vol. 11 p. 453-454}
+
+## La principauté d'al-Mawsil
+Après la mort de Zangi, Sayf al-Din Ghazi devint le chef de la famille. L'article affirme que la politique de la branche de Mawsil visait l'équilibre des forces et se concentrait sur le développement économique et culturel de la principauté ; Ghazi, ses successeurs et l'élite de Mawsil furent des mécènes de l'architecture et de l'art, et des bienfaiteurs des institutions religieuses et des savants. Les deux expéditions de Salah al-Din dans la Jazira en 578-579/1182-1183 et 581/1185-1186 fragmentèrent le royaume zengide en cinq principautés, toutes reconnaissant la suzeraineté ayyoubide dans le prône et la monnaie. {cite:encyclopaedia-of-islam-2 vol. 11 p. 454}
+
+La principauté de Sindjar passa à al-Ashraf Musa en Jumada I 617/juillet 1220, et Lu'lu' de Mawsil annexa la principauté de Djazirat Ibn 'Umar en 649/1251. Arslan Shah III, prince zengide de Shahrazur, mourut le 14 Sha'ban 642/15 janvier 1245 ; Shahrazur fut donnée à un émir du calife et conquise par les Mongols quatre mois plus tard. {cite:encyclopaedia-of-islam-2 vol. 11 p. 455}
+
+## Héritage
+L'article affirme qu'après un siècle et demi de domination bédouine et de déclin urbain en Syrie et dans la Mésopotamie du Nord, les Zengides, à la suite de la conquête seldjoukide, rétablirent une structure politique fondée sur les villes : ils reconstruisirent les villes dévastées, fondèrent des institutions urbaines et religieuses, promurent l'islam sunnite là où le chiisme avait précédemment prévalu, et posèrent les fondations institutionnelles sur lesquelles purent bâtir les Ayyoubides et les Mamelouks. {cite:encyclopaedia-of-islam-2 vol. 11 p. 455}

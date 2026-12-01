@@ -6,7 +6,8 @@ verbatim quote and the path of the text it came from) -> the prose (checked agai
 script checks the first link: each `quote` must occur in `text_file` (a path under the harvest root), after
 normalising both sides (Arabic diacritics and tatweel removed, alef, ya, ta marbuta and hamza forms unified, Latin
 lower-cased and accents removed, punctuation and spacing ignored). A quote that matches nothing at 85% or more of its
-length fails.
+length fails. With an `anchor` (the entry's headword), the quote must also lie inside that entry: a quote whose words
+recur in a neighbouring entry (dates lines, formulae) would otherwise pass on the wrong entry.
 
 Dossier format (YAML), one file per record:
 
@@ -17,6 +18,8 @@ Dossier format (YAML), one file per record:
       loc: "vol. 4 p. 85"
       text_file: extracted/alam-zirikli-openiti/<file>      # relative to the harvest root; omit for web sources
       quote: "توفي ببغداد سنة 131"                          # at most 25 words, verbatim from text_file
+      anchor: "أبو الزناد عبد الله بن ذكوان"                 # optional: the entry's headword as printed; the quote
+                                                            # must then occur within ANCHOR_SPAN characters after it
       url: ""                                               # for web sources
 
   python3 scripts/research/quote_check.py <dossier.yaml | dossier dir> [...]
@@ -32,6 +35,7 @@ import yaml
 
 HARVEST = os.environ.get("HARVEST", "/Volumes/exmicroSD/islam-museum-harvest")
 _cache = {}
+ANCHOR_SPAN = 12000  # characters of normalised text after the headword that count as the entry
 
 
 def norm(s):
@@ -83,6 +87,17 @@ def found(quote, text):
     return False
 
 
+def found_in_entry(quote, anchor, text):
+    """The quote occurs within ANCHOR_SPAN characters after some occurrence of the anchor (the entry's headword)."""
+    a = norm(anchor)
+    if not a:
+        return False
+    for m in re.finditer(re.escape(a), text):
+        if found(quote, text[m.start():m.start() + ANCHOR_SPAN]):
+            return True
+    return False
+
+
 def check(path):
     d = yaml.safe_load(open(path, encoding="utf8")) or {}
     bad = []
@@ -97,6 +112,8 @@ def check(path):
                 bad.append((i, f"text_file not found: {tf}"))
             elif not found(q, t):
                 bad.append((i, f"quote not in {tf}: {str(q)[:60]}"))
+            elif f.get("anchor") and not found_in_entry(q, f["anchor"], t):
+                bad.append((i, f"quote not inside the entry headed {str(f['anchor'])[:40]}"))
         elif not url:
             bad.append((i, "neither quote+text_file nor url"))
     return d.get("id", path), len(d.get("facts") or []), bad

@@ -26,5 +26,5 @@ relations:
   - { type: participated_in, target: event/lulu-takes-mosul-621, role: "المستولي", sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/zangid-house-ends-631, role: "المتسلطن", sources: [source/shadharat-dhahab] }
 external_ids: { wikidata: "Q4841102", nomisma: "badr_al-din_lu'lu'" }
-sources: [source/kamil-ibn-al-athir, source/shadharat-dhahab, source/nomisma]
+sources: [source/kamil-ibn-al-athir, source/shadharat-dhahab, source/nomisma, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
