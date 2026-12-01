@@ -2839,9 +2839,9 @@ books:
     physical: {pages: 118}
     ocr: {state: complete, failed_pages: 118, unzipped_location: ocr/al-azhar-magmaa/مرحلة الطفولة من الناحية النفسية والتربيبية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-118]}
+    ingestion: {state: ingested, graph_ids: [work/marhalat-al-tufula, source/marhalat-al-tufula-azhar-2025, person/abd-al-sadiq-mustafa-salama]}
+    completion: ingested
     unverified:
     - author
     - edition
