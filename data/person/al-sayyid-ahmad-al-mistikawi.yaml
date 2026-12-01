@@ -1,0 +1,33 @@
+id: person/al-sayyid-ahmad-al-mistikawi
+class: person
+label:
+  ar: "السيد أحمد المستكاوي"
+  en: "Al-Sayyid Ahmad al-Mistikawi"
+  ur: "السید احمد المستکاوی"
+  fr: "Al-Sayyid Ahmad al-Mistikawi"
+  es: "Al-Sayyid Ahmad al-Mistikawi"
+  tr: "es-Seyyid Ahmed el-Mistikâvî"
+  id: "Al-Sayyid Ahmad al-Mistikawi"
+roles: [scholar]
+gender: male
+summary:
+  ar: "من علماء الأزهر كما تصفه صفحة عنوان نشرة 2025، كتب رسالة في علم الكلام عنوانها «الدرر السنية في تنزيه الحضرة الإلهية» وقدمها للأزهر سنة 1358هـ وهو طالب في السنة النهائية بكلية أصول الدين، شعبة التوحيد والمنطق؛ ويقول محققو رسالته إنهم لم يقفوا له على ترجمة."
+  en: "Described on the title page of the 2025 edition as one of the scholars of al-Azhar, he wrote a treatise in kalam, al-Durar al-Saniyya fi Tanzih al-Hadra al-Ilahiyya, and presented it to al-Azhar in 1358 AH as a final-year student of the Faculty of Usul al-Din, section of tawhid and logic; the editors of his treatise say they found no biography of him."
+  ur: "2025ء کی اشاعت کے سرورق پر انہیں علمائے ازہر میں شمار کیا گیا ہے؛ انہوں نے علمِ کلام میں «الدرر السنیۃ فی تنزیہ الحضرۃ الالٰہیۃ» کے نام سے رسالہ لکھا اور 1358ھ میں، کلیہ اصول الدین کے شعبۂ توحید و منطق کے آخری سال کے طالب کی حیثیت سے، ازہر میں پیش کیا؛ ان کے رسالے کے محققین کہتے ہیں کہ انہیں ان کا کوئی ترجمہ نہیں ملا۔"
+  fr: "Présenté sur la page de titre de l'édition de 2025 comme l'un des savants d'al-Azhar, il écrivit un traité de kalam, al-Durar al-Saniyya fi Tanzih al-Hadra al-Ilahiyya, qu'il présenta à al-Azhar en 1358 H, étudiant de dernière année de la Faculté d'Usul al-Din, section du tawhid et de la logique ; les éditeurs de son traité disent n'avoir trouvé aucune notice biographique sur lui."
+  es: "Presentado en la portada de la edición de 2025 como uno de los sabios de al-Azhar, escribió un tratado de kalam, al-Durar al-Saniyya fi Tanzih al-Hadra al-Ilahiyya, que presentó a al-Azhar en 1358 H, siendo estudiante de último año de la Facultad de Usul al-Din, sección de tawhid y lógica; los editores de su tratado dicen no haber hallado ninguna biografía suya."
+  tr: "2025 baskısının kapağında Ezher âlimlerinden biri olarak anılır; kelâmda ed-Dürerü's-Seniyye fî Tenzîhi'l-Hazreti'l-İlâhiyye adlı bir risale yazdı ve onu 1358'de, Usûlüddin Fakültesi tevhid ve mantık şubesinin son sınıf öğrencisiyken Ezher'e sundu; risalesini neşredenler onun hakkında bir biyografi bulamadıklarını söyler."
+  id: "Disebut di halaman judul edisi 2025 sebagai salah seorang ulama al-Azhar; ia menulis risalah ilmu kalam berjudul al-Durar al-Saniyya fi Tanzih al-Hadra al-Ilahiyya dan mengajukannya kepada al-Azhar pada 1358 H saat menjadi mahasiswa tingkat akhir Fakultas Ushuluddin, jurusan tauhid dan logika; para pentahkik risalahnya mengatakan tidak menemukan biografinya."
+wings: [people]
+regions: [egypt-nile]
+periods: [period/modern-era]
+relations:
+  - { type: authored, target: work/al-durar-al-saniyya-mistikawi, sources: [source/al-durar-al-saniyya-azhar-2025] }
+sources: [source/al-durar-al-saniyya-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/al-durar-al-saniyya-azhar-2025, pp. 1, 2, 9, 11, 14"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-durar-saniyya-1
+status: { review: draft, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }

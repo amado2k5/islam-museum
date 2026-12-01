@@ -1409,9 +1409,9 @@ books:
     physical: {pages: 135}
     ocr: {state: complete, failed_pages: 135, unzipped_location: ocr/al-azhar-magmaa/الدرر السنية في تنزيه الحضرة الإلهية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-135]}
+    ingestion: {state: ingested, graph_ids: [work/al-durar-al-saniyya-mistikawi, source/al-durar-al-saniyya-azhar-2025, person/al-sayyid-ahmad-al-mistikawi]}
+    completion: ingested
     unverified:
     - author
     - edition
