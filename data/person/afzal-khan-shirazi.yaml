@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
-sources: [source/bosworth-new-islamic-dynasties-1996]
+sources: [source/bosworth-new-islamic-dynasties-1996, source/wikidata]
 external_ids:
   wikidata: Q98399069
 provenance:
@@ -31,6 +31,7 @@ provenance:
 status:
   review: draft
   completeness: 1
+born: { edtf: "1570~", calendar: julian, precision: year, note: "From Wikidata Q98399069 (P569, a statement with a reference: P854=https://www.iranicaonline.org/articles/afzal-khan-title-of-molla-sokrallah-sirazi-mughal-court-official-ca), item revision 2530797984, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 died: { edtf: "1639", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica Confirmed on 13 November 2026 against Wikidata Q98399069 (P570, a statement with a reference), item revision 2530797984.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/shiraz, note: "Place association from the person's nisba/name ⁦(الشيرازي)⁩; denotes association, not proven residence.", sources: [source/bosworth-new-islamic-dynasties-1996], confidence: low }

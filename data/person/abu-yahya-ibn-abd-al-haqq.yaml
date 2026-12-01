@@ -19,6 +19,7 @@ roles: [ruler]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb]
+born: { edtf: "1207", calendar: julian, precision: year, note: "From Wikidata Q335461 (P569, a statement with a reference: P248=Q106060198, P248=Q46002746), item revision 2553831450, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1258", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Ibar Confirmed on 13 November 2026 against Wikidata Q335461 (P570, a statement with a reference), item revision 2553831450.", sources: [source/wikidata] }
 relations:
 - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/tarikh-ibn-khaldun-ibar], confidence: low }
@@ -28,6 +29,7 @@ external_ids: { wikidata: "Q335461", nomisma: "abu_yahya_abu_bakr_ibn_abd_al-haq
 sources:
 - source/tarikh-ibn-khaldun-ibar
 - source/nomisma
+- source/wikidata
 provenance:
   layer: own-research
   source: ابن خلدون، العبر — دولة الأمير أبي يحيى بن عبد الحق، ص1904-1905 ⁦(طبعة هيليوبوليس)⁩
