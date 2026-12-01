@@ -22,11 +22,11 @@ Hadith al-nafs is what a person dreams of himself, neither from God nor from Sat
 ## In the Qur'an
 Dreams are mentioned in the Qur'an in many places:
 
-- **The story of Joseph**: the youth's dream of the stars, the sun and the moon, and Jacob's forbidding him to tell his brothers [[passage/quran-12-4|Yusuf 4]] [[passage/quran-12-5|5]]; the two young men's dream in prison [[passage/quran-12-36|36]]; the king's dream and the "idle dreams" said of it [[passage/quran-12-43|43]] [[passage/quran-12-44|44]]; Jacob's "this is the interpretation of my dream of old that my Lord has made true" [[passage/quran-12-100|100]].
-- **Abraham's dream**: "I see in a dream that I am sacrificing you" and "you have fulfilled the vision" [[passage/quran-37-102|As-Saffat 102]] [[passage/quran-37-105|105]].
-- **The Prophet's fulfilled dream**: the glad tidings of the dream at Badr [[passage/quran-48-27|Al-Fath 27]], "the vision We showed you was only a trial for the people" [[passage/quran-17-60|Al-Isra' 60]], and "when God showed them to you in your dream as few" [[passage/quran-8-43|Al-Anfal 43]].
-- **Sleep and the sleeper**: "and your sleep by night and day" [[passage/quran-30-23|Ar-Rum 23]], and "and she who has not died in her sleep" [[passage/quran-39-42|Az-Zumar 42]].
-- **Idle dreams**: "idle dreams" said by the deniers [[passage/quran-21-5|Al-Anbiya' 5]], and "or do their idle fancies command them to this?" [[passage/quran-52-32|At-Tur 32]].
+- **The story of Joseph**: the youth's dream of the stars, the sun and the moon, and Jacob's forbidding him to tell his brothers [[passage/quran-12-4|Yusuf 4]] [[passage/quran-12-5|5]]; the two young men's dream in prison [[passage/quran-12-36|36]]; the king's dream and the "idle dreams" said of it [[passage/quran-12-43|43]] [[passage/quran-12-44|44]]; Jacob's the verse on Joseph's words that his earlier dream had come true [[passage/quran-12-100|100]].
+- **Abraham's dream**: "I see in a dream that I am sacrificing you" and the verse on God's declaration to Abraham that he had carried out the vision and that He rewards those who do good [[passage/quran-37-102|As-Saffat 102]] [[passage/quran-37-105|105]].
+- **The Prophet's fulfilled dream**: the glad tidings of the dream at Badr [[passage/quran-48-27|Al-Fath 27]], on the vision that God made a trial for people [[passage/quran-17-60|Al-Isra' 60]], and the verse on God showing the Prophet the enemy as few in his dream [[passage/quran-8-43|Al-Anfal 43]].
+- **Sleep and the sleeper** the verse on sleeping in the night and the daytime as one of God's signs [[passage/quran-30-23|Ar-Rum 23]], and the verse on God taking souls at death and during sleep [[passage/quran-39-42|Az-Zumar 42]].
+- **Idle dreams**: "idle dreams" said by the deniers [[passage/quran-21-5|Al-Anbiya' 5]], and the verse on the challenge asking whether it is their reason that urges them to speak so [[passage/quran-52-32|At-Tur 32]].
 
 {cite:tanzil-quran}
 
@@ -43,8 +43,8 @@ The hadith books gather the chapter of dreams: a whole book in the two Sahihs, c
 - **Khalid ibn al-Walid's dream**: it came to him in sleep and he was taught the seeking-refuge formula [[passage/muwatta-31-2737|Muwatta 2737]].
 
 ## Interpretation and the science of dreams
-The people of knowledge used to interpret dreams for their owners, as in the story of Joseph where the king's companions were asked "expound for me my dream, if ye can interpret dreams" [[passage/quran-12-43|Yusuf 43]]. For this there are standalone books, the best known being [[work/tafsir-al-ahlam-ibn-sirin|Tafsir al-Ahlam]] attributed to [[person/muhammad-ibn-sirin|Ibn Sirin]]; the museum reviews its modern discussion in [[concept/tafsir-al-ahlam-al-yawm|dream interpretation today]] and the fatwa [[work/fatwa-islamweb-dreaming-of-blasphemy|dreaming of blasphemy]].
+The people of knowledge used to interpret dreams for their owners, as in the story of Joseph where the king's companions were asked the verse on the king's request that his courtiers interpret his dream [[passage/quran-12-43|Yusuf 43]]. For this there are standalone books, the best known being [[work/tafsir-al-ahlam-ibn-sirin|Tafsir al-Ahlam]] attributed to [[person/muhammad-ibn-sirin|Ibn Sirin]]; the museum reviews its modern discussion in [[concept/tafsir-al-ahlam-al-yawm|dream interpretation today]] and the fatwa [[work/fatwa-islamweb-dreaming-of-blasphemy|dreaming of blasphemy]].
 
 ## Perspectives
 - **Ahl al-Sunna wa al-Jama'a:** the true dream is from God, the bad dream from Satan, and the soul's talk from the soul; no shar'i ruling is built on a bad dream.
-- **The exegetes:** some explained "expound for me my vision, if ye can interpret dreams" in the Joseph story [[passage/quran-12-43|Qur'an 12:43]] as an indication that dream interpretation was known in those times.
+- **The exegetes:** some explained the verse on the king's request that his courtiers interpret his dream in the Joseph story [[passage/quran-12-43|Qur'an 12:43]] as an indication that dream interpretation was known in those times.

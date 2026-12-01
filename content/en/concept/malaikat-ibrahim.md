@@ -9,12 +9,12 @@ translators: ["Devin (SWE-2 High), draft translation"]
 Ibrahim's angels are the guests who gave him glad tidings of the birth of Ishaq and then of the birth of Ya'qub, as in [[passage/quran-11-69|Hud 69]], [[passage/quran-15-51|Al-Hijr 51]], and [[passage/quran-51-24|Adh-Dhariyat 24]]. They are among the clearest of what came of meetings of angels with humans in the Qur'an {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## The story in the Qur'an
-- [[passage/quran-11-69|Hud 69]]: "And indeed Our messengers came to Ibrahim with glad tidings. They said: Peace" — and in it the coming of God's messengers to Ibrahim with the glad tidings {cite:tanzil-quran}.
-- [[passage/quran-11-70|Hud 70]]: "But when they saw their hands did not reach it, they found them strange and felt fear of them; they said: Do not fear" — and in it the faces of the guests {cite:tanzil-quran}.
-- [[passage/quran-11-71|Hud 71]]: "And his wife was standing, so she laughed, and We gave her glad tidings of Ishaq and after Ishaq, Ya'qub" — and in it the glad tidings of the birth of Ishaq and the birth of Ya'qub expressly {cite:tanzil-quran}.
+- [[passage/quran-11-69|Hud 69]] — and in it the coming of God's messengers to Ibrahim with the glad tidings {cite:tanzil-quran}.
+- [[passage/quran-11-70|Hud 70]] — and in it the faces of the guests {cite:tanzil-quran}.
+- [[passage/quran-11-71|Hud 71]] — and in it the glad tidings of the birth of Ishaq and the birth of Ya'qub expressly {cite:tanzil-quran}.
 - [[passage/quran-15-51|Al-Hijr 51]], [[passage/quran-15-52|Al-Hijr 52]], and [[passage/quran-15-53|Al-Hijr 53]]: the repetition of the story in Al-Hijr, and in them "the honored guests of Ibrahim" and "We give you glad tidings of a knowing boy" {cite:tanzil-quran}.
 - [[passage/quran-51-24|Adh-Dhariyat 24]] to [[passage/quran-51-30|Adh-Dhariyat 30]]: in Adh-Dhariyat, and in them "the honored guests of Ibrahim" and "We gave him glad tidings of a forbearing boy" and "Thus said your Lord: He is the Wise, the Knowing" {cite:tanzil-quran}.
-- [[passage/quran-29-31|Al-'Ankabut 31]]: "And when Our messengers came to Ibrahim with glad tidings" — and in it another context of Ibrahim's glad tidings {cite:tanzil-quran}.
+- [[passage/quran-29-31|Al-'Ankabut 31]] — and in it another context of Ibrahim's glad tidings {cite:tanzil-quran}.
 
 ## In hadith
 - In al-Bukhari's narration that Ibrahim hosted his guests and slaughtered for them a fat calf, and that the guests gave him glad tidings of a birth {cite:sahih-al-bukhari}.
@@ -23,7 +23,7 @@ Ibrahim's angels are the guests who gave him glad tidings of the birth of Ishaq 
 
 ## What they announced
 - "A forbearing boy" and "a knowing boy" in Al-Hijr and Adh-Dhariyat, and "Ishaq" expressly in Hud {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
-- "And after Ishaq, Ya'qub" in [[passage/quran-11-71|Hud 71]] — that is, the glad tidings covered the newborn and the one born after him {cite:tanzil-quran}.
+- the verse on the glad tidings to Abraham's wife of a son, Isaac, and a grandson, Jacob in [[passage/quran-11-71|Hud 71]] — that is, the glad tidings covered the newborn and the one born after him {cite:tanzil-quran}.
 - And in tafsir "a forbearing boy" is Ishaq, and "Ya'qub" is of his offspring {cite:tafsir-ibn-kathir}.
 
 ## With the exegetes

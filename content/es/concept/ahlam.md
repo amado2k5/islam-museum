@@ -23,11 +23,11 @@ El hadith al-nafs es lo que una persona sueña por sí misma, ni de Dios ni de S
 ## En el Corán
 Los sueños se mencionan en el Corán en muchos lugares:
 
-- **La historia de José**: el sueño del joven con las estrellas, el sol y la luna, y la prohibición de Jacob de contarlo a sus hermanos [[passage/quran-12-4|Yusuf 4]] [[passage/quran-12-5|5]]; el sueño de los dos jóvenes en la prisión [[passage/quran-12-36|36]]; el sueño del rey y los «sueños confusos» que se dijeron de él [[passage/quran-12-43|43]] [[passage/quran-12-44|44]]; el «esta es la interpretación de mi sueño de antaño, que mi Señor ha hecho verdad» de Jacob [[passage/quran-12-100|100]].
-- **El sueño de Abraham**: «veo en sueños que te sacrifico» y «has cumplido la visión» [[passage/quran-37-102|As-Saffat 102]] [[passage/quran-37-105|105]].
-- **El sueño cumplido del Profeta**: la buena nueva del sueño en Badr [[passage/quran-48-27|Al-Fath 27]], «la visión que te mostramos no fue sino una prueba para la gente» [[passage/quran-17-60|Al-Isra' 60]], y «cuando Dios te los mostró en tu sueño como pocos» [[passage/quran-8-43|Al-Anfal 43]].
-- **El dormir y el durmiente**: «y vuestro dormir de noche y de día» [[passage/quran-30-23|Ar-Rum 23]], y «y la que no ha muerto en su dormir» [[passage/quran-39-42|Az-Zumar 42]].
-- **Sueños confusos**: los «sueños confusos» que dijeron los negadores [[passage/quran-21-5|Al-Anbiya' 5]], y «¿o es que sus vanas fantasías les ordenan esto?» [[passage/quran-52-32|At-Tur 32]].
+- **La historia de José**: el sueño del joven con las estrellas, el sol y la luna, y la prohibición de Jacob de contarlo a sus hermanos [[passage/quran-12-4|Yusuf 4]] [[passage/quran-12-5|5]]; el sueño de los dos jóvenes en la prisión [[passage/quran-12-36|36]]; el sueño del rey y los «sueños confusos» que se dijeron de él [[passage/quran-12-43|43]] [[passage/quran-12-44|44]]; el el versículo sobre las palabras de José: su sueño de antaño se ha cumplido de Jacob [[passage/quran-12-100|100]].
+- **El sueño de Abraham**: «veo en sueños que te sacrifico» y el versículo sobre la declaración de Dios a Abraham de que cumplió la visión y de que recompensa a los benefactores [[passage/quran-37-102|As-Saffat 102]] [[passage/quran-37-105|105]].
+- **El sueño cumplido del Profeta**: la buena nueva del sueño en Badr [[passage/quran-48-27|Al-Fath 27]], sobre la visión que Dios puso como prueba para la gente [[passage/quran-17-60|Al-Isra' 60]], y el versículo sobre Dios mostrando al Profeta a los enemigos como pocos en su sueño [[passage/quran-8-43|Al-Anfal 43]].
+- **El dormir y el durmiente** el versículo sobre el sueño nocturno y diurno entre los signos de Dios [[passage/quran-30-23|Ar-Rum 23]], y el versículo sobre la toma de las almas por Dios en la muerte y durante el sueño [[passage/quran-39-42|Az-Zumar 42]].
+- **Sueños confusos**: los «sueños confusos» que dijeron los negadores [[passage/quran-21-5|Al-Anbiya' 5]], y el versículo sobre la pregunta de si es su razón la que los lleva a hablar así [[passage/quran-52-32|At-Tur 32]].
 
 {cite:tanzil-quran}
 
@@ -44,8 +44,8 @@ Los libros de hadices reúnen el capítulo de los sueños: un libro entero en lo
 - **El sueño de Khalid ibn al-Walid**: le venía en el sueño y se le enseñó la fórmula para buscar refugio [[passage/muwatta-31-2737|Muwatta 2737]].
 
 ## La interpretación y la ciencia de los sueños
-La gente de conocimiento solía interpretar los sueños a sus dueños, como en la historia de José, donde a los compañeros del rey se les pidió «explicadme mi sueño, si sabéis interpretar sueños» [[passage/quran-12-43|Yusuf 43]]. Para ello hay libros independientes, el más conocido de los cuales es [[work/tafsir-al-ahlam-ibn-sirin|Tafsir al-Ahlam]], atribuido a [[person/muhammad-ibn-sirin|Ibn Sirin]]; el museo repasa su discusión moderna en [[concept/tafsir-al-ahlam-al-yawm|la interpretación de los sueños hoy]] y la fetua [[work/fatwa-islamweb-dreaming-of-blasphemy|soñar con blasfemia]].
+La gente de conocimiento solía interpretar los sueños a sus dueños, como en la historia de José, donde a los compañeros del rey se les pidió el versículo sobre la petición del rey a sus cortesanos de interpretar su sueño [[passage/quran-12-43|Yusuf 43]]. Para ello hay libros independientes, el más conocido de los cuales es [[work/tafsir-al-ahlam-ibn-sirin|Tafsir al-Ahlam]], atribuido a [[person/muhammad-ibn-sirin|Ibn Sirin]]; el museo repasa su discusión moderna en [[concept/tafsir-al-ahlam-al-yawm|la interpretación de los sueños hoy]] y la fetua [[work/fatwa-islamweb-dreaming-of-blasphemy|soñar con blasfemia]].
 
 ## Perspectivas
 - **Ahl al-Sunna wa al-Jama'a:** el sueño verdadero viene de Dios, el mal sueño de Satán y la charla del alma, del alma; ninguna norma shar'i se edifica sobre un mal sueño.
-- **Los exegetas:** algunos explicaron «explicadme mi visión, si sabéis interpretar sueños» en la historia de José [[passage/quran-12-43|Corán 12:43]] como un indicio de que la interpretación de los sueños era conocida en aquellos tiempos.
+- **Los exegetas:** algunos explicaron el versículo sobre la petición del rey a sus cortesanos de interpretar su sueño en la historia de José [[passage/quran-12-43|Corán 12:43]] como un indicio de que la interpretación de los sueños era conocida en aquellos tiempos.
