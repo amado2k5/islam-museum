@@ -1,0 +1,35 @@
+id: dec-20261201-370
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 5316e4d4bdef
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Should the al-Azhar Islamic Research Academy edition of 'Risala fi Tafsir Qawlihi Ta'ala wa-Indahu Mafatih al-Ghayb', a tafsir treatise on Qur'an 6:59 by Ahmad Abd al-Raziq Shamikh (Silsilat Ihya' al-Turath 7/20, 2025, 119 pp., foreword by Muhammad Abd al-Dayim al-Jundi, edited from the author's manuscript in the library of the Faculty of Usul al-Din), read from its existing OCR text on the microSD, be admitted as a new source record and cited by a new work record and a new person record?"
+options:
+  - "admit as a source record (status.review draft until a second reader) and cite it; the page links the verse as [[passage/quran-6-59]] and types no verse text"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-064; OCR text checked to be real text on pp. 1-20"
+  - "cover p. 1: 'الكتاب العشرون - السنة السابعة 1447هـ - 2025م'; cataloguing p. 2 names أحمد عبد الرازق شامخ"
+  - "author's preface p. 15 (manuscript) and p. 19 (edited text): presented for the final examination of al-Azhar's specialisation section, branch of tafsir and hadith"
+  - "closing page p. 16 (manuscript): completed on Sunday 18 Ramadan 1351 AH as written"
+  - "precedents: microsd-ithbat-al-kalam-1, microsd-durari-bahiyya-1 (same series; source entered as draft)"
+status: founder-docket
+step: policy-gate
+decision: "Qur'an text is never agent-decided"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-quran"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-quran
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-quran"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
