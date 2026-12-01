@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
+born: { edtf: "1130", calendar: gregorian, precision: year, note: "From Wikidata Q124746531 (P569, a statement with a reference: P248=Q113504685), item revision 2575052247, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1193~", precision: year, status: tradition, derived: true }
 occupations:
   - job: job/dai
@@ -30,7 +31,7 @@ relations:
   - { type: born_in, target: place/basra, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q48195)" }
   - { type: died_in, target: place/masyaf, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q825818)" }
   - { type: buried_in, target: place/al-kahf-castle, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q4702657)" }
-sources: [source/kamil-ibn-al-athir]
+sources: [source/kamil-ibn-al-athir, source/wikidata]
 external_ids:
   wikidata: Q124746531
 provenance:

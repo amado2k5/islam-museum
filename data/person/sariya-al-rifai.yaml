@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/contemporary-era]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q22688212
 provenance:
@@ -32,5 +32,6 @@ status:
   review: draft
   completeness: 1
 born: { edtf: "1948", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Modern Biography Agrees with Wikidata Q22688212 (P569, a statement without a reference), item revision 2526756482, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "2025-01-06", hijri: "1446-07-06", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q22688212 (P570, a statement with a reference: P854=https://www.syria.tv/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84-%D8%B9%D9%86-%D8%B9%D9%85%D8%B1-77-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B), item revision 2526756482, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/sariya, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/al-aalam] }

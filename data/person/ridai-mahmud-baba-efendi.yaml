@@ -19,10 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+died: { edtf: "1579-08", calendar: gregorian, precision: month, note: "From Wikidata Q136109292 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/rizai-mahmud-baba-efendi), item revision 2462227343, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/plovdiv, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q459)" }
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136109292
 provenance:

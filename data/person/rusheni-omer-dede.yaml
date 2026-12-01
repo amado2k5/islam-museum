@@ -19,11 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
+born: { edtf: "1407", calendar: gregorian, precision: year, note: "From Wikidata Q6043644 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/dede-omer-ruseni), item revision 2422418876, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1487", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6043644 (P570, a statement with a reference), item revision 2422418876.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/aydin, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q170457)" }
   - { type: died_in, target: place/tabriz, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q80053)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q6043644
 provenance:
