@@ -24,5 +24,6 @@ relations:
   - { type: authored_by, target: person/ibn-jinni, sources: [source/google-books-kitab-al-arud-ibn-jinni] }
   - { type: related_to, target: concept/ilm-al-arud, sources: [source/google-books-kitab-al-arud-ibn-jinni] }
 provenance: { layer: own-research, source: "Research summary supplied to the museum (Gemini research file arabic_linguistic_canon_60_books.md, section 4); the cited pages were not opened by the museum; founder approval to use it without re-verification, 21 Nov 2026, in chat. The museum has not read this book.", generated_by: "Claude Code", model: claude-sonnet-5-5, run: arabiyya-browser-books-2 }
-sources: [source/google-books-kitab-al-arud-ibn-jinni]
+openiti_uri: "0392IbnJinniMawsili.Carud"
+sources: [source/google-books-kitab-al-arud-ibn-jinni, source/openiti-corpus]
 status: { review: published, completeness: 1, generated_by: "Claude Code (claude-sonnet-5-5); written from a research summary supplied to the museum, cited pages not opened, founder approval 21 Nov 2026; not read by a human; translations are machine translations by the same model" }
