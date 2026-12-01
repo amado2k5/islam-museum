@@ -14,6 +14,8 @@ open a new block on top with the new version and today's date.
 ---
 
 ## v3.1.0 — 2026-11-30
+### Data
+- **Kastamonu Province now carries a second, cited source from the iDAI.gazetteer.** It is tied to the gazetteer's own administrative-unit record, so it no longer rests on a single Wikidata line. Its existing coordinates and sources stay as they were.
 ### Fixed
 - **The Golden Age's sheets take the keyboard with them.** Help, the chapter brief and the end of a chapter now put focus on their first control when they open, so the first Tab stays inside the sheet (found by the release check of 1 December 2026).
 - **The Time Browser's full list no longer shows a sourcing marker.** A record's "(needs_source)" note, kept in the data as an honest sourcing annotation, reached the text of the Time Browser's "all" pages (Zakariyya's summary), and the whole-site check stopped the build. The Time Browser now strips these markers the way every other page does.
@@ -21,6 +23,7 @@ open a new block on top with the new version and today's date.
 - The site build no longer stops at the Human Development (Tanmiya) browser: its page now names its shelf inside `getStaticPaths`, as every other shelf page does, so Astro can build its pages.
 
 ### Changed
+- **Atlas's lit globe now shows the Earth's own relief and rivers.** Where the games' media serves it, the sphere draws Natural Earth's shaded-relief land — deserts, forests, ice — and the 1:50m rivers and lakes over the game's sea, with the graticule and coast as before, in place of the flat painted land. On hosts without the media the globe paints its map exactly as it did. The pictures go live at the founder's next games deploy.
 - **Hudhud's people talk more calmly.** A speaking figure, adult or child, used to swap its two talking pictures five times a second, so the hands jumped. Now a line opens with a gesture and the figure then rests and gestures in turn, each pose held one to one and a half seconds, fading from one pose into the next; two speakers are never in step. Players who ask for less motion still see a still figure.
 - **The Golden Age is fairer to more ways of playing.** Chapter 1's welfare goal is now 60 (it was 62), so a steward who builds canals or schools first can win as well as one who trades or balances: the simulation lab now finds four viable strategies in every chapter and no cheap way to win. A full treasury also sends half (was a fifth) of what it holds above 200 coins to the capital, so a trading city no longer piles up coins it cannot use.
 - The Golden Age's state page now records the lab as it stands on 30 November 2026: chapter 3's merchant wins about half its campaigns, not all of them, and money no longer piles up in chapter 2. The older findings are kept, marked as history.
