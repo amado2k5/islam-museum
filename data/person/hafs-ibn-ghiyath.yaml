@@ -20,12 +20,14 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-born: { edtf: "0735", precision: year, status: tradition, derived: true }
-died: { edtf: "0810", precision: year, status: tradition, derived: true }
+born: { edtf: "0735", hijri: "0117", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'HAFS b. GIYÂS' by Saffet Köse (https://islamansiklopedisi.org.tr/hafs-b-giyas, read 1 December 2026) gives 117 (735), at Kufa, where he grew up.", sources: [source/tdv-hafs-b-giyas] }
+died: { edtf: "0810", hijri: "0194", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'HAFS b. GIYÂS' by Saffet Köse (https://islamansiklopedisi.org.tr/hafs-b-giyas, read 1 December 2026) gives 194 (810), at Kufa, as the stronger report, and notes records of 195 or 196.", sources: [source/tdv-hafs-b-giyas] }
 relations:
-  - { type: lived_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: lived_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+  - { type: lived_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-hafs-b-giyas] }
+  - { type: lived_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-hafs-b-giyas] }
+  - { type: born_in, target: place/kufa, sources: [source/tdv-hafs-b-giyas] }
+  - { type: died_in, target: place/kufa, sources: [source/tdv-hafs-b-giyas] }
+sources: [source/al-aalam, source/tdv-hafs-b-giyas]
 external_ids:
   wikidata: Q31305113
 provenance:
