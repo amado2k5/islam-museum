@@ -1981,9 +1981,9 @@ books:
     physical: {pages: 160}
     ocr: {state: complete, failed_pages: 160, unzipped_location: ocr/al-azhar-magmaa/خاتمة البخاري للجمل.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-160]}
+    ingestion: {state: ingested, graph_ids: [work/khatimat-al-bukhari-al-jamal, source/khatimat-al-bukhari-azhar-2025, person/sulayman-al-jamal]}
+    completion: ingested
     unverified:
     - author
     - edition
