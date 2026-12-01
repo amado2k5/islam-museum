@@ -1,0 +1,43 @@
+id: dec-20261201-462
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 448adc70ada6
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Should the 2025 al-Azhar Islamic Research Academy edition of Risala fi Mabhath al-Qadaya min Ilm al-Mantiq by Muhammad Ali Sha'th (Silsilat Ihya' al-Turath 7/40, first edition, 151 pp.), a treatise on propositions in logic edited from the author's own manuscript in the library of the Faculty of Usul al-Din in Cairo, read in full from a fresh Apple Vision OCR of the microSD PDF with the title page, cataloguing card and manuscript description checked on the page images, be admitted as a new source record and cited for a new work page and a new author record?"
+options:
+  - "admit the edition as a new source record at the lower tier and cite it for a new work page and author record"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-070 (a different book from azhar-069, which is by Faraj Abd al-Salam and stays held)"
+  - "title page p. 1 (image): al-Azhar, Majma' al-Buhuth al-Islamiyya, Silsilat Ihya' al-Turath (7/40), year seven book forty, 1447 AH - 2025; 'تأليف الأستاذ الشيخ محمد علي شعث، من علماء الأزهر الشريف'; presented to al-Azhar in 1350-1351 AH"
+  - "card p. 2 (image): first edition 1447 AH = 2025, 17.5 x 25 cm, 151 pp., deposit 2025/31475, ISBN 978-977-205-762-7 (check digit valid)"
+  - "p. 11 (image): autograph manuscript, Faculty of Usul al-Din library, special no. 17, ruq'a script, 62 pages"
+  - "no work or source record for this title on origin/main (searched by Arabic title and author)"
+  - "precedents: microsd-muarrifat-1 (same series, publisher and faculty); dec-20261201-447, -452, -456 (same publisher, lower tier)"
+status: decided
+step: rule
+decision: "every feature is graph + API + search: records stay in the one graph, the class is exported in the static API, pages are search-indexed, and the feature is registered in docs/site/browsers.md, the plan index, the roadmap, docs/agents/lanes.md and docs/status.md — label anything submission-impacting"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-feature-graph-api-search): AGENTS.md (every feature is graph, API and search) + docs/ai-change-gates.md §3."
+rule: "AGENTS.md (every feature is graph, API and search) + docs/ai-change-gates.md §3"
+rule_id: "rule-feature-graph-api-search"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-feature-graph-api-search
+chain:
+  depth: 0
+  root_id: "rule:rule-feature-graph-api-search"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "af27b5d5f4b70b48"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-feature-graph-api-search"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
