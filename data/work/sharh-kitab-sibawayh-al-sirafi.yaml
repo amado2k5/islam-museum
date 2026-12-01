@@ -12,7 +12,8 @@ summary:
   id: "Komentar Abu Sa'id al-Sirafi atas buku Sibawayh, yang merupakan naskah dan dicetak menurut editor edisi Zain. Editor merujuk pada naskah tersebut untuk memperjelas bagian-bagian bermasalah dari buku tersebut dan mengutip teks-teks darinya beserta referensi lokasi mereka. Al-Sirafi menyadari fenomena pengulangan dan fragmentasi dari satu studi dalam buku tersebut. {cite:bakka-kitab-sibawayh-2015 hlm.7} {cite:bakka-kitab-sibawayh-2015 hlm.11}"
 wings: [words]
 tags: [arabiyya-browser, arabiyya-books]
-sources: [source/bakka-kitab-sibawayh-2015]
+openiti_uri: "0368AbuSacidSirafi.SharhKitabSibawayhi"
+sources: [source/bakka-kitab-sibawayh-2015, source/openiti-corpus]
 relations:
   - { type: commentary_on, target: work/kitab-sibawayh, sources: [source/bakka-kitab-sibawayh-2015] }
 provenance:
