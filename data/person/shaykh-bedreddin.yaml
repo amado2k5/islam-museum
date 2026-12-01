@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
+died: { edtf: "1416-12-18", hijri: "0819-10-18", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q1372236 (P570, a statement with a reference: P854=https://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=546), item revision 2538348596, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: died_in, target: place/serres, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q206957)" }
 sources: [source/dawlat-uthmaniyya-salabi, source/al-aalam, source/wikidata]

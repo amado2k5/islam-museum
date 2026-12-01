@@ -19,10 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1674", calendar: gregorian, precision: year, note: "From Wikidata Q136099379 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/feyzi-subhizade), item revision 2462226188, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1739", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Sicill-i Osmani Confirmed on 13 November 2026 against Wikidata Q136099379 (P570, a statement with a reference), item revision 2462226188.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136099379
 provenance:

@@ -20,6 +20,7 @@ wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
 themes: [spirituality-and-sufism]
+born: { edtf: "1091", calendar: julian, precision: year, note: "From Wikidata Q4076179 (P569, a statement with a reference: P248=Q36578), item revision 2570717957, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1186", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 Agrees with Wikidata Q4076179 (P570, a statement without a reference), item revision 2494851348, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/khwarizm, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q182647)" }

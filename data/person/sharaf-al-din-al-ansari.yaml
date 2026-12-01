@@ -25,10 +25,11 @@ occupations:
     status: historical
     note: "merge-map link from role 'muhaddith', Job Browser linking wave 38"
     sources: [source/shadharat-dhahab]
+died: { edtf: "1681", calendar: gregorian, precision: year, note: "From Wikidata Q28936372 (P570, a statement with a reference: P854=https://al-maktaba.org/book/12286/2407, P854=http://shiaonlinelibrary.com/%D8%A7%D9%84%D9%83%D8%AA%D8%A8/3411_%D9%85%D8%B9%D8%AC%D9%85-%D8%A7%D9%84%D9%85%D8%A4%D9%84%D9%81%D9%8A%D9%86-%D8%B9%D9%85%D8%B1-%D9%83%D8%AD%D8%A7%D9%84%D8%A9-%D8%AC-%D9%A4/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_294), item revision 2533199518, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/cairo, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q85)" }
   - { type: buried_in, target: place/city-of-the-dead, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q2066414)" }
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wikidata]
 external_ids:
   wikidata: Q28936372
 provenance:
