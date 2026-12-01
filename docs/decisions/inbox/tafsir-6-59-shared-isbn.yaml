@@ -1,0 +1,6 @@
+question: "The cataloguing page of this 2025 edition prints legal deposit 2025/30440 and ISBN 978-977-205-745-0, which are exactly the numbers printed on the cataloguing page of a different book in the same series, Madkur's treatise on al-Hajj 52, already recorded as source/tafsir-wa-ma-arsalna-azhar-2025. Should the new source record carry that ISBN in its ISBN field, or leave the field empty and record both numbers as printed in the reliability note with the duplication flagged?"
+class: "date-conflict"
+lane: "microsd-books"
+options: ["leave the ISBN field empty; record deposit and ISBN as printed in the reliability note and flag that the same numbers are printed for azhar-063", "put the ISBN in the field as printed"]
+evidence: ["azhar-064 p. 2 (page image): رقم الإيداع 2025/30440؛ الترقيم الدولي 978-977-205-745-0؛ عدد الصفحات 119", "azhar-063 p. 2 (page image): the same deposit number and ISBN, 96 pages", "source/tafsir-wa-ma-arsalna-azhar-2025 on main carries ISBN 978-977-205-745-0"]
+proposed_action: "leave the field empty and note the duplication"

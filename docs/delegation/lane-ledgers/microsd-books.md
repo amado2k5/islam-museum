@@ -306,3 +306,4 @@ Lane file + CANARY updated. Branch agent/microsd-books-b3. Next queue: medicine/
 - exclusion (microsd-sunnat-al-rasul-1): links for Ma'mar, Sa'id ibn Abi Aruba, Jarir ibn Abd al-Hamid, al-Haythami's Majma' al-Zawa'id, al-Rudani, al-Busiri the hadith scholar (person/al-busiri is the poet of the Burda), Khalid ibn Ma'dan, Abd Allah ibn Unays — no matching record or identity not certain; named without links
 2026-12-01 | microsd-tashih-al-mafahim-1 | azhar-045 pp. 1-125 read in full | work, source new | book finished; framing question docked (nd-spend), three articles' positions left out
 2026-12-01 | microsd-tafsir-22-52-1 | azhar-063 pp. 1-95 read in full | work, source, person new | book finished; un-held after the narrowed Qur'an gate (overrides dec-20261201-404..406)
+2026-12-01 | microsd-tafsir-6-59-1 | azhar-064 pp. 1-119 read in full (new Apple Vision OCR) | work, source, person new | book finished; un-held under override dec-20261201-407
