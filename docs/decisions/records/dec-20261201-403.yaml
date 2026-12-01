@@ -1,0 +1,37 @@
+id: dec-20261201-403
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: fb9c4561ed92
+lane: "microsd-books"
+class: "framing"
+modality: "repo"
+domain: "sources"
+mode: "autonomous"
+question: "In the museum's page on 'Sunnat al-Rasul', a 1969 book arguing that the Prophet's Sunna must be followed alongside the Qur'an, how should the author's harsh judgements on people who accept only the Qur'an, his chapter title about the envy of 'the enemies of Islam', and his remarks about other religious communities and orientalists be handled?"
+options:
+  - "describe the book's arguments as the author's, say neutrally that he judges such readers harshly and attribute the chapter title to him in quotation, and leave out his labels for named groups and his comparison of other scriptures, logging what was left out"
+  - "quote and repeat his judgements in full"
+  - "leave the book out"
+evidence:
+  - "PDF pp. 26-27 (printed 17-18): on one who claims to understand the Qur'an better than the Prophet, the author writes 'فلا شك في ردته وأنه عدو الله ورسوله'; on one claiming prophethood 'فهو كافر'"
+  - "PDF p. 30 (printed 21): 'فإن قالوا: لم يبين، فقد كفروا'"
+  - "PDF p. 39 (printed 30): remarks on what 'الشعوبية' and 'الشيعة' dislike in the hadith"
+  - "PDF p. 41 (printed 32): likens such readers to 'ذوي الحقد من المستشرقين ... المأجورين على الإسلام'"
+  - "PDF pp. 114-116 (printed 105-107): chapter 'حسد أعداء الإسلام للمسلمين في ضبط كلام نبيهم', contrasting the hadith critics' method with the transmission of the Gospels and the Torah"
+  - "museum rules: describe, never prescribe; never write 'enemy of Islam' in the museum's voice; attribute judgements; disparaging wording about groups left out and logged"
+status: founder-docket
+step: policy-gate
+decision: "Qur'an text is never agent-decided"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-quran"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - gate:nd-quran
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-quran"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
