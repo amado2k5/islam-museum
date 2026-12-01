@@ -25,24 +25,23 @@ regions:
 periods:
 - period/modern-era
 born:
-  edtf: '1854'
-  hijri: '1271'
+  edtf: '1854-10-02'
+  hijri: '1271-01-10'
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
   derived: false
-  note: 'al-Zirikli, al-A''lam, 15th ed. 2002, vol. 6 p. 50: 1271 to 1354 AH = 1854 to 1935 CE; agrees with the card.'
-  sources: &id001
-  - source/alam-zirikli-dar-al-ilm-2002
+  note: 'The 2025 al-Azhar edition of his treatises prints both calendars: born 10 Muharram 1271 AH, corresponding to 2 October 1854, at the village of al-Qati''a, which he renamed al-Muti''a, Abu Tij district, Asyut (editors'' biography p. 14). al-Zirikli, al-A''lam, 15th ed. 2002, vol. 6 p. 50 gives the years 1271 AH / 1854 CE, which agree.'
+  sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025, source/alam-zirikli-dar-al-ilm-2002]
 died:
-  edtf: '1935'
-  hijri: '1354'
+  edtf: '1935-10-18'
+  hijri: '1354-07-20'
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
   derived: false
-  note: 'al-Zirikli, al-A''lam, 15th ed. 2002, vol. 6 p. 50: 1271 to 1354 AH = 1854 to 1935 CE; agrees with the card.'
-  sources: *id001
+  note: 'The 2025 al-Azhar edition prints both calendars: died in Cairo on 20 Rajab 1354 AH, corresponding to 18 October 1935; funeral prayer at al-Azhar led by Muhammad Mustafa al-Maraghi (editors'' biography p. 29). al-Zirikli, al-A''lam vol. 6 p. 50 gives the years 1354 AH / 1935 CE, which agree.'
+  sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025, source/alam-zirikli-dar-al-ilm-2002]
 occupations:
   - job: job/mufti
     kind: primary
@@ -57,6 +56,12 @@ occupations:
 relations:
 - { type: authored, target: work/al-durari-al-bahiyya-mutii, note: "Completed 28 Muharram 1307 AH (p. 53); he signs it 'Muhammad Bakhit al-Muti'i al-Hanafi' (p. 33).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
 - { type: authored, target: work/ahsan-al-qira-fi-salat-al-jumua, note: "He signs it 'Muhammad ibn Bakhit al-Muti'i al-Hanafi at al-Azhar' (p. 71).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: student_of, target: person/jamal-al-din-al-afghani, note: "Last in the editors' list of his eighteen teachers (pp. 17-18); al-Zirikli also says he became connected with al-Afghani.", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025, source/alam-zirikli-dar-al-ilm-2002] }
+- { type: teacher_of, target: person/muhammad-al-tahir-ibn-ashur, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: teacher_of, target: person/muhammad-mustafa-al-maraghi, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: teacher_of, target: person/mahmoud-shaltut, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: teacher_of, target: person/muhammad-ibn-jafar-al-kattani, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+- { type: teacher_of, target: person/abd-al-hayy-al-kattani, note: "In the editors' list of his students (pp. 19-20).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
 - type: died_in
   target: place/cairo
   sources:

@@ -1,0 +1,41 @@
+id: dec-20261201-372
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 467dc30ebc49
+lane: "microsd-books"
+class: "relation"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "The editors' biography of Muhammad Bakhit al-Muti'i in the 2025 al-Azhar edition names his teachers (eighteen, including Jamal al-Din al-Afghani) and his students (sixteen, including Muhammad al-Tahir ibn Ashur, Muhammad Mustafa al-Maraghi, Mahmud Shaltut, Muhammad ibn Ja'far al-Kattani and Abd al-Hayy al-Kattani). Should student_of and teacher_of relations be added from person/muhammad-bakhit-mutii to the named persons who already have records, citing that edition?"
+options:
+  - "add student_of to person/jamal-al-din-al-afghani and teacher_of to the five existing student records, citing the edition's pages; name the others in prose without links"
+  - "name teachers and students in prose only, no relations"
+evidence:
+  - "source/durari-bahiyya-ahsan-al-qira-azhar-2025 pp. 17-18: list of his teachers ending with Jamal al-Din al-Afghani"
+  - "pp. 19-20: list of his students, including al-Tahir ibn Ashur, Abd al-Hayy al-Kattani, Muhammad ibn Ja'far al-Kattani, Muhammad Mustafa al-Maraghi, Mahmud Shaltut"
+  - "al-Zirikli, al-A'lam vol. 6 p. 50 (already cited on the record): he became connected with al-Afghani"
+  - "existing records person/hassanein-makhlouf and person/abu-shuayb-al-doukkali already carry student_of to him"
+status: decided
+step: rule
+decision: "reuse before create: check existing records, aliases, stubs and wanted lists first; a duplicate becomes an alias of the richer entity; at most 25 entities per batch; Arabic label+summary required with en+ur in the same commit; every entity cites sources"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-create-entity): AGENTS.md (graph in git + sources + language rules)."
+rule: "AGENTS.md (graph in git + sources + language rules)"
+rule_id: "rule-create-entity"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-create-entity
+chain:
+  depth: 0
+  root_id: "rule:rule-create-entity"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e9afe3e5b93562ce"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-create-entity"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
