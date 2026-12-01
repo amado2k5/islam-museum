@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
+died: { edtf: "1498", calendar: gregorian, precision: year, note: "From Wikidata Q135468891 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/molla-zeyrek), item revision 2561216945, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/bursa, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q40738)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135468891
 provenance:

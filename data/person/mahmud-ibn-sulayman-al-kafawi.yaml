@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1520", calendar: julian, precision: year, note: "From Wikidata Q116272458 (P569, a statement with a reference: P248=Q19938912), item revision 2568872589, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1582~", calendar: gregorian, precision: year, derived: true, note: "Died about 990 AH = about 1582 CE per al-A'lam vol. 7 p. 172; the work is Kata'ib A'lam al-Akhyar, not Kata'ib A'yan al-Zaman as the earlier card said.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: born_in, target: place/feodosiia, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

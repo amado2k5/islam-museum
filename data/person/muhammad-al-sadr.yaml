@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/modern-era]
+born: { edtf: "1943-03-23", hijri: "1362-03-17", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q659184 (P569, a statement with a reference: P248=Q19938912), item revision 2567173728, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 died: { edtf: "1999", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/najaf, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q168193)" }

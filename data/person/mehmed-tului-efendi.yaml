@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1689", calendar: gregorian, precision: year, note: "From Wikidata Q136099453 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mehmed-tului-efendi), item revision 2462226288, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1757", calendar: gregorian, precision: year, note: "From Wikidata Q136099453 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/mehmed-tului-efendi), item revision 2462226288, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/mudurnu, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/mudurnu, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136099453
 provenance:
