@@ -1,0 +1,32 @@
+id: dec-20261201-360
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: c2b9616f625b
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "The edition's title page and its editors' note both print that the treatise was presented in the years 1356-1357 AH, as a range, with no Gregorian equivalent and no single year. Should the work record carry a composed date, and if so in what form, or should the range be reported only in the prose as printed?"
+options:
+  - "no date on the work record; report '1356-1357 AH' in the prose as printed, no Gregorian conversion"
+  - "record a Hijri interval 1356/1357 with a derived Gregorian interval"
+evidence:
+  - "p. 1 (checked on the page image): 'سنة ١٣٥٦ - ١٣٥٧ه'"
+  - "p. 13 n. 1: '(١٣٥٧-١٣٥٦ه)'"
+  - "landing note of 30 Nov 2026: the validator rejects a split Hijri year such as '1335/1336' on a work record"
+  - "lane discipline: no computed years the source does not print"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.719,"top_precedent_id":"dec-20261108-153","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
