@@ -1,0 +1,41 @@
+id: dec-20261201-371
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 0542512dd510
+lane: "microsd-books"
+class: "date-conflict"
+modality: "repo"
+domain: "dates"
+mode: "conservative"
+question: "person/muhammad-bakhit-mutii carries year-level birth and death dates (1271/1854 and 1354/1935, from al-Zirikli's al-A'lam). The 2025 al-Azhar edition of his treatises prints day-level dates for both, in both calendars. Should the record's dates be refined to the day the edition prints, keeping al-Zirikli as a corroborating source, and should the end of his term as Mufti of Egypt be reported with both the edition's date and al-Zirikli's different year?"
+options:
+  - "refine born and died to the printed day-level dates (both calendars printed, not computed), keep al-Zirikli as a second source; report both end-of-term dates in prose, attributed, no verdict"
+  - "keep the year-level dates; put the day-level dates in prose only"
+evidence:
+  - "source/durari-bahiyya-ahsan-al-qira-azhar-2025 p. 14 (checked on page image): born 10 Muharram 1271 AH, corresponding to 2 October 1854"
+  - "p. 29 (image): died in Cairo 20 Rajab 1354 AH, corresponding to 18 October 1935"
+  - "p. 28 (image): Mufti from 4 Safar 1333 AH / 21 December 1914 until retirement age on 16 Shawwal 1338 AH / 1920; 'and al-Zirikli says he stayed in the office until 1339 AH / 1921'"
+  - "al-Zirikli, al-A'lam vol. 6 p. 50: 1271-1354 AH = 1854-1935, mufti 1333-1339 AH (already on the record)"
+status: decided
+step: rule
+decision: "conflicting dates, names or readings are preserved, not resolved silently: record every reading attributed to its source, mark the field debated where the sources disagree, and follow the cited authority the record names"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-conflict-preserve): commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'."
+rule: "commit history: Tansen, al-Yaqubi, wave-189/191 date conflicts 'recorded both ways, attributed'"
+rule_id: "rule-conflict-preserve"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-conflict-preserve
+chain:
+  depth: 0
+  root_id: "rule:rule-conflict-preserve"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "61927c0670fafcde"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-conflict-preserve"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
