@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [writer, scholar]
 traditions: [sunni]
-born: { edtf: "1898", hijri: "1316", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1987", hijri: "1407", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1898", hijri: "1316", calendar: gregorian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'TEVFÎK el-HAKÎM' by Şükran Fazlıoğlu (https://islamansiklopedisi.org.tr/tevfik-el-hakim, read 1 December 2026) prints 1902 in its heading, says that he was born at Alexandria, and notes that the sources give dates for his birth between 1898 and 1903. The value here is kept and the article's reading is recorded beside it.", sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1987", hijri: "1407", calendar: gregorian, precision: year, status: tradition, note: "The TDV İslâm Ansiklopedisi article 'TEVFÎK el-HAKÎM' by Şükran Fazlıoğlu (https://islamansiklopedisi.org.tr/tevfik-el-hakim, read 1 December 2026) gives 27 July 1987. The year agrees; the day is not adopted because the Wikidata item (WDQS export of 1 December 2026) gives 26 July 1987.", sources: [source/tdv-tevfik-el-hakim, source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "كاتب مصري ولد بالإسكندرية في أكتوبر 1898، ونشأ في الإسكندرية والقاهرة، وكان من رواد المسرح والرواية العربية."
   en: "An Egyptian writer born in Alexandria in October 1898, grew up in Alexandria and Cairo, and was a pioneer of the Arabic theatre and novel."
@@ -26,9 +26,9 @@ external_ids:
   wikidata: Q2019161
   viaf: "96957527"
 relations:
-  - { type: born_in, target: place/alexandria, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q87)" }
+  - { type: born_in, target: place/alexandria, sources: [source/wikidata, source/tdv-tevfik-el-hakim], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q87)" }
   - { type: died_in, target: place/cairo, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q85)" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/tdv-tevfik-el-hakim]
 status:
   review: published
   completeness: 3
