@@ -10,7 +10,7 @@ label: { en: "al-Miqdad ibn Amr", fr: "al-Miqdad ibn Amr", ar: "المقداد �
 names:
   - { kind: full, lang: ar, value: "المقداد بن عمرو البهراني، ويُعرف بالمقداد بن الأسود بالتبنّي" }
 gender: male
-died: { edtf: "0654~", hijri: "0033~", calendar: julian, precision: year, status: tradition, note: "مات بالجرف قرب المدينة سنة ثلاث وثلاثين على المشهور؛ خارج نطاق قسم بدر.", sources: [source/tabaqat-ibn-sad] }
+died: { edtf: "0654~", hijri: "0033~", calendar: julian, precision: year, status: tradition, note: "مات بالجرف قرب المدينة سنة ثلاث وثلاثين على المشهور؛ خارج نطاق قسم بدر. The TDV İslâm Ansiklopedisi article 'MİKDÂD b. AMR' by Mustafa Ertürk (https://islamansiklopedisi.org.tr/mikdad-b-amr, read 1 December 2026) prints 33 (653) and gives his death at about seventy at al-Jurf, north-west of Medina, with burial in al-Baqi' after a funeral prayer led by Uthman; the Hijri year agrees, the value here is kept and the article's reading is recorded beside it.", sources: [source/tabaqat-ibn-sad] }
 roles: [companion, commander]
 traditions: [sunni]
 summary:
@@ -32,15 +32,16 @@ story_roles:
 faith:
   - { value: sunni, basis: tradition, note: "من مهاجرة السابقين؛ يسجَّل في الإطار السني للمتحف." }
 relations:
-  - { type: died_in, target: place/al-jurf, note: "From text: مات بالجرف قرب المدينة سنة ثلاث وثل", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tabaqat-ibn-sad] }
+  - { type: died_in, target: place/al-jurf, note: "From text: مات بالجرف قرب المدينة سنة ثلاث وثل", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tabaqat-ibn-sad, source/tdv-mikdad-b-amr] }
   - { type: member_of, target: group/muhajirun }
   - { type: member_of, target: group/early-muslims }
   - { type: participated_in, target: event/battle-of-badr, role: "قيادة الميسرة؛ أحد الفارسين", sources: [source/mubarakpuri-raheeq] }
   - { type: participated_in, target: event/badr-council, role: "تكلم بعد أبي بكر وعمر", sources: [source/mubarakpuri-raheeq] }
   - { type: member_of, target: group/sahaba, sources: [source/tabaqat-ibn-sad]}
+  - { type: buried_in, target: place/al-baqi, sources: [source/tdv-mikdad-b-amr] }
 external_ids:
   wikidata: Q1112728
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tabaqat-ibn-sad]
+sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tabaqat-ibn-sad, source/tdv-mikdad-b-amr]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 205, 209)" }
 provenance:

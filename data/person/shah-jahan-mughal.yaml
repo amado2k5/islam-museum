@@ -18,17 +18,19 @@ summary:
   ur: "شاہ جہاں کے لیے ڈرافٹ کارڈ، پانچویں مغل شہنشاہ اور تاج محل کے معمار، جس کا نام ایک کھلے حوالہ سے بیان کیا گیا ہے ⁦(وکی ڈیٹا)⁩؛ حسن ابراہیم کی تاریخ الاسلام میں ان کا داخلہ ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
   tr: "Hindistan'daki Babür devletinin beşinci kralı ve Tac Mahal'in yapımcısı Şah Cihan'ın ön kartı açık bir referans açıklamasında (Wikidata) geçmektedir. Hasan İbrahim'in İslam Tarihi adlı eserindeki çevirisi henüz sayfada incelenmemiştir, bu nedenle tarihler burada belirtilmemiştir."
   id: "Kartu pendahuluan Shah Jahan, raja kelima negara Mughal di India dan pembangun Taj Mahal, disebutkan dalam deskripsi referensi terbuka (Wikidata). Terjemahannya dalam History of Islam karya Hasan Ibrahim belum ditinjau di halaman tersebut, sehingga tanggal-tanggal tidak disebutkan di sini."
-born: { edtf: "1592", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q83672 (P569, a statement with a reference), item revision 2565552999.", sources: [source/wikidata] }
-died: { edtf: "1666", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q83672 (P570, a statement with a reference), item revision 2565552999.", sources: [source/wikidata] }
+born: { edtf: "1592-01-05", hijri: "1000-03-20", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q83672 (P569, a statement with a reference), item revision 2565552999. Day from the TDV İslâm Ansiklopedisi article 'ŞAH CİHAN' by Azmi Özcan (https://islamansiklopedisi.org.tr/sah-cihan, read 1 December 2026): 20 Rabi' al-Awwal 1000 (5 January 1592), in Lahore; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian date agrees with the tabular conversion.", sources: [source/tdv-sah-cihan, source/wikidata] }
+died: { edtf: "1666-01-22", hijri: "1076-07-16", calendar: gregorian, precision: day, derived: true, note: "Date-enrichment pass; source: EI2 Confirmed on 13 November 2026 against Wikidata Q83672 (P570, a statement with a reference), item revision 2565552999. Day from the TDV İslâm Ansiklopedisi article 'ŞAH CİHAN' by Azmi Özcan (https://islamansiklopedisi.org.tr/sah-cihan, read 1 December 2026): 16 Rajab 1076 (22 January 1666), after a worsening illness in the years his son Aurangzeb held him in the Agra Fort, with burial in the Taj Mahal beside his wife Mumtaz Mahal; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian date agrees with the tabular conversion.", sources: [source/tdv-sah-cihan, source/wikidata] }
 relations:
 - { type: ruled_over, target: place/mughal-empire, sources: [source/tarikh-islam-hasan-ibrahim] }
 - type: commissioned
   target: building/jama-masjid-delhi
   sources: [source/asher-mughal-india-1992]
+- { type: born_in, target: place/lahore, sources: [source/tdv-sah-cihan] }
+- { type: buried_in, target: building/taj-mahal, sources: [source/tdv-sah-cihan] }
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
-sources: [source/tarikh-islam-hasan-ibrahim, source/nomisma, source/wikidata, source/asher-mughal-india-1992]
+sources: [source/tarikh-islam-hasan-ibrahim, source/nomisma, source/wikidata, source/asher-mughal-india-1992, source/tdv-sah-cihan]
 external_ids:
   wikidata: Q83672
   nomisma: "shah_jahan"
