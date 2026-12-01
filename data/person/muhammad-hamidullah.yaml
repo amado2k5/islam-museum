@@ -19,11 +19,12 @@ summary:
 wings: [people]
 regions: [south-asia]
 periods: [period/modern-era]
-born: { edtf: "1908-02-19", hijri: "1326-01-17", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q981811 (P569, a statement with a reference: P248=Q36578, P248=Q101207543, P248=Q19938912), item revision 2554057941, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
-died: { edtf: "2002", precision: year, status: tradition, derived: true }
+born: { edtf: "1908-02-19", hijri: "1326-01-17", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q981811 (P569, a statement with a reference: P248=Q36578, P248=Q101207543, P248=Q19938912), item revision 2554057941, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived). The TDV İslâm Ansiklopedisi article 'MUHAMMED HAMÎDULLAH' by Salih Tuğ and M. Kâmil Yaşaroğlu (https://islamansiklopedisi.org.tr/muhammed-hamidullah, read 1 December 2026) gives 19 February 1908, at Hyderabad in India.", sources: [source/tdv-muhammed-hamidullah, source/wikidata] }
+died: { edtf: "2002-12-17", hijri: "1423-10-12", precision: day, status: tradition, derived: true, calendar: gregorian, note: "Day from the TDV İslâm Ansiklopedisi article 'MUHAMMED HAMÎDULLAH' by Salih Tuğ and M. Kâmil Yaşaroğlu (https://islamansiklopedisi.org.tr/muhammed-hamidullah, read 1 December 2026): 17 December 2002, at Jacksonville in Florida, where he had settled with relatives in 1996 and where he is buried in the Muslim cemetery; the year agrees with the earlier date. The article prints no Hijri date; the Hijri day here is derived by the tabular conversion.", sources: [source/tdv-muhammed-hamidullah] }
 relations:
-  - { type: born_in, target: place/hyderabad, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1361)" }
-sources: [source/al-aalam, source/wikidata]
+  - { type: born_in, target: place/hyderabad, sources: [source/wikidata, source/tdv-muhammed-hamidullah], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1361)" }
+  - { type: lived_in, target: place/paris, sources: [source/tdv-muhammed-hamidullah] }
+sources: [source/al-aalam, source/wikidata, source/tdv-muhammed-hamidullah]
 external_ids:
   wikidata: Q981811
   viaf: "22152036"

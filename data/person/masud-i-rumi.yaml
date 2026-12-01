@@ -21,12 +21,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/buyid-seljuk-fatimid-era]
-died: { edtf: "1156", hijri: "0551", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV (I. Mesud). Ibn al-Athir, al-Kamil, vol. 9 p. 407, records the death under 551 AH = 1156 CE by the museum's conversion, agreeing with the card.", sources: [source/kamil-ibn-al-athir] }
+died: { edtf: "1156", hijri: "0551", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV (I. Mesud). Ibn al-Athir, al-Kamil, vol. 9 p. 407, records the death under 551 AH = 1156 CE by the museum's conversion, agreeing with the card. The TDV İslâm Ansiklopedisi article 'MESUD I' by Faruk Sümer (https://islamansiklopedisi.org.tr/mesud-i, read 1 December 2026) gives 550 (1155) and records 551 (1156) as another reported year; the value here (that second reading) is kept and the article's reading is recorded beside it.", sources: [source/kamil-ibn-al-athir] }
 relations:
   - { type: ruler_of, target: place/konya, confidence: high, note: "Ibn al-Athir, al-Kamil, vol. 9 p. 407: lord of Konya and its neighbouring parts of Rum", sources: [source/kamil-ibn-al-athir] }
   - { type: child_of, target: person/qilij-arslan-i, confidence: medium, note: "Ibn al-Athir, vol. 9 p. 407, gives his father as Qilij Arslan son of Sulayman son of Qutlumush; identified here with Qilij Arslan I by the genealogy", sources: [source/kamil-ibn-al-athir] }
-  - { type: buried_in, target: place/al-eddin-mosque, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/tarikh-islam-hasan-ibrahim, source/kamil-ibn-al-athir]
+  - { type: buried_in, target: place/al-eddin-mosque, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mesud-i] }
+sources: [source/tarikh-islam-hasan-ibrahim, source/kamil-ibn-al-athir, source/tdv-mesud-i]
 external_ids:
   wikidata: Q58810
 provenance:

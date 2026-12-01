@@ -20,14 +20,14 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/abbasid-early]
-born: { edtf: "728", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Ma'rifat al-Qurra al-Kibar Agrees with Wikidata Q12250893 (P569, a statement without a reference), item revision 2554005406, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "812", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Ma'rifat al-Qurra al-Kibar Agrees with Wikidata Q12250893 (P570, a statement without a reference), item revision 2554005406, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "728", hijri: "0110", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Ma'rifat al-Qurra al-Kibar Agrees with Wikidata Q12250893 (P569, a statement without a reference), item revision 2554005406, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'VERŞ' by Tayyar Altıkulaç (https://islamansiklopedisi.org.tr/vers, read 1 December 2026) gives 110 (728), in Egypt, probably at Qift, his family being from Qayrawan.", sources: [source/tdv-vers, source/wikidata] }
+died: { edtf: "812", hijri: "0197", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Ma'rifat al-Qurra al-Kibar Agrees with Wikidata Q12250893 (P570, a statement without a reference), item revision 2554005406, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'VERŞ' by Tayyar Altıkulaç (https://islamansiklopedisi.org.tr/vers, read 1 December 2026) prints 197 (812) in its heading and says that he died at the age of eighty-seven and was buried in the Qarafat al-Sughra cemetery.", sources: [source/tdv-vers, source/wikidata] }
 relations:
   - { type: student_of, target: person/nafi-al-madani, confidence: high, note: "Ibn al-Jazari, al-Nashr, pp. 121-122: Warsh travelled to Medina and read on Nafi.", sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: born_in, target: place/qift, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q935454)" }
   - { type: died_in, target: place/al-fustat, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q839456)" }
   - { type: buried_in, target: place/southern-cemetery, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q98740785)" }
-sources: [source/al-aalam, source/nashr-dahman-damascus-1345-v1]
+sources: [source/al-aalam, source/nashr-dahman-damascus-1345-v1, source/tdv-vers]
 external_ids:
   wikidata: Q12250893
 provenance:
