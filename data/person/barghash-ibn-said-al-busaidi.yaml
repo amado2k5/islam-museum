@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [east-africa]
 periods: [period/colonial-era]
+born: { edtf: "1837", calendar: gregorian, precision: year, note: "From Wikidata Q703018 (P569, a statement with a reference: P248=Q18785969), item revision 2571786176, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1888", precision: year, status: tradition, derived: true }
 relations:
   - { type: died_in, target: place/zanzibar-islands, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

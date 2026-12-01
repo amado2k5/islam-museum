@@ -20,11 +20,12 @@ wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
 themes: [spirituality-and-sufism]
+born: { edtf: "1457", calendar: gregorian, precision: year, note: "From Wikidata Q4853232 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/balim-sultan), item revision 2509944794, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1516~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi (Balim Sultan) Confirmed on 13 November 2026 against Wikidata Q4853232 (P570, a statement with a reference), item revision 2509944794.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/didymoteicho, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/nev-ehir, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
 external_ids:
   wikidata: Q4853232
 provenance:

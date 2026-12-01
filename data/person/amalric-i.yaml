@@ -18,6 +18,7 @@ gender: male
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq, egypt-nile]
+born: { edtf: "1136", calendar: julian, precision: year, note: "From Wikidata Q311808 (P569, a statement with a reference: P248=Q746368, P248=Q136450325, P248=Q5375741), item revision 2575723991, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1173/1174", hijri: "0569", calendar: julian, precision: year, status: tradition, derived: true, note: "Ibn al-Athir places his death at the start of 569 AH {cite:kamil-ibn-al-athir p. 68}; EI2 dates the death of Nur al-Din in 569/1174 {cite:encyclopaedia-of-islam-2 vol. 8 p. 482}. The Gregorian year is therefore kept as a two-year range. EI2 gives no death date for Amalric himself.", sources: [source/kamil-ibn-al-athir, source/encyclopaedia-of-islam-2] }
 story_roles:
   - { role: ruler, toward: place/jerusalem, start: { edtf: "1163-02", hijri: "0558-03", calendar: julian, precision: month }, end: { edtf: "1173/1174", hijri: "0569", calendar: julian, precision: year }, status: historical, note: "King of the Franks of Jerusalem; accession in Rabi' I 558/February 1163 {cite:encyclopaedia-of-islam-2 vol. 8 p. 141}.", sources: [source/encyclopaedia-of-islam-2, source/kamil-ibn-al-athir] }
