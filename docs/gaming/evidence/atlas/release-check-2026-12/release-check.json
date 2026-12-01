@@ -1,0 +1,706 @@
+{
+ "base": "http://127.0.0.1:60867",
+ "ran": "2026-12-01T02:28:41.523Z",
+ "quick": false,
+ "firefox": {
+  "blocked": "Playwright's firefox binary is not installed or could not start; no binary was downloaded (the founder's word is needed to install one). Error: browserType.launch: Executable doesn't exist at /Users/ahmedabdelaal/Library/Caches/ms-playwright/firefox-1555/firefox/Nightly.app/Contents/MacOS/firefox"
+ },
+ "webkit": {
+  "blocked": "Playwright's webkit binary is not installed or could not start; no binary was downloaded (the founder's word is needed to install one). Error: browserType.launch: Executable doesn't exist at /Users/ahmedabdelaal/Library/Caches/ms-playwright/webkit-2370/pw_run.sh"
+ },
+ "chromeFlows": {
+  "started": true,
+  "sphere": "2d",
+  "daily": {
+   "rounds": 5,
+   "summary": true
+  },
+  "resumedAfterReload": true,
+  "save": {
+   "at": 5,
+   "results": 5
+  },
+  "practiceRound": true,
+  "practice": {
+   "rounds": 5,
+   "summary": true
+  }
+ },
+ "touch": {
+  "viewport": "1280x800",
+  "hasTouch": true,
+  "isMobile": false,
+  "preflightOff": true,
+  "started": true,
+  "turn": {
+   "before": {
+    "centre": "30.00,36.00",
+    "zoom": 1.25
+   },
+   "after": {
+    "centre": "32.99,11.09",
+    "zoom": 1.25
+   },
+   "pass": true
+  },
+  "pinchZoom": {
+   "before": 1.25,
+   "after": 1.25,
+   "pass": false
+  },
+  "zoomButtons": {
+   "before": 1.25,
+   "after": 1.75,
+   "pass": true
+  },
+  "tapGuess": {
+   "fields": [
+    "34.5",
+    "20.4"
+   ],
+   "submitEnabled": true,
+   "pass": true
+  },
+  "consoleErrors": []
+ },
+ "fit": [
+  {
+   "where": "1280x800 window",
+   "started": false,
+   "firstScreen": "fits"
+  },
+  {
+   "where": "1280x800 full screen",
+   "started": true,
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "where": "1440x900 window",
+   "started": false,
+   "firstScreen": "fits"
+  },
+  {
+   "where": "1440x900 full screen",
+   "started": true,
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "where": "1512x982 window",
+   "started": true,
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "where": "1512x982 full screen",
+   "started": true,
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "where": "1920x1080 window",
+   "started": true,
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "where": "1920x1080 full screen",
+   "started": true,
+   "firstScreen": "fits",
+   "summary": "fits"
+  }
+ ],
+ "langs": [
+  {
+   "lang": "en",
+   "dir": "ltr",
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "lang": "ar",
+   "dir": "rtl",
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "lang": "ur",
+   "dir": "rtl",
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "lang": "fr",
+   "dir": "ltr",
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "lang": "es",
+   "dir": "ltr",
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "lang": "tr",
+   "dir": "ltr",
+   "firstScreen": "fits",
+   "summary": "fits"
+  },
+  {
+   "lang": "id",
+   "dir": "ltr",
+   "firstScreen": "fits",
+   "summary": "fits"
+  }
+ ],
+ "soak": {
+  "started": true,
+  "minutes": 15.1,
+  "samples": 33,
+  "heapMb": {
+   "first": [
+    13.1,
+    22.6,
+    16.1
+   ],
+   "mid": [
+    16.6,
+    17.1,
+    16.7
+   ],
+   "last": [
+    17.1,
+    17.3,
+    16.7
+   ],
+   "max": 22.6,
+   "min": 13.1
+  },
+  "listenersFirst": {
+   "window": 14,
+   "document": 4,
+   "globe": 6,
+   "globe3d": "no object"
+  },
+  "listenersLast": {
+   "window": 14,
+   "document": 2,
+   "globe": 6,
+   "globe3d": 0
+  },
+  "canvasesFirst": 1,
+  "canvasesLast": 2,
+  "consoleErrors": [],
+  "series": [
+   {
+    "t": 0,
+    "heapMb": 13.1,
+    "listeners": {
+     "window": 14,
+     "document": 4,
+     "globe": 6,
+     "globe3d": "no object"
+    },
+    "canvases": 1,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 28,
+    "heapMb": 22.6,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 55,
+    "heapMb": 16.1,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 83,
+    "heapMb": 16.2,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 110,
+    "heapMb": 17.1,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 137,
+    "heapMb": 16.4,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": false,
+    "submit": false,
+    "next": false,
+    "summary": true
+   },
+   {
+    "t": 165,
+    "heapMb": 17.8,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 192,
+    "heapMb": 16.9,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 219,
+    "heapMb": 16.6,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 246,
+    "heapMb": 17.2,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 273,
+    "heapMb": 16.9,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 300,
+    "heapMb": 17,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": false,
+    "submit": false,
+    "next": false,
+    "summary": true
+   },
+   {
+    "t": 328,
+    "heapMb": 16.7,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 355,
+    "heapMb": 16.8,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 382,
+    "heapMb": 17.2,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 409,
+    "heapMb": 16.6,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 437,
+    "heapMb": 17.1,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 465,
+    "heapMb": 16.7,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": false,
+    "submit": false,
+    "next": false,
+    "summary": true
+   },
+   {
+    "t": 492,
+    "heapMb": 17.3,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 520,
+    "heapMb": 17.1,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 548,
+    "heapMb": 17.6,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 575,
+    "heapMb": 17.7,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 603,
+    "heapMb": 16.7,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 631,
+    "heapMb": 17.1,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": false,
+    "submit": false,
+    "next": false,
+    "summary": true
+   },
+   {
+    "t": 659,
+    "heapMb": 16.5,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 686,
+    "heapMb": 16.7,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 714,
+    "heapMb": 16.9,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 742,
+    "heapMb": 16.4,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 770,
+    "heapMb": 17.2,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 798,
+    "heapMb": 16.6,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": false,
+    "submit": false,
+    "next": false,
+    "summary": true
+   },
+   {
+    "t": 826,
+    "heapMb": 17.1,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 853,
+    "heapMb": 17.3,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   },
+   {
+    "t": 880,
+    "heapMb": 16.7,
+    "listeners": {
+     "window": 14,
+     "document": 2,
+     "globe": 6,
+     "globe3d": 0
+    },
+    "canvases": 2,
+    "panel": true,
+    "submit": true,
+    "next": false,
+    "summary": false
+   }
+  ]
+ },
+ "faults": [
+  "touch: a two-finger pinch does not zoom the globe (the on-screen +/− buttons do); FOR CLAUDE: globe.ts binds pointer and wheel only, no gesture handler",
+  "?lang=en&mode=practice&music=off: pageerror TypeError: not granted",
+  "fit 1280x800 full screen: could not enter full screen",
+  "?lang=en&mode=practice&music=off: pageerror TypeError: not granted",
+  "?lang=en&mode=practice&music=off: pageerror EvalError: Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: script-src 'self'\".",
+  "fit 1440x900 full screen: could not enter full screen",
+  "?lang=en&mode=practice&music=off: pageerror TypeError: not granted",
+  "fit 1512x982 full screen: could not enter full screen",
+  "?lang=en&mode=practice&music=off: pageerror TypeError: not granted",
+  "fit 1920x1080 full screen: could not enter full screen"
+ ]
+}

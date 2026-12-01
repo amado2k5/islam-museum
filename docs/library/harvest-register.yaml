@@ -2443,9 +2443,9 @@ books:
     physical: {pages: 121}
     ocr: {state: complete, failed_pages: 121, unzipped_location: ocr/al-azhar-magmaa/سنة الرسول.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-121]}
+    ingestion: {state: ingested, graph_ids: [work/sunnat-al-rasul, source/sunnat-al-rasul-azhar-2017, person/muhammad-al-hafiz-al-tijani]}
+    completion: ingested
     unverified:
     - author
     - edition
