@@ -19,7 +19,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/al-aalam]
+died: { edtf: "1680", calendar: gregorian, precision: year, note: "From Wikidata Q136093596 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/vehbi-osman-celebi), item revision 2462225095, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 relations:
   - { type: lived_in, target: place/ottoman-empire, confidence: low, note: "Ottoman-era figure of the Anatolia-Balkans world (regions: anatolia-balkans); no specific city attested in consulted sources.", sources: [source/al-aalam] }
 external_ids:

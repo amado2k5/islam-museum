@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1684", calendar: gregorian, precision: year, note: "From Wikidata Q136101775 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/suleyman-zati), item revision 2462226580, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1761-12-19", hijri: "1175-05-22", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q136101775 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/suleyman-zati), item revision 2462226580, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/gelibolu, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q216907)" }
   - { type: died_in, target: place/ke-an, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q951495)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136101775
 provenance:

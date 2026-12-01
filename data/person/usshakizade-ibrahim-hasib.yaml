@@ -19,6 +19,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1664", calendar: gregorian, precision: year, note: "From Wikidata Q113775557 (P569, a statement with a reference: P248=Q36578), item revision 2572333541, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1724", calendar: gregorian, precision: year, note: "From Wikidata Q113775557 (P570, a statement with a reference: P248=Q36578), item revision 2572333541, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 sources: [source/al-aalam, source/wikidata]
 relations:
   - { type: lived_in, target: place/ottoman-empire, confidence: low, note: "Ottoman-era figure of the Anatolia-Balkans world (regions: anatolia-balkans); no specific city attested in consulted sources.", sources: [source/al-aalam] }

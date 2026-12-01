@@ -17,6 +17,7 @@ roles: [philosopher, theologian]
 wings: [people]
 periods: [period/abbasid-fragmentation]
 regions: [levant-iraq]
+born: { edtf: "0893", calendar: gregorian, precision: year, note: "From Wikidata Q3571334 (P569, a statement with a reference: P248=Q19938912, P248=Q101207543, P248=Q60909659, P248=Q84353965, P248=Q96071920), item revision 2533408782, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "0974-08-13", hijri: "0363-11-21", calendar: julian, precision: day, status: tradition, derived: true, note: "21 Dhu l-Qa'da 363 / 13 August 974, at the age of 81, per the Encyclopaedia of Islam article; the conversion is the article's own. The al-Farabi article in the same work gives his death as 362/972 {cite:encyclopaedia-of-islam-2 vol. 2 p. 809}; the two are not reconciled here.", sources: [source/encyclopaedia-of-islam-2] }
 occupations:
   - job: job/philosopher
