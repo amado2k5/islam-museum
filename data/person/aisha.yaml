@@ -8,8 +8,8 @@ names:
   - { kind: full, lang: ar, value: عائشة بنت أبي بكر الصديق }
   - { kind: laqab, lang: ar-Latn, value: "Umm al-Mu'minin (Mother of the Believers)" }
 gender: female
-born: { edtf: "0613~", calendar: julian, precision: year, status: debated, note: "Traditional reports place her birth about 613–614 CE; some modern writers argue for an earlier date. Recorded as debated.", sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina] }
-died: { edtf: "0678-07", hijri: "0058-09", calendar: julian, precision: month, status: tradition, note: "Traditionally 17 Ramadan 58 AH (about July 678 CE).", sources: [source/ibn-sad-tabaqat-bewley] }
+born: { edtf: "0613~", calendar: julian, precision: year, status: debated, note: "Traditional reports place her birth about 613–614 CE; some modern writers argue for an earlier date. Recorded as debated. The TDV İslâm Ansiklopedisi article 'ÂİŞE' by Mustafa Fayda (https://islamansiklopedisi.org.tr/aise, read 1 December 2026) gives her birth in Mecca in the fourth year of the mission (614) and discusses the arguments of some modern researchers for an earlier date; the value and status here are kept.", sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina] }
+died: { edtf: "0678-07", hijri: "0058-09", calendar: julian, precision: month, status: tradition, note: "Traditionally 17 Ramadan 58 AH (about July 678 CE). The TDV İslâm Ansiklopedisi article 'ÂİŞE' by Mustafa Fayda (https://islamansiklopedisi.org.tr/aise, read 1 December 2026) gives her death in Medina on 17 Ramadan 58 (14 July 678) and records reports of 56, 57 or 59.", sources: [source/tdv-aise, source/ibn-sad-tabaqat-bewley] }
 roles: [companion, scholar]
 traditions: [sunni]
 summary:
@@ -32,8 +32,8 @@ faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md). She predates the Sunni-Shia division." }
 relations:
   - { type: participated_in, target: event/sariyya-of-uyayna-to-banu-tamim, role: "طلبت رقبة من ولد إسماعيل فأعطاها النبي من سبي بني العنبر", sources: [source/ibn-hisham-saqqa] }
-  - { type: born_in, target: place/mecca }
-  - { type: died_in, target: place/medina }
+  - { type: born_in, target: place/mecca, sources: [source/tdv-aise] }
+  - { type: died_in, target: place/medina, sources: [source/tdv-aise] }
   - { type: child_of, target: person/abu-bakr }
   - { type: spouse_of, target: person/muhammad, start: { edtf: "0623~" }, end: { edtf: "0632" }, note: "يذكر الكتاب خطبتها وهي بنت تسع سنين ثم الزواج بعد الهجرة حين أتمت الثالثة عشرة من عمرها ⁦(نساء حول الرسول ص62-63)⁩.", sources: [source/ibn-ishaq-guillaume] }
   - { type: member_of, target: group/ahl-al-bayt, note: "As a wife of the Prophet; the membership of Ahl al-Bayt is itself contested and shown under perspectives on the group page." }
@@ -66,7 +66,7 @@ provenance:
 external_ids:
   wikidata: Q4730963
   viaf: "21073782"
-sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/mubarakpuri-raheeq, source/nisa-hawl-alrasul, source/ibn-hisham-saqqa, source/sahih-al-bukhari, source/sahih-muslim, source/nisaa-annabi-aisha-qadi, source/encyclopaedia-of-islam-2, source/assabile-omar-abdelkafy, source/assabile-yusuf-al-qaradawi, source/assabile-muhammad-metwally-al-shaarawy, source/assabile-abd-al-rahman-mansour, source/assabile-ahmed-abdussalam, source/fadail-sahaba-ahmad-wasi-allah-1999, source/assabile-tareq-al-suwaidan, source/wikidata]
+sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/mubarakpuri-raheeq, source/nisa-hawl-alrasul, source/ibn-hisham-saqqa, source/sahih-al-bukhari, source/sahih-muslim, source/nisaa-annabi-aisha-qadi, source/encyclopaedia-of-islam-2, source/assabile-omar-abdelkafy, source/assabile-yusuf-al-qaradawi, source/assabile-muhammad-metwally-al-shaarawy, source/assabile-abd-al-rahman-mansour, source/assabile-ahmed-abdussalam, source/fadail-sahaba-ahmad-wasi-allah-1999, source/assabile-tareq-al-suwaidan, source/wikidata, source/tdv-aise]
 education:
   did_you_know:
     ar: "رُوي عن عائشة أكثر من ألفي حديث، وكان الصحابة إذا أشكل عليهم الأمر سألوها عن دقائق الدين."

@@ -1,0 +1,28 @@
+id: work/tathir-al-fuad-min-danas-al-itiqad
+class: work
+kind: book
+label: { ar: "تطهير الفؤاد من دنس الاعتقاد", en: "Tathir al-Fu'ad min Danas al-I'tiqad (Cleansing the Heart from the Stain of Belief)", ur: "تطہیر الفؤاد من دنس الاعتقاد", fr: "Tathir al-Fu'ad min Danas al-I'tiqad (Purifier le cœur de la souillure de la croyance)", es: "Tathir al-Fu'ad min Danas al-I'tiqad (Purificar el corazón de la mancha de la creencia)", tr: "Tathîrü'l-Fuâd min Denesi'l-İ'tikâd", id: "Tathhir al-Fu'ad min Danas al-I'tiqad (Menyucikan Hati dari Noda Keyakinan)" }
+summary:
+  ar: "كتاب لمحمد بخيت المطيعي يصفه ثبت مؤلفاته في نشرة الأزهر سنة 2025 لرسالتيه «الدراري البهية» و«أحسن القرى» بأنه كالمقدمة لكتاب «شفاء السقام في زيارة خير الأنام» لتقي الدين السبكي، ويذكر أنه طُبع بالمطبعة الأميرية ببولاق سنة 1318هـ الموافقة 1900م."
+  en: "A book by Muhammad Bakhit al-Muti'i which the list of his works in the 2025 al-Azhar edition of his treatises al-Durari al-Bahiyya and Ahsan al-Qira describes as a kind of introduction to Taqi al-Din al-Subki's Shifa' al-Siqam fi Ziyarat Khayr al-Anam; the list says it was printed at al-Matba'a al-Amiriyya in Bulaq in 1318 AH / 1900 CE."
+  ur: "محمد بخیت المطیعی کی کتاب جسے ان کے رسالوں «الدراری البہیہ» اور «احسن القریٰ» کی 2025ء کی ازہری اشاعت میں ان کی تصانیف کی فہرست تقی الدین السبکی کی «شفاء السقام فی زیارۃ خیر الانام» کا گویا مقدمہ بتاتی ہے؛ فہرست کے مطابق یہ بولاق کے المطبعۃ الامیریہ میں 1318ھ / 1900ء میں چھپی۔"
+  fr: "Livre de Muhammad Bakhit al-Muti'i que la liste de ses œuvres dans l'édition d'al-Azhar de 2025 de ses traités al-Durari al-Bahiyya et Ahsan al-Qira décrit comme une sorte d'introduction au Shifa' al-Siqam fi Ziyarat Khayr al-Anam de Taqi al-Din al-Subki ; la liste dit qu'il fut imprimé à al-Matba'a al-Amiriyya de Bulaq en 1318 H / 1900."
+  es: "Libro de Muhammad Bakhit al-Muti'i que la lista de sus obras en la edición de al-Azhar de 2025 de sus tratados al-Durari al-Bahiyya y Ahsan al-Qira describe como una especie de introducción al Shifa' al-Siqam fi Ziyarat Khayr al-Anam de Taqi al-Din al-Subki; la lista dice que se imprimió en al-Matba'a al-Amiriyya de Bulaq en 1318 H / 1900."
+  tr: "Muhammed Bahît el-Mutîî'nin, ed-Dürari'l-Behiyye ve Ahsenü'l-Kırâ risalelerinin 2025 Ezher baskısındaki eserleri listesinin Takıyyüddin es-Sübkî'nin Şifâü's-Sikâm fî Ziyâreti Hayri'l-Enâm'ına bir tür mukaddime olarak nitelediği kitabı; listeye göre Bulak'ta el-Matbaatü'l-Emîriyye'de 1318 / 1900'de basılmıştır."
+  id: "Kitab karya Muhammad Bakhit al-Muti'i yang oleh daftar karyanya dalam edisi al-Azhar 2025 atas risalahnya al-Durari al-Bahiyya dan Ahsan al-Qira digambarkan sebagai semacam pengantar bagi Syifa' al-Siqam fi Ziyarat Khair al-Anam karya Taqi al-Din al-Subki; menurut daftar itu kitab ini dicetak di al-Matba'a al-Amiriyya, Bulaq, pada 1318 H / 1900."
+wings: []
+genre: []
+disciplines: []
+language: language/arabic
+editions:
+  - "Printed at al-Matba'a al-Amiriyya, Bulaq, 1318 AH / 1900 CE, according to the list of his works in the editors' biography, which describes it as a kind of introduction to Taqi al-Din al-Subki's Shifa' al-Siqam fi Ziyarat Khayr al-Anam (source/durari-bahiyya-ahsan-al-qira-azhar-2025, p. 23, no. 23)"
+relations:
+  - { type: mentions, target: person/taqi-al-din-al-subki, note: "Named in the editors list as the author of Shifa al-Siqam, to which this book is a kind of introduction (p. 23).", sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025] }
+sources: [source/durari-bahiyya-ahsan-al-qira-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/durari-bahiyya-ahsan-al-qira-azhar-2025, p. 23, list of works no. 23"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-mutii-works-1
+status: { review: published, completeness: 1, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }
