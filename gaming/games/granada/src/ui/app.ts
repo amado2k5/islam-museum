@@ -598,6 +598,28 @@ async function main(): Promise<void> {
     hook.lastPhoto = { name, bytes: blob.size };
   }
 
+  // The panels round the valley can be put away, to see more of it, and brought back (founder, 1 December 2026). The
+  // top bar and the view bar stay, so time and the way back are always at hand. Kept on this device; V toggles it.
+  let panelsMin = (() => {
+    try {
+      return localStorage.getItem("im.granada.panels-min") === "1";
+    } catch {
+      return false;
+    }
+  })();
+  function setPanelsMin(on: boolean): void {
+    panelsMin = on;
+    document.body.classList.toggle("panels-min", on);
+    try {
+      localStorage.setItem("im.granada.panels-min", on ? "1" : "0");
+    } catch {
+      /* storage unavailable */
+    }
+    live.textContent = t(on ? "panels_hidden" : "panels_shown");
+    renderViewBar();
+    document.getElementById("view-panels")?.focus({ preventScroll: true });
+  }
+  document.body.classList.toggle("panels-min", panelsMin);
   function renderViewBar(): void {
     const button = (id: string, text: string, on: boolean, act: () => void) => h("button", { type: "button", id, class: on ? "on" : "", "aria-pressed": String(on), onclick: act }, text);
     const items: Node[] = [button("view-3d", t("view_3d"), view === "3d", () => setView("3d")), button("view-plan", t("view_plan"), view === "plan", () => setView("plan"))];
@@ -605,7 +627,8 @@ async function main(): Promise<void> {
     // player with no keyboard or who would rather click. Each sends its key to the valley.
     const cam = (id: string, key: string, glyph: string) => h("button", { type: "button", id: `cam-${id}`, class: "cam", "aria-label": t(`cam_${id}`), title: t(`cam_${id}`), onclick: () => stage?.cameraKey(key) }, glyph);
     const camPad = h("span", { class: "campad", role: "group", "aria-label": t("cam_group") }, cam("zoom_in", "+", "+"), cam("zoom_out", "-", "\u2212"), cam("turn_left", "q", "\u27F2"), cam("turn_right", "e", "\u27F3"), cam("higher", "r", "\u2197"), cam("lower", "f", "\u2198"), cam("north", "ArrowUp", "\u2191"), cam("south", "ArrowDown", "\u2193"), cam("west", "ArrowLeft", "\u2190"), cam("east", "ArrowRight", "\u2192"));
-    if (view === "3d") items.push(camPad, h("button", { type: "button", id: "view-overview", onclick: () => stage?.overview() }, t("view_overview")), h("button", { type: "button", id: "view-photo", onclick: () => enterPhoto() }, t("photo_enter")), h("span", { class: "viewhint" }, t("view_hint")));
+    const panelsBtn = h("button", { type: "button", id: "view-panels", "aria-pressed": String(panelsMin), onclick: () => setPanelsMin(!panelsMin) }, t(panelsMin ? "panels_show" : "panels_hide"));
+    if (view === "3d") items.push(panelsBtn, camPad, h("button", { type: "button", id: "view-overview", onclick: () => stage?.overview() }, t("view_overview")), h("button", { type: "button", id: "view-photo", onclick: () => enterPhoto() }, t("photo_enter")), h("span", { class: "viewhint" }, t("view_hint")));
     viewBar.replaceChildren(...items);
   }
   function setView(to: "3d" | "plan"): void {
@@ -1645,6 +1668,11 @@ async function main(): Promise<void> {
   });
   document.addEventListener("keydown", (e) => {
     const target = e.target as HTMLElement;
+    if (!photo && view === "3d" && (e.key === "v" || e.key === "V") && !e.ctrlKey && !e.metaKey && !e.altKey && !["INPUT", "SELECT", "TEXTAREA"].includes(target.tagName)) {
+      setPanelsMin(!panelsMin);
+      e.preventDefault();
+      return;
+    }
     // In photo mode the only keys are the picture's own: Escape brings the controls back, or leaves; H hides or shows them.
     if (photo) {
       if (e.key === "Escape") photoBare ? setPhotoBare(false) : exitPhoto();

@@ -316,6 +316,9 @@ progress { inline-size: 100%; block-size: 8px; accent-color: var(--teal); }
    which can be put away too. The way out is always among them, and Escape always works. */
 .photobar { display: none; }
 body.photo .bar, body.photo .ahead, body.photo .rail, body.photo .objectives, body.photo .side, body.photo .seasonbox, body.photo .viewbar, body.photo .fieldpop, body.photo .toasts, body.photo .column { display: none !important; }
+/* Panels put away (V, or the view bar's button): the valley shows whole under the top bar and the view bar. */
+body.hud.panels-min .rail, body.hud.panels-min .objectives, body.hud.panels-min .side, body.hud.panels-min .seasonbox, body.hud.panels-min .banners, body.hud.panels-min .regiondock, body.hud.panels-min .dock, body.hud.panels-min .toasts { display: none !important; }
+body.hud.panels-min .viewbar { max-inline-size: calc(100% - 24px); inset-inline-start: 12px; }
 body.photo .gr { block-size: 100vh; min-block-size: 0; overflow: hidden; }
 body.photo .main { position: relative; display: block; block-size: 100vh; min-block-size: 0; overflow: hidden; }
 body.photo .mapbox { position: absolute; inset: 0; padding: 0; display: block; }
