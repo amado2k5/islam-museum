@@ -1,6 +1,6 @@
 // Authored scenarios. Each is a starting district, a number of seasons, and what "a flourishing district" means.
 import { Rng, hash32 } from "@im/kernel/prng";
-import { plotOf, type Scenario } from "./rules";
+import { PLOTS, learned, plotOf, type Scenario, type State } from "./rules";
 
 /**
  * The first scenario: an inherited district with an old, silted canal, two farms, four houses and a thin treasury.
@@ -225,3 +225,45 @@ export function scenarioById(id: string): Scenario | undefined {
 }
 /** Which strings a scenario reads: a day's district reads the daily ones, whatever its date. */
 export const scenarioKind = (id: string): string => (id.startsWith(DAILY_PREFIX) ? "daily" : id);
+
+/**
+ * Linked chapters (the design's campaign, added 1 December 2026): the next chapter played on the city the steward
+ * built, not on its own authored district. The chapter keeps its length, its goal, its events and what it opens
+ * (endowments); the start is the city as it was left: every building and canal, the households, the treasury and
+ * the store, the research done (with what the chapter itself gives), the canals' condition and the river's intake
+ * (never less than the chapter's own). The id stays the chapter's, so a saved game reads back as that chapter.
+ */
+/** How a carried chapter's goal is set from the city brought into it (see the lab in docs/gaming/games/golden-age.md). */
+// A carried chapter asks the city to hold its size (never fewer households than it brought), to learn a third more of
+// the chapter's own goal on top of what it knows, and to keep welfare 8 points below the authored goal: a big city
+// strains its people. Lab of 1 December 2026 (100 seeds, chapter 1 won and carried on): chapter 2 won by irrigator 66%,
+// merchant 100%, scholar 96%, balanced 63%; chapter 3 by 60%, 2%, 21%, 56%. No way of playing wins the whole campaign.
+export const CARRY = { households: 1.0, knowledge: 0.35, welfare: 8 };
+export function carriedStart(next: Scenario, from: State): Scenario {
+  const buildings: Array<[number, NonNullable<State["plots"][number]>]> = [];
+  from.plots.forEach((b, p) => {
+    if (b) buildings.push([p, b]);
+  });
+  const canals: Array<[number, number]> = from.canals.map((k) => [Math.floor(k / PLOTS), k % PLOTS]);
+  const researched = [...new Set([...from.researched, ...(next.start.researched ?? [])])];
+  const k = CARRY;
+  return {
+    ...next,
+    goal: {
+      ...next.goal,
+      households: Math.max(next.goal.households, Math.round((from.households * k.households) / 10) * 10),
+      knowledge: Math.max(next.goal.knowledge, Math.round((learned(from) + next.goal.knowledge * k.knowledge) / 10) * 10),
+      welfare: next.goal.welfare - k.welfare,
+    },
+    start: {
+      treasury: Math.max(0, from.treasury),
+      grain: Math.max(0, from.grain),
+      households: from.households,
+      buildings,
+      canals,
+      intake: Math.max(from.intake, next.start.intake),
+      researched,
+      canalCondition: from.canalCondition,
+    },
+  };
+}

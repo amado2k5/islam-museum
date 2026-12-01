@@ -11,7 +11,8 @@ import en from "../../i18n/en.json";
 import { BUILDINGS, BUILDING_TYPES, CANAL_COST, GRID_H, LOAN_SEASONS, LOAN_SUM, GRID_W, PLOTS, SILT_CLEAR_COST, TAX_PER_TEN, TAX_WELFARE, newGame, plotOf, preview, score, servedByWater, step, wateredPlots, type BuildingType, type Command, type Scenario, type State, type TaxLevel } from "../rules";
 import { endowCost } from "../rules";
 import { SAVE_KEY, SAVE_VERSION, readSave, writeSave } from "../save";
-import { CHAPTERS, FAILING_CANAL, OPEN_PLAIN, dailyScenario, dailySeed, scenarioById, scenarioKind } from "../scenarios";
+const CARRIED_KEY = `${SAVE_KEY}.carried`;
+import { CHAPTERS, FAILING_CANAL, OPEN_PLAIN, carriedStart, dailyScenario, dailySeed, scenarioById, scenarioKind } from "../scenarios";
 import { linkKey } from "../rules";
 import { nearestLink, neighbour, plotAt, plotCentre, plotName, type Dir, type Link } from "../view/layout";
 import { icon } from "./icons";
@@ -196,6 +197,13 @@ async function main(): Promise<void> {
     if (saved && scenarioById(saved.scenario) && !asksNew) {
       state = saved;
       scenario = scenarioById(saved.scenario)!;
+      // A chapter carried on from the city before keeps the goal and start it was given (linked chapters).
+      try {
+        const c = JSON.parse(localStorage.getItem(CARRIED_KEY) ?? "null") as { scenario: string; seed: number; goal: Scenario["goal"]; start: Scenario["start"] } | null;
+        if (c && c.scenario === saved.scenario && c.seed === saved.seed) scenario = { ...scenario, goal: c.goal, start: c.start };
+      } catch {
+        /* an unreadable note: the chapter's own goal stands */
+      }
       resumed = true;
     } else state = newGame(scenario, seedAsked ?? (scenarioKind(scenario.id) === "daily" ? dailySeed(scenario.id) : newSeed()));
   } catch {
@@ -320,10 +328,18 @@ async function main(): Promise<void> {
     toast(t("toast_undone"));
     renderAll();
   }
-  function restart(seed: number, chapter: string = scenario.id): void {
+  /** Starts a chapter. With `from`, the chapter is played on that city, as it was left (linked chapters). */
+  function restart(seed: number, chapter: string = scenario.id, from?: State): void {
     scenario = (chapter === "daily" ? dailyScenario(today()) : scenarioById(chapter)) ?? scenario;
+    if (from) scenario = carriedStart(scenario, from);
     setTitle();
     state = newGame(scenario, scenarioKind(scenario.id) === "daily" ? dailySeed(scenario.id) : seed);
+    try {
+      if (from) localStorage.setItem(CARRIED_KEY, JSON.stringify({ scenario: scenario.id, seed: state.seed, goal: scenario.goal, start: scenario.start }));
+      else localStorage.removeItem(CARRIED_KEY);
+    } catch {
+      /* storage unavailable */
+    }
     keepTool();
     undoStack = [];
     proj = project(scenario, state);
@@ -741,6 +757,7 @@ async function main(): Promise<void> {
         { class: "row" },
         el("button", { type: "button", id: "again-same", textContent: t("restart_same"), onclick: () => restart(state.seed) }),
         el("button", { type: "button", id: "again-new", textContent: t("restart_new"), onclick: () => restart(newSeed()) }),
+        next && state.outcome === "won" ? el("button", { type: "button", id: "carry-on", class: "primary", textContent: t("carry_on", { name: t(`scenario_${next.id}`) }), onclick: () => { const won = state; restart(newSeed(), next.id, won); } }) : null,
         next ? el("button", { type: "button", id: "next-chapter", textContent: t("next_chapter", { name: t(`scenario_${next.id}`) }), onclick: () => restart(newSeed(), next.id) }) : null,
         el("button", { type: "button", id: "outcome-close", class: "primary", textContent: t("look_around"), onclick: () => outcomeDialog.close() }),
       ),
