@@ -1,0 +1,32 @@
+id: dec-20261201-349
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 5d4851fe4455
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Should the al-Azhar Islamic Research Academy reprint 'Buhuth Islamiyya' by Muhammad Abd Allah Draz (al-Silsila al-Ilmiyya, supervised by Muhyi al-Din Afifi Ahmad, legal deposit 2017, 106 pp.: an analytic study of Draz by Muhammad Rajab al-Bayyumi and three papers by Draz on the world conferences of religions, the principles of public international law in Islam, and riba in Islamic law), read in full from a new local Apple Vision OCR of the PDF on the microSD, be admitted as a new source record and cited by a new work record and a new person record?"
+options:
+  - "admit as a source record (status.review draft until a second reader) and cite it"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-042; the earlier text file was the PDF's broken-font text layer, so all 107 pages were re-OCR'd locally (Apple Vision, --force-ocr) on 1 Dec 2026"
+  - "cover p. 1 checked on the page image: 'الأستاذ الدكتور محمد عبد الله دراز عضو هيئة كبار العلماء (ت: 1377هـ - 1958م)'"
+  - "catalogue p. 3: three contents, 106 pp., deposit 2017/27359"
+  - "precedent: microsd-muarrifat-1 (dec-20261201-344), same publisher"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.803,"top_precedent_id":"dec-20261108-219","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
