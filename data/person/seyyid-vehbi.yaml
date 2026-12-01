@@ -20,6 +20,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1674", calendar: gregorian, precision: year, note: "From Wikidata Q2275955 (P569, a statement with a reference: P248=Q19938912, P248=Q36578), item revision 2509730853, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1736", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Confirmed on 13 November 2026 against Wikidata Q2275955 (P570, a statement with a reference), item revision 2509730853.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }

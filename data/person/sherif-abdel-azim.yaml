@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/contemporary-era]
+born: { edtf: "1964", calendar: gregorian, precision: year, note: "From Wikidata Q1110962 (P569, a statement with a reference: P248=Q106982540), item revision 2534209198, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/cairo, sources: [source/wikidata], confidence: low, note: "Wikidata P937 work location (Wikidata Q85)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q1110962
 provenance:

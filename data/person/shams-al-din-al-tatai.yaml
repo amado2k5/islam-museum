@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/gunpowder-empires]
+born: { edtf: "1451", calendar: gregorian, precision: year, note: "From Wikidata Q30081492 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/tetai), item revision 2545193068, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1535", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam Confirmed on 13 November 2026 against Wikidata Q30081492 (P570, a statement with a reference), item revision 2545193068.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/monufia-governorate, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q30786)" }

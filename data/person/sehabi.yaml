@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1509", calendar: gregorian, precision: year, note: "From Wikidata Q136099397 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/sehabi), item revision 2462226212, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1564", calendar: gregorian, precision: year, note: "From Wikidata Q136099397 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/sehabi), item revision 2462226212, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/tabriz, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q80053)" }
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136099397
 provenance:

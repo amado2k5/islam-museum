@@ -743,3 +743,31 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-12 | sariya-al-rifai died 2025-01-06 (1446-07-06 AH, derived) gregorian day <- Wikidata Q22688212 P570 rev 2526756482 refs P854=https://www.syria.tv/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84-%D8%B9%D9%86-%D8%B9%D9%85%D8%B1-77-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B
 2026-11-30 | web-wikidata-dates-12 | sayyid-ali-sultan died 1402 gregorian year <- Wikidata Q6042953 P570 rev 2518648596 refs P248=Q1201876, P248=Q60909659
 2026-11-30 | web-wikidata-dates-12 | sayyid-ali-sultan born 1310 gregorian year <- Wikidata Q6042953 P569 rev 2518648596 refs P248=Q1201876, P248=Q60909659
+2026-11-30 | web-wikidata-dates-13 | sayyid-mehmed-rida died 1672 gregorian year <- Wikidata Q136168912 P570 rev 2462228675 refs P854=https://islamansiklopedisi.org.tr/riza-seyyid-mehmed
+2026-11-30 | web-wikidata-dates-13 | sayyid-nizamoghlu died 1601-07 gregorian month <- Wikidata Q136359173 P570 rev 2490371858 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-13 | sehabi died 1564 gregorian year <- Wikidata Q136099397 P570 rev 2462226212 refs P854=https://islamansiklopedisi.org.tr/sehabi
+2026-11-30 | web-wikidata-dates-13 | sehabi born 1509 gregorian year <- Wikidata Q136099397 P569 rev 2462226212 refs P854=https://islamansiklopedisi.org.tr/sehabi
+2026-11-30 | web-wikidata-dates-13 | sehdi-osman-efendi died 1770-02-13 (1183-10-17 AH, derived) gregorian day <- Wikidata Q136093577 P570 rev 2462225088 refs P854=https://islamansiklopedisi.org.tr/sehdi-osman-efendi
+2026-11-30 | web-wikidata-dates-13 | semiz-ali-pasha born 1513~ gregorian year <- Wikidata Q4893443 P569 rev 2574041793 refs P854=https://islamansiklopedisi.org.tr/semiz-ali-pasa
+2026-11-30 | web-wikidata-dates-13 | serifzade-mehmet-ataullah-efendi born 1759 gregorian year <- Wikidata Q6097466 P569 rev 2490905866 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-13 | seyyid-ebubekir-dede died 1775-08-30 (1189-07-03 AH, derived) gregorian day <- Wikidata Q136093535 P570 rev 2462225069 refs P854=https://islamansiklopedisi.org.tr/seyyid-ebubekir-dede
+2026-11-30 | web-wikidata-dates-13 | seyyid-ebubekir-dede born 1705 gregorian year <- Wikidata Q136093535 P569 rev 2462225069 refs P854=https://islamansiklopedisi.org.tr/seyyid-ebubekir-dede
+2026-11-30 | web-wikidata-dates-13 | seyyid-hasan-pasha born 1679 gregorian year <- Wikidata Q1584086 P569 rev 2562649663 refs P248=Q3294867
+2026-11-30 | web-wikidata-dates-13 | seyyid-nuh died 1714 gregorian year <- Wikidata Q136099451 P570 rev 2462226279 refs P854=https://islamansiklopedisi.org.tr/seyyid-nuh
+2026-11-30 | web-wikidata-dates-13 | seyyid-vehbi born 1674 gregorian year <- Wikidata Q2275955 P569 rev 2509730853 refs P248=Q19938912, P248=Q36578
+2026-11-30 | web-wikidata-dates-13 | shams-al-din-al-tatai born 1451 gregorian year <- Wikidata Q30081492 P569 rev 2545193068 refs P854=https://islamansiklopedisi.org.tr/tetai
+2026-11-30 | web-wikidata-dates-13 | sharaf-al-din-al-ansari died 1681 gregorian year <- Wikidata Q28936372 P570 rev 2533199518 refs P854=https://al-maktaba.org/book/12286/2407, P854=http://shiaonlinelibrary.com/%D8%A7%D9%84%D9%83%D8%AA%D8%A8/3411_%D9%85%D8%B9%D8%AC%D9%85-%D8%A7%D9%84%D9%85%D8%A4%D9%84%D9%81%D9%8A%D9%86-%D8%B9%D9%85%D8%B1-%D9%83%D8%AD%D8%A7%D9%84%D8%A9-%D8%AC-%D9%A4/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_294
+2026-11-30 | web-wikidata-dates-13 | shaykh-bedreddin died 1416-12-18 (0819-10-18 AH, derived) gregorian day <- Wikidata Q1372236 P570 rev 2538348596 refs P854=https://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=546
+2026-11-30 | web-wikidata-dates-13 | shaykh-haji-khalifa died 1489 gregorian year <- Wikidata Q136359163 P570 rev 2490372880 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-13 | sherif-abdel-azim born 1964 gregorian year <- Wikidata Q1110962 P569 rev 2534209198 refs P248=Q106982540
+2026-11-30 | web-wikidata-dates-13 | shihab-al-din-al-qalyubi born 1580 julian year <- Wikidata Q16123954 P569 rev 2566472580 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-13 | shiva-ahmed-celebi died 1711 gregorian year <- Wikidata Q136126057 P570 rev 2462227716 refs P854=https://islamansiklopedisi.org.tr/ahmed-celebi-sive
+2026-11-30 | web-wikidata-dates-13 | sinan-efendi-scholar died 1578-04-20 (0986-02-02 AH, derived) gregorian day <- Wikidata Q130375024 P570 rev 2462204045 refs P854=https://islamansiklopedisi.org.tr/sinan-efendi
+2026-11-30 | web-wikidata-dates-13 | sinan-efendi-scholar born 1488 gregorian year <- Wikidata Q130375024 P569 rev 2462204045 refs P854=https://islamansiklopedisi.org.tr/sinan-efendi
+2026-11-30 | web-wikidata-dates-13 | sinan-ibn-thabit born 0880~ julian year <- Wikidata Q1881341 P569 rev 2574123658 refs P248=Q547473
+2026-11-30 | web-wikidata-dates-13 | sokollu-mehmed-pasha born 1505~ julian year <- Wikidata Q298419 P569 rev 2575509985 refs P248=Q18912790
+2026-11-30 | web-wikidata-dates-13 | sonni-ali-ber born 1464 gregorian year <- Wikidata Q945436 P569 rev 2562991432 refs P248=Q1340194
+2026-11-30 | web-wikidata-dates-13 | subhizade-feyzi born 1674 gregorian year <- Wikidata Q136099379 P569 rev 2462226188 refs P854=https://islamansiklopedisi.org.tr/feyzi-subhizade
+2026-11-30 | web-wikidata-dates-13 | subijavi died 1748 gregorian year <- Wikidata Q136129608 P570 rev 2462227767 refs P854=https://islamansiklopedisi.org.tr/sobicevi
+2026-11-30 | web-wikidata-dates-13 | sulayman-baqirghani born 1091 julian year <- Wikidata Q4076179 P569 rev 2570717957 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-13 | suleyman-celebi born 1351 gregorian year <- Wikidata Q637541 P569 rev 2568221203 refs P248=Q1798125, P854=https://libris.kb.se/katalogisering/97mqzvzt4th6v4v, P854=https://islamansiklopedisi.org.tr/suleyman-celebi-dede

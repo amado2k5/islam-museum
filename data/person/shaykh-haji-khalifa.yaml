@@ -18,10 +18,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
+died: { edtf: "1489", calendar: gregorian, precision: year, note: "From Wikidata Q136359163 (P570, a statement with a reference: P248=Q21527102), item revision 2490372880, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/kastamonu, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q155915)" }
   - { type: died_in, target: place/bursa, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q40738)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136359163
 provenance:
