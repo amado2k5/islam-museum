@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/nomisma, source/wikidata]
+sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir, source/nomisma, source/wikidata, source/tdv-mutasim-billah]
 external_ids:
   wikidata: Q284550
   nomisma: "al-mu'tasim_billah"
@@ -36,11 +36,13 @@ importance: 2
 status:
   review: draft
   completeness: 1
-born: { edtf: "796", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284550 (P569, a statement with a reference), item revision 2568061096.", sources: [source/wikidata] }
-died: { edtf: "842", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284550 (P570, a statement with a reference), item revision 2568061096.", sources: [source/wikidata] }
+born: { edtf: "796", hijri: "0180", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284550 (P569, a statement with a reference), item revision 2568061096. The TDV İslâm Ansiklopedisi article 'MU‘TASIM-BİLLÂH' by Casim Avcı (https://islamansiklopedisi.org.tr/mutasim-billah, read 1 December 2026) gives 10 Sha'ban 180 (18 October 796), in Baghdad, and records a report of 179 (795); the Hijri year is the one the article prints.", sources: [source/tdv-mutasim-billah, source/wikidata] }
+died: { edtf: "842", hijri: "0227", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q284550 (P570, a statement with a reference), item revision 2568061096. The TDV İslâm Ansiklopedisi article 'MU‘TASIM-BİLLÂH' by Casim Avcı (https://islamansiklopedisi.org.tr/mutasim-billah, read 1 December 2026) gives 18 Rabi' al-Awwal 227 (5 January 842), in Samarra, after an illness that began on 1 Muharram 227 (21 October 841); the Hijri year is the one the article prints.", sources: [source/tdv-mutasim-billah, source/wikidata] }
 relations:
   - { type: ruled_over, target: polity/abbasid-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: successor_of, target: person/abd-allah-al-mamun, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: lived_in, target: place/samarra, note: "From text: of Samarra", sources: [source/tarikh-khulafa-minhaj-1434, source/kamil-ibn-al-athir], confidence: low }
+  - { type: born_in, target: place/baghdad, sources: [source/tdv-mutasim-billah] }
+  - { type: died_in, target: place/samarra, sources: [source/tdv-mutasim-billah] }
 story_roles:
   - { role: ruler, toward: polity/abbasid-caliphate, start: { edtf: "833", calendar: julian, precision: year }, end: { edtf: "842", calendar: julian, precision: year }, status: historical, sources: [source/tarikh-khulafa-minhaj-1434] }
