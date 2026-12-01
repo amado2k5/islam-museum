@@ -21,20 +21,25 @@ born:
   calendar: gregorian
   precision: year
   status: historical
-  sources: [source/wikipedia-muhammad-nasiruddin-al-albani]
+  sources: [source/tdv-nasiruddin-el-elbani, source/wikipedia-muhammad-nasiruddin-al-albani]
 died:
-  edtf: "1999"
+  edtf: "1999-10-02"
+  hijri: "1420-06-21"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-muhammad-nasiruddin-al-albani]
-relations: []
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'NÂSIRÜDDİN el-ELBÂNÎ' by İbrahim Hatiboğlu (https://islamansiklopedisi.org.tr/nasiruddin-el-elbani, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-nasiruddin-el-elbani, source/wikipedia-muhammad-nasiruddin-al-albani]
+relations:
+  - { type: born_in, target: place/shkodra, sources: [source/tdv-nasiruddin-el-elbani] }
+  - { type: died_in, target: place/amman, sources: [source/tdv-nasiruddin-el-elbani] }
 faith:
   - value: unknown
     basis: unknown
     note: "Documented as a Sunni scholar by role and oeuvre. This attestation is preserved here, but under the two-independent-sources rule for modern figures a single source does not settle a school or order, so the value is recorded as unknown."
     sources: [source/wikipedia-muhammad-nasiruddin-al-albani]
-sources: [source/wikipedia-muhammad-nasiruddin-al-albani]
+sources: [source/wikipedia-muhammad-nasiruddin-al-albani, source/tdv-nasiruddin-el-elbani]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"

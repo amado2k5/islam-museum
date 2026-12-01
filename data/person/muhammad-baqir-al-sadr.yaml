@@ -17,24 +17,29 @@ summary:
 roles: [theologian, philosopher, economist]
 wings: [people]
 born:
-  edtf: "1935"
+  edtf: "1935-03-01"
+  hijri: "1353-11-25"
   calendar: gregorian
-  precision: year
+  precision: day
   status: historical
-  sources: [source/wikipedia-muhammad-baqir-al-sadr]
+  derived: true
+  note: "Day from the TDV İslâm Ansiklopedisi article 'SADR, Muhammed Bâkır' by Mehmet Toprak (https://islamansiklopedisi.org.tr/sadr-muhammed-bakir, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
+  sources: [source/tdv-sadr-muhammed-bakir, source/wikipedia-muhammad-baqir-al-sadr]
 died:
   edtf: "1980"
   calendar: gregorian
   precision: year
   status: historical
-  sources: [source/wikipedia-muhammad-baqir-al-sadr]
-relations: []
+  note: "The TDV İslâm Ansiklopedisi article 'SADR, Muhammed Bâkır' by Mehmet Toprak (https://islamansiklopedisi.org.tr/sadr-muhammed-bakir, read 1 December 2026) says he and his sister were arrested and killed in prison in April 1980."
+  sources: [source/tdv-sadr-muhammed-bakir, source/wikipedia-muhammad-baqir-al-sadr]
+relations:
+  - { type: born_in, target: place/kadhimiya, sources: [source/tdv-sadr-muhammed-bakir] }
 faith:
   - value: unknown
     basis: unknown
     note: "Iraqi Twelver Shia jurist and marja' of the Sadr scholarly family. This attestation is preserved here, but under the two-independent-sources rule for modern figures a single source does not settle a school or order, so the value is recorded as unknown."
     sources: [source/wikipedia-muhammad-baqir-al-sadr]
-sources: [source/wikipedia-muhammad-baqir-al-sadr]
+sources: [source/wikipedia-muhammad-baqir-al-sadr, source/tdv-sadr-muhammed-bakir]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
