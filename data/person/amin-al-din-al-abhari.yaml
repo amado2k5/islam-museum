@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136333639
 provenance:
@@ -31,6 +31,7 @@ provenance:
 status:
   review: draft
   completeness: 1
+born: { edtf: "1286", calendar: gregorian, precision: year, note: "From Wikidata Q136333639 (P569, a statement with a reference: P248=Q21527102), item revision 2490398954, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1333~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Shadharat al-Dhahab Confirmed on 13 November 2026 against Wikidata Q136333639 (P570, a statement with a reference), item revision 2490398954.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/abhar, note: "Place association from the person's nisba/name ⁦(الأبهري)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }

@@ -19,6 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1662", calendar: gregorian, precision: year, note: "From Wikidata Q805549 (P569, a statement with a reference: P248=Q18785969), item revision 2562649861, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1712", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/osmanc-k, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }

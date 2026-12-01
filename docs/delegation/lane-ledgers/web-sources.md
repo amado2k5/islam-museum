@@ -481,3 +481,34 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-3 | ali-ibn-yunus-al-munajjim born 0950~ julian year <- Wikidata Q459921 P569 rev 2568007095 refs P248=Q746368
 2026-11-30 | web-wikidata-dates-3 | ali-munshi died 1733 gregorian year <- Wikidata Q136148953 P570 rev 2462227465 refs P854=https://islamansiklopedisi.org.tr/ali-munsi
 2026-11-30 | web-wikidata-dates-3 | ali-riza-pasha born 1860 gregorian year <- Wikidata Q1388930 P569 rev 2562649731 refs P248=Q3294867
+2026-11-30 | web-wikidata-dates-4 | ali-shirughani died 1714 gregorian year <- Wikidata Q136333729 P570 rev 2490393799 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | aloys-musil born 1868-06-30 (1285-03-09 AH, derived) gregorian day <- Wikidata Q695730 P569 rev 2564162549 refs P248=Q130368343, P854=https://tritius.kmol.cz/authority/741515, P248=Q13550863, P248=Q101207543, P248=Q107456632, P248=Q237227, P248=Q115101618, P854=https://www.enkm.cz/alois-musil, P248=Q19938912, P248=Q125023568, P854=https://aleph.vkol.cz/F/?func=find-c&ccl_term=sys=000001114&local_base=svk04
+2026-11-30 | web-wikidata-dates-4 | altunjuzade died 1524 gregorian year <- Wikidata Q136148959 P570 rev 2462227467 refs P854=https://islamansiklopedisi.org.tr/altuncuzade
+2026-11-30 | web-wikidata-dates-4 | altunjuzade born 1451 gregorian year <- Wikidata Q136148959 P569 rev 2462227467 refs P854=https://islamansiklopedisi.org.tr/altuncuzade
+2026-11-30 | web-wikidata-dates-4 | amalric-i born 1136 julian year <- Wikidata Q311808 P569 rev 2575723991 refs P248=Q746368, P248=Q136450325, P248=Q5375741
+2026-11-30 | web-wikidata-dates-4 | amin-al-din-al-abhari born 1286 gregorian year <- Wikidata Q136333639 P569 rev 2490398954 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | amjazada-koprulu-husayn-pasha born 1644 gregorian year <- Wikidata Q460204 P569 rev 2562650899 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-4 | amr-ibn-said-ibn-al-as born 0624 (0003 AH, refine-date qualifier) gregorian year <- Wikidata Q22688930 P569 rev 2522103679 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-4 | aqujili died 1669 (1080 AH, refine-date qualifier) gregorian year <- Wikidata Q124772464 P570 rev 2492321673 refs P248=Q113504685
+2026-11-30 | web-wikidata-dates-4 | ashrafzade-ahmed-diya-al-din died 1784 gregorian year <- Wikidata Q136169321 P570 rev 2528272345 refs P854=https://islamansiklopedisi.org.tr/esrefzade-ahmed-ziyaeddin
+2026-11-30 | web-wikidata-dates-4 | ashrafzade-ahmed-diya-al-din born 1748 gregorian year <- Wikidata Q136169321 P569 rev 2528272345 refs P854=https://islamansiklopedisi.org.tr/esrefzade-ahmed-ziyaeddin
+2026-11-30 | web-wikidata-dates-4 | aswad-darwish-ali died 1614 gregorian year <- Wikidata Q136148934 P570 rev 2462227445 refs P854=https://islamansiklopedisi.org.tr/dervis-ali-esved
+2026-11-30 | web-wikidata-dates-4 | ayas-aga died 1487 gregorian year <- Wikidata Q136126013 P570 rev 2462227705 refs P854=https://islamansiklopedisi.org.tr/ayas-aga
+2026-11-30 | web-wikidata-dates-4 | ayuplu-hasan-pasha died 1724-02 gregorian month <- Wikidata Q136108995 P570 rev 2462226655 refs P854=https://islamansiklopedisi.org.tr/hasan-pasa-eyuplu
+2026-11-30 | web-wikidata-dates-4 | ayuplu-hasan-pasha born 1657 gregorian year <- Wikidata Q136108995 P569 rev 2462226655 refs P854=https://islamansiklopedisi.org.tr/hasan-pasa-eyuplu
+2026-11-30 | web-wikidata-dates-4 | ayyubizade-mustafa died 1707-07-06 (1119-04-05 AH, derived) gregorian day <- Wikidata Q136359187 P570 rev 2490369980 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | ayyubizade-mustafa born 1651 gregorian year <- Wikidata Q136359187 P569 rev 2490369980 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | ayyubzade-mehmed died 1716-06-06 (1128-06-15 AH, derived) gregorian day <- Wikidata Q136359186 P570 rev 2490370459 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-4 | baba-naqqash died 1475 gregorian year <- Wikidata Q136128787 P570 rev 2462227750 refs P854=https://islamansiklopedisi.org.tr/baba-nakkas
+2026-11-30 | web-wikidata-dates-4 | badre-alam-merathi born 1898 gregorian year <- Wikidata Q97224771 P569 rev 2574608314 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-4 | balim-sultan born 1457 gregorian year <- Wikidata Q4853232 P569 rev 2509944794 refs P854=https://islamansiklopedisi.org.tr/balim-sultan
+2026-11-30 | web-wikidata-dates-4 | baltaji-mehmed-pasha born 1662 gregorian year <- Wikidata Q805549 P569 rev 2562649861 refs P248=Q18785969
+2026-11-30 | web-wikidata-dates-4 | bandirmali-hamit-efendi died 1726 gregorian year <- Wikidata Q135512398 P570 rev 2462223330 refs P854=https://islamansiklopedisi.org.tr/bandirmali-hamid-efendi
+2026-11-30 | web-wikidata-dates-4 | barghash-ibn-said-al-busaidi born 1837 gregorian year <- Wikidata Q703018 P569 rev 2571786176 refs P248=Q18785969
+2026-11-30 | web-wikidata-dates-4 | bayazid-khalifa died 1516 gregorian year <- Wikidata Q136128805 P570 rev 2462227755 refs P854=https://islamansiklopedisi.org.tr/bayezid-halife
+2026-11-30 | web-wikidata-dates-4 | bedri-mehmed-efendi died 1655-01 gregorian month <- Wikidata Q136099499 P570 rev 2462226312 refs P854=https://islamansiklopedisi.org.tr/bedri-mehmed-efendi
+2026-11-30 | web-wikidata-dates-4 | bekayi died 1595-01-13 (1003-05-02 AH, derived) gregorian day <- Wikidata Q135679268 P570 rev 2571138667 refs P854=https://islamansiklopedisi.org.tr/bekayi
+2026-11-30 | web-wikidata-dates-4 | bekayi born 1500 gregorian year <- Wikidata Q135679268 P569 rev 2571138667 refs P854=https://islamansiklopedisi.org.tr/bekayi
+2026-11-30 | web-wikidata-dates-4 | bolevi-isa-efendi died 1715-09-21 (1127-09-22 AH, derived) gregorian day <- Wikidata Q135512302 P570 rev 2462223315 refs P854=https://islamansiklopedisi.org.tr/bolevi-isa-efendi
+2026-11-30 | web-wikidata-dates-4 | bolevi-isa-efendi born 1637 gregorian year <- Wikidata Q135512302 P569 rev 2462223315 refs P854=https://islamansiklopedisi.org.tr/bolevi-isa-efendi
+2026-11-30 | web-wikidata-dates-4 | bostan-celebi born 1498 gregorian year <- Wikidata Q136121748 P569 rev 2480610490 refs P854=https://islamansiklopedisi.org.tr/bostan-celebi
