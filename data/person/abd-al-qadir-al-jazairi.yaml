@@ -16,20 +16,20 @@ roles: [ruler, scholar]
 wings: [people]
 periods: [period/colonial-era]
 regions: [maghreb]
-born: { edtf: "1807", hijri: "1222~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "ولد بالقيطنة من قرى وهران {cite:al-aalam p. 140}", sources: [source/al-aalam] }
-died: { edtf: "1883", hijri: "1300~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "توفي بدمشق {cite:al-aalam p. 141}", sources: [source/al-aalam] }
+born: { edtf: "1807", hijri: "1222~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "ولد بالقيطنة من قرى وهران {cite:al-aalam p. 140}. The TDV İslâm Ansiklopedisi article 'ABDÜLKĀDİR el-CEZÂİRÎ' by Ercüment Kuran (https://islamansiklopedisi.org.tr/abdulkadir-el-cezairi, read 1 December 2026) gives 6 September 1808, at a zawiya near the town of Mascara in western Algeria; the value here is kept and the article's reading is recorded beside it.", sources: [source/al-aalam] }
+died: { edtf: "1883-05-26", hijri: "1300-07-19", calendar: gregorian, precision: day, status: tradition, derived: true, note: "توفي بدمشق {cite:al-aalam p. 141}. Day from the TDV İslâm Ansiklopedisi article 'ABDÜLKĀDİR el-CEZÂİRÎ' by Ercüment Kuran (https://islamansiklopedisi.org.tr/abdulkadir-el-cezairi, read 1 December 2026): 26 May 1883, at Damascus; the year agrees with the earlier date. The article prints no Hijri date; the Hijri day here is derived by the tabular conversion.", sources: [source/tdv-abdulkadir-el-cezairi, source/al-aalam] }
 themes: [colonial-wars-and-resistance]
 relations:
   - { type: born_in, target: place/wahran, note: "From text: ولد بالقيطنة من قرى إيالة وهران وتع", sources: [source/al-aalam] }
   - { type: lived_in, target: place/damascus, note: "From text: settled in Damascus", sources: [source/al-aalam] }
   - { type: related_to, target: event/french-occupation-algiers-1246, note: "بويع لقيادة الجهاد إثر دخول الفرنسيين", sources: [source/al-aalam] }
-  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam, source/tdv-abdulkadir-el-cezairi] }
   - { type: lived_in, target: place/wahran, note: "نشأ فيها وتعلم", sources: [source/al-aalam] }
 external_ids:
   wikidata: Q179825
   openiti: "1300CabdQadirJazairi"
   viaf: "90053837"
-sources: [source/al-aalam, source/openiti-corpus, source/wikidata]
+sources: [source/al-aalam, source/openiti-corpus, source/wikidata, source/tdv-abdulkadir-el-cezairi]
 provenance:
   layer: own-research
   source: "الأعلام لخير الدين الزركلي ⁦(ط2)⁩ — باب عبد، ص140-141"

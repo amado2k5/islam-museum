@@ -23,13 +23,14 @@ wings: [people]
 regions: [anatolia-balkans, maghreb]
 periods: [period/gunpowder-empires]
 died:
-  edtf: "1587"
-  hijri: "0995"
+  edtf: "1587-06-25"
+  hijri: "0995-07-19"
   calendar: gregorian
-  precision: year
+  precision: day
   status: tradition
   derived: true
-  sources: [source/dawlat-uthmaniyya-salabi]
+  note: "Day from the TDV İslâm Ansiklopedisi article 'KILIÇ ALİ PAŞA' by İdris Bostan (https://islamansiklopedisi.org.tr/kilic-ali-pasa, read 1 December 2026): 19 Rajab 995 (25 June 1587); the year agrees with the earlier date. The Hijri date is the one the article prints; the tabular conversion confirms its Gregorian date."
+  sources: [source/tdv-kilic-ali-pasa, source/dawlat-uthmaniyya-salabi]
 occupations:
   - job: job/grand-vizier
     kind: primary
@@ -45,7 +46,7 @@ relations:
   - { type: lived_in, target: place/tunis, confidence: low, note: "Associated with تونس per the record's own summary text; relation type pending review.", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/uluj-ali-morocco-1581, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: opposed, target: person/ahmad-al-mansur-al-sadi, sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/tdv-kilic-ali-pasa]
 external_ids:
   wikidata: Q465269
   viaf: "11148436"

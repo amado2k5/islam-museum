@@ -20,12 +20,13 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1388", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Confirmed on 13 November 2026 against Wikidata Q20384774 (P569, a statement with a reference), item revision 2566738251.", sources: [source/wikidata] }
-died: { edtf: "1457", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Confirmed on 13 November 2026 against Wikidata Q20384774 (P570, a statement with a reference), item revision 2566738251.", sources: [source/wikidata] }
+born: { edtf: "1388", hijri: "0790", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Confirmed on 13 November 2026 against Wikidata Q20384774 (P569, a statement with a reference), item revision 2566738251. The TDV İslâm Ansiklopedisi article 'İBNÜ’l-HÜMÂM' by Ferhat Koca (https://islamansiklopedisi.org.tr/ibnul-humam, read 1 December 2026) gives 790 (1388), at Alexandria.", sources: [source/tdv-ibnul-humam, source/wikidata] }
+died: { edtf: "1457-07-29", hijri: "0861-09-07", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Confirmed on 13 November 2026 against Wikidata Q20384774 (P570, a statement with a reference), item revision 2566738251. Day from the TDV İslâm Ansiklopedisi article 'İBNÜ’l-HÜMÂM' by Ferhat Koca (https://islamansiklopedisi.org.tr/ibnul-humam, read 1 December 2026): 7 Ramadan 861 (29 July 1457), at Cairo, with burial in the tomb of Ibn Ata' Allah al-Iskandari in the Qarafa; the year agrees with the earlier date. The Hijri date is the one the article prints; its Gregorian-era date is Julian, which the tabular conversion confirms.", sources: [source/tdv-ibnul-humam, source/wikidata] }
 relations:
-  - { type: born_in, target: place/alexandria, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/wikidata]
+  - { type: born_in, target: place/alexandria, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibnul-humam] }
+  - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibnul-humam] }
+  - { type: buried_in, target: place/al-qarafa, sources: [source/tdv-ibnul-humam] }
+sources: [source/shadharat-dhahab, source/daw-lami-jil-1992, source/wikidata, source/tdv-ibnul-humam]
 external_ids:
   wikidata: Q20384774
   viaf: "81959334"

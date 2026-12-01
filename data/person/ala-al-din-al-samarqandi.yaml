@@ -11,8 +11,8 @@ names:
 roles: [jurist, scholar, writer]
 gender: male
 traditions: [sunni]
-born: { edtf: "1095", calendar: gregorian, precision: year, note: "From Wikidata Q31303123 (P569, a statement with a reference: P248=Q3294867, P248=Q36578, P248=Q47757534), item revision 2574279640, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-died: { edtf: "1157", precision: year, status: tradition, derived: true, note: "Year from the earlier Wikidata card (al-A'lam); not stated on the pages read in badai-sanai-ilmiyya-v1." }
+born: { edtf: "1095", calendar: gregorian, precision: year, note: "From Wikidata Q31303123 (P569, a statement with a reference: P248=Q3294867, P248=Q36578, P248=Q47757534), item revision 2574279640, read on 30 November 2026 through the Wikidata Query Service. The TDV İslâm Ansiklopedisi article 'SEMERKANDÎ, Alâeddin' by Hacı Mehmet Günay (https://islamansiklopedisi.org.tr/semerkandi-alaeddin, read 1 December 2026) reports W. Madelung's conclusion that his birth can be no later than 465 (1073); the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1157", precision: year, status: tradition, derived: true, note: "Year from the earlier Wikidata card (al-A'lam); not stated on the pages read in badai-sanai-ilmiyya-v1. The TDV İslâm Ansiklopedisi article 'SEMERKANDÎ, Alâeddin' by Hacı Mehmet Günay (https://islamansiklopedisi.org.tr/semerkandi-alaeddin, read 1 December 2026) gives 1 Jumada al-Ula 539 (30 October 1144), at Bukhara, as his contemporary al-Sam'ani records, and notes later sources giving 538 and 540; the value here is kept and the article's reading is recorded beside it." }
 summary:
   ar: "علاء الدين محمد بن أحمد بن أبي أحمد السمرقندي، فقيه حنفي صاحب «تحفة الفقهاء»، يصفه تلميذه الكاساني في مقدمة البدائع بـ«أستاذي وارث السنة ومورّثها [مقطع محذوف] رئيس أهل السنة»، ويقول إنه الوحيد من مشايخهم الذي صرف العناية إلى الترتيب في التصنيف. تفقّهت عليه ابنته فاطمة، وتفقّه عليه الكاساني فزوّجه إياها. ويكنّيه المحققون في موضع أبا بكر وفي آخر أبا منصور. {cite:badai-sanai-ilmiyya-v1 p.77} {cite:badai-sanai-ilmiyya-v1 p.88}"
   en: "Ala' al-Din Muhammad ibn Ahmad ibn Abi Ahmad al-Samarqandi, a Hanafi jurist and author of Tuhfat al-Fuqaha'. His student al-Kasani calls him in the preface of al-Bada'i' 'my teacher, heir and bequeather of the sunna [passage omitted] head of the people of the sunna', and says he alone among their masters attended to systematic order in writing. His daughter Fatima studied with him, as did al-Kasani, to whom he married her. The editors give his kunya once as Abu Bakr and once as Abu Mansur."
@@ -29,7 +29,8 @@ relations:
   - { type: lived_in, target: place/samarqand, note: "Place association from the person's nisba/name ⁦(السمرقندي)⁩; denotes association, not proven residence.", sources: [source/badai-sanai-ilmiyya-v1, source/al-aalam], confidence: low }
   - { type: authored, target: work/tuhfat-al-fuqaha, sources: [source/badai-sanai-ilmiyya-v1] }
   - { type: member_of, target: group/hanafi-madhhab, sources: [source/badai-sanai-ilmiyya-v1] }
-sources: [source/badai-sanai-ilmiyya-v1, source/al-aalam, source/wikidata]
+  - { type: died_in, target: place/bukhara, sources: [source/tdv-semerkandi-alaeddin] }
+sources: [source/badai-sanai-ilmiyya-v1, source/al-aalam, source/wikidata, source/tdv-semerkandi-alaeddin]
 external_ids:
   wikidata: Q31303123
   viaf: "13476151"

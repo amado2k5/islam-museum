@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/isaba-matba-al-saada-1328, source/zuhd-ibn-mubarak-azami-scan, source/wikidata]
+sources: [source/isaba-matba-al-saada-1328, source/zuhd-ibn-mubarak-azami-scan, source/wikidata, source/tdv-veysel-karani]
 external_ids:
   wikidata: Q1393228
   viaf: "54948160"
@@ -35,7 +35,7 @@ importance: 2
 status:
   review: published
   completeness: 3
-died: { edtf: "657", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q1393228 (P570, a statement with a reference), item revision 2533195030.", sources: [source/wikidata] }
+died: { edtf: "657", hijri: "0037", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala; Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q1393228 (P570, a statement with a reference), item revision 2533195030. The TDV İslâm Ansiklopedisi article 'VEYSEL KARANÎ' by Necdet Tosun (https://islamansiklopedisi.org.tr/veysel-karani, read 1 December 2026) prints 37 (657) in its heading and says it is accepted that he fought on Ali's side at the Battle of Siffin and fell there; it also notes reports that he died on a campaign to Azerbaijan or in the war in Daylam, and says his burial place is not known.", sources: [source/tdv-veysel-karani, source/wikidata] }
 relations:
   - { type: lived_in, target: place/siffin, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/isaba-matba-al-saada-1328, source/zuhd-ibn-mubarak-azami-scan] }
 
