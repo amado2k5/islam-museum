@@ -19,12 +19,12 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/colonial-era]
-born: { edtf: "1800", calendar: gregorian, precision: year, derived: true, note: "1214 AH = 1800 CE as printed in the entry; source: al-Zirikli, al-A'lam, 15th ed. 2002, vol. 7 pp. 350-351", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-died: { edtf: "1871", calendar: gregorian, precision: year, derived: true, note: "1287 AH = 1871 CE as printed in the entry; source: al-Zirikli, al-A'lam, 15th ed. 2002, vol. 7 pp. 350-351", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+born: { edtf: "1800-03-25", hijri: "1214-10-28", calendar: gregorian, precision: day, derived: true, note: "1214 AH = 1800 CE as printed in the entry; source: al-Zirikli, al-A'lam, 15th ed. 2002, vol. 7 pp. 350-351. Day from the TDV İslâm Ansiklopedisi article 'YÂZİCÎ, Nâsîf b. Abdullah' by Şükran Fazlıoğlu (https://islamansiklopedisi.org.tr/yazici-nasif-b-abdullah, read 1 December 2026): 25 March 1800, at Kfarshima, one of Beirut's coastal villages; the year agrees with the earlier date. The article prints no Hijri date; the Hijri day here is derived by the tabular conversion.", sources: [source/tdv-yazici-nasif-b-abdullah, source/alam-zirikli-dar-al-ilm-2002] }
+died: { edtf: "1871", calendar: gregorian, precision: year, derived: true, note: "1287 AH = 1871 CE as printed in the entry; source: al-Zirikli, al-A'lam, 15th ed. 2002, vol. 7 pp. 350-351. The TDV İslâm Ansiklopedisi article 'YÂZİCÎ, Nâsîf b. Abdullah' by Şükran Fazlıoğlu (https://islamansiklopedisi.org.tr/yazici-nasif-b-abdullah, read 1 December 2026) gives 1871, not long after the death of his eldest son Habib during his own illness.", sources: [source/tdv-yazici-nasif-b-abdullah, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
-  - { type: born_in, target: place/kfarshima, sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3055952); entry: born at Kafarshima in Lebanon (al-A'lam vol. 7 pp. 350-351)." }
+  - { type: born_in, target: place/kfarshima, sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-yazici-nasif-b-abdullah], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3055952); entry: born at Kafarshima in Lebanon (al-A'lam vol. 7 pp. 350-351)." }
   - { type: died_in, target: place/bayrut, sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q3820); entry: died in Beirut (al-A'lam vol. 7 pp. 350-351)." }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-yazici-nasif-b-abdullah]
 external_ids:
   wikidata: Q4166020
   viaf: "90060796"

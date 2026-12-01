@@ -19,11 +19,11 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
-died: { edtf: "0904", precision: year, status: tradition, derived: true }
+died: { edtf: "0904", hijri: "0291", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'İBRÂHİM el-HAVVÂS' by Mustafa Bahadıroğlu (https://islamansiklopedisi.org.tr/ibrahim-el-havvas, read 1 December 2026) prints 291 (904) in its heading and says he died at Rayy, where he had spent most of his life.", sources: [source/tdv-ibrahim-el-havvas] }
 relations:
   - { type: born_in, target: place/amol, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: born_in, target: place/samarra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/risala-qushayriyya-minhaj-2017]
+  - { type: born_in, target: place/samarra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibrahim-el-havvas] }
+sources: [source/al-aalam, source/risala-qushayriyya-minhaj-2017, source/tdv-ibrahim-el-havvas]
 external_ids:
   wikidata: Q5955876
 provenance:

@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/mongol-post-mongol]
-sources: [source/shadharat-dhahab, source/wikidata]
+sources: [source/shadharat-dhahab, source/wikidata, source/tdv-ici-adududdin]
 external_ids:
   wikidata: Q12227337
   viaf: "65315194"
@@ -32,8 +32,8 @@ provenance:
 status:
   review: published
   completeness: 3
-born: { edtf: "1281", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q12227337 (P569, a statement with a reference), item revision 2565778815.", sources: [source/wikidata] }
-died: { edtf: "1355", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q12227337 (P570, a statement with a reference), item revision 2565778815.", sources: [source/wikidata] }
+born: { edtf: "1281", hijri: "0680", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q12227337 (P569, a statement with a reference), item revision 2565778815. The TDV İslâm Ansiklopedisi article 'ÎCÎ, Adudüddin' by Tahsin Görgün (https://islamansiklopedisi.org.tr/ici-adududdin, read 1 December 2026) gives 680 (1281), at Ij near Shiraz.", sources: [source/tdv-ici-adududdin, source/wikidata] }
+died: { edtf: "1355", hijri: "0756", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q12227337 (P570, a statement with a reference), item revision 2565778815. The TDV İslâm Ansiklopedisi article 'ÎCÎ, Adudüddin' by Tahsin Görgün (https://islamansiklopedisi.org.tr/ici-adududdin, read 1 December 2026) prints 756 (1355) in its heading and says that the governor of Kirman had him arrested for an unknown reason and imprisoned at Diraymiyan, where he died.", sources: [source/tdv-ici-adududdin, source/wikidata] }
 occupations:
   - job: job/mutakallim
     kind: primary
@@ -47,3 +47,4 @@ occupations:
     sources: [source/shadharat-dhahab, source/wikidata]
 relations:
   - { type: lived_in, target: place/shiraz, note: "From text: qadi of Shiraz", sources: [source/shadharat-dhahab] }
+  - { type: born_in, target: place/ij, sources: [source/tdv-ici-adududdin] }
