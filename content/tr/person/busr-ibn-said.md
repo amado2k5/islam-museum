@@ -2,8 +2,11 @@
 id: person/busr-ibn-said
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/busr-ibn-said.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/ar/person/busr-ibn-said.md"}
 ---
-## Özet
-Tabii olan İbn el-Hadrami'nin özgür kasabı Basr ibn Sa'id al-Madani al-Abd. Ebu Huraira, Osman Ebu Said, Ebu Said, Seyd bin Ebi Vaqqas, Zayd ibn Tebit ve diğerlerinden rivayet etti. Salim ibn Ebi el-Nadr, Ya'qub bin el-Eşec, Ebu Salamah ibn Abdülrahman ve diğerleri ondan rivayet etti. İbn Ma'in ve el-Nasa'i onu güvenilir biri olarak tanımladı ve kitapta yüz hicri yılındaki ölümünü belirtti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6799}
+## Genel Bakış
+Büsr ibn Saîd el-Medenî, âbid bir tâbiîdir; İbnü'l-Hadremî'nin mevlâsıdır. Ebû Hureyre, Osman, Ebû Saîd, Sa'd ibn Ebî Vakkâs, Zeyd ibn Sâbit ve başkalarından rivayet etti; ondan Sâlim ibn Ebi'n-Nadr, Ya'kûb ibn el-Eşec, Ebû Seleme ibn Abdurrahman ve başkaları rivayet etti. İbn Maîn ve Nesâî onu güvenilir saydı; kaynak vefatını H. 100 olarak verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6799}
+
+## Şezerâtü'z-Zeheb'de
+İbnü'l-İmad, H. 100 yılının olayları arasında Medineli Büsr ibn Saîd'i anar ve onu zahid, âbid ve duâsı kabul olunan biri olarak niteler. {cite:shadharat-dhahab vol. 1 p. 404} Büsr'ün Osman ve Zeyd ibn Sâbit'ten rivayet ettiğini ve mevlâlığının İbnü'l-Hadremî oymağına ait olduğunu söyler. {cite:shadharat-dhahab vol. 1 p. 404}

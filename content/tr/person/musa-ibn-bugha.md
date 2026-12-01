@@ -2,14 +2,17 @@
 id: person/musa-ibn-bugha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/musa-ibn-bugha.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/ar/person/musa-ibn-bugha.md"}
 ---
-## Özet
-Musa ibn Bagha, erken Abbasi döneminin liderlerinden biriydi. Al-Baladhuri, el-Mu'tazz'ı dağa atadığını ve onu Tabaristan'da ortaya çıkan Talibanlarla savaşmak üzere Kum'a gönderdiğini belirtir; burayı zorla fethetti ve birçok halkını öldürdü. {cite:futuh-buldan-maarif-1407 p.440-443}
+## Genel Bakış
+Mûsâ ibn Buğâ, erken Abbâsî dönemi komutanlarındandır. el-Belâzürî, onun el-Mu'tezz'in Cibâl valisi olduğunu ve Taberistan'da ortaya çıkan Tâlibîlere karşı savaşmak üzere Kum'a gönderildiğini, şehri zorla alıp halkından çok sayıda kişiyi öldürdüğünü aktarır. {cite:futuh-buldan-maarif-1407 p.440-443}
 
-Al-Mas'udi, Al-Muhtadi'nin onu Baykyal ile birlikte Masur al-Şeri ile savaşmaya götürdüğünü ve birbirlerini öldürme mektupları alışverişinde bulunduklarını anlatır; ta ki olaydan haberdar olup geri dönene kadar. Türklerin Al-Muhtadi'yi öldürmesine katılmadığı belirtilir. {cite:muruj-al-dhahab p. 559-560}
+el-Mes'ûdî, el-Muhtedî'nin onu Bâyikâl ile birlikte Müsâvver eş-Şârî'ye karşı gönderdiğini; ikisinin de diğerini öldürme konusunda birbirine mektup yazdığını, sonunda bunu öğrenip geri döndüklerini rivayet eder. Onun Türklerin el-Muhtedî'yi öldürme eylemine katılmadığını da belirtir. {cite:muruj-al-dhahab p. 559-560}
 
-Al-Mas'udi, 264 Hicri yılında öldüğünü ve bir şairin onu övdüğünü ama ona hiçbir şey ulaştıramadığını, bu yüzden onun hakkında ölümüne gururla anlatan şiirler yazdığını ekler. {cite:muruj-al-dhahab p. 576-577}
+el-Mes'ûdî ayrıca onun H. 264'te vefat ettiğini, onu öven bir şairin hiçbir ödül alamadığını ve bunun üzerine ölümüne sevinen şiirler yazdığını ekler. {cite:muruj-al-dhahab p. 576-577}
 
-Not: Verilerde kaydedilen dönemler "yetişkinler" dahil olup inceleme gerektirir.
+## Şezerâtü'z-Zeheb'de
+İbnü'l-İmad, H. 264 yılının olayları arasında emir Mûsâ ibn Buğâ el-Kebîr'in vefatını anar ve babası gibi büyük komutanlar ve cesurlar arasında olduğunu söyler. {cite:shadharat-dhahab vol. 3 p. 277}
+
+Not: Verilerde onun için kayıtlı dönemler arasında «er-Râşidûn» bulunmaktadır ve bu gözden geçirilmelidir.

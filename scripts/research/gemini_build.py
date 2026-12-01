@@ -52,8 +52,12 @@ OUTPUT (follow exactly)
 3. For every id, one more row with section = STATUS and fact_en = FOUND, PARTIAL, NOT_FOUND or IDENTITY_UNCLEAR, then a short note: if two people, places or books share the name, say which one you mean and how you told them apart (full name, dates, place).
 4. Quote every CSV field that contains a comma. End with the line: Rows answered: <ids answered> of {n}.
 
+WORK ONE ROW AT A TIME. Do not start several searches or helpers in parallel and do not split the rows among sub-tasks: research the first row completely, finish it, then take the next. Only one search or page request is open at any moment.
+
 HONESTY RULES (these matter more than completeness)
 - Never invent or reconstruct a page number, volume, date, URL, name or coordinate. An honest NOT_FOUND is a good answer; a confident guess is a failure.
+- Every fact must be stated on the page you cite. Never name an author, book or scholar that the page itself does not name (do not write "Ibn Kathir" because a story is told by him elsewhere). Never add a detail the page does not carry. The quote is copied from that page. A checker will open every URL and delete facts the page does not support.
+- Prefer TDV İslâm Ansiklopedisi, Encyclopaedia Iranica, EI2/EI3 and the classical sources. Use forums, Q&A sites and news only for what their page plainly states, and say which.
 - Do not transfer one person's dates or deeds to a namesake.
 - Wikipedia and Wikidata only as a cross-check: say so in source_title when you use them, and prefer the source they cite.
 - Prefer: the classical Arabic sources (al-Tabari, Ibn al-Athir, Ibn Kathir, al-Dhahabi, Ibn Khallikan, Yaqut, al-Maqrizi, Ibn Hajar, al-Sakhawi, al-Zirikli's al-A'lam), the Encyclopaedia of Islam (EI2, EI3), TDV İslâm Ansiklopedisi, Encyclopaedia Iranica, Archnet, national heritage registers, academic monographs.

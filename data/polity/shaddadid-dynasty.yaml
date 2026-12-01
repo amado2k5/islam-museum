@@ -10,13 +10,13 @@ label:
   tr: "Banu Shaddad"
   id: "Banu Shaddad"
 summary:
-  ar: "بطاقة أولية لبني شداد، السلالة الكردية التي حكمت أران وأذربيجان وأرمينية من ٩٥١ إلى ١١٩٩م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Banu Shaddad, the Kurdish dynasty ruling Arran, Azerbaijan and Armenia from 951 to 1199; its sources are not yet checked on the page."
-  es: "Boceto de ficha de los Banu Shaddad, la dinastía kurda que gobernó Arran, Azerbaiyán y Armenia desde 951 hasta 1199; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour les Banu Shaddad, la dynastie kurde qui régna sur Arran, l'Azerbaïdjan et l'Arménie de 951 à 1199; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "951 سے 1199 تک بنو شداد، کرد خاندان کی حکمرانی ارران، آذربائیجان اور آرمینیا کے لیے ڈرافٹ کارڈ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "951'den 1199'a kadar Arran, Azerbaycan ve Ermenistan'ı yöneten Kürt hanedanı Banu Shaddad için ön hazırlık kartı; sayfadaki kaynakları henüz incelenmemiştir."
-  id: "Kartu pendahuluan untuk Banu Shaddad, dinasti Kurdi yang memerintah Arran, Azerbaijan, dan Armenia dari tahun 951 hingga 1199 M; sumber-sumbernya di halaman tersebut belum ditinjau."
+  ar: "الشدّادية أسرة صغيرة، كردية الأصل بحسب منجّم باشي، حكمت أران وشرق أرمينية من نحو 340هـ/951م، بخط رئيس في كنجة ودوين وخط لاحق في آني حتى نحو 570هـ/1174م."
+  en: "The Shaddadids were a minor dynasty, Kurdish in origin according to Munejjim Bashi, that ruled Arran and eastern Armenia from about 340/951, with a main line at Ganja and Dwin and a later line at Ani until about 570/1174."
+  es: "Los shaddadíes fueron una dinastía menor, de origen kurdo según Munejjim Bashi, que gobernó Arran y el este de Armenia desde hacia 340/951, con una línea principal en Ganja y Dwin y una línea posterior en Ani hasta hacia 570/1174."
+  fr: "Les Shaddadides furent une dynastie mineure, d'origine kurde selon Munejjim Bashi, qui régna sur l'Arran et l'Arménie orientale depuis vers 340/951, avec une branche principale à Ganja et Dwin et une branche postérieure à Ani jusque vers 570/1174."
+  ur: "شدّادیہ ایک چھوٹا خاندان تھا جو منجّم باشی کے مطابق اصل میں کرد تھا؛ اس نے تقریباً 340ھ/951ء سے اران اور مشرقی آرمینیا پر حکومت کی، گنجہ اور دوین میں اس کی بڑی شاخ تھی اور آنی میں بعد کی شاخ تھی جو تقریباً 570ھ/1174ء تک رہی۔"
+  tr: "Şeddâdiyye, Münecimbaşı'na göre aslen Kürt olan küçük bir hanedandı; yaklaşık 340/951'den itibaren Arran ve doğu Ermenistan'ı yönetti; ana kolu Gence ve Dvin'de, sonraki kolu Ani'de idi ve bu kol yaklaşık 570/1174'e kadar sürdü."
+  id: "Syaddadid adalah dinasti kecil, yang menurut Munejjim Bashi berasal dari Kurdi, yang memerintah Arran dan Armenia timur sejak sekitar 340 H/951 M; cabang utamanya di Ganja dan Dwin, dan cabang yang lebih belakangan di Ani hingga sekitar 570 H/1174 M."
 wings: [time]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/tarikh-ibn-khaldun-ibar]
+sources: [source/tarikh-ibn-khaldun-ibar, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q960395
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: {review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"}

@@ -2,8 +2,11 @@
 id: person/bishr-ibn-marwan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/bishr-ibn-marwan.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-7-mt, source: "content/ar/person/bishr-ibn-marwan.md"}
 ---
-## Özet
-Abdülmelik ibn Mervan'ın kardeşi Bişr bin Mervan, yetmiş üçüncü yılında onu Kufe valisi olarak atadı. Esprili bir edebiyat adamıydı ve şiiri, şiiri ve hüznü severdi. Kardeşi ona, 'Ruh ibn Zanba' senin amcandır, hiçbir şeyin ondan kopması gerekir. Ruh sonra Ruh'u kandırdı ve odasının duvarına şöyle yazdı: 'İbn Mervan büyük bir ölüm yaşadı, bunu kendine sakla,' ta ki Ruh Abdülmelik'e {cite:muruj-al-dhahab p. 102-104} gidene kadar.
+## Genel Bakış
+Abdülmelik bin Mervan'ın kardeşi Bişr bin Mervan; kardeşi onu 73 H.'de Kûfe'ye vali atamıştı. Nükteli bir edip olup şiiri, gece sohbetlerini ve şarkıyı severdi. Kardeşi ona amcan Ruh bin Zinba'nın, hiçbir işi onu geçmeden yapmaman gereken kişi olduğunu söylemişti; bunun üzerine bir nedim, Ruh aleyhine bir oyun kurdu ve Bişr'in odasının duvarına «İbn Mervan'ın ecelinin yaklaştığını, kendin için bir çare bul» diye yazdı; sonunda Ruh Abdülmelik'in yanına gitti. {cite:muruj-al-dhahab p. 102-104}
+
+## Zirikli'nin el-A'lam'ında
+Zirikli onu Mervan bin el-Hakem bin Ebi'l-As el-Kureşî el-Emevî Bişr olarak anar ve ölüm tarihini 75 H. (694 M.) gösterir. {cite:al-aalam vol. 2 p. 55} Onu cömert ve elisaçık bir emir olarak niteler; 74 H.'de kardeşi Abdülmelik adına İki Irak'ın, Basra ve Kûfe'nin emirliğini yürüttü, Basra'da ölen ilk emirdir ve kırk yaşın biraz üzerinde vefat etti. {cite:al-aalam vol. 2 p. 55}

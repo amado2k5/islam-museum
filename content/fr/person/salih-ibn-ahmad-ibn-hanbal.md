@@ -2,11 +2,14 @@
 id: person/salih-ibn-ahmad-ibn-hanbal
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/salih-ibn-ahmad-ibn-hanbal.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/en/person/salih-ibn-ahmad-ibn-hanbal.md"}
 ---
-## Vue d'ensemble
-Salih, fils de l'imam Ahmad ibn Muhammad ibn Hanbal al-Shaybani al-Baghdadi, Abu al-Fadl, est décrit par al-Zirikli comme un juge. L'entrée indique ses années de 203 à 265 H, 818 à 878 ap. J.-C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 188}. L'entrée est courte et ne dit rien au-delà de ce qui suit.
+## Aperçu
+Salih, fils de l'imam Ahmad ibn Muhammad ibn Hanbal al-Shaybani al-Baghdadi, Abu al-Fadl, que al-Zirikli décrit comme juge. La notice lui donne les années 203 à 265 AH, soit 818 à 878 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 188}. La notice est brève et ne dit rien de plus que ce qui suit.
 
 ## Sa vie
-Il est né à Bagdad, a grandi sous la garde de son père, l'imam Ahmad, et lui a pris des nouvelles. Il occupa ensuite la fonction de juge d'Ispahan et y mourut {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 188}.
+Il naquit à Bagdad, grandit sous la tutelle de son père, l'imam Ahmad, et reçut son enseignement. Il occupa ensuite la charge de juge à Ispahan, et y mourut. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 188}.
+
+## Dans le Shadharat al-Dhahab
+Ibn al-Imad recense parmi les événements de 265 AH Salih ibn Ahmad ibn Muhammad ibn Hanbal al-Shaybani, Abu al-Fadl, juge d'Ispahan, et dit qu'il mourut en Ramadan à l'âge de soixante-deux ans. {cite:shadharat-dhahab vol. 3 p. 281} Il entendit Affan et sa génération, et étudia le droit auprès de son père. {cite:shadharat-dhahab vol. 3 p. 281}

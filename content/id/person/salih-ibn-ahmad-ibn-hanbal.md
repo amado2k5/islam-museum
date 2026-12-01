@@ -2,11 +2,14 @@
 id: person/salih-ibn-ahmad-ibn-hanbal
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/salih-ibn-ahmad-ibn-hanbal.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/ar/person/salih-ibn-ahmad-ibn-hanbal.md"}
 ---
 ## Ikhtisar
-Salih ibn Imam Ahmad ibn Muhammad ibn Hanbal al-Shaybani al-Baghdadi, Abu al-Fadl, digambarkan oleh al-Zarkali sebagai seorang hakim. Ia lahir pada tahun 203 H, setara dengan tahun 818 M, dan meninggal pada tahun 265 H, yang bertepatan dengan tahun 878 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 188}. Biografinya singkat, dan hanya yang berikut yang disebutkan.
+Shalih bin al-Imam Ahmad bin Muhammad bin Hanbal asy-Syaibani al-Baghdadi, Abu al-Fadhl, yang oleh az-Zirikli disebut sebagai seorang qadhi. Ia lahir pada tahun 203 H (818 M) dan wafat pada tahun 265 H (878 M). {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 188}. Biografinya singkat dan tidak menyebutkan selain yang tertera berikut ini.
 
 ## Kehidupannya
-Ia lahir di Baghdad, dibesarkan di bawah ayahnya, Imam Ahmad, dan belajar di bawah bimbingan ayahnya. Kemudian ia menjabat sebagai hakim di Isfahan, tempat ia meninggal {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 188}.
+Ia lahir di Baghdad, tumbuh dalam asuhan ayahnya, Imam Ahmad, dan belajar darinya. Kemudian ia memegang jabatan kadi di Isfahan dan wafat di sana. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 188}.
+
+## Dalam Syadzarat al-Dzahab
+Ibnu al-Imad mencatat di antara peristiwa tahun 265 H Shalih bin Ahmad bin Muhammad bin Hanbal asy-Syaibani, Abu al-Fadhl, qadhi Isfahan, dan menyebutkan bahwa ia wafat pada bulan Ramadan dalam usia enam puluh dua tahun. {cite:shadharat-dhahab vol. 3 p. 281} Ia mendengar dari Affan dan angkatannya, dan belajar fikih kepada ayahnya. {cite:shadharat-dhahab vol. 3 p. 281}

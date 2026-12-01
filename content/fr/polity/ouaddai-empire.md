@@ -1,0 +1,22 @@
+---
+id: polity/ouaddai-empire
+lang: fr
+source_lang: en
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-5-mt, source: "content/en/polity/ouaddai-empire.md"}
+---
+## Aperçu
+Le Ouaddaï (Wadai en anglais, Ouadai en français), selon l'article « Wadai » de l'Encyclopaedia of Islam, deuxième édition, est une région de hautes terres à l'ouest du sud du Darfour, située aujourd'hui pour l'essentiel dans l'est du Tchad ; son royaume fut l'un des royaumes islamiques africains apparus à l'aube de l'ère moderne sur les hauts plateaux relativement fertiles à l'ouest de la vallée du Nil et à l'est du lac Tchad. {cite:encyclopaedia-of-islam-2 vol. 11 p. 10} La langue du noyau de la population était le boro mabang, une langue nilo-saharienne ; l'islam pénétra ce monde de hautes terres multiethnique à la fin du Moyen Âge par l'intermédiaire de chefs puissants capables d'ouvrir des routes vers l'extérieur pour la diplomatie et le commerce. {cite:encyclopaedia-of-islam-2 vol. 11 p. 10}
+
+## Origines
+Les plus anciennes traditions légendaires du Ouaddaï sont liées à celles de son voisin oriental, le Darfour. Lorsque la dynastie dadjo-parlante du Darfour fut renversée au XVIe siècle, le Ouaddaï accueillit des réfugiés venus de l'est et, en tant que suzerain, patronna la formation du petit royaume dadjo subordonné de Dar Sila ; à la fin du siècle, les conquérants tundjur qui avaient renversé les Dadjo avaient également fait du Ouaddaï un de leurs tributaires. {cite:encyclopaedia-of-islam-2 vol. 11 pp. 10-11} Au milieu du XVIIe siècle, la domination tundjur disparut partout et fut remplacée par de nouvelles dynasties royales qui revendiquaient une ascendance arabe, soutenues par des éleveurs arabophones ; au Ouaddaï, un chef nommé Abd al-Karim rompit ses liens avec le Darfour et fonda la dynastie régnante historique du royaume. {cite:encyclopaedia-of-islam-2 vol. 11 p. 11}
+
+Suivit plus d'un siècle de lutte non décisive, parfois amère, entre les deux anciens royaumes tundjur ; à la fin du XVIIIe siècle, une détente permit à chacun de connaître un âge impérial : le Darfour s'étendit vers l'est, en direction du Nil, tandis que le Ouaddaï se tourna vers l'ouest pour annexer un vaste empire, qui absorba rapidement le royaume du Bagirmi. {cite:encyclopaedia-of-islam-2 vol. 11 p. 11}
+
+## Gouvernement et administration
+Abd al-Karim et ses successeurs furent des souverains absolus. Considérés comme les défenseurs et propagateurs de l'islam, ils dirigeaient aussi les rituels secrets de la nation pour faire venir la pluie sur une montagne sacrée près de la capitale Wara, et étaient entourés des insignes et des interdits de la royauté sacrée africaine. {cite:encyclopaedia-of-islam-2 vol. 11 p. 11} Le roi était servi par des fonctionnaires titrés, dont la plupart des plus hauts étaient des locuteurs du boro mabang, mais un seigneur pouvait aussi choisir pour des postes de confiance un esclave, un eunuque, un membre capable d'une communauté ethnique plus petite, ou même un étranger ; à mesure que le Ouaddaï s'étendit au XIXe siècle, une nouvelle catégorie de proconsuls impériaux, portant le titre de 'akid, apparut. {cite:encyclopaedia-of-islam-2 vol. 11 p. 11} Le cœur du pays était divisé en quatre provinces correspondant aux points cardinaux, et un système d'impôt permettait d'acquitter en bétail, en sel ou en lingots de fer un impôt levé en grain. {cite:encyclopaedia-of-islam-2 vol. 11 p. 11}
+
+Les guerres étaient souvent des raids dirigés vers le sud pour capturer des esclaves dans de petites communautés voisines qui n'étaient ni musulmanes ni dotées de rois. {cite:encyclopaedia-of-islam-2 vol. 11 p. 11}
+
+## Apogée et fin
+Le Ouaddaï atteignit son apogée sous le sultan Muhammad Sharif (1834-1858), qui noua des relations avec la confrérie sanusiyya ; les liens commerciaux avec la Méditerranée se multiplièrent sous ses fils Ali (1858-1874), puis Yusuf (1874-1898), qui passa ses dernières années à contrer habilement les ambitions des mahdistes soudanais installés au Darfour. {cite:encyclopaedia-of-islam-2 vol. 11 p. 11} Après 1898, le royaume sombra dans une longue lutte pour le trône entre princes rivaux soutenus par des factions de la cour, le Darfour, la Sanusiyya et les Français, qui prirent le contrôle de la capitale en 1909. {cite:encyclopaedia-of-islam-2 vol. 11 p. 11}
