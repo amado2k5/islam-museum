@@ -2,12 +2,15 @@
 id: person/al-bara-ibn-marur
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-bara-ibn-marur.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-5-mt, source: "content/ar/person/al-bara-ibn-marur.md"}
 ---
 ## Ringkasan
-Abu Bishr al-Bara' ibn Ma'rur ibn Sakhr al-Sulami al-Khazraji, penguasa Banu Salamah dan kepala delegasi Ansar dalam [[event/pledges-of-aqaba|Ikrar Kedua Aqabah]]. {cite:mubarakpuri-raheeq}
+Abu Bisyr al-Bara' bin Ma'rur bin Sakhr al-Salami al-Khazraji, pemimpin Bani Salamah dan tetua delegasi Anshar pada [[event/pledges-of-aqaba|Baiat Aqabah kedua]]. {cite:mubarakpuri-raheeq}
 
-Al-Bara' adalah orator dan juru bicara umat di hadapan Nabi dan pamannya [[person/abbas-ibn-abd-al-muttalib|Al-Abbas ibn Abdul-Muttalib]] pada malam Aqabah. Ia menggenggam tangan Nabi dan berkata: "Ya, dan Dia yang mengutus kamu dengan kebenaran sebagai nabi, marilah kami melindungimu dari apa yang dilarang kami, maka berikrarlah setia kepada kami, wahai Rasulullah. Demi Allah, kami adalah umat perang dan umat lingkaran, dan kami mewarisinya dari generasi ke generasi." Nabi memilih beliau sebagai pemimpin umatnya, Banu Salamah. {cite:mubarakpuri-raheeq}
+Pada malam Aqabah, di hadapan Nabi dan pamannya [[person/abbas-ibn-abd-al-muttalib|Abbas bin Abd al-Muththalib]], al-Bara' adalah juru bicara kaumnya dan orang yang berbicara atas nama mereka. Ia memegang tangan Nabi dan berkata: "Ya, demi Dia yang mengutusmu dengan kebenaran sebagai nabi, kami akan melindungimu dari apa yang kami lindungi bagi diri kami. Berbaiatlah kepada kami, wahai Rasulullah, karena demi Allah kami adalah orang-orang perang dan pemilik pedang, yang kami warisi dari generasi ke generasi." Nabi menunjuknya sebagai naqib atas kaumnya, Bani Salamah. {cite:mubarakpuri-raheeq}
 
-Al-Bara' wafat di Madinah di Safar, sebulan sebelum kedatangan Nabi sebagai migran. Ia memerintahkan agar menghadapi Ka'bah dengan makamnya dan menyumbangkan sepertiga hartanya kepada Rasulullah. Nabi berdoa untuknya di garis depan dan menyambut makamnya seperti yang telah diperintahkan. {cite:mubarakpuri-raheeq}
+Al-Bara' wafat di Madinah pada bulan Safar, sebulan sebelum Nabi tiba di sana sebagai muhajir. Ia berwasiat agar kuburnya menghadap Ka'bah dan agar sepertiga hartanya diberikan kepada Rasulullah. Ketika Nabi tiba, beliau menshalatkannya dan berdiri menghadap kuburnya sebagaimana yang diwasiatkan. {cite:mubarakpuri-raheeq}
+
+## Entri al-Zirikli
+Entri al-Zirikli tentang al-Bara' bin Ma'rur bin Sakhr al-Khazraji al-Anshari menyebutnya seorang sahabat, salah satu tokoh yang paling bijak, yang hadir di Aqabah dan termasuk dua belas naqib Anshar. {cite:al-aalam vol. 2 p. 47} Ia mengatakan bahwa al-Bara' adalah orang pertama dari mereka yang berbicara pada malam Aqabah, ketika tujuh puluh orang Anshar bertemu Rasulullah dan berbaiat kepadanya, dan naqib pertama yang wafat, sebulan sebelum hijrah. {cite:al-aalam vol. 2 p. 47}

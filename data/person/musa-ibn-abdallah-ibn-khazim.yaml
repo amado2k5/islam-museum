@@ -11,7 +11,7 @@ summary:
   id: "Musa ibn Abdullah ibn Khazim al-Sulami; ketika ayahnya dibunuh, ia datang kepada raja al-Tirmidh, yang memberinya perlindungan dan melindunginya, dan sekelompok orang yang bersamanya mengusirnya dari sana, dan ia berhasil mengalahkannya saat masih berlawanan. Ketika ia dibunuh, tempat itu jatuh ke tangan para gubernur, lalu rakyatnya memberontak, dan Qutaybah ibn Muslim merebutnya."
 periods: [period/umayyad]
 wings: [people]
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research
@@ -19,4 +19,4 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "704", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari; al-Dhahabi (Tarikh al-Islam)" }
 relations:
-  - { type: lived_in, target: place/tirmidh, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: lived_in, target: place/tirmidh, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/futuh-buldan-maarif-1407, source/al-aalam] }

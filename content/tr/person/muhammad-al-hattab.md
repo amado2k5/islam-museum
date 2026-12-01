@@ -2,8 +2,11 @@
 id: person/muhammad-al-hattab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-al-hattab.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-5-mt, source: "content/ar/person/muhammad-al-hattab.md"}
 ---
 ## Özet
-Muhammed bin Muhammed bin Abdurrahman el-Ra'ini, el-Hattab olarak bilinir, Magrip kökenli Maliki hukukçusu ve tasavvuf âlimiydi; Mekke'de doğmuş ve ünlü olmuş, batıdaki Trablus'ta ölmüştür. Eserleri arasında altı ciltlik 'Mawahib al-Jalil fi Sharh Mukhtasar Khalil', İbn Ghazi'nin 'Sharh Naz'ir Risalat al-Qayrawani' adlı eseri ve gökbilimsel eserlerle namaz vakitlerinin çıkarılmasına dair bir risale bulunmaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1620}
+Muhammed ibn Muhammed ibn Abdurrahman er-Ru'aynî, el-Hattâb olarak tanınan, sûfî âlimlerden bir Mâlikî fakihidir. Aslen Mağriplidir; Mekke'de doğup orada ün kazanmış, Trablusgarp'ta vefat etmiştir. Eserleri arasında altı cilt olan "Mevâhibü'l-Celîl fî Şerhi Muhtasari Halîl", İbn Gâzî'nin Kayrevânî risalesinin benzerlerini nazma döken eserinin şerhi ve astronomi yöntemleriyle namaz vakitlerinin tespitine dair bir risale vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1620}
+
+## El-A'lâm'da Tercümesi
+Ziriklî, Muhammed ibn Muhammed ibn Abdurrahman er-Ru'aynî'yi, künyesi Ebû Abdullah olarak, el-Hattâb adıyla tercüme eder; hayatını hicrî 902 ile 954 yılları, yani miladî 1497 ile 1547 arasına koyar ve onu sûfî âlimlerinden bir Mâlikî fakihi olarak tanıtır; aslen Mağriplidir, Mekke'de doğup tanınmıştır. {cite:al-aalam vol. 7 p. 58} Kitapları arasında usûl alanında "Kurratü'l-Ayn bi-Şerhi Verakâti İmâmi'l-Haremeyn", "Tahrîru'l-Kelâm fî Mesâili'l-İltizâm", hac menasiki üzerine "Hidâyetü's-Sâlik el-Muhtâc", "Tefrîcü'l-Kulûb bi'l-Hısâli'l-Mükeffire" ve Mâlikî fıkhı alanında altı cilt olan "Mevâhibü'l-Celîl fî Şerhi Muhtasari Halîl" sayılır. {cite:al-aalam vol. 7 p. 58}

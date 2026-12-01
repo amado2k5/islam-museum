@@ -14,7 +14,7 @@ wings: [people]
 died: { edtf: "698", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi)" }
 relations:
   - { type: ruled_over, target: place/sijistan, sources: [source/wikidata], confidence: low, note: "en: 'Ubaydallah ibn Abi Bakra; Ziyad's governor of Sijistan after al-Rabi's dismissal — at Barzan he granted R" }
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam, source/shadharat-dhahab]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research

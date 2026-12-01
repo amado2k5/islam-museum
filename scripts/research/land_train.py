@@ -53,7 +53,8 @@ def packet_files(pdir):
 
 
 def check(pdir, m):
-    if not m.get("verifier_agent") or "pending" in str(m.get("verifier_agent")):
+    verifier = m.get("verifier_agent") or (m.get("checks") or {}).get("verifier_agent")
+    if not verifier or "pending" in str(verifier):
         return "no verifier named"
     ents = m.get("entities") or []
     if len(ents) > 25:

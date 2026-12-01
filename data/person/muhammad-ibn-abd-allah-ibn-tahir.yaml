@@ -18,7 +18,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch29
-sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab]
+sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/al-aalam, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
@@ -26,4 +26,4 @@ status:
 born: { edtf: "824", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 died: { edtf: "867", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
-  - { type: lived_in, target: place/baghdad, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab] }
+  - { type: lived_in, target: place/baghdad, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/al-aalam, source/shadharat-dhahab] }

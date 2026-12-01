@@ -2,11 +2,28 @@
 id: polity/khwarazmian-empire
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/polity/khwarazmian-empire.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-2-mt, source: "content/en/polity/khwarazmian-empire.md" }
 ---
-## Vue d'ensemble
-L'empire khwarazmien, fondé en 1077 ap. J.-C. et prit fin en 1231 ap. J.-C. {cite:wikidata}
+## Aperçu
+Khwarazm-Shah était l'ancien titre des souverains de Khwarazm, employé régulièrement au début de la période islamique jusqu'aux invasions mongoles, puis sporadiquement après celles-ci, selon l'article « Khwarazm-Shahs » de l'Encyclopaedia of Islam, deuxième édition. L'article distingue quatre dynasties portant ce titre ; la quatrième, la plus brillante, qui commença en 490/1097 et prit fin en 628/1231, fit de Khwarazm, pendant un certain temps, le centre de l'empire militaire le plus puissant du monde islamique oriental, dans les décennies comprises entre le déclin des grands Seldjoukides et l'apparition des Mongols. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
 
-## Non couvert ici
-Les deux dates proviennent de Wikidata, et c'est une source unique. Les données ne contiennent ni règles ni événements jusqu'à présent.
+## Les trois premières dynasties
+Al-Biruni nomme une première lignée, les Afrighides, commençant en 305 apr. J.-C. et durant jusqu'à ce que les Ma'munides les renversent en 385/995 ; l'article juge suspecte sa liste de vingt-deux souverains et doute de sa fiabilité pour le Khwarazm préislamique. Les Samanides avaient étendu leur autorité sur le Khwarazm au début du IVe siècle de l'hégire (Xe siècle). {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Abu al-Abbas Ma'mun b. Muhammad, émir de Gurgandj, renversa les Afrighides de Kath en 385/995, tua le dernier shah, et fonda une deuxième lignée de Khwarazm-Shahs de courte durée, de 385 à 408/995 à 1017. La cour ma'munide de Gurgandj devint un centre de savoir et un pôle d'attraction pour les savants et les lettrés de tout l'Orient islamique ; autour de Ma'mun II se trouvaient le philosophe Ibn Sina, Abu Sahl al-Masihi, le mathématicien Abu Nasr al-Iraq et le médecin Abu al-Khayr al-Hasan b. al-Khammar. Dans les ruines de Kunya Urgench, un minaret porte une inscription indiquant que Ma'mun II en avait ordonné la construction en 401/1011. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## Ghaznavides et Seldjoukides
+En 405/1014, Mahmud de Ghazni exigea de Ma'mun II qu'il fasse figurer le nom du sultan dans la khutba ; lorsque Ma'mun fut assassiné en 407/1017, dans une réaction nationale contre sa soumission, Mahmud envahit le pays, battit les forces locales à Hazarasp et emmena un grand nombre de captifs à Ghazni. À partir de 408/1017, le Khwarazm fit partie de l'empire ghaznévide ; Mahmud nomma son commandant esclave Abu Sa'id Altuntash gouverneur, avec le titre de Khwarazm-Shah. Altuntash et ses deux fils formèrent la courte troisième dynastie, de 408 à 432/1017 à 1041. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Altuntash mourut au combat, en luttant aux côtés de Mahmud contre le Qarakhanide Alitigin, en 423/1032 ; son fils Harun, qui avait cherché une alliance avec les Turkmènes seldjoukides, fut assassiné sur l'instigation de Mas'ud en 425/1034 ; son frère Isma'il Khandan fut chassé en 432/1041 par le chef oghuz Shah Malik. Toghril et Chaghri chassèrent Shah Malik en 433/1042, et le Khwarazm fut intégré aux domaines seldjoukides. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## La quatrième dynastie
+Le soldat esclave seldjoukide Ekinchi b. Qochqar fut nommé avec le titre effectif de Khwarazm-Shah en 490/1097 et fut tué la même année ; le gouverneur du Khurasan donna la charge et le titre à Qutb al-Din Muhammad, fils d'Anushtigin, que Malik Shah avait nommé gouverneur titulaire au moins du Khwarazm. Sa nomination inaugure la quatrième dynastie. Qutb al-Din Muhammad gouverna de 490/1097 à 521/1127 en fidèle vassal du sultan Sanjar ; son fils Ala al-Din Atsiz, de 521 à 551/1127 à 1156, fut le véritable fondateur de la splendeur de la dynastie, cherchant une autonomie khwarazmienne effective tout en restant nominalement soumis à Sanjar jusqu'au bout. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Il-Arslan, de 551 à 567/1156 à 1172, et ses successeurs jouirent d'une plus grande liberté d'action après la mort de Sanjar et l'effondrement du pouvoir seldjoukide à l'est ; les Kara Khitay revendiquèrent la suzeraineté sur le Khwarazm, mais intervinrent peu, pourvu que le tribut soit régulièrement envoyé. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+## Tekish, Muhammad et la fin
+Les shahs atteignirent de nouveaux sommets sous Ala al-Din Tekish, de 567 à 596/1172 à 1200, qui contint les Ghourides au Khurasan et mit fin à la grande sultanat seldjoukide de l'ouest de la Perse, en battant Toghril b. Arslan, le dernier de la lignée, en 590/1194. En 595/1199, le calife al-Nasir investit formellement Tekish du sultanat d'Irak (la Perse occidentale), du Khurasan et du Turkestan ; mais lorsqu'il mourut l'année suivante, la population du Jibal se souleva et massacra les troupes khwarazmiennes détestées, dont les armées, comprenant de nombreux Turkmènes de la steppe, dont certains encore païens, s'étaient acquis une réputation peu enviable de cruauté et de barbarie en Perse. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}
+
+Son fils Ala al-Din Muhammad, de 596 à 617/1200 à 1220, prit une partie des territoires ghourides après la mort du sultan ghouride, tua Uthman Khan de Samarcande avant 608/1212 et hérita de l'héritage qarakhanide en Transoxiane. Il dénonça al-Nasir comme inapte à régner, proclama un anti-calife alide, et commença à marcher sur Bagdad ; mais de violentes tempêtes de neige arrêtèrent ses forces au Kurdistan et au Luristan pendant l'hiver 614/1217-1218. L'avancée des Mongols coïncida avec ses dernières années, et sous son fils Jalal al-Din Mingburnu, de 617 à 628/1220 à 1231, elle conduisit à la chute et à la désintégration complète de cet empire étendu mais éphémère. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khwarazm-Shahs}

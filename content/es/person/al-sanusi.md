@@ -2,11 +2,14 @@
 id: person/al-sanusi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-sanusi.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-5-mt, source: "content/en/person/al-sanusi.md"}
 ---
-## Visión general
-El imán Muhammad ibn Yusuf ibn al-Husayn al-Sanusi, un erudito del Magreb, escribió "Umm al-Barahin" sobre doctrina, un resumen que contiene todas las doctrinas del monoteísmo, y lo finalizó con las dos palabras del testimonio. Luego escribió un breve comentario sobre él. {cite:kashf-zunun-furqan p.635} Véase [[work/umm-al-barahin|Umm al-Barahin]].
+## Resumen
+El imam Muhammad ibn Yusuf ibn al-Husayn al-Sanusi, erudito del Magreb. Escribió "Umm al-Barahin" sobre la doctrina, un compendio que contiene todas las doctrinas del monoteísmo, y lo terminó con las dos palabras del testimonio. Después escribió un breve comentario sobre él. {cite:kashf-zunun-furqan p.635} Véase [[work/umm-al-barahin|Umm al-Barahin]].
 
-## ¿Qué necesita una fuente?
-Las fechas de su nacimiento y fallecimiento, así como los detalles de su biografía, no aparecen en esta página y requieren de una fuente adicional.
+## La entrada de al-Zirikli
+La entrada de al-Zirikli sobre Muhammad ibn Yusuf ibn Umar ibn Shu'ayb al-Sanusi, al-Hasani por parte de madre, Abu Abdallah, sitúa su vida entre 832 y 895 AH (1428 a 1490 d. C.) y lo llama el erudito de Tlemcen de su tiempo y su hombre piadoso. {cite:al-aalam vol. 7 p. 154}
+
+## Obras
+Al-Zirikli enumera entre sus obras un comentario al Sahih al-Bujari que no terminó, un comentario a los Preliminares del álgebra de Ibn al-Yasmin, un comentario al Yumal de al-Junayi sobre lógica, una exégesis de la sura Sad y las suras siguientes, el credo llamado 'Aqidat ahl al-tawhid, también denominado Credo Mayor, Umm al-Barahin, también denominado Credo Menor, un comentario a las dos palabras del testimonio, el Credo Medio, un comentario de al-Ayurrumiyya en gramática, y remedios probados en medicina. {cite:al-aalam vol. 7 p. 154} También menciona Mukammil ikmal al-ikmal, sobre el Sahih de Muslim, y Nusrat al-faqir, una réplica a Abu al-Hasan al-Saghir. {cite:al-aalam vol. 7 p. 154}

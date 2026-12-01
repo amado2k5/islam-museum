@@ -5,7 +5,7 @@ The chain that replaces a human reader: the source text on the harvest drive -> 
 verbatim quote and the path of the text it came from) -> the prose (checked against the dossier by the judge). This
 script checks the first link: each `quote` must occur in `text_file` (a path under the harvest root), after
 normalising both sides (Arabic diacritics and tatweel removed, alef, ya, ta marbuta and hamza forms unified, Latin
-lower-cased and accents removed, punctuation and spacing ignored). A quote that matches nothing at 85% or more of its
+lower-cased and accents removed, punctuation and spacing ignored). A quote that matches nothing at QUOTE_MATCH (92%) or more of its
 length fails. With an `anchor` (the entry's headword), the quote must also lie inside that entry: a quote whose words
 recur in a neighbouring entry (dates lines, formulae) would otherwise pass on the wrong entry.
 
@@ -36,6 +36,7 @@ import yaml
 HARVEST = os.environ.get("HARVEST", "/Volumes/exmicroSD/islam-museum-harvest")
 _cache = {}
 ANCHOR_SPAN = 12000  # characters of normalised text after the headword that count as the entry
+QUOTE_MATCH = 0.92  # share of the quote's characters that must match; OCR noise needs some slack, an invented word should not pass
 
 
 def norm(s):
@@ -82,7 +83,7 @@ def found(quote, text):
     for m in re.finditer(re.escape(anchor), text):
         lo, hi = max(0, m.start() - len(q)), min(len(text), m.end() + len(q))
         sm = difflib.SequenceMatcher(None, q, text[lo:hi], autojunk=False)
-        if sum(b.size for b in sm.get_matching_blocks()) >= 0.85 * len(q):
+        if sum(b.size for b in sm.get_matching_blocks()) >= QUOTE_MATCH * len(q):
             return True
     return False
 

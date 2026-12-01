@@ -2,10 +2,16 @@
 id: person/khuzayma-ibn-khazim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/khuzayma-ibn-khazim.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-5-mt, source: "content/ar/person/khuzayma-ibn-khazim.md"}
 ---
 ## Özet
-Ruh ibn Hatim al-Muhallabi'den sonra ve Yezid ibn Mazid el-Şeybani'den önce gelen Abbasilerin Ermeni valilerinden biriydi. Al-Baladhuri onu valilerin en güçlüsü olarak tanımladı. {cite:futuh-buldan-maarif-1407 p.296}
+Abbâsîler adına Ermenistan valilerinden biriydi; Ravh ibn Hâtim el-Muhellebî'den sonra, Yezîd ibn Mezyed eş-Şeybânî'den önce gelmiştir. Belâzürî, onu valiler arasında en sert yönetici olarak niteler. {cite:futuh-buldan-maarif-1407 p.296}
 
-Daha önce kurulmamış olan Dabil ve Al-Nashwa'daki bölgeyi kuran kişiydi. [[event/khuzayma-land-survey|Khuzaymah bölgesine]] bakınız. {cite:futuh-buldan-maarif-1407 p.296}
+Debîl ve en-Neşvâ'da, ondan önce yapılmayan arazi ölçümünü (kadastro) başlatan kişi odur. Bkz. [[event/khuzayma-land-survey|Huzeyme'nin ölçümü]]. {cite:futuh-buldan-maarif-1407 p.296}
+
+## El-A'lâm'da Tercümesi
+Ziriklî, Huzeyme ibn Hâzim et-Temîmî'yi tercüme eder; onu Reşîd, Emîn ve Me'mûn döneminin büyük komutanlarından bir vali olarak tanıtır ve hicrî 203, yani miladî 819 yılında öldüğünü belirtir. {cite:al-aalam vol. 2 p. 305} Birçok savaşta bulunduğunu, orduları yönettiğini; Reşîd döneminde Basra'yı, Emîn döneminde Cezîre'yi idare ettiğini anlatır. {cite:al-aalam vol. 2 p. 305} Emîn ile Me'mûn arasındaki anlaşmazlık büyüyünce, Me'mûn'un taraftarlarına katıldığını ve Emîn öldürülene kadar Bağdat'ın kuşatmasında yer aldığını, sonra Bağdat'ta kalıp orada öldüğünü söyler. {cite:al-aalam vol. 2 p. 305}
+
+## Şezeratü'z-Zeheb'de
+İbnü'l-İmâd, hicrî 203 yılının olayları arasında, Abbâsî devletinin büyük komutanlarından emir Huzeyme ibn Hâzim el-Horasânî'yi anar. {cite:shadharat-dhahab vol. 3 p. 13}

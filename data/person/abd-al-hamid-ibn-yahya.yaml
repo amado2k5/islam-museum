@@ -17,7 +17,7 @@ provenance:
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 422"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-41
-sources: [source/fihrist-ibn-al-nadim, source/futuh-buldan-maarif-1407, source/tarikh-khulafa-minhaj-1434]
+sources: [source/fihrist-ibn-al-nadim, source/futuh-buldan-maarif-1407, source/tarikh-khulafa-minhaj-1434, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/katib
@@ -27,4 +27,4 @@ occupations:
     sources: [source/tdv-katip]
 died: { edtf: "750", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Fihrist (Ibn al-Nadim: al-Katib" }
 relations:
-  - { type: lived_in, target: place/al-sham, note: "Only the record-level region (levant-iraq) is attested; broad-region edge flagged for review.", sources: [source/fihrist-ibn-al-nadim, source/futuh-buldan-maarif-1407, source/tarikh-khulafa-minhaj-1434], confidence: low }
+  - { type: lived_in, target: place/al-sham, note: "Only the record-level region (levant-iraq) is attested; broad-region edge flagged for review.", sources: [source/fihrist-ibn-al-nadim, source/futuh-buldan-maarif-1407, source/tarikh-khulafa-minhaj-1434, source/al-aalam], confidence: low }
