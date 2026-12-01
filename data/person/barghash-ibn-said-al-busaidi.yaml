@@ -19,11 +19,11 @@ summary:
 wings: [people]
 regions: [east-africa]
 periods: [period/colonial-era]
-born: { edtf: "1837", calendar: gregorian, precision: year, note: "From Wikidata Q703018 (P569, a statement with a reference: P248=Q18785969), item revision 2571786176, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-died: { edtf: "1888", precision: year, status: tradition, derived: true }
+born: { edtf: "1837", calendar: gregorian, precision: year, note: "From Wikidata Q703018 (P569, a statement with a reference: P248=Q18785969), item revision 2571786176, read on 30 November 2026 through the Wikidata Query Service. The TDV İslâm Ansiklopedisi article 'BERGAŞ b. SAÎD' by Mustafa L. Bilge (https://islamansiklopedisi.org.tr/bergas-b-said, read 1 December 2026) gives 1837.", sources: [source/tdv-bergas-b-said, source/wikidata] }
+died: { edtf: "1888", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'BERGAŞ b. SAÎD' by Mustafa L. Bilge (https://islamansiklopedisi.org.tr/bergas-b-said, read 1 December 2026) prints 1888 in its heading and says that, after a visit to Oman in February 1888, he returned to Zanzibar on 26 March and died five days later, at fifty-one.", sources: [source/tdv-bergas-b-said] }
 relations:
   - { type: died_in, target: place/zanzibar-islands, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/nomisma, source/wikidata, source/encyclopaedia-of-islam-2]
+sources: [source/al-aalam, source/nomisma, source/wikidata, source/encyclopaedia-of-islam-2, source/tdv-bergas-b-said]
 external_ids:
   wikidata: Q703018
   nomisma: "barghash_b_sa'id"

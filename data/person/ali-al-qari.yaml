@@ -22,7 +22,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/gunpowder-empires]
-died: { edtf: "1606", hijri: "1014-10", calendar: gregorian, precision: year, status: tradition, derived: true, note: "توفي بمكة في شوال سنة 1014هـ ودفن بالمعلاة، ونقل اللكنوي أنها 1014 لا 1016 ولا 1044 ولا 1010؛ والتحويل مشتق {cite:jam-wasail-thesis-qwayfili p.36}", sources: [source/jam-wasail-thesis-qwayfili] }
+died: { edtf: "1606", hijri: "1014-10", calendar: gregorian, precision: year, status: tradition, derived: true, note: "توفي بمكة في شوال سنة 1014هـ ودفن بالمعلاة، ونقل اللكنوي أنها 1014 لا 1016 ولا 1044 ولا 1010؛ والتحويل مشتق {cite:jam-wasail-thesis-qwayfili p.36}. The TDV İslâm Ansiklopedisi article 'ALİ el-KĀRÎ' by Ahmet Özel (https://islamansiklopedisi.org.tr/ali-el-kari, read 1 December 2026) prints 1014 (1605) in its heading; the Hijri year agrees with the value here, whose Shawwal 1014 falls early in 1606.", sources: [source/tdv-ali-el-kari, source/jam-wasail-thesis-qwayfili] }
 traditions: [sunni]
 relations:
   - { type: traveled_to, target: place/mecca, note: "From text: moved to Mecca", sources: [source/al-aalam, source/jam-wasail-thesis-qwayfili] }
@@ -32,7 +32,8 @@ relations:
   - { type: student_of, target: person/ali-al-muttaqi-hindi, sources: [source/jam-wasail-thesis-qwayfili] }
   - { type: authored, target: work/jam-wasail-shamail, sources: [source/jam-wasail-thesis-qwayfili] }
   - { type: authored, target: work/mirqat-al-mafatih, sources: [source/jam-wasail-thesis-qwayfili] }
-sources: [source/al-aalam, source/jam-wasail-thesis-qwayfili, source/wikidata, source/openiti-corpus]
+  - { type: lived_in, target: place/mecca, sources: [source/tdv-ali-el-kari] }
+sources: [source/al-aalam, source/jam-wasail-thesis-qwayfili, source/wikidata, source/openiti-corpus, source/tdv-ali-el-kari]
 external_ids:
   wikidata: Q2836379
   viaf: "35255422"
