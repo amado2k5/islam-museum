@@ -14,6 +14,8 @@ open a new block on top with the new version and today's date.
 ---
 
 ## v3.1.0 — 2026-11-30
+### Data
+- **Kastamonu Province now carries a second, cited source from the iDAI.gazetteer.** It is tied to the gazetteer's own administrative-unit record, so it no longer rests on a single Wikidata line. Its existing coordinates and sources stay as they were.
 ### Fixed
 - **The Time Browser's full list no longer shows a sourcing marker.** A record's "(needs_source)" note, kept in the data as an honest sourcing annotation, reached the text of the Time Browser's "all" pages (Zakariyya's summary), and the whole-site check stopped the build. The Time Browser now strips these markers the way every other page does.
 - **The games' media upload can finish a large upload.** Its job stopped after 15 minutes, which cut the upload of the new game art off at 246 of about 830 files; the limit is now 75 minutes. Files already in the bucket are skipped, so running it again continues where it stopped.
