@@ -19,7 +19,9 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-sources: [source/al-aalam]
+born: { edtf: "1657", calendar: gregorian, precision: year, note: "From Wikidata Q136108995 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/hasan-pasa-eyuplu), item revision 2462226655, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1724-02", calendar: gregorian, precision: month, note: "From Wikidata Q136108995 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/hasan-pasa-eyuplu), item revision 2462226655, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136108995
 provenance:

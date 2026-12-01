@@ -19,9 +19,11 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1637", calendar: gregorian, precision: year, note: "From Wikidata Q135512302 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/bolevi-isa-efendi), item revision 2462223315, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1715-09-21", hijri: "1127-09-22", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q135512302 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/bolevi-isa-efendi), item revision 2462223315, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/gerede, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135512302
 provenance:

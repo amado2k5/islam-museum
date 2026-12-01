@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1500", calendar: gregorian, precision: year, note: "From Wikidata Q135679268 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/bekayi), item revision 2571138667, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1595-01-13", hijri: "1003-05-02", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q135679268 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/bekayi), item revision 2571138667, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/i-znik, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q135679268
 provenance:
