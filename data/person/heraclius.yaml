@@ -5,8 +5,8 @@ label: { en: "Heraclius", ar: "هرقل", es: "Heraclius", fr: "Heraclius", ur: 
 names:
   - { kind: full, lang: ar-Latn, value: "Flavius Heraclius" }
 gender: male
-born: { edtf: "0575~", calendar: julian, precision: year, status: historical, sources: [source/kaegi-2003] }
-died: { edtf: "0641-02-11", calendar: julian, precision: day, status: historical, sources: [source/kaegi-2003] }
+born: { edtf: "0575~", calendar: julian, precision: year, status: historical, sources: [source/tdv-herakleios, source/kaegi-2003] }
+died: { edtf: "0641-02-11", calendar: julian, precision: day, status: historical, sources: [source/tdv-herakleios, source/kaegi-2003] }
 roles: [ruler]
 traditions: []
 summary:
@@ -35,7 +35,7 @@ relations:
 external_ids:
   wikidata: Q41852
   nomisma: "heraclius"
-sources: [source/kaegi-2003, source/ibn-sad-tabaqat-bewley, source/muqaddima-ibn-khaldun, source/encyclopaedia-of-islam-2, source/nomisma]
+sources: [source/kaegi-2003, source/ibn-sad-tabaqat-bewley, source/muqaddima-ibn-khaldun, source/encyclopaedia-of-islam-2, source/nomisma, source/tdv-herakleios]
 importance: 1
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 provenance:

@@ -19,10 +19,10 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/umayyad]
-died: { edtf: "0753", precision: year, status: tradition, derived: true }
+died: { edtf: "0753", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'ZEYD b. ESLEM' by Muhammed Fatih Kesler (https://islamansiklopedisi.org.tr/zeyd-b-eslem, read 1 December 2026) prints his death as 136/754 and places it in the first ten days of Dhu al-Hijja 136 (June 754); the value here is kept and the article's reading is recorded beside it." }
 relations:
   - { type: lived_in, target: place/medina, sources: [source/wikidata], confidence: low, note: "Wikidata P551 residence (Wikidata Q35484)" }
-sources: [source/al-aalam, source/taqrib-al-tahdhib]
+sources: [source/al-aalam, source/taqrib-al-tahdhib, source/tdv-zeyd-b-eslem]
 external_ids:
   wikidata: Q6760236
 provenance:
