@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
+born: { edtf: "1481", calendar: gregorian, precision: year, note: "From Wikidata Q136121429 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/cafer-celebi-molla), item revision 2462227576, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1570-08", calendar: gregorian, precision: month, note: "From Wikidata Q136121429 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/cafer-celebi-molla), item revision 2462227576, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/i-skilip, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q344093)" }
   - { type: died_in, target: place/sk-dar, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q326339)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136121429
 provenance:

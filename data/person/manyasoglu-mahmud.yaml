@@ -19,10 +19,12 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
+born: { edtf: "1421", calendar: gregorian, precision: year, note: "From Wikidata Q118957881 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/), item revision 2462167266, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1451", calendar: gregorian, precision: year, note: "From Wikidata Q118957881 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/), item revision 2462167266, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/skopje, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/edirne, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
 external_ids:
   wikidata: Q118957881
 provenance:

@@ -657,3 +657,32 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-9 | koca-yusuf-pasha born 1730 gregorian year <- Wikidata Q6424690 P569 rev 2562752086 refs P248=Q58357743
 2026-11-30 | web-wikidata-dates-9 | kogacizade-mehmed-efendi died 1617 gregorian year <- Wikidata Q136099418 P570 rev 2462226235 refs P854=https://islamansiklopedisi.org.tr/mehmed-efendi-kogacizade
 2026-11-30 | web-wikidata-dates-9 | kurd-efendi born 1525 gregorian year <- Wikidata Q136354144 P569 rev 2490379509 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-10 | kurshunjuzade-ahmed-efendi born 1622 gregorian year <- Wikidata Q136126039 P569 rev 2527287755 refs P854=https://islamansiklopedisi.org.tr/ahmed-efendi-kursuncuzade
+2026-11-30 | web-wikidata-dates-10 | laali-ahmed-celebi died 1563 gregorian year <- Wikidata Q136198304 P570 rev 2462223957 refs P854=https://islamansiklopedisi.org.tr/leali-ahmed-celebi
+2026-11-30 | web-wikidata-dates-10 | lalezari died 1789-12-20 (1204-04-02 AH, derived) gregorian day <- Wikidata Q135468853 P570 rev 2462229917 refs P854=https://islamansiklopedisi.org.tr/lalezari
+2026-11-30 | web-wikidata-dates-10 | madyan-al-qusuni born 1562 julian year <- Wikidata Q105338234 P569 rev 2533353654 refs P854=http://shiaonlinelibrary.com/%D8%A7%D9%84%D9%83%D8%AA%D8%A8/3402_%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D8%A7%D9%85-%D8%AE%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B2%D8%B1%D9%83%D9%84%D9%8A-%D8%AC-%D9%A7/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_197
+2026-11-30 | web-wikidata-dates-10 | mahfi-ramadan-efendi born 1542 gregorian year <- Wikidata Q136198313 P569 rev 2462223965 refs P854=https://islamansiklopedisi.org.tr/ramazan-efendi-mahfi
+2026-11-30 | web-wikidata-dates-10 | mahmud-ibn-sulayman-al-kafawi born 1520 julian year <- Wikidata Q116272458 P569 rev 2568872589 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-10 | manyasoglu-mahmud died 1451 gregorian year <- Wikidata Q118957881 P570 rev 2462167266 refs P854=https://islamansiklopedisi.org.tr/
+2026-11-30 | web-wikidata-dates-10 | manyasoglu-mahmud born 1421 gregorian year <- Wikidata Q118957881 P569 rev 2462167266 refs P854=https://islamansiklopedisi.org.tr/
+2026-11-30 | web-wikidata-dates-10 | mari-al-karmi born 1580 julian year <- Wikidata Q25451884 P569 rev 2571540767 refs P854=https://alkindi.ideo-cairo.org/agent/11940
+2026-11-30 | web-wikidata-dates-10 | markazzade-ahmed-efendi died 1556 gregorian year <- Wikidata Q136333945 P570 rev 2490390691 refs P248=Q21527102
+2026-11-30 | web-wikidata-dates-10 | meali born 1490 gregorian year <- Wikidata Q135472253 P569 rev 2573712118 refs P854=https://islamansiklopedisi.org.tr/meali
+2026-11-30 | web-wikidata-dates-10 | mehmed-emin-belig died 1761 gregorian year <- Wikidata Q136099500 P570 rev 2462226317 refs P854=https://islamansiklopedisi.org.tr/belig-mehmed-emin
+2026-11-30 | web-wikidata-dates-10 | mehmed-tului-efendi died 1757 gregorian year <- Wikidata Q136099453 P570 rev 2462226288 refs P854=https://islamansiklopedisi.org.tr/mehmed-tului-efendi
+2026-11-30 | web-wikidata-dates-10 | mehmed-tului-efendi born 1689 gregorian year <- Wikidata Q136099453 P569 rev 2462226288 refs P854=https://islamansiklopedisi.org.tr/mehmed-tului-efendi
+2026-11-30 | web-wikidata-dates-10 | mehmed-zeyni-efendi died 1751-10-20 (1164-11-30 AH, derived) gregorian day <- Wikidata Q135458483 P570 rev 2389530984 refs P854=https://islamansiklopedisi.org.tr/mehmed-zeyni-efendi
+2026-11-30 | web-wikidata-dates-10 | mehmed-zeyni-efendi born 1667-11-06 (1078-05-19 AH, derived) gregorian day <- Wikidata Q135458483 P569 rev 2389530984 refs P854=https://islamansiklopedisi.org.tr/mehmed-zeyni-efendi
+2026-11-30 | web-wikidata-dates-10 | melihi died 1512 gregorian year <- Wikidata Q116742643 P570 rev 2462153404 refs P854=https://islamansiklopedisi.org.tr/melihi
+2026-11-30 | web-wikidata-dates-10 | mirza-bashir-al-din-mahmud born 1889-01-12 (1306-05-10 AH, derived) gregorian day <- Wikidata Q1147544 P569 rev 2576095130 refs P248=Q19938912, P248=Q36578
+2026-11-30 | web-wikidata-dates-10 | molla-arif-ali died 1361 gregorian year <- Wikidata Q136148930 P570 rev 2462227437 refs P854=https://islamansiklopedisi.org.tr/arif-ali-molla
+2026-11-30 | web-wikidata-dates-10 | molla-jafer-celebi died 1570-08 gregorian month <- Wikidata Q136121429 P570 rev 2462227576 refs P854=https://islamansiklopedisi.org.tr/cafer-celebi-molla
+2026-11-30 | web-wikidata-dates-10 | molla-jafer-celebi born 1481 gregorian year <- Wikidata Q136121429 P569 rev 2462227576 refs P854=https://islamansiklopedisi.org.tr/cafer-celebi-molla
+2026-11-30 | web-wikidata-dates-10 | molla-zeyrek died 1498 gregorian year <- Wikidata Q135468891 P570 rev 2561216945 refs P854=https://islamansiklopedisi.org.tr/molla-zeyrek
+2026-11-30 | web-wikidata-dates-10 | montgomery-watt born 1909-03-14 (1327-02-22 AH, derived) gregorian day <- Wikidata Q471167 P569 rev 2524805974 refs P248=Q36578, P248=Q101207543, P248=Q237227
+2026-11-30 | web-wikidata-dates-10 | moshe-cordovero born 1522 julian year <- Wikidata Q733598 P569 rev 2568222067 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-10 | muhammad-al-bakri-siddiqi born 1524-10-12 (0930-12-03 AH, derived) gregorian day <- Wikidata Q125494508 P569 rev 2565480960 refs P248=Q36578
+2026-11-30 | web-wikidata-dates-10 | muhammad-al-sadr born 1943-03-23 (1362-03-17 AH, derived) gregorian day <- Wikidata Q659184 P569 rev 2567173728 refs P248=Q19938912
+2026-11-30 | web-wikidata-dates-10 | muhammad-hamidullah born 1908-02-19 (1326-01-17 AH, derived) gregorian day <- Wikidata Q981811 P569 rev 2554057941 refs P248=Q36578, P248=Q101207543, P248=Q19938912
+2026-11-30 | web-wikidata-dates-10 | muhammad-ibn-mahmud-al-shirwani died 1451 gregorian year <- Wikidata Q135458558 P570 rev 2572311572 refs P854=https://islamansiklopedisi.org.tr/sirvani-muhammed-b-mahmud
+2026-11-30 | web-wikidata-dates-10 | muhammad-ibn-najah died 1282 (0681 AH, refine-date qualifier) julian year <- Wikidata Q141260536 P570 rev 2539586317 refs P248=Q139900531
