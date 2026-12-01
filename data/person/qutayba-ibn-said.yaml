@@ -19,9 +19,9 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
-born: { edtf: "0767", precision: year, status: tradition, derived: true }
-died: { edtf: "0854", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam]
+born: { edtf: "0767", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'KUTEYBE b. SAÎD' by Kamil Çakın (https://islamansiklopedisi.org.tr/kuteybe-b-said, read 1 December 2026) gives 149 (766) or 150; the value here is kept and the article's reading is recorded beside it." }
+died: { edtf: "0854", precision: year, status: tradition, derived: true, note: "The TDV İslâm Ansiklopedisi article 'KUTEYBE b. SAÎD' by Kamil Çakın (https://islamansiklopedisi.org.tr/kuteybe-b-said, read 1 December 2026) gives Sha'ban 240 (January 855), at Baghlan; the value here is kept and the article's reading is recorded beside it." }
+sources: [source/al-aalam, source/tdv-kuteybe-b-said]
 external_ids:
   wikidata: Q12232295
 provenance:
@@ -41,3 +41,4 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/balkh, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/baghlan, sources: [source/tdv-kuteybe-b-said] }
