@@ -543,3 +543,4 @@ EXCLUSION (proposal for the founder): al-nuwayri, al-baghdadi-abd-al-qahir-ibn-t
 2026-11-30 | web-wikidata-dates-5 | feyzullah-efendi-sani died 1745-03-04 (1158-01-30 AH, derived) gregorian day <- Wikidata Q116615866 P570 rev 2462151877 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade
 2026-11-30 | web-wikidata-dates-5 | feyzullah-efendi-sani born 1679 gregorian year <- Wikidata Q116615866 P569 rev 2462151877 refs P854=https://islamansiklopedisi.org.tr/mustafa-efendi-feyzullahefendizade
 2026-11-30 | web-wikidata-dates-5 | firdevsi-i-rumi born 1453 gregorian year <- Wikidata Q1418706 P569 rev 2572975738 refs P248=Q36578
+2026-12-01 | web-wikidata-dates-fix-1 | al-jarmuzi born/died and al-walwalji died reverted (Wikidata item is a namesake; QID lead for review); abu-jafar-al-khazin died 971~ marked debated beside the summary's c. 1010
