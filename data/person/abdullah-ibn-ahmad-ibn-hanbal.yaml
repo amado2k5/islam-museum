@@ -36,10 +36,11 @@ relations:
   - { type: sibling_of, target: person/salih-ibn-ahmad-ibn-hanbal, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
   - { type: lived_in, target: place/baghdad, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
   - {type: authored, target: work/al-sunnah-ibn-hanbal, sources: [source/sunna-abdullah-ahmad-hamdan-1441], note: 'Stated in the summary of work/al-sunnah-ibn-hanbal: "by Abu Abd al-Rahman Abd Allah, son of Imam Ahmad ibn Hanbal"'}
-sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/al-aalam, source/wikidata]
+sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/al-aalam, source/wikidata, source/openiti-corpus]
 external_ids:
   wikidata: Q12223448
   viaf: "2857339"
+  openiti: "0290IbnAhmadIbnHanbal"
 provenance:
   layer: own-research
   source: "فضائل الصحابة لأحمد، تحقيق وصي الله عباس ⁦(ط2 1420هـ)⁩ ص41–42، 46، 53؛ والبطاقة الأولى من ويكي بيانات/الأعلام"

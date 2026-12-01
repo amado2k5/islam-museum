@@ -30,7 +30,8 @@ relations:
   - { type: mentions, target: person/fakhr-al-din-al-razi, sources: [source/muwafaqat-draz-ilmiyya] }
   - { type: mentions, target: person/abd-al-rahman-ibn-al-qasim, sources: [source/muwafaqat-mashhur-ibn-affan-v1] }
   - { type: mentions, target: person/abu-hanifa, sources: [source/muwafaqat-mashhur-ibn-affan-v1] }
-sources: [source/muwafaqat-draz-ilmiyya, source/muwafaqat-mashhur-ibn-affan-v1]
+openiti_uri: "0790IbnMusaGharnatiShatibi.Muwafaqat"
+sources: [source/muwafaqat-draz-ilmiyya, source/muwafaqat-mashhur-ibn-affan-v1, source/openiti-corpus]
 provenance:
   layer: own-research
   source: "muwafaqat-draz-ilmiyya pp. 1-10, 18, 63, 219-223, 469, 774; muwafaqat-mashhur-ibn-affan-v1 pp. 1, 3-12"
