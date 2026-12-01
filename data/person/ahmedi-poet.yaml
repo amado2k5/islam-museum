@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/al-aalam, source/biblissima, source/wikidata]
+sources: [source/al-aalam, source/biblissima, source/wikidata, source/tdv-ahmedi]
 external_ids:
   wikidata: Q6956644
   biblissima: "Q540"
@@ -33,7 +33,7 @@ provenance:
 status:
   review: draft
   completeness: 1
-born: { edtf: "1334", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6956644 (P569, a statement with a reference), item revision 2567489557.", sources: [source/wikidata] }
-died: { edtf: "1413", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6956644 (P570, a statement with a reference), item revision 2567489557.", sources: [source/wikidata] }
+born: { edtf: "1334", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6956644 (P569, a statement with a reference), item revision 2567489557. The TDV İslâm Ansiklopedisi article 'AHMEDÎ' by Günay Kut (https://islamansiklopedisi.org.tr/ahmedi, read 1 December 2026) says that he was probably born in 735 (1334-35). The value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1413", hijri: "0815", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q6956644 (P570, a statement with a reference), item revision 2567489557. The TDV İslâm Ansiklopedisi article 'AHMEDÎ' by Günay Kut (https://islamansiklopedisi.org.tr/ahmedi, read 1 December 2026) prints 815/1412-13 in its heading; the Hijri year 815 runs from April 1412 to April 1413, which holds the year here. The article reports Mecdi's account that he died at Amasya past the age of eighty.", sources: [source/tdv-ahmedi, source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, note: "From text: Ottoman (nationality adjective); broad association, flagged for review.", sources: [source/al-aalam], confidence: low }
