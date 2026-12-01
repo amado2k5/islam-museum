@@ -19,9 +19,10 @@ summary:
 wings: [people]
 regions: [southeast-asia]
 periods: [period/gunpowder-empires]
+died: { edtf: "1660", calendar: gregorian, precision: year, note: "From Wikidata Q10975742 (P570, a statement with a reference: P854=https://www.kompas.com/stori/read/2021/04/14/135847779/kesultanan-banjar-sejarah-sistem-pemerintahan-dan-masa-kejayaan?page=all), item revision 2306840647, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: buried_in, target: place/south-kalimantan, sources: [source/wikidata], confidence: low, note: "Wikidata Q123508379 ('Tomb of Sultan Sa'idillah'), located in South Kalimantan" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q10975742
 provenance:
