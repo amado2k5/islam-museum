@@ -2,29 +2,39 @@ id: dec-20261201-328
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: 9cd3238c1137
-lane: "microsd-books"
-class: "classification"
+question_hash: f0f82dcc4e67
+lane: "assabile"
+class: "content"
 modality: "repo"
 domain: "safety"
-mode: "conservative"
-question: "How should the work page present the book's lists of the Prophet's special traits and of matters of the unseen (for example that he cast no shadow, that flies did not land on him, that three of his six paternal aunts believed, that eight things do not perish), which are the book's own catechism answers rather than the museum's findings?"
+mode: "autonomous"
+question: "Lane assabile, series wagdy-ghoneim/el-futuhat-el-islameya ep11 00:02:30-00:05:00: the lecturer says Ukaydir, ruler of Dumat al-Jandal, became a Muslim after his capture in the year 9 and later apostatised, and that Khalid ibn al-Walid killed him as an apostate in the year 12; he cites the hadith 'whoever changes his religion, kill him' and the hadith of the three cases. Other accounts on main (Ibn Ishaq, al-Baladhuri) say Ukaydir was a Christian who made peace on the jizya and later broke his covenant. Should the work record report the lecturer's account and the hadiths he cites as his statements, attributed to him, with no verdict and no endorsement, rather than leave the passage out?"
 options:
-  - "report each list as the book's answer, attributed to the book with its page, no verdict and no endorsement"
-  - "leave the contested items out of the page"
+  - "report as the lecturer's attributed account, no verdict"
+  - "leave the passage out"
 evidence:
-  - "source/hayat-al-islam-azhar-2025 pp. 52, 55, 59-62"
-  - "AGENTS.md voice rule (describe, never prescribe; attribute the judgement)"
+  - "AGENTS.md Voice and scope: describe, never prescribe; attribute contested judgements"
+  - "docs/agents/audio-video-harvest.md §2: a lecture record reports what the lecturer says"
+  - "precedent: assabile-futuhat-jihad-view-inclusion (lecturer's stated view described and attributed)"
 status: decided
-step: safe-default
-decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
-confidence: 0.4
+step: rule
+decision: "contested topics use the perspectives block: Sunni position(s) first, then the academic view, then any other view — each cited and labelled, no verdict in the museum's voice"
+confidence: 0.85
 reversible: true
-rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
-needs_precedent: true
+rationale: "Answered by a standing repository rule (rule-perspectives): AGENTS.md (voice and scope)."
+rule: "AGENTS.md (voice and scope)"
+rule_id: "rule-perspectives"
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.888,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
+derived_from:
+  - rule:rule-perspectives
+chain:
+  depth: 0
+  root_id: "rule:rule-perspectives"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "2f90b5bd484a2e15"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-perspectives"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
