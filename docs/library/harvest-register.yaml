@@ -1805,9 +1805,9 @@ books:
     physical: {pages: 72}
     ocr: {state: complete, failed_pages: 72, unzipped_location: ocr/al-azhar-magmaa/بداية المريد في علم التوحيد.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: ['pp. 1-72']}
+    ingestion: {state: ingested, ledger: [docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [work/bidayat-al-murid-fi-ilm-al-tawhid, source/bidayat-al-murid-azhar-2025, person/muhammad-abu-al-suud-al-sibai]}
+    completion: ingested
     unverified:
     - author
     - edition
