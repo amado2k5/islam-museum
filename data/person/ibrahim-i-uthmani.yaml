@@ -5,8 +5,8 @@ names:
   - { kind: full, lang: ar, value: "إبراهيم بن أحمد الأول" }
 gender: male
 roles: [ruler, caliph]
-born: { edtf: "1615-11-05", hijri: "1024-10-13", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q168776 (P569, a statement with a reference: P248=Q237227), item revision 2565405839, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
-died: { edtf: "1648", hijri: "1058", calendar: julian, precision: year, status: tradition, sources: [source/dawlat-uthmaniyya-salabi], note: "قُتل بعد عزله؛ امتد حكمه ثماني سنين وتسعة أشهر وكان عمره ٣٤ سنة." }
+born: { edtf: "1615-11-05", hijri: "1024-10-13", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q168776 (P569, a statement with a reference: P248=Q237227), item revision 2565405839, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived). The TDV İslâm Ansiklopedisi article 'İBRÂHİM' by Feridun Emecen (https://islamansiklopedisi.org.tr/ibrahim--padisah, read 1 December 2026) gives 12 Shawwal 1024 (4 November 1615); the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
+died: { edtf: "1648", hijri: "1058", calendar: julian, precision: year, status: tradition, note: "قُتل بعد عزله؛ امتد حكمه ثماني سنين وتسعة أشهر وكان عمره ٣٤ سنة. The TDV İslâm Ansiklopedisi article 'İBRÂHİM' by Feridun Emecen (https://islamansiklopedisi.org.tr/ibrahim--padisah, read 1 December 2026) prints 1058/1648 and gives his deposition on 18 Rajab 1058 (8 August 1648) and his execution after it, discussing the date in the chronicles (Katib Çelebi's Tuesday 8 Sha'ban, which the author corrects to 28 Rajab / 18 August); no day is adopted. He was buried in the tomb of Mustafa I beside the Hagia Sophia, later known as the tomb of Ibrahim.", sources: [source/tdv-ibrahim-padisah, source/dawlat-uthmaniyya-salabi] }
 summary:
   ar: "السلطان إبراهيم بن أحمد؛ تولى الحكم وأحوال الدولة مضطربة، وفي عهده جهز العثمانيون الجيوش والأسطول وأعلنوا الحرب على البنادقة التي كانت تهيمن على جزيرة كريت والحركة التجارية في بحر إيجة، فاعتُقل جميع البنادقة في طول البلاد وعرضها وصودرت أموالهم وسيّرت حملة إلى جزيرة كريت عام ١٠٥٥هـ/١٦٤٥م فاستولت على أجزاء منها. لكن الجنود تمردوا في استانبول وقرروا عزله وتولية ابنه محمد الرابع الذي لم يتم السابعة من عمره، فقُتل إبراهيم وقد امتد حكمه ثماني سنين وتسعة أشهر وكان عمره أربعاً وثلاثين سنة {cite:dawlat-uthmaniyya-salabi p. 307}."
   en: "Ibrahim I (r. 1640–1648) — opened the long Cretan war against Venice in 1645 by seizing Venetian goods and shipping a fleet to Crete; deposed and killed in the Istanbul mutiny that enthroned his seven-year-old son Mehmed IV {cite:dawlat-uthmaniyya-salabi p. 307}."
@@ -27,7 +27,7 @@ external_ids:
   wikidata: Q168776
   nomisma: "ibrahim"
   viaf: "70004662"
-sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/nomisma, source/wikidata, source/tdv-ibrahim-padisah]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 307"

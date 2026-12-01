@@ -4,8 +4,8 @@ label: { ar: "أبو داود السجستاني", en: "Abu Dawud al-Sijistani",
 names:
   - { kind: full, lang: ar, value: "أبو داود سليمان بن الأشعث بن إسحاق بن بشير بن شداد بن عمرو بن عمران الأزدي السجستاني" }
 gender: male
-born: { edtf: "0817~", hijri: "0202", calendar: julian, precision: year, status: tradition, derived: true, note: "قال: ولدت سنة اثنتين ومائتين {cite:tarikh-islam-dhahabi p. 358}؛ EI2: 202/817 {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}؛ التحويل مشتق.", sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
-died: { edtf: "0889-02-19~", hijri: "0275-10-16", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي في سادس عشر شوال سنة خمس وسبعين {cite:tarikh-islam-dhahabi p. 362} = شوال ٢٧٥هـ/فبراير ٨٨٩م {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}؛ التحويل مشتق.", sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
+born: { edtf: "0817~", hijri: "0202", calendar: julian, precision: year, status: tradition, derived: true, note: "قال: ولدت سنة اثنتين ومائتين {cite:tarikh-islam-dhahabi p. 358}؛ EI2: 202/817 {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'EBÛ DÂVÛD es-SİCİSTÂNÎ' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ebu-davud-es-sicistani, read 1 December 2026) gives 202 (817–18), in Sijistan, and records a report of 203 (818–19).", sources: [source/tdv-ebu-davud-es-sicistani, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
+died: { edtf: "0889-02-19~", hijri: "0275-10-16", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي في سادس عشر شوال سنة خمس وسبعين {cite:tarikh-islam-dhahabi p. 362} = شوال ٢٧٥هـ/فبراير ٨٨٩م {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}؛ التحويل مشتق. The TDV İslâm Ansiklopedisi article 'EBÛ DÂVÛD es-SİCİSTÂNÎ' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ebu-davud-es-sicistani, read 1 December 2026) gives the same Hijri day, 16 Shawwal 275, as 21 February 889, in Basra, with burial beside the grave of Sufyan al-Thawri; the value here is kept and the article's reading is recorded beside it.", sources: [source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2] }
 roles: [muhaddith, scholar]
 traditions: [sunni]
 summary:
@@ -21,8 +21,8 @@ themes: [scripture-and-its-sciences]
 periods: [period/abbasid-fragmentation]
 regions: [persia-central-asia]
 relations:
-  - { type: born_in, target: place/sijistan, sources: [source/tarikh-islam-dhahabi], note: "نسبته سجستان إقليم متاخم لبلاد السند {cite:tarikh-islam-dhahabi p. 361}" }
-  - { type: died_in, target: place/basra, sources: [source/encyclopaedia-of-islam-2], note: "استقر بالبصرة وطناً حتى وفاته {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}" }
+  - { type: born_in, target: place/sijistan, sources: [source/tarikh-islam-dhahabi, source/tdv-ebu-davud-es-sicistani], note: "نسبته سجستان إقليم متاخم لبلاد السند {cite:tarikh-islam-dhahabi p. 361}" }
+  - { type: died_in, target: place/basra, sources: [source/encyclopaedia-of-islam-2, source/tdv-ebu-davud-es-sicistani], note: "استقر بالبصرة وطناً حتى وفاته {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}" }
   - { type: student_of, target: person/ahmad-ibn-hanbal, sources: [source/tarikh-islam-dhahabi], note: "تفقه بأحمد بن حنبل ولازمه مدة وكان من نجباء أصحابه {cite:tarikh-islam-dhahabi p. 360}" }
   - { type: student_of, target: person/qutayba-ibn-said, sources: [source/tarikh-islam-dhahabi], note: "سمع من قتيبة بخراسان {cite:tarikh-islam-dhahabi p. 359}" }
   - { type: student_of, target: person/ishaq-ibn-rahwayh, sources: [source/tarikh-islam-dhahabi], note: "سمع من ابن راهويه بخراسان {cite:tarikh-islam-dhahabi p. 359}" }
@@ -42,7 +42,7 @@ external_ids:
   wikidata: Q336558
   biblissima: "Q15590"
   openiti: "0275AbuDawudSijistani"
-sources: [source/viaf-cluster-268705676, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2, source/sunan-abi-dawud, source/biblissima, source/openiti-corpus]
+sources: [source/viaf-cluster-268705676, source/tarikh-islam-dhahabi, source/encyclopaedia-of-islam-2, source/sunan-abi-dawud, source/biblissima, source/openiti-corpus, source/tdv-ebu-davud-es-sicistani]
 importance: 1
 status: { review: published, completeness: 4, generated_by: "Devin (SWE-2 Medium)" }
 provenance:

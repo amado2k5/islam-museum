@@ -5,7 +5,7 @@ names:
   - { kind: full, lang: ar, value: "سهيل بن عمرو العامري" }
 gender: male
 born: { edtf: "0570~", calendar: julian, precision: decade, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
-died: { edtf: "0638", hijri: "0018", calendar: julian, precision: year, status: tradition, derived: true, note: "Stayed in Syria ribat-ing until he died in the plague of Amwas (al-Isaba p. 630); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+died: { edtf: "0638", hijri: "0018", calendar: julian, precision: year, status: tradition, derived: true, note: "Stayed in Syria ribat-ing until he died in the plague of Amwas (al-Isaba p. 630); CE year converted from the Hijri. The TDV İslâm Ansiklopedisi article 'SÜHEYL b. AMR' by Bünyamin Erul (https://islamansiklopedisi.org.tr/suheyl-b-amr, read 1 December 2026) prints 18 (639), in the plague that broke out at Amwas, and records a report of his death at the battle of Yarmuk in 15 (636); the Hijri year agrees, the value here is kept and the article's reading is recorded beside it.", sources: [source/ibn-hajar-isaba] }
 roles: [politician]
 traditions: []
 summary:
@@ -41,7 +41,7 @@ relations:
 external_ids:
   wikidata: Q1440361
   viaf: "90051530"
-sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/ibn-hisham-saqqa, source/nihayat-al-arab-nuwayri-vol3-scan, source/ibn-hajar-isaba, source/wikidata]
+sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/ibn-hisham-saqqa, source/nihayat-al-arab-nuwayri-vol3-scan, source/ibn-hajar-isaba, source/wikidata, source/tdv-suheyl-b-amr]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
 
