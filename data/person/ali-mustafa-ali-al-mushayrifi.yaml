@@ -1,0 +1,26 @@
+id: person/ali-mustafa-ali-al-mushayrifi
+class: person
+label: { ar: "علي بن مصطفى بن علي المشيرفي", en: "Ali ibn Mustafa ibn Ali al-Mushayrifi", ur: "علی بن مصطفیٰ بن علی المشیرفی", fr: "Ali ibn Mustafa ibn Ali al-Mushayrifi", es: "Ali ibn Mustafa ibn Ali al-Mushayrifi", tr: "Ali b. Mustafa b. Ali el-Müşeyrifî", id: "Ali bin Mustafa bin Ali al-Musyairifi" }
+summary:
+  ar: "مؤلف «التحفة المرضية في العقائد التوحيدية»، يعرّف نفسه في خاتمتها بأنه شافعي المذهب مشيرفي البلد، وفرغ منها في غرة جمادى الآخرة سنة 1349هـ؛ وتقول نشرة الأزهر سنة 2025 إنها لم تقف على ترجمة له."
+  en: "Author of al-Tuhfa al-Mardiyya fi al-Aqa'id al-Tawhidiyya; in its colophon he calls himself a Shafi'i by school and al-Mushayrifi by town, and dates its completion to 1 Jumada al-Akhira 1349 AH. The 2025 al-Azhar edition says it found no biography of him."
+  ur: "«التحفۃ المرضیۃ فی العقائد التوحیدیۃ» کے مصنف؛ اس کے اختتامیے میں وہ خود کو مسلک کے لحاظ سے شافعی اور شہر کے لحاظ سے مشیرفی بتاتے ہیں، اور اس کی تکمیل یکم جمادی الآخرہ 1349ھ لکھتے ہیں۔ الازہر کا 2025 کا ایڈیشن کہتا ہے کہ اسے ان کے حالات نہیں ملے۔"
+  fr: "Auteur d'al-Tuhfa al-Mardiyya fi al-Aqa'id al-Tawhidiyya ; dans son colophon il se dit chaféite d'école et al-Mushayrifi d'origine, et date l'achèvement au 1er jumada al-akhira 1349 H. L'édition d'al-Azhar de 2025 dit n'avoir trouvé aucune notice biographique sur lui."
+  es: "Autor de al-Tuhfa al-Mardiyya fi al-Aqa'id al-Tawhidiyya; en su colofón se presenta como shafií de escuela y al-Mushayrifi de procedencia, y fecha su conclusión el 1 de yumada al-ajira de 1349 H. La edición de al-Azhar de 2025 dice no haber hallado ninguna biografía suya."
+  tr: "et-Tuhfetü'l-Merdiyye fi'l-Akâidi't-Tevhîdiyye'nin yazarı; kitabın sonunda kendini mezhep olarak Şâfiî, memleket olarak Müşeyrifî diye tanıtır ve eseri 1 Cemâziyelâhir 1349'da bitirdiğini yazar. Ezher'in 2025 baskısı onun hakkında bir biyografi bulamadığını belirtir."
+  id: "Penulis al-Tuhfa al-Mardiyya fi al-Aqa'id al-Tawhidiyya; dalam kolofonnya ia menyebut dirinya bermazhab Syafi'i dan berasal dari al-Musyairif, dan mencatat karyanya selesai pada 1 Jumadil Akhir 1349 H. Edisi al-Azhar tahun 2025 menyatakan tidak menemukan riwayat hidupnya."
+gender: male
+wings: [people]
+floruit: { edtf: "1930-10", hijri: "1349-06", calendar: gregorian, precision: month, status: historical, derived: true, note: "Date of completion of his book in his own colophon (p. 46); the Gregorian month is converter-derived. No birth or death date is known.", sources: [source/tuhfa-mardiyya-azhar-2025] }
+faith:
+  - { value: unknown, basis: unknown, note: "His own colophon calls him «الشافعي مذهبًا» (p. 46), a single source; the faith rule needs two independent sources, so the value is left unknown (decision engine, rule on faith attestation, 30 Nov 2026). His self-description is reported in the summary as his own words.", sources: [source/tuhfa-mardiyya-azhar-2025] }
+relations:
+  - { type: authored, target: work/al-tuhfa-al-mardiyya-fi-al-aqaid-al-tawhidiyya, sources: [source/tuhfa-mardiyya-azhar-2025] }
+sources: [source/tuhfa-mardiyya-azhar-2025]
+provenance:
+  layer: own-research
+  source: "source/tuhfa-mardiyya-azhar-2025, colophon p. 46 and the edition's note p. 11"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-tuhfa-mardiyya-1
+status: { review: published, completeness: 1, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }

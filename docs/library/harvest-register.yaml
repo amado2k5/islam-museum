@@ -1321,9 +1321,9 @@ books:
     physical: {pages: 48}
     ocr: {state: complete, failed_pages: 48, unzipped_location: ocr/al-azhar-magmaa/التحفة المرضية في العقائد التوحيدية.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: ['pp. 1-48']}
+    ingestion: {state: ingested, ledger: [docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [work/al-tuhfa-al-mardiyya-fi-al-aqaid-al-tawhidiyya, source/tuhfa-mardiyya-azhar-2025, person/ali-mustafa-ali-al-mushayrifi]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -2025,9 +2025,9 @@ books:
     physical: {pages: 64}
     ocr: {state: complete, failed_pages: 64, unzipped_location: ocr/al-azhar-magmaa/خلاصة علم الوضع.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: ['pp. 1-64']}
+    ingestion: {state: ingested, ledger: [docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [work/khulasat-ilm-al-wad, source/khulasat-ilm-al-wad-azhar-2025, person/yusuf-al-dijwi]}
+    completion: ingested
     unverified:
     - author
     - edition
@@ -18349,9 +18349,9 @@ books:
     physical: {pages: 53}
     ocr: {state: complete, date: '2026-11-22', unzipped_location: books/munqidh-ghazali/}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: ['pp. 1-52']}
+    ingestion: {state: ingested, ledger: [docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [work/al-munqidh-min-al-dalal, source/munqidh-ghazali-site-2002]}
+    completion: ingested
     unverified: [edition, publisher, year, sha256, ocr.quality]
     notes: 'raw/library/munqidh-ghazali/ and OCR text in books/munqidh-ghazali/ on the microSD; Apple Vision via scripts/harvest/library/ocr_book.py (pages rendered ~2400 px wide); text layer, no OCR needed; OCR quality not reviewed; needs OCR zip'
   - id: shamil-ibn-nafis

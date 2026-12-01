@@ -190,3 +190,15 @@ Lane file + CANARY updated. Branch agent/microsd-books-b3. Next queue: medicine/
 - Scan p. 371 ("فيتبين من جميع هذه الاعتبارات"), then Article 3 chapter 2 to its end, then chapters 3–7 (pp. 372–533).
 - Article 2 chapters 3–4 bodies (pp. 230–339) after Article 3.
 
+
+2026-11-30 | microsd-munqidh-1 | munqidh-ghazali pp. 1-52 read in full | work/al-munqidh-min-al-dalal enriched (labels, summaries in 7 languages, 21 relations, prose ar/en/ur/fr/es/tr/id); source/munqidh-ghazali-site-2002 new | book finished
+- exclusion (microsd-munqidh-1): Identification of the Ta'limiyya/Batiniyya with a named Isma'ili branch — the book does not name the branch; left out until a cited academic source is added (not a judgement on the content)
+- exclusion (microsd-munqidh-1): Gregorian equivalents of 488 AH and 499 AH — not in the source; Hijri dates given as the book states them; conversion left for a derived-date pass
+2026-11-30 | microsd-tuhfa-mardiyya-1 | azhar-021 pp. 1-48 read in full | work/al-tuhfa-al-mardiyya-fi-al-aqaid-al-tawhidiyya, source/tuhfa-mardiyya-azhar-2025, person/ali-mustafa-ali-al-mushayrifi new (labels and summaries in 7 languages, work prose ar/en/ur/fr/es/tr/id) | book finished
+- exclusion (microsd-tuhfa-mardiyya-1): ISBN of the 2025 edition — garbled in the OCR of the cataloguing page (p. 2); left out rather than guessed; the legal deposit number is recorded
+- exclusion (microsd-tuhfa-mardiyya-1): Faith label sunni-shafii for the author — engine verdict decided/rule (faith needs two independent sources); his own colophon is one source, so faith is recorded as unknown and his self-description is given in the summary as his own words
+- exclusion (microsd-tuhfa-mardiyya-1): Naming the book's theological school — the source does not name a school; the contested points are reported as the book's and its edition's attributed positions, with a link to the salaf and khalaf page
+2026-11-30 | microsd-khulasat-wad-1 | azhar-053 pp. 1-64 (biography pp. 11-15, text pp. 17-61) | work/khulasat-ilm-al-wad, source/khulasat-ilm-al-wad-azhar-2025, person/yusuf-al-dijwi new (labels and summaries in 7 languages, work prose ar/en/ur/fr/es/tr/id) | book finished; pp. 24-50 bodies open for a person-record or concept enrichment pass
+- exclusion (microsd-khulasat-wad-1): Legal deposit number and ISBN of the 2025 edition — garbled in the OCR of p. 2; left out rather than guessed
+- exclusion (microsd-khulasat-wad-1): Faith/school label (Maliki, Idrisi tariqa) for Yusuf al-Dijwi — a single source (the edition's biography, pp. 11-12); the faith rule needs two independent sources, so no faith field is set; the facts stay in the summary as the biography's statements
+- exclusion (microsd-khulasat-wad-1): born_in place/qalyubiyya and member_of al-Azhar relations — no place record for Qalyubiyya or the village of Dijwa (place/qalyub is the town); member_of needs a group record for the Body of Senior Scholars, which does not exist; facts kept in the summary and notes

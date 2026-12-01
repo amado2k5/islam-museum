@@ -1,0 +1,40 @@
+id: dec-20261201-324
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 5e59e646f89d
+lane: "microsd-books"
+class: "content-framing"
+modality: "repo"
+domain: "safety"
+mode: "conservative"
+question: "The book defines God's unlikeness to created things as having no place, above or below, and the 2025 publisher's bracketed note says that texts whose surface suggests likeness must be turned from their apparent meaning by consensus of the salaf and khalaf, against the anthropomorphists. Should the work page report this as the book's and publisher's own attributed position, without a museum verdict, and point to the existing museum page on the salaf and khalaf approaches to such attributes for the other positions, rather than labelling the book with a named theological school the source does not name?"
+options:
+  - "report as the book's and publisher's attributed position, link the salaf-and-khalaf page, name no school the source does not name"
+  - "leave the note out of the page"
+evidence:
+  - "source/tuhfa-mardiyya-azhar-2025 p. 19, p. 30, pp. 33-34"
+  - "AGENTS.md Voice and scope (contested topics, describe and attribute)"
+  - "concept/divine-attributes-salaf-and-khalaf"
+status: decided
+step: rule
+decision: "reuse before create: check existing records, aliases, stubs and wanted lists first; a duplicate becomes an alias of the richer entity; at most 25 entities per batch; Arabic label+summary required with en+ur in the same commit; every entity cites sources"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-create-entity): AGENTS.md (graph in git + sources + language rules)."
+rule: "AGENTS.md (graph in git + sources + language rules)"
+rule_id: "rule-create-entity"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-create-entity
+chain:
+  depth: 0
+  root_id: "rule:rule-create-entity"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e9afe3e5b93562ce"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-create-entity"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -1,0 +1,32 @@
+id: source/munqidh-ghazali-site-2002
+class: source
+kind: primary
+type: book
+label:
+  ar: "المنقذ من الضلال ⁦(نص رقمي لموقع الغزالي، تصحيح محمد إسماعيل حزين وشذا رائق عبد الله، 2002)⁩"
+  en: "Al-Munqidh min al-Dalal (digital text for the al-Ghazali website, corrected by Muhammad Isma'il Hazzin and Shadha Ra'iq Abd Allah, 2002)"
+  ur: "المنقذ من الضلال ⁦(الغزالی ویب سائٹ کے لیے ڈیجیٹل متن، تصحیح محمد اسماعیل حزین اور شذا رائق عبد اللہ، 2002)⁩"
+  fr: "Al-Munqidh min al-Dalal (texte numérique pour le site al-Ghazali, corrigé par Muhammad Isma'il Hazzin et Shadha Ra'iq Abd Allah, 2002)"
+  es: "Al-Munqidh min al-Dalal (texto digital para el sitio de al-Ghazali, corregido por Muhammad Isma'il Hazzin y Shadha Ra'iq Abd Allah, 2002)"
+  tr: "el-Munkız mine'd-Dalâl (Gazâlî sitesi için dijital metin, düzelten Muhammed İsmail Hazîn ve Şeza Râik Abdullah, 2002)"
+  id: "Al-Munqidh min al-Dalal (teks digital untuk situs al-Ghazali, dikoreksi oleh Muhammad Isma'il Hazzin dan Shadha Ra'iq Abd Allah, 2002)"
+summary:
+  ar: "نص عربي رقمي لكتاب الغزالي في ثلاث وخمسين صفحة، نُقل من موقع الوراق وقوبل بطبعة أحمد شمس الدين ⁦(دار الكتب العلمية 1988)⁩ وبطبعة كامل عياد وجميل صليبا، مع فروق النسختين في الهامش."
+  en: "A 53-page digital Arabic text of al-Ghazali's book, taken from the al-Warraq site and compared with Ahmad Shams al-Din's edition (Dar al-Kutub al-Ilmiyya, 1988) and the edition of Kamil Ayyad and Jamil Saliba, with the variants in the footnotes."
+  ur: "الغزالی کی کتاب کا ترپن صفحات پر مشتمل عربی ڈیجیٹل متن، جو الوراق ویب سائٹ سے لیا گیا اور احمد شمس الدین کے ایڈیشن ⁦(دار الکتب العلمیہ 1988)⁩ اور کامل عیاد و جمیل صلیبا کے ایڈیشن سے ملایا گیا، دونوں نسخوں کے فرق حاشیے میں ہیں۔"
+  fr: "Texte arabe numérique de 53 pages du livre d'al-Ghazali, repris du site al-Warraq et collationné avec l'édition d'Ahmad Shams al-Din (Dar al-Kutub al-Ilmiyya, 1988) et celle de Kamil Ayyad et Jamil Saliba, avec les variantes en note."
+  es: "Texto árabe digital de 53 páginas del libro de al-Ghazali, tomado del sitio al-Warraq y cotejado con la edición de Ahmad Shams al-Din (Dar al-Kutub al-Ilmiyya, 1988) y con la de Kamil Ayyad y Jamil Saliba, con las variantes en nota."
+  tr: "Gazâlî'nin kitabının 53 sayfalık dijital Arapça metni; el-Verrâk sitesinden alınmış, Ahmed Şemseddin neşri (Dârü'l-Kütübi'l-İlmiyye, 1988) ve Kâmil Ayyâd ile Cemîl Salîbâ neşriyle karşılaştırılmış, nüsha farkları dipnotlarda verilmiştir."
+  id: "Teks Arab digital 53 halaman dari buku al-Ghazali, diambil dari situs al-Warraq dan dibandingkan dengan edisi Ahmad Shams al-Din (Dar al-Kutub al-Ilmiyya, 1988) serta edisi Kamil Ayyad dan Jamil Saliba, dengan perbedaan naskah di catatan kaki."
+title: "المنقذ من الضلال"
+author: [{ family: al-Ghazali, given: "Abu Hamid Muhammad ibn Muhammad" }]
+language: ar
+reliability_note: "Read from a local copy on the microSD (raw/library/munqidh-ghazali/, archive.org item almon9id_mina_dalal), a PDF with a text layer, 53 pages. Not a printed edition: the compilers' note on p. 52 says the text comes from the al-Warraq site, was corrected against the Dar al-Kutub al-Ilmiyya edition of 1988 (ed. Ahmad Shams al-Din) and the fifth edition by Kamil Ayyad and Jamil Saliba (with Farid Jabr's French translation), records the variants in the footnotes, and takes its hadith references and glosses from Ahmad Shams al-Din. Prepared by Muhammad Isma'il Hazzin and Shadha Ra'iq Abd Allah for the al-Ghazali website in mid-2002. Page numbers cited are the PDF page numbers. Publisher, place and printing of the underlying editions are not checked."
+sources: [source/munqidh-ghazali-site-2002]
+provenance:
+  layer: copyrighted-reference
+  source: "PDF text layer pp. 1-53, compilers' note p. 52"
+  generated_by: "microsd-books lane (Claude Code subagent)"
+  model: claude-sonnet-5-5
+  run: microsd-munqidh-1
+status: { review: published, completeness: 2, generated_by: "microsd-books lane (Claude Code subagent, claude-sonnet-5-5)" }

@@ -1,0 +1,40 @@
+id: dec-20261201-319
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 132ad942f6eb
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "conservative"
+question: "Should a digital Arabic text of al-Ghazali's al-Munqidh min al-Dalal, prepared in 2002 for an al-Ghazali website from the al-Warraq text and compared against the 1988 Dar al-Kutub al-Ilmiyya edition (ed. Ahmad Shams al-Din) and the Ayyad and Saliba edition, be admitted as a source record for the work's own content, with its PDF page numbers as citations and a reliability note saying the edition is a web compilation?"
+options:
+  - "admit as a primary-text source with a reliability note naming the compilers and the two printed editions it was compared with"
+  - "do not admit; wait for a printed edition"
+evidence:
+  - "/Volumes/exmicroSD/islam-museum-harvest/books/munqidh-ghazali (p.52 editor's note)"
+  - "docs/sources-policy.md"
+  - "docs/agents/publication-standard.md"
+status: decided
+step: rule
+decision: "never guess an external id: if the QID or identifier cannot be confirmed from a live source, omit the field and state the gap in provenance — the wave-1 fail-closed precedent"
+confidence: 0.9
+reversible: true
+rationale: "Answered by a standing repository rule (rule-external-id-failclosed): wave-2 commit: 'the gap is stated in the provenance rather than guessed'."
+rule: "wave-2 commit: 'the gap is stated in the provenance rather than guessed'"
+rule_id: "rule-external-id-failclosed"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-external-id-failclosed
+chain:
+  depth: 0
+  root_id: "rule:rule-external-id-failclosed"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "eaa12b9883294568"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-external-id-failclosed"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
