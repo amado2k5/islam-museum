@@ -2,39 +2,42 @@ id: dec-20261201-335
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: a20d5130bbe1
-lane: "microsd-books"
-class: "faith-label"
+question_hash: 19a2d1854c19
+lane: "web-sources"
+class: "identity"
 modality: "repo"
-domain: "safety"
-mode: "conservative"
-question: "Should a new person record be created for Ibrahim Umar Mas'ud, author of Risala fi Tahqiq Sifat al-Kalam, whom the 2025 al-Azhar edition calls 'one of the scholars of al-Azhar' (title page) and a third-year student of the tawhid specialisation at the Faculty of Usul al-Din (p. 19), whose editors found no biography of him (p. 11 note 1), and who writes at the end of the text 'I am one of those who hold the doctrine of the Ash'aris' (p. 93); and what faith or school value should it carry?"
+domain: "dates"
+mode: "autonomous"
+question: "Lane web-sources (30 Nov 2026): may an existing person record be linked to an OpenITI author identifier (external_ids.openiti plus source/openiti-corpus, facts-only, registered family) when no work of ours appears under that author in the corpus, but the OpenITI release metadata (OpenITI_metadata_2025-1-9.tsv) has exactly one non-pseudo author URI whose Hijri death year equals our recorded Hijri death year AND whose corpus name equals our Arabic label or a recorded Arabic name of ours (diacritics folded), or contains that name of ours of three or more words as a contiguous run inside the corpus full name; no death or birth fact is taken from the URI; candidates with two URIs, two museum records on one URI or a year conflict are held."
 options:
-  - "create the record with faith unknown and report his self-description as his own words, citing the single source"
-  - "create the record with faith muslim / school Ash'ari from his self-description"
-  - "do not create a person record"
+  - "link under the name-plus-year rule with no title, hold conflicts and duplicates"
+  - "link only when our Arabic label equals the corpus name exactly (the 14 Nov strict rule)"
+  - "hold all for the founder"
 evidence:
-  - "single source: the 2025 edition (title page p. 1, cataloguing p. 2, note p. 11, opening p. 19, closing p. 93, autograph last page p. 16)"
-  - "no second independent source found; no Wikidata or biographical dictionary entry known"
+  - "data/source/openiti-corpus.yaml reliability_note (strict rule: Arabic label equals corpus name and Hijri death year equals)"
+  - "dec-20261114-277 (founder approval of the OpenITI registration)"
+  - "dec-20261201-317 (title plus year-or-name rule, decided/rule)"
+  - "schema/external-id-patterns.yaml openiti pattern"
+  - "4 candidates: abd-al-rauf-al-manawi 1031, ibn-bashkuwal-khalaf 0578, ibn-daqiq-al-id 0702, ibn-habib-al-halabi 0779"
 status: decided
 step: rule
-decision: "a person's faith is recorded only on two independent sources attesting it for the person himself; office, headship, descent, movement membership, infobox-only values, teacher lineages and aggregator rows never count; where sources say only 'Shia' and context supports a branch, the founder's mapping gives shia-twelver documented with the mapping stated — otherwise unknown"
+decision: "never guess an external id: if the QID or identifier cannot be confirmed from a live source, omit the field and state the gap in provenance — the wave-1 fail-closed precedent"
 confidence: 0.9
 reversible: true
-rationale: "Answered by a standing repository rule (rule-faith-two-source): Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')."
-rule: "Method page doctrine + founder Shia-mapping rule 24 Oct 2026 + founder re-review 1 Nov 2026 ('strict two-source rule restored; branch-only attestation settles nothing')"
-rule_id: "rule-faith-two-source"
+rationale: "Answered by a standing repository rule (rule-external-id-failclosed): wave-2 commit: 'the gap is stated in the provenance rather than guessed'."
+rule: "wave-2 commit: 'the gap is stated in the provenance rather than guessed'"
+rule_id: "rule-external-id-failclosed"
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
 derived_from:
-  - rule:rule-faith-two-source
+  - rule:rule-external-id-failclosed
 chain:
   depth: 0
-  root_id: "rule:rule-faith-two-source"
+  root_id: "rule:rule-external-id-failclosed"
   root_kind: "rule"
   root_expires_at: null
-  derived_rule_hash: "90b397badcd6b30d"
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-faith-two-source"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
+  derived_rule_hash: "eaa12b9883294568"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-external-id-failclosed"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

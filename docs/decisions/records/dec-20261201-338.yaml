@@ -2,19 +2,21 @@ id: dec-20261201-338
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: d79e750e2d03
+question_hash: c5e384ba1755
 lane: "microsd-books"
-class: "source-admission"
+class: "content-framing"
 modality: "repo"
 domain: "sources"
 mode: "conservative"
-question: "Should the 2025 al-Azhar Islamic Research Academy edition of Risala fi Tahqiq Sifat al-Kalam by Ibrahim Umar Mas'ud (Silsilat Ihya' al-Turath 7/34, edited from the author's autograph in the library of the Faculty of Usul al-Din, foreword by Muhammad Abd al-Dayim al-Jundi, 96 pp., read in full from its Apple Vision OCR text on the microSD) be admitted as a new source record and cited by a new work record and a new person record?"
+question: "In Risala fi Tahqiq Sifat al-Kalam the author, a student defending the Ash'ari position on divine speech, calls the Hanbali, Karrami and Mu'tazili positions false (pp. 45, 92-93), says that whoever denies one of the attributes is an unbeliever by consensus (p. 21), uses the label Hashwiyya for a group (pp. 41, 65), and an editor's note quotes later scholars saying al-Adud's view came from that group (p. 52). How should the work page treat these classifications?"
 options:
-  - "admit as a source record (status.review draft until a second reader) and cite it"
-  - "do not admit; leave the book unmined"
+  - "report each group's position and the author's arguments neutrally, state that the author concludes for the Ash'ari position and says he holds it, and leave out the classifications of other groups as false, unbelief or Hashwiyya"
+  - "quote the classifications as the author's words"
+  - "leave the whole comparison out"
 evidence:
-  - "harvest register azhar-062"
-  - "pages 1-96 read; title page p. 1, cataloguing p. 2, foreword pp. 5-9, manuscript and method pp. 11-12, manuscript images pp. 14-16, edited text pp. 19-94"
+  - "pp. 21, 41, 45, 52, 65, 92-93"
+  - "AGENTS.md voice rule: describe, never prescribe, no verdict in the museum's voice"
+  - "precedent microsd-bidayat-al-murid-1 (bidaya-footnote-framing, decided/rule-perspectives)"
 status: decided
 step: safe-default
 decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
@@ -27,4 +29,4 @@ decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.84,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.863,"top_precedent_id":"dec-20261113-273","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}

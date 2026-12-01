@@ -2,31 +2,33 @@ id: dec-20261201-337
 kind: "decision"
 date: "2026-12-01"
 expires_at: "2027-12-01"
-question_hash: c5e384ba1755
+question_hash: d2ceece55ee6
 lane: "microsd-books"
-class: "content-framing"
+class: "date-conflict"
 modality: "repo"
-domain: "sources"
+domain: "dates"
 mode: "conservative"
-question: "In Risala fi Tahqiq Sifat al-Kalam the author, a student defending the Ash'ari position on divine speech, calls the Hanbali, Karrami and Mu'tazili positions false (pp. 45, 92-93), says that whoever denies one of the attributes is an unbeliever by consensus (p. 21), uses the label Hashwiyya for a group (pp. 41, 65), and an editor's note quotes later scholars saying al-Adud's view came from that group (p. 52). How should the work page treat these classifications?"
+question: "The 2025 al-Azhar edition of Risala fi Tahqiq Sifat al-Kalam prints on its title page that the treatise was submitted to al-Azhar in 1335 AH, while the edition's footnote on the author's opening line (p. 19) says he was in the third year of the tawhid specialisation at the Faculty of Usul al-Din in 1355 AH. Which year should the work record carry as its composition date?"
 options:
-  - "report each group's position and the author's arguments neutrally, state that the author concludes for the Ash'ari position and says he holds it, and leave out the classifications of other groups as false, unbelief or Hashwiyya"
-  - "quote the classifications as the author's words"
-  - "leave the whole comparison out"
+  - "record no composition date; report both printed years in the prose as the edition prints them, without choosing"
+  - "record 1355 AH (footnote) as the composition year"
+  - "record 1335 AH (title page) as the composition year"
 evidence:
-  - "pp. 21, 41, 45, 52, 65, 92-93"
-  - "AGENTS.md voice rule: describe, never prescribe, no verdict in the museum's voice"
-  - "precedent microsd-bidayat-al-murid-1 (bidaya-footnote-framing, decided/rule-perspectives)"
-status: decided
-step: safe-default
-decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
-confidence: 0.4
-reversible: true
-rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
-needs_precedent: true
+  - "title page p. 1 (checked on the page image at 250 dpi): 'قدم هذه الرسالة للأزهر الشريف سنة ١٣٣٥ه'"
+  - "p. 19 note 1: 'بكلية أصول الدين سنة (١٣٥٥ ه)'"
+  - "no other date in the book for the composition"
+status: founder-docket
+step: policy-gate
+decision: "external communications, commissions and commitments are founder-only — negation tricks must not disarm this gate"
+confidence: n/a
+reversible: false
+rationale: ""
+gate: "nd-outreach"
 review_sampled: false
 decided_by:
   agent: poc-decide
   pipeline: scripts/decisions/decide.ts
   ruleset: docs/decisions/rules.yaml
-calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.863,"top_precedent_id":"dec-20261113-273","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
+derived_from:
+  - gate:nd-outreach
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["nd-outreach"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}
