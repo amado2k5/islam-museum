@@ -1,0 +1,41 @@
+id: dec-20261201-364
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 8577ba69cc59
+lane: "microsd-books"
+class: "classification"
+modality: "repo"
+domain: "dates"
+mode: "autonomous"
+question: "The 2025 volume prints two separate treatises by Muhammad Bakhit al-Muti'i, each with its own title, its own opening and closing, and its own date (the first ends with a completion date in 1307 AH; the editors list the second as first printed in 1327 AH / 1909 CE). Should the museum create two work records, one for each treatise, both citing one source record for the 2025 volume, rather than one work record for the volume?"
+options:
+  - "two work records, one per treatise, one shared source record"
+  - "one work record for the volume"
+evidence:
+  - "p. 2: 'الدراري البهية ... ويليه رسالة أحسن القرى في صلاة الجمعة في القرى'"
+  - "p. 53: first treatise completed 28 Muharram 1307 AH"
+  - "p. 21: Ahsan al-Qira printed at al-Matba'a al-Sharqiyya 1327/1909; p. 23: al-Durari printed at Matba'at al-Adab al-Bahiyya 1307/1889"
+  - "pp. 31 and 55: separate half-title pages"
+status: decided
+step: rule
+decision: "reuse before create: check existing records, aliases, stubs and wanted lists first; a duplicate becomes an alias of the richer entity; at most 25 entities per batch; Arabic label+summary required with en+ur in the same commit; every entity cites sources"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-create-entity): AGENTS.md (graph in git + sources + language rules)."
+rule: "AGENTS.md (graph in git + sources + language rules)"
+rule_id: "rule-create-entity"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-create-entity
+chain:
+  depth: 0
+  root_id: "rule:rule-create-entity"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e9afe3e5b93562ce"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-create-entity"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

@@ -1,0 +1,42 @@
+id: dec-20261201-365
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 240bb93fb552
+lane: "microsd-books"
+class: "identity-merge"
+modality: "repo"
+domain: "safety"
+mode: "autonomous"
+question: "Should two 'authored' relations, to the two new work records, be added to the existing record person/muhammad-bakhit-mutii, whose identity with the author of the 2025 volume is printed by the volume itself (full name, nisba, office of Mufti of Egypt, dates 1271-1354 AH that match the existing record), leaving the record's faith, dates and summary unchanged?"
+options:
+  - "add the two authored relations only; leave every other field unchanged"
+  - "create a new person record"
+  - "do not link"
+evidence:
+  - "p. 13: 'هو الشيخ محمد بخيت بن حسين المطيعي المصري الحنفي الأزهري المفتي'"
+  - "p. 14: born 10 Muharram 1271 AH; p. 29: died 20 Rajab 1354 AH"
+  - "person/muhammad-bakhit-mutii: 'محمد بخيت بن حسين المطيعي الحنفي، مفتي الديار المصرية ... 1271 إلى 1354هـ' (al-A'lam vol. 6 p. 50)"
+  - "pp. 33, 71: the author signs 'محمد بخيت المطيعي الحنفي'"
+status: decided
+step: rule
+decision: "reuse before create: check existing records, aliases, stubs and wanted lists first; a duplicate becomes an alias of the richer entity; at most 25 entities per batch; Arabic label+summary required with en+ur in the same commit; every entity cites sources"
+confidence: 0.85
+reversible: true
+rationale: "Answered by a standing repository rule (rule-create-entity): AGENTS.md (graph in git + sources + language rules)."
+rule: "AGENTS.md (graph in git + sources + language rules)"
+rule_id: "rule-create-entity"
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+derived_from:
+  - rule:rule-create-entity
+chain:
+  depth: 0
+  root_id: "rule:rule-create-entity"
+  root_kind: "rule"
+  root_expires_at: null
+  derived_rule_hash: "e9afe3e5b93562ce"
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":1,"rule_ids_fired":["rule-create-entity"],"precedent_distance":null,"top_precedent_id":null,"top_precedent_status":null,"founder_resolution":null,"founder_override":false,"calibration_weight":1}

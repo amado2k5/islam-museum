@@ -1387,9 +1387,9 @@ books:
     physical: {pages: 119}
     ocr: {state: complete, failed_pages: 119, unzipped_location: ocr/al-azhar-magmaa/الدراري وأحسن القرى.txt}
     ocr_archive: {state: none}
-    mining: {state: none}
-    ingestion: {state: none}
-    completion: ocr_done
+    mining: {state: mined, ranges_mined: [pp. 1-119]}
+    ingestion: {state: ingested, graph_ids: [work/al-durari-al-bahiyya-mutii, work/ahsan-al-qira-fi-salat-al-jumua, source/durari-bahiyya-ahsan-al-qira-azhar-2025, person/muhammad-bakhit-mutii]}
+    completion: ingested
     unverified:
     - author
     - edition

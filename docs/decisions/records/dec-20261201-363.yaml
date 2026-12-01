@@ -1,0 +1,31 @@
+id: dec-20261201-363
+kind: "decision"
+date: "2026-12-01"
+expires_at: "2027-12-01"
+question_hash: 2daed90d2cd0
+lane: "microsd-books"
+class: "source-admission"
+modality: "repo"
+domain: "sources"
+mode: "autonomous"
+question: "Should the al-Azhar Islamic Research Academy edition of two treatises by Muhammad Bakhit al-Muti'i, 'al-Durari al-Bahiyya fi Jawaz al-Salat ala Khayr al-Bariyya bil-Sigha al-Kamaliyya' and 'Ahsan al-Qira fi Salat al-Jum'a fi al-Qura' (Silsilat Ihya' al-Turath 7/18, 2025, 119 pp., foreword by Muhammad Abd al-Dayim al-Jundi, editors' biography of the author), read in full from its existing Apple Vision OCR text on the microSD, be admitted as a new source record and cited by two new work records and by an added authored relation on the existing person record?"
+options:
+  - "admit as a source record (status.review draft until a second reader) and cite it"
+  - "do not admit; leave the book unmined"
+evidence:
+  - "harvest register azhar-024; OCR text checked real"
+  - "cataloguing p. 2: both titles, author 'المطيعي، محمد بخيت', 119 pp., deposit 2025/20346"
+  - "precedents: microsd-ithbat-al-kalam-1, microsd-muarrifat-1 (same series and publisher; source entered as draft)"
+status: decided
+step: safe-default
+decision: "hold as draft-tier / pointer-only; record question in lane progress file for the next precedent-extraction pass"
+confidence: 0.4
+reversible: true
+rationale: "No rule or precedent matched. Defaulting to the most conservative reversible action per the decision-ledger design."
+needs_precedent: true
+review_sampled: false
+decided_by:
+  agent: poc-decide
+  pipeline: scripts/decisions/decide.ts
+  ruleset: docs/decisions/rules.yaml
+calibration_log: {"deterministic_gates_all_pass":true,"fired_rule_count":0,"rule_ids_fired":[],"precedent_distance":0.881,"top_precedent_id":"dec-20261108-178","top_precedent_status":"ledger-override","founder_resolution":null,"founder_override":false,"calibration_weight":1}
