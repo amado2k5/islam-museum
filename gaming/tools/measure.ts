@@ -19,6 +19,11 @@ const address = (served ? `${served.base}${target.slice(6)}` : target) + (target
 const browser = await chromium.launch({ channel: process.env.BROWSER ?? "chrome", headless: false, args: ["--mute-audio", "--js-flags=--expose-gc", `--window-size=${width + 40},${height + 140}`, "--window-position=0,0", `--force-device-scale-factor=${dpr}`] });
 const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: dpr });
 const page = await context.newPage();
+// CPU_THROTTLE is a CDP Emulation.setCPUThrottlingRate factor (for example 4): the slow-machine reading.
+if (process.env.CPU_THROTTLE) {
+  const cdp = await context.newCDPSession(page);
+  await cdp.send("Emulation.setCPUThrottlingRate", { rate: Number(process.env.CPU_THROTTLE) });
+}
 const errors: string[] = [];
 page.on("pageerror", (e) => errors.push(String(e)));
 page.on("console", (m) => {
@@ -53,7 +58,7 @@ await page.evaluate("window.gc && window.gc()");
 await page.waitForTimeout(500);
 const snapshot = await page.evaluate(`${hook}.counters()`);
 const machine = await page.evaluate("(async () => { const a = navigator.gpu ? await navigator.gpu.requestAdapter() : null; const i = a ? a.info ?? {} : {}; return { userAgent: navigator.userAgent, cores: navigator.hardwareConcurrency, deviceMemoryGb: navigator.deviceMemory ?? null, gpu: a ? { vendor: i.vendor ?? '', architecture: i.architecture ?? '', description: i.description ?? '' } : 'no WebGPU adapter', devicePixelRatio, inner: [innerWidth, innerHeight] }; })()");
-const report = { address, seconds, measured: new Date().toISOString(), browser: `${process.env.BROWSER ?? "chrome"} ${browser.version()}`, machine, snapshot, consoleErrors: errors, note: "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate." };
+const report = { address, seconds, cpuThrottle: process.env.CPU_THROTTLE ? Number(process.env.CPU_THROTTLE) : 1, measured: new Date().toISOString(), browser: `${process.env.BROWSER ?? "chrome"} ${browser.version()}`, machine, snapshot, consoleErrors: errors, note: "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate." };
 await browser.close();
 await served?.close();
 console.log(JSON.stringify(report, null, 1));

@@ -84,3 +84,28 @@ New `games-media` files under `gaming/media/models/golden-age/` (sha256 of each 
 `people.kit.json` is the manifest's record of the figures' clips and rig names; the game reads only the
 `.gltf`/`.bin` pair, but the file travels with them so a rebuild of the manifest on another machine
 reproduces the same entry.
+
+## The slow machine
+
+The same release (`624dc78`, models base `../media/models/`, local host) in real Chrome with the CPU
+throttled 4× through CDP `Emulation.setCPUThrottlingRate` — `tools/measure.ts` gained a `CPU_THROTTLE`
+environment switch for this. 1280×800, 30 s windows, seed 3. This approximates a slow machine; it is still
+this Mac, not a minimum machine.
+
+| Quality | p50 ms | p95 ms | p99 ms | max ms | frames | heap MB | budget |
+|---|---|---|---|---|---|---|---|
+| low | 8.3 | 9.2 | 9.4 | 1,408.9 | 3,713 | 63.6 | p95 ≤ 16.7 — **pass** |
+| high (the Medium stand-in) | 8.5–8.8 | 17.2–17.3 | 17.6 | ~1,467 | ~2,700–2,900 | 67.3–68.0 | p95 ≤ 16.7 — **miss by ~0.6 ms** |
+
+Two runs of the high tier agree (17.2 and 17.3 ms p95; 439 and 513 frames over 16.7 ms). Heap stays far
+under budget at both tiers. The misses are periodic hitches — p50 stays at 8.5–8.8 ms — not a uniformly
+slow frame; the renderer reports 315 draw calls / 1.82 M triangles / `cpuRenderMs` ≈ 9.7 under throttle.
+
+Against the budget: Low passes everywhere. At the heavier tier the p95 misses 16.7 ms by about 3% on a
+4×-throttled CPU. The authored art is not the obvious cause — the district kit is merged static geometry
+(9,928 triangles, no draw calls of its own) and the people kit is 14.5 k triangles of small skinned
+figures against a 1.8 M-triangle procedural scene; the frame production under CPU throttle belongs to
+the renderer and the sim, not to these files. **FOR CLAUDE:** on a 4× CPU at 1280×800 the Golden Age's
+high tier holds p95 ≈ 17.2–17.3 ms (budget 16.7) with p50 ≈ 8.6 ms — worth a look at what hitches
+periodically (model arrivals? district rebuilds? skinning 34 figures?) before the minimum-machine gate
+is set. Raw reports: `art-perf/throttled-4x-*.json` beside this file.
