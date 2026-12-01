@@ -10,13 +10,13 @@ label:
   tr: "Ya'ariba Devleti"
   id: "Negara Ya'ariba"
 summary:
-  ar: "بطاقة أولية لدولة اليعاربة، أسرة أئمة عُمان التي طردت البرتغاليين وحكمت من ١٦٢٤ إلى ١٧٤٩م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Yaruba, the Omani imams' house that expelled the Portuguese and ruled from 1624 to 1749; its sources are not yet checked on the page."
-  es: "Ficha de borrador para la Yaruba, la casa de imanes omaníes que expulsó a los portugueses y gobernó desde 1624 hasta 1749; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour les Yaruba, la maison des imams omanais qui a expulsé les Portugais et régné de 1624 à 1749; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "یاروبا کے لیے ڈرافٹ کارڈ، عمانی ائمہ کا گھر جس نے پرتگالیوں کو نکال دیا اور 1624 سے 1749 تک حکومت کی۔ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "Portekizlileri kovup 1624-1749 yılları arasında hüküm süren Umman İmamlarının ailesi Ya'aruba devletinin ön kartı; sayfadaki kaynakları henüz gözden geçirilmemiştir."
-  id: "Kartu awal negara Ya'aruba, keluarga Imam Oman yang mengusir Portugis dan memerintah dari tahun 1624 hingga 1749 M; sumber-sumbernya di halaman tersebut belum ditinjau."
+  ar: "اليعاربة أسرة أئمة حكمت عُمان نحو 1024-1164هـ/1615-1749م، وصارت عُمان في عهدهم القوة البحرية الكبرى في المحيط الهندي، وانتهى حكمهم بعد حرب أهلية وتدخل فارسي لتؤول السلطة إلى آل بو سعيد."
+  en: "The Ya'rubids were a dynasty of imams who ruled Oman about 1024-1164/1615-1749; under them Oman became the major maritime power of the Indian Ocean, and after a civil war and Persian intervention power passed to the Al Bu Sa'id."
+  es: "Los ya'rubíes fueron una dinastía de imames que gobernó Omán hacia 1024-1164/1615-1749; bajo ellos Omán se convirtió en la gran potencia marítima del océano Índico, y tras una guerra civil y una intervención persa el poder pasó a los Al Bu Sa'id."
+  fr: "Les Ya'rubides furent une dynastie d'imams qui régna sur l'Oman vers 1024-1164/1615-1749 ; sous eux, l'Oman devint la grande puissance maritime de l'océan Indien, et après une guerre civile et une intervention perse le pouvoir passa aux Al Bu Sa'id."
+  ur: "یعربی خاندان، ائمہ کا ایک سلسلہ، جس نے تقریباً 1024-1164ھ/1615-1749ء میں عمان پر حکومت کی؛ ان کے دور میں عمان بحر ہند کی سب سے بڑی بحری قوت بن گیا، اور خانہ جنگی اور ایرانی مداخلت کے بعد اقتدار آلِ بو سعید کو منتقل ہو گیا۔"
+  tr: "Ya'âribe, Umman'ı yaklaşık 1024-1164/1615-1749 yılları arasında yöneten imamlar hanedanıydı; onların döneminde Umman Hint Okyanusu'nun büyük deniz gücü oldu; bir iç savaş ve İran müdahalesinin ardından iktidar Âl Bû Saîd'e geçti."
+  id: "Ya'aribah adalah dinasti para imam yang memerintah Oman sekitar 1024-1164 H/1615-1749 M; di bawah mereka Oman menjadi kekuatan laut terbesar di Samudra Hindia, dan setelah perang saudara serta campur tangan Persia kekuasaan beralih ke Al Bu Sa'id."
 wings: [time]
 periods: [period/gunpowder-empires]
 regions: [arabia]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q1752110
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: {review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"}

@@ -2,17 +2,19 @@
 id: person/masruq-ibn-al-ajda
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/masruq-ibn-al-ajda.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/en/person/masruq-ibn-al-ajda.md"}
 ---
+## Resumen
+Masruq ibn al-Ayda' ibn Malik ibn Umayya al-Hamdani, uno de los grandes tabi'ún, que transmitió hadices y se dedicó a la recitación coránica. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Visión general
-Masruq ibn al-Ajda' ibn Malik ibn Umayya al-Hamdani, uno de los grandes Sucesores que transmitió hadices y prestó atención a la recitación. {cite:mawsuat-a3lam-ulama-adaba}
-
-Sus kunyas y su linaje reportado varían. {cite:mawsuat-a3lam-ulama-adaba}
+Sus kunyas y su linaje varían según las fuentes. {cite:mawsuat-a3lam-ulama-adaba}
 
 ## Aprendizaje y transmisión
-Recibió enseñanzas de [[person/abdullah-ibn-masud|Abdallah ibn Mas'ud]]. {cite:tabaqat-fuqaha-abbas-1981}
+Recibió su saber de [[person/abdullah-ibn-masud|Abd Allah ibn Mas'ud]]. {cite:tabaqat-fuqaha-abbas-1981}
 
 ## Muerte
-La enciclopedia indica que murió en el año 63 H (683 d. C.), según un informe comúnmente transmitido. {cite:mawsuat-a3lam-ulama-adaba}
+La enciclopedia fija su muerte en el año 63 AH (683 d. C.), según un relato muy difundido. {cite:mawsuat-a3lam-ulama-adaba}
+
+## En el Shadharat al-Dhahab
+Ibn al-Imad recoge entre los sucesos del año 63 AH la muerte de Masruq al-Ayda' al-Hamdani, al que describe como el jurista devoto, compañero de Ibn Mas'ud. {cite:shadharat-dhahab vol. 1 p. 285} Dice que Masruq oraba hasta que se le hinchaban los pies, y que en la peregrinación no dormía sino postrado. {cite:shadharat-dhahab vol. 1 p. 285} Cita a al-Sha'bi, que dijo que nunca había visto a nadie más ávido de saber, y que Masruq sabía más de dictámenes que Shurayh. {cite:shadharat-dhahab vol. 1 p. 285}

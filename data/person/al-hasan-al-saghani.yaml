@@ -9,19 +9,19 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية للحسن بن محمد الصغاني، اللغوي صاحب المشارق والعثامين؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for al-Hasan al-Saghani, the lexicographer of Mashariq al-Anwar; his entry is not yet checked on the page."
-  es: "Ficha preliminar para al-Hasan al-Saghani, el lexicógrafo de Mashariq al-Anwar; su entrada aún no ha sido revisada en la página."
-  fr: "Fiche provisoire pour al-Hasan al-Saghani, lexicographe de Mashariq al-Anwar; son entrée n'est pas encore vérifiée sur la page."
-  ur: "مشارق الانوار کے لغت نگار الحسن الصغانی کے لیے مسودہ کارڈ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Dilbilimci ve Al-Mashariq ile Al-Uthman kitaplarının yazarı Al-Hasan bin Muhammed Al-Sughani için ön kart; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Al-Hasan bin Muhammad Al-Sughani, ahli bahasa dan penulis Al-Mashariq dan Al-Uthman; biografinya belum diulas di halaman tersebut."
+  ar: "رضي الدين الحسن بن محمد الصغاني، لغوي هندي الأصل نزيل بغداد، وُلد سنة 577هـ بكوهور وتوفي سنة 650هـ ودفن بمكة، وكان إليه المنتهى في معرفة اللغة {cite:shadharat-dhahab vol. 7 p. 431-432}."
+  en: "Radi al-Din al-Hasan ibn Muhammad al-Saghani, a philologist of Indian origin who settled in Baghdad; born in 577 AH at Kuhur, died in 650 AH and was buried in Mecca; he was the final authority in knowledge of the language {cite:shadharat-dhahab vol. 7 p. 431-432}."
+  es: "Radi al-Din al-Hasan ibn Muhammad al-Saghani, filólogo de origen indio establecido en Bagdad; nació en 577 AH en Kuhur, murió en 650 AH y fue enterrado en La Meca; fue la última autoridad en el conocimiento de la lengua {cite:shadharat-dhahab vol. 7 p. 431-432}."
+  fr: "Radi al-Din al-Hasan ibn Muhammad al-Saghani, philologue d'origine indienne installé à Bagdad ; né en 577 AH à Kuhur, mort en 650 AH et enterré à La Mecque ; il était la dernière autorité en connaissance de la langue {cite:shadharat-dhahab vol. 7 p. 431-432}."
+  ur: "رضی الدین الحسن بن محمد الصغانی، ہندی الاصل لغوی، بغداد کے باشندے؛ 577ھ میں کوہور میں پیدا ہوئے، 650ھ میں وفات پائی اور مکہ میں دفن ہوئے، اور لغت کے علم کی انتہا ان پر تھی {cite:shadharat-dhahab vol. 7 p. 431-432}۔"
+  tr: "Radiyyüddin el-Hasan bin Muhammed es-Saganî, Hint asıllı, Bağdat'a yerleşmiş bir dilbilimci; 577 H.'de Kuhur'da doğdu, 650 H.'de vefat etti ve Mekke'de defnedildi; dil bilgisinde son söz sahibiydi {cite:shadharat-dhahab vol. 7 p. 431-432}."
+  id: "Radi al-Din al-Hasan bin Muhammad al-Saghani, ahli bahasa keturunan India yang menetap di Baghdad; lahir pada 577 H. di Kuhur, wafat pada 650 H., dan dimakamkan di Mekah; ia adalah rujukan terakhir dalam ilmu bahasa {cite:shadharat-dhahab vol. 7 p. 431-432}."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/crusades-ayyubid-mamluk]
 born: { edtf: "1181", precision: year, status: tradition, derived: true }
 died: { edtf: "1252", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/shadharat-dhahab]
 external_ids:
   wikidata: Q12186422
   viaf: "90076738"
@@ -32,7 +32,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }

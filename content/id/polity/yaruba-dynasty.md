@@ -1,0 +1,18 @@
+---
+id: polity/yaruba-dynasty
+lang: id
+source_lang: ar
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-5-mt, source: "content/ar/polity/yaruba-dynasty.md"}
+---
+## Ringkasan
+Ya'aribah, menurut artikel «Ya'ariba» dalam Ensiklopedia Islam, edisi kedua, adalah dinasti yang memerintah Oman, terutama dari al-Rustaq tetapi juga dari Jabrin dan al-Hazm, sekitar tahun 1024-1164 H/1615-1749 M. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Artikel itu mencatat bahwa versi-versi berbeda mengenai tanggal pembaiatan imam pertama dinasti itu, Nasir b. Murshid: al-Salimi mengusulkan tahun 1024 H/1615 M, sedangkan biografer Nasir, Ibnu Khalfan b. Qaisar, dan penulis Kasyf al-ghumma, Sirhan b. Sa'id b. Sirhan, menyebut tahun 1034 H/1624 M. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Asal-usul dinasti ini tidak sepenuhnya jelas: Wilkinson menduga mereka dari Nabahinah, tetapi ia mengutip tradisi lain yang menyebut mereka dari al-Azd. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292}
+
+## Kekuatan laut
+Artikel itu menyatakan bahwa abad ke-11 H/ke-17 M menyaksikan Oman yang bebas dari kekuatan asing dan bersatu, sehingga para penguasanya leluasa menjalankan kebijakan laut yang aktif melawan Portugis dan memperluas wilayah ke seberang laut, terutama di Afrika Timur, hingga Oman menjadi kekuatan laut terbesar di Samudra Hindia dan mengambil alih kedudukan Portugis. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Keuntungan perdagangan dialihkan kembali ke kepentingan dagang dan pembangunan benteng-istana di pedalaman. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292}
+
+## Para imam
+Penerus Nasir, Sultan b. Saif I (1059-1091 H/1649-1680 M), memulai proses ini dengan membangun benteng bundar raksasa di Nizwa. Putranya Bal'arab (1091-1104 H/1680-1692 M) membangun benteng Jabrin yang dihias indah dan menghidupkan kembali lahan pertanian di sekitarnya. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Saudara Bal'arab, Saif b. Sultan I (1104-1123 H/1692-1711 M), memimpin puncak kekuatan laut Oman: Mombasa, Kilwa dan Pemba direbut, Persia dipaksa memberi hak masuk ke Teluk, dan Saif memperbaiki tujuh belas saluran air besar (aflaj) serta menanam kebun kurma dan kelapa yang luas. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Putranya, Sultan II (1123-1133 H/1711-1719 M), memperluas kekuatan Oman di seberang laut dengan menaklukkan Bahrain, dan membangun benteng al-Hazm yang kemudian menjadi kediamannya. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292}
+
+## Kekacauan dan akhir
+Artikel itu menyatakan bahwa negara Ya'aribah menjadi masyarakat pedagang kaya dan tuan tanah yang mengeksploitasi kelas petani dan budak. Pada wafatnya Sultan tahun 1133 H/1719 M, hanya seorang anak di bawah umur, Saif II, yang tersisa; para ulama, yang tidak lagi sanggup menanggung kebijakan suksesi keluarga, mengajukan calon sendiri, dan setelah itu terjadi perang saudara. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Saif kembali menjadi imam pada tahun 1141 H/1728 M, tetapi intrik-intriknya kemudian dengan Persia, yang ia izinkan masuk ke dalam politik dalam negeri Oman dan perebutan imamah, memperburuk keadaan; ia wafat pada tahun 1156 H/1743 M. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292} Akhirnya kekuasaan jatuh ke tangan Ahmad b. Sa'id, yang oleh Saif diangkat sebagai wali di Sohar dan yang akhirnya mengusir Persia sepenuhnya; Ahmad berasal dari Al Bu Sa'id, yang menurut penulis artikel itu telah memerintah Oman hingga kini. {cite:encyclopaedia-of-islam-2 vol. 11 p. 292}

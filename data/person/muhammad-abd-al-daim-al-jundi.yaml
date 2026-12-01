@@ -21,7 +21,7 @@ regions: [egypt-nile]
 periods: [period/modern-era]
 relations:
   - { type: lived_in, target: place/cairo, sources: [source/usul-al-tarbiya-azhar] }
-sources: [source/usul-al-tarbiya-azhar]
+sources: [source/usul-al-tarbiya-azhar, source/azhar-cv-abd-al-daim-al-jundi, source/azhar-mediacenter-jundi-cv-87577]
 provenance:
   layer: own-research
   source: "أصول التربية والتعليم في القرآن الكريم والسنة النبوية، تصدير، ص 5-10"
@@ -30,6 +30,6 @@ provenance:
   run: azhar-usul-al-tarbiya-azhar
   note: "Birth 1856 and death 1923, added on 9 November 2026 by a bulk date-enrichment pass citing al-A'lam, were withdrawn on 1 December 2026: they belong to someone else. He signed the foreword of the 2025 reprint of Usul al-tarbiya wa-l-ta'lim as Secretary-General of the Islamic Research Academy on 18 Jumada I 1447 AH / 9 November 2025 (source/usul-al-tarbiya-azhar, p. 10, page image checked), and al-Zirikli's al-A'lam has no entry for him. Decision dec-20261201-400; do not re-add these dates."
 status:
-  review: draft
+  review: published
   completeness: 1
   generated_by: "Claude Code (claude-haiku-5-5); role and date as printed in the preface"

@@ -24,7 +24,7 @@ faith:
 relations:
   - { type: lived_in, target: place/iraq, note: "From text: of Iraq", sources: [source/shadharat-dhahab], confidence: low }
   - { type: child_of, target: person/abaga-ibn-hulagu, sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab, source/wikidata-arghun-khan]
+sources: [source/shadharat-dhahab, source/wikidata-arghun-khan, source/iranica-argun-khan]
 external_ids: { wikidata: "Q220099" }
 status:
   review: published

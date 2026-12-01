@@ -15,5 +15,5 @@ died: { edtf: "857", calendar: gregorian, precision: year, derived: true, note: 
 relations:
   - { type: lived_in, target: place/baghdad, sources: [source/fihrist-ibn-al-nadim] }
 tags: [tibb-browser, tibb-tibb]
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

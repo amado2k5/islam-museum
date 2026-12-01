@@ -2,8 +2,11 @@
 id: person/busr-ibn-said
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/busr-ibn-said.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-6-mt, source: "content/ar/person/busr-ibn-said.md"}
 ---
-## Ringkasan
-Basr ibn Sa'id al-Madani al-'Abd, mantan Ibn al-Hadrami, seorang Tabi'i. Ia menceritakan dari Abu Huraira, Uthman, Abu Sa'id, Sa'd ibn Abi Waqqas, Zayd ibn Thabit, dan lainnya. Salim ibn Abi al-Nadr, Ya'qub ibn al-Ashaj, Abu Salamah ibn Abd al-Rahman, dan lainnya menceritakan darinya. Ibn Ma'in dan al-Nasa'i menggambarkannya sebagai dapat dipercaya, dan kitab tersebut menyebutkan kematiannya pada tahun seratus H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6799}
+## Ikhtisar
+Busr bin Said al-Madani, seorang tabiin yang tekun beribadah, mantan budak (mawla) Ibnu al-Hadhrami. Ia meriwayatkan dari Abu Hurairah, Utsman, Abu Said, Saad bin Abi Waqqash, Zaid bin Tsabit dan lainnya, dan meriwayatkan darinya Salim bin Abi an-Nadhr, Ya'qub bin al-Asyaj, Abu Salamah bin Abd ar-Rahman dan lainnya. Ibnu Ma'in dan an-Nasa'i menyebutnya tepercaya, dan kitab tersebut mencatat wafatnya pada tahun 100 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6799}
+
+## Dalam Syadzarat al-Dzahab
+Ibnu al-Imad menyebutkan Busr bin Said al-Madani di antara peristiwa tahun 100 H dan menggambarkannya sebagai zahid dan ahli ibadah yang doanya terkabul. {cite:shadharat-dhahab vol. 1 p. 404} Ia menyebutkan bahwa Busr meriwayatkan dari Utsman dan Zaid bin Tsabit, dan bahwa kliennya (wala') adalah kepada Bani al-Hadhrami. {cite:shadharat-dhahab vol. 1 p. 404}

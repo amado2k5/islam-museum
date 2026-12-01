@@ -10,13 +10,13 @@ label:
   tr: "Ziyadiyun"
   id: "Ziyadiyun"
 summary:
-  ar: "بطاقة أولية للزيادية، أسرة أمراء اليمن في زبيد من ٨١٩ إلى ١٠١٨م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Ziyadids, the emirs' house that held Zabid in Yemen from 819 to 1018; its sources are not yet checked on the page."
-  es: "Ficha de borrador para los Ziyadíes, la casa de los emires que gobernó Zabid en Yemen desde 819 hasta 1018; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour les Ziyadides, la maison des émirs qui a détenu Zabid au Yémen de 819 à 1018; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "زیادیوں کے لیے ڈرافٹ کارڈ، امیروں کا گھر جس نے زبید کو 819 سے 1018 تک یمن میں رکھا تھا۔ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "819-1018 yılları arasında Zabid'deki Yemenli prensler ailesi Al-Ziyadiya için ön kart; sayfadaki kaynaklar henüz incelenmemiştir."
-  id: "Kartu pendahuluan untuk Al-Ziyadiya, keluarga pangeran Yaman di Zabid dari tahun 819 hingga 1018 M; sumber-sumbernya di halaman tersebut belum ditinjau."
+  ar: "الزيادية أسرة حكمت تهامة اليمن بين سنتي 203 و409هـ تقريبًا، أسسها محمد بن زياد في خلافة المأمون العباسي، وبنى محمد بن زياد عاصمتها زبيد سنة 204هـ/819م."
+  en: "The Ziyadids were a dynasty of Tihama in Yemen between about 203 and 409 AH, founded by Muhammad b. Ziyad under the Abbasid caliph al-Ma'mun; Muhammad b. Ziyad built their capital Zabid in 204/819."
+  es: "Los ziyadíes fueron una dinastía de Tihama, en Yemen, entre aproximadamente 203 y 409 AH, fundada por Muhammad b. Ziyad bajo el califa abasí al-Ma'mun; Muhammad b. Ziyad construyó su capital, Zabid, en 204/819."
+  fr: "Les Ziyadides furent une dynastie de la Tihama, au Yémen, entre environ 203 et 409 AH, fondée par Muhammad b. Ziyad sous le calife abbasside al-Ma'mun ; Muhammad b. Ziyad bâtit leur capitale Zabid en 204/819."
+  ur: "زیادیہ ایک خاندان تھا جس نے تقریباً 203 سے 409ھ کے درمیان یمن کے تہامہ پر حکومت کی، اسے عباسی خلیفہ المامون کے دور میں محمد بن زیاد نے قائم کیا، اور محمد بن زیاد نے سنہ 204ھ/819ء میں اس کا دارالحکومت زبید تعمیر کیا۔"
+  tr: "Ziyâdiyye, Yemen'in Tihâme bölgesinde yaklaşık 203 ile 409 H arasında hüküm süren bir hanedandı; Abbâsî halifesi el-Me'mûn döneminde Muhammed b. Ziyâd tarafından kuruldu; Muhammed b. Ziyâd başkentleri Zebîd'i 204/819'da inşa etti."
+  id: "Ziyadiyah adalah dinasti di Tihamah, Yaman, antara sekitar tahun 203 dan 409 H; didirikan oleh Muhammad b. Ziyad pada masa khalifah Abbasiyah al-Ma'mun; Muhammad b. Ziyad membangun ibu kotanya, Zabid, pada tahun 204 H/819 M."
 wings: [time]
 periods: [period/abbasid-early]
 regions: [arabia]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/mujam-al-buldan]
+sources: [source/mujam-al-buldan, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q207017
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: {review: published, completeness: 1, generated_by: "Devin (SWE-2 High)"}
