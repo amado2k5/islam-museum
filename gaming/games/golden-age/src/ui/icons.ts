@@ -38,6 +38,8 @@ const PATHS: Record<string, string> = {
   check: "M5 12.5l4.5 4.5L19 7",
   endow: "M7 3h8l3 3v15H7zM15 3v3h3M10 10h5M10 13.5h5M12.5 17.5a1.6 1.6 0 1 0 0 0.1",
   nowater: "M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11M4.5 4.5l15 15",
+  // An arrow up out of a roof: the building improved in place.
+  upgrade: "M4 12l8-7l8 7M7 11v9h10v-9M12 17v-6M9.5 13.5l2.5-2.5l2.5 2.5",
   noreach: "M4 11l8-7l8 7M6 10v10h12V10M4.5 4.5l15 15",
   // An empty bowl: the store did not feed everyone.
   hunger: "M3 11h18a9 7 0 0 1-18 0M9 20h6M12 4v4M8 5v3M16 5v3",
