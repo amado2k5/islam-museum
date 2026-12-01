@@ -17,6 +17,7 @@ summary:
 gender: male
 roles: [ruler]
 traditions: [sunni]
+born: { edtf: "1203", calendar: gregorian, precision: year, note: "From Wikidata Q29480 (P569, a statement with a reference: P248=Q36578), item revision 2564841508, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died: { edtf: "1249-08", hijri: "0647-06-07", calendar: julian, precision: day, status: tradition, derived: true, note: "هلك بظاهر بونة لسبع بقين من جمادى الآخرة سنة 647هـ لاثنتين وعشرين سنة من ولايته، ودفن بجامع بونة ثم نقل شلوه إلى قسطنطينة سنة 666هـ بين يدي حصار النصارى تونس؛ التحويل مشتق.", sources: [source/tarikh-ibn-khaldun-ibar] }
 relations:
 - type: ruler_of

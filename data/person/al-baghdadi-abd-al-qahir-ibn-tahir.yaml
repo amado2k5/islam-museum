@@ -13,6 +13,7 @@ names:
 gender: male
 roles: [scholar, theologian, jurist, writer]
 traditions: [sunni]
+born: { edtf: "0961~", hijri: "0350", calendar: julian, precision: year, note: "From Wikidata Q557366 (P569, a statement with a reference: P248=Q1139550), item revision 2561149184, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 died:
   edtf: "1038~"
   hijri: "0429"
@@ -75,7 +76,7 @@ relations:
   - { type: participated_in, target: event/baghdadi-aq-departs-nishapur-429, sources: [source/tabaqat-shafiiyya-subki, source/mawsuat-a3lam-ulama-adaba] }
   - { type: participated_in, target: event/baghdadi-aq-dies-429, sources: [source/tarikh-islam-dhahabi, source/tabaqat-shafiiyya-subki] }
 external_ids: { wikidata: "Q557366", openiti: "0429IbnTahirBaghdadi" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/tarikh-islam-dhahabi, source/tabaqat-shafiiyya-subki, source/farq-bayn-al-firaq-khisht-ibn-sina, source/openiti-corpus]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/tarikh-islam-dhahabi, source/tabaqat-shafiiyya-subki, source/farq-bayn-al-firaq-khisht-ibn-sina, source/openiti-corpus, source/wikidata]
 provenance:
   layer: own-research
   source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج3 ص634-635 (harvest OCR); al-Dhahabi, Tarikh al-Islam s.a. 429, printed pp. 264-266 (harvest OCR); al-Subki, Tabaqat al-Shafi'iyya al-Kubra, 4th tabaqa, printed pp. 238-240 (harvest OCR)"

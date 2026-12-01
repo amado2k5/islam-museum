@@ -19,6 +19,8 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
+born: { edtf: "1029", hijri: "0420", calendar: gregorian, precision: year, note: "From Wikidata Q125098306 (P569, a statement with a reference: P248=Q113504685), item revision 2442549657, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
+died: { edtf: "1118-06-10", hijri: "0512-02-18", calendar: julian, precision: day, derived: true, note: "From Wikidata Q125098306 (P570, a statement with a reference: P248=Q113504685), item revision 2442549657, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q125098306
