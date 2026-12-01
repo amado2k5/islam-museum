@@ -6,9 +6,9 @@ compatibility_date = "2025-10-11"
 [limits]
 cpu_ms = 300000
 
-# Keep the Worker's console.log lines in Cloudflare Workers Logs (dashboard, searchable by time).
+# Workers Logs OFF (founder, 30 November 2026): Cloudflare Observability moves to volume-based pricing on 1 December 2026, so this Worker's logs stay disabled; the dashboard setting was switched off the same day and this config now matches it.
 [observability]
-enabled = true
+enabled = false
 
 # Production search bucket: Pagefind indexes and API JSON served from R2.
 [[r2_buckets]]

@@ -12,7 +12,7 @@ compatibility_date = "2025-10-11"
 routes = [{ pattern = "games.islam.museum", custom_domain = true }]
 
 [observability]
-enabled = true
+enabled = false
 
 [[r2_buckets]]
 binding = "GAMES_BUCKET"
