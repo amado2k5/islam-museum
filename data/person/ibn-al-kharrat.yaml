@@ -1,8 +1,11 @@
 id: person/ibn-al-kharrat
 class: person
-label: { ar: "ابن الخراط" }
+aliases: [person/abd-al-haqq-al-ishbili]   # the same hafiz filed twice (Shadharat al-Dhahab and Nafh al-Tib harvests); merged 2 Dec 2026 on a research decision, the old id still resolves
+label: { ar: "ابن الخراط", en: "Ibn al-Kharrat al-Ishbili", es: "Ibn al-Kharrat al-Ishbili", fr: "Ibn al-Kharrat al-Ishbili", ur: "ابن الخراط الاشبیلی" }
 names:
   - { value: "عبد الحق بن عبد الرحمن بن عبد الله أبو محمد الأزدي الإشبيلي", kind: full }
+  - { value: "عبد الحق الإشبيلي الأزدي", kind: alternate, lang: ar }
+  - { value: "Abd al-Haqq al-Ishbili al-Azdi", kind: alternate, lang: en }
 gender: male
 summary:
   ar: "الحافظ المعروف بابن الخراط أحد الأعلام، مؤلف الأحكام الكبرى والصغرى والجمع بين الصحيحين وكتاب الغريبين في اللغة وكتاب الجمع بين السنة وغير ذلك، نزل بجاية وولي خطابتها وبها توفي بعد محنة لحقته من الدولة في ربيع الآخر سنة اثنتين وثمانين وخمس مئة عن إحدى وسبعين سنة وكان مع جلالته في العلم قانعاً متعففاً موصوفاً بالصلاح والورع ولزوم السنة {cite:shadharat-dhahab p. 751}."
@@ -16,13 +19,15 @@ roles: [scholar]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe, maghreb]
-died: { edtf: "1186~", hijri: "0582-04~", calendar: julian, precision: month, status: tradition, derived: true, note: "ربيع الآخر 582هـ ببجاية {cite:shadharat-dhahab p. 751}", sources: [source/shadharat-dhahab] }
+born: { edtf: "1116~", hijri: "0510", calendar: julian, precision: year, status: tradition, derived: true, note: "510 AH (1116 CE) after al-Zirikli, al-A'lam vol. 3 p. 281 (510-581 AH); carried from the merged duplicate record.", sources: [source/al-aalam] }
+died: { edtf: "1185~", hijri: "0581", calendar: julian, precision: year, status: tradition, derived: true, note: "581 AH (1185 CE), in Rabi' al-Akhir at Bejaia, after al-Zirikli, al-A'lam vol. 3 p. 281; the Shadharat entry cited in the prose gives 582 AH, which this record no longer follows (research decision of 2 Dec 2026).", sources: [source/al-aalam, source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/bejaia, confidence: low, note: "Associated with بجاية per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - { type: lived_in, target: place/seville, confidence: low, note: "Place association from the nisba al-Ishbili; denotes association, not proven residence (from the merged duplicate record).", sources: [source/nafh-tib-maqqari] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ج3، سنين 350–600)⁩"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-30
-sources: [source/shadharat-dhahab, source/al-aalam]
+sources: [source/shadharat-dhahab, source/al-aalam, source/nafh-tib-maqqari]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }

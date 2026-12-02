@@ -1,6 +1,9 @@
 id: person/ibn-khafaja
 class: person
-label: { ar: "أبو إسحاق ابن خفاجة" }
+aliases: [person/ibn-khafaja-ibrahim]   # the same poet filed twice (Nafh al-Tib and the Mawsu'at A'lam al-'Ulama wa-l-Udaba' harvests); merged 2 Dec 2026 on a research decision, the old id still resolves
+label: { ar: "أبو إسحاق ابن خفاجة", en: "Ibn Khafaja", es: "Ibn Khafaja", fr: "Ibn Khafaja", ur: "ابن خفجہ" }
+names:
+  - { kind: full, lang: ar, value: "أبو إسحاق إبراهيم بن أبي الفتح بن عبيد الله ابن خفاجة" }
 gender: male
 summary:
   ar: "شاعر الأندلس المشهور؛ اجتمع به أبو العرب التجيبي وسأله عن حاله وقد بلغ في عمره إحدى وثمانين سنة فأنشد لنفسه أي عيش أو غذاء أو سينه لابن إحدى وثمانين سنه، ومن وصفه للأندلس إن للجنة بالأندلس مجتلى عين وريا نفس فسنا صبحتها من شنب {cite:nafh-tib-maqqari p. 24, 333}."
@@ -11,17 +14,22 @@ summary:
   tr: "Ünlü Endülüs şairi Ebu el-Arap el-Tujibi onunla buluştu ve durumunu sordu. Seksen bir yaşındaydı ve seksen bir yaşındaki oğlu için kendine 'ekmek, yiyecek ya da içecek' diye okumuştur. Endülüs hakkında anlattıkları arasında: 'Endülüs'teki cennet, bıyığımdan çıkarmaya başladığım bir göz kıvılcımı ve nefestir.' {cite:nafh-tib-maqqari p. 24, 333}."
   id: "Penyair Andalusia terkenal; Abu al-Arab al-Tujibi bertemu dengannya dan menanyakan kondisinya. Ia berusia delapan puluh satu tahun, dan membacakan kepada dirinya sendiri 'roti, makanan, atau minuman' untuk putra berusia delapan puluh satu tahun. Di antara deskripsinya tentang al-Andalus: 'Surga di al-Andalus adalah percikan mata dan napas yang mulai saya buat dari kumis.' {cite:nafh-tib-maqqari p. 24, 333}."
 roles: [poet]
+traditions: [sunni]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe]
-born: { edtf: "1058", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2" }
-died: { edtf: "1139", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2" }
+themes: [literature]
+story_roles:
+  - { role: poet, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1058", hijri: "0450", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1139", hijri: "0533", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
+  - { type: lived_in, target: place/valencia, confidence: low, note: "The Andalusi poet Ibn Khafaja of the Valencia region (Jazirat Shuqr), from the merged duplicate record.", sources: [source/mawsuat-a3lam-ulama-adaba] }
   - { type: lived_in, target: place/al-andalus, confidence: low, note: "Associated with الأندلس per the record's own summary text; relation type pending review.", sources: [source/nafh-tib-maqqari] }
 provenance:
   layer: own-research
   source: "نفح الطيب من غصن الأندلس الرطيب للمقري"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-nafh-tib-batch-36
-sources: [source/nafh-tib-maqqari, source/wafayat-ayan]
+sources: [source/nafh-tib-maqqari, source/wafayat-ayan, source/mawsuat-a3lam-ulama-adaba]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }

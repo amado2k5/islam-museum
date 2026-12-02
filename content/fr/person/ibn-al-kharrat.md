@@ -18,3 +18,8 @@ Abd al-Haqq ibn Abd al-Rahman ibn Abd Allah al-Azdi al-Ishbili, Abu Muhammad ; a
 
 ## Ouvrages et mort
 Ses livres comprennent al-Mu'tall min al-hadith et al-Ahkam al-shar'iyya, en trois ouvrages : le grand, le petit et le moyen. {cite:al-aalam vol. 3 p. 281} On compte aussi al-Jami' al-kabir et un grand livre sur les mots rares du Coran et du hadith, ainsi que bien d'autres. {cite:al-aalam vol. 3 p. 281} Al-Zirikli dit qu'une épreuve le frappa et qu'il mourut à Bejaia à sa suite. {cite:al-aalam vol. 3 p. 281}
+
+## Dans le Nafh al-Tib d'al-Maqqari
+Le cheikh Abd al-Haqq al-Ishbili al-Azdi, auteur des deux livres «al-Aqiba» et «al-Ahkam». {cite:nafh-tib-maqqari p.333}
+
+Al-Maqqari, dans son «Nafh al-tib», cite de lui des vers où il dit que la mort et le retour contiennent souci et rappel pour les gens doués d'entendement, et il conseille de saisir deux choses avant la venue de la mort : la santé du corps et le loisir. {cite:nafh-tib-maqqari p.333}
