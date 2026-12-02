@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang wanita yang menghadiri pemakaman, di mana [[person/ibn-baz-abd-al-aziz|Ibn Baz membedakan]] antara berdoa untuk almarhum dan menggendong mereka ke pemakaman. {cite:binbaz fatwa 4012}
+Sebuah pertanyaan tentang wanita yang menghadiri pemakaman, di mana [[person/abd-al-aziz-ibn-baz|Ibn Baz membedakan]] antara berdoa untuk almarhum dan menggendong mereka ke pemakaman. {cite:binbaz fatwa 4012}
 
 ## Pertanyaannya
 

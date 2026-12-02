@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Une question relative à la répétition de la prière funéraire, à laquelle [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit qu'il n'y avait aucun mal à la répéter lorsqu'on croise un groupe en prière pour le défunt. {cite:binbaz fatwa 4007}
+Une question relative à la répétition de la prière funéraire, à laquelle [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit qu'il n'y avait aucun mal à la répéter lorsqu'on croise un groupe en prière pour le défunt. {cite:binbaz fatwa 4007}
 
 ## La question
 

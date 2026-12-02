@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Kırsalda durgun su havuzunda ghusl ve abdest alma hakkında bir soru; [[person/ibn-baz-abd-al-aziz|İbn Baz]], suyun saflığı ile içinde yıkanmanın izinliliği arasında ayrım yapmıştır. {cite:binbaz fatwa 1915}
+Kırsalda durgun su havuzunda ghusl ve abdest alma hakkında bir soru; [[person/abd-al-aziz-ibn-baz|İbn Baz]], suyun saflığı ile içinde yıkanmanın izinliliği arasında ayrım yapmıştır. {cite:binbaz fatwa 1915}
 
 ## Soru
 

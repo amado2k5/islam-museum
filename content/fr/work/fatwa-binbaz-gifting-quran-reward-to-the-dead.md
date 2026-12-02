@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Question relative à l'offrande de la récompense de la récitation du Coran aux défunts, sur laquelle [[person/ibn-baz-abd-al-aziz|Ibn Baz]] expose le désaccord et soutient qu'il vaut mieux s'en abstenir, en faveur de la charité et des invocations. {cite:binbaz fatwa 4002}
+Question relative à l'offrande de la récompense de la récitation du Coran aux défunts, sur laquelle [[person/abd-al-aziz-ibn-baz|Ibn Baz]] expose le désaccord et soutient qu'il vaut mieux s'en abstenir, en faveur de la charité et des invocations. {cite:binbaz fatwa 4002}
 
 ## La question
 

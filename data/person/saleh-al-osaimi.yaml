@@ -29,7 +29,7 @@ born:
   note: "Born in Riyadh in Safar 1391 AH, which both sources equate with the year 1971 CE; neither gives a Gregorian month or day. The Hijri month is the sources' own, and the Gregorian year is their own equivalence, marked derived because no Gregorian date is stated."
   sources: [source/wikipedia-saleh-al-osaimi-ar, source/alsiyars-saleh-al-osaimi]
 relations:
-  - { type: student_of, target: person/ibn-baz-abd-al-aziz, sources: [source/wikipedia-saleh-al-osaimi-ar, source/alsiyars-saleh-al-osaimi] }
+  - { type: student_of, target: person/abd-al-aziz-ibn-baz, sources: [source/wikipedia-saleh-al-osaimi-ar, source/alsiyars-saleh-al-osaimi] }
   - { type: born_in, target: place/riyadh, sources: [source/wikidata], confidence: low, note: "Born in Riyadh in 1391 AH per the record text." }
 faith:
   - value: sunni

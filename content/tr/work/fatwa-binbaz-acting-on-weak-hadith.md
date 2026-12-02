@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Zayıf hadislere göre hareket etmekle ilgili kısa bir soru, [[person/ibn-baz-abd-al-aziz|İbn Baz]] 'zayıf'ın hükmleri değişen dereceler olduğunu yanıtladı. {cite:binbaz fatwa 1014}
+Zayıf hadislere göre hareket etmekle ilgili kısa bir soru, [[person/abd-al-aziz-ibn-baz|İbn Baz]] 'zayıf'ın hükmleri değişen dereceler olduğunu yanıtladı. {cite:binbaz fatwa 1014}
 
 ## Soru
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre repetir la oración fúnebre, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que no hay inconveniente en hacerlo cuando uno se encuentra con un grupo rezando por el difunto. {cite:binbaz fatwa 4007}
+Una pregunta sobre repetir la oración fúnebre, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que no hay inconveniente en hacerlo cuando uno se encuentra con un grupo rezando por el difunto. {cite:binbaz fatwa 4007}
 
 ## La pregunta
 

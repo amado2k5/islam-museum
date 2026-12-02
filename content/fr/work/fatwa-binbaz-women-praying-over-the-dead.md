@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Question posée à propos de la présence des femmes aux funérailles, dans laquelle [[person/ibn-baz-abd-al-aziz|Ibn Baz]] faisait la distinction entre la prière sur le défunt et le fait de suivre le cercueil jusqu'au cimetière. {cite:binbaz fatwa 4012}
+Question posée à propos de la présence des femmes aux funérailles, dans laquelle [[person/abd-al-aziz-ibn-baz|Ibn Baz]] faisait la distinction entre la prière sur le défunt et le fait de suivre le cercueil jusqu'au cimetière. {cite:binbaz fatwa 4012}
 
 ## La question
 

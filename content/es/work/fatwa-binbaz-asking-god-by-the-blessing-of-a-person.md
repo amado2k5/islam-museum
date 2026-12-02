@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre un suplicante que decía: «¡Oh Dios, concédeme esto por la bendición de fulano o por la bendición del Corán!», a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que no hay daño alguno si fulano tuvo algo que ver con el asunto; de lo contrario, es una falsedad. También respondió que buscar un medio a través de la lectura y memorización del Corán no causa daño alguno, puesto que se trata de buscar un medio a través de la palabra de Dios. {cite:binbaz fatwa 4070}
+Una pregunta sobre un suplicante que decía: «¡Oh Dios, concédeme esto por la bendición de fulano o por la bendición del Corán!», a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que no hay daño alguno si fulano tuvo algo que ver con el asunto; de lo contrario, es una falsedad. También respondió que buscar un medio a través de la lectura y memorización del Corán no causa daño alguno, puesto que se trata de buscar un medio a través de la palabra de Dios. {cite:binbaz fatwa 4070}
 
 ## La pregunta
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-İbn Baz'ın cenazeye katılan kadınlarla [[person/ibn-baz-abd-al-aziz|ilgili bir soru; burada İbn Baz]], ölen için dua etmekle onları mezarlığa taşımak arasında ayrım yaptı. {cite:binbaz fatwa 4012}
+İbn Baz'ın cenazeye katılan kadınlarla [[person/abd-al-aziz-ibn-baz|ilgili bir soru; burada İbn Baz]], ölen için dua etmekle onları mezarlığa taşımak arasında ayrım yaptı. {cite:binbaz fatwa 4012}
 
 ## Soru
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Birinin 'Bana Allah'tan sonra şu konuda yardım ettin' dediği bir sözü hakkında bir soru. [[person/ibn-baz-abd-al-aziz|İbn Baz bunun caiz]] olduğunu, 'Allah için değilse, o zaman sen' demesi gibi, yasak olanın waw ile birleşmek olduğunu, 'Allah olmasaydı olmazdın' demesi gibi cevap verdi. {cite:binbaz fatwa 4050}
+Birinin 'Bana Allah'tan sonra şu konuda yardım ettin' dediği bir sözü hakkında bir soru. [[person/abd-al-aziz-ibn-baz|İbn Baz bunun caiz]] olduğunu, 'Allah için değilse, o zaman sen' demesi gibi, yasak olanın waw ile birleşmek olduğunu, 'Allah olmasaydı olmazdın' demesi gibi cevap verdi. {cite:binbaz fatwa 4050}
 
 ## Soru
 

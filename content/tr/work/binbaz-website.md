@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-"İbn Baz Web Sitesi", Şeyh [[person/ibn-baz-abd-al-aziz|Abdulaziz bin Baz'ın bilimsel]] mirasını ve çağrısını derleyerek, fetvaları ve halkın soruları ile Müslüman meselelerine yönelik yanıtları için kapsamlı bir kaynak olarak hizmet eden İslami bir sitedir. {cite:wikipedia-binbaz-website-ar}
+"İbn Baz Web Sitesi", Şeyh [[person/abd-al-aziz-ibn-baz|Abdulaziz bin Baz'ın bilimsel]] mirasını ve çağrısını derleyerek, fetvaları ve halkın soruları ile Müslüman meselelerine yönelik yanıtları için kapsamlı bir kaynak olarak hizmet eden İslami bir sitedir. {cite:wikipedia-binbaz-website-ar}
 
 ## Başlangıçlar
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Question relative au bain et aux ablutions dans un étang de village, où [[person/ibn-baz-abd-al-aziz|Ibn Baz]] distinguait la pureté de l'eau de la question de savoir si l'on pouvait s'y baigner. {cite:binbaz fatwa 1915}
+Question relative au bain et aux ablutions dans un étang de village, où [[person/abd-al-aziz-ibn-baz|Ibn Baz]] distinguait la pureté de l'eau de la question de savoir si l'on pouvait s'y baigner. {cite:binbaz fatwa 1915}
 
 ## La question
 

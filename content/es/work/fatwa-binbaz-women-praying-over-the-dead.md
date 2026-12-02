@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre la asistencia de las mujeres a los funerales, en la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] distinguió entre rezar por el difunto y acompañar el féretro al cementerio. {cite:binbaz fatwa 4012}
+Una pregunta sobre la asistencia de las mujeres a los funerales, en la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] distinguió entre rezar por el difunto y acompañar el féretro al cementerio. {cite:binbaz fatwa 4012}
 
 ## La pregunta
 

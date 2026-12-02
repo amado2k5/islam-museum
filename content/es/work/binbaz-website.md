@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-El sitio web de Ibn Baz reúne el legado académico y la prédica del Shaykh [[person/ibn-baz-abd-al-aziz|Abd al-Aziz ibn Baz]], como una única referencia para sus fatuas y sus respuestas a las preguntas de la gente y a las causas musulmanas. {cite:wikipedia-binbaz-website-ar}
+El sitio web de Ibn Baz reúne el legado académico y la prédica del Shaykh [[person/abd-al-aziz-ibn-baz|Abd al-Aziz ibn Baz]], como una única referencia para sus fatuas y sus respuestas a las preguntas de la gente y a las causas musulmanas. {cite:wikipedia-binbaz-website-ar}
 
 ## Primeros años
 

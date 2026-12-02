@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Eşlerden birinin anne tarafından teyzesiyle evlenme hakkında bir soru sorusu; [[person/ibn-baz-abd-al-aziz|İbn Baz, bir kadını]] annesinin teyzesi ya da baba tarafından teyzesinin kızıyla evlendirmenin izin verilmiş olduğunu söyledi; aksine, iki kız kardeş ile kadın ve baba ya da anne tarafından teyzesinin evlenmesi, hatta uzak olsalar bile yasaktır. {cite:binbaz fatwa 4115}
+Eşlerden birinin anne tarafından teyzesiyle evlenme hakkında bir soru sorusu; [[person/abd-al-aziz-ibn-baz|İbn Baz, bir kadını]] annesinin teyzesi ya da baba tarafından teyzesinin kızıyla evlendirmenin izin verilmiş olduğunu söyledi; aksine, iki kız kardeş ile kadın ve baba ya da anne tarafından teyzesinin evlenmesi, hatta uzak olsalar bile yasaktır. {cite:binbaz fatwa 4115}
 
 ## Soru
 

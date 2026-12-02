@@ -23,7 +23,7 @@ periods: [period/gunpowder-empires]
 date:
   start: { edtf: "1512-04-25", hijri: "0918-02-18", calendar: julian, precision: day, status: tradition, derived: true, note: "18 صفر 918هـ = 25 أبريل 1512م على الصلابي", sources: [source/dawlat-uthmaniyya-salabi] }
 relations:
-  - { type: had_participant, target: person/selim-i-ottoman, role: "السلطان الجديد", sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: had_participant, target: person/selim-i-uthmani, role: "السلطان الجديد", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: had_participant, target: person/bayazid-ii, role: "السلطان المتنازل", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: during_reign, target: person/selim-i-uthmani, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }
 sources: [source/dawlat-uthmaniyya-salabi, source/shadharat-dhahab]

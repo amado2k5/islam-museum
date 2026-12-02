@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan dari seorang pemuda yang ingin menikah tentang cara hukum pernikahan dan istri yang sedang menikah, [[person/ibn-baz-abd-al-aziz|di mana Sheikh Ibn Baz menjawab]] bahwa kontrak itu antara wali dan suami, serta dua saksi atas mas kawin yang diketahui. Ia menyebutkan apa yang dianjurkan dalam hubungan seksual dan menjelaskan aturan tentang hubungan seksual dengan wanita hamil. {cite:binbaz fatwa 4055}
+Sebuah pertanyaan dari seorang pemuda yang ingin menikah tentang cara hukum pernikahan dan istri yang sedang menikah, [[person/abd-al-aziz-ibn-baz|di mana Sheikh Ibn Baz menjawab]] bahwa kontrak itu antara wali dan suami, serta dua saksi atas mas kawin yang diketahui. Ia menyebutkan apa yang dianjurkan dalam hubungan seksual dan menjelaskan aturan tentang hubungan seksual dengan wanita hamil. {cite:binbaz fatwa 4055}
 
 ## Pertanyaannya
 

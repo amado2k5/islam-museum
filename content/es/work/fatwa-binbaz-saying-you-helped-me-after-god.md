@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre decirle a una persona "me ayudaste con esto después de Dios", a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que no hay nada de malo en ello, como en "si no fuera por Dios y por ti", y que lo que está prohibido es unir los dos con "y", como en "si no fuera por Dios y por ti". {cite:binbaz fatwa 4050}
+Una pregunta sobre decirle a una persona "me ayudaste con esto después de Dios", a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que no hay nada de malo en ello, como en "si no fuera por Dios y por ti", y que lo que está prohibido es unir los dos con "y", como en "si no fuera por Dios y por ti". {cite:binbaz fatwa 4050}
 
 ## La pregunta
 

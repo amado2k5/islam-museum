@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question from a young man wishing to marry about how a lawful marriage is contracted and how to approach his wife, in which [[person/ibn-baz-abd-al-aziz|Shaykh Ibn Baz]] answered that the contract rests on the guardian, the groom and two witnesses, for a known dower, mentioned what is recommended on the wedding night, and set out the ruling on intercourse during pregnancy. {cite:binbaz fatwa 4055}
+A question from a young man wishing to marry about how a lawful marriage is contracted and how to approach his wife, in which [[person/abd-al-aziz-ibn-baz|Shaykh Ibn Baz]] answered that the contract rests on the guardian, the groom and two witnesses, for a known dower, mentioned what is recommended on the wedding night, and set out the ruling on intercourse during pregnancy. {cite:binbaz fatwa 4055}
 
 ## The question
 

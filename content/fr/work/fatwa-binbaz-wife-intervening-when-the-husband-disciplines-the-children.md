@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-À une question concernant l'intervention de l'épouse lorsque son mari discipline ses enfants, [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit qu'elle pouvait intervenir avec sagesse et bienveillance lorsque le mari était excessif dans sa discipline, de préférence en l'absence des enfants, mais qu'elle ne devait pas intervenir dans une discipline appropriée et devait plutôt le soutenir en la matière. {cite:binbaz fatwa 4120}
+À une question concernant l'intervention de l'épouse lorsque son mari discipline ses enfants, [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit qu'elle pouvait intervenir avec sagesse et bienveillance lorsque le mari était excessif dans sa discipline, de préférence en l'absence des enfants, mais qu'elle ne devait pas intervenir dans une discipline appropriée et devait plutôt le soutenir en la matière. {cite:binbaz fatwa 4120}
 
 ## La question
 

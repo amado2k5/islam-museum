@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-À la question de savoir si le sperme est rituellement pur ou impur, [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit que, selon l'avis correct, il est pur, se fondant sur le hadith d'Aïcha concernant le fait de l'avoir raclé à sec du vêtement du Prophète et parce qu'il est à l'origine de l'être humain, qui est pur. {cite:binbaz fatwa 4045}
+À la question de savoir si le sperme est rituellement pur ou impur, [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit que, selon l'avis correct, il est pur, se fondant sur le hadith d'Aïcha concernant le fait de l'avoir raclé à sec du vêtement du Prophète et parce qu'il est à l'origine de l'être humain, qui est pur. {cite:binbaz fatwa 4045}
 
 ## La question
 

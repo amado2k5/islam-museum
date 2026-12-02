@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Objeción de un lector a una fatwa anterior en la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] había permitido donaciones a los niños del mundo, independientemente de su nacionalidad o religión, a lo que Ibn Baz respondió que lo que se refería era a los más débiles entre los hijos de personas bajo salvoconducto, tratado o tregua, no a los hijos de combatientes, y que la bondad hacia ellos es aceptable cuando una parte de confianza gestiona la ayuda, aunque los más débiles entre los musulmanes tienen mayor derecho. {cite:binbaz fatwa 4100}
+Objeción de un lector a una fatwa anterior en la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] había permitido donaciones a los niños del mundo, independientemente de su nacionalidad o religión, a lo que Ibn Baz respondió que lo que se refería era a los más débiles entre los hijos de personas bajo salvoconducto, tratado o tregua, no a los hijos de combatientes, y que la bondad hacia ellos es aceptable cuando una parte de confianza gestiona la ayuda, aunque los más débiles entre los musulmanes tienen mayor derecho. {cite:binbaz fatwa 4100}
 
 ## La pregunta
 

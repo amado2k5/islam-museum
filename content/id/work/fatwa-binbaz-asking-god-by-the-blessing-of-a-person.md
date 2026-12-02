@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang pernyataan yang menelepon: Ya Allah, kurnilah perkara ini kepadaku dengan berkat si anu atau berkat Al-Qur'an. [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa tidak ada salahnya jika si anu memiliki alasan untuk perkara itu; jika tidak, itu adalah kebohongan. Mencari perantaraan melalui membaca dan menghafal Al-Qur'an tidak merugikan karena itu adalah perantaraan melalui firman Allah. {cite:binbaz fatwa 4070}
+Sebuah pertanyaan tentang pernyataan yang menelepon: Ya Allah, kurnilah perkara ini kepadaku dengan berkat si anu atau berkat Al-Qur'an. [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa tidak ada salahnya jika si anu memiliki alasan untuk perkara itu; jika tidak, itu adalah kebohongan. Mencari perantaraan melalui membaca dan menghafal Al-Qur'an tidak merugikan karena itu adalah perantaraan melalui firman Allah. {cite:binbaz fatwa 4070}
 
 ## Pertanyaannya
 

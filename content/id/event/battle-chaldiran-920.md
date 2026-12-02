@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/battle-chaldiran-920.md}
 ---
 ## Ringkasan
-Buku Al-Sallabi tentang Kekaisaran Ottoman menyebutkan bahwa Sultan [[person/selim-i-ottoman|Selim I]] menyadari bahwa rencana Shah Ismail Safavi adalah memperlambat sampai musim dingin tiba, sehingga ia segera meningkatkan konflik. {cite:dawlat-uthmaniyya-salabi p. 181}
+Buku Al-Sallabi tentang Kekaisaran Ottoman menyebutkan bahwa Sultan [[person/selim-i-uthmani|Selim I]] menyadari bahwa rencana Shah Ismail Safavi adalah memperlambat sampai musim dingin tiba, sehingga ia segera meningkatkan konflik. {cite:dawlat-uthmaniyya-salabi p. 181}
 
 ## Pertempuran
 Selim tiba di gurun Jaldiran pada Agustus 1514 M dan menduduki situs-situs penting serta dataran tinggi. Ia memberikan kekalahan telak kepada tentara Safawi, dan Ismail melarikan diri. Selim memasuki Tabriz, ibu kota Safawi. {cite:dawlat-uthmaniyya-salabi p. 181}

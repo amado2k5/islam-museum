@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta de un rezagado que sorprendió al imán en la última unidad de la oración del atardecer, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que después del saludo del imán realiza una segunda unidad, se sienta después para la primera sesión y luego se levanta para una tercera unidad con al-Fatiha. {cite:binbaz fatwa 4085}
+Una pregunta de un rezagado que sorprendió al imán en la última unidad de la oración del atardecer, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que después del saludo del imán realiza una segunda unidad, se sienta después para la primera sesión y luego se levanta para una tercera unidad con al-Fatiha. {cite:binbaz fatwa 4085}
 
 ## La pregunta
 

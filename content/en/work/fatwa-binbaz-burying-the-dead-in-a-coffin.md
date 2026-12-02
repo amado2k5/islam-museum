@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question about placing the dead in a coffin out of necessity and burying him with it, in which [[person/ibn-baz-abd-al-aziz|Shaykh Ibn Baz]] answered that the body is taken out of the coffin and laid in the niche of the grave if taking it out causes no harm, but if it would hurt people and its smell would distress them, it is buried in the coffin and that suffices. {cite:binbaz fatwa 4015}
+A question about placing the dead in a coffin out of necessity and burying him with it, in which [[person/abd-al-aziz-ibn-baz|Shaykh Ibn Baz]] answered that the body is taken out of the coffin and laid in the niche of the grave if taking it out causes no harm, but if it would hurt people and its smell would distress them, it is buried in the coffin and that suffices. {cite:binbaz fatwa 4015}
 
 ## The question
 

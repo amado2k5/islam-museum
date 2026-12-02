@@ -6,7 +6,7 @@ translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally
 provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/battle-ridaniyya-923.md}
 ---
 ## Visión general
-La batalla de al-Ridaniyya, 923 H (1517 d. C.), entre el sultán otomano [[person/selim-i-ottoman|Selim I]] y los mamelucos bajo el mando de Tuman Bay, terminó con la caída del estado mameluco. {cite:dawlat-uthmaniyya-salabi p.186-187}
+La batalla de al-Ridaniyya, 923 H (1517 d. C.), entre el sultán otomano [[person/selim-i-uthmani|Selim I]] y los mamelucos bajo el mando de Tuman Bay, terminó con la caída del estado mameluco. {cite:dawlat-uthmaniyya-salabi p.186-187}
 
 ## Su causa
 al-Sallabi relata que Selim envió un emisario a Tuman Bay, pidiéndole que obedeciera al estado otomano. Los mamelucos se burlaron de su emisario y, posteriormente, lo asesinaron, por lo que Selim decidió emprender una guerra y marchó hacia Egipto. {cite:dawlat-uthmaniyya-salabi p.186-187}

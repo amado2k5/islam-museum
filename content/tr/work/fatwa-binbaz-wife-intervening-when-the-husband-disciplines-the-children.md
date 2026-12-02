@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Bir kadının kocası çocuklarını disipline ederken müdahalesi hakkında bir soruya İbn Baz [[person/ibn-baz-abd-al-aziz|, kocası]] disipline konusunda aşırı davranıyorsa, tercihen çocukların bulunmadığı durumlarda akıllıca ve iyi bir şekilde müdahale etmesi gerektiğini yanıtladı. Uygun disiplin konusunda ise müdahale etmemeli, aksine ona yardım etmeli. {cite:binbaz fatwa 4120}
+Bir kadının kocası çocuklarını disipline ederken müdahalesi hakkında bir soruya İbn Baz [[person/abd-al-aziz-ibn-baz|, kocası]] disipline konusunda aşırı davranıyorsa, tercihen çocukların bulunmadığı durumlarda akıllıca ve iyi bir şekilde müdahale etmesi gerektiğini yanıtladı. Uygun disiplin konusunda ise müdahale etmemeli, aksine ona yardım etmeli. {cite:binbaz fatwa 4120}
 
 ## Soru
 

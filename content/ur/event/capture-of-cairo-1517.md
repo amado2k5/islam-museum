@@ -5,7 +5,7 @@ source_lang: ar
 translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## خلاصہ
-[[event/battle-ridaniyya-923|ریدانیہ]] کے بعد 923ھ/1517ء میں [[person/selim-i-ottoman|سلیم اول]] کا مصر میں داخل ہونا، جس سے جراکسیہ ریاست کا خاتمہ ہوا {cite:shadharat-dhahab p. 531}۔
+[[event/battle-ridaniyya-923|ریدانیہ]] کے بعد 923ھ/1517ء میں [[person/selim-i-uthmani|سلیم اول]] کا مصر میں داخل ہونا، جس سے جراکسیہ ریاست کا خاتمہ ہوا {cite:shadharat-dhahab p. 531}۔
 
 ## داخلے سے پہلے
 مؤرخ سلاحثور — جو سلیم کا ساتھ تھا اور مخطوطہ «فتح نامہ دیار العرب» کا صاحب ہے — روایت کرتا ہے کہ سلیم بیت المقدس میں مسجدِ صخرہ میں دیر تک روتا رہا اور نمازِ حاجت پڑھ کر اللہ سے مصر کی فتح کی دعا کی {cite:dawlat-uthmaniyya-salabi p. 188}۔

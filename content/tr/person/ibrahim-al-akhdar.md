@@ -22,7 +22,7 @@ Ayrıca Amer ibn al-Sayyid Osman ve Ahmed ibn Abdulaziz al-Zayyat'tan ders aldı
 
 Sanayi eğitimi öğretmeni olarak başladı, ardından Medine'deki Ebu bin Ka'b Kur'an Ezber Okulu'nda öğretmen olarak çalıştı ve daha sonra Mescil'de imam oldu. İslam Üniversitesi'ndeki Kutsal Kur'an ve Davah Koleji'nde yardımcı doçent olarak atandı ve İmam Üniversitesi'ne bağlı Da'wa Bilimsel Enstitüsü'nde ders verdi. 1406 H.C.'den beri dokuz yıl boyunca Peygamber'in Camii'nde namazları yönetti. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
-Makalede, Abdul Aziz bin Baz'a Kur'an [[person/ibn-baz-abd-al-aziz|Koleji kurmayı ve İslam Üniversitesi'nde Kur'an okumaları öğretmeyi]] öneren bir grup şeyhle birlikte olduğu belirtiliyor. {cite:wikipedia-ibrahim-al-akhdar-ar}
+Makalede, Abdul Aziz bin Baz'a Kur'an [[person/abd-al-aziz-ibn-baz|Koleji kurmayı ve İslam Üniversitesi'nde Kur'an okumaları öğretmeyi]] öneren bir grup şeyhle birlikte olduğu belirtiliyor. {cite:wikipedia-ibrahim-al-akhdar-ar}
 
 ## Faaliyetleri
 

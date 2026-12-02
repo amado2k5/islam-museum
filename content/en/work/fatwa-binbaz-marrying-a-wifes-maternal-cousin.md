@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question about marrying the maternal cousin of one of one's wives, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that being married at once to a woman and her maternal or paternal cousin is unobjectionable, and that what is forbidden is combining two sisters, or a woman and her paternal or maternal aunt, even a distant one. {cite:binbaz fatwa 4115}
+A question about marrying the maternal cousin of one of one's wives, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that being married at once to a woman and her maternal or paternal cousin is unobjectionable, and that what is forbidden is combining two sisters, or a woman and her paternal or maternal aunt, even a distant one. {cite:binbaz fatwa 4115}
 
 ## The question
 

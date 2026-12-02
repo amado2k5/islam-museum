@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Evlenmek isteyen genç bir adamdan yasal evlilik şekli ve evlenecek kadının hakkındaki bir soru; [[person/ibn-baz-abd-al-aziz|Şeyh İbn Baz]], sözleşmenin vasi ile koca arasında olduğunu ve bilinen bir çeyizin iki tanığı arasında olduğunu söyledi. Cinsel ilişkide neler önerildiğini belirtti ve hamile bir kadınla cinsel ilişkiye ilişkin kararı açıkladı. {cite:binbaz fatwa 4055}
+Evlenmek isteyen genç bir adamdan yasal evlilik şekli ve evlenecek kadının hakkındaki bir soru; [[person/abd-al-aziz-ibn-baz|Şeyh İbn Baz]], sözleşmenin vasi ile koca arasında olduğunu ve bilinen bir çeyizin iki tanığı arasında olduğunu söyledi. Cinsel ilişkide neler önerildiğini belirtti ve hamile bir kadınla cinsel ilişkiye ilişkin kararı açıkladı. {cite:binbaz fatwa 4055}
 
 ## Soru
 

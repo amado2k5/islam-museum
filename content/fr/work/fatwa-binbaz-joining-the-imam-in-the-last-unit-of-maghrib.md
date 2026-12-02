@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Question posée par un fidèle arrivé en retard qui avait surpris l'imam lors de la dernière unité de la prière du coucher du soleil ; [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit qu'après la salutation de l'imam, celui-ci accomplit une deuxième unité, s'assoit ensuite pour la première prière, puis se lève pour une troisième unité avec la récitation de la Fatiha. {cite:binbaz fatwa 4085}
+Question posée par un fidèle arrivé en retard qui avait surpris l'imam lors de la dernière unité de la prière du coucher du soleil ; [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit qu'après la salutation de l'imam, celui-ci accomplit une deuxième unité, s'assoit ensuite pour la première prière, puis se lève pour une troisième unité avec la récitation de la Fatiha. {cite:binbaz fatwa 4085}
 
 ## La question
 

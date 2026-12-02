@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Un lecteur s'est opposé à une fatwa antérieure d' [[person/ibn-baz-abd-al-aziz|Ibn Baz]] autorisant les dons aux enfants du monde entier, quelles que soient leur nationalité ou leur religion. Ibn Baz avait répondu que l'objection visait les enfants vulnérables des populations bénéficiant d'un sauf-conduit, d'un traité ou d'une trêve, et non les enfants de combattants. Il a ajouté que la bienveillance à leur égard était justifiée lorsqu'une personne de confiance gérait l'aide, même si les musulmans les plus vulnérables étaient prioritaires. {cite:binbaz fatwa 4100}
+Un lecteur s'est opposé à une fatwa antérieure d' [[person/abd-al-aziz-ibn-baz|Ibn Baz]] autorisant les dons aux enfants du monde entier, quelles que soient leur nationalité ou leur religion. Ibn Baz avait répondu que l'objection visait les enfants vulnérables des populations bénéficiant d'un sauf-conduit, d'un traité ou d'une trêve, et non les enfants de combattants. Il a ajouté que la bienveillance à leur égard était justifiée lorsqu'une personne de confiance gérait l'aide, même si les musulmans les plus vulnérables étaient prioritaires. {cite:binbaz fatwa 4100}
 
 ## La question
 

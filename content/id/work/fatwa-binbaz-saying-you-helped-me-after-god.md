@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang pernyataan seseorang yang berkata: Engkau membantu saya dengan ini dan itu setelah Tuhan. [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa itu diperbolehkan, seperti mengatakan 'Jika bukan karena Tuhan, maka kamu,' dan yang dilarang adalah konjungsi dengan waw, seperti mengatakan 'Jika bukan karena Tuhan, kamu tidak akan ada.' {cite:binbaz fatwa 4050}
+Sebuah pertanyaan tentang pernyataan seseorang yang berkata: Engkau membantu saya dengan ini dan itu setelah Tuhan. [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa itu diperbolehkan, seperti mengatakan 'Jika bukan karena Tuhan, maka kamu,' dan yang dilarang adalah konjungsi dengan waw, seperti mengatakan 'Jika bukan karena Tuhan, kamu tidak akan ada.' {cite:binbaz fatwa 4050}
 
 ## Pertanyaannya
 

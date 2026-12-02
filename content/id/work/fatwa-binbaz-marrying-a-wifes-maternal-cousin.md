@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang menikahi bibi dari pihak ibu salah satu istri, di mana [[person/ibn-baz-abd-al-aziz|Ibn Baz menjawab]] bahwa menikahkan seorang wanita dengan putri bibi dari pihak ibu atau bibi dari pihak ayah diperbolehkan; sebaliknya, dilarang menikahkan kedua saudari dan wanita serta bibi dari pihak ayah atau ibu, meskipun mereka berjauhan. {cite:binbaz fatwa 4115}
+Sebuah pertanyaan tentang menikahi bibi dari pihak ibu salah satu istri, di mana [[person/abd-al-aziz-ibn-baz|Ibn Baz menjawab]] bahwa menikahkan seorang wanita dengan putri bibi dari pihak ibu atau bibi dari pihak ayah diperbolehkan; sebaliknya, dilarang menikahkan kedua saudari dan wanita serta bibi dari pihak ayah atau ibu, meskipun mereka berjauhan. {cite:binbaz fatwa 4115}
 
 ## Pertanyaannya
 

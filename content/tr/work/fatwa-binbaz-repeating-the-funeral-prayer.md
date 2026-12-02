@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Ölen kişi için cenaze namazının tekrarlanmasıyla ilgili bir soruya ise [[person/ibn-baz-abd-al-aziz|İbn Baz]], cemaatin onun için namaz kılmayı kabul etmesi halinde bunun caiz olduğunu söyledi. {cite:binbaz fatwa 4007}
+Ölen kişi için cenaze namazının tekrarlanmasıyla ilgili bir soruya ise [[person/abd-al-aziz-ibn-baz|İbn Baz]], cemaatin onun için namaz kılmayı kabul etmesi halinde bunun caiz olduğunu söyledi. {cite:binbaz fatwa 4007}
 
 ## Soru
 

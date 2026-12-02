@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-À une question concernant la nécessité de placer le défunt dans un cercueil et de l'inhumer avec celui-ci, [[person/ibn-baz-abd-al-aziz|le cheikh Ibn Baz]] répondit que le corps est sorti du cercueil et déposé dans la niche de la tombe si cela ne cause aucun dommage ; mais si cela risque de blesser ou d'incommoder, il est inhumé dans le cercueil et cela suffit. {cite:binbaz fatwa 4015}
+À une question concernant la nécessité de placer le défunt dans un cercueil et de l'inhumer avec celui-ci, [[person/abd-al-aziz-ibn-baz|le cheikh Ibn Baz]] répondit que le corps est sorti du cercueil et déposé dans la niche de la tombe si cela ne cause aucun dommage ; mais si cela risque de blesser ou d'incommoder, il est inhumé dans le cercueil et cela suffit. {cite:binbaz fatwa 4015}
 
 ## La question
 

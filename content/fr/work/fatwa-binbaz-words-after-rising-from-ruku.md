@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Question relative à la formulation optimale après s'être relevé d'une prosternation, à laquelle [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit que toutes les formulations rapportées sont permises. {cite:binbaz fatwa 1245}
+Question relative à la formulation optimale après s'être relevé d'une prosternation, à laquelle [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit que toutes les formulations rapportées sont permises. {cite:binbaz fatwa 1245}
 
 ## La question
 

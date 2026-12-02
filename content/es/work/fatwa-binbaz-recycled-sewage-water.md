@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Pregunta de un trabajador de hospital sobre el agua residual reciclada, cuya decisión [[person/ibn-baz-abd-al-aziz|Ibn Baz]] hizo depender de si se han eliminado los rastros de impurezas. {cite:binbaz fatwa 3123}
+Pregunta de un trabajador de hospital sobre el agua residual reciclada, cuya decisión [[person/abd-al-aziz-ibn-baz|Ibn Baz]] hizo depender de si se han eliminado los rastros de impurezas. {cite:binbaz fatwa 3123}
 
 ## La pregunta
 

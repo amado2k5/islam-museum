@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Eğildikten kalktıktan sonra en iyi formül hakkında bir soruya [[person/ibn-baz-abd-al-aziz|İbn Baz tüm]] formüllerin izin verildiğini söyledi. {cite:binbaz fatwa 1245}
+Eğildikten kalktıktan sonra en iyi formül hakkında bir soruya [[person/abd-al-aziz-ibn-baz|İbn Baz tüm]] formüllerin izin verildiğini söyledi. {cite:binbaz fatwa 1245}
 
 ## Soru
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre la mejor formulación después de levantarse de la reverencia, en la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que todas las formulaciones reportadas están permitidas. {cite:binbaz fatwa 1245}
+Una pregunta sobre la mejor formulación después de levantarse de la reverencia, en la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que todas las formulaciones reportadas están permitidas. {cite:binbaz fatwa 1245}
 
 ## La pregunta
 

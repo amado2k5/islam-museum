@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Pertanyaan tentang meletakkan almarhum di peti mati karena kebutuhan dan menguburkannya bersamanya, [[person/ibn-baz-abd-al-aziz|yang dijawab oleh Sheikh Ibn Baz]] bahwa almarhum dikeluarkan dari peti mati dan diletakkan di kuburan jika tidak ada salahnya mengeluarkannya. Jika menyebabkan bahaya pada orang dan mereka mencium baunya, menguburnya di dalam peti sudah cukup. {cite:binbaz fatwa 4015}
+Pertanyaan tentang meletakkan almarhum di peti mati karena kebutuhan dan menguburkannya bersamanya, [[person/abd-al-aziz-ibn-baz|yang dijawab oleh Sheikh Ibn Baz]] bahwa almarhum dikeluarkan dari peti mati dan diletakkan di kuburan jika tidak ada salahnya mengeluarkannya. Jika menyebabkan bahaya pada orang dan mereka mencium baunya, menguburnya di dalam peti sudah cukup. {cite:binbaz fatwa 4015}
 
 ## Pertanyaannya
 

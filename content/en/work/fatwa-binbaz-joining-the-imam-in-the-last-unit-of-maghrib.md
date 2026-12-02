@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question from a latecomer who caught the imam in the last unit of the sunset prayer, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that after the imam's salutation he performs a second unit, sits after it for the first sitting, then rises for a third unit with al-Fatiha. {cite:binbaz fatwa 4085}
+A question from a latecomer who caught the imam in the last unit of the sunset prayer, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that after the imam's salutation he performs a second unit, sits after it for the first sitting, then rises for a third unit with al-Fatiha. {cite:binbaz fatwa 4085}
 
 ## The question
 

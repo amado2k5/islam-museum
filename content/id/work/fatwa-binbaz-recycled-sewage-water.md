@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan dari seorang pekerja rumah sakit tentang air limbah yang telah dimurnikan, Ibn Baz [[person/ibn-baz-abd-al-aziz|membuat]] keputusannya bergantung pada penghilangan jejak kotoran dari air tersebut. {cite:binbaz fatwa 3123}
+Sebuah pertanyaan dari seorang pekerja rumah sakit tentang air limbah yang telah dimurnikan, Ibn Baz [[person/abd-al-aziz-ibn-baz|membuat]] keputusannya bergantung pada penghilangan jejak kotoran dari air tersebut. {cite:binbaz fatwa 3123}
 
 ## Pertanyaannya
 

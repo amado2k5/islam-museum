@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre el baño y la ablución en un estanque de pueblo, en la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] separó la pureza del agua de si uno podía bañarse en ella. {cite:binbaz fatwa 1915}
+Una pregunta sobre el baño y la ablución en un estanque de pueblo, en la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] separó la pureza del agua de si uno podía bañarse en ella. {cite:binbaz fatwa 1915}
 
 ## La pregunta
 

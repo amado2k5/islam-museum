@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre una persona en retiro (i'tikaf) que visita a los enfermos y asiste a un funeral, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que no hay inconveniente en ello cuando se realiza en su mezquita, pero que, de lo contrario, la Sunna para la persona en retiro es no salir a visitar a los enfermos ni asistir a un funeral. {cite:binbaz fatwa 4110}
+Una pregunta sobre una persona en retiro (i'tikaf) que visita a los enfermos y asiste a un funeral, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que no hay inconveniente en ello cuando se realiza en su mezquita, pero que, de lo contrario, la Sunna para la persona en retiro es no salir a visitar a los enfermos ni asistir a un funeral. {cite:binbaz fatwa 4110}
 
 ## La pregunta
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan dari seorang guru yang muridnya berdiri untuknya saat masuk dan tidak menyukainya, [[person/ibn-baz-abd-al-aziz|Ibn Baz]] menjawab bahwa berdiri ke dalam karena hormat dilarang dalam Sunnah, jadi yang paling kecil adalah ketidaksukaan yang kuat. Tidak diperbolehkan bagi guru untuk mencintai atau memerintah-Nya, melainkan melarang mereka. Berdiri untuk berjabat tangan, menghadap wajah, atau duduk di dalam diperbolehkan. {cite:binbaz fatwa 4065}
+Sebuah pertanyaan dari seorang guru yang muridnya berdiri untuknya saat masuk dan tidak menyukainya, [[person/abd-al-aziz-ibn-baz|Ibn Baz]] menjawab bahwa berdiri ke dalam karena hormat dilarang dalam Sunnah, jadi yang paling kecil adalah ketidaksukaan yang kuat. Tidak diperbolehkan bagi guru untuk mencintai atau memerintah-Nya, melainkan melarang mereka. Berdiri untuk berjabat tangan, menghadap wajah, atau duduk di dalam diperbolehkan. {cite:binbaz fatwa 4065}
 
 ## Pertanyaannya
 

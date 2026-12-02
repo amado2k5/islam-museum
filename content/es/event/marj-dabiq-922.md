@@ -6,7 +6,7 @@ translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/event/marj-dabiq-922.md" }
 ---
 ## Visión general
-En 922 H los otomanos, bajo [[person/selim-i-ottoman|Selim]], derrotaron al ejército de al-Ghawri en Marj Dabiq, al norte de Alepo, y después entraron en Egipto. {cite:shadharat-dhahab p. 518, 531}
+En 922 H los otomanos, bajo [[person/selim-i-uthmani|Selim]], derrotaron al ejército de al-Ghawri en Marj Dabiq, al norte de Alepo, y después entraron en Egipto. {cite:shadharat-dhahab p. 518, 531}
 
 ## La batalla
 Ibn al-Imad dice que la batalla tuvo lugar en un sitio llamado Marj Dabiq el quince de Rajab, que el ejército de al-Ghawri fue derrotado por la estratagema de Khayr Bak y que al-Ghawri desapareció. {cite:shadharat-dhahab p. 518, 531}

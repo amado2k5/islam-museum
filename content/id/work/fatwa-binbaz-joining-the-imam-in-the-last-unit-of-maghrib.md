@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Sebuah pertanyaan dari seseorang sebelumnya yang bertemu Imam di rak'ah terakhir Maghrib, di mana [[person/ibn-baz-abd-al-aziz|Ibn Baz]] menjawab bahwa setelah salam'ah Imam, ia akan membaca rak'ah kedua, lalu duduk untuk Tashahhud pertama, kemudian berdiri untuk rak'ah ketiga bersama Al-Fatiha. {cite:binbaz fatwa 4085}
+Sebuah pertanyaan dari seseorang sebelumnya yang bertemu Imam di rak'ah terakhir Maghrib, di mana [[person/abd-al-aziz-ibn-baz|Ibn Baz]] menjawab bahwa setelah salam'ah Imam, ia akan membaca rak'ah kedua, lalu duduk untuk Tashahhud pertama, kemudian berdiri untuk rak'ah ketiga bersama Al-Fatiha. {cite:binbaz fatwa 4085}
 
 ## Pertanyaannya
 

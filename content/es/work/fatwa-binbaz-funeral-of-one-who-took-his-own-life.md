@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre el lavado y la oración por una persona que se quitó la vida, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que se le lava, se reza por ella y se la entierra entre los musulmanes. {cite:binbaz fatwa 4006}
+Una pregunta sobre el lavado y la oración por una persona que se quitó la vida, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que se le lava, se reza por ella y se la entierra entre los musulmanes. {cite:binbaz fatwa 4006}
 
 ## La pregunta
 

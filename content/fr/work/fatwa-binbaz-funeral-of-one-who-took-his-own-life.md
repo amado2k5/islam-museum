@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Question relative aux ablutions et aux prières funéraires pour une personne s'étant suicidée : [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit que, chez les musulmans, on lave le corps, on prie sur lui et on l'enterre. {cite:binbaz fatwa 4006}
+Question relative aux ablutions et aux prières funéraires pour une personne s'étant suicidée : [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit que, chez les musulmans, on lave le corps, on prie sur lui et on l'enterre. {cite:binbaz fatwa 4006}
 
 ## La question
 

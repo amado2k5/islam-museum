@@ -20,3 +20,7 @@ En ünlü eserleri "Majmu' Fatawa wa Maqalat Mu'ta'una" (30 cilt) ve binlerce so
 ## Tartışma ve durumu
 
 Suudi Arabistan'daki en yüksek otorite ve resmi fetva otoritesi olduğu belirtilmektedir; bazı fetvaları—örneğin yabancı güçlerin Körfez krizine girişine izin vermesi ve bazı sosyal kararları—diğer İslami çevrelerde eleştirilmiştir; müze her iki tanımı da hüküm olmadan kaydetmektedir. {cite:wikipedia-abd-al-aziz-ibn-baz}
+
+## Alimler ve Edipler Ansiklopedisi'nde
+
+Abdulaziz bin Abdullah bin Abdulrahman bin Muhammed bin Abdullah Al Baz, 1330 Hicri (1912) yılında Riyad'da doğmuş bir Suudi bilgindi. İlk eğitimi sırasında göz hastalığı yaşadı. {cite:mawsuat-a3lam-ulama-adaba}

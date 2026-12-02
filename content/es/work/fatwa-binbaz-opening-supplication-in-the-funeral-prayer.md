@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre si la súplica inicial (du'a al-istiftah) es obligatoria en la oración por los difuntos, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que la oración fúnebre es una oración simplificada en la que, según los eruditos, no hay súplica inicial, y que la opinión más cercana, según su criterio, es omitirla, aunque algunos eruditos opinen lo contrario. {cite:binbaz fatwa 4020}
+Una pregunta sobre si la súplica inicial (du'a al-istiftah) es obligatoria en la oración por los difuntos, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que la oración fúnebre es una oración simplificada en la que, según los eruditos, no hay súplica inicial, y que la opinión más cercana, según su criterio, es omitirla, aunque algunos eruditos opinen lo contrario. {cite:binbaz fatwa 4020}
 
 ## La pregunta
 

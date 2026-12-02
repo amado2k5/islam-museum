@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Bir hastane çalışanının rafine kanalizasyon suyu hakkında sorduğu soru üzerine, İbn [[person/ibn-baz-abd-al-aziz|Baz]] kararını suyun üzerindeki kirlilik izlerinin giderilmesine bağladı. {cite:binbaz fatwa 3123}
+Bir hastane çalışanının rafine kanalizasyon suyu hakkında sorduğu soru üzerine, İbn [[person/abd-al-aziz-ibn-baz|Baz]] kararını suyun üzerindeki kirlilik izlerinin giderilmesine bağladı. {cite:binbaz fatwa 3123}
 
 ## Soru
 

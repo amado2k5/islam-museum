@@ -10,7 +10,7 @@ provenance:
   source: content/en/event/battle-ridaniyya-923.md
 ---
 ## Vue d'ensemble
-La bataille d'al-Ridaniyya, en 923 H (1517 apr. J.-C.), entre le sultan ottoman [[person/selim-i-ottoman|Sélim Ier]] et les Mamelouks sous Tuman Bay, se termina par la chute de l'État mamelouk. {cite:dawlat-uthmaniyya-salabi p.186-187}
+La bataille d'al-Ridaniyya, en 923 H (1517 apr. J.-C.), entre le sultan ottoman [[person/selim-i-uthmani|Sélim Ier]] et les Mamelouks sous Tuman Bay, se termina par la chute de l'État mamelouk. {cite:dawlat-uthmaniyya-salabi p.186-187}
 
 ## Sa cause
 Al-Sallabi relate que Sélim envoya demander à Tuman Bay d'obéir à l'État ottoman. Les Mamelouks se moquèrent de son messager, puis le tuèrent, si bien que Sélim résolut la guerre et marcha vers l'Égypte. {cite:dawlat-uthmaniyya-salabi p.186-187}

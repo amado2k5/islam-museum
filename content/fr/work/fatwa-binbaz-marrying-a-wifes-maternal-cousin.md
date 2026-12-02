@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-À la question du mariage avec le cousin maternel d'une de ses épouses, [[person/ibn-baz-abd-al-aziz|Ibn Baz]] répondit qu'il n'y avait pas lieu d'épouser simultanément une femme et son cousin maternel ou paternel, mais que l'union de deux sœurs, ou d'une femme avec sa tante paternelle ou maternelle, même éloignée, était interdite. {cite:binbaz fatwa 4115}
+À la question du mariage avec le cousin maternel d'une de ses épouses, [[person/abd-al-aziz-ibn-baz|Ibn Baz]] répondit qu'il n'y avait pas lieu d'épouser simultanément une femme et son cousin maternel ou paternel, mais que l'union de deux sœurs, ou d'une femme avec sa tante paternelle ou maternelle, même éloignée, était interdite. {cite:binbaz fatwa 4115}
 
 ## La question
 

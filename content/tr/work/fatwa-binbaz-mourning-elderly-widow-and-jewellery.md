@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Yaşlı kadınlar için ihdadın dahil edilmesi ve çıkarılması zor olan takıların çıkarılmasıyla ilgili bir soruya [[person/ibn-baz-abd-al-aziz|İbn Baz]] ihaddad'ın herkes için geçerli olduğunu ve takıların çıkarıldığını yanıtladı. {cite:binbaz fatwa 4001}
+Yaşlı kadınlar için ihdadın dahil edilmesi ve çıkarılması zor olan takıların çıkarılmasıyla ilgili bir soruya [[person/abd-al-aziz-ibn-baz|İbn Baz]] ihaddad'ın herkes için geçerli olduğunu ve takıların çıkarıldığını yanıtladı. {cite:binbaz fatwa 4001}
 
 ## Soru
 

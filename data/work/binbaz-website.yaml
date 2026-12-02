@@ -31,7 +31,7 @@ publisher: group/zad-group
 archive_url: "https://web.archive.org/web/19991127104654/http://www.binbaz.org.sa:80/"
 content_type: fatwa
 relations:
-  - { type: about, target: person/ibn-baz-abd-al-aziz, note: "his fatwas, lessons and writings", sources: [source/wikipedia-binbaz-website-ar, source/wayback-binbaz-1999] }
+  - { type: about, target: person/abd-al-aziz-ibn-baz, note: "his fatwas, lessons and writings", sources: [source/wikipedia-binbaz-website-ar, source/wayback-binbaz-1999] }
 footprint:
   wikipedia: { languages: [ar], checked: "2026-11-07", sources: [source/wikidata-binbaz-website] }
   wikidata: "Q130211403"

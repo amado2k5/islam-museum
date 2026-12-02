@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre colocar al difunto en un ataúd por necesidad y enterrarlo con él, a la que [[person/ibn-baz-abd-al-aziz|el jeque Ibn Baz]] respondió que el cuerpo se saca del ataúd y se coloca en el nicho de la tumba si sacarlo no causa daño, pero si pudiera perjudicar a la gente y su olor les causara malestar, se entierra en el ataúd y eso basta. {cite:binbaz fatwa 4015}
+Una pregunta sobre colocar al difunto en un ataúd por necesidad y enterrarlo con él, a la que [[person/abd-al-aziz-ibn-baz|el jeque Ibn Baz]] respondió que el cuerpo se saca del ataúd y se coloca en el nicho de la tumba si sacarlo no causa daño, pero si pudiera perjudicar a la gente y su olor les causara malestar, se entierra en el ataúd y eso basta. {cite:binbaz fatwa 4015}
 
 ## La pregunta
 

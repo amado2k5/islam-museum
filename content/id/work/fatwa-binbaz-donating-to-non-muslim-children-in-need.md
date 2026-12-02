@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-Keberatan dari seorang pembaca terhadap fatwa sebelumnya [[person/ibn-baz-abd-al-aziz|di mana Ibn Baz mengizinkan]] donasi kepada anak-anak dunia tanpa memandang kebangsaan atau agama mereka. Ibn Baz menjawab bahwa makna yang dimaksud adalah yang lemah di antara anak-anak mereka yang telah diberi perlindungan, mereka yang telah membuat perjanjian, dan mereka yang telah membuat perjanjian damai, bukan anak-anak prajurit, dan bahwa berbuat baik kepada mereka diperbolehkan jika dipercayakan dengan kepercayaan, meskipun Muslim yang lemah lebih diprioritaskan. {cite:binbaz fatwa 4100}
+Keberatan dari seorang pembaca terhadap fatwa sebelumnya [[person/abd-al-aziz-ibn-baz|di mana Ibn Baz mengizinkan]] donasi kepada anak-anak dunia tanpa memandang kebangsaan atau agama mereka. Ibn Baz menjawab bahwa makna yang dimaksud adalah yang lemah di antara anak-anak mereka yang telah diberi perlindungan, mereka yang telah membuat perjanjian, dan mereka yang telah membuat perjanjian damai, bukan anak-anak prajurit, dan bahwa berbuat baik kepada mereka diperbolehkan jika dipercayakan dengan kepercayaan, meskipun Muslim yang lemah lebih diprioritaskan. {cite:binbaz fatwa 4100}
 
 ## Pertanyaannya
 

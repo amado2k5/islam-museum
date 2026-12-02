@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Résumé
 
-Le site web Ibn Baz rassemble l'héritage intellectuel et la da'wa du cheikh [[person/ibn-baz-abd-al-aziz|Abd al-Aziz ibn Baz]], constituant une référence unique pour ses fatwas et ses réponses aux questions des gens et aux causes musulmanes. {cite:wikipedia-binbaz-website-ar}
+Le site web Ibn Baz rassemble l'héritage intellectuel et la da'wa du cheikh [[person/abd-al-aziz-ibn-baz|Abd al-Aziz ibn Baz]], constituant une référence unique pour ses fatwas et ses réponses aux questions des gens et aux causes musulmanes. {cite:wikipedia-binbaz-website-ar}
 
 ## Petite enfance
 

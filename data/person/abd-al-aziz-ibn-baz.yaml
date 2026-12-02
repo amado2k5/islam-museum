@@ -1,10 +1,14 @@
 id: person/abd-al-aziz-ibn-baz
+aliases: [person/ibn-baz-abd-al-aziz]   # merged on 1 December 2026 (founder's instruction) from the duplicate record of the same scholar; the old id still resolves
 class: person
 tags: [ulama-browser]
 label: { ar: "عبد العزيز بن باز", en: "Abd al-Aziz ibn Baz", fr: "Abd al-Aziz ibn Baz", ur: "عبد العزيز بن باز", es: "Abd al-Aziz ibn Baz" }
 names:
   - { value: "عبد العزيز بن باز", kind: full }
   - { value: "Abd al-Aziz ibn Baz", kind: full }
+  - { value: "عبد العزيز بن عبد الله بن عبد الرحمن بن محمد بن عبد الله آل باز", kind: full, lang: ar }
+  - { value: "ابن باز عبد العزيز بن عبد الله", kind: alternate, lang: ar }
+  - { value: "Ibn Baz, Abd al-Aziz ibn Abd Allah", kind: alternate, lang: en }
 gender: male
 summary:
   ar: "عبد العزيز بن عبد الله بن باز ⁦(1912–1999)⁩ مفتي السعودية ⁦(1993–1999)⁩ ورئيس هيئة كبار العلماء، فقد بصره شاباً وحفظ العلم بلا عينين، وشكّلت فتاواه السياسة الدينية السعودية. من آثاره «مجموع فتاوى ومقالات متنوعة» و«العقيدة الصحيحة» وبرنامج «نور على الدرب»."
@@ -16,6 +20,13 @@ summary:
   id: "Abdul Aziz bin Abdullah bin Baz (1912–1999), Mufti Agung Arab Saudi (1993–1999) dan Ketua Dewan Ulama Senior, kehilangan penglihatannya di usia muda tetapi menghafal ilmu agama meskipun buta. Fatwa-fatwanya membentuk kebijakan keagamaan Saudi. Di antara karyanya adalah \"Kumpulan Fatwa dan Berbagai Artikel,\" \"Akidah yang Benar,\" dan program \"Cahaya di Jalan\"."
 roles: [scholar, mufti, qadi]
 wings: [people]
+themes: [scripture-and-its-sciences]
+periods: [period/contemporary-era]
+regions: [arabia]
+story_roles:
+  - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+honours:
+  - { award: award/king-faisal-prize, category: service-to-islam, result: won, year: 1982, sources: [source/wikipedia-king-faisal-prize-en] }
 born:
   edtf: "1912-11-22"
   hijri: "1330-12-12"
@@ -24,7 +35,7 @@ born:
   status: historical
   derived: true
   note: "Day from the TDV İslâm Ansiklopedisi article 'ABDÜLAZÎZ b. BÂZ' by Ertuğrul Boynukalın (https://islamansiklopedisi.org.tr/abdulaziz-b-baz, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
-  sources: [source/tdv-abdulaziz-b-baz, source/wikipedia-abd-al-aziz-ibn-baz]
+  sources: [source/tdv-abdulaziz-b-baz, source/wikipedia-abd-al-aziz-ibn-baz, source/mawsuat-a3lam-ulama-adaba]
 died:
   edtf: "1999-05-13"
   hijri: "1420-01-27"
@@ -33,18 +44,21 @@ died:
   status: historical
   derived: true
   note: "Day from the TDV İslâm Ansiklopedisi article 'ABDÜLAZÎZ b. BÂZ' by Ertuğrul Boynukalın (https://islamansiklopedisi.org.tr/abdulaziz-b-baz, read 1 December 2026); the year agrees with the earlier source. The Hijri date is a tabular conversion (derived)."
-  sources: [source/tdv-abdulaziz-b-baz, source/wikipedia-abd-al-aziz-ibn-baz]
+  sources: [source/tdv-abdulaziz-b-baz, source/wikipedia-abd-al-aziz-ibn-baz, source/mawsuat-a3lam-ulama-adaba]
 relations:
   - { type: born_in, target: place/riyadh, sources: [source/tdv-abdulaziz-b-baz] }
+  - { type: lived_in, target: place/riyadh, confidence: low, note: "Associated with Riyadh per the earlier record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
 faith:
   - value: unknown
     basis: unknown
     note: "Documented as a Sunni scholar by role and oeuvre. This attestation is preserved here, but under the two-independent-sources rule for modern figures a single source does not settle a school or order, so the value is recorded as unknown."
     sources: [source/wikipedia-abd-al-aziz-ibn-baz]
-sources: [source/wikipedia-abd-al-aziz-ibn-baz, source/tdv-abdulaziz-b-baz]
+external_ids: { viaf: "189299010", wikidata: Q307193 }
+sources: [source/wikipedia-abd-al-aziz-ibn-baz, source/tdv-abdulaziz-b-baz, source/viaf-cluster-189299010, source/mawsuat-a3lam-ulama-adaba, source/wikipedia-king-faisal-prize-en, source/wikidata-ibn-baz-abd-al-aziz]
 provenance:
   layer: own-research
   source: "Gemini-compiled research list (founder session 17 Nov 2026) + wikipedia"
   generated_by: "Devin (SWE-2 Medium)"
   run: ulama-wave2-2026-11-17
+  note: "Merged on 1 December 2026 on the founder's instruction (\"merge the two ibn baz\") with the duplicate record person/ibn-baz-abd-al-aziz (prose-fill-persons-batch58, from the Encyclopaedia of Arab scholars and writers, Alecso/Dar al-Jil 2004, vol. 3 p. 86); its sources, Wikidata and VIAF ids, honour, theme, period, region and names were carried here and its id kept as an alias. Its traditions value (sunni) is not carried, because this record's faith note holds that one source does not settle it."
 status: { review: draft, generated_by: "Devin (SWE-2 Medium)" }

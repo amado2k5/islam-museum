@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A reader's objection to an earlier fatwa in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] had permitted donations to the children of the world whatever their nationality or religion, in which Ibn Baz answered that what was meant is the weak among the children of people under safe conduct, treaty or truce, not the children of combatants, and that kindness to them is unobjectionable when a trustworthy party handles the aid, though the weak among Muslims have the greater claim. {cite:binbaz fatwa 4100}
+A reader's objection to an earlier fatwa in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] had permitted donations to the children of the world whatever their nationality or religion, in which Ibn Baz answered that what was meant is the weak among the children of people under safe conduct, treaty or truce, not the children of combatants, and that kindness to them is unobjectionable when a trustworthy party handles the aid, though the weak among Muslims have the greater claim. {cite:binbaz fatwa 4100}
 
 ## The question
 

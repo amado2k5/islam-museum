@@ -21,7 +21,7 @@ regions: [anatolia-balkans]
 relations:
   - { type: ruled_over, target: polity/ottoman-empire, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }
   - { type: successor_of, target: person/selim-i-uthmani, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }
-  - { type: child_of, target: person/selim-i-ottoman, sources: [source/dawlat-uthmaniyya-salabi] }
+  - { type: child_of, target: person/selim-i-uthmani, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/conquest-of-belgrade-1521, role: "السلطان القائد", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/battle-mohacs-932, role: "السلطان القائد", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: participated_in, target: event/capture-of-baghdad-1534, role: "السلطان القائد", sources: [source/dawlat-uthmaniyya-salabi] }

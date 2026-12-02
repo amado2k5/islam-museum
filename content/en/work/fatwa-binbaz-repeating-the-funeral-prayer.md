@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question on repeating the funeral prayer, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that there is no harm in it when one comes upon a group praying over the deceased. {cite:binbaz fatwa 4007}
+A question on repeating the funeral prayer, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that there is no harm in it when one comes upon a group praying over the deceased. {cite:binbaz fatwa 4007}
 
 ## The question
 

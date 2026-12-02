@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta de un maestro cuyos alumnos se ponían de pie al entrar, lo cual le disgustaba, a la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que ponerse de pie al entrar, como muestra de respeto, está prohibido en la Sunna y, como mínimo, es muy desaconsejable; el maestro no puede ni aprobarlo ni ordenarlo, sino prohibirlo, mientras que levantarse para estrechar la mano, saludar a alguien o acompañarlo a su asiento es aceptable. {cite:binbaz fatwa 4065}
+Una pregunta de un maestro cuyos alumnos se ponían de pie al entrar, lo cual le disgustaba, a la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que ponerse de pie al entrar, como muestra de respeto, está prohibido en la Sunna y, como mínimo, es muy desaconsejable; el maestro no puede ni aprobarlo ni ordenarlo, sino prohibirlo, mientras que levantarse para estrechar la mano, saludar a alguien o acompañarlo a su asiento es aceptable. {cite:binbaz fatwa 4065}
 
 ## La pregunta
 

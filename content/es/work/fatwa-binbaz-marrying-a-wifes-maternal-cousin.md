@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Resumen
 
-Una pregunta sobre casarse con la prima materna de una de las esposas, en la que [[person/ibn-baz-abd-al-aziz|Ibn Baz]] respondió que casarse a la vez con una mujer y su prima materna o paterna no es objetable, y que lo que está prohibido es unir a dos hermanas, o a una mujer con su tía paterna o materna, incluso si es lejana. {cite:binbaz fatwa 4115}
+Una pregunta sobre casarse con la prima materna de una de las esposas, en la que [[person/abd-al-aziz-ibn-baz|Ibn Baz]] respondió que casarse a la vez con una mujer y su prima materna o paterna no es objetable, y que lo que está prohibido es unir a dos hermanas, o a una mujer con su tía paterna o materna, incluso si es lejana. {cite:binbaz fatwa 4115}
 
 ## La pregunta
 

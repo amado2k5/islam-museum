@@ -7,7 +7,7 @@ translators: []
 
 ## Summary
 
-A question about a person in retreat (i'tikaf) visiting the sick and attending a funeral, in which [[person/ibn-baz-abd-al-aziz|Ibn Baz]] answered that there is no harm in it when it takes place in his mosque, but otherwise the Sunna for the person in retreat is not to go out to visit the sick or attend a funeral. {cite:binbaz fatwa 4110}
+A question about a person in retreat (i'tikaf) visiting the sick and attending a funeral, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that there is no harm in it when it takes place in his mosque, but otherwise the Sunna for the person in retreat is not to go out to visit the sick or attend a funeral. {cite:binbaz fatwa 4110}
 
 ## The question
 
