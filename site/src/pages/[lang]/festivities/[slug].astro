@@ -44,7 +44,8 @@ const HAS: Record<string, boolean> = {
   "fest-actions": len("actions") > 0, "fest-symbols": len("symbols") > 0, "fest-museum": len("related") > 0, "fest-sources": true,
 };
 const cite = (id: string | null | undefined) => (id && srcNo.has(id) ? srcNo.get(id) : null);
-const ld = { "@context": "https://schema.org", "@type": "WebPage", name: t.title, description: t.lede, inLanguage: lang, isPartOf: { "@type": "WebSite", name: "islam.museum", url: "https://islam.museum/" }, about: { "@type": "Event", name: t.title, startDate: f.day } };
+const festPlace = (Array.isArray(f.places) && f.places.length ? f.places[0] : null) as any;
+const ld = { "@context": "https://schema.org", "@type": "WebPage", name: t.title, description: t.lede, inLanguage: lang, isPartOf: { "@type": "WebSite", name: "islam.museum", url: "https://islam.museum/" }, about: { "@type": "Event", name: t.title, description: t.lede, startDate: f.day, endDate: f.day, ...(festPlace ? { location: { "@type": "Place", name: tr(festPlace.place, lang), ...(festPlace.url ? { url: festPlace.url } : {}) } } : {}) } };
 ---
 <BaseLayout lang={lang} title={t.title} description={t.lede} path={festPath(lang, f.slug)} jsonld={ld}>
   <Fragment slot="head"><link rel="stylesheet" href="/shell/festivity/base.css" /><link rel="stylesheet" href={`/shell/festivity/${f.theme}.css`} /></Fragment>

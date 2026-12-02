@@ -88,6 +88,39 @@ const iso = (d: any): string | undefined => {
 };
 
 /**
+ * Event dates, reduced from the record's full EDTF to the plain ISO form
+ * schema.org accepts. Approximation and uncertainty marks (~ ? %) are
+ * dropped, an interval contributes its start (or, with end=true, its end),
+ * a season (EDTF months 21-24) reduces to its first (or last) month, and
+ * short years and months are zero-padded. Unspecified digits (X) and
+ * anything else unparseable yield undefined - no date is invented.
+ */
+const isoEvent = (d: any, end = false): string | undefined => {
+  const raw: string | undefined = d?.edtf;
+  if (!raw) return undefined;
+  let s = raw.trim();
+  if (s.includes("/")) s = (end ? s.split("/").pop() : s.split("/")[0])!;
+  s = s.replace(/[~?%]+$/, "");
+  const season = s.match(/^(-?\d{4})-2([1-4])$/);
+  if (season) {
+    const first = ["03", "06", "09", "12"][Number(season[2]) - 1];
+    const last = ["05", "08", "11", "02"][Number(season[2]) - 1];
+    if (end && season[2] === "4") return `${Number(season[1]) + 1}-${last}`;
+    return `${season[1]}-${end ? last : first}`;
+  }
+  const m = s.match(/^(-?)(\d{1,4})(?:-(\d{1,2}))?(?:-(\d{1,2}))?$/);
+  if (!m) return undefined;
+  const month = m[3] ? Number(m[3]) : undefined;
+  const day = m[4] ? Number(m[4]) : undefined;
+  if (month !== undefined && (month < 1 || month > 12)) return undefined;
+  if (day !== undefined && (day < 1 || day > 31)) return undefined;
+  const out = [m[1] + m[2].padStart(4, "0")];
+  if (m[3]) out.push(m[3].padStart(2, "0"));
+  if (m[4]) out.push(m[4].padStart(2, "0"));
+  return out.join("-");
+};
+
+/**
  * PostalAddress built only from what the place's own record attests: the
  * place itself as locality and its first registered region as region.
  * Historical places carry no street address and no modern country field,
@@ -145,14 +178,17 @@ export function jsonLd(n: Node, lang: Lang, path: string) {
     // back to its first waypoint/departure). Search engines flag a missing
     // startDate or location as a critical structured-data error; both are
     // often present in the data, just under class-specific shapes.
-    ld.startDate = iso(d.date?.start) ?? iso(d.start);
-    ld.endDate = iso(d.date?.end) ?? iso(d.end);
+    ld.startDate = isoEvent(d.date?.start) ?? isoEvent(d.start) ?? isoEvent(d.first_held);
+    ld.endDate = isoEvent(d.date?.end, true) ?? isoEvent(d.end, true);
     if (n.class === "journey") {
       const legs = Array.isArray(d.legs) ? d.legs : [];
-      if (!ld.startDate) for (const l of legs) { const s = iso(l?.start); if (s) { ld.startDate = s; break; } }
-      if (!ld.endDate) for (let i = legs.length - 1; i >= 0; i--) { const e = iso(legs[i]?.end); if (e) { ld.endDate = e; break; } }
+      if (!ld.startDate) for (const l of legs) { const s = isoEvent(l?.start); if (s) { ld.startDate = s; break; } }
+      if (!ld.endDate) for (let i = legs.length - 1; i >= 0; i--) { const e = isoEvent(legs[i]?.end, true); if (e) { ld.endDate = e; break; } }
     }
     let place = placesOf(n.id)[0];
+    if (!place && Array.isArray(d.places)) {
+      place = d.places.map((p: any) => byId.get(typeof p === "string" ? p : p?.id)).find((p: any) => p?.class === "place") ?? place;
+    }
     if (!place && n.class === "journey") {
       const wp = (Array.isArray(d.waypoints) ? d.waypoints : []).map((w: any) => byId.get(w?.place)).find(Boolean);
       const lg = (Array.isArray(d.legs) ? d.legs : []).map((l: any) => byId.get(l?.from)).find(Boolean);
