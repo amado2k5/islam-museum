@@ -668,3 +668,24 @@ claims:
     agent: "localmodel (Ollama local models)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-2
+    gap: prose
+    class: object
+    slugs: [abwab-minbar, akbar-asad, akbar-jaymal, al-balqa, amira-qarura, amira-zarqa, anasir-mujawhara, ashiqan, awraq-mushaf-15, awraq-mushaf-950, awraq-quran-mamluk-bif, bahram-dilaram, bahram-hindi, balata-dimashq-1420, balata-dimashq-1550]
+    agent: "Devin subagent (prose-gaps object)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-3
+    gap: prose
+    class: object
+    slugs: [balata-dimashq-2, balata-dimashq-3, balata-ilkhaniyya, balata-iran-1200, balata-istanbul-1727, balata-kashan-1266, balata-kashan-1305, balata-kunya-1200, balata-kutahya-1733, balata-lutus, balata-qabr-kashan, balata-rajul-qarura, balata-rum-1200, balata-samarkand, balata-timuriyya]
+    agent: "Devin subagent (prose-gaps object)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-3
+    gap: prose
+    class: place
+    slugs: [al-ghayl-saada, al-hajar-najran, al-nil, allaf-yemen, bayt-bus-sanaa-yemen, bayt-dhud-yemen, constantine, hadaqan-sanaa-yemen, hawth-yemen, herat, hyderabad-deccan, jakarta, minas-najran, tarim, wasaha-yemen]
+    agent: "Devin subagent (prose-gaps place)"
+    state: done
+    date: "2026-12-02"

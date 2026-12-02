@@ -2,16 +2,20 @@
 id: place/herat
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/place/herat.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status:
+  review: draft
+provenance: {generated_by: 'Devin subagent (prose-gaps devin-place-3 retranslation, founder-approved route)', model: 'SWE-2', run: 'devin-place-3-retrans-2026-12-02', source: 'content/en/place/herat.md'}
 ---
+
 ## Résumé
-Hérat est une ville de l'ouest du Khurasan que Golius identifie à l'ancienne « Aria » ; Yaqut la visita en 614 H, et les Tatars la frappèrent en 618 H. {cite:farghani-elements-astronomy p. 423}
+Hérat est l'une des grandes villes du Khorasan dans le récit d'al-Farghânî ; Golius la consigne dans ses notes comme l'une des villes principales du Khorasan et l'un de ses lieux les plus célèbres.
 
-Golius note que Hérat est l'ancienne « Aria » mentionnée par Strabon en Bactriane, et rattache le nom au fleuve qui l'arrose. {cite:farghani-elements-astronomy p. 423}
+## Localisation et contexte
+Hérat compte parmi les villes principales du Khorasan ; elle se trouve à l'ouest de Balkh, au sud de celui-ci et à plus haute altitude {cite:farghani-elements-astronomy p.422}. Abû l-Fidâ dit qu'elle est à onze jours de voyage de Sijistân, Nishâpûr et Khwârazm — trois des lieux les plus célèbres {cite:farghani-elements-astronomy p.422}. Golius corrige le nom arabe en « Hera », et non « al-Hirra », et note que les Persans l'appellent aussi Hera {cite:farghani-elements-astronomy p.422}.
 
-Yaqut rapporte qu'il y passa en 614 H, la décrivant comme la plus belle et la plus peuplée des villes du Khurasan, et cita deux vers persans comparant la ville à une perle. {cite:farghani-elements-astronomy p. 423}
+## Dans les textes
+De nombreuses dépendances, districts et rattachements sont attribués à la ville d'Hérat, comme les villes de Keroch, Mali, Oya et Chargerd, et la rivière Buxach coule près de sa métropole {cite:farghani-elements-astronomy p.422}. La rivière Buxach baigne une ville à dix-sept parasangs au nord de la métropole d'Hérat ; à deux parasangs, deux montagnes fournissent des meules, et sur leur sommet se dresse un célèbre sanctuaire mazdéen {cite:farghani-elements-astronomy p.422}. Golius dit que les habitants d'Hérat excellent dans les armes, les arts, les métiers et les lettres, et professent la secte sunnite, dont les Persans en général se tiennent à l'écart, et que toute la province a un air salubre et doux {cite:farghani-elements-astronomy p.422}. Il identifie cette Hérat avec l'antique Aria, le pays des Ariani {cite:farghani-elements-astronomy p.423}. Le répertoire de l'Institut archéologique allemand répertorie Hérat sous le numéro 2379586 {cite:idai-gazetteer 2379586}.
 
-Les Tatars la frappèrent quatre ans plus tard ; Golius transmet le chiffre tel qu'il figure dans le texte, et il demande à être vérifié. {cite:farghani-elements-astronomy p. 423}
-
-Abu al-Fida' mentionne qu'elle se trouve à environ onze étapes du Sijistan, de Nishapur et du Khwarazm, et que sa position est à 94 degrés 20 minutes de longitude et 34 degrés 30 minutes de latitude ; ces chiffres sont transmis tels quels et doivent être vérifiés sur l'image de la page. {cite:farghani-elements-astronomy p. 422}
+## Notes pour les chercheurs
+- Source lue : les Éléments d'astronomie d'al-Farghânî, édition Golius avec ses notes latines (Leyde 1669), pp. 422–423 ; les détails du répertoire sont en latin.

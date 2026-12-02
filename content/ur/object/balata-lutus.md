@@ -2,7 +2,19 @@
 id: object/balata-lutus
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: { generated_by: 'Devin subagent (prose-gaps devin-object-3 retranslation, founder-approved route)', model: 'SWE-2', run: 'devin-object-3-urtrid-2026-12-02', source: 'content/ar/object/balata-lutus.md' }
 ---
-## خلاصہ
-کنول کے پھول کے نقش والی دیوار کی ٹائل؛ تقریباً 1300–1350ء، غالباً سلطانیہ کے ایلخانی دور کی۔ کلیولینڈ میوزیم آف آرٹ میں۔ {cite:cleveland-open-access}
+## جائزہ
+کلیولینڈ میوزیم آف آرٹ میں میوزیم کے عنوان کے مطابق "لوٹس پھول والی دیوار ٹائل" کے عنوان سے ایک دیوار ٹائل، تقریباً 1300–1350 کی، زیادہ تر امکان کے مطابق [[place/iran|ایران]] کی، سلطان آباد میں، ال خانی دور ⁦(1256–1353)⁩ کا، انوینٹری نمبر 1915.645 {cite:cleveland-open-access}. فرٹ ویر سے بنی ہوئی، ڈھلی ہوئی شکل کے ساتھ اور چمک کی تہہ کے نیچے رنگی ہوئی {cite:cleveland-open-access}.
+
+## تعمیر اور مواد
+میوزیم کا "کیا آپ جانتے ہیں" نوٹ بتاتا ہے کہ تزئین کے کچھ ابھار سانچے میں بنائے گئے جیسے کہ انہیں سفید مٹی میں بھی بنایا گیا تھا {cite:cleveland-open-access}. میوزیم بیان کرتا ہے کہ بڑی دیواروں کو چینی مٹی سے ڈھانپنے کے عام ترین طریقوں میں سے ایک ستارے کی ٹائلوں کو صلیبی شکل کی ٹائلوں کے ساتھ جوڑنا ہے {cite:cleveland-open-access}.
+
+## پیمائش اور اصل
+پورے کام کی پیمائش 20 × 20 سینٹی میٹر ⁦(7 7⁄8 × 7 7⁄8 انچ)⁩ ہے {cite:cleveland-open-access}. اس کا اصلی ریکارڈ یہ بتاتا ہے: نیو یارک کے تاجر دیگرن جی کیلیکیان ⁦(1867–1951)⁩ نے اسے کلیولینڈ میوزیم آف آرٹ کو بیچا، اور یہ جان ہنٹنگٹن فن اور ٹیکنالوجی فنڈ کی طرف سے تحفہ ہے جس کی آمد 30 اپریل 1915 کو درج ہوئی {cite:cleveland-open-access}. ریکارڈ CC0 لائسنس کے تحت اوپن امیجز کی اجازت دیتا ہے {cite:cleveland-open-access}.
+
+## تفتیش کاروں کے لیے نوٹس
+- قابل مطالعہ ماخذ: شے 1915.645 کا اوپن میوزیم ریکارڈ API کے ذریعے۔
+- میوزیم کا ریکارڈ نہ کسی صانع کا ذکر کرتا ہے اور نہ اس دیوار کا مقام جہاں ٹائل کو اصل میں سجایا گیا تھا۔

@@ -2,16 +2,20 @@
 id: place/herat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/herat.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status:
+  review: draft
+provenance: {generated_by: 'Devin subagent (prose-gaps devin-place-3 retranslation, founder-approved route)', model: 'SWE-2', run: 'devin-place-3-retrans-2026-12-02', source: 'content/ar/place/herat.md'}
 ---
+
 ## Özet
-Herat, Julius tarafından 'eski Arya' olarak kabul edilen Horasan'ın batısında bir şehirdir. Yaqut 614 Hicri'nde burayı ziyaret etmiş ve Tatarlar 618 Hicri'de fethetmiştir. {cite:farghani-elements-astronomy p. 423}
+Herât, el-Fergânî'ye göre Horasan'ın büyük şehirlerinden biridir; Golius onu «el-Ulûf fi'l-Felek» şerhinde Horasan'ın başkent şehirleri ve en ünlü yerleri arasında anar.
 
-Julius, Herat'ın Strabon'un Baktria'da bahsettiği eski 'Aria' olduğunu ve adının onu sulayan nehirle ilişkilendirildiğini belirtir. {cite:farghani-elements-astronomy p. 423}
+## Konum ve bağlam
+Herât, Horasan'ın en önemli şehirlerinden sayılır; Belh'in batısında, güneyinde ve daha yüksek bir yerde yer alır {cite:farghani-elements-astronomy p.422}. Ebû'l-Fidâ, onun Sejistân, Nîsâbûr ve Hârezm'den — en ünlü üç mevki — on bir günlük mesafede olduğunu söyler {cite:farghani-elements-astronomy p.422}. Golius Arapça ismi «el-Hirre» değil «Herâ» olarak düzeltir ve Farslıların da ona Herâ dediğini belirtir {cite:farghani-elements-astronomy p.422}.
 
-Yaqut, 614 Hicri yılında buradan geçtiğini, burayı Horasan'ın en iyi ve en kentleşmiş şehri olarak tanımladığını, şehri Durra'ya benzetmek için iki Fars dizesinde bulunduğunu aktarmıştır. {cite:farghani-elements-astronomy p. 423}
+## Metinlerde
+Herât şehrine birçok âmal, kür, masîre ve mülhakât isnad edilir; payitaht Herât'ın yanında bir nehir akar ve ona tâbi ülkeler anılır {cite:farghani-elements-astronomy p.422}. Buxach ırmağı, payitaht Herât'ın on yedi fersah kuzeyindeki bir kasabayı yıkayıp geçer; iki fersah ötede iki dağda değirmen taşları elde edilir ve zirvelerinde meşhur bir Mecûsi mabedi vardır {cite:farghani-elements-astronomy p.422}. Golius, Herât halkının silâh, zanaat, meslek ve edebiyatta maharetli olduğunu, Farslıların genellikle uzak durduğu Sünnî mezhebine inandıklarını ve ülkenin havasının sağlıklı ve ılıman olduğunu söyler {cite:farghani-elements-astronomy p.422}. Golius, bu Herât'ın Âriyalıların yurdu olan kadim Âriye olabileceğini tahmin eder {cite:farghani-elements-astronomy p.423}. Alman Arkeoloji Enstitüsü dizini Herât'ı 2379586 numarasıyla kaydeder {cite:idai-gazetteer 2379586}.
 
-Tatarlar dört yıl sonra bu sayıyı bastı ve Jülüus metinde belirtildiği gibi numarayı aktardı, bu metin gözden geçirilmeli. {cite:farghani-elements-astronomy p. 423}
-
-Abu al-Fida, Sijistan, Nişapur ve Harezm'den yaklaşık on bir basamak uzaklıkta olduğunu ve konumunun 94 derece 20 dakika boylam ve 34 derece 30 dakika enlem olduğunu belirtir. Bu numaralar olduğu gibi iletilir ve sayfa görüntüsünden doğrulanması gerekir. {cite:farghani-elements-astronomy p. 422}
+## Araştırmacılar için notlar
+- Okunan kaynak: Fergânî'nin «el-Ulûf fi'l-Felek»i, Golius'ün Latince şerhli baskısı (Leiden 1669), s.422-423; dizin kayıtları Latince.

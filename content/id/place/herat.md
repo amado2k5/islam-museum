@@ -2,16 +2,20 @@
 id: place/herat
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/herat.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status:
+  review: draft
+provenance: {generated_by: 'Devin subagent (prose-gaps devin-place-3 retranslation, founder-approved route)', model: 'SWE-2', run: 'devin-place-3-retrans-2026-12-02', source: 'content/ar/place/herat.md'}
 ---
+
 ## Ringkasan
-Herat adalah sebuah kota di Khorasan barat yang dianggap oleh Julius sebagai 'Arya kuno.' Yaqut mengunjunginya pada tahun 614 H, dan Tatar menaklukkannya pada tahun 618 H. {cite:farghani-elements-astronomy p. 423}
+Hiraht adalah salah satu kota besar Khurāsān menurut al-Farghānī; Golius menyebutnya dalam syarahnya atas «Unsur-unsur Astronomi» di antara kota-kota utama Khurāsān dan tempat-tempat paling masyhur di sana.
 
-Julius menyebutkan bahwa Herat adalah 'Aria' kuno yang disebutkan oleh Strabo di Bactria, dan nama tersebut terkait dengan sungai yang mengairisinya. {cite:farghani-elements-astronomy p. 423}
+## Lokasi dan konteks
+Hiraht dihitung di antara kota-kota utama Khurāsān, terletak di sebelah barat Balkh, di selatannya, dan lebih tinggi {cite:farghani-elements-astronomy p.422}. Abū al-Fidā mengatakan bahwa ia berjarak sebelas hari dari Sijistān, Naysābūr, dan Khwārizm — tiga tempat yang paling masyhur {cite:farghani-elements-astronomy p.422}. Golius mengoreksi nama Arabnya menjadi «Herah», bukan «al-Hirrah», dan menyebut orang Persia juga menyebutnya Herah {cite:farghani-elements-astronomy p.422}.
 
-Yaqut melaporkan bahwa ia melewatinya pada tahun 614 H, menggambarkannya sebagai kota terbaik dan paling urban di Khorasan, dengan mengutip dua ayat Persia untuk menyamakan kota ini dengan Durra. {cite:farghani-elements-astronomy p. 423}
+## Dalam teks
+Kepada kota Hiraht disandangkan banyak 'amal, kür, masīrah, dan tambahan; sebuah sungai mengalir di dekat ibu kota Hiraht, dan negeri-negeri disebutkan mengikutinya {cite:farghani-elements-astronomy p.422}. Sebuah sungai membasahi sebuah kota berjarak tujuh belas farsakh di utara ibu kota Hiraht; pada dua gunung yang berjarak dua farsakh diperoleh batu-batu penggiling, dan di puncaknya ada kuil Majusi yang masyhur {cite:farghani-elements-astronomy p.422}. Golius mengatakan penduduk Hiraht mahir dalam senjata, keterampilan, profesi, dan kesusastraan, memeluk mazhab Sunni yang orang Persia pada umumnya menjauhinya, dan negeri itu berudara sehat dan mudah {cite:farghani-elements-astronomy p.422}. Golius mengira Hiraht ini adalah «Āriyah» kuno, negeri kaum Ariyānī {cite:farghani-elements-astronomy p.423}. Indeks Institut Arkeologi Jerman mencantumkan Hiraht dengan nomor 2379586 {cite:idai-gazetteer 2379586}.
 
-Tatar menyerangnya empat tahun kemudian, dan Julius mengirimkan angka tersebut seperti yang tercantum dalam teks, yang perlu ditinjau kembali. {cite:farghani-elements-astronomy p. 423}
-
-Abu al-Fida menyebutkan bahwa lokasinya sekitar sebelas tahap dari Sijistan, Nishapur, dan Khwarezm, dan lokasinya berada di 94 derajat bujur 20 menit dan 34 derajat 30 menit lintang. Nomor-nomor ini dikirim sesuai adanya dan perlu diverifikasi dari gambar halaman. {cite:farghani-elements-astronomy p. 422}
+## Catatan untuk peneliti
+- Sumber yang dibaca: «Unsur-unsur Astronomi» karya al-Farghānī, cetakan Golius dengan syarah Latinnya (Leiden 1669), hlm. 422–423; rincian indeks berbahasa Latin.

@@ -2,16 +2,18 @@
 id: place/herat
 lang: en
 source_lang: ar
-translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-en-2026-11-19, source: content/ar/place/herat.md}
+translators: []
+provenance: { generated_by: "Devin subagent (prose-gaps place-3)", model: "Devin", run: devin-place-3, source: "Al-Farghani, Elements of Astronomy, Golius's edition with his Latin notes (Leiden 1669), pp. 422–423; DAI gazetteer" }
 ---
+
 ## Summary
-Herat is a city in western Khurasan which Golius identifies as ancient "Aria"; Yaqut visited it in 614 AH, and the Tatars struck it in 618 AH. {cite:farghani-elements-astronomy p. 423}
+Herat is one of the great cities of Khurasan in al-Farghani's account, which Golius records in his notes as among the chief cities of Khurasan and one of its most famous places.
 
-Golius notes that Herat is the ancient "Aria" mentioned by Strabo in Bactria, and connects the name with the river that waters it. {cite:farghani-elements-astronomy p. 423}
+## Location and context
+Herat is counted among the chief cities of Khurasan, lying farther west than Balkh, farther south, and higher {cite:farghani-elements-astronomy p.422}. Abu'l-Fida says it is eleven days' journey from Segistan, Nishapur and Khwarazm — three of the most famous places {cite:farghani-elements-astronomy p.422}. Golius corrects the Arabic name to "Hera," not "Hira," and notes the Persians also call it Hera {cite:farghani-elements-astronomy p.422}.
 
-Yaqut reports that he passed through it in 614 AH, describing it as the finest and most populous city of Khurasan, and quoted two Persian verses likening the city to a pearl. {cite:farghani-elements-astronomy p. 423}
+## In the texts
+Many dependencies and prefectures are assigned to the city of Herat, such as the towns of Keroch, Mali, Oya and Chargerd, and the river Buxach flows by its metropolis {cite:farghani-elements-astronomy p.422}. The river Buxach washes a town seventeen parasangs north of the metropolis Herat; two parasangs away a mountain yields millstones and other stones, with a famous Magian sanctuary on its ridge {cite:farghani-elements-astronomy p.422}. Golius says the inhabitants of Herat excel in arms, arts, crafts and letters and profess the Sunni sect, from which the Persians in general hold aloof, and that the whole province has a salubrious and easy air {cite:farghani-elements-astronomy p.422}. He identifies the city with ancient Aria, the land of the Ariani {cite:farghani-elements-astronomy p.423}. The DAI gazetteer lists Herat under gazetteer ID 2379586 {cite:idai-gazetteer 2379586}.
 
-The Tatars struck it four years later; Golius transmits the figure as it appears in the text, and it requires verification. {cite:farghani-elements-astronomy p. 423}
-
-Abu al-Fida' mentions that it lies about eleven stages from Sijistan, Nishapur, and Khwarazm, and that its position is at longitude 94 degrees 20 minutes and latitude 34 degrees 30 minutes; these figures are transmitted as given and need to be verified against the page image. {cite:farghani-elements-astronomy p. 422}
+## Curatorial notes
+- Source read: Al-Farghani's Elements of Astronomy, Golius edition with Latin notes (Leiden 1669), pp. 422–423; gazetteer details are in Latin.

@@ -2,10 +2,19 @@
 id: place/bayt-bus-sanaa-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-place-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/place/bayt-bus-sanaa-yemen.md}
 ---
-## خلاصہ
-محقق حاشیے میں کہتا ہے: یمن میں صنعاء کے قریب ایک گاؤں ⁦(معجم البلدان)⁩ {cite:sira-hadi-ila-al-haqq p.227}۔ [[group/banu-yafur|آل یعفر]] اور [[group/banu-tarif|آل طریف]] کا لشکر [[person/ibrahim-ibn-khalaf-ibn-tarif|ابراہیم بن خلف]] کے ساتھ وہاں تھا {cite:sira-hadi-ila-al-haqq p.227}؛ [[place/alab-sanaa-yemen|علب]] کے بعد وہ اس کی طرف بھاگے ({cite:sira-hadi-ila-al-haqq p.228}) اور ذی الحجہ میں لوگ اس سے میدان کی طرف نکلے ([[event/the-sorties-of-17-dhu-al-hijja-and-the-night-fight-at-sanaa-288]]) {cite:sira-hadi-ila-al-haqq p.231}۔
 
-## تفصیل
-عجائب گھر اسے [[place/bayt-dhukhar]] یا [[place/bayt-dhud-yemen]] سے نہیں جوڑتا؛ اتھافت کے قریب بیت ذؤد کا ذکر پہلے کے اندراجات میں آ چکا ہے۔
+## خلاصہ
+بیت بس صنعا کے قریب ایک گاؤں ہے، اور الہادی الحق کی سوانح حیات میں اس کا ذکر یعفر اور الترایف کی فوجوں کے اجتماعات اور شعبان 288 ہجری اور اس کے بعد کے منتشر جھڑپوں کے لیے کیا گیا ہے۔
+
+## مقام اور سیاق و سباق
+محقق نے سوانح حیات کے حاشیے میں اسے 'صنعا، یمن کے قریب ایک گاؤں' کے طور پر بیان کیا، جو ڈکشنری آف کنٹریز کی بنیاد پر ہے۔ {cite:sira-hadi-ila-al-haqq p.227}. آج یہ بیت بوس کے مقام کے سامنے ہے، صنعاء کے جنوب میں۔
+
+## سوانح حیات میں
+سال 288 ہجری کے واقعات میں، لوگوں نے بس کے گھر پر ایک قاصد بھیجا، اور ان کی فوج ابراہیم ابن خلف کے ساتھ وہاں موجود تھی {cite:sira-hadi-ila-al-haqq p.227}. جب الہادی اور ابو المطحیہ کے درمیان لڑائی شدت اختیار کر گئی تو بیت بوس کے لوگ نقم کے لوگوں کے ساتھ لڑائی میں شامل ہو گئے {cite:sira-hadi-ila-al-haqq p.229}. جمعہ کی لڑائی، سترہویں ذوالحجہ کو، لوگ بس کے گھر سے نکل گئے اور ان کے درمیان رات چھا گئی۔ {cite:sira-hadi-ila-al-haqq p.236}. اور ایک اور دن، سپاہی بیت بوس کے لوگوں کے پاس آئے، اور وہ سبال کے راستے پر لڑے۔ {cite:sira-hadi-ila-al-haqq p.239}. الہادی نے اپنے بھائی ابو محمد اور بیٹے ابو القاسم کو حکم دیا کہ وہ کیمپ میں جا کر خاندان بوس کے لوگوں سے بحث کریں تاکہ غیمن کے لوگوں سے مواد کاٹ دیا جائے {cite:sira-hadi-ila-al-haqq p.240}. بدھ کے روز، لوگ بیت بس سے نکلے، اپنے سپاہیوں کے ساتھ ابن الرویہ کو تلاش کرنے لگے، لیکن انہوں نے اسے اور اس کے ساتھیوں کو شکست دی۔ {cite:sira-hadi-ila-al-haqq p.241}. بعد میں، کچھ لوگ اس کے پاس آئے اور وہاں قید کر دیے گئے، اور وہ اس کے لیے خوفزدہ ہوا، اس لیے اسے قید کر دیا گیا {cite:sira-hadi-ila-al-haqq pp.252–253}.
+
+## تفتیش کاروں کے لیے نوٹس
+- ماخذ: سیرت الہادی ایلا الحق، مدیر: سہیل زکر، بیروت: دار الفکر۔
+- بائٹ باوس کے انگریزی ویکیپیڈیا جائزے سے کوآرڈینیٹس ریکارڈ کریں ⁦(1377112762 جائزہ)⁩۔
