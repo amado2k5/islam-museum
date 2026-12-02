@@ -2,8 +2,8 @@
 id: group/riyah-arabs
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/riyah-arabs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/group/riyah-arabs.md}
 ---
 ## نظرة عامة
 رياح بن هلال هو فرع من [[group/banu-hilal|بني هلال]] ابن أمير. يصفهم ابن خلدون بأنهم من أكثر الشعوب العربية عددا في المغرب. {cite:tarikh-ibn-khaldun-ibar p.478}

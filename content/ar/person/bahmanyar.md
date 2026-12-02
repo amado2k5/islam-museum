@@ -1,9 +1,9 @@
 ---
 id: person/bahmanyar
 lang: ar
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/bahmanyar.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/bahmanyar.md}
 ---
 ## نظرة عامة
 بهمنيار بن المرزبون الأذربيجاني، أبو الحسن، كان فيلسوفا وأحد تلاميذ [[person/ibn-sina|ابن سنة]]. يشير الزركلي إلى أنه توفي في سنة 458 هجري ⁦(1066 م)⁩ ولم يذكر سنة ميلاده {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}.

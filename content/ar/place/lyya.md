@@ -2,8 +2,8 @@
 id: place/lyya
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/lyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/place/lyya.md}
 ---
 ## نظرة عامة
 وادي ليا، الذي ينطقه سكانه بحرف l قصير وحرف y خفيف، كما ذكر الحمداني. في روايته، يظهر بين الوديان التي تصب في البحر من أرض حكم. {cite:hamdani-akwa-hawali}

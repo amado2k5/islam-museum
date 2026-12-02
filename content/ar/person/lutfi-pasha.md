@@ -2,8 +2,8 @@
 id: person/lutfi-pasha
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/lutfi-pasha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/lutfi-pasha.md}
 ---
 ## نظرة عامة
 كان لطفي باشا بن عبد المعين الألباني رجلا متعلما بين وزراء الدولة العثمانية؛ توفي حوالي عام 970 ه ⁦(1562 ميلادي)⁩. {cite:al-aalam v.5 p.243}

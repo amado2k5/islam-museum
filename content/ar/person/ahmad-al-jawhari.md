@@ -1,9 +1,9 @@
 ---
 id: person/ahmad-al-jawhari
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/ahmad-al-jawhari.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ahmad-al-jawhari.md}
 ---
 ## نظرة عامة
 أحمد بن الحسن بن عبد الكريم الخالدي الجوهري هو عالم مصري من الأزهر. ولد في عام 1096 هجري، أي عام 1685، وفي عام 1182 هجري، أي عام 1768 {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112} توفي. كان والده يبيع المجوهرات، لذا نسبت إليه {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}.

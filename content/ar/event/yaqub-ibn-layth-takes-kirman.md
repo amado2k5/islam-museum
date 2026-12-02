@@ -2,8 +2,8 @@
 id: event/yaqub-ibn-layth-takes-kirman
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/yaqub-ibn-layth-takes-kirman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/yaqub-ibn-layth-takes-kirman.md}
 ---
 ## نظرة عامة
 في عام 255 ه، وقع مواجهة بين يعقوب بن الليث وتووق بن المغلس قرب كرمان، وبعدها استولى يعقوب على كرمان. {cite:tabari-tarikh-abu-al-fadl j.9 p.382}

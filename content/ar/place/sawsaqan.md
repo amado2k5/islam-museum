@@ -1,9 +1,9 @@
 ---
 id: place/sawsaqan
 lang: ar
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/place/sawsaqan.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/sawsaqan.md}
 ---
 ## موجز
 السسوقان مكان لطيف جدا، بمياه جارية وبساتين فواكه، حسب قول الإدريسي. هذا المكان يبعد اثني عشر ميلا عن مارو. {cite:nuzhat-al-mushtaq-2002 p.477}

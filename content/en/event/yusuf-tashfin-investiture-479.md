@@ -2,8 +2,8 @@
 id: event/yusuf-tashfin-investiture-479
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/yusuf-tashfin-investiture-479.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/yusuf-tashfin-investiture-479.md}
 ---
 ## Overview
 In 479 h, [[person/yusuf-ibn-tashfin|Yusuf ibn Tashfin]], lord of Ceuta and Marrakesh, sent to the caliph [[person/al-muqtadi-billah|al-Muqtadi]] a request to grant him the title of sultan and to confirm his possession of the lands he controlled. {cite:tarikh-khulafa-minhaj-1434 p.652}

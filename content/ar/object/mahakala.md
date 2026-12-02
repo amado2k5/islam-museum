@@ -2,8 +2,8 @@
 id: object/mahakala
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/object/mahakala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/object/mahakala.md}
 ---
 ## نظرة عامة
 تمثال هندي وصفه ابن النديم. له أربعة أذرع وله لون نيلي، مع شعر رأس كثيف، وأسنان مكشوفة وبطن مكشوف. {cite:fihrist-ibn-al-nadim p.488}

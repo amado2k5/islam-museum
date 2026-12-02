@@ -2,8 +2,8 @@
 id: person/abu-ali-al-thaqafi
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/abu-ali-al-thaqafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/abu-ali-al-thaqafi.md}
 ---
 ## موجز
 محمد بن عبد الوهاب بن عبد الرحمن التركفي النصابوري، معلم أبو علي، إمام محترم يجمع بين الفقه واللاهوت والوعظ والتقوى والعقل، وكان معلم أبو عبد الله النصابوري. سعى للمعرفة في شيخوخته، وشهد ظهور التصوف في نيشابور، وتحدث كثيرا عن الصوفيين.

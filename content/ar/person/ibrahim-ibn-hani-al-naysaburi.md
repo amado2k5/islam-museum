@@ -2,8 +2,8 @@
 id: person/ibrahim-ibn-hani-al-naysaburi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibrahim-ibn-hani-al-naysaburi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ibrahim-ibn-hani-al-naysaburi.md}
 ---
 ## موجز
 سافر أبو إسحاق إبراهيم بن هاني النيصبوري بحثا عن المعرفة إلى بغداد ومصر ومكة واستقر في بغداد. كان رجلا موثوقا وصادقا، وكان أحمد بن حنبل مختبئا معه خلال فترة محاكم التفتيش. {cite:muntazam-ibn-al-jawzi p. 50-51}

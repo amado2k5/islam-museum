@@ -1,9 +1,9 @@
 ---
 id: person/ibn-al-sabbagh-faqih
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ibn-al-sabbagh-faqih.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ibn-al-sabbagh-faqih.md}
 ---
 ## موجز
 ابن الصباغ، الفقيه الشافعي، مؤلف *الشميل*؛ عندما اكتملت مدرسة نظامية في بغداد عام 459 وحصل أبو إسحاق الشيرازي على ثقتها، اختبأ — قائلا إن الموقع قد تم اغتصاب — حتى أن ابن الصباغ درس هناك لمدة عشرين يوما حتى استسلم الشيرازي. {cite:muntazam-ibn-al-jawzi j.8 p.246; shadharat-dhahab p. 315}

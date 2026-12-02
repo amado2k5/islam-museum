@@ -2,8 +2,8 @@
 id: person/abu-bakr-al-khabbaz-al-isbahani
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-bakr-al-khabbaz-al-isbahani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-bakr-al-khabbaz-al-isbahani.md}
 ---
 ## نظرة عامة
 أبو بكر الخباز الإسبهاني، الذي ذكره ابن الأثير في أحداث عام 318 ه، كسبب لإطلاق سراح أبناء أحمد بن إسماعيل السماني من قلعة بخارى. {cite:kamil-ibn-al-athir p.155}

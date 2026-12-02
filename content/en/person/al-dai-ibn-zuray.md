@@ -2,8 +2,8 @@
 id: person/al-dai-ibn-zuray
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/al-dai-ibn-zuray.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/al-dai-ibn-zuray.md}
 ---
 ## Overview
 Al-Da'i ibn Abi al-Sa'ud ibn al-Zurayi ibn al-Abbas ibn al-Mukarram al-Hamdani, the first man appointed by the Banu al-Zurayi and the first to reunite power after the Banu al-Sulayhi. {cite:tarikh-ibn-khaldun-ibar}

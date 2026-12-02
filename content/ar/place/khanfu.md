@@ -2,8 +2,8 @@
 id: place/khanfu
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/khanfu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/place/khanfu.md}
 ---
 ## نظرة عامة
 خانفو مدينة تقع في طرف الصين، على بعد ثمانية أيام من خانكو. يقول الإدريسي إنه سيصفها في الجزء العاشر. {cite:nuzhat-al-mushtaq-2002 p.85}

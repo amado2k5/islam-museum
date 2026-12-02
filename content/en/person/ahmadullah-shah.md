@@ -2,8 +2,8 @@
 id: person/ahmadullah-shah
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/ahmadullah-shah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/ahmadullah-shah.md}
 ---
 ## Summary
 
@@ -15,4 +15,4 @@ Before the rebellion, he had traveled extensively — to Hyderabad, Madras, Calc
 
 On June 5, 1858, he was killed at Shahjahanpur by Raja Jagannath Singh of Powayan, who offered his severed head to the British in exchange for the announced reward of 50,000 silver coins {cite:wikipedia-ahmadullah-shah-en}{cite:wikidata-ahmadullah-shah}.
 
-The English article states that "the Maulvi was a Sunni Muslim," and the Urdu article also states that he belonged to Ahl al-Sunna {cite:wikipedia-ahmadullah-shah-en}{cite:wikipedia-ahmadullah-shah-ur} ; Since the Urdu article so faithfully follows the structure and quotations of English, the museum considers both as a single attestation family and does not mention any school for it, retaining this mention in the note of its entry.
+The English article states that "the Maulvi was a Sunni Muslim," and the Urdu article also states that he belonged to Ahl al-Sunna {cite:wikipedia-ahmadullah-shah-en}{cite:wikipedia-ahmadullah-shah-ur}; Since the Urdu article so faithfully follows the structure and quotations of English, the museum considers both as a single attestation family and does not mention any school for it, retaining this mention in the note of its entry.

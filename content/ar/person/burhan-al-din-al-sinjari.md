@@ -1,9 +1,9 @@
 ---
 id: person/burhan-al-din-al-sinjari
 lang: ar
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/burhan-al-din-al-sinjari.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/burhan-al-din-al-sinjari.md}
 ---
 ## موجز
 برهان الدين السنجاري، قاضي القدت؛ شغل منصب قاضي مصر وحده لفترة في دولة الصالح، ثم أضر به الوزير بهاء الدين وألحقه بالمدمر. {cite:shadharat-dhahab p. 690}

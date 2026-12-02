@@ -2,8 +2,8 @@
 id: person/abul-qasim-al-ismaili
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/abul-qasim-al-ismaili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/abul-qasim-al-ismaili.md}
 ---
 ## موجز
 إسماعيل بن محمد بن إسماعيل بن إمام أبو بكر أحمد بن إبراهيم الإسماعيلي، الإمام أبو القاسم، جاء من مجتمع الجرجان، ينتمي إلى عائلة المعرفة والفضيلة والقيادة. كان قائدا عظيما، وعالما عظيما، يعظ بفهم ومعرفة وتقوى، ماهرا في الوعظ والتنظيم والنثر. ولد في عام أربعمائة وسبعة وسبعين، أو يقول البعض السادس، في جورجان. درس القانون من أجداده أبو العلاء وأبو بكر السجي، كما سمع من والده وعمه المفضض، حمزة السحمي، والقاضي أبو عمر البسطمي.

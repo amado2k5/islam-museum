@@ -2,8 +2,8 @@
 id: person/suwayya-al-yamaniyya
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/suwayya-al-yamaniyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/suwayya-al-yamaniyya.md}
 ---
 ## موجز
 كانت سويا امرأة من [[place/yemen|اليمن]] من [[person/ibn-al-jawzi|ابن الجوزي]] تشمل بين النساء المتدينات في اليمن في [[work/sifat-al-safwa|صفة الصفوة]]. {cite:sifat-al-safwa-tartusi-2012 p.415}

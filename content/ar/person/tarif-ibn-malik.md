@@ -2,8 +2,8 @@
 id: person/tarif-ibn-malik
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/tarif-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/tarif-ibn-malik.md}
 ---
 ## نظرة عامة
 قاد طارق بن مالك حملة الاستطلاع نحو الأندلس. يذكر الكتاب أن الحملة كانت تضم خمسمائة جندي، منهم حوالي مئة فارس فارس، وأنه كان مسلما بربري {cite:salabi-umayyad-state-2020 p.67}.

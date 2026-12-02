@@ -2,13 +2,14 @@
 id: person/maan-ibn-yazid-ibn-al-akhnas
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/maan-ibn-yazid-ibn-al-akhnas.md}
 ---
 ## خلاصہ
-معن بن یزید بن الأخنس السلمی، ابو یزید، بنو مالک بن خفاف کے صحابی تھے۔ انہوں نے نبی سے روایت کی، اور ان سے ابو الجویریہ الجرمی، سہیل بن ذراع اور عتبہ بن رافع نے روایت کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+معون بن یزید بن الاخناس السلامی، ابو یزید، جو بنی ملک بن الخفاف کے صحابہ تھے۔ انہوں نے نبی وآلہ وسلم سے روایت کی، اور ابو الجویریہ الجرمی، سہیل بن ذیرہ اور عطبہ بن رفیع نے ان سے روایت کی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
 
-## ان کے حالات
-عمر بن الخطاب کے ہاں ان کا مقام تھا، وہ بدر اور دمشق کی فتح میں شریک ہوئے۔ کوفہ میں رہے، پھر مصر گئے اور شام میں سکونت اختیار کی، اور معاویہ کے ساتھ صفین میں شریک ہوئے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+## خبریں
+اس نے عمر بن الخطاب کے ساتھ پوزیشن سنبھالی، بدر کی گواہی دی، اور دمشق کو فتح کیا۔ وہ کوفہ میں آباد ہوا، پھر مصر میں داخل ہوا، لیونٹ میں آباد ہوا، اور معاویہ کے ساتھ صفین میں لڑا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
 
-## وفات
-موسوعہ نے ان کی وفات 54 ہجری لکھی ہے، جس پر سوالیہ نشان لگایا گیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+## وفات کی تاریخ
+انسائیکلوپیڈیا میں ذکر ہے کہ وہ 54 ہجری میں وفات پا گئے، اور اس کی تصدیق سوالیہ نشان سے کرتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}

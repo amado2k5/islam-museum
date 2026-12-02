@@ -1,9 +1,9 @@
 ---
 id: event/wasit-shii-sunni-war-406
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/wasit-shii-sunni-war-406.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/wasit-shii-sunni-war-406.md}
 ---
 ## نظرة عامة
 وفقا لروايات تعود إلى 406 و407 ه، يشير ابن الجوزي إلى أن الاضطرابات بين الشيعة والسنة في [[place/wasit|أليس كذلك؟]] واستمر، وأن الأحياء التي كان يعيش فيها الشيعة والزيديون قد نهبت وأحرقت. {cite:muntazam-ibn-al-jawzi j.7 p.283}

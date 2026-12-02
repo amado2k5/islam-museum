@@ -2,8 +2,8 @@
 id: person/ibrahim-ibn-abd-allah-al-harawi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibrahim-ibn-abd-allah-al-harawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ibrahim-ibn-abd-allah-al-harawi.md}
 ---
 ## نظرة عامة
 إبراهيم بن عبد الله بن حاتم الحراوي، أبو إسحاق، كان حافظ حديثا استقر في بغداد؛ يعطي الصفادي إدخاله عنوان "حافظ الحراوي" {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}.

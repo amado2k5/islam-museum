@@ -2,8 +2,8 @@
 id: place/lyya
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/lyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/place/lyya.md}
 ---
 ## Overview
 The Lyya valley, which its inhabitants pronounce with a short l and a light y, as mentioned by al-Hamdani. In his account, it appears among the valleys that flow into the sea from the land of Hakam. {cite:hamdani-akwa-hawali}

@@ -2,8 +2,8 @@
 id: person/muhammad-taqi-al-majlisi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-taqi-al-majlisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/muhammad-taqi-al-majlisi.md}
 ---
 ## نظرة عامة
 محمد تقي بن مقصود علي الإصفهاني المجلسي كان فقهيا إمامي، أي شيعي اثنا عشري وليس سنيا، انشغل بإحياء إرث اهل البيت. يذكر الزركلي وفاته عام 1070 ه، 1660 م، دون سنة الميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.

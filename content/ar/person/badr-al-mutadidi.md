@@ -2,8 +2,8 @@
 id: person/badr-al-mutadidi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/badr-al-mutadidi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/badr-al-mutadidi.md}
 ---
 ## نظرة عامة
 قتل الأمير بدر المعتدي، محرر الخليفة المعتدي وقائد جيوشه، في عام 289 ه، حوالي عام 902 ميلادي ⁦(التحول المشتق)⁩، وفقا للصفدي {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.

@@ -2,8 +2,8 @@
 id: person/abul-qasim-al-ismaili
 lang: en
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/abul-qasim-al-ismaili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/person/abul-qasim-al-ismaili.md}
 ---
 ## Summary
 Ismail ibn Muhammad ibn Ismail ibn Imam Abu Bakr Ahmad ibn Ibrahim al-Isma'ili, Imam Abu al-Qasim, came from the Jurjan community, coming from a family of knowledge, virtue, and leadership. He was a great leader, a great scholar, preaching with understanding, knowledge, and piety, skilled in preaching, organization, and prose. He was born in the year four hundred seventy-seven, or some say the sixth, in Jurjan. He studied law from his grandfathers Abu al-Ala' and Abu Bakr al-Sijzi, as well as heard from his father, his uncle al-Mufaddal, Hamza al-Sahmi, and judge Abu Umar al-Bastami.

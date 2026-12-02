@@ -2,8 +2,8 @@
 id: person/umayya-ibn-ishaq-al-umawi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umayya-ibn-ishaq-al-umawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/umayya-ibn-ishaq-al-umawi.md}
 ---
 ## نظرة عامة
 أمية بن إسحاق الأموي، شقيق الوزير أحمد بن إسحاق. كان في مدينة شنتارين، إحدى الحصون الحدودية للأندلس {cite:muruj-al-dhahab p.359-360}.

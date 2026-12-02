@@ -2,8 +2,8 @@
 id: person/ibn-al-jian
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-jian.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ibn-al-jian.md}
 ---
 ## نظرة عامة
 ذكر ابن العماد شهاب الدين أحمد بن يحيى بن شاكر بن عبد الغني بن الجيعان بين الذين توفوا في 889 ه. ويقول إنه توفي في شعبان عن عمر يناهز الأربعين من عمر يناهز {cite:shadharat-dhahab vol. 9 p. 522}.

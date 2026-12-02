@@ -2,8 +2,8 @@
 id: person/ali-ibn-mabad-ibn-shaddad
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-mabad-ibn-shaddad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ali-ibn-mabad-ibn-shaddad.md}
 ---
 ## نظرة عامة
 علي بن معبد بن شداد، الإمام والحافظ والفقيه أبو الحسن وأبو محمد العبدي الرقي، المقيم في مصر، أحد كبار الأئمة؛ توفي في عام 218 ه. {cite:siyar-alam-nubala-ideas-house p.2860}

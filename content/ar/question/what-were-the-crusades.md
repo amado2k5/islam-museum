@@ -2,8 +2,8 @@
 id: question/what-were-the-crusades
 lang: ar
 source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/question/what-were-the-crusades.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-02, source: content/es/question/what-were-the-crusades.md}
 ---
 ## نظرة عامة
 كانت الحملات الصليبية حملات عسكرية لاتينية ضد الشام والقدس. استولى الصليبيون على أنطاكية بالقوة في عام 1098 ثم على القدس في يونيو 1099، حيث وقعت مذبحة كبيرة {cite:tarikh-islam-hasan-ibrahim p.238}.

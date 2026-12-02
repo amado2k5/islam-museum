@@ -2,8 +2,8 @@
 id: person/ahmadullah-shah
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ahmadullah-shah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/ahmadullah-shah.md}
 ---
 ## موجز
 
@@ -15,4 +15,4 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 في 5 يونيو 1858، قتل في شاهجهانبور على يد راجا جاجاناث سينغ من بويان، الذي عرض رأسه المقطوع على البريطانيين مقابل المكافأة المعلنة البالغة 50,000 قطعة فضية {cite:wikipedia-ahmadullah-shah-en}{cite:wikidata-ahmadullah-shah}.
 
-يذكر المقال الإنجليزي أن "المولوي كان مسلما سنيا"، كما يذكر المقال الأردي أنه كان من أهل السنة {cite:wikipedia-ahmadullah-shah-en}{cite:wikipedia-ahmadullah-shah-ur} ; ونظرا لأن المقال الأردي يتبع بنية واقتباسات اللغة الإنجليزية بدقة، يعتبرهما كعائلة شهادة واحدة ولا يذكر أي مدرسة لهما، مع الاحتفاظ بهذا الذكر في مذكرة الإدخال.
+يذكر المقال الإنجليزي أن "المولوي كان مسلما سنيا"، كما يذكر المقال الأردي أنه كان من أهل السنة {cite:wikipedia-ahmadullah-shah-en}{cite:wikipedia-ahmadullah-shah-ur}; ونظرا لأن المقال الأردي يتبع بنية واقتباسات اللغة الإنجليزية بدقة، يعتبرهما كعائلة شهادة واحدة ولا يذكر أي مدرسة لهما، مع الاحتفاظ بهذا الذكر في مذكرة الإدخال.

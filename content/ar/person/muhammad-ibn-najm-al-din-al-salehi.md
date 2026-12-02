@@ -1,9 +1,9 @@
 ---
 id: person/muhammad-ibn-najm-al-din-al-salehi
 lang: ar
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/muhammad-ibn-najm-al-din-al-salehi.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/muhammad-ibn-najm-al-din-al-salehi.md}
 ---
 ## نظرة عامة
 محمد بن نجم الدين بن محمد الصالحي الهلالي كان شاعرا وأحد الأمناء، وهو رجل من دمشق. يشير الزركلي إلى أنه ولد في عام 956 هجري ⁦(1549 م)⁩ وتوفي في عام 1012 هجري ⁦(1603 م)⁩. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 123}.

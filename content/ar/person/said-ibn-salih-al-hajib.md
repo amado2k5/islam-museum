@@ -2,8 +2,8 @@
 id: person/said-ibn-salih-al-hajib
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/said-ibn-salih-al-hajib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/said-ibn-salih-al-hajib.md}
 ---
 ## نظرة عامة
 سعيد بن صالح الحاجيب، أرسله المعتز في رمضان 252 ه للقاء المستعين وهو يحمل من واسط؛ قابله قرب القطول، ضربه بالسوط، ثم وضعه على صدره، قطع رأسه وحمله بعيدا.

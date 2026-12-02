@@ -2,8 +2,8 @@
 id: person/al-misri-al-zahid
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-misri-al-zahid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-misri-al-zahid.md}
 ---
 ## نظرة عامة
 أبو الحسن علي بن محمد بن أحمد، المعروف بالمصري الزاهد. كان أصلا من سامراء، انتقل إلى مصر، ثم عاد إلى بغداد. {cite:fihrist-ibn-al-nadim p. 263}
