@@ -15,6 +15,8 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- Object packet 7 — 15 objects: Iranian Gombroon-ware ceramics and a Safavid-style cup at the V&A, Mughal daggers and a mother-of-pearl mace, an Istanbul coffee pot, two Iznik dishes, the Met's Damascus Room period room and two illustrated folios (a Divan of Hafiz and a Dioscorides translation page), and two Cleveland Museum of Art Islamic works (an Ilkhanid balustrade fragment and a chained demon drawing).
+- Building packet 11 companion — 17 new source records (Banglapedia, Iranica, UNESCO WHC, TDV, Madain Project, Tehrantimes,_castillosnet, beticaromana, rhc, qomlib, caoi, yoldaolmak, voyage-tunisie, aziz-ahmad) backing the fifteen building-11 dossiers.
 - **The local-model agent can now build dossiers for thin pages (2 December 2026).** `scripts/research/local_draft.py dossiers` (with `LM_DOSSIER_ONLY=1`) extracts and quote-checks a dossier for a thin person page, from the bottom of the located queue, and copies it where the rented server and the Claude assemblers draft from it; its drafting mode had run out of persons with no prose at all.
 - Place packet 8 — 20 places: al-Buris of Damascus, al-Dimas of Antioch, the Idle Well and the Lofty Palace, the Encompassing Wall, the Cave and al-Raqim, al-Ijana, al-Kalbaniyya, al-Khattl, al-Madhar, al-Mahfuza, al-Manjashaniyya, al-Dardur, al-Funt, al-Ghadir, Marsa al-Ghayt, al-Hamma, al-Hawraa, al-Jafar, al-Mahjara and al-Manhi.
 - Place packet 7 — 20 places: Caesarea of Cappadocia, Damavand, Karawi of Banu Rabi'a, Khaqan, Malwa, Masabadhan, the Nizamiyya, Sabat, Samh, Shama, Sur of Lebanon, Thath, Wadan, Wadi Muhassir, Warwar, Zahr, al-Ha'ira of Hamdan, al-Kiraj, al-Rumiyya and al-Subaytiyya.
