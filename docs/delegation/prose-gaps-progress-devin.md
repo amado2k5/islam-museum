@@ -433,3 +433,12 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-align-385: 1 entities, languages fr (align track, document translation).
 - - 2026-12-02 packet devin-building-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
 - - 2026-12-02 packet devin-place-2: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+- - 2026-12-02 packet devin-align-386: 6 entities, languages id, tr (align track, document translation).
+
+### Status update (2 December 2026, ~07:00)
+
+- Train 11 landed: devin-align-385 (person/umar-ibn-al-khattab fr fix) — all 385 align packets landed. Drafted train 2 landed: PR #8819 (devin-building-3 + devin-place-2, verifier round-2 PASS on both).
+- Six oversized works translated ar→tr/id via document files; Google document translation silently returned source paragraphs for large/failed chunks — detected by prose-level Arabic-script scan, repaired with patch docx jobs (align_patch.py) re-translating only the affected regions, then merge_patch.py spliced results back into staging. One emphasis-mark and one stray-`**` docx corruption fixed at the XML level. Packet devin-align-386 (6 works × tr+id) built; scattered untranslated lines finished by subagent translation; identical-to-main files pruned; ellipsis rule satisfied; check:packet PASS — landing as train 12.
+- Drafted packets devin-object-2/-3 and devin-place-3: verifier round-2 FAIL — Word/Microsoft Translator deterministically reproduces meaning inversions on hard Arabic sentences. Verifiers applied round-3 source-side disambiguation edits to ar (and one en) files; ur/tr/id for the affected records will be retranslated by Haiku-class subagents per founder decision (translate-brief.md) instead of another Word round. check:packet PASS on all three packets.
+- devin-building-4 complete in all 7 languages after ar→tr retry + one Qur'an-bracket fix (﴿﴾ → [[passage/quran-39-3|…]] applied to all 7 files); check:packet PASS; verifier pending.
+- - 2026-12-02 packet devin-align-386: 6 entities, languages id, tr (align track, document translation).
