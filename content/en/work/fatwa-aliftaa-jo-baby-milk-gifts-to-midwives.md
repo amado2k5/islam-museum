@@ -17,6 +17,10 @@ The questioner said he runs a baby-milk agency and wants to promote his product 
 
 The Department began by saying that giving gifts is recommended by consensus, quoting [[person/al-baghawi-al-husayn-ibn-muhammad|al-Baghawi]] and [[person/al-nawawi|al-Nawawi]]. {cite:aliftaa-jo fatwa 3843} It said that if the company gives the midwives gifts in return for promoting its product exclusively, although it has no advantage over others and costs more, then giving and accepting the gift is forbidden as a form of bribery. {cite:aliftaa-jo fatwa 3843} If it gives them gifts only to promote itself, without pressuring them or influencing their decisions, giving and accepting the gift is permitted; it referred to decisions 145 and 249 of the Iftaa Council. {cite:aliftaa-jo fatwa 3843}
 
+## The detail of the ruling
+
+Where the gifts are drug or food samples given to a doctor or the like so that they are dispensed as free samples, accepting them is permitted, because that is a donation and not a bribe. {cite:aliftaa-jo fatwa 3843} A gift that does not affect the doctor's decision or make him prefer one product over another is not wrong, though the better course is to leave it and avoid doubt. {cite:aliftaa-jo fatwa 3843} The Department concluded that the gift is forbidden where it is given for exclusive promotion of a product with no advantage over others and at a higher price, and permitted where it is promotion that puts no pressure on the midwives and does not affect their judgement. {cite:aliftaa-jo fatwa 3843}
+
 ## About this record
 
 Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 3843, dated 17 December 2023. {cite:aliftaa-jo fatwa 3843} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
