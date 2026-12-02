@@ -1,15 +1,16 @@
 ---
 id: work/zabur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/zabur.md}
 ---
 
-## موجز
-الزبور في التصور الإسلامي الكتاب المنزّل على داود؛ عدّه ابن النديم مما أنزل الله، وأنه مائة وخمسون مزمورًا {cite:fihrist-ibn-al-nadim}.
+## نظرة عامة
+الزبور في المفهوم الإسلامي هو الكتاب الذي نزل به داود؛ يعتبره ابن النديم من بين الكتب التي نزلها الله — مئة وخمسين مزمورا {cite:fihrist-ibn-al-nadim}.
 
-## في كتب الإسلام
-يذكر الثعلبي الزبور ضمن ما أنزل الله من التوراة والإنجيل والزبور والفرقان {cite:qisas-anbiya-thaalabi-edition}.
+## في المصادر
+يذكر الثلبي الزبور مع التورات، الإنجل، والفرقان من بين الكتب التي نزلها الله {cite:qisas-anbiya-thaalabi-edition}.
 
 ## في قاموس أكسفورد للإسلام
-يعطي قاموس أكسفورد للإسلام الزبور بوصفه اللفظ العربي للمزامير. ويقول إن القرآن يصف مزامير داود بأنها وحي أُرسل إلى داود، الذي يُعدّ نبياً، ويستشهد لذلك بـ[[passage/quran-4-163|4:163]] و[[passage/quran-17-55|17:55]] و[[passage/quran-21-105|21:105]]. ويضيف أن الله يُعدّ مؤلف المزامير، وأن الآية [[passage/quran-21-105|21:105]] لها نظير مباشر في المزمور 37:29 من الكتاب المقدس. {cite:oxford-dictionary-of-islam e1887}
+يذكر قاموس أكسفورد للإسلام كلمة زبور ككلمة عربية للمزامير. يقول إن القرآن يصف مزامير داود كوحي مرسل إلى داود، الذي يعتبر نبيا، ويستشهد [[passage/quran-4-163|4:163]], [[passage/quran-17-55|17:55]] و [[passage/quran-21-105|21:105]] لهذا. يضيف الله مؤلف المزامير والآية [[passage/quran-21-105|21:105]] له تشابه مباشر في المزمور التوراتي 37:29. {cite:oxford-dictionary-of-islam e1887}

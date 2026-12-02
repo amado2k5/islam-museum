@@ -1,15 +1,16 @@
 ---
 id: concept/asbab-al-malinkhuliya-al-dimaghiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/asbab-al-malinkhuliya-al-dimaghiyya.md}
 ---
 
-## بلا مادة
-فإما أن يكون من سوء مزاج بارد يابس بلا مادة تنقل جوهر الدماغ ومزاج الروح النيّر إلى الظلمة {cite:canon-ibn-sina-print-v2 p.103}
+## بدون مادة
+إما أن يكون من مزاج بارد وجاف سيء بلا مادة، يحمل مادة الدماغ وطباع الهواء المضيئة إلى الظلام {cite:canon-ibn-sina-print-v2 p.103}
 
-## مع مادة
-وإما أن يكون مع مادة: فإما أن تكون المادة في العروق صائرة إليها من موضع آخر، أو مستحيلة فيها إلى السواد باحتراق ما فيها أو تعكّره، وهو الأكثر، أو تكون المادة متشربة في جرم الدماغ، أو تكون مؤذية للدماغ بكيفيتها وجوهرها فتنصبّ في بطونه {cite:canon-ibn-sina-print-v2 p.103}
+## مع المادة
+أو مع مادة: المادة في الأوعية، جاءت إليها من مكان آخر، أو تتحول إلى سواد داخلها بسبب الحرق أو عكرة ما تحتوينه، وهو الأكثر تكرارا؛ أو أن المادة تتسرب في جسم الدماغ؛ أو تضر بالدماغ بجودته وجوهره وتصب في تجاويفه ⁦(بوتون)⁩ {cite:canon-ibn-sina-print-v2 p.103}
 
-## انتقالها من الصرع
-وكثيراً ما يكون انتقالاً من الصرع {cite:canon-ibn-sina-print-v2 p.103}
+## الانتقال من الصرع
+غالبا ما يكون ذلك بمثابة مرور من الصرع {cite:canon-ibn-sina-print-v2 p.103}

@@ -1,14 +1,16 @@
 ---
 id: concept/armak
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/armak.md}
 ---
 
 ## الماهية والاختيار
-الأرماك خشبة يمانية عطرية تشبه القرفة في لونها {cite:canon-ibn-sina-print-v1 p.373}.
+الأرماك هو خشب معطر من اليمن، يشبه القرفة في لونه {cite:canon-ibn-sina-print-v1 p.373}.
 
 ## الطبع والأفعال
-لم يذكر الكتاب له طبعاً في هذا الموضع، وأفعاله مذكورة بحسب الأعضاء {cite:canon-ibn-sina-print-v1 p.373}.
+لا يعطي الكتاب أي طابع له في هذا المنشور؛ أفعاله مدرجة حسب الأرغن أدناه {cite:canon-ibn-sina-print-v1 p.373}.
 
 ## المنافع بحسب الأعضاء
-في الزينة: تطيّب النكهة {cite:canon-ibn-sina-print-v1 p.373}. في الأورام والبثور: ينفع الأورام الحارة {cite:canon-ibn-sina-print-v1 p.373}. في الجراح والقروح: ينفع لانتشار القروح، ويجففها يابسة بلا لذع، ويمنع تعفّن اللحم {cite:canon-ibn-sina-print-v1 p.373}. في أعضاء الرأس: يقوّي الدماغ، ويشدّ اللثة، وينفع أمراض الفم {cite:canon-ibn-sina-print-v1 p.373}. في أعضاء العين: الأكل منه ينفع من الرمد {cite:canon-ibn-sina-print-v1 p.373}. في أعضاء التنفس والصدر: يقوّي القلب {cite:canon-ibn-sina-print-v1 p.373}. في أعضاء النفض: يعقل الطبيعة كلها {cite:canon-ibn-sina-print-v1 p.373}.
+الجمال: يمنحك رائحة النفس {cite:canon-ibn-sina-print-v1 p.373}. التورمات والبثور: تساعد على التورم الساخن {cite:canon-ibn-sina-print-v1 p.373}. الجروح والقرح: تساعد على انتشار القرحات، وتجففها دون حرق وتمنع تعفن اللحم {cite:canon-ibn-sina-print-v1 p.373}. الرأس: يقوي الدماغ، ويشد اللثة ويساعد على أمراض الفم {cite:canon-ibn-sina-print-v1 p.373}. العيون: تؤكل، تساعد في علاج العيون {cite:canon-ibn-sina-print-v1 p.373}. الصدر: يقوي القلب {cite:canon-ibn-sina-print-v1 p.373}. الأعضاء الإخراجية: تربط الأمعاء {cite:canon-ibn-sina-print-v1 p.373}.

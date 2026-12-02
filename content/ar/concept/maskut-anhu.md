@@ -1,14 +1,16 @@
 ---
 id: concept/maskut-anhu
 lang: ar
-source_lang: ar
-translators: []
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-ar-2026-12-01, source: content/ur/concept/maskut-anhu.md}
 ---
 ## موجز
-المسكوت عنه ما لم يرد فيه نص بتحريم ولا إيجاب. {cite:ibn-rajab-jami-ulum-hikam}
+صامت لا يوجد فيه حظر مكتوب ولا التزام. {cite:ibn-rajab-jami-ulum-hikam}
 
-يقسّم حديث أبي ثعلبة الخشني التكليف أربعة أقسام: فرائض فلا تُضيَّع، وحدود فلا تُتجاوز، ومحرمات فلا تُنتهك، وأشياء سكت الله عنها رحمة بالناس غير نسيان، فلا يُبحث عنها. {cite:ibn-rajab-jami-ulum-hikam}
+## توزيع الانزعاج
+يقسم حديث أبو ثلبة الخشني المعاناة إلى أربعة أنواع: الواجبات التي لا يجب تجاهلها، والحدود التي لا يجب تجاوزها، والحظر الذي لا يجوز مخالفته، وتلك الأمور التي صمت الله عليها رحمة على الناس دون نسيان، حتى لا يتم التحقيق فيها. {cite:ibn-rajab-jami-ulum-hikam}
 
-وتنقل الرواية عن أبي الدرداء أن ما سكت عنه فهو عفو، وعن سلمان موقوفاً أنه مما عفا الله عنه. والأصل فيما سكت عنه عدم الحظر، كما يعرض ابن رجب. {cite:ibn-rajab-jami-ulum-hikam}
+ويروي من أبو دردا أن من يصمت يغفر له، ويروي من سلمان أنه من بين الذين غفر الله. وفي صمتها، يوجد العدم الأصلي كما يعرض ابن رجب. {cite:ibn-rajab-jami-ulum-hikam}
 
-وهو مبني على باب [[concept/halal-haram|الحلال والحرام]]. {cite:ibn-rajab-jami-ulum-hikam}
+هذا مبني على باب [[concept/halal-haram|حلال وحرم]]. {cite:ibn-rajab-jami-ulum-hikam}

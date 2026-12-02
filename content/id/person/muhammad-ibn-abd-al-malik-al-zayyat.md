@@ -2,14 +2,18 @@
 id: person/muhammad-ibn-abd-al-malik-al-zayyat
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-ibn-abd-al-malik-al-zayyat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/muhammad-ibn-abd-al-malik-al-zayyat.md}
 ---
-## Ringkasan
-Muhammad bin Abdul Malik Al-Zayyat, Menteri [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]]. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-Al-Suyuti menyebutkan bahwa ia berduka atas kematian Al-Mu'tasim, menggabungkan ucapan belasungkawa dan ucapan selamat dalam eleginya. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
+## Ikhtisar
+Mohamed bin Abdul Malik Al-Ziyada, Menteri [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]]. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-Ibn al-Nadim menyebutkan bahwa dikatakan bahwa ia adalah seorang bidah, dan ia menghitungnya sebagai salah satu raja dan pemimpin yang menuduhnya sesat. Ini adalah pernyataan yang dikaitkan dengan Ibn al-Nadim, dan bukan keputusan museum. {cite:fihrist-ibn-al-nadim p.473}
+## elegi
+Al-Suyuti mengatakan ia berduka atas kematian Al-Mu'tasim, memadukan ucapan belasungkawa dan ucapan selamat dalam eleginya. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-Di antara keturunannya adalah Ahmad ibn Muhammad ibn Abd al-Malik al-Zayyat, dan di antara keturunannya adalah Abu Talib Ahmad ibn al-Husayn, sahabat Ibn Wahshiyya dan seorang narator yang menulis tentangnya. {cite:fihrist-ibn-al-nadim p.433}
+## Tuduhan bid'ah
+Ibn al-Nadim mengatakan bahwa ia dikatakan seorang sesat (sesat), dan ia menganggapnya sebagai salah satu raja dan bangsawan yang dituduh bid'ah. Ini adalah pendapat yang dikaitkan dengan Ibn al-Nadim dan bukan keputusan museum. {cite:fihrist-ibn-al-nadim p.473}
+
+## Keluarganya
+Di antara putranya adalah Ahmad ibn Muhammad ibn Abd al-Malik al-Zayyat, dan dari keturunannya adalah Abu Talib Ahmad ibn al-Husayn, sahabat Ibn Wahmiyya dan penyalur buku-bukunya. {cite:fihrist-ibn-al-nadim p.433}

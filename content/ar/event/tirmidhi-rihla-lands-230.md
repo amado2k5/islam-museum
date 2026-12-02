@@ -1,11 +1,12 @@
 ---
 id: event/tirmidhi-rihla-lands-230
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tirmidhi-rihla-lands-230.md}
 ---
-## موجز
-طاف الترمذي في رحلته العلمية بأقاليم خراسان والعراق والحجاز وأكثر من السماع والجمع {cite:mawsuat-a3lam-ulama-adaba p. 450}. ورحل بعيداً في طلب الحديث عبر خراسان والعراق والحجاز {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.
+## نظرة عامة
+تجول الترمذي في رحلته العلمية عبر أراضي خراسان والعراق والحجاز، مستمعا وجمعا بكثرة {cite:mawsuat-a3lam-ulama-adaba p. 450}. سافر على نطاق واسع بحثا عن التقاليد عبر خراسان والعراق والحجاز {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.
 
-## شيوخه
-تلمذ للبخاري ومسلم وأبي داود السجستاني ولأقرانهم، وأهم أساتذته من كانوا من طبقة الشيخين والذين أدركهم ممن هم أقدم منهم {cite:mawsuat-a3lam-ulama-adaba p. 450-451}. واشترك مع الأئمة الخمسة في تسعة شيوخ، منهم محمد بن بشار بندار ⁦(ت ٢٥٢هـ)⁩ ومحمد بن المثنى ⁦(ت ٢٥٧هـ)⁩ وعباس بن عبد العظيم العنبري ⁦(ت ٢٤٦هـ)⁩ ونصر بن علي الجهضمي ⁦(ت ٢٥٠هـ)⁩ {cite:mawsuat-a3lam-ulama-adaba p. 451}.
+## معلموه
+تدرب على يد البخاري والمسلم وأبو داود السيجستاني وأقران أقرانهم، وكان أهم أساتذته من رجال طبقة الشيخين وشيوخ الذين وصلوا إليهم {cite:mawsuat-a3lam-ulama-adaba p. 450-451}. شارك تسعة شيوخ مع الأئمة الخمسة، من بينهم محمد بن بشار بندر ⁦(توفي 252)⁩، محمد بن المثنى ⁦(توفي 257)⁩، العباس بن عبد العظيم الأنباري ⁦(توفي 246)⁩ ونصر بن علي الجهدامي ⁦(توفي 250)⁩ {cite:mawsuat-a3lam-ulama-adaba p. 451}.

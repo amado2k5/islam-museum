@@ -2,14 +2,14 @@
 id: concept/eating-only-on-true-appetite
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/eating-only-on-true-appetite.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/eating-only-on-true-appetite.md}
 ---
 ## Özet
-İbn Sina, sağlığın koruyucusunun sadece arzu ile yer dediğini, arzu sarhoşların ve obur insanların arzuları gibi sahte değilse, onu savunmaz der; çünkü açlığa sabır mideyi fakir, irinli karışımlarla doldurur {cite:canon-ibn-sina-print-v1 p.228}.
+İbn Sünne, bir sağlık görevlisinin sadece iştahtan yemek yediğini ve gerçek iştahı sadece karıştırarak engellemediğini söyler; sarhoş veya aşırı içenlerin yediği gibi sahte iştahın kanıt olmadığını ve sürekli açlığın mideyi kötü ve sulu karışımlarla doldurduğunu söyler {cite:canon-ibn-sina-print-v1 p.228}.
 
 ## El-Kaide
-Kişi sadece arzu üzerine beslenmeli ve arzu ortaya çıkarsa savunulmamalıdır, tabii ki bu sahte değilse {cite:canon-ibn-sina-print-v1 p.228}.
+Sadece iştahınıza göre beslenmeli ve hareket ettiğinde direnmemelisiniz, tabii iştah sahte değilse {cite:canon-ibn-sina-print-v1 p.228}.
 
-## sahte arzu
-Yalancıya örnek olarak sarhoşların ve obur olanların arzusu verilebilir. Samimi arzuya gelince, onu savunmak zararlıdır, çünkü açlığa sabır, mideyi kötü irinli humorlarla doldurur {cite:canon-ibn-sina-print-v1 p.228}.
+## sahte iştah
+Sahte iştah örnekleri, sarhoş ile aşırı içenler arasında verilebilir. Gerçek iştah direnci zararlıdır çünkü sürekli açlık mideyi kötü ve sulu karışımlarla doldurur {cite:canon-ibn-sina-print-v1 p.228}.

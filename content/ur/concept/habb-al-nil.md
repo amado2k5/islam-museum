@@ -2,19 +2,20 @@
 id: concept/habb-al-nil
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/habb-al-nil.md}
 ---
 
 ## ماہیت
-یہ ہندی قرطم ہے۔ {cite:canon-ibn-sina-print-v1 p.489}
-انتخاب: بہترین وہ ہے جو بھاری، ملائم اور تازہ ہو۔ {cite:canon-ibn-sina-print-v1 p.489}
+یہ انڈین کراتوم ⁦(زعفران کا پھول)⁩ ہے۔ {cite:canon-ibn-sina-print-v1 p.489}
+انتخاب: بہترین رچ، کریمی، اور تازہ۔ {cite:canon-ibn-sina-print-v1 p.489}
 
 ## مزاج
-بعض کے نزدیک پہلے درجے میں گرم اور خشک؛ صحیح رائے یہ ہے کہ دوسرے درجے میں گرم اور خشک ہے۔ {cite:canon-ibn-sina-print-v1 p.489}
+کچھ کہتے ہیں کہ پہلی ڈگری میں یہ گرم اور خشک ہے؛ درست رائے دوسرے درجے میں گرم اور خشک ہے۔ {cite:canon-ibn-sina-print-v1 p.489}
 
 ## اعضاء کے مطابق فوائد
-نکھار: یہ برص اور سفید بہق میں مفید ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
-معدے کے اعضاء: یہ معدے کے لیے بہت تکلیف دہ ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
-اخراجی اعضاء: یہ گاڑھے اخلاط، سودا اور بلغم کو زور سے نکالتا ہے، اور کیڑوں اور کدو کے بیج کو بھی۔ {cite:canon-ibn-sina-print-v1 p.490}
-بدل: کتاب بدلوں کو وزن کے ساتھ بیان کرتی ہے؛ وزن چھوڑ دیے گئے ہیں۔ {cite:canon-ibn-sina-print-v1 p.490}
+سجاوٹ: لیوکوڈرما اور وائٹلیگو کو کم کرنے میں مدد دیتا ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
+ہاضمے کے اعضاء: یہ معدے کے لیے بہت تکلیف دہ ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
+فضلہ: گاڑھا ردھ، کالا صفرا، بلغم، نیز کیڑے اور کدو کے بیجوں کو مضبوطی سے صاف کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
+متبادل: کتاب میں متبادل کے لیے وزن کی وضاحت کی گئی ہے؛ وزن کا ذکر نہیں کیا گیا۔ {cite:canon-ibn-sina-print-v1 p.490}
 

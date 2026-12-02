@@ -1,17 +1,18 @@
 ---
 id: concept/isaba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/isaba.md}
 ---
 ## موجز
-العصابة في اللغة من العصب، وهو الطي الشديد، وتطلق على العمامة وعلى ما يُعصب به الجرح {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
+في المعجم، كلمة إيسابا تأتي من 'asb'، وهي تقييد مشدود؛ تستخدم الكلمة للعمامة وما يربط الجرح {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
 
-## المسح على العمامة
-ذهب الحنابلة والمالكية، على تفصيل عندهم، إلى جواز المسح على العمامة في الوضوء، واستدلوا بحديث المغيرة بن شعبة. أما الحنفية فلا يرون المسح عليها، بل يرفعونها ويمسحون الرأس {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
+## مسح العمامة
+يسمح الحنبليون والمالكيس بمسح العمامة أثناء الطقوس، حسب تقرير المغيرة بن الشعبة، مع فرض المالكيسين شروطا. الحنفية لا يسمحون بمسحها؛ يرفعونها ويمسحون الرأس {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
 
-## السجود على كور العمامة
-يكره السجود على كور العمامة عند الحنفية والمالكية والحنابلة إلا لعذر، ولم يجزه الشافعية {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.
+## السجود على العمامة
+السجود على طي العمامة يكره الحنفيون والمالكي والحنبليون إلا إذا كان هناك عذر؛ أما الشافعيون فلا يسمحون بذلك {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.
 
-## ما يُعصب به الجرح
-يشرع المسح على ما يُعصب به الجرح من لصوق ولزوق وجبائر عند العذر، بدلاً من الغسل أو التيمم {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.
+## ما الذي يربط الجرح
+في حالات الحاجة، يسمح الفقهاء بمسح الضمادة أو الجبس أو الجبيرة بدلا من غسل أو غسل جاف {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.

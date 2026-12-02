@@ -2,14 +2,14 @@
 id: concept/dibaj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/dibaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/dibaj.md}
 ---
 ## Özet
-Brokar, kumaşı ipekten, yani doğal ipekten dokunmuş bir giysi türüdür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
-Kararları genellikle ipek ile ilgilidir ve hukukçular, bazı dallar dışında bununla ilgili özel kararlardan bahsetmemiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+Dabaj, ipekten, yani doğal ipekten çözgü ve atkı yapan bir kumaş türüdür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+Genel kuralları ipek kurallarıdır ve hukukçular yalnızca özel durumlar dışında ayrı kurallar sunarlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
 
-## Yatırım
-Hanafiler, gereksiz yere parayı bozduğu için brokar kumaşa yatırım yapmaktan hoşlanmazlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
-Şafi'ler de erkekler için buna izin verir, çünkü anma aramak gelenekte kullanım olarak kabul edilmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
-Detaylar için İpek Malzeme bölümüne bakınız. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+## Brokarlı ölçüm
+Hanafiler, gereksiz yere mal israfı yaptığı için kendilerini bir parça brokarla ovuşturmayı sevmezler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+Şafiiler bile erkeklere izin verir, çünkü bu kullanım normal bir uygulama olarak kabul edilmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+İpek konusundaki makalede daha fazla ayrıntı bulabilirsiniz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}

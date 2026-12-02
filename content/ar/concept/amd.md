@@ -1,20 +1,21 @@
 ---
 id: concept/amd
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/amd.md}
 ---
 ## موجز
-العمد في اللغة قصد الشيء، ويقابله الخطأ، وهو الفعل الصادر بلا قصد {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
+في المعجم، amd هو الهدف والنية للشيء؛ أما عكسها فهو الخطأ ⁦(الخاتا')⁩، وهو فعل يتم بدون هدف {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
 
-## في الصلاة والصوم
-يبطل ترك ركن الصلاة عمداً أو الكلام فيها أو الأكل، ويفطر الصائم عمداً بالأكل والشرب والجماع بالإجماع {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}.
+## في الصلاة والصيام
+الإغفال المتعمد لعمود الصلاة، أو الكلام أو الأكل فيه، يبطل الصلاة؛ أما الأكل أو الشرب أو الجماع المتعمد فيكسر الصيام بالاتفاق {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}.
 
-## في الجنايات والردة والطلاق
-القتل العمد محرم بالإجماع، واختلف في قبول توبة القاتل {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}. ومن تعمد قول الكفر فقد ارتد، وإذا تعمد الطلاق وقع {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816}.
+## القتل، الردة والطلاق
+القتل المتعمد محظور بالاتفاق؛ قبول توبة القاتل محل نزاع {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}. التعبير المتعمد عن عدم الإيمان هو ارتداد، ويحدث الطلاق المتعمد {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816}.
 
-## الكذب على النبي والحنث في اليمين
-تعمد الكذب على النبي من الكبائر، واليمين الغموس من الكبائر، وتعمد الحنث في اليمين ينقسم إلى الأحكام الخمسة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
+## الكذب عن النبي والعهود
+الكذب المتعمد عن النبي من أعظم الخطايا؛ القسم الكاذب خطيئة كبيرة؛ كسر القسم عمدا يقع تحت أحكام الخمسة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
 
 ## مواطن البحث
-تُنظر أحكام الأيمان في «أيمان»، والردة في «ردة»، والقصاص في «قصاص» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
+تعالج القسمات تحت «العيم»، والردة تحت «الرضا»، والانتقام تحت «القصص» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.

@@ -2,10 +2,11 @@
 id: place/awlil
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/awlil.md}
 ---
-## خلاصہ
-اولیل ساحل کے قریب ایک جزیرہ ہے جہاں نمک کی مشہور کانیں ہیں، ادریسی کے مطابق۔ یہاں سے نمک سوڈان کے ملک تک لے جایا جاتا ہے: کشتیاں آ کر نمک لادتی ہیں، پھر اسے لے کر نیل کی طرف جاتی ہیں۔ {cite:nuzhat-al-mushtaq-2002 p.17}
+## جائزہ
+اولیئل: ساحل کے قریب ایک جزیرہ، جو اپنے نمک کے حوضوں کے لیے مشہور ہے، الادریسی کے مطابق۔ نمک وہاں سے سوڈانی زمینوں تک پہنچایا جاتا ہے: جہاز اسے لوڈ کرنے آتے ہیں، پھر اسے نیل تک لے جاتے ہیں۔ {cite:nuzhat-al-mushtaq-2002 p.17}
 
 ## یاقوت کی معجم البلدان میں
-یاقوت ابن حوقل سے نقل کرتا ہے کہ اولیل اودغست کی سیدھ میں سمندر کے کنارے آباد علاقے کی آخری حد پر ہے۔ وہ اسے مغرب کی سرزمین میں نمک کی کان کہتا ہے، اودغست سے ایک مہینے کی مسافت پر، اور لمطہ سے، جو چمڑے کی ڈھالوں کا معدن ہے، پچیس میل پر۔ {cite:mujam-al-buldan-sader-1995 1 p.283}
+یعقوب ابن حوقل ذکر کرتے ہیں کہ اولیل اودگوست کے قریب، سمندر کے کنارے، آباد زمینوں کے کنارے واقع ہے۔ وہ اسے مغرب میں ایک نمک کی کان کے طور پر بیان کرتے ہیں، جو اودگوست سے ایک ماہ کی دوری پر ہے، اور وضاحت کرتے ہیں کہ یہ لامتا سے پچیس میل دور ہے، جہاں چمڑے کے ڈھالیں آئی تھیں۔ {cite:mujam-al-buldan-sader-1995 1 p.283}

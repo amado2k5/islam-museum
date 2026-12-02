@@ -2,13 +2,14 @@
 id: person/said-ibn-ahmad-al-bahili
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/said-ibn-ahmad-al-bahili.md}
 ---
-## خلاصہ
-سعید بن احمد بن سعید بن سلم الباہلی، باہلی قبیلے کے ممتاز شخص۔ {cite:muntazam-ibn-al-jawzi p.100}
+## جائزہ
+سعید بن احمد بن سعید بن سالم البوہیلی، سب سے نمایاں شخصیت {cite:muntazam-ibn-al-jawzi p.100}.
 
-## واقعہ
-زنج کے بطائح سے نکل جانے کے بعد باہلیوں نے وہاں کے علاقے پر نظر رکھی اور روایت کے مطابق وہاں فساد پھیلایا۔ انہیں گرفتار کر کے بغداد لایا گیا۔ معتمد علی اللہ نے حکم دیا کہ انہیں سات سو کوڑے مارے جائیں، چنانچہ انہیں کوڑے مارے گئے اور 258ھ کے ربیع الآخر میں سولی دی گئی۔ اس کے بعد ان کے باقی سردار زنج سے جا ملے۔ {cite:muntazam-ibn-al-jawzi p.100}
+## رپورٹ
+روایت کے مطابق، بوہیلا دلدلی علاقوں میں لالچی ہو گئے جب زنج نے انہیں چھوڑ کر وہاں فساد پھیلایا۔ اسے گرفتار کر کے بغداد لے جایا گیا۔ المعتمید نے حکم دیا کہ اسے سات سو کوڑے دیے جائیں؛ اسے 258 ہجری میں ربیع الآخر میں کوڑے مارے اور مصلوب کر دیا گیا۔ پھر اس کے باقی کمانڈر بھی زنج میں شامل ہو گئے {cite:muntazam-ibn-al-jawzi p.100}.
 
-## محققین کے نوٹس
-- یہ خبر صرف «المنتظم» سے ہے۔ اس کے لیے اضافی مصدر درکار ہے۔
+## محققین کے لیے نوٹس
+- ناول صرف منتاجی سے لیا گیا ہے۔ ایک اضافی ماخذ کی ضرورت ہے۔

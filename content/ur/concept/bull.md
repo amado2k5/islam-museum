@@ -2,14 +2,15 @@
 id: concept/bull
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/bull.md}
 ---
 
 ## ماہیت اور انتخاب
-⁦(ہندی)⁩ کہتا ہے کہ یہ ہندی ککڑی ہے، جو بڑی ککڑی جیسی ہے، کڑوی ہے اور ادرک سے ملتی ہے {cite:canon-ibn-sina-print-v1 p.397}۔ حاشیے میں بھی بلّ کو ہندی ککڑی بتایا گیا ہے {cite:canon-ibn-sina-print-v1 p.397}۔
+بھارتی کھیرا بڑے کھیرے سے مشابہت رکھتا ہے، لیکن یہ کڑوا ہوتا ہے اور ادرک کی طرح دکھائی دیتا ہے {cite:canon-ibn-sina-print-v1 p.397}. ایڈیٹر کے مارجن سے یہ بھی ظاہر ہوتا ہے کہ بیل انڈین کھیرا ہے {cite:canon-ibn-sina-print-v1 p.397}.
 
 ## مزاج اور افعال
-دوسرے درجے میں گرم اور خشک، اور بعض کے نزدیک تیسرے درجے میں {cite:canon-ibn-sina-print-v1 p.398}۔ قابض ہے اور اعضاء کو قوت دیتی ہے {cite:canon-ibn-sina-print-v1 p.398}۔
+دوسری ڈگری میں گرم اور خشک، اور تیسری ڈگری میں کچھ حد تک {cite:canon-ibn-sina-print-v1 p.398}. قابض، اعضاء کو مضبوط بناتا ہے {cite:canon-ibn-sina-print-v1 p.398}.
 
 ## اعضاء کے مطابق فوائد
-جوڑ: اعصاب کی سختی اور تری اور ان کی سرد بیماریوں، جیسے فالج اور لقوہ، میں نفع دیتی ہے {cite:canon-ibn-sina-print-v1 p.398}۔ معدہ و غذا: معدے کی آگ بھڑکاتی ہے، قے میں نفع دیتی ہے، اور جوارشنوں میں داخل ہوتی ہے {cite:canon-ibn-sina-print-v1 p.398}۔ اعضائے اخراج: پیٹ باندھتی اور ہوا منتشر کرتی ہے {cite:canon-ibn-sina-print-v1 p.398}۔
+جوڑ: اعصابی سختی، نمی اور سردی کے امراض جیسے فالج اور چہرے کی فالج میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.398}. غذائی اعضاء: یہ معدے میں آگ لگاتے ہیں، قے میں مدد دیتے ہیں، اور برقی راستوں میں داخل ہوتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.398}. خارج کرنے والے اعضاء: پیٹ کو جوڑیں اور ہوا خارج کریں {cite:canon-ibn-sina-print-v1 p.398}.

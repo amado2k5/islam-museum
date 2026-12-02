@@ -1,19 +1,21 @@
 ---
 id: concept/ghaliya
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ghaliya.md}
 ---
 ## الماهية
-دواء معروف؛ وفي حاشية المحقق أنها دواء مركب {cite:canon-ibn-sina-print-v1 p.727}
+دواء معروف؛ ملاحظة المحرر تقول إنه دواء مركب {cite:canon-ibn-sina-print-v1 p.727}
 
 ## الأورام والبثور
-تلين الأورام الصلبة {cite:canon-ibn-sina-print-v1 p.727}
+يخفف من التورمات الصلبة {cite:canon-ibn-sina-print-v1 p.727}
 
 ## أعضاء الرأس
-تقطر في الأذن الوجعة، وشمها ينفع المصروع وينعشه، وكذلك المسكوت، ويسكن الصداع البارد، وإذا جعل منها في الشراب أسكرت {cite:canon-ibn-sina-print-v1 p.727}
+يقطر في الأذن المؤلمة، ويفيد رائحته المصاب بالصرع ويحييه، وكذلك الماسكت؛ يهدئ الصداع البارد، وعندما يوضع بعضه في المشروب ⁦(الشراب)⁩ يسكر {cite:canon-ibn-sina-print-v1 p.727}
 
 ## أعضاء الصدر
-شم الغالية يفرح القلب {cite:canon-ibn-sina-print-v1 p.727}
+رائحة غالية تسعد القلب {cite:canon-ibn-sina-print-v1 p.727}
 
-## الرحم والطمث والحبل ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-نافعة من أوجاع الرحم الباردة ومن أورامها الصلبة والبلغمية، وتدر الطمث، وتستنزل الرحم المختنقة والمائلة، وتنقيها وتهيئها للحبل جدا؛ نقل منسوب إلى الكتاب بلا توصية {cite:canon-ibn-sina-print-v1 p.727}
+## الرحم، الحيض والحمل ⁦(يحمل قائمة كتب معنونة وتحتفظ بها لحكم المؤسس)⁩
+مفيد لآلام الرحم الباردة وللتورمات الصلبة والبلغمية، فهو يعزز الدورة الشهرية، ويخفض الرحم المخنوق أو المائل، وينقيه ويهيئه بشكل كبير للإخضال؛ تقرير منسوب إلى الكتاب، دون توصية {cite:canon-ibn-sina-print-v1 p.727}

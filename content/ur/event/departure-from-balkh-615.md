@@ -2,10 +2,11 @@
 id: event/departure-from-balkh-615
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/departure-from-balkh-615.md}
 ---
 ## خلاصہ
-تقریباً 615ھ/1218ء میں فقیہ و صوفی بہاء الدین ولد اپنے خاندان اور بیٹے جلال الدین سمیت بلخ چھوڑ آئے؛ دو وجوہ بتائی جاتی ہیں — حاکم سے جھگڑا یا قریب آتے منگولوں کا خوف۔ {cite:britannica-rumi}
+تقریبا 615/1218 کے آس پاس، فقیہ اور صوفی بہاء الدین اپنے خاندان کے ساتھ ولاد بلخ چھوڑ گئے، جن میں ان کا بیٹا جلال الدین بھی شامل تھا؛ دو وجوہات بیان کی گئی ہیں — حکمران سے جھگڑا یا آنے والے منگولوں کا خوف۔ {cite:britannica-rumi}
 
-## راستہ
-خاندان نیشاپور سے گزرا جہاں مشہور روایت کے مطابق صوفی شاعر فرید الدین عطار نے بچے جلال الدین سے ملاقات کی اور دعا دی؛ پھر انہوں نے مکہ کا حج کیا اور شام و عراق سے گزرتے ہوئے اناطولیہ پہنچے، جو سلاجقہ روم کے زیر حکومت امن و آسائش میں تھا۔ {cite:britannica-rumi}
+## سڑک
+خاندان نیشاپور سے گزرا، جہاں مشہور کہانی کے مطابق صوفی شاعر فرید الدین عطار نے لڑکے جلال الدین سے ملاقات کی اور اسے برکت دی؛ پھر انہوں نے مکہ کی زیارت کی اور شام و عراق کا سفر کیا، یہاں تک کہ وہ اناطولیہ پہنچے، جو رومیوں میں سلجوقیوں کی سرزمین تھی، جہاں امن اور خوشحالی رہی۔ {cite:britannica-rumi}

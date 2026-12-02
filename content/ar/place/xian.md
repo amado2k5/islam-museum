@@ -1,15 +1,16 @@
 ---
 id: place/xian
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/xian.md}
 ---
-## موجز
-شيآن مدينة صينية، كانت عاصمة الصين القديمة ونهاية طريق الحرير. وفيها الجامع الكبير الذي يعود تأسيسه إلى القرن الثامن الميلادي. {cite:geonames-gazetteer}
+## نظرة عامة
+شيآن مدينة صينية، كانت العاصمة القديمة للصين ونهاية طريق الحرير. يوجد فيها المسجد الكبير، الذي يعود تأسيسه إلى القرن الثامن الميلادي. {cite:geonames-gazetteer}
 
-وفي الفهرست لابن النديم، بحسب رواية أبي دلف الينبوعي، اسمٌ لمدينة ملك الصين الأعظم هو حمدان. {cite:fihrist-ibn-al-nadim p.492}
+في كتاب الفهرية لابن النديم، ووفقا لتقرير أبو دلاف الينبوعي، هناك اسم لمدينة أعظم ملوك الصين هو حمدان. {cite:fihrist-ibn-al-nadim p.492}
 
-الربط بين حمدان وشيآن غير مؤكد في البيانات؛ يحتاج إلى مصدر إضافي.
+الرابط بين حمدان وشيآن غير مؤكد في البيانات؛ هناك حاجة إلى مصدر إضافي.
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار (iDAI.gazetteer) هذا الموضع برقم 2359840 باسمه المفضل «Xi'an»، ويصنفه موضعًا مأهولًا. ويقع في تراتبه تحت «Shaanxi (Provinz)»، ومن الأسماء المسجلة له «Xi'an», «Tây An». {cite:idai-gazetteer 2359840}
+يسجل المعهد الألماني للآثار iDAI.gazetteer ⁦(رقم 2359840)⁩ هذا المكان تحت الاسم المفضل «شيآن»، ويكتب كمكان مأهول. يقع تحت اسم «شنشي ⁦(بروفينز)⁩» في تسلسل القاصد، ومن بين الأسماء التي يسجلها «شيآن»، «تاي آن». {cite:idai-gazetteer 2359840}

@@ -1,9 +1,13 @@
 ---
 id: building/ibrahim-pasha-mosque-fatih
 lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/ibrahim-pasha-mosque-fatih.md}
 ---
 
-## الخلاصة
-'جامع إبراهيم باشا على سفح التل الثالث النازل إلى القرن الذهبي. وبحسب حديقة الجوامع، مسح جوامع إسطنبول نحو سنة 1780م، أسسه سنة 883هـ/1478م جندرلي إبراهيم باشا الوزير الأعظم لبايزيد الثاني. وكانت كُلّيته تضم إضافة إلى الجامع مدرسة ومكتباً وحماماً وسبيلاً لم يبق منها شيء.' {cite:freely-ottoman-architecture-2011 p.151}
+## نظرة عامة
+يقع إبراهيم باشا كامي على منحدر التل الثالث المؤدي إلى القرن الذهبي في إسطنبول؛ وفقا لحديث الجيفامي، وهو مسح لمساجد المدينة حوالي عام 1780، فقد تأسس في عام 883 ه (1478) على يد تشاندارلي إبراهيم باشا، الوزير الأكبر في عهد بايزيت الثاني {cite:freely-ottoman-architecture-2011 p.136}.
 
-'ظل الجامع خراباً أعواماً طويلة ثم رُمم في الستينات، لكن الترميم محا كل ما كان أصلياً في البنية، فلم يعد يستحق إلا الإشارة العابرة.' {cite:freely-ottoman-architecture-2011 p.151}
+## التاريخ
+كان المجمع يضم في الأصل مدرسة مدرسية، ومكتب، وحمام، ونافورة، ولم يبق أي منها منها؛ أما المسجد نفسه فقد حالة خراب لسنوات عديدة وتم ترميمه في الستينيات — وهو ترميم يحمل عيوبا لتدمير كل ما كان أصليا في الهيكل {cite:freely-ottoman-architecture-2011 p.136}.

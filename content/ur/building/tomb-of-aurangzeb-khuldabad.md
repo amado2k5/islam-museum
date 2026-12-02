@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/brookes-gardens-of-paradise-1987, p. 160"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/brookes-gardens-of-paradise-1987, p. 160"
 ---
 ## خلاصہ
 بادشاہ [[person/aurangzeb-mughal|اورنگزیب]] ⁦(وفات 1707ء)⁩ کی قبر دکن میں اس کے جنوبی دار الحکومت اورنگ آباد کے قریب خلد آباد میں ہے؛ وہ وہیں مہمات کے دوران فوت ہوا۔ {cite:brookes-gardens-of-paradise-1987 p.160}

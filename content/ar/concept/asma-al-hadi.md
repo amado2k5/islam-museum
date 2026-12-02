@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-hadi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/asma-al-hadi.md}
 ---
 
-## موجز
-الهادي: الهادي لعباده إلى الحق الدال عليه. وهو الاسم رقم 94 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+## نظرة عامة
+الهادي — الدليل. وهو رقم الاسم 94 في تعداد أجمل أسماء الله في حديث أبو هريرة في الترمذي {cite:jami-al-tirmidhi}; خصص ابن قيم الجوزية فصلا من جلاء الأفهام لشرح هذه الأسماء {cite:jala-afham-ibn-qayyim}.
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+يذكر أبو هرييرة: "الله له تسعة وتسعون اسما — مئة أقل من واحد؛ ومن يعددها يدخل الجنة" {cite:sahih-muslim}.
 
 ## في حياة الناس
-ومن تجليات الهداية في السيرة: رحلة سلمان الفارسي في طلب الحق، من المجوسية إلى النصرانية، حتى هداه الله إلى الإسلام في المدينة. {cite:mubarakpuri-raheeq}
+ومن بين مظاهر الهداية في السيرا: رحلة سلمان الفاريسي بحثا عن الحقيقة — من الزرادشتية إلى المسيحية — حتى أنقذه الله إلى الإسلام في المدينة. {cite:mubarakpuri-raheeq}

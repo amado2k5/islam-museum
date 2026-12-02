@@ -1,13 +1,14 @@
 ---
 id: place/al-ukhdud
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/al-ukhdud.md}
 ---
-## موجز
-الأخدود هو الخندق المحتفَر لأصحاب الأخدود المذكورين في القرآن الكريم. عند ابن فضل الله العمري هو في [[place/najran|نجران]] من اليمن. {cite:umari-masalik-1924 p.232}
+## نظرة عامة
+الأخضود: الخندق المحفور لشعب الخندق المذكور في القرآن الكريم. وفقا لابن فضل الله العمري، هو في [[place/najran|نجران]] في اليمن. {cite:umari-masalik-1924 p.232}
 
-ويرتبط بـ[[event/massacre-of-najran|مذبحة نجران]]، وهو موضع الخندق. {cite:umari-masalik-1924 p.232}
+يرتبط ب [[event/massacre-of-najran|مذبحة نجران]]، كونه موقع الخندق. {cite:umari-masalik-1924 p.232}
 
 ## في فهرس بليادس
-يدرج فهرس بليادس المفتوح لمواضع العالم القديم هذا الموضع بعنوان «Anagrana/Negram» ورقمه 39286، ويصنفه خربة ومستوطنة، مع نشاط موثق من 30 ق م إلى 2099 م. ومن الأسماء المسجلة له «Anagrana»، «Negram» و«Negrana». ويصفه بأنه موقع أثري كبير في واحة نجران بالسعودية اليوم، ويعرف بالأخدود. {cite:pleiades 39286}
+يدرج البلاغ، السجل المفتوح للأماكن القديمة، هذا المكان تحت عنوان «أناغرانة/نيغرام» ⁦(الثريا رقم 39286)⁩، مصنفا كأطلال ومستوطنة، مع توثيق نشاط من 30 قبل الميلاد حتى 2099 ميلادي. تشمل الأسماء المسجلة «أناغرانا»، «نيغرام» و«نغرانة». يصف المكان كموقع أثري كبير في واحة نجران في السعودية الحالية، والمعروف باسم الأخدود. {cite:pleiades 39286}

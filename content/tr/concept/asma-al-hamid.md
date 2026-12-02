@@ -2,15 +2,15 @@
 id: concept/asma-al-hamid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-hamid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asma-al-hamid.md}
 ---
 
 ## Özet
-El-Hamid: her durumda övgüye değer, tüm övgüye layık. El-Tirmidi'de {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 56. isimdir; İbn Kayyim el-Cevziyah bu isimleri açıklamak için Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı eserde bir bölüm ayırmıştır.
+El-Hamid: her durumda övgüye layık ve tüm övgüyü hak eder. Bu, Ebu Hureyre'nin Tirmidi'deki hadislerinde bahsedilen Allah'ın en güzel isimleri listesinde elli altıncı addır {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, Celal-Afham'da bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-İsim, şu ayetlerde geçer: [[passage/quran-14-1|14:1]], [[passage/quran-22-24|22:24]], [[passage/quran-22-64|22]]:64, [[passage/quran-31-26|31:26]], [[passage/quran-34-6|34:6]], [[passage/quran-35-15|35:15]], [[passage/quran-42-28|42:28]], [[passage/quran-57-24|57:24]], [[passage/quran-60-6|60:6]], [[passage/quran-85-8|85:8]].
+Bu isim aşağıdaki dizelerde geçer: [[passage/quran-14-1|14:1]], [[passage/quran-22-24|22:24]], [[passage/quran-22-64|22:64]], [[passage/quran-31-26|31:26]], [[passage/quran-34-6|34:6]], [[passage/quran-35-15|35:15]], [[passage/quran-42-28|42:28]], [[passage/quran-57-24|57:24]], [[passage/quran-60-6|60:6]], [[passage/quran-85-8|85:8]].
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.

@@ -1,11 +1,12 @@
 ---
 id: person/rum-mehmed-pasha
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/rum-mehmed-pasha.md}
 ---
 ## موجز
-روم محمد باشا، من وزراء [[person/mehmed-ii|محمد الفاتح]] {cite:dawlat-uthmaniyya-salabi p. 139}.
+روم محمد باشا، [[person/mehmed-ii|فاتح محمد]]'في {cite:dawlat-uthmaniyya-salabi p. 139} أحد الوزراء.
 
-## حادثة أهل قونية
-ينقل الصلابي أن الفاتح لما ضم إمارة القرمان إلى الدولة أمر بنقل العمال والصناع إلى القسطنطينية، فظلم روم محمد باشا الناس في ذلك، ومن بينهم بعض العلماء وأهل الفضل مثل العالم أحمد جلبي بن السلطان أمير علي؛ فلما علم الفاتح بأمره اعتذر إليه وأعاده إلى وطنه مع رفقائه معززاً مكرماً {cite:dawlat-uthmaniyya-salabi p. 139}.
+## قضية شعب قونية
+يروي السلبي أنه عندما ضم الفاتح إمارة كرمان إلى الدولة، أمر بنقل العمال والحرفيين إلى القسطنطينية. ضغط الرومان على شعب محمد باشا في هذا الشأن، بما في ذلك بعض العلماء والشخصيات الفاضلة مثل السلطان سلطان أمير علي. عندما علم الفاتح بأمره، اعتذر له وأعاده إلى وطنه مكرما ومكرما مع رفاقه {cite:dawlat-uthmaniyya-salabi p. 139}.

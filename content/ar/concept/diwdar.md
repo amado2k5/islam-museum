@@ -1,17 +1,19 @@
 ---
 id: concept/diwdar
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/diwdar.md}
 ---
 
 ## الماهية والاختيار
-الماهية: هو جنس من الأبهل يقال له الصنوبر الهندي، وتشبه عيدانه عيدان الزرنباد، ففيه حدة يسيرة، وشير ديودار، وهو لبنه، حار حريف معطش {cite:canon-ibn-sina-print-v1 p.440}.
+نوع من الأبهال، يسمى الصنوبر الهندي؛ عصينه تشبه أعواد زرناباد، مع حدة خفيفة، وحليبه ساخن ونفاذي وسبب العطش {cite:canon-ibn-sina-print-v1 p.440}.
 
 ## الطبع والأفعال
-الطبع: يبسه في الثالثة أكثر من حرّه {cite:canon-ibn-sina-print-v1 p.440}. الأفعال والخواص: لبنه فيه حرافة تحرق، وفي قيء جوهره قبض {cite:canon-ibn-sina-print-v1 p.440}.
+الطباع: جاف من الدرجة الثالثة، أكثر من ساخن {cite:canon-ibn-sina-print-v1 p.440}. الأفعال: حليبه حاد بما يكفي للحرق؛ المادة التي تتقيأ منه قابضة {cite:canon-ibn-sina-print-v1 p.440}.
 
 ## المنافع بحسب الأعضاء
-آلات المفاصل: جيد لاسترخاء العصب والفالج واللقوة، غاية لا شيء أفضل منه {cite:canon-ibn-sina-print-v1 p.440}.
-أعضاء الرأس: ينفع من الأمراض الباردة في الدماغ {cite:canon-ibn-sina-print-v1 p.440}.
-أعضاء الغذاء: لبنه معطش {cite:canon-ibn-sina-print-v1 p.440}.
-أعضاء النفض: يفتّت الحصاة التي في الكلية والمثانة، ويحبس الطبيعة، ويزيل استرخاء المقعدة قعوداً في طبيخه {cite:canon-ibn-sina-print-v1 p.440}.
+المفاصل: جيدة لاسترخاء العصب، الشلل والشلل الوجهي؛ يقول الكتاب إنه لا يوجد شيء أفضل {cite:canon-ibn-sina-print-v1 p.440}.
+الرأس: يساعد في علاج أمراض البرد في الدماغ {cite:canon-ibn-sina-print-v1 p.440}.
+الطعام: حليبه يسبب العطش {cite:canon-ibn-sina-print-v1 p.440}.
+الأعضاء الإخراجية: تفكك الحصى في الكلى والمثانة، وتربط الأمعاء، وتزيل استرخاء الشرج عند الجلوس في غلي المحلول {cite:canon-ibn-sina-print-v1 p.440}.

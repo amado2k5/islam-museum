@@ -2,16 +2,17 @@
 id: concept/hadi-fiqh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/hadi-fiqh.md}
 ---
 ## خلاصہ
-اصطلاحِ مالکیہ میں ہادی وہ سفید پانی ہے جو ولادت کے قریب حاملہ عورت سے نکلتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16764} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765}
+تکنیکی طور پر، سیڈیٹیو ایک ملکیتی اصطلاح ہے جو اس سفید سیال کی طرف اشارہ کرتی ہے جو حاملہ عورت سے زچگی کے قریب آتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16764} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765}
 
-## دوسری چیزوں سے فرق
-ہادی مذی، ودی، منی، حیض اور نفاس سے اس طرح مختلف ہے کہ یہ رحم سے نکلتا ہے؛ حیض میں غسل واجب ہوتا ہے، ہادی میں نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766}
+## نمایاں تصورات
+ہادی مادی، وادی، منی، حیض کے چکر، اور رحم سے آنے والے بعد از زچگی خون بہنے سے مختلف ہے؛ حیض کے لیے نہانا ضروری ہے، جبکہ ہادی کے لیے نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766}
 
-## وضو ٹوٹنا
-مالکیہ کے دو اقوال ہیں: معتمد قول کے مطابق یہ وضو توڑتا ہے، اور دوسرا قول یہ ہے کہ یہ کچھ نہیں اور اس سے وضو نہیں کیا جاتا، کیونکہ یہ معتاد نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767}
+## چاہے اس سے گال ٹوٹ جائیں
+مالکیوں کا ایک نقطہ نظر ہے: قبول شدہ کہتا ہے کہ یہ رسومات کو توڑتا ہے؛ دوسرا کہتا ہے کہ یہ کچھ نہیں اور وضو کی ضرورت نہیں، کیونکہ یہ رسم نہیں ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767}
 
-## نجاست
-مالکیہ اسے ناپاک کہتے ہیں، اور حنفیہ، شافعیہ اور حنابلہ ولادت سے پہلے حاملہ سے نکلنے والی چیز کی نجاست پر متفق ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768}
+## نجاستیں
+مالکی اسے ناپاک سمجھتے ہیں؛ جبکہ حنفی، شافعی اور حنبلی علماء اس بات پر متفق ہیں کہ حاملہ عورت سے پیدائش سے پہلے جو کچھ آتا ہے وہ ناپاکی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768}

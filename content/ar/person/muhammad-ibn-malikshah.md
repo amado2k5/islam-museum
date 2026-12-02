@@ -1,12 +1,13 @@
 ---
 id: person/muhammad-ibn-malikshah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-malikshah.md}
 ---
 
-## موجز
-السلطان محمد بن ملكشاه، لقبه غياث الدنيا والدين. يذكر السيوطي أنه خرج على أخيه السلطان بركياروق فانتصر عليه، فقلّده الخليفة وخُطب له ببغداد. وجرت بينهما وقعات ثم وقع الصلح سنة 497هـ. {cite:tarikh-khulafa-minhaj-1434 p. 657-661}
+## نظرة عامة
+السلطان محمد بن مالكشاه، الذي كان لقبه غياث الدنيا والدين. يقول السيوتي إنه ثار على أخيه السلطان بركيارق وانتصر عليه؛ وقام الخليفة بحصره، وأعطيت الخطبة باسمه في بغداد. دارت معارك بينهما، ثم تم عقد السلام في عام 497 ه. {cite:tarikh-khulafa-minhaj-1434 p. 657-661}
 
-## سلطانه
-لما مات بركياروق سنة 498هـ خرج على ولده الطفل، فاجتمعت الكلمة عليه وعاد إلى أصبهان سلطاناً. أخذ قلعة الباطنية بأصبهان سنة 500هـ، ورفع الضرائب والمكوس ببغداد سنة 501هـ. توفي سنة 511هـ وأُقيم ابنه محمود وله أربع عشرة سنة. {cite:tarikh-khulafa-minhaj-1434 p. 657-661}
+## سلطنته
+عندما توفي بركياروق في 498 ه، ثار على ابنه الصغير، وتوحد الكلمة حوله، فعاد إلى أصفهان كسلطان. استولى على قلعة البطينية في أصفهان عام 500 ه، وفي 501 ه رفع الضرائب والاشتراكات في بغداد. توفي في 511 ه، وتم تعيين ابنه محمود في الرابعة عشرة من عمر يناهز 14 ه. {cite:tarikh-khulafa-minhaj-1434 p. 657-661}

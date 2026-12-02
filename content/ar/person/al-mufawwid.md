@@ -1,16 +1,17 @@
 ---
 id: person/al-mufawwid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mufawwid.md}
 ---
-## موجز
-جعفر المفوض إلى الله بن [[person/al-mutamid|المعتمد]]، ولي عهد أبيه {cite:tarikh-khulafa-minhaj-1434 p. 564-565,569}.
+## نظرة عامة
+جعفر المفوض إل الله بن [[person/al-mutamid|المعتميد]]، الوريث الظاهر لوالده. {cite:tarikh-khulafa-minhaj-1434 p. 564-565,569}
 
-## ولاية العهد وخلعه
-صيره أبوه ولي عهده وولاه مصر والمغرب ولقبه المفوض إلى الله. ثم خلعه في سنة 279هـ في مجلس عام، وبايع لأبي العباس بن الموفق ولقبه [[person/al-mutadid|المعتضد]] {cite:tarikh-khulafa-minhaj-1434 p. 564-565,569}.
+## الوراثة وفقدانها
+جعله والده وريثه الظاهر، وأعطاه مصر والغرب، وأعطاه لقب المفووي إله الله. ثم في عام 279 ه خلعه في جلسة علنية، وأدى الولاء لأبو العباس بن الموفق، الذي كان يحمل اللقب [[person/al-mutadid|المعتد]]. {cite:tarikh-khulafa-minhaj-1434 p. 564-565,569}
 
-عند المسعودي استخلفه أبوه حين عسكر بالقائم لحرب يعقوب الصفار. ثم أنزله إسماعيل بن بلبل مع المعتضد إلى بغداد في طيارة، وخلعه المعتضد لما قام مقام أبيه {cite:muruj-al-dhahab p. 594-595}.
+وبحسب المسعودي، نصبه والده خليفة عندما خيم مع القائم للحرب مع يعقوب الصفار. ثم أحضره إسماعيل بن بلبل مع المعتد إلى بغداد في قطة، وخلعه المعتد عندما حل محل والده. {cite:muruj-al-dhahab p. 594-595}
 
 ## ملاحظات للباحثين
-- الروايتان متقاربتان؛ ولا تحدد البيانات سنة ميلاده ووفاته.
+- الروايتان متقاربتان؛ البيانات لا تسجل سنوات ميلاده أو وفاته.

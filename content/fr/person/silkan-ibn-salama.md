@@ -2,11 +2,11 @@
 id: person/silkan-ibn-salama
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/silkan-ibn-salama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/silkan-ibn-salama.md}
 ---
 ## Résumé
-Abu Na'ila al-Ansari — son nom Silkan ibn Salama ibn Waqsh ibn Zaghba ibn Za'ura' ibn Abd al-Ashhal, l'Awsi Ashhali, frère de Salama ibn Waqsh ; on disait aussi que son nom était Sa'd et Silkan un surnom, bien qu'il soit célèbre sous sa kunya. {cite:ibn-hajar-isaba p.1778}
+Abu Na'ila al-Ansari, son nom était Salkan ibn Salama ibn Waqsh ibn Zughbah ibn Za'ura ibn Abd al-Ashhal, al-Awsi al-Ashhali, frère de Salamah ibn Waqsh ; on dit aussi que son nom était Sa'd, Salkan était un surnom, et qu'il était célèbre pour sa kunya. {cite:ibn-hajar-isaba p.1778}
 
-## Son palmarès
-Il est mentionné dans le Sahih dans l'affaire de l'assassinat de Ka'b ibn al-Ashraf, faisant partie de ceux envoyés contre lui ; il assista à Uhud et à d'autres batailles, fut poète et comptat parmi les archers renommés. {cite:ibn-hajar-isaba p.1778}
+## Témoins et Leurs Poèmes
+Sa mention est bien établie dans le Sahih concernant l'histoire du meurtre de Ka'b ibn al-Ashraf, et il faisait partie de ceux qui se sont opposés à lui ; il a été témoin d'Uhud et d'autres. Il était poète et l'un des archers mentionnés plus tôt. {cite:ibn-hajar-isaba p.1778}

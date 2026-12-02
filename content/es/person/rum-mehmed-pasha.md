@@ -2,11 +2,11 @@
 id: person/rum-mehmed-pasha
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/rum-mehmed-pasha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/rum-mehmed-pasha.md}
 ---
 ## Resumen
-Rum Mehmed Pasha, visir de [[person/mehmed-ii|Mehmed II]] {cite:dawlat-uthmaniyya-salabi p. 139}.
+Rum Muhammed Pasha, [[person/mehmed-ii|Fatih Mehmed]]'in {cite:dawlat-uthmaniyya-salabi p. 139} Uno de los ministros.
 
-## Las deportaciones de Karaman
-Al-Salabi relata que cuando Mehmed anexó el emirato Karamanid y ordenó el traslado de sus artesanos a Constantinopla, Rum Mehmed Pasha perjudicó a los deportados, entre ellos eruditos y hombres de mérito como Ahmad Çelebi ibn Amir Ali; cuando el sultán se enteró de ello, se disculpó con el erudito y lo devolvió a él y a sus compañeros a casa con honores {cite:dawlat-uthmaniyya-salabi p. 139}.
+## El caso del pueblo de Konya
+Al-Sallabi relata que cuando el conquistador anexionó el Emirato de Karman al Estado, ordenó el traslado de trabajadores y artesanos a Constantinopla. Los romanos presionaron al pueblo de Muhammad Pasha en este asunto, incluidos algunos eruditos y figuras virtuosas como el sultán sultán Emir Ali. Cuando el conquistador se enteró de su orden, le pidió disculpas y lo envió de vuelta a su tierra natal honrado y honrado junto con sus compañeros {cite:dawlat-uthmaniyya-salabi p. 139}.

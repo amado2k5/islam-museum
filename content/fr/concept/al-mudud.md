@@ -1,12 +1,16 @@
 ---
 id: concept/al-mudud
 lang: fr
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/concept/al-mudud.md}
 ---
 
-Al-Jamzuri divise le madd en original et dérivé : l'original, dit naturel, ne dépend d'aucune cause et sans lui les lettres ne se tirent pas — deux temps; « toute lettre autre qu'un hamza ou un sukun venant après un madd est naturelle » {cite:ar-wikisource}.
+## La première division
+Al-Jamzuri dit : « le madd est original et dérivé ; appelons le premier le naturel — ce qui s'arrête sans cause et sans lequel les lettres ne peuvent être tracées » : le madd naturel est deux points, la lettre ne peut se passer de lui et n'est pas allongée pour une cause — « toute lettre autre qu'un hamza ou un sukun qui vient après un madd est naturelle » {cite:ar-wikisource}.
 
-Le dérivé dépend d'une cause — hamza ou sukun; ses lettres sont les trois de «نوحيها», et le lin exige une voyelle ouverte avant lui. Le madd a trois statuts {cite:ar-wikisource}: le wajib, quand le hamza suit la lettre de madd dans un même mot — le muttasil; le ja'iz, quand un mot les sépare — le munfasil, et avec lui le madd 'arid du sukun de pause et le madd badal où le hamza précède le madd; et le lazim, quand le sukun est originel, en liaison comme en pause, après le madd.
+## Les dérivés et ses décisions
+Le madd dérivé dépend d'une cause telle qu'un hamza ou un sukun ; ses lettres sont les trois rassemblées dans « نوحيها », et le lin parmi elles nécessite une voyelle ouverte avant celle-ci. Le madd a trois règles {cite:ar-wikisource}: le wajib, lorsqu'un hamza suit la lettre madd dans un seul mot — le muttasil ; le ja'iz, lorsqu'un mot les sépare — le munfasil, et avec lui le madd 'arid pour le sukun arrêté et le madd badal où le hamza précède le madd ; et le lazim, lorsque le sukun est original, dans l'union et l'arrêt, après le madd.
 
-Le lazim a quatre divisions : lié au mot (kalimi) et lié à la lettre (harfi), chacun muthaqqal avec idgham ou mukhaffaf sans; le harfi se trouve en tête de huit sourates rassemblées dans «كم عسل نقص» et dans les quatorze lettres initiales de «صله سحيرًا من قطعك» {cite:ar-wikisource}. Dans la Jazariyya, le chapitre du madd et du qasr range le madd en lazim, wajib, ja'iz et qasr {cite:ar-wikisource}.
+## Le lazim et les ouvertures
+Le lazim comporte quatre divisions : relié par mot (kalimi) et relié par lettres (harfi), chacune soit muthaqqal avec idgham, soit mukhaffaf sans cela. Le harfi apparaît aux têtes de huit sourates rassemblées dans « كم عسل نقص », et dans les quatorze lettres d'ouverture rassemblées en « صله سحيرًا من قطعك » {cite:ar-wikisource}. Dans le Jazariyya, le madd apparaît sous forme de lazim, wajib, ja'iz et qasr dans le chapitre de madd et qasr {cite:ar-wikisource}.

@@ -1,14 +1,15 @@
 ---
 id: concept/dibaj
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/dibaj.md}
 ---
 ## موجز
-الديباج ضرب من الثياب سداه ولحمته من الإبريسم، أي الحرير الطبيعي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
-وأحكامه في الجملة أحكام الحرير، ولم يذكر الفقهاء أحكاما خاصة به إلا في بعض الفروع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+ديباج هو نوع من الأقمشة التي يصنع السدى واللحمة من الحرير، أي الحرير الطبيعي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+قواعدها العامة هي قواعد الحرير، ولا يقدم الفقهاء قواعد منفصلة عنها، إلا في حالات معينة محددة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
 
-## الاستجمار به
-يكره الحنفية الاستجمار بخرقة الديباج لما فيه من إفساد المال من غير ضرورة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
-وجوز الشافعية ذلك حتى للرجال، لأن الاستجمار به لا يعد استعمالا له في العرف. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
-وللتفصيل ينظر مادة الحرير. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+## المسح بالديباج
+لا يحبون الحنفيون مسح أنفسهم بقطعة من الدباج، لأنه يهدر البضائع بلا داع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+حتى الشافعيون يسمحون به للرجال، لأن هذا الاستخدام لا يعتبر ممارسة عادية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}
+ستجد المزيد من التفاصيل في المقال المخصص للحرير. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}

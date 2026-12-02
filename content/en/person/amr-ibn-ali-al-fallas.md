@@ -1,11 +1,12 @@
 ---
 id: person/amr-ibn-ali-al-fallas
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/amr-ibn-ali-al-fallas.md}
 ---
 ## Overview
-Amr ibn Ali ibn Bahr, Abu Hafs, the water-carrier al-Fallas, was a scholar from Basra. He settled in Baghdad and died at Surra man Ra'a (Samarra) in 249 AH, 864 CE; al-Zirikli gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}.
+Amr ibn Ali ibn Bahr, Abu Hafs, water carrier al-Fallas, was a scholar originally from Basra. He settled in Baghdad and died in Surra man Ra'a (Samarra) in 249 H, 864 AD. ; al-Zirikli does not give a year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}.
 
-## His standing in hadith and his works
-He was among the reliable memorisers of hadith, and al-Zirikli says that among the hadith people there are those who rank him above Ibn al-Madini, without naming any {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}. He wrote a "Musnad", a work on defects, "al-'Ilal", a "Ta'rikh" and a book of Qur'anic commentary, "al-Tafsir" {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}.
+## His place in hadiths and his works
+He was among the reliable memorizers of hadiths, and al-Zirikli states that among the hadiths, there are those that place him above Ibn al-Madini, without citing any {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}. He wrote a "Musnad," a work on defects, "al-'Ilal," a "Ta'rikh," and a book of Quranic commentaries, "al-Tafsir." {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}.

@@ -2,14 +2,15 @@
 id: concept/asbab-al-malinkhuliya-al-dimaghiyya
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asbab-al-malinkhuliya-al-dimaghiyya.md}
 ---
 
-## مادے کے بغیر
-یا تو ایسی سرد خشک بدمزاجی سے ہے جس میں کوئی مادہ نہیں، جو دماغ کے جوہر اور روشن روح کے مزاج کو تاریکی کی طرف لے جاتی ہے {cite:canon-ibn-sina-print-v2 p.103}۔
+## بغیر مواد کے
+یا تو یہ سرد، خشک، خراب موڈ سے آتا ہے جو بغیر مادے کے دماغ کے مادے اور ہوا کی روشن فطرت کو تاریکی میں لے جاتا ہے {cite:canon-ibn-sina-print-v2 p.103}
 
-## مادے کے ساتھ
-یا مادے کے ساتھ ہے: مادہ رگوں میں ہو جو کسی اور جگہ سے آیا ہو، یا ان میں جلنے یا گدلا ہونے سے سیاہی میں بدل گیا ہو، اور یہی زیادہ ہے؛ یا مادہ دماغ کے جرم میں رچا ہو؛ یا اپنی کیفیت اور جوہر سے دماغ کو نقصان دے اور اس کے بطون میں آ پڑے {cite:canon-ibn-sina-print-v2 p.103}۔
+## مضمون کے ساتھ
+یا نالیوں میں کوئی مادہ جو کسی اور جگہ سے آیا ہو، یا اندر سے سیاہ ہو جائے کیونکہ ان میں موجود مواد جلنے یا دھندلا ہونے کی وجہ سے سب سے زیادہ ہوتا ہے؛ یا وہ مادہ دماغ کے جسم میں جذب ہو جائے؛ یا اپنی خصوصیات اور جوہر سے دماغ کو نقصان پہنچائے اور اس کی گہائیوں میں بہا دے ⁦(پٹن)⁩ {cite:canon-ibn-sina-print-v2 p.103}
 
-## صرع سے منتقل ہونا
-اور یہ اکثر صرع سے منتقل ہو کر آتا ہے {cite:canon-ibn-sina-print-v2 p.103}۔
+## مرگی سے منتقلی
+اسے اکثر مرگی کے انتقال کے طور پر سمجھا جاتا ہے {cite:canon-ibn-sina-print-v2 p.103}

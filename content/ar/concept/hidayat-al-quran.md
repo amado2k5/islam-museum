@@ -1,14 +1,15 @@
 ---
 id: concept/hidayat-al-quran
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/hidayat-al-quran.md}
 ---
 ## موجز
-الغاية الأولى للتفسير في تصور [[person/rashid-rida|محمد رشيد رضا]]: أن يُفهم القرآن بوصفه دين هداية يرشد الناس إلى سعادتهم في الدنيا والآخرة. يقرر هذا في مقدمة تفسيره، ويقول إن الكلام في البلاغة والإعراب والقصص والفقه والكلام تابع لهذه الغاية أو وسيلة إليها. {cite:tafsir-manar-v01 p.21}
+الهدف الأول من التفسير، في رأي [[person/rashid-rida|محمد رشيد رضا]]، وهو أن يفهم القرآن كدين هداية يقود الناس إلى سعادتهم في هذا العالم والآخرة. يذكر ذلك في مقدمة شرحه، ويقول إن مناقشة البلاغة والقواعد والقصص والفقه واللاهوت تتبع هذا الهدف أو تخدمه {cite:tafsir-manar-v01 p.21}.
 
-## تعريف التفسير المقصود
-يميّز رضا بين تفسير جاف يقصد حل الألفاظ وإعراب الجمل، وتفسير يستجمع الشروط ليُستعمل في غايته، وهي فهم المراد وحكمة التشريع على وجه يجذب الأرواح إلى العمل. ويعدّ الثاني فرض كفاية. {cite:tafsir-manar-v01 p.25} {cite:tafsir-manar-v01 p.26}
+## نوع التفسير المقصود
+يميز رضا بين التفسير الجاف الذي يهدف فقط إلى حل معاني الكلمات وتحليل الجمل، والتفسير الذي يجمع الشروط المطلوبة ليؤدي غرضه، وهو نقل المعنى المقصود وحكمة التشريع بطريقة تجذب القلوب للعمل. يعتبر النوع الثاني التزاما جماعيا {cite:tafsir-manar-v01 p.25} {cite:tafsir-manar-v01 p.26}.
 
-## رأي محمد عبده
-ينقل رضا عن [[person/muhammad-abduh|أستاذه محمد عبده]] أن الاهتداء بالقرآن هو الغرض الأول من قراءة التفسير. {cite:tafsir-manar-v01 p.26}
+## وجهة نظر محمد عبده
+يقتبس رضا معلمه [[person/muhammad-abduh|محمد عبده]] أن التوجيه بالقرآن هو الغرض الأساسي من قراءة التفسير {cite:tafsir-manar-v01 p.26}.

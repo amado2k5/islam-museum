@@ -2,10 +2,11 @@
 id: event/death-al-kulayni-329
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/death-al-kulayni-329.md}
 ---
 ## خلاصہ
-کلینی بغداد میں 328/939-40ء یا 329/940-41ء میں فوت ہوا؛ دائرۃ المعارفِ اسلام دوسری تاریخ کو رجحان دیتی ہے کیونکہ [[person/shaykh-al-tusi|طوسی]] نے — اپنی پہلی فہرست میں 328 لکھنے کے بعد — بعد کی رجال میں شعبان 329/مئی 941ء مقرر کیا {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}۔
+الکلینی 328/939-40 یا 329/940-41 میں بغداد میں وفات پا گئے؛ IS2 دوسرے آپشن کی طرف مائل ہے، کیونکہ [[person/shaykh-al-tusi|الطوسی]] — فہرست کے پہلے سال میں 328 کا حوالہ دینے کے بعد، واضح کیا گیا ہے کہ یہ شعبان 329/مئی 941 ہے ان کے بعد کے حصے میں {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
 
-## جنازہ اور قبر
-نمازِ جنازہ امامی حسنی [[person/abu-qirat-muhammad-ibn-jafar|ابو قیراط محمد بن جعفر]] نے پڑھائی اور وہ بابِ کوفہ کے قریب دفن ہوا؛ تاریخِ اسلام اسے 329 کی تراجم میں لاتی ہے: «وہ بغداد میں تھا اور وہیں فوت ہوا، اور اس کا قبر ظاہر ہے جس پر لوح ہے» {cite:encyclopaedia-of-islam-2 vol. 5 p. 401} {cite:tarikh-islam-dhahabi p. 250}۔
+## تدفین اور قبر
+نماز جنازے کی قیادت امام حسنی نے کی [[person/abu-qirat-muhammad-ibn-jafar|ابو قرات محمد ابن جعفر]]، اور باب الکوفہ کے قریب دفن ہوئے؛ اسلامی تاریخ میں ان کا ذکر سال 329 میں ملتا ہے: "وہ بغداد میں تھے اور وہیں وفات پا گئے، اور ان کی قبر، جو ایک تختی سے ڈھکی ہوئی ہے، اب بھی نظر آتی ہے۔" {cite:encyclopaedia-of-islam-2 vol. 5 p. 401} {cite:tarikh-islam-dhahabi p. 250}.

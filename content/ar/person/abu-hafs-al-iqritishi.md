@@ -1,14 +1,15 @@
 ---
 id: person/abu-hafs-al-iqritishi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abu-hafs-al-iqritishi.md}
 ---
-## موجز
-أبو حفص الإقريطشي هو عمر بن عيسى الأندلسي. غزا إقريطش ⁦(كريت)⁩ في خلافة المأمون. {cite:futuh-buldan-maarif-1407 p.330}
+## نظرة عامة
+أبو حفص الإقرتيشي، أي عمر بن عيسى الأندلسي. قاد حملة في كريت ⁦(إقرتيش)⁩ تحت خلافة المأمون. {cite:futuh-buldan-maarif-1407 p.330}
 
-## فتح إقريطش
-افتتح حصناً واحداً ونزله، ثم لم يزل يفتح شيئاً بعد شيء حتى لم يبقَ فيها أحد من الروم، وأخرب حصونهم. هذا ما يرويه البلاذري، وهو يتصل بـ[[event/conquest-of-iqritish|فتح إقريطش]]. {cite:futuh-buldan-maarif-1407 p.330}
+## غزو كريت
+استولى على حصن واستقر هناك، ثم استمر في غزو شيء تلو الآخر حتى لم يبق أي بيزنطيين على الجزيرة، ودمر حصونهم. هذا ما يروي البلضوري، ويرتبط به [[event/conquest-of-iqritish|غزو كريت]]. {cite:futuh-buldan-maarif-1407 p.330}
 
 ## ملاحظات للباحثين
-- مصدر الصفحة واحد هو فتوح البلدان؛ يحتاج إلى مصدر إضافي، ولا تتوفر تواريخ دقيقة.
+- مصدر هذه الصفحة فريد من نوعه، وهو "فتوح البلدان"؛ هناك حاجة إلى مصدر ثان، ولا يوجد تاريخ دقيق متاح.

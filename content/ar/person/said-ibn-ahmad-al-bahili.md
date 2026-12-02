@@ -1,14 +1,15 @@
 ---
 id: person/said-ibn-ahmad-al-bahili
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/said-ibn-ahmad-al-bahili.md}
 ---
-## موجز
-سعيد بن أحمد بن سعيد بن سلم الباهلي، متقدم الباهليين. {cite:muntazam-ibn-al-jawzi p.100}
+## نظرة عامة
+سعيد بن أحمد بن سعيد بن سالم البهيلي، أبرز البهلة {cite:muntazam-ibn-al-jawzi p.100}.
 
-## الخبر
-كان الباهليون قد طمعوا في البطائح بعد خروج الزنج منها، وأظهروا فيها الفساد بحسب الرواية. فقُبض عليه ونُقل إلى بغداد. أمر المعتمد على الله أن يُضرب سبعمائة سوط، فضُرب وصُلب في ربيع الآخر سنة 258هـ. فانضم بقية رؤسائهم إلى الزنج. {cite:muntazam-ibn-al-jawzi p.100}
+## التقرير
+وفقا للرواية، أصبح البحيلا جشعين في المستنقعات بعد أن تخلى عنها الزنج، وزرع الفساد هناك. تم أسره وأخذ إلى بغداد. أمر المعتميد بأن يوجه له سبعمائة جلدة؛ وجلد وصلب في ربيع الأخير عام 258 ه. ثم انضم بقية قادته إلى الزنج {cite:muntazam-ibn-al-jawzi p.100}.
 
 ## ملاحظات للباحثين
-- الخبر من «المنتظم» وحده. يحتاج إلى مصدر إضافي.
+- الرواية مأخوذة فقط من المنتضم. هناك حاجة إلى مصدر إضافي.

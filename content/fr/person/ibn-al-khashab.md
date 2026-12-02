@@ -2,11 +2,11 @@
 id: person/ibn-al-khashab
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-khashab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/ibn-al-khashab.md}
 ---
-## Vue d'ensemble
-Abu'l-Hasan Ibn al-Khashshab le Lecteur — doucement voix, excellent dans la récitation ; élève d'Abu Bakr Ibn al-Adami, célèbre pour sa magnifique récitation, et sur lui Abu'l-Husayn Ibn al-Raffa' fut instruit. {cite:muntazam-ibn-al-jawzi j.7 p.228}
+## Résumé
+Abu al-Hasan ibn al-Khashab était un lecteur, doté d'une belle voix et d'une prononciation exquise ; il fut l'élève d'Abu Bakr ibn al-Adami, connu pour sa prononciation remarquable, et Abu al-Husayn ibn al-Rifa' fut instruit en conséquence. {cite:muntazam-ibn-al-jawzi j.7 p.228}
 
-## Mort sur le mushaf
-Une nuit vigilante dans la mosquée Rusafa, il récita [[passage/quran-57-16|le verset de la sourate al-Hadid]], s'évanouit, dit « Oui, le moment est venu », puis resta assis à pleurer longuement et tomba dans un long silence — et lorsqu'ils le déplacèrent, il était mort. {cite:muntazam-ibn-al-jawzi j.7 p.228}
+## Sa mort dans le Coran
+Il a lu plusieurs nuits de sa vie à la mosquée Al-Rusafa [[passage/quran-57-16|un vers de la sourate Al-Hadid]], le trouva sur le canapé, et dit : Oui, le verset est arrivé. Puis il s'assit et pleura longuement, resta silencieux un long moment, puis bougea et se retrouva morte. {cite:muntazam-ibn-al-jawzi j.7 p.228}

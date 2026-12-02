@@ -1,14 +1,15 @@
 ---
 id: concept/baliladj
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/baliladj.md}
 ---
-
 ## الماهية والاختيار
-قريب الطبع من الأملج، ولبّه حلو قريب من البندق {cite:canon-ibn-sina-print-v1 p.398}.
+قريب من الميروبولانيس بطبيعته؛ لوزها حلو ويشبه البندق {cite:canon-ibn-sina-print-v1 p.398}.
 
 ## الطبع والأفعال
-بارد في الأولى يابس في الثانية {cite:canon-ibn-sina-print-v1 p.398}. فيه قوة جلاءة ملطفة، وقوة قابضة {cite:canon-ibn-sina-print-v1 p.398}.
+بارد من الدرجة الأولى وجاف من الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.398}. له خصائص تطهير خفيفة وقابض {cite:canon-ibn-sina-print-v1 p.398}.
 
 ## المنافع بحسب الأعضاء
-أعضاء الغذاء: يقوّي المعدة بالدبغ والجمع، وينفع من استرخائها ورطوبتها، ولا شيء أدبغ للمعدة منه {cite:canon-ibn-sina-print-v1 p.398}. أعضاء النفض: ربما عقل البطن، وعند بعضهم يليّن فقط، وهو الظاهر، وهو نافع للمعي المستقيم والمقعدة جداً {cite:canon-ibn-sina-print-v1 p.398}.
+الأعضاء الغذائية: تقوي المعدة عن طريق التسمير والشد، مما يساعد على مقاومة ترهلها ورطوبتها؛ لا شيء سيدبرنه بشكل أفضل {cite:canon-ibn-sina-print-v1 p.398}. الأعضاء الإخراجية: أحيانا تشد البطن؛ وبحسب البعض، فهي فقط تليينه، وهو رأي يعتبره الكتاب واضحا؛ سيكون مفيدا جدا للمستقيم والشرج {cite:canon-ibn-sina-print-v1 p.398}.

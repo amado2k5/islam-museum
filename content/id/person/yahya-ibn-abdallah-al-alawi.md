@@ -2,10 +2,11 @@
 id: person/yahya-ibn-abdallah-al-alawi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/yahya-ibn-abdallah-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/yahya-ibn-abdallah-al-alawi.md}
 ---
-## Ringkasan
-Yahya ibn Abdullah ibn Hasan al-Alawi Hasani. Menurut al-Suyuti, Abdullah ibn Mus'ab al-Zubayri mengarang dirinya menurut al-Rashid bahwa ia mengundangnya keluar, sehingga ia menyambutnya di hadapan al-Rashid, dan al-Zubayri meninggal hari itu juga. Ia adalah pihak dalam [[event/yahya-zubayri-mubahala|mubahala]]. {cite:tarikh-khulafa-minhaj-1434 p.460-461}
+## Ikhtisar
+Yahya ibn Abdullah ibn Hasan al-Alawi, salah satu dari dua ulama Hasan al-'Ilad. Al-Suyuti menyebutkan bahwa Abdullah ibn Mus'ab al-Zubayri mencemarkan reputasinya di hadapan al-Rashid, dengan alasan bahwa ia memanggilnya untuk bangkit. Yahya menantangnya di hadapan al-Rashid, dan al-Zubayri meninggal pada hari yang sama. Ia adalah pihak dalam [[event/yahya-zubayri-mubahala|Mubhala]] {cite:tarikh-khulafa-minhaj-1434 p.460-461}.
 
-Bersama al-Mas'udi ia pergi ke Daylam mencari perlindungan, tetapi pemilik Daylam, gubernur al-Rashid, menjualnya seharga seratus ribu dirham dan dibunuh. Diceritakan bahwa ia dilempar ke kolam di mana ternak kelaparan, sehingga mereka menahan diri untuk tidak makan, kemudian sudut yang terbuat dari plester dan batu dibangun di atasnya saat ia masih hidup. {cite:muruj-al-dhahab p.330}
+## Kematiannya
+Al-Mas'udi menyebutkan bahwa ia pergi ke Al-Daylam untuk mencari perlindungan, dan Sayyid Al-Daylam menjualnya kepada agen Al-Rashid seharga seratus ribu dirham, sehingga ia tewas. Ia juga menyebutkan bahwa ia dilempar ke kolam bersama binatang mangsa yang lapar, namun mereka dicegah untuk memakannya. Kemudian sebuah sudut dari gipsum dan batu dibangun di atasnya, dan ia masih hidup {cite:muruj-al-dhahab p.330}.

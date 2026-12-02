@@ -2,10 +2,11 @@
 id: place/velez-malaga
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/velez-malaga.md}
 ---
-## موجز
-بلش، یا بلش مالقہ، [[place/malaga|مالقہ]] کے مشرق کے شہروں میں سے ہے۔ یہ قیدی سلطان ابو عبداللہ کی دعوت میں شامل ہوا، تو اس میں صلح کی منادی کی گئی۔ {cite:nafh-tib-maqqari p.520}
+## جائزہ
+ویلیز-مالاگا، یا بالا مالاگا، ان شہروں میں سے ایک ہے جو مشرق میں واقع ہے [[place/malaga|مالاگا]]. انہوں نے قیدی سلطان ابو عبداللہ کی پکار پر جواب دیا، جنہوں نے وہاں امن کا اعلان کیا۔ {cite:nafh-tib-maqqari p.520}
 
-## آخری محاصرہ
-مقری بیان کرتے ہیں کہ قشتالہ کے حاکم نے ربیع الثانی سنہ 892 ہجری میں اس کا خشکی اور سمندر دونوں جانب سے محاصرہ کیا۔ غرناطہ میں بغاوت کی خبر کے سبب امدادی لشکر مقابلے سے پہلے ہی شکست کھا گیا۔ اس کے باشندے جمعہ کے دن، جمادی الاولیٰ کی دسویں تاریخ کو امان پر نکلے، اور مالقہ کے مشرق کے علاقے اور حصنِ قمارش نے اطاعت قبول کر لی۔ {cite:nafh-tib-maqqari p.523}
+## آخری نشست
+المقری ذکر کرتا ہے کہ کاسٹائل کے سید نے 2 ربیع کو 892 ہجری میں مالاگا کا زمینی اور سمندری محاصرہ کیا۔ امدادی فوج جنگ شروع ہونے سے پہلے ہی شکست کھا گئی، جب اسے غرناطہ کی بغاوت کا علم ہوا۔ باشندے جمعہ، 10 جمادہ العوال کو بحفاظت واپس چلے گئے اور مالاگا کے مشرق میں علاقوں اور قمریش قلعہ فتح کر لیا۔ {cite:nafh-tib-maqqari p.523}

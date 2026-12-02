@@ -1,26 +1,28 @@
 ---
 id: concept/fanidh
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/fanidh.md}
 ---
 
 ## الماهية
-هو عصارة قصب مطبوخة إلى أن يثخن ويعمل منه الفانيذ، ويكون ذلك ببلاد مكران من ناحية كرمان ويحمل من ثم إلى البلاد، ولا يعمل الفانيذ إلا في بلاد مكران لا غير {cite:canon-ibn-sina-print-v1 p.624}
+هو عصير القصب المطهو حتى يثخن، ويصنع منه الفنيد؛ يتم ذلك في أرض مكران في منطقة كرمان وينقل من هناك إلى الأراضي، ويتم صنع الفنيد فقط في أرض مكران ولا في أي مكان آخر {cite:canon-ibn-sina-print-v1 p.624}
 
 ## الاختيار
-أجوده الأبيض الرقاق الحراني {cite:canon-ibn-sina-print-v1 p.624}
+الأفضل هو الحراني الأبيض الرقيق {cite:canon-ibn-sina-print-v1 p.624}
 
 ## الطبع
-حار رطب في الأولى خصوصا الأبيض فهو أرطب {cite:canon-ibn-sina-print-v1 p.624}
+دافئ ورطب من الدرجة الأولى، خاصة الأبيض الذي يكون أكثر رطوبة {cite:canon-ibn-sina-print-v1 p.624}
 
 ## الأفعال والخواص
-أغلظ من السكر وأحر بكثير {cite:canon-ibn-sina-print-v1 p.624}
+أكثر سمكا من السكر وأكثر حرارة بكثير {cite:canon-ibn-sina-print-v1 p.624}
 
 ## أعضاء الصدر
 جيد للسعال {cite:canon-ibn-sina-print-v1 p.624}
 
 ## أعضاء النفض
-مليّن للبطن {cite:canon-ibn-sina-print-v1 p.624}
+إنه يلين الأمعاء {cite:canon-ibn-sina-print-v1 p.624}
 
-## الرحم والطمث والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أنه ينفع من برد الرحم والأمعاء {cite:canon-ibn-sina-print-v1 p.624}
+## الرحم، الحيض، والرغبة ⁦(قائمة كتب معنونة حسب تقدير المؤسس)⁩
+يذكر الكتاب أنه مفيد للبرد في الرحم والأمعاء {cite:canon-ibn-sina-print-v1 p.624}

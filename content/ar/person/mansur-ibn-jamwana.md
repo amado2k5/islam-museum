@@ -1,14 +1,18 @@
 ---
 id: person/mansur-ibn-jamwana
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/mansur-ibn-jamwana.md}
 ---
-## موجز
-منصور بن جاونة بن الحارث العامري من قيس، وإليه نسب حصن منصور. {cite:futuh-buldan-maarif-1407 p.271}
 
-يروي البلاذري أنه تولى بناء الحصن وإصلاحه، وأقام فيه أيام مروان بجند كثيف من أهل الشام والجزيرة ليرد العدو. ثم كان على أهل الرها حين امتنعوا في أول الدولة العباسية، فحصرهم المنصور فهرب، ثم أمن فظهر. {cite:futuh-buldan-maarif-1407 p.271}
+## نظرة عامة
+منصور بن جموانه بن الحارث العامري من قيس، الذي استمد قلعة منصور اسمها منها. {cite:futuh-buldan-maarif-1407 p.271}
 
-ولاه عبد الله بن علي شرطته يوم خلعه. فلما هرب عبد الله إلى البصرة استخفى منصور، ثم دل عليه سنة 141هـ فقتله المنصور بالرقة. وقيل: وجدت له كتب إلى الروم، فضربت عنقه بالرقة. {cite:futuh-buldan-maarif-1407 p.271}
+## الحصن
+يقول البلذوري إنه تولى بناء وإصلاح القلعة، وأقام فيها في أيام مروان مع جيش كبير من سكان سوريا والجزيرة لصد العدو. ثم كان فوق أهل الرهان عندما رفضوا في الأيام الأولى للدولة العباسية؛ حاصرهم المنصور، فهرب، ثم خرج بأمان وظهر. {cite:futuh-buldan-maarif-1407 p.271}
 
-انظر [[event/killing-of-mansur-ibn-jamwana|مقتل منصور بن جاونة]].
+## وفاته
+عينه عبد الله بن علي على شرطته في اليوم الذي عزله فيه. عندما هرب عبد الله إلى البصرة، اختبأ المنصور، ثم تم تسليمه في عام 141 ه، وقتل المنصور المنصور في الرقة. ويقال أيضا إنه وجدت رسائل إلى الرومان معه، وضرب عنقه في الرقة. {cite:futuh-buldan-maarif-1407 p.271}
+
+انظر [[event/killing-of-mansur-ibn-jamwana|قتل منصور بن جموانه]].

@@ -2,17 +2,12 @@
 id: building/pest-grand-mosque-inner-city-church
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 70-71"
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/pest-grand-mosque-inner-city-church.md}
 ---
 ## جائزہ
-پیشت میں الزبتھ پل کے پاس کنواری مریم کا گرجا عثمانی دور میں «کبیر» ⁦(بڑی)⁩ مسجد کہلاتا تھا؛ قلعہ فتح کرنے کے بعد سلیمان قانونی کے نام مسجد بننے پر اس میں ایک مینار جوڑا گیا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
+بیسٹ میں ازابیل پل کے ساتھ واقع بلیسڈ ورجن مریم کا چرچ عثمانی دور میں عظیم مسجد ⁦(کبیر)⁩ کے نام سے جانا جاتا تھا؛ قلعے کی فتح کے بعد سلیمان اعظم کے نام پر مسجد میں تبدیل ہونے کے بعد مینار بھی بنایا گیا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
 
 ## تاریخ
-عثمانی حکومت ختم ہونے پر مینار ڈھا کر اسے پھر گرجا بنا دیا گیا؛ اندر مسجد کے زمانے کی ایک محراب اور حالیہ مرمت میں سامنے آنے والی ہاتھ کی لکھی تحریر «اللہ، محمد، علی» ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
+جب عثمانی حکومت ختم ہوئی تو مینار کو گرا کر دوبارہ چرچ بنا دیا گیا؛ اس کے اندر مسجد کے زمانے کا محراب اور جدید بحالی کے دوران دریافت ہونے والا ہاتھ سے بنایا گیا کتبہ ہے، جس پر "اللہ، محمد، علی" لکھا ہوا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}

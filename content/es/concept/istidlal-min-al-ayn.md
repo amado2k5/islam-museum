@@ -2,15 +2,15 @@
 id: concept/istidlal-min-al-ayn
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/istidlal-min-al-ayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/istidlal-min-al-ayn.md}
 ---
 
 ## Lo que indica el ojo
-La inferencia del ojo en general proviene del estado de sus vasos, su pesadez y ligereza, su color, ya sea amarillo, opaco, plomizo o rojo, y el estado de su tacto, y todo esto se acerca mucho en indicación a lo que hay en el cerebro mismo {cite:canon-ibn-sina-print-v2 p.20}
+La inferencia del ojo en general se hace a partir del estado de sus vasos, su pesadez y ligereza, su color—ya sea amarillo, opaco, plomo o rojo—y el estado de su textura, y todo esto está estrechamente relacionado con lo que hay en el propio cerebro {cite:canon-ibn-sina-print-v2 p.20}
 
-La sequedad ocular puede indicar sequedad cerebral, y el flujo de reuma y lágrimas, cuando no hay molestias en el ojo mismo, indica humedad en la parte frontal del cerebro {cite:canon-ibn-sina-print-v2 p.20} Los vasos grandes del ojo en enfermedades calientes indican ardor en el cerebro y su inflamación, especialmente cuando el flujo proviene de uno de los dos ojos {cite:canon-ibn-sina-print-v2 p.20} Cuando un reuma como una telaraña comienza a cubrir la pupila y luego se acumula, el momento de la muerte está cerca {cite:canon-ibn-sina-print-v2 p.20}
+El ojo seco puede indicar sequedad cerebral, y la secreción de las lágrimas, en ausencia de cualquier otra condición ocular, indica humedad en la parte frontal del cerebro {cite:canon-ibn-sina-print-v2 p.20}. Los vasos oculares dilatados, en las enfermedades inflamatorias oculares, indican ardor cerebral y edema cerebral, especialmente si la secreción proviene solo de un ojo {cite:canon-ibn-sina-print-v2 p.20}. Cuando un flujo de secreción, como una telaraña, empieza a cubrir la pupila y luego se acumula, la muerte está cerca {cite:canon-ibn-sina-print-v2 p.20}.
 
-El ojo que permanece abierto y no parpadea, como puede ocurrir en qaranitus y a veces en letargo, indica, cuando el poder se disuelve, una gran aflicción en el cerebro {cite:canon-ibn-sina-print-v2 p.20} Uno que parpadea mucho indica ardor, calor y locura {cite:canon-ibn-sina-print-v2 p.20} Uno que mantiene su mirada fija en un punto, el ojo de quien tiene birsam, indica obsesión y melancolía {cite:canon-ibn-sina-print-v2 p.20} De sus movimientos se infieren las imaginaciones del cerebro, de las creencias de ira, pena, miedo y amor {cite:canon-ibn-sina-print-v2 p.20}
+El ojo que permanece abierto y no parpadea, como puede ocurrir en el qaranitis y a veces en la letargo, indica, cuando la fuerza se disuelve, una gran afección en el cerebro {cite:canon-ibn-sina-print-v2 p.20}. Un ojo parpadeando indica quemazón, calor y locura {cite:canon-ibn-sina-print-v2 p.20}. Un ojo que mantiene la mirada fija en un solo punto, el ojo de alguien que sufre de birsam, indica obsesión y melancolía {cite:canon-ibn-sina-print-v2 p.20}. De sus movimientos deducimos los pensamientos del cerebro, creencias de ira, dolor, miedo y amor {cite:canon-ibn-sina-print-v2 p.20}.
 
-La protrusión indica hinchazón o plenitud de los vasos del cerebro, y la pequeñez y el hundimiento indican mucha disolución de la sustancia del cerebro, como ocurre en el insomnio, el qutrub y el amor {cite:canon-ibn-sina-print-v2 p.20} También puede indicar erisipela del cerebro y una erupción en él {cite:canon-ibn-sina-print-v2 p.20}
+La protrusión indica hinchazón o llenitud de los vasos cerebrales, y la pequeñez y la depresión indican una gran disolución de la sustancia cerebral, como ocurre en el insomnio, el cutrub y el amor {cite:canon-ibn-sina-print-v2 p.20}. Esto también puede indicar erisípeles cerebral y una erupción en su interior {cite:canon-ibn-sina-print-v2 p.20}.

@@ -1,18 +1,19 @@
 ---
 id: concept/haqin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/concept/haqin.md}
 ---
 
 ## موجز
 
-الحاقن من يدافع البول، والحاقب من يدافع الغائط، والحازق من يدافعه الريح. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6724}
+الحقن هو من يحمي البول، والسنجاب هو من يحمي الأوساخ، والرياح هو الذي يحمي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6724}
 
-## الحكم التكليفي للصلاة
+## القواعد الإلزامية عن الصلاة
 
-تكره صلاة الحاقن والحاقب عند المالكية والشافعية والحنابلة كراهة تنزيه، وعند الحنفية كراهة تحريم، ويجب قطعها عندهم إن لم يخف فوات الوقت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6725}
+صلاة الرش والرش تكره حسب المالكي والشافعي والحنبلي كراهية للتطهير، بينما حسب الصلاة الحنفية تعتبر الصلاة غير محبوبة لأنها محرمة ويجب أن تقطع وفقا لهم ما لم يمر الوقت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6725}
 
-## قضاء القاضي وفتوى المفتي
+## محاكم القضاة وفتاوى المفتي
 
-يكره للقاضي أن يقضي، وللمفتي أن يفتي، وهو حاقن أو حاقب، فإن حكم وأصاب نفذ حكمه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6726}
+يكره القضاة إصدار القرارات، ويصدر المفتي الفتاوى عندما يصبح المحرر أو القناص؛ وإذا قرروا بشكل صحيح، يتم تنفيذ قرارهم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6726}

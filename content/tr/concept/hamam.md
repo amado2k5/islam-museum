@@ -2,21 +2,21 @@
 id: concept/hamam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/hamam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/hamam.md}
 ---
 
 ## Doğa
 Ünlü bir kuş. {cite:canon-ibn-sina-print-v1 p.492}
 
 ## Baskı
-Yavrular aşırı ısı ve nem alır, belleri daha hafiftir ve yumurtaları çok sıcaktır. {cite:canon-ibn-sina-print-v1 p.492}
+Genç kuşlarda ısı ve fazla nem vardır; içinde büyüyen kuşlar daha hafiftir; yumurtaları ise çok sıcaktır. {cite:canon-ibn-sina-print-v1 p.492}
 
 ## Fiiller ve Özellikler
-Tavuklarda fazla nem koyulaşır. {cite:canon-ibn-sina-print-v1 p.492}
+Küçük çocuklarda fazla nem yoğundur. {cite:canon-ibn-sina-print-v1 p.492}
 
 ## Üyelerin Faydaları
-Baş organları: Güvercin kanı, beyin diyaframından çıkan burun kanamalarını keser. {cite:canon-ibn-sina-print-v1 p.492}
-Gıda organları: Bahisler tavuklara göre daha kolay sindirilir ve daha iyi karıştırılır; özgür olanlar kişniş, salatalık eti ve yağlı yumurta ile yemelidir. {cite:canon-ibn-sina-print-v1 p.492}
-Göz organları: Güvercin gübresi, kornea ülserlerinin çökmesinden kaynaklanan ara sıra beyazlık için faydalıdır. {cite:canon-ibn-sina-print-v1 p.492}
+Baş organları: Güvercin kanı, beyin zarının neden olduğu burun kanamalarını durdurur. {cite:canon-ibn-sina-print-v1 p.492}
+Sindirim organları: Boş kuşlar daha hafif sindirir ve gençlerden daha iyi karışımlar üretir; sıcak ruhlu kuşlar kitapta belirtildiği gibi olgunlaşmamış üzüm, kişniş ve salatalık posası ile yer; yumurtaları ağırdır. {cite:canon-ibn-sina-print-v1 p.492}
+Göz organları: Banyo gübresi, kornea ülserinin iyileşmesini takiben oluşan beyaz lekeye yardımcı olur. {cite:canon-ibn-sina-print-v1 p.492}
 

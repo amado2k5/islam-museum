@@ -2,10 +2,11 @@
 id: event/jahiz-zayyat-fall-233
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/jahiz-zayyat-fall-233.md}
 ---
-## خلاصہ
-بغداد میں جاحظ وزیر محمد بن عبدالملک زیات سے جُڑے؛ جب 233ھ/847ء میں ابن زیات کی گراوٹ ہوئی تو یہ دونوں کے لیے قریباً مہلک ثابت ہونے والی تھی {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}۔
+## جائزہ
+بغداد میں، الخزیاد نے وزیر محمد ابن عبدالملک الزیادا کے قریب گئے؛ جب الزیادہ 233/847 میں اپنی پوزیشن سے گرا تو کہا جاتا ہے کہ اس واقعے کے دونوں افراد کے لیے تقریبا جان لیوا نتائج برآمد ہوئے {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
 
-## ابن زیات کے بعد ان کے سرپرست
-ابن زیات کی گراوٹ کے بعد جاحظ بالترتیب قاضی القضاة احمد بن ابی دؤاد ⁦(متوفی 240ھ/854ء)⁩ اور ان کے بیٹے محمد ⁦(متوفی 239ھ/853ء)⁩، اور آخر میں فتح بن خاقان ⁦(متوفی 247ھ/861ء)⁩ سے وابستہ ہوئے، مگر اپنی مکمل خودمختاری برقرار رکھی — وہ کبھی درباری نہ رہے {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}۔
+## اضافے کے بعد ان کے اسپانسرز
+اضافے کے اسکینڈل کے بعد، الخضاز نے خود کو چیف جج احمد ابن ابی عاد ⁦(وفات 240/854)⁩ اور ان کے بیٹے محمد ⁦(وفات 239/853)⁩ کے تحفظ میں رکھا، اس کے بعد ابن خاکان ⁦(وفات 247/861)⁩ کی فتح میں شامل ہوئے، جبکہ اپنی عظیم آزادی برقرار رکھی؛ وہ کبھی دربار کا حصہ نہیں رہے {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

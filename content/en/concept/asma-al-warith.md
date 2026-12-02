@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-warith
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-warith.md}
 ---
 
-## Overview
-al-Warith — The Inheritor. It is name number 97 in the enumeration of God's most beautiful names in the hadith of Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya devoted a chapter of Jala' al-Afham to explaining these names {cite:jala-afham-ibn-qayyim}.
+## Summary
+Heirs: those who remain after the extinction of the creation who inherits the earth and everything in it. This is the 97th name in the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in the explanation of understanding {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-The name occurs in the Qur'an, among them: [[passage/quran-2-233|2:233]].
+This name appears in verses, including: [[passage/quran-2-233|2:233]].
 
-## In the Sunna
-Abu Hurayra reports: 'God has ninety-nine names — a hundred less one; whoever enumerates them enters Paradise' {cite:sahih-muslim}.
+## Per year
+He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.

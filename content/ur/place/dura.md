@@ -2,10 +2,11 @@
 id: place/dura
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/dura.md}
 ---
 ## خلاصہ
-دورا جنوبی مغربی کنارے کے محافظہ الخلیل کی ایک بستی ہے جو فلسطین کے «تخت کے دیہات» میں سے ایک ہے اور 2013ء سے یونیسکو کی عالمی وراثت کی عارضی فہرست میں شامل ہے۔ اس کی پرانی بستی روایتی پتھر کی بافت اور [[building/al-omari-mosque-dura|عمری مسجد]] کے گرد جمع فعال مکانات کو محفوظ رکھے ہے۔ {cite:unesco-tl-5717-throne-villages} {cite:dura-municipality}
+الدورا جنوبی مغربی کنارے کے ہیبرون گورنریٹ میں واقع ایک شہر ہے، اور یہ فلسطین کے "تخت نشین دیہات" میں سے ایک ہے، جو 2013 سے یونیسکو کی عارضی عالمی ثقافتی ورثہ کی فہرست میں شامل ہے۔ اس کا پرانا شہر روایتی پتھر کے کپڑے اور عملی مکانات کو محفوظ رکھتا ہے جو گرد جمع ہیں [[building/al-omari-mosque-dura|عماری مسجد]]. {cite:unesco-tl-5717-throne-villages} {cite:dura-municipality}
 
-## وراثت اور سجل
-ريواق کے فلسطین کے تاریخی عمارتوں کے سجل میں اس کی کئی قدیم عمارتیں درج ہیں جن میں قدیم کھنڈروں پر قائم عمری مسجد شامل ہے۔ آج بلدیہ «وراثت تمھارے ہاتھوں میں» پروگرام کے تحت پرانی بستی اور بازاروں کی بحالی کی مہمات چلا رہی ہے۔ {cite:riwaq-register} {cite:dura-municipality}
+## ورثہ اور ریکارڈ
+رافاف رجسٹر آف ہسٹورک بلڈنگز ان فلسطین اس کے کئی قدیم عمارتوں کا ریکارڈ رکھتا ہے، جن میں العماری مسجد بھی شامل ہے جو پرانے کھنڈرات پر تعمیر کی گئی ہے۔ آج، میونسپلٹی "ہیریٹیج ان یور ہینڈز" پروگرام کے تحت پرانے شہر کو دوبارہ زندہ کرنے کے لیے اقدامات اور بازاروں کی قیادت کر رہی ہے۔ {cite:riwaq-register} {cite:dura-municipality}

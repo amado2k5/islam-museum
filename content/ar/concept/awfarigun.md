@@ -1,13 +1,14 @@
 ---
 id: concept/awfarigun
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/awfarigun.md}
 ---
-
 ## الماهية والاختيار
-تفسير هذا الاسم عند الكتاب أنه الدادي الرومي {cite:canon-ibn-sina-print-v1 p.380}. وفي هامش المحقق أنه نبات الدازي {cite:canon-ibn-sina-print-v1 p.380}.
+يشرح الكتاب اسمه كما يشرح النرد الروماني {cite:canon-ibn-sina-print-v1 p.380}. تذكر ملاحظة المحرر اسم النبات الدازي {cite:canon-ibn-sina-print-v1 p.380}.
 
 ## الأفعال والخواص
-أعضاء النفض: يدرّ البول، ويدرّ الطمث احتمالاً {cite:canon-ibn-sina-print-v1 p.381}. آلات المفاصل: إذا شُرب أربعين يوماً متوالية أبرأ عرق النسا، على ما يذكره الكتاب {cite:canon-ibn-sina-print-v1 p.381}. الحميات: بزره إذا شُرب يذهب حمّى الربع {cite:canon-ibn-sina-print-v1 p.381}.
+الأعضاء الإخراجية: يقول الكتاب إنها تجعل البول يتدفق وبشكل معتدل الحيض {cite:canon-ibn-sina-print-v1 p.381}. المفاصل: يقول الكتاب إن شربه لمدة أربعين يوما متتالية يعالج عرق النسا {cite:canon-ibn-sina-print-v1 p.381}. الحمى: يقول الكتاب إن بذره، عند شربها، تجعل حمى الكوارت تختفي {cite:canon-ibn-sina-print-v1 p.381}.
 
-إدراج الطمث في هذه المادة رواية من الكتاب، تُعرض على حكم المؤسس، ولا تُعدّ توصية.
+البيان حول القواعد هو قائمة بالكتاب وليس توصية، ويتم تسجيله في انتظار قرار المؤسس.

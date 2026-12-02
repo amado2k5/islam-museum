@@ -2,17 +2,11 @@
 id: building/islamic-center-of-america-dearborn
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/khalidi-donnellon-mosques-usa-canada-catalogue, printed pp. 2, 8"
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/islamic-center-of-america-dearborn.md}
 ---
 ## جائزہ
-ڈیئربورن، مشی گن کا اسلامک سینٹر آف امریکہ 2005ء میں ایلن عباس اور لونا کنسٹرکشن نے پال برٹن اور ڈیوڈ ڈونیلن کے ڈیزائن پر بنایا، جو اس نمائش کے دو مرتبین میں سے ایک ہیں، اور کیٹلاگ اسے امریکہ کی سب سے بڑی مسجد کہتا ہے۔ {cite:khalidi-donnellon-mosques-usa-canada-catalogue credits} {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}
+امریکن اسلامک سینٹر، ڈیئربورن، مشی گن میں 2005 میں ایلن عباس اور لونا کنسٹرکشنز نے پال برٹن اور ڈیوڈ ڈونیلون، جو نمائش کے مصنفین میں سے ایک تھے، کے منصوبوں کی بنیاد پر تعمیر کیا تھا؛ کیٹلاگ میں مسجد کو امریکہ کی سب سے بڑی مسجد کے طور پر پیش کیا گیا ہے۔ {cite:khalidi-donnellon-mosques-usa-canada-catalogue credits} {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}
 
-## عمارت
-کیٹلاگ اسے «درآمد شدہ ڈیزائن» میں رکھتا ہے: اس کے سنہری گنبد، مراکشی محرابیں اور ٹھوس پیتل کے ہلالوں والے دو ایک سو دس فٹ اونچے مینار روایتی اسلامی معماری کی نمائندگی کرتے ہیں، اور مرکزی گنبد تقریباً بیس میٹر بلند ہے۔ {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}
+## معماری
+کیٹلاگ اسے "درآمد شدہ ماڈلز" میں شمار کرتا ہے: سنہری گنبد، مراکشی محرابیں، اور دو مینار جو 110 فٹ بلند ہیں جن کے اوپر ٹھوس تانبے کے ہلال ہیں جو روایتی اسلامی فن تعمیر کی نمائندگی کرتے ہیں، اور مرکزی گنبد تقریبا 20 میٹر بلند ہے۔ {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}

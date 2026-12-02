@@ -1,14 +1,15 @@
 ---
 id: person/muhanna-ibn-sultan-al-yaarubi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhanna-ibn-sultan-al-yaarubi.md}
 ---
 ## نظرة عامة
-مهنا بن سلطان بن ماجد بن مبارك بن بلعرب، ويقال لبلعرب أبو العرب، اليعربي، سادس الأئمة اليعاربة في عمان. يذكر الزركلي وفاته سنة 1133 هـ الموافقة 1720 م ولا يذكر سنة مولده {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+مهنا بن سلطان بن ماجد بن مبارك بن بلعربي ⁦(ويسمى أيضا أبو العرب)⁩، من سلالة يروبي، كان السادس من أئمة يروبي في عمان. يعطي الزركلي وفاته عام 1133 ه، 1720 م، دون سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
 
-## إمامته
-بويع له بحصن الحزم بعد وفاة سلطان بن سيف، ويذكر الزركلي عند هذا الخبر سنة 1131 هـ، وقال إن الناس اطمأنوا في أيامه {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+## أمته
+وقد أقسم الولاء في حصن الحازم بعد وفاة السلطان بن سيف؛ ويذكر الزركلي عام 1131 ه في هذه المرحلة، ويقول إن الناس عاشوا بأمان في أيامه {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
 
-## خروج يعرب بن بلعرب
-خرج عليه يعرب بن بلعرب بن سلطان داعيا إلى إمامة سيف بن سلطان بن سيف، وهو الذي يذكر الزركلي أنه توفي سنة 1155 هـ؛ ولم يثبت له مهنا، فقبض عليه يعرب وقتله {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+## تمرد يعقوب بن بلعربي
+ثار يعقوب بن بلعربي بن سلطان ضده، ودعا إلى إماة سيف بن سلطان بن سيف، الذي تعود وفاته في الزركلي عام 1155 ه. لم يصمد المحانة في موقفه، فقبض عليه يعقوب وقتله {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.

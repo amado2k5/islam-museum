@@ -2,10 +2,11 @@
 id: event/nasai-qutayba-balkh-230
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/nasai-qutayba-balkh-230.md}
 ---
 ## خلاصہ
-احمد بن شعیب نسائی قتیبہ بن سعید ثقفی — بخاری اور مسلم کے شیخ اور خراسان کے محدث، بلخ کے مقیم — کے پاس پندرہ برس کی عمر میں پہنچے اور فرماتے ہیں: «میں ان کے ہاں ایک سال اور دو مہینے رہا» {cite:tazkirat-al-huffaz j.2 p. 617} {cite:tarikh-islam-dhahabi p. 106}۔
+حمد بن شعیب النسائی پندرہ سال کے تھے جب وہ پندرہ سال کے تھے اور انہوں نے کہا: "میں ان کے ساتھ ایک سال اور دو ماہ رہے۔" {cite:tazkirat-al-huffaz j.2 p. 617} {cite:tarikh-islam-dhahabi p. 106}.
 
-## ان کی ترجمہ میں
-ان کے پاس ابن لھیعہ کی احادیث قتیبہ کے واسطے سے لکھی ہوئی تھیں مگر وہ انہیں نہیں پڑھاتے تھے، یہاں تک کہ ابو طالب احمد بن نصر حافظ نے کہا: «نسائی جیسی برداشت کون کر سکتا ہے؟» {cite:tarikh-islam-dhahabi p. 108}۔
+## اپنی سوانح حیات میں
+انہوں نے ابن لہیا کی احادیث اپنی نوٹ بکس میں رکھیں، کیونکہ وہ انہیں قطیبہ کے ذریعے وصول کرتے تھے، لیکن انہوں نے انہیں سکھانے سے انکار کر دیا جب تک ابو طالب حمد بن نصر، جو اس کی ترغیب تھے، نے کہا: "کون وہ برداشت کر سکتا ہے جو نسائی برداشت کرتے ہیں؟" {cite:tarikh-islam-dhahabi p. 108}.

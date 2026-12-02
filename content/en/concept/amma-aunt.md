@@ -1,17 +1,18 @@
 ---
 id: concept/amma-aunt
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/amma-aunt.md}
 ---
 ## Summary
-'Amma is the father's sister, and the word also covers the grandfather's sister {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
+'Amma refers to the father's sister, and the word also covers the grandfather's sister {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
 
 ## Marriage
-Marriage to an aunt is forbidden by blood and by suckling, and a woman may not be married together with her aunt {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
+Marriage with an aunt is forbidden by blood and breastfeeding, and a woman cannot be married jointly with her aunt {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
 
-## Inheritance, custody and maintenance
-Her inheritance depends on whether distant kin inherit; her custody comes after those with a prior right; her maintenance is disputed between the schools {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.
+## Inheritance, care, and maintenance
+Its inheritance depends on whether distant parents inherit; its custody rights come after those with priority rights; its maintenance is the subject of disagreement between schools {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.
 
-## Where to look further
-Custody is treated under «hadana», maintenance under «nafaqa», and inheritance under «irth» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.
+## To go further
+Custody is treated under "hadana," maintenance under "nafaqa," and inheritance under "irth" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.

@@ -1,11 +1,12 @@
 ---
 id: concept/action-by-element
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/action-by-element.md}
 ---
 ## موجز
-الفاعل بالعنصر عند ابن سينا هو ما إذا استحال عنصره عن جوهره استحالة توجبها قوة في البدن قام بدل ما يتحلل أولاً، وزكى الحرارة الغريزية بالزيادة في الدم ثانياً، وربما فعل أيضاً بالكيفية الباقية فيه ثالثاً {cite:canon-ibn-sina-print-v1 p.132}.
+بالنسبة لابن سينا، ما يعمل بعنصره هو عنصره، الذي تغير من جوهره بقوة في الجسد، يحل أولا محل ما ذابت، وثانيا يشعل الحرارة الفطرية بإضافة إلى الدم، وأحيانا يعمل ثالثا أيضا بالصفة التي تبقى فيه {cite:canon-ibn-sina-print-v1 p.132}.
 
-## بقية الكيفية
-يبقى في العنصر المتشبه بالبدن شيء من كيفياته الأولى، مثل الدم المتولد من الخس، فإنه يصحبه من البرودة ما هو أبرد من مزاج الإنسان وإن صار دماً وصلح أن يكون جزء عضو، والدم المتولد من الثوم بالضد {cite:canon-ibn-sina-print-v1 p.132}.
+## ما تبقى من الجودة
+يبقى شيء من صفاته الأولى في العنصر الذي أصبح يشبه الجسم. الدم المصنوع من الخس يحافظ على برودة أكبر من مزاج الإنسان، رغم أنه أصبح دما ومناسبا ليكون جزءا من أطراف، والدم المصنوع من الثوم هو العكس {cite:canon-ibn-sina-print-v1 p.132}.

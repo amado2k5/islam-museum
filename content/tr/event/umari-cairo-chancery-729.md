@@ -2,12 +2,12 @@
 id: event/umari-cairo-chancery-729
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/umari-cairo-chancery-729.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/umari-cairo-chancery-729.md}
 ---
 
 ## Özet
-Muhyiddin Yahya ibn Fadlallah, Şam'dan sonra 729 Hicri / 1329 yılında Kahire'de Yazı ve Gizli Yazılar Bürosu'nun başına geçtiğinde, oğlu Şihabeddin Ahmed babası yaşlandıkça {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791} onun asistanı olarak mesleki hayatına başladı.
+Muhyiddin Yahya ibn Fadlallah, 729/1329'da Şam'da ikamet ettikten sonra Kahire'de biyografik kâtip olarak atandığında, oğlu Şihabeddin Ahmed yaşlı babasının yardımıyla kamu kariyerine başladı {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
 
 ## Detaylar
-Babası Muhyiddin Yahya, önce Şam'da gizli katip olarak atanmış, ardından Mısır'a atanmış, burada oğlu Şihab al-Din ona eşlik etmiş ve ondan inşaat kraliçesi {cite:durar-kamina-jil-1993 1/425-426} unvanını miras almıştır.
+Babası Muhyiddin Yahya, önce Şam'daki Sekretarya'nın başındaydı, ardından Mısır'a taşındı, Şihab al-Din'e görevlerinde eşlik etti ve zarif ve zarif resmi düzyazı yazma yeteneğini miras aldı {cite:durar-kamina-jil-1993 1/425-426}.

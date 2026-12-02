@@ -2,10 +2,11 @@
 id: concept/al-tashannuj-wa-al-sar
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/al-tashannuj-wa-al-sar.md}
 ---
-## صرع کے ساتھ تشنج کا قیاس
-گویا تشنج کسی عضو کی صرع ہے جس طرح صرع سارے بدن کا تشنج ہے؛ اور ان میں فرق عموم اور خصوص کا ہے، اور یہ کہ اکثر صرع جلدی ہوتی ہے اور ادوار میں ہو سکتی ہے اور اس کے سوا وہ فرق ہیں جو تم جانتے ہو ⁦(اور صرع کے مفہوم کے لیے اس کا پہلا فصل دیکھو)⁩ {cite:canon-ibn-sina-print-v2 p.143}
+## دوروں کا مرگی سے موازنہ کرنا
+دورہ، یوں کہہ لیں، ایک عضو میں مرگی ہے، بالکل اسی طرح جیسے مرگی پورے جسم میں دورہ ہے۔ فرق اس کی عمومی یا مقامی نوعیت میں ہے، اس حقیقت میں کہ مرگی اکثر تیزی سے ہوتی ہے اور دوروں میں بھی ظاہر ہو سکتی ہے، اور دیگر پہلے سے معلوم خصوصیات میں ⁦(اوپر دیے گئے باب میں مرگی کے تصور کو دیکھیں)⁩۔ {cite:canon-ibn-sina-print-v2 p.143}
 
-## لیف میں مادے کی مداخلت
-اور تشنج بنانے والا مادہ اسی صورت تشنج کرتا ہے کہ وہ لیف کے جوہر میں سرایت کرنے والی منتفع مداخلت سے داخل ہو، مگر فرج میں مزاحم ہو {cite:canon-ibn-sina-print-v2 p.143}
+## فائبرز میں مواد کی نفوذ
+وہ مادہ جو اسپاسم پیدا کرتا ہے، صرف فائبر مواد میں داخل ہو کر کمپن پیدا کرتا ہے: یہ وہاں اس طرح پھیلتا ہے کہ فائبر کو فائدہ پہنچے، جبکہ خلا کو بند کر دیتا ہے {cite:canon-ibn-sina-print-v2 p.143}

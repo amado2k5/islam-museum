@@ -2,10 +2,11 @@
 id: person/silkan-ibn-salama
 lang: ur
 source_lang: ar
-translators: [Devin]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/silkan-ibn-salama.md}
 ---
-## مختصر
-ابو نائلہ انصاری — نام سلکان بن سلامہ بن وقش بن زغبہ بن زعوراء بن عبد اشہل، اوسی اشہلی، سلمہ بن وقش کے بھائی؛ یہ بھی کہا گیا کہ نام سعد تھا اور سلکان لقب، مگر وہ اپنی کنیت سے مشہور ہیں۔ {cite:ibn-hajar-isaba p.1778}
+## خلاصہ
+ابو نائلہ الانصاری، ان کا نام سلکان بن سلمہ بن وقش بن زغبہ بن زعورہ بن عبدالاشعب، الاوسی الاشعلی تھا، جو سلمہ بن وقش کے بھائی تھے؛ یہ بھی کہا جاتا ہے کہ ان کا نام سعد تھا، سلکان ایک عرفی نام تھا، اور وہ اپنی کائنات شناسی کے لیے مشہور تھے۔ {cite:ibn-hajar-isaba p.1778}
 
-## کارنامے
-صحیح میں ان کا ذکر قتلِ کعب بن اشرف کے واقعے میں آیا ہے اور وہ بھیجے گئے گروہ میں شامل تھے؛ وہ احد اور دیگر لڑائیوں میں شریک ہوئے، شاعر تھے اور مشہور تیراندازوں میں شمار کیے جاتے تھے۔ {cite:ibn-hajar-isaba p.1778}
+## گواہ اور ان کی نظمیں
+ان کا ذکر صحیح میں کعب ابن الاشرف کے قتل کی کہانی کے حوالے سے اچھی طرح سے ملتا ہے، اور ان کے مخالفین میں عہد کے گواہ اور دیگر شامل تھے۔ وہ شاعر اور مذکورہ تیر اندازوں میں سے ایک تھے۔ {cite:ibn-hajar-isaba p.1778}

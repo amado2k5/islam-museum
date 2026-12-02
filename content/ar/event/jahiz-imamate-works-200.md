@@ -1,11 +1,12 @@
 ---
 id: event/jahiz-imamate-works-200
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/jahiz-imamate-works-200.md}
 ---
-## موجز
-نحو سنة ٢٠٠هـ/٨١٥م يظهر أول دليل على نشاط الجاحظ الأدبي: مصنفات له في الإمامة — وهو موضوع نموذجي في ذلك العصر — نالت استحسان المأمون، ففتحت له باب عاصمة الخلافة {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## نظرة عامة
+حوالي 200/815-6 جاء أول دليل على نشاط الجاهز الأدبي: فقد نالت عدة أعمال له عن الإمامة — وهو موضوع مميز جدا في تلك الحقبة — إشادة المأمون وفتحت له باب العاصمة الخلافية {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
 
-## من البصرة إلى بغداد وسرّ من رأى
-منذ ذلك الحين أخذ الجاحظ يقيم ببغداد، ومن بعدها بسرّ من رأى، مقامات طويلة دون أن يقطع صلته بالبصرة، وقد تفرغ لعمل أدبي نجا قدر معتبر منه. وفي بغداد قضى ثلاثة أيام في وظيفة كاتب، وعاون إبراهيم بن العباس الصولي في ديوان الإنشاء عاوناً يسيراً {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## من البصرة إلى بغداد وسمرة
+منذ ذلك الحين، دون أن يتخلى عن البصرة، بقي الجاهز لفترات طويلة في بغداد ولاحقا في سامراء، مكرسا نفسه للأعمال الأدبية التي بقي جزء كبير منها. في بغداد أدى مهام الكاتب لمدة ثلاثة أيام وكان مساعدا لفترة وجيزة لإبراهيم بن العباس السلي في المستشارية {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

@@ -1,11 +1,12 @@
 ---
 id: event/nuwayri-return-712
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/nuwayri-return-712.md}
 ---
 ## موجز
-غادر النويري طرابلس في جمادى الأولى ٧١٢هـ/سبتمبر ١٣١٢م ودخل القاهرة في ٢٠ رجب/٢٠ نوفمبر من السنة نفسها بعد وقفة قصيرة بدمشق، وظروف مفارقته طرابلس مبهمة؛ وعند مؤرخيه أنه وُلّي لدى عودته نظر ديوان إقليمين من أقاليم دلتا النيل: الدقهلية والمرتاحية {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+غادر النوييري طرابلس في جمادا الأول عام 712 ⁦(سبتمبر 1312)⁩ ودخل القاهرة في 20 رجب/20 نوفمبر من نفس العام بعد إقامة قصيرة في دمشق؛ ظروف رحيله غامضة. وفقا لسيرته الذاتية، تم تعيينه نذير الديوان لمقاطعتين من دلتا النيل، الدخالية والمرتحيية {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
 
-## نهاية الخدمة الإدارية
-يُظن أن النويري ظل يدير إيرادات الإقليمين حتى نحو ٧١٦هـ/١٣١٦م وهو مقيم بالقاهرة، وبذلك تكون خدمته الإدارية نحو ثمانية عشر عاماً ⁦(٦٩٨-٧١٦هـ)⁩ في أهم ثلاثة دواوين: الخاص والإنشاء والجيش {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## نهاية خدمته الإدارية
+يبدو أنه كان يدير إيرادات المقاطعتين حتى حوالي 716/1316 أثناء إقامته في القاهرة — حيث خدم حوالي ثمانية عشر عاما (698-716) عبر أهم ثلاثة ديوان: الخس، الإنشع، والجيش {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.

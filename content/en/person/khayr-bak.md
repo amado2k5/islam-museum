@@ -1,14 +1,15 @@
 ---
 id: person/khayr-bak
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/khayr-bak.md}
 ---
 
 ## Overview
-Amir Khayr Bak, a great Circassian amir of Qansuh al-Ghawri. Ibn al-Imad says in *Shadharat al-Dhahab* that his intrigue was the cause of the defeat of al-Ghawri's army at Marj Dabiq in 922 AH, since in the battle he leaned toward Sultan Salim. {cite:shadharat-dhahab p. 531}
+Amir Khayr Bak, great Circassian emir of Qansuh al-Ghawri. Ibn al-Imad states in *Shadharat al-Dhahab* that his plot was the cause of al-Ghawri's army being defeated at Marj Dabiq in 922 H, since during the battle he sided with Sultan Salim. {cite:shadharat-dhahab p. 531}
 
-The report rests on one source and needs an additional source.
+The report is based on a single source and requires an additional source.
 
-## Rule over Egypt
-Al-Salabi counts Khayr Bak among the Mamluk commanders resolved to join Selim's army and carry rule within the Ottoman frame; after the conquest Selim entrusted him with Egypt {cite:dawlat-uthmaniyya-salabi p. 188}.
+## Domination over Egypt
+Al-Salabi counts Khayr Bak among the Mamluk commanders determined to join Selim's army and secure power within the Ottoman framework; after the conquest, Selim entrusted him with Egypt {cite:dawlat-uthmaniyya-salabi p. 188}.

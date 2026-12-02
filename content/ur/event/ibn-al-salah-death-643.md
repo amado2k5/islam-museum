@@ -2,10 +2,11 @@
 id: event/ibn-al-salah-death-643
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-al-salah-death-643.md}
 ---
 ## خلاصہ
-ابن الصلاح بدھ کی سحری 25 ربیع الآخر 643ھ ⁦(ستمبر 1245ء)⁩ کو دمشق میں انتقال کر گئے؛ وہ چھیاسٹھ برس کے تھے۔ {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
+ابن صلاح بدھ، 25 ربیع الثانی 643 ⁦(ستمبر 1245)⁩ کی صبح دمشق میں وفات پا گئے؛ ان کی عمر چھسٹھ سال تھی۔ {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
 
-## محاصرے میں جنازہ
-جنازہ سروں پر اٹھایا گیا، لوگوں کا ہجوم اور جنازے پر عظمت و خشوع تھی؛ جامع میں نماز پڑھی گئی، پھر باب الفرج کے اندر دوسری۔ خوارزموں کے محاصرے کی وجہ سے لوگ واپس لوٹ گئے تو دس سے کم افراد انہیں لے جا کر صوفیہ کے قبرستان میں دفن کیا، قبر اس کے مغربی کنارے راستے پر ظاہر ہے۔ {cite:tarikh-islam-dhahabi p. 188}
+## محاصرے میں جنازے
+انہیں کندھوں پر اٹھایا گیا، اور ان کے گرد جمع ہجوم نے تعریف اور عاجزی سے بھرپور اظہار کیا؛ نماز جنازہ مسجد میں ادا کی گئی، جس کے بعد باب الفراج کے اندر دوسری نماز ادا کی گئی۔ خوارزمیوں کے شہر کے محاصرے کی وجہ سے لوگ پیچھے ہٹنے پر مجبور ہو گئے؛ دس سے کم افراد نے انہیں ان کے آخری مثانے تک اٹھایا اور صوفی قبرستان میں دفن کیا، اور ان کی قبر سڑک کے مغربی کنارے پر نظر آتی تھی۔ {cite:tarikh-islam-dhahabi p. 188}

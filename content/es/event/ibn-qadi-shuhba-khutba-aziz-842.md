@@ -2,11 +2,11 @@
 id: event/ibn-qadi-shuhba-khutba-aziz-842
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/ibn-qadi-shuhba-khutba-aziz-842.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/ibn-qadi-shuhba-khutba-aziz-842.md}
 ---
-## Visión general
-Cuando el amir Inal al-Hakimi, gobernador de Damasco, se alzó en rebelión y restableció abiertamente el nombre del sultán depuesto al-Malik al-Aziz Yusuf ibn Barsbay, el juez supremo Taqi al-Din Ibn Qadi Shuhba invocó a al-Aziz desde el minbar de la Mezquita Omeya un viernes, mientras que la jutba en la ciudadela seguía pronunciándose por el sultán al-Zahir Jaqmaq. {cite:suluk-maqrizi p. 1112}
+## Resumen
+Cuando el viceministro de Damasco, el príncipe Inal al-Hakami, rompió su obediencia y dio abiertamente consejos en Damasco, restaurando la seguridad, la confianza y las oraciones por el sultán al-Malik al-Aziz Yusuf bin Barsbay, el presidente del Tribunal Supremo Taqi al-Din ibn Qadi Shahba rezó por al-Aziz el viernes en el púlpito de la Mezquita Omeya, y su sermón en la Ciudadela de Damasco fue pronunciado por el sultán al-Malik al-Zahir Jaqmaq. {cite:suluk-maqrizi p. 1112}
 
-## El ajuste de cuentas de Jaqmaq
-Jaqmaq le reprochó aquel sermón después del asunto Jakami, y fue una causa de su posterior destitución. {cite:nujum-zahira 15/523}
+## Cuenta Jagmaq
+El rey al-Zahir Jaqmaq albergaba odio hacia él debido a su sermón sobre el incidente de al-Yakmi; este sermón fue una de las razones de su posterior destitución. {cite:nujum-zahira 15/523}

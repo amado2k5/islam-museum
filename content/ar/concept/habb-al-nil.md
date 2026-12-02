@@ -1,19 +1,21 @@
 ---
 id: concept/habb-al-nil
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/habb-al-nil.md}
 ---
 
 ## الماهية
-هو القرطم الهندي. {cite:canon-ibn-sina-print-v1 p.489}
-الاختيار: أجوده الرزين الأملس الحديث. {cite:canon-ibn-sina-print-v1 p.489}
+هذا هو القرتوم الهندي ⁦(زهرة الزرعفان)⁩. {cite:canon-ibn-sina-print-v1 p.489}
+الاختيار: الأفضل غني، كريمي، وطازج. {cite:canon-ibn-sina-print-v1 p.489}
 
 ## الطبع
-قال بعضهم: حار يابس في الأولى، والصحيح أنه حار يابس في الثانية. {cite:canon-ibn-sina-print-v1 p.489}
+يقول البعض حار وجاف في الدرجة الأولى؛ الرأي الصحيح هو الحار والجاف في الثانية. {cite:canon-ibn-sina-print-v1 p.489}
 
 ## المنافع بحسب الأعضاء
-الزينة: ينفع من البرص والبهق الأبيض. {cite:canon-ibn-sina-print-v1 p.490}
-أعضاء الغذاء: مُكرِب، مغِثّ جداً. {cite:canon-ibn-sina-print-v1 p.490}
-أعضاء النفض: يسهّل الأخلاط الغليظة والسوداء والبلغم بقوة، والديدان وحبّ القرع. {cite:canon-ibn-sina-print-v1 p.490}
-الأبدال: تُذكر بدائله بالأوزان، والأوزان متروكة. {cite:canon-ibn-sina-print-v1 p.490}
+الزخرفة: تساعد في تقليل اللوكوديرما والبهاق الأبيض. {cite:canon-ibn-sina-print-v1 p.490}
+الأعضاء الهضمية: هذا غير مريح جدا للمعدة. {cite:canon-ibn-sina-print-v1 p.490}
+الأعضاء الإخراجية: يطهر بقوة الأخلاط الكثيفة، والصفراء السوداء والبلغم، بالإضافة إلى الديدان وبذور القرع. {cite:canon-ibn-sina-print-v1 p.490}
+البدائل: الكتاب يحدد الوزن للبدائل؛ الأوزان غير مذكورة. {cite:canon-ibn-sina-print-v1 p.490}
 

@@ -1,14 +1,15 @@
 ---
 id: person/mutarrif-ibn-al-mughira
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/mutarrif-ibn-al-mughira.md}
 ---
 
-## موجز
-مطرف بن المغيرة بن شعبة وفد مع أبيه المغيرة إلى معاوية، وروى عنه خبر خلوة معاوية. {cite:muruj-al-dhahab p.433-434}
+## نظرة عامة
+مطرف بن المغيرة بن الشعبة، الذي ذهب مع والده المغيرة إلى معاوية، وروا رواية لقاء معاوية الخاص. {cite:muruj-al-dhahab p.433-434}
 
-## روايته
-يورد المسعودي أن مطرفاً روى عن أبيه خبر خلوة معاوية وقوله في بني هاشم وفي «أخي هاشم» الذي يُصرخ به خمس مرات. والرواية من طريق الزبير بن بكار عن المدائني عنه. {cite:muruj-al-dhahab p.433-434}
+## سرده
+يروي المسعودي أن المعروف روى من والده قصة لقاء معاوية الخاص، وكلماته عن بني هاشم وعن "أخي هاشم"، الذي ينادي عليه خمس مرات. الرواية من الزبير بن البكر من المدائيني. {cite:muruj-al-dhahab p.433-434}
 
-وقيل إن سماع المأمون لهذا الحديث كان سبب ندائه في أمر معاوية سنة ٢١٢هـ. {cite:muruj-al-dhahab p.433-434}
+ويقال إن سماع المأمون لهذا التقرير كان سبب دعوته لقضية معاوية في سنة 212 ه. {cite:muruj-al-dhahab p.433-434}

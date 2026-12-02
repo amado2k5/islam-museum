@@ -1,15 +1,16 @@
 ---
 id: person/said-ibn-said-ibn-al-as
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/said-ibn-said-ibn-al-as.md}
 ---
 
 ## موجز
-صحابي جليل من بني أمية من [[group/quraysh|قريش]]؛ أخو خالد وعمرو ابني سعيد بن العاص؛ هاجر إلى الحبشة في الهجرة الثانية، وشهد المشاهد مع النبي واستُشهد بنبل ثقيف في [[event/siege-of-taif|حصار الطائف]] {cite:ibn-hisham-saqqa 4/128-129}.
+رفيق بارز لبني أمية [[group/quraysh|قريش]]; شقيق خالد وعمرو، أبناء سعيد بن العس؛ هاجر إلى الحبشة في الهجرة الثانية، وشهد المعارك مع النبي، واستشهد بسهم من الساقيف في [[event/siege-of-taif|حصار الطائف]] {cite:ibn-hisham-saqqa 4/128-129}.
 
 ## نسبه واستشهاده
-هو سعيد بن سعيد بن العاص بن أمية بن عبد شمس؛ من السابقين الأولين وممن هاجروا إلى أرض الحبشة فراراً بدينهم {cite:ibn-hisham-saqqa 4/129}. شارك في حصار حصن الطائف في شوال سنة 8هـ فأصابه سهم من سهام ثقيف فاستُشهد تحت جدار الحصن {cite:ibn-hisham-saqqa 4/128-129}.
+هو سعيد بن سعيد بن العاص بن أمية بن عبد شمس؛ وكان من أوائل الرواد ومن الذين هاجروا إلى أرض الحبشة فربا مع دينهم {cite:ibn-hisham-saqqa 4/129}. شارك في حصار حصن طائف في شوال عام 8 ه، وأصابه سهم من سهام الواقف — واستشهد تحت سور القلعة {cite:ibn-hisham-saqqa 4/128-129}.
 
-## للزوار الصغار
-صحابي من المهاجرين الأوائل إلى الحبشة، ثبت على إيمانه وشهد معارك المسلمين حتى نال الشهادة عند حصن الطائف.
+## للزوار الشباب
+رفيق أول المهاجرين إلى الحبشة؛ ظل ثابتا في إيمانه وشهد معارك المسلمين حتى استشهد في قلعة الطائف.

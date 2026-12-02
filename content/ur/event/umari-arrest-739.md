@@ -2,11 +2,12 @@
 id: event/umari-arrest-739
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/umari-arrest-739.md}
 ---
 
-## Summary
-شہاب الدین نے شام کے سفر کی اجازت کے لیے عرضی پیش کی؛ سلطان نے اس کے بجائے دوادار کو اسے طلب کرنے کا حکم دیا، اس کے خلاف فرمان جاری کیا، اس کا مال ضبط کیا اور شعبان 739ھ ⁦(فروری-مارچ 1339ء)⁩ میں اسے قید کر دیا {cite:durar-kamina-jil-1993 1/332}۔
+## خلاصہ
+شہاب الدین نے شام جانے کی اجازت مانگی؛ لیکن اس کے بجائے سلطان نے دعوت کو طلب کرنے کا حکم دیا، اس کے خلاف فرمان جاری کیا، اس کی جائیداد ضبط کی، اور اسے شعبان 739 ⁦(فروری-مارچ 1339)⁩ میں قید کر دیا {cite:durar-kamina-jil-1993 1/332}.
 
-## Details
-اس کے والد کی وفات تھوڑی دیر پہلے ہوئی تھی اور بھائی علاء الدین کاتبِ سر مقرر ہو چکا تھا؛ جب شہاب الدین نے شام جانے کی عرضی دی تو سلطان کا دبا ہوا غصہ جاگا: دوادار بھیجا گیا، فرمان جاری ہوا اور اس کی جائیداد ضبط ہوئی {cite:durar-kamina-jil-1993 1/332}۔
+## تفصیلات
+ان کے والد ابھی انتقال کر گئے تھے، اور ان کے بھائی علاءالدین کو کونسل میں ان کی پوزیشن کی تصدیق ملی؛ جب شہاب الدین نے شام جانے کی اجازت مانگی، تو سلطان کی ناراضگی دوبارہ مؤخر کر دی گئی: الدوادار کو اسے طلب کرنے بھیجا گیا، ایک فرمان جاری کیا گیا، اور اس کی جائیداد ضبط کر لی گئی {cite:durar-kamina-jil-1993 1/332}.

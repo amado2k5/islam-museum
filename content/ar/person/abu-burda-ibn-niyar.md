@@ -1,11 +1,12 @@
 ---
 id: person/abu-burda-ibn-niyar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-burda-ibn-niyar.md}
 ---
 ## موجز
-أبو بردة بن نيار الأنصاري، خال البراء بن عازب؛ والصحيح المشهور أنه خاله وقيل عمه. شهد بدرًا وما بعدها. {cite:ibn-hajar-isaba p.1628-1629}
+أبو بردا بن نيار الأنصاري، عم البراء بن عزيز من جهة الأم — وهو رأي موثق جيدا، رغم أن البعض جعله عما من جهة الأب. شهد بدر والمعارك التي تلتها. {cite:ibn-hajar-isaba p.1628-1629}
 
-## الخلاف في اسمه ونسبه
-اختلف في اسمه: فقال أبو عمر اسمه هانئٌ مغايرًا بينه وبين أبي بردة بن نيار آخر، وقيل مالك بن هبيرة، وقيل الحارث بن عمرو؛ ووقع في حديث البراء «لقيت خالي الحارث بن عمرو»، فذلك شبهة لمن قال اسمه الحارث، ولعله خال آخر للبراء. وروى عن النبي وعنه جابر بن عبد الله، وأخرج حديثه النسائي. {cite:ibn-hajar-isaba p.1628-1629}
+## نزاع حول اسمه
+اسمه محل نزاع: أبو عمر وصفه حاني، مما ميزه عن أبو بردا بن نيار آخر؛ وقال آخرون مالك بن حبيرة أو الحارث بن عمرو. حديث البراء يقول "قابلت عمي الحارث بن عمرو"، وهذا يؤسس نسب الحارث، رغم أنه قد يشير إلى عم آخر للبراء. رواى من النبي، وجابر بن عبد الله روا منه، ونزل الناسائي حديثه. {cite:ibn-hajar-isaba p.1628-1629}

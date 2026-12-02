@@ -1,10 +1,11 @@
 ---
 id: event/ibn-abd-al-barr-begins-hadith-385
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ibn-abd-al-barr-begins-hadith-385.md}
 ---
-## طلب الحديث
-طلب ابن عبد البر الحديث سنة بضع وثمانين وثلاثمائة، قبل أن يولد الحافظ أبو بكر الخطيب بأعوام، ودأب في طلبه وآفتن به وبرع براعة فاق بها من تقدمه من رجال الأندلس {cite:tarikh-islam-dhahabi p. 137} {cite:tarikh-islam-dhahabi p. 141}.
+## مهمة الحديث
+بدأ ابن عبد البار البحث عن الحديث في 'ثلاثمائة وثمانين' من العمر، قبل سنوات من ولادة حافظ أبو بكر الخطيب، واستمر في ذلك بتفان مهووس تفوق على الأندلسيين قبله {cite:tarikh-islam-dhahabi p. 137} {cite:tarikh-islam-dhahabi p. 141}.
 ## الشيوخ
-روى عن خلف بن القاسم وعبد الوارث بن سفيان وأبي الوليد بن الفرضي وأبي عمر الطلمنكي وجماعة لا يبلغون سبعين نفساً، ولم يرحل في الحديث {cite:tarikh-islam-dhahabi p. 137} {cite:tarikh-islam-dhahabi p. 142}، وسمع سنن أبي داود عالياً من ابن عبد المؤمن وقرأ كتاب الزعفراني على ابن ضيفون {cite:tarikh-islam-dhahabi p. 141}.
+نقل من خلط بن القاسم، عبد الوريث بن سفيان، أبو الوليد بن الفرادي وأبو عمرو التلمانكي — أقل من سبعين شيخا، ولم يسافر لأخذ الحديث {cite:tarikh-islam-dhahabi p. 137} {cite:tarikh-islam-dhahabi p. 142}; سمع سن أبو داود على الإسناد العالي من ابن عبد المؤمن وقرأ كتاب الزعفراني تحت إشراف ابن ديفن {cite:tarikh-islam-dhahabi p. 141}.

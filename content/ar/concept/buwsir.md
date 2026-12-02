@@ -1,28 +1,30 @@
 ---
 id: concept/buwsir
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/buwsir.md}
 ---
 
 ## الماهية والاختيار
-بوصير، وفي الهامش أنه البربشكة المغربية أو آذان الدب {cite:canon-ibn-sina-print-v1 p.401}.
+بوسير. تشير حاشية المحرر إلى أنها برباشكة المغربية، أو آذان الدب {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## الطبع والأفعال
-محلّل، لا سيما الذهبي الزهر، ويجلو باعتدال {cite:canon-ibn-sina-print-v1 p.401}.
+يذوب، خاصة النوع الذهبي الزهري، وينظف بشكل معتدل {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## المنافع بحسب الأعضاء
-الزينة: البرّي منه يحمّر زهره الذهبي الشعر {cite:canon-ibn-sina-print-v1 p.401}.
+الزينة: النوع البري بزهرة ذهبية تحمر شعره {cite:canon-ibn-sina-print-v1 p.401}.
 
-الأورام والبثور: طبيخ ورقه ينفع من الأورام {cite:canon-ibn-sina-print-v1 p.401}.
+التورمات والبثور: غلي ورقته يساعد على التورم {cite:canon-ibn-sina-print-v1 p.401}.
 
-الجراح والقروح: يُضمّد بالعسل على القروح والجراحات {cite:canon-ibn-sina-print-v1 p.401}.
+الجروح والقرح: توضع بالعسل على القروح والجروح {cite:canon-ibn-sina-print-v1 p.401}.
 
-آلات المفاصل: طبيخه ينفع من شدخ العضل {cite:canon-ibn-sina-print-v1 p.401}.
+المفاصل: يساعد الغلي في كدمات العضلات {cite:canon-ibn-sina-print-v1 p.401}.
 
-أعضاء الرأس: يُتمضمض بطبيخه لوجع الأسنان {cite:canon-ibn-sina-print-v1 p.401}.
+الرأس: الغرغرة مع الغليان تساعد في ألم الأسنان {cite:canon-ibn-sina-print-v1 p.401}.
 
-أعضاء العين: طبيخه ينفع من الرمد الحار {cite:canon-ibn-sina-print-v1 p.401}.
+العيون: الغلي يساعد في تنظيف العيون الساخنة {cite:canon-ibn-sina-print-v1 p.401}.
 
-أعضاء النفس: طبيخه ينفع من السعال المزمن {cite:canon-ibn-sina-print-v1 p.401}.
+أعضاء التنفس: غلي المحلول يساعد في السعال المزمن {cite:canon-ibn-sina-print-v1 p.401}.
 
-أعضاء النفض: الأبيض الورق والأسود الورق منه نافع للإسهال {cite:canon-ibn-sina-print-v1 p.401}.
+الأعضاء الإخراجية: النوع الأبيض والأوراق السوداء يساعد الإسهال {cite:canon-ibn-sina-print-v1 p.401}.

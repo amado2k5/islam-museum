@@ -2,10 +2,11 @@
 id: person/subuktakin
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/subuktakin.md}
 ---
-## خلاصہ
-سبکتکین، عز الدولہ بختیار بن معز الدولہ کے حاجب تھے۔ سیوطی ذکر کرتے ہیں کہ جب مطیع کو فالج ہوا اور ان کی زبان بھاری ہو گئی تو انہوں نے اسے مجبور کیا کہ وہ خود کو معزول کر کے امر اپنے بیٹے طائع کے سپرد کریں، اور اس نے یہ کام تین سو تریسٹھ ہجری میں کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.624}
+## جائزہ
+سبٹاکین، عز الدولہ بختیار ابن معز الدولہ کا خادم۔ السیوطی روایت کرتے ہیں کہ جب المتعی مفلوج ہو گئے اور ان کی زبان بھاری ہو گئی، تو انہوں نے ان کے ساتھ دعا کی کہ وہ تخت سے دستبردار ہو جائیں اور قیادت اپنے بیٹے الطائی کو سونپ دیں۔ انہوں نے یہ 363 ہجری میں کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.624}.
 
-## معزولی کے بعد
-طائع نے اگلے دن انہیں سلطنت کا خلعت پہنایا، ان کے لیے جھنڈا باندھا اور انہیں نصر الدولہ کا لقب دیا۔ پھر ان کے اور عز الدولہ کے درمیان اختلاف ہو گیا، تو انہوں نے ترکوں کو اپنی طرف بلایا اور وہ ان کے ساتھ ہو گئے، اور ان دونوں کے درمیان جنگیں ہوئیں۔ {cite:tarikh-khulafa-minhaj-1434 p.626}
+## نوٹیفکیشن کے بعد
+اگلے دن، الطائی نے اسے شاہی لباس دیا، جھنڈا دیا، اور اسے نصر الدولہ کا خطاب دیا۔ پھر اس کے اور عز الدولہ کے درمیان تنازعہ پیدا ہوا۔ اس نے ترکوں کو اپنے دربار میں بلایا، جنہوں نے اس کا جواب دیا، اور ان کے درمیان جنگیں چھڑ گئیں {cite:tarikh-khulafa-minhaj-1434 p.626}.

@@ -1,16 +1,17 @@
 ---
 id: concept/inikas
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/inikas.md}
 ---
 ## التعريف
-الانعكاس لغة مصدر انعكس، والعكس رد أول الشيء على آخره. وقياس العكس عند الأصوليين: إثبات عكس حكم شيء لمثله لتعاكسهما في العلة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+الإينيكاس هو معجميا الانعكاس للعكس، أي عكس بداية الشيء إلى نهايته. من بين الأوسوليس، التشبيه العكسي ⁦(قياس العكس)⁩ هو إثبات عكس حكم لشيء مماثل، لأن الاثنين معكوسان في سببهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
 
-## عند الأصوليين
-الانعكاس انتفاء الحكم بانتفاء العلة، كانتفاء حرمة الخمر بزوال إسكارها. وضده الاطراد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## بين اليوسوليس
+الإينيكاس هو غياب حكم بسبب غياب سببه، حيث ينتهي حظر النبيذ بنهاية السكر. أما النقيض فهو الإتيراد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
 
-## حجيته مسلكا للعلة
-- ذهب جمهور الأصوليين إلى أن الانعكاس مع الاطراد مسلك من مسالك العلة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
-- لم يعتبره الحنفية وكثير من الأشعرية كالغزالي والآمدي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
-- وذهب بعضهم إلى أن الانعكاس من شروط العلة، ولم يشترطه آخرون. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## المكانة كوسيلة لمعرفة السبب
+- معظم المستخدمين يؤمنون بأن الإينكاس مع الإيتيراد وسيلة لمعرفة السبب. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+- الحنفيون والعديد من الأشعريين، بمن فيهم الغزالي والأميدي، لا يحسبونها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+- يعتقد البعض أن الإينكاس شرط للسبب، والبعض الآخر لا يشترطه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}

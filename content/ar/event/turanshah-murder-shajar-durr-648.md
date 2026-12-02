@@ -1,14 +1,15 @@
 ---
 id: event/turanshah-murder-shajar-durr-648
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/turanshah-murder-shajar-durr-648.md}
 ---
-## موجز
-يروي السيوطي أن الفرنج أخذوا دمياط سنة 647هـ والسلطان الملك الصالح مريض، فمات في نصف شعبان. فأخفت جاريته [[person/shajar-al-durr|شجر الدر]] موته، وأرسلت إلى ولده [[person/turanshah|توران شاه]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
+## نظرة عامة
+يروي السويوتي أن الفرنجة استولوا على دمياط عام 647 ه بينما كان السلطان الملك الصالح مريضا، وتوفي في منتصف شعبان. خادمة [[person/shajar-al-durr|شجار الدور]] أخفى موته وأرسل إلى ابنه [[person/turanshah|تورانشاه]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
 
-## مقتل توران شاه
-قُتل توران شاه في محرم سنة 648هـ، وثب عليه غلمان أبيه. وأمّروا شجر الدر، وحلف لها الأتراك ولنائبها [[person/izz-al-din-aybak|عز الدين أيبك]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
+## مقتل تورانشاه
+قتل تورانشاه في محرم 648 ه. ثار المماليك في والده ضده. نصبوا شجار الدر، وأقسم الأتراك الولاء لها ولنائبها [[person/izz-al-din-aybak|عز الدين أيبك]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
 
 ## بعد ذلك
-استقل عز الدين بالسلطنة في ربيع الآخر ولقب الملك المعز، ثم حلف العسكر للملك الأشرف وله ثمان سنين، وبقي عز الدين أتابكه. وفي سنة 652 أبطل المعز اسم الأشرف واستقل. {cite:tarikh-khulafa-minhaj-1434 p.709}
+أسس عز الدين نفسه كسلطان في ربيع الأخير واتخذ لقب الملك المعز. ثم أقسم الجيش الولاء للملك الأشرف، الذي كان عمره ثماني سنوات، وبقي عز الدين عتبيجه. في عام 652 ه ألغى المعز اسم الأشريف وأصبح مستقلا. {cite:tarikh-khulafa-minhaj-1434 p.709}

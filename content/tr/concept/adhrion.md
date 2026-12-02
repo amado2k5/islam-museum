@@ -2,14 +2,14 @@
 id: concept/adhrion
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/adhrion.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/adhrion.md}
 ---
-## Mizaç ve Davranışlar
-Üçüncü {cite:canon-ibn-sina-print-v1 p.355} kısmında doğası hem sıcak hem kurudur. Editörün dipnotunda, Azarun'un Hanawa, yani bir bitki türü {cite:canon-ibn-sina-print-v1 p.355} olduğu belirtilir.
+## Baskı ve Efektler
+Mektup, onun doğasını üçüncü dereceye kadar keskin ve kuru olarak tanımlar. {cite:canon-ibn-sina-print-v1 p.355}. Yayınevinden gelen bir not, adreonu kına ile tanımlar; kına bir bitki türü {cite:canon-ibn-sina-print-v1 p.355}.
 
-## Üyelerin Faydaları
-Sirke ile toz halinde tilki hastalığına karşı etkilidir {cite:canon-ibn-sina-print-v1 p.355}. Siyatik üzerinde ise sirkeyle kül kullanılır {cite:canon-ibn-sina-print-v1 p.355}. Tüm zehirlere, özellikle sokmalara karşı etkilidir {cite:canon-ibn-sina-print-v1 p.355}.
+## Üye Kullanımları
+Mesajda ona sirke tozu şeklinde alopesi (zavallıların nasırsızlığı) karşı bir etki atfedilir. {cite:canon-ibn-sina-print-v1 p.355}. Siyatik hastasına karşı sirke ile karıştırılmış kül uygulanması da belirtilmiştir {cite:canon-ibn-sina-print-v1 p.355}. Tüm toksinlere, özellikle ısırıklara karşı etkisi olduğu kabul edilir {cite:canon-ibn-sina-print-v1 p.355}.
 
-## Rahim, adet dönemi, fetus ve bah (kurucunun yargısı nedeniyle askıya alınmış başlıklı bir transfer)
-Kitap, Dioscorides'in bir kadın dokunup taşırsa, bu mesajın kendi zamanından {cite:canon-ibn-sina-print-v1 p.355} çıkarıldığı sözünden bahsedilir; bu aktarım kitaba tavsiye verilmeden atfedilir.
+## Matris, adet döngüsü, fetüsü ve arzu (kitapta bahsedilen, kurucunun kararına ayrılmıştır)
+Mektupta, Dioscorides'in kürtajla ilgili bir yorumu atfeder; onun dağ tipiyle bağlantısı hakkında. {cite:canon-ibn-sina-print-v1 p.355} ; Bu rapor yazara atfedilmiştir ve bir tavsiye niteliği taşımamaktadır.

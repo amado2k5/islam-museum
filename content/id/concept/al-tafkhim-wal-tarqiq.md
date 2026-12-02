@@ -2,11 +2,15 @@
 id: concept/al-tafkhim-wal-tarqiq
 lang: id
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/al-tafkhim-wal-tarqiq.md}
 ---
 
-Tujuh huruf isti'la «خص ضغط قظ» dibunyikan berat dengan mengangkat lidah, dan huruf ithbaq di antaranya paling kuat — Ibn al-Jazari: «huruf isti'la beratkan, dan khususkan ithbaq sebagai terkuat»; pada bab tarqiq ia memperingatkan jangan memberatkan bunyi alif {cite:ar-wikisource}.
+## Asal Usul
+Tujuh huruf 'Istila' ('Khas' 'khas' 'khis' qaz) ditekankan dengan mengangkat lidah, dan partikel 'ittabaq' bahkan lebih jelas; Ibn al-Jazari berkata: 'Huruf 'Istila' adalah kebanggaan, dan 'Isa' lebih kuat dalam huruf 'al-attab', seperti 'qala' dan 'al-'usa'. Ia memperingatkan dalam bab tentang penipisan agar tidak menekankan kata 'alif' {cite:ar-wikisource}.
 
-Ra dibunyikan berat bila berharakat fathah atau dhammah, atau sukun setelahnya, dan tipis «bila berkasrah, begitu pula setelah kasrah di mana pun ia sukun» — kecuali kasrah insidental atau didahului huruf isti'la; dalam kasus «فرق» ini Jazariyya mencatat perbedaan pendapat {cite:ar-wikisource}.
+## Pendapat
+Rā disebut 'tāfāṣāḥā' jika dibuka, digabungkan, atau sātāk setelah fatḥa atau ḍamma, dan ia dilunakkan (jika patah seperti ini setelah kasra di mana ia diam), kecuali jika didahului oleh kasra insidental atau didahului oleh partikel tā'lāʿ (tāṭāʿāl). Al-Jazari telah memutuskan perbedaan dalam kasus 'farqā' (perbedaan). {cite:ar-wikisource}. Penyair telah melunakkan pengulangan huruf 'ra' jika ditekankan.
 
-Lam lafaz jalalah dibunyikan berat setelah fathah atau dhammah — «seperti Abd Allah» — dan tipis setelah kasrah: aturan yang dikenal para pembaca dalam bab lam {cite:ar-wikisource}.
+## Namaku Yang Mulia
+Lam dari kata 'majesty' diucapkan setelah fatha atau damma pada 'seperti Abdullah,' dan menjadi tipis setelah kasra; ini diketahui oleh pembaca dan dalam teks mereka berasal dari bentuk 'lamat' {cite:ar-wikisource}.

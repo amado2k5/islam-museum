@@ -2,15 +2,15 @@
 id: concept/asma-al-ali
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asma-al-ali.md}
 ---
 
 ## Özet
-Yüce: Özü, kaderi ve tabiiyeti ile yarattığının üstünde olan Yüce. El-Tirmidi'nin {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 36. sırada yer alır; İbn Kayyim el-Cevziyyah, bu isimleri açıklamak için Cela el-Afham'da {cite:jala-afham-ibn-qayyim} bir bölüm ayırmıştır.
+Yüce: Yaratımının özünde, kaderinde ve zaferlerinde Yüce Olan. Tirmihi'den Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın en güzel isimleri listesinde otuz altıncı sırada yer alır {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, Celal-Afham'da bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-İsim, şu ayetlerde geçer: [[passage/quran-2-255|2:255]], [[passage/quran-22-62|22:62]], [[passage/quran-31-30|31:30]], [[passage/quran-34-23|34:23]], [[passage/quran-40-12|40:12]], [[passage/quran-42-4|42:4]].
+Bu isim aşağıdaki dizelerde geçer: [[passage/quran-2-255|2:255]], [[passage/quran-22-62|22:62]], [[passage/quran-31-30|31:30]], [[passage/quran-34-23|34:23]], [[passage/quran-40-12|40:12]], [[passage/quran-42-4|42:4]].
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.

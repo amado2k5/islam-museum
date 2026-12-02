@@ -2,10 +2,11 @@
 id: concept/ijmal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ijmal.md}
 ---
 ## خلاصہ
-اجمال کی اصطلاح میں متکلمین کے نزدیک وہ لفظ جس کی دلالت واضح نہ ہو، اور حنفیہ کے نزدیک وہ جس کا مراد بیان کے بغیر معلوم نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700}
+مسلمانوں کے الہیات دانوں کے لیے جماعت ایسی چیز ہے جس کا مطلب واضح نہیں ہوتا۔ جہاں تک حنفیوں کا تعلق ہے، یہ صرف مقرر کی تفسیر سے سمجھا جا سکتا ہے، اس لیے صرف غور و فکر سے نہیں مل سکتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700} ابہام الفاظ یا عمل میں ہو سکتا ہے؛ عمل کی ایک مثال نبی کا دو رکعہ کے بعد سلام ہے جب یہ واضح نہیں تھا کہ وہ بھول گئے یا نماز مختصر کر دی گئی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700} کوئی بھی وضاحت جو اتفاق کے ذریعے ابہام چھوڑے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700}
 
-## Related term: mushkil
-For the Hanafis, if the meaning can be reached by reflection, the word is not mujmal but mushkil, which is a different category. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700}
+## متعلقہ اصطلاح: مسئلہ
+حنفیوں کے لیے، اگر معنی غور و فکر کے ذریعے حاصل کیے جا سکیں، تو یہ لفظ عمومی نہیں بلکہ مسئلہ دار ہے، اور یہ ایک مختلف قسم ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700}

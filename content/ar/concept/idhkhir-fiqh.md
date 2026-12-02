@@ -1,11 +1,12 @@
 ---
 id: concept/idhkhir-fiqh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/idhkhir-fiqh.md}
 ---
-## التعريف
-الإذخر نبات طيب الرائحة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2022}
+## المعنى
+إذخير نبات ذو رائحة حلوة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2022}
 ## الحكم الإجمالي
-لا يحل قطع شيء من شجر حرم مكة إذا نبت دون تدخل الإنسان، ويستثنى من ذلك الإذخر فيجوز قطعه، لاستثناء النبي له للحاجة إليه، كما في الحديث الذي رواه البخاري ومسلم عن ابن عباس في تحريم مكة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2022} وقال العباس: إلا الإذخر لصاغتنا وقبورنا، فقال: «إلا الإذخر»، وفي رواية «لقبورنا وبيوتنا». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023}
-وإذا جاز قطعه واستعماله، اشترط ألا يكون في التطيب. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023} وقد ذكر الفقهاء ذلك في الحج، في باب ما يحظر في الحرم من الصيد وقطع الشجر ونحوهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023}
+لا يجوز قطع أي شجرة من الحرم المقدس في مكة نمت بدون يد إنسان، لكن الإذخر مستثنى ويمكن قطعه، لأن النبي استثنى لها بسبب حاجته، كما في تقرير البخاري والمسلم من ابن عباس عن قدسية مكة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2022} قال العباس: "إلا الإذخر لصائغنا وقبورنا"، وقال النبي "إلا الإذخر"، وإحدى الروايات تقول "لقبورنا وبيوتنا". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023}
+عندما يسمح بقصه واستخدامه، يجب ألا يكون الاستخدام للعطور. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023} يتناول الفقهاء هذا في فصل الحج، تحت ما هو ممنوع في الحرم: صيد الحيوانات البرية وقطع الأشجار وما شابه ذلك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023}

@@ -2,14 +2,15 @@
 id: concept/maskut-anhu
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/maskut-anhu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/maskut-anhu.md}
 ---
 ## Özet
-Söylenmeden bırakılmayan şey, açıkça yasaklamayan veya onaylamayan şeylerdir. {cite:ibn-rajab-jami-ulum-hikam}
+Yazılı bir yasak veya taahhüt olmadan sessiz. {cite:ibn-rajab-jami-ulum-hikam}
 
-Ebu Telabah el-Haşini'nin hadisi sorumluluğu dört kategoriye ayırır: kaybedilmeyen zorunlu görevler, aşılmayan sınırlar, ihlal edilmeyen yasaklar ve Allah'ın merhametten sessiz kaldığı, unutkanlıkla değil, bu yüzden onları aramamak gerektiği şeyler. {cite:ibn-rajab-jami-ulum-hikam}
+## Rahatsızlığın dağılımı
+Ebu Talbe el-Haşni'nin hadisi acıyı dört türe ayırır: göz ardı edilmemesi gereken görevler, aşılmaması gereken sınırlar, ihlal edilmemesi gereken yasaklar ve Allah'ın merhametten insanlara karşı sessiz kaldığı, böylece soruşturulmadıkları konular. {cite:ibn-rajab-jami-ulum-hikam}
 
-Ebu Derde'den gelen rivayet, sessiz kaldığı şeyin bir af olduğunu, Salman'ın ise bunun Allah'ın affettiği bir şey olduğunu ekleyerek anlatır. Sessiz kaldığı şeyle ilgili varsayılan şey, İbn Receb'in sunduğu gibi yasak değildir. {cite:ibn-rajab-jami-ulum-hikam}
+Abu Derda'dan rivayet edilir ki, kim susursa, affedilir ve Salman'dan da Tanrı'nın affettikleri arasında olduğu rivayet edilir. Onun sessizliğinde, İbn Receb'in sunduğu gibi orijinal yokluk vardır. {cite:ibn-rajab-jami-ulum-hikam}
 
-Yasa neyin yasa dışı olduğu bölümüne [[concept/halal-haram|dayanır. {cite:ibn-rajab-jami-ulum-hikam}]]
+Bu, [[concept/halal-haram|Helal ve Haram]] bölümüne dayanmaktadır. {cite:ibn-rajab-jami-ulum-hikam}

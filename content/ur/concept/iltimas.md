@@ -2,10 +2,12 @@
 id: concept/iltimas
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/iltimas.md}
 ---
 ## تعریف
-التماس لغت میں طلب کرنا ہے؛ اصطلاح میں برابری کی سطح پر طلب۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
+Eltimas لغوی معنی میں تلاش ہے؛ اس کی بار بار آنے والی شکل کا مطلب ہے بار بار تلاش کرنا۔ تکنیکی طور پر، یہ برابر کے درمیان درخواست ہے، جہاں درخواست دہندہ اور درخواست کنندہ دونوں ایک ہی جگہ پر ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
 
-## حکم
-رمضان کا چاند تلاش کرنا حنفیہ کے نزدیک واجب اور جمہور کے نزدیک مستحب ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314} حرام چیز کی تلاش ممنوع ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
+## فیصلہ
+- یہ درج ذیل چیزوں پر واجب ہے: جیسے رمضان کا ہلال طلب کرنا، جو حنفیوں کے مطابق واجب ہے اور اکثر فقہاء نے تجویز کیا ہے؛ تیمم سے پہلے پانی مانگنا جو واجب ہے؛ اور نماز میں رات کی نماز میں حکم طلب کرنا، جو مستوص ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
+- محرم: جب مطلوبہ چیز شریعت کے تحت ممنوع ہو، جیسے شراب یا کوئی اور ممنوعہ چیز مانگنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}

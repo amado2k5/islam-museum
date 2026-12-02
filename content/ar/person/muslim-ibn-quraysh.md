@@ -1,14 +1,16 @@
 ---
 id: person/muslim-ibn-quraysh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muslim-ibn-quraysh.md}
 ---
-## موجز
-أبو المكارم مسلم بن قريش بن بدران العقيلي، لقبه شرف الدولة، آخر أمراء [[group/banu-uqayl|بني عقيل]] الأقوياء. وهو ابن [[person/quraysh-ibn-badran|قريش بن بدران]] {cite:muntazam-ibn-al-jawzi}.
+
+## نظرة عامة
+أبو المكريم مسلم بن قريش بن بدران العقيلي، الذي كان لقب شرف الدولة، آخر الأقوياء [[group/banu-uqayl|بني عقيل]] أمراء. هو ابن [[person/quraysh-ibn-badran|قريش بن بدران]]. {cite:muntazam-ibn-al-jawzi}
 
 ## حلب
-أخذ حلب سنة 472هـ، وكتب إلى السلطان ملكشاه كتاباً أشهد فيه على نفسه بأن يؤدي عنها ثلاثمئة ألف دينار كل سنة إلى خزانة السلطان، فأجابه إلى ذلك {cite:muntazam-ibn-al-jawzi j.8 p.323}.
+استولى على حلب في عام 472 ه وكتب إلى السلطان مالكشاه وثيقة شهد فيها بنفسه بأنه سيدفع ثلاثمائة ألف دينار سنويا لخزينة السلطان، ووافق السلطان. {cite:muntazam-ibn-al-jawzi j.8 p.323}
 
-## محاولة قتله
-في سنة 474هـ دخل عليه خادمان الحمام متخفيَين، فأدركه أصحابه وهو قريب من الموت فنجا، وقُتل الخادمان. وفي رواية عبد الملك بن حمدان وثب به خادم واحد، وكسر أهله الباب فأخرجوه تالفاً. ثم ظفر بالخادم بعد أيام فقطع لسانه وقتله {cite:muntazam-ibn-al-jawzi j.8 p.331}.
+## محاولة اغتياله
+في عام 474 ه دخل خادمان إلى الحمام متخفيا. وصل إليه رفاقه وهو على وشك الموت، ونجا من الخدم، وقتل الخادم. في تقرير عبد الملك بن حمدان، هاجمه أحد الخدم، فقام رجاله بكسر الباب وأخرجه ميتا. لاحقا أمسك الخادم بعد عدة أيام، وقطع لسانه وقتله. {cite:muntazam-ibn-al-jawzi j.8 p.331}

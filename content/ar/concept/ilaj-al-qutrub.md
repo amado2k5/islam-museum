@@ -1,15 +1,16 @@
 ---
 id: concept/ilaj-al-qutrub
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ilaj-al-qutrub.md}
 ---
 
 ## القاعدة
-علاجه علاج المالنخوليا بعينه إذا كان من صفراء أو سوداء محترقة {cite:canon-ibn-sina-print-v2 p.111}
+علاجه هو علاج الكآبة نفسها، عندما يكون من الصفراء أو الصفراء السوداء المحترقة {cite:canon-ibn-sina-print-v2 p.111}
 
-## تمام العلاج
-ويذكر الكتاب أن يُرطَّب جداً وأن يُقوى قلبه بعد الاستفراغ، وأن تمام علاجه التنويم؛ ثم يصف في آخر الفصل إجراءات شديدة إذا لم ينجع الدواء والعلاج {cite:canon-ibn-sina-print-v2 p.111} {cite:canon-ibn-sina-print-v2 p.112}
+## إكمال العلاج
+يقول الكتاب إنه يجب ترطيب قلبه وتقوية قلبه بعد الإخلاء، وأن إكمال علاجه هو النوم؛ وفي نهاية الفصل يصف الإجراءات القاسية عندما لا تنفع الأدوية أو العلاج {cite:canon-ibn-sina-print-v2 p.111} {cite:canon-ibn-sina-print-v2 p.112}
 
 ## ملاحظة
-لا تُنقل هنا الوصفات ولا المقادير ولا أسماء الأدوية والنباتات ولا أسماء العروق ومواضع الفصد والحجامة والكي ولا طرق الاستعمال. وتُترك كذلك الإجراءات الشديدة المذكورة في آخر الفصل. {cite:canon-ibn-sina-print-v2 p.111} {cite:canon-ibn-sina-print-v2 p.112}
+تم حذف الوصفات، الكميات، أسماء الأدوية والنباتات، أسماء الأوردة ومواقع الاستئصال القشري والحجامة والكيء، وطرق التطبيق. كما تم حذف الإجراءات القاسية المذكورة في نهاية الفصل. {cite:canon-ibn-sina-print-v2 p.111} {cite:canon-ibn-sina-print-v2 p.112}

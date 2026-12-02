@@ -2,14 +2,15 @@
 id: concept/ishtirghaz
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ishtirghaz.md}
 ---
 
 ## ماہیت اور انتخاب
-یہ اپنے مزاج میں انجدان کے قریب مگر اس سے کمتر ہے؛ اس کا سرکہ استعمال کرنا بہتر ہے {cite:canon-ibn-sina-print-v1 p.359}۔ حاشیے میں اس کا نام اونٹ کا کانٹا لکھا ہے، جو فارسی الاصل لفظ ہے {cite:canon-ibn-sina-print-v1 p.359}۔
+فطری طور پر انجوان کے قریب لیکن کم معیار کا ہے، اس لیے سرکہ کو ترجیح دی جاتی ہے {cite:canon-ibn-sina-print-v1 p.359}. حاشیے میں بتایا گیا ہے کہ یہ اونٹ کا کانٹا ہے، جو فارسی اصل کا ایک لفظ ہے {cite:canon-ibn-sina-print-v1 p.359}.
 
 ## مزاج اور افعال
-تیسرے درجے کے آخر میں گرم اور خشک {cite:canon-ibn-sina-print-v1 p.359}۔
+تیسری ڈگری کے آخر میں گرم اور خشک {cite:canon-ibn-sina-print-v1 p.359}.
 
 ## اعضاء کے مطابق فوائد
-معدہ: اس کا سرکہ معدے کے لیے اچھا ہے، اسے صاف اور مضبوط کرتا ہے اور بھوک بڑھاتا ہے؛ اس کا جسم اپنی تیزی سے متلی لاتا ہے اور معدے میں دیر تک رہتا ہے {cite:canon-ibn-sina-print-v1 p.359}۔ بخار: اس کی خاص خاصیت چوتھیا بخار میں فائدہ دینا ہے {cite:canon-ibn-sina-print-v1 p.359}۔
+معدہ: اس کا سرکہ معدے کے لیے فائدہ مند ہے؛ یہ پاکیزہ، مضبوط اور بھوک کو بڑھاتا ہے، جبکہ یہ مادہ خود متلی کا باعث بنتا ہے کیونکہ اس کا جلنے والا اثر ہوتا ہے اور معدے پر دیرپا اثر ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.359}. بخار: اس کی خاص خصوصیت کوارٹر فیور کی راحت ہے {cite:canon-ibn-sina-print-v1 p.359}.

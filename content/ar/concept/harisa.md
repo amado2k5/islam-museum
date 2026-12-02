@@ -1,20 +1,21 @@
 ---
 id: concept/harisa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/harisa.md}
 ---
 
-## موجز
+## نظرة عامة
 
-الحارصة شجة تخدش الجلد وتشقه قليلا ولا تدميه، وتسمى الخادشة والقاشرة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
+الحريسا هو جرح سطحي في الرأس يخدش الجلد ويشق قليلا دون أن يسيل دم. ويسمى أيضا جرح الحكة أو الجرح المتقشر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
 
 ## الحكم
 
-يرى الشافعية والحنابلة، وهو رواية عند الحنفية، أنه لا قصاص فيها، وإنما تجب حكومة عدل لأنه ليس فيها أرش مقدر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
+يرى الشافيون والحنبليون، وأحد الرأي الحنفي، أنه لا يوجد رد فعل على ذلك، وأن التقييم العادل مستحق لأنه لا يحدد مبلغ ثابت بالوحي الوحي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
 
-يرى المالكية، وهو ظاهر المذهب عند الحنفية، وجوب القصاص فيها بالقياس طولا وعرضا وعمقا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
+المالكيس، والنظرة الحنفية الظاهرة، تتطلب انتقاما يقاس بالطول والعرض والعمق. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
 
-## الألفاظ المتصلة
+## جروح ذات صلة
 
-الدامية والباضعة والمتلاحمة والسمحاق شجاج تشترك مع الحارصة في أنها تستحق حكومة عدل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
+الدامية، البديحة، المتالهيمة، والسمحق هي جراح تشترك في نفس القاعدة العامة للتقييم العادل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}

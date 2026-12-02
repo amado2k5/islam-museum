@@ -1,11 +1,12 @@
 ---
 id: place/vila
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/vila.md}
 ---
-## موجز
-يحتفظ المتحف بموضع آبلة بوصفه موقع استيطان يعرفه فهرس بليادس، ويضعه قرب خط عرض 40.66 شمالًا وخط طول 4.70 غربًا. {cite:pleiades 236361}
+## نظرة عامة
+تحفظ أفيلا في المتحف كموقع استيطان معروف في مذكرة الثريا، مما يضعها عند حوالي 40.66° شمالا، 4.70° غربا. {cite:pleiades 236361}
 
 ## في فهرس بليادس
-يدرج فهرس بليادس المفتوح لمواضع العالم القديم هذا الموضع بعنوان «Avila/Obila?» ورقمه 236361، ويصنفه مستوطنة، مع موضع موثق من 330 ق.م إلى 640 م. {cite:pleiades 236361} ومن الأسماء المسجلة «Avila» [330 ق.م – 640 م]؛ «Obila» [30 ق.م – 300 م]. {cite:pleiades 236361} ويصفه بأنه موضع قديم ورد ذكره في أطلس بارينغتون للعالمين اليوناني والروماني، لوحة 24، المربع G4. {cite:pleiades 236361}
+الثريا، السجل المفتوح للأماكن القديمة، يدرج هذا المكان تحت عنوان «أفيلا/أوبيلا؟» ⁦(الثريا رقم 236361)⁩، مصنف كمستوطنة، مع موقع موثق من 330 قبل الميلاد إلى 640 ميلادي. {cite:pleiades 236361} تشمل الأسماء المسجلة «أفيلا» [330 قبل الميلاد – 640 ميلادي]؛ «أوبيلا» [30 قبل الميلاد – 300 ميلادي]. {cite:pleiades 236361} يصفها الثريا بأنها مكان قديم مذكور في أطلس بارينغتون للعالم اليوناني والروماني، الخريطة 24، الشبكة G4. {cite:pleiades 236361}

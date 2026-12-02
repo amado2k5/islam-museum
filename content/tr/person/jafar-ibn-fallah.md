@@ -2,11 +2,11 @@
 id: person/jafar-ibn-fallah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/jafar-ibn-fallah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/jafar-ibn-fallah.md}
 ---
 ## Özet
-Ebu Ali Ca'far bin Falah el-Kattami, İfrikiye hükümdarı el-Mu'izz bin Taqi el-Din el-Mansur el-Ubeydi'nin komutanlarından biri. {cite:wafayat-ayan}
+Afrika'nın hükümdarı el-Mu'izz bin Taqi el-Mansur el-Ubeydi'nin liderlerinden biri olan Ebu Ali Ca'far bin Falah el-Katami. {cite:wafayat-ayan}
 
 ## Şam
-Mısır topraklarını ele geçirdiğinde onu Levant'a gönderdi ve 358 Hicce'de Dhu al-Hijjah'da Ramla'yı fethetti. Daha sonra 59 Hicri yılında Muharrem'de Şam'ı fethetti ve 60 yılına kadar orada kaldı; ta ki el-Hasan ibn Ahmed el-Karmati (el-A'saam olarak bilinir) hastayken ona çıkıp onu yakalayıp öldürdü ve birçok yoldaşını öldürdü. {cite:wafayat-ayan}
+Mısır'ın kontrolünü ele geçirdiğinde, onu Levant'a gönderdi ve 358 Hicce'de Zhu'l-Raml'a baskın düzenledi. Sonra 59 Hicri Muharrem'de Şam'a baskın düzenledi ve 60 Hile kadar orada kaldı; o yıl El-Hasan ibn Ahmed el-Kurmati, nam-ı diğer El-Esam ona hastayken birçok yoldaşını yakalayıp öldürdüğünü ve öldürdüğünü açıkladı. {cite:wafayat-ayan}

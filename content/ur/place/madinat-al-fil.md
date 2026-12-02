@@ -2,12 +2,13 @@
 id: place/madinat-al-fil
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/madinat-al-fil.md}
 ---
-## خلاصہ
-مدینۃ الفیل خوارزم کے سب سے محفوظ شہروں میں سے ہے، ماخذ کے مطابق۔ ماخذ علی بن مجاہد سے نقل کرتا ہے کہ اس سے مراد سمرقند ہے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+ہاتھی کا شہر خوارزم کا سب سے مضبوط شہر ہے، اس ماخذ کے مطابق۔ آخری نے علی ابن مجاہد کا حوالہ دیا ہے، جو اسے سمرقند قرار دیتے ہیں۔ {cite:futuh-buldan-maarif-1407}
 
 ## فتح
-ماخذ بیان کرتا ہے کہ امیہ بن عبداللہ بن خالد بن اسید نے اسے فتح کیا، پھر وہاں کے لوگوں نے عہد توڑ دیا۔ یزید بن المہلب نے اسے لینا چاہا مگر قابو نہ پا سکے، پھر قتیبہ بن مسلم نے اسے فتح کیا۔ ماخذ اس بارے میں کعب الاشتری کا قول بھی نقل کرتا ہے۔ {cite:futuh-buldan-maarif-1407}
+ماخذ کے مطابق امیہ ابن عبداللہ بن خالد بن سعید نے اس پر حملہ کیا لیکن اس کے باشندوں نے ان کے معاہدے کی خلاف ورزی کی۔ یزید ابن محل نے اسے قبضے میں لینے کی کوشش کی لیکن ناکام رہا، اور آخرکار قطیبہ ابن مسلم نے اسے قبضے میں لے لیا۔ ماخذ اس معاملے پر کعب العشری کا حوالہ دیتا ہے۔ {cite:futuh-buldan-maarif-1407}
 
-اس مضمون کے اعداد و شمار میں تاریخیں درج نہیں۔ مزید ماخذ کی ضرورت ہے۔
+تاریخیں مضمون کے ڈیٹا میں ذکر نہیں کی گئیں۔ اضافی ماخذ درکار ہے۔

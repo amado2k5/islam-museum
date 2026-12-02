@@ -1,26 +1,28 @@
 ---
 id: concept/izam
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/izam.md}
 ---
 
 ## الأفعال والخواص
-العظام المحرقة محللة مجففة {cite:canon-ibn-sina-print-v1 p.622}
+العظام المحترقة تذوب وتجف {cite:canon-ibn-sina-print-v1 p.622}
 
 ## الزينة
-قيل إن كعب الخنزير إذا طلي به على البرص نفع {cite:canon-ibn-sina-print-v1 p.622}
+يقال إن عظم كعب الخنزير عند وضعه على البهاق يستفيد {cite:canon-ibn-sina-print-v1 p.622}
 
 ## آلات المفاصل
-قيل إن عظام الناس ينفع سقيها من وجع المفاصل، وهو نقل منسوب يورده الكتاب لا إرشاد {cite:canon-ibn-sina-print-v1 p.622}
+يقال إن عظام الإنسان عند إعطاؤها للشرب تفيد ألم المفاصل؛ وهذا تقرير منسوب قدمه الكتاب، وليس نصيحة {cite:canon-ibn-sina-print-v1 p.622}
 
 ## أعضاء الرأس
-قيل إن عظام الناس تشفي من الصرع، وقال جالينوس إن إنسانا كان يسقي الناس هذا سرا فيزيل صرعهم وقد أدرك ذلك الإنسان. وهذه نقول منسوبة يوردها الكتاب لا إرشاد {cite:canon-ibn-sina-print-v1 p.622}
+يقال إن عظام البشر تعالج الصرع، وقال جاليان إن رجلا كان يعطيه للناس سرا ويزيل الصرع، وتم اكتشاف ذلك الرجل. هذه تقارير منسوبة قدمها الكتاب، وليس نصيحة {cite:canon-ibn-sina-print-v1 p.622}
 
 ## أعضاء الغذاء
-قيل إن كعب التيس بالسكنجبين يذيب الطحال {cite:canon-ibn-sina-print-v1 p.622}
+يقال إن عظم كعب الماعز الموجود بالأوكسيميل يذيب الطحال {cite:canon-ibn-sina-print-v1 p.622}
 
 ## أعضاء النفض
-قيل إن سوق البقر المحرقة تقطع نزف الدم والدوسنطاريا واستطلاق البطن {cite:canon-ibn-sina-print-v1 p.622}
+يقال إن ساق الثور المحترقة توقف تدفق الدم والزحار والأمعاء المرتخية {cite:canon-ibn-sina-print-v1 p.622}
 
 ## الرحم والطمث والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-قيل إن كعب التيس يهيج الباه {cite:canon-ibn-sina-print-v1 p.622}
+يقال إن عظم كعب الماعز يثير الرغبة {cite:canon-ibn-sina-print-v1 p.622}

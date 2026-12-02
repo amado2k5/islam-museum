@@ -1,13 +1,14 @@
 ---
 id: place/ibiza
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/ibiza.md}
 ---
-## موجز
-يابسة هي جزيرة إيبيزا في جزر البليار. عبرها ابن جبير في طريقه من صقلية إلى الأندلس. {cite:geonames-gazetteer}
+## نظرة عامة
+يابيسا هي جزيرة إيبيزا في جزر البليار. مر ابن جبير عبرها في طريقه من صقلية إلى الأندلس. {cite:geonames-gazetteer}
 
-يحتاج إلى مصدر إضافي: بيانات الموقع من المعجم الجغرافي، ورواية ابن جبير تحتاج إلى استشهاد بنص الرحلة.
+هناك حاجة إلى مصدر إضافي: بيانات الموقع مأخوذة من السجل الجغرافي، وحساب ابن جبير يحتاج إلى استشهاد من نص السفر.
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار iDAI.gazetteer هذا الموضع برقم 2359879، ويصنفه موضعًا مأهولًا، باسم مفضل «Ibiza (Ciudad)»، ويجعله تحت «Ibiza (Isla)» في تسلسله الهرمي، ومن أسمائه المسجلة Ebusim، Ибица، Vila d'Eivissa. {cite:idai-gazetteer 2359879}
+سجل المعهد الألماني للآثار، iDAI.gazetteer، هذا المكان كرقم 2359879، مكتوب كمكان مأهول، مع الاسم المفضل «إيبيزا ⁦(سيوداد)⁩» تحت «إيبيزا ⁦(إيسلا)⁩» في تسلسلها، وأسماء مسجلة تشمل إبوسيم، وفايا ديفيسا. {cite:idai-gazetteer 2359879}

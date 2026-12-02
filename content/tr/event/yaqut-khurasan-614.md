@@ -2,11 +2,11 @@
 id: event/yaqut-khurasan-614
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/yaqut-khurasan-614.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/yaqut-khurasan-614.md}
 ---
 ## Özet
-Halep'ten Yakut, önce Musul'a, ardından Erbil'e, ardından Horasan'a yöneldi ve Bağdat'tan geçmedi; çünkü orada Şamlı muadili onu tanıyıp haberini verip öldürülecekti {cite:mawsuat-a3lam-ulama-adaba p. 277}. Bu, 613–614 Hicri / 1216–1217 M.S. {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} yıllarında gerçekleşti.
+Halep'ten ayrıldı, Yaqut Musul ve Erbil'e yöneldi, ardından Bağdat'tan kaçınarak Şam'daki rakibinin onu tanıyıp haberi yaymasından korkarak — ki bu ölüm anlamına gelirdi — bu da ölüm anlamına gelirdi — {cite:mawsuat-a3lam-ulama-adaba p. 277}. Bu olay 613 ile 614 Hicri / 1216-1217 yılları arasında gerçekleşmiştir {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.
 
-## Shadiyakh Nishapur
-Nişapur'da böyle bir özlemin sınavını bekliyordu: güzel bir Türk köle kızına aşık oldu ve onunla yaklaşık iki yıl kaldı, sonra onu — Ray ve Sarakhs'a — bıraktı ve üzüntü onu {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 277} ile doldurdu.
+## Shadyakh Nishapur
+Nişapur'da onu duygusal bir sınav bekliyordu: güzel bir Türk kölesine aşık oldu ve orada neredeyse iki yıl kaldıktan sonra—Rai ve Ferns'e gitmek—kederle dolu bir kalple ayrıldı {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 277}.

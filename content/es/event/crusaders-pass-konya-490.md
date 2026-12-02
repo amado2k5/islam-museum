@@ -2,11 +2,11 @@
 id: event/crusaders-pass-konya-490
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/crusaders-pass-konya-490.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/crusaders-pass-konya-490.md}
 ---
 ## Resumen
-En 1097 el ejército de la Primera Cruzada pasó por [[place/konya|Konya]] (Iconio) en su marcha a través de Anatolia; no encontró allí fortificaciones utilizables, pero se benefició de los jardines que rodeaban la ciudad. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
+En 1097, el ejército de la Primera Cruzada pasó casi [[place/konya|Konya]] (Iconium) durante su marcha por Anatolia; no encontró fortificaciones útiles allí, pero pudo disfrutar de los jardines que rodeaban la ciudad. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
 
 ## Una base bizantina
-En los siglos de las invasiones árabes, Konya había sido una base militar bizantina que los incursores esquivaban deliberadamente, a favor de Tarso o de Capadocia por las rutas del norte; por eso la ciudad se menciona tan pocas veces en las historias militares. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
+Durante los siglos de invasiones árabes, Konya había sido una base militar bizantina que los invasores evitaron deliberadamente, prefiriendo Tarso o Capadocia por rutas del norte; por eso la ciudad se menciona tan raramente en las historias militares. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}

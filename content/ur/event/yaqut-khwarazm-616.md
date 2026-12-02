@@ -2,10 +2,11 @@
 id: event/yaqut-khwarazm-616
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yaqut-khwarazm-616.md}
 ---
 ## خلاصہ
-616ھ/1219ء میں منگولوں کے خوف سے — جو علماء اور کتب خانوں کے ساتھ وحشیانہ سلوک کرتے تھے — یاقوت کو مرو چھوڑنا پڑا {cite:mawsuat-a3lam-ulama-adaba p. 278}. خراسان — بلخ، مرو الروذ، ہرات — کا چکر لگا کر نسا اور پھر خوارزم گیا {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}۔
+616/1219 میں، یاقوت کو منگولوں اور علماء و لائبریریوں کے ساتھ ظالمانہ سلوک کے خوف سے مارو چھوڑنا پڑا {cite:mawsuat-a3lam-ulama-adaba p. 278}. انہوں نے خراسان — بلخ، مرو الروض، هرات — کا دورہ کیا، پھر ناسا گئے اور پھر خوارزم گئے {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.
 
-## جمی ہوئی دوات
-جرجانیہ سخت سردی میں پہنچا اور لکھنے کی کوشش کی مگر نہ کر سکا۔ کہتا ہے: «میں نے وہاں کچھ لکھنے کی بڑی کوشش کی مگر دوات کے جم جانے سے ممکن نہ ہوا یہاں تک کہ اسے آگ کے قریب رکھ کر پگھلانا پڑتا؛ اور جب پیالہ ہونٹوں کے قریب لاتا تو جم کر ان سے چمٹ جاتا» {cite:mawsuat-a3lam-ulama-adaba p. 278}۔
+## منجمد سیاہی
+وہ شدید سردی میں جارجیا پہنچے اور لکھنے اور کمپوز کرنے کی کوشش کی، لیکن وہ نہیں کر سکے۔ وہ کہتے ہیں: 'میں نے وہاں کچھ لکھنے کی کوشش کی، لیکن جمی ہوئی سیاہی نے اجازت نہیں دی جب تک میں اسے آگ پر لے کر پگھلا نہ دوں؛ اور جب انہوں نے پیالہ میرے ہونٹوں کے قریب لایا، تو وہ ان سے چپک گیا، جم گیا۔' {cite:mawsuat-a3lam-ulama-adaba p. 278}.

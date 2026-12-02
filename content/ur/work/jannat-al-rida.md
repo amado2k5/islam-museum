@@ -2,10 +2,11 @@
 id: work/jannat-al-rida
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/jannat-al-rida.md}
 ---
-## موجز
-ابو یحییٰ ابن عاصم، الرئیس القاضی، کی کتاب، جو اندلس کے ضائع ہونے پر قضا کے سامنے تسلیم کے موضوع پر ہے۔ اس کا عنوان «جنۃ الرضی فی التسلیم لما قدر اللہ وقضی» ہے۔ {cite:nafh-tib-maqqari p.512}
+## جائزہ
+ابو یحییٰ ابن عاصم، سپریم جج، کی ایک کتاب، جو اندلس کے نقصان کے بعد حکمرانی کے تابع ہونے کے بارے میں ہے، جس کا عنوان ہے "میں نے خدا کے حکم اور فیصلے کے تابع ہو کر اطمینان حاصل کیا۔" {cite:nafh-tib-maqqari p.512}
 
 ## کتاب کا خیال
-مقری نقل کرتے ہیں کہ مؤلف نے اس میں دکھایا کہ عیسائی کسی بڑے شہر پر تب تک قابض نہ ہوئے جب تک انہوں نے اختلاف کے اسباب کو تقویت نہ دی اور مسلمانوں میں پھوٹ ڈالنے کی کوشش نہ کی۔ انہوں نے جزیرے کے بادشاہوں کے درمیان مکر اور دھوکے سے فساد ڈالا، اور اس کے محافظوں کو فتنوں میں ایک دوسرے کے خلاف بھڑکایا۔ {cite:nafh-tib-maqqari p.512}
+المقری بیان کرتے ہیں کہ مصنف نے دکھایا کہ عیسائیوں نے متحدہ زمینوں پر قبضہ نہیں کیا جب تک کہ وہ مسلمانوں میں اختلاف پیدا نہ کر سکیں۔ وہ کہتے ہیں کہ انہوں نے جزیرہ نما کے بادشاہوں کے درمیان دھوکہ دہی اور فریب کے ذریعے اختلاف پیدا کیا اور خانہ جنگی میں ایک دوسرے کے خلاف دفاع کرنے والوں کو اکسایا۔ {cite:nafh-tib-maqqari p.512}

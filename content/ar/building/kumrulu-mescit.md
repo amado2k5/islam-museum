@@ -1,12 +1,13 @@
 ---
 id: building/kumrulu-mescit
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/kumrulu-mescit.md}
 ---
 
-## موجز
-مسجد قومرولو، «مسجد اليمامة الصغير»، على التل الخامس بإسطنبول؛ اشتُق اسمه من كسر نحت بيزنطي مدمج في الجسبة ⁦(النافورة)⁩ المجاورة يصور يمامتين ترتشفان من نبع الحياة {cite:freely-ottoman-architecture-2011 pp.136-137}.
+## نظرة عامة
+سمي مسجد كومرولو ميشيت، "المسجد الصغير للحمامة السلحفاة" على التل الخامس، اسمه من قطعة من منحوتات بيزنطية مدمجمة في التشيشمي المجاور، تظهر حمامتين سلحفاتين تشرب من نافورة الحياة {cite:freely-ottoman-architecture-2011 pp.136-137}.
 
 ## التاريخ
-أهمية المسجد في بانيه: عتيق سنان، المهندس الأكبر لمحمد الفاتح ومصمم جامع الفاتح الأصلي؛ ويقوم شاهد قبره في حديقة المسجد ونقشه يذكر أنه أُعدم سنة 1471م — يُقال، كما يروي فريلي، لأنه لم يجعل جامع الفاتح أعلى من آيا صوفيا {cite:freely-ottoman-architecture-2011 p.137}.
+يتركز اهتمامها بشكل رئيسي على مؤسسها: عتيك سنان، المهندس المعماري الرئيسي لمحمد الفاتح ومصمم فتح الجامع الأصلي. يقف شاهد قبره في حديقة المسجد، ويسجل النقش أنه أعدم عام 1471 — ويقال فريلي إنه لم يجعل مسجد الفاتح أعلى من حاجيا صوفيا {cite:freely-ottoman-architecture-2011 p.137}.

@@ -1,14 +1,15 @@
 ---
 id: concept/canon-matured-healthy-urine
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/concept/canon-matured-healthy-urine.md}
 ---
 ## موجز
-يصف ابن سينا في الفصل الثامن البول النضيج الصحي الفاضل: معتدل القوام لطيف الصبغ إلى الأترجية، محمود الرسوب، معتدل الرائحة. {cite:canon-ibn-sina-print-v1 p.197}.
+في الفصل الثامن، يصف ابن سينا بولا ناضجا وصحي وممتاز: بقوام معتدل، ذو لون ليموني ناعم، ورواسب جديرة بالثناء، ورائحة معتدلة. {cite:canon-ibn-sina-print-v1 p.197}.
 
-## الصفة
-هو معتدل القوام لطيف الصبغ إلى الأترجية محمود الرسوب، على الصفة المذكورة من البياض والخفة والملاسة والاستواء واستدارة الشكل، وتكون الرائحة معتدلة لا منتنة ولا خامدة. {cite:canon-ibn-sina-print-v1 p.197}.
+## الوصف
+له قوام معتدل ونغمة ناعمة تشبه الليمون، مع رواسب جديرة بالثناء من النوع الموصوف: أبيض، خفيف، ناعم، موحد، ومستدير، ورائحته معتدلة، ليست كريهة الرائحة ولا خافتة. {cite:canon-ibn-sina-print-v1 p.197}.
 
-## الدلالة في المرض الحاد
-مثل هذا البول إذا رؤي في مرض في غاية الحدة دفعة دل على إفراق يكون في اليوم الثاني. {cite:canon-ibn-sina-print-v1 p.197}.
+## علامة في مرض حاد
+إذا لوحظ مثل هذا البول فجأة في مرض شديد الخطورة، فهذا يشير إلى حدوث هدأ في اليوم الثاني. {cite:canon-ibn-sina-print-v1 p.197}.

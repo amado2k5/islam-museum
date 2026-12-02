@@ -1,14 +1,15 @@
 ---
 id: concept/canon-signs-of-excess-of-blood
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-signs-of-excess-of-blood.md}
 ---
 ## موجز
-في الفصل السابع يبدأ ابن سينا بعلامات غلبة الدم، وهي قريبة من علامات الامتلاء بحسب الأوعية {cite:canon-ibn-sina-print-v1 pp.164-165}.
+في الفصل السابع يبدأ ابن سنة علامات الفكاهة السائدة مع الدم، التي تقترب من علامات امتلاء الأوعية {cite:canon-ibn-sina-print-v1 pp.164-165}.
 
 ## العلامات
-يحدث ثقل في البدن، في أصل العينين خاصة والرأس والصدغين، وتمطّ وتثاؤب ونعاس لازب، وتكدر الحواس وإعياء بلا تعب سابق، وحلاوة في الفم غير معهودة وحمرة في اللسان، وربما ظهرت في البدن دماميل وفي الفم بثور، ويسيل الدم من المواضع السهلة الانصداع كالمنخر والمقعدة واللثة {cite:canon-ibn-sina-print-v1 pp.164-165}.
+هناك ثقل في الجسم، خاصة عند جذور العينين، في الرأس والصدغين؛ تمدد، تثاؤب، نعاس؛ حواس باهتة وإرهاق دون جهد مسبق؛ حلاوة غير معتادة في الفم ولسان أحمر؛ قد تظهر دمامل على الجسم وبثور في الفم، ويتدفق الدم من أماكن تنشق بسهولة، مثل فتحة الأنف، وفتحة الشرج، واللثة {cite:canon-ibn-sina-print-v1 pp.164-165}.
 
-## القرائن
-يدل عليه أيضاً المزاج والتدبير السالف والبلد والسن والعادة وبعد العهد بالفصد، والأحلام كرؤية الأشياء الحمر وسيلان الدم الكثير {cite:canon-ibn-sina-print-v1 p.165}.
+## المؤشرات الداعمة
+الطباع، النظام المبكر، البلد، العمر، العادة، ومرور وقت طويل منذ آخر عملية استئصال للوريد تشير أيضا إلى ذلك، وكذلك أحلام الأشياء الحمراء وتدفق الدم الكبير {cite:canon-ibn-sina-print-v1 p.165}.

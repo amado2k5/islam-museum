@@ -2,11 +2,11 @@
 id: event/mawardi-qadi-ustuwa-baghdad
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/mawardi-qadi-ustuwa-baghdad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/mawardi-qadi-ustuwa-baghdad.md}
 ---
 ## Özet
-Basra ve Bağdat'taki eğitimini tamamladıktan sonra [[person/al-mawardi|El-Mawardi]] öğretmen oldu. Bilgisinin genişliği ve çeşitliliği prenslerin dikkatini çekti ve [[place/nishapur|Nişapur yakınlarındaki Astawa da dahil olmak üzere çeşitli yerlerde]], daha sonra da Bağdat'ın kadısı olarak atandı {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
+Basra ve Bağdat'taki eğitimini tamamladıktan sonra, [[person/al-mawardi|El-Mufaradi]] Öğretmen oldu; geniş bilgisi yetkililerin dikkatini çekti ve yakınlardaki Ostawa da dahil olmak üzere birkaç şehirde yargıç olarak atandı [[place/nishapur|Nishapur]] — Bu görevi Bağdat'ta üstlenmeden önce {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
 
-## Yargı ve Hizmetler
-İbn el-Cevzi biyografisinde “birçok ülkede kadılık görevini üstlendiğini” ve “Dört bin sayfada fıkıhıyı genişlettiğini ve kırk sayfada özetlediğini” söyler; “genişlettiği” ile “el-Havi”yi, “özetlediği” ile de “el-İkna’”yı {cite:muntazam-ibn-al-jawzi j.8 p.199} kastedmektedir.
+## Hakimin Rolü ve Hizmeti
+İbn el-Cevzi otobiyografisinde "birçok yerde yargıç olarak hizmet ettim" der; şöyle derdi: "Fıkıhı dört bin sayfada yayımladım ve sonra kırk sayfaya özetledim," ilk dönemde el-Hawi'ye, ikinci dönemde ikna etmeye atıfta bulunuyordu {cite:muntazam-ibn-al-jawzi j.8 p.199}.

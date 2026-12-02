@@ -2,21 +2,21 @@
 id: concept/fawfal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/fawfal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/fawfal.md}
 ---
 
 ## Doğa
-Hindistan'da cevize benzeyen ancak kırmızı renkte ve güçlü parçalanmaya sahip bir bitki meyvesi, kırıldığında kısımları sürtünür. Hoş bir aroması vardır. Hindistan halkı onu hoş tadı için yer, dişleri kırmızı yapar ve gücü sandal ağacına {cite:canon-ibn-sina-print-v1 p.625} yakındır.
+Hint bitkisinin meyvesi muskata benzer, ancak falfal kırmızıdır ve kırılması zordur, kırıldığında çöken kısımlar hoş bir kokuya sahiptir. Hindistan halkı onu kokulu bulur, dişleri kırmızı yapar ve sandal ağacına yakın güçlüğe sahiptir. {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Baskı
-Üçüncü gün kuru soğuk {cite:canon-ibn-sina-print-v1 p.625}
+Serin ve kuru üçüncü derece iç mekan {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Fiiller ve Özellikler
-Debriyaj güç soğutucu {cite:canon-ibn-sina-print-v1 p.625}
+Son derece ferahlatıcı ve tutuşturucu {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Tümörler ve sivilceler
-Kalın, sıcak tümörler için iyidir {cite:canon-ibn-sina-print-v1 p.625}
+Sıcak ve yoğun şişlik için iyi {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Göz organları
-Göz iltihabı olanlar için uygundur ve pansuman olarak maddelerin uygulanmasını önler {cite:canon-ibn-sina-print-v1 p.625}
+Göz iltihabı olan kişiler için uygundur ve kompreslerde maddelerin göz kapaklarına yerleşmesini engeller. {cite:canon-ibn-sina-print-v1 p.625}

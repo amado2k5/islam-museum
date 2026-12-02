@@ -1,14 +1,15 @@
 ---
 id: concept/canon-heavy-pain
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-heavy-pain.md}
 ---
 ## موجز
-سبب الوجع الثقيل ورم في عضو غير حساس كالرئة والكلية والطحال ينجذب إلى أسفل بثقله فيجذب العضو باللفافة والغلافة، أو ورم في عضو حساس أبطل ألمه حسّه كالسرطان في فم المعدة {cite:canon-ibn-sina-print-v1 p.150}.
+الألم الشديد ناتج عن تورم في عضو غير حساس مثل الرئة أو الكلى أو الطحال، الذي يغوص بثقله ويسحب العضو من لفائفه، أو بسبب تورم في عضو حساس ألمه الخاص الذي ألغى إحساسه، مثل سرطان في فم المعدة {cite:canon-ibn-sina-print-v1 p.150}.
 
 ## عضو غير حساس
-سبب الوجع الثقيل ورم في عضو غير حساس كالرئة والكلية والطحال، فإن ذلك الورم لثقله ينجذب إلى أسفل فيجذب العضو باللفافة والغلافة بانجذابه إلى أسفل {cite:canon-ibn-sina-print-v1 p.150}.
+سبب الألم الشديد هو تورم في عضو لا يشعر به، مثل الرئة والكلى والطحال: بثقله يسحب التورم إلى الأسفل ويسحب العضو من الغلاف والغمد أثناء غرقه {cite:canon-ibn-sina-print-v1 p.150}.
 
-## حس أبطله الألم
-أو ورم في عضو حساس إلا أن نفس الألم قد أبطل حسّ العضو، مثل السرطان في فم المعدة، فإنه يُحس بثقله ولا يوجع لإبطاله الحس {cite:canon-ibn-sina-print-v1 p.150}.
+## الإحساس الذي ألغى بالألم
+أو هو تورم في عضو حساس ألمه قد أزال الإحساس بدوره، كما هو الحال مع سرطان في فم المعدة: يشعر بوزنه، لكنه لا يؤلمه لأنه أزال الإحساس {cite:canon-ibn-sina-print-v1 p.150}.

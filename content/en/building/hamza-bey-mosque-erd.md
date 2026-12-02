@@ -1,18 +1,12 @@
 ---
 id: building/hamza-bey-mosque-erd
 lang: en
-source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 188-189"
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/building/hamza-bey-mosque-erd.md}
 ---
 ## Overview
-The mosque took Hamza Bey's name from the palanka (redoubt) he built in Ottoman times; it was built under Süleyman the Magnificent and repaired by İsmail Pasha, governor of Buda, in the 1660s. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}
+The mosque takes Hamza Bey's name from the palanka, or redoubt, he built during the Ottoman era; built under Suleiman the Magnificent, it was repaired in the 1660s by İsmail Pasha, governor of Buda. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}
 
 ## History
-Abandoned after Turkish rule in Hungary ended, it was destroyed by a flood in 1838, leaving only its cut-stone minaret, which K. Ferenczy restored in 1970-72, renewing the damaged parts and building a symbolic mihrab of concrete. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189} It is one of the three Turkish minarets surviving in Hungary. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}
+Abandoned after the end of Turkish rule in Hungary, it was destroyed by a flood in 1838; only its ashlar stone minaret remained, restored in 1970-1972 by K. Ferenczy, who renewed the damaged parts and built a symbolic concrete mihrab. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189} It is one of the three surviving Turkish minarets in Hungary. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}

@@ -2,11 +2,11 @@
 id: object/rub-al-tamm-ibn-al-shatir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/object/rub-al-tamm-ibn-al-shatir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/object/rub-al-tamm-ibn-al-shatir.md}
 ---
-## Ringkasan
-Sebuah instrumen yang dipasang [[person/ibn-al-shatir|oleh Ibn al-Shatir]] al-Mikati di [[place/damascus|Damaskus]]. Ia menemukan instrumen astronomi tidak cukup untuk semua fungsi astronomi di setiap tampilan, dan cacat terjadi pada sebagian besar karya tersebut. {cite:kashf-zunun-furqan p.570-571}
+## Ikhtisar
+Dibuat dengan mesin [[person/ibn-al-shatir|Ibn al-Shatir]], orang yang bertanggung jawab atas jam doa (ditentukan), dalam [[place/damascus|Damaskus]]. Ditemukan bahwa instrumen astronomi tidak memungkinkan semua operasi astronomi di lintang mana pun, dan kesalahan ini telah meresap ke sebagian besar fungsi yang mereka layani. {cite:kashf-zunun-furqan p.570-571}
 
-## Tujuan
-Ia menetapkan 'kawasan sempurna' untuk menghasilkan semua perbuatan di semua cakrawala, dengan tujuan yang mudah dan bukti yang jelas, menurut 'Kashf al-Zunun'. {cite:kashf-zunun-furqan p.570-571}
+## Tujuannya
+Ia menciptakan "kuartal penuh" (pegas keseluruhan) sehingga semua operasi dapat dilakukan di semua iklim, dengan bidikan yang mudah dan tampilan yang jelas, menurut detektor zona. {cite:kashf-zunun-furqan p.570-571}

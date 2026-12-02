@@ -1,14 +1,15 @@
 ---
 id: practice/dhabihah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/practice/dhabihah.md}
 ---
-## موجز
-الذبح في الفقه ضد النحر: النحر الطعن في اللبّة ويستحب في الإبل، والذبح في الغنم ونحوها؛ والعقر الإصابة القاتلة للحيوان في أي موضع غير مقدور عليه سواء بسهم أم بجوارح السباع والطير. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8380}
+## نظرة عامة
+في الفقه، يتناقض الذب مع النهر: النثر هو طعن الصدر العلوي — ينصح بالجمال — بينما الذب للأغنام وما شابه؛ العقر هو جرح قاتل للحيوان حيثما لا يمكن الوصول إليه للذبح، بالسهم أو بالحيوانات والطيور الجارحة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8380}
 
-## التذكية
-في اللغة مصدر ذكّيت الحيوان أي ذبحته أو نحرته، وفي الاصطلاح السبب الموصل لحل أكل الحيوان البري اختياراً؛ وعرفها الحنفية بالسبيل الشرعية لبقاء طهارة الحيوان وحل أكله إن كان مأكولاً وحل الانتفاع بجلده وشعره إن كان غير مأكول. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8381}
+## تذكية
+الاسم اللفظي للدكايتو — الذبح أو النهر؛ في الاستخدام، الوسيلة التي تسمح بأكل الحيوان البري متى شاءت، وللحنفيين هي الطريقة الشرعية للحفاظ على طهارة الحيوان والسماح لحمه إذا كان صالحا للأكل، أو جلده وشعره إذا لم يكن كذلك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8381}
 
-## أثرها
-للذكاة أثر في الحيوان المأكول وغير المأكول، وتفصيلها في شروط الذابح والمذبوح عند المذاهب. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8381} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8412}
+## تأثيره
+تؤثر التضحية على كل من الحيوان الصالح للأكل وغير الصالح للأكل؛ وتفاصيل ظروف المذبح والمذبوخ في معالجات المدارس للذبائح. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8381} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8412}

@@ -1,14 +1,16 @@
 ---
 id: concept/ibrisam
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ibrisam.md}
 ---
 
 ## الماهية والاختيار
-الإبريسم هو الحرير، وهو من المفرّحات القلبية {cite:canon-ibn-sina-print-v1 p.374}. أفضله الخام منه، وقد يُستعمل المطبوخ إذا لم يكن مصبوغاً، والمقزّز أولى من المحرق {cite:canon-ibn-sina-print-v1 p.374}.
+إبريسام من الحرير، يعتبر من الأدوية التي تثير القلب {cite:canon-ibn-sina-print-v1 p.374}. النوع النيء هو الأفضل؛ يمكن استخدام النوع المسلوق إذا لم يكن مصبوقا، ويفضل النوع منزوع الصمغ على المحروق {cite:canon-ibn-sina-print-v1 p.374}.
 
 ## الطبع والأفعال
-حار في الأولى يابس فيها {cite:canon-ibn-sina-print-v1 p.374}. وفيه تلطيف ونشف وتفريح بخاصية فيه {cite:canon-ibn-sina-print-v1 p.374}. ويعدّل يُبسه اعتدال مزاجه، وهو من أدوية تقوية الروح والمعدة على تصرّف الغذاء، وذلك بلا وزن {cite:canon-ibn-sina-print-v1 p.375}.
+ساخن من الدرجة الأولى وجاف فيه {cite:canon-ibn-sina-print-v1 p.374}. إنه يرقق، ويجف، ويشعر بالإثارة بفضل خاصته الخاصة {cite:canon-ibn-sina-print-v1 p.374}. جفافه يخفف بتوازن طباعه؛ وهو من الأدوية التي تقوي الروح والمعدة لهضم الطعام، ولا يعطى وزن {cite:canon-ibn-sina-print-v1 p.375}.
 
 ## المنافع بحسب الأعضاء
-في أعضاء الغذاء: ينفع لصلابة الرئة بمرارته وتدبيغه، وذلك لتلطيفه وتنشيفه من غير لذع، ويبوسته المعتدلة، وليس يختصّ منه نوع {cite:canon-ibn-sina-print-v1 p.374}. في أعضاء البصر: إذا اتُّخذ منه كحل نفع، ومنع الدمعة، ونشّف القروح التي في العين {cite:canon-ibn-sina-print-v1 p.374} {cite:canon-ibn-sina-print-v1 p.375}.
+الأعضاء الغذائية: يقول الكتاب إنها تساعد على صلابة الرئة، من خلال مرارتها وتسميرها، وترققها وتجفيفها دون احتراق، وجفافها المعتدل؛ لا يتم تمييز نوع معين {cite:canon-ibn-sina-print-v1 p.374}. العيون: مصنوعة على شكل كحل، تساعد وتمنع التمزق وتجفف تقرحات العين {cite:canon-ibn-sina-print-v1 p.374} {cite:canon-ibn-sina-print-v1 p.375}.

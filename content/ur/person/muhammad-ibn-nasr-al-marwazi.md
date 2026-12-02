@@ -2,11 +2,12 @@
 id: person/muhammad-ibn-nasr-al-marwazi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-nasr-al-marwazi.md}
 ---
 ## خلاصہ
-ابو عبد اللہ محمد بن نصر المروزی، فقیہ۔ وہ بغداد میں پیدا ہوئے، نیشاپور میں پرورش پائی اور سمرقند میں مقیم ہوئے۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
+ابو عبداللہ محمد ابن نصر المروازی ایک فقیہ تھے۔ وہ بغداد میں پیدا ہوئے، نیشاپور میں پلے بڑھے اور سمرقند میں آباد ہوئے۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
 
-شیرازی کے بیان کے مطابق ان کی ولادت 202ھ اور وفات 294ھ میں ہوئی۔ ان تاریخوں کو تقریباً عیسوی سنہ میں تبدیل کیا گیا ہے ⁦(تقریباً 818ء اور 907ء)⁩۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
+الشیرازی کہتے ہیں کہ وہ 202 ہجری میں پیدا ہوئے اور 294 ہجری میں وفات پا گئے۔ انہوں نے دونوں تاریخوں کو تقریبا گریگورین کیلنڈر ⁦(تقریبا 818 اور 907 عیسوی)⁩ میں تبدیل کیا۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
 
-وہ صحابہ اور ان کے بعد کے لوگوں کے احکام میں اختلاف کو سب سے زیادہ جاننے والوں میں سے تھے۔ انہوں نے ایک کتاب لکھی جس میں ابو حنیفہ نے علی اور عبد اللہ کی رائے کی مخالفت کی۔ ابو بکر الصیرفی نے کہا کہ اگر وہ صرف کتاب «القسامہ» ہی لکھتے تو بھی وہ سب سے بڑے فقیہ ہوتے۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
+وہ صحابہ اور ان کے بعد آنے والوں کے درمیان فیصلوں کے اختلافات کے بارے میں سب سے زیادہ علم رکھنے والے افراد میں شامل تھے۔ انہوں نے ایک کتاب لکھی جس پر ابو حنیفہ علی اور عبداللہ کے درمیان اختلاف تھا۔ ابو بکر السرافی نے کہا: اگر انہوں نے کتاب "القصمہ" مرتب کی ہوتی تو وہ لوگوں میں سب سے زیادہ علم رکھنے والوں میں شامل ہوتے۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}

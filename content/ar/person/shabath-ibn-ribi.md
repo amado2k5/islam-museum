@@ -1,11 +1,12 @@
 ---
 id: person/shabath-ibn-ribi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/shabath-ibn-ribi.md}
 ---
-## موجز
-شبث بن ربعي التميمي اليربوعي، أحد الأشراف والفرسان؛ كان سيد تميم هو والأحنف. {cite:siyar-alam-nubala-ideas-house p.1966}
+## نظرة عامة
+شبت بن ربيع التميمي اليربوعي، أحد النبلاء والفرسان؛ كان هو والأحنف لورد تميم. {cite:siyar-alam-nubala-ideas-house p.1966}
 
-## موقفه من صفين
-كان ممن خرج على علي وأنكر عليه التحكيم ثم تاب وأناب. حدّث عن علي وحذيفة، وعنه محمد بن كعب القرظي وسليمان التيمي، وله حديث واحد في سنن أبي داود. قال الأعمش شهدت جنازة شبث فرأيتهم ينوحون عليه ويلتدّمون. {cite:siyar-alam-nubala-ideas-house p.1966}
+## في سيفين
+كان من بين الذين عارضوا علي ونددوا بالتحكيم ضده، ثم تاب وعاد. روى مقتطفات من علي والهديفة؛ روى محمد بن كعب القرزي وسليمان التيمي شهادته، وأحد أحاديثه يظهر في سنان أبي داود. قال العمش: حضرت جنازة السبت ورأيتهم يصرخون ويقاتلون من أجله. {cite:siyar-alam-nubala-ideas-house p.1966}

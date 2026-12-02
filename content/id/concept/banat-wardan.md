@@ -2,21 +2,20 @@
 id: concept/banat-wardan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/banat-wardan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/banat-wardan.md}
 ---
-
 ## Alam dan Pilihan
-Kumbang dan kecoa {cite:canon-ibn-sina-print-v1 p.414}. Di pinggir, nama ini berarti kumbang dan kecoa.
+Kumbang dan kecoa {cite:canon-ibn-sina-print-v1 p.414}. Catatan editor memberikan makna ini.
 
 ## Temperamen dan Tindakan
-Cetakan tidak disebutkan dalam bentuk terpisah dalam entri ini {cite:canon-ibn-sina-print-v1 p.414}.
+Panduan ini tidak memberikan sifat yang khas {cite:canon-ibn-sina-print-v1 p.414}.
 
 ## Manfaat oleh Anggota
-Organ terguncang: Obat ini bermanfaat untuk nyeri rahim dan ginjal setelah pecah oleh minyak, lilin, dan ekstrak telur, memicu diuresis dan menstruasi, menyebabkan kehilangan {cite:canon-ibn-sina-print-v1 p.414}, dan bermanfaat untuk wasir {cite:canon-ibn-sina-print-v1 p.414}.
+Excrete: Buku ini mengaitkan efek terhadap nyeri rahim dan ginjal setelah mengurangi efeknya yang diobati dengan minyak, lilin, dan kuning telur; dikatakan dapat meningkatkan buang air kecil, menstruasi, dan mengeluarkan [janin]. {cite:canon-ibn-sina-print-v1 p.414}. Dengan Gardomana, ini akan membantu melawan wasir {cite:canon-ibn-sina-print-v1 p.414}.
 
-Diet: bermanfaat untuk pelarut {cite:canon-ibn-sina-print-v1 p.414}.
+Demam: Dapat membantu menahan menggigil {cite:canon-ibn-sina-print-v1 p.414}.
 
-Racun: Racun ini mendapat manfaat dari racun hama {cite:canon-ibn-sina-print-v1 p.414}.
+Racun: Dapat membantu melawan racun dari hewan kecil {cite:canon-ibn-sina-print-v1 p.414}.
 
-Pergantian: Suit Caesor {cite:canon-ibn-sina-print-v1 p.414}.
+Pengganti: Alternatifnya adalah Caesor {cite:canon-ibn-sina-print-v1 p.414}.

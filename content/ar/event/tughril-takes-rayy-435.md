@@ -1,9 +1,12 @@
 ---
 id: event/tughril-takes-rayy-435
 lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/tughril-takes-rayy-435.md}
 ---
 ## موجز
-في سنة خمس وثلاثين وأربعمائة استولى طغرلبك السلجوقي على الري وخسّر بها عسكره بالقتل والنهب حتى لم يبق بها إلا نحو ثلاثة آلاف نفس {cite:shadharat-dhahab p. 254}.
+في عام 435 ه، استولى طغريل بك، زعيم السلاجقة، على مدينة راي. تكبد جيشه خسائر فادحة هناك بعد القتال والنهب، ولم يبق سوى حوالي 3,000 نسمة في المدينة {cite:shadharat-dhahab p. 254}.
 
-## رسالة الماوردي
-وجاءت رسل طغرلبك إلى بغداد، فأرسل الخليفة القادر بالله القاضي الماوردي إليه يذم له ما صنع في البلاد ويأمره بالإحسان إلى الرعية، فتلقّاه طغرلبك واحترمه إجلالاً لرسالة الخليفة {cite:shadharat-dhahab p. 254}.
+## رسالة من الماوردي
+ذهب مبعوثو طغرل بغ إلى بغداد. أرسل الخليفة القادر بالله القاضي الموردي لمقابلته لتوبيخه على أفعاله في الأراضي المحتلة وأمره بمعاملة السكان المحليين بشكل جيد. استقبله طغرل بيك باحتراما لرسالة الخليفة {cite:shadharat-dhahab p. 254}.

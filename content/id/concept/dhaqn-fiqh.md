@@ -2,15 +2,15 @@
 id: concept/dhaqn-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/dhaqn-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/dhaqn-fiqh.md}
 ---
 ## Ringkasan
-Dalam bahasa ini, dagu merujuk pada kelompok janggut dari bawahnya, dan merujuk pada seluruh wajah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8422}
-Dagu dari wajah harus dicuci saat wudhu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8423}
+Dalam kosakata, istilah "dagu" merujuk pada sendi tulang rahang bawah tempat gigi bawah tumbuh; istilah ini digunakan untuk merujuk pada seluruh wajah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8422}
+Dagu adalah bagian dari wajah dan harus dicuci selama ritual. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8423}
 
 ## Mencuci jenggot
-Jika janggut terang, kulit di bawahnya harus dicuci; jika tebal, bagian luar harus dicuci tanpa bagian dalam karena kesulitan mengalirkan air. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8423} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}
+Jika janggut tipis, kulit di bawahnya harus dicuci; jika tebal, bulu permukaan harus dicuci tetapi kulit di bawahnya tidak boleh dicuci, karena air tidak menjangkau. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8423} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}
 
-## Uang darah untuk jenggot
-Shafi'i dan Hanbal membutuhkan uang darah penuh untuk kedua jenggot jika dicukur bersama, setengah uang darah untuk satu, dan uang darah untuk gigi harus dibayar bersama mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}
+## tulang rahang
+Shafi'i dan Hanbal menetapkan diameter penuh jika rahang dicabut, dan setengah diameter jika hanya satu rahang dicabut; gigi yang terbuat dari rahang tersebut memiliki diameter khusus sendiri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}

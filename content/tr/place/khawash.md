@@ -2,11 +2,11 @@
 id: place/khawash
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/khawash.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/khawash.md}
 ---
 ## Özet
-[[place/sijistan|Sistan]] yolundaki altı kasabadır. El-Baladhuri, Abdülrahman ibn Samura'nın Nasl Vadisi'ni geçtikten sonra bu kasabalara geldiğini ve onları zorla fethettiğini belirtir. Ayrıca bkz. [[place/bust|Büst]]. {cite:futuh-buldan-maarif-1407}
+Khawash ve Quezan, yol üzerindeki altı şehirdir [[place/sijistan|Sigistan'a Gitmek]]. Al-Baldhuri, Abd al-Rahman ibn Samura'nın Wadi al-Anf'ı geçtikten sonra onlara gelip onları zorla fethettiğinden bahseder. Ayrıca bakınız [[place/bust|Bast]]. {cite:futuh-buldan-maarif-1407}
 
 ## Yaqut'un ülkeler sözlüğünde
-Yaqut al-Hamawi, Khawash'ın Sijistan'da bir şehir olduğunu, sakinlerinin ona "Khash" dediğini ve Sijistan'dan bir günlük yolculuk mesafesinde, Bust'a giden yolun solunda bulunduğunu belirtir. Şehrin hurma ağaçlarını, diğer ağaçlarını, kanallarını ve su kaynaklarını anlatır. {cite:mujam-al-buldan-sader-1995 2 p.398}
+Yaqut al-Hamawi, Al-Khosh'un Sighistan'da bir şehir olduğunu, sakinlerinin ona 'Haş' dediğini ve şehrin Bast yönünde sol tarafında, o şehir ile Sighistan arasında bir platform olduğunu belirtir. Oradaki palmiye ağaçlarını, ağaçları, kanalları ve suları anlatır. {cite:mujam-al-buldan-sader-1995 2 p.398}

@@ -2,12 +2,14 @@
 id: person/luqman-al-akbar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/luqman-al-akbar.md}
 ---
-## خلاصہ
-لقمان بن عاد، جنہیں مسعودی لقمان الاکبر کہتے ہیں۔ روایات ان کی طرف سبا کا بند بنانے کی نسبت کرتی ہیں، جو ان کے بقول ایک فرسخ کو ایک فرسخ میں تھا۔ {cite:muruj-al-dhahab p.489}.
 
-## طولِ عمر
-مسعودی اپنی کتاب «اخبار الزمان» میں طولِ عمر کے باب میں ذکر کرتے ہیں کہ انہوں نے اپنی قوم میں گِدھ کی جیسی عمر پائی۔ وہ مزید بتاتے ہیں کہ عربوں نے گِدھ کی لمبی عمر کے بیان میں بہت کچھ کہا اور اس سے مثالیں دیں، اور اسی طرح کوے کے بدن کی صحت کے بارے میں بھی۔ {cite:muruj-al-dhahab p.492}.
+## جائزہ
+لقمان بن عد، جنہیں المسعودی لقمان اعظم کہتے ہیں۔ رپورٹس میں صبا ڈیم کی تعمیر کا ذکر ہے، جو کہا جاتا ہے کہ ایک فرسخ نے بنایا تھا۔ {cite:muruj-al-dhahab p.489}
 
-یہ خبر صرف مسعودی سے مروی ہے، اور اس کے لیے ایک اضافی ماخذ درکار ہے۔
+## لمبی عمر
+المسعودی نے *اخبار الزمان* میں لمبی عمر کے بارے میں کہا کہ انہوں نے اپنے لوگوں کے درمیان عقابوں کے دور میں زندگی گزاری۔ وہ مزید کہتے ہیں کہ عرب عقاب کی طویل عمر کو بیان کرنے میں نرمی برتتے تھے اور اسے استعارہ کے طور پر استعمال کرتے تھے، نیز کوے کے جسم کی صحت کے بارے میں بھی۔ {cite:muruj-al-dhahab p.492}
+
+یہ رپورٹ صرف المسعودی نے جاری کی ہے اور اس کے لیے اضافی ماخذ درکار ہے۔

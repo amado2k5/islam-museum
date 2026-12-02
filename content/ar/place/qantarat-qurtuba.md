@@ -1,13 +1,14 @@
 ---
 id: place/qantarat-qurtuba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/qantarat-qurtuba.md}
 ---
-## موجز
-قنطرة في [[place/cordoba|قرطبة]] فيها سبع عشرة قوساً. بين القوس والقوس نحو خمسين شبراً، ويعلو ظهرها على الوادي نحو ثلاثين ذراعاً. {cite:nuzhat-al-mushtaq-2002 p.579}
+## نظرة عامة
+جسر في [[place/cordoba|قرطبة]] مع سبعة عشر قوسا. بين قوس وآخر هناك حوالي خمسين امتدا ⁦(شيبر)⁩، وظهره يرتفع فوق الوادي بحوالي ثلاثين ذراعا. {cite:nuzhat-al-mushtaq-2002 p.579}
 
-وتحتها سد مصنوع من الحجر، بحسب الإدريسي. {cite:nuzhat-al-mushtaq-2002 p.579}
+يوجد سد من الحجر، حسب قول الإدريسي. {cite:nuzhat-al-mushtaq-2002 p.579}
 
 ## في فهرس بليادس
-يدرج فهرس بليادس المفتوح لمواضع العالم القديم هذا الموضع بعنوان «Roman bridge, Córdoba» ورقمه 729234307، ويصنفه جسر، مع نشاط موثق من 30 ق.م إلى 300 م. وتتضمن أسماؤه المسجلة Roman bridge, Córdoba. ويصفه بأنه جسر روماني من القرن الأول فوق نهر الوادي الكبير. {cite:pleiades 729234307}
+يدرج كتاب الثرياة، السجل المفتوح للأماكن القديمة، هذا المكان تحت عنوان «جسر روماني، قرطبة» ⁦(الثريا رقم 729234307)⁩، مصنفا كجسر، مع توثيق نشاطه من 30 قبل الميلاد إلى 300 ميلادي. تشمل أسماؤه المسجلة جسرا رومانيا، قرطبة. يصف جسرا رومانيا من القرن الأول فوق نهر غوادالكيفير. {cite:pleiades 729234307}

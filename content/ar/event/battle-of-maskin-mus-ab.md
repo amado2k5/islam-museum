@@ -1,13 +1,14 @@
 ---
 id: event/battle-of-maskin-mus-ab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-maskin-mus-ab.md}
 ---
-## موجز
-يذكر الخضري أن عبد الملك بن مروان لما أراد العراق، تجهز مصعب بن الزبير وجعل على مقدمته إبراهيم بن الأشتر. والتقى الجيشان بمسكن. {cite:khudari-umayyad-state p.301}
+## نظرة عامة
+يروي الخضري أنه عندما أراد عبد الملك بن مروان العراق، أعد مصعب بن الزبير ووضع إبراهيم بن الأشتر في مقدمة طليعه. التقى الجيشان في مسكين. {cite:khudari-umayyad-state p.301}
 
 ## النتيجة
-كان كثير من أهل العراق قد كاتبوا عبد الملك. فلما حصلت الوقعة انهزم أهل العراق، وبقي مصعب مع قليل من المخلصين له حتى قُتل. ودخل عبد الملك الكوفة. {cite:khudari-umayyad-state p.301}
+كان العديد من أهل العراق قد تبادلوا المراسلات مع عبد الملك. عندما وقعت المعركة، هزم شعب العراق، وبقي مصعب مع عدد قليل من الرجال الموالين حتى قتل. دخل عبد الملك الكوفة. {cite:khudari-umayyad-state p.301}
 
-لا يذكر الكتاب تاريخ الوقعة، فلم يُسجَّل لها تاريخ هنا. يحتاج إلى مصدر إضافي.
+الكتاب لا يذكر تاريخ المعركة، لذا لا يوجد تاريخ مسجل هنا. يحتاج إلى مصدر إضافي.

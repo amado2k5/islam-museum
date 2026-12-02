@@ -2,11 +2,12 @@
 id: person/khushqadam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/khushqadam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/khushqadam.md}
 ---
-## Özet
-Bir Çerkes Memlük Sultanı. Al-Mu'eyyad Ahmed ibn Jaqmaq'a saldırdı ve 65 yılın Ramazan ayında onu yakaladı. Halife al-Mustanjid onu taklit etti ve ona al-Zahir unvanını verdi; o da yetmiş iki yılın baharında ölene kadar kaldı. {cite:tarikh-khulafa-minhaj-1434 p.776}
+
+## Genel Bakış
+Çerkes kökenli bir Memlük sultanı. El-Mueyyad Ahmed bin Cemak'a karşı ayrıldı ve Ramazan ayında 865 Hicri'de onu ele geçirdi. Daha sonra halife El-Mustanjid ona Al-Zahir unvanını verdi. 872 Hicri baharında ölümüne kadar kaldı. {cite:tarikh-khulafa-minhaj-1434 p.776}
 
 ## Halife'nin Hikayesi
-İlk yaptığı şey, orduyla uyumlu olması için el-Şam Janim yardımcısını atamak oldu. Halife, hakimler ve askerlerin kaleye gitmesini emretti, ancak ikametgahına dönemedi ve kalede kaldı. {cite:tarikh-khulafa-minhaj-1434 p.776}
+İlk taç giydiğinde, Suriye valisi Gnnam, ordu ile yaptığı anlaşma nedeniyle yanına geldi. Halife, hakimler ve orduya kaleye çıkmalarını emretti, ancak ikametgahına dönmesine izin verilmedi, bu yüzden halife kalede kaldı. {cite:tarikh-khulafa-minhaj-1434 p.776}

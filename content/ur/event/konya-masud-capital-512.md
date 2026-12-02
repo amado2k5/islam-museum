@@ -2,10 +2,11 @@
 id: event/konya-masud-capital-512
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/konya-masud-capital-512.md}
 ---
 ## خلاصہ
-[[place/konya|قونیہ]] کی اصل ترقی سلطان مسعود اول ⁦(512–550ھ/1118–1155ء)⁩ کے عہد سے شروع ہوتی ہے، جس نے اسے اپنا دارالحکومت بنانے کا فیصلہ کیا اور وہاں ایک مسجد اور دیگر عمارتیں بنوائیں جنہیں اس کے جانشینوں نے مکمل کیا۔ {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
+[[place/konya|کونیا]] چرچ کی اصل ترقی سلطان مسعود اول (512-550/1118-1155) کے دور حکومت سے شروع ہوتی ہے، جنہوں نے اسے اپنا دارالحکومت بنانے کا فیصلہ کیا اور ایک مسجد اور دیگر یادگاریں تعمیر کیں جو ان کے جانشینوں نے مکمل کیں۔ {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
 
-## قونیہ کیوں؟
-پانی سے مالا مال یہ مقام، برخلاف ملحقہ صحرا کے، جنوبی راستے پر حاوی تھا جب دانشمندیوں نے سلاجقہ کے لیے دردانیل کا شمالی راستہ بند کر دیا تھا؛ نئے حکمرانوں نے اسے اپنی نیم خانہ بدوش قوموں کے لیے ایک محفوظ سیاسی و فوجی اڈا پایا۔ سلجوقی دور شہر کی تاریخ کا عروج تھا۔ {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
+## کونیا کیوں؟
+یہ اچھی طرح سے پانی والا مقام، پڑوسی صحرا کے برعکس، جنوبی سڑک پر اس وقت کنٹرول کرتا تھا جب ڈینشوں نے سلجوقیوں کو داردانیل تک رسائی سے روک دیا تھا؛ نئے حکمرانوں نے اسے اپنے نیم خانہ بدوش لوگوں کے لیے ایک محفوظ سیاسی اور فوجی اڈہ پایا۔ سلجوقی دور شہر کی تاریخ کا عروج تھا۔ {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}

@@ -2,10 +2,11 @@
 id: building/dayr-marsarjis
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/dayr-marsarjis.md}
 ---
-## خلاصہ
-دیرِ مرسرجس ایک شہر سے تین فرسخ کے فاصلے پر ایک بلند پہاڑ کی چوٹی پر واقع دیر ہے، جو کئی فرسخ دور سے نظر آتا ہے۔ {cite:umari-masalik-1924 p. 304}
+## جائزہ
+مارسرگس کی خانقاہ ایک شہر کے اوپر تین فرسچ دور واقع ہے، ایک بلند پہاڑ کی چوٹی پر جو کئی فرشاخوں سے نظر آتا ہے۔ {cite:umari-masalik-1924 p. 304}
 
-## العمری کا بیان
-اس کے دروازے پر ایک درخت ہے جس کی قسم کوئی نہیں جانتا، اس کے پتے نہیں گرتے، اور اس کا پھل بادام سے ملتا جلتا ہے۔ العمری کا خیال ہے کہ یہ وہی درخت ہے جس کے بارے میں ابن وحشیہ نے کہا کہ دنیا میں اس کا کوئی ثانی نہیں۔ اس کے پہاڑ پر فاختائیں ہیں جو کبھی جدا نہیں ہوتیں اور شکار نہیں ہوتیں، اور اس کی گھاٹیوں میں بہت سے سانپ ہیں جو رات کو شکار سے روکتے ہیں۔ {cite:umari-masalik-1924 p. 304}
+## العمری کی تفصیل
+اس کے دروازے پر ایک درخت ہے جس کی نسل کو کوئی نہیں جانتا۔ اس کے پتے کبھی نہیں گرتے اور بادام کی طرح پھل دیتے ہیں۔ العمری کا کہنا ہے کہ یہ وہ درخت ہے جسے ابن وہشیہ نے دنیا میں اپنی نوعیت کا واحد درخت کہا تھا۔ اس کے پہاڑ پر ایک اسٹارلنگ ہے جو نہ جاتا ہے اور نہ ہی شکار کیا جاتا ہے، اور اس کی وادیوں میں بہت سے سانپ ہیں جو لوگوں کو رات کو شکار کرنے سے روکتے ہیں۔ {cite:umari-masalik-1924 p. 304}

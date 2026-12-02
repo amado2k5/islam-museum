@@ -1,11 +1,12 @@
 ---
 id: concept/action-by-whole-substance
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/action-by-whole-substance.md}
 ---
 ## موجز
-الفاعل بجوهره هو الفاعل بصورته النوعية التي هو بها، لا بكيفيته. وهذه الصورة تحدث بعد المزاج وليست حرارة ولا برودة ولا رطوبة ولا يبوسة، بل تشبه اللون والرائحة والنفس. ويسمي ابن سينا هذا الفعل فعلاً بجملة الجواهر، أي بصورة النوع لا بالكيفيات الأربع ولا بالمزاج الناشئ عنها {cite:canon-ibn-sina-print-v1 p.132}.
+ما يتصرف بجوهره يعمل بالشكل المحدد الذي يجعله ما هو عليه، وليس بوصفه. هذا الشكل ينشأ بعد الطبع وليس حرارة أو برودة أو رطوبة أو جفافا، بل يشبه اللون والرائحة والروح. يسمي ابن سنة هذا الفعل بكل المواد، أي شكل النوع وليس بالصفات الأربع أو المزاج الذي ينبع منها {cite:canon-ibn-sina-print-v1 p.132}.
 
-## الملائم والمنافي
-ومن أمثلته القوة الجاذبة في المغناطيس، وطبيعة كل نوع من الحيوان والنبات المستفادة بعد المزاج. وقد يكون فعلها في بدن الإنسان ملائماً مثل فعل الفاوانيا في إبطال الصرع، وقد يكون منافياً مثل قوة البيش المفسدة لجوهر الإنسان {cite:canon-ibn-sina-print-v1 p.132}.
+## مفيد وضار
+تشمل أمثلته قوة جذب المغناطيس وطبيعة كل نوع من الحيوانات والنباتات التي تكتسب بعد الطباع. قد يكون تأثيره على جسم الإنسان مفيدا، كإيقاف الفاوانيا للصرع، أو ضارا كقوة الأكونيت التي تفسد المادة البشرية {cite:canon-ibn-sina-print-v1 p.132}.

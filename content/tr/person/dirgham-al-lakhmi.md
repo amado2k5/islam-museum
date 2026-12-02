@@ -2,11 +2,11 @@
 id: person/dirgham-al-lakhmi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/dirgham-al-lakhmi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/dirgham-al-lakhmi.md}
 ---
 ## Özet
-Al-Mansur Sultanı Abu al-Ashbal Durgham ibn Suwar al-Lakhmi, el-Ad döneminde vezirin yağmuruna karşı isyan etti, büyük kalabalıklar topladı, vezir için ona meydan okudu ve Şawra ile Levant'a ulaştı. {cite:wafayat-ayan}
+El-Mansur Ebu Eşad el-Dirgham bin Süver el-Lakhmi; Vezir Şavar'a karşı isyan etti, büyük ordular topladı, vezire meydan okudu ve Şavar'ı Suriye'ye sürdü. {cite:wafayat-ayan}
 
 ## Onun Sonu
-Sonra, askerlerle birlikte Levant'tan geldiğinde, Durgham Kahire'den ayrıldı ve Lady Nafisa'nın türbesinde öldürüldü. Başı kesildi ve mızrakla sergilendi. Cesedi üç gün boyunca kaldı, ardından Fil Göleti yakınında gömüldü ve üzerine bir kubbe inşa edildi. {cite:wafayat-ayan}
+Shawr Suriye'den ordularla döndüğünde, Kahire Dirgam'ından ayrıldı ve Lady Nafisa'nın mezarında öldürüldü; başı kesildi ve cesedi bir mızrağa kondu. Cesedi orada üç gün kaldı, ardından fil havuzunun yanına gömüldü ve üzerine bir kubbe inşa edildi. {cite:wafayat-ayan}

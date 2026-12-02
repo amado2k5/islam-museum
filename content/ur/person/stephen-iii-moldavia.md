@@ -2,10 +2,11 @@
 id: person/stephen-iii-moldavia
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/stephen-iii-moldavia.md}
 ---
 ## خلاصہ
-استفان، [[person/mehmed-ii|محمد فاتح]] کے عہد میں بوغدان ⁦(ملداویہ)⁩ کا سردار {cite:dawlat-uthmaniyya-salabi p. 135}۔
+اسٹیفن، مسٹر مولڈاویا ⁦(بوگدان)⁩ کے تحت [[person/mehmed-ii|محمد دوم]] {cite:dawlat-uthmaniyya-salabi p. 135}.
 
-## جنگل میں گھات
-صلابی روایت کرتا ہے کہ استفان نے بلقان کی ایک لڑائی میں گھنے درختوں کے پیچھے چھپ کر فاتح کے لشکر پر گھات لگائی؛ توپوں کا زور اس قدر بڑھا کہ مسلمانوں میں بے ترتیبی پھیل گئی، یہاں تک کہ فاتح نے «اللہ کے سپاہی بنو» پکارا، ڈھال تھامی، تلوار کھینچی اور لشکر لے کر جنگل میں گھسا؛ صبح سے شام تک تلواروں کی لڑائی ہوئی جس میں بوغدان کے سپاہی چتھر ہوئے، استفان گھوڑے سے گرا اور مشکل سے بچ نکلا {cite:dawlat-uthmaniyya-salabi p. 135}۔
+## جنگل میں گھات لگا کر حملہ
+النسبی اپنے محمد کی فوج کے بالکان میں گھات لگا کر حملہ کرنے کا ذکر کرتے ہیں: اپنے آدمیوں کے ساتھ گھنے جنگل کے پیچھے چھپ کر، اس کی توپوں کی فائرنگ نے مسلمانوں کی صفوں کو تقریبا افراتفری کی حالت میں دھکیل دیا، یہاں تک کہ سلطان نے چیخ کر کہا، "خدا کے سپاہی بنو،" اپنی ڈھال اور تلوار اٹھا کر جنگل میں حملہ کیا۔ تلوار بازی صبح سے رات تک جاری رہی؛ مالدووا کی فوجیں بکھر گئیں، اور اسٹیفن اپنے گھوڑے سے گر گیا، بمشکل زندہ بچ سکے {cite:dawlat-uthmaniyya-salabi p. 135}.

@@ -2,14 +2,16 @@
 id: person/mutarrif-ibn-saydan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mutarrif-ibn-saydan.md}
 ---
-## خلاصہ
-مطرف بن سیدان الباہلی، بنو جناءہ سے۔ مصعب بن الزبیر نے انہیں بصرہ کی پولیس کا سربراہ بنایا۔ وہ ایک ڈاکو کے خون کا بدلہ لینے کے نتیجے میں قتل ہوئے، جسے انہوں نے خود قتل کیا تھا۔ {cite:futuh-buldan-maarif-1407}
 
-## ان کا قتل
-مطرف نے نابی بن زیاد بن ظبیان کو قتل کیا جو ڈاکو تھا۔ اس کا بھائی عبید اللہ اس کا بدلہ لینے کے لیے اٹھا، اور اس نے مطرف پر وار کر کے انہیں قتل کر دیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+مطرف بن سیدان البوحیلی، جو بنی جناح سے تھے، جنہیں مصعب بن الزبیر نے بصرہ پولیس کا سربراہ مقرر کیا۔ انہیں ایک چور کے بدلے میں قتل کیا گیا جس نے انہیں قتل کیا۔ {cite:futuh-buldan-maarif-1407}
 
-پھر عبید اللہ عبد الملک بن مروان کے پاس چلے گئے، اور ان کے ساتھ مل کر مصعب سے لڑے، انہیں قتل کیا اور ان کا سر کاٹ لیا۔ {cite:futuh-buldan-maarif-1407}
+## قتل
+مطرف نے نبی ابن زیاد ابن زبیان کو قتل کر دیا، جو چور تھا۔ اس کے بھائی عبید اللہ نے اس کا بدلہ لینا چاہا، لیکن مطریف نے اسے چھری مار کر قتل کر دیا۔ {cite:futuh-buldan-maarif-1407}
 
-مزید ماخذ درکار ہے: ڈیٹا میں صفحات درج نہیں۔
+پھر عبیداللہ عبداللہ عبدالمالک بن مروان کے ساتھ شامل ہو گئے اور مصباح کے خلاف ان کے ساتھ لڑے، انہیں قتل کیا اور سر قلم کر دیا۔ {cite:futuh-buldan-maarif-1407}
+
+ڈیٹا میں صفحات کا ذکر نہیں ہے؛ دوسرا ماخذ درکار ہے۔

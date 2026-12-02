@@ -1,15 +1,15 @@
 ---
 id: concept/asma-al-sabur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/asma-al-sabur.md}
 ---
-
-## موجز
-الصبور: الذي لا يعجل بالعقوبة بل يمهل وينظر. وهو الاسم رقم 99 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+## نظرة عامة
+الصبور — المريض. وهو رقم 99 في قائمة أجمل أسماء الله من حديث أبو هريرة في الترمذي {cite:jami-al-tirmidhi} ; خصص ابن قيم الجوزية فصلا من جلاء الأفهام لشرح هذه الأسماء {cite:jala-afham-ibn-qayyim}.
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+يذكر أبو هرييرة: "الله له تسعة وتسعون اسما — مئة ناقص اسما؛ ومن يعددها يدخل الجنة." {cite:sahih-muslim}.
 
 ## في حياة الناس
-من مشاهد تجلّي الصبر في الصحابة: صبر بلال بن رباح على التعذيب في مكة وهو يردد «أحد أحد»، حتى خلّصه الله على يد أبي بكر. {cite:ibn-sad-tabaqat-bewley}
+من بين روايات الصحابة عن الصبر: تحمل بلال بن رباه التعذيب في مكة وهو يكرر "أحد، أحد" حتى أطلق سراحه أبو بكر. {cite:ibn-sad-tabaqat-bewley}

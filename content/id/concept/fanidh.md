@@ -2,27 +2,27 @@
 id: concept/fanidh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/fanidh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/fanidh.md}
 ---
 
 ## Alam
-Ini adalah jus alang-alang yang dimasak hingga mengental dan digunakan untuk membuat fanaidh, yang terjadi di tanah Makran dari wilayah Kerman dan kemudian diangkut ke tanah tersebut. Fanidh hanya dibuat di tanah Makran {cite:canon-ibn-sina-print-v1 p.624}
+Ini adalah jus tebu yang dimasak hingga mengental, dan Fanaid dibuat darinya; ini dilakukan di tanah Makran di wilayah Kerman dan diangkut dari sana ke tanah tersebut. Fenid hanya dibuat di tanah Makran dan tidak di tempat lain {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Seleksi
-Ajoudah White Al-Raqaq Al-Harrani {cite:canon-ibn-sina-print-v1 p.624}
+Yang terbaik adalah harani putih yang lembut. {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Percetakan
-Panas dan lembap di yang pertama, terutama putih yang lebih lembap {cite:canon-ibn-sina-print-v1 p.624}
+Hangat dan lembap di kelas satu, terutama putih yang lebih lembap {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Kata kerja dan Properti
-Lebih kental dari gula dan jauh lebih panas {cite:canon-ibn-sina-print-v1 p.624}
+Jauh lebih kental dari gula dan jauh lebih panas {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Organ dada
-Baik untuk batuk {cite:canon-ibn-sina-print-v1 p.624}
+Bagus untuk batuk {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Membahas Anggota
-Pencahar Perut {cite:canon-ibn-sina-print-v1 p.624}
+Obat ini melunakkan usus {cite:canon-ibn-sina-print-v1 p.624}
 
-## Rahim, menstruasi, dan paah (laporan berjudul yang ditangguhkan tentang putusan pendiri)
-Buku tersebut menyebutkan bahwa obat ini bermanfaat untuk dingin rahim dan usus {cite:canon-ibn-sina-print-v1 p.624}
+## Uterus, Menstruation, and Desire (daftar buku yang diberi judul atas kebijakan pendiri)
+Buku tersebut menyebutkan bahwa obat ini bermanfaat untuk flu di rahim dan usus {cite:canon-ibn-sina-print-v1 p.624}

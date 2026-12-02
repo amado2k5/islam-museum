@@ -1,17 +1,17 @@
 ---
 id: person/waki-ibn-al-dawraqiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/waki-ibn-al-dawraqiyya.md}
 ---
-
-## موجز
-وكيع بن الدورقية القريعي، أبو ربيعة، واسم أبيه عميرة. نسب إلى أمه التي كانت من سبي دورق. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+وكي بن الدورقية القراي، أبو ربيعة، وكان اسم والده أميرة. ينسب إلى والدته التي كانت من أسرى الدوراق {cite:futuh-buldan-maarif-1407}.
 
 ## مع ابن خازم
-يروي البلاذري أنه طعن ابن خازم مع بجير بن ورقاء، وقعد على صدره ثأراً لأخيه لأمه دويلة، وأن ابن خازم رد عليه بكلام قاس. {cite:futuh-buldan-maarif-1407}
+يروي البلذوري أنه طعن ابن خازم مع بوجير بن ورقا، وجلس على صدره انتقاما لأخيه من جهة الأم دويلة. أجاب ابن خازم بكلمات قاسية {cite:futuh-buldan-maarif-1407}.
 
-## وصفه
-يصفه البلاذري بأنه جاف عظيم الخلقة. ويحكي عنه أنه أكل نبتاً وهو يصلي، وأنه كان يشرب الخمر ويدافع عن ذلك بشعر. {cite:futuh-buldan-maarif-1407}
+## الوصف
+يصفه البلذوري بأنه خشن وذو قامة عظيمة. ويذكر أنه أكل نبتة أثناء الصلاة، وأنه شرب الخمر ودافع عنها في الشعر {cite:futuh-buldan-maarif-1407}.
 
-هذه أخبار ينقلها البلاذري، وتحتاج إلى مصدر إضافي.
+هذه تقارير ينقلها البلضوري، ويحتاجون إلى مصدر إضافي.

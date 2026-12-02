@@ -1,15 +1,16 @@
 ---
 id: event/fall-of-valencia-636
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/fall-of-valencia-636.md}
 ---
 ## Overview
-The enemy overcame Valencia by treaty on Tuesday the seventeenth of Safar 636 AH. {cite:nafh-tib-maqqari p.464}
+The enemy took control of Valencia through a treaty on Tuesday, the 17th of the month of Safar 636 H. {cite:nafh-tib-maqqari p.464}
 
-## The appeal
-Ibn al-Abbar wrote to the sultan of Ifriqiya appealing with a poem. The sultan hastened to help its people, and loaded fleets with money, food and clothing, until the enemy overcame it. {cite:nafh-tib-maqqari p.464}
+## The call
+Ibn al-Abbar sent a letter to the Sultan of Ifriqiya, accompanied by a poem in which he asked for his help. The sultan hurried to help his population and had ships loaded with money, food, and clothing until the enemy gained the upper hand. {cite:nafh-tib-maqqari p.464}
 
-Its people made a covenant with the Christian that he would give them their lives in 637 AH. {cite:nafh-tib-maqqari p.464}
+Its population made an agreement with the Christian, according to which he would spare their lives in 637 H. {cite:nafh-tib-maqqari p.464}
 
-The date of the event in the Gregorian calendar is converted. {cite:nafh-tib-maqqari p.464}
+The date of the event is converted according to the Gregorian calendar. {cite:nafh-tib-maqqari p.464}

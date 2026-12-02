@@ -1,15 +1,15 @@
 ---
 id: concept/afyus
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/afyus.md}
 ---
-
 ## Nature and selection
-Afyus of the pupil, which is something that tightens the pupil {cite:canon-ibn-sina-print-v1 p.379}. The editor's note says it is turnip {cite:canon-ibn-sina-print-v1 p.379}. It is not the same as afyun, the juice of the poppy, which has its own entry in this book.
+Pupil aphius, which is a substance that constricts the pupil {cite:canon-ibn-sina-print-v1 p.379}. The editor's note indicates that it is the turnip {cite:canon-ibn-sina-print-v1 p.379}. This is not the same as afyun, the poppy juice, which has its own entry in this book.
 
 ## Temperament and actions
-Galen said: cold in the second degree and drying in the first; its fruit is hot and astringent at the start of the first degree, and drying in the second {cite:canon-ibn-sina-print-v1 p.379}. It keeps the pubic area of boys free of hair for a time {cite:canon-ibn-sina-print-v1 p.379}.
+Galen said: cold at the second degree and drying at the first; its fruit is hot and astringent at the beginning of the first degree, and drying at the second degree {cite:canon-ibn-sina-print-v1 p.379}. It temporarily prevents hair growth on the boys' pubic area {cite:canon-ibn-sina-print-v1 p.379}.
 
 ## Uses by organ
-Food organs: its fruit helps jaundice {cite:canon-ibn-sina-print-v1 p.379}.
+Nutritional organs: its fruit relieves jaundice {cite:canon-ibn-sina-print-v1 p.379}.

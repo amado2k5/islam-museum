@@ -1,17 +1,19 @@
 ---
 id: person/dubays-ibn-sadaqa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/dubays-ibn-sadaqa.md}
 ---
-## موجز
-دبيس بن صدقة بن منصور المزيدي أمير مزيدي، ورد خبره في «العبر» لابن خلدون. {cite:tarikh-ibn-khaldun-ibar}
 
-## سيرته
-أُسر يوم مقتل أبيه [[person/sadaqa-ibn-mansur-mazyadid|صدقة]] سنة 501هـ، فأطلقه السلطان محمد لأمه واستحلفه على الطاعة. ثم سرّحه السلطان محمود إلى بلده، فملك الحلة، واجتمع عليه خلق من العرب والأكراد. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+دبيس بن صدقة بن منصور المزيدي، أمير مزيعي، وقد ذكرت قصته في كتاب ابن خلدون "الإبار". {cite:tarikh-ibn-khaldun-ibar}
 
-ثم ثار على الخليفة [[person/al-mustarshid-billah|المسترشد]]، فجمع له الخليفة العساكر، فانهزم عسكره وسُبيت حرمه سنة 517هـ. {cite:tarikh-ibn-khaldun-ibar}
+## حياته
+تم أسره في اليوم الذي كان فيه والده [[person/sadaqa-ibn-mansur-mazyadid|صدقة]] قتل في عام 501 ه. أطلق السلطان محمد سراحه من أجل والدته وجعله يقسم الطاعة. ثم أعاده السلطان محمود إلى أرضه، حيث حكم الحلة، وتجمع حوله عدد كبير من العرب والأكراد. {cite:tarikh-ibn-khaldun-ibar}
 
-فلحق بالفرنج وأطمعهم في حلب سنة 518هـ، فامتنعت عليهم. ثم لحق بالملك طغرل بن السلطان محمد، وحثه على المسير إلى العراق وضمن له ملكه. {cite:tarikh-ibn-khaldun-ibar}
+ثم تمرد على الخليفة [[person/al-mustarshid-billah|المسترشد]]. جمع الخليفة جيوشا ضده، وهزمت قواته، وأسر نساءه في عام 517 ه. {cite:tarikh-ibn-khaldun-ibar}
 
-وهو من [[group/banu-mazyad|بني مزيد]].
+انضم إلى الفرنجة وشجعهم على مهاجمة حلب في عام 518 ه، لكنها صمدت في صدهم. ثم انضم إلى الملك طغريل بن السلطان محمد وحثه على التقدم نحو العراق، واعدا إياه بحكمه. {cite:tarikh-ibn-khaldun-ibar}
+
+كان من [[group/banu-mazyad|بني ميزيد]].

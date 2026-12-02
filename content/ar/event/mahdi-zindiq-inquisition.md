@@ -1,13 +1,14 @@
 ---
 id: event/mahdi-zindiq-inquisition
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mahdi-zindiq-inquisition.md}
 ---
-## موجز
-يذكر السيوطي أن [[person/al-mahdi|المهدي]] تتبع الزنادقة وأفنى منهم خلقاً كثيراً. وهو عنده أول من أمر بتصنيف كتب الجدل في الرد على الزنادقة والملحدين. {cite:tarikh-khulafa-minhaj-1434 p.440,443}
+## نظرة عامة
+يدعي السيوتي أن في [[person/al-mahdi|-مهدي]] اضطهد الهراطقة ⁦(الزانادقة)⁩ وأبادى العديد منهم. يدعي أن المهدي كان أول من أمر بكتابة كتب جدل لدحض الهراطقة وغير المؤمنين. {cite:tarikh-khulafa-minhaj-1434 p.440,443}
 
-## بعد سنة 166هـ
-يضيف أنه جدّ في تتبعهم في سنة 166هـ وما بعدها، وبحث عنهم في الآفاق، وقتل على التهمة. {cite:tarikh-khulafa-minhaj-1434 p.440,443}
+## بعد 166 ساعة
+ويضيف أن المهدي طاردهم بحماس كبير خلال 166 ساعة، ثم بحث عنهم في جميع المناطق وقتل الناس فقط للاشتباه البسيط. {cite:tarikh-khulafa-minhaj-1434 p.440,443}
 
-هذه رواية السيوطي وحده في بيانات الحدث. الرأي الأكاديمي وغيره يحتاج إلى مصدر إضافي.
+هذا الحساب الذي كتبه السويوتي هو الوحيد المدرج ضمن البيانات المتعلقة بالحدث. تتطلب التحليلات الأكاديمية ووجهات النظر الأخرى مصادر إضافية.

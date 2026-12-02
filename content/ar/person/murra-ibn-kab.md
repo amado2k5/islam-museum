@@ -1,16 +1,17 @@
 ---
 id: person/murra-ibn-kab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/murra-ibn-kab.md}
 ---
 
 ## موجز
-أبو كلاب وتيم ويلق؛ حلقة في النسب المتفق عليه بين كعب وكلاب، ومن تيم بن مرة بطن بني تيم الذي منه أبو بكر الصديق وطلحة بن عبيد الله {cite:mubarakpuri-raheeq p.48} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
+والد كلاب وتييم وجلاق؛ رابط في السلالة المتفق عليها بين كعب وكلاب — من تيم بن مرى تنحدر عشيرة بني تيم لأبو بكر وطلحة بن عبيد الله {cite:mubarakpuri-raheeq p.48} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
 
-## موضعه في النسب
-جمع الله في ذرية مرة بن كعب بيت النبي وبيت الصديق: فبنو كلاب بن مرة جد النبي من قصي، وبنو تيم بن مرة جد أبي بكر {cite:isaba} {cite:ansab-al-ashraf}.
+## مكانته في السلالة
+في نسب مرة، ربط الله بيت النبي وبيت الصدق: بني كلاب بن مرسى كان يمسك النبي عبر القصي، وبني تيم بن مرى كان يحمل أبو بكر {cite:isaba} {cite:ansab-al-ashraf}.
 
 ## للزوار الصغار
-مرة بن كعب من أجداد النبي في القسم الذي اتفق عليه علماء النسب، من عدنان إلى عبد الله بن عبد المطلب.
+مرى بن كعب هو أحد أسلاف النبي في الجزء من السلالة الذي يتفق عليه علماء الأنساب، من عدنان إلى عبد الله بن عبد المتطلب.
 

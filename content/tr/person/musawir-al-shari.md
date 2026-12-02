@@ -2,13 +2,14 @@
 id: person/musawir-al-shari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/musawir-al-shari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/musawir-al-shari.md}
 ---
-## Özet
-مساور الشراري زعيم من [[group/khawarij|الخوارج]] خرج على الموصل في أيام الخليفة المنصور، على ما يحكيه ابن خلدون {cite:tarikh-ibn-khaldun-ibar}.
 
-## الخروج على الموصل
-هزم أهل الموصل في ولاية عقبة بن محمد بن الأشعث، وتغلب على المدينة، وكثر أتباعه. وهلك في حربه مع العساكر سنة 263هـ عند ابن خلدون {cite:tarikh-ibn-khaldun-ibar}.
+## Genel Bakış
+Liderlerden biri olan Sawir Al-Shari'i [[group/khawarij|Hariciler]] İbn Haldun'a göre, Halife el-Mansur döneminde Musul'a karşı isyan ettiler. {cite:tarikh-ibn-khaldun-ibar}
 
-يحتاج إلى مصدر إضافي: ذكر ابن خلدون المنصور وسنة 263هـ معاً، والفرق بين التاريخين ظاهر في البيانات.
+## Musul'a karşı ayaklanma
+Musul halkı, Uqba ibn Muhammed bin el-Eşat'ın yönetimi altında yenildi, Medine'yi yendi ve takipçileri büyüdü. İbn Haldun'a göre, 263 Hicri yılında ordularla savaşırken öldü. {cite:tarikh-ibn-khaldun-ibar}
+
+İkinci bir kaynağa ihtiyaç vardır: İbn Haldun hem El-Mansur'dan hem de 263 Hicri yılından bahseder ve bu iki tarih arasındaki fark verilerde açıkça görülür.

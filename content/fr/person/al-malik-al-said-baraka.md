@@ -2,11 +2,11 @@
 id: person/al-malik-al-said-baraka
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/al-malik-al-said-baraka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/al-malik-al-said-baraka.md}
 ---
-## Vue d'ensemble
-Al-Malik al-Sa'id Baraka Khan, Nasir al-Din Abu'l-Ma'ali Muhammad b. al-Malik al-Zahir Baybars ; il succéda à son père en Safar 676 — un jeune homme beau, généreux, de bonne humeur, juste, doux, bienveillant et aimant envers le bien, à l'âge de dix-huit ans. {cite:shadharat-dhahab p. 632}
+## Résumé
+Le roi Al-Saeed Baraka Khan Nasir al-Din Abu al-Ma'ali Muhammad ibn al-Malik al-Zahir Baybars succéda à son père en l'an soixante-seize à Safar. C'était un jeune homme au grand cœur, généreux et au grand cœur, doté de justice, de douceur, de bonté et d'amour du bien. Il avait dix-huit ans. {cite:shadharat-dhahab p. 632}
 
-## Déposition et décès
-Ils le déposèrent et il résida quelques mois à Karak, puis mourut presque subitement au milieu de Dhu'l-Qa'da au château de Karak ; un an et demi plus tard, il fut transféré au mausolée de son père, et son frère Khidr régna après lui. {cite:shadharat-dhahab p. 632}
+## Placement et décès
+Ils le détirent de ce poste, et il resta à Karak pendant plusieurs mois. Il mourut presque soudainement au milieu de Dhu al-Qi'dah à la forteresse de Karak. Après un an et demi, il fut transféré dans la tombe de son père, et après cela, son frère Khidr prit le trône. {cite:shadharat-dhahab p. 632}

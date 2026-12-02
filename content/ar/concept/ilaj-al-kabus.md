@@ -1,12 +1,13 @@
 ---
 id: concept/ilaj-al-kabus
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ilaj-al-kabus.md}
 ---
 
 ## القاعدة
-علاجه استفراغ الدم والإسهال بما يخرج كل خلط؛ ثم يقوي الرأس بما يعلم من القانون الكلي؛ وإن كان السبب فيه برداً يصيب الدماغ ذكر الكتاب ما يلائمه؛ ويجب أن لا يطول الكلام فيه، فقد تقدم منا ما يغني {cite:canon-ibn-sina-print-v2 p.118}
+معالجته هي تفريغ الدم والتطهير بما يخرج كل خلط؛ ثم يقوي الرأس بما هو معروف من القاعدة العامة؛ إذا كان سببه نزلة برد تصيب الدماغ، يذكر الكتاب ما يناسبه؛ يجب ألا يكون النقاش طويلا، لأن ما قدمناه سابقا يكفي. {cite:canon-ibn-sina-print-v2 p.118}
 
 ## ملاحظة
-لا تُنقل هنا الوصفات ولا المقادير ولا أسماء الأدوية والنباتات ولا أسماء العروق ومواضع الفصد والحجامة والكي ولا طرق الاستعمال. ويذكر الكتاب هنا مسهلاً مركباً وأدوية مسماة، ولا تُنقل. {cite:canon-ibn-sina-print-v2 p.118}
+الوصفات، الكميات، أسماء الأدوية والنباتات، أسماء الأوردة ومواقع استئصال القشرة والحجامة والكيء، وطرق التطبيق غير موجودة هنا. الكتاب هنا يذكر مركبا مطهرا وأدوية مسماة، ولا يتم تكرارها. {cite:canon-ibn-sina-print-v2 p.118}

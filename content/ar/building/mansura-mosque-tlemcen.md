@@ -1,18 +1,13 @@
 ---
 id: building/mansura-mosque-tlemcen
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/newcomb-decorative-tiles-north-africa-1929, pp. 28, 30"
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/mansura-mosque-tlemcen.md}
 ---
-## موجز
-في [[place/mansura-tlemcen|المنصورة]]، على نحو ميل ونصف غربي [[place/tlemcen|تلمسان]]، أطلال جامع يرى كثيرون أن مئذنته من أنبل ما بنى أهل المغرب. {cite:newcomb-decorative-tiles-north-africa-1929 p.28} {cite:newcomb-decorative-tiles-north-africa-1929 p.30}
+## نظرة عامة
+في [[place/mansura-tlemcen|المنصورة]]، على بعد حوالي ميل ونصف غرب [[place/tlemcen|تلمسان]]، تقف أطلال مسجد يعتبره الكثيرون من أنبل المسجدات التي أنجبها المغرب العربي. {cite:newcomb-decorative-tiles-north-africa-1929 p.28} {cite:newcomb-decorative-tiles-north-africa-1929 p.30}
 
 ## المئذنة
-تقوم المئذنة على محور البناء وكانت مدخله الرئيس، وبابها منقوش نقشاً جميلاً، وارتفاعها 125 قدماً، وأكثرها من الحجر المنحوت، ونقش فيها يذكر أنها بنيت بأمر [[person/abu-yaqub-yusuf-an-nasr|أبي يعقوب يوسف]]. ونقل [[person/rexford-newcomb|نيوكومب]] عن سالادان أنها، كصومعة حسان في الرباط، مزينة في أعلاها بشبكة من الأشرطة المتشابكة تعلوها عقود صماء، وأن بلاطات خزفية خضراء وبنية كانت تلمع في فرجات النقش وقد زال أكثرها. {cite:newcomb-decorative-tiles-north-africa-1929 p.30}
+تقع المئذنة على محور المبنى وكانت مدخلا رئيسيا، مع باب منحوت بدقة. يبلغ ارتفاعه 125 قدما، ومعظمه من الحجر المنحوت، ويسجل نقش أنه تم بناؤه بأمر من [[person/abu-yaqub-yusuf-an-nasr|أبو يعقوب يوسف]]. [[person/rexford-newcomb|نيوكومب]] اقتباسات من صلاح الدين: مثل برج حسن في الرباط، فإن الجزء العلوي منه مزين بتعريشة من الأشرطة المتشابكة مع أروقة عمياء فوقها، وبلاط فايانس أخضر وبني مفقود إلى حد كبير، كان يلمع في تجاويف النحت. {cite:newcomb-decorative-tiles-north-africa-1929 p.30}

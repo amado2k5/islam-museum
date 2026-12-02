@@ -1,14 +1,15 @@
 ---
 id: concept/ajr
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/ajr.md}
 ---
 ## Summary
-For jurists, ajr is the consideration for work, whether it comes from God or from people, though a reward from God is a bounty. It also means the price of a benefit, whether of a building, such as lodging in a house, or of a movable, such as riding in a car. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+For jurists, ajr is the consideration for work, whether it comes from God or from human beings, even if the divine reward is a grace. The word also refers to the price of using a property, for example to house a house, or movable property, for example, to travel by car. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
 
-## Qur'anic usage
-The Qur'an calls what is given to a nursing woman an ajr, and calls a woman's dowry an ajr. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+## Quranic usage
+The Quran calls ajr what is given to a breastfeeding woman, as well as the nuptial gift of a woman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
 
-## Where the topic is treated
-Jurists treat questions of ajr for work and benefit within the lease. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+## Where legal experts address the issue
+Lawyers handle issues of ajr for work or for the use of a property within the framework of leasing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}

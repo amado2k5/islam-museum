@@ -1,17 +1,18 @@
 ---
 id: concept/al-tashannuj-min-al-udw
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/al-tashannuj-min-al-udw.md}
 ---
-## من المعدة والأذى
-ومن هذا القبيل تشنج من قاء خلطاً زنجارياً نكأ في فم المعدة، والتشنج الكائن بسبب قوة حس فم المعدة إذا اندفع إليه مرار، والتشنج الكائن لعلة في المعدة والرحم والأعضاء العصبية {cite:canon-ibn-sina-print-v2 p.144}
+## من المعدة والألم
+من هذا النوع تشنج من يتقيأ زهرة خضراء تلدغ فم المعدة، والتشنج الناتج عن قوة حاسة المعدة عند دفع الصفراء إليه، والتشنج الناتج عن اضطراب في المعدة والرحم والأعضاء العصبية {cite:canon-ibn-sina-print-v2 p.144}
 
-## من اللسع والقطع والأكل
-والتشنج الكائن عن لسعة العقرب والرتيلاء والحية على العصبة، أو قطع يصيب العصب أو أكله {cite:canon-ibn-sina-print-v2 p.144}
+## من اللدغ، الجرح، والمضغ
+التشنج الناتج عن لسعة العقرب، أو العناكب الرتيلاء، والثعبان على عصب، أو جرح يصيب العصب، أو يقضم العصب، أو يقضم {cite:canon-ibn-sina-print-v2 p.144}
 
 ## الديدان
-وقريب من هذا التشنج العارض بسبب الديدان {cite:canon-ibn-sina-print-v2 p.145}
+بالقرب من هذا يحدث التشنج للديدان {cite:canon-ibn-sina-print-v2 p.145}
 
-## مشاركة الرحم والمثانة ⁦(قسم معلق لحكم المؤسس)⁩
-ويذكر الكتاب في عداد أسباب التشنج مشاركة الدماغ للرحم في أمراضها والمثانة وغير ذلك {cite:canon-ibn-sina-print-v2 p.144}
+## مشاركة الرحم والمثانة ⁦(معنونة بإدراج معين، تحتفظ بها لحكم المؤسس)⁩
+يعد الكتاب من بين أسباب التشنج الذي يشاركه الدماغ مع الرحم في أمراضه، والمثانة وما شابهها {cite:canon-ibn-sina-print-v2 p.144}

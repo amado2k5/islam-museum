@@ -1,11 +1,12 @@
 ---
 id: concept/canon-purple-urine
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-purple-urine.md}
 ---
 ## موجز
-يذكر ابن سينا أن البول الأرجواني رديء قتال لأنه يدل على احتراق المرتين، وأن الأحمر الذي يجري فيه سواد يدل على الحميات المركبة والحميات من الأخلاط الغليظة، وعلى ذات الجنب إن كان أصفى وكان السواد أميل إلى رأسه {cite:canon-ibn-sina-print-v1 pp.188-189}.
+يقول ابن سينا إن البول البنفسجي سيء وقاتل لأنه يظهر احتراق الصفراء، وأن الانتقال الأحمر إلى الأسود يدل على حمى مركبة وحمى من الأخلاط الكثيفة، والجنبة إذا كان أوضح ويكون الأسود أقرب إلى قمته {cite:canon-ibn-sina-print-v1 pp.188-189}.
 
-## الأرجواني والأحمر الأسود
-ومن ذلك الأرجواني وهو رديء قتال لأنه يدل على احتراق المرتين. وقد يكون لون أحمر يجري فيه سواد، فيدل على الحميات المركبة والحميات التي من الأخلاط الغليظة، فإن كان أصفى وكان السواد أميل إلى رأسه دل على ذات الجنب {cite:canon-ibn-sina-print-v1 pp.188-189}.
+## البنفسجي والأحمر يتجه إلى الأسود
+من بين الألوان البنفسجي، وهو سيء وقاتل لأنه يظهر احتراق الصفراء الاثنتين. قد يكون هناك أيضا لون أحمر مع سواد يمر من خلاله، مما يدل على حمى مركبة وحمى من الأخلاط الكثيفة؛ إذا كان أوضح وكان الأسود أقرب إلى قمة، يظهر التهاب الجنبة {cite:canon-ibn-sina-print-v1 pp.188-189}.

@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/welch-india-art-and-culture-1985, printed pp. 133-134"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/welch-india-art-and-culture-1985, printed pp. 133-134"
 ---
 ## جائزہ
 ناصر الدین خلجی 1500 سے 1511ء تک [[place/malwa|مالوہ]] کے سلطان تھے، دارالحکومت مانڈو تھا۔ {cite:welch-india-art-and-culture-1985 p. 134} ویلچ کی فہرست انہیں مانڈو کے مصور «نعمت نامہ» کا «دوسرا سرپرست» کہتی ہے، یعنی اس پر کام کسی اور کے لیے شروع ہوا اور ان کے لیے جاری رہا۔ {cite:welch-india-art-and-culture-1985 p. 134}

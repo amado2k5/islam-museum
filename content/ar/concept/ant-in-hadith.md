@@ -1,11 +1,12 @@
 ---
 id: concept/ant-in-hadith
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ant-in-hadith.md}
 ---
 ## موجز
-نهى النبي، في رواية أبي داود بإسناد عن ابن عباس، عن قتل أربعة من الدواب: النملة والنحلة والهدهد والصرد {cite:sunan-abi-dawud}.
+حرم النبي قتل أربعة أنواع من الكائنات: النملة، والنحلة، والهوبو، والصرخة، وفقا لتقرير في أبو داود لابن عباس، بسلسلة سليمة كما وصفها الفقهاء {cite:sunan-abi-dawud}.
 
-## الدلالة
-وقد نقل الفقهاء هذا النهي في باب الصيد والذبائح، وناقشوا هل علته الاحترام أو مجرد النهي عن قتل ما لا يؤذي. والنملة في القرآن مذكورة في سورة النمل حين ذكرت قرية النمل مع سليمان، وهذا ذكر قرآني لا يُروى منه خبر تاريخي مؤرخ هنا [[passage/quran-27-18|سورة النمل، الآية 18]].
+## الأهمية
+يستشهد فقهاء هذا الحظر في فصول الصيد والذبح، ويناقشون ما إذا كان سببه احترام المخلوق أم ببساطة حرم قتل ما لا يضر. تظهر النملة في القرآن في سورة النمل، حيث ذكر وادي النمل مع سليمان، وهو مقطع مسجل هنا فقط بالإشارة [[passage/quran-27-18|سورة النمل، الآية 18]].

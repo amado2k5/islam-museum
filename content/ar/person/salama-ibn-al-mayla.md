@@ -1,15 +1,16 @@
 ---
 id: person/salama-ibn-al-mayla
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/salama-ibn-al-mayla.md}
 ---
 
 ## موجز
-مقاتل من جهينة كان في خيل [[person/khalid-ibn-al-walid|خالد بن الوليد]] يوم فتح مكة، واستُشهد في مناوشات دخول مكة صبيحة يوم الفتح {cite:ibn-hisham-saqqa 4/50}.
+مقاتل من جهينة كان في سلاح الفرسان [[person/khalid-ibn-al-walid|خالد بن الوليد]] في يوم غزو مكة؛ استشهد في مناوشات دخول مكة صباح الفتح {cite:ibn-hisham-saqqa 4/50}.
 
 ## استشهاده
-أصيب سلمة بن الميلاء في اشتباك الخندمة ومناوشات أسفل مكة، وكان من بين شهداء المسلمين الثلاثة يوم الفتح مع كرز بن جابر وخنيس بن خالد {cite:ibn-hisham-saqqa 4/50}.
+قتل سلمة بن المائل في اشتباك الخندمة والاشتباكات في الطرف السفلي من مكة، وكان من بين ثلاثة شهداء مسلمين في يوم الفتح، مع كورز بن جابر وخنايس بن خالد {cite:ibn-hisham-saqqa 4/50}.
 
-## للزوار الصغار
-مقاتل مسلم من قبيلة جهينة كان ضمن الفرسان الذين دخلوا مكة صبيحة الفتح واستشهد فيها.
+## للزوار الشباب
+مقاتل مسلم من قبيلة جحينة كان من بين الفرسان الذين دخلوا مكة في صباح الفتح واستشهد هناك.

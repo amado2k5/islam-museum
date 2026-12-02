@@ -1,11 +1,12 @@
 ---
 id: person/al-malik-al-masud-amid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/al-malik-al-masud-amid.md}
 ---
-## موجز
-الملك المسعود صاحب آمد؛ حاصره الملك الكامل سنة ثلاثين وستمائة وضرب مدينته بالمجانيق، فلما رأى الغلبة خرج وفي رقبته منديل فرسم عليه وتسلم منه البلد. {cite:shadharat-dhahab p. 135}
+## نظرة عامة
+الملك المسعود، سيد عميد؛ حاصره الملك الكامل في عام 630 وفتش مدينته بالمانغون، وعندما رأى هزيمته، خرج وهو يرتدي منديلا حول عنقه — وغفر له الكامل واستولى على المدينة. {cite:shadharat-dhahab p. 135}
 
-## حاله
-وطلب منه تسليم القلاع فسلم الجميع إلا حصن كيفا، فعذبه بأنواع العذاب وكان يبغضه؛ وكان المسعود فاسقاً يأخذ الحرم غصباً حتى وجدوا في قصره خمسمائة حرة من بنات الناس. {cite:shadharat-dhahab p. 135}
+## شخصيته
+وعندما طلب منه تسليم الحصون، أعطاها للجميع ما عدا قلعة كيفا، والتي عذبه الكميل بكل أنواع العذابات — كان يكرهه؛ تم حل المسعود، واعتقلوا النساء الأحرار بالقوة حتى وجدوا خمسمائة ابنة حرة ولدن في قصره. {cite:shadharat-dhahab p. 135}

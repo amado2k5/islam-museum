@@ -1,11 +1,12 @@
 ---
 id: place/khawash
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/place/khawash.md}
 ---
-## Overview
-Khawash and Quzan are two towns on the road to [[place/sijistan|Sistan]]. Al-Baladhuri reports that Abd al-Rahman ibn Samura came to them after crossing the valley of Nasl, and conquered them by force. See also [[place/bust|Bust]]. {cite:futuh-buldan-maarif-1407}
+## Summary
+Khawash and Quzan are six cities on the road [[place/sijistan|Heading to Sijistan]]. Al-Baladhuri mentions that Abd al-Rahman ibn Samura came to them after crossing the Nasal Valley and forcibly conquered them. See also [[place/bust|Bast]]. {cite:futuh-buldan-maarif-1407}
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut says Khawash is a city in Sijistan whose own people call it Khash. It lies on the left of the traveller heading to Bust, one stage from Sijistan, and he describes it as having palms, trees, underground water channels and springs. {cite:mujam-al-buldan-sader-1995 2 p.398}
+Yaqut al-Hamawi mentions that Khawash is a city in Sijistan, that its inhabitants call it 'Khash,' and that it is located on the left side of the city towards Bast, with a stage between that city and Sijistan. He describes palm trees, trees, canals, and water there. {cite:mujam-al-buldan-sader-1995 2 p.398}

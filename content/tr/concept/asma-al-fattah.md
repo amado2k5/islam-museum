@@ -2,15 +2,15 @@
 id: concept/asma-al-fattah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-fattah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asma-al-fattah.md}
 ---
 
 ## Özet
-El-Fett: Merhamet ve Erzak Kapılarını Açan ve Kulları arasında Doğrulukla Hükümdar. El-Tirmidi'nin {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın En Güzel İsimleri listesinde 18. isimdir; İbn Kayyim el-Cevziyye, anlayışların açıklanması için bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
+El-Fettah: Merhamet ve erzak kapılarını açtı ve kulları arasında doğruyla hüküm verdi. Bu, Tirmihi'nin Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın en güzel isimleri listesinde on sekizinci isimdir {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, bu isimleri anlama açıklamasında açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-İsim, şu ayetlerde geçer: [[passage/quran-34-26|34:26]].
+Bu isim aşağıdaki dizelerde geçer: [[passage/quran-34-26|34:26]].
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.

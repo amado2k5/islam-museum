@@ -2,12 +2,13 @@
 id: event/battle-of-shadhuna
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-of-shadhuna.md}
 ---
+## جائزہ
+رمضان 92 ہجری کے اختتام پر [[person/tariq-ibn-ziyad|طارق بن زیاد]] اس نے چادونا کے قریب بادشاہ روڈریک کی فوج سے ملاقات کی۔ مسلمانوں نے فیصلہ کن فتح حاصل کی، گوتھک فوج کو شکست دی، اور فتح کا راستہ کھولا۔ {cite:umayyad-birth-to-fall-2006 p.45}
 
-## خلاصہ
-رمضان 92ھ کے آخر میں [[person/tariq-ibn-ziyad|طارق بن زیاد]] کا سامنا بادشاہ روذریق کے لشکر سے شذونہ کے قریب ہوا۔ مسلمانوں کو فیصلہ کن فتح ملی، قوطی لشکر کو شکست ہوئی، اور فتح کا راستہ کھل گیا۔ {cite:umayyad-birth-to-fall-2006 p.45}
+## اس کی اہمیت
+کتاب کے مطابق، مورخین کا ماننا ہے کہ اس جنگ نے اندلس کی تقدیر مسلمانوں کے حق میں طے کی۔ {cite:umayyad-birth-to-fall-2006 p.45}
 
-کتاب کے مطابق مؤرخین اس جنگ کو اندلس کی قسمت کا فیصلہ کرنے والی قرار دیتے ہیں، اور یہ فیصلہ مسلمانوں کے حق میں ہوا۔ {cite:umayyad-birth-to-fall-2006 p.45}
-
-کتاب کے بیان کے مطابق تاریخ ہجری ہے، جسے عیسوی میں تبدیل نہیں کیا گیا۔ غالب امکان ہے کہ یہ وہی جنگ ہے جسے ایک اور ماخذ میں «وادیِ لکہ کی جنگ» کہا گیا ہے؛ اس کے ربط کے لیے مزید ماخذ درکار ہے۔
+ہجری تاریخ کا ذکر کتاب کے مطابق بیان کیا گیا ہے؛ یہ گریگورین کیلنڈر میں تبدیل نہیں ہوئی۔ کتاب غالبا اسی تصادم کی طرف اشارہ کرتی ہے جسے ایک اور ذریعہ وادی لکہ کی جنگ کہتا ہے؛ دونوں کو جوڑنے کے لیے ایک اضافی ماخذ درکار ہے۔

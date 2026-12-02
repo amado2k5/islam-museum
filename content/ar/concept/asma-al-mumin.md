@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-mumin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/asma-al-mumin.md}
 ---
 
-## موجز
-المؤمن: المصدّق رسله ووعده والمؤمّن عباده من الظلم. وهو الاسم رقم 6 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+## نظرة عامة
+المئمن — مانح الإيمان والأمان. وهو الاسم رقم 6 في تعداد أجمل أسماء الله في حديث أبو هريرة في الترمذي {cite:jami-al-tirmidhi}; خصص ابن قيم الجوزية فصلا من جلاء الأفهام لشرح هذه الأسماء {cite:jala-afham-ibn-qayyim}.
 
 ## في القرآن
-ورد الاسم في آيات، منها: [[passage/quran-59-23|59:23]].
+الاسم موجود في القرآن، ومن بينها: [[passage/quran-59-23|59:23]].
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}؛ ومن الروايات التي ورد فيها الاسم: [[passage/muslim-0797|797]]، [[passage/muslim-2585|2585]]، [[passage/muslim-2664|2664]]، [[passage/muslim-2956|2956]]، [[passage/muslim-2999|2999]]، [[passage/muwatta-1-066|1.66]]، [[passage/muwatta-1-067|1.67]]، [[passage/muwatta-2-633|633]]، [[passage/muwatta-2-643|643]]، [[passage/muwatta-2-648|648]].
+يذكر أبو هرييرة: "الله له تسعة وتسعون اسما — مئة أقل من واحد؛ ومن يعددها يدخل الجنة" {cite:sahih-muslim}. تشمل التقارير التي تذكر هذا الاسم: [[passage/muslim-0797|797]]، [[passage/muslim-2585|2585]]، [[passage/muslim-2664|2664]]، [[passage/muslim-2956|2956]]، [[passage/muslim-2999|2999]]، [[passage/muwatta-1-066|1.66]]، [[passage/muwatta-1-067|1.67]]، [[passage/muwatta-2-633|633]]، [[passage/muwatta-2-643|643]]، [[passage/muwatta-2-648|648]].

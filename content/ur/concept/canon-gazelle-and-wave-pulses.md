@@ -2,13 +2,14 @@
 id: concept/canon-gazelle-and-wave-pulses
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/canon-gazelle-and-wave-pulses.md}
 ---
 ## خلاصہ
-ابن سینا تیسرے فصل، جس میں خاص ناموں والی مرکب نبضیں ہیں، کا آغاز غزالی اور موجی سے کرتے ہیں {cite:canon-ibn-sina-print-v1 pp.172-173}۔
+ابن سینا تیسرے باب کا آغاز مرکب نبضوں پر کرتا ہے جن کے اپنے نام ہیں، غزال کی نبض اور موج کی نبض کے ساتھ {cite:canon-ibn-sina-print-v1 pp.172-173}.
 
-## غزالی نبض
-غزالی وہ نبض ہے جو ایک حصے میں مختلف ہو، پہلے سست ہو، پھر ٹوٹ کر تیز ہو جائے {cite:canon-ibn-sina-print-v1 p.172}۔
+## غزال نبض
+غزال کی نبض ایک حصے میں واحد غیر ہموار حصہ ہے، شروع میں آہستہ، پھر رک جاتی ہے اور تیز ہو جاتی ہے {cite:canon-ibn-sina-print-v1 p.172}.
 
 ## موجی نبض
-موجی وہ ہے جو رگوں کے حصوں کی بڑائی، چھوٹائی یا ابھار میں، چوڑائی میں اور نبض کی حرکت کے آغاز میں تقدیم و تاخیر میں مختلف ہو، اس میں نرمی ہو، بہت چھوٹی نہ ہو اور کچھ چوڑائی رکھتی ہو، گویا لہریں ہیں جو سیدھ میں ایک کے بعد ایک آتی ہیں اور ابھار، پستی، تیزی اور سستی میں مختلف ہیں {cite:canon-ibn-sina-print-v1 pp.172-173}۔
+موج کی نبض برتنوں کے سائز، چھوٹے، یا اونچائی میں مساوی نہیں ہوتی، اور چوڑائی میں، ابتدائی اور دیر سے نبض کی حرکت کے آغاز میں ہوتی ہے، حالانکہ یہ نرم ہوتی ہے؛ یہ بہت چھوٹی نہیں ہوتی اور اس کی کچھ شدت ہوتی ہے، جیسے لہریں ایک سیدھی لائن میں ایک دوسرے کے پیچھے چلتی ہوں، اونچائی اور نزول، رفتار اور سستی میں مختلف ہوتی ہیں {cite:canon-ibn-sina-print-v1 pp.172-173}.

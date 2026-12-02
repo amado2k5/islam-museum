@@ -1,11 +1,12 @@
 ---
 id: event/ibn-qadi-shuhba-final-dismissal-844
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/ibn-qadi-shuhba-final-dismissal-844.md}
 ---
-## موجز
-في يوم الاثنين ثاني عشر محرم سنة ٨٤٤هـ خُلع على سراج الدين عمر الحمصي وأُعيد إلى قضاء القضاة بدمشق عوضاً عن ابن قاضي شهبة؛ وكان الحمصي قد قدم إلى القاهرة فعُني به بعض أهل الدولة حتى أُعيد إلى وظيفة القضاء، وسار من القاهرة إلى حل ولايته بدمشق. {cite:suluk-maqrizi p. 1201-1202}
+## نظرة عامة
+في يوم الاثنين، 12 من شهر محرم 844 ه، ارتدى سراج الدين عمر الحمسي ردائه وأعيد إلى مهامه كقاضي رئيسي في دمشق، خلفا لابن قاضي شهبة؛ ذهب الحمسي إلى القاهرة حيث اعتنت به السلطات، ثم أعيد إلى منصبه وعاد إلى دمشق. {cite:suluk-maqrizi p. 1201-1202}
 
-## بعد العزل
-بقي ابن قاضي شهبة بعد عزله بطالاً، فتصدى للإفتاء والتدريس سنين كثيرة وانتفع به غالب طلبة دمشق وصنف التصانيف المفيدة إلى أن مات. {cite:nujum-zahira 15/523} {cite:shadharat-dhahab p. 269}
+## بعد إقالته،
+ظل ابن قاضي شباء عاطلا عن العمل بعد ذلك؛ كرس سنوات عديدة لإصدار الفتوى والتعليم وكتابة الأعمال المفيدة، واستفاد معظم الطلاب في دمشق من تعاليمه حتى وفاته. {cite:nujum-zahira 15/523} {cite:shadharat-dhahab p. 269}

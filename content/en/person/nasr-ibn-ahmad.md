@@ -1,12 +1,13 @@
 ---
 id: person/nasr-ibn-ahmad
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/nasr-ibn-ahmad.md}
 ---
 
 ## Overview
-Nasr ibn Ahmad al-Samani, ruler of Transoxiana, died in 289 AH in the days of al-Mu'tadid, and the rule passed to his brother Isma'il ibn Ahmad {cite:muruj-al-dhahab p.631-632}.
+Nasr ibn Ahmad al-Samani, ruler of Transoxiana, died in the year 289 of the Hijra during the time of al-Mu'tadid, and the government passed to his brother Isma'il ibn Ahmad {cite:muruj-al-dhahab p.631-632}.
 
-## Ibn al-Nadim's account
-Ibn al-Nadim reports that he imprisoned al-Husayn ibn Ali al-Marwazi, the Isma'ili missionary, and that he died in prison. Then al-Nasafi won him over and brought him into the mission, and made him pay the blood-money for al-Marwazi: 119,000 dinars. Then he regretted it, showed his regret, and died {cite:fihrist-ibn-al-nadim p.266}.
+## The account of Ibn al-Nadim
+Ibn al-Nadim recounts that he imprisoned al-Husayn ibn Ali al-Marwazi, the Ismaili missionary, and that he died in prison. Then al-Nasafi convinced him and incorporated him into the mission, forcing him to pay compensation for al-Marwazi's death: 119,000 dinars. Later, al-Nasafi repented, showed his remorse, and died {cite:fihrist-ibn-al-nadim p.266}.

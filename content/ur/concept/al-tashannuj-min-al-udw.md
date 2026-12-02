@@ -2,16 +2,17 @@
 id: concept/al-tashannuj-min-al-udw
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/al-tashannuj-min-al-udw.md}
 ---
-## معدے اور تکلیف سے
-اور اسی قبیل سے وہ تشنج ہے جس کا صاحب زنجاری خلط قے کرے جو معدے کے منہ کو چٹخار دے، اور وہ تشنج جو معدے کے منہ کی حس کی قوت سے ہو جب اس کی طرف مرار دھکیلا جائے، اور وہ تشنج جو معدے، رحم اور اعصابی اعضا کی کسی علت سے ہو {cite:canon-ibn-sina-print-v2 p.144}
+## پیٹ اور درد سے
+اس قسم میں سبز پھول کی قے سے ہونے والے اسپاسم شامل ہیں جو معدے کے منہ کو کاٹتا ہے، معدے کی حس کی شدت کی وجہ سے ہونے والے اسپاسم جب بائل اندر دھکیل دیا جاتا ہے، اور وہ اسپاسم جو معدے، رحم اور اعصابی اعضاء میں خلل کی وجہ سے ہوتے ہیں {cite:canon-ibn-sina-print-v2 p.144}
 
-## ڈنک، قطع اور کاٹ سے
-اور وہ تشنج جو بچھو، رتیلا اور سانپ کے ڈنک سے عصبہ پر ہو، یا عصب کو پہنچنے والے قطع یا اس کے کھائے جانے سے ہو {cite:canon-ibn-sina-print-v2 p.144}
+## کاٹنے، زخم اور چبانے سے
+بچھو کے ڈنک، ٹارنٹولا مکڑیاں، اعصاب پر سانپ، اعصابی زخم، یا کاٹنے والے زخم یا کاٹنے سے ہونے والا اسپاسم {cite:canon-ibn-sina-print-v2 p.144}
 
 ## کیڑے
-اور اس کے قریب وہ تشنج ہے جو کیڑوں کے سبب ہوتا ہے {cite:canon-ibn-sina-print-v2 p.145}
+اس کے قریب کیڑے کے جھٹکے ہوتے ہیں {cite:canon-ibn-sina-print-v2 p.145}
 
-## رحم اور مثانے کی شرکت ⁦(معلق فہرست، مؤسس کے حکم کے لیے رکھی گئی)⁩
-اور کتاب تشنج کے اسباب میں دماغ کی رحم سے اس کے امراض میں شرکت، اور مثانہ اور اس جیسی چیزوں کا ذکر کرتی ہے {cite:canon-ibn-sina-print-v2 p.144}
+## رحم اور مثانے کی شیئرنگ ⁦(مخصوص فہرست کے ساتھ لیبل کی گئی، بانی کے فیصلے کے لیے محفوظ)⁩
+یہ کتاب ان وجوہات میں سے ایک ہے جن کے اسپاسم دماغ رحم کے ساتھ اپنی بیماریوں، مثانے اور اسی طرح کی بیماریوں میں مشترک ہوتے ہیں {cite:canon-ibn-sina-print-v2 p.144}

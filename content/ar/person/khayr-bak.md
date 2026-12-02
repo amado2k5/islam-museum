@@ -1,14 +1,15 @@
 ---
 id: person/khayr-bak
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/khayr-bak.md}
 ---
 
-## موجز
-الأمير خاير بك أمير جركسي كبير عند قانصوه الغوري. يذكر ابن العماد في «شذرات الذهب» أن مكيدته كانت سبب انهزام عسكر الغوري بمرج دابق سنة 922هـ، إذ مال في الوقعة إلى السلطان سليم {cite:shadharat-dhahab p. 531}.
+## نظرة عامة
+أمير خير باك، أمير شركسي عظيم في قنصوص الغوري. يذكر ابن العماد في *شظهرة الذهب* أن مؤامرة كانت سبب هزيمة جيش الغوري في مرج دبق عام 922ه ه، لأنه خلال المعركة وقف إلى جانب السلطان سليم. {cite:shadharat-dhahab p. 531}
 
-الخبر بحسب مصدر واحد، ويحتاج إلى مصدر إضافي.
+يعتمد التقرير على مصدر واحد ويتطلب مصدرا إضافيا.
 
-## ولاية مصر
-يذكر الصلابي أن خاير بك كان من قيادات المماليك المقتنعة بالانضمام لجيش سليم والمستعدة للتعاون مع الدولة العثمانية وتحمل مسؤولية الحكم تحت إطار الحكم العثماني، فأسند إليه سليم حكم مصر بعد فتحها {cite:dawlat-uthmaniyya-salabi p. 188}.
+## السيطرة على مصر
+يعتبر السلبي خير باك من بين قادة المماليك المصممين على الانضمام إلى جيش سليم وتأمين السلطة ضمن الإطار العثماني؛ بعد الفتح، أوكل إليه سليم مهمة مصر {cite:dawlat-uthmaniyya-salabi p. 188}.

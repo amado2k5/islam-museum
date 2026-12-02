@@ -1,18 +1,19 @@
 ---
 id: person/al-fath-ibn-khaqan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-fath-ibn-khaqan.md}
 ---
-## موجز
-الفتح بن خاقان، وزير [[person/al-mutawakkil|المتوكل]]. {cite:tarikh-khulafa-minhaj-1434 p.544}
+## نظرة عامة
+فتح بن خاقان، وزير [[person/al-mutawakkil|المتوكل]]. {cite:tarikh-khulafa-minhaj-1434 p.544}
 
-## مقتله
-قُتل مع المتوكل في ليلة مقتله، على يد خمسة من الأتراك، في خامس شوال سنة سبع وأربعين. {cite:tarikh-khulafa-minhaj-1434 p.544}
+## مقتل
+قتل مع المتوكل في ليلة مقتل المتوكل، على يد خمسة أتراك، في الخامس من شوال عام 247 ه. {cite:tarikh-khulafa-minhaj-1434 p.544}
 
-يروي المسعودي أنه لما هجم باغر والأتراك على المتوكل تفرق الحاضرون، ولم يبق غيره يمانعهم. {cite:muruj-al-dhahab p.506}
+يروي المسعودي أنه عندما هاجم الباقر والأتراك المتوكل، تفرق الحاضرون، ولم يبق أحد ليدافع عنه سواه. {cite:muruj-al-dhahab p.506}
 
-## خبر آخر
-يذكر المسعودي أنه تنازع هو والمتوكل في تأويل آية، فبعث المتوكل بالمبرد إلى عامل البصرة محمد بن القاسم الهاشمي. {cite:muruj-al-dhahab p.476}
+## تقرير آخر
+يقول المسعودي إنه هو والمتوكل اختلف في تفسير آية، فأرسل المتوكل المبارك إلى حاكم البصرة، محمد بن القاسم الهاشمي. {cite:muruj-al-dhahab p.476}
 
-يحتاج إلى مصدر إضافي: سيرته قبل الوزارة.
+حياته قبل الوزير تحتاج إلى مصدر إضافي.

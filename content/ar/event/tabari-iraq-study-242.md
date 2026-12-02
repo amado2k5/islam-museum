@@ -1,11 +1,12 @@
 ---
 id: event/tabari-iraq-study-242
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tabari-iraq-study-242.md}
 ---
-## موجز
-مضى الطبري من الري إلى [[place/baghdad|بغداد]] وله دون سبع عشرة سنة راجياً الدرس على أحمد بن حنبل ففاته بموته، ثم خرج إلى سواد العراق بحلول سنة ٢٤٢هـ/٨٥٦-٨٥٧م فقرأ على علماء [[place/wasit|واسط]] و[[place/basra|البصرة]] و[[place/kufa|الكوفة]] أمثال محمد بن عبد الأعلى الصنعاني ومحمد بن بشار بندار وأبي كريب، ثم رجع إلى بغداد بعد أقل من سنتين فأقام بها ثمان سنين {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## نظرة عامة
+ذهب الطبري من ري إلى بغداد قبل أن يبلغ السابعة عشرة، آملا أن يدرس مع أحمد بن حنبل — وهو أمل انقطع بوفاة ابن حنبل. بحلول 242/856-7 انتقل إلى جنوب العراق، ودرس مع كبار علماء الوسط والبصرة والكفة — من بينهم محمد بن عبد العلاء السنعاني، محمد بن بشار ⁦(البندار)⁩ وأبو كريب — ثم عاد إلى بغداد خلال عامين لثماني سنوات أخرى {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
 
-## مدرس ابن الوزير
-في هذه المدة أُسند إليه تعليم ابن لعبيد الله بن يحيى بن خاقان وزير المتوكل، في وقت بين ٢٤٤هـ/٨٥٨-٨٥٩م و٢٤٨هـ، وهو ما كان يفتح له باب الولايات لو أراد {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## معلم لابن وزير
+خلال هذه الفترة عين معلما لابن عبيد الله بن يحيى بن خاقان، وزير المتوكل، في فترة ما بين 244/858-248 و248 — وهو منصب كان يمكن أن يفتح الطريق إلى المنصب لو أراد {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

@@ -2,19 +2,19 @@
 id: concept/halibi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/halibi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/halibi.md}
 ---
 
 ## Naturaleza
-Una planta llamada halibi porque tiene la propiedad de curar las inflamaciones del uréter, como cataplasma o colgada sobre el cuerpo; está compuesta de propiedades, como la rosa. {cite:canon-ibn-sina-print-v1 p.488}
+Una planta llamada halibi porque tiene la propiedad de tratar la hinchazón del uréter, ya sea como cataplasma o aplicada al cuerpo; está compuesta por propiedades, como la rosa. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Temperamento
-Tiene un poder de enfriamiento junto con algo de calor. {cite:canon-ibn-sina-print-v1 p.488}
+Tiene un poder de enfriamiento asociado a una cierta cantidad de producción de calor. {cite:canon-ibn-sina-print-v1 p.488}
 
-## Comportamiento
-Se disuelve y tiene un poder refrescante y expulsivo. {cite:canon-ibn-sina-print-v1 p.488}
+## Acciones
+Se disuelve y tiene un poder refrescante y expulsor. {cite:canon-ibn-sina-print-v1 p.488}
 
-## Usos por órgano
-Hinchazones y pústulas: el libro dice que cura la hinchazón que aparece en el uréter cuando se cuelga sobre el cuerpo, y mucho más cuando se aplica como cataplasma. {cite:canon-ibn-sina-print-v1 p.488}
+## Usos del órgano
+Hinchazón y pústulas: el libro afirma que cura la hinchazón que se produce en el uréter cuando se cuelga del cuerpo, y aún más cuando se aplica como cataplasma. {cite:canon-ibn-sina-print-v1 p.488}
 

@@ -1,13 +1,14 @@
 ---
 id: person/shahrazad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/shahrazad.md}
 ---
-## موجز
-شهرزاد جارية من أولاد الملوك في أصل حكاية «هزار أفسان» كما يرويها ابن النديم. تزوجها ملك كان يقتل زوجه في الغد، فأخذت تحدثه وتصل الحديث عند انقضاء الليل، فاستبقاها إلى ألف ليلة. {cite:fihrist-ibn-al-nadim p.422-423}
+## نظرة عامة
+شهرزاد، عبدة من أصل ملكي، كما يروي ابن النديم قصة "هزار أفسان" ⁦(ألف حكاية)⁩. تزوجها ملك كان يقتل زوجته في اليوم التالي. بدأت تتحدث إليه وكانت تترك القصة غير مكتملة في نهاية الليل، فأبقاها على قيد الحياة لألف ليلة {cite:fihrist-ibn-al-nadim p.422-423}.
 
-## الحيلة والخاتمة
-رزقت منه ولداً، فأظهرته للملك وأخبرته بحيلتها، فاستعقلها واستبقاها. وكانت تعاونها دينارزاد قهرمانة الملك. {cite:fihrist-ibn-al-nadim p.422-423}
+## الخطة والنهاية
+أنجبت له ابنا. أظهرت الفتى للملك وأخبرته بخطتها، فحكمها بحكمة وأبقاها على قيد الحياة. ساعدها دينارزاد، خادم الملك، {cite:fihrist-ibn-al-nadim p.422-423}.
 
-يحتاج إلى مصدر إضافي.
+المدخل يحتاج إلى مصدر إضافي.

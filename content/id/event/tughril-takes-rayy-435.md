@@ -2,11 +2,11 @@
 id: event/tughril-takes-rayy-435
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/tughril-takes-rayy-435.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/tughril-takes-rayy-435.md}
 ---
 ## Ringkasan
-Pada tahun empat ratus tiga puluh lima, Tughrlubug dari Seljuk merebut Rayy dan kehilangan pasukannya di sana karena pembunuhan dan penjarahan, menyisakan hanya sekitar tiga ribu orang {cite:shadharat-dhahab p. 254}.
+Pada tahun 435 H, Tughril Beg, pemimpin Seljuk, merebut kota Ray. Pasukannya mengalami kerugian besar di sana setelah pertempuran dan penjarahan, menyisakan hanya sekitar 3.000 orang di kota itu {cite:shadharat-dhahab p. 254}.
 
-## Pesan Al-Mawardi
-Utusan Tughrlubeg datang ke Baghdad, dan Khalifah al-Qadir Billah mengirim Qadi al-Mawardi kepadanya untuk mengkritik apa yang telah dilakukannya di tanah itu dan memerintahkannya berbuat baik kepada rakyat. Tughril Beg menerima dan menghormatinya sebagai bentuk penghormatan atas pesan khalifah {cite:shadharat-dhahab p. 254}.
+## Pesan dari Al-Mawardi
+Utusan Tughril Beg pergi ke Baghdad. Khalifah al-Qadir Billah mengirim Qadi al-Mourdi untuk menemuinya guna menegur tindakannya di wilayah pendudukan dan memerintahkannya untuk memperlakukan penduduk setempat dengan baik. Tughril Beg menyambutnya dengan hormat sebagai penghormatan atas pesan khalifah {cite:shadharat-dhahab p. 254}.

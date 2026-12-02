@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-qayyum
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/concept/asma-al-qayyum.md}
 ---
 
 ## موجز
-القيوم: القائم بنفسه المقيم لغيره القائم على كل نفس بما كسبت. وهو الاسم رقم 63 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+القيوم: الذي يقف ويدعم الآخرين ويرفع كل نفس حسب القيمة التي كسبتها. وفقا للترمذي، الاسم الثالث والستون المذكور في قائمة أحاديث أبو حريرة لأجمل أسماء الله {cite:jami-al-tirmidhi} هو؛ ابن ققيم الجوزية شرح هذه الأسماء في جلال الأفهام {cite:jala-afham-ibn-qayyim} وقد خصص فصلا في كتابه بعنوان:
 
 ## في القرآن
-ورد الاسم في آيات، منها: [[passage/quran-2-255|2:255]]، [[passage/quran-20-111|20:111]]، [[passage/quran-3-2|3:2]].
+يظهر الاسم في السطور التالية: [[passage/quran-2-255|2:255]], [[passage/quran-20-111|20:111]], [[passage/quran-3-2|3:2]].
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}؛ ومن الروايات التي ورد فيها الاسم: [[passage/muwatta-1-583|1.583]].
+يروي في حديث أبو حريرة: "الله له تسعة وتسعون اسما إلا مئة؛ ومن يعدها يدخل الجنة." {cite:sahih-muslim}. من بين الأساطير التي ذكر فيها الاسم: [[passage/muwatta-1-583|1.583]].

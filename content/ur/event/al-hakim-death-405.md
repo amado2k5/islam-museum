@@ -2,10 +2,11 @@
 id: event/al-hakim-death-405
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-hakim-death-405.md}
 ---
 ## خلاصہ
-حاکم کی وفات نیشاپور میں منگل کے روز 3 صفر 405ھ/1014ء کو ہوئی؛ وہ حمام میں گئے، غسل کیا اور نکلے، پھر «آہ» کہا اور تہبند ہی کی حالت میں ان کی روح قبض ہو گئی؛ بدھ کو عصر کے بعد دفن ہوئے اور قاضی ابو بکر جیری نے نمازِ جنازہ پڑھائی {cite:wafayat-ayan} {cite:tarikh-islam-dhahabi pp. 129-130}۔
+گورنر منگل کو، سال چار سو پچاس سال کی تیسری صفر، نیشاپور میں انتقال کر گئے؛ وہ غسل خانے میں داخل ہوئے، نہائے اور باہر آئے، پھر 'آہ' کہا، اور ان کی روح نے انہیں لے لیا جب وہ تھکے ہوئے تھے، ابھی اپنی قمیض نہیں پہنے ہوئے تھے۔ انہیں بدھ کو عصر کی نماز کے بعد دفن کیا گیا، اور جج ابو بکر الجیری نے ان پر نماز پڑھائی۔ {cite:wafayat-ayan} {cite:tarikh-islam-dhahabi pp. 129-130}.
 
-## تاریخ کا اختلاف
-تاریخ الاسلام میں 8 صفر آیا ہے؛ خلیلی کی 403ھ غلط شمار ہوئی۔ حسن بن اشعث قریشی نے بیان کیا کہ انہوں نے انہیں خواب میں گھوڑے پر سوار خوش حال دیکھا، وہ کہہ رہے تھے: نجات {cite:tarikh-islam-dhahabi pp. 126-130}۔
+## تاریخ کا فرق
+اسلام کی تاریخ میں یہ صفر کا آٹھواں حصہ ہے۔ الخلیلی نے 4300 ہجری میں کہا اور اس بارے میں غلط فہمی کا شکار ہوئے؛ الحسن ابن اشعث القرشی سے روایت ہے کہ انہوں نے خواب میں انہیں گھوڑے پر اچھی حالت میں دیکھا اور کہا: نجات {cite:tarikh-islam-dhahabi pp. 126-130}.

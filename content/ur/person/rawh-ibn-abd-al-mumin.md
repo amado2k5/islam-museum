@@ -2,12 +2,13 @@
 id: person/rawh-ibn-abd-al-mumin
 lang: ur
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/rawh-ibn-abd-al-mumin.md}
 ---
-## خلاصہ
+## جائزہ
 
-ابو الحسن روح بن عبد المؤمن بن عبدہ بن مسلم ہذلی بصری، نحوی، [[person/yaqub-al-hadrami|یعقوب حضرمی]] کی قراءت کے دو راویوں میں سے ایک ہیں؛ دوسرے [[person/ruways-muhammad-ibn-al-mutawakkil|رویس]] ہیں۔ 234ھ یا 235ھ میں فوت ہوئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 197}
+ابو الحسن روض ابن عبد المؤمن بن عبد المسلم، الحصالی البصری، ایک گرامر دان اور معروف قاریوں میں سے ایک [[person/yaqub-al-hadrami|یعقوب الحضرمی]], کے ساتھ [[person/ruways-muhammad-ibn-al-mutawakkil|راوی]]. وہ سال 234 یا 235 ہجری میں وفات پا گئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 197}
 
-## ان کا مقام
+## مقام
 
-ابن الجزری انہیں جلیل، ثقہ، ضابط اور مشہور قاری، یعقوب کے جلیل ترین اور معتمد ترین ساتھیوں میں سے کہتے ہیں اور بتاتے ہیں کہ بخاری نے اپنی صحیح میں ان سے روایت کی۔ {cite:nashr-dahman-damascus-1345-v1 p. 197} وہ ان کے چوالیس طرق گنتے ہیں جن میں ابن وہب اور زبیری کے طرق ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 196}
+ابن الجزاری انہیں ایک نمایاں، قابل اعتماد، دقیق اور مشہور قاری اور یعقوب کے سب سے نمایاں صحابہ میں شمار کرتے ہیں۔ یہ ذکر ہے کہ بخاری نے اپنی صحیح میں ان سے روایت کی ہے۔ {cite:nashr-dahman-damascus-1345-v1 p. 197} اس میں الراوح سے منتقل ہونے والی چوالیس لائنیں شامل ہیں، جن میں ابن وہب اور الزباری کی لائنیں بھی شامل ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 196}

@@ -1,11 +1,12 @@
 ---
 id: place/farah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/farah.md}
 ---
-## موجز
-فراه مدينة أكبر من القرنين، فيها نحو ستين قرية، ولها نخيل كثير وفواكه جمة. وتبعد عن جزة ثلاث مراحل، وفيها نهر يسقي أكثر رساتيقها. {cite:nuzhat-al-mushtaq-2002 p.457}
+## نظرة عامة
+فرح مدينة أكبر من القرنين، تضم حوالي ستين قرية والكثير من النخيل والفواكه الوفيرة. تقع على ثلاث مراحل من جزا، ويمر بها نهر يروي معظم مناطقها. {cite:nuzhat-al-mushtaq-2002 p.457}
 
 ## في معجم البلدان لياقوت
-يصف ياقوت فَرَه، بفتح الفاء والراء وهاء خالصة، بأنها مدينة كبيرة من نواحي سجستان، لها رستاق يشتمل على أكثر من ستين قرية، ولها نهر كبير عليه قنطرة. {cite:mujam-al-buldan-sader-1995 4 p.259} ويذكر أنها على يمين القاصد من سجستان إلى خراسان. {cite:mujam-al-buldan-sader-1995 4 p.259}
+يقال ياقوت اسم فرح مع فتح على كل من الفا والرع وح نقي في النهاية، ويصف مدينة كبيرة في مناطق سيجستان. لديها رستق يضم أكثر من ستين قرية ونهر كبير يعبره جسر. {cite:mujam-al-buldan-sader-1995 4 p.259} يضعها على الجانب الأيمن من مسافر متجها من سيجيستان نحو خراسان. {cite:mujam-al-buldan-sader-1995 4 p.259}

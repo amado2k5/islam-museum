@@ -2,11 +2,11 @@
 id: person/al-malik-al-said-baraka
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-malik-al-said-baraka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/al-malik-al-said-baraka.md}
 ---
-## Visión general
-Al-Malik al-Sa'id Baraka Khan, Nasir al-Din Abu'l-Ma'ali Muhammad b. al-Malik al-Zahir Baybars; sucedió a su padre en Safar 676: un joven apuesto y generoso, de buen carácter, justo, amable, benéfico y amante del bien, a la edad de dieciocho años. {cite:shadharat-dhahab p. 632}
+## Resumen
+El rey Al-Saeed Baraka Khan Nasir al-Din Abu al-Ma'ali Muhammad ibn al-Malik al-Zahir Baybars sucedió a su padre en el año setenta y seis en Safar. Era un joven de buen corazón, generoso y de buen corazón, con justicia, gentileza, bondad y amor por la bondad. Tenía dieciocho años. {cite:shadharat-dhahab p. 632}
 
-## Deposición y muerte
-Lo depusieron y residió en Karak durante algunos meses, luego murió casi repentinamente a mediados de Dhu'l-Qa'da en el castillo de Karak; un año y medio después fue trasladado al mausoleo de su padre, y su hermano Khidr gobernó después de él. {cite:shadharat-dhahab p. 632}
+## Ubicación y fallecimiento
+Lo apartaron de ese puesto y permaneció en Karak durante varios meses. Murió casi repentinamente en medio de Dhu al-Qi'dah, en la fortaleza de Karak. Tras año y medio, fue trasladado a la tumba de su padre y, después de eso, su hermano Khidr tomó el trono. {cite:shadharat-dhahab p. 632}

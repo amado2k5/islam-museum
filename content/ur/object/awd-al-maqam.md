@@ -2,13 +2,14 @@
 id: object/awd-al-maqam
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/object/awd-al-maqam.md}
 ---
-## خلاصہ
-جھاؤ کی لکڑی کی ایک چھڑی جو مسجدِ نبوی میں قبلے کی دیوار میں گڑی تھی۔ [[person/muhammad|نبی]] اسے ہاتھ میں پکڑ کر نماز کے لیے کھڑے ہوتے تو اس پر ٹیک لگاتے۔ {cite:samhudi-wafa-al-wafa p.392-394}
+## جائزہ
+جنگل کی تمرسک لکڑی کی ایک چھڑی، جو نبی کی قبلہ دیوار سے جڑی ہوئی تھی۔ [[person/muhammad|نبی]] وہ اسے ہاتھ میں تھامے اور دعا کے لیے کھڑا ہو کر اس پر جھکا رہا۔ {cite:samhudi-wafa-al-wafa p.392-394}
 
 ## استعمال
-پھر آپ دائیں بائیں مڑتے اور فرماتے: «اپنی صفیں درست کرو»۔ کہا گیا ہے کہ بڑھاپے میں آپ کے لیے اس کے ساتھ ایک اور چھڑی جوڑی گئی۔ {cite:samhudi-wafa-al-wafa p.392-394}
+پھر وہ اپنے ہاتھ گھما کر چلا جاتا اور کہتا، "اپنی صفیں ترتیب دو۔" کہا جاتا ہے کہ جب وہ بڑا ہوا تو اس پر یہ لکڑی رکھی گئی تھی، اور اس کے ساتھ ایک اور چھڑی لگی ہوئی تھی۔ {cite:samhudi-wafa-al-wafa p.392-394}
 
-## گم ہونا اور واپس لانا
-یہ چھڑی [[person/umar-ibn-al-khattab|عمر]] کے زمانے میں گم ہو گئی۔ یہ قباء کے ایک انصاری کے پاس ملی، جس نے اسے دفن کر رکھا تھا، اور دیمک اسے کھا چکی تھی۔ عمر نے اسے درست کرا کے محراب میں واپس رکھ دیا۔ {cite:samhudi-wafa-al-wafa p.392-394}
+## نقصان اور بحالی
+ملازمین ایک وقت میں غائب ہو جاتے تھے [[person/umar-ibn-al-khattab|عمر]]. وہ قبوعہ میں انصار کے ایک شخص کے ساتھ پایا گیا، جس نے اسے دفن کیا، اور دیمک نے اسے کھا لیا۔ عمر نے اسے مرمت کیا اور محراب میں واپس بھیج دیا۔ {cite:samhudi-wafa-al-wafa p.392-394}

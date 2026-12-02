@@ -2,14 +2,14 @@
 id: concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation.md}
 ---
 ## Özet
-İbn Sina, aynı insanın nabzındaki farktan genişleme ve kasılmanın arterin vücudunun bir parçası olduğunu çıkarır {cite:canon-ibn-sina-print-v1 p.177}.
+Bir kişinin yan nabzı arasındaki farktan yola çıkarak, İbn Sünnet genişleme ve daralmanın arterin özüne ait olduğunu savunur {cite:canon-ibn-sina-print-v1 p.177}.
 
-## İki parça arasındaki fark
-Bir kişi farklı bir ruh hali yaşayabilir; bir taraf soğuk, diğer taraf sıcak olabilir, bu yüzden sıcaklık ve soğuktan kaynaklanan kalp atışları farklı olabilir. Sıcak taraf sıcak ruh hali ritmi, soğuk taraf ise soğuk ruh hali olabilir {cite:canon-ibn-sina-print-v1 p.177}.
+## İki farklı taraf
+Bir kişi her iki tarafta da farklı bir ruh hali yaşayabilir—biri soğuk, diğeri sıcaktır, bu yüzden her iki tarafın nabızları ısı ve soğuğa olan ihtiyaca göre farklılık gösterir. Sıcak tarafın sıcak tarafının nabzı, soğuk tarafın ise soğuk nabzı vardır. {cite:canon-ibn-sina-print-v1 p.177}.
 
-## Ne anlama geliyor
-Buradan, nabzın genişlemesi ve daralması kalbin gelgitlerinden değil, arterin vücudunun genişlemesi ve daralması olarak gerçekleştiği anlaşılır {cite:canon-ibn-sina-print-v1 p.177}.
+## Gösterdikleri
+Buradan, kalp atışının genleşme ve daralma halinde kalbin dolaşımı veya akışı değil, arter materyalinin genişlemesi ve daralması olduğu anlaşılır {cite:canon-ibn-sina-print-v1 p.177}.

@@ -2,11 +2,11 @@
 id: event/ibn-al-salah-shahrazur-mosul-590
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ibn-al-salah-shahrazur-mosul-590.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/ibn-al-salah-shahrazur-mosul-590.md}
 ---
 ## Özet
-İbn el-Salah, babası el-Salah'ın yanında Şehrazur'da fıkıh eğitimi aldı ve babası o bölgenin şeyhiydi. Sonra onu Musul'a taşıdı, burada bir süre çalıştı ve medhabda üstün başarı gösterdi. {cite:tarikh-islam-dhahabi p. 185}
+İbn Salah, babası Salah ile Şahrazur'da fıkıh eğitimi aldı; Salah'ın babası bölgenin şeyhiydi, ardından Musul'a götürüldü ve bir süre eğitim aldı, Zahahabi okulunda üstün başarı gösterdi. {cite:tarikh-islam-dhahabi p. 185}
 
-## Ergenlikten önce 'kibar olan'ı tekrar edin
-İbn Hallikan şöyle dedi: Duydum ki tüm 'zarif olanları' tekrar etti ama bıyığını uzatmadı, sonra alim İmam ibn Yunus'un yanında tekrarı yapmak üzere atandı ve Musul'da Ubeydullah ibn el-Samin, Nasrallah bin Salama al-Hayti, Musul vaizi Abdülmuhsin ve Abdullah ibn Ebi el-Sinan'dan dinledi. {cite:tarikh-islam-dhahabi p. 185} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}
+## Yetişkinliğe ulaşmadan önce siliaryayı birkaç kez okudu
+İbn Halikan, sakalı uzamadan önce tüm el-Muhadhib'i okuduğunu, ardından alim İmam bin Yunus'un öğretmeni (yardımcısı) olarak çalıştığını anlatır; Musul'da Ubeyd Allah ibn el-Samin, Nasrallah ibn Salama al-Hayti, Musul vaizi Abdüllah Muhsin ve Abdullah bin Ebi el-Sinan'ın öğretilerini takip etmiştir. {cite:tarikh-islam-dhahabi p. 185} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}

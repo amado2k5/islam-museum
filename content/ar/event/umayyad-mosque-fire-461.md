@@ -1,14 +1,15 @@
 ---
 id: event/umayyad-mosque-fire-461
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/umayyad-mosque-fire-461.md}
 ---
-## موجز
-احترق [[building/umayyad-mosque|الجامع الأموي]] في [[place/damascus|دمشق]] في منتصف شعبان سنة 461هـ، كما يذكر ابن فضل الله العمري. {cite:umari-masalik-1924 p.198-200}
+## نظرة عامة
+ال [[building/umayyad-mosque|المسجد الأموي]] في [[place/damascus|دمشق]] أحرق في منتصف شعبان 461 ه، كما يروي ابن فضل الله العمري. {cite:umari-masalik-1924 p.198-200}
 
 ## سبب الحريق
-وصل أمير الجيوش بدر الجمالي من مصر إلى دمشق، فوقع القتال بين المشارقة والمغاربة بعد العصر يوم النصف. ضربوا داراً مجاورة للجامع بالنار فامتدت إليه. {cite:umari-masalik-1924 p.198-200}
+جاء قائد الجيوش، بدر الجملي، من مصر إلى دمشق، واندلعت قتال بين أهل الشرق وأهل الغرب بعد صلاة الظهر في منتصف النهار. أشعلوا النار في منزل بجانب المسجد، وانتشرت النيران إليه. {cite:umari-masalik-1924 p.198-200}
 
-## بعد اشتعاله
-ترك المقاتلون القتال لإطفاء النار، وعظم الأمر. ووصف العماد الكاتب الحريق، ووصفه الصفدي كذلك. {cite:umari-masalik-1924 p.198-200}
+## بعد أن اشتعلت النيران
+توقف المقاتلون عن القتال لإخماد الحريق، وأصبحت القضية خطيرة. وصف الأمين عماد الحريق، ووصفه الصفدي أيضا. {cite:umari-masalik-1924 p.198-200}

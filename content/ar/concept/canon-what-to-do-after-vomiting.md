@@ -1,14 +1,15 @@
 ---
 id: concept/canon-what-to-do-after-vomiting
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-what-to-do-after-vomiting.md}
 ---
 ## موجز
-يرتب ابن سينا ما يفعله المتقيئ بعد فراغه: غسل الفم والوجه بخل ممزوج بماء، وشرب شيء من المصطكى بماء التفاح، والامتناع عن الأكل والماء، والراحة، ودهن الشراسيف، ودخول الحمام، ثم طعام لذيذ جيد الجوهر سريع الهضم عند الضرورة {cite:canon-ibn-sina-print-v1 p.287}.
+يحدد ابن سنة ما يفعله المريض بعد الانتهاء من التقيؤ: غسل الفم والوجه بالخل المختلط بالماء، شرب القليل من الماستيك في ماء التفاح، الامتناع عن الطعام والماء، الاستراحة، زيت الجزء الطري تحت الأضلاع، دخول الحمام، وإذا كان لا بد من إطعامه، تناول شيئا لذيذا ولذيذا وسريع الهضم {cite:canon-ibn-sina-print-v1 p.287}.
 
 ## الخطوات
-إذا فرغ المتقيئ من قيئه غسل فمه ووجهه بخل ممزوج بماء ليذهب الثقل الذي ربما يعرض للرأس، وشرب شيئاً من المصطكى بماء التفاح، ويمتنع من الأكل وعن شرب الماء، ويلزم الراحة ويدهن شراسيفه {cite:canon-ibn-sina-print-v1 p.287}.
+عندما ينتهي من يتقيأ، يغسل فمه ووجهه بالخل المخلوط بالماء لإزالة الثقل الذي قد يصل إلى الرأس، ويشرب قليلا من الماستيك في ماء التفاح، ويمتنع عن الأكل أو الشرب من الماء، ويبقى مرتاحا ويدهون الأجزاء الطرية تحت أضلاعه {cite:canon-ibn-sina-print-v1 p.287}.
 
 ## الحمام والطعام
-ويدخل الحمام ويغسل بعجلة ويخرج، فإن كان لا بد من إطعامه فشيء لذيذ جيد الجوهر سريع الهضم {cite:canon-ibn-sina-print-v1 p.287}.
+يدخل الحمام، يغسل بسرعة ويغادر؛ إذا كان لا بد من إطعامه، يجب أن يكون الطعام لذيذا، ذو مادة جيدة وسريع الهضم {cite:canon-ibn-sina-print-v1 p.287}.

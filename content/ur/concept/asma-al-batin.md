@@ -2,11 +2,12 @@
 id: concept/asma-al-batin
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-batin.md}
 ---
 
-## موجز
-الباطن: باطن — جو پوشیدہ امور کا علم رکھے اور علم سے مخلوق کے قریب ہو۔ یہ ترمذی کی روایت میں اسمائے حسنیٰ کی گنتی کا نمبر 76 ہے {cite:jami-al-tirmidhi}؛ ابن قیم جوزیہ نے جلاء الافہام میں ان ناموں کی تشریح کا باب الگ کیا {cite:jala-afham-ibn-qayyim}۔
+## خلاصہ
+الباتین: ہر چیز کے اندرونی پہلو کو جاننا، اپنی مخلوق کے قریب اس کے علم کے ذریعے۔ وہ ابو ہریرہ کے حدیث میں اللہ تعالیٰ کے سب سے خوبصورت ناموں میں چھہترویں نام ہے، جیسا کہ الترمذی کے مطابق ہے۔ {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے "جلالہ" الافام میں ان ناموں کی وضاحت کے لیے ایک باب وقف کیا ہے {cite:jala-afham-ibn-qayyim}.
 
 ## سنت میں
-ابو ہریرہ کی روایت: «اللہ کے نامیران نام ہیں، سو کم ایک؛ جو انہیں یاد رکھے جنت میں داخل ہوگا» {cite:sahih-muslim}۔
+انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.

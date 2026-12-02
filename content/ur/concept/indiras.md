@@ -2,11 +2,15 @@
 id: concept/indiras
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/indiras.md}
 ---
 ## تعریف
-اندراس لغت میں کسی چیز کے مٹ جانے اور اس کے آثار چھپ جانے کو کہتے ہیں، جبکہ اس کا اثر باقی رہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3463}
+الاندراس 'اندراس' کا فعل اسم ہے، جو اصل میں 'دارس' تھا۔ کہا جاتا ہے: 'اس نے کسی چیز کا مطالعہ کیا اور اس کے آثار غائب ہو گئے،' اور اسی طرح 'غائب ہونا'۔ فقہاء کے مطابق، یہ کسی چیز کی خصوصیات کے ختم ہونے اور اس کے باقی ماندہ آثار کو ظاہر کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3463}
+یہ ہٹانے اور غائب ہونے سے مختلف ہے، کیونکہ ہٹانا کسی چیز کو ہٹانا ہے جب تک وہ خود باقی رہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3463}
 
-## احکام
-- مسجد: جب اس کی ضرورت نہ رہے تو ابوحنیفہ اور ابو یوسف کے نزدیک مسجد ہی رہتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3463}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3464}
-- قبر: مسلمان میت مٹی ہو جائے تو اس کی قبر کھود کر دوسری میت دفن کی جا سکتی ہے، اگر ہڈیاں باقی نہ ہوں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3465}
+## دفعات
+- مسجد: اگر محلہ عبادت گزاروں سے خالی یا مکمل طور پر تباہ ہو چکا ہو تو یہ ابو حنیفہ اور ابو یوسف کے ساتھ مسجد ہی رہتی ہے، اور محمد ابن الحسن کے مطابق یہ وقف کرنے والے کی ملکیت میں واپس آ جاتی ہے۔ حنبلی اس کا کچھ حصہ بیچنے کی اجازت دیتے ہیں تاکہ باقی مرمت کی جا سکے؛ اگر یہ ممکن نہ ہو تو سب کچھ بیچ دیا جاتا ہے اور قیمت دوسری مسجد میں ادا کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3463}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3464}
+- وقف: اگر یہ اب استعمال نہیں ہوتا یا اپنی لاگت پوری نہیں کرتا تو زیادہ تر حنفی اسے جج کی اجازت سے تبدیل کرنے کی اجازت دیتے ہیں۔ مالکیاں منقولہ جائیداد کی جگہ لینے کی اجازت دیتے ہیں، اور شافعی وقف شدہ جائیداد کی جگہ لینے میں سخت ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3464}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3465}
+- مرحومین کی قبریں: اگر کوئی مرحوم مسلمان تھکا ہوا ہو اور خاک بن جائے تو اس کی قبر نکال کر دوسروں کو وہاں دفن کرنا جائز ہے، جیسا کہ علماء کی اکثریت کے مطابق ہے۔ تاہم، اگر اس کی کوئی ہڈی باقی رہ جائے تو وہ جائز نہیں۔ ابن عابدین نے فرمایا، پہلی رائے یہ ہے کہ اسے پہننے کی اجازت دی جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3465}
+- مندریس کو زندہ کرنا: اگر کوئی آدمی مردہ زمین کو زندہ کرے اور پھر اسے ختم ہونے تک چھوڑ دے، تو کوئی اور اسے زندہ کرتا ہے۔ شافعی اور حنبلی کے بارے میں درست نظریہ یہ ہے کہ یہ اپنے اصل مالک کے لیے رہتی ہے، جبکہ کچھ مالکی کہتے ہیں کہ یہ دوسرے مالک پر لاگو ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3465}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3466}

@@ -2,13 +2,14 @@
 id: work/al-ilam-bil-hurub
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/al-ilam-bil-hurub.md}
 ---
-## موجز
-ابو الحجاج یوسف بیاسی کی کتاب، جو انہوں نے افریقیہ کے امیر ابو زکریا یحییٰ بن عبد الواحد حفصی کے لیے دو جلدوں میں جمع کی۔ {cite:wafayat-ayan p.238}
+## جائزہ
+ابو الحجاج یوسف البایاسی کی ایک کتاب، جو شہزادہ ابو زکریا یحییٰ ابن عبد الواحد نے حفصید، گورنر افریقہ سے دو جلدوں میں مرتب کی۔ {cite:wafayat-ayan p.238}
 
-## دائرہ
-اس کا آغاز عمر بن خطاب کی شہادت سے ہوتا ہے، اور اختتام اس پر ہوتا ہے کہ ولید بن طریف شاری نے جزیرۂ فرات کے علاقے میں ہارون الرشید کے خلاف بغاوت کی۔ {cite:wafayat-ayan p.238}
+## دائرہ کار
+یہ عمر ابن الخطاب کے قتل سے شروع ہوتا ہے اور الولید بن طارق الشریف کی ہارون الرشید کے خلاف بغاوت پر ختم ہوتا ہے، جو جزیرہ نما کے فرات کے علاقے کی زمینوں پر ہے۔ {cite:wafayat-ayan p.238}
 
-## ابن خلکان کا فیصلہ
-ابن خلکان بیان کرتے ہیں کہ انہوں نے اسے دیکھا اور اس کا مطالعہ کیا، اور انہیں اس کا کلام اس فن کے ماہر کا کلام معلوم ہوا۔ وہ بیان کرتے ہیں کہ اس کا ایک ٹکڑا مصری دار الکتب میں محفوظ ہے۔ {cite:wafayat-ayan p.238}
+## ابن خلیکن کی حکمرانی
+ابن خلیکان ذکر کرتے ہیں کہ انہوں نے اسے دیکھا اور مطالعہ کیا، اور پایا کہ اس کی زبان کسی ایسے شخص کی زبان ہے جو اس فن سے واقف تھا۔ وہ کہتے ہیں کہ اس کا ایک حصہ مصری نیشنل لائبریری میں محفوظ ہے۔ {cite:wafayat-ayan p.238}

@@ -1,11 +1,12 @@
 ---
 id: building/dayr-al-abyad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/dayr-al-abyad.md}
 ---
-## موجز
-الدير الأبيض دير بُني بالحجر الأبيض، ومنه سُمّي. يقع غربي النيل في طرف الحاجر المطل على المزدرع، قبالة أخميم ⁦([[place/akhmim|أخميم]])⁩، وهو دير بو شنودة. {cite:umari-masalik-1924 p. 374-375}
+## نظرة عامة
+الدير الأبيض هو دير بني من الحجر الأبيض، وقد أطلق عليه اسمه. يقع غرب النيل، على حافة الجرف المطل على الأراضي المزروعة، مقابل أخميم ⁦([[place/akhmim|أخميم]])⁩، وهو دير بو شنودة. {cite:umari-masalik-1924 p. 374-375}
 
 ## وصف العمري
-مرّ به ابن فضل الله العمري في صحبة السلطان ووصفه. يجري من النيل خليج طويل ينتهي إلى ملقة متسعة شرقي الدير، وتطل عليها رابية من فضلات الترع. ويقول إنه لم ير مثل نزاهته في الشتاء والربيع. {cite:umari-masalik-1924 p. 374-375}
+مر ابن فضل الله العمري بجانبها برفقة السلطان ووصفها. تتدفق قناة طويلة من النيل وتنتهي في حوض واسع شرق الدير، يطل عليه تل من الطمي من القنوات. يقول إنه لم ير شيئا بهذا اللطف في الشتاء والربيع. {cite:umari-masalik-1924 p. 374-375}

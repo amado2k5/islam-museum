@@ -2,15 +2,12 @@
 id: building/rudas-bath-buda
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-13
-  source: content/en/building/rudas-bath-buda.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/building/rudas-bath-buda.md}
 ---
-## Vue d’ensemble
-Le bain Yeşil Direkli (« colonne verte »), au Danube face à la colline Gürz İlyas (Gellért), fut bâti en 1556 sur ordre du gouverneur Sokollu Mustafa Pacha. Plus somptueux bain thermal turc de Hongrie, coupole de dix mètres, il reçoit l’eau de la grotte de Gül Baba de l’autre côté de la route. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
+## Vue d'ensemble
+Le bain Yeşil Direkli (« Colonne verte ») se trouve sur la rive du Danube face à la colline Gürz İlyas (Gellért) et a été construit sur ordre de Sokollu Mustafa Pacha, gouverneur de Buda, en 1556. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} C'est le plus somptueux bain thermal turc de Hongrie, avec un dôme de dix mètres de diamètre, et son eau provient de la grotte de Gül Baba juste de l'autre côté de la route. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
 
-## Intérieur et état présent
-L’intérieur décrit par Evliya Çelebi, huit grandes coupoles à hauts arcs autour d’un grand bassin, subsiste intact. Agrandi de dépendances après l’époque ottomane, il sert toujours de bain. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
+## État intérieur et actuel
+L'intérieur décrit par Evliya Çelebi — huit grands dômes à haute arche autour d'une grande piscine — subsiste intact. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} Il a été agrandi avec des dépendances après la fin de la domination ottomane et sert encore de bain. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}

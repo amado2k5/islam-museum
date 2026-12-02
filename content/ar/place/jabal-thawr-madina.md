@@ -1,13 +1,14 @@
 ---
 id: place/jabal-thawr-madina
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/jabal-thawr-madina.md}
 ---
-## موجز
-جبل ثور بالمدينة جبل صغير في أرض [[place/medina|المدينة المنورة]]، غير جبل ثور بمكة. ورد ذكره في رواية تحريم المدينة «ما بين عير إلى ثور حرام»، حداً شمالياً لـ[[concept/haram-al-madina|حرم المدينة]]. {cite:samhudi-wafa-al-wafa p.105-106}
+## نظرة عامة
+جبل ثور في المدينة هو جبل صغير في أرض [[place/medina|المدينة]]، يختلف عن جبل ثور في مكة. ذكر في تقرير قداسة المدينة أن "ما يقع بين آير وثور مقدس"، كحد شمالي ل [[concept/haram-al-madina|مزار المدينة]]. {cite:samhudi-wafa-al-wafa p.105-106}
 
-## خفاء الاسم
-خفي الجبل على بعض المحدثين. ينقل السمهودي عن مصعب الزبيري قوله: «لا يُعرف بالمدينة عير ولا ثور». وذهب أبو عبيد القاسم بن سلام والحازمي إلى أن الأصل «من عير إلى أحد». ورأى آخرون أن غموض الاسم لا يوهّم الرواة. {cite:samhudi-wafa-al-wafa p.105-106}
+## الاسم غير معروف
+كان الجبل غامضا لبعض الناقلين اللاحقين. يذكر الصمهودي أن مصعب الزبيري قال: "لا عير ولا ثور معروفان في المدينة." رأى أبو عبيد القاسم بن سلام والحاظمي أن القراءة الأصلية كانت "من آير إلى أحود". ورأى آخرون أن غموض الاسم لا يثير الشك في أجهزة الإرسال. {cite:samhudi-wafa-al-wafa p.105-106}
 
-ما لم يُذكر هنا: الموضع المحدد للجبل اليوم. يحتاج إلى مصدر إضافي.
+ما لم يتم تغطيته هنا: الموقع الدقيق للجبل اليوم. هناك حاجة إلى مصدر إضافي.

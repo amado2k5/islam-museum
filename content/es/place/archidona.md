@@ -2,11 +2,11 @@
 id: place/archidona
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/archidona.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/archidona.md}
 ---
-## Visión general
-Una ciudad entre las grandes ciudades situadas entre Málaga y Córdoba, a treinta y cinco millas de ambas, según al-Idrisi. Refiere que ella y la ciudad de Antequera fueron evacuadas por los rebeldes en al-Ándalus tras el gobierno de Ibn Abi Amir. {cite:nuzhat-al-mushtaq-2002 p.570}
+## Resumen
+Según Al-Idrisi, es una ciudad situada entre Málaga y Córdoba, a treinta y cinco millas de él y Málaga. Se afirma que tras el reinado de Ibn Abi Amir, fue evacuado por los rebeldes en Andalucía. {cite:nuzhat-al-mushtaq-2002 p.570}
 
-## En el Mu'jam al-Buldan de Yaqut
-Yaqut da las vocales y las letras del nombre (Arshadhuna) y la describe como una ciudad de al-Ándalus contada entre los distritos de Rayya, al sur de Córdoba, con veinte farsakhs entre ella y Córdoba. {cite:mujam-al-buldan-sader-1995 1 p.152}
+## En Mu'jam al-Buldan de Yaqut
+Yaqut registra 'Arshadhuna' como damma en Hamza, sukun en ra, damma en lo sagrado, 'dhal' de saco, waw sukun, sacerdotisa y ha, y afirma que se trata de una ciudad en al-Andalucía, contada en los distritos de Raya al sur de Córdoba, y que hay veinte farsakhs entre Córdoba y Córdoba. {cite:mujam-al-buldan-sader-1995 1 p.152}

@@ -1,18 +1,19 @@
 ---
 id: person/al-karabisi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-karabisi.md}
 ---
-## موجز
-أبو علي الحسين بن علي بن يزيد المهابي الكرابيسي. يصفه ابن النديم بأنه عارف بالحديث والفقه، ويذكره بين المجبرة لأنه أقرب إلى الجبر من غيره. {cite:fihrist-ibn-al-nadim p.256-257}
+## نظرة عامة
+أبو علي الحسين بن علي بن يزيد المهبي الكرابيسي. يصفه ابن النديم بأنه عارف الحديث والفقه، ويعتبره من الجبرية لأنه كان أقرب إلى الإجبار من الآخرين. {cite:fihrist-ibn-al-nadim p.256-257}
 
-## مؤلفاته
-ينسب إليه ابن النديم كتاب «المدلسين» في الحديث وكتاب «الإمامة»، ويذكر أن في الأخير غمزاً على علي. {cite:fihrist-ibn-al-nadim p.256-257}
+## أعماله
+ينسب ابن النديم إليه كتاب "المدلسين" عن الحديث وكتاب "الإمامة"، ويقول إن في الأخير هناك تلميح ضد علي. {cite:fihrist-ibn-al-nadim p.256-257}
 
-## الوفاة
-يذكر الشيرازي أنه مات سنة 245هـ، وقيل سنة 248هـ. {cite:tabaqat-fuqaha-abbas-1981}
+## وفاته
+يقول الشيرازي إنه توفي في 245 ه، ويقال 248 ه. {cite:tabaqat-fuqaha-abbas-1981}
 
 ## ملاحظات للباحثين
-- تصنيفه بين المجبرة وصف ابن النديم، وهو حكم منسوب إليه لا إلى المتحف.
-- تاريخ الوفاة مختلف فيه؛ والتحويل الميلادي مشتق.
+- التصنيف بين الجبريين هو وصف ابن النديم، وهو حكم ينسب إليه وليس إلى المتحف.
+- تاريخ الوفاة محل نزاع؛ ومشتق التحول الغريغوري.

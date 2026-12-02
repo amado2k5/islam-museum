@@ -1,17 +1,17 @@
 ---
 id: person/toqtamish-khan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/toqtamish-khan.md}
 ---
+## نظرة عامة
+توقتمش بن برديبك، من بني دوشي خان، سيد العرش في سراي في [[polity/golden-horde|الحشد الذهبي]]. يذكر ابن خلدون أن حكمه كان بحزم في السراي وتبعاتها بعد ماماي {cite:tarikh-ibn-khaldun-ibar}.
 
-## موجز
-طغطمش بن بردبيك من بني دوشي خان، صاحب التخت بصراي في [[polity/golden-horde|القبيلة الذهبية]]. يذكر ابن خلدون أن الملك استقر له بصراي وأعمالها بعد ماماي. {cite:tarikh-ibn-khaldun-ibar}
+## الحرب مع تيمور
+يذكر ابن خلدون أن الشيخ، سيد مازندران، تمرد ضد [[person/timur-lang|تيمور]] وبتحريض من توقتاميش، سار تيمور ضده. التقت الجيشان، وهزم توقتميش وتفرق أسرته، لكنه عاد واستعاد ساراي. لم تنته الحرب بينهما {cite:tarikh-ibn-khaldun-ibar}.
 
-## الحرب مع تمر
-يروي ابن خلدون أن الشيخ ولي ملك مازندران انتقض على [[person/timur-lang|تمر]] بإغراء من طغطمش، فسار تمر إليه. التقى الجيشان فانهزم طغطمش وتبدد عياله، ثم عاد فاسترجع صراي. ولم تنقطع الحرب بينهما. {cite:tarikh-ibn-khaldun-ibar}
+في نهاية عام 797 ه وصلت أخبار أن تيمور قد تغلب عليه وقتله واستولى على جميع أراضيه {cite:tarikh-ibn-khaldun-ibar}.
 
-وبلغ الخبر آخر سنة 797هـ أن تمر ظفر به وقتله واستولى على سائر أعماله. {cite:tarikh-ibn-khaldun-ibar}
-
-## تنبيه
-تاريخ وفاته في البيانات مشتق وموسوم بأنه محل خلاف ⁦(نحو 1395م)⁩، والواقعة تحتاج إلى مصدر إضافي.
+## ملاحظة
+تاريخ وفاته مشتق في البيانات وتم تصنيفه على أنه محل نزاع ⁦(حوالي 1395 ميلادي)⁩. يحتاج الحدث إلى مصدر إضافي.

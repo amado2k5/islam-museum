@@ -2,10 +2,11 @@
 id: event/ibn-al-tiqtaqa-fakhri-mosul-701
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-al-tiqtaqa-fakhri-mosul-701.md}
 ---
 ## خلاصہ
-جمادی الثانی تا شوال 701ھ ⁦(فروری تا ابتدائی جون 1302ء)⁩ تبریز کے راستے موصل کی اقامت کے دوران ابن طقطقی نے موصل کے فخر الدین عیسیٰ بن ابراہیم کے لیے اپنی تاریخ «الفخری» لکھی {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}۔
+جمادہ الثانی اور شوال 701 ⁦(فروری سے جون کے اوائل 1302)⁩ کے درمیان، جب وہ تبریز جاتے ہوئے موصل میں قیام کر رہے تھے، ابن تقاق نے موصل سے فخر الدین عیسیٰ ابن ابراہیم کی اعزازی تاریخ لکھی {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.
 
-## کتاب کی بناوٹ
-کتاب میں مختصر مرشد الملوک کے بعد مستعصم تک خلفاء کی تراجم ہیں اور ہر خلیفہ کے ساتھ اس کے وزراء کی تراجم؛ حکیانہ مواد کا ماہرانہ انتخاب اور فکر انگیز نکتۂ نظر اسے قرون وسطیٰ کی علمی تاریخ نویسی میں نایاب طور پر لطف آفرین اور مفید بناتا ہے {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}۔
+## کتاب کا فارمیٹ
+یہ تصنیف ایک مختصر کتاب پر مشتمل ہے جو فورسٹن اشپیگل کے بارے میں ہے، جس کے بعد خلفاء کی سوانح حیات مرحوم کے آخر تک کی گئی ہے، اور ہر ایک کے بعد اس خلیفہ کے وزراء کی سوانح حیات شامل ہے؛ اس کی مہارت سے منتخب کہانیاں اور غور و فکر کا انداز اسے قرون وسطیٰ کی سائنسی تاریخ نویسی میں نایاب، دلچسپ اور مفید بناتا ہے {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.

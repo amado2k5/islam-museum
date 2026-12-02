@@ -1,22 +1,17 @@
 ---
 id: person/sheikh-edebali
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker F)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "sicill-i-osmani vol. 2 PDF p. 106"
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sheikh-edebali.md}
 ---
 
 ## موجز
-الشيخ إده بالي من مشاهير علماء قونية كما يصفه [[person/mehmed-sureyya|محمد ثريا]] في [[work/sicill-i-osmani|سجل عثماني]]، وكان عثمان غازي من معتقديه. {cite:sicill-i-osmani vol. 2 PDF p. 106} وكان له قدم في الطريقة أيضاً. {cite:sicill-i-osmani vol. 2 PDF p. 106}
+كان الشيخ إدبالي من أشهر علماء قونية، كما [[person/mehmed-sureyya|محمد سورية]] يصفه في [[work/sicill-i-osmani|صقلي عثماني]]، وكان عثمان غازي من بين أتباعه. {cite:sicill-i-osmani vol. 2 PDF p. 106} وكان له أيضا مكانة في الطريق الصوفي. {cite:sicill-i-osmani vol. 2 PDF p. 106}
 
-## صلته بعثمان غازي
-يذكر ثريا أن عثمان غازي كان يتردد في صباه، وهو أمير ولي عهد، على زاوية الشيخ، فنال رضاه، وتزوج ابنته مال خاتون. {cite:sicill-i-osmani vol. 2 PDF p. 106}
+## علاقته مع عثمان غازي
+يسجل السورية أن عثمان غازي، عندما كان أميرا شابا، كان يتردد على محفل الشيخ، ونال رضاه، وتزوج ابنته ملحون خاتون. {cite:sicill-i-osmani vol. 2 PDF p. 106}
 
-## وفاته ومنزلته
-توفي سنة 726هـ ⁦(1326م)⁩ قبل السلطان بأربعة أشهر، ويقول ثريا إنه كان مفسراً محدثاً فقيهاً، ومن المعدودين في الأولياء. {cite:sicill-i-osmani vol. 2 PDF p. 106} وإحالة الترجمة في الطبعة الأولى إلى المجلد الأول ص 312. {cite:sicill-i-osmani vol. 2 PDF p. 106}
+## الوفاة والمكانة
+توفي في عام 726 ه (1326)، قبل أربعة أشهر من السلطان؛ يصفه السرية بأنه مفسر قرآني وتقليدي وفقيه، وأحد من بين الأولياء الذين يعتبرون من الأولا. {cite:sicill-i-osmani vol. 2 PDF p. 106} تشير المدخلات إلى الطبعة الأولى، المجلد الأول ص. 312. {cite:sicill-i-osmani vol. 2 PDF p. 106}

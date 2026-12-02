@@ -2,11 +2,15 @@
 id: concept/al-qalqala
 lang: tr
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/al-qalqala.md}
 ---
 
-Kalkale, sükûnlü harfin sesinin titreşip yankı vermesidir; harfleri «قطب جد»'deki beştir: kaf, tı, bâ, cim ve dâl {cite:ar-wikisource}.
+## Tanım
+El-Kaqkalah, zıtlığı olmayan harflerin bir özelliğidir; mektubun sesi sessizleştiğinde bozulur ve yankılanmasına neden olur; harfleri 'Qutb Jad'de beş gruptur: Kaf, Ta, Ba, Cem ve Dal. {cite:ar-wikisource}.
 
-Cezeriyye der: «sâkin olduğunda mukalkili belli et; vakıftaysa daha da bellidir» — yani harflerinden biri sükûn taşıdığında kalkale duyulmalıdır ve sükûn vakıftan geldiğinde en güçlüdür. Ünlü ile kalkale olmaz, çünkü ünlü harfin duyulmasına yeter {cite:ar-wikisource}.
+## Onun Yönetimi
+İbn el-Cezeri, harflerin kullanımıyla ilgili bölümde şöyle demiştir: "Aralarında sessizlik vardır, duraklamada ise yoktur." Bu nedenle, mektuplarından bir harf sessiz olduğunda kakıl ortaya çıkmalı, sessizlik duraklamadan kaynaklanıyorsa daha da yoğunlaşır {cite:ar-wikisource}. Hareketle karıştırma ortaya çıkmaz, çünkü hareket harfin duyması için yeterlidir.
 
-Hocalar kalkaleyi, harf söz ortasında sâkin kaldığında küçük, vakıfta sonda kaldığında büyük diye derecelendirir; harfi önceki sâkinin yutmasından koruyan bekçi sayarlar — öğrencinin hocaların mecmualarında duyduğu ilk sıfatlardandır {cite:ar-wikisource}.
+## Eğitimde
+Kalkalah öğretmenleri, harf konuşmanın ortasında sessiz olduğunda küçük bir formu, duraklama sırasında sona erdiğinde büyük biçimi gösterirler ve harfin önündeki ünsüzle ıslanmasını önlemek için gösterimini yaparlar; bu, öğretmenlerin Kur'anlarında öğrenenlerin duyduğu ilk özelliklerden biridir {cite:ar-wikisource}.

@@ -2,11 +2,12 @@
 id: event/umari-cairo-chancery-729
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/umari-cairo-chancery-729.md}
 ---
 
-## Summary
-جب محی الدین یحیی بن فضل اللہ 729ھ/1329ء میں دمشق کے بعد قاہرہ میں دیوانِ انشا کا سربراہ اور کاتبِ سر مقرر ہوا تو اس کا بیٹا شہاب الدین احمد نے اپنے عمر رسیدہ والد کے معاون کے طور پر عہدہ دارانہ زندگی کا آغاز کیا {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}۔
+## خلاصہ
+جب محی الدین یحییٰ ابن فضل اللہ کو دربار کا سربراہ مقرر کیا گیا اور انہوں نے 729/1329 میں قاہرہ میں سوانحی کلرک کا عہدہ سنبھالا، دمشق میں مقیم رہنے کے بعد، ان کے بیٹے شہاب الدین احمد نے اپنے بزرگ والد کی مدد سے اپنی عوامی زندگی کا آغاز کیا {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
 
-## Details
-ان کے والد محی الدین یحیی پہلے دمشق میں کاتبِ سر تھے، پھر مصر منتقل ہوئے؛ شہاب الدین ان کے ساتھ عہدے میں رہے اور ان سے مسجع انشا کی مہارت وراثت میں پائی {cite:durar-kamina-jil-1993 1/425-426}۔
+## تفصیلات
+ان کے والد، محی الدین یحییٰ، نے مصر جانے سے پہلے دمشق میں سیکرٹریٹ کی قیادت کی، شہاب الدین کے ساتھ فرائض انجام دیے، اور خوبصورت اور نفیس رسمی نثر لکھنے کی صلاحیت وراثت میں ملی {cite:durar-kamina-jil-1993 1/425-426}.

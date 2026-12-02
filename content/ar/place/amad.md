@@ -1,11 +1,12 @@
 ---
 id: place/amad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/amad.md}
 ---
-## موجز
-العمادية قلعة حصينة في شمالي الموصل من أعمالها، عمّرها عماد الدين زنكي سنة 537. يذكرها ياقوت في معجم البلدان. {cite:mujam-al-buldan-sader-1995 4 p.149}
+## نظرة عامة
+العمادية هي قلعة قوية شمال الموصل وإحدى أحيائه، بناها عماد الدين زنجي عام 537 ه. يوثق ذلك في معجم البلدان. {cite:mujam-al-buldan-sader-1995 4 p.149}
 
 ## في معجم البلدان
-يصف ياقوت العمادية بأنها قلعة حصينة مكينة عظيمة في شمالي الموصل ومن أعمالها. ويذكر أن عماد الدين زنكي بن آق سنقر عمّرها سنة 537، وأنها كانت قبل ذلك حصنا للأكراد خرّبوه لكبره، فأعاده زنكي وسماه باسمه نسبة إليه. ويذكر أن اسم الحصن الأول كان آشب. {cite:mujam-al-buldan-sader-1995 4 p.149}
+يصف يعقوب العمادية بأنها حصن قوي وآمن وعظيم شمال الموصل، ضمن تبعياته. يقول إن عماد الدين زنجي ابن آق سنقر أعاد بنائه في عام 537، وأنه كان قبل ذلك حصن للأكراد الذين هدموها بسبب حجمها، وأن زنقي أعاد ترميمه وسماه باسمه. ويطلق على الحصن القديم اسم أشاب. {cite:mujam-al-buldan-sader-1995 4 p.149}

@@ -2,17 +2,18 @@
 id: concept/dahmast
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/dahmast.md}
 ---
 
 ## ماہیت اور انتخاب
-غار کا درخت، جس کا دانہ استعمال ہوتا ہے؛ پتا اور دانہ سب سے قوی، پھر جڑ کا چھلکا {cite:canon-ibn-sina-print-v1 p.438}۔ حاشیہ اسے غار بتاتا ہے، اور باقی بیان کو حرف غین کی طرف لے جاتا ہے {cite:canon-ibn-sina-print-v1 p.438}۔
+لورل لورل؛ اس کے پتے اور دباؤ سب سے زیادہ مزاحم ہوتے ہیں، پھر جڑوں کی چھال۔ {cite:canon-ibn-sina-print-v1 p.438}. ایڈیٹر کے حاشیے میں بتایا گیا ہے کہ یہ لورل ہے {cite:canon-ibn-sina-print-v1 p.438} ; کتاب گین کے خط کے باقی حصے کا حوالہ دیتی ہے۔
 
 ## مزاج
-تیسرے درجے میں گرم اور دوسرے میں خشک {cite:canon-ibn-sina-print-v1 p.439}۔
+تیسری ڈگری تک گرم اور دوسری ڈگری تک خشک {cite:canon-ibn-sina-print-v1 p.439}.
 
 ## اعضاء کے مطابق فوائد
-جوڑ: عصب کی سستی، فالج اور لقوہ میں مفید {cite:canon-ibn-sina-print-v1 p.439}۔
-سر: اس کا چورا چھینک لاتا ہے {cite:canon-ibn-sina-print-v1 p.439}۔
-غذا: جگر اور تلی کی سوجن میں مفید {cite:canon-ibn-sina-print-v1 p.439}۔
-اخراج کے اعضا: قولنج میں مفید {cite:canon-ibn-sina-print-v1 p.439}۔
+جوڑ: اعصاب کو آرام دینے، فالج اور چہرے کی فالج کے لیے اچھے {cite:canon-ibn-sina-print-v1 p.439}.
+سر: کچلنا چھینکنے کا باعث بنتا ہے {cite:canon-ibn-sina-print-v1 p.439}.
+خوراک: جگر اور تلی کے ٹیومرز سے لڑنے میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.439}.
+اخراج کے اعضاء: کولک کو آرام دینے میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.439}.

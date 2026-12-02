@@ -1,14 +1,16 @@
 ---
 id: concept/itriya
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/itriya.md}
 ---
 
 ## الماهية والاختيار
-نوع من المطبوخ يُتّخذ من العجين، ويُسمّى في بلادنا «رشتة»، وهو كالسيور، يُطبخ في الماء باللحم أو بغيره {cite:canon-ibn-sina-print-v1 p.380}. وفي هامش المحقق أنه طعام من الدقيق كالخيوط {cite:canon-ibn-sina-print-v1 p.380}.
+طعام مطبوخ مصنوع من العجين، يسمى ريشتا في بلد المؤلف، يشبه الأحزمة أو الخيوط، يغلى في الماء مع اللحم أو بدون لحم {cite:canon-ibn-sina-print-v1 p.380}. ملاحظة المحرر تصفها بأنها خيوط طعام يشبه الطحين {cite:canon-ibn-sina-print-v1 p.380}.
 
 ## الطبع والأفعال
-حارّة، ورطوبتها مفرطة {cite:canon-ibn-sina-print-v1 p.380}. بطيئة الانهضام والانحدار عن المعدة لأنها فطير غير خمير؛ والمطبوخ بغير لحم أخفّ عند بعضهم، والكتاب يشكّ في ذلك {cite:canon-ibn-sina-print-v1 p.380}. إذا خُلط معها فلفل ودهن اللوز صلح حالها قليلاً، وإذا انهضمت كثر غذاؤها {cite:canon-ibn-sina-print-v1 p.380}.
+ساخن، ورطوبته مفرطة {cite:canon-ibn-sina-print-v1 p.380}. بطيئة في الهضم والخروج من المعدة، لأنها عجينة خبز غير مخمرة؛ يجد البعض أن النسخة المطبوخة بدون لحم أخف، ويشكك الكتاب في ذلك {cite:canon-ibn-sina-print-v1 p.380}. مع الفلفل وزيت اللوز تتحسن حالته قليلا، وبمجرد هضمه يعطي الكثير من التغذية {cite:canon-ibn-sina-print-v1 p.380}.
 
 ## المنافع بحسب الأعضاء
-أعضاء النفس: تنفع الرئة والسعال ونفث الدم، خصوصاً إذا طُبخت ببقلة الحمقاء {cite:canon-ibn-sina-print-v1 p.380}.
+الأعضاء التنفسية: تساعد الرئة، والسعال وبصق الدم، خاصة عند طهيها مع خضروات الهمقة {cite:canon-ibn-sina-print-v1 p.380}.

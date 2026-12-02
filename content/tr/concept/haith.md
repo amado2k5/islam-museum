@@ -2,22 +2,22 @@
 id: concept/haith
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/haith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/haith.md}
 ---
 
-## Özet
+## Genel Bakış
 
-Duvar ve ansiklopedi, ortak duvarın kurallarını ve üzerine ahşap koyma hakkını ele alır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
+Heath duvardır ve ansiklopedi ortak duvarın kurallarını ve üzerine kirişlerin yerleştirilmesini kapsar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
 
-## Ortak duvar ve ortağı zorlamak
+## Ortak Duvar ve Ortakın Görevi
 
-Ortak duvar çökerse ve temeli musluğa göre bölünemiyorsa, ortak inşaatına katkıda bulunmak zorundadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
+Ortak duvar çöktüğünde, musluklar diğer ortağın temelin bölünememesi nedeniyle yeniden inşasına katılmak zorunda kalabileceğini görür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
 
-## Komşunun duvarına ahşap yerleştirme
+## Komşunun duvarına kirişler takma
 
-Hanbaliler ve eski Şafiiler, komşunun odununu duvarına sokmasına zorla izin vermek zorunda olduğu görüşüne sahiptir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
+Hanbaliyyin ve eski Şafii görüşü, bir komşunun komşusunun duvarına kiriş yerleştirmesine izin vermeye zorlanabileceğini savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
 
-## Duvar yıkımı
+## Yıkım
 
-Ortak duvarın yıkılma korkusu varsa, duvar yıkılmalıdır ve ortak diğer payı geri alır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}
+Ortak duvarın yıkılma korkusu olduğunda, duvar yıkılmalıdır ve düşen taraf kendi payını diğerinden talep edebilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}

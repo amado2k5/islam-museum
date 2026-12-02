@@ -1,11 +1,12 @@
 ---
 id: event/yaqut-sold-baghdad-580
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/event/yaqut-sold-baghdad-580.md}
 ---
 ## Summary
-Taken captive in Byzantine territory while still very small, Yaqut was carried to Baghdad at five or six and bought by the merchant Askar ibn al-Nasr al-Hamawi, who died in 606 {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}.
+Yaqut was captured from Roman soil at a very young age and taken to Baghdad in the fifth or sixth year, where the merchant Askar ibn al-Nasr al-Hamawi, who died in 606 AH {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}.
 
-## At the kuttab
-His master named him Yaqut — a gemstone name of the kind given to mawali — attached to it the name Abd Allah, and put him in the kuttab so that he could keep the business accounts, Askar himself being illiterate and knowing nothing beyond trade {cite:encyclopaedia-of-islam-2 vol. 11 p. 264} {cite:shadharat-dhahab p. 121} {cite:mawsuat-a3lam-ulama-adaba p. 277}.
+## In the book
+His teacher named him Yaquta—one of the precious stones given to the mawwali—and named him Abdullah, then brought him into a book to study so he could utilize his skills in managing his trade. An illiterate soldier, skilled in handwriting and knowledgeable except in trade {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}, {cite:shadharat-dhahab p. 121}, {cite:mawsuat-a3lam-ulama-adaba p. 277}.

@@ -1,15 +1,16 @@
 ---
 id: concept/istidlal-min-al-ayn
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/istidlal-min-al-ayn.md}
 ---
 
 ## What the eye indicates
-Inference from the eye in general is from the state of its vessels, its heaviness and lightness, its colour, whether yellow, dull, leaden or red, and the state of its feel, and all this comes very close in indication to what is in the brain itself {cite:canon-ibn-sina-print-v2 p.20}
+Inference from the eye in general is made from the state of its vessels, its heaviness and lightness, its color—whether yellow, dull, leaden, or red—and the state of its texture, and all of this closely relates to what is in the brain itself {cite:canon-ibn-sina-print-v2 p.20}
 
-Dryness of the eye may indicate dryness of the brain, and flowing of rheum and tears, when there is no complaint in the eye itself, indicates moisture of the front of the brain {cite:canon-ibn-sina-print-v2 p.20} Large vessels of the eye in hot diseases indicate a burning of the brain and its swellings, especially when the flow is from one of the two eyes {cite:canon-ibn-sina-print-v2 p.20} When a rheum like a spider's web begins to cover the pupil and then gathers, the time of death is near {cite:canon-ibn-sina-print-v2 p.20}
+Dry eye may indicate brain dryness, and the discharge of tear secretions, in the absence of any other eye condition, indicates moisture in the front part of the brain {cite:canon-ibn-sina-print-v2 p.20}. Dilated ocular vessels, in inflammatory eye diseases, indicate a brain burn and cerebral edema, especially if the discharge comes from only one eye {cite:canon-ibn-sina-print-v2 p.20}. When a secretion flow, like a spider web, begins to cover the pupil and then accumulates, death is near {cite:canon-ibn-sina-print-v2 p.20}.
 
-The eye that stays open and does not blink, as it may in qaranitus and sometimes in lethargus, indicates, when the power dissolves, a great affliction in the brain {cite:canon-ibn-sina-print-v2 p.20} One that blinks much indicates burning, heat and madness {cite:canon-ibn-sina-print-v2 p.20} One that keeps its look fixed on one place, the eye of the one with birsam, indicates obsession and melancholia {cite:canon-ibn-sina-print-v2 p.20} From its movements the imaginings of the brain are inferred, from the beliefs of anger, grief, fear and love {cite:canon-ibn-sina-print-v2 p.20}
+The eye that remains open and does not blink, as can be the case in qaranitus and sometimes in lethargy, indicates, when the force dissolves, a great affliction in the brain {cite:canon-ibn-sina-print-v2 p.20}. A blinking eye indicates burning, heat, and madness {cite:canon-ibn-sina-print-v2 p.20}. An eye that keeps its gaze fixed on a single point, the eye of one suffering from birsam, indicates obsession and melancholy {cite:canon-ibn-sina-print-v2 p.20}. From its movements, we deduce the thoughts of the brain, beliefs of anger, grief, fear, and love {cite:canon-ibn-sina-print-v2 p.20}.
 
-Protrusion indicates swellings or fullness of the vessels of the brain, and smallness and sunkenness indicate much dissolving of the substance of the brain, as occurs in sleeplessness, qutrub and love {cite:canon-ibn-sina-print-v2 p.20} It may also indicate erysipelas of the brain and an eruption in it {cite:canon-ibn-sina-print-v2 p.20}
+Protrusion indicates swelling or fullness of the brain vessels, and smallness and depression indicate a great dissolution of the brain substance, as occurs in insomnia, qutrub, and love {cite:canon-ibn-sina-print-v2 p.20}. This can also indicate erysipelas of the brain and a rash within it {cite:canon-ibn-sina-print-v2 p.20}.

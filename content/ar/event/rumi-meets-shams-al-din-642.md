@@ -1,11 +1,12 @@
 ---
 id: event/rumi-meets-shams-al-din-642
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/rumi-meets-shams-al-din-642.md}
 ---
 ## موجز
-في ٣٠ نوفمبر ٦٤٢هـ/١٢٤٤م لقي جلال الدين في طرق [[place/konya|قونية]] الدراويش المتجول [[person/shams-tabrizi|شمس الدين التبريزي]]، فكانت هذه اللحظة الفاصلة في حياته: كشفت له شخصية شمس الغالبة أسرارَ الجلال والجمال الإلهيين. {cite:britannica-rumi}
+في 30 نوفمبر 642/1244 التقى جلال الدين بالدرويش المتجول شمس الدين من تبريز في شوارع قونية — اللحظة الحاسمة في حياته، إذ كشفت له شخصية شمس الساحقة أسرار العظمة والجمال الإلهي. {cite:britannica-rumi}
 
-## المفارقة والعودة
-عاش العارفان متلازمين أشهراً فأهمل جلال الدين مريديه وأهله، حتى أضطرّ أهلُ الغِيرة فيهم شمساً إلى مفارقة البلدة في فبراير ٦٤٣هـ/١٢٤٦م؛ فانقطع قلب جلال الدين، وردّه ابنه الأكبر [[person/sultan-walad|سلطان ولد]] من الشام في النهاية. {cite:britannica-rumi}
+## المغادرة والعودة
+عاش الصوفيان معا لأشهر بينما أهمل جلال الدين تلاميذه وعائلته، حتى أجبر غيرة حاشيته شمس على مغادرة المدينة في فبراير 643/1246؛ حزن الرومي في القلب، وأعاد ابنه الأكبر سلطان ولاد شمس أخيرا من سوريا. {cite:britannica-rumi}

@@ -2,21 +2,21 @@
 id: place/wadi-al-mushaqqaq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/wadi-al-mushaqqaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/wadi-al-mushaqqaq.md}
 ---
 
-## Genel Bakış
-Peygamber'in Tabuk'tan dönüş rotasında bulunan bir vadide Washal'dan çok az su akmaktadır. {cite:ibn-hisham-saqqa 4/171}
+## Özet
+Peygamber'in Tabuk'tan dönüş yolu üzerindeki bir vadi, sızıntıdan az miktarda su çıkar (Al-Wasil). {cite:ibn-hisham-saqqa 4/171}
 
 ## Konum
-Müzedeki alanın konumu hakkında henüz bir bilgi kaydedilmemiştir.
+Müzede henüz konumuna dair herhangi bir bilgi kaydedilmemiştir.
 
 ## Müzede
-Bu yerle ilgili müze materyalleri şunları içerir: burada gerçekleşen etkinlikler: 1.
+Bu yerle ilgili müze materyallerinde burada gerçekleşen etkinlikler yer alıyor: 1.
 
-### Orada gerçekleşen olaylar
-- [[event/water-of-wadi-al-mushaqqaq|Wadi Al-Mashaq Su]] (630m)
+### Burada gerçekleşen etkinlikler
+- [[event/water-of-wadi-al-mushaqqaq|Wadi Al-Mashaq Suları]] (630 MS)
 
 ## Bu sayfa neleri kapsıyor
-Bu sayfa, müzenin mekâna bağlandığı olaylar, kişiler ve binalar için kapsamlı bir açıklamadır; tam bir tarihsel açıklama değildir; yerin ve tarihinin orijinal kaynaklardan bir açıklaması gelecekteki bölümlerde eklenecektir.
+Bu sayfa, müzenin mekânla neyi ilişkilendirdiğini toplar: olaylar, insanlar ve binalar. Bu, yerin tam bir tarihsel tanımı değildir. Yerin ve tarihinin birincil kaynaklardan bir tanımı sonraki bölümlerde eklenecektir.

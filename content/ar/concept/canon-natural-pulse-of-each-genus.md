@@ -1,14 +1,15 @@
 ---
 id: concept/canon-natural-pulse-of-each-genus
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-natural-pulse-of-each-genus.md}
 ---
 ## موجز
-يبين ابن سينا في الفصل الرابع ما هو الطبيعي من كل جنس من أجناس النبض {cite:canon-ibn-sina-print-v1 p.173}.
+في الفصل الرابع يذكر ابن سنة ما هو طبيعي في كل جنس من النبضة {cite:canon-ibn-sina-print-v1 p.173}.
 
-## الأجناس القابلة للزيادة والنقصان
-كل واحد من الأجناس المذكورة التي تقتضي تفاوتاً في زيادة ونقصان فالطبيعي منها هو المعتدل، إلا القوي منها فإن الطبيعي فيه هو الزائد. وإن كان شيء من الأصناف الأخر إنما زاد تابعاً للزيادة في القوة فصار أعظم مثلاً، فهو طبيعي لأجل القوى {cite:canon-ibn-sina-print-v1 p.173}.
+## أجناس تعترف بالمزيد والمزيد
+لكل من الأجناس المسماة التي تسمح بفرق الزيادة والنقصان، يكون الطبيعي هو المتوسط، باستثناء القوة، حيث الطبيعي هو الأكبر. إذا زاد أحد الأنواع الأخرى فقط نتيجة قوة أكبر، مثل أن يصبح أكبر، فهو طبيعي بسبب القوة {cite:canon-ibn-sina-print-v1 p.173}.
 
-## ما لا يحتمل الزيادة والنقصان
-وأما الأجناس التي لا تحتمل الأزيد والأنقص فإن الطبيعي منها هو المستوي والمنتظم. وبقية الفصل مقطوعة في هذه الصفحة وتتصل بالصفحة التالية، فلم تنقل {cite:canon-ibn-sina-print-v1 p.173}.
+## أجناس لا تسمح بالمزيد والمزيد من الفرق
+بالنسبة للأجناس التي لا تقبل الأكبر والأدنى، الطبيعي هو الزوج والمنتظم. بقية الفصل مقطوع في هذه الصفحة ومتمتد إلى الصفحة التالية، لذا لم يتم نسخها {cite:canon-ibn-sina-print-v1 p.173}.

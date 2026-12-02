@@ -1,14 +1,15 @@
 ---
 id: polity/seljuk-kirman
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/seljuk-kirman.md}
 ---
-## موجز
-سلاجقة كرمان فرع من البيت السلجوقي، أسسه قاورت بك عماد الدين قرا أرسلان سنة 433هـ ⁦(1041م)⁩. دامت إمارتهم في كرمان إلى أن انقرضت أواخر القرن السادس الهجري. {cite:tarikh-islam-hasan-ibrahim p.90-91}
+## نظرة عامة
+السلاجقة في كرمان، فرع من بيت السلاجقة، أسسه قورت بك، عماد الدين قارة أرسلان، في 433ه ⁦(1041 م)⁩. استمرت إمارتهم في كرمان حتى انقرضت في نهاية القرن السادس هجري. {cite:tarikh-islam-hasan-ibrahim p.90-91}
 
 ## الأمراء
-تعاقب على الإمارة بعد المؤسس عدد من الأمراء. ذكرهم المصدر هكذا: كرمان شاه سنة 465هـ، ثم حسن، وقزل أرسلان، وأوزبك، وسلطان شاه ركن الدين، وتوران شاه سنة 477هـ، وإميران شاه سنة 490هـ، وأرسلان شاه سنة 494هـ، ومحمد الأول مغيث الدين سنة 536هـ. {cite:tarikh-islam-hasan-ibrahim p.90-91}
+بعد المؤسس خلفه عدد من الأمراء. يذكرهم المصدر كالتالي: كرمانشاه في 465 ه، ثم حسن، قزل أرسلان، الأوزبك، السلطان شاه ركن الدين، توران شاه في 477 ه، إميران شاه في 490 ه، أرسلان شاه في 494 ه، ومحمد الأول مغث الدين في 536 ه. {cite:tarikh-islam-hasan-ibrahim p.90-91}
 
 ## ما لم يُذكر هنا
-يحتاج إلى مصدر إضافي: ثاني مصدر للتواريخ، وتاريخ الانقراض بالتحديد. انظر أيضاً [[polity/seljuk-empire|الدولة السلجوقية]].
+هناك حاجة إلى مصدر ثان: مصدر ثان للتواريخ، والتاريخ الدقيق للنهاية. انظر أيضا [[polity/seljuk-empire|الدولة السلاجقية]].

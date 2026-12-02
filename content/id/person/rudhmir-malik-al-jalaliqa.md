@@ -2,14 +2,15 @@
 id: person/rudhmir-malik-al-jalaliqa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/rudhmir-malik-al-jalaliqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/rudhmir-malik-al-jalaliqa.md}
 ---
-## Ringkasan
-Radhamir, raja Jalalqa, hingga tahun 332 H, sebelum dia adalah Raja Ardun dan sebelumnya Adhushan, seperti yang disebutkan oleh Al-Mas'udi {cite:muruj-al-dhahab p.359-360}.
+
+## Ikhtisar
+Rudemir, raja bangsa Galcia hingga tahun 332 H. Sebelum dia, tahta berada di bawah Ordoño, dan sebelumnya Edafonso, seperti yang disebutkan Al-Mas'udi {cite:muruj-al-dhahab p.359-360}.
 
 ## Menteri
-Ia mencari perlindungan dari Umayyah ibn Ishaq, saudara menteri yang tewas Abd al-Rahman al-Nasir, dan membimbingnya ke kesalahan umat Muslim {cite:muruj-al-dhahab p.359-360}.
+Ia mengangkat Umayyah ibn Ishaq sebagai wazirnya dan saudara dari menteri Abd al-Rahman al-Nasir yang terbunuh, dan Umayyah menunjukkan kelemahan umat Muslim kepadanya {cite:muruj-al-dhahab p.359-360}.
 
-## Pertempuran Samoura
-Pertempuran antara dia dan Abd al-Rahman, penguasa al-Andalus, terjadi di Samura di Shawwal pada tahun 327 H. Sekitar lima puluh ribu Muslim tewas setelah menyeberangi parit, menurut al-Mas'udi {cite:muruj-al-dhahab p.359-360}.
+## Pertempuran Simancas
+Pertempuran terjadi antara dia dan Abd al-Rahman, penguasa al-Andalus, di Simancas, Shawwal tahun 327 H. Menurut al-Mas'udi, sekitar lima puluh ribu Muslim tewas di sana setelah menyeberangi parit {cite:muruj-al-dhahab p.359-360}.

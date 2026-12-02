@@ -2,10 +2,11 @@
 id: person/mustawrid-al-ijli
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mustawrid-al-ijli.md}
 ---
-## خلاصہ
-مستورد العجلی اسلام لائے، پھر مرتد ہو گئے۔ علی نے انہیں قتل کیا اور پھر ان کی لاش جلا دی۔ {cite:sallabi-ali-vol1 p.303}
+## جائزہ
+انہوں نے درآمد شدہ الاغلی میں تبدیلی کی اور پھر مرتد ہو گئے۔ علی الاسلام کو قتل کر دیا گیا اور پھر ان کا جسم جلا دیا گیا {cite:sallabi-ali-vol1 p.303}.
 
-## قتل کے بعد جلانا
-مرتدین کی سزا کے باب میں صلابی بیان کرتے ہیں کہ مستورد العجلی اسلام لائے، پھر مرتد ہوئے، اور علی نے انہیں قتل کرنے کے بعد جلا دیا۔ {cite:sallabi-ali-vol1 p.303} مصنف کا خیال ہے کہ علی نے شاید لاش اس خوف سے جلائی کہ ان کی قوم لاش نکال لے گی، کیونکہ علی نے ان کے بدلے میں رقم لے کر لاش دینے سے انکار کیا تھا۔ {cite:sallabi-ali-vol1 p.303} یہ مصنف کی رائے ہے، صفحے پر کسی ماخذ کی روایت نہیں جو اس کی وجہ بیان کرے۔
+## موت کے بعد تدفین
+مرتدوں کو سزا دینے والے حصے میں، النسابی ذکر کرتے ہیں کہ مستقبل کے درآمد کنندہ نے اسلام قبول کیا اور پھر مرتد ہو گیا، اور علی نے اسے قتل کیا اور پھر جلا دیا {cite:sallabi-ali-vol1 p.303}. مصنف تجویز کرتا ہے کہ علی نے اسے اس خوف سے جلا دیا کہ اس کے لوگ لاش کو کھود لیں گے کیونکہ علی نے اسے دینے سے انکار کر دیا تھا اور اس کے بدلے میں اس کی پیشکش کی گئی رقم دی تھی۔ {cite:sallabi-ali-vol1 p.303}. یہ مصنف کی تجویز ہے؛ صفحہ محرک کی وضاحت کرنے والی ماخذ رپورٹ فراہم نہیں کرتا۔

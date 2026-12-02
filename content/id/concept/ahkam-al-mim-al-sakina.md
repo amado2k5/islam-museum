@@ -2,9 +2,12 @@
 id: concept/ahkam-al-mim-al-sakina
 lang: id
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/ahkam-al-mim-al-sakina.md}
 ---
 
-Al-Jamzuri berkata: «dan mim, bila sukun, muncul sebelum huruf-huruf — hukumnya tiga bagi yang menguasainya: hanya ikhfa, idgham dan izhar» {cite:ar-wikisource}.
+## Bab
+Al-Jamzouri berkata: "Dan 'meem,' ketika tidak ditinggalkan, muncul sebelum huruf — tidak ada alif lembut untuk peziarah — aturannya tiga bagi mereka yang menguasainya: menyembunyikan, menghafal, dan hanya bunga." {cite:ar-wikisource}.
 
-Ikhfa pada ba — disebut syafawi karena ba keluar dari dua bibir; idgham ke dalam sejenisnya bila diikuti mim — disebut idgham kecil; dan izhar pada huruf lainnya, juga disebut syafawi — dengan peringatan matan agar tidak menyembunyikan mim pada waw dan fa karena kedekatan dan kesamaan makhrajnya {cite:ar-wikisource}. Dalam Jazariyya, Ibn al-Jazari menetapkan ikhfa dengan ghunna pada ba «atas pilihan para ahli baca», dan izhar pada lainnya, dengan peringatan yang sama {cite:ar-wikisource}.
+## Tiga Aturan
+Penyamaran di Ba — disebut oral karena Ba keluar dari bibir; asimilasi mirip jika diikuti oleh meem, disebut asimilasi minor; muncul dalam huruf-huruf lain dan juga disebut oral — dengan mat memperingatkan agar tidak menyembunyikan meem di waw dan alfa karena kedekatan dan kesatuan titik artikulasi {cite:ar-wikisource}. Dalam pembantaian, Ibn al-Jazari menyebutkan yang disembunyikan dengan ghuna menurut Al-Ba "tentang pilihan orang dalam pertunjukan," dan al-Azhar dalam sisanya, dengan peringatan yang sama {cite:ar-wikisource}.

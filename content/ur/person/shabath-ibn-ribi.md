@@ -2,10 +2,11 @@
 id: person/shabath-ibn-ribi
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/shabath-ibn-ribi.md}
 ---
-## تعارف
-شبث بن ربعی تمیمی یربوعی، اشراف اور سواروں میں سے۔ وہ اور احنف تیم — تمیم کے سردار تھے۔ {cite:siyar-alam-nubala-ideas-house p.1966}
+## جائزہ
+شبت ابن ربیع التمیمی الیربوعی، اشرافیہ اور نائٹس میں سے ایک؛ وہ اور الاحنف تمیم کے سردار تھے۔ {cite:siyar-alam-nubala-ideas-house p.1966}
 
-## صفین میں موقف
-وہ ان میں سے تھے جو علی کے خلاف نکلے اور ان سے تحکیم کا انکار کیا، پھر توبہ کر کے لوٹ آئے۔ انہوں نے علی اور حذیفہ سے روایت کیا، اور ان سے محمد بن کعب قرظی اور سلیمان تیمی نے روایت کیا۔ سنن ابی داود میں ان کی ایک حدیث ہے۔ اعمش کہتے ہیں: میں شبث کی جنازے میں شریک ہوا اور دیکھا کہ لوگ ان پر نوحہ اور سینہ کوبی کر رہے تھے۔ {cite:siyar-alam-nubala-ideas-house p.1966}
+## دو تلواروں میں
+وہ ان لوگوں میں شامل تھے جنہوں نے علی کی مخالفت کی اور ان کے خلاف ثالثی کی مذمت کی، پھر توبہ کی اور واپس آ گئے۔ انہوں نے علی اور الحدیفہ کے اقتباسات بیان کیے؛ محمد ابن کعب القرزی اور سلیمان التمی نے ان کی گواہی سنان ابو داؤد میں بیان کی، اور ان کی ایک حدیث سنان ابو داؤد میں موجود ہے۔ العمیش نے کہا: میں نے ہفتہ کو جنازے میں شرکت کی اور دیکھا کہ وہ اس کے لیے چیخ رہے تھے اور لڑ رہے تھے۔ {cite:siyar-alam-nubala-ideas-house p.1966}

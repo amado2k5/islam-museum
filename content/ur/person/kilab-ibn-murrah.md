@@ -2,15 +2,16 @@
 id: person/kilab-ibn-murrah
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/kilab-ibn-murrah.md}
 ---
 
 ## خلاصہ
-كلاب بن مرة نبوی نسب کے متفق شدہ حصے کی ایک کڑی ہے — اس کا ذکر اہل سیر اور نساب کی کتابوں میں عدنان سے عبداللہ بن عبدالمطلب تک کی زنجیر میں آتا ہے {cite:mubarakpuri-raheeq p.48}۔
+القصی اور الزہرہ کے والد؛ وہ بچپن میں فوت ہو گئے، اس لیے ان کی والدہ فاطمہ بنت سعد انہیں یمن لے گئیں، جہاں وہ بڑے ہوئے یہاں تک کہ وہ جوانی میں مکہ واپس آئے۔ زہرہ ابن کلاب سے بنی زہرہ آئے — امین بنت وهب کا قبیلہ، نبی عبد الرحمن بن عوف اور سعد ابن ابی وقاص کی والدہ {cite:mubarakpuri-raheeq p.48-49} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
 
-## نسب میں مقام
-Kilab's progeny split into two houses: the house of Qusayy holding the Prophet's line and the Umayyads, and the house of Zuhra holding the Prophet's mother and great Companions {cite:isaba}.۔
+## اس کی نسل میں حیثیت
+کلب کی اولاد کو دو خاندانوں میں تقسیم کیا گیا: بیت القصی، جو نبی اور امیہ کی نسل رکھتا ہے، اور بیت الزہرا، جس میں نبی کی والدہ اور ان کے عظیم صحابہ شامل ہیں۔ {cite:isaba}.
 
-## چھوٹے زائرین کے لیے
-كلاب بن مرة نبی کے وہ اجداد ہیں جن پر نساب متفق ہیں۔
+## نوجوان زائرین کے لیے
+کلاب ابن مرح نبی کے آباؤ اجداد میں سے ایک ہیں جس پر نسبوں کے ماہرین نے اتفاق کیا ہے، عدنان سے لے کر عبداللہ بن عبدالمطلب تک۔
 

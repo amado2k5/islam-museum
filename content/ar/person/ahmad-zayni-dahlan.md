@@ -1,11 +1,12 @@
 ---
 id: person/ahmad-zayni-dahlan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ahmad-zayni-dahlan.md}
 ---
 ## نظرة عامة
-أحمد بن زيني دحلان فقيه مكي مؤرخ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}. ولد بمكة وتولى فيها الإفتاء والتدريس {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}. وفي أيامه أنشئت أول مطبعة بمكة فطبع فيها بعض كتبه {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}. ومات في المدينة، وسنتا ولادته ووفاته في الأعلام 1232 هـ الموافقة 1817 م و1304 هـ الموافقة 1886 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}.
+أحمد بن زيني دحلان كان فقها ومؤرخا مكي. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}. ولد في مكة وشغل منصب الإفتاء والتدريس هناك {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}. في أيامه تم إنشاء أول مطبعة في مكة، وطبعت بعض كتبه عليها {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}. توفي في المدينة؛ يذكر العلام ميلاده ووفاته في عام 1232 ه ⁦(1817 م)⁩ و1304 ه ⁦(1886 م)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}.
 
-## مؤلفاته
-ذكر الزركلي من تصانيفه، وكلها مطبوعة، «الفتوحات الإسلامية» في مجلدين، و«الجداول المرضية في تاريخ الدول الإسلامية»، و«خلاصة الكلام في أمراء البلد الحرام»، و«الفتح المبين في فضائل الخلفاء الراشدين وأهل البيت الطاهرين»، و«السيرة النبوية»، و«رسالة في الرد على الوهابية» {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}.
+## أعماله
+ذكر الزركيلي من بين كتاباته، جميعها مطبوعة، "الفتوحات الإسلامية" في مجلدين؛ "الجداول المردية في تاريخ الدوال الإسلامية"؛ "خلاسات الكلام في أمراء بلد الحرام"؛ "فتح المبين في فدائل الخليفة الرشيد والأهل بيت الطاهرين"؛ "السيرة النبوية"؛ و"الرسالة في الرعد على الوهابية"، وهي رسالة يعلن عنوانها عن رد على الوهابية {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}.

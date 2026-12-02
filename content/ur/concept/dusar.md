@@ -2,15 +2,16 @@
 id: concept/dusar
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/dusar.md}
 ---
 
 ## ماہیت اور انتخاب
-ایک بوٹی جس کا پتا گندم جیسا مگر نرم ہے؛ اس کا پھل دو یا تین خول رکھتا ہے جن پر بال جیسا رواں ہے؛ اس کا رس بوٹی سے بہتر ہے {cite:canon-ibn-sina-print-v1 p.439}۔ حاشیہ صرف نام دیتا ہے۔
+جوہر: ایسی گھاس جس کے پتے گندم کے پتوں کی طرح ہوتے ہیں لیکن نرم ہوتے ہیں، اور اس کے پھل میں دو یا تین بالوں جیسے پردے ہوتے ہیں، اور اس کا رس گھاس سے بہتر ہوتا ہے {cite:canon-ibn-sina-print-v1 p.439}. محقق نے نام واضح کیا، لیکن اسے استعمال نہیں کیا {cite:canon-ibn-sina-print-v1 p.439}.
 
 ## مزاج اور افعال
-پہلے درجے میں گرم اور دوسرے میں خشک {cite:canon-ibn-sina-print-v1 p.439}۔ افعال: خشک کرنا اور تحلیل کرنا {cite:canon-ibn-sina-print-v1 p.439}۔
+مزاج: پہلے میں گرم اور دوسرے میں خشک {cite:canon-ibn-sina-print-v1 p.439}. افعال اور خصوصیات: اس کا اندرونی حصہ خشک ہو جاتا ہے اور سڑ جاتا ہے {cite:canon-ibn-sina-print-v1 p.439}.
 
 ## اعضاء کے مطابق فوائد
-سوجن: سخت ہونے لگنے والی سوجن کو نرم کرتا ہے اور سختی کو روکتا ہے {cite:canon-ibn-sina-print-v1 p.439}۔
-آنکھ: اس حالت میں مفید جسے کتاب «غرب» کہتی ہے {cite:canon-ibn-sina-print-v1 p.439}۔
+ٹیومرز اور مہاسے: اسکلروٹک ٹیومرز کو نرم کرنا اور ان کے سخت ہونے سے روکنا {cite:canon-ibn-sina-print-v1 p.439}.
+آنکھ کا عضو: 'مغرب' سے فائدہ مند {cite:canon-ibn-sina-print-v1 p.439}.

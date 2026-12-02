@@ -2,10 +2,11 @@
 id: concept/canon-abnormal-sediment-kinds
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/canon-abnormal-sediment-kinds.md}
 ---
 ## خلاصہ
-ابن سینا غیر فطری تلچھٹ کی قسمیں گنواتے ہیں: کھرچن نما، بھوسی نما، کرسنی اور دلیے جیسی؛ گوشتی، چکنی، پیپ جیسی اور لیس دار؛ بھیگے خمیر کے ٹکڑوں جیسی؛ اور خونی لوتھڑے دار، بال جیسی، ریتلی کنکری اور راکھ جیسی۔ {cite:canon-ibn-sina-print-v1 pp.193-194}۔
+ابن سینا غیر معمولی ذخائر کا ذکر کرتے ہیں: کھردری ہوئی، جو بران، فچ، یا میش جیسی ہوئی؛ گوشت دار، چکنائی، چرکدار یا بلغم دار؛ بھیگے ہوئے کھٹے آٹے کے ٹکڑوں کی طرح؛ بند ہوئی، بالوں والی، ریتلی اور کنکریلی یا سرمئی۔ {cite:canon-ibn-sina-print-v1 pp.193-194}.
 
-## تقسیم
-غیر فطری تلچھٹ کھرچن جیسی، بھوسی جیسی، کرسنی یا دلیے جیسی ہوتی ہے جو سرخ یا گہرے زرد زرنیخ سے مشابہ ہو؛ یا گوشتی، چکنی، پیپ جیسی یا لیس دار؛ یا بھیگے خمیر کے ٹکڑوں جیسی؛ یا خونی لوتھڑے دار، بال جیسی، ریتلی کنکری، یا راکھ جیسی۔ {cite:canon-ibn-sina-print-v1 pp.193-194}۔
+## درجہ بندی
+غیر معمولی ذخائر کھرچے ہوئے ہوتے ہیں، جو بران، فچ، یا پیسٹ کی طرح ہوتے ہیں؛ سرخ یا گہرے پیلے آرسینک کی طرح ہوتے ہیں؛ گوشت دار، چکنے، چرکدار یا بلغم نما ہوتے ہیں؛ بھیگے ہوئے کھٹے آٹے کی طرح ہوتے ہیں؛ خون آلود اور جمنے والے؛ کیپلیری، ریتلے اور کنکریلی یا سرمئی ہوتے ہیں۔ {cite:canon-ibn-sina-print-v1 pp.193-194}.

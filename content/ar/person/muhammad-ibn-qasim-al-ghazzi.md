@@ -1,11 +1,12 @@
 ---
 id: person/muhammad-ibn-qasim-al-ghazzi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-qasim-al-ghazzi.md}
 ---
 ## نظرة عامة
-محمد بن قاسم بن محمد بن محمد، أبو عبد الله، شمس الدين الغزي، ويعرف بابن قاسم وبابن الغرابيلي، فقيه شافعي. ولد ونشأ بغزة وتعلم بها وبالقاهرة، وأقام بالقاهرة وتولى أعمالاً في الأزهر وغيره {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}. ويعطي الأعلام سنتي 859 و918هـ، أي 1455 و1512م {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}.
+محمد بن قاسم بن محمد بن محمد، أبو عبد الله، شمس الدين الغازي، المعروف باسم ابن قاسم وابن الغرابيلي، كان فقيها شافعيين. ولد ونشأ في غزة، درس هناك وفي القاهرة، واستقر في القاهرة وشغل مناصب في الأزهر وأماكن أخرى {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}. يعطي العلام سنواته من 859 إلى 918 ه، أي من 1455 إلى 1512 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}.
 
-## مؤلفاته
-ذكر الزركلي من كتبه «فتح القريب المجيب في شرح ألفاظ التقريب»، مطبوع، ويعرف بشرح ابن قاسم على متن أبي شجاع؛ و«حاشية على شرح التصريف»، مخطوط في الأزهرية، علق بها على شرح السعد التفتازاني للتصريف العربي؛ و«حواش على حاشية الخيالي» في شرح العقائد النسفية، مخطوط {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}.
+## أعماله
+يذكر الزركلي «فتح الغريب في الشرق الفاز التخريب»، المطبوع باسم تفسير ابن قاسم على نص أبو شجاع؛ وشرح على التفسير على الصرف، في مخطوطة في مكتبة الأزهر، حيث علق على شرح السعد التفتزاني على الصرفية العربية؛ وشرح على شرح الخيالي على تفسير عقيدة النصفي في مخطوطة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}.

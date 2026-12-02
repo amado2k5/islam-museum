@@ -2,10 +2,11 @@
 id: person/yusuf-ibn-abd-al-rahman-al-fihri
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/yusuf-ibn-abd-al-rahman-al-fihri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/yusuf-ibn-abd-al-rahman-al-fihri.md}
 ---
-## Ringkasan
-Yusuf ibn Abd al-Rahman al-Fihri adalah gubernur terakhir al-Andalus sebelum Abd al-Rahman al-Dakhil. Para tentara Andalusia sepakat bahwa emirat Mudri dan Yaman akan bergantian selama setahun untuk setiap wilayah, sehingga Mudarites memperkenalkannya pada tahun 129 H, dan ia mendirikan kekuasaan selama setahun di Cordoba. {cite:nafh-tib-maqqari p.274}
+## Ikhtisar
+Yusuf ibn Abd al-Rahman al-Fihri, penguasa terakhir al-Andalus sebelum Abd al-Rahman I. Tentara Andalusia sepakat bahwa pangeran akan melewati antara Al-Madar dan orang Yaman, selama satu tahun untuk masing-masing pihak. Dar memperkenalkannya pada tahun 129 H, dan masalah itu diperbaiki untuknya selama setahun di Cordoba {cite:nafh-tib-maqqari p.274}.
 
-Ketika orang Yaman tiba pada saat pertukaran mereka, yakin akan perjanjian mereka, mereka menetap di Shaqanda, salah satu desa di Cordoba, dengan bantuan al-Samil ibn Hatim dan al-Qaysiya. Ia memohon belas kasihan mereka dan memerintah al-Andalus hingga Abd al-Rahman al-Dakhil tiba. {cite:nafh-tib-maqqari p.274}
+## Transformasi Yaman
+Ketika orang Yaman tiba pada waktu yang ditentukan, yakin dengan janji mereka, mereka menyerang mereka di kamp mereka di Shaqandah, salah satu desa di Qartan, dengan bantuan Samail ibn Hatim dan Al-Qais. Ia membantai mereka dan mempertahankan otoritas atas al-Andalus hingga Abd al-Rahman I datang {cite:nafh-tib-maqqari p.274}.

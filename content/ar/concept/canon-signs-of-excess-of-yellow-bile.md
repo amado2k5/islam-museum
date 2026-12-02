@@ -1,14 +1,15 @@
 ---
 id: concept/canon-signs-of-excess-of-yellow-bile
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-signs-of-excess-of-yellow-bile.md}
 ---
 ## موجز
-يعدد ابن سينا علامات غلبة الصفراء في اللون والفم واللسان والعطش والتنفس والقيء والإسهال والأحلام {cite:canon-ibn-sina-print-v1 p.165}.
+يسرد ابن سينا علامات الصفراء السائدة في اللون، والفم، واللسان، والعطش، والتنفس، والتقيؤ، والبراز والأحلام {cite:canon-ibn-sina-print-v1 p.165}.
 
 ## العلامات
-صفرة اللون والعينين ومرارة الفم وخشونة اللسان وجفافه ويبس المنخرين واستلذاذ النسيم البارد وشدة العطش وسرعة النفس وضعف شهوة الطعام والغثيان والقيء الصفراوي الأصفر والأخضر والاختلاف اللاذع وقشعريرة كغرز الإبر {cite:canon-ibn-sina-print-v1 p.165}.
+اصفرار الجلد والعينين، مرارة في الفم، خشونة وجفاف اللسان، جفاف فتحات الأنف، متعة في نسيم بارد، عطش قوي، تنفس سريع، شهية ضعيفة، غثيان، تقيؤ صفراء أصفر وأخضر، براز عض ومرتخ، وقشعريرة تشبه وخز الإبر {cite:canon-ibn-sina-print-v1 p.165}.
 
-## القرائن والأحلام
-ثم التدبير السالف والسن والمزاج والعادة والبلد والوقت والصناعة، والأحلام التي يرى فيها النيران والرايات الصفر، ويرى الأشياء التي لا صفرة لها مصفرة، ويرى التهاباً وحرارة حمام أو شمس {cite:canon-ibn-sina-print-v1 p.165}.
+## المؤشرات والأحلام
+النظام السابق، العمر، الطباع، العادة، البلد، الموسم والتجارة توزن أيضا، والأحلام التي تظهر فيها النيران والرايات الصفراء، والأشياء التي لا تحتوي على صفراء تبدو صفراء، ويرى المرء الالتهاب وحرارة الحمام أو الشمس {cite:canon-ibn-sina-print-v1 p.165}.

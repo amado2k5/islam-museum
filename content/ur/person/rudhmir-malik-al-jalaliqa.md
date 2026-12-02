@@ -2,13 +2,15 @@
 id: person/rudhmir-malik-al-jalaliqa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/rudhmir-malik-al-jalaliqa.md}
 ---
-## خلاصہ
-رذمیر جلالقہ کا بادشاہ تھا، جو 332 ہجری تک حکومت کرتا رہا۔ اس سے پہلے اردون بادشاہ رہا اور اس سے پہلے اذبوشن، جیسا کہ مسعودی ذکر کرتے ہیں {cite:muruj-al-dhahab p.359-360}.
 
-## اس کا وزیر
-اس نے امیہ بن اسحاق کو وزیر بنایا، جو عبد الرحمن الناصر کے مقتول وزیر کے بھائی تھے، اور انہوں نے مسلمانوں کی کمزوریوں کا پتہ بتایا {cite:muruj-al-dhahab p.359-360}.
+## جائزہ
+رودیمیر، جو 332 ہجری تک گلشیائیوں کا بادشاہ رہا۔ اس سے پہلے تخت اورڈونیو کے حصے میں تھا، اور اس سے پہلے، ایڈافونسو، جیسا کہ المسعودی نے ذکر کیا {cite:muruj-al-dhahab p.359-360}.
 
-## سمورہ کی جنگ
-یہ جنگ اس کے اور اندلس کے حاکم عبد الرحمن کے درمیان سمورہ میں شوال 327 ہجری میں ہوئی۔ مسعودی کے مطابق خندق عبور کرنے کے بعد مسلمانوں میں سے تقریباً پچاس ہزار افراد قتل ہوئے {cite:muruj-al-dhahab p.359-360}.
+## وزیر
+انہوں نے امیہ ابن اسحاق کو اپنا وزیر مقرر کیا اور عبدالرحمن الناصر کے وزیر کا بھائی مقرر کیا جو مارے گئے، اور امویوں نے انہیں مسلمانوں کی کمزوریاں دکھائیں {cite:muruj-al-dhahab p.359-360}.
+
+## سیمانکاس کی جنگ
+یہ جنگ ان کے اور عبدالرحمان، الاندلس کے سردار کے درمیان سیمانکاس میں شوال میں 327 ہجری ہوئی۔ المسعودی کے مطابق، وہاں تقریبا پچاس ہزار مسلمان خندق عبور کرنے کے بعد مارے گئے {cite:muruj-al-dhahab p.359-360}.

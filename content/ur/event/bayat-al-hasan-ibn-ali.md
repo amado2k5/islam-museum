@@ -2,10 +2,11 @@
 id: event/bayat-al-hasan-ibn-ali
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/bayat-al-hasan-ibn-ali.md}
 ---
-## موجز
-سنہ 40ھ میں حسن بن علی کی خلافت پر بیعت ہوئی۔ {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
+## جائزہ
+الحسن ابن علی نے 40 ہجری میں خلافت سے وفاداری کا حلف اٹھایا۔ {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
 
-## طبری کی روایت
-طبری نقل کرتے ہیں کہ ان کی بیعت کرنے والے پہلے قیس بن سعد تھے، جنھوں نے ان سے کہا: اپنا ہاتھ بڑھائیے تاکہ میں کتاب اللہ اور اس کے نبی کی سنت پر آپ کی بیعت کروں۔ حسن نے شرط رکھی کہ بیعت کتاب اللہ اور سنت نبوی پر ہو، تو قیس نے بیعت کی اور پھر لوگوں نے بیعت کی۔ طبری کے ہاں یہ بات «وقیل» کے الفاظ سے نقل ہوئی ہے، لہٰذا یہ تفصیل ایک روایت سے منسوب ہے، قطعی بات کے طور پر نہیں۔ {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
+## الطبری کی روایت
+الطبری روایت کرتے ہیں کہ سب سے پہلے قیس ابن سعد نے اسے بیچا، جس نے ان سے کہا: "اپنا ہاتھ بڑھاؤ، میں تمہیں اللہ کی کتاب اور اس کے نبی کی سنت پر عہد کر دوں گا۔" الحسن نے شرط رکھی کہ عہد اللہ کی کتاب اور اس کے نبی کی سنت پر ہو، تو قیس نے اس سے عہد کیا، اور پھر لوگوں نے کیا۔ الطبری کے بیان میں، روایت سے پہلے "قل" آتا ہے، اس لیے تفصیل ایک ایسی روایت سے منسوب کی گئی ہے جس کا ذکر نہیں کیا گیا۔ {cite:tabari-tarikh-abu-al-fadl j.5 p.158}

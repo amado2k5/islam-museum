@@ -1,12 +1,13 @@
 ---
 id: concept/dunu-al-shams
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/dunu-al-shams.md}
 ---
 
-## موجز
-دنو الشمس من مشاهد أرض المحشر: تدنو الشمس حتى يكون بينها وبين الخلق قدر ميل، ويعرق الناس على قدر أعمالهم {cite:sahih-muslim}.
+## نظرة عامة
+اقتراب الشمس هو مشهد لأرض التجمع: الشمس تقترب من ميل واحد من الخلق، والناس يتعرقون حسب أفعالهم {cite:sahih-muslim}.
 
 ## في الحديث
-روى مسلم عن المقداد أن النبي قال: تدنو الشمس يوم القيامة من الخلق حتى تكون منهم كمقدار ميل، ويكون الناس في عرقهم على قدر أعمالهم، فمنهم من يبلغ كعبيه، ومنهم من يبلغ ركبتيه، ومنهم من يبلغ حقويه، ومنهم من يلجمه العرق إلجامًا {cite:sahih-muslim}. ويذكر شرح النووي أن هذا العرق واقع قبل الحساب في أرض المحشر {cite:sharh-sahih-muslim-al-nawawi}.
+يذكر المسلمون من المقداد أن النبي قال: في يوم القيامة تقترب الشمس من الخلق حتى تصبح بطول ميل منهم، ويقف الناس في عرقهم حسب أفعالهم — بعضهم إلى الكاحلين، وبعضهم إلى الركبتين، وبعضهم إلى الخصر، وبعضهم مقيد بها {cite:sahih-muslim}. يضع تعليق النواوي هذا العرق قبل الحساب، على أرض التجمع {cite:sharh-sahih-muslim-al-nawawi}.

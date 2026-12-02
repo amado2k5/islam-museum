@@ -1,11 +1,12 @@
 ---
 id: concept/canon-wrapping-the-nurse-and-sweating-the-infant
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-wrapping-the-nurse-and-sweating-the-infant.md}
 ---
 ## موجز
-يذكر ابن سينا في بيان علاج أحد الأمراض أن الأولى أن تدثر المرضعة ويسقى الطفل ماء الرمان مع سكنجبين أو عصارة الخيار مع كافور وسكر، ثم يعرق بعصارة القصب الرطب {cite:canon-ibn-sina-print-v1 p.216}. واسم المرض مشوه في النص الممسوح فلا نسميه.
+في علاج أحد الأمراض يقول ابن سينا إن الخيار الأفضل هو لف المريضة وإعطاء الطفل ماء رمان مع ساكانجابين أو عصير الخيار مع الكافور والسكر، ثم تعرقه بعصير القصب الطازج {cite:canon-ibn-sina-print-v1 p.216}. اسم المرض مشوش في النص الممسوح ضوئيا، لذا لم يذكر هنا.
 
 ## الطريقة
-الأولى فيها أن تدثر المرضعة ويسقى الطفل أيضاً مثل ماء الرمان مع سكنجبين، ومثل عصارة الخيار مع قليل كافور وسكر، ثم يعرقون بأن يعتصر القصب الرطب وتجعل عصارته على الهامة والرجل ويدثروا، فإن هذا يعرقهم {cite:canon-ibn-sina-print-v1 p.216}.
+الخيار الأفضل هو لف الممرضة، وإعطاء الطفل أيضا ماء رمان مع ساكانجابين وعصير خيار مع قليل من الكافور والسكر، ثم يجعلهم يتعرقون بضغط قصب طازج ووضع عصيره على قمة الرأس والقدم ولفها، لأن ذلك يجعله يتعرق {cite:canon-ibn-sina-print-v1 p.216}.

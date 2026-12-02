@@ -1,11 +1,13 @@
 ---
 id: concept/ahl-i-waris
 lang: ur
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ahl-i-waris.md}
 ---
-## موجز
-اہلِ وارث انڈونیشیا کے مسلمانوں میں عام طور پر عربی «وارث» کے معنی میں استعمال ہوتا ہے۔ یہ لفظ فارسی استعمال سے لیا گیا اور جزائرِ ہند شرق تک اسی راستے سے پہنچا۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
 
-## انسائیکلوپیڈیا آف اسلام کا بیان
-انسائیکلوپیڈیا آف اسلام ⁦(ایڈیشن دوم)⁩ اس لفظ کو انڈونیشیا کے مسلمانوں میں عام طور پر عربی «وارث» کے معنی میں درج کرتا ہے۔ یہ لفظ فارسی استعمال سے لیا گیا اور اسی راستے سے جزیرہ نما تک پہنچا۔ مقالے کی کتابیات میں ملائی زبان کے عربی مستعار الفاظ پر ایک تحقیق کا حوالہ ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
+## خلاصہ
+لفظ 'جنگیں' عام طور پر انڈونیشیا کی مسلم آبادی میں استعمال ہوتا ہے، جس کا مطلب ہے عرب وارث، جس کا مطلب ہے 'وارث'۔ یہ اصطلاح فارسی استعمال سے نکلی اور مشرقی انڈیز کے جزائر تک پہنچی۔
+
+## انسائیکلوپیڈیا آف اسلام میں
+انسائیکلوپیڈیا آف اسلام ⁦(دوسرا ایڈیشن)⁩ ظاہر کرتا ہے کہ یہ اصطلاح انڈونیشیا کی مسلم آبادی میں عام طور پر استعمال ہوتی ہے جس کا مطلب عرب وارث ہے۔ یہ فارسی استعمال سے مستعار لیا گیا اور جزائر تک پہنچا۔ مضمون میں حوالہ جات کی فہرست ملائی سے عربی میں مستعار لینے کے مطالعے کی طرف اشارہ کرتی ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}

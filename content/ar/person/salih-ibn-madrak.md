@@ -1,12 +1,15 @@
 ---
 id: person/salih-ibn-madrak
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/salih-ibn-madrak.md}
 ---
-## موجز
-صالح بن مدرك أمير طيء. وثب هو وقومه سنة تسع فانتهبوا الركب العراقي، فذهب للحجاج ما قيمته ألف ألف مثقال، بحسب السيوطي. {cite:tarikh-khulafa-minhaj-1434 p.576}
+## نظرة عامة
+صالح بن مدرك، أمير الطي. هو وشعبه ثاروا في سنة التاسع ه ونهبوا القافلة العراقية، وبحسب السويطي، كانت الممتلكات التي أخذت من الحجاج تساوي مليون مثقال {cite:tarikh-khulafa-minhaj-1434 p.576}.
 
-وعند المسعودي وقع في نبهان وسنبس وغيرهم من طيء بالحاج سنة 285هـ بقاع الأجفر. فتشوش الحاج ومات خلائق عطشاً وقتلاً، وأُخذ نحو ألفي ألف دينار. {cite:muruj-al-dhahab p.622}
+## رواية المسعودي
+يروي المسعودي أن النبهان والسنباس وغيرهم من طي هاجموا الحجاج في سهل الأجفر عام 285 ه. دخل الحجاج في حالة من الفوضى، ومات كثير من الناس عطشا وقتلا، وأخذ حوالي مليوني دينار {cite:muruj-al-dhahab p.622}.
 
-بين الروايتين اختلاف في التاريخ والمقدار؛ وسنة «تسع» عند السيوطي ترجمتها في بيانات المتحف 289هـ، وتحتاج إلى مصدر إضافي للتثبت.
+## ملاحظات للباحثين
+- تختلف الروايتان في التاريخ والكم. السنة التاسع في السويوتي تتوافق في بيانات المتحف مع عام 289 ه، وتحتاج إلى مصدر إضافي للتأكيد.

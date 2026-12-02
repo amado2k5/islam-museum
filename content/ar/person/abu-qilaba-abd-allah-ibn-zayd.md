@@ -1,14 +1,15 @@
 ---
 id: person/abu-qilaba-abd-allah-ibn-zayd
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-qilaba-abd-allah-ibn-zayd.md}
 ---
-## موجز
-أبو قلابة عبد الله بن زيد بن عمرو الجرمي الأزدي، من فقهاء التابعين المذكورين في «طبقات الفقهاء». مات بالشام سنة ست أو سبع ومائة للهجرة. {cite:tabaqat-fuqaha-abbas-1981 p.47}
+## نظرة عامة
+أبو قلابة عبد الله بن زيد بن عمرو الجرمي الأزدي، أحد الفقهاء من الخلفاء المذكورين في "طبقة الفقاحة". توفي في سوريا عام 106 أو 107 ه. {cite:tabaqat-fuqaha-abbas-1981 p.47}
 
-## ما يُروى عنه
-ينقل الشيرازي عن مسلم بن يسار قوله: «لو كان أبو قلابة من العجم كان موبذ الموبذان». ويذكر أنه حضر عند عمر بن عبد العزيز فسألهم عن القسامة. {cite:tabaqat-fuqaha-abbas-1981 p.47}
+## ما ورد عنه
+يقتبس الشيرازي عن مسلم بن يسار قوله: "لو كان أبو القبلة غير عربي، لكان رئيس رؤساء المجوس." ويروي أيضا أن أبو قلابة كان يحضر عمر بن عبد العزيز ويسألهم عن القصمة. {cite:tabaqat-fuqaha-abbas-1981 p.47}
 
 ## تاريخ الوفاة
-التاريخ مختلف فيه، إذ يذكر المصدر سنتين محتملتين ⁦(106 أو 107هـ)⁩، ولذلك سُجّل بدرجة ثقة منخفضة. يحتاج إلى مصدر إضافي.
+التاريخ محل نزاع: المصدر يعطي سنتين محتملتين، 106 أو 107 ه، لذا تم تسجيله هنا بثقة منخفضة. يحتاج إلى مصدر إضافي.

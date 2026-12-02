@@ -2,15 +2,15 @@
 id: person/nabtal-ibn-al-harith
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/nabtal-ibn-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/nabtal-ibn-al-harith.md}
 ---
 ## Resumen
-Uno de los doce hombres que construyeron la mezquita de Dirar según Ibn Ishaq; su linaje: de Banu Dubay'a. {cite:ibn-hisham-saqqa 4/174}
+Uno de los doce hombres que construyeron la mezquita Dirar por Ibn Ishaq; su linaje: de Banu Dubay'a. {cite:ibn-hisham-saqqa 4/174}
 
-## En la mezquita de Dirar
+## En la mezquita Dirar
 Ibn Ishaq lo menciona en la lista de quienes construyeron la mezquita que el Profeta ordenó demoler a su regreso de Tabuk. {cite:ibn-hisham-saqqa 4/174}
 
-## Notas de la fuente y marcadores de duda
-- Ibn Ishaq no menciona aquí nada del hombre más allá de su nombre y su linaje entre los doce.
-- La descripción que hace el libro del grupo como "hipócritas" no se refiere aquí a este hombre en particular; el descenso del verso los abarca a todos juntos (p. 174).
+## Notas de origen y marcadores de duda
+- Ibn Ishaq no menciona aquí nada de este hombre más allá de su nombre y de sus descendientes entre los doce.
+- La descripción del grupo en el libro como «hipócritas» no se vincula aquí a este hombre en particular; la descendencia del verso los cubre a todos en conjunto (p. 174).

@@ -2,15 +2,11 @@
 id: person/al-fadhusfan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-fadhusfan.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/al-fadhusfan.md}
 ---
-## Présentation
-Al-Fadhusfan, marzban (gouverneur militaire) d’Ispahan, homme âgé. Ibn Badil était son contemporain, selon al-Baladhuri. {cite:futuh-buldan-maarif-1407}
+## Vue d'ensemble
+Al-Fadhusfan, le marzban (gouverneur militaire) d'Ispahan, un vieil homme. Selon al-Baladhuri, Ibn Badil était son contemporain. {cite:futuh-buldan-maarif-1407}
 
 ## La paix
-Al-Baladhuri rapporte qu’il était secrétaire des habitants de la ville, qui l’abandonnèrent. Il sortit avec trente archers, fuyant vers Kerman pour rejoindre Yazdgerd. Ibn Badil le suivit et le défia en combat singulier ; son coup atteignit l’arçon de sa selle et le brisa. Il lui proposa ensuite la paix au nom de ses gens ; il accepta et livra la ville. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri raconte qu'il fut secrétaire des habitants de la ville, qui l'ont déçu. Il partit avec trente archers en fuyant vers le Kerman pour rejoindre Yazdgerd. Ibn Badil le suivit et le défia au combat singulier, et son coup tomba sur le pommeau de sa selle et la brisa. Il lui offrit alors la paix au nom de son peuple, et il accepta et rendit la ville. {cite:futuh-buldan-maarif-1407}

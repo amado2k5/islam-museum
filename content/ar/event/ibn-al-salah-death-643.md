@@ -1,11 +1,12 @@
 ---
 id: event/ibn-al-salah-death-643
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/ibn-al-salah-death-643.md}
 ---
 ## موجز
-انتقل ابن الصلاح إلى رحمة الله في سحر يوم الأربعاء الخامس والعشرين من ربيع الآخر سنة ثلاث وأربعين وستمائة ⁦(سبتمبر ١٢٤٥م)⁩ بدمشق، وعاش ستة وستين سنة. {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
+توفي ابن صلاح عند الفجر يوم الأربعاء 25 ربيع الثاني 643 ⁦(سبتمبر 1245)⁩ في دمشق؛ كان عمره ستة وستين عاما. {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
 
-## جنازة في حصار
-حُمل على الرؤوس وازدحم عليه الخلق وكانت على جنازته هيبة وخشوع، فصُلي عليه بالجامع ثم بداخل باب الفرج ثانيةً، ورجع الناس لأجل حصار البلد بالخوارزمية فخرجوا به دون العشرة ودفنوه بمقابر الصوفية، وقبره في طرفها الغربي على الطريق ظاهر. {cite:tarikh-islam-dhahabi p. 188}
+## الجنازات تحت الحصار
+حمل على كتفيه، وتجمع حوله الحشد مليئا بالإعجاب والتواضع؛ أقيمت صلاة الجنازة في المسجد، ثم تلي صلاة ثانية داخل باب الفراج. بسبب حصار المدينة من قبل خوارزميين، اضطر الناس إلى الرجوع إلى الوراء؛ حمله أقل من عشرة أشخاص إلى مثانه الأخير ودفونه في المقبرة الصوفية، وكان قبره مرئيا على الجانب الغربي من الطريق. {cite:tarikh-islam-dhahabi p. 188}

@@ -2,13 +2,23 @@
 id: concept/ahl-al-ahwa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ahl-al-ahwa.md}
 ---
 ## تعریف
-اہل اہواء وہ مسلمان ہیں جو سیدھے راستے سے ہٹ گئے، جیسے جبریہ، قدریہ، معطلہ اور مشبہہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
+خواہش: روح کا کسی ایسی چیز کی طرف مائل ہونا جو شریعت کے تقاضے کے خلاف ہو۔ اور خواہشات رکھنے والے مسلمانوں میں سے ہیں جو بہترین راستے سے ہٹ چکے ہیں، جیسے مجبوریت، قادریہ، معتعلیحی اور مشبیحہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
 
-## حکم
-- ان کی بدعت اگر کفر تک پہنچائے تو ان پر مرتد کا حکم لگے گا، ورنہ تعزیر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
-- جمہور کے نزدیک ان کی توبہ قبول ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
-- ان کی شہادت حنفیہ اور شافعیہ کے نزدیک مقبول ہے، اور مالک اور احمد کے نزدیک مردود۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}
-- ان کے پیچھے نماز حنفیہ اور شافعیہ کے نزدیک مکروہ ہے مگر جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
+## ان کے اور ملحدین کے درمیان فرق
+مسلمانوں میں خواہشات رکھنے والے لوگ اللہ اور اس کے نبی پر ایمان رکھتے ہیں، جبکہ ملحد، بدعتی اور بدعتی اس پر ایمان نہیں رکھتے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
+
+## ان کی بحث اور ترک کرنا
+خواہشات رکھنے والے لوگوں کو ثبوت کے طور پر لیا جانا چاہیے اور ان کے شکوک کو بے نقاب کیا جانا چاہیے، اور عام عوام کو ان سے گریز کرنا چاہیے۔ بنیادی اصول یہ ہے کہ مسلمان کو تین بار سے زیادہ چھوڑنا منع ہے، سوائے جائز وجہ کے۔ ابتدائی نسلوں نے عقائد میں جدت کو ان لوگوں کے لیے ترک کرنے کی وجہ سمجھا جو کھل کر جدت کا اعلان یا دعوت دے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3597}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
+
+## توبہ اور سزا
+- باتینیہ حنفیوں اور شافعین کے مطابق اپنی توبہ کو رد کرتے ہیں، جبکہ غیر باتینی اکثریت کے مطابق توبہ قبول کرتے ہیں۔ ابن شقلہ نے فرمایا: یہ قبول نہیں ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
+- اگر اختراع کو کفر سمجھا جائے تو انہیں مرتد سمجھا جاتا ہے؛ اگر کفارہ نہ ہو تو سزا اختیاری سزا ہے۔ مبلغین کو ایسی سزا دی جاتی ہے جو قتل تک پہنچ جاتی ہے، حنفیوں اور شافعیوں، حنبلی اور مالکیوں کے ایک گروہ کے مطابق۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
+
+## ان کی گواہی، بیانیہ، اور امامت
+- شہادت: اسے مالک، احمد، شارک اور ابو ثاور قبول کرتے ہیں، اور حنفیوں اور شافعیوں نے بھی قبول کیا ہے سوائے خطابی کے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}
+- روایت: ابن سیرین، مالک، ابن عینہ اور دیگر نے اس کی ممانعت کی، اور ابو حنیفہ، الشافعی اور دیگر نے اگر سچے سچے تھے تو اجازت دی، جبکہ کچھ نے واعظ اور دوسروں میں فرق کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
+- امامت: حنبلی اس کی عوامی رائے کے مطابق باطل کر دیتے ہیں، مالکی اسے دہرانا چاہتے ہیں، اور حنفی اور شافعی ناپسند کے باوجود اجازت دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}

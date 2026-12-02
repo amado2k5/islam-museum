@@ -1,22 +1,24 @@
 ---
 id: concept/bardi
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/bardi.md}
 ---
 
 ## الماهية والاختيار
-هو معروف، ومنه يُتّخذ القرطاس، وهو في قوة القرطاس، والمحرق منهما أشدّ تجفيفاً {cite:canon-ibn-sina-print-v1 p.410}. وفي الهامش أنه نبات يشبه النخيل تُصنع منه الحصر.
+هو معروف جيدا، ويصنع منه الورق؛ له قوة الورق، والشكل المحترق يجف أكثر {cite:canon-ibn-sina-print-v1 p.410}. تشير حاشية المحرر إلى أنها نبات يشبه النخيلة، تصنع منه الحصير.
 
 ## الطبع والأفعال
-بارد يابس {cite:canon-ibn-sina-print-v1 p.410}.
+بارد وجاف {cite:canon-ibn-sina-print-v1 p.410}.
 
 ## المنافع بحسب الأعضاء
-الأفعال: ينفع من النزف، ويمنعه رماده {cite:canon-ibn-sina-print-v1 p.410}.
+الأفعال: يساعد على النزيف، ورماده يوقفه {cite:canon-ibn-sina-print-v1 p.410}.
 
-الجراح والقروح: يُذرّ على الجراحات الطرية فيدملها، وقد يُنقع في الخل ويُجفف، ويدخل في الناصور وجميع القروح الساعية والجراحات {cite:canon-ibn-sina-print-v1 p.410}.
+الجروح والقرح: يرش على الجروح الطازجة ويغلقها؛ يمكن نقعه في الخل وتجفيفه؛ يدخل في علاج الناسور وجميع القرح والجروح الزاحفة {cite:canon-ibn-sina-print-v1 p.410}.
 
-أعضاء الرأس: رماده نافع من أكلة الفم {cite:canon-ibn-sina-print-v1 p.411}.
+الرأس: رماده يساعد في علاج تقرحات الفم {cite:canon-ibn-sina-print-v1 p.411}.
 
-أعضاء النفس: رماده يحبس نفث الدم {cite:canon-ibn-sina-print-v1 p.411}.
+التنفس: رماده يحجب بصق الدم {cite:canon-ibn-sina-print-v1 p.411}.
 
-أعضاء النفض: يؤخذ ويُلفّ بكتان ويُترك حتى يجف، ثم يُوضع على البواسير فينفعها {cite:canon-ibn-sina-print-v1 p.411}.
+الأعضاء الإخراجية: تؤخذ، تلف بالكتان، وتترك حتى تجف، ثم توضع على الأكوام وتساعد {cite:canon-ibn-sina-print-v1 p.411}.

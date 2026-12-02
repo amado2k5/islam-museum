@@ -2,16 +2,16 @@
 id: concept/dusar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/dusar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/concept/dusar.md}
 ---
 
 ## Nature et sélection
-Une plante dont la feuille ressemble à celle du blé, mais est plus tendre ; son fruit possède deux ou trois enveloppes duveteuses ; son jus est meilleur que la plante elle-même {cite:canon-ibn-sina-print-v1 p.439}. La note de bas de page ne donne que le nom.
+Essence : Herbe dont les feuilles ressemblent à des feuilles de blé mais sont tendres, et dont le fruit a deux ou trois voiles ressemblant à des poils, et dont le jus est meilleur que l'herbe {cite:canon-ibn-sina-print-v1 p.439}. Le chercheur l'a identifié par son nom et son type, mais cela n'a pas été utilisé {cite:canon-ibn-sina-print-v1 p.439}.
 
 ## Tempérament et actions
-Tempérament : chaud au premier degré et sec au second {cite:canon-ibn-sina-print-v1 p.439}. Actions : asséchantes et dissolvantes {cite:canon-ibn-sina-print-v1 p.439}.
+Tempérament : chaud dans la première et sec dans la seconde {cite:canon-ibn-sina-print-v1 p.439}. Verbes et propriétés : à l'intérieur, il sèche et pourrit {cite:canon-ibn-sina-print-v1 p.439}.
 
-## Utilisations par organe
-Gonflements : il ramollit les gonflements qui ont commencé à durcir et empêche le durcissement {cite:canon-ibn-sina-print-v1 p.439}.
-Yeux : cela aide à traiter la condition que le livre appelle al-gharb {cite:canon-ibn-sina-print-v1 p.439}.
+## Utilisations par l'orgue
+Tumeurs et acné : adoucit les tumeurs durcies et les empêche de durcir {cite:canon-ibn-sina-print-v1 p.439}.
+Organe oculaire : bénéfique venant de « l'Ouest » {cite:canon-ibn-sina-print-v1 p.439}.

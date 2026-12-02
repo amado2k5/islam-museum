@@ -2,11 +2,12 @@
 id: concept/dar-al-salam
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/dar-al-salam.md}
 ---
 
-## خلاصہ
-دار السلام جنت کے ناموں میں سے ایک ہے، اللہ نے دو مقامات پر یہ نام لیا: «ان کے لیے اپنے رب کے پاس دار السلام ہے اور وہ ان کے اعمال کے باعث ان کا کارساز ہے» اور «اللہ دار السلام کی طرف بلاتا ہے اور جسے چاہے سیدھی راہ دکھاتا ہے» {cite:tanzil-quran}۔
+## جائزہ
+دار السلام — امن کا مسکن — جنت کے ناموں میں سے ایک ہے، جس کے دو مقامات پر ذکر کیے گئے ہیں: "ان کے رب کے ساتھ امن کی جگہ ہے؛ وہ ان کے کیے کا محافظ ہے،" اور "خدا امن کے گھر کو پکار رہا ہے اور جسے چاہے سیدھا راستہ دکھاتا ہے۔" {cite:tanzil-quran}.
 
-## تفسیر میں
-ابن کثیر اس نام کی وضاحت میں کہتے ہیں: السلام خود اللہ ہے، تو یہ اللہ کا وہ گھر ہے جو اس نے اپنے دوستوں کے لیے تیار کیا؛ اور بعض کے نزدیک اس لیے کہ وہاں کے اہل ہر آفت اور مصیبت سے محفوظ ہیں {cite:tafsir-ibn-kathir}۔
+## تشریح میں
+ابن کثیر اس نام کی وضاحت کرتے ہیں: امن خود خدا ہے، کیونکہ وہ خدا کا گھر ہے جو اپنے دوستوں کے لیے تیار کیا گیا ہے؛ دوسرے اسے وہ رہائش گاہ سمجھتے ہیں جہاں اس کے باشندے ہر برائی اور تکلیف سے محفوظ رہتے ہیں {cite:tafsir-ibn-kathir}.

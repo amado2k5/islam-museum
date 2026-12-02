@@ -2,11 +2,11 @@
 id: event/yaqut-khurasan-614
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/yaqut-khurasan-614.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/yaqut-khurasan-614.md}
 ---
 ## Resumen
-Desde Alepo, Yaqut viajó a Mosul e Irbil, y luego hacia Khurasan, evitando Bagdad por temor a que su adversario de Damasco lo reconociera y difundiera la noticia, lo que significaría la muerte {cite:mawsuat-a3lam-ulama-adaba p. 277}. Esto fue en 613-14/1216-17 {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.
+Partiendo de Alepo, Yaqut fue a Mosul e Irbil, y luego continuó su viaje hacia Jorasán, evitando Bagdad por temor a que su adversario en Damasco lo reconociera y difundiera la noticia — lo que significaría la muerte {cite:mawsuat-a3lam-ulama-adaba p. 277}. Este evento tuvo lugar entre 613 y 614 H / 1216-1217 {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.
 
 ## Shadhiyakh de Nishapur
-En Nishapur lo aguardaba una prueba de índole sentimental: se enamoró de una hermosa esclava turca y permaneció cerca de dos años, y luego se separó de ella —hacia Ray y Sarakhs— lleno de pena {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 277}.
+En Nishapur le aguardaba una prueba sentimental: se enamoró de una hermosa esclava turca y permaneció allí casi dos años antes de dejarla—para ir a Ray y Sarakhs—con el corazón lleno de tristeza {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 277}.

@@ -1,11 +1,12 @@
 ---
 id: place/velez-malaga
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/velez-malaga.md}
 ---
-## موجز
-بلش، أو بلش مالقة، من مدن شرق [[place/malaga|مالقة]]. دخلت في دعوة السلطان المأسور أبي عبد الله، فنودي فيها بالصلح. {cite:nafh-tib-maqqari p.520}
+## نظرة عامة
+فيليز-مالقة، أو بالاش ملاقا، هي واحدة من المدن الواقعة شرق [[place/malaga|مالقة]]. استجابت لنداء السلطان الأسير أبو عبد الله، وأعلن السلام هناك. {cite:nafh-tib-maqqari p.520}
 
-## الحصار الأخير
-يروي المقري أن صاحب قشتالة حاصرها براً وبحراً في ربيع الثاني سنة 892هـ. وانهزم جيش الإغاثة قبل الالتحام لخبر ثورة غرناطة. وخرج أهلها على الأمان يوم الجمعة عاشر جمادى الأولى، وأطاعت البلاد التي بشرقي مالقة وحصن قمارش. {cite:nafh-tib-maqqari p.523}
+## المقعد الأخير
+يذكر المقري أن سيد قشتالة حاصر مالقة بريا وبحريا في الثاني من ربيع عام 892 ه. هزم جيش الإغاثة حتى قبل بدء المعركة، عندما علم بثورة غرناطة. انسحب السكان بأمان يوم الجمعة 10 جمادة الأولى، وأطاع الأراضي شرق ملقة وكذلك قلعة قمريش. {cite:nafh-tib-maqqari p.523}

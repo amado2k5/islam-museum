@@ -1,17 +1,19 @@
 ---
 id: concept/dimagh
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/dimagh.md}
 ---
 
-## الاختيار والطبع
-الاختيار: أفضلها أدمغة الطير، وخصوصاً الجبلية، ومن أدمغة ذوات الأربع دماغ الجمل ثم العجل {cite:canon-ibn-sina-print-v1 p.436}. الطبع: بارد رطب {cite:canon-ibn-sina-print-v1 p.437}.
+## الانتقاء والمزاج
+أفضلها هي أدمغة الطيور، خاصة تلك الخاصة بطيور الجبال؛ أما بين الحيوانات ذات الأربع أقدام، فدماغ البمل ثم العجل {cite:canon-ibn-sina-print-v1 p.436}. الطباع: بارد ورطب {cite:canon-ibn-sina-print-v1 p.437}.
 
 ## الأفعال والخواص
-يولّد البلغم والأخلاط الغليظة {cite:canon-ibn-sina-print-v1 p.437}.
+يولد بلغم وخلط كثيف {cite:canon-ibn-sina-print-v1 p.437}.
 
 ## المنافع بحسب الأعضاء
-أعضاء الرأس: دماغ الدجاج نافع للرعاف الحجابي، ودماغ البعير إذا جُفّف وسُقي بخل خمر نفع من الصرع {cite:canon-ibn-sina-print-v1 p.437}.
-أعضاء الغذاء: هو مُغِثّ عند هضمه ويذهب الشهوة، ويجب أن يؤكل بالأبازير، وهو بطيء الهضم لطاخ للمعدة {cite:canon-ibn-sina-print-v1 p.437}.
-أعضاء النفض: يليّن البطن، ودماغ البط من أدوية أورام المقعدة {cite:canon-ibn-sina-print-v1 p.437}.
-السموم: الأدمغة صالحة في سقي السموم ونهش الحيوانات إذا أُكلت {cite:canon-ibn-sina-print-v1 p.437}.
+الرأس: دماغ الدجاج يساعد على نزيف أنف الغشاء; دماغ الجمل، المجفف والمعطى بخل النبيذ، يساعد في علاج الصرع {cite:canon-ibn-sina-print-v1 p.437}.
+الطعام: يحتوي على هضم ثقيل، يسبب الغثيان، يخفف الشهية، يجب تناوله مع التوابل، ويلتصق بالمعدة {cite:canon-ibn-sina-print-v1 p.437}.
+الأعضاء الإخراجية: يلين البطن؛ دماغ البط هو من العلاجات لتورم الشرج {cite:canon-ibn-sina-print-v1 p.437}.
+السموم: الدماغ مفيد للسموم عند السكر ولعضات الحيوانات عند تناولها {cite:canon-ibn-sina-print-v1 p.437}.

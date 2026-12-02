@@ -2,10 +2,11 @@
 id: place/farah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/farah.md}
 ---
-## موجز
-فراہ قرنین سے بڑا شہر ہے، جس میں تقریباً ساٹھ گاؤں ہیں، کھجور کے بہت سے درخت اور کثیر پھل ہیں۔ یہ جزہ سے تین منزل کے فاصلے پر ہے، اور اس میں ایک نہر ہے جو اس کے بیشتر رساتیق کو سیراب کرتی ہے۔ {cite:nuzhat-al-mushtaq-2002 p.457}
+## جائزہ
+فرح ایک ایسا شہر ہے جو دو سینگوں سے بڑا ہے، جس میں تقریبا ساٹھ دیہات، بہت سے کھجور کے درخت اور وافر پھل شامل ہیں۔ یہ جزہ کے تین مراحل میں واقع ہے، اور اس میں ایک دریا بہتا ہے جو اس کے زیادہ تر علاقوں کو سیراب کرتا ہے۔ {cite:nuzhat-al-mushtaq-2002 p.457}
 
 ## یاقوت کی معجم البلدان میں
-یاقوت نام کو فَرَہ، یعنی فا اور را دونوں پر فتحہ اور آخر میں خالص ہا کے ساتھ، ضبط کرتے ہیں اور اسے سجستان کے علاقوں کا ایک بڑا شہر بتاتے ہیں۔ اس کا رستاق ساٹھ سے زیادہ بستیوں پر مشتمل ہے اور اس پر ایک بڑی نہر ہے جس پر پل بنا ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.259} وہ لکھتے ہیں کہ سجستان سے خراسان جانے والے کے دائیں ہاتھ پر واقع ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.259}
+کہا جاتا ہے کہ یاقوت ایک خوشگوار نام ہے جس کے آخر میں الفا، رع، اور نقی دونوں پر فتح ہے، جو سگستان کے ایک بڑے شہر کی وضاحت کرتا ہے۔ اس کا صحرا ہے جس میں ساٹھ سے زائد دیہات ہیں اور ایک بڑا دریا ہے جسے ایک پل پار کرتا ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.259} وہ اسے ایک مسافر کے دائیں جانب رکھتا ہے جو سگستان سے خراسان کی طرف جا رہا ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.259}

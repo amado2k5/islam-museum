@@ -1,10 +1,11 @@
 ---
 id: concept/infijar-al-dam-min-al-udhun
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/infijar-al-dam-min-al-udhun.md}
 ---
-## في أسبابه
-انفجار الدم من الأذن قد يكون منه ما يجري مجرى الرعاف في أنه بحراني، وربما كان عن امتلاء أدى إلى انشقاق عرق أو انقطاعه أو انفتاحه، وربما كان عن صدمة أو ضربة {cite:canon-ibn-sina-print-v2 p.229}
-## معالجاته
-أما البحراني فلا يجوز أن يحبس إن لم يؤد إلى ضعف وغشي، وأما غير ذلك فإنه يحبس إما بالقابضات وإما بالكاويات وإما بالمبردات، وقد ذكر من كل صنف ما يعرف ومنها ما هو مجرب ⁦(أسماء الأدوية والعصارات والمجرّب ومقاديرها لا تحمل)⁩ {cite:canon-ibn-sina-print-v2 p.229}
+## أسبابه
+يمكن أن يتبع الدم القادم من الأذن نفس مسار نزيف الأنف أثناء النوبة؛ يمكن أن ينتج عن امتلاء يسبب تمزقا أو تمزقا أو انفقاعا في وعاء معين؛ أو من اصطدام أو نفخ {cite:canon-ibn-sina-print-v2 p.229}
+## علاجاتها
+لا ينبغي السيطرة على مثل هذه الهجمات إلا إذا أدت إلى الضعف والإغماء؛ أما الهجمات الأخرى فهي تحت السيطرة—بواسطة القابضين، أو الكاويات، أو المبردات—ومن كل نوع، يذكر ما هو معروف، وبعضها قد جرب ⁦(أسماء وقياسات الأدوية والعصائر والعلاجات المثبتة غير مسجلة)⁩ {cite:canon-ibn-sina-print-v2 p.229}

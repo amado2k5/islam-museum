@@ -1,15 +1,16 @@
 ---
 id: person/khidham-ibn-khalid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/khidham-ibn-khalid.md}
 ---
 ## موجز
-أحد الاثني عشر رجلاً الذين بنوا مسجد الضرار بحسب ابن إسحاق؛ نسبه: من بني عبيد بن زيد أحد بني عمرو بن عوف. {cite:ibn-hisham-saqqa 4/174}
+واحد من الاثني عشر رجلا الذين بنوا مسجد الديرار حسب ابن إسحاق؛ نسبه: من بني عبيد بن زيد، أحد بني عمرو بن عوف. {cite:ibn-hisham-saqqa 4/174}
 
-## في مسجد الضرار
-سمّاه ابن إسحاق في قائمة الذين بنوا المسجد الذي أمر النبي بهدمه عند عودته من تبوك. {cite:ibn-hisham-saqqa 4/174} وقال ابن إسحاق إن مسجد الشقاق «أُخرج» من داره. {cite:ibn-hisham-saqqa 4/174}
+## في مسجد ديرار
+يذكره ابن إسحاق في قائمة من بنوا المسجد الذي أمر النبي بهدمه عند عودته من تبوك. {cite:ibn-hisham-saqqa 4/174} يقول ابن إسحاق إن مسجد المعارضة "أخرج" من منزله. {cite:ibn-hisham-saqqa 4/174}
 
 ## ملاحظات المصدر والتمريض
-- لا يذكر ابن إسحاق في هذا الموضع عن الرجل غير نسبه واسمه بين الاثني عشر.
-- وصف الجماعة بأنها من «المنافقين» في الكتاب لا يُسند هنا إلى هذا الرجل بعينه؛ ونزول الآية «فيهم» جملة ⁦(ص174)⁩.
+- لا يذكر ابن إسحاق هنا شيئا عن الرجل سوى اسمه ونسبه بين الاثني عشر.
+- وصف الكتاب للمجموعة بأنها "منافقون" غير مرتبط هنا بهذا الرجل تحديدا؛ فنسب الآية يغطيهم جميعا معا ⁦(ص. 174)⁩.

@@ -2,15 +2,15 @@
 id: event/fall-of-valencia-636
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/fall-of-valencia-636.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/fall-of-valencia-636.md}
 ---
-## Özet
-Düşman, 636 Hicri yılının on yedinci Safar Salı günü Valencia'yı barışçıl bir şekilde yendi. {cite:nafh-tib-maqqari p.464}
+## Genel Bakış
+Düşman, 17 Safar 636 Hicri Salı günü Valencia'yı antlaşmayla ele geçirdi. {cite:nafh-tib-maqqari p.464}
 
-## Yardım Çağrısı
-İbn el-Abar, Ifriqiye Sultanına sıkıntılı bir şiir yazdı. Sultan hemen halkına yardım etti ve düşman onları yenene kadar filoları para, erzak ve giysiyle doldurdu. {cite:nafh-tib-maqqari p.464}
+## Çağrı
+İbn el-Abbar, Afrika Sultanı'na yardım isteyen bir şiirle birlikte bir mektup gönderdi. Sultan halkına yardım etmek için acele etti ve düşman yenilene kadar gemilere para, yiyecek ve giysi yükledi. {cite:nafh-tib-maqqari p.464}
 
-Halkı Hristiyanla birlikte 637 Hicri'de onlara teslim olacağına söz vermiştir. {cite:nafh-tib-maqqari p.464}
+Sakinleri, Hristiyanla bir anlaşma yaptılar ve bu anlaşma kapsamında 637 Hicri'de affedilecekti. {cite:nafh-tib-maqqari p.464}
 
-Doğum olayının tarihi dönüşümle türetilir. {cite:nafh-tib-maqqari p.464}
+Olay tarihi Gregoryen takvimine göre dönüştürülür. {cite:nafh-tib-maqqari p.464}

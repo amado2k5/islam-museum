@@ -1,22 +1,23 @@
 ---
 id: concept/hajah
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/hajah.md}
 ---
 
 ## Overview
 
-Hajah in the language is want; as a technical term it is what people need to remove a hardship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
+Hajah means "need" in Hebrew; as a technical term, it refers to what people need to overcome a difficulty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
 
-## Where need counts
+## Where need matters
 
-Need is taken into account in worship, such as the relaxed rules for the sick and the traveller, and in custom, dealings and offences. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
+Needs are taken into account in worship, as evidenced by relaxed rules for the sick and travelers, as well as in customs, transactions, and offenses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
 
 ## Examples
 
-Need permits what would not be allowed without it, such as the ariya sale of fresh dates for dried dates on the tree, and silver plating on a vessel for one who needs it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
+The need allows what would be forbidden without it, such as selling fresh dates in exchange for dates dried on the tree, or placing silver on a container for those in need. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
 
-## Need as a basis
+## Need as a foundation
 
-The schools differ on whether need is a basis of its own, apart from the text. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}
+Schools differ on whether need is a criterion in itself, regardless of the text. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}

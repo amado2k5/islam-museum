@@ -1,11 +1,12 @@
 ---
 id: event/mizzi-imprisonment-705
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mizzi-imprisonment-705.md}
 ---
 ## موجز
-أُوذي المزي سنة ٧٠٥هـ بسبب ابن تيمية، إذ شرع يقرأ كتاب «خلق أفعال العباد» للبخاري وفيه فصل في الرد على الجهمية، فتنقّصه بعضهم فبالغ القاضي الشافعي يومئذ فأمر بسجنه {cite:durar-kamina-jil-1993 4/458}.
+في عام 705/1305 أصيب المزي بسبب ابن تيمية: بدأ يقرأ خلق عفال عباد لبخاري، الذي يحتوي على فصل يدحض الجهمية؛ بعضهم اعتقد أنهم مخطئون بها، فأمر الشافعي القاضي في ذلك الوقت بسجنه {cite:durar-kamina-jil-1993 4/458}.
 
-## ما وقع
-توجه ابن تيمية فأخرجه من السجن، فتقصّب النائب فأُعيد ثم أُفرج عنه، وأمر النائب وهو الأفرم أن يُنادى بأن من يتكلم في العقائد يُقتل {cite:durar-kamina-jil-1993 4/458}؛ وذكر الذهبي أنه حُبس لقراءة شيء من كتاب «أفعال العباد» مما تناوله الفضلاء المخالفون، فصبر وكظم {cite:tarikh-islam-dhahabi p. 490-491}؛ وكان قد تبنّى بكليته أفكار ابن تيمية وعقيدته الجديدة وهو شافعي المذهب، وهذا ما أدخله السجن مدة قصيرة {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
+## ما جرى
+ذهب ابن تيمية وأطلق سراحه؛ أعاد نائب الأفرام سجنه ثم أطلق سراحه، وأمر بإعلان أن من يناقش العقيدة يقتل {cite:durar-kamina-jil-1993 4/458}. يسجل الذاهابي أنه سجن لقراءته جزءا من كتاب العفال العباد الذي استولى عليه علماء منافسون، وتحمله بصبر {cite:tarikh-islam-dhahabi p. 490-491}. كان المزي شافعيا بالتفضيل القانوني، وقد تبنى بكل حماسه أفكار ابن تيمية الجديدة وعقيدته، مما أدى إلى سجنه لفترة قصيرة {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.

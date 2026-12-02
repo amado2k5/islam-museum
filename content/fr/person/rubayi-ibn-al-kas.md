@@ -2,14 +2,13 @@
 id: person/rubayi-ibn-al-kas
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/rubayi-ibn-al-kas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/rubayi-ibn-al-kas.md}
 ---
+## Synopsis
+Rabi bin al-Kass al-Anbari fut nommé gouverneur du Sijistan par Ali, comme le raconte Baladhuri {cite:futuh-buldan-maarif-1407}.
 
-## Vue d'ensemble
-Rab'i ibn al-Kas al-Anbari, nommé à la tête de Sistan par Ali, selon al-Baladhuri {cite:futuh-buldan-maarif-1407}.
+## Sijistan
+Ali ordonna à Ibn Abbas de le nommer gouverneur du Sijistan, et il les envoya avec une armée de quatre mille hommes, avec Husayn ibn Abi al-Hurr et Na'il ibn Dhi al-Hurrah au premier rang. Hasakah ibn Atab les affronta et réussit à le tuer, et Rabi'i prit la direction de l'administration de la région {cite:futuh-buldan-maarif-1407}.
 
-## Sistan
-Ali ordonna à Ibn Abbas de le nommer sur le Sistan, et il l'envoya avec quatre mille hommes, avec al-Husayn ibn Abi al-Hurr et Nayl ibn Dhi al-Hurra en avant-garde. Haska ibn Attab les combattit et ils le tuèrent, Rab'i sécurisa les terres {cite:futuh-buldan-maarif-1407}.
-
-al-Baladhuri cite un vers rajaz de leur poète, dans lequel ils disent qu'ils ne se lient pas d'amitié avec les chiites d'Ibn Affan {cite:futuh-buldan-maarif-1407}.
+Baladhuri a également cité un couplet d'un de ses poètes, dans lequel il est mentionné qu'il n'a pas d'amitié avec les chiites d'Ibn Affan. {cite:futuh-buldan-maarif-1407}.

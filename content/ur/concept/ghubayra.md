@@ -2,19 +2,20 @@
 id: concept/ghubayra
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ghubayra.md}
 ---
 ## مزاج
-پہلے درجے کے آغاز میں ٹھنڈی، دوسرے کے آخر میں خشک {cite:canon-ibn-sina-print-v1 p.722}۔
+پہلی ڈگری کے آغاز میں سرد، اور دوسری ڈگری کے آخر میں خشک {cite:canon-ibn-sina-print-v1 p.722}
 
-## افعال اور خواص
-ہر بہاؤ کو روکتی ہے اور زعرور سے کم قابض اور روکنے والی ہے، احشا کی طرف گرنے والے صفرا کو دباتی ہے، اور نقل کے طور پر لی جائے تو نشے کو سست کرتی ہے {cite:canon-ibn-sina-print-v1 p.722}۔
+## افعال اور خصوصیات
+یہ تمام بہاؤ کو روک دیتا ہے اور زاؤر کے مقابلے میں کم تیز اور کٹھن ہوتا ہے، کیونکہ یہ صفرا کو اندرونی اعضا میں جانے سے روکتا ہے، اور جب مٹھائی کی طرح کھایا جائے تو زہر کو سست کر دیتا ہے۔ {cite:canon-ibn-sina-print-v1 p.722}
 
 ## سینے کے اعضاء
-گرم کھانسی میں نافع ہے {cite:canon-ibn-sina-print-v1 p.723}۔
+گرم کھانسی کے لیے مفید {cite:canon-ibn-sina-print-v1 p.723}
 
-## غذائی اعضاء
-قے کو روکتی ہے {cite:canon-ibn-sina-print-v1 p.723}۔
+## اعضاء کی غذائیت
+اس سے قے رک جاتی ہے۔ {cite:canon-ibn-sina-print-v1 p.723}
 
 ## اخراجی اعضاء
-صفراوی خراش میں نافع ہے اور پیٹ اور قے کو باندھتی ہے، اور اسی طرح زعرور کثرت پیشاب میں نافع ہے، اور اس کا آٹا پیٹ کو زعرور سے کم باندھتا ہے؛ دونوں پیٹ کو باندھتے ہیں اور پیشاب کو نہیں باندھتے {cite:canon-ibn-sina-print-v1 p.723}۔
+یہ صفرا کی پیچش، معدے کو سخت کرنے اور قے کے لیے فائدہ مند ہے۔ اسی طرح، زارور زیادہ پیشاب کی صورت میں فائدہ مند ہے، اور اس کا آٹا معدے کے لیے زارور کے مقابلے میں کم سخت ہوتا ہے؛ دونوں معدے کو سخت کرتے ہیں لیکن دونوں پیشاب میں نہیں {cite:canon-ibn-sina-print-v1 p.723}

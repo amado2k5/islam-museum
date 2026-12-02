@@ -1,14 +1,15 @@
 ---
 id: person/sharif-abu-jafar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sharif-abu-jafar.md}
 ---
-## موجز
-زعيم حنابلة بغداد في عهد القائم والمقتدي. يروي ابن الجوزي أنه وقف في وجه أبي نصر بن القشيري الأشعري حتى وقعت فتنة شوال سنة 469هـ. {cite:muntazam-ibn-al-jawzi j.8 p.305-307}
+## نظرة عامة
+زعيم الحنبلي في بغداد في عهد القائم والمقتدي. يروي ابن الجوزي أنه وقف ضد أبو نصر بن القشيري العشري، حتى نزاع شوال 469 ه {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
 
-## الصلح
-لما استدعاه الوزير فخر الدولة للمصالحة، نقل عنه ابن الجوزي قوله إن خصومهم يزعمون أنهم كفار، وإنهم يرون أن من لا يعتقد ما يعتقدونه كذلك، وسأل: «أي صلح بيننا؟». واحتج باعتقاد الخليفتين القائم والقادر. {cite:muntazam-ibn-al-jawzi j.8 p.305-307}
+## المصالحة
+عندما دعا الوزير فخر الدولة الدولاء للمصالحة بين الطرفين، نقل ابن الجوزي كلماته: أن خصومهم ادعوا أنهم غير مؤمنين، وأنهم يرون أن من لا يشاركهم إيمانهم هو كذلك. سأل: "ما المصالحة بيننا؟" جادل من معتقد الخليفين، القائم والقادر {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
 
 ## مرضه
-قيل إنه مرض بعد ذلك فانتفخت رجلاه. وقيل إن بعض المتفقهة دس له في مداسه سماً. هذا ما نقله ابن الجوزي بصيغة التمريض، ولم يتحقق منه في مصدر آخر. {cite:muntazam-ibn-al-jawzi j.8 p.305-307}
+ويقال إنه مرض بعد ذلك، وانتفخت ساقاه. ويقال أيضا إن بعض الفقهاء وضعوا سما في حذائه. ابن الجوزي نقل ذلك في شكل تقرير، ولم يؤكد ذلك في مصدر آخر {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.

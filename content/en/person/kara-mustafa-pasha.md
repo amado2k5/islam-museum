@@ -1,15 +1,16 @@
 ---
 id: person/kara-mustafa-pasha
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/kara-mustafa-pasha.md}
 ---
 
 ## Overview
-Qara Mustafa Pasha, grand vizier in the reign of Sultan Mehmed IV. {cite:dawlat-uthmaniyya-salabi p. 307}
+Qara Mustafa Pasha, grand vizier under the reign of Sultan Mehmed IV. {cite:dawlat-uthmaniyya-salabi p. 307}
 
 ## His reforms
-Al-Salabi says that he was able to stop the interference of women in the affairs of the sultanate, and succeeded in suppressing the attempts of court men to corrupt the state. He put down the mischief-makers, the troublemakers and the highwaymen in various provinces. {cite:dawlat-uthmaniyya-salabi p. 307}
+Al-Salabi claims that he succeeded in stopping women's interference in the affairs of the sultanate and suppressing attempts by court men to corrupt the state. He cracked down on troublemakers, troublemakers, and highwaymen in various provinces. {cite:dawlat-uthmaniyya-salabi p. 307}
 
 ## What is not stated here
-This is the author's assessment. The siege of Vienna and the rest of his career do not appear in the data for this page. It needs an additional source.
+This is the author's assessment. The Vienna siege and the rest of his career are not included in the data on this page. An additional source is needed.

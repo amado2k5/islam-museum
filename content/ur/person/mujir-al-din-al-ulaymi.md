@@ -2,13 +2,15 @@
 id: person/mujir-al-din-al-ulaymi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mujir-al-din-al-ulaymi.md}
 ---
-## خلاصہ
-قاضی مجیر الدین ابو الیمن عبد الرحمن العلیمی الحنبلی، جو [[work/al-uns-al-jalil|الانس الجلیل بتاریخ القدس والخلیل]] کے مصنف ہیں۔ ان کا انتقال تقریباً 927ھ میں ہوا۔ {cite:kashf-zunun-furqan p. 649-650}
 
-## الانس الجلیل
-اس میں انہوں نے بیت المقدس کی تواریخ کا خلاصہ جمع کیا اور اس کے ساتھ کچھ واقعات اور وفیات کا مختصر بیان شامل کیا۔ اس کی تالیف ذوالحجہ 900ھ میں شروع ہوئی اور چار ماہ بعد مکمل ہوئی۔ {cite:kashf-zunun-furqan p. 649-650}
+## جائزہ
+جج مجیر الدین ابو الیمن عبدالرحمن العلماء الحنبلی، مصنف [[work/al-uns-al-jalil|الانس الجلیل یروشلم اور ہیبرون کی تاریخ میں]] ⁦(یروشلم اور حبرون کی تاریخ میں معزز ساتھی)⁩۔ وہ تقریبا 927 ہجری میں وفات پا گئے۔ {cite:kashf-zunun-furqan p. 649-650}
 
-## سالِ وفات
-کشف الظنون میں 927ھ کا سال درج ہے، جبکہ اس کے محققین کے نزدیک محفوظ سال 928ھ ہے۔ {cite:kashf-zunun-furqan p. 649}
+## بائبل
+انہوں نے یروشلم کی تاریخ کا خلاصہ جمع کیا اور واقعات و اموات کا خلاصہ شامل کیا۔ انہوں نے اسے 900 ہجری میں ذو الحجہ میں لکھنا شروع کیا اور چار ماہ بعد مکمل کیا۔ {cite:kashf-zunun-furqan p. 649-650}
+
+## وفات کی تاریخ
+*کشف الزنون* کا متن 927 ہجری کا ذکر کرتا ہے، جبکہ اس کے مدیران نے سال 928 ہجری کا ذکر کیا ہے۔ {cite:kashf-zunun-furqan p. 649}

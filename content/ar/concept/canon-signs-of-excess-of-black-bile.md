@@ -1,14 +1,15 @@
 ---
 id: concept/canon-signs-of-excess-of-black-bile
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-signs-of-excess-of-black-bile.md}
 ---
 ## موجز
-يذكر ابن سينا علامات غلبة السوداء، وهي في اللون والدم والفكر وفم المعدة والشهوة والبول والبدن والعلل المصاحبة {cite:canon-ibn-sina-print-v1 p.165}.
+يعطي ابن سينا علامات وجود صفراء سوداء سائدة في اللون، الدم، العقل، فم المعدة، الشهية، البول، البنية والأمراض المصاحبة {cite:canon-ibn-sina-print-v1 p.165}.
 
 ## العلامات
-قحل اللون وكموده وسواد الدم وغلظه وزيادة الوسواس والفكر واحتراق فم المعدة والشهوة الكاذبة وبول كمد وأسود وأحمر غليظ، وكون البدن أسود أزب، فقلما تتولد السوداء في الأبدان البيض الزعر، وكثرة حدوث البهق الأسود والقروح الرديئة وعلل الطحال {cite:canon-ibn-sina-print-v1 p.165}.
+لون جاف وباهت، دم أسود وكثيف، المزيد من الكآبة والقلق، حرقان في فم المعدة، شهية زائفة، بول أسود داكن أو أحمر كثيف، جسم داكن ومشعر ⁦(نادرا ما يظهر الصفراء السوداء في الأجسام البيضاء ذات الشعر الرقيق)⁩، البهاق الأسود المتكرر، تقرحات سيئة وأمراض الطحال {cite:canon-ibn-sina-print-v1 p.165}.
 
-## القرائن والأحلام
-ثم السن والمزاج والعادة والبلد والصناعة والوقت والتدبير السالف، والأحلام الهائلة من الظلم والهوات والأشياء السود والمخاوف {cite:canon-ibn-sina-print-v1 p.165}.
+## المؤشرات والأحلام
+العمر، الطباع، العادة، البلد، التجارة، الموسم والنظام المبكر له قيمة أيضا، والأحلام المخيفة عن الظلام، والحفر، والأشياء السوداء والمخاوف {cite:canon-ibn-sina-print-v1 p.165}.

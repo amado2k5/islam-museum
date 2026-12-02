@@ -2,10 +2,12 @@
 id: building/timurtas-mosque-istanbul
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/timurtas-mosque-istanbul.md}
 ---
 
-## خلاصہ
-'تیمورتاش جامعی سامان ورن جامعی کے سامنے دیو اوغلو سوکاغی — ’دیو کے بیٹے کی گلی‘ — میں واقع ہے اور اس سے بہت ملتی جلتی ہے: وہی طاقدار زیریں منزل، وہی ایںٹ و پتھر کی تعمیر اور ایک بڑا لکڑی کا رواق۔' {cite:freely-ottoman-architecture-2011 p.146}
+## جائزہ
+تیمورتاش کیمی دیووغلو سوکاگی اسٹریٹ، "دیو کی گلی کا بیٹا" پر واقع ہے، جو استنبول میں سیمانویرین کیمی اسٹریٹ کے سامنے پہاڑی کے نیچے ہے؛ اپنے پڑوسی کی طرح، یہ محمد فاتح کے دور کی ایک پرانی مسجد ہے، اگرچہ اس کی درست تاریخ معلوم نہیں {cite:freely-ottoman-architecture-2011 p.132}.
 
-'اس کا مینار غیر معمولی ہے: بالکونی کے بجائے مکمل بند ہے اور اوپر چار چھوٹی جالی دار کھڑکیاں ہیں جن سے مؤذن اذان دیتا ہے۔ خیال ہے کہ سامان ورن جامعی کا مینار بھی اصل میں اسی طرز کا تھا، یعنی دونوں تقریباً جڑواں مساجد ہیں؛ دونوں کی درست تاریخ نامعلوم مگر دونوں فاتح کے عہد کی ہیں۔' {cite:freely-ottoman-architecture-2011 p.146-147}
+## معماری
+سمانفرین کامی سے بہت ملتا جلتا: اینٹ اور پتھر سے گنبد نما زمین کی منزل پر بنایا گیا، جس کے ساتھ ایک بڑا لکڑی کا پورٹیکو تھا {cite:freely-ottoman-architecture-2011 p.132}. اس کا غیر روایتی مینار بالکونی نہیں رکھتا؛ یہ مکمل طور پر بند ہے، اور چوٹی کے قریب چار چھوٹے گرل والے سوراخ مؤذن کی آواز کی خدمت کرتے ہیں — ایک قسم جس کے بارے میں فریلی کا خیال ہے کہ سامنفرینز کبھی ایک دوسرے کے ساتھ رہتے تھے، جس سے وہ تقریبا جڑواں مسجد لگتی ہیں {cite:freely-ottoman-architecture-2011 p.132}.

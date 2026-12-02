@@ -1,11 +1,12 @@
 ---
 id: event/yaqut-mujam-621
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/yaqut-mujam-621.md}
 ---
 ## Summary
-Yaqut finished the draft of the Mujam al-Buldan at Aleppo on 20 Safar 621/13 March 1224 and presented an autograph copy to al-Qifti's library {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 278}.
+Yaqut completed the draft of the *Mujam al-Buldan* in Aleppo on 20 Safar 621/13 March 1224, and donated an autographic copy to al-Qifti's library {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 278}.
 
-## More than geography
-The book is not confined to geographical and topographical names; it includes literary and poetic matter and biographies of prominent figures from the places presented, some cities and regions treated at length — Aleppo and its district, and Marw — the places where Yaqut had long resided {cite:encyclopaedia-of-islam-2 vol. 11 p. 265-266}.
+## Much more than just geography
+The work is not limited to geographical and toponymic names; it also includes literary and poetic elements, as well as biographies of notable personalities from the places presented, with some places and regions being treated in depth, such as Aleppo and its region, and Marw, places where Yaqut had lived for a long time {cite:encyclopaedia-of-islam-2 vol. 11 p. 265-266}.

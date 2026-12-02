@@ -1,11 +1,12 @@
 ---
 id: event/ibn-al-salah-shahrazur-mosul-590
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/ibn-al-salah-shahrazur-mosul-590.md}
 ---
 ## موجز
-تفقّه ابن الصلاح على والده الصلاح بشهرزور، وكان والده شيخ تلك الناحية، ثم نقله إلى الموصل فاشتغل بها مدة وبرع في المذهب. {cite:tarikh-islam-dhahabi p. 185}
+درس ابن صلاح الفقه مع والده صلاح في شهرازور، الذي كان والده شيخ المنطقة، ثم أخذ إلى الموصل حيث درس لفترة وتفوق في المذهب الذهبي. {cite:tarikh-islam-dhahabi p. 185}
 
-## كرّر «المهذب» قبل البلوغ
-قال ابن خلكان: بلغني أنه كرر على جميع «المهذب» ولم يطر شاربه، ثم ولي الإعادة عند العلامة العماد ابن يونس، وسمع بالموصل من عبيد الله بن السمين ونصر الله بن سلامة الهيتي وعبد المحسن خطيب الموصل وعبد الله بن أبي السنان. {cite:tarikh-islam-dhahabi p. 185} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}
+## كان يتلو المهدّّّب عدة مرات قبل أن يبلغ سن الرشد
+يروي ابن خليكان أنه تلاوى المحاذب كاملا قبل أن تبدأ لحيته في النمو، ثم عمل معلما ⁦(معيد)⁩ للعالم العماد بن يونس؛ وفي الموصل، اتبع تعاليم عبيد الله بن السامين، نصر الله بن سلامة الحيتي، عبد المحسن، خطيب الموصل، وعبد الله بن أبي السنان. {cite:tarikh-islam-dhahabi p. 185} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}

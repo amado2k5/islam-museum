@@ -1,11 +1,12 @@
 ---
 id: person/simak-ibn-harb
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/simak-ibn-harb.md}
 ---
-## موجز
-سماك بن حرب بن أوس بن خالد الذهلي البكري، أبو المغيرة الكوفي، من حفاظ الكوفة في القرن الأول؛ روى عن كبار أهل عصره من أهل البيت والصحابة والتابعين، وتوفي سنة ثلاث وعشرين ومئة. {cite:siyar-alam-nubala-ideas-house p.1936}
+## نظرة عامة
+كان سمك بن حرب بن اوس بن خالد الظهلي البكري، أبو المغيرة من الكوفة، من حفظي الكفة في القرن الإسلامي الأول. روى من كبار الصحابة والأتباع وتوفي عام 123 ه. {cite:siyar-alam-nubala-ideas-house p.1936}
 
-## شيوخه وطلابه
-حدَّث عن ابن الزبير والنعمان بن بشير وجابر بن سمرة وأنس بن مالك وسعيد بن جبير وإبراهيم النخعي والحسن البصري وعدد كثير سواهم، وكان مكثراً عن عكرمة؛ وحدَّث عنه مالك بن مغول وشعبة وسفيان الثوري وزائدة وشريك وخلق من الأئمة، وقال الذهبي إنه كان من حملة الحجة ببلده. {cite:siyar-alam-nubala-ideas-house p.1936-1937}
+## شيوخه وتلاميذه
+نقل من ابن الزبير، النعمان بن البشير، جابر بن سامورة، أنس بن مالك، سعيد بن جبير، إبراهيم النخاعي، الحسن البصري والعديد غيرهم، وكان راويا غزير الإنتاج من إكريمة. روى عنه مالك بن ميغوال، شؤع، سفيان الثوري، زيدة، الشريك وغيرهم من الأئمة، واعتبره الذاهابي من حاملي الدليل في مسقط رأسه. {cite:siyar-alam-nubala-ideas-house p.1936-1937}

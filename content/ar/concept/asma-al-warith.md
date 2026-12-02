@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-warith
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/concept/asma-al-warith.md}
 ---
 
 ## موجز
-الوارث: الباقي بعد فناء الخلق الذي يرث الأرض ومن عليها. وهو الاسم رقم 97 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+الورثة: الذين يبقون بعد انقراض الخليقة ويرث الأرض وكل ما فيها. هذا هو الاسم السابع والتسعون في قائمة أجمل أسماء الله المذكور في حديث أبو هريرة للترمذي {cite:jami-al-tirmidhi}; يكرس ابن قيم الجوزية فصلا لشرح هذه الأسماء في شرح الفهم {cite:jala-afham-ibn-qayyim}.
 
 ## في القرآن
-ورد الاسم في آيات، منها: [[passage/quran-2-233|2:233]].
+يظهر هذا الاسم في أبيات، بما في ذلك: [[passage/quran-2-233|2:233]].
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+وروا في حديث أبي حريرة: "الله له تسعة وتسعون اسما، مئة ما عدا واحد؛ ومن يذكرها يدخل الجنة." {cite:sahih-muslim}.

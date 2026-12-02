@@ -2,10 +2,13 @@
 id: place/qantarat-al-sayf
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/qantarat-al-sayf.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/qantarat-al-sayf.md}
 ---
-## Visión general
-Al-Idrisi dice que hay dos días de Mardah al puente de al-Sayf. Lo llama una de las maravillas de la tierra: una fuerte fortaleza se alza sobre el propio puente, y su gente se refugia en ella. El puente no puede tomarse combatiendo sino por su puerta. {cite:nuzhat-al-mushtaq-2002 p.546}
+## Resumen
+El Puente de la Espada es un gran puente y una fuerte fortaleza que lo protege, y Al-Idrisi lo considera una de las maravillas de la tierra.
 
-Del puente a Qurriya hay dos jornadas ligeras. Qurriya es una ciudad en territorio romano con una fuerte muralla, uno de los baluartes más seguros y de las moradas más hermosas, con buenos jardines y fincas. La mayor parte de su fruta son uvas e higueras. {cite:nuzhat-al-mushtaq-2002 p.547}
+## Detalles
+Al-Idrisi menciona que se tarda dos días desde Mardah hasta el Puente de la Espada, describiéndolo como una de las maravillas de la tierra porque es una fortaleza fuerte en ese mismo puente, y su gente está fortificada allí. La lucha solo lleva el puente desde su puerta. {cite:nuzhat-al-mushtaq-2002 p.546}
+
+Desde Qantarat Al-Seif hasta la ciudad de Quriya, hay dos etapas ligeras. Quriya es una ciudad bajo dominio romano, con una muralla sólida, una de las fortalezas más sólidas y las casas más bonitas, y cuenta con jardines y buenos jardines. Sus mayores frutos son vides y higueras. De Quriya a Qamariya son cuatro días. Qalamriya es una ciudad situada en una montaña redonda con tres puertas. Se encuentra junto al río Mandiq, cuyo curso desemboca con el mar, y en su desembocadura se encuentra la fortaleza del Mont Mayor. Tiene pozos a orillas del río, numerosos viñedos y jardines, muchos cultivos, y su gente era gente de Shawka en la época romana. {cite:nuzhat-al-mushtaq-2002 p.547} {cite:nuzhat-al-mushtaq-2002 p.547}

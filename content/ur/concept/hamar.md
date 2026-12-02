@@ -2,17 +2,18 @@
 id: concept/hamar
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/hamar.md}
 ---
 
 ## ماہیت
-جنگلی اور پالتو؛ دونوں معروف ہیں۔ {cite:canon-ibn-sina-print-v1 p.495}
+جنگلی اور تسلی بخش؛ دونوں مشہور ہیں۔ {cite:canon-ibn-sina-print-v1 p.495}
 
 ## اعضاء کے مطابق فوائد
-نکھار: گدھے کے گوشت اور جگر کی راکھ تیل کے ساتھ سردی کی دراڑوں میں بہت مفید ہے۔ {cite:canon-ibn-sina-print-v1 p.495}
-سوجن اور پھنسیاں: گدھے کے جگر کی راکھ تیل کے ساتھ غدودی سوجن پر۔ {cite:canon-ibn-sina-print-v1 p.495}
-گھاؤ: کتاب کہتی ہے کہ یہ جذام کو ٹھیک کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.495}
-جوڑ: خشکی سے اکڑا ہوا شخص اس کے گوشت کے شوربے میں بیٹھتا ہے۔ {cite:canon-ibn-sina-print-v1 p.495}
-سر کے اعضاء: اس کا بھنا ہوا جگر مرگی میں مفید ہے، اسی طرح اس کا جلایا ہوا سم بھی۔ {cite:canon-ibn-sina-print-v1 p.495}
-اخراجی اعضاء: کہا گیا ہے کہ اس کا پیشاب گردے کے درد میں مفید ہے، اور جنگلی گدھے کا پیشاب مثانے کی پتھری توڑتا ہے۔ {cite:canon-ibn-sina-print-v1 p.495}
+گارنش: گوشت کی راکھ اور بٹ لیور سے تیل لگانا چل بلن کے دراڑوں کے لیے بہت مفید ہے۔ {cite:canon-ibn-sina-print-v1 p.495}
+سوجن اور دانے ہیں: گدھے کے جگر کی راکھ تیل کے ساتھ ساکریفولا پر۔ {cite:canon-ibn-sina-print-v1 p.495}
+القرہ: کتاب کہتی ہے کہ یہ کوڑھ کا علاج کرتی ہے۔ {cite:canon-ibn-sina-print-v1 p.495}
+جوڑ: خشک ہونے کی وجہ سے سخت جسم اس کے گوشت کے شوربے میں بیٹھ جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.495}
+سر کے اعضاء: گرلڈ جگر مرگی میں مدد دیتا ہے، جیسا کہ کھر جلنا بھی۔ {cite:canon-ibn-sina-print-v1 p.495}
+خارج کرنے والے اعضاء: کہا جاتا ہے کہ اس کا پیشاب گردے کے درد میں مدد دیتا ہے، اور جنگلی پیشاب مثانے میں پتھریاں توڑتا ہے۔ {cite:canon-ibn-sina-print-v1 p.495}
 

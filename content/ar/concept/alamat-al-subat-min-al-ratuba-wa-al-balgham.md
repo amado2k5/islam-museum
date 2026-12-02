@@ -1,12 +1,13 @@
 ---
 id: concept/alamat-al-subat-min-al-ratuba-wa-al-balgham
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/alamat-al-subat-min-al-ratuba-wa-al-balgham.md}
 ---
 
-## الرطوبة الساذجة
-وأما إن كان السبات من رطوبة ساذجة فعلامته أن لا يُرى علامات الدم ولا ثقل البلغم {cite:canon-ibn-sina-print-v2 p.92}
+## رطوبة بسيطة
+وفقا لابن سينا، يتم التعرف على غيبوبة بسبب الرطوبة البسيطة من خلال غياب علامات الدم وثقل البلغم. {cite:canon-ibn-sina-print-v2 p.92}
 
-## البلغم
-وأما الكائن من البلغم فيعلم ذلك من تقدم امتلاء وتخمة، وكثرة شرب، ولين نبض وموجية مع عرض، ويعلم باستغراق السبات وثقله، وبياض اللون في الوجه والعين واللسان، وثقل الرأس، ومن التهيج في الأجفان، وبرد اللمس، والتدبير المتقدم، والسن والبلد وغير ذلك {cite:canon-ibn-sina-print-v2 p.92}
+## البطء
+تعرف الغيبوبة الناتجة عن البلغم من خلال الاكتمال وعسر الهضم الذي سبقها، ووفرة المشروبات، والنبض الناعم والعريض والمتموج، وعمق وثقل الغيبوبة، وبياض الوجه والعينين واللسان، وثقل الرأس، واحمرار الجفون، والبرودة عند اللمس. كما تساعد الأدلة السابقة على التعرف على النظام الغذائي السابق، والعمر، والبلد، وغيرها من الدلائل المشابهة. {cite:canon-ibn-sina-print-v2 p.92}

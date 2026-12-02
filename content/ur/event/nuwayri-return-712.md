@@ -2,10 +2,11 @@
 id: event/nuwayri-return-712
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/nuwayri-return-712.md}
 ---
 ## خلاصہ
-نويری جمادی الاولیٰ 712ھ ⁦(ستمبر 1312ء)⁩ میں طرابلس سے روانہ ہوئے اور اسی سال 20 رجب/20 نومبر کو قاہرہ پہنچے، راستے میں دمشق میں مختصر قیام کے بعد؛ روانگی کے حالات مبہم ہیں۔ مؤرخین کے مطابق واپسی پر انھیں دریائے نیل کے ڈیلٹا کے دو صوبوں — دقہلیہ اور مرتاحیہ — کا ناظر دیوان بنایا گیا {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}۔
+النویری نے 712 ⁦(ستمبر 1312)⁩ میں جمادا اول کے طرابلس چھوڑا اور اسی سال 20 رجاب/20 نومبر کو دمشق میں مختصر قیام کے بعد قاہرہ میں داخل ہوئے؛ ان کے روانگی کے حالات واضح نہیں ہیں۔ ان کی سوانح حیات کے مطابق، انہیں نیل ڈیلٹا کے دو اضلاع، الدخلیہ اور المرطاحییہ کے لیے نذیر الدیوان مقرر کیا گیا {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
 
-## انتظامی خدمت کا اختتام
-معروف ہے کہ وہ دونوں صوبوں کی آمدن کی انتظامیہ تقریباً 716ھ/1316ء تک قاہرہ میں رہتے ہوئے کرتے رہے — یوں ان کی انتظامی خدمت تقریباً اٹھارہ برس ⁦(698-716ھ)⁩ تین اہم دیوانوں — خاص، انشاء اور جیش — میں رہی {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}۔
+## ان کی انتظامی خدمات کا اختتام
+ایسا لگتا ہے کہ انہوں نے قاہرہ میں قیام کے دوران تقریبا 716/1316 تک دونوں صوبوں کی آمدنی سنبھالی—تقریبا اٹھارہ سال (698-716) تین اہم دیوانوں: سلاد، الانشاء، اور الجج کے ذریعے خدمات انجام دیں {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.

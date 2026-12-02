@@ -2,11 +2,12 @@
 id: person/nasr-ibn-ahmad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/nasr-ibn-ahmad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/nasr-ibn-ahmad.md}
 ---
-## Ringkasan
-Nasr ibn Ahmad al-Samani, penulis Transoxiana, meninggal pada tahun 289 H pada masa pemerintahan al-Mu'tadid, dan urusan ini diserahkan kepada saudaranya Ismail ibn Ahmad {cite:muruj-al-dhahab p.631-632}.
+
+## Ikhtisar
+Nasr ibn Ahmad al-Samani, penguasa al-Nahra timur, meninggal pada tahun 289 H selama masa pemerintahan al-Mu'tad, dan pemerintahan berpindah ke saudaranya Ismail ibn Ahmad {cite:muruj-al-dhahab p.631-632}.
 
 ## Novel Ibn al-Nadim
-Ibn al-Nadim menyebutkan bahwa ia memenjarakan al-Husayn ibn Ali al-Marwazi, pengkhotbah Ismailia, dan meninggal dalam penawanannya. Kemudian al-Nasafi menangkapnya, membawanya ke misi, dan mendendanya seratus sembilan belas ribu dinar dengan uang darah. Kemudian ia menyesal, mengungkapkan penyesalannya, dan meninggal {cite:fihrist-ibn-al-nadim p.266}.
+Ibn al-Nadim menceritakan bahwa ia memenjarakan al-Husayn ibn Ali al-Marwazi, misionaris Ismaili, dan bahwa ia meninggal di penjara. Kemudian al-Nasafi meyakinkannya dan mengintegrasikannya ke dalam misi, yang memaksanya membayar kompensasi atas kematian al-Marwadi: 119.000 dinar. Kemudian, al-Nasafi bertobat, menyatakan penyesalannya, dan meninggal dunia {cite:fihrist-ibn-al-nadim p.266}.

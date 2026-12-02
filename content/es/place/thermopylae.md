@@ -2,11 +2,11 @@
 id: place/thermopylae
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/thermopylae.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/thermopylae.md}
 ---
-## Visión general
-Pleiades describe las Termópilas como un paso estrecho que lleva de Tesalia a Lócride, escenario de una batalla decisiva de las guerras greco-persas en 480 a. C. {cite:pleiades 541140}
+## Sinopsis
+Las Pléyades describen las Termópilas como un paso estrecho que va de Tesalia a Lucerys, donde tuvo lugar una batalla decisiva de las Guerras Greco-Persas en el 480 a. C. {cite:pleiades 541140}
 
-## En el gazetario de Pleiades
-Pleiades, el gazetario abierto de lugares antiguos, enumera este lugar con el título «Thermopylae» (Pleiades n.º 541140), clasificado como fuerte y paso. Los nombres registrados allí incluyen «Thermopylae» (30 a. C. a 300 d. C.), «Thermopýlai» en escritura griega «Θερμοπύλαι» (550 a. C. a 300 d. C.) y «Thermopilai» (1700 a 2100 d. C.). {cite:pleiades 541140}
+## En el boletín de las Pléyades
+Índice Abierto de Lugares en el Mundo Antiguo, Pléyades. Enumera el yacimiento con el título «Termópilas» (Pléyades n.º 541140) y lo describe como una fortaleza y un paso. Los nombres que se enumeran allí incluyen «Termópilas» (30 a.C. a 300 d.C.), «Termápila» en alfabeto griego o «Θερμοπύλαι» (550 a. C. a 300 d.C.) y «Termopilai» (1700 a 2100 d.C.). {cite:pleiades 541140}

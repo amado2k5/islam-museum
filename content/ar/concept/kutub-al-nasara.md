@@ -1,16 +1,17 @@
 ---
 id: concept/kutub-al-nasara
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/kutub-al-nasara.md}
 ---
-## موجز
-ضبط ابن النديم في الفهرست أسفار النصارى وكتبهم. {cite:fihrist-ibn-al-nadim p. 57-58}
+## نظرة عامة
+ابن النديم في *المهر* يسجل كتب وكتابات المسيحيين. {cite:fihrist-ibn-al-nadim p. 57-58}
 
-## الأسفار
-يذكر الأناجيل الأربعة: متى ومرقس ولوقا ويوحنا، وكتاب الحواريين ويعرف ببراكسيس، ورسائل بولس وعددها أربع وعشرون. وكتباً في الأحكام منها كتب السينودس المغربي والمشرقي. {cite:fihrist-ibn-al-nadim p. 57-58}
+## الكتب
+يذكر الأناجيل الأربعة: متى، مرقس، لوقا، ويوحنا؛ سفر الرسل، المعروف بالعمل؛ ورسائل بولس، التي يبلغ عددها أربعة وعشرون. كما يذكر كتب القوانين، من بينها كتب المجامع الغربية والشرقية. {cite:fihrist-ibn-al-nadim p. 57-58}
 
 ## علماؤهم
-يسمي من علمائهم عبد يشوع بن بهرير، وكان مطران حران ثم الموصل. ويذكر ناقلين منهم فثيون، ويصفه بأنه أصح الناقلين نقلاً، وتاوما الرباوي، وأبا قرة أسقف الملكية بحران. {cite:fihrist-ibn-al-nadim p. 57-58}
+ويذكر من بين علمائهم عبد يشوع بن بحرير، الذي كان مطران حران ثم الموصل. ويذكر من بين مترجميهم فتحيون، الذي وصفه بأنه الأكثر دقة بين المترجمين، توما الرباوي، وأبو قرة، أسقف الحران الملكي في حران. {cite:fihrist-ibn-al-nadim p. 57-58}
 
-هذه قائمة ابن النديم كما وردت، وبعض الأسماء فيها تحتاج إلى مصدر إضافي.
+هذه قائمة ابن النديم كما تريد، وبعض الأسماء فيها تحتاج إلى مصدر إضافي.

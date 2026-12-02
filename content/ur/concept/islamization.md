@@ -2,12 +2,13 @@
 id: concept/islamization
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/islamization.md}
 ---
 
-## موجز
-اسلامی شکل وہ عمل ہے جس سے معاشرے اعتقاد اور اداروں میں اسلام کی طرف مائل ہوتے ہیں؛ کتبِ فتوح شہروں کے اسلام میں داخلے کا ذکر کرتی ہیں جبکہ علمی مطالعہ اسے تدریجی قرار دیتا ہے {cite:futuh-buldan-maarif-1407} {cite:bulliet-conversion-1979}۔
+## خلاصہ
+اسلامائزیشن معاشروں کو اسلام میں بدل دیتی ہے، گلے لگانے اور اداروں کے ذریعے؛ فتوحات کی کتابیں صوبوں کے اسلام میں داخلے کی شرائط کو ریکارڈ کرتی ہیں، اور علمی تحقیق اس تبدیلی کو تدریجی قرار دیتی ہے۔ {cite:futuh-buldan-maarif-1407} {cite:bulliet-conversion-1979}.
 
-## نقطہ ہائے نظر
-- **کلاسیکی مآخذ:** بلاذری کی فتوح البلدان امصار کے اہل کی صلح، جزئیہ اور اسلام میں داخلے کی تفصیل دیتی ہے {cite:futuh-buldan-maarif-1407}۔
-- **علمی نقطہ نظر:** بولیٹ کے مطابق اسلام قبول کرنے کا عمل صدیوں میں سماجی روابط سے تدریجاً ہوا، فتح کے دن نہیں {cite:bulliet-conversion-1979}۔
+## آراء
+- **کلاسیکی ذرائع:** البلاذوری نے زمینوں کی فتوحات میں صوبوں کے لوگوں کی امن، ان کی خراج اور اسلام قبول کرنے کا ذکر کیا ہے {cite:futuh-buldan-maarif-1407}.
+- **علمی تحقیق:** پولیٹ کا ماننا ہے کہ قبولیت صدیوں کے دوران سوشل نیٹ ورکس کے ذریعے آہستہ آہستہ ہوئی، فتح کے وقت ایک ساتھ نہیں {cite:bulliet-conversion-1979}.

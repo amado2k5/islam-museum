@@ -2,14 +2,14 @@
 id: concept/asma-al-hayy
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-hayy.md}
 ---
-
-## موجز
-الحي: حی — ہمیشہ زندہ، جو نہ مرے نہ مٹے۔ یہ ترمذی کی روایت میں اسمائے حسنیٰ کی گنتی کا نمبر 62 ہے {cite:jami-al-tirmidhi}؛ ابن قیم جوزیہ نے جلاء الافہام میں ان ناموں کی تشریح کا باب الگ کیا {cite:jala-afham-ibn-qayyim}۔
+## جائزہ
+زندہ — ابدی زندگی۔ یہ اللہ کے سب سے خوبصورت ناموں کی فہرست میں نمبر 62 پر ہے جو ابو حریرہ کی حدیث میں الترمذی میں آتی ہے {cite:jami-al-tirmidhi} ; ابن قیم الجوزیہ نے ان ناموں کی وضاحت کے لیے 'تفہیم کی وضاحت' سے ایک باب مختص کیا {cite:jala-afham-ibn-qayyim}.
 
 ## قرآن میں
-یہ نام قرآن کی آیات میں آیا ہے، ان میں: [[passage/quran-10-31|10:31]]، [[passage/quran-2-255|2:255]]، [[passage/quran-25-58|25:58]]، [[passage/quran-3-2|3:2]]، [[passage/quran-3-27|3:27]]، [[passage/quran-30-19|30:19]]، [[passage/quran-40-65|40:65]]، [[passage/quran-6-95|6:95]].
+یہ نام قرآن میں خاص طور پر درج ذیل میں آتا ہے: [[passage/quran-10-31|10:31]]، [[passage/quran-2-255|2:255]]، [[passage/quran-25-58|25:58]]، [[passage/quran-3-2|3:2]]، [[passage/quran-3-27|3:27]]، [[passage/quran-30-19|30:19]]، [[passage/quran-40-65|40:65]]، [[passage/quran-6-95|6:95]].
 
 ## سنت میں
-ابو ہریرہ کی روایت: «اللہ کے نامیران نام ہیں، سو کم ایک؛ جو انہیں یاد رکھے جنت میں داخل ہوگا» {cite:sahih-muslim}۔ ان روایات میں یہ نام آیا ہے: [[passage/muslim-0779|779]]، [[passage/muwatta-1-583|1.583]]، [[passage/muwatta-2-598|598]].
+ابو ہریرہ کہتے ہیں: "اللہ کے نام ننانوے ہیں — سو میں سے ایک نام؛ جو گنے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}. ان بیانات میں شامل ہیں جن میں اس نام کا ذکر ہے: [[passage/muslim-0779|779]]، [[passage/muwatta-1-583|1.583]]، [[passage/muwatta-2-598|598]].

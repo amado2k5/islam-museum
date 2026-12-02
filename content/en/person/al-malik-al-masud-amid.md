@@ -1,11 +1,12 @@
 ---
 id: person/al-malik-al-masud-amid
 lang: en
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/al-malik-al-masud-amid.md}
 ---
 ## Overview
-Al-Malik al-Mas'ud, lord of Amid; al-Malik al-Kamil besieged him in 630 and battered his city with mangonels, and seeing defeat he came out with a kerchief round his neck — al-Kamil pardoned him and took the city. {cite:shadharat-dhahab p. 135}
+al-Malik al-Mas'ud, lord of Amid; al-Malik al-Kamil besieged him in 630 and searched his city with mangons, and seeing his defeat, he came out with a handkerchief around his neck — al-Kamil pardoned him and took the city. {cite:shadharat-dhahab p. 135}
 
 ## His character
-Asked to surrender the fortresses he gave them all save the castle of Kayfa, for which al-Kamil tortured him with every kind of torment — he hated him; al-Mas'ud was dissolute, seizing free women by force until they found five hundred freeborn girls in his palace. {cite:shadharat-dhahab p. 135}
+When asked to hand over the fortresses, he gave them to all except the castle of Kayfa, for which al-Kamil tortured him with all kinds of torments — he hated him; al-Mas'ud was dissolved, forcibly seizing free women until they found five hundred free daughters born in his palace. {cite:shadharat-dhahab p. 135}

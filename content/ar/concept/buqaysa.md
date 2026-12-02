@@ -1,14 +1,16 @@
 ---
 id: concept/buqaysa
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/buqaysa.md}
 ---
 
 ## الماهية والاختيار
-الماهية: بوقيصا؛ وفي الهامش تعريفه باسم علمي {cite:canon-ibn-sina-print-v1 p.400}.
+يسميها الكتاب بقيسة، ويشير هامش المحرر إلى اسمها بشكل علمي لا يستخدم هنا {cite:canon-ibn-sina-print-v1 p.400}.
 
 ## الطبع والأفعال
-بارد {cite:canon-ibn-sina-print-v1 p.400}. جالٍ وفيه قبض، وفي غلاف ثمرته رطوبة {cite:canon-ibn-sina-print-v1 p.400}.
+بارد {cite:canon-ibn-sina-print-v1 p.400}. ينظف ويكون قابضا، وهناك رطوبة في قشرة ثماره {cite:canon-ibn-sina-print-v1 p.400}.
 
 ## المنافع بحسب الأعضاء
-الزينة: يجلو الوجه {cite:canon-ibn-sina-print-v1 p.400}. الجراح والقروح: يُجعل على الجرب المتقرّح مسحوقاً، ويلزق الجراحات لقبضه وجلائه، وخاصة قشر شجرته، ويُرش به وينطل بطبيخ أصله، وورقه على العظام المكسورة {cite:canon-ibn-sina-print-v1 p.400}. أعضاء النفض: قشرته الغليظة تسهّل البلغم إذا سُقي منه مقدار بماء بارد أو شراب ريحاني {cite:canon-ibn-sina-print-v1 p.400}.
+الجمال: يضيء الوجه {cite:canon-ibn-sina-print-v1 p.400}. الجروح والقروح: يطبق عليه مسحوق على الجرب المصاب بالقرحة ويلتصق بالجروح بسبب قابضه وتنظيفه، خاصة لحاء الشجرة. يرش على العظام المكسورة، وجذوره في الغلي، وكذلك أوراقه، على العظام المكسورة {cite:canon-ibn-sina-print-v1 p.400}. الأعضاء الإخراجية: لحاؤها السميك يطهر البلغم عندما يعطى منه في ماء بارد أو مشروب عطري؛ يتم حذف القياس {cite:canon-ibn-sina-print-v1 p.400}.

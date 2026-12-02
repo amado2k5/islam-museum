@@ -2,15 +2,16 @@
 id: person/umm-kurzan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/umm-kurzan.md}
 ---
-## خلاصہ
-ام کرزان بجیلہ قبیلے کی ایک خاتون۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+ام کرزان، باجیلا کی ایک خاتون {cite:futuh-buldan-maarif-1407}.
 
-## ربع السواد
-بلاذری روایت کرتے ہیں کہ ان کی قوم نے سواد کا ایک چوتھائی حصہ واپس کر دیا۔ انہوں نے جریر سے کہا کہ ان کے والد فوت ہو گئے ہیں اور ان کا حصہ سواد میں ثابت ہے، اس لیے وہ اسلام نہیں لائیں گی۔ {cite:futuh-buldan-maarif-1407}
+## السواد علاقہ
+البلداری کو یاد آیا کہ اس کے لوگوں نے صداد کا ایک چوتھائی حصہ ہتھیار ڈال دیا تھا۔ اس نے جریر کو بتایا کہ اس کے والد فوت ہو چکے ہیں اور اس کا حصہ صرف سیاہ فام تک محدود ہے، اور وہ سر تسلیم نہیں خم کرے گی {cite:futuh-buldan-maarif-1407}.
 
-جریر نے کہا کہ تمہاری قوم جواب دے چکی ہے۔ انہوں نے کہا کہ میں مسلمان نہیں ہوں گی جب تک تم مجھے ایک نرم رفتار اونٹنی پر نہ بٹھاؤ جس پر سرخ چادر ہو، اور میرے دونوں ہاتھ سونے سے نہ بھر دو۔ جریر نے ایسا ہی کیا۔ {cite:futuh-buldan-maarif-1407}
+گریر نے اسے بتایا کہ اس کے لوگ قبول کر چکے ہیں۔ اس نے کہا، "میں مسلمان نہیں بنوں گی جب تک تم مجھے فرمانبردار اونٹ پر سرخ چادر نہ پہنو گے، اور میرے ہاتھوں کو سونے سے نہ بھرو۔" اس نے ایسا کیا {cite:futuh-buldan-maarif-1407}.
 
-## ملاحظات برائے محققین
-کتاب کا صفحہ ڈیٹا میں درج نہیں؛ مزید ماخذ درکار ہے۔
+## محققین کے لیے نوٹس
+- کتاب کا صفحہ ڈیٹا میں ذکر نہیں ہے۔ پورٹل کے لیے اضافی ماخذ درکار ہے۔

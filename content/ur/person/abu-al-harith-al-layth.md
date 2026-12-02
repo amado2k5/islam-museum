@@ -2,12 +2,13 @@
 id: person/abu-al-harith-al-layth
 lang: ur
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-al-harith-al-layth.md}
 ---
 ## خلاصہ
 
-ابو الحارث لیث بن خالد بغدادی، [[person/al-kisai|کسائی]] کی قراءت کے دو راویوں میں سے ایک ہیں؛ دوسرے [[person/abu-umar-al-duri|دوری]] ہیں۔ 240ھ میں فوت ہوئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 183}
+ابو الحراس اللیت ابن خالد البغدادی، [[person/al-kisai|الکسائی]] لیگ کے ساتھ [[person/abu-umar-al-duri|ایک ساتھ پڑھنے کے راوی]] وہ ان میں سے ایک تھا۔ وہ سال 240 ہجری میں وفات پا گئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 183}
 
-## ان کا مقام
+## حیثیت
 
-ابن الجزری انہیں ثقہ، قراءت پر قائم، ضابط اور محقق کہتے ہیں اور دانی کا قول نقل کرتے ہیں کہ وہ کسائی کے بڑے ساتھیوں میں سے تھے۔ {cite:nashr-dahman-damascus-1345-v1 p. 183} ان سے محمد بن یحییٰ ⁦(م 288ھ)⁩ نے قراءت لی، جنہیں دانی نے ابو الحارث کے شاگردوں میں سب سے جلیل کہا۔ {cite:nashr-dahman-damascus-1345-v1 p. 183}
+ابن الجزاری کہتے ہیں کہ انہوں نے اسے قابل اعتماد، رد اور دلچسپی کے ساتھ پڑھا، اور وہ حافظ الدانی کو القصی کے سب سے نمایاں صحابہ میں شمار کرتے ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 183} محمد ابن یحییٰ، جو 288 ہجری میں وفات پا گئے، نے یہ ہنر ان سے حاصل کیا، اور الدانی نے انہیں ابو الحاریت کا سب سے نمایاں ساتھی قرار دیا۔ {cite:nashr-dahman-damascus-1345-v1 p. 183} ابن الجزاری کے مطابق، الکیسی کی روایت میں پابندیاں الدوری کی روایت کے بعد دوسری سیریز ہیں۔

@@ -1,13 +1,14 @@
 ---
 id: person/jalaluddin-surkh-posh-bukhari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jalaluddin-surkh-posh-bukhari.md}
 ---
 ## موجز
 
-سيد جلال الدين حسين النقوي البخاري، المعروف بسرخ بوش أي «لابس الأحمر» لأنه كان يلبس عباءة حمراء، وليٌّ صوفي وُلد في بخارى سنة 595 هـ، وينتهي نسب أسرته إلى بخارى التي اشتُق منها لقب البخاري.{cite:wikipedia-jalaluddin-surkh-posh-bukhari-en} ولما اجتاح المغول بلاد المسلمين هاجر جلال الدين من بخارى، فمرّ بملتان سنة 1237م وفيها أُدخل في الطريقة السهروردية وعُيّن خليفة لبهاء الدين زكريا، ثم أُرسل داعية إلى بكّر ومنها إلى أوج.{cite:khan-constructing-islam-on-the-indus-2016} وتختلف المصادر في سنة مولده الميلادية: فالترجمة الأسرية تجعله سنة 595 هـ وتقابلها ويكي بيانات بسنة 1199م، ويجعلها خان سنة 1198م، وتذكر مراجع أقدم سنة 1192م، أما التواريخ الواردة في بعض القوائم (1244–1350) فلا تطابق أي ترجمة معروفة، وسنة 1244 هي في الحقيقة سنة استقراره في أوج.{cite:wikidata-jalaluddin-surkh-posh-bukhari}{cite:khan-constructing-islam-on-the-indus-2016}
+السيد جلال الدين حسين النقوي البخاري، المعروف باسم سورخ بوش — "يرتدي الأحمر"، نسبة إلى العباءة الحمراء التي اعتاد ارتداها — كان ولي صوفيا ولد في بخارى عام 595 ه، واسم عائلته مأخوذ من مدينة مولده.{cite:wikipedia-jalaluddin-surkh-posh-bukhari-en} هربا من الغزو المغولي، وصل إلى ملتان عام 1237، حيث تم قبوله في طائفة سهروردي، وعين نائبا لبهاؤد الدين زكريا، وأرسل للوعظ في بهكار ثم في أوتش.{cite:khan-constructing-islam-on-the-indus-2016} تنقسم المصادر حول سنة ميلاده حسب الحساب المسيحي: حيث يترجم ويكيداتا إلى 595 ه، وخان يعطي 1198، والكتب المرجعية الأقدم تذكر 1192، بينما التواريخ الواردة في بعض القوائم (1244–1350) لا تطابق السيرة الذاتية على الإطلاق — 1244 هو في الواقع عام استقراره في أوتش.{cite:wikidata-jalaluddin-surkh-posh-bukhari}{cite:khan-constructing-islam-on-the-indus-2016}
 
-استقر جلال الدين في أوج سنة 1244م فجعلها مركزًا للسهروردية في السند وجنوب البنجاب، ويُعدّ من رواد الطريقة في شبه القارة ومؤسس فرعها الجلالي المنسوب إليه.{cite:wikipedia-jalaluddin-surkh-posh-bukhari-en} قضى حياته في الترحال والدعوة، فأسلمت على يديه قبائل مثل السومرو والسما والتشادهار والسيال وغيرها من قبائل السند والبنجاب.{cite:wikipedia-jalaluddin-surkh-posh-bukhari-en} وبقيت أوج بعده مقرًّا لذريته من السادة البخارية، وفيها ضريحه ومسجده المدرجان منذ سنة 2004 في القائمة التمهيدية لمواقع التراث العالمي لليونسكو.{cite:wikipedia-jalaluddin-surkh-posh-bukhari-en}
+استقر في أوتش عام 1244 وجعلها مركزا للسهروردي للسند، وجنوب البنجاب؛ يعتبر من رواد الرهبنة في شبه القارة ومؤسس فرعها الجلالي الذي سمي باسمه.{cite:wikipedia-jalaluddin-surkh-posh-bukhari-en} قضى حياته في السفر كمبشر، ويقال إن قبائل مثل سومرو، ساما، تشادار وسيال قبلت الإسلام من خلاله.{cite:wikipedia-jalaluddin-surkh-posh-bukhari-en} ظل أوش مقر لأحفاد سيده البخاريين، وقبره ومسجده هناك مدرجا في قائمة التراث العالمي المؤقتة لليونسكو منذ عام 2004.{cite:wikipedia-jalaluddin-surkh-posh-bukhari-en}
 
-كان ابنه أحمد كبير أصغر أبنائه وخليفته المختار، ومن أحمد كبير جاء حفيده مخدوم جهانيان جهانكشت الذي صار أشهر شيوخ خط أوج السهروردي في القرن الثامن الهجري.{cite:wikipedia-jahaniyan-jahangasht-en} توفي جلال الدين في أوج، وتجعل الترجمة الأسرية وفاته في 19 جمادى الأولى سنة 690 هـ الموافق 20 مايو 1291م، وتوافق ويكي بيانات على سنة 1291م.{cite:wikidata-jalaluddin-surkh-posh-bukhari}
+كان ابنه الأصغر، أحمد كبير، هو خليفته المختار، ومن خلال أحمد كبير أصبح حفيده مخدوم جهانيان جهانغشت أبرز شيخ سهروردي في سلالة أوخ في القرن التالي.{cite:wikipedia-jahaniyan-jahangasht-en} توفي في أوخ؛ تقاليد السيرة الذاتية للعائلة تذكر 19 جمادة الأوال 690 ه، 20 مايو 1291، وتوافق ويكيداتا على 1291.{cite:wikidata-jalaluddin-surkh-posh-bukhari}

@@ -1,14 +1,16 @@
 ---
 id: concept/hajar-al-yahud
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/hajar-al-yahud.md}
 ---
 
 ## الماهية
-كالجوز الصغير إلى طول يسير، يقطعها خطوط تأتي من طرفها، وخطوط أخرى معارضة لها متوازية، فيتقاطع ويبقى منها كالتفاليس الصغار لامعة. {cite:canon-ibn-sina-print-v1 p.495}
-وحسب حاشية المحقّق هو الزيتون الإسرائيلي. {cite:canon-ibn-sina-print-v1 p.495}
+مثل جوزة صغيرة، ممدودة قليلا؛ تبدأ الخطوط من نهايتها، وتعارضه خطوط موازية أخرى؛ تتقاطع، وتبقى شظايا صغيرة لامعة. {cite:canon-ibn-sina-print-v1 p.495}
+تشير ملاحظة المحرر إلى أنه الزيتون الإسرائيلي. {cite:canon-ibn-sina-print-v1 p.495}
 
 ## المنافع بحسب الأعضاء
-أعضاء الغذاء: يُضعف المعدة ولا يوافقها، ويُسقط الشهوة. {cite:canon-ibn-sina-print-v1 p.495}
-أعضاء النفض: ينفع من حصاة الكلية ويخرجها، ويُشرب بماء حار، والشربة متروكة. وادّعى قوم أنه ينفع من حصاة المثانة وليس كذلك، ويُقال إنه يقطع دم المقعدة. {cite:canon-ibn-sina-print-v1 p.495}
+الأعضاء الهضمية: هذا يضعف المعدة، غير مناسب لذلك، ويثبط الشهية. {cite:canon-ibn-sina-print-v1 p.495}
+الأعضاء الإخراجية: تؤخذ في ماء ساخن، تساعد في إزالة حصى الكلى؛ الجرعة غير محددة. يدعي البعض أنها تساعد في إزالة حصى المثانة، وهذا غير صحيح؛ ويقال إنها توقف النزيف الشرجي. {cite:canon-ibn-sina-print-v1 p.495}
 

@@ -2,13 +2,15 @@
 id: person/roderick
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/roderick.md}
 ---
-## خلاصہ
-لذریق، اندلس میں قوطیوں کا بادشاہ، جیسا کہ الصلابی نے بیان کیا {cite:salabi-umayyad-state-2020 p.69}.
 
-## فتح کا دن
-کتاب ذکر کرتی ہے کہ جب اسلامی حملے کی خبر پہنچی تو وہ بشکنس سے لڑائی میں مصروف تھا، اس لیے تیزی سے واپس آیا تاکہ اسے روکے۔ غطیشہ کے بیٹے اور ان کے ساتھی جنگ میں اس کا ساتھ چھوڑ گئے {cite:salabi-umayyad-state-2020 p.69}.
+## جائزہ
+روڈریک، اندلسیا کے وزیگوٹھوں کا بادشاہ، جیسا کہ النصربی نے ذکر کیا {cite:salabi-umayyad-state-2020 p.69}.
 
-## انجام
-وہ وادیِ لکہ میں ہلاک ہوا، اور روایات ڈوبنے اور قتل ہونے کے بارے میں مختلف ہیں {cite:salabi-umayyad-state-2020 p.69}. کتاب اس کے دورِ حکومت کی تاریخیں نہیں دیتی: اضافی ماخذ درکار ہے۔
+## یوم فتح
+کتاب میں کہا گیا ہے کہ وہ باسکوں کے خلاف لڑائی میں مصروف تھا جب اسلامی حملے کی خبر اسے ملی، اس لیے وہ فورا واپس آیا تاکہ اسے پسپا کر سکے۔ ذکر ہے کہ گھچا کے بیٹے اور ان کے ساتھ آنے والے لڑائی کے دوران اسے چھوڑ گئے {cite:salabi-umayyad-state-2020 p.69}.
+
+## ان کی تقدیر
+وہ گواڈالیا وادی میں انتقال کر گئے، اور روایات ڈوبنے اور قتل کے درمیان مختلف ہیں {cite:salabi-umayyad-state-2020 p.69}. کتاب میں ان کے دور حکومت کی تاریخوں کا ذکر نہیں ہے؛ ایک اضافی ماخذ کی ضرورت ہے۔

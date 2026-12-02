@@ -2,15 +2,15 @@
 id: concept/asma-al-tawwab
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/asma-al-tawwab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/asma-al-tawwab.md}
 ---
 
-## Visión general
-at-Tawwab — El que acepta el arrepentimiento. Es el nombre número 80 en la enumeración de los nombres más hermosos de Dios en el hadiz de Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya dedicó un capítulo de Jala' al-Afham a explicar estos nombres {cite:jala-afham-ibn-qayyim}.
+## Resumen
+Al-Tawwab (Al-Tawwab): Aquel que acepta el arrepentimiento de sus siervos que vienen a arrepentirse, sin importar cuántas veces se den marcha atrás. Al-Tirmidhi's {cite:jami-al-tirmidhi} Ocupa el puesto 80 en la lista de los Nombres Más Bellos de Alá mencionados en los hadices de Abu Huraira. Ibn Qayyim al-Jawziyyah explicó estos nombres usando 'Jala' al-Afham {cite:jala-afham-ibn-qayyim} Dedicó una sección en su obra titulada.
 
 ## En el Corán
-El nombre aparece en el Corán, entre ellos: [[passage/quran-2-128|2:128]], [[passage/quran-2-160|2:160]], [[passage/quran-2-37|2:37]], [[passage/quran-2-54|2:54]], [[passage/quran-9-104|9:104]], [[passage/quran-9-118|9:118]].
+El sustantivo aparece en las siguientes líneas: [[passage/quran-2-128|2:128]], [[passage/quran-2-160|2:160]], [[passage/quran-2-37|2:37]], [[passage/quran-2-54|2:54]], [[passage/quran-9-104|9:104]], [[passage/quran-9-118|9:118]].
 
-## En la Sunna
-Abu Hurayra informa: 'Dios tiene noventa y nueve nombres, cien menos uno; quien los enumere entrará en el Paraíso' {cite:sahih-muslim}.
+## Anual
+Está narrado en un hadiz por Abu Huraira: "En efecto, Alá tiene noventa y nueve nombres, excepto uno, cientos de nombres; quien cuente entrará en el Paraíso." {cite:sahih-muslim}.

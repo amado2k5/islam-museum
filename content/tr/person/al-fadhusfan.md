@@ -2,8 +2,8 @@
 id: person/al-fadhusfan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-fadhusfan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-fadhusfan.md}
 ---
 ## Özet
 İsfahanlı Marzban'ı Al-Fadosfan, yaşlı bir şeyh. Al-Baladhuri'ye göre İbn Badel ile çağdaştı. {cite:futuh-buldan-maarif-1407}

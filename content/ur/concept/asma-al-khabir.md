@@ -2,14 +2,15 @@
 id: concept/asma-al-khabir
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-khabir.md}
 ---
 
-## موجز
-الخبير: خبیر — جو امور کے باطن اور باریکیوں سے واقف ہو۔ یہ ترمذی کی روایت میں اسمائے حسنیٰ کی گنتی کا نمبر 31 ہے {cite:jami-al-tirmidhi}؛ ابن قیم جوزیہ نے جلاء الافہام میں ان ناموں کی تشریح کا باب الگ کیا {cite:jala-afham-ibn-qayyim}۔
+## خلاصہ
+الخبیر: وہ جو ہر چیز کے اندرونی اور باریک پہلوؤں کو جانتا ہے۔ وہ ابو ہریرہ کے حدیث الترمذی میں اللہ کے سب سے خوبصورت ناموں کی فہرست میں اکتیس واں نام ہے {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے "جلال الافام" میں ان ناموں کی وضاحت کے لیے ایک باب وقف کیا ہے {cite:jala-afham-ibn-qayyim}.
 
 ## قرآن میں
-یہ نام قرآن کی آیات میں آیا ہے، ان میں: [[passage/quran-34-1|34:1]]، [[passage/quran-6-103|6:103]]، [[passage/quran-6-18|6:18]]، [[passage/quran-6-73|6:73]]، [[passage/quran-66-3|66:3]]، [[passage/quran-67-14|67:14]].
+یہ نام آیات میں آتا ہے، جن میں شامل ہیں: [[passage/quran-34-1|34:1]], [[passage/quran-6-103|6:103]], [[passage/quran-6-18|6:18]], [[passage/quran-6-73|6:73]], [[passage/quran-66-3|66:3]], [[passage/quran-67-14|67:14]].
 
 ## سنت میں
-ابو ہریرہ کی روایت: «اللہ کے نامیران نام ہیں، سو کم ایک؛ جو انہیں یاد رکھے جنت میں داخل ہوگا» {cite:sahih-muslim}۔
+انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.

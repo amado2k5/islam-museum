@@ -1,14 +1,15 @@
 ---
 id: concept/canon-urine-resembling-an-organ-and-mixed-parts
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-urine-resembling-an-organ-and-mixed-parts.md}
 ---
 ## موجز
-يختم ابن سينا الفصل الثالث بأن البول الذي يشبه لون عضو دوامه يدل على علة بذلك العضو، وبذكر الغيم والدخان في أسفله، وبالفرق بين الخام والمدة بالنتن، وبحال المختلف الأجزاء {cite:canon-ibn-sina-print-v1 p.192}.
+يختتم ابن سينا الفصل الثالث بالقول إن البول الذي يشبه لون العضو، وإن كان دائما، يظهر مرضا في ذلك العضو، سواء بسبب السحابة أو الدخان في الجزء السفلي منه، والتمييز بين المادة الخام والصديد بالرائحة، وحالة البول المختلط {cite:canon-ibn-sina-print-v1 p.192}.
 
-## العضو والغيم
-والبول الذي يشبه لون عضو ما فإن دوامه يدل على علة بذلك العضو. قال بعضهم إنه إذا كان في أسفل البول شبيه بغيم أو دخان طال المرض، وإن كان في جميع المرض أنذر بموت. والخام يفارق المدة بالنتن {cite:canon-ibn-sina-print-v1 p.192}.
+## العضو والسحابة
+البول الذي يشبه لون عضو ما، إذا استمر، يظهر مرضا في ذلك العضو. قال البعض إنه عندما يكون شيء مثل سحابة أو دخان في الجزء السفلي من البول، يكون المرض طويلا، وإذا استمر طوال المرض فإنه يحذر من الموت. المادة الخام تخبر من الصيح برائحة العطر {cite:canon-ibn-sina-print-v1 p.192}.
 
-## المختلف الأجزاء
-والبول المختلف الأجزاء كلما كانت الأجزاء الكبار فيه أكثر دل على أن عمل الطبيعة فيه أنفذ والطبيعة أقدر والمسام أشد انفتاحاً {cite:canon-ibn-sina-print-v1 p.192}.
+## بول من أجزاء مختلطة
+كلما زادت الأجزاء الكبيرة في البول من الأجزاء المختلطة، أظهر أن عمل الطبيعة فيه أكثر اختراقا، والطبيعة أكثر قدرة، والمسام أكثر انفتاحا {cite:canon-ibn-sina-print-v1 p.192}.

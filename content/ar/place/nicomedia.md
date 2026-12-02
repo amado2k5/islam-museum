@@ -1,11 +1,12 @@
 ---
 id: place/nicomedia
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/nicomedia.md}
 ---
-## موجز
-تفيد بليادس بأن نيقوميديا تأسست سنة 712/711 ق م مستعمرة ميغارية باسم أستاكوس، ثم أعاد بناءها نيقوميدس الأول ملك بيثينيا سنة 264 ق م، وكانت مركزًا إداريًا مهمًا في الإمبراطورية الرومانية. {cite:pleiades 511337}
+## نظرة عامة
+يقول الثريا إن نيكوميديا تأسست في 712/711 قبل الميلاد كمستعمرة ميغارية تدعى أستاكوس، وأعاد نيكوميدس الأول ملك بيثينيا بناؤها في 264 قبل الميلاد، وكانت مركزا إداريا هاما للإمبراطورية الرومانية. {cite:pleiades 511337}
 
 ## في فهرس بليادس
-يدرج هذا الموضع بعنوان «Nicomedia» ورقمه 511337، ويصنفه مستوطنة، مع نشاط موثق من 330 ق م إلى 640 م. ومن الأسماء المسجلة فيه «Nikomēdeia, Nikomedeia, Nikomedia» من 1200 ق م إلى 1918 م، و«Kocaeli, Kodjaeli, Kodja-Eli, Koja-Eli» من 1918 إلى 2000 م. {cite:pleiades 511337}
+الثريا، السجل المفتوح للأماكن القديمة، يدرج هذا المكان تحت عنوان «نيقوميديا» ⁦(الثريا رقم 511337)⁩، مصنفا كمستوطنة، مع توثيق نشاط من 330 قبل الميلاد إلى 640 ميلادي. تشمل الأسماء المسجلة هناك «نيكوميديا، نيكوميديا، نيكوميديا» ⁦(1200 قبل الميلاد إلى 1918 ميلادي)⁩ و«كوجايلي، كودجيلي، كودجا-إيلي، كوجا-إيلي» ⁦(1918 إلى 2000 ميلادي)⁩. {cite:pleiades 511337}

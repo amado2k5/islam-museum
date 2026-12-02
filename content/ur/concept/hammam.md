@@ -2,12 +2,13 @@
 id: concept/hammam
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/hammam.md}
 ---
-## خلاصہ
-«حمام» عام پانی کا گھر ہے۔ یہاں البیانات بصرہ کے پہلے حماموں کا ذکر کرتی ہیں۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+*باتھ* عوامی غسل خانہ ہے۔ یہاں کے اعداد و شمار بصرہ کے پہلے غسل خانوں کا احاطہ کرتے ہیں۔ {cite:futuh-buldan-maarif-1407}
 
-## بصرہ کے حمام
-بصرہ میں سب سے پہلا حمام عبداللہ بن عثمان بن ابی العاص الثقفی کا بنایا گیا۔ دوسرا زیاد کے غلام فیل کا، اور تیسرا بلالاباد میں مسلم بن ابی بکرہ کا۔ {cite:futuh-buldan-maarif-1407}
+## بصرہ حمام
+بصرہ میں تعمیر ہونے والا پہلا حمام عبداللہ ابن عثمان ابن ابی العاص الثقافی کا غسل خانہ تھا۔ دوسرا حمام فل تھا، جو زیاد کا نمائندہ تھا۔ تیسرا حمام مسلم ابن ابی بکرا کا حمام تھا جو بلال آباد میں تھا۔ {cite:futuh-buldan-maarif-1407}
 
-اور بصرہ ایک زمانے تک صرف یہی حمام رکھتا تھا، اور وہ بغیر والیوں کی اجازت کے نہیں بنائے جاتے تھے۔ پھر انہوں نے ایک جماعت کو اجازت دی تو وہ بہت ہو گئے۔ {cite:futuh-buldan-maarif-1407}
+بصرہ طویل عرصے تک صرف انہی غسل خانوں کے ساتھ رہا، اور یہ صرف حکمرانوں کی اجازت سے تعمیر کیے جا سکتے تھے۔ پھر کئی لوگوں کو اجازت دی گئی، اور وہ بڑھ گئے۔ {cite:futuh-buldan-maarif-1407}

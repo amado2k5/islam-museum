@@ -2,17 +2,12 @@
 id: building/souk-al-ghazal-mosque-constantine
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023, printed pp. 230"
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/souk-al-ghazal-mosque-constantine.md}
 ---
 ## جائزہ
-مسجد سوق الغزل [[place/constantine|قسنطینہ]] میں، جو مصنف کے بقول 1519ء میں فتح ہوا، بے کے تاریخی محل کے پہلو میں ہے۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} اس کے کتبے کے مطابق یہ 1731ء میں کلیانی حسین بے نے بنوائی۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
+اسپننگ مارکیٹ مسجد تاریخی البکی محل کے ساتھ واقع ہے۔ [[place/constantine|کانسٹنٹائن]]، جس کے بارے میں مصنف کہتا ہے کہ 1519 میں اس پر حملہ ہوا تھا۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} اس کے کتبے کے مطابق، اسے کلیانی حسین بے نے 1731 میں تعمیر کروایا تھا۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
 
-## کتبہ اور تبدیلی
-13 اکتوبر 1837ء کے فرانسیسی قبضے کے بعد مسجد نوتر دام گرجا بن گئی، اور اس کا کتبۂ تعمیر اتار کر بے کے محل کے ایک کمرے کی دیوار میں لگا دیا گیا۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} مصنف اسے سنگِ مرمر میں سیسہ ڈال کر بنائے گئے قدیم ترین اور خوب صورت ترین کتبوں میں اور شہر کا قدیم ترین سنگی کتبہ شمار کرتے ہیں۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} الجزائر کی آزادی کے بعد یہ پھر مسجد بنی اور آج نماز کے لیے کھلی ہے۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
+## کندہ کاری اور تبدیل شدہ
+فرانسیسی قبضے کے بعد 13 اکتوبر 1837 کو مسجد نوتر-دام چرچ بن گئی، اور بنیاد کی تحریر ہٹا کر البی پیلس کے ایک کمرے کی دیوار میں نصب کر دی گئی۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} مصنف اسے سیسے کو سنگ مرمر میں کاسٹ کر کے بننے والی قدیم ترین اور شاندار کندہ کاری میں سے ایک اور شہر کی سب سے قدیم پتھر کی کندہ کاری قرار دیتا ہے۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} الجزائر کی آزادی کے بعد، یہ دوبارہ مسجد بن گئی اور آج تک نماز کے لیے کھلی ہے۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}

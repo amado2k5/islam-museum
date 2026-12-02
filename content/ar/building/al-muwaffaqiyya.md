@@ -1,12 +1,13 @@
 ---
 id: building/al-muwaffaqiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/al-muwaffaqiyya.md}
 ---
 
 ## موجز
-الموفقية: المدينة العسكرية التي أنشأها أبو أحمد الموفق مقابل مدينة صاحب الزنج «المختارة» سنة سبع وستين ومائتين حين علم أن الحرب لا بد لها من المصابرة. {cite:muntazam-ibn-al-jawzi p. 59-60}
+الوفقية: المدينة العسكرية التي أسسها أبو أحمد الموفاق مقابل مدينة زعيم الزنج، المسماة "المختارة"، في عام 267 ه، عندما أدرك أن الحرب ستتطلب الصبر. {cite:muntazam-ibn-al-jawzi p. 59-60}
 
 ## المشهد
-جهّز الموفق التجار إليها فاتُّخذت بها الأسواق، وبنى فيها الجامع، واتُّخذت بها دور الضرب فضُربت الدنانير والدراهم، وأُجري للناس العطاء — فصارت مدينةً بسكّة وخطبة. ومنها انطلقت حملة أبي أحمد في ذي الحجة إلى مدينة القوم حين غلبوا على ركن من أركانها وأحرقوا منجانيق السور. {cite:muntazam-ibn-al-jawzi p. 59-60}
+أرسل الموافق التجار هناك، وأقامت الأسواق. بنى فيه المسجد الجماعي، وأقيمت دور سك العملة حيث كانت تضرب الدينار والدرهم. وكانت تصرف المخصصات للشعب، وأصبح المكان مدينة لها عملات نقدية وخطبة جمعة خاصة بها. ومن هناك شن أبو أحمد حملته في ذو الحجة ضد مدينة الزنج، عندما استولوا على زاوية منها وأحرقوا آلات الحصار على جدارها. {cite:muntazam-ibn-al-jawzi p. 59-60}

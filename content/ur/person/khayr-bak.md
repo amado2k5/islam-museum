@@ -2,12 +2,14 @@
 id: person/khayr-bak
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/khayr-bak.md}
 ---
-## خلاصہ
-امیر خائر بیگ، قانصوہ الغوری کے ایک بڑے جرکسی امیر تھے۔ ابن العماد اپنی کتاب «شذرات الذہب» میں ذکر کرتے ہیں کہ ان کی سازش سنہ 922 ہجری میں مرج دابق پر غوری کے لشکر کی شکست کا سبب بنی، کیونکہ وہ معرکے میں سلطان سلیم کی طرف جھک گئے۔ {cite:shadharat-dhahab p. 531}.
 
-یہ خبر ایک ہی ماخذ کے مطابق ہے، اس کے لیے ایک اضافی ماخذ درکار ہے۔
+## جائزہ
+امیر خیر بیک، جو غوری کے مشورے میں ایک عظیم سرکاسی شہزادہ تھا۔ ابن العماد نے *شذرۃ الظہب* میں ذکر کیا ہے کہ 922 ہجری میں مرج دبق میں غوری فوج کی شکست کی سازش تھی، کیونکہ اس جنگ کے دوران وہ سلطان سلیم کا ساتھ دے چکا تھا۔ {cite:shadharat-dhahab p. 531}
 
-## مصر کی حکومت
-صلابی خائر بک کو ان مملوک سرداروں میں شمار کرتا ہے جو سلیم کے لشکر میں شامل ہونے اور عثمانی دائرے میں حکومت چلانے کے پکے ارادے رکھتے تھے؛ فتح کے بعد سلیم نے اسے مصر کی حکومت سونپی {cite:dawlat-uthmaniyya-salabi p. 188}۔
+رپورٹ ایک واحد ماخذ پر مبنی ہے اور اس کے لیے ایک اضافی ماخذ درکار ہے۔
+
+## مصر پر کنٹرول
+السلبی خیر بیک کو مملوک رہنماؤں میں شمار کیا جاتا ہے جو سلیم کی فوج میں شامل ہونے اور عثمانی نظام میں اقتدار حاصل کرنے کے لیے پرعزم تھے؛ فتح کے بعد، سلیم نے مصر کا کام اسے سونپا {cite:dawlat-uthmaniyya-salabi p. 188}.

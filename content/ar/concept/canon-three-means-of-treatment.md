@@ -1,11 +1,12 @@
 ---
 id: concept/canon-three-means-of-treatment
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-three-means-of-treatment.md}
 ---
 ## موجز
-يفتتح ابن سينا الفن الرابع، وهو في وجوه المعالجات بحسب الأمراض الكلية في اثنين وثلاثين فصلاً، بفصل كلي في العلاج، فيقرر أن العلاج يتم بثلاثة أشياء: التدبير والتغذية، واستعمال الأدوية، واستعمال أعمال اليد {cite:canon-ibn-sina-print-v1 p.267}.
+يفتتح ابن سنة الفن الرابع، حول طرق علاج الأمراض ككل، في اثنين وثلاثين فصلا، بفصل عام عن العلاج: يكتمل العلاج بثلاثة أشياء: النظام الغذائي والتغذية، واستخدام المخدرات، واستخدام اليدين {cite:canon-ibn-sina-print-v1 p.267}.
 
-## التدبير والغذاء
-يريد بالتدبير النظر في الأسباب الضرورية المعدودة التي تجري بها العادة، والغذاء من جملتها. وأحكام التدبير من جهة الكيفية مناسبة لأحكام الأدوية، لكن للغذاء أحكاماً تخصه في باب الكمية، لأن الغذاء قد يمنع وقد يقلل وقد يعدل وقد يزاد فيه {cite:canon-ibn-sina-print-v1 p.267}.
+## النظام الغذائي والطعام
+ويقصد بالنظام الانتباه إلى الأسباب الضرورية المعسوبة التي تحدث في سياق العادة، والطعام هو أحد هذه الأسباب الطبيعية. قواعد النظام من حيث الجودة تتوافق مع قواعد الأدوية، لكن للطعام قواعد خاصة به فيما يتعلق بالكمية، حيث يمكن حجب الطعام أو تقليله أو الحفاظ عليه معتدلا أو زيادة {cite:canon-ibn-sina-print-v1 p.267}.

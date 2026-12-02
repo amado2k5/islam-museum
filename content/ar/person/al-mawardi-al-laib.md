@@ -1,16 +1,17 @@
 ---
 id: person/al-mawardi-al-laib
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mawardi-al-laib.md}
 ---
-## موجز
-الماوردي اللاعب لاعب شطرنج كان مقدماً عند الخليفة المكتفي {cite:muruj-al-dhahab p. 677}. لا يُعرف اسمه الكامل من البيانات.
+## نظرة عامة
+المعاوردي اللاعب، لاعب الشطرنج الذي كان مفضلا من قبل الخليفة المقتفي. {cite:muruj-al-dhahab p. 677} اسمه الكامل غير معروف من البيانات.
 
 ## المباراة
-ذُكر لدى المكتفي أن أبا بكر الصولي جيد اللعب، فلعب مع الماوردي بحضرته. ويصف المسعودي ميل المكتفي إلى الماوردي وأنه قدّم الألفة على نصرة الصولي {cite:muruj-al-dhahab p. 677}.
+ذكر للمكتفي أن أبو بكر السلي كان لاعبا جيدا، فلعب مع الموردي في حضوره. يصف المسعودي ميل المكتافي نحو الموردي، وأنه كان يضع الصداقة قبل دعم السولي. {cite:muruj-al-dhahab p. 677}
 
-لما اتصل اللعب غلبه الصولي غلباً شديداً، فعدل المكتفي عن هواه. وقال له: صار ماء وردك بولاً {cite:muruj-al-dhahab p. 677}.
+عندما استمرت اللعبة، ضربه السلي بقوة، فاستدار المقتفي من فضله. قال له: "ماء الورد الخاص بك أصبح بولا." {cite:muruj-al-dhahab p. 677}
 
 ## ملاحظات للباحثين
-- لا يوجد غير هذا الخبر الواحد؛ وبقية سيرته تحتاج إلى مصدر إضافي.
+- لا يوجد تقرير آخر سوى هذا؛ بقية حياته تحتاج إلى مصدر إضافي.

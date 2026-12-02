@@ -2,9 +2,13 @@
 id: place/qantarat-al-sayf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-en-2026-12-01, source: content/ar/place/qantarat-al-sayf.md}
 ---
-## Overview
-Al-Idrisi says that it is two days from Mardah to the bridge of al-Sayf. He calls it one of the wonders of the earth: a strong fortress stands on the bridge itself, and its people shelter within it. The bridge cannot be taken by fighting except through its gate. {cite:nuzhat-al-mushtaq-2002 p.546}
+## Summary
+The Sword Bridge is a great bridge and a strong fortress protecting it, and Al-Idrisi considers it one of the wonders of the earth.
 
-From the bridge to Qurriya is two light stages. Qurriya is a city in Roman territory with a strong wall, one of the most secure strongholds and finest dwellings, with good gardens and estates. Most of its fruit is grapes and fig trees. {cite:nuzhat-al-mushtaq-2002 p.547}
+## Details
+Al-Idrisi mentions that it takes two days from Mardah to the Sword Bridge, describing it as one of the wonders of the earth because it is a strong fortress on the same bridge, and its people are fortified there. Fighting only takes the bridge from its gate. {cite:nuzhat-al-mushtaq-2002 p.546}
+
+From Qantarat Al-Seif to the city of Quriya, there are two light stages. Quriya is a city under Roman rule, with a strong wall, one of the strongest strongholds and finest houses, and it has gardens and good gardens. Its most fruits are vines and fig trees. From Quriya to Qamariya is four days. Qalamriya is a city on a round mountain with three gates. It is on the Mandiq River, whose course connects to the sea, and at its mouth is the fortress of Mont Mayor. It has wells on the river, many vineyards and gardens, many crops, and its people were people of Shawka in the Romans. {cite:nuzhat-al-mushtaq-2002 p.547} {cite:nuzhat-al-mushtaq-2002 p.547}

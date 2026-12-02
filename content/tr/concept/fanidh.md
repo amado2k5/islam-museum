@@ -2,27 +2,27 @@
 id: concept/fanidh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/fanidh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/fanidh.md}
 ---
 
 ## Doğa
-Bu, koyulaşana kadar pişirilen bir kamış suyu olup fanaidh yapmak için kullanılır; bu yöntem Kirman bölgesinden Makran topraklarında yapılır ve ardından o topraklara taşınır. Fanidh sadece Makran topraklarında yapılır {cite:canon-ibn-sina-print-v1 p.624}
+Bu, kamış suyunun koyulaşana kadar pişirilmesiyle yapılır ve Fanaid ondan yapılır; bu, Kerman bölgesindeki Makran topraklarında yapılır ve oradan topraklara taşınır. Fenid sadece Makran topraklarında yapılır, başka hiçbir yerde yapılmaz. {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Seçim
-Ajoudah White Al-Raqaq Al-Harrani {cite:canon-ibn-sina-print-v1 p.624}
+En iyisi narin beyaz harani'dir. {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Baskı
-İlki sıcak ve nemli, özellikle beyaz olan, ki daha nemli {cite:canon-ibn-sina-print-v1 p.624}
+Birinci sınıfın sıcak ve nemli, özellikle daha nemli olan beyaz. {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Fiiller ve Özellikler
-Şekerden daha yoğun ve çok daha sıcak {cite:canon-ibn-sina-print-v1 p.624}
+Şekerden çok daha yoğun ve çok daha sıcak {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Göğüs organları
 Öksürük için iyi {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Üyelerin Tartışılması
-Karın müshil {cite:canon-ibn-sina-print-v1 p.624}
+Bağırsakları yumuşatır {cite:canon-ibn-sina-print-v1 p.624}
 
-## Rahim, adet ve paah (kurucunun kararının askıya alınmış başlıklı raporu)
-Kitap, rahim ve bağırsakların soğuğuna fayda sağladığını belirtir {cite:canon-ibn-sina-print-v1 p.624}
+## Uterus, Menstruation ve Desire (kurucunun takdirine bağlı olarak başlıklı kitaplar listesi)
+Kitapta, rahim ve bağırsaklardaki soğuk algınlığı için faydalı olduğu belirtilir {cite:canon-ibn-sina-print-v1 p.624}

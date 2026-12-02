@@ -2,18 +2,14 @@
 id: concept/canon-gravelly-and-ashen-sediment
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/canon-gravelly-and-ashen-sediment.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/concept/canon-gravelly-and-ashen-sediment.md}
 ---
 ## Résumé
-Ibn Sina attribue toujours le graveleux à un calcul formé, en formation ou désagrégation ; le cendreux surtout au phlegme ou pus longtemps retenus, décolorés et fragmentés. {cite:canon-ibn-sina-print-v1 p.195}.
+Ibn Sina affirme que les sédiments lourds montrent toujours une pierre formée, en formation ou en décomposition, et que les sédiments cendrés montrent principalement du mucus ou du pus qui est resté, changeant de couleur et se brisant en morceaux. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Graveleux
-Il indiquerait toujours un calcul formé, en formation ou dissolution ; rouge, rénal ; non rouge, vésical. {cite:canon-ibn-sina-print-v1 p.195}.
+## Plein de gravier
+Le sédiment lourd montre toujours une pierre, formée, en formation ou en dissolution ; le type rouge provient du rein, le rouge non de la vessie. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Cendreux
-Il indiquerait surtout phlegme ou pus longtemps retenus, dont couleur et structure ont changé, parfois par combustion accidentelle. {cite:canon-ibn-sina-print-v1 p.195}.
+## pâle
+Le sédiment de cendres présente principalement du mucus ou du pus qui est resté si longtemps qu'il a changé de couleur et s'est désintégré, et cela peut être dû à un brûlage accidentel. {cite:canon-ibn-sina-print-v1 p.195}.

@@ -2,12 +2,12 @@
 id: concept/amir-al-muslimin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/amir-al-muslimin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/amir-al-muslimin.md}
 ---
 
 ## Köken
-Almoravidler, bağımsız devletlerin sahip olduğu 'Samanın Komutanı'ndan ayırt etmek için başlangıçta 'Müslümanların Komutanı' unvanını benimsediler. Abbasilerin egemenliğini tanıdılar ve halifelik unvanını gasp etmek istemediler, bu yüzden kendi özel unvanlarına sahip yan bir halifelik kurdular. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+Almoravidler, bağımsız hanedanlar tarafından tutulan Emir el-Mu'minin'in aksine Müslümanların Emiri unvanını alan ilk kişilerdi. Abbasilerin egemenliğini tanıdılar ve Halife unvanını benimsemek istemediler; bu nedenle, kendi unvanını alan bir tür yardımcı halifelik kurdular. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
 
-## Sonraki Kullanım
-Bundan sonra, Afrika ve Endülüs prensleri, bağımsız halifelik aramalarına veya birinin egemenliğini tanıyıp tanımadıklarına bağlı olarak iki unvandan birini taşıdılar. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+## Sonraki kullanım
+Daha sonra, Afrika ve İspanya prensleri, bağımsız halefiyet aramalarına veya bir tür egemenlik tanıyıp tanımadıklarına bağlı olarak unvanlar veya başka unvanlar taşıdılar. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}

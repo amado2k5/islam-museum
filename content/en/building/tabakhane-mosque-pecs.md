@@ -1,18 +1,13 @@
 ---
 id: building/tabakhane-mosque-pecs
 lang: en
-source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 118-119"
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/building/tabakhane-mosque-pecs.md}
 ---
 ## Overview
-The mosque lies outside the walls in the former tanners' quarter by the Tettye brook, today's Ágoston Square. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 119} According to the restitution by the Hungarian archaeologist G. Győző, it had a single-domed prayer hall and a three-domed portico. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 119}
+The mosque is located outside the city walls, in the old tanners' neighborhood next to the Tettye stream, now Ágoston Square. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 119} According to the reconstruction by the Hungarian archaeologist G. Győző, it had a prayer hall with a single dome and a portico with three domes. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 119}
 
 ## History
-The present St Augustine's Church was built on its main walls in 1712; its south wall shows the mosque's windows with their frames and arches, and the portico survives with its walls and bases, as does the upper window of the north front. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 119}
+The current Church of Saint Augustine was built on its main walls in 1712; its south wall shows the mosque's windows with their frames and arches, and the portico with its walls and bases is preserved, as well as the upper window of the north façade. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 119}

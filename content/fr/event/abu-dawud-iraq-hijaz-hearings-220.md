@@ -2,15 +2,11 @@
 id: event/abu-dawud-iraq-hijaz-hearings-220
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-01
-  source: content/en/event/abu-dawud-iraq-hijaz-hearings-220.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/event/abu-dawud-iraq-hijaz-hearings-220.md}
 ---
-## Vue d’ensemble
-En l’année deux cent vingt, Abu Dawud pria sur Affan à Bagdad, puis entra à Bassora alors qu’on disait qu’Uthman ibn al-Haytham le muezzin était mort la veille — il était mort en rajab de cette année-là — et y écouta Abu Amr al-Darir en une seule séance {cite:tarikh-islam-dhahabi p. 358}.
+## Vue d'ensemble
+En l'an vingt-deux cents, Abu Dawud pria pour 'Affan à Bagdad, puis entra à Bassorah car ils disaient que 'Uthman ibn al-Haytham le mu'adhdhin était mort la veille — il était mort à Rajab cette année-là — et entendit Abu 'Amr al-Darir lors d'une seule session là-bas {cite:tarikh-islam-dhahabi p. 358}.
 
-## Auditions à La Mecque pendant le pèlerinage
-Durant les jours du pèlerinage de la même année, il écouta al-Qa'nabi, Sulayman ibn Harb et d’autres à La Mecque {cite:tarikh-islam-dhahabi p. 358} ; à Bassora, il écouta Muslim ibn Ibrahim, Ubaydallah ibn Raja', Abu al-Walid, Abu Salama al-Tabudhaki et un cercle de maîtres {cite:tarikh-islam-dhahabi p. 358}.
+## Auditions à La Mecque durant les jours de pèlerinage
+Durant les jours de pèlerinage de la même année, il entendit al-Qa'nabi, Sulayman ibn Harb et d'autres à La Mecque {cite:tarikh-islam-dhahabi p. 358}, et à Bassorah il entendit Muslim ibn Ibrahim, « Ubaydallah ibn Raja », Abu al-Walid, Abu Salama al-Tabudhaki et un cercle d'enseignants {cite:tarikh-islam-dhahabi p. 358}.

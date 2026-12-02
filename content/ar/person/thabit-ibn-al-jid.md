@@ -1,15 +1,16 @@
 ---
 id: person/thabit-ibn-al-jid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/thabit-ibn-al-jid.md}
 ---
 
 ## موجز
-صحابي بدري من الأنصار من بني سلمة من [[group/khazraj|الخزرج]]؛ شهد بيعة العقبة الثانية وبدرًا وأحدًا والخندق، ونال الشهادة في [[event/siege-of-taif|حصار الطائف]] بنبل ثقيف {cite:ibn-hisham-saqqa 4/129}.
+رفيق بدري للأنصار، من بني سلامة [[group/khazraj|الخزراج]]; شهد العهد الثاني للعقبة وبدر والوحدة والخندق، واستشهد في [[event/siege-of-taif|حصار الطائف]] تحت سهام الواقف {cite:ibn-hisham-saqqa 4/129}.
 
-## جهاده واستشهاده
-اسمه ثعلبة وعُرف بلقب «الجذع» لثباته وشجاعته كجذع النخلة؛ كان في طليعة أبطال بني سلمة في معارك بدر وأحد والخندق والمشاهد كلها، حتى رُمي بسهم حاصب وهو يقاتل عند حصن الطائف فاستُشهد في شوال 8هـ {cite:ibn-hisham-saqqa 4/129}.
+## جهادته واستشهاده
+اسمه ثلبة، وكان معروفا بلقب "الجذع" — الجذع — لصبوره وشجاعته كجذع النخيلة. كان في طليعة أبطال بني سلامة في معارك بدر وأهود والخندق وجميع الحملات، حتى أصيب بوبل من السهام أثناء قتال قلعة الطائف واستشهد في شوال عام 8 ه {cite:ibn-hisham-saqqa 4/129}.
 
-## للزوار الصغار
-بطل من أهل المدينة المنورة شهد جميع معارك الإسلام الأولى مع النبي، واستشهد دفاعاً عن دينه عند أسوار الطائف.
+## للزوار الشباب
+بطل المدينة شهد جميع معارك الإسلام الأولى مع النبي، واستشهد دفاعا عن دينه عند أسوار الطائف.

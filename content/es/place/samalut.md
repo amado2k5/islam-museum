@@ -2,11 +2,11 @@
 id: place/samalut
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/samalut.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/samalut.md}
 ---
-## Visión general
-El iDAI.gazetteer registra Samalut como lugar poblado, bajo la gobernación de al-Minya en su jerarquía. {cite:idai-gazetteer 2777626}
+## Resumen
+El catálogo del Instituto Arqueológico Alemán registra a Samalut como un yacimiento habitado, con el origen de ese orden en la gobernación de Minya. {cite:idai-gazetteer 2777626}
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán registra este lugar con el n.º 2777626 como lugar poblado, con el nombre preferido «Samalut» dado como transliteración del árabe. Su padre en la jerarquía es la unidad administrativa «al-Minyā (Muhāfazat)». No registra más nombres, y vincula el lugar con el n.º 349717 de GeoNames. {cite:idai-gazetteer 2777626}
+El índice iDAI.gazetteer del Instituto Arqueológico Alemán registra este lugar como habitado por el número 2777626, y su nombre preferido es "Samalut", que es una traducción literal del árabe. Su origen en este orden es la unidad administrativa "al-Minyā (Muhāfazat)". No se registran otros nombres para este lugar, y este lugar está relacionado con el número 349717 en GeoNames. {cite:idai-gazetteer 2777626}

@@ -1,11 +1,12 @@
 ---
 id: event/al-ashari-moves-baghdad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-ashari-moves-baghdad.md}
 ---
-## موجز
-انتقل أبو الحسن الأشعري في أواخر حياته إلى بغداد فأقام بها ودرّس فيها {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}، وأخذ عنه جملة من الأئمة منهم أبو الحسن الباهلي وأبو الحسن الكرماني وأبو زيد المروزي وأبو عبد الله بن مجاهد البصري وزاهر بن أحمد السرخسي وأبو سهل الصعلوكي، وبهؤلاء وأمثالهم انتشر طريقه في الكلام حتى عُرف أتباعه بالأشعرية {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}.
+## نظرة عامة
+في أواخر حياته انتقل أبو الحسن الأشعرري إلى بغداد، حيث عاش ودرس {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. أخذ منه مجموعة من الأئمة، من بينهم أبو الحسن البحيلي، أبو الحسن الكرماني، أبو زيد المروزي، أبو عبد الله بن مجاهد البصري، ظاهر بن أحمد السرخسي وأبو سهل السلقي؛ ومن خلال هؤلاء وما شابههم انتشر طريقه في الكلام حتى أصبح أتباعه معروفين بالأشعرية {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}.
 
-## حلقته وتلاميذه
-يروي الذهبي أسماء من أخذ عنه من الأئمة، وروى البيهقي عن زاهر بن أحمد السرخسي أن الأشعري استشهده في داره ببغداد قرب أجله {cite:siyar-alam-nubala 15/86}.
+## دائرته وبؤبؤه
+ذكر الظهابي أسماء الأئمة الذين أخذوا منه، ويذكر البيحقي عبر ظاهر بن أحمد السرشقسي أن الأشعري استدعاه ليشهد في منزله في بغداد قرب وفاته {cite:siyar-alam-nubala 15/86}.

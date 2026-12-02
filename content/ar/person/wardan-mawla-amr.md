@@ -1,17 +1,17 @@
 ---
 id: person/wardan-mawla-amr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/wardan-mawla-amr.md}
 ---
+## نظرة عامة
+وردان، زبون عمرو بن العس، سيد سوق وردان في مصر {cite:futuh-buldan-maarif-1407 p.304}.
 
-## موجز
-وردان مولى عمرو بن العاص، صاحب سوق وردان بمصر. {cite:futuh-buldan-maarif-1407 p.304}
+## في الفتوحات
+يروي البلاذري أنه كان من أرسل إلى قرى الأرض السفلى بدلا من عتبة بن أمير. كتب له معاوية أن يضيف قراطا على كل قبطي، فأجاب: كيف أضيف وعهدهم يقول إنه لا يضاف إليهم؟ تربطه البيانات بسرد [[event/four-lieutenants-egypt|القادة الأربعة لعمرو في مصر]] {cite:futuh-buldan-maarif-1407 p.304}.
 
-## في الفتوح
-يذكر البلاذري أنه يقال إنه الموجَّه إلى قرى أسفل الأرض مكان عتبة بن عامر. وكتب إليه معاوية أن يزيد على كل قبطي قيراطاً، فأجابه كيف يزيد وفي عهدهم ألا يزاد عليهم. وتربطه البيانات بخبر [[event/four-lieutenants-egypt|قواد عمرو الأربعة في مصر]]. {cite:futuh-buldan-maarif-1407 p.304}
+## قصة الطعام
+يذكر المسعودي أن معاوية كان حذرا منه في خدعة الطعام. أمر بأن يطعم زبائن عمرو ليقفوا، وأن يجلس عملاؤه مكانهم؛ ثم، عندما يغلق الباب، يمنح عمر خيار بين ولاءه وموته. طلب عمرو أن يسمح له باستشارة وردان {cite:muruj-al-dhahab p.691}.
 
-## خبر الطعام
-يروي المسعودي أن معاوية احترز به في خدعة الطعام: أمر أن يشبع موالي عمرو فيقوموا ويقعد مكانهم مواليه، حتى إذا أغلق الباب خير عمرو بين بيعته وقتله. فطلب عمرو أن يشاور وردان. {cite:muruj-al-dhahab p.691}
-
-هذه روايات تنقلها المصادر، وتحتاج إلى مصدر إضافي.
+هذه تقارير تنقلها المصادر، وتحتاج إلى مصدر إضافي.

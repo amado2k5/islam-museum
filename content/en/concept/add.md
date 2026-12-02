@@ -1,14 +1,15 @@
 ---
 id: concept/add
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/add.md}
 ---
 ## Summary
-In the lexicon, add is gripping a thing with the teeth and holding it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
+In the lexicon, add means to grasp something between the teeth and hold it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
 
-## Liability for a bite without right
-A person who bites another without right and causes a wound must pay the damages for the wound, assessed as a just award by experts {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
+## Liability in case of unjustified bite
+Anyone who bites another without their right to do so and causes injury must pay compensation the fair amount of which is determined by experts {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
 
-## When the bitten man pulls free and the biter's teeth fall out
-Most jurists hold that there is no liability in that case, relying on a prophetic judgement in such a case. The Shafi'is limit this to a bitten man who used the easiest means of release; the preferred Maliki view requires compensation {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11649}.
+## When the victim frees themselves and the biter loses their teeth
+Most jurists believe that no compensation is due in this case, relying on a prophetic judgment rendered in a similar case. The Shafi'is limit this rule to cases where the victim has used the easiest means of escape; the preferred opinion among the Malikites requires compensation {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11649}.

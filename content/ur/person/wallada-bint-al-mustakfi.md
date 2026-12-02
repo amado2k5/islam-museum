@@ -2,14 +2,14 @@
 id: person/wallada-bint-al-mustakfi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/wallada-bint-al-mustakfi.md}
 ---
+## جائزہ
+ولادہ بنت المستکفی باللہ محمد ابن عبدالرحمن ابن عبید اللہ ابن الناصر، ایک اندلسی ادبی خاتون۔ انہیں المقری نے الطیب کی تردید میں ذکر کیا ہے۔ {cite:nafh-tib-maqqari p.209}.
 
-## خلاصہ
-ولادہ بنت المستکفی باللہ محمد بن عبد الرحمن بن عبید اللہ بن الناصر، اندلس کی ادیبہ۔ ان کا ذکر مقری نے نفح الطیب میں کیا ہے۔ {cite:nafh-tib-maqqari p.209}
-
-## مقری کی توصیف
-مقری انہیں اپنے زمانے کی یگانہ، خوش گفتار اور گفتگو میں عمدہ بیان کرتے ہیں، اور بتاتے ہیں کہ وہ پاک دامنی اور عفت کے لیے مشہور تھیں۔ {cite:nafh-tib-maqqari p.209}
+## مضامین کی تفصیل
+المقری انہیں اپنے دور میں منفرد، گفتگو میں نفیس اور بحث میں تعریف کے قابل قرار دیتے ہیں۔ وہ کہتے ہیں کہ وہ اپنی پاکدامنی اور حیا کے لیے مشہور تھیں {cite:nafh-tib-maqqari p.209}.
 
 ## ابن زیدون
-مقری بتاتے ہیں کہ ان کا نام ابن زیدون کے ساتھ جوڑا گیا۔ جب ابن زیدون ان کی ایک کنیز کی طرف مائل ہوئے تو انہوں نے ان کو اشعار میں ملامت کی اور انہیں «المسدس» کا لقب دیا۔ {cite:nafh-tib-maqqari p.210}
+المقری روایت کرتی ہیں کہ ابن زیدون کا نام ان کے نام سے جڑا ہوا ہے۔ جب وہ ان کے خادم کی طرف جھکے، تو انہوں نے اسے ملامت کرنے والی آیات لکھیں اور اسے المصدق ⁦(ہیکساگون)⁩ کا نام دیا {cite:nafh-tib-maqqari p.210}.

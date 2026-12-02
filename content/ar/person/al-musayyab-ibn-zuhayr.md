@@ -1,13 +1,14 @@
 ---
 id: person/al-musayyab-ibn-zuhayr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-musayyab-ibn-zuhayr.md}
 ---
-## موجز
-المسيب بن زهير الضبي من قادة المنصور العباسي. {cite:muruj-al-dhahab p.286-287}
+## نظرة عامة
+المسيب بن زحير الدبي، أحد قادة العباسيين المنصور. {cite:muruj-al-dhahab p.286-287}
 
-## موقفه مع المنصور
-يذكر المسعودي أنه أُخرج بالأقوات يوم خروج محمد بن عبد الله. {cite:muruj-al-dhahab p.286-287}
+## وقفه مع المنصور
+يقول المسعودي إنه أرسل مع المؤن في يوم قيام محمد بن عبد الله. {cite:muruj-al-dhahab p.286-287}
 
-وروى أن المنصور قال: ما رأيت أنصح من الحجاج لبني مروان. فقام المسيب وقال إن الحجاج لم يسبقهم بأمر تخلفوا عنه، وإن المنصور أمرهم بقتل أولاد نبيهم فأطاعوه، وسأله أنصحوه أم لا. فقال له المنصور: اجلس لا جلست. {cite:muruj-al-dhahab p.286-287}
+ويروي أن المنصور قال: "لم أر أحدا ينصح الأحجار بصدق من الحجاج للمروانيين." وقف المسيب وقال إن الحجاج لم يسبقهم في أي أمر تأخروا عنه، وأن المنصور أمرهم بقتل أبناء نبيهم وأطاعوه؛ سأله إن كانوا قد نصحوهم أم لا. قال له المنصور: "اجلس، فلتجلس أبدا." {cite:muruj-al-dhahab p.286-287}

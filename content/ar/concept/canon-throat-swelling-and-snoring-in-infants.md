@@ -1,14 +1,15 @@
 ---
 id: concept/canon-throat-swelling-and-snoring-in-infants
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-throat-swelling-and-snoring-in-infants.md}
 ---
 ## موجز
-يذكر ابن سينا ورم الحلق بين الفم والمريء، وربما امتد إلى العضل وخرز القفا، وعلاجه بتليين الطبيعة بشيافة ثم ربّ التوت، ثم خرخرة عظيمة في النوم وعلاجها لعوق بزر الكتان أو الكمون بالعسل {cite:canon-ibn-sina-print-v1 p.219}.
+يذكر ابن سينا تورما في الحلق بين الفم والحلق، والذي قد ينتشر إلى العضلات وفقرات مؤخرة العنق، يعالج بتخفيف الأمعاء بالتحاميل ثم بالتوت، ثم الشخير العالي أثناء النوم، يعالج بلعق بذور الكتان أو الكمون بالعسل {cite:canon-ibn-sina-print-v1 p.219}.
 
-## ورم الحلق
-وقد يعرض للصبي ورم الحلق بين الفم والمريء، وربما امتد ذلك إلى العضل وإلى خرز القفا، فيجب أن تلين الطبيعة بالشيافة ثم يعالج بمثل ربّ التوت ونحوه {cite:canon-ibn-sina-print-v1 p.219}.
+## تورم الحلق
+قد يصيب الطفل تورم في الحلق بين الفم وحلق المجر، وقد ينتشر إلى العضلات والفقرات في مؤخرة العنق. يجب تخفيف الأمعاء باستخدام تحاميل، ثم يعالج بخبز التوت وما شابه {cite:canon-ibn-sina-print-v1 p.219}.
 
-## الخرخرة
-وقد يعرض له خرخرة عظيمة في نومه، فيجب أن يلعق من بزر الكتان المدقوق بالعسل أو من الكمون المدقوق المعجون بالعسل {cite:canon-ibn-sina-print-v1 p.219}.
+## شخير عال
+قد يصدر شخير عال أثناء نومه، ويجب أن يلعق بذور الكتان المطروقة بالعسل أو الكمون المطروق مع العجن {cite:canon-ibn-sina-print-v1 p.219}.

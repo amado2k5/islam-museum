@@ -1,11 +1,12 @@
 ---
 id: person/nur-al-din-muhammad-ibn-jaqmaq
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/nur-al-din-muhammad-ibn-jaqmaq.md}
 ---
-## موجز
-نور الدين أبو المعالي محمد بن السلطان الظاهر جقمق؛ ولد في رجب سنة ست عشرة وثمانمائة وقرأ القرآن واشتغل بالعلم وحفظ كتباً ومهر في مدة يسيرة، ولازم الشيخ سعد الدين بن الديري قبل أن يلي القضاء وأخذ عن الكافيجي وغيره، وكان محباً في العلم والعلماء. {cite:shadharat-dhahab p. 261}
+## نظرة عامة
+نور الدين أبو المعالي محمد، ابن السلطان الظاهر جقماق؛ ولد في رجب عام 816، قرأ القرآن الكريم وكرس نفسه للتعلم وحفظ الكتب والتفوق بسرعة، محافظا على قربه من الشيخ سعد الدين بن الديري أمام الحكم ودرس تحت إشراف الكافياجي وغيرهم — محب المعرفة والعلماء. {cite:shadharat-dhahab p. 261}
 
 ## وفاته
-ولي الإمارة بعد سلطنة أبيه بقليل وجلس رأس الميسرة، وأصابه مرض السل ثم بعده توفي ليلة الاثنين الثاني عشر من ذي الحجة سنة سبع وأربعين وثمانمائة بعلة البطن بالقاهرة. {cite:shadharat-dhahab p. 261}
+تولى الإمارة بعد فترة وجيزة من تولي والده العرش، جالسا في رأس الجناح الأيسر؛ أصابه السل، وتوفي بسبب مشكلة في الأمعاء في القاهرة ليلة الأحد 12 ذوالجهة 847. {cite:shadharat-dhahab p. 261}

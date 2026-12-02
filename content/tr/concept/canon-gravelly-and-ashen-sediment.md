@@ -2,14 +2,14 @@
 id: concept/canon-gravelly-and-ashen-sediment
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-gravelly-and-ashen-sediment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/canon-gravelly-and-ashen-sediment.md}
 ---
 ## Özet
-İbn Sina, kumlu olmanın her zaman pıhtılaşmış bir çakıl taşını, pıhtılaşma veya çözünme şeklinde olduğunu belirtirken, gri genellikle balgamı veya uzun süre ıslanmış, renginin değişmesini ve parçalarının kesilmesini simgeler. {cite:canon-ibn-sina-print-v1 p.195}.
+İbn Sina, ağır birikintilerin her zaman oluşmuş ya da oluşma ya da çürüme sürecinde göründüğünü, gri birikintilerin ise çoğunlukla renk değiştirip parçalara ayrılan kalıntı bir özsuyu veya irin olarak göründüğünü söyler. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Sandy
-Kum her zaman pıhtılaşmış veya çözünmüş olan bir taşı gösterir ve böbrekten gelen kırmızı ise mesaneden kırmızı değildir. {cite:canon-ibn-sina-print-v1 p.195}.
+## çakıl dolu
+Ağır birikintiler her zaman taş şeklinde, şekillenmiş, erime halinde görünür; kırmızı tip böbreklerden, kırmızı tip ise mesaneden gelir, mesaneden değil. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Gri
-Gri daha çok balgamı veya rengini değiştiren ve parçaların kırılan bir maruziyet süresini gösterir; bu da semptomatik yanıktan kaynaklanabilir. {cite:canon-ibn-sina-print-v1 p.195}.
+## Soluk
+Kül birikintileri çoğunlukla uzun süre saklanan mukus veya irin olarak görünür, ancak renk değiştirip parçalanır; bu da kazara yanma sonucu olabilir. {cite:canon-ibn-sina-print-v1 p.195}.

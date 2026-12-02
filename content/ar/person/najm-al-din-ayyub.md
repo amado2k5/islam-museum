@@ -1,15 +1,16 @@
 ---
 id: person/najm-al-din-ayyub
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/najm-al-din-ayyub.md}
 ---
 
-## موجز
-نجم الدين أيوب بن شاذي والد صلاح الدين يوسف بن أيوب، وأخو [[person/asad-al-din-shirkuh|أسد الدين شيركوه]]. وهو ابن [[person/shadhi-ibn-marwan|شاذي بن مروان]]. {cite:wafayat-ayan p.139-140}
+## نظرة عامة
+نجم الدين أيوب بن شاذي، والد صلاح الدين يوسف بن أيب، وأخ [[person/asad-al-din-shirkuh|أسد الدين شركوه]]. كان ابن [[person/shadhi-ibn-marwan|شادي بن مروان]]. {cite:wafayat-ayan p.139-140}
 
-## أصله
-يذكر ابن خلكان أن أهل التاريخ اتفقوا على أن أباه وأهله من دوين، بلدة في آخر عمل أذربيجان من جهة أران وبلاد الكرج. وأنهم أكراد روادية، بطن من الهذبانية. وفيها وُلد أيوب. {cite:wafayat-ayan p.139-140}
+## الأصول
+يذكر ابن خليكان أن المؤرخين يتفقون على أن والده وعائلته كانوا من داوين، وهي مدينة تقع على أطراف محافظة أذربيجان على جانب أران وأراضي الكورج. كانوا من الأكراد من الروادية، وهي فرع من الحضرية. ولد أيوب هناك. {cite:wafayat-ayan p.139-140}
 
 ## الهجرة
-خرج أبوه شاذي بولديه أسد الدين شيركوه ونجم الدين أيوب إلى بغداد، ثم نزلوا تكريت ومات شاذي فيها. {cite:wafayat-ayan p.139-140}
+انطلق والده شادي مع ابنيه، أسد الدين شركو ونجم الدين أيوب، إلى بغداد. ثم استقروا في تكريت، حيث توفي الرضاهي. {cite:wafayat-ayan p.139-140}

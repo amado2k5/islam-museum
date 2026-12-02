@@ -1,11 +1,12 @@
 ---
 id: person/dirgham-al-lakhmi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/dirgham-al-lakhmi.md}
 ---
 ## موجز
-الملك المنصور أبو الأشبال ضرغام بن سوار اللخمي؛ خرج على شاور الوزير في أيام العاضد وجمع جموعاً كبيرة ونازعه الوزارة فهزم شاوراً إلى الشام. {cite:wafayat-ayan}
+الملك المنصور أبو أشد الدرغام بن سوار اللخمي؛ ثار ضد الوزير شاور في عهد العديد، وجمع جيوشا كبيرة، وتحدى الوزير، وطرد شاور إلى سوريا. {cite:wafayat-ayan}
 
 ## نهايته
-ثم لما وصل شاور من الشام بالعساكر خرج ضرغام من القاهرة فقتل عند مشهد السيدة نفيسة وجزوا رأسه وطافوا به على رمح وبقيت جثته ثلاثة أيام ثم دفن عند بركة الفيل وعمر عليه قبة. {cite:wafayat-ayan}
+عندما عاد شاور من سوريا مع الجيوش، غادر درغام القاهرة وقتل عند ضريح السيدة نفيسة؛ قطع رأسه وعرضه على رمح، وبقي جسده هناك ثلاثة أيام ثم دفن بجانب بركة الفيل، وبني عليه قبة. {cite:wafayat-ayan}
