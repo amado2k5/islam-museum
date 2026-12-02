@@ -32,7 +32,7 @@ relations:
   - { type: died_in, target: place/aleppo, sources: [source/tdv-ibn-haleveyh] }
   - { type: lived_in, target: place/hamadan, sources: [source/tdv-ibn-haleveyh] }
   - { type: lived_in, target: place/baghdad, sources: [source/tdv-ibn-haleveyh] }
-sources: [source/al-aalam, source/wikidata, source/tdv-ibn-haleveyh]
+sources: [source/al-aalam, source/wikidata, source/tdv-ibn-haleveyh, source/wafayat-ayan]
 external_ids:
   wikidata: Q4118843
   viaf: "28506598"
