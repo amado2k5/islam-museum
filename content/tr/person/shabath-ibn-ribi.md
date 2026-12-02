@@ -2,8 +2,8 @@
 id: person/shabath-ibn-ribi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/shabath-ibn-ribi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/shabath-ibn-ribi.md}
 ---
 ## Genel Bakış
 Şabat ibn Rabi' al-Tamimi al-Yarbu'i, soylulardan ve şövalyelerden biriydi; o ve el-Ahnaf Tamim'in beyleriydi. {cite:siyar-alam-nubala-ideas-house p.1966}

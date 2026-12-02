@@ -2,8 +2,8 @@
 id: event/shams-al-din-disappears-645
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/shams-al-din-disappears-645.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/shams-al-din-disappears-645.md}
 ---
 ## خلاصہ
 645/1247 کی ایک رات، شمس الدین تبریز سے قونیہ میں ہمیشہ کے لیے غائب ہو گیا۔ {cite:britannica-rumi}

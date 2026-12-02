@@ -2,8 +2,8 @@
 id: person/al-iskandar-al-maqduni
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-iskandar-al-maqduni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/al-iskandar-al-maqduni.md}
 ---
 ## Genel Bakış
 Yunan kralı Aleksandr, Makedonya şehrinden ayrıldı. Bu imge, Ebu Salih ibn Nubakht'ın sözleriyle "Al-Fahrist"te bahsedilir ve müzenin yargılamadığı Fars karakterli bir anlatıdır. {cite:fihrist-ibn-al-nadim p.333}

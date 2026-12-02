@@ -2,8 +2,8 @@
 id: event/umrah-of-qada
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/umrah-of-qada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/umrah-of-qada.md}
 ---
 ## Özet
 Hicradan sonraki yedinci yılın Zul el-Kaide ayında, Peygamber, Hudeybiye Antlaşması'na tanık olan iki bin sahabesiyle birlikte, bir süvari silahları ve altmış kurban hayvanı taşıyarak, Hudeybiyyah'ın koyduğu koşullara göre Umre'yi kılmak üzere Mekke'ye doğru yola çıktı. {cite:mubarakpuri-raheeq}

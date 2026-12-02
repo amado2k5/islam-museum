@@ -2,8 +2,8 @@
 id: person/ibrahim-ibn-al-ashtar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ibrahim-ibn-al-ashtar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/ibrahim-ibn-al-ashtar.md}
 ---
 ## Özet
 İbrahim ibn el-Aştar, Efen'e karşı isyan eden bir liderdi [[person/al-mukhtar-ibn-abi-ubayd|El-Muhtar bin Ebi Übeyd]]. {cite:muruj-mari-2005 p.85}

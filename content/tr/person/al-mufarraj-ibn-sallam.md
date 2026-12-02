@@ -2,8 +2,8 @@
 id: person/al-mufarraj-ibn-sallam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-mufarraj-ibn-sallam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/al-mufarraj-ibn-sallam.md}
 ---
 ## Genel Bakış
 Al-Mufarrij ibn Al-Sulam, tek bir kopyada "Al-Mufrakh" yazdı; bu kitap, Berberi halifelerinden sonra büyük topraklarda ortaya çıktı. {cite:futuh-buldan-maarif-1407 p. 328}

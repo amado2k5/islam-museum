@@ -2,8 +2,8 @@
 id: event/solar-eclipse-836
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/solar-eclipse-836.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/event/solar-eclipse-836.md}
 ---
 ## Ikhtisar
 Ibn al-Imad menyebutkan dalam karyanya "Shadhara al-Dhahab" bahwa gerhana matahari besar terjadi pada 18 Shawwal 836 H. {cite:shadharat-dhahab p. 224}

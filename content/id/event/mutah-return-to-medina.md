@@ -2,8 +2,8 @@
 id: event/mutah-return-to-medina
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/mutah-return-to-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/event/mutah-return-to-medina.md}
 ---
 ## Ikhtisar
 Ketika tentara adalah [[event/battle-of-mutah|Cocok]] Ia mendekati Madinah, Nabi dan umat Muslim keluar untuk menerimanya, dan anak-anak mulai berlari. Ia meminta untuk bertemu Ibn Ja'far, lalu ia membawa Abdullah dan membawanya kepadanya. {cite:ibn-hisham-saqqa}

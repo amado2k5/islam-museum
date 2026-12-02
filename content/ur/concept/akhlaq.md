@@ -2,12 +2,12 @@
 id: concept/akhlaq
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/akhlaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/akhlaq.md}
 ---
 اخلاقیات روح کا ایک مقررہ مزاج ہے جس کے اعمال بغیر سوچے سمجھے آسانی سے آگے بڑھتے ہیں: اگر اس سے نیک اعمال جنم لیں تو کردار اچھا ہے؛ اگر برا ہے تو برا ہے—یہ تعریف ابن القیم اور ان کے پیروکاروں نے اخلاقیات کی کتابوں میں دی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 
-اسلام نے اپنی تکمیل کو نبوی پیغام کا بنیادی مقصد قرار دیا۔ نبی فرمایا: "مجھے عظیم کردار کو کامل کرنے کے لیے بھیجا گیا ہے،" اور "جن ایمان والوں کا ایمان کامل ہے وہ سب سے بہترین کردار رکھتے ہیں۔" {cite:riyad-al-salihin} اور خدا نے اسے ایک نمایاں شخصیت رکھنے والا قرار دیا {cite:tanzil-quran}.
+اسلام نے اپنی تکمیل کو نبوی پیغام کا بنیادی مقصد قرار دیا۔ نبی وسلم فرمایا: "مجھے عظیم کردار کو کامل کرنے کے لیے بھیجا گیا ہے،" اور "جن ایمان والوں کا ایمان کامل ہے وہ سب سے بہترین کردار رکھتے ہیں۔" {cite:riyad-al-salihin} اور خدا نے اسے ایک نمایاں شخصیت رکھنے والا قرار دیا {cite:tanzil-quran}.
 
 ان کے ابواب جیسے قرآن اور سنت سے جدا ہیں: سچائی، وفاداری، اور عہد کی تکمیل؛ صبر اور شکرگزاری؛ عاجزی، انکسار، صبر اور معافی؛ اخلاص، ایثار اور سخاوت؛ والدین کے ساتھ مہربانی؛ خاندانی تعلقات اور اچھے ہمسایہ رویے کو برقرار رکھنا؛ لوگوں کو نقصان پہنچانے اور ان کے لیے بھلائی کرنے سے گریز۔ ان کے مخالف برائیاں ہیں: جھوٹ، دھوکہ، غرور، غرور، حسد، لالچ، بہتان، مذاق اڑانا، غصہ، ناانصافی، والدین کی نافرمانی، خاندانی تعلقات توڑنا، منافقت اور فریب {cite:tanzil-quran} {cite:riyad-al-salihin}.
 

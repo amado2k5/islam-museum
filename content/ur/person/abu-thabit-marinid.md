@@ -2,8 +2,8 @@
 id: person/abu-thabit-marinid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-thabit-marinid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abu-thabit-marinid.md}
 ---
 ## جائزہ
 ابو ثابت امیر بن یوسف المرینی، سلطان بنی مارین ⁦(707 تا 708 ہجری)⁩ اور ابن [[person/abu-yusuf-yaqub-marini|ابو یوسف یعقوب]]. {cite:tarikh-ibn-khaldun-ibar}

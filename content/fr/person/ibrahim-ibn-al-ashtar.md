@@ -2,8 +2,8 @@
 id: person/ibrahim-ibn-al-ashtar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/ibrahim-ibn-al-ashtar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/person/ibrahim-ibn-al-ashtar.md}
 ---
 ## Résumé
 Ibrahim ibn al-Ashtar était un commandant qui se révolta avec [[person/al-mukhtar-ibn-abi-ubayd|al-Mukhtar ibn Abi Ubayd]]. {cite:muruj-mari-2005 p.85}

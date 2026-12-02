@@ -2,8 +2,8 @@
 id: person/humayun-mughal
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/humayun-mughal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/humayun-mughal.md}
 ---
 ## جائزہ
 سلطان ہمایوں بن بابر، بادشاہ بھارت — ان کی موت کی وجہ چھت سے گرنا تھا؛ ان کی وفات کی فارسی تاریخ میں لکھا ہے "ہمایوں بادشاہ از بام افتاد" — جیسا کہ روشنی میں بیان کیا گیا ہے {cite:shadharat-dhahab p. 333-334}.

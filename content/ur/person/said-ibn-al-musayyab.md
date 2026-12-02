@@ -2,8 +2,8 @@
 id: person/said-ibn-al-musayyab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/said-ibn-al-musayyab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/said-ibn-al-musayyab.md}
 ---
 ## جائزہ
 سعید بن المسیب، جو مدینہ کے عظیم خلیفاء اور فقہاء میں سے ایک تھے۔ ان کا ذکر مہر بند رس سے قبل از اسلام دور کے مویشیوں کے بارے میں بیان کیا گیا ہے، جو ان کے بتوں میں شامل تھے۔ {cite:mubarakpuri-raheeq p.37}.

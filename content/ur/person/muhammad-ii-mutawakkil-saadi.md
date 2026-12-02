@@ -2,8 +2,8 @@
 id: person/muhammad-ii-mutawakkil-saadi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ii-mutawakkil-saadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/muhammad-ii-mutawakkil-saadi.md}
 ---
 ## خلاصہ
 ابن عبداللہ الغالب؛ اپنے چچا عبد الملک کے تخت کے لیے آخری حریف {cite:dawlat-uthmaniyya-salabi p. 258-265}.

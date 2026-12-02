@@ -2,8 +2,8 @@
 id: event/kulayni-completes-kafi-328
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/kulayni-completes-kafi-328.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/kulayni-completes-kafi-328.md}
 ---
 ## Özet
 Bağdat'ta, [[person/al-kulayni|El-Kulayni]] Büyük eserini tamamladı, [[work/al-kafi|Yeter]] Yirmi yıl boyunca üzerinde çalıştığı söylenir {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.

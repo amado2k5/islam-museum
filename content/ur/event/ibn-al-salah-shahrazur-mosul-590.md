@@ -2,8 +2,8 @@
 id: event/ibn-al-salah-shahrazur-mosul-590
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-al-salah-shahrazur-mosul-590.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/ibn-al-salah-shahrazur-mosul-590.md}
 ---
 ## خلاصہ
 ابن صلاح نے شہرازور میں اپنے والد صلاح کے ساتھ فقہ کی تعلیم حاصل کی، جن کے والد اس علاقے کے شیخ تھے، پھر انہیں موصل لے جایا گیا جہاں انہوں نے کچھ عرصہ تعلیم حاصل کی اور زہابی مکتب میں نمایاں کارکردگی دکھائی۔ {cite:tarikh-islam-dhahabi p. 185}

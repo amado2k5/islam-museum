@@ -2,8 +2,8 @@
 id: building/attarine-mosque-alexandria
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/attarine-mosque-alexandria.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/building/attarine-mosque-alexandria.md}
 ---
 ## Özet
 İskenderiye'deki El-Attarin Camii, ordu komutanı Badr el-Cemali tarafından el konulan fonlarla inşa edilmiş ve inşaatı 479 Hicri yılında Rabi' al-Awwal'da tamamlanmıştır. {cite:khitat-maqrizi-1998 p.1078}

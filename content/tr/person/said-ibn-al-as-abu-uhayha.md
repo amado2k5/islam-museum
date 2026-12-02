@@ -2,8 +2,8 @@
 id: person/said-ibn-al-as-abu-uhayha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/said-ibn-al-as-abu-uhayha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/said-ibn-al-as-abu-uhayha.md}
 ---
 ## Özet
 Ebu Halid, Amr ve Aban'ın kozmolojisi. Taif bölgesindeki bir ahırda mülkünün yakınında öldü. İbn İshaq, oğlu Amr için yazdığı bazı dizeleri alıntıladı. {cite:ibn-hisham-saqqa 4/4}
@@ -15,4 +15,4 @@ Ebu Halid, Amr ve Aban'ın kozmolojisi. Taif bölgesindeki bir ahırda mülkün�
 İbn İşak'a göre, aralarındaki bağ [[group/banu-abd-shams|Bani Abd Shams]] Evet, öyle. {cite:ibn-hisham-saqqa 4/4}
 
 ## Köken ve Gelenek Üzerine Notlar
-- Yerin adı 'Zarba' olarak 4. sayfadaki resme göre yazılmıştır; bu sefer yeri araştırılmamıştır.
+- Yerin adı 'Kalem' olarak 4. sayfadaki resme göre yazılmıştır; ancak bu sefer yeri araştırılmadı.

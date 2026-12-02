@@ -2,8 +2,8 @@
 id: group/madhhij
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/madhhij.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/group/madhhij.md}
 ---
 ## جائزہ
 الماضج القحطانی کی سب سے مشہور شاخوں میں سے ایک ہے [[group/kahlan|کہلان]] مہر بند شہد کی گنتی میں، حمدان، انمار، تائی، کندا، لاخم، یہودام، اور ازد کے ساتھ۔ {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}

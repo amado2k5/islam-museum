@@ -2,8 +2,8 @@
 id: person/al-qazwini
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-qazwini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-qazwini.md}
 ---
 ## جائزہ
 زکریا ابن محمد القزوینی نے "تخلیق کے عجائبات" اور "زمین کے نشانات اور خادم تعلقات" کے مصنف ہیں، جنہیں الحاج خلیفہ نے 674 ہجری میں تحریر کیا ہے۔ {cite:kashf-zunun-furqan p. 179-180}

@@ -2,8 +2,8 @@
 id: event/mutah-halt-at-maan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/mutah-halt-at-maan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/mutah-halt-at-maan.md}
 ---
 ## Genel Bakış
 İnatçı bir orduyu kamp kurdum [[place/maan|Annem]], Suriye topraklarında, bir parça olarak [[event/battle-of-mutah|Mutah Muharebesi]]. Herakleios'un yüz bin Romalıyla birlikte Balqa bölgesindeki Harita'ya çıkarma yaptığı ve benzer kuvvetlerin Lachem, Yehudham, Al-Qin, Buhra ve Bali'den ona katıldığını bildirdiler. {cite:ibn-hisham-saqqa}

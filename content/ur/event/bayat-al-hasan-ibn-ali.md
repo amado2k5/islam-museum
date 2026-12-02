@@ -2,8 +2,8 @@
 id: event/bayat-al-hasan-ibn-ali
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/bayat-al-hasan-ibn-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/bayat-al-hasan-ibn-ali.md}
 ---
 ## جائزہ
 الحسن ابن علی نے 40 ہجری میں خلافت سے وفاداری کا حلف اٹھایا۔ {cite:tabari-tarikh-abu-al-fadl j.5 p.158}

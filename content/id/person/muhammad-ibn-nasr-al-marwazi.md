@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-nasr-al-marwazi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/muhammad-ibn-nasr-al-marwazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/person/muhammad-ibn-nasr-al-marwazi.md}
 ---
 ## Ringkasan
 Abu Abdullah Muhammad ibn Nasr al-Marwazi adalah seorang ahli hukum. Ia lahir di Baghdad, dibesarkan di Nishapur, dan menetap di Samarkand. {cite:tabaqat-fuqaha-abbas-1981 p.56}

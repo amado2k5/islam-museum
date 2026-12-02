@@ -2,8 +2,8 @@
 id: person/najashi-al-harithi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/najashi-al-harithi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/najashi-al-harithi.md}
 ---
 ## جائزہ
 النجاشی الحارثی، ایک شاعر جو رمضان کے دوران شراب پیتا تھا۔ علی کو اسی کوڑے مارے گئے اور قید کر دیا گیا۔ {cite:sallabi-ali-vol1 p.306}.

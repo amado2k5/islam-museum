@@ -2,8 +2,8 @@
 id: event/rumi-dies-konya-672
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/rumi-dies-konya-672.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/rumi-dies-konya-672.md}
 ---
 ## خلاصہ
 [[person/jalal-al-din-rumi|جلال الدین محمد الرومی]] وہ 17 دسمبر 1273 ⁦(672 ہجری)⁩ کو قونیہ میں 66 سال کی عمر میں وفات پا گئے، اور بعد میں ان کے شاگردوں نے مولوی سلسلہ قائم کیا۔ {cite:britannica-rumi}

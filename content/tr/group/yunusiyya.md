@@ -2,8 +2,8 @@
 id: group/yunusiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/group/yunusiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/group/yunusiyya.md}
 ---
 ## Genel Bakış
 Yunusiler, Şeyh Yunus bin Yusuf Al-Mukhariqi'nin adını taşıyan bir derviş mezhebidir ve onun adıyla bilinirler. {cite:wafayat-ayan p.256-257}

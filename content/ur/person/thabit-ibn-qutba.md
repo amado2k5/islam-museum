@@ -2,8 +2,8 @@
 id: person/thabit-ibn-qutba
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/thabit-ibn-qutba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/thabit-ibn-qutba.md}
 ---
 ## جائزہ
 ثابت بن قطب الخزائی۔ وہ اور اس کا بھائی ہوریٹیو تھے [[person/musa-ibn-abdallah-ibn-khazim|موسیٰ بن عبداللہ بن خاظم]] اور انہوں نے مدد مانگی [[person/tarkhun|تاریکھون]]. موسیٰ پر ان کا اعتماد بڑھ گیا، اور اسے بتایا گیا: "نام صرف تمہارا ہے، اور وہ فوج کے مالک ہیں۔" {cite:futuh-buldan-maarif-1407}.

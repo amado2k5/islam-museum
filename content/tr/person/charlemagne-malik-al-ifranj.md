@@ -2,8 +2,8 @@
 id: person/charlemagne-malik-al-ifranj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/charlemagne-malik-al-ifranj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/charlemagne-malik-al-ifranj.md}
 ---
 ## Genel Bakış
 Frankların Kralı Charla ibn Tabin, El-Mas'udi tarafından sunulan krallar listesinde. Latin tarihinde Şarlman olarak bilinir. {cite:muruj-al-dhahab p.358}

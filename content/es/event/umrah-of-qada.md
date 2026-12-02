@@ -2,8 +2,8 @@
 id: event/umrah-of-qada
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/umrah-of-qada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/event/umrah-of-qada.md}
 ---
 ## Resumen
 En el mes de Dhu al-Qa'da, en el séptimo año después de la Hégira, el Profeta partió con dos mil de sus Compañeros —aquellos que habían presenciado la paz de Hudaybiyya— portando armas de un jinete y sesenta camellos sacrificiales, rumbo a La Meca para realizar su umra según los términos prescritos por Hudaybiyya. {cite:mubarakpuri-raheeq}

@@ -2,8 +2,8 @@
 id: person/al-qazwini
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-qazwini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/al-qazwini.md}
 ---
 ## Genel Bakış
 Zakeriye ibn Muhammed el-Kazwini, "Yaratılış Harikaları" ve "Toprak İzleri ve Hizmetkar İlişkileri" adlı eserlerin yazarıdır; el-Hacı Halife'nin 674 Hicri yılında yazdığını iddia etmektedir. {cite:kashf-zunun-furqan p. 179-180}

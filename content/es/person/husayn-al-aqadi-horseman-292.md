@@ -2,8 +2,8 @@
 id: person/husayn-al-aqadi-horseman-292
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/husayn-al-aqadi-horseman-292.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/husayn-al-aqadi-horseman-292.md}
 ---
 ## Visión general
 "Husayn al-Aqadi" está entre los jinetes que permanecieron con al-Hadi cuando sus compañeros fueron derrotados en la batalla de Tihama {cite:sira-hadi-ila-al-haqq p.296} {cite:sira-hadi-ila-al-haqq p.297}.

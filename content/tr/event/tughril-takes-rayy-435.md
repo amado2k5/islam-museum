@@ -2,8 +2,8 @@
 id: event/tughril-takes-rayy-435
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/tughril-takes-rayy-435.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/tughril-takes-rayy-435.md}
 ---
 ## Özet
 435 Hicri'de, Selçuklu lideri Tuğril Beg Ray şehrini ele geçirdi. Ordusu burada çatışma ve yağmalamalar sonrası ağır kayıplar verdi, şehirde sadece yaklaşık 3.000 kişi kaldı {cite:shadharat-dhahab p. 254}.

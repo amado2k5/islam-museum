@@ -2,8 +2,8 @@
 id: person/sahib-ibn-abbad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sahib-ibn-abbad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/sahib-ibn-abbad.md}
 ---
 ## Genel Bakış
 Büyülerin vahibi ve tanınmış bir kütüphanenin sahibi olan Yoldaş İsmail bin Abbad el-Talaqani {cite:kashf-zunun-furqan p.527-528}.

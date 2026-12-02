@@ -2,8 +2,8 @@
 id: event/fall-of-valencia-636
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/fall-of-valencia-636.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/fall-of-valencia-636.md}
 ---
 ## جائزہ
 دشمن نے منگل، 17 جعفر 636 ہجری کو معاہدے کے ذریعے ویلنسیا پر قبضہ کر لیا۔ {cite:nafh-tib-maqqari p.464}

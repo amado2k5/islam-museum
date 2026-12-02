@@ -2,8 +2,8 @@
 id: person/al-khazin-al-baghdadi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-khazin-al-baghdadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-khazin-al-baghdadi.md}
 ---
 ## خلاصہ
 علاء الدین علی ابن محمد بن ابراہیم البغدادی، جنہیں الخزین کے نام سے جانا جاتا ہے، قرآن کی تفسیر کے ماہر اور جدید عالم تھے؛ انہوں نے 1280 اور 1341 عیسوی کے بائبل کے ریکارڈز کا ذکر کیا {cite:biblissima Q16866}. وہ تفسیر 'لباب الطوال' کے مصنف ہیں۔

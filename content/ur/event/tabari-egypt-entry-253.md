@@ -2,8 +2,8 @@
 id: event/tabari-egypt-entry-253
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/tabari-egypt-entry-253.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/tabari-egypt-entry-253.md}
 ---
 ## جائزہ
 الطبری نے شام اور فلسطین سے مصر تک اپنے عظیم علمی سفر کا آغاز کیا، بیروت اور جدید مراکز جیسے حمص، رملہ اور اشکلون سے گزرا؛ ان کا مصر میں داخلہ 253/867 میں کسی حد تک یقینی ہے {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

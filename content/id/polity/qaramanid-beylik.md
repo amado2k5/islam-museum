@@ -2,8 +2,8 @@
 id: polity/qaramanid-beylik
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/polity/qaramanid-beylik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/polity/qaramanid-beylik.md}
 ---
 ## Ikhtisar
 Qaramanid, pangeran Turkmen di tanah Romawi. Mereka merebut sebagian tanah Bizantium antara Sivas dan tanah Ottoman, dari Antiokhia dan Al-Alaya di pegunungan laut hingga Konya. {cite:tarikh-ibn-khaldun-ibar p.1553-1554}

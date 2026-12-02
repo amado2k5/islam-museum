@@ -2,8 +2,8 @@
 id: person/abu-mikhnaf
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/abu-mikhnaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/person/abu-mikhnaf.md}
 ---
 ## Ikhtisar
 Abu Mikhnaf Lot ibn Yahya al-Azdi al-Ghamidi, al-Akhbari al-Kafyan. Ibn al-Nadim mengatakan bahwa para ulama mengatakan ia melampaui yang lain dalam memahami narasi dan penaklukan Irak. {cite:fihrist-ibn-al-nadim p. 292-293}

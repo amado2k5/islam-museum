@@ -2,8 +2,8 @@
 id: event/yaqut-mujam-621
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yaqut-mujam-621.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/yaqut-mujam-621.md}
 ---
 ## خلاصہ
 یاقوت نے 20 صفر 621 / 13 مارچ 1224 کو حلب میں *یونیورسل کونسل* کا مسودہ مکمل کیا اور اس کی دستخط شدہ نقل قفتی لائبریری کو عطیہ کی۔ {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 278}.

@@ -2,8 +2,8 @@
 id: event/earthquake-istanbul-bayezid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/earthquake-istanbul-bayezid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/earthquake-istanbul-bayezid.md}
 ---
 ## خلاصہ
 منفی رپورٹ سے ظاہر ہوتا ہے کہ ایک ہی وقت میں قسطنطنیہ میں بڑی تعداد میں زلزلے آئے [[person/bayazid-ii|بایزید دوم]] {cite:dawlat-uthmaniyya-salabi p. 174}.

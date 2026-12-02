@@ -2,8 +2,8 @@
 id: person/abdallah-ibn-al-khattab-al-hakami
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abdallah-ibn-al-khattab-al-hakami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abdallah-ibn-al-khattab-al-hakami.md}
 ---
 ## جائزہ
 حکمران خاندان سے، وہ 294 ہجری میں شہسواروں اور مردوں کے ایک گروہ کے ساتھ الہادی آیا، جو اپنے کزن الفطیف ابن محمد الحج کے خوف سے فرار ہو کر ان کے ساتھ نجران چلے گئے۔

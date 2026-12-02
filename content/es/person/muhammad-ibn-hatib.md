@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-hatib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/muhammad-ibn-hatib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/muhammad-ibn-hatib.md}
 ---
 ## Resumen
 Ibn Hatib ibn al-Harith y Fatimah bint al-Mujallal, que llegaron con su madre y su hermano en uno de los dos barcos. {cite:ibn-hisham-saqqa 4/7}

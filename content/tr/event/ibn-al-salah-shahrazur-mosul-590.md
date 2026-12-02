@@ -2,8 +2,8 @@
 id: event/ibn-al-salah-shahrazur-mosul-590
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/ibn-al-salah-shahrazur-mosul-590.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/ibn-al-salah-shahrazur-mosul-590.md}
 ---
 ## Özet
 İbn Salah, babası Salah ile Şahrazur'da fıkıh eğitimi aldı; Salah'ın babası bölgenin şeyhiydi, ardından Musul'a götürüldü ve bir süre eğitim aldı, Zahahabi okulunda üstün başarı gösterdi. {cite:tarikh-islam-dhahabi p. 185}

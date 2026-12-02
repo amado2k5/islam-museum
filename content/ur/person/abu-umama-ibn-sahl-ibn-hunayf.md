@@ -2,8 +2,8 @@
 id: person/abu-umama-ibn-sahl-ibn-hunayf
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-umama-ibn-sahl-ibn-hunayf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abu-umama-ibn-sahl-ibn-hunayf.md}
 ---
 ## جائزہ
 ابو امامہ بن صالح بن حنیف الانصاری بنی بیاضہ سے؛ الوقدی نے کہا کہ ان کے ساتھ رفاقت تھی، وہ خلیفہ تھے اور البغاوی انہیں صحابہ میں شمار کرتے تھے۔ {cite:ibn-hajar-isaba p.1620}

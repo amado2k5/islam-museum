@@ -2,8 +2,8 @@
 id: event/al-suyuti-completes-tafsir-al-jalalayn-870
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-suyuti-completes-tafsir-al-jalalayn-870.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/al-suyuti-completes-tafsir-al-jalalayn-870.md}
 ---
 ## خلاصہ
 [[person/al-suyuti|جلال الدین السیوتی]] مکمل [[person/jalal-al-din-al-mahalli|جلال الدین المحلی]] سورۃ البقرہ کی تشریح سورۃ الاسرا کے آخر تک، جس سے دونوں حصے ایک کتاب بن گئے، [[work/tafsir-al-jalalayn|دو گلیلیوں کی تشریح]]. {cite:tafsir-jalalayn-lithograph-1278 p.4} {cite:tafsir-jalalayn-lithograph-1278 p.369}

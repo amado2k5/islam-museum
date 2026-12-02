@@ -2,8 +2,8 @@
 id: event/tughril-takes-rayy-435
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/tughril-takes-rayy-435.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/tughril-takes-rayy-435.md}
 ---
 ## خلاصہ
 435 ہجری میں، سلجوقیوں کے رہنما طغرل بیگ نے رے شہر پر قبضہ کر لیا۔ اس کی فوج کو وہاں لڑائی اور لوٹ مار کے بعد بھاری نقصان اٹھانا پڑا، جس کے نتیجے میں شہر میں صرف تقریبا 3,000 لوگ رہ گئے {cite:shadharat-dhahab p. 254}.

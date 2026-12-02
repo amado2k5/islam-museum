@@ -2,8 +2,8 @@
 id: event/ibn-khaldun-parents-die-black-death-1349
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-khaldun-parents-die-black-death-1349.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/ibn-khaldun-parents-die-black-death-1349.md}
 ---
 ## خلاصہ
 1349 عیسوی میں، بلیک پلیگ نے حملہ کیا [[place/tunis|تیونس]], مارو [[person/ibn-khaldun|ان کے والد ابن خلدون]]. {cite:britannica-ibn-khaldun}

@@ -2,8 +2,8 @@
 id: event/egypt-census-837
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/egypt-census-837.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/egypt-census-837.md}
 ---
 ## Genel Bakış
 "Altın Parçaları", 837 Hicri yılını İskenderiye ve Mısır köylerinde dokumacıların sayıldığını, öncekiyle karşılaştırarak kaydeder. {cite:shadharat-dhahab p. 226}

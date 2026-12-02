@@ -2,8 +2,8 @@
 id: person/abu-mikhnaf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abu-mikhnaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/abu-mikhnaf.md}
 ---
 ## Genel Bakış
 Ebu Mihnaf Lot ibn Yahya el-Azdi el-Ghamidi, el-Akhbari el-Kafyan. İbn el-Nadim, alimlerin onun Irak'ın anlatımlarını ve fetihlerini anlamada diğerlerinden üstün olduğunu söylediğini söyler. {cite:fihrist-ibn-al-nadim p. 292-293}

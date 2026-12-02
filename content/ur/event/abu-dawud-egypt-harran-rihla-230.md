@@ -2,8 +2,8 @@
 id: event/abu-dawud-egypt-harran-rihla-230
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/abu-dawud-egypt-harran-rihla-230.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/abu-dawud-egypt-harran-rihla-230.md}
 ---
 ## جائزہ
 ابو داؤد نے حجاز، مصر، شام اور سرحدوں میں بہت سے اساتذہ کو سنا؛ جزیرہ میں ابو جعفر النفیلی اور الدائرہ؛ حلب میں ابو طبہ الربیع ابن نافع؛ حران میں احمد ابن ابی شعیب سے؛ اور حمص میں حیوا اور یزید ابن عبد الربیع۔ {cite:tarikh-islam-dhahabi p. 359}.
