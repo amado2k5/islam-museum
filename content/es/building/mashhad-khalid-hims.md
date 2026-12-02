@@ -2,16 +2,19 @@
 id: building/mashhad-khalid-hims
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/mashhad-khalid-hims.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/building/mashhad-khalid-hims.md}
 ---
-## Visión general
-Un santuario a las afueras de [[place/homs|Homs]] que la gente común atribuye a [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]]. {cite:umari-masalik-1924 p. 219}
 
-## La corrección de al-Umari
-Ibn Fadl Allah al-Umari niega con firmeza esta atribución. Dice que Umar ibn al-Khattab destituyó a Khalid de Homs y lo convocó a Medina, donde murió, y que Umar estaba disgustado con él después de su muerte. {cite:umari-masalik-1924 p. 219}
+## Resumen
+Un santuario fuera de Homs que la gente común atribuye a Khalid ibn al-Walid; Ibn Fadl Allah al-Umari niega firmemente esta atribución {cite:umari-masalik-1924 p. 259}.
 
-Al-Umari sostiene que la tumba pertenece a Khalid ibn Yazid ibn Mu'awiya. {cite:umari-masalik-1924 p. 219}
+## Corrección de Al-Umari
+Al-Umari escribe que se dice que la tumba está fuera de Homs, pero esto no es correcto: se trata de Khalid ibn Yazid ibn Mu'awiya, declarado categóricamente {cite:umari-masalik-1924 p. 259}. Explica que Umar ibn al-Khattab había retirado a Khalid (ibn al-Walid) de Homs y lo convocó a Medina, donde murió, y que Umar estaba disgustado con él incluso después de su muerte {cite:umari-masalik-1924 p. 259}.
 
-## Lo que necesita fuente
-Aquí no se registra ninguna otra opinión sobre quién yace en la tumba, y hace falta una fuente adicional.
+## Confirmación del índice
+El propio índice del libro enumera "la tumba de Khalid ibn Yazid el Omeya fuera de Homs (la gente común la toma como la tumba de Khalid ibn al-Walid, lo cual es un error)" {cite:umari-masalik-1924 p. 27}.
+
+## Notas curatoriales
+- Fuente: Masalik al-Absar fi mamalik al-amsar, ed. Ahmad Zaki Pasha, vol. 1, impresión de 1924, escaneo p. 259 (impreso p. 231) y escaneo índice p. 27.
+- Citado por la página de escaneo según el registro fuente.

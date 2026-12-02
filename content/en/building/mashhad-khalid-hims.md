@@ -2,15 +2,19 @@
 id: building/mashhad-khalid-hims
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "Devin subagent (prose-gaps building)", model: "Devin", run: devin-building-2, source: "Masalik al-Absar fi mamalik al-amsar, 1924 printing, vol. 1 scan p. 259" }
 ---
-## Overview
-A shrine outside [[place/homs|Homs]] that the common people attribute to [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]]. {cite:umari-masalik-1924 p. 219}
+
+## Summary
+A shrine outside Homs that the common people attribute to Khalid ibn al-Walid; Ibn Fadl Allah al-Umari firmly denies this attribution {cite:umari-masalik-1924 p. 259}.
 
 ## Al-Umari's correction
-Ibn Fadl Allah al-Umari firmly denies this attribution. He says that Umar ibn al-Khattab removed Khalid from Homs and summoned him to Medina, where he died, and that Umar was displeased with him after his death. {cite:umari-masalik-1924 p. 219}
+Al-Umari writes that the tomb is said to be outside Homs, but this is not correct: it is Khalid ibn Yazid ibn Mu'awiya, stated categorically {cite:umari-masalik-1924 p. 259}. He explains that Umar ibn al-Khattab had removed Khalid (ibn al-Walid) from Homs and summoned him to Medina, where he died, and that Umar was displeased with him even after his death {cite:umari-masalik-1924 p. 259}.
 
-Al-Umari holds that the tomb belongs to Khalid ibn Yazid ibn Mu'awiya. {cite:umari-masalik-1924 p. 219}
+## Index confirmation
+The book's own index lists "the tomb of Khalid ibn Yazid the Umayyad outside Homs (the common people take it for the tomb of Khalid ibn al-Walid, which is an error)" {cite:umari-masalik-1924 p. 27}.
 
-## What needs a source
-No other view on who lies in the tomb is recorded here, and an additional source is needed.
+## Curatorial notes
+- Source read: Masalik al-Absar fi mamalik al-amsar, ed. Ahmad Zaki Pasha, vol. 1, 1924 printing, scan p. 259 (printed p. 231) and index scan p. 27.
+- Cited by scan page per the source record.

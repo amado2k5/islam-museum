@@ -181,3 +181,7 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-01 packet devin-align-156: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
 - - 2026-12-01 packet devin-align-157: 4 entities, languages ar, en, es, fr, ur (align track, document translation).
 - - 2026-12-01 packet devin-align-158: 12 entities, languages ar, id, tr, ur (align track, document translation).
+- devin-building-1: 12 group-D buildings, dossiers from Archnet via Wayback, ar+en drafted; ur/tr/id from ar and fr/es from en by document translation.
+- devin-building-2: 15 group-C/D buildings, dossiers from EI2/Masalik al-Absar/Duha/Wikidata, ar+en drafted; ur/tr/id from ar and fr/es from en by document translation.
+- devin-place-1: 14 group-C places, dossiers from Futuh al-Buldan/Nuzhat al-Mushtaq/EI2, ar+en drafted; ur/tr/id from ar and fr/es from en by document translation.
+- devin-object-1: 12 group-D objects, dossiers from V&A/Met/Cleveland/TEI Epigraphy/Wikidata, ar+en drafted; ur/tr/id from ar and fr/es from en by document translation.
