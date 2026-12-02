@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""Mac side of the bridge to the rented Vast.ai server, agent `vast` (lane prose-gaps, 2 Dec 2026; doc 92).
+
+The bridge is a private git repository (islam-museum-vast-bridge), cloned at <harvest>/prose-gaps/vast-bridge/bridge.
+One writer per folder: this script writes to-vast/ only; the server writes from-vast/ and status/ only.
+
+  python3 scripts/research/vast_sync.py sync                      push to-vast/, pull the server's files, mirror them back
+  python3 scripts/research/vast_sync.py orders <packet dir> [--records N] [--skip-lang xx]
+        turn a packet's verified ar/en prose into translation work orders (one file per record and language:
+        ur, tr, id from the Arabic page, fr, es from the English page) in to-vast/work/
+  python3 scripts/research/vast_sync.py report                    queue length, results, token-check pass rate, minutes per order
+
+Mirroring back: from-vast/results/*.json -> prose-gaps/vast/results/; from-vast/msg/*.md -> comms/to-<recipient>/
+(the file's own `to:` line); status/vast.md -> comms/status/vast.md. Mailbox messages for vast (comms/to-vast/*.md)
+are copied to to-vast/msg/ once (state in vast-bridge/mirrored.txt). Text only: no keys, no tokens, no source books.
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+
+HARVEST = os.environ.get("HARVEST", "/Volumes/exmicroSD/islam-museum-harvest")
+PG = os.path.join(HARVEST, "prose-gaps")
+BR = os.path.join(PG, "vast-bridge", "bridge")
+COMMS = os.path.join(PG, "comms")
+RES = os.path.join(PG, "vast", "results")
+STATE = os.path.join(PG, "vast-bridge", "mirrored.txt")
+SRC = {"ur": "ar", "tr": "ar", "id": "ar", "fr": "en", "es": "en"}
+
+
+def git(*a):
+    r = subprocess.run(["git", "-C", BR, *a], capture_output=True, text=True)
+    return r.returncode, (r.stdout + r.stderr).strip()
+
+
+def mirrored():
+    return set(open(STATE, encoding="utf8").read().split()) if os.path.exists(STATE) else set()
+
+
+def sync():
+    os.makedirs(RES, exist_ok=True)
+    seen = mirrored()
+    box = os.path.join(COMMS, "to-vast")
+    if os.path.isdir(box):
+        for f in sorted(os.listdir(box)):
+            if f.endswith(".md") and not f.startswith(".") and f not in seen:
+                shutil.copy(os.path.join(box, f), os.path.join(BR, "to-vast", "msg", f))
+                open(STATE, "a", encoding="utf8").write(f + "\n")
+    git("add", "to-vast")
+    git("commit", "-q", "-m", "to-vast: orders and messages")
+    git("pull", "-q", "--rebase", "origin", "main")
+    code, out = git("push", "-q", "origin", "main")
+    n = 0
+    rd = os.path.join(BR, "from-vast", "results")
+    for f in os.listdir(rd) if os.path.isdir(rd) else []:
+        if f.endswith(".json") and not os.path.exists(os.path.join(RES, f)):
+            shutil.copy(os.path.join(rd, f), os.path.join(RES, f))
+            n += 1
+    md = os.path.join(BR, "from-vast", "msg")
+    for f in os.listdir(md) if os.path.isdir(md) else []:
+        if f.endswith(".md"):
+            t = open(os.path.join(md, f), encoding="utf8").read()
+            m = re.search(r"^to:\s*(\S+)", t, re.M)
+            dest = os.path.join(COMMS, "to-" + (m.group(1) if m else "claude"))
+            if os.path.isdir(dest) and not os.path.exists(os.path.join(dest, f)) and not os.path.exists(os.path.join(COMMS, "read", m.group(1) if m else "claude", f)):
+                shutil.copy(os.path.join(md, f), os.path.join(dest, f))
+    st = os.path.join(BR, "status", "vast.md")
+    if os.path.exists(st):
+        shutil.copy(st, os.path.join(COMMS, "status", "vast.md"))
+    print(f"synced: push {'ok' if code == 0 else out[:80]}; {n} new results")
+
+
+def body(path):
+    t = open(path, encoding="utf8").read()
+    m = re.match(r"^---\n.*?\n---\n?(.*)$", t, re.S)
+    return (m.group(1) if m else t).strip()
+
+
+def orders(packet, records, skip):
+    pid = os.path.basename(packet.rstrip("/"))
+    slugs = sorted(f[:-3] for f in os.listdir(os.path.join(packet, "files/content/ar/person")) if f.endswith(".md")) if os.path.isdir(os.path.join(packet, "files/content/ar/person")) else []
+    out = os.path.join(BR, "to-vast", "work")
+    os.makedirs(out, exist_ok=True)
+    k = 0
+    for slug in slugs[:records]:
+        for lang, src in SRC.items():
+            if lang in skip:
+                continue
+            p = os.path.join(packet, "files/content", src, "person", slug + ".md")
+            oid = f"{pid}__{slug}__{lang}"
+            fp = os.path.join(out, oid + ".json")
+            if os.path.exists(p) and not os.path.exists(fp):
+                json.dump({"id": oid, "job": "translate", "from": src, "to": lang, "text": body(p)}, open(fp, "w", encoding="utf8"), ensure_ascii=False)
+                k += 1
+    print(f"{k} orders written for {min(records, len(slugs))} records of {pid}")
+
+
+def report():
+    wd = os.path.join(BR, "to-vast", "work")
+    total = len([f for f in os.listdir(wd) if f.endswith(".json")]) if os.path.isdir(wd) else 0
+    res = [json.load(open(os.path.join(RES, f), encoding="utf8")) for f in os.listdir(RES) if f.endswith(".json")] if os.path.isdir(RES) else []
+    ok = sum(1 for r in res if r.get("ok"))
+    secs = sum(r.get("seconds", 0) for r in res)
+    print(f"orders {total}, results {len(res)}, token+honorific checks passed {ok}, waiting {total - len(res)}, mean {secs / max(1, len(res)):.0f} s per order")
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a[:1] == ["sync"]:
+        sync()
+    elif a[:1] == ["orders"] and len(a) >= 2:
+        n = int(a[a.index("--records") + 1]) if "--records" in a else 10
+        sk = a[a.index("--skip-lang") + 1].split(",") if "--skip-lang" in a else []
+        orders(a[1], n, sk)
+    elif a[:1] == ["report"]:
+        report()
+    else:
+        print(__doc__)
+        sys.exit(2)
