@@ -16,3 +16,6 @@ Abu al-Ma'ali mengumpulkan orang Badui dari Banu Kilab dan memimpin mereka menge
 
 ## Catatan untuk Peneliti
 - Halaman ini hanya didasarkan pada narasi Ibn al-Athir; ia membutuhkan sumber tambahan. Halaman ini tidak membahas puisinya.
+
+## Tahun wafatnya
+Tahun wafatnya disebutkan dengan dua cara. Ibnu al-Athir menempatkan pembunuhannya pada Rabi al-Akhir 361 H {cite:kamil-ibn-al-athir p.433}; al-Zirikli memberikan tahun hidupnya 320-357 H (932-968 M) {cite:al-aalam vol. 2 p. 155}. Catatan data museum mengikuti 357 H, yang disepakati al-Zirikli dan Wikidata, dan halaman ini melaporkan 361 versi Ibnu al-Athir sebagai riwayatnya.

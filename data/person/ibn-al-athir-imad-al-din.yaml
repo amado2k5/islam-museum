@@ -2,33 +2,32 @@ id: person/ibn-al-athir-imad-al-din
 class: person
 label: { ar: "ابن الأثير عماد الدين", en: "Ibn al-Athir Imad al-Din", es: "Ibn al-Athir Imad al-Din", fr: "Ibn al-Athir Imad al-Din", ur: "ابن اثیر عماد الدین" }
 names:
-  - { kind: full, lang: ar, value: "إسماعيل بن أحمد بن سعيد بن عبد الكريم الشيباني" }
+  - { kind: full, lang: ar, value: "إسماعيل بن أحمد بن سعيد" }
   - { kind: laqab, lang: ar, value: "عماد الدين" }
-  - { kind: nisba, lang: ar, value: "الجزري" }
+  - { kind: nisba, lang: ar, value: "الحلبي" }
 gender: male
-roles: [historian, poet]
+roles: [writer, scholar]
 traditions: [sunni]
-born: { edtf: "1245~", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1299", hijri: "0699", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1254", hijri: "0652", calendar: julian, precision: year, status: tradition, note: "652 AH (1254 CE) after al-Zirikli, al-A'lam vol. 1 p. 309. An earlier value of about 1245 CE (643 AH) came from the Mawsu'at A'lam al-Ulama wa-l-Udaba and is not supported by al-Zirikli's entry.", sources: [source/al-aalam] }
+died: { edtf: "1299", hijri: "0699", calendar: julian, precision: year, status: tradition, note: "Killed near Homs; 699 AH (1299 CE) after al-Zirikli, al-A'lam vol. 1 p. 309.", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "المؤرخ عماد الدين إسماعيل بن أحمد بن سعيد الشيباني الجزري؛ من سلالة ابن الأثير الجزري، صاحب «الباهر في تاريخ دولة الأتابكة بالموصل»، جمع بين الرواية التاريخية والنظم."
-  en: "The historian Imad al-Din Isma'il ibn Ahmad ibn Sa'id al-Jazari al-Shaybani, of the Ibn al-Athir scholarly family; author of 'al-Bahir fi Tarikh Dawlat al-Atabika bi-l-Mawsil', combining historical narrative with verse."
-  es: "El historiador Imad al-Din Isma'il ibn Ahmad ibn Sa'id al-Jazari al-Shaybani, de la familia de eruditos Ibn al-Athir; autor de 'al-Bahir fi Tarikh Dawlat al-Atabika bi-l-Mawsil', que combina narrativa histórica con verso."
-  fr: "L'historien Imad al-Din Isma'il ibn Ahmad ibn Sa'id al-Jazari al-Shaybani, de la famille savante Ibn al-Athir; auteur de « al-Bahir fi Tarikh Dawlat al-Atabika bi-l-Mawsil », combinant récit historique et vers."
-  ur: "مؤرخ عماد الدین اسماعیل بن احمد بن سعید الجزاری الشیبانی، ابن الاثیر کے علمی خاندان سے؛ \"البحیر فی تاریخ دولت الاتبیکا بئل الموسل\" کے مصنف، تاریخی روایت کو آیت کے ساتھ ملاتے ہیں۔"
-  tr: "Tarihçi İmaddin İsmail bin Ahmed ibn Sa'id al-Shaybani al-Jazari; 'Musul'da Al-Bahir fi Tarikh Dawlat al-Atabeg' adlı kitabın yazarı İbn al-Athir al-Jazari'nin torunudur ve tarihsel anlatı ile şiiri birleştirmiştir."
-  id: "Sejarawan Imad al-Din Ismail ibn Ahmad ibn Sa'id al-Shaybani al-Jazari; keturunan Ibn al-Athir al-Jazari, penulis 'Al-Bahir fi Tarikh Dawlat al-Atabeg in Mosul,' menggabungkan narasi sejarah dan puisi."
+  ar: "إسماعيل بن أحمد بن سعيد، عماد الدين ابن الأثير ⁦(652 - 699هـ)⁩، كاتب من العلماء بالأدب، شافعي، حلبي الأصل، تولى كتابة الدرج بالديار المصرية وقُتل بظاهر حمص؛ وهو غير المؤرخ الموصلي عز الدين ابن الأثير الجزري {cite:al-aalam vol. 1 p. 309}."
+  en: "Isma'il ibn Ahmad ibn Sa'id, Imad al-Din ibn al-Athir (652-699 AH), a chancery secretary and scholar of literature, Shafi'i, of Aleppan origin, who held the post of kitabat al-darj in Egypt and was killed near Homs; not the Mosul historian Izz al-Din ibn al-Athir al-Jazari {cite:al-aalam vol. 1 p. 309}."
+  es: "Ismail ibn Ahmad ibn Sa'id, Imad al-Din ibn al-Atir (652-699 AH), secretario de cancillería y erudito en literatura, chafií, de origen aleppino, que ocupó el cargo de kitabat al-darj en Egipto y fue muerto cerca de Homs; no es el historiador de Mosul Izz al-Din ibn al-Atir al-Yazari {cite:al-aalam vol. 1 p. 309}."
+  fr: "Isma'il ibn Ahmad ibn Sa'id, Imad al-Din ibn al-Athir (652-699 AH), secrétaire de chancellerie et savant en littérature, chafiite, d'origine alépine, qui occupa la charge de kitabat al-darj en Égypte et fut tué près de Homs ; il n'est pas l'historien de Mossoul Izz al-Din ibn al-Athir al-Jazari {cite:al-aalam vol. 1 p. 309}."
+  ur: "اسماعیل بن احمد بن سعید، عماد الدین ابن الاثیر ⁦(652 - 699ھ)⁩، دیوانی کاتب اور ادب کے عالم، شافعی، اصلاً حلب کے رہنے والے؛ مصر میں «کتابۃ الدرج» کے منصب پر رہے اور حمص کے قریب قتل ہوئے؛ وہ موصل کے مؤرخ عز الدین ابن الاثیر الجزری نہیں ہیں {cite:al-aalam vol. 1 p. 309}۔"
+  tr: "İsmâîl b. Ahmed b. Saîd, İmâdüddîn İbnü'l-Esîr (652-699 H.); divan kâtibi ve edebiyat âlimi, Şafiî, aslen Halepli; Mısır'da ed-Dercü kâtipliği görevini üstlendi ve Humus yakınlarında öldürüldü; Musul tarihçisi İzzüddîn İbnü'l-Esîr el-Cezerî değildir {cite:al-aalam vol. 1 p. 309}."
+  id: "Ismail bin Ahmad bin Sa'id, Imaduddin Ibnu al-Atsir (652-699 H), sekretaris kanselerai dan ulama sastra, bermazhab Syafi'i, berasal dari Aleppo, yang memegang jabatan kitabah ad-darj di Mesir dan terbunuh di dekat Homs; ia bukan sejarawan Mosul Izzuddin Ibnu al-Atsir al-Jazari {cite:al-aalam vol. 1 p. 309}."
 wings: [people]
 themes: [history-writing-and-social-thought, literature]
 periods: [period/crusades-ayyubid-mamluk]
-regions: [levant-iraq]
+regions: [egypt-nile, levant-iraq]
 story_roles:
-  - { role: historian, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { role: scholar, status: tradition, sources: [source/al-aalam] }
 faith:
-  - { value: sunni, basis: tradition, note: "من بيت ابن الأثير العلمي بالموصل؛ يُسجَّل ضمن الإطار السني للمتحف." }
+  - { value: sunni, basis: tradition, note: "شافعي بحسب الزركلي؛ يُسجَّل ضمن الإطار السني للمتحف." }
 relations:
-  - { type: lived_in, target: place/mosul }
-  - { type: authored, target: work/al-bahir-fi-tarikh-al-atabika, sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: died_in, target: place/homs, confidence: medium, note: "Al-Zirikli: killed 'bi-zahir Hims' (outside Homs) in an engagement with the Tatars", sources: [source/al-aalam] }
 sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published

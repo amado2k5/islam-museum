@@ -23,7 +23,7 @@ faith:
     note: "His full name in the sources carries 'al-Shafi'i' and the TDV biography documents his Shafi'i legal study; BEA records a traditional religious education in Quranic studies, hadith, fiqh and Arabic at Cairo's religious institutions. Shafi'i is the documented tradition, not inferred from name or place alone."
     sources: [source/tdv-ibnul-mecdi, source/islamsci-ibn-al-majdi-bea]
 born: { edtf: "1366~", hijri: "0767", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد بالقاهرة 767 {cite:shadharat-dhahab p. 268}; BEA gives August 1366.", sources: [source/shadharat-dhahab, source/islamsci-ibn-al-majdi-bea] }
-died: { edtf: "1447-02-09~", hijri: "0850-11-21", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ليلة السبت 21 ذي القعدة 850 {cite:shadharat-dhahab p. 268}; BEA gives 27/28 January 1447.", sources: [source/shadharat-dhahab, source/islamsci-ibn-al-majdi-bea] }
+died: { edtf: "1447-01-28~", hijri: "0850-11-11", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ليلة السبت حادي عشر ذي القعدة 850 {cite:shadharat-dhahab p. 268}; BEA gives 27/28 January 1447.", sources: [source/shadharat-dhahab, source/islamsci-ibn-al-majdi-bea] }
 relations:
   - { type: lived_in, target: place/cairo, confidence: low, note: "Associated with Cairo per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
 inventions:

@@ -32,10 +32,12 @@ Tranco (tranco-list.eu) is a research ranking of popular domains, recomputed dai
 | 2026-11-29 | 520,227 |
 | 2026-11-30 | 494,099 |
 | 2026-12-01 | 470,128 |
+| 2026-12-02 | 449,957 |
 
-Latest, checked 1 December 2026: **#470,128** on the list dated 1 December 2026 — up 23,971 places in a day from #494,099 (list of 30 November), and well inside the top 1,000,000 this log watches. The museum opened on 11 October 2026; 51 days later it stands 4,139,839 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 1 December rank was read from the published list file itself (list JZYLY, the full list of 4,282,346 domains) before the API carried it.
+Latest, checked 2 December 2026: **#449,957** on the list dated 2 December 2026 — up 20,171 places in a day from #470,128 (list of 1 December), and well inside the top 1,000,000 this log watches. The museum opened on 11 October 2026; 52 days later it stands 4,160,010 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 2 December rank was read from the published list file itself (list 94LZ2, the full list of 4,269,115 domains) before the API carried it.
 Also recorded 30 November 2026: Cisco Umbrella's Top 1M places islam.museum at #787,553 (verified in the published list file); SimilarWeb has a profile for the domain but publishes no rank for it yet (its October 2026 estimate is the only figure it shows); Cloudflare Radar places the domain in its Top 200K bucket.
 Also recorded 1 December 2026: Cisco Umbrella's Top 1M places islam.museum at #633,088 (verified in the published list file; up from #787,553 on 30 November); Cloudflare Radar places the domain in its Top 100K bucket (read on the Radar domain page, 1 December 2026; up from the Top 200K bucket recorded in November).
+Also recorded 2 December 2026: Cisco Umbrella's Top 1M list of 2 December does not include islam.museum (verified in the published list file; it stood at #633,088 on 1 December — Umbrella's daily DNS-query list is volatile). Cloudflare Radar's bucket could not be re-read on 2 December — the ranking section of its domain page is script-rendered and did not appear in the fetched page; it was Top 100K when last read, on 1 December. SimilarWeb still publishes no rank for the domain.
 
 The wider reach evidence — Cloudflare visitor and request analytics, AI Crawl Control
 operator figures, referrals and the Singapore cloud-network investigation — lives in

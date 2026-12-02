@@ -16,3 +16,6 @@ Ibn al-Athir says that al-Muti' deposed himself, handed the affair to his son, a
 Al-Dhahabi, as al-Suyuti quotes him, said that al-Muti' and his son were weak under the Buyids. {cite:tarikh-khulafa-minhaj-1434 p.624} Al-Suyuti says that the caliphate was never weaker in anyone's time than in his, and that no ruler's power was ever stronger than that of Adud al-Dawla. {cite:tarikh-khulafa-minhaj-1434 p.626-630}
 
 The sources differ on the name of his mother and on whether he was the son of al-Muti' or of al-Mustakfi. This needs an additional source.
+
+## His kunya
+His kunya is given in two ways. Al-Suyuti has Abu Bakr {cite:tarikh-khulafa-minhaj-1434 p.624}; al-Zirikli calls him Abu al-Fadl, gives his name as Abd al-Karim ibn al-Fadl al-Muti' li-Llah ibn al-Muqtadir, and his years as 317-393 AH (929-1003 CE) {cite:al-aalam vol. 4 p. 53-54}. This page keeps Abu Bakr as al-Suyuti's form and reports al-Zirikli's as his.

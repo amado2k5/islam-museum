@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Banu Makhzum [[group/quraysh|soylularından bir Qureyşi]] sahabesi; Müminlerin Annesi Um Salamah'ın kardeşi ve Peygamber Atikah bint Abd al-Muttalib'in kuzeniydi. Mekke'de uzun süre bu çağrıya karşı düşman oldu ve ardından fetih yılında Kartalın [[event/siege-of-taif|Kartalı olarak İslam'a geçti ve Taif]] kuşatması sırasında {cite:ibn-hisham-saqqa 4/42-44, 129} ona ok atılarak şehit edildi.
+Banu Makhzum [[group/quraysh|soylularından bir Qureyşi]] sahabesi; Müminlerin Annesi Um Salamah'ın kardeşi ve Peygamber'in halası Atikah bint Abd al-Muttalib'in oğluydu. Mekke'de uzun süre bu çağrıya karşı düşman oldu ve ardından fetih yılında Kartalın [[event/siege-of-taif|Kartalı olarak İslam'a geçti ve Taif]] kuşatması sırasında {cite:ibn-hisham-saqqa 4/42-44, 129} ona ok atılarak şehit edildi.
 
 ## İslamı ve Şehitliği
 Abdullah ibn Ebi Umeyye, Ebu Sufyan bin el-Haris ile birlikte İslam'ı aramak için Mekke'yi fethetmek üzere yola çıktı. Peygamber'i kartal ile buluştular ve Üm Selame onlar için aracılık etti, bu yüzden Peygamber onları kabul etti ve İslam'ı benimsedi {cite:ibn-hisham-saqqa 4/42-44}. Mekke ve Hunayn'ın fethine tanık oldu, ardından Taif kuşatması sırasında kaleden bir ok atılarak onu vurdu ve şehit etti {cite:ibn-hisham-saqqa 4/129}.
