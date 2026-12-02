@@ -2,20 +2,20 @@
 id: concept/ibana
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02s", source: "source/fiqh-mawsua-kuwaitiyya-noor-v3, pp. 1412-1413" }
 ---
 ## Overview
-For the jurists, ibana is separation or cutting off. It covers the severance of a part from a living creature. The Kuwaiti encyclopedia states the general rule: what is severed from a living creature, other than the wool and hair of an edible animal, is like its carrion, on the basis of a report transmitted in several forms. The encyclopedia notes that the critics judged its chain weak, and that the report's grading is contested. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
-
-## Definition
-The word means to show, to separate or to cut off. The jurists mostly use it in the sense of separation and cutting. One use is a wife's divorce by a final divorce or by khul': she then has her own freedom, and the husband may take her back only by a new contract. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412}
+The entry presents ibana as the masdar of abana, counting showing forth and separation among its lexical senses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It states that the jurists' usage of the word is mostly in the sense of separation and cutting, that is, the separating of one thing from another. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It treats ibana in the sense of separation as synonymous with differentiation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It notes that a wife's severance takes place by irrevocable divorce or by [[concept/khul-fiqh|Khul' (divorce by payment from the wife)]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It adds that she then owns herself and that the husband may not take her back except by a new contract. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412}
 
 ## The general rule
-The jurists agree in general that what is severed from a living creature, other than the wool and hair of an edible animal, is like its carrion, on the report "what is severed from a living creature is dead." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412}
+The entry opens the rulings with what the jurists agree on in general. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It holds that what is severed from a living creature, other than the wool and hair of the edible animal, ranks as [[concept/mayta|Carrion (mayta) and the rulings on dead animals]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It rests this on a report transmitted in several wordings, which al-Hakim transmitted from Abu Sa'id. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It notes that the report is also among Abu Dawud's transmissions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
-The encyclopedia's footnote reports that the report has several versions, including one from Abu Sa'id in al-Hakim with the wording "what is cut from a living creature is dead." It records that al-Dhahabi corrected al-Hakim's authentication, that the chain of Abu Dawud's version is weak, that al-Tirmidhi called one version hasan gharib, and that al-Daraqutni named its defect. The grading is presented here as the encyclopedia gives it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+## The report's transmission
+The entry reports that al-Daraqutni mentioned its defect and then said the mursal form is sounder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It notes that Ibn Maja and others transmitted it with variation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} It records that al-Dhahabi contested al-Hakim's authentication. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} It describes weakness in its chain and reports al-Tirmidhi's grading, after his transmission, of the report as a hasan gharib hadith. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
-A part cut after slaughter and before death may be eaten, though it is generally disliked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+## What is cut after slaughter
+It states that what is cut after slaughter and before death may be eaten, though it is disliked in general. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
 ## Where the topic is treated
-The discussion appears in several chapters: impurity, nakedness (touching and looking at a severed organ), burial, divorce and khul', li'an, slaughter (how to slaughter), hunting, and injury to limbs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+It says the discussion of ibana is treated under [[concept/najasa|Impurity (najasa) and its rulings]] and under the awra, as regards touching and looking at the severed member. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} It also counts [[concept/lian-fiqh|Mutual cursing between spouses (li'an), fiqh rulings]], the slaughtered animals in respect of the manner of slaughter, and hunting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}

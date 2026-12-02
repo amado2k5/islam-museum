@@ -2,34 +2,17 @@
 id: concept/ibdal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ibdal.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/ibdal.md}
 ---
 ## Özet
-Dilsel olarak, ikame bir şeyi başka bir şeyle değiştirmek anlamına gelir ve yerine geçme benzerdir ve hukukçulara göre aynı anlamlara sahiptir. İkame işleminin orijinal anlamı, kendisi için izin verilen şeyi elden çıkarmaya yetkili birinden geliyorsa izin verilir. Kuveyt Fıkıh Ansiklopedisi, okulların farklılıklarını bağlamında ele alır: zekat ve kefaret yükümlülüklerinin yerine koyulması, alınmadan önce fiyat ve satışların değiş tokuş edilmesi, kiralamada yükümlülüklerin yerine koyulması ve belirli vakıfın yerine koyulması. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1414}
+Dilbilimde, tağyir bir şeyin yerine başka bir şey koymaktır ve istibdal da ona benzer; dilbilimciler arasında bu iki kelime arasında anlam bakımından bir fark yoktur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} Fıkıhçılara göre ise, bu, tasarruf türlerinden biridir; asıl olan, tasarruf yetkisine sahip olan kimseler söz konusu olduğunda caiz olmasıdır, ancak şeriata aykırı olan durumlar hariçtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} Hükümleri çeşitli konularda ortaya çıkar; bunlar arasında [[concept/zakat|Zekat]], kurban, kefaret, satış, şuf’a ve [[concept/ijara|kira]] ile [[concept/waqf|Bağış]] bulunmaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1415}
 
-## Tanım ve Terminoloji
-Dilbilimsel olarak, ikame bir şeyi başka bir şeyin yerine koymak demektir. Yerine koyma benzerdir ve dilbilimciler anlam açısından ayrım yapmazlar. Hukukçular her iki terimi de birbirinin yerine kullanırlar. Ansiklopedi daha sonra hukukçuların ikame kavramını bir eşyayı başka bir yere koymak, ikame ise bir vakıf eşyasının nakit karşılığında satılmasını ifade etmek olarak adlandırdığını belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1415}
+## Zekat ve kefaret
+Fıkıh âlimlerinin çoğu, zekât ve kefaretin yerine getirilmesi gereken miktarın değerle değiştirilmesini önler, çünkü hak Allah’ındır ve bunu açıkça belirtilen şeye bağlamıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} Hanefiler ise, yükümlülüğün onlara göre maddi anlamıyla ilgili olması nedeniyle bu ikisinde yerine getirilmesi gereken miktarın değerle değiştirilmesine izin verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414}
 
-## Genel Değerlendirme
-İkame, İslam hukukuna aykırı durumlar hariç, kendisi için uygun olanı yapmaya yetkili biri tarafından yapılması durumunda başlangıçta izin verilen bir işlem türüdür. Bu işlem, hukukçuların izin verilebilirlik, yasak ve yükümlülük arasında ayrım yapmasına neden olabilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+## Fiyatlar ve satış, teslimden önce
+Hukukçular, satış gibi döviz sözleşmeleri ve fiyat değişim kararı konusunda farklı görüşlere sahiptir; Hanafiler ise fiyatların tespiti öncesinde izin verir çünkü bunlar belirtilmez ve belirtilmemiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} Sünen yazarları tarafından İbn Ömer'den rivayet edilen bir haberini çeşitli rivayetlerle aktardılar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} El-Tirmidi ve El-Bayhaki, sadece Samak'ın bunu gündeme getirdiğini söyledi ve El-Şafii hadisin gerçekliği üzerine yorum yaptı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} ] Şafi'ler ve Hanafilerden Zafar, fiyat sabitse, nakit veya başka şekilde, mülkiyetten önce elden çıkarılmasının izin verilmediğini, hatta ipotte olsa bile, mülkiyetten önce takas edilmesinin caiz olduğunu belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} Satılan eşyaya gelince, Hanafiler devredilen eşyanın mülkiyet öncesinde değiştirilmesine izin vermez ve gayrimenkul konusunda anlaşmazlık vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} Şafiiler, satılan eşyanın veya belirtilen fiyatın mülkiyet öncesi değiştirilmesine izin vermezler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} Hanbaliler, satılan eşyanın mülkiyet gerektirmeyen şeyler için mülkiyetten önce elden çıkarılmasına izin verir ve gerekli olanı değiştirmek de mümkün değildir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} Malikiler, satılan eşyanın mülkiyetten önce elden çıkarılmasına izin verir, ancak yiyecek takası hariçtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} Tüm bunlar, takas yasak, salam ve tefecilik için geçerlidir; burada takas yasaktır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414}
 
-## Zekat ve kefaret yerine vergi koymak
-Hukukçuların çoğunluğu genellikle zekatta zorunlu eylemi ve kefareti değerle değiştirmeyi yasaklar, çünkü hak Allah'a aittir ve O'nun şartlarına bağladığı için başkalarına devredilmesi caiz değildir. Hanefiler ise her iki durumda da zorunluluğun değerle değiştirilmesine izin verirler, çünkü onlar için yükümlülük hem maddi hem de değerli olan servet anlamıyla ilgilidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1414}
-
-## Alınmadan önce fiyat değişimi
-Satış gibi takas sözleşmelerinde, fınahiler fiyat değişimi konusunda farklı görüşlere sahiptir. Hanefiler, fiyatlar şartnameyle belirlenmediği ve sözleşmenin zararlarıyla iptal edilmediği için mülkiyetten önce izin verirler. İbn Ömer'in develerin dirhem ve dinara karşılığında değiştirilmesiyle ilgili hadisini aktarırlar; bu hadis, "Ayrılırlarsa ve aranızda hiçbir şey olmazsa zarar yoktur" demektir, yani borç değil, belirli mal varlığı. Şafiiler ve Hanefilerden Zafar ise şöyle derler: fiyat sabitse, nakit ya da başka bir şey, mülkiyetten önce elden çıkarılması olmaz, hatta borç içinde olsa bile, ve aynı hadisi sabit olmayan fiyat olduğuna dair kanıt olarak kullanırlar. Benzer bir görüş Hanbali ve Maliki görüşleridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1414}
-
-Ansiklopedi, dipnotta El-Şafii'nin hadisi özgün olarak yorumladığını, El-Tirmidi ve Bayhaki'nin ise sadece Samak'ın onu 'Samak' (gerçek olan) olarak gördüğünü belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1414}
-
-## Teslim almadan önce öğeyi değiştirme
-Hanefilere göre, satılan eşyanın mülkiyetten önce takas edilmesi yasaktır ve gayrimenkul konusunda görüş ayrılığı vardır. Şafiilere göre, satılan eşyanın ve belirtilen fiyatın teslim edilmeden önce takas edilmesi caiz değildir. Hanbalilere göre, mülkiyet gerektirmeyen durumlarda satılan eşyanın el değiştirilmesi caizdir, ancak mülkiyet gerektiren şeylerin önceden değiştirilmesi yasaktır. Malikiler, satılan eşyanın mülkiyetten önce elden çıkarılmasına izin verir, sadece değişim için yiyecek hariç. Takas ve selam ile tefecilik dışı eşyalar dışında bahsedilen hiçbir şeyin değişimi yasaktır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1414}
-
-## Gerekli ikame
-Değişim zorunlu olabilir; örneğin hayvanın kira sözleşmesinde kusurlu olması veya vadesi gelmesi durumunda kira iptal edilmez; aksine, kiracı onu değiştirmekle yükümlüdür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1414}
-
-## vakıf
-İkame belirli koşullara ve endowment'ta koşullara sahip olabilir; bu, endowment'in argümanlarında bahsetmeye alışkın olduğu on koşuldan biridir. Waqif, ikame ile ikame ilişkilendirir, ta ki noterler bunlar arasında ayrım yapana kadar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1414} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1415}
-
-## Arama Konumları
-Değişim ve değişim kararları, zekat, kurban, kefaret, satış, önlem, kiralama ve vakıf gibi çeşitli konuları kapsar ve her konu kendi bağlamında ayrıntılı olarak ele alınır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1415}
+## Zorunlu değiştirme ve duraklama
+İkame zorunlu olabilir, örneğin hayvan yorgun düştüğünde veya kiracının sorumluluğunda olan mal değer kaybettiğinde, kira sona ermez ve kiraya verenin onu ikame etmesi gerekir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} İkamenin özel durumlar ve şartları da olabilir, vakıf gibi; bu, vakıf sahiplerinin vakıf belgelerinde anmayı alışkanlık haline getirdiği on şarttan biridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1414} Belgeleyenler ikame (ibdal) ile değiştirme (istibdal) arasında ayrım yaparlar; ikameyi bir şeyi diğerinin yerine koymak, değiştirmeyi ise vakıf malını nakitle satmak olarak tanımlarlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1415}

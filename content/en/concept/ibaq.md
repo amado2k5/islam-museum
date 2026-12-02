@@ -2,29 +2,20 @@
 id: concept/ibaq
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02s", source: "source/fiqh-mawsua-kuwaitiyya-noor-v3, pp. 1408-1410, 1412" }
 ---
 ## Overview
-In the jurists' usage, ibaq (running away) is a slave's flight in rebellion from the one who holds him, without fear or hardship in the work. It is forbidden by consensus. The Kuwaiti encyclopedia takes its rules through the four Sunni schools: taking up a runaway and his upkeep, liability for his wrongdoing, blood-money, sale, defect, manumission, and the reward owed to whoever returns him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1408} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
+Lexically, ibaq is the masdar of abaqa al-abd, read with fatha on the ba', from ya'biq and ya'buq. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408} In usage it is the slave's departure in rebellion from the one who holds him, without fear or hardship in work. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408} It records that ibaq is forbidden by consensus and is a defect in the slave. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408} It states that several reports forbid it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408} Its note traces one of them to Muslim, in two wordings, from Jarir ibn Abdallah al-Bajali. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408}
 
-## Definition and ruling
-Linguistically, ibaq means flight, and it is used of a person, free or slave. The encyclopedia records the jurists' definition and notes that some jurists use the word for anyone who has gone into hiding for any reason. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1408}
+## Taking up the runaway and spending on him
+The Hanafis and Malikis hold that taking up the runaway is obligatory when his loss is feared. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} The Shafi'is hold that taking him without the owner's consent is not permitted, and that it is permitted with his consent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} The Hanbalis permit taking him, because he cannot be trusted not to join the abode of war, apostatise, or occupy himself with corruption. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} The entry infers from the jurists' expressions that the runaway is a trust in the taker's hand until returned to his owner, and the taker is liable only for transgression or negligence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} The Hanafis and Shafi'is hold that a taker who spends on him without the judge's permission is a volunteer and cannot recover from the master. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409}
 
-Ibn Hajar al-Haytami and al-Dhahabi count it among the major sins. The encyclopedia cites a report from Jarir ibn Abd Allah al-Bajali forbidding it, in which a runaway slave is said to have "disbelieved until he returns to them." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1408}
+## Offence and blood-money
+The jurists agree that his [[concept/jinaya|Jinaya (offence against the person or body)]] is like his offence before running away. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} The diya and compensation for an offence against him are his master's. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410}
 
-## Taking up a runaway
-The Hanafis and Malikis hold that taking a runaway is obligatory when his loss is feared and his owner would otherwise likely lose him, if the taker is fully able to take him; they hold it forbidden for the taker to keep him for himself. The Shafi'is hold that taking him without the owner's consent is not permitted, but is permitted with it. The Hanbalis permit taking him, because he may otherwise reach the abode of war, apostatise, or fall into corruption. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
+## Sale, manumission and the reward
+By agreement the owner may sell his runaway slave if he can deliver him to the buyer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410} The jurists agree that if the master manumits the runaway during his flight, before receiving him from the taker, the [[concept/itq-fiqh|Itq (manumission)]] takes effect. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410} The Malikis, Shafi'is and Hanbalis hold that the returner's reward is what the reward-giver named. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410} The Hanafis cap the reward at what the Lawgiver fixed, forty dirhams, when the distance is that of shortening prayer or more. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410}
 
-A runaway in the taker's hands is a trust, liable only for transgression or negligence; if the owner cannot be found, the taker hands him to the imam or his deputy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
-
-## Upkeep
-The Hanafis and Shafi'is hold that one who spends on the runaway without the judge's leave is a volunteer who cannot claim it back from the owner; with the owner's leave he may. The Malikis hold that his upkeep is owed from the runaway himself, not from the owner's account. The Hanbalis hold that the owner owes the upkeep, which the taker recovers on return. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
-
-## Wrongdoing and blood-money
-The jurists agree that a runaway's wrongdoing is treated as it was before the flight, since he remains his owner's property. A deliberate killing brings retaliation, unless the heirs pardon for money; otherwise the slave is handed to the heirs or the owner ransoms him. Blood-money and compensation for injury to him belong to the owner. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410}
-
-## Sale, defect and manumission
-The owner may sell a runaway by agreement if he can deliver him to the buyer. A judge who holds him may sell him when he sees benefit, after detention, and the schools differ on how long he may be held. The taker may not sell him. Running away is a defect in a male or female slave that allows the sale to be returned; the detail is in the chapter on defects. A taker who loses the slave without transgression or negligence bears no liability. Manumission by the owner during the flight, before the taker hands him over, is valid by consensus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410}
-
-## The reward for returning him
-The reward is a sum owed to whoever returns a runaway or a lost animal. The Malikis, Shafi'is and Hanbalis take it to be what the one who offers the reward names, or what he agrees with the worker. The Hanbalis add that if the named sum is less than the legal figure (a dinar or twelve dirhams), the returner takes the legal figure, on one of two views. The Hanafis hold that the maximum is forty dirhams, if the return is from a journey of shortened-prayer distance or more, on a report from Ibn Mas'ud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1411}
+## Zakat al-fitr for him
+The Hanafis hold that the master need not pay zakat al-fitr for his runaway slave. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} The Malikis, Shafi'is and Hanbalis hold that zakat al-fitr is due for the runaway slave. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412}
