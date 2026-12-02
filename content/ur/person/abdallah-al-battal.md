@@ -2,8 +2,19 @@
 id: person/abdallah-al-battal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code subagent (prose-gaps translation)"
+  model: claude-haiku-5-5
+  run: prose-gaps-translate-claude-person-9
+  source: "content/ar/person/abdallah-al-battal.md"
 ---
-
 ## خلاصہ
-عبداللہ البطال، مشہور بہادر البطال۔ سیوطی بیان کرتے ہیں کہ خنجرہ کا قلعہ ان کے ہاتھ پر [[person/hisham-ibn-abd-al-malik|ہشام بن عبدالملک]] کی خلافت کے آٹھویں سال میں فتح ہوا۔ {cite:tarikh-khulafa-minhaj-1434 p. 402} دیکھیں: [[event/hisham-conquests|ہشام کے دور کی فتوحات]]۔
+عبد اللہ البطال، مشہور بہادر «البطال الشجاع»۔ سیوطی ذکر کرتے ہیں کہ ان کے ہاتھ پر خلافتِ [[person/hisham-ibn-abd-al-malik|ہشام بن عبد الملک]] کے آٹھویں سال میں خنجرہ فتح ہوا۔ {cite:tarikh-khulafa-minhaj-1434 p. 402} دیکھیے: [[event/hisham-conquests|ہشام کے عہد کی فتوحات]]۔
+
+## الأعلام میں ترجمہ
+الزرکلی عبد اللہ البطال، ابو محمد کا تذکرہ کرتے ہیں، اور انہیں بنی امیہ کے زمانے کے شامی جنگی امراء میں سے ایک بہادر کمانڈر بتاتے ہیں، اور ان کی وفات 122ھ ⁦(740م)⁩ لکھتے ہیں۔ {cite:al-aalam vol. 4 p. 74} کہا گیا ہے کہ ان کے والد کا نام عمرو اور دادا کا نام علقمہ تھا، اور ان کا مقام انطاکیہ تھا، اور وہ غزوات میں مسلمہ بن عبد الملک بن مروان کے ہراول پر مقرر تھے۔ {cite:al-aalam vol. 4 p. 74} الزرکلی نقل کرتے ہیں کہ عبد الملک نے مسلمہ سے کہا: اپنے ہراول پر البطال کو مقرر کرو اور اسے حکم دو کہ رات کو گشت کرے، کیونکہ وہ بہادر اور دلیر امیر ہے، اور مسلمہ نے اس کے ماتحت دس ہزار کا لشکر رکھا۔ {cite:al-aalam vol. 4 p. 74}
+
+ابن تغری بردی سے نقل ہے کہ انہوں نے کئی جنگوں میں شرکت کی اور رومیوں کو خوف اور ذلت میں مبتلا کیا۔ الزرکلی کہتے ہیں کہ عوام ان کے بارے میں ایسی حکایات بیان کرتے ہیں جو قصہ گویوں کی گھڑی ہوئی ہیں، اور ذہبی کا قول نقل کرتے ہیں: «ان پر جاہل قصہ گویوں نے جھوٹ باندھا اور ان کی طرف ایسے خرافات منسوب کیے جو شایانِ شان نہیں»۔ {cite:al-aalam vol. 4 p. 74} وہ ذکر کرتے ہیں کہ وہ رومیوں کے ساتھ ایک معرکے میں شہید ہوئے۔ {cite:al-aalam vol. 4 p. 74}

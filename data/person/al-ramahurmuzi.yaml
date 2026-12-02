@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية للحسن بن عبد الرحمن الرامهرمزي، محدث القرن العاشر صاحب «المحدث الفاصل» في علوم الحديث، توفي سنة ٩٧١م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for al-Hasan ibn Abd al-Rahman al-Ramahurmuzi, the tenth-century hadith scholar author of al-Muhaddith al-Fasil on hadith sciences, d. 971; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de al-Hasan ibn Abd al-Rahman al-Ramahurmuzi, erudito del hadiz del siglo X y autor de al-Muhaddith al-Fasil sobre ciencias del hadiz, fallecido en 971; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche provisoire d'al-Hasan ibn Abd al-Rahman al-Ramahurmuzi, érudit du hadith du Xe siècle, auteur d'al-Muhaddith al-Fasil sur les sciences du hadith, mort en 971; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "الحسن بن عبدالرحمٰن الرمحرموزی کے لیے مسودہ کارڈ، دسویں صدی کے حدیث کے اسکالر مصنف المحدث الفصل کے علوم حدیث، ڈی۔ 971; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Onuncu yüzyılın hadis âlimi ve hadis bilimlerinde 'Al-Muhadis al-Fasil' kitabının yazarı olan Al-Hasan ibn Abd al-Rahman al-Ramhurmazi için ön kart, 971 yılında vefat etmiştir; biyografik kitaplarda kendisinden bahsedilir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Al-Hasan ibn Abd al-Rahman al-Ramhurmazi, seorang ulama hadis abad kesepuluh, penulis 'Al-Muhaddith al-Fasil' dalam ilmu hadis, yang meninggal pada tahun 971 M; buku biografi menyebutnya, dan biografinya belum diulas di halaman."
+  ar: "محدّث توفي سنة 360هـ ⁦(971م)⁩، وُلد في رامهرمز نحو سنة 265هـ، وألّف «المحدّث الفاصل بين الراوي والواعي»، وهو أول ما عُرف من المصنفات في أصول الحديث."
+  en: "Hadith scholar, born at Ramhurmuz about 265 AH and died in 360 (971); author of al-Muhaddith al-fasil bayn al-rawi wa al-wa\u0027i, the first known work on hadith methodology, according to the TDV Islam Ansiklopedisi."
+  es: "Erudito del hadiz, nacido en Ramhurmuz hacia 265 AH y fallecido en 360 (971), autor de al-Muhaddith al-fasil bayn al-rawi wa al-wa'i, la primera obra conocida sobre la metodología del hadiz, según la Enciclopedia del Islam turca (TDV)."
+  fr: "Savant du hadith, né à Ramhurmuz vers 265 AH et mort en 360 (971), auteur d'al-Muhaddith al-fasil bayn al-rawi wa al-wa'i, le premier ouvrage connu sur la méthodologie du hadith, selon l'Encyclopédie de l'islam turque (TDV)."
+  ur: "محدّث جن کا انتقال 360ھ ⁦(971ء)⁩ میں ہوا۔ وہ تقریباً 265ھ میں رامہرمز میں پیدا ہوئے اور «المحدّث الفاصل بین الراوی والواعی» کے مصنف ہیں، جو اصولِ حدیث پر معلوم ترین ابتدائی تصانیف میں سے ہے۔"
+  tr: "Hadis âlimi; 360 H. (971) yılında vefat etmiştir. Yaklaşık 265 H. yılında Râmhürmüz'de doğmuş, hadis usulünde bilinen ilk eserlerden «el-Muhaddisü'l-Fâsıl beyne'r-râvî ve'l-vâî» kitabının yazarıdır."
+  id: "Ahli hadis, wafat tahun 360 H (971 M); lahir di Ramhurmuz sekitar tahun 265 H dan penulis al-Muhaddits al-Fashil bayn ar-Rawi wa al-Wa'i, karya pertama yang diketahui tentang dasar-dasar ilmu hadis."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0030
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "971", hijri: "0360", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q7288767 (P570, a statement with a reference), item revision 2566525388. The TDV İslâm Ansiklopedisi article 'RÂMHÜRMÜZÎ' by İbrahim Hatiboğlu (https://islamansiklopedisi.org.tr/ramhurmuzi, read 1 December 2026) gives 360 (971), the view of most sources, at Ramhurmuz, where he spent his last years.", sources: [source/tdv-ramhurmuzi, source/wikidata] }
 relations:

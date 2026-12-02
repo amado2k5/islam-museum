@@ -11,13 +11,13 @@ names:
 roles: [astronomer, mathematician]
 gender: male
 summary:
-  ar: "بطاقة أولية لعبد الرحمن الصوفي، المنجم الفارسي صاحب كتاب صور الكواكب الثابتة، ورد في وصف مرجعي مفتوح ⁦(ويكي البيانات)⁩. لم تُراجع ترجمته في معجم الأعلام على الصفحة بعد، لذلك لا تُذكر هنا تواريخ."
-  en: "Draft card for Abd al-Rahman al-Sufi, the Persian astronomer and author of the Book of the Fixed Stars, named from an open reference description (Wikidata); his al-A'lam entry is not yet checked on the page, so no dates are given."
-  fr: "Fiche provisoire d'Abd al-Rahman al-Sufi, l'astronome persan auteur du Livre des étoiles fixes, nommé d'après une description de référence ouverte (Wikidata) ; sa notice d'al-A'lam n'a pas encore été vérifiée sur la page, si bien qu'aucune date n'est donnée."
-  es: "Ficha preliminar de Abd al-Rahman al-Sufi, el astrónomo persa y autor del Libro de las Estrellas Fijas, cuyo nombre proviene de una descripción de referencia abierta (Wikidata); su entrada en al-A'lam aún no ha sido verificada en la página, por lo que no se proporcionan fechas."
-  ur: "فارسی ماہر فلکیات اور مقررہ ستاروں کی کتاب کے مصنف عبدالرحمٰن الصوفی کے لیے ڈرافٹ کارڈ، جس کا نام ایک کھلے حوالہ کی تفصیل ⁦(وکی ڈیٹا)⁩ سے رکھا گیا ہے۔ اس کے العالم اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
-  tr: "İranlı astrolog ve Sabit Yıldızlar Kitabı'nın yazarı Abdülrahman el-Sufi'nin ön profili, açık bir referans açıklamasında (Wikidata) yer almaktadır. Bu sayfadaki biyografik sözlükteki biyografisi henüz incelenmediğinden, burada tarih verilmemiştir."
-  id: "Profil awal Abd al-Rahman al-Sufi, seorang ahli astrologi Persia dan penulis Kitab Bintang Tetap, disertakan dalam deskripsi referensi terbuka (Wikidata). Biografinya dalam kamus biografi di halaman ini belum ditinjau, oleh karena itu tidak ada tanggal yang diberikan di sini."
+  ar: "عبد الرحمن بن عمر بن سهل الصوفي الرازي، أبو الحسين ⁦(291 - 376هـ)⁩، عالم بالفلك من أهل الري، كان منجم عضد الدولة، وصاحب كتاب «الكواكب الثابتة» الذي رصد فيه النجوم نجماً نجماً."
+  en: "Abd al-Rahman ibn Umar ibn Sahl al-Sufi al-Razi, Abu al-Husayn (291-376 AH), an astronomer from Rayy and astrologer of Adud al-Dawla, author of Kitab al-Kawakib al-Thabita, in which he observed the stars one by one."
+  fr: "Abd al-Rahman ibn Umar ibn Sahl al-Sufi al-Razi, Abu al-Husayn (291-376 AH), astronome de Rayy et astrologue d'Adud al-Dawla, auteur du Kitab al-Kawakib al-Thabita, dans lequel il observa les étoiles une à une."
+  es: "Abd al-Rahman ibn Umar ibn Sahl al-Sufi al-Razi, Abu al-Husayn (291-376 AH), astrónomo de Rayy y astrólogo de Adud al-Dawla, autor del Kitab al-Kawakib al-Thabita, en el que observó las estrellas una a una."
+  ur: "عبد الرحمن بن عمر بن سہل الصوفی الرازی، ابو الحسین ⁦(291 - 376هـ)⁩، ری کے فلکیات دان، عضد الدولہ کے منجم، اور کتاب «الکواکب الثابتہ» کے مصنف جس میں انہوں نے ستاروں کا ایک ایک کر کے مشاہدہ کیا۔"
+  tr: "Abdurrahman ibn Ömer ibn Sehl es-Sûfî er-Râzî, Ebü'l-Hüseyin (291 - 376 H.), Rey'li bir gökbilimci; Adudüddevle'nin müneccimi ve «Sabit Yıldızlar» (el-Kevâkibü's-sâbite) kitabının yazarı; bu kitapta yıldızları tek tek gözlemledi."
+  id: "Abd al-Rahman bin Umar bin Sahl as-Sufi ar-Razi, Abu al-Husain (291–376 H), ahli falak dari Rayy, astrolog Adhud ad-Dawlah, dan pengarang kitab «Bintang-Bintang Tetap» yang di dalamnya ia mengamati bintang satu per satu."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
@@ -33,7 +33,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0004
 status:
-  review: draft
+  review: published
   completeness: 1
 occupations:
   - job: job/astronomer
