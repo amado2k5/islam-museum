@@ -2,17 +2,14 @@
 id: concept/medicine
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/medicine.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/medicine.md}
 ---
 ## Özet
-İbn Sina, 'Kanon'un ilk kitabının başında tıbbı, insan vücudunun koşullarının neyin geçerli neyin geçersiz olduğu açısından anlaşıldığı bir bilim olarak tanımlamıştır; böylece elde edilenleri korumak ve gelecekte olanları geri kazanmak amaçlanır. {cite:canon-ibn-sina-print-v1 p.13}
+[[person/ibn-sina|Ibn Sina (Avicenna)]], tıbbın sınırlarını, ilk kitabın ilk sanatının ilk eğitiminde belirlemiştir; buna 'tıbbın sınırı ve doğal konuların sınırı' adını vermiştir. {cite:canon-ibn-sina-print-v1 p. 13} Onun için tıp, insan vücudunun koşullarının neyin doğru neyin sağlıktan uzak olduğu açısından anlaşıldığı bir bilimdi. {cite:canon-ibn-sina-print-v1 p. 13} Tıbbın hem teorik hem de pratik olduğunu, her iki türün de bilgi olduğunu belirtmiştir. {cite:canon-ibn-sina-print-v1 p. 13} Biri tıbbın temelleri bilimi, diğeri ise onu nasıl uygulayacağımız bilimidir. {cite:canon-ibn-sina-print-v1 p. 13} İçgörü, sadece inanca öğretilen şeydir. Bir örnek olarak, üç tür diyet ve dokuz mizaç vardır. {cite:canon-ibn-sina-print-v1 p. 13} Bu eylemin doğrudan fiziksel hareketler veya uygulamalar olduğunu reddetti ve sıcak tümörlerin başlangıçta caydıran, serinletici ve ortaya çıkaran bir şeyle ilişkilendirilmesi gerektiğine dair bir örnek verdi. {cite:canon-ibn-sina-print-v1 p. 13} Ona itiraz ederek bedensel koşulların üç olduğunu söyledi: sağlık ve hastalık, ve üçüncü bir durum, ne sağlık ne de hastalık. {cite:canon-ibn-sina-print-v1 p. 14} Sağlıktan vazgeçmenin hastalığı da içerdiğini yanıtladı. {cite:canon-ibn-sina-print-v1 p. 14}
 
-## Tıp, Vizyon ve Çalışma
-İbn Sina, tıbbın teorik ve pratik olarak ikiye ayrıldığını ve bunun bilgi öğretimi ile uygulamaya katılmak anlamına gelmediğini, aksine iki dalından birinin tıbbın temelleri bilimi, diğerinin ise nasıl uygulanacağı bilimi olduğunu açıklar. {cite:canon-ibn-sina-print-v1 p.13}
+## Sanayi konuları
+Tıp, insan vücuduna bakarken neyin doğru ve neyin ortadan kalktığını inceler [[concept/health|Sağlık]] Bunda sebeplerin ve belirtilerin bilinmesi gerekir. {cite:canon-ibn-sina-print-v1 p. 14} Böylece nedenleri dört türe ayırdı: maddi, etkin, formel ve mükemmellik. {cite:canon-ibn-sina-print-v1 p. 14} Ve maddi sebepler, sağlık ve hastalıkta rol oynayan konulardır; en yakın konuları organ veya ruhtur, en uzakları ise karışımlardır. {cite:canon-ibn-sina-print-v1 p. 14} Etkililik, bedenin durumlarını değiştiren veya onu koruyan sebeplerdir. {cite:canon-ibn-sina-print-v1 p. 14} Ve ruh hallerinin yapısallığı ve sonrasındaki olaylı güçler ve bileşimler. {cite:canon-ibn-sina-print-v1 p. 14} Ve fiillerin tamamlığı, fiilleri bilmek ise güçleri bilmektir. {cite:canon-ibn-sina-print-v1 p. 15}
 
-## Temaları ve Nedenleri
-Onun için tıp konuları arasında sütunlar, mizaçlar, humorlar, organlar, ruhlar, güçler ve eylemler ile sağlık, hastalık, ölçülülük ve bunların nedenleri gibi bedensel durumlar yer alır. Sağlık ve hastalığın nedenleri dört türden oluşur: maddi, etkili, resmi ve tam; İbn Sina'nın dipnotta belirttiği gibi, bunlar Aristoteles'in tartıştığı dört nedendir. {cite:canon-ibn-sina-print-v1 p.14} {cite:canon-ibn-sina-print-v1 p.15}
-
-## Doğanın Aldığı Şey
-Doktor, doğa bilimlerinden bazı ilkeleri alır; örneğin sütunlar, mizaç ve humorların doğası gibi, ve yaratılışında bunların kanıtını talep etmez. {cite:canon-ibn-sina-print-v1 p.17} Mizaçlarda, hekimin ölçülülükle ilgili olanı doğadan çıkarması gerektiğini söyler. {cite:canon-ibn-sina-print-v1 p.19}
+## Sanayinin amacı
+Araştırmanın tamamlanması açısından ise amacı sağlığın korunması ve hastalığın giderilmesidir. {cite:canon-ibn-sina-print-v1 p. 15} O, hekimin bazı bu konuları sadece tabiatlarıyla algılayabileceğini görüyordu. {cite:canon-ibn-sina-print-v1 p. 15} Unsurlar ve mizacı kanıtlamada konuşan bazı hekimlerin hata yaptıkları görülmüştür. {cite:canon-ibn-sina-print-v1 p. 15}
