@@ -21,5 +21,5 @@ died: { edtf: "1169", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/al-fustat, sources: [source/tarikh-khulafa-minhaj-1434], confidence: low, note: "ar: 'صاحب مصر، استنجد بالفرنج على أسد الدين شيركوه سنة اثنتين وستين فدخلوا من دمياط، وفي سنة أربع وستين أحرق ا" }
   - { type: lived_in, target: place/dimyat, sources: [source/tarikh-khulafa-minhaj-1434], confidence: low, note: "ar: 'صاحب مصر، استنجد بالفرنج على أسد الدين شيركوه سنة اثنتين وستين فدخلوا من دمياط، وفي سنة أربع وستين أحرق ا" }
-sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab]
+sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/al-aalam, source/siyar-alam-nubala]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

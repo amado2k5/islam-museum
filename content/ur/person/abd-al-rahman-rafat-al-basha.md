@@ -2,14 +2,34 @@
 id: person/abd-al-rahman-rafat-al-basha
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/suwar-min-hayat-al-sahaba-nafais-1992 PDF pp. 1–3" }
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-g-mt-c, source: "content/ar/person/abd-al-rahman-rafat-al-basha.md" }
 ---
 ## خلاصہ
-ڈاکٹر عبد الرحمن رأفت الباشا [[work/suwar-min-hayat-al-sahaba|صور من حیاۃ الصحابہ]] کے مصنف ہیں، جو 1412ھ/1992ء میں دار النفائس بیروت سے پہلی بار شائع ہوئی۔ {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.1} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.2} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.3}
+ڈاکٹر عبد الرحمن رأفت الباشا [[work/suwar-min-hayat-al-sahaba|صور من حیاۃ الصحابہ]] کے مصنف ہیں، جسے دار النفائس بیروت نے اس کے پہلے ایڈیشن میں 1412ھ/1992ء میں شائع کیا۔ {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.1} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.2} {cite:suwar-min-hayat-al-sahaba-nafais-1992 p.3}
 
-## ننھے زائرین کے لیے
-ایک مصنف جنہوں نے صحابہ کی کہانیاں آسان اور خوبصورت انداز میں لکھیں۔
+## کم عمر قارئین کے لیے
+ایک مصنف جنہوں نے صحابہ کے واقعات سادہ اور خوبصورت زبان میں لکھے۔
 
-## محققین کے لیے نوٹ
-- کتاب اپنے مصنف کا ترجمہ نہیں دیتی۔
+## محققین کے لیے نوٹس
+- کتاب اپنے مصنف کا تعارف پیش نہیں کرتی۔
+
+## ولادت اور نشوونما
+اسلامی ادب کی عالمی لیگ کے صفحے کے مطابق وہ 17 رمضان 1338ھ، بمطابق 4 جون 1920ء کو شمالی شام کے قصبے اریحا میں پیدا ہوئے۔ {cite:adabislami-rafat-al-basha s.v. الدكتور عبد الرحمن رأفت الباشا}
+وہ کہتا ہے کہ وہ چار ماہ کی عمر میں یتیم ہو گئے اور اپنے دادا کی کفالت میں پلے، جو قصبے کے خطیب اور استاد تھے۔ {cite:adabislami-rafat-al-basha s.v. الدكتور عبد الرحمن رأفت الباشا}
+عربی ویکیپیڈیا کہتی ہے کہ انہوں نے حلب کے مدرسۂ خسروی سے تعلیم مکمل کی، جو شام کا قدیم ترین سرکاری شرعی مدرسہ ہے۔ {cite:wikipedia-ar-abd-al-rahman-rafat-al-basha s.v. عبد الرحمن رأفت الباشا}
+
+## عہدے
+صفحہ بتاتا ہے کہ وہ دمشق میں عربی اکیڈمی سے منسلک دار الکتب الظاہریہ کے ڈائریکٹر رہے، اور دمشق یونیورسٹی کی فیکلٹی آف آرٹس میں وزٹنگ لیکچرر تھے۔ {cite:adabislami-rafat-al-basha s.v. الدكتور عبد الرحمن رأفت الباشا}
+وہ کہتا ہے کہ 1384ھ بمطابق 1964ء میں وہ سعودی عرب گئے اور وہاں امام محمد بن سعود اسلامی یونیورسٹی کی فیکلٹی آف عربی زبان میں استاد رہے۔ {cite:adabislami-rafat-al-basha s.v. الدكتور عبد الرحمن رأفت الباشا}
+وہ مزید بتاتا ہے کہ جمادی الآخرہ 1401ھ ⁦(1981ء)⁩ میں لکھنؤ کے عالمی اسلامی ادب سیمینار میں انہیں لیگ کا نائب صدر، بورڈ آف ٹرسٹیز کا رکن اور عرب ممالک دفتر کا سربراہ منتخب کیا گیا۔ {cite:adabislami-rafat-al-basha s.v. الدكتور عبد الرحمن رأفت الباشا}
+
+## تصانیف
+صفحہ ان کی تصانیف میں «صور من حیاۃ الصحابہ» سات جلدوں میں ⁦(1394ھ/1974ء)⁩ اور ان کی وفات کے بعد شائع ہونے والی تصانیف میں «صور من حیاۃ الصحابیات» ⁦(1417ھ/1996ء)⁩ درج کرتا ہے۔ {cite:adabislami-rafat-al-basha s.v. الدكتور عبد الرحمن رأفت الباشا}
+
+## وفات
+وہ کہتا ہے کہ ان کا انتقال جمعہ کے دن، 12 ذوالقعدہ 1406ھ، بمطابق 18 جولائی 1986ء کو ایک جان لیوا بیماری کے بعد ترکی کے شہر استنبول میں ہوا۔ {cite:adabislami-rafat-al-basha s.v. الدكتور عبد الرحمن رأفت الباشا}
+
+## ماخذ
+- [[source/adabislami-rafat-al-basha|اسلامی ادب کی عالمی لیگ: عبد الرحمن رأفت الباشا]]
+- [[source/wikipedia-ar-abd-al-rahman-rafat-al-basha|عربی ویکیپیڈیا: عبد الرحمن رأفت الباشا]]

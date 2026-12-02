@@ -2,11 +2,27 @@
 id: person/sultan-al-dawla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sultan-al-dawla.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/sultan-al-dawla.md"}
 ---
 ## Özet
-Sultan el-Devle Ebu Şuca' ibn Baha el-Davla ibn 'Adud al-Dawla ibn Rukn al-Dawla ibn Buyah al-Daylami, Irak'taki son Büyid prensi; babasının 403 Hicri yılında ölümünden sonra bağlılık yemini etti ve on iki yıl boyunca iktidarda kaldı. {cite:shadharat-dhahab p. 166}
+Sultanüddevle Ebû Şüceâ bin Behâüddevle bin Adudüddevle bin Rükünüddevle bin Büveyh ed-Deylemî; Irak'taki Büveyhoğullarının son emiridir. Babasının ölümünden sonra 403 H. yılında biat edilmiş ve on iki yıl hükümdarlıkta kalmıştır. {cite:shadharat-dhahab p. 166}
 
-## Onun Sonu
-İbn el-Cavazi'ye göre, dört yüz on beş yaşında Şiraz'da otuz iki yıl beş aylıkken öldü ve ardından Bağdat'ta kardeşi Müşerref el-Devle'ye evlenme teklif etti. {cite:muntazam-ibn-al-jawzi j.8 p.359}
+## Sonu
+İbnü'l-Cevzî'ye göre 415 H. yılında Şiraz'da, otuz iki yaş beş aylık iken ölmüş; ardından Bağdat'ta kardeşi Musharrifüddevle adına hutbe okunmuştur. {cite:muntazam-ibn-al-jawzi j.8 p.359}
+
+## Adı
+«Siyer A'lâmi'n-Nübelâ»daki tercümesi onu Sultanüddevle Ebû Şüceâ Fenahüsrev bin Melik Behâüddevle Hurre Fîrûz olarak adlandırır. {cite:siyar-alam-nubala s.v. سلطان الدولة}
+
+## Hükümdarlığı
+«Siyer»deki tercümesi, babasının ardından 403 H. yılında hükümdar olduğunu, saltanatının on iki yıl sürdüğünü ve veziri Fahrü'l-Mülk Ebû Galib olduğunu belirtir. {cite:siyar-alam-nubala s.v. سلطان الدولة} Türk İslam Ansiklopedisi'nin «Büveyhîler» maddesi, Behâüddevle'nin ölümünden sonra oğulları arasında uzun bir mücadelenin 1012 M. yılında başladığını kaydeder. {cite:tdv-buveyhiler s.v. Büveyhîler} Ansiklopediye göre Sultanüddevle, 408 H. ⁦(1017–1018 M.)⁩ yılında Fars bölgesini yeniden ele geçirmiştir. {cite:tdv-buveyhiler s.v. Büveyhîler}
+
+## Bağdat'ta
+«Siyer»deki tercümeye göre Bağdat'a girişi 409 H. yılında olmuş, halife onu karşılamış ve beş vakit namazın saatlerinde kendisi için davul çalınmıştır. {cite:siyar-alam-nubala s.v. سلطان الدولة} Türk İslam Ansiklopedisi ise Türklerin Behâüddevle'nin oğlu Musharrifüddevle'yi desteklediğini, bunun sonucunda 1021 M. yılında Irak'ın onun eline geçtiğini ve Sultanüddevle'nin Irak yönetiminden vazgeçmek zorunda kaldığını söyler. {cite:tdv-buveyhiler s.v. Büveyhîler}
+
+## Ölümü
+«Siyer»deki tercümesi, Şiraz'da 415 H. Şevval ayında otuz iki yaş beş aylıkken öldüğünü belirtir. {cite:siyar-alam-nubala s.v. سلطان الدولة} Ayrıca içkiye devam ettiğini ve bunun yüzünden huyunun bozulduğunu anlatır. {cite:siyar-alam-nubala s.v. سلطان الدولة}
+
+## Kaynaklar
+- [[source/siyar-alam-nubala|Siyer A'lâmi'n-Nübelâ (ez-Zehebî)]]
+- [[source/tdv-buveyhiler|BÜVEYHÎLER — TDV İslâm Ansiklopedisi]]

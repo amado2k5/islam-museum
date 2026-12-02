@@ -2,14 +2,29 @@
 id: person/muhammad-hamza-ismail-al-haddad
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/haddad-asbila-makka-madina-2004, title page"
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-g-mt-c, source: "content/ar/person/muhammad-hamza-ismail-al-haddad.md" }
 ---
 ## خلاصہ
-محمد حمزہ اسماعیل الحداد جامعہ قاہرہ کی فیکلٹی آف آرکیالوجی میں اسلامی فنِ تعمیر، آثار اور تہذیب کے استاد ہیں، جیسا کہ ان کی کتاب کا سرورق بتاتا ہے۔ {cite:haddad-asbila-makka-madina-2004 title page} وہ سلسلہ «جزیرہ نمائے عرب میں اسلامی فنِ تعمیر» کے مصنف ہیں، جس کا چوتھا حصہ [[work/al-asbila-bi-makka-wa-al-madina|«مکہ مکرمہ اور مدینہ منورہ کے اسلامی فنِ تعمیر میں سبیلیں»]] ⁦(2004ء)⁩ ہے؛ کتاب کے مراجع میں فنِ تعمیر پر ان کا ایک اور کام بھی درج ہے۔ {cite:haddad-asbila-makka-madina-2004 title page} {cite:haddad-asbila-makka-madina-2004 p.64}
+محمد حمزہ اسماعیل الحداد جامعہ قاہرہ کی فیکلٹی آف آرکیالوجی میں اسلامی فن تعمیر، آثار قدیمہ اور اسلامی تمدن کے استاد ہیں، جیسا کہ ان کی کتاب کے سرورق پر ان کا تعارف درج ہے۔ {cite:haddad-asbila-makka-madina-2004 title page} وہ سلسلہ «اسلامی فن تعمیر جزیرہ نما عرب میں» کے مصنف ہیں، جس کا چوتھا حصہ [[work/al-asbila-bi-makka-wa-al-madina|«الاسبلہ فی العمارۃ الاسلامیۃ بمکۃ المکرمۃ والمدینۃ المنورۃ»]] ⁦(2004ء)⁩ ہے، اور کتاب کے حوالہ جات میں فن تعمیر پر ان کا ایک اور کام بھی شامل ہے۔ {cite:haddad-asbila-makka-madina-2004 title page} {cite:haddad-asbila-makka-madina-2004 p.64}
+
+## خلاصہ
+«التبر» کی سائٹ کا ایک صفحہ انہیں پروفیسر ڈاکٹر محمد حمزہ اسماعیل الحداد بتاتا ہے، جو اسلامی آرٹ اور اسلامی آثار قدیمہ کے استاد، فیکلٹی آف آرکیالوجی کے سابق ڈین اور جامعہ قاہرہ کے سابق معاون صدر ہیں۔ {cite:altibrah-muhammad-hamza-al-haddad s.v. محمد حمزة إسماعيل الحداد}
+
+## ان کا تعلیمی کیریئر
+«فولہ بک» کا ایک صفحہ بتاتا ہے کہ انہوں نے 12/9/1990ء کو اسلامی آثار قدیمہ میں پی ایچ ڈی اعزاز کے ساتھ حاصل کی۔ {cite:foulabook-muhammad-hamza-al-haddad s.v. محمد حمزة إسماعيل الحداد}
+وہ انہیں 27/2/2002ء سے جامعہ قاہرہ کی فیکلٹی آف آرکیالوجی میں اسلامی آثار قدیمہ اور تمدن کا استاد درج کرتا ہے۔ {cite:foulabook-muhammad-hamza-al-haddad s.v. محمد حمزة إسماعيل الحداد}
+وہ کہتا ہے کہ انہوں نے 14/9/1996ء سے 15/8/2001ء تک جامعہ الملک سعود کی فیکلٹی آف آرٹس کے شعبہ آثار و عجائب گھر میں ایسوسی ایٹ پروفیسر کے طور پر کام کیا۔ {cite:foulabook-muhammad-hamza-al-haddad s.v. محمد حمزة إسماعيل الحداد}
+اس کے مطابق وہ 15/9/2001ء سے 31/8/2003ء تک جامعہ کویت کی فیکلٹی آف آرٹس کے شعبہ تاریخ میں وزٹنگ پروفیسر تھے۔ {cite:foulabook-muhammad-hamza-al-haddad s.v. محمد حمزة إسماعيل الحداد}
+وہ انہیں 3/11/2011ء سے جامعہ قاہرہ کی فیکلٹی آف آرکیالوجی کے پہلے منتخب ڈین کے طور پر بیان کرتا ہے۔ {cite:foulabook-muhammad-hamza-al-haddad s.v. محمد حمزة إسماعيل الحداد}
+الجمہوریہ آن لائن کے ایک مضمون کے مطابق وہ جامعہ قاہرہ کے معاون صدر کے عہدے پر رہے اور یونیسکو، آئیسیسکو اور الیکسو کے ماہر کے طور پر کام کرتے ہیں۔ {cite:gomhuria-muhammad-hamza-al-haddad-2023 s.v. بحث أثري تاريخي ثري للمؤرخ المصري الدكتور محمد حمزة الحداد}
+
+## تصانیف
+الجمہوریہ آن لائن کا یہی مضمون کہتا ہے کہ انہوں نے آثار، فنون اور اسلامی تمدن پر 25 سے زیادہ کتابوں کے ذریعے عربی اور اسلامی کتب خانے کو مالا مال کیا۔ {cite:gomhuria-muhammad-hamza-al-haddad-2023 s.v. بحث أثري تاريخي ثري للمؤرخ المصري الدكتور محمد حمزة الحداد}
+«فولہ بک» کا صفحہ ان کی کتابوں میں «الاسبلہ فی العمارۃ الاسلامیۃ بمکۃ المکرمۃ والمدینۃ المنورۃ: دراسۃ تاریخیۃ آثاریۃ» درج کرتا ہے۔ {cite:foulabook-muhammad-hamza-al-haddad s.v. محمد حمزة إسماعيل الحداد}
+«التبر» کا صفحہ ان کی کتابوں میں «نشأۃ الخط العربی: قراءۃ جدیدۃ فی ضوء الأدلۃ الأثریۃ» درج کرتا ہے۔ {cite:altibrah-muhammad-hamza-al-haddad s.v. محمد حمزة إسماعيل الحداد}
+
+## ماخذ
+- [[source/altibrah-muhammad-hamza-al-haddad|التبر: محمد حمزہ اسماعیل الحداد]]
+- [[source/foulabook-muhammad-hamza-al-haddad|فولہ بک: محمد حمزہ اسماعیل الحداد]]
+- [[source/gomhuria-muhammad-hamza-al-haddad-2023|الجمہوریہ آن لائن: محمد حمزہ الحداد کی ایک آثاری تاریخی تحقیق]]

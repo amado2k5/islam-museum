@@ -25,7 +25,7 @@ relations:
   - { type: successor_of, target: person/muhammad-al-nasir-almohad, sources: [source/bayan-mughrib-idhari, source/encyclopaedia-of-islam-2] }
   - { type: ruled_over, target: place/maghreb, note: "Almohad caliph succeeding his father al-Nasir.", sources: [source/wafayat-ayan], confidence: high }
   - { type: lived_in, target: place/marrakesh, note: "Almohad seat at Marrakesh; flagged for review.", sources: [source/wafayat-ayan], confidence: low }
-sources: [source/wafayat-ayan]
+sources: [source/wafayat-ayan, source/al-aalam, source/tdv-muvahhidler, source/noonpost-abd-al-wahid-al-makhlu]
 status:
   review: published
   completeness: 3

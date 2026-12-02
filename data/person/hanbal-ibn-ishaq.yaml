@@ -31,7 +31,7 @@ relations:
   - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/wasit, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-hanbel-b-ishak] }
   - { type: lived_in, target: place/baghdad, sources: [source/tdv-hanbel-b-ishak] }
-sources: [source/al-aalam, source/wikidata, source/tdv-hanbel-b-ishak]
+sources: [source/al-aalam, source/wikidata, source/tdv-hanbel-b-ishak, source/shadharat-dhahab]
 external_ids:
   wikidata: Q55978646
   viaf: "19666316"

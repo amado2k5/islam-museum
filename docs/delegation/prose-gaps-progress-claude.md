@@ -21,3 +21,14 @@ Written by Claude only. Lane document: [`../agents/lanes/prose-gaps.md`](../agen
 - claude-person-7: 25 person records enriched (ar, en) from al-Zirikli, Ibn al-Imad and Ibn Khallikan; 14 new pages; 7 placeholder summaries replaced
 - claude-person-g1: 9 person records enriched (ar, en) from Gemini dossiers; 14 new source records; cited by entry (no page opened by the worker)
 - claude-person-g2: 4 person records enriched (ar, en) from Gemini dossiers; 8 new source records; wagdy-ghoneim partial; cited by entry
+- claude-person-8: 25 existing person pages enriched (ar, en) from al-Zirikli, Ibn al-Imad and Ibn Khallikan; 2 placeholder summaries replaced; 2 outdated notes removed
+- claude-person-g2b: person/wagdy-ghoneim published on the founder's decision (Gemini batch 20261201-claude-person-001, verified against the cited pages)
+- claude-person-g3: 10 person records (Sokoto sultans) enriched (ar, en) from Gemini dossiers; 13 new source records (two dropped by the verifier: AllAfrica paywalled, Cambridge chapter abstract only); cited by entry (no page opened by the worker)
+- claude-person-g4: 13 person records enriched (ar, en) from Gemini dossiers and al-A'lam; 11 new source records; web sources cited by entry (no page opened by the worker); 8 placeholder summaries replaced
+- claude-person-g5: 2 person records enriched (ar, en) from Gemini dossiers; 6 new source records; cited by entry (no page opened by the worker)
+- claude-person-g6: 6 person records enriched (ar, en); 10 new source records; Gemini facts cited by entry, al-A'lam facts by volume and page
+- claude-person-g7: 9 person records enriched (ar, en); 10 new source records; Gemini facts cited by entry, al-A'lam fact by volume and page
+- claude-person-g8: 9 person records enriched (ar, en); 13 new source records; Gemini facts cited by entry, Wafayat and al-A'lam facts by volume and page
+- claude-person-g9: 9 person records enriched (ar, en); 12 new source records; Gemini facts cited by entry or section, never by page
+- claude-person-g10: 10 person records enriched (ar, en); 13 new source records; Gemini facts cited by entry or section, never by page
+- claude-person-g11: 6 person records enriched (ar, en); 14 new source records; Gemini facts cited by entry or section, never by page

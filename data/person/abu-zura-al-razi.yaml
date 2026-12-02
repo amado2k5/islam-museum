@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0030
 status:
-  review: draft
+  review: published
   completeness: 1
 born: { edtf: "815", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar); Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q7312630 (P569, a statement with a reference), item revision 2566407020. The TDV İslâm Ansiklopedisi article 'EBÛ ZÜR‘A er-RÂZÎ' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ebu-zura-er-razi, read 1 December 2026) gives 194 (809-10), and records reports of 190 (806), 200 (816) and later; the value here is kept and the article's reading is recorded beside it.", sources: [source/wikidata] }
 died: { edtf: "0878-09-02", hijri: "0264-12-30", calendar: julian, precision: day, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar); Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q7312630 (P570, a statement with a reference), item revision 2566407020. Day from the TDV İslâm Ansiklopedisi article 'EBÛ ZÜR‘A er-RÂZÎ' by M. Yaşar Kandemir (https://islamansiklopedisi.org.tr/ebu-zura-er-razi, read 1 December 2026): the last day of Dhu al-Hijja 264 (2 September 878), at Rayy, with Abu Hatim and other scholars present; the year agrees with the earlier date. The Hijri day is the month's last as the article states it, which the tabular conversion puts on 2 September 878 (Julian).", sources: [source/tdv-ebu-zura-er-razi, source/wikidata] }

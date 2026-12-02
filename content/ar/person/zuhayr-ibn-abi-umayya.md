@@ -3,6 +3,7 @@ id: person/zuhayr-ibn-abi-umayya
 lang: ar
 source_lang: en
 translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-person-g9, source: "Gemini research batch 20261201-claude-person-004 (facts with their cited sources: usd-al-ghaba, kamil-ibn-al-athir; cited by entry or section, never by page)" }
 ---
 زهير بن أبي أمية المخزومي القرشي، أمه عاتكة بنت عبد المطلب عمة النبي؛ كان أول القائمين بنقض صحيفة المقاطعة علانية في المسجد الحرام بعد أن استنهضه [[person/hisham-ibn-amr|هشام بن عمرو]]. {cite:mubarakpuri-raheeq}
 
@@ -11,3 +12,21 @@ translators: []
 
 ## في نقض صحيفة المقاطعة ⁦(الرحيق المختوم ص110–111)⁩
 ذهب إليه [[person/hisham-ibn-amr|هشام بن عمرو]] يحرّضه، فقال: أترضى أن تأكل الطعام وأخوالك بحيث تعلم؟ ثم تقدم إلى الحجون وطاف بالبيت ثم قام في قريش يطالب بشق الصحيفة، فكان أول من تكلم في نقضها ⁦([[event/nullification-of-boycott-covenant|نقض الصحيفة]])⁩ {cite:mubarakpuri-raheeq p.110} {cite:mubarakpuri-raheeq p.111}. وكانت أمه [[person/atika-bint-abd-al-muttalib|عاتكة]] بنت عبد المطلب {cite:mubarakpuri-raheeq p.110}.
+
+## موجز
+زهير بن أبي أمية من قريش، يقول أسد الغابة إن له أثراً كبيراً في نقض الصحيفة التي كتبتها قريش، ويحيل إلى خبرها في الكامل. {cite:usd-al-ghaba s.v. زهير بن أبي أمية}
+
+## نسبه
+يذكر أسد الغابة أن ابن منده وأبا نعيم سمّياه زهير بن أبي أمية، وأنه قيل أيضاً «ابن عبد الله بن أبي أمية». ثم ينقل أنه قيل إنه زهير بن أبي أمية بن المغيرة بن عبد الله بن عمر بن مخزوم، أخو أم سلمة وابن عم خالد بن الوليد بن المغيرة، وإنه إن كان هو المقصود فهو ابن عمة النبي، أمه عاتكة بنت عبد المطلب. {cite:usd-al-ghaba s.v. زهير بن أبي أمية}
+
+## نقض الصحيفة
+ينقل كتاب الكامل في التاريخ أنه قال عند الكعبة: والله لا أقعد حتى تُشقّ هذه الصحيفة القاطعة الظالمة. {cite:kamil-ibn-al-athir ج1 ص683-684}
+
+## ذكره في كتب الصحابة
+ينقل أسد الغابة عن أبي عمر أنه ذكره في المؤلفة قلوبهم، ثم يضيف: «فيه نظر، لا أعرفه». {cite:usd-al-ghaba s.v. زهير بن أبي أمية}
+ويورد خبراً يقول فيه السائب إن عثمان وزهير بن أبي أمية جاءا به واستأذنا على رسول الله. {cite:usd-al-ghaba s.v. زهير بن أبي أمية}
+وفي ترجمة ثانية أن السائب بن يزيد روى عنه، قاله ابن منده. {cite:usd-al-ghaba s.v. زهير بن أبي أمية}
+
+## المصادر
+- [[source/usd-al-ghaba|أسد الغابة في معرفة الصحابة — ابن الأثير]]
+- [[source/kamil-ibn-al-athir|الكامل في التاريخ لابن الأثير]]

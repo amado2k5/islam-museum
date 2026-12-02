@@ -11,13 +11,13 @@ names:
 roles: [sultan]
 gender: male
 summary:
-  ar: "بطاقة أولية لنادر شاه الأفشاري، مؤسس الدولة الأفشارية في إيران، ورد في وصف مرجعي مفتوح ⁦(ويكي البيانات)⁩. لم تُراجع ترجمته في تاريخ الإسلام لحسن إبراهيم على الصفحة بعد، لذلك لا تُذكر هنا تواريخ."
-  en: "Draft card for Nader Shah Afshar, founder of the Afsharid state in Iran, named from an open reference description (Wikidata); his entry in Hasan Ibrahim's Tarikh al-Islam is not yet checked on the page, so no dates are given."
-  es: "Ficha preliminar de Nader Shah Afshar, fundador del estado afsárida en Irán, cuyo nombre proviene de una descripción de referencia abierta (Wikidata); su entrada en el Tarikh al-Islam de Hasan Ibrahim aún no ha sido verificada en la página, por lo que no se proporcionan fechas."
-  fr: "Fiche de projet de Nader Shah Afshar, fondateur de l'État afsharide en Iran, nommé d'après une description de référence ouverte (Wikidata); son entrée dans le Tarikh al-Islam de Hasan Ibrahim n'est pas encore vérifiée sur la page, donc aucune date n'est donnée."
-  ur: "ایران میں افشاری ریاست کے بانی نادر شاہ افشار کے لیے ڈرافٹ کارڈ، جس کا نام ایک کھلے حوالہ کی تفصیل ⁦(وکی ڈیٹا)⁩ سے؛ حسن ابراہیم کی تاریخ الاسلام میں ان کا داخلہ ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
-  tr: "İran'da Ahşari hanedanının kurucusu Nader Şah el-Afşari'nin ön kartı, açık referans açıklamasında (Wikidata) bahsedilmiştir. Hasan İbrahim'in İslam Tarihi adlı eserindeki çevirisi henüz sayfada incelenmemiştir, bu nedenle tarihler burada belirtilmemiştir."
-  id: "Kartu awal Nader Shah al-Afshari, pendiri dinasti Achsharid di Iran, disebutkan dalam deskripsi referensi terbuka (Wikidata). Terjemahannya dalam History of Islam karya Hasan Ibrahim belum ditinjau di halaman tersebut, sehingga tanggalnya tidak disebutkan di sini."
+  ar: "نادر شاه الأفشاري ⁦(1100–1160هـ/1688–1747م)⁩، مؤسس الدولة الأفشارية في إيران، تُوِّج شاهاً سنة 1736م وفتح قندهار ودلهي، وقُتل في خيمته سنة 1747م."
+  en: "Nader Shah Afshar (1100-1160 AH, 1688-1747 CE), founder of the Afsharid dynasty of Iran, crowned shah in 1736, who took Qandahar and Delhi and was killed in his tent in 1747."
+  es: "Nader Shah Afshar (1100-1160 AH, 1688-1747 e.c.), fundador de la dinastía afsárida de Irán, coronado shah en 1736, que tomó Qandahar y Delhi y fue asesinado en su tienda en 1747."
+  fr: "Nader Shah Afshar (1100-1160 AH, 1688-1747 de notre ère), fondateur de la dynastie afsharide d'Iran, couronné shah en 1736, qui prit Qandahar et Delhi et fut tué dans sa tente en 1747."
+  ur: "ایران میں افشاری سلطنت کے بانی نادر شاہ افشار ⁦(1100–1160ھ/1688–1747ء)⁩، جنہیں 1736ء میں شاہ کا تاج پہنایا گیا، جنہوں نے قندھار اور دہلی فتح کیے، اور 1747ء میں اپنے خیمے میں قتل کیے گئے۔"
+  tr: "İran'da Afşârî hanedanının kurucusu Nadir Şah Afşar (1100-1160 H., 1688-1747); 1736'da şah ilan edildi, Kandahar ve Delhi'yi aldı ve 1747'de çadırında öldürüldü."
+  id: "Nadir Syah Afsyar (1100-1160 H, 1688-1747 M), pendiri dinasti Afsyarid di Iran, dinobatkan sebagai syah pada 1736, menaklukkan Kandahar dan Delhi, dan dibunuh di tendanya pada 1747."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/gunpowder-empires]
@@ -29,7 +29,7 @@ relations:
   - { type: buried_in, target: place/nader-shah-mausoleum, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q5957084)" }
   - { type: lived_in, target: place/afsharid-iran, sources: [source/wikidata], confidence: low, note: "Wikidata P937 work location (Wikidata Q63149558)" }
   - { type: lived_in, target: place/persian-empire, sources: [source/wikidata], confidence: low, note: "Wikidata P937 work location (Wikidata Q83311)" }
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-nadir-sah-iran]
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-nadir-sah-iran, source/iranica-nader-shah-tucker-2015]
 external_ids:
   wikidata: Q192868
   viaf: "16017634"
@@ -41,5 +41,5 @@ provenance:
   run: wikidata-import-0003
 importance: 2
 status:
-  review: draft
+  review: published
   completeness: 1

@@ -11,13 +11,13 @@ names:
 roles: [sultan]
 gender: male
 summary:
-  ar: "بطاقة أولية لبهلول اللودي، مؤسس الدولة اللودية بسلطنة دلهي، ورد في وصف مرجعي مفتوح ⁦(ويكي البيانات)⁩. لم تُراجع ترجمته في تاريخ الإسلام لحسن إبراهيم على الصفحة بعد، لذلك لا تُذكر هنا تواريخ."
-  en: "Draft card for Bahlul Lodi, founder of the Lodi dynasty at Delhi, named from an open reference description (Wikidata); his entry in Hasan Ibrahim's Tarikh al-Islam is not yet checked on the page, so no dates are given."
-  es: "Ficha de borrador para Bahlul Lodi, fundador de la dinastía Lodi en Delhi, cuyo nombre proviene de una descripción de referencia abierta (Wikidata); su entrada en el Tarikh al-Islam de Hasan Ibrahim aún no ha sido verificada en la página, por lo que no se proporcionan fechas."
-  fr: "Fiche provisoire de Bahlul Lodi, fondateur de la dynastie Lodi à Delhi, nommé d'après une description de référence ouverte (Wikidata); son entrée dans le Tarikh al-Islam de Hasan Ibrahim n'est pas encore vérifiée sur la page, donc aucune date n'est donnée."
-  ur: "دہلی میں لودی خاندان کے بانی بہلول لودی کے لیے ڈرافٹ کارڈ، جس کا نام ایک کھلے حوالہ کی تفصیل ⁦(وکی ڈیٹا)⁩ سے لیا گیا؛ حسن ابراہیم کی تاریخ الاسلام میں ان کا داخلہ ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
-  tr: "Delhi Sultanlığı'nda Lodi devletinin kurucusu Bahlul Lodi'nin ön kartı açık bir referans tanımında (Wikidata) bahsedilmiştir. Hasan İbrahim'in İslam Tarihi eserinin çevirisi henüz sayfada incelenmemiştir, bu nedenle tarihler burada belirtilmemiştir."
-  id: "Kartu awal Bahlul Lodi, pendiri negara bagian Lodi di Kesultanan Delhi, disebutkan dalam deskripsi referensi terbuka (Wikidata). Terjemahannya atas Sejarah Islam karya Hasan Ibrahim belum ditinjau di halaman tersebut, sehingga tanggalnya tidak disebutkan di sini."
+  ar: "بهلول بن كالا اللودي ⁦(حكم 855–894هـ/1451–1489م)⁩، أفغاني من قبيلة غلزاي، مؤسس الأسرة اللودية في سلطنة دلهي، وضمّ جونبور سنة 1487م."
+  en: "Bahlul ibn Kala Lodi (r. 855-894 AH, 1451-1489 CE), an Afghan of the Ghilzai tribe and founder of the Lodi dynasty of the Delhi Sultanate, who captured Jaunpur in 1487."
+  es: "Bahlul ibn Kala Lodi (r. 855-894 AH, 1451-1489 EC), afgano de la tribu ghilzai, fundador de la dinastía lodí del Sultanato de Delhi, que tomó Jaunpur en 1487."
+  fr: "Bahlul ibn Kala Lodi (r. 855-894 AH, 1451-1489 EC), Afghan de la tribu des Ghilzai, fondateur de la dynastie Lodi du sultanat de Delhi, qui prit Jaunpur en 1487."
+  ur: "بہلول بن کالا لودی ⁦(حکومت 855–894هـ/1451–1489م)⁩، غلزئی قبیلے کے افغان، دہلی سلطنت میں لودی خاندان کے بانی، جنہوں نے 1487م میں جونپور فتح کیا۔"
+  tr: "Bahlul b. Kala Lodî (855–894 H./1451–1489 arası hüküm sürdü), Gılzay kabilesinden Afgan; Delhi Sultanlığı'nda Lodi hanedanının kurucusu; 1487'de Cevnpur'u ele geçirdi."
+  id: "Bahlul bin Kala Lodi (berkuasa 855–894 H/1451–1489 M), orang Afghan dari suku Ghilzai, pendiri dinasti Lodi di Kesultanan Delhi, yang merebut Jaunpur pada 1487."
 wings: [people]
 regions: [south-asia]
 periods: [period/mongol-post-mongol]
@@ -26,7 +26,7 @@ died: { edtf: "1489", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: died_in, target: place/delhi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: building/tomb-of-bahlul-lodi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/tdv-ludiler, source/britannica-bahlul-lodi]
 external_ids:
   wikidata: Q2747189
 provenance:
@@ -36,5 +36,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0009
 status:
-  review: draft
+  review: published
   completeness: 1

@@ -10,19 +10,19 @@ label:
 roles: [calligrapher]
 gender: male
 summary:
-  ar: "بطاقة أولية لأحمد السهروردي، الخطاط البغدادي من تلاميذ ياقوت؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ahmad al-Suhrawardi, the Baghdadi calligrapher of Yaqut's school; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Ahmad al-Suhrawardi, el calígrafo bagdadí de la escuela de Yaqut; su entrada aún no ha sido revisada en la página."
-  fr: "Fiche de brouillon pour Ahmad al-Suhrawardi, calligraphe bagdadien de l'école de Yaqut; son inscription n'est pas encore cochée sur la page."
-  ur: "یاقوت کے مکتب کے بغدادی خطاط احمد السہروردی کے لیے ڈرافٹ کارڈ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Bağdatlı hattat ve Yaqut'un öğrencilerinden biri olan Ahmed el-Suhrawardi için hazırlanan ön taslak; sayfadaki çevirisi henüz incelenmemiştir."
-  id: "Kartu pendahuluan untuk Ahmad al-Suhrawardi, kaligrafer Baghdad dan salah satu murid Yaqut; terjemahannya di halaman tersebut belum ditinjau."
+  ar: "أحمد بن يحيى السهروردي، خطاط وموسيقي بغدادي، وُلد في بغداد سنة 654هـ ⁦(1256م)⁩ وعُدّ من تلاميذ ياقوت المستعصمي الستة، وتوفي في أواخر ربيع الآخر سنة 741هـ."
+  en: "Ahmad ibn Yahya al-Suhrawardi, a Baghdad calligrapher and musician born in Baghdad in 654 AH (1256), counted among the six students of Yaqut al-Musta'simi, who died in late Rabi' al-Akhir 741 AH."
+  es: "Ahmad ibn Yahya al-Suhrawardi, calígrafo y músico de Bagdad, nacido en Bagdad en el año 654 AH (1256), contado entre los seis discípulos de Yaqut al-Musta'simi, que murió a fines de Rabi' al-Akhir del año 741 AH."
+  fr: "Ahmad ibn Yahya al-Suhrawardi, calligraphe et musicien de Bagdad, né à Bagdad en 654 AH (1256), compté parmi les six élèves de Yaqut al-Musta'simi, mort à la fin de Rabi' al-Akhir 741 AH."
+  ur: "احمد بن یحییٰ سہروردی، بغدادی خطاط اور موسیقار، جو بغداد میں 654ھ ⁦(1256ء)⁩ میں پیدا ہوئے، یاقوت مستعصمی کے چھ شاگردوں میں شمار ہوتے ہیں، اور ربیع الآخر کے آخر میں 741ھ میں وفات پائی۔"
+  tr: "Ahmed b. Yahya es-Sühreverdî, Bağdatlı hattat ve müzisyen; 654 H. (1256) yılında Bağdat'ta doğdu, Yakut el-Musta'simî'nin altı öğrencisinden biri sayılır ve 741 H. yılının Rebiü'l-âhir ayının sonlarında öldü."
+  id: "Ahmad bin Yahya al-Suhrawardi, kaligrafer dan musisi Baghdad, lahir di Baghdad pada 654 H (1256), termasuk enam murid Yaqut al-Musta'simi, dan wafat pada akhir Rabi' al-Akhir 741 H."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
 born: { edtf: "1256~", precision: year, status: tradition, derived: true }
 died: { edtf: "1340~", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-ahmed-i-suhreverdi, source/safadi-ayan-al-asr-suhrawardi]
 external_ids:
   wikidata: Q5960615
   viaf: "305191561"
@@ -33,7 +33,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 occupations:
   - job: job/calligrapher

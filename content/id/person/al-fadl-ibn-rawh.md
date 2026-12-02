@@ -2,15 +2,16 @@
 id: person/al-fadl-ibn-rawh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-fadl-ibn-rawh.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/al-fadl-ibn-rawh.md"}
 ---
 ## Ringkasan
-Al-Fadl ibn Ruh, putra [[person/rawh-ibn-hatim|Ruh ibn Hatim]]. Al-Baladhuri menyebutkan bahwa ia adalah gubernur Ifriqiya setelah ayahnya. {cite:futuh-buldan-maarif-1407}
+Al-Fadl bin Rawh, putra [[person/rawh-ibn-hatim|Rawh bin Hatim]]. Al-Baladzuri menyebutkan bahwa ia menjabat sebagai wali Ifriqiya setelah ayahnya. {cite:futuh-buldan-maarif-1407}
 
-## Akhir Hidupnya
-Para tentara melompat ke arahnya dan membantai dia. {cite:futuh-buldan-maarif-1407}
+## Akhir hidupnya
+Pasukan menyerangnya dan membunuhnya dengan cara disembelih. {cite:futuh-buldan-maarif-1407}
 
-Kisahnya terkait dengan [[event/yazid-ibn-hatim-ifriqiya|kisah Yazid ibn Hatim di Ifriqiya]].
+Kisahnya berkaitan dengan [[event/yazid-ibn-hatim-ifriqiya|kisah Yazid bin Hatim di Ifriqiya]].
 
-Butuh sumber tambahan: sejarah masa jabatannya dan kematiannya.
+## Dalam al-A'lam karya az-Zirikli
+Az-Zirikli menyebutnya al-Fadl bin Rawh bin Hatim al-Muhallabi al-Azdi, seorang amir, dan menetapkan wafatnya pada tahun 178 H (794 M). {cite:al-aalam vol. 5 p. 149} Ia menyebutkan bahwa khalifah Abbasiyah ar-Rasyid mengangkatnya sebagai penguasa Ifriqiya, dan ia tiba di sana pada tahun 177 H, tetapi ia tidak memerintah rakyatnya dengan baik; mereka membangkang dan memerangi dia hingga membunuhnya di Qairawan. {cite:al-aalam vol. 5 p. 149} Masa kekuasaannya berlangsung satu tahun lima bulan, dan dengan terbunuhnya dia, kekuasaan Muhallabiyah di Ifriqiya yang berlangsung sekitar dua puluh tiga tahun pun berakhir. {cite:al-aalam vol. 5 p. 149}

@@ -2,14 +2,16 @@
 id: person/al-mughira-ibn-al-muhallab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-mughira-ibn-al-muhallab.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/al-mughira-ibn-al-muhallab.md"}
 ---
 ## Özet
-Al-Muğira bin el-Muhallab ibn Ebi Sufra, babasından önce {cite:futuh-buldan-maarif-1407} öldü.
+el-Muğîre b. el-Muhellep b. Ebî Safra, babasından önce vefat etti. {cite:futuh-buldan-maarif-1407}
 
-## Ölüm
-Al-Baladhuri, Al-Muhallab'ın hastalığının başlangıcının kendisine duyduğu üzüntüden kaynaklandığını belirtir. Al-Mughira, {cite:futuh-buldan-maarif-1407}'de Marw al-Rudh'dan Zaghoul'da öldü.
+## Vefat
+Belâzürî, el-Muhellep'in hastalığının başlangıcının ona duyduğu üzüntü olduğunu anlatır. el-Muğîre ise Merv er-Rûz'daki Zağûl'da, eş-Şûşe'de vefat etti. {cite:futuh-buldan-maarif-1407}
 
-## Araştırmacılar İçin Notlar
-- Sayfası olmayan ve tarihsiz bir haber; ek bir kaynak gerektirir.
+## Zirikli'nin el-A'lâm'ında
+Zirikli onu el-Muğîre b. el-Muhellep b. Ebî Sufra el-Ezdî, Ebû Firâs, Araplar'ın sayılan yiğitlerinden bir emir olarak verir ve vefatını 82 H. (701 M.) olarak tarihlendirir. {cite:al-aalam vol. 7 p. 278} Babasının onu Horasan'a vekil bıraktığını ve orada öldüğünü söyler. {cite:al-aalam vol. 7 p. 278}
+
+Zirikli, el-Mubarrad'ın "el-Kâmil"inden naklen, el-Muğîre'nin mızrakların yüzüne doğru çarpıştığını gördüğünde eyerinin ön kısmına eğildiğini, altlarından geçerek kılıcıyla onları kestiğini ve karşı tarafa tesir ettiğini; savaş şiddetlendikçe gülümsemesinin arttığını aktarır. {cite:al-aalam vol. 7 p. 278} Aynı bağlamda babası el-Muhellep'in, "Benimle hiçbir savaşa katılmadı ki yüzünde neşe görmemiş olayım" dediği anlatılır. {cite:al-aalam vol. 7 p. 278}

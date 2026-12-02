@@ -11,20 +11,20 @@ names:
 roles: [poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لحافظ الشيرازي، أشهر شعراء الغزل الفارسي، ورد في وصف مرجعي مفتوح ⁦(ويكي البيانات)⁩. لم تُراجع ترجمته في معجم الأعلام على الصفحة بعد، لذلك لا تُذكر هنا تواريخ."
-  en: "Draft card for Hafez of Shiraz, the celebrated Persian lyric poet, named from an open reference description (Wikidata); his dictionary entry is not yet checked on the page, so no dates are given."
-  es: "Ficha preliminar de Hafez de Shiraz, el célebre poeta lírico persa, cuyo nombre proviene de una descripción de referencia abierta (Wikidata); su entrada en el diccionario aún no ha sido verificada en la página, por lo que no se proporcionan fechas."
-  fr: "Fiche provisoire de Hafez de Shiraz, le célèbre poète lyrique persan, nommé d'après une description de référence ouverte (Wikidata); son entrée de dictionnaire n'est pas encore vérifiée sur la page, donc aucune date n'est indiquée."
-  ur: "شیراز کے حافظ کے لیے ڈرافٹ کارڈ، مشہور فارسی گیت شاعر، جس کا نام ایک کھلے حوالہ سے بیان کیا گیا ہے ⁦(وکی ڈیٹا)⁩؛ اس کی لغت کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
-  tr: "En ünlü Fars aşk şairi Hafez Şirazi için ön kart, açık referans açıklamasında (Wikidata) bahsedilmiştir. Çevirisi henüz Önemli Sözlük'te incelenmemiştir, bu nedenle tarihler burada belirtilmemiştir."
-  id: "Kartu awal untuk Hafez Shirazi, penyair puisi cinta Persia paling terkenal, disebutkan dalam deskripsi referensi terbuka (Wikidata). Terjemahannya belum ditinjau di Kamus Terkenal pada halaman, sehingga tanggalnya tidak disebutkan di sini."
+  ar: "حافظ الشيرازي ⁦(خواجه شمس الدين محمد)⁩، شاعر فارسي وُلد في شيراز نحو سنة 715هـ ⁦(1315م)⁩ وتوفي بها نحو سنة 792هـ ⁦(1390م)⁩، واشتهر بغزلياته."
+  en: "Hafiz of Shiraz (Khwaja Shams al-Din Muhammad), Persian poet born in Shiraz around 715 AH (1315) and died there around 792 AH (1390), famed for his ghazals."
+  es: "Hafez de Shiraz (Khwaja Shams al-Din Muhammad), poeta persa nacido en Shiraz hacia el año 715 AH (1315) y muerto allí hacia el año 792 AH (1390), famoso por sus gacelas."
+  fr: "Hafiz de Chiraz (Khwaja Shams al-Din Muhammad), poète persan né à Chiraz vers 715 AH (1315) et mort là-bas vers 792 AH (1390), célèbre pour ses ghazals."
+  ur: "شیراز کے حافظ ⁦(خواجہ شمس الدین محمد)⁩، فارسی شاعر، جو شیراز میں تقریباً 715ھ ⁦(1315ء)⁩ میں پیدا ہوئے اور تقریباً 792ھ ⁦(1390ء)⁩ میں وہیں وفات پائی، اور اپنی غزلوں سے مشہور ہوئے۔"
+  tr: "Hâfız (Hâce Şemseddin Muhammed Şîrâzî), Farsça şair; yaklaşık 715 H. (1315) yılında Şiraz'da doğdu ve yaklaşık 792 H. (1390) yılında orada öldü; gazelleriyle tanınır."
+  id: "Hafiz Shirazi (Khwaja Shams al-Din Muhammad), penyair Persia yang lahir di Shiraz sekitar tahun 715 H (1315) dan wafat di sana sekitar tahun 792 H (1390), terkenal karena ghazal-ghazalnya."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/mongol-post-mongol]
 died: { edtf: "1390", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Iranica Confirmed on 13 November 2026 against Wikidata Q6240 (P570, a statement with a reference), item revision 2568231370.", sources: [source/wikidata] }
 relations:
   - { type: buried_in, target: place/tomb-of-hafez, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/iranica-hafez-ii-life-and-times, source/tdv-hafiz-i-sirazi]
 external_ids:
   wikidata: Q6240
 provenance:
@@ -35,5 +35,5 @@ provenance:
   run: wikidata-import-0001
 importance: 2
 status:
-  review: draft
+  review: published
   completeness: 1

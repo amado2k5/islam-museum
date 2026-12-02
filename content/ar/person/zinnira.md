@@ -3,6 +3,7 @@ id: person/zinnira
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-person-g9, source: "Gemini research batch 20261201-claude-person-004 (facts with their cited sources: rasoolona-zinnira, islamweb-fatwa-51843-zinnira, islamweb-sabirat-sadiqat-zinnira; cited by entry or section, never by page)" }
 ---
 
 ## موجز
@@ -13,3 +14,22 @@ translators: []
 
 ## للزوار الصغار
 زنيرة كان من المسلمين الأوائل في مكة، وعذّبه المشركون حين أسلم.
+
+## اسمها
+تنقل صفحة عنها في موقع «رسولنا» عن الاستيعاب أن اسمها «زنّيرة مولاة أبي بكر الصديق»، وعن أسد الغابة أنها «زنّيرة الرومية». {cite:rasoolona-zinnira s.v. زنيرة الرومية}
+
+## مكانتها
+وتصفها فتوى في موقع إسلام ويب بأنها صحابية جليلة، من السابقين الأولين، ومن مستضعفي المسلمين. {cite:islamweb-fatwa-51843-zinnira s.v. زنيرة من السابقين الأولين}
+
+## مولاها
+تنقل صفحة «رسولنا» عن أسد الغابة أنها كانت من السابقات إلى الإسلام وعذّبها المشركون، وتورد قولين في ولائها: قيل كانت مولاة بني مخزوم فكان أبو جهل يعذبها، وقيل كانت مولاة بني عبد الدار. {cite:rasoolona-zinnira s.v. زنيرة الرومية}
+وتذكر مقالة في إسلام ويب عنوانها «صابرات صادقات في ركب الدعوة» أنها جارية عمر بن الخطاب، وأنها ممن عُذّب بهذا العذاب. {cite:islamweb-sabirat-sadiqat-zinnira s.v. صابرات صادقات في ركب الدعوة}
+
+## عذابها وعتقها
+وفي النقل نفسه أنها عميت بعد إسلامها، فقال المشركون: أعمتها اللات والعزى لكفرها بهما، فقالت: وما يدري اللات والعزى من يعبدهما، إنما هذا من السماء وربي قادر على ردّ بصري؛ فأصبحت من الغد وقد ردّ الله بصرها، فقالت قريش: هذا من سحر محمد. {cite:rasoolona-zinnira s.v. زنيرة الرومية}
+وتذكر أن أبا بكر لما رأى ما ينالها من العذاب اشتراها فأعتقها، وأنها أحد السبعة الذين أعتقهم أبو بكر. {cite:rasoolona-zinnira s.v. زنيرة الرومية}
+
+## المصادر
+- [[source/rasoolona-zinnira|رسولنا: زنيرة الرومية]]
+- [[source/islamweb-fatwa-51843-zinnira|إسلام ويب، الفتوى 51843: زنيرة من السابقين الأولين]]
+- [[source/islamweb-sabirat-sadiqat-zinnira|إسلام ويب: صابرات صادقات في ركب الدعوة]]
