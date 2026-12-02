@@ -62,6 +62,10 @@ def main():
                 run("node", "--max-old-space-size=28000", "--import", "tsx", "scripts/report/coverage.ts")
                 run("git", "add", "docs/coverage.md")
             run("git", "commit", "-q", "-m", "Merge origin/main")
+        run(sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "fix_claims.py"))  # a merge can drop the state/date lines of a claim
+        if run("git", "status", "--porcelain", "docs/library/enrichment/claims.yaml").stdout.strip():
+            run("git", "add", "docs/library/enrichment/claims.yaml")
+            run("git", "commit", "-q", "-m", "claims: restore state/date after merge")
         run("git", "push", "-q", "-u", "origin", "HEAD")
         if run("gh", "pr", "view", "--json", "number").returncode:
             t = title or run("git", "log", "-1", "--format=%s").stdout.strip()

@@ -820,10 +820,19 @@ claims:
     class: person
     slugs: [ghaylan-al-dimashqi, muhammad-al-khidr-husayn, al-lului, al-hamdani, thabit-qutna, al-jassas, al-humaydi-abd-allah-ibn-al-zubayr, ibn-abi-usaybia-ahmad, najm-al-din-al-tufi, zayn-al-din-ibn-naja, jalal-al-din-al-bulqini, umar-ibn-husayn-al-khiraqi, harmala-ibn-yahya, ibn-al-wardi, asim-ibn-adi, fakhr-al-dawla, al-barbahari-al-hasan-ibn-ali, ibn-al-khashshab-abd-allah, ibn-abd-al-zahir, turanshah, kamal-al-din-ibn-al-adim, al-wathiq-umar-cairo]
     agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
   - id: c-20261202-prose-gaps-devin-building-9
     gap: prose
     class: building
     slugs: [sagricilar-mosque, selcuk-hatun-mosque, seyh-vefa-turbesi, shama-wa-tama, shaykh-al-tusi-mosque-najaf, tahtakale-hamam-istanbul, tomb-of-askia, ulmas-al-hajib-mosque, western-wall, yarhisar-mosque, yavasca-sahin-mosque]
     agent: "Devin subagent (prose-gaps building-9)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-15
+    gap: prose
+    class: person
+    slugs: [abu-al-qasim-al-shabi, abu-yala-al-saghir, mahmud-al-marghinani, ibrahim-al-dabbagh, yusuf-al-khalidi, muhammad-ibn-yusuf-al-warraq, ibn-al-kharrat, ibn-al-labbad, ali-al-rimawi, ali-ibn-muhammad-al-manufi, ibn-al-dubaythi, abd-al-wahhab-ibn-arabshah, sayf-al-din-al-mashtub, ismail-ibn-ishaq-al-qadi, yahya-ibn-ali-ibn-ghaniya, abu-hakim-al-nahrawani, jafar-ibn-uthman-al-mushafi, ibn-quzman, qawam-al-din-al-kaki]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
     state: done
     date: "2026-12-02"

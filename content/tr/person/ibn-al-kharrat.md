@@ -2,13 +2,19 @@
 id: person/ibn-al-kharrat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-al-kharrat.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Haiku 5.5 translator subagent", model: claude-haiku-5-5, run: claude-person-15-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
-
 ## Özet
-Ebu Muhammed Abdül-Haqq ibn Abdülrahman ibn Abdullah el-Ezdi el-İshbili, İbn al-Harrat olarak bilinir. Şadharat el-Dhahab onu ezberci ve önde gelen figürlerden biri olarak tanımlar. {cite:shadharat-dhahab p. 751}
+Ebu Muhammed Abdülhak b. Abdurrahman b. Abdullah el-Ezdî el-İşbîlî, İbnü'l-Harrât adıyla tanınır. Şezerâtü'z-zeheb onu hâfız ve seçkin alimlerden biri olarak niteler. {cite:shadharat-dhahab p. 751}
 
-Eserleri arasında şunlar yer alır: El-Ahkam el-Kubra ve el-Süghra, El-Cema bayn el-Sahihayn, Kitab el-Garibin fi el-Lugha ve Kitab el-Cema' bayn el-Sünnah. Bejaia'ya yerleşti ve orada vaizi oldu. {cite:shadharat-dhahab p. 751}
+Eserleri arasında «el-Ahkâmü'l-Kübrâ ve's-Sugrâ», «el-Cem' beyne's-Sahîhayn», dilde «Kitâbü'l-Ğarîbeyn» ve «Kitâbü'l-Cem' beyne's-Sünne» bulunur. Bicâye'ye yerleşti ve oradaki hitabet görevini üstlendi. {cite:shadharat-dhahab p. 751}
 
-582 Hicri yılında, devletten gelen bir zorluk sonrası yetmiş bir yaşında Rabi'al-Thani'de orada öldü. Kaynak onu memnun, mütevazı ve doğru, takva ve Sünnet'e bağlılıkla karakterize eden biri olarak tanımlar. {cite:shadharat-dhahab p. 751}
+Devletten gelen bir sıkıntının ardından 582 Hicrî Rebiü'l-âhir'de, yetmiş bir yaşında orada vefat etti. Kaynak onu kanaatkâr, iffetli, salih ve takvasıyla tanınan, sünnete bağlı biri olarak anlatır. {cite:shadharat-dhahab p. 751}
+
+## Zirikli'de: ilmi
+Abdülhak b. Abdurrahman b. Abdullah el-Ezdî el-İşbîlî, Ebu Muhammed; Zirikli hayatını 510–581 Hicrî, yani 1116–1185 Miladî olarak tarihlendirir. {cite:al-aalam vol. 3 p. 281} Zirikli onu Endülüs alimleri arasında sayar: fıkıhta, hadiste, hadislerin illetlerinde ve ravilerinde hâfız ve âlim biridir; edebiyata da katılmış ve şiir söylemiştir. {cite:al-aalam vol. 3 p. 281}
+
+## Eserleri ve ölümü
+Kitapları arasında «el-Mu'tell mine'l-hadîs» ve üç kitap halinde «eş-Şer'iyyetü'l-ahkâm» (büyük, küçük ve orta) bulunur. {cite:al-aalam vol. 3 p. 281} Ayrıca «el-Câmi'u'l-kebîr» ile Kur'an ve hadisin nadir kelimeleri üzerine büyük bir kitap ve daha pek çok eser vardır. {cite:al-aalam vol. 3 p. 281} Zirikli, kendisine bir sıkıntının geldiğini ve bunun ardından Bicâye'de öldüğünü belirtir. {cite:al-aalam vol. 3 p. 281}
