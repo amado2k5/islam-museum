@@ -2,12 +2,20 @@
 id: concept/awra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/awra.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/awra.md}
 ---
-
 ## Özet
-'Hukukta avra: bedenden ne örtülmüş olmalı; Kuveyt Fıkıh Ansiklopedisi, 'eyre'yi giyim, dua ve bakışma bölümlerinde ele alır {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+«Avret» kelime anlamı olarak: dudaktaki veya savaşta meydana gelen kusur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11913} Genellikle avretin görüldüğü saatleri ifade eder; bu saatlerde dinlenmek ve açığa çıkmak adettir. Bunlar sabahın öncesi, gün ortası ve diğer akşam üstü saatleridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11913} Terim olarak ise, bedenden açılması haram olan veya örtülmesi ve gösterilmemesi gereken kısımdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11914}
 
-## Kaynaklarda
-Ansiklopedi, şu konuları ele alır: Kulak 'awra (awrah) olarak mı kabul edilir, awrah'ı göstererek süsleme ve awrah'ın örtüsünün azaltılması {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+## Kadının yabancı bir erkek karşısında örtünmesi gereken yerler
+Çoğu fakih, kadının vücudunun tamamının yabancı bir erkek için örtünmesi gereken yer olduğunu, yüz ve eller dışında olduğunu kabul etmiştir, ancak bunların açılmasının caizliği fitneye yol açmama şartına bağlıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11914} [[person/abu-hanifa|Abu Hanifa al-Nu'man ibn Thabit]]'ten, ayaklarını göstermenin caiz olduğu, çünkü ayakların açık olduğu rivayet edilmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11914} [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]'in mezhebine göre ise kadının yabancı erkek karşısında her yeri örtülmesi gereken yer olup tırnağı dahil olmak üzere herkesten saklanmalıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11915}
+
+## Mahremiyetler ve kadınlar
+Kadının mahremi, evliliği kalıcı olarak yasak olan, akrabalık, sebep veya emzirme yoluyla olan kişiyi ifade eder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11918} Malikîler ve Hanbelîler mezhebine göre, kadının mahremine karşı örtünmesi gereken yerler, yüz, baş, eller ve ayaklar dışında kalan yerlerdir ve mahreme bunları görmesi haramdır, şehvet olmasa bile. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11918} Hanefîlere göre ise mahrem örtüsü göbek ile diz arasıdır, aynı şekilde sırt ve karın da örtülmelidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11918} Kadının kadına karşı örtünmesi, erkeğin erkeğe karşı örtünmesine benzer; yani göbek ile diz arasıdır, bunlar dışındaki yerleri görmek serbesttir, ancak şehvet veya fitne korkusu varsa haramdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11918} İslam hukukçularının çoğunluğu, yani Hanefîler ve Malikîler ve Şâfiîlerce en doğru kabul edilen görüşe göre, gayri Müslim yabancı kadın, Müslüman erkek için Müslüman olmayan erkek gibidir; Hanbelî mezhebine göre ise Müslüman ve zimmî kadın arasında bakma açısından fark yoktur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11917}
+
+## Adam, ulus ve çocuk
+Fıkıhçılar ümmetin avret yerleri konusunda farklı görüşlerde bulunmuşlardır: Malikîler, ve Şafîîler arasında en doğru olan görüş, avretin göbeği ile diz kapağı arasındaki yer olduğunu söylemişlerdir; Hanefîlere göre bu, hür bir kadının mahremleri karşısındaki avreti gibidir; Hanbelîlere göre ise bu, hür bir kadının avreti gibidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11919} Şafii ve Hanbeli mezheplerine göre erkeğin ayıp yeri, göbek ile diz arasındadır; göbek ve dizin kendisi ayıp yerleri değildir. Hanefilere göre ise diz ayıp yerine dahildir fakat göbek dahil değildir. Malikiler ise şöhret üzere uyluğu da ayıp yerine dahil etmişlerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11920} Hanefilere göre küçük çocuk ve çok küçük çocuk ayıplanacak bir hususa sahip değildir, bazıları küçüklüğü dört yaş ve altı olarak belirlemiştir, ardından on yıla kadar büyüklerde görülen şeyler sayılır, ondan sonra ise ayıp, yetişkinlerin ayıbı gibi olur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11922}
+
+## Namazda, ihramda, ölüde ve zorunlulukta örtünme
+Fıkıhçılar, her iki cins için de ve örtü mevcut olduğunda namazda ayıp yerin örtülmesinin zorunlu olduğunu belirtmişlerdir; altını belli eden ince elbiseyle namaz kılınması caiz değildir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11924} Fıkıhçılar, bir kadının [[concept/ihram|İhram]] durumunda yüzünü örtmesinin ve eldiven giymesinin caiz olmadığını belirtmişlerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11924} Ayrıca, ölü kişinin ayıp yerinin canlı kişinin ayıp yerine bakmak gibi bakmanın haram olduğu görüşüne varmışlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11925} Fıkıhçılar çoğunluğu, zorunlu ihtiyaç durumunda ayıp yerin açılmasının caiz olduğunu ve eğer kadın doktor yoksa Müslüman doktorun, yabancı Müslüman kadını tedavi edebileceğini belirtmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11926}

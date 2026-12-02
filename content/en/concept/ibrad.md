@@ -2,13 +2,17 @@
 id: concept/ibrad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02k", source: "source/fiqh-mawsua-kuwaitiyya-noor-v3, p. 1444" }
 ---
-## Summary
-Linguistically, ibrad means entering the cool, or entering the late part of the day. For the jurists it is delaying the noon prayer until the time of cool. The word is also used of leaving a slaughtered animal to cool before it is skinned. It begins for the noon prayer when the sharpness of the heat breaks and a shade appears in which the worshipper can walk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1444}
+## Overview
+Linguistically, ibrad means entering the cold, and entering the last part of the day. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} For the jurists it is delaying the noon prayer to the time of cool. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} The word is also used of letting a slaughtered animal cool before it is skinned. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
 
-## General ruling
-Delaying the noon prayer is a permission, and in intense summer heat in hot countries it is recommended by agreement for one who attends the mosque in congregation. The Encyclopedia cites the hadith of Abu Hurayra that when the heat is intense, the prayer should be delayed, since the heat of intense summer is from the blaze of Hell. If one of those conditions is missing, the recommendation is disputed and detailed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1444}
+## Its time and measure
+Ibrad begins with the noon prayer when the intensity of the heat breaks. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} It begins with the appearance of shade in which the person praying walks. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Its measure is disputed among the jurists and is mentioned in the entry on prayer times. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
 
-## Where it is discussed
-The delayed noon prayer, its call and the Friday prayer are treated in the entry on prayer times. The delaying of a slaughtered animal before skinning is treated in the entry on slaughter. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1444}
+## Its ruling
+Ibrad is a permission, and it is recommended by agreement for the noon prayer in intense summer heat in hot countries for one who intends congregation in the mosque. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} The ruling rests on the report transmitted by al-Bukhari and Muslim and others from Abu Hurayra, which commands the cooling of the prayer in intense heat and gives as its reason that the intensity of heat is from the exhalation of Hell. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Al-Bukhari also transmitted a version from Abu Sa'id that mentions the noon prayer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} If one of the preceding conditions is absent, the recommendation is disputed, with detail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
+
+## Where it is treated
+The ibrad of the noon prayer, of its call to prayer and of Friday is treated in the entry on prayer, under its times. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} The cooling of the sacrifice before skinning is treated in the entry on sacrifices. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}

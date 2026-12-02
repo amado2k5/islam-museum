@@ -2,32 +2,32 @@
 id: concept/ibaha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ibaha.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/ibaha.md}
 ---
 ## Özet
-Kuveyt Hukuk Ansiklopedisi, etkileri üzerine bölümünde izin edilebilirliği, izin verilen bir eylemden günah doğurmayan bir şey olarak tanımlar. Bunu temel, hukuki, genel ve özel olarak dört kategoriye ayırır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406}
+Dil açısından izin verme anlamında, sana bir şeyi verdim demek yani senin için helal kıldım denir ve izin verilen, yasak olandan farklıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1399}
+Usulcüler izin kavramını, Allah Teâlâ'nın mükelleflerin fiilleriyle ilgili olarak herhangi bir karşılık olmaksızın tercih hakkı sağlayan hitabı olarak tanımlamışlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1399}
+Ve fıkıhçılar bunu, izin verilen sınırlar içinde fiilin faili isteği doğrultusunda gerçekleştirilmesine izin olarak tanımlamışlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1400}
+Helal, harama karşı olan ve umumiyetle meşru, müstehap, vacip ve mekruh olanı kapsar; Ebu Hanife'ye göre ise sadece pak sayılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1400}
 
-## İzin verilen para örnekleri
-Hukukçulara göre izin verilen mülkler arasında su, otlak, ateş, ölü, cevher, mineraller ve sahipsiz hayvanlar bulunur; her birinin kendi kararları vardır. Hukukçular, Kanun Uygulayıcının insanlara kolaylık sağlamak için izin verdiği kamu yararının, camiler ve yollar gibi konuları kolaylaştırmak için verdiği kararların, bu terminolojiden kaynaklandığına inanırlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
+## Serbestlik ve tercih
+Ve serbestlik, şeriatın bir şeyi yapmak ile yapmamak arasında tercih hakkı tanımasıdır; tarafların eşit olması, ne sevap ne de ceza getirmemesi ile birlikte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1401}
+Diğer yandan, müstehapta ise yapmakla bırakmak arasında tercih vardır; yapılmasını üstün tutmak sevap kazandırır, oysa mubahta hiçbir taraf diğerine üstün gelmez ve buna ne sevap ne de ceza bağlanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1401}
 
-## Sokağın ve halkın izni
-İzin edilebilirlik, kaynağına göre orijinal olarak ikiye ayrılır; orijinal, kanundan açıkça belirtilmeyen ve olduğu gibi kalan şeydir; Şeriat, başlangıçta yeme ve içmeye izin veren bir tercih hükmü içerir ya da önceki bir karardan sonra, örneğin iptal ve taviz gibi, buna aykırı bir hüküm içerir. Ansiklopedi, orijinal mücaizliğin Şeriat'ın gelişinden sonra yasal hale geldiğini, Allah [[passage/quran-2-29|'ın Al-Baqarah 29'da belirtilen sözleriyle kanıtlandığı]] belirtilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
+## İzin bölümleri
+İzin kaynağı açısından, izin ikiye ayrılır: Dinde metin bulunmayan ve esas olarak izin verilen asli izin, ve dini metinle, yani tercihe bırakılmış izin anlamına gelen dini izin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1405}
+### Bütünsel ve parçalı olarak
+İlki, zorunluluk açısından tümünü talep ederken kısmın helal olmasıdır, örneğin yemek: bir türünü yemek helal, diğerini bırakmak helal, ancak yemeği tamamen bırakmak haramdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+İkinci olarak, gönüllülük yönünden tümünü istemekle birlikte bir kısmına izin verilmesi, ihtiyacın üzerindeki güzel yiyecek ve içeceklerden zevk almak gibidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Üçüncüsü, bütünü açısından haram sayılarak, kısmı açısından muba olmasıdır; adalete sürekli olarak zarar veren mubahlar gibidir, mesela yemin etmeye alışmak ve çocuklara hakaret etmek. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Dördüncüsü, bütünü açısından mekruh sayılmakla birlikte, kısmı açısından caizdir; mesela izin verilen oyunlar gibi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
 
-Hizmetçilerin izni için iki tür vardır: birincisi, odak noktası tüketim için gözdür, örneğin onların özel etkinliklerinde yapılan ziyafetler, yemek ve içme izin verilen bir ortamda, diğerinde ise misafirperverlik. Bir diğer tür ise sadece fayda için göze odaklanmayı içerir; örneğin, bir yaratığın veya arabanın sahibinin başkasına binmesine izin vermesi, kitap sahibinin izni veya gözün sahibi olmayan ama faydasına sahip olan birinin izni, örneğin kiralama ve ödünç alma gibi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
-
-## Bölümleri kolej ve yan dal için değerlendirilmektedir
-Ansiklopedi, izin verilebilirliği dört bölüme ayırır; parça ve bütünü ele alır:
-
-1. Bir kısmın, bir türün diğerine tercih edilmesi gibi, bütünün isteğiyle birlikte izin verilir; ancak yemekten kaçınmak genellikle yıkıma yol açarsa yasaktır.
-2. Tavsiye yönünde her şeyin istenmesi gibi iyi şeylerin dışında olanı tatmak gibi bir kısmın izin verilmesi, Şeriat'ın Tanrı'nın nimetlerinden bahsetme önerisine tamamen aykırı bırakılması.
-3. Bütünü kabul edilebilir sayılırken, adaletin sağlanmasını zayıflatan ve alışkanlıkla küfür etmek ve çocuklara hakaret etmek gibi izin verilen eylemler gibi.
-4. Bütünün oynanması hoş olmayan bir oyun gibi oynanması kabul edilebilir ve hoşlanmama ile birlikte.
-
-{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406}
-
-## İzin verilebilirliğin etkileri
-Ansiklopediye göre izin verilmenin etkileri arasında: günah ve zorlukların ortadan kalkması, çünkü izin verilebilirlik, eylemin günaha yol açmadığını tanımlar; birey için istikrarlı mülkiyet ve fayda açısından münhasır mülkiyet sağlar. Ziyafette yemek yeme izni, sahibinin izni, geleneği veya işareti olmadan yemek dışında herhangi bir meyle izin vermez. Dolayısıyla izin verilebilirlik, hediye ve hayırseverliği sahiplik açısından ayırır ve iradeden ayrılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1407}
-
-## İzin ve Garanti
-Ansiklopedi, caizliğin genel sorumlulukla çelişmediğini, çünkü Allah'ın mücaizliğinin, zorlukları ve günahı ortadan kaldırsa bile, sorumlulukla birlikte olabileceğini belirtir; bu nedenle faydanın kabul edilebilirliği, halkı yıkımdan korumayı gerektirir ve bu süreçte olanlar garantilidir. El-Karafi'den başkasının yiyeceğini zorunluluktan alma meselesiyle ilgili olarak iki görüş anlatılır, ancak bunlar burada ayrıntılı olarak belirtilmemiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1407}
+## Eserler
+Bunun ilk etkisi günahı ve sıkıntıyı kaldırmaktır; bu, izin verilen şeyin tanımının, izin verilen bir fiilden günah doğmadığını göstermesiyle belirtilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Bunların etkilerinden biri, taşınır için istikrarlı mülkiyet sağlamak ve menfaat konusunda yetki vermektir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Ve kulların helal kılınması iki türdedir: Bir tür, burada gözün tüketilmesi amacıyla yönlendirilmesi söz konusudur, bir tür ise sadece ondan faydalanmak amacıyla yönlendirilmesidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1405}
+Ve serbestlik genel olarak sorumluluğu ortadan kaldırmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1407}
+[[person/al-qarafi|Shihab al-Din al-Qarafi]] âciz birinin başkasının yiyeceğini alması meselesinde iki görüş bildirdi: Bunlardan biri bunun sorumluluğunu üstlenmez çünkü ödeme mal sahibine farzdır, diğeri ise üstlenmelidir ve bu görüş en açık ve en yaygın olanıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1407}
+Ve kulların izin verilmesi, sadece geri dönmekle sona ermez, bilakis izin verilenin bilgisi olmak zorundadır; bu, Hanefi kurallarının gereğidir ve Şafii'nin görüşüdür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408}
+Ve [[person/al-suyuti|Jalal al-Din al-Suyuti]] benzerlikler ve örnekler kitabında Şafiî'nin başka bir görüşünü de zikretmiştir; bu görüşe göre izin vermek, izin verilen kişinin haberi olmasa bile, izin vereni geri çekmesiyle sona erer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408}

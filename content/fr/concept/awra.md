@@ -2,15 +2,20 @@
 id: concept/awra
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/awra.md
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/concept/awra.md}
 ---
-## Vue d’ensemble
-En fiqh, l’awra désigne les parties du corps qui doivent être couvertes ; l’Encyclopédie koweïtienne du fiqh en traite dans les chapitres sur l’habillement, la prière et le regard {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+## Vue d'ensemble
+"Awra" lexicalement est une brèche ou un écart dans la frontière et en temps de guerre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11913} Il est également utilisé pour désigner l'heure où l'awra est exposée pour se reposer : avant l'aube, à midi et après la prière du soir tardive. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11913} Techniquement, c'est ce qu'il est interdit de découvrir, ou ce qui doit être couvert et non montré. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11914}
 
-## Dans les sources
-L’encyclopédie examine notamment si l’oreille fait partie de l’awra, l’exposition de celle-ci et l’assouplissement de l’obligation de la couvrir {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+## Une femme devant un homme étrange
+La majorité considérait que tout le corps d'une femme était 'awra devant un homme étranger, à l'exception du visage et des mains, si elle est à l'abri de la tentation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11914} Un rapport de [[person/abu-hanifa|Abu Hanifa al-Nu'man ibn Thabit]] autorise les pieds, normalement visibles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11914} La doctrine apparente de l'école de [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] rend tout le corps d'une femme 'awra devant un étranger, même ses ongles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11915}
+
+## Mahram et femmes
+Un mahram est celui qu'elle ne peut jamais épouser par parenté, mariage ou allaitement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11918} Les Malikis et les Hanbalis considéraient que son 'awra devant un mahram était autre que le visage, la tête, les mains et les pieds, et considéraient que regarder le reste était illicite même sans désir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11918} Les Hanafis définissaient la limite entre le nombril et le genou, et de même le dos et le ventre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11918} Devant une femme, son 'awra est comme celui d'un homme devant un homme, entre le nombril et le genou ; elle peut regarder au-delà, mais sans désir ni peur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11918} La majorité, les Hanafis, les Malikis et les Shafi'is considérés comme plus solides, traitaient la femme étrangère non musulmane comme un homme étranger ; les Hanbalis soutenaient qu'il n'y a pas de différence entre une femme musulmane et une femme dhimmi pour le regard. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11917}
+
+## Les hommes, la femme esclave et l'enfant
+Les juristes différaient sur la femme esclave : les Malékites et l'opinion la plus correcte des Chaféites considéraient son 'awra entre le nombril et le genou ; les Hanafites la faisaient comme celle d'une femme libre devant ses mahrams, et les Hanbalites comme celle d'une femme libre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11919} Pour un homme devant un autre homme, les Chaféites et les Hanbalites considéraient seulement ce qui se trouve entre le nombril et le genou comme 'awra ; les Hanafites incluaient le genou mais pas le nombril, et les Malékites, selon leur opinion bien connue, incluaient la cuisse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11920} Les Hanafites considéraient que le très jeune enfant n'a pas d''awra ; certains fixaient quatre ans, les parties les plus grossières à dix ans, et après dix ans comme les adultes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11922}
+
+## Couvrir dans la prière, l'ihram, la mort et la nécessité
+Les juristes ont considéré obligatoire de couvrir l'awra pendant la prière pour les deux sexes lorsque cela est possible ; un tissu fin laissant voir ce qui se trouve dessous ne permet pas la prière. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11924} Une femme en [[concept/ihram|Ihram (l'état de consécration pour le hajj ou l'umra)]] ne peut pas couvrir son visage ni porter de gants. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11924} Regarder l'awra d'une personne décédée est interdit comme pour celle d'une personne vivante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11925} La majorité a permis de se découvrir en cas de nécessité, et ils ont estimé qu'un médecin musulman peut soigner une femme musulmane non apparentée si aucune femme médecin n'est disponible. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11926}
