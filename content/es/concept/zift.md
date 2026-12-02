@@ -2,23 +2,20 @@
 id: concept/zift
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/zift.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-02, source: content/en/concept/zift.md}
 ---
+## Visión general
+[[person/ibn-sina|Ibn Sina (Avicenna)]] le dio al brea una entrada bajo la letra zay de la segunda jumla del segundo libro del Canon, la jumla de los [[concept/al-adwiya-al-mufrada|Fármacos simples y compuestos (al-adwiya al-mufrada wal-murakkaba)]]. {cite:canon-ibn-sina-print-v1 p. 463} La entrada ocupa una página: identidad según Dioscórides, luego poderes y propiedades, después adornos, hinchazones, heridas, los órganos y los venenos. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Naturaleza y selección
-Naturaleza: Dioscórides dice que la pez, también llamada ighra', tiene dos tipos: una peza del mar negro que fluye y entra en ungüentos, del tipo betún, y una peza de montaña. La peza de montaña es la resina fluyendo del abeto y otros pinos; al principio es húmeda y luego se seca hirviendo, y la mayor parte proviene del abeto. El aceite de brea es parecido al alquitrán y se elabora destilando su forma húmeda mientras se hierve. {cite:canon-ibn-sina-print-v1 p.463}
+## Los dos tipos
+Informó de Dioscórides que el alquitran, también llamado ighra, es de dos tipos. {cite:canon-ibn-sina-print-v1 p. 463} El tipo de mar es negro y fluido; entra en ungüentos y pertenece a la clase de qar, y junto a él se encuentra un tipo de montaña silvestre. {cite:canon-ibn-sina-print-v1 p. 463} El tipo silvestre es el exudado del abeto y de otros tipos de pino. {cite:canon-ibn-sina-print-v1 p. 463} Al principio está húmedo, luego puede secarse cocinándolo, y la mayor parte proviene del abeto. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Acciones
-Acciones: enriquece los humores densos, limpia y calienta; el tipo húmedo madura más, el seco seca más y entra en ungüentos. {cite:canon-ibn-sina-print-v1 p.463}
+## Su acción
+Hizo de ello un madurador de humores espesos y un limpiador calentador. {cite:canon-ibn-sina-print-v1 p. 463} Luego distinguió lo húmedo de lo seco: lo húmedo madura más, lo seco seca más, y el tipo seco se usa en ungüentos. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Usos del órgano
-Adorno: elimina la blancura de las uñas y hace que sangre se despliegue hacia los órganos para que engorden, especialmente cuando se aplica y se arranca de nuevo con fuerza. Untado sobre las fisuras del pie y otros órganos, los repara, y como cataplasma desarrolla pelo en la alopecia que el libro llama la enfermedad del zorro. {cite:canon-ibn-sina-print-v1 p.463}
-Hinchazóns y pústulas: suaviza los hinchazos duros, especialmente los húmedos; con harina de cebada se utiliza en hinchazóns escrofulosas; mezclado con azufre o corteza de abeto impide la propagación de hormigas, dice el libro; y ayuda a eliminar abscesos de todas las glándulas. {cite:canon-ibn-sina-print-v1 p.463}
-Heridas y úlceras: limpia costras y hace crecer carne en úlceras profundas, especialmente con polvo de incienso y miel; limpia úlceras llenas de humores podridos, y el tipo seco se seca más en las heridas. {cite:canon-ibn-sina-print-v1 p.463}
-Articulaciones: ayuda con las hinchazóns musculares. {cite:canon-ibn-sina-print-v1 p.463}
-Órganos craneales: tanto los secos como los húmedos son buenos para las úlceras de la cabeza. {cite:canon-ibn-sina-print-v1 p.463}
-Órganos oculares: el humo de la pez mejora las pestañas, hace crecer los párpados, evita el lagrimeo, llena úlceras en el ojo y fortalece la vista. {cite:canon-ibn-sina-print-v1 p.463}
-Órganos torácicos: ayuda con la tos seca y fría, especialmente con almendras y azúcar, y también contra pleuritis y neumonía; alivia la expectoración y madura; con aceite de almendra su maduración es mayor, solo su purificación es menor que la maduración, y con el azúcar lo contrario. Evita escupir sangre; lamido con miel ayuda a vomitar pus; y la pez húmeda frotada en la garganta es buena para el quinsy. {cite:canon-ibn-sina-print-v1 p.463}
-Órganos excretores: es un laxante suave y gran parte purga; se administra como enema para hinchazóns calientes en las fisuras del ano, y las cura. {cite:canon-ibn-sina-print-v1 p.463}
-Venenos: contrarresta los venenos y, cuando se aplica, ayuda a las picaduras de víbora. {cite:canon-ibn-sina-print-v1 p.463}
+## Lo que el Canon lista para ello
+Él registra que eleva la blancura de las uñas y atrae sangre a los órganos para que engorden. {cite:canon-ibn-sina-print-v1 p. 463} La misma lista le atribuye ablandar hinchazones duras, especialmente del tipo húmedo, con eliminar costras y hacer crecer carne en úlceras profundas, y con el tipo seco siendo más secante en esto y aún más en heridas. {cite:canon-ibn-sina-print-v1 p. 463} También le atribuye beneficiar hinchazones del músculo, y con un humo que mejora las pestañas, hace crecer los párpados, detiene las lágrimas, llena las úlceras del ojo y fortalece la vista. {cite:canon-ibn-sina-print-v1 p. 463} Además, le atribuye beneficiar una tos seca fría, aliviar la expectoración y madurar en pleuresía y neumonía, y ser un laxante que afloja el vientre en exceso. {cite:canon-ibn-sina-print-v1 p. 463}
+
+## Contra los venenos
+Él registra que estaba indicado contra los venenos, y le atribuye beneficio para la mordedura de una víbora. {cite:canon-ibn-sina-print-v1 p. 463}

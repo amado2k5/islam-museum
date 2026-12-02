@@ -2,28 +2,22 @@
 id: concept/zaytun
 lang: en
 source_lang: ar
-translators: [ai]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02a", source: "source/canon-ibn-sina-print-v1, pp. 469, 470" }
 ---
+## Overview
+[[person/ibn-sina|Ibn Sina (Avicenna)]] gave the olive an entry under the letter zay of the second jumla of the Canon's second book, the jumla of the [[concept/al-adwiya-al-mufrada|Simple and compound drugs (al-adwiya al-mufrada wal-murakkaba)]]. {cite:canon-ibn-sina-print-v1 p. 469} The entry is long: identity, choice and temperament first, then powers, adornment, swellings and wounds, then the joints and the organs of the head, eye, chest, food and excretion, and finally poisons. {cite:canon-ibn-sina-print-v1 p. 469}
 
-## Nature and selection
-Nature: a large tree found in some countries. Oil is pressed from unripe olives and also from ripe ones. The oil of unripe olives is called zayt al-anfaq, and oil is also pressed from a red olive midway between unripe and ripe, whose action is between the two. Oil comes from cultivated and from wild olives. Old oil in poultices has the strength of castor oil and of radish and nigella oil, but it is hotter and close in action to them. When olive branches and leaves are to be burnt, they should be smeared with honey. {cite:canon-ibn-sina-print-v1 p.469}
-Selection: the best oil for the healthy is zayt al-anfaq, and the best gum of the wild olive is the kind that stings the tongue. {cite:canon-ibn-sina-print-v1 p.469}
+## The tree and its oil
+He describes the olive as a great tree found in some lands, and says that oil is pressed from the unripe olive. {cite:canon-ibn-sina-print-v1 p. 469} Zayt al-anfaq is the oil pressed from the unripe fruit. {cite:canon-ibn-sina-print-v1 p. 469} He says that old oil in poultices has the strength of castor, radish and nigella oils, but is hotter. {cite:canon-ibn-sina-print-v1 p. 469} He holds that the best oil for the healthy is zayt al-anfaq. {cite:canon-ibn-sina-print-v1 p. 469}
+
+He says that all the kinds of oil strengthen the body and quicken movement. {cite:canon-ibn-sina-print-v1 p. 469} He adds that old oil does not reach the sharpness of its bite, and that the olive nourishes little. {cite:canon-ibn-sina-print-v1 p. 469} He says that wild olive oil stands for rose oil in many respects and preserves the hair. {cite:canon-ibn-sina-print-v1 p. 469}
 
 ## Temperament
-Oil of unripe olives is cold and dry in the first degree; according to Rufus it has some moisture. Oil of ripe olives is hot in moderation and leans to moisture; when washed it is moderate in moisture and dryness and less hot. Ripe olive is hot and its oil leans to moisture; the unripe olive is moderately cold, and its wood and leaves are cold. When oil of unripe olives is very old it takes on the nature of sweet olive oil. {cite:canon-ibn-sina-print-v1 p.469}
+He makes zayt al-anfaq cold and dry in the first degree, though he reports Rufus as holding that there is moisture in it. {cite:canon-ibn-sina-print-v1 p. 469} He says that oil of the ripe olive is hot in moderation and inclines to moisture; washed, it is balanced and less hot. {cite:canon-ibn-sina-print-v1 p. 469} On the whole, he says, the ripe olive is hot and its oil moist, while the unripe is balanced and cold, and its wood and leaves are cold. {cite:canon-ibn-sina-print-v1 p. 469}
 
-## Actions
-All kinds of oil strengthen the body, stir movement and cleanse. Salted olive water is stronger than salt water at cleansing. Old oil does not reach the sharpness of the sting, and the olive gives little nourishment. {cite:canon-ibn-sina-print-v1 p.469}
+## In swellings and wounds
+He records that the wild kind dissolves erysipelas, namla, urticaria and hot swellings. {cite:canon-ibn-sina-print-v1 p. 469} He adds that wild olive oil pressed from the unripe benefits moist and dry ulcers and scabies. {cite:canon-ibn-sina-print-v1 p. 469} He also records that the gum of the wild olive benefits ulcerated scabies and scabs. {cite:canon-ibn-sina-print-v1 p. 470}
 
-## Uses by organ
-Adornment: wild olive leaves are good for the ringworm-like patch the book calls dahs, and they stop sweating. Wild olive oil keeps the hair and, used daily, delays greying. {cite:canon-ibn-sina-print-v1 p.469}
-Swellings and pustules: the wild kind dissolves redness, ant-like and nettle-like pustules and hot swellings; the liquid that runs from its wood when it burns is used for scabies and herpes; the dregs of the oil are a remedy for hot swellings in the glands, especially with the leaf. {cite:canon-ibn-sina-print-v1 p.469}
-Wounds and ulcers: oil of wild olives pressed from the unripe fruit helps moist and dry ulcers and scabies, especially in a steep of lupin. Wild olive leaves help redness, spreading and malignant ulcers, dirty ulcers and nettle-rash. Olive brine applied to burns from fire stops them from spreading and cleans foul ulcers. The gum of the wild olive helps ulcerating scabies and the sores called qawabi, and it enters salves for wounds. {cite:canon-ibn-sina-print-v1 p.469}
-Joints: brine of salted olives is injected for sciatica; washed oil suits pains of the sciatic and related nerve; old oil helps those with gout when they are anointed with it. {cite:canon-ibn-sina-print-v1 p.470}
-Organs of the head: olive leaves boiled with unripe-grape juice until they become like honey, and smeared on decayed teeth, pull them out. Wild olive oil is like rose oil for headache. Wild olive sap is dried, shaped into pastilles, and kept for a discharge from the ear. Wild olive oil used as a gargle helps bleeding gums and firms loose teeth. The gum of the wild olive, packed into a decayed tooth, helps toothache. A compound called zayt al-aqarib is among the best remedies for earache when dropped in. {cite:canon-ibn-sina-print-v1 p.470}
-Organs of the eye: old oil is used as a collyrium for dimness of the eye; its dregs enter eye remedies; the burnt leaf replaces tutia for the eye; the gum helps cataract, whiteness and thickening of the cornea; the juice of the leaf helps protrusion of the eye and ulcers and accidents of the cornea. The cultivated olive suits the eye better than the wild, and its gum clears the eye and the filth of its ulcers. {cite:canon-ibn-sina-print-v1 p.470}
-Organs of the chest: black olive with its stone is among the fumigations for asthma and diseases of the lung. {cite:canon-ibn-sina-print-v1 p.470}
-Organs of digestion: the dregs of the oil are laid on the belly of a dropsy patient. Olive as it is causes difficult digestion; salted thick olive stirs appetite, strengthens the stomach and produces a binding chyme; the dissolving olive is the easiest of all for digestion and the quickest. Oil of unripe olives is good for the stomach. {cite:canon-ibn-sina-print-v1 p.470}
-Excretory organs: eaten with preserve before a meal it softens the bowels; taken in nine ounces with hot water or barley water it purges; it is boiled with rue for gripes and worms; it helps the swelling colic, and it is given by enema for the dregs-type colic. It is given with barley flour for chronic diarrhoea, and the matured old oil with the juice of unripe grapes helps when given by enema for ulcers of the inner rectum. {cite:canon-ibn-sina-print-v1 p.470}
-Womb, menses and foetus (a labelled listing, not advice; for the founder's ruling): the juice of the olive leaf is used for flow and bleeding of the womb, and its gum brings the menses and expels the foetus. {cite:canon-ibn-sina-print-v1 p.470}
-Poisons: oil is drunk with hot water to make a person vomit, and this breaks the strength of poison. {cite:canon-ibn-sina-print-v1 p.470}
+## In food and chest
+He records that the black olive with its stone is among the incenses for asthma and lung diseases. {cite:canon-ibn-sina-print-v1 p. 470} He adds that oil dregs are set on the dropsical belly, and that the olive is hard of digestion. {cite:canon-ibn-sina-print-v1 p. 470} He adds that the salted kind excites appetite and strengthens the stomach. {cite:canon-ibn-sina-print-v1 p. 470}

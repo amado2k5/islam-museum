@@ -2,23 +2,20 @@
 id: concept/zift
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zift.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/zift.md}
 ---
+## Özet
+[[person/ibn-sina|Ibn Sina (Avicenna)]], ikinci kitabın ikinci cümlesinde, yani [[concept/al-adwiya-al-mufrada|Tek ve Kombinasyon İlaçları]] cümlesinde, Zay harfiyle ilgili bir madde düzenledi. {cite:canon-ibn-sina-print-v1 p. 463} Madde tek bir sayfada yer aldı; Dioscorides'in görüşüne göre türlerini ve diğer adını belirterek özünü anlatarak başladı, sonra etkilerini ve özelliklerini ve ıslak ve kuru olanı ayıran unsurları belirtti, ardından tümörler, cerrahi, organlar ve zehirler konularını ele aldı. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Doğa ve Seçim
-Öz: Dioscorides şöyle dedi: Asfalt, diğer adıyla 'Ighra', iki türden oluşur: kara denizci, sıvı, merhemlerde kullanılan ve katran türündedir. Ve katran, akan köknar ağacı ve diğer çam türlerinden yapılır; başlangıçta nemlidir, sonra çoğunlukla ladin olmak üzere pişirilerek kurutulabilir. Katran yağı katrana yakındır ve pişirildiğinde nemi damlatılır. {cite:canon-ibn-sina-print-v1 p.463}
+## Sınıflandırdı
+Diaskoridos'tan, 'İkra' adı verilen ziftin iki türü olduğu anlatılır. {cite:canon-ibn-sina-print-v1 p. 463} Birincisi denizden elde edilen, siyah ve akışkan olup merhemlere katılır ve katran türündendir; yanında da dağlık, kara türü vardır. {cite:canon-ibn-sina-print-v1 p. 463} Kara türü, köknar ağacının ve diğer bazı çam türlerinin özsuyu şeklindedir. {cite:canon-ibn-sina-print-v1 p. 463} İlk tür genellikle taze olur, sonra pişirilerek kurutulabilir ve çoğunlukla köknardan elde edilir. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Fiiller ve Özellikler
-Fiiller ve özellikler: Olgunlaşmış kaba humorlar için, sıcak gela, mokhlar daha olgun, kuru daha kuru ve merhemlerde bulunur. {cite:canon-ibn-sina-print-v1 p.463}
+## Eylemleri ve özellikleri
+Bunu hareketlerde, yoğun karışımlar için olgunlaştırıcı ve ısıtıcı olarak yaptı. {cite:canon-ibn-sina-print-v1 p. 463} Sonra ıslak ve kuru olanı ayırdı: Islak olan daha fazla olgunlaştırıcıdır, kuru olan ise daha fazla kurutucudur ve merhemlere dahil edilir. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Üyelerin Faydaları
-Süsleme: Tırnakların beyazlığını çıkarır, organlara kanı çekerek onları şişmanlaştırır; özellikle tekrar tekrar yapıştırma ve şiddetli çıkarma yapılırsa. Ayak ve diğer organlardaki çatlaklara uygulanarak onarılır ve sargınla pansuma saç dökülmesinde saç çıkmasına neden olur. {cite:canon-ibn-sina-print-v1 p.463}
-Tümörler ve sivilceler: Sert tümörleri, özellikle ıslak olanları yumuşatır ve domuzlarda arpa unu ile kullanılır. Kükürt veya köknar kabuğu ile karıştırıldığında karınca istilasını önler ve tüm bez apselerine fayda sağlar. {cite:canon-ibn-sina-print-v1 p.463}
-Yaralar ve ülserler: Karnabahar kaybolur ve derin ülserlerde et büyür, özellikle flammaid ve balla, hasar görmüş ve kuru yaraları temizler, yaralarda ise daha da kuru olur. {cite:canon-ibn-sina-print-v1 p.463}
-Eklem makineleri: Kas tümörleri için faydalıdır. {cite:canon-ibn-sina-print-v1 p.463}
-Baş organları: Kuru ve ıslak organlar baş ülserleri için iyidir. {cite:canon-ibn-sina-print-v1 p.463}
-Göz organları: Asfalt dumanı kirpikleri iyileştirir, dudakları destekler, gözyaşını önler, gözdeki yaraları doldurur ve görmeyi güçlendirir. {cite:canon-ibn-sina-print-v1 p.463}
-Göğüs organları: Kuru soğuk öksürük için, özellikle badem ve şekerle birlikte, ayrıca plevrit ve zatürre için faydalıdır. Üflemeyi kolaylaştırır ve olgunlaşır; benzer şekilde, badem yağında olgunlaşması daha iyidir, ancak tek başına pişirildiğinde daha az arındırır, şekerle ise tam tersi. Kan pıhtılaşmasını önler ve bal ile yalanırsa dönem boyunca boşalma için faydalıdır; taze katran ise doygun hayvanlar için iyidir. {cite:canon-ibn-sina-print-v1 p.463}
-Tartışılan organlar: müshil ve aşırı tüketim, eklemdeki sıcak tümörleri hafifletir ve kalınlaştırır ve iyileştirir. {cite:canon-ibn-sina-print-v1 p.463}
-Zehirler: Zehirlere dirençlidir ve yılan ısırıklarına uygulandığında faydalıdır. {cite:canon-ibn-sina-print-v1 p.463}
+## Organlarda onun için hatırlanan şey
+Süsleme bölümünde, tırnak beyazlığını giderdiği ve kanı organlara çekerek onları şişirdiği belirtilmiştir. {cite:canon-ibn-sina-print-v1 p. 463} Ayrıca katı şişlikleri, özellikle de nemli olanları yumuşattığı söylenir. {cite:canon-ibn-sina-print-v1 p. 463} Kabarcıkları giderir ve derin yaralardaki eti meydana getirir. {cite:canon-ibn-sina-print-v1 p. 463} Kuru olanı bunun için daha çok kurutur ve yaralarda daha etkilidir. {cite:canon-ibn-sina-print-v1 p. 463} Kas şişliklerine faydalıdır. {cite:canon-ibn-sina-print-v1 p. 463} Dumanı gözde kirpikleri güzelleştirir, kirpikleri çıkarır, gözyaşını durdurur, gözdeki yaraları doldurur ve görüşü güçlendirir. {cite:canon-ibn-sina-print-v1 p. 463} Soğuk kuru öksürüğe faydalıdır; göğüs ve akciğer darlığında balgamı kolaylaştırır ve olgunlaştırır. {cite:canon-ibn-sina-print-v1 p. 463} Müshil etkisi vardır, fazla miktarda alınması kolaylaştırır. {cite:canon-ibn-sina-print-v1 p. 463}
+
+## zehirlerde
+Zehrin konusu altında bunun ona karşı koyduğu ve yılan ısırmasının faydasının ona atfedildiği belirtilmiştir. {cite:canon-ibn-sina-print-v1 p. 463}

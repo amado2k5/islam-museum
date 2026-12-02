@@ -2,29 +2,22 @@
 id: concept/zaytun
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zaytun.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-02, source: content/ar/concept/zaytun.md}
 ---
+## Ringkasan
+kontrak [[person/ibn-sina|Ibn Sina (Avicenna)]] Untuk zaitun ada sebuah kata pada huruf Z dari kalimat kedua dari buku kedua, yaitu sebuah kalimat [[concept/al-adwiya-al-mufrada|Obat Tunggal dan Kombinasi]]. {cite:canon-ibn-sina-print-v1 p. 469} Dan materi itu panjang, dimulai dengan hakikat, pilihan, dan sifat, kemudian dengan perbuatan, sifat-sifat, perhiasan, tumor, dan penyakit, kemudian tentang alat-alat sendi dan anggota kepala, mata, dada, makanan, pengusiran, dan racun. {cite:canon-ibn-sina-print-v1 p. 469}
 
-## Alam dan Pilihan
-Al-Mahiyya: Pohon besar yang ditemukan di beberapa negara, dari mana minyak diperas dari zaitun 'fiq', dan juga diperas dari zaitun 'al-ma'rak'. 'Minyak terowongan' adalah 'ma'asar' dari 'al-fiji', dan dapat diperas dari zaitun merah sedang di antara 'al-faj' dan 'al-madrak', dan efeknya sedang di antara keduanya. Minyaknya berasal dari zaitun kebun dan zaitun liar. Minyak 'al-ateq' yang dibalut perban sekuat minyak jarak, minyak lobak, dan choonis, tetapi lebih hangat dan lebih dekat dengan efeknya. Jika cabang dan daun zaitun akan dibakar, harus diwarnai dengan madu. {cite:canon-ibn-sina-print-v1 p.469}
-Pilihan: Minyak terbaik untuk individu sehat, minyak terowongan, dan permen karet liar terbaik yang menyengat lidah. {cite:canon-ibn-sina-print-v1 p.469}
+## Pohon dan minyaknya
+Menggambarkan pohon zaitun sebagai pohon yang agung yang ada di beberapa negara, dan minyak diperoleh dari zaitun yang masak. {cite:canon-ibn-sina-print-v1 p. 469} Dan disebutkan bahwa minyak 'al-anfaq' adalah yang diperoleh dari buah yang masak. {cite:canon-ibn-sina-print-v1 p. 469} Dan bahwa minyak tua dari zaitun dalam perban lebih kuat daripada minyak jarak, minyak lobak, dan 'shuneez', tetapi lebih panas. {cite:canon-ibn-sina-print-v1 p. 469} Dan bahwa minyak terbaik untuk orang sehat adalah minyak 'al-anfaq'. {cite:canon-ibn-sina-print-v1 p. 469}
 
-## Percetakan
-Minyak terowongan pada dasarnya dingin dan kering, dan menurut Rufus adalah kelembapan. Minyak zaitun matang bersifat sedang panas dan lembap; jika dicuci, akan menjadi sedang, kering, dan kurang panas. Zaitun matang panas dan minyaknya lembap, buahnya agak dingin, dan kayu serta daunnya dingin. Jika minyak terowongan sangat tua, maka itu menjadi sifat minyak zaitun manis. {cite:canon-ibn-sina-print-v1 p.469}
+Dan disebutkan bahwa semua jenis minyak memperkuat tubuh dan merangsang aktivitas. {cite:canon-ibn-sina-print-v1 p. 469} Dan bahwa minyak yang tua tidak mencapai tingkatan rasa pedas, dan bahwa zaitun hanya sedikit memberi nutrisi. {cite:canon-ibn-sina-print-v1 p. 469} Dan bahwa minyak zaitun liar menggantikan minyak mawar dalam banyak hal, dan menjaga rambut. {cite:canon-ibn-sina-print-v1 p. 469}
 
-## Kata kerja dan Properti
-Semua jenis minyak memperkuat tubuh, merangsang motilitas, dan disaring. Air zaitun asin lebih kuat daripada air asin saat pemurnian. Minyak lama tidak memiliki ketajaman seperti sengatnya, dan zaitun sedikit memizi. {cite:canon-ibn-sina-print-v1 p.469}
+## cetaknya
+Dikatakan bahwa minyak terowongan dingin dan kering pada awalnya menurut ukuran [[concept/temperament|Suasana hati]], dan bahwa Rovesa mengatakan tentangnya bahwa itu lembab. {cite:canon-ibn-sina-print-v1 p. 469} Dan minyak zaitun yang matang sedang panas dan lembab, jika dicuci maka itu sedang dalam kelembaban dan kekeringan serta kurang panas. {cite:canon-ibn-sina-print-v1 p. 469} Dan secara umum dikatakan bahwa zaitun yang matang panas dan minyaknya lembab, yang mentah sedang dingin dan kayu serta daunnya dingin. {cite:canon-ibn-sina-print-v1 p. 469}
 
-## Manfaat oleh Anggota
-Dekorasi: Daun zaitun liar baik untuk diare dan mencegah keringat. Minyak zaitun liar melindungi rambut dan mencegah uban jika digunakan setiap hari. {cite:canon-ibn-sina-print-v1 p.469}
-Tumor dan jerawat: Analisis liar untuk rubi, semut, urtikaria, dan tumor panas, dan kelembapan cair dari kayunya selama flare-up menyebabkan kudis dan kudis. Mengaburkan minyak adalah obat untuk tumor panas di kelenjar, terutama pada daunnya. {cite:canon-ibn-sina-print-v1 p.469}
-Luka dan tukak lambung: Minyak zaitun liar yang diperas dari pori-pori bermanfaat untuk tukak dan kudis yang lembap dan kering, terutama dalam infus lupin. Daun zaitun liar digunakan untuk kemerahan, sa'i, kanser, kotor, semut, dan urtikaria. Zaitun air yang diobati dengan air dan garam, jika digunakan untuk membalut luka bakar api, tidak menetes dan memurnikan tukak yang kotor. Permen karet zaitun liar bermanfaat untuk kerak ulseratif dan kudis serta ditemukan dalam salep luka. {cite:canon-ibn-sina-print-v1 p.469}
-Mesin sendi: Air zaitun asin disuntikkan ke lini panggang, minyak yang dicuci cocok untuk nyeri kejang dan sciatica, dan minyak yang sudah tua bermanfaat untuk mematuk jika diaplikasikan. {cite:canon-ibn-sina-print-v1 p.470}
-Organ kepala: Daun zaitun dimasak dalam air hasram hingga menjadi seperti madu, lalu dilapisi gigi yang dimakan untuk diekstrak. Minyak zaitun liar, seperti minyak mawar, bermanfaat untuk sakit kepala, dan membantu mengatasi hidung meler setelah mengeringkan, menggiling, dan mengawetkan jus liar. Minyak zaitun liar baik untuk berdarah gusi dengan membilas dan mengencangkan gigi tahi lalat. Gusi liar digunakan untuk sakit gigi jika diisi, dan minyak kalajengking adalah salah satu obat paling mulia untuk nyeri telinga. {cite:canon-ibn-sina-print-v1 p.470}
-Organ mata: Digunakan dengan 'al-atiq' untuk mata gelap, dan keruhnya ditemukan dalam obat mata. Daun yang terbakar digunakan sebagai pengganti 'tawti' untuk mata, perekatnya untuk keruh, putih, dan ketebalan kornea, serta ekstraknya untuk tonjolan, borok kornea, dan bencana. Tukang kebun lebih cocok untuk mata daripada liar, dan lemnya membersihkan mata serta mengotori luka. {cite:canon-ibn-sina-print-v1 p.470}
-Organ dada: Zaitun hitam dengan biji termasuk dupa untuk asma dan penyakit paru-paru. {cite:canon-ibn-sina-print-v1 p.470}
-Organ makanan: Minyak keruh diletakkan di perut assilia. Zaitun menyebabkan gangguan pencernaan, sedangkan yang asin kental dan merangsang hasrat, memperkuat lambung, serta menghasilkan kimos astringen. Analyzer adalah yang tercepat dan paling populer untuk pencernaan. Minyak terowongan baik untuk lambung. {cite:canon-ibn-sina-print-v1 p.470}
-Kocok organ: Dimakan dengan selai sebelum makan, dan sembilan ons dikonsumsi dengan air panas atau air jelai untuk menenangkannya, dimasak dengan sudhab untuk kolik dan cacing, bermanfaat untuk kolik tumor, dan disuntikkan dengan kolik pominal. Obat ini dicampur dengan tepung jelai untuk diare kronis. Obat yang dibuat dari minyak Atiq dengan air hasram bermanfaat jika tersumbat untuk tukak dalam. {cite:canon-ibn-sina-print-v1 p.470}
-Laporan guru tentang rahim, menstruasi, dan janin, disampaikan kepada hakim tetapi tidak memberikan saran: Jus daun zaitun dapat menyebabkan perdarahan dan pendarahan rahim, dan lemnya memicu menstruasi serta mengeluarkan janin, serta rahim. {cite:canon-ibn-sina-print-v1 p.470}
-Racun: Minyak dicampur dengan air panas, sehingga memecah potensi racun. {cite:canon-ibn-sina-print-v1 p.470}
+## Dalam tumor dan operasi
+Dan disebutkan bahwa zaitun liar dapat mengobati kemerahan, semut, kudis, dan tumor panas. {cite:canon-ibn-sina-print-v1 p. 469} Dan minyak zaitun liar yang diperas dari biji bermanfaat untuk luka basah dan kering serta kudis. {cite:canon-ibn-sina-print-v1 p. 469} Dan getah zaitun liar bermanfaat untuk kudis yang bernanah dan luka bernanah. {cite:canon-ibn-sina-print-v1 p. 470}
+
+## Dalam makanan dan dada
+Dan disebutkan bahwa zaitun hitam beserta bijinya termasuk salah satu aroma untuk asma dan penyakit paru-paru. {cite:canon-ibn-sina-print-v1 p. 470} Dan minyak zaitun dicampur pada perut penderita edema, serta zaitun secara keseluruhan menyebabkan sulit pencernaan. {cite:canon-ibn-sina-print-v1 p. 470} Dan yang diasinkan dari yang keras membangkitkan nafsu dan memperkuat perut. {cite:canon-ibn-sina-print-v1 p. 470}
