@@ -2,8 +2,8 @@
 id: polity/hamdanid-dynasty
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/polity/hamdanid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/polity/hamdanid-dynasty.md}
 ---
 ## جائزہ
 ہمدانی ریاست، بنی حمدان بن حمدون بن الحارث التاغلیبی کی ریاست، بنی تغلیب بن وائل سے، جو جزیرہ نما کے لوگ ہیں۔ قائم کردہ [[person/abu-l-hayja-ibn-hamdan|ابو الحیجہ ابن حمدان]]. {cite:tarikh-ibn-khaldun-ibar}

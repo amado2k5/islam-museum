@@ -2,8 +2,8 @@
 id: person/amir-al-shabi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/amir-al-shabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/amir-al-shabi.md}
 ---
 ## Genel Bakış
 Amir el-Şaabi, Halife Abd al-Malik ibn Marwan'dan Bizans kralına bir elçi gönderdi. {cite:salabi-umayyad-state-2020 p.56-57}

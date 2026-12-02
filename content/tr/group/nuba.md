@@ -2,8 +2,8 @@
 id: group/nuba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/group/nuba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/group/nuba.md}
 ---
 ## Genel Bakış
 Balduri'ye göre, Nubiyalılar gözlerini söndürmek için Müslümanlara ok atan bir halktı ve onlara "Göz Okçuları" deniyordu. Anavatanları [[place/nuba|nöbet]]. {cite:futuh-buldan-maarif-1407 p.331-332}

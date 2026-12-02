@@ -2,8 +2,8 @@
 id: person/bujayr-ibn-zuhayr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/bujayr-ibn-zuhayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/bujayr-ibn-zuhayr.md}
 ---
 ## Genel Bakış
 [[person/bujayr-ibn-zuhayr|Boujir bin Zuhair]] Ünlü şairin kardeşi ve şair İbn Ebi Sulma el-Muzzani [[person/kab-ibn-zuhayr|Ka'b bin Zuhair]]. İbn Hajar, "kardeşinden önce İslam'ı benimsediğini" söyler; ayrıntılar Ka'b'ın girişinde bulunur. {cite:ibn-hajar-isaba p.132}

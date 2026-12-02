@@ -2,8 +2,8 @@
 id: event/nasai-settles-misr-270
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/nasai-settles-misr-270.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/nasai-settles-misr-270.md}
 ---
 ## خلاصہ
 اپنے سفر کے بعد، النسائی مصر میں آباد ہو گئے، جہاں وہ زوق القنادل میں مقیم رہے۔ وہاں ان کی تعلیمات منتقل ہوئیں اور ان کے کام پھیلے {cite:tarikh-islam-dhahabi p. 106} {cite:wafayat-ayan i p. 26}.

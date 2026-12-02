@@ -2,8 +2,8 @@
 id: person/al-harith-ibn-khalid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-harith-ibn-khalid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-harith-ibn-khalid.md}
 ---
 ## خلاصہ
 بنو تیم ابن مرہ کا ساتھی؛ وہ اپنی بیوی ریتا کے ساتھ حبشہ ہجرت کر گیا اور دونوں جہازوں پر پہنچا۔ {cite:ibn-hisham-saqqa 4/5}

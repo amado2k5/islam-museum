@@ -2,8 +2,8 @@
 id: person/ramla-bint-abi-awf
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ramla-bint-abi-awf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/ramla-bint-abi-awf.md}
 ---
 ## Resumen
 De Banu Sahm, esposa de Al-Muttalib ibn Azhar Al-Zuhri; ella emigró a Abisinia y allí dio a luz a su hijo Abdullah. {cite:ibn-hisham-saqqa 4/7}

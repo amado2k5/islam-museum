@@ -2,8 +2,8 @@
 id: concept/hijama
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/hijama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/hijama.md}
 ---
 ## خلاصہ
 ڈایافرام جلد کے کٹ کے بعد سکشن کپنگ ٹول کے ذریعے خون جمع کرنے کا عمل ہے۔ یہ FASD سے مختلف ہے، جس میں رگ کھول دی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6827} فقیہ کے ماہرین حجاب کو ایک تجویز کردہ علاج سمجھتے ہیں، جو دو مستند گروہوں ⁦(دو مستند گروہوں)⁩ کے احادیث کی بنیاد پر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6827} جہاں تک وضو باطل ہے یا نہیں، حنفی اسے باطل سمجھتے ہیں؛ حنبلی شدید خون آنے کی صورت میں رسومات کا تقاضا کرتے ہیں؛ مالکیاں اور شافعیوں میں یہ واجب نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6828} جہاں تک روزے کا تعلق ہے، حنفی کمزوروں کے لیے روزہ نہ رکھنے کا مشورہ دیتے ہیں؛ مالکی شخص کی طاقت اور چوٹ کے خطرے کی بنیاد پر فیصلہ کرتے ہیں؛ شافعی مانتے ہیں کہ اس سے روزہ باطل نہیں ہوتا؛ اور حنبلی مانتے ہیں کہ یہ حجاب رکھنے والے اور ان کے لیے روزے کو باطل قرار دیتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6829} حاجی کے لیے احرام کی حالت کے بارے میں حنفی اعتراض نہیں کرتے؛ مالکیاں بغیر ضرورت کے اسے ممنوع قرار دیتے ہیں اگر اس میں بال ہٹانا شامل ہو؛ شافعی اس کی اجازت دیتے ہیں جب بال کاٹنے کا معاملہ نہ ہو؛ حنبلی ضرورت کو دیگر صورتوں سے ممتاز کرتے ہیں، اور بال ہٹانے کے لیے معاوضہ درکار ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6830} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6831} زیادہ تر قانونی ماہرین کپنگ کو معاوضہ دار سرگرمی سمجھتے ہیں، جبکہ احمد سے منسوب رائے معاوضے کو مسترد کرتی ہے؛ اگر وہ پیشہ ورانہ مہارت اور رسم و رواج کے مطابق انجام دے تو وہ ذمہ دار نہیں ہوتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6831}

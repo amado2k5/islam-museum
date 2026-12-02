@@ -2,8 +2,8 @@
 id: event/umayyad-mosque-fire-461
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/umayyad-mosque-fire-461.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/umayyad-mosque-fire-461.md}
 ---
 ## جائزہ
 دی [[building/umayyad-mosque|اموی مسجد]] میں [[place/damascus|دمشق]] انہیں وسط شعبان 461 ہجری میں جلا دیا گیا، جیسا کہ ابن فضل اللہ العمری نے روایت کیا ہے۔ {cite:umari-masalik-1924 p.198-200}

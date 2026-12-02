@@ -2,8 +2,8 @@
 id: person/umar-ibn-hafs-hazarmard
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/umar-ibn-hafs-hazarmard.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/umar-ibn-hafs-hazarmard.md}
 ---
 ## جائزہ
 عمر بن حفص بن عثمان بن قبیسہ ابن ابی صفرا العتقی۔ [[person/al-mansur|ال، منصور]] محمد بن العشات کی برطرفی کے بعد ان کی نظر افریقیہ پر تھی {cite:futuh-buldan-maarif-1407 p.322}.

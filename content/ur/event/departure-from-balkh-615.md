@@ -2,8 +2,8 @@
 id: event/departure-from-balkh-615
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/departure-from-balkh-615.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/departure-from-balkh-615.md}
 ---
 ## خلاصہ
 تقریبا 615/1218 کے آس پاس، فقیہ اور صوفی بہاء الدین اپنے خاندان کے ساتھ ولاد بلخ چھوڑ گئے، جن میں ان کا بیٹا جلال الدین بھی شامل تھا؛ دو وجوہات بیان کی گئی ہیں — حکمران سے جھگڑا یا آنے والے منگولوں کا خوف۔ {cite:britannica-rumi}

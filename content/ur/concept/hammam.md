@@ -2,8 +2,8 @@
 id: concept/hammam
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/hammam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/hammam.md}
 ---
 ## جائزہ
 *باتھ* عوامی غسل خانہ ہے۔ یہاں کے اعداد و شمار بصرہ کے پہلے غسل خانوں کا احاطہ کرتے ہیں۔ {cite:futuh-buldan-maarif-1407}

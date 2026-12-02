@@ -2,8 +2,8 @@
 id: event/hilali-into-ifriqiya-440
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/hilali-into-ifriqiya-440.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/event/hilali-into-ifriqiya-440.md}
 ---
 ## Resumen
 En 440 H, al-Mu'izz ibn Badis proclamó en el Magreb la lealtad al califa abasí al-Qa'im bi-Amr Allah y renunció a la obediencia al califa fatimí al-Mustansir {cite:shadharat-dhahab p. 264}.

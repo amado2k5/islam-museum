@@ -2,8 +2,8 @@
 id: person/amr-ibn-umayya-al-damri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/amr-ibn-umayya-al-damri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/amr-ibn-umayya-al-damri.md}
 ---
 Çölün önde gelen yoldaşlarından ve bir şövalyesi olan Amr ibn Umayye ibn Khuwaylid al-Damari al-Kinani, Müslümanların gözü önündeydi. İslam'a geçtikten sonra biyografideki olaylara tanık oldu ve Müslüman sürüsünden al-Mundhir ibn Muhammed ile birlikte Bir Ma'unah trajedisine katılanlar arasındaydı. {cite:mubarakpuri-raheeq}
 

@@ -2,8 +2,8 @@
 id: work/jannat-al-rida
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/jannat-al-rida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/work/jannat-al-rida.md}
 ---
 ## جائزہ
 ابو یحییٰ ابن عاصم، سپریم جج، کی ایک کتاب، جو اندلس کے نقصان کے بعد حکمرانی کے تابع ہونے کے بارے میں ہے، جس کا عنوان ہے "میں نے خدا کے حکم اور فیصلے کے تابع ہو کر اطمینان حاصل کیا۔" {cite:nafh-tib-maqqari p.512}

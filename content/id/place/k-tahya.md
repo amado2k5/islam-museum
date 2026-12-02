@@ -2,8 +2,8 @@
 id: place/k-tahya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/place/k-tahya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/place/k-tahya.md}
 ---
 ## Ikhtisar
 Kütahya tercatat oleh Institut Arkeologi Jerman sebagai pemukiman dan situs arkeologi di distrik Kütahya. {cite:idai-gazetteer 2283104}

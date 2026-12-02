@@ -2,8 +2,8 @@
 id: person/sad-ibn-amr-ibn-haram
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sad-ibn-amr-ibn-haram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/sad-ibn-amr-ibn-haram.md}
 ---
 ## جائزہ
 سعد بن عمرو بن حرام الانصاری کو عمار بن یاسر، گورنر کوفہ، نے عمر کے پاس بھیجا تھا، جو ایک فوج کی قیادت میں انبار کے پیچھے علاقوں پر حملہ کرنے کے لیے تھا، البلدھوری کے مطابق {cite:futuh-buldan-maarif-1407 p.246}.

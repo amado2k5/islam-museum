@@ -2,8 +2,8 @@
 id: person/sawra-ibn-al-hurr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sawra-ibn-al-hurr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/sawra-ibn-al-hurr.md}
 ---
 ## Genel Bakış
 Emevi döneminden bir komutan olan Savra ibn al-Hurr al-Hanzali. O zamanlar oğlu olan Said ibn Abdülaziz tarafından Oxus Nehri'nin ötesine gönderildi {cite:futuh-buldan-maarif-1407}.

@@ -2,8 +2,8 @@
 id: event/kulayni-completes-kafi-328
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/kulayni-completes-kafi-328.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/kulayni-completes-kafi-328.md}
 ---
 ## خلاصہ
 بغداد میں، [[person/al-kulayni|الکلینی]] انہوں نے اپنا وسیع کام مکمل کیا، [[work/al-kafi|بس بہت ہو گیا]] کہا جاتا ہے کہ انہوں نے اس پر بیس سال کام کیا {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.

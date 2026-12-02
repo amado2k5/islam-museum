@@ -2,8 +2,8 @@
 id: event/rumi-dies-konya-672
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/rumi-dies-konya-672.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/rumi-dies-konya-672.md}
 ---
 ## Özet
 [[person/jalal-al-din-rumi|Celaleddin Muhammed el-Rumi]] 17 Aralık 1273'te (672 H) Konya'da altmış altı yaşında öldü ve öğrencileri daha sonra Mevlavi tarikatını kurdu. {cite:britannica-rumi}

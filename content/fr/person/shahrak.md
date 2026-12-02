@@ -2,8 +2,8 @@
 id: person/shahrak
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/shahrak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/person/shahrak.md}
 ---
 ## Résumé
 Marzban de Perse et son gouverneur Shahrak. Le matériel envoyé le décrit comme la plus grande rencontre qu'il rencontra lorsque les Arabes arrivèrent en Perse, alors il rassembla de grands groupes et marcha jusqu'à atteindre Rishahr. {cite:futuh-buldan-maarif-1407}

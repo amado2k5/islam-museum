@@ -2,8 +2,8 @@
 id: person/ibrahim-ibn-al-ashtar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibrahim-ibn-al-ashtar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ibrahim-ibn-al-ashtar.md}
 ---
 ## خلاصہ
 ابراہیم ابن العشتر ایک رہنما تھے جنہوں نے بغاوت کی [[person/al-mukhtar-ibn-abi-ubayd|المختار ابن ابی عبید]]. {cite:muruj-mari-2005 p.85}

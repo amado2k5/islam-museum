@@ -2,8 +2,8 @@
 id: concept/muamalat
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/muamalat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/muamalat.md}
 ---
 فقہی رسم کے مطابق، فقہ کی وہ تقسیم جو لوگوں کے درمیان لین دین — معاہدے، ملکیت، شادی اور متعلقہ امور — کو کنٹرول کرتی ہے — اس کے برعکس عبادت ہے، جو غلام کا اپنے رب کے ساتھ تعلق ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 

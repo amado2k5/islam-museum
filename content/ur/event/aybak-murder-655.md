@@ -2,8 +2,8 @@
 id: event/aybak-murder-655
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/aybak-murder-655.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/aybak-murder-655.md}
 ---
 ## جائزہ
 655 ہجری میں، مصر کے سلطان المعز ایبک کا انتقال ہوا، اور ذرائع سے پتہ چلتا ہے کہ ان کی بیوی شکر الدر نے انہیں قتل کیا۔ ان کے بعد ان کے بیٹے المنصور علی سلطان بنے۔ {cite:tarikh-khulafa-minhaj-1434 p. 710}

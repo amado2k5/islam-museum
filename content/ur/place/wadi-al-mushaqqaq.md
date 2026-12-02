@@ -2,12 +2,12 @@
 id: place/wadi-al-mushaqqaq
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/wadi-al-mushaqqaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/place/wadi-al-mushaqqaq.md}
 ---
 
 ## خلاصہ
-نبی کے تبوک سے واپسی کے راستے پر ایک وادی، جہاں رساؤ سے تھوڑا سا پانی نکلتا ہے ⁦(الوسط)⁩۔ {cite:ibn-hisham-saqqa 4/171}
+نبی وسلم کے تبوک سے واپسی کے راستے پر ایک وادی، جہاں رساؤ سے تھوڑا سا پانی نکلتا ہے ⁦(الوسط)⁩۔ {cite:ibn-hisham-saqqa 4/171}
 
 ## مقام
 اس کی جگہ کے بارے میں ابھی تک میوزیم میں کوئی معلومات درج نہیں کی گئیں۔

@@ -2,8 +2,8 @@
 id: event/tabari-return-baghdad-256
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/tabari-return-baghdad-256.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/tabari-return-baghdad-256.md}
 ---
 ## جائزہ
 الطبری تقریبا 256/870 کے آس پاس مصر سے بغداد واپس آئے، یوں ان کا سفر اور تعلیم کا دور ختم ہوا؛ وہ پچاس سال وہاں مقیم رہے اور تدریس اور تحریر کے لیے اپنا وقت وقف کر دیا {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

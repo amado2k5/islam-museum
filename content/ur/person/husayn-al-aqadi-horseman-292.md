@@ -2,8 +2,8 @@
 id: person/husayn-al-aqadi-horseman-292
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/husayn-al-aqadi-horseman-292.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/husayn-al-aqadi-horseman-292.md}
 ---
 ## جائزہ
 "حسین العکادی" ان نائٹس میں شامل ہیں جو الہادی کے ساتھ رہے جب اس نے تیہاما کی جنگ میں اپنے ساتھیوں کو شکست دی {cite:sira-hadi-ila-al-haqq p.296} {cite:sira-hadi-ila-al-haqq p.297}.

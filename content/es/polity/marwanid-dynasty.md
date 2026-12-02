@@ -2,8 +2,8 @@
 id: polity/marwanid-dynasty
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/polity/marwanid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/polity/marwanid-dynasty.md}
 ---
 ## Visión general
 El estado marwanida de los kurdos en Diyar Bakr, en honor a los hamdánidas. Ibn Khaldun especifica que no eran árabes. {cite:tarikh-ibn-khaldun-ibar p.1104}

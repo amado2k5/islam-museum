@@ -2,8 +2,8 @@
 id: person/charles-v
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/charles-v.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/charles-v.md}
 ---
 ## Resumen
 Carlos V — «Carlos Kent» en el texto salabi — Emperador del Sacro Imperio Romano Germánico durante su reinado [[person/sulayman-al-qanuni|El Gran Salomón]] {cite:dawlat-uthmaniyya-salabi p. 201-202}.

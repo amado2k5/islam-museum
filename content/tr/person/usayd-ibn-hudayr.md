@@ -2,8 +2,8 @@
 id: person/usayd-ibn-hudayr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/usayd-ibn-hudayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/usayd-ibn-hudayr.md}
 ---
 Hüdeyr bin Samak el-Eşhili el-Usi'nin oğlu Ebu Yahya 'Said, İslam'dan önce Yasrib'te Banu Abd al-Ashal'ın lideri, şövalyesi ve soylusuydu. {cite:mubarakpuri-raheeq}
 

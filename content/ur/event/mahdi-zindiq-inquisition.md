@@ -2,8 +2,8 @@
 id: event/mahdi-zindiq-inquisition
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mahdi-zindiq-inquisition.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/mahdi-zindiq-inquisition.md}
 ---
 ## جائزہ
 الستی کا دعویٰ ہے کہ [[person/al-mahdi|-مہدی]] انہوں نے بدعتیوں ⁦(زندق)⁩ کو ستایا اور ان میں سے کئی کو ختم کر دیا۔ ان کا دعویٰ ہے کہ مہدی نے سب سے پہلے بدعتیوں اور کافروں کی تردید کے لیے متنازعہ کتابیں لکھنے کا حکم دیا۔ {cite:tarikh-khulafa-minhaj-1434 p.440,443}

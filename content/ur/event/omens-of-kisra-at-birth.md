@@ -2,8 +2,8 @@
 id: event/omens-of-kisra-at-birth
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/omens-of-kisra-at-birth.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/omens-of-kisra-at-birth.md}
 ---
 الصالح الشامی نے ابن جریر اور دیگر کے حوالے سے بتایا کہ خسرو پرویز نے عظیم دعالہ بند بند کیا اور اپنے محل کا محراب بنایا، اور اس کے پاس فال گو، جادوگر اور نجومی تھے۔ جب [[person/muhammad|نبی]] وہ پیدا ہوا، اور اس کی سلطنت کا محراب بغیر کسی وزن کے پھٹ گیا، اور عظیم دولا پھٹ گیا۔ {cite:subul-huda-salihi p. 353}
 

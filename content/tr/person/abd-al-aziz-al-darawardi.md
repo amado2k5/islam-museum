@@ -2,8 +2,8 @@
 id: person/abd-al-aziz-al-darawardi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abd-al-aziz-al-darawardi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/abd-al-aziz-al-darawardi.md}
 ---
 ## Genel Bakış
 Abdulaziz ibn Muhammed ibn Ubayd al-Durawardi, el-Juhani bil-Wafa, Medine, Ebu Muhammed, bir hadis âlimi. 186 Hicri yılında (802 M) öldü ve el-Zerkali doğum yılından bahsetmedi {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}.

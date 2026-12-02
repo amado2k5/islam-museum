@@ -2,8 +2,8 @@
 id: event/konya-masud-capital-512
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/konya-masud-capital-512.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/konya-masud-capital-512.md}
 ---
 ## خلاصہ
 [[place/konya|کونیا]] چرچ کی اصل ترقی سلطان مسعود اول (512-550/1118-1155) کے دور حکومت سے شروع ہوتی ہے، جنہوں نے اسے اپنا دارالحکومت بنانے کا فیصلہ کیا اور ایک مسجد اور دیگر یادگاریں تعمیر کیں جو ان کے جانشینوں نے مکمل کیں۔ {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}

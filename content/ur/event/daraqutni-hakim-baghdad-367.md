@@ -2,8 +2,8 @@
 id: event/daraqutni-hakim-baghdad-367
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/daraqutni-hakim-baghdad-367.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/daraqutni-hakim-baghdad-367.md}
 ---
 ## خلاصہ
 سن 367 ہجری میں، حکیم ابو عبداللہ چار ماہ بغداد میں رہے، جہاں وہ اکثر دن رات الدرکتنی سے ملتے اور ان سے بیماروں اور شیوخ کے بارے میں کئی سوالات کرتے {cite:tarikh-islam-dhahabi p.102}.

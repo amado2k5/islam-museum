@@ -2,8 +2,8 @@
 id: person/al-aghab-ibn-salim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-aghab-ibn-salim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-aghab-ibn-salim.md}
 ---
 ## جائزہ
 الاغلب ابن سلیم مارو الروض سے تھے، جو عباسیوں کے حامیوں کے ساتھ خراسان سے آئے تھے، البالدری کے مطابق۔ الہادی نے انہیں مراکش پر تعینات کیا۔ {cite:futuh-buldan-maarif-1407 p.326}

@@ -2,8 +2,8 @@
 id: work/al-kamil-fi-al-tarikh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/al-kamil-fi-al-tarikh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/work/al-kamil-fi-al-tarikh.md}
 ---
 ## جائزہ
 "الکامل التاریخ" ⁦(تاریخ کی مکمل کتاب)⁩ از عزالدین ابن الاثیر الجزاری، جو 630 ہجری میں وفات پا گئے۔ یہ ایک عمومی تاریخ ہے جو تخلیق کے آغاز سے لے کر اس کے ایام تک سالوں کے حساب سے ترتیب دی گئی ہے۔ {cite:shadharat-dhahab p. 137}

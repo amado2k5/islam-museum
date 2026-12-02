@@ -2,8 +2,8 @@
 id: place/atrabulus
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/atrabulus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/place/atrabulus.md}
 ---
 ## خلاصہ
 طرابلس مراکش کا ایک شہر ہے جو سمندر کے کنارے واقع ہے، افریقیہ سے نو دن کی دوری پر، بلدوری کے مطابق۔ {cite:futuh-buldan-maarif-1407 p.316}

@@ -2,8 +2,8 @@
 id: group/sanhaja
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/sanhaja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/group/sanhaja.md}
 ---
 ## جائزہ
 ابن خلدون کے مطابق، سنہاجہ تین عظیم بربر قوموں میں سے ایک ہیں، لامتا اور حوارا کے ساتھ۔ وہ ان میں شامل ہیں [[group/berbers|بربر]]. اس کا وطن صحرا اور اس کے پہاڑ ہیں۔ {cite:tarikh-ibn-khaldun-ibar p.1645}

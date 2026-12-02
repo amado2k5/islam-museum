@@ -2,8 +2,8 @@
 id: event/crusaders-pass-konya-490
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/crusaders-pass-konya-490.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/crusaders-pass-konya-490.md}
 ---
 ## خلاصہ
 1097 میں، پہلی صلیبی جنگ کی فوج تقریبا یہاں سے گزری [[place/konya|کونیا]] ⁦(دی آئیکونیم)⁩ اناطولیہ کے سفر کے دوران؛ اسے وہاں قابل استعمال قلعہ بندی نہیں ملی، لیکن وہ شہر کے گرد باغات سے لطف اندوز ہو سکی۔ {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}

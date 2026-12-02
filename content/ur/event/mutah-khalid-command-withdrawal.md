@@ -2,8 +2,8 @@
 id: event/mutah-khalid-command-withdrawal
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mutah-khalid-command-withdrawal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/mutah-khalid-command-withdrawal.md}
 ---
 ## جائزہ
 تینوں رہنماؤں کی وفات کے بعد [[event/battle-of-mutah|مناسب]], [[person/thabit-ibn-aqram|ثابت بن اکرم]] انہوں نے علم لیا لیکن قیادت لینے سے انکار کر دیا۔ پھر مسلمان ان کے گرد جمع ہو گئے [[person/khalid-ibn-al-walid|خالد ابن الولید]]. {cite:ibn-hisham-saqqa}

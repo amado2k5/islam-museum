@@ -2,8 +2,8 @@
 id: person/al-faiz-fatimid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-faiz-fatimid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-faiz-fatimid.md}
 ---
 ## جائزہ
 فتح کا فاتح اللہ عیسیٰ بن الظفیر تھا، جو السویٹی کے دور میں غلام ریاست کے تیرہویں حکمران تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.674}

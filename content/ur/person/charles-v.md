@@ -2,8 +2,8 @@
 id: person/charles-v
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/charles-v.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/charles-v.md}
 ---
 ## خلاصہ
 چارلس پنجم — منفی متن میں "چارلس کینٹ" — اپنے دور حکومت میں مقدس رومی سلطنت کے شہنشاہ [[person/sulayman-al-qanuni|سلیمان اعظم]] {cite:dawlat-uthmaniyya-salabi p. 201-202}.

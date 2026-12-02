@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-nasr-al-marwazi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/muhammad-ibn-nasr-al-marwazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/muhammad-ibn-nasr-al-marwazi.md}
 ---
 ## Özet
 Abu Abdullah Muhammed bin Nasr al-Marwazi bir hukukçuydu. Bağdat'ta doğdu, Nişapur'da büyüdü ve Semerkand'a yerleşti. {cite:tabaqat-fuqaha-abbas-1981 p.56}

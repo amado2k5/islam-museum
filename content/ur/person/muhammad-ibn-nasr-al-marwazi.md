@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-nasr-al-marwazi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-nasr-al-marwazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/muhammad-ibn-nasr-al-marwazi.md}
 ---
 ## خلاصہ
 ابو عبداللہ محمد ابن نصر المروازی ایک فقیہ تھے۔ وہ بغداد میں پیدا ہوئے، نیشاپور میں پلے بڑھے اور سمرقند میں آباد ہوئے۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}

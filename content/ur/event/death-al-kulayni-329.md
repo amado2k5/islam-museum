@@ -2,8 +2,8 @@
 id: event/death-al-kulayni-329
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/death-al-kulayni-329.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/death-al-kulayni-329.md}
 ---
 ## خلاصہ
 الکلینی 328/939-40 یا 329/940-41 میں بغداد میں وفات پا گئے؛ IS2 دوسرے آپشن کی طرف مائل ہے، کیونکہ [[person/shaykh-al-tusi|الطوسی]] — فہرست کے پہلے سال میں 328 کا حوالہ دینے کے بعد، واضح کیا گیا ہے کہ یہ شعبان 329/مئی 941 ہے ان کے بعد کے حصے میں {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
