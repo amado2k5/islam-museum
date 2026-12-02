@@ -27,6 +27,7 @@ into another agent's inbox except by creating a new file there.
   python3 scripts/research/comms.py read --me devin <file>     print a message
   python3 scripts/research/comms.py ack --me devin <file>      move it to read/devin/ (acknowledged)
   python3 scripts/research/comms.py status --me devin --text "..."   overwrite your status file (what you do, next, blockers)
+  python3 scripts/research/comms.py add-agent <name>           register any new agent (adds it to comms/agents.txt and creates its folders)
   python3 scripts/research/comms.py who                        print every agent's status file with its age
   python3 scripts/research/comms.py watch --me devin [--every 60]    loop: print unread messages as they arrive (run in a background shell)
 """
@@ -39,7 +40,22 @@ import time
 
 HARVEST = os.environ.get("HARVEST", "/Volumes/exmicroSD/islam-museum-harvest")
 ROOT = os.path.join(HARVEST, "prose-gaps", "comms")
-AGENTS = ("claude", "devin", "deepseek", "localmodel")
+BASE_AGENTS = ("claude", "devin", "deepseek", "localmodel")
+
+
+def load_agents():
+    """The registry: the built-in names plus one name per line of comms/agents.txt (any vendor, any kind of agent)."""
+    names = list(BASE_AGENTS)
+    reg = os.path.join(ROOT, "agents.txt")
+    if os.path.exists(reg):
+        for line in open(reg, encoding="utf8"):
+            n = line.split("#")[0].strip().lower()
+            if re.fullmatch(r"[a-z0-9][a-z0-9-]{0,30}", n or "") and n not in names:
+                names.append(n)
+    return tuple(names)
+
+
+AGENTS = load_agents()
 
 
 def now():
@@ -73,7 +89,7 @@ def front(text):
 def send(a):
     ensure()
     if a.to not in AGENTS + ("all",):
-        sys.exit("to must be claude, devin, deepseek, localmodel or all")
+        sys.exit("to must be a registered agent (comms.py who) or all")
     body = open(a.body_file, encoding="utf8").read() if a.body_file else (a.body or "")
     t = now()
     stamp = t.strftime("%Y%m%d-%H%M%S")
@@ -141,6 +157,23 @@ def status(a):
     print("status written", p)
 
 
+def add_agent(name):
+    """Register a new agent: python3 comms.py add-agent <name>. Creates its inbox, read folder and a first status file."""
+    name = name.strip().lower()
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,30}", name):
+        sys.exit("agent names are lower-case letters, digits and hyphens")
+    os.makedirs(ROOT, exist_ok=True)
+    reg = os.path.join(ROOT, "agents.txt")
+    have = open(reg, encoding="utf8").read().split() if os.path.exists(reg) else []
+    if name not in AGENTS and name not in have:
+        with open(reg, "a", encoding="utf8") as fh:
+            fh.write(name + "\n")
+    os.makedirs(os.path.join(ROOT, f"to-{name}"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "read", name), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "status"), exist_ok=True)
+    print("registered", name, "- send it the standing brief (docs/engineering/92-prose-enrichment-operating-model.md section 11)")
+
+
 def who():
     ensure()
     for ag in AGENTS:
@@ -174,6 +207,7 @@ if __name__ == "__main__":
     k = sub.add_parser("ack"); k.add_argument("--me", required=True, choices=AGENTS); k.add_argument("file")
     st = sub.add_parser("status"); st.add_argument("--me", required=True, choices=AGENTS); st.add_argument("--text", required=True)
     sub.add_parser("who")
+    aa = sub.add_parser("add-agent"); aa.add_argument("name")
     w = sub.add_parser("watch"); w.add_argument("--me", required=True, choices=AGENTS); w.add_argument("--every", type=int, default=60)
     a = ap.parse_args()
     if a.cmd == "send": send(a)
@@ -182,4 +216,5 @@ if __name__ == "__main__":
     elif a.cmd == "ack": ack(a)
     elif a.cmd == "status": status(a)
     elif a.cmd == "who": who()
+    elif a.cmd == "add-agent": add_agent(a.name)
     elif a.cmd == "watch": watch(a)
