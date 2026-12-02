@@ -23,7 +23,7 @@ born: { edtf: "1876", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "1958", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam" }
 relations:
   - { type: lived_in, target: place/tunis, sources: [source/wikidata], confidence: low, note: "Nisba تونسي attested in the record." }
-sources: [source/al-hurriyya-fi-al-islam-azhar]
+sources: [source/al-hurriyya-fi-al-islam-azhar, source/al-aalam]
 provenance:
   layer: own-research
   source: "محمد الخضر حسين، الحرية في الإسلام، مجمع البحوث الإسلامية، ص 1، 14، 18"

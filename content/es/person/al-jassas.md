@@ -2,15 +2,18 @@
 id: person/al-jassas
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-jassas.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps person translator)", model: claude-haiku-5-5, run: claude-person-14-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
-## Visión general
-Abu Bakr Ahmad ibn Ali, conocido como al-Jassas al-Razi al-Hanafi, a quien Haji Khalifa describe como "el jeque e imán". Falleció en el año 370 de la Hégira y es autor de "Ahkam al-Qur'an". {cite:kashf-zunun-furqan p.212}
+## Resumen
+Abu Bakr Ahmad ibn Ali, conocido como al-Jassas al-Razi al-Hanafi, a quien Haji Jalifa describe como «el jeque y imán». Murió en 370 AH y es el autor de Ahkam al-Qur'an. {cite:kashf-zunun-furqan p.212}
 
 ## Sus obras
-Su nombre está vinculado al libro [[work/ahkam-al-quran-jassas|Ahkam al-Qur'an]]. {cite:kashf-zunun-furqan}
+Su nombre está ligado al libro [[work/ahkam-al-quran-jassas|Ahkam al-Qur'an]]. {cite:kashf-zunun-furqan}
 
 ## Notas para investigadores
-- La fecha de defunción gregoriana (alrededor del año 980 d.C.) se convierte a partir del año Hijri y se deriva.
-- Los datos no indican quiénes fueron sus profesores ni el lugar donde creció. Se necesita una fuente adicional.
+- La fecha gregoriana de su muerte (hacia 980 EC) se convierte a partir del año hégira y es derivada.
+
+## En al-Zirikli
+Al-Zirikli (305-370 AH, 917-980 EC) lo nombra Ahmad ibn Ali al-Razi, Abu Bakr, un hombre de saber de Rayy que vivió en Bagdad y murió allí. {cite:al-aalam vol. 1 p. 171} La jefatura de los hanafíes pasó a él, y cuando se le pidió que aceptara el cargo de juez, lo rechazó. {cite:al-aalam vol. 1 p. 171} Escribió Ahkam al-Quran, que está impreso, y un libro sobre usul al-fiqh, del que existe una copia fotografiada en el Instituto de Manuscritos de El Cairo. {cite:al-aalam vol. 1 p. 171}

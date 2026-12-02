@@ -2,12 +2,18 @@
 id: person/asim-ibn-adi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/asim-ibn-adi.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps person translator)", model: claude-haiku-5-5, run: claude-person-14-translate, source: "الزركلي، الأعلام، نص OpenITI؛ ابن العماد، شذرات الذهب" }
+status: { review: published }
 ---
 ## Ringkasan
-Ibn Ishaq menyebutnya sebagai kemungkinan, bukan saudaranya Ma'n dalam dua orang yang ditugaskan Nabi untuk merobohkan Masjid Al-Darar. {cite:ibn-hisham-saqqa 4/174}
+Ibnu Ishaq menyebutnya sebagai kemungkinan, menggantikan saudaranya Ma'n, di antara dua orang yang diperintahkan Nabi untuk merobohkan Masjid Dirar. {cite:ibn-hisham-saqqa 4/174}
 
-## Sumber dan catatan keperawatan
-- Teks ini tidak melebihi 'atau saudaranya Asim ibn 'Adi' (hlm.174); partisipasinya dalam pembongkaran mungkin tetapi tidak pasti menurut Ibn Ishaq.
-- Nama ini diduga berasal dari Asim bin Adi al-Ajlani, yang dikenal dalam buku biografi; belum dikonfirmasi apakah mereka bersatu dalam kelompok ini (needs_source).
+## Catatan sumber dan keraguan
+- Teks tidak lebih dari «atau saudaranya Asim ibn Adi» (hlm. 174); keikutsertaannya dalam perobohan menurut Ibnu Ishaq bersifat mungkin, bukan pasti.
+
+## Menurut al-Zirikli
+Al-Zirikli menyebutnya (wafat 45 H., 665 M.) Asim ibn Adi ibn al-Jadd al-Balawi al-Ajlani, sekutu kaum Anshar, seorang sahabat dan pemimpin Bani Ajlan. {cite:al-aalam vol. 3 p. 248} Rasulullah menunjuknya sebagai pengganti di wilayah al-Aliyah di Madinah, dan ia hidup lama, dikatakan seratus dua puluh tahun. {cite:al-aalam vol. 3 p. 248}
+
+## Menurut Ibnu al-Imad
+Ibnu al-Imad, pada tahun 45 H., menyebutnya pemimpin Bani al-Ajlan, yang pernah dikirim kembali oleh Nabi dari Badar untuk suatu keperluan dan diberi bagiannya. {cite:shadharat-dhahab vol. 1 p. 238} Ia menambahkan bahwa saudaranya Ma'n terbunuh pada hari al-Yamamah. {cite:shadharat-dhahab vol. 1 p. 238}
