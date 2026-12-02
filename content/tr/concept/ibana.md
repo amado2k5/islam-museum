@@ -2,21 +2,20 @@
 id: concept/ibana
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ibana.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/ibana.md}
 ---
 ## Özet
-Hukukçulara göre, açıklama ayrım ve kesmedir; canlı bir bedenden bir şeyin tanımlanması da dahildir. Kuveyt Fıkıh Ansiklopedisi, yün ve yün dışında canlı bir şeyden net olan şeyin miktarı olduğunu, birkaç rivayette anlatılan bir hadise dayanarak belirtir ve hadis alimleri bu neslin aktarım zincirini tartışmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
-
-## Tanım
-Al-Ibanah, 'aban' kelimesinin fiil isimidir ve dilsel anlamları arasında 'idhar', 'ayrılık' ve 'kesme' yer alır. Hukukçuların burada ele aldığı çoğu konu ayrılık ve kesme kavramlarıdır. Buna bir örnek, kadının geri alınamaz boşanma veya khula'yı beyanı vermektir; burada kadın kendine sahip olur ve koca, sadece yeni bir sözleşmeyle onu yenileme hakkına sahiptir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412}
+Giriş bölümünde «İbâne»yi «ebâne» fiilinin kökü olarak sunar ve dilbilimsel anlamlarından biri olarak açıklama ve ayırmayı belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Çoğu fıkıhçının bu kelimeyi kullanış biçiminin genellikle ayırma ve kesme anlamında olduğunu karar kılar; onlar için ibâne bir şeyi diğerinden ayırmaktır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} İbâneyi ayırma anlamında kullanmayı fark etmeye eşdeğer kılar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Eşin ibânesinin, boşama (talak-ı bâin) veya [[concept/khul-fiqh|Khul']] ile meydana geldiğini açıklar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} O zaman kadının kendisine hükmetme hakkına sahip olduğunu ve kocanın onu ancak yeni bir nikâhla geri alabileceğini ekler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412}
 
 ## Genel Değerlendirme
-Hukukçular genellikle, yün ve yün dışında canlı bir şeyden berrak olan şeyin miktarı olduğu konusunda hemfikirdir; bu hadise dayanır: "Canlıdan berrak olan ölüdür." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412}
+Giriş, hükümleri genel olarak hukukçuların üzerinde hemfikir olduğu şekilde başlatır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Ve der ki, açıklanan canlı, yenilebilir yün ve saç dışında olan her şey, [[concept/mayta|ölü]] gibidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Bununla ilgili olarak, Ebu Said’den Ebu Hâkim rivayet etmiş olduğu çeşitli rivayetlerle aktarılan habere dayanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Ayrıca Ebu Davud’dan da rivayet edildiğini belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
-Ansiklopedi dipnotunda, bu hadisin birkaç rivayette rivayet edildiğini, bunlar arasında El-Hakim'den Ebu Sa'id'in "Yaşayan birini kesen ölüdür" ifadesiyle yer aldığını, el-Dahabinin el-Hakim'i düzeltmesi için düzelttiğini, Ebu Davud'un rivayet zincirinin zayıf olduğunu, el-Tirmidi'nin ise rivayetlerinden birinin iyi ve nadir bir hadis olduğunu söylediğini ve el-Daraqutni'nin kusurunu belirttiğini belirtir. Hadisin doğrulanmasındaki bu tutarsızlık burada ansiklopedinin belirttiği gibi sunulmakta ve bu konudaki karar tartışmaya açıktır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+## Haberin doğrulanması
+Giriş, Dâraqutnî'den aktarıyor ki, haberin sebebini zikretmiş, sonra ise mursal rivayetin daha sahih olduğunu söylemiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Ayrıca İbn Mâce ve diğerlerinin farklılıkla rivayet ettiğini belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Zehebî'nin Hâkim'in doğruluğu konusunda tashih yaptığını açıklıyor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} Haber isnadını zayıf olarak nitelemekte ve Tirmîzî'den aktarıyor ki, onun rivayeti ardından hadis hakkında 'hasen garîb' demiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
-Kesimden sonra ve ölümden önce kesilen şeyler, genellikle sevilmese bile yenmeye uygundur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+## Kesmeden sonra kurbanlaştırma
+Giren kişi, kurbanlık kesildikten sonra ve ölümden önce kesilen kısmın yenmesinin caiz olduğunu, ancak genel olarak mekruh olduğunu kabul eder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
 ## Arama Konumları
-El-İbanah'taki tartışmalar çeşitli konuları kapsar: kirlilik, 'awrah (binalara dokunmak ve onlara bakmak), gömü, boşanma ve khul', li'an, kesilmiş hayvanlar (nasıl kesilir), avcılık ve uzuvlara karşı suç. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+Bahsedilen açıklama, [[concept/najasa|Safsızlık]] konusunun tartışıldığı bölümde ve utanç bölgesi konusunda, söz konusu organın dokunulması ve bakılması açısından gelir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} Bunlar arasında [[concept/lian-fiqh|küfür]] ve kesim şekli açısından kurbanlar ve av sayılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}

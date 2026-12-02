@@ -2,21 +2,20 @@
 id: concept/ibana
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/ibana.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-02, source: content/en/concept/ibana.md}
 ---
 ## Visión general
-Para los juristas, ibana significa separación o desmembramiento. Abarca la separación de una parte de un ser vivo. La enciclopedia kuwaití establece la regla general: lo que se separa de un ser vivo, con excepción de la lana y el pelo de un animal comestible, se considera carroña, según un relato transmitido de diversas formas. La enciclopedia señala que los críticos consideraron débil su cadena de transmisión y que la clasificación del relato es objeto de controversia. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
-
-## Definición
-La palabra significa mostrar, separar o cortar. Los juristas la usan principalmente en el sentido de separación y corte. Un uso es el divorcio de la esposa mediante un divorcio definitivo o por khul': entonces ella tiene su propia libertad, y el marido solo puede volver a tomarla por medio de un nuevo contrato. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412}
+La entrada presenta 'ibana' como el masdar de 'abana', contando mostrar y separación entre sus sentidos léxicos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Afirma que el uso de la palabra por parte de los juristas es principalmente en el sentido de separación y corte, es decir, la separación de una cosa de otra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Trata 'ibana' en el sentido de separación como sinónimo de diferenciación. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Señala que la separación de una esposa se produce mediante un divorcio irrevocable o mediante [[concept/khul-fiqh|Khul' (divorcio por pago de la esposa)]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Añade que entonces ella se posee a sí misma y que el esposo no puede recuperarla excepto mediante un nuevo contrato. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412}
 
 ## La regla general
-Los juristas coinciden en general en que lo que se separa de un ser vivo, con excepción de la lana y el pelo de un animal comestible, es como su carroña, según el dicho «lo que se separa de un ser vivo está muerto». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412}
+La entrada abre las normas con lo que los juristas acuerdan en general. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Sostiene que lo que se separa de un ser vivo, aparte de la lana y el pelo del animal comestible, se considera [[concept/mayta|Carroña (mayta) y las normas sobre animales muertos]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Basa esto en un informe transmitido en varias formulaciones, que al-Hakim transmitió de Abu Sa'id. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Señala que el informe también se encuentra entre las transmisiones de Abu Dawud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
-La nota a pie de página de la enciclopedia indica que el informe tiene varias versiones, incluyendo una de Abu Sa'id en al-Hakim con la frase «lo que se corta de una criatura viva está muerto». Se registra que al-Dhahabi corrigió la autenticación de al-Hakim, que la cadena de la versión de Abu Dawud es débil, que al-Tirmidhi calificó una versión como hasan gharib y que al-Daraqutni señaló su defecto. La clasificación se presenta aquí tal como la proporciona la enciclopedia. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1412} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+## La transmisión del informe
+El informe de la entrada indica que al-Daraqutni mencionó su defecto y luego dijo que la forma mursal es más sólida. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Señala que Ibn Maja y otros lo transmitieron con variación. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Registra que al-Dhahabi cuestionó la autenticación de al-Hakim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} Describe debilidad en su cadena y reporta la calificación de al-Tirmidhi, después de su transmisión, del informe como un hadiz hasan gharib. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
-Una parte cortada después del sacrificio y antes de la muerte puede comerse, aunque generalmente no es del agrado de todos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+## Qué se corta después del sacrificio
+Se establece que lo que se corta después del sacrificio y antes de la muerte puede ser comido, aunque generalmente se desagrada. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}
 
 ## Donde se trata el tema
-La discusión aparece en varios capítulos: impureza, desnudez (tocar y mirar un órgano seccionado), entierro, divorcio y khul', li'an, matanza (cómo sacrificar), caza y lesiones en las extremidades. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1413}
+Dice que la discusión sobre la ibana se trata bajo [[concept/najasa|La impureza (najasa) y sus normas]] y bajo el awra, en lo que respecta al toque y la mirada al miembro seccionado. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413} También cuenta [[concept/lian-fiqh|Maldiciones mutuas entre cónyuges (li'an), dictámenes de fiqh]], los animales sacrificados en cuanto a la forma de sacrificio y la caza. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1413}

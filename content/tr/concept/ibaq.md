@@ -2,41 +2,20 @@
 id: concept/ibaq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ibaq.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/ibaq.md}
 ---
 ## Özet
-Hukukçulara göre, 'İbaq', elindeki kişilere korkusuzca ve çaba göstermeden isyan eden bir hizmetkâr anlamına gelir ve oybirliğiyle yasaktır. Kuveyt Fıkıh Ansiklopedisi, kararlarını dört imamın okullarına göre sunar: 'abq' ve ona harcanan parayı almak, suçunu garanti etmek, kan parası, satmak, kaçmak, özgürleştirmek ve geri getirme hakkı sağlamak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1408} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
+Giriş, ‘إباق’ kelimesinin dilsel olarak ‘أبق’ fiilinden türediğini, yani köleyle ilgili olduğu, ‘ب’ harfi açık okunarak ‘يأبِق’ ve ‘ب’ harfi kapalı veya açık okunarak ‘يأبُق’ şeklinde kullanıldığını gösterir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408} Terim olarak, bunu kulun elinde olana karşı korku ve zahmet göstermeden başkaldırması olarak tanımlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408} Ve bunun şeriat açısından kesinlikle haram olduğunu ve kulda bir kusur olduğunu kararlaştırır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408} Onun yasaklanmasıyla ilgili birkaç hadisin geldiği de belirtiliyor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408} Dipnotta biri bunu Müslim'e, Cürayr bin Abdullah el-Beclî'den iki rivayetle atfetmektedir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408}
 
-## Tanım ve Karar
-Dilsel olarak: kaçmak, bir kişiye özgü, ister özgür ister köle olsun. Teknik terminolojide: elinde olanlara karşı korkusuzca veya zorluk olmadan isyan eden bir hizmetçi; aksi takdirde kaçak, yanlış yönlendirilmiş veya kaçak sayılır. Bazı hukukçular, bir sebeple ya da başka bir nedenle saklanan biri için 'al-abiq' terimini kullanabilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1408}
+## Kaçak olanı alıp ona harcamak
+Hanefi ve Malikîler, kaçan hayvanı kaybolma endişesi varsa almanın zorunlu olduğunu belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} Şafîî mezhebine göre ise sahibinin rızası olmadan almak caiz değildir, ancak izniyle alınabilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} Hanbelîlere göre caizdir, çünkü hayvanın savaş bölgesine girip geri dönmemesi veya bozulmaya uğraması ihtimali vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} Fıkıhçılarının ifadelerinden, kaçan hayvanın sahibine geri verilinceye kadar alan kişinin elinde bir emanet olduğu ve yalnızca haksız müdahale ya da ihmal durumunda sorumluluk doğduğu anlaşılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} Ayrıca Hanefî ve Şafîîler, hükümdarın izni olmadan kimin üzerine masraf yapılırsa onun hayırsever sayıldığını ve sahibine dönmeyeceğini belirtir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409}
 
-'İbak' oybirliğiyle yasaktır ve kölede bir kusurdur. İbn Hajar al-Haytami ve al-Dhahabi bunu büyük günah olarak görmüştür. Bahsedilen hadisler arasında, Jarir bin Abdullah al-Bajali'nin bunu yasaklayan hadisi vardır; şu sözü de vardır: 'Özgür bırakılanlarından daha ısrarcıysa, geri dönene kadar kâfir olmuştur.' Başka bir rivayette, 'Sorumluluğundan aklanmıştır.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1408}
+## Suçunun ve diyetinin garantisi
+Fıkıhçılar, azgın kölenin [[concept/jinaya|Ağır Ceza]] tıpkı azgınlıktan önceki suçu gibi olduğunda hemfikirdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1409} Ayrıca, onun diyetinin ve suç bedelinin efendisine ait olduğu belirtilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410}
 
-Hukukçuların ifadelerinden, geçerli bir kalıntının olgun aklı başında birinden geldiği anlaşılır; aklı başında olmayan kişiye ise kayıp veya anlık görüntü denir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1408}
+## Satışı, özgürlüğe kavuşturulması ve onda herhangi bir şart koşulması
+Bahsedilenlere göre, malikin, kaçan kölesini alıcıya teslim edebilecek durumda olması hâlinde, onun satışını anlaşarak yapması mümkündür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410} Fıkıhçılar, kaçan kölenin efendisinin, köle kaçarken onu azat etmesi ve sonra onu alan kişiden teslim almayı kabul etmesi hâlinde, [[concept/itq-fiqh|kurtarma]] geçerli olacağı konusunda ittifak etmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410} Malikîler, Şafîîler ve Hanbelîler, kaçan köleyi geri getiren kişinin hakkı olan ödemenin miktarını, koyanın belirlediği miktar olarak görürler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410} Hanefîler ise ödemenin azami miktarını, şeriatın belirlediği miktar olarak kabul eder; bu da mesafe üç kısam veya daha fazla ise kırk dirhem olur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1410}
 
-## Sorumluluğu Üstlenmek
-Hanafiler ve Malikiler, kalanını kaybetmekten korkan kişi tarafından alınmasının zorunlu olduğunu ve tam kapasiteye rağmen alınmazsa efendisi tarafından yok edilme olasılığının yüksek olduğunu ve kendisi için almasının yasak olduğunu savunur. Eğer kaybetmesinden korkmuyorsanız, Hanefilere göre almak tavsiye edilir; Malikiler ise Efendilerini tanıyanlara götürmeyi önerir, ancak O'nu tanımayanlar için ilahi ve tanımlama ihtiyacı nedeniyle sevmezler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
-
-Şafii'lere göre, bir parça su almak sahibi olmadan izin verilmez ve onun izniyle kabul edilir. Hanbalilere göre, su almak caizdir, çünkü bu, onun savaş diyarına katılacağını, dinden dönmesini veya yozlaşmaya karışmasını garanti etmez; kendini koruyan yanlış yola sapmış birinin aksine. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
-
-Kalan kısmı alan kişinin eli, sahibi tarafından geri verilene kadar bir güven sayılır ve yalnızca izinsiz giriş veya ihmal durumunda sorumludur. Efendisi bulamazsa, emama veya yardımcısına geri verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
-
-## Anne için Nafaka
-Hanafiler ve Şafi'ler, hükümdarın izni olmadan kalan paraya harcayan kişinin bağışçı olduğunu ve harcadığı parayı efendisine geri veremeyeceğini savunur; eğer bu onun izniyle olursa, geri alabilir. Hanafiler, 'harcanan parayı geri verme şartıyla' demek için izin isterler. Malikiler ise kalan paranın kendi mülkünde olduğunu, efendisinin sorumluluğunda olmadığını savunur. Hanbaliler, nafakanın efendinin sorumluluğunda olduğunu ve dönüşte ondan alındığını savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409}
-
-## Suçu ve dostluğu
-Hukukçular, kalan kölenin suçunun sonsuzluk öncesi suçu gibi olduğunu kabul ederler, çünkü kalıntı durumunda efendisinin mülkiyetinde kalır. Bir kişi haksız yere kasıtlı olarak öldürülürse, intikam zorunludur; kan vasisi mülkü affetmezse bu yükümlülük faydalı mülktür, ya da köle kan mirasçılarına ödemek zorundadır ya da efendisi ona ödemelidir. Ancak bir kişinin veya mülkün bir parçası yok edilirse, her okulun kendi kararı vardır ve bu sorumluluk bölümünde belirtilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1409} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410}
-
-Hukukçular, Al-Abiq'in hâlâ efendisine ait olduğunu kabul etti, bu yüzden fidye ödenir ve ceza kendisine verildi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410}
-
-## Sat
-Anlaşma gereği, sahibi kölesini alıcıya teslim edebiliyorsa abq'ye satabilir. Hakim, geri öder ve mülkiyetten sonra satmak isterse, kalan köleyi satabilir; bu, okullar arasında tutma süresi konusundaki farklılıklara aykırıdır. Kalan mülkün alıcısı satamaz, çünkü mülk yetkisiz kişinin satışını engelleyenlerle kendi mülkü değildir ve sahibi, satışını doğrulayabilecek kişiler tarafından bilinmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410}
-
-## Kalmak yazık ve cevap vermeden önce kurtuluş
-Köle ve ulus içinde kalmak, satılan eşyayı ortadan kaldıran bir kusurdur ve detayları kusur seçeneğindedir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410}
-
-Hukukçular, Rab'bin hizmetkârına olan özgürlüğünün, onu alan kişinin önünde hayatta tutulması halinde geçerli olduğunu oybirliğiyle kabul ederler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410}
-
-## Son dönen için
-Paranın bir kısmını kazanmak, kaybedilen veya kaybedilmiş bir malı bu eylemi yerine getirmek isteyen kişiye verilir. Malikiler, Şafiiler ve Haneliler, paranın yapanın adını verdiği veya azan ile işçinin üzerinde anlaştığı miktar olduğunu savunurlar. Hanbaliler, eğer eşya yasama organının tahmininden (yani bir dinar veya on iki dirhem) azsa, onu geri verenin iki görüşten birine göre hesapladığı miktar olduğunu söyler. Hanefiler, İbn Mas'ud'un bu konudaki raporuna göre, en yüksek tazminatın yasama organının tahmin ettiği miktar olduğunu, yani geri dönüş kısa mesafeden veya daha uzun bir mesafeden olursa kırk dirhem olduğunu savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1410} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1411}
+## Fıtır sadakası onun için
+Hanefilere göre, efendi, kaçmış kölesi için fitre vermemelidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412} Malikîler, Şafîîler ve Hanbelîler ise fitrenin kaçmış köleye de farz olduğunu görürler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1412}
