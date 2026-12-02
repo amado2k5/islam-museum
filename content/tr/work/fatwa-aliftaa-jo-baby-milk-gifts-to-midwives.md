@@ -18,6 +18,10 @@ Soru soran kişi, bir bebek maması ajansı sahibi olduğunu ve hastanelerdeki e
 
 Panel, hediyenin oybirliğiyle tavsiye edildiğini belirterek başladı ve [[person/al-baghawi-al-husayn-ibn-muhammad|Al-Baghawi]] ile [[person/al-nawawi|Al-Nawawi'yi]] alıntıladı. {cite:aliftaa-jo fatwa 3843} Şirket, ürününü yüksek fiyatı nedeniyle diğerlerine karşı avantajsız sadece tanıtma karşılığında ebelere hediye veriyorsa, hediye vermenin ve kabul etmenin yasak olduğunu çünkü bunun rüşvet olarak kabul edildiğini belirtti. {cite:aliftaa-jo fatwa 3843} Eğer sadece kendini tanıtmak için ve kararlarına baskı veya etki olmadan hediye veriyorsa, hediye vermek ve kabul etmek mümkündür. Fetva Konseyi'nin 145 ve 249 sayılı kararlarına atıfta bulunuldu. {cite:aliftaa-jo fatwa 3843}
 
+## Hükmün ayrıntısı
+
+Ve eğer hediyeler, doktora veya onun gibi birine, ücretsiz numune olarak dağıtılmak üzere verilen ilaç ya da gıda örnekleriyse, bunların kabul edilmesi caizdir; çünkü bu bir bağıştır, rüşvet değildir. {cite:aliftaa-jo fatwa 3843} Doktorun kararını etkilemeyen veya bir türü diğerinin önüne geçirmesine sebep olmayan hediye ise sakıncası yoktur, ancak şüpheden kaçınmak için en iyisi bırakmaktır. {cite:aliftaa-jo fatwa 3843} Daire, hediyenin, ürünün diğerlerine karşı bir avantajı olmaksızın ve fiyatı daha yüksekken yalnızca o ürünün tanıtımı karşılığında verilmesi halinde haram olduğunu; ebeler üzerinde baskı kurmayan ve onların kararını etkilemeyen bir tanıtım söz konusuysa caiz olduğunu hükme bağladı. {cite:aliftaa-jo fatwa 3843}
+
 ## Bu albüm hakkında
 
 Ürdün Genel Fetva Dairesi, bu fetvayı 17 Aralık 2023 tarihli web sitesinde 3843 numaralı aliftaa.jo yayımlamıştır. {cite:aliftaa-jo fatwa 3843} Müze, bu metni yayıncısına atfedilen tarihi bir belge olarak kaydetmekte ve herhangi bir fetva verilmemektedir.
