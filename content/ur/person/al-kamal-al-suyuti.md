@@ -2,8 +2,8 @@
 id: person/al-kamal-al-suyuti
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-kamal-al-suyuti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-kamal-al-suyuti.md}
 ---
 ## جائزہ
 الکمال محمد ابن ابی بکر، مصنف جلال الدین السیوطی کے والد۔ وہ دوسرے خلیفہ المستکفی کے امام تھے اور ان کے ساتھ اعلیٰ عہدے پر فائز تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.773-775}

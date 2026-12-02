@@ -2,8 +2,8 @@
 id: place/lyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/lyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/place/lyya.md}
 ---
 ## جائزہ
 وادی لیا، جس کے باشندے اسے چھوٹے l اور ہلکے Y کے ساتھ بولتے ہیں، جیسا کہ الحمدانی نے ذکر کیا ہے۔ اپنے ناول میں، وہ حکیم کی زمین سے سمندر میں بہنے والی وادیوں کے درمیان ظاہر ہوتا ہے۔ {cite:hamdani-akwa-hawali}

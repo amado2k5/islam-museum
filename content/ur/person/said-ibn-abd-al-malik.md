@@ -2,8 +2,8 @@
 id: person/said-ibn-abd-al-malik
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/said-ibn-abd-al-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/said-ibn-abd-al-malik.md}
 ---
 ## جائزہ
 سعید ابن عبد الملك ابن مروان، جنہیں "سعید الخیر" کہا جاتا ہے۔ ابن الخلیفہ [[person/abd-al-malik-ibn-marwan|عبد الملک ابن مروان]] کون ہے [[group/banu-umayya|اموی]]، جنہوں نے ریاضت دکھائی {cite:futuh-buldan-maarif-1407}.

@@ -2,8 +2,8 @@
 id: event/yawm-al-sarara
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yawm-al-sarara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/yawm-al-sarara.md}
 ---
 ## جائزہ
 السرارہ کا دن یثرب میں اسلام سے پہلے بنی عمرو ابن عوف اور بنی اخرات کے درمیان ایک جنگ تھی۔ ابن الاثیر اپنی رپورٹس صفحات 491 سے 496 پر پیش کرتے ہیں۔ {cite:kamil-ibn-al-athir p. 491-496}

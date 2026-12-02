@@ -2,8 +2,8 @@
 id: person/sabiq-al-khwarizmi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sabiq-al-khwarizmi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/sabiq-al-khwarizmi.md}
 ---
 ## Genel Bakış
 Subiq al-Khwarizmi, İbrahim el-İmam'dan kurtarıldı ve el-Mes'udi'ye göre İbrahim Ebu el-Abbas'ın kardeşine hitaben yazılmış vasiyeti ona teslim etti {cite:muruj-al-dhahab p.239-241}.

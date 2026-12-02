@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-abd-al-malik-ibn-said
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-abd-al-malik-ibn-said.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/muhammad-ibn-abd-al-malik-ibn-said.md}
 ---
 ## خلاصہ
 محمد بن عبدالملک بن سعید، ایک وزیر جنہیں المقری نے باوقار، دور، انتہائی پرعزم اور امیر قرار دیا۔ {cite:nafh-tib-maqqari p.337-338}

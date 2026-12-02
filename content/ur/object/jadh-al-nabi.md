@@ -2,8 +2,8 @@
 id: object/jadh-al-nabi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/object/jadh-al-nabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/object/jadh-al-nabi.md}
 ---
 ## جائزہ
 وہ کھجور کا تنا جو پڑتا ہے [[person/muhammad|نبی]] وہ منبر بنانے سے پہلے وعظ کرتے تھے؛ جب وہ منبر چھوڑتے تھے تو انہیں اس کی کمی محسوس ہوتی تھی۔ {cite:samhudi-wafa-al-wafa p.393-394}

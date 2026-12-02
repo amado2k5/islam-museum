@@ -2,8 +2,8 @@
 id: person/aminu-ibrahim-daurawa
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/aminu-ibrahim-daurawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/aminu-ibrahim-daurawa.md}
 ---
 # امینو ابراہیم دوراوا
 
@@ -11,6 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## تعلیم اور کام
 
-داواروا نے 2004 میں کانو کی بائرو یونیورسٹی میں ماس میڈیا کی تعلیم حاصل کی لیکن گریجویٹ نہیں ہو سکے، پھر یونیورسٹی آف بینن کی کانو شاخ میں شامل ہوئے، جسے وہ بھی مکمل نہ کر سکے۔ انہوں نے 2015 سے 2019 تک کانو میں ہسبا کور کی بنیاد رکھی اور قیادت کی — مئی 2019 میں استعفیٰ دے دیا — اور 2023 میں گورنر ابا کبیر یوسف نے انہیں دوبارہ بحال کیا۔ وہ ایک ریڈیو تعلیمی پروگرام "تامبایا مبودین ایلیمی" ⁦("سوال علم کی کنجی ہے")⁩ کی میزبانی کرتے ہیں اور اپنی عوامی ظاہری شکلوں کے لیے جانے جاتے ہیں: 2017 میں انہوں نے کانو کے امیر سانوسی لامیدو سانوسی کو بتایا کہ ان کی کثرت ازدواج کی تجویز قرآن کی خلاف ورزی ہے، اور ان کی قیادت میں کانو حسبا نے ایک ریڈیو اسٹیشن کو "بلیک فرائیڈے" کی اصطلاح استعمال کرنے سے روک دیا۔ {cite:wikipedia-daurawa-en} {cite:wikipedia-daurawa-ha}
+داواراوا نے 2004 میں کانو کی بائرو یونیورسٹی میں ماس کمیونیکیشن کی تعلیم کے لیے داخلہ لیا لیکن گریجویٹ نہ ہو سکے، پھر یونیورسٹی آف بینن کی کانو شاخ میں شامل ہوئے، جسے وہ بھی مکمل نہیں کر سکے۔ انہوں نے 2015 سے 2019 تک کانو میں حسبا کور کی بنیاد رکھی اور قیادت کی — مئی 2019 میں استعفیٰ دے دیا — اس کے بعد گورنر ابو کبیر یوسف نے 2023 میں انہیں دوبارہ بحال کیا۔ وہ ایک ریڈیو تعلیمی پروگرام "سوال علم کی کنجی ہے" کے عنوان سے میزبان ہیں اور اپنی عوامی تقریبات کے لیے جانے جاتے ہیں: 2017 میں، کانو کے امیر سانوسی نے لامیدو سانوسی کو بتایا کہ ان کی کثرت ازدواج کی تجویز قرآن کی خلاف ورزی ہے، اور ان کی قیادت میں کانو حسبا نے ایک ریڈیو اسٹیشن کو "بلیک فرائیڈے" کی اصطلاح استعمال کرنے سے روک دیا۔ {cite:wikipedia-daurawa-en} {cite:wikipedia-daurawa-ha}
 
 انگریزی مضمون کا متن ذاتی طور پر دراوا کو "انتہائی طاقتور ازلا گروپ الازالہ کے تحت فرسٹ ایڈ گروپ کے تحت رکھتا ہے،" اور جنونی مضمون میں وہی بیان تقریبا ایک جیسے الفاظ کے ساتھ دہرایا گیا ہے؛ سنی اور ملائی اقدار صرف اس انفوباکس پر انحصار کرتی ہیں جو انگریزی مضمون میں ذکر نہیں کیا گیا ⁦(سنی نام، مالکی فقہ)⁩ جو ویکی ڈیٹا سے "سنی اسلام" کی قدر رکھتا ہے، جو کسی قانونی مکتبہ فکر یا اپنے عقیدے کے کسی متن کا ذکر نہیں کرتا۔ {cite:wikipedia-daurawa-en} {cite:wikipedia-daurawa-ha} {cite:wikidata-daurawa}

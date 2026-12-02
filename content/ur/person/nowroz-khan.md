@@ -2,8 +2,8 @@
 id: person/nowroz-khan
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/nowroz-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/nowroz-khan.md}
 ---
 
 نواب نوروز ⁦(نوروز)⁩ خان — دادا نوروز، بلوچ کے "نوروز کے جد اجداد" — کلات خانیت کے جہلوان میں زرزکزئی ⁦(زہری)⁩ قبیلے کے رہنما تھے، اور 1958–60 میں بلوچ بغاوت کے رہنما تھے۔ ان کی پیدائش کا صحیح سال معلوم نہیں: انگریزی مضمون کے آغاز میں "1868؟" لکھا ہے۔، اور اس کا متن صرف یہ ظاہر کرتا ہے کہ وہ 1860 یا 1870 کی دہائی میں پیدا ہوئے، اور ویکی ڈیٹا میں 1874 درج ہے، جو اس کے آرکائیوز میں درج سال ہے۔ یقینی بات یہ ہے کہ 1958 میں وہ ایک بزرگ شخص تھے، اپنے ملک کی سب سے اہم قبائلی شخصیت، جو جہالوان پہاڑوں میں زیادہ تر خانہ بدوش قوم کی قیادت کر رہے تھے۔ {cite:wikipedia-nowroz-khan-en} {cite:wikidata-nowroz-khan}

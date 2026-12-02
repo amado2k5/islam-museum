@@ -2,8 +2,8 @@
 id: person/aisha-al-makkiyya
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/aisha-al-makkiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/aisha-al-makkiyya.md}
 ---
 ## Resumen
 A'isha al-Makkiyya fue una mujer devota de [[place/mecca|La Meca]] que frecuentaba [[person/al-fudayl-ibn-iyad|al-Fudayl ibn Iyad]], como [[person/ibn-al-jawzi|Ibn al-Jawzi lo indica]] Baile [[work/sifat-al-safwa|Sifat al-Safwa]]. {cite:sifat-al-safwa-tartusi-2012 p.402}

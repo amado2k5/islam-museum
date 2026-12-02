@@ -2,8 +2,8 @@
 id: question/what-is-hadith
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/question/what-is-hadith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/question/what-is-hadith.md}
 ---
 ## Jawaban singkatnya
 Hadis nabi adalah apa yang disampaikan Nabi sebagai firman, tindakan, atau perjanjian. Bagi umat Islam, ini adalah sumber legislasi kedua setelah Al-Qur'an.

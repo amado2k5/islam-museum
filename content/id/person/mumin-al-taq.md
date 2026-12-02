@@ -2,8 +2,8 @@
 id: person/mumin-al-taq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/mumin-al-taq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/person/mumin-al-taq.md}
 ---
 ## Ringkasan
 Abu Ja'far Muhammad ibn al-Nu'man al-Ahwal, yang menetap di Taq al-Mahamal di Kufa, dijuluki 'iblis benteng' di kalangan rakyat biasa dan 'mukmin benteng' di kalangan pengikutnya. Ibn al-Nadim menyebutnya sebagai salah satu sahabat [[person/jafar-al-sadiq|Jaafar al-Sadiq]], dan diceritakan bahwa ia bertemu Zayd ibn Ali Zayn al-Abidin dan belajar bersamanya di Imamat. {cite:fihrist-ibn-al-nadim p. 532}

@@ -2,8 +2,8 @@
 id: person/burtuqiz-yusuf-ibn-muhammad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/burtuqiz-yusuf-ibn-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/burtuqiz-yusuf-ibn-muhammad.md}
 ---
 ## جائزہ
 برتقیز، جس کا نام یوسف بن محمد بن سلیمان بن عبداللہ تھا، ابو المحسن اور نساء الزغوانی کے بیٹے تھے، جو تیونس کے زغوان کے ایک حنفی فقیہ تھے۔ انسائیکلوپیڈیا میں ذکر ہے کہ وہ فقہ کے اصولوں کے عالم تھے، تحریر کی حدود پر توجہ دیتے تھے اور ماہر تصانیف لکھتے تھے۔ {cite:mawsuat-a3lam-ulama-adaba p.289}

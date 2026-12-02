@@ -2,8 +2,8 @@
 id: person/sayah-al-sindi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sayah-al-sindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/sayah-al-sindi.md}
 ---
 ## جائزہ
 صیہ السندی، سندھ کے ایک رہنما۔ ان کی رپورٹ خلافت کے دوران اہواز کی فتح کے سیاق و سباق میں آتی ہے [[person/umar-ibn-al-khattab|عمر ابن الخطاب]] {cite:umayyad-birth-to-fall-2006 p. 111}.

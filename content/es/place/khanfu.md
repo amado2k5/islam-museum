@@ -2,8 +2,8 @@
 id: place/khanfu
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/khanfu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/place/khanfu.md}
 ---
 ## Visión general
 Khanfou es una ciudad situada en el extremo de China, a ocho días de viaje desde Khanku. Al-Idrisi dice que la describirá en la décima parte. {cite:nuzhat-al-mushtaq-2002 p.85}

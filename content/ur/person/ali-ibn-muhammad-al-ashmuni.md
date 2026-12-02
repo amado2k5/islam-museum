@@ -2,8 +2,8 @@
 id: person/ali-ibn-muhammad-al-ashmuni
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ali-ibn-muhammad-al-ashmuni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ali-ibn-muhammad-al-ashmuni.md}
 ---
 ## جائزہ
 علی ابن محمد ابن عیسیٰ ابن یوسف الاشمونی القاہری قاہرہ میں ایک شافعی فقیہ تھے۔ {cite:mawsuat-a3lam-ulama-adaba}

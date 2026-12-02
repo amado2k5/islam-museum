@@ -2,8 +2,8 @@
 id: person/ahmad-ibn-harun-al-bardiji
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ahmad-ibn-harun-al-bardiji.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/ahmad-ibn-harun-al-bardiji.md}
 ---
 ## Visión general
 Ahmad ibn Harun ibn Ruh, Abu Bakr al-Bardiji, es uno de los narradores de hadiz más fiables. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}. Al-Zarkali menciona su muerte en el año 301 H, que corresponde al 914 d.C., pero no menciona su año de nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.

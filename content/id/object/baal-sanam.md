@@ -2,8 +2,8 @@
 id: object/baal-sanam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/object/baal-sanam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/object/baal-sanam.md}
 ---
 ## Ikhtisar
 Sebuah patung Baal di kota [[place/baalbek|Baalbek]], di wilayah Damaskus, di wilayah Sneir. Al-Mas'udi menunjukkan bahwa inilah patung yang disebutkan dalam ayat atribut, [[passage/quran-37-125|Soft 125]]. {cite:muruj-al-dhahab p.554}

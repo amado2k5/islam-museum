@@ -2,8 +2,8 @@
 id: person/safa-al-din-isa-al-bandanijy
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/safa-al-din-isa-al-bandanijy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/safa-al-din-isa-al-bandanijy.md}
 ---
 ## جائزہ
 ابو الہدا صفہ الدین عیسیٰ ابن جلال الدین موسیٰ البندنجی القادری النقشبندی البغدادی۔ بغداد کے صوفی عالم، قادری اور نقشبندی دونوں سلسلوں سے، اور ان کا نام بندنیجن کے نام پر رکھا گیا {cite:mawsuat-a3lam-ulama-adaba}.

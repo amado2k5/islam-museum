@@ -2,8 +2,8 @@
 id: person/al-dai-ibn-zuray
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-dai-ibn-zuray.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-dai-ibn-zuray.md}
 ---
 ## جائزہ
 الداعی ابن ابی السعود ابن الزورعی ابن العباس ابن المکرم الحمدانی، جو بنی الزرعی کی طرف سے مقرر کیے گئے پہلے شخص تھے، اور بنی سلیمی کے بعد اقتدار کو دوبارہ متحد کرنے والے پہلے شخص تھے۔ {cite:tarikh-ibn-khaldun-ibar}

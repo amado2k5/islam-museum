@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-abd-al-malik-ibn-said
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/muhammad-ibn-abd-al-malik-ibn-said.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/muhammad-ibn-abd-al-malik-ibn-said.md}
 ---
 ## Özet
 Muhammed bin Abdülmelik bin Saeed, Al-Maqri'nin saygın, mesafeli, yüksek motivasyonlu ve zengin olarak bahsettiği bir bakan. {cite:nafh-tib-maqqari p.337-338}

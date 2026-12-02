@@ -2,8 +2,8 @@
 id: group/zughba-arabs
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/zughba-arabs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/group/zughba-arabs.md}
 ---
 ## جائزہ
 فلف ایک شاخ ہے [[group/banu-hilal|بنی ہلال]] ابن عامر۔ ابن خلدون کہتے ہیں کہ ان کے آبائی علاقے زانتا کی زمینوں میں تھے، اور وہ کئی قوموں میں شامل تھے۔ {cite:tarikh-ibn-khaldun-ibar}

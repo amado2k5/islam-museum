@@ -2,8 +2,8 @@
 id: person/sabiq-al-khwarizmi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/sabiq-al-khwarizmi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/sabiq-al-khwarizmi.md}
 ---
 ## Visión general
 Sabiq al-Khwarizmi fue un liberto de Ibrahim el Imán, a quien entregó el testamento dirigido al hermano de Ibrahim, Abu al-Abbas, según al-Mas'udi {cite:muruj-al-dhahab p.239-241}.

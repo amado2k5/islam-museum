@@ -2,8 +2,8 @@
 id: person/badr-al-din-al-baali
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/badr-al-din-al-baali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/badr-al-din-al-baali.md}
 ---
 ## جائزہ
 محمد ابن علی ابن احمد بن عمر بن یعالہ، ابو عبداللہ، جنہیں بدرالدین البالی کہا جاتا ہے، بعلبک کے حنبلی شیخ تھے، اور انہوں نے اس علاقے میں قانونی فیصلے جاری کیے۔ الزرکلی ان کی وفات کو 778 ہجری ⁦(1376 عیسوی)⁩ میں بیان کرتے ہیں، بغیر اس کی پیدائش کا سال بتائے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 286}.

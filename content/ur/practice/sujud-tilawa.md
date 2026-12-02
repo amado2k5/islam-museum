@@ -2,8 +2,8 @@
 id: practice/sujud-tilawa
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/practice/sujud-tilawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/practice/sujud-tilawa.md}
 ---
 ## جائزہ
 سجدہ عاجزی ہے، یعنی خود کو نیچے کرنا، اور پیشانی زمین پر رکھنا؛ اور شریعت نے اسے نماز کے معروف حصے اور اس جیسے دیگر حصوں کے لیے مخصوص رکھا ہے—قرآن کی سجدہ اور شکرگزاری کی سجدہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}

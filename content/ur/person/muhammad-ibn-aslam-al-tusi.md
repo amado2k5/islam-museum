@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-aslam-al-tusi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-aslam-al-tusi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/muhammad-ibn-aslam-al-tusi.md}
 ---
 ## جائزہ
 محمد ابن اسلم بن سلیم بن یزید ابو الحسن الکندی سے وصیت کے لحاظ سے، وہ حدیث کے حفظ کرنے والوں میں سے تھے۔ الزرکلی نے اپنی وفات 242 ہجری، 856 عیسوی میں بیان کی اور ان کے سال پیدائش کے لیے صفر چھاپے، یعنی ان کا کوئی نام معلوم نہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 34}.

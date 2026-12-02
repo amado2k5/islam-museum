@@ -2,8 +2,8 @@
 id: person/al-hasan-ibn-ali-al-jawhari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-hasan-ibn-ali-al-jawhari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/al-hasan-ibn-ali-al-jawhari.md}
 ---
 ## Genel Bakış
 El-Hasan bin Ali bin Muhammed, Ebu Muhammed el-Cevahiri, hadis âlimiydi. El-Zerkali, dünyadaki aktarımın zirvesinin ona ulaştığını söylediğini belirtir. Ailesi aslen Şiraz'dandı; Bağdat'ta yaşadı ve öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.

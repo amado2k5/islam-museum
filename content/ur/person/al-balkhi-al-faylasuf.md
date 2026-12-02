@@ -2,8 +2,8 @@
 id: person/al-balkhi-al-faylasuf
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-balkhi-al-faylasuf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-balkhi-al-faylasuf.md}
 ---
 ## جائزہ
 البلخی فلسفی، وہ شخص جس سے الرازی نے فلسفہ سیکھا۔ وہ بلخ سے تھا، ملک بھر میں وسیع سفر کیا، اور فلسفہ اور قدیم علوم کا اچھا علم رکھتا تھا۔ {cite:fihrist-ibn-al-nadim p.416}

@@ -2,8 +2,8 @@
 id: place/qasr-al-numan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/qasr-al-numan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/place/qasr-al-numan.md}
 ---
 ## Genel Bakış
 Qasr Al-Numan, içinde bulunan bir saraydır [[place/basra|Basra]], bu hüküm, ölümünden sonra Al-Madar ile Rabi'a arasında hüküm süren Al-Nu'man bin Sahban Al-Rasbibi'ye aitti. [[person/yazid-ibn-muawiya|Yezid bin Muaviye]]. {cite:futuh-buldan-maarif-1407}

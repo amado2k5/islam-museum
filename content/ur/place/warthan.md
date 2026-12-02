@@ -2,8 +2,8 @@
 id: place/warthan
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/warthan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/place/warthan.md}
 ---
 ## جائزہ
 ورتان آذربائیجان کا ایک شہر ہے، جس کا ایک پل واہش اور ارشاف پلوں سے مشابہت رکھتا ہے جو بابک کے دور میں بنائے گئے تھے۔ یہ مروان بن محمد نے تعمیر کیا تھا، جنہوں نے اس کی زمین اور قلعہ کو بحال کیا، اور یہ ان کی ملکیت بن گیا۔ {cite:futuh-buldan-maarif-1407}

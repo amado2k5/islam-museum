@@ -2,8 +2,8 @@
 id: person/nowroz-khan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/nowroz-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/nowroz-khan.md}
 ---
 
 Nawab Nowruz (Nowruz) Han — Dada Nowruz, Belucların "Nowruz'un atası" — Kalat Hanlığı'ndaki Jahalwan'daki Zarzakzai (Zuhri) kabilesinin lideri ve 1958–60 yıllarında Beluc isyanının lideriydi. Doğum yılı tam olarak bilinmemektedir: İngilizce makalenin başında "1868?" deniyor., ve metni sadece 1860'lar veya 1870'lerde doğduğunu belirtir, Wikidata ise arşivlerinde listelenen yıl olan 1874'ü listeler. Kesin olan şu ki, 1958'de yaşlı bir adam, ülkesinin en önemli kabile figürü olarak Jahalwan Dağları'nda çoğunlukla göçebe bir halka liderlik ediyordu. {cite:wikipedia-nowroz-khan-en} {cite:wikidata-nowroz-khan}

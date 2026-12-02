@@ -2,8 +2,8 @@
 id: person/abu-ali-al-thaqafi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abu-ali-al-thaqafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/abu-ali-al-thaqafi.md}
 ---
 ## Özet
 Muhammed bin Abdülvahhab bin Abdülrahman el-Türkfi el-Nasaburi, Ebu Ali'nin öğretmeniydi; fıkıh, teoloji, vaaz, takvayı ve aklı birleştiren saygın bir imamdı. Ebu Abdullah el-Nasaburi'nin öğretmeniydi. Yaşlılığında bilgi aradı, Nişapur'da tasavvufun ortaya çıkışına tanık oldu ve Sufiler hakkında geniş çapta konuştu.

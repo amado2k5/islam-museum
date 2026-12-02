@@ -2,8 +2,8 @@
 id: object/samsama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/object/samsama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/object/samsama.md}
 ---
 ## Özet
 Kılıç [[person/amr-ibn-madikarib|Amr bin Maad Karab]] Ünlü olan El-Zubeydi. Onu Mehdi'ye Musa el-Hadi'ye verdi. {cite:muruj-al-dhahab p.323-324}

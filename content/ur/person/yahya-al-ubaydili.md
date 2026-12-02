@@ -2,8 +2,8 @@
 id: person/yahya-al-ubaydili
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yahya-al-ubaydili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/yahya-al-ubaydili.md}
 ---
 ## جائزہ
 یحییٰ ابن الحسن بن جعفر الحجہ ابن عبید اللہ العراج ابن الحسین الاصغر ابن زین العابدین السجاد، ابو الحسین العبیدلی العاققی، جنہیں الزرکالی نے نسب شناس اور مورخ قرار دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. الزرکلی نے اپنی عمر 214 ہجری ⁦(829 عیسوی)⁩ سے 277 ہجری ⁦(890 عیسوی)⁩ تک چھپائی ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.

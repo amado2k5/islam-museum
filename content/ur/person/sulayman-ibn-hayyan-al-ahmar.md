@@ -2,9 +2,9 @@
 id: person/sulayman-ibn-hayyan-al-ahmar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sulayman-ibn-hayyan-al-ahmar.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/sulayman-ibn-hayyan-al-ahmar.md}
 ---
 ## خلاصہ
 ابو خالد سلیمان ابن حیان الاحمر ایک مترجم تھے جو اپنے منتخب ساتھیوں کو انتہائی خلوص سے مشورہ دیتے تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ نمبر 500، سیریل 501، صفحہ 142 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/142}

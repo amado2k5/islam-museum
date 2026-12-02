@@ -2,8 +2,8 @@
 id: person/sabiq-al-khwarizmi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sabiq-al-khwarizmi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/sabiq-al-khwarizmi.md}
 ---
 ## جائزہ
 صبیق الخوارزمی کو ابراہیم امام سے آزاد کرایا گیا اور انہیں وہ وصیت دی گئی جو ابراہیم ابو العباس کے بھائی کے نام پر تھی، جیسا کہ المسعودی نے بتایا {cite:muruj-al-dhahab p.239-241}.

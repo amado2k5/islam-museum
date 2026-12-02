@@ -2,8 +2,8 @@
 id: person/abul-qasim-al-ismaili
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abul-qasim-al-ismaili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abul-qasim-al-ismaili.md}
 ---
 ## خلاصہ
 اسماعیل ابن محمد ابن اسماعیل ابن امام ابو بکر احمد بن ابراہیم الاسماعیل، امام ابو القاسم، الجرجان کے معاشرے سے تعلق رکھتے تھے، جو علم، فضیلت اور قیادت کے خاندان سے تعلق رکھتے تھے۔ وہ ایک عظیم رہنما اور عالم تھے، جو سمجھ، علم اور تقویٰ کے ساتھ تبلیغ کرتے تھے، تبلیغ، تنظیم اور نثر میں ماہر تھے۔ وہ سن 477 میں، یا بعض کے مطابق چھٹے سال میں، جرجان میں پیدا ہوئے۔ انہوں نے اپنے آباؤ اجداد ابو الاعلیٰ اور ابو بکر الساجیوں سے قانون کی تعلیم حاصل کی، اور اپنے والد و چچا المفاض حمزہ السحمی اور جج ابو عمر البسطمی سے بھی تعلیم حاصل کی۔

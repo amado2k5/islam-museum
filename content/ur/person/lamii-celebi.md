@@ -2,8 +2,8 @@
 id: person/lamii-celebi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/lamii-celebi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/lamii-celebi.md}
 ---
 ## خلاصہ
 لامی چلبی: عثمانی شاعر، جو برسا میوزیم کے ریکارڈ میں منسلک ہے۔ بائبل کے ریکارڈ میں ان کی زندگی 1473 سے 1532 کے درمیان درج ہے۔ {cite:biblissima Q10897}

@@ -2,9 +2,9 @@
 id: person/umar-al-sufi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/umar-al-sufi.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/umar-al-sufi.md}
 ---
 ## Resumen
 Umar al-Sufi cruzó los desiertos solo y pidió perdón a su maestro lloroso. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] se dirige a él mencionándole en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], edición impresa 507, secuencia 508, en las páginas 144 y 145. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}
