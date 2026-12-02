@@ -1,23 +1,25 @@
 ---
 id: concept/shabb
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/shabb.md}
 ---
 
 ## الماهية
-قال ديسقوريدوس أصناف الشب كثيرة، والداخل منها في علاج الطب ثلاثة، المشقق والرطب والمدحرج، فالمشقق هو اليماني، وهو أبيض إلى صفرة قابض فيه حموضة وكأنه فقاح الشب، ويوجد صنف حجري لا قبض فيه عند الذوق وليس هو من قبيل الشب {cite:canon-ibn-sina-print-v1 p.676}
+قال الديوسكوريدس إن أنواع الشاب كثيرة وأن من يدخل العلاج الطبي ثلاثة: الشق، الرطب، والملفوف؛ والشق هو اليمني، الأبيض باتجاه الأصفر، قابض بحموضة، كزهرة الشاب؛ ونوع صخري لا يصاب بالطعم، وهو ليس من نوع الشاب {cite:canon-ibn-sina-print-v1 p.676}
 
 ## الطبع
-حار يابس في الثانية {cite:canon-ibn-sina-print-v1 p.676}
+حار وجاف من الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.676}
 
 ## الأفعال والخواص
-فيه منع وتجفيف، وينفع نزف كل دم، ويمنع سيلان الفضول وانصبابها، وقبضه أكثر من قبض الباذاورد {cite:canon-ibn-sina-print-v1 p.676}
+له القدرة على كبح الدم والتجفيف، ويفيد تدفق كل دم، ويمنع تدفق وصب الفائضيات؛ قابضه أكبر من قابض البادهاورد {cite:canon-ibn-sina-print-v1 p.676}
 
 ## الزينة
-مع ماء الزفت على الحزاز والقمل والبحر وصنان الإبط {cite:canon-ibn-sina-print-v1 p.676}
+مع ماء القطران على القمل والقمل والبير ورائحة الإبط {cite:canon-ibn-sina-print-v1 p.676}
 
 ## الجراح والقروح
-مع دردي الخمر عفصا للقروح العسرة والمتأكلة، وللأكلة وحرق النار {cite:canon-ibn-sina-print-v1 p.676}
+مع بقايا النبيذ يعمل كمرسى بلوط للقرحات الصعبة والمؤكلة، ولتناول القرحة وحروق النار {cite:canon-ibn-sina-print-v1 p.676}
 
 ## أعضاء الرأس
-طبيخه نافع إذا تمضمض به من وجع الأسنان {cite:canon-ibn-sina-print-v1 p.676}
+غلي الطعم مفيد عند الغرغرة لعلاج ألم الأسنان {cite:canon-ibn-sina-print-v1 p.676}

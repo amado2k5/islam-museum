@@ -1,17 +1,18 @@
 ---
 id: concept/people-of-the-heights-and-the-scales
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/people-of-the-heights-and-the-scales.md}
 ---
 ## موجز
-يعرض الشعراوي حساب الميزان كما ورد في سورة الأعراف، فيقول إن من ثقلت موازينه فهو المفلح، ومن خفت موازينه فهو الذي خسر نفسه {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
+يقدم الشعروي الحساب بالقشور كما يظهر في الأعراف. من تكون حراشفه ثقيلة مزدهرة، ومن كانت حراشفه خفيفة فقد فقد نفسه {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## أصحاب الأعراف
-يذكر الشعراوي أن أصحاب الأعراف هم الذين تساوت حسناتهم وسيئاتهم، وأن القرآن لم يقل ذلك صراحة إلا بالإشارة، ولكن مغفرة الله تسبق غضبه، فيُخبر عن المغفرة لهم {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
+## شعب المرتفعات
+يرى أن أهل المرتفعات هم من تساوي أعمالهم الصالحة والسيئة. القرآن لا يقول ذلك صراحة، لكن مغفرة الله تسبق غضبه، فيبلغ عن الغفران لهم {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## الحساب بالتسجيل
-يرى أن حساب الله ليس بالعلم وحده بل بالتسجيل الواضح، ويقول إن الإنسان يقرأ كتابه بنفسه، ويستشهد بآية الإسراء {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1232} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
+## المحاسبة حسب السجل
+ويرى أن حساب الله ليس بالمعرفة فقط بل بسجل واضح، وأن كل شخص يقرأ كتابه الخاص، مستشهدا بآية إسرائيل {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1232} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
 ## ما لم يُراجع بعد
-تفسير أصحاب الأعراف قراءة الشعراوي، ولم يُراجع في كتب التفسير، ولا الرأي الأكاديمي، ولا غير أهل السنة.
+هذه القراءة لشعب المرتفعات هي قراءة الشعاري ولم تقارن مع كتب التفسير. لم يتم التحقق من الرأي الأكاديمي وأي وجهة نظر غير سنية.

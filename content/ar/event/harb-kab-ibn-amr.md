@@ -1,16 +1,17 @@
 ---
 id: event/harb-kab-ibn-amr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/harb-kab-ibn-amr.md}
 ---
-## موجز
-حرب بين بني جحجبا من الأوس وبني مازن بن النجار من الخزرج، بحسب ابن الأثير. {cite:kamil-ibn-al-athir p.488-489}
+## نظرة عامة
+حرب بين بني جهجابة من العوس وبني مازين بن النجار من الخزرج، بحسب ابن الأثير. {cite:kamil-ibn-al-athir p.488-489}
 
 ## السبب
-تزوج كعب بن عمرو المازني امرأة من بني سالم فكان يختلف إليها. فأمر [[person/uhayha-ibn-al-julah|أحيحة بن الجلاح]]، سيد بني جحجبا، جماعة فرصدوه وقتلوه. {cite:kamil-ibn-al-athir p.488-489}
+كان كعب بن عمرو المزيني قد تزوج امرأة من بني سليم، وكان يزورها. [[person/uhayha-ibn-al-julah|أحياء بن الجولة]]، سيد بني جهجابة، أرسل مجموعة تنتظره وقتلوه. {cite:kamil-ibn-al-athir p.488-489}
 
 ## القتال
-استعد عاصم بن عمرو، أخو القتيل، بقومه وأعلم بني جحجبا بالحرب. فالتقوا بالرحابة واقتتلوا قتالاً شديداً، فانهزمت جحجبا وانهزم معهم أحيحة. وأدرك عاصم أحيحة وقد دخل حصنه فرماه بسهم، وقتل أخاً له. {cite:kamil-ibn-al-athir p.488-489}
+عاصم بن عمرو، شقيق المقتول، استعد مع شعبه وأخبر بني جهجابة عن الحرب. التقيا في الرحبة وقاتلوا بشراسة؛ هزم الججابة، وفر أحيحة معهم. لحق عاصم بأحيحة عندما دخل حصنه، وأطلق عليه سهما وقتل أحد أخيه. {cite:kamil-ibn-al-athir p.488-489}
 
-الطرفان هما [[group/al-aws|الأوس]] و[[group/al-khazraj|الخزرج]].
+كان الطرفان هما [[group/al-aws|ذا أوز]] و [[group/al-khazraj|الخزراج]].

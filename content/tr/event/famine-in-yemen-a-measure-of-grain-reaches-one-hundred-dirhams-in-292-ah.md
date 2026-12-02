@@ -2,12 +2,12 @@
 id: event/famine-in-yemen-a-measure-of-grain-reaches-one-hundred-dirhams-in-292-ah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/famine-in-yemen-a-measure-of-grain-reaches-one-hundred-dirhams-in-292-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/famine-in-yemen-a-measure-of-grain-reaches-one-hundred-dirhams-in-292-ah.md}
 ---
 
-## Özet
-Yemen'de insanlar şiddetli bir kuraklık yaşadı; bir servis gemisinin maliyeti yüz kırk sekiz dirhem ulaştı, köyler yıkıldı ve insanlar birbirini yedi.
+## Genel Bakış
+Yemen şiddetli bir kıtlıkla sarsıldı. Servis ücreti yüz kırk sekiz dirhem çıktı, köyler yıkıldı ve insanlar birbirini yedi.
 
 ## Detaylar
-Yemen'de insanlar şiddetli bir kıtlık yaşadı, sevkiyat yüz kırk sekiz dirhem ulaştı. O dönemde döviz kuru dinar başına yüz yirmi dirhem idi. Arpa bir kamyondan azdı ve mısır da üretiliyordu. Köyler yıkıldı, insanlar birbirini yedi ve bundan daha büyük bir kıtlık olduğu belirtilmedi.
+Yemen halkı şiddetli bir kıtlıkla sarsıldı. Mekiğin fiyatı yüz kırk sekiz dirhem oldu ve son kelime ölçümde belirsiz kalan küçük bir bölümdü; o gün yapılan değişim ise yazılı bir dinara karşı yüz yirmi dirhem oldu. Arpa ve mısırın fiyatı mekikten daha düşüktü. Köyler yıkıldı, insanlar birbirini yedi ve yazar daha büyük bir kıtlık kaydetmediğini söylüyor. Tarih, kayıt dizisinden türetilir: bu sayfada 292 Hicri yolculuğunun olaylarını takip eder.

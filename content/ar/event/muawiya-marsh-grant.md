@@ -1,14 +1,15 @@
 ---
 id: event/muawiya-marsh-grant
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/muawiya-marsh-grant.md}
 ---
-## موجز
-يروي البلاذري في «فتوح البلدان» أن الجزيرة بين النهرين كانت سبخة، فأقطعها [[person/muawiya-ibn-abi-sufyan|معاوية]] أحد بني أخوته. فلما قدم الفتى لينظر إليها أمر [[person/ziyad-ibn-abi-sufyan|زياد]] بالماء فأُرسل فيها. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلذوري في "فتوح البلدان" أن الجزيرة بين النهرين كانت مستنقعا مالحا، و [[person/muawiya-ibn-abi-sufyan|معاوية]] منحه لأحد أبناء أخيه. عندما جاء الشاب لينظر إليه، [[person/ziyad-ibn-abi-sufyan|زياد]] أمر بإرسال الماء إليه. {cite:futuh-buldan-maarif-1407}
 
 ## الشراء
-قال الفتى إن أمير المؤمنين أقطعه بطيحة لا حاجة له فيها. فاشتراها زياد منه بمائتي ألف درهم، وحفر أنهارها وأقطع منها. {cite:futuh-buldan-maarif-1407}
+قال الشاب إن قائد المؤمنين منحه مستنقعا لا يحتاجه إليه. اشترى زياد الأرض منه مقابل مئتي ألف درهم، وحفر مجاريها ومنح منها أراض. {cite:futuh-buldan-maarif-1407}
 
 ## المكان والتاريخ
-تذكر بيانات الصفحة أن الحدث وقع قرب [[place/basra|البصرة]]. لا يوجد تاريخ للحادثة في البيانات، ولا رقم صفحة، ويحتاج ذلك إلى مصدر إضافي.
+تضع بيانات الصفحة الحدث بالقرب من [[place/basra|البصرة]]. لا يوجد تاريخ للحدث مذكور في البيانات، ولا يوجد رقم صفحة؛ وهذا يحتاج إلى مصدر إضافي.

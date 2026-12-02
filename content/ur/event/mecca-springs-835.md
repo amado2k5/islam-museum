@@ -2,13 +2,14 @@
 id: event/mecca-springs-835
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mecca-springs-835.md}
 ---
-## خلاصہ
-«شذرات الذہب» بیان کرتی ہے کہ سنہ 835ھ میں [[place/mecca|مکہ]] کے چشمے جاری کیے گئے یہاں تک کہ وہ شہر میں داخل ہوئے۔ اس کے نتیجے میں باب المعلیٰ کے حوض پانی سے بھر گئے، وہ صفا اور سوق اللیل سے گزرے، اور ان کا فائدہ عام ہوا۔ {cite:shadharat-dhahab p. 222}
+## جائزہ
+"گولڈن گلاس" رپورٹ میں ذکر ہے کہ ذرائع [[place/mecca|مکہ]] یہ 835 ہجری میں منتقل کیا گیا اور بالآخر شہر تک پہنچ گیا۔ باب المعلا کے حوض اس سے بھر گئے، اور پانی صفا اور نائٹ مارکیٹ سے گزرتا رہا، جس سے عمومی فائدہ ہوا۔ {cite:shadharat-dhahab p. 222}
 
-## ماخذ کیا کہتا ہے
-بیانات میں یہ نام نہیں کہ چشمے کس نے جاری کیے، نہ ان کے پانی کا سرچشمہ، نہ کام کی لاگت۔ اس کے لیے مزید ماخذ درکار ہے۔
+## ماخذ کس چیز کا حوالہ دیتا ہے
+اعداد و شمار میں یہ واضح نہیں کیا گیا کہ یہ ذرائع کون لائے، پانی کہاں سے آیا، یا اس کی قیمت کیا تھی۔ لہٰذا، ایک اضافی ماخذ کا حوالہ دینا ضروری ہے۔
 
 ## تاریخ
-سنہ 835ھ، اور اس کا عیسوی مقابل ⁦(تقریباً 1431–1432ء)⁩ اخذ کردہ تبدیلی ہے۔ {cite:shadharat-dhahab p. 222}
+سال 835 ہجری، جس کا اندازہ 1431 سے 1432 عیسوی کے درمیان ہے۔ {cite:shadharat-dhahab p. 222}.

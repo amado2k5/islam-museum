@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-conjunction-time-by-the-minutes-method
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-conjunction-time-by-the-minutes-method.md}
 ---
 ## موجز
-يصف البتاني مذهباً آخر لمعرفة وقت الاجتماع بالدقائق، وهو أن يُضرب ساعات الاجتماع المعتدلة من بعد انتصاف النهار في دقيقتين ونصف، فإن بلغ ثلاثين دقيقة فالاجتماع نصف الليل، وإن كان أقل فهو قبل نصف الليل، وإن كان أكثر فبعده. {cite:zij-sabi-nallino-byblion p.145}.
+يصف البطاني طريقة أخرى لإيجاد وقت الاقتران، بالدقائق: الاقتران المتساوي بعد الظهر يضرب في دقيقتين ونصف. إذا كان حاصل الضرب ثلاثين دقيقة، يكون الاقتران عند منتصف الليل؛ وإذا كان أقل يكون قبل منتصف الليل، وإذا كان أكثر فهو بعد ذلك. {cite:zij-sabi-nallino-byblion p.145}.
 
-## تحويل الدقائق إلى درج
-تُعامل الدقائق الناتجة كأنها درج، والثواني كأنها دقائق، ثم تُعرف أزمان ساعات النهار والليل، فإن كانت الدرج أقل من أزمان ساعات النهار فالاجتماع نهاراً، وتُقسم على سدس أزمان ساعات النهار لإخراج الساعات الزمانية بعد انتصاف النهار. {cite:zij-sabi-nallino-byblion p.145}.
+## تحويل الدقائق إلى درجات
+تعامل الدقائق الناتجة كدرجات والثواني كدقائق؛ ثم يتم إيجاد أوقات ساعات النهار والليل. إذا كانت الدرجات أقل من ضرب ساعات النهار الساعة يكون الاقتران حسب النهار، ويتم تقسيم النتيجة على سدس أوقات النهار لإعطاء الساعات الموسمية بعد الظهر. {cite:zij-sabi-nallino-byblion p.145}.

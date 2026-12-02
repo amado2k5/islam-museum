@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-split-into-longitude-and-latitude
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-parallax-split-into-longitude-and-latitude.md}
 ---
 ## خلاصہ
-البتانی دائرۂ ارتفاع کے اختلافِ منظر کو دو زاویوں میں بانٹتے ہیں: طول کا زاویہ اور عرض کا زاویہ۔ ہر ایک کا وتر لے کر اختلافِ منظر سے ضرب دیتے ہیں اور ساٹھ پر تقسیم کرتے ہیں، تو طول اور عرض میں اختلافِ منظر نکلتا ہے۔ {cite:zij-sabi-nallino-byblion p.119}۔
+لائنر بلندی کے دائرے میں پیرالیکس کو دو زاویوں میں تقسیم کرتا ہے: طول بلد زاویہ اور عرض البلد زاویہ۔ وہ ہر ایک کا کورڈ لیتا ہے، اسے نظریاتی فرق سے ضرب دیتا ہے، اور ساٹھ سے تقسیم کرتا ہے، جس سے کراس سیکشن کو طول بلد اور عرض البلد کے فرق سے منظر ملتا ہے۔ {cite:zij-sabi-nallino-byblion p.119}.
 
-## کون سا اختلاف لگایا جائے
-وہ کہتے ہیں کہ طول میں اختلافِ منظر چاند کے مقام پر جمع یا تفریق ہوتا ہے، جس کا انحصار اس بات پر ہے کہ طالع سے اس کا فاصلہ نوے درجے سے کم ہے یا زیادہ؛ عرض میں سمتِ راس کے نقطے کے لحاظ سے چاند کا مقام سمت طے کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.121}۔
+## کسی بھی اختلاف رائے کا اطلاق
+وہ کہتے ہیں کہ لمبائی کا فرق چاند کی پوزیشن میں شامل یا لیا جاتا ہے، اس بات پر منحصر ہے کہ عروج سے فاصلہ نوے ڈگری سے کم ہے یا زیادہ؛ عرض بلد پر، چاند کی پوزیشن چوٹی کے نقطہ کے مقابلے میں سمت کا تعین کرتی ہے۔ {cite:zij-sabi-nallino-byblion p.121}.

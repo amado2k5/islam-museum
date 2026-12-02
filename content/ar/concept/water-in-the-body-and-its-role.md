@@ -1,11 +1,12 @@
 ---
 id: concept/water-in-the-body-and-its-role
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/water-in-the-body-and-its-role.md}
 ---
 ## موجز
-في الفصل السادس عشر، في أحوال المياه، يقول ابن سينا إن الماء ركن من الأركان ومخصوص من بينها بأنه وحده يدخل في جملة ما يتناول، لا لأنه يغذو، بل لأنه ينفذ الغذاء ويصلح قوامه {cite:canon-ibn-sina-print-v1 p.134}.
+في الفصل السادس عشر، عن حالات المياه، يقول ابن سنة إن الماء هو أحد العناصر ويميز بينها لأنه وحده يدخل في ما يتناول، ليس لأنه يغذي بل لأنه يحمل الطعام ويصلح قوامه {cite:canon-ibn-sina-print-v1 p.134}.
 
-## لماذا لا يغذو
-الغاذي هو ما هو بالقوة دم وبقوة أبعد من ذلك جزء عضو الإنسان، والجسم البسيط لا يستحيل إلى قبول صورة الدموية وصورة عضو الإنسان. لكن الماء جوهر يعين في تسييل الغذاء وترقيقه وبذرقته نافذاً إلى العروق وإلى المخارج، ولا يستغنى عن معونته في تمام أمر الغذاء {cite:canon-ibn-sina-print-v1 pp.134-135}.
+## لماذا لا يغذي
+ما يغذي هو ما قد يكون دم، وبشكل أبعد جزءا من طرف بشري، ولا يمكن تحويل الجسم البسيط إلى شكل دم أو طرف بشري. ومع ذلك، يساعد الماء على تسييل وتخفيف الطعام ومرافقته إلى الأوعية والمخارج، ولا يمكن أن يتم إكمال التغذية بدون هذه المساعدة {cite:canon-ibn-sina-print-v1 pp.134-135}.

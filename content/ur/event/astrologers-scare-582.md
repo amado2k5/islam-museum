@@ -2,10 +2,11 @@
 id: event/astrologers-scare-582
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/astrologers-scare-582.md}
 ---
 ## خلاصہ
-العماد الکاتب، جو اس وقت صلاح الدین کی خدمت میں تھے، کہتے ہیں: اس سال تمام شہروں کے منجمین نے شعبان میں دنیا کی تباہی پر اتفاق کیا، جب چھ ستارے میزان میں جمع ہوں گے، ہوا کے طوفان کے ساتھ۔ انہوں نے عجمیوں اور رومیوں کو ڈرایا، تو انہوں نے غاروں کو کھودنا شروع کیا اور وہاں پانی اور خوراک پہنچائی اور تیاری کی۔ {cite:shadharat-dhahab p. 753}
+عماد الکاتب، جو اس وقت سلطان صلاح الدین کی خدمت کر رہے تھے، رپورٹ کرتے ہیں کہ ملک بھر کے ماہرین فلکیات نے اتفاق کیا کہ اس سال شعبان میں دنیا تباہ ہو جائے گی، جب چھ سیارے میزان میں ایک طاقتور طوفان سے ٹکرائے۔ انہوں نے فارسیوں اور بازنطینیوں کو خوفزدہ کر دیا، جنہوں نے غاریں کھودیں اور انہیں پانی اور خوراک فراہم کی {cite:shadharat-dhahab p. 753}.
 
-## رات بغیر ہوا کے
-جب وہ رات آئی جو منجمین نے مقرر کی تھی تو کچھ نہ ہوا۔ العماد کہتے ہیں: «ہم سلطان کے پاس بیٹھے تھے اور شمعیں جل رہی تھیں مگر وہ ہلتی نہ تھیں، اور ہم نے اس کے سکون جیسی رات کبھی نہیں دیکھی»۔ {cite:shadharat-dhahab p. 753}
+## ایک رات بغیر ہواؤں کے
+جب وہ رات آئی جس کا ذکر نجومیوں نے کیا، کچھ نہیں ہوا۔ ڈین نے کہا: "ہم سلطان کے ساتھ بیٹھے تھے، اور موم بتیاں بے حرکت جل رہی تھیں۔ ہم نے کبھی اتنی پرسکون رات نہیں دیکھی تھی۔" {cite:shadharat-dhahab p. 753}.

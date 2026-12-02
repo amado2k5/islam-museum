@@ -2,9 +2,11 @@
 id: event/conquest-of-sabur
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/conquest-of-sabur.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ [[person/uthman-ibn-abi-al-as|عثمان بن ابی العاص]] سنہ 23 ہجری میں سابور پہنچے، اور کہا جاتا ہے کہ سنہ 24 ہجری میں، تو وہاں کے لوگ مسلمانوں سے مرعوب پائے گئے۔ اخو شہرک نے خواب میں ایک عرب کو دیکھا جو اس کی قمیص اتار رہا تھا، تو اس نے امان اور صلح مانگی۔ عثمان نے اس سے اس شرط پر صلح کی کہ کسی کو قتل نہیں کیا جائے گا اور نہ قید کیا جائے گا، اور اس پر ذمہ ہو گا اور وہ جلد مال ادا کرے گا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/uthman-ibn-abi-al-as|عثمان ابن ابی العاص]] وہ 23 ہجری میں صبور آئے، اور 24 ہجری میں بھی آئے، اور وہاں کے لوگ مسلمانوں میں حیران رہ گئے۔ شاہک کے بھائی نے خواب میں ایک عرب آدمی کو اپنی قمیض اتارتے دیکھا، تو اس نے محفوظ سفر اور امن کی درخواست کی۔ عثمان نے اس شرط پر صلح کی کہ وہ کسی کو قتل یا قید نہ کرے، اس کے پاس امانت ہو، اور رقم پیشگی ادا کی جائے۔ {cite:futuh-buldan-maarif-1407}
 
-پھر سابور والوں نے عہد توڑا، تو [[person/abu-musa-al-ashari|ابو موسیٰ]] نے سنہ 26 ہجری میں اسے زبردستی فتح کیا، اور عثمان بن ابی العاص ان کے ہراول میں تھے۔ یہ شہر [[place/sabur|سابور]] ہے۔ {cite:futuh-buldan-maarif-1407}
+## داخل ہونا اور کھولنا
+پھر سابور کے لوگوں نے عہد توڑ دیا، اور [[person/abu-musa-al-ashari|ابو موسیٰ]] انہوں نے 26 ہجری میں زبردستی قبضہ کیا، جس میں عثمان بن ابی العاص سب سے آگے تھے۔ مدینہ ہے [[place/sabur|ساپور]]. {cite:futuh-buldan-maarif-1407}

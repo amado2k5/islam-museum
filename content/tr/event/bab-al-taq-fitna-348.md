@@ -2,11 +2,11 @@
 id: event/bab-al-taq-fitna-348
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/bab-al-taq-fitna-348.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/bab-al-taq-fitna-348.md}
 ---
-## Özet
-Hicri 348 yılının Cemâde-i Ula ayında Bağdat'ta Şiiler ve Sünniler arasındaki çekişme şiddetlendi [[place/baghdad|]]. Birçok kişi öldürüldü ve Bab el-Tak'ta büyük bir yangın çıktı. {cite:muntazam-ibn-al-jawzi p. 682}
+## Genel Bakış
+348 Hicri Cumada'da Şiiler ile Sünniler arasındaki anlaşmazlık tırmandı [[place/baghdad|Bağdat]]. Her iki taraftan da birçok kişi öldü ve Bab al-Taq'ta büyük bir yangın çıktı. {cite:muntazam-ibn-al-jawzi p. 682}
 
-## Kaynakta belirtilenler
-İbn el-Cevzi, "El-Muntazam" adlı kitabında olaydan kısaca bahsetmiş, ancak nedenlerini veya olayda yer alanların isimlerini detaylandırmamıştır. Olayın tarihi (yaklaşık Temmuz 959) dönüşüm kullanılarak hesaplanmıştır ve kaynakta belirtilmemiştir. Ek kaynaklara ihtiyaç duyulmaktadır.
+## Kaynağın söyledikleri
+İbn al-Jawzi "Al-Muntadhim"de bu olaydan birkaç satırda bahseder. Nedenlerini açıklamaz ve katılımcıların isimlerini belirtmez. Gregoryen tarihi (yaklaşık Temmuz 959) kaynağından değil, transliterasyonla elde edilmiştir. Ek bir kaynak gerektirir.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-solar-equation-for-noon-at-raqqa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-solar-equation-for-noon-at-raqqa.md}
 ---
 ## خلاصہ
-البتانی دکھاتے ہیں کہ سورج کا تعدیل جو جدول سے لیا جاتا ہے وہ رقہ میں دوپہر کے وقت کا ہے؛ اگر سورج کا خاصہ آدھے دور سے کم ہو تو تعدیل اوسط سے گھٹایا جاتا ہے، اور زیادہ ہو تو جمع کیا جاتا ہے، تاکہ سورج کا حقیقی مقام نکلے۔ {cite:zij-sabi-nallino-byblion p.107}۔
+کمبل دکھاتا ہے کہ جدول سے لیا گیا شمسی مساوات پتلے پن میں دوپہر کے برابر ہے۔ اگر سورج میں انومالی آدھے دائرے سے کم ہو، تو مساوات اوسط سے منہا کی جاتی ہے، اور اگر زیادہ ہو تو اسے جمع کیا جاتا ہے، جس سے سورج کی اصل پوزیشن ظاہر ہوتی ہے۔ {cite:zij-sabi-nallino-byblion p.107}.
 
-## دقائق کے ساتھ خاصہ
-جب خاصے کے ساتھ دقائق ہوں تو مکمل درجے کا تعدیل لیا جاتا ہے اور یاد رکھا جاتا ہے، اور اس کے اور اگلے درجے کے تعدیل کا فرق انہی دقائق کو ساٹھ میں سے نکال کر متناسب کیا جاتا ہے، پھر حالت کے مطابق جمع یا تفریق کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.107}۔
+## منٹس ود ڈیویانس
+جب اینوملی منٹوں پر مشتمل ہوتی ہے، تو مکمل ڈگری مساوات لی جاتی ہے اور برقرار رکھی جاتی ہے، اور مساوات سے اگلی ڈگری تک کا فرق ان ساٹھ منٹوں سے بڑھایا جاتا ہے، پھر ضرورت کے مطابق شامل یا منہا کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.107}.

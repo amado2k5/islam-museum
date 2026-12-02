@@ -1,15 +1,16 @@
 ---
 id: event/fall-of-al-zabba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fall-of-al-zabba.md}
 ---
-## موجز
-يروي المسعودي كيف قتلت [[person/al-zabba-bint-amr|الزباء]] ملكة الشام إلى الفرات [[person/jadhima-al-abrash|جذيمة الأبرش]]، ثم كيف سقطت هي بحيلة قصير. {cite:muruj-al-dhahab p. 409-412}
+## نظرة عامة
+يروي المسعودي كيف قتلت الزبا، ملكة سوريا حتى الفرات، [[person/jadhima-al-abrash|جدهما الأبرش]]، وكيف سقطت هي نفسها بخدعة القصير. {cite:muruj-al-dhahab p. 409-412}
 
-## الخبر
-يذكر المسعودي أن الزباء أطمعت جذيمة في نفسها حتى قتلته. ثم نقب قصير نفقاً تحت سريرها، ودخل عليها في صندوق على بعير وخرج عليها شاهراً سيفه. ويقول بعضهم إنها مصّت خاتماً فيه سم وقالت: بيدي لا بيد عمرو. وخربت المدينة وسُبيت الذراري. {cite:muruj-al-dhahab p. 409-412}
+## الحساب
+يقول المسعودي إن الزبة قاد جدهما لرغبتها حتى قتل. ثم حفر قصر نفقا تحت سريرها، ودخل إليها داخل صندوق يحمل جمل، وخرج عليها وسيفه مسحوب. يقول البعض إنها امتصت خاتما يحتوي على سم، وقال: "بيدي وليس بيد عمرو." دمرت المدينة وأسر الأطفال. {cite:muruj-al-dhahab p. 409-412}
 
-ويذكر أنها فعلت بمارد حصن دومة الجندل وبالأبلق حصن تيماء ما فعلت حتى استعصيا عليها. {cite:muruj-al-dhahab p. 409-412}
+يذكر أنها فعلت ما فعلته بماريد، حصن دومات الجندل، والعبق، حصن تيما، حتى أصبحوا خارج متناولها. {cite:muruj-al-dhahab p. 409-412}
 
-الخبر من الأخبار القديمة قبل الإسلام، وروايته منقولة عن المصدر وحده.
+هذا سرد من التقارير ما قبل الإسلام، ويعتمد على المصدر فقط.

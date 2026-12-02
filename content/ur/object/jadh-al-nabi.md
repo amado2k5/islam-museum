@@ -2,13 +2,14 @@
 id: object/jadh-al-nabi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/object/jadh-al-nabi.md}
 ---
-## خلاصہ
-کھجور کا تنا جس سے [[person/muhammad|نبی]] منبر بننے سے پہلے خطبہ دیتے تھے، اور جب آپ اس سے جدا ہوئے تو وہ روتا تھا۔ {cite:samhudi-wafa-al-wafa p.393-394}
+## جائزہ
+وہ کھجور کا تنا جو پڑتا ہے [[person/muhammad|نبی]] وہ منبر بنانے سے پہلے وعظ کرتے تھے؛ جب وہ منبر چھوڑتے تھے تو انہیں اس کی کمی محسوس ہوتی تھی۔ {cite:samhudi-wafa-al-wafa p.393-394}
 
-## متأخرین میں مشہور
-مشہور ہے کہ اس تنے کا ایک ٹکڑا مسجد نبوی کے مصلیٰ کے ستون میں، روضہ کے سامنے، سیسے سے جڑا ہوا ہے۔ ابنِ جبیر اپنے سفرنامے میں بیان کرتے ہیں کہ لوگ ایک ستون میں نظر آنے والے ٹکڑے کو چومتے اور اس کے مسح سے برکت لیتے تھے۔ {cite:samhudi-wafa-al-wafa p.393-394}
+## بعد میں کیا معلوم ہوا
+یہ معلوم ہوا کہ مقدس نماز گاہ کے ستون میں سیسے سے جڑا ہوا ایک لکڑی کا ٹکڑا اس کا باقیات تھا۔ ابن جبیر اپنی روایت میں ذکر کرتے ہیں کہ لوگ ستون میں اس کے ایک نمایاں ٹکڑے کو بوسہ دیتے تھے اور اسے صاف کر کے دعا مانگتے تھے۔ {cite:samhudi-wafa-al-wafa p.393-394}
 
-## سمہودی کی رائے
-سمہودی نے اس میں اختلاف کیا، اور ترجیح دی کہ یہ تنے کے بجائے [[object/awd-al-maqam|عود المقام]] کا ٹکڑا ہے۔ انہوں نے ذکر کیا کہ عز الدین بن جماعہ نے 855 ہجری میں اسے ہٹانے کا حکم دیا۔ {cite:samhudi-wafa-al-wafa p.393-394}
+## سمہودی کا نقطہ نظر
+اس مخالف السمودی نے ترجیح دی کہ یہ ٹکڑا [[object/awd-al-maqam|مستقل عملہ]] اور یہ صندوق سے نہیں ہے۔ ذکر ہے کہ عزالدین ابن جماعت نے 855 ہجری میں اسے ہٹانے کا حکم دیا۔ {cite:samhudi-wafa-al-wafa p.393-394}

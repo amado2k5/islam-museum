@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-signs-rising-between-the-cusps
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-signs-rising-between-the-cusps.md}
 ---
-## الأوتاد والمطالع
-يحتاج تحقيق الأقدار على دائرة البروج إلى معرفة مطالع البروج فيما بين الأوتاد، أي وتد الطالع ووتد الغارب ووتد وسط السماء ووتد الأرض. وتُعرف مطالع الحمل في وتد وسط السماء كذا، وفي وتد الأرض كذا، وبينهما ست ساعات زمانية، وهي ساعات الربع الواحد من أرباع النهار والليل. فما كان تحت الأرض من الربعين الباقيين كانت ساعاته ليلية. {cite:zij-sabi-nallino-byblion pp.202-203}
+## النقاط والصعودات
+معرفة المقاييس على البروج تتطلب صعود الأبراج بين الحافة: الصاعد، النزيل، منتصف السماء والقاع. صعود برج الحمل في منتصف السماء وعند القاع يختلف بعدد معين من الساعات المتساوية، وبين كل رأس وآخر هناك ست ساعات متساوية، وهي ساعات ربع النهار أو الليل. ساعات الأربع تحت الأرض هي ساعات الليل. {cite:zij-sabi-nallino-byblion pp.202-203}
 
-## المطالع في الأقاليم
-تختلف مقادير المطالع في كل أقاليم بحسب ميل الحمل عن أحد الأوتاد، ويُحسب ذلك بالساعات الزمانية التي تبعد أول الحمل عن الوتد. {cite:zij-sabi-nallino-byblion pp.202-203}
+## الانتفاضات في المناخات
+تختلف الكميات المتزايدة في كل مناخ حسب مدى بعد الدرجة الأولى من برج الحمل عن إحدى الرفوف، والتي تحسب في ساعات متساوية. {cite:zij-sabi-nallino-byblion pp.202-203}

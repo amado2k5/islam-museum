@@ -2,10 +2,11 @@
 id: event/ali-ibn-al-rabi-al-madani-is-held-in-chains-at-al-hijr-for-twelve-days-294
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ali-ibn-al-rabi-al-madani-is-held-in-chains-at-al-hijr-for-twelve-days-294.md}
 ---
-## خلاصہ
-ہادی نے علی بن الربیع المدانی کو الہجر میں بارہ دن زنجیروں میں رکھنے کا حکم دیا، جیسا کہ کتاب بیان کرتی ہے۔
+## جائزہ
+الہادی نے علی ابن الربیع المدني کو بارہ دن کے لیے زنجیروں میں جلاوطنی میں قید کرنے کا حکم دیا، جیسا کہ کتاب میں ذکر ہے۔
 
 ## تفصیل
-جب ہادی الہجر پہنچے، جو نجران کا ایک گاؤں ہے، تو وہیں ٹھہرے اور اپنے ساتھیوں کو بھی اتارا۔ آمد کے دوسرے دن انہوں نے علی بن الربیع المدانی کو قید اور زنجیروں میں ڈالنے کا حکم دیا۔ کتاب اسے امام کے خلاف فساد اور بدامنی کرنے والوں میں شمار کرتی ہے، اور وہ بارہ دن قید میں رہا۔ فساد کا لفظ راوی کا ہے؛ عجائب گھر قید کا واقعہ درج کرتا ہے اور اس شخص پر کوئی فیصلہ نہیں دیتا۔
+جب الہادی نجران کے ایک گاؤں الحجر پہنچے تو انہوں نے وہاں خیمہ لگایا اور اپنے ساتھیوں کو اترنے کا حکم دیا۔ اپنی آمد کے دوسرے دن، انہوں نے علی ابن الربیع المدانی کو قید اور زنجیروں میں ڈالنے کا حکم دیا۔ کتاب میں انہیں بدعنوان اور امام کے خلاف اشتعال انگیزی کا الزام دیا گیا ہے، اور وہ بارہ دن تک حراست میں رہے۔ لفظ 'بدعنوانی' راوی سے آیا ہے؛ میوزیم جیل کا ریکارڈ رکھتا ہے اور اس شخص کے خلاف کوئی فیصلہ نہیں سناتا۔

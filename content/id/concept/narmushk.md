@@ -2,21 +2,21 @@
 id: concept/narmushk
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/narmushk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/narmushk.md}
 ---
 
 ## Alam dan Pilihan
-Ini adalah bunga poppy dengan sisik dan kerucut yang menyerupai bass, tetapi kurang kemerahan hingga kuning, beraroma dengan senyum tipis, mirip kuatnya dengan valerine, dan disebut Naghbesht {cite:canon-ibn-sina-print-v1 p.578}.
+Ini adalah kuncup, cangkang, dan kelopak yang menyerupai poppy tetapi kurang merah, cenderung berwarna kuning, harum, dengan sedikit kekuatan, mendekati kekuatan nardin; juga disebut Naghbush {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Percetakan
-Panas dan kering pada pukul 3 {cite:canon-ibn-sina-print-v1 p.578}.
+Panaskan dan keringkan hingga derajat ketiga {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Kata kerja dan Properti
-Gentle Analyzer {cite:canon-ibn-sina-print-v1 p.578}.
+Pada akhirnya dan dalam proses peleburan {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Organ makanan
-Bagus untuk perut dingin dan hati, jadi manfaat spike {cite:canon-ibn-sina-print-v1 p.578}.
+Bermanfaat untuk mendinginkan lambung dan hati, jadi membantu seperti spike. {cite:canon-ibn-sina-print-v1 p.578}.
 
-## Bursa
-Buku tersebut menyebutkan pengganti senyawa yang terdiri dari bagian jahe, pistachio, dan jagung dalam rasio berbobot, tetapi rasio tersebut tidak ditransmisikan di sini {cite:canon-ibn-sina-print-v1 p.578}.
+## Pemain Cadangan
+Buku ini menawarkan alternatif rasio berat jahe, pistachio, dan sanbul; rasio tersebut tidak tercantum di sini {cite:canon-ibn-sina-print-v1 p.578}.

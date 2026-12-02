@@ -1,13 +1,14 @@
 ---
 id: event/barbarossa-crusade-586
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/barbarossa-crusade-586.md}
 ---
-## موجز
-يروي ابن الأثير في «الكامل» أن ملك الألمان خرج سنة 586هـ حين أزعجه فتح المسلمين بيت المقدس. فسار على القسطنطينية، وأرسل ملك الروم إلى صلاح الدين يخبره. {cite:kamil-ibn-al-athir p. 193}
+## نظرة عامة
+يروي ابن الأثير في "الكميل" أن ملك الألمان انطلق في عام 586 ه عندما أزعجه غزو المسلمين للقدس. سار نحو القسطنطينية، وأرسل الملك البيزنطي إلى صلاح الدين ليبلغه. {cite:kamil-ibn-al-athir p. 193}
 
-## الطريق
-منع ملك الروم عنهم الميرة، فضاقت بهم الأزواد حتى عبروا إلى مملكة قلج أرسلان السلجوقي. وثارت بهم التركمان تقتل من انفرد، والزمان شتاء. فأهلكهم البرد والجوع. {cite:kamil-ibn-al-athir p. 193}
+## المسار
+قطع الملك البيزنطي إمداداتهم، فنفدت المؤن حتى عبروا إلى مملكة قليج أرسلان السلاجقة. ثار التركمان ضدهم، وقتلوا كل من بقي وحيدا، وكان الشتاء. دمرهم البرد والجوع. {cite:kamil-ibn-al-athir p. 193}
 
-ثم ساروا نحو بلاد الأرمن ثم أنطاكية. وجاء ذكر [[person/frederick-barbarossa|ملك الألمان]] غارقاً في عنوان الخبر. {cite:kamil-ibn-al-athir p. 193}
+ثم ساروا نحو أرض الأرمن ثم أنطاكية. ملك الألمان، [[person/frederick-barbarossa|فريدريك بربروسا]]، يذكر كواحد غارق في عنوان الحساب. {cite:kamil-ibn-al-athir p. 193}

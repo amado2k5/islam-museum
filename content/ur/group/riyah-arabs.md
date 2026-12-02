@@ -2,12 +2,13 @@
 id: group/riyah-arabs
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/riyah-arabs.md}
 ---
-## خلاصہ
-ریاح بن ہلال، [[group/banu-hilal|بنو ہلال]] بن عامر کی ایک شاخ ہیں۔ ابن خلدون انہیں مغرب کے عربوں میں تعداد کے لحاظ سے سب سے بڑی آبادیوں میں شمار کرتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar p.478}
+## جائزہ
+ریہ بن ہلال ایک شاخ ہے [[group/banu-hilal|بنی ہلال]] ابن عامر۔ ابن خلدون انہیں مراکش کی سب سے زیادہ تعداد میں موجود عرب قوموں میں سے ایک قرار دیتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar p.478}
 
-## ان کے مساکن
-ان کا علاقہ قسنطینہ، سلم اور زاب کے نواح میں ہے، ان میں سے عتبہ بجایہ کے نواح میں ہیں، اور مغرب الاقصیٰ میں ان کی بڑی تعداد آباد ہے۔ ان میں سے بنو علی قابس کے امیر تھے۔ {cite:tarikh-ibn-khaldun-ibar p.478}
+## ان کے آبائی علاقے
+ان کی زمینیں قسطنطین، سلام، اور زیب کے علاقوں میں تھیں۔ ان میں باجا کے علاقوں میں اتبہ اور دور مغرب کے کئی علاقے شامل تھے۔ ان میں بنو علی، جابیس کے شہزادے شامل تھے۔ {cite:tarikh-ibn-khaldun-ibar p.478}
 
-ابن خلدون ابن حزم کا قول نقل کرتے ہیں کہ وہ بنو ہلال کی وہ شاخیں ہیں «جنہوں نے افریقیہ کو خراب کیا»۔ یہ ابن حزم کا فیصلہ ہے، جیسا کہ ابن خلدون نے نقل کیا ہے۔ {cite:tarikh-ibn-khaldun-ibar p.478}
+ابن خلدون ابن حازم کے نقطہ نظر کا حوالہ دیتے ہیں: کہ وہ بنی ہلال کے نسل سے تھے "جس نے افریقہ کو بگاڑا۔" یہ ابن حازم کا حکم ہے جیسا کہ ابن خلدون نے بیان کیا ہے۔ {cite:tarikh-ibn-khaldun-ibar p.478}

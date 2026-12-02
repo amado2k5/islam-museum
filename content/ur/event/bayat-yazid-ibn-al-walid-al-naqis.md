@@ -2,12 +2,13 @@
 id: event/bayat-yazid-ibn-al-walid-al-naqis
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/bayat-yazid-ibn-al-walid-al-naqis.md}
 ---
-## موجز
-یہ مادہ یزید بن الولید کی بیعت سے متعلق ہے، جو سنہ 126ھ میں ہوئی، اور جنھیں الناقص کا لقب دیا گیا۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
+## جائزہ
+یہ اندراج یزید بن الولید ⁦(الناقس)⁩ کے ساتھ بیعت کے حلف کا احاطہ کرتا ہے، جو سال 126 ہجری میں ہوا۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
 
-## ماخذ میں کیا ہے
-طبری نے سال کے واقعات میں ولید بن یزید کے قتل کے بعد بنی مروان کے معاملات کی ابتری اور اہلِ حمص کے اختلاف کا ذکر کیا ہے۔ انھوں نے یہ بھی ذکر کیا کہ مروان بن محمد نے یزید بن الولید کو الناقص کا لقب دیا۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
+## ذرائع کیا کہتے ہیں
+الطبری نے اس سال کے واقعات میں الولید ابن یزید کے قتل کے بعد مروانیوں کے معاملات میں ہونے والے ہنگاموں اور حمص کے لوگوں کے درمیان تنازعہ کا ذکر کیا۔ ذکر ہے کہ مروان ابن محمد نے یزید ابن ولید کو 'نقص' کا خطاب دیا۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
 
-بیعت کا عنوان طبری کی فہرست میں مذکور ہے، لیکن اس کے واقعات کی تفصیلات میوزیم کے ڈیٹا میں ابھی شامل نہیں ہیں، اور اس خبر کے لیے اضافی ماخذ درکار ہے۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.663}
+اس حصے کا عنوان الطبری کے کیٹلاگ میں ذکر ہے، لیکن اس کے راستے کی تفصیلات ابھی تک میوزیم کے ڈیٹا میں شامل نہیں کی گئیں، اور رپورٹ کے لیے اضافی ماخذ درکار ہے۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.663}

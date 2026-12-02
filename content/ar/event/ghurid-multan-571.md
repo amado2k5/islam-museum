@@ -1,14 +1,15 @@
 ---
 id: event/ghurid-multan-571
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ghurid-multan-571.md}
 ---
-## موجز
-قاد معز الدين محمد بن سام الغوري حملته الأولى إلى الهند سنة ٥٧١هـ/١١٧٥م، فأخرج الإسماعيليين من حكم الملتان ونصّب عليها والياً من أهل السنة وافتتح أوج {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.
+## نظرة عامة
+في عام 571/1175، في أول حملة هندية له، طرد معز الدين محمد بن سام من غور الحكام الإسماعيليين من ملتان، وعين حاكما أرثوذكسيا على المحافظة واستولى على أوش {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.
 
-## «استخلاصها من أيدي الكرامطة»
-يصف الجوزجاني الفتح بأنه استخلاص ملتان من أيدي الكرامطة، وتذكر دائرة المعارف أن الإسماعيليين كانوا قد عافوا هزيمة محمود الغزنوي فبقيت المدينة بأيديهم قرابة قرن وسبعين سنة حتى جاء الغوري {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## "مأخوذ من أيدي الكارماتيس"
+يصف جوزجاني الفتح بأنه انتزاع ملتان من أيدي الكرماتيين؛ تشير الموسوعة إلى أن الإسماعيليين تعافوا من هزيمة محمود الغزنة واحتفظوا بالمدينة لما يقرب من مئة وسبعين عاما قبل قدوم الغوريين {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## الموضع في التاريخ
-بهذا الفتح دخلت الملتان في ملك الغوريين، ثم صارت بعد اغتيال معز الدين سنة ٦٠٣هـ/١٢٠٦م من حصة مملوكه ناصر الدين قباجة، فقامت بها دولة قصيرة العمر {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.
+## ما حدث بعد ذلك
+مع هذا الفتح، دخلت ملتان حكم الغوريين، وبعد اغتيال معز الدين في 603/1206 انتقلت إلى مملوكه ناصر الدين قاباشة، الذي حكم دولة قصيرة العمر منها {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.

@@ -2,8 +2,11 @@
 id: event/abd-al-salam-books-burned-603
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/abd-al-salam-books-burned-603.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/abd-al-salam-books-burned-603.md}
 ---
 ## Özet
-6300 Hicri yılında, halife el-Rukni Abdülselam bin Şeyh Abdül-Kadir el-Cilli'yi tutukladı, kitaplarını yaktı ve ahlaksızlıkla suçlandı. İbn el-Cevzi'yi itibarsızlaştırana kadar suçlayan oydu. Vezir İbn Yunus, evinden filozof kitaplarını, saflık kardeşlerinin risalelerini, büyü ve yıldızlara tapınma üzerine kitapları almış, bunlar arasında Satürn'e el yazısıyla bir hitap de vardı. Caminin altında büyük bir ateş yakıldı, kitaplar yüksek sesle okundu, onları yazanlar lanetlendi, inananlar lanetlendi; lanet Şeyh Abdülkadir ve hatta İmam Ahmed'in ötesine geçti. Dedesinin okulu babasının elinden alındı ve İbn cevzi'ye verildi {cite:shadharat-dhahab p. 16, 53-54}.
+603 Hicri yılında, Halife Rukni Abd al-Salam ibn Şeyh Abd al-Kadir al-Jili tutuklandı, kitapları yakıldı ve yozlaşması kınandı. Kendisi de İbn al-Jawzi'ye karşı komplo kurdu, ta ki başı belaya girene kadar.
+
+## Kitap Yakma Olayı
+Vezir bin Yunus, evinden filozofların 'Saflık Kardeşlerinin Elçisi'nin kitaplarını aldı ve sihir ile yıldızlara tapınma hakkında yazdı; özel mektubunda Satürn'e bir mektup da vardı. Caminin altında büyük bir ateş yaktı, kitaplar herkesin önünde okundu ve onların yazıcıları onlara inananları lanetledi; lanet Şeyh Abdül-Kadir'e, yani İmam Ahmed'e ulaşana kadar. Dedesinin okulu babasından alındı ve İbn al-Jawzi'ye verildi. {cite:shadharat-dhahab p. 16, 53-54}

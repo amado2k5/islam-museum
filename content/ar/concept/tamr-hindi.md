@@ -1,26 +1,28 @@
 ---
 id: concept/tamr-hindi
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tamr-hindi.md}
 ---
 
 ## الماهية
-معروف، يؤتى به من الهند {cite:canon-ibn-sina-print-v1 p.686}
+معروف جيدا؛ يجلب من الهند {cite:canon-ibn-sina-print-v1 p.686}
 
 ## الاختيار
-أفضله وأجوده الحديث الطري، الذي لم يذبل ولم يتحشف، وحموضته صادقة {cite:canon-ibn-sina-print-v1 p.686}
+الأفضل والأفضل هو الجديد الطازج الذي لم يذبل أو ينبل، وحموضته الحقيقية {cite:canon-ibn-sina-print-v1 p.686}
 
 ## الطبع
-بارد يابس في الثانية {cite:canon-ibn-sina-print-v1 p.686}
+بارد وجاف من الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.686}
 
 ## الأفعال والخواص
-مسهل ألطف من الإجاص وأقل رطوبة {cite:canon-ibn-sina-print-v1 p.686}
+مطهر أكثر دقة من الإيجاس وأقل رطوبة {cite:canon-ibn-sina-print-v1 p.686}
 
 ## أعضاء الغذاء
-ينفع من القيء والعطش في الحميات، ويقبض المعدة المسترخية من كثرة القيء {cite:canon-ibn-sina-print-v1 p.686}
+يفيد القيء والعطش في حالات الحمى، ويشد المعدة المرتخية بسبب القيء المتكرر {cite:canon-ibn-sina-print-v1 p.686}
 
 ## أعضاء النفض
-يسهل الصفراء، وللكتاب بيان مقدار الشربة من طبيخه تركته هنا {cite:canon-ibn-sina-print-v1 p.686}
+يفك الصفراء الصفراء؛ يذكر الكتاب كمية جرعة من الغلي الخاص بها، التي تركت هنا {cite:canon-ibn-sina-print-v1 p.686}
 
 ## الحميات
-ينفع من الحميات ذات الغشي والكرب، وخصوصا مع الحاجة إلى لين الطبيعة {cite:canon-ibn-sina-print-v1 p.686}
+يفيد الحمى مع الإغماء والضيق، خاصة عند الحاجة إلى تليين الأمعاء {cite:canon-ibn-sina-print-v1 p.686}

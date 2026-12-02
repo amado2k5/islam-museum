@@ -1,14 +1,15 @@
 ---
 id: concept/wujub-fiqh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/wujub-fiqh.md}
 ---
 ## موجز
-الوجوب في اللغة الثبوت واللزوم، وعند الفقهاء شغل الذمة بالواجب، وعند الأصوليين تعلق الإيجاب بأفعال المكلفين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
+الوجوب بالمعنى المعجمي هو تأكيد وإلزام؛ أما بالنسبة للفقهاء، فهو شغل واجب حامل الواجب من خلال الواجب، وبالنسبة للعلماء الأوسولي هو ارتباط الأمر بأفعال الشخص المسؤول. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
 
-## الإيجاب والوجوب
-الإيجاب طلب الفعل مع المنع من الترك، والواجب فعل المكلف نفسه. ويُسمى الحكم إيجاباً إذا نُسب إلى الحاكم، ووجوباً إذا نُسب إلى المكلف. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## القيادة والواجب
+الأمر ⁦(الجاب)⁩ هو طلب فعل يمنع تركه؛ الواجب هو فعل الشخص نفسه. يسمى الحكم الحجاب عندما ينسب إلى المشرع والوجوب عند إدمانه للشخص. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
 
-## الوجوب ووجوب الأداء
-قال الزركشي لا فرق عند الشافعية بين الوجوب ووجوب الأداء، أما جمهور الحنفية فيفرّقون: الوجوب شغل الذمة، ووجوب الأداء طلب تفريغها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## وجوب ووجوب الأضا
+لا يختلف الشافي الزركاشي بين الوجوب والوجوب الضاعة؛ معظم الحنفيين يميزونهما: الوجوب هو الدين المفروض على الشخص، والوجوب الادا هو المطالبة بسدفه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}

@@ -2,11 +2,12 @@
 id: concept/shajarat-tuba
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/shajarat-tuba.md}
 ---
 
-## خلاصہ
-اللہ فرماتا ہے «جو ایمان لائے اور نیک عمل کیے ان کے لیے طوبٰی ہے اور اچھا لوٹنے کا مقام» {cite:tanzil-quran}۔ سلف کی ایک جماعت، جن میں بعض روایات میں ابن عباس ہیں، کا کہنا ہے کہ طوبٰی جنت کا ایک درخت ہے {cite:tafsir-ibn-kathir}۔
+## جائزہ
+اللہ فرماتا ہے: "جو ایمان لاتے ہیں اور نیک کام کرتے ہیں — ان کے لیے توبہ ہے، اور یہ ان کی نیک واپسی ہے۔" {cite:tanzil-quran}. سلفیوں کے ایک گروہ، جن میں ابن عباس بھی شامل تھے، نے بعض رپورٹس میں دلیل دی کہ طوبہ کا درخت جنت کا درخت ہے {cite:tafsir-ibn-kathir}.
 
-## تفسیر میں
-ابن عباس سے روایت ہے کہ طوبٰی جنت کا ایک درخت ہے جس کی جڑ نبی کے مسکن میں ہے اور ہر شاخ کے سرے اہل جنت میں سے کسی کا مسکن ہے {cite:tafsir-ibn-kathir}۔ دوسروں نے طوبٰی کو خیر اور خوشی کے عام معنی میں لیا — جو بھی جنت کے لیے ہے۔
+## تشریح میں
+ابن عباس کہتے ہیں کہ توبہ جنت میں ایک درخت ہے جس کا تنا نبی کے گھر میں ہے، اور کوئی شاخ ایسی نہیں جس کے نوک میں جنت کے لوگوں کا مسکن نہ ہو {cite:tafsir-ibn-kathir}. دوسرے ٹیوبا کو صرف نیکی اور خوشی کا ذریعہ سمجھتے ہیں — یہ جنت سے بھی ہے۔

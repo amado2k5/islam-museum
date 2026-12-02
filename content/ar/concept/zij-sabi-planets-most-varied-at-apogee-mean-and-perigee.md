@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-planets-most-varied-at-apogee-mean-and-perigee
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/concept/zij-sabi-planets-most-varied-at-apogee-mean-and-perigee.md}
 ---
 ## موجز
-تتحير الكواكب الخمسة كثيراً في ثلاثة مواضع من أفلاك تدويرها: إذا وافق الكوكب نقطة البعد الأبعد، وإذا وافق نقطة البعد الأوسط، وإذا وافق نقطة البعد الأقرب، وفي غير ذلك من المواضع يكون مركز فلك التدوير على الفلك الخارج بين البعدين. {cite:zij-sabi-nallino-byblion p.99}.
+غالبا ما يتم الخلط بين الكواكب الخمسة في ثلاثة مواقع في فضاء مدارها: إذا كان الكوكب محاذاة مع أبعد نقطة بعدية، وإذا كان محاذايا مع مركز البعد المركزي، وإذا كان محاذايا مع أقرب نقطة بعيدة، وفي أماكن أخرى، فإن مركز المدار يكون في المدار الخارجي بين البعدين. {cite:zij-sabi-nallino-byblion p.99}.
 
-## التحقق بالرصد
-يذكر البتاني أنه وقف على ما ظهر من حركات الكواكب في الطول، وأثبت ما امتحنه في الجداول بعد أن ألحق في سيرها في الطول ما وجده من الاستدراك على كل واحد منها. {cite:zij-sabi-nallino-byblion p.99}.
+## التحقق مع المراقبة
+ذكر البطاني أنه لاحظ حركات الكواكب المرئية في طولها وأكد ما فحصه في الجداول بعد إضافة ما وجده تصحيحات لكل حركة طولية. {cite:zij-sabi-nallino-byblion p.99}.

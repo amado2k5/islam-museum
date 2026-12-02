@@ -2,10 +2,11 @@
 id: group/janjiyyun
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/janjiyyun.md}
 ---
-## خلاصہ
-جنجیہ جنجی الجوخانی کے پیروکار ہیں، جو پہلے بتوں کی پرستش کرتا تھا اور بت خانے میں زنجلیج بجاتا تھا، پھر اس نے یہ سب چھوڑ کر ایک نیا مسلک ایجاد کیا، ابنِ النديم کے مطابق۔ {cite:fihrist-ibn-al-nadim p.475}
+## جائزہ
+جنجی یون جنجی الجوخانی کے شاگرد تھے، جو بتوں کی پوجا کرتے تھے اور بتن کے گھر میں زینگلیج کو مارتے تھے، پھر اسے ترک کر کے ایک عقیدہ ایجاد کیا، ابن الندم کے مطابق۔ {cite:fihrist-ibn-al-nadim p.475}
 
-## ان کا مسلک
-ابنِ النديم ان کا قول بیان کرتے ہیں: نور اور تاریکی سے پہلے ایک چیز تھی۔ تاریکی میں دو صورتیں تھیں، ایک مذکر اور ایک مؤنث۔ مؤنث کے سامنے نور ظاہر ہوا تو اس نے اس میں سے چرا لیا، اور اسی سے آسمان، پہاڑ اور زمین پیدا کیے۔ ان کا دعویٰ ہے کہ آگ دنیا کی بادشاہ ہے۔ {cite:fihrist-ibn-al-nadim p.475}
+## ان کا عقیدہ
+ابن الندیم ان کا وژن پیش کرتے ہیں: روشنی اور تاریکی سے پہلے کچھ تھا۔ تاریکی میں دو صورتیں ہوتی ہیں، مذکر اور مؤنث۔ عورت کو روشنی نظر آئی، اس لیے اس سے چھین لی گئی، اور اس سے آسمان، پہاڑ اور زمین پیدا ہوئے۔ وہ اس بات کی تصدیق کرتے ہیں کہ آگ دنیا کی حکمران ہے۔ {cite:fihrist-ibn-al-nadim p.475}

@@ -2,12 +2,13 @@
 id: event/kabul-islam-mamun
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/kabul-islam-mamun.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ مامون کے خراسان میں ہوتے ہوئے کابل فتح ہوا اور اس کے بادشاہ نے اسلام اور اطاعت ظاہر کی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری روایت کرتے ہیں کہ کابل فتح ہو گیا اور اس کے بادشاہ نے خراسان میں المأمون کے زمانے میں اسلام اور اطاعت دکھائی۔ {cite:futuh-buldan-maarif-1407}
 
-## خبر
-مہدی اور رشید کے عاملین سجستان کے رتبیل سے ان کی طاقت اور کمزوری کے مطابق خراج وصول کرتے تھے۔ جب مامون خراسان میں تھے تو دوگنا خراج ادا کیا گیا اور کابل فتح ہوا۔ ان کا عامل وہاں داخل ہوا اور وہاں تک ڈاک کا سلسلہ جڑ گیا، تو انہوں نے وہاں سے تازہ ہلیلہ بھیجا۔ پھر کچھ عرصے تک معاملات درست رہے۔ {cite:futuh-buldan-maarif-1407}
+## اکاؤنٹ
+المہدی اور الرشید کے حکمرانوں نے رتبل السیستان سے اپنی طاقت اور کمزوری کے تناسب سے خراج وصول کیا تھا۔ جب المأمون خراسان میں تھا، اس کا خراج دوگنا ہو گیا اور کابل فتح کر لیا گیا۔ اس کا گورنر داخل ہوا اور اس عہدے تک پہنچا، اسے تازہ میروبلان بھیجا۔ پھر کچھ عرصے کے لیے معاملات میں اصلاحات کی گئیں۔ {cite:futuh-buldan-maarif-1407}
 
-مقام: [[place/kabul|کابل]]۔ تاریخ متعین نہیں: اس کے لیے اضافی ماخذ درکار ہے۔
+مقام: [[place/kabul|کابل]]. کوئی تاریخ ذکر نہیں کی گئی: اضافی ماخذ درکار ہے۔

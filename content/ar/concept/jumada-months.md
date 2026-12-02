@@ -1,14 +1,15 @@
 ---
 id: concept/jumada-months
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/jumada-months.md}
 ---
-## التسمية
-جمادى الأولى وجمادى الآخرة الشهران الخامس والسادس، وسميا جمادى لأنهما وقعا زمن التسمية في جمود الماء من البرد، ويطلق عليهما أيضا جماديان. {cite:athar-baqiya-thaqafa-2008}
+## الاسم
+جمادا العلا وجمادة الأخيرة هما الشهران الخامس والسادس، وسميت نسبة إلى تجمد الماء خلال موسم البرد عندما أعطيت هذه الأسماء؛ ويطلق عليهما أيضا الجزاء. {cite:athar-baqiya-thaqafa-2008}
 
-## في السيرة
-وقعت في جمادى الأولى غزوات منها ما ذكره أهل السير، وفي جمادى الآخرة سرايا وأحداث، ولا فضل مخصوص لهما في العبادة. {cite:mubarakpuri-raheeq}
+## في السيرا
+وقعت الحملات التي أبلغ عنها علماء السيرة في جمادة العلا، والبعثات والأحداث في جمادا الأخيرة؛ ولا واحدة منهما تحمل رتبة تعبدية معينة. {cite:mubarakpuri-raheeq}
 
-## حكمهما
-هما من الشهور الحلال التي يباح فيها القتال والعمل، ويصوم فيهما من شاء تطوعا كغيرهما من الشهور. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## عهدهم
+هذه أشهر غير مقدسة يسمح خلالها بالقتال والعمل، ويمكن لأي شخص يرغب أن يصوم طوعا هناك كما في أي شهر آخر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

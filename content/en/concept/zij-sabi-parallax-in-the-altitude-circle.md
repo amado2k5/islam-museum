@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-parallax-in-the-altitude-circle
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-parallax-in-the-altitude-circle.md}
 ---
 ## Summary
-To find the Moon's parallax in the altitude circle, one takes the Moon's altitude at the time sought and its distance from the zenith, and by chords computes how much the altitude falls short of ninety degrees. The parallax then comes out in minutes on that circle. {cite:zij-sabi-nallino-byblion p.118}.
+To find the Moon's parallax on the altitude circle, you take the altitude of the Moon at the desired moment and its distance from the zenith, and by chords, calculate how much the altitude is below ninety degrees. The parallax then appears in a few minutes on this circle. {cite:zij-sabi-nallino-byblion p.118}.
 
-## The tables and the chords
-He shows that the chord reckoning repeats what the tables give, that the tables are easier, and that the chord reckoning is needed when the table is not at hand. {cite:zij-sabi-nallino-byblion p.118}.
+## Tables and agreements
+He shows that chord calculation repeats what the tables give, that tables are easier, and that chord calculation is necessary when the table is not within reach. {cite:zij-sabi-nallino-byblion p.118}.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-longitude-follows-ptolemy-with-corrections
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-longitude-follows-ptolemy-with-corrections.md}
 ---
 ## خلاصہ
-البتانی چاند کی طول کی حرکت بطلیموس کی کتاب کے باقی حصے سے لیتے ہیں، اور اس میں سورج کی حرکت پر کی گئی اپنی تصحیح بھی شامل کرتے ہیں۔ اختلاف میں حرکت بطلیموس کی وضع کے مطابق، بغیر کسی کمی بیشی کے، لیتے ہیں۔ {cite:zij-sabi-nallino-byblion p.82}۔
+البطانی بطلیموس کی کتاب میں باقی ماندہ چاند کی طول بلد کی حرکت لیتے ہیں، اور سورج کی حرکت میں کی گئی اصلاح کو شامل کرتے ہیں۔ وہ اپنی حرکت کو عدم مساوات میں بالکل ویسا ہی لیتے ہیں جیسا بطلیموس نے بیان کیا، بغیر جمع یا تفریق کے۔ {cite:zij-sabi-nallino-byblion p.82}.
 
-## عرض کی حرکت کی تصحیح
-البتانی کو معلوم ہوا کہ بطلیموس کی عرض کی حرکت ان کی اپنی سے چند دقائق زیادہ ہے۔ انہوں نے یہ دقائق بطلیموس اور اپنے رصد کے درمیانی وقت پر تقسیم کیے، عرض کی حرکت سے کم کیے، اور باقی کو جداول میں استعمال کیا۔ {cite:zij-sabi-nallino-byblion p.82}۔
+## عرض البلد کی حرکت کو درست کرنا
+البطانی نے محسوس کیا کہ بطلیموس کی عرض بلد کی حرکت اس سے چند منٹ زیادہ تھی۔ اس نے ان منٹوں کو وقت کے ساتھ بطلیموس اور اپنی مشاہدات کے درمیان تقسیم کیا، عرض بلد کی حرکت سے انہیں نکال دیا، اور باقی کو جدولوں میں استعمال کیا۔ {cite:zij-sabi-nallino-byblion p.82}.

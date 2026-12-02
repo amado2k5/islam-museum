@@ -1,14 +1,16 @@
 ---
 id: concept/kashnaj
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/kashnaj.md}
 ---
 
 ## الماهية والاختيار
-شيء من جنس الكمأة، شديد التحزز، قد ينبت في الرمال نبات الكمأة، وهو فطر لذيذ جداً يكثر في بلاد المؤلف مما وراء النهر وخراسان أيضاً. ولم يبلغ المؤلف أنه ضر أحداً مضرة الفطر والكمأة، وطعمه إذا قيس بطعم الكمأة أميل يسيراً إلى الحلاوة {cite:canon-ibn-sina-print-v1 p.528}.
+إنه من نوع الكمأة، محصور بعمق شديد، يمكن أن ينمو في الرمال مثل الكمأ؛ وهو فطر لذيذ جدا شائع في أراضي المؤلف، ما وراء السوق، وكذلك خراسان. يقول المؤلف إنه لم يدرك أنه يضر أحدا كما تفعل الفطر والكمأ، وأنه في الطعم يميل قليلا إلى الحلاوة مقارنة بالكمأة {cite:canon-ibn-sina-print-v1 p.528}.
 
 ## الطبع
-بارد دون برد سائر الكمأة والفطر، ولا يخلو من رطوبة غريبة مع يبوسة جوهره {cite:canon-ibn-sina-print-v1 p.528}.
+بارد، لكنه أقل برودة من الكمأ والفطر الأخرى؛ ليس خاليا من الرطوبة الأجنبية، مع جفاف في محتواه {cite:canon-ibn-sina-print-v1 p.528}.
 
 ## الأفعال والخواص
-هو غليظ مطفئ {cite:canon-ibn-sina-print-v1 p.528}.
+إنه كثيف ومبلل {cite:canon-ibn-sina-print-v1 p.528}.

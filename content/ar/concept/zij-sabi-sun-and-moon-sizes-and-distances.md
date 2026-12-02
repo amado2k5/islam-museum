@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-sun-and-moon-sizes-and-distances
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-sun-and-moon-sizes-and-distances.md}
 ---
-## المقدمة وذكر المجسطي
-يقرر البتاني أن بعد الشمس والقمر وأقطارهما وعظم جرميهما قد بيّنها في كتاب المجسطي وفي ما وقع لهم من قياس الكسوفات، فيبدأ بذكر ما يبين ذلك من الأفلاك من فلك القمر إلى فلك زحل، وإنه يُكلّف بذلك المتأخرون من الفضلاء قبل بطليموس. وقد ذكر أن قطر الشمس مثل قطر الأرض خمس مرات ونصف، وأن ذلك يتبيّن بالقياس. {cite:zij-sabi-nallino-byblion pp.185-186}
+## المقدمة والإشارة إلى المجسر
+يقول البطاني إن المسافات والأقطار والأحجام بين الشمس والقمر تم تحديدها في المجسطي وفي ما تم قياسه بالكسوف. يبدأ بالكرات من كرة القمر حتى زحل، كما أبلغ عنها الحكماء السابقون قبل بطليموس. يذكر أن قطر الشمس يعادل خمسة أضعاف ونصف قطر الأرض، وهو ما يذكره النص بأنه يظهر بالقياس. {cite:zij-sabi-nallino-byblion pp.185-186}
 
 ## قطر الشمس
-لما كان قطر الشمس مثل قطر الأرض خمس مرات ونصفاً، فإذا جُعل قطر الشمس الأوسط بلغ على نحو ما بيّنا، كان قطر الأرض بذلك المقدار مائتين وواحداً ونصفاً. {cite:zij-sabi-nallino-byblion pp.189-190}
+وبما أن قطر الشمس يساوي خمسة أضعاف قطر الأرض، فعندما يؤخذ القطر الأوسط للشمس كما هو محدد، يصبح قطر الأرض على هذا المقياس مئتين وواحد ونصف. يستخدم النص هذا كأساس لمقياس أحجامه. {cite:zij-sabi-nallino-byblion pp.189-190}

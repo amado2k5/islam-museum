@@ -1,13 +1,15 @@
 ---
 id: concept/zanjabil-al-kilab
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zanjabil-al-kilab.md}
 ---
 
 ## الماهية والاختيار
-الماهية: بقلة معروفة، وهي فلفل الماء، وورقها كورق الخلاف إلا أنه أشدّ صفرة، وقضبانها حمر، لها طعم الزنجبيل، ويُذكر أنها تقتل الكلاب. {cite:canon-ibn-sina-print-v1 p.458}
-الطبع: حارة في الثانية يابسة في الأولى. {cite:canon-ibn-sina-print-v1 p.458}
+الطبيعة: عشبة معروفة، فلفل الماء؛ أوراقها تشبه أوراق الصفصاف لكنها أكثر صفرا، سيقانها حمراء، وطعمها زنجبيل. يذكر الكتاب أنه يقتل الكلاب. {cite:canon-ibn-sina-print-v1 p.458}
+الطباع: ساخن عند الدرجة الثانية وجاف عند الدرجة الأولى. {cite:canon-ibn-sina-print-v1 p.458}
 
 ## المنافع بحسب الأعضاء
-الزينة: طريّة مدقوقة مع بزرها تجلو الآثار في الوجه والكلف والنمش. {cite:canon-ibn-sina-print-v1 p.458}
-الأورام والبثور: طريّة تحلّل الأورام الصلبة إذا دُقّت مع بزرها وضُمّدت بها. {cite:canon-ibn-sina-print-v1 p.458}
+الزخرفة: طازجة ومطحونة ببذورها، تمحو العلامات على الوجه، الكلاف، والنماش. {cite:canon-ibn-sina-print-v1 p.458}
+التورم والبثور: طازجة، تذوب التورم الصلب عند سحقها بالبذور ووضعها ككماد. {cite:canon-ibn-sina-print-v1 p.458}

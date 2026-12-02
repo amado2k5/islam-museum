@@ -2,15 +2,15 @@
 id: event/death-of-umm-kulthum-bint-muhammad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/death-of-umm-kulthum-bint-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/death-of-umm-kulthum-bint-muhammad.md}
 ---
 
 ## Özet
-Osman bin Affan'ın [[person/umm-kulthum-bint-muhammad|eşi um Kulthum]] bint al-Nabi, [[person/uthman-ibn-affan|9 Hicri yılında {cite:mubarakpuri-raheeq ص439}]] vefat etti.
+[[person/umm-kulthum-bint-muhammad|Om Kulthum]], Peygamber'in kızı ve eşi [[person/uthman-ibn-affan|Osman bin Affan]], 9 Hicri yılında öldü {cite:mubarakpuri-raheeq p. 439}.
 
 ## Dhu al-Nurain
-Peygamber onun için derin bir üzüntü duydu ve Osman Usman'a şöyle dedi: "Üçüncü bir eşim olsaydı, seninle evlenirdim." Osman ondan önce kız kardeşi Ruqayyah ile evlenmişti, bu yüzden ona Zul-Nurayn {cite:mubarakpuri-raheeq ص439} denildi.
+Peygamber, onun ölümünden derin bir üzüntü aldı ve Osman'a şöyle dedi: "Üçüncü bir eşim olsaydı, onu sana verirdim." Osman kız kardeşi Rukayyah ile evlenmişti—bu da onun 'Zul-Nurayn' (İki Işık) unvanını açıklar. {cite:mubarakpuri-raheeq p. 439}.
 
 ## Genç ziyaretçiler için
-Peygamber'in kızı Um Kulthum vefat etti ve bu onun için derin bir üzüntü yarattı. Kocası Uthman, ondan önce kız kardeşiyle evlendiği için ona Dhu al-Nurayn denildi.
+Peygamber'in kızı Um Kulthum vefat etti ve onun için derin bir üzüntü yaşadı. Kocası Osman daha önce kız kardeşiyle evlenmişti ve bu yüzden ona "iki ışığı olan" denildi.

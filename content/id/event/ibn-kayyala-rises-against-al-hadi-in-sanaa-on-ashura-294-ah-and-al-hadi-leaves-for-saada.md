@@ -2,12 +2,12 @@
 id: event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
 ---
 
-## Ringkasan
-Ibn Kayala menyerang al-Hadi di Sana'a pada hari Ashura, 294 H, tetapi al-Hadi tidak melawannya, meninggalkan Madinah menuju Saada, sementara Ibn Kayalah tetap di sana'a.
+## Ikhtisar
+Pada hari Ashura 294 H, Ibn Kayali berkumpul melawan al-Hadi di Sana'a. al-Hadi tidak melawannya dan meninggalkan Madinah menuju Sa'dah, sementara Ibn Kayyali tetap di Sana'a.
 
 ## Detail
-As'ad ibn Abi Ya'far telah pergi ke tanah Hamdan dan menetap di Burur. Pada hari Ashura di Muharram tahun 294 H, Ibn Kayalah melompat melawan al-Hadi untuk melawannya, tetapi Yahya ibn al-Husayn tidak melawannya. Ia meninggalkan Sana'a menuju Saada, dan Ibn Kayalah tetap tinggal di Sana'a.
+Kitab ini menempatkan Asad ibn Abi Ya'four jauh di wilayah Hamdan, di mana ia bertahan selama perang, pada hari Ashura 294 H, mobilisasi Ibn Kayyali melawan al-Hadi di Sana'a. Al-Hadi tidak melawannya; ia meninggalkan Madinah menuju Sa'da, dan Ibn al-Kayyali tetap di sana. Tahun yang digunakan adalah 294 H, seperti yang tertera di halaman. Tanggal-tanggal yang digunakan dalam kitab ini adalah tanggal Hijriah.

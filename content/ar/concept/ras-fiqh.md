@@ -1,13 +1,14 @@
 ---
 id: concept/ras-fiqh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ras-fiqh.md}
 ---
 ## موجز
-الرأس في اللغة أعلى كل شيء، ويطلق مجازاً على سيد القوم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529}
+في المعجم الرع هو قمة أي شيء، وبالاستعارة هو رئيس الشعب. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529}
 
 ## الحكم الإجمالي
-يجب مسح الرأس في الوضوء باتفاق الفقهاء. وتحرم تغطية الرأس على المحرم بالحج والعمرة، ومن غطاه لزمته الفدية. ويستحب للرجل ستر رأسه في الصلاة بعمامة ونحوها، ويجب على المرأة ستر رأسها في الصلاة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
+مسح الرأس في الوضاء مطلوب باتفاق الفقهاء. لا يجوز للرجل في حالة الإحرام للحج أو العمرة تغطية رأسه، ومن يفعل ذلك عليه فدية. ينصح الرجل بتغطية رأسه بالعمامة أو ما شابهها، ويجب على المرأة تغطية رأسها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
 
-وذهب الجمهور إلى أنه لا يُضرب رأس المجلود في الحد أو التعزير، وخالف أبو يوسف فأجاز ذلك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
+الأغلبية ترى أن رأس الشخص الذي يعاقب عليه بعقوبة ثابتة أو تقديرية لا يجوز ضربه؛ أما أبو يوسف فيختلف مع ذلك ويسمح بذلك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}

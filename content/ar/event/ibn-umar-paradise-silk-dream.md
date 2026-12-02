@@ -1,15 +1,16 @@
 ---
 id: event/ibn-umar-paradise-silk-dream
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ibn-umar-paradise-silk-dream.md}
 ---
 
 ## القصة
-رأى عبد الله بن عمر في المنام كأن في يده قطعة إستبرق، كلما أراد مكاناً من الجنة طارت إليه، فقصها على حفصة فقصتها على النبي فقال «نعم الرجل عبد الله، لو كان يصلي من الليل» {cite:sahih-muslim} [[passage/muslim-2479|مسلم 2479]].
+رأى عبد الله بن عمر في حلم كأن قطعة من البروكيد الحريري في يده؛ أينما شاء في الجنة كانت تطير إليه. أخبر حفصة التي أخبرت النبي قائلا: "عبد الله رجل صالح؛ ليته يصلي ليلا" {cite:sahih-muslim} [[passage/muslim-2479|مسلم 2479]].
 
 ## معناه
-في هذا الحديث أن الرؤيا الصالحة بشارة، وأن النبي فسّرها بأنها دليل على خير ابن عمر، وأوصاه بمواصلة قيام الليل {cite:sahih-muslim}. وهو من نصوص الرؤيا الصالحة في السنن {cite:sahih-muslim}.
+في هذا الحديث الحلم السعيد هو بشارة، وفسره النبي كعلامة على خير ابن عمر، ونصحه بمواصلة صلاة الليل {cite:sahih-muslim}. وهي من نصوص الحلم الصالح في الصحيح {cite:sahih-muslim}.
 
 ## ملاحظات
-هذه الواقعة من أوضح نماذج الأحلام الصالحة في الصحيح؛ يعرضها المتصفح في قسم الأحلام مع بقية نصوص الرؤيا {cite:sahih-muslim}.
+هذه الحلقة من أوضح نماذج الحلم الصالح في الصحيح؛ يعرضها هذا المتصفح في قسم الأحلام مع بقية نصوص الأحلام {cite:sahih-muslim}.

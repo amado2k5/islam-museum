@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-latitude-change-between-moments
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moon-eclipse-latitude-change-between-moments.md}
 ---
-## نصف سدس کی تصحیح
-سقوط کے دقائق میں ان کا نصف سدس جمع کیا جاتا ہے، پھر یہ حاصل مقابلے کے وقت کی عرض کی حرکت میں سے گھٹایا جاتا ہے، تو مطلق آغاز پر چاند کا عرض معلوم ہوتا ہے۔ اسی دقائق کو نصف سدس کے ساتھ عرض کی حرکت پر رکھ کر مطلق اختتام کا عرض ملتا ہے۔ یہ طریقہ دو لمحات کے درمیان عرض کی تصحیح ہے۔ {cite:zij-sabi-nallino-byblion pp.152-153}
+## چھٹی اصلاح
+اس میں خزاں کے منٹ کا چھٹا حصہ شامل کریں اور عرض بلد کی حرکت سے نتیجہ منہا کریں، جس سے چاند کی چوڑائی مطلق گرہن کے آغاز میں بنتی ہے۔ پھر وہی منٹ شامل کیے جاتے ہیں اور عرض بلد کی حرکت میں آدھا چھٹا حصہ شامل کر کے عرض البلد مطلق اختتام پر حاصل ہوتا ہے۔ یہ عمل عرض بلد کو دو لمحوں میں ایڈجسٹ کرتا ہے۔ {cite:zij-sabi-nallino-byblion pp.152-153}
 
-## عبارت پر نوٹ
-نصف سدس کا جملہ صفحہ 153 پر دوبارہ آتا ہے اور کہیں کہیں بگڑا ہوا ہے؛ اس لیے ساخت سیاق سے پڑھ کر بیان کی گئی ہے۔ {cite:zij-sabi-nallino-byblion p.153}
+## مسودہ نویسی پر نوٹ
+صفحہ 153 پر "آدھا چھٹا" جملہ کچھ خلل کے ساتھ دہرایا گیا ہے، اور ساخت کو سیاق و سباق سے پڑھتے ہوئے رپورٹ کیا گیا ہے۔ {cite:zij-sabi-nallino-byblion p.153}

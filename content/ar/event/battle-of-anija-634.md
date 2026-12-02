@@ -1,13 +1,14 @@
 ---
 id: event/battle-of-anija-634
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-anija-634.md}
 ---
-## موجز
-يذكر المقري وقعة أنيجة يوم الخميس لعشر بقين من ذي الحجة سنة ٦٣٤هـ، وفيها قُتل الحافظ [[person/abu-al-rabi-al-kilai|أبو الربيع الكلاعي]]. {cite:nafh-tib-maqqari p.477}
+## نظرة عامة
+يذكر المقري معركة عنيجة يوم الخميس، قبل عشرة أيام من نهاية ذو الحجة 634 ه، والتي وقع فيها حافظ [[person/abu-al-rabi-al-kilai|أبو الربيع الكيلاي]] قتل. {cite:nafh-tib-maqqari p.477}
 
-## مقتل الكلاعي
-يروي المقري أنه لم يزل متقدماً أمام الصفوف مقبلاً على العدو، ينادي بالمنهزمين: «أعن الجنة تفرون». وكان يقول إن منتهى عمره سبعون سنة لرؤيا رآها صغيراً. ورثاه تلميذه ابن الأبار بقصيدته الميمية. {cite:nafh-tib-maqqari p.477}
+## وفاة الكيلاي
+يروي المقري أنه كان دائما في مقدمة الصفوف، يواجه العدو، ينادي الهاربين: "هل تهرون من الجنة؟" كان يقول إن نهاية حياته ستكون سبعين عاما، بسبب حلم رآه في طفولته. كان تلميذه ابن العبار ينعى عليه في مرثية تدني بكلمة ميم. {cite:nafh-tib-maqqari p.477}
 
-لعل هذه الوقعة هي نفسها وقعة أنيشة المذكورة في صفحة أخرى للمتحف؛ يحتاج إلى مراجعة للدمج.
+ربما تكون هذه المعركة هي نفسها معركة أنيشا المذكورة في صفحة أخرى من المتحف. تحتاج إلى مراجعة للدمج.

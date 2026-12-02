@@ -1,29 +1,31 @@
 ---
 id: concept/marar
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/marar.md}
 ---
 
 ## الماهية
-هو السرو الجبلي، فمنه صغير ومنه كبير {cite:canon-ibn-sina-print-v1 p.609}
+إنه السرو الجبلي، بعضها صغير وبعضها كبير {cite:canon-ibn-sina-print-v1 p.609}
 
 ## الطبع
-هو إلى حر ويبس، وحبه حار في الأولى يابس في الثانية {cite:canon-ibn-sina-print-v1 p.609}
+يميل إلى الحرارة والجفاف، وثماره ساخنة في الدرجة الأولى وجافة في الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.609}
 
 ## الأفعال والخواص
-مسخن ملطف مفش، وفي ثمرته مع ذلك قبض، وليس في سائر أجزاء شجرته {cite:canon-ibn-sina-print-v1 p.609}
+إنه يدفأ ويتخفف ويتشتت، كما أن ثماره تحتوي على قابض لا توجد في بقية أجزاء شجرته {cite:canon-ibn-sina-print-v1 p.609}
 
 ## آلات المفاصل
-جيد لشدخ العضل {cite:canon-ibn-sina-print-v1 p.609}
+إنه جيد لسحق العضلة {cite:canon-ibn-sina-print-v1 p.609}
 
 ## أعضاء الصدر
-جيد لأوجاع الصدر والسعال {cite:canon-ibn-sina-print-v1 p.610}
+مفيد لآلام الصدر والسعال {cite:canon-ibn-sina-print-v1 p.610}
 
 ## أعضاء الغذاء
-ينقي ويفتح السدد فيهما، وهو جيد للمعدة شرباً وللنفخ فيها نافع جداً {cite:canon-ibn-sina-print-v1 p.610}
+ينظف ويفتح الانسدادات في المعدة والكبد، وهو مفيد للمعدة عند السكر، وهو مفيد جدا للغازات فيه {cite:canon-ibn-sina-print-v1 p.610}
 
 ## السموم
-يدفع ضرر لسع الهوام والتدخين بأيهما كان، وبأي أجزاء شجرهما كان يطرد الهوام والذباب {cite:canon-ibn-sina-print-v1 p.610}
+يمنع ذلك من لسعة القوارض، والتبخير بأي نوع من أي جزء من أشجارهم يطرد الآفات والذباب {cite:canon-ibn-sina-print-v1 p.610}
 
 ## الرحم والطمث والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أنه يدر البول والطمث، وأنه جيد لخناق الرحم وأوجاعها {cite:canon-ibn-sina-print-v1 p.610}
+يذكر الكتاب أنه يعزز البول والحيض، وأنه مفيد لاختناق الرحم وآلامه {cite:canon-ibn-sina-print-v1 p.610}

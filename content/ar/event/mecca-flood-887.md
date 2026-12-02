@@ -1,14 +1,15 @@
 ---
 id: event/mecca-flood-887
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mecca-flood-887.md}
 ---
-## موجز
-في ذي القعدة سنة 887هـ جاء بمكة سيل وصفه «شذرات الذهب» بأنه هائل لم يسمع بمثله. وذكر أنه خرّب نحو ربع بيوت مكة، وجاز في المسجد الحرام حلق باب الكعبة، وأن من مات فيه لا يحصيهم إلا الله. {cite:shadharat-dhahab p. 346}
+## نظرة عامة
+في ذو القاعدة 887 ه جاء فيضان إلى مكة وصفه "شذارة الذهب" بأنه هائل، ولم يسمع مثله من قبل. ويقال إنه دمر حوالي ربع بيوت مكة، ومر عبر المسجد الحرام ووصل إلى باب الكعبة، ولم يستطع أحد أن يحصي من ماتوا فيها سوى الله. {cite:shadharat-dhahab p. 346}
 
 ## ما يقوله المصدر
-هذه الأوصاف من عبارة المصدر نفسه، وهي تقدير لا إحصاء. لا توجد في البيانات أرقام للضحايا أو ترتيب للأحياء المتضررة، ويحتاج ذلك إلى مصدر إضافي.
+هذه الأوصاف هي صياغة المصدر نفسه، وهي تقدير وليست عدا. البيانات لا تقدم أرقاما للضحايا أو المناطق المتأثرة، والتي تحتاج إلى مصدر إضافي.
 
 ## التاريخ
-ذو القعدة 887هـ، ومقابله الميلادي ⁦(نحو 1482م)⁩ تحويل مشتق. {cite:shadharat-dhahab p. 346}
+ذو القعدة 887 ه، مع ما يعادل غريغوري ⁦(حوالي 1482 ميلادي)⁩ مشتق. {cite:shadharat-dhahab p. 346}

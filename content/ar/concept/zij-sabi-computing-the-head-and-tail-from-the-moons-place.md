@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-computing-the-head-and-tail-from-the-moons-place
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-computing-the-head-and-tail-from-the-moons-place.md}
 ---
 ## موجز
-يستخرج البتاني موضع الرأس الشمالي، ويُسمّى رأس الجوزهر، بالوسط المستخرج للوقت المطلوب على الرسم المذكور في استخراج الأوساط، فما بلغ أُلقي منه دوراً وأثبت الباقي من أول الحمل؛ أما الذنب فيقع على قطر فلكه، أي الجزء المقابل لجزء الرأس درجة بدرجة. {cite:zij-sabi-nallino-byblion p.113}.
+يجد البطاني موقع العقدة الشمالية، المسماة رأس التنين، من متوسط الوقت المطلوب، باستخدام طريقة إيجاد المتوسطات. تزال الدوائر الكاملة ويعد الباقي من النقطة الأولى في الحمل. يقع الذيل على قطر الكرة، النقطة المقابلة للرأس، درجة مقابل درجة. {cite:zij-sabi-nallino-byblion p.113}.
 
-## اللفظ والموضع
-يذكر البتاني أن الرأس الشمالي ويُسمى رأس الجوزهر والذنب هما موضعا تقاطع الفلك المائل مع فلك البروج، وقد تقدم وصفهما في باب أفلاك القمر. {cite:zij-sabi-nallino-byblion p.113}.
+## المصطلح والمكان
+يلاحظ أن العقدة الشمالية، المسماة رأس التنين، والذيل هما المكانان اللذان يلتقي فيهما الكرة المائلة بالزودياك، كما هو موصوف بالفعل في الفصل الخاص بكرات القمر. {cite:zij-sabi-nallino-byblion p.113}.

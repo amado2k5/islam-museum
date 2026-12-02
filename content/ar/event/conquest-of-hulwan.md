@@ -1,14 +1,15 @@
 ---
 id: event/conquest-of-hulwan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-hulwan.md}
 ---
-## موجز
-يروي البلاذري أنه بعد وقعة جلولاء ضم هاشم بن عتبة خيلاً كثيفة إلى [[person/jarir-ibn-abd-allah-al-bajali|جرير بن عبد الله البجلي]] ليقف بين المسلمين وعدوهم. ثم أمره سعد بالنهوض إلى حلوان في نحو ثلاثة آلاف. {cite:futuh-buldan-maarif-1407 p.423}
+## نظرة عامة
+يروي البلذوري أنه بعد معركة جلولا، أضاف هاشم بن عتبة فرسانا كثيفين إلى [[person/jarir-ibn-abd-allah-al-bajali|جرير بن عبد الله البجالي]] ليقف بين المسلمين وعدوهم. ثم أمره سعد بالتقدم نحو حلوان مع حوالي ثلاثة آلاف رجل. {cite:futuh-buldan-maarif-1407 p.423}
 
 ## الفتح
-لما اقترب جرير هرب يزدجرد نحو أصبهان. ففتح جرير [[place/hulwan|حلوان]] صلحاً، وآمن أهلها على دمائهم وأموالهم، ولمن أراد الهرب ألا يُتعرض له. {cite:futuh-buldan-maarif-1407 p.423}
+عندما اقترب جارير، فر يزدگرد نحو أصفهان. أخذ جارير [[place/hulwan|هولوان]] بموجب معاهدة، ومنحت أهلها الأمان لحياتهم وممتلكاتهم، وأن من يرغب في الفرار لا يجب أن يتعرض للتحرش. {cite:futuh-buldan-maarif-1407 p.423}
 
 ## بعد الفتح
-خلف جرير بحلوان [[person/uzra-ibn-qays-al-bajali|عزرة بن قيس البجلي]] ومضى نحو الدينور فلم يفتحها. وفتح قرماسين على مثل صلح حلوان. ثم سار إلى أبي موسى الأشعري سنة 19هـ بأمر عمر، كما يروي البلاذري. {cite:futuh-buldan-maarif-1407 p.423}
+غادر جارير [[person/uzra-ibn-qays-al-bajali|عزرا بن قيس الباجالي]] في حلوان وتوجه نحو دنور، لكنه لم يحلها. استولى على قرماسين بشروط مثل شروط حلوان. ثم، بأمر من عمر، سار إلى أبو موسى الأشعري في عام 19 ه، كما يروي البلضوري. {cite:futuh-buldan-maarif-1407 p.423}

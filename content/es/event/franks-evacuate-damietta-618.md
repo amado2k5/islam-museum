@@ -2,14 +2,16 @@
 id: event/franks-evacuate-damietta-618
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/franks-evacuate-damietta-618.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/franks-evacuate-damietta-618.md}
 ---
-## Resumen
-En 618 H, al-Malik al-Ashraf marchó para ayudar a su hermano al-Kamil, y el ejército de Siria marchó con él. Los francos salieron de Damietta con jinetes y soldados de infantería durante la época de crecida del Nilo. Acamparon junto a un canal, y los musulmanes construyeron un puente sobre el Nilo para cruzarlo, lo que no les impidió llegar a Damietta. La flota llegó y capturó los barcos francos, y alrededor de ochocientos jinetes fueron capturados, entre ellos el señor de Acre y muchos soldados de infantería {cite:shadharat-dhahab p. 79}.
+## Sinopsis
+En el año 618 H Malik al-Ashraf partió para ayudar a su hermano al-Kamil, y el ejército sirio estaba con él. Durante los días de la agresión del Nilo, los extranjeros abandonaron Damieta a caballo y a pie y acamparon en un canal. Los musulmanes liberaron el agua del Nilo sobre él, impidiendo que los británicos llegaran a Damietta. Entonces llegó la flota naval, capturó las embarcaciones de los europeos y capturó unos ochocientos jinetes, incluyendo al gobernante de Acre y a muchos infantes. {cite:shadharat-dhahab p. 79}
 
-Al ver su derrota, solicitaron una tregua a cambio de entregar Damietta a al-Kamil, lo cual este aceptó. Entonces, sus hermanos, al-Muʿazzam y al-Ashraf, llegaron con sus ejércitos en Rajab. Celebró un gran banquete, invitó a los reyes de los francos y les ofreció regalos, y sus hermanos lo atendieron. Fue un día memorable {cite:shadharat-dhahab p. 79}.
+## Paz y recepción
+Cuando los europeos vieron su impotencia, exigieron la paz con la condición de entregar Damietta a Al-Kamil, y Al-Kamil aceptó. Luego, en Rajab, sus dos hermanos, Al-Mu'azzam y Al-Ashraf, llegaron con un ejército. Al-Kamil organizó un gran banquete, convocó a los reyes extranjeros y les otorgó recompensas, mientras Al-Mu'azzam y Al-Ashraf estaban a su servicio. Fue un día memorable. {cite:shadharat-dhahab p. 79}
 
-Raja al-Halli se levantó y recitó un poema en el que aludió a los tres hermanos {cite:shadharat-dhahab p. 79}.
+Entonces Rajeh Al-Hilli se levantó y recitó una qasida en la ocasión, señalando a los tres hermanos. {cite:shadharat-dhahab p. 79}
 
-Así terminó la campaña franca contra Damietta. Los francos la habían tomado en 616 H tras asediar a sus habitantes y tras una epidemia de peste, y la devolvieron dos años después, tras haber perdido debido a la debilidad que habían considerado una ventaja. La lección quedó grabada en la memoria de la gente durante mucho tiempo, ya que vieron que las tierras del Islam no se conquistan sino a través de las debilidades de sus habitantes, no por la fuerza de sus enemigos {cite:shadharat-dhahab p. 66, 79}.
+## Carrera
+Así terminó la expedición de los europeos, en la que tomaron Damieta en 616 de la Hégira, tras sitiar a los habitantes de la ciudad y propagar allí una epidemia. Dos años después, la devolvieron con la debilidad que consideraban botín de guerra. La lección de este incidente permaneció en el corazón de la gente durante mucho tiempo: que las ciudades islámicas no son conquistadas por la fuerza, sino por los errores de sus habitantes. {cite:shadharat-dhahab p. 66, 79}

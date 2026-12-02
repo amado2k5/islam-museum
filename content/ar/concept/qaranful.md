@@ -1,23 +1,25 @@
 ---
 id: concept/qaranful
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/qaranful.md}
 ---
 
 ## الماهية
-نبات في حد الصين، والقرنفل ثمرة ذلك النبات، وهو يشبه الياسمين لكنه أسود، وذكره كنوى الزيتون وأطول وأشد سوادا، وعلكه في قوة علك البطم {cite:canon-ibn-sina-print-v1 p.642}
+نبات على حافة الصين، والقرنفل هو ثمرة هذا النبات؛ يشبه الياسمين لكنه أسود، والجزء الذكري يشبه حفرة الزيتون لكنه أطول وأسود، ولثته قوية مثل صمغ التربنتين {cite:canon-ibn-sina-print-v1 p.642}
 
 ## الاختيار
-أجوده الشبيه بالنوى الجاف العذب الذكي الرائحة {cite:canon-ibn-sina-print-v1 p.642}
+الأفضل هو الذي يبدو كحجر جاف وناعم ذو رائحة مشرقة {cite:canon-ibn-sina-print-v1 p.642}
 
 ## الطبع
-حار يابس في الثالثة {cite:canon-ibn-sina-print-v1 p.642}
+حار وجاف حتى الدرجة الثالثة {cite:canon-ibn-sina-print-v1 p.642}
 
 ## الزينة
-يطيب النكهة {cite:canon-ibn-sina-print-v1 p.642}
+إنه يلين النفس {cite:canon-ibn-sina-print-v1 p.642}
 
 ## أعضاء العين
-يحد البصر وينفع الغشاوة أكلا وكحلا {cite:canon-ibn-sina-print-v1 p.642}
+يحسن الرؤية ويفيد الفيلم مقارنة بالعين التي تؤكل أو في شكل الكحل {cite:canon-ibn-sina-print-v1 p.642}
 
 ## أعضاء الغذاء
-يقوي المعدة والكبد، وينفع من القيء والغثيان {cite:canon-ibn-sina-print-v1 p.642}
+يقوي المعدة والكبد ويحسن القيء والغثيان {cite:canon-ibn-sina-print-v1 p.642}

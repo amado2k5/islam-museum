@@ -2,15 +2,16 @@
 id: journey/dhu-al-ushayra-expedition
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/journey/dhu-al-ushayra-expedition.md}
 ---
-## خلاصہ
-[[person/muhammad|نبی]] جمادی الاولیٰ سنہ 2 ہجری میں ڈیڑھ سو، ایک قول کے مطابق دو سو مہاجرین کے ساتھ نکلے تاکہ شام سے واپس آنے والے قریش کے قافلے کو روکیں۔ وہ ذو العشیرہ پہنچے تو معلوم ہوا کہ قافلہ چند دن پہلے نکل چکا ہے۔ {cite:mubarakpuri-raheeq p.199-200}
+## جائزہ
+دوسرے سال ہجری کے العلا کے جمعہ کو، [[person/muhammad|نبی]] وہ ایک سو پچاس مہاجرین کے ساتھ، یا کہا جاتا ہے کہ دو سو، کے ساتھ شام سے واپس آنے والے قریش قافلے کو روکنے روانہ ہوئے۔ وہ ذو العشیرہ پہنچے اور پایا کہ قافلہ کئی دنوں سے وہاں سے گزر چکا ہے {cite:mubarakpuri-raheeq pp.199-200}.
 
 ## راستہ
-وہ تیس اونٹوں پر تھے جن پر وہ باری باری سوار ہوتے تھے۔ ذو العشیرہ ینبع کے علاقے میں ہے۔ {cite:mubarakpuri-raheeq p.199-200}
+وہ باری باری تینتیس اونٹوں پر سوار ہوتے تھے۔ ذو العشرہ ینبع کے علاقے میں واقع ہے {cite:mubarakpuri-raheeq pp.199-200}.
 
 ## نتیجہ
-اس غزوے میں بنو مدلج اور ضمرہ کے ساتھ عدم جارحیت کا معاہدہ ہوا۔ یہی قافلہ غزوۂ بدر کبریٰ کا سبب بنا۔ {cite:mubarakpuri-raheeq p.199-200}
+اس مہم میں، انہوں نے بنو مدلج اور دمرا کے ساتھ عدم جارحیت کا معاہدہ کیا۔ یہ قافلہ بدر الکبیر کی جنگ کی وجہ ہے {cite:mubarakpuri-raheeq pp.199-200}.
 
-یہی واقعہ [[event/expedition-of-dhu-al-ushayra|غزوۂ ذی العشیرہ]] کے عنوان سے بھی دیکھا جا سکتا ہے۔
+اسی ایونٹ کو یوں بیان کیا گیا ہے [[event/expedition-of-dhu-al-ushayra|ذو العشیرہ مہم]].

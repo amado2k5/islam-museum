@@ -2,15 +2,16 @@
 id: event/umar-ibn-abd-al-aziz-ends-cursing-ali
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/umar-ibn-abd-al-aziz-ends-cursing-ali.md}
 ---
-## خلاصہ
-[[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] نے بنو امیہ کے اس طریقے کو ختم کیا جس کے تحت منبروں پر [[person/ali-ibn-abi-talib|علی بن ابی طالب]] پر سب و شتم کیا جاتا تھا۔ انہوں نے شہروں کو خط لکھ کر اس کے ترک کا حکم دیا۔ {cite:khudari-umayyad-state p.330}
+## جائزہ
+[[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] اموی لعنت کا خاتمہ [[person/ali-ibn-abi-talib|علی ابن ابی طالب]] اسٹیڈیم سے مختلف صوبوں کو ایک خط بھیجا گیا جس میں انہیں اسے چھوڑنے کی درخواست کی گئی۔ {cite:khudari-umayyad-state p.330}
 
-## اس کی جگہ
-اس کی جگہ انہوں نے عدل و احسان کی آیت پڑھوائی، جو [[passage/quran-16-90|سورۃ النحل 16:90]] ہے۔ {cite:khudari-umayyad-state p.330}
+## متبادل
+اس کے بجائے، انہوں نے انصاف اور مہربانی کے بارے میں ایک آیت شامل کی: [[passage/quran-16-90|النحل 16:90]]. {cite:khudari-umayyad-state p.330}
 
-## ساتھ کی روایات
-کتاب بیان کرتی ہے کہ یہ اقدام اس وقت ہوا جب عمر کو عبیداللہ بن عتبہ بن مسعود نے توجہ دلائی، اور کثیر عزہ نے اس پر ان کی مدح کی۔ {cite:khudari-umayyad-state p.330}
+## منسلک رپورٹس
+کتاب میں ذکر ہے کہ یہ واقعہ اس وقت پیش آیا جب عبید اللہ ابن عتبہ ابن مسعود نے انہیں خبردار کیا، اور عوضہ کے باغیوں نے اس پر مبارکباد دی۔ {cite:khudari-umayyad-state p.330}
 
-کتاب اس فعل کے لیے ان کی خلافت ⁦(99 تا 101 ہجری)⁩ کے اندر کوئی تاریخ نہیں دیتی۔
+کتاب میں اس واقعے کی تاریخ واضح نہیں کی گئی جو ان کے خلافت ⁦(99–101 ہجری)⁩ کے دوران پیش آیا۔

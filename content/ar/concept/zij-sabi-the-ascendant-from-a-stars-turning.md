@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-the-ascendant-from-a-stars-turning
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-the-ascendant-from-a-stars-turning.md}
 ---
 ## موجز
-يعرف البتاني الطالع بإضافة ما دار من الفلك منذ طلوع الكوكب إلى أزمان المطالع التي بإزاء الجزء الذي يطلع معه الكوكب في الإقليم، فيعرف بالناتج الطالع ووسط السماء على الرسم المتقدم. وله جهة أخرى: تؤخذ القوس الراجعة فتُنقص من أزمان المطالع التي تتوسط السماء مع الكوكب في الفلك المستقيم إذا كان الكوكب في ناحية المشرق، وتُزاد عليها إذا كان في ناحية المغرب. {cite:zij-sabi-nallino-byblion pp.55-56}.
+يجد البطاني الصاعد بإضافة الجزء من الكرة الذي انقلب منذ صعود النجم إلى أوقات الصعود مقابل الجزء الذي يرتفع مع النجم في المناخ؛ ونتيجة لذلك يجد الصاعد ومنتصف السماء بالإجراء السابق. طريقة أخرى تأخذ القوس العائد ويطرحه من أوقات الصعود للجزء الذي يبلغ ذروته بالنجم في الكرة اليمنى عندما يكون النجم في الجانب الشرقي، ويضيفه عندما يكون في الغرب. {cite:zij-sabi-nallino-byblion pp.55-56}.
 
-## الغاية من القياس
-ويتمّ بذلك الغرض الذي بدأ به الباب: استخراج الطالع ووسط السماء من قياس كوكب واحد، من غير قياس للشمس. {cite:zij-sabi-nallino-byblion p.56}.
+## ما الغرض من القياس
+هذا يكمل الهدف الذي بدأ به الفصل، وهو اشتقاق الصاعد والمنتصف السماوي من قياس نجم واحد دون قياس الشمس. {cite:zij-sabi-nallino-byblion p.56}.

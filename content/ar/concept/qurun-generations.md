@@ -1,17 +1,18 @@
 ---
 id: concept/qurun-generations
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/qurun-generations.md}
 ---
 ## التعريف
-القرن في كلام العرب القوم المقترنون في الزمان، ثم استعمل في مدة الزمان نفسه، وقدّر الفقهاء والمؤرخون القرن بنحو مئة سنة. {cite:athar-baqiya-thaqafa-2008}
+في كلام العرب، القرن هو الشعب المرتبط في عصر واحد، وأصبح يستخدم الكلمة لفترة زمنية بحد ذاتها؛ ويعتقد الفقهاء والمؤرخون أنها تقارب مئة عام. {cite:athar-baqiya-thaqafa-2008}
 
-## خير القرون
-جاء في الصحيحين: خير القرون قرني ثم الذين يلونهم ثم الذين يلونهم، ومعناه فضل الصحابة ثم التابعين ثم تابعيهم على سائر الأجيال. {cite:mubarakpuri-raheeq}
+## أفضل الأجيال
+في الصحيحين: أفضل الأجيال لي، ثم من يتبعهم، ثم من يتبعهم — أي تميز الصحابة، ثم الأتباع، ثم أتباعهم في كل العصور اللاحقة. {cite:mubarakpuri-raheeq}
 
-## القرون في القرآن
-ذكر القرآن إهلاك القرون الظالمة كعاد وثمود، وأن الله لم يهلك قرنا إلا بعد إرسال الرسل إليه. {cite:muruj-al-dhahab}
+## الأجيال في القرآن الكريم
+يروي القرآن عن هلاك أجيال الفاسدين مثل عاد وثمود، وأن الله لم يهلك جيلا قبل أن يرسل له رسلا. {cite:muruj-al-dhahab}
 
-## القرون عند المؤرخين
-قسّم المؤرخون والمقايضون الزمن إلى أدوار وقرون، وعدّ البيروني في الآثار الباقية مقادير الأزمنة وأسماء العصور عند الأمم. {cite:athar-baqiya-thaqafa-2008}
+## أجيال للمؤرخين
+قسم المؤرخون الزمن إلى عصور وأجيال، وحدد البروني في الأثر الباقية مقاييس الزمن وأسماء العصور بين الأمم. {cite:athar-baqiya-thaqafa-2008}

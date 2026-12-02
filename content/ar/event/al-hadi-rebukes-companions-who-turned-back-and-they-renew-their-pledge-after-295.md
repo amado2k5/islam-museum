@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295"
+id: event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295.md}
 ---
 
-## موجز
-يعنف الهادي أصحابه الذين انهزموا بعد مقتل يوسف، فيعتذرون ويجددون البيعة ويصححون التوبة.
+## نظرة عامة
+بعد مقتل يوسف، يوبخ الهادي الصحابة الذين فروا، فيعتذرون ويجددون العهد ويعبرون عن توبتهم بصوت عال.
 
 ## تفصيل
-لما أُتي بيوسف قتيلاً خرج الهادي مريضاً، فرأى أصحابه منهزمين، فعنّفهم، وذكر أنه تخلف عنهم ساعة واحدة فوجد فيهم العدو مدخلاً، ولم يعطفوا على أخيهم حين جُرح معهم، وأن هذه ثمرة فساد النيات وإضمار الملالة للجهاد وضعف اليقين. فقالوا إن الذنب وقع عليهم بما فعلوا، وإن توبيخه وكثرة احتجاجه عليهم حتى جددوا البيعة وصححوا التوبة.
+عندما أحضر جسد يوسف، خرج الهادي رغم مرضه ورأى رفاقه هاربين. وبخاهم. قال إنه كان بعيدا عنهم ساعة واحدة ووجد العدو دخولا، وأنهم لم يعودوا من أجل أخهم الجريح الذي أصيب بينهم، وأن هذا ثمرة نوايا فاسدة، وتعب خفي من الحرب المقدسة ويقين ضعيف. قالوا إن الخطأ وقع عليهم بسبب ما فعلوه، وأن توبيخه وحججه ضدهم استمرت حتى جددوا العهد وأظهروا توبة ثابتة. ثم قال الهادي إن الناس عادوا فقط بسبب بعض العصيان بينهم، وبدأ يروي لهم القصة التي يرويها القرآن عن شعب موسى وبلعام بن بعورة. السجل لا يقتبس تلك القصة. تنقطع الجملة المطبوعة عند أسفل الصفحة وتستمر في الصفحة 385.

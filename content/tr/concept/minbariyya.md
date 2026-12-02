@@ -2,11 +2,11 @@
 id: concept/minbariyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/minbariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/minbariyya.md}
 ---
 ## Tanım
-Vaaz kürsüsü, vaaz kürsüsünden adını alır ve miras olarak adlandırılan konulardan biridir; yani her birine Akdriya ve Dinaria gibi bir unvan verilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}
+Vaaz kürsüsü, vaaz kürsüsünden adını alır ve mirasta bahsedilen konulardan biridir; yani her kürsüye Adria ve Dinaria gibi unvanlar verilmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}
 
-## Durumun Resmi ve Kararı
-Bu, 'awl' ('awl') sorunlarından biridir ve formu şudur: Ölen kişi geride bir eş, iki kız ve iki ebeveyn bırakır. Ali'ye kürsüdeyken bu konuda soru sorulduğunda, Fiyatı dokuz oldu ve nişanına devam etti. Baskı başlangıçta yirmi dörtten başlar, böylece yirmi yedi olur, böylece eşin payı yirmi yedi paydan üçü olur, yani dokuz paydır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}
+## Genel Bakış ve Dava Kararları
+Bu, "Al-Wol"un baskılarından biridir ve formu ölen kişidir; geride bir eş, iki kız ve ebeveyn bırakır. Ali'ye kürsüdeyken bu konuda sorulduğunda, Fiyat dokuz oldu ve nişanına devam etti. Orijinal baskı yirmi dörtten başladı ve yirmi yedi oldu, böylece eşin payı yirmi yedi payın üçü, yani dokuz paydı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}

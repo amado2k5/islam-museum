@@ -2,12 +2,12 @@
 id: concept/mabadi-ilaj-amrad-al-asab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mabadi-ilaj-amrad-al-asab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/mabadi-ilaj-amrad-al-asab.md}
 ---
 
-## Sinir Arıtması
-Tedavi, sinirlerin arındırılmasına ve ruh hallerini değiştirmeye odaklanır; tamamen atılması gereken en fazla madde, kusmukları güçlü ilaçlardır (isimleri aktarılmaz) ve hafif kusma kuru banyo ve orta derecede egzersiz içerir {cite:canon-ibn-sina-print-v2 p.135}.
+## Sinir temizliği
+Tedavi, sinirlerin arındırılması ve alışkanlıklarının değiştirilmesini içerir; tamamen ortadan kaldırılması gereken, güçlü narkotikler olan soğuk maddelerdir (isimleri geçmemiştir), nazik sinir giderme kaynakları ise kuru banyo ve orta derecede egzersizlerdir {cite:canon-ibn-sina-print-v2 p.135}
 
-## Sporla Ruh Hali Değiştirme
-Temizlenmeden sonra yapılan egzersiz, her organın ihtiyacına göre en iyi ruh hali değiştiricidir ve yavaş yavaş başlayıp orta seviyeye {cite:canon-ibn-sina-print-v2 p.135} yükselmelidir
+## Egzersizle ruh halini değiştirmek
+Temizlenmeden sonra egzersiz mizaçta en iyi değişimdir; her üyenin kendine özgü bir mizaç var; daha nazik olanla başlamalı ve yavaş yavaş orta güçte bir şeye geçmelisiniz {cite:canon-ibn-sina-print-v2 p.135}

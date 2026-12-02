@@ -1,14 +1,15 @@
 ---
 id: event/yazid-khurasan-campaigns
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/yazid-khurasan-campaigns.md}
 ---
-## موجز
-خلف [[person/yazid-ibn-al-muhallab|يزيد بن المهلب]] أباه المهلب في خراسان، فغزا مغازي كثيرة. وبعده ولّى الحجاج أخاه [[person/al-mufaddal-ibn-al-muhallab|المفضل بن المهلب]]. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+[[person/yazid-ibn-al-muhallab|يزيد بن المحلوب]] خلف والده المحلبين في خراسان وشن العديد من الحملات. بعده عين الحجاج أخاه [[person/al-mufaddal-ibn-al-muhallab|المفدل بن المحل]]. {cite:futuh-buldan-maarif-1407}
 
-## مغازي يزيد
-فُتحت البتم على يد [[person/mukhallad-ibn-yazid|مخلد بن يزيد]]. وصار [[person/abd-al-rahman-ibn-al-abbas|عبد الرحمن بن العباس]] إلى هراة بعد هزيمة ابن الأشعث، فقتل [[person/al-ruqad-al-mutakki|الرقاد المتكي]] وجبى الخراج. فسار إليه يزيد فاقتتلوا فهزمهم، وأمر بالكف عن اتباعهم، ولحق الهاشمي بالسند. وغزا يزيد خوارزم وأصاب سبياً، فلبس الجند ثياب السبي فماتوا من البرد. {cite:futuh-buldan-maarif-1407}
+## حملات يزيد
+تم الاستيلاء على الباتم بواسطة [[person/mukhallad-ibn-yazid|مخلاد بن يزيد]]. [[person/abd-al-rahman-ibn-al-abbas|عبد الرحمن بن العباس]] ذهب إلى هرات بعد هزيمة ابن العاشث، وقتل [[person/al-ruqad-al-mutakki|الرقاد المطكي]] وجمع ضريبة الأرض. سار يزيد ضده، قاتلوا وهزمهم وأمر بعدم مطاردتهم؛ ذهب الهاشمي إلى السند. غزى يزيد خوارزم وأسر أسرى، وارتدى الجنود ملابس الأسرى وماتوا من البرد. {cite:futuh-buldan-maarif-1407}
 
-## ولاية المفضل
-ففتح المفضل بادغيس بعد أن انتقضت، وأصاب غنائم قسمها بين الناس. {cite:futuh-buldan-maarif-1407}
+## حكم المفضل
+احتل بادغيس بعد أن تمرد، وأخذ غنائم وقسمها بين الناس. {cite:futuh-buldan-maarif-1407}

@@ -1,16 +1,17 @@
 ---
 id: event/silves-recovery-586
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/silves-recovery-586.md}
 ---
-## موجز
-يروي المقري أنه بلغ يعقوب المنصور الموحدي في سنة 586هـ أن الإفرنج ملكوا [[place/silves|شلب]]، فتوجه إليها بنفسه وحاصرها وأخذها. {cite:nafh-tib-maqqari p. 384}
+## نظرة عامة
+يذكر المقري أنه في عام 586 ه، وصلت أخبار إلى يعقوب المنصور الموحدي بأن الفرنجة قد استولوا عليها [[place/silves|الغابات]]. ذهب إليها بنفسه، وحاصره، واستعاده. {cite:nafh-tib-maqqari p. 384}
 
-## الاسترجاع
-أنفذ المنصور في الوقت جيشاً من الموحدين والعرب ففتح أربع مدن كان الإفرنج قد أخذوها من المسلمين قبل ذلك بأربعين سنة. {cite:nafh-tib-maqqari p. 384}
+## الاستعادة
+أرسل المنصور فورا جيشا مكونا من الموحدين والعرب، استعادوا أربع مدن استولوا عليها الفرنجة من المسلمين قبل أربعين عاما. {cite:nafh-tib-maqqari p. 384}
 
 ## الهدنة
-خافه صاحب طليطلة وسأله الهدنة، فهادنه خمس سنين. {cite:nafh-tib-maqqari p. 384}
+خوفا من سلطته، طلب سيد طليطلة هدنة، وتم إبرام هدنة لمدة خمس سنوات بينهما. {cite:nafh-tib-maqqari p. 384}
 
-القائد: [[person/yaqub-al-mansur-al-muwahhidi|يعقوب المنصور]]. والتاريخ محوَّل تحويلاً مشتقاً.
+القائد هو [[person/yaqub-al-mansur-al-muwahhidi|يعقوب المنصور]]. يتم تحويل التاريخ عن طريق الخصم.

@@ -1,16 +1,17 @@
 ---
 id: event/killing-of-ayatghamish-610
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/killing-of-ayatghamish-610.md}
 ---
-## موجز
-في المحرم سنة 610هـ قُتل أيتغمش، صاحب همذان، بعد أن أنعم عليه الخليفة وأرسله إلى همذان. {cite:kamil-ibn-al-athir p.360}
+## نظرة عامة
+في محرم 610 ه، قتل أياغ غاميش، سيد همذان، بعد أن كرمه الخليفة وأرسله إلى هماذن. {cite:kamil-ibn-al-athir p.360}
 
-## الخبر
-يروي ابن الأثير أن أيتغمش قدم بغداد فشرّفه الخليفة بالخلع وسيّره إلى همذان. فوصل إلى بلاد ابن ترجم ينتظر عساكر بغداد. وكان الخليفة قد عزل سليمان بن ترجم عن إمارة عشيرته من التركمان وولّى أخاه الأصغر. {cite:kamil-ibn-al-athir p.360}
+## الحساب
+يروي ابن الأثير أن أياغ الغالب جاء إلى بغداد، فكرمه الخليفة برداء شرف وأرسله إلى همذان. وصل إلى أراضي ابن ترجم، منتظرا جيوش بغداد. كان الخليفة قد أزال سليمان بن ترجم من قيادة قبيلته التركمانية وعين أخاه الأصغر. {cite:kamil-ibn-al-athir p.360}
 
-فأرسل سليمان إلى منكلي يعرّفه بحال أيتغمش، فأخذوه وقتلوه وحملوا رأسه إلى منكلي، وتفرق أصحابه. {cite:kamil-ibn-al-athir p.360}
+أرسل سليمان إلى منجلي ليخبره بوضع أياغغاميش. قبضوا عليه وقتلوه، وحملوا رأسه إلى منغلي، وتفرق رفاقه. {cite:kamil-ibn-al-athir p.360}
 
-## بعده
-يذكر ابن الأثير أن الأمر عظم على الخليفة، فأرسل ينكر على منكلي. فأجاب جواباً شديداً، وتمكن من البلاد. {cite:kamil-ibn-al-athir p.360}
+## بعد ذلك
+يقول ابن الأثير إن الأمر كان خطيرا على الخليفة، فأرسل ليوبخ منغلي. رد منجلي بقسوة وتولى السيطرة على الأراضي. {cite:kamil-ibn-al-athir p.360}

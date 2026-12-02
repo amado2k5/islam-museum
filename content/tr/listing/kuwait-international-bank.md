@@ -2,15 +2,15 @@
 id: listing/kuwait-international-bank
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/listing/kuwait-international-bank.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/listing/kuwait-international-bank.md}
 ---
 
 ## Özet
-Kuveyt Uluslararası Bankası, Kuveyt Şehri'nde bulunan ve bireylere ve şirketlere İslami bankacılık ve finansman hizmetleri sunan İslami bir bankadır ve Kuveyt Merkez Bankası tarafından denetlenmektedir. {cite:wikipedia-kuwait-international-bank-en}
+Kuveyt Uluslararası Bankası, Kuveyt Şehri'nde bulunan ve bireyler ile şirketler için İslami bankacılık hizmetleri ve finansman hizmetleri sunan İslami bir bankadır; Kuveyt Merkez Bankası tarafından denetlenmektedir. {cite:wikipedia-kuwait-international-bank-en}
 
-## Yol
-1973 yılında Bank of Kuwait Real Estate adıyla kurulmuş, 1984 yılında tescil edilmiş ve 2007 yılında tamamen Şeriat hukukuna uygun şekilde faaliyet göstermek üzere dönüşümünü tamamlamış ve mevcut adını almıştır. {cite:wikipedia-kuwait-international-bank-en}
+## Hat
+Banka, 1973 yılında Bank of Kuwait Real Estate adıyla kurulmuş, 1984 yılında tescil edilmiş ve 2007 yılında tamamen Şeriat doğrultusunda faaliyet göstermek üzere dönüşümünü tamamlamış ve mevcut adını almıştır. {cite:wikipedia-kuwait-international-bank-en}
 
 ## Kaynaklar
-- İngilizce Vikipedi, "Kuveyt Uluslararası Bankası," inceleme 1370112239. {cite:wikipedia-kuwait-international-bank-en}
+- İngilizce Vikipedi, "Kuveyt Uluslararası Bankası," 1370112239 inceleme. {cite:wikipedia-kuwait-international-bank-en}

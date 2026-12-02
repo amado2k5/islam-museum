@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-mean-conjunction-hours-after-noon-at-raqqa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-mean-conjunction-hours-after-noon-at-raqqa.md}
 ---
 ## موجز
-يحسب البتاني الاجتماع الأوسط من الأيام الماضية في الشهر وساعات معتدلة من انتصاف النهار بالرقة إلى وقت الاجتماع أو الاستقبال بمسيرهما الأوسط، ثم يُعرف وسط الشمس ووسط القمر وخاصة القمر وحركة العرض لذلك الوقت من الجداول الأربعة. {cite:zij-sabi-nallino-byblion p.139}.
+يحسب البطاني متوسط الاقتران من الأيام التي مرت في الشهر والساعات المتساوية من الظهر في الرقة إلى وقت الاقتران أو المعارضة بحركة متوسطة. ثم تؤخذ الشمس المتوسطة، والقمر المتوسط، وشذوذ القمر، وحركته في خط العرض من الجداول الأربعة لذلك الوقت. {cite:zij-sabi-nallino-byblion p.139}.
 
-## التقويم بالتأريخ القبطي
-إذا أردت الحساب بتأريخ القبط فإن السنين تُحسب من ذي القرنين مع زيادة السنة التي أنت فيها، وتُنقَص من ذلك مائتان وسبعة وثمانون، والباقي تُطلب له الجداول، ويُنظر في الأيام القبطية من توت. {cite:zij-sabi-nallino-byblion p.139}.
+## الحساب حسب تاريخ القبطيين
+عندما يستخدم الحساب التاريخ القبطي، تعد السنوات من ذو القرنين مع السنة الحالية، وتخصم مئتين وسبعة وثمانين؛ أما الباقي فيتم النظر فيه في الجداول، وتعد أيام القبطية من توتات. {cite:zij-sabi-nallino-byblion p.139}.

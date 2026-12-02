@@ -2,19 +2,14 @@
 id: person/abd-al-rahman-al-sadi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-rahman-al-sadi.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/abd-al-rahman-al-sadi.md}
 ---
-
 ## Vue d'ensemble
-Abd al-Rahman ibn Abdallah ibn Imran al-Sa'di est décrit par al-Zirikli comme un historien. Il naquit à Tombouctou en 1004 H, 1595 ap. J.-C., et mourut en 1066 H, 1656 ap. J.-C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 313}.
+Abd al-Rahman ibn Abdullah ibn Imran al-Sa'di, décrit par al-Zarkali comme historien. Il est né à Tombouctoue en 1004 H, ce qui correspond à 1595 AD, et est mort en 1066 H, l'équivalent de 1656 AD {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 313}.
 
 ## Sa vie
-Il se rendit à Djenné, sur le fleuve Niger, et prit la charge d'imam à la mosquée de Sankoré. Il voyagea beaucoup et occupa plusieurs charges, s'établit dans le royaume songhaï, et y mourut {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 313}.
+Il voyagea à Jenni, sur le fleuve Niger, et servit comme imam à la mosquée Sankor. Il voyagea beaucoup et occupa divers postes, s'installant dans le royaume de Sonarhay, où il mourut {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 313}.
 
-## Son œuvre
-Il écrivit le Tarikh al-Sudan, qui a été imprimé et traduit en français {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 313}.
+## Auteur
+Il a une histoire du Soudan, qui a été publiée et traduite en français {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 313}.

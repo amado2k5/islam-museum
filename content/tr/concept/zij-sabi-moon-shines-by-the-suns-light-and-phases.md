@@ -2,11 +2,11 @@
 id: concept/zij-sabi-moon-shines-by-the-suns-light-and-phases
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-moon-shines-by-the-suns-light-and-phases.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-moon-shines-by-the-suns-light-and-phases.md}
 ---
 ## Özet
-Al-Battani, ayın ışığı güneşten aldığını ve güneşe bakan yarımkürenin parlak olduğunu açıklar; eğer Dünya'ya bakan yarımküre aydınlatılırsa, dolunay ayın ortasında görünür ve ışıldayan ay dünyadan daha uzakta olan taraftaysa aydınlanır. {cite:zij-sabi-nallino-byblion p.92}.
+Al-Batani ayın ışığı güneşten aldığını ve güneşe bakan yarım açık yarı olduğunu açıklar. Dünya'ya bakan yarı açık yarı olduğunda, ay ayın ortasında dolunay görünür; Dünya'ya bakan yarı döndüğünde ise yenidir. {cite:zij-sabi-nallino-byblion p.92}.
 
-## Gösterilen şekil
-Al-Battani, ayın yörüngesi için bir daire ve güneş için bir daire çizerek, güneşe her mesafede bir nokta tahmin eder ve parlak parçanın ayın çemberin yüzeyindeki ve küredeki güneşten uzaklığına bağlı olarak nasıl arttığını veya azaldığını gösterir. {cite:zij-sabi-nallino-byblion p.92}.
+## Grafik
+Ay küresinin bir çemberini ve yanında güneş çemberi çizer, ayı güneşten her mesafeye yerleştirir, parlak parçanın bu mesafeyle nasıl büyüyüp daraldığını gösterir; önce düz bir daire üzerinde, sonra bir küre üzerinde. {cite:zij-sabi-nallino-byblion p.92}.

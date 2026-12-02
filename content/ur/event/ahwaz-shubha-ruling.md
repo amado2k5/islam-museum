@@ -2,15 +2,16 @@
 id: event/ahwaz-shubha-ruling
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ahwaz-shubha-ruling.md}
 ---
 ## خلاصہ
-رشید نے عبیداللہ بن المہدی کو اہواز کی زمین کی مزارعت دی، پھر اس میں شبہ پیدا ہوا تو مأمون نے اس کا جائزہ لینے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407}
+الرشید نے عبید اللہ ابن المهدی کو اہواز میں مشترکہ زراعت کے لیے زمین کا امتیاز دیا۔ پھر شک و شبہات پیدا ہوئے، تو المأمون نے اس کا جائزہ لینے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407}
 
-## خبر
-ایک قوم نے معاملہ مأمون تک پہنچایا۔ تو انہوں نے زمین کا جائزہ لینے اور اس پر کھڑے ہونے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407}
+## کہانی
+لوگوں نے معاملہ المأمون کے سامنے پیش کیا، جس نے زمینوں کی جانچ اور معائنہ کا حکم دیا۔ {cite:futuh-buldan-maarif-1407}
 
-جو حصہ شبہ سے خالی تھا اسے نافذ کیا گیا، اور جس میں شک تھا اسے «المشکوک فیہ» کہا گیا۔ اور مصدر کہتا ہے کہ یہ نام اہواز میں معروف ہے۔ {cite:futuh-buldan-maarif-1407}
+جو بلا شبہ کیا گیا، وہ کیا گیا؛ جو مشکوک تھا اسے "مشکوک" کہا گیا۔ ذرائع کے مطابق یہ نام اہواز کو معلوم ہے۔ {cite:futuh-buldan-maarif-1407}
 
-## ملاحظات
-بیانات نہ تاریخ دیتے ہیں اور نہ تفصیلی مقام؛ مزید ماخذ درکار ہے۔
+## نوٹس
+ڈیٹا تفصیلی تاریخ یا مقام فراہم نہیں کرتا؛ ایک اضافی ماخذ کی ضرورت ہے۔

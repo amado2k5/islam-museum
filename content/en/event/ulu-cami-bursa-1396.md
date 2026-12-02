@@ -1,11 +1,12 @@
 ---
 id: event/ulu-cami-bursa-1396
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ulu-cami-bursa-1396.md}
 ---
 ## Overview
-Bayezid I built Bursa's Grand Mosque (Ulu Cami) in 1396-1399 CE, financed with the spoil of his victory over the crusader army at Nicopolis on 24 September 1396. {cite:freely-ottoman-architecture-2011 p. 42}
+Bayezid I had the great mosque of Bursa (Ulu Cami) built between 1396 and 1399 AD, thanks to resources from the spoils of his victory over the crusader army at Nicopolis on September 24, 1396. {cite:freely-ottoman-architecture-2011 p. 42}
 
-## The grandest mosque of Anatolia
-Freely calls it the grandest of all the great mosques erected in Anatolia in the two centuries before the conquest of Constantinople in 1453; twelve great piers divide its vast interior into twenty domed bays, and its two minarets rise from the north corners, the first carrying an inscription naming Bayezid I. {cite:freely-ottoman-architecture-2011 p. 42}
+## The largest mosque in Anatolia
+Some consider it the largest of all the great mosques built in Anatolia during the two centuries preceding the conquest of Constantinople in 1453; twelve imposing pillars divide its vast interior into twenty bays topped with domes, and its two minarets rise from the north corners, the first bearing an inscription mentioning the name Bayezid I. {cite:freely-ottoman-architecture-2011 p. 42}

@@ -2,10 +2,11 @@
 id: event/khatt-humayun-1272
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/khatt-humayun-1272.md}
 ---
-## خلاصہ
-سنہ 1856ء ⁦(1272ھ)⁩ میں سلطان [[person/abd-al-majid-i-uthmani|عبد المجید اول]] کے نام سے خطِ ہمایوں جاری ہوا، جس نے خطِ گلخانہ کے اصولوں کی تائید کی اور ریاست کی غیر مسلم رعایا کو مزید امتیازات اور تحفظات دیے۔ {cite:dawlat-uthmaniyya-salabi p.376} یہ [[place/istanbul|استنبول]] میں پڑھ کر سنایا گیا۔
+## جائزہ
+شاہی فرمان ⁦(ہمایون لائن)⁩ 1856 عیسوی ⁦(1272 ہجری)⁩ میں سلطان کے نام پر جاری کیا گیا [[person/abd-al-majid-i-uthmani|عبدالمجید اول]]، گلہان فرمان کے اصولوں کی توثیق کرتے ہوئے اور ملک میں غیر مسلم شہریوں کے لیے مراعات و استثنیٰ کے اضافے کی تصدیق کرتے ہوئے۔ {cite:dawlat-uthmaniyya-salabi p.376} پڑھیں [[place/istanbul|استنبول]].
 
-## مشتملات
-صلابی اسے پہلے خط سے زیادہ جرأت مند اور مغرب سے اخذ کرنے میں زیادہ تیز بتاتے ہیں۔ اس کے مشمولات میں التزام کا نظام ختم کرنا، رشوت اور بدعنوانی کا خاتمہ، بھرتی میں مسلمانوں اور دوسروں کے درمیان مساوات، اور تمام رعایا سے ان کے مذہب و مسلک سے قطع نظر برابر سلوک شامل ہیں۔ {cite:dawlat-uthmaniyya-salabi p.376}
+## اس میں کیا شامل ہے
+منفی لوگ اسے پہلے سے زیادہ جرات مندانہ اور مغرب سے قرض لینے کے زیادہ خواہشمند قرار دیتے ہیں۔ اس کے مندرجات میں شامل ہیں: ٹیکس نظام کا خاتمہ، رشوت اور بدعنوانی کا خاتمہ، مسلمانوں اور دوسروں کے درمیان مساوی بھرتی، اور تمام رعایا کے ساتھ مساوی سلوک، چاہے ان کے مذہب یا اسکول کچھ بھی ہوں۔ {cite:dawlat-uthmaniyya-salabi p.376}

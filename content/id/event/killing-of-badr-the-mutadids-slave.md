@@ -2,13 +2,13 @@
 id: event/killing-of-badr-the-mutadids-slave
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/killing-of-badr-the-mutadids-slave.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/killing-of-badr-the-mutadids-slave.md}
 ---
-## Ringkasan
-Pada tahun 289 H, al-Tabari menyebutkan pembunuhan Badr, budak Khalifah al-Mu'tadid. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
+## Ikhtisar
+Pada tahun 289 H, al-Tabari menyebutkan pembunuhan Badr, pelayan sang agresor. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
 
-## Alasannya menurut al-Tabari
-Al-Tabari menyebutkan bahwa al-Qasim ibn Ubayd Allah takut Badr akan datang ke hadapan al-Muktafi dan memberitahunya tentang rencana al-Qasim untuk menyingkirkan kekhalifahan dari keturunan al-Mu'tadid, sehingga ia berusaha menghancurkannya. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
+## Menurut penolakan tersebut, alasannya
+Al-Tabari mengklaim bahwa al-Qasim ibn Ubayd Allah takut Badr akan muncul di hadapan al-Muktafi, penerus al-Mu'tadid, dan mengungkapkan rencana al-Qasim: memindahkan kekhalifahan dari putra-putra al-Mu'tadid. Karena alasan ini, ia berusaha membuat Badr menghilang. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
 
-Kecuali disebutkan di sini: rincian pembunuhan dan sumber lainnya; membutuhkan sumber tambahan.
+Yang tidak dibahas di sini: rincian kejahatan dan laporan dari sumber lain. Sumber tambahan diperlukan untuk melengkapi informasi ini.

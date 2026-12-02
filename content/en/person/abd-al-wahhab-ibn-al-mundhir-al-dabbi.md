@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b95, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/393" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b95, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/393" }
 ---
 ## Summary
 Abd al-Wahhab ibn al-Mundhir al-Dabbi was a jurist and worshipper who fasted and prayed much. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 673, sequence 674, on page 393. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/393}

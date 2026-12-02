@@ -1,16 +1,17 @@
 ---
 id: event/death-of-hajjaj-95
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/death-of-hajjaj-95.md}
 ---
-## موجز
-مات [[person/al-hajjaj-ibn-yusuf|الحجاج بن يوسف]] سنة 95هـ بواسط وهو ابن أربع وخمسين سنة، وكانت إمارته على الناس عشرين سنة، بحسب ما يذكره بكر. {cite:bakr-umayyad-state-1134715 p. 245}
+## نظرة عامة
+[[person/al-hajjaj-ibn-yusuf|الحجاج بن يوسف]] توفي في عام 95 ه في واسط عن عمر يناهز أربعة وخمسين عاما. استمر حكمه على الشعب عشرين عاما، وفقا لكتاب بكر. {cite:bakr-umayyad-state-1134715 p. 245}
 
 ## ما يذكره الكتاب
-يورد الكتاب أن عدد من قتلهم صبراً مئة وعشرون ألفاً سوى من قُتل في جيوشه وحروبه. ويذكر أنه مات وفي سجنه خمسون ألف رجل وثلاثون ألف امرأة. {cite:bakr-umayyad-state-1134715 p. 245-246} وهذه أرقام ينقلها الكتاب، ولم تُراجع في موضع آخر. ويذكر أنه لم يعش بعد قتل سعيد بن جبير إلا خمس عشرة ليلة. {cite:bakr-umayyad-state-1134715 p. 243}
+يقول الكتاب إن عدد الذين قتلهم بالإعدام كان مئة وعشرين ألفا، بالإضافة إلى أولئك الذين ماتوا في جيوشه وحروبه. يقول إنه عندما مات كان خمسون ألف رجل وثلاثون ألف امرأة في سجونه. {cite:bakr-umayyad-state-1134715 p. 245-246} هذه أرقام نقلها الكتاب، ولم يتم التحقق منها في مكان آخر فيه. كما يقول إنه لم يعش بعد مقتل سعيد بن جبير أكثر من خمسة عشر ليلة. {cite:bakr-umayyad-state-1134715 p. 243}
 
-## أثر الخبر
-يذكر الصلابي أن خبر وفاته بلغ قتيبة في شوال سنة 95هـ بعد فتح الشاش وفرغانة، فاغتمّ لموته لما كان يلقاه منه من التأييد. {cite:salabi-umayyad-state-2020 p.94}
+## تأثير الأخبار
+يقول السلبي إن خبر وفاته وصل إلى قطيبة في شوال سنة 95 ه، بعد فتح الشاش والفرغانة، وحزن على وفاته بسبب الدعم الذي تلقاه منه. {cite:salabi-umayyad-state-2020 p.94}
 
-مكان الوفاة [[place/wasit|واسط]].
+مكان الوفاة هو [[place/wasit|أليس كذلك؟]].

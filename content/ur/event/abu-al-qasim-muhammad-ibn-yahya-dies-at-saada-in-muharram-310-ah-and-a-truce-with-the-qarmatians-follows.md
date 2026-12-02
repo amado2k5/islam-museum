@@ -1,12 +1,12 @@
 ---
-id: "event/abu-al-qasim-muhammad-ibn-yahya-dies-at-saada-in-muharram-310-ah-and-a-truce-with-the-qarmatians-follows"
+id: event/abu-al-qasim-muhammad-ibn-yahya-dies-at-saada-in-muharram-310-ah-and-a-truce-with-the-qarmatians-follows
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/abu-al-qasim-muhammad-ibn-yahya-dies-at-saada-in-muharram-310-ah-and-a-truce-with-the-qarmatians-follows.md}
 ---
-
-## خلاصہ
-ابو القاسم محمد بن یحییٰ محرم 310ھ میں صعدہ میں مرتے ہیں، اور شعبان میں قرامطہ سے صلح ہوتی ہے۔
+## جائزہ
+ابو القاسم محمد ابن یحییٰ 310 ہجری میں محرم کے صعدہ میں وفات پا گئے، جس کے بعد شعبان میں قرمتیوں کے ساتھ جنگ بندی ہوئی۔
 
 ## تفصیل
-ابو القاسم محمد بن یحییٰ صعدہ میں محرم کے آغاز میں اتوار کو سات راتیں گزرنے پر 310ھ میں وفات پاتے ہیں اور پیر کی صبح دفن ہوتے ہیں۔ احمد بن یحییٰ امر سنبھالتے ہیں۔ قرامطہ صلح کی درخواست کرتے ہیں اور ہمدان کے ایک گروہ کو لکھتے ہیں، اور شعبان 310ھ میں ان کے درمیان صلح ہوتی ہے۔ حاشیے کے مطابق نسخہ ص میں سات کی جگہ نو لکھا ہے۔
+ابو القاسم محمد بن یحییٰ اتوار کو سعد میں وفات پا گئے، محرم کے آغاز کے سات راتوں بعد، سال 310 ہجری کے آغاز میں، اور پیر کی صبح دفن ہوئے۔ احمد ابن یحییٰ نے قیادت سنبھالی۔ کرامیوں نے جنگ بندی کی درخواست کی اور حمدانوں کے ایک گروہ کو خط لکھا؛ ان کے درمیان معاہدہ شعبان 310 ہجری میں طے پایا۔ مدیر کے نوٹ میں بتایا گیا ہے کہ ورژن P میں سات کی بجائے نو شامل ہیں۔

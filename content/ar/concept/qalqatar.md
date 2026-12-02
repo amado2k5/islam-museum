@@ -1,26 +1,28 @@
 ---
 id: concept/qalqatar
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/qalqatar.md}
 ---
 
 ## الماهية
-قال جالينوس إن قلقديس قد يستحيل قلقطارا، والحاشية تقول إن القلقطار هو الزاج الأصفر {cite:canon-ibn-sina-print-v1 p.651}
+ينقل عن جالين قوله إن القلقادي قد يتحول إلى قلقطر؛ تقول ملاحظة المحرر إن القطر هو زهرة صفراء {cite:canon-ibn-sina-print-v1 p.651}
 
 ## الطبع
-حار يابس في الثالثة {cite:canon-ibn-sina-print-v1 p.651}
+حار وجاف من الدرجة الثالثة {cite:canon-ibn-sina-print-v1 p.651}
 
 ## الأفعال والخواص
-فيه إحراق شديد وقبض للسيلانات الدموية وتجفيف، والمحرق منه أكثر تجفيفا وأقل لذعا، وفيه مع القبض الكثير حرارة كثيرة {cite:canon-ibn-sina-print-v1 p.651}
+له قوة حرق قوية، وربط تدفقات الدم والتجفيف؛ الشكل المحترق يجف أكثر ويعض أقل؛ وبفضل قابضه الكبير، لديه حرارة كبيرة {cite:canon-ibn-sina-print-v1 p.651}
 
 ## الأورام والبثور
-ينفع من النملة والحمرة إذا طلي بماء الكزبرة، ويذر على الخبيثة والساعية، ويحرق اللحم الزائد ويحدث الخشكريشة {cite:canon-ibn-sina-print-v1 p.651}
+يفيد القرحة المنتشرة والقرح القرمزي عند دهنه بماء الكزبرة؛ يرش على الخبيث والقرحة الزاحفة، يحرق اللحم الزائد ويشكل قشرة {cite:canon-ibn-sina-print-v1 p.651}
 
 ## أعضاء الرأس
-ينفع من الرعاف ومن أورام اللثة ومن أورام النغانغ {cite:canon-ibn-sina-print-v1 p.652}
+يفيد نزيف الأنف، وتورم اللثة، وتورم الغدد {cite:canon-ibn-sina-print-v1 p.652}
 
 ## أعضاء العين
-يقع في الأكحال للجلاء ولترقيق خلط الأجفان {cite:canon-ibn-sina-print-v1 p.652}
+يدخل إلى مراهم العين للتنظيف ولتخفيف ملطق الجفون {cite:canon-ibn-sina-print-v1 p.652}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أنه يقطع نزف الدم من الرحم {cite:canon-ibn-sina-print-v1 p.652}
+يذكر الكتاب أنه يوقف تدفق الدم من الرحم {cite:canon-ibn-sina-print-v1 p.652}

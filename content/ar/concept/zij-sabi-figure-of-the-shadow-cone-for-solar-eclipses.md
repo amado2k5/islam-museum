@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-figure-of-the-shadow-cone-for-solar-eclipses
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-figure-of-the-shadow-cone-for-solar-eclipses.md}
 ---
 ## موجز
-يرسم البتاني شكلاً يضم دوائر متعددة متحاذية المراكز على خط مستقيم: دائرة الأرض، ودائرة القمر، ودائرة الشمس، ودائرة الظل، ويصل بالخطوط المماسة والشعاعات إلى نسب الأقطار والظل. {cite:zij-sabi-nallino-byblion p.88}.
+يرسم الباطاني شكلا من عدة دوائر يكون مركزها حول خط مستقيم: دائرة الأرض، دائرة القمر، دائرة الشمس، ودائرة الظل. من خلال الخطوط المماسية والأشعة، يحقق نسب الأقطار والظل. {cite:zij-sabi-nallino-byblion p.88}.
 
-## خطوط الشعاع
-تُمدّ خطوط الشعاع من طرفي قطر الشمس، فتمسّ دائرة الأرض ويلتقيان من الجانب الآخر، فيتكوّن مخروط الظل. ويستعمل البتاني هذه الخطوط ليبين أن نصف قطر الظل يكون عند حدّ معين ثلاثة أرباع. {cite:zij-sabi-nallino-byblion p.89}.
+## الرفوف
+تسحب الأشعة من كلا طرفي قطر الشمس؛ تلمس دائرة الأرض وتلتقي في الجانب المقابل، مكونة مخروط الظل. يستخدم البطاني هذه الخطوط لإظهار شعاع الظل عند حد معين. {cite:zij-sabi-nallino-byblion p.89}.

@@ -1,13 +1,14 @@
 ---
 id: event/earthquake-sham-565
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/earthquake-sham-565.md}
 ---
 ## Overview
-In Shawwal 565 AH a great earthquake struck Syria, as the "Fragments of Gold" records. {cite:shadharat-dhahab p. 696}
+In Shawwal 565 H, a violent earthquake struck Syria, as reported in the book entitled "Fragments of Gold." {cite:shadharat-dhahab p. 696}
 
-## The losses named
-Ibn al-Imad reports that most of Damascus fell, together with the battlements of the Umayyad Mosque. He adds that half the citadel of Aleppo and its gate fell, and that eighty thousand people of Hama died. He says the castle of Hisn al-Akrad fell until no trace of its wall remained. {cite:shadharat-dhahab p. 696}
+## Reported losses
+Ibn al-Imad reports that most of Damascus collapsed, as well as the walls of the Umayyad mosque. He adds that half of the citadel of Aleppo and its gate collapsed, and that 80,000 inhabitants of Hama perished. He also states that the castle of Hisn al-Akrad collapsed, and that no trace of its walls remains. {cite:shadharat-dhahab p. 696}
 
-The figures come from this source alone; an additional source is needed.
+These figures come solely from this source; an additional source would be necessary.

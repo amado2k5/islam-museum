@@ -1,13 +1,14 @@
 ---
 id: event/battle-of-dathin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-dathin.md}
 ---
-## موجز
-يروي البلاذري أن أول وقعة بين المسلمين وعدوهم كانت بقرية من قرى غزة اسمها داثن، مع بطريق غزة، وكانت قبل قدوم خالد بن الوليد الشام. وبعد قتال شديد انتصر المسلمون. {cite:futuh-buldan-maarif-1407 p.151} وهي في عمل فلسطين التي أميرها [[person/amr-ibn-al-as|عمرو بن العاص]]، وهي من [[event/conquest-of-syria|فتح الشام]].
+## نظرة عامة
+يروي البلذوري أن أول مواجهة بين المسلمين وعدوهم كانت في قرية من قرى غزة تدعى داثين، ضد الباتريكية في غزة، وأنها كانت قبل قدوم خالد بن الوليد إلى سوريا. بعد قتال شرس انتصر المسلمون. {cite:futuh-buldan-maarif-1407 p.151} تقع في منطقة فلسطين، حيث كان أميرها [[person/amr-ibn-al-as|عمرو بن العاص]]، وتنتمي إلى [[event/conquest-of-syria|غزو سوريا]].
 
-## رواية أخرى
-حدّث أبو حفص الشامي عن مشايخ من أهل الشام أن أول الوقائع كانت وقعة العربة، وأن المسلمين لم يقاتلوا قبلها منذ خرجوا من الحجاز. {cite:futuh-buldan-maarif-1407 p.151}
+## تقرير آخر
+روى أبو حفص الشامي من شيوخ الشعب السوري أن المعركة الأولى كانت معركة العربة، وأن المسلمين لم يقاتلوا قبلها منذ مغادرتهم الحجاز. {cite:futuh-buldan-maarif-1407 p.151}
 
-التاريخ التقريبي سنة ١٣هـ مشتق.
+تم اشتقاق التاريخ التقريبي لعام 13 ه.

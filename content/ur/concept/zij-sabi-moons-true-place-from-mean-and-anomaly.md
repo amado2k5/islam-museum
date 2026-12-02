@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moons-true-place-from-mean-and-anomaly
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moons-true-place-from-mean-and-anomaly.md}
 ---
 ## خلاصہ
-کسی بھی وقت چاند کا حقیقی مقام بروج میں نکالنے کے لیے مطلوبہ دن اور گھنٹے کا سورج کا اوسط، چاند کا اوسط اور چاند کا خاصہ لیا جاتا ہے۔ سورج کا اوسط چاند کے اوسط سے گھٹایا جاتا ہے، باقی چاند کا اوسط بُعد ہے، اور پھر جداول سے تعدیل نکالا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.111}۔
+کسی بھی وقت زودیاک نشانوں میں چاند کی اصل پوزیشن معلوم کرنے کے لیے، ہم مطلوبہ دن اور گھنٹے کے لیے اوسط سورج، اوسط چاند، اور چاند کی انومالی لیتے ہیں۔ اوسط سورج کو اوسط چاند سے منہا کیا جاتا ہے، باقی چاند کی اوسط لمبائی ہوتی ہے، پھر مساوات کی جدولیں دی جاتی ہیں۔ {cite:zij-sabi-nallino-byblion p.111}.
 
-## خاصے اور بُعد کا اندراج
-خاصے کو چاند کے تعدیل کے جدولوں کی دو قطاروں میں داخل کیا جاتا ہے، اس کا مقابل تیسرے جدول سے اور مطابق دقائق چوتھے جدول سے لیے جاتے ہیں، ہر ایک الگ الگ اٹھایا جاتا ہے؛ تیسرے جدول سے جو ملتا ہے وہ خاصے کا تعدیل ہے۔ {cite:zij-sabi-nallino-byblion p.112}۔
+## انحراف اور توسیع میں داخل ہونا
+یہ غیر معمولی چیز قمری مساوات کی جدولوں کی دو قطاروں میں متعارف کرائی جاتی ہے؛ اس کا ہم منصب جدول تین میں لیا جاتا ہے اور چوتھی میں متعلقہ منٹس، ہر ایک الگ الگ رکھا جاتا ہے۔ جدول تین جو فراہم کرتا ہے وہ غیر معمولی مساوات ہے۔ {cite:zij-sabi-nallino-byblion p.112}.

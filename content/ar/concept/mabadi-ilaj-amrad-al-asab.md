@@ -1,12 +1,13 @@
 ---
 id: concept/mabadi-ilaj-amrad-al-asab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/mabadi-ilaj-amrad-al-asab.md}
 ---
 
-## تنقية العصب
-وجه العلاج في تنقية الأعصاب وتبديل أمزجتها؛ فإن أكثر ما يحتاج أن يستفرغ عنه بالكلية إنما هو من المواد الباردة، ومستفرغاتها الأدوية القوية ⁦(أسماؤها لا تُنقل)⁩، ومن استفراغاتها اللطيفة الحمّام اليابس والرياضة المعتدلة {cite:canon-ibn-sina-print-v2 p.135}
+## تطهير الأعصاب
+يتكون العلاج من تنقية الأعصاب وتغيير طباعها؛ ما يجب التخلص منه تماما هو المواد الباردة، حيث تكون مبيداتها مخدرات قوية ⁦(لم تذكر أسمائها)⁩، بينما من بين المصادر اللينة لإزالة الأعصاب حمامات جافة وتمارين معتدلة {cite:canon-ibn-sina-print-v2 p.135}
 
-## تبديل المزاج بالرياضة
-والرياضة بعد التنقية أفضل مبدّل لمزاجه، ولكل عضو بحسبه، ويجب أن يبدأ بالأرفق ويتدرّج إلى ما فيه قوة معتدلة {cite:canon-ibn-sina-print-v2 p.135}
+## تغيير المزاج من خلال التمارين الرياضية
+التمرين بعد التطهير هو أفضل تغيير في الطباع، فلكل عضو مزاجه الخاص؛ يجب البدء بالألطف ثم الانتقال تدريجيا إلى ما يتمتع بقوة متوسطة {cite:canon-ibn-sina-print-v2 p.135}

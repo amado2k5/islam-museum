@@ -1,14 +1,15 @@
 ---
 id: event/khwarazmshah-baghdad-march
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/khwarazmshah-baghdad-march.md}
 ---
-## موجز
-يروي السيوطي أن [[person/muhammad-khwarazmshah|خوارزم شاه]] قطع خطبة بني العباس من بلاده وقصد بغداد، فوصل إلى همدان. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+## نظرة عامة
+يروي السيوتي أن [[person/muhammad-khwarazmshah|خوارزم شاه]] أوقف الخطبة العباسية في أراضيه وتوجه إلى بغداد، ووصل إلى هماذان. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
 
 ## الثلج
-وقع عليهم ثلج عظيم عشرين يوماً في غير أوانه. فقال له بعض خواصه إن ذلك غضب من الله لأنه قصد بيت النبوة. وبلغه أن أمم الترك تألبت عليه، فكان ذلك سبب رجوعه، وكُفي [[person/al-nasir-billah|الناصر]] شره بلا قتال. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+تساقط عليهم ثلج كبير لمدة عشرين يوما خارج الموسم. قال له أحد المقربين له إن ذلك غضب من الله، لأنه سار ضد بيت النبوة. وسمع أيضا أن الشعوب التركية تجمعت ضده، ولهذا السبب تراجع، و [[person/al-nasir-billah|الناصر]] تم إنقاذه من الأذى دون معركة. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
 
-## سنة 592هـ
-يذكر السيوطي أنه عسكر في هذه السنة وعدا جيحون في خمسين ألفاً، وبعث إلى الخليفة يطلب السلطنة وإعادة دار السلطنة. فهدم الخليفة دار السلطنة ورد رسوله بلا جواب. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+## سنة 592 ه
+يذكر السيوتي أنه في هذا العام خيم عبر نهر الجيهون مع خمسين ألف رجل وأرسل إلى الخليفة طالبا السلطنة وإعادة مقر السلطنة. هدم الخليفة مقر السلطنة وأعاد رسوله دون رد. {cite:tarikh-khulafa-minhaj-1434 p.687,694}

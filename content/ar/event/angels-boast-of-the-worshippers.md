@@ -1,15 +1,16 @@
 ---
 id: event/angels-boast-of-the-worshippers
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/angels-boast-of-the-worshippers.md}
 ---
 
 ## القصة
-رواه ابن ماجه مرفوعاً أن النبي أخبر أن الله قال: أبشروا هذا ربكم قد فتح باباً من أبواب السماء يباهي بكم الملائكة يقول انظروا إلى عبادي قد قضوا فريضة وهم ينتظرون أخرى {cite:sunan-ibn-majah} [[passage/ibnmajah-0801|ابن ماجه 801]].
+يروي ابن ماجه المرفوع أن النبي قال إن الله قال: استقبلوا البشر — ربك فتح باب السماء ويتفاخر بك للملائكة قائلا: انظر إلى عبيدي الذين أدوا واجبا وينتظرون آخر {cite:sunan-ibn-majah} [[passage/ibnmajah-0801|ابن ماجاه 801]].
 
 ## المعنى
-في هذا الحديث القدسي أن الله يفتخر بعباده المصلين أمام الملائكة، فالصلاة تصل إلى أعلى الملائكة شاهدة على العبد {cite:sunan-ibn-majah}.
+في هذا الحديث يتفاخر الله بخدامه الصلاة أمام الملائكة — تصل الصلاة إلى أعلى الملائكة كشهادة للعبد {cite:sunan-ibn-majah}.
 
 ## ملاحظات
-من الأحاديث القدسية في سنن ابن ماجه؛ يعرضه متصفح الشياطين والجن في قسم الملائكة {cite:sunan-ibn-majah}.
+من حديث قدسي في كتاب سنن بن ماجاه؛ يظهر متصفح الجن والشياطين ذلك في قسم الملائكة {cite:sunan-ibn-majah}.

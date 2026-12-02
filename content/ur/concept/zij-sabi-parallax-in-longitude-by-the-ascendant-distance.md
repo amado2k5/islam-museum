@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-in-longitude-by-the-ascendant-distance
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-parallax-in-longitude-by-the-ascendant-distance.md}
 ---
 ## خلاصہ
-اگر چاند کے درجے کا طالع سے فاصلہ نوے درجے سے کم ہو تو طول میں اختلافِ منظر چاند کے حقیقی مقام پر جمع کیا جاتا ہے، اور زیادہ ہو تو گھٹایا جاتا ہے، کیونکہ اس وقت چاند حالت کے مطابق مشرق یا مغرب کے افق کے قریب ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.126}۔
+اگر چاند کے درجے کا فاصلہ صعودی سے نوے ڈگری سے کم ہو تو لمبائی کا فرق چاند کی اصل پوزیشن میں شامل ہو جاتا ہے؛ اگر یہ بڑا ہو تو اسے اس لیے منہا کیا جاتا ہے کیونکہ چاند مشرقی یا مغربی افق کے قریب ہوتا ہے، جو کیس پر منحصر ہے۔ {cite:zij-sabi-nallino-byblion p.126}.
 
-## وسط السماء کے قریب کی حالت
-جب چاند وسط السماء سے ایک گھنٹے یا اس سے کم کے فاصلے پر ہو تو طول کا اختلافِ منظر کم ہوتا ہے، اور زوال کے بعد والے گھنٹے میں پہلے گھنٹے سے کم ہوتا ہے، یوں طول کا اختلاف تقریباً ختم ہو جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.126}۔
+## آسمان کے قریب بیگ
+جب چاند آسمان کے وسط سے ایک گھنٹے سے بھی کم فاصلے پر ہوتا ہے، تو طولی فرق کم ہوتا ہے، اور دوپہر تک یہ پہلے گھنٹے کے مقابلے میں کم ہو جاتا ہے؛ وہاں نظریاتی طولی فرق تقریبا مکمل طور پر ختم ہو جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.126}.

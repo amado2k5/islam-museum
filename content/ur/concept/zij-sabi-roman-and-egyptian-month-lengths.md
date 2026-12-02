@@ -2,10 +2,11 @@
 id: concept/zij-sabi-roman-and-egyptian-month-lengths
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-roman-and-egyptian-month-lengths.md}
 ---
 ## خلاصہ
-البتانی رومی مہینے جیسے یونانی اور مصری استعمال کرتے ہیں، ایلول سے آب تک، گنواتے ہیں، ہر مہینے کے دن بتاتے ہیں، اور کہتے ہیں کہ سال ہر چوتھے سال کبیسہ ہوتا ہے اور شباط میں ایک دن زیادہ ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.100}۔
+الباطانی نے رومی مہینوں کی فہرست دی ہے جو یونانیوں اور مصریوں نے ستمبر سے اگست تک استعمال کیے، ہر مہینے کے دن بتائے ہیں، اور نوٹ کیا ہے کہ سال کو چوتھے جمع ایک دن تک سمیٹا جاتا ہے، اور لیپ سال فروری میں انتیس دن ہے۔ {cite:zij-sabi-nallino-byblion p.100}.
 
-## کبیسہ اور رومی سال
-وہ کہتے ہیں کہ مہینوں اور کبیسہ کو ملا کر رومی سال 365 دن اور ایک چوتھائی کا ہے، اور کبیسہ سال میں شباط انتیس دن کا ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.100}۔
+## لیپ ایئرز اور رومن ایئر
+الباطانی ذکر کرتا ہے کہ رومی سال کے دن، جن میں مہینے اور باغ شامل ہیں، پینسٹھ چوتھائی حصے کی نمائندگی کرتے ہیں، اور لیپ سال فروری کے انتیس دنوں پر مشتمل ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.100}.

@@ -1,11 +1,12 @@
 ---
 id: concept/minbariyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/concept/minbariyya.md}
 ---
 ## التعريف
-المنبرية نسبة إلى المنبر، وهي من المسائل الملقبات في المواريث، أي التي لقبت كل منها بلقب، كالأكدرية والدينارية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}
+المسمى المنبر نسبة إلى المنبر وهو أحد القضايا المذكورة في التراث، مما يعني أن كل منبر منح ألقابا مثل أكدريا وديناريا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}
 
-## صورة المسألة وحكمها
-هي مسألة من مسائل العول، وصورتها أن يترك الميت زوجة وبنتين وأبوين، وقد سئل عنها علي وهو على المنبر فأجاب قائلا: صار ثمنها تسعا، ومضى في خطبته. والمسألة أصلها من أربعة وعشرين، فتعول إلى سبعة وعشرين، فيكون نصيب الزوجة ثلاثة أسهم من سبعة وعشرين، وهو تسع المسألة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}
+## نظرة عامة وقرارات القضايا
+هذه إحدى طبعات "الوول"، وشكلها هو المتوفى يترك زوجة وابنتين ووالدين. سئل علي عن ذلك أثناء وجوده على المنبر، فأجاب: أصبح الثمن تسعة، واستمر في خطوبه. بدأت الطبعة الأصلية من أربعة وعشرين، فأصبحت سبعة وعشرون، فكانت حصة الزوجة ثلاثة أجزاء من سبعة وعشرين، أي تسعة حصص. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}

@@ -2,11 +2,15 @@
 id: concept/sifat-al-huruf
 lang: tr
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/sifat-al-huruf.md}
 ---
 
-Bir harfin sıfatı, telaffuz edildiğinde sesinin taşıdığı niteliktir; mahreçleri aynı veya yakın olan harfleri birbirinden ayırır — Cezeriyye'nin dediği gibi, iki harf sıfat ve mahreçte birleşirse eş çift olurlar {cite:ar-wikisource}.
+## Tanım
+Bir harfin özelliği, sesinin telaffuz şeklidir ve bu sayede ortak veya yakın harfler ayrılır; İbn al-Jazari şöyle demiştir: "Sıfatlarda ve eklemlerde iki harf örtüşür, bu yüzden ikisi daha uygundur." {cite:ar-wikisource}.
 
-Cezeriyye sıfatları zıtlarıyla sayar {cite:ar-wikisource}: cehr ve zıddı hems — hems harfleri «فحثه شخص سكت»; şidde ve zıddı rahave, arada tevessüt — şidde harfleri «لفظ أجد قت بكت», tevessüt harfleri «لن عمر»; isti'lâ ve zıddı istifal — yedi isti'lâ harfi «خص ضغط قظ»; itbak ve zıddı infitah — sad, dad, tı ve zı, ki metnin kendisi bunları tefhimde en güçlü sayar.
+## Zıt Özellikler
+El-Cezeriye, bu özellikleri zıtlıklarıyla birlikte sıraladı {cite:ar-wikisource}: Ünlü ve zıttı hammazdır; fısıltının harfleri: 'fahtuhuhu hukhsaktu'; şada ve zıttı yumuşaklıktır ve aralarındaki orta; şada harfleri 'ıslanmış olduğu görülen bir kelime'dir ve ortadaki parçacıklar 'lan 'umr' 'al-isti'la' ve zıttı 'istifal'dır; yükselme çukurları 'khas daz' (khis dazq qaz); yakınlık ise zıttı açıklıktır ve kapanış parçacıkları hüzünlü ḍad, ḍād, ṭā, ṣā ve ḍā'dır; bunlar metnin kendisinin 'lamat bölümü'nde olduğu gibi vurgulu kelimelerin en güçlüsüdür {cite:ar-wikisource}.
 
-Zıddı olmayan sıfatlar da vardır {cite:ar-wikisource}: sad, zey, sîn'in sefiri; «قطب جد»'un kalkalesi; sükûnlu vav ve yâ'nın açık ünlüden önceki lîni; lam ve râ'nın inhirafı; râ'nın tekrîri; şîn'in tefeşşisi; ve dad'ın istitâlesi.
+## Zıttı olmayan nitelikler
+Zıtlığı olmayan harflerin özellikleri arasında: Sad, Zay ve Günah harflerinde ıslık çalmak; 'Qutb Jadd'daki kakıla; önlerinde açık olan sukunk waw ve ya' harfindeki yumuşaklık; lam ve ra'daki sapma; ra'daki tekrar; kaval kemiğinde yayılma; ve 'd' harfindeki uzamak. {cite:ar-wikisource}.

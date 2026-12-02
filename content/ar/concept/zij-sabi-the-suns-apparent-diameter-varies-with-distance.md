@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance.md}
 ---
 ## موجز
-يعيب البتاني على بطليموس أنه جعل قطر الشمس ثابتاً في كسوفين استعملهما، ويقرر أن رصده أظهر تغيّراً بيّناً لقطر الشمس مع القمر بين بعديها الأبعد والأقرب، وإن كان قليلاً في ذاته. {cite:zij-sabi-nallino-byblion p.84}.
+يلوم البطاني بطليموس لأنه تعامل مع قطر الشمس كثابت خلال الكسوفين اللذين استخدمهما، ويجادل بأن ملاحظاته الخاصة أظهرت تغيرا واضحا في قطر الشمس بين أبعد وأقرب المسافات، رغم أنه صغير في حد ذاته. {cite:zij-sabi-nallino-byblion p.84}.
 
-## مقدار التغيّر
-يقول البتاني إن قطر الشمس يتغير مع القمر بين بعديها بدقيقتين وثلث تقريباً، وبذلك صحّت الأقدار الكسوفية في رأيه، ويبيّن أنه لولا ذلك لتضاعف المدّ أضعافاً كثيرة. {cite:zij-sabi-nallino-byblion p.88}.
+## مبلغ التغيير
+يقول إن قطر الشمس يختلف بين مسافتين بحوالي دقيقتين وثلث الدقائق، وأن هذه القياسات تظهر تماما في مجال رؤيته؛ وبدون ذلك، يقول، ستكون النتيجة كبيرة جدا. {cite:zij-sabi-nallino-byblion p.88}.

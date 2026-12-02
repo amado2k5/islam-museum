@@ -2,12 +2,13 @@
 id: event/baldwin-captured-harran-497
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/baldwin-captured-harran-497.md}
 ---
-## خلاصہ
-سنہ 497ھ میں سقمان بن ارتق اور موصل کے حاکم جکرمش فرنگیوں سے جنگ کے لیے جمع ہوئے، جو حران کا محاصرہ کیے ہوئے تھے۔ دونوں نے آپس کی رقابت چھوڑ دی اور سات ہزار ترکمانوں کے ساتھ ان کی طرف گئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+497 ہجری میں، سکمان ابن ارتوق اور موصل کے حکمران جکارمش نے ان فرانکوں سے لڑنے پر اتفاق کیا جو ہاران کا محاصرہ کر رہے تھے۔ انہوں نے آپس میں دشمنی ختم کی اور سات ہزار ترکمانوں کے ساتھ فرانکوں کی طرف بڑھے۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## نتیجہ
-فرنگی شکست کھا گئے اور رہا کے حاکم قمص بردویل قید ہو گئے۔ پھر جکرمش کے ساتھیوں نے سقمان کے ساتھیوں سے ان کو چھین لیا، اس کے بعد دونوں اتحادی جدا ہو گئے اور اپنے پرانے جھگڑوں کی طرف لوٹ گئے۔ {cite:tarikh-ibn-khaldun-ibar}
+اس نے فرانکوں کو شکست دی اور کاؤنٹ بالڈون کو گرفتار کیا، جو فوبیا کا ماہر تھا۔ پھر جیکارمیش کے مردوں نے اسے سک مین کے آدمیوں سے چھین لیا۔ دونوں اتحاد الگ ہو گئے اور دوبارہ اپنے درمیان تنازعے کی طرف لوٹ گئے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-اس واقعے کا ماخذ صرف ابنِ خلدون ہے، صفحے کے نمبر کے بغیر۔ مزید ماخذ درکار ہے۔
+ڈیٹا میں ماخذ صرف ابن خلدون ہے، بغیر کسی صفحہ نمبر کے۔ ایک اضافی ماخذ کی ضرورت ہے۔

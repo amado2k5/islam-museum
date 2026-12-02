@@ -2,18 +2,18 @@
 id: concept/kalb
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/kalb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/kalb.md}
 ---
 
 ## Süslemeler
-Köpek idrarı siğiller için kullanılır. Galen'e göre {cite:canon-ibn-sina-print-v1 p.535} yerlerinde belirtildiğine göre, koparılan tüy bitkisinin sütünü sağladığı ve fayda sağladığı iddiası yanlıştır.
+Köpek idrarı siğillerde kullanılır. Sütünün çekilmiş tüylerin yeniden çıkmasını engellediği iddiası, Galen'in birkaç yerde iddia ettiği gibi yanlıştır {cite:canon-ibn-sina-print-v1 p.535}.
 
 ## Fiiller ve Özellikler
-Galen, köpek kanının koparılan tüy bitkisini engellediği iddiasını reddeder {cite:canon-ibn-sina-print-v1 p.535}.
+Galen, köpeğin kanının bu hata nedeniyle çekilen tüylerin büyümesini engellediği ifadesini anlatır {cite:canon-ibn-sina-print-v1 p.535}.
 
 ## Shake üyeleri (başlıklı Transfer, Kurucu Kararnamesi Üzerine Yorum)
-Galen, kanının fetüsü doğurduğu iddiasını reddeder {cite:canon-ibn-sina-print-v1 p.535}.
+Galen, kanının fetüsü dışarı attığı ifadesini yanlış olarak tanımlar; kitap bunu reddedilmiş bir iddia olarak belirtir {cite:canon-ibn-sina-print-v1 p.535}.
 
 ## toksinler
-Köpeğin kanı, çiy ve Ermeni oklarının zehri için köpektir {cite:canon-ibn-sina-print-v1 p.535}.
+Kuduz köpeğin kanı, ısırıkları içindir, Ermeni oklarının izidir {cite:canon-ibn-sina-print-v1 p.535}.

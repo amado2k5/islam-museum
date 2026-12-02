@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-lit-part-of-the-moons-disc-by-elongation
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-lit-part-of-the-moons-disc-by-elongation.md}
 ---
 ## موجز
-يقدّر البتاني الجزء المضيء من قرص القمر الذي يُرى من الأرض بأجزاء من خمسة عشر جزءاً، فيكون الضوء كاملاً عند الخمس عشرة، ويعطي نسبتين لمقدار البعد الذي يزيد جزءاً واحداً من الضوء، وإحداهما مشوشة في المسح الضوئي. {cite:zij-sabi-nallino-byblion p.94}.
+قاس البطاني الجزء المضيء من قرص القمر المرئي من الأرض في خمسة عشر جزءا، بحيث يكون إجمالي الضوء خمسة عشر. قدم تقريرين عن مقدار الإطالة المضافة إلى جزء من الضوء، وتعرض أحدهما للتلف أثناء المسح. {cite:zij-sabi-nallino-byblion p.94}.
 
 ## الطريقة
-يُعدّ البتاني ما يقع من القرص المضيء داخل النصف الذي يواجه الأرض، فيُحسب ما يُرى منه، ويُقابل بالبُعد عن الشمس. أما الأرقام الدقيقة في آخر الفصل فمتعذّرة القراءة، فلم تُدوّن. {cite:zij-sabi-nallino-byblion p.93}.
+يعد الجزء من القرص المضيء الموجود في النصف المواجه للأرض، ويأخذ ما يرى، ويقارنه بامتداد الشمس. الأرقام الدقيقة في نهاية الفصل غير مقروءة ولا تسجل الجميع. {cite:zij-sabi-nallino-byblion p.93}.

@@ -2,15 +2,15 @@
 id: event/rooster-saw-an-angel
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/rooster-saw-an-angel.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/rooster-saw-an-angel.md}
 ---
 
 ## La historia
-Al-Bukhari relata en el capítulo de la llamada a la oración que el gallo vio a un ángel y cantó, y el Profeta lo mencionó en relación con el adhan {cite:sahih-al-bukhari} [[passage/bukhari-3303|Bukhari 3303]].
+Al-Bukhari relata, en el capítulo dedicado al llamado a la oración, que un gallo vio a un ángel y empezó a cantar; el Profeta mencionó este acontecimiento en relación con el adhan {cite:sahih-al-bukhari} [[passage/bukhari-3303|Bukhari 3303]].
 
 ## El significado
-En este relato, entre las señales de la hora de la oración está lo que el gallo ve de los ángeles; es una de las pruebas de que entre las criaturas de Dios hay quienes ven lo que el hombre no ve {cite:sahih-al-bukhari}.
+En esta historia, entre las señales que anuncian la hora de la oración está lo que el gallo percibe de los ángeles; esto constituye prueba de que entre las criaturas de Dios hay quienes pueden ver lo que el hombre no puede ver {cite:sahih-al-bukhari}.
 
 ## Notas
-Entre los relatos de criaturas que ven a los ángeles; este explorador lo muestra en su sección de ángeles {cite:sahih-al-bukhari}.
+Entre las historias sobre la percepción de los ángeles por parte de las criaturas, este navegante la presenta en la sección dedicada a los ángeles {cite:sahih-al-bukhari}.

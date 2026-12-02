@@ -1,10 +1,12 @@
 ---
 id: event/conquest-of-surraq
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/conquest-of-surraq.md}
 ---
-## موجز
-يروي البلاذري أن أبا موسى فتح سرق على مثل صلح رامهرمز، ثم غدر أهلها. فوجّه إليها [[person/haritha-ibn-badr|حارثة بن بدر الغداني]] في جيش كثيف فلم يفتحها. فلما قدم [[person/abd-allah-ibn-amir|عبد الله بن عامر]] فتحها عنوة. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يذكر البلذوري أن أبو موسى غزا سوراق في ظروف مشابهة لظروف رامهرمز، ثم أنهى سكانها خطبتهم. أرسل ضدهم [[person/haritha-ibn-badr|حارثة بن بدر الغداني]] على رأس جيش كبير، لكنه فشل في الاستيلاء عليه. عندما [[person/abd-allah-ibn-amir|عبد الله بن أمير]] وصل وغزاها بالقوة. {cite:futuh-buldan-maarif-1407}
 
-وولي حارثة سرق بعد ذلك. وينقل البلاذري أبياتاً لـ[[person/abu-al-aswad-al-duali|أبي الأسود الدؤلي]] يعاتبه فيها على الولاية، وجواباً من حارثة يعلن فيه طاعته. وموضع الحدث [[place/surraq|سرق]]. {cite:futuh-buldan-maarif-1407}
+## بعد الفتح
+ثم عين حارثا محافظا لسرق. يقتبس البلذوري آيات من [[person/abu-al-aswad-al-duali|أبو الاسود الداعي]] الذين لوبوه على هذه الوظيفة، بالإضافة إلى رد من حاريثا يؤكد فيه طاعته. المكان الذي وقعت فيه هذه الأحداث هو [[place/surraq|سرق]]. {cite:futuh-buldan-maarif-1407}

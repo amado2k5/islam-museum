@@ -2,18 +2,17 @@
 id: journey/baghdad-to-medina-jubayr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/journey/baghdad-to-medina-jubayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/journey/baghdad-to-medina-jubayr.md}
 ---
-
-## Özet
-مقطع من [[person/ibn-jubayr-muhammad|رحلة ابن جبير]] على طريق الحاج العراقي من [[place/baghdad|بغداد]] إلى [[place/kufa|الكوفة]] ثم إلى [[place/medina|المدينة]] عبر البادية {cite:rihla-ibn-jubayr-1907 pp.205–219}.
+## Genel Bakış
+Klip [[person/ibn-jubayr-muhammad|İbn Cubeyr'in Yolculuğu]] Irak hacıların rotasında [[place/baghdad|Bağdat]] Ki [[place/kufa|Kufa]] Sonra [[place/medina|Şehir]], çölün ötesinden {cite:rihla-ibn-jubayr-1907 pp.205–219}.
 
 ## Yol
-من بغداد إلى الحلة مروراً بالقنطرة والقراش وزريران، ثم إلى الكوفة. ومن الكوفة سار الحاج عبر العقبة وواقصة والغرعاء والشقرق وزبالة والهيثمين وبركة المرجوم والبيداء وزرود وستميرة والنقرناة والحاجر، ثم المدينة حيث أقاموا خمسة أيام {cite:rihla-ibn-jubayr-1907 pp.205–219}.
+Bağdat'tan Hillah'a, Qantarah, Al-Qarsh ve Al-Zar'iran üzerinden, oradan Kufe'ye giderlerdi. Kufa'dan hacılar Aqaba, El-Kısa, El-Ghara, El-Şekra, El-Zabala, El-Haytham, Barakat el-Marcum, El-Bayda, El-Zarud, Satirah, El-Nekrane ve El-Hacer üzerinden seyahat eder, ardından beş gün kaldıkları Medine'ye giderlerdi {cite:rihla-ibn-jubayr-1907 pp.205–219}.
 
-## ملاحظات على الترقيم
-الأرقام بترقيم ملف الماسح الضوئي للنسخة (1907). النص لا يذكر سنة هذا المقطع في موضعه، ولم يُحسب أي تاريخ. ولا تُعرف هنا ملفات أماكن لبعض المحطات، فتُذكر بالاسم العربي فقط.
+## Sayfa bölme ile ilgili notlar
+Sayfa numaraları, 1907 baskısının taranmış dosyasını takip etmektedir. Metinde bu pasajın yılı belirtilmemiş ve tarih hesaplanmamıştır. Bazı istasyonların burada yer dosyası yoktur, bu yüzden sadece Arapça isimleriyle adlandırılmışlardır.
 
 ## Kaynaklar
 - {cite:rihla-ibn-jubayr-1907}

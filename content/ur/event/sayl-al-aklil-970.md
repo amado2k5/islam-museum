@@ -2,13 +2,14 @@
 id: event/sayl-al-aklil-970
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/sayl-al-aklil-970.md}
 ---
 
 ## خلاصہ
 
-970 ہجری کے شوال کے دوسرے دن حضرموت میں ایک عظیم اور ہولناک سیلاب آیا، جیسا کہ اس جیسا پہلے کبھی نہیں سنا گیا تھا۔ اس نے اس علاقے کا بڑا حصہ تباہ کیا اور بہت سے کھجور کے درخت برباد کر دیے۔ {cite:shadharat-dhahab p. 357}۔
+شوال کے دوسرے دن، 970 ہجری میں، حضرموت میں ایک عظیم اور خوفناک سیلاب آیا جس کا پہلے کبھی ذکر نہیں ہوا تھا۔ اس علاقے کا بڑا حصہ تباہ ہو گیا اور بہت سے کھجور کے درخت تباہ ہو گئے۔ {cite:shadharat-dhahab p. 357}.
 
-## علاقے کے لوگوں میں اس کا ذکر
+## اس کے لوگ اسے کیسے یاد کرتے ہیں؟
 
-وہاں کے لوگ اسے یاد رکھتے ہیں اور اسی سے واقعات کی تاریخ لکھتے ہیں؛ وہ اسے «سیل الإكليل» یعنی تاج کا سیلاب کہتے ہیں۔ فقیہ عبد اللہ بن احمد بن فلاح الحضرمی نے اس کی تاریخ ایک شعر میں شامل کی، جس کا مفہوم یہ ہے کہ حضرموت کی وادی میں ایک سیلاب آیا جس نے نقصان پہنچایا، اور ستاروں کے تاج کی نیند میں تم سو گئے۔ {cite:shadharat-dhahab p. 357}۔
+اس علاقے کے لوگ اسے یاد رکھتے ہیں اور اس کے ساتھ واقعات کو بیان کرتے ہیں؛ وہ اسے تاج سیلاب ⁦(تاج کا سیلاب)⁩ کہتے ہیں۔ فقیہ عبداللہ بن احمد بن فلاح الحضرمی نے اپنی تاریخ کو ایک آیت میں شامل کیا ہے: حضرموت وادی میں سیلاب زیادہ نقصان دہ ہے، ستاروں کے تاج کی نیند میں، میں سو گیا۔ {cite:shadharat-dhahab p. 357}.

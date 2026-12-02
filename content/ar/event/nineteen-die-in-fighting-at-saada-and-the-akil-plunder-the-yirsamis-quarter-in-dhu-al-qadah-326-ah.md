@@ -1,12 +1,13 @@
 ---
-id: "event/nineteen-die-in-fighting-at-saada-and-the-akil-plunder-the-yirsamis-quarter-in-dhu-al-qadah-326-ah"
+id: event/nineteen-die-in-fighting-at-saada-and-the-akil-plunder-the-yirsamis-quarter-in-dhu-al-qadah-326-ah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/nineteen-die-in-fighting-at-saada-and-the-akil-plunder-the-yirsamis-quarter-in-dhu-al-qadah-326-ah.md}
 ---
 
-## موجز
-يقع قتال بين الفريقين يقتل فيه تسعة عشر رجلا، ثم يدخل شق اليرسميين يوم الاثنين لخمس من ذي القعدة سنة 326هـ، فيخربه الأكيليون وينتهبونه، ثم ينصرف ابن الضحاك إلى ريدة.
+## نظرة عامة
+أسفر المعركة بين الجانبين عن مقتل تسعة عشر رجلا. في يوم الاثنين، بعد خمسة أيام من ذو القاعدة 326 ه، دخل العكيل حي اليرساميين، ودمروه ونهبه. ثم انسحب ابن الضحاق إلى الريدة.
 
 ## تفصيل
-يذكر الكتاب أن حربا وقعت بين الفريقين قتل فيها تسعة عشر رجلا من الفريقين، ودخل على القاسم بعض من كان معه فانهزم إلى العشة من صعدة. ودخل شق اليرسميين يوم الاثنين لخمس من ذي القعدة من هذه السنة، فخرب فيه الأكيليون وانتهبوا، وصار الحسن إلى الغيل، ثم انصرف ابن الضحاك ومن معه فلحق ببلده ريدة، وعاد القاسم إلى صعدة فأقام بها وبالغيل.
+يقول الكتاب إن معركة بين الجانبين قتلت تسعة عشر رجلا من كلا الطرفين. دخل بعض معه على القاسم، ففر إلى العشة في صعدة. دخل العكيل حي اليرساميين يوم الاثنين، بعد خمسة أيام من ذو القاعدة في نفس العام، ودمروه ونهبه. ذهب الحسن إلى الغائل، وابن الضحاك ورجاله انسحب إلى الريدة، وعاد القاسم إلى صعداء وأقام هناك وفي الغائل.

@@ -1,14 +1,15 @@
 ---
 id: event/siege-of-oran-1556
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/siege-of-oran-1556.md}
 ---
 ## موجز
-الحملة العثمانية على وهران سنة ٩٦٣هـ/١٥٥٦م التي لم تفتح المدينة {cite:dawlat-uthmaniyya-salabi p. 243-244}.
+الحملة العثمانية ضد وهران في 963/1556، والتي لم تؤد إلى المدينة {cite:dawlat-uthmaniyya-salabi p. 243-244}.
 
-## الإعداد
-لما اكتشفت المخابرات العثمانية المحادثات السعدية الأسبانية أمر السلطان سليمان بمهاجمة وهران والمرسى الكبير وأرسل أربعين سفينة؛ فصار لصالح رايس نحو سبعين سفينة وأربعين ألف جند {cite:dawlat-uthmaniyya-salabi p. 243}.
+## التحضير
+بعد أن كشفت الاستخبارات العثمانية عن المحادثات السعدية-الإسبانية، أمر سليمان وهران ومرس الكبير بمهاجمة وأرسل أربعين سفينة؛ وهكذا كان لدى صالح ريس حوالي سبعين سفينة وأربعين ألف رجل {cite:dawlat-uthmaniyya-salabi p. 243}.
 
-## المسير والحصار
-توفي [[person/salih-rais|صالح رايس]] بالطاعون في رجب ٩٦٣هـ، فأكمل القائد يحيى خطته وأبحر نحو وهران، وفي الطريق وصلت الأوامر السلطانية بتعيين [[person/hasan-corso|حسن قورصو]] بيلربكاً. وحوصرت وهران حصاراً شديداً لكنها لم تفتح بسبب النجدات المتواصلة التي كانت تبعثها أسبانيا {cite:dawlat-uthmaniyya-salabi p. 243-244}.
+## الإبحار والحصار
+[[person/salih-rais|صالح رايس]] توفي بسبب الطاعون في رجب عام 963، ونفذ القائد يحيى خطته، فأبحر في وهران؛ وفي الطريق جاء تسمية الفرسان السلطاني [[person/hasan-corso|حسن كورسو]] بايلربي. تم حصار وهران بشدة لكنه لم يستولى عليه، مما أدى إلى الإغاثة المستمرة من إسبانيا {cite:dawlat-uthmaniyya-salabi p. 243-244}.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-opposite-points-pair-the-houses
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-opposite-points-pair-the-houses.md}
 ---
 ## خلاصہ
-البتانی بتاتے ہیں کہ بیوت جوڑوں میں ایک دوسرے کے مقابل ہیں: گیارہویں بیت کا پہلا درجہ حمل کے پہلے درجے کا نظیر ہے، بارہویں کا پہلا درجہ ثور کے پہلے درجے کا، آٹھویں کا دوسرے کا، اور نویں کا تیسرے کا؛ نظیر وہ جزو ہے جو دائرے کے قطر پر ایک سو اسی درجے کے فاصلے پر مقابل ہو۔ {cite:zij-sabi-nallino-byblion p.111}۔
+الباطانی گھروں کو متضاد کے طور پر پیش کرتا ہے: گیارہویں میں سے پہلا برج حمل کے پہلے کے برعکس، ثور میں بارہویں کا پہلا، دوسرے کے آٹھویں کا پہلا، اور تیسرے کے نویں کا پہلا۔ الٹا وہ نقطہ ہے جو دائرے کے قطر کو ایک سو اسی ڈگری کے فاصلے پر عبور کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.111}.
 
-## طریقے کا فائدہ
-جب بارہ بیوت کے اول نقطے اس طرح معلوم ہو جائیں تو وہ سب بروج کے درجوں میں آ جاتے ہیں، اور ان سے کسی بھی گھنٹے کا طالع پڑھا جا سکتا ہے۔ {cite:zij-sabi-nallino-byblion p.111}۔
+## طریقہ استعمال کرتے ہوئے
+جب پہلے بارہ گھر کے نقاط اس طرح شناخت ہو جاتے ہیں، تو وہ سب زودیاک پوائنٹس بن جاتے ہیں، جس سے کسی بھی وقت ایسینڈنٹ پڑھا جا سکتا ہے۔ {cite:zij-sabi-nallino-byblion p.111}.

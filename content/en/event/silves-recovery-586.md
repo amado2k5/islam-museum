@@ -1,16 +1,17 @@
 ---
 id: event/silves-recovery-586
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/silves-recovery-586.md}
 ---
 ## Overview
-Al-Maqqari relates that in 586 AH it reached Ya'qub al-Mansur al-Muwahhidi that the Franks had taken [[place/silves|Silves]]. He went to it himself, besieged it and took it. {cite:nafh-tib-maqqari p. 384}
+Al-Maqqari reports that in 586 H, news reached Ya'qub al-Mansur al-Muwahhidi that the Franks had taken [[place/silves|Forests]]. He went there personally, besieged it, and retook it. {cite:nafh-tib-maqqari p. 384}
 
-## The recovery
-Al-Mansur at once sent an army of the Almohads and Arabs, which conquered four cities that the Franks had taken from the Muslims forty years before. {cite:nafh-tib-maqqari p. 384}
+## The reconquest
+Al-Mansur immediately sent an army composed of Almohads and Arabs, which retook four cities that the Franks had taken from the Muslims forty years earlier. {cite:nafh-tib-maqqari p. 384}
 
 ## The truce
-The lord of Toledo feared him and asked for a truce, and he made a five-year truce with him. {cite:nafh-tib-maqqari p. 384}
+The lord of Toledo, fearing his power, requested a truce, and a five-year truce was concluded between them. {cite:nafh-tib-maqqari p. 384}
 
-The commander is [[person/yaqub-al-mansur-al-muwahhidi|Ya'qub al-Mansur]]. The date is converted by derivation.
+The commander is [[person/yaqub-al-mansur-al-muwahhidi|Ya'qub al-Mansur]]. The date is converted by deduction.

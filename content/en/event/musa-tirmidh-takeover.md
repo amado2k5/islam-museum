@@ -1,11 +1,12 @@
 ---
 id: event/musa-tirmidh-takeover
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/musa-tirmidh-takeover.md}
 ---
 ## Overview
-Al-Baladhuri relates that [[person/musa-ibn-abdallah-ibn-khazim|Musa ibn Abd Allah ibn Khazim al-Sulami]] came to Samarqand, where its king [[person/tarkhun|Tarkhun]] honoured him. Then Tarkhun expelled him when one of his companions killed a Soghdian man. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri reports that [[person/musa-ibn-abdallah-ibn-khazim|Musa ibn Abd Allah ibn Khazim al-Sulami]] went to Samarkand, where its king, [[person/tarkhun|Tarkhun]], showed him his honor. Later, Tarkhun expelled him after one of his companions killed a Sogdian man. {cite:futuh-buldan-maarif-1407}
 
 ## Tirmidh
-Musa went to the lord of Kush, then came to [[place/tirmidh|Tirmidh]], which was a fortress. He stayed with its landowner, who prepared food for him; when he had eaten he lay down. The landowner told him to leave, and he answered in words to the effect that he knew no house like this, and he fought its people. {cite:futuh-buldan-maarif-1407}
+Musa went to the lord of Kush, then arrived at [[place/tirmidh|Tirmidh]], which was a fortress. He stayed with his owner, who prepared food for him; after eating, he rested. The owner asked him to leave, and he essentially replied that he had never found such a pleasant home, and he fought the inhabitants. {cite:futuh-buldan-maarif-1407}

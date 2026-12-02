@@ -2,12 +2,13 @@
 id: event/rutbil-rabi-war
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/rutbil-rabi-war.md}
 ---
-## خلاصہ
-بلاذری کے مطابق کابل شاہ نے مسلمانوں کے لیے مال جمع کیا اور کابل میں جو مسلمان تھے ان کو نکال دیا۔ پھر [[person/rutbil|رتبیل]] آیا اور زابلستان اور رخج پر غالب آ گیا، یہاں تک کہ بست تک پہنچ گیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+بلدوری کے بیان کے مطابق، کابل شاہ نے مسلمانوں کے خلاف فوج جمع کی اور ان میں سے موجود لوگوں کو کابل سے نکال دیا۔ [[person/rutbil|روٹبل]] وہ آیا اور زاپولیستان اور رخ کو شکست دی یہاں تک کہ پوسٹ پہنچا۔ {cite:futuh-buldan-maarif-1407}
 
 ## لڑائی
-[[person/al-rabi-ibn-ziyad-al-harithi|ربیع بن زیاد]] لوگوں کو لے کر نکلے اور بست میں رتبیل سے لڑے اور اسے شکست دی۔ پھر اس کے پیچھے رخج تک گئے، وہاں اس سے لڑے، پھر آگے بڑھ کر داور کے علاقے فتح کیے۔ {cite:futuh-buldan-maarif-1407}
+[[person/al-rabi-ibn-ziyad-al-harithi|الربیع بن زیاد]] وہ لوگوں کے ساتھ باہر گیا اور پوسٹ میں راتبل سے لڑا اور اسے شکست دی۔ وہ اس کا پیچھا کرتا رہا یہاں تک کہ روخ نے وہاں اس کے ساتھ لڑائی کی، پھر گاؤں کی زمینیں قبضہ کر لیں۔ {cite:futuh-buldan-maarif-1407}
 
-بیانات میں [[person/kabul-shah|کابل شاہ]] کو وہ شخص بتایا گیا ہے جس نے کابل سے مسلمانوں کو نکالا۔ اس جنگ کی تاریخ بیانات میں درج نہیں۔ اس کے لیے اضافی ماخذ درکار ہے۔
+ڈیٹا کے نام [[person/kabul-shah|کابل شاہ]] کابل سے نکالے گئے مسلمانوں میں سے ایک کے طور پر۔ اس جنگ کی تاریخ ڈیٹا میں درج نہیں ہے اور اس کے لیے اضافی ماخذ درکار ہے۔

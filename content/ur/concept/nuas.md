@@ -2,13 +2,17 @@
 id: concept/nuas
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/nuas.md}
 ---
 ## خلاصہ
-نعاس لغت میں نیند کا پہلا درجہ یا ہلکی نیند ہے، جس میں حواس کمزور ہوتے ہیں مگر ختم نہیں ہوتے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15795}
-نیند میں حواس سلب ہو جاتے ہیں، اور بے ہوشی ایک بیماری ہے جو قوتوں کو معطل کرتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15795} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15796}
+لسانیات میں، نیند آنا نیند کے آغاز یا کم نیند کو ظاہر کرتا ہے، جس میں حواس کی سستی ہوتی ہے بغیر انہیں کھوئے۔ اس کی ایک علامت موجود افراد کی بول چال سننا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15795}
+نیند ذہن پر غالب آ جاتی ہے کیونکہ حواس ختم ہو جاتے ہیں، جبکہ نیند آنا حواس کی ہلکی گرمی ہے، اور بے ہوشی ایک ایسی حالت ہے جو ادراکی اور متحرک کرنے والی صلاحیتوں کو متاثر کرتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15795} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15796}
 
-## احکام
-وضو پر اثر: جمہور کے نزدیک نعاس سے وضو نہیں ٹوٹتا، اور دوبارہ وضو مستحب ہے۔ حنفیہ گہری اونگھ کو ناقض مانتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15796}
-جمعہ کے دن مسجد میں اونگھ: جگہ بدلنا مستحب ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15796}
+## نیند آنے سے متعلق دفعات
+اس کا وضو پر اثر: زیادہ تر فقہاء کا ماننا ہے کہ یہ وضو کو باطل نہیں کرتا، اور وضو کی سفارش کی جاتی ہے۔ حنفی بھاری اور غیر باطل وزن میں فرق کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15796}
+جمعہ کو مسجد میں نیند آنا: زیادہ تر علماء کے مطابق جگہ سے دور جانا مشورہ دیا جاتا ہے۔ شافعیوں میں کچھ کو اس جگہ کھڑے ہو کر نیند آنا پسند نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15796}
+
+## مقامات تلاش کریں
+وہ نیند کا اس کے آزاد اندراج میں جائزہ لیتے ہیں کیونکہ قانون دان نیند کے زیادہ تر فیصلوں اور وہاں اس کے وضو پر اثرات پر بات کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15796}
 

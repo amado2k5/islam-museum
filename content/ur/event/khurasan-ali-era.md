@@ -2,13 +2,14 @@
 id: event/khurasan-ali-era
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/khurasan-ali-era.md}
 ---
-## خلاصہ
-البلاذری بیان کرتے ہیں کہ مرو کا مرزبان [[person/mahwiya|ماہویہ]] کوفہ میں علی کے پاس آیا، تو علی نے اس کے لیے دہاقین، اساورہ اور دہشلاروں کے نام خط لکھا کہ وہ اسے جزیہ ادا کریں۔ اس کے بعد خراسان ان کے خلاف بغاوت پر اتر آیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/mahwiya|مطمئن]] مارو کے مرزیبا علی کے پاس کوفہ میں آئے اور علی کو لکھا کہ زمین دار، گھڑ سوار اور داعقان انہیں ووٹنگ ٹیکس ادا کریں۔ پھر خراسان نے ان کے خلاف بغاوت کی۔ {cite:futuh-buldan-maarif-1407}
 
-## بھیجا گیا آدمی
-علی نے [[person/jada-ibn-hubayra|جعدہ بن ہبیرہ المخزومی]] کو بھیجا، اور ان کی والدہ ام ہانی بنت ابی طالب تھیں۔ انہوں نے خراسان فتح نہیں کیا، اور علی کی شہادت تک خراسان پرسکون نظر نہ آیا۔ {cite:futuh-buldan-maarif-1407}
+## ایلچی
+علی نے بھیجا [[person/jada-ibn-hubayra|جعدہ بن حبیرہ المخزومی]] ان کی والدہ ام ہانی تھیں، جو ابو طالب کی بیٹی تھیں۔ انہوں نے اس پر حملہ نہیں کیا، نہ ہی انہوں نے خراسان کو سکون سے دیکھا جب تک علی کو قتل نہیں کیا گیا۔ {cite:futuh-buldan-maarif-1407}
 
-## عمال
-ابو عبیدہ ذکر کرتے ہیں کہ علی کے خراسان پر پہلے عامل [[person/abd-al-rahman-ibn-abra|عبد الرحمن بن ابرٰی]] تھے، جو خزاعہ کے آزاد کردہ غلام تھے، پھر جعدہ مقرر ہوئے۔ {cite:futuh-buldan-maarif-1407}
+## حکمران
+ابو عبیدہ ذکر کرتے ہیں کہ علی کا خراسان پر پہلا حکمران تھا [[person/abd-al-rahman-ibn-abra|عبدالرحمن بن ابرا]]، زبون خزاعہ، اس کے بعد جا'دا۔ {cite:futuh-buldan-maarif-1407}

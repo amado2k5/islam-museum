@@ -1,16 +1,17 @@
 ---
 id: event/sunni-judiciary-egypt-566
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/sunni-judiciary-egypt-566.md}
 ---
-## موجز
-في سنة 566هـ هدم [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]] بمصر داراً للشحنة تُسمى دار المعونة، كان يُحبس فيها من يريد حبسه، وبناها مدرسة للشافعية. وبنى دار العدل مدرسة للشافعية أيضاً. {cite:kamil-ibn-al-athir p.32}
+## نظرة عامة
+في عام 566 ه [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]] في مصر هدم منزل رئيس الشرطة يدعى بيت الإغاثة، حيث كان يحتجز من أراد سجنهم، وبناه كمدرسة للشافعيين. كما بنى بيت العدل كمدرسة للشافعيين. {cite:kamil-ibn-al-athir p.32}
 
 ## القضاء
-يذكر ابن الأثير أن صلاح الدين عزل قضاة المصريين، وكانوا شيعة، وأقام قاضياً شافعياً بمصر. ثم استناب هذا القاضي قضاة شافعية في البلاد كلها في العشرين من جمادى الآخرة. {cite:kamil-ibn-al-athir p.32}
+يروي ابن الأثير أن صلاح الدين أزال قضاة المصريين الذين كانوا شيعة، وعين قاضيا شافعيا على مصر. ثم عين حكام شافعيين في جميع الأراضي في العشرين من جمادة الأخيرة. {cite:kamil-ibn-al-athir p.32}
 
-## المدارس
-واشترى تقي الدين عمر، ابن أخي صلاح الدين، منازل العز بمصر وبناها مدرسة للشافعية. {cite:kamil-ibn-al-athir p.32}
+## المدارس الدينية
+اشترى تقي الدين عمر، ابن أخ صلاح الدين، منازل العز في مصر وبناها كمدرسة للشافعيين. {cite:kamil-ibn-al-athir p.32}
 
-التاريخ بالميلادي مشتق من الهجري.
+التاريخ الغريغوري مشتق من تاريخ الهجري.

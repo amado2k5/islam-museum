@@ -1,11 +1,12 @@
 ---
 id: concept/keeping-diet-and-exercise-steady-from-day-to-day
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/keeping-diet-and-exercise-steady-from-day-to-day.md}
 ---
 ## موجز
-يختم ابن سينا الفصل الثالث بقاعدة عملية: إذا وقع المرء في اليوم الأول على حد رياضته وغذوته وعرف المقدار الذي احتمله من الغذاء فلا يغير في اليوم الثاني شيئاً، بل يقدر غذاءه ورياضته على حدهما في اليوم الأول {cite:canon-ibn-sina-print-v1 p.225}.
+يختتم ابن سنة الفصل الثالث بقاعدة عملية: بمجرد أن يجد الشخص في اليوم الأول مقياس تمرينته ووجبته ويعرف كمية الطعام التي أكلها، لا يغير شيئا في اليوم التالي بل يضبط الطعام والتمرين على نفس المقياس {cite:canon-ibn-sina-print-v1 p.225}.
 
 ## القاعدة
-إذا وقعت في اليوم الأول على حد رياضتك وغذوتك فعرفت المقدار الذي احتملته من الغذاء فلا تغير في اليوم الثاني شيئاً، بل قدر غذاءك ورياضتك في اليوم الثاني على حدهما في اليوم الأول {cite:canon-ibn-sina-print-v1 p.225}.
+إذا وصلت في اليوم الأول إلى مستوى التمارين ووجبتك وتعلمت كم يمكنك تحمله، فلا تغير شيئا في اليوم الثاني، بل اضبط الطعام والتمارين حسب مقياساهما في اليوم الأول {cite:canon-ibn-sina-print-v1 p.225}.

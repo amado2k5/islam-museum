@@ -2,10 +2,11 @@
 id: event/franks-tripoli-503
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/franks-tripoli-503.md}
 ---
-## خلاصہ
-سیوطی «تاریخ الخلفاء» میں بیان کرتے ہیں کہ فرنگیوں نے سنہ 503 ہجری میں برسوں کے محاصرے کے بعد شام کا طرابلس لے لیا۔ {cite:tarikh-khulafa-minhaj-1434 p.660}
+## جائزہ
+اپنی تصنیف "خلیفوں کی تاریخ" میں، السیوطی ذکر کرتے ہیں کہ فرانکوں نے 503 ہجری میں شام کے شہر طرابلس پر قبضہ کیا، ایک محاصرے کے بعد جو کئی سال تک جاری رہا۔ {cite:tarikh-khulafa-minhaj-1434 p.660}
 
-## اس کے بعد
-اگلے سال مسلمانوں پر فرنگیوں کی مصیبت سخت ہو گئی، اور انھیں یقین ہو گیا کہ وہ شام کے بڑے حصے پر قبضہ کر لیں گے۔ مسلمانوں نے صلح کی درخواست کی تو فرنگیوں نے انکار کیا، پھر ہزاروں دینار کے عوض صلح کر لی۔ کتاب بیان کرتی ہے کہ اس کے بعد فرنگیوں نے عہد شکنی کی۔ {cite:tarikh-khulafa-minhaj-1434 p.660}
+## اگلے سال
+اگلے سال، فرانکوں کے ہاتھوں مسلمانوں کو درپیش مشکلات بڑھ گئیں، اور وہ اس بات پر قائل ہو گئے کہ فرانکس شام کے بیشتر حصے پر قابض ہوں گے۔ مسلمانوں نے جنگ بندی کی درخواست کی، لیکن فرانکس نے انکار کر دیا، پھر کئی ہزار دینار کے بدلے ان سے صلح کر لی۔ کتاب میں بیان کیا گیا ہے کہ اس کے بعد فرانکس نے اپنی ذمہ داری پوری نہیں کی۔ {cite:tarikh-khulafa-minhaj-1434 p.660}

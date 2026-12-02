@@ -2,11 +2,11 @@
 id: concept/zij-sabi-the-moon-occults-stars-and-planets
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-the-moon-occults-stars-and-planets.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-the-moon-occults-stars-and-planets.md}
 ---
 ## Özet
-Ay, görünür deseni uzunluğu ve genişliğiyle uyuşuyorsa diğer gezegenleri gölgede bırakabilir ve gezegenler birbirini gölgede bırakabilir; alttaki gezegen üstündekinin altından geçerse gezegenler birbirini gölgede bırakabilir. {cite:zij-sabi-nallino-byblion p.83}.
+Ay, görünürdeki yolu boylam ve enlem açısından kendi yoluyla eşleştiğinde diğer yıldızları ve gezegenleri gizleyebilir. Gezegenler, alt kısım tepenin altından geçtiğinde birbirlerinden de saklanabilir. {cite:zij-sabi-nallino-byblion p.83}.
 
-## Fark örneği
-Al-Battani bu belirsizliği güneş tutulmaları ile diğerleri arasında yerleştirir: küçük yakın şey büyük uzakları kapatır, çünkü ay geçiş sırasında gezegenleri kaplar ve bu her seferinde değil, yollar örtüştüğünde olur. {cite:zij-sabi-nallino-byblion p.84}.
+## Tutulmalarla fark
+Bu örtü, bu örtüyü güneş tutulmasının yanına yerleştirir: yakındaki küçük cisim, büyük uzak cismi kaplar. Ay, yıldızların yanından geçerken onları kaplar, ama sadece yolları kesiştiğinde, her geçit değil. {cite:zij-sabi-nallino-byblion p.84}.

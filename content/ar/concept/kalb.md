@@ -1,17 +1,19 @@
 ---
 id: concept/kalb
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/kalb.md}
 ---
 
 ## الزينة
-بول الكلب يستعمل على الثآليل. والذي يدعى من نفع لبنه ومنعه نبات الشعر المنتوف باطل على ما زعم جالينوس في مواضع {cite:canon-ibn-sina-print-v1 p.535}.
+يستخدم بول الكلاب على الثآليل. ما يقال عن حليبه بأنه يمنع نمو الشعر المسحوب مرة أخرى، هو غير صحيح، كما يدعي جالين في عدة أماكن {cite:canon-ibn-sina-print-v1 p.535}.
 
 ## الأفعال والخواص
-جالينوس يكذب قول من يقول إن دم الكلب يمنع نبات الشعر المنتوف {cite:canon-ibn-sina-print-v1 p.535}.
+يصف جالين التعبير بأن دم الكلب يمنع نمو الشعر المسحوب بهذا الخطأ {cite:canon-ibn-sina-print-v1 p.535}.
 
 ## أعضاء النفض ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-جالينوس يكذب قول من يقول إن دمه يخرج الجنين {cite:canon-ibn-sina-print-v1 p.535}.
+يصف جالينوس التعبير بأن دمه يطرد الجنين بأنه خاطئ؛ ويذكر الكتاب هذا كادعاء مرفوض {cite:canon-ibn-sina-print-v1 p.535}.
 
 ## السموم
-دم الكلب الكلب لنهوشه ولسم السهام الأرمينية {cite:canon-ibn-sina-print-v1 p.535}.
+دم الكلب المسعور هو من أجل عضاته وسم سهام الأرمن {cite:canon-ibn-sina-print-v1 p.535}.

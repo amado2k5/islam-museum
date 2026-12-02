@@ -1,15 +1,16 @@
 ---
 id: group/sumaniyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/sumaniyya.md}
 ---
-## موجز
-السمنية جماعة يذكر ابن النديم أن نبيهم بوداسف. ويقول إن أكثر أهل ما وراء النهر كانوا على هذا المذهب قبل الإسلام وفي القديم. {cite:fihrist-ibn-al-nadim p.484}
+## نظرة عامة
+السومانية هم مجتمع يقول ابن النديم إن نبيه كان بوداساف. ويقول إن معظم الناس خارج الأوكسوس اتبعوا هذه العقيدة قبل الإسلام وفي العصور القديمة. {cite:fihrist-ibn-al-nadim p.484}
 
 ## الاسم والمعتقد
-يُنسب الاسم إلى «سمني». ويصفهم ابن النديم بأنهم أسخى أهل الأرض والأديان. {cite:fihrist-ibn-al-nadim p.484}
+يرجع الاسم إلى "سوماني". يصفهم ابن النديم بأنهم أكثر الناس سخاء على الأرض وفي الأديان. {cite:fihrist-ibn-al-nadim p.484}
 
-وفي روايته أن نبيهم علّمهم أن قول «لا» في الأمور كلها لا يحل لإنسان أن يعتقده أو يفعله. فهم يمتنعون عنه قولاً وفعلاً. وهو عندهم من فعل الشيطان، ومذهبهم دفع الشيطان. {cite:fihrist-ibn-al-nadim p.484}
+في روايته، علمهم نباؤهم أن قول "لا" لكل شيء ليس من الجائز أن يؤمن الإنسان أو يفعله، لذا يمتنعون عنه بالقول والفعل. بالنسبة لهم هو عمل الشيطان، وعقيدتهم هي صد الشيطان. {cite:fihrist-ibn-al-nadim p.484}
 
-ما لم يُذكر هنا: تاريخ الجماعة ومعتقداتها من مصادر أخرى. يحتاج إلى مصدر إضافي.
+غير مغطى هنا: تاريخ المجتمع ومعتقداته من مصادر أخرى. هناك حاجة إلى مصدر ثان.

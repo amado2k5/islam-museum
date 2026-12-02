@@ -1,16 +1,17 @@
 ---
 id: event/timur-rise-773
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/timur-rise-773.md}
 ---
-## موجز
-يذكر السيوطي أن ابتداء خروج [[person/timur-lang|تمرلنك]] كان في سنة 773هـ، وأنه استمر إلى أن هلك ليلة الأربعاء سابع عشر شعبان سنة 807هـ. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+## نظرة عامة
+يقول السيوتي إن بداية انتفاضة [[person/timur-lang|تيمور لنك]] كان في عام 773 ه، واستمر حتى وفاته ليلة الأربعاء السابع عشر من شعبان 807 ه. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
 ## أصله
-ينقل السيوطي أن أصله من أبناء الفلاحين، نشأ يسرق ويقطع الطريق، ثم انضم إلى خدمة صاحب خيل السلطان، ثم قُرّر مكانه بعد موته، وما زال يترقى. وهذا وصف السيوطي. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+يروي السويوتي أن أصله كان من أبناء الفلاحين الذين نشأوا على السرقة والسرقة على الطريق، ثم انضموا إلى خدمة سيد خيول السلطان، وبعد وفاته وضع في منصبه، واستمر في الصعود. هذا هو وصف السيوتي. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
-## حكم السيوطي
-يصف السيوطي ما فعله بأنه أخرب البلاد وأباد العباد، ويورد بيتاً يقارن فعله بفعل التتار. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+## حكم السويوتي
+يصف السويوتي ما فعله بأنه دمر الأراضي وتدمير الشعب، ويقتبس آية تقارن أفعاله بأفعال التتار. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
-وفي النص أن بعضهم سُئل عن سنة خروجه، وتحتاج هذه الرواية إلى مصدر إضافي.
+في النص سئل شخص عن سنة قيامه، وهذا التقرير يحتاج إلى مصدر إضافي.

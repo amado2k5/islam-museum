@@ -2,15 +2,16 @@
 id: event/prophets-mosque-strike-898
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/prophets-mosque-strike-898.md}
 ---
 ## خلاصہ
-ابن العماد «شذرات الذهب» میں ذکر کرتے ہیں کہ 898 ہجری میں [[place/medina|مدینہ]] میں مسجد نبوی پر بجلی گری، صفر کی اٹھارہ تاریخ کو بدھ کے دن ظہر سے کچھ پہلے۔ {cite:shadharat-dhahab p. 368}
+ابن عماد نے *شذرہ الظہب* میں روایت کی ہے کہ ایک بجلی کی کڑک نے نبی کی مسجد کو گرا [[place/medina|شہر]] سن 898 ہجری میں، دوپہر سے کچھ پہلے، بدھ کو، 18 صفر کو۔ {cite:shadharat-dhahab p. 368}
 
 ## نقصانات
-بجلی مرکزی مینار پر گری، جس سے اس کا ہلالی سرا پھٹ گیا اور اس کے نچلے حصے کا ایک حصہ گر پڑا۔ {cite:shadharat-dhahab p. 368}
+بجلی نے مرکزی مینار کو گرایا؛ ہلال اس کے اوپر پھٹ گیا، اور اس کے نچلے حصے کا کچھ حصہ گر گیا۔ {cite:shadharat-dhahab p. 368}
 
 ## اسی سال
-مصنف بتاتے ہیں کہ اسی سال برسا میں ایک عجیب طاعون پھیلا، اور اس شہر کا تقریباً نصف بھی جل گیا۔ {cite:shadharat-dhahab p. 368}
+مصنف مزید کہتے ہیں کہ اسی سال فارس میں ایک عجیب وبا پھیلی، اور اس کا تقریبا نصف حصہ بھی آگ سے تباہ ہو گیا۔ {cite:shadharat-dhahab p. 368}
 
-دن کی عیسوی تاریخ ہجری تاریخ سے اخذ کی گئی ہے۔
+گریگورین کیلنڈر کی تاریخ ہجری کیلنڈر کی تاریخ سے ماخوذ ہے۔

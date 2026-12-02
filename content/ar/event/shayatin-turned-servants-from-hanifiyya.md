@@ -1,15 +1,16 @@
 ---
 id: event/shayatin-turned-servants-from-hanifiyya
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/shayatin-turned-servants-from-hanifiyya.md}
 ---
 
 ## القصة
-روى مسلم عن النبي أنه أخبر أن ربه قال في هذا اليوم: ألا إن ربي أمرني أن أعلمكم ما جهلتم مما علمني يومي هذا، كل مال نحلته عبداً حلال، وإني خلقت عبادي حنفاء كلهم، وإنهم أتتهم الشياطين فاجتالتهم عن دينهم وحرمت عليهم ما أحللت لهم وأمرتهم أن يشركوا بي ما لم أنزل به سلطانا {cite:sahih-muslim} [[passage/muslim-2865|مسلم 2865]].
+يروي المسلم من النبي أنه قال إن ربه قال في هذا اليوم: اعلموا أن ربي أمرني أن أعلمكم ما لم تعرفوه عما علمني إياه اليوم — كل مال أعطيه للعبد حلال — وأجعلت عبيدي حنيفا جميعهم؛ لكن الشيطان جاء إليهم ونفعهم من دينهم، وحرمهم ما سمحت لهم، وأمرهم بأن يشركوا بي بدون سلطة أرسلتها مني {cite:sahih-muslim} [[passage/muslim-2865|مسلم 2865]].
 
 ## المعنى
-في هذا الحديث القدسي أن البشر خُلقوا حنفاء على التوحيد، وأن الشياطين هي التي اجتالتهم عن دينهم وبدلت الحلال بالحرام وأدخلت الشرك {cite:sahih-muslim}.
+في هذا الحديث خلق البشر حنيف على التوحيد، وكان الشياطين هم من أغواهم عن دينهم، واستبدل الحلال بالغير شرعي، وقدم شركاء {cite:sahih-muslim}.
 
 ## ملاحظات
-من الأحاديث القدسية في صحيح مسلم؛ يعرضه متصفح الشياطين والجن في قسم الشياطين {cite:sahih-muslim}.
+من حديث القدس للصحيح مسلم؛ يظهر متصفح الجن والشياطين ذلك في قسم الشياطين {cite:sahih-muslim}.

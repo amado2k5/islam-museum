@@ -1,16 +1,17 @@
 ---
 id: event/prophets-mosque-strike-898
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/prophets-mosque-strike-898.md}
 ---
 ## موجز
-يذكر ابن العماد في «شذرات الذهب» أن صاعقة وقعت بالمسجد النبوي في [[place/medina|المدينة]] سنة 898هـ، قبيل ظهر يوم الأربعاء ثامن عشر صفر. {cite:shadharat-dhahab p. 368}
+يروي ابن العماد، في *شظهرة الذهب*، أن صاعقة ضربت مسجد النبي في [[place/medina|المدينة]] في عام 898 ه، قبل الظهر بقليل، يوم الأربعاء 18 من شهر صفر. {cite:shadharat-dhahab p. 368}
 
 ## الأضرار
-أصابت الصاعقة المنارة الرئيسية، فتفطرت خوذة هلالها وسقط جانب من دورها السفلي. {cite:shadharat-dhahab p. 368}
+ضرب البرق المئذنة الرئيسية؛ وانشق الهلال فوقها وانهار جزء من هيكله السفلي. {cite:shadharat-dhahab p. 368}
 
-## في السنة نفسها
-يضيف المصنف أن في تلك السنة كان الطاعون العجيب ببرسا، وأن نحو نصفها احترق أيضاً. {cite:shadharat-dhahab p. 368}
+## في نفس العام
+يضيف المؤلف أنه في نفس العام، ضرب وباء غريب بلاد فارس، وأن حوالي نصفها دمر أيضا بالحريق. {cite:shadharat-dhahab p. 368}
 
-تاريخ اليوم الميلادي مشتق من التاريخ الهجري.
+تاريخ التقويم الغريغوري مشتق من تاريخ التقويم الهجري.

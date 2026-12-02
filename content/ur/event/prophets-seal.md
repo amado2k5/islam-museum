@@ -2,12 +2,13 @@
 id: event/prophets-seal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/prophets-seal.md}
 ---
 ## خلاصہ
-[[person/anas-ibn-malik|انس بن مالک]] نے روایت کیا کہ [[person/muhammad|نبی]] نے جب رومی بادشاہ کو خط لکھنے کا ارادہ کیا تو آپ سے کہا گیا کہ وہ بغیر مہر کے خط نہیں پڑھتے۔ چنانچہ آپ نے چاندی کی انگوٹھی بنوائی۔ {cite:futuh-buldan-maarif-1407}
+[[person/anas-ibn-malik|انس بن ملک]] رپورٹ کیا گیا ہے کہ جب [[person/muhammad|نبی]] وہ رومیوں کے بادشاہ کو خط بھیجنا چاہتا تھا، اور اسے بتایا گیا کہ وہ کوئی غیر مہر بند خط نہیں پڑھ سکتے۔ اس وقت اس نے چاندی کی انگوٹھی بنائی۔ {cite:futuh-buldan-maarif-1407}
 
-## انگوٹھی کا بیان
-انس نے کہا کہ گویا میں اب بھی نبی کے ہاتھ میں انگوٹھی کی سفیدی دیکھ رہا ہوں۔ اس پر «محمد رسول اللہ» کندہ تھا۔ {cite:futuh-buldan-maarif-1407}
+## مہر کی تفصیل
+انس نے روایت کی کہ ایسا لگا جیسے انہوں نے نبی کی انگلی پر انگوٹھی کی سفیدی دیکھی ہو۔ اس پر کندہ تھا: "محمد، اللہ کے رسول۔" {cite:futuh-buldan-maarif-1407}
 
-اس اندراج کے ڈیٹا میں نہ کوئی مخصوص صفحہ درج ہے اور نہ روایت کا وسیع متن۔ اضافی ماخذ درکار ہے۔
+اس اندراج سے متعلق ڈیٹا کسی مخصوص صفحے یا رپورٹ سے زیادہ وسیع دستاویز سے متعلق نہیں ہے۔ اضافی ماخذ کی ضرورت ہے۔

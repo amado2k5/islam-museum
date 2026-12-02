@@ -1,13 +1,14 @@
 ---
 id: event/killing-of-badr-the-mutadids-slave
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/killing-of-badr-the-mutadids-slave.md}
 ---
 ## Overview
-In 289 AH al-Tabari mentions the killing of Badr, the slave of the caliph al-Mu'tadid. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
+In 289 H, al-Tabari mentions the murder of Badr, the slave of Caliph al-Mu'tadid. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
 
-## The cause in al-Tabari
-Al-Tabari says that al-Qasim ibn Ubayd Allah feared that Badr would come before al-Mu'tadid's successor al-Muktafi and tell him what al-Qasim had planned: to turn the caliphate away from the sons of al-Mu'tadid. So he worked for Badr's destruction. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
+## According to al-Tabari, the reason
+Al-Tabari claims that al-Qasim ibn Ubayd Allah feared that Badr would appear before al-Muktafi, al-Mu'tadid's successor, and reveal al-Qasim's plans: to divert the caliphate from al-Mu'tadid's sons. That is why he worked for Badr's disappearance. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
 
-What is not covered here: the details of the killing and the accounts of other sources. This needs an additional source.
+What is not covered here: details of the murder and accounts from other sources. An additional source is needed to complete this information.

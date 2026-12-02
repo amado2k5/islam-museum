@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-parallax-in-longitude-by-the-ascendant-distance
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-parallax-in-longitude-by-the-ascendant-distance.md}
 ---
 ## موجز
-إذا كان بُعد الجزء الذي فيه القمر عن الطالع أقل من تسعين درجة زِيد اختلاف المنظر في الطول على موضع القمر الحقيقي، وإن كان أكثر من تسعين نُقص منه، لأن القمر حينئذ يكون أقرب إلى أفق المشرق أو المغرب بحسب الحال. {cite:zij-sabi-nallino-byblion p.126}.
+إذا كانت مسافة درجة القمر عن الصاعد أقل من تسعين درجة، يضاف اختلاف الطول إلى الموقع الحقيقي للقمر؛ وإذا كان أكبر، يطرح لأن القمر يكون أقرب إلى الأفق الشرقي أو الغربي، حسب الحالة. {cite:zij-sabi-nallino-byblion p.126}.
 
-## الحالة قرب وسط السماء
-وإذا كان القمر قريباً من وسط السماء بمقدار ساعة فما دونها، فإن اختلاف المنظر في الطول يكون عندئذ قليلاً، ويصير في الساعة التي تلي الزوال أقل منه في الساعة الأولى، وحينئذ يتلاشى اختلاف الطول تقريباً. {cite:zij-sabi-nallino-byblion p.126}.
+## الحقيبة قرب السماء
+عندما يكون القمر أقل من ساعة من منتصف السماء، يكون اختلاف المنظر الطولي منخفضا، وبحلول فترة الظهيرة يكون أقل مما كان عليه في الساعة الأولى؛ هناك، يختفي الاختلاف النظري الطولي تقريبا تماما. {cite:zij-sabi-nallino-byblion p.126}.

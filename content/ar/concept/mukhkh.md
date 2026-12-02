@@ -1,23 +1,25 @@
 ---
 id: concept/mukhkh
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/mukhkh.md}
 ---
 
 ## الماهية والاختيار
-أوفقها مخ العجل والأيل، ثم الثور، ثم الماعز، ثم الضأن. ومخاخ التيوس الفحولة والثيران، وخصوصاً الفحولة، أيبس، ومخ الأطراف أدسم {cite:canon-ibn-sina-print-v1 p.573}.
+الأنسب هو نخاع العجل والغزال، ثم الثور، ثم الماعز، ثم الغنم. نخاع الماعز والثيران، خاصة الحيوانات التربية، أكثر جفافا، ونخاع الأطراف أكثر دهنية {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## الأفعال والخواص
-مسخنة مليّنة جالية كثيرة الغذاء إن استمرئت {cite:canon-ibn-sina-print-v1 p.573}.
+تدفئة، تليين، تطهير ومغذية جدا إذا تم هضمها {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## الأورام والبثور
-جيد للصلابات والتحجر، ما كان منه مثل مخ العجل والأيل، ليس كمخ التيوس والأوعال، فإنها يابسة لا خير فيها {cite:canon-ibn-sina-print-v1 p.573}.
+جيدة للصلابة والتحجر مثل نخاع العجل والغزال، ليست مثل نخاع الماعز والذيل الجائف وغير الصالح {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## أعضاء الغذاء
-يلطخ المعدة ويذهب بالشهوة، ويجب أن يؤكل بالأفاوية والأبازير {cite:canon-ibn-sina-print-v1 p.573}.
+يغطي المعدة ويفقد الشهية، ويجب تناوله مع التوابل والتوابل {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## الرحم والطمث والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يحتمل من المخاخ المحمودة فرزجة في الرحم {cite:canon-ibn-sina-print-v1 p.573}.
+من النخاع الجيد يولد بيساري في الرحم {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## السموم
-قيل إن التلطيخ بمخ الأيل يطرد الهوام {cite:canon-ibn-sina-print-v1 p.573}.
+يقال إن التلطيع بنخاع الغزال يطرد الآفات {cite:canon-ibn-sina-print-v1 p.573}.

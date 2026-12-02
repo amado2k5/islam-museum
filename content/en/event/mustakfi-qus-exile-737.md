@@ -1,16 +1,17 @@
 ---
 id: event/mustakfi-qus-exile-737
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mustakfi-qus-exile-737.md}
 ---
 ## Overview
-In 736 AH a dispute arose between the caliph [[person/al-mustakfi-billah|al-Mustakfi]] and the sultan [[person/al-nasir-muhammad-ibn-qalawun|al-Nasir Muhammad ibn Qalawun]]. The caliph was seized and imprisoned in the tower and forbidden to meet people. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
+In 736 H, a dispute broke out between the caliph [[person/al-mustakfi-billah|al-Mustakfi]] and the sultan [[person/al-nasir-muhammad-ibn-qalawun|al-Nasir Muhammad ibn Qalawun]]. The caliph was arrested and imprisoned in a tower, and was forbidden to meet anyone. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
 
-## Exile to Qus
-In Dhu al-Hijja 737 AH he was exiled to Qus with his children and family, nearly a hundred people, and provision was made for them. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
+## Exile in Qus
+In Dhu al-Hijja 737 H, he was exiled to Qus with his children and family, nearly a hundred people, and arrangements were made to ensure their subsistence. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
 
-## The cause of the dispute
-Al-Suyuti attributes the quarrel to the slander carried by the caliph's nephew Ibrahim. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
+## The reasons for the dispute
+Al-Suyuti attributes this quarrel to slanders spread by the caliph's nephew, Ibrahim. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
 
-Al-Mustakfi remained in Qus until he died in Sha'ban 740 AH and was buried there. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
+Al-Mustakfi remained in Qus until his death in Sha'ban 740 H, and he was buried there. {cite:tarikh-khulafa-minhaj-1434 p.736,739}

@@ -1,13 +1,14 @@
 ---
 id: object/samsama
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/object/samsama.md}
 ---
-## Overview
-The famous sword of [[person/amr-ibn-madikarib|Amr ibn Ma'dikarib al-Zubaydi]]. Al-Mahdi gave it to Musa al-Hadi. {cite:muruj-al-dhahab p.323-324}
+## Summary
+Sword [[person/amr-ibn-madikarib|Amr ibn Ma'ad Kirab]] the famous al-Zubaidi. He gave it to al-Mahdi to Musa al-Hadi. {cite:muruj-al-dhahab p.323-324}
 
-## The account
-After al-Hadi became caliph, he called for the sword and placed it before him with a basket of dinars, and allowed the poets to compose verses about it. Ibn Yamin al-Basri opened, with the line: "Amr has won the Sumsama of al-Zubaydi." {cite:muruj-al-dhahab p.323-324}
+## News
+After al-Hadi took over the caliphate, he summoned the sword and placed it before him along with a bundle of dinars, and allowed the poets to speak about it. Ibn Yamin al-Basri began them by saying: "Samsamah al-Zubaidi has obtained Amr." {cite:muruj-al-dhahab p.323-324}
 
-Al-Hadi gave it to him, and he distributed the basket among the poets. Then al-Hadi bought it back from him for fifty thousand. {cite:muruj-al-dhahab p.323-324}
+Al-Hadi gave it to him, so Al-Mukatal distributed it to the poets. Then Al-Hadi bought it from him for fifty thousand. {cite:muruj-al-dhahab p.323-324}

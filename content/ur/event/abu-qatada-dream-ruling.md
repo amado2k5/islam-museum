@@ -2,14 +2,15 @@
 id: event/abu-qatada-dream-ruling
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/abu-qatada-dream-ruling.md}
 ---
 
 ## کہانی
-موطأ ابو قتادہ بن ربعی سے روایت کرتے ہیں کہ نبی نے کہا «نیک خواب اللہ کی طرف سے ہے، اور برا خواب شیطان کی طرف سے» {cite:muwatta-maruf-1997} [[passage/muwatta-31-2750|موطأ 31:2750]]۔
+الموامہ ابو قتادہ ابن ربیع سے روایت کرتے ہیں کہ نبی نے فرمایا: "اچھے صبر اللہ کی طرف سے ہے اور برا صبر شیطان کی طرف سے ہے۔" {cite:muwatta-maruf-1997} [[passage/muwatta-31-2750|موآتا 31:2750]].
 
-## وصیت
-نبی نے اس شخص کو وصیت کی جو خواب دیکھے کہ وہ اللہ سے پناہ مانگے، اپنے بائیں طرف تین بار تھوکے، اور اس کی بات سے گریز کرے {cite:muwatta-maruf-1997}۔ یہ وصیت ان شواہد میں سے ہے کہ جھوٹے خوابوں میں شیطان کا حصہ ہے {cite:muwatta-maruf-1997}۔
+## ہدایات
+نبی نے حکم دیا کہ جو کوئی خواب دیکھے، خدا کی طرف رجوع کرے، اپنے بائیں ہاتھ میں تین بار چھرا گھونپے، اور اس کے بارے میں بات کرنے سے گریز کرے {cite:muwatta-maruf-1997}. یہ ہدایات اس بات کا ثبوت ہیں کہ شیطان جھوٹے خوابوں میں حصہ رکھتا ہے {cite:muwatta-maruf-1997}.
 
 ## نوٹس
-یہ حدیث سنن اور موطأ کے خواب کے ابواب میں ہے؛ یہ براؤزر اسے خواب اور شیطان دونوں سیکشنز میں دکھاتا ہے کیونکہ یہ دونوں کو جوڑتی ہے {cite:muwatta-maruf-1997}۔
+یہ حدیث سنت میں خوابوں اور موت کے ابواب سے تعلق رکھتی ہے؛ یہ براؤزر اسے خوابوں اور شیطانوں کے حصوں میں دکھاتا ہے کیونکہ یہ انہیں جوڑتا ہے {cite:muwatta-maruf-1997}.

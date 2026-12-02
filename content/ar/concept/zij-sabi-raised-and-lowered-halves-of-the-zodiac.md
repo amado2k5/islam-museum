@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-raised-and-lowered-halves-of-the-zodiac
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-raised-and-lowered-halves-of-the-zodiac.md}
 ---
-## العالية والمخفضة
-تُسمّى الأجزاء التي تقع وتطالع بعضها بعضاً المخفضة والعالية، فالأجزاء التي في النصف الجنوبي من أول الميزان إلى آخر الحوت تسمى المخفضة، والأجزاء التي في النصف الشمالي من أول الحمل إلى آخر السنبلة تسمى العالية، وذلك أن مقدار زيادة النهار في الأجزاء الشمالية هو مقدار نظيره في الجنوبية. {cite:zij-sabi-nallino-byblion pp.199-200}
+## القراءة والخفض
+الأجزاء المقابلة تسمى مرتفعة ومنخفضة. أجزاء النصف الجنوبي، من بداية الميزان حتى نهاية الحوت، تسمى الأجزاء المنخفضة؛ أما أجزاء النصف الشمالي، من بداية برج الحمل حتى نهاية برج العذراء، فتسمى الأجزاء المرتفعة. نمو اليوم في الأجزاء الشمالية يساوي نمو الأجزاء المتقابلة لها. {cite:zij-sabi-nallino-byblion pp.199-200}
 
 ## قراءة الأسماء
-اسم المخفضة يُقرأ من عبارة مشوشة في الصفحة 199، والقراءة المعتمدة هنا هي أقرب الصيغ إلى السياق. {cite:zij-sabi-nallino-byblion p.199}
+يقرأ الاسم المنخفض من جملة مضطربة في الصفحة 199، والقراءة المعطاة هي الأقرب إلى السياق. {cite:zij-sabi-nallino-byblion p.199}

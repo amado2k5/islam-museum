@@ -1,14 +1,15 @@
 ---
 id: event/medina-mosque-fire-886
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/medina-mosque-fire-886.md}
 ---
-## موجز
-في شوال سنة 886هـ وصلت كتب من المدينة تذكر أن صاعقة نزلت ليلة ثالث عشر رمضان على المئذنة فأحرقتها. وأحرقت سقوف المسجد الشريف وما فيه من خزائن وكتب، ولم يبق سوى الجدران. ووصف السيوطي الأمر بأنه مهول. {cite:tarikh-khulafa-minhaj-1434 p. 780}
+## نظرة عامة
+في شوال 886 هجري جاءت رسائل من المدينة تفيد بأن صاعقة ضربت المئذنة ليلة الثالث عشر من رمضان وأحرقتها. أحرقت أسطح المسجد النبيل مع الكنوز والكتب التي بداخلها، ولم يبق سوى الجدران. وصف السويوتي الحدث بأنه مروع. {cite:tarikh-khulafa-minhaj-1434 p. 780}
 
 ## ما يقوله المصدر
-الخبر منقول عن كتب وردت من المدينة، وهو كل ما في البيانات. لا تسمّي البيانات ما ضاع من الكتب ولا من أعاد البناء، ويحتاج ذلك إلى مصدر إضافي.
+التقرير مأخوذ من رسائل جاءت من المدينة، وهو كل ما تقوله البيانات. لا يذكر الكتب التي فقدت أو من أعاد بناء المسجد، وهو ما يحتاج إلى مصدر إضافي.
 
 ## التاريخ
-ليلة 13 رمضان 886هـ، ومقابلها الميلادي ⁦(نحو نوفمبر 1481م)⁩ تحويل مشتق. {cite:tarikh-khulafa-minhaj-1434 p. 780}
+ليلة 13 رمضان 886 ه، مع ما يعادل غريغوري ⁦(حوالي نوفمبر 1481 م)⁩ مشتق. {cite:tarikh-khulafa-minhaj-1434 p. 780}

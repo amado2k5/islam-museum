@@ -1,15 +1,16 @@
 ---
 id: event/massacre-of-hamadan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/massacre-of-hamadan.md}
 ---
-## موجز
-يروي المسعودي أن مرداويج بن زيار سار من الري إلى همذان بعد أن قتل أهلها قائد جيشه ابن أخته. {cite:muruj-al-dhahab p. 724-726}
+## نظرة عامة
+يروي المسعودي أن مردويج بن زيار سار من الراي إلى هماذان بعد أن قتل أهل المدينة ابن أخيه، قائد جيشه. {cite:muruj-al-dhahab p. 724-726}
 
-## الأحداث
-نزل على باب الأسد. وكان أهل همذان يتوارثون أن الإسكندر بنى المدينة وأن الأسد الحجري طلسم لها. وقد كُسر قبل الوقعة. قُتل في اليوم الأول نحو أربعين ألفاً في قول المقلل، وأقام السيف ثلاثة أيام. {cite:muruj-al-dhahab p. 724-726}
+## الفعاليات
+خيم عند بوابة الأسد. ورث أهل حماذان الاعتقاد بأن الإسكندر بنى المدينة وأن الأسد الحجري هو تعويذتها؛ فقد تحطمت قبل المعركة. قتل حوالي أربعين ألف في اليوم الأول، وفقا للتقدير الأدنى، واستمر في حمل السيف لمدة ثلاثة أيام. {cite:muruj-al-dhahab p. 724-726}
 
-ثم نادى برفع السيف وأمّن الشيوخ والمستورين. فلما خرجوا إلى المصلى أمر أن يطوف بهم الديلم بحرابهم فأتوا عليهم. {cite:muruj-al-dhahab p. 724-726}
+ثم دعا رفع السيف ومنح الأمان للشيوخ والناس المحترمين. عندما خرجوا إلى مكان الصلاة، أمر الديلام أن يلتف حولهم برماحهم، فقتلوهم. {cite:muruj-al-dhahab p. 724-726}
 
-السنة: 319هـ بحسب البيانات.
+السنة في البيانات هي 319 ه.

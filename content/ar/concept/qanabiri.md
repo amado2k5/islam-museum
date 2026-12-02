@@ -1,35 +1,37 @@
 ---
 id: concept/qanabiri
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/qanabiri.md}
 ---
 
 ## الطبع
-حار في الأولى {cite:canon-ibn-sina-print-v1 p.652}
+حار من الدرجة الأولى {cite:canon-ibn-sina-print-v1 p.652}
 
 ## الأفعال والخواص
-لطيف جلاء مقطع، وينقل عن «فولس» أنه يولد السوداء، وخاصة ما كبس منه بالملح {cite:canon-ibn-sina-print-v1 p.652}
+طهير وقطعي دقيق؛ يقال من بولوس إنه ينتج صفراء سوداء، خاصة ما يضغط عليه الملح {cite:canon-ibn-sina-print-v1 p.652}
 
 ## الزينة
-يجلو الكلف والبهق، ويقول الكتاب إنه أنفع شيء للوضح أكلا وضمادا، ويضيف أن هذا مما تعرفه العرب {cite:canon-ibn-sina-print-v1 p.652}
+يزيل النمش والبهاق؛ يقول الكتاب إنه أكثر شيء مفيد للوكوديرما، يؤكل ويشكل كماد، ويضيف أن هذا شيء يعرفه العرب {cite:canon-ibn-sina-print-v1 p.652}
 
 ## الجراح والقروح
-إذا تضمد بورقه نفع من القروح الخبيثة في الثدي {cite:canon-ibn-sina-print-v1 p.652}
+كمادة من ورقته تفيد القرح الخبيثة في الثدي {cite:canon-ibn-sina-print-v1 p.652}
 
 ## أعضاء الرأس
-أصله إذا استعط به نفع من الرطوبات الغليظة في الدماغ {cite:canon-ibn-sina-print-v1 p.652}
+جذوره، التي تؤخذ كمسح، تفيد الرطوبة الكثيفة في الدماغ {cite:canon-ibn-sina-print-v1 p.652}
 
 ## أعضاء النفس
-يفتح سدد الرئة وينقيها {cite:canon-ibn-sina-print-v1 p.652}
+يفتح العوائق في الرئة وينظفها {cite:canon-ibn-sina-print-v1 p.652}
 
 ## أعضاء الغذاء
-يفتح سدد الكبد والطحال {cite:canon-ibn-sina-print-v1 p.652}
+يفتح انسدادات في الكبد والطحال {cite:canon-ibn-sina-print-v1 p.652}
 
 ## أعضاء النفض
-ماؤه يطلق الطبيعة، وهو ضماد للبواسير، ويزيل المغص، ويخرج الكيموسات الغليظة {cite:canon-ibn-sina-print-v1 p.652}
+عصاريته ترخي الأمعاء، وهي كمادة للأكوام، تزيل المغص وتخرج الصلصة السميكة {cite:canon-ibn-sina-print-v1 p.652}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أنه يحلل صلابة الرحم {cite:canon-ibn-sina-print-v1 p.652}
+يذكر الكتاب أنه يذيب صلابة الرحم {cite:canon-ibn-sina-print-v1 p.652}
 
 ## السموم
-القنابري ضماد للسع الهوام كلها {cite:canon-ibn-sina-print-v1 p.652}
+القانابيري هو ضماد للدغات جميع القوارض {cite:canon-ibn-sina-print-v1 p.652}

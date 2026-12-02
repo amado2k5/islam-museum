@@ -1,21 +1,22 @@
 ---
 id: concept/narmushk
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/narmushk.md}
 ---
 
 ## Nature and selection
-It is buds, husks and calyces resembling mace, though less red and tending to yellow, fragrant, with a little astringency, close to nardin in power; it is also called naghbusht {cite:canon-ibn-sina-print-v1 p.578}.
+These are buds, shells, and calyxes resembling poppy, though less red and tending toward yellow, fragrant, with a slight astringency, close to the potency of Nardin; it is also called Naghbusht {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Temperament
-Hot and dry in the third degree {cite:canon-ibn-sina-print-v1 p.578}.
+Hot and dry to the third degree {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Actions and properties
-Fine and dissolving {cite:canon-ibn-sina-print-v1 p.578}.
+At the end and in the process of dissolving {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Digestion and the organs of nourishment
-Good for the cold stomach and liver, so that it helps as sunbul helps {cite:canon-ibn-sina-print-v1 p.578}.
+Good for cold stomach and liver, so it helps like Sunbul {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Substitutes
-The book gives it a substitute made of ginger, pistachio and sunbul in proportions by weight; the proportions are not carried over here {cite:canon-ibn-sina-print-v1 p.578}.
+The book offers him a substitute made of ginger, pistachio, and sunbul in weight proportions; the proportions are not included here {cite:canon-ibn-sina-print-v1 p.578}.

@@ -1,21 +1,23 @@
 ---
 id: concept/kababa
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/kababa.md}
 ---
 
-## الماهية والطبع
-قوته شبيهة بالفوة، إلا أنه ألطف، ويُجلب من الصين. قالوا فيها مع حرها قوة مبردة، وهي بالحقيقة حارة يابسة إلى الثانية. {cite:canon-ibn-sina-print-v1 p.519} {cite:canon-ibn-sina-print-v1 p.520}
+## الطبيعة والطبع
+قوتها تشبه قوتها توابل الفووا، لكنها أنعم؛ فهي تأتي من الصين. يقول البعض إنه مع حرارتها لها قوة تبريد، لكنها في الحقيقة ساخنة وجافة من الدرجة الثانية. {cite:canon-ibn-sina-print-v1 p.519} {cite:canon-ibn-sina-print-v1 p.520}
 
 ## الأفعال والخواص
-مفتّح لطيف إلى حد لا يبلغ أن يكون بدلا للدارصيني. {cite:canon-ibn-sina-print-v1 p.520}
+يفتح برفق، لكن ليس إلى درجة الوقوف بدلا من القرفة. {cite:canon-ibn-sina-print-v1 p.520}
 
-## الجراح والقروح والفم
-جيد للقروح العفنة في الأعضاء اللينة جدا، وجيد للقلاع العفن في الفم. {cite:canon-ibn-sina-print-v1 p.520}
+## الجروح، القرح والفم
+مفيد للتقرحات الإنتانية في الأعضاء الرخوة، وجيد للقلاع القذر في الفم. {cite:canon-ibn-sina-print-v1 p.520}
 
-## الصدر والغذاء
-إذا أُمسك في الفم صفّى الصوت. وهو قوي في تفتيح سدد الكبد. {cite:canon-ibn-sina-print-v1 p.520}
+## الصدر والهضم
+يقول الكتاب إنه يثبت في الفم، ويصفي الصوت. إنه قوي في فتح العوائق في الكبد. {cite:canon-ibn-sina-print-v1 p.520}
 
 ## أعضاء النفض ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-ينقي مجاري البول، ويدر الرملية، ويخرج حصاة الكلى والمثانة. وريق ماضغه يلذّذ المنكوحة. {cite:canon-ibn-sina-print-v1 p.520}
+الأعضاء الإخراجية ⁦(معنونة بقائمة كتاب، تحتفظ بها لحكم المؤسس)⁩: تنظف الممرات البولية، وتخرج الحصى، وتطرد حصى من الكلى والمثانة. يقول الكتاب إن لعاب من يمضغها يرضي الشريك الجنسي. {cite:canon-ibn-sina-print-v1 p.520}
 

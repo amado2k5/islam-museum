@@ -2,12 +2,13 @@
 id: event/plague-897
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/plague-897.md}
 ---
 ## خلاصہ
-ابن العماد نے اپنی «شذرات الذہب» میں سنہ 897ھ کے واقعات میں ایک عام طاعون درج کیا ہے، جسے انہوں نے ایسا عجیب قرار دیا ہے جس جیسا کبھی سنا نہیں گیا۔ {cite:shadharat-dhahab p. 368}
+سال 897 عیسوی کے واقعات میں سے ایک، ابن العماد نے *شذرہ الظہب* میں ایک وسیع پیمانے پر طاعون کی وبا کا ذکر کیا، جسے انہوں نے غیر معمولی قرار دیا اور اس سے پہلے کبھی سنا نہیں گیا تھا۔ {cite:shadharat-dhahab p. 368}
 
-## ماخذ کا بیان
-مصنف نقل کرتے ہیں کہ کہا گیا ہے کہ اس طاعون میں زمین والوں کا ایک چوتھائی حصہ ہلاک ہو گیا۔ یہ اندازہ ان لوگوں کی طرف منسوب ہے جو اسے کہتے ہیں، اور ماخذ اسے «قیل» کے انداز میں پیش کرتا ہے۔ {cite:shadharat-dhahab p. 368}
+## جو ماخذ ذکر کرتا ہے
+مصنف ذکر کرتا ہے کہ کہا جاتا تھا کہ اس وبا کے دوران دنیا کی ایک چوتھائی آبادی مر گئی۔ یہ اندازہ ان لوگوں کو منسوب کیا گیا ہے جنہوں نے اس کا دعویٰ کیا؛ ماخذ اس دعوے کو جملے "یہ کہا گیا ہے" کے ساتھ پیش کرتا ہے۔ {cite:shadharat-dhahab p. 368}
 
-اس عدد کے لیے ایسا اضافی ماخذ درکار ہے جو اس کی تائید یا تقیید کرے۔
+اس فارم کو تصدیق یا پیچیدگی کے لیے اضافی ذریعہ درکار ہے۔

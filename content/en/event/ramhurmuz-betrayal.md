@@ -1,14 +1,15 @@
 ---
 id: event/ramhurmuz-betrayal
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ramhurmuz-betrayal.md}
 ---
 ## Overview
-Al-Baladhuri relates that Abu Musa made a truce with the people of [[place/ramhurmuz|Ramhurmuz]]. When the truce expired, he sent [[person/abu-maryam-al-hanafi|Abu Maryam al-Hanafi]] against them, and he made peace with them. Then they betrayed it, and Abu Musa took the city by force at the end of his days. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri reports that Abu Musa concluded a truce with the inhabitants of [[place/ramhurmuz|Ramhurmuz]]. When the truce ended, he sent [[person/abu-maryam-al-hanafi|Abu Maryam al-Hanafi]] against them, and he made peace with them. Subsequently, they violated this agreement, and Abu Musa took the city by force toward the end of his life. {cite:futuh-buldan-maarif-1407}
 
-## What the source says
-The peace was for eight hundred thousand dirhams, or nine hundred thousand. Then the people of Ramhurmuz broke the peace, so the last conquest was by force. {cite:futuh-buldan-maarif-1407}
+## This is what the source reports
+Peace had been concluded for eight hundred thousand dirhams, or nine hundred thousand. Subsequently, the inhabitants of Ramhurmuz broke the agreement, and the final conquest was achieved by force. {cite:futuh-buldan-maarif-1407}
 
 ## Note
-This report comes from a single source and needs an additional source.
+This story comes from a single source and requires an additional source.

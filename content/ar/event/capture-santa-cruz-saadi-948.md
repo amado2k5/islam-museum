@@ -1,11 +1,12 @@
 ---
 id: event/capture-santa-cruz-saadi-948
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/event/capture-santa-cruz-saadi-948.md}
 ---
 ## موجز
-فتح السعديين حصن سانتا كروز من البرتغاليين سنة ٩٤٨هـ/١٥٤١م {cite:dawlat-uthmaniyya-salabi p. 227}.
+السعديون: البرتغاليون، 948 هجري / 1541 ميلادي. {cite:dawlat-uthmaniyya-salabi p. 227} وفي ذلك العام، استولوا على حصن سانتا كروز من البرتغاليين.
 
-## العون العثماني
-ينقل الصلابي عن رسالة [[person/joao-iii-portugal|جان الثالث]] إلى سفيره بمدريد — ٢٢ رمضان ٩٤٨هـ/ديسمبر ١٥٤١م — أن الحاكم السعدي صار يملك المدفعية العثمانية والآلات الحربية وجنوداً مدربين، وظهرت تلك الإمدادات عند حصار سانتا كروز، مما جعل الاحتفاظ بآسفي وأزمور شاقاً فأمر بالجلاء عنهما فوراً وتحصين مازكان {cite:dawlat-uthmaniyya-salabi p. 227}.
+## المساعدات العثمانية
+السلبي الثالث [[person/joao-iii-portugal|. جونز]] من رسالة كتبها إلى سفيره في مدريد — 22 رمضان 948 هجري / ديسمبر 1541 ميلادي — أفاد بأن حاكم السعدي يمتلك الآن مدفعية عثمانية وآلات حربية وجنود مدربين. ظهرت هذه المواد خلال حصار سانتا كروز وجعلت من الصعب الاستيلاء على صافي وعظمور؛ لذا، أمر فورا بإخلائهما وتحصين مازغان {cite:dawlat-uthmaniyya-salabi p. 227}.

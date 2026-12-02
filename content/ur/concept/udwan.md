@@ -2,10 +2,17 @@
 id: concept/udwan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/udwan.md}
 ---
 ## خلاصہ
-لغت میں عدوان حد سے تجاوز کرنے کو کہتے ہیں۔ فقہاء اسے زیادہ تر ناحق جان یا مال پر حملے کے لیے استعمال کرتے ہیں، جو قصاص یا ضمان کا تقاضا کرتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}۔
+لسانیات میں، جارحیت حد سے تجاوز کر جاتی ہے، اور قانون دان اکثر اسے جان یا مال پر غیر قانونی حملے کے لیے استعمال کرتے ہیں، جس کے لیے انتقام یا ذمہ داری ضروری ہوتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
 
-## حکم کا خلاصہ
-عمداً جان یا عضو پر زیادتی حرام اور قصاص کی موجب ہے؛ مال پر چوری یا حرابہ حد کا سبب ہے؛ غصب اور لوٹ مار ضمان لازم کرتی ہے؛ اور عزت پر زیادتی زنا یا قذف کی صورت میں حد اور اس سے کمتر صورت میں تعزیر کا سبب ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11523}۔
+## متعلقہ اصطلاحات
+ناانصافی یہ ہے کہ کسی چیز کو اس کی جگہ پر رکھنا اور سچائی کی خلاف ورزی کرنا؛ گناہ ہی الزام کا مستحق ہے، اور گناہ جارحیت سے وسیع تر ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11522}.
+
+## مجموعی فیصلہ
+جارحیت کا حکم اس کے سیاق و سباق کے مطابق مختلف ہوتا ہے۔ جان یا اعضا کے خلاف جان بوجھ کر جارحیت ممنوع ہے اور اس کے لیے انتقام درکار ہے؛ چوری یا بغاوت کے ذریعے جائیداد پر جارحیت حدود کے تابع ہے؛ دوسرے کے حقوق پر جارحیت کے ذریعے قبضہ کرنا، جیسے غصب اور لوٹ مار، آنکھ، اس کے برابر، یا اس کی قدر کی واپسی کی ذمہ داری کا تقاضا کرتا ہے؛ عزت کے خلاف یا بدنامی کے ذریعے جارحیت اور اس سے بھی کم پر صوابدیدی سزا دی جاتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11523}.
+
+## مقامات تلاش کریں
+مسائل کی تفصیل اس طرح دی گئی ہے: قتل اور انتقام، چوری اور ڈکیتی، قبضہ، لوٹ مار، تباہی،، اور بدنامی {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11523}.

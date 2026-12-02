@@ -2,11 +2,11 @@
 id: concept/zij-sabi-second-inequality-from-the-moons-elongation
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-second-inequality-from-the-moons-elongation.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-second-inequality-from-the-moons-elongation.md}
 ---
 ## Özet
-İkinci fark, ayın güneşe olan uzaklığını takip eder ve gözlemciler tarafından çoğu durumda yaklaşık üçte iki iki parça olarak bulunur; tek farkla birleştirildiğinde toplam yaklaşık yedi parça kırk dakikaya ulaşır. {cite:zij-sabi-nallino-byblion p.79}.
+İkinci eşitsizlik, ayın güneşe göre uzamasını takip eder ve gözlemciler tarafından gözlemlenen en çok gözlemlenen durumda sınırların yaklaşık üçte iki ve üçte ikisine ulaşır. Bu benzersiz varyasyona ek olarak, toplam yaklaşık yedi parça kırk dakikaya ulaşır. {cite:zij-sabi-nallino-byblion p.79}.
 
-## İzleme ve Toplama
-Al-Battani, birçok ay tutulmasını zamanlarında ve merkezlerinde gözlemlediğini ve tarif ettiği gibi tuhaf bir varyasyon bulduğunu belirtir. Daha sonra, bu iki farkın birlikte yaklaşık yedi parça kırk dakika olduğunu, bunun tablolarda hesaplanan toplam olduğunu açıklar. {cite:zij-sabi-nallino-byblion p.79}.
+## Gözlem ve Toplam
+Birçok ay tutulmasını gözlemlediğini, zamanlarını ve ortamlarını belirlediğini ve tarif edilen benzersiz varyasyonu bulduğunu iddia ediyor. Sonra bu iki varyasyonun birlikte yaklaşık yedi parça kırk dakika olduğunu ve tablolarda kullanılan toplam olduğunu açıklıyor. {cite:zij-sabi-nallino-byblion p.79}.

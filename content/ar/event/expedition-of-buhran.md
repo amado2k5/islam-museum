@@ -1,13 +1,14 @@
 ---
 id: event/expedition-of-buhran
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/expedition-of-buhran.md}
 ---
 ## موجز
-غزوة بحران هي دورية قتال كبيرة قوامها ثلاثمائة مقاتل قادها النبي في شهر ربيع الآخر سنة 3هـ ⁦(أكتوبر 624م)⁩ إلى أرض يقال لها [[place/buhran|بحران]] — وهي موضع معدن بالحجاز في ناحية الفرع بين مكة والمدينة. {cite:mubarakpuri-raheeq p.245}
+كانت حملة البهران دورية قتالية كبيرة مكونة من ثلاثمائة مقاتل قادها النبي في ربيع الخير 3 ه ⁦(أكتوبر 624 م)⁩ إلى أرض تسمى [[place/buhran|بوهران]] — موقع تعدين في الحجاز، في منطقة الفرع بين مكة والمدينة. {cite:mubarakpuri-raheeq p. 245}
 
-## الهدف والمسير
-استخلف النبي على [[place/medina|المدينة المنورة]] [[person/ibn-umm-maktum|عبد الله بن أم مكتوم]]، وخرج يريد ترصد قريش وبني سليم وتأمين الطرق ومنع أي حشود تهدد المدينة. {cite:mubarakpuri-raheeq p.245} {cite:zad-al-maad 2/91}
+## الهدف والمسيرة
+غادر النبي [[person/ibn-umm-maktum|عبد الله بن أم مكتوم]] مسؤول عن [[place/medina|المدينة]] وخرجوا بهدف مراقبة قريش وبني سليم، وتأمين الطرق ومنع أي تجمع يهدد المدينة. {cite:mubarakpuri-raheeq p. 245} {cite:zad-al-maad 2/91}
 
-أقام النبي ببحران شهري ربيع الآخر وجمادى الأولى من السنة الثالثة للهجرة، ولم يلق كيداً ولا حرباً فرجع بالجيش سالماً إلى المدينة. {cite:mubarakpuri-raheeq p.245} {cite:ibn-hisham-sira 2/50}
+بقي النبي في بوهران خلال شهور ربيع الخير وجمادة العلا في السنة الثالثة من الهجرة، ولم يواجه كمين أو معركة، وأعاد الجيش بأمان إلى المدينة. {cite:mubarakpuri-raheeq p. 245} {cite:ibn-hisham-sira 2/50}

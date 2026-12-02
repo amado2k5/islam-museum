@@ -1,17 +1,18 @@
 ---
 id: concept/rabi-months
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/rabi-months.md}
 ---
 ## التسمية
-ربيع الأول وربيع الآخر الشهران الثالث والرابع، سميا ربيعا لوقوعهما في زمن الربيع حين وضعت أسماء الشهور العربية، وقد يخرجان عنه بتقدم الشهور القمرية. {cite:athar-baqiya-thaqafa-2008}
+ربيع الأوال وربيع الأخير هما الشهران الثالث والرابع، وسميت نسبة إلى موسم الربيع الذي وقعا فيه عندما تم تحديد أسماء الأشهر العربية؛ وهما يخرجان منه مع تقدم الشهور القمرية. {cite:athar-baqiya-thaqafa-2008}
 
-## المولد في ربيع الأول
-على المشهور عند الجمهور ولد النبي يوم الاثنين في ربيع الأول عام الفيل، واختلف في يومه فقيل الثامن وقيل الثاني وقيل غيرهما. {cite:mubarakpuri-raheeq}
+## الميلاد في ربيع العوال
+في الرواية السائدة، ولد النبي يوم اثنين في ربيع العوول في سنة الفيل؛ اليوم محل جدل — حيث قيل الثامن، والثاني، وغيرها. {cite:mubarakpuri-raheeq}
 
 ## الهجرة فيه
-خرج النبي من مكة مهاجرا في ربيع الأول، ووصل المدينة يوم الاثنين الثاني عشر منه، ومنه افتتح المسلمون تأريخهم الهجري بعد المشورة في خلافة عمر. {cite:mubarakpuri-raheeq}
+غادر النبي مكة في هجرة ربيع الأوال ووصل إلى المدينة في يوم الاثنين الثاني عشر، ومن هناك بدأ المسلمون لاحقا حسابهم الهجري في خلافة عمر. {cite:mubarakpuri-raheeq}
 
-## ربيع الآخر
-ربيع الآخر الشهر الرابع، ويعقب ربيع الأول، ولم يخصص فيه عبادة شرعية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## ربيع الخير
+ربيع الأخير هو الشهر الرابع ويتبع ربيع الأول؛ ولا يفرض فيه عبادة خاصة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

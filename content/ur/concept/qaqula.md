@@ -2,17 +2,18 @@
 id: concept/qaqula
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/qaqula.md}
 ---
 
 ## ماہیت
-اس کی بڑی اور چھوٹی قسمیں ہیں۔ بڑی چھوٹے اخروٹ جیسی، کالی، جو سفید دانے سے الگ ہو جاتی ہے جو کبابہ کی طرح زبان کو چبھتا اور خوشبودار ہے؛ اور چھوٹی شکل میں قرنفل جیسی اور وہ بھی خوشبودار۔ محقق حاشیے میں بتاتا ہے کہ یہ الائچی ہے {cite:canon-ibn-sina-print-v1 pp.642-643}۔
+بڑے اور چھوٹے ہوتے ہیں۔ بڑے ایک چھوٹے نٹ کی طرح ہوتے ہیں، کالا، جو سفید بیج سے ٹوٹتا ہے جو زبان کو مکعب کی طرح چبھتا ہے اور اس کی خوشبو ہوتی ہے؛ چھوٹا بھی شکل اور خوشبو میں لونگ کی طرح ہوتا ہے۔ ایڈیٹر کنارے پر نوٹ کرتا ہے کہ یہ الائچی ہے {cite:canon-ibn-sina-print-v1 pp.642-643}
 
 ## مزاج
-تیسرے درجے میں گرم خشک {cite:canon-ibn-sina-print-v1 p.643}۔
+تیسری جماعت کے گرم اور خشک {cite:canon-ibn-sina-print-v1 p.643}
 
-## افعال اور خواص
-گرمی کے ساتھ اس میں قبض ہے، خصوصاً اس قسم میں جس کا غلاف ہو، اور خصوصاً خود غلاف میں {cite:canon-ibn-sina-print-v1 p.643}۔
+## افعال اور خصوصیات
+جب گرم کیا جاتا ہے تو یہ کلچنگ کا شکار ہوتا ہے، خاص طور پر وہ قسم جس میں کپ ہوتا ہے، خاص طور پر کپ خود۔ {cite:canon-ibn-sina-print-v1 p.643}
 
-## نظامِ ہضم اور غذا کے اعضاء
-مصطگی کے پانی اور دو انار کے پانی کے ساتھ قے اور متلی میں نافع ہے، اور معدے کو قوت دیتی ہے {cite:canon-ibn-sina-print-v1 p.643}۔
+## خوراک کے اعضاء
+ماسٹک واٹر اور دو انار کے ساتھ، یہ قے اور متلی کو فائدہ دیتا ہے اور معدے کو مضبوط کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.643}

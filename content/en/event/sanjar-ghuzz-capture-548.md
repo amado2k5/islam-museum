@@ -1,13 +1,14 @@
 ---
 id: event/sanjar-ghuzz-capture-548
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/sanjar-ghuzz-capture-548.md}
 ---
 ## Overview
-In 548 AH the [[group/ghuzz|Ghuzz]] rose against the sultan [[person/sanjar|Sanjar]], captured him and took over his lands. {cite:tarikh-khulafa-minhaj-1434 p. 674}
+In 548 H, the [[group/ghuzz|Ghuzz]] revolted against the sultan [[person/sanjar|Sanjar]], captured him and took control of his territories. {cite:tarikh-khulafa-minhaj-1434 p. 674}
 
-## While captive
-Al-Suyuti says that the Ghuzz kept the sermon in his name, so that he retained the name of the sultanate without the sultan's power. He says that he used to weep for himself, and that his stipend was as much as that of a groom among the grooms. {cite:tarikh-khulafa-minhaj-1434 p. 674}
+## During his captivity
+Al-Suyuti claims that the Ghuzz continued to have the sermon delivered in his name so that he would retain the title of sultanate without exercising power. He adds that he used to lament his fate, and that his treatment was comparable to that of a mere groom among the grooms. {cite:tarikh-khulafa-minhaj-1434 p. 674}
 
-The Gregorian date is derived from the Hijri year. The report rests on a single source and needs an additional source.
+The date of the Gregorian calendar is derived from the year of the Hijri calendar. The narrative is based on a single source and requires an additional source.

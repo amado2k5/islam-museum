@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-reckoning-conjunctions-and-oppositions-by-roman-and-coptic-dates
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-reckoning-conjunctions-and-oppositions-by-roman-and-coptic-dates.md}
 ---
 ## موجز
-يبيّن البتاني طريقة حساب الاجتماعات والمقابلات بين الشمس والقمر في أي شهر من شهور الروم، بأن تُؤخذ سنو ذي القرنين ولا تُدخل السنة التي أنت فيها في العدد حتى ينقضي شباط، ثم يُطلب مثل عدد السنين في جداول الاجتماع أو الاستقبال المجموعة. {cite:zij-sabi-nallino-byblion p.138}.
+يشرح البطاني كيفية حساب التقاربات والمعارضين بين الشمس والقمر في أي شهر من التقويم الروماني: يأخذ الشخص سنوات ذو القرنين دون عد السنة الحالية حتى نهاية فبراير، ثم يبحث عن نفس عدد السنوات في جداول التقارن أو المعارضة المجمعة. {cite:zij-sabi-nallino-byblion p.138}.
 
-## الكبيسة في الحساب
-يُعالج البتاني الكبيسة في الحساب بأن تُؤخذ الأيام الزائدة في السنة الكبيسة وتُعاد على الأرباع، فإن بقي كسر لم يُعتد به، وفي حال الكبيسة يُطرح يوم من أيام الأرباع إلا إذا انقضى شباط. {cite:zij-sabi-nallino-byblion p.139}.
+## سنوات كبيسة في الحساب
+يتعامل مع السنة الكبيسة بأخذ الأيام الإضافية من السنة الكبيسة وحسابها في أرباعها؛ يتم تجاهل الجزء المتبقي، وفي السنة الكبيسة يحذف يوم واحد من أيام الربع ما لم يمر فبراير بالفعل. {cite:zij-sabi-nallino-byblion p.139}.

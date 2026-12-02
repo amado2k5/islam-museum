@@ -2,12 +2,12 @@
 id: event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over.md}
 ---
 
-## Ringkasan
-Ali ibn al-Fadl meninggal di Al-Mudhakhira di Rabi' al-Thani pada tahun 303 H, dan putranya menggantikannya sebagai pemimpin.
+## Ikhtisar
+Ali ibn al-Fadl meninggal di Al-Mutadhakira pada Rabi' al-Thani 303 H, dan putranya mengambil alih tahta.
 
 ## Detail
-Ibn Fadl jatuh sakit di tubuhnya, meledak dari bawah perutnya, dan Tuhan menyebabkan kematiannya dalam kondisi terburuk. Ia meninggal pada hari Rabu, pertengahan Rabi' al-Thani tahun 303 H. Setelah itu, putranya mengambil Mudhikhirah dan membunuh banyak sahabat ayahnya. Dalam marginalia, Al-Khazraji menyebutkan bahwa ia meninggal karena racun saat sedang diusir.
+Ali ibn al-Fadl jatuh sakit; buku tersebut menyatakan bahwa penyakit itu menyebar dari bawah perutnya dan ia meninggal dalam kondisi terburuknya. Ia meninggal pada hari Rabu, pertengahan Rabi' al-Thani 303 H. Putranya mengambil alih komando Muttakhira dan membunuh banyak rekan ayahnya. Catatan editor mengutip kisah Al-Khazraji bahwa ia diam-diam diracun saat mengejarnya. Kutukan dalam kitab terhadap almarhum dan putranya tidak diterbitkan ulang dalam catatan ini.

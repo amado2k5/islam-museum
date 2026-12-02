@@ -2,13 +2,14 @@
 id: event/antioch-sulayman-477
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/antioch-sulayman-477.md}
 ---
-## خلاصہ
-سنہ 477ھ میں [[person/sulayman-ibn-qutlumush|سلیمان بن قتلمش]] السلجوقی، قونیہ اور اقصرا کے صاحب، شام کی طرف گئے اور رومیوں سے انطاکیہ لے لیا، جو ان کے ہاتھ میں سنہ 358ھ سے تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.651-652}
+## جائزہ
+477 باشندوں میں، [[person/sulayman-ibn-qutlumush|سلیمان بن قطلموش]]، قونیہ اور اقصرا کے سلجوقی حکمران نے شام کی طرف مارچ کیا اور انطاکیہ کو بازنطینیوں سے قبضے میں لے لیا۔ بازنطینیوں نے 358 ہجری سے اس پر قبضہ کیا ہوا تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.651-652}
 
 ## فتح کے بعد
-انہوں نے سلطان ملکشاہ کو خوشخبری کا پیغام بھیجا۔ سیوطی ذہبی سے نقل کرتے ہیں کہ آل سلجوق روم کے بادشاہ تھے، ان کے دن لمبے ہوئے، اور ان میں سے ایک باقی رہ گیا جو ملک الظاہر بیبرس کے زمانے تک رہا۔ {cite:tarikh-khulafa-minhaj-1434 p.651-652}
+سلطان نے ملک شاہ کو اپنی فتح کی اطلاع دی۔ السیوٹی کے مطابق، الظہابی کے حوالے سے، سلجوقی رومیوں کی سرزمین کے حکمران تھے، اور ان کی حکومت طویل عرصے تک رہی، جن میں سے کچھ بادشاہ ظہیر بیبرس کے دور تک اپنے عہدوں پر رہے۔ {cite:tarikh-khulafa-minhaj-1434 p.651-652}
 
-## ملاحظہ
-عیسوی تاریخ اخذ شدہ ہے اور ایک ہی ماخذ سے ہے۔ مزید ماخذ درکار ہے۔
+## نوٹ
+گریگورین کیلنڈر کی تاریخ اخذ کی گئی ہے اور ایک ہی ماخذ پر انحصار کرتی ہے۔ ایک اضافی ماخذ کی ضرورت ہے۔

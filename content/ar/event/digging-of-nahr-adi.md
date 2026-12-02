@@ -1,14 +1,15 @@
 ---
 id: event/digging-of-nahr-adi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/digging-of-nahr-adi.md}
 ---
-## موجز
-يروي البلاذري أن عدي بن أرطاة، عامل عمر بن عبد العزيز على [[place/basra|البصرة]]، أمر أهلها أن يكتبوا في حفر نهر لهم. فكتب إليه وكيع بن أبي سود أنه إن لم يحفر لهم نهراً فلا البصرة لهم بدار. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يذكر البلذوري أن عدي بن ارتات، حاكم [[place/basra|البصرة]] أما عمر بن عبد العزيز، فقد أمر شعبها بالكتابة أثناء حفر قناة لهم. كتب له وكيع بن أبي سعود أنه إذا لم يحفر لهم قناة، فلن تكون البصرة موطنا لهم. {cite:futuh-buldan-maarif-1407}
 
 ## الحفر
-يذكر البلاذري أنه يقال إن عدياً قصد بذلك الإضرار ببهز بن يزيد بن المهلب فنفعه. فكتب عمر يأذن له، فحفر نهر عدي من بثق شيرين. وخرج الناس ينظرون إليه، فحمل عدي [[person/al-hasan-al-basri|الحسن البصري]] على سد كان عليه، وجعل يشير. {cite:futuh-buldan-maarif-1407}
+يقول البلذري إن عدي كان ينوي بذلك إيذاء بهز بن يزيد بن المحلب، لكنه استفاد منه. كتب عمر ليسمح له، فحفر قناة عدي من فتحة شيرين. خرج الناس لينظروا إليها، فحمل عدي [[person/al-hasan-al-basri|الحسن البصري]] على سد كان هناك، ويستمر في الإشارة. {cite:futuh-buldan-maarif-1407}
 
 ## ملاحظة
-لا تاريخ للحفر في الملف: يحتاج إلى مصدر إضافي.
+الملف لا يحدد تاريخ الحفر: هناك حاجة إلى مصدر إضافي.

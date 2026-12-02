@@ -1,26 +1,28 @@
 ---
 id: concept/rutab
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/rutab.md}
 ---
 
 ## الاختيار
-الجني من كل نوع {cite:canon-ibn-sina-print-v1 p.664}
+المختار حديثا من كل الأنواع {cite:canon-ibn-sina-print-v1 p.664}
 
 ## الطبع
-حار في الدرجة الثانية، رطب في الأولى، وقيل إن حرارته أكثر من رطوبته، وليس تتساوى جميع أصنافه، بل كل ما كان أشد حلاوة كان أشد حرارة {cite:canon-ibn-sina-print-v1 p.664}
+ساخن في الدرجة الثانية، رطب في الأولى، ويقال إن حرارته أكبر من رطوبته؛ فأنواعه ليست متساوية جميعا، لكن كلما كان النوع أحلى، كان أكثر حرارة {cite:canon-ibn-sina-print-v1 p.664}
 
 ## الأفعال والخواص
-الدم المتولد منه سريع التعفن رديء، ويصلحه اللوز والجلنجبين وتقدم الخس والاختتام بالخل والسكنجبين {cite:canon-ibn-sina-print-v1 pp.664-665}
+الدم الناتج عنه سريع التعفن وفقير، واللوز والجلانجابين يصلحان ذلك، مع الخس المبنى مسبقا والخل والسيكانجابين في النهاية {cite:canon-ibn-sina-print-v1 pp.664-665}
 
 ## أعضاء الغذاء
-هو نافع للمعدة الباردة {cite:canon-ibn-sina-print-v1 p.665}
+مفيد للبرودة في المعدة {cite:canon-ibn-sina-print-v1 p.665}
 
 ## أعضاء النفس
 يضر الحنجرة والصوت {cite:canon-ibn-sina-print-v1 p.665}
 
 ## أعضاء النفض
-يلين الطبع {cite:canon-ibn-sina-print-v1 p.665}
+إنه يلين البراز {cite:canon-ibn-sina-print-v1 p.665}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أنه يزيد في جوهر المني {cite:canon-ibn-sina-print-v1 p.665}
+يذكر الكتاب أنه يضيف إلى مادة السائل المنوي {cite:canon-ibn-sina-print-v1 p.665}

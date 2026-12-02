@@ -2,10 +2,11 @@
 id: concept/zij-sabi-reckoning-conjunctions-and-oppositions-by-roman-and-coptic-dates
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-reckoning-conjunctions-and-oppositions-by-roman-and-coptic-dates.md}
 ---
 ## خلاصہ
-البتانی بتاتے ہیں کہ رومی مہینے میں سورج اور چاند کے اجتماع اور مقابلے کا حساب کیسے ہو: ذو القرنین کے سال لیے جاتے ہیں، اور موجودہ سال اس وقت تک شمار نہیں کیا جاتا جب تک شباط ختم نہ ہو، پھر اجتماع یا مقابلے کے مجموعی جدولوں میں اتنے ہی سال دیکھے جاتے ہیں۔ {cite:zij-sabi-nallino-byblion p.138}۔
+الباطانی وضاحت کرتے ہیں کہ رومن کیلنڈر کے کسی بھی مہینے میں سورج اور چاند کے درمیان تقارب اور مخالفت کا حساب کیسے لگایا جائے: ایک شخص دو صدیوں کو بغیر موجودہ سال کو گنے کے فروری کے آخر تک لیتا ہے، پھر مشترکہ جوڑوں یا مخالف جدولوں میں اتنے ہی سالوں کی تلاش کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.138}.
 
-## حساب میں کبیسہ
-وہ کبیسہ سال کو یوں نمٹاتے ہیں کہ کبیسہ کے زائد دن لے کر چوتھائیوں سے ملائے جاتے ہیں؛ باقی بچنے والا کسر نظرانداز ہوتا ہے، اور کبیسہ میں چوتھائی کے دنوں میں سے ایک دن نکالا جاتا ہے، جب تک شباط نہ گزر چکا ہو۔ {cite:zij-sabi-nallino-byblion p.139}۔
+## حساب میں لیپ ایئرز
+لیپ سال کو اس طرح سنبھالا جاتا ہے کہ لیپ سال کے اضافی دنوں کو اس کے سہ ماہیوں میں شمار کیا جاتا ہے؛ باقی حصہ نظر انداز کیا جاتا ہے، اور لیپ سال میں سہ ماہی کا ایک دن ہٹا دیا جاتا ہے جب تک کہ فروری پہلے ہی نہ گزر چکا ہو۔ {cite:zij-sabi-nallino-byblion p.139}.

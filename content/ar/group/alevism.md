@@ -1,14 +1,15 @@
 ---
 id: group/alevism
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/alevism.md}
 ---
 
-## موجز
-العلوية تيار ديني وثقافي أناضولي يتمحور حول التولي لعلي وأهل البيت وسلاسل الأوجاق ومجالس الجم {cite:dressler-writing-religion-2013}.
+## نظرة عامة
+العلوية هي تيار ديني ثقافي أناضولي يركز على العبادة لعلي ولأهل البيت، وسلالات قديسي الأوجاك وجمعية القيم {cite:dressler-writing-religion-2013}.
 
-## الآراء
-- **التصنيف السني:** تُدرج الحركات المرتبطة بالغلو في علي — ومنها النصيرية — ضمن فرق الغلاة في كتب الملل عند الشهرستاني {cite:milal-nihal-shahrastani}.
-- **البحث الأكاديمي:** «العلوية» فئة تبلورت في سياق العثمانيين المتأخر والجمهورية التركية فوق طبقات الولاء القزلباشي وأنساب الأولياء {cite:dressler-writing-religion-2013}.
-- **وصفها لنفسها:** طريق علي — تولي أهل البيت عبر أنساب الأوجاق الوراثية ومجلس الجم بدل المسجد {cite:dressler-writing-religion-2013}.
+## وجهات النظر
+- **تصنيف السنة:** التيارات المرتبطة بالتطرف بشأن علي — ومن بينهم النصيرية — تصنف ضمن الغولات في هرطقة شهرستاني {cite:milal-nihal-shahrastani}.
+- **الأكاديمي:** 'العلوية' هي فئة تم ترسيخها في السياق الجمهوري العثماني المتأخر والتركي حول ولاء القزلباش وطبقات نسب القديسين {cite:dressler-writing-religion-2013}.
+- **وصف الذات:** طريق علي — التفاني لأهل البيت عبر سلالات الأوجاك الوراثية والجيم، وليس المسجد {cite:dressler-writing-religion-2013}.

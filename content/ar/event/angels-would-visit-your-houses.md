@@ -1,15 +1,16 @@
 ---
 id: event/angels-would-visit-your-houses
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/angels-would-visit-your-houses.md}
 ---
 
 ## القصة
-رواه الترمذي مرفوعاً عن أبي هريرة أن النبي أخبر أن الله قال: دعوة المظلوم مستجابة، وعزتي لأنصرنك ولو بعد حين، ولو أنكم تكونون إذا خرجتم من عندي كنتم على حالكم ذلك لزارتكم الملائكة في بيوتكم، ولو لم تذنبوا لجاء الله بخلق جديد كي يذنبوا فيغفر لهم {cite:jami-al-tirmidhi} [[passage/tirmidhi-2526|الترمذي 2526]].
+يروي الترمذي مرفوع من أبي هريرة أن النبي قال إن الله قال: صلاة المظلومين تستجيب، وبقوة سأساعدكم بعد فترة؛ ولو بقيت في حالتك عندما تركتني، لكانت الملائكة سيزورونك في بيوتكم؛ ولو لم تخطئوا لكان الله قد أحضر مخلوقا جديدا ليغفر لهم {cite:jami-al-tirmidhi} [[passage/tirmidhi-2526|ترميذي 2526]].
 
 ## المعنى
-في هذا الحديث القدسي أن للملائكة زيارة البيوت التي يكون أهلها على الطاعة، وأن ذنوب العبد تحول دون نزولهم {cite:jami-al-tirmidhi}.
+في هذا الحديث قدسي يزور الملائكة البيوت التي يكون شعبها مطيعا، وتمنعهم خطايا العبد من النزول {cite:jami-al-tirmidhi}.
 
 ## ملاحظات
-من الأحاديث القدسية في جامع الترمذي؛ يعرضه متصفح الشياطين والجن في قسم الملائكة {cite:jami-al-tirmidhi}.
+من حديث القدس في جامع الترمذي؛ يظهر متصفح الجن والشياطين ذلك في قسم الملائكة {cite:jami-al-tirmidhi}.

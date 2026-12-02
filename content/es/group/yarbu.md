@@ -2,19 +2,19 @@
 id: group/yarbu
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/yarbu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/group/yarbu.md}
 ---
 
 ## Resumen
-Banu Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim — un clan tamimi del alto Najd; de ellos en Islam al-Qa'qa' ibn Amr ibn Malik, jinete de las guerras Ridda y las conquistas, y Yarbu' fue una de las tribus árabes más ricas en jinetes {cite:tarikh-al-tabari} {cite:kamil-ibn-al-athir} {cite:isaba}.
+Banu Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim; es una rama de los Tamimi en el alto Najd. Entre ellos en el islam se encuentran al-Ka'ka' ibn Amr ibn Malik, uno de los caballeros de la apostasía y la conquista, y los Banu Yarbu', que están entre las tribus árabes más numerosas en cuanto a caballería {cite:tarikh-al-tabari}, {cite:kamil-ibn-al-athir}, {cite:isaba}.
 
-## Linaje y origen
-Linaje y residencia: Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim; su residencia está en Al-Yamama y Najd {cite:tarikh-al-tabari}.
+## Árbol genealógico y hábitat
+Linaje y residencia: Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim; sus residencias están en Al-Yamama y Najd {cite:tarikh-al-tabari}.
 
-## En el islam y la historia
-بنو يربوع بطن من تميم؛ منهم القعقاع بن عمرو.
+## En el Islam y la Historia
+Banu Yarbu' es una rama de los Tamim; entre ellos está Al-Ka'ka ibn Amr.
 
-## Para visitantes más jóvenes
-بنو یربوع تميم کی ایک شاخ ہے۔
+## Para los visitantes jóvenes
+Banu Yarbu' es un clan Tamim — hogar de al-Qa'qa' ibn Amr.
 

@@ -1,16 +1,17 @@
 ---
 id: event/kairouan-shii-massacre-407
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/kairouan-shii-massacre-407.md}
 ---
-## موجز
-يروي ابن خلدون أن [[person/al-muizz-ibn-badis|المعز بن باديس]] كان منحرفاً عن مذاهب الرافضة ومنتحلاً للسنة، فأعلن مذهبه في أول ولايته ولعنهم. {cite:tarikh-ibn-khaldun-ibar p.1634}
+## نظرة عامة
+يروي ابن خلدون أن [[person/al-muizz-ibn-badis|المعز بن باديس]] وقد ابتعد عن عقائد الرافيدة واعتنق السنة، وأعلن عقيدته في بداية حكمه، ملعوناهم. {cite:tarikh-ibn-khaldun-ibar p.1634}
 
 ## ما جرى
-بحسب ابن خلدون، صار المعز بعد ذلك إلى قتل من وجد منهم. وكبا به فرسه يوماً فنادى مستغيثاً باسم أبي بكر وعمر، فسمعته العامة فثاروا بالشيعة وقتلوهم، وقتل دعاة الرافضة يومئذ. {cite:tarikh-ibn-khaldun-ibar p.1634}
+وبحسب ابن خلدون، فقد قتل المعز بعد ذلك من وجده. وفي أحد الأيام تعثر حصانه تحته، فصاح طلبا المساعدة باسم أبو بكر وعمر؛ وسمعه العامة وثاروا على الشيعة وقتلوهم، وقتل وعاظ الرفضة في ذلك اليوم. {cite:tarikh-ibn-khaldun-ibar p.1634}
 
-## الأثر
-يذكر ابن خلدون أن خلفاء الشيعة في القاهرة غضبوا لذلك، حتى انقطع الدعاء لهم سنة 440هـ في عهد المستنصر. {cite:tarikh-ibn-khaldun-ibar p.1634}
+## التأثير
+يقول ابن خلدون إن الخلفاء الشيعة في القاهرة غضبوا من ذلك، حتى توقفت الصلاة عليهم في 440ه في زمن المستنصر. {cite:tarikh-ibn-khaldun-ibar p.1634}
 
-التاريخ تقريبي ⁦(نحو 407هـ)⁩، وبداية ولاية المعز سنة 406هـ بحسب الرواية نفسها. يحتاج إلى مصدر إضافي.
+التاريخ تقريبي ⁦(حوالي 407 ه)⁩، بينما بداية حكم المعز كانت 406 ه حسب نفس الرواية. هناك حاجة إلى مصدر إضافي.

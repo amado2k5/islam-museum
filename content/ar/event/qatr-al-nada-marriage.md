@@ -1,16 +1,17 @@
 ---
 id: event/qatr-al-nada-marriage
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/qatr-al-nada-marriage.md}
 ---
-## موجز
-في سنة 282هـ زُفّت [[person/qatr-al-nada|قطر الندى]] بنت [[person/khumarawayh|خمارويه]] بن أحمد بن طولون إلى الخليفة [[person/al-mutadid|المعتضد]]. دخل عليها في ربيع الأول، وذكر السيوطي أن في جهازها أربعة آلاف تكة مجوهرة وعشرة صناديق جوهر. {cite:tarikh-khulafa-minhaj-1434 p. 574}
+## نظرة عامة
+في عام 282 ه [[person/qatr-al-nada|قطر الندى]]، ابنة [[person/khumarawayh|خمراويه]] ابن أحمد بن طولون، نقل إلى الخليفة [[person/al-mutadid|المعتد]]. دخل إليها في ربيع العوال، وتقول السيوتي إن مهرها شمل أربعة آلاف سوار مرصع بالجواهر وعشرة صناديق من الأحجار الكريمة. {cite:tarikh-khulafa-minhaj-1434 p. 574}
 
-## ما يذكره المصدر
-المصدر هو تاريخ الخلفاء للسيوطي. فيه أن العروس قطر الندى، وأن العريس المعتضد، وأن والدها خمارويه. {cite:tarikh-khulafa-minhaj-1434 p. 574}
+## ما يقوله المصدر
+المصدر هو "تاريخ الخلفاء" للسويوتي. يذكر العروس بقصر الندة، والعريس باسم المعتديد، ووالدها باسم خمراوية. {cite:tarikh-khulafa-minhaj-1434 p. 574}
 
-ولم تُذكر في بيانات المتحف تفاصيل أخرى للحفل أو لأثره السياسي.
+لا توجد تفاصيل أخرى عن الاحتفال أو تأثيره السياسي في بيانات المتحف.
 
-## تنبيه
-يحتاج إلى مصدر إضافي: الخبر هنا من مصدر واحد، ولم تُضف مصادر أخرى أو رأي أكاديمي بعد.
+## ملاحظة
+يأتي هذا التقرير من مصدر واحد ويحتاج إلى مصدر إضافي.

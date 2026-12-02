@@ -2,10 +2,11 @@
 id: event/death-of-majid-bin-said
 lang: ur
 source_lang: ar
-translators: ["Cursor (Grok 4.7)"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/death-of-majid-bin-said.md}
 ---
 ## خلاصہ
-[[place/zanzibar|زنجبار]] کے پہلے سلطان [[person/majid-bin-said|ماجد بن سعید]] 7 اکتوبر 1870ء کو زنجبار میں وفات پا گئے، عمر پینتیس یا چھتیس برس تھی۔ {cite:wikipedia-majid-bin-said-en}
+[[person/majid-bin-said|مجید بن سعید]]، پہلا سلطان [[place/zanzibar|زنجبار]] وہ 7 اکتوبر 1870 کو زنجبار میں 35 یا 36 سال کی عمر میں انتقال کر گئے۔ {cite:wikipedia-majid-bin-said-en}
 
 ## تدفین اور جانشینی
-انہیں مکوسورانی قبرستان میں دفن کیا گیا۔ بیٹا نہ چھوڑا، اس لیے ان کے بھائی [[person/barghash-ibn-said-al-busaidi|برغش]] جانشین بنے۔ {cite:wikipedia-majid-bin-said-en} ان کی حکومت 19 اکتوبر 1856ء سے شروع ہوئی تھی، اور اسی دوران ثوینی سے جانشینی کا تنازع 2 اپریل 1861ء کے کیننگ فیصلے پر ختم ہوا، جو برطانوی ثالثی تھی اور اس نے مملکت کو دو سلطنتوں میں بانٹ دیا۔ یہ ریکارڈ اس فیصلے کو زنجبار میں واقع نہیں کہتا، کیونکہ مآخذ یہ نہیں کہتے کہ وہ وہاں ہوا۔ {cite:wikipedia-majid-bin-said-en}
+انہیں ماکوسورانی قبرستان میں دفن کیا گیا۔ چونکہ ان کے کوئی بچے نہیں تھے، ان کے بھائی [[person/barghash-ibn-said-al-busaidi|پسو]] اس کے پیچھے۔ {cite:wikipedia-majid-bin-said-en} ان کی حکومت 19 اکتوبر 1856 کو شروع ہوئی، اور اس دوران تھوینی کے ساتھ جانشینی کا تنازعہ 2 اپریل 1861 کو کیننگ فیصلے کے ساتھ ختم ہوا، جو ایک برطانوی ثالثی تھی جس نے ڈومینینز کو دو سلطنتوں میں تقسیم کر دیا۔ یہ دستاویز اس فیصلے کو زنجبار میں نہیں رکھتی، کیونکہ ذرائع میں یہ واضح نہیں کیا گیا کہ یہ فیصلہ وہاں جاری کیا گیا تھا۔ {cite:wikipedia-majid-bin-said-en}

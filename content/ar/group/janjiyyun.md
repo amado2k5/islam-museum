@@ -1,11 +1,12 @@
 ---
 id: group/janjiyyun
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/group/janjiyyun.md}
 ---
-## موجز
-الجنجيون أصحاب جنجي الجوخاني، الذي كان يعبد الأصنام ويضرب الزنجليج في بيت الوثن، ثم ترك ذلك وابتدع مذهباً، بحسب ابن النديم. {cite:fihrist-ibn-al-nadim p.475}
+## نظرة عامة
+الجنجييون هم تلاميذ جنجي الجوخاني، الذين كانوا يعبدون الأصنام ويضربون الزنجليج في بيت الأصنام، ثم تخلوا عن ذلك واخترعوا عقيدة، وفقا لابن الندم. {cite:fihrist-ibn-al-nadim p.475}
 
-## مذهبهم
-يعرض ابن النديم قولهم: كان شيء قبل النور والظلمة. وفي الظلمة صورتان، ذكر وأنثى. ظهر للأنثى نور فسرقت منه، وخلقت منه السماء والجبال والأرض. ويزعمون أن النار ملكة العالم. {cite:fihrist-ibn-al-nadim p.475}
+## عقيدتهم
+يعرض ابن النديم رؤيتهم: كان هناك شيء قبل النور والظلام. في الظلام، هناك شكلان، الذكوري والأنثوي. ظهر النور للمرأة، فجردت منه، ومنها ولدت السماء والجبال والأرض. يؤكدون أن النار هي حاكمة العالم. {cite:fihrist-ibn-al-nadim p.475}

@@ -1,15 +1,16 @@
 ---
 id: event/if-only-opens-shaytans-door
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/if-only-opens-shaytans-door.md}
 ---
 
 ## القصة
-رواه مسلم عن أبي هريرة أن النبي قال: المؤمن القوي خير وأحب إلى الله من المؤمن الضعيف وفي كل خير، احرص على ما ينفعك واستعن بالله ولا تعجز، وإن أصابك شيء فلا تقل لو أني فعلت كان كذا وكذا ولكن قل قدر الله وما شاء فعل فإن لو تفتح عمل الشيطان {cite:sahih-muslim} [[passage/muslim-2664|مسلم 2664]].
+يروي المسلم من أبو هريرة أن النبي قال: المؤمن القوي أفضل وأحب لدى الله من المؤمن الضعيف، وفي كل الخير؛ انتظر ما يفيد لك، واطلب مساعدة الله ولا تكن عاجزا؛ إذا حدث لك شيء لا تقل "لو كنت قد فعلت كذا وكذا" بل قل "الله أصدر وفعل ما شاء" — لأن "لو فقط" يفتح عمل الشيطان {cite:sahih-muslim} [[passage/muslim-2664|مسلم 2664]].
 
 ## المعنى
-في هذا الحديث أن الندم على ما فات بقول لو هو من باب الوسوسة الذي يفتحه الشيطان، وأن الصبر والرضا بقضاء الله هو المرجع {cite:sahih-muslim}.
+في هذا الحديث، الندم على ما مر عبر عنه ب "لو فقط" هو من نوع الهمس الذي يفتحه الشيطان؛ الصبر والرضا عن مصدره هما الملاذ {cite:sahih-muslim}.
 
 ## ملاحظات
-من أحاديث القدر في صحيح مسلم؛ يعرضه متصفح الشياطين والجن في قسم الشياطين {cite:sahih-muslim}.
+من أحاديث القدر للصحيح مسلم؛ يعرض متصفح الجن والشياطين ذلك في قسم الشياطين {cite:sahih-muslim}.

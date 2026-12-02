@@ -1,17 +1,19 @@
 ---
 id: concept/zummara-al-raei
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zummara-al-raei.md}
 ---
 
-## الماهية والطبع
-الماهية: نبات يُسمّى في هامش المحقق آذان العتر. {cite:canon-ibn-sina-print-v1 p.472}
-الطبع: حار يابس، لعله في أول الثانية. {cite:canon-ibn-sina-print-v1 p.472}
+## الطبيعة والطبع
+الطبيعة: نبات يذكره المحرر في هامش المحرر كنبات يسمى آذان الماعز ⁦(اذان العطار)⁩. {cite:canon-ibn-sina-print-v1 p.472}
+الطباع: حار وجاف، ربما في بداية الدرجة الثانية. {cite:canon-ibn-sina-print-v1 p.472}
 
 ## الأفعال والخواص
-الخواص: قيل إنه يحلّ التهيّج. {cite:canon-ibn-sina-print-v1 p.472}
+الأفعال: يقال إنه يذيب التهيج. {cite:canon-ibn-sina-print-v1 p.472}
 
 ## المنافع بحسب الأعضاء
-أعضاء النفض: جرّب جالينوس أن سلاقته تفتّت الحصاة في الكلية. وقال قوم إنه ينفع من قروح الأمعاء والمغص، وينفع من الفتوق. {cite:canon-ibn-sina-print-v1 p.472}
-تقرير مُعلَّم عن الرحم، يُعرض على الحكم: ينفع من آلام الرحم ويدرّ ما يُدرّ منه. {cite:canon-ibn-sina-print-v1 p.472}
-السموم: شرب مقدار منه نافع من شرب الأرنب البحري والأفيون وغير ذلك؛ والمقدار محذوف. {cite:canon-ibn-sina-print-v1 p.472}
+الأعضاء الإخراجية: اختبرها جالين ووجد أن غليها يكسر حصى الكلى. قال البعض إنه يساعد في علاج قرحات الأمعاء والمغص، ويساعد في الفتق. {cite:canon-ibn-sina-print-v1 p.472}
+يحمل علامة على الرحم ويخصص لحكم المؤسس: يساعد في تخفيف آلام الرحم ويخرج ما يطلقه الرحم. {cite:canon-ibn-sina-print-v1 p.472}
+السموم: كمية محسوبة تساعد في مكافحة سموم الأرنب البحري والأفيون وأشياء أخرى؛ يتم استبعاد الكمية. {cite:canon-ibn-sina-print-v1 p.472}

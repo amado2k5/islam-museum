@@ -1,13 +1,14 @@
 ---
 id: event/plague-of-basra-258
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/plague-of-basra-258.md}
 ---
 ## موجز
-في سنة 258هـ ظهر بالأهواز والعراق وباء امتد إلى حدود فيد، كما يروي ابن الجوزي في «المنتظم». {cite:muntazam-ibn-al-jawzi p. 100}
+في عام 258 ه، ظهر وباء الطاعون في الأهواز والعراق، وانتشر إلى حدود فيد، كما ورد ابن الجوزي في *المنتضم*. {cite:muntazam-ibn-al-jawzi p. 100}
 
-## الأثر
-يذكر المصدر أن الذين كانوا يموتون ببغداد كل يوم بين خمسمئة وستمئة. وفي البصرة كانت «هدة» كثيرة تساقط منها أكثر المدينة، ومات فيها أكثر من عشرين ألف إنسان. {cite:muntazam-ibn-al-jawzi p. 100}
+## تأثيره
+تشير المصدر إلى أن عدد القتلى اليومي في بغداد كان بين خمسمائة وستمائة. في البصرة، حدث "هدا" كبير، وهو انهيار مباني، أدى إلى تدمير جزء كبير من المدينة، وقتل أكثر من عشرين ألف شخص هناك. {cite:muntazam-ibn-al-jawzi p. 100}
 
-الأرقام من رواية ابن الجوزي وحدها، وتحتاج إلى مصدر إضافي.
+هذه الأرقام مأخوذة فقط من رواية ابن الجوزي وتتطلب مصدرا إضافيا.

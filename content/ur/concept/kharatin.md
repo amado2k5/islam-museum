@@ -2,19 +2,20 @@
 id: concept/kharatin
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/kharatin.md}
 ---
 ## مزاج
-میرے اندازے میں اسے گرم ہونا چاہیے {cite:canon-ibn-sina-print-v1 p.717}۔
+یہ گرم ہونا چاہیے، جیسا کہ میں توقع کرتا ہوں، {cite:canon-ibn-sina-print-v1 p.717}
 
-## زخم اور قرحے
-اس کے کوٹے ہوئے مادے کا ضماد اعصاب کے زخموں پر رکھا جائے تو بہت نافع ہوتا ہے؛ ضماد کے رکھے رہنے کی مدت نقل نہیں کی گئی {cite:canon-ibn-sina-print-v1 p.718}۔
+## السر
+یہ اعصابی زخموں کو ان کی دبائی ہوئی شکل میں کمپریسڈ کی صورت میں ڈھانپتا ہے، جو بہت مفید ثابت ہوتا ہے؛ کمپریس کی جگہ پر رہنے کا وقت نہیں دیا جاتا {cite:canon-ibn-sina-print-v1 p.718}
 
 ## سر کے اعضاء
-اس کا جوشاندہ ہنس کی چربی کے ساتھ کان کے درد میں نافع ہے، اور اسے تیل کے ساتھ دکھتے دانت کے مخالف جانب ٹپکایا بھی جاتا ہے {cite:canon-ibn-sina-print-v1 p.718}۔
+یہ ہنس کی چربی سے بنایا گیا ابال کان کے درد کے علاج کے لیے فائدہ مند ہے، اور اسے دانت کے مخالف طرف تیل کے ساتھ شامل کیا جا سکتا ہے {cite:canon-ibn-sina-print-v1 p.718}
 
 ## غذائی اعضاء
-طلاء، یعنی انگور کے پکے ہوئے شیرے، کے ساتھ پیا جائے تو یرقان کو دور کرتا ہے {cite:canon-ibn-sina-print-v1 p.718}۔
+ابلی ہوئی انگور کے رس ⁦(تیلہ)⁩ کے ساتھ پینے پر یرقان کا علاج کرتا ہے {cite:canon-ibn-sina-print-v1 p.718}
 
 ## اخراجی اعضاء
-طلاء کے ساتھ دیا جائے تو پیشاب جاری کرتا ہے، اور پتھری میں بھی یہی نافع ہے {cite:canon-ibn-sina-print-v1 p.718}۔
+جب اسے ابلی ہوئی انگور کے رس کے ساتھ دیا جائے تو یہ پیشاب کو بڑھاتا ہے، جو پتھروں کے لیے بھی فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.718}.

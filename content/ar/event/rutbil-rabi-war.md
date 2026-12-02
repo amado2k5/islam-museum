@@ -1,13 +1,14 @@
 ---
 id: event/rutbil-rabi-war
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/rutbil-rabi-war.md}
 ---
-## موجز
-عند البلاذري: جمع كابل شاه للمسلمين وأخرج من كان منهم بكابل. وجاء [[person/rutbil|رتبيل]] فغلب على زابلستان والرخج حتى بلغ بست. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+وفقا لرواية البلادوري، جمع كابول شاه قوات ضد المسلمين وطرد من كانوا بينهم في كابول. [[person/rutbil|روتبيل]] جاء وتغلب على زابولستان وروخ حتى وصل إلى بوست. {cite:futuh-buldan-maarif-1407}
 
 ## القتال
-خرج [[person/al-rabi-ibn-ziyad-al-harithi|الربيع بن زياد]] في الناس فقاتل رتبيل في بست وهزمه. واتبعه حتى الرخج فقاتله هناك، ثم مضى ففتح بلاد الداور. {cite:futuh-buldan-maarif-1407}
+[[person/al-rabi-ibn-ziyad-al-harithi|الربيع بن زياد]] خرج مع الناس وقاتل رتبيل في بوست وهزمه. تبعه حتى روخ وقاتل معه هناك، ثم استولى على أراضي الدوار. {cite:futuh-buldan-maarif-1407}
 
-وتذكر البيانات [[person/kabul-shah|كابل شاه]] بوصفه من أخرج المسلمين من كابل. تاريخ هذه الحرب غير مدوّن في البيانات. يحتاج إلى مصدر إضافي.
+أسماء البيانات [[person/kabul-shah|كابول شاه]] بصفته من طرد المسلمين من كابول. تاريخ هذه الحرب غير مسجل في البيانات ويحتاج إلى مصدر إضافي.

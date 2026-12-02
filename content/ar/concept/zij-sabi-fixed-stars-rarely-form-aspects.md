@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-fixed-stars-rarely-form-aspects
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-fixed-stars-rarely-form-aspects.md}
 ---
-## بطء الثوابت
-لا تتصل الكواكب المتحيرة بالكواكب الثابتة لبطء حركتها، ولا تُعد الاتصالات بإلقاء شعاعها على دائرة البروج إذا كان بعدها عن دائرة البروج بعداً واحداً، بل يُنظر إلى الأشكال التي تكون لها معها عند الأوتاد والمجاورة، ولا سيما مع الشمس. {cite:zij-sabi-nallino-byblion p.200}
+## بطء النجوم الثابتة
+الكواكب المتجولة لا تنضم إلى النجوم الثابتة في الأبعاد لأن النجوم الثابتة تتحرك ببطء شديد، ولا تحتسب الأوجه من نصف قطر النجم الساقط على البروج عندما يكون النجم على نفس المسافة منه. تلاحظ الأشكال حسب الزوايا والقرب، خاصة مع الشمس. {cite:zij-sabi-nallino-byblion p.200}
 
-## حساب الاتصال بالقرب
-تُحتاج المتحيرة إلى معرفة أبعاد بعضها عن بعض والأقدار التي تلقى منها الشعاع على دائرة البروج بحسب عروضها عند المواليد والتغير. {cite:zij-sabi-nallino-byblion p.200}
+## تسوية الحسابات حسب القرب
+تتطلب الكواكب المتجولة معرفة مسافاتها عن بعضها البعض وقياسات أنصاف أصفرها على دائرة البروج، وفقا لخطوط العرض عند الولادة وتغيراتها. {cite:zij-sabi-nallino-byblion p.200}

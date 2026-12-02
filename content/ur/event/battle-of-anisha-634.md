@@ -2,12 +2,13 @@
 id: event/battle-of-anisha-634
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-of-anisha-634.md}
 ---
-## خلاصہ
-مقری انیشہ کی جنگ کا ذکر کرتے ہیں جس میں حافظ [[person/abu-al-rabi-al-kilai|ابو الربیع الکلاعی]] ذوالحجہ سنہ 634ھ کی دس تاریخ سے پہلے جمعرات کے دن شہید ہوئے۔ {cite:nafh-tib-maqqari p.477}
+## جائزہ
+المقری انیشہ کی جنگ کا ذکر کرتے ہیں، جہاں وہ [[person/abu-al-rabi-al-kilai|ابو الربیع الکلائی]] انہیں جمعرات کو قتل کر دیا گیا، ذو الحجہ کے اختتام سے دس دن قبل 634 ہجری سے۔ {cite:nafh-tib-maqqari p.477}
 
-## الکلاعی کی شہادت
-وہ صفوں کے آگے رہے اور دشمن کی طرف بڑھتے رہے، اور بھاگنے والوں کو پکار کر کہتے رہے: «کیا تم جنت سے بھاگ رہے ہو؟» وہ کہا کرتے تھے کہ ان کی عمر ستر سال تک ہوگی، ایک خواب کی بنیاد پر جو انہوں نے بچپن میں دیکھا تھا۔ ان کے شاگرد ابنِ الأبار نے ان کا مرثیہ میمیہ قصیدے میں لکھا۔ {cite:nafh-tib-maqqari p.477}
+## الکلائی کی موت
+وہ ہمیشہ سب سے آگے رہتے، دشمن کا سامنا کرتے، بھاگنے والوں کو پکارتے: "کیا تم جنت چھوڑ دو گے؟" وہ کہا کرتے تھے کہ ان کی زندگی کا اختتام ستر سال ہوگا، کیونکہ ان کے بچپن میں ایک خواب آیا تھا۔ ان کے شاگرد ابن العبار ان کا سوگ مناتے تھے اور ایک مرثیہ میں 'م'یم' ⁦(حرف م)⁩ کے قافیہ میں ہوتے تھے۔ {cite:nafh-tib-maqqari p.477}
 
-یہ صفحہ انیجہ کی جنگ سے ملتا ہے جو اسی ماخذ اور اسی صفحے میں درج ہے؛ ملانے کے لیے جائزے کی ضرورت ہے۔
+یہ صفحہ اسی ماخذ اور اسی صفحے پر انیجا کی جنگ سے میل کھاتا ہے۔ اسے ضم کرنے کے لیے جائزہ درکار ہے۔

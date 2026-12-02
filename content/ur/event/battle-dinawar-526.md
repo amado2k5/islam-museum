@@ -2,10 +2,11 @@
 id: event/battle-dinawar-526
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-dinawar-526.md}
 ---
 ## خلاصہ
-سنہ 526ھ میں دینور کے علاقے میں سلطان سنجر اور اس کے بھتیجوں سلجوق شاہ اور مسعود کے درمیان جنگ ہوئی۔ {cite:shadharat-dhahab p. 558}.
+526 ہجری میں دینور کے قریب سلطان سنجر اور ان کے بھتیجے سلیمان شاہ اور مسعود کے درمیان ایک جنگ ہوئی {cite:shadharat-dhahab p. 558}.
 
 ## جنگ اور اس کے نتائج
-ابنِ جوزی کہتے ہیں کہ سنجر کے ساتھ ایک لاکھ ستر ہزار اور مسعود کے ساتھ تیس ہزار سپاہی تھے، اور مقتولین کی تعداد چالیس ہزار تک پہنچی۔ یہ لوگ دین کے لیے نہیں، بلکہ بادشاہت کے لیے جاہلانہ انداز میں قتل ہوئے۔ سلجوق کے اتابک ترجی قتل ہوا۔ مسعود بھاگ کر سنجر کے سامنے آیا تو اس نے اسے معاف کر کے اپنی پناہ میں لے لیا، اور طغرل بیگ کو بغداد کی سلطنت دی، پھر خود خراسان لوٹ گیا۔ {cite:shadharat-dhahab p. 558-559}.
+ابن الجوزی نے کہا کہ سنجار کے پاس 170,000 مرد تھے اور مسعود کے پاس 30,000۔ تقریبا 40,000 مارے گئے اور قبل از اسلام طریقے سے مارے گئے، مذہب کی بجائے طاقت کے لیے لڑتے ہوئے۔ طغرل عتابک سلجوق کو قتل کر دیا گیا۔ مسعود بھاگ گیا اور سنجر کے سامنے پیش ہوا، جس نے اسے معاف کر دیا اور اس کی حفاظت میں واپس آ گیا۔ پھر سنجار نے تغرل باغ پر بغداد سلطنت قائم کی اور خراسان واپس چلا گیا {cite:shadharat-dhahab p. 558-559}.

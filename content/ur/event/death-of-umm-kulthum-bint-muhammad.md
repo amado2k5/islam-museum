@@ -2,13 +2,15 @@
 id: event/death-of-umm-kulthum-bint-muhammad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/death-of-umm-kulthum-bint-muhammad.md}
 ---
+
 ## خلاصہ
-نبی کی صاحبزادی [[person/umm-kulthum-bint-muhammad|ام کلثوم]]، جو [[person/uthman-ibn-affan|عثمان بن عفان]] کی زوجہ تھیں، سنہ 9ھ میں فوت ہوئیں۔ {cite:mubarakpuri-raheeq ص439}۔
+[[person/umm-kulthum-bint-muhammad|اوم کلتھم]]، نبی کی بیٹی اور بیوی [[person/uthman-ibn-affan|عثمان بن عفان]]، سال 9 ہجری میں وفات پا گئے {cite:mubarakpuri-raheeq p. 439}.
 
-## ذوالنورین
-نبی ان کی وفات پر بہت غمگین ہوئے اور عثمان سے فرمایا: «لو كانت عندي ثالثة لزوجتكها»۔ عثمان نے ان سے پہلے ان کی بہن رقیہ سے نکاح کیا تھا، اسی لیے انہیں «ذو النورین» کہا گیا۔ {cite:mubarakpuri-raheeq ص439}۔
+## ذو النورین
+نبی ان کی وفات پر بہت افسردہ ہوئے اور عثمان سے کہا: "اگر میری تیسری بیوی ہوتی تو میں اسے تمہیں دے دیتا۔" عثمان نے اس سے پہلے اپنی بہن رقیہ سے شادی کی تھی—جس کی وجہ سے ان کا لقب 'ذل نورین' ⁦(دو روشنیاں)⁩ ہے۔ {cite:mubarakpuri-raheeq p. 439}.
 
-## چھوٹے قارئین کے لیے
-نبی کی صاحبزادی ام کلثوم فوت ہوئیں تو نبی ان پر بہت غمگین ہوئے، اور ان کے شوہر عثمان کا نکاح ان سے پہلے ان کی بہن سے ہوا تھا، اس لیے انہیں ذو النورین کہا گیا۔
+## نوجوان زائرین کے لیے
+نبی کی بیٹی، ام کلثوم، وفات پا گئیں، اور وہ ان کے لیے بہت غمگین تھے۔ ان کے شوہر عثمان نے پہلے بھی ان کی بہن سے شادی کی تھی، اور اسی وجہ سے انہیں "دو روشنیوں والے" کہا جاتا تھا۔

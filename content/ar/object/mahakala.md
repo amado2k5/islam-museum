@@ -1,14 +1,15 @@
 ---
 id: object/mahakala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/object/mahakala.md}
 ---
-## موجز
-صنم للهند وصفه ابن النديم: له أربع أيد ولونه أسمانجوني، كثير شعر الرأس، كاشر الأسنان كاشف البطن. {cite:fihrist-ibn-al-nadim p.488}
+## نظرة عامة
+تمثال هندي وصفه ابن النديم. له أربعة أذرع وله لون نيلي، مع شعر رأس كثيف، وأسنان مكشوفة وبطن مكشوف. {cite:fihrist-ibn-al-nadim p.488}
 
 ## الوصف
-على ظهره جلد فيل يقطر منه الدم. بإحدى يديه ثعبان عظيم فاغر فاه، وبالأخرى عصا، وبالثالثة رأس إنسان، والرابعة مرفوعة. في أذنيه حيتان كالقرطين، وعلى رأسه إكليل من عظام. {cite:fihrist-ibn-al-nadim p.488}
+على ظهره جلد فيل يقطر بالدم. في يد واحدة أفعى كبيرة بفم مفتوح، وفي الأخرى عصا، وفي الثالثة رأس بشري، والرابعة مرفوعة. في أذنيه ثعابين تشبه الأقراط، وعلى رأسه تاج من العظام. {cite:fihrist-ibn-al-nadim p.488}
 
-## عقيدة أتباعه
-ينقل ابن النديم أنهم يزعمون أنه عفريت من الشياطين يستحق العبادة لعظيم قدره، وأنه المفزع. {cite:fihrist-ibn-al-nadim p.488}
+## معتقدات أتباعها
+يذكر ابن النديم أنهم يدعون أنه شيطان بين الشياطين، يستحق العبادة بسبب رتبته العظيمة، وأنه الرهب. {cite:fihrist-ibn-al-nadim p.488}

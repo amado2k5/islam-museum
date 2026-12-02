@@ -2,12 +2,12 @@
 id: exhibit/pathway-g4-social-studies-four-cities
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/exhibit/pathway-g4-social-studies-four-cities.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/exhibit/pathway-g4-social-studies-four-cities.md}
 ---
 
-## Özet
-Dördüncü sınıf için 1500 öncesi toplumlardan dört şehir hakkında bir ders: insanlar orada nasıl yaşadı, kimler yönetti, nasıl öğrenip ticaret yaptılar, bugünkü yaşama ne benziyor ve neyin farklı.
+## Genel Bakış
+Dördüncü yılında, 1500 öncesi dört topluluk şehrini inceledi: insanların orada nasıl yaşadığını, kimlerin hükmettiğini, nasıl öğrendiklerini ve işlerini nasıl yaptıklarını, bugün hayatlarımızın nasıl göründüğünü ve neyin farklı olduğunu inceledi.
 
 ## Öğretmen için
-Altmış dakika: Ekrandaki dört şehrin haritası için on dakika, grup halinde (şehir başına grup) adımlar için otuz dakika ve çalışma sayfası ile sınıf karşılaştırması için yirmi dakika. Ders, eksen gereği bir İlk Ulus topluluğu ve bir Inuit topluluğu ile tamamlanır.
+Altmış dakika: projeksiyon haritasındaki dört kasaba için on, grup aşamaları için otuz dakika (her grup için bir şehir), çalışma sayfası ve sınıf karşılaştırması için yirmi. Dersi, bileşen gereksinimlerine göre yerli bir topluluk ve bir Inuit topluluğu ile ilişkilendirin.

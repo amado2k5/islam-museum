@@ -1,18 +1,19 @@
 ---
 id: event/death-of-hisham-ibn-abd-al-malik
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/death-of-hisham-ibn-abd-al-malik.md}
 ---
-## موجز
-توفي هشام بن عبد الملك سنة 125هـ لست ليال خلون من ربيع الآخر، بحسب الطبري. {cite:tabari-tarikh-abu-al-fadl j.7 p.200}
+## نظرة عامة
+توفي هشام بن عبد الملك في عام 125 ه، في الليلة السادسة من ربيع الأخير، حسب الطبري. {cite:tabari-tarikh-abu-al-fadl j.7 p.200}
 
-## ما تذكره المصادر
-يذكر الطبري العلة التي توفي بها، ويورد أقوالاً مختلفة في عمره. {cite:tabari-tarikh-abu-al-fadl j.7 p.200}
+## ما تقوله المصادر
+يذكر الطبري المرض الذي توفي بسببه، ويذكر روايات مختلفة عن عمره. {cite:tabari-tarikh-abu-al-fadl j.7 p.200}
 
-وعند السيوطي أنه مات في ربيع الآخر، وكان لا يُدخل بيت ماله مالاً حتى تشهد أربعون قسامة أنه أُخذ من حقه وأُعطي كل ذي حق حقه. ويذكر أنه بنى الرصافة بقنسرين. {cite:tarikh-khulafa-minhaj-1434 p. 401-402}
+يقول السيوتي إنه توفي في ربيع الآخر، وأنه لم يدخل المال إلى خزينته حتى يقسم أربعون قسما بأن المال قد أخذ من مالكه وأن كل شخص له حق قد منح حقه. ويذكر أنه بنى الرسافة في قنصرين. {cite:tarikh-khulafa-minhaj-1434 p. 401-402}
 
-تفاصيل العلة والعمر تحتاج إلى مصدر إضافي في هذه الصفحة.
+تفاصيل المرض والعمر تحتاج إلى مصدر إضافي في هذه الصفحة.
 
 ## عند خليفة بن خياط
-يذكر [[person/khalifa-ibn-khayyat|خليفة بن خياط]] أن هشاماً مات في ربيع الآخر سنة خمس وعشرين ومئة، وهو ابن ثلاث وخمسين، ويقال إحدى وستين في قول حاتم. {cite:tarikh-khalifa-umari-1985 p. 356} {cite:tarikh-khalifa-umari-1985 p. 357}
+[[person/khalifa-ibn-khayyat|خليفة بن الخيات]] يقول إن هشام توفي في ربيع الخير عام 125 عن عمر يناهز ثلاثة وخمسين، أو واحد وستين حسب حاتم. {cite:tarikh-khalifa-umari-1985 p. 356} {cite:tarikh-khalifa-umari-1985 p. 357}

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-dhu-al-qarnayn-era-of-the-eclipse-records
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-dhu-al-qarnayn-era-of-the-eclipse-records.md}
 ---
 ## خلاصہ
-البتانی اپنے کسوفات کی تاریخ ان سالوں سے لکھتے ہیں جنہیں وہ ذو القرنین کے سال کہتے ہیں، اور بتاتے ہیں کہ انہیں اسکندر کی وفات سے شمار کیا جاتا ہے۔ اسی حقبے میں اس فصل میں مذکور چاروں کسوفات کی تاریخیں درج ہیں۔ {cite:zij-sabi-nallino-byblion p.85}۔
+البطانی نے گرہن کے دور کو ان سالوں کے ساتھ رکھا جنہیں انہوں نے ذوالقرنین کا سال کہا، اور نوٹ کیا کہ گرہن کو سکندر کی وفات کے بعد سے زیر غور لایا گیا؛ یہ وہ وقت ہے جب اس باب میں ذکر شدہ چوتھے گرہن کی تاریخ کا ذکر ہے۔ {cite:zij-sabi-nallino-byblion p.85}.
 
-## تاریخ کا اعتبار
-وہ ہر تاریخ سال، مہینے اور دن سے لکھتے ہیں، اور ہر کسوف کا وسط دوپہر کے مقابلے میں رقہ یا انطاکیہ کے وقت سے بتاتے ہیں؛ یہاں تاریخ کو عیسوی تقویم میں تبدیل نہیں کیا گیا، اور کوئی بھی تبدیلی اخذ شدہ ہوگی اور اس کی جانچ درکار ہوگی۔ {cite:zij-sabi-nallino-byblion p.85}۔
+## تاریخ پر غور کریں
+الباطانی تاریخوں کو سال، مہینے اور دن کے طور پر درج کرتے ہیں، ہر گرہن کو دوپہر سے جوڑتے ہیں، رقہ یا انطاکیہ میں؛ وہ ان تاریخوں کو گریگورین کیلنڈر میں تبدیل نہیں کرتے، اور یہ تبدیلی اخذ کی جاتی ہے اور اس کا جائزہ لینا ضروری ہے۔ {cite:zij-sabi-nallino-byblion p.85}.

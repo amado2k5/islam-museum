@@ -1,11 +1,12 @@
 ---
 id: event/mahdi-hajj-works
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mahdi-hajj-works.md}
 ---
-## موجز
-يذكر السيوطي أن [[person/al-mahdi|المهدي]] أمر سنة 161هـ بعمارة طريق مكة، فبنى عليه قصوراً وعمل البرك. وأمر بترك المقاصير في جوامع الإسلام وبتقصير المنابر إلى مقدار منبر رسول الله. {cite:tarikh-khulafa-minhaj-1434 p.442}
+## نظرة عامة
+يقول السويوتي إنه في عام 161 ه [[person/al-mahdi|المهدي]] أمر ببناء الطريق إلى مكة، وبنى عليه قصورا وصنع خزانات. أمر بإزالة الشاشات عن مساجد الإسلام وتقصير المنابر إلى حجم منبر النبي. {cite:tarikh-khulafa-minhaj-1434 p.442}
 
-## حجه سنة 160هـ
-حج المهدي سنة 160هـ، فأخبره حجبة الكعبة أنهم يخافون هدمها لكثرة ما عليها من الأستار. فأمر بتجريدها واقتصر على كسوته. وحُمل إليه الثلج إلى مكة، وينقل السيوطي قول الذهبي إن ذلك لم يتهيأ لملك قط. {cite:tarikh-khulafa-minhaj-1434 p.442}
+## حجته في عام 160 ه
+قام المهدي بالحج في عام 160 ه، وأخبره حراس الكعبة أنهم يخشون انهيارها بسبب كثرة الستائر عليها. أمر بخلعها، واحتفظ بغطاءه الخاص. حمل الثلج إلى مكة من أجله، وينقل السيوتي قول الذاهابي إن هذا لم يرتب لأي ملك. {cite:tarikh-khulafa-minhaj-1434 p.442}

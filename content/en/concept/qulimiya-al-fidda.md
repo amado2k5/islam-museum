@@ -1,18 +1,19 @@
 ---
 id: concept/qulimiya-al-fidda
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/qulimiya-al-fidda.md}
 ---
 
 ## Nature
-Qulimiya may be made from gold and silver, and may be made from copper and from marqashita; it is a dross that rises over the smelting, or a smoke, and what settles of it is plate-like {cite:canon-ibn-sina-print-v1 p.651}
+Qulimiya can be made of gold and silver, and can be made of copper and marqashita; it is a debris that rises above the cast iron, or a smoke, and what deposits it is in the form of a plate {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Temperament
-Near the qulimiya of gold, and colder {cite:canon-ibn-sina-print-v1 p.651}
+Near the gold qulimiya, and cooler {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Actions and properties
-It has drying and clearing in moderation without stinging, especially the washed form, which is best in ointments; its drying and clearing act in moderate bodies, not in the hard-fleshed {cite:canon-ibn-sina-print-v1 p.651}
+It has moderate drying and release without stinging, especially the washed form, which is better in ointments; its drying and cleaning act on moderate bodies, not on hard-fleshed organs {cite:canon-ibn-sina-print-v1 p.651}.
 
 ## Wounds and ulcers
-It benefits itch and stubborn and moist ulcers, in ointments, dusted on {cite:canon-ibn-sina-print-v1 p.651}
+It relieves itching and stubborn, moist ulcers, in ointments, sprinkled {cite:canon-ibn-sina-print-v1 p.651}

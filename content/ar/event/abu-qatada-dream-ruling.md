@@ -1,15 +1,16 @@
 ---
 id: event/abu-qatada-dream-ruling
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/abu-qatada-dream-ruling.md}
 ---
 
 ## القصة
-يذكر الموطأ عن أبي قتادة بن ربعي أن النبي قال: «الرؤيا الصالحة من الله، والحلم من الشيطان» {cite:muwatta-maruf-1997} [[passage/muwatta-31-2750|الموطأ 31:2750]].
+يروي المواطة من أبو قتادة بن ربعي أن النبي قال: "الحلم الجيد من الله، والحلم السيء من الشيطان" {cite:muwatta-maruf-1997} [[passage/muwatta-31-2750|موواتا 31:2750]].
 
-## الوصية
-فأوصى النبي من رأى حلماً أن يستعاذ بالله، ويتفل عن يساره ثلاثاً، ويتجنب حديثه {cite:muwatta-maruf-1997}. وهذه الوصية من أدلة أن للشيطان مدخلاً في الأحلام الكاذبة {cite:muwatta-maruf-1997}.
+## التعليمات
+أمر النبي من يرى حلما أن يلجأ إلى الله، فيعصق على يساره ثلاث مرات ويتجنب الحديث عنه {cite:muwatta-maruf-1997}. هذه التعليمات من الأدلة على أن الشيطان له نصيب في الأحلام الكاذبة {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-هذا الحديث من أبواب الرؤيا في السنن والموطأ؛ يعرضه المتصفح في قسم الأحلام وقسم الشياطين معاً لأنه يجمع بينهما {cite:muwatta-maruf-1997}.
+ينتمي هذا الحديث إلى فصول الأحلام في السنة والمواتة؛ يظهره هذا المتصفح في قسمي الأحلام والشياطين لأنه يربط بينهما {cite:muwatta-maruf-1997}.

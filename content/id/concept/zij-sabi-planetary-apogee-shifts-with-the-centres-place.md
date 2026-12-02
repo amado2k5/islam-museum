@@ -2,11 +2,11 @@
 id: concept/zij-sabi-planetary-apogee-shifts-with-the-centres-place
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-planetary-apogee-shifts-with-the-centres-place.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/zij-sabi-planetary-apogee-shifts-with-the-centres-place.md}
 ---
 ## Ringkasan
-Jika pusat rotasi antara dua titik di orbit luar kurang dari setengah orbitnya, posisi dimensi jauh sebenarnya planet berbeda dari dimensi tengah; posisi sebenarnya meningkat atau menurun tergantung pada posisi pusat. {cite:zij-sabi-nallino-byblion p.97}.
+Ketika pusat lingkaran terletak di antara dua titik di luar pusat dan kurang dari setengah lingkarannya, titik sebenarnya yang paling jauh dari planet berbeda dari titik pusat; titik nyata berada di atas atau di bawah rata-rata, tergantung pada lokasi pusat. {cite:zij-sabi-nallino-byblion p.97}.
 
-## Dampaknya terhadap amandemen
-Akibatnya, jika planet berada di setengah yang paling dekat dengan Bumi, penyesuaian pusat meningkat pada penyesuaian, dan jika berada di setengah lainnya, penyesuaian berkurang. Ini menunjukkan proporsi setiap penyesuaian dalam kenaikan dan penurunan. {cite:zij-sabi-nallino-byblion p.97}.
+## Dampak pada persamaan
+Oleh karena itu, ketika planet berada di belahan bumi yang paling dekat dengan Bumi, persamaan pusat ditambahkan ke persamaan, dan ketika berada di setengah lainnya, persamaan tersebut dikurangi; ini menentukan proporsi setiap persamaan antara peningkatan dan penurunan. {cite:zij-sabi-nallino-byblion p.97}.

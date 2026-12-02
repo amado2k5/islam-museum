@@ -1,13 +1,14 @@
 ---
 id: person/abd-al-rahman-ibn-attab-ibn-usayd
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/abd-al-rahman-ibn-attab-ibn-usayd.md}
 ---
-## Overview
-Abd al-Rahman ibn Attab ibn Usayd was among the dead of the Battle of the Camel. {cite:muruj-al-dhahab p. 663-664}
+## Summary
+Abdul Rahman ibn Atab ibn Asid was one of the martyrs of the camel community. {cite:muruj-al-dhahab p. 663-664}
 
 ## After the battle
-Al-Mas'udi relates that [[person/ali-ibn-abi-talib|Ali]] described him as "the chief of Quraysh", and said words standing over him in which he lamented the dead of the Banu Abd Manaf. Al-Ashtar said to him: how intense is your grief over them; and Ali answered him with his reply. {cite:muruj-al-dhahab p. 663-664}
+Al-Mas'udi narrated that [[person/ali-ibn-abi-talib|Ali]] described him as a 'dragonfly of Quraysh,' and said, standing over him, words mourning the death of Banu Abd Manaf. Al-Ashtar said to him, 'How deep your sorrow is for them,' and Ali replied with his answer. {cite:muruj-al-dhahab p. 663-664}
 
-He is said to have had a hand struck at Mina, or it is said at al-Yamama, where an eagle dropped it with a ring engraved with his name, three days after the Camel. {cite:muruj-al-dhahab p. 663-664}
+It is mentioned that his palm was wounded in Mina, and it is said in Al-Yamama that when Aqab threw him with a ring engraved with his name, three days after the camel. {cite:muruj-al-dhahab p. 663-664}

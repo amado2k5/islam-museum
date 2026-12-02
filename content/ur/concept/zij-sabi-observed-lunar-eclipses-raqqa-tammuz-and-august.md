@@ -2,10 +2,11 @@
 id: concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august.md}
 ---
 ## خلاصہ
-البتانی دو قریبی قمری کسوفات درج کرتے ہیں: پہلا تموز کی تیئس تاریخ کو رقہ میں، جس میں چاند کے قطر کا آدھے اور ایک تہائی سے زیادہ حصہ ڈھکا؛ دوسرا دو اگست کو، جو قطر سے کم تھا، اور اس کا وسط دوپہر کے بعد گھنٹوں میں دیا گیا ہے۔ {cite:zij-sabi-nallino-byblion p.86}۔
+الباطانی نے دو قریبی چاند ریکارڈ کیے۔ پہلا، 23 جولائی کو رقہ میں، چاند کے قطر کا آدھا ایک تہائی سے زیادہ تھا؛ دوسرا، 2 اگست کو، اس کے مکمل قطر سے کم تھا، اور درمیانی چاند دوپہر کے بعد کئی گھنٹے دیے گئے تھے۔ {cite:zij-sabi-nallino-byblion p.86}.
 
 ## بطلیموس سے موازنہ
-وہ کہتے ہیں کہ بطلیموس کا حساب پہلے کسوف کو زیادہ مکمل دکھاتا اور اس کا وسط تقریباً آدھ گھنٹہ اور ایک چوتھائی پہلے لاتا؛ دوسرے کا وسط تقریباً آدھ گھنٹہ اور ایک تہائی پہلے۔ وہ اس فرق کو حساب کی تصحیح کی ضرورت کا ثبوت سمجھتے ہیں۔ {cite:zij-sabi-nallino-byblion p.87}۔
+وہ کہتا ہے کہ بطلیموس کا حساب پہلا گرہن زیادہ مکمل کرے گا اور اس کا اوسط تقریبا آدھا گھنٹہ پندرہ منٹ پہلے؛ دوسرا گرہن درمیانی تقریبا آدھا گھنٹہ اور تیسرا ہوگا۔ وہ اس خلا کو اس بات کا ثبوت سمجھتا ہے کہ حساب کتاب کو درست کرنے کی ضرورت ہے۔ {cite:zij-sabi-nallino-byblion p.87}.

@@ -2,14 +2,15 @@
 id: event/shaytan-confuses-the-prayer-count
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/shaytan-confuses-the-prayer-count.md}
 ---
 
 ## کہانی
-موطأ ابو ہریرہ سے روایت کرتے ہیں کہ نبی نے خبر دی کہ شیطان نمازی کے پاس آتا ہے اور اسے الجھاتا ہے یہاں تک کہ اسے اپنی گنتی کا علم نہ رہے؛ جسے یہ حالت ملے وہ بیٹھے دو سجدے کرے {cite:muwatta-maruf-1997} [[passage/muwatta-1-263|موطأ 263]]۔
+المواضہ ابو ہریرہ سے روایت کرتے ہیں کہ نبی نے فرمایا کہ شیطان دعا کرنے والے کے پاس آتا ہے اور اسے دھوکہ دیتا ہے کہ وہ نہیں جانتا کہ اس نے کتنی نمازیں پڑھی ہیں؛ اور جو یہ پاتا ہے اسے بیٹھ کر دو بار سجدہ کرنا پڑتا ہے۔ {cite:muwatta-maruf-1997} [[passage/muwatta-1-263|موآتا 263]].
 
-## مطلب
-یہ حدیث دکھاتی ہے کہ شیطان نماز کو گنتی کی غفلت سے گھیرتا ہے، اور اللہ نے نماز کی تایید کے لیے سہو کے دو سجدے قانون بنائے گئے؛ یہ سنن اور موطأ کے سہو کے ابواب میں ہے {cite:muwatta-maruf-1997}۔
+## معنی
+یہ حدیث ظاہر کرتی ہے کہ شیطان دعا کو عہد کو بھولنے سے متاثر کرتا ہے، اور اللہ نے دعا میں یقین کے لیے بھول جانے کے دو سجدے مقرر کیے ہیں؛ یہ سنت اور باہمی بھول کے ابواب میں شامل ہیں {cite:muwatta-maruf-1997}.
 
 ## نوٹس
-نمازی سے شیطانوں کے براہ راست معاملے کی روایات میں سے؛ یہ براؤزر اسے شیطانوں کے سیکشن میں دکھاتا ہے {cite:muwatta-maruf-1997}۔
+ان دیوؤں کی رپورٹس میں جو براہ راست عبادت گزار سے متعلق ہیں، یہ براؤزر اسے شیطانوں کے سیکشن میں دکھاتا ہے۔ {cite:muwatta-maruf-1997}.

@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-roman-and-egyptian-month-lengths
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/zij-sabi-roman-and-egyptian-month-lengths.md}
 ---
 ## Summary
-Al-Battani lists the Roman months as the Greeks and the people of Egypt use them, from Aylul to Ab, gives the days of each, and says the year is intercalated every fourth year, when February takes an extra day. {cite:zij-sabi-nallino-byblion p.100}.
+Al-Battani lists the Roman months used by the Greeks and Egyptians from September to August, specifying the days of each month, noting that the year is compressed on the fourth, plus one day, and the leap year is twenty-nine days in February. {cite:zij-sabi-nallino-byblion p.100}.
 
-## Intercalation and the Roman year
-He holds that the Roman year, counting the months and the intercalation, comes to 365 and a quarter days, and that the leap year has twenty-nine days in February. {cite:zij-sabi-nallino-byblion p.100}.
+## Leap years and Roman Sunnah
+Al-Battani states that the days in the Roman year, counting months and pists, total sixty-five quarter days, and the leap year is twenty-nine days in February. {cite:zij-sabi-nallino-byblion p.100}.

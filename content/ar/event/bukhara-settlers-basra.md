@@ -1,15 +1,16 @@
 ---
 id: event/bukhara-settlers-basra
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/bukhara-settlers-basra.md}
 ---
-## موجز
-يروي البلاذري إسكان جماعة من أهل بخارى في [[place/basra|البصرة]] في عهد عبيد الله بن زياد. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلضوري أن مجموعة من سكان بخارى استقروا في [[place/basra|البصرة]] في زمن عبيد الله بن زياد. {cite:futuh-buldan-maarif-1407}
 
-## الخبر
-كان عبيد الله بن زياد قد سبى خلقاً من أهل بخارا. ويقال بل نزلوا على حكمه، ويقال بل دعاهم إلى الأمان والفريضة فنزلوا ورغبوا فيه. فأسكنهم البصرة. {cite:futuh-buldan-maarif-1407}
+## الحساب
+كان عبيد الله بن زياد قد أسر عددا كبيرا من أهل بخارى. ويقال أيضا إنهم نزلوا تحت حكمه، ويقال إنه دعاهم إلى السير الآمن وإلى ضريبة الحصان، فنزلوا وأعجبوا ذلك. استقرهم في البصرة. {cite:futuh-buldan-maarif-1407}
 
-ولما بنى الحجاج مدينة واسط نقل كثيراً منهم إليها. وذكر البلاذري أن من نسلهم بها قوماً، منهم خالد الشاطر المعروف بابن مارقلي. {cite:futuh-buldan-maarif-1407}
+عندما بنى الحجاج مدينة واسط، نقل العديد منهم إليها. يذكر البلذوري أن بين أحفادهم هناك جماعة، من بينهم خالد الشاطير المعروف باسم ابن مرقلي. {cite:futuh-buldan-maarif-1407}
 
-الروايات الثلاث في سبب نزولهم منقولة كما وردت، دون ترجيح.
+تقدم التقارير الثلاثة عن سبب استيطانهم كما ظهرت، دون تفضيل.

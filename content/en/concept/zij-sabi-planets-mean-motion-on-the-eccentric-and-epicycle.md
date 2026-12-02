@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-planets-mean-motion-on-the-eccentric-and-epicycle
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-planets-mean-motion-on-the-eccentric-and-epicycle.md}
 ---
 ## Summary
-The centre of the epicycle travels on the eccentric from the far point at the planet's mean rate of longitude per day, and the planet moves on its epicycle from the apogee point at its own rate each day. {cite:zij-sabi-nallino-byblion p.95}.
+The center of the epicycle moves along the eccentric from the distant point at the planet's average daily longitude rate, and the planet moves along its epicycle from the apex point at its own pace each day. {cite:zij-sabi-nallino-byblion p.95}.
 
-## The figure drawn
-He draws the circle of the zodiac sphere, the inclined circle and the eccentric circle, then places the epicycle's centre on a point of the eccentric and measures the longitudinal motion from it, using four marked points to show what happens to the planet. {cite:zij-sabi-nallino-byblion p.96}.
+## The drawn figure
+He draws the circle of the zodiacal sphere, the inclined circle, and the eccentric circle, then places the center of the epicycle on a point of the eccentric and measures the longitudinal movement from there, using four marked points to show what happens to the planet. {cite:zij-sabi-nallino-byblion p.96}.

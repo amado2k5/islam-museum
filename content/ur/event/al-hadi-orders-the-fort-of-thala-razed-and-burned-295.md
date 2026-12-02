@@ -2,11 +2,12 @@
 id: event/al-hadi-orders-the-fort-of-thala-razed-and-burned-295
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-hadi-orders-the-fort-of-thala-razed-and-burned-295.md}
 ---
 
-## خلاصہ
-ہادی بنو حارث کے ایک قلعے ثلا کے قریب پہنچے، اسے ڈھانے اور جلانے کا حکم دیا، اور اس رات قریب ہی ٹھہرے۔
+## جائزہ
+الہادی نے بنو الحارث کے قلعے جسے تھولہ کہا جاتا ہے، کے قریب پہنچا، اسے توڑنے اور جلانے کا حکم دیا، اور وہاں رات گزاری۔
 
-## تفصیل
-کتاب کے مطابق ہادی کا لشکر بنو حارث کے ایک قلعے ثلا کی طرف بڑھا۔ ہادی نے اس کے قریب ڈیرا ڈالا، اسے ڈھانے اور جلانے کا حکم دیا، اور اس رات وہیں رہے۔ رات کے آخری حصے میں احلاف کے کچھ لوگ یأم کے پاس آئے اور خبر دی کہ وادعہ کے کچھ لوگوں نے ان کے خفیہ مویشیوں پر چھاپہ مارا ہے۔ یہ چھاپہ اگلا واقعہ ہے۔
+## تفصیلات
+روایت میں ذکر ہے کہ تعاقب کے بعد، ہادی کی فوجیں بنی الحارث قلعے تھالہ کی طرف بڑھیں۔ انہوں نے قریب ہی کیمپ لگایا، اسے توڑنے اور جلا دینے کا حکم دیا، اور وہیں رات گزاری۔ اسی رات بعد میں، الاہلی کے لوگ یام گئے تاکہ اطلاع دیں کہ ایک گروہ حضرات نے ان کے چھپے ہوئے ریوڑ پر حملہ کیا ہے۔ یہ واقعہ اس کے بعد پیش آیا۔

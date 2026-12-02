@@ -2,30 +2,30 @@
 id: concept/mamiran
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mamiran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/mamiran.md}
 ---
 
 ## Doğa ve Seçim
-Ahşap, hafif bir bükülme olan koyu bir kemerdir ve boyacıların damarlarından biridir {cite:canon-ibn-sina-print-v1 p.569}.
+Siyaha doğru eğilimli, boya makinelerinin köklerinden daha keskin bir kıvrımlı odunsu kolyeler {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## Baskı
-İkinci {cite:canon-ibn-sina-print-v1 p.569} sonunda sıcak ve kuru.
+İkinci derecenin sonunda sıcak ve kuru {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## Fiiller ve Özellikler
-Jal Manq {cite:canon-ibn-sina-print-v1 p.569}.
+Arıtma ve Temizlik {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## Süslemeler
-Tırnakların beyazlığını giderirler {cite:canon-ibn-sina-print-v1 p.569}.
+tırnak beyazlatmayı temizler {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## Baş organları
-Suyu kafadan yoğun nem alır ve beyin merakını arındırır; kökeni diş ağrısı için faydalıdır {cite:canon-ibn-sina-print-v1 p.569}.
+Suyu saç derisinden yoğun nem çeker ve beyin fazlalığını temizler, kökleri ise diş ağrısını hafifletmeye yardımcı olur. {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## Göz organları
-Gözlerdeki beyazlığı arındırır, gözlerle kaplıyken görüşü keskinleştirir ve özellikle suyunu {cite:canon-ibn-sina-print-v1 p.570} kalın nemi uzaklaştırır.
+Çözelti olarak kullanıldığında göz beyazlarını arındırır, görüşü keskinleştirir ve özellikle suyunu temizler {cite:canon-ibn-sina-print-v1 p.570}.
 
 ## Gıda organları
-Kökeni sarılıktan faydalıdır {cite:canon-ibn-sina-print-v1 p.570}.
+Kökleri sarılığa yardımcı olur {cite:canon-ibn-sina-print-v1 p.570}.
 
 ## Üyelerin Tartışılması
-Kolik için faydalıdır ve sıkıntı yaratır {cite:canon-ibn-sina-print-v1 p.570}.
+Kolikle mücadeleye yardımcı olur ve idrara çıkmayı teşvik eder {cite:canon-ibn-sina-print-v1 p.570}.

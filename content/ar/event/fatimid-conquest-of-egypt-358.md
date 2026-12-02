@@ -1,19 +1,20 @@
 ---
 id: event/fatimid-conquest-of-egypt-358
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fatimid-conquest-of-egypt-358.md}
 ---
-## موجز
-بعث [[person/al-muizz-li-din-allah|المعز لدين الله]] قائده [[person/jawhar-al-siqilli|جوهراً]] إلى مصر، فملكها وخطّ مدينة القاهرة، في شعبان سنة 358هـ. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
+## نظرة عامة
+الخليفة [[person/al-muizz-li-din-allah|المعز لدين الله]] أرسل قائده [[person/jawhar-al-siqilli|جوهر]] إلى مصر، التي استولت عليها ورسمت مدينة القاهرة في شعبان 358 ه. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
 
 ## السبب
-لما مات كافور الإخشيدي اختل النظام وقلّت الأموال على الجند. فكتب جماعة إلى المعز يطلبون عسكراً ليسلموا إليه مصر. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
+عندما [[person/kafur-al-ikhshidi|كافور الإخشيدي]] ماتوا، وانهار النظام وبدأت الأموال المتاحة للقوات نادرة. كتبت مجموعة إلى المعز تطلب منه إرسال جيش للسيطرة على مصر. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
 
 ## الفتح والبناء
-نزل جوهر موضع القاهرة واختطها، وبنى دار الإمارة للمعز، وهي المعروفة بالقصرين. وقطع الخطبة لبني العباس. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
+توقف جوهر عند موقع القاهرة ورسم المكان، وبنى مقر إقامة الأمير للمعز، المعروف بالقصرين. قطع خطبة الجمعة للعباسيين. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
 
-دخل المعز مصر في رمضان سنة 362هـ ومعه توابيت آبائه. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
+دخل المعز مصر في رمضان 362 ه مع توابيت أسلافه. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
 
 ## رواية ابن الأثير
-عند ابن الأثير سيّر المعز جوهراً في جيش كثيف إلى الديار المصرية فاستولى عليها. {cite:kamil-ibn-al-athir p.444}
+وفقا لابن الاثير، أرسل المعز جوهر بجيش كثيف إلى أراضي مصر، فأخذهم. {cite:kamil-ibn-al-athir p.444}

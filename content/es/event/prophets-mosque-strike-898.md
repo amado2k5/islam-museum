@@ -2,16 +2,16 @@
 id: event/prophets-mosque-strike-898
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/prophets-mosque-strike-898.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/prophets-mosque-strike-898.md}
 ---
 ## Resumen
-Ibn al-Imad, en *Shadharat al-Dhahab*, refiere que un rayo cayó sobre la Mezquita del Profeta en [[place/medina|Medina]] en 898 H, poco antes del mediodía del miércoles dieciocho de Safar. {cite:shadharat-dhahab p. 368}
+Ibn al-Imad informa, en *Shadharat al-Dhahab*, que un rayo impactó la mezquita del Profeta en [[place/medina|Medina]] en 898 H, poco antes del mediodía, un miércoles 18 del mes de Safar. {cite:shadharat-dhahab p. 368}
 
-## Los daños
-El rayo golpeó el alminar principal; la media luna de su cima se partió, y parte de su estructura inferior se derrumbó. {cite:shadharat-dhahab p. 368}
+## El daño
+Un rayo impactó el minarete principal; la media luna sobre él se partió y parte de su estructura inferior se derrumbó. {cite:shadharat-dhahab p. 368}
 
-## En el mismo año
-El autor añade que ese año la extraña peste golpeó Persia, y que cerca de la mitad de ella también ardió. {cite:shadharat-dhahab p. 368}
+## El mismo año
+El autor añade que ese mismo año una extraña epidemia azotó Persia, y que aproximadamente la mitad de ella también fue devastada por un incendio. {cite:shadharat-dhahab p. 368}
 
-La fecha del día gregoriano se deriva de la fecha hiyrí.
+La fecha del calendario gregoriano deriva de la fecha del calendario hijri.

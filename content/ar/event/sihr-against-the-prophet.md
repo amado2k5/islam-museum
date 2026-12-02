@@ -1,18 +1,19 @@
 ---
 id: event/sihr-against-the-prophet
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/sihr-against-the-prophet.md}
 ---
 
 ## القصة
-رُوي في الصحيحين أن رجلاً يهودياً من أهل المدينة — وعُرف في السيرة باسم لبيد بن الأعصم — سحر النبي حتى اشتد به الأمر {cite:sahih-al-bukhari} {cite:sahih-muslim}.
+يروي الصحيحان أن يهوديا من المدينة — ذكر في السيرة لابيد بن العسام — سحر النبي حتى ساءت حالته {cite:sahih-al-bukhari} {cite:sahih-muslim}.
 
-## الشفاء
-أخبر جبريل النبي أنه مسحور، فنزلت المعوذتان [[passage/quran-113|المعوذتان 113]] [[passage/quran-114|المعوذتان 114]] فشُفي، وأُخرج السحر من بئر تحت فراشه {cite:sahih-al-bukhari}.
+## العلاج
+قال جبرائيل للنبي إنه مسحور؛ وكشف السورتان اللجوء [[passage/quran-113|الفلق]] [[passage/quran-114|الناس]] وشفي بسرعة، واستمعت السحر من بئر تحت فراشه {cite:sahih-al-bukhari}.
 
-## الاعتراف والإخراج
-فُعِرف الساحر فاعترف، وأُخرج من المدينة {cite:sahih-muslim}، وذكرت السيرة القصة بأخبارها {cite:sira-ibn-ishaq-zakkar}.
+## الاعتراف والطرد
+تم التعرف على الساحر واعترافه، وطرد من المدينة {cite:sahih-muslim}; يروي السيرا القصة بتفاصيلها {cite:sira-ibn-ishaq-zakkar}.
 
 ## ملاحظات
-هذه من أشهر أخبار السحر في السيرة، وفيها أن السحر يقدر عليه البشر دون الجن {cite:tafsir-ibn-kathir}.
+هذا هو أشهر تقرير عن السحر في السيراه، ويظهر أن السحر يمكن أن يصنعه البشر، وليس فقط الجن {cite:tafsir-ibn-kathir}.

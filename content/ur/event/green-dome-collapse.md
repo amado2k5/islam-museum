@@ -2,11 +2,13 @@
 id: event/green-dome-collapse
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/green-dome-collapse.md}
 ---
-## خلاصہ
-سیوطی «تاریخ الخلفاء» میں ذکر کرتے ہیں کہ متقی کے زمانے میں بغداد کے شہر منصور میں «القبۃ الخضراء» گر گیا۔ یہ منصور کی تعمیر تھی، اور مآخذ اسے بغداد کا تاج اور بنو عباس کا کارنامہ کہتے ہیں {cite:tarikh-khulafa-minhaj-1434 p.608}۔
+## جائزہ
+السیوطی نے "تاریخ الخلافہ" میں ذکر کیا کہ المتتقی کے زمانے میں بغداد کے شہر المنصور میں سبز گنبد گر گیا۔ یہ المنصور نے تعمیر کیا تھا، اور ذرائع اسے بغداد کا تاج اور عباسیوں کی شان کے طور پر بیان کرتے ہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.608}
 
-اس کی بلندی اسی ذراع تھی، اور اس کے نیچے ایوان تھا جس کی لمبائی اور چوڑائی بیس ذراع تھی۔ اس کی چوٹی پر ایک گھڑسوار کا مجسمہ تھا جس کے ہاتھ میں نیزہ تھا، اور کہا جاتا تھا کہ اگر اس کا رخ کسی سمت ہو تو وہاں سے کوئی خارجی ظاہر ہوگا {cite:tarikh-khulafa-minhaj-1434 p.608}۔
+## تفصیل
+یہ اسی کیوبٹ اونچا تھا، اور اس کے نیچے ایک ہال تھا جس کا سائز بیس کیوبٹ بائی بیس تھا۔ اس کی چوٹی پر ایک نائٹ کا مجسمہ تھا جو نیزہ پکڑے ہوئے تھا، اور اگر وہ کسی سمت کی طرف دیکھے تو معلوم تھا کہ وہاں سے کوئی باہر سے آئے گا۔ {cite:tarikh-khulafa-minhaj-1434 p.608}
 
-قبے کا اوپری حصہ ایک بارش اور گرج والی رات میں گر گیا {cite:tarikh-khulafa-minhaj-1434 p.608}۔
+اس کی چوٹی بارش اور گرج کی رات میں گر گئی۔ {cite:tarikh-khulafa-minhaj-1434 p.608}

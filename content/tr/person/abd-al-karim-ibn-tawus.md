@@ -2,11 +2,12 @@
 id: person/abd-al-karim-ibn-tawus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-karim-ibn-tawus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abd-al-karim-ibn-tawus.md}
 ---
+
 ## Genel Bakış
-Abdul Kerim bin Ahmed ibn Musa, İmam soyundan gelen Tawus al-Alawi al-Hasani'nin oğludur. Al-Ha'ir'de doğmuş, Bağdat'ta büyümüş ve el-Kazimiya'da ölmüştür. Al-Zarkali, doğumunu 648 Hicri yılında, yani 1250 M.S.'ye karşılık gelir ve 693 Hicri'de (1294 M.S.{cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51} ölümünü belirtir.
+Tus al-Alawi al-Hasani'nin oğlu Abdul Kerim bin Ahmed bin Musa, İmam soyundan (On İki Şii) bir hukukçu ve alimdi; el-Zerkali tarafından böyle tanımlanmıştır. El-Hair'de doğdu, Bağdat'ta büyüdü ve el-Kazimiya'da öldü. el-Zerkali, 648 Hicri 1250 yılında doğdu ve 693 Hicri 1294 yılında öldü. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}.
 
 ## Eserleri
-Al-Zarkali, Dar Al-Kutub'da {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51} Al-Shaml, Al-Muznam fi Musannifi Al-Ulum ve Farhat Al-Ghari el yazması gibi kitaplar yazdığını belirtmiştir.
+Al-Zarkali, Dar Al-Qutb'da "Al-Shamal Al-Mansum fi Al-Musannafi Al-'Ilm" ve "Farhat Al-Ghari" adlı el yazmaları da dahil olmak üzere kitaplar yazdığını söylüyor {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}. Giriş kısa ve başka bir şey yazmıyor.

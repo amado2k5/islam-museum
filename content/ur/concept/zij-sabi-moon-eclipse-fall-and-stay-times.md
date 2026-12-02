@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-fall-and-stay-times
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moon-eclipse-fall-and-stay-times.md}
 ---
-## دقائق کو گھنٹوں میں بدلنا
-سقوط کے دقائق کو چاند کی فی گھنٹہ حرکت پر تقسیم کیا جاتا ہے تو سقوط کے گھنٹے نکلتے ہیں۔ انہیں وسط گرہن کے گھنٹوں میں سے گھٹانے سے آغاز کا وقت ملتا ہے، اور جمع کرنے سے اختتام کا۔ جہاں مکث ہو وہاں اس کے گھنٹے انہی اعداد میں جمع یا تفریق کر کے کلی گرہن کا آغاز اور اختتام طے کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion pp.152-153}
+## منٹس کو گھنٹوں میں تبدیل کریں
+خزاں کے منٹس کو چاند کی گھڑی کی حرکت سے تقسیم کیا جاتا ہے تاکہ خزاں کے گھنٹے ظاہر ہوں۔ ان گھنٹوں کو وسط گرہن سے منہا کرنے سے شروع ہونے کا وقت ملتا ہے، اور انہیں جمع کرنے سے گرہن کے اختتام کا وقت ملتا ہے۔ جب وقفہ ہوتا ہے، تو اس کے گھنٹے انہی نمبروں میں جمع یا ان سے لیے جاتے ہیں تاکہ مکمل گرہن کے آغاز اور اختتام کا تعین کیا جا سکے۔ {cite:zij-sabi-nallino-byblion pp.152-153}
 
-## حرکت کے وقت کا اثر
-متن کہتا ہے کہ یہ اوقات عمومی طور پر دیے گئے ہیں، کیونکہ چاند کا عرض آغاز اور وسط کے درمیان اور وسط اور اختتام کے درمیان بدلتا ہے۔ اس لیے اوقات کو عرض کی تبدیلی سے درست کیا جاتا ہے، اور یہ حساب دہرا کر کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion pp.152-153}
+## موشن ٹائم ایفیکٹ
+متن میں بتایا گیا ہے کہ یہ اوقات عموما دیے جاتے ہیں، جن میں چاند کی عرض بلد گرہن کے آغاز اور وسط کے درمیان اور پھر درمیانی سرے کے درمیان بدلتی رہتی ہے۔ لہٰذا، یہ اوقات عرض بلد تبدیل کر کے درست کیے جاتے ہیں، جو حساب کو دہرانے سے کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion pp.152-153}

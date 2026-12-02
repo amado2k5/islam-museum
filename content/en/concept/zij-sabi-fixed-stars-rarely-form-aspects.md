@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-fixed-stars-rarely-form-aspects
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-fixed-stars-rarely-form-aspects.md}
 ---
 ## The slowness of the fixed stars
-The wandering planets do not join the fixed stars in aspect because the fixed stars move so slowly, and aspects are not counted from the rays of a star falling on the ecliptic when the star lies at the same distance from it. The forms are looked at instead at the angles and in proximity, especially with the Sun. {cite:zij-sabi-nallino-byblion p.200}
+Wandering planets do not join fixed stars in aspect because fixed stars move very slowly, and aspects are not counted from the radii of a star falling on the ecliptic when the star is at the same distance from it. Shapes are rather observed according to angles and proximity, especially with the Sun. {cite:zij-sabi-nallino-byblion p.200}
 
-## The reckoning by proximity
-The wandering planets require knowledge of their distances from one another and of the measures of their rays on the ecliptic, according to their latitudes at births and their changes. {cite:zij-sabi-nallino-byblion p.200}
+## Settling scores by proximity
+Wandering planets require knowledge of their distances from each other and measurements of their radii on the ecliptic, according to their latitudes at birth and their changes. {cite:zij-sabi-nallino-byblion p.200}

@@ -1,14 +1,15 @@
 ---
 id: event/hakam-ibn-amr-khurasan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/hakam-ibn-amr-khurasan.md}
 ---
-## موجز
-ولى زياد [[person/al-hakam-ibn-amr|الحكم بن عمرو الغفاري]] خراسان. يصفه المصدر بأنه كان عفيفاً وله صحبة. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+تعيين زياد [[person/al-hakam-ibn-amr|الحكم بن عمرو الغفاري]] فوق خراسان. يصفه المصدر بأنه عفيف وأنه كان رفيقا. {cite:futuh-buldan-maarif-1407}
 
-## كيف وقع التعيين
-قال زياد لحاجبه فيل: ائتني بالحكم، وهو يريد الحكم بن أبي العاص الثقفي. فأتاه الحاجب بالحكم بن عمرو. فلما رآه تبرك به وقال: رجل صالح من أصحاب رسول الله، فولاه خراسان. {cite:futuh-buldan-maarif-1407}
+## كيف تم الموعد
+قال زياد لخادم الفيل: "أحضر لي الحكام"، أي الحكم بن أبي العاص الثقفي. أحضر له الخادم الحكم بن عمرو. عندما رآه زياد طلب بركته وقال: "رجل صالح بين صحابة رسول الله"، وعينه على خراسان. {cite:futuh-buldan-maarif-1407}
 
-## خاتمة
-مات الحكم بخراسان سنة 50، وكان أول من صلى من وراء النهر. وينقل المصدر أن عبد الله بن المبارك سأل رجلاً من أهل الصغانيان: أتدري من فتح بلادك؟ فقال: لا. قال: فتحها الحكم بن عمرو الغفاري. {cite:futuh-buldan-maarif-1407}
+## الخاتمة
+توفي الحكم في خراسان عام 50 ه، وكان أول من صلى خلف النهر. يروي المصدر أن عبد الله بن المبارك سأل رجلا من سغانيان: "هل تعرف من فتح أرضك؟" قال: "لا." قال: "فتحها الحكم بن عمرو الغفاري." {cite:futuh-buldan-maarif-1407}

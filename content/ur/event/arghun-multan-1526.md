@@ -2,13 +2,14 @@
 id: event/arghun-multan-1526
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/arghun-multan-1526.md}
 ---
 ## خلاصہ
-1526ء میں لنگاہوں کو ارغونوں نے — جو مغلوں سے تعاون کر رہے تھے — شکست دی اور ملتان ان کی سلطنت کا تابع بنا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+لنکن 1526 عیسوی میں آراگون کے ہاتھوں شکست کھا گئے، جس نے منگولوں کے ساتھ تعاون کیا، اور ملتان ان کے بادشاہ کا ماتحت بن گیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## مغلیہ صوبہ
-ہندو-مسلم تاریخ میں سور دور کے خاتمے کے بعد ملتان مغلیہ سلطنت کی ایک اہم صوبہ کی دارالحکومت بنا، جیسا کہ آئینِ اکبری میں مفصل ہے {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+## منگول گلاس ہاؤس
+بھارتی اسلامی تاریخ میں سور دور کے خاتمے کے بعد، ملتان مغل سلطنت میں گرین ہاؤسز کا ایک اہم دارالحکومت بن گیا، جیسا کہ عین اکبر نے اس علاقے کی تفصیل میں بیان کیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## طویل استقرار
-شہر کو مغلوں کے زیرِ سایہ استقرار کا طویل دور نصیب ہوا، یہاں تک کہ 1752ء میں احمد شاہ درانی نے بادشاہ سے لاہور اور ملتان کی صوبے چھین لیے {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+## استحکام کا دور
+مغل حکومت کے تحت شہر نے طویل عرصے تک استحکام کا تجربہ کیا، یہاں تک کہ 1752 عیسوی میں احمد شاہ الدرانی نے بادشاہ کو لاہور اور ملتان میں خفیہ زمینیں دینے پر مجبور کیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

@@ -2,17 +2,18 @@
 id: concept/lak
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/lak.md}
 ---
 
 ## ماہیت اور انتخاب
-بعض نے، یعنی بولس نے، کہا کہ یہ مر جیسی خوشبودار بوٹی کی گوند ہے اور احتیاط سے استعمال ہونی چاہیے۔ دوسروں نے اسے غلط ٹھہرایا اور کہا کہ یہ کہربا ہے۔ کسی نے کہا کہ یہی لک ہے مگر لک بہت سی خصلتوں میں کہربا کی قوت رکھتی ہے۔ محقق کا حاشیہ اسے ایک ہندی پودے کی گوند کہتا ہے {cite:canon-ibn-sina-print-v1 p.539}۔
+کچھ، خاص طور پر پاؤلس، نے کہا کہ یہ مر نما جڑی بوٹیوں کی گم ہے جس کی خوشبو میٹھی ہوتی ہے اور اسے احتیاط سے استعمال کرنا چاہیے۔ دوسروں نے اسے غلط بیان کیا اور کہا کہ یہ الیکٹرولائٹک ⁦(الیکٹرولائٹک)⁩ ہے؛ دوسروں نے کہا کہ یہ لیکر ہے لیکن کئی خصوصیات میں عنبر کی طاقت رکھتا ہے۔ مدیر کے نوٹ میں بتایا گیا ہے کہ یہ ایک بھارتی پودوں کی گم ہے {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## زینت
-شدت سے لاغر کرنے والی {cite:canon-ibn-sina-print-v1 p.539}۔
+مضبوط پتلا ہونا {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## سینہ اور سانس
-دھڑکن میں مفید ہے {cite:canon-ibn-sina-print-v1 p.539}۔
+نبض محسوس کرنے میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.539}.
 
-## نظامِ ہضم اور غذا کے اعضاء
-جگر کو فائدہ دیتی اور قوت دیتی ہے، اور یرقان، استسقا، جگر کے دردوں اور جگر کی رکاوٹوں میں مفید ہے {cite:canon-ibn-sina-print-v1 p.539}۔
+## خوراک کے اعضاء
+یہ جگر کی مدد اور مضبوطی کرتا ہے، اور یرقان، خون بہنے، جگر کے درد، اور جگر کی رکاوٹوں میں مدد دیتا ہے۔ {cite:canon-ibn-sina-print-v1 p.539}.

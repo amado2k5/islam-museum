@@ -2,9 +2,11 @@
 id: event/herat-bazaar-fitna-602
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/herat-bazaar-fitna-602.md}
 ---
-## خلاصہ
-سنہ 602ھ کے محرم میں ہرات میں عوام نے بغاوت کی۔ ابن الاثیر کے مطابق دو بازاروں، لوہاروں اور تانبے کے کاریگروں، کے درمیان فتنہ برپا ہوا {cite:kamil-ibn-al-athir p.300}۔
+## جائزہ
+محرم 602 ہجری میں ہرات کے باشندوں نے بغاوت کی۔ ابن الاثیر کے مطابق، دونوں بازاروں کے رہائشیوں، لوہاروں اور تانبے کے کاریگروں کے درمیان جھگڑا شروع ہو گیا۔ {cite:kamil-ibn-al-athir p.300}
 
-اس میں کئی لوگ قتل ہوئے، مال لوٹے گئے اور گھر ویران ہو گئے۔ شہر کا امیر انہیں روکنے نکلا تو کسی عام شخص نے اسے پتھر مار دیا۔ ہجوم اس پر ٹوٹ پڑا، اسے فیروزی محل میں لے جایا گیا، اور وہ کئی دن چھپا رہا یہاں تک کہ فتنہ ٹھنڈا ہو گیا اور وہ ظاہر ہوا {cite:kamil-ibn-al-athir p.300}۔
+## کیا ہوا
+ایک گروہ مارے گئے، جائیداد لوٹی گئی، اور گھروں کو تباہ کر دیا گیا۔ شہر کے گورنر نے ہجوم کو قابو پانے کی کوشش کی اور ایک رہائشی کو پتھر سے مارا۔ ہجوم اس کے خلاف جمع ہو گیا اور اسے فیروزی محل لے گیا، جہاں وہ کئی دن چھپ گیا یہاں تک کہ بدامنی ختم ہو گئی، پھر وہ چلا گیا۔ {cite:kamil-ibn-al-athir p.300}

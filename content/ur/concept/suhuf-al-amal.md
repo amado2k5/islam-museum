@@ -2,11 +2,12 @@
 id: concept/suhuf-al-amal
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/suhuf-al-amal.md}
 ---
 
-## خلاصہ
-صحائف اعمال کی کتابیں ہیں جو کرام کاتبین نے لکھی ہیں؛ قیامت کے دن کھولی جائیں گی اور ہر نفس کو اپنی کتاب دی جائے گی {cite:tafsir-ibn-kathir}۔
+## جائزہ
+اسکرولز ان کارناموں کا ریکارڈ ہیں جو اعلیٰ کاتبوں نے اس دن رکھے ہوتے ہیں جب وہ شائع ہوتے ہیں اور ہر روح کو اس کا ریکارڈ دیا جاتا ہے {cite:tafsir-ibn-kathir}.
 
 ## نصوص میں
-قرآن کتاب دینے کی صورتیں بیان کرتا ہے: دائیں ہاتھ میں — آسان حساب اور اہل کی طرف خوشی سے واپسی [[passage/quran-84-7|سورۃ انشقاق کی آیات]]؛ بائیں ہاتھ یا پیٹھ کے پیچھے — تباہی کی پکار اور بھڑکتی آگ [[passage/quran-84-10|اگلی آیات]]؛ اور قیامت کے دن ہر شخص کا اپنا نامۂ اعمال پڑھنا اور خود اپنا حساب لینے والا ہونا کے بارے میں [[passage/quran-17-14|کتاب پڑھنے کی آیت]] {cite:tafsir-ibn-kathir}۔ حدیث میں مومن پہلے اپنی کتاب میں لکھی بات سے انکار کرتا ہے پھر مان لیتا ہے {cite:sahih-al-bukhari}۔
+قرآن میں ریکارڈ لینے کے طریقے ذکر کیے گئے ہیں: دائیں ہاتھ میں، آسان حساب کرنا، اور خوشی سے واپسی [[passage/quran-84-7|سورۃ الانشقاق کی آیات]]; بائیں یا پیچھے، تباہی اور آگ کی چیخ [[passage/quran-84-10|مندرجہ ذیل]]; اور یہ آیت ہر اس شخص کے بارے میں ہے جو اپنا ریکارڈ پڑھتا ہے اور دن میں خود گنتا ہے [[passage/quran-17-14|وہ کلپ جو ریکارڈ پڑھتا ہے]] {cite:tafsir-ibn-kathir}. حدیث میں، مومن پہلے اپنے ریکارڈ سے انکار کرتا ہے، پھر اسے تسلیم کرتا ہے {cite:sahih-al-bukhari}.

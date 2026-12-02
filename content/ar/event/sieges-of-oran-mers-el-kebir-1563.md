@@ -1,14 +1,15 @@
 ---
 id: event/sieges-of-oran-mers-el-kebir-1563
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/sieges-of-oran-mers-el-kebir-1563.md}
 ---
 ## موجز
-حصار حسن بن خير الدين لوهران والمرسى الكبير سنة ٩٧١هـ/١٥٦٣م {cite:dawlat-uthmaniyya-salabi p. 250-251}.
+حصار وهران ومرس الكبير على يد حسن بن خير الدين، 971/1563 {cite:dawlat-uthmaniyya-salabi p. 250-251}.
 
 ## الجيش والقاعدة
-خرج [[person/hasan-ibn-khayr-al-din|حسن]] من الجزائر بخمسة عشر ألف رماة بندقية وألف فارس صباحي تحت أمرة [[person/ahmad-muqran-al-zawawi|أحمد مقران]] واثني عشر ألفاً من زواوة وبني عباس، ونقل الأسطول المؤن إلى مستغانم قاعدة العمليات؛ وضرب الحصار في ١٣ أبريل {cite:dawlat-uthmaniyya-salabi p. 250}.
+حسن [[person/hasan-ibn-khayr-al-din|حسن]] غادرت الجزائر مع خمسة عشر ألف فارس من البنادق، وألف فارس من السيباهي تحت قيادة [[person/ahmad-muqran-al-zawawi|أحمد مقران]]، واثنا عشر ألفا من الزواوة وبني عباس؛ كان الأسطول ينقل المؤن إلى قاعدة مستغانم؛ بدأ حصار المدن في 13 أبريل {cite:dawlat-uthmaniyya-salabi p. 250}.
 
 ## رفع الحصار
-توالت النجدات الأسبانية والبرتغالية استجابة لنداء الحاكم متخذة من مالطة مركز تجمع، وكان البيلربك على بعد ست مراحل، فرفع حسن الحصار قبل وصول المزيد {cite:dawlat-uthmaniyya-salabi p. 250-251}.
+استمرت التعزيزات الإسبانية والبرتغالية في التدفق إلى مالطا استجابة لنداء الحاكم، بينما كان بايلربي على بعد ستة ملاعب؛ رفع حسن الحصار قبل وصول بقية القوات {cite:dawlat-uthmaniyya-salabi p. 250-251}.

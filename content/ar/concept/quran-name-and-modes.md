@@ -1,11 +1,12 @@
 ---
 id: concept/quran-name-and-modes
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/quran-name-and-modes.md}
 ---
 ## موجز
-يذكر محمد متولي الشعراوي أن «قرآن» مصدر من قرأ، فيدل الاسم على التلاوة، وأن الله سماه كتاباً فيدل على الكتابة. فللقرآن وسيلتان لحفظه وتلاوته: يُحفظ في الصدور ويُسجَّل في السطور. {cite:tafsir-sharawi-khawatir-scan p.14}
+يشير محمد مطولي الشعروي إلى أن "القرآن" اسم لفظي مشتق من جذر القراءة ⁦(القراءة)⁩، لذا يشير الاسم إلى التلاوة، بينما يسميه الله كتابا يشير إلى الكتابة. لذلك للقرآن طريقتان للحفظ والتلاوة: يحفظ في القلب ويسجل في أسطر. {cite:tafsir-sharawi-khawatir-scan p.14}
 
-## رأي المؤلف
-هذا الفرق اللغوي من عرض الشعراوي، وينسب إليه هنا. لم يرتب عليه حكماً فقهياً، ولم تُقارن بعد بتفسيرات أهل اللغة وعلوم القرآن.
+## مراجعة المؤلف
+هذا التمييز اللغوي هو تمييز الشعاري، الذي ينسب إليه هنا. لم يستخلص منه أي قرار قانوني، ولم يقارن بعد بالوجهات المعجمية لأعمال أخرى في علوم القرآن.

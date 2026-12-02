@@ -2,10 +2,11 @@
 id: event/arslan-arghun-killed-490
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/arslan-arghun-killed-490.md}
 ---
 ## خلاصہ
-سنہ 490ھ میں ارسلان ارغون بن سلطان ألب ارسلان، جو مرو، بلخ، نیشاپور اور ترمذ کے صاحب تھے، اپنے ایک غلام کے ہاتھوں دامغان میں قتل ہوئے۔ {cite:shadharat-dhahab p. 394}
+490 ہجری میں، سلطان الپ ارسلان کے بیٹے اور مرو، بلخ، نشاپور اور رمز کے گورنر ارسلان ارگون کو اپنے ایک غلام نے دامغان میں قتل کر دیا {cite:shadharat-dhahab p. 394}.
 
 ## نتائج
-بر کیارق نے اپنے بھائی سنجر کے ساتھ لشکر ان کے چچا سے لڑنے کے لیے تیار کیا تھا، تو انہیں ان کے قتل کی خبر ملی، تو بر کیارق نے بغیر لڑائی کے نیشاپور اور بلخ پر قبضہ کیا، اور سمرقند میں ان کے لیے خطبہ دیا گیا۔ انہوں نے خراسان پر سنجر کو خلیفہ بنایا، اور خوارزم پر محمد بن انشتکین کو مقرر کیا جو امیر میکائیل السلجوقی کے غلام تھے، تو انہیں خوارزمشاہ کا لقب دیا گیا۔ {cite:shadharat-dhahab p. 394-395}
+برکیارک نے اپنے بھائی سنجر کی قیادت میں ایک فوج بھیجی تاکہ ان کے چچا سے لڑ سکے۔ جب قتل کی خبر پہنچی تو برکیار نے بغیر لڑائی کے نیشاپور اور بلخ پر قبضہ کر لیا اور سمرقند میں اس کے سامنے خطبہ دیا۔ سنجر کو خراسان کا انچارج سونپا گیا۔ محمد ابن انوشتاکن، شہزادہ میخائل سلجوق کے آزاد کنندہ، خوارزم مقرر کیے گئے اور انہیں خوارزم شاہ کا خطاب دیا گیا {cite:shadharat-dhahab p. 394-395}.

@@ -2,14 +2,14 @@
 id: event/arghun-multan-1526
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/arghun-multan-1526.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/arghun-multan-1526.md}
 ---
 ## Özet
-Lankalılar, 1526 yılında Moğollarla işbirliği yapan Aragonlar tarafından yenildi ve Multan onların kralının vasalı oldu {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+Lankalılar, 1526 yılında Moğollarla işbirliği yapan Aragon tarafından yenildi ve Multan, krallarının vasalı oldu {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## Babür serası
-İslam Hindistan tarihinde Sur döneminin çöküşünden sonra, Multan, Ayn Akbari'nin bölgeleri tanımladığı {cite:encyclopaedia-of-islam-2 vol. 7 p. 603} ayrıntılı olarak Babür İmparatorluğu'nun önemli bir serasının başkenti olmuştur.
+## Moğol Cam Evi
+Hindistan İslam tarihinde Sur döneminin çöküşünden sonra, Multan Babür İmparatorluğu'nda önemli bir sera serası başkenti haline geldi; Ain Akbar'ın bölgeyi tanımladığı gibi. {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
 ## İstikrar Dönemi
-Şehir, Moğollar döneminde uzun bir istikrar dönemi yaşadı; ta ki 1752 yılında Ahmed Şah el-Durrani, imparatoru Lahor ve Multan alt kuvvetlerinden vazgeçmeye zorlayana kadar {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+Şehir, 1752 yılında Ahmed Şah el-Durrani'nin imparatoru Lahor ve Multan'daki gizli toprakları devretmeye zorlamasına kadar Babür yönetimi altında uzun bir istikrar dönemi yaşadı {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

@@ -1,11 +1,12 @@
 ---
 id: person/abd-al-qadir-al-sabki
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-qadir-al-sabki.md}
 ---
-## موجز
-عبد القادر السبكي المصري المجذوب؛ قال في الكواكب: كان مجذوباً ثم أفاق في آخر عمره وصار يصلي ويقرأ كل يوم ختمة مع بقاء أحواله من الكشف والرؤى، وهو راكب حارته يسوقها على الماء أيام وفاء النيل. {cite:shadharat-dhahab p. 326-327}
+## نظرة عامة
+عبد القادر السبكي من مصر، المجدوب؛ يقول الكواكب إنه كان مفتونا، ثم عاد إلى وعيه في سنواته الأخيرة وبدأ يصلي ويكمل خاتما كاملا كل يوم بينما بقيت حالات الكشف والرؤى — وهو قارب حيه، ينقلها عبر الماء في أيام امتلاء النيل. {cite:shadharat-dhahab p. 326-327}
 
 ## خدمته
-وكان يخدم الأرامل ويشتري لهن الحوائج ويضع كل ما يشتريه في إناء واحد من زيت وشيرج وعسل ورب وغير ذلك ثم يعطي كل واحدة حاجتها من غير اختلاط؛ وكان تارة يلبس زي الجند وتارة زي الريافة وتارة زي الفقراء، وكان يعتب من ينكر عليه؛ مات في جمادى الآخرة. {cite:shadharat-dhahab p. 326-327}
+كان يخدم الأرامل، يشتري لهن احتياجاتهن ويضع كل ما يشتريه في وعاء واحد — زيت، زيت السمسم، عسل، تمر مضغوط وما شابه — ثم يعطي كل واحدة منها ما تحتاجه دون خلط؛ الآن سيرتدي ملابس الجنود، ثم ملابس أبناء الوطن، ثم ملابس الفقراء، ويوبخ من يوبمه. توفي في جمادا الثانية. {cite:shadharat-dhahab p. 326-327}

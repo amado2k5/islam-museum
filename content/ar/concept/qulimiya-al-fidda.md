@@ -1,17 +1,19 @@
 ---
 id: concept/qulimiya-al-fidda
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/qulimiya-al-fidda.md}
 ---
 
 ## الماهية
-قد يتخذ القليميا من الذهب والفضة، وقد يتخذ من النحاس ومن المارقشيتا، وهو ثفل يعلو السبك أو دخان، والذي يرسب منه صفائحي {cite:canon-ibn-sina-print-v1 p.651}
+يمكن صنع القليمية من الذهب والفضة، ويمكن أن تصنع من النحاس والمرقشة؛ وهي حطام يرتفع فوق الحديد المصبوب، أو الدخان، وما هو عليه على شكل صفيحة {cite:canon-ibn-sina-print-v1 p.651}
 
 ## الطبع
-قريب من قليميا الذهب وأبرد {cite:canon-ibn-sina-print-v1 p.651}
+بالقرب من القليمية الذهبية، وأكثر برودة {cite:canon-ibn-sina-print-v1 p.651}
 
 ## الأفعال والخواص
-فيه تجفيف وجلاء باعتدال بلا لذع، وخصوصا المغسول منه، وهو أصلح في المراهم، وتجفيفه وجلاؤه في الأبدان المعتدلة دون الصلبة اللحم {cite:canon-ibn-sina-print-v1 p.651}
+له جفاف وإطلاقات معتدلة دون إلحام، خاصة الشكل المغسول الذي يكون أفضل في المراهم؛ يعمل تجفيفه وتنظيفه على أجسام متوسطة الحجم، وليس على الأعضاء الصلبة {cite:canon-ibn-sina-print-v1 p.651}.
 
 ## الجراح والقروح
-ينفع من الجرب والقروح العسرة والرطبة في المراهم ذرورا {cite:canon-ibn-sina-print-v1 p.651}
+يخفف الحكة والقرح العنيدة والرطبة، في المراهم المرشوشة {cite:canon-ibn-sina-print-v1 p.651}

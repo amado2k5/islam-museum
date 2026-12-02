@@ -2,16 +2,16 @@
 id: concept/kawkandam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/kawkandam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/kawkandam.md}
 ---
 
-## Doğa, Seçim ve Karakter
-Kül ve kil gibi hafif bir şeydir; Rakka'da 'Khara' al-Hamam', Bağdat'ta ise 'Joz Jandam' olarak adlandırılır. En iyisi Barbari'dir, ancak ruqy'si zayıftır. Mizaç: Baştan sıcak ve nemlidir, biraz soğuduğu ama sert olmadığı söylenir. Dipnotta 'khara' al-hamam olarak adlandırılır. {cite:canon-ibn-sina-print-v1 p.525}
+## Doğa, Seçim ve Mizaç
+Likeni andıran hafif ve topraksı bir şey; Rakka'da güvercin gübresi, Bağdat'ta ise Jandam'ın bir dilimi olarak adlandırılır. En iyisi Amazigh tipidir; Raqa tipi zayıftır. Doğası: sıcak ve nemli, birinci derece, ancak bazıları biraz soğuduğunu söyler, bu da çok stabil değildir. Editörün notu, güvercin gübresi adıdır. {cite:canon-ibn-sina-print-v1 p.525}
 
-## Özellikler ve Dekorasyonlar
-Kurur ve kanı kestiği iddia edilen sperm içerir. Kitapta bahsedilen özellikleri arasında bal ve su ile hazırlanması, yöntemi ve içerikleri kalmıştır. Süsleme: Çok yağlıdır. {cite:canon-ibn-sina-print-v1 p.526}
+## Özellikler ve kozmetik kullanım
+Kurur; temel bir özelliği vardır ve kanı kestiği söylenir. Kitapta bal ve su ile hazırlanır, ancak bu hapların yöntemi ve miktarları bilinmemektedir. Kozmetik kullanım: Çok kilo artırıcı. {cite:canon-ibn-sina-print-v1 p.526}
 
 ## Shake üyeleri (başlıklı Transfer, Kurucu Kararnamesi Üzerine Yorum)
-Meniyi artırır. {cite:canon-ibn-sina-print-v1 p.526}
+Dışkı listesinde olan organlar (kurucunun yargısı için saklanan kitap listesi olarak adlandırılır): Kitapta spermi artırdıkları belirtiliyor. {cite:canon-ibn-sina-print-v1 p.526}
 

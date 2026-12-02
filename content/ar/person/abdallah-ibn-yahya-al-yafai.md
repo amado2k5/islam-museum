@@ -1,11 +1,12 @@
 ---
 id: person/abdallah-ibn-yahya-al-yafai
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abdallah-ibn-yahya-al-yafai.md}
 ---
-## موجز
-الإمام العلامة عبد الله بن يحيى اليافعي؛ مات مدرس سبتة، وقد رُوّع عليه خافق باليمن وذاك صاحب البيان يحبه وحضر منازعته يوم مات؛ روى أن أناساً وقعوا عليه في طريق فضربوه بالسيوف فلم تقطع سيوفهم، فسئل عن ذلك فقال: كنت أقرأ سورة يس. {cite:shadharat-dhahab p. 646-647}
+## نظرة عامة
+الإمام العالم عبد الله بن يحيى اليفاعي؛ توفي معلما لسبتة. حاول أحدهم إخافته في طريق اليمن — فكان مؤلف البيان يحبه وكان حاضرا في عذابه يوم وفاته. روى أن رجالا هاجموه في طريق وضربوه بالسيوف، ولم تقطع سيوفهم؛ وعندما سأل، قال: "كنت أتلو سورة ياسين." {cite:shadharat-dhahab p. 646-647}
 
-## تصانيفه
-وصنف كتاب التعريف في الفقه، وكان يقوم بكفايته وما يحتاج إليه رجل من مشايخ بني يحيى من يافع؛ ترجمته في أخبار سنة ثلاث وخمسين وخمسمائة. {cite:shadharat-dhahab p. 646-647}
+## أعماله
+ألف كتاب التفسير في فقه؛ وقد دعمه وقدم له أحد شيوخ بني يحيى اليافي. وترجامه مذكور في سجلات عام 553. {cite:shadharat-dhahab p. 646-647}

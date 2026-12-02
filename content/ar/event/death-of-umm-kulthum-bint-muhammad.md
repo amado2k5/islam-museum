@@ -1,15 +1,16 @@
 ---
 id: event/death-of-umm-kulthum-bint-muhammad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/death-of-umm-kulthum-bint-muhammad.md}
 ---
 
 ## موجز
-توفيت [[person/umm-kulthum-bint-muhammad|أم كلثوم]] بنت النبي زوج [[person/uthman-ibn-affan|عثمان بن عفان]] سنة 9هـ {cite:mubarakpuri-raheeq ص439}.
+[[person/umm-kulthum-bint-muhammad|أوم كولثوم]]، ابنة النبي وزوجة [[person/uthman-ibn-affan|عثمان بن عفان]]، توفي في عام 9 ه {cite:mubarakpuri-raheeq p. 439}.
 
 ## ذو النورين
-حزن عليها النبي حزناً شديداً وقال لعثمان: «لو كانت عندي ثالثة لزوجتكها»؛ وكان عثمان قد تزوّج قبلها أختها رقية، ولذلك لُقّب بذي النورين {cite:mubarakpuri-raheeq ص439}.
+حزن النبي بشدة على وفاته وقال لعثمان: "لو كان لدي زوجة ثالثة، لكنت أعطيتها لك." كان عثمان قد تزوج أخته رقية قبلها—وهذا يفسر لقبه ذو النورين، "النورين". {cite:mubarakpuri-raheeq p. 439}.
 
-## للزوار الصغار
-توفيت ابنة النبي أم كلثوم فحزن عليها حزناً شديداً، وكان زوجها عثمان قد زُوِّج قبلها أختها، فسمّي ذا النورين.
+## للزوار الشباب
+توفيت ابنة النبي، أم كلثوم، وحزن عليها بشدة. كان زوجها عثمان قد تزوج أختها من قبل، ولهذا السبب لقب ب "الذي له نوران".

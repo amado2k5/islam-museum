@@ -1,11 +1,12 @@
 ---
 id: event/spider-web-at-ghar-thawr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/spider-web-at-ghar-thawr.md}
 ---
 ## موجز
-نقل ابن حجر، في ترجمة كرز بن علقمة الخزاعي، عن عروة بن الزبير أن كرزاً قفا أثر النبي وأبي بكر حتى انتهى إلى غار ثور، فرأى نسج العنكبوت على بابه، فقال: إلى ههنا انتهى أثره، ثم لا أدري أخذ يميناً أو شمالاً أو صعد الجبل {cite:ibn-hajar-isaba p.304}.
+ابن حجر، في سيرة كورز بن القامة الخزاعي، يذكر أن عروة بن الزبير قال إن كورز سار على خطى النبي وأبو بكر إلى كهف الثور، حيث رأى شبكة عنكبوت تغطي المدخل، ثم قال: "هنا ينتهي الطريق؛ لا أعرف إن كانوا قد سلكوا الطريق الأيمن، أو اليسار، أم صعدوا الجبل {cite:ibn-hajar-isaba p.304}. »
 
-## السياق
-هذه رواية نقلها متأخرون عن الصحابة؛ والبيان المبكر لليالي الثلاث في الغار موجود في event/ghar-thawr.
+## الخلفية
+هذه قصة تناقلها رواة لاحقون؛ الرواية الأولية عن الليالي الثلاث التي قضوها في الكهف موجودة في الحدث/غارثور.

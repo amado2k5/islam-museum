@@ -1,20 +1,22 @@
 ---
 id: concept/luab-tibb
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/luab-tibb.md}
 ---
 
 ## الأفعال والخواص
-يختلف بحسب الأنواع، وبحسب أمزجة الأشخاص، وقوته بالجملة منضجة محللة {cite:canon-ibn-sina-print-v1 p.546}.
+يختلف حسب النوع والطباع، وقوته الإجمالية هي النضج والذوبان {cite:canon-ibn-sina-print-v1 p.546}.
 
 ## الزينة
-يجلو الكلف والنمش والدم الميت {cite:canon-ibn-sina-print-v1 p.546}.
+تزيل النمش، والبقع الجلدية، والدم المقضوم تحت الجلد {cite:canon-ibn-sina-print-v1 p.546}.
 
 ## الجراح والقروح
-تدلك القوابي بلعاب الإنسان الصائم والكافور {cite:canon-ibn-sina-print-v1 p.546}.
+تفرك السعفة بلعاب الصائم والكافور {cite:canon-ibn-sina-print-v1 p.546}.
 
 ## أعضاء الرأس
-لعاب الصائم إذا قطر في الأذن المتأذية من الدود قتلها وأخرجها من الساعة {cite:canon-ibn-sina-print-v1 p.546}.
+لعاب الشخص الصائم، الذي يوضع في أذن تعاني من الديدان، يقتله ويطرده فورا {cite:canon-ibn-sina-print-v1 p.546}.
 
 ## السموم
-يقاوم اللعاب السموم، وإذا تفل الصائم على العقرب مراراً ماتت {cite:canon-ibn-sina-print-v1 p.546}.
+اللعاب يقاوم السموم، وإذا بصق شخص صائم مرارا على عقرب، يموت {cite:canon-ibn-sina-print-v1 p.546}.

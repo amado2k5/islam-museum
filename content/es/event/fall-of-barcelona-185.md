@@ -2,11 +2,11 @@
 id: event/fall-of-barcelona-185
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/fall-of-barcelona-185.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/fall-of-barcelona-185.md}
 ---
 ## Visión general
-Al-Maqqari refiere que durante la discordia entre al-Hakam ibn Hisham y sus tíos, los francos pusieron la mira en Barcelona y la tomaron en 185 H. {cite:nafh-tib-maqqari p. 375}
+Al-Maqqari informa que, durante los disturbios entre al-Hakam ibn Hisham y sus tíos, los francos atacaron Barcelona y la conquistaron en 185 H. {cite:nafh-tib-maqqari p. 375}
 
-## El relato
-Los ejércitos de los musulmanes tardaron en llegar a la zona. Al-Hakam envió los ejércitos con el chambelán Abd al-Karim ibn Mughith a la tierra de los gallegos, y allí infligieron grandes pérdidas. El enemigo se les adelantó hacia los desfiladeros, pero él regresó en orden de batalla, los derrotó y salió victorioso. {cite:nafh-tib-maqqari p. 375}
+## La historia
+Los ejércitos musulmanes llegaron tarde a la región. Al-Hakam envió estos ejércitos, bajo el mando del chambelán Abd al-Karim ibn Mughith, a la tierra de los gallegos, donde infligieron grandes pérdidas al enemigo. Sin embargo, el enemigo logró posicionarse en los estrechos pasos frente a ellos, pero Al-Hakam reorganizó sus tropas, obtuvo la victoria y empujó al enemigo hacia atrás. {cite:nafh-tib-maqqari p. 375}

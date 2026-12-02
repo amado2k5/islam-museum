@@ -1,13 +1,14 @@
 ---
 id: event/wadi-salit-massacre-240
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/wadi-salit-massacre-240.md}
 ---
-## موجز
-وقعة وادي سليطة نحو سنة 240هـ، التقى فيها الأمير [[person/muhammad-i-andalusi|محمد بن عبد الرحمن]] أهل [[place/tulaytula|طليطلة]] ومن استنجدوا بهم من ملكي جليقية والبشكنس. {cite:nafh-tib-maqqari p.386}
+## نظرة عامة
+معركة وادي صاليت، حوالي عام 240 ه، والتي شارك فيها الأمير [[person/muhammad-i-andalusi|محمد بن عبد الرحمن]] التقى بشعب [[place/tulaytula|طليطلة]] والملكين من غاليسيا والفاسكون الذين استدعوا للمساعدة. {cite:nafh-tib-maqqari p.386}
 
 ## ما جرى
-كان أهل طليطلة قد ثاروا حين تولى الأمير الإمارة سنة 238هـ، واستعانوا بصاحب جليقية سنة 240هـ. {cite:nafh-tib-maqqari p.386 n.3}
+تمرد شعب طليطلة عندما تولى الأمير القيادة في عام 238 ه، وطلبوا مساعدة سيد غاليسيا في عام 240 ه. {cite:nafh-tib-maqqari p.386 n.3}
 
-لقيهم الأمير على وادي سليطة وقد أكمن لهم، فأوقع بهم. وبلغ عدد القتلى من أهل طليطلة والمشركين عشرين ألفاً، بحسب المقري. {cite:nafh-tib-maqqari p.386}
+التقى بهم الأمير في وادي صاليت، حيث نصب لهم كمينا وألحق بهم هزيمة. بلغ عدد القتلى من شعب طليطلة وحلفائهم عشرين ألفا، بحسب المقاري. {cite:nafh-tib-maqqari p.386}

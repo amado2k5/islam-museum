@@ -2,14 +2,14 @@
 id: group/lawata
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/group/lawata.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/group/lawata.md}
 ---
-## Ringkasan
-Luwata adalah suku Berber yang menetap di tanah Cyrenaica, menurut al-Baladhuri. {cite:futuh-buldan-maarif-1407} Lihat [[event/sulh-barqa|Perjanjian Cyrenaica]].
+## Ikhtisar
+Sodomi adalah suku Berber, sebuah bangsa yang bersekutu di tanah Barqa, menurut Baladori. {cite:futuh-buldan-maarif-1407} lihat [[event/sulh-barqa|Perjanjian Barqa]].
 
-## Kondisi Amr ibn al-Aas
-[[person/amr-ibn-al-as|Amr ibn al-As]] menulis dalam kondisinya kepada mereka: "Kalian harus menjual putra dan wanita kalian dengan hutang jizya." Al-Layth ibn Sa'd berkata: Jika mereka budak, itu tidak diperbolehkan bagi mereka. {cite:futuh-buldan-maarif-1407}
+## Negara Amr ibn al-As
+[[person/amr-ibn-al-as|Amr ibn al-As]] Ia menulis dalam pernyataan mereka: "Kalian harus menjual putra dan istri kalian sebagai pembayaran pajak hak pilih yang terhutang kepada kalian." Al-Layth ibn Sa'd menyatakan: "Bahkan jika mereka adalah budak, itu tidak akan sah bagi mereka." {cite:futuh-buldan-maarif-1407}
 
 ## Pada masa pemerintahan Umar bin Abdulaziz
-Umar ibn Abd al-Aziz menulis dalam Al-Lawatiyyah bahwa siapa pun yang memiliki Lawatiyah harus mengusulkannya kepada ayahnya atau mengembalikannya kepada keluarganya. {cite:futuh-buldan-maarif-1407}
+Umar ibn Abd al-Aziz menulis tentang wanita yang memiliki wanita lesbian yang harus meminta ayahnya atau mengembalikannya kepada bangsanya. {cite:futuh-buldan-maarif-1407}

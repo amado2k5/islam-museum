@@ -2,14 +2,15 @@
 id: event/tahlil-shield-from-shaytan
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/tahlil-shield-from-shaytan.md}
 ---
 
 ## کہانی
-موطأ ابو ہریرہ سے روایت کرتے ہیں کہ نبی نے خبر دی کہ جو شخص دن میں سو بار کہے «لا الہ الا اللہ وحدہ لا شریک لہ، وتک ملکہ وتک حمد، اور وہ ہر چیز پر قادر ہے» — یہ اس کے لیے اس دن شام تک شیطان سے تحفظ بن جاتا ہے؛ اس سے بہتر کوئی نہیں لایا سوائے اس کے جس نے اس سے زیادہ عمل کیا {cite:muwatta-maruf-1997} [[passage/muwatta-1-560|موطأ 560]]۔
+الموطہ ابو ہریرہ سے روایت کرتے ہیں کہ نبی نے فرمایا: جو کوئی دن میں سو بار فرمائے: "اللہ کے سوا کوئی معبود نہیں، کیونکہ بادشاہی اس کی ہے، اور سب کچھ کرنے والا اس کا جلال ہے"، تو اس دن شام تک شیطان کے خلاف قلعہ ہوگا؛ اس سے بہتر کچھ نہیں ملے گا سوائے اس کے کہ وہ زیادہ کرے {cite:muwatta-maruf-1997} [[passage/muwatta-1-560|موآتا 560]].
 
-## مطلب
-اس حدیث میں ہے کہ ذکر اپنے مقرر کو شیطان سے محفوظ کرتا ہے؛ بار بار کی تہلیل روزانہ کا قلعہ ہے جو اس کی وسوسے روکتی ہے {cite:muwatta-maruf-1997}۔
+## معنی
+اس حدیث میں، یاد دہانی اپنے ساتھی کو شیطان کے خلاف مضبوط کرتی ہے؛ جہاں تک بار بار ورد کرنے کا تعلق ہے، یہ روزانہ کا قلعہ ہے جو اپنی سرگوشی چھپاتا ہے {cite:muwatta-maruf-1997}.
 
 ## نوٹس
-سنن میں شیطانوں سے حفاظت کی روایات میں سے؛ یہ براؤزر اسے شیطانوں کے سیکشن میں دکھاتا ہے {cite:muwatta-maruf-1997}۔
+سال بھر میں شیطانوں کے خلاف استثنیٰ پر مبنی متون میں، یہ براؤزر اسے شیطانوں کے سیکشن میں دکھاتا ہے۔ {cite:muwatta-maruf-1997}.

@@ -1,17 +1,19 @@
 ---
 id: concept/tin-al-karm
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tin-al-karm.md}
 ---
 
-## الماهية والاختيار
-قال ديسقوريدوس إن هذا الطين قد يكون بأرض الشام، وهو أسود شبيه بالفحم المتخذ من خشب الأرز، وفيه قطع متساوية الصقالة. ويختار منه الأسود، أما الأبيض الرمادي الذي لا يذوب في الماء والدهن إذا سُحق فهو رديء. {cite:canon-ibn-sina-print-v1 p.505}
+## الطبيعة والاختيار
+يقول ديوسكوريدس إن هذه الأرض قد توجد في أرض سوريا. إنها سوداء، مثل الفحم أو خشب الأرز، وبعض القطع ناعمة. ينصح الكتاب باختيار النوع الأسود؛ النوع الرمادي الأبيض الذي لا يذوب في الماء أو الزيت عندما يكون الطحون فقيرا. {cite:canon-ibn-sina-print-v1 p.505}
 
 ## الخواص
-يجفف تجفيفاً غير بعيد عن اللذع، وفيه أدنى تحليل، وفيه قوة مبردة. {cite:canon-ibn-sina-print-v1 p.505}
+يجف بدون إلهام كبير، وله طاقة ذوبان بسيطة، وطاقة تبريد. {cite:canon-ibn-sina-print-v1 p.505}
 
-## الزينة
-تدخل في الأكحال التي تنبت الأشعار، وفي صبغ الشعر والحاجب. {cite:canon-ibn-sina-print-v1 p.505}
+## الزخرفة
+يوضع في مراهم للعيون التي يقول الكتاب إنها تجعل الشعر ينمو، وفي أصباغ للشعر والحواجب. {cite:canon-ibn-sina-print-v1 p.505}
 
 ## أعضاء النفض
-وقد يُلطّخ به الكرم حتى ينتدي نبات ورقه وأغصانه، وذلك ليقتل الدود. وإذا شُرب منه يقتل الدود والحيات في الأمعاء. {cite:canon-ibn-sina-print-v1 p.505}
+يتم تلطخ الكرمة بها حتى تبدأ أوراقها وفروعها، لقتل الديدان. يقول الكتاب إنه يؤخذ عن طريق الفم، ويقتل الديدان والثعابين في الأمعاء. {cite:canon-ibn-sina-print-v1 p.505}

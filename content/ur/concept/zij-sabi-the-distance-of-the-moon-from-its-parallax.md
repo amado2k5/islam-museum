@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-distance-of-the-moon-from-its-parallax
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-the-distance-of-the-moon-from-its-parallax.md}
 ---
 ## خلاصہ
-چالیسویں باب میں البتانی بتاتے ہیں کہ دائرۂ ارتفاع میں اختلافِ منظر معلوم ہو تو اس سے چاند کا زمین سے فاصلہ کیسے نکلے، خواہ رصد سے ہو یا جداول سے؛ جداول سے لیا جائے تو چاند کے طول اور عرض کا اختلافِ منظر سورج کے اختلافِ منظر پر بڑھایا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.127}۔
+باب چالیس میں، الباطانی چاند کے زمین سے اس کے بلندی کے دائرے میں فرق تک فاصلے کا تعین کرنے کا طریقہ فراہم کرتے ہیں، جب یہ تضاد مشاہدے یا جدولوں سے سمجھا جائے: چاند کی طول بلد اور عرض البلد میں فرق جدولوں سے سورج کے فرق میں شامل ہو جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.127}.
 
-## زمین کا نصف قطر اکائی
-زمین کے نصف قطر کو ایک جزو مانا جاتا ہے، تو فاصلہ انہی اجزاء میں نکلتا ہے؛ پہلے مرکز سے گنا جاتا ہے، پھر نصف قطر گھٹایا جاتا ہے تاکہ زمین کی سطح سے فاصلہ معلوم ہو۔ {cite:zij-sabi-nallino-byblion p.128}۔
+## زمین کا رداس ایک اکائی کے طور پر
+زمین کا رداس ایک حصہ کے طور پر لیا جاتا ہے، اس لیے فاصلہ ان حصوں میں حساب کیا جاتا ہے؛ پہلے یہ زمین کے مرکز سے حساب کیا جاتا ہے، پھر رداس کو ہٹا کر زمین کی سطح سے فاصلے تک پہنچایا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.128}.

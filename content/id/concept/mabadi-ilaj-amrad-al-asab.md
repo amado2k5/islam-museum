@@ -2,12 +2,12 @@
 id: concept/mabadi-ilaj-amrad-al-asab
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/mabadi-ilaj-amrad-al-asab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/mabadi-ilaj-amrad-al-asab.md}
 ---
 
-## Pemurnian Saraf
-Pengobatan ini berfokus pada pemurnian saraf dan perubahan suasana hati; yang paling banyak perlu dikeluarkan sepenuhnya adalah zat dingin, yang muntahnya adalah obat kuat (namanya tidak disebutkan), dan muntah ringan meliputi mandi kering dan olahraga sedang {cite:canon-ibn-sina-print-v2 p.135}.
+## Pembersihan saraf
+Pengobatan terdiri dari memurnikan saraf dan mengubah kebiasaannya; yang harus sepenuhnya dihilangkan adalah zat dingin, yang zat memabukkannya adalah narkotika kuat (namanya tidak disebutkan), sementara sumber ringan untuk menghilangkan saraf meliputi mandi kering dan olahraga sedang {cite:canon-ibn-sina-print-v2 p.135}
 
-## Pergantian Suasana dengan Olahraga
-Olahraga setelah pembersihan adalah perubahan suasana hati terbaik untuk setiap organ sesuai kebutuhannya, dan harus dimulai dengan lembut serta secara bertahap meningkat hingga kekuatan sedang {cite:canon-ibn-sina-print-v2 p.135}
+## Mengubah suasana hati melalui olahraga
+Olahraga setelah pembersihan adalah perubahan temperamen terbaik; setiap anggota memiliki temperamen sendiri; Anda harus mulai dengan yang lebih lembut dan secara bertahap beralih ke sesuatu dengan kekuatan sedang {cite:canon-ibn-sina-print-v2 p.135}

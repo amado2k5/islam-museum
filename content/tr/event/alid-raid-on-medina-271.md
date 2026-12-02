@@ -2,14 +2,14 @@
 id: event/alid-raid-on-medina-271
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/alid-raid-on-medina-271.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/alid-raid-on-medina-271.md}
 ---
-## Özet
-271 Hicri yılının ilk Sefer gününde, El-Hasan bin Cafer el-Alavi'nin oğulları Muhammed ve Ali Medine'ye girdi, bir grup halkı öldürdü ve halktan para talep etti. {cite:muntazam-ibn-al-jawzi p.101} Ansiklopedinin verilerinde adı geçen komutan [[person/muhammad-ibn-al-hasan-al-alawi|Muhammed bin El-Hasan El-Alavi]]'dir.
+## Genel Bakış
+271 Hicri Sefer'in birinde, El-Hasan bin Ca'fer el-Alavi'nin oğulları Muhammed ve Ali, Bakire Şehir'e girdiler, bir grup halkı öldürdüler ve halktan para talep ettiler. {cite:muntazam-ibn-al-jawzi p.101} Müze verilerinde adı geçen lider şudur: [[person/muhammad-ibn-al-hasan-al-alawi|Muhammed bin Hasan El-Alavi]].
 
 ## Etkisi
-İbn el-Cavazi, Medine halkının Peygamber Camii'nde dört cuma namazı etmediğini, ne cuma ne de cemaatle namaz kıldığını belirtir. {cite:muntazam-ibn-al-jawzi p.101}
+İbn el-Cewzi, Medine halkının Peygamber Camii'nde dört cemaatte namaz kılmadığını söyler: ne cuma namazı ne de cemaat namazı olsun. {cite:muntazam-ibn-al-jawzi p.101}
 
 ## Not
-Gregoryen tarih türetilmiştir ve haberler tek bir kaynaktan gelir. Ek bir kaynağa ihtiyaç vardır.
+Gregoryen dönüşüm türetilir ve rapor tek bir kaynağa dayanır. Ek bir kaynağa ihtiyaç vardır.

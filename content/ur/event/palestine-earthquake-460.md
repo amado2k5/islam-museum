@@ -2,12 +2,14 @@
 id: event/palestine-earthquake-460
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/palestine-earthquake-460.md}
 ---
-سنہ 460ھ میں فلسطین اور دوسرے علاقوں میں آنے والے زلزلے نے رملہ کے پندرہ ہزار باشندوں کو ہلاک کر دیا۔ {cite:shadharat-dhahab p. 315}
+## خلاصہ
+460 ہجری میں فلسطین اور دیگر علاقوں میں زلزلہ آیا۔ اس نے ریت میں 15,000 افراد کی موت کا سبب بنے {cite:shadharat-dhahab p. 315}.
 
-## مشاہد پر اثرات
-مسجد رسول کی دو مینار کی چھتیں گر گئیں، زمین پھٹ گئی اور اس سے مال کے خزانے ظاہر ہوئے، اور بیت المقدس کی چٹان پھٹ گئی پھر دوبارہ جڑ گئی۔ {cite:shadharat-dhahab p. 315}
+## مقدس مقامات پر اس کا اثر
+مسجد نبی کے دو مینار گر گئے۔ زمین کھل گئی، خزانے ظاہر ہوئے۔ یروشلم میں ایک پتھر ٹوٹا، پھر بند ہو گیا {cite:shadharat-dhahab p. 315}.
 
-## سمندر کا پیچھے ہٹنا
-ساحل سے سمندر ایک دن کی مسافت تک پیچھے ہٹ گیا، پھر اس نے خشکی پر آ کر لوگوں کو اپنی زمین کی طرف لے گیا، پھر وہ لوٹ کر ان پر آ گرا اور بہت سے لوگوں کو ہلاک کر دیا۔ یہ زلزلہ رحبہ اور کوفہ تک پہنچا۔ {cite:shadharat-dhahab p. 315}
+## سمندر پیچھے ہٹتا ہے
+سمندر ساحل سے پیچھے ہٹ گیا اور ایک دن کے فاصلے پر چلا گیا۔ یہ زمین تک پھیل گیا، اور لوگ بچا ہوا سامان لینے نکلے۔ پھر پانی واپس آیا اور بہت سے جانی نقصان کا باعث بنے۔ زلزلہ وسیع علاقے اور کف کو متاثر کر گیا {cite:shadharat-dhahab p. 315}.

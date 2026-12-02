@@ -2,10 +2,11 @@
 id: concept/zij-sabi-sun-earth-moon-diameters-and-distances
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-sun-earth-moon-diameters-and-distances.md}
 ---
 ## خلاصہ
-البتانی سورج کا زمین کے مرکز سے فاصلہ زمین کے نصف قطر کے تقریباً بارہ سو دس گنا رکھتے ہیں۔ سورج کا قطر چاند کے قطر سے تقریباً اٹھارہ اور چار پانچویں گنا، اور زمین کے قطر سے تقریباً ساڑھے پانچ گنا بتایا گیا ہے۔ {cite:zij-sabi-nallino-byblion p.90}۔
+الباطانی کا اندازہ ہے کہ سورج سے زمین کے مرکز تک فاصلہ زمین کے رداس کا تقریبا 1210 گنا ہے۔ سورج کا قطر چاند کے قطر سے تقریبا اٹھارہ اور چار پانچواں ضرب ہے، اور زمین کے قطر سے تقریبا پانچ اور آدھا گنا ہے۔ {cite:zij-sabi-nallino-byblion p.90}.
 
 ## زمین اور چاند کے قطر
-وہ زمین کے قطر کو چاند کے قطر سے کسری اعداد میں ملاتے ہیں اور انہی نسبتوں سے سورج کا فاصلہ اور زمین کا سایہ نکالتے ہیں؛ اس حصے کے کچھ اعداد مکمل طور پر خراب ہیں، اس لیے درج نہیں کیے گئے۔ {cite:zij-sabi-nallino-byblion p.90}۔
+زمین کا قطر چاند کے قطر سے جزوی تعداد میں موازنہ کیا جاتا ہے اور یہ تناسب سورج اور زمین کے سائے سے فاصلے کا اندازہ لگانے کے لیے استعمال ہوتے ہیں۔ کچھ مدار کی شکلیں مکمل طور پر خراب ہو چکی ہیں اور ان کا ریکارڈ نہیں کیا گیا۔ {cite:zij-sabi-nallino-byblion p.90}.

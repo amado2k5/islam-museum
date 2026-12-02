@@ -2,10 +2,11 @@
 id: event/qarmatians-enter-kufa-375
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/qarmatians-enter-kufa-375.md}
 ---
 ## خلاصہ
-سنہ 375ھ میں ربیع الاول کے مہینے میں قرامطہ کا لشکر [[place/kufa|کوفہ]] پر ٹوٹ پڑا۔ انہوں نے اس کے حاکم الغساوی ابن السوداء کو شکست دی، جو بھاگ کر [[place/baghdad|بغداد]] چلا گیا، اور قرامطہ شہر میں داخل ہو گئے۔ {cite:muntazam-ibn-al-jawzi j.7 p.145}
+ربیع الاول 375 ہجری میں کریمیا کی فوج نے حملہ کیا [[place/kufa|کوفہ]]. اس نے اپنے حکمران الغساوی ابن السدہ کو شکست دی، جو فرار ہو گیا [[place/baghdad|بغداد]] اور شہر میں داخل ہو گیا۔ {cite:muntazam-ibn-al-jawzi j.7 p.145}
 
-## علوی جھنڈا
-جمعے کے دن وہاں علوی جھنڈا بلند کیا گیا اور اعلان ہوا کہ لوگ اطاعت کے لیے نکلیں۔ تین دن بعد وہاں کے لوگوں کو صوفِ ربیعہ کا رخ کرنے کا حکم دیا گیا، اور علویوں اور قرامطہ کے درمیان سخت جھڑپ ہوئی جس میں ان کے درمیان بہت خون بہا۔ {cite:muntazam-ibn-al-jawzi j.7 p.145}
+## ال-علید سائنس
+جمعہ کو العلاء کا جھنڈا لہرا کر ایک اعلامیہ جاری کیا گیا جس میں رہائشیوں کو اطاعت میں لڑائی میں شامل ہونے کی دعوت دی گئی۔ تین دن بعد، رہائشیوں کو الربیعہ اون مارکیٹ ⁦(سوف ربیعہ)⁩ جانے کا حکم دیا گیا، اور العلاء اور قرمیوں کے درمیان پرتشدد تصادم شروع ہوا، جس کے نتیجے میں دونوں طرف کے کئی افراد ہلاک ہو گئے۔ {cite:muntazam-ibn-al-jawzi j.7 p.145}

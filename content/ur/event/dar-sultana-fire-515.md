@@ -2,18 +2,19 @@
 id: event/dar-sultana-fire-515
 lang: ur
 source_lang: ar
-translators: ["Devin, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/dar-sultana-fire-515.md}
 ---
 
-## موجز
-سنہ ۵۱۵ میں بغداد کی دار السلطنہ جل گئی اور دس لاکھ دینار مالیت کا سامان تباہ ہوا {cite:shadharat-dhahab p.527}۔
+## خلاصہ
+5500 (515) میں، سلطان کی بغداد میں رہائش گاہ کو جلا دیا گیا، اور ایک ملین دینار مالیت کی جائیداد تباہ کر دی گئی {cite:shadharat-dhahab p.527}.
 
-## شذرات الذهب میں یہ سال
-ابن العماد اس آگ کو سنہ ۵۱۵ کے اطلاعات میں سب سے پہلے لاتا ہے، اس سال کے وفيات سے پہلے {cite:shadharat-dhahab p.527}۔
+## سنہری صبح میں سنت
+ابن عماد نے پہلی بار 515 کے اعلانات کے درمیان آگ لگائی، اس سال کی تعزیتی خبروں سے پہلے {cite:shadharat-dhahab p.527}.
 
-## چھوٹے زائرین کے لیے
-بغداد کا سلطانی محل ⁦(دار السلطنہ)⁩ سنہ ۵۱۵ میں جل گیا اور نقصان دس لاکھ دینار کہا گیا۔
+## نوجوان زائرین کے لیے
+بغداد میں سلطان کا محل ⁦(دار السلطانہ)⁩ 515 میں جل گیا، جس کے نقصانات کا اندازہ ایک ملین دینار تھا۔
 
-## محققین کے لیے نوٹس
-- متن حصاد شدہ شذرات الذهب ابن العماد (shadharat-dhahab/AAlexandrina-223861) سے: صفحہ ۵۲۷، «سنہ ۵۱۵» کے تحت۔
-- اطلاع مختصر ہے اور کوئی سبب نہیں بیان کرتی؛ یہاں بھی کوئی سبب شامل نہیں کیا گیا۔
+## تحقیقی نوٹس
+- ماخذ میں پڑھا گیا: ابن العماد، شدرہ الذهب، فصل کا سروے ⁦(شدرہ ذہاب/اسکندرینا-223861)⁩، صفحہ 527، "سال 515" کے تحت۔
+- نوٹس مختصر ہے اور کوئی وجہ بیان نہیں کرتا؛ یہاں کوئی وجہ نہیں ہے۔

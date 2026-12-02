@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-star-distance-from-the-equator-by-its-rising-azimuth
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-star-distance-from-the-equator-by-its-rising-azimuth.md}
 ---
 ## موجز
-يبدأ الباب الرابع والعشرون بمعرفة بعد الكوكب عن فلك معدل النهار والجزء الذي يتوسط السماء معه من قبل سمت مطلعه ومغيبه، إذا كان ذلك معلوماً بقياس. يُضرب وتر ارتفاع أول الحمل في ذلك البلد في وتر سمت مطلع الكوكب أو مغيبه، ويُقسم على نصف القطر، وقوس الحاصل هو بعد الكوكب عن معدل النهار في جهة السمت. {cite:zij-sabi-nallino-byblion p.58}.
+يبدأ الفصل 24 بإيجاد مسافة النجم عن خط الاستواء والجزء الذي ينتهي به من سمت صعوده أو غروبه، عندما يعرف ذلك بالقياس. وتر ارتفاع أول برج الحمل في ذلك المكان يضرب في وتر السمت عند صعود النجم أو غروبه وقسمته على نصف القطر، وقوس النتيجة هو مسافة النجم عن خط الاستواء في اتجاه السحر. {cite:zij-sabi-nallino-byblion p.58}.
 
-## النص كما ورد
-وتُذكر هذه الصيغة كما هي في النص دون حكم عليها؛ وفي جزء منها يبدو أن عبارة المسح الضوئي تبدّل شكل الأوتار، فلا يُدّعى هنا غير ما قرأناه. {cite:zij-sabi-nallino-byblion p.58}.
+## الصياغة كما هي
+يتم الإبلاغ عن هذه الصيغة كما هي في النص دون الحكم عليها؛ في جزء منها يبدو أن صياغة الفحص تغير أشكال الأوتار، لذا لا يقال هنا سوى ما قرأ. {cite:zij-sabi-nallino-byblion p.58}.

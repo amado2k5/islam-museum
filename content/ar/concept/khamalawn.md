@@ -1,22 +1,24 @@
 ---
 id: concept/khamalawn
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/khamalawn.md}
 ---
 ## الأفعال والخواص
-لا يشرب في شيء، ولكن يستعمل من خارج، وفي جملة الجاليات من خارج، وفي المليّنات المحللة من الأضمدة {cite:canon-ibn-sina-print-v1 p.717}
+لا يشرب على الإطلاق، بل يستخدم خارجيا، وبين الأدوية المطهرة المستخدمة خارجيا، وبين الكمادات اللينة والمذابة {cite:canon-ibn-sina-print-v1 p.717}
 
 ## الزينة
-يطلى على البهق {cite:canon-ibn-sina-print-v1 p.717}
+ينطبق على بهاق. {cite:canon-ibn-sina-print-v1 p.717}
 
-## القروح
-يطلى على الجرب والقوابي، وتضمد به القروح المتأكلة {cite:canon-ibn-sina-print-v1 p.717}
+## تقرحات
+يطبق على القشرة والقوابي، وتغطي به قرح الطعام على شكل كمادة {cite:canon-ibn-sina-print-v1 p.717}
 
-## أعضاء الغذاء
-يسقى من أصول الأبيض بشراب فينتفع به صاحب الاستسقاء {cite:canon-ibn-sina-print-v1 p.717}
+## الأعضاء الغذائية
+تعطى الجذور البيضاء مع النبيذ، وتلك التي لها فوائد استدماء الصدف {cite:canon-ibn-sina-print-v1 p.717}
 
 ## أعضاء النفض
-أصول الأبيض منه تقتل الديدان {cite:canon-ibn-sina-print-v1 p.717}
+جذور صنفه الأبيض تقتل الديدان القاتلة {cite:canon-ibn-sina-print-v1 p.717}
 
 ## السموم
-في الأسود منه شيء قتال؛ نقل منسوب إلى الكتاب بلا طريقة {cite:canon-ibn-sina-print-v1 p.717}
+في نسخته المظلمة، هناك شيء قاتل؛ تقرير ينسب إلى الكتاب، دون أي طريقة {cite:canon-ibn-sina-print-v1 p.717}

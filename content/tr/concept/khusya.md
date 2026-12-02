@@ -2,18 +2,18 @@
 id: concept/khusya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/khusya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/khusya.md}
 ---
 
 ## Doğa
-Hayvan organlarından elde edilen yumuşak et cinsine aittir {cite:canon-ibn-sina-print-v1 p.703}
+Hayvan organları arasında yumuşak olan bir et türüdür {cite:canon-ibn-sina-print-v1 p.703}
 
 ## Seçim
-En iyi ayır erkekler ve keçiler ile benzeri koçlar gibi yetişkin ayırlar içindir ve boğalar sindirilmez. Horozların aksine, özellikle şişmanlanmış horozlar çok iyidir {cite:canon-ibn-sina-print-v1 p.703}
+En iyileri erkek keçiler gibi genç ve iri olanlar arasında, koçlar arasında ise benzerler; boğalar ise sindirilmez ve özellikle çok iyi sözde horozları içeren horozlara benzemezler {cite:canon-ibn-sina-print-v1 p.703}
 
 ## Fiiller ve Özellikler
-Göğüsler için besin kalitesi yoktur, sadece iyi beslenen yağlı horoz testisleri vardır; ve sindirildiğinde, özellikle sindirimi zor olanlar, bol besin sağlar {cite:canon-ibn-sina-print-v1 p.703}
+Meme besin kalitesinden yoksunlar, küçük, tıkanık olanlar dışında, ki bunlar iyi ve besin açısından zengindir; ve tüm türler, özellikle sindirilmesi en zor olanlar, bir kez sindirildikten sonra, çok fazla beslenir {cite:canon-ibn-sina-print-v1 p.703}
 
 ## Gıda organları
-En sindirilmesi zor olanlar bol miktarda bulunur, özellikle büyük ve kalın etli hayvanların {cite:canon-ibn-sina-print-v1 p.704}
+Çoğu sindirimi zor ve özellikle kalın etli büyük hayvanların sindirimi zor ve çok besleyicidir {cite:canon-ibn-sina-print-v1 p.704}

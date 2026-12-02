@@ -2,12 +2,12 @@
 id: event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah.md}
 ---
 
-## Özet
-Bu yıl Jumada al-Akhirah'ın kalan sekiz günü boyunca yıldızlar Çarşamba gecesi dağılır ve insanlar ona karşı şefkat hissedecek kadar artacaktır.
+## Genel Bakış
+Yıldızlar, o yılın Jumada al-Thani'nin bitiminden sekiz gün önce, Çarşamba günü gece gökyüzünde dağılır ve bu olay o kadar sık yaşanır ki insanlar endişelenmeye başlar.
 
 ## Detaylar
-Kitap, "Yıldız Saçılmasının Bahsedilmesi" başlıklı dipnotta, yıldızların aynı yılın Jumada al-Akhirah'ının kalan sekiz günü boyunca Çarşamba gecesi dağıldığından ve insanların acına kadar tekrarlandığını belirtiyor. Önceki olaylar aynı yıl gerçekleşti.
+Kitap, aynı yılın ikinci Jumada'sının bitiminden sekiz gün önce, Çarşamba gecesine tarihlenen "Düşen Yıldızlar" başlıklı bir notta meteor yağmurlarından bahseder ve bu olgunun insanlar panikleyene kadar devam ettiğini belirtir. Sünnet'i 300 Hicri'ye kadar uzanan önceki olaylardan çıkarır. Ancak bu bilgi cümlede açıkça belirtilmemiştir.

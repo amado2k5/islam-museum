@@ -2,10 +2,11 @@
 id: event/conquest-of-surraq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/conquest-of-surraq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-surraq.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa Abu Musa memulai penaklukan terhadap pencuri yang mirip dengan Perjanjian Ramhormoz, lalu mengkhianati rakyatnya. [[person/haritha-ibn-badr|Haritha ibn Badr al-Ghadani mengirim pasukan besar kepadanya]], tetapi pasukan itu tidak berhasil merebutnya. Ketika [[person/abd-allah-ibn-amir|Abdullah ibn Amir tiba]], ia menaklukkannya dengan kekerasan. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Al-Baldhouri menyebutkan bahwa Abu Musa menyerbu Suraq dalam kondisi yang mirip dengan Ramhormoz, lalu penduduknya mengakhiri khotbah mereka. Ia mengirim surat melawan mereka [[person/haritha-ibn-badr|Haritha bin Badr Al-Ghadani]] memimpin pasukan besar, tetapi gagal merebutnya. Ketika [[person/abd-allah-ibn-amir|Abdullah bin Amir]] Dia datang dan menaklukkannya dengan kekerasan. {cite:futuh-buldan-maarif-1407}
 
-Haritha kemudian mengambil alih sebagai gubernur. Al-Baladhuri mengutip ayat-ayat dari [[person/abu-al-aswad-al-duali|Abu al-Aswad al-Du'ali yang]] menegur kepemimpinannya, dan tanggapan dari Haritha di mana ia menyatakan ketaatan. Tempat kejadian itu [[place/surraq|adalah pencurian]]. {cite:futuh-buldan-maarif-1407}
+## Setelah Penaklukan
+Kemudian Haritha diangkat menjadi gubernur Thor. Al-Baldhuri mengutip ayat-ayat dari [[person/abu-al-aswad-al-duali|Abu al-Aswad al-Da'i]] yang menegurnya atas pekerjaan ini, selain balasan dari Haritha yang menegaskan ketaatannya. Tempat kejadian ini terjadi adalah [[place/surraq|Mencuri]]. {cite:futuh-buldan-maarif-1407}

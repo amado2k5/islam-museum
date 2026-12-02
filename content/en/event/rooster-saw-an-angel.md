@@ -1,15 +1,16 @@
 ---
 id: event/rooster-saw-an-angel
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/rooster-saw-an-angel.md}
 ---
 
 ## The story
-Al-Bukhari relates in the chapter of the call to prayer that the rooster saw an angel and crowed, and the Prophet mentioned this in connection with the adhan {cite:sahih-al-bukhari} [[passage/bukhari-3303|Bukhari 3303]].
+Al-Bukhari reports, in the chapter devoted to the call to prayer, that a rooster saw an angel and began to crow; the Prophet mentioned this event in connection with the adhan {cite:sahih-al-bukhari} [[passage/bukhari-3303|Bukhari 3303]].
 
 ## The meaning
-In this report, among the signs of prayer-time is what the rooster sees of the angels; it is among the proofs that among God's creatures are those who see what man does not see {cite:sahih-al-bukhari}.
+In this story, among the signs announcing the hour of prayer is what the rooster perceives from the angels; this constitutes proof that among God's creatures there are those who can see what man cannot see {cite:sahih-al-bukhari}.
 
 ## Notes
-Among the reports of creatures seeing the angels; this browser shows it in the angels section {cite:sahih-al-bukhari}.
+Among the stories about the perception of angels by creatures, this navigator presents it in the section dedicated to angels {cite:sahih-al-bukhari}.

@@ -2,23 +2,24 @@
 id: concept/qaranful
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/qaranful.md}
 ---
 
 ## ماہیت
-چین کی حد میں اگنے والا پودا، اور قرنفل اس پودے کا پھل ہے؛ یہ چنبیلی سے ملتا ہے مگر کالا ہے، اس کا ذکر زیتون کی گٹھلی جیسا مگر لمبا اور زیادہ کالا ہے، اور اس کا گوند بطم کے گوند کی قوت میں ہے {cite:canon-ibn-sina-print-v1 p.642}۔
+چین کے کنارے واقع ایک پودا، اور لونگ اس پودے کا پھل ہے؛ یہ چنبیلی کی طرح دکھائی دیتا ہے لیکن کالا ہوتا ہے، اور نر حصہ زیتون کے گڑھے کی طرح ہوتا ہے لیکن لمبا اور کالا ہوتا ہے، اور اس کے مسوڑھے ٹرپینٹائن گم کی طرح مضبوط ہوتے ہیں {cite:canon-ibn-sina-print-v1 p.642}
 
 ## انتخاب
-بہترین وہ ہے جو خشک میٹھی گٹھلی جیسا اور تیز خوشبو والا ہو {cite:canon-ibn-sina-print-v1 p.642}۔
+سب سے بہترین وہ ہے جو خشک، نرم پتھر کی طرح دکھتا ہے جس کی خوشبو تیز ہوتی ہے {cite:canon-ibn-sina-print-v1 p.642}
 
 ## مزاج
-تیسرے درجے میں گرم خشک {cite:canon-ibn-sina-print-v1 p.642}۔
+تیسری ڈگری تک گرم اور خشک {cite:canon-ibn-sina-print-v1 p.642}
 
 ## زینت
-منہ کی بو کو خوشگوار بناتا ہے {cite:canon-ibn-sina-print-v1 p.642}۔
+یہ روح کو نرم کرتا ہے {cite:canon-ibn-sina-print-v1 p.642}
 
-## آنکھ کے اعضاء
-نظر تیز کرتا ہے اور آنکھ کی دھند میں نافع ہے، کھانے اور سرمے کے طور پر {cite:canon-ibn-sina-print-v1 p.642}۔
+## آنکھوں کے اعضاء
+یہ نظر کو بہتر بناتا ہے اور فلم کو اس آنکھ کے مقابلے میں فائدہ پہنچاتا ہے جو کھائی جاتی ہے یا آئی لائنر کی شکل میں استعمال ہوتی ہے {cite:canon-ibn-sina-print-v1 p.642}
 
-## نظامِ ہضم اور غذا کے اعضاء
-معدے اور جگر کو قوت دیتا ہے اور قے اور متلی میں نافع ہے {cite:canon-ibn-sina-print-v1 p.642}۔
+## خوراک کے اعضاء
+یہ معدے اور جگر کو مضبوط کرتا ہے اور قے اور متلی کو بہتر بناتا ہے {cite:canon-ibn-sina-print-v1 p.642}

@@ -2,10 +2,11 @@
 id: object/baal-sanam
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/object/baal-sanam.md}
 ---
-## خلاصہ
-[[place/baalbek|بعلبک]] کے شہر میں بعل کا بت، جو دمشق کے علاقے سے، کورۃ سنیر میں ہے۔ مسعودی کہتے ہیں کہ یہ وہی بت ہے جس کا ذکر سورۃ الصافات کی آیت [[passage/quran-37-125|الصافات 125]] میں ہے۔ {cite:muruj-al-dhahab p.554}
+## جائزہ
+شہر میں بعل کا مجسمہ [[place/baalbek|بعلبیک]]، دمشق کے علاقے میں، سنیر کے علاقے میں۔ المسعودی نشاندہی کرتے ہیں کہ یہ وہ مجسمہ ہے جس کا ذکر صفات کی آیت میں کیا گیا ہے، [[passage/quran-37-125|نرم 125]]. {cite:muruj-al-dhahab p.554}
 
-## ہیکل
-مسعودی بیان کرتے ہیں کہ یونانیوں نے لبنان اور سنیر کے پہاڑوں کے درمیان زمین کا ایک قطعہ چن کر اسے بتوں کی جگہ بنایا۔ وہاں دو بڑے مندر تھے، ایک دوسرے سے قدیم تر، اور ان میں پتھر پر ایسے نقش کندہ تھے جو لکڑی پر ممکن نہیں۔ {cite:muruj-al-dhahab p.554}
+## ساخت
+المسعودی نشاندہی کرتے ہیں کہ یونانیوں نے کوہ لبنان اور کوہ سنیر کے درمیان ایک زمین کا ٹکڑا منتخب کیا اور اسے بتوں کے لیے مخصوص جگہ بنایا۔ وہاں دو بڑی عمارتیں ہیں، ایک دوسری سے پرانی ہیں، جن پر پتھر کی کندہ کاری کا دعویٰ کیا گیا ہے کہ وہ لکڑی کی نہیں ہو سکتیں۔ {cite:muruj-al-dhahab p.554}

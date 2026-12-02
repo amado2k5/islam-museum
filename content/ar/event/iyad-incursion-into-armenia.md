@@ -1,14 +1,15 @@
 ---
 id: event/iyad-incursion-into-armenia
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/iyad-incursion-into-armenia.md}
 ---
-## موجز
-يعدد البلاذري البلاد التي فتحها [[person/iyyad-ibn-ghanm|إياد بن غنم]] في الجزيرة وأطراف أرمينية، في سنة 19هـ وأيام من محرم سنة 20هـ. وهي جزء من [[event/conquest-of-jazira|فتح الجزيرة]]. {cite:futuh-buldan-maarif-1407 p.242}
+## نظرة عامة
+يسرد البلذوري الأراضي التي [[person/iyyad-ibn-ghanm|إياد بن غنم]] تم غزوها في الجزيرة وحدود أرمينيا في عام 19 ه وأيام محرم 20 ه. وهي جزء من [[event/conquest-of-jazira|فتح الجزيرة]]. {cite:futuh-buldan-maarif-1407 p.242}
 
-## الفتوح
-فتح آمد وميافارقين بغير قتال على مثل صلح الرها. وفتح نصيبين بعد قتال، ثم طور عبدين وماردين ودارا. وأتاه بطريق الزوزان فصالحه على أتاوة. {cite:futuh-buldan-maarif-1407 p.241}
+## الفتوحات
+استولى على أميد وميافريقين دون قتال، بنفس شروط الروحى. استولى على نصيبين بعد القتال، ثم طور عبدين، مردين ودارا. جاء إليه الباتريكي في الززان وأبرم معه السلام مقابل جزية. {cite:futuh-buldan-maarif-1407 p.241}
 
-## نحو خلاط
-سار إلى أرزن ففتحها، ودخل الدرب فبلغ بدليس وجازها إلى خلاط وصالح بطريقها. ثم عاد، وضمن صاحب بدليس خراج خلاط. وانصرف إلى الرقة ثم حمص، وبها مات سنة 20هـ. {cite:futuh-buldan-maarif-1407 p.242}
+## نحو خلات
+سار إلى أرزان وأخذه، ودخل الممر ووصل إلى بدلس، ثم عبر إلى خلات وصلح مع النبلاء هناك. ثم عاد. ضمان سيد بدلس ضريبة أراضي الخلات. عاد إلى الرقة ثم إلى حمص، وتوفي هناك في عام 20 ه. {cite:futuh-buldan-maarif-1407 p.242}

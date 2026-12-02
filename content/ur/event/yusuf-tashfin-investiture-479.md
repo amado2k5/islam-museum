@@ -2,10 +2,11 @@
 id: event/yusuf-tashfin-investiture-479
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yusuf-tashfin-investiture-479.md}
 ---
-## خلاصہ
-سنہ 479ھ میں [[person/yusuf-ibn-tashfin|یوسف بن تاشفین]]، جو سبتہ اور مراکش کے حاکم تھے، نے خلیفہ [[person/al-muqtadi-billah|المقتدی]] کو پیغام بھیجا اور مانگا کہ وہ انہیں سلطنت دیں اور جو علاقے ان کے قبضے میں ہیں ان کی سند عطا کریں۔ {cite:tarikh-khulafa-minhaj-1434 p.652}
+## جائزہ
+سال 479 ہجری میں، [[person/yusuf-ibn-tashfin|یوسف بن تاشفین]] سیوٹا اور مراکش کے سید، خلیفہ کے پاس بھیجے گئے [[person/al-muqtadi-billah|فالوور]] انہوں نے سلطان کا خطاب دینے اور ان زمینوں کی ملکیت کی تصدیق کی درخواست کی جن پر وہ قابض تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.652}
 
-## سند
-المقتدی نے ان کی طرف خلعت، جھنڈے اور سند بھیجی، اور انہیں «امیر المؤمنین» کا لقب دیا۔ یوسف اس سے خوش ہوئے، اور مغرب کے فقہاء بھی اس سے خوش ہوئے۔ سیوطی بیان کرتے ہیں کہ یوسف ہی نے مراکش شہر بسایا تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.652}
+## تنصیب
+پیروکار نے اسے رسمی لباس، جھنڈے، اور نشان بھیجے اور اسے "مسلمانوں کا رہنما" کا خطاب دیا۔ یوسف اس بات سے خوش ہوا، اور مغرب کے فقہاء اس سے مطمئن تھے۔ السیوتی کے مطابق، وہی تھا جس نے مراكش شہر کی بنیاد رکھی۔ {cite:tarikh-khulafa-minhaj-1434 p.652}

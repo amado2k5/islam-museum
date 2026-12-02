@@ -1,16 +1,17 @@
 ---
 id: event/ahwaz-shubha-ruling
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ahwaz-shubha-ruling.md}
 ---
-## Overview
-al-Rashid had granted Ubayd Allah ibn al-Mahdi a land grant for sharecropping in al-Ahwaz. Later a doubt arose about it, and al-Ma'mun ordered it examined. {cite:futuh-buldan-maarif-1407}
+## Summary
+Al-Rashid had granted Ubayd Allah ibn al-Mahdi a land concession in sharecropping at al-Ahwaz. A doubt about it then arose, and al-Ma'mun ordered it to be examined. {cite:futuh-buldan-maarif-1407}
 
-## The account
-Some people brought the matter before al-Ma'mun, and he ordered the land to be surveyed and inspected. {cite:futuh-buldan-maarif-1407}
+## The story
+People brought the matter before al-Ma'mun, who ordered the lands to be examined and inspected. {cite:futuh-buldan-maarif-1407}
 
-What had no doubt attached to it was carried out, and what was in doubt was called "the doubtful". The source says that this name is known in al-Ahwaz. {cite:futuh-buldan-maarif-1407}
+What was beyond doubt was carried out; what was doubtful was called "the doubtful." The source says that this name is known to al-Ahwaz. {cite:futuh-buldan-maarif-1407}
 
 ## Notes
-The data gives no date and no detailed place; it needs an additional source.
+The data provide neither date nor detailed location; an additional source is needed.

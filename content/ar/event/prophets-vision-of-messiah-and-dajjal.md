@@ -1,15 +1,16 @@
 ---
 id: event/prophets-vision-of-messiah-and-dajjal
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/prophets-vision-of-messiah-and-dajjal.md}
 ---
 
 ## القصة
-يروي الموطأ عن نافع عن عبد الله بن عمر أن رسول الله قال: أراني الليلة عند الكعبة، فرأيت رجلاً آدم كأحسن ما أنت راء من أدم الرجال يطوف بالكعبة، فسألت: من هذا؟ قيل: هذا المسيح بن مريم. ثم إذا أنا برجل جعد قطط، أعور العين اليمنى، فسألت: من هذا؟ فقيل: هذا المسيح الدجال {cite:muwatta-maruf-1997} [[passage/muwatta-31-2666|الموطأ 31:2666]].
+يروي المواطة من نافي عن عبد الله بن عمر أن رسول الله قال: لقد أظهرت لي الليلة الماضية في الكعبة؛ رأيت رجلا أحمر اللون، من أجمل الناس، يدور في البيت. سألت: من هذا؟ قيل له: هذا المسيح ابن مريم. ثم رأيت رجلا مجعدا أعمى في عينه اليمنى، فسألت: من هذا؟ قيل له: هذا هو المسيح الدجال {cite:muwatta-maruf-1997} [[passage/muwatta-31-2666|موواتا 31:2666]].
 
 ## المعنى
-في هذا الخبر أن الرؤيا الصادقة قد تقع للنبي في يقظة كما في النوم، وأن فيها معرفة بأحوال آخر الزمان؛ وهو من نصوص الرؤيا والآخرة في الموطأ {cite:muwatta-maruf-1997}.
+في هذا التقرير قد تأتي الرؤية الحقيقية إلى النبي في يقظة كما في النوم، وتحمل معرفة الأوقات الأخيرة؛ وهي من نصوص الرؤية والآخرة في موواتا {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-من نصوص الأحلام والرؤيا في كتب السنة؛ يعرضه المتصفح في قسم الأحلام {cite:muwatta-maruf-1997}.
+من بين نصوص الأحلام والرؤى في كتب السنة؛ يعرض هذا المتصفح ذلك في قسم الأحلام {cite:muwatta-maruf-1997}.

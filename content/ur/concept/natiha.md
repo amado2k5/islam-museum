@@ -2,11 +2,13 @@
 id: concept/natiha
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/natiha.md}
 ---
 ## خلاصہ
-نطیحہ وہ جانور ہے جو دوسرے کے سینگ سے مر گیا ہو۔ منخنقہ، موقوذہ اور متردیہ کی طرح یہ بھی بغیر ذبح کے مرنے والا مردار ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
+ہم ایک ایسے جانور کے پاس پہنچتے ہیں جو دوسروں کے سینگوں کے ساتھ موت کی صورت میں جنم لیتا ہے۔ وہ دم گھٹنے والے، مار پیٹے اور گرے ہوئے جانوروں کے ساتھ ایک قانونی طور پر غیر ذبح شدہ لاش کی حالت بانٹتا ہے، اور ہر پھٹا ہوا جانور لاش ہوتا ہے، لیکن اس کے برعکس نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
 
-## حکم
-نطیحہ مردار اور نجس ہے اور اس کا کھانا حرام ہے، سوائے اس کے جو زندہ ملے، جس میں زندگی مستقر ہو اور شرعی ذبح کیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+## فیصلہ
+زخمی جانور ایک ناپاک لاش ہے جسے سورۃ المعیدہ کی آیات کے مطابق کھانا منع کیا جاتا ہے۔ استثناء وہ جانور ہے جس کی زندگی مستحکم ہو اور جسے قانونی طور پر نالی کاٹ کر تیز آلے سے ذبح کیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+مردار مکمل طور پر اپنے انٹیک کے تحت پروسیس کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
 

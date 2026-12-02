@@ -2,14 +2,15 @@
 id: event/yawm-al-sarara
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yawm-al-sarara.md}
 ---
-## خلاصہ
-یوم السرارہ یثرب کے اسلام سے پہلے کے دو قبیلوں، بنو عمرو بن عوف اور بنو اخرث، کے درمیان جنگ تھی۔ ابن الاثیر اس کی خبریں صفحہ 491 سے 496 تک پیش کرتے ہیں۔ {cite:kamil-ibn-al-athir p. 491-496}
+## جائزہ
+السرارہ کا دن یثرب میں اسلام سے پہلے بنی عمرو ابن عوف اور بنی اخرات کے درمیان ایک جنگ تھی۔ ابن الاثیر اپنی رپورٹس صفحات 491 سے 496 پر پیش کرتے ہیں۔ {cite:kamil-ibn-al-athir p. 491-496}
 
-## شعر
-یہ دن [[person/hassan-ibn-thabit|حسان بن ثابت]] کے شعر سے منسوب ہے، جس میں ایک شعر ہے جس میں انہوں نے بنو النجار پر فخر کیا۔ اس میں ان کے اور [[person/qays-ibn-al-khatim|قیس بن الخطیم]] کے درمیان ایک شعری مکالمہ بھی ہے۔ {cite:kamil-ibn-al-athir p. 491-496}
+## بال
+آج کل یہ بالوں سے متعلق ہے [[person/hassan-ibn-thabit|حسن بن ثابت]] ان میں ایک نظم ہے جو فخر کے ساتھ بنی النجار کی عزت افزائی کرتی ہے۔ اس میں ان کے اور [[person/qays-ibn-al-khatim|قیس ابن الخاتم]]. {cite:kamil-ibn-al-athir p. 491-496}
 
-یہ جنگ اس [[place/medina|مدینہ]] میں ہوئی جسے اس سے پہلے یثرب کہا جاتا تھا۔ تاریخ تقریبی ہے اور یہ اوس و خزرج کے ایام میں سے ہے۔
+یہ جنگ [[place/medina|شہر]]، جسے یثرب کہا جاتا تھا۔ یہ تاریخ تقریبا ہے اور الاوس اور خزراج کے زمانے کی ہے۔
 
-اس لڑائی کا رخ اور انجام یہاں درج نہیں۔ اس کے لیے اضافی ماخذ درکار ہے۔
+جو چیز یہاں شامل نہیں ہے: لڑائی کا کورس اور اس کے نتائج۔ اس کے لیے ایک اضافی ماخذ کی ضرورت ہے۔

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-of-the-sun-is-not-perceptible
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-parallax-of-the-sun-is-not-perceptible.md}
 ---
 ## خلاصہ
-البتانی کہتے ہیں کہ سورج کا اختلافِ منظر محسوس نہیں، جیسا کہ دوسرے مذکورہ اجرام میں ہے، اور بطلیموس نے اسے ایک کی نسبت ایک ہزار دو سو دس پر رکھا، جو زمین کے مرکز سے سورج کا فاصلہ ہے۔ {cite:zij-sabi-nallino-byblion p.116}۔
+البطانی کا کہنا ہے کہ سورج کا کراس سیکشن غیر محسوس ہے، جیسا کہ دیگر نامزد اجسام میں ہوتا ہے، اور بطلیموس نے اسے 1210 کے تناسب پر مقرر کیا، جو سورج کا زمین کے مرکز سے فاصلہ ہے۔ {cite:zij-sabi-nallino-byblion p.116}.
 
-## ظاہری اور حقیقی مقام کی مطابقت
-وہ کہتے ہیں کہ سورج کا ظاہری مقام اس کے حقیقی مقام کے موافق ہوتا ہے، کیونکہ رصد کے وقت سورج کے حساب میں اختلافِ منظر پہلے ہی شامل ہو چکا تھا، جب رصد کے بعد بروجی فلک کی حد اور معدلِ النہار سے اس کا فاصلہ معلوم ہو گیا تھا۔ {cite:zij-sabi-nallino-byblion p.116}۔
+## بصری اور حقیقت پسندانہ جگہیں ہم آہنگ ہیں
+وہ دعویٰ کرتے ہیں کہ سورج کی مرئی پوزیشن اس کی اصل پوزیشن سے مطابقت رکھتی ہے، کیونکہ سورج کی تبدیلی پہلے ہی مشاہدے کے وقت سورج کے حساب میں شامل تھی، کیونکہ برج کے کنارے اور اس کا دن کے خط استوا سے فاصلہ دیکھا جاتا تھا۔ {cite:zij-sabi-nallino-byblion p.116}.

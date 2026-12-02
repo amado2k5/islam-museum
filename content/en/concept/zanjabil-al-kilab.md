@@ -1,14 +1,15 @@
 ---
 id: concept/zanjabil-al-kilab
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zanjabil-al-kilab.md}
 ---
 
 ## Nature and selection
-Nature: a known herb, water pepper; its leaves are like willow leaves but yellower, its stems are red, and its taste is that of ginger. The book reports that it kills dogs. {cite:canon-ibn-sina-print-v1 p.458}
-Temperament: hot in the second degree and dry in the first. {cite:canon-ibn-sina-print-v1 p.458}
+Nature: well-known herb, water chili; its leaves resemble willow leaves but are more yellow, its stems are red, and their taste is ginger. The book reports that it kills dogs. {cite:canon-ibn-sina-print-v1 p.458}
+Temperament: hot at the second degree and dry at the first. {cite:canon-ibn-sina-print-v1 p.458}
 
 ## Uses by organ
-Adornment: fresh and pounded with its seed, it clears marks on the face, kalaf and namash. {cite:canon-ibn-sina-print-v1 p.458}
-Swellings and pustules: fresh, it dissolves hard swellings when pounded with its seed and applied as a poultice. {cite:canon-ibn-sina-print-v1 p.458}
+Ornament: fresh and crushed with its seed, it erases marks on the face, kalaf, and namash. {cite:canon-ibn-sina-print-v1 p.458}
+Swelling and pustules: fresh, it dissolves hard swelling when crushed with its seeds and applied as a poultice. {cite:canon-ibn-sina-print-v1 p.458}

@@ -2,15 +2,16 @@
 id: concept/zuwan
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zuwan.md}
 ---
 
 ## ماہیت اور انتخاب
-ماہیت: زوان ایک نام ہے جو لوگ دو چیزوں پر بولتے ہیں: ایک وہ دانہ جو گندم جیسا ہے اور جس سے لوگ روٹی بناتے ہیں، اور دوسرا دانوں میں ایک بُرا نشہ آور نوع۔ یہاں گفتگو پہلی کی ہے، دوسری کی نہیں۔ {cite:canon-ibn-sina-print-v1 p.473}
-انتخاب: بہترین وہ ہے جو ہلکے پتوں والا ہو، کیڑوں سے محفوظ اور بکھرنے والا نہ ہو، چبانے پر سرخی مائل چپچپا ہو، اور اس میں ہلکی سی کسیلاہٹ ہو۔ {cite:canon-ibn-sina-print-v1 p.473}
+قدرت: زوان ایک نام ہے جو لوگ دو چیزوں کو دیتے ہیں۔ پہلا ایک اناج ہے جو گندم کی طرح دکھائی دیتا ہے جس سے لوگ روٹی بناتے ہیں؛ دوسرا ایک غریب، میٹھا اناج ہے۔ یہاں بحث پہلے کے بارے میں ہے، دوسرے کے بارے میں نہیں۔ {cite:canon-ibn-sina-print-v1 p.473}
+انتخاب: سب سے بہترین ہلکا پتہ ہے، جو کیڑے یا ٹوٹنے والا نہیں ہوتا، سرخ رنگ میں چبانے پر چپچپا ہوتا ہے، تھوڑا سا قابض ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.473}
 
-## طبع اور افعال
-فولس نے کہا کہ اس کی قوت گرمی اور سردی میں گندم کے قریب ہے، اور یہ خشک کرتی ہے۔ {cite:canon-ibn-sina-print-v1 p.473}
+## مزاج اور افعال
+پاؤلس نے کہا کہ اس کی طاقت گرمی اور سردی کے قریب ہے، اور وہ خشک ہو جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.473}
 
-## حرف کا اختتام
-یہ حرف زاء کی گفتگو کا آخر ہے، اور وہ ستائیس دوائیں ہیں۔ {cite:canon-ibn-sina-print-v1 p.473}
+## پیغام کا اختتام
+یہ حرف Z کے بارے میں بحث کا اختتام ہے، جو کہ ستائیس دوائیں ہیں۔ {cite:canon-ibn-sina-print-v1 p.473}

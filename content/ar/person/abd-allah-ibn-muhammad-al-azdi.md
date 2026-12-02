@@ -1,13 +1,14 @@
 ---
 id: person/abd-allah-ibn-muhammad-al-azdi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-allah-ibn-muhammad-al-azdi.md}
 ---
-## موجز
-أبو عبد الرحمن عبد الله بن محمد الأزدي، شيخ أبي داود و[[person/al-nasai|النسائي]]. يروي السيوطي أنه حمل إلى [[person/al-wathiq|الواثق]] مكبلاً بالحديد في المحنة. {cite:tarikh-khulafa-minhaj-1434 p. 531}
+## نظرة عامة
+أبو عبد الرحمن عبد الله بن محمد الأزدي، معلم أبو داود و [[person/al-nasai|النسائي]]. يروي السويوتي أنه جلب إلى [[person/al-wathiq|الواثق]] مكبوبا بالسلاسل خلال ميهنا. {cite:tarikh-khulafa-minhaj-1434 p. 531}
 
-## الرواية
-يذكر السيوطي أنه سأل ابن أبي دؤاد: هل علم النبي القول الذي دعوا الناس إليه أم لم يعلمه؟ فقال: علمه. قال: فكان يسعه ألا يدعو الناس إليه، وأنتم لا يسعكم؟ فبهتوا وضحك الواثق، وأمر أن يعطى ثلاث مئة دينار وأن يرد إلى بلده. ويذكر أن الواثق لم يمتحن أحداً بعدها، وأن ابن أبي دؤاد كرهه من يومئذ. {cite:tarikh-khulafa-minhaj-1434 p. 531}
+## الحساب
+يقول السيوتي إنه سأل ابن أبي دعاد: هل كان النبي يعرف القول الذي دعوا الناس إليه، أم لم يكن يعرفه؟ قال ابن أبي دعاد: كان يعلم ذلك. قال: إذا كان يكفي ألا يدعو الناس إليه، فهل يكفيه ذلك؟ أصيبوا بصمتهم، فضحك الواثق وأمر بإعطائه ثلاثمائة دينار ويعود إلى أرضه. يقول السيوتي إن الواثق لم يختبر أحدا بعد ذلك، وأن ابن أبي دعاد لم يعجبه منذ ذلك اليوم. {cite:tarikh-khulafa-minhaj-1434 p. 531}
 
-الرواية عن السيوطي وحده؛ يحتاج إلى مصدر ثانٍ.
+التقرير من السيوتي وحدها؛ هناك حاجة إلى مصدر ثان.

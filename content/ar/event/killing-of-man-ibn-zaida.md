@@ -1,16 +1,17 @@
 ---
 id: event/killing-of-man-ibn-zaida
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/killing-of-man-ibn-zaida.md}
 ---
-## موجز
-يروي البلاذري أن [[person/man-ibn-zaida|معن بن زائدة]] انصرف إلى [[place/bust|بست]] خوفاً من الشتاء، فقتله جماعة من الخوارج أنكروا سيرته. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلضوري أن [[person/man-ibn-zaida|من بن زعداء]] ذهب إلى [[place/bust|تمثال نصفي]] خوفا من الشتاء، قتله مجموعة من الخوارج الذين لم يوافقوا على سلوكه. {cite:futuh-buldan-maarif-1407}
 
 ## القتل
-اندسّ الخوارج مع بنّائين يعملون في منزله، وأخفوا سيوفهم في حزم القصب. ثم دخلوا عليه في قبته وهو يحتجم، فقتلوه. {cite:futuh-buldan-maarif-1407}
+تسلل الخوارج بين البنائين العاملين في منزله، وأخفوا سيوفهم في حزم من القصب. ثم دخلوا خيمته أثناء احتوضه، وقتلوه. {cite:futuh-buldan-maarif-1407}
 
-## بعده
-قتل [[person/yazid-ibn-mazyad|يزيد بن مزيد]] القتلة جميعاً، ثم تولى سجستان. ويذكر البلاذري أن رسالة مزوّرة كُتبت على لسانه إلى المنصور أدت إلى عزله وحبسه، ثم أُفرج عنه وعاد إلى الارتفاع. {cite:futuh-buldan-maarif-1407}
+## بعد ذلك
+[[person/yazid-ibn-mazyad|يزيد بن ميزيد]] قتل جميع القتلة ثم استولى على سيستان. يقول البلاذوري إن رسالة مزورة كتبت باسمه إلى المنصور، مما أدى إلى إبعاده وسجنه؛ ثم أفرج عنه وأعيد إلى إيراداته. {cite:futuh-buldan-maarif-1407}
 
-ما لم يُذكر هنا: تاريخ الواقعة؛ يحتاج إلى مصدر إضافي.
+ما لم يتم تغطيته هنا: تاريخ الحدث. هذا يحتاج إلى مصدر إضافي.

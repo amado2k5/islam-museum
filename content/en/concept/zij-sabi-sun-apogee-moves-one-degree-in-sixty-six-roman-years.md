@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years.md}
 ---
 ## Summary
-Al-Battani says the Sun's apogee moves with the motion of the fixed stars, which he found by observation, so it moves one degree every sixty-six Roman years, and likewise one degree in a set number of lunar years. {cite:zij-sabi-nallino-byblion p.108}.
+Al-Battani states that the Sun's apogee moves with the movement of the fixed stars, which he discovered through observation, so it moves by one degree every sixty-six Roman years, and likewise by one degree over a set number of lunar years. {cite:zij-sabi-nallino-byblion p.108}.
 
-## Its use in the reckoning
-When the reckoning uses the Arab date, the apogee is treated the same way: the Sun's far point at any date is counted from the known apogee at the stated year, and subtracted from or added to it according to whether the date is before or after. {cite:zij-sabi-nallino-byblion p.108}.
+## Its use in judgment
+When the calculation uses the Arabic date, the apogee is treated the same way: the point farther from the Sun at any date is counted from the known apogee in the given year, then subtracted or added depending on whether the date is earlier or later. {cite:zij-sabi-nallino-byblion p.108}.

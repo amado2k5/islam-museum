@@ -1,28 +1,30 @@
 ---
 id: concept/khawlanjan
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/khawlanjan.md}
 ---
 ## الماهية
-قطع ملتوية حمر وسود حاد المذاق، له رائحة طيبة خفيف الوزن، يؤتى به من بلاد الصين؛ وقال ماسرجويه هو خسرودارو بعينه {cite:canon-ibn-sina-print-v1 p.709}
+قطع ملتوية حمراء وسوداء، حادة الطعم، ذات رائحة طيبة وخفيفة الوزن، جلبت من أرض الصين؛ قال ماسارجاويه إنه خسرودارو نفسه {cite:canon-ibn-sina-print-v1 p.709}
 
 ## الطبع
-حار يابس في الثانية {cite:canon-ibn-sina-print-v1 p.709}
+حار وجاف من الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.709}
 
 ## الأفعال والخواص
-لطيف محلل للرياح {cite:canon-ibn-sina-print-v1 p.709}
+رياح خفية ومتلاشية {cite:canon-ibn-sina-print-v1 p.709}
 
 ## الزينة
-يطيب النكهة {cite:canon-ibn-sina-print-v1 p.709}
+يجعل النفس أكثر حلاوة {cite:canon-ibn-sina-print-v1 p.709}
 
 ## أعضاء الغذاء
-جيد للمعدة هاضم للطعام {cite:canon-ibn-sina-print-v1 p.709}
+مفيد للمعدة وهضم الطعام {cite:canon-ibn-sina-print-v1 p.709}
 
 ## أعضاء النفض
-ينفع من القولنج ووجع الكلى {cite:canon-ibn-sina-print-v1 p.709}
+يفيد ألم المغص والكلى {cite:canon-ibn-sina-print-v1 p.709}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يقول الكتاب إنه يعين على الباه؛ نقل منسوب إلى الكتاب بلا توصية {cite:canon-ibn-sina-print-v1 p.709}
+يقول الكتاب إنه يساعد على الرغبة؛ تقرير ينسب إلى الكتاب، دون توصية {cite:canon-ibn-sina-print-v1 p.709}
 
-## الأبدال
-يذكر الكتاب بدلا له «قرفة قرنفل»، والكلمتان مطبوعتان متجاورتين بلا حرف عطف {cite:canon-ibn-sina-print-v1 p.709}
+## البدلاء
+يذكر الكتاب بديلا له "قرفة قرنفول"، حيث تطبع الكلمتان جنبا إلى جنب دون أي كلمة تربط بينهما {cite:canon-ibn-sina-print-v1 p.709}

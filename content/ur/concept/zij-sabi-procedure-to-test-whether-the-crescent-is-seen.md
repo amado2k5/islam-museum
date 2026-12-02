@@ -2,10 +2,11 @@
 id: concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen.md}
 ---
 ## خلاصہ
-البتانی ہلال کی رؤیت کی جانچ کا طریقہ بیان کرتے ہیں: اجتماع کے دوسرے دن، یعنی عربی مہینے کی انتیس تاریخ کو، غروبِ آفتاب کے وقت کے لیے سورج اور چاند کا حساب کیا جاتا ہے، پھر ان کے مقام اور طول و عرض میں اختلافِ منظر معلوم ہوتا ہے، تو چاند کا ظاہری مقام درست ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.130}۔
+البطانی ہلال کو دیکھنے یا نہ دیکھنے کے لیے ایک آزمائش بیان کرتے ہیں: وہ سورج اور چاند کو سنگم کے دوسرے دن ⁦(عربی مہینے کی 29 تاریخ)⁩ کے غروب آفتاب کے وقت کے لیے حساب کرتے ہیں؛ پھر ان کی پوزیشنز اور طول بلد اور لائن میں قطر کا فرق، جو چاند کی مرئی پوزیشن ظاہر کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.130}.
 
 ## آخری مرحلہ
-ظاہری فاصلہ متعین ہونے کے بعد چاند کا سورج سے فاصلہ غروب کے اجزاء میں لیا جاتا ہے، پھر تصحیح شدہ قوسِ رؤیت سے موازنہ ہوتا ہے؛ اگر وہ اس کے برابر یا زیادہ ہو تو ہلال نظر آتا ہے، اور کم ہو تو اس شہر میں نظر نہیں آتا۔ {cite:zij-sabi-nallino-byblion p.131}۔
+جب مرئی فاصلہ طے ہو جائے تو چاند کا سورج سے فاصلہ غروب آفتاب کے کچھ حصوں پر لیا جاتا ہے اور درست شدہ دیکھنے والے قوس سے موازنہ کیا جاتا ہے؛ اگر یہ قوس کے برابر یا اس سے آگے ہو تو ہالہ نظر آتا ہے، اور اگر کم ہو تو اس جگہ پر نظر نہیں آتا۔ {cite:zij-sabi-nallino-byblion p.131}.

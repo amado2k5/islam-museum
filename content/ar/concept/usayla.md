@@ -1,17 +1,18 @@
 ---
 id: concept/usayla
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/usayla.md}
 ---
 ## موجز
-العسيلة في اللغة النطفة أو ماء الرجل أو حلاوة الجماع، وهي كناية عن الجماع {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11606}.
+في المعجم، تعني أوسايلا قطرة من السائل المنوي، ماء الرجل، أو حلاوة الجماع؛ إنها تعبير ملطف للجماع {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11606}.
 
-## الشرط في حل المطلقة ثلاثاً
-اتفق الفقهاء على أن المطلقة ثلاثاً لا تحل لمطلقها حتى تنكح زوجاً غيره ثم يفارقها، ويشترطون في الزواج الثاني الوطء في الفرج {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11606}.
+## شرط العودة إلى زوجة مطلقة ثلاث مرات
+يتفق الفقهاء على أن المرأة المطلقة ثلاث مرات لا يجوز لها العودة إلى زوجها السابق حتى تتزوج رجلا آخر ويفصل عنها؛ يجب أن يتضمن الزواج الثاني الإتمام {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11606}.
 
-## أدنى ما يكفي
-أدنى ما يكفي عند الفقهاء تغييب الحشفة مع الانتشار، ولم يشترط الحسن البصري الإنزال، وخالفه سائر الفقهاء {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11607}.
+## الحد الأدنى الذي يكفي
+أقل ما يكفي هو اختراق الحشفة مع الانتصاب؛ الحسن البصري أيضا كان يتطلب الانبعاث، وبقية الفقهاء لم يوافقه {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11607}.
 
-## مخالفة سعيد بن المسيب
-خالف سعيد بن المسيب في اشتراط الوطء، ثم رجع إلى قول الجمهور بحسب ما نقله ابن عابدين {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11606}.
+## معارضة سعيد بن المسيب
+اختلف سعيد بن المسييب مع شرط الإتمام، ووفقا لابن عبدين، عاد لاحقا إلى الرأي الغالب {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11606}.
