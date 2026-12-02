@@ -2,9 +2,21 @@
 id: concept/rida-garment
 lang: ur
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-02, source: content/ar/concept/rida-garment.md}
 ---
+## مختصر
 
-## خلاصہ
-رداء اوپر کا لباس ہے جو ازار کے اوپر پہنا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8693} محرم کے لیے مستحب ہے کہ وہ سفید، نئے یا دھلے ہوئے رداء اور ازار پہنے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8693}
+لفظ «رداء» کے معنی میں زبان میں: وہ لباس جو جسم کے اوپر والے حصے کو پیٹ کے اوپر چھپاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8693} فقہاء کی اصطلاح میں یہ وہ ہے جو جسم کے اوپر والے حصے کو کپڑوں سے ڈھانپتا ہے، اور اس کے مقابلے میں 'إزار' ہے، جو جسم کے نچلے حصے کو ڈھانپتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8693}
+
+## احرام میں لباس
+
+اور مضمون میں ذکر کیا گیا کہ فقہاء اس بات پر متفق ہیں کہ محرم کے لیے یہ مستحب ہے کہ وہ ایک نیا یا دھلا ہوا سفید اوڑھنا اور ایزار پہنیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8693} اور مضمون میں اس استحباب کی سند ابن عمر کی طرف منسوب روایت سے دی گئی ہے جسے احمد نے نقل کیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8693}
+
+## نماز میں لباس
+
+مالکیوں نے کہا کہ یہ چادر ہر عبادت گزار کے لیے تجویز کی جاتی ہے، چاہے وہ رضاکارانہ نماز کے لیے ہی کیوں نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} چادر وہ ہے جو عبادت گزار اپنے کندھوں پر ڈالتا ہے، یعنی کندھوں پر، بغیر سر ڈھانپے اپنے لباس پر۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} مضمون میں ذکر ہے کہ چادر کی سفارش مسجد کے اماموں کی طرف سے تصدیق ہوتی ہے اور انہیں اسے چھوڑنے میں ناپسندیدگی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} زیادہ تر فقہاء کہتے ہیں کہ نماز گزار کے لیے قمیض اور چادر پہن کر نماز پڑھنا بہتر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} ان کے مطابق، جو شخص خود کو ایک لباس تک محدود رکھنا چاہتا ہے، وہ شرٹ چادر سے بہتر ہے کیونکہ یہ زیادہ پوشیدہ ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} انہوں نے کہا کہ چغہ والا عقار، خود چادر والے پتلون سے بہتر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} انہوں نے اس لیے وضاحت کی کہ یہ صحابہ نے پہنا تھا، اور اس میں کردار کے ٹوٹنے کا ذکر نہیں ہوتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} شافعیوں نے کہا کہ عبدے والی قمیض، یا ازار یا پتلون والی چادر سے بہتر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} شافعیوں کے مطابق، اگر کوئی چادر میں اکیلا نماز پڑھے اور چادر ڈھیلے انداز میں لپٹی ہو، چاہے وہ تنگ ہو، تو اسے کندھوں کے ساتھ اس کے سروں کے درمیان الگ کرنا چاہیے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} مضمون میں تہہ شدہ لباس کے ساتھ نماز پڑھنے سے ناپسندیدگی کا ذکر ہے، یعنی چادر کا مرکز دائیں کندھے کے نیچے اور اس کے سروں کو بائیں طرف رکھا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} مضمون میں بہروں کو شامل کرنے سے ناپسندیدگی کا ذکر ہے، یعنی جسم کو چادر سے ڈھانپنا اور پھر اس کے سروں کو بائیں کندھے پر اٹھانا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694}
+
+## دعاء بارش کے لیے دعا میں لباس کی تبدیلی
+
+اور فقہاء اکثریت کا یہ ہے کہ استسقاء کی دعا کے بعد لباس کو بدلنا مستحب ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} یعنی جو کپڑا دائیں کندھے پر تھا اسے بائیں پر ڈالنا، اور جو بائیں پر تھا اسے دائیں پر ڈالنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694} اور ابو حنیفہ نے اس سے اختلاف کیا اور کہا کہ وہ بغیر لباس کے دعا کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8694}
