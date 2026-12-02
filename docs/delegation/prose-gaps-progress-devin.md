@@ -460,3 +460,10 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-object-2: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
 - - 2026-12-02 packet devin-object-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
 - - 2026-12-02 packet devin-place-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+
+### Status update (2 December 2026, place-4 + building-5/6)
+
+- Drafted devin-place-4: 10 place entities (buzaa, dhaka, dubai, ionian-sea, lamta-maghreb, malacca, mostar, okara, qatar, shatt-al-arab); dossiers quote_check PASS on all 10 (72 facts); ar/en hand-drafted, ur/tr/id from ar and fr/es from en by subagent (machine translation, unreviewed); all 10 entities carry all 7 languages (repo stubs were thin everywhere). The 23 new source records were split into companion packet devin-place-4-sources (25-entity packet cap).
+- Drafted devin-building-6: 12 building entities; dossiers quote_check PASS on all 12 (74 facts); ar/en hand-drafted, five languages by subagents (machine translation, unreviewed); check:packet PASS (84 files); verifier running.
+- Drafted devin-building-5: 13 building entities from Gemini leads; dossiers quote_check PASS on all 13 (93 facts); ar/en hand-drafted; all 13 entities carry all 7 languages (9 via subagent MT, 4 thin-stub entities via Google gtx draft MT); 25 new source records split into companion packet devin-building-5-sources (25-entity packet cap). Verifier pending.
+- - 2026-12-02 packet devin-building-6: 12 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + machine translation).
