@@ -14,7 +14,7 @@ wings: [people]
 died: { edtf: "720", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh 6/604; killed Battle of al-Aqr 102 AH)" }
 relations:
   - { type: ruled_over, target: place/khurasan, note: "Al-Hajjaj appointed him over Khurasan after his brother Yazid.", sources: [source/futuh-buldan-maarif-1407], confidence: medium }
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research

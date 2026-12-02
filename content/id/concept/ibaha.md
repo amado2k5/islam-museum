@@ -2,32 +2,32 @@
 id: concept/ibaha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/ibaha.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-02, source: content/ar/concept/ibaha.md}
 ---
 ## Ringkasan
-Ensiklopedia Yurisprudensi Kuwait mendefinisikan kelayakan dalam babnya tentang dampaknya sebagai sesuatu yang tidak mengakibatkan dosa dari tindakan yang diperbolehkan. Ensiklopedia ini membaginya menjadi fundamental, hukum, dan umum serta khusus, menjadi empat kategori. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406}
+Ibahah dalam bahasa berarti penghalalan, dikatakan 'abahatuka al-syai'a' artinya 'aku halalkan untukmu', dan ibahah adalah kebalikan dari yang terlarang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1399}
+Dan para pakar ushul mendefinisikan kehalalan sebagai firman Allah Ta'ala yang berkaitan dengan perbuatan para mukallaf sebagai pilihan tanpa pengganti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1399}
+Dan para fuqaha telah mendefinisikannya sebagai izin untuk melakukan perbuatan sesuai dengan kehendak pelaku dalam batas-batas izin tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1400}
+Dan halal, yang berlawanan dengan haram, mencakup yang dibolehkan, yang dianjurkan, yang wajib, dan yang dibenci secara mutlak menurut jumhur, dan dianggap penyucian menurut Abu Hanifah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1400}
 
-## Contoh uang yang diperbolehkan
-Di antara properti yang diizinkan menurut ahli hukum adalah air, padang rumput, api, mayat, bijih, mineral, dan hewan yang tidak dimiliki, masing-masing dengan keputusannya sendiri. Para ahli hukum percaya bahwa manfaat publik yang diizinkan oleh Pembuat Undang-undang untuk memudahkan urusan masyarakat, seperti masjid dan jalan, berasal dari terminologinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
+## Izin dan kebebasan memilih
+Dan kebolehan adalah memberikan pilihan oleh syara’ antara melakukan sesuatu dan meninggalkannya, dengan kedudukan kedua pihak yang setara tanpa timbul pahala atau dosa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1401}
+Sementara untuk perwakilan, ada pilihan antara melakukan atau meninggalkan, dan jika melakukan lebih diutamakan, ada pahala; sedangkan dalam hal yang mubah, tidak ada sisi yang lebih diutamakan, dan tidak menimbulkan pahala maupun hukuman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1401}
 
-## Izin dari jalan dan izin dari masyarakat
-Izin dibagi berdasarkan sumbernya menjadi asli, yang tidak secara eksplisit dinyatakan oleh Pemberi Hukum dan tetap seperti adanya, dan Syariah, yang mencakup ketentuan pilihan, baik awalnya, seperti mengizinkan makan dan minum, atau setelah putusan sebelumnya yang bertentangan, seperti dalam pembatalan dan konsesi. Ensiklopedia mencatat bahwa izin asli menjadi sah setelah kedatangan Syariah, sebagaimana dibuktikan oleh firman Allah yang disebutkan dalam [[passage/quran-2-29|Al-Baqarah 29]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
+## Pembagian izin
+Dan izin dibagi menurut sumbernya menjadi izin asli, yaitu tidak adanya nash dari syariat sehingga tetap pada asalnya, dan izin syar’i yang berarti adanya nash dari syariat dengan kebolehan memilih. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1405}
+### Sebagai keseluruhan dan sebagian
+Yang pertama adalah diperbolehkannya sebagian dengan permintaan keseluruhan dari sisi kewajiban, seperti makan: diperbolehkan makan sebagian jenis dan meninggalkan yang lain, tetapi menahan diri dari makan secara keseluruhan adalah haram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Yang kedua adalah memperbolehkan sebagian sambil meminta keseluruhan dari sisi yang dianjurkan, seperti menikmati makanan dan minuman yang melebihi kebutuhan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Dan yang ketiga adalah membolehkan sebagian dengan mengharamkan keseluruhan, seperti hal-hal yang dibolehkan tetapi menimbulkan keraguan terhadap konsistensi dalam keadilan, seperti kebiasaan bersumpah dan memarahi anak-anak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Yang keempat adalah membolehkan sebagian dengan makruh dilihat dari keseluruhan, seperti permainan yang dibolehkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
 
-Adapun izin pelayan, ada dua jenis: satu jenis di mana fokus pada mata untuk dikonsumsi, seperti jamuan pada acara mereka, di mana makan dan minum diperbolehkan tanpa mengambil, dan keramahan. Jenis lain melibatkan fokus pada mata semata-mata untuk keuntungan, seperti pemilik makhluk atau mobil yang mengizinkan orang lain mengendarainya, izin pemilik buku untuk melihatnya, atau izin seseorang yang tidak memiliki mata tetapi memiliki manfaatnya, seperti menyewa dan meminjam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
-
-## Departemennya dipertimbangkan untuk perguruan tinggi dan minor
-Ensiklopedia membagi izin menjadi empat bagian, dengan mempertimbangkan bagian dan keseluruhan:
-
-1. Diperbolehkan porsi dengan permintaan seluruh sesuai kewajiban, seperti makan, yang memungkinkan satu jenis dibanding yang lain, tetapi menahan diri untuk makan umumnya dilarang jika menyebabkan kehancuran.
-2. Diperbolehkan bagian tersebut sambil meminta semua orang ke arah rekomendasi, seperti menikmati apa yang melampaui kebutuhan dari hal-hal baik, sehingga benar-benar bertentangan dengan apa yang dianjurkan Syariah mengenai pembicaraan tentang berkat Tuhan.
-3. Diperbolehkannya bagian tersebut sambil menganggap keseluruhan sebagai diperbolehkan, seperti tindakan yang diperbolehkan yang merusak pemeliharaan keadilan, seperti kebiasaan mengumpat dan menghina anak-anak.
-4. Diperbolehkan bagian dengan ketidaksukaan mempertimbangkan keseluruhan adalah seperti permainan yang diperbolehkan dan tidak disukai untuk dipraktikkan.
-
-{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406}
-
-## Dampak dari keterizinan
-Di antara efek dari izin menurut ensiklopedia: penghapusan dosa dan kesulitan, karena kebolehan mendefinisikan bahwa tindakan tersebut tidak menghasilkan dosa; ia memungkinkan kepemilikan yang stabil bagi individu dan kepemilikan eksklusif dalam hal manfaat. Izin makan di pesta tidak mengizinkan ketentuan apa pun kecuali dengan izin, adat, atau petunjuk dari pemilik. Dengan demikian, kebolehan memisahkan hadiah dan amal dalam hal kepemilikan dan memisahkan dari kehendak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1407}
-
-## Izin dan Garansi
-Ensiklopedia menyebutkan bahwa izin tidak bertentangan dengan tanggung jawab keseluruhan, karena izin Tuhan, meskipun menghilangkan kesulitan dan dosa, dapat disertai dengan tanggung jawab; jadi izin manfaat membutuhkan perlindungan publik dari kehancuran, dan apa yang terjadi di sini dijamin. Ia menceritakan dari Al-Qarafi mengenai masalah pengambilan makanan orang lain karena kebutuhan dua pendapat, tetapi tidak dijelaskan secara rinci di sini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1407}
+## Situs bersejarah
+Salah satu efek pertamanya adalah mengangkat dosa dan kesulitan, dan itu ditunjukkan oleh definisi izinkan bahwa tidak ada dosa yang timbul dari perbuatan yang diizinkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Dan di antara dampaknya adalah memberikan kemampuan untuk kepemilikan yang stabil terhadap benda, dan khusus terhadap manfaatnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Dan diperbolehkannya hamba kepada dua jenis: satu jenis di mana penguasaannya terhadap benda itu untuk mengonsumsinya, dan satu jenis di mana penguasaannya terhadap benda itu hanya untuk dimanfaatkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1405}
+Dan kebolehan tidak menafikan tanggung jawab secara keseluruhan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1407}
+Dan [[person/al-qarafi|Shihab al-Din al-Qarafi]] menceritakan dalam masalah orang yang terpaksa mengambil makanan orang lain ada dua pendapat: yang pertama tidak bertanggung jawab karena seharusnya memberi dia adalah kewajiban pemilik, yang kedua harus bertanggung jawab dan itu yang lebih menonjol dan lebih terkenal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1407}
+Dan diperbolehkannya beribadah bagi hamba tidak berakhir hanya dengan kembali, tetapi harus ada pengetahuan dari pihak yang memberi izin kepadanya, sebagaimana yang ditetapkan oleh kaidah-kaidah Hanafi dan juga merupakan pendapat Syafi'i. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408}
+Dan disebutkan oleh [[person/al-suyuti|Jalal al-Din al-Suyuti]] dalam Al-Ashbah wa An-Nazair sebuah pendapat lain dari al-Syafi'i, yang menyatakan bahwa kebolehan berakhir dengan kembalinya izin meskipun orang yang diberi izin tidak mengetahuinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408}

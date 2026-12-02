@@ -2,17 +2,29 @@
 id: person/khunais-ibn-hudhaifa
 lang: ur
 source_lang: ar
-translators: ["Devin, draft translation"]
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
 status:
-  review: draft
+  review: published
 provenance:
-  generated_by: "Devin"
-  model: "unknown"
-  run: companions-phase5-batch6
-  source: "{cite:isti-ab-ibn-abd-al-barr p.211}"
+  generated_by: "Claude Code subagent (prose-gaps translation)"
+  model: claude-haiku-5-5
+  run: prose-gaps-person-web-mt
+  source: "content/ar/person/khunais-ibn-hudhaifa.md"
 ---
 ## خلاصہ
 
-خنیس بن حذافہ بن قیس، عبداللہ بن حذافہ کے بھائی اور حبشہ کے ابتدائی مہاجرین میں۔ وہ بدر اور احد میں شریک ہوئے؛ احد میں زخمی ہوئے اور مدینہ میں اسی زخم سے فوت ہوئے۔
+خنیس بن حذافہ بن قیس القرشی السہمی، جن کی کنیت ابو حذافہ اور ابو الاحنس تھی، قریش کے بنو سہم سے تعلق رکھنے والے صحابی تھے۔ ان کا انتقال مدینہ میں 3ھ ⁦(624ء)⁩ میں ہوا۔ ترکی اسلامی انسائیکلوپیڈیا میں ان کے اندراج کے مطابق ان کے نام کو «حبیش» یا «حصن» لکھنا غلط ہے۔ {cite:tdv-huneys-b-huzafe s.v. HUNEYS b. HUZÂFE, vol. 18 p. 380}
 
-{cite:isti-ab-ibn-abd-al-barr p.211}
+## نسب، اسلام اور ہجرت
+
+یہ صحابی عبداللہ بن حذافہ کے بھائی تھے۔ وہ نبی کے دارِ ارقم میں داخل ہونے سے پہلے مسلمان ہو گئے تھے اور حبشہ کی دوسری ہجرت میں شریک ہوئے۔ بعد میں کچھ مہاجرین کی طرح وہ بھی مکہ لوٹ آئے، اور انہوں نے عمر بن الخطاب کی بیٹی حفصہ سے نکاح کیا۔ {cite:tdv-huneys-b-huzafe s.v. HUNEYS b. HUZÂFE, vol. 18 p. 380}
+
+وہ حفصہ کے ساتھ مدینہ ہجرت کر گئے، اور جب عمر بھی مدینہ آئے تو خنیس ان سے ملے۔ انصار اور مہاجرین کے درمیان مواخات میں نبی نے ان کا رشتۂ بھائی چارہ ابو عبس کے ساتھ قائم کیا۔ {cite:tdv-huneys-b-huzafe s.v. HUNEYS b. HUZÂFE, vol. 18 p. 380}
+
+## وفات
+
+اندراج کے مطابق وہ بدر سے واپسی کے راستے میں بیمار ہوئے اور تیسرے سال کے محرم ⁦(جولائی 624ء)⁩ میں مدینہ میں انتقال کر گئے۔ نبی نے ان کی نمازِ جنازہ پڑھائی اور وہ بقیع میں عثمان بن مظعون کے پہلو میں دفن ہوئے۔ {cite:tdv-huneys-b-huzafe s.v. HUNEYS b. HUZÂFE, vol. 18 p. 380}
+
+## احد کے بارے میں روایات کا اختلاف
+
+ابن عبدالبر کی «الاستیعاب» میں ان کے ترجمے میں آیا ہے کہ وہ بدر اور احد دونوں میں شریک ہوئے اور وہاں زخمی ہوئے، جس کے نتیجے میں مدینہ میں ان کا انتقال ہوا۔ {cite:isti-ab-ibn-abd-al-barr p.211} ترکی انسائیکلوپیڈیا کا اندراج احد میں ان کی شرکت کی روایات کو درست نہیں مانتا، اور دلیل دیتا ہے کہ ابن سعد اور البلاذری کی روایت کے مطابق نبی کا حفصہ سے نکاح احد سے پہلے ہوا تھا۔ {cite:tdv-huneys-b-huzafe s.v. HUNEYS b. HUZÂFE, vol. 18 p. 380}

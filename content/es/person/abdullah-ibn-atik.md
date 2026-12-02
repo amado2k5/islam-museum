@@ -2,12 +2,21 @@
 id: person/abdullah-ibn-atik
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdullah-ibn-atik.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code subagent (prose-gaps translation)"
+  model: claude-haiku-5-5
+  run: prose-gaps-translate-claude-person-9
+  source: "content/en/person/abdullah-ibn-atik.md"
 ---
 ## Resumen
-Abdullah ibn Atik ibn Qays al-Ansari al-Sulami al-Khazraji, un valiente Compañero de Badr que hablaba con fluidez la jerga de los judíos de Khaybar. {cite:mubarakpuri-raheeq}
+Abdullah ibn Atik ibn Qays al-Ansari al-Sulami al-Jazraji, un valiente Compañero de Badr que hablaba con fluidez la jerga de los judíos de Jaybar. {cite:mubarakpuri-raheeq}
 
-El Profeta le puso al mando del destacamento enviado a Khaybar para asesinar a Abu Rafi' Sallam ibn Abi al-Huqayq, el incitador confederado; planeó la entrada a la fortaleza en la oscuridad de la noche, cerró las puertas de la fortaleza a su gente desde dentro para que no pudieran alcanzarlos, luego se abalanzó sobre Abu Rafi en su cámara alta y le golpeó con su espada hasta que lo mató. {cite:sahih-al-bukhari}
+El Profeta le encomendó el mando de la expedición enviada a Jaybar para asesinar a Abu Rafi' Sallam ibn Abi al-Huqayq, el instigador de las coaliciones; planeó la entrada a la fortaleza en la oscuridad de la noche, cerró por dentro las puertas de la fortaleza sobre sus habitantes para que no pudieran ser alcanzados, luego llegó hasta Abu Rafi' en su cámara superior y lo golpeó con su espada hasta matarlo. {cite:sahih-al-bukhari}
 
-Al salir de nuevo en la oscuridad cayó por la escalera de la fortaleza y se rompió la pierna; aguantó hasta llegar a sus compañeros, y estos se escondieron hasta que cesaron los gritos, luego llegó a Medina — el Profeta pasó la mano sobre su pierna y esta sanó al instante. Fue testigo de todas las expediciones con el Mensajero de Dios. {cite:sahih-al-bukhari}
+Al salir de nuevo en la oscuridad cayó por la escalera de la fortaleza y se rompió una pierna; cargó sobre sí mismo hasta llegar a sus compañeros, y se escondieron hasta que cesaron los gritos, y luego llegaron a Medina; el Profeta le pasó la mano sobre la pierna y sanó de inmediato. Presenció todas las expediciones junto al Mensajero de Dios. {cite:sahih-al-bukhari}
+
+## En el al-A'lam de al-Zirikli
+La entrada de al-Zirikli lo nombra Abdallah ibn Atik ibn Qays ibn al-Aswad al-Jazraji al-Ansari, lo llama Compañero y uno de los comandantes, y data su muerte en 12 AH (633 CE). {cite:al-aalam vol. 4 p. 102} Dice que tomó parte en Uhud y en las batallas posteriores, y que fue martirizado el día de al-Yamama en el califato de Abu Bakr, añadiendo «también se dice: después de ella». {cite:al-aalam vol. 4 p. 102} Cita a al-Maqrizi diciendo que hablaba con acento judío (yartun bi-al-yahudiyya). {cite:al-aalam vol. 4 p. 102}
