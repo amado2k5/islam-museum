@@ -2,12 +2,21 @@
 id: event/incident-of-the-poisoned-sheep
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/incident-of-the-poisoned-sheep.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-02, source: content/en/event/incident-of-the-poisoned-sheep.md}
 ---
-## Resumen
-Una vez que la situación se estabilizó para el Profeta y los musulmanes en Khaybar, Zaynab bint al-Harith, esposa de Sallam ibn Mishkam, se dispuso a regalarle al Profeta un cordero asado; le preguntó qué parte le resultaba más apreciada y se le respondió que la pata delantera, por lo que añadió abundante veneno disuelto en ella. {cite:sahih-al-bukhari}
+## Visión general
+Cuando [[place/khaybar|Khaybar]] se rindió bajo ciertos términos y el Profeta estaba allí en descanso, Zaynab bint al-Harith, esposa de [[person/sallam-ibn-mishkam|Sallam ibn Mishkam]], le trajo una oveja asada. {cite:ibn-hisham-sira p. 514}
 
-Cuando se lo presentaron al Profeta, él tomó la pata delantera y mordió un trozo, pero no pudo tragarlo; [[person/bishr-ibn-al-bara|Bishr ibn al-Bara]] tomó un pedazo y lo tragó. El Profeta escupió el trozo que tenía en la boca y dijo: “retiren sus manos; este hueso me indica que está envenenado”. El color de Bishr cambió y murió en ese mismo instante, como mártir. {cite:sahih-al-bukhari}
+Ella había preguntado cuál parte de ello era la más querida para él, le dijeron que la pata delantera, puso mucho veneno allí, luego envenenó el resto y lo trajo. Él tomó la pata delantera, mordió un bocado y no pudo tragarlo; con él estaba [[person/bishr-ibn-al-bara|Bishr ibn al-Bara']] ibn Marur, quien había tomado como él. {cite:ibn-hisham-sira p. 514}
 
-El Profeta llamó a la mujer y le preguntó: ¿qué te impulsó a hacer esto? Ella respondió: “mataste a mi padre, a mi tío y a mi esposo, así que pensé: si es un rey, nos liberaremos de él, y si es un profeta, Dios le informará”. El Profeta la perdonó inicialmente; pero, tras la muerte de Bishr ibn al-Bara, fue ejecutada en venganza por él. {cite:mubarakpuri-raheeq}
+## El aviso
+Bishr se tragó su bocado; el Profeta lo escupió y dijo que el hueso le había dicho que estaba envenenado. La llamó y ella confesó; preguntó por qué, ella dijo que él había alcanzado de su gente lo que no le estaba oculto, así que pensó que si él era rey se desharía de él, y si era profeta se le informaría. Él la perdonó, y Bishr murió de la comida que había comido. {cite:ibn-hisham-sira p. 514}
+
+Ibn Ishaq añade, de Marwan ibn Uthman ibn Abi Said ibn al-Mualla, que en su enfermedad final el Profeta le dijo a Umm Bishr bint al-Bara que sintió su aorta cortada por la comida que había comido con su hermano en Khaybar, y que los musulmanes solían pensar que el Profeta murió como mártir, con lo que Dios lo honró de la profecía. {cite:ibn-hisham-sira p. 514}
+
+## Lo que el aviso dice y no dice
+No da el número de los que comieron, no nombra a nadie salvo a Bishr, y no registra ningún castigo para la mujer. {cite:ibn-hisham-sira p. 514} Su muerte se da sin una fecha, y el libro lo cuenta entre los que fueron muertos en Khaybar. {cite:ibn-hisham-sira p. 517} El aviso en sí no tiene fecha; el libro fecha la conquista de Khaybar en Safar. {cite:ibn-hisham-sira p. 516}
+
+## Acerca de este registro
+El registro está en silencio en cuanto a su situación, donde el aviso dice que él la pasó por alto. {cite:ibn-hisham-sira p. 514} Fecha el evento en Safar del año 7, donde el aviso no da fecha. {cite:ibn-hisham-sira p. 516}

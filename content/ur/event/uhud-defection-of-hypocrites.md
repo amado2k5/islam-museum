@@ -2,13 +2,14 @@
 id: event/uhud-defection-of-hypocrites
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/uhud-defection-of-hypocrites.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-02, source: content/ar/event/uhud-defection-of-hypocrites.md}
 ---
-## جائزہ
-احود جاتے ہوئے، الشط کے قریب، [[person/abdullah-ibn-ubayy|عبداللہ بن عبی]] وہ تقریبا تین سو جنگجوؤں کے ساتھ پیچھے ہٹ گئے۔ ان کا موقف تھا کہ نبی وسلم نے شہر میں رہنے کے بارے میں ان کی رائے قبول نہیں کی۔ المبارک فوری کا ماننا ہے کہ اس واپسی نے پہلی بار چھپی ہوئی منافقت کو بے نقاب کیا۔ {cite:mubarakpuri-raheeq p.253}
+## مختصر
+جب رسول اللہ نے قریش کی بات سنی تو انہوں نے اپنے اصحاب سے مشورہ کیا، اور [[person/abdullah-ibn-ubayy|عبد اللہ بن ابی]] نے مدینہ میں قیام کرنے کی صلاح دی، کہا: اے رسول اللہ! مدینہ میں قیام فرمائیں، ان کے پاس نہ جائیں۔ {cite:ibn-hisham-sira p. 378} لوگ ان کے ساتھ تھے یہاں تک کہ انہوں نے اپنی امت کے لیے تیار ہو کر ہزار اصحاب کے ساتھ سفر کیا۔ {cite:ibn-hisham-sira p. 378}
 
-## سختی
-الاوس کے بنو حارثہ اور بنو سلیمہ الخزراج واپس آنے والے تھے، لیکن وہ مضبوطی سے ڈٹے رہے۔ عبداللہ ابن حرام، جابر کے والد، نے منافقوں کو پیچھے دھکیلنے کی کوشش کی، لیکن انہوں نے انکار کر دیا۔ {cite:mubarakpuri-raheeq p.253}
+## منافقوں کا انخلا
+حتی کہ جب وہ شہر اور احد کے درمیان تھے تو عبد اللہ بن ابی نے تین میں سے ایک حصہ لوگوں کا چھوڑ دیا۔ {cite:ibn-hisham-sira p. 378} اور کہا: «انہوں نے میری اطاعت کی اور میری نافرمانی بھی، ہم نہیں جانتے کہ ہم یہاں اپنی جانیں کیوں قربان کریں اے لوگوں»، پھر وہ منافقین اور شبہ رکھنے والوں میں سے جو اس کے ساتھ تھے واپس لوٹ آیا۔ {cite:ibn-hisham-sira p. 378} اور ان کا پیچھا کیا [[person/abdullah-ibn-amr-ibn-haram|عبد الله بن عمرو بن حرام]]، بنو سلمہ کا بھائی، اللہ ان کی یاد کرے کہ وہ اپنی قوم اور نبی کو نہیں چھوڑیں گے، انہوں نے کہا: اگر ہم جانتے کہ تم لڑ رہے ہو تو ہم تمہیں نہیں بدھتے، لیکن ہم نہیں دیکھتے کہ لڑائی ہوگی۔ {cite:ibn-hisham-sira p. 378} جب انہوں نے منع کیا تو کہا: «اللہ تمہیں اللہ کے دشمن بنائے، تو اللہ اپنے نبی کو تم سے بے نیاز کر دے گا». {cite:ibn-hisham-sira p. 378} اور نبی آگے بڑھے یہاں تک کہ سات سو آدمی ہوں، اور انہوں نے تیر اندازوں کی قیادت عبد اللہ بن جبیر کو سونپی۔ {cite:ibn-hisham-sira p. 379} ابن اسحاق نے ان دونوں گروہوں کے نام بتائے جو ناکام ہونے کے قریب تھے: خزرج کے بنو سلمہ اور اوس کے بنو حارثہ۔ {cite:ibn-hisham-sira p. 401} اور انہوں نے منافقوں کے بارے میں کہا: وہ عبد اللہ بن ابی اور وہ لوگ ہیں جو رسول اللہ کے ساتھ احد کی طرف روانہ ہوتے وقت واپس لوٹے، اور انہوں نے کہا کہ اگر وہ لڑائی کے بارے میں جانتے تو وہ اس کے ساتھ جاتے۔ {cite:ibn-hisham-sira p. 407}
 
-یہ اس کا حصہ ہے [[event/battle-of-uhud|معرکہ احد]].
+## جو خبر کہتا ہے اور جو نہیں کہتا
+خبر میں مستعفی ہونے والوں کی تعداد کا ذکر نہیں ہے، بلکہ کہا گیا ہے: لوگوں کا ایک تہائی۔ {cite:ibn-hisham-sira p. 378} اور اس میں یہ نہیں ہے کہ یہ منافقت کے ظاہر ہونے کا پہلا موقع تھا۔ {cite:ibn-hisham-sira p. 378} اور میوزیم میں درج ہے کہ وہ تقریباً تین سو تھے، اور ان کے مستعفی ہونے کی وجہ نبی کی رائے کو رد کرنا تھا؛ اور خبر ان کے قول کا ذکر کرتی ہے: انہوں نے میری فرمانبرداری کی اور میری نافرمانی بھی کی۔ {cite:ibn-hisham-sira p. 378}

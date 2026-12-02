@@ -2,12 +2,21 @@
 id: event/incident-of-the-poisoned-sheep
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/incident-of-the-poisoned-sheep.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/event/incident-of-the-poisoned-sheep.md}
 ---
-## Résumé
-Une fois la situation à Khaybar stabilisée pour le Prophète et les musulmans, Zaynab bint al-Harith, épouse de Sallam ibn Mishkam, décida d’offrir au Prophète un mouton rôti. Elle lui demanda quelle partie de l’animal il préférait, et on lui répondit qu’il s’agissait de l’épaule. Elle y ajouta alors une grande quantité de poison préparé. {cite:sahih-al-bukhari}
+## Vue d'ensemble
+Lorsque [[place/khaybar|Khaybar]] a accepté les conditions et que le Prophète se reposait là, Zaynab bint al-Harith, épouse de [[person/sallam-ibn-mishkam|Sallam ibn Mishkam]], lui apporta un mouton rôti. {cite:ibn-hisham-sira p. 514}
 
-Lorsque l’on présenta le plat au Prophète, il prit la partie avant de l’animal et en mordit une bouchée, mais il ne put l’avaler ; [[person/bishr-ibn-al-bara|Bichr ibn al-Bara]] en prit une part et l’avala. Le Prophète recracha sa bouchée et dit : « Retirez vos mains : cet os m’indique qu’il est empoisonné. » La couleur de Bichr changea et il mourut dans l’heure qui suivit, en martyr. {cite:sahih-al-bukhari}
+Elle avait demandé quelle partie de celui-ci lui était la plus chère, on lui avait répondu le jarret avant, mit beaucoup de poison là, puis empoisonna le reste et l'apporta. Il prit le jarret avant, mâcha un morceau et ne put l'avaler ; avec lui se trouvait [[person/bishr-ibn-al-bara|Bishr ibn al-Bara']] ibn Marur, qui avait pris comme lui. {cite:ibn-hisham-sira p. 514}
 
-Le Prophète fit venir la femme et lui demanda : qu’est-ce qui vous a poussée à cela ? Elle répondit : « Vous avez tué mon père, mon oncle et mon mari, alors je me suis dit : si c’est un roi, nous nous débarrasserons de lui, et si c’est un prophète, Dieu l’en informera. » Le Prophète la grâcia d’abord ; puis, après la mort de Bishr ibn al-Bara, elle fut tuée en représailles. {cite:mubarakpuri-raheeq}
+## L'avis
+Bishr avala sa bouchée ; le Prophète la recracha et dit que l’os lui avait dit qu’elle était empoisonnée. Il l’appela et elle avoua ; interrogée sur la raison, elle répondit qu’il avait appris de son peuple ce qui ne lui était pas caché, alors elle avait pensé que s’il était roi elle se débarrasserait de lui, et s’il était prophète il serait averti. Il passa outre, et Bishr mourut du repas qu’il avait mangé. {cite:ibn-hisham-sira p. 514}
+
+Ibn Ishaq ajoute, de Marwan ibn Uthman ibn Abi Said ibn al-Mualla, que lors de sa dernière maladie, le Prophète dit à Umm Bishr bint al-Bara qu'il sentait que son aorte était coupée par le repas qu'il avait pris avec son frère à Khaybar, et que les musulmans pensaient que le Prophète était mort en martyr, avec ce que Dieu lui avait honoré de la prophétie. {cite:ibn-hisham-sira p. 514}
+
+## Ce que l'avis dit et ne dit pas
+Il ne donne aucun nombre de ceux qui ont mangé, ne nomme personne sauf Bishr, et n'enregistre aucune punition de la femme. {cite:ibn-hisham-sira p. 514} Sa mort est donnée sans indication de temps, et le livre le compte parmi ceux tués à Khaybar. {cite:ibn-hisham-sira p. 517} L'avis lui-même n'est pas daté ; le livre date la conquête de Khaybar au mois de Safar. {cite:ibn-hisham-sira p. 516}
+
+## À propos de cet enregistrement
+Le dossier est silencieux sur son compte, là où l'avis indique qu'il l'a ignorée. {cite:ibn-hisham-sira p. 514} Il date l'événement du Safar de l'année 7, là où l'avis ne donne pas de date. {cite:ibn-hisham-sira p. 516}
