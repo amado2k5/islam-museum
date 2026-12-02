@@ -2,13 +2,19 @@
 id: event/expedition-of-al-kharrar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02p", source: "source/ibn-hisham-sira, pp. 227, 285, 644" }
 ---
-## Summary
-In Dhu al-Qa'da 1 AH (May 623 CE) the Prophet sent a third detachment (sariyya) under [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]], with twenty men of the [[group/muhajirun|Muhajirun]], to intercept a Quraysh caravan passing the place of [[place/al-kharrar|al-Kharrar]] near al-Juhfa {cite:mubarakpuri-raheeq p.198}.
+## Overview
+At the end of the account of the expedition of al-Ushayra, Ibn Ishaq says that the Prophet had sent [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]] on an expedition in the interval between the expeditions, with eight men of the [[group/muhajirun|The Muhajirun]]; he went out until he reached [[place/al-kharrar|al-Kharrar]] in the land of the [[place/hijaz|Hejaz]], then returned, having met no force. {cite:ibn-hisham-sira p. 285}
 
-## The march and the outcome
-The Prophet gave the detachment a white banner, carried by [[person/al-miqdad-ibn-amr|al-Miqdad ibn Amr]], and ordered them not to go beyond al-Kharrar. The fighters went on foot, hiding by day and marching by night, until they reached al-Kharrar on the morning of the fifth day. They found that the caravan had passed the day before, and the detachment returned without any encounter {cite:mubarakpuri-raheeq p.198} {cite:zad-al-maad 2/84}.
+## The notice
+The notice stands within the expedition of al-Ushayra: the book has the Prophet staying at al-Ushayra of Batn Yanbu' through Jumada I and some nights of Jumada II, and then says that he had sent Sa'd on an expedition in the interval between that. {cite:ibn-hisham-sira p. 285} It records no meeting, no fighting and no one killed, only a going out to al-Kharrar and a return. {cite:ibn-hisham-sira p. 285}
 
-## In The Sealed Nectar (pp.197-200)
-In Dhu al-Qa'da of the first year, the Prophet sent Sa'd ibn Abi Waqqas with twenty riders to intercept the Quraysh caravan. They did not go beyond al-Kharrar, because the caravan had passed the day before {cite:mubarakpuri-raheeq p.198}.
+In the list of the Prophet's expeditions and raids, thirty-eight in all, the expedition of Sa'd ibn Abi Waqqas to al-Kharrar stands third in the count, after Ubayda ibn al-Harith and Hamza, and some people put Hamza's expedition before Ubayda's; al-Kharrar is not in the list of the twenty-seven expeditions he led in person. {cite:ibn-hisham-sira p. 644}
+
+## What the notice says and does not say
+It gives no month and no year, no one killed and no captive, no caravan, whether of Quraysh or any other, no banner and no standard, none of Sa'd's companions, no point from which Sa'd set out, and no target of the sending. {cite:ibn-hisham-sira p. 285} Ibn Ishaq's words leave the month unfixed. {cite:ibn-hisham-sira p. 285} The name al-Kharrar comes again in the book on the Hijra road, after Qudayd. {cite:ibn-hisham-sira p. 227}
+
+## About this record
+The record gives twenty men of the Muhajirun, Dhu al-Qa'da of year 1, al-Kharrar near al-Juhfa, the caravan passing a day ahead, and al-Miqdad ibn Amr carrying the white banner; the notice gives eight men and none of that. {cite:ibn-hisham-sira p. 285}

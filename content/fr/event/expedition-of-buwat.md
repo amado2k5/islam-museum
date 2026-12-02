@@ -2,16 +2,25 @@
 id: event/expedition-of-buwat
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/expedition-of-buwat.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/event/expedition-of-buwat.md}
 ---
-## Résumé
-Le Prophète partit en Rabi’ al-Awwal 2 H (septembre 623 apr. J.-C.) avec deux cents de ses Compagnons afin d’intercepter une caravane Quraysh dans laquelle se trouvait [[person/umayya-ibn-khalaf|Umayya ibn Khalaf al-Jumahi]], accompagnée de cent hommes de Quraysh et de deux mille cinq cents chameaux {cite:mubarakpuri-raheeq p.199}.
+## Vue d'ensemble
+Le Prophète [[person/muhammad|Muhammad]] partit en Rabi' al-Awwal en direction de [[group/quraysh|Quraysh]], sa destination étant [[place/buwat|Buwat]], du côté de Radwa. {cite:ibn-hisham-sira p. 284}
+Il nomma al-Sa'ib ibn Uthman ibn Maz'un à [[place/medina|Médine]] et revint sans rencontrer de force. {cite:ibn-hisham-sira p. 284}
 
-## La marche et le drapeau
-Le Prophète confia le commandement de [[place/medina|Médine]] à [[person/sad-ibn-muadh|Sa’d ibn Mu’adh]]. Le drapeau était blanc et était porté par [[person/saad-ibn-abi-waqqas|Sa’d ibn Abi Waqqas]] {cite:mubarakpuri-raheeq p.199} {cite:zad-al-maad 2/84}.
+## L'avis
+Ibn Ishaq dit que la sortie a eu lieu en Rabi' al-Awwal et que Quraysh était l'objectif. {cite:ibn-hisham-sira p. 284}
+Ibn Hisham ajoute que le député à Médine était al-Sa'ib ibn Uthman ibn Maz'un. {cite:ibn-hisham-sira p. 284}
+Ibn Ishaq poursuit en disant que le Prophète atteignit Buwat depuis la direction de Radwa, puis retourna à Médine sans rencontrer aucune force. {cite:ibn-hisham-sira p. 284}
+Il est resté à Médine pour le reste de Rabi' al-Thani et une partie de Jumada al-Ula. {cite:ibn-hisham-sira p. 284}
 
-L’armée atteignit la montagne de [[place/buwat|Buwat]], du côté de Radwa, face à la route menant à al-Sham. On constata que la caravane avait déjà réussi à passer, et les musulmans retournèrent à Médine sans rencontrer l’ennemi {cite:mubarakpuri-raheeq p.199} {cite:ibn-hisham-sira 1/598}.
+## Ce qu'il dit et ne dit pas
+La date de l'avis est uniquement un mois, Rabi' al-Awwal ; elle ne donne pas l'année. {cite:ibn-hisham-sira p. 284}
+Il ne donne aucun nombre d'hommes et ne nomme ni bannière ni porteur de bannière. {cite:ibn-hisham-sira p. 284}
+Il ne signale aucun combat, aucune perte et aucun butin, et son seul résultat est le retour sans rencontre. {cite:ibn-hisham-sira p. 284}
+Il n'est pas indiqué qu'une caravane ait été interceptée ou que les musulmans se soient approchés d'une ; Quraysh n'est nommé que comme la cible prévue. {cite:ibn-hisham-sira p. 284}
 
-## Dans *Le Nectar Scellé* (pp. 197-200)
-En Rabi’ al-Awwal de la deuxième année, le Prophète partit avec deux cents de ses Compagnons afin d’intercepter une caravane Quraysh dans laquelle se trouvait Umayya ibn Khalaf. Il atteignit Buwat sans rencontrer de résistance et confia le commandement de Médine à Sa’d ibn Mu’adh {cite:mubarakpuri-raheeq p.199}.
+## À propos de cet enregistrement
+Le registre du musée indique deux cents compagnons, une caravane Quraysh sous Umayya ibn Khalaf avec cent hommes et deux mille cinq cents chameaux, Sa'd ibn Mu'adh en tant que député et Sa'd ibn Abi Waqqas portant une bannière blanche. {cite:ibn-hisham-sira p. 284}
+L'avis d'Ibn Hisham n'a rien de tout cela : il nomme al-Sa'ib ibn Uthman ibn Maz'un comme adjoint, ne donne ni chiffres, ni bannière, ni caravane. La page suit l'avis. {cite:ibn-hisham-sira p. 284}
