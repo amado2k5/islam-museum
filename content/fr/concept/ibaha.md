@@ -2,32 +2,32 @@
 id: concept/ibaha
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/ibaha.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/concept/ibaha.md}
 ---
-## Résumé
-L’Encyclopédie koweïtienne de Fiqh, dans la section consacrée à ses effets, définit la permissibilité (ibaha) comme un acte qui n’entraîne aucun péché. Elle distingue, selon sa source, la permissibilité originelle et la permissibilité légiférée, et, selon sa nature intégrale et partielle, elle en distingue quatre catégories. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406}
+## Vue d'ensemble
+Lexicalement, ibaha signifie rendre licite : abhahtuka al-shay' signifie je l'ai rendu licite pour toi, et le mubah est l'opposé de l'interdit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1399}
+Les usuliyyun l'ont défini comme l'adresse de Dieu concernant les actes de ceux qui sont soumis à une obligation, un choix sans rétribution. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1399}
+Les juristes l'ont défini comme la permission d'accomplir l'acte selon la volonté de l'agent dans les limites de la permission. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1400}
+Le licite, étant le contraire de l'illicite, comprend le permis, le recommandé, l'obligatoire et le déconseillé sans restriction, selon la majorité, et comme tanzih, le degré le plus léger de désapprobation, selon Abu Hanifa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1400}
 
-## Exemples de propriétés autorisées
-Parmi les biens que les juristes considèrent comme permis figurent l'eau, les pâturages, le feu, les terres non réclamées, les trésors enfouis, les minéraux et les animaux sans propriétaire, chacun étant soumis à des règles spécifiques. Les juristes estiment que les infrastructures publiques autorisées par le législateur pour le confort du peuple, telles que les mosquées et les routes, font l'objet de règles spécifiques. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
+## Permissibilité et choix
+La permissibilité est le choix du Législateur entre agir et s'abstenir, les deux côtés étant égaux, sans récompense ni punition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1401}
+Le recommandé est également un choix entre agir et ne pas agir, mais son action est préférée et récompensée, tandis que la permissivité ne favorise aucun côté et n'entraîne ni récompense ni punition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1401}
 
-## La permission du législateur et du peuple
-Selon la source, la permissibilité est soit originelle, c'est-à-dire lorsqu'aucun texte du législateur n'a été donné et que la question reste soumise à la loi par défaut, soit législative, c'est-à-dire lorsqu'un texte offre le choix, soit dès le départ, comme pour la permission de manger et de boire, soit après une décision contraire antérieure, comme dans le cas de l'abrogation et des concessions. L'Encyclopédie note que la permissibilité originelle devient législative une fois la loi édictée, et cite à l'appui le verset mentionné dans [[passage/quran-2-29|al-Baqara 29]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
+## Divisions de la permissibilité
+Par sa source, il se divise en original, où aucun texte n'est venu et il reste sur le défaut, et législatif, où un texte donne le choix. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1405}
+### Dans son ensemble et en partie
+Le premier permet la partie tandis que le tout est obligatoire, comme dans le cas de manger : un type peut être mangé et un autre laissé, mais s'abstenir complètement est interdit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Le second permet la partie tandis que le tout est recommandé, comme dans le fait de profiter de bonne nourriture et boisson au-delà du besoin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Le troisième permet la partie tandis que le tout est interdit, comme les choses permises dont la continuation nuit à la probité, telles que jurer habituellement et maudire les enfants. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Le quatrième permet la partie tandis que le tout est détesté, comme un jeu permis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
 
-Quant à la permission, il en existe deux types. Dans le premier cas, la chose est mise à disposition pour être consommée, comme lors des repas de fête où l'on est autorisé à manger et à boire, mais non à emporter de la nourriture, et dans le cadre de l'hospitalité. Dans le second cas, elle est mise à disposition pour usage seulement, comme lorsque le propriétaire d'un animal ou d'une voiture laisse quelqu'un d'autre la conduire, ou lorsque le propriétaire de livres permet à quelqu'un de les lire, ou encore lorsqu'une personne qui n'est pas propriétaire de la chose mais qui en a le droit d'usage, comme un locataire ou un emprunteur, accorde la permission. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1405}
-
-## Ses divisions en tout et en partie
-L'Encyclopédie divise la permissibilité, selon le rapport de la partie au tout, en quatre catégories :
-
-1. L'autorisation d'une partie est requise alors que l'autorisation du tout est obligatoire, comme pour l'alimentation : un type particulier de nourriture est permis, mais l'abstinence totale est interdite si elle entraîne la mort.
-2. Il est recommandé de s'autoriser une partie tout en s'autorisant le tout, comme pour jouir de ce qui dépasse le nécessaire parmi les bonnes choses ; s'en abstenir totalement va à l'encontre de la recommandation de parler de la bénédiction de Dieu.
-3. L'autorisation d'une partie alors que le tout est interdit, comme pour les actes permis dont la pratique constante nuit à la droiture, tels que jurer habituellement ou maudire ses enfants.
-4. L'autorisation d'une partie alors que l'ensemble est désapprouvé, comme pour un jeu autorisé qui est désapprouvé lorsqu'il est pratiqué constamment.
-
-{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406}
-
-## Ses effets
-L'Encyclopédie mentionne parmi les effets de la permissibilité la levée du péché et de la difficulté, puisque la permissibilité est définie comme un acte qui n'entraîne aucun péché ; et l'établissement d'une propriété établie sur la chose, ainsi que d'un droit exclusif sur son usage. Une permission de manger lors d'un festin n'autorise aucune autre disposition de la nourriture que la consommation, sauf avec le consentement du propriétaire, par coutume ou par un signe clair ; en cela, la permissibilité diffère d'un don ou d'une charité en conférant la propriété, et d'un legs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1406} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1407}
-
-## Admissibilité et responsabilité
-L'Encyclopédie note que la permissibilité n'exclut généralement pas la responsabilité, car la permission divine, bien qu'elle atténue la difficulté et le péché, peut engendrer une responsabilité : la permission d'utiliser une chose implique de la protéger de la destruction, et tout dommage survenu donne lieu à réparation. Elle rapporte les deux avis d'al-Qarafi sur le cas où une personne prend la nourriture d'autrui sous la contrainte, sans trancher entre eux ici. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1407}
+## Effets
+Son premier effet est de soulever le péché et la difficulté : aucun péché ne suit l'acte permis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+Un autre effet est la propriété stable de l'objet et l'utilisation exclusive du bénéfice. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1406}
+La permission des gens est de deux sortes : le contrôle sur l'objet pour la consommation, et le contrôle sur celui-ci uniquement pour l'usage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1405}
+La permissibilité n'exclut pas la responsabilité en général. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1407}
+[[person/al-qarafi|Shihab al-Din al-Qarafi]] a rapporté deux avis sur le fait de prendre la nourriture d'autrui en cas de nécessité : l'un nie la responsabilité parce que le propriétaire était obligé de donner ; le second l'affirme, étant le plus évident et le plus célèbre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1407}
+La permission des gens ne se termine pas par une simple rétractation : le bénéficiaire de la permission doit savoir, comme l'exigent les règles hanafites et le dit un avis shafi'ite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408}
+[[person/al-suyuti|Jalal al-Din al-Suyuti]] dans al-Ashbah wa-l-naza'ir rapporte un autre avis shafi'ite : la permissibilité prend fin par la simple rétractation de celui qui permet, même s'il ne sait pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1408}
