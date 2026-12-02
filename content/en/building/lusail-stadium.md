@@ -1,14 +1,20 @@
 ---
 id: building/lusail-stadium
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: en
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7)", model: "Devin", run: devin-building-7, source: "QFA stadium page, read 29 October 2026" }
 ---
-## Overview
-A football stadium in Lusail City, north of Doha, with a seating capacity of 88,966. It is the largest venue by capacity of the 2022 World Cup. {cite:qfa-lusail-stadium}
 
-## Design
-Its design is inspired by the interplay of light and shadow in traditional Arab lanterns. {cite:qfa-lusail-stadium}
+## Summary
+Lusail Stadium stands in Lusail City north of Doha; the Qatar Football Association calls it the largest FIFA World Cup venue by capacity, with a design inspired by the interplay of light and shadow in traditional Arab lanterns {cite:qfa-lusail-stadium}.
 
-## Matches
-It hosted the 2022 FIFA World Cup final and the 2025 Arab Cup final. {cite:qfa-lusail-stadium}
+## Location and capacity
+The stadium is located in Lusail City, with a total seating capacity of 88,966 {cite:qfa-lusail-stadium}.
+
+## Design and major matches
+Its design is inspired by the interplay of light and shadow in traditional Arab lanterns {cite:qfa-lusail-stadium}. It hosted the FIFA World Cup 2022 Final, the 2025 Arab Cup Final, and other major matches {cite:qfa-lusail-stadium}.
+
+## Curatorial notes
+- Source read: Qatar Football Association stadium page, an official body page.

@@ -2,12 +2,16 @@
 id: object/kaaba-key-nuhad-es-said-740
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/object/kaaba-key-nuhad-es-said-740.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-5-i18n)", model: "SWE-2", run: devin-object-5-mt, source: "content/ar/object/kaaba-key-nuhad-es-said-740.md" }
 ---
-## Ringkasan
-Kunci Ka'bah terbuat dari baja berinlay perak, sepanjang 29 cm, diperkirakan berasal dari sekitar tahun 740 H / 1340 M oleh buku Koleksi Nihad Al-Saeed (Riyadh 1985), dan diyakini dibuat di Mekah. {cite:nuhad-es-said-collection-islamic-metalwork-1985 p. 19}
+## Ikhtisar
+Kunci [[building/kaaba|Ka'bah]] dari baja yang disepuh perak, panjangnya 29 cm, diperkirakan dibuat di Mekah sekitar 740 H ⁦(1340 M)⁩, dalam koleksi Nuhad Es-Said {cite:nuhad-es-said-collection-islamic-metalwork-1985 p. 19}.
 
-## Maknanya
-Pengantar buku kecil menyatakan bahwa dua kunci Ka'bah dalam koleksi tersebut, kemungkinan dibuat di Mekah sendiri, mengungkapkan aspek yang kurang dikenal dari tradisi seni Hijazi yang berkembang pesat pada abad ke-13 dan ke-14. {cite:nuhad-es-said-collection-islamic-metalwork-1985 p. 2} {cite:nuhad-es-said-collection-islamic-metalwork-1985 p. 3}
+## Konteks benda
+Katalog memamerkan dua kunci Ka'bah dalam koleksi; kunci ini yang kedua, bernomor 18, dan keduanya diperkirakan buatan bengkel-bengkel Mekah sendiri; katalog memandangnya mengungkap sisi tradisi seni Hejaz yang berkembang pada abad ke-13 dan ke-14 yang jarang diketahui {cite:nuhad-es-said-collection-islamic-metalwork-1985 p. 2} {cite:nuhad-es-said-collection-islamic-metalwork-1985 p. 3}. Pameran yang melahirkan katalog ini adalah pameran pembuka King Faisal Center for Research and Islamic Studies di Riyadh pada 1985, dan itulah pertama kalinya koleksi dipamerkan kepada publik di dunia Islam {cite:nuhad-es-said-collection-islamic-metalwork-1985 p. 3}.
+
+## Catatan untuk pemeriksa
+- Sumber yang dibaca: pindaian katalog koleksi Nuhad Es-Said ⁦(Riyadh 1985/1405)⁩, komentar Arab dan Inggris pada hlm. 19 pindaian, dan pendahuluan hlm. 2–3.
+- Katalog menarikhkan kunci sekitar 740 H/1340 M; ia tidak menyebut fungsi historis kunci maupun tempat penyimpanannya kini.

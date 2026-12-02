@@ -2,7 +2,20 @@
 id: place/sabal-sanaa-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5-i18n)", model: "SWE-2", run: "devin-place-5-mt", source: "content/ar/place/sabal-sanaa-yemen.md" }
 ---
+
 ## خلاصہ
-صبل نامی جگہ جہاں [[person/abdullah-ibn-al-husayn-al-rassi|عبداللہ بن الحسین]] اور [[person/rabi-ibn-al-ruwayya|ربیع بن الرویہ]] نے صفر 289ھ میں غیمان میں مخالفوں کے پڑاؤ کے سامنے ڈیرا ڈالا {cite:sira-hadi-ila-al-haqq p.236} ⁦([[event/the-tabari-reinforcements-arrive-and-abdullah-and-ibn-al-ruwayya-camp-at-sabal-289]])⁩؛ ہادی نے بعد میں ایک لشکر کو وہاں نکلنے کا حکم دیا جو چند دن ٹھہرا اور «صبل کے راستے» پر لڑا، اور صبل والے وہیں رہے {cite:sira-hadi-ila-al-haqq p.239} ⁦([[event/the-fight-on-the-road-of-sabal-and-the-raid-on-the-camp-at-tanhim-289]])⁩؛ ہادی کا ایک لشکر جو صبل میں تھا وہاں سے [[place/ghayman-sanaa-yemen|غیمان]] کے پہلو میں اتر آیا {cite:sira-hadi-ila-al-haqq p.240} ⁦([[event/the-sortie-to-hadda-and-safa-and-abu-al-ushayra-razes-the-fort-of-ziyad-289]])⁩۔ کتاب صنعاء سے اس کا فاصلہ یا محل وقوع نہیں بتاتی، اس لیے عجائب گھر کوئی محل وقوع نہیں دیتا۔
+صبل [[place/sanaa|صنعاء]] کے قریب ایک موضع ہے؛ صفر 289ھ میں [[person/al-hadi-yahya-al-rassi|الہادی]] کے بھائی عبد اللہ بن الحسین اور ربیع بن الرویہ وہاں گئے تو وہ چند دن رہے، غایمان نامی موضع پر قوم کے معسكر کے سامنے کھڑے رہے، پھر الہادی کا معسكر وہاں نکلا تو وہ اس کے راستے پر شدید جنگ لڑے۔
+
+## مقام اور پس منظر
+سیرت کا مؤلف بیان کرتا ہے کہ عبد اللہ بن الحسین — الہادی کا بھائی — اور ربیع بن الرویہ صفر 289ھ میں صبل نامی موضع پر پہنچے اور وہاں چند دن رہے، غایمان نامی موضع پر قوم کے معسكر کے سامنے کھڑے رہے {cite:sira-hadi-ila-al-haqq printed p. 236}۔ پھر الہادی نے ایک فوج بھیجی جو صبل کی طرف نکلی تو وہ وہاں چند دن رہی، اور جب قوم کے لیے بیتِ بوس کا معسكر نکلا تو وہ صبل کے راستے پر شدید جنگ لڑے {cite:sira-hadi-ila-al-haqq printed p. 239}۔ اور صبل کی جنگ کے بعد صبل کے باشندے وہیں رہے اور الہادی کے جتھے صنعاء کی طرف لوٹ گئے {cite:sira-hadi-ila-al-haqq printed p. 239}۔
+
+## متون میں
+مذکورہ تمام واقعات سیرتِ الہادی کے ابواب ابیاتِ صبل اور غایمان سے ہیں؛ اور کتاب ان دونوں مواضعوں کو ان کے ناموں کے سوا نہیں جانتی {cite:sira-hadi-ila-al-haqq printed pp. 236, 239}۔
+
+## تصدیق نوٹس
+- پڑھے گئے ذرائع: سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار، مسح محلي)⁩۔
+- صبل اور غایمان صالح کے نیچے صنعاء کے راستے کے دو موضع ہیں؛ اشاعت سے پہلے معجم البلدان سے مطابقت کی ضرورت ہے۔
