@@ -9,17 +9,17 @@ label:
 roles: [poet, merchant, writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لعلي بن إسحاق الزاهي، الشاعر والتاجر البغدادي، توفي سنة ٩٦٣م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ali ibn Ishaq al-Zahi, the Baghdad poet and merchant, d. 963; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Ali ibn Ishaq al-Zahi, poeta y comerciante de Bagdad, fallecido en 963; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Ali ibn Ishaq al-Zahi, poète et marchand de Bagdad, mort en 963; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "بغداد کے شاعر اور تاجر علی ابن اسحاق الزاحی کے لیے کارڈ کا مسودہ، ڈی۔ 963; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "963 yılında ölen Bağdalı şair ve tüccar Ali ibn İshaq al-Zahi'nin ön kartı vardır; biyografik kitaplarda kendisinden bahsedilir, ancak biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Ali ibn Ishaq al-Zahi, penyair dan pedagang Baghdadi, yang meninggal pada tahun 963 M; buku biografi menyebutkannya, tetapi biografinya belum diulas di halaman."
+  ar: "الزاهي شاعر بغدادي مشهور، كان وصافاً محسناً كثير الملح، وذكر عميد الدولة أنه ولد سنة 318 هـ وتوفي ببغداد سنة 352 هـ، وأن شعره في أربعة أجزاء وأكثره في أهل البيت. {cite:wafayat-ayan vol. 3 p. 371}"
+  en: "Al-Zahi was a famous Baghdadi poet, a skilled describer full of wit; Amid al-Dawla says he was born in 318 AH and died in Baghdad in 352 AH, and that his poetry fills four parts, mostly about the Ahl al-Bayt. {cite:wafayat-ayan vol. 3 p. 371}"
+  es: "Ali ibn Ishaq al-Zahi, poeta y comerciante de algodón de Bagdad, nacido en 318 AH y fallecido en Bagdad en 352 AH según Amid al-Dawla; su poesía llena cuatro partes y trata sobre todo de la Ahl al-Bayt. {cite:wafayat-ayan vol. 3 p. 371}"
+  fr: "Ali ibn Ishaq al-Zahi, poète et marchand de coton de Bagdad, né en 318 AH et mort à Bagdad en 352 AH selon Amid al-Dawla ; sa poésie remplit quatre parties et traite surtout de la famille du Prophète. {cite:wafayat-ayan vol. 3 p. 371}"
+  ur: "بغداد کے شاعر اور تاجر علی بن اسحاق الزاہی کے لیے مسودہ کارڈ، جنہیں عمید الدولہ کے مطابق 318ھ میں پیدا ہوئے اور 352ھ میں بغداد میں فوت ہوئے؛ ان کا کلام چار اجزا میں تھا اور زیادہ تر اہل بیت کے بارے میں تھا۔ {cite:wafayat-ayan vol. 3 p. 371}"
+  tr: "Bağdatlı şair ve pamuk tüccarı Ali ibn İshak el-Zahi için ön kart; Amid al-Dawla'ya göre 318 H.'de doğmuş, 352 H.'de Bağdat'ta ölmüştür; şiiri dört cüz tutar ve çoğunlukla Ehl-i Beyt hakkındadır. {cite:wafayat-ayan vol. 3 p. 371}"
+  id: "Al-Zahi adalah penyair Baghdad yang terkenal dan pandai menggambarkan; menurut Amid al-Dawla ia lahir pada tahun 318 H dan wafat di Baghdad pada tahun 352 H; syairnya memenuhi empat jilid dan sebagian besar tentang Ahl al-Bayt. {cite:wafayat-ayan vol. 3 p. 371}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/wafayat-ayan]
 external_ids:
   wikidata: Q97152438
   viaf: "305137077"
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0088
 status:
-  review: draft
+  review: published
   completeness: 1
 occupations:
   - job: job/merchant

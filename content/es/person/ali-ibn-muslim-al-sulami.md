@@ -2,8 +2,13 @@
 id: person/ali-ibn-muslim-al-sulami
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ali-ibn-muslim-al-sulami.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent (Claude Code)", model: claude-haiku-5-5, run: claude-person-17-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
 ---
 ## Resumen
-Jamal al-Islam 'Ali b. Muslim al-Sulami, muftí de Siria; compañero del singular imán Shaykh Abu'l-Qasim Ibn al-Summayt. Cuando su enseñanza en la Aminiyya —su primer maestro— flaqueó, Shaykh Abu Hamid al-Ghazali lo acogió y lo llevó a la Mezquita Omeya como muqri' del Corán; al-Ghazali lo elogió, lo recomendó e instó a la gente a preservar su saber. Se le confirió Bab Manzur en dirección a la ciudad de Jenin, cerca de Nablus, una aldea llamada Basoraja, donde se estableció; Ibn al-Jawzi dice que murió en 533. {cite:shadharat-dhahab p. 584}
+Jamal al-Islam ʿAli ibn Muslim al-Sulami, muftí de Siria; compañero del incomparable imán, el jeque Abu al-Qasim Ibn al-Sumayt. Cuando su enseñanza en al-Aminiyya — de la que fue el primer profesor — decayó, el jeque Abu Hamid al-Ghazali lo tomó bajo su protección y lo introdujo en la mezquita omeya de Damasco como lector del Corán; al-Ghazali lo elogiaba, lo recomendaba y exhortaba a la gente a conservar su saber. Le fue conferido Bab Manzur hacia la ciudad de Yenín, cerca de Nablus, en una aldea llamada Basraja, donde se estableció; Ibn al-Yawzi dice que murió en 533 AH. {cite:shadharat-dhahab p. 584}
+
+## Según al-Zirikli
+Al-Zirikli lo nombra ʿAli ibn al-Muslim ibn Muhammad ibn ʿAli ibn al-Fath, Abu al-Hasan, Jamal al-Islam al-Sulami, que murió en 533 AH (1139 EC). {cite:al-aalam vol. 5 p. 22} Lo describe como especialista chafií en derecho de sucesiones (faradi) de Damasco, que fue muftí de Siria en su época, autor de obras de fiqh y tafsir, y cita a Ibn Asakir según el cual no dejó a nadie semejante a él. {cite:al-aalam vol. 5 p. 22}
+
+Entre sus libros figuran Ahkam al-Juntha, que quienes lo vieron consideran lo más alto de su género, y un tratado sobre la zakat de los camellos, conservado en manuscrito en la biblioteca Chester Beatty. {cite:al-aalam vol. 5 p. 22}

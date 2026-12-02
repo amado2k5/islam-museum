@@ -2,8 +2,15 @@
 id: person/abd-al-rahman-al-sharbini
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-rahman-al-sharbini.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent (prose-gaps packet claude-vast-1)", model: claude-haiku-5-5, run: claude-vast-1-translate, source: "translated from content/ar/person/abd-al-rahman-al-sharbini.md" }
+status: { review: published }
 ---
 ## Özet
-Abd al-Rahman ibn Muhammed bin Ahmed al-Sharbini al-Masri, bir Şafii hukukçusu, usul retorikçisi, çeşitli bilimler alimi olup, 1322-1324 Hicri yıllarında Ezher Camii'nin şeyhi olarak görev yapmış ve Kahire'de ölmüştür. Eserleri arasında Şafii fıkı dalları üzerine 'Haşiyet Bahca', Usul'de 'Taqrif 'ala Jam' al-Jawami' ve Talkhis al-Miftah'ın retorik açıklamasına dair bir yorum olan 'Fayd al-Miftah' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13758-13759} bulunmaktadır. Ölüm tarihi kitapta (?-1326 H) yer almaktadır.
+Abdurrahman bin Muhammed bin Ahmed eş-Şirbini el-Mısri; Kahire'li Şafii fakih, usulcü ve belagat alimi, başka ilimlerle de uğraşmış biri. 1322-1324 H. yılları arasında Camiu'l-Ezher şeyhliğini yaptı ve Kahire'de vefat etti. Eserleri arasında Şafii fıkhının furuuna dair "Haşiyetü Behce", usulde "Tekrir ala Cem'i'l-Cevami'", belagatte "Telhisü'l-Miftah" şerhi üzerine bir tekrir olan "Feyzü'l-Miftah" bulunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13758-13759}. Kitapta vefat tarihi ⁦(?-1326 H.)⁩ olarak geçer.
+
+## Zirikli'ye göre: nesep ve görevi
+Zirikli, Abdurrahman bin Muhammed bin Ahmed eş-Şirbini'yi tanıtır; vefatını 1326 H. (1908 M.) olarak kaydeder ve onu Mısırlı Şafii fakih ve usulcü olarak niteler. {cite:al-aalam vol. 3 p. 334} Camiu'l-Ezher şeyhliğini 1322'den 1324 H.'ye kadar yürüttüğünü söyler. {cite:al-aalam vol. 3 p. 334}
+
+## Zirikli'ye göre: eserleri ve huyları
+Basılmış iki eserini zikreder: usulde "Cem'u'l-Cevami'" üzerine bir tekrir ve belagatte "Telhisü'l-Miftah" şerhi üzerine bir tekrir olan "Feyzü'l-Fettah". {cite:al-aalam vol. 3 p. 334} Ayrıca dindar ve zahid olduğunu, büyüklere yaltaklanmadığını ve Kahire'de vefat ettiğini ekler. {cite:al-aalam vol. 3 p. 334}

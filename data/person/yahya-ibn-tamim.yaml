@@ -21,7 +21,7 @@ provenance:
   run: prose-fill-persons-batch100
 relations:
   - { type: ruler_of, target: place/ifriqiya, sources: [source/wikidata], confidence: low, note: "Tamim — Zirid ruler of Ifriqiya, succeeded his father at al-Mahdiyya in Dhu al-Hijja 497 aged 43; left thirty " }
-sources: [source/wafayat-ayan]
+sources: [source/wafayat-ayan, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

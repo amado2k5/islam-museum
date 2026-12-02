@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأحمد بن عمر المدلجي المعروف بالنشائي، فقيه شافعي القرن الرابع عشر، توفي سنة ١٣٥٦م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ahmad ibn Umar al-Mudliji known as al-Nasha'i, the fourteenth-century Shafi'i jurist, d. 1356; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Ahmad ibn Umar al-Mudliji, conocido como al-Nasha'i, jurista shafi'í del siglo XIV, fallecido en 1356; la entrada biográfica aún no ha sido verificada en la página."
-  fr: "Fiche de candidature d'Ahmad ibn Umar al-Mudliji, dit al-Nasha'i, juriste chaféite du XIVe siècle, mort en 1356; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "چودھویں صدی کے شافعی فقیہ احمد بن عمر المدلجی کے لیے مسودہ کارڈ جسے النشاعی کے نام سے جانا جاتا ہے۔ 1356; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "1356 yılında ölen, on dördüncü yüzyılın Şafii hukukçusu Ahmad ibn Umar al-Mudlaji'nin ön kartı; önemli kişilerin sözlüklerinde adı geçmektedir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Ahmad ibn Umar al-Mudlaji, yang dikenal sebagai al-Nasha'i, seorang ahli hukum Shafi'i abad keempat belas, yang meninggal pada tahun 1356 M; ia disebutkan dalam kamus tokoh-tokoh terkemuka, dan biografinya belum pernah ditinjau di halaman tersebut."
+  ar: "هو أحمد بن عمر بن أحمد المدلجي، أبو العباس، كمال الدين، النشائي، فقيه شافعي مصري توفي بالقاهرة، ذكر الزركلي أنه عاش من 691 إلى 757 هـ، وله ⁦(المنتقى)⁩ في الفقه. {cite:al-aalam vol. 1 p. 186}"
+  en: "Ahmad ibn Umar ibn Ahmad al-Mudliji, Abu al-'Abbas Kamal al-Din, known as al-Nasha'i, was an Egyptian Shafi'i jurist who died in Cairo; al-Zirikli gives his years as 691-757 AH, and his works include al-Muntaqa in jurisprudence. {cite:al-aalam vol. 1 p. 186}"
+  es: "Ahmad ibn Umar ibn Ahmad al-Mudliji, Abu al-'Abbas Kamal al-Din, conocido como al-Nasha'i, fue un jurista shafií egipcio que murió en El Cairo; al-Zirikli da sus años de vida como 691-757 AH, y entre sus obras figura al-Muntaqa de derecho. {cite:al-aalam vol. 1 p. 186}"
+  fr: "Ahmad ibn Umar ibn Ahmad al-Mudliji, Abu al-'Abbas Kamal al-Din, dit al-Nasha'i, était un juriste chafiite égyptien, mort au Caire ; al-Zirikli donne ses années de vie comme 691-757 AH, et ses œuvres comprennent al-Muntaqa en droit. {cite:al-aalam vol. 1 p. 186}"
+  ur: "احمد بن عمر بن احمد المدلجی، ابو العباس، کمال الدین النشائی، مصری شافعی فقیہ جن کی وفات قاہرہ میں ہوئی؛ زرکلی کے مطابق ان کی عمر 691 سے 757ھ تک رہی، اور ان کی تصانیف میں فقہ کی ⁦(المنتقی)⁩ شامل ہے۔ {cite:al-aalam vol. 1 p. 186}"
+  tr: "Ahmed ibn Ömer el-Mudliji, Ebu'l-Abbas Kemaleddin en-Naşai, Mısırlı bir Şafii fakihtir ve Kahire'de vefat etmiştir; Zirikli yaşamını 691-757 H. olarak verir ve eserleri arasında fıkıhta al-Muntaqa vardır. {cite:al-aalam vol. 1 p. 186}"
+  id: "Ahmad ibn Umar al-Mudliji, Abu al-Abbas Kamal al-Din al-Nasha'i, ahli fikih Syafi'i Mesir yang wafat di Kairo; menurut al-Zirikli ia hidup antara 691 dan 757 H, dan di antara karyanya dalam fikih adalah al-Muntaqa. {cite:al-aalam vol. 1 p. 186}"
 wings: [people]
 regions: [egypt-nile]
 periods: [period/mongol-post-mongol]
@@ -32,7 +32,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0066
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/misr, note: "Only the record-level region (egypt-nile) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
