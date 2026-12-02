@@ -1,15 +1,16 @@
 ---
 id: person/hind-ibn-abi-hala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hind-ibn-abi-hala.md}
 ---
 
 ## موجز
-ابن [[person/khadija|خديجة بنت خويلد]] من زوجها أبي هالة؛ ربيب النبي، نقل عنه أوصف النعوت المشهورة لشمائله ومجلسه {cite:mubarakpuri-raheeq ص486}.
+ابن [[person/khadija|خديجة بنت خويلد]] من زوجها أبو هلا؛ ابن النبي بالتقيي، الذي ورث منه أحد أشهر أوصافه عن حجمه وجلسه {cite:mubarakpuri-raheeq p. 486}.
 
-## خبره
-كان هند بن أبي هالة ابن خديجة من قبل النبي، ونشأ في بيته {cite:zad-al-maad}. وروى عنه نعت طويل لخلق النبي ومجلسه حفظته كتب الشمائل: كان متواصل الأحزان دائم الفكرة، ليست له راحة، ولا يتكلم في غير حاجة، طويل السكوت، يفتتح الكلام ويختمه بأشداقه، ويتكلم بجوامع الكلم فصلاً لا فضول فيه ولا تقصير {cite:mubarakpuri-raheeq ص486؛ jami-al-tirmidhi}.
+## روايته
+كان هند بن أبي هلا ابن خديجة أمام النبي، ونشأ في بيته {cite:zad-al-maad}. روى وصفا طويلا لشخصية النبي ومقاعده التي احتفظت بها كتب الشمائل: دائما ما يكون مرتبطا بالهموم، دائما في التفكير؛ لم يكن لديه راحة، ولم يتكلم بلا حاجة؛ وبينما كان في صمت طويل، يفتح الكلام ويغلقه بأكمل الكلمات، ونطق خطابا شاملا، دقيقا، بلا عجز أو نقص {cite:mubarakpuri-raheeq p. 486; jami-al-tirmidhi}.
 
-## للزوار الصغار
-ربيب النبي الذي وصف للناس كيف كان يجلس ويتكلم، فحفظ التاريخ بفضله أدق تفاصيل هيئته وخُلقه.
+## للزوار الشباب
+ابن النبي بالتبني الذي وصف للناس كيف كان يجلس ويتحدث — ومن خلاله احتفظ التاريخ بأدق تفاصيل شخصيته وشخصيته.

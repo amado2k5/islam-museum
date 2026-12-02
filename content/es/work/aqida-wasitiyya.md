@@ -2,12 +2,13 @@
 id: work/aqida-wasitiyya
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/aqida-wasitiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/work/aqida-wasitiyya.md}
 ---
-## Visión general
-Tratado sobre el credo de la Gente de la Sunna y la Comunidad, escrito por [[person/ibn-taymiyya|Ibn Taymiyya]] en el año 698 de la Hégira en respuesta a una petición de uno de los jueces de Wasit. En el año 705 de la Hégira se celebró una sesión para debatirlo en Damasco. {cite:aqida-wasitiyya}
+## Resumen
+"Al-Aqeedah al-Wasitiyyah" es un tratado sobre el credo de Ahl al-Sunnah wal Jama'ah, que [[person/ibn-taymiyya|Ibn Taymiyyah]] Escribió en 698 H a petición de un Qazi de Wasit. Se celebró un concilio en Damasco en 705 H. {cite:aqida-wasitiyya}
 
-La portada de la edición indica que fue escrita en el año 698 de la Hégira a petición de uno de los jueces de Wasit. Esta es una única fuente, por lo que se necesita una fuente adicional para determinar la fecha de composición.
+Según la portada del libro, fue compilado en 698 H a petición de un Qazi de Wasit. Esta es la misma fuente, por lo que se requiere una fuente adicional para la fecha de compilación.
 
-El tratado comienza con una introducción sobre el credo de la secta salvada. A continuación, incluye secciones sobre los nombres y atributos divinos, la palabra de Dios y el Corán, la visión de Dios, el Último Día, la predestinación, la fe, los Compañeros, la familia del Profeta, los milagros de los santos, el seguimiento de los primeros musulmanes y la exhortación al bien. Esta edición añade un relato del debate celebrado en el año 705 de la Hégira. {cite:aqida-wasitiyya}
+## Estructura
+El tratado comienza con el prefacio de las creencias del grupo que se salva de la salvación. Luego hay capítulos sobre nombres y atributos, las palabras de Alá y el Corán, la visión de Alá, el Más Allá, el destino, la fe, los Compañeros, Ahl al-Bayt, milagros de los santos, siguiendo la Salaf y el fomento de la bondad. La edición también incluye el incidente de la sesión de debate en 705 H. {cite:aqida-wasitiyya}

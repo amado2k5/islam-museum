@@ -2,13 +2,14 @@
 id: person/al-sirafi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-sirafi.md}
 ---
-## خلاصہ
-ابو سعید الحسن بن عبداللہ بن المرزبان السیرافی، مشہور نحوی اور لغوی، جو [[place/baghdad|بغداد]] میں رہے۔ {cite:wafayat-ayan p.72-73}
+## جائزہ
+ابو سعید الحسن ابن عبداللہ ابن المرزبان السرافی ایک معروف گرامر اور لسانی ماہر تھے جو [[place/baghdad|بغداد]]. {cite:wafayat-ayan p.72-73}
 
-## تصانیف
-انھوں نے سیبویہ کی کتاب کی شرح لکھی، اور ابن خلکان کہتے ہیں کہ تحقیق سے ان پر وہ باتیں ظاہر ہوئیں جو دوسروں پر ظاہر نہ ہوئیں۔ پھر انھوں نے «الاقناع» تصنیف کی، اور اس کی تکمیل سے پہلے وفات پا گئے، تو ان کے بیٹے ابو محمد یوسف نے اسے مکمل کیا۔ {cite:wafayat-ayan p.72-73}
+## ان کے کام
+انہوں نے صفویہ کی کتاب پر تفسیر لکھی، اور ابن خلیکن کہتے ہیں کہ وہ تحقیق میں وہ دیکھے جو دوسروں نے نہیں دیکھی۔ پھر انہوں نے "العقرن" لکھی اور اسے مکمل کرنے سے پہلے ہی وفات پا گئے، جبکہ ان کے بیٹے ابو محمد یوسف نے اسے مکمل کیا۔ {cite:wafayat-ayan p.72-73}
 
-## ان کی مجلس
-بغداد میں ان کی ایک مجلس تھی جس میں علما ان کے سامنے پڑھتے، اور ان کے ہم نشینوں میں دار العلم کے خازن عبدالسلام البصری بھی تھے۔ {cite:wafayat-ayan p.72-73}
+## اجتماع
+انہوں نے بغداد میں ایک اجلاس منعقد کیا جہاں علماء اور علماء نے ان سے تلاوت کی، اور ان کے ساتھیوں میں ہاؤس آف العلم کے سرپرست عبد السلام البصری بھی شامل تھے۔ {cite:wafayat-ayan p.72-73}

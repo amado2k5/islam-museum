@@ -2,13 +2,13 @@
 id: concept/akhlaq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/akhlaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/akhlaq.md}
 ---
-Ahlak, düşünce veya vizyon olmadan kolayca eylemlerin ortaya çıkabildiği ruhun sağlam biçimidir; eğer iyi işler bu biçimden üretiliyorsa, buna iyi karakter denir; kötü işler ortaya çıkarsa ise İbn al-Kayyim ve onu takip edenlerin etik kitaplarında tanımlandığı şekilde kötü karakter olarak adlandırılır {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+Ahlak, ruhun sabit mizacıdır; eylemleri düşünmeden kolayca ilerler: iyi işler doğarsa, karakter iyidir; kötüyse kötüdür—bu, İbn al-Kakim ve onu takip edenlerin ahlak kitaplarında verdiği tanımdır {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 
-İslam, Peygamberliğin nihai hedefi olarak tamamlanmasını sağladı. Peygamber, "Ben sadece yüce ahlakı mükemmelleştirmek için gönderildim," dedi ve "İmana en tam inananlar en iyi karakter olanlardır" {cite:riyad-al-salihin} ve Allah Peygamberini büyük bir karaktere sahip olarak tanımladı {cite:tanzil-quran}.
+İslam, onun tamamlanmasını peygamberlik mesajının birincil hedefi haline getirmiştir. Peygamber şöyle demiştir: "Ben asil karakteri mükemmelleştirmek için gönderildim," ve "İnancı mükemmel olan müminler, en iyi karaktere sahip olanlardır." {cite:riyad-al-salihin}, ve Tanrı onu öne çıkan bir kişiliğe sahip olarak tanımladı {cite:tanzil-quran}.
 
-Kur'an ve Sünnet'te ayrıntılı olarak belirtilen bölümler arasında dürüstlük, güvenilirlik, sözü tutma; sabır ve şükran verme; alçakgönüllülük, alçakgönüllülük, hoşgörü ve bağışlama; samimiyet, özgecilik ve cömertlik; ebeveynlere saygı gösterme, aile bağlarını sürdürmek, iyi komşuluk; insanlara zarar vermekten ve onlara iyilik yapmaktan kaçınmak yer alır. Kötülüklerin zıttları: yalan, ihanet, kibir, ikiyüzlülük, kıskançlık, cimrilik, sırtüstü iğne, dedikodu, alay etme, öfke, adaletsizlik, itaatsizlik, aile bağlarını koparma, ikiyüzlülük ve dolandırıcılık {cite:tanzil-quran} {cite:riyad-al-salihin}.
+Kuran ve Sünnet gibi kendi bölümleriyle ayrılırlar: doğruluk, sadakat ve bağlılığın yerine getirilmesi; sabır ve şükran duygusu; alçakgönüllülük, alçakgönüllülük, sabır ve bağışlama; samimiyet, fedakarlık ve cömertlik; ebeveynlere karşı nezaket; aile bağlarını sürdürmek ve iyi komşuluğu sürdürmek; insanlara zarar vermekten ve onlara iyilik yapmaktan kaçınmak. Bunların karşısında ise kötü alışkanlıklar vardır: yalan, ihanet, kibir, övünme, kıskançlık, açgözlülük, iftira, alay etme, öfke, adaletsizlik, ebeveynlere itaatsizlik, aile bağlarını koparma, ikiyüzlülük ve aldatma {cite:tanzil-quran} {cite:riyad-al-salihin}.
 
-Müzedeki 'Etik ve İşlemler Tarayıcısı', Kur'an, Sünnet, biyografi, Sahabeler ve Takipçiler raporları ve her toplanmış kitapta erdemler ve kötülüklerle ilgili her şeyi toplar; planda yeni bir metin çıktığında {cite:fiqh-mawsua-kuwaitiyya-noor-v3} buna katılır.
+Etik Rehberi ve Müze Küratörü, Kur'an, Sünnet, biyografiler ve Sahabeler ile hekimlerin rivayetlerini derleyen her şeyi toplar ve kitaptaki her madde erdemler ve zaaflar hakkında bir rapor hazırlar; böylece her yeni hikaye metni tabloya girer girmez eklenir {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.

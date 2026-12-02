@@ -2,15 +2,16 @@
 id: person/fakhr-al-dawla-ibn-jahir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/fakhr-al-dawla-ibn-jahir.md}
 ---
 
-## خلاصہ
-فخر الدولہ بن جہیر خلیفہ القائم اور خلیفہ المقتدی دونوں کے وزیر تھے {cite:muntazam-ibn-al-jawzi j.8 p.290-291}۔
+## جائزہ
+فخر الدولہ ابن جاہر، وزیر خلیفہ القائم اور المقتدی۔ {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
-## القائم کی وصیت
-القائم کی وفات کے قریب انہوں نے اپنے پاس بلایا اور کہا کہ میں نے اپنے زمانے میں ابن ایوب، ابن المسلمہ، ابن دارسہ اور ابن جہیر سے کام لیا، مگر ابن جہیر اور ان کی اولاد سے زیادہ سلطنت کے لیے موزوں کوئی نہ پایا {cite:muntazam-ibn-al-jawzi j.8 p.290-291}۔
+## قائم کی مرضی
+جب القائم مر رہے تھے، تو انہوں نے انہیں بلایا اور بتایا کہ انہوں نے اپنے زمانے میں ابن ایوب، ابن المسلمہ، ابن الدرسا اور ابن الجہیر کو ملازمت دی تھی۔ انہوں نے ریاست کے لیے ابن جہیر اور ان کے بیٹوں سے زیادہ موزوں کسی کو نہیں دیکھا۔ {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
-وہ 9 شعبان 467 ہجری، اتوار کی رات، مقتدی کی ولی عہدی کے گواہوں میں شامل تھے {cite:muntazam-ibn-al-jawzi j.8 p.290-291}۔
+گواہوں میں مقتدی کی وارث تقرری اتوار کی رات، 9 شعبان، 467 ہجری کو بھی شامل تھی۔ {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
-انہوں نے ہی فتنہ 469 ہجری میں اشعریہ کے ساتھ مصالحت کے لیے شریف ابو جعفر کو بلایا تھا {cite:muntazam-ibn-al-jawzi j.8 p.306}۔
+اسی نے شریف ابو جعفر کو 469 ہجری کے تنازعے میں الاشعری سے صلح کے لیے طلب کیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.306}

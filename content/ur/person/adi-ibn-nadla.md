@@ -2,16 +2,17 @@
 id: person/adi-ibn-nadla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/adi-ibn-nadla.md}
 ---
 ## خلاصہ
-بنو عدی بن کعب سے، جنھوں نے اپنے بیٹے نعمان کے ساتھ حبشہ کی ہجرت کی اور وہیں فوت ہوئے۔ {cite:ibn-hisham-saqqa 4/9}
+وہ اپنے بیٹے النعمان کے ساتھ بنی عدی ابن کعب سے حبشہ ہجرت کر گئے اور وہیں وفات پا گئے۔ {cite:ibn-hisham-saqqa 4/9}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انھیں بنو عدی میں عروہ بن عبدالعزیٰ کے ساتھ ذکر کیا، اور کہا کہ وہ حبشہ کی سرزمین میں فوت ہوئے۔ {cite:ibn-hisham-saqqa 4/9} اور کہا کہ ان کا بیٹا نعمان بن عدی ان کے ساتھ تھا۔ {cite:ibn-hisham-saqqa 4/9}
+ابن اسحاق نے ان کا ذکر بنی العدی میں اروہ ابن عبدالعزہ کے ساتھ کیا، اور کہا کہ وہ حبشہ کی زمینوں میں وفات پا گئے۔ {cite:ibn-hisham-saqqa 4/9} انہوں نے کہا کہ وہ اپنے بیٹے النعمان ابن عاد کے ساتھ تھے۔ {cite:ibn-hisham-saqqa 4/9}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا نسب [[group/banu-adi|بنو عدی بن کعب]] سے ہے۔ {cite:ibn-hisham-saqqa 4/9}
+ابن اسحاق کے مطابق، ان کی نسل بنو تھی [[group/banu-adi|عدے بن کا]] b'a {cite:ibn-hisham-saqqa 4/9} جتنا دیر تک دیکھتا ہے
 
-## ماخذ کے نوٹ اور تشکیک
-- مطبوعہ کتاب میں ان کا نسب ⁦(ابن نضلہ بن عبدالعزیٰ)⁩ عروہ بن عبدالعزیٰ کے نسب سے ملتا ہے، تو نسب کے لحاظ سے عروہ ان کے چچا ہوں گے، مگر متن میں یہ قرابت ذکر نہیں ⁦(ص9)⁩۔
+## ماخذ اور نرسنگ نوٹس
+- ان کی چھپی ہوئی نسل ⁦(ابن ندلہ ابن عبدالعزہ)⁩ اروہ ابن عبدالعزہ کی نسل سے ملتی جلتی ہے؛ اس سے اروہ ان کے خاندان کے شجرے کے مطابق ان کا چچا قرار دیا گیا ہے، اور متن میں رشتہ داری کا کوئی ذکر نہیں ہے ⁦(صفحہ 9)⁩۔

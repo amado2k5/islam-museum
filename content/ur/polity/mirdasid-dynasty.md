@@ -2,13 +2,15 @@
 id: polity/mirdasid-dynasty
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/polity/mirdasid-dynasty.md}
 ---
+
 ## خلاصہ
-بنو صالح بن مرداس کی ریاست، جو بنو کلاب بن عامر بن صعصعہ میں سے تھی، حلب اور اس کے آس پاس کے علاقوں میں، عنہ تک۔ {cite:tarikh-ibn-khaldun-ibar p.1074-1075}
+بنو صالح ابن مرداس کی ریاست بنی کلاب بن امیر بن صعععہ سے، حلب اور اس کے آس پاس کے علاقے سے لے کر ان کے آس پاس تک۔ {cite:tarikh-ibn-khaldun-ibar p.1074-1075}
 
 ## آغاز
-اس کی ابتدا [[person/salih-ibn-mirdas|صالح بن مرداس]] نے رحبہ کی حکومت سے کی، پھر 424 ہجری میں ابن شعبان کتامی کے ہاتھ سے حلب پر قبضہ کر لیا۔ یوں ان کی حکومت بعلبک سے عنہ تک پھیل گئی۔ {cite:tarikh-ibn-khaldun-ibar p.1074-1075}
+شروع کرو [[person/salih-ibn-mirdas|صالح بن مرداس]] اس نے الرحبہ پر حکومت کی، پھر 424 ہجری میں ابن شعبان الکتمی سے حلب پر قبضہ کیا۔ اس کی حکومت بعلبک سے عناع تک پھیل گئی۔ {cite:tarikh-ibn-khaldun-ibar p.1074-1075}
 
-## جانشین
-صالح 429 ہجری میں فوت ہوئے، تو ان کے بیٹے نصر ⁦(شبل الدولہ)⁩ اور ثمال نے ان کی حکومت سنبھالی، یہاں تک کہ شام میں سلجوقی بادشاہوں کے ظہور کے ساتھ ان کی ریاست ختم ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar p.1074-1075}
+## خلیفہ
+صالح 429 ہجری میں وفات پا گیا، اور اس کے بیٹوں نصر ⁦(شبل الدولہ)⁩ اور ثمال نے اسے گردش میں رکھا، یہاں تک کہ ان کی ریاست سلجوقی بادشاہوں کے عروج کے ساتھ ختم ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar p.1074-1075}

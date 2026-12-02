@@ -1,11 +1,12 @@
 ---
 id: place/plovdiv
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/plovdiv.md}
 ---
-## موجز
-بلوفديف موضع يسجله المعهد الألماني للآثار موضعًا مأهولًا وموقعًا أثريًا، ضمن بلدية بلوفديف. {cite:idai-gazetteer 2066626}
+## نظرة عامة
+تسجل المعهد الألماني للآثار بلوفديف كمكان مأهول وموقع أثري ضمن بلدية بلوفديف. {cite:idai-gazetteer 2066626}
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2066626 باسم «Philippopel»، ويصنفه موضعًا مأهولًا وموقعًا أثريًا، وأصله في التسلسل بلدية بلوفديف. ويورد من أسمائه «Filibe»، «Φιλιππούπολη»، «Plovdiv»، ويربطه بـالرقم 728193 في جيونيمز. {cite:idai-gazetteer 2066626}
+يدرج موقع iDAI.gazetteer التابع للمعهد الألماني للآثار هذا المكان تحت رقم 2066626 بالاسم المفضل «فيليبوبيل»، ويصنف كموقع مأهول وموقع أثري؛ والموقع الأم في التسلسل الهرمي هو بلدية بلوفديف. ومن بين الأسماء التي يسجلها «فيليبي»، «Φιλιππούπολη»، و«بلوفديف»، ويربط المكان بأسماء الجغرافية رقم 728193. {cite:idai-gazetteer 2066626}

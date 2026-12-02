@@ -1,17 +1,18 @@
 ---
 id: person/ayman-ibn-ubayd
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ayman-ibn-ubayd.md}
 ---
 
 ## موجز
-ابن [[person/umm-ayman|أم أيمن]] حاضنة النبي، وأخو أسامة بن زيد لأمه؛ صحابي حبشي قرشي ثبت مع النبي حين انكشف الناس في مضايق [[place/wadi-hunayn|حنين]] وظل يقاتل دونه حتى استُشهد {cite:ibn-hisham-saqqa 4/88, 101}.
+ابن [[person/umm-ayman|أم أيمن]]، ممرضة النبي، وأخ أسامة بن زيد من والدته؛ رفيق حبشي-قرشي وقف بثبات مع النبي عندما تفرق الناس في ضيق [[place/wadi-hunayn|حنين]]، قاتل أمامه حتى استشهد {cite:ibn-hisham-saqqa pp. 88, 101}.
 
-## بطولته واستشهاده
-لما وقع كمين هوازن وتراجع الناس في أول المعركة، كان أيمن بن عبيد في النفر القلائل الذين ثبتوا حول النبي والتفوا به على راحلته، وظل يدافع بسيفه حتى سقط شهيدًا في وادي حنين {cite:ibn-hisham-saqqa 4/88, 101}.
+## شجاعته واستشهاده
+عندما ضرب كمين حوازين وتراجع الشعب عند بداية المعركة، كان أيمن بن عبيد من القلة الذين تمسكوا حول النبي، وتجمعوا حوله على جواده، واستمروا في الدفاع بسيفه حتى سقط شهيدا في وادي حنين {cite:ibn-hisham-saqqa pp. 88, 101}.
 
-وذكره ابن إسحاق في طليعة شهداء يوم حنين من بني هاشم وحلفائهم {cite:ibn-hisham-saqqa 4/101}.
+يذكره ابن إسحاق كرئيس لشهداء ذلك اليوم لبني هاشم وحلفاءهم {cite:ibn-hisham-saqqa 4/101}.
 
-## للزوار الصغار
-ابن المربية الكريمة أم أيمن، وقف كالدرع يدافع عن النبي بشجاعة يوم حنين حتى نال الشهادة.
+## للزوار الشباب
+وقف ابن المربية النبيلة أم أيمن كدرع مدافعا عن النبي بشجاعة في يوم حنين حتى انتصر على الاستشهاد.

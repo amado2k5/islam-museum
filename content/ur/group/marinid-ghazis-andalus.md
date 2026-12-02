@@ -2,13 +2,14 @@
 id: group/marinid-ghazis-andalus
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/marinid-ghazis-andalus.md}
 ---
-## خلاصہ
-یہ عبدالحق بن عبدالحق المریني کی اولاد کے وہ "اعیاص" ہیں جو سنہ 661ھ سے رضاکارانہ طور پر جہاد کے لیے اندلس گئے، جیسا کہ ابنِ خلدون بتاتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar p.2034}
+## جائزہ
+وہ 'عیس' ہیں، جو عبد الحق ابن عبد الحق کے نسل سے ہیں جو مارنیڈز سے تعلق رکھتے تھے، اور ابن خلدون کے مطابق 661 سے مقدس جنگ کے لیے رضاکارانہ طور پر اندلس گئے تھے۔ {cite:tarikh-ibn-khaldun-ibar p.2034}
 
-## ان کا مقام
-ان کے کارنامے سراہے گئے اور بنی الاحمر کے ہاں ان کی قدر و منزلت بلند ہوئی، یہاں تک کہ انہوں نے ملک میں ان کے ساتھ حصہ داری کی اور اپنے جہاد کی سربراہی الگ سے سنبھال لی۔ {cite:tarikh-ibn-khaldun-ibar p.2034}
+## ان کی حیثیت
+ان کے اقدامات کی تعریف کی گئی، اور بنو الاحمر نے ان کی حیثیت کو عزت دی، یہاں تک کہ انہوں نے ان کے ساتھ اقتدار بانٹا اور خود ان کے جہاد کی قیادت سنبھالی۔ {cite:tarikh-ibn-khaldun-ibar p.2034}
 
-## امارت
-ابنِ الاحمر نے زناتہ کے مجاہد غازیوں پر ان کی امارت قائم کی، پھر امارت بنی رحو اور بنی ابی العلاء میں بدلتی رہی، ابنِ خلدون کے زمانے تک۔ {cite:tarikh-ibn-khaldun-ibar p.2035}
+## قیادت
+ابن الاحمر نے مقدس جنگ کے لیے زینا کے جنگجوؤں کو اپنی کمان میں رکھا، اور امارت بنی رحو اور بنی ابی العلاء کے درمیان منتقل ہوتی رہی، یہاں تک کہ ابن خلدون کا زمانہ ہوا۔ {cite:tarikh-ibn-khaldun-ibar p.2035}

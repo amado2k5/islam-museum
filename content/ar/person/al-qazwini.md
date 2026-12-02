@@ -1,14 +1,14 @@
 ---
 id: person/al-qazwini
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/al-qazwini.md}
 ---
+## نظرة عامة
+زكريا بن محمد القزويني، مؤلف "عجائب الخلق" و"آثار الأراضي وعلاقات الخدم"، التي يدعي الحاج خليفة أنه ألفها في عام 674 من الهجرة. {cite:kashf-zunun-furqan p. 179-180}
 
-## موجز
-زكريا بن محمد القزويني صاحب «عجائب المخلوقات» و«آثار البلاد وأخبار العباد»، وقد ألفها سنة 674هـ بحسب حاجي خليفة. {cite:kashf-zunun-furqan p. 179-180}
+## وفاته
+يروي تلميذه ابن الفؤاتي أنه توفي في محرم عام 682 من الهجرة. {cite:kashf-zunun-furqan p. 179-180} التاريخ الغريغوري المسجل في البيانات ⁦(حوالي 1283 ميلادي)⁩ مشتق من تاريخ الهجري. تصفه البيانات بأنه رجل متعلم وكتاب في فارس وآسيا الوسطى.
 
-## الوفاة
-ذكر تلميذه ابن الفوطي أنه توفي في محرم سنة 682هـ. {cite:kashf-zunun-furqan p. 179-180} والتاريخ الميلادي المسجل في البيانات ⁦(نحو 1283م)⁩ مشتق من الهجري. وفي البيانات أنه من أهل العلم والكتابة في بلاد فارس وآسيا الوسطى.
-
-يحتاج إلى مصدر إضافي: تاريخ ولادته وتفاصيل حياته.
+تاريخ ميلاده وتفاصيل حياته تتطلب مصدرا إضافيا.

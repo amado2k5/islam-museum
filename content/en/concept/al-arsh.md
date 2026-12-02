@@ -1,15 +1,16 @@
 ---
 id: concept/al-arsh
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/al-arsh.md}
 ---
 
 ## Overview
 
-The Throne (al-Arsh) in Islamic creed is the greatest of created things. Al-Tahawi's text states: 'the Throne and the Footstool are real, and He is free of need of the Throne and what is beneath it' {cite:aqida-tahawiyya}.
+In Islamic doctrine, the Throne (al-Arsh) is the greatest of created things. The text of Al-Tahawi states: "The Throne and the Footrest are real, and God needs neither the Throne nor what is beneath." {cite:aqida-tahawiyya}.
 
-The Throne is mentioned in the Qur'an in the contexts of istiwa' and divine transcendence, and creedal works treat its affirmation among what Sunnis believe.
+The Quran mentions the Throne in relation to istiwa' and divine transcendence. Doctrinal works place the assertion of its existence among Sunni beliefs.
 
-## In the context of the unseen
-The greatest of creations and their roof; the Merciful is established upon it in a manner befitting Him, without how or likeness.
+## In the realm of the invisible
+The Throne is the greatest of created things and towers over them. The Merciful One is established upon Him in a way that suits Him, without defining how or attributing any likeness to Him.

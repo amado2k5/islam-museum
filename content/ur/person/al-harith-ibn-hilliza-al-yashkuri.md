@@ -2,13 +2,14 @@
 id: person/al-harith-ibn-hilliza-al-yashkuri
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-harith-ibn-hilliza-al-yashkuri.md}
 ---
-## خلاصہ
-حارث بن حلزہ یشکری ایک جاہلی شاعر ہیں جن سے سات معلقات میں ساتواں معلقہ منسوب ہے، جس کا مطلع «آذنتنا ببینہا اسماء» ہے۔ زوزنی کی شرح اسے یہاں درج کرتی ہے {cite:sharh-muallaqat-sab-zawzani-1921 p.163}۔
+## جائزہ
+الحارث ابن ہلیزہ الیشقری ایک قبل از اسلام شاعر ہیں جنہیں سات معلقات میں ساتویں کے طور پر منسوب کیا جاتا ہے، اور نظم "اسما" کے آغاز میں ہماری الوداعی کی خبر ملتی ہے۔ الزوزانی کی تفسیر یہ بات چھٹی معلقہ کے بعد دیتی ہے {cite:sharh-muallaqat-sab-zawzani-1921 p.163}.
 
-## معلقہ
-شرح بتاتی ہے کہ حارث بن حلزہ کا معلقہ چھٹے معلقے کے بعد آتا ہے {cite:sharh-muallaqat-sab-zawzani-1921 p.163}۔ شارح مطلع کے الفاظ کی وضاحت کرتے ہیں: «الایذان» کے معنی اعلام ہیں، «البین» جدائی، اور «الثواء» قیام {cite:sharh-muallaqat-sab-zawzani-1921 p.163}۔
+## معطل
+تفسیر میں الحارث ابن ہلیذہ کی نظم چھٹی معلقہ کے بعد رکھی گئی ہے {cite:sharh-muallaqat-sab-zawzani-1921 p.163}. مفسر ابتدائی الفاظ کو نظر انداز کرتا ہے: "العدان" کا مطلب ہے رپورٹ کرنا، "البیان" کا مطلب علیحدگی، اور "الثواء" کا مطلب ہے رہنا {cite:sharh-muallaqat-sab-zawzani-1921 p.163}.
 
 ## نام
-شارح لکھتے ہیں کہ «حلزہ» کے حاء پر زیر اور لام مشدد ہے، اور کہا جاتا ہے کہ اس کے معنی «بخیلہ» ہیں، اور اسی سے شاعر کا نام ہے {cite:sharh-muallaqat-sab-zawzani-1921 p.163}۔
+مفسر نشاندہی کرتا ہے کہ "ہیلیزا"، جس میں 'ہلا' پر کسرا اور ایک مختصر دوہرا 'لام' ہوتا ہے، اس کا مطلب بھی 'کنجوس' کہا جاتا ہے، اور شاعر کا نام اسی نام سے رکھا گیا {cite:sharh-muallaqat-sab-zawzani-1921 p.163}.

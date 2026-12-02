@@ -1,16 +1,17 @@
 ---
 id: person/kab-ibn-luayy
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/kab-ibn-luayy.md}
 ---
 
 ## موجز
-من صناديد قريش قبل الإسلام؛ كان يجمع قومه يوم الجمعة — ولذلك سمي يوم كعب — ويخبرهم بما قرأ في الكتب السابقة عن نبي يخرج من صلبه ويأمرهم باتباعه {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
+أحد كبار قريش قبل الإسلام؛ كان يجمع شعبه أيام الجمعة — ومن هنا جاء 'يوم الكعب' — ويخبرهم بما قرأه في الكتب المقدسة السابقة عن نبي سيخرج من جسده، ويأمره بأن يتبعه {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
 
-## موضعه في النسب
-كان يقول لقريش في جمعهم: اسمعوا وعوا، وأدركوا واعرفوا، وأطيعوا لتفلحوا؛ فيكرمكم الله برجل يخرج من صلبي فيعظم شأنه ويعلو ذكره {cite:ibn-hisham-sira 1/1-4}.
+## مكانته في السلالة
+كان يقول للقريش الحاضرين: اسمعوا، وافهموا، وابقوا واطيعوا، وستنجحون — لأن الله سيكرمكم برجل يأتي من خصوري يزداد شؤوله عظيمة واسمه عاليا {cite:ibn-hisham-sira 1/1-4}.
 
 ## للزوار الصغار
-كعب بن لؤي من أجداد النبي في القسم الذي اتفق عليه علماء النسب، من عدنان إلى عبد الله بن عبد المطلب.
+كعب بن لوئي هو أحد أسلاف النبي في الجزء الذي يتفق عليه علماء الأنساب، من عدنان إلى عبد الله بن عبد المتطلب.
 

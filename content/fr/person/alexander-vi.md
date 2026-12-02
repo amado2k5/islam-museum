@@ -2,17 +2,11 @@
 id: person/alexander-vi
 lang: fr
 source_lang: en
-translation_of: ar@db55306967bdffe18ddb183bc503aea8889f120c
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-23
-  source: content/en/person/alexander-vi.md and localized fields from data/person/alexander-vi.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/alexander-vi.md}
 ---
 ## Résumé
-Alexandre VI, pape après [[person/innocent-viii|Innocent VIII]], sous le règne de [[person/bayazid-ii|Bayezid II]] {cite:dawlat-uthmaniyya-salabi p. 164}.
+VIII. D'Innocent [[person/innocent-viii|puis le pape Alexandre VI]], [[person/bayazid-ii|Bayezid II]] Durant la période {cite:dawlat-uthmaniyya-salabi p. 164}.
 
-## La mort de Cem et la ligue
-Al-Salabi rapporte que le prince [[person/jem-sultan|Cem]] est passé à la garde d'Alexandre à la mort d'Innocent et a été tué peu de temps après - les chroniques, comme le livre le rapporte plutôt que l'affirme, accusant Bayezid II de se débarrasser de son frère {cite:dawlat-uthmaniyya-salabi p. 164}. À la demande de Venise, Alexandre VI a soulevé une ligue de France et d'Espagne contre les Ottomans après la chute de Lépante {cite:dawlat-uthmaniyya-salabi p. 173}.
+## La mort est arrivée et l'alliance
+Al-Sallabi, Prince [[person/jem-sultan|Le prédécesseur de Cem]] Il rapporte qu'après sa mort, il fut emprisonné par Alexandre VI et ne resta pas longtemps lorsqu'il fut tué. Les livres d'histoire accusent Bayezid II d'avoir éliminé le danger de son frère — les historiens affirment que le livre ne le vérifie pas selon cette accusation {cite:dawlat-uthmaniyya-salabi p. 164}. Il est indiqué qu'Alexandre VI, à la demande des Vénitiens, forma une alliance contre les Ottomans en annexant la France et l'Espagne après que les Ottomans eurent capturé le peuple bantou {cite:dawlat-uthmaniyya-salabi p. 173}.

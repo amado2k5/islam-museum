@@ -2,13 +2,13 @@
 id: group/sayabija
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/sayabija.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/group/sayabija.md}
 ---
-## Özet
-Seyyidah, Pers ordusunda yer alan ve Sindh halkından Persler tarafından ele geçirilen bir gruptu. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Sayabiya, Sindh halkından gelen Pers esirleri de dahil olmak üzere Pers ordusunda görev yapan bir halktı. {cite:futuh-buldan-maarif-1407}
 
-## İslamları
-Al-Baladhuri, bilekliği duyduklarında İslam'ı benimsediklerini ve Ebu Musa'ya gittiklerini, onun da onları Basra'da Banu Hanzala arasında yerleştirdiğini belirtir. Bir grup Basra'nın hazinesine emanet edildi; kırk denir ve dört yüz denir. {cite:futuh-buldan-maarif-1407}
+## Dönüşüm
+Al-Baldhuri, Aswira olayını öğrendiklerinde İslam'a geçtiklerini ve Abu Musa'ya sığındıklarını, onun da onları Basra'da Banu Hanzala arasında yerleştirdiğini anlatır. Bir grup Basra hazinesini korumak üzere atandı; Kırk kişi, yani dört yüz kişi oldukları söylenir. {cite:futuh-buldan-maarif-1407}
 
-Sayfa numarası verilerde belirtilmemiştir; ek kaynak gereklidir.
+Sayfa numarası verilerde belirtilmemiştir; ikinci bir kaynak gereklidir.

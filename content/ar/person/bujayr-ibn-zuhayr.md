@@ -1,12 +1,12 @@
 ---
 id: person/bujayr-ibn-zuhayr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/bujayr-ibn-zuhayr.md}
 ---
-
-## موجز
-[[person/bujayr-ibn-zuhayr|بجير بن زهير]] بن أبي سلمى المزني الشاعر، أخو [[person/kab-ibn-zuhayr|كعب بن زهير]] الشاعر المشهور {cite:ibn-hajar-isaba p.132}. «أسلم قبل أخيه»، وتفصيل ذلك في ترجمة كعب {cite:ibn-hajar-isaba p.132}.
+## نظرة عامة
+[[person/bujayr-ibn-zuhayr|بوجير بن زهير]] ابن أبي سلمى الموزني، الشاعر وشقيق الشاعر الشهير [[person/kab-ibn-zuhayr|كعب بن زهير]]. يقول ابن حجر إنه "اعتنق الإسلام قبل أخيه"؛ التفاصيل موجودة في مدخل كعب. {cite:ibn-hajar-isaba p.132}
 
 ## يوم الفتح
-أنشد له ابن إسحاق أبياتاً في [[event/conquest-of-mecca|فتح مكة]] يذكر فيها قتال قومه وأنهم أعطوا النبي مواثيق على حسن الصفاء، وأنهم صبّحوا مكة بألف من سُليم وألف من بني عثمان {cite:ibn-hajar-isaba p.132}. ⁦(لا ننقل نص الأبيات هنا؛ ونحيل إلى النص المطبوع.)⁩
+ابن إسحاق يروي له آيات عن [[event/conquest-of-mecca|فتح مكة]]، حيث يذكر قتال شعبه وأنهم أعطوا النبي عهودا من حسن النية الصادقة، وأنهم جاؤوا إلى مكة بألف من السليم وألف من بني عثمان. {cite:ibn-hajar-isaba p.132} ⁦(نحن لا نعيد إنتاج نص الآيات هنا؛ انظر النص المطبوع.)⁩

@@ -1,16 +1,17 @@
 ---
 id: event/killing-of-mansur-ibn-jamwana
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/killing-of-mansur-ibn-jamwana.md}
 ---
-## موجز
-يذكر البلاذري أن [[person/al-mansur|الخليفة المنصور]] قتل [[person/mansur-ibn-jamwana|منصور بن جاونة]] بـ[[place/raqqa|الرقة]] سنة 141هـ، وإليه يُنسب حصن منصور. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلذوري أن الخليفة [[person/al-mansur|المنصور]] قتل [[person/mansur-ibn-jamwana|منصور بن جموانه]] عند [[place/raqqa|الرقة]] في عام 141 ه، وسميت قلعة منصور باسمه. {cite:futuh-buldan-maarif-1407}
 
-## منصور بن جاونة
-كان من قيس، وتولى بناء الحصن ومرمّته، وأقام فيه أيام مروان في جند كثيف. وكان على أهل الرها حين امتنعوا في أول الدولة، فحاصرهم المنصور، فهرب ثم أُمّن. ولما خلع عبد الله بن علي المنصورَ ولاه شرطته. {cite:futuh-buldan-maarif-1407}
+## منصور بن جموانه
+كان من قبيلة القيس، وكان مسؤولا عن بناء وصيانة القلعة، وأقام فيها في أيام المروان مع قوة كبيرة. كان فوق أهل الرها عندما رفضوا في بداية السلالة، وحاصرهم المنصور؛ فر ثم منح مرور آمن. عندما خلع عبد الله بن علي المنصور، عينه رئيسا لشرطته. {cite:futuh-buldan-maarif-1407}
 
 ## القتل
-بعد هرب عبد الله إلى البصرة استخفى منصور، ثم دُلّ عليه، فأُتي به المنصور فقتله بالرقة. وفي رواية أخرى أنه وُجدت له كتب إلى الروم، فضرب المنصور عنقه. {cite:futuh-buldan-maarif-1407}
+بعد هرب عبد الله إلى البصرة، اختفى منصور؛ ثم وجد وأحضر إلى المنصور الذي قتله في الرقة. في رواية أخرى وجدت رسائل إلى البيزنطيين معه، وضرب المنصور رقبته. {cite:futuh-buldan-maarif-1407}
 
-وبنى الرشيد حصن منصور وشحنه في خلافة المهدي، بحسب البلاذري. {cite:futuh-buldan-maarif-1407}
+وفقا للبلضوري، بنى الرشيد حصن منصور وحضنه في خلافة المهدي. {cite:futuh-buldan-maarif-1407}

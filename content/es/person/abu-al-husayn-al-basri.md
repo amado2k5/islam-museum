@@ -2,11 +2,11 @@
 id: person/abu-al-husayn-al-basri
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-al-husayn-al-basri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/abu-al-husayn-al-basri.md}
 ---
-## Visión general
-Abu'l-Husayn Muhammad b. 'Ali b. al-Tayyib al-Basri, el mutakallim de los Mu'tazila, una de las figuras más destacadas en este arte; de habla refinada, expresión encantadora y prolífica. {cite:wafayat-ayan}
+## Resumen
+Abu al-Husayn Muhammad ibn Ali ibn al-Tayyib al-Basri, un teólogo que seguía la escuela de pensamiento mu'tazilita; una de las figuras destacadas mencionadas en este campo, muy elocuente, elocuente y productivo. {cite:wafayat-ayan}
 
 ## Sus obras
-Posee obras sobresalientes en usul al-fiqh, entre ellas al-Mu'tamad —un extenso libro del cual Fakhr al-Din al-Razi extrajo su Mahsul—, Tasaffuh al-adilla en dos volúmenes, Ghurar al-adilla, Sharh al-usul al-khamsa y un libro sobre el imamato. {cite:wafayat-ayan}
+Escribió obras notables sobre principios jurídicos, incluyendo "Al-Mu'tamad", un libro importante del que Fakhr al-Din al-Razi tomó el libro Al-Mahsul. También escribió "Tasuf al-Adilla" en dos volúmenes, "Ghurar al-Adilah", "Sharh al-Usul al-Khamsa" y un libro sobre Imamat. {cite:wafayat-ayan}

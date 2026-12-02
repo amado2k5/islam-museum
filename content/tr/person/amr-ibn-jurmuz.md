@@ -2,12 +2,13 @@
 id: person/amr-ibn-jurmuz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/amr-ibn-jurmuz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/amr-ibn-jurmuz.md}
 ---
-## Özet
-Amr bin Jarmuz el-Tamimi, Vadi el-Sibaa'da el-Zubeyr ibn el-Avvem'i öldüren kişiydi. {cite:muruj-al-dhahab p.657}
+## Genel Bakış
+Amr ibn Jariz al-Tamimi, Wadi al-Saba'da el-Zubeyr ibn al-Awwam'ı öldüren adam. {cite:muruj-al-dhahab p.657}
 
-El-Mes'udi, El-Zubeyr'in namaza inip ona şöyle dediğini anlatır: "Sen mi inanıyorsun yoksa ben mi sana inanıyorum?" El-Zubeyr onu namaz sırasında öldürdü. Sonra Ali kılıcını, yüzüğünü ve başını getirdi. {cite:muruj-al-dhahab p.657}
+## Rapor
+Al-Mas'udi, Al-Zubeyr'in namaz kılmak için aşağı indiğini ve Amr'in ona, "Bana güvenlik mi vereceksin yoksa ben mi sana güven vereceğim?" dediğini anlatır. Al-Zubair ona güvenlik sağladı, bu yüzden namaz sırasında onu öldürdü. Sonra kılıcı, yüzüğü ve başıyla Ali'ye geldi. {cite:muruj-al-dhahab p.657}
 
-Ali'nin kılıçtan bahsettiği ve ardından şöyle dediği rivayete göre: İbn Safiyyah ateşte savaştı. Amr'ın kendine pişman olduğu ayetler okuduğu belirtilir. Tüm bunlar El-Mes'udi'nin rivayetine göredir. {cite:muruj-al-dhahab p.657}
+El-Mes'udi, Ali'nin kılıç hakkında bir şeyler söylediğini ve ardından "El-Safiyye'nin oğluyla ateşte savaş" dediğini söyler. Ayrıca Amr'in kendine ayetler okuduğunu ve yaptıklarından pişman olduğunu belirtir. Tüm bunlar el-Mes'udi'nin anlatımına göre. {cite:muruj-al-dhahab p.657}

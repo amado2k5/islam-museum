@@ -1,12 +1,14 @@
 ---
 id: person/al-zabba-bint-amr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-zabba-bint-amr.md}
 ---
-## موجز
-الزباء بنت عمرو بن ظرب بن حسان بن أذينة ملكة ملكت بعد أبيها. وكان ملك أبيها من مشارق الشام إلى الفرات من قبل الروم، وداره بالمضيق بين الخانوقة وقرقيسيا. {cite:muruj-al-dhahab p.409-412}
+## نظرة عامة
+الزبة ابنة عمرو بن زرب بن حسن بن عدينه، الملكة التي حكمت بعد والدها. امتدت مملكة والدها من شرق سوريا إلى الفرات نيابة عن البيزنطيين، وكان منزلها عند مضيق الخانقة والقرقيسية. {cite:muruj-al-dhahab p.409-412}
 
-أطمعت جذيمة في نفسها حتى قتلته. ثم دخل عليها قصير في صندوق على بعير، من نفق نقبه تحت سريرها، وخرج عليها مصلتاً سيفه. {cite:muruj-al-dhahab p.409-412}
+## قصتها مع جادهما
+جعلت جدهما يشتاق بها حتى قتله. ثم جاء القصر إليها في صندوق يحمله على جمل، من نفق حفره تحت سريرها، وخرج نحوها وسيفه مسحوبا. {cite:muruj-al-dhahab p.409-412}
 
-يذكر المسعودي أن بعضهم قال إنها مصت خاتمها وكان فيه سم ساعة، وقالت: «بيدي لا بيد عمرو». وخربت المدينة وسبيت الذراري. {cite:muruj-al-dhahab p.409-412}
+يقول المسعودي إن بعضهم قالوا إنها مصت خاتمها الذي يحتوي على سم يعمل خلال ساعة، وقال: "بيدي، ليس بيد عمرو." دمرت المدينة وأسر الأطفال. {cite:muruj-al-dhahab p.409-412}

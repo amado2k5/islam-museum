@@ -1,11 +1,12 @@
 ---
 id: person/sharik-ibn-sumayy
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/sharik-ibn-sumayy.md}
 ---
-## موجز
-شريك بن سمي من رجال [[person/amr-ibn-al-as|عمرو بن العاص]] في فتح مصر. يروي ابن عبد الحكم عن يزيد بن أبي حبيب أن عمراً أرسله في آثار الروم فأدركهم عند الكوم الذي يقال له كوم شريك فهزمهم. {cite:futuh-misr-amir-1999 p. 108}
+## نظرة عامة
+كان شارك بن سموي من بين [[person/amr-ibn-al-as|رجال عمرو بن العس]] خلال غزو مصر. يذكر ابن عبد الحكم من يزيد بن أبي حبيب أن عمرو أرسله لمطاردة الرومان وأسرهم وهزمهم عند التلة المسماة كوم شرك. {cite:futuh-misr-amir-1999 p. 108}
 
-## على الكوم
-وفي رواية أخرى أنه كان على مقدمة عمرو، فلقيه الروم بترنوط وألجأوه إلى الكوم فاعتصم به وأحاطوا به، فبعث مالك بن ناعمة الصدفي على فرسه الأشقر إلى عمرو، فأقبل عمرو فانصرف الروم. {cite:futuh-misr-amir-1999 p. 108} انظر [[event/battle-of-kom-sharik|وقعة كوم شريك]].
+## على التل
+تقرير آخر يفيد بأنه قاد طليعة عمرو؛ استقبله الرومان في ترنوت ودفعوه إلى التل، حيث قاوم محاصرا وأرسل مالك بن نعمة الصدافي على حصانه الكستنائي نحو عمرو، الذي كان يمتطله وانسحب الرومان. {cite:futuh-misr-amir-1999 p. 108} انظر [[event/battle-of-kom-sharik|معركة كوم شارك]].

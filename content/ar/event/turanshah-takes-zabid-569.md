@@ -1,13 +1,14 @@
 ---
 id: event/turanshah-takes-zabid-569
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/turanshah-takes-zabid-569.md}
 ---
-## موجز
-يروي ابن الأثير أن صلاح الدين وأهله استأذنوا نور الدين في إرسال [[person/shams-al-dawla-turanshah|شمس الدولة توران شاه]] إلى اليمن لقصد [[person/abd-al-nabi-sahib-zabid|عبد النبي]] صاحب [[place/zabid|زبيد]]، لأنه قطع الخطبة العباسية. فأذن نور الدين. {cite:kamil-ibn-al-athir p.52-53}
+## نظرة عامة
+يروي ابن الأثير أن صلاح الدين وعائلته طلبوا من نور الدين الإذن لإرسال [[person/shams-al-dawla-turanshah|شمس الدولة تورانشاه]] إلى اليمن للهجوم [[person/abd-al-nabi-sahib-zabid|عبد النبي]]، سيد [[place/zabid|زابيد]]، لأنه قطع الخطبة العباسية. أعطى نور الدين الإذن. {cite:kamil-ibn-al-athir p.52-53}
 
 ## الحملة
-ذكر أن شاعراً يمنياً اسمه عمارة، كان في مصر، زيّن له قصد اليمن. فسار عن مصر في مستهل رجب سنة 569هـ إلى مكة ثم زبيد. خرج إليه عبد النبي بعسكره فانهزم أهل زبيد، وملك المسلمون البلد عنوة ونهبوه. {cite:kamil-ibn-al-athir p.52-53}
+ويذكر أن شاعرا يمنيا يدعى عمرة، كان في مصر، زين له هدف اليمن. سار من مصر في بداية رجب 569 ه إلى مكة ثم إلى زبد. خرج عبد النبي إليه بجيشه، وهزم أهل زبيد. استولى المسلمون على المدينة بالقوة ونهبوها. {cite:kamil-ibn-al-athir p.52-53}
 
-أُسر عبد النبي وزوجته، ثم أُقيمت الخطبة العباسية في زبيد. {cite:kamil-ibn-al-athir p.52-53}
+تم أسر عبد النبي وزوجته، ثم أقيم الخطبة العباسية في زابد. {cite:kamil-ibn-al-athir p.52-53}

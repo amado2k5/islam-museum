@@ -2,15 +2,15 @@
 id: concept/asma-al-awwal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-awwal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asma-al-awwal.md}
 ---
 
 ## Özet
-İlki: öncesinde hiçbir şey olmayan ilki. El-Tirmidi'nin {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadisinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 73. isimdir; İbn Kayyim el-Cevziyyah, bu isimleri açıklamak için Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı eserinde bir bölüm ayırmıştır.
+Birincisi: Öncesinde başka hiçbir şey olmayan ilki. Bu, El-Tirmihi'den Ebu Hureyre'nin hadislerinde bahsedildiği üzere Allah'ın en güzel isimleri listesinde yetmiş üçüncü isimdir {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, Celal-Afham'da bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-İsim, 50:15 [[passage/quran-50-15|]], 57:3 [[passage/quran-57-3|gibi ayetlerde geçer]].
+Bu isim aşağıdaki dizelerde geçer: [[passage/quran-50-15|50:15]], [[passage/quran-57-3|57:3]].
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde şöyle rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüz; kim sayarsa cennete girer" {cite:sahih-muslim}. İsmin geçtiği rivayetler arasında: [[passage/muwatta-1-174|1.174]].
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}. Bu ismi taşıyan romanlar arasında: [[passage/muwatta-1-174|1.174]].

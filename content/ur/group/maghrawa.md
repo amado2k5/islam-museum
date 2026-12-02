@@ -2,13 +2,14 @@
 id: group/maghrawa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/maghrawa.md}
 ---
-## خلاصہ
-مغراوہ زناتہ میں سے ہیں، جو ابنِ خلدون کے مطابق مغرب کے پہلے طبقے کے عظیم ترین قبائل میں شمار ہوتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar p.1813} دیکھیے [[group/zanata|زناتہ]]۔
+## جائزہ
+مغاروہ زنات سے تعلق رکھتے ہیں، اور ابن خلدون کے مطابق، وہ مراکش کے سب سے بڑے فرسٹ کلاس قبائل میں شمار ہوتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar p.1813} دیکھیں [[group/zanata|الزاناتا]].
 
-## آلِ خزر
-ان کے سردار آلِ خزر تھے: ناصر کے داعی محمد بن خزر، ان کے بھائی معبد، اور ان کے بیٹے الخیر۔ وہ مغرب میں اموی ریاست کے حامی تھے، یہاں تک کہ سنہ 361ھ میں بلکین بن زیری نے الخیر کو ختم کیا اور زناتہ کو زیرِ نگیں کر لیا۔ {cite:tarikh-ibn-khaldun-ibar p.1813}
+## خزر خاندان
+ان کے رہنما خزر خاندان تھے: محمد ابن خزر، جو الناصر کے مبلغین تھے، ان کے بھائی مباد، اور ان کے بیٹے الخیر۔ وہ مراکش میں اموی ریاست کے ایجنٹ تھے جب تک کہ بلقین ابن زیری نے 361 ہجری میں الخیر کو ختم نہیں کیا اور کو دبا دیا۔ {cite:tarikh-ibn-khaldun-ibar p.1813}
 
 ## اس کے بعد
-ان کا بادشاہ آلِ زیری بن عطیہ کے ساتھ مل گیا، اور اس نے فاس کی ریاست کو منصور بن ابی عامر کی اطاعت پر قائم کیا، یہاں تک کہ مرابطین کی ریاست نے اسے ختم کر دیا۔ {cite:tarikh-ibn-khaldun-ibar p.1816}
+ان کے بادشاہ نے زیری ابن عطیہ کے خاندان سے اتحاد کیا اور المنصور ابن ابی امیر کی قیادت میں فاس ریاست قائم کی، یہاں تک کہ مرابیتاب ریاست نے اسے ختم کر دیا۔ {cite:tarikh-ibn-khaldun-ibar p.1816}

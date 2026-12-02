@@ -2,10 +2,11 @@
 id: person/umama-al-muzayriyya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/umama-al-muzayriyya.md}
 ---
-## خلاصہ
-ابن اسحاق نے اس خاتون کا صرف نام، نسبت اور دو شعر ذکر کیے ہیں جو اس نے [[event/killing-of-abu-afak|ابو عفک کے قتل]] کے بارے میں کہے۔ ان اشعار میں وہ اس شخص کو اللہ کے دین اور نبی کی تکذیب کرنے والا کہتی ہے، قسم کھاتی ہے کہ اس کی خواہش بری ہے، اور کہتی ہے کہ رات کے آخری پہر ایک مسلمان نے اس پر وار کیا، تو وہ بڑھاپے میں بھی اس کا حساب یاد رکھے۔ {cite:ibn-hisham-saqqa 4/285} [[work/umama-al-muzayriyya-verses-on-abu-afak|دونوں اشعار]] دیکھیں۔
+## جائزہ
+ایک عورت جس کا نام اور نسب صرف ابن اسحاق نے ذکر کیا، اور جن کے بارے میں اس نے دو نظمیں لکھیں [[event/killing-of-abu-afak|ابو افاق کا قتل]]. ان کتابوں میں، وہ اسے ایسے مخاطب کرتی ہے جیسے وہ خدا کے مذہب کا انکار کرتا ہے اور وہ آدمی احمد ہے، اور وہ خدا کی قسم کھاتی ہے جس نے انہیں یقین دلایا کہ یہ برائی ہے، اور "حنیف"، جس کا مطلب مسلمان ہے، نے رات گئے اسے نیزہ مارا، تو اسے بڑھاپے میں نیزہ لینے دے، بڑھاپے میں لے لے {cite:ibn-hisham-saqqa 4/285}. دیکھیں [[work/umama-al-muzayriyya-verses-on-abu-afak|دو آیات]].
 
-## روایت کے نشانات
-- نسبت «المزیریہ» طبعۂ زیر استعمال میں ہے؛ دوسری کتابوں میں «المریدیہ» لکھا گیا ہے (needs_source)۔
+## ناول سائنز
+- اس کی بنیاد "المجزیریہ" ہے جیسا کہ ایڈیشن میں ہے۔ دیگر کتابوں میں اسے "المریادیہ" کہا گیا ہے۔ (needs_source).

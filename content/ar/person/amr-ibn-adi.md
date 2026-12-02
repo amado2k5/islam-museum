@@ -1,15 +1,16 @@
 ---
 id: person/amr-ibn-adi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/amr-ibn-adi.md}
 ---
 
 ## موجز
-عمرو بن عدي بن نصر اللخمي أول ملوك اللخميين على [[place/al-hira|الحيرة]]: وليها بعد موت [[person/jadhima-al-abrash|جذيمة]] في عهد كسرى سابور بن أردشير {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+كان عمرو بن عدي بن نصر الخمي أول ملوك اللخميين [[place/al-hira|الحيرة]]. حكمها بعد وفاة [[person/jadhima-al-abrash|جاديما]]، في عهد كسرا صبور بن أردشير {cite:mubarakpuri-raheeq p. 26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
-## بيته
-نصر بن ربيعة جدّه هو أبو الملوك المناذرة بالحيرة في اللخميين، من بطون [[group/kahlan|كهلان]] المهاجرة من اليمن {cite:mubarakpuri-raheeq p.17}. ثم لم تزل الملوك من اللخميين تتوالى على الحيرة حتى عهد قباذ بن فيروز {cite:mubarakpuri-raheeq p.26}. انظر [[polity/lakhmid-kingdom|مملكة الحيرة]].
+## منزله
+نصر بن ربيعة، جده، كان والد ملوك المندير في الحيرة من بين الكخم، من عشائر [[group/kahlan|كاهلان]] الذين هاجروا من اليمن {cite:mubarakpuri-raheeq p. 17}. ثم خلف ملوك اللخميين بعضهم البعض على الحيرة حتى زمن قباد بن فيروز {cite:mubarakpuri-raheeq p. 26}. انظر [[polity/lakhmid-kingdom|مملكة الحيرة اللكمية]].
 
-## للزوار الصغار
-عمرو بن عدي أول ملوك بيت لخم في الحيرة؛ من سلالته توالى ملوك العرب عند فارس قروناً.
+## للزوار الشباب
+كان عمرو بن عدي أول ملوك لبيت لحم في الحيرة. ومن سلالته، خلف الملوك العرب الذين حكموا لبلاد فارس بعضهم البعض لقرون.

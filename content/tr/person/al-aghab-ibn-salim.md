@@ -2,14 +2,13 @@
 id: person/al-aghab-ibn-salim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-aghab-ibn-salim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-aghab-ibn-salim.md}
 ---
+## Genel Bakış
+Al-Aghlab bin Süleym, el-Baldari'ye göre Abbasilerin destekçileriyle birlikte Horasan'dan gelen Marw al-Rawd'dandı. Al-Hadi onu Fas'ın başına atadı. {cite:futuh-buldan-maarif-1407 p.326}
 
-## Özet
-Al-Aghlab ibn Salim Marw al-Rudh'dandı ve el-Baladhuri'ye göre askere KHorasan'dan bir heyet vardı. Al-Hadi onu Fas'a atadı. {cite:futuh-buldan-maarif-1407 p.326}
+## Cinayet
+Kairouan'da Tunus sınır ordusundan Horait tarafından kuşatıldı. Onunla savaşmak için dışarı çıktı. Savaşta bir ok isabeti aldı ve yarasından habersiz olan yoldaşları ölürken, bu yüzden ona "şehit Uglab" denildi. {cite:futuh-buldan-maarif-1407 p.326}
 
-## Onun Cinayeti
-Tunus'tan Jund al-Thaghr'dan Harish tarafından kuşatıldı ve Harish onunla savaşmaya çıktı. Savaşta bir ok isabet etti ve öldü; yoldaşları akıbetinden habersizdi, bu yüzden 'Şehit El-Ağllab' adı verildi. {cite:futuh-buldan-maarif-1407 p.326}
-
-Yaklaşık MS 786 yılında el-Hadi eyaletinde öldü ve bu nakil elde edilmiştir. Detaylar için: [[event/death-of-al-aghab|Al-Aghlab'ın öldürülmesi]].
+Ölümü, el-Hadi'nin yönetimi sırasında yaklaşık MS 786 yılında gerçekleşmiştir; Gregoryen tarihi türetilmiştir. Detaylar için bkz. [[event/death-of-al-aghab|İçindekileri Öldürmek]].

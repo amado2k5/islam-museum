@@ -1,13 +1,13 @@
 ---
 id: work/awn-al-bari
 lang: ar
-source_lang: ar
-translators: []
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Nayl al-Awtar, old printing with Awn al-Bari in the margin, vol. 5 PDF pp. 2, 380" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/awn-al-bari.md}
 ---
 ## موجز
-«عون الباري لحل أدلة البخاري» شرح [[person/siddiq-hasan-khan|أبي الطيب صديق بن حسن بن علي الحسيني القنوجي البخاري]] على [[work/al-tajrid-al-sarih|التجريد الصريح لأحاديث الجامع الصحيح]] لـ[[person/ahmad-al-sharji-al-zabidi|شهاب الدين أبي العباس أحمد الشرجي الزبيدي]]، وطُبع على هامش [[work/nayl-al-awtar-shawkani|نيل الأوطار]] للشوكاني. {cite:nayl-awtar-awn-bari-hamish j.5 p. 2}
+*عون الباري للقاعة عدلة البخاري* هو التعليق من [[person/siddiq-hasan-khan|أبو الطيب صديق بن الحسن بن علي الحسيني القنوجي البخاري]] على [[work/al-tajrid-al-sarih|التجريد الساريح للحديث الجامع الصحيح]] بقلم [[person/ahmad-al-sharji-al-zabidi|شهاب الدين أبو العباس أحمد الشرجي الزبيدي]]، مطبوعة في هامش كتاب الشوقاني [[work/nayl-al-awtar-shawkani|نيل العوتار]]. {cite:nayl-awtar-awn-bari-hamish j.5 p. 2}
 
-## تأليفه
-يذكر المؤلف في آخر كتاب الجهاد أنه أتمه في غرة شعبان سنة 1293هـ ببلدة بهوبال، وأنه بتمامه تم النصف الأول من الشرح، وأن هذا التنصيف من تجزئته، سائلاً أن يعان على إكمال النصف الآخر. {cite:nayl-awtar-awn-bari-hamish j.5 p. 380}
+## كتابته
+في نهاية سفر الجهاد يكتب المؤلف أنه أنهى النص في 1 شعبان 1293 ه في بوبال، وأن هذا أكمل النصف الأول من الشرح، وأن التقسيم إلى نصفين يعود له، مدعوا المساعدة لإكمال النصف الثاني. {cite:nayl-awtar-awn-bari-hamish j.5 p. 380}

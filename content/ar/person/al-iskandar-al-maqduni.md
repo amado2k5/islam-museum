@@ -1,11 +1,12 @@
 ---
 id: person/al-iskandar-al-maqduni
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-iskandar-al-maqduni.md}
 ---
-## موجز
-الإسكندر ملك اليونانيين، خرج من مدينة مقدونية. هذه الصورة منقولة في الفهرست على لسان أبي سهل بن نوبخت، وهي رواية فارسية الطابع لا حكم للمتحف عليها. {cite:fihrist-ibn-al-nadim p.333}
+## نظرة عامة
+الإسكندر، ملك اليونانيين، الذي خرج من مدينة مقدونيا. هذه الصورة مذكورة في "الفهريست" بكلمات أبو صالح بن نوبخت، وهي سرد ذو طابع فارسي لا يصدر المتحف حكما عليه. {cite:fihrist-ibn-al-nadim p.333}
 
-## في رواية أبي سهل بن نوبخت
-غزا أرض فارس فقتل دارا بن دارا الملك واستولى على ملكه. وهدم المدائن، وأحرق ما كان في صنوف البناء من أنواع العلم المنقوش في الصخور والخشب. ونسخ ما كان مجموعاً في دواوين أصطخر، فنقله إلى اللسان الرومي والقبطي، وأخذ من علم النجوم والطب والطبائع وبعثها إلى مصر. {cite:fihrist-ibn-al-nadim p.333}
+## في رواية أبو سهل بن نوبخت
+غزا أرض فارس، وقتل دارا ابن دارا الملك واستولى على مملكته. دمر المدن، وأحرق ما كان في أنواع البناء المنحوتة في الحجر والخشب، ونسخ ما جمع في سجلات إستخر، حاملا إياه إلى اللغتين اليونانية والقبطية. أخذ من علم النجوم والطب والعلوم الطبيعية، وأرسلها إلى مصر. {cite:fihrist-ibn-al-nadim p.333}

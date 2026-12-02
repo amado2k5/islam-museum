@@ -2,13 +2,14 @@
 id: event/battle-bir-uqba-943
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-bir-uqba-943.md}
 ---
 ## خلاصہ
-943ھ/1536ء میں وادی العبید کے قریب وطاسی بادشاہ [[person/ahmad-al-wattasi|احمد]] کی سعدیوں کے سامنے شکست {cite:dawlat-uthmaniyya-salabi p. 221}۔
+بادشاہ الواطسی کی شکست [[person/ahmad-al-wattasi|احمد]] سعد کے سامنے وادی العبید کے قریب 943 ہجری / 1536 عیسوی میں {cite:dawlat-uthmaniyya-salabi p. 221}.
 
 ## جنگ
-خلوط قبائل جو وطاسی فوج کا مقدمہ تھے اسے چھوڑ گئے اور ساری فوج میں انتشار پھیلا {cite:dawlat-uthmaniyya-salabi p. 221}۔
+خلوت قبائل، جو اس کی اگلی صف تھے، نے واٹسید فوج کو چھوڑ دیا، جس سے فوج میں افراتفری پھیل گئی {cite:dawlat-uthmaniyya-salabi p. 221}.
 
 ## اثر
-شکست نے احمد وطاسی کو پرتگال کی طرف دھکیلا: گیارہ برس کا معاہدہ جس نے اصیلہ، طنجہ اور قصر الصغیر کے نواح کے مغاربیوں کو فاس کے بادشاہ کے قضاء میں رکھا اور عثمانی یا فرانسیسی جہازوں سے مغاربیوں کا لوٹا مال خریدنے پر پابندی لگائی {cite:dawlat-uthmaniyya-salabi p. 221-222}۔
+اس شکست نے احمد الوتاسی کو پرتگالیوں کے قریب کر دیا، جس کے نتیجے میں گیارہ سالہ معاہدہ ہوا جس کے تحت اسلحہ، طنجہ اور کسار عساکر کے مضافات میں رہنے والے مراکشیوں کو فاس کے بادشاہ کے اختیار میں رکھا گیا، اور عثمانی اور فرانسیسی جہازوں کے ذریعے مراکشیوں سے حاصل شدہ مال کی خریداری پر پابندی عائد کی گئی {cite:dawlat-uthmaniyya-salabi p. 221-222}.

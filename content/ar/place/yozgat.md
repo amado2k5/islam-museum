@@ -1,11 +1,12 @@
 ---
 id: place/yozgat
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/yozgat.md}
 ---
-## موجز
-يوزغاد موضع مسجل في الفهرس الألماني. ولم يظهر له ذكر في الجزأين الأولين من معجم البلدان لياقوت، فتقتصر هذه الصفحة على ما سجله فهرس المعهد الألماني للآثار.
+## نظرة عامة
+يوزغات هو مكان مسجل في السجل الألماني. لم يظهر في أول مجلدين من كتاب يعقوب "جامع البلدان"، لذا تحافظ هذه الصفحة على ما يسجله iDAI.gazetteer.
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2098191 واسمه المفضل «Yozgat»، ويصنفه مكانًا آهلًا، وأبوه في التسلسل «Yozgat (Provinz)» وهو وحدة إدارية. ومن أسمائه المسجلة «Saralus»، «Yozgad» و«Yuzgat» والصورة بالحرف العربي «يوزغات». ويربطه بمعرّفات خارجية هي: جيونيمز 296562 وGND 4240543-9 وأراكني 1208585. {cite:idai-gazetteer 2098191}
+يدرج موقع iDAI.gazetteer هذا المكان تحت رقم 2098191 مع الاسم المفضل «يوزغات»، ويصنف كمكان مأهول؛ أما الاسم الأم في التسلسل الهرمي فهو «يوزغات ⁦(بروفينز)⁩» ⁦(وحدة إدارية)⁩. ومن بين أسمائها المسجلة «سارالوس»، «يوزغاد» و«يوزغات» والشكل العربي «يوزغات». يربط المكان بأسماء الجغرافية رقم 296562، ورقم GND 4240543-9، وأرخني رقم 1208585. {cite:idai-gazetteer 2098191}

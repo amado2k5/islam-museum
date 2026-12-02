@@ -2,10 +2,13 @@
 id: place/tus
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/tus.md}
 ---
-## موجز
-طوس خراسان کا ایک شہر ہے۔ البلاذری کے مطابق اس کے مرزبان کنازبک نے [[person/abd-allah-ibn-amir|عبداللہ بن عامر]] کے ساتھ اس کے بدلے چھ لاکھ درہم پر صلح کی۔ {cite:futuh-buldan-maarif-1407}
+## خلاصہ
+توس، خراسان کا ایک شہر۔ صالح مرزبان تمہارے والد کی طرح ہے۔ [[person/abd-allah-ibn-amir|عبداللہ بن عامر]] البلادری کے مطابق چھ لاکھ درہم کے لیے۔ {cite:futuh-buldan-maarif-1407}
 
-## آئی ڈی اے آئی اشاریے میں
-جرمن آثاریاتی ادارے کا اشاریہ iDAI.gazetteer ⁦(نمبر 2110058)⁩ اس مقام کو ترجیحی نام «Tus» سے درج کرتا ہے اور اسے ایک آباد مقام اور آثاریاتی مقام قرار دیتا ہے۔ اشاریے کے درجہ بند سلسلے میں یہ «Chorāsān-e Razavi (Ostan)» کے تحت آتا ہے، اور اس کے درج شدہ ناموں میں «Shahr-e Ţūs», «Shahr-e Ţūs-e Bālā» شامل ہیں۔ {cite:idai-gazetteer 2110058}
+جولیس ذکر کرتا ہے کہ توس میں ہارون الرشید کی قبریں اور علی ابن موسیٰ الرضا کی قبر ہے، اور فارسی کے لوگوں کو دونوں جگہوں کی عزت کرتے ہوئے بیان کرتا ہے۔ {cite:farghani-elements-astronomy p. 429} {cite:farghani-elements-astronomy p. 430} المأمون نے الرضا کو اپنا جانشین مقرر کیا، اور کہا جاتا ہے کہ اسے طس میں زہر دیا گیا اور سنآباد میں دفن کیا گیا۔ {cite:farghani-elements-astronomy p. 430}
+
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن آثار قدیمہ انسٹی ٹیوٹ (iDAI.gazetteer) کے کیٹلاگ میں اس مقام کو اس کے پسندیدہ نام 'توس' کے تحت نمبر 2110058 درج کیا گیا ہے اور اسے آباد شدہ مقام اور آثار قدیمہ کی جگہ کے طور پر درجہ بندی کیا گیا ہے۔ یہ 'چوراسان رضوی ⁦(اوستان)⁩' کے تحت درجہ بند ہے، اور اس کے رجسٹرڈ ناموں میں 'شہر طوس' اور 'شہر طوس بالا' شامل ہیں۔ {cite:idai-gazetteer 2110058}

@@ -1,16 +1,15 @@
 ---
 id: event/sulh-of-fadak
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/sulh-of-fadak.md}
 ---
-## موجز
-بعث النبي، عند عودته من خيبر، [[person/muhayyisa-ibn-masud|محيصة بن مسعود]] الأنصاري إلى أهل [[place/fadak|فدك]] يدعوهم إلى الإسلام. وكان رئيسهم يوشع بن نون اليهودي، فصالحوه على نصف الأرض بتربتها فقبل ذلك. {cite:futuh-buldan-maarif-1407 p.41-42}
+## نظرة عامة
+عند عودته من خيبار أرسل النبي [[person/muhayyisa-ibn-masud|المحيذة بن مسعود الأنصاري]] لشعب [[place/fadak|فاداك]] لدعوتهم إلى الإسلام. كان رئيسهم يوشع بن نون اليهودي، وعقدوا معه السلام على نصف الأرض وتربتها، فقبل. {cite:futuh-buldan-maarif-1407 p.41-42}
 
-## رواية أخرى
-في رواية أن بقية من أهل خيبر تحصنوا وسألوا أن تُحقن دماؤهم ويُسيَّروا. فسمع أهل فدك بذلك فنزلوا على مثله. {cite:futuh-buldan-maarif-1407 p.41-42}
+## حساب آخر
+وفي رواية أخرى، تحصن بقايا أهل خيبر وطلبوا أن يرحم دمهم ويطرد. وعندما سمع أهل فدك بذلك، وافقوا على نفس الشروط. {cite:futuh-buldan-maarif-1407 p.41-42}
 
 ## مصير الأرض
-صار نصف فدك خالصاً للنبي، لأنه لم يُوجَف عليه بخيل ولا ركاب. وكان يصرف ما يأتيه منها إلى أبناء السبيل. والحدث متصل بباب [[concept/fay|الفيء]]. {cite:futuh-buldan-maarif-1407 p.41-42}
-
-التاريخ تقريبي في سنة 7هـ، والتحويل مشتق. {cite:futuh-buldan-maarif-1407 p.41-42}
+أصبح نصف فدك ملكا حصريا للنبي لأنه لم يؤخذ على الخيل أو الجمل، وكان ينفق ما حصل عليه منه على الرحال. يرتبط الحدث بالفصل [[concept/fay|الغنائم]]. التاريخ تقريبا، في سنة 7 ه، وتم اشتقاق التحويل. {cite:futuh-buldan-maarif-1407 p.41-42}

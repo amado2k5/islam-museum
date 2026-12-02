@@ -2,13 +2,13 @@
 id: person/abu-burayda-al-aslami
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-burayda-al-aslami.md}
 ---
-
 ## خلاصہ
-ابو بریدہ الاسلمی اپنی قوم کے سردار تھے؛ وہ قریش کے انعام کی طلب میں نکلے، تو ملاقات کے وقت اسلام لے آئے {cite:mubarakpuri-raheeq p.170}.
+ابو بریدہ الاسلمی، اپنے قوم کے رہنما، نے قریش کو انعام دینے کی کوشش کی اور ملاقات کے دوران مسلمان بن گئے {cite:mubarakpuri-raheeq p. 170}.
 
-## ہجرت کے راستے میں
-وہ نبی اور ابو بکر کی تلاش میں نکلے، اس امید پر کہ قریش کا اعلان کردہ بڑا انعام حاصل کریں۔ جب وہ نبی کے سامنے آئے اور آپ سے بات کی تو وہیں اپنی قوم کے ستر آدمیوں سمیت اسلام لے آئے {cite:mubarakpuri-raheeq p.170}.
+## امیگریشن کے راستے پر
+انہوں نے پیغمبر اور ابو بکر کا پیچھا کیا تاکہ عظیم قریش کی طرف سے اعلان کردہ عظیم انعام حاصل کر سکیں؛ جب انہوں نے پیغمبر کا سامنا کیا اور ان سے بات کی تو فورا مسلمان بن گئے، اپنے قوم کے ستر آدمیوں کے ساتھ۔ {cite:mubarakpuri-raheeq p. 170}.
 
-پھر انہوں نے اپنی پگڑی اتاری اور اسے اپنے نیزے سے باندھ کر جھنڈا بنایا، جو اعلان کرتا تھا کہ امن و سلامتی کا بادشاہ آ گیا ہے تاکہ دنیا کو عدل و انصاف سے بھر دے {cite:mubarakpuri-raheeq p.170}.
+پھر اس نے اپنی پگڑی اتاری، اسے نیزے سے باندھ دیا، اور اسے ایک جھنڈا بنا دیا جو اعلان کرتا تھا کہ سلامتی اور امن کا بادشاہ دنیا کو انصاف اور انصاف سے بھر دینے آیا ہے {cite:mubarakpuri-raheeq p. 170}.

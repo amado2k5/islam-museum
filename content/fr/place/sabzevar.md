@@ -2,11 +2,11 @@
 id: place/sabzevar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/sabzevar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/place/sabzevar.md}
 ---
-## Vue d'ensemble
-Sabzevar est une ville de la province du Khorasan-e Razavi, en Iran. {cite:idai-gazetteer 2733406}
+## Résumé
+Sabzevar est une ville de la province de Razavi au Khorasan, en Iran. {cite:idai-gazetteer 2733406}
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2733406, sous le nom privilégié de « Sabzevar », classé comme lieu habité ; son ancêtre hiérarchique est « Chorāsān-e Razavi (Ostan) ». Parmi les noms répertoriés figurent « Sabzawār » et « سبزوار » (persan) et « Sabzevar » (anglais). Ce lieu est associé au numéro GeoNames 118063. {cite:idai-gazetteer 2733406}
+L'index iDAI.gazetteer de l'Institut archéologique allemand répertorie ce lieu avec le numéro 2733406 dans son nom choisi, « Sabzevar », ce qui le classe comme le lieu approprié, et son origine dans la hiérarchie administrative est « Chorāsān-e Razavi (Ostan) ». Parmi ses noms listés figurent « Sabzawār » et « Sabzevar » en persan, ainsi que « Sabzevar » en anglais. Ce lieu l'associe au numéro 118063 dans GeoNames. {cite:idai-gazetteer 2733406}

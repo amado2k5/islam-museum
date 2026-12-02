@@ -2,12 +2,14 @@
 id: person/khalid-ibn-sinan-al-absi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/khalid-ibn-sinan-al-absi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/khalid-ibn-sinan-al-absi.md}
 ---
-## Özet
-El-Mes'udi, İbn Abbas'tan İsa ile Muhammed arasındaki dönemde Banu Abbas'ın peygamberi olduğunu anlatır. {cite:muruj-al-dhahab p. 527-528}
 
-Anka kuşuna karşı dua ettiği ama Tanrı'nın onun yavrusunu kestiği belirtilir. Ölümü yaklaşırken, halkı onu Haqf'ta gömmesini ve mezarını korumasını emretti. Sonra onu takip ettiler ve tarif ettiği eşek ortaya çıktığında, oğulları onu kazmayı reddetti ki püs çocuğunu alay etmesinler. {cite:muruj-al-dhahab p. 527-528}
+## Genel Bakış
+El-Mes'udi, İbn Abbas'tan İsa ile Muhammed arasındaki dönemde Abbasilerin peygamberi olduğunu anlatır. {cite:muruj-al-dhahab p. 527-528}
 
-Aynı rivayet, kızının Peygamber'e geldiğini, Peygamber'in onu onurlandırdığını ve "Hoş geldin, ailesi kaybedilen bir peygamberin kızı" dediğini anlatır. Bu sadece El-Mes'udi'den gelen bir haberdir ve ek bir kaynak gerektirir.
+## Onun Hikayesi
+Anka kuşuna karşı dua ettiği ve Tanrı'nın onun soyundan doğduğu söylenir. Ölüm ona geldiğinde, halkına bir kum tepesine gömülmesini ve mezarını korumalarını emretti. Sonra onu gördüler ve tarif ettiği eşek göründüğünde, oğulları dirilen adamın çocukları olmaktan utanmamak için mezarını çıkarmayı reddetti. {cite:muruj-al-dhahab p. 527-528}
+
+Aynı rivayet, kızının Peygamber'e geldiğini, Peygamber'in onu onurlandırdığını ve "Halkı tarafından ihmal edilen bir peygamberin kızına hoş geldiniz" dediğini söylüyor. Bu sadece El-Mes'udi'den bir rapordur ve ek bir kaynak gerektirir.

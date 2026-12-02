@@ -2,13 +2,13 @@
 id: person/hisham-ibn-amr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hisham-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/hisham-ibn-amr.md}
 ---
-Hisham ibn Amr al-Amiri al-Qurashi, un mequán conocido por su caballerosidad y sus lazos de parentesco. Llegaba a los chiíes de Abu Talib por la noche con un camello cargado de comida y ropa. Cuando llegaba a la boca del valle, soltaba su cabestro y lo golpeaba, de modo que entrara en el valle, y Banu Hashim y Banu al-Muttalib lo tomaran. {cite:mubarakpuri-raheeq}
+## Sinopsis
+Hisham bin Amr Amri Qureshi, un hombre respetado de La Meca famoso por su bondad y por mantener lazos familiares. Por la noche, venía a Sha'b Abu Talib, con un camello cargado de comida y ropa, y cuando llegaba a la desembocadura de Sha'ab, soltaba sus riendas y le golpeaba; el camello entraba en el valle, y Banu Hashim y Banu Muttalib lo tomaban. {cite:mubarakpuri-raheeq}
 
-Fue el principal impulsor de la anulación del documento de boicot. Fue a [[person/zuhayr-ibn-abi-umayya|Zuhayr ibn Abi Umayya]] y le recordó a sus parientes maternos, luego a [[person/mutim-ibn-adi|al-Mut'im ibn]] Adi, después a [[person/abu-al-bakhtari-ibn-hisham|Abu al-Bakhtari ibn Hisham]], y después a [[person/zamaa-ibn-al-aswad| Zam'a ibn al-Aswad], hasta que se reunieron en al-Hajun y acordaron romper el documento y romper el pacto. {cite:mubarakpuri-raheeq}
+Fue el catalizador del primer movimiento para romper el Pacto de Boicot. Él [[person/zuhayr-ibn-abi-umayya|Zuhair bin Abi Umayyah]] Fue hacia ellos y les recordó a sus parientes maternos, entonces [[person/mutim-ibn-adi|Mut'im bin Adi]], entonces [[person/abu-al-bakhtari-ibn-hisham|Abu al-Bakhtari ibn Hisham]], entonces [[person/zamaa-ibn-al-aswad|Zam'ah bin Aswad]] Incluso se reunieron en Hajun y decidieron romper el pacto y romper el acuerdo. {cite:mubarakpuri-raheeq}
 
-
-## Sobre la anulación del documento de boicot (al-Raheeq al-Makhtum p.110)
-Solía llevar comida en secreto por la noche a los Banu Hashim en el chií. Fue él quien inició el esfuerzo por anular el documento, acudiendo primero a [[person/zuhayr-ibn-abi-umayya|Zuhayr ibn Abi Umayya]] ([[event/nullification-of-boycott-covenant|la anulación del documento]]) {cite:mubarakpuri-raheeq p.110}.
+## Sobre la ruptura del acuerdo de boicot (Al-Raheeq Al-Makhtum, página 110)
+Solía entregar comida en secreto a Banu Hashim en el Shu'ab por la noche, y fue él quien inició el intento de romper el pacto, y [[person/zuhayr-ibn-abi-umayya|Zuhair bin Abi Umayyah]] fui a ([[event/nullification-of-boycott-covenant|rompe el pacto]]) {cite:mubarakpuri-raheeq p.110}۔

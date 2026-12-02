@@ -1,14 +1,19 @@
 ---
 id: person/ishaq-ibn-rahwayh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ishaq-ibn-rahwayh.md}
 ---
-## موجز
-إسحاق بن إبراهيم المعروف بابن راهويه. يذكر المسعودي أنه مات سنة 238هـ. {cite:muruj-al-dhahab p.512}
 
-وعند ابن النديم هو ابن إبراهيم المروزي، من جلة أصحاب أحمد بن حنبل، وله كتاب «البين» في الفقه وكتاب في التفسير. {cite:fihrist-ibn-al-nadim p.321}
+## نظرة عامة
+إسحاق بن إبراهيم، المعروف باسم ابن رحويه. يقول المسعودي إنه توفي في عام 238 ه. {cite:muruj-al-dhahab p.512}
 
-ويعدّه أحمد أمين من أئمة الحديث الذين رحلوا إلى الأمصار يجمعون أحاديثها وما رُوي فيها من تفسير، مع سفيان بن عيينة ووكيع بن الجراح وشعبة بن الحجاج. {cite:duha-islam p.491}
+## في ابن النديم
+وفقا لابن الندم، كان ابن إبراهيم المروزي، أحد كبار رفقاء أحمد بن حنبل، وكتب كتاب *البيان* عن الفقه وكتابا عن التفسير. {cite:fihrist-ibn-al-nadim p.321}
 
-في تاريخ ولادته قولان: سنة 161هـ أو 166هـ بحسب الشيرازي، ووفاته بنيسابور سنة 238هـ. {cite:tabaqat-fuqaha-abbas-1981}
+## في أحمد أمين
+يعتبره أحمد أمين من أئمة الحديث الذين سافروا إلى المدن لجمع أحاديثهم والتفسيرات الواردة فيها، إلى جانب سفيان بن عينة ووقع بن جراح وشعبا بن الحجاج. {cite:duha-islam p.491}
+
+## التواريخ
+وفقا للشيرازي هناك وجهتان لميلاده: 161 ه أو 166 ه. توفي في نيشابور عام 238 ه. {cite:tabaqat-fuqaha-abbas-1981}

@@ -2,11 +2,12 @@
 id: concept/asma-al-mudhill
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-mudhill.md}
 ---
 
-## موجز
-المذل: ذلیل کرنے والا — جو جسے چاہے ذلیل کرے اپنے عدل سے۔ یہ ترمذی کی روایت میں اسمائے حسنیٰ کی گنتی کا نمبر 25 ہے {cite:jami-al-tirmidhi}؛ ابن قیم جوزیہ نے جلاء الافہام میں ان ناموں کی تشریح کا باب الگ کیا {cite:jala-afham-ibn-qayyim}۔
+## خلاصہ
+المدلال: وہ جو جسے چاہے اپنی عدالت سے ذلیل کرتا ہے اور اسے چھوڑ دیتا ہے۔ یہ اللہ کے سب سے خوبصورت ناموں کی فہرست میں پچیسواں نام ہے، جو ابو ہریرہ کے حدیث میں الترمذی سے ذکر ہوا ہے {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے جلال الافام میں ان ناموں کی وضاحت کے لیے ایک باب وقف کیا ہے {cite:jala-afham-ibn-qayyim}.
 
 ## سنت میں
-ابو ہریرہ کی روایت: «اللہ کے نامیران نام ہیں، سو کم ایک؛ جو انہیں یاد رکھے جنت میں داخل ہوگا» {cite:sahih-muslim}۔
+انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.

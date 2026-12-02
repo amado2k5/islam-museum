@@ -2,14 +2,15 @@
 id: person/yazid-ibn-zamaa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yazid-ibn-zamaa.md}
 ---
 
 ## خلاصہ
-قریش کے ایک صحابی، بنو المطلب بن اسد سے۔ وہ [[event/battle-of-hunayn|غزوۂ حنین]] میں شریک ہوئے اور وہیں شہید ہوئے، جب ان کا گھوڑا، جسے «الجناح» کہا جاتا تھا، بدک گیا۔ {cite:ibn-hisham-saqqa 4/101}
+قریش بنو المتطالب ابن اسد کے ساتھی؛ ایک قاتل [[event/battle-of-hunayn|حنین کی مہم]] وہ اس وقت شہید ہوا جب اس کا گھوڑا، جس کا نام ونگ تھا، اس کے ساتھ فرار ہو گیا۔ {cite:ibn-hisham-saqqa 4/101}.
 
-## شہادت
-ابن اسحاق روایت کرتے ہیں کہ یزید بن زمعہ بن اسود بن مطلب حنین کے دن شہید ہوئے، جب ان کا ایک گھوڑا، جسے الجناح کہا جاتا تھا، بدک گیا، انھیں گرا دیا اور لڑائی کے دوران انھیں قتل کر دیا گیا۔ {cite:ibn-hisham-saqqa 4/101}
+## ان کی شہادت
+ابن اسحاق روایت کرتے ہیں کہ یزید ابن زمہ ابن اسود ابن طالب کو حنین کے دن شہیدہ کیا گیا جب اس کے ایک گھوڑے، جس کا نام الجناح تھا، اس کے ساتھ بھاگ گیا، اسے پھینک دیا اور جنگ کے دوران قتل کر دیا {cite:ibn-hisham-saqqa 4/101}.
 
-## کم عمر قارئین کے لیے
-قریش کے ایک صحابی جنھوں نے غزوۂ حنین میں حصہ لیا اور معرکے کے دوران گھوڑے سے گرنے کے بعد وہیں شہید ہوئے۔
+## نوجوان زائرین کے لیے
+قریش کے ایک ساتھی نے حنین کی جنگ میں حصہ لیا اور لڑائی کے دوران گھوڑے سے گر کر شہید ہو گیا۔

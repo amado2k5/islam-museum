@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 205, 214-217"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/yeomans-islamic-cairo-2006, pp. 205, 214-217"
 ---
 ## خلاصہ
 سبیل کتاب ایک دلکش دو منزلہ عمارت ہے: نیچے عام لوگوں کے لیے پانی کی سبیل جو لوہے کی جالیوں سے پانی دیتی، اور اوپر بچوں کو قرآن پڑھانے کا مکتب، جو اپنی کھلی کھڑکیوں اور جھروکوں سے پہچانا جاتا ہے۔ {cite:yeomans-islamic-cairo-2006 p.205} یہ ترکیب پندرھویں صدی کی مساجد کی خصوصیت بنی اور بعد میں الگ عمارت کے طور پر بھی ابھری جو قاہرہ کے منظر کا نمایاں حصہ ہے۔ {cite:yeomans-islamic-cairo-2006 p.205}

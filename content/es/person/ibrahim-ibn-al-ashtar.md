@@ -2,17 +2,16 @@
 id: person/ibrahim-ibn-al-ashtar
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibrahim-ibn-al-ashtar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ibrahim-ibn-al-ashtar.md}
 ---
+## Resumen
+Ibrahim ibn al-Ashtar fue un comandante que se rebeló con [[person/al-mukhtar-ibn-abi-ubayd|al-Mukhtar ibn Abi Ubayd]]. {cite:muruj-mari-2005 p.85}
 
-## Visión general
-Ibrahim ibn al-Ashtar, un comandante que se alzó con [[person/al-mukhtar-ibn-abi-ubayd|al-Mukhtar ibn Abi Ubayd]]. {cite:muruj-mari-2005 p.85}
+## Ras Ibn Ziyad
+Después del asesinato [[person/ubayd-allah-ibn-ziyad|Ubayd Allah ibn Ziyad, él]] decapitar a al-Mukhtar. Mukhtar lo envió a [[person/abdullah-ibn-al-zubayr|Abdullah ibn al-Zubayr]] en La Meca. {cite:muruj-mari-2005 p.85}
 
-## La cabeza de Ibn Ziyad
-Tras la muerte de [[person/ubayd-allah-ibn-ziyad|Ubayd Allah ibn Ziyad, su cabeza fue llevada ante al-Mukhtar. Al-Mukhtar la envió a]] [[person/abdullah-ibn-al-zubayr|Abdallah ibn al-Zubayr]] en La Meca. {cite:muruj-mari-2005 p.85}
+Extracto de la tercera parte de 'Muruj al-Dhahab' con edición en mar'i.
 
-La cita proviene del tercer volumen de *Muruj al-Dhahab*, en la edición de Mari.
-
-## En el Siyar de al-Dhahabi
-Al-Dhahabi lo incluye entre los campeones y nobles, menciona la batalla de al-Khazir, registra que fue uno de los comandantes de Mus'ab ibn al-Zubayr y sitúa su muerte en el año 72 de la Hégira. {cite:siyar-alam-nubala-ideas-house p.652}
+## En el camino dorado
+Al-Dhahabi lo consideraba uno de los héroes y nobles, mencionando la batalla de Jazir, y que era uno de los comandantes de Mus'ab ibn al-Zubayr, y atribuyó su muerte en el año setenta y dos. {cite:siyar-alam-nubala-ideas-house p.652}

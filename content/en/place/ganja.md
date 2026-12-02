@@ -1,13 +1,14 @@
 ---
 id: place/ganja
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/ganja.md}
 ---
 ## Overview
 Yaqut describes Kanja as a great city and the capital of the land of Arran; men of letters called it Janza. {cite:mujam-al-buldan-sader-1995 4 p.482}
 
-## Yaqut's entry
-Yaqut states that Kanja was the chief city of Arran and that the literati named it Janza, with j, n and z. {cite:mujam-al-buldan-sader-1995 4 p.482} He separates it from another Kanja in the region of Lurestan, between Khuzistan and Isfahan. {cite:mujam-al-buldan-sader-1995 4 p.482}
+## Yaqut Entrance
+Yaqut claims that Kanja was the main city of Arran and that scholars called it Janza, with the letters j, n, and z. {cite:mujam-al-buldan-sader-1995 4 p.482} He distinguishes it from another Kanja located in the Lurestan region, between Khuzistan and Isfahan. {cite:mujam-al-buldan-sader-1995 4 p.482}
 
-The entry is brief and gives no history of the city. The identification with the modern city in Azerbaijan is the record's own, not Yaqut's.
+The article is brief and does not retrace the history of the city. The identification with the modern city of Azerbaijan is a hypothesis specific to the author, not to Yaqut.

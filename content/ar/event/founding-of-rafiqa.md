@@ -1,14 +1,15 @@
 ---
 id: event/founding-of-rafiqa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/founding-of-rafiqa.md}
 ---
-## موجز
-يقول البلاذري إنه لم يكن للرافقة أثر قديم، وإن [[person/al-mansur|المنصور]] بناها سنة 155هـ على غرار مدينته ببغداد. ورتّب فيها جنداً من أهل خراسان. {cite:futuh-buldan-maarif-1407 p.247}
+## نظرة عامة
+يقول البلضوري إن الرفقعة لم يكن له بقايا قديمة، وأن [[person/al-mansur|المنصور]] بناه في عام 155 ه على نمط مدينته في بغداد. نشر قوات من خراسان فيها. {cite:futuh-buldan-maarif-1407 p.247}
 
-## التتمة
-جرت العمارة على يدي [[person/al-mahdi|المهدي]] وهو ولي عهد. ثم بنى [[person/harun-al-rashid|الرشيد]] قصورها. وكان بين الرقة والرافقة فضاء مزارع، فنقل علي بن سليمان أسواق الرقة إليه، وزاد الرشيد في الأسواق. {cite:futuh-buldan-maarif-1407 p.247}
+## الإكمال
+استمر البناء تحت الحوض [[person/al-mahdi|المهدي]] طالما كان هو وريث العهد الظاهر. ثم [[person/harun-al-rashid|الرشيد]] بنى قصورها. بين الرقة والرفقة كان هناك مساحة مفتوحة من المزارع، ونقل علي بن سليمان أسواق الرقة إليها، وزاد الرشيد الأسواق. {cite:futuh-buldan-maarif-1407 p.247}
 
-## رصافة هشام
-أما رصافة [[person/hisham-ibn-abd-al-malik|هشام بن عبد الملك]] فقد نزل قبلها الزيتونة. وصارت ضيعتها بعد قيام الدولة لزبيدة بنت جعفر، فابتنت فيها القطيعة المنسوبة إليها. {cite:futuh-buldan-maarif-1407}
+## رسافة هشام
+أما بالنسبة لروسافا [[person/hisham-ibn-abd-al-malik|هشام بن عبد الملك]]، كان قد توقف سابقا في الزيتونة. بعد تأسيس الدولة أصبحت ممتلكاتها ملكا للزبيدة بنت جعفر، وبنت الحوض المنسوب إليها فيه. {cite:futuh-buldan-maarif-1407}

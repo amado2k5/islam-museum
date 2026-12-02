@@ -2,12 +2,13 @@
 id: event/conquest-of-tanja
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-tanja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-tanja.md}
 ---
-## Özet
-Al-Waqidi'den Al-Baladhuri'ye göre, Abdulaziz bin Mervan [[person/musa-ibn-nusayr|Musa bin Nusayr'ı]] İfrikiye valisi olarak atamıştır. Hatta 89 yılında El-Velid bin Abdül-Malik döneminde onu atadığı söylenir. {cite:futuh-buldan-maarif-1407 p.322}
+## Genel Bakış
+Al-Waqidi'nin otoritesine göre, Al-Balduri Abdulaziz bin Merwan'ın gönderdiğini anlatır [[person/musa-ibn-nusayr|Musa ibn Nusayr]] Afrika valisi olarak görev yaptı. Ayrıca, onu 89 Hicri yılında El-Velid bin Abdülmelik'in saltanatı sırasında atadığı da söylenir. {cite:futuh-buldan-maarif-1407 p.322}
 
-Tanca'yı [[place/tanja|fethetti ve oraya yerleşti, oraya yerleşen ilk kişi oldu ve Müslümanlar için komplo kurdu. Süvarileri]] Lower Soos'a ulaştı [[place/sus-al-adna|, bu yüzden anavatanlarını aldılar ve esir alındılar, ona boyun eğdiler. Fetih tarihi tartışmalıdır. {cite:futuh-buldan-maarif-1407 p.322}]]
+## Al-Fath
+O işgal etti. [[place/tanja|Tanca]] Oraya yerleşti, ilk yerleşen kişi oldu ve Müslüman konutları kurdu. Atlıları geldi [[place/sus-al-adna|Al-Suss Al-Adna]], burada yerleşti, aralarından esir aldı ve onlar ona boyun eğdi. Fetih tarihi tartışmalıdır. {cite:futuh-buldan-maarif-1407 p.322}
 
-Anlatıma yönelik: [[person/abd-al-aziz-ibn-marwan|Abdul Aziz bin Marwan]].
+Romanlardan Birindeki Lider: [[person/abd-al-aziz-ibn-marwan|Abdülaziz bin Mervan]].

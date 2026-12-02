@@ -2,10 +2,23 @@
 id: concept/ismah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ismah.md}
 ---
 ## خلاصہ
-لغت میں عصمت روکنے اور حفاظت کرنے کو کہتے ہیں، اور فقہاء اسے نکاح کے رشتے کے لیے بھی استعمال کرتے ہیں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11644}۔
+زبان میں، معصومیت مطلق ممانعت اور تحفظ ہے، اور یہ شادی کے معاہدے کی طرف اشارہ کرتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11644}.
 
-## نکاح میں عصمت
-نکاح کا رشتہ فسخ ⁦(جیسے ارتداد یا عیب)⁩ یا طلاق سے ختم ہوتا ہے، اور طلاق کا اصل اختیار شوہر کو ہے، جبکہ بیوی کو یہ اختیار شوہر کے تفویض کرنے یا اس کی شرط لگانے سے ملتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11647}۔
+## معانی
+معصومیت کا مطلب ہے جوابدہ شخص کو گناہوں سے بچانا، اور یہ ثابت شدہ معصومیت ہے جس کے ذریعے انسان اور اس کی دولت قائم ہوتی ہے اور اس کی جائیداد قائم ہوتی ہے، اس لیے انتقام، خون کی رقم یا ذمہ داری اس پر واجب ہے جس نے اس کی خلاف ورزی کی ہو۔ گناہ گار معصومیت وہ ہے جس کا گناہ بغیر کسی سزا یا خون کے کیے جائے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11645}.
+
+## رسولوں کی معصومیت
+متن میں ذکر ہے کہ رسول نبوت کے بعد گناہوں سے معصوم ہیں، اور نبوت سے پہلے ان پر اختلاف تھا، لیکن درست رائے یہ ہے کہ وہ ہر عیب سے پاک ہیں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11645}.
+
+## کیا ثابت کرتا ہے کہ غلطی سے پاک ہے
+یہ مسلمان کے لیے دو شہادتیں ادا کر کے قائم کیا جاتا ہے، اور دوسروں کو امانت کے معاہدے یا عہد کے ذریعے ثابت کیا جاتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11645} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11646}.
+
+## شادی میں معصومیت
+معصومیت نکاح کے معاہدے پر استعارہ کے طور پر لاگو ہوتی ہے اور اسے منسوخی جیسے ارتداد اور عیب یا طلاق کے ذریعے ختم کیا جاتا ہے۔ بنیادی اصول یہ ہے کہ شوہر اس کا مالک ہے، اور بیوی اس کی ملکیت اس کی اجازت دے کر یا شرط دے کر کہ معاملہ اس کے ہاتھ میں ہو {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11647}.
+
+## مقامات تلاش کریں
+انبیاء کی معصومیت کو 'نبی' میں، طلاق کو 'طلاق' میں، اور تفویض کو 'تفویض' میں سمجھا جاتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11647}.

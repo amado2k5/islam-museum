@@ -1,13 +1,14 @@
 ---
 id: event/mutah-martyrdom-of-ibn-rawaha
 lang: ar
-source_lang: ar
-translators: []
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-ar-2026-12-01, source: content/ur/event/mutah-martyrdom-of-ibn-rawaha.md}
 ---
 ## موجز
-حين قُتل جعفر في [[event/battle-of-mutah|مؤتة]] أخذ [[person/abd-allah-ibn-rawaha|عبد الله بن رواحة]] الراية، وتردد عن الاقتحام. فعاتب نفسه بأرجوزة ثم نزل. {cite:ibn-hisham-saqqa}
+جاب جعفر [[event/battle-of-mutah|الوفاة]] عندما استشهدت، [[person/abd-allah-ibn-rawaha|عبد الله بن رواحة]] حمل العلم لكنه شعر بالتردد في الدخول في القتال. وبخ نفسه في بيت شعري ثم نزل. {cite:ibn-hisham-saqqa}
 
-أتاه ابن عمه بعرق من لحم، فنهس منه نهسة. ثم سمع الحطمة في الناس فألقاه وتقدم يقاتل حتى قُتل. {cite:ibn-hisham-saqqa}
+أعطاهم ابن عمهم قطعة لحم، فقضموا عليها مرة واحدة. ثم سمعوا ضجة بين الناس، فتركوها، وتقدموا للأمام، واستشهدوا أثناء القتال. {cite:ibn-hisham-saqqa}
 
-## الرؤيا
-ذكر ابن هشام أن النبي رأى سريره في الجنة مائلاً عن سريري زيد وجعفر، لأنه تردد قليلاً ثم مضى. {cite:ibn-hisham-saqqa}
+## الحلم
+يروي ابن هشام أن النبي محمد رأى في حلم أن عرشه في الجنة كان بعيدا قليلا عن عرشين زيد وجعفر، لأنهما ترددا قليلا ثم تقدما للأمام. {cite:ibn-hisham-saqqa}

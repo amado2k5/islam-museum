@@ -1,16 +1,17 @@
 ---
 id: person/al-nadr-ibn-kinana
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-nadr-ibn-kinana.md}
 ---
 
 ## موجز
-هو «قريش» عند جمهور النسابين: قريش هم بنو النضر بن كنانة، فمن داناه من ولده فهو قرشي؛ أبو مالك بن النضر ومن أولاده الآخرين كنانة وعبد مناة وملكان وقند {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
+هو 'قريشي' في تعريف الأنساب: القريش هم أبناء الندر بن كنانا، ومن يقترب من نسله هو قراشي؛ والد مالك بن النادر، وكينانة، عبد منات، ملكان وقند {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
 
-## موضعه في النسب
-في ولد النضر يقع الاحتساب القرشي: فبنو مالك قريش الظاهرة، ومن بقية أولاده بطون كنانة القرشية التي ليست من ولد مالك، وتسمى عند النسابين قريشاً الصغرى {cite:ibn-hisham-sira 1/1-4} {cite:ansab-al-ashraf}.
+## مكانته في السلالة
+حساب القرشيين يمر عبر أبناء النضر: خط مالك هو القريش الحقيقي، بينما يحمل الأبناء الآخرون عشائر الكناني التي هي قرشية بمعنى القريش الأوسع والأصغر حسب الأنساب {cite:ibn-hisham-sira 1/1-4} {cite:ansab-al-ashraf}.
 
 ## للزوار الصغار
-النضر بن كنانة من أجداد النبي في القسم الذي اتفق عليه علماء النسب، من عدنان إلى عبد الله بن عبد المطلب.
+يعد النضر بن كنانا أحد أسلاف النبي في الجزء الذي يتفق عليه علماء الأنساب، من عدنان إلى عبد الله بن عبد المتطلب.
 

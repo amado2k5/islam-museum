@@ -1,14 +1,15 @@
 ---
 id: event/hilali-into-ifriqiya-440
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/hilali-into-ifriqiya-440.md}
 ---
 ## Summary
-In 440 AH al-Mu'izz ibn Badis proclaimed in the Maghrib the call of the Abbasid caliph al-Qa'im bi-Amr Allah, and he renounced obedience to the Fatimid caliph al-Mustansir {cite:shadharat-dhahab p. 264}.
+In 440 H, al-Mu'izz ibn Badis proclaimed in the Maghreb the allegiance to the Abbasid caliph al-Qa'im bi-Amr Allah and renounced obedience to the Fatimid caliph al-Mustansir {cite:shadharat-dhahab p. 264}.
 
 ## The Arab tribes
-Al-Mustansir sent an army of Arabs against him. That was the first entry of the Arabs into Ifriqiya: the Banu Riyah and the Banu Zughba {cite:shadharat-dhahab p. 264}.
+Al-Mustansir sent an army of Arabs against him. This was the first Arab entry into Ifriqiya: the Banu Riyah and the Banu Zughba {cite:shadharat-dhahab p. 264}.
 
 ## What followed
-Their affairs went on for a long time. Ibn Khaldun reports that the Hilali Arabs spoiled the roads and villages in the days of al-Mu'izz until they ruined Ifriqiya {cite:shadharat-dhahab p. 264; tarikh-ibn-khaldun-ibar p. 1634}.
+Their relations lasted a long time. Ibn Khaldun reports that the Hilali Arabs disrupted the roads and plundered villages under al-Mu'izz's reign, until they ruined Ifriqiya {cite:shadharat-dhahab p. 264; tarikh-ibn-khaldun-ibar p. 1634}.

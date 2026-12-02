@@ -1,13 +1,14 @@
 ---
 id: person/ali-ibn-al-jahm
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-al-jahm.md}
 ---
-## موجز
-علي بن الجهم شاعر اتصل بالخلفاء العباسيين. يروي السيوطي أنه دخل على [[person/al-mutawakkil|المتوكل]] وبيده درّتان، فأنشده قصيدة فأعطاه إحداهما، ثم أنشده أبياتاً أخرى فأعطاه الثانية. ويذكر أنه مدح الواثق بقصيدة. {cite:tarikh-khulafa-minhaj-1434 p.534,542}
+## نظرة عامة
+علي بن الجهم، شاعر كان مرتبطا بالخلفاء العباسيين. يروي السيوتي أنه دخل في [[person/al-mutawakkil|المتوكل]] وهو يحمل لؤلؤين، يتلاوم قصيدة، فأعطي واحدة منهما؛ ثم تلاوى آيات أخرى وأعطي الثانية. كما مدح الواثق في قصيدة. {cite:tarikh-khulafa-minhaj-1434 p.534,542}
 
-## مصرعه
-يذكر المسعودي أن المتوكل نفاه إلى خراسان سنة 232هـ، وقيل 239هـ، وأنه خرج سنة 249هـ فلقيته خيل الكلبيين قرب قنسرين فقتلته. ويصفه بأنه كان منحرفاً عن علي، مظهراً للتسنن، عذب الألفاظ. {cite:muruj-al-dhahab p.497}
+## نهايته
+يقول المسعودي إن المتوكل نفاه إلى خراسان في 232 ه، رغم أنه يقال في 239 ه، وأنه عندما انطلق في 249 ه، التقى به فرسان الكالبييون قرب القنصرين وقتلوه. يصفه بأنه عدائي لعلي، ويظهر السنية، ولطيف في تعبيره. {cite:muruj-al-dhahab p.497}
 
-وينقل ابن فضل الله العمري رواية أخرى: أنه صُلب على باب قصر الشاذياخ بنيسابور. {cite:umari-masalik-1924 p.233}
+يروي ابن فضل الله العمري رواية أخرى: أنه صلب عند بوابة قصر الشهذيخ في نيشابور. {cite:umari-masalik-1924 p.233}

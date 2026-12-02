@@ -1,15 +1,16 @@
 ---
 id: concept/nafkhat-as-sur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/nafkhat-as-sur.md}
 ---
 
-## موجز
-النفخ في الصور باب من أبواب يوم القيامة؛ ورد في السنة أن النفخ نفختان: نفخة الصعق ونفخة البعث {cite:sahih-muslim}.
+## نظرة عامة
+نفخ البوق يفتح يوم القيامة في المصادر السنية: أول نفخ للإعجاب ونفخ ثان للنهضة {cite:sahih-muslim}.
 
 ## في النصوص
-يصف القرآن يوم النفخ في الصور: يوم يصعق من في السماوات ومن في الأرض إلا من شاء الله، ثم تُنفخ أخرى فإذا هم قيام ينظرون [[passage/quran-39-68|الآية التي تذكر النفختين]] {cite:tafsir-ibn-kathir}. وفي الحديث أن بين النفختين أربعين، وأن الله يُنزل من السماء ماء فينبت الناس كما ينبت البقل {cite:sahih-muslim}. وإسرافيل ملك الصور وقد استعد للنفخ {cite:tafsir-ibn-kathir}.
+يصف القرآن يوم النفجار: من في السماء والأرض يفقد وعيه إلا من شاء الله، ثم ينفخ مرة أخرى ويقفون يراقبون [[passage/quran-39-68|بيت الضربتين]] {cite:tafsir-ibn-kathir}. يضع الحديث أربعين بين النفختين، ويرسل الله المطر الذي ينبت منه الناس كالشتلات {cite:sahih-muslim}. إسرافيل هو ملاك البوق، وهو بالفعل في وضع الاستعداد {cite:tafsir-ibn-kathir}.
 
 ## في العقيدة
-النفختان عند أهل السنة حقيقة من حقائق اليوم: بأولاهما موت من بقي، وبالثانية قيام الخلائق لرب العالمين {cite:aqida-tahawiyya}.
+الضربتان هما أحداث حقيقية في اليوم في عقيدة السنة: من يبقى من يموت من الأولى؛ وفي الثانية، يقف الخلق أمام رب العوالم {cite:aqida-tahawiyya}.

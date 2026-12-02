@@ -1,11 +1,12 @@
 ---
 id: work/hirz-al-amani-wa-wajh-al-tahani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/hirz-al-amani-wa-wajh-al-tahani.md}
 ---
 ## موجز
-منظومة «حرز الأماني ووجه التهاني» للشاطبي، وتُعرف بالشاطبية، في القراءات السبع {cite:matn-shatibiyya-ghawthani-2010 p.1}. تذكر مقدمة التصحيح في الطبعة أن الناظم جمع فيها ما تواتر عن القراء السبعة: نافع وابن كثير وأبو عمرو وابن عامر وعاصم وحمزة والكسائي {cite:matn-shatibiyya-ghawthani-2010 p.3}.
+"حرز العماني ووجهه الطهاني" للشاطيبي، المعروف بالشاتيبية، وهو عمل شعري عن القراءات السبع للقرآن الكريم {cite:matn-shatibiyya-ghawthani-2010 p.1}. تقول مقدمة الطبعة المصححة إن المؤلف جمع فيها ما نقل عنه القراء السبعة: نفع، ابن كثير، أبو عمرو، ابن عامر، عاصم، حمزة والكساي {cite:matn-shatibiyya-ghawthani-2010 p.3}.
 
-## الطبعة المعتمدة هنا
-الطبعة المحلية الممسوحة من مطبعة الغوثاني ⁦(الطبعة الخامسة، 2010)⁩ مقروءة في صفحاتها الأولى فقط. لم يُقابل نصها بغيرها، ولا تُعتمد هذه المادة في الرواية أو في الإقراء.
+## الطبعة المستخدمة هنا
+الطبعة المحلية الممسوحة ضوئيا من مطبعة غوثاني ⁦(الطبعة الخامسة، 2010)⁩ قرئت فقط في صفحاتها الأولى. لم يقارن نصها بأي نسخة أخرى، ولا يستخدم هذا الإدخال لنقل أو تعليم القراءات.

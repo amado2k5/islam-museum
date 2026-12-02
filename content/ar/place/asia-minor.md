@@ -1,11 +1,12 @@
 ---
 id: place/asia-minor
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/asia-minor.md}
 ---
-## موجز
-آسيا الصغرى المنطقة الآسيوية من تركيا، أي الأناضول، ويسجل المتحف نقطة تمثيلية لها عند خط عرض 39 وخط طول 34 تقريبًا. {cite:wikidata} ولا تحمل هذه الصفحة بعدُ رواية من مصدر مقروء عن الإقليم نفسه.
+## نظرة عامة
+آسيا الصغرى هي الجزء الآسيوي من تركيا، أي الأناضول؛ يسجل المتحف نقطة تمثيلية لها عند حوالي 39 درجة شمالا و34 درجة شرقا. {cite:wikidata} هذه الصفحة لا تحتوي بعد على سرد للمنطقة نفسها من مصدر قرأ لهذه الجولة.
 
 ## في نوميسما
-يربط فهرس نوميسما للعملات هذا المدخل بالمفهوم «asia_minor»، وفي نقطة بياناته 81 من السكات أو أنواعها تذكره إقليمًا، أي منطقة إصدار لا دار سك ولا جهة مصدرة، وتسمّيه 7 من مفاهيمه الأخرى مفهومًا أعمّ. {cite:nomisma asia_minor}
+تربط مفردات نوميسما النقود هذا المدخل بمفهوم «asia_minor»، ونقطة نهايته تسجل 81 عملة أو نوع عملة تسميها كمنطقتها، أي منطقة إصدار وليست سك سك أو سلطة إصدار؛ 7 مفاهيم أخرى من نوميسما تسميها كمصطلح أوسع. {cite:nomisma asia_minor}

@@ -1,13 +1,14 @@
 ---
 id: group/masmuda
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/masmuda.md}
 ---
-## موجز
-مصمودة من كبرى قبائل البربر، ومن بطون البرانس عند النسابة، ومواطنها جبال درن وسهولها في المغرب الأقصى. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+تعد الماسمودا من أعظم القبائل البربرية، ومن فروع البرناس حسب علماء الأنساب. موطنهم هو جبال ديرن وسهولهم في المغرب البعيد. {cite:tarikh-ibn-khaldun-ibar}
 
-## عند ابن خلدون
-يذكر ابن خلدون أن من بطونهم هنتاتة وبرغواطة وبانو وهنتة، وأن منهم قامت دولة المهدي ابن تومرت والموحدين. ويذكر أنهم كانوا في أول الإسلام على دين الصفرية من الخوارج حتى ردّهم عنه الخلفاء وعبّادهم. {cite:tarikh-ibn-khaldun-ibar}
+## في ابن خلدون
+يقول ابن خلدون إن من بين فروعهم كانت هنتاة، برغوطا، بنا وهنتا، وأن دولة المهدي بن تومارت والموحدين نشأت بينهم. ويقول إنهم في بداية الإسلام اتبعوا صفرية الخوارج، حتى أبعدهم الخلفاء وعبادهم عنها. {cite:tarikh-ibn-khaldun-ibar}
 
-انظر أيضاً [[group/muwahhidun|الموحدون]]، و[[group/berbers|البربر]].
+انظر أيضا [[group/muwahhidun|الموحديون]]، و [[group/berbers|الأمازيغ]].

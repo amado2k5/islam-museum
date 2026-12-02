@@ -1,13 +1,14 @@
 ---
 id: group/samaritans
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/samaritans.md}
 ---
-## موجز
-السامرة عند البلاذري يهود، وهم صنفان: الدستان والكوشان. {cite:futuh-buldan-maarif-1407 p.215-216}
+## نظرة عامة
+وفقا للبلضوري، السامريون يهود، وهم من نوعين: الدستور والكوشان. {cite:futuh-buldan-maarif-1407 p.215-216}
 
-## الصلح والخراج
-صالحهم أبو عبيدة بالأردن وفلسطين على أن يكونوا عيوناً وأدلاء للمسلمين، مقابل جزية رؤوسهم وإطعام أرضهم. انظر [[event/treaty-with-samaritans|الصلح مع السامرة]]. {cite:futuh-buldan-maarif-1407 p.215-216}
+## السلام والتكريم
+عقد أبو عبيدة السلام معهم في الأردن وفلسطين، بشرط أن يكونوا جواسيس ومرشدين للمسلمين، مقابل فرض ضريبة على رؤوسهم وإطعام أراضيهم. انظر [[event/treaty-with-samaritans|المعاهدة مع السامريين]]. {cite:futuh-buldan-maarif-1407 p.215-216}
 
-ويذكر البلاذري أن يزيد بن معاوية وضع الخراج على أراضيهم وجعل على الرأس خمسة دنانير. ثم دخلت أرضهم في ضياع الخلافة بعد طاعون الرشيد الجارف، ورُفع عنهم شيء من الخراج سنة 246. {cite:futuh-buldan-maarif-1407 p.215-216}
+يقول البلذوري إن يزيد بن معاوية وضع ضريبة الأرض على أراضيهم ووضع خمسة دينار على كل رأس. دخلت أراضيهم لاحقا في ممتلكات الخلافة بعد الطاعون العظيم للراشد، وتم رفع بعض ضريبة الأرض عنهم في عام 246 ه. {cite:futuh-buldan-maarif-1407 p.215-216}

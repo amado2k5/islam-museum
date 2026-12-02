@@ -1,18 +1,19 @@
 ---
 id: person/uthman-ibn-mazun
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/uthman-ibn-mazun.md}
 ---
 
 ## موجز
-عثمان بن مظعون الجمحي القرشي، من أوائل المسلمين في [[event/al-dawa-al-sirriyya|الدعوة السرية]] بمكة في عدّ الرحيق المختوم، أسلم مع أخويه قدامة وعبد الله {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
+عثمان بن مازون الجمعي القرشي، أحد أوائل المسلمين خلال [[event/al-dawa-al-sirriyya|مكالمة سرية]] وفي مكة، حسب الكونت في *الرحيق المختوم*. أصبح مسلما مع أخويه، قدرتة وعبد الله. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
 
 ## في الرحيق المختوم
-يذكره الكتاب فيمن تلا الرعيل الأول: عثمان بن مظعون وأخواه [[person/qudama-ibn-mazun|قدامة]] و[[person/abdullah-ibn-mazun|عبد الله]] {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. وهو من [[group/banu-jumah|بني جمح]] {cite:mubarakpuri-raheeq p.76}.
+يذكره الكتاب من بين من تبعوا الطليعة الأولى: عثمان بن مازون وأخويه [[person/qudama-ibn-mazun|قداما]] و [[person/abdullah-ibn-mazun|عبد الله]]. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. كان من [[group/banu-jumah|بني جمعة]]. {cite:mubarakpuri-raheeq p.76}.
 
 ## ما لم يُذكر هنا
-لا يذكر هذا الفصل من الكتاب غير إسلامه المبكر؛ سائر أخباره تُستكمل في مواضعها من الكتاب ومن مصادر أخرى.
+يذكر هذا الفصل من الكتاب فقط إسلامه المبكر. بقية قصته موجودة في أماكنها الصحيحة في الكتاب وفي مصادر أخرى.
 
-## للزوار الصغار
-عثمان بن مظعون أسلم في أول الإسلام هو وأخواه، حين كان المسلمون قلة يخفون إيمانهم.
+## للزوار الشباب
+أصبح عثمان بن مازعون مسلما في بداية الإسلام مع شقيقيه، عندما كان المسلمون قليلين وأخفوا إيمانهم.

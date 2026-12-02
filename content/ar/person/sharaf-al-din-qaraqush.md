@@ -1,13 +1,14 @@
 ---
 id: person/sharaf-al-din-qaraqush
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sharaf-al-din-qaraqush.md}
 ---
-## موجز
-قراقوش مملوك تقي الدين عمر، ابن أخي [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]]. يروي ابن الأثير أنه سار بطائفة من الترك من مصر إلى جبال نفوسة. {cite:kamil-ibn-al-athir p.47}
+## نظرة عامة
+قراقوش، مملوك تقي الدين عمر وابن أخ [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]]. يذكر ابن الأثير أنه سار مع مجموعة من الأتراك من مصر إلى جبال الفوسة {cite:kamil-ibn-al-athir p.47}.
 
-## طرابلس وإفريقية
-اتفق مع [[person/masud-ibn-zammam|مسعود بن زمام]] البلاط، الخارج على عبد المؤمن، وافتتحا طرابلس الغرب سنة 568هـ ⁦([[event/qaraqush-takes-tripoli-568|فتح طرابلس]])⁩. فأسكن أهله قصرها، وملك كثيراً من بلاد إفريقية ما خلا المهدية وسفاقس وقفصة وتونس وما والاها. {cite:kamil-ibn-al-athir p.47}
+## طرابلس وأفريقيا
+وافق على [[person/masud-ibn-zammam|مسعود بن زمام البلاط]]، الذي ثار على عبد المؤمن، واحتلا طرابلس الغربي في عام 568 ه ⁦([[event/qaraqush-takes-tripoli-568|فتح طرابلس]])⁩. استقر في عائلته في قصرها، وحكم معظم أرض إفريقية باستثناء المهدية وصفاقس وقفصة وتونس ومحيطها {cite:kamil-ibn-al-athir p.47}.
 
-وحكم تلك البلاد بمساعدة العرب، وجمع أموالاً عظيمة بقابس. وطمح في الاستيلاء على إفريقية كلها لبعد صاحبها أبي يعقوب يوسف بن عبد المؤمن عنها. {cite:kamil-ibn-al-athir p.47}
+حكم تلك الأراضي بمساعدة العرب، وجمع ثروات كبيرة في جابس. كان يطمح للاستيلاء على كل إفريقية، لأن حاكمها، أبو يعقوب يوسف بن عبد المؤمن، كان بعيدا عنها {cite:kamil-ibn-al-athir p.47}.

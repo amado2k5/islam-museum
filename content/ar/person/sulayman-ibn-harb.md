@@ -1,11 +1,12 @@
 ---
 id: person/sulayman-ibn-harb
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/sulayman-ibn-harb.md}
 ---
 ## موجز
-سليمان بن حرب، الإمام الحافظ أبو أيوب الواشحي البصري قاضي مكة؛ وصفه يحيى بن مكثم عند المأمون فقال «هو ثقة حافظ للحديث» فأمر بحمله إليه، وقال يعقوب بن شيبة «كان ثقة ثبتاً صاحب حفظ». {cite:tazkirat-al-huffaz j.1 p.359-360}
+سليمان بن حرب، الإمام والمخلص أبو أيوب الوشحي من البصرة، قاضي مكة؛ يحيى بن أخثم وصفه أمام المأمون قائلا: "إنه موثوق وحفظ أحاديث"، ثم أمر المأمون بتقديمه للعدالة، ويعقوب بن صرح شيبا "أنه كان موثوقا وحازما وسيد الذاكرة." {cite:tazkirat-al-huffaz j.1 p.359-360}
 
 ## وفاته
-مات سنة أربع وعشرين ومائتين وله ترجمة وجلالة، وكان عفان يعظمه وذُكر مرة لعلي بن المديني فطفق يثني عليه. {cite:tazkirat-al-huffaz j.1 p.360}
+توفي في عام 224 ه — رجل ذو سمعة ومكانة في السيرة الذاتية — وكان عفان معتادا على تقديم الولاء له؛ وعندما ذكر أمام علي بن المديني، بدأ علي يمدحه. {cite:tazkirat-al-huffaz j.1 p.360}

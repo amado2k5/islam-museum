@@ -1,11 +1,12 @@
 ---
 id: work/covenant-of-ayla
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/covenant-of-ayla.md}
 ---
 ## موجز
-كتاب أمان كتبه النبي ليحنة بن رؤبة وأهل أيلة، سفنهم وسيارتهم في البر والبحر، ومن كان معهم من أهل الشام واليمن والبحر؛ يجعل لهم ذمة الله وذمة محمد، وينص على أن من أحدث منهم حدثاً لا يحول ماله دون نفسه، وأنه لا يحل أن يُمنعوا ماء يردونه ولا طريقاً يريدونه من بر أو بحر. {cite:ibn-hisham-saqqa 4/169}
+أمر بالمرور الآمن كتبه النبي ليوحنا بن رباع وأهل أيلا — سفنهم وقوافلهم على البر والبحر، ومن كان معهم من أهل سوريا واليمن والساحل — يمنحهم عهد الله وعهد محمد، ويص على أن من ارتكب جريمة لا ينقذ ماله، ولا يجوز منعهم من الماء الذي يأتون إليه ولا طريق يبحثون عنه على البر أو البحر. {cite:ibn-hisham-saqqa 4/169}
 
 ## ملاحظة
-ينقل ابن إسحاق نص الكتاب؛ ويُحفظ هنا ملخصه فقط، لأن النص كله يزيد على حدّ الاقتباس ⁦(أربعين كلمة)⁩. {cite:ibn-hisham-saqqa 4/169}
+ابن إسحاق ينقل نص المكتوب؛ ولا يحفظ هنا سوى ملخصه، لأن النص الكامل يتجاوز حد الاقتباس ⁦(أربعون كلمة)⁩. {cite:ibn-hisham-saqqa 4/169}

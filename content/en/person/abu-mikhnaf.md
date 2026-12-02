@@ -1,13 +1,14 @@
 ---
 id: person/abu-mikhnaf
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/abu-mikhnaf.md}
 ---
 ## Overview
-Abu Mikhnaf Lut ibn Yahya al-Azdi al-Ghamidi, a Kufan akhbari. Ibn al-Nadim says that scholars said he surpassed others in knowledge of the reports and conquests of Iraq. {cite:fihrist-ibn-al-nadim p. 292-293}
+Abu Mikhnaf Lut ibn Yahya al-Azdi al-Ghamidi, akhbari Kufien. Ibn al-Nadim says that scholars said he surpassed others in knowledge of the accounts and conquests of Iraq. {cite:fihrist-ibn-al-nadim p. 292-293}
 
 ## His books
-The "Fihrist" lists for him the "Book of Raids", the "Book of Siffin", the "Book of the Camel", the "Book of the Killing of Hujr ibn Adi", the "Book of the Killing of al-Husayn ibn Ali", and other books on battles and killings. {cite:fihrist-ibn-al-nadim p. 292-293}
+The 'Fihrist' attributes to him the 'Book of Raids,' the 'Book of Siffin,' the 'Book of the Camel,' the 'Book of the Murder of Hujr ibn Adi,' the 'Book of the Murder of al-Husayn ibn Ali,' and other books on battles and murders. {cite:fihrist-ibn-al-nadim p. 292-293}
 
-See also [[person/abu-mikhnaf-lut-ibn-yahya|Abu Mikhnaf Lut ibn Yahya]]. That entry may be the same person.
+See also [[person/abu-mikhnaf-lut-ibn-yahya|Abu Mikhnaf Lut ibn Yahya]]. This record may concern the same person.

@@ -1,10 +1,11 @@
 ---
 id: person/qara-yusuf
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/qara-yusuf.md}
 ---
 ## موجز
-قره يوسف: حاكم، ارتبط اسمه في سجل المتحف بـأذربيجان والعراق. يضعه سجل بيبليسيما بين سنة ١٣٥٧م وسنة ١٤٢٠م ⁦(التاريخان تقريبيان في السجل)⁩ {cite:biblissima Q24664}.
+قارا يوسف: حاكم، مرتبط في سجل المتحف بأذربيجان والعراق. سجل الكتاب المقدس يضع حياته بين 1357 و1420 ⁦(يحدد السجل التواريخ غير مؤكدة)⁩. {cite:biblissima Q24664}
 ## في المصادر
-يرد في سجل بيبليسيما بصيغة الاسم الآتية: «Kara Youssouf» مع سنتي الميلاد والوفاة المذكورتين، وهو سجل مرجعي مفتوح للأعلام لا يتضمن سرداً لحياته. لم تُقرأ ترجمته في كتب التراجم على الصفحة بعد، فلا تُذكر هنا تفاصيل نشأته ولا شيوخه ولا مؤلفاته غير ما سبق، ويُنتظر استكمالها من تلك الكتب. {cite:biblissima Q24664}
+سجل الكتاب المقدس يذكر شكل اسم «كارا يوسف» مع التاريخين أعلاه؛ إنه سجل مرجعي مفتوح ولا يحتوي على سرد لحياته. لم يقرأ بعد مدخله في القواميس الذاتية على الصفحة، لذا لا توجد تفاصيل عن نشأته أو معلميه أو كتاباته هنا بخلاف ما سبق؛ يجب إضافة هذه الكتب من تلك الكتب. {cite:biblissima Q24664}

@@ -2,12 +2,13 @@
 id: person/abu-mikhnaf
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-mikhnaf.md}
 ---
-## خلاصہ
-ابو مخنف لوط بن یحییٰ الازدی الغامدی، کوفہ کے اخباری۔ ابن ندیم بیان کرتے ہیں کہ علماء کہتے تھے کہ عراق کی خبروں اور اس کی فتوحات کے علم میں وہ دوسروں سے آگے تھے۔ {cite:fihrist-ibn-al-nadim p. 292-293}
+## جائزہ
+ابو مخنف لوط ابن یحییٰ الازدی الغامدی، الاخباری الکافیان۔ ابن الندیم کہتے ہیں کہ علماء نے کہا کہ وہ عراق کی روایات اور فتوحات کو سمجھنے میں دوسروں سے آگے تھے۔ {cite:fihrist-ibn-al-nadim p. 292-293}
 
-## تصانیف
-الفہرست میں ان کی کتابوں میں کتاب الغارات، کتاب صفین، کتاب الجمل، کتاب مقتل حجر بن عدی اور کتاب مقتل الحسین بن علی شمار ہوئی ہیں، اور دیگر جنگوں اور شہادتوں کی کتابیں بھی۔ {cite:fihrist-ibn-al-nadim p. 292-293}
+## کتابیں
+'الفہرسٹ' نے انہیں 'کتاب حملے'، 'دو لائنوں کی کتاب'، 'اونٹ کی کتاب'، 'ہجر ابن عدی کے قتل کی کتاب'، 'حسین ابن علی کے قتل کی کتاب' اور دیگر جنگوں اور قتل کے بارے میں کتابیں منسوب کی ہیں۔ {cite:fihrist-ibn-al-nadim p. 292-293}
 
-یہ بھی دیکھیے [[person/abu-mikhnaf-lut-ibn-yahya|ابو مخنف لوط بن یحییٰ]]، اور یہ وہ کردار ہے جو ممکن ہے وہی شخص ہو۔
+مزید دیکھیں [[person/abu-mikhnaf-lut-ibn-yahya|ابو مخناف لوط بن یحییٰ]]. یہ ریکارڈ ایک ہی شخص سے متعلق ہو سکتا ہے۔

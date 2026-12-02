@@ -1,17 +1,18 @@
 ---
 id: person/umara-ibn-hazm
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umara-ibn-hazm.md}
 ---
 ## موجز
-عقبي بدري كان عند النبي حين ضلت ناقته، وطرد من رحله زيد بن اللصيت لما علم بمقالته. {cite:ibn-hisham-saqqa 4/166}
+رجل من العقبة وبدري كان مع النبي عندما ضلت جملته؛ طرد زيد بن اللوسيط من سرج جملته عندما علم بذلك. {cite:ibn-hisham-saqqa 4/166}
 
 ## في غزوة تبوك
-ذكره ابن إسحاق «عمارة بن حزم»، وقال إنه كان عقبياً بدرياً وعم بني عمرو بن حزم. {cite:ibn-hisham-saqqa 4/166} وقال إنه كان عند النبي حين ضلت ناقته، وإنه لما علم بمقالة زيد بن اللصيت أقبل عليه وأمره بالخروج من رحله. {cite:ibn-hisham-saqqa 4/166-167}
+يسميه ابن إسحاق "أمارة بن حازم"، واصفا إياه بأنه عقبي بدري وعم بني عمرو بن حازم. {cite:ibn-hisham-saqqa 4/166} يقول إن أمارة كانت مع النبي عندما ضلت جملته، وعندما علم بقول زيد بن اللسيت انقلب عليه وأمره بالنزول عن جبله. {cite:ibn-hisham-saqqa 4/166-167}
 
 ## القبيلة
-نسبه ابن إسحاق: عم بني عمرو بن حزم. {cite:ibn-hisham-saqqa 4/166}
+نسب ابن إسحاق له: عم بني عمرو بن حازم. {cite:ibn-hisham-saqqa 4/166}
 
 ## ملاحظات المصدر والتمريض
-- وصفه ابن إسحاق «عقبياً بدرياً»؛ ينسب المتحف الوصف إليه.
+- يصفه ابن إسحاق بأنه "عقبي بدري"؛ وينسب المتحف الوصف إليه.

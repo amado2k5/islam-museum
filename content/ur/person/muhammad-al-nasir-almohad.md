@@ -2,11 +2,15 @@
 id: person/muhammad-al-nasir-almohad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-al-nasir-almohad.md}
 ---
-## خلاصہ
-محمد الناصر موحدین کے خلیفہ تھے، اور وہ ابو یوسف یعقوب المنصور کے بیٹے تھے۔ {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
 
-ابن خلدون بیان کرتے ہیں کہ مغرب کے باغیوں اور عدوہ کے باشندوں نے ان سے خط و کتابت کی تو انہوں نے ان کے علاقوں کا انتظام مضبوط کیا۔ پھر انہوں نے افریقیہ میں ابن غانیہ کا محاصرہ کیا، اور سنہ 603 ہجری میں مہدیہ پر قبضہ کیا اور وہاں ابو محمد بن الشیخ ابی حفص کو حاکم مقرر کیا۔ {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
+## جائزہ
+محمد الناصر، الموحدوں کے خلیفہ، ابو یوسف یعقوب المنصور کے بیٹے۔ {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
 
-سنہ 609 ہجری میں وہ مراکش سے اشبیلیہ کی طرف غزوے کی تیاری کے ساتھ نکلے، مگر اسی سال صفر کے آخر میں معرکۂ عقاب کے دن مسلمانوں کو شکست ہوئی۔ وہ مراکش کی طرف واپس آتے ہوئے سنہ 610 ہجری کے شعبان میں فوت ہوئے۔ {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
+## حکمت
+ابن خلدون کہتے ہیں کہ مغرب کے باغیوں اور عدوہ کے لوگوں نے ان سے خط و کتابت کی، اور انہوں نے ان کی حکومت کو مضبوط کیا۔ پھر ابن غنیہ نے افریقیہ میں جنگ کی، 603 ہجری میں مہدیہ پر قبضہ کیا، اور ابو محمد ابن شیخ ابی حفص کو اس کا سربراہ مقرر کیا۔ {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
+
+## ان کے آخری سال
+انہوں نے 609 ہجری میں مراکش چھوڑ کر سیویل کی طرف روانہ ہوئے، حملے کی تیاری کی، اور اسی سال کے آخر میں صفار کی جنگ العاقب میں مسلمانوں کو شکست دی۔ وہ 610 ہجری میں مراکش واپس جاتے ہوئے وفات پا گئے۔ {cite:tarikh-ibn-khaldun-ibar p.1681-1682}

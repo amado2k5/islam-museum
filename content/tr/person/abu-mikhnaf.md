@@ -2,13 +2,13 @@
 id: person/abu-mikhnaf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-mikhnaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abu-mikhnaf.md}
 ---
-## Özet
-Ebu Mihnaf Lut bin Yahya el-Azdi el-Ghamdi Akhbari Kufi. İbn el-Nadim, alimlerin onun Irak'ın haberleri ve fetihleri konusunda diğerlerinden üstün olduğunu söylediğini belirtir. {cite:fihrist-ibn-al-nadim p. 292-293}
+## Genel Bakış
+Ebu Mihnaf Lot ibn Yahya el-Azdi el-Ghamidi, el-Akhbari el-Kafyan. İbn el-Nadim, alimlerin onun Irak'ın anlatımlarını ve fetihlerini anlamada diğerlerinden üstün olduğunu söylediğini söyler. {cite:fihrist-ibn-al-nadim p. 292-293}
 
-## Eserleri
-Bu listeyi Baskınlar Kitabı, Siffin Kitabı, Deve Kitabı, Hujr bin Adi'nin Şehitlik Kitabı, Hüseyin bin Ali'nin Şehitlik Kitabı ve olaylar ile çatışmalarla ilgili diğer kitaplar olarak saydı. {cite:fihrist-ibn-al-nadim p. 292-293}
+## Kitaplar
+'Al-Fihrist' ona 'Baskınlar Kitabı', 'İki Çizgi Kitabı', 'Deve Kitabı', 'Hujr bin Adi'nin Öldürülme Kitabı', 'Hüseyin bin Ali'nin Öldürülme Kitabı' ve savaşlar ile öldürme üzerine diğer kitapları atfeder. {cite:fihrist-ibn-al-nadim p. 292-293}
 
-Ayrıca bkz. [[person/abu-mikhnaf-lut-ibn-yahya|Ebu Mihnaf Lut bin]] Yahya, aynı kişi olabilecek bir varlıktır.
+Ayrıca bakınız [[person/abu-mikhnaf-lut-ibn-yahya|Ebu Mihnaf Lot bin Yahya]]. Bu kayıt aynı kişiyle ilgili olabilir.

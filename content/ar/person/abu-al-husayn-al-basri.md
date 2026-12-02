@@ -1,11 +1,12 @@
 ---
 id: person/abu-al-husayn-al-basri
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/abu-al-husayn-al-basri.md}
 ---
 ## موجز
-أبو الحسين محمد بن علي بن الطيب البصري المتكلم على مذهب المعتزلة؛ أحد متقدمي الأعلام المشار إليه في هذا الفن، كان جيد الكلام مليح العبارة غزير الإنتاج. {cite:wafayat-ayan}
+أبو الحسين محمد بن علي بن الطيب البصري، عالم لاهوت اتبع المدرسة الفكرية المعتزلية؛ وكان من الشخصيات البارزة المذكورة في هذا المجال، بليغ وبليغ ومنتج للغاية. {cite:wafayat-ayan}
 
-## تصانيفه
-وله التصانيف الفائقة في أصول الفقه منها «المعتمد» وهو كتاب كبير أخذ منه فخر الدين الرازي كتاب المحصول، وله «تصفح الأدلة» في مجلدين و«غرر الأدلة» و«شرح الأصول الخمسة» وكتاب في الإمامة. {cite:wafayat-ayan}
+## أعماله
+كتب أعمالا بارزة في المبادئ القانونية، منها "المعتمد"، وهو كتاب رئيسي استمد منه فخر الدين الرازي كتاب المحسل. كما كتب "تصوف العادلة" في مجلدين، "غرار العادلة"، "شهر العلوم الخمسة"، وكتابا عن الإماة. {cite:wafayat-ayan}

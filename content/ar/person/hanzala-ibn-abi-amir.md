@@ -1,16 +1,17 @@
 ---
 id: person/hanzala-ibn-abi-amir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hanzala-ibn-abi-amir.md}
 ---
 
-## موجز
-[[person/hanzala-ibn-abi-amir|حنظلة بن أبي عامر الأنصاري الأوسي]]، ويُعرف بـ«الغسيل»، ممن قاتلوا في [[event/battle-of-uhud|غزوة أحد]] {cite:mubarakpuri-raheeq ص262}. وأبوه أبو عامر هو الراهب الذي سُمّي بالفاسق {cite:mubarakpuri-raheeq ص262}.
+## نظرة عامة
+[[person/hanzala-ibn-abi-amir|حنزلة بن أبي أمير الأنصاري العوسي]]، المعروف باسم "الغسال"، أحد الذين قاتلوا في [[event/battle-of-uhud|معركة أحد]]. {cite:mubarakpuri-raheeq p.262}. كان والده أبو أمير هو الراهب الذي كان يدعى "الخاطئ". {cite:mubarakpuri-raheeq p.262}.
 
-## في أحد
-كان حنظلة حديث عهد بالزواج، فلما سمع هتاف الحرب وهو عند امرأته، انخلع من أحضانها، ونهض إلى الجهاد، وأخذ يشق الصفوف حتى وصل إلى ساحة القتال {cite:mubarakpuri-raheeq ص262}.
+## في الحود
+كانت هانزالا قد تزوجت مؤخرا فقط. عندما سمع صرخة الحرب وهو مع زوجته، أخرج نفسه من حضنها ونهض للقتال، وبدأ يشق صفوف الصفوف حتى وصل إلى ساحة المعركة. {cite:mubarakpuri-raheeq p.262}.
 
 ## ملاحظات للباحثين
-- لم يُقرأ بعد في المصادر المحلية ما ينسب إليه من استشهاد وغسل الملائكة؛ لذلك لا يُذكر هنا قبل مراجعته في الرحيق وفي المصادر الأصلية.
-- الوقائع أعلاه من الرحيق المختوم؛ ينبغي مقابلتها بسيرة ابن هشام وابن إسحاق قبل اعتماد المادة.
+- ما ينسب إليه عن استشهاده وغسله من قبل الملائكة لم يقرأ بعد في المصادر المحلية؛ لذا لم يذكر هنا قبل أن يتم التحقق منه مع الراحي والمصادر الأصلية.
+- الأحداث أعلاه من الرجل المختوم؛ يجب مقارنتها بسيرة ابن هشام وابن إسحاق قبل الموافقة على التسجيل.

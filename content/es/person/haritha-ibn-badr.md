@@ -2,11 +2,16 @@
 id: person/haritha-ibn-badr
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/haritha-ibn-badr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/haritha-ibn-badr.md}
 ---
+## Resumen
+Haritha ibn Badr al-Ghadani fue un poeta de Basora de la era omeya. Al-Baladhuri incluye versos en Futuh al-Buldan que describen la mezquita de Ziyad, atribuyéndolos a él, y luego dice que se dice, efectivamente, al-Ba'ith al-Majash'i. La atribución de los versos es motivo de debate en la fuente. {cite:futuh-buldan-maarif-1407}
 
-## Visión general
-Haritha ibn Badr al-Ghudani, poeta de Basora del período omeya. Al-Baladhuri, en "Las conquistas de las tierras", cita versos que describen la mezquita de Ziyad y se los atribuye, para luego afirmar que se dice que fueron pronunciados por al-Ba'ith al-Mujashi'. Por lo tanto, la atribución de los versos constituye un punto de discrepancia en la fuente. {cite:futuh-buldan-maarif-1407}
+Los versos describen la mezquita como una estructura de piedra no hecha de barro, y que si no fuera por la cooperación de las manos de la gente para levantarla, se habría sospechado que era obra de demonios. {cite:futuh-buldan-maarif-1407}
 
-Los versículos describen la mezquita como un edificio de piedras, no de barro, y dicen que si la gente no se hubiera ayudado mutuamente a construirla, se habría considerado obra de demonios. {cite:futuh-buldan-maarif-1407}
+## En «Los requisitos más elevados en la biografía de Ali ibn Abi Talib: su personalidad y época — Parte uno»
+Al-Harith ibn Badr fue un líder de camino, luego se arrepintió antes de poder lograrlo, así que Alí aceptó su arrepentimiento {cite:sallabi-ali-vol1 p. 313}.
+
+## En "Asma al-Matalib fi Sirat Ali ibn Abi Talib: Su personalidad y su época — Parte Uno": La sentencia sobre el arrepentimiento antes que la fuerza
+El libro presenta la sentencia de Ali respecto a los ladrones de caminos: si no toma dinero y no es asesinado, es encarcelado hasta que se arrepienta; si acepta dinero pero no mata, le cortan manos y pies por una disputa; si es asesinado y se le quita el dinero, es crucificado tras cortarlo; si se arrepiente antes de ser sacado de la propiedad y se le quita sin limitación. {cite:sallabi-ali-vol1 p. 312}{cite:sallabi-ali-vol1 p. 313}. Al-Harith ibn Badr se arrepintió antes de poder hacerlo, así que Alí aceptó su arrepentimiento y retiró el castigo por declarar la guerra {cite:sallabi-ali-vol1 p. 313}.

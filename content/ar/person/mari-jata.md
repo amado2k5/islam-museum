@@ -1,12 +1,16 @@
 ---
 id: person/mari-jata
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/mari-jata.md}
 ---
-## موجز
-ماري جاطة مؤسس [[polity/mali-empire|مملكة مالي]] وأعظم ملوك السودان الغربي عند ابن خلدون. معنى «جاطة» عندهم الأسد، و«ماري» الملك. {cite:tarikh-ibn-khaldun-ibar}
 
-تغلب على أهل صوصو وانتزع من أيديهم ملك أهل غانة القديم. فملك من النيل إلى المحيط الأطلسي. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+ماري جاتا، مؤسسة [[polity/mali-empire|إمبراطورية مالي]] وبحسب ابن خلدون، أعظم ملوك غرب السودان. في لغتهم، تعني "جاتا" الأسد، و"ماري" تعني الملك. {cite:tarikh-ibn-khaldun-ibar}
 
-لم يضبط ابن خلدون سنة وفاته. والتاريخ التقريبي في البيانات مشتق، ويحتاج إلى مصدر إضافي. وخلفه في الحكم لاحقاً [[person/mansa-musa|منسا موسى]].
+## فتوحاته
+هزم شعب سوسو وانتزع من أيديهم المملكة السابقة لشعب غانا. حكم من النيل حتى المحيط الأطلسي. {cite:tarikh-ibn-khaldun-ibar}
+
+## وفاته وخلافته
+لم يحدد ابن خلدون سنة وفاته. التاريخ التقريبي في البيانات مشتق ويتطلب مصدرا إضافيا. ثم تم استبداله في السلطة ب [[person/mansa-musa|مانسا موسى]].

@@ -1,14 +1,15 @@
 ---
 id: event/siege-of-malta-1565
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/siege-of-malta-1565.md}
 ---
 ## موجز
-الحملة العثمانية الكبرى على مالطة سنة ٩٧٣هـ/١٥٦٥م {cite:dawlat-uthmaniyya-salabi p. 252}.
+الحملة العثمانية الكبرى ضد مالطا، 973/1565 {cite:dawlat-uthmaniyya-salabi p. 252}.
 
-## الاستهداف
-عزم السلطان [[person/sulayman-al-qanuni|سليمان القانوني]] على فتح مالطة أكبر معاقل المسيحيين وسط المتوسط ومقر [[group/knights-of-st-john|فرسان القديس يوحنا]]، فأرسل أسطوله بقيادة [[person/piyale-pasha|بيالي باشا]] وأمر [[person/turgut-reis|درغوث رايس]] و[[person/hasan-ibn-khayr-al-din|حسن بن خير الدين]] بالمشاركة — سار حسن بخمس وعشرين سفينة وثلاثة آلاف رجل {cite:dawlat-uthmaniyya-salabi p. 252}.
+## الهدف
+سلطان [[person/sulayman-al-qanuni|سليمان]] مصمم على الاستيلاء على مالطا، أعظم معقل مسيحي في وسط البحر الأبيض المتوسط ومقر [[group/knights-of-st-john|فرسان القديس يوحنا]]; أرسل [[person/piyale-pasha|بيالي باشا]] مع الأسطول وأمر [[person/turgut-reis|دراغوت]] و [[person/hasan-ibn-khayr-al-din|حسن بن خير الدين]] للانضمام — حسن مع خمسة وعشرين سفينة وثلاثة آلاف رجل {cite:dawlat-uthmaniyya-salabi p. 252}.
 
 ## الحصار والانسحاب
-وصل الأسطول أمام مالطة في ١٨ مايو وضرب حصاراً شديداً حتى وصل المدد المسيحي بقيادة نائب الملك في صقلية مع ثمان وعشرين سفينة حربية، فانسحب الأسطول الإسلامي في ١٨ ربيع الأول ٩٧٣هـ/٨ ديسمبر ١٥٦٥م {cite:dawlat-uthmaniyya-salabi p. 252}.
+وقف الأسطول قبالة مالطا في 18 مايو وواصل حصارا مشددا حتى وصل الإغاثة المسيحية تحت قيادة نائب الملك الصقلي مع ثمانية وعشرين سفينة حربية؛ انسحب الأسطول العثماني في 18 ربيع الأول 973/8 ديسمبر 1565 {cite:dawlat-uthmaniyya-salabi p. 252}.

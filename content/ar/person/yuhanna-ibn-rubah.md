@@ -1,17 +1,18 @@
 ---
 id: person/yuhanna-ibn-rubah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yuhanna-ibn-rubah.md}
 ---
 ## موجز
-صاحب أيلة؛ أتى النبي بتبوك فصالحه وأعطاه الجزية، وكتب له كتاب أمان. {cite:ibn-hisham-saqqa 4/169}
+سيد أيلة؛ جاء إلى النبي في تبوك، وصلح معه وأعطاه الجزية — وكتب له النبي أمر بمرور آمن. {cite:ibn-hisham-saqqa 4/169}
 
 ## في غزوة تبوك
-ذكره ابن إسحاق «يحنة بن رؤبة صاحب أيلة»، وقال إنه أتى النبي بتبوك فصالحه وأعطاه الجزية. {cite:ibn-hisham-saqqa 4/169} وكتب له النبي كتاب أمان لأهل أيلة. {cite:ibn-hisham-saqqa 4/169}
+يسميه ابن إسحاق "يحنا بن رباع، سيد العيلية"، قائلا إنه جاء إلى النبي في تبوك، وصلح معه وأعطاه الجزية. {cite:ibn-hisham-saqqa 4/169} كتب له النبي أمر بسلامة المرور لشعب أيلة. {cite:ibn-hisham-saqqa 4/169}
 
 ## القبيلة
-نسبه ابن إسحاق: صاحب أيلة. {cite:ibn-hisham-saqqa 4/169}
+نسب ابن إسحاق بالنسبة له: سيد أيلة. {cite:ibn-hisham-saqqa 4/169}
 
 ## ملاحظات المصدر والتمريض
-- رسم الاسم «يحنة» مأخوذ من الصورة ص169؛ ولا ينص هنا على دينه.
+- التهجئة في الاسم "يوهانا" مأخوذة من صورة الصفحة ص. 169؛ لم يذكر دينه هنا.

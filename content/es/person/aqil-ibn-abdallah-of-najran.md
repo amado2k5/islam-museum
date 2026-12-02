@@ -2,11 +2,11 @@
 id: person/aqil-ibn-abdallah-of-najran
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/aqil-ibn-abdallah-of-najran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/aqil-ibn-abdallah-of-najran.md}
 ---
-## Visión general
-"Aqil ibn Abdallah" es nombrado entre los ancianos de la gente de Najran a quienes Banu Khuthaym envió a al-Hadi para pedir protección para ellos {cite:sira-hadi-ila-al-haqq p.293}.
+## Resumen
+'Aqil ibn Abdullah' fue uno de los jeques del pueblo de Najran que fue enviado por Banu Khuthaymah a al-Hadi para buscar refugio {cite:sira-hadi-ila-al-haqq p.293}.
 
-## Detalle
-Al-Hadi les prometió lo mejor y no cortó nada, y cuando le pidieron dos días les dio un respiro {cite:sira-hadi-ila-al-haqq p.293}. El nombre se lee "Aqil" en la imagen de la página; el texto no da linaje, tribu ni cargo más allá de que era un anciano de Najran, y no se le atribuye nada más. Ver [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|el evento]].
+## Detalles
+Al-Hadi prometió promesas hermosas, pero no les dio nada. Lo esperaron durante dos días y él los vio {cite:sira-hadi-ila-al-haqq p.293}. El nombre 'Aqil' se lee como una imagen de página, y el texto no menciona su linaje, tribu ni posición, salvo que fue uno de los jeques de Najran, por lo que no se asocia nada más con él. Véase [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|El evento]].

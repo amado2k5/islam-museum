@@ -1,17 +1,18 @@
 ---
 id: person/philip-ii-spain
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/philip-ii-spain.md}
 ---
 ## موجز
-أمير أسبانيا ابن الإمبراطور [[person/charles-v|شارل الخامس]]، الملك لاحقاً {cite:dawlat-uthmaniyya-salabi p. 242}.
+أمير إسبانيا، ابن الإمبراطور [[person/charles-v|شارل الخامس]]، لاحقا الملك {cite:dawlat-uthmaniyya-salabi p. 242}.
 
 ## تقرير وهران
-إليه رفع الكونت حاكم وهران تقرير وفده إلى فاس بشأن الحملة الأسبانية المغربية المقترحة ضد العثمانيين سنة ٩٦٣هـ/١٥٥٥م {cite:dawlat-uthmaniyya-salabi p. 242}.
+أرسل إليه كونت ألكوديت تقرير سفارته من فاس حول الحملة الإسبانية-المغربية المقترحة ضد العثمانيين، 963/1555 {cite:dawlat-uthmaniyya-salabi p. 242}.
 
 ## ضم البرتغال
-بعد أن عجز الأمير [[person/don-antonio-portugal|دون أنطونيو]] عن مقاومة قواته ضمّت أسبانيا البرتغال سنة ٩٨٨هـ/١٥٨٠م، ودخل فيليب العاصمة لشبونة في ٢٧ جمادى الآخرة ٩٨٩هـ/٣١ يوليو ١٥٨١م {cite:dawlat-uthmaniyya-salabi p. 270-271}.
+بعد الأمير [[person/don-antonio-portugal|دون أنطونيو]] فشل في مقاومة قواته، ضمت إسبانيا البرتغال في 988/1580، ودخل فيليب العاصمة لشبونة في 27 جومادا الثاني 989/31 يوليو 1581 {cite:dawlat-uthmaniyya-salabi p. 270-271}.
 
-## شبه الاتفاق مع المنصور
-قارب اتفاقاً عسكرياً مع [[person/ahmad-al-mansur-al-sadi|أحمد المنصور]] على تقديم المساعدة العسكرية للمغرب لمواجهة التدخل العثماني، مقابل التنازل عن مدينة العرائش وامتيازات أخرى {cite:dawlat-uthmaniyya-salabi p. 271}.
+## الاتفاق القريب مع المنصور
+اقترب من اتفاق عسكري مع [[person/ahmad-al-mansur-al-sadi|أحمد المنصور]] تقديم مساعدات عسكرية للمغرب ضد التدخل العثماني، مقابل مدينة لاراش وتنازلات أخرى {cite:dawlat-uthmaniyya-salabi p. 271}.

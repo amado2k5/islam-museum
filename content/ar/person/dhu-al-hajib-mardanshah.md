@@ -1,18 +1,19 @@
 ---
 id: person/dhu-al-hajib-mardanshah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/dhu-al-hajib-mardanshah.md}
 ---
 
-## موجز
-ذو الحاجب مردانشاه قائد فارسي بعثه الفرس إلى العرب يوم الجسر. {cite:futuh-buldan-maarif-1407 p.351}
+## نظرة عامة
+ذو الحاجب مردانش، قائد فارسي أرسله الفرس ضد العرب في معركة الجزير. {cite:futuh-buldan-maarif-1407 p.351}
 
 ## عند البلاذري
-يذكر أن أنوشروان لقّبه بهمن لتبركه به، وسُمي ذا الحاجب لأنه كان يعصب حاجبيه ليرفعهما عن عينه كبراً. ويقال إن اسمه رستم. وقد لقي المسلمين في أربعة آلاف مدجج ومعه فيل. {cite:futuh-buldan-maarif-1407 p.351}
+يقول إن أنوشيروان منحه لقب بهمن طالبا البركة من خلاله، وأنه كان يدعى ذو الحاجب لأنه ربط حاجبيه ليرفعهما عن عينيه من شدة الكبرياء. ويقال أيضا إن اسمه كان رستم. التقى بالمسلمين مع أربعة آلاف رجل مدرع وفيل. {cite:futuh-buldan-maarif-1407 p.351}
 
-## عند المسعودي
-هو بهمن بن جاذويه، بارز [[person/al-qaqa-ibn-amr|القعقاع بن عمرو]] يوم أغواث. فنادى القعقاع بثأر أبي عبيد وسليط وأصحابهم يوم الجسر فقتله. {cite:muruj-al-dhahab p.610}
+## في المسعودي
+هو بهمن بن جدهاويه. تحدى [[person/al-qaqa-ibn-amr|الققاء بن عمرو]] في يوم أغوث، نادى القاع للانتقام لأبو عبيد وسليم ورفاقهم في يوم النصر وقتلوه. {cite:muruj-al-dhahab p.610}
 
 ## ملاحظة
-اختلفت الروايتان في اسمه ⁦(مردانشاه، رستم، بهمن بن جاذويه)⁩؛ يحتاج إلى مصدر إضافي.
+تختلف الروايتان في اسمه ⁦(مردانش، رستم، بهمن بن جدهاوى)⁩؛ هناك حاجة إلى مصدر إضافي.

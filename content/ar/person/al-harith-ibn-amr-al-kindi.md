@@ -1,18 +1,18 @@
 ---
 id: person/al-harith-ibn-amr-al-kindi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-harith-ibn-amr-al-kindi.md}
 ---
+## نظرة عامة
+الحارث بن عمرو بن حجر الكيندي، من [[group/kinda|نوعا ما]]، الذي عينه قباض بن فيروز [[place/al-hira|الحيرة]] بعد أن أطلق [[person/al-mundhir-ibn-ma-al-sama|المنذر بن معالسماء]]، لأن المنذر رفض دعوة قباد إلى عقيدة المزدكية. {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
 
-## موجز
-الحارث بن عمرو بن حجر الكندي، من [[group/kinda|كندة]]، الذي ولاه قباذ بن فيروز [[place/al-hira|الحيرة]] بعد عزل [[person/al-mundhir-ibn-ma-al-sama|المنذر بن ماء السماء]] لأنه أجاب دعوة قباذ إلى المذهب المزدكي {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
-
-## العزل والفرار
-خلف قباذ [[person/khosrow-i-anushirvan|كسرى أنوشروان]] وكان يكره هذا المذهب جداً، فقتل [[person/mazdak|مزدك]] وكثيراً ممن دان بمذهبه، وأعاد المنذر إلى ولاية الحيرة، وطلب الحارث بن عمرو لكنه أفلت إلى ديار كلب فلم يزل فيهم حتى مات {cite:mubarakpuri-raheeq p.26}.
+## الإقالة والهروب
+خلف قباد [[person/khosrow-i-anushirvan|خسرو أنوشيروان]]، الذي كان يكره هذه العقيدة بشدة. لقد قتل [[person/mazdak|مازداك]] وكثير ممن اعتنقوا عقيدته، فأعاد المنذر إلى حكم الحيرة. سعى إلى الحارث بن عمرو، لكنه هرب إلى أراضي بني كلب وبقي بينهم حتى وفاته. {cite:mubarakpuri-raheeq p.26}
 
 ## ما لم يُذكر هنا
-ملك كندة في نجد وأمر الحارث مع بني أسد لا يذكرهما الرحيق في هذا الموضع.
+لا يذكر الرخ المختوم هنا مملكة كندا في نجد، ولا علاقة الحارث ببني الأسد.
 
-## للزوار الصغار
-الحارث الكندي حكم الحيرة مدة قصيرة بأمر ملك فارس، ثم هرب لما تغير الملك.
+## للزوار الشباب
+حكم الحارث الكندي الحيرة لفترة قصيرة بأمر من ملك فارس، ثم فر عندما تغير الملك.

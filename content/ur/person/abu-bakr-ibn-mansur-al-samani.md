@@ -2,10 +2,11 @@
 id: person/abu-bakr-ibn-mansur-al-samani
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-bakr-ibn-mansur-al-samani.md}
 ---
 ## خلاصہ
-ابو بکر ابن منصور السمعانی، مرو کا حافظ اور حافظ ابو سعد السمعانی کا والد؛ حدیث اور اس کی معرفت، فقہ اور اس کی دقائق — شافعی تھا — ادب اور اس کے فنون، تاریخ، نسب اور وعظ میں برع؛ سفر کیا، بغداد، نیشاپور، اصفہان، کوفہ اور حجاز میں سنا، بہت املا کیا اور ہم عصروں پر سبقت لی۔ {cite:shadharat-dhahab p. 509}
+ابو بکر بن منصور السمانی، حدیث المروازی کے عالم، عالم ابو سعد السمانی کے والد، احادیث، علم، فقہ اور اس کی درستگی میں ماہر تھے—وہ شافعی تھے—ادب، فن، تاریخ، سب سے مستند اور اسلام کی دعوت میں؛ وہ بغداد، نشاپور، اصفہان، کوفہ اور حجاز کے آثار سنتے اور وسیع پیمانے پر احکام کیے، اپنے ہم عصروں سے بڑھ کر۔ {cite:shadharat-dhahab p. 509}
 
-## تحسین
-عبد الغافر نے کہا: "وہ امام، بیٹا امام کا، بیٹا امام کا، اور باپ امام کا"؛ 510 میں تینتالیس برس کی عمر میں فوت ہوا۔ {cite:shadharat-dhahab p. 509}
+## تعریف
+عبدالغفیر نے فرمایا: امام امام کا بیٹا تھا، امام کا بیٹا اور امام کا والد تھا؛ وہ سال 510 ہجری میں تینتالیس سال کی عمر میں وفات پا گیا۔ {cite:shadharat-dhahab p. 509}

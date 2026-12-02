@@ -2,16 +2,13 @@
 id: event/battle-mansura-647
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/battle-mansura-647.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/event/battle-mansura-647.md}
 ---
-## Résumé
-En Dhu al-Qaʿda 647 H, les Francs attaquèrent Mansourah et atteignirent la tente du sultan. Le sultan al-Malik al-Salih Najm al-Din Ayyub était mort la nuit de la mi-Shaʿban, et sa mort fut tenue secrète pendant des jours tandis que son mamelouk Aqtay partait en poste vers la forteresse de Kayfa pour appeler son fils Turanshah {cite:shadharat-dhahab p. 246}.
+## Synopsis
+À Dhu al-Qi'dah 647 H, les Francs attaquèrent Mansurah et atteignirent le pas de la porte du sultan. Sultan al-Malik al-Salih Najm al-Din Ayyub était mort dans la nuit de la mi-Sha'ban, et sa mort fut dissimulée pendant plusieurs jours, tandis que son esclave Aqtay envoya des hommes par raid à la forteresse de Kaifa pour convoquer son fils Turan Shah. {cite:shadharat-dhahab p. 246}.
 
-Le commandant de l'armée, Fakhr al-Din ibn Shaykh al-Shuyukh, qui avait mené la conquête d'Ascalon et de Tibériade trois ans plus tôt, monta à cheval et combattit. Il fut frappé deux fois au visage et tomba mort. Les musulmans furent mis en déroute, puis se retournèrent contre les Francs ; la victoire vint, et un grand massacre de Francs suivit {cite:shadharat-dhahab p. 246}.
+## Bataille
+Le commandant de l'armée, Fakhr al-Din bin Sheikh al-Shuyukh, qui avait conquérant Ascalon et Tibériade trois ans plus tôt, sortit sur le champ de bataille et fut touché deux fois au visage pendant qu'il combattait, et martyrisé. Les musulmans furent vaincus, puis reculièrent et attaquèrent les Francs, furent victorieux, et un grand massacre des Francs eut lieu. {cite:shadharat-dhahab p. 246}.
 
-Le sultan avait emprisonné Fakhr al-Din en l'année quarante (la source ne donne que l'année, sans le siècle), et il endura trois ans de détention. Le sultan le libéra ensuite et le mit à la tête de l'armée. Sa carrière s'acheva en martyr dans la bataille qui brisa les reins de la campagne, et quelques jours plus tard le roi des Francs fut capturé {cite:shadharat-dhahab p. 246-247}.
+Fakhr al-Din fut emprisonné par le sultan en 640 H, et il souffrit pendant trois ans avant d'être libéré et nommé chef de l'armée. Sa vie se termina par le martyre lors de la bataille qui brisa l'épine dorsale de la campagne, et quelques jours plus tard la voie fut ouverte pour la capture du roi des Francs. {cite:shadharat-dhahab p. 246-247}.

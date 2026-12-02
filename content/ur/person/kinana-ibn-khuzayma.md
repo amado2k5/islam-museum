@@ -2,15 +2,16 @@
 id: person/kinana-ibn-khuzayma
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/kinana-ibn-khuzayma.md}
 ---
 
 ## خلاصہ
-كنانة بن خزيمة نبوی نسب کے متفق شدہ حصے کی ایک کڑی ہے — اس کا ذکر اہل سیر اور نساب کی کتابوں میں عدنان سے عبداللہ بن عبدالمطلب تک کی زنجیر میں آتا ہے {cite:mubarakpuri-raheeq p.48}۔
+النضر کے والد، جو قریش کے پیش رو تھے؛ وہ قریش کے نسب سے ہیں، بنو کنان، بنو اسد ابن خزیمہ اور بنی عمرو سے تعلق رکھتے ہیں {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}; اپنے پوتے کنانا ابن النادر کے ذریعے بنو کنانا کے قبیلے آئے۔
 
-## نسب میں مقام
-Four great clans of the Hijaz and Najd descend from Kinana ibn Khuzayma: al-Nadr the ancestor of Quraysh, the Banu Kinana, Banu Asad and Banu Amr ibn Kinana — so 'Banu Kinana' names all these tribes in some genealogists' usage {cite:tarikh-al-tabari} {cite:ansab-al-ashraf}.۔
+## اس کی نسل میں حیثیت
+حجاز اور نجد کے چار عظیم قبائل کنانہ ابن خزیمہ سے تعلق رکھتے ہیں: الندر، قریش کے پیش رو، بنو کنانا، بنو اسد، اور بنی عمرو ابن کنانا — اسی لیے 'بنی کنانا' میں ان تمام قبائل کا ذکر بعض نسب نامہ نگاروں کے استعمال میں کیا گیا ہے {cite:tarikh-al-tabari} {cite:ansab-al-ashraf}.
 
-## چھوٹے زائرین کے لیے
-كنانة بن خزيمة نبی کے وہ اجداد ہیں جن پر نساب متفق ہیں۔
+## نوجوان زائرین کے لیے
+کنانہ ابن خزیمہ نبی کے آباؤ اجداد میں سے ایک ہیں، جس پر نسب کے ماہرین نے اتفاق کیا ہے، عدنان سے لے کر عبداللہ بن عبدالمطلب تک۔
 

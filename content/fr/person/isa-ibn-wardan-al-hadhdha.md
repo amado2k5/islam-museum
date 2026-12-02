@@ -2,13 +2,13 @@
 id: person/isa-ibn-wardan-al-hadhdha
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/isa-ibn-wardan-al-hadhdha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/isa-ibn-wardan-al-hadhdha.md}
 ---
-## Vue d'ensemble
+## Résumé
 
-Abu al-Harith « Isa ibn Wardan al-Madani al-Hadhdha » est l'un des deux transmetteurs de la lecture d' [[person/abu-jafar-al-qari|Abu Ja'far]], avec [[person/sulayman-ibn-jammaz|Ibn Jammaz]]. Il mourut vers 160 H. {cite:nashr-dahman-damascus-1345-v1 p. 189}
+Abu al-Harith Isa ibn Wardan al-Madani al-Hadha' est l'un des narrateurs [[person/abu-jafar-al-qari|dans la récitation d'Abu Ja'far]] ensemble [[person/sulayman-ibn-jammaz|Ibn Jamaz]]. Il mourut vers l'an 160 H. {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
-## Sa position
+## Son statut
 
-Ibn al-Jazari le qualifie de lecteur de premier rang, exact dans la lecture et vérificateur, l'un des premiers compagnons de [[person/nafi-al-madani|Nafi']] et des élèves d'Abu Ja'far dans la lecture. {cite:nashr-dahman-damascus-1345-v1 p. 189} Il lut sur Abu Ja'far. {cite:nashr-dahman-damascus-1345-v1 p. 188} Isma'il ibn Ja'far al-Ansari lut sur lui et sur Sulayman ibn Jammaz, et al-Kisa'i narra des lettres de la lecture d'Isma'il. {cite:nashr-dahman-damascus-1345-v1 p. 183}
+Ibn al-Jazari disait qu'il était un expert en lecture, un enseignant et un véritable maître, l'un des premiers compagnons [[person/nafi-al-madani|Snoop Dogg.]] et parmi les compagnons Abu Ja'far lors de la récitation. {cite:nashr-dahman-damascus-1345-v1 p. 189} Il a récité à Abu Ja'far. {cite:nashr-dahman-damascus-1345-v1 p. 188} Il récita à Abu Ja'far et Sulayman ibn Jammaz Ismail ibn Ja'far al-Ansari, et à partir d'Isma'il, al-Kisai narra les sourates qu'il récitait. {cite:nashr-dahman-damascus-1345-v1 p. 183}

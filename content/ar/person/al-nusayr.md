@@ -1,16 +1,17 @@
 ---
 id: person/al-nusayr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-nusayr.md}
 ---
-## موجز
-النُّسَير قائد غارات على تخوم العراق زمن الفتح. وقد ورد اسمه في بعض المواضع «التسير». {cite:futuh-buldan-maarif-1407 p. 348-349}
+## نظرة عامة
+النصير، قائد الغارات على حدود العراق في وقت الفتح. يظهر اسمه في بعض الأماكن ك "التوسير". {cite:futuh-buldan-maarif-1407 p. 348-349}
 
 ## غاراته
-عند البلاذري وجّهه المثنى بن حارثة وحذيفة بن محصن بعد يوم الجسر إلى تكريت. فأغار على بني تغلب وأصاب نعماً وشاءً، وآمن أهل عكبراء والبردان، وهزم خرزاد بن ماهبنذاذ عند قصر سابور. {cite:futuh-buldan-maarif-1407 p. 348-349}
+يقول البلذري إن المثنى بن حارثا وحذيفة بن مهسان أرسلاه إلى تكريت بعد معركة الجسر. هاجم بني تغالب وأخذ الماشية والأغنام، وأهزم أهل أكبرا والبردان بأمان، وهزم خرزاد بن مهبنداض في قصر شابور. {cite:futuh-buldan-maarif-1407 p. 348-349}
 
-ويذكر أيضاً أنه توجه من قبل خالد بن الوليد، فأغار على قرى مسكن وقطربل. {cite:futuh-buldan-maarif-1407 p. 348-349}
+كما يروي أنه انطلق بأمر من خالد بن الوليد، وشن غارات على قريتي مسكان وقطربول. {cite:futuh-buldan-maarif-1407 p. 348-349}
 
 ## ملاحظات للباحثين
-- الروايتان في تحديد من أرسله مختلفتان، ولم يُرجَّح بينهما هنا.
+- يختلف التقريران حول من أرسله، والتوازن بينهما غير محدد هنا.

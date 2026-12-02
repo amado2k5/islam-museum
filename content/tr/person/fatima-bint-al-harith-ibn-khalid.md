@@ -2,17 +2,18 @@
 id: person/fatima-bint-al-harith-ibn-khalid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/fatima-bint-al-harith-ibn-khalid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/fatima-bint-al-harith-ibn-khalid.md}
 ---
+
 ## Özet
-El-Harit bin Halid ve Rayta'nın kızı olup, Habeşistan'da doğmuş ve Rayta'nın hayatta kalan tek torunudur. {cite:ibn-hisham-saqqa 4/11}
+Habeşistan'da doğan ve Rita'nın soyundan gelen Harith ibn Khalid ve Rita'nın kızı. {cite:ibn-hisham-saqqa 4/11}۔
 
 ## Etiyopyalı göçmenler bölümünde
-İbn İshak, onu Rita'nın 'kızı' olarak anmıştır; Rita'yı orada doğurmuş ve onunla birlikte gelmiştir, başka çocuğu kalmamıştır ve Fatimah olarak adlandırılır. {cite:ibn-hisham-saqqa 4/11} Onu Habeşistan'da doğan beş kadın arasında saymıştır. {cite:ibn-hisham-saqqa 4/11}
+İbn İshaq, onu Rita'nın "kızı" olarak anmış, Rita'yı doğurmuş ve onunla birlikte geri getirmiştir. Soundan sadece kendisi kalmıştı ve ona Fatima denildi {cite:ibn-hisham-saqqa 4/11} İbn İshaq, Habeşistan'da doğan beş kız arasında hazırladı {cite:ibn-hisham-saqqa 4/11}۔
 
 ## Kabile
-İbn İşak'a göre, kendisi [[group/banu-tahm|Banu Teym bin Murrah]] 'a {cite:ibn-hisham-saqqa 4/11} atfedilir
+İbn İşak'a göre, aralarındaki bağ [[group/banu-tahm|Bani Taym bin Marah]] Kim o? {cite:ibn-hisham-saqqa 4/11}۔
 
-## Kaynak ve hemşirelik notları
-- "Fatima olarak adlandırılan" ifadesi onun adına bir çocuk odasıdır.
+## Kaynakla ilgili notlar ve şüpheler
+- Adıyla "çağrıldı" ifadesi, adının belirsiz bir ifadesidir.

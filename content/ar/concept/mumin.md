@@ -1,12 +1,13 @@
 ---
 id: concept/mumin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/concept/mumin.md}
 ---
 
 ## موجز
-المؤمن في اصطلاح أهل السنة من آمن بما جاء به النبي واعترف له بكل ما قاله وأخبره — «نسمّي أهل قبلتنا مسلمين مؤمنين» {cite:aqida-tahawiyya §73}.
+في المصطلحات السنية، المؤمن هو من يؤمن بما جلبه النبي ويقبل ما قاله وكل ما كشفه — "نسمي شعب القبلة المؤمنين بالمسلمين." {cite:aqida-tahawiyya §73}.
 
 ## حقيقة الإيمان
-يفرد ابن تيمية كتاب الإيمان لتحقيق حقيقة الإيمان ونزاع المتكلمين فيه: منهم من حصره في التصديق، ومنهم من أدخل الأعمال فيه {cite:kitab-iman-ibn-taymiyya}؛ وتقرر العقيدة أن أهل الكبائر من المؤمنين لا يخلدون في النار {cite:aqida-tahawiyya §89}.
+يسلط ابن تيمية الضوء على سفر الإيمان كإدراك بواقع الإيمان والخلافات بين اللاهوتيين: بعضهم يقتصره على مجرد تأكيد، بينما يشمل آخرون الأفعال أيضا {cite:kitab-iman-ibn-taymiyya}; الإيمان يقول إن من يرتكب خطايا عظيمة بين المؤمنين لن يبقى في النار إلى الأبد {cite:aqida-tahawiyya §89}.

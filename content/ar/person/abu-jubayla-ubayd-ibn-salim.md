@@ -1,19 +1,20 @@
 ---
 id: person/abu-jubayla-ubayd-ibn-salim
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-jubayla-ubayd-ibn-salim.md}
 ---
-## موجز
-أبو جبيلة هو عبيد بن سالم بن مالك بن سالم الخزرجي من بني غضب بن جشم، وهو من [[group/al-khazraj|الخزرج]]، وكان عظيماً عند ملوك غسان في [[place/al-sham|الشام]]. {cite:kamil-ibn-al-athir p. 491}
+## نظرة عامة
+أبو جبيلة عبيد بن سليم بن مالك بن سليم الخزرجي من بني غضب بن جشام من [[group/al-khazraj|خزراج]]. كان يحظى بتقدير كبير من ملوك غسان في [[place/al-sham|سوريا]]. {cite:kamil-ibn-al-athir p. 491}
 
 ## عهده
-لما فرّ إليه مالك بن العجلان قاتل الفطيون، عاهد الله ألا يمس طيباً ولا يأتي النساء حتى يذل اليهود، ويكون الأوس والخزرج أعز أهل يثرب. {cite:kamil-ibn-al-athir p. 491}
+عندما هرب مالك بن العجلان إليه بعد قتله الفطيون، تعهد لله ألا يلمس العطر أو يقترب من النساء حتى يذل اليهود، حتى يكون العوس والخزرج من أكثر شعب يثرب تكريما. {cite:kamil-ibn-al-athir p. 491}
 
-## ذو حرض
-سار في جمع وأظهر أنه يريد اليمن، فنزل بذي حرض واستدعى وجوه اليهود يظهر لهم الإحسان. فأدخلهم رجلاً رجلاً فقتلهم عن آخرهم. {cite:kamil-ibn-al-athir p. 491}
+## دهو هراد
+انطلق بقوة وأعلن أنه يقصد اليمن. خيم في ذو حرد واستدعى نبلاء اليهود، وأظهر لهم اللطف. أدخلهم رجلا تلو الآخر وقتلهم حتى النهاية. {cite:kamil-ibn-al-athir p. 491}
 
-فصارت الأوس والخزرج أعز أهل المدينة، ثم رجع إلى الشام. {cite:kamil-ibn-al-athir p. 491}
+وبذلك أصبح العوس والخزرج أكثر شعب المدينة تكريما، وعاد إلى سوريا. {cite:kamil-ibn-al-athir p. 491}
 
-## ما يحتاج إلى مصدر
-تاريخ هذه الأحداث يحتاج إلى مصدر إضافي.
+## ملاحظات للباحثين
+- تحتاج تواريخ هذه الأحداث إلى مصدر إضافي.

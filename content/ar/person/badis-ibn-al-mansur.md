@@ -1,11 +1,12 @@
 ---
 id: person/badis-ibn-al-mansur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/badis-ibn-al-mansur.md}
 ---
 ## موجز
-أبو مناد باديس بن المنصور بن بلكين بن زيري بن مناد أمير الصنهاجي؛ والد المعز بن باديس، كان يتولى مملكة إفريقية نيابة عن الحاكم العبيدي ولقبه الحاكم نصير الدولة بعد أبيه المنصور، وكان ملكاً كبيراً حازم الرأي شديد البأس. {cite:wafayat-ayan}
+أبو مند بادس بن المنصور بن البلكين بن زيري بن مناد، أمير السنهاجي؛ والد المعز بن بادس، حكم مملكة إفريقية نيابة عن الحاكم العبيدي، وأعطي لقب الحكيم ناصر الدولة نسبة إلى والده المنصور. كان ملكا عظيما، ثابتا، وقويا جدا. {cite:wafayat-ayan}
 
 ## وفاته
-عرض عساكره بقبة السلام يوم الثلاثاء التاسع والعشرين من ذي القعدة سنة ست وأربعمائة وسره حسن عسكره ثم قضى نحبه في نصف تلك الليلة. {cite:wafayat-ayan}
+سار جنوده في عرض عند قبة السلام يوم الثلاثاء التاسع والعشرين من ذو القعدة من عام أربعمائة وستة عشر، وأعجبه لطف جنوده، وتوفي في منتصف الليل. {cite:wafayat-ayan}

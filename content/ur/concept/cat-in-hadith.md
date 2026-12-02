@@ -2,10 +2,11 @@
 id: concept/cat-in-hadith
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/cat-in-hadith.md}
 ---
 ## خلاصہ
-صحیح مسلم کے باب «تحریم تعذیب الہرۃ ونحوہا من الحیوان الذی لا یؤذی» میں ابن عمر اور ابو ہریرہ نبی سے نقل کرتے ہیں کہ ایک عورت ایک بلی کی وجہ سے عذاب میں ڈالی گئی جسے اس نے باندھ رکھا یہاں تک کہ وہ مر گئی؛ وہ آگ میں داخل ہوئی، کیونکہ نہ اس نے اسے کھلایا پلایا جب اسے باندھا، اور نہ چھوڑا کہ زمین کے کیڑوں مکوڑوں سے کھا لیتی {cite:sahih-muslim ch-taḥrīm-taʿdhīb-al-hirra}۔
+صحیح مسلم میں باب "بلی یا اسی طرح کے جانور کو اذیت دینا حرام ہے" میں ابن عمر اور ابو ہریرہ نے نبی سے روایت کی کہ ایک عورت کو اس لیے سزا دی گئی کہ اس نے بلی کو قید کر کے مرنے تک قید کر دیا تھا؛ وہ جہنم میں اس لیے گئی کیونکہ اس نے اسے پکڑے ہوئے نہ کھلایا اور نہ پیا، اور نہ ہی اسے زمین پر موجود کیڑوں سے کھانے دیا {cite:sahih-muslim ch-taḥrīm-taʿdhīb-al-hirra}.
 
 ## اہمیت
-یہ حدیث جانور کی دیکھ بھال کے وجوب اور قید کیے گئے جانور کو کھانے پانی سے محروم رکھنے کے گناہ ہونے کی بنیاد ہے۔
+حدیث جانور کی دیکھ بھال کے فرض کی بنیاد ہے، اور اس نظریے کی بنیاد ہے کہ قیدی جانور کو خوراک اور پینے سے محروم کرنا گناہ ہے۔

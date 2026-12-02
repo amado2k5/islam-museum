@@ -1,12 +1,13 @@
 ---
 id: place/kasan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/kasan.md}
 ---
-## موجز
-كاسان بلد من فرغانة، والعامة تقول كاشنان. فتحها صالح بن مسلم الباهلي، ثم انتقض أهلها، وكان آخر من فتحها [[person/nuh-ibn-asad|نوح بن أسد]] في خلافة المنصور. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+كاسان هي أرض فرغانة؛ يقول الناس العاديون قشنان. صالح بن مسلم البهيلي غزاها، ثم خالف شعبها وعده. كان آخر من غزاها [[person/nuh-ibn-asad|نوح بن أسد]]، في خلافة المنصور. {cite:futuh-buldan-maarif-1407}
 
 ## في معجم البلدان
 
-يذكر ياقوت كاسان مدينة كانت عامرة كثيرة الخيرات، واسعة الساحات، حسنة النواحي، بما وراء النهر في حدود بلاد الترك، وقد خربت بغلبة الترك عليها. وقد نُسب إليها جماعة من الفقهاء والعلماء. ويذكر أن الحازمي عرف قاسان ناحية بأصبهان أيضا، وأن بعض أهل العلم الذين سألهم عن نسبهم ظنوا أن أصلهم من هذه القرية. {cite:mujam-al-buldan-sader-1995 4 p.295}
+يصف يعقوب كاسان مدينة كانت مزدهرة سابقا خلف النهر، في مناطق الأراضي التركية، غنية بالحدائق والساحات الواسعة والأراضي الجميلة، والتي دمرت عندما سيطر عليها الأتراك. استولى العديد من الفقهاء والعلماء على نسبتهم منها. ويضيف أن الحازمي كان يعرف منطقة قسان مختلفة قرب أصفهان، وأن عالما سأله عن نسبته كان يعتقد أن عائلته من هذه القرية. {cite:mujam-al-buldan-sader-1995 4 p.295}

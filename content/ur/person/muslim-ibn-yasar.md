@@ -2,10 +2,11 @@
 id: person/muslim-ibn-yasar
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muslim-ibn-yasar.md}
 ---
-## تعارف
-ابو عبداللہ مسلم بن یسار، بصری پھر مکی، بنو امیہ کے مولیٰ اور تابعین کے فقیہ۔ قتادہ نے انہیں بصرہ کے پانچ فقہاء میں شمار کیا اور ابن عون نے کہا: «میں نے اس مسجد کو اس حال میں پایا کہ اس میں فقہ کا کوئی حلقہ نہ تھا سوائے مسلم بن یسار کے حلقے کے»۔ {cite:tabaqat-fuqaha-abbas-1981 p. 47}
+## جائزہ
+ابو عبداللہ مسلم ابن یاسار، جو بصرہ اور پھر مکہ سے تھے، امویوں کے نمائندے تھے، جو طلبہ کی نسل سے تعلق رکھتے تھے۔ القتادہ نے انہیں بصرہ کے پانچ فقہاء میں شمار کیا، اور ابن عون نے کہا: "میں نے اس مسجد کو بغیر کسی دائرے کے پایا جہاں فقہ کا ذکر ہو، سوائے مسلم ابن یاسر کی مسجد کے۔" {cite:tabaqat-fuqaha-abbas-1981 p. 47}
 
-## روایت میں مقام
-ابن حجر نے انہیں چوتھے طبقے کے ثقہ رجال میں شمار کیا؛ ایک قول کے مطابق قتادہ نے ان سے کچھ نہیں سنا، جبکہ دوسروں نے ان کا سماع ثابت کیا۔ {cite:tahdhib-tahdhib} {cite:tahdhib-al-kamal-mizzi j.6}
+## کہانی میں کھڑا ہونا
+ابن حجر نے انہیں گود لیا اور چوتھی نسل میں رکھا؛ کہا جاتا ہے کہ قطادوں نے کبھی ان کے بارے میں کچھ نہیں سنا، جبکہ دوسروں نے دعویٰ کیا کہ انہیں کچھ ملا۔ {cite:tahdhib-tahdhib} {cite:tahdhib-al-kamal-mizzi j.6}

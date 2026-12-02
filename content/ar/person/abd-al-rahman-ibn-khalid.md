@@ -1,14 +1,15 @@
 ---
 id: person/abd-al-rahman-ibn-khalid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-rahman-ibn-khalid.md}
 ---
 ## نظرة عامة
-عبد الرحمن بن خالد بن الوليد المخزومي القرشي، وصفه الزركلي بأنه قائد شديد البأس من التابعين {cite:alam-zirikli-1927-v2 pdf p. 93}.
+وصف عبد الرحمن بن خالد بن الوليد المخزومي القرشي بأنه قائد شرس بين أتباع الكنيسة {cite:alam-zirikli-1927-v2 pdf p. 93}.
 
-## سيرته
-شهد فتوح الشام وسكنها، وشهد صفين مع معاوية، وغزا الروم في أيامه فكانت له فيها معارك، ثم عاد إلى الشام فعظم شأنه، ورحل إلى حمص {cite:alam-zirikli-1927-v2 pdf p. 93}.
+## حياته
+شارك في فتوحات الشام واستقر هناك، وكان في صفين مع معاوية، وشن حملة ضد البيزنطيين في أيامه، وخاض معارك هناك؛ عاد إلى الشام، ونما مكانته، وانتقل إلى حمص {cite:alam-zirikli-1927-v2 pdf p. 93}.
 
 ## وفاته
-يذكر الزركلي أن معاوية خافه فأوعز إلى ابن أثال الطبيب، وهو من أهل حمص، أن يدسّ له السم في شربة، فمات منها بحمص {cite:alam-zirikli-1927-v2 pdf p. 93}. وهذه رواية الأعلام، ويحيل فيها إلى مصادره؛ والمتحف يعرضها منسوبة إليه ولا يجزم بها {cite:alam-zirikli-1927-v2 pdf p. 93}.
+يروي الزرقلي أن معاوية خافه وأمر ابن العثال طبيب أهل حمص بإدخال سم في مشروب له، فمات بسببه في حمص {cite:alam-zirikli-1927-v2 pdf p. 93}. هذه هي رواية العلام، مع مراجعها الخاصة؛ المتحف يعطيها كمرجع له ولا يؤكدها {cite:alam-zirikli-1927-v2 pdf p. 93}.

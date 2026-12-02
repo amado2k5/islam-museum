@@ -2,15 +2,15 @@
 id: person/hajib-ibn-zurara
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/hajib-ibn-zurara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/hajib-ibn-zurara.md}
 ---
 
-## Ringkasan
-Hajib ibn Zurara al-Tamimi, salah satu Sayyid [[group/banu-tamim|Tamim]], disebutkan oleh nektar tersegel bersama [[person/hani-ibn-masud|Hani ibn Mas'ud]] dan [[person/al-samawal-ibn-adiya|al-Samwa'il ibn 'Adiya]], misalnya, bahwa memenuhi janji adalah agama yang harus diikuti oleh masyarakat pra-Islam {cite:mubarakpuri-raheeq p.47}. Lihat [[concept/jahili-virtues|moral orang-orang yang tidak tahu]].
+## Ikhtisar
+Hajib bin Zurara Al-Tamimi, salah satu pangeran [[group/banu-tamim|Tamim]]. Al-Rahi yang tersegel mengenangnya dengan [[person/hani-ibn-masud|Hani bin Masoud]] و [[person/al-samawal-ibn-adiya|Samwa'al ibn al-Adliya]] Misalnya, menepati perjanjian adalah hutang di antara orang-orang yang tidak tahu, yang mereka pegang. {cite:mubarakpuri-raheeq p.47}. lihat [[concept/jahili-virtues|Kebajikan orang-orang yang tidak tahu]].
 
 ## Apa yang tidak disebutkan di sini
-Kisah lengkungan alis, yang ia janjikan kepada Khosrow dan dipenuhi menurut Akhbaris, belum ditambahkan ke sumbernya; nektar hanyalah penyebutan namanya.
+Kisah lengkungan alis, yang menurut para sejarawan, yang dijaminkan kepada Khosrow dan direbut kembali, belum ditambahkan dari sumbernya; Al-Rahi tidak menyebut namanya lebih dari itu.
 
 ## Untuk pengunjung muda
-Alis seorang pria dari Tamim menjadi contoh dalam menepati janji.
+Hajib adalah pria dari jimat yang dikenal karena menepati janjinya.

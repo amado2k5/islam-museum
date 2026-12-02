@@ -2,14 +2,14 @@
 id: event/battle-bir-uqba-943
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-bir-uqba-943.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/battle-bir-uqba-943.md}
 ---
 ## Özet
-943 Hicri / 1536 M.S. {cite:dawlat-uthmaniyya-salabi p. 221} yılında Saadidler [[person/ahmad-al-wattasi|karşısında Kral El-Vatsi]] Ahmed'in Saadidler karşısında yenilgisi.
+Kral Al-Watisi'nin yenilgisi [[person/ahmad-al-wattasi|Ahmed]] 943 Hicri / 1536 yılında Wadi al-Ubaid yakınlarındaki Saad önünde {cite:dawlat-uthmaniyya-salabi p. 221}.
 
 ## Muharebe
-Öncüsü olan Khalut kabileleri, Watsid ordusunu terk ederek {cite:dawlat-uthmaniyya-salabi p. 221} ordusunda kaos yaydı.
+Ön hattını oluşturan Khalwat kabileleri, Wattsid ordusunu terk etti ve ordu genelinde kaos yayıldı {cite:dawlat-uthmaniyya-salabi p. 221}.
 
 ## Etkisi
-Bu yenilgi, Ahmed Al-Wattasi'yi Portekizlilere yaklaştırdı ve Asilah, Tanca ve Ksar Saghir banliyölerinde yaşayan Faslıları Fes Kralı'nın yetkisi altına alan ve Faslılardan alınan ganimetlerin Osmanlı ve Fransız gemileriyle satın alınmasını yasaklayan on bir yıllık bir antlaşmaya yol açtı {cite:dawlat-uthmaniyya-salabi p. 221-222}.
+Bu yenilgi, Ahmed Al-Wattasi'yi Portekizlilere daha da yaklaştırdı ve Assilah, Tanca ve Ksar Asaker banliyölerinde yaşayan Faslıları Fez Kralı'nın yetkisi altına alan on bir yıllık bir anlaşmaya yol açtı ve Faslılardan alınan ganimetlerin Osmanlı ve Fransız gemileriyle satın alınmasını yasakladı {cite:dawlat-uthmaniyya-salabi p. 221-222}.

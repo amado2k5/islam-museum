@@ -1,16 +1,17 @@
 ---
 id: person/muhammad-al-amin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-al-amin.md}
 ---
 
-## موجز
-محمد الأمين بن هارون الرشيد، خليفة عباسي. خُلع سنة 196هـ وأُخذت البيعة لأخيه المأمون، وقُتل سنة 198هـ. {cite:tabari-tarikh-abu-al-fadl j.8 p.428} {cite:tabari-tarikh-abu-al-fadl j.8 p.478}
+## نظرة عامة
+محمد الأمين بن هارون الراشد، خليفة عباسي. تم خلعه في عام 196 ه، وأقسم القسم لأخيه المأمون، وقتل في عام 198 ه. {cite:tabari-tarikh-abu-al-fadl j.8 p.428} {cite:tabari-tarikh-abu-al-fadl j.8 p.478}
 
-يذكر الطبري توجيهه جيوشه لحرب طاهر بن الحسين. {cite:tabari-tarikh-abu-al-fadl j.8 p.418}
+يروي الطبري أنه أرسل جيوشه لمحاربة طاهر بن الحسين. {cite:tabari-tarikh-abu-al-fadl j.8 p.418}
 
-## في وصف المؤرخين
-يصفه السيوطي بأنه من أحسن الشباب صورة وذو قوة مفرطة، وأن له فصاحة وبلاغة. ويرى أنه كان سيئ التدبير كثير التبذير. ويذكر أنه أمر أول ما بويع ببناء ميدان للعب بالكرة. {cite:tarikh-khulafa-minhaj-1434 p.473}
+## بكلمات المؤرخين
+يصفه السيوتي بأنه من أجمل الشباب، ذو القوة المفرطة، وبلاغة وبلاغة. ويرى أنه كان يدير الأمور بشكل سيء وكان متساهلا. ويقول إنه في بداية ولائه أمر ببناء ملعب للعب الكرة. {cite:tarikh-khulafa-minhaj-1434 p.473}
 
-يذكر المسعودي أن الرشيد كتب الشرطين بينه وبين أخيه وعلقهما في الكعبة سنة 186هـ. {cite:muruj-al-dhahab p.337-341} وحين همّ بخلع المأمون ناشده عبد الله بن حازم ألا يكون أول الخلفاء نكثاً لعهده، فلم يستجب. {cite:muruj-al-dhahab p.374-375}
+يقول المسعودي إن الرشيد كتب الشرطين بينه وبين أخيه وعلقهما في الكعبة عام 186 ه. عندما كان ينوي الإطاحة بالمأمون، حثه عبد الله بن حازم على ألا يكون أول الخلفاء الذي يخالف عهده، لكنه لم يرد. {cite:muruj-al-dhahab p.337-341} {cite:muruj-al-dhahab p.374-375}

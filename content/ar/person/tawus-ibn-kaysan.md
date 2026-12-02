@@ -1,11 +1,12 @@
 ---
 id: person/tawus-ibn-kaysan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/tawus-ibn-kaysan.md}
 ---
 ## موجز
-طاوس بن كيسان، أبو عبد الرحمن اليماني الجندي، من الأتقياء؛ سمع زيد بن ثابت وعائشة وأبا هريرة وزيد بن أرقم وابن عباس وطائفة، وحدَّث عنه ابنه عبد الله والزهري وإبراهيم بن ميسرة وأبو الزبير المكي وعبد الله بن أبي نجيح وحنظلة بن أبي سفيان وعدة، وكان رأساً في العلم والعمل. {cite:tazkirat-al-huffaz j.1 p.87-88}
+طوس بن كيسان، أبو عبد الرحمن اليماني الجنادي، من أكثر المتدينين؛ سمع زيد بن ثات، عائشة، أبو حريرة، زيد بن عرقام، ابن عباس، ومجموعة من الناس، بينما روا عنه ابنه عبد الله، الزهري، إبراهيم بن ميسرة، أبو الزبير المكي، عبد الله بن أبي نجيه، حنزالة بن أبي سفيان، وآخرين — وهو من أبرز العلماء والممارسة. {cite:tazkirat-al-huffaz j.1 p.87-88}
 
-## منزلته
-قال ابن حبان إن طاوساً حج أربعين حجة وكان مستجاب الدعوة، وقال عمرو بن دينار «ما رأيت أحداً مثل طاوس»، وقال قيس بن سعد «كان طاوس فينا مثل ابن سيرين في أهل البصرة». {cite:tazkirat-al-huffaz j.1 p.87-88}
+## الوضع
+يقول ابن هبان إن طوس قام بأربعين حجا واستجابت صلواته؛ عمرو بن قال دينار "لم أر أحدا مثل طوس من قبل"، وقال قيس بن سعد: "كان طوس بيننا مثل ابن سيرين بين أهل البصرة". {cite:tazkirat-al-huffaz j.1 p.87-88}

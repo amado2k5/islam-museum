@@ -1,11 +1,12 @@
 ---
 id: group/banu-salul
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/banu-salul.md}
 ---
-## موجز
-قبيل عربي يرد ذكره في [[event/death-of-amir-ibn-al-tufayl|موت عامر بن الطفيل]]: مات في بيت امرأة منهم وهو يتأسف أن يكون موته «في بيت امرأة من بني سلول». {cite:ibn-hisham-saqqa 4/214}
+## نظرة عامة
+مجموعة عربية ذكرت في [[event/death-of-amir-ibn-al-tufayl|وفاة أمير بن الطفيل]]: توفي في بيت امرأة لهم، وأعرب عن أسفه لأن وفاته كانت "في بيت امرأة من بني صلول". {cite:ibn-hisham-saqqa 4/214}
 
-## ما يقوله المحققون
-يشرح محققو طبعة 1936 أن عامراً تأسف على أمرين: أن لم يمت مقتولاً كما يتأسف الشجعان، وأن يموت في بيت امرأة من سلول، لأن بني سلول كانوا موصوفين عند العرب باللؤم؛ ويضيفون أن ذلك ليس للؤم في أصولهم، فمكانهم من قومهم مشهور، وإنما هو وصف غلب عليهم كما غلب على محارب وباهلة. {cite:ibn-hisham-saqqa 4/214} وهذا الوصف منقول عن المحققين وعن ألسنة العرب القديمة لا عن المتحف.
+## ما يقوله المحررون
+يشرح محررو طبعة 1936 أن أمير ندم على أمرين: أنه لم يمت مقتولا كما يندم الشجعان، وأنه مات في بيت امرأة من سلول. وصف العرب بني صلول بأنه حقير، ويضيف المحررون أن هذا ليس بسبب أي دناءة في أصولهم، لأن مكانتهم بين شعبهم معروفة جيدا؛ بل هو وصف تعلق بهم، كما فعل مع محريب وبحلة. {cite:ibn-hisham-saqqa 4/214} هذا الوصف مأخوذ من المحررين ومن الاستخدام العربي القديم، وليس من المتحف.

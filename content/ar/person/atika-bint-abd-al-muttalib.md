@@ -1,15 +1,15 @@
 ---
 id: person/atika-bint-abd-al-muttalib
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/atika-bint-abd-al-muttalib.md}
 ---
 
 ## موجز
-[[person/atika-bint-abd-al-muttalib|عاتكة]] بنت [[person/abd-al-muttalib|عبد المطلب]] عمة [[person/muhammad|النبي]]، كانت زوج أبي أمية بن المغيرة والد [[person/umm-salama|أم سلمة]] زوج النبي، ورزقت منه عبد الله وقريبة وغيرهما {cite:ibn-hajar-isaba p.1921}.
+[[person/atika-bint-abd-al-muttalib|أتيكا]] مجرم [[person/abd-al-muttalib|عبد المتطالب]]، عمة [[person/muhammad|النبي]]; كانت زوجة أبو أمية بن المغيرة، والد [[person/umm-salama|أم سلامة]] زوجة النبي، وأنجبت له عبد الله وقريبة وغيرهم {cite:ibn-hajar-isaba p. 1921}.
 
-## الرؤيا قبل بدر
-أورد ابن إسحاق في السيرة أن عاتكة رأت قبل مقدم ضمضم بن عمرو بخبر أبي سفيان بثلاث ليال رجلاً على بعير وقف بالأبطح وقال: «انفروا يا آل غدر لمصارعكم في ثلاث». ورأت في منامها أنه أخذ صخرة وأرسلها من رأس الجبل فارفضّت، فما بقيت دار ولا بنية من قريش إلا دخل فيها بعضها {cite:ibn-hajar-isaba p.1921}. وفي القصة إنكار أبي جهل على العباس، ثم جاء ضمضم يستنفر قريشاً، فخرجوا إلى [[event/battle-of-badr|بدر]] {cite:ibn-hajar-isaba p.1921}.
+## الحلم قبل بدر
+يروي ابن إسحاق في السيرة أن عتيقاء، قبل ثلاث ليال من وصول دمدام بن عمرو بخبر عن أبو سفيان، رجل على ظهر جمل وقف عند الأبطاه يصرخ: "اخرج يا بيت الخائن، إلى موتك في المعركة في ثلاثة!" وفي حلمها أخذ حجرا ورماه من قمة الجبل فانكسر — لم يبق بيت ولا مسكن قريش لكن دخل بعضه {cite:ibn-hajar-isaba p. 1921}. في القصة هناك توبيخ أبو جهل للعباس؛ ثم جاء دمدام بحماس قريش وخرجوا إلى [[event/battle-of-badr|بدر]] {cite:ibn-hajar-isaba p. 1921}.
 
-## هل أسلمت؟
-
+## هل أصبحت مسلمة؟

@@ -1,14 +1,16 @@
 ---
 id: person/rifaa-ibn-zayd-al-judhami
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/rifaa-ibn-zayd-al-judhami.md}
 ---
-## موجز
-رفاعة بن زيد الجذامي ثم الضبيبي، قدم على [[person/muhammad|النبي]] في هدنة الحديبية قبل خيبر، فأسلم وحسن إسلامه، وحمل كتابه إلى قومه فأسلموا {cite:ibn-hisham-saqqa p.243}.
 
-## وفادته
-جاء من جذام ثم من الضبيب، وأهدى النبي غلاماً. يذكر ابن هشام أنه أسلم في هذه الهدنة {cite:ibn-hisham-saqqa p.243}. انظر [[event/islam-of-rifaa-ibn-zayd-al-judhami|إسلام رفاعة بن زيد الجذامي]].
+## نظرة عامة
+جاء رفاع بن زيد الجدهمي، الذي كان يعرف حينها بالبطيبي، إلى [[person/muhammad|النبي]] خلال هدنة الحديبية قبل الخيبر. أصبح مسلما وكان إسلامه صالحا، وحمل رسالة النبي إلى شعبه، فأصبحوا مسلمين {cite:ibn-hisham-saqqa p.243}.
 
-## إلى قومه
-حمل كتاب النبي إلى قومه يدعوهم، فأسلموا ونزلوا حرة الرجلاء {cite:ibn-hisham-saqqa p.243}. وتتصل قصته بـ[[event/raid-of-zayd-on-judham|سرية زيد على جذام]]، إذ ركب إلى النبي بكتابه فردّ على قومه ما أُخذ {cite:ibn-hisham-saqqa}. وهو من [[group/judham|جذام]].
+## قدومه
+جاء من يهوذام ثم من دوبيب، وأعطاه النبي عبدا كهدية. يذكر ابن هشام أنه أصبح مسلما خلال هذه الهدنة {cite:ibn-hisham-saqqa p.243}. انظر [[event/islam-of-rifaa-ibn-zayd-al-judhami|إسلام رفاع بن زيد الجدهمي]].
+
+## إلى شعبه
+حمل رسالة النبي إلى شعبه ودعاهم، فأصبحوا مسلمين واستقروا في حرة الرجلا {cite:ibn-hisham-saqqa p.243}. قصته مرتبطة ب [[event/raid-of-zayd-on-judham|حملة زيد ضد جودهام]]، لأنه ركب إلى النبي برسالته، وأعيد ما أخذ إلى شعبه {cite:ibn-hisham-saqqa}. هو من [[group/judham|جودهام]].

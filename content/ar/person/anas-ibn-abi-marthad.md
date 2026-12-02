@@ -1,15 +1,16 @@
 ---
 id: person/anas-ibn-abi-marthad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/anas-ibn-abi-marthad.md}
 ---
 
 ## موجز
-أنس بن أبي مرثد الغنوي، صحابي من بني غني؛ تطوّع لحراسة معسكر المسلمين في الليلة التي سبقت [[event/battle-of-hunayn|غزوة حنين]] في شوال سنة 8هـ {cite:mubarakpuri-raheeq ص415}.
+أنس بن أبي مرثد الغناوي، أحد رفاق بني الغني؛ تطوع لحراسة المعسكر الإسلامي في الليلة التي سبقت [[event/battle-of-hunayn|بعثة حنين]] في شوال، السنة الثامنة ه. {cite:mubarakpuri-raheeq p. 415}.
 
 ## حراسة ليلة حنين
-لما خرج النبي من مكة إلى حنين وجاءه عينُه بخبر جمع هوازن وثقيف بأموالهم ونسائهم وشائهم، تبسم وقال: «تلك غنيمة المسلمين غداً إن شاء الله»، وتطوّع للحراسة تلك الليلة أنس بن أبي مرثد الغنوي {cite:mubarakpuri-raheeq ص415؛ sunan-abi-dawud}.
+عندما سار النبي من مكة إلى حنين وجلب كشافه خبر أن حوازين وثقيف قد جمعوا ثروتهم ونساء وقطعانهم، ابتسم وقال: "هذه غنائم المسلمين غدا، إن شاء الله" — وتطوع أنس بن أبي مرثد الغنوي للحراسة تلك الليلة {cite:mubarakpuri-raheeq p. 415; sunan-abi-dawud}.
 
-## للزوار الصغار
-كان أنس صاحبياً شجاعاً سهر طوال الليل يحرس معسكر المسلمين قبل معركة كبيرة، فنام الجيش آمناً بفضل سهره.
+## للزوار الشباب
+كان أنس رفيقا شجاعا بقي مستيقظا طوال الليل يحرس معسكر المسلمين قبل معركة عظيمة؛ نام الجيش بأمان بفضل حراسته.

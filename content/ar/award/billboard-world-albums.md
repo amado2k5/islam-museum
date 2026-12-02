@@ -1,15 +1,16 @@
 ---
 id: award/billboard-world-albums
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/award/billboard-world-albums.md}
 ---
 
 ## موجز
-قائمة بيلبورد لألبومات الموسيقى العالمية قائمة تنشرها مجلة بيلبورد الأمريكية لأكثر ألبومات الموسيقى العالمية مبيعا في الولايات المتحدة، وتستشهد بها مقالة ألبوم «مصر» في جدول مراتبه. {cite:wikipedia-egypt-youssou-ndour-en}
+ألبومات بيلبورد العالمية هو تصنيف ألبومات الموسيقى العالمية الأكثر مبيعا في الولايات المتحدة من قبل مجلة بيلبورد الأمريكية، المدرج في جدول قوائم المقال المخصص لألبوم مصر. {cite:wikipedia-egypt-youssou-ndour-en}
 
 ## في المتحف
-يسجّل المتحف أعلى مرتبة بلغها ألبوم في هذه القائمة كما تذكرها مصادره، ومن ذلك المرتبة السادسة لألبوم [[work/egypt-youssou-ndour|«مصر»]] للمغني السنغالي [[person/youssou-ndour|يوسو ندور]] سنة 2004، وهو الألبوم الذي نال بعدها جائزة غرامي. {cite:wikipedia-egypt-youssou-ndour-en}
+يسجل المتحف أعلى مركز في الألبوم في هذا التصنيف، كما ورد في مصادره: على سبيل المثال، المركز السادس ل [[work/egypt-youssou-ndour|مصر]] بقلم المغنية السنغالية [[person/youssou-ndour|يوسو ندور]] وفي عام 2004، وهو الألبوم الذي فاز لاحقا بجائزة غرامي. {cite:wikipedia-egypt-youssou-ndour-en}
 
 ## المراجع
-- جدول المراتب في مقالة ويكيبيديا الإنجليزية عن «Egypt»، والصف يستشهد بسجل القائمة على موقع بيلبورد. {cite:wikipedia-egypt-youssou-ndour-en}
+- الجدول الرسومي لمقال ويكيبيديا الإنجليزية عن مصر، الذي يستشهد في سطره بتاريخ قوائم بيلبورد. {cite:wikipedia-egypt-youssou-ndour-en}

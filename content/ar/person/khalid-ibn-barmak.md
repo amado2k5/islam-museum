@@ -1,12 +1,15 @@
 ---
 id: person/khalid-ibn-barmak
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/khalid-ibn-barmak.md}
 ---
-## موجز
-خالد بن برمك جد أسرة [[group/barmakids|البرامكة]] الوزراء. تنتسب الأسرة إلى برمك، وهو لقب سادن معبد النوبهار في بلخ. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
 
-برز في أوائل العهد العباسي بمقدرته الإدارية والمالية. قلده السفاح ديوان الخراج وديوان الجند، وتولى وزارة التنفيذ بعد مصرع أبي سلمة الخلال. وعمل مستشاراً للمنصور ومشرفاً على الشؤون المالية، ولمع اسمه في بناء بغداد. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
+## نظرة عامة
+خالد بن برمك، سلف [[group/barmakids|بارماكيد]] عائلة الوزراء. تعود العائلة إلى اسم برماك، الذي كان لقب حارس معبد نوبهار في بلخ. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
 
-وظلت له مكانته في عهد المهدي، الذي ولاه فارس سنة 163هـ. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
+## مسيرته المهنية
+ظهر في بداية الفترة العباسية بفضل قدرته الإدارية والمالية. أوكل إليه الصفاح دیوان ضريبة الأراضي ودیوان الجيش، وبعد وفاة أبو سلامة الخلال تولى منصب وزير التنفيذ. عمل مستشارا للمنصور ومشرفا على الشؤون المالية، وأصبح اسمه بارزا في بناء بغداد. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
+
+حافظ على مكانته في عهد المهدي الذي عينه على فارس عام 163 ه. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}

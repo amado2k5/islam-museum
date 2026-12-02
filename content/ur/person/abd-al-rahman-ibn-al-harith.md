@@ -2,13 +2,13 @@
 id: person/abd-al-rahman-ibn-al-harith
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-rahman-ibn-al-harith.md}
 ---
+## جائزہ
+عبدالرحمن بن الحارث بن ہشام، قریشی المخازم، مکہ کے قاریوں میں سے ایک تھے۔ عثمان نے انہیں زید بن ثات، عبداللہ بن الزبیر، اور سعد بن العاص کے ساتھ مخطوطات کی نقل کی کمیٹی میں شامل کیا۔ {cite:sahih-al-bukhari 4987}
 
-## خلاصہ
-عبدالرحمن بن حارث بن ہشام قریشی مخزومی، اہلِ مکہ کے قراء میں سے تھے۔ عثمان نے انھیں زید بن ثابت، عبداللہ بن زبیر اور سعید بن عاص کے ساتھ مصاحف نقل کرنے والی کمیٹی میں شامل کیا۔ {cite:sahih-al-bukhari 4987}
+## کمیٹی میں
+وہ ان تین قریش میں سے ایک ہیں جنہوں نے قریشی زبان میں جن چیزوں پر اختلاف تھا انہیں لکھنے کا حکم دیا۔ واقعہ کی تفصیل درج ذیل ہے [[event/uthman-standardizes-mushaf|عثمان کی قیادت میں قرآن کی مرتب سازی]]. {cite:sahih-al-bukhari 4987}
 
-## مصاحف کی کمیٹی میں
-وہ ان تین قریشیوں میں سے ایک تھے جنھیں حکم دیا گیا کہ جس بات میں اختلاف ہو اسے قریش کی زبان کے مطابق لکھیں۔ یہ واقعہ [[event/uthman-standardizes-mushaf|عثمان کے ہاتھوں مصحف کی جمع]] میں تفصیل سے بیان ہوا ہے۔ {cite:sahih-al-bukhari 4987}
-
-مزید ماخذ درکار ہے، کیونکہ حوالے کے صفحے میں ان کی ولادت اور وفات کا سال مذکور نہیں۔
+ایک دوسرا ذریعہ درکار ہے: ڈیٹا پیدائش یا وفات کا سال ظاہر نہیں کرتا۔

@@ -2,15 +2,16 @@
 id: person/miharish-ibn-al-majli
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/miharish-ibn-al-majli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/miharish-ibn-al-majli.md}
 ---
-## Özet
-Mahhar bin el-Majli el-'Akili, [[group/banu-uqayl|Banu Akil'den Arap]] bir prenstir ve Fırat'ta Ana'nın Hadisi'nin yazarıdır. {cite:muntazam-ibn-al-jawzi p.113}
 
-## Halifeyi Barındırmak
-450 Hicri yılında el-Basasiri ve Qureyş bin Bedran'ın Bağdat'tan sürülmesinden sonra Abbasi Halifesi el-Kaim bi-Amr Allah'ı tam bir yıl boyunca sığınakladı. {cite:muntazam-ibn-al-jawzi p.113}
+## Genel Bakış
+Arap prensi Maharish bin Al-Majlis, [[group/banu-uqayl|Bani Aqil]], Fırat kıyısında bir şehrin efendisi. {cite:muntazam-ibn-al-jawzi p.113}
 
-İbn el-Cavazi onu 'iyi düzene sahip' olarak tanımlar ve el-Basasiri'nin suikastından sonra onurlu bir şekilde dönene kadar halifeye şahsen hizmet ettiğini belirtir. {cite:muntazam-ibn-al-jawzi p.113} {cite:shadharat-dhahab p.296}
+## Halife'ye sığınak sağlamak
+450 Hicri yılında el-Basasiri ve Kureyş bin Badran tarafından Bağdat'tan sürüldükten sonra, Abbasi Halifesi el-Kaim bin Amr Allah'ın yanında tam bir yıl boyunca sığındı. {cite:muntazam-ibn-al-jawzi p.113}
 
-Ve onunla birlikte El-Kaim, El-Hadis adlı ünlü şiirlerini okudu. {cite:muntazam-ibn-al-jawzi p.114}
+İbn el-Cewzi onu "iyi karakterli" biri olarak tanımlar ve kendisinin el-Bassari'nin ölümünden sonra onurlu bir şekilde dönene kadar halifeye hizmet ettiğini belirtir. {cite:muntazam-ibn-al-jawzi p.113} {cite:shadharat-dhahab p.296}
+
+Orada El-Kaim hadis hakkında ünlü şiirini yazdı. {cite:muntazam-ibn-al-jawzi p.114}

@@ -1,15 +1,16 @@
 ---
 id: person/fartana
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/fartana.md}
 ---
 
 ## موجز
-إحدى قينتي [[person/abdullah-ibn-khatal|عبد الله بن خطل]] بمكة؛ كانتا تغنيان بهجاء النبي وتحريض قريش ضده؛ أُهدر دمها يوم الفتح فقُتلت إحداهما بينما هربت الأخرى واستؤمن لها فأسلمت {cite:ibn-hisham-saqqa 4/52-53}.
+واحد من [[person/abdullah-ibn-khatal|عبد الله بن خطاب]] فتاتان مغنيتان في مكة؛ كانتا تغنيان بسخرية من النبي ويثيران قريش ضده. أعلن دمها شرعيا في يوم الفتح — قتلت إحداهما، بينما هربت الأخرى، وطلبت منها الأمان، وأصبحت مسلمة {cite:ibn-hisham-saqqa 4/52-53}.
 
-## خبرهما
-أمر النبي بقتل القينتين مع ابن خطل لاشتراكهما في التحريض الحربي بهجاء النبي {cite:ibn-hisham-saqqa 4/52}. فقُتلت إحداهما يوم الفتح، وهربت صاحبتها حتى استؤمن لها النبي بعد استقرار الفتح فآمنها وأسلمت {cite:ibn-hisham-saqqa 4/53}.
+## علاقتهما
+أمر النبي بقتل الفتاتين المغنيتتين مع ابن خاتم لمشاركتهما في التحريض الحربي من خلال السخرية منه {cite:ibn-hisham-saqqa 4/52}. قتل أحدهم في يوم الفتح؛ وفر رفيقها حتى طلب لها الأمان من النبي بعد استقرار الفتح — وقد وافق عليه وأصبحت مسلمة {cite:ibn-hisham-saqqa 4/53}.
 
-## للزوار الصغار
-جارية مغنية كانت تُغني بشعر هجاء وعداوة، عُوقبت مع سيدها يوم الفتح وهربت رفيقتها فطلب لها أصحابها الأمان وأسلمت.
+## للزوار الشباب
+فتاة مغنية كانت تغني أبيات السخرية والعداوة؛ وعوقبت مع سيدها في يوم الفتح، بينما فر رفيقها وتوسل شعبها للأمان من أجلها — فأصبحت مسلمة.

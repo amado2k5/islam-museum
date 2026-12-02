@@ -2,12 +2,13 @@
 id: event/battle-mansura-647
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/battle-mansura-647.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/battle-mansura-647.md}
 ---
 ## Ringkasan
-Di Dhu al-Qi'dah tahun 647 H, bangsa Franka bergerak ke Mansoura dan mencapai koridor Sultan. Sultan al-Malik al-Salih Najm al-Din Ayyub meninggal pada malam pertengahan Sha'ban dan menyembunyikan kematiannya selama beberapa hari, sementara mamluknya Aqtay dikirim melalui pos ke benteng Kifa untuk memanggil putranya Turan Shah {cite:shadharat-dhahab p. 246}.
+Pada Dhu al-Qaydah 647 H, bangsa Franka menyerang Mansura dan mencapai Bab al-Sultan. Sultan al-Malik al-Salih Najm al-Din Ayyub meninggal pada malam pertengahan Sha'ban, dan kematiannya disembunyikan selama beberapa hari, sementara Abduh al-Aqtay mengirim pasukan untuk menyerbu benteng Kifa guna memanggil putranya Turan Shah. {cite:shadharat-dhahab p. 246}.
 
-فركب مقدم الجيش فخر الدين بن شيخ الشيوخ — قائد فتح عسقلان وطبرية قبل ثلاث سنين — وقاتل فجاءته ضربتان في وجهه فسقط قتيلاً، وانهزم المسلمون، ثم كرّوا على الفرنج ونزل النصر وقُتل من الفرنج مقتلة عظيمة {cite:shadharat-dhahab p. 246}.
+## Pertempuran
+Komandan tentara, Fakhr al-Din ibn al-Sheikh al-Shuyukh, yang telah menyerbu Ashkelon dan Tiberias tiga tahun sebelumnya, turun ke medan perang, terkena dua pukulan di wajah selama pertempuran, dan menjadi syahid. Muslim dikalahkan, lalu mundur dan menyerang bangsa Franka, dan mereka menang. Pembantaian besar terhadap bangsa Frank terjadi. {cite:shadharat-dhahab p. 246}.
 
-وكان فخر الدين قد سجنه السلطان سنة أربعين وقاسى في الحسن ثلاث سنين ثم أخرجه فقدّمه على الجيش، فانتهت سيرته شهيداً في الوقعة التي كسرت ظهر الحملة وأذنت بأسر ملك الفرنج بعدها بأيام {cite:shadharat-dhahab p. 246-247}.
+Fakhr al-Din dipenjara oleh Sultan pada tahun 640 H dan menderita selama tiga tahun sebelum dibebaskan dan menjadi komandan tentara. Hidupnya berakhir dengan syahid dalam pertempuran yang mematahkan tulang punggung kampanye, dan beberapa hari kemudian, jalan terbuka untuk menangkap raja Franka. {cite:shadharat-dhahab p. 246-247}.

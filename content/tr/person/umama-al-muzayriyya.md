@@ -2,12 +2,11 @@
 id: person/umama-al-muzayriyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/umama-al-muzayriyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/umama-al-muzayriyya.md}
 ---
-
-## Özet
-İbn İshak'ın sadece adını, soyunu ve [[event/killing-of-abu-afak|Ebu Afak'ın öldürülmesiyle ilgili söylediği iki ayeti andığı bir]] kadın: Ona Allah'ın dinini reddettiğini, kişinin Ahmed olduğunu ve ona emanet ettiğimiz şeyin kötü olduğunu, 'Hanif' yani Müslüman'ın gece geç saatlerde bıçaklandığını, yaşlılıktan onu aldığını söyleyerek seslendi. {cite:ibn-hisham-saqqa 4/285} [[work/umama-al-muzayriyya-verses-on-abu-afak|İki]] ayete bakınız.
+## Genel Bakış
+Adı ve soyundan sadece İbn İshaq tarafından geçilen bir kadın ve hakkında yazdığı iki şiir [[event/killing-of-abu-afak|Abu Afaq'ın öldürülmesi]]. O kitaplarda ona, sanki Allah dinini reddediyormuş gibi hitap eder ve adamın Ahmed olduğunu düşünür, ve onları bunun kötü olduğuna inandıran Allah'a, "Hanif"in, yani Müslüman'ın gece geç saatlerde ona mızrakla vurduğuna, yaşlılığında alsın {cite:ibn-hisham-saqqa 4/285}. bak [[work/umama-al-muzayriyya-verses-on-abu-afak|İki kıta]].
 
 ## Roman İşaretleri
-- Adı baskıdaki 'al-Muziriyyah' şeklindedir; diğer kitaplarda ise 'al-Muraydiyya' (needs_source).
+- Temeli, baskıdaki gibi "Al-Muziriyya"dır. Diğer kitaplarda ise "Al-Muriyadiya" olarak adlandırılır. (needs_source).

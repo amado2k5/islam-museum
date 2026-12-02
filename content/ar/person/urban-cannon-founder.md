@@ -1,14 +1,15 @@
 ---
 id: person/urban-cannon-founder
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/urban-cannon-founder.md}
 ---
-## موجز
-أوربان، مهندس مجري بارع في صناعة المدافع، استدعاه [[person/mehmed-ii|محمد الفاتح]] لتحضير فتح القسطنطينية.
+## نظرة عامة
+أوربان، مهندس مجري بارع في تأسيس المدافع، جلبه محمد الثاني للتحضير لغزو القسطنطينية.
 
-## المدفع السلطاني
-أحسن السلطان استقباله ووفر له الإمكانيات المالية والبشرية، فصمم مدافع ضخمة على رأسها المدفع السلطاني المشهور الذي ذُكر أن وزنه بلغ مئات الأطنان ويحتاج مئات الثيران لتحريكه، وأشرف الفاتح بنفسه على صناعتها وتجريبها {cite:dawlat-uthmaniyya-salabi p. 92}.
+## مدفع السلطان
+استقبله السلطان بسخاء وقدم كل الموارد؛ صمم أوربان المدافع العظيمة، وخاصة مدفع السلطان الشهير — حيث يذكر الكتاب وزنه بمئات الأطنان ومئات الثيران لتحريكها — بينما أشرف محمد بنفسه على صبها وإثباتها {cite:dawlat-uthmaniyya-salabi p. 92}.
 
 ## نهايته
-ينقل الصلابي أن المدفع الضخم انفجر من كثرة الاستخدام في أواخر الحصار، فقتل المشتغلين به وعلى رأسهم أوربان نفسه {cite:dawlat-uthmaniyya-salabi p. 104}.
+يسجل السلبي أن المدفع العظيم انفجر من كثرة الاستخدام في أواخر الحصار، مما أدى إلى مقتل طاقمه وعلى رأس أوربان {cite:dawlat-uthmaniyya-salabi p. 104}.

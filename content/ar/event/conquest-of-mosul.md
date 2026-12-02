@@ -1,13 +1,14 @@
 ---
 id: event/conquest-of-mosul
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-mosul.md}
 ---
-## موجز
-يروي البلاذري أن عمر ولّى عتبة بن فرقد السلمي الموصل سنة 20هـ، فقاتله أهل نينوى. فأخذ حصنها الشرقي عنوة وعبر دجلة، فصالحه أهل الحصن الآخر على الجزية والإذن لمن أراد الجلاء. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلذوري أن عمر عين [[person/utba-ibn-farqad|عتبة بن فرقد السلامي]] على الموصل في عام 20 ه، وقاتل أهل نينوى. استولى على حصنها الشرقي بالقوة وعبر دجلة، وأبرم أهل الحصن الآخر معه السلام على الجيزية وبإذن لمن أراد المغادرة. {cite:futuh-buldan-maarif-1407}
 
-## ما بعد الفتح
-وجد بالموصل ديارات فصالحه أهلها على الجزية، ثم فتح المرج وقراها ومعاقل الأكراد. وعزل عمر عتبة وولّى هرثمة بن عرفجة البارقي، فمصّر المدينة وأنزل العرب منازلهم وبنى المسجد الجامع. وبنى سعيد بن عبد الملك سورها، وهو الذي هدمه الرشيد. {cite:futuh-buldan-maarif-1407}
+## بعد الفتح
+وجد أديرة في الموصل، وأصلح معه أهلها على الجزية. ثم استولى على المرج وقريها ومعاقل الأكراد. عزل عمر العتبة وعين [[person/harthama-ibn-arfaja|حرثمة بن عرفة البارقي]]، الذي أسس المدينة، واستقر العرب في مساكنهم وبنى المسجد الجماعي. بنى سعيد بن عبد المالك سورها، الذي هدمه الرشيد. {cite:futuh-buldan-maarif-1407}
 
-الأشخاص: [[person/utba-ibn-farqad|عتبة بن فرقد]] و[[person/harthama-ibn-arfaja|هرثمة بن عرفجة]].
+الشخصيتان هما عتبة بن فارقاد وحرثمة بن عرفاة.

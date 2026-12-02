@@ -2,14 +2,15 @@
 id: person/abu-thabit-marinid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-thabit-marinid.md}
 ---
-## خلاصہ
-ابو ثابت عامر بن یوسف مرینی 707 سے 708ھ تک بنو مرین کے سلطان تھے، اور وہ [[person/abu-yusuf-yaqub-marini|ابو یوسف یعقوب]] کے بیٹے ہیں۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+ابو ثابت امیر بن یوسف المرینی، سلطان بنی مارین ⁦(707 تا 708 ہجری)⁩ اور ابن [[person/abu-yusuf-yaqub-marini|ابو یوسف یعقوب]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## ان کی سیرت
-ابن خلدون انھیں جرأت میں «اپنی قوم کا باز» کہتے ہیں۔ وہ تلمسان کی طرف گئے، اس کا محاصرہ کیا اور اسے سخت گھیرے میں لیا۔ پھر اسی سال رجب کے وسط میں مراکش میں داخل ہوئے۔ وہ اپنے اقتدار کے آغاز میں 708ھ میں تازی میں فوت ہوئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## ان کا دور حکومت
+ابن خلدون نے انہیں ان کی جرات مندی کی وجہ سے "اپنے لوگوں کا باز" قرار دیا۔ انہوں نے تلمسان کی طرف مارچ کیا، اس کے سامنے خیمہ لگایا اور محاصرہ مضبوطی سے جاری رکھا۔ اسی سال کے وسط رجب میں وہ مراکش میں داخل ہوئے۔ وہ 708 ہجری میں تازی میں اپنی حکومت کے آغاز میں وفات پا گئے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ان کی وفات کی عیسوی تاریخ ⁦(1308ء)⁩ ہجری تاریخ سے اخذ کی گئی ہے اور ماخذ میں منصوص نہیں ہے۔
+ان کی وفات کی گریگورین تاریخ ⁦(1308 عیسوی)⁩ ہجری کیلنڈر سے ماخوذ ہے اور ماخذ میں اس کا ذکر نہیں ملتا۔
 
-یہ [[polity/marinid-dynasty|بنو مرین ریاست]] سے متعلق ہیں۔
+یہ صفحہ متعلق ہے [[polity/marinid-dynasty|مارین اسٹیٹ]].

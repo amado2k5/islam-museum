@@ -1,15 +1,15 @@
 ---
 id: person/abu-rafi-al-qibti
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abu-rafi-al-qibti.md}
 ---
-
 ## موجز
-مولى رسول الله، ويُسمّى في بعض الروايات إبراهيم، وقيل سنان أو يسار، وأشهر ما قيل في اسمه أسلم، ومات في عهد علي بن أبي طالب {cite:sallabi-ali-vol1 p. 70}.
+محرر النبي. يذكر اسمه بأسماء مختلفة مثل إبراهيم، سنان، أو يسار، رغم أن أشهر الروايات تسميه أسلم. توفي في زمن علي بن أبي طالب {cite:sallabi-ali-vol1 p. 70}.
 
-## الرواية عن علي
-يذكر الصلابي أبا رافع في الصحابة الذين رووا عن علي بن أبي طالب، وينقل عن ابن عبد البر أن أشهر ما قيل في اسمه: أسلم، وأنه مات في عهد علي {cite:sallabi-ali-vol1 p. 70}.
+## البث حسب علي
+يصنف السلبي أبو رفيع من بين الصحابة الذين رواروا من علي بن أبي طالب، مستشهدين بابن عبد البر لأشهر شكل لاسمه — أسلم — وموته في زمن علي {cite:sallabi-ali-vol1 p. 70}.
 
-## ملاحظة
-اسمه مختلف فيه، ولم يرجّح الكتاب بين الأقوال، فيُراجع اسمه قبل الاعتماد.
+## ملاحظات
+اسمه محل نقاش ويفضل المصدر عدم الاعتماد على الأسماء الأخرى؛ يجب التحقق من ذلك قبل الاعتماد على شكل واحد.

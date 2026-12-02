@@ -1,16 +1,16 @@
 ---
 id: person/waki-ibn-hassan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/waki-ibn-hassan.md}
 ---
+## نظرة عامة
+وكيع بن حسن التميمي، من بني الغناء بن اليربوع بن الندثالة، ذكره البلذوري في فتوح البلدان {cite:futuh-buldan-maarif-1407}.
 
-## موجز
-وكيع بن حسان التميمي، من بني غدانة بن يربوع بن حنظلة، ذكره البلاذري في فتوح البلدان. {cite:futuh-buldan-maarif-1407}
+## ضد قطيبة
+يروي البلذري أن الحدين بن المنذر أوصى به لقوم خراسان بالقتال ضد قطيبة. ظن أنه وحده قادر على إدارة الأمر، لأنه بدوي قاس تطيع قبيلته، وأن قطيبة قتل بني الأثم الذين كانوا يبحثون عن دمائهم {cite:futuh-buldan-maarif-1407}.
 
-## ضد قتيبة
-يروي البلاذري أن الحضين بن المنذر أشار به على أهل خراسان لقتال قتيبة. ورأى أنه وحده يقوى على الأمر، لأنه أعرابي جاف تطيعه عشيرته، وقد قتل قتيبة بني الأهثم فهم يطلبونه بدمائهم. {cite:futuh-buldan-maarif-1407}
+أعطاهم يده وتعهدوا بالولاء له. كان المبعوث بينه وبينهما هو حيان، عميل مصطال {cite:futuh-buldan-maarif-1407}.
 
-أعطاهم يده فبايعوه، وكان السفير بينه وبينهم حيان مولى مصطل. {cite:futuh-buldan-maarif-1407}
-
-نهايته تحتاج إلى مصدر إضافي.
+جهته تحتاج إلى مصدر إضافي.

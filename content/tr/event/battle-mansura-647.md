@@ -2,12 +2,13 @@
 id: event/battle-mansura-647
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-mansura-647.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/battle-mansura-647.md}
 ---
 ## Özet
-647 Hicri yılında, Zhu'd-Qi'dah'ta Franklar Mansura'ya yürüdü ve Sultan'ın koridoruna ulaştı. Sultan el-Malik el-Salih Najm al-Din Ayyub, Şaban ortası gecesi öldü ve ölümünü günlerce gizli tuttu; memlük Aqtay ise oğlu Turan Şah'ı {cite:shadharat-dhahab p. 246} çağırmak üzere posta yoluyla Kifa kalesine gönderildi.
+Dhu al-Qaydah 647 Hicri'nde Franklar Mansura'ya saldırdı ve Bab al-Sultan'a ulaştı. Sultan el-Malik el-Salih Najm al-Din Eyyub Şa'ban ortası gecesi öldü ve ölümü birkaç gün gizlendi; Abduh al-Aqtay ise oğlu Turan Şah'ı çağırmak için Kifa kalesine baskın yapmak üzere adam gönderdi. {cite:shadharat-dhahab p. 246}.
 
-Üç yıl önce Aşkelon ve Tiberya'nın fethi komutanı Fekhr el-Din bin Şeyh el-Şuyukh at atlarına binip savaştı. Yüzüne iki kez vuruldu ve öldürüldü, Müslümanlar yenildi. Sonra Franklara saldırdılar, zafer geldi ve Franklar büyük bir katliam yaşadı {cite:shadharat-dhahab p. 246}.
+## Muharebe
+Üç yıl önce Aşkelon ve Tiberya'yı işgal eden ordu komutanı Fakhr al-Din ibn al-Sheikh al-Shuyukh, savaş alanına çıktı, çatışma sırasında iki kez yüzüne vuruldu ve şehit edildi. Müslümanlar yenildi, sonra geri çekilip Franklara saldırdılar ve onlar kazandılar. Franklara karşı büyük bir katliam yaşandı. {cite:shadharat-dhahab p. 246}.
 
-Fahhr el-Din onu 40 Hicri yılında hapsetmiş, üç yıl boyunca işkence etmiş, sonra serbest bırakmış ve orduya götürmüştür. Kariyeri, seferin belini kıran ve birkaç gün sonra Frank kralının yakalanmasının işareti olan savaşta şehit olarak sona ermiştir {cite:shadharat-dhahab p. 246-247}.
+Fakhr al-Din, 640 Hicri'de Sultan tarafından hapsedildi ve üç yıl acı çektikten sonra serbest bırakıldı ve ordunun komutanı oldu. Hayatı, seferin belkemiğini kıran savaşta şehitlikle sona erdi ve birkaç gün sonra Frank kralının esir alınması için yol açıldı. {cite:shadharat-dhahab p. 246-247}.

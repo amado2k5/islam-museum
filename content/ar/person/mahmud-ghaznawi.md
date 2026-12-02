@@ -1,13 +1,15 @@
 ---
 id: person/mahmud-ghaznawi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/mahmud-ghaznawi.md}
 ---
-## موجز
-أبو القاسم محمود بن سبكتكين، سلطان غزنة، ولقبه الخليفة القادر بالله «يمين الدولة وأمين الملة». {cite:muntazam-ibn-al-jawzi j.7 p.284}
+
+## نظرة عامة
+أبو القاسم محمود بن سبكتجين، سلطان غزنة، الذي أطلق عليه الخليفة القادر بالله لقب "يمين الدولة وأمين الملا" ⁦(اليد اليمنى للدولة ووصي على الجماعة)⁩. {cite:muntazam-ibn-al-jawzi j.7 p.284}
 
 ## سياسته في خراسان
-يروي ابن الجوزي أنه امتثل استتابة القادر للمبتدعة سنة 408هـ، فسنّ في أعماله بخراسان وغيرها قتل المعتزلة والرافضة والإسماعيلية والقرامطة والجهمية والمشبهة وصلبهم وحرقهم. وأمر بلعنهم على المنابر وطرد أهل البدع من ديارهم. {cite:muntazam-ibn-al-jawzi j.7 p.284}
+يروي ابن الجوزي أنه في عام 408 ه استجاب لنداء القادر للبدلاء بالتوبة، ووضع في حكمه في خراسان وأماكن أخرى قتل المعتزلة والرافيدة والإسماعيليين والقراميطة والجهمية والمشبحة، وصلبهم وحرقهم. أمرههم بلعنتهم من المنابر وطرد أهل البدع من منازلهم. {cite:muntazam-ibn-al-jawzi j.7 p.284}
 
-الوصف بـ«المبتدعة» لفظ ابن الجوزي. ولم يُذكر هنا رأي آخر في هذه الإجراءات، ويحتاج إلى مصدر إضافي.
+وصفهم بأنهم "مبتكرون" هو تعبير ابن الجوزي. لا يوجد رأي آخر لهذه الإجراءات مسجل هنا، ويحتاج إلى مصدر إضافي.

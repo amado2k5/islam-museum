@@ -1,19 +1,20 @@
 ---
 id: group/al-qibt
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/al-qibt.md}
 ---
 
 ## موجز
-الأقباط أهل مصر قبل الإسلام؛ ورد في الحديث «ستفتح عليكم أرضاً يذكر فيها القيراط فإذا فتحتموها فاستوصوا بأهلها خيراً فإن لهم ذمة ورحماً»، ومنهم مارية القبطية أم إبراهيم بن النبي والمقوقس عظيمها {cite:sahih-muslim} {cite:mubarakpuri-raheeq} {cite:kamil-ibn-al-athir}.
+القيب هم الأقباط في مصر قبل الإسلام؛ الحديث يتنبأ ب«الأرض التي يذكر فيها القراط ستغزو لكم — عندما تأخذونها، عاملوا شعبها جيدا، لهم الحماية والأقاربة»، ومن بينهم جاءت مريم القبطية، والدة ابن النبي إبراهيم، والمقوقيس سيدها {cite:sahih-muslim} {cite:mubarakpuri-raheeq} {cite:kamil-ibn-al-athir}.
 
-## النسب والموطن
+## النسب والوطن
 في النصوص: يذكر أهل السيرة الأقباط في صلح الحديبية بعدها في هدايا المقوقس، وفي أمر الفتح: وصية النبي بأهل مصر لذمة ورحم مارية {cite:mubarakpuri-raheeq} {cite:sahih-muslim}.
 
 ## في الإسلام والتاريخ
 في التاريخ: الأقباط أهل مصر النصارى؛ منهم مارية أم إبراهيم، وإلى ديارهم صارت الفتوح على يد عمرو بن العاص {cite:kamil-ibn-al-athir}.
 
 ## للزوار الصغار
-الأقباط أهل مصر؛ منهم مارية أم ولد النبي إبراهيم.
+الأقباط هم شعب مصر — منهم مريم، والدة ابن النبي إبراهيم.
 

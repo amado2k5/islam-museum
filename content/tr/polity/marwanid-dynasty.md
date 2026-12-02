@@ -2,18 +2,17 @@
 id: polity/marwanid-dynasty
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/polity/marwanid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/polity/marwanid-dynasty.md}
 ---
-
-## Özet
-Hamdan hanedanından sonra Diyarbakr'daki Kürt Mervan Devleti. İbn Haldun, onların Arap olmadığını açıklar. {cite:tarikh-ibn-khaldun-ibar p.1104}
+## Genel Bakış
+Diyarbakır'daki Kürtlerin Merwanî devleti, Hamdanilerden sonra. İbn Haldun, onların Arap olmadığını belirtir. {cite:tarikh-ibn-khaldun-ibar p.1104}
 
 ## Kuruluş
-Kürt Bad [[person/bad-al-kurdi|al-Hüseyin bin Duşak tarafından kurulmuş, Amed ve Diyarbakır'ı mağlup etmiştir. Daha sonra yeğeni Ebu Ali bin Mervan tahta geçti, Kifa kalesini ele geçirdi ve Diyarbakır'ın kontrolünü ele geçirdi. {cite:tarikh-ibn-khaldun-ibar p.1104}]]
+Kurucu tarafından [[person/bad-al-kurdi|Bad al-Kurdi]], el-Hüseyin bin Dishak, Amid ve Diyarbakır'ı mağlup etti. Ondan sonra yeğeni Ebu Ali ibn Mervan geldi; Kifa kalesini ele geçirdi ve Diyarbakır düzenini sürdürdü. {cite:tarikh-ibn-khaldun-ibar p.1104}
 
 ## Son
-Oğullarının yönetimi, Selçuklu devletlerinin yükselişiyle birlikte hükümdarlıkları sona erene kadar sürdü. {cite:tarikh-ibn-khaldun-ibar p.1104}
+Oğullarının yönetimi, Selçuklu devletlerinin yükselişiyle bağlantıları sona erene kadar devam etti. {cite:tarikh-ibn-khaldun-ibar p.1104}
 
 ## Burada bahsedilmeyenler
-Verilerde tarih yoktur; ek bir kaynak gerektirir.
+Verilerde tarih yoktur; ikinci bir kaynak gereklidir.

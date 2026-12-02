@@ -1,11 +1,12 @@
 ---
 id: place/ghuraq-yemen
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/ghuraq-yemen.md}
 ---
-## نبذة
-غرق موضع خرج إليه [[person/al-daam-ibn-ibrahim|الدعام]] من [[place/khiwan|خيوان]] وقد مضت من صفر سنة 286هـ أيام، حين عزم على ألا يقاتل الهادي {cite:sira-hadi-ila-al-haqq p.113}. ويرد الاسم في المطبوع بضبط «غُرَق» وفي نسخة «ص»، ولم يعلق المحقق على الموضع بشيء، ولذلك لا يُذكر له موقع ولا إحداثيات. انظر [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].
+## نظرة عامة
+غوراق هو المكان الذي يذهب إليه [[person/al-daam-ibn-ibrahim|الداعم]] انتقل من [[place/khiwan|خيوان]]، مرت أيام من صفر 286 ه عندما قرر عدم قتال الهادي. {cite:sira-hadi-ila-al-haqq p.113} يطبع الاسم بالحروف المتحركة "غوراق"؛ ولا يضيف المحرر أي حاشية عن المكان، لذا لا يتم إعطاء موقع أو إحداثيات. انظر [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].
 
 ## في معجم البلدان لياقوت
-يضبط ياقوت الاسم بضم الغين وفتح الراء على وزن زفر، ويقول إنه كأنه معدول عن غارق من الغرق في الماء، ويجوز أن يكون من اغترق الفرس الخيل إذا سبقها بعد أن خالطها. ثم يقول إن غرق مدينة باليمن لهمدان. {cite:mujam-al-buldan-sader-1995 4 p.195}
+يقال ياقوت للاسم بحرف دما في الحرف الأول وفتح على الحرف الثاني، على نمط الزفر، ويقول إنه يبدو شكلا متحول من غرق الحصان، أو ربما بسبب تفوق الحصان على الآخرين بعد اختلاط الحصان بهم. ثم يقول إن غرق مدينة في اليمن تابعة لحمدان. {cite:mujam-al-buldan-sader-1995 4 p.195}

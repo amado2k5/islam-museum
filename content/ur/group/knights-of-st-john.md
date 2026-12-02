@@ -2,10 +2,11 @@
 id: group/knights-of-st-john
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/knights-of-st-john.md}
 ---
 ## خلاصہ
-سینٹ جان کے فرسان، ابتدائی عثمانی عہد میں جزیرہ رودس پر مبنی صلیبی فوجی جماعت {cite:dawlat-uthmaniyya-salabi p. 164}۔
+ابتدائی عثمانی دور میں سینٹ جان کے نائٹس {cite:dawlat-uthmaniyya-salabi p. 164} یہ ایک صلیبی فوجی گروہ تھا جو روڈز جزیرے پر تعینات تھا۔
 
 ## قیمتی یرغمال
-صلابی نقل کرتا ہے کہ شہزادہ [[person/jem-sultan|جم]] اپنے بھائی [[person/bayazid-ii|بایزید ثانی]] سے شکستوں کے بعد ان کے پاس پناہ لیا؛ ان کے سردار سے ہوا معاہدہ بایزید کے دباؤ پر ٹوٹا اور جم ان کا قیدی بنا — ایسا یرغمال جس نے کبھی بایزید سے اور کبھی قاہرہ کے حامیوں سے مراعات کماییں — یہاں تک کہ انہوں نے اسے بڑی رقم پر پوپ [[person/innocent-viii|اینوسنٹ ہشتم]] کو بیچ دیا {cite:dawlat-uthmaniyya-salabi p. 164}۔
+منفی، [[person/jem-sultan|پرنس جم]] بایزید دوم کا بھائی [[person/bayazid-ii|جب میں ان سے شکست کھا گیا]] انہوں نے پناہ لی، بایزید کے دباؤ میں اپنے رہنماؤں کے ساتھ کیے گئے معاہدے کو منسوخ کیا، اور جم کو اپنے ساتھ قیدی بنا لیا۔ ان خطرناک یرغمالیوں کی بدولت، وہ کبھی کبھار بایزید سے مراعات حاصل کرتے تھے، اور کبھی قاہرہ میں جزید کے حامیوں سے، اور انہیں پوپ نے گرفتار کر لیا۔ [[person/innocent-viii|انوسنٹ ہشتم کے لیے]] انہوں نے اسے بڑی قیمت پر بیچا {cite:dawlat-uthmaniyya-salabi p. 164}.

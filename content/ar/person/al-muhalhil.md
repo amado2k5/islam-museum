@@ -1,13 +1,14 @@
 ---
 id: person/al-muhalhil
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-muhalhil.md}
 ---
-## موجز
-المهلهل عدي بن ربيعة التغلبي، يكنى أبا ليلى ويلقب «زير سالم»، وهو شاعر من [[group/banu-taghlib|بني تغلب]] وأخو [[person/kulayb-ibn-rabia|كليب بن ربيعة]]. يقول ابن الأثير إنه أبو ليلى أم عمرو بن كلثوم. {cite:kamil-ibn-al-athir p.392}
+## نظرة عامة
+المحلهل عدي بن ربيعة التغلبي، المعروف بالكونية أبو ليلى ولقب "سير سليم"، شاعر [[group/banu-taghlib|بني تغليب]] وأخ [[person/kulayb-ibn-rabia|كليب بن ربيعة]]. يقول ابن الأثير إنه كان والد ليلى، والدة عمرو بن كلثوم. {cite:kamil-ibn-al-athir p.392}
 
-## الثأر لكليب
-لما قتل [[person/jasas-ibn-murra|جساس بن مرة]] أخاه كليباً، طلب المهلهل بثأره. فدارت بينه وبين بكر حرب البسوس، وذكر ابن الأثير أنها دامت أربعين سنة. ويجعله ابن الأثير مثلاً عند العرب في طول الحرب وصبر الثأر. {cite:kamil-ibn-al-athir p.392}
+## الانتقام من كليب
+عندما [[person/jasas-ibn-murra|جاساس بن مرّة]] قتل أخاه كليب، فطلب المحهل الانتقام. اندلعت حرب الباسوس بينه وبين البكر، ويقول ابن الأثير إنها استمرت أربعين عاما. يجعله مثل بين العرب لطول الحرب وصبر الانتقام. {cite:kamil-ibn-al-athir p.392}
 
-ما لم يُذكر هنا: تاريخ ولادته ووفاته، وتحتاج إلى مصدر إضافي.
+تواريخ ميلاده ووفاته تحتاج إلى مصدر إضافي.

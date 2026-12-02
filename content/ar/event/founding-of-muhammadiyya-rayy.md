@@ -1,16 +1,17 @@
 ---
 id: event/founding-of-muhammadiyya-rayy
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/founding-of-muhammadiyya-rayy.md}
 ---
-## موجز
-يروي البلاذري أن [[person/al-mahdi|المهدي]] قدم [[place/rayy|الري]] في خلافة أبيه المنصور، فبنى المدينة التي يسكنها الناس اليوم، وسماها المحمدية. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+تقرير البلادوري يذكر أن [[person/al-mahdi|المهدي]] وصل إلى [[place/rayy|راي]] في خلافة والده المنصور، وبنى المدينة التي يعيش فيها الناس اليوم، وأطلق عليها اسم المحمدية. {cite:futuh-buldan-maarif-1407}
 
-## البناء
-جعل حولها خندقاً، وبنى مسجداً جامعاً أُجري على يدي [[person/ammar-ibn-abi-al-khasib|عمار بن أبي الخصيب]]، وكُتب اسمه على حائطه. وأرّخ البناء سنة 158هـ. {cite:futuh-buldan-maarif-1407}
+## المبنى
+وضع خندقا حوله، وبنى مسجدا جماعيا، نفذه بمساعدة [[person/ammar-ibn-abi-al-khasib|عمار بن أبي الخاصيب]]، وكان اسمه مكتوبا على جدارها. وقد أرخ المبنى إلى عام 158 ه. {cite:futuh-buldan-maarif-1407}
 
-أحاطها بفصيل من الآجر. ويدعو أهل الري المدينة الداخلة والفصيل المدينة الخارجة. {cite:futuh-buldan-maarif-1407}
+أحاطها بجدار من الطوب المحروق. يسمي شعب راي المدينة الداخلية والجدار الخارجي المدينة الخارجية. {cite:futuh-buldan-maarif-1407}
 
-## حصن الزنبدي
-كان حصن الزنبدي داخل المحمدية، فأمر المهدي بمرمّته ونزله، وهو مطل على المسجد الجامع ودار الإمارة. وكان المهدي في أول قدومه قد نزل قرية يقال لها السيروان. {cite:futuh-buldan-maarif-1407}
+## حصن الزنبادي
+كان حصن الزنبادي داخل المحمدية، وأمر المهدي بإصلاحه واستقر فيه؛ ويطل على المسجد الجماعي وبيت الحكومة. عند وصوله الأول، كان المهدي قد أقام في قرية تدعى السيروان. {cite:futuh-buldan-maarif-1407}

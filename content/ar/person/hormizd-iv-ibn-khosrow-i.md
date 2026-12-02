@@ -1,13 +1,15 @@
 ---
 id: person/hormizd-iv-ibn-khosrow-i
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hormizd-iv-ibn-khosrow-i.md}
 ---
-## موجز
-هرمز بن كسرى أنوشروان ملك من ملوك الفرس الساسانيين. ذكره الطبري تحت عنوان «ذكر ملك هرمز بن كسرى أنو شروان». {cite:tabari-tarikh-abu-al-fadl j.2 p.172}
 
-يروي الطبري في هذا الموضع ما قيل في سني ملكه وأخباره. يحتاج إلى مصدر إضافي لتفاصيل حكمه.
+## نظرة عامة
+هرمزد بن خسرو أنوشيروان، ملك الفرس الساسانيين. يذكره الطبري تحت عنوان "عهد هرمزد بن خسرو أنوشيروان". {cite:tabari-tarikh-abu-al-fadl j.2 p.172}
+
+في هذه المرحلة، يقدم الطبري ما قيل عن سنوات حكمه وشؤونه. تفاصيل حكومته تحتاج إلى مصدر إضافي.
 
 ## عند الدينوري
-يذكر [[person/abu-hanifa-al-dinawari|الدينوري]] أن أم هرمز بن كسرى كانت ابنة خاقان الترك، وأن عهد أبيه إليه كُتب وأودع عند الموبذ. {cite:akhbar-tiwal-amir p. 74} {cite:akhbar-tiwal-amir p. 75} ويروي من عدله أنه غرّم ابنه أبرويز لأن فرسه أفسد زرعاً. {cite:akhbar-tiwal-amir p. 77} {cite:akhbar-tiwal-amir p. 78} وفي السنة الحادية عشرة من ملكه أحاط به الأعداء: شاه الترك حتى هراة، وملك الروم يريد نصيبين. {cite:akhbar-tiwal-amir p. 78}
+[[person/abu-hanifa-al-dinawari|الدناواري]] يقول إن هرمزد ابن خسرو كان ابن ابنة الخاقان التركي، وأن تعيين والده له كتب ووضع لدى الكاهن الأكبر. {cite:akhbar-tiwal-amir p. 74} {cite:akhbar-tiwal-amir p. 75} كمثال على عدالته، يروي أن هرمزد غرم ابنه برويز لأن حصانه أضر بمحصول. {cite:akhbar-tiwal-amir p. 77} {cite:akhbar-tiwal-amir p. 78} في السنة الحادية عشرة من حكمه، حاصر عليه الأعداء: وصل الشاه التركي إلى هرات وتقدم الإمبراطور الروماني نحو نسيبيس. {cite:akhbar-tiwal-amir p. 78}

@@ -1,17 +1,18 @@
 ---
 id: person/al-junayd-ibn-abd-al-rahman
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-junayd-ibn-abd-al-rahman.md}
 ---
-## موجز
-الجنيد بن عبد الرحمن المري والٍ أموي ولاه هشام خراسان سنة 112هـ، فحارب الترك وكانت له مغازٍ. توفي بمرو. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+الجنيد بن عبد الرحمن المرري، حاكم أموي عينه هشام على خراسان عام 112 ه. قاتل الأتراك وشن حملات. توفي في مرو. {cite:futuh-buldan-maarif-1407}
 
-## ولاية خراسان
-يذكر البلاذري أن طلائع الجنيد أخذت ابن خاقان وهو سكران يتصيد، فبعث به إلى هشام. وأمدّه هشام بعشرين ألفاً وثلاثين ألف قناة وثلاثين ألف ترس، وفرض لخمسة عشر ألفاً. {cite:futuh-buldan-maarif-1407}
+## حكمه على خراسان
+يقول البلذوري إن طليعة الجنيد أسرت ابن خاقان وهو مخمور ويصطاد، فأرسله إلى هشام. أرسل له هشام عشرين ألف رجل، وثلاثين ألف رمح وثلاثين ألف درع، وخصص أجرا بخمسة عشر ألفا. {cite:futuh-buldan-maarif-1407}
 
-## في ولايته
-تذكر الرواية أن دعاة بني هاشم انتشروا في ولايته، وأنه ردّ نواحي طخارستان إلى الصلح بعد أن نقضتها. {cite:futuh-buldan-maarif-1407}
+## في فترة حكمه
+يقول التقرير إن دعاة بني هاشم انتشروا خلال فترة حكمه، وأنه أعاد مناطق توخارستان إلى السلام بعد أن كسروها. {cite:futuh-buldan-maarif-1407}
 
 ## ملاحظات للباحثين
-- لا تذكر بيانات الصفحة رقم صفحة محدداً؛ يحتاج إلى مراجعة النص الأصلي.
+- لا تعطي بيانات هذه الصفحة رقم صفحة محدد؛ يجب الرجوع إلى النص الأصلي.

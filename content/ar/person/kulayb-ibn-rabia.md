@@ -1,14 +1,16 @@
 ---
 id: person/kulayb-ibn-rabia
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/kulayb-ibn-rabia.md}
 ---
-## موجز
-كليب بن ربيعة التغلبي، من [[group/banu-taghlib|بني تغلب]]، اسمه وائل بن ربيعة. {cite:kamil-ibn-al-athir p.390-392}
+
+## نظرة عامة
+كليب بن ربيع التغلبي، من [[group/banu-taghlib|بني تغليب]]. كان اسمه وائل بن الربيعة. {cite:kamil-ibn-al-athir p.390-392}
 
 ## لقبه ومكانته
-لُقّب كليباً لأنه كان يأخذ معه جرو كلب يضربه فيلقيه في الروضة التي تعجبه، فلا يقربها أحد. تحوّل إليه لواء ربيعة، ولم تجتمع معدّ إلا على ثلاثة هو ثالثهم. وكان قائد معدّ يوم خزاز ففضّ جموع اليمن. {cite:kamil-ibn-al-athir p.390-392}
+كان يدعى كليب لأنه كان يأخذ معه جروا كلبا، كان يضربه ويرميه في أي مرج يرضيه، حتى لا يقترب منه أحد. انتقلت راية ربيعة إليه، ولم يجتمع مدار إلا تحت ثلاثة رجال كان هو الثالث منهم. كان قائد المدار في يوم الخزاز، عندما كسر جيوش اليمن. {cite:kamil-ibn-al-athir p.390-392}
 
-## مقتله
-دخله زهو وبغي حتى كان يحمي مواقع السحاب. وقتله جساس بن مرة الشيباني حين رمى ضرع ناقة جاره الجرمي، فكانت حرب البسوس. وهو أخو [[person/al-muhalhil|المهلهل]]. {cite:kamil-ibn-al-athir p.390-392}
+## وفاته
+امتلأ بالكبرياء والطغيان حتى حرس أماكن الغيوم. قتل على يد جساس بن مرى الشيباني عندما أطلق النار على ضرع جملة جارته من الجورم، مما أدى إلى حرب الباسوس. كان أخا ل [[person/al-muhalhil|المحلهيل]]. {cite:kamil-ibn-al-athir p.390-392}

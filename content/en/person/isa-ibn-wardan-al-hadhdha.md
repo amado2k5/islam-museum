@@ -1,13 +1,14 @@
 ---
 id: person/isa-ibn-wardan-al-hadhdha
 lang: en
-source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/isa-ibn-wardan-al-hadhdha.md}
 ---
-## Overview
+## Summary
 
-Abu al-Harith 'Isa ibn Wardan al-Madani al-Hadhdha' is one of the two transmitters of the reading of [[person/abu-jafar-al-qari|Abu Ja'far]], with [[person/sulayman-ibn-jammaz|Ibn Jammaz]]. He died around 160 AH. {cite:nashr-dahman-damascus-1345-v1 p. 189}
+Abu al-Harith Isa ibn Wardan al-Madani al-Hadha' is one of the narrators [[person/abu-jafar-al-qari|in Abu Ja'far's recitation]] together [[person/sulayman-ibn-jammaz|Ibn Jamaz]]. He died around the year 160 AH. {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
-## His standing
+## Its status
 
-Ibn al-Jazari calls him a reader of the first rank, exact in the reading and a verifier, one of the early companions of [[person/nafi-al-madani|Nafi']] and of Abu Ja'far's students in the reading. {cite:nashr-dahman-damascus-1345-v1 p. 189} He read on Abu Ja'far. {cite:nashr-dahman-damascus-1345-v1 p. 188} Isma'il ibn Ja'far al-Ansari read on him and on Sulayman ibn Jammaz, and al-Kisa'i narrated letters of the reading from Isma'il. {cite:nashr-dahman-damascus-1345-v1 p. 183}
+Ibn al-Jazari said that he was an expert in reading, a teacher and a proper teacher, one of the early companions [[person/nafi-al-madani|Snoop Dogg.]] and among the companions Abu Ja'far in the recitation. {cite:nashr-dahman-damascus-1345-v1 p. 189} He recited to Abu Ja'far. {cite:nashr-dahman-damascus-1345-v1 p. 188} He recited to Abu Ja'far and Sulayman ibn Jammaz Ismail ibn Ja'far al-Ansari, and from Isma'il, al-Kisai narrated the surahs he recited from. {cite:nashr-dahman-damascus-1345-v1 p. 183}

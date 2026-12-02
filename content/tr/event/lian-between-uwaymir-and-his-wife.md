@@ -2,15 +2,15 @@
 id: event/lian-between-uwaymir-and-his-wife
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/lian-between-uwaymir-and-his-wife.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/lian-between-uwaymir-and-his-wife.md}
 ---
 
 ## Özet
-Lanet, Peygamber Tabuk'tan 9 Hicri yılında {cite:mubarakpuri-raheeq ص439} [[person/uwaymir-al-ajlani|) geldikten sonra Uwaymir al-Ajlani]] ile karısı arasında gerçekleşti.
+Karşılıklı lanet bölümü (Lian) ise [[person/uwaymir-al-ajlani|Ouimir Al-Ajlani]] Ve karısı, Peygamber'in 9 Hicri yılında Tabuk'tan dönüşünden sonra {cite:mubarakpuri-raheeq p. 439}.
 
-## Olayın haberi
-Uveymir karısını attı ve Peygamber, Kur'an'da En-Nur suresinde belirtilen yeminleri bize vurdu, sonra onları ayırdı; bu, li'an {cite:mubarakpuri-raheeq ص439} hükmünün uygulanmasının en erken örneklerinden biriydi.
+## Hesap
+Owaimir eşini suçladı ve ikisi, Kur'an'ın En-Nur Suresinde belirtilen usule göre Peygamber'in önünde karşılıklı yemin etti; sonra ayrıldılar — kanunsuzların yönetiminin en erken uygulamalarından biri. {cite:mubarakpuri-raheeq p. 439}.
 
 ## Genç ziyaretçiler için
-Bir adam karısını Peygamber'in önünde suçladı, bu yüzden aralarında Kur'an'da belirlenen li'an (li'an) hükmünü kurdu ve kimseye haksızlık etmeden onları ayırdı.
+Bir adam, Peygamber'in önünde karısını suçladı; Peygamber, aralarında Kur'an'da belirtilen yumuşak prosedürleri uygulayan ve sonra ikisine de zarar vermeden onları ayıran bir şey oldu.

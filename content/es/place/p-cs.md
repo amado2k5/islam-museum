@@ -2,11 +2,11 @@
 id: place/p-cs
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/place/p-cs.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/p-cs.md}
 ---
-## Visión general
-Pécs es una ciudad de Hungría, y esta página se atiene a lo que registra el gazetteer alemán.
+## Resumen
+Píc es una ciudad de Hungría, y esta página se basa en lo que figura en el índice alemán.
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán (n.º 2061685) registra este lugar con el nombre preferido «Pécs» [húngaro], tipificado como lugar poblado; su superior en la jerarquía es «Baranya». Otros nombres incluyen «Fünfkirchen» [alemán]; «Sopianae» [latín]; «Quinque Ecclesiae» [latín]. Lleva los identificadores GeoNames 3046526, GND 4071499-8. {cite:idai-gazetteer 2061685}
+En el catálogo del Instituto Arqueológico Alemán, este lugar figura bajo el número 2061685, y su nombre preferido es 'Pécs' [húngaro]; lo que lo clasifica como un sitio bien conocido; en la serie, se llama 'Baranya'. Otros nombres incluyen 'Fünfkirchen' [alemán], 'Sopianae' [latín] y 'Quinque Ecclesiae' [latín]. Sus registros llevan los siguientes identificadores: Geomas 3046526, Catálogo Nacional Alemán (GND) 4071499-8. {cite:idai-gazetteer 2061685}

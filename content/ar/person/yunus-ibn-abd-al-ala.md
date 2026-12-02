@@ -1,13 +1,14 @@
 ---
 id: person/yunus-ibn-abd-al-ala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yunus-ibn-abd-al-ala.md}
 ---
-## موجز
-يونس بن عبد الأعلى الصدفي من أصحاب الشافعي ورواة مذهبه بمصر. توفي بها سنة 264هـ وهو ابن اثنتين وتسعين سنة. {cite:muruj-al-dhahab p.577}
+## نظرة عامة
+يونس بن عبد العلاء الصدافي، أحد صحابة الشافعي وناقلي مدرسته في مصر. توفي هناك في عام 264 ه عن عمر يناهز اثنين وتسعين عاما {cite:muruj-al-dhahab p.577}.
 
-وذكر الشيرازي أنه مات في السنة التي مات فيها المزني. {cite:tabaqat-fuqaha-abbas-1981}
+يذكر الشيرازي أنه توفي في السنة التي توفي فيها الموزاني {cite:tabaqat-fuqaha-abbas-1981}.
 
-## شيخ الطبري بمصر
-يعرّفه أحمد خالد بابكر بأنه يونس بن عبد الأعلى بن موسى بن ميسرة الصدفي المصري، الفقيه المقرئ، صاحب الشافعي وتلميذ ابن وهب وابن عيينة ⁦(ت 264هـ)⁩، ويذكر أن [[person/al-tabari|الطبري]] أخذ عنه بمصر رواية ورش عن نافع وفقه مالك. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.31} ومن طريقه كان الطبري يروي قراءة نافع برواية ورش، وهي الرواية التي حرص [[person/ibn-mujahid|ابن مجاهد]] على أن يسمعها منه منفردًا. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.33}
+## معلم الطباري في مصر
+يحدد أحمد خالد بابكر أنه يونس بن عبد العلاء بن موسى بن ميسارة الصدافي المصري، فقيه وقاري، ورفيق الشافعي وتلميذ ابن وهب وابن عينة ⁦(توفي 264ه ه)⁩، ويقول: [[person/al-tabari|الطبري]] وأخذت منه في مصر نقل ورش لقراءة نافي والشريعة المالكية. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.31} ومن خلاله نقل الطبري قراءة نافي في نسخة وارش، وهي الرسالة [[person/ibn-mujahid|ابن مجاهد]] كان متحمسا لسماع أخباره بمفرده. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.33}

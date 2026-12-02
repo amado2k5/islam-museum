@@ -1,15 +1,16 @@
 ---
 id: work/qasidat-banat-suad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/qasidat-banat-suad.md}
 ---
 
 ## موجز
-قصيدة [[person/kab-ibn-zuhayr|كعب بن زهير]] المشهورة «بانت سعاد فقلبي اليوم متبول»، أنشدها بين يدي النبي معتذراً ومداحاً فصارت تُعرف بالبردة {cite:mubarakpuri-raheeq ص446-447}.
+[[person/kab-ibn-zuhayr|كعب بن زهير]] القصيدة الشهيرة "سعاد رحل، وقلبي اليوم مريض بالحب"، والتي تلاوها أمام النبي عذرا ومسبحا — وأصبحت تعرف باسم البردا {cite:mubarakpuri-raheeq pp. 446-447}.
 
-## خبر القصيدة
-أنشد كعب القصيدة للنبي في المسجد بعد أن أعلن إسلامه وطلب الأمان {cite:mubarakpuri-raheeq ص446-447}. واعتذر فيها من هجائه السابق ومدح فيها النبي فوصفه بأنه «نور يستضاء به ومهنّد من سيوف الله مسلول» {cite:mubarakpuri-raheeq ص447}. ومدح فيها المهاجرين من قريش، وعرّض بالأنصار لاستئذان أحدهم في ضرب عنقه، ثم تدارك أمرهم بعد إسلامه بقصيدة في مدحهم {cite:mubarakpuri-raheeq ص447}.
+## سرد القصيدة
+تلاوه كعب للنبي في المسجد بعد إعلان الإسلام وطلبا الأمان {cite:mubarakpuri-raheeq pp. 446-447}. وفيه برر سخرية سابقا من النبي، واصفا إياه بأنه "نور يطلب من خلاله الهداية، وسيف هندي مسحوب من سيوف الله" {cite:mubarakpuri-raheeq p. 447}. فيها أشاد بالمهاجرين في قريش وألمح إلى الأنصار — لأن أحدهم طلب الإذن ليضرب عنقه — ثم أصالح معهم بعد إسلامه في قصيدة مدح {cite:mubarakpuri-raheeq p. 447}.
 
-## للزوار الصغار
-قصيدة طويلة جميلة قالها شاعر مشهور يعتذر فيها للنبي ويمدحه، وصارت من أشهر قصائد العرب.
+## للزوار الشباب
+قصيدة طويلة وجميلة لشاعر مشهور، يعتذر للنبي ويثني عليه؛ وأصبحت واحدة من أشهر قصائد العرب.

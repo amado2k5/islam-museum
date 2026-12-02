@@ -1,11 +1,12 @@
 ---
 id: place/belgrade
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/belgrade.md}
 ---
-## موجز
-بلغراد مدينة حصينة على ملتقى السافا بالدانوب، ويسجل المتحف موضعها عند خط عرض 44.804 وخط طول 20.465. {cite:geonames-gazetteer} وفي سجلات المتحف حصار محمد الفاتح لها سنة 1456م، وصمودها، وهو مفصل في [[event/siege-of-belgrade-1456|حصار بلغراد سنة 1456]]، وفيها كذلك أحداث حصار وفتح لاحقة تنظر في بطاقاتها. ولم يُقرأ لهذه الصفحة مصدر عن المدينة نفسها غير ما في تلك البطاقات.
+## نظرة عامة
+بلغراد هي مدينة حصون عند ملتقى نهر سافا والدانوب؛ يضعها المتحف عند 44.804 درجة شمالا و20.465 درجة شرقا. {cite:geonames-gazetteer} تشمل سجلات المتحف حصار محمد الثاني له في عام 1456، والذي صمدت المدينة عليه في البطاقة [[event/siege-of-belgrade-1456|حصار بلغراد، 1456]]; الحصارات والاستيلاء اللاحقة لها بطاقات خاصة بها. لم يقرأ أي مصدر عن المدينة نفسها لهذه الصفحة سوى ما تشير إليه تلك البطاقات.
 
 ## في نوميسما
-يربط فهرس نوميسما للعملات هذا المدخل بالمفهوم «belgrade»؛ ولا يذكر في نقطة بياناته سكة ولا نوعًا يسميه جهةً مصدرةً أو سلطةً أو دار سك أو إقليمًا، فهو مفهوم مدرج في المفردات فقط. {cite:nomisma belgrade}
+تربط مفردات نوميسما النقودية هذا الإدخال بمفهوم «بلغراد»؛ لا توجد عملة أو نوع عملة في نهايتها تسميها المصدر أو السلطة أو دار السك أو المنطقة، لذا فهي مفهوم مفردات فقط. {cite:nomisma belgrade}

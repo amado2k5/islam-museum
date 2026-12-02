@@ -2,11 +2,14 @@
 id: person/ala-al-dawla-ibn-kakuya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ala-al-dawla-ibn-kakuya.md}
 ---
-## خلاصہ
-علاء الدولہ بن کاکویہ اصفہان پر دیلم کے بادشاہ تھے، اور [[polity/kakuyid-dynasty|کاکویہ سلطنت]] کے حکمرانوں میں شمار ہوتے ہیں {cite:tarikh-ibn-khaldun-ibar}۔
+## جائزہ
+علاء الدولة ابن کاکویا، جو اصفہان کے دیلمی رہنما تھے اور ان میں سے ایک رہنما تھے [[polity/kakuyid-dynasty|کاکویڈے ریاست]]. {cite:tarikh-ibn-khaldun-ibar}
 
-انہوں نے سلطان محمود بن سبکتگین کی اطاعت کی اور 420ھ میں ان کے لیے خطبہ پڑھا۔ پھر مسعود بن محمود اصفہان کی طرف آئے اور اس پر قبضہ کر لیا، اور وہاں اپنے بعض ساتھیوں کو نائب بنایا۔ تو اہلِ شہر نے ان کے عامل کے خلاف بغاوت کی اور اسے قتل کر دیا {cite:tarikh-ibn-khaldun-ibar}۔
+## ان کا دور حکومت
+انہوں نے سلطان محمود ابن سبکٹیکن کی اطاعت کی، اور انہیں سن 420 ہجری میں وعظ دیا گیا۔ پھر مسعود ابن محمود اصفہان آئے اور اسے قبضے میں لے لیا، اپنے کچھ ساتھیوں کو اس پر حکمرانی کے لیے چھوڑ دیا، تو ان کے لوگوں نے ایک پراکسی کے خلاف خودکشی کی اور انہیں قتل کر دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ابن خلدون کے مطابق 429ھ میں جب غز نے ری پر یورش کی تو وہ ری کے امیر تھے، اور غز نے لوٹ مار اور قتل میں حد سے تجاوز کیا {cite:tarikh-ibn-khaldun-ibar}۔
+## رائے میں
+وہ 429 ہجری میں رائع کے امیر تھے جب غوز نے ان پر حملہ کیا، اور ابن خلدون کے مطابق انہوں نے لوٹ مار اور قتل میں زیادتی کی۔ {cite:tarikh-ibn-khaldun-ibar}

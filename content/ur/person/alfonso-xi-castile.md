@@ -2,11 +2,13 @@
 id: person/alfonso-xi-castile
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/alfonso-xi-castile.md}
 ---
-## خلاصہ
-ادفنش قشتالہ کے بادشاہ تھے، جنہیں مغربی مؤرخین «الطاغیہ» کہتے ہیں۔ میوزیم کے ڈیٹا کے مطابق وہ الفونسو یازدہم ہیں۔ وہ [[event/battle-of-tarifa-741|جنگِ طریف]] میں شریک تھے {cite:tarikh-ibn-khaldun-ibar}۔
+## جائزہ
+الفونسو، کاسٹائل کا بادشاہ، جسے مغرب کے مورخین "ظالم" کہتے ہیں، جو میوزیم کے اعداد و شمار کے مطابق الفونسو گیارہویں ہے۔ شرکت کی [[event/battle-of-tarifa-741|تورایفہ کی جنگ]]. {cite:tarikh-ibn-khaldun-ibar}
 
-ابن خلدون بیان کرتے ہیں کہ وہ طریف کی جنگ میں سلطان ابو الحسن مرینی کے مقابل ہوئے۔ ان کے بحری بیڑے نے آبنائے زقاق پر غلبہ پایا اور مسلمانوں کی چھاؤنی کی رسد کاٹ دی {cite:tarikh-ibn-khaldun-ibar}۔
+## ابن خلدون کا ناول
+ابن خلدون روایت کرتے ہیں کہ انہوں نے سلطان ابو الحسن المرینی سے طریفہ کی جنگ میں ملاقات کی۔ ان کے بیڑے نے جبل الطارق کی تنگی پر قبضہ کیا اور مسلم کیمپ سے رسد منقطع کر دی۔ {cite:tarikh-ibn-khaldun-ibar}
 
-عیسائی قومیں ان کے گرد جمع ہو گئیں، اور پرتگال کے بادشاہ نے ان کی حمایت کی۔ انہوں نے طریف کی طرف گھات لگانے والا لشکر بھیجا، اور جب جنگ چھڑ گئی تو 741ھ میں مغرب اور اندلس کی چھاؤنی شکست کھا گئی، اور انہوں نے سلطان کی حرم کی خواتین اور ان کے خزانے پر قبضہ کر لیا {cite:tarikh-ibn-khaldun-ibar}۔
+عیسائی قوموں نے اس کے گرد اتحاد کیا، اور پرتگال کے بادشاہ نے اس کی حمایت کی۔ اس نے ترائیفہ پر گھات لگا کر حملہ کیا، اور جب لڑائی شروع ہوئی تو اس نے 741 ہجری میں مراکش اور الاندلس کے کیمپ کو شکست دی اور سلطان کی کنیزیاں اور خزانے قبضے میں لے لیے۔ {cite:tarikh-ibn-khaldun-ibar}

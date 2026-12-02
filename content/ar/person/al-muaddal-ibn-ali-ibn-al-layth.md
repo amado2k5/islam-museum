@@ -1,16 +1,17 @@
 ---
 id: person/al-muaddal-ibn-ali-ibn-al-layth
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/al-muaddal-ibn-ali-ibn-al-layth.md}
 ---
 ## موجز
-المعدل بن علي بن الليث الصفار آخر أمراء الصفاريين على سجستان {cite:kamil-ibn-al-athir p. 47}.
+المعدل بن علي بن الليث الصفار، آخر حكام الصفاريين على سيجستان {cite:kamil-ibn-al-athir p. 47}.
 
-## الأسر
-حاصره الجيش الساماني بقيادة الحسين بن علي المروروذي سنة 298هـ، فصالحه واستأمن له. وأخذه معه أسيراً إلى بخارى {cite:kamil-ibn-al-athir p. 47}.
+## العائلة
+حاصر من قبل جيش السامانيين بقيادة الحسين بن علي المعروفي في عام 298 ه، وأبرم معه السلام وضمن سلامته. أخذه معهم كأسير إلى بخارى {cite:kamil-ibn-al-athir p. 47}.
 
-أمر الأمير أحمد بن إسماعيل بحمله وسبكري إلى بغداد، فأُدخلا مشهورين على فيلين {cite:kamil-ibn-al-athir p. 47}.
+أمر الأمير أحمد بن إسماعيل بنقل وإخفاء السفن إلى بغداد، حيث سمح لها بزيارة ملكيتين مشهورتين {cite:kamil-ibn-al-athir p. 47}.
 
 ## ملاحظات للباحثين
-- مصدر واحد هو الكامل لابن الأثير، ويحتاج إلى مصدر إضافي.
+- أحد المصادر هو "الكميل" لابن الأثير، وهناك حاجة إلى مصادر إضافية.

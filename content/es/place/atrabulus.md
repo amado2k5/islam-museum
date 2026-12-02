@@ -2,11 +2,11 @@
 id: place/atrabulus
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/atrabulus.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/atrabulus.md}
 ---
-## Visión general
-Trípoli: una de las ciudades del Magreb, en el mar, a nueve días de Ifriqiya, según al-Baladhuri. {cite:futuh-buldan-maarif-1407 p.316}
+## Resumen
+Trípoli es una ciudad de Marruecos situada junto al mar, a nueve días de distancia de Ifriqiya, según Al-Baladhuri. {cite:futuh-buldan-maarif-1407 p.316}
 
 ## La conquista
-Al-Baladhuri relata que [[person/amr-ibn-al-as|Amr ibn al-As]] se presentó ante ella en el año 22 H, fue combatido y luego la conquistó por la fuerza. Tomó allí muchas cargas de brocado, que vendió y cuyo precio repartió entre los musulmanes. Se relata que [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] le prohibió marchar sobre Ifriqiya. Hay un relato de ello en [[event/conquest-of-tripoli-libya|la conquista de Trípoli]]. {cite:futuh-buldan-maarif-1407 p.316}
+Al-Baladhuri menciona que [[person/amr-ibn-al-as|Amr ibn al-As]] se estableció allí en el año veintidós, fue asesinado y luego conquistado por la fuerza. Obligó a transportar muchas cargas pesadas con abundante petróleo, las vendió y dividió el precio entre los musulmanes. También informó que [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] prohibiéndole viajar a Ifriqiya. Esto también es noticia [[event/conquest-of-tripoli-libya|sobre la conquista de Trípoli]]. {cite:futuh-buldan-maarif-1407 p.316}

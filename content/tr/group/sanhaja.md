@@ -2,13 +2,13 @@
 id: group/sanhaja
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/sanhaja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/group/sanhaja.md}
 ---
-## Özet
-Sanhaja, İbn Haldun'a göre Lamta ve Hawara ile birlikte üç Berberi ulusunun en büyüğünden biridir. [[group/berbers|Berberiler]] arasındadır. Anavatanı çöl ve dağlarıdır. {cite:tarikh-ibn-khaldun-ibar p.1645}
+## Genel Bakış
+İbn Haldun'a göre, Senhaja, Lamta ve Hawara ile birlikte üç en büyük Berberi halkından biridir. Onlar arasında yer alır [[group/berbers|Berberiler]]. Anavatanı çöl ve dağlarıdır. {cite:tarikh-ibn-khaldun-ibar p.1645}
 
-## karınları
-Bunlar arasında Maskeli kabileler vardır: Almoravid devletinin hükümdarları olan Lamtuna, Jadala ve Masaufa kabileleri. Bunlar arasında Ifriqiya ve Kale kralları olan Ziri ve Hammad aileleri de vardır. Çöldeki kalıntılarının İbn Haldun dönemine kadar orijinal hallerinde kaldığı belirtilmiştir. {cite:tarikh-ibn-khaldun-ibar p.1657}
+## Şubeleri
+Bunlar arasında, Almoravid devletine mensup olan Lamtuna, Jadala ve Soufa kabileleri vardı. Bunlar arasında Ifriqiya ve Qala'a kralları Banu Ziri ve Banu Hammad da vardı. İbn Haldun, çöldeki kalıntılarının kendi zamanına kadar orijinal hallerinde kaldığını söyler. {cite:tarikh-ibn-khaldun-ibar p.1657}
 
-Metuna [[group/lamtuna|ve]] Masoufa [[group/masufa|'ya bakın]].
+bak [[group/lamtuna|Lamtuna]] و [[group/masufa|giyinmiş]].

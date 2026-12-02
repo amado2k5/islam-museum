@@ -2,11 +2,15 @@
 id: person/murad-v-uthmani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/murad-v-uthmani.md}
 ---
-## خلاصہ
-سلطان مراد پنجم، [[person/abd-al-majid-i-uthmani|عبد المجید اول]] کے بیٹے، 25 رجب 1256ھ ⁦(1840ء)⁩ کو پیدا ہوئے۔ اپنے چچا [[person/abd-al-aziz-uthmani|عبد العزیز]] کی معزولی کے بعد 7 جمادی الاولیٰ 1293ھ کو خلافت سنبھالی، اور ان کی حکومت صرف تریانوے دن رہی۔ {cite:dawlat-uthmaniyya-salabi p. 395}
 
-صلابی انہیں ذہین اور ترکی و مغربی دونوں ثقافتوں سے آشنا بتاتے ہیں، انہوں نے یورپ کا سفر کیا اور آئینی حکومت کے حامی تھے۔ وہ بیان کرتے ہیں کہ اپنے چچا کی معزولی کی رات انہیں اعصابی بے چینی لاحق ہو گئی، تو 1876ء میں شیخ الاسلام کے فتوے سے ان کی معزولی کا اعلان کیا گیا۔ {cite:dawlat-uthmaniyya-salabi p. 395}
+## جائزہ
+سلطان مراد پنجم، بیٹے [[person/abd-al-majid-i-uthmani|عبدالمجید اول]] وہ 25 رجب 1256 ہجری ⁦(1840 عیسوی)⁩ کو پیدا ہوئے۔ انہوں نے 7 جمادہ العلا 1293 ہجری کو اپنے چچا کے بعد خلافت میں شمولیت اختیار کی [[person/abd-al-aziz-uthmani|عبد ال، عزیز]] انہیں معزول کر دیا گیا، لیکن ان کی حکومت صرف تینانوے دن تک قائم رہی۔ {cite:dawlat-uthmaniyya-salabi p. 395}
 
-صلابی کے مطابق معزولی کے بعد وہ صحت یاب ہو گئے اور باقی زندگی جراغان محل میں گزاری، یہاں تک کہ تقریباً چونسठ سال کی عمر میں وفات پائی۔ عجائب گھر کے ڈیٹا میں ان کا سنِ وفات تخمینی ہے ⁦(تقریباً 1904ء)⁩۔ {cite:dawlat-uthmaniyya-salabi p. 395}
+## شخصیت اور برطرفی
+الپاسیو انہیں ترکی اور مغربی ثقافت میں ذہین اور مہذب قرار دیتے ہیں، یورپ گئے اور آئین کی طرف مائل تھے۔ وہ کہتے ہیں کہ ان کے چچا کو برطرف ہونے کی رات کے بعد انہیں ذہنی دباؤ کا سامنا کرنا پڑا، اور شیخ الاسلام نے 1876 عیسوی میں فتویٰ کے ذریعے ان کی برطرفی کا اعلان کیا۔ {cite:dawlat-uthmaniyya-salabi p. 395}
+
+## اس کے بعد
+وہ معزول ہونے کے بعد صحت یاب ہوئے اور اپنی باقی زندگی کرایان محل میں گزاری یہاں تک کہ تقریبا چونسٹھ سال کی عمر میں وفات پا گئے۔ اعداد و شمار کے مطابق ان کی وفات کا سال تقریبا ⁦(تقریبا 1904 عیسوی)⁩ ہے۔ {cite:dawlat-uthmaniyya-salabi p. 395}

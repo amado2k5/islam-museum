@@ -1,16 +1,17 @@
 ---
 id: person/al-hasan-al-askari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-hasan-al-askari.md}
 ---
-## موجز
+## نظرة عامة
 أبو محمد الحسن بن علي بن محمد بن علي بن موسى بن جعفر. {cite:muruj-al-dhahab p.571-572}
 
 ## وفاته
-قُبض بسامراء سنة 260هـ في خلافة المعتمد، وهو ابن تسع وعشرين سنة. {cite:muruj-al-dhahab p.571-572}
+توفي في سامراء عام 260 ه في خلافة المعتمي، عن عمر يناهز التاسعة والعشرين. {cite:muruj-al-dhahab p.571-572}
 
-## في روايات الإمامية
-يقول المسعودي إنه عند القطعية من الإمامية، وهم جمهور الشيعة، أبو المهدي المنتظر. وافترقت هذه الجماعة بعد وفاته في أمر المنتظر من آل النبي على عشرين فرقة. {cite:muruj-al-dhahab p.571-572}
+## في تقارير الإمامي
+يقول المسعودي إنه وفقا للقطية بين الإماميين، وهم غالبية الشيعة، كان والد المهدي المنتظر. بعد وفاته، انقسمت هذه المجموعة حول مسألة أحد أفراد عائلة النبي المنتظر إلى عشرين طائفة. {cite:muruj-al-dhahab p.571-572}
 
-هذا الموجز يعرض رواية مصدر واحد عن رأي الإمامية؛ ويحتاج إلى مصدر إضافي، وإلى عرض رأي أهل السنة والرأي الأكاديمي.
+يقدم هذا الملخص تقرير مصدر واحد عن آراء الإماميين. يحتاج إلى مصدر إضافي، ويجب أيضا عرض وجهة نظر السنة والرأي الأكاديمي.

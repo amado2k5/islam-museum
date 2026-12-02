@@ -1,11 +1,12 @@
 ---
 id: person/nur-al-din-arslan-shah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/nur-al-din-arslan-shah.md}
 ---
 ## موجز
-أبو الحارث أرسلان شاه بن عز الدين مسعود بن قطب الدين مودود بن عماد الدين زنكي، صاحب الموصل الملقب الملك العادل نور الدين؛ ملك الموصل بعد وفاة أبيه وكان ملكاً نبيهاً عارفاً بالأمور. {cite:wafayat-ayan}
+أبو الحارث أرسلان شاه بن عز الدين مسعود بن قطب الدين مودود بن عماد الدين زنغي، حاكم الموصل، الملقب بالملك العادل نور الدين؛ أصبح ملك الموصل بعد وفاة والده وكان والد النبي وصه، وكان ملما بالأعمال التجارية. {cite:wafayat-ayan}
 
-## مذهبه ومدرسته
-انتقل إلى مذهب الشافعي ولم يكن في بيته شافعي سواه، وبنى مدرسة للشافعية بالموصل قل أن توجد مدرسة في حسنها؛ وخلف ولدين هما الملك القاهر عز الدين مسعود والملك المنصور عماد الدين زنكي. {cite:wafayat-ayan}
+## العقيدة والمدرسة
+اعتنق المدرسة الشافعية، ولم يكن هناك شافعي في بيته سوى نفسه. بنى مدرسة الشافعي في الموصل، وهي مدرسة قليلة الجمال؛ ترك وراءه ولدين: الملك القاهر عز الدين مسعود والملك منصور عماد الدين زنجي. {cite:wafayat-ayan}

@@ -2,13 +2,14 @@
 id: group/jafari-madhhab
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/jafari-madhhab.md}
 ---
 
-## موجز
-جعفری مذہب اثنا عشری فقہ کا مکتب ہے جو جعفر صادق سے منسوب ہے؛ کتبِ ملل اسے امامیہ کے اندر زیربحث لاتی ہیں اور علمی مطالعہ اسے اثنا عشری فقہ پیش کرتا ہے {cite:milal-nihal-shahrastani} {cite:momen-1985}۔
+## جائزہ
+جعفری مکتبہ فکر بارہ عشری فقہ ہے جو جعفر الصادق سے شروع ہوتا ہے؛ یہ امامی مکتب کے اندر جدتوں میں زیر بحث آتا ہے اور علمی مطالعات میں اسے بارہ عشری فقہ کے طور پر پیش کرتا ہے {cite:milal-nihal-shahrastani} {cite:momen-1985}.
 
-## نقطہ ہائے نظر
-- **سنی درجہ بندی:** کتبِ ملل امامیہ اور اس کی شاخوں — جن میں جعفر پر رکنے والے بھی ہیں — امت کے فرقوں میں شمار کرتی ہیں {cite:milal-nihal-shahrastani}۔
-- **علمی نقطہ نظر:** اثنا عشری فقہ کا مکتب جس کے اپنے اصول اور قواعدِ اجماع ہیں {cite:momen-1985}۔
-- **اثنا عشری نقطہ نظر:** اہلِ بیت کے مکتب کی فقہ جو باقر اور جعفر صادق سے مروی ہے {cite:momen-1985}۔
+## نقطہ نظر
+- **سنی درجہ بندی:** امامی بدعتیں اور ان کی شاخیں—جن میں وہ بھی شامل ہیں جو جعفر میں رکیں—معاشرے کے فرقوں میں شامل ہیں {cite:milal-nihal-shahrastani}.
+- **علمی:** بارہویں شیعہ ازت کا فقہی مکتبہ اپنے اصول بنیاد پرستی اور اتفاق رائے کے ساتھ {cite:momen-1985}.
+- **بارہ امامی خود بصیرت:** اہل بیت مکتب کی فقہ جو الباقر اور جعفر سے منتقل ہوئی {cite:momen-1985}.

@@ -2,12 +2,13 @@
 id: place/sarajevo
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/sarajevo.md}
 ---
-## موجز
-سرائیوو بوسنیا کا ایک شہر ہے جسے عثمانیوں نے پندرہویں صدی میں بسایا۔ یہاں سولہویں صدی کی غازی خسرو بیگ جامع مسجد ہے۔ {cite:geonames-gazetteer}
+## جائزہ
+سارایوو بوسنیا کا ایک شہر ہے، جسے عثمانیوں نے پندرہویں صدی میں قائم کیا تھا۔ اس میں غازی حسرف بے مسجد بھی شامل ہے، جو سولہویں صدی کی ہے۔ {cite:geonames-gazetteer}
 
-اس کے لیے مزید مستند ماخذ درکار ہے، کیونکہ یہاں کے وصفی واقعات کی تصدیق ابھی متخصص مراجع پر نہیں ہوئی۔
+مزید ماخذ درکار ہے: یہاں موجود وضاحتی حقائق کا ابھی تک خصوصی حوالہ جات کے خلاف جائزہ نہیں لیا گیا۔
 
-## آئی ڈی اے آئی اشاریے میں
-آئی ڈی اے آئی اشاریہ اس مقام کو نمبر 2066400 کے تحت ترجیحی نام «Sarajevo» کے ساتھ درج کرتا ہے اور اسے آباد مقام قرار دیتا ہے؛ درجہ بندی میں اس کا والد «Bosnien-Herzegowina» ہے جو انتظامی اکائی ہے۔ درج شدہ ناموں میں «Saraievo», «Saraybosna» اور «Bosna-Sarai» شامل ہیں۔ {cite:idai-gazetteer 2066400}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+iDAI.gazetteer میں اس جگہ کو نمبر 2066400 کے تحت ترجیحی نام 'سارایوو' کے تحت درج کیا گیا ہے، جو ایک آباد جگہ کے طور پر درجہ بندی کی گئی ہے؛ درجہ بندی میں اصل نام 'بوسنیا اور ہرزیگووینا' ہے، اور یہ ایک انتظامی یونٹ کے طور پر درجہ بندی کی گئی ہے۔ رجسٹرڈ ناموں میں 'سارایوو'، 'سارایوو'، اور 'بوسنا-سرائے' شامل ہیں۔ {cite:idai-gazetteer 2066400}

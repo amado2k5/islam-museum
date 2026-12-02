@@ -2,10 +2,11 @@
 id: person/ubaydallah-ibn-abbas
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ubaydallah-ibn-abbas.md}
 ---
-## خلاصہ
-عبید اللہ بن عباس بن عبد المطلب، علی بن ابی طالب کے چچازاد بھائیوں میں سے تھے۔ صلابی ان کو علی کے گورنروں کی فہرست میں یمن اور بحرین کے گورنر کے طور پر درج کرتے ہیں۔ {cite:sallabi-ali-vol1 p.358}
+## جائزہ
+عبید اللہ ابن العباس ابن عبد المطلق، علی ابن ابی طالب کے کزن ہیں۔ السلبی نے علی کے حکمرانوں میں انہیں یمن اور بحرین کے حکمران کے طور پر ذکر کیا ہے {cite:sallabi-ali-vol1 p.358}.
 
-## علی کے دور میں
-رشتہ داروں کو صوبوں پر مقرر کرنے کے دفاع میں صلابی وہ بیٹے گنواتے ہیں جنہیں علی نے عباس بن عبد المطلب کی اولاد میں سے مقرر کیا: عبد اللہ بن عباس، عبید اللہ بن عباس، قثم اور تمام۔ {cite:sallabi-ali-vol1 p.357} گورنروں کی فہرست میں عبید اللہ نویں نمبر پر ہیں اور ان کا صوبہ یمن اور بحرین ہے۔ {cite:sallabi-ali-vol1 p.358} ان صفحات میں کتاب ان کی مدتِ ولایت یا مزید واقعات بیان نہیں کرتی۔
+## علی کے دور حکومت میں
+علی کی صوبوں میں رشتہ داروں کی تقرری کے دفاع میں، السلبی نے عباس ابن عبدالمطلب کے ان بیٹوں کے نام ذکر کیے جنہیں علی نے مقرر کیا تھا: عبداللہ، عبیداللہ، القطم، اور الثمام {cite:sallabi-ali-vol1 p.357}. کتاب میں علی حکمرانوں کی فہرست میں، عبیداللہ نویں نمبر پر ہے، جن کے دو صوبے یمن اور بحرین ہیں {cite:sallabi-ali-vol1 p.358}. مصنف نے ان صفحات پر اپنے دفتر کی تاریخیں یا اضافی رپورٹس کا ذکر نہیں کیا۔

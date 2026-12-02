@@ -1,14 +1,15 @@
 ---
 id: person/tahir-ibn-al-husayn
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/tahir-ibn-al-husayn.md}
 ---
-## موجز
-طاهر بن الحسين قائد عباسي، استولى على بغداد سنة 198هـ، وولي خراسان سنة 205هـ. {cite:tabari-tarikh-abu-al-fadl j.8 p.472} {cite:tabari-tarikh-abu-al-fadl j.8 p.577}
+## نظرة عامة
+طاهر بن الحسين، قائد عباسي، استولى على بغداد في عام 198 ه وأصبح واليا لخراسان في عام 205 ه {cite:tabari-tarikh-abu-al-fadl j.8 p.472} {cite:tabari-tarikh-abu-al-fadl j.8 p.577}.
 
 ## لقبه
-عند المسعودي لُقب بذي اليمينين، لأنه ضرب عباس بن الليث يوم الري بيديه جميعاً على سيفه. {cite:muruj-al-dhahab p.375-376}
+يروي المسعودي أنه أعطي لقب "ذو اليمنين" ⁦(رب اليدين)⁩، لأنه في يوم الراي ضرب عباس بن الليث بكلتا يديه على سيفه {cite:muruj-al-dhahab p.375-376}.
 
 ## حصار بغداد
-ينقل المسعودي أنه نزل بالبستان المعروف بباب الكباش الطاهري، ثم انتقل من الياسرية إلى باب الأنبار. ولما طلب الأمين الأمان قال طاهر ما معناه أنه لا يقبل حتى يضع الأمين يده في يده وينزل على حكمه. {cite:muruj-al-dhahab p.383-385}
+يروي المسعودي أنه خيم في البستان المعروف باسم بوابة الطاهري للكبش، ثم انتقل من الياسرية إلى باب الأنبار. عندما طلب الأمين المرور الآمن، قال طاهر في جوهره إنه لن يقبل حتى يضع الأمين يده في يده وينزل تحت حكمه {cite:muruj-al-dhahab p.383-385}.

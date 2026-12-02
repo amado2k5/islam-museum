@@ -2,16 +2,17 @@
 id: polity/marwanid-dynasty
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/polity/marwanid-dynasty.md}
 ---
-## خلاصہ
-دیار بکر کی بنو مروان کردی ریاست، جو بنو حمدان کے بعد آئی۔ ابن خلدون واضح کرتے ہیں کہ یہ عرب نہیں تھے۔ {cite:tarikh-ibn-khaldun-ibar p.1104}
+## جائزہ
+کردوں کی مروان ریاست دیاربکر میں، ہمدانیوں کے بعد۔ ابن خلدون کہتے ہیں کہ وہ عرب نہیں تھے۔ {cite:tarikh-ibn-khaldun-ibar p.1104}
 
-## بنیاد
-اس کی بنیاد [[person/bad-al-kurdi|باد الکردی]] نے رکھی، جو حسین بن دوشک کے بیٹے تھے اور جنہوں نے آمد اور دیار بکر پر غلبہ پایا۔ ان کے بعد ان کی بہن کے بیٹے ابو علی بن مروان نے حکومت سنبھالی، اور انہوں نے حصن کیفا پر قبضہ کر کے دیار بکر کا انتظام سنبھالا۔ {cite:tarikh-ibn-khaldun-ibar p.1104}
+## قیام
+قائم کردہ [[person/bad-al-kurdi|باد الکردی]]، الحسین ابن دیشک، جس نے امید اور دیاربکر کو شکست دی۔ اس کے بعد ابو علی ابن مروان آیا، جو اس کا بھتیجا تھا، جس نے قلعہ کیفا پر قبضہ کیا اور دیاربکر کے نظام کو برقرار رکھا۔ {cite:tarikh-ibn-khaldun-ibar p.1104}
 
 ## اختتام
-ان کے بیٹوں کی حکومت پھیلی رہی، یہاں تک کہ سلجوقی ریاستوں کے قیام کے ساتھ ان کا معاملہ ختم ہو گیا۔ {cite:tarikh-ibn-khaldun-ibar p.1104}
+ان کے بیٹوں کی حکومت اس وقت تک جاری رہی جب تک کہ سلجوقی ریاستوں کے عروج کے ساتھ ان کا تعلق ختم نہ ہو گیا۔ {cite:tarikh-ibn-khaldun-ibar p.1104}
 
-## جو یہاں بیان نہیں ہوا
-ڈیٹا میں کوئی تاریخ نہیں ہے؛ اس کے لیے مزید ماخذ درکار ہے۔
+## یہاں کیا بات نہیں کی گئی
+ڈیٹا میں کوئی تاریخ نہیں ہوتی؛ دوسرا ماخذ درکار ہوتا ہے۔

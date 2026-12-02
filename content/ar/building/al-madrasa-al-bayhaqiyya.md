@@ -1,17 +1,18 @@
 ---
 id: building/al-madrasa-al-bayhaqiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/al-madrasa-al-bayhaqiyya.md}
 ---
-## موجز
-المدرسة البيهقية في [[place/nishapur|نيسابور]]، أول مدرسة حُفظ عنها خبرها في الإسلام بحسب المقريزي. {cite:duha-islam p.67-68}
+## نظرة عامة
+مدرسة بيحقية في [[place/nishapur|نيشابور]] وفقا للمقريزي، هي أول مدرسة دينية تم تسجيل تأسيسها في الإسلام. {cite:duha-islam p.67-68}
 
-## قول المقريزي
-قال المقريزي إن أهل نيسابور أول من حُفظ عنه أنه بنى مدرسة، فبُنيت بها البيهقية. {cite:duha-islam p.67-68}
+## تصريح المقريزي
+يقول المقريزي إن أهل نيشابور هم أول من سجل أنهم بنوا مدرسة مدرسة، وأن البيحقية بنيت هناك. {cite:duha-islam p.67-68}
 
-## الردّ على الذهبي
-استدل بها السبكي والسيوطي على الرد على قول الذهبي إن نظام الملك أول من أنشأ المدارس. وحجتهما أنها كانت قائمة قبل أن يولد [[person/nizam-al-mulk|نظام الملك]]. {cite:duha-islam p.67-68}
+## الرد على الذاهابي
+استخدمها الصبكي والسويوتي للرد على ادعاء الظهابي بأن [[person/nizam-al-mulk|نظام الملك]] كان أول من أسس المدارس الدينية ⁦(مدارس دينية)⁩. حجتهم أن المدرسة كانت موجودة قبل ولادة نظام الملك. {cite:duha-islam p.67-68}
 
 ## الباني
-بناها أهل المدينة أو بعضهم، على شرف بيهق ابن أبي بيهق الحاكم الذي كانت له فيها وجاهة. {cite:duha-islam p.67-68}
+بناها سكان المدينة، أو بعضهم، تكريما لبيحق بن أبي بيحق، الحاكم الذي كان يشغل منصبا هناك. {cite:duha-islam p.67-68}

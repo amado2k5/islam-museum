@@ -1,12 +1,16 @@
 ---
 id: person/ismail-ibn-ahmad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ismail-ibn-ahmad.md}
 ---
-## موجز
-إسماعيل بن أحمد الساماني. يذكر الطبري أنه أسر عمرو بن الليث سنة 287هـ، وأن المعتضد مدحه في ذلك. {cite:tabari-tarikh-abu-al-fadl j.10 p.76} {cite:tabari-tarikh-abu-al-fadl j.10 p.77}
 
-وعند المسعودي صار إليه الأمر بعد وفاة أخيه نصر بن أحمد سنة 289هـ. وأهدى له المعتضد هدايا نفيسة وثلاثمئة ألف دينار ليفرقها في أصحابه ويبعثهم إلى سجستان لحرب طاهر بن محمد بن عمرو بن الليث. {cite:muruj-al-dhahab p.628-632}
+## نظرة عامة
+إسماعيل بن أحمد السماني. يروي الطبري أنه أسر عمرو بن الليث في عام 287 ه، وأن المعتدي أثنى عليه بذلك. {cite:tabari-tarikh-abu-al-fadl j.10 p.76} {cite:tabari-tarikh-abu-al-fadl j.10 p.77}
 
-وعند ابن الجوزي غزا بلاد الترك سنة 280هـ وافتتح مدينة ملكهم وأسر الملك وخاتون. {cite:muntazam-ibn-al-jawzi p.146}
+## على اسم أخيه
+يقول المسعودي إن الحكم انتقل إليه بعد وفاة أخيه نصر بن أحمد في 289 ه. أرسل له المعتد هدايا غنية وثلاثمائة ألف دينار ليوزعها بين أتباعه ويرسلها إلى سيستان لمحاربة طاهر بن محمد بن عمرو بن الليث. {cite:muruj-al-dhahab p.628-632}
+
+## الحملة التركية
+يقول ابن الجوزي إنه غار على أراضي الأتراك في عام 280 ه، وغزا مدينة ملكهم، وأسر الملك والخاتون. {cite:muntazam-ibn-al-jawzi p.146}

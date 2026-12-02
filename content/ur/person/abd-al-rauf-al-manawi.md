@@ -2,10 +2,15 @@
 id: person/abd-al-rauf-al-manawi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-rauf-al-manawi.md}
 ---
-## خلاصہ
-قاہرہ کے شافعی عالم جو کئی علوم میں ماہر تھے۔ انہوں نے علی بن غانم المقدسی، حمدان الفقیہ اور محمد البکری سے علم حاصل کیا، اور ان سے سلیمان البابلی اور علی الأجهوری نے پڑھا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
+
+## جائزہ
+قاہرہ کے شافعی عالم، جو کئی تخصصات میں ماہر تھے۔ انہوں نے علی بن غانم المقدسی، حمدان الفقیہ، اور محمد البکری کے تحت تعلیم حاصل کی، اور سلیمان البابلی اور علی العفوری کی نگرانی میں تعلیم حاصل کی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
 
 ## تصانیف
-ان کی تصانیف میں «التیسیر» ⁦(جامع صغیر کی شرح)⁩، «فیض القدیر»، «تیسیر الوقوف»، شافعی فقہ کے فروع پر «شرح التحریر» اور «الإتحافات السنیة» شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
+ان کی تصانیف میں التصیر ⁦(مسجد صغیر پر تفسیر)⁩، فیض القادر، طایسر الکاشیف برائے مذہبی بنیادوں کے اصول، تفسیر تحریر پر شافعی شریعت کے مطابق، اور فتح السنیہ مبارک احادیث شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
+
+## عمدگی
+وہ شرف الدین المناوی نہیں ہیں، جن کا اپنا داخلہ ہے۔

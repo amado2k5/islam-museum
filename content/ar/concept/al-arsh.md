@@ -1,15 +1,16 @@
 ---
 id: concept/al-arsh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/al-arsh.md}
 ---
 
-## موجز
+## نظرة عامة
 
-العرش في العقيدة الإسلامية أعظم المخلوقات. نصّ الإمام الطحاوي في متنه على أن «العرش والكرسي حقّ، وهو مستغنٍ عن العرش وما دونه» {cite:aqida-tahawiyya}.
+في العقيدة الإسلامية، العرش ⁦(العرش)⁩ هو أعظم المخلوقات. نص الطهاوي يقول: "العرش والمسند حقيقيان، ولا يحتاج الله إلى العرش ولا إلى ما تحته." {cite:aqida-tahawiyya}.
 
-يذكر العرش في القرآن في مقامات الاستواء والعلو، وتعالج كتب الاعتقاد صفته وإثباته ضمن ما يؤمن به أهل السنة.
+يذكر القرآن العرش في علاقة بالاستيواء والتجاوز الإلهي. تضع الأعمال العقائدية تأكيد وجوده بين المعتقدات السنية.
 
-## في سياق الغيب
-أعظم المخلوقات وسقفها؛ استوى عليه الرحمن استواءً يليق به بلا تكييف ولا تشبيه.
+## في عالم غير المرئي
+العرش هو أعظم المخلوقات ويهيمن فوقها. الرحيم مستقر عليه بطريقة تناسبه، دون تحديد كيف أو نسب أي تشابه له.

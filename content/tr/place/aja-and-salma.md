@@ -2,15 +2,14 @@
 id: place/aja-and-salma
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/aja-and-salma.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/aja-and-salma.md}
 ---
-
-## Özet
-İki dağ ve Salma kuzey Necd'e geldi; [[group/tayy|Azd kuzeye ilerledikten]] sonra Banu Tayy [[group/al-azd|onlara yürüdü]], böylece onlarla birlikte yerleşti ve orada yerleşti, ta ki bu iki dağ Tayy Dağları {cite:mubarakpuri-raheeq p.17} ve {cite:qalb-jazirat-al-arab p.231-235} olarak anılana kadar.
+## Genel Bakış
+Aja ve Salma: Kuzey Najd'da iki Jabtan. Ayrıldıktan sonra [[group/al-azd|Kuzeyde Azd]], [[group/tayy|Banu Tai]] Orada yerleşti ve iki dağ Tai Dağları olarak anılana kadar orada kaldı. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
 
 ## Burada bahsedilmeyenler
-Nektar iki dağı tanımlamaz ve konumlarını belirtmez; koordinatların coğrafi sözlük ile eşleşmesi beklenmektedir.
+Mühürlü nektar iki dağı tanımlamaz veya konumlarını belirtmez; koordinatları coğrafi sözlükte doğrulanmayı beklemektedir.
 
 ## Genç ziyaretçiler için
-Adanın kuzeyindeki iki büyük dağ, halk tarafından 'Jabali Tayy' adını verilen Tayy kabilesi tarafından yerleşilmiştir.
+Arap Yarımadası'nın kuzeyinde, Tay kabilesinin yaşadığı iki büyük dağ; bunlara "Tai Dağları" deniyordu.

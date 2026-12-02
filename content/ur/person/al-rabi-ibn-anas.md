@@ -2,13 +2,14 @@
 id: person/al-rabi-ibn-anas
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker B), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-rabi-ibn-anas.md}
 ---
 ## خلاصہ
-ربیع بن انس بکری بصری خراسانی تابعین کے مفسرین میں سے تھے؛ انہوں نے [[person/abu-al-aliya-al-riyahi|ابو العالیہ]] اور [[person/al-hasan-al-basri|حسن بصری]] سے روایت کی اور 139ھ میں فوت ہوئے، جیسا احمد خالد بابکر «الجرح والتعدیل» اور «تہذیب التہذیب» سے نقل کرتے ہیں۔ {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
+الربیع ابن انس البکری، جو بصرہ اور خراسان سے تھے، خلفاء کے مترجمین میں شامل تھے؛ اس کے مطابق [[person/abu-al-aliya-al-riyahi|ابو العلیا]] و [[person/al-hasan-al-basri|الحسن البصری]] وہ سال 139 ہجری میں وفات پا گئے، جیسا کہ احمد خالد بابکر نے زخم، پھانسی اور نفاست کی تیز کاری سے ذکر کیا ہے۔ {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
 
-## طبری کی جامع البیان میں ان کی تفسیر
-مقالہ کہتا ہے کہ ربیع بن انس کی تفسیر کا [[person/al-tabari|طبری]] کی تفسیر پر واضح اثر تھا، اور طبری نے اسے عمار بن حسن از عبد اللہ بن ابی جعفر از ان کے والد از ربیع بن انس کی روایت سے استعمال کیا۔ {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
+## اس کی وضاحت کتاب جامع البیان از الطبری میں دی گئی ہے
+تھیسس میں کہا گیا ہے کہ الربیع ابن انس کی تشریح نے واضح اثر چھوڑا [[person/al-tabari|الطبری]] الطبری نے اسے عمار ابن الحسن کے ذریعے استعمال کیا، جو عبداللہ بن ابی جعفر سے، اور ان کے والد ربیع ابن ناس سے تھے۔ {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
 
-## محققین کے لیے نوٹ
-- یہاں کی سوانح صرف مقالے کے حاشیے سے ہے؛ ابتدائی کارڈ زرکلی کی «الاعلام» پر مبنی تھا۔
+## محققین کے لیے نوٹس
+- یہاں کی سوانح حیات صرف تھیسس کے حاشیے سے ماخوذ ہے؛ اصل کارڈ الزرکلی کی کتاب 'العلم' ⁦(الزرقیلی کا علم)⁩ پر مبنی تھا۔

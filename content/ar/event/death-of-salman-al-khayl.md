@@ -1,16 +1,17 @@
 ---
 id: event/death-of-salman-al-khayl
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/death-of-salman-al-khayl.md}
 ---
-## موجز
-قُتل [[person/salman-ibn-rabi-a|سلمان بن ربيعة]] في أربعة آلاف من المسلمين بعد أن لقيه خاقان بخيوله خلف نهر البلنجر، بحسب البلاذري. وكان يُسمع في مأزقهم التكبير. {cite:futuh-buldan-maarif-1407 p.287}
+## نظرة عامة
+[[person/salman-ibn-rabi-a|سلمان بن ربيعة]] قتل مع أربعة آلاف مسلم بعد أن قابله الخاقان مع فرسانه خلف نهر بلنجار، بحسب البلضوري. كان يمكن سماع التكبر في محنتهم. {cite:futuh-buldan-maarif-1407 p.287}
 
-## من هو
-يذكر البلاذري أن سلمان أول من استُقضي بالكوفة، فأقام أربعين يوماً لا يأتيه خصم. وقد روى عن عمر بن الخطاب. {cite:futuh-buldan-maarif-1407 p.287}
+## من كان
+يقول البلذري إن سلمان كان أول من عين قاضيا في الكوفة، وأنه قضى أربعين يوما دون أن يأتي إليه أحد المتحاميين. وقد روى ذلك من عمر بن الخطاب. {cite:futuh-buldan-maarif-1407 p.287}
 
-## في البلنجر
-كان مع سلمان قرظة بن كعب الأنصاري، وهو الذي جاء بنعيه إلى عثمان. وفيه وفي قتيبة بن مسلم قال ابن جمانة الباهلي بيتين يذكر فيهما قبرين: قبر ببلنجر وقبر بالصين. {cite:futuh-buldan-maarif-1407 p.287}
+## في بالانجار
+كان مع سلمان قرزا بن كعب الأنصاري، الرجل الذي جلب خبر وفاته إلى عثمان. وعن السلطان وعن قطيبة بن مسلم، قال ابن جمنة البحيلي آيتين تذكران قبرين: قبر في بلنجر وقبر في الصين. {cite:futuh-buldan-maarif-1407 p.287}
 
-جيش خاقان هنا هو [[group/khazars|الخزر]] بحسب بيانات الكيان. التاريخ التقريبي بعد غزو أران في خلافة عثمان، ومشتق.
+جيش خاقان هنا هو [[group/khazars|الخزر]] وفقا لبيانات الكيان. التاريخ التقريبي هو بعد فتح أران في خلافة عثمان، وهو مشتق.

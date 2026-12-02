@@ -1,17 +1,18 @@
 ---
 id: person/muhammad-ibn-hatib
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/muhammad-ibn-hatib.md}
 ---
 ## موجز
-ابن حاطب بن الحارث وفاطمة بنت المجلل، قدم مع أمه وأخيه في إحدى السفينتين. {cite:ibn-hisham-saqqa 4/7}
+ابن لطيف بن الحارث وفاطمة بنت المجلال، اللذان وصلا مع والدتهما وأخوهما على إحدى السفينتين. {cite:ibn-hisham-saqqa 4/7}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق ابناً لحاطب بن الحارث مع أخيه الحارث، وقال إن أمه قدمت به وبأخيه في إحدى السفينتين. {cite:ibn-hisham-saqqa 4/7}
+أشار إليه ابن إسحاق بأنه ابن حاطب بن الحارث مع أخيه الحارث، وقال إن والدته أخذته هو وأخوه على إحدى السفينتين. {cite:ibn-hisham-saqqa 4/7}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-jumah|بني جمح]] {cite:ibn-hisham-saqqa 4/7}
+وفقا لابن إسحاق، يرتبط ببني [[group/banu-jumah|المنازل]] {cite:ibn-hisham-saqqa 4/7}
 
 ## ملاحظات المصدر والتمريض
-- لا يصرّح النص بأن الابنين وُلدا بالحبشة؛ ولا يجعلهما ضمن «المولودين هناك» الخمسة ⁦(ص11)⁩.
+- النص لا يذكر صراحة أن الولدين ولدا في الحبشة، ولا يدرجهما من بين الخمسة "المولودين هناك" ⁦(ص. 11)⁩.

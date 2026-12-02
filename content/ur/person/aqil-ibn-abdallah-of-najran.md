@@ -2,10 +2,11 @@
 id: person/aqil-ibn-abdallah-of-najran
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/aqil-ibn-abdallah-of-najran.md}
 ---
 ## خلاصہ
-«عاقل بن عبداللہ» نجران کے ان بزرگوں میں نام آیا ہے جنہیں بنو خثیمہ نے ہادی کے پاس ان کے لیے امان مانگنے بھیجا {cite:sira-hadi-ila-al-haqq p.293}۔
+عقیل بن عبداللہ نجران کے شیخوں میں سے ایک تھے، جنہیں بنی خثیمہ نے الہادی کے پاس پناہ کے لیے بھیجا تھا۔ {cite:sira-hadi-ila-al-haqq p.293}.
 
-## تفصیل
-ہادی نے انہیں اچھا وعدہ دیا اور کچھ نہ کاٹا، اور جب انہوں نے دو دن مانگے تو مہلت دی {cite:sira-hadi-ila-al-haqq p.293}۔ صفحے کی تصویر میں نام «عاقل» پڑھا جاتا ہے؛ متن نجران کے بزرگ ہونے کے سوا نسب، قبیلہ یا منصب نہیں دیتا، اور ان سے کچھ اور منسوب نہیں کیا جاتا۔ دیکھیں [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|واقعہ]]۔
+## تفصیلات
+الہادی نے خوبصورت وعدے کیے لیکن کوئی وعدہ نہیں کیا۔ انہوں نے دو دن اس کا انتظار کیا اور انہیں دیکھا {cite:sira-hadi-ila-al-haqq p.293}. نام 'عاقل' ایک صفحے کی تصویر کی طرح پڑھا جاتا ہے، اور متن میں ان کی نسب، قبیلہ یا مقام کا ذکر نہیں ہے، سوائے اس کے کہ وہ نجران کے شیخوں میں سے ایک تھے، اس لیے ان سے متعلق کچھ اور نہیں ہے۔ دیکھیں [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|ایونٹ]].

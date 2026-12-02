@@ -1,15 +1,16 @@
 ---
 id: person/husayn-ibn-yahya-al-ansari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/husayn-ibn-yahya-al-ansari.md}
 ---
 
-## موجز
-حسين بن يحيى الأنصاري والي سرقسطة. شارك في [[event/paderborn-pact-160|حلف بادربورن]]. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+## نظرة عامة
+حسين بن يحيى الأنصاري، حاكم سرقسطة. شارك في [[event/paderborn-pact-160|ميثاق بادربورن]]. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
 
 ## المؤامرة
-في سنة 157هـ تآمر مع سليمان بن يقظان الأعرابي والي برشلونة وجيرندة، وعبد الرحمن بن حبيب الصقلبي، على خلع [[person/abd-al-rahman-al-dakhil|عبد الرحمن الداخل]]. يذكر طقّوش أن الخليفة المهدي شجعهم. ووافق على مخطط الاتصال بشارلمان. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+في عام 157 ه تآمر مع سليمان بن يعقوب العرابي، حاكم برشلونة وجيرونا، وعبد الرحمن بن حبيب الصقلبي، للإطاحة ب [[person/abd-al-rahman-al-dakhil|عبد الرحمن النقش]]. يذكر تقوش أن الخليفة المهدي شجعهم، ووافق على خطة التواصل مع شارلمان. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
 
-## الرجوع
-لما اجتمعت الجيوش الكارولنجية أمام سرقسطة، رفض المضي في تنفيذ المؤامرة، وأغلق أبواب المدينة في وجه القوات الكارولنجية. ويرى طقّوش أن المتآمرين أدركوا حينئذ فداحة الخطأ. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+## العودة
+عندما تجمعت جيوش الكارولنجيين أمام سرقسطة، رفض مواصلة المؤامرة، وأغلق بوابات المدينة أمام قوات الكارولينجيين. يرى تقوش أن المتآمرين أدركوا حينها مدى خطأهم. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}

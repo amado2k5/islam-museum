@@ -1,13 +1,15 @@
 ---
 id: person/dinar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/dinar.md}
 ---
-## موجز
-دينار دهقان نهاوند، ورد خبره عند البلاذري في «فتوح البلدان». {cite:futuh-buldan-maarif-1407 p.429}
 
-## الصلح
-بحسب البلاذري، استأمن لسماك بن عبيد العبسي بعد أن قتل ثمانية من أصحابه. وطلب أن يذهب إلى أميرهم ليصالحه عن الأرض ويؤدي الجزية. {cite:futuh-buldan-maarif-1407 p.429}
+## نظرة عامة
+دينار، وهو ذهقان ⁦(بارز في الأراضي)⁩ من نهاوند، وقد سجل البلذوري قصته في "فتوحات الأراضي". {cite:futuh-buldan-maarif-1407 p.429}
 
-فصالحه حذيفة على الخراج والجزية، وأمّن أهل مدينته. وسميت نهاوند «ماه دينار»، وكان يأتي سماكاً ويهدي إليه ويبره. {cite:futuh-buldan-maarif-1407 p.429}
+## التسوية
+وبحسب البلضوري، طلب المرور الآمن لسماك بن عبيد العبسي بعد أن قتل سمك ثمانية من رفاقه. وطلب الذهاب إلى قائدهم للتوصل إلى تسوية معه بشأن الأرض ودفع ضريبة الاقتراع. {cite:futuh-buldan-maarif-1407 p.429}
+
+عقد حذيفا تسوية معه بشأن ضريبة الأرض وضريبة الوول، ومنح أهل مدينته الأمان. أصبح نيهاوند يدعى ماه دينار، وكان يذهب إلى سيمك ليحضر له الهدايا ويظهر له اللطف. {cite:futuh-buldan-maarif-1407 p.429}

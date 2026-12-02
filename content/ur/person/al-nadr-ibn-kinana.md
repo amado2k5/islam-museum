@@ -2,15 +2,16 @@
 id: person/al-nadr-ibn-kinana
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-nadr-ibn-kinana.md}
 ---
 
 ## خلاصہ
-النضر بن كنانة نبوی نسب کے متفق شدہ حصے کی ایک کڑی ہے — اس کا ذکر اہل سیر اور نساب کی کتابوں میں عدنان سے عبداللہ بن عبدالمطلب تک کی زنجیر میں آتا ہے {cite:mubarakpuri-raheeq p.48}۔
+وہ نسب کی تعریف میں 'قریشی ہیں': قریش النادر بن کنانا کے بیٹے ہیں، اور جو اس کے نسب کے قریب ہیں وہ قرشی ہیں؛ جو مالک بن النادر، کنانا، عبد منات، ملکان اور قند کے والد ہیں {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
 
-## نسب میں مقام
-The Qurashi reckoning runs through al-Nadr's sons: Malik's line is Quraysh proper, while the other sons carry the Kinani clans that are Qurashi in the wider, 'lesser Quraysh' sense of the genealogists {cite:ibn-hisham-sira 1/1-4} {cite:ansab-al-ashraf}.۔
+## اس کی نسل میں حیثیت
+قریش کی روایت النادر کے بیٹوں سے گزرتی ہے: مالک کی نسل اصلی قریش ہے، جبکہ دیگر بیٹے کنانی کے قبیلے لے جاتے ہیں، جو قرشی ہیں، یعنی نسب کے مطابق وسیع اور چھوٹا قریش {cite:ibn-hisham-sira 1/1-4} {cite:ansab-al-ashraf}.
 
-## چھوٹے زائرین کے لیے
-النضر بن كنانة نبی کے وہ اجداد ہیں جن پر نساب متفق ہیں۔
+## نوجوان زائرین کے لیے
+النادر ابن کنانه کو نبی کے آباؤ اجداد میں شمار کیا جاتا ہے، جس پر نسبوں کے ماہرین عدنان سے لے کر عبداللہ بن عبدالطالب تک متفق ہیں۔
 

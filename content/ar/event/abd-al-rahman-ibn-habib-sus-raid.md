@@ -1,13 +1,14 @@
 ---
 id: event/abd-al-rahman-ibn-habib-sus-raid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/abd-al-rahman-ibn-habib-sus-raid.md}
 ---
-## موجز
-يروي البلاذري أن عبد الله بن الحبحاب، مولى بني سلول، لما استعمل على إفريقية أغزى [[person/abd-al-rahman-ibn-habib-al-fihri|عبد الرحمن بن حبيب الفهري]] إلى [[place/sus-al-aqsa|السوس]] وأرض السودان. {cite:futuh-buldan-maarif-1407 p. 324}
+## نظرة عامة
+يذكر البلذذري أن عبد الله بن الحبهاب، عميل لبني السلول، بعد تعيينه رئيسا لأفريقيا، أرسل [[person/abd-al-rahman-ibn-habib-al-fihri|عبد الرحمن بن حبيب الفهري]] لقيادة بعثة إلى [[place/sus-al-aqsa|السوس]] وفي دولة السودان. {cite:futuh-buldan-maarif-1407 p. 324}
 
-## الظفر
-يقول البلاذري إنه ظفر ظفراً لم ير أحد مثله. وأصاب جاريتين من نساء تلك البلاد، يسمّونهم «تراجان». وفي حاشية نسخة أنهما من جنس يسمى «البربرواجان». {cite:futuh-buldan-maarif-1407 p. 324}
+## النصر
+يقول البلادوري إنه حقق انتصارا لم يره أحد من قبل. أسر امرأتين من ذلك البلد، كانتا تدعيان "تاراجان". ملاحظة هامشية في نسخة تظهر أنهما تنتميان لشعب يدعى "باربارواجان". {cite:futuh-buldan-maarif-1407 p. 324}
 
-يحتاج إلى مصدر إضافي: التاريخ، والتحويل إلى الميلادي مشتق.
+هناك حاجة إلى مصدر إضافي: التاريخ؛ ويتم اشتقاق التحول إلى العصر الشائع.

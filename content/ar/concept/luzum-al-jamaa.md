@@ -1,17 +1,18 @@
 ---
 id: concept/luzum-al-jamaa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/luzum-al-jamaa.md}
 ---
 ## موجز
-الحديث الذي يعرضه الشيخ عمر عبد الكافي يتعلق بالخير والشر والجماعة، ويراه وصفا لزمن الفتن. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00}
+الرواية التي يقدمها الشيخ عمر عبد الكافي تتعلق بالخير والشر والمجتمع، ويقرأها كوصف لزمن المحن. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00}
 
-## الحديث في تقرير الشيخ
-يقول الشيخ إن الحديث رواه البخاري. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00} وفيه أن صحابيا سأل النبي عن الشر بعد الخير، وسأله عن الخير بعد الشر. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:30} ⁦(needs_source: اسم الصحابي غير واضح في النسخة الآلية.)⁩
+## السرد كما يقدمه
+ويقول إن القصة تروى في صحيح البخاري. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00} فيها يسأل أحد الصحابة النبي عن الشر بعد الخير، وعن الخير بعد الشر. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:30} (needs_source: the Companion's name is not clear in the automatic transcript.)
 
-## الأمر باللزوم
-يذكر الشيخ أن النبي وصف قوما يعرفون منهم ويُنكرون، ويدعون إلى أبواب جهنم. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:00} وأمر أن يُلزم جماعة المسلمين وإمامهم. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
+## التعليمات بالتماسك
+يروي أن النبي وصف أشخاصا معروفين ومكروهين، يدعون إلى أبواب الجحيم. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:00} أمر النبي المسلمين بالتمسك بجماعة المؤمنين وقائدهم. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
 
-## تطبيقه على الزمن
-يرى الشيخ أن هذا الوصف ينطبق على ما تعيشه الأمة في زمنه. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
+## التطبيق في زمنه
+ويرى أن هذا الوصف يتناسب مع ما تمر به الأمة في زمنه. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}

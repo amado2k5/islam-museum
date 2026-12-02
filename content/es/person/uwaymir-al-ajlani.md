@@ -2,15 +2,15 @@
 id: person/uwaymir-al-ajlani
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/uwaymir-al-ajlani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/uwaymir-al-ajlani.md}
 ---
 
 ## Resumen
-Uwaymir al-Ajlani, un Compañero de Banu Ajlan de [[group/ansar|los Ansar]] ; el [[event/lian-between-uwaymir-and-his-wife|li'an]] ocurrió entre él y su esposa después del regreso del Profeta de Tabuk en el año 9 H {cite:mubarakpuri-raheeq p. 439}.
+[[group/ansar|Ansar]] Uwaymir al-Ajlani, un compañero de la rama Bani'Ajlan de su tribu; Después de que el Profeta regresara de Tabuk, en el noveno año del calendario Hijri, {cite:mubarakpuri-raheeq ص439} entre él y su esposa [[event/lian-between-uwaymir-and-his-wife|jurando un juramento de maldición]].
 
-## El asunto li'an
-Uwaymir acusó a su esposa, y ellos realizaron los juramentos mutuos ante el Profeta que el Corán legisla en la Sura al-Nur; luego el Profeta los separó {cite:mubarakpuri-raheeq p. 439}.
+## El incidente de las maldiciones
+El padrastro expulsó a su esposa de la casa y, como resultado, ambos se maldijeron mutuamente en presencia del Profeta con juramentos mencionados en la Sura An-Nur del Corán, tras lo cual el Profeta los separó {cite:mubarakpuri-raheeq ص439}.
 
 ## Para los visitantes jóvenes
-Uwaymir acusó a su esposa ante el Profeta, quien aplicó entre ellos la norma del li'an que el Corán legislaba, y luego los separó.
+Awaimer acusó a su esposa en presencia del Profeta; ante esto, el Profeta aplicó la li'an (maldición mutua) mencionada en el Corán y luego los separó.

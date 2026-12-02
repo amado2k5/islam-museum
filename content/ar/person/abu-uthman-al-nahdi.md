@@ -1,11 +1,12 @@
 ---
 id: person/abu-uthman-al-nahdi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/abu-uthman-al-nahdi.md}
 ---
 ## موجز
-أبو عثمان النهدي، واسمه عبد الرحمن بن مَلّ؛ قال إنه كان يوم القادسية ابن أربع عشرة سنة وأدرك رسول الله وهو يرعى إبلاً بكاظمة. حدَّث عن علي وابن مسعود وحذيفة، وعنه منصور والأعمش وابن أبي خالد وسليمان التيمي والوليد بن الميزاب وعمرو بن عبد الله أبو معاوية النخعي وعدة؛ وعاش مائة وثلاثين سنة. {cite:tazkirat-al-huffaz j.1 p.65-66}
+روى أبو عثمان النهضي، الذي كان اسمه عبد الرحمن بن مول، أنه في يوم القادسية، أثناء رعي الجمال في كاظمة، التقى برسول الله. رواى علي من ابن مسعود، وحذيفة، ومنصور، والأمش، وابن أبي خالد، وسليمان التمي، والد بن المزاب، وعمرو بن عبد الله أبو معاوية النخاعي، وآخرين؛ عاش مئة وثلاثين عاما. {cite:tazkirat-al-huffaz j.1 p.65-66}
 
-## وفاته
-قال عاصم إن أبا عمر الشيباني كان يقرئ القرآن في المسجد الأعظم فقرأ عليه أبو عثمان فأُوتي به فأتاه من قبل هواه. وقال مات سنة خمس وتسعين. {cite:tazkirat-al-huffaz j.1 p.66}
+## Ölümü
+قال عاصم إن أبو عمر الشيباني كان يتلاقى القرآن في المسجد الكبير، وأن أبو عثمان قيل له وأنه جلب إليه بإرادته. وقال إنه توفي في السنة الخامسة والتسعين. {cite:tazkirat-al-huffaz j.1 p.66}

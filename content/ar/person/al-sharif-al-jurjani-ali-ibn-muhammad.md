@@ -1,14 +1,15 @@
 ---
 id: person/al-sharif-al-jurjani-ali-ibn-muhammad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-sharif-al-jurjani-ali-ibn-muhammad.md}
 ---
-## موجز
-علي بن محمد بن علي الجرجاني، المعروف بالشريف، عالم في الفلسفة والمنطق والكلام والبلاغة. ولد في تاجو سنة 740هـ ⁦(1340م)⁩، وتوفي سنة 816هـ ⁦(1413م)⁩. {cite:mawsuat-a3lam-ulama-adaba}
+## نظرة عامة
+علي بن محمد بن علي الجرجاني، المعروف بالشريف، عالم في الفلسفة والمنطق واللاهوت والبلاغة. ولد في تاجو عام 740ه ⁦(1340 م)⁩ وتوفي في 816 ه ⁦(1413 م)⁩، وفقا ل "موسوعة العلماء البارزين ورجال الأدب". {cite:mawsuat-a3lam-ulama-adaba}
 
-## يحتاج إلى مصدر إضافي
-مؤلفاته وشيوخه وتلاميذه.
+## ملاحظات للباحثين
+- تحتاج أعماله ومعلموه وتلاميذه إلى مصدر إضافي.
 
 ## في ملف الاستناد Biblissima
-يسجل ملف الاستناد الفرنسي Biblissima هذا العَلَم تحت المعرّف Q16861 بصيغة الاسم «ʿAlī ibn Muḥammad al- Ǧurǧānī (1339?-1413)»، وتتضمن الصيغة سنتي الميلاد والوفاة كما يوردهما الملف. {cite:biblissima Q16861}
+يسجل ملف المرجع الفرنسي للكتاب المقدس هذا الشخص تحت المعرف Q16861 باسم «علي بن محمد الخورچاني ⁦(1339؟-1413)⁩»، ويشمل الشكل سنوات الميلاد والوفاة كما يذكره الملف. {cite:biblissima Q16861}

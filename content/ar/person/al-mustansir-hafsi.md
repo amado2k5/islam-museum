@@ -1,19 +1,20 @@
 ---
 id: person/al-mustansir-hafsi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mustansir-hafsi.md}
 ---
-## موجز
-أبو عبد الله محمد بن [[person/abu-zakariya-al-hafsi|أبي زكريا]]، المستنصر بالله، ثاني خلفاء [[polity/hafsid-dynasty|الدولة الحفصية]]. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+أبو عبد الله محمد بن [[person/abu-zakariya-al-hafsi|أبو زكريا]]، المستنصر بالله، الثاني من خلفاء [[polity/hafsid-dynasty|دولة الحفصيد]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## البيعة والحكم
-بويع بعد هلاك أبيه سنة 647هـ. واختار لعلامته عبارة الحمد والشكر لله. وتلقب بالإمام المستنصر بالله أمير المؤمنين. {cite:tarikh-ibn-khaldun-ibar}
+## الولاء والحكم
+حصل على الولاء بعد وفاة والده في عام 647 ه. اختار كعلامة له عبارة الحمد والشكر لله، وأطلق على نفسه لقب الإمام المستنصر بالله، قائد المؤمنين. {cite:tarikh-ibn-khaldun-ibar}
 
-يذكر ابن خلدون أن مكة دخلت في الدعوة الحفصية في دولته، وخطب له شريفها على المنابر. {cite:tarikh-ibn-khaldun-ibar}
+يقول ابن خلدون إن مكة دخلت دعوة الحفصيين في حالته، وأن شريفها أعطى له الخطبة من المنابر. {cite:tarikh-ibn-khaldun-ibar}
 
-## آثاره وأخباره
-بنى آثاراً مشهورة بتونس، منها بستان أبي فهر الذي وصفه ابن خلدون. وقتل عميه اللحياني وأبا إبراهيم وحمل رأسيهما إليه. {cite:tarikh-ibn-khaldun-ibar}
+## أعماله وتقارير
+بنى آثارا معروفة في تونس، من بينها بستان أبو فهر الذي وصفه ابن خلدون. قتل عميه الليحاني وأبو إبراهيم وحمل رؤوسهما إليه. {cite:tarikh-ibn-khaldun-ibar}
 
 ## وفاته
-هلك سنة 675هـ على مشهور التواريخ، والتحويل إلى الميلادي مشتق. {cite:tarikh-ibn-khaldun-ibar}
+توفي في عام 675 ه وفقا لأشهر التواريخ؛ التحول الغريغوري مشتق من ذلك. {cite:tarikh-ibn-khaldun-ibar}

@@ -1,14 +1,15 @@
 ---
 id: concept/istiraq-al-sam
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/istiraq-al-sam.md}
 ---
-## موجز
-يذكر المسعودي أن كثيراً من الناس قالوا إن الكهانة تكون من شيطان يصحب الكاهن ويخبره بما غاب عنه. {cite:muruj-al-dhahab p. 483-484}
+## نظرة عامة
+يروي المسعودي أن الكثيرين قالوا إن العباء يأتي من شيطان يرافق العراف ويخبره بما يخفي عنه. {cite:muruj-al-dhahab p. 483-484}
 
-## الرواية
-وقالوا إن الشياطين كانت تسترق السمع وتلقي ما سمعت على ألسنة الكهان، فيؤدي الكهان الأخبار إلى الناس بحسب ما يرد إليهم. ويذكر المسعودي أن الله أخبر بذلك في كتابه. {cite:muruj-al-dhahab p. 483-484}
+## التقرير
+قالوا إن الشياطين كانوا يسرقون السمع، وكانوا يرمون ما سمعوه على ألسنة العرافين، الذين ينقلون الخبر للناس حسب ما يصلهم. يذكر المسعودي أن الله أخبر بذلك في كتابه. {cite:muruj-al-dhahab p. 483-484}
 
-## رأي المسعودي
-يقول المسعودي إن الشياطين والجن لا تعلم الغيب، وإنما تسترق السمع مما تسمع من الملائكة. ويستدل بآية من القرآن لم تحدد البيانات رقمها، فلا يُروى نصها هنا. {cite:muruj-al-dhahab p. 483-484}
+## وجهة نظر المسعودي
+يقول المسعودي إن الشياطين والجن لا يعرفون الغياب، وأنهم يسرقون فقط ما يسمعونه عن الملائكة. يستشهد بآية من القرآن لم تحدد البيانات رقمها، لذا لا يقتبس نصها هنا. {cite:muruj-al-dhahab p. 483-484}

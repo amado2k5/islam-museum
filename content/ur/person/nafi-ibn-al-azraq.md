@@ -2,14 +2,16 @@
 id: person/nafi-ibn-al-azraq
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/nafi-ibn-al-azraq.md}
 ---
-## خلاصہ
-نافع بن الازرق، خوارج کے سرداروں میں سے۔ گروہ بندی کے بعد بصرہ میں خوارج ان کے گرد جمع ہوئے، اور وہ انہیں اہواز کی طرف لے گئے۔ {cite:khudari-umayyad-state p.309}
 
-## خضری کی نسبت
-خضری ان کی طرف یہ قول منسوب کرتے ہیں کہ لڑائی سے بیٹھ رہنے والا کافر ہے، اور بچوں کو قتل کرنا جائز ہے۔ {cite:khudari-umayyad-state p.309}
+## جائزہ
+نفی ابن الازرق، خوارجیوں کے رہنماؤں میں سے ایک۔ تقسیم کے بعد، خوارجی اس کے گرد بصرہ میں جمع ہوئے اور انہیں اہواز لے گئے۔ {cite:khudari-umayyad-state p.309}
 
-کتاب ان کے ظاہری نرم رویے اور اچھی معاشرت کا ذکر کرتی ہے، اور بیان کرتی ہے کہ یہ بات ان میں اس وقت ظاہر ہوئی جب خوارج ایک رائے پر تھے۔ {cite:khudari-umayyad-state p.309}
+## الخضری نے ان سے کیا منسوب کیا
+الخضری ان سے یہ رائے منسوب کرتے ہیں کہ جو لوگ لڑائی میں حصہ لیتے ہیں وہ کافر ہوتے ہیں، اور یہ نظریہ کہ بچوں کو قتل کیا جا سکتا ہے۔ {cite:khudari-umayyad-state p.309}
 
-یہ مذاہب کتاب نے ان سے نقل کیے ہیں، اور عجائب گھر انہیں تسلیم نہیں کرتا۔ ڈیٹا میں کوئی دوسرا ماخذ نہیں؛ اس کے لیے مزید ماخذ درکار ہے۔
+کتاب میں ان کے نرم ظاہری رویے اور صحبت کی مہربانی بیان کی گئی ہے، اور ذکر ہے کہ یہ اس وقت سامنے آیا جب خوارجیوں نے ان کی رائے سے اتفاق کیا۔ {cite:khudari-umayyad-state p.309}
+
+کتاب ان عقائد کو ان سے رپورٹ کرتی ہے؛ میوزیم ان کی حمایت نہیں کرتا۔ ڈیٹا میں کوئی اور ماخذ نہیں ہے؛ ایک اضافی ماخذ کی ضرورت ہے۔

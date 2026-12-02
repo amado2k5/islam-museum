@@ -1,14 +1,15 @@
 ---
 id: person/giustiniani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/giustiniani.md}
 ---
 ## موجز
-جستنيان، قائد المدافعين عن القسطنطينية في حصار سنة 857هـ/1453م على رواية الصلابي.
+جستنيان، قائد مدافعي القسطنطينية خلال حصار 857 ه/1453 ميلادي، وفقا لسجلات السلبي.
 
-## الدفاع عن الثغرة
-استمات في الدفاع عن الثغرة التي فتحتها المدافع العثمانية بوادي ليكوس يوم 18 أبريل، وكانت الثغرة ضيقة فكثرت فيها السهام والمقذوفات على المهاجمين {cite:dawlat-uthmaniyya-salabi p. 96}.
+## الدفاع عن الثغرات
+دافعت بشجاعة عن الفجوة التي فتحها المدافعون العثمانيون في وادي ليكوس في 18 أبريل، والتي كانت ضيقة وهدفا للسهام والقذائف الموجهة بشدة نحو المهاجمين {cite:dawlat-uthmaniyya-salabi p. 96}.
 
-## الجراح والانسحاب
-في الهجوم الأخير أُصيب بجراح بليغة فانسحب من ساحة المعركة وركب إحدى السفن فاراً، فتولى الإمبراطور [[person/constantine-xi-palaiologos|قسطنطين]] قيادة المدافعين بنفسه محله {cite:dawlat-uthmaniyya-salabi p. 110}.
+## الجروح والانسحاب
+في الهجوم النهائي، أصيب بجروح خطيرة، فانسحب من ساحة المعركة وركب سفينة هاربة، فقام الإمبراطور [[person/constantine-xi-palaiologos|قسطنطين نفسه]] تولى قيادة المدافعين بدلا منه {cite:dawlat-uthmaniyya-salabi p. 110}.

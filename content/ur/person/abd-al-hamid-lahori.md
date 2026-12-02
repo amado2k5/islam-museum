@@ -2,18 +2,12 @@
 id: person/abd-al-hamid-lahori
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/beach-grand-mogul-1978 scan pp. 76, 78"
-  translator_of: content/ar/person/abd-al-hamid-lahori.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-hamid-lahori.md}
 ---
-## خلاصہ
-عبد الحمید لاہوری نے سب سے مشہور [[work/padshahnama-lahori|پادشاہنامہ]] لکھا، [[person/shah-jahan-mughal|شاہ جہان]] کی سرکاری سوانح جس کا مصور نسخہ [[object/windsor-padshahnama|ونڈسر]] میں ہے۔ پہلے حصے میں انہوں نے محمد امین قزوینی کا پادشاہنامہ برتا جو 1646ء میں مکمل ہوا، اس لیے میلو کلیولینڈ بیچ کے مطابق وہ اس سے پہلے متن شروع نہیں کر سکتے تھے۔ {cite:beach-grand-mogul-1978 p. 76}
 
-## ان کے متن سے
-بیچ ان سے آٹھویں سالِ جلوس میں شاہ جہان کے تخت کا بیان نقل کرتے ہیں تاکہ دکھائیں کہ معاصر بیانات ستونوں کی تعداد اور مادے میں مختلف ہیں، اگرچہ موروں پر سب متفق ہیں۔ {cite:beach-grand-mogul-1978 p. 78}
+## خلاصہ
+عبدالحمید لہوری نے سب سے مشہور کتابیں لکھیں [[work/padshahnama-lahori|بادشاہ نامہ]], سرکاری سوانح حیات [[person/shah-jahan-mughal|شاہ جہاں]] فوٹو کاپی اس میں واقع ہے [[object/windsor-padshahnama|ونڈسر]]. اپنے پہلے حصے میں، انہوں نے بادشاہ محمد امین قزوینی کی کتاب استعمال کی، جو 1646 میں مکمل ہوئی، تاکہ مائلو کلیولینڈ بیچ نوٹ کریں کہ وہ اس تاریخ سے پہلے اپنی تحریر شروع نہیں کر سکتے تھے۔ {cite:beach-grand-mogul-1978 p. 76}
+
+## اس کے متن کے مطابق
+پچ شاہ جہاں کے تخت کی آٹھویں سال کی تفصیل کا حوالہ دیتے ہیں تاکہ ظاہر کیا جا سکے کہ معاصر بیانات ان کے مضامین کی تعداد اور مواد میں مختلف ہیں، حالانکہ سب موروں پر متفق ہیں۔ {cite:beach-grand-mogul-1978 p. 78}

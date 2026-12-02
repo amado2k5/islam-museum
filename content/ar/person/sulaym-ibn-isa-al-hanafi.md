@@ -1,13 +1,14 @@
 ---
 id: person/sulaym-ibn-isa-al-hanafi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sulaym-ibn-isa-al-hanafi.md}
 ---
-## موجز
+## نظرة عامة
 
-أبو عيسى سُليم بن عيسى بن سُليم بن عامر بن غالب الحنفي مولاهم الكوفي، تلميذ [[person/hamza-al-zayyat|حمزة الزيات]] وراوي قراءته. توفي سنة 188هـ، وقيل 187هـ. {cite:nashr-dahman-damascus-1345-v1 p. 177}
+كان أبو عيسى سليم بن عيسى بن سليم بن أمير بن غالب الحنفي من الكوفة تلميذا ل [[person/hamza-al-zayyat|حمزة الزيادة]] وناقل قراءته. توفي في عام 188 ه، أو 187 حسب تقرير آخر. {cite:nashr-dahman-damascus-1345-v1 p. 177}
 
-## مكانته عند حمزة
+## مكانته مع حمزة
 
-يصفه ابن الجزري بأنه كان إماماً في القراءة ضابطاً لها محرراً حاذقاً، وأخص أصحاب حمزة وأضبطهم وأقومهم لحروفه، وهو الذي خلفه في القيام بالقراءة. {cite:nashr-dahman-damascus-1345-v1 p. 177} وينقل عن يحيى بن عبد الملك قوله: كنا نقرأ على حمزة، فإذا جاء سليم قال لنا حمزة: تحفظوا أو تثبتوا فقد جاء سليم. {cite:nashr-dahman-damascus-1345-v1 p. 177} وعن سليم أخذ قراءة حمزة [[person/khallad-ibn-khalid-al-sayrafi|خلاد]] و[[person/khalaf-ibn-hisham|خلف]]. {cite:nashr-dahman-damascus-1345-v1 p. 175}
+يصفه ابن الجزاري بأنه إمام للقراءة، دقيق، دقيق وماهر، أقرب رفاق حمزة والأكثر تمسكا برسائله، والذي خلفه في قيادة القراءة. {cite:nashr-dahman-damascus-1345-v1 p. 177} يسجل أن يحيى بن عبد الملك يقول إنه عندما كانا يقرأان لحمزة ودخل سليم، قال لهما حمزة أن يكونوا حذرين وثابتين، لأن سليم قد وصل. {cite:nashr-dahman-damascus-1345-v1 p. 177} من سليم انتقلت القراءة إلى [[person/khallad-ibn-khalid-al-sayrafi|خلاد]] و [[person/khalaf-ibn-hisham|خلف]]. {cite:nashr-dahman-damascus-1345-v1 p. 175}

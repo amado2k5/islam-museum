@@ -1,17 +1,18 @@
 ---
 id: person/daghful-ibn-al-muqarrij
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/daghful-ibn-al-muqarrij.md}
 ---
 
-## موجز
-دغفل بن المقرج بن الجراح الطائي، أمير استولى على الرملة وما اتصل بها في عهد الفاطميين. {cite:kamil-ibn-al-athir p.513}
+## نظرة عامة
+داغ بن المقرج الطائي، قائد استولى على رملة والأراضي الملحقة بها خلال الفترة الفاطمية. {cite:kamil-ibn-al-athir p.513}
 
-## خبره
-يذكر ابن الأثير أنه أظهر طاعة العزيز دون أن يتصرف بأحكامه. وسار إلى أحياء عقيل المقيمة بالشام ليخرجها منها، فاجتمعت عقيل إلى أبي تغلب تسأل نصرته. {cite:kamil-ibn-al-athir p.513}
+## روايته
+يقول ابن الأثير إنه أظهر طاعة للعزيز دون أن ينفذ أوامره. تحرك ضد قبائل عقيل المقيمين في سوريا لطردهم، واجتمع العقيل حول أبو تغليب لطلب دعمه. {cite:kamil-ibn-al-athir p.513}
 
-لما سار أبو تغلب إلى الرملة سنة 369هـ جمع دغفل والفضل العساكر فانهزمت عقيل، وأُسر أبو تغلب. فأسره دغفل وكتفه. {cite:kamil-ibn-al-athir p.513}
+عندما سار أبو تغليب نحو الرمل في عام 369 ه، جمع داغفول والفضل قواتهما، وهزم العقيل، وأسر أبو تغلب. قبض عليه داغفل وربطه. {cite:kamil-ibn-al-athir p.513}
 
-## مقتل أبي تغلب
-أراد الفضل أن يحمل أبا تغلب إلى العزيز بمصر، فخاف دغفل أن يصطنعه العزيز كما فعل بسبكتكين، فقتله على غفلة من الفضل وأرسل رأسه إلى مصر، بحسب ابن الأثير. {cite:kamil-ibn-al-athir p.514}
+## قتل أبو تغليب
+أراد الفضل أن يجلب أبو تغليب إلى العزيز في مصر. خشي داغفول أن يتعامل العزيز معه كما تعامل مع سوبكتاكين، فقتل الفضل بينما لم يكن الفضل منتبها وأرسل رأسه إلى مصر، حسب قول ابن الأثير. {cite:kamil-ibn-al-athir p.514}

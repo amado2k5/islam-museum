@@ -1,11 +1,12 @@
 ---
 id: place/muscat
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/muscat.md}
 ---
-## موجز
-مسقط عاصمة سلطنة [[place/oman|عُمان]] على خليج عُمان، وهي ميناء تجاري قديم. وعُمان مركز المذهب الإباضي. {cite:geonames-gazetteer}
+## نظرة عامة
+مسقط هي عاصمة سلطنة [[place/oman|عمان]]، تقع على خليج عمان، وكانت ميناء تجاري سابقا. عمان هي مركز للمدرسة الإباضية. {cite:geonames-gazetteer}
 
 ## في معجم البلدان
-يذكر ياقوت أن مسقط تسمية لعدة مواضع. أما مسقط المعروفة فهي مدينة من نواحي عُمان في آخر حدودها مما يلي اليمن، على ساحل البحر. ويذكر أيضاً مسقط الرمل، وهي في طريق البصرة، ومسقطاً بساحل بحر الخزر دون باب الأبواب، أحدثه كسرى أنوشروان لما بنى باب الأبواب. {cite:mujam-al-buldan-sader-1995 5 p.127}
+يشير ياقوت إلى أن مسقط تشير إلى عدة أماكن. الأماكن التي نعرفها هي مدينة في منطقة عمان، عند نهاية حدودها المواجهة لليمن، على الساحل. كما يذكر مسكت الرمل على الطريق إلى البصرة، وحي يحمل نفس الاسم على شاطئ بحر قزوين، خلف بوابة البوابات، وينسب ذلك إلى خسرو أنوشيروان الذي بنى هذه البوابة. {cite:mujam-al-buldan-sader-1995 5 p.127}

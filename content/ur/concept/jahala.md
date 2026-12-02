@@ -2,13 +2,18 @@
 id: concept/jahala
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/jahala.md}
 ---
 
-## خلاصہ
+## جائزہ
 
-عقود میں جہالت معقود علیہ، مقرِ لہ یا مدعیٰ بہ کے علم نہ ہونے کو کہتے ہیں۔ انسائیکلوپیڈیا اس کے تین درجے بیان کرتا ہے، اور فاحش جہالت عقد کو باطل کرتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6626} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6628}
+معاہدوں میں، جہالت اس چیز کی لاعلمی ہے جس کے لیے معاہدے کیے گئے ہیں، یا اس شخص کی جس کی شناخت کی جاتی ہے، یا دعوے کی لاعلمی ہے۔ انسائیکلوپیڈیا تین درجات دیتی ہے؛ واضح قسم، جو تنازعہ کی طرف لے جاتی ہے، معاہدے کو کالعدم قرار دیتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6626} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6628}
 
-## بیوع
+## فروخت
 
-ملامسہ اور منابذہ کی بیوع ممنوع اور باطل ہیں۔ ضرورت کی بنا پر بیع جزاف جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6630} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6632}
+چھونے اور پھینکنے کی فروخت ممنوع اور باطل ہے۔ اشیاء کو بغیر وزن کے قرعہ اندازی کے بیچنے کی اجازت ہے، اگرچہ غیر یقینی صورتحال ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6630} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6632}
+
+## حالت، تصدیق، اور دعویٰ
+
+زیادہ تر قانونی ماہرین کا ماننا ہے کہ گمنام شق معاہدے کو کالعدم قرار دیتی ہے۔ اعتراف کے لیے ایک معلوم مستفید ہونے والا ضروری ہے، اور دعوے کے لیے ایک معلوم ادارے کی ضرورت ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6633} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6638}

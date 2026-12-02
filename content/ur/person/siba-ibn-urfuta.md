@@ -2,13 +2,14 @@
 id: person/siba-ibn-urfuta
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/siba-ibn-urfuta.md}
 ---
 ## خلاصہ
-ابن ہشام نے دراوردی سے، انہوں نے اپنے والد سے روایت کیا ہے کہ نبی نے تبوک کی طرف روانگی کے وقت انہیں مدینہ پر اپنا نائب مقرر کیا تھا۔ جبکہ ابن ہشام کا ایک اور قول یہ ہے کہ مدینہ پر محمد بن مسلمہ کو نائب بنایا گیا تھا۔ {cite:ibn-hisham-saqqa 4/162}
+ابن ہشام نے اپنے والد کے الدروردی سے اقتباس کرتے ہوئے ذکر کیا کہ نبی نے انہیں شہر کا سربراہ مقرر کیا جب وہ تبوک روانہ ہوئے، جو ابن ہشام کے اس دعوے کی تردید کرتا ہے کہ مددگار محمد بن مسلمہ تھے۔ {cite:ibn-hisham-saqqa 4/162}
 
-## غزوۂ تبوک میں
-ابن ہشام نے عبد العزیز بن محمد دراوردی سے، انہوں نے اپنے والد سے ذکر کیا ہے کہ نبی تبوک کی طرف روانہ ہوتے وقت انہیں مدینہ پر نائب مقرر کر گئے تھے۔ {cite:ibn-hisham-saqqa 4/162}
+## تبوک مہم میں
+ابن ہشام نے عبدالعزیز بن محمد الدروردی کے ذریعے انہیں اپنا والد کہا، کیونکہ نبی نے انہیں تبوک جانے کے بعد مدینہ پر حکمرانی کے لیے مقرر کیا۔ {cite:ibn-hisham-saqqa 4/162}
 
-## ملاحظات ماخذ اور روایت
-- یہ ابن ہشام کے پہلے قول سے مختلف ہے، جس میں نائب محمد بن مسلمہ کو بتایا گیا ہے ⁦(ص162)⁩۔
+## ماخذ اور نرسنگ نوٹس
+- یہ ابن ہشام اول کے اس دعوے سے مختلف ہے کہ وہ محمد ابن مسلمہ تھے ⁦(صفحہ 162)⁩۔

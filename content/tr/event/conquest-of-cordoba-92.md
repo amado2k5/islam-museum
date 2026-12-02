@@ -2,11 +2,11 @@
 id: event/conquest-of-cordoba-92
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-cordoba-92.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-cordoba-92.md}
 ---
 ## Özet
-[[person/tariq-ibn-ziyad|Tariq bin Ziyad]], yaklaşık 92 Hicri civarında 700 yılında Roma yardımcısını [[place/cordoba|Cordoba'ya]] süvari olarak gönderdi. Bir çoban onu incir ağacından asılı duvardaki bir yarığa yönlendirdi ve şehri zorla yönetti. {cite:nafh-tib-maqqari p. 297-299}
+[[person/tariq-ibn-ziyad|Tariq bin Ziyad gönderildi]] Rumen asistanı [[place/cordoba|Córdoba]] 700 süvari birliğinde, yaklaşık 92 Hicri Yılında. Ra'a, bir incir ağacından asılı oldukları ve şehri zorla yönettikleri duvardaki bir boşluğu işaret etti. {cite:nafh-tib-maqqari p. 297-299}
 
 ## Şehrin kralı
-Kralı, şehrin batısındaki bir kilisede kendini tahkim etti, ta ki Müslümanlar su kanalını kesene kadar, bu yüzden kaçtı ve Talala yakınlarında bir yardımcısı tarafından yakalandı. Al-Maqri, gökyüzünden bir damla atların nal çıtırtısını gizlediğini anlatır. {cite:nafh-tib-maqqari p. 297-299}
+Kral, şehrin batısındaki kilisede kendini tahkim etti, ta ki Müslümanlar kilisenin su kanalını kesip kaçmaya zorlanana kadar ve Talala yakınlarında bir hizmetçi tarafından yakalandı. El-Maqri, gökyüzünden düşen bir düşüşün atların nal kırılma sesini bastırdığını anlattı. {cite:nafh-tib-maqqari p. 297-299}

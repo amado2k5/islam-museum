@@ -2,12 +2,13 @@
 id: event/conquest-of-tanja
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/conquest-of-tanja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-tanja.md}
 ---
-## Ringkasan
-Menurut Al-Baladhuri dari Al-Waqidi, Abdul Aziz bin Marwan [[person/musa-ibn-nusayr|menunjuk Musa bin Nusayr]] sebagai gubernur Ifriqiya. Dikatakan bahwa ia bahkan mengangkatnya pada masa pemerintahan Al-Walid bin Abd al-Malik pada tahun 89. {cite:futuh-buldan-maarif-1407 p.322}
+## Ikhtisar
+Menurut otoritas Al-Waqidi, Al-Balduri menceritakan bahwa Abdulaziz bin Marwan mengirim [[person/musa-ibn-nusayr|Musa ibn Nusayr]] sebagai gubernur Afrika. Dikatakan juga bahwa ia mengangkatnya pada masa pemerintahan Al-Walid ibn Abd al-Malik pada tahun 89 H. {cite:futuh-buldan-maarif-1407 p.322}
 
-Ia menaklukkan [[place/tanja|Tangier]] dan menetap di sana, menjadi yang pertama menetap di sana dan merencanakan untuk Muslim. Kavaleri miliknya berakhir di [[place/sus-al-adna|Soos bagian bawah]], sehingga mereka merebut tanah air mereka dan ditangkap oleh Muslim, lalu mereka tunduk kepadanya. Tanggal penaklukan masih diperdebatkan. {cite:futuh-buldan-maarif-1407 p.322}
+## Al-Fath
+Dia menyerang. [[place/tanja|Tangier]] Ia menetap di sana, menjadi yang pertama menetap, dan mendirikan rumah Muslim di sana. Para penunggang kudanya tiba [[place/sus-al-adna|Al-Suss Al-Adna]], di mana ia menetap di tempat itu, menangkap tawanan dari antara mereka, dan mereka tunduk kepadanya. Tanggal penaklukan masih diperdebatkan. {cite:futuh-buldan-maarif-1407 p.322}
 
-Ditujukan pada narasi dari: [[person/abd-al-aziz-ibn-marwan|Abdul Aziz bin Marwan]].
+Pemimpin dalam salah satu novel: [[person/abd-al-aziz-ibn-marwan|Abd al-Aziz bin Marwan]].

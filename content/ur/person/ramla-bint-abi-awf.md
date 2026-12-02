@@ -2,16 +2,17 @@
 id: person/ramla-bint-abi-awf
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ramla-bint-abi-awf.md}
 ---
 ## خلاصہ
-بنو سہم سے تعلق رکھنے والی، مطلب بن ازہر الزہری کی بیوی۔ وہ حبشہ کی طرف ہجرت کر گئیں اور وہیں ان کے بیٹے عبداللہ پیدا ہوئے۔ {cite:ibn-hisham-saqqa 4/7}
+بنی سحم، جو المتطالب ابن الازہر الزهری کی بیوی تھیں؛ وہ حبشہ ہجرت کر گئیں اور وہاں اپنے بیٹے عبداللہ کو جنم دیا۔ {cite:ibn-hisham-saqqa 4/7}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انہیں مطلب بن ازہر کی بیوی کے طور پر ذکر کیا، اور ان کا نسب ابو عوف بن ضبیرہ بن سعید بن سعد بن سہم کی طرف منسوب کیا۔ {cite:ibn-hisham-saqqa 4/7} اور انہیں حبشہ کی ہجرت کرنے والی بنو سہم کی عورتوں میں شمار کیا۔ {cite:ibn-hisham-saqqa 4/11}
+ابن اسحاق نے انہیں المتطالب بن الازہر الزهری کہا اور انہیں ابو عوف بن ذبیرہ ابن سعید بن سعد بن سہم سے جوڑا۔ {cite:ibn-hisham-saqqa 4/7} انہیں بانو سہم سے حبشی تارکین وطن میں شمار کیا جاتا ہے۔ {cite:ibn-hisham-saqqa 4/11}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا تعلق [[group/banu-sahm|بنو سہم]] سے ہے۔ {cite:ibn-hisham-saqqa 4/7}
+ابن اسحاق کے مطابق، یہ اس سے متعلق ہے [[group/banu-sahm|بانو سہم]] {cite:ibn-hisham-saqqa 4/7}
 
-## ماخذ کی ملاحظات اور تردد
-- ان کا نسب سہمی ہے اور ان کا شوہر زہری ہے؛ وہ عورتوں کی فہرست میں بنو سہم کے تحت آئی ہیں ⁦(صفحہ 11)⁩۔
+## ماخذ اور نرسنگ نوٹس
+- اس کی نسل السحمی کی ہے، اور اس کا شوہر زحری ہے؛ وہ بنی سحم کے زیر حکمرانی عورتوں کی روایت میں ظاہر ہوتی ہے ⁦(صفحہ 11)⁩۔

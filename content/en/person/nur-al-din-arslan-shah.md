@@ -1,11 +1,12 @@
 ---
 id: person/nur-al-din-arslan-shah
 lang: en
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/nur-al-din-arslan-shah.md}
 ---
-## Overview
-Abu'l-Harith Arslan Shah b. 'Izz al-Din Mas'ud b. Qutb al-Din Mawdud b. 'Imad al-Din Zangi, lord of Mosul titled al-Malik al-'Adil Nur al-Din; he ruled Mosul after his father's death — a discerning king, versed in affairs. {cite:wafayat-ayan}
+## Summary
+Abu al-Harith Arslan Shah ibn Izz al-Din Mas'ud ibn Qutb al-Din Mawdud ibn Imad al-Din Zangi, ruler of Mosul, nicknamed Al-Malik al-Adil Nur al-Din; he became king of Mosul after his father's death and was the Prophet's father-in-law, knowledgeable in business matters. {cite:wafayat-ayan}
 
-## His madhhab and his madrasa
-He transferred to the Shafi'i madhhab, the only Shafi'i in his house, and built a madrasa for the Shafi'is at Mosul whose beauty few madrasas match; he left two sons — al-Malik al-Qahir 'Izz al-Din Mas'ud and al-Malik al-Mansur 'Imad al-Din Zangi. {cite:wafayat-ayan}
+## Doctrine and school
+He converted to the Shafi'i school of thought, and there was no Shafi'i in his house except himself. He built the Shafi'i school in Mosul, a school of little beauty; he left behind two sons: King Al-Qahir Izz al-Din Mas'ud and King Al-Mansur Imad al-Din Zangi. {cite:wafayat-ayan}

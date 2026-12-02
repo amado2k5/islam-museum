@@ -2,10 +2,11 @@
 id: place/ghuraq-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/ghuraq-yemen.md}
 ---
-## تعارف
-غرق وہ مقام ہے جہاں [[person/al-daam-ibn-ibrahim|دعام]] صفر 286ھ کے چند دن گزرنے پر [[place/khiwan|خیوان]] سے گیا جب اس نے ہادی سے نہ لڑنے کا فیصلہ کیا {cite:sira-hadi-ila-al-haqq p.113}۔ نام «غُرَق» کی حرکات کے ساتھ چھپا ہے؛ محقق نے اس مقام پر کوئی حاشیہ نہیں دیا اس لیے نہ جگہ بتائی جاتی ہے نہ احداثیات۔ دیکھیے [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]]۔
+## جائزہ
+غرق وہ جگہ ہے جہاں جانا چاہیے [[person/al-daam-ibn-ibrahim|حمایتی]] سے منتقل کیا گیا [[place/khiwan|خیوان]]، کئی دن گزر گئے جب اس نے صفر 286 ہجری میں الہادی سے لڑنے کا فیصلہ نہیں کیا۔ {cite:sira-hadi-ila-al-haqq p.113} نام حرف علت "غوراق" میں چھپا ہوتا ہے؛ مدیر مقام کے بارے میں کوئی حواشی شامل نہیں کرتا، اس لیے مقام یا کوآرڈینیٹس نہیں دیے جاتے۔ دیکھیں [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].
 
 ## یاقوت کی معجم البلدان میں
-یاقوت نام کو غین کے پیش اور را کے فتحہ کے ساتھ، زفر کے وزن پر، ضبط کرتے ہیں اور کہتے ہیں کہ گویا یہ غارق، یعنی ڈوبنے والے، سے پھیرا گیا لفظ ہے، یا ممکن ہے اس سے ہو کہ گھوڑا دوسرے گھوڑوں میں مل کر ان سے آگے نکل جائے۔ پھر کہتے ہیں کہ غرق یمن میں ہمدان کا ایک شہر ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.195}
+یاقوت اس نام کے لیے کہا جاتا ہے جس کے پہلے حرف میں 'داما' اور دوسرے پر فتح ہے، 'ظفر' کے انداز میں، اور وہ کہتے ہیں کہ یہ گھوڑے کے ڈوبنے کی تبدیل شدہ شکل معلوم ہوتی ہے، یا شاید گھوڑے کے دوسرے پر برتری کی وجہ سے جب گھوڑا ان کے ساتھ مل گیا۔ پھر وہ کہتے ہیں کہ یمن میں ایک شہر کا ڈوبنا حمدان کی ملکیت ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.195}

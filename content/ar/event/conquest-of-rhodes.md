@@ -1,13 +1,14 @@
 ---
 id: event/conquest-of-rhodes
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-rhodes.md}
 ---
-## موجز
-يروي البلاذري أن [[person/muawiya-ibn-abi-sufyan|معاوية]] بعث [[person/janada-ibn-abi-umayya|جنادة بن أبي أمية الأزدي]] إلى [[place/rudis|رودس]] ففتحها عنوة. وأنزلها قوماً من المسلمين، وكان ذلك سنة 53هـ. {cite:futuh-buldan-maarif-1407 p.330}
+## نظرة عامة
+يروي البلذوري أن [[person/muawiya-ibn-abi-sufyan|معاوية]] أرسل [[person/janada-ibn-abi-umayya|جنادا بن أبي أمية الأزدي]] إلى [[place/rudis|رودس]]، واستولى عليها بالقوة، واستقر المسلمين هناك. كان ذلك في عام 53 ه. {cite:futuh-buldan-maarif-1407 p.330}
 
-## الإقامة والهدم
-يصف البلاذري الجزيرة بأنها من أخصب الجزائر، نحو ستين ميلاً، فيها الزيتون والكروم والثمار. وعن الواقدي أن المسلمين أقاموا بها سبع سنين في حصن اتخذ لهم. فلما مات معاوية كتب [[person/yazid-ibn-muawiya|يزيد]] إلى جنادة يأمره بهدم الحصن والقفول. {cite:futuh-buldan-maarif-1407 p.330}
+## الاستيطان والهدم
+يصف البلذوري الجزيرة بأنها من أكثر الجزر خصوبة، على بعد حوالي ستين ميلا، مع الزيتون والكروم والفواكه. بأمر من الوقيدي، أقام المسلمون هناك لمدة سبع سنوات في حصن بنووه لأنفسهم. عندما توفي معاوية، [[person/yazid-ibn-muawiya|يزيد]] كتب إلى جونادا يأمره بهدم الحصن والانسحاب. {cite:futuh-buldan-maarif-1407 p.330}
 
-وكان [[person/mujahid-ibn-jabr|مجاهد بن جبر]] مقيماً بها يقرئ الناس القرآن.
+[[person/mujahid-ibn-jabr|مجاهد بن جبر]] كان يعيش هناك، يعلم القرآن للناس.

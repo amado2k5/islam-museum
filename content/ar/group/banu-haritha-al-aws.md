@@ -1,16 +1,17 @@
 ---
 id: group/banu-haritha-al-aws
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/banu-haritha-al-aws.md}
 ---
-## موجز
-بطن من [[group/al-aws|الأوس]]، وهم بنو حارثة بن الحارث بن الخزرج الأصغر. {cite:samhudi-wafa-al-wafa p.202-204}
+## نظرة عامة
+فرع من [[group/al-aws|العوس]]: بني حاريثى بن الحارث بن الخزراج الأصغر. {cite:samhudi-wafa-al-wafa p.202-204}
 
-## الدار المشتركة والحرب
-نزلوا أولاً مع [[group/banu-abd-al-ashhal|بني عبد الأشهل]] طرف الحرة الشرقية، وابتنوا أطم «المسيّر». ثم نشبت بينهم حرب قُتل فيها سماك بن رافع بيد مسعود أبي محيصة الحارثي. {cite:samhudi-wafa-al-wafa p.202-204}
+## المنزل المشترك والحرب
+استقروا أولا على [[group/banu-abd-al-ashhal|بنو عبد الأشهل]] على أطراف الحرة الشرقية، وبنى المنزل المحصن المسمى "المصور". ثم اندلعت الحرب بينهما، قتل فيها سمك بن رفيع على يد مسعود أبو مهيصة الحارثة. {cite:samhudi-wafa-al-wafa p.202-204}
 
-أجلاهم الخصوم إلى أرض بني سليم. فنزلوا [[place/khaybar|خيبر]] نحو سنة، ثم اصطلحوا بشفاعة الشفراء. {cite:samhudi-wafa-al-wafa p.202-204}
+طردهم خصومهم إلى أرض بني سليم. استقروا هناك [[place/khaybar|خيبر]] لمدة عام تقريبا، ثم تصالحا بوساطة الشفرة. {cite:samhudi-wafa-al-wafa p.202-204}
 
-## الدار الثانية
-أبوا العودة إلى الدار المشتركة، فنزلوا ناحية يثرب غربي مشهد حمزة، وهي منازلهم حين جاء الإسلام. وابتنوا أطم «الريان» عند مسجدهم. وليلة أحد بات النبي في بيوتهم عند الشيخين. {cite:samhudi-wafa-al-wafa p.202-204}
+## البيت الثاني
+رفضوا العودة إلى البيت المشترك، واستقروا في جزء من يثرب غرب ضريح حمزة. كان هذا مقر إقامتهما عندما جاء الإسلام. بنوا المنزل المحصن "الريان" بالقرب من مسجدهم. في ليلة العهد قضى النبي الليلة في بيت الشيخين بينهم. {cite:samhudi-wafa-al-wafa p.202-204}

@@ -2,14 +2,17 @@
 id: person/salih-ibn-ali
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/salih-ibn-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/salih-ibn-ali.md}
 ---
-## Özet
-Salih ibn Ali ibn Abdullah ibn al-Abbas, Abbasi da'wa'nın prenslerinden biri ve Levant'taki ilk valisiydi. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Abbasi misyonunun liderlerinden biri ve Suriye'deki ilk yöneticisi Salih bin Ali bin Abdullah bin Abbas {cite:futuh-buldan-maarif-1407}.
 
-Al-Baladhuri ona, Lübnan Dağı'ndaki bazı kişilerin Baalbek'in vergisinden şikayet ettiğini ve Romalıların onları kendi lehine aldığını bildirdi. Savaşçılarını öldürenleri onlara sağladı, dinlerinde kalanları kabul etti, köylerine geri gönderdi ve bazılarını Lübnan'dan sürdü. Al-Awza'i ona halkın özel günahlar için suçunu reddeden ünlü mektubunu yazdı. [[event/al-awzai-letter-to-salih|Al-Awza'i'nin Salih'e yazdığı]] mektuba bakınız. {cite:futuh-buldan-maarif-1407}
+## Lübnan Dağı
+Baldhouri'ye göre, Lübnan Dağı'ndaki bazı kişilerin Baalbek'teki vergi memuruna şikayette bulunduğuna ve Bizanslıların onlarla işbirliği yaptığına dair haberler aldı. Savaşçılarını öldüren, inançlarında kalanları onaylayan, köylerine geri götüren ve Lübnan sakinlerinden bazılarını sürgün eden adamlar gönderdi. Al-Awza'i daha sonra seçkinlerin günahları nedeniyle halkın işgalini kınayan ünlü mektubunu yazdı. Bkz. [[event/al-awzai-letter-to-salih|Al-Ouzi'nin Salih'e Mektubu]] {cite:futuh-buldan-maarif-1407}.
 
-Ramla'daki boyacı evi, Emevi ailesinin servetiyle birlikte miras kaldığı için varislerine aitti. {cite:futuh-buldan-maarif-1407}
+## Ramla'daki ev
+Ramla'daki boyacıların evi, Emevi mülkleriyle birlikte el konulduğunda varislerine geçti {cite:futuh-buldan-maarif-1407}.
 
-Ebu Avn Abd al-Malik ibn Yazid ve Emir bin İsma'il al-Madhaji eşliğinde Mervan bin Muhammed'in peşinden gitti. Onlar onu Mısır'a kadar takip etti ve Busir'de kamp kurdular, bu yüzden gece ordusuna saldırdılar ve 'Ey İbrahim'in intikamı' diye bağırdılar. {cite:muruj-al-dhahab p.233}
+## Marwan'ın peşinden koşmak
+Ebu Awn Abd al-Malik ibn Yazid ve Emir bin İsmail el-Medhecî ile birlikte Mervan bin Muhammed'in peşine düştü. Onu Mısır'da yakaladılar ve Busir'de kamp kurdu. Gece kampına saldırdılar ve "İbrahim'in intikamı!" diye bağırdılar. {cite:muruj-al-dhahab p.233}.

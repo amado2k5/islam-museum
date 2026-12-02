@@ -1,16 +1,17 @@
 ---
 id: person/al-suli
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-suli.md}
 ---
-## موجز
-أبو بكر محمد بن يحيى الصولي الشطرنجي مؤرخ، صاحب «الأوراق في أخبار العباسيين»، وتوفي سنة 335هـ في خلافة المطيع {cite:muruj-al-dhahab p.463}.
+## نظرة عامة
+أبو بكر محمد بن يحيى السولي، لاعب الشطرنج والمؤرخ، مؤلف "الأراق في أخبار العباسيين"، الذي توفي عام 335 ه في خلافة المطعي. {cite:muruj-al-dhahab p.463}
 
 ## كتبه
-جمع كتاباً في أخبار أبي تمام وشعره {cite:muruj-al-dhahab p.463}. واعتمد عليه السيوطي في «تاريخ الخلفاء» {cite:tarikh-khulafa-minhaj-1434}.
+جمع كتابا عن تقارير وشعر أبو تمام. {cite:muruj-al-dhahab p.463} اعتمد عليه السويوتي في كتابه "تاريخ الخلفاء". {cite:tarikh-khulafa-minhaj-1434}
 
-## أخبار عند المسعودي
-روى المسعودي عنه أنه كان له وعد على المعتضد، فنظم قصيدة ذكر فيها بدراً، فضحك المعتضد وأمر له بما وعده {cite:muruj-al-dhahab p.636-637}.
+## تقارير في المسعودي
+يروي المسعودي أنه تلقى وعدا من المعتدي، فألف قصيدة ذكر فيها بدر، وضحك المعتدي وأمره بأن يعطيه ما وعد. {cite:muruj-al-dhahab p.636-637}
 
-وروى أنه لعب الشطرنج مع الماوردي بحضرة المكتفي، فغلبه {cite:muruj-al-dhahab p.677}.
+كما يروي أن السلي لعب الشطرنج مع الموردي بحضور المكتافي وهزمه. {cite:muruj-al-dhahab p.677}

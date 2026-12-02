@@ -2,14 +2,15 @@
 id: event/lian-between-uwaymir-and-his-wife
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/lian-between-uwaymir-and-his-wife.md}
 ---
 
 ## خلاصہ
-نبی کے تبوک سے واپسی کے بعد سنہ 9ھ میں [[person/uwaymir-al-ajlani|عویمر العجلانی]] اور ان کی بیوی کے درمیان لعان ہوا۔ {cite:mubarakpuri-raheeq ص439}
+باہمی لعنت کا حصہ ⁦(لیان)⁩ درمیان میں ہوا [[person/uwaymir-al-ajlani|اویمیر العجلانی]] اور ان کی بیوی نبی کے تبوک سے واپسی کے بعد سال 9 ہجری {cite:mubarakpuri-raheeq p. 439}.
 
-## واقعے کی تفصیل
-عویمر نے اپنی بیوی پر تہمت لگائی تو دونوں نے نبی کے سامنے وہ قسمیں کھائیں جو سورۃ النور میں مشروع کی گئی ہیں، پھر ان دونوں میں جدائی کرا دی گئی۔ یہ لعان کے حکم پر عمل کے ابتدائی واقعات میں سے ایک تھا۔ {cite:mubarakpuri-raheeq ص439}
+## اکاؤنٹ
+اویمیر نے اپنی بیوی پر الزام لگایا، اور دونوں نے نبی کے سامنے سورۃ نور کے مطابق باہمی حلف اٹھایا؛ پھر انہیں الگ کر دیا گیا — جو قانون شکنن کے اصول کے ابتدائی اطلاق میں سے ایک ہے۔ {cite:mubarakpuri-raheeq p. 439}.
 
-## بچوں کے لیے
-ایک شخص نے نبی کے سامنے اپنی بیوی پر تہمت لگائی، تو قرآن کا مقرر کردہ لعان کا حکم جاری ہوا اور پھر کسی پر ظلم کیے بغیر ان دونوں میں جدائی کرا دی گئی۔
+## نوجوان زائرین کے لیے
+ایک شخص نے اپنی بیوی پر نبی کے سامنے الزام لگایا، جو قرآن میں مقرر کردہ نرم طریقہ کار پر عمل کر رہی تھی، پھر انہیں جدا کر دیا بغیر کسی کو نقصان پہنچائے۔

@@ -2,11 +2,13 @@
 id: person/aq-sunqur-bursuqi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/aq-sunqur-bursuqi.md}
 ---
-## خلاصہ
-آق سنقر برسقی موصل کے امیر اور سلطان محمود سلجوقی کے قائدین میں سے تھے۔ وہ صلیبیوں کے خلاف جہاد میں مصروف رہے۔ 520ھ/1126ء میں باطنیوں نے موصل کی جامع مسجد میں نماز کے دوران انہیں قتل کیا۔ {cite:dawlat-uthmaniyya-salabi p. 35}
+## جائزہ
+آق سنقر البرسقی، موصل کے سردار اور سلجوقی سلطان محمود کے کمانڈروں میں سے ایک۔ انہوں نے صلیبیوں کے خلاف جہاد میں حصہ لیا۔ انہیں 520 ہجری ⁦(1126 عیسوی)⁩ میں موصل کی عظیم مسجد میں نماز پڑھتے ہوئے الباتینی نے قتل کر دیا۔ {cite:dawlat-uthmaniyya-salabi p.35}
 
-صلابی ابن اثیر سے نقل کرتے ہیں کہ وہ ایک نیک ترک غلام تھے، اہلِ علم اور صالحین سے محبت رکھتے تھے، اور نمازوں کو ان کے وقت پر ادا کرتے تھے۔ {cite:dawlat-uthmaniyya-salabi p. 35}
+النصابی ابن الاثیر کی طرف سے دی گئی ایک نیک ترک مملوک کے طور پر بیان کرتے ہیں جو علماء اور نیک لوگوں سے محبت کرتا تھا، اور اس نے اپنے شیڈول میں دعائیں شامل کیں۔ {cite:dawlat-uthmaniyya-salabi p.35}
 
-اضافی ماخذ کی ضرورت ہے: عیسوی سال ہجری سے اخذ کیا گیا ہے۔
+## محققین کے لیے نوٹس
+- گریگورین سال اسلامی ⁦(ہجری)⁩ سال سے ماخوذ ہے اور اس کے لیے ایک اضافی ماخذ درکار ہے۔

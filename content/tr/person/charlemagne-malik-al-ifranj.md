@@ -2,17 +2,16 @@
 id: person/charlemagne-malik-al-ifranj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/charlemagne-malik-al-ifranj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/charlemagne-malik-al-ifranj.md}
 ---
-
-## Özet
-Charle-Tabin, Al-Mas'udi tarafından bahsedilen Frankların kralları arasında yer alan kral olarak yer alır ve Latince tarihlerde Şarlman olarak bilinir. {cite:muruj-al-dhahab p.358}
+## Genel Bakış
+Frankların Kralı Charla ibn Tabin, El-Mas'udi tarafından sunulan krallar listesinde. Latin tarihinde Şarlman olarak bilinir. {cite:muruj-al-dhahab p.358}
 
 ## Krallar listesinde
-Al-Mas'udi, listenin Dyerbada Piskoposu Armaz'dan geldiğini, onun saltanatının yirmi altı yıl sürdüğünü ve bunun Endülüs hükümdarının hükümdarıyla örtüştüğünü belirtir. {cite:muruj-al-dhahab p.358}
+Al-Mas'udi, listenin Jarbada Piskoposu Armaz'dan geldiğini, piskoposun yirmi altı yıl sürdüğünü ve tarihlerinin Endülüs hükümdarlarının dönemine denk geldiğini söyler. {cite:muruj-al-dhahab p.358}
 
-Bu listeye göre, oğulları ona karşı savaştı ve Franklar onların yüzünden yok oldu. {cite:muruj-al-dhahab p.359}
+Bu listeye göre, oğulları daha sonra birbirleriyle kavga etmiş ve Franklar bu yüzden yok edilmiştir. {cite:muruj-al-dhahab p.359}
 
-## Not
-Latin tarihlerine ait veri referansından Charlemagne ile eşleştirmek; ek bir kaynak gerektirir.
+## Notlar
+- Şarlman'ın tanımlanması, Latin tarihleri için veri okunmasına dayanır. Ek bir kaynak gerektirir.

@@ -1,13 +1,14 @@
 ---
 id: person/khalid-ibn-sufyan-al-hudhali
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/khalid-ibn-sufyan-al-hudhali.md}
 ---
 
-## موجز
-رجل من [[group/hudhayl|هذيل]] قال فيه النبي لعبد الله بن أنيس إنه بلغه أنه يجمع الناس لغزوه وهو بنخلة أو بعرنة. {cite:ibn-hisham-saqqa 4/267} فخرج إليه [[person/abdullah-ibn-unays|عبد الله بن أنيس]] وحده، فوجده في ظعن يرتاد لهن منزلاً، فانتسب له إلى خزاعة وقال إنه سمع بجمعه لمحمد فجاء ليكون معه، فمشى معه حتى أمكنه فقتله بالسيف وخرج، فلما قدم على النبي أعطاه [[object/staff-of-abdullah-ibn-unays|عصا]]؛ انظر [[event/killing-of-khalid-ibn-sufyan-al-hudhali|الخبر]]. {cite:ibn-hisham-saqqa 4/267} {cite:ibn-hisham-saqqa 4/268}
+## نظرة عامة
+رجل من [[group/hudhayl|هدايل]]، الذي أخبر النبي عبد الله بن العنايس أنه سمع أنه كان يجمع الناس لمهاجمته عندما كان في نخلى أو في أورانا. {cite:ibn-hisham-saqqa 4/267} [[person/abdullah-ibn-unays|عبد الله بن أونيس]] خرج إليه وحده، فوجده في مجموعة من النساء يبحثون عن معسكر لهم. أخبره أنه من خزعة وسمع عن تجمعاه ضد محمد، وجاء لينضم إليه. سار معه حتى أتيحت له الفرصة، ثم قتله بالسيف وخرج. عندما جاء إلى النبي، أعطاه النبي [[object/staff-of-abdullah-ibn-unays|الموظفون]]. انظر [[event/killing-of-khalid-ibn-sufyan-al-hudhali|الحساب]]. {cite:ibn-hisham-saqqa 4/267} {cite:ibn-hisham-saqqa 4/268}
 
 ## علامات الرواية
-- «بنخلة أو بعرنة» شك من الراوي في المكان. {cite:ibn-hisham-saqqa 4/267}
-- وصفه بجمع الناس لغزو النبي هو ما «بلغ» النبي، ولا يروي ابن إسحاق عنه شيئاً من جهته هو.
+- "في نخلة أو في 'أورانا' هو شك المرسل حول المكان. {cite:ibn-hisham-saqqa 4/267}
+- وأنه كان يجمع الناس ضد النبي هو ما "وصل" إلى النبي؛ ابن إسحاق لا يروي عنه شيئا من جانبه.

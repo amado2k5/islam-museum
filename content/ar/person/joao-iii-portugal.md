@@ -1,11 +1,12 @@
 ---
 id: person/joao-iii-portugal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/joao-iii-portugal.md}
 ---
 ## موجز
-ملك البرتغال في عهد [[person/khayr-al-din-barbarossa|خير الدين بربروسة]] {cite:dawlat-uthmaniyya-salabi p. 219}.
+ملك البرتغال في [[person/khayr-al-din-barbarossa|خير الدين بربروسا]] يوم {cite:dawlat-uthmaniyya-salabi p. 219}.
 
-## استفتاء الجلاء
-لما بلغه وصول الأسطول العثماني بقيادة خير الدين إلى الشمال الأفريقي في ٣ ربيع الأول ٩٤١هـ/١٣ سبتمبر ١٥٣٤م، بعث استفتاءً إلى وجهاء بلاده وأعيانها وأساقفتها: هل تُترك آسفي وأزمور للمغاربة أم يُحتفظ بهما حصوناً؟ فكانت أجوبة رجال الدين شبه موحدة بالنصح بالتخلي عن المراكز الجنوبية — سانتاكروز وآسفي وأزمور — لضآلة أهميتها قياساً إلى نفقاتها، وتوجيه القوة إلى المراكز الشمالية وتحسين دفاع سبتة خشية هجوم خير الدين {cite:dawlat-uthmaniyya-salabi p. 219}.
+## التشاور
+عندما وصل إليه خبر أن الأسطول العثماني بقيادة خير الدين وصل إلى شمال أفريقيا في 3 ربيع الأول 941/13 سبتمبر 1534، أرسل استشارة إلى النبلاء والنبلاء والأساقفة في مملكته: هل يجب ترك صافي وعظمور للمغاربة أم احتجازهما كحصون؟ كانت إجابات رجال الدين شبه متفقة في نصح التخلي عن المواقع الجنوبية — سانتا كروز، صافي، عزمور — باعتبارها أقل قيمة بكثير من تكلفتها، وتركيز القوة على المواقع الشمالية ودفاعات سبتة ضد هجوم مخيف من خير الدين {cite:dawlat-uthmaniyya-salabi p. 219}.

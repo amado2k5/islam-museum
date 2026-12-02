@@ -2,11 +2,11 @@
 id: event/mutah-halt-at-maan
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/mutah-halt-at-maan.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/mutah-halt-at-maan.md}
 ---
 ## Visión general
-El ejército de Mu'tah acampó en [[place/maan|Ma'an]], en la tierra de Siria, como parte de [[event/battle-of-mutah|la batalla de Mu'tah]]. Se enteraron de que Heraclio había descendido en Mab, en al-Balqa', con cien mil romanos, y de que otros tantos se le habían unido de Lakhm, Judham, al-Qayn, Bahra' y Bali. {cite:ibn-hisham-saqqa}
+El ejército de Mu'tah acampó en [[place/maan|Mamá]], en territorio sirio, como parte de [[event/battle-of-mutah|la batalla de Mu'tah]]. Se les informó de que Heraclio había descendido a Mab, en la región de al-Balqa', con cien mil romanos, y que tropas similares se habían unido a él procedentes de Lakhm, Judham, al-Qayn, Bahra' y Bali. {cite:ibn-hisham-saqqa}
 
-## La arenga
-La gente dudó durante dos días sobre pedir refuerzos. [[person/abd-allah-ibn-rawaha|Abd Allah ibn Rawaha]] los animó y los instó a seguir adelante en busca de una de las dos cosas buenas: la victoria o el martirio. {cite:ibn-hisham-saqqa}
+## El discurso
+Durante dos días, los soldados dudaron sobre la posibilidad de solicitar refuerzos. [[person/abd-allah-ibn-rawaha|Abd Allah ibn Rawaha]] los animó y exhortó a continuar su camino para obtener una de las dos cosas buenas: la victoria o el martirio. {cite:ibn-hisham-saqqa}

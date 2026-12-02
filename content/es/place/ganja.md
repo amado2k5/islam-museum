@@ -2,13 +2,13 @@
 id: place/ganja
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/ganja.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/ganja.md}
 ---
 ## Visión general
-Yaqut describe Kanja como una gran ciudad y la capital de la tierra de Arran; los hombres de letras la llamaban Janza. {cite:mujam-al-buldan-sader-1995 4 p.482}
+Yaqut describe a Kanja como una gran ciudad y la capital de la tierra de Arran; los hombres de letras la llamaron Janza. {cite:mujam-al-buldan-sader-1995 4 p.482}
 
-## La entrada de Yaqut
-Yaqut afirma que Kanja era la ciudad principal de Arran y que los literatos la llamaban Janza, con j, n y z. {cite:mujam-al-buldan-sader-1995 4 p.482} La distingue de otra Kanja en la región de Lurestán, entre Juzestán e Isfahán. {cite:mujam-al-buldan-sader-1995 4 p.482}
+## Entrada de Yaqut
+Yaqut afirma que Kanja era la ciudad principal de Arran y que los estudiosos la llamaban Janza, con las letras j, n y z. {cite:mujam-al-buldan-sader-1995 4 p.482} Lo distingue de otro Kanja situado en la región de Lurstán, entre Juzistán e Isfahán. {cite:mujam-al-buldan-sader-1995 4 p.482}
 
-La entrada es breve y no da historia de la ciudad. La identificación con la ciudad moderna de Azerbaiyán es del propio registro, no de Yaqut.
+El artículo es breve y no retrata la historia de la ciudad. La identificación con la ciudad moderna de Azerbaiyán es una hipótesis específica del autor, no de Yaqut.

@@ -1,14 +1,15 @@
 ---
 id: person/shihab-al-din-ghuri
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/shihab-al-din-ghuri.md}
 ---
-## موجز
-شهاب الدين أبو المظفر محمد بن سام الغوري، ملك غزنة وبعض خراسان. {cite:kamil-ibn-al-athir p.303-305}
+## نظرة عامة
+شهاب الدين أبو المظفر محمد بن سام الغوري، ملك غزنة وجزء من خراسان {cite:kamil-ibn-al-athir p.303-305}.
 
 ## وصف ابن الأثير
-وصفه ابن الأثير بأنه كان شجاعاً مقداماً كثير الغزو إلى بلاد الهند، عادلاً في رعيته، حاكماً بينهم بما يوجبه الشرع. وكان القاضي بغزنة يحضر داره أربعة أيام في الأسبوع، فيحكم، وتنفذ أصحاب السلطان أحكامه على الصغير والكبير والشريف والوضيع. {cite:kamil-ibn-al-athir p.303-305}
+يصفه ابن الأثير بأنه شجاع وجريء، كان غالبا ما يهاجم أراضي الهند فقط لرعاياه، وحاكما بينهم حسب ما يقتضيه القانون. كان القاضي في غزنة يحضر بيته أربعة أيام في الأسبوع، ويصدر الحكم، وكان وكلاء السلطان ينفذون أحكامه على الصغار والكبار، على النبلاء والوضيعين على حد سواء {cite:kamil-ibn-al-athir p.303-305}.
 
-## مقتله
-قتله الكوكرية، وقيل الإسماعيلية، بدميك في أول ليلة من شعبان سنة 602هـ وهو عائد من لهاور. ودفن بالمدرسة التي أنشأها بغزنة. {cite:kamil-ibn-al-athir p.303-305}
+## وفاته
+قتل على يد الكوكية، ويقال الإسماعيليون في دامك في الليلة الأولى من شعبان عام 602 ه، أثناء عودته من لهور. دفن في المدرسة التي بناها في غزنة {cite:kamil-ibn-al-athir p.303-305}.

@@ -2,11 +2,11 @@
 id: person/al-maziri
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-maziri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/al-maziri.md}
 ---
-## Visión general
-Abu 'Abdallah Muhammad b. 'Ali b. 'Umar b. Muhammad al-Tamimi al-Maziri, jurista y muhaddith malikí, figura entre los notables mencionados; comentó el Sahih Muslim y escribió Idah al-mahsul fi burhan al-usul y varias obras de adab —excelentes y exactas—; su nisba es a Mazar, una ciudad en la isla de Sicilia. {cite:wafayat-ayan}
+## Resumen
+El filósofo y erudito de hadices Malikli Abu Abdullah Muhammad ibn Ali ibn Umar ibn Muhammad al-Tamimi al-Mazari es una de las figuras importantes mencionadas; él explicó el Sahih Muslim. Escribió el libro 'Idah al-Mahsul fi Burhan al-Usul' y escribió varios libros sobre literatura. Era una persona culta y talentosa; su linaje procede de la ciudad de Mazer, en la isla de Sicilia. {cite:wafayat-ayan}
 
 ## Obras en el corpus OpenITI
-El corpus OpenITI contiene 3 obras bajo el identificador de autor 0536IbnCaliMazariTamimi, entre ellas: Idah; Muclim Bi Fawaid Muslim; Sharh Talqin. {cite:openiti-corpus 0536IbnCaliMazariTamimi}
+El blog OpenITI de este autor bajo el ID 0536IbnCaliMazariTamimi conserva tres obras, entre ellas Explicación de la cosecha de Burhan al-Usul, Maestro con los beneficios del Islam y Sharh al-Taklin. {cite:openiti-corpus 0536IbnCaliMazariTamimi}

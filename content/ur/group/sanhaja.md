@@ -2,12 +2,13 @@
 id: group/sanhaja
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/sanhaja.md}
 ---
-## خلاصہ
-ابن خلدون کے نزدیک صنہاجہ تین عظیم بربر اقوام میں سے ایک ہیں، باقی دو لمطہ اور ہوارہ ہیں، اور یہ [[group/berbers|بربر]] میں سے ہیں۔ ان کا مسکن صحرا اور اس کے پہاڑ ہیں۔ {cite:tarikh-ibn-khaldun-ibar p.1645}
+## جائزہ
+ابن خلدون کے مطابق، سنہاجہ تین عظیم بربر قوموں میں سے ایک ہیں، لامتا اور حوارا کے ساتھ۔ وہ ان میں شامل ہیں [[group/berbers|بربر]]. اس کا وطن صحرا اور اس کے پہاڑ ہیں۔ {cite:tarikh-ibn-khaldun-ibar p.1645}
 
-## شاخیں
-ان میں نقاب پوش ہیں: لمتونہ، جدالہ اور مسوفہ کے قبائل، جو مرابطون کی سلطنت کے مالک تھے۔ ان میں آلِ زیری اور آلِ حماد بھی ہیں جو افریقیہ اور القلعہ کے بادشاہ تھے۔ ابن خلدون بیان کرتے ہیں کہ صحرا میں ان کی باقیات اپنی پہلی حالت پر ابن خلدون کے زمانے تک قائم تھیں۔ {cite:tarikh-ibn-khaldun-ibar p.1657}
+## ان کی شاخیں
+ان میں لمٹونا، جدلہ، اور صوفہ کے قبائل شامل تھے، جو المرابطی ریاست سے تعلق رکھتے تھے۔ ان میں بنو زیری اور بنو حماد شامل تھے، جو افریقیہ اور قلعہ کے بادشاہ تھے۔ ابن خلدون کہتے ہیں کہ ان کی باقیات صحرا میں ان کے زمانے تک اپنی اصل حالت میں رہیں۔ {cite:tarikh-ibn-khaldun-ibar p.1657}
 
-دیکھیے [[group/lamtuna|لمتونہ]] اور [[group/masufa|مسوفہ]]۔
+دیکھیں [[group/lamtuna|لامتونا]] و [[group/masufa|ملبوس]].

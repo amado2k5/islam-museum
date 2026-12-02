@@ -1,15 +1,16 @@
 ---
 id: person/ibn-hubaysh-hafiz
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ibn-hubaysh-hafiz.md}
 ---
 
-## موجز
-عبد الرحمن بن حبيش الأنصاري المريي، آخر الحفاظ بالأندلس. {cite:nafh-tib-maqqari p.467}
+## نظرة عامة
+عبد الرحمن بن حبيش الأنصاري الميري، آخر من حفظوا الأندلس. {cite:nafh-tib-maqqari p.467}
 
-## في قلعة المرية
-ينقل المقري عنه قوله: كنت في قلعة المرية لما وقع الاستيلاء عليها، فقلت لزعيم الروم، وهو ابن بنت الأذفونش، إني أحفظ نسبك إلى هرقل. فذكره له، فقال له: اخرج أنت وأهلك ومن معك طلقاء بلا شيء. {cite:nafh-tib-maqqari p.467}
+## في قلعة ألميريا
+نقل المقاري كلماته: "كنت في حصن ألميريا عندما تم الاستيلاء عليها، وأخبرت سيد الرومان، الذي كان حفيد ألفونسو، أنني أستطيع تتبع نسبه إلى هيراقليوس." قال له ذلك، فقال السيد: "اخرجوا أنت، أنت وعائلتك ومن يرافقك، محررين بلا شيء." {cite:nafh-tib-maqqari p.467}
 
-## تلاميذه
-هو شيخ ابن دحية و[[person/ibn-hawtallah|ابن حوط الله]] وأبي الربيع الكلاعي. {cite:nafh-tib-maqqari p.467}
+## طلابه
+كان معلم ابن ضحيا،[[person/ibn-hawtallah|ابن هوت الله]] وأبو الربيع الكلائي. {cite:nafh-tib-maqqari p.467}

@@ -2,12 +2,14 @@
 id: person/ala-al-dawla-ibn-kakuya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ala-al-dawla-ibn-kakuya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ala-al-dawla-ibn-kakuya.md}
 ---
-## Özet
-Alaa al-Dawla ibn Kakuyeh, Daylamlıların İsfahan'daki kralı, [[polity/kakuyid-dynasty|Kakuyid hanedanının hükümdarlarından]] biriydi. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+İsfahan'daki Daylamlı lider Alaa al-Dawla ibn Kakuyya, liderlerden biri [[polity/kakuyid-dynasty|Kakwede Eyaleti]]. {cite:tarikh-ibn-khaldun-ibar}
 
-Sultan Mahmud bin Sabuktakin'e itaat etti ve 420 Hicri'de ona bir vaaz verdi. Sonra Mas'ud ibn Mahmoud İsfahan'a gitti, ondan hüküm sürdü ve bazı yoldaşlarını halef olarak atadı. Halk valisine karşı isyan etti ve onu öldürdü. {cite:tarikh-ibn-khaldun-ibar}
+## Yönetim Dönemi
+Sultan Mahmud bin Sebaktekin'e itaat etti ve vaaz 420 Hicri yılında ona verildi. Sonra Mas'ud bin Mahmud İsfahan'a geldi ve şehri ele geçirdi, bazı yoldaşlarını yönetti, böylece halkı bir vekil karşısında intihar etti ve onu öldürdü. {cite:tarikh-ibn-khaldun-ibar}
 
-429 Hicri yılında, işgalciler Rayy'yi bastığında Rayy'nin Emiri idi ve İbn Haldun'a göre, korkunç yağmalar ve öldürmeler işlediler. {cite:tarikh-ibn-khaldun-ibar}
+## Görüşe göre
+İbn Haldun'a göre, 429 Hicri yılında Ghuzlar onu işgal ettiğinde Ra'ay Emiri idi ve yağma ve öldürme suçları işlediler. {cite:tarikh-ibn-khaldun-ibar}

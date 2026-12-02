@@ -1,19 +1,20 @@
 ---
 id: work/jawharat-al-tawhid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/work/jawharat-al-tawhid.md}
 ---
 
 ## موجز
-جوهرة التوحيد لإبراهيم اللقاني المالكي ⁦(ت. 1041هـ)⁩ منظومة في مائة وأربعة وأربعين بيتاً على بحر الرجز جمعت أصول الاعتقاد في الإلهيات والنبوات والسمعيات؛ متن العقيدة المدرسي عند الأزهرية {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+قصيدة إبراهيم اللقاني المالكي ⁦(توفي 1041 هجري)⁩ هي قصيدة تتكون من مئة وأربعين سطرا في وزن الرجاز؛ تقول هذه القصيدة أسس الإيمان في الألوهية والنبوءة والسمع؛ الأزهريون {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam} المدرسة هي نص قبري.
 
 ## المؤلف
-المؤلف: اللقاني مالكي أزهري من علماء القرن الحادي عشر.
+المؤلف: العالم في القرن الحادي عشر اللقاني المالكي أزهري.
 
-## الشروح والدرس
-عليها شرح المؤلف «هداية المريد» وشرح ابنه عبد السلام اللقاني والباجوري {cite:al-mutun-al-ilmiyya-azhar}.
+## الشروحات والدرس
+تفسير المؤلف ل"هداية الموريد" وابنه عبد السلام اللقاني والبجوري. {cite:al-mutun-al-ilmiyya-azhar} تعليقات.
 
 ## للزوار الصغار
-جوهرة التوحيد قصيدة تحفظ أصول الاعتقاد في دروس الأزهر والحلق.
+جوهرة الإلهة الواحدة هي قصيدة تحافظ على أسس الإيمان في تعاليم الأزهر والدائرة.
 

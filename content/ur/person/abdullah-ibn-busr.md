@@ -2,10 +2,11 @@
 id: person/abdullah-ibn-busr
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abdullah-ibn-busr.md}
 ---
-## تعارف
-عبداللہ بن بسر بن ابی بسر، معمر صحابی، "برکہ الشام" ابو صفوان مازنی، حمص کے رہنے والے۔ ان کی احادیث کم اور صحبت مختصر ہے، البتہ ان کے بھائی عطیہ اور صماء اور ان کے والد کی صحبت تھی۔ انہوں نے عثمان کے دور میں معاویہ کے ساتھ قبرس کی مہم میں حصہ لیا۔ {cite:siyar-alam-nubala-ideas-house p.2357}
+## جائزہ
+عبداللہ ابن بصیر ابن ابی بصر، جو طویل عرصے سے ساتھی تھے، "مبارک شام" ابو صفوان الموزینی حمص سے؛ ان کی گفتگو محدود تھی اور بال چھوٹے تھے، جبکہ ان کے بھائی عطیہ اور السمہ اور ان کے والد بھی الشباب میں شریک تھے۔ انہوں نے معاویہ کے ساتھ عثمان کی قیادت میں قبرص کی مہم کی قیادت کی۔ {cite:siyar-alam-nubala-ideas-house p.2357}
 
-## اخبار
-صفوان بن عمرو نے ان کی پیشانی پر سجود کا نشان دیکھا۔ انہوں نے خبر دی کہ رسول اللہ نے بچپن میں ان کے سر پر ہاتھ پھیرا اور فرمایا یہ لڑکا ایک صدی جیے گا — اور وہ سو برس جیے۔ واقدی کے مطابق وہ ۸۸ھ میں فوت ہوئے اور شام میں آخری صحابی تھے جو وفات پائے۔ {cite:siyar-alam-nubala-ideas-house p.2357}
+## رپورٹس
+صفوان ابن عمرو نے اس کے ماتھے پر سجدہ کا نشان دیکھا؛ کہا جاتا ہے کہ رسول اللہ نے بچپن میں اس کا سر مسح کیا اور کہا کہ وہ ایک صدی زندہ رہے گا — اور سو سال زندہ رہیں گے۔ الواقدی کہتے ہیں کہ وہ 88 ہجری میں وفات پا گئے، جو شام میں آخری مرنے والے صحابہ تھے۔ {cite:siyar-alam-nubala-ideas-house p.2357}

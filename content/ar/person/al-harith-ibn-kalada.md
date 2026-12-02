@@ -1,15 +1,16 @@
 ---
 id: person/al-harith-ibn-kalada
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-harith-ibn-kalada.md}
 ---
-## موجز
-الحارث بن كلدة، يوصف بأنه طبيب العرب المشهور. {cite:muruj-al-dhahab p.598}
+## نظرة عامة
+الحارث بن كلادة، الذي وصف بأنه الطبيب الشهير للعرب. {cite:muruj-al-dhahab p.598}
 
-## خبر الخزيرة
-تذكر الرواية أنه أكل مع [[person/abu-bakr|أبي بكر]] خزيرة مسمومة، فقال له: ارفع يدك، إن فيها سم سنة، وأنا وأنت نموت في يوم واحد، فماتا معاً عند انقضاء السنة.
+## قصة المرق
+يروي التقرير أنه أكل مرقا مسموما مع [[person/abu-bakr|أبو بكر]]، فقال له: "ارفع يدك، فهي سم لمدة عام، وسنموت أنا وأنت في نفس اليوم"، فماتوا معا في نهاية السنة.
 
-وعند المسعودي أن اليهود سمّت أبا بكر في طعام، فأكل معه الحارث بن كلدة فعمي، وكان السم لسنة، ومرض أبو بكر قبل وفاته بخمسة عشر يوماً. {cite:muruj-al-dhahab p.598}
+يقول المسعودي إن اليهود سمموا أبو بكر في وجبة، وأن الحارث بن كلدة أكل معه وفقد بصره، واستمر السم لمدة عام، ومرض أبو بكر قبل وفاته بخمسة عشر يوما. {cite:muruj-al-dhahab p.598}
 
-المصدر الثاني ⁦(تاريخ الخلفاء)⁩ مدرج في البيانات دون صفحة. والخبر بمصدر واحد، ويحتاج إلى مصدر إضافي.
+المصدر الثاني ⁦(تاريخ الخلفة)⁩ مدرج في البيانات بدون صفحة. التقرير يعتمد على مصدر واحد ويحتاج إلى مصدر إضافي.

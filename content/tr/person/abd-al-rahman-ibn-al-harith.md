@@ -2,13 +2,13 @@
 id: person/abd-al-rahman-ibn-al-harith
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-rahman-ibn-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abd-al-rahman-ibn-al-harith.md}
 ---
-## Özet
-Abd al-Rahman ibn al-Haris ibn Hisham Qurashi Makhzumi, Mekke halkının okunucularından biridir. Osman, Kur'an'ı kopyalama komitesine Zayd bin Tebit, Abdullah ibn al-Zubeyr ve Said ibn al-As ile birlikte dahil edilmiştir. {cite:sahih-al-bukhari 4987}
+## Genel Bakış
+Abd al-Rahman ibn al-Haris ibn Hisham, bir Kureyşi el-Mukhazm olarak, Mekke'nin okunucularından biriydi. Uthman, onu Zayd ibn Thabit, Abdullah ibn al-Zubayr ve Sa'd ibn al-'As ile birlikte el yazmalarının kopyalanması komitesine dahil etti. {cite:sahih-al-bukhari 4987}
 
-## Kur'an Komitesi'nde
-O, anlaşmazlıklarını Kurayş diliyle yazmaları emredilen üç Kureyşten biridir. Olay, [[event/uthman-standardizes-mushaf|Osman'ın Kur'an derlemesinde ayrıntılı olarak yer]] almaktadır. {cite:sahih-al-bukhari 4987}
+## Komitede
+Kendisi, üzerinde anlaşmazlık yaptıkları şeylerin yazılmasını emreden üç Qureyş'ten biridir. Olay ayrıntılı olarak [[event/uthman-standardizes-mushaf|Osman liderliğinde Kur'an'ın derlenmesi]]. {cite:sahih-al-bukhari 4987}
 
-Ek bir kaynak gerekiyor: Sayfa verilerinde doğum veya ölüm yılı belirtilmemiş.
+İkinci bir kaynak gereklidir: veriler doğum veya ölüm yılını göstermez.

@@ -1,11 +1,12 @@
 ---
 id: place/philadelphia
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/place/philadelphia.md}
 ---
-## Overview
-Philadelphia is a populated place in Pennsylvania, in the United States, according to the iDAI.gazetteer. {cite:idai-gazetteer 2092977}
+## Abstract
+According to the catalog of the German Archaeological Institute, Philadelphia is a populated area in the state of Pennsylvania, United States. {cite:idai-gazetteer 2092977}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2092977 with the preferred name «Philadelphia», classed as a populated place; its parent in the hierarchy is «Pennsylvania (State)», an administrative unit. Among the names it records are «Philly» (English), «Filadelfia» (Italian) and «Филадельфия» (Russian). It links the place to GeoNames no. 4560349. {cite:idai-gazetteer 2092977}
+The catalog of the German Archaeological Institute lists this area under its preferred name "Philadelphia" under the number 2092977; this area is classified as a settlement area, and its highest origin in the series is the administrative unit called "Pennsylvania (State)." Among the names it records are "Philly" in English, "Philadelphia" in Italian, and "Филадельфия" in Russian. The location is linked to the 4560349 number in Geumiz. {cite:idai-gazetteer 2092977}

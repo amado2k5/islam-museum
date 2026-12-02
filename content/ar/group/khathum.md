@@ -1,14 +1,16 @@
 ---
 id: group/khathum
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/khathum.md}
 ---
+
 ## موجز
-قبيلة عربية ينسب إليها ابن إسحاق أسماء بنت عميس «الخثعمية». {cite:ibn-hisham-saqqa 4/3}
+قبيلة عربية يتتبع إليها ابن إسحاق أسماء بنت أميس، ويصفها ب"الخذمية" {cite:ibn-hisham-saqqa 4/3}.
 
-## في غزوة صرد لجرش
-لجأت خثعم إلى [[place/jurash|جرش]] فدخلوها مع أهلها حين سمعوا بمسير المسلمين، فحاصرهم [[person/surad-ibn-abdullah-al-azdi|صرد بن عبد الله]] ثم أوقع بهم عند جبل شكر؛ انظر [[event/surad-campaign-against-jurash|غزوة صرد لجرش]]. {cite:ibn-hisham-saqqa 4/234} ويقول ابن إسحاق إن خثعم كانت تُغير على الأزد في الجاهلية وتعتدي في الشهر الحرام. {cite:ibn-hisham-saqqa 4/235}
+## في غارة سوراد على جوراش
+لجأ خاثم إلى [[place/jurash|جوراش]]. دخلوه مع شعبها عندما سمعوا عن مسيرة المسلمين. [[person/surad-ibn-abdullah-al-azdi|سعاد بن عبد الله]] حاصروهم، ثم ضربهم في جبل شوكر. انظر [[event/surad-campaign-against-jurash|حملة سوراد ضد جوراش]] {cite:ibn-hisham-saqqa 4/234}. يقول ابن إسحاق إن الخثام كانوا يهاجمون الأزد في الجاهلية، وأنهم كانوا يخطئون في الشهر المقدس {cite:ibn-hisham-saqqa 4/235}.
 
-## عند المسعودي
-في نسبهم تنازع: من ألحقهم باليمن ومن جعلهم من ولد أنمار بن نزار. {cite:muruj-al-dhahab p.431}
+## وفقا للمسعودي
+نسبهم محل نزاع. بعضهم يربطهم باليمن، وآخرون يجعلهم من نسل أنور بن نزار {cite:muruj-al-dhahab p.431}.

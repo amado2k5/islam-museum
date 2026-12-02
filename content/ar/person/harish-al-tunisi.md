@@ -1,13 +1,15 @@
 ---
 id: person/harish-al-tunisi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/harish-al-tunisi.md}
 ---
-## موجز
-حريش رجل من جند الثغر في تونس. يروي البلاذري في فتوح البلدان أنه جمع جمعاً على الأغلب بن سالم، عامل موسى الهادي، وحاصره في القيروان. {cite:futuh-buldan-maarif-1407}
+
+## نظرة عامة
+حرش، رجل من جيش الحدود في تونس. يذكر البلذوري في "فتوحات الأراضي" أنه جمع جيشا ضد الأغلاب بن سليم، حاكم موسى الهادي، وحاصره في القيروان. {cite:futuh-buldan-maarif-1407}
 
 ## نهاية الحصار
-أصيب الأغلب بسهم فمات، فانهزم حريش وجيشه. تبعهم أصحاب الأغلب ثلاثة أيام وقتلوهم، وقتلوا حريشاً في موضع يعرف بسوق الأحد. وتنبّه بيانات المتحف إلى أن الأصل يرد فيه أيضاً «نافد» و«خريش»، فضبط الاسم يحتاج إلى مصدر إضافي. {cite:futuh-buldan-maarif-1407}
+أصيب الأغلاب بسهم ومات، وهزم هاريش وجيشه. طاردهم رجال الأغلاب لمدة ثلاثة أيام وقتلوهم، وقتلوا هاريش في مكان يعرف بسوق الأحد. تشير بيانات المتحف إلى أن النسخة الأصلية تحتوي أيضا على "نفيد" و"خرايش"، لذا يحتاج الاسم الصحيح إلى مصدر إضافي. {cite:futuh-buldan-maarif-1407}
 
-وهو مشارك في [[event/death-of-al-aghab|مقتل الأغلب]] بدور الحاصر المنهزم المقتول.
+شارك في [[event/death-of-al-aghab|قتل الأغلاب]] كالمحاصر المهزوم الذي قتل.

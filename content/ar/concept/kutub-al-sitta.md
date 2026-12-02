@@ -1,14 +1,15 @@
 ---
 id: concept/kutub-al-sitta
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/kutub-al-sitta.md}
 ---
-## موجز
-الكتب الستة في اصطلاح المتأخرين: [[work/sahih-al-bukhari|صحيح البخاري]]، و[[work/sahih-muslim|صحيح مسلم]]، و[[work/sunan-abi-dawud|سنن أبي داود]]، و[[work/jami-al-tirmidhi|جامع الترمذي]]، و[[work/sunan-al-nasai|سنن النسائي]]، و[[work/sunan-ibn-majah|سنن ابن ماجه]]. {cite:sahih-al-bukhari} {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi} {cite:sunan-al-nasai} {cite:sunan-ibn-majah}
+## نظرة عامة
+الكتب الستة، حسب مصطلحات العلماء اللاحقين، هي: [[work/sahih-al-bukhari|صحيح البخاري]], [[work/sahih-muslim|الصحيح المسلم]], [[work/sunan-abi-dawud|سنن أبي داوود]], [[work/jami-al-tirmidhi|جامي الترمذي]], [[work/sunan-al-nasai|سنن النسائي]]، و [[work/sunan-ibn-majah|سنان بن ماجة]]. {cite:sahih-al-bukhari} {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi} {cite:sunan-al-nasai} {cite:sunan-ibn-majah}
 
-## مكانتها
-هي أبرز مصنفات الحديث المسندة المرتبة على الأبواب. وصارت مرجع الأمة الأوسع في الحديث النبوي منذ القرن الخامس الهجري. يحتاج إلى مصدر إضافي لتحديد هذا التاريخ.
+## مكانتهم
+وهي أبرز مجموعات الأحاديث التي تحتوي على سلاسل نقل مرتبة حسب الفصول. كانت أوسع مرجع في المجتمع للحديث النبوي منذ القرن الخامس هجري. هناك حاجة إلى مصدر إضافي لتأكيد هذا التاريخ.
 
-## اختلاف العد
-يضم بعضهم [[work/muwatta-malik|موطأ مالك]] أو مسند أحمد بدل سنن ابن ماجه. {cite:muwatta-malik}
+## الاختلافات في العد
+بعضها يشمل [[work/muwatta-malik|موطا مالك]] أو مسند أحمد بدلا من سنان بن ماجاه. {cite:muwatta-malik}

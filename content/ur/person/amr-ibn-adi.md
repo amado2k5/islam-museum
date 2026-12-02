@@ -2,13 +2,15 @@
 id: person/amr-ibn-adi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/amr-ibn-adi.md}
 ---
+
 ## خلاصہ
-عمرو بن عدی بن نصر لخمی، [[place/al-hira|حیرہ]] پر لخمی بادشاہوں میں پہلے بادشاہ: [[person/jadhima-al-abrash|جذیمہ]] کی وفات کے بعد ساسانی بادشاہ سابور بن اردشیر کے زمانے میں اس منصب پر آئے۔ {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
+عمرو ابن عدی بن نصر الخامی لخمی کے پہلے بادشاہ تھے۔ [[place/al-hira|الجھن]]. موت کے بعد ان کا فیصلہ [[person/jadhima-al-abrash|جادیما]]، خسرو صبور ابن اردشیر کے دور حکومت میں {cite:mubarakpuri-raheeq p. 26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
-## ان کا خاندان
-ان کے جد نصر بن ربیعہ حیرہ کے منذر بادشاہوں کے باپ ہیں، جو لخم میں سے تھے اور [[group/kahlan|کہلان]] کے بطنوں میں سے تھے جو یمن سے ہجرت کر آئے۔ {cite:mubarakpuri-raheeq p.17} پھر لخمی بادشاہ قباذ بن فیروز کے زمانے تک حیرہ پر یکے بعد دیگرے آتے رہے۔ {cite:mubarakpuri-raheeq p.26} دیکھیے [[polity/lakhmid-kingdom|حیرہ کی سلطنت]]۔
+## اس کا گھر
+نصر ابن ربیعہ، ان کے دادا، الحیرہ کے المندر کے بادشاہوں کے والد تھے، جو کخم قبیلوں سے تعلق رکھتے تھے [[group/kahlan|کہلان]] وہ لوگ جو یمن سے ہجرت کر کے آئے {cite:mubarakpuri-raheeq p. 17}. پھر لخمید بادشاہ الحیرہ میں ایک دوسرے کے بعد اقتدار میں آئے یہاں تک کہ قباد بن فیروز کے دور تک {cite:mubarakpuri-raheeq p. 26}. دیکھیں [[polity/lakhmid-kingdom|سلطنت الحیرہ اللقمہ]].
 
-## چھوٹے زائرین کے لیے
-عمرو بن عدی حیرہ میں بیت لخم کے پہلے بادشاہ تھے؛ ان کی نسل سے فارس کے پاس عرب بادشاہ صدیوں تک آتے رہے۔
+## نوجوان زائرین کے لیے
+عمرو ابن عدی الحیرہ میں بیت لحم کے پہلے بادشاہ تھے۔ اپنی نسل سے، وہ عرب بادشاہوں کے جانشین تھے جنہوں نے صدیوں تک فارس پر حکومت کی۔

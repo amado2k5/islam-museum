@@ -2,10 +2,11 @@
 id: place/nuqm-sanaa-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/nuqm-sanaa-yemen.md}
 ---
-## خلاصہ
-راوی اسے [[place/sanaa|صنعاء]] پر مشرف پہاڑ بتاتا ہے {cite:sira-hadi-ila-al-haqq p.228}۔ شعبان 288ھ میں ہادی کے مخالف اس پر اترے اور وہاں پڑاؤ ڈالا، اور [[person/al-hadi-yahya-al-rassi|ہادی]] نے اس کے دامن میں شعبان کی چودہ تاریخ گزرنے پر اتوار کو ان سے لڑائی کی ⁦([[event/battle-of-nuqm-shaban-288|معرکۂ نقم]])⁩، پھر رمضان میں ([[event/second-fight-at-nuqm-in-ramadan-288]]) اور ذی القعدہ میں ([[event/fight-at-nuqm-in-dhu-al-qada-and-the-hakamis-commander-is-killed-288]]) {cite:sira-hadi-ila-al-haqq p.229}۔ راوی اس کے نیچے کی بستی اور اس کے دروازوں ⁦(درب القطیع، درب الجبانہ، درب ابن زامرد)⁩ کا ذکر کرتا ہے {cite:sira-hadi-ila-al-haqq p.229}۔
+## جائزہ
+راوی اسے ایک پہاڑ کے طور پر بیان کرتا ہے جو اس پر نظر رکھتا ہے [[place/sanaa|صنعاء]] {cite:sira-hadi-ila-al-haqq p.228}. الہادی کے مخالفین وہاں آباد ہوئے اور شعبان 288 ہجری میں وہاں کیمپ لگایا۔ [[person/al-hadi-yahya-al-rassi|الہادی]] انہوں نے اتوار کو اپنے قدموں میں ان کا سامنا کیا، شعبان کے چودہ دن بعد ⁦([[event/battle-of-nuqm-shaban-288|نقم کی جنگ]])⁩، اور پھر رمضان کے دوران [[event/second-fight-at-nuqm-in-ramadan-288]] اور ذو القعدہ میں [[event/fight-at-nuqm-in-dhu-al-qada-and-the-hakamis-commander-is-killed-288]] {cite:sira-hadi-ila-al-haqq p.229}. راوی نیچے واقع گاؤں اور اس کے دروازوں ⁦(درب القطیع، درب الجبنہ، درب بن زمورید)⁩ کا ذکر کرتا ہے {cite:sira-hadi-ila-al-haqq p.229}.
 
 ## تفصیل
-کتاب نہ نقشے کے محدد دیتی ہے نہ فاصلہ، اور عجائب گھر اس کا مقام قیاس سے نہیں بتاتا۔
+کتاب میں کوئی کوآرڈینیٹس یا فاصلہ فراہم نہیں کیا گیا، اور میوزیم اس کی جگہ کا اندازہ لگانے کی ہمت نہیں کرتا۔

@@ -1,12 +1,13 @@
 ---
 id: person/muhammad-ibn-al-musayyib
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-al-musayyib.md}
 ---
-## موجز
-أبو الدرداء محمد بن المسيب بن رافع بن مقلد، أمير بني عقيل. أسس ملكهم بالموصل بعد أن قتل أبا طاهر وأصحابه وسار إليها فملكها. {cite:tarikh-ibn-khaldun-ibar}
 
-بعث بهاء الدولة أبا جعفر الحجاج بن هرمز فغلب عليها، فزحف إليه في قومه ومن اجتمع من العرب. فكان الظفر للديلم. وتوفي سنة 386هـ ⁦(996م، والتحويل مشتق)⁩، فولي أخوه علي ثم استقر الملك لأخيهما المقلد. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+أبو الدرداء محمد بن المسيب بن رفيع بن مقلد، أمير [[group/banu-uqayl|بني عقيل]]. أسس حكمهم في الموصل بعد أن قتل أبو طاهر ورفاقه وسار هناك، واستولى عليها. {cite:tarikh-ibn-khaldun-ibar}
 
-انظر: [[group/banu-uqayl|بنو عقيل]].
+## الموصل
+أرسل بهاء الدولة أبو جعفر الحجاج بن هرمز الذي تغلب عليها. سار محمد ضده مع شعبه والعرب الذين تجمعوا معه، وذهب النصر إلى الديلم. توفي في عام 386 ه ⁦(996 م، كما تعود التحويل)⁩، وخلفه أخوه علي، حتى تم الحكم لأخيهم المقلد. {cite:tarikh-ibn-khaldun-ibar}

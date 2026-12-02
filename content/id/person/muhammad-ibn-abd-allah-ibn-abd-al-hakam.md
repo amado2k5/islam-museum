@@ -2,12 +2,14 @@
 id: person/muhammad-ibn-abd-allah-ibn-abd-al-hakam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-ibn-abd-allah-ibn-abd-al-hakam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/muhammad-ibn-abd-allah-ibn-abd-al-hakam.md}
 ---
-## Ringkasan
-Abu Abdullah Muhammad ibn Abdullah ibn Abd al-Hakam al-Masri adalah seorang ahli hukum. Ia mendengar dari Ibn Wahb dan Ashhab, di antara para sahabat Malik, serta menemani [[person/al-shafii|al-Shafi'i]] dan mempelajari hukum di bawah bimbingannya. {cite:tabaqat-fuqaha-abbas-1981 p.52}
 
-Selama masa ujian (Isu Penciptaan Al-Qur'an), ia dibawa ke Baghdad kepada Ibn Abi Du'ad, namun ia tidak menjawab permintaan dan dikembalikan ke Mesir. Akhirnya ia menjadi pemimpin di Mesir. {cite:tabaqat-fuqaha-abbas-1981 p.52}
+## Ikhtisar
+Abu Abdullah Muhammad ibn Abdullah ibn Abd al-Hakam al-Masri, seorang ahli hukum. Ia mendengar dari Ibn Wahb dan Ashhab dari para sahabat Malik, dan ia juga sering menemani [[person/al-shafii|Al-Shafi'i]] Ia belajar hukum di bawah bimbingan Anna. {cite:tabaqat-fuqaha-abbas-1981 p.52}
 
-Al-Shirazi menyebutkan bahwa ia meninggal pada tahun 260 H. Tanggal kematian masih diperdebatkan dan memerlukan sumber tambahan. {cite:tabaqat-fuqaha-abbas-1981 p.52}
+## Pengadilan Inkuisisi
+Di pengadilan Inkuisisi terkait penciptaan Al-Qur'an, ia dibawa ke Baghdad kepada Ibn Abi Da'd. Ia tidak menjawab permintaan tersebut, sehingga ia kembali ke Mesir. Ia mencapai kepemimpinan di Mesir. {cite:tabaqat-fuqaha-abbas-1981 p.52}
+
+Al-Shirazi mengatakan ia meninggal sekitar tahun 260. Tanggal kematian masih diperdebatkan dan memerlukan sumber tambahan. {cite:tabaqat-fuqaha-abbas-1981 p.52}

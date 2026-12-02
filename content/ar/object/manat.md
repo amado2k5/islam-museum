@@ -1,18 +1,18 @@
 ---
 id: object/manat
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/object/manat.md}
 ---
-
 ## موجز
-مناة من أقدم أصنام العرب في عرض الرحيق المختوم: كانت بالمشلل على ساحل البحر الأحمر بالقرب من [[place/qudayd|قديد]]، وهي مع [[object/al-lat|اللات]] و[[object/al-uzza|العزى]] أكبر أوثانهم {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
+تعد مانات واحدة من أقدم تماثيل العرب في رواية الرحيق المختوم. كانت تقع في المشلال، على ساحل البحر الأحمر بالقرب من [[place/qudayd|قديد]]، وبالاشتراك مع [[object/al-lat|اللط]] و [[object/al-uzza|العزا]] كان من أعظم أصنامهم {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
-## في ترتيب الأصنام
-يذكر المؤلف أن من أقدم أصنامهم مناة، ثم اتخذوا اللات في الطائف، ثم اتخذوا العزى بوادي نخلة، ثم كثر الشرك وكثرت الأوثان في كل بقعة من الحجاز حتى صار لكل قبيلة ثم في كل بيت صنم {cite:mubarakpuri-raheeq p.35}. مراسم عبادتها في [[concept/ibadat-al-asnam-jahiliyya|عبادة الأصنام في الجاهلية]].
+## على ترتيب التماثيل
+يشير المؤلف إلى أن من أقدم أصنامهم كانت منات. ثم أخذوا الطائف، ثم استولوا على العزا في وادي نخلى. ثم تضاعفت الشرك وتضاعفت الأصنام في كل جزء من الحجاز، حتى أصبح لكل قبيلة تمثال ثم كل بيت {cite:mubarakpuri-raheeq p.35}. تغطي طقوس عبادته ب [[concept/ibadat-al-asnam-jahiliyya|عبادة الأصنام في الجاهلية]].
 
 ## ما لم يُذكر هنا
-تعظيم الأوس والخزرج لمناة وهدمها بعد الفتح في مداخلها.
+تبجيل العوس والخزرج لمنات، وهدمه عند مداخله بعد الفتح.
 
-## للزوار الصغار
-مناة صنم قديم على ساحل البحر بين مكة والمدينة، عبده بعض العرب قبل الإسلام.
+## للزوار الشباب
+مانات هو تمثال قديم يقع على الساحل البحري بين مكة والمدينة، وكان بعض العرب يعبدونه قبل الإسلام.

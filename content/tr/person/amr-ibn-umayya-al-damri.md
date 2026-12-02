@@ -2,14 +2,14 @@
 id: person/amr-ibn-umayya-al-damri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/amr-ibn-umayya-al-damri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/amr-ibn-umayya-al-damri.md}
 ---
-Amr ibn Umayyah ibn Khuwaylid al-Damri al-Kinani, bedevilerden ve Müslümanların gözünden gelen önde gelen bir dost ve şövalye; İslam'a geçtikten sonra biyografideki olaylara tanık oldu ve Müslüman çölünde el-Mundhir ibn Muhammed ile birlikte Bir Ma'una trajedisine katılanlar arasındaydı. {cite:mubarakpuri-raheeq}
+Çölün önde gelen yoldaşlarından ve bir şövalyesi olan Amr ibn Umayye ibn Khuwaylid al-Damari al-Kinani, Müslümanların gözü önündeydi. İslam'a geçtikten sonra biyografideki olaylara tanık oldu ve Müslüman sürüsünden al-Mundhir ibn Muhammed ile birlikte Bir Ma'unah trajedisine katılanlar arasındaydı. {cite:mubarakpuri-raheeq}
 
-Kuşların etrafında döndüğünü ve yoldaşlarının kanadığını görünce kavga ettiler. El-Mundhir öldürüldü, Amr yakalandı; Emir ona Mudar'dan geldiğini söyleyince alnını kesti ve annesine borçlu olduğu köle yemininden kurtardı. Kur'an'ın şehitlik haberini Peygamber'e götürerek Medine'ye döndü. {cite:mubarakpuri-raheeq}
+İkisi kuşların havada süzüldüğünde, yanlarına gelip kanlar içinde arkadaşlarını gördüler ve savaştılar. Al-Mundhir öldürüldü ve Amr esir alındı. Amir ibn al-Tufayl onun Madri'den geldiğini öğrenince alnını kesti ve annesi kesilmiş bir köleyi özgürleştirme yeminini yerine getirmek için serbest bırakıldı. Amr, okunan şehitlik haberini Peygamber'e götürerek ikincil şehre döndü. {cite:mubarakpuri-raheeq}
 
-Amr bin Umeyye, Peygamber için atanmış bir memur ve güvenilir bir diplomatik elçiydi. Peygamber tarafından Habeşistan Kralı Asahma el-Nacesi'ye elçi olarak seçildi, davet mektuplarını taşıyarak Um Habiba ile evlendi. Muaviye'nin halifeliğinin sonunda Medine'de öldü. {cite:mubarakpuri-raheeq}
+Amr bin Umeyye, Peygamber'in atadığı ve güvenilir bir diplomatik elçiydi. Peygamber tarafından Habeşistan kralı Aşama el-Nagus'a elçi olarak seçildi; davet mesajları ve um Habiba'nın evliliği konularını taşıdı. Muaviye'nin geç halifeliğinde Medine'de öldü. {cite:mubarakpuri-raheeq}
 
-## Ebu Sufyan'ı öldürmek için Mekke'ye gönderildi
-İbn Hisham, İbn İshaq'ın 'Iddat al-Ba'wuth'ta bahsetmediği şeylerin yanı sıra, Hubayb ibn Adi'nin öldürülmesinden sonra Peygamber'in onu Ebu Sufyan ibn Harb'ı ve Cebbar ibn Sakhr'i öldürmesi için Mekke'ye gönderdiğini anlatır. Mekke'yi fark etti ve kaçtı, mağaralarına bakan bir Qureyş'i öldürdü, Hubaib'den bir odun parçası indirip uçuruma attı ve dönüş yolunda Banu al-Dayl'den tek gözlü bir şeyhi Kureyş'e tanık olarak ve başkalarını büyüledi; [[event/mission-of-amr-ibn-umayya-against-abu-sufyan|bkz. rapor]]. {cite:ibn-hisham-saqqa 4/282} {cite:ibn-hisham-saqqa 4/283} {cite:ibn-hisham-saqqa 4/284}
+## Mekke'ye yaptığı görev ve Abu Sufyan'ı öldürmek
+İbn Hisam, görev listelerinde İbn İshaq tarafından bahsedilmemiş bir pasajda, Habib ibn Ad'ın öldürülmesinden sonra Peygamber'in onu Ebu Sufyan ibn Harb'ı Cebbar ibn Sakhr ile birlikte öldürmek üzere Mekke'ye gönderdiğini anlatır. Mekke'de tespit edildi ve kaçtı. Yolda, bir mağaradaki saklandıkları yeri gören Qureyşi öldürdü, el-Habib'e ait bir tahta direği devirdi ve bir vadiye attı. Dönüş yolunda, Kureyş'in bir gözü olan bir casus olan Banu el-Dil'den yaşlı bir adamı öldürdü ve başka bir adamı yakaladı; bkz. [[event/mission-of-amr-ibn-umayya-against-abu-sufyan|Rapor]]. {cite:ibn-hisham-saqqa 4/282} {cite:ibn-hisham-saqqa 4/283} {cite:ibn-hisham-saqqa 4/284}

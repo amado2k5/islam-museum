@@ -1,18 +1,18 @@
 ---
 id: polity/qutlughkhanid-kirman
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/qutlughkhanid-kirman.md}
 ---
-
-## موجز
-أتابكية كرمان المعروفة بخانات قطلغ. أسسها براك حاجب، أحد قواد دولة الخطا الذين دخلوا خدمة خوارزمشاه محمد بكرمان سنة 619هـ. {cite:tarikh-islam-hasan-ibrahim p.89-90}
+## نظرة عامة
+أتابجيت كرمان، المعروفة باسم قطلغخانيين. أسسها باراك الخادم الخاني، أحد قادة دولة الخيطان الذي دخل خدمة خوارزمشاه محمد في كرمان عام 619 ه. {cite:tarikh-islam-hasan-ibrahim p.89-90}
 
 ## مع الخوارزميين
-ظلت البلاد خاضعة اسمياً للخوارزميين في عهد جلال الدين منكبرتي، وكان براك نائباً له. ثم حاول الاستقلال سنة 623هـ فأرسل إلى المغول يحثهم على حربه. {cite:tarikh-islam-hasan-ibrahim p.89-90}
+ظلت الأرض اسميا خاضعة للخوارزميين في عهد جلال الدين منغبورني، وكان باراك نائبه. ثم حاول الاستقلال في عام 623 ه، وأرسل إلى المغول يحثهم على محاربته. {cite:tarikh-islam-hasan-ibrahim p.89-90}
 
-## في طاعة الإيلخانيين
-دامت دولتهم في طاعة الإيلخانيين من ركن الدين خوجه الحق إلى قطب الدين محمد، ثم أرملته قطلغ خاتون التي حكمت كرمان من 655 إلى 681هـ. {cite:tarikh-islam-hasan-ibrahim p.89-90}
+## في عهد الإلخانات
+ظلت دولتهم تحت طاعة الإلخانات، من ركن الدين خوجة الحق إلى قطب الدين محمد، ثم أرملته قطلوغ خاتون، التي حكمت كرمان من 655 إلى 681 ه. {cite:tarikh-islam-hasan-ibrahim p.89-90}
 
 ## النهاية
-انقرض أمرهم نحو سنة 703هـ. {cite:tarikh-islam-hasan-ibrahim p.89-90}
+انتهت علاقتهما حوالي عام 703 ه. {cite:tarikh-islam-hasan-ibrahim p.89-90}

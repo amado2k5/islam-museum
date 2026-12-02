@@ -1,17 +1,18 @@
 ---
 id: person/muayqib-ibn-abi-fatima
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muayqib-ibn-abi-fatima.md}
 ---
 ## موجز
-مهاجر إلى الحبشة قدم في السفينتين؛ كان خازن عمر بن الخطاب على بيت مال المسلمين، وكانت صلته بآل سعيد بن العاص. {cite:ibn-hisham-saqqa 4/4}
+مهاجر إلى الحبشة جاء على السفينتين؛ كان حارس عمر بن الخطاب على خزينة المسلمين، وكانت رباطه ببيت سعيد بن العس. {cite:ibn-hisham-saqqa 4/4}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق رابع أربعة نفر من بني عبد شمس في السفينتين. {cite:ibn-hisham-saqqa 4/4} ووصفه بأنه خازن عمر بن الخطاب على بيت مال المسلمين، وأنه كان «إلى آل سعيد بن العاص» أي في ولائهم أو صلتهم، وقد عبّر الكتاب بحرف الجر ولم يزد. {cite:ibn-hisham-saqqa 4/4}
+يسميه ابن إسحاق الرابع من بين أربعة رجال لبني عبد شمس في السفينتين. {cite:ibn-hisham-saqqa 4/4} يصفه بأنه حارس عمر بن الخطاب على خزينة المسلمين، وبأنه "إلى بيت سعيد بن العس" — أي في ارتباطهم أو العقاب؛ وقد عبر الكتاب عن ذلك بحرف جر ولم يقل المزيد. {cite:ibn-hisham-saqqa 4/4}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-abd-shams|بني عبد شمس]] {cite:ibn-hisham-saqqa 4/4}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-abd-shams|بني عبد شمس]] {cite:ibn-hisham-saqqa 4/4}
 
 ## ملاحظات المصدر والتمريض
-- طبيعة صلته بآل سعيد بن العاص ⁦(حليف أم مولى)⁩ لا يصرّح بها النص؛ لم نفترضها.
+- طبيعة صلته ببيت سعيد بن العاص ⁦(الحليف أو العميل)⁩ غير مذكورة في النص؛ لم نفترض ذلك.

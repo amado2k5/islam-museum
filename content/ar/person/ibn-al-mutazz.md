@@ -1,14 +1,16 @@
 ---
 id: person/ibn-al-mutazz
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-mutazz.md}
 ---
-## موجز
-عبد الله بن المعتز بويع له بالخلافة سنة 296هـ بعد خلع المقتدر، وتلقب بالمنتصف بالله، وهو لقب اختاره لنفسه كما يروي الطبري. {cite:tabari-tarikh-abu-al-fadl j.11 p.31}
 
-## الخلافة القصيرة
-يذكر السيوطي أنه أجاب الخلعاء بشرط ألا يكون في الأمر دم، فبايعه القواد والقضاة والأعيان ولقبوه الغالب بالله، واستوزر محمد بن داود بن الجراح. ثم انصرفوا عنه منهزمين بلا قتال، فهرب وحُبس ثم أُخرج ميتاً. {cite:tarikh-khulafa-minhaj-1434 p. 585-586}
+## نظرة عامة
+أقسم عبد الله بن المعتز الولاء للخلافة في عام 296ه بعد خلع المقتدر، واتخذ اللقب الملكي المنتصر بالله. يروي الطبري أنه اختار هذا اللقب لنفسه. {cite:tabari-tarikh-abu-al-fadl j.11 p.31}
+
+## خلافة قصيرة
+يقول السيوتي إنه أجاب المخلوعين بشرط ألا يكون هناك دماء في الأمر. ثم أقسم القادة والقضاة والنبلاء الولاء له وأعطوه لقب غالب بالله، وعين محمد بن داود بن جراح وزيره. ثم انسحبوا منه مهزومين ودون قتال. فر وسجن، وأخرج ميتا. {cite:tarikh-khulafa-minhaj-1434 p. 585-586}
 
 ## الأدب
-يصفه المسعودي بأنه أديب بليغ شاعر مطبوع، قريب المأخذ سهل اللفظ، حسن الاختراع للمعاني. {cite:muruj-al-dhahab p. 650-651}
+يصفه المسعودي بأنه رجل أدبي بليغ وشاعر بالفطرة، ذو أسلوب سهل ونطق سلس، وموهبة رائعة في اختراع المعانين. {cite:muruj-al-dhahab p. 650-651}

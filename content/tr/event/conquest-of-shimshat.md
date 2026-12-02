@@ -2,12 +2,13 @@
 id: event/conquest-of-shimshat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-shimshat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-shimshat.md}
 ---
-## Özet
-El-Baladhuri'ye göre, [[person/uthman-ibn-affan|Osman bin Affan tahta geçtiğinde]], Muaviyet [[person/muawiya-ibn-abi-sufyan|'i Levant, Cezire ve sınırlarında topladı ve ona dördüncü Ermeni eyaleti olan Şemşet'e baskın yapmasını emretti. {cite:futuh-buldan-maarif-1407 p.259}]]
+## Genel Bakış
+Al-Baldhouri, şöyle anlatır ki, [[person/uthman-ibn-affan|Osman bin Affan]] Halife oldu, çünkü topladığı gibi. [[person/muawiya-ibn-abi-sufyan|Muawiya]] Suriye, ada ve sınırları ile ilgili olarak, Ermenistan IV'ün Şemchat'ına saldırmasını emretti. {cite:futuh-buldan-maarif-1407 p.259}
 
-Habib ibn Maslama [[person/habib-ibn-maslama|ve]] Safwan ibn al-Mu'[[person/safwan-ibn-al-muattal|tal onları oraya gönderdi]] ve birkaç gün sonra Edessa Antlaşması kapsamında burayı fethettiler. Safwan orada kaldı ve Muaviye'nin halifeliğinin sonunda orada öldü. Muawiya'nın kendisinin de onlarla birlikteyken burayı fethettiği söylenir. {cite:futuh-buldan-maarif-1407 p.259}
+## Al-Fath
+Ona karşı gönderildi [[person/habib-ibn-maslama|Habib bin Maslama]] و [[person/safwan-ibn-al-muattal|Safvan bin El-Mu'tal]], ve birkaç gün sonra Edessa'daki koşullara benzer koşullarda ele geçirdiler. Safwan orada kaldı ve Muawiya'nın halifeliğinin sonunda orada öldü. Muawiya'nın kendisinin de onunla birlikte saldırdığı söylenir. {cite:futuh-buldan-maarif-1407 p.259}
 
-Al-Baladhuri, Konstantin'in 133 Hicri'de burayı fethettiğini ancak bunu başaramadığını belirtmiştir. Al-Mutawakkil burayı Taxariyah yapana kadar Kharajit olarak kalmıştır. [[event/conquest-of-jazira|Adanın fethi]] kapsamındadır ve konumu [[place/shimshat|Şamşat]]'tır. {cite:futuh-buldan-maarif-1407 p.259}
+Baldhuri, Konstantin'in 133 Hicri'de ona karşı bir kamp kurduğunu ancak ele geçiremediğini belirtir. Burası el-Mutawakkil tarafından ilhak edilene kadar bir kharac toprağı olarak kalmıştır. Burası [[event/conquest-of-jazira|Fath Al Jazeera]], ve yeri [[place/shimshat|Shimshat]]. {cite:futuh-buldan-maarif-1407 p.259}

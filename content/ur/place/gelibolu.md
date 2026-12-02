@@ -2,10 +2,11 @@
 id: place/gelibolu
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/gelibolu.md}
 ---
-## خلاصہ
-آئی ڈی اے آئی گیزیٹیئر کے مطابق گیلیبولو، جسے انگریزی میں گیلی پولی کہا جاتا ہے، ایک آباد مقام ہے۔ {cite:idai-gazetteer 2102584}
+## جائزہ
+گلیپولی، جسے انگریزی میں گلیپولی کہا جاتا ہے، iDAI.gazetteer کے مطابق ایک آباد جگہ ہے۔ {cite:idai-gazetteer 2102584}
 
-## آئی ڈی اے آئی گیزیٹیئر میں
-جرمن آثاریاتی ادارے کا آئی ڈی اے آئی گیزیٹیئر اس مقام کو نمبر 2102584 کے تحت ترجیحی نام «Gallipoli» سے درج کرتا ہے اور اسے آباد مقام قرار دیتا ہے؛ درجہ بندی میں اس کا بالائی مقام «Çanakkale (Vilâyeti)» ہے جو ایک انتظامی اکائی ہے۔ درج شدہ ناموں میں «Gelibolu» ⁦(ترکی)⁩، «Callipolis» ⁦(لاطینی)⁩ اور «Καλλίπολις» ⁦(یونانی)⁩ شامل ہیں۔ یہ مقام پلیئیڈس کے نمبر 501450 اور جیو نیمز کے نمبر 746983 سے جڑا ہے۔ {cite:idai-gazetteer 2102584}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن انسٹی ٹیوٹ آف آرکیالوجی کے iDAI.gazetteer نے اس جگہ کو نمبر 2102584 کے تحت ترجیحی نام 'گلیپولی' کے تحت درج کیا ہے، اور اسے ایک آباد جگہ کے طور پر درجہ بند کیا گیا ہے؛ درجہ بندی میں مرکزی نام 'چانکالی ⁦(ویلایتی)⁩' ہے، جو ایک انتظامی یونٹ ہے۔ درج ناموں میں 'گلیپولی' ⁦(ترکی میں)⁩، 'کالیپولس' ⁦(لاطینی میں)⁩، اور 'Καλλίπολις' ⁦(یونانی میں)⁩ شامل ہیں۔ یہ جگہ جھومر نمبر 501450 اور نام گیونام نمبر 746983 سے منسلک ہے۔ {cite:idai-gazetteer 2102584}

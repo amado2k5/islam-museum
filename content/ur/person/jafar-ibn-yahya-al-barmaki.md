@@ -2,14 +2,16 @@
 id: person/jafar-ibn-yahya-al-barmaki
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/jafar-ibn-yahya-al-barmaki.md}
 ---
 
-## خلاصہ
-جعفر بن یحییٰ البرمکی، [[person/yahya-ibn-khalid-al-barmaki|یحییٰ بن خالد البرمکی]] کے بیٹے، اور [[group/barmakids|برامکہ]] میں سے تھے۔ {cite:tarikh-dawla-abbasiyya-taqqush}
+## جائزہ
+جعفر ابن یحییٰ البرمکی، ابن [[person/yahya-ibn-khalid-al-barmaki|یحییٰ بن خالد البرمکی]], اور ایک [[group/barmakids|پاراماکڈز]]. {cite:tarikh-dawla-abbasiyya-taqqush}
 
-طبری ذکر کرتے ہیں کہ ان کی ہلاکت اور برامکہ کی ہلاکت کا سبب رشید کا ان کے اور ان کی بہن عباسہ بنت المہدی کے معاملے میں صبر کرنا تھا۔ {cite:tabari-tarikh-abu-al-fadl j.8 p.294}
+## خزاں
+الطبری کہتے ہیں کہ برمکیوں کی تباہی الرشید کے صبر کی وجہ سے ہوئی، جو ان کے ساتھ اور ان کی بہن عباسہ ⁦(المہدی کی بیٹی)⁩ کے ساتھ تھے۔ {cite:tabari-tarikh-abu-al-fadl j.8 p.294}
 
-مسعودی روایت کرتے ہیں کہ امین کعبہ سے نکلتے وقت ان کے سامنے قسم کھاتے تھے، اور یہی بات ام جعفر کے ان سے کینہ کا سبب بنی۔ {cite:muruj-al-dhahab p. 341} وہ ایک خبر بھی روایت کرتے ہیں کہ ان کا خادم ایک ہزار دینار لے کر آیا تاکہ اصمعی کو دے اگر وہ انہیں ہنسا دے، اور ایک بیعت کی خبر جو جعفر نے اکیلے کی۔ {cite:muruj-al-dhahab p. 357}
+المسعودی روایت کرتے ہیں کہ جب الامین کعبہ سے نکلا تو اس نے اس سے قسم کھائی، اور یہی وجہ تھی کہ ام جعفر اس سے ناراض رہا۔ {cite:muruj-al-dhahab p. 341} وہ ایک ہزار دینار کے بارے میں بھی بیان کرتا ہے جو اس کا خادم السمائعی کو ہنسنے پر دینے کے لیے لے جاتا تھا، اور جعفر کے اکیلے کیے گئے ایک عہد کی رپورٹ بھی بیان کرتا ہے۔ {cite:muruj-al-dhahab p. 357}
 
-تاریخ ولادت و وفات یہاں درج نہیں؛ اس کے لیے اضافی ماخذ درکار ہے۔
+ان کی پیدائش اور وفات کی تاریخیں یہاں درج نہیں ہیں اور اضافی ذرائع کی ضرورت ہے۔

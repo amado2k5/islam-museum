@@ -1,11 +1,12 @@
 ---
 id: person/yazid-ibn-abd-al-madan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yazid-ibn-abd-al-madan.md}
 ---
-## موجز
-يزيد بن عبد المدان من وفد [[group/banu-al-harith-ibn-kab|بني الحارث بن كعب]] الذي قدم على النبي سنة 10هـ. وهو الذي أجاب النبي في المرة الرابعة بقوله: نحن الذين إذا زُجروا استقدموا. وقال له: ما حمدناك ولا حمدنا خالداً، حمدنا الله الذي هدانا بك. {cite:ibn-hisham-saqqa}
+## نظرة عامة
+يزيد بن عبد المدان، من وفد [[group/banu-al-harith-ibn-kab|بني الحارث بن كعب]] الذي جاء إلى النبي في سنة 10 ه. هو الذي أجاب النبي في المرة الرابعة قائلا: "نحن الذين نتقدم عندما يدفعون." وقال له: "لم نسبحك ولا نسبح خالد؛ لقد سبحنا الله الذي أرشدنا من خلالك" {cite:ibn-hisham-saqqa}.
 
 ## إسلامه
-تذكر السيرة أنه أسلم مع قومه على يدي خالد سنة 10هـ وقدم في وفدهم ⁦(ابن هشام ص240)⁩. وهو مذكور ضمن [[event/mission-of-khalid-to-banu-al-harith|بعثة خالد إلى بني الحارث]]. {cite:ibn-hisham-saqqa p.240}
+تذكر السيرة أنه اعتنق الإسلام مع شعبه على يد خالد في سنة 10 ه، وجاء في وفدهم ⁦(ابن هشام، ص. 240)⁩. يذكر من بين [[event/mission-of-khalid-to-banu-al-harith|مهمة خالد إلى بني الحارث]] {cite:ibn-hisham-saqqa p.240}.

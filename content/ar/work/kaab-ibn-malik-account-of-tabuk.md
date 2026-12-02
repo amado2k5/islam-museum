@@ -1,18 +1,19 @@
 ---
 id: work/kaab-ibn-malik-account-of-tabuk
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/kaab-ibn-malik-account-of-tabuk.md}
 ---
 ## موجز
-رواية نقلها ابن إسحاق عن الزهري عن عبد الرحمن بن عبد الله بن كعب عن أبيه عبد الله عن كعب بن مالك في تخلفه عن تبوك وتوبته. {cite:ibn-hisham-saqqa 4/175-181}
+رواية نقلها ابن إسحاق من الزهري، ومن عبد الرحمن بن عبد الله بن كعب، ومن والده عبد الله، ومن كعب بن مالك، عن بقائه في تبوك وتوبته. {cite:ibn-hisham-saqqa 4/175-181}
 
 ## الإسناد
-قال ابن إسحاق: فذكر الزهري محمد بن مسلم بن شهاب، عن عبد الرحمن بن عبد الله بن كعب بن مالك أن أباه [[person/abdullah-ibn-kaab-ibn-malik|عبد الله]]، وكان قائد أبيه حين أصيب بصره، قال: سمعت أبي كعب بن مالك يحدّث حديثه. {cite:ibn-hisham-saqqa 4/175}
+قال ابن إسحاق: ذكر الزهري محمد بن مسلم بن شهاب من عبد الرحمن بن عبد الله بن كعب بن مالك أن والده [[person/abdullah-ibn-kaab-ibn-malik|عبد الله]] — الذي أرشد والده عندما فقد بصره — قال: سمعت والدي كعب بن مالك يروي قصته. {cite:ibn-hisham-saqqa 4/175}
 
-## المضمون
-تبدأ برواية [[person/kaab-ibn-malik|كعب]] لتخلفه وتنتهي بنذره الصدق، وتتناول [[event/the-three-left-behind|الثلاثة الذين خُلّفوا]]. {cite:ibn-hisham-saqqa 4/175-181}
+## المحتوى
+يبدأ ب [[person/kaab-ibn-malik|كعب]] رواية بقائه وتنتهي بقسم الصدق، مغطيا [[event/the-three-left-behind|الثلاثة الذين تركوا خلفهم]]. {cite:ibn-hisham-saqqa 4/175-181}
 
 ## ملاحظات المصدر والتمريض
-- النص كلام كعب بصيغة المتكلم؛ لا يُنسخ هنا بل يُلخّص مع الإحالة إلى الصفحة.
-- في الإسناد حلقة الزهري عن عبد الرحمن ⁦(ص175)⁩.
+- النص هو خطاب كعب بصيغة المتكلم؛ لم ينسخ هنا بل ملخص بالإشارة إلى الصفحة.
+- في الإسناد يوجد رابط الزهري من عبد الرحمن ⁦(ص. 175)⁩.

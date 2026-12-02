@@ -1,14 +1,15 @@
 ---
 id: concept/istidraj
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/istidraj.md}
 ---
 ## موجز
-الاستدراج، كما يعرّفه الشيخ، أن يتابع الله على العبد نعمه وهو مقصّر في طاعته، فيمضي في طريقه وهو لا يعلم. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:44:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:44:30}
+الاستدراج، كما يعرفه الشيخ، هو استمرار الله في نعمته على العبد الذي يقصر في خدمته، بحيث يستمر العبد دون أن يدري. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:44:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:44:30}
 
-## آية في الإملاء
-يستشهد الشيخ بآية في الإملاء والمهلة للمستدرَج، ولم يسمّها الشيخ في التسجيل. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:44:30}
+## بيت عن الراحة
+يقتبس الشيخ آية عن الراحة وتقدم الظالم، ولا يذكرها في التسجيل. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:44:30}
 
 ## من سلسلة شرح الحكم العطائية ⁦(عمر عبد الكافي)⁩
-يشرح عمر عبد الكافي حكمة ابن عطاء الله أن يخاف العبد من وجود إحسان الله إليه ودوام إساءته معه أن يكون ذلك استدراجًا، ويصفها بأنها حكمة خطيرة، ويمثّل بمن لا يصلي إلا الجمعة وفي ماله شبهة ثم يظن أن الله يحبه لأنه يعطيه. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:47:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:48:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:48:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:49:00}
+يشرح عمر عبد الكافي مقولة ابن عطا الله بأن العبد يجب أن يخاف من أن تكون رحمة الله له إلى جانب استمرار خطئه مجرد وهم؛ ويصفها بمقولة خطيرة، ويعطي مثال رجل يصلي فقط أيام الجمعة وثوته مشكوك فيها، ومع ذلك يرى أن الله يحبه لأنه يعطيه إياه. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:47:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:48:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:48:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:49:00}

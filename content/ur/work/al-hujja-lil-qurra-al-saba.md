@@ -4,13 +4,13 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (claude-sonnet-5-5), claude-sonnet-5-5"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (claude-sonnet-5-5)"
-  model: claude-sonnet-5-5
-  run: qiraat-browser-scripts-works-1
-  source: "source/itqan-suyuti scan p. 536; scan page markers"
-  translator_of: content/ar/work/al-hujja-lil-qurra-al-saba.md
+ generated_by: "Claude Code (claude-sonnet-5-5)"
+ model: claude-sonnet-5-5
+ run: qiraat-browser-scripts-works-1
+ source: "source/itqan-suyuti scan p. 536; scan page markers"
+ translator_of: content/ar/work/al-hujja-lil-qurra-al-saba.md
 ---
 ## خلاصہ
 سیوطی کہتے ہیں کہ قراءتوں کی توجیہ جاننا اہم ہے اور ائمہ نے اس پر کتابیں مخصوص کیں، جن میں ابو علی فارسی کی «الحجۃ» ہے۔ {cite:itqan-suyuti p. 536} حاشیہ مصنف کو حسن بن احمد بن عبد الغفار فسوی نحوی ⁦(م 377ھ)⁩ بتاتا ہے اور کہتا ہے کہ «الحجۃ للقراء السبعہ» ابن مجاہد کی «السبعہ» کی شرح ہے اور مطبوع ہے۔ {cite:itqan-suyuti p. 536}

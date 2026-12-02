@@ -2,7 +2,18 @@
 id: person/abu-al-hayyaj-al-asadi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-en-2026-12-01, source: content/ar/person/abu-al-hayyaj-al-asadi.md}
 ---
-## Overview
-Abu al-Hayyaj al-Asadi, that is Amr ibn Malik ibn Ju'ada al-Asadi. Al-Baladhuri says that Sa'd appointed him to lay out the plots for the people on the day Kufa was founded as a garrison city. {cite:futuh-buldan-maarif-1407}
+## Summary
+Abu al-Hayaj al-Asadi is Amr ibn Malik ibn Ja'da al-Asadi. Al-Baladhuri mentions that Sa'd appointed him as the ruler of the land for the people on the day of the settlement of Kufa. {cite:futuh-buldan-maarif-1407}
+
+## Ali's Will to Abu Al-Hayaj (p. 243)
+Al-Sallabi mentions that Ali said to Abu al-Hayaj al-Asadi: "Shall I not send you as the Messenger of Allah sent me to do: do you not leave a statue without erasing it, nor any honorable grave without leveling it?" {cite:sallabi-ali-vol1 p. 243}. The book considers this statement as evidence supporting Ali's denial of statues and honorable graves, attributing it in the footnote to Sahih Muslim in the Book of Funerals {cite:sallabi-ali-vol1 p. 243}.
+
+### Note
+Al-Sallabi presents this advice as part of his critique of the veneration of graves and the celebration of shrines. This criticism is his opinion on the book, which he presented in the article on monotheism alongside other opinions.
+
+
+## From Al-Sallabi's book: Part One (pp. 251–300 from PDF file)
+The book is prepared by the people of Ali police {cite:sallabi-ali-vol1 p. 272}. (See [[concept/shurta]]).

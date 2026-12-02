@@ -2,10 +2,11 @@
 id: place/philadelphia
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/philadelphia.md}
 ---
 ## خلاصہ
-آئی ڈی اے آئی گیزیٹیئر کے مطابق فلاڈیلفیا ریاستہائے متحدہ کی ریاست پنسلوانیا کا ایک آباد مقام ہے۔ {cite:idai-gazetteer 2092977}
+جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ کے مطابق، فلاڈیلفیا ریاست پنسلوانیا، ریاستہائے متحدہ امریکہ کا ایک آباد علاقہ ہے۔ {cite:idai-gazetteer 2092977}
 
-## آئی ڈی اے آئی گیزیٹیئر میں
-جرمن آثاریاتی ادارے کا آئی ڈی اے آئی گیزیٹیئر اس مقام کو نمبر 2092977 کے تحت ترجیحی نام «Philadelphia» سے درج کرتا ہے اور اسے آباد مقام قرار دیتا ہے؛ درجہ بندی میں اس کا بالائی مقام «Pennsylvania (State)» ہے جو ایک انتظامی اکائی ہے۔ درج شدہ ناموں میں «Philly» ⁦(انگریزی)⁩، «Filadelfia» ⁦(اطالوی)⁩ اور «Филадельфия» ⁦(روسی)⁩ شامل ہیں۔ یہ مقام جیو نیمز کے نمبر 4560349 سے جڑا ہے۔ {cite:idai-gazetteer 2092977}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن آثار قدیمہ انسٹی ٹیوٹ کے کیٹلاگ میں اس علاقے کو اس کے پسندیدہ نام "فلاڈیلفیا" کے تحت نمبر 2092977 کے تحت درج کیا گیا ہے؛ یہ علاقہ ایک آبادکاری کے علاقے کے طور پر درجہ بند ہے، اور اس سلسلے میں اس کی سب سے بڑی اصل انتظامی یونٹ "پنسلوانیا ⁦(ریاست)⁩" ہے۔ ان ناموں میں شامل ہیں جو انگریزی میں "فلاڈیلفیا"، اطالوی میں "فلاڈیلفیا"، اور روسی میں "Филадельфия" شامل ہیں۔ یہ مقام گومیز میں 4560349 نمبر سے منسلک ہے۔ {cite:idai-gazetteer 2092977}

@@ -2,12 +2,14 @@
 id: person/al-sharif-al-jurjani-ali-ibn-muhammad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-sharif-al-jurjani-ali-ibn-muhammad.md}
 ---
-## خلاصہ
-علی بن محمد بن علی الجرجانی، جو الشریف کے نام سے معروف ہیں، فلسفہ، منطق، کلام اور بلاغت کے عالم۔ وہ سنہ 740ھ ⁦(1340ء)⁩ میں تاجو میں پیدا ہوئے اور سنہ 816ھ ⁦(1413ء)⁩ میں وفات پائی۔ {cite:mawsuat-a3lam-ulama-adaba}
+## جائزہ
+علی ابن محمد ابن علی الجرجانی، جنہیں الشریف کے نام سے جانا جاتا ہے، فلسفہ، منطق، الہیات اور بلاغت کے عالم تھے۔ وہ 740 ہجری ⁦(1340 عیسوی)⁩ میں تاجو میں پیدا ہوئے اور 816 ہجری ⁦(1413 عیسوی)⁩ میں وفات پا گئے، جیسا کہ "انسائیکلوپیڈیا آف پروٹیناسٹ اسکالرز اینڈ لٹریری مین" میں بیان کیا گیا ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
 
-اضافی ماخذ درکار ہے: ان کی تصانیف، شیوخ اور شاگرد۔
+## محققین کے لیے نوٹس
+- ان کے کام، اساتذہ اور طلبہ کو اضافی وسائل کی ضرورت ہے۔
 
 ## Biblissima اتھارٹی فائل میں
-فرانسیسی Biblissima اتھارٹی فائل اس شخصیت کو شناخت Q16861 کے تحت نام کی صورت «ʿAlī ibn Muḥammad al- Ǧurǧānī (1339?-1413)» کے ساتھ درج کرتی ہے، اور اس صورت میں پیدائش اور وفات کے سال وہی ہیں جو فائل میں ہیں۔ {cite:biblissima Q16861}
+فرانسیسی بائبل کے حوالہ فائل میں اس شخص کو Q16861 کے نام سے 'علی ابن محمد الخورجانی ⁦(1339؟-1413)⁩' کے طور پر درج کیا گیا ہے، اور اس میں پیدائش اور وفات کے سال شامل ہیں جیسا کہ فائل میں ذکر ہے۔ {cite:biblissima Q16861}

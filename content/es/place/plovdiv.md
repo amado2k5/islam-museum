@@ -2,11 +2,11 @@
 id: place/plovdiv
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/plovdiv.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/plovdiv.md}
 ---
 ## Visión general
-Plovdiv está registrada por el Instituto Arqueológico Alemán como lugar poblado y sitio arqueológico, dentro del municipio de Plovdiv. {cite:idai-gazetteer 2066626}
+Plovdiv está registrado por el Instituto Arqueológico Alemán como un lugar poblado y un sitio arqueológico dentro del municipio de Plovdiv. {cite:idai-gazetteer 2066626}
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán registra este lugar con el n.º 2066626 y el nombre preferido «Philippopel», clasificado como lugar poblado y sitio arqueológico; su superior en la jerarquía es el municipio de Plovdiv. Entre los nombres que registra figuran «Filibe», «Φιλιππούπολη», «Plovdiv», y vincula el lugar con el n.º 728193 de GeoNames. {cite:idai-gazetteer 2066626}
+El boletín oficial iDAI del Instituto Arqueológico Alemán clasifica este lugar bajo el número 2066626 con el nombre preferido «Philippopel», clasificado como lugar habitado y yacimiento arqueológico; su lugar matriz en la jerarquía es el municipio de Plovdiv. Entre los nombres que registra están «Filibe», «Φιλιππούπολη», «Plovdiv», y vincula el lugar con GeoNames nº 728193. {cite:idai-gazetteer 2066626}

@@ -1,17 +1,18 @@
 ---
 id: person/said-ibn-al-as-abu-uhayha
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/person/said-ibn-al-as-abu-uhayha.md}
 ---
-## Summary
-Abu Khalid and Amr and Aban; he perished at al-Zurayba toward Ta'if over wealth of his, and Ibn Ishaq relates verses he spoke to his son Amr. {cite:ibn-hisham-saqqa 4/4}
+## Synopsis
+The kunyas of Abu Khalid, Amr, and Aban. He died near his property at the place of Zariba in the Taif region. Ibn Ishaq has quoted some verses composed for his son Amr. {cite:ibn-hisham-saqqa 4/4}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him father of Amr ibn Sa'id and ascribes to him verses he spoke to his son Amr. {cite:ibn-hisham-saqqa 4/4} He says he perished at al-Zurayba toward Ta'if over wealth he had there. {cite:ibn-hisham-saqqa 4/4}
+Ibn Ishaq considered him the father of Amr bin Saeed and attributed to him the verses he composed for his son Amr. {cite:ibn-hisham-saqqa 4/4} He said that he passed away near his property at Zariba in the Taif area. {cite:ibn-hisham-saqqa 4/4}
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-abd-shams|Banu Abd Shams]] {cite:ibn-hisham-saqqa 4/4}
+According to Ibn Ishaq, their connection [[group/banu-abd-shams|Banu Abd Shams]] It is. {cite:ibn-hisham-saqqa 4/4}
 
-## Source notes and markers of doubt
-- The place-name is written "al-Zurayba" as in the page image p. 4; its location was not verified in this batch.
+## Notes on Origin and Tradition
+- The name of the place «Al-Zariba» is written according to the picture on page 4; this time, its location was not investigated.

@@ -1,18 +1,18 @@
 ---
 id: person/akram-diya-al-umari
 lang: ar
-source_lang: ar
-translators: []
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sahih-sira-umari-ulum-hikam-1994 PDF pp. 2, 5, 11–14, 54" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/akram-diya-al-umari.md}
 ---
 ## موجز
-الدكتور أكرم ضياء العمري مؤلف [[work/al-sira-al-nabawiyya-al-sahiha-umari|السيرة النبوية الصحيحة]]، الذي جعل عنوانه الفرعي «محاولة لتطبيق قواعد المحدثين في نقد روايات السيرة النبوية». {cite:sahih-sira-umari-ulum-hikam-1994 p.2}
+الدكتور أكرم ضياء العمري هو مؤلف [[work/al-sira-al-nabawiyya-al-sahiha-umari|السيرة النبوية الصحيحة]]، بعنوان فرعي "محاولة لتطبيق قواعد علماء الحديث على نقد تقارير السيرا". {cite:sahih-sira-umari-ulum-hikam-1994 p.2}
 
-## منهجه في التاريخ
-يدعو إلى الجمع بين منهج المحدثين في نقد الأسانيد ومعطيات النقد التاريخي الحديث بشرط أن تحكمه معايير التصور الإسلامي، ويرى أن الدراسات التاريخية الإسلامية الحديثة ما تزال في بداية الطريق. {cite:sahih-sira-umari-ulum-hikam-1994 p.12} {cite:sahih-sira-umari-ulum-hikam-1994 p.13} {cite:sahih-sira-umari-ulum-hikam-1994 p.14} ويذكر من أعماله مقالاً عن موسى بن عقبة ضمن الدراسات الحديثة عن رواد المغازي. {cite:sahih-sira-umari-ulum-hikam-1994 p.54}
+## نهجه في التاريخ
+يدعو إلى الجمع بين نقد علماء الحديث للسلاسل ونتائج النقد التاريخي الحديث، بشرط أن يحكمه معايير النظرة الإسلامية للعالم، ويعتبر الدراسات التاريخية الإسلامية الحديثة لا تزال في بداية الطريق. {cite:sahih-sira-umari-ulum-hikam-1994 p.12} {cite:sahih-sira-umari-ulum-hikam-1994 p.13} {cite:sahih-sira-umari-ulum-hikam-1994 p.14} من بين أعماله يذكر مقالا عن موسى بن عقيبة ضمن الدراسات الحديثة لرواد أدب الحملات. {cite:sahih-sira-umari-ulum-hikam-1994 p.54}
 
-## للزوار الصغار
-عالم معاصر كتب سيرة النبي معتمداً على أصح الروايات.
+## للزوار الشباب
+عالم حديث كتب حياة النبي باستخدام أكثر التقارير موثوقية.
 
-## ملاحظات للباحثين
-- لا يقدّم الكتاب ترجمة لمؤلفه.
+## ملاحظات بحثية
+- لا يقدم الكتاب أي سيرة ذاتية لمؤلفه.

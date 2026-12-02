@@ -1,13 +1,14 @@
 ---
 id: person/al-muhajir-ibn-abi-umayya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-muhajir-ibn-abi-umayya.md}
 ---
-## موجز
-المهاجر بن أبي أمية بن المغيرة المخزومي، من الصحابة ومن عمال النبي على اليمن كما يذكر البلاذري. وقد اختلفت الروايات في ولايته. فقال بعضهم إن النبي ولّاه صنعاء فقُبض وهو عليها. وقال آخرون إن أبا بكر هو الذي ولّاه إياها. وقال هشام بن الكلبي والهيثم بن عدي إن النبي ولّاه كندة والصدف. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+المهاجر بن أبي أمية بن المغيرة المخزومي، أحد صحابة النبي وأحد حكام اليمن، كما ذكر البلضوري. تختلف التقارير حول حكمه. يقول البعض إن النبي عينه على صنعاء وتوفي أثناء حكمها. ويقول آخرون إن أبو بكر عينه. يقول هشام بن الكلبي والهيثم بن عدي إن النبي عينه على كندا والصدف. {cite:futuh-buldan-maarif-1407}
 
-## في حروب الردة
-يرد اسمه في كتاب أبي بكر بين قادة حروب الردة في اليمن. {cite:futuh-buldan-maarif-1407} وتسجل البيانات دوره عاملاً على صنعاء حين خرج عليه الأسود العنسي، ضمن [[event/dispatch-of-sadaqa-collectors|بعث جباة الصدقة]]. {cite:ibn-hisham-saqqa}
+## في حروب رضا
+يظهر اسمه في رسالة أبو بكر بين قادة حروب رضا في اليمن. {cite:futuh-buldan-maarif-1407} تسجل البيانات دوره كحاكم صنعاء عندما انتفض الأسود الأنسي ضده، داخل [[event/dispatch-of-sadaqa-collectors|إرسال جامعي الصدقات]]. {cite:ibn-hisham-saqqa}
 
-ما لم يُذكر هنا: تاريخ وفاته، وتحتاج إلى مصدر إضافي.
+تاريخ وفاته غير محدد هنا ويحتاج إلى مصدر إضافي.

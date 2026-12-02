@@ -2,14 +2,14 @@
 id: event/ibn-khaldun-parents-die-black-death-1349
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/ibn-khaldun-parents-die-black-death-1349.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/ibn-khaldun-parents-die-black-death-1349.md}
 ---
-## Visión general
-En 1349 la peste negra golpeó [[place/tunis|Túnez]] y se llevó a los dos padres de [[person/ibn-khaldun|Ibn Khaldun]]. {cite:britannica-ibn-khaldun}
+## Resumen
+En 1349 d.C., golpeó la Peste Negra [[place/tunis|Túnez]], matar [[person/ibn-khaldun|su padre y su madre Ibn Khaldun]]. {cite:britannica-ibn-khaldun}
 
 ## Contexto
-La familia había pasado desde España tras la caída de Sevilla y Córdoba y se había asentado en Túnez, donde sus miembros ocupaban altos cargos administrativos. Su padre había dejado la administración para dedicarse a la teología, el derecho y las letras. {cite:britannica-ibn-khaldun}
+La familia de Ibn Khaldun emigró desde al-Ándalus tras la caída de Sevilla y Córdoba y se estableció en Túnez, donde sus miembros ocupaban altos cargos administrativos. Su padre dejó el trabajo administrativo para dedicarse al conocimiento, ya que dominaba el árabe, la poesía y el derecho. {cite:britannica-ibn-khaldun}
 
-## Por qué importa
-La pérdida marcó un punto de inflexión. Ibn Khaldun entró entonces al servicio de gobernantes del Magreb y de España. {cite:britannica-ibn-khaldun}
+## El impacto
+Esta tragedia marcó el inicio de una nueva etapa en la vida de Ibn Khaldun, ya que más tarde se trasladó a servir a los príncipes del Magreb y de al-Ándalus. {cite:britannica-ibn-khaldun}

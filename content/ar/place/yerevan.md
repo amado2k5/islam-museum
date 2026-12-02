@@ -1,11 +1,12 @@
 ---
 id: place/yerevan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/yerevan.md}
 ---
-## موجز
-يرد موضع يريفان في فهرس بليادس بوصفه موقع استيطان قديمًا قرب خط عرض 40.19 شمالًا وخط طول 44.52 شرقًا، وله في العهد العثماني اسم «Revān». {cite:pleiades 863922}
+## نظرة عامة
+تسجل يريفان في كتاب الثريا كموقع استيطان قديم عند حوالي 40.19° شمالا، 44.52° شرقا، وله اسم ريفان من الفترة العثمانية. {cite:pleiades 863922}
 
 ## في فهرس بليادس
-يدرج فهرس بليادس المفتوح لمواضع العالم القديم هذا الموضع بعنوان «Yerevan» ورقمه 863922، ويصنفه مستوطنة، مع موضع موثق من 550 ق.م إلى 30 ق.م. {cite:pleiades 863922} ومن الأسماء المسجلة «Revān» [التركية العثمانية، 1500 م – 1599 م]. {cite:pleiades 863922} ويصفه بأنه موضع قديم ورد ذكره في أطلس بارينغتون للعالمين اليوناني والروماني، لوحة 88، المربع C4. {cite:pleiades 863922}
+يدرج الثريا، السجل المفتوح للأماكن القديمة، هذا المكان تحت عنوان «يريفان» ⁦(الثريا رقم 863922)⁩، مصنفا كمستوطنة، مع موقع موثق بين 550 قبل الميلاد و30 قبل الميلاد. {cite:pleiades 863922} تشمل الأسماء المسجلة «ريفان» [التركية العثمانية، 1500 ميلادي – 1599 ميلادي]. {cite:pleiades 863922} يصفها الثريا بأنها مكان قديم مذكور في أطلس بارينغتون للعالم اليوناني والروماني، الخريطة 88، الشبكة C4. {cite:pleiades 863922}

@@ -2,11 +2,11 @@
 id: place/marseille
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/marseille.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/place/marseille.md}
 ---
-## Ringkasan
-Marseille adalah sebuah situs yang terdaftar oleh Institut Arkeologi Jerman sebagai tempat berpenghuni, di dalam departemen Bouches-du-Rhône. {cite:idai-gazetteer 2080498}
+## Ikhtisar
+Marseille tercatat oleh Institut Arkeologi Jerman sebagai tempat berpenduduk, terletak di departemen Bosch-du-Rhône. {cite:idai-gazetteer 2080498}
 
 ## Dalam katalog Institut Arkeologi Jerman
-Katalog Institut Arkeologi Jerman mencatat situs ini dengan nomor 2080498 sebagai 'Marseille,' mengklasifikasikannya sebagai tempat berpenghuni, dan asal-usulnya dalam urutan ini adalah departemen Bouches-du-Rhône. Nama-namanya meliputi 'Massilia,' 'Massalia,' 'Marseille,' dan terkait dengan nomor 2995469 di Geumés dan 148127 di Pleiades. {cite:idai-gazetteer 2080498}
+Direktori iDAI dari Institut Arkeologi Jerman mencantumkan tempat ini di bawah nomor 2080498, dengan nama pilihan "Marseille," yang diklasifikasikan sebagai tempat berpenduduk; tempat ini terkait dengan administrasi Bosch-du-Rhône. Di antara nama-nama yang tercantum adalah "Massilia," "Masalia," dan "Marseille," dan situs ini terkait dengan nama Geo (nomor 2995469) dan Pleiades (nomor 148127). {cite:idai-gazetteer 2080498}

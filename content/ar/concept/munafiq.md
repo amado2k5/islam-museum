@@ -1,15 +1,16 @@
 ---
 id: concept/munafiq
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/munafiq.md}
 ---
 
-## موجز
-المنافق في الاصطلاح الشرعي من أظهر الإسلام وأبطن الكفر؛ يفرد القرآن سورة المنافقين ويفصّل ابن كثير صفاتهم عندها {cite:tafsir-ibn-kathir}.
+## نظرة عامة
+المنافق في الاستخدام الفقئي اللاهوتي هو من يظهر الإسلام علنا مع إخفاء الكفر؛ يخصص القرآن لهم سورة المنافقون، ويشرح ابن كثير صفاتها {cite:tafsir-ibn-kathir}.
 
-## في التفسير
-يفصّل ابن كثير في تفسيره أبواب المنافقين وصفاتهم وخبرهم في المدينة {cite:tafsir-ibn-kathir}.
+## في المصادر
+يفصل ابن كثير في تفسيره فصول المنافقين، وصفاتهم، ورواياتهم في المدينة {cite:tafsir-ibn-kathir}.
 
 ## في تفسير الطبري
-يصف الطبري المنافقين في آية «ومن الناس من يقول آمنا» بأنهم من يظهر بلسانه التصديق خلاف ما في قلبه ليدفع عن نفسه القتل والسبي، ويرى في الآية دليلًا على بطلان قول الجهمية إن الإيمان التصديق بالقول وحده، لأن الله نفى عنهم الإيمان مع قولهم. هذا رأيه ويُنسب إليه. {cite:tafsir-tabari-shakir-v01 p. 271} {cite:tafsir-tabari-shakir-v01 p. 272}
+يصف الطبري منافقي "ومن بين الناس من يقولون: نؤمن" بأنهم يظهرون تأكيدا بلسان مخالف لقلوبهم لتجنب الموت والأسر. ويرى في الآية دليلا ضد الجهمية أن الإيمان هو تأكيد بالكلمة فقط، لأن الله ينكرهم الإيمان رغم أنهم قالوه. هذه قراءته وينسب إليه. {cite:tafsir-tabari-shakir-v01 p. 271} {cite:tafsir-tabari-shakir-v01 p. 272}

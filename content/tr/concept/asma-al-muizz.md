@@ -2,15 +2,15 @@
 id: concept/asma-al-muizz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-muizz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asma-al-muizz.md}
 ---
 
 ## Özet
-El-Muizz: Kendisine itaat ederek istediği kişiyi onurlandıran ve güçlendiren kişidir. El-Tirmidiy'nin {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 24. isimdir; İbn Kayyim el-Cevziyye, bu isimleri açıklamak için 'Cela' el-Afham'da {cite:jala-afham-ibn-qayyim} bir bölüm ayırmıştır.
+El-Mu'izz: Kendisine itaat ederek istediği kişiyi onurlandıran ve güçlendiren kişidir. Bu, El-Tirmidi'den Ebu Hureyre'nin hadislerinde bahsedildiği gibi, Allah'ın en güzel isimleri listesinde yirmi dördüncü isimdir {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, "Celala" el-Afham'da bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-İsim, 6:143 [[passage/quran-6-143|gibi dizelerde geçer]].
+Bu isim aşağıdaki dizelerde geçer: [[passage/quran-6-143|6:143]].
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.

@@ -2,13 +2,13 @@
 id: person/isa-ibn-wardan-al-hadhdha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/isa-ibn-wardan-al-hadhdha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/isa-ibn-wardan-al-hadhdha.md}
 ---
 ## Özet
 
-Ebu el-Haris İsa bin Vardan el-Medeni el-Hadha', Ebu [[person/abu-jafar-al-qari|Ca'far]] 'ın [[person/sulayman-ibn-jammaz|İbn Cemaz ile birlikte okumasının anlatıcılarından]] biriydi. Yaklaşık 160 Hicri yılında öldü. {cite:nashr-dahman-damascus-1345-v1 p. 189}
+Ebu el-Haris İsa bin Vardan el-Medeni el-Hadat anlatıcılardan biridir [[person/abu-jafar-al-qari|Abu Jaafer'in okuyunda]] Birlikte [[person/sulayman-ibn-jammaz|İbn Cemal]]. Yaklaşık 160 Hicri yılında öldü. {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
-## Statüsü
+## Durumu
 
-İbn al-Jazari, kendisinin bir ezberde usta, bir usta, bir usta, [[person/nafi-al-madani|Nafi'nin erken yoldaşlarından]] biri ve Ebu Ca'far'ın sivaketlerinde yer aldığı bir yer olduğunu söyler. {cite:nashr-dahman-damascus-1345-v1 p. 189} Ebu Ca'fer'e okudu. {cite:nashr-dahman-damascus-1345-v1 p. 188} Ona ve Süleyman bin Cemmez İsmail ibn Ca'fer el-Ensari'ye okudu, İsmail'den ise el-Kisai okuma mektupları anlattı. {cite:nashr-dahman-damascus-1345-v1 p. 183}
+İbn el-Cezeri, onun okuma konusunda uzman, öğretmen ve doğru bir öğretmen olduğunu, en eski yoldaşlardan biri olduğunu söylemiştir [[person/nafi-al-madani|Snoop Dogg.]] Yoldaşlar arasında Ebu Ca'far da vardı. {cite:nashr-dahman-damascus-1345-v1 p. 189} Ebu Ca'far'a tekrar ederdi. {cite:nashr-dahman-damascus-1345-v1 p. 188} Ebu Ca'fer ve Süleyman ibn Cami İsmail ibn Ca'far el-Ensari'yi okuyordu ve İsmail'den okuyduğu sureleri rivayet etti. {cite:nashr-dahman-damascus-1345-v1 p. 183}

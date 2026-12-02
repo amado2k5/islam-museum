@@ -1,12 +1,14 @@
 ---
 id: person/alfonso-xi-castile
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/alfonso-xi-castile.md}
 ---
-## موجز
-أدفنش صاحب قشتالة، ويسميه المؤرخون المغاربة «الطاغية»، وهو ألفونسو الحادي عشر بحسب بيانات المتحف. شارك في [[event/battle-of-tarifa-741|واقعة طريف]]. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+ألفونسو، ملك قشتالة، الذي يسميه المؤرخون المغاربيون "الطاغية"، والذي هو ألفونسو الحادي عشر حسب بيانات المتحف. شارك في [[event/battle-of-tarifa-741|معركة طريفة]]. {cite:tarikh-ibn-khaldun-ibar}
 
-يروي ابن خلدون أنه لقي السلطان أبا الحسن المريني في حرب طريف. فتغلب أسطوله على بحر الزقاق وقطع المرافق عن معسكر المسلمين. {cite:tarikh-ibn-khaldun-ibar}
+## رواية ابن خلدون
+يروي ابن خلدون أنه التقى بالسلطان أبو الحسن المريني في معركة طريفة. استولى أسطوله على مضيق جبل طارق وقطع الإمدادات عن معسكر المسلمين. {cite:tarikh-ibn-khaldun-ibar}
 
-واحتشدت إليه أمم النصرانية، وظاهره صاحب البرتغال. ودسّ إلى طريف جيشاً كميناً، فلما نشبت الحرب انهزم معسكر المغرب والأندلس سنة 741هـ، واستولى على حظايا السلطان وذخائره. {cite:tarikh-ibn-khaldun-ibar}
+اجتمعت أمم المسيحية إليه، ودعمه ملك البرتغال. أرسل قوة كمائن إلى طريفة، وعندما اندلعت القتال هزم معسكر المغرب والأندلس في عام 741 ه، واستولى على محظيات وكنوز السلطان. {cite:tarikh-ibn-khaldun-ibar}

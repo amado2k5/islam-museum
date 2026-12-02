@@ -1,11 +1,12 @@
 ---
 id: person/al-maziri
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/al-maziri.md}
 ---
 ## موجز
-أبو عبد الله محمد بن علي بن عمر بن محمد التميمي المازري الفقيه المالكي المحدث أحد الأعلام المشار إليهم؛ شرح صحيح مسلم، وله «إيضاح المحصول في برهان الأصول» وفي الأدب كتب متعددة، وكان فاضلاً متقناً؛ ونسبته إلى مازر بلدة بجزيرة صقلية. {cite:wafayat-ayan}
+الفيلسوف والحديث المالكلي أبو عبد الله محمد بن علي بن عمر بن محمد التميمي المزاري هو أحد الشخصيات المهمة المذكورة؛ شرح الصحيح المسلم. كتب كتاب "إيدة المحسول في برهان الأصل" وكتب عدة كتب أدبية. كان شخصا مثقفا وموهوبا؛ نسبه من مدينة مازر في جزيرة صقلية. {cite:wafayat-ayan}
 
 ## أعمال في مدونة OpenITI
-تحفظ مدونة OpenITI لهذا المؤلف تحت المعرّف 0536IbnCaliMazariTamimi 3 من الأعمال، منها: إيضاح المحصول من برهان الأصول، المعلم بفوائد مسلم، شرح التلقين. {cite:openiti-corpus 0536IbnCaliMazariTamimi}
+مدونة OpenITI الخاصة بهذا المؤلف تحت الرقم 0536IbnCaliMazariTamimi تحافظ على ثلاثة أعمال، منها "شرح الحصاد" لبرهان الأصول، "المعلم ذو فوائد الإسلام"، و"شر التكلين". {cite:openiti-corpus 0536IbnCaliMazariTamimi}

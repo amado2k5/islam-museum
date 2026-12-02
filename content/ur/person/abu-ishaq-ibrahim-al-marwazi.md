@@ -2,17 +2,17 @@
 id: person/abu-ishaq-ibrahim-al-marwazi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-ishaq-ibrahim-al-marwazi.md}
 ---
+## جائزہ
+ابو اسحاق ابراہیم ابن احمد المروازی، ایک شافعی فقیہ اور صحابہ میں سے ایک [[person/ahmad-ibn-umar-ibn-surayj|ابن سریج]]. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-## خلاصہ
-ابو اسحاق ابراہیم بن احمد المروزی شافعی فقیہ تھے، [[person/ahmad-ibn-umar-ibn-surayj|ابن سریج]] کے شاگردوں میں سے {cite:tabaqat-fuqaha-abbas-1981 p. 59}.
-
-## مرتبہ
-شیرازی بیان کرتے ہیں کہ بغداد میں علم کی سربراہی ان پر ختم ہوئی، اور انہوں نے «المختصر» کی شرح کی اور اصول میں تصنیف کی۔ ائمہ نے ان سے علم لیا، اور ان کے شاگردوں سے فقہ شہروں میں پھیلی {cite:tabaqat-fuqaha-abbas-1981 p. 59}.
+## مقام
+الشیرازی کا ذکر ہے کہ بغداد میں علم کی قیادت ان کے پاس منتقل ہوئی، اور انہوں نے "المختصر" پر تفسیر لکھی اور فقہ کے اصولوں پر بھی لکھا۔ اماموں نے ان سے سیکھا، اور ان کے شاگردوں کی فقہ ہر جگہ پھیل گئی۔ {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
 ## وفات
-وہ مصر کی طرف گئے اور سنہ 340ھ میں وہیں فوت ہوئے۔ عیسوی تبدیلی اخذ شدہ ہے {cite:tabaqat-fuqaha-abbas-1981 p. 59}.
+وہ مصر گئے اور وہاں 340 قبل مسیح میں وفات پا گئے۔ وہاں سے گریگورین تبدیلی کا آغاز ہوا۔ {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-## جس چیز کے لیے ماخذ درکار ہے
-ان کی ولادت کی تاریخ کے لیے دوسرے ماخذ کی ضرورت ہے۔
+## محققین کے لیے نوٹس
+- آپ کی تاریخ پیدائش کے لیے اضافی ماخذ درکار ہے۔

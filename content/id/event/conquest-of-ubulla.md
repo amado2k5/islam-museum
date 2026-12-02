@@ -2,12 +2,13 @@
 id: event/conquest-of-ubulla
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/event/conquest-of-ubulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-ubulla.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa [[person/utba-ibn-ghazwan|Utbah ibn Ghazwan]] menyerbu [[place/ubulla|al-Ubulla]] dan menaklukkannya dengan kekerasan. Ia menulis kepada Umar bahwa tempat itu merupakan pelabuhan untuk Bahrain, Oman, India, dan Cina, dan mengirim surat itu bersama Nafi' ibn al-Harith al-Thaqafi. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Al-Baldhouri menceritakan bahwa [[person/utba-ibn-ghazwan|Utbah bin Ghazwan]] gua [[place/ubulla|Al-Aboula]] Ia merebutnya dengan paksa. Ia menulis kepada Umar bahwa itu adalah pelabuhan Bahrain, Oman, India, dan Tiongkok, dan mengirim surat itu kepada Nafi ibn al-Harith al-Thaqafi. {cite:futuh-buldan-maarif-1407}
 
-Kemudian mereka menyeberangi Sungai Eufrat dan menaklukkan penduduknya. [[person/mujashi-ibn-masud-al-sulami|Mujashi' ibn Mas'ud al-Sulami]] diutus ke Eufrat dan menaklukkannya dengan kekerasan. 'Utbah bergerak ke al-Madhar, kemudian Dastamisan dan Abar Qubadh. Daerah antara al-Fahrij dan Eufrat ditaklukkan secara damai, sedangkan sisa al-Ubulla direbut dengan kekerasan. {cite:futuh-buldan-maarif-1407}
+## Kampanye Berikutnya
+Mereka menyeberangi Sungai Efrat dan mengalahkan rakyatnya, dan [[person/mujashi-ibn-masud-al-sulami|Majashi bin Masoud Al-Salami]] Ia dikirim menyeberangi Sungai Efrat dan merebutnya dengan paksa. Utbah bergerak ke Al-Madhar, lalu ke Dastmisan dan Abbar sebelumnya. Kesepakatan dicapai antara Al-Fahraj dan Sungai Efrat, dan sisa Al-Aboula direbut dengan paksa. {cite:futuh-buldan-maarif-1407}
 
-Arda [[person/arda-bint-al-harith|bint al-Harith]], istri Utbah, membacakan syair-syair yang menghasut pemberontakan. [[person/ziyad-ibn-abi-sufyan|Ziyad]], seorang anak laki-laki, membagi rampasan perang. {cite:futuh-buldan-maarif-1407}
+[[person/arda-bint-al-harith|Arda bint al-Harith]], istri Otba, membacakan bait-bait yang mendorong pertempuran. Rampasan dibagi menjadi [[person/ziyad-ibn-abi-sufyan|Ziad]], yang saat itu masih seorang anak laki-laki. {cite:futuh-buldan-maarif-1407}

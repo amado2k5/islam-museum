@@ -1,14 +1,15 @@
 ---
 id: person/al-nasir-yusuf
 lang: ar
-source_lang: ar
-translators: []
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-ar-2026-12-01, source: content/ur/person/al-nasir-yusuf.md}
 ---
 ## موجز
-الناصر صاحب دمشق. بعد سقوط بغداد أرسل إليه هولاكو ثلاثة كتب تهدّده. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
+كان الناصر حاكم دمشق. بعد سقوط بغداد، أرسل له هلاقة ثلاث رسائل يهدده. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
 
-## كتب هولاكو
-ينقل السيوطي من هذه الكتب عبارة تطلب منه أن يجيب «ملك البسيطة»، وتنهاه أن يقول إن قلاعه مانعة ورجاله مقاتلة، وتقول إن الهرب عليهم والطلب علينا. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
+## رسائل هولاكو
+يقتبس سويوتي مقطعا من هذه الرسائل طلب منه فيه الرد على «ملك الأرض»، ومنع عليه القول إن قلاعه منيعة وأن جنوده سيقاتلون؛ كما قال إن الهروب سيكون لهم والمطاردة ستكون لنا. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
 
 ## ملاحظات للباحثين
-- اسمه الكامل ونسبه وتواريخه غير مذكورة في البيانات: يحتاج إلى مصدر إضافي. التسمية في البيانات «الناصر صاحب دمشق» فقط.
+- اسمه الكامل ونسبه وتواريخه غير مدرجة في البيانات: وهذا يتطلب مصادر إضافية. أما مدخله في البيانات فهو فقط «الناصر صاحب دمش».

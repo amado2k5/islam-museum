@@ -2,9 +2,15 @@
 id: concept/bay-al-muharramat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-en-2026-12-01, source: content/ar/concept/bay-al-muharramat.md}
 ---
-## Overview
-In the forty-fifth hadith of Ibn Rajab's additions, the prohibition of selling forbidden things: "God and His Messenger have forbidden the sale of wine, carrion, pork, and idols." What is forbidden to eat or to benefit from in its own form is therefore forbidden to sell. He takes the extension of the prohibition to its price from the story of the animal fat of carrion, about which the questioner asked whether it could be used for pitch, oil, and lighting, and the reply was "No, it is forbidden"; and from the words "God curse the Jews, for God forbade them fat, so they melted it, sold it, and ate its price." The rule is that what is forbidden in its substance is forbidden in its price, and changing its form does not make it lawful. {cite:ibn-rajab-jami-ulum-hikam} (*Jami al-ulum wal-hikam*, p. 871)
+## Summary
+The prohibition of selling forbidden items in the forty-fifth hadith of Ibn Rajab's additions: "Indeed, Allah and His Messenger forbade the sale of wine, carrion, pork, and idols" — thus forbidding the sale of what is forbidden to eat or benefit from it as is. The chain of prohibition up to the price is evidenced by the story of the fats of carrion, which he asked about for painting, greasing and seeking a living, and he said, "No, it is forbidden." And in His saying, "God fought the Jews; indeed, God forbade them fats, so they beautified them, then sold them, and they ate its price" — the rule is that what is forbidden is forbidden for its price, and changing its image does not permit it (Jami' al-Ulum wal-Hikam, p. 871). {cite:ibn-rajab-jami-ulum-hikam}
 
-What is not recorded here needs a further source.
+Unless mentioned here, an additional source is needed.
+
+## From the book Fundamentals of Islamic Economics: Part Two (pp. 101–200 from PDF file)
+The author mentions a hadith of Jabir: Allah and His Messenger forbade the sale of wine, carrion, pork, and idols, and that the fats of dead bodies are used to coat ships and use them for bathing. He also presents the views of Ibn Hajar, Malik, Al-Shafi'i, and Abu Hanifa regarding the sale of impure oil. {cite:usul-iqtisad-islami-0660 p. 126} {cite:usul-iqtisad-islami-0660 p. 127}.
+
+The author believes that legitimate benefit has a price, and considers the statement of those who prevent benefiting from impurity while permitting its sale to be unclear, and says that the matter requires precise textual and rational clarification {cite:usul-iqtisad-islami-0660 p. 128} {cite:usul-iqtisad-islami-0660 p. 129}.

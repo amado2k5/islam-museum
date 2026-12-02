@@ -1,15 +1,15 @@
 ---
 id: person/al-mundhir-al-marur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mundhir-al-marur.md}
 ---
+## نظرة عامة
+المنذر، الملقب بالمعرور، آخر ملوك [[group/banu-lakhm|بني لحم]] فوق [[place/al-hira|الحيرة]]. عين كسرا حاكما فارسيا على الحيرة بعد ذلك [[person/iyas-ibn-qabisa|إياس بن القبيسة]] وفي عام 632 ميلادي عادت الملكية إلى بني الخم، وعين المنذر المعرور من بينهم. لم يتجاوز حكمه ثمانية أشهر قبل أن يأتي خالد بن الوليد ضده بجيوش المسلمين. {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
 
-## موجز
-المنذر الملقب بالمعرور آخر ملوك آل [[group/banu-lakhm|لخم]] على [[place/al-hira|الحيرة]]: ولّى كسرى على الحيرة بعد [[person/iyas-ibn-qabisa|إياس بن قبيصة]] حاكماً فارسياً، وفي سنة 632م عاد الملك إلى آل لخم فولي منهم المنذر المعرور، ولم تزد ولايته على ثمانية أشهر حتى قدم عليه خالد بن الوليد بعساكر المسلمين {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+## ما الذي لم يعرض هنا
+فتح الحيرة واتفاق خالد مع شعبها في [[event/conquest-of-al-hira|فتح الحيرة]].
 
-## ما لم يُذكر هنا
-فتح الحيرة وصلح خالد مع أهلها في [[event/conquest-of-al-hira|فتح الحيرة]].
-
-## للزوار الصغار
-المنذر المعرور آخر ملك عربي في الحيرة؛ حكم ثمانية أشهر فقط ثم جاء جيش المسلمين.
+## للزوار الشباب
+كان المنذر المعرور آخر ملوك عربي في الحيرة. حكم فقط ثمانية أشهر قبل قدوم الجيش الإسلامي.

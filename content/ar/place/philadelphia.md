@@ -1,11 +1,12 @@
 ---
 id: place/philadelphia
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/place/philadelphia.md}
 ---
 ## موجز
-فيلادلفيا موضع مأهول في بنسلفانيا بالولايات المتحدة، بحسب فهرس المعهد الألماني للآثار. {cite:idai-gazetteer 2092977}
+وفقا لكتالوج المعهد الألماني للآثار، فيلادلفيا منطقة مأهولة بالسكان في ولاية بنسلفانيا، الولايات المتحدة. {cite:idai-gazetteer 2092977}
 
 ## في فهرس المعهد الألماني للآثار
-يدرج فهرس المعهد الألماني للآثار هذا الموضع برقم 2092977 باسمه المفضل «Philadelphia»، ويصنفه موضعًا مأهولًا، وأصله الأعلى في التسلسل «Pennsylvania (State)»، وهي وحدة إدارية. ومن الأسماء التي يسجلها «Philly» بالإنجليزية و«Filadelfia» بالإيطالية و«Филадельфия» بالروسية. ويربط الموضع برقم 4560349 في جيونيمز. {cite:idai-gazetteer 2092977}
+يدرج كتالوج المعهد الألماني الأثري هذه المنطقة تحت اسمها المفضل "فيلادلفيا" تحت الرقم 2092977؛ تصنف هذه المنطقة كمنطقة استيطانية، وأعلى أصل لها في السلسلة هو الوحدة الإدارية المسماة "بنسلفانيا ⁦(الولاية)⁩". من بين الأسماء التي يسجلها "فيلادلفيا" بالإنجليزية، و"فيلادلفيا" بالإيطالية، و"Филадельфия" بالروسية. الموقع مرتبط بالرقم 4560349 في جوميز. {cite:idai-gazetteer 2092977}

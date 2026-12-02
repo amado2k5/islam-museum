@@ -2,14 +2,14 @@
 id: event/ibn-khaldun-parents-die-black-death-1349
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-khaldun-parents-die-black-death-1349.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/event/ibn-khaldun-parents-die-black-death-1349.md}
 ---
-## Vue d'ensemble
-En 1349, la Peste noire frappa [[place/tunis|Tunis]] et emporta les deux parents d’[[person/ibn-khaldun|Ibn Khaldoun]]. {cite:britannica-ibn-khaldun}
+## Résumé
+En 1349 apr. J.-C., la peste noire frappa [[place/tunis|Tunisie]], tuer [[person/ibn-khaldun|son père et sa mère Ibn Khaldun]]. {cite:britannica-ibn-khaldun}
 
 ## Contexte
-La famille avait quitté l’Espagne après la chute de Séville et de Cordoue et s’était installée à Tunis, où ses membres occupaient d’importantes fonctions administratives. Son père avait renoncé à ses fonctions administratives pour se consacrer à la théologie, au droit et aux études. {cite:britannica-ibn-khaldun}
+La famille d'Ibn Khaldun a émigré d'al-Andalus après la chute de Séville et de Cordoue et s'est installée en Tunisie, où ses membres occupaient de hauts postes administratifs. Son père quitta le travail administratif pour se consacrer au savoir, maîtrisant l'arabe, la poésie et le droit. {cite:britannica-ibn-khaldun}
 
-## Pourquoi c’est important
-Cette perte marqua un tournant décisif. Ibn Khaldoun entra alors au service de différents souverains du Maghreb et d’Espagne. {cite:britannica-ibn-khaldun}
+## L'impact
+Cette tragédie marqua le début d'une nouvelle phase dans la vie d'Ibn Khaldun, car il se dirigea plus tard pour servir les princes du Maghreb et d'al-Andalus. {cite:britannica-ibn-khaldun}

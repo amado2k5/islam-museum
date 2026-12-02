@@ -1,12 +1,13 @@
 ---
 id: concept/firdaws
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/firdaws.md}
 ---
 
-## موجز
-الفردوس أعلى الجنة منزلة، ذكرها الله في سورتين: قال في الكهف «إن الذين آمنوا وعملوا الصالحات كانت لهم جنات الفردوس نزلا»، وقال في المؤمنون «الذين يورثون الفردوس هم فيها خالدون» {cite:tanzil-quran}. وفسّر ابن كثير الفردوس بأنه أوسط الجنة وأشرفها {cite:tafsir-ibn-kathir}.
+## نظرة عامة
+الفردوس هو أعلى محطة في الجنة، مذكور في سورتين: «لمن يؤمن ويفعلون الصالح، حدائق الفردوس هي مسكن» في الكحف، و«الذين يرثون الفرداوز؛ سيبقون فيها» في الممنون. {cite:tanzil-quran}. يصف ابن كثير الفردوس بأنه الأوسط والأشرف في الجنة {cite:tafsir-ibn-kathir}.
 
 ## في السنة
-في صحيح البخاري عن أبي هريرة أن رسول الله قال: «إذا سألتم الله فاسألوه الفردوس فإنه أوسط الجنة وأعلى الجنة، وفوقه عرش الرحمن، ومنه تفجر أنهار الجنة» {cite:sahih-al-bukhari}. ولذلك سنّ للسائل أن يطلب الفردوس دون سواها من منازل الجنة.
+في صحيح البخاري من أبي هريرة قال النبي: «عندما تطلب الله تطلب الفردوس لأنه الوسط والأعلى في الجنة؛ فوقه عرش الرحيم، ومنه تنبع أنهار الفردوس» {cite:sahih-al-bukhari}. لذلك، يعلم المقدم أن يطلب المحطة باسمها.

@@ -1,14 +1,15 @@
 ---
 id: person/abu-ubayd-ibn-masud
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-ubayd-ibn-masud.md}
 ---
-## موجز
-أبو عبيد بن مسعود الثقفي، والد المختار، أول من وجّهه عمر إلى العراق في خلافته على ألف رجل. {cite:futuh-buldan-maarif-1407 p.350}
+## نظرة عامة
+أبو عبيد بن مسعود الثقفي، والد المختار، وأول من أرسله عمر إلى العراق مع ألف رجل في خلافته. {cite:futuh-buldan-maarif-1407 p.350}
 
 ## في العراق
-يروي البلاذري أنه لقي جابان عند المذيب فهزمه، ثم مضى إلى كسكر وصالح الجالينوس في باروسما على أربعة دراهم عن كل رأس. ثم عبر الجسر الذي أصلحه، ولقي ذا الحاجب مردانشاه في أربعة آلاف من المدججين ومعهم فيل. {cite:futuh-buldan-maarif-1407 p.350}
+يروي البلذري أنه التقى بجبل في المثنى وهزمه، ثم توجه إلى كسكار، وصلح مع الجلينوس في باروسما مقابل أربعة درهم لكل شخص، وعبر الجسر الذي أصلحه، والتقى ذو الحاجب مردانشه مع أربعة آلاف رجل مدرع، وكان لديه فيل. {cite:futuh-buldan-maarif-1407 p.350}
 
-## مقتله
-قاتل حتى قتل في يوم الجسر، في آخر رمضان سنة 13هـ بحسب البلاذري. ويُقال إن الفيل برك عليه. {cite:futuh-buldan-maarif-1407 p.351} سنة الوفاة ضمن شهر تقريبي في البيانات.
+## وفاته
+قاتل حتى قتل في معركة الجسر في نهاية رمضان 13 ه حسب البلضوري. ويقال إن الفيل ركع عليه. {cite:futuh-buldan-maarif-1407 p.351} سنة الوفاة في البيانات هي شهر تقريبي.

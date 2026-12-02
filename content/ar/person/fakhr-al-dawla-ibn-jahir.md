@@ -1,15 +1,17 @@
 ---
 id: person/fakhr-al-dawla-ibn-jahir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/fakhr-al-dawla-ibn-jahir.md}
 ---
-## موجز
-فخر الدولة بن جهير وزير الخليفتين القائم والمقتدي. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
+
+## نظرة عامة
+فخر الدولة بن جاهر، وزير الخليفة القائم والمقتدي. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
 ## وصية القائم
-لما احتضر القائم استدعاه، وقال له إنه استخدم في أيامه ابن أيوب وابن المسلمة وابن دارسة وابن جهير. ولم ير أصلح للدولة من ابن جهير وولده. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
+عندما كان القائم يحتضر، استدعاه وأخبره أنه كان قد وظف ابن أيوب وابن المسلمة وابن الدرسا وابن الجهير في أيامه. لم ير أحدا أكثر ملاءمة للدولة من ابن جهير وأبنائه. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
-كان من الشهود على ولاية عهد المقتدي ليلة الأحد تاسع شعبان 467هـ. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
+وكان من بين الشهود على تعيين المقتدي وريثا في ليلة الأحد، التاسع من شعبان 467 ه. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
-وهو الذي استدعى الشريف أبا جعفر لمصالحة الأشعرية في فتنة 469هـ. {cite:muntazam-ibn-al-jawzi j.8 p.306}
+وكان أيضا من استدعى الشريف أبو جعفر لمصالحة الأشعري في صراع عام 469 ه. {cite:muntazam-ibn-al-jawzi j.8 p.306}

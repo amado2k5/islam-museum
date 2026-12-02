@@ -2,12 +2,13 @@
 id: place/cartagena
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/cartagena.md}
 ---
-## موجز
-قرطاجنہ مشرقی اسپین کا ایک ساحلی شہر ہے۔ ابن جبیر نے غرناطہ کی طرف اپنے سفر میں اس کا ذکر کیا ہے۔ {cite:geonames-gazetteer}
+## جائزہ
+کارٹاجینا: مشرقی اسپین کا ایک ساحلی شہر۔ ابن جبیر نے اس کا ذکر اپنے غرناطہ کے سفر کے دوران کیا۔ {cite:geonames-gazetteer}
 
-اس سفر کے لیے مزید ماخذ درکار ہے۔
+سفر کے لیے ایک اضافی ذریعہ درکار ہے۔
 
-## آئی ڈی اے آئی اشاریے میں
-جرمن آثاریاتی ادارے کا اشاریہ اس مقام کو سجل نمبر 2365651 کے تحت محفوظ رکھتا ہے، اسے آثاریاتی مقام اور آباد مقام قرار دیتا ہے، ترجیحی نام «Cartagena (Municipio)» ہے، اور درجہ بندی میں اس کا والد «Murcia (Comunidad autónoma, Provincia)» ہے۔ اس کے درج شدہ ناموں میں «Carthago Nova»، «Carthagène» شامل ہیں۔ {cite:idai-gazetteer 2365651}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن انسٹی ٹیوٹ آف آرکیالوجی کی iDAI ڈائریکٹری میں اس جگہ کو نمبر 2365651 کے تحت درج کیا گیا ہے، جسے ایک آثار قدیمہ کی جگہ اور رہائشی جگہ کے طور پر ترجیحی نام "کارٹاجینا ⁦(میونسبیو)⁩" کے تحت درجہ بندی کیا گیا ہے؛ اس کا متعلقہ اختیار "مرسیا ⁦(ایک خودمختار بلدیہ، صوبہ)⁩" ہے۔ اس کے رجسٹرڈ ناموں میں "کارتاگے نووا" اور "کارٹاخینا" شامل ہیں۔ {cite:idai-gazetteer 2365651}

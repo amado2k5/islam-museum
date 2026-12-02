@@ -1,13 +1,14 @@
 ---
 id: event/mutah-martyrdom-of-ibn-rawaha
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/event/mutah-martyrdom-of-ibn-rawaha.md}
 ---
-## Overview
-When Ja'far was killed at [[event/battle-of-mutah|Mu'tah]], [[person/abd-allah-ibn-rawaha|Abd Allah ibn Rawaha]] took the banner, and hesitated to charge. He reproached himself in a rajaz poem and then dismounted. {cite:ibn-hisham-saqqa}
+## Synopsis
+Jab Jafar [[event/battle-of-mutah|death]] When I was martyred, [[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]] He held the flag but felt hesitant to jump into the fight. He reproached himself in a poetic verse and then came down. {cite:ibn-hisham-saqqa}
 
-His cousin brought him a piece of meat, and he took a bite from it. Then he heard the clamour among the people, threw it down and went forward to fight until he was killed. {cite:ibn-hisham-saqqa}
+Their cousin gave them a piece of meat, so they bit into it once. Then they heard an uproar among the people, so they abandoned it, moved forward, and were martyred while fighting. {cite:ibn-hisham-saqqa}
 
-## The vision
-Ibn Hisham says that the Prophet saw his couch in Paradise inclined away from the couches of Zayd and Ja'far, because he hesitated a little and then went on. {cite:ibn-hisham-saqqa}
+## Dream
+Ibn Hisham narrates that the Prophet Muhammad saw in a dream that his throne in Paradise was slightly removed from the thrones of Zaid and Ja'far, because they hesitated for a short while, then moved forward. {cite:ibn-hisham-saqqa}

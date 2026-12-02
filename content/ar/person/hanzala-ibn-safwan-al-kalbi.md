@@ -1,13 +1,15 @@
 ---
 id: person/hanzala-ibn-safwan-al-kalbi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hanzala-ibn-safwan-al-kalbi.md}
 ---
-## موجز
-حنظلة بن صفوان الكلبي، أخو [[person/bishr-ibn-safwan-al-kalbi|بشر بن صفوان]]، ولي إفريقية، كما يذكر البلاذري {cite:futuh-buldan-maarif-1407}.
 
-## ولاية إفريقية
-عند البلاذري أنه وُلّي إفريقية بعد كلثوم بن عياض، فقاتل الخوارج وتوفي هناك وهو والٍ. وفي نسخة أنه «أبو بشر» لا «أخو بشر». وانصرف عنه عبد الرحمن بن حبيب الفهري حين خالف على الوليد بن يزيد، وهو متصل بخبر [[event/abd-al-rahman-ibn-habib-rule|ولاية عبد الرحمن بن حبيب]] {cite:futuh-buldan-maarif-1407}.
+## نظرة عامة
+حنزلة بن صفوان الكلبي، شقيق [[person/bishr-ibn-safwan-al-kalbi|بشر بن صفوان]]، الذي حكم إفريقيا، كما يذكر البلضوري. {cite:futuh-buldan-maarif-1407}.
 
-يضيف كتاب «الدولة الأموية» للصلابي أن هشاماً أعاده إلى إمرة مصر للمرة الثانية سنة 119هـ، ثم أرسله إلى إفريقية سنة 124هـ بعد مقتل كلثوم بن عياض القشيري {cite:salabi-umayyad-state-2020 p.485}.
+## حكم إفريقية
+يرى البلذوري أنه عين على إفريقية بعد كلثوم بن إعاد، وقاتل الخوارج، وتوفي هناك وهو لا يزال حاكما. في إحدى النسخ هو "أبو بشر" وليس "أخ بشر". تركه عبد الرحمن بن حبيب الفهري عندما تمرد على الوليد بن يزيد، ويرتبط ذلك بسرد [[event/abd-al-rahman-ibn-habib-rule|حكم عبد الرحمن بن حبيب]]. {cite:futuh-buldan-maarif-1407}.
+
+يضيف السلبي في "الدولة الأموية" أن هشام أعاده إلى قيادة مصر للمرة الثانية في عام 119 ه، ثم أرسله إلى إفريقية عام 124 ه بعد مقتل كلثوم بن إياد القشيري. {cite:salabi-umayyad-state-2020 p.485}.

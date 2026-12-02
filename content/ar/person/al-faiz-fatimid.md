@@ -1,15 +1,16 @@
 ---
 id: person/al-faiz-fatimid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-faiz-fatimid.md}
 ---
-## موجز
-الفائز بنصر الله عيسى بن الظافر، ثالث عشر ملوك الدولة العبيدية بحسب السيوطي. {cite:tarikh-khulafa-minhaj-1434 p.674}
+## نظرة عامة
+الفائز بالنصر الله عيسى بن الظفير، الحاكم الثالث عشر لدولة العبيد في عهد السويطي. {cite:tarikh-khulafa-minhaj-1434 p.674}
 
-## في الخبر
-أقاموه بعد أبيه الظافر سنة تسع وأربعين، وكان صبياً صغيراً، ووهى أمر المصريين. {cite:tarikh-khulafa-minhaj-1434 p.674}
+## فترة حكمه
+نصبوه بعد والده الظفير في عام 549 ه، عندما كان صبيا صغيرا، وتراجعت سلطة المصريين. {cite:tarikh-khulafa-minhaj-1434 p.674}
 
-مات في أول خلافة المستنجد، وقام بعده العاضد لدين الله، آخر خلفاء بني عبيد. {cite:tarikh-khulafa-minhaj-1434 p.679}
+توفي في بداية خلافة المستنجيد، وبعده جاء العديد لي الدين الله، آخر خلفاء بني عبيد. {cite:tarikh-khulafa-minhaj-1434 p.679}
 
-عبارات «العبيدية» و«بني عبيد» من تسمية السيوطي، وهي ليست تسمية المتحف. يحتاج إلى مصدر إضافي: ضبط تاريخ ولايته ووفاته بالتاريخ الهجري الكامل.
+مصطلحا "العبيديد" و"بني عبيد" هما من اسم السويتي، وليست اسم المتحف نفسه. التاريخ الهجري الدقيق لتوليه العرش ووفاته يحتاج إلى مصدر إضافي.

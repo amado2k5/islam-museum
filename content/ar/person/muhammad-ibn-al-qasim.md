@@ -1,14 +1,17 @@
 ---
 id: person/muhammad-ibn-al-qasim
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-al-qasim.md}
 ---
-## موجز
-محمد بن القاسم الثقفي، فاتح السند في خلافة الوليد بن عبد الملك. {cite:salabi-umayyad-state-2020 p.101-102}
 
-ذكر الكتاب أن الحجاج عقد له ثغر السند وضم إليه ستة آلاف من جند الشام. وأن الحملة فتحت الديبل ونيرون والرور وملتان، وأن داهر قُتل في معركته على نهر مهران. وروي أن نفقات الحملة بلغت ستين مليون درهم. ثم عزله صالح بن عبد الرحمن وحبسه بواسط، وتضاربت الروايات في موته. {cite:salabi-umayyad-state-2020 p.102-107}
+## نظرة عامة
+محمد بن القاسم الذاكافي، فاتح السند في خلافة الوليد بن عبد المالك. {cite:salabi-umayyad-state-2020 p.101-102}
 
-وعند البلاذري نقل الوليد إلى أنطاكية قوماً من زط السند، ممن بعث بهم محمد بن القاسم إلى الحجاج. {cite:futuh-buldan-maarif-1407 p.221-222}
+## الحملة
+يقول الكتاب إن الحجاج عينه عبر حدود السند وأضاف إليه ستة آلاف رجل من الجيش السوري. استولت الحملة على دايبول ونيرون والروار وملتان، وقتل ضهير في معركته على نهر المهران. ويقال إن نفقات الحملة بلغت ستين مليون درهم. ثم أبعده صالح بن عبد الرحمن وسجناه في واسط، وتقارير وفاته تختلف. {cite:salabi-umayyad-state-2020 p.102-107}
 
-انظر: [[event/conquest-of-sind-89|فتح السند]].
+يروي البلذوري أن الوليد نقل إلى أنطاكية مجموعة من زوت السند، الذين أرسلهم محمد بن القاسم إلى الحجاج. {cite:futuh-buldan-maarif-1407 p.221-222}
+
+انظر [[event/conquest-of-sind-89|غزو السند]].

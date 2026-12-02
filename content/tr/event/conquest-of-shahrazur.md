@@ -2,12 +2,13 @@
 id: event/conquest-of-shahrazur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-shahrazur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-shahrazur.md}
 ---
-## Özet
-Al-Baladhuri, Ömer halifeliği sırasında Helwan valisi olan Azra ibn Kays'ın Şehrazor'u fethetmeye çalıştığını ancak başaramadığını anlatır. [[person/utba-ibn-farqad|Utbah bin Farkad]], Helwan Antlaşması'na benzer bir savaşın ardından şehri işgal etti ve ele geçirdi. Akrepler bir Müslüman adama vurup onu öldürürdü. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Baldhuri, Ömer halifeliği sırasında Helwan valisi olan Ezra ibn Kais'in Şehrazor'a saldırmaya çalıştığını ancak başarısız olduğunu anlatır. [[person/utba-ibn-farqad|Utbah ibn Farqad]] Sonra bir savaştan sonra, Holon'unkine benzer koşullarda saldırıp ele geçirdi. Akrepler oradaki Müslümanlara saldırır ve onlar ölürlerdi. {cite:futuh-buldan-maarif-1407}
 
-Samghan ve Darabad halkını, öldürülmemeleri, aşağılanmamaları veya yol seçmeleri engellenmemesi şartıyla vergi ve haraç ödemeye razı saldı. Kürtlerle savaştı ve Ömer'e fetihlerinin Azerbaycan'a ulaştığını yazdı, bu yüzden onu oraya atadı. Şehrazor, el-Reşid'in halifeliğinin sonunda dağıtılana kadar Musul'a ilhak edilmiş kaldı. {cite:futuh-buldan-maarif-1407}
+## Antlaşma ve Sonrası
+Türbe, Samaghan ve Dar al-Badhan halkıyla vergi ve vergi karşılığında barış yaptı; ancak öldürülmemeleri, köleleştirilmemeleri veya istedikleri herhangi bir yolu seçmeleri engellenmemesi şartıyla kabul edildi. Kürtlerle savaştı ve Ömer'e fetihlerinin Azerbaycan'a ulaştığını yazdı, Ömer ise onu iktidara atadı. Şehrazur, Reşid halifeliğinin sonunda Musul'dan ayrılana kadar bağlantısını sürdürdü. {cite:futuh-buldan-maarif-1407}
 
-Taraflar: [[person/uzra-ibn-qays|Azrah ibn Qays]] ve [[place/shahrazur|Shahrazur]].
+İlgili isimler: [[person/uzra-ibn-qays|Ezra bin Kais]] و [[place/shahrazur|Shahrazor]].

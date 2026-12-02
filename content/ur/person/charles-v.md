@@ -2,10 +2,11 @@
 id: person/charles-v
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/charles-v.md}
 ---
 ## خلاصہ
-شارلس پنجم — صلابی کے متن میں «شارل کنت» — [[person/sulayman-al-qanuni|سلیمان قانونی]] کے عہد کا مقدس رومن سلطنت کا شہنشاہ {cite:dawlat-uthmaniyya-salabi p. 201-202}۔
+چارلس پنجم — منفی متن میں "چارلس کینٹ" — اپنے دور حکومت میں مقدس رومی سلطنت کے شہنشاہ [[person/sulayman-al-qanuni|سلیمان اعظم]] {cite:dawlat-uthmaniyya-salabi p. 201-202}.
 
-## عثمانی محاذ پر
-کتاب فرانس کے بادشاہ [[person/francis-i-france|فرانسوا اول]] سے اس کی بڑی جنگ کی مصروفیت کو 1522ء کی رودس مہم کی کامیابی کے اسباب میں شمار کرتی ہے {cite:dawlat-uthmaniyya-salabi p. 201}؛ رودس سے رخصت ہونے والے [[group/knights-of-st-john|سینٹ جان کے فرسان]] کو اس نے مالٹہ کی حکومت دی {cite:dawlat-uthmaniyya-salabi p. 201-202}؛ اور فرانسوا سے صلح نے اسے عثمانیوں سے لڑنے اور 1529ء میں ویانا بچانے کے لیے فارغ کیا {cite:dawlat-uthmaniyya-salabi p. 202}۔
+## عثمانیوں کے سامنے
+یہ کتاب ان کی مشترکہ عظیم جنگ کے جنون کو بیان کرتی ہے۔ [[person/francis-i-france|فرانسس اول]]، فرانس کے بادشاہ، جو 1522 میں روڈز مہم کی کامیابی میں ایک عنصر کے طور پر تھے {cite:dawlat-uthmaniyya-salabi p. 201}. دیا گیا [[group/knights-of-st-john|مالٹا پر اختیار نائٹس آف سینٹ جان آف روڈز کو]] {cite:dawlat-uthmaniyya-salabi p. 201-202}. فرانسس کی مخالفت سے امن قائم کرنے کی طرف منتقلی نے انہیں عثمانی جنگ کے لیے وقف کرنے اور 1529 میں اپنے دارالحکومت ویانا کو بچانے کا موقع دیا {cite:dawlat-uthmaniyya-salabi p. 202}.

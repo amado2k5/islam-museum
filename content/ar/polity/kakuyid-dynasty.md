@@ -1,21 +1,21 @@
 ---
 id: polity/kakuyid-dynasty
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/kakuyid-dynasty.md}
 ---
-
-## موجز
-دولة آل كاكويه من الديلم، ملوك أصفهان ويزد. يذكر ابن خلدون أن علاء الدولة بن كاكويه كان على أصفهان فأطاع السلطان محمود بن سبكتكين وخطب له سنة 420هـ. {cite:tarikh-ibn-khaldun-ibar p.878}
+## نظرة عامة
+دولة الكاكوي، من الديلام، ملوك أصفهان ويزد. يقول ابن خلدون إن علاء الدولة بن كاكويا كان في أصفهان، يطيع السلطان محمود بن سوبكتاكين، وأعطي الخطبة باسمه في عام 420 ه. {cite:tarikh-ibn-khaldun-ibar p.878}
 
 ## المؤسس
-تُنسب الدولة في البيانات إلى [[person/ala-al-dawla-ibn-kakuya|علاء الدولة بن كاكويه]]. {cite:tarikh-ibn-khaldun-ibar}
+في البيانات التي ينسب إليها الوضع [[person/ala-al-dawla-ibn-kakuya|علاء الدولة بن كاكوية]]. {cite:tarikh-ibn-khaldun-ibar}
 
 ## مع الغزنويين
-قصد مسعود بن محمود أصفهان فملكها منه، ثم عاد إليها علاء الدولة. {cite:tarikh-ibn-khaldun-ibar}
+سار مسعود بن محمود نحو أصفهان وأخذها منه، ثم عاد علاء الدولة إليها. {cite:tarikh-ibn-khaldun-ibar}
 
 ## فرع يزد
-كان علاء الدولة كرساسف بن قرامرد بن كاكويه صاحب يزد، وصهر السلطانين محمد وسنجر على أختهما. وبقي آل كاكويه في الجبل حتى غلبت الدولة السلجوقية. {cite:tarikh-ibn-khaldun-ibar}
+كان علاء الدولة كرصاف بن قرامراد بن كاكويا سيد يزد، وصهر السلاطين محمد والسنجار من خلال أختهما. ظل الكاكوييون في جبل حتى انتصرت الدولة السلاجقية. {cite:tarikh-ibn-khaldun-ibar}
 
 ## ما لم يُذكر هنا
-لا تاريخ بداية ولا نهاية في البيانات؛ يحتاج إلى مصدر إضافي.
+البيانات لا تعطي تاريخ بداية أو نهاية؛ هناك حاجة إلى مصدر ثان.

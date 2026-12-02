@@ -1,12 +1,12 @@
 ---
 id: person/umama-al-muzayriyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umama-al-muzayriyya.md}
 ---
-
-## موجز
-امرأة لا يذكر ابن إسحاق منها إلا اسمها ونسبتها وبيتين قالتهما في [[event/killing-of-abu-afak|قتل أبي عفك]]: تخاطبه بأنه يكذّب دين الله والمرء أحمد، وتقسم بالذي أمناه أن بئس ما يمني، وأن «حنيفاً» أي مسلماً حباه آخر الليل طعنة، فليأخذها على كبر السن. {cite:ibn-hisham-saqqa 4/285} انظر [[work/umama-al-muzayriyya-verses-on-abu-afak|البيتين]].
+## نظرة عامة
+امرأة ذكر ابن إسحاق اسمها فقط، ونسبها، وشعرين كتبت عنهما [[event/killing-of-abu-afak|مقتل أبو عفاق]]. وفي تلك الكتب تخاطبه كمن ينكر دين الله والرجل أحمد، وتقسم بالله الذي جعلهم يؤمنون أن ذلك كان أمرا شريا، وأن "حنيف"، أي مسلم، قد ضربه برمح في آخر الليل، فليأخذها في شيخوخته، فليأخذها في شيخوخته {cite:ibn-hisham-saqqa 4/285}. انظر [[work/umama-al-muzayriyya-verses-on-abu-afak|الآيتان]].
 
 ## علامات الرواية
-- نسبتها «المزيرية» كما في الطبعة؛ وفي كتب أخرى «المريدية» (needs_source).
+- نصبها هو "الموزيرية" كما في الطبعة. وفي كتب أخرى هي "المريدية" (needs_source).

@@ -1,11 +1,12 @@
 ---
 id: place/kavala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/place/kavala.md}
 ---
 ## موجز
-قوالة مدينة في شمال اليونان. {cite:idai-gazetteer 2090168}
+قولا هي مدينة تقع في شمال اليونان. {cite:idai-gazetteer 2090168}
 
 ## في فهرس المعهد الألماني للآثار
-يدرج فهرس iDAI.gazetteer التابع للمعهد الألماني للآثار هذا الموضع برقم 2090168 باسمه المفضل «Kavala»، ويصنفه موقعًا أثريًا وموضعًا آهلًا، وأصله في التسلسل الإداري «Kavala (Regionalbezirk)». ومن أسمائه المسجلة «Καβάλα» و«Χριστούπολις» باليونانية و«Christopolis» باللاتينية. ويربطه برقم 501523 في بليادس. {cite:idai-gazetteer 2090168}
+يدرج فهرس iDAI.gazetteer التابع للمعهد الأثري الألماني هذا الموقع برقم 2090168 تحت اسمه المختار، "كافالا"، ويصنفه كموقع أثري وموقع جدير، مع أصل التسلسل الإداري ب "كافالا ⁦(الإقليمية)⁩". من بين أسماؤه المدرجة "Καβάλα" و"Χριστούπολις" باليونانية، وكذلك "كريستوبوليس" باللاتينية. يربطه هذا الموقع بالرقم 501523 في الثريا. {cite:idai-gazetteer 2090168}

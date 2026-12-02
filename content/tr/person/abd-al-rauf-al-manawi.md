@@ -2,14 +2,15 @@
 id: person/abd-al-rauf-al-manawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-rauf-al-manawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abd-al-rauf-al-manawi.md}
 ---
-## Özet
-Kahire'den çeşitli bilimlerde yer alan bir Şafii âlimdi; Ali ibn Ghanem al-Maqdisi, Hamdan al-Faqih, Muhammed el-Bekri'nin ve Süleyman el-Babli ile Ali al-Ajhuri'nin yanında eğitim aldı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
+
+## Genel Bakış
+Kahire'den bir Şafii âlim, çeşitli uzmanlık alanlarında bilgilidir. Ali bin Ghanem Al-Maqdisi, Hamdan Al-Faqih ve Muhammed Al-Bekri'nin yanında eğitim aldı; ayrıca Süleyman Al-Babli ve Ali Al-Ajwuri'nin gözetiminde eğitim aldı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
 
 ## Eserleri
-Eserleri arasında "Al-Taysir" fi Sharh al-Jami'al-Saghir, "Fayd al-Qadir," "Taysir al-Wuquf 'ala Ghawajud Ahkam al-Waquf," Şafii fıkıh dallarında "Sharh al-Tahrir" ve "Al-Ittihafat al-Sunniyyah bi al-Hadis al-Qudsiyya" yer alır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
+Eserleri arasında El-Teysir (Saghir Camii Tafsir), Fayd al-Kadir, Dini Temellerin İlkeleri üzerine Taysir al-Kaşif, Şafi Şeriat'a göre Tahrir üzerine Tafsir ve Kutsal Hadisler üzerine Feth al-Sunniyyah yer almaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
 
-## Ayrımcılık
-Ansiklopedinin önceki biyografisinin yazarı Şerafeddin el-Manawi'den farklıdır.
+## Mükemmellik
+Kendi girişi olan Şeraf al-Din al-Manawi değildir.

@@ -1,18 +1,18 @@
 ---
 id: person/abd-al-qahir-al-jurjani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-qahir-al-jurjani.md}
 ---
+## نظرة عامة
+أبو بكر عبد القاهر بن عبد الرحمن الجرجاني، القواعد، الشافعي والأشعري، مؤلف العديد من الأعمال. {cite:shadharat-dhahab p.348-349}
 
-## موجز
-أبو بكر عبد القاهر بن عبد الرحمن الجرجاني النحوي، شافعي أشعري، صاحب تصانيف. {cite:shadharat-dhahab p.348-349}
+## الأعمال والمعلمون
+تشمل أعماله "المغني في التفسير" في ثلاثين مجلدا، و"الجمال" وشرحه، و"الأمدة في التسريف"، "المفتاح "وشرح الفاتحة" في مجلد واحد. ودرس القواعد في الجرجان من أبو الحسين محمد بن الحسن الفاريسي، ابن أخ أبو علي الفاريسي من خلال أخته. {cite:shadharat-dhahab p.348-349}
 
-## مؤلفاته وشيوخه
-من مؤلفاته «المغني في شرح الإيضاح» في ثلاثين مجلداً، و«الجمل» وشرحه، و«العمدة في التصريف»، و«المفتاح»، وشرح الفاتحة في مجلد. أخذ النحو بجرجان عن أبي الحسين محمد بن الحسن الفارسي ابن أخت أبي علي الفارسي. {cite:shadharat-dhahab p.348-349}
+## سلوكه
+يقول ابن عماد إنه كان لديه دين وتفوق كامل في النحو، ويروي أن لصا اقترب منه أثناء صلائه وأخذ ما وجده، ولم يكسر صلاته وهو ينظر إليه. {cite:shadharat-dhahab p.348-349} كما ألف أشعارا، اقتبس ابن عماد منها بعض الأبيات. {cite:shadharat-dhahab p.348-349}
 
-## سيرته
-يذكر ابن العماد أن فيه ديناً وله فضيلة تامة في النحو، ويحكي أن لصاً دخل عليه وهو في الصلاة فأخذ ما وجد وهو ينظر إليه ولم يقطع صلاته. {cite:shadharat-dhahab p.348-349} وله نظم ينقل منه ابن العماد أبياتاً. {cite:shadharat-dhahab p.348-349}
-
-## وفاته
-توفي سنة 471هـ. {cite:shadharat-dhahab p.348-349}
+## الوفاة
+توفي في عام 471 ه. {cite:shadharat-dhahab p.348-349}

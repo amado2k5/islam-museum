@@ -1,15 +1,16 @@
 ---
 id: place/al-khaliqa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-ar-2026-12-01, source: content/ur/place/al-khaliqa.md}
 ---
 
 ## موجز
-خليفة بني أبي أحمد قرب [[place/medina|المدينة]]؛ فيها أدرك [[person/ali-ibn-abi-talib|علي]] و[[person/zubayr-ibn-al-awwam|الزبير]] ناقلةَ [[work/hatib-letter-to-quraysh|كتاب حاطب]] إلى قريش وأخرجا الكتاب من قرون رأسها {cite:ibn-hisham-saqqa 4/41}.
+مكان بني أبي أحمد [[place/medina|المدينة]] إنه قريب. هنا بالضبط [[person/ali-ibn-abi-talib|علي]] و [[person/zubayr-ibn-al-awwam|زبير]] أمسك بالشخص الذي [[work/hatib-letter-to-quraysh|رسالة من حاطب]] كان يقود نحو القرايش، وأخرجوا الرسالة من خصلات شعره. {cite:ibn-hisham-saqqa 4/41}
 
-## اسم الموضع
-في النسخة ثلاث قراءات للاسم: «الخليقة» بضم الخاء الساكنة، وبالجيم المعجمة فيهما، و«ذو الخليفة» في كتاب ابن إسحاق كما في حاشية الطبعة {cite:ibn-hisham-saqqa 4/41}.
+## اسم المكان
+هناك ثلاث قراءات لهذا الاسم في المخطوطة: واحدة "الخليقة"، حيث الخا صامتة وكلا المكانين هما الجماعة، و"ذو الخلیفة" في كتاب ابن إسحاق، كما هو مذكور في هامش المخطوطة المطبوعة. {cite:ibn-hisham-saqqa 4/41}
 
 ## للزوار الصغار
-مكان قرب المدينة أمسك فيه رجال النبي المرأة التي تحمل رسالة سرية — ووجدوها مخبأة في ضفائر شعرها.
+موقع قرب المدينة، حيث أمسك صحابة النبي امرأة تحمل رسالة سرية، ووجدوها مخبأة في خصلات شعرها.

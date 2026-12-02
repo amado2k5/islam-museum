@@ -2,14 +2,17 @@
 id: person/mardawij-ibn-ziyad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/mardawij-ibn-ziyad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/mardawij-ibn-ziyad.md}
 ---
-## Özet
-Daylamlı valinin lideri Mardawij ibn Ziyad al-Daylami. Yoldaşları 322 Hicri'de İsfahan'a girdiler. Komutanlarından biri Ali ibn Buyah'tı; kendisinden ayrıldı ve Persleri ele geçirdi. {cite:tarikh-khulafa-minhaj-1434 p.598}
 
-Konumu yükseldi ve Bağdat'ı amaçladığı söylenirdi. El-Suyuti, ona atfedilen bir sözü aktarır: Pers devletini yeniden kurup Arap devletini yok edeceği. El-Radi döneminde İsfahan'da öldü. {cite:tarikh-khulafa-minhaj-1434 p.598}
+## Genel Bakış
+Daylamlıların lideri Marduj ibn Ziyad al-Daylami. Yoldaşları 322 Hicri'de İsfahan'a girdi. Komutanları arasında Ali ibn Buya da vardı; kendisinden ayrıldı ve Perslerin kontrolünü ele geçirdi. {cite:tarikh-khulafa-minhaj-1434 p.598}
 
-al-Mas'udi'ye göre, Asfar ibn Shiruwayh onu Taram hükümdarı Salar'a göndererek ondan bağlılık yemini etti, böylece Asfar ile ittifak kurdular. Sonra Mardawij orduyu ve hazineyi ele geçirdi. {cite:muruj-al-dhahab p.723}
+## Onun Sonu
+İlişkileri arttı ve insanlar Bağdat'taki arzusundan bahsetti. Al-Suyuti ona, kendisine atfedilen bir sözü anlatır: Pers krallığını yeniden kuracak ve Arap krallığını yok edecek. El-Radi döneminde İsfahan'da öldü. {cite:tarikh-khulafa-minhaj-1434 p.598}
 
-El-Mes'udi, Hamadhan halkı yeğenini öldürdüğünde, onun onlara gidip üç gün boyunca kılıçla vurduğunu belirtir. Sayısı, azalanların ve kalabalıkların görüşlerine göre değişir. Sonra İsfahan karaya çıktı. {cite:muruj-al-dhahab p.723}
+## El-Mesudi'de
+El-Mes'udi, İsfir bin Şiruya'nın onu el-Tarim lordu Salar'a bağlılık yemini etmesi için gönderdiğini ve İsfar'a karşı bir antlaşma yaptıklarını söyler. Bunun üzerine Marduj orduyu ve hazineyi ele geçirmiştir. {cite:muruj-al-dhahab p.723}
+
+El-Mes'udi ayrıca, Hamadanlılar yeğenini öldürdüğünde ona karşı isyan ettiğini ve üç gün boyunca aralarında kılıcı kullandığını söyler. Anlatımındaki sayılar, kimin daha az ya da çok söylediğine göre değişir. Daha sonra İsfahan'a yerleşti. {cite:muruj-al-dhahab p.723}

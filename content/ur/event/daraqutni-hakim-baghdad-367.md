@@ -2,10 +2,11 @@
 id: event/daraqutni-hakim-baghdad-367
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/daraqutni-hakim-baghdad-367.md}
 ---
-## جائزہ
-سال 367ھ میں حاکم ابو عبداللہ بغداد میں چار ماہ رہے اور رات دن دارقطنی سے بکثرت ملاقاتیں کیں اور علل اور مشائخ کے بارے میں ان سے پوچھا {cite:tarikh-islam-dhahabi p.102}۔
+## خلاصہ
+سن 367 ہجری میں، حکیم ابو عبداللہ چار ماہ بغداد میں رہے، جہاں وہ اکثر دن رات الدرکتنی سے ملتے اور ان سے بیماروں اور شیوخ کے بارے میں کئی سوالات کرتے {cite:tarikh-islam-dhahabi p.102}.
 
-## حاکم کی گواہی
-حاکم کہتے ہیں: دارقطنی اپنے عصر کے حفظ، فہم اور ورع میں یکتا اور قراء و نحویوں کے امام بن گئے؛ میں نے انہیں بیان سے بڑھ کر پایا؛ ان کی تصانیف بہت ہیں اور میں گواہی دیتا ہوں کہ انہوں نے روئے زمین پر اپنا مثل نہیں چھوڑا {cite:tarikh-islam-dhahabi p.102}۔
+## حکیم کی گواہی
+الحکیم نے کہا: الدرقتونی اپنے دور کے واحد شخص بنے جو یادداشت، سمجھ اور درستگی کے لحاظ سے تھے، چاہے وہ قارئین ہوں یا نحوریوں میں؛ میں نے انہیں ان کے بیان کردہ سے برتر پایا۔ ان کے کام اتنے زیادہ ہیں کہ انہیں شمار نہیں کیا جا سکتا، اور میں گواہی دیتا ہوں کہ انہوں نے زمین پر اپنی سطح کے کسی کو نہیں چھوڑا {cite:tarikh-islam-dhahabi p.102}.

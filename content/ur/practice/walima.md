@@ -2,10 +2,11 @@
 id: practice/walima
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/practice/walima.md}
 ---
-## خلاصہ
-ولیمہ کسی موقع پر تیار کیا گیا کھانا ہے، اور سب سے مشہور عرس کا ولیمہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
+## جائزہ
+دعوت ایک ایسی ڈش ہے جو مخصوص مواقع کے لیے تیار کی جاتی ہے، خاص طور پر شادی کی دعوت کے لیے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
 
-## حکم
-جمهور کے نزدیک یہ سنت ہے، واجب نہیں — اگر واجب ہوتا تو زندگی میں اس کے فعل سے اور وفات کے بعد ترکہ سے لیا جاتا جیسے دوسرے حقوق؛ شافعیوں کا ایک قول، مالکیوں کا ایک قول اور ابن عقيل کی نقل کردہ احمد سے روایت کے مطابق واجب ہے، عبدالرحمٰن بن عوف کی حدیث کی بنا پر: نبی نے ان پر زردی کا اثر دیکھا، انہوں نے کہا «میں نے انصار میں شادی کی ہے»، تو فرمایا «ولیمہ دو خواہ ایک بکری ہی کیوں نہ ہو»۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
+## فیصلہ
+اکثریت اسے سنت سمجھتی ہے، واجب نہیں — اور اگر یہ لازمی ہوتی تو یہ محلوں اور اضلاع سے بھی واجب ہوتی جیسے دیگر حقوق؛ ایک شافعی نقطہ نظر، ایک مکہ کا نقطہ نظر، اور احمد کی ایک رپورٹ جو ابن عقیل نے نقل کی ہے جو اسے لازمی قرار دیتی ہے، عبد الرحمن ابن عوف کی روایت پر مبنی ہے: نبی نے ان پر زرد نشان دیکھا اور کہا: "میں نے ایک انصار عورت سے شادی کی،" اور انہوں نے کہا: "دعوت ہوگی چاہے وہ صرف ایک بھیڑ کے ساتھ ہو۔" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}

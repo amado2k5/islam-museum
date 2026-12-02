@@ -1,15 +1,16 @@
 ---
 id: person/dhu-al-janahayn
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/dhu-al-janahayn.md}
 ---
 
-## موجز
-ذو الجناحين ملك جمع الفرس بنهاوند، ذكره المسعودي في خبر سفارة [[person/al-mughira-ibn-shuba|المغيرة بن شعبة]] إليه. {cite:muruj-al-dhahab p.618}
+## نظرة عامة
+ذو الجناهين، الملك الذي جمع الفرس في نهاوند، ذكره المسعودي في رواية بعثة [[person/al-mughira-ibn-shuba|المغيرة بن الشعبة]] له. {cite:muruj-al-dhahab p.618}
 
 ## السفارة
-يروي المسعودي أنه قطع نهرهم للمغيرة رسولاً إليه، فأقعده في بهجة الملك على سريره وتاجه وأبناء الملوك صفّان. فجعل المغيرة يطعن برمحه في بسطهم ليغضبهم، ووثب فقعد مع الملك على سريره. فجذبوه، فقال إنا لا نفعل برسلكم هكذا. {cite:muruj-al-dhahab p.618}
+يروي المسعودي أنه جعلهم يعبرون نهرهم لاستقبال المغيرة كمبعوث. جلسه على عرشه وتاجه في مجال، مع أبناء الملوك في صفين. ظل المغيرة يخترق سجادهم برمحه ليغضبهم، ثم قفز وجلس مع الملك على عرشه. سحبوه إلى الأسفل، فقال: "لا نعامل مبعوثيك بهذه الطريقة." {cite:muruj-al-dhahab p.618}
 
-## الوقعة
-تسلل المسلمون إليهم خمسة وستة. ووقع ذو الجناحين عن بغلة شهباء في الوقعة فانشق بطنه، بحسب المسعودي. {cite:muruj-al-dhahab p.619}
+## المعركة
+وبحسب المسعودي، كان المسلمون يزحفون إليهم خمسة أو ستة في كل مرة. سقط ذو الجناهين من بغل رمادي أثناء المعركة وانشق بطنه. {cite:muruj-al-dhahab p.619}

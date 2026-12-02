@@ -1,14 +1,14 @@
 ---
 id: person/al-aghab-ibn-salim
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-aghab-ibn-salim.md}
 ---
+## نظرة عامة
+الأغلاب بن سليم من أهل مرو الروض، الذي جاء من خراسان مع أنصار العباسيين السود، حسب البلادري. عينه الهادي على المغرب. {cite:futuh-buldan-maarif-1407 p.326}
 
-## موجز
-الأغلب بن سالم من أهل مرو الروذ، وفد من خراسان مع المسودة بحسب البلاذري. ولاه الهادي المغرب. {cite:futuh-buldan-maarif-1407 p.326}
+## مقتل
+حاصره هورايث، من جيش تونس الحدودي، في القيروان. خرج ليقاتله. أصابه سهم في المعركة وسقط ميتا بينما لم يكن رفاقه يعلمون عن جرحه، فأطلق عليه "الأغلاب الشهيد". {cite:futuh-buldan-maarif-1407 p.326}
 
-## مقتله
-حصره حريش من جند الثغر من تونس بالقيروان، فخرج إليه فقاتله. أصابه سهم في المعركة فسقط ميتاً وأصحابه لا يعلمون بمصابه، فسُمي «الأغلب الشهيد». {cite:futuh-buldan-maarif-1407 p.326}
-
-وفاته في ولاية الهادي، نحو سنة 786م، والتحويل مشتق. للتفصيل: [[event/death-of-al-aghab|مقتل الأغلب]].
+وفاته كانت في حكم الهادي حوالي عام 786 ميلادي؛ وقد اشتق التاريخ الغريغوري. للتفاصيل، انظر [[event/death-of-al-aghab|قتل الأغلاب]].

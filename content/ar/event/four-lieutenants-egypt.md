@@ -1,19 +1,20 @@
 ---
 id: event/four-lieutenants-egypt
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/four-lieutenants-egypt.md}
 ---
-## موجز
-يروي البلاذري عن جماعة ممن شهد فتح مصر أن [[person/amr-ibn-al-as|عمرو بن العاص]] لما فتح الفسطاط وجّه أربعة إلى قرى مصر، فصالح كل منهم أهل ما وُجّه إليه على مثل حكم الفسطاط. {cite:futuh-buldan-maarif-1407 p.304-305}
+## نظرة عامة
+يبلغ البلضوري من مجموعة شهدت فتح مصر أن [[person/amr-ibn-al-as|عمرو بن العاص]]، عندما غزا فسطاط، أرسل أربعة رجال إلى قرى مصر، وعقد كل منهم سلاما مع شعب ما أرسل إليه، وفقا لشروط الفسطاط. {cite:futuh-buldan-maarif-1407 p.304-305}
 
-## الموجَّهون
-وجّه [[person/abdullah-ibn-hudhafa-al-sahmi|عبد الله بن حذافة السهمي]] إلى [[place/ayn-shams|عين شمس]]. ووجّه [[person/kharija-ibn-hudhafa-al-adawi|خارجة بن حذافة العدوي]] إلى [[place/al-fayyum|الفيوم]] والأشمونين وإخميم وقرى الصعيد. {cite:futuh-buldan-maarif-1407 p.304-305}
+## الذين أرسلوا
+أرسل [[person/abdullah-ibn-hudhafa-al-sahmi|عبد الله بن هضافة السهمي]] إلى [[place/ayn-shams|عين شمس]]. أرسل [[person/kharija-ibn-hudhafa-al-adawi|خريجة بن هضفة العداوي]] إلى [[place/al-fayyum|الفيوم]]، العاشمنين، أخميم وقرى صعيد مصر. {cite:futuh-buldan-maarif-1407 p.304-305}
 
-ووجّه [[person/umayr-ibn-wahb-al-jumahi|عمير بن وهب الجمحي]] إلى [[place/tinnis|تنيس]] و[[place/dimyat|دمياط]] وتونة ودميرة وشطا ودقهلة. ووجّه [[person/utba-ibn-amir-al-juhani|عتبة بن عامر الجهني]] إلى سائر قرى أسفل الأرض، ويقال بل وردان مولاه. {cite:futuh-buldan-maarif-1407 p.304-305}
+أرسل [[person/umayr-ibn-wahb-al-jumahi|عمير بن وهب الجمعي]] إلى [[place/tinnis|تينيس]], [[place/dimyat|دمياط]]، تونا، دمايرا، شاتا ودقالية. أرسل [[person/utba-ibn-amir-al-juhani|عتبة بن أمير الجوهاني]] إلى جميع قرى الأراضي السفلى؛ ويقال أيضا إنه كان عميله وردان. {cite:futuh-buldan-maarif-1407 p.304-305}
 
 ## النتيجة
-استجمع عمرو فتح مصر، فصارت أرضها أرض خراج. {cite:futuh-buldan-maarif-1407 p.304-305}
+جمع عمرو غزو مصر، وأصبحت أرضها أرض الجزية. {cite:futuh-buldan-maarif-1407 p.304-305}
 
-## الزمن
-التاريخ نحو 20هـ في أعقاب فتح الفسطاط، مشتق. {cite:futuh-buldan-maarif-1407}
+## التاريخ
+التاريخ حوالي 20 ه، بعد فتح الفسطاط؛ وقد اشتق ذلك. {cite:futuh-buldan-maarif-1407}

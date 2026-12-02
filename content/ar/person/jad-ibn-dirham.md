@@ -1,12 +1,15 @@
 ---
 id: person/jad-ibn-dirham
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jad-ibn-dirham.md}
 ---
-## موجز
-الجعد بن درهم هو الذي ينسب إليه مروان بن محمد فيقال «مروان الجعدي». عند ابن النديم كان مؤدباً لمروان ولولده، فأدخله في الزندقة. {cite:fihrist-ibn-al-nadim p.472-473}
 
-وقتله هشام بن عبد الملك في خلافته بعد أن أطال حبسه عند خالد بن عبد الله القسري. قيل إن آل الجعد رفعوا قصة إلى هشام يشكون ضعفهم وطول حبسه، فكتب هشام إلى خالد في قتله، فقتله يوم أضحى وجعله بدلاً من الأضحية، بعد أن أعلن ذلك على المنبر بأمر هشام. {cite:fihrist-ibn-al-nadim p.472-473}
+## نظرة عامة
+الجاد بن الدرهم، الرجل الذي ينسب إليه مروان بن محمد، لذا يدعى "مروان الجادي". يقول ابن النديم إنه كان معلما لمروان وأولاده، وأنه جذبهم إلى البدعة. {cite:fihrist-ibn-al-nadim p.472-473}
 
-هذا الخبر برواية ابن النديم، وصيغته «قيل». ويرد في بيانات المتحف ذكر [[person/marwan-ibn-muhammad|مروان بن محمد]] و[[person/hisham-ibn-abd-al-malik|هشام بن عبد الملك]] و[[person/khalid-ibn-abdallah-al-qasri|خالد القسري]].
+## وفاته
+أمر هشام بن عبد الملك بقتله خلال خلافته بعد سجنه الطويل مع خالد بن عبد الله القصري. ويقال إن عائلة الجعاد قدمت عريضة لهشام تشتكي فيها من ضعفهم ومن سجنه الطويل، فكتب هشام إلى خالد يطلب منه قتله. قتله خالد في يوم عيد الأضحى وجعله بديلا للذبيحة، بعد أن أعلن عنها من المنبر بأمر من هشام. {cite:fihrist-ibn-al-nadim p.472-473}
+
+تأتي هذه الرواية من ابن النديم، مع الفعل "يقال". تذكر بيانات المتحف أيضا [[person/marwan-ibn-muhammad|مروان بن محمد]], [[person/hisham-ibn-abd-al-malik|هشام بن عبد الملك]] و [[person/khalid-ibn-abdallah-al-qasri|خالد القصر]].

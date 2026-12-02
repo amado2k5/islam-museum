@@ -1,11 +1,13 @@
 ---
 id: person/frederick-barbarossa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/frederick-barbarossa.md}
 ---
-## موجز
-فردريك ملك الألمان. يصف ابن الأثير الألمان بأنهم نوع من الفرنج، من أكثرهم عدداً وأشدهم بأساً. {cite:kamil-ibn-al-athir p.193-194}
+
+## نظرة عامة
+فريدريك، ملك الألمان. يصف ابن الأثير الألمان بأنهم نوع من الفرنجة، الأكثر عددا والأكثر قوة. {cite:kamil-ibn-al-athir p.193-194}
 
 ## الحملة
-خرج سنة 586هـ بجمع عظيم قاصداً بيت المقدس. سلك طريق القسطنطينية ثم بلاد السلاجقة الروم، فأهلك البرد والجوع والتركمان أكثر عسكره. ثم غرق في نهر بأرض الأرمن في مكان لا يبلغ الماء وسط الرجل. فمضى ولده ببقية الجيش إلى عكا، وقد نقص إلى نحو ألف رجل. {cite:kamil-ibn-al-athir p.193-194}
+انطلق في عام 586ه مع جيش عظيم، مستهدفا القدس. سلك الطريق عبر القسطنطينية ثم أراضي السلاجقة الروم، حيث دمر البرد والجوع والتركمان معظم جيشه. ثم غرق في نهر في أراضي أرمينيا، في مكان لا يصل فيه الماء إلى خصر الرجل. ثم ذهب ابنه مع بقية الجيش إلى عكا، التي تقلصت إلى حوالي ألف رجل. {cite:kamil-ibn-al-athir p.193-194}

@@ -1,11 +1,12 @@
 ---
 id: person/abu-uthman-al-nahdi
 lang: en
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/abu-uthman-al-nahdi.md}
 ---
-## In brief
-Abu Uthman al-Nahdi, named Abd al-Rahman b. Mall; he said he was fourteen years old on the day of al-Qadisiyya and had seen the Messenger of God while grazing camels at Kazima. He narrated from Ali, Ibn Mas'ud, and Hudhayfa; Mansur, al-A'mash, Ibn Abi Khalid, Sulayman al-Taymi, al-Walid b. al-Mizrab, Amr b. Abdallah Abu Mu'awiya al-Nakha'i, and others narrated from him, and he lived a hundred and thirty years. {cite:tazkirat-al-huffaz j.1 p.65-66}
+## Abstract
+Abu Osman al-Nahdi, whose name was Abdurrahman bin Mul, narrated that on the day of al-Qadisiyyah, while herding camels in Kazimah, he encountered the Messenger of Allah. Ali narrated from Ibn Mas'ud, Hudayfah, Mansur, al-Amash, Ibn Abi Khalid, Sulayman al-Taymi, Walid ibn al-Mizab, Amr ibn Abdullah Abu Muawiya al-Nakhai, and others; he lived for one hundred and thirty years. {cite:tazkirat-al-huffaz j.1 p.65-66}
 
-## His death
-He died in 95 AH. {cite:tazkirat-al-huffaz j.1 p.66}
+## Ölümü
+Asim said that Abu Umar al-Shaybani recited the Qur'an in the Grand Mosque, and that Abu Uthman was recited to him and that he was brought to him by his own will. He said he died in the ninety-fifth year. {cite:tazkirat-al-huffaz j.1 p.66}

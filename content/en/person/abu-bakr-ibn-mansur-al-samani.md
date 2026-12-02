@@ -1,11 +1,12 @@
 ---
 id: person/abu-bakr-ibn-mansur-al-samani
 lang: en
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/abu-bakr-ibn-mansur-al-samani.md}
 ---
-## Overview
-Abu Bakr Ibn Mansur al-Sam'ani, the hafiz of Marw, father of the hafiz Abu Sa'd al-Sam'ani; brilliant in hadith and its knowledge, fiqh and its subtleties — a Shafi'i — adab and its arts, history, genealogy and preaching. He travelled, heard at Baghdad, Nishapur, Isfahan, Kufa and the Hijaz, dictated much and surpassed his peers. {cite:shadharat-dhahab p. 509}
+## Summary
+Abu Bakr ibn Mansur al-Sam'ani, the hadith scholar al-Marwazi, father of the hadith scholar Abu Sa'd al-Sam'ani, skilled in hadith, knowledge, jurisprudence and its subtlety—he was a Shafi'i—literature and art, history, genealogy, and da'wah; he traveled and listened to Baghdad, Nishapur, Isfahan, Kufa, and Hijaz, dictating widely, surpassing his peers. {cite:shadharat-dhahab p. 509}
 
-## Praise
-'Abd al-Ghafir called him "the imam, son of the imam, son of the imam, and father of the imam." He died in 510 at forty-three. {cite:shadharat-dhahab p. 509}
+## praise
+Abd al-Ghafir said: He was the Imam, the son of the Imam, the son of the Imam, and the father of the Imam; he died in the year five hundred and ten at the age of forty-three. {cite:shadharat-dhahab p. 509}

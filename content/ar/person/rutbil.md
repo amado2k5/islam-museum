@@ -1,13 +1,15 @@
 ---
 id: person/rutbil
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/rutbil.md}
 ---
-## موجز
-رتبيل ملك الزابليين، غلب على زابلستان والرخج حتى بلغ بست، كما يذكر البلاذري {cite:futuh-buldan-maarif-1407}.
+
+## نظرة عامة
+راتبيل، ملك الزبوليين، الذي كان يسيطر على زابلستان والرخ حتى وصل إلى البوست، كما أفاد البلذذوري {cite:futuh-buldan-maarif-1407}.
 
 ## مع المسلمين
-بعد أن أخرج كابل شاه المسلمين من كابل، قاتله الربيع بن زياد ببست فهزمه واتبعه إلى الرخج. ثم بعث إلى عبيد الله بن أبي بكرة يسأله الصلح، فتم على ألف ألف درهم وأمضاه زياد {cite:futuh-buldan-maarif-1407}.
+بعد أن طرد كابول شاه المسلمين من كابول، قاتله الربيع بن زياد في بوست، وهزمه، وطارده إلى الروخ. ثم أرسل إلى عبيد الله بن أبي بكرا طالبا السلام. تم الاتفاق مقابل مليون درهم، وأكد زياد السلام {cite:futuh-buldan-maarif-1407}.
 
-يذكر الصلابي أن عبد الله بن أمية صالحه على ثلاثمائة ألف درهم فعزله عبد الملك. وأن عبيد الله بن أبي بكرة صالحه على أداء الخراج حيناً ومنعه حيناً. وتقدم الحجاج بجيش أربعين ألفاً سنة 80هـ {cite:salabi-umayyad-state-2020 p.87-88}.
+يروي السلبي أن عبد الله بن الأمية أصلح معه مقابل ثلاثمائة ألف درهم، وطرده عبد الملك بسبب ذلك. ويذكر أن عبيد الله بن أبي بكرا صلح معه بدفع الجزية لفترة، ورفضه في أوقات أخرى. تقدم الحجاج بجيش من أربعين ألف في عام 80 ه {cite:salabi-umayyad-state-2020 p.87-88}.

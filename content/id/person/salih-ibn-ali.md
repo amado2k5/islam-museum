@@ -2,14 +2,17 @@
 id: person/salih-ibn-ali
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/salih-ibn-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/salih-ibn-ali.md}
 ---
-## Ringkasan
-Saleh ibn Ali ibn Abdullah ibn al-Abbas adalah salah satu pangeran da'wa Abbasiyah dan gubernur pertamanya atas Levant. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Saleh bin Ali bin Abdullah bin Abbas, salah satu pemimpin misi Abbasiyah dan penguasa pertamanya atas Suriah {cite:futuh-buldan-maarif-1407}.
 
-Al-Baladhuri memberitahunya bahwa beberapa orang di Gunung Lebanon mengeluhkan pajak gubernur Baalbek, dan bahwa orang Romawi telah menerima mereka dalam hati mereka. Ia menyediakan mereka dengan mereka yang membunuh para pejuangnya, mengakui mereka yang tetap berpegang pada agama mereka, mengembalikan mereka ke desa, dan mengusir beberapa dari Lebanon. Al-Awza'i menulis surat terkenalnya yang menyangkal kesalahan rakyat biasa atas dosa pribadi. Lihat [[event/al-awzai-letter-to-salih|surat Al-Awza'i kepada Saleh]]. {cite:futuh-buldan-maarif-1407}
+## Gunung Lebanon
+Menurut Baldhouri, ia menerima kabar bahwa beberapa orang di Gunung Lebanon telah mengadu kepada pejabat pajak di Baalbek, dan bahwa Bizantium telah bersekongkol dengan mereka. Ia mengirim orang-orang yang membunuh para pejuang mereka, menguatkan mereka yang tetap berpegang pada iman mereka, mengembalikan mereka ke desa, dan mengasingkan beberapa penduduk Lebanon. Al-Awza'i kemudian menulis surat terkenalnya yang mengutuk pendudukan rakyat biasa karena dosa-dosa elit. Lihat [[event/al-awzai-letter-to-salih|Surat Al-Ouzi kepada Saleh]] {cite:futuh-buldan-maarif-1407}.
 
-Rumah pewarna di Ramla milik ahli warisnya, karena diwariskan bersama dengan kekayaan Umayyah. {cite:futuh-buldan-maarif-1407}
+## Rumah di Ramla
+Rumah pewarna di Ramla diwariskan kepada ahli warisnya ketika rumah tersebut disita bersama dengan properti Umayyah {cite:futuh-buldan-maarif-1407}.
 
-Ia melakukan perjalanan mengejar Marwan ibn Muhammad, ditemani oleh Abu Awn Abd al-Malik ibn Yazid dan Amir ibn Isma'il al-Madhaji. Mereka mengikutinya ke Mesir dan berkemah di Busir, sehingga mereka menyerang pasukannya pada malam hari dan berseru, 'Wahai balas dendam Abraham.' {cite:muruj-al-dhahab p.233}
+## Mengejar Marwan
+Ia berangkat mengejar Marwan ibn Muhammad, bersama Abu Awn Abd al-Malik ibn Yazid dan Amir ibn Ismail al-Madhaji. Mereka menangkapnya di Mesir, tempat ia berkemah di Busir. Mereka menyerang perkemahannya pada malam hari sambil berteriak, "Balas dendam Abraham!" {cite:muruj-al-dhahab p.233}.

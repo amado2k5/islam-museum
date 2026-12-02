@@ -2,16 +2,16 @@
 id: person/wahb-ibn-munabbih
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/wahb-ibn-munabbih.md}
 ---
-
-## خلاصہ
-وہب بن منبہ، ابو عبد اللہ، ابناء میں سے۔ مسعودی اور ابن خلدون نے ان کا ذکر کیا ہے۔ {cite:muruj-al-dhahab p.191}
+## جائزہ
+وہب بن منابی ابو عبداللہ ⁦(ابنا)⁩ کے بیٹوں میں سے تھے۔ ذکر المسعود اور ابن خلدون نے {cite:muruj-al-dhahab p.191}.
 
 ## وفات
-وہ صنعاء میں نوے سال کی عمر میں فوت ہوئے؛ کہا گیا کہ یہ 104ھ میں ہوا، اور ایک قول 110ھ کا ہے۔ مسعودی اشارہ کرتے ہیں کہ تاریخ لکھنے والوں نے ان کی وفات کے بارے میں اختلاف کیا ہے۔ {cite:muruj-al-dhahab p.191}
+وہ صنعا میں نوے سال کی عمر میں، سال 104 ہجری میں وفات پا گئے، اور کہا جاتا ہے کہ وہ سال 110 ہجری میں وفات پا گئے۔ المسعودی نشاندہی کرتے ہیں کہ ان کی وفات کے وقت مورخین مختلف تھے {cite:muruj-al-dhahab p.191}.
 
-## ابن خلدون کے ہاں
-ابن خلدون انہیں ان لوگوں میں شمار کرتے ہیں جنہوں نے تفسیر میں بنی اسرائیل کی من گھڑت باتیں داخل کیں، جن سے نبی نے اس حدیث میں خبردار کیا جو انہوں نے نقل کی ہے۔ {cite:muqaddima-ibn-khaldun p.27}
+## ابن خلدون میں
+ابن خلدون انہیں ان لوگوں میں شمار کرتے ہیں جنہوں نے بنی اسرائیل کی جھوٹی روایات کو تفسیر میں شامل کیا، جن سے نبی نے ابن خلدون کی روایت کردہ حدیث میں تنبیہ کی تھی {cite:muqaddima-ibn-khaldun p.27}.
 
-یہ ابن خلدون کا فیصلہ ہے؛ دیگر علماء کی اس پر رائے کے لیے مزید ماخذ درکار ہے۔
+یہ ابن خلدون کا فیصلہ ہے۔ دیگر علماء کے ان کے بارے میں جائزوں کے لیے اضافی ذرائع درکار ہیں۔

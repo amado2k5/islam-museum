@@ -2,10 +2,12 @@
 id: group/banu-dubayb
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/banu-dubayb.md}
 ---
-## خلاصہ
-ضبیب [[group/judham|جذام]] میں [[person/rifaa-ibn-zayd-al-judhami|رفاعہ بن زید]] کا گھرانہ ہے؛ وہ اس نبوی خط پر اسلام لائے جو رفاعہ ان کے پاس لے کر گئے تھے، اسی لیے جب ہنید بن عوص نے دحیہ کلبی پر چھاپہ مارا تو وہ اس کی طرف نکلے اور دحیہ کا مال چھڑا لیا۔ {cite:ibn-hisham-saqqa 4/260} {cite:ibn-hisham-saqqa 4/261} پھر جذام کے ساتھ [[event/raid-of-zayd-on-judham|زید بن حارثہ کی سریہ]] ان پر آئی، تو حسان اور انیف ⁦(جو ملہ کے بیٹے تھے)⁩ اور ابو زید بن عمرو زید کے پاس گئے، پھر رفاعہ کے پاس، پھر نبی کے پاس، اور نبی نے ان کا لیا ہوا مال واپس کر دیا۔ {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/264}
 
-## ان صفحات کے ان کے افراد
-[[person/hassan-ibn-milla|حسان بن ملہ]]، [[person/unayf-ibn-milla|انیف بن ملہ]]، [[person/abu-zayd-ibn-amr-al-dubaybi|ابو زید بن عمرو]]، [[person/al-numan-ibn-abi-jial|النعمان بن ابی جعال]]۔ {cite:ibn-hisham-saqqa 4/262}
+## جائزہ
+ڈبیبز رشتہ دار ہیں [[person/rifaa-ibn-zayd-al-judhami|رفعہ بن زید]] کون ہے [[group/judham|گڈھم]]. انہوں نے پیغمبر کے پیغام کی بنیاد پر اسلام قبول کیا جو الرفاہ نے انہیں پہنچایا، اور اسی وجہ سے وہ حنید ابن الاوس کے پاس گئے جب انہوں نے الکلبی کے متاثرہ پر حملہ کیا اور اس کی جائیداد واپس لے لی۔ {cite:ibn-hisham-saqqa 4/260} {cite:ibn-hisham-saqqa 4/261} بعد میں [[event/raid-of-zayd-on-judham|زید ابن حارثہ کی مہم]] اس نے انہیں یہوداہ سے مارا۔ حسن اور عینف، میلا کے بیٹے، اور ابو زید ابن عمرو زید گئے، پھر زید گئے، پھر رفعہ، پھر نبی کے پاس، اور جو کچھ ان سے چھین لیا گیا تھا وہ واپس کر دیا گیا۔ {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/264}
+
+## ان کے لوگ ان صفحات پر موجود ہیں۔
+[[person/hassan-ibn-milla|حسن بن ملہ]], [[person/unayf-ibn-milla|عنایف بن ملا]], [[person/abu-zayd-ibn-amr-al-dubaybi|ابو زید ابن عمرو]], [[person/al-numan-ibn-abi-jial|النعمان ابن ابی جیال]]. {cite:ibn-hisham-saqqa 4/262}

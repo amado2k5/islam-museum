@@ -1,13 +1,14 @@
 ---
 id: person/abd-al-rahman-ibn-al-harith
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/abd-al-rahman-ibn-al-harith.md}
 ---
-## موجز
-عبد الرحمن بن الحارث بن هشام قرشي مخزومي، من قراء أهل مكة. ضمه عثمان إلى لجنة نسخ المصاحف مع زيد بن ثابت وعبد الله بن الزبير وسعيد بن العاص. {cite:sahih-al-bukhari 4987}
+## نظرة عامة
+عبد الرحمن بن الحارث بن هشام، قرشي المخزم، كان من قراء مكة. أضمه عثمان إلى لجنة نسخ المخطوطات إلى جانب زيد بن ثابت، عبد الله بن الزبير، وسعد بن العس. {cite:sahih-al-bukhari 4987}
 
-## في لجنة المصاحف
-هو أحد القرشيين الثلاثة المأمورين بكتابة ما اختلفوا فيه بلسان قريش. الحدث مفصّل في [[event/uthman-standardizes-mushaf|جمع المصحف على يد عثمان]]. {cite:sahih-al-bukhari 4987}
+## في اللجنة
+وهو واحد من القريش الثلاثة الذين أمروا بكتابة ما اختلفوا فيه بلغة القريشي. الحدث مفصل في [[event/uthman-standardizes-mushaf|تجميع القرآن تحت قيادة عثمان]]. {cite:sahih-al-bukhari 4987}
 
-يحتاج إلى مصدر إضافي: لا تذكر بيانات الصفحة سنة ولادته ولا وفاته.
+هناك حاجة إلى مصدر ثان: البيانات لا تشير إلى سنة ميلاده أو وفاته.

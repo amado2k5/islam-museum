@@ -1,17 +1,18 @@
 ---
 id: person/abdullah-ibn-al-harith-sahmi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abdullah-ibn-al-harith-sahmi.md}
 ---
 ## موجز
-من بني سهم ووصفه ابن إسحاق بـ«الشاعر»؛ هاجر إلى الحبشة وهلك بها. {cite:ibn-hisham-saqqa 4/8}
+عن بني سهم، الذي وصفه ابن إسحاق بأنه "الشاعر"؛ هاجر إلى الحبشة وتوفي هناك. {cite:ibn-hisham-saqqa 4/8}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق أول أحد عشر رجلاً من بني سهم في «سائر مهاجرة الحبشة»، ونسبه إلى سعد بن سهم ووصفه بـ«الشاعر»، وقال إنه هلك بأرض الحبشة. {cite:ibn-hisham-saqqa 4/8} وأعاده في الهالكين. {cite:ibn-hisham-saqqa 4/10}
+يسميه ابن إسحاق أول أحد عشر رجلا من بني سحم في "بقية المهاجرين الحبشيين"، ويتبعه إلى سعد بن سم، ويصفه بأنه "الشاعر"، ويقول إنه مات في أرض الحبشة. {cite:ibn-hisham-saqqa 4/8} يكرر ذلك بين الذين ماتوا. {cite:ibn-hisham-saqqa 4/10}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-sahm|بني سهم]] {cite:ibn-hisham-saqqa 4/8}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-sahm|بنو سهم]] {cite:ibn-hisham-saqqa 4/8}
 
 ## ملاحظات المصدر والتمريض
-- في أصول الكتاب «سعيد» بدل «سعد» في نسب بني عدي بن سعد بن سهم، وهو عند محققي الكتاب تحريف؛ قال السهيلي ⁦(نقلاً في هامش ص8)⁩ إن الناس على خلافه: هو سعد، أو سعيد بن سهم أخو سعد.
+- مخطوطات الكتاب تحتوي على "سعيد" بدلا من "سعد" في نسب بني عدي بن سعد بن سهم — وهو تحريف، حسب رأي محرري الكتاب؛ يقول السهيلي ⁦(المقتبس في الملاحظة في الصفحة 8)⁩ إن آخرين يختلفون: إنه سعد، أو سعيد بن سحم أخ سعد.

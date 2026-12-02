@@ -2,10 +2,11 @@
 id: person/sulayman-ibn-sad-al-khushani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sulayman-ibn-sad-al-khushani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sulayman-ibn-sad-al-khushani.md}
 ---
-## Özet
-Süleyman bin Said el-Haşni, Abdülmelik bin Mervan döneminde Ürdün valisiydi. El-Baladhuri'ye göre, Abdül-Malik ona 81 yılında Diwan el-Şam'ı Rumiye'den devretmesini emretti; bu Diwan [[event/arabization-of-syrian-diwan|Şam'ın Araplaştırılmış versiyonlarından]] biridir. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Süleyman bin Saad Al-Khashani, Abd al-Malik bin Merwan döneminde Ürdün üzerinde bir yetkiliydi. Al-Baladhuri, Abd al-Malik'in 81 Hicri'de Suriye kayıtlarını Yunancadan aktarmasını emrettiğini ve kendisinin [[event/arabization-of-syrian-diwan|Suriye Kayıt Sistemi'nin Araplaştırılması]] {cite:futuh-buldan-maarif-1407}.
 
-Bir yıl boyunca Ürdün'ün vergi gelirlerine yardım etmesini istedi, Abdül-Malik bunu yaptı ve onu Ürdün valisi olarak atadı. Yıl ancak transfer tamamlandı ve onu Abdülmalik'e getirdi. O yıl Ürdün geliri yüz seksen bin dinardı. {cite:futuh-buldan-maarif-1407}
+## arazi vergisi
+Abd al-Malik'ten Ürdün arazi vergisinden bir yıl sorumlu olarak kendisini geri vermesini istedi, Abd al-Malik bunu yaptı ve onu Ürdün'ün başına atadı. Yıl bitmeden devri tamamladı ve Abd al-Malik'e sundu. O yıl Ürdün makamının değeri yüz seksen bin dinar idi {cite:futuh-buldan-maarif-1407}.

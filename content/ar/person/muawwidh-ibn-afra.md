@@ -1,15 +1,15 @@
 ---
 id: person/muawwidh-ibn-afra
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muawwidh-ibn-afra.md}
 ---
 
 ## موجز
-معوذ بن الحارث بن رفاعة الخزرجي، المعروف باسم أمه «ابن عفراء»، أحد الفتيين اللذين ضربا [[person/abu-jahl|أبا جهل]] يوم [[event/battle-of-badr|بدر]] {cite:sahih-al-bukhari}.
+معاويذ بن الحارث بن رفاع الخزرجي، المعروف باسم والدته "ابن عفرا"؛ أحد الشابين اللذين ضربا [[person/abu-jahl|أبو جهل]] في يوم [[event/battle-of-badr|بدر]] {cite:sahih-al-bukhari}.
 
 ## في بدر
-خرج مع أخيه [[person/awf-ibn-al-harith|عوف]] وعبد الله بن رواحة — وأمهم عفراء — في الثلاثة الأنصاريين الذين نزلوا أولاً للمبارزة، فردّهم القرشيون طالبين الأكفاء من بني عمهم {cite:mubarakpuri-raheeq p.216}. ولما أصاب [[person/muadh-ibn-amr-ibn-al-jamuh|معاذ بن عمرو بن الجموح]] قدم أبي جهل مرّ به معوذ وهو عقير فضربه حتى أثبته وتركه وبه رمق {cite:mubarakpuri-raheeq p.221}.
+خرج مع أخيه [[person/awf-ibn-al-harith|آوف]] وعبد الله بن الرواحة — والدتهم عفراء — من بين الأنصاريين الثلاثة الذين خرجوا أولا للمبارزة، الذين عاد القرشيون إليهم طالبين عن أقران أقاربهم {cite:mubarakpuri-raheeq p. 216}. ومتى [[person/muadh-ibn-amr-ibn-al-jamuh|معاذ بن عمرو بن الجماعة]] ضرب ساق أبو جهل، فمر معاوذ بجانبه مقيدا وضربه حتى أنهى أمره — وتركه مع نفس أخير {cite:mubarakpuri-raheeq p. 221}.
 
-قاتل معوذ بعدها حتى قُتل في الوقعة نفسها، فلما قضى النبي أن الفتيين كليهما قتلا أبا جهل خُصّ معاذ بسلبه لأن معوذاً استُشهد {cite:sahih-al-bukhari} {cite:mishkat-al-masabih}.
-
+استمر المعوض في القتال حتى قتل في نفس المعركة؛ وعندما حكم النبي أن كلا الشابين قد قتلا أبو جهل، منح معاذ غنيمه وحده لأن معاوذ قد استشهد {cite:sahih-al-bukhari} {cite:mishkat-al-masabih}.

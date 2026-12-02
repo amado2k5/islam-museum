@@ -1,17 +1,18 @@
 ---
 id: person/urwa-ibn-abd-al-uzza
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/urwa-ibn-abd-al-uzza.md}
 ---
 ## موجز
-من بني عدي بن كعب، هاجر إلى الحبشة وهلك بها. {cite:ibn-hisham-saqqa 4/9}
+من بني عدي بن كعب؛ هاجر إلى الحبشة ومات هناك. {cite:ibn-hisham-saqqa 4/9}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق في بني عدي من «سائر مهاجرة الحبشة»، وقال إنه هلك بأرض الحبشة. {cite:ibn-hisham-saqqa 4/9} وأعاده في الهالكين، وعدّ هو وعدي بن نضلة ضمن السبعة الهالكين. {cite:ibn-hisham-saqqa 4/10}
+يذكره ابن إسحاق بين بني عادي بين "بقية المهاجرين الحبشيينيين"، قائلا إنه هلك في أرض الحبشة. {cite:ibn-hisham-saqqa 4/9} يذكره مرة أخرى بين الموتى — هو وعادي بن ندلا من بين السبعة الذين لقوا حتفهم. {cite:ibn-hisham-saqqa 4/10}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-adi|بني عدي بن كعب]] {cite:ibn-hisham-saqqa 4/9}
+وبحسب ابن إسحاق، ينتمي إلى [[group/banu-adi|بني عدي بن كعب]] {cite:ibn-hisham-saqqa 4/9}
 
 ## ملاحظات المصدر والتمريض
-- أسقطت القراءة الآلية بعض حروف نسبه؛ أُثبت النسب من صورة الصفحة ص9 ⁦(عبد العُزّى بن حُرثان بن عوف بن عبيد بن عويج)⁩.
+- أزالت OCR بعض الحروف من نسبه؛ تم تأسيس النسب من الصورة في الصفحة 9 ⁦(عبد العزا بن حرثان بن عوف بن عبيد بن عويج)⁩.

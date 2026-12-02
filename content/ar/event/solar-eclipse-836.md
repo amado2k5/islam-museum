@@ -1,13 +1,14 @@
 ---
 id: event/solar-eclipse-836
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/solar-eclipse-836.md}
 ---
-## موجز
-يذكر ابن العماد في «شذرات الذهب» أن الشمس كسفت كسوفاً عظيماً في الثامن عشر من شوال سنة 836هـ. {cite:shadharat-dhahab p. 224}
+## نظرة عامة
+يذكر ابن العماد في عمله بعنوان "شذارة الذهب" أن كسوفا شمسيا كبيرا وقع في 18 شوال 836 ه. {cite:shadharat-dhahab p. 224}
 
-## الخبر
-امتد الكسوف من بعد العصر إلى قرب المغرب. وصلّى الناس صلاة الكسوف، وظنوا أن الشمس غربت كاسفة، ثم انجلت قبيل ذلك. {cite:shadharat-dhahab p. 224}
+## القصة
+يشير إلى أن الكسوف بدأ بعد صلاة بعد الظهر بفترة وجيزة واستمر حتى غروب الشمس. ثم أدى الناس صلاة الكسوف، معتقدين أن الشمس قد غربت بينما كانت لا تزال في حالة كسوف، قبل أن يتلاشى الكسوف قبل غروب الشمس بقليل. {cite:shadharat-dhahab p. 224}
 
-التاريخ الميلادي محوَّل تحويلاً مشتقاً، ويحتاج اليوم إلى مصدر إضافي. {cite:shadharat-dhahab p. 224}
+تم حساب تاريخ التقويم الغريغوري ويجب التحقق منه باستخدام مصدر حديث.

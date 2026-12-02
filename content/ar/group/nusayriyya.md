@@ -1,13 +1,14 @@
 ---
 id: group/nusayriyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/nusayriyya.md}
 ---
-## موجز
-النصيرية، وتسمّى حديثاً «العلويين»، عدّها حسن إبراهيم حسن من الشيعة الغالية. ينسب اسمهم إلى محمد بن نصير المتوفى سنة 260هـ من أتباع الحسن العسكري. {cite:tarikh-islam-hasan-ibrahim p.252-253}
+## نظرة عامة
+يعتبر النصيري، الذين يطلق عليهم "العلويون" في العصر الحديث، من بين الشيعة المتطرفين حسب حسن إبراهيم حسن. يرجع اسمهم إلى محمد بن نصير، الذي توفي في عام 260 ه وكان من أتباع الحسن العسكري. {cite:tarikh-islam-hasan-ibrahim p.252-253}
 
-## مواطنهم
-موطنهم جبل النصيرية أو الأنصارية من جبل لبنان، وتمتد بلادهم شرقاً إلى سهل حماة وحمص وحلب وشمالاً إلى ما وراء أنطاكية. ويذكر أنهم من أقدم سكان شمالي الشام قبل مجيء الدروز. {cite:tarikh-islam-hasan-ibrahim p.252-253}
+## أوطانهم
+وطنهم هو جبل الأنسارية في جبل لبنان، وتمتد أراضيهم شرقا إلى سهل حماة وحمص وحلف، وشمالا إلى ما وراء أنطاكية. يقول إنهم من أقدم سكان شمال سوريا قبل قدوم الدروز. {cite:tarikh-islam-hasan-ibrahim p.252-253}
 
-ويذكر أن في ديانتهم أسراراً شبيهة بأسرار الدروز، وأن بعضهم يحتفظ بأعياد مسيحية وأسماء مسيحية الأصل. وهذا وصف مؤلف واحد، ويحتاج إلى مصدر إضافي، وإلى عرض مصادر النصيرية أنفسهم. {cite:tarikh-islam-hasan-ibrahim p.252-253}
+يقول إن دينهم له أسرار مشابهة لتلك التي يخصص الدروز، وأن بعضهم يحتفظ بأعياد وأسماء مسيحية ذات أصل مسيحي. هذا وصف لمؤلف واحد، ويحتاج إلى مصدر ثان، ويجب تقديم مصادر النصيرية نفسها. {cite:tarikh-islam-hasan-ibrahim p.252-253}

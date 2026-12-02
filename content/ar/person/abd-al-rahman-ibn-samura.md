@@ -1,13 +1,14 @@
 ---
 id: person/abd-al-rahman-ibn-samura
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-rahman-ibn-samura.md}
 ---
-## موجز
-عبد الرحمن بن سمرة بن حبيب بن عبد شمس ولاه [[person/abd-allah-ibn-amir|ابن عامر]] [[place/sijistan|سجستان]]. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+عبد الرحمن بن سامورا بن حبيب بن عبد شمس، المعين [[place/sijistan|سيستان]] بقلم [[person/abd-allah-ibn-amir|ابن أمير]]. {cite:futuh-buldan-maarif-1407}
 
-## فتوحه
-يروي البلاذري أنه حاصر مرزبان زرنج يوم عيدهم، فصالحه على ألفي ألف درهم وألفي وصيف. ثم مضى إلى كش من ناحية الهند وإلى بلاد الداور، وحاصرهم في جبل الزور فصالحهم. {cite:futuh-buldan-maarif-1407}
+## فتوحاته
+يقول البلذوري إنه حاصر مرزباني زرانج في يوم عيدهم، وأبرم معه السلام مقابل مليوني درهم وألفي عبد. ثم ذهب إلى كوش في جانب الهند، وإلى أراضي الدوار، وحاصرهم على جبل الزاور وأبرم السلام معهم. {cite:futuh-buldan-maarif-1407}
 
-وفي الرواية أنه دخل على الزور، وهو صنم من ذهب عيناه ياقوتتان، فقطع يده وأخذ الياقوتتين، وقال للمرزبان إنه أراد أن يعلمه أن الصنم لا يضر ولا ينفع. وفتح بست وزابل بعهد. {cite:futuh-buldan-maarif-1407}
+يقول الرواية إنه دخل الزاور، وهو تمثال ذهبي مع ياقوتين كعينيه؛ قطع يده وأخذ الياقوت، وأخبر المرزبان أنه يريد أن يريه أن يظهر له أن التمثال لا يضر ولا ينفع. غزا بوست وزأبول بعهد. {cite:futuh-buldan-maarif-1407}

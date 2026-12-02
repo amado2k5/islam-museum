@@ -1,17 +1,18 @@
 ---
 id: person/abu-idris-al-khawlani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-idris-al-khawlani.md}
 ---
-## موجز
-أبو إدريس الخولاني فقيه شامي، ذكر كتاب الدولة الأموية للصلابي أنه كان قاضياً من قضاة [[person/abd-al-malik-ibn-marwan|عبد الملك بن مروان]] وتولى القضاء سنة 74هـ. {cite:salabi-umayyad-state-2020 p.26}
+## نظرة عامة
+أبو إدريس الخولاني، فقيه سوري. يقول كتاب "الدولة الأموية" للسلبي إنه كان من بين قضاة [[person/abd-al-malik-ibn-marwan|عبد الملك بن مروان]] وتولى منصب القاضي في عام 74 ه. {cite:salabi-umayyad-state-2020 p.26}
 
-## القضاء والمظالم
-كانت له المظالم أيضاً، ثم أعفاه عبد الملك منها بطلبه. وكان يباشر النظر فيها بتكليف من الخليفة الذي كان يجلس للمظالم بنفسه. {cite:salabi-umayyad-state-2020 p.28}
+## القضاة والشكاوى
+كما كان يتلقى جلسات الاستماع إلى المظالم، ثم أعفاه عبد الملك من الشكاوى بناء على طلبه. كان يعقد تلك الجلسة بناء على تكويض الخليفة، وكان الخليفة نفسه يجلس في الشكاوى. {cite:salabi-umayyad-state-2020 p.28}
 
-## مكانته في الشام
-يذكر الكتاب أنه كان عالم الشام بعد أبي الدرداء، وأحسن الناس تلاوة للقرآن. وكان الحلق في مسجد دمشق يقرؤون القرآن في زمن عبد الملك وهو جالس. وأن عبد الملك عزله عن القصص وأبقاه على القضاء. {cite:salabi-umayyad-state-2020 p.276-277}
+## مكانته في سوريا
+يقول الكتاب إنه كان عالم سوريا بعد أبو الدردة، وأفضل الناس في تلاوة القرآن. في زمن عبد المالك، كانت دوائر مسجد دمشق تقرأ القرآن وهو جالس. أعفاه عبد الملك من سرد القصص وتركه في الحكم. {cite:salabi-umayyad-state-2020 p.276-277}
 
-## ما يحتاج إلى مصدر
-اسمه ونسبه وتاريخ وفاته يحتاج إلى مصدر إضافي.
+## ملاحظات للباحثين
+- اسمه ونسبه وتاريخ وفاته بحاجة إلى مصدر إضافي.

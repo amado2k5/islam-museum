@@ -1,15 +1,16 @@
 ---
 id: group/yunusiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/group/yunusiyya.md}
 ---
-## موجز
-اليونسية طائفة من الفقراء، نسبة إلى الشيخ يونس بن يوسف المخارقي، ومعروفون به. {cite:wafayat-ayan p.256-257}
+## نظرة عامة
+اليونسية هم طائفة من الدراوش، سميت على اسم الشيخ يونس بن يوسف المخاريقي، وتعرف باسمه. {cite:wafayat-ayan p.256-257}
 
 ## شيخهم
-يذكر ابن خلكان أن يونس كان في نظر أصحابه مجذوباً بلا شيخ. ويسمّون من لا شيخ له مجذوباً، يريدون أنه جُذب إلى طريق الخير والصلاح. {cite:wafayat-ayan p.256-257}
+يذكر ابن خلكان أنه في نظر أتباعه، كان يونس "مجدوب" بلا شيخ. يسمون من ليس له شيخ مجدوب، أي أنه كان يجذب إلى طريق الخير والاستقامة. {cite:wafayat-ayan p.256-257}
 
-قبره في قريته القنية من أعمال دارا، وهو مشهور يُزار. {cite:wafayat-ayan p.256-257}
+يقع قبره في قريته القنية في منطقة درة، وهو معروف ومحل زيارة جيدة. {cite:wafayat-ayan p.256-257}
 
-يحتاج إلى مصدر إضافي: تاريخ يونس وأخبار الطائفة.
+هناك حاجة إلى مصدر ثان: قصة يونس وروايات الرهبنة.

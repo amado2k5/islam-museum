@@ -2,12 +2,13 @@
 id: person/suqrat
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/suqrat.md}
 ---
-## خلاصہ
-سقراط بن سقراطیس اتھینہ شہر کے باشندے تھے، جسے ابن ندیم نے علماء اور حکماء کا شہر کہا ہے۔ {cite:fihrist-ibn-al-nadim p.343}
+## جائزہ
+سقراط، سپرونسکوس کا بیٹا، ایتھنز کے شہر سے، جسے ابن الندیم علماء اور دانشوروں کا شہر قرار دیتا ہے {cite:fihrist-ibn-al-nadim p.343}.
 
-## ابن ندیم کی روایت
-ابن ندیم بیان کرتے ہیں کہ وہ زاہد، خطیب اور حکیم تھے، اور یونانیوں نے انہیں اس لیے قتل کیا کہ وہ ان کے مخالف رائے رکھتے تھے۔ ان کے مطابق جس بادشاہ نے ان کے قتل کا حکم دیا وہ ارطخشت تھا، اور افلاطون ان کے شاگردوں میں سے تھے۔ {cite:fihrist-ibn-al-nadim p.343}
+## جیسا کہ ابن الندیم روایت کرتے ہیں
+ابن الندیم کہتا ہے کہ وہ زاہد، فصیح اور دانا تھا، اور یونانیوں نے اسے اس لیے قتل کیا کیونکہ وہ ان کی مخالفت کرتا تھا۔ وہ ذکر کرتا ہے کہ جس بادشاہ نے اس کی سزائے موت کا حکم دیا وہ آرٹیکسرکس تھا، اور افلاطون اس کے ساتھیوں میں سے ایک تھا {cite:fihrist-ibn-al-nadim p.343}.
 
-اسحاق بن حنین کے قلم سے منقول ہے کہ سقراط کی زندگی افلاطون کے زمانے کے قریب گزری۔ اسی میں یہ بھی ہے کہ «سقراطیس» کے معنی کے بارے میں کہا گیا کہ وہ ضحّہ کو تھامنے والا ہے۔ {cite:fihrist-ibn-al-nadim p.343}
+اسحاق ابن حنین کی تحریر سے یہ معلوم ہوتا ہے کہ سقراط افلاطون کے دور کے قریب زندہ تھے۔ کہا جاتا ہے کہ وہ "سقراط" کا مطلب "جبڑے کا حاملہ" ⁦(چالاک مسک)⁩ کے طور پر دیتا ہے {cite:fihrist-ibn-al-nadim p.343}.

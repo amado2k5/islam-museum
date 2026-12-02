@@ -1,12 +1,14 @@
 ---
 id: work/hamasa-al-bayyasi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/hamasa-al-bayyasi.md}
 ---
-## موجز
-مختارات شعرية في مجلدين لأبي الحجاج يوسف بن محمد البياسي الأندلسي. قال في آخرها إنه فرغ من تأليفها وترتيبها بمدينة تونس في شوال سنة 646هـ. {cite:wafayat-ayan p. 239}
+## نظرة عامة
+اختيار من الشعر في مجلدين لأبو الحجاج يوسف بن محمد البياسي من الأندلس. وفي النهاية يذكر أنه أنهى تأليفه وترتيبه في مدينة تونس عام شوال 646 ه. {cite:wafayat-ayan p. 239}
 
-ذكر في مقدمتها أنه جمع مختارات من شعر العرب، جاهليهم ومخضرميهم وإسلاميهم ومولديهم، وشعر المحدثين من أهل المشرق والأندلس. واتبع تبويب [[work/hamasa-abu-tammam|حماسة أبي تمام]] وقرن الشعر بما يجانسه. {cite:wafayat-ayan p. 239}
+## مقدمته
+في المقدمة يقول إنه جمع مختارات من الشعر العربي، من ما قبل الإسلام، والخضرمي ⁦(الذين عاشوا عبر الفترات ما قبل الإسلام والإسلام)⁩، والشعراء الإسلاميين واللاحقين، إلى جانب شعر شعراء الشرق والأندلس المعاصرين. اتبع ترتيب [[work/hamasa-abu-tammam|حماسة أبو تمام]]، وربط كل قصيدة بقصيدة أخرى من نفس النوع. {cite:wafayat-ayan p. 239}
 
-ويذكر ابن خلكان أنه رأى نسخة مقروءة على المؤلف بخطه، كتبها في أواخر ربيع الآخر سنة 650هـ. {cite:wafayat-ayan p. 239}
+يذكر ابن خليكان أنه رأى نسخة تقرأ للمؤلف بخط يده، كتبت في نهاية ربيع الأخير سنة 650 ه. {cite:wafayat-ayan p. 239}

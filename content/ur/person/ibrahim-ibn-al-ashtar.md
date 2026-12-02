@@ -2,15 +2,16 @@
 id: person/ibrahim-ibn-al-ashtar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibrahim-ibn-al-ashtar.md}
 ---
 ## خلاصہ
-ابراہیم بن الاشتر ایک کمانڈر تھے جنہوں نے [[person/al-mukhtar-ibn-abi-ubayd|مختار بن ابی عبید]] کے ساتھ بغاوت کی۔ {cite:muruj-mari-2005 p.85}
+ابراہیم ابن العشتر ایک رہنما تھے جنہوں نے بغاوت کی [[person/al-mukhtar-ibn-abi-ubayd|المختار ابن ابی عبید]]. {cite:muruj-mari-2005 p.85}
 
-## ابن زیاد کا سر
-[[person/ubayd-allah-ibn-ziyad|عبید اللہ بن زیاد]] کے قتل کے بعد ان کا سر مختار کے پاس لایا گیا۔ مختار نے وہ سر [[person/abdullah-ibn-al-zubayr|عبد اللہ بن الزبیر]] کو مکہ بھیج دیا۔ {cite:muruj-mari-2005 p.85}
+## راس بن زیاد
+جرم کے بعد [[person/ubayd-allah-ibn-ziyad|عبید اللہ ابن زیاد، وہ]] مختار کا سر قلم کرنا۔ مختار نے اسے بھیجا [[person/abdullah-ibn-al-zubayr|عبداللہ بن الزبیر]] مکہ میں۔ {cite:muruj-mari-2005 p.85}
 
-اس حوالے کا ماخذ "مروج الذہب" کا تیسرا حصہ ہے، جس کی تحقیق مرعی نے کی۔
+'دی میڈوز آف گولڈ' کے تیسرے حصے سے اقتباس، مرئی کی تدوین کے ساتھ۔
 
-## سیرِ ذہبی میں
-ذہبی انہیں سرداروں اور اشراف میں شمار کرتے ہیں، غزوۂ خازر کا ذکر کرتے ہیں اور بتاتے ہیں کہ وہ مصعب بن زبیر کے امیروں میں سے تھے؛ وفات ۷۲ھ قرار دیتے ہیں۔ {cite:siyar-alam-nubala-ideas-house p.652}
+## گولڈن روڈ پر
+الذاہبی نے انہیں ہیرو اور اشرافیہ میں شمار کیا، خزروں کی جنگ کا ذکر کیا، اور کہا کہ وہ مصباح ابن الزبیر کے کمانڈروں میں سے ایک تھے، جن کی موت کو باہترویں سال سے منسوب کیا گیا۔ {cite:siyar-alam-nubala-ideas-house p.652}

@@ -1,11 +1,12 @@
 ---
 id: event/tabari-leaves-amul-rayy-236
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tabari-leaves-amul-rayy-236.md}
 ---
-## موجز
-خرج [[person/al-tabari|الطبري]] ابن اثنتي عشرة سنة من بيت أبيه بآمل في طلب العلم نحو سنة ٢٣٦هـ/٨٥٠م، فنزل [[place/rayy|الري]] كبرى مدن شمال فارس فأقام بها نحو خمس سنين يقرأ على علمائها، وأكبر شيوخه فيها عبد الله بن حميد الرازي الذي أخذ عنه نقل ابن إسحاق في المغازي عن طريق سلمة بن الفضل {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## نظرة عامة
+[[person/al-tabari|الطبري]] غادر منزل والده في أمول بحثا عن المعرفة في سن الثانية عشرة، حوالي 236/850، واستقر في ري، عاصمة شمال فارس، حيث درس لمدة خمس سنوات تقريبا؛ وكان أهم معلميه هناك عبد الله بن حمود الرازي، الذي تلقى من خلاله مواد ابن إسحاق المغازية التي نقلها سلامة بن الفضل {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
 
-## الاستعداد المبكر
-يذكر الطبري عن نفسه أنه حفظ القرآن وله سبع سنين وأمّ الناس في الصلاة وله ثمان ودرس الحديث وله تسع؛ وكان أبوه صاحب ضيعة يوصل إليه نفقته مع قافلة الحجاج القادمة من خراسان {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## بداية مبكرة
+يقول الطبري عن نفسه إنه حفظ القرآن في سن السابعة، وألى الصلاة في سن الثامنة ودرس الحديث في سن التاسعة؛ أما والده، وهو مالك أرض متوسط الثرو، فقد أرسل له مصروفه مع قافلة الحج السنوية من خراسان {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

@@ -1,18 +1,19 @@
 ---
 id: group/banu-sulaym
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/banu-sulaym.md}
 ---
 
-## موجز
-بنو سليم قبيلة مضرية من قيس عيلان بن [[group/mudar-ibn-nizar|مضر]]، يعدّها الرحيق المختوم مع هوازن وغطفان في بطون قيس {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}.
+## نظرة عامة
+بني سليم هي قبيلة مدرية من قيس أيلان، من [[group/mudar-ibn-nizar|مدار]]. يحتسبون الرحيق المختوم من فروع قيص مع حوازين وغتافان. {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}
 
-## المنازل قبل الإسلام
-أقامت بنو سليم بالقرب من [[place/medina|المدينة]]، من وادي القرى إلى [[place/khaybar|خيبر]] إلى شرقي المدينة إلى حدّ الجبلين، إلى ما ينتهي إلى الحرّة {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}.
+## المساكن قبل الإسلام
+عاش بني سليم بالقرب من [[place/medina|المدينة]]، من وادي القرى إلى [[place/khaybar|خيبر]]، شرق المدينة، حتى حدود الجبلين، وحتى حقل الحمم. {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}
 
 ## ما لم يُذكر هنا
-غزوات النبي إلى بني سليم ⁦(الكدر وغيرها)⁩ وهجرة بني سليم إلى إفريقية في العصور اللاحقة تُعرض في مداخلها؛ انظر [[event/expedition-of-al-kudr|غزوة الكدر]].
+تم عرض حملات النبي ضد بني سليم ⁦(القدر وآخرين)⁩، وهجرة بني سليم إلى إفريقية في الفترات اللاحقة، في مدخلاتها الخاصة. انظر [[event/expedition-of-al-kudr|بعثة القدر]].
 
-## للزوار الصغار
-بنو سليم قبيلة كبيرة سكنت شرق المدينة في أرض الحرّة البركانية.
+## للزوار الشباب
+كان بني سليم قبيلة كبيرة عاشت شرق المدينة المنورة، في أرض سهل الحمم البركانية.

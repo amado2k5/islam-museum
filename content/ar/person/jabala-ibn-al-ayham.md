@@ -1,18 +1,19 @@
 ---
 id: person/jabala-ibn-al-ayham
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jabala-ibn-al-ayham.md}
 ---
 
 ## موجز
-جبلة بن الأيهم آخر ملوك [[polity/ghassanid-kingdom|الغساسنة]] وكلاء الروم على عرب [[place/al-sham|الشام]]؛ انقاد للإسلام في عهد عمر بن الخطاب {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}.
+جبالا بن الأيهم، آخر [[polity/ghassanid-kingdom|الغساني]] ملوك، كانوا عملاء بيزنطيين على عرب [[place/al-sham|الشام]]. خضع للإسلام في زمن عمر بن الخطاب {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}.
 
 ## في الرحيق المختوم
-لم تزل الغساسنة تتوالى على الشام بصفتهم عمالاً لملوك الروم حتى كانت وقعة اليرموك سنة 13هـ، وانقاد للإسلام آخر ملوكهم جبلة بن الأيهم في عهد أمير المؤمنين عمر بن الخطاب {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}.
+استمر الغسانيون في حكم سوريا بالتتابع، كعملاء لملوك البيزنطيين، حتى معركة يرموك في سنة 13 ه. آخر ملوكهم، جبالا بن الأيهام، خضع للإسلام في عهد قائد المؤمنين عمر بن الخطاب {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}.
 
-## ما لم يُذكر هنا
-قصة ارتداد جبلة ولحاقه بالروم بعد اللطمة، التي يرويها الإخباريون، لا يذكرها الرحيق؛ سُجل ما قاله المؤلف وحده.
+## ما لم يذكر هنا
+قصة ارتداد جبالا وهروبه إلى البيزنطيين بعد صفعة، التي يرويها المؤرخون، غير مذكورة في الرحيق. فقط ما قاله المؤلف مسجل هنا.
 
-## للزوار الصغار
-جبلة آخر ملوك غسان؛ دخل الإسلام بعد هزيمة اليرموك في زمن الخليفة عمر.
+## للزوار الشباب
+كان جبالا آخر ملوك غسان. دخل الإسلام بعد الهزيمة في يرموك، في عهد الخليفة عمر.

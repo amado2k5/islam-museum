@@ -1,13 +1,14 @@
 ---
 id: event/battle-of-nicopolis-1396
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-nicopolis-1396.md}
 ---
-## موجز
-يذكر شكيب أرسلان في فصل «فتح الترك للقسطنطينية» أن [[person/bayazid-i-yildirim|بايزيد الأول]] كان يحاصر القسطنطينية سنة 1396م. فبلغه أن جيشاً بقيادة سيجيسموند ملك المجر جاء لنجدتها، فالتقاه في نيقوبوليس ببلاد البلغار. {cite:stoddard-arslan-hadir-1923}
+## نظرة عامة
+يقول شكيب أرسلان، في قسم "الفتح التركي للقسطنطينية"، إن [[person/bayazid-i-yildirim|بايزيد الأول]] كان يحاصر القسطنطينية في عام 1396 ميلادي. علم أن جيشا بقيادة سيغيسموند، ملك المجر، قد جاء لمساعدته، فواجهه في نيكوبوليس في أرض البلغار. {cite:stoddard-arslan-hadir-1923}
 
 ## التاريخ والنتيجة
-يذكر أرسلان أن المعركة وقعت في 25 سبتمبر من تلك السنة، وأن الجيش المسيحي انهزم، واستُؤصل أكثره قتلاً وأسراً. ويشير إلى أن بعض التواريخ الفرنسية تذكر معركتين، إحداهما سنة 1393م. {cite:stoddard-arslan-hadir-1923}
+يقول أرسلان إن المعركة وقعت في 25 سبتمبر من ذلك العام، وأن الجيش المسيحي هزم وتم تدميره أو قتله أو أسره إلى حد كبير. يشير إلى أن بعض التواريخ الفرنسية تذكر معركتين، إحداهما في عام 1393 ميلادي. {cite:stoddard-arslan-hadir-1923}
 
-هذا عرض لما يقوله أرسلان وحده، ولم يُتحقق منه في كتب التاريخ المعتمدة. يحتاج إلى مصدر إضافي.
+هذا سرد لما يقوله أرسلان وحده، ولم يتم التحقق منه في كتب التاريخ القياسية. يحتاج إلى مصدر إضافي.

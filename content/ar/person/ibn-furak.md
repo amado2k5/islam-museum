@@ -1,11 +1,12 @@
 ---
 id: person/ibn-furak
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-furak.md}
 ---
 ## موجز
-الأستاذ أبو بكر محمد بن الحسن بن فورك الأصولي الأديب النحوي الواعظ الأصبهاني؛ أقام بالعراق يدرس ثم استوطن نيسابور فبنيت له مدرسة ودار، وبلغت مصنفاته في أصول الفقه وأصول الدين ومعاني القرآن قريباً من مائة مصنف، ودعي إلى غزنة فجرت له بها مناظرات كثيرة. {cite:wafayat-ayan}
+المعلم أبو بكر محمد بن الحسن بن فراق — علمي، أديب، نحو، واعظ أصفهان؛ درس في العراق ثم استقر في نيشابور، حيث بنيت له مدرسة ومنزل؛ اقتربت أعماله في الفضل الفقهي وأسول الدين ومعاني القرآن من المئة، فاستدعي إلى غزنة حيث عقدت له العديد من المناظرات. {cite:wafayat-ayan}
 
-## رده ونهايته
-وكان شديد الرد على أصحاب ابن كرام؛ ثم عاد إلى نيسابور فسم في الطريق فمات ونقل إليها ودفن بالحنيرة، ويستسقى بمشهده بظاهر بزار. {cite:wafayat-ayan}
+## دحضاته ونهايته
+كان شرسا في دحض الكرامية؛ عند عودته إلى نيشابور تم تسميمه في الطريق، وتوفي، وحمل مرة أخرى ودفن في الحنيرة — حيث يطلب المطر في ضريحه خارج البازار. {cite:wafayat-ayan}

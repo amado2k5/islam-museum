@@ -1,15 +1,16 @@
 ---
 id: person/abu-saada
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-saada.md}
 ---
-## موجز
-أبو سعدة رجل من بني عبس بالكوفة، ورد ذكره في «فتوح البلدان» للبلاذري في خبر عن [[person/saad-ibn-abi-waqqas|سعد بن أبي وقاص]]. {cite:futuh-buldan-maarif-1407 p.391-392}
+## نظرة عامة
+أبو سعدة، رجل من بني عبس في الكوفة، ذكر في كتاب البلذوري "فتوح البلدان" في رواية عن [[person/saad-ibn-abi-waqqas|سعد بن أبي وقاص]]. {cite:futuh-buldan-maarif-1407 p.391-392}
 
-## الخبر
-يروي البلاذري أن المستخبرين عن سعد سألوا أبا سعدة، فقال إن سعداً كان لا يقسم بالسوية ولا يعدل في القضية. فدعا عليه سعد إن كان كاذباً أن يطيل الله عمره ويديم فقره ويعمي بصره ويعرّضه للفتن. {cite:futuh-buldan-maarif-1407 p.391-392}
+## التقرير
+يروي البلذوري أنه عندما سأل الناس أبو سعدا عن سعد، قال إن سعد لم يقسم بالتساوي ولا يحكم بعدل. صلى السعد ضده، إذا كان يكذب، أن يطيل الله عمره، ويبقيه فقيرا، ويعميه ويعرضه للمحن. {cite:futuh-buldan-maarif-1407 p.391-392}
 
-ثم يذكر أن عبد الملك بن عمير رآه يتعرض للإماء في السكك ويقول: «كبير مفتون أصابتني دعوة سعد». {cite:futuh-buldan-maarif-1407 p.391-392}
+ثم يقال إن عبد الملك بن عمير رآه في الشوارع يقترب من العبيد ويقول: "عظيم اختبر؛ صلوات سعد ضربتني." {cite:futuh-buldan-maarif-1407 p.391-392}
 
-الخبر هنا رواية عند البلاذري، والمتحدث في دعواه على سعد هو أبو سعدة نفسه. يحتاج إلى مصدر إضافي.
+هذا تقرير في البلضوري، والمتحدث في الادعاء ضد سعد هو أبو سعد نفسه. يحتاج إلى مصدر إضافي.

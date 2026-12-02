@@ -1,13 +1,14 @@
 ---
 id: event/ghazan-syria-700
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ghazan-syria-700.md}
 ---
-## موجز
-ينقل ابن العماد في «شذرات الذهب» أنه في سنة 700هـ قويت الأراجيف بالتتار. وفي ربيع الآخر عبر غازان الفرات بجيشه وقصد حلب. {cite:shadharat-dhahab p.429}
+## نظرة عامة
+ابن العماد، في "شظايا الذهب"، يذكر أنه في عام 700 ه انتشرت شائعات عن التتار. في ربيع الأخير، عبر غازان الفرات مع جيشه وتوجه إلى حلب. {cite:shadharat-dhahab p.429}
 
 ## في دمشق والقاهرة
-ساق الشيخ تقي الدين بن تيمية في البريد إلى القاهرة يحرّض الناس على الجهاد، واجتمع بأكابر الأمراء. ونودي في دمشق أن من قدر على الهرب فلينج بنفسه، فانقلبت المدينة وازدحم الناس في القلعة. وارتفع ثمن النقل، وبيعت الأمتعة بأبخس الأثمان. {cite:shadharat-dhahab p.429}
+ركب الشيخ تقي الدين بن التيمية بالبريد إلى القاهرة ليحث الناس على الجهاد، والتقى بالأمراء العظماء. أعلن في دمشق أن من يستطيع الهرب فعليه أن ينقذ نفسه، فانقلبت المدينة رأسا على عقب وتدافع الناس في القلعة. ارتفعت أسعار النقل، وباعت البضائع بأقل الأسعار. {cite:shadharat-dhahab p.429}
 
-ثم خفّ الخوف حين رجع غازان لما ناله من المشاق والثلوج. {cite:shadharat-dhahab p.429}
+خف الخوف عندما انسحب غازان بسبب الصعوبات والثلج الذي واجهه. {cite:shadharat-dhahab p.429}

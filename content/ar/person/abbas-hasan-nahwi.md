@@ -1,13 +1,14 @@
 ---
 id: person/abbas-hasan-nahwi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abbas-hasan-nahwi.md}
 ---
 ## نظرة عامة
 
-عباس حسن نحوي، وهو مؤلف كتاب [[work/al-nahw-al-wafi|النحو الوافي]] في النحو. وقد ذكر ملخص بحثي قُدّم إلى المتحف، هو قائمة بستين كتاباً من أكثر كتب العربية استشهاداً بها، أن وفاته كانت سنة 1399هـ الموافقة 1979م {cite:wikipedia-al-nahw-al-wafi-ar}.
+عباس حسن هو نحوي ومؤلف [[work/al-nahw-al-wafi|النحاو الوافي]]، كتاب قواعد اللغة العربية. ملخص بحثي مقدم للمتحف، وهو قائمة بستين من أكثر الأعمال استشهادا في اللغة العربية، يذكر وفاته عام 1399 ه، 1979 ميلادي {cite:wikipedia-al-nahw-al-wafi-ar}.
 
 ## ما لا يُعرف
 
-لا تقول هذه الصفحة شيئاً عن مولده ومكان نشأته ودراسته وشيوخه، لأن الملخص لم يذكرها. وقد أجاز المؤسس استعمال الملخص دون إعادة تحقق في 21 نوفمبر 2026، ولم يفتح المتحف الصفحة التي سماها، ولم يقرأ كتب المؤلف.
+هذه الصفحة لا تذكر شيئا عن ولادته أو نشأته أو دراسته أو معلميه، لأن الملخص لا يوضح ذلك. وافق المؤسس على استخدام الملخص دون إعادة التحقق في 21 نوفمبر 2026؛ لم يفتح المتحف صفحة أسماء الملخصات ولم يقرأ كتب المؤلف.

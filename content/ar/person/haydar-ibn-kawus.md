@@ -1,12 +1,15 @@
 ---
 id: person/haydar-ibn-kawus
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/haydar-ibn-kawus.md}
 ---
-## موجز
-حيدر بن كاوس المعروف بالأفشين. يذكر البلاذري أن قهرمان أبيه كان يذمّه ويشنّع عليه، فوثب عليه فقتله على باب مدينتهم، وهرب إلى هاشم بن محود الختلي. {cite:futuh-buldan-maarif-1407}
 
-ثم أظهر الإسلام حين بلغه ما فعل أبوه، وشخص إلى مدينة السلام. فوصف للمأمون سهولة أمر أشروسنة وطريقاً مختصرة إليها، فملكه المأمون بعد أبيه. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+حيدر بن كاووس المعروف بالأفشين. يروي البلذوري أن وصي والده كان يلوم عليه ويتحدث عنه بسوء شديد. قفز عليه وقتله عند بوابة بلدتهم، وفر إلى هاشم بن محود الخطالي. {cite:futuh-buldan-maarif-1407}
 
-اسم الختلي في الأصل المحفوظ في بيانات المتحف «محود»، وهذا يحتاج إلى مراجعة على المصدر.
+## قادمون إلى بغداد
+عندما سمع بما فعله والده، أظهر الإسلام وانطلق نحو مدينة السلام. وصف للمأمون سهولة عمل أوشرسانا والطريق الأقصر إليها، وجعله المأمون حاكمها بعد والده. {cite:futuh-buldan-maarif-1407}
+
+اسم الخطالي في الأصل المحفوظ في بيانات المتحف هو "محود"، ويجب التحقق من ذلك مع المصدر.

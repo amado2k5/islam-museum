@@ -2,13 +2,14 @@
 id: person/iyas-ibn-muadh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/iyas-ibn-muadh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/iyas-ibn-muadh.md}
 ---
-İyas ibn Mu'adh ibn Anas al-Awsi, Baas Savaşı'ndan kısa bir süre önce Hazraj'a karşı Kureyş'ten ittifak aramak üzere halkından bir heyetle birlikte Ebu el-Haysir Anas ibn Rafi'den gelen Yahribli genç bir adamdı. {cite:mubarakpuri-raheeq}
 
-Peygamber yanlarına geldi, onlarla oturdu, İslam'a davet etti ve Kur'an'ı okudu. Iyas dedi ki: "Ey insanlar, Allah'a yemin ederim, bu, geldiğiniz şeyden daha iyidir." Ebu el-Haysir Batha'dan bir avuç toz aldı ve yüzüne vurdu: "Bizi rahat bırakın, hayatım için başka bir şey için geldik." Iyas sustu; sonra Yasrib'e döndüler ve kısa süre sonra Iyas, Allah'ı övgü ederken, tekbir söyleyerek ve Allah'ı överken öldü. {cite:mubarakpuri-raheeq}
+## Özet
+İyas bin Mu'adh ibn Anas al-Awsi, Yathrib'den genç bir adamdı. Baas Savaşı'ndan hemen önce, Ebu el-Hisar Anas ibn Rafi'i de dahil olmak üzere halkından bir heyetle Mekke'ye geldi ve Kureyş'in Hazraj'a karşı bir fraksiyonu talep etti. {cite:mubarakpuri-raheeq}
 
+Peygamber yanına geldi, yanına oturdu, İslam'a davet etti ve Kur'an'ı onun önünde okudu. El-Is şöyle dedi: "Ey halkım, Allah'a yemin ederim, bu, geldiğiniz şeyden daha iyidir." Ebu el-Hisar, Bati'nin bir avuç çamurunu aldı ve yüzüne vurdu, dedi ki: Bizi rahat bırakın, biz bunun dışında bir şey için geldik. İyas sustu; sonra Yatrib'e döndü ve kısa süre sonra Iyas öldü, övgü, tekbir ve Allah'a övgü tekrarladı. {cite:mubarakpuri-raheeq}
 
-## Sezon içinde (Mühürlü Nektar, s.132)
-Khazraj'a karşı Kureyş'ten ittifak isteyen bir heyetle birlikte geldi. Peygamber onun önünde oturdu ve onlara İslam'ı sundu. Bu, görevin ([[event/offering-islam-to-the-tribes|kabilelere İslam sunması) on birinci yılının başlarında Baas Savaşı']] ndan hemen önceydi {cite:mubarakpuri-raheeq p.132}.
+## Sezon içinde ('İşaretli Nektar' s.132)
+They came in a delegation from Al-As demanding a faction of the Quraysh against the Khazraj, and the Prophet sat with them and presented Islam before them. [eos]This happened shortly before the Battle of Ba'ath, at the beginning of the eleventh year of prophethood. [eos]([[event/offering-islam-to-the-tribes|Kabileler önünde İslam'ı sunmak]]) {cite:mubarakpuri-raheeq p.132}.

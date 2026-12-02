@@ -2,13 +2,15 @@
 id: person/khunays-ibn-khalid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/khunays-ibn-khalid.md}
 ---
+
 ## خلاصہ
-[[group/khuzaa|خزاعہ]] کے ایک صحابی، کنیت ابو صخر، بنو منقذ کے حلیف۔ وہ فتح مکہ کے دن [[person/khalid-ibn-al-walid|خالد بن الولید]] کے دستے میں تھے، اور [[place/al-khandama|خندمہ]] میں [[person/kurz-ibn-jabir-al-fihri|کرز بن جابر الفہری]] کے ساتھ شہید ہوئے۔ {cite:ibn-hisham-saqqa 4/50}.
+ساتھی [[group/khuzaa|بایوپسی]] کائنات کے ساتھ ابو سخر، جو بنو منقد کا اتحادی تھا؛ وہ گھڑ سوار فوج میں تھا [[person/khalid-ibn-al-walid|خالد ابن الولید]] جس دن مکہ پر حملہ ہوا، اور اسے شہید کیا گیا [[place/al-khandama|الخاندمہ]] کے ساتھ [[person/kurz-ibn-jabir-al-fihri|کرز بن جابر الفہری]] {cite:ibn-hisham-saqqa 4/50}.
 
-## شہادت
-خنیس اور کرز سیدھے راستے سے ہٹ گئے اور ایسا راستہ اختیار کیا جہاں ان کا سامنا مکہ کے نشیب میں خندمہ کے قریب لڑنے والوں سے ہوا۔ خنیس زخمی ہو کر قتل ہوئے، اور کرز ان کا دفاع کرتے رہے یہاں تک کہ وہ بھی ان کے سامنے قتل ہو گئے۔ {cite:ibn-hisham-saqqa 4/50}.
+## ان کی شہادت
+خونس اور کارز سڑک سے ہٹ گئے اور ایک راستہ اختیار کیا جہاں وہ مکہ کے نیچے الخدمہ کے قریب جنگجوؤں سے ملے؛ خنیس نے حملہ کیا اور قتل کیا، اور کراز نے اس کا دفاع کیا یہاں تک کہ وہ بھی مارا گیا {cite:ibn-hisham-saqqa 4/50}.
 
-## چھوٹے زائرین کے لیے
-خزاعہ قبیلے کے ایک صحابی جو فتح مکہ کی صبح خندمہ کی لڑائی میں اپنے ساتھی کرز کے ساتھ شہید ہوئے۔
+## نوجوان زائرین کے لیے
+خزعہ قبیلے کا ایک ساتھی جو مکہ کی فتح کی صبح الخاندمہ کی لڑائی میں کامریڈ کرز کے ساتھ شہید ہوا۔

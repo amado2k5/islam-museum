@@ -1,17 +1,18 @@
 ---
 id: person/fukayha-bint-yasar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/fukayha-bint-yasar.md}
 ---
 ## موجز
-زوجة حطاب بن الحارث الجمحي، هاجرت إلى الحبشة وقدمت في إحدى السفينتين بعد هلاك زوجها هناك. {cite:ibn-hisham-saqqa 4/8}
+زوجة حتاب بن الحارث الجمعي؛ هاجرت إلى الحبشة وعادت في إحدى السفينتين بعد وفاة زوجها هناك. {cite:ibn-hisham-saqqa 4/8}
 
 ## في فصل مهاجرة الحبشة
-ذكرها ابن إسحاق امرأةً لحطاب بن الحارث، وقال إنها قدمت في إحدى السفينتين. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} وعدّها في سرد النساء ضمن «غرائب العرب» مع بركة بنت يسار. {cite:ibn-hisham-saqqa 4/11}
+يسمي ابن إسحاق زوجتها حتاب بن الحارث، قائلا إنها جاءت في إحدى السفينتين. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} يعتبرها ضمن قائمة النساء من "ندرة العرب" مع بركة بنت يسار. {cite:ibn-hisham-saqqa 4/11}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-jumah|بني جمح]] {cite:ibn-hisham-saqqa 4/8}
+تنتمي، حسب ابن إسحاق، إلى [[group/banu-jumah|بني جمعة]] {cite:ibn-hisham-saqqa 4/8}
 
 ## ملاحظات المصدر والتمريض
-- ورد في سرد النساء ص11 اسما «فكيهة بنت يسار» و«بركة بنت يسار» متجاورين؛ ولم يصرّح النص بأنهما أختان، وبركة في ص6 «مولاة أبي سفيان بن حرب»؛ فلا نجزم بقرابة بينهما.
+- قائمة النساء في الصفحة 11 تذكر "فكاية بنت يسار" و"بركة بنت يسار" جنبا إلى جنب؛ النص لا يذكر أنهما كانتا أخوات، وبركة في الصفحة 6 "محررة أبو سفيان بن حرب" — لذا لا نؤكد أي قرابة بينهما.

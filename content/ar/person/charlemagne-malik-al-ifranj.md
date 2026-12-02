@@ -1,17 +1,17 @@
 ---
 id: person/charlemagne-malik-al-ifranj
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/charlemagne-malik-al-ifranj.md}
 ---
-
-## موجز
-قارله بن تبين ملك الإفرنجة في قائمة ملوكهم التي أوردها المسعودي، ويُعرف في التواريخ اللاتينية بشارلمان. {cite:muruj-al-dhahab p.358}
+## نظرة عامة
+قارلا بن طابين، ملك الفرنجة في قائمة ملوكهم التي قدمها المسعودي. في التاريخ اللاتيني يعرف باسم شارلمان. {cite:muruj-al-dhahab p.358}
 
 ## في قائمة الملوك
-يذكر المسعودي أن القائمة من عرماز أسقف جربدة، وأن ولايته دامت ست وعشرين سنة، وأنها وافقت أيام الحكم صاحب الأندلس. {cite:muruj-al-dhahab p.358}
+يقول المسعودي إن القائمة جاءت من أرماز، أسقف جربادة، وأن أسقفه استمر ستة وعشرين عاما، وأن تواريخها تزامن مع عهد الحكام، حاكم الأندلس. {cite:muruj-al-dhahab p.358}
 
-وتدافع أولاده بعده حتى تفانت الإفرنجة بسببهم، بحسب هذه القائمة. {cite:muruj-al-dhahab p.359}
+وفقا لهذه القائمة، بعد ذلك تشاجر أبناؤه مع بعضهم البعض، ودمر الفرنجة بسببهم. {cite:muruj-al-dhahab p.359}
 
-## ملاحظة
-مطابقته بشارلمان من إشارة البيانات إلى التواريخ اللاتينية؛ يحتاج إلى مصدر إضافي.
+## ملاحظات
+- يعتمد التعرف مع شارلمان على قراءة البيانات للتواريخ اللاتينية. ويحتاج إلى مصدر إضافي.

@@ -2,11 +2,11 @@
 id: person/abd-al-aziz-al-dabbagh
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abd-al-aziz-al-dabbagh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/abd-al-aziz-al-dabbagh.md}
 ---
 ## Visión general
-Abd al-Aziz ibn Mas'ud, Abu Faris, al-Dabbagh, fue un sufí de los sharifs hasaníes, nacido y muerto en Fez. Nació en 1095 H, 1684 d. C., y murió en 1132 H, 1720 d. C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}.
+Abdul Aziz bin Mas'ud, Abu Faris, curtidor, fue sufí entre la nobleza hasani. Nació y murió en Fez. Nació en 1095 H, que corresponde a 1684 d.C., y murió en 1132 H, equivalente a 1720 d.C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}.
 
-## Lo que al-Zirikli dice de él
-Era analfabeto y no sabía leer ni escribir, y sus seguidores lo elogiaban efusivamente, además de contar maravillas sobre él. Ahmad ibn Mubarak al-Lamti compuso "al-Ibriz min Kalam Sidi Abd al-Aziz", impreso en dos partes, sobre su carácter y las conversaciones que mantuvieron {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}.
+## Lo que Al-Zarkali dijo sobre sí mismo
+Era analfabeto, ni leía ni escribía, y sus seguidores exageraban sus elogios y contaban historias extraordinarias sobre él. Ahmad ibn Mubarak al-Lamti escribió el libro "Al-Ibriz min Kalam Sidi Abd al-Aziz", impreso en dos volúmenes, que abarcaba sus características y los diálogos entre ambos {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}.

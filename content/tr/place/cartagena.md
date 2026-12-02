@@ -2,13 +2,13 @@
 id: place/cartagena
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/cartagena.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/cartagena.md}
 ---
-## Özet
-Cartagena, İspanya'nın doğusunda bir kıyı şehridir. İbn Jubeyr Granada'ya giderken burayı anmıştır. {cite:geonames-gazetteer}
+## Genel Bakış
+Cartagena: İspanya'nın doğusunda bir kıyı şehri. İbn Jubeyr bunu Granada yolculuğunda belirtmiştir. {cite:geonames-gazetteer}
 
-Seyahatin kendisi için ek bir kaynak gerektirir.
+Gezinin kendisi için ek bir kaynak gereklidir.
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğu, bu alanı 2365651 rekor sayıda olarak korumuş, arkeolojik alan ve yerleşim alanı olarak sınıflandırmıştır; tercih edilen adı "Cartagena (Municipio)" ve hiyerarşik sistemdeki kökeni "Murcia (Comunidad autónoma, Provincia)"dır. Kayıtlı isimleri arasında "Carthago Nova" ve "Carthagène" bulunmaktadır. {cite:idai-gazetteer 2365651}
+Alman Arkeoloji Enstitüsü'nün iDAI rehberinde bu yer 2365651 numarası altında listelenmiş, arkeolojik alan ve yerleşim yeri olarak tercih edilen "Cartagena (Municibio)" adı altında sınıflandırılmıştır; göreceli yetkisi "Murcia (özerk bir belediye, eyalet)"dir. Kayıtlı isimleri arasında "Carthage Nova" ve "Cartagena" bulunmaktadır. {cite:idai-gazetteer 2365651}

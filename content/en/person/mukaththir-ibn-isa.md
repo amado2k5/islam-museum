@@ -1,12 +1,13 @@
 ---
 id: person/mukaththir-ibn-isa
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/mukaththir-ibn-isa.md}
 ---
 
 ## Overview
-The amir Mukaththir ibn Isa, amir of Mecca. Ibn al-Athir says that he built a fortress on the mountain of Abu Qubays, and the caliph ordered the amir of the pilgrimage, Tashtakin, to remove him and to install his brother [[person/dawud-ibn-isa|Dawud]] in his place. {cite:kamil-ibn-al-athir p. 77-78}
+Emir Mukaththir ibn Isa, emir of Mecca. Ibn al-Athir says he had a fortress built on the mountain of Abu Qubays, and that the caliph ordered the emir of the pilgrimage, Tashtakin, to depose him and install his brother [[person/dawud-ibn-isa|David]] in its place. {cite:kamil-ibn-al-athir p. 77-78}
 
-## The war of Dhu al-Hijja 571 AH
-In Dhu al-Hijja 571 AH there was a fierce war in Mecca, in which the pilgrims attacked the city. Mukaththir fled to his fortress and was besieged there; then he left it and marched away from Mecca, and his brother Dawud took over the command. {cite:kamil-ibn-al-athir p. 77-78}
+## The War of Dhu al-Hijja 571 H
+At Dhu al-Hijja in 571 H, a fierce war broke out in Mecca, during which pilgrims attacked the city. Mukaththir fled to his fortress and was besieged there; then he left it and left Mecca, and his brother Dawud took command. {cite:kamil-ibn-al-athir p. 77-78}

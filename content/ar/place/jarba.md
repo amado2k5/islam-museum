@@ -1,13 +1,14 @@
 ---
 id: place/jarba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/jarba.md}
 ---
-## موجز
-جرباء موضع أتى أهله النبي في [[place/tabuk|تبوك]] فأعطوه الجزية، بحسب ابن إسحاق. {cite:ibn-hisham-saqqa}
+## نظرة عامة
+الجربا هو مكان جاء فيه أهلها إلى النبي [[place/tabuk|تبوك]] وأعطاه ضريبة الاقتراع، حسب ابن إسحاق. {cite:ibn-hisham-saqqa}
 
-لا إحداثيات لهذا الموضع، لأن تحديده غير مؤكد.
+لا توجد إحداثيات لهذا المكان، لأن تحديده غير مؤكد.
 
 ## في معجم البلدان لياقوت
-يقول ياقوت إن الجرباء كأنه تأنيث الأجرب، وإنها موضع من أعمال عمّان بالبلقاء من أرض الشام قرب جبال السراة من ناحية الحجاز، وهي قرية من أذرح. {cite:mujam-al-buldan-sader-1995 2 p.118} ويذكر أن بين الموضعين كان أمر الحكمين بين عمرو بن العاص وأبي موسى الأشعري. {cite:mujam-al-buldan-sader-1995 2 p.118} ويضيف أن الجرباء أيضًا ماء لبني سعد بن زيد مناة بن تميم بين البصرة واليمامة. {cite:mujam-al-buldan-sader-1995 2 p.118}
+يقول يعقوب إن الجربة تقرأ كأنها أنثوية العجرب، وأنها مكان في منطقة عمان في البلقة في سوريا، بالقرب من جبال السارات على جانب الحجاز، وهي قرية تابعة لأذروه. {cite:mujam-al-buldan-sader-1995 2 p.118} ويضيف أن بين المكانين حدثت مسألة الحكمين، عمرو بن العاص وأبو موسى الأشعري. {cite:mujam-al-buldan-sader-1995 2 p.118} كما يذكر الجربة الثانية، وهي بئر بني سعد بن زيد منات في تميم بين البصرة واليمامة. {cite:mujam-al-buldan-sader-1995 2 p.118}

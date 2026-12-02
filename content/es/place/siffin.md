@@ -2,10 +2,19 @@
 id: place/siffin
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/siffin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/siffin.md}
 ---
-## En el Mu'jam al-buldan de Yaqut
-Yaqut sitúa Siffin cerca de Raqqa, en la orilla occidental del Éufrates, entre Raqqa y Balis, y afirma que la batalla de Siffin se libró entre Ali y Muawiya en el mes de Safar del año 37 AH. {cite:mujam-al-buldan-sader-1995 3 p.414}
+## Resumen
+[[place/siffin|Siffin]] Un lugar a orillas del Éufrates, en el norte de Siria, donde tuvo lugar la batalla del año 37 H entre [[person/ali-ibn-abi-talib|Ali]] و [[person/muawiya-ibn-abi-sufyan|Muawiya]]. {cite:sallabi-ali-vol2 p. 101}
 
-Registra la discrepancia sobre el tamaño de los dos ejércitos: un relato sitúa a Muawiya con ciento veinte mil hombres y a Ali con noventa mil, mientras que otro invierte las cifras. Considera que el segundo es más fiable, con Ali en ciento veinte mil y Muawiya en noventa mil. Informa de setenta mil muertos, una estancia en Siffin de ciento diez días y noventa enfrentamientos. {cite:mujam-al-buldan-sader-1995 3 p.414}
+## El agua y el ejército
+Al-Sallabi menciona que Muawiyah acampó primero en un lugar junto al agua, pero el ejército iraquí se lo impidió. Ali no encontró ningún lugar adecuado salvo un terreno rocoso accidentado, que fue el primer lugar de Dhu al-Hijjah para combatir el agua. {cite:sallabi-ali-vol2 p. 102} {cite:sallabi-ali-vol2 p. 103}
+
+## Tiempos de lucha en él
+Los dos ejércitos se enfrentaron a meses de escaramuzas entre las brigadas, luego se declaró un enfrentamiento total el miércoles, y los combates duraron tres días, incluida la noche del Harir. {cite:sallabi-ali-vol2 p. 104} {cite:sallabi-ali-vol2 p. 107}
+
+## En Mu'jam al-buldan de Yaqut
+Yaqut menciona que Siffin se encuentra cerca de Raqqa, en la orilla occidental del Éufrates, entre Raqqa y Bals, y que la batalla de Siffin tuvo lugar entre Alí y Muawiya en Safar en el año 37. {cite:mujam-al-buldan-sader-1995 3 p.414}
+
+Existen relatos diferentes respecto al número de los dos ejércitos: se dice que Muawiya tenía ciento veinte mil y Alí noventa mil, y se dice lo contrario. La visión más correcta es que Alí estaba con ciento veinte mil y Muawiya con noventa. Se menciona que los muertos alcanzaron setenta mil, la duración del Maqam en Siffin fue de cien días y diez días, y los acontecimientos alcanzaron noventa eventos. {cite:mujam-al-buldan-sader-1995 3 p.414}

@@ -2,14 +2,15 @@
 id: person/ibn-hubaysh-hafiz
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-hubaysh-hafiz.md}
 ---
 
-## خلاصہ
-عبد الرحمن بن حبیش انصاری مریی، اندلس کے آخری حفاظ میں سے۔ {cite:nafh-tib-maqqari p.467}
+## جائزہ
+عبدالرحمن ابن حبیش الانصاری مری، جو آخری شخص تھا جس نے الاندلس کو محفوظ رکھا۔ {cite:nafh-tib-maqqari p.467}
 
-## مریہ کے قلعے میں
-مقری ان کا یہ قول نقل کرتے ہیں: جب مریہ کا قلعہ قبضے میں آیا تو میں وہیں تھا۔ میں نے رومیوں کے سردار سے، جو اذفونش کی نواسی کا بیٹا تھا، کہا کہ میں تمہارا نسب ہرقل تک یاد رکھتا ہوں۔ پھر میں نے اس کے سامنے وہ نسب بیان کیا، تو اس نے کہا: تم اور تمہارے اہل و عیال اور تمہارے ساتھی بغیر کسی چیز کے آزاد ہو کر چلے جاؤ۔ {cite:nafh-tib-maqqari p.467}
+## المیریا قلعے میں
+المقری نے اس کے الفاظ نقل کیے: "میں المیریا کے قلعے میں تھا جب اسے فتح کیا گیا، اور میں نے رومیوں کے سردار کو، جو الفونسو کا پوتا تھا، بتایا کہ میں اس کی نسل ہیراکلیئس تک پہنچا سکتا ہوں۔" اس نے اسے یہ بتایا، اور مالک نے کہا: "نکل جاؤ، تم، تمہارا خاندان، اور جو تمہارے ساتھ ہیں، آزاد ہو جاؤ۔" {cite:nafh-tib-maqqari p.467}
 
-## شاگرد
-وہ ابن دحیہ، [[person/ibn-hawtallah|ابن حوط اللہ]] اور ابو الربیع کلاعی کے استاد تھے۔ {cite:nafh-tib-maqqari p.467}
+## طلباء
+وہ ابن ذیہ کے استاد تھے،[[person/ibn-hawtallah|ابن حت اللہ]] اور ابو الربیع الکلائی۔ {cite:nafh-tib-maqqari p.467}

@@ -1,10 +1,11 @@
 ---
 id: person/miran-shah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/miran-shah.md}
 ---
 ## موجز
-ميران شاه بن تيمور، أمير تيموري؛ يسجّل بيبليسيما ولادته سنة ١٣٦٧م بعلامة شك ووفاته سنة ١٤٠٨م {cite:biblissima Q232466}، وتضع بطاقة المتحف ولادته سنة ١٣٦٦م. وتصفه بأنه حكم الغرب ونازع على الخلافة بعد أبيه.
+ميران شاه بن تيمور كان أميرا تيموريا. تذكر الكتاب المقدس ولادته عام 1367، مع علامة استفهام، ووفاته في عام 1408 ميلادي. {cite:biblissima Q232466} ; تظهر خريطة المتحف عام 1366. تصفه بأنه حكم الغرب ويتنافس على الخلافة بعد والده.
 ## في المصادر
-يحيل السجل إلى نقوش مقبرة كور أمير في سمرقند وإلى جدول نسب للأسرة المغولية؛ وتربط البطاقة وفاته بتبريز ودفنه بكور أمير بدرجة ثقة متوسطة {cite:biblissima Q232466}.
+تشير الوثيقة إلى نقوش من قبر غور أمير في سمرقند بالإضافة إلى جدول نسب لعائلة المغول؛ تربط الخريطة وفاته بتبريز ودفنه بجور أمير بثقة متوسطة {cite:biblissima Q232466}.

@@ -1,11 +1,12 @@
 ---
 id: work/maqalat-islamiyyin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/work/maqalat-islamiyyin.md}
 ---
-## موجز
-كتاب لأبي الحسن [[person/al-ashari|الأشعري]] يعرض أقوال الفرق الإسلامية ومقالات المتكلمين. {cite:maqalat-islamiyyin}
+## نظرة عامة
+"مطلعة الإسلاميين" ⁦(عقائد المسلمين)⁩، كتاب لأبو الحسن [[person/al-ashari|العشعرري]] والتي تحدد آراء الطوائف الإسلامية وعقائد اللاهوتيين. {cite:maqalat-islamiyyin}
 
-## خاتمة الجزء الأول
-يختم الجزء الأول، في الطبعة المقروءة، بحكاية جملة قول أصحاب الحديث وأهل السنة ⁦(ص 345-352 من المطبوع)⁩، ثم يقول الأشعري إنه يذهب إليها. ثم يذكر أقوال أتباع عبد الله بن سعيد القطان وزهير الأثري وأبي معاذ التومني. {cite:maqalat-islamiyyin}
+## نهاية الجزء الأول
+في الطبعة التي قرأت هنا، ينتهي الجزء الأول بسرد ما يقوله أتباع الحديث وأتباع السنة ⁦(الصفحات 345-352 من النص المطبوع)⁩. ثم يصرح الأشعرري بأنه يتمسك بهذا الموقف. ثم يذكر آراء أتباع عبد الله بن سعيد القطان، زهير الأثري، وأبو معاذ التمني. {cite:maqalat-islamiyyin}

@@ -2,12 +2,13 @@
 id: person/abdallah-ibn-yasin
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abdallah-ibn-yasin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/abdallah-ibn-yasin.md}
 ---
-## Ringkasan
-Abdullah ibn Yassin al-Jazuli adalah seorang ahli hukum, pendiri misi Almoravid, dan kematiannya disebutkan sekitar tahun 451 H (perkiraan yang diambil dari ensiklopedia). {cite:mawsuat-a3lam-ulama-adaba}
+## Ikhtisar
+Abdullah ibn Yassin al-Jazuli, seorang ahli hukum dan pendiri misi Almoravid. Ia meninggal sekitar tahun 451 H, yang merupakan perkiraan yang diambil dari ensiklopedia. {cite:mawsuat-a3lam-ulama-adaba}
 
-Ibn Khaldun menceritakan bahwa ahli hukum Wajaj ibn Zalu al-Lamti mengirimnya dari Sijilmasa bersama delegasi dari Lamtuna yang kembali dari Haji untuk mengajarkan Al-Qur'an dan mendirikan agama mereka, tetapi mereka kesulitan mengajarinya dan meninggalkannya. Ia berpaling dari mereka dan menjadi teror di pulau Laut Nil bersama Yahya ibn Umar al-Lamtuni dan para pengikutnya hingga mereka mencapai seribu orang. {cite:tarikh-ibn-khaldun-ibar p.1645}
+## Panggilan
+Ibn Khaldun menceritakan bahwa ahli hukum Wajaj ibn Zlu al-Lamti mengirimnya dari Sijilmasa bersama delegasi Lamtuna yang kembali dari Haji untuk mengajarkan Al-Qur'an dan mendirikan agama mereka. Mereka merasa ajarannya sulit dan mengusirnya. Ia menjauh dari mereka dan menduduki sebuah pulau terpencil di Delta Nil bersama Yahya ibn Umar al-Lamtuni dan para pengikutnya, hingga mereka mencapai seribu orang. {cite:tarikh-ibn-khaldun-ibar p.1645}
 
-Ia berkata bahwa seribu tidak akan dikalahkan oleh segelintir orang, dan bahwa menjunjung serta memanggil kebenaran adalah bantuan bagi mereka. Maka mereka pergi dan melawan mereka yang melawan dari suku Lamtuna, Dalala, dan Masoufa sampai mereka kembali kepada kebenaran. {cite:tarikh-ibn-khaldun-ibar p.1645}
+Ia mengatakan bahwa seribu orang tidak akan dikalahkan karena jumlah mereka lebih banyak, dan bahwa memperjuangkan kebenaran serta memanggilnya adalah tugas mereka. Mereka keluar dan bertempur dari suku Lamtuna, Kadala, dan Masufa, yang melawan hingga mereka kembali pada kebenaran. {cite:tarikh-ibn-khaldun-ibar p.1645}

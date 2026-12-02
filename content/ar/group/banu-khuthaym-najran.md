@@ -1,11 +1,12 @@
 ---
 id: group/banu-khuthaym-najran
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/banu-khuthaym-najran.md}
 ---
-## موجز
-«بنو خثيمة» جماعة في نجران ذكرها الراوي في قطع نخيلها ثم في طلبها الأمان {cite:sira-hadi-ila-al-haqq p.293} {cite:sira-hadi-ila-al-haqq p.294}.
+## نظرة عامة
+"بني خثيم" هم مجموعة في نجران يسميها الراوي عند قطع أيديهم ثم في طلبهم للسلامة {cite:sira-hadi-ila-al-haqq p.293} {cite:sira-hadi-ila-al-haqq p.294}.
 
 ## تفصيل
-لما رأوا قطع نخيلهم قالوا لابن حميد إما أن يطلب لهم الأمان مجتمعين أو يفترقوا، فأجابهم وتوسط ابن بسطام لهم عند الهادي فأمّنهم {cite:sira-hadi-ila-al-haqq p.293} {cite:sira-hadi-ila-al-haqq p.294}. ولا يذكر المحقق نسبهم ولا موضعهم، ويطبع الاسم «خثيمة» بالثاء؛ ولا يربطهم المتحف بـ[[group/al-khushaymiyyun|الخشيميين]] المسجلين بالشين، ويُدمج السجلان إن ثبت أنهما واحد. انظر [[event/banu-khuthaym-and-ibn-bustam-ask-safety-and-it-is-given-292|الحدث]].
+عندما رأى راحتهما تقطعان، طلبا من ابن حميد إما أن يبحث عن الأمان لهما معا أو يدعهما يفترقان، ووافق عليهما، وتوسل إليهما ابن بستم من أجل الهادي، الذي منحهما الأمان {cite:sira-hadi-ila-al-haqq p.293} {cite:sira-hadi-ila-al-haqq p.294}. لا يذكر المحرر نسبها ولا مكانها، ويتم طباعة الاسم مع ثا؛ المتحف لا يربطها ب [[group/al-khushaymiyyun|خوشيميس]] مسجلة لدى SHIN، ويجب دمج السجلين إذا أثبتتا واحدا. انظر [[event/banu-khuthaym-and-ibn-bustam-ask-safety-and-it-is-given-292|الحدث]].

@@ -1,12 +1,13 @@
 ---
 id: concept/al-hisab
 lang: en
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/al-hisab.md}
 ---
 
 ## Summary
-The Reckoning on Judgment Day is fixed in Book and Sunnah: every people is summoned by its leader, each takes his record — who receives it in his right hand is reckoned an easy reckoning and returns rejoicing; who receives it behind his back calls for destruction.
+The Judgment of Accounts on the Day of Judgment is established by the Book and the Sunnah: each people is called with its guide, each takes its record — whoever receives it in the right hand is judged with an easy account and returns joyful; whoever receives it behind their back calls for destruction.
 
 ## In the texts
-In the hadith, God draws the believer close until he admits his sins, then says 'I veiled them for you in the world and I forgive them today' — and who is interrogated in the reckoning is punished.
+In the hadith, God brings the believer closer until they acknowledge their sins, then says: "I have veiled them for you in the world and I forgive you today"—and the one whose account is examined in detail is punished.

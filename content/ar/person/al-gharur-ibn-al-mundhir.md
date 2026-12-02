@@ -1,14 +1,15 @@
 ---
 id: person/al-gharur-ibn-al-mundhir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-gharur-ibn-al-mundhir.md}
 ---
-## موجز
-الغرور بن المنذر بن النعمان بن المنذر، من بيت ملوك الحيرة، رجع معه بعد وفاة النبي من كان أسلم من [[group/abd-al-qays|عبد القيس]] إلى دينهم الأول. {cite:ibn-hisham-saqqa 4/222}
+## نظرة عامة
+الغورور بن المنذر بن النعمان بن المنذر، من بيت ملوك الحيرة. معه، بعد وفاة النبي، جاء من [[group/abd-al-qays|عبد القيس]] الذين اعتنقوا الإسلام عادوا إلى دينهم السابق. {cite:ibn-hisham-saqqa 4/222}
 
 ## في سيرة ابن هشام
-يذكره ابن إسحاق في خبر [[person/al-jarud-al-abdi|الجارود]]: لما رجع من قومه من كان أسلم إلى دينهم الأول مع الغرور بن المنذر، قام الجارود فدعا إلى الإسلام. {cite:ibn-hisham-saqqa 4/222} وينقل المحققون عن [[person/al-suhayli|السهيلي]] أن اسمه المنذر، وأنه سُمّي الغرور لأنه غرّ قومه يوم حرب [[event/ridda-wars|الردة]]. {cite:ibn-hisham-saqqa 4/222}
+ذكره ابن إسحاق في رواية [[person/al-jarud-al-abdi|الجارود]]: عندما عاد الذين اعتنقوا الإسلام إلى دينهم السابق مع الغورور بن المنذر، قام الجارود ودعا إلى الإسلام. {cite:ibn-hisham-saqqa 4/222} المحررون يتواصلون مع [[person/al-suhayli|السهيلي]] وأن اسمه المنذر، وأنه يدعى الغرور لأنه خدع شعبه في يوم [[event/ridda-wars|رضا]] حروب. {cite:ibn-hisham-saqqa 4/222}
 
 ## ملاحظة
-العلاقة بينه وبين [[person/al-numan-ibn-al-mundhir|النعمان بن المنذر]] مأخوذة من نسبه كما طُبع؛ ولا يذكر الكتاب أكثر من هذا الخبر عنه.
+علاقته ب [[person/al-numan-ibn-al-mundhir|النعمان بن المنذر]] مأخوذ من نسبه كما هو مطبوع. لا يحتوي الكتاب على شيء أكثر عنه سوى هذا التقرير.

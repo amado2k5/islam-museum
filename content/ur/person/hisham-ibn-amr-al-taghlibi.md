@@ -2,12 +2,14 @@
 id: person/hisham-ibn-amr-al-taghlibi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/hisham-ibn-amr-al-taghlibi.md}
 ---
-## خلاصہ
-ہشام بن عمرو تغلبی، جنہیں منصور نے سندھ کا والی بنایا۔ {cite:futuh-buldan-maarif-1407}
 
-## سندھ میں ولایت
-بلاذری بیان کرتے ہیں کہ انہوں نے بند راستے کھولے، قشیر فتح کیا، بہت سے قیدی اور غلام حاصل کیے۔ انہوں نے ملتان فتح کیا، قندابیل سے متغلبہ کو نکالا، اور کشتیوں کے ذریعے قندہار فتح کیا۔ انہوں نے «بدّہا» کو منہدم کیا اور اس کی جگہ ایک مسجد بنائی۔ وہ کہتے ہیں کہ ان کی ولایت میں ملک خوشحال ہو گیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+ہشام ابن عمرو التغلیبی، اپنے مقرر کردہ المنصور کے گورنر اس شاخ پر۔ {cite:futuh-buldan-maarif-1407}
 
-ماخذ اور اضافی تحقیق درکار ہے: ان بیانات میں نہ صفحات کے نمبر درج ہیں اور نہ سال۔
+## ان کا صوبہ سندھ میں
+البلدھوری روایت کرتے ہیں کہ انہوں نے بند علاقوں کو فتح کیا، القصیر پر حملہ کیا، قیدی اور بہت سے غلام قید کیے۔ انہوں نے ملتان پر حملہ کیا، متقابہ کو قندبل سے نکال دیا، اور کشتی کے ذریعے قندھار پر قبضہ کیا۔ انہوں نے "بدھا" کو گرا دیا اور وہاں ایک مسجد تعمیر کی۔ وہ دعویٰ کرتے ہیں کہ ان کے دور حکومت میں زمین زرخیز ہو گئی۔ {cite:futuh-buldan-maarif-1407}
+
+ایک اضافی ماخذ کی ضرورت ہے: ڈیٹا صفحہ نمبر یا سال فراہم نہیں کرتا۔

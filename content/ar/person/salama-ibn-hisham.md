@@ -1,12 +1,14 @@
 ---
 id: person/salama-ibn-hisham
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/salama-ibn-hisham.md}
 ---
-## موجز
-سلمة بن هشام بن العاص بن المغيرة المخزومي أخو أبي جهل، وعُدّ في الصحابة والمحاربين. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+سلمة بن هشام بن العاص بن المغيرة المخزومي، إخو أبي جهل، كان من الصحابة والمقاتلين {cite:futuh-buldan-maarif-1407}.
 
-نجا من مؤتة، وذُكر أنه اعتزل الصلاة خجلاً مما قيل في جيشها. {cite:futuh-buldan-maarif-1407}
+## معتا ووفاته
+هرب من المعتة، ويقال إنه انسحب من الصلاة خجلا مما قيل عن جيشه {cite:futuh-buldan-maarif-1407}.
 
-وذكره البلاذري في شهداء [[event/battle-of-ajnadayn|وقعة أجنادين]] في جمادى الأولى سنة 13هـ، ويقال إنه قتل بمرج الصفر في المحرم سنة 14هـ. فسنة وفاته مختلف فيها عند المصدر، والتحويل إلى الميلادي مشتق ويقارب سنة 634م. {cite:futuh-buldan-maarif-1407 p.156}
+يذكره البلذوري من بين شهداء [[event/battle-of-ajnadayn|معركة أجناداين]] في جمادة العلا في سنة 13 ه. ويقال أيضا إنه قتل في مرج الصفر في محرم عام 14 ه. سنة وفاته محل نزاع في المصدر، ويعود التحول إلى العصر المشترك حوالي 634 ميلادي {cite:futuh-buldan-maarif-1407 p.156}.

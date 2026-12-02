@@ -1,11 +1,12 @@
 ---
 id: person/ahmad-ibn-yahya-ibn-al-hadi
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/ahmad-ibn-yahya-ibn-al-hadi.md}
 ---
 ## Overview
-Son of the imam al-Hadi, who accompanied him to Najran in 294 AH; sent to turn Banu Rabi'a away from Raha, he brought them back to his father.
+Son of Imam al-Hadi, who accompanied him to Najran in the year 294 of the Hijra; sent to drive the Banu Rabi'a away from Raha, he brought them back to his father.
 
 ## Detail
-The book says that Ahmad ibn Yahya was with his father on the march to Najran with a group of his cousins, and that al-Hadi sent him to Raha in Sha'ban 294 AH; on arrival he found the two sides in combat, turned Banu Rabi'a and their companions away, and brought them to his father. These pages give no dates of birth or death for him.
+The book states that Ahmad ibn Yahya accompanied his father on the march to Najran along with a group of cousins, and that al-Hadi sent him to Raha in Sha'ban in the year 294 of the Hijra. Upon arrival, he found both sides in combat, repelled the Banu Rabi'a and their companions, and brought them before his father. These pages do not provide birth or death dates.

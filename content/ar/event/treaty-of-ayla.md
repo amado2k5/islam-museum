@@ -1,18 +1,19 @@
 ---
 id: event/treaty-of-ayla
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/treaty-of-ayla.md}
 ---
 ## موجز
-لما انتهى النبي إلى تبوك أتاه يحنة بن رؤبة صاحب أيلة فصالحه وأعطاه الجزية، وأتاه أهل جرباء وأذرح فأعطوه الجزية، وكتب لهم كتاباً هو عندهم؛ وكتب ليحنة وأهل أيلة كتاب أمان نصّه عند ابن إسحاق. {cite:ibn-hisham-saqqa 4/169}
+عندما وصل النبي إلى تبوك، جاء إليه يحنا بن رباع، سيد أيلة، وأصلح ودفع الجزية؛ وجاء أهل الجربة والأذروه ودفعوا الجزية، وكتب لهم رسالة لا تزال في أيديهم — وإلى يوحنا وأهل أيلة كتب رسالة أمان يحتفظ بنص ابن إسحاق بنصها. {cite:ibn-hisham-saqqa 4/169}
 
-## الرواية
-لما انتهى النبي إلى تبوك أتاه يحنة بن رؤبة صاحب أيلة، فصالح النبي وأعطاه الجزية. {cite:ibn-hisham-saqqa 4/169}
+## الحساب
+عندما وصل النبي إلى تبوك، جاء إليه يحنا بن رباع، رب العيلية، وأبرم السلام مع النبي ودفع له الجزية. {cite:ibn-hisham-saqqa 4/169}
 
-وأتاه أهل جرباء وأذرح فأعطوه الجزية، فكتب لهم كتاباً، وهو عندهم بحسب ابن إسحاق. {cite:ibn-hisham-saqqa 4/169}
+جاء أهل الجربة والأذروه ودفعوا له الجزية؛ كتب لهم رسالة معهم حسب ابن الإسحاق. {cite:ibn-hisham-saqqa 4/169}
 
-وكتب ليحنة بن رؤبة وأهل أيلة كتاب أمان، انظر [[work/covenant-of-ayla|كتاب الرسول ليحنة]]. {cite:ibn-hisham-saqqa 4/169}
+إلى يوحنا بن رباع وشعب أيلا كتب رسالة أمان — انظر [[work/covenant-of-ayla|رسالة الرسول إلى يوهانا]]. {cite:ibn-hisham-saqqa 4/169}
 
 ## علامات التمريض والشك
-- لا يذكر النص مقدار الجزية ولا قاعدة حسابها؛ لم يُضف المتحف رقماً.
+- النص لا يذكر مقدار الجيزية ولا أساس حسابها؛ لم يضف المتحف أي شخصية.

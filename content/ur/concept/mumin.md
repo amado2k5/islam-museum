@@ -2,11 +2,12 @@
 id: concept/mumin
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mumin.md}
 ---
 
-## موجز
-اہلِ سنت کی اصطلاح میں مومن وہ ہے جو نبی کی لائی ہوئی بات پر ایمان لائے اور اس کی تمام باتوں کو مانے — «ہم اپنے قبلہ والے کو مسلمان اور مومن کہتے ہیں» {cite:aqida-tahawiyya §73}۔
+## خلاصہ
+سنی اصطلاحات میں، مومن وہ ہوتا ہے جو نبی کی لائی ہوئی چیزوں پر ایمان رکھتا ہے اور جو کچھ انہوں نے کہا اور ان کے وحی کو قبول کرتا ہے — "ہم قبلہ کے لوگوں کو ایمان والے مسلمان کہتے ہیں۔" {cite:aqida-tahawiyya §73}.
 
-## مآخذ میں
-ابن تیمیہ کی کتاب الایمان ایمان کی حقیقت اور متکلمین کے اختلاف کے تحقیق کے لیے ہے — کچھ نے اسے تصدیق تک محدود کیا، کچھ نے عمل شامل کیا {cite:kitab-iman-ibn-taymiyya}؛ عقیدہ قرار دیتی ہے کہ مومنوں کے بڑے گنہگار ہمیشہ دوزخ میں نہیں رہتے {cite:aqida-tahawiyya §89}۔
+## ایمان کی سچائی
+ابن تیمیہ کتاب ایمان کو ایمان کی حقیقت اور الہیات دانوں کے درمیان اختلافات کی سمجھ کے طور پر اجاگر کرتے ہیں: کچھ اسے محض تصدیق تک محدود رکھتے ہیں، جبکہ دیگر اعمال کو بھی شامل کرتے ہیں {cite:kitab-iman-ibn-taymiyya}; ایمان کہتا ہے کہ جو بھی مومنوں میں بڑے گناہ کرے گا وہ ہمیشہ کے لیے آگ میں نہیں رہے گا {cite:aqida-tahawiyya §89}.

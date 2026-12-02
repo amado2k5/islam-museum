@@ -2,14 +2,14 @@
 id: person/giustiniani
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/giustiniani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/giustiniani.md}
 ---
-## Visión general
-Giustiniani, comandante de los defensores de Constantinopla en el asedio de 857/1453, según el relato de al-Salabi.
+## Resumen
+Justiniano, el líder de los defensores de Constantinopla durante el asedio de 857 H/1453 d.C., según los registros de al-Sallabi.
 
-## Mantener la brecha
-Luchó hasta el agotamiento por la brecha que los cañones otomanos abrieron en el valle del Lycus el 18 de abril, una estrecha abertura repleta de flechas y proyectiles {cite:dawlat-uthmaniyya-salabi p. 96}.
+## Defender vulnerabilidades
+Defendió valientemente la brecha abierta por los defensores otomanos en el valle de Likos el 18 de abril, que era estrecho y objetivo de flechas y proyectiles fuertemente dirigidos a los atacantes {cite:dawlat-uthmaniyya-salabi p. 96}.
 
-## Herido, retirado
-En el asalto final resultó gravemente herido, abandonó el campo de batalla y huyó a bordo de un barco; el emperador Constantino tomó el mando de la defensa en su lugar {cite:dawlat-uthmaniyya-salabi p. 110}.
+## Heridas y retirada
+En el ataque final, resultó gravemente herido, por lo que se retiró del campo de batalla y abordó un barco en fuga, para que el emperador se retirara [[person/constantine-xi-palaiologos|El propio Constantino]] tomó el mando de los defensores en su lugar {cite:dawlat-uthmaniyya-salabi p. 110}.

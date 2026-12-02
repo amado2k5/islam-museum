@@ -2,11 +2,11 @@
 id: group/knights-of-st-john
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/knights-of-st-john.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/group/knights-of-st-john.md}
 ---
 ## Résumé
-Les Chevaliers de Saint-Jean, l'ordre militaire croisé basé sur Rhodes au début de l'ère ottomane {cite:dawlat-uthmaniyya-salabi p. 164}.
+Les Chevaliers de Saint-Jean durant la première période ottomane {cite:dawlat-uthmaniyya-salabi p. 164} C'était un groupe militaire croisé stationné sur l'île de Rhodes.
 
-## Un otage précieux
-Al-Salabi rapporte que le prince [[person/jem-sultan|Cem]] chercha refuge auprès d'eux après ses défaites face [[person/bayazid-ii|à Bayezid]] II ; son accord avec leur Grand Maître fut rompu sous la pression de Bayezid, et Cem devint leur prisonnier — un otage qui acheta désormais des privilèges à Bayezid, puis à ses soutiens du Caire — jusqu'à ce qu'ils le vendent au pape [[person/innocent-viii|Innocent]] VIII pour un prix élevé {cite:dawlat-uthmaniyya-salabi p. 164}.
+## Otage précieux
+Al-Sallabi, [[person/jem-sultan|Prince Cem]] Le frère de Bayezid II [[person/bayazid-ii|Après avoir été vaincu par eux]] qu'il avait trouvé refuge, annulé l'accord qu'il avait conclu avec leurs dirigeants sous la pression de Bayezid, et emmené Cem prisonnier avec eux. Grâce à cet otage dangereux, ils obtinrent parfois des privilèges de Bayezid, parfois de partisans de Cem au Caire, et il fut capturé par le pape. [[person/innocent-viii|À Innocent VIII]] Ils l'ont vendu pour une grosse somme {cite:dawlat-uthmaniyya-salabi p. 164}.

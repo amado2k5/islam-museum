@@ -1,11 +1,12 @@
 ---
 id: person/marthad-ibn-abd-allah-al-yazani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/marthad-ibn-abd-allah-al-yazani.md}
 ---
-## موجز
-مرثد بن عبد الله، الإمام أبو الخير اليزني المصري، عالم الديار المصرية ومفتيها؛ ويزن بطن من حِمير. حدّث عن أبي أيوب الأنصاري وزيد بن ثابت وأبي بصرة الغفاري وعقبة بن عامر وعمرو بن العاص وابنه، ولزم عقبة مدة وتفقه به. {cite:siyar-alam-nubala-ideas-house p.3812}
+## نظرة عامة
+مرثاد بن عبد الله، الإمام أبو الخير اليزاني في مصر، العالم والمفتطي في الأراضي المصرية — وكان يزان من عشيرة الحميار. روى من أبي أيوب الأنصاري، زيد بن ثابت، أبو بصرة الغفاري، عقبة بن أمير، عمرو بن العاص وابنه، وانضم إلى عقبة لفترة، وتعلم منه الفقه لفترة. {cite:siyar-alam-nubala-ideas-house p.3812}
 
-## مكانته في مصر
-كان مفتي أهل مصر في أيامه عند أبي سعيد بن يونس، وكان عبد العزيز بن مروان متولي مصر يحضره مجلسه للفتيا. توفي سنة تسعين عند ابن عون. {cite:siyar-alam-nubala-ideas-house p.3812}
+## المكانة في مصر
+يقول أبو سعيد بن يونس إنه كان مفتي شعب مصر في عصره، وأن عبد العزيز بن مروان، حاكم مصر، كان يجلبه إلى مجلسه للفتوى. يؤرخ ابن عون وفاته إلى عام 90 ه. {cite:siyar-alam-nubala-ideas-house p.3812}

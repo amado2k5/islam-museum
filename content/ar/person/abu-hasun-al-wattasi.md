@@ -1,14 +1,15 @@
 ---
 id: person/abu-hasun-al-wattasi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-hasun-al-wattasi.md}
 ---
 ## موجز
-آخر ملوك بني وطاس، يلقبه الصلابي «الباشا العثماني بوحسون» {cite:dawlat-uthmaniyya-salabi p. 238-244}.
+آخر ملوك الوطاسية، الذين يسميهم السلبي 'باشا العثماني بو حسن' {cite:dawlat-uthmaniyya-salabi p. 238-244}.
 
-## الاستناد العثماني
-فقد أمله في وقوف الأسبان والبرتغاليين معه فوقفت معه القوات العثمانية بقيادة [[person/salih-rais|صالح رايس]] ضد السعديين؛ وبعد هزيمتهم قرب باديس دخل فاس في ٣ صفر ٩٦٤هـ/٨ يناير ١٥٥٤م {cite:dawlat-uthmaniyya-salabi p. 238}.
+## الدعم العثماني
+بعد أن فقد الأمل في دعم الإسبان والبرتغاليين، انضم إليه القوات العثمانية تحت قيادة القوات العثمانية [[person/salih-rais|صالح رايس]] ضد السعديين؛ بعد هزيمتهم قرب باديس، دخل فاس في 3 صفار 964/8 يناير 1554 {cite:dawlat-uthmaniyya-salabi p. 238}.
 
-## بين العزل والإعادة
-حاول صالح رايس استبداله بالشريف الإدريسي مولاي بوبكر باقتراح المرابطين الصوفيين، لكن ثورة الأهالي اضطرته لإعادة بوحسون بشرط الخطبة باسم السلطان العثماني وإقامة حامية في مقر بلاطة {cite:dawlat-uthmaniyya-salabi p. 239}.
+## تمت الإطاحة به وإعادة التعيين
+حاول صالح ريس استبداله بالشريف الإدريسي مولاي بو بكر بناء على اقتراح المرابيتون، لكن انتفاضة الشعب أجبرت بو حسن على استعادة العرش بشروط: الخطبة باسم السلطان العثماني وحامية في بلاطة {cite:dawlat-uthmaniyya-salabi p. 239}.

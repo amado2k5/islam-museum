@@ -2,13 +2,13 @@
 id: event/solar-eclipse-836
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/solar-eclipse-836.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/solar-eclipse-836.md}
 ---
-## Ringkasan
-Ibn al-Imad menyebutkan dalam 'Shadharat al-Dhahab' bahwa matahari mengalami gerhana besar pada tanggal delapan belas Shawwal, 836 H. {cite:shadharat-dhahab p. 224}
+## Ikhtisar
+Ibn al-Imad menyebutkan dalam karyanya "Shadhara al-Dhahab" bahwa gerhana matahari besar terjadi pada 18 Shawwal 836 H. {cite:shadharat-dhahab p. 224}
 
-## Berita
-Gerhana berlangsung dari setelah shalat Asr hingga mendekati matahari terbenam. Orang-orang melakukan doa gerhana, mengira matahari telah terbenam, lalu matahari terbenam tak lama setelahnya. {cite:shadharat-dhahab p. 224}
+## Cerita
+Ini menunjukkan bahwa gerhana dimulai tak lama setelah doa sore dan berlangsung hingga matahari terbenam. Kemudian orang-orang melakukan doa gerhana, percaya bahwa matahari telah terbenam saat masih dalam gerhana, sebelum gerhana memudar tak lama sebelum matahari terbenam. {cite:shadharat-dhahab p. 224}
 
-Tanggal Gregorian adalah transformasi turunan, dan saat ini memerlukan sumber tambahan. {cite:shadharat-dhahab p. 224}
+Tanggal kalender Gregorian telah dihitung dan harus diverifikasi menggunakan sumber modern.

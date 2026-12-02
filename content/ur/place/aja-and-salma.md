@@ -2,13 +2,14 @@
 id: place/aja-and-salma
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/aja-and-salma.md}
 ---
-## موجز
-اجأ اور سلمیٰ شمالی نجد میں دو پہاڑ ہیں۔ [[group/al-azd|ازد]] کے شمال کی طرف کوچ کے بعد [[group/tayy|بنو طے]] ان دونوں کی طرف گئے، وہاں اترے اور رہے، یہاں تک کہ یہ دونوں پہاڑ «جبلی طے» کے نام سے مشہور ہو گئے۔ {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
+## جائزہ
+آجا اور سلمیٰ: شمالی نجد میں دو جبطان۔ روانگی کے بعد [[group/al-azd|شمال میں ازد]], [[group/tayy|بانو تائی]] وہ وہاں آباد ہوئے اور وہیں رہے یہاں تک کہ یہ دونوں پہاڑ تائی پہاڑوں کے نام سے جانے جانے لگے۔ {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
 
-## یہاں کیا نہیں بیان کیا گیا
-رحیق نہ ان پہاڑوں کا وصف بیان کرتی ہے اور نہ ان کا محلِ وقوع متعین کرتی ہے؛ ان کے محدد نقاط کے لیے کسی جغرافیائی لغت سے موازنہ درکار ہے۔
+## یہاں کیا بات نہیں کی گئی
+مہر بند رس دونوں پہاڑوں کی وضاحت نہیں کرتا اور نہ ہی ان کی جگہ بتاتا ہے؛ ان کے کوآرڈینیٹس جغرافیائی لغت میں تصدیق کے منتظر ہیں۔
 
-## چھوٹے زائرین کے لیے
-جزیرہ نمائے عرب کے شمال میں دو بڑے پہاڑ ہیں جن میں قبیلہ طے آباد رہا، اس لیے لوگ انہیں «جبلی طے» کہنے لگے۔
+## نوجوان زائرین کے لیے
+عربی جزیرہ نما کے شمال میں دو بڑے پہاڑ، جہاں تائی قبیلہ آباد تھا؛ انہیں "تائی پہاڑ" کہا جاتا تھا۔

@@ -1,17 +1,18 @@
 ---
 id: person/abu-ishaq-ibrahim-al-marwazi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/abu-ishaq-ibrahim-al-marwazi.md}
 ---
-## موجز
-أبو إسحاق إبراهيم بن أحمد المروزي فقيه شافعي، من أصحاب [[person/ahmad-ibn-umar-ibn-surayj|ابن سريج]]. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+## نظرة عامة
+أبو إسحاق إبراهيم بن أحمد المروزي، فقيه شافعي وأحد صحابة [[person/ahmad-ibn-umar-ibn-surayj|ابن سريج]]. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-## مكانته
-يذكر الشيرازي أن رياسة العلم في بغداد انتهت إليه، وأنه شرح «المختصر» وصنّف في الأصول. وأخذ عنه الأئمة، وانتشر الفقه عن أصحابه في البلاد. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+## موقعه
+يذكر الشيرازي أن قيادة المعرفة في بغداد انتقلت إليه، وأنه كتب شرحا على "المختصر" وكتب أيضا عن مبادئ الفقه. تعلم الأئمة منه، وانتشرت فقه تلاميذه في كل مكان. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
 ## وفاته
-خرج إلى مصر ومات بها سنة 340هـ. والتحويل الميلادي مشتق. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+ذهب إلى مصر وتوفي هناك في عام 340 قبل الميلاد. ومن هناك ينبع التحول الغريغوري. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-## ما يحتاج إلى مصدر
-تاريخ ولادته يحتاج إلى مصدر إضافي.
+## ملاحظات للباحثين
+- تاريخ ميلادك يتطلب مصدرا إضافيا.
