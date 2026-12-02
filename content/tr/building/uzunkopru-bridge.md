@@ -2,12 +2,16 @@
 id: building/uzunkopru-bridge
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/uzunkopru-bridge.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/uzunkopru-bridge.md" }
 ---
 
 ## Özet
-Ozone Kupro 'Uzun Köprü', Trakya'daki eski kervan güzergahı üzerinde yer alan bir şehirdir ve adını Khafsa {cite:freely-ottoman-architecture-2011 p.91} yolundan girişinde Argana Nehri üzerindeki ultra uzun köprüsünden almıştır.
+Osmanlı Trakyası'ndaki Uzunköprü Köprüsü — "Uzun Köprü" — kasabaya adını veren köprü, [[person/haci-ivaz-pasha|Hacı Ivaz Paşa]] tarafından II. Murad için ١٤٤٤'te yapılmıştır: ١٧٣ kemer üzerinde ١٣٩٢ metre uzunluğunda {cite:freely-ottoman-architecture-2011 p. 91}.
 
-## Yetki
-Köprü, 1444 yılında Hacı Awad Paşa'nın emriyle II. Murad tarafından inşa edilmiştir; uzunluğu 1392 metredir ve 173 kemeri {cite:freely-ottoman-architecture-2011 p.91} destekler.
+## Köprü ve kasaba
+Otoyol ٥٥٠, "Uzun Köprü" anlamına gelen Uzunköprü'den geçerek Havsa ile Keşan arasında uzanır {cite:freely-ottoman-architecture-2011 p. 91}. Kasaba, adını Havsa yolundan girişte Ergene Nehri üzerinde yükselen olağanüstü uzun köprüden alır {cite:freely-ottoman-architecture-2011 p. 91}. Köprüyü Hacı Ivaz Paşa, [[person/murad-ii-uthmani|II. Murad]] için ١٤٤٤'te yaptı; ١٣٩٢ metre uzunluğunda ve ١٧٣ kemer üzerindedir {cite:freely-ottoman-architecture-2011 p. 91}.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynak: Freely, A History of Ottoman Architecture (2011), s. 91.

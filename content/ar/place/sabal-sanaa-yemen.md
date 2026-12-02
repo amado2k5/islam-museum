@@ -3,6 +3,19 @@ id: place/sabal-sanaa-yemen
 lang: ar
 source_lang: ar
 translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5)", model: "Devin", run: devin-place-5, source: "سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار)⁩؛ مسح محلي" }
 ---
-## موجز
-موضع يقال له صبل نزل به [[person/abdullah-ibn-al-husayn-al-rassi|عبد الله بن الحسين]] و[[person/rabi-ibn-al-ruwayya|الربيع بن الروية]] في صفر سنة 289هـ مقابلين لعسكر القوم بغيمان {cite:sira-hadi-ila-al-haqq p.236} ⁦([[event/the-tabari-reinforcements-arrive-and-abdullah-and-ibn-al-ruwayya-camp-at-sabal-289]])⁩، ثم أمر الهادي جيشاً بالخروج إليه فأقام به أياماً واقتتلوا على «درب صبل» وأقام أهل صبل بها {cite:sira-hadi-ila-al-haqq p.239} ⁦([[event/the-fight-on-the-road-of-sabal-and-the-raid-on-the-camp-at-tanhim-289]])⁩، وكان بها عسكر للهادي نزلوا منها إلى جانب [[place/ghayman-sanaa-yemen|غيمان]] {cite:sira-hadi-ila-al-haqq p.240} ⁦([[event/the-sortie-to-hadda-and-safa-and-abu-al-ushayra-razes-the-fort-of-ziyad-289]])⁩. ولا يذكر الكتاب بعده عن صنعاء ولا إحداثياته، فلا يضع له المتحف إحداثيات.
+
+## الخلاصة
+صبل موضع قرب [[place/sanaa|صنعاء]]؛ في صفر ٢٨٩هـ خرج أخو [[person/al-hadi-yahya-al-rassi|الهادي]] عبد الله بن الحسين وربيع بن الرويّة إليه فأقاما أياماً مقابلين معسكر القوم بموضع غيمان، ثم خرج إليه عسكر الهادي فاقتتلوا على دربه قتالاً شديداً.
+
+## الموضع والسياق
+يسوق مؤلف السيرة أن عبد الله بن الحسين أخا الهادي وربيع بن الرويّة صارا بموضع يقال له صبل في صفر سنة تسع وثمانين ومائتين فأقاما بها أياماً مقابلين معسكر القوم بموضع يقال له غيمان {cite:sira-hadi-ila-al-haqq printed p. 236}. ثم أرسل الهادي جيشاً يخرج إلى صبل فأقام بها أياماً، فلما خرج عسكر بيت بوس للقوم اقتتلوا على درب صبل قتالاً شديداً {cite:sira-hadi-ila-al-haqq printed p. 239}. وبعد قتال صبل أقام أهلها بها وانصرفت جموع الهادي إلى صنعاء {cite:sira-hadi-ila-al-haqq printed p. 239}.
+
+## في النصوص
+كل الوقائع أعلاه من فصل أبيات صبل وغيمان في سيرة الهادي؛ والكتاب لا يعرف الموضعين بأكثر من اسميهما {cite:sira-hadi-ila-al-haqq printed pp. 236, 239}.
+
+## ملاحظات للمحققين
+- المصدر المقروء: سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار، مسح محلي)⁩.
+- صبل وغيمان موضعان في صالح ما دون صنعاء؛ يحتاجان مطابقة مع معجم البلدان قبل النشر.

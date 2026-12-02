@@ -2,12 +2,20 @@
 id: place/philippines
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/philippines.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5-i18n)", model: "SWE-2", run: "devin-place-5-mt", source: "content/ar/place/philippines.md" }
 ---
+
 ## Özet
-Filipinler, Pasifik Okyanusu'nda yaklaşık 1.200 ada içeren bir takımadadır. Shakib Arslan, "İslam Dünyasının Şimdiki" adlı kitabına yazdığı yorumda, İslam'ın Mindanao ve Sulu gibi güney adalara, kuzey Borneo'daki Müslümanlara yakınlığı nedeniyle yayıldığını belirtir. {cite:stoddard-arslan-hadir-1923}
+Filipinler, yaklaşık bin iki yüz adadan oluşan bir takımadadır; İspanya kralı II. Filip'e nispetle adını almıştır; yüzyıllarca onun yönetiminde kaldı, ayaklandı ve Amerika Birleşik Devletleri'nin egemenliği altına girdi; Amerika, Osmanlı hükümetinden Müslümanlarına rehberler göndermesini istediğinde Nabluslu Vecîh Efendi el-Kîlânî onlara gitti.
 
-Kitap, nüfusun çoğunun İspanyol sömürge döneminde Katolikliğe geçişini ve ardından 1896'da İspanyollara karşı devrimi anlatır. Osmanlı devletinin adalardaki Müslümanlara bakmak üzere bir delege göndermeye çalıştığı belirtilir. {cite:stoddard-arslan-hadir-1923}
+## Konum ve bağlam
+Hâdirü'l-Âlemü'l-İslâmî'deki Ermeni şerhi takımadayı yaklaşık bin iki yüz ada içerir şekilde tanımlar; en ünlüleri kuzeyde Luzon, Babuyan adaları, ortada Sulu grubu ve güneyde Mindanao'dur {cite:stoddard-arslan-hadir-1923 vol. 1, scan p. 215}. Adalar, keşfedildiği dönemdeki İspanya kralı II. Filip'e nispetle Filipinler adını aldı ve halkının çoğu 1568'te Hristiyanlığa geçti {cite:stoddard-arslan-hadir-1923 vol. 1, scan p. 215}. Yüzyıllarca İspanya yönetiminde kaldıktan sonra ayaklandılar; büyük Amerikan cumhuriyeti hareketlerini üstlendi, İspanya yönetiminden sıyrılıp Amerika Birleşik Devletleri'nin egemenliği altına girdiler ve ona karşı yeniden ayaklandılar; halleri hâlâ istikrarsız {cite:stoddard-arslan-hadir-1923 vol. 1, scan p. 215}. Amerikan hükümeti, cahillikleri ve ahmaklıkları karşısında Filipin Müslümanlarını terbiye edip düşüncelerini aydınlatacak rehberler göndermesi için Osmanlı hükümetinden rica etti {cite:stoddard-arslan-hadir-1923 vol. 1, scan pp. 215-216}. İrşad Dairesi, merhum Vecîh Efendi el-Kîlânî el-Nablûsî'yi temsilci olarak gönderdi ve onu Filipinler'de bir tür şeyhü'l-İslâm yaptı; gitti ve Müslümanlar onu tarif edilemez bir sevinçle karşıladı {cite:stoddard-arslan-hadir-1923 vol. 1, scan pp. 215-216}. Ona, adaların Müslümanlarının sayısının bir ile iki milyon arasında olduğunu, ezici çoğunluğunun derin cehalet içinde olup Müslüman olmaktan öte İslam'dan pek bir şey bilmediğini ve namazı ancak haccetmiş az sayıda kişinin bildiğini söyledi {cite:stoddard-arslan-hadir-1923 vol. 1, scan p. 216}.
 
-Bu, Arslan tarafından 1920'lerde yazılmış tek bir kaynaktan alınmıştır. Ek bir kaynağa, özellikle nüfus yüzdeleri, İspanyol dönemi ve 1896 devrimine ait rakamlar gereklidir.
+## Metinlerde
+Yukarıdaki bütün olaylar Hâdirü'l-Âlemü'l-İslâmî'deki Filipin adaları bölümünden, Arslân şerhiyle gelir; 20. yüzyıl başına ait bir kaynaktır ve kendi zamanındaki Müslümanlarının durumunu anlatır {cite:stoddard-arslan-hadir-1923 vol. 1, scan pp. 215-216}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Hâdirü'l-Âlemü'l-İslâmî ⁦(Stoddard, Arslân şerhi, 1923; beş sayfası eksik yerel tarama)⁩.
+- Takımada Wikidata Q928'dir; rakamlar ve kronoloji Ermeni şerhinden gelir ve yayından önce doğrulama gerektiriyor.

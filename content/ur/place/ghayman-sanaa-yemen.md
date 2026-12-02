@@ -2,7 +2,20 @@
 id: place/ghayman-sanaa-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5-i18n)", model: "SWE-2", run: "devin-place-5-mt", source: "content/ar/place/ghayman-sanaa-yemen.md" }
 ---
+
 ## خلاصہ
-غیمان نامی جگہ جہاں [[place/sabal-sanaa-yemen|صبل]] کے سامنے مخالفوں کا پڑاؤ تھا {cite:sira-hadi-ila-al-haqq p.236} ⁦([[event/the-tabari-reinforcements-arrive-and-abdullah-and-ibn-al-ruwayya-camp-at-sabal-289]])⁩؛ بعد میں ہادی کا لشکر اس کے پہلو میں اترا {cite:sira-hadi-ila-al-haqq p.240} ⁦([[event/the-sortie-to-hadda-and-safa-and-abu-al-ushayra-razes-the-fort-of-ziyad-289]])⁩، اور عبداللہ بن الحسین اور ابو القاسم دو دن مخالفوں کے سامنے ٹھہرے رہے تاکہ غیمان والوں سے رسد کاٹیں، پھر جمادی الآخرہ کے ایک منگل کی شام لڑائی ہوئی {cite:sira-hadi-ila-al-haqq p.240} ⁦([[event/the-fight-near-ghayman-and-the-rout-of-ibn-al-ruwayya-289]])⁩۔ کتاب نہ اس کا محل وقوع دیتی ہے نہ صنعاء سے فاصلہ۔
+غایمان [[place/sanaa|صنعاء]] کی سرزمین کا ایک موضع ہے؛ صفر 289ھ میں اس پر قوم کا معسكر کھڑا تھا جو [[person/al-hadi-yahya-al-rassi|الہادی]] الی حق کے بھائی اور ربیع بن الرویہ کے صبل میں کھڑے معسكر کے سامنے تھا، پھر الہادی کا معسكر غایمان کے پاس مستقر ہوا اور اس کا بھائی اور بیٹا نکلے کہ اس کے باشندوں سے مؤنہ کاٹیں، اور جمادی آخرہ میں قوم نے گھات لگائی پھر لڑائی کے لیے نکلے۔
+
+## مقام اور پس منظر
+سیرت کا مؤلف بیان کرتا ہے کہ عبد اللہ بن الحسین — الہادی کا بھائی — اور ربیع بن الرویہ صفر 289ھ میں صبل نامی موضع پر پہنچے اور وہاں چند دن رہے، غایمان نامی موضع پر قوم کے معسكر کے سامنے کھڑے رہے {cite:sira-hadi-ila-al-haqq printed p. 236}۔ پھر الہادی اپنے بھائی اور بیٹے کے ساتھ ایک ایسے لشکر میں نکلا جو بیتِ بوس کے لوگوں کے سامنے تھا تاکہ غایمان کے لوگوں سے مؤنہ کاٹے، اور وہ دو دن قوم کے سامنے کھڑے رہے {cite:sira-hadi-ila-al-haqq printed p. 240}۔ پھر ثلاثاء کی شام جمادی آخرہ 289ھ میں قوم لڑائی کے لیے نکلا حالانکہ وہ ان کے لیے گھات میں چھپے ہوئے تھے {cite:sira-hadi-ila-al-haqq printed p. 240}۔
+
+## متون میں
+مذکورہ تمام واقعات سیرتِ الہادی کے ابواب صبل اور غایمان سے ہیں؛ اور کتاب ان دونوں مواضعوں کو ان کے ناموں کے سوا نہیں جانتی {cite:sira-hadi-ila-al-haqq printed pp. 236, 240}۔
+
+## تصدیق نوٹس
+- پڑھے گئے ذرائع: سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار، مسح محلي)⁩۔
+- غایمان صالح کے نیچے صنعاء کے راستے میں ہے؛ اشاعت سے پہلے معجم البلدان سے مطابقت کی ضرورت ہے۔

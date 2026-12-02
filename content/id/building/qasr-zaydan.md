@@ -2,13 +2,20 @@
 id: building/qasr-zaydan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/building/qasr-zaydan.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/qasr-zaydan.md" }
 ---
+
 ## Ringkasan
-Sebuah istana terkenal di kota [[place/zafar|Dhofar]], Yaman, adalah Yahsab Kasbah. Dalam 'Masalik al-Absar,' kota ini sebelumnya dinamai menurut namanya. {cite:umari-masalik-1924 p.233}
+Qasr Zaydan yang termasyhur di kota [[place/zafar|Zafar]] di Yaman — ibu kota Yahsub — menurut al-Umari dulunya adalah nama kuno kota itu sendiri; bagi al-Idrisi ia adalah istana Reydan yang termasyhur tempat raja-raja Yaman biasa bersemayam {cite:umari-masalik-1924 p. 233} {cite:nuzhat-al-mushtaq-2002 p. 152}.
 
-## Apa yang disebutkan oleh sumber
-Teks tersebut kemungkinan adalah Istana Raidan yang disebutkan oleh Al-Idrisi dalam Dhofar. {cite:nuzhat-al-mushtaq-2002 p.152}
+## Menurut al-Umari
+Dalam bab-babnya tentang peninggalan masyhur, al-Umari menyebut "Qasr Zaydan, yang termasyhur di kota Zafar di Yaman, dan kota itu dahulu disebut Qasr Zaydan" {cite:umari-masalik-1924 p. 233}; ia menjadikan nama istana sebagai nama kuno kota itu sendiri dan menyajikannya di antara reruntuhan Jazirah Arab, bukan bangunan yang masih berdiri pada masanya.
 
-Data tersebut tidak mencakup deskripsi arsitektur istana atau tanggal pembangunannya: sumber tambahan diperlukan.
+## Menurut al-Idrisi
+Al-Idrisi dalam Nuzhat al-Mushtaq menggambarkan Zafar sebagai ibu kota Yahsub, yang dahulu termasuk kota-kota besar yang termasyhur, dan berkata "di sana ada istana Reydan yang termasyhur, dan di sanalah raja-raja Yaman biasa bersemayam" {cite:nuzhat-al-mushtaq-2002 p. 152}. Ia menambahkan bahwa pada masanya "sebagian besar telah hancur, bangunannya runtuh dan penghuninya sedikit, tetapi pada waktu itu masih ada sisa penduduknya" {cite:nuzhat-al-mushtaq-2002 p. 152}.
+
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Ibnu Fadhl Allah al-Umari, Masalik al-Absar (cetakan 1924), hlm. cetak 233 ⁦(pindaian 271)⁩; al-Idrisi, Nuzhat al-Mushtaq (cetakan 2002), hlm. 152.
+- Nama istana muncul sebagai "Qasr Zaydan" pada al-Umari dan "Qasr Raydan" pada al-Idrisi; mungkin salah satu keliru tulis atau kota itu punya dua istana; kedua sumber tidak memutuskan, maka di sini pun tidak diputuskan.

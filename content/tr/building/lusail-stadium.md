@@ -2,14 +2,19 @@
 id: building/lusail-stadium
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/lusail-stadium.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/lusail-stadium.md" }
 ---
+
 ## Özet
-Doha'nın kuzeyindeki Lusail şehrinde bulunan ve 88.966 kişilik oturma kapasitesine sahip bir futbol stadyumu, 2022 Dünya Kupası için kapasite açısından en büyük stadyumdur. {cite:qfa-lusail-stadium}
+Katar'ın başkenti Doha'nın kuzeyindeki Lusail City'deki Lusail Stadyumu; Katar Futbol Federasyonu onu kapasite bakımından en büyük FIFA Dünya Kupası mekanı olarak tanımlar ve tasarımının geleneksel Arap fenerlerindeki ışık-gölge etkileşiminden ilham aldığı belirtilir {cite:qfa-lusail-stadium}.
 
-## Tasarım
-Geleneksel Arap fenerlerinde ışık ve gölgenin harmanlanmasından ilham alınarak tasarlanmıştır. {cite:qfa-lusail-stadium}
+## Konum ve kapasite
+Stadyum Lusail City'de yer alır ve toplam koltuk kapasitesi 88,966'dır {cite:qfa-lusail-stadium}.
 
-## Maçlar
-2022 Dünya Kupası finali ve 2025 Arap Kupası finaline ev sahipliği yaptı. {cite:qfa-lusail-stadium}
+## Tasarım ve büyük maçlar
+Katar Futbol Federasyonu'na göre stadyumun tasarımı geleneksel Arap fenerlerindeki ışık-gölge etkileşiminden ilham almıştır {cite:qfa-lusail-stadium}. 2022 FIFA Dünya Kupası Finali'ne, 2025 Arap Kupası Finali'ne ve diğer büyük maçlara ev sahipliği yapmıştır {cite:qfa-lusail-stadium}.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynak: Katar Futbol Federasyonu'nun stadyum sayfası; kurumun resmî bir sayfası olarak tanımlanmıştır.

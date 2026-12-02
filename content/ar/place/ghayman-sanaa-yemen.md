@@ -3,6 +3,19 @@ id: place/ghayman-sanaa-yemen
 lang: ar
 source_lang: ar
 translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5)", model: "Devin", run: devin-place-5, source: "سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار)⁩؛ مسح محلي" }
 ---
-## موجز
-موضع يقال له غيمان كان به عسكر القوم مقابلاً لـ[[place/sabal-sanaa-yemen|صبل]] {cite:sira-hadi-ila-al-haqq p.236} ⁦([[event/the-tabari-reinforcements-arrive-and-abdullah-and-ibn-al-ruwayya-camp-at-sabal-289]])⁩، ثم نزل عسكر الهادي إلى جانبه {cite:sira-hadi-ila-al-haqq p.240} ⁦([[event/the-sortie-to-hadda-and-safa-and-abu-al-ushayra-razes-the-fort-of-ziyad-289]])⁩، وأقام عبد الله بن الحسين وأبو القاسم يومين مناظرين للقوم ليقطعا المادة عن أهل غيمان قبل قتال عشية الثلاثاء من جمادى الآخرة {cite:sira-hadi-ila-al-haqq p.240} ⁦([[event/the-fight-near-ghayman-and-the-rout-of-ibn-al-ruwayya-289]])⁩. والكتاب لا يعطي إحداثياته ولا بعده عن صنعاء.
+
+## الخلاصة
+غيمان موضع بيماء [[place/sanaa|صنعاء]]؛ في صفر ٢٨٩هـ وقف عليه معسكر القوم مقابلين معسكر أخو [[person/al-hadi-yahya-al-rassi|الهادي]] وربيع بن الرويّة بصبل، ثم استقر عسكر الهادي بجانب غيمان وخرج أخوه وولده يقطعون المؤن عن أهله، وفي جمادى الآخرة كمن القوم ثم ساروا للحرب.
+
+## الموضع والسياق
+يسوق مؤلف السيرة أن عبد الله بن الحسين أخا الهادي وربيع بن الرويّة صارا بموضع يقال له صبل في صفر سنة تسع وثمانين ومائتين فأقاما بها أياماً مقابلين معسكر القوم بموضع يقال له غيمان {cite:sira-hadi-ila-al-haqq printed p. 236}. ثم خرج الهادي بأخيه وولده في عسكر يناظرون أهل بيت بوس ليقطعوا المؤنة عن أهل غيمان، فأقاموا يومين مناظرين للقوم {cite:sira-hadi-ila-al-haqq printed p. 240}. وفي عشية الثلاثاء من جمادى الآخرة سنة تسع وثمانين ومائتين سار القوم للحرب وقد كانوا كمنوا كميناً لهم {cite:sira-hadi-ila-al-haqq printed p. 240}.
+
+## في النصوص
+كل الوقائع أعلاه من فصول صبل وغيمان في سيرة الهادي؛ والكتاب لا يعرف الموضعين بأكثر من اسميهما {cite:sira-hadi-ila-al-haqq printed pp. 236, 240}.
+
+## ملاحظات للمحققين
+- المصدر المقروء: سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار، مسح محلي)⁩.
+- غيمان في صالح ما دون صنعاء؛ يحتاج مطابقة مع معجم البلدان قبل النشر.

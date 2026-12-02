@@ -2,12 +2,20 @@
 id: building/hagia-sophia-iznik
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/building/hagia-sophia-iznik.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/hagia-sophia-iznik.md" }
 ---
 
 ## Ringkasan
-Bangunan Hagia Sophia di İznik (Nicaea) di pusat kota di persimpangan dua jalan utamanya; monumen Bizantium terpenting yang masih ada di Nicaea, di sekitar sebuah masjid setelah penaklukan Turki, yang kini menjadi situs arkeologi terbuka {cite:freely-ottoman-architecture-2011 p.55}.
+Hagia Sophia di [[place/iznik|İznik]] — gereja Bizantium yang diubah menjadi masjid setelah penaklukan Turki — adalah monumen paling penting yang masih berdiri dari kota kuno Nikaia, dan kini terbuka sebagai situs arkeologi di pusat kota {cite:freely-ottoman-architecture-2011 p. 54}.
 
-## Mengemudi
-Orhan Gazi merebut Iznik pada tahun 1331 M, yang sebelumnya merupakan wilayah Bizantium. Setelah merebutnya, ia dan para menterinya membangun masjid, sekolah, pemandian, dan tempat suci di kota tersebut, yang kedua setelah Bursa {cite:freely-ottoman-architecture-2011 pp.54-55}.
+## Konteks Nikaia
+İznik menjadi ibu kota Seljuk sejak ١٠٨١ hingga Byzantin merebutnya kembali pada ١٠٩٧ dengan bantuan para kesatria Perang Salib Pertama; kota itu kemudian tetap Byzantin hingga Orhan Gazi merebutnya pada ١٣٣١ {cite:freely-ottoman-architecture-2011 p. 54}. Tembok kota kuno Nikaia mengelilingi kota itu dan tiga dari empat gerbang utamanya masih berdiri; di persimpangan dua jalan utama kota berdirilah bekas gereja Hagia Sophia yang diubah menjadi masjid setelah penaklukan Turki dan kini terbuka sebagai situs arkeologi {cite:freely-ottoman-architecture-2011 p. 54}.
+
+## Külliye Orhan Gazi
+Setelah merebut İznik, Orhan Gazi dan para vezirnya membangun masjid, madrasah, hamam, türbe, dan bangunan lain di kota itu, yang saat itu menempati peringkat kedua dalam kepentingan setelah [[place/bursa|Bursa]] {cite:freely-ottoman-architecture-2011 p. 55}. Freely menyebut külliye Orhan Gazi sebagai yang tertua dalam arsitektur Utsmaniyah — awalnya terdiri dari masjid, imaret, dan hamam — dan masjidnya sebagai contoh tertua yang masih ada dari tipe eyvan aksial {cite:freely-ottoman-architecture-2011 p. 56}.
+
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Freely, A History of Ottoman Architecture (2011), hlm. 54–56.
+- Catatan sumber juga mencantumkan kitab Goodwin, A History of Ottoman Architecture (1971), tetapi teksnya tidak tersedia di disk; tidak ada materi yang diambil darinya.

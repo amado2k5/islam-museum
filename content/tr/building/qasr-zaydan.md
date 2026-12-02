@@ -2,13 +2,20 @@
 id: building/qasr-zaydan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/qasr-zaydan.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/qasr-zaydan.md" }
 ---
+
 ## Özet
-Yemen'in Dhofar [[place/zafar|şehrinde ünlü]] bir saray, Yahsab Kasbah. 'Masalik al-Absar'da şehir eskiden onun adını taşıyordu. {cite:umari-masalik-1924 p.233}
+Yemen'deki [[place/zafar|Zafir]] şehrinin ünlü Qasr Zeydân'ı — Yahsub'un başkenti — Ömerî'ye göre şehrin kendisinin eski adıydı; İdrîsî için ise Yemen krallarının konakladığı ünlü Reydân sarayıdır {cite:umari-masalik-1924 p. 233} {cite:nuzhat-al-mushtaq-2002 p. 152}.
 
-## Kaynakların bahsettiği bilgiler
-Metin muhtemelen Al-Idrisi'nin Dhofar'da bahsettiği Raidan Sarayı'dır. {cite:nuzhat-al-mushtaq-2002 p.152}
+## Ömerî'de
+Ömerî, meşhur eserler bölümlerinde "Yemen'deki Zafir şehrinin ünlü Qasr Zeydân'ı; şehir eskiden Qasr Zeydân diye anılırdı" der {cite:umari-masalik-1924 p. 233}; böylece saray adını şehrin kendi eski adı yapar ve onu kendi çağında ayakta bir yapı olarak değil, Arap yarımadasının harabeleri arasında sunar.
 
-Verilerde sarayın mimarisi veya yapım tarihi hakkında bir açıklama yer almıyor: ek bir kaynak gereklidir.
+## İdrîsî'de
+İdrîsî, Nüzhetü'l-Müştaq'ta Zafir'i Yahsub'un başkenti, eski büyük ünlü şehirlerden biri olarak tanımlar ve "orada ünlü Reydân sarayı vardı; Yemen kralları orada konaklardı" der {cite:nuzhat-al-mushtaq-2002 p. 152}. Kendi zamanında "çoğunun harap olduğunu, yapılarının yıkıldığını ve halkının azaldığını" ekler, "ancak o zaman da halkından kalanlar vardı" {cite:nuzhat-al-mushtaq-2002 p. 152}.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynaklar: İbn Fazlullah el-Ömerî, Mesâlikü'l-Ebsâr (1924 baskısı), baskı s. 233 ⁦(tarama 271)⁩; İdrîsî, Nüzhetü'l-Müştaq (2002 baskısı), s. 152.
+- Sarayın adı Ömerî'de "Qasr Zeydân", İdrîsî'de "Qasr Reydân" geçer; birinde yazım yanlışı olabilir ya da şehirde iki saray vardı; kaynaklar meseleyi çözmez, burada da çözülmedi.

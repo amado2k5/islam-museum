@@ -2,12 +2,20 @@
 id: building/sidi-abderrahman-mosque-algiers
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/sidi-abderrahman-mosque-algiers.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/sidi-abderrahman-mosque-algiers.md" }
 ---
-## Özet
-Cezayir [[place/algiers|'deki Sidi Abderrahman Camii]], Newcombe'u [[person/rexford-newcomb|1108 ve 1697 numaralarıyla ilişkilendirir; ilki muhtemelen 1108 ve 1697 numaralarıyla ilişkilendirir. {cite:newcomb-decorative-tiles-north-africa-1929 p.27}]]
 
-## Karo
-Newcomb, seramik süslemeleriyle şehrin en zengin binalarından biri olarak onu anıyor ve bitişik mezarlıkta bile süslemelerinde geniş çapta karo kullandığını söylüyor. {cite:newcomb-decorative-tiles-north-africa-1929 p.27}
+## Özet
+[[place/algiers|Cezayir]]'deki Sidi Abdurrahman et-Tâlibî Camii; Newcomb onu bastığı gibi ١١٠٨-١٦٩٧ tarihiyle anar ve süslemesinde ile bitişik kabristanında seramik karoların çok kullanıldığını belirtir {cite:newcomb-decorative-tiles-north-africa-1929 p. 27}.
+
+## Seramik karolar
+Newcomb, Cezayir ve Tlemcen'i Cezayir seramik sanatının en önemli iki merkezi sayar ve Cezayir karo işinin seçkin örneklerinin orada bulunduğunu söyler {cite:newcomb-decorative-tiles-north-africa-1929 p. 26}. Sidi Abdurrahman Camii hakkında "hatta bitişik kabristanında bile süslemesi için karolardan geniş ölçüde yararlandığını" yazar {cite:newcomb-decorative-tiles-north-africa-1929 p. 27}.
+
+## Tarih üzerine not
+Newcomb caminin tarihini "1108–1697" olarak basar {cite:newcomb-decorative-tiles-north-africa-1929 p. 27}; bu büyük olasılıkla hicrî bir yılı Miladî bir yılla eşleştirir, bu yüzden çevrilmez ve düzeltilmez; yazıldığı gibi kaydedilir.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynak: Newcomb, The Decorative Tiles of North Africa (1929), ss. 26–27.
+- Kitap, Kuzey Afrika karo sanatı üzerine kısa bir monograf; cami hakkındaki bilgisi karo süslemesi ve basılı tarihle sınırlıdır.
