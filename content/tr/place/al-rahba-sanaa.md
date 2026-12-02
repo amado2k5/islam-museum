@@ -2,10 +2,20 @@
 id: place/al-rahba-sanaa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-rahba-sanaa.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/al-rahba-sanaa.md", translation: "machine (unreviewed)" }
 ---
-## Özet
-El-Rahba, [[person/al-hadi-yahya-al-rassi|el-Hadi]] [[person/ibrahim-ibn-khalaf-ibn-tarif|İbrahim bin Halaf ibn Tarif]] ve askerlerinin öldürüldüğü bir yerdi. O dönemde [[place/sanaa|Abdül-Hakim bin Ahmed bin Ya'fer Sana'a'daydı. El-Rahbah'ta savaştılar ve el-Hadi {cite:sira-hadi-ila-al-haqq p.20} onları ele geçirdi. Kenar notunda, 'Rahbat Sana'a' 'Ülkeler Sözlüğü'nde geçmektedir, ancak makine tarafından okunabilir metinde 'uzay' ifadesi belirsizdir, bu yüzden burada {cite:sira-hadi-ila-al-haqq p.20} yer almaktadır]].
 
-Bkz. [[event/battle-of-al-rahba-288]].
+## Özet
+el-Reḥbe, San'â'ya yakın bir yerdir; el-Hâdî burada İbrâhim b. Ḫalef b. Ṭârif ile kalabalık ordularda karşılaştı, onu yenilgiye uğrattı ve sonuncuları ez-Zuhr'a kaçtı; sonra el-Hâdî, Receb 288'in cuma gününde — aydan kalan günlerle — San'â'ya girdi.
+
+## Konum ve bağlam
+el-Reḥbe, Sîre-i Hâdî'de Yemen'de Âl Ṭârif'e karşı el-Hâdî'nin savaşlarının başlangıç haberlerinde geçer. Mütercimin dipnotu, Muʿcemü'l-Büldân'dan naklen onu «San'â'dan bir günlük yolda bir şehir» diye tanımlar; yani şehre yakındır.
+
+## Metinlerde
+el-Hâdî, Hulân ve Hemdân'dan çok sayıda orduyla San'â'ya yöneldi; İbrâhim b. Ḫalef b. Ṭârif onu el-Reḥbe'de kalabalık ordularla karşıladı — o sırada San'â'da ʿAbdülḥakîm b. Aḥmed b. Ya'fer ikamet ediyordu {cite:sira-hadi-ila-al-haqq printed pp. 17-20}. El-Reḥbe'de çarpıştılar; el-Hâdî onları yenilgiye uğrattı, içlerinden birini öldürdü ve sonuncuları ez-Zuhr'a kaçtı {cite:sira-hadi-ila-al-haqq printed pp. 17-20}. İbn Ebî'l-Ḫayr San'â'dan çıktı ve el-Hâdî Rebiẕ 288'in cuma gününde, aydan kalan günler dolmadan girdi {cite:sira-hadi-ila-al-haqq printed p. 20}. Sîre'nin başka bir yerinde el-Reḥbe, 289'un başlangıcında yol kesme yönü bağlamında geçer {cite:sira-hadi-ila-al-haqq printed p. 239}.
+
+## Doğrulayıcı notları
+- Okunan kaynaklar: Sîre-i Hâdî ilâ'l-Haqq (Süheyl Zekâr tahkiki); hasat diskindeki Muʿcemü'l-Büldân nüshası ilk iki cildi kapsıyor ve el-Reḥbe maddesi içermiyor; bu yüzden Sîre'deki mütercim dipnotundan Muʿcem'e dayanıldı.
+- Kayıt yönlendirici koordinatları el-Reḥbe'nin tabanını San'â'nın kuzeyine alır; kesin yerin saha teyidi gerekir.

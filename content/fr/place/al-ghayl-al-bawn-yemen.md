@@ -2,8 +2,21 @@
 id: place/al-ghayl-al-bawn-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-ghayl-al-bawn-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: "devin-place-6-mt", source: "content/en/place/al-ghayl-al-bawn-yemen.md" }
 ---
-## Vue d'ensemble
-Il s'agit d'un village d'al-Bawn appelé al-Ghayl, une forteresse imprenable, où se trouvait le camp d'Abu Ziyad et [[person/sasaa-ibn-jafar-al-hamdani|de Sa'sa'a ibn Ja'far]] lors de leur déroute {cite:sira-hadi-ila-al-haqq p.224}. [[person/al-hadi-yahya-al-rassi|Al-Hadi]] les combattit avec acharnement jusqu'au soir, puis retourna à Raydah {cite:sira-hadi-ila-al-haqq p.224}. Il ne s'agit pas [[place/al-ghayl-saada|d'al-Ghayl près de Sa'da]], où les hommes chassés de Najran furent emprisonnés en 286 H, malgré une homonymie. Voir [[event/al-hadi-fights-abu-ziyad-and-sasaa-at-al-ghayl-in-al-bawn-288]].
+
+## Résumé
+Al-Ghayl, dans al-Bawn, est un village du Yémen qui était une forteresse puissante ; il devint le camp d'Abu Ziyad et Sa'sa'a après leur déroute. Al-Hadi les suivit là-bas et les combattit jusqu'au soir, dans les événements de 288 AH.
+
+## Localisation et contexte
+Le village apparaît dans le Sirat al-Hadi parmi ses campagnes contre Al Tarif et leurs partisans dans al-Bawn et ses districts ; le texte le nomme « al-Fil », et il se dressait à al-Bawn, là où se trouvait le camp des hommes vaincus.
+
+## Dans les textes
+L'auteur rapporte qu'Abu Ziyad et Sa'sa'a furent mis en déroute avec leurs hommes jusqu'à atteindre un village d'al-Bawn appelé al-Fil, une forteresse puissante où se trouvait leur camp {cite:sira-hadi-ila-al-haqq printed p. 224}. Al-Hadi les suivit et les combattit à al-Fil d'un combat acharné jusqu'au soir {cite:sira-hadi-ila-al-haqq printed p. 224}.
+
+## Notes pour les vérificateurs
+- Source lue : Sirat al-Hadi ila al-Haqq (éd. Suhayl Zakkar, Dar al-Fikr), OCR local sur le disque de harvest.
+- Le texte imprime le nom « al-Fil » alors que la fiche est intitulée « al-Ghayl dans al-Bawn » ; le vérificateur doit confirmer que les deux noms coïncident.
+- L'année 288 AH suit la fiche et la chronologie de la sira.

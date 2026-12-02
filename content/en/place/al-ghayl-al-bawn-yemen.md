@@ -1,8 +1,22 @@
 ---
 id: place/al-ghayl-al-bawn-yemen
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: en
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6)", model: "Devin", run: devin-place-6, source: "Sirat al-Hadi ila al-Haqq (ed. Suhayl Zakkar)" }
 ---
-## Overview
-It is a village in al-Bawn called al-Ghayl, a strong fort, where the camp of Abu Ziyad and [[person/sasaa-ibn-jafar-al-hamdani|Sa'sa'a ibn Ja'far]] was when they were routed {cite:sira-hadi-ila-al-haqq p.224}. [[person/al-hadi-yahya-al-rassi|al-Hadi]] fought them there hard until evening and then went back to Raydah {cite:sira-hadi-ila-al-haqq p.224}. It is not [[place/al-ghayl-saada|al-Ghayl near Sa'da]] where the men put out of Najran were jailed in 286 AH, though the name is the same. See [[event/al-hadi-fights-abu-ziyad-and-sasaa-at-al-ghayl-in-al-bawn-288]].
+
+## Summary
+Al-Ghayl in al-Bawn is a village in Yemen that was a strong fort, becoming the camp of Abu Ziyad and Sa'sa'a after their rout; al-Hadi followed them there and fought them a fierce fight until evening, in the events of 288 AH.
+
+## Location and context
+The village appears in the Sirat al-Hadi among his campaigns against Al Tarif and their followers in al-Bawn and its districts; the text names it "al-Fil", and it stood at al-Bawn where the defeated men's camp was.
+
+## In the texts
+The author relates that Abu Ziyad and Sa'sa'a were routed with their men until they reached a village in al-Bawn called al-Fil, a strong fort where their camp was {cite:sira-hadi-ila-al-haqq printed p. 224}. Al-Hadi followed them and fought them at al-Fil a fierce fight until evening {cite:sira-hadi-ila-al-haqq printed p. 224}.
+
+## Curatorial notes
+- Source read: Sirat al-Hadi ila al-Haqq (ed. Suhayl Zakkar, Dar al-Fikr), local OCR on the harvest drive.
+- The text prints the name "al-Fil" while the record is titled "al-Ghayl in al-Bawn"; the verifier should confirm the two names coincide.
+- The year 288 AH follows the record and the sira's sequence.

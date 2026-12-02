@@ -2,8 +2,20 @@
 id: place/zabwa-sanaa-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/zabwa-sanaa-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/zabwa-sanaa-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Dhubwah (dicetak sebagai 'Dhubwah') adalah tempat di mana sekelompok tentara diserang oleh tentara al-Hadi pada Jumat malam dan mengambil rampasan {cite:sira-hadi-ila-al-haqq p.236} [[event/the-night-raid-on-zabwa-and-the-death-of-abu-al-qasim-al-jafari-289]]). Di "Jabal Dhubwah" inilah [[person/abdullah-ibn-al-husayn-al-rassi|Abdullah ibn al-Husayn]] dan Abu al-Qasim bertemu dengan rakyat, saling bertarung, dan kelompok tersebut dikalahkan oleh {cite:sira-hadi-ila-al-haqq p.239} [[event/the-keeper-of-the-fort-at-adudan-feigns-surrender-and-the-ambush-is-found-289]]. Buku ini tidak memberikan rincian lokasi atau koordinat, dan pembacaannya didukung oleh gambar halaman.
+Zabwâh adalah gunung dan tempat; di sana ada pasukan kaum. al-Hadi ilâ al-Haqq menyerbu pada malam Jumat Shafar 289 H, membunuh segolongan orang di sana dan mengambil harta; terjadi pertempuran sengit dengan kuda-kuda Bayt Baws di sana.
+
+## Lokasi dan latar
+Berita ini muncul dalam Sîrah al-Hadi pada peristiwa akhir 289 H dan awal 290 H, ketika kaum telah berkumpul di Sanimâ dekat Sanaa.
+
+## Dalam teks
+Ketika malam Jumat tiba, al-Hadi ilâ al-Haqq keluar dengan pasukan menuju Zabwâh; di sana ada pasukan kaum, ia menyerbu mereka, membunuh segolongan di sana dan mengambil harta {cite:sira-hadi-ila-al-haqq printed p. 236}. Ketika hari Jumat tiba — tujuh belas Shafar — ia keluar untuk menghadapi pasukannya; kuda-kuda Bayt Baws dan para perempuan mereka yang di antaranya masuk ke pasukan al-Hadi menentang dan bertempur sengit {cite:sira-hadi-ila-al-haqq printed p. 236}. Dalam pertempuran itu Abu al-Qasim al-Jamfari, dari keturunan Ja'far bin Abi Thalib, terbunuh {cite:sira-hadi-ila-al-haqq printed p. 236}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Sîrah al-Hâdî ilâ al-Haqq (tahkik Suhail Zakkâr), teks digital lokal.
+- Koordinat penunjuk entri menempatkan lokasi di satu bagian Khawlan di timur Sanaa.

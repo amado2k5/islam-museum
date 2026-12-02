@@ -2,8 +2,20 @@
 id: place/al-bawn-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/al-bawn-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/al-bawn-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Dia adalah Al-Bun, dan Sa'sa'ah ibn Ja'far secara tidak adil melahap rakyatnya menurut narator {cite:sira-hadi-ila-al-haqq p.216}. Ketika dia jatuh [[person/al-hadi-yahya-al-rassi|ke tangan Al-Hadi]], dia dicopot dari jabatan gubernur dan [[person/muhammad-ibn-isa-al-tamimi|diangkat Muhammad ibn Isa al-Tamimi]] {cite:sira-hadi-ila-al-haqq p.216} {cite:sira-hadi-ila-al-haqq p.217}. Ada sebuah tempat bernama Najjar, tempat Ali ibn al-Abbas al-Alawi mengirim pasukan {cite:sira-hadi-ila-al-haqq p.217}, dan di sana ada desa Al-Ghayl, yang merupakan benteng benteng {cite:sira-hadi-ila-al-haqq p.224}. Penduduk Al-Bun menentangnya ketika dia meninggal, sehingga putranya Abu al-Qasim {cite:sira-hadi-ila-al-haqq p.222} menyerangnya. Dia tidak menyediakan buku itu dengan jarak atau koordinat, sehingga museum tidak menempatkannya. Lihat [[event/al-yafur-and-al-tarif-send-two-men-to-qudum-and-sasaa-seizes-the-horses-at-al-bawn-288]] dan [[place/al-ghayl-al-bawn-yemen]].
+al-Bawn adalah provinsi dan negeri di wilayah Yaman; al-Hadi menunjuk Muhammad bin Isa al-Tamimi sebagai walinya. Sa'sa'ah bin Ja'far memberontak di sana tahun 288 H. Di dalamnya ada tempat bernama Najr dan desa al-Ghayl; al-Hadi menyatakan bahwa Abu al-'Atahiyyah telah menyerahkan kepadanya al-Bawn dan al-Mashriq.
+
+## Lokasi dan latar
+Dalam Sîrah, al-Bawn sering muncul dalam berita perang-perang al-Hadi melawan Âl Tarif dan pihak lain di negeri Khawlan dan Hamdan; kamus al-Thurayyâ menghitungnya sebagai salah satu provinsi Yaman pada sekitar 43,949 timur dan 15,781 utara.
+
+## Dalam teks
+al-Hadi menunjukkan bahwa Abu al-'Atahiyyah telah menyerahkan kepadanya al-Bawn dan al-Mashriq — yang tadinya di tangan al-Da'am lalu dikuasai Abu al-'Atahiyyah {cite:sira-hadi-ila-al-haqq printed p. 203}. Sa'sa'ah memberontak di al-Bawn terhadap kuda-kuda yang digembalakan untuk al-Hadi; ia mengambilnya dan membagi-bagikannya kepada kaum lama dan lainnya sehingga fitnah berkobar; ia juga mengambil makanan dari harta Allah di al-Bawn dan mengumpulkan orang-orang bodoh kepadanya {cite:sira-hadi-ila-al-haqq printed p. 216}. al-Hadi mengutus Ali bin al-'Abbas al-Alawi bersama sebuah pasukan ke suatu tempat di al-Bawn yang disebut Najr; ia bermukim di sana {cite:sira-hadi-ila-al-haqq printed p. 217}. al-Da'am menulis kepada kedua putranya Ya'far agar bertemu dengannya di al-Bawn; mereka melakukan itu dan keluar untuk bertemu hingga bertemu di al-Ghayl {cite:sira-hadi-ila-al-haqq printed p. 246}. Kamus al-Thurayyâ menghitung al-Bawn sebagai salah satu provinsi Yaman {cite:althurayya-gazetteer places/BAWN_439E157N_R.geojson}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Sîrah al-Hâdî ilâ al-Haqq (tahkik Suhail Zakkâr); berkas al-Bawn dalam kamus al-Thurayyâ (data proyek berlisensi Creative Commons Attribution 4.0).
+- Koordinat kamus bersifat perkiraan untuk letak provinsi; catatan internal menyebut desa al-Ghayl dan tempat Najr dalam lingkupnya.

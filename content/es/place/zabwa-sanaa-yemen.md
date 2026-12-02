@@ -2,8 +2,20 @@
 id: place/zabwa-sanaa-yemen
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/zabwa-sanaa-yemen.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: "devin-place-6-mt", source: "content/en/place/zabwa-sanaa-yemen.md" }
 ---
-## Visión general
-Zabwa (impreso Zabwa con cualquiera de las dos terminaciones) es un lugar donde los hombres tenían un campamento sobre el que cayó el ejército de al-Hadi en la noche del viernes, tomando botín de él {cite:sira-hadi-ila-al-haqq p.236} ([[event/the-night-raid-on-zabwa-and-the-death-of-abu-al-qasim-al-jafari-289]]); es la «montaña de Zabwa» donde [[person/abdullah-ibn-al-husayn-al-rassi|Abdullah ibn al-Husayn]] y Abu al-Qasim se encontraron con los hombres y combatieron, y los hombres se rompieron {cite:sira-hadi-ila-al-haqq p.239} ([[event/the-keeper-of-the-fort-at-adudan-feigns-surrender-and-the-ambush-is-found-289]]). El libro no da ni su distancia de Saná ni coordenadas, y la imagen de la página confirma la lectura.
+
+## Resumen
+Zabwa es una montaña y un lugar donde el enemigo tenía un campamento; el ejército de al-Hadi cayó sobre él en la noche del viernes de Safar 289 AH, matando a un número de ellos y tomando bienes, y allí se entabló una feroz batalla con la caballería de Bayt Baws.
+
+## Ubicación y contexto
+El episodio se narra en la Sirat al-Hadi entre los acontecimientos de finales de 289 AH y principios de 290 AH, mientras el ejército enemigo estaba reunido en Sanama, cerca de Saná.
+
+## En los textos
+En la noche del viernes al-Hadi envió un ejército a Zabwa, donde el enemigo tenía un campamento; cayó sobre ellos, mató a un número de ellos y tomó bienes {cite:sira-hadi-ila-al-haqq printed p. 236}. Cuando amaneció el viernes —diecisiete Safar— salió a encontrarse con su ejército, y la caballería de Bayt Baws y sus hombres que habían entrado en Zabwa desde el ejército de al-Hadi los encontraron en una feroz batalla {cite:sira-hadi-ila-al-haqq printed p. 236}. En ese combate fue matado Abu al-Qasim al-Jumafari, de los descendientes de Ya'far ibn Abi Talib {cite:sira-hadi-ila-al-haqq printed p. 236}.
+
+## Notas para los verificadores
+- Fuente leída: Sirat al-Hadi ila al-Haqq (ed. Suhayl Zakkar), OCR local.
+- Las coordenadas indicativas de la ficha sitúan el sitio en Khawlan, al este de Saná.

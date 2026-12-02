@@ -2,11 +2,20 @@
 id: place/alab-sanaa-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/alab-sanaa-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: "devin-place-6-mt", source: "content/en/place/alab-sanaa-yemen.md" }
 ---
-## Vue d'ensemble
-Un lieu appelé Alab où [[person/al-hadi-yahya-al-rassi|al-Hadi]] a rencontré les hommes en Sha'ban 288 H ([[event/al-hadi-fights-at-alab-and-al-jud-under-bayt-bus-288]]) {cite:sira-hadi-ila-al-haqq p.228} ; il y a un fort dans lequel [[person/abu-al-atahiya-ibn-bishr|Abu al-Atahiya]] a passé la nuit avant le mardi de Shawwal ([[event/abu-al-atahiya-holds-the-fort-of-alab-and-the-fight-at-hidayn-288]]), et al-Hadi s'y est rendu à cheval le deuxième vendredi après le Fitr pour affronter les habitants de [[place/bayt-bus-sanaa-yemen|Bayt Bus]] ([[event/the-raid-on-the-gate-of-sanaa-during-the-fitr-sermon-and-the-sortie-to-alab-288]]) {cite:sira-hadi-ila-al-haqq p.232}.
 
-## Détail
-Le livre ne précise ni la distance qui le séparait de Sanaa, ni ses coordonnées ; il indique qu'au premier combat, al-Hadi rencontra les hommes à cet endroit sans avoir déployé son armée.
+## Résumé
+Alab est un lieu et un fort proche de Sana'a où al-Hadi marcha en Sha'ban 288 AH et mit l'ennemi en déroute ; en Shawwal de la même année, Abu al-Atahiya passa la nuit de mardi dans son fort, et al-Hadi y mena ensuite son armée.
+
+## Localisation et contexte
+L'épisode est raconté dans le Sirat al-Hadi parmi les événements de 288 AH, lors des campagnes d'al-Hadi autour de Sana'a après l'entrée dans la ville ; le lieu était assez proche de Sana'a pour servir de point d'interception.
+
+## Dans les textes
+Al-Hadi partit un samedi, six jours après l'entrée de Sha'ban, jusqu'à atteindre un lieu appelé Alab, où il rencontra l'ennemi et la bataille s'engagea sans aucune disposition de sa part ; Dieu lui accorda la victoire et les mit en déroute {cite:sira-hadi-ila-al-haqq printed p. 228}. Un lundi, cinq jours après l'entrée de Shawwal, al-Hadi ordonna à Abu al-Atahiya de sortir avec une armée vers le fort d'Alab, où il passa la nuit de mardi {cite:sira-hadi-ila-al-haqq printed p. 232}. Al-Hadi sortit ensuite avec toute son armée, emmenant sa cavalerie et la plupart de ses hommes à Alab, où ils rencontrèrent les gens de Bayt Baws et où les deux hôtes se jetèrent sur ceux de Nuqm {cite:sira-hadi-ila-al-haqq printed p. 232}.
+
+## Notes pour les vérificateurs
+- Source lue : Sirat al-Hadi ila al-Haqq (éd. Suhayl Zakkar), OCR local.
+- « Abu al-Atahiya » est, dans la sira, Abdallah ibn Bishr, l'un des rois du Yémen et gouverneur de Sana'a et de ses districts.
