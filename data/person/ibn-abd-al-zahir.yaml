@@ -9,13 +9,13 @@ label:
 roles: [scholar, writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحيي الدين عبد الله بن عبد الظاهر، كاتب ديوان الإنشاء ومؤرخ المماليك صاحب «الروض الزاهر»، توفي سنة ١٢٩٢م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhyi al-Din Abd Allah ibn Abd al-Zahir, the Mamluk chancery scribe and historian author of al-Rawd al-Zahir, d. 1292; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Muhyi al-Din Abd Allah ibn Abd al-Zahir, escriba de la cancillería mameluca e historiador, autor de al-Rawd al-Zahir, fallecido en 1292; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de projet pour Muhyi al-Din Abd Allah ibn Abd al-Zahir, le scribe de chancellerie mamelouk et historien auteur d'al-Rawd al-Zahir, mort en 1292; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "محی الدین عبد اللہ ابن عبد الظاہر کے لیے مسودہ کارڈ، مملوک چانسلری کے مصنف اور الرؤد الظاہر کے مؤرخ مصنف، ڈی۔ 1292; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Diwan al-Insha'nın katibi ve Memlükler tarihçisi, 'Al-Rawd al-Zahir' kitabının yazarı Muhyiddin Abdullah ibn Abd al-Zahir için ön kart; biyografik kitaplarda kendisinden bahsedilir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Muhyiddin Abdullah ibn Abd al-Zahir, juru tulis Diwan al-Insha dan sejarawan Mamluk, penulis 'Al-Rawd al-Zahir,' yang meninggal pada tahun 1292 M; buku biografi menyebutkannya, dan biografinya belum ditinjau di halaman."
+  ar: "محيي الدين عبد الله بن عبد الظاهر الجذامي، قاض وأديب ومؤرخ مصري وكاتب الإنشاء، صاحب «الروضة البهية الزاهرة في خطط المعزية القاهرة»، توفي سنة 692هـ بحسب الزركلي. {cite:al-aalam vol. 4 p. 98}"
+  en: "Muhyi al-Din Abd Allah ibn Abd al-Zahir al-Judhami, an Egyptian judge, man of letters, historian and chancery secretary, author of al-Rawda al-Bahiyya al-Zahira fi Khitat al-Mu'izziyya al-Qahira, who died in 692 AH according to al-Zirikli. {cite:al-aalam vol. 4 p. 98}"
+  es: "Muhyi al-Din Abd Allah ibn Abd al-Zahir al-Judhami, juez, hombre de letras, historiador egipcio y escribano de la cancillería, autor de al-Rawda al-Bahiyya al-Zahira fi Jitat al-Mu'izziyya al-Qahira, que murió en 692 AH según al-Zirikli. {cite:al-aalam vol. 4 p. 98}"
+  fr: "Muhyi al-Din Abd Allah ibn Abd al-Zahir al-Judhami, juge égyptien, homme de lettres, historien et secrétaire de chancellerie, auteur d'al-Rawda al-Bahiyya al-Zahira fi Khitat al-Mu'izziyya al-Qahira, mort en 692 H. selon al-Zirikli. {cite:al-aalam vol. 4 p. 98}"
+  ur: "محی الدین عبد اللہ بن عبد الظاہر الجذامی، مصری قاضی، ادیب، مؤرخ اور کاتب انشاء، «الروضۃ البہیۃ الزاہرۃ فی خطط المعزیۃ القاہرۃ» کے مصنف، جن کی وفات زرکلی کے مطابق 692ھ میں ہوئی۔ {cite:al-aalam vol. 4 p. 98}"
+  tr: "Muhyiddin Abdullah bin Abdüzzâhir el-Cüzâmî, Mısırlı kadı, edip, tarihçi ve İnşâ kâtibi; «er-Ravdatü'l-Behiyyetü'z-Zâhire fî Hıtati'l-Müizziyye el-Kâhire» eserinin yazarı; Zirikli'ye göre 692 H.'de öldü. {cite:al-aalam vol. 4 p. 98}"
+  id: "Muhyi al-Din Abdullah ibn Abd al-Zahir al-Judzami, qadi, sastrawan dan sejarawan Mesir serta sekretaris kantor surat-menyurat, pengarang al-Rawdah al-Bahiyyah al-Zahirah fi Khitat al-Mu'izziyyah al-Qahirah, wafat pada tahun 692 H. menurut al-Zirikli. {cite:al-aalam vol. 4 p. 98}"
 wings: [people]
 regions: [egypt-nile]
 periods: [period/crusades-ayyubid-mamluk]
@@ -25,7 +25,7 @@ relations:
   - { type: born_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/shadharat-dhahab, source/biblissima]
+sources: [source/shadharat-dhahab, source/biblissima, source/al-aalam]
 external_ids:
   wikidata: Q3147431
   biblissima: "Q12222"
@@ -36,5 +36,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0035
 status:
-  review: draft
+  review: published
   completeness: 1

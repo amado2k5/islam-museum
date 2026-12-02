@@ -22,5 +22,5 @@ relations:
   - { type: died_in, target: place/jerusalem, sources: [source/wafayat-ayan], confidence: low, note: "died: { edtf: '1192', hijri: '0588', calendar: julian, precision: day, status: tradition, derived: true, note:" }
   - { type: died_in, target: place/nablus, sources: [source/wafayat-ayan], confidence: low, note: "588) — 'al-Amir al-Kabir', chief of Salah al-Din's Kurdish amirs; co-commander of Acre with Qaraqush until the" }
   - { type: ruler_of, target: place/jerusalem, sources: [source/wafayat-ayan], confidence: low, note: "ar: 'سيف الدين المشطوب؛ والد عماد الدين بن المشطوب؛ رتّبه السلطان صلاح الدين في عكا هو وبهاء الدين قراقوش لما " }
-sources: [source/wafayat-ayan]
+sources: [source/wafayat-ayan, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

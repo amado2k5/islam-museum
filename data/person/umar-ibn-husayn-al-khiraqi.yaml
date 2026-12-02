@@ -26,7 +26,7 @@ relations:
   - { type: buried_in, target: place/bab-al-saghir-cemetery, sources: [source/wikidata, source/tdv-hiraki], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q96372940)" }
   - { type: died_in, target: place/damascus, sources: [source/tdv-hiraki] }
   - { type: lived_in, target: place/baghdad, sources: [source/tdv-hiraki] }
-sources: [source/al-aalam, source/wikidata, source/tdv-hiraki]
+sources: [source/al-aalam, source/wikidata, source/tdv-hiraki, source/wafayat-ayan, source/shadharat-dhahab]
 external_ids:
   wikidata: Q12228408
   viaf: "796145857880623020968"

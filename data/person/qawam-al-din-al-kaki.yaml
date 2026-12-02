@@ -19,7 +19,7 @@ died: { edtf: "1348", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/mardin, sources: [source/wikidata], confidence: low, note: "قدم القاهرة، ثم أقام بجامع ماردين يفتي ويدرس إلى أن مات سنة تسع وأربعين وسبعمائة." }
   - { type: traveled_to, target: place/cairo, sources: [source/wikidata], confidence: low, note: "قدم القاهرة، ثم أقام بجامع ماردين يفتي ويدرس إلى أن مات سنة تسع وأربعين وسبعمائة." }
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 provenance:
   layer: own-research
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء ⁦(ص 7163 من المسح)⁩"
