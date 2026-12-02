@@ -701,5 +701,31 @@ claims:
     class: person
     slugs: [bashshar-ibn-burd, bishr-ibn-ghiyath-al-marisi, hammad-ibn-abi-hanifa, al-walid-ibn-tarif-al-shari, al-mustali-fatimid, ali-al-adawi-al-saidi, ibn-duqmaq, ibn-bashkuwal-khalaf, al-hasan-ibn-sufyan-al-nasawi, ahmad-ibn-yahya-tha-lab, abu-al-abbas-ibn-al-qass-al-tabari]
     agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+  - id: c-20261202-prose-gaps-devin-place-4-sources
+    gap: prose
+    class: source
+    slugs: [architecture-uae-damluji-2006, banglapedia-dhaka, britannica-ionian-sea, britannica-okara, iranica-shatt-al-arab, lands-eastern-caliphate-le-strange-1905, lixus-nul-lamta-2023, lorimer-gazetteer-persian-gulf-ii-1908, nahr-al-dhahab-kamil-ghazi-1929, pak-archaeology-29, ranke-ottoman-spanish-1845, suma-oriental-1944, tdv-dakka, tdv-dubey, tdv-katar, tdv-malaka, tdv-mostar, tdv-sattularap, tdv-yedi-ada-cumhuriyeti, unesco-tl-khor-dubai-5662, unesco-whc-al-zubarah-1402, unesco-whc-melaka-george-town-1223, unesco-whc-old-bridge-mostar-946]
+    agent: "Devin subagent (prose-gaps place)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-4
+    gap: prose
+    class: place
+    slugs: [buzaa, dhaka, dubai, ionian-sea, lamta-maghreb, malacca, mostar, okara, qatar, shatt-al-arab]
+    agent: "Devin subagent (prose-gaps place)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-5-sources
+    gap: prose
+    class: source
+    slugs: [aleqt-daily, aljazeera-bhutto-mausoleum-2016, aljazeera-ibn-hanbal-shrine, almaqamat-royal-committee, alwatan-sa, azerbaijan-travel, azernews, greenpaktourism, ircica-tabrez-bazaar-inventory, masrtimes, media964-ahmad-ibn-hanbal, penang-traveltips, petra-gov-jordan, sembangkuala, sis-egypt-state-info, stdc-gos-pk, tdv-islamabad, tdv-nizameddin-evliya, unesco-mosul-nuri-excavation, unesco-tabrez-nomination-1346, unesco-whc-aleppo-soc-2025, visitmadinah-authority, wakafdiraja-sultan-idris, wikipedia-alinja-en, wikipedia-faisal-mosque-en]
+    agent: "Devin subagent (prose-gaps building)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-5
+    gap: prose
+    class: building
+    slugs: [abu-ubaidah-mosque-jordan-valley, ahmad-al-badawi-mosque, ahmad-ibn-hanbal-mosque, al-anbariyya-mosque, al-ghufran-royal-mausoleum, al-halawiyah-madrasa, alinja-tower, badshahi-mosque, bazaar-tabriz, bhutto-family-mausoleum, dargah-nizamuddin, faisal-mosque, great-mosque-of-al-nuri]
+    agent: "Devin subagent (prose-gaps building)"
     state: done
     date: "2026-12-02"

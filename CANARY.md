@@ -15,6 +15,10 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- Building packet 5 — 13 buildings: mosques, madrasas and monuments from the Jordan Valley and Medina to Lahore, Delhi, Tabriz and Mosul.
+- Building packet 5 companion — 25 new source records (government portals, news reports, UNESCO/IRCICA documents, TDV and Wikipedia articles) backing the thirteen building dossiers.
+- Place packet 4 — 10 places: Buzaa (Wadi Butnan), Dhaka, Dubai, the Ionian Sea, Lamta of the far Maghreb, Malacca, Mostar, Okara, Qatar and the Shatt al-Arab.
+- Place packet 4 companion — 23 new source records (TDV articles, UNESCO pages, Britannica, Banglapedia, Iranica, government and scholarly gazetteers) backing the ten place dossiers.
 - Building packet 6 — 12 buildings: the Nur al-Din madrasa of Damascus, the Isa Khan tomb of Delhi, the Alhambra palaces, and nine more mosques, mausoleums and minarets from Tus to Hebron.
 - Place packet 3 — 15 places: Sanaa-region villages of the Sira al-Hadi, Tarim, Herat, Jakarta, al-Nil, Constantine and Hyderabad.
 - Object packet 3 — 15 objects: tiles, balata panels, ceramics and manuscripts.
