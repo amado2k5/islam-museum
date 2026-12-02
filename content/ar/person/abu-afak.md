@@ -1,13 +1,13 @@
 ---
 id: person/abu-afak
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-afak.md}
 ---
-
-## موجز
-رجل من [[group/banu-amr-ibn-awf|بني عمرو بن عوف]] ثم من بني عبيدة، لا يسمّيه ابن إسحاق إلا بكنيته. {cite:ibn-hisham-saqqa 4/284} يقول إن نفاقه «نجم» أي ظهر حين قُتل الحارث بن سويد بن الصامت، فقال [[work/abu-afak-verses-against-the-prophet|أبياتاً]] يذكر فيها وفاء أولاد قيلة لعهودهم وأن راكباً جاءهم فصدّع جمعهم. {cite:ibn-hisham-saqqa 4/285} فقال النبي: من لي بهذا الخبيث؟ فخرج [[person/salim-ibn-umayr|سالم بن عمير]] فقتله؛ انظر [[event/killing-of-abu-afak|الخبر ومناظيره]]. {cite:ibn-hisham-saqqa 4/285} وفي بيتي [[person/umama-al-muzayriyya|أمامة المزيرية]] أنه أُصيب بطعنة آخر الليل «على كبر السن». {cite:ibn-hisham-saqqa 4/285}
+## نظرة عامة
+رجل من [[group/banu-amr-ibn-awf|بني عمرو بن عوف]]، ثم من بني عبيدة، الذين يسميهم ابن إسحاق فقط بالكونية. {cite:ibn-hisham-saqqa 4/284} يقول إن نفاقه "ظهر" عندما قتل الحارث بن السويد بن الساميت، وكتب [[work/abu-afak-verses-against-the-prophet|أبيات]] يذكر فيه ولاء أبناء قيلة لعهودهم، وأن فارسا جاء إليهم وقسم اجتماعهم. {cite:ibn-hisham-saqqa 4/285} قال النبي: "من سيخلصني من هذا الشرير؟" [[person/salim-ibn-umayr|سليم بن عمير]] خرجت وقتلته؛ انظر [[event/killing-of-abu-afak|السرد وأوجه التشابه]]. {cite:ibn-hisham-saqqa 4/285} في أبيات [[person/umama-al-muzayriyya|أممة الموزيرية]] يقال إنه طعن في نهاية الليل "في عمره الكبير". {cite:ibn-hisham-saqqa 4/285}
 
 ## علامات الرواية
-- وصفه بالنفاق من كلام ابن إسحاق، ووصف «الخبيث» منسوب إلى النبي في الرواية؛ ولا إسناد للخبر. {cite:ibn-hisham-saqqa 4/285}
-- كبر سنه مستفاد من بيت أمامة لا من ترجمة له.
+- الوصف بالمنافق مستمد من كلمات ابن إسحاق، بينما ينسب وصف "الشرير" إلى النبي في التقرير؛ لا توجد سلسلة للرواية.
+- شيخوخته مستنتج من شعر أمامة، وليس من سيرة ذاتية له.

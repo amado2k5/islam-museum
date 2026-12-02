@@ -2,12 +2,13 @@
 id: person/tulayb-ibn-umayr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/tulayb-ibn-umayr.md}
 ---
+## جائزہ
+طلیب ابن عمر، جنہیں قونیہ ابو عدی کے نام سے جانا جاتا ہے، بنی عبد مناف کے ایک مکی تھے۔ ان کی والدہ اروا بنت المطالب تھیں، جو نبی کی خالہ تھیں۔ {cite:futuh-buldan-maarif-1407 p.156}.
 
-## خلاصہ
-طلیب بن عمیر، کنیت ابو عدی، مکہ کے بنو عبد مناف میں سے تھے۔ ان کی والدہ ارویٰ بنت المطلب تھیں جو نبی کی پھوپھی تھیں۔ {cite:futuh-buldan-maarif-1407 p.156}
+## اگنیڈائن
+وہ شہید کے طور پر مارے گئے [[event/battle-of-ajnadayn|اگنادین کی جنگ]]. البلدری روایت کرتا ہے کہ ایک غیر عرب نے اسے چیلنج کیا اور ایک ضرب ماری جس سے اس کا دایاں ہاتھ کٹ گیا، جس سے اس کی تلوار اس کے ہاتھ میں گر گئی۔ پھر اس نے اسے گرفتار کر کے قتل کر دیا {cite:futuh-buldan-maarif-1407 p.156-157}.
 
-وہ [[event/battle-of-ajnadayn|جنگ اجنادین]] میں شہید ہوئے۔ البلاذری بیان کرتے ہیں کہ ایک رومی ان کے مقابل آیا اور اس نے ایسا وار کیا کہ ان کا دایاں ہاتھ کٹ گیا اور تلوار ہاتھ سمیت گر پڑی، پھر اس نے ان پر چڑھ کر انہیں قتل کر دیا۔ {cite:futuh-buldan-maarif-1407 p.156-157}
-
-البلاذری کے مطابق یہ واقعہ پیر کے دن جمادی الاولیٰ کی بارہ راتیں باقی رہتے ہوئے سنہ 13 ہجری میں پیش آیا۔ ہجری تاریخ کا عیسوی تبدیل شدہ ہونا اخذ شدہ ہے۔ {cite:futuh-buldan-maarif-1407 p.156-157}
+البلدھاری ذکر کرتے ہیں کہ یہ پیر کو ہوا، یعنی جمادہ العلا کے اختتام سے بارہ راتیں پہلے، سال 13 ہجری میں۔ کامن ایرا کی طرف منتقلی ماخوذ ہے {cite:futuh-buldan-maarif-1407 p.156-157}.

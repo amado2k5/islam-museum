@@ -15,6 +15,46 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Changed
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
+- Filled thin machine-translated prose (ar, en, es, fr, id, tr, ur) on 25 museum pages; draft until a human reads them.
 - The lane `prose-gaps` records DeepSeek's first working notes: the triage of its 8,546 records and a first packet of twelve event pages from Ibn al-Athir's al-Kamil, drafted from 181 quoted facts and checked by two verifiers in Arabic and English. The five machine translations of that packet are prepared and wait for a translation round, so no page has changed on the site yet.
 - Ten fatwa cards have now been read against the AMJA pages they cite: nine are short answers and stay cards, one (the COVID absentee funeral prayer) is a full essay's worth and is queued for prose. Three cards credit the fatwa to the committee where the page names its author; those corrections wait for the next translation round.
 ### Data

@@ -1,15 +1,16 @@
 ---
 id: event/shaytan-ties-knots-on-the-sleeper
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/shaytan-ties-knots-on-the-sleeper.md}
 ---
 
 ## القصة
-يروي الموطأ عن أبي هريرة أن النبي أخبر أن الشيطان يعقد على قافية رأس أحدهم إذا نام ثلاث عقد، يضرب مكان كل عقدة: عليك ليل طويل فارقد؛ فإن استيقظ فذكر الله انحلت عقدة، فإن توضأ انحلت عقدة، فإن صلى انحلت عقده فأصبح نشيطاً طيب النفس {cite:muwatta-maruf-1997} [[passage/muwatta-1-486|الموطأ 486]].
+يروي الموطع من أبو هريرة أن النبي قال إن الشيطان يربط ثلاث عقد على تاج النائم، ويضرب كل عقدة "ليلتك طويلة، نام"؛ إذا استيقظ وتذكر الله تفتح عقدة، وإذا أدعى الوضاء تفتح عقدة، وإذا صلى تفتح عقدة، فقام بحيوية وطيب القلب {cite:muwatta-maruf-1997} [[passage/muwatta-1-486|موواتا 486]].
 
 ## المعنى
-هذا الحديث من أشهر نصوص كيد الشيطان في النوم؛ ففيه أن الشيطان يعترض النائم بالغفلة حتى يصبح كسلان، وأن الذكر والوضوء والصلاة تحل عقده {cite:muwatta-maruf-1997}. ويستند إليه فقه السحور وقيام الليل في السنن {cite:muwatta-maruf-1997}.
+هذا الحديث من أشهر النصوص عن مكائد الشيطان أثناء النوم؛ فالشيطان يصيب النائم بالإهمال حتى ينهض بكسل، وتفك الذكرى والوضو والصلاة عقده {cite:muwatta-maruf-1997}. يعتمد السنة عليه في فقه وجبة الفجر وصلاة الليل {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-من أخبار مباشرة الشياطين بالبشر في السنن؛ يعرضه المتصفح في قسم الشياطين {cite:muwatta-maruf-1997}.
+من بين تقارير عن شياطين تعاملت مباشرة مع البشر في السونان؛ يعرض هذا المتصفح ذلك في قسم الشياطين {cite:muwatta-maruf-1997}.

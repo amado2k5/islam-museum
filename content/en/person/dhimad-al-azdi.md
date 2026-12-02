@@ -1,12 +1,16 @@
 ---
 id: person/dhimad-al-azdi
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/person/dhimad-al-azdi.md}
 ---
-Dimad ibn Tha'laba al-Azdi, of Azd Shanu'a in Yemen. He practised incantation and treated people for winds and madness. He came to Mecca and heard its foolish people say that Muhammad was mad, and he said: "If only I had seen this man, perhaps God would heal him through me." {cite:sahih-muslim}
 
-When he met the Prophet, he said: "Muhammad, I practise incantation against this wind; will you have it?" The Prophet said: "Surely all praise is God's. We praise Him and seek His help. Whomever God guides, none can lead astray; whomever He leaves astray, none can guide. I bear witness that there is no god but God alone, without partner, and that Muhammad is His servant and messenger..." These words overwhelmed Dimad. He asked him to repeat them, and did so three times, and then he said: "I have heard the words of soothsayers, poets and sorcerers, but I have never heard words like yours. Give me your hand, and I will pledge to you on Islam." He pledged on his own behalf and on behalf of his people. {cite:sahih-muslim}
+## Synopsis
+Zamad bin Thalaba Azdi belonged to the tribe of Azd Shinwa in Yemen. He used to blow on the air and treat the illness of the wind and madness. When he came to Mecca, he heard from the foolish people there that Muhammad was crazy, so he said that if he met this person, perhaps Allah would heal him through his hands. {cite:sahih-muslim}
 
-## His Islam in Mecca (The Sealed Nectar p. 134)
-He was from Azd Shanu'a in Yemen and practised incantation against wind. He heard the foolish people of Mecca say that the Prophet was mad, and he said: "If I came to this man, perhaps God would heal him through me." When the Prophet presented the khutba to him, he said: "I have heard the words of soothsayers, the words of sorcerers and the words of poets, but I have never heard words like these of yours." Then he pledged to Islam {cite:mubarakpuri-raheeq p. 134} {cite:sahih-muslim 2/525}.
+## Meeting and allegiance
+When he met the Prophet, he said, 'I blow on this wind; do you need it?' The Prophet delivered the words of the Pilgrimage Sermon, which included praise, seeking help, the authority of guidance and misguidance being in Allah's hands, and testimony to the oneness and prophethood. These words deeply affected Zamad; he asked him to repeat them three times and said that he had heard the words of soothsayers, poets, and magicians, but never heard such words. Then he pledged allegiance to Islam, both for himself and for his nation. {cite:sahih-muslim}
+
+## Their Islam in Mecca (Al-Raheeq Al-Makhtum, p. 134)
+He was from Azd al-Shinu'ah and used to treat the wind. Hearing from the foolish people of Mecca that the Prophet was crazy, he said that if I went to this person, perhaps Allah would heal him through my hands. When the Prophet delivered the sermon before them, he said that he had heard the words of soothsayers, magicians, and poets, but had never heard words like yours, and then he pledged allegiance to Islam. {cite:mubarakpuri-raheeq p.134} {cite:sahih-muslim 2/525}۔

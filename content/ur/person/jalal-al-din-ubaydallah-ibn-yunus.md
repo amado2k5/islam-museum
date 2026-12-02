@@ -2,11 +2,14 @@
 id: person/jalal-al-din-ubaydallah-ibn-yunus
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/jalal-al-din-ubaydallah-ibn-yunus.md}
 ---
-## خلاصہ
-جلال الدین عبید اللہ بن یونس خلیفہ الناصر لدین اللہ کے وزیر تھے۔ خلیفہ نے انہیں بڑے لشکر کا سربراہ بنایا اور 3 صفر 584 ہجری کو انہیں قزل کی مدد کے لیے سلطان طغرل کے خلاف روانہ کیا۔ {cite:kamil-ibn-al-athir p. 178-179}
 
-دونوں لشکر 8 ربیع الاول کو ہمدان کے قریب دیۂ مرج کے مقام پر آمنے سامنے ہوئے، تو بغداد کا لشکر شکست کھا کر منتشر ہو گیا۔ وہ خود ایک مصحف اور تلوار لیے ثابت قدم کھڑے رہے، یہاں تک کہ طغرل کے لشکر کے ایک آدمی نے انہیں قید کر لیا، اور ان کے ساتھ جو خزانہ، ہتھیار اور سواریاں تھیں وہ سب لے لی گئیں۔ {cite:kamil-ibn-al-athir p. 178-179}
+## جائزہ
+جلال الدین عبید اللہ ابن یونس، خلیفہ الناصر للہ اللہ کے وزیر۔ خلیفہ نے انہیں ایک بڑی فوج کے ساتھ تعینات کیا اور 3 صفر 584 ہجری کو سلطان تغریل کے خلاف بڑی مدد کے لیے بھیجا۔ {cite:kamil-ibn-al-athir p. 178-179}
 
-ابن الاثیر نقل کرتے ہیں کہ صلاح الدین کو ان کی شکست کا پہلے سے اندازہ تھا، کیونکہ ان کی ولایت کا عہد نیا تھا اور جنگ کا تجربہ کم تھا۔ {cite:kamil-ibn-al-athir p. 178-179} وہ [[event/daya-marj-defeat-584|دیۂ مرج کی شکست]] میں شریک تھے۔
+## دیا مارج میں شکست
+دونوں فوجیں 8 تاریخ کو ربیع الاول کو دیاء المراج کے قریب ہمدان میں ملیں۔ بغداد کی فوج شکست کھا کر منتشر ہو گئی۔ ثابت قرآن کی ایک نقل اور تلوار پکڑے کھڑا تھا جب تک کہ طغرل کی فوج کے ایک شخص نے اسے گرفتار نہیں کیا، اور اس کے خزانے، ہتھیار اور گھوڑے ضبط کر لیے گئے۔ {cite:kamil-ibn-al-athir p. 178-179}
+
+ابن الاثیر روایت کرتے ہیں کہ صلاح الدین کو اپنی حالیہ تقرری اور جنگ کے تجربے کی کمی کی وجہ سے شکست کی توقع تھی۔ {cite:kamil-ibn-al-athir p. 178-179} حصہ لیں [[event/daya-marj-defeat-584|ڈیا مارج میں شکست]].

@@ -1,18 +1,19 @@
 ---
 id: concept/jahala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/jahala.md}
 ---
 
-## موجز
+## نظرة عامة
 
-الجهالة في العقود عدم العلم بالمعقود عليه أو المقر له أو المدعى به، وتقسمها الموسوعة إلى ثلاث مراتب، والفاحشة منها تبطل العقد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6626} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6628}
+في العقود، الجهل هو الجهل بالشيء الذي تم التعاقد عليه، أو بالشخص الذي يقدم لصالحه الاعتراف بها، أو بالمطالبة. تعطي الموسوعة ثلاث درجات؛ النوع الصريح، الذي يؤدي إلى نزاع، يبطل العقد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6626} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6628}
 
-## البيوع
+## المبيعات
 
-بيع الملامسة والمنابذة منهي عنه وفاسد، ويجوز بيع الجزاف بلا كيل ولا وزن للحاجة مع ما فيه من جهالة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6630} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6632}
+بيع اللمس والرمي ممنوع وباطلا. يسمح ببيع البضائع بالقرعة دون وزن بسبب الحاجة، رغم عدم اليقين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6630} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6632}
 
-## الأجل والإقرار والدعوى
+## الشرط، الإقرار والمطالبة
 
-يفسد الأجل المجهول العقد عند أكثر الفقهاء، ويشترط في الإقرار أن يكون المقر له معلوما، وفي الدعوى أن يكون المدعى به معلوما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6633} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6638}
+يرى معظم القانونيين أن الشرط المجهول يبطل العقد. الإقرار يحتاج إلى مستفيد معروف، والمطالبة تحتاج إلى كائن معروف. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6633} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6638}

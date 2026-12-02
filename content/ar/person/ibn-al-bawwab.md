@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-bawwab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-bawwab.md}
 ---
 ## موجز
-أبو الحسن علي بن هلال المعروف بابن البواب الكاتب المشهور؛ لم يوجد في المتقدمين ولا المتأخرين من خط مثله ولا قاربه؛ كان أبو علي ابن مقلة أول من نقل هذه الطريقة من خط الكوفيين وله فضيلة السبق، لكن ابن البواب هذب طريقته ونقحها وكساها طلاوة وبهجة. {cite:wafayat-ayan}
+أبو الحسن علي بن هلال، المعروف باسم ابن البواب الخطاط الشهير؛ لم يكتب أحد مثله أو يقترب منه من قبله أو بعده. كان أبو علي بن مقلى أول من نقل هذا الأسلوب من خط الكفاني وله ميزة الأولوية — لكن ابن البواب صقل وأكمل طريقته ولبسها بالنعمة والفخامة. {cite:wafayat-ayan}
 
-## نسبته وشيخه
-ويقال له ابن الستري لأن أباه كان بواباً والبواب ملازم ستر الباب؛ وكان شيخه في الكتابة ابن أسد الكاتب أبو عبد الله محمد بن أسد القارئ الكاتب البزاز البغدادي. {cite:wafayat-ayan}
+## الاسم والماستر
+ويطلق عليه أيضا ابن الستري، لأن والده كان بواب — حارس ستار الباب؛ وكان سيده في الكتابة ابن أسد الكاتب، أبو عبد الله محمد بن أسد، قارئ وكاتيب وملابس في بغداد. {cite:wafayat-ayan}

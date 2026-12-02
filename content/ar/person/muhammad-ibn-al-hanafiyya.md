@@ -1,13 +1,14 @@
 ---
 id: person/muhammad-ibn-al-hanafiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/muhammad-ibn-al-hanafiyya.md}
 ---
 ## موجز
-ابن علي بن أبي طالب من امرأة من بني حنيفة. أوصاه أبوه عند وفاته أن يوقّر أخويه الحسن والحسين، وأوصاهما به وقال إنه سيفكما وابن أبيكما. {cite:muruj-al-dhahab p.703}
+كان ابن علي بن أبي طالب امرأة من بني حنيفة. عند وفاته، نصحه والده بتكريم أخويه، حسن وحسين، وأمرهما بأن يعامله كسيف وابن والده. {cite:muruj-al-dhahab p.703}
 
-وروى المسعودي أن ابن الزبير نال من علي في خطبته، فجاء ابن الحنفية فوضع له كرسي أمام المنبر ودافع عن أبيه بحضرة قريش. {cite:muruj-al-dhahab p.76-77}
+روى المسعودي أن ابن الزبير انتقد علي في خطبته، فجاء ابن الحنفي ووضع كرسيا أمام المنبر ودافع عن والده أمام القريش. {cite:muruj-al-dhahab p.76-77}
 
-## الرواية عن أبيه علي ⁦(الصلابي)⁩
-يعدّه الصلابي من أهل بيت علي الذين رووا عنه، وهو ابنه من الحنفية، وأنه ولد في خلافة عمر، وذكر وفاته على أقوال: 73هـ وقيل 80هـ وقيل 81هـ وقيل 82هـ وقيل 93هـ {cite:sallabi-ali-vol1 p. 71}.
+## السرد من والده علي ⁦(السلبي)⁩
+يعتبره السلبي من عائلة علي ويروي عنه. كان ابن الحنفيين ولد في خلافة عمر. تخلد ذكرى وفاته وفقا للآراء التالية: 73 هجري، حوالي 80 هجري، بعض 81 هجري، بعض 82 هجري، وبعض 93 هجري {cite:sallabi-ali-vol1 p. 71} قال.

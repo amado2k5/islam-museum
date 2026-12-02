@@ -1,17 +1,19 @@
 ---
 id: person/ibn-shaddad-baha-al-din
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-shaddad-baha-al-din.md}
 ---
-## موجز
-بهاء الدين أبو المحاسن يوسف بن رافع بن تميم الأسدي، قاضي حلب، فقيه شافعي، يُعرف بابن شداد. {cite:wafayat-ayan p.77-78}
+
+## نظرة عامة
+بهاء الدين أبو المهاسين يوسف بن رفع بن تميم الأسدي، قاضي حلب وفقيه شافعي معروف باسم ابن شداد. {cite:wafayat-ayan p.77-78}
 
 ## النشأة
-يروي ابن خلكان أنه وُلد بالموصل ليلة 10 رمضان سنة 539هـ. ونشأ عند أخواله بني شداد فنُسب إليهم. {cite:wafayat-ayan p.77}
+يروي ابن خلكان أنه ولد في الموصل ليلة 10 رمضان 539 ه. تربى على يد أعمامه من جهة الأم، بني شداد، ونسب إليهم. {cite:wafayat-ayan p.77}
 
-## الطلب
-لازم أبا بكر يحيى بن سعدون القرطبي إحدى عشرة سنة، فقرأ عليه القراءات السبع والحديث وشروحه والتفسير. ونقل أنه شهد له بأنه لم يقرأ عليه أحد أكثر مما قرأ. {cite:wafayat-ayan p.77-78}
+## الدراسة
+حضر أبو بكر يحيى بن سعدون القرطوبي لمدة أحد عشر عاما، وقرأ معه القراءات السبع والحديث وتفسيراتها والتفسيرات. يروي ابن خليكان أنه شهد أن لا أحد قرأ معه أكثر من ابن شداد. {cite:wafayat-ayan p.77-78}
 
-## مؤلفه
-ينسب إليه حاجي خليفة [[work/al-alaq-al-khatira|الأعلاق الخطيرة]]. {cite:kashf-zunun-furqan}
+## أعماله
+ينسب إليه الحاج خليفة [[work/al-alaq-al-khatira|العلق الخريرة]] ⁦(الممتلكات الثمينة)⁩. {cite:kashf-zunun-furqan}

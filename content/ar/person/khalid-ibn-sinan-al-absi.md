@@ -1,12 +1,15 @@
 ---
 id: person/khalid-ibn-sinan-al-absi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/khalid-ibn-sinan-al-absi.md}
 ---
-## موجز
-يروي المسعودي عن ابن عباس أنه نبي بني عبس في الفترة بين عيسى ومحمد. {cite:muruj-al-dhahab p. 527-528}
 
-يذكر أنه دعا على العنقاء فقطع الله نسلها. ولما حضرته الوفاة أوصى قومه أن يدفنوه في حقف ويحرسوا قبره. ثم رصدوه، فلما ظهر الحمار الذي وصفه أبى أولاده أن ينبشوه حتى لا يُعيّروا بولد المنبوش. {cite:muruj-al-dhahab p. 527-528}
+## نظرة عامة
+يروي المسعودي من ابن عباس أنه كان نبي بني عباس في الفترة بين يسوع ومحمد. {cite:muruj-al-dhahab p. 527-528}
 
-وتروي الرواية نفسها أن ابنته جاءت إلى النبي فأكرمها وقال: «مرحباً بابنة نبي ضيعه أهله». هذا خبر عن المسعودي وحده، ويحتاج إلى مصدر إضافي.
+## قصته
+ويقال إنه صلى ضد العنقاء، وقطع الله ذريته. وعندما جاءه الموت، أمر شعبه بدفنه في كثيب رملي وحراسة قبره. ثم شاهدوه، وعندما ظهر الحمار الذي وصفه، رفض أبناؤه نبش قبره، حتى لا يخجلوا كونهم أبناء الرجل المنبثق. {cite:muruj-al-dhahab p. 527-528}
+
+ويقول نفس الرواية إن ابنته جاءت إلى النبي، الذي كرمها وقال: "مرحبا بك في ابنة نبي أهمله شعبه." هذا تقرير من المسعودي وحده، ويحتاج إلى مصدر إضافي.

@@ -1,14 +1,15 @@
 ---
 id: event/first-raid-on-sicily
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/first-raid-on-sicily.md}
 ---
-## موجز
-يذكر البلاذري أن [[person/muawiya-ibn-khudayj|معاوية بن حديج الكندي]] غزا [[place/siqilliya|صقلية]] في أيام [[person/muawiya-ibn-abi-sufyan|معاوية بن أبي سفيان]]، وأنه أول من غزاها، وأنها بقيت تُغزى بعده. {cite:futuh-buldan-maarif-1407 p.329}
+## نظرة عامة
+يقول البلذوري إن [[person/muawiya-ibn-khudayj|معاوية بن هديج الكندي]] غار [[place/siqilliya|صقلية]] في أيام [[person/muawiya-ibn-abi-sufyan|معاوية بن أبي سفيان]]، وأنه كان أول من هاجمها، وأنها استمرت في الغارات بعده. {cite:futuh-buldan-maarif-1407 p.329}
 
-## سبي عبد الله بن قيس
-ينقل البلاذري عن الواقدي أن [[person/abdallah-ibn-qays-al-dazzaqi|عبد الله بن قيس الدزقي]] سبى صقلية، فأصاب أصناماً من ذهب وفضة مكللة بالجواهر. بعث بها إلى معاوية، فوجّه بها إلى البصرة لتُحمل إلى الهند وتُباع هناك. {cite:futuh-buldan-maarif-1407 p.329}
+## الأسر على يد عبد الله بن قيص
+تقرير البلادري من الوقيدي أن [[person/abdallah-ibn-qays-al-dazzaqi|عبد الله بن قيس الدزاقي]] أخذ أسرى في صقلية، ووجد تماثيل من الذهب والفضة مزينة بالجواهر. أرسلها إلى معاوي، الذي أرسلها إلى البصرة لتنقل إلى الهند وتباع هناك. {cite:futuh-buldan-maarif-1407 p.329}
 
 ## التاريخ
-لا يحدد المصدر سنة بعينها، بل يقول «أيام معاوية بن أبي سفيان». لذلك تُعرض المدة بين 660 و680م تقريباً، وهي مشتقة من خلافة معاوية، لا من تاريخ مذكور في النص.
+المصدر لا يذكر سنة محددة، بل يقول فقط "في أيام معاوية بن أبي سفيان". لذا فإن الفترة تحدد تقريبا بين 660 و680 ميلادي، وهي مشتقة من عهد معاوية وليس من بيان مؤرخ في النص.

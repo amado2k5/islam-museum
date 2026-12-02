@@ -2,12 +2,13 @@
 id: event/conquest-of-shahrazur
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/conquest-of-shahrazur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-shahrazur.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa Azra ibn Qays, yang menjadi gubernur Helwan selama kekhalifahan Umar, mencoba menaklukkan Scheherazor tetapi gagal. [[person/utba-ibn-farqad|Utbah ibn Farqad menyerbu dan]] merebutnya setelah pertempuran yang mirip dengan Perjanjian Helwan. Kalajengking akan menyerang seorang pria Muslim dan menyebabkan kematiannya. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Al-Baldhuri menceritakan bahwa Ezra ibn Qais, yang menjadi gubernur Helwan pada masa kekhalifahan Umar, mencoba menyerang Scheherazor tetapi gagal. [[person/utba-ibn-farqad|Utbah ibn Farqad]] Kemudian ia menyerang dan merebutnya setelah pertempuran, dalam kondisi yang mirip dengan Holon. Kalajengking akan menyerang Muslim di sana, dan mereka akan mati. {cite:futuh-buldan-maarif-1407}
 
-Ia mendamaikan rakyat Samghan dan Darabad untuk membayar upeti dan pajak, dengan syarat mereka tidak akan dibunuh, dihina, atau dicegah untuk mengambil jalan. Ia melawan Kurdi dan menulis kepada Umar bahwa penaklukannya telah mencapai Azerbaijan, sehingga ia mengangkatnya ke sana. Scheherazur tetap dianeksasi Mosul hingga Mosul dibubarkan pada akhir kekhalifahan al-Rashid. {cite:futuh-buldan-maarif-1407}
+## Perjanjian dan Selepasnya
+Makam tersebut berdamai dengan rakyat Samaghan dan Dar al-Badhan untuk upeti dan pajak, dengan syarat mereka tidak akan dibunuh, diperbudak, atau dicegah mengambil jalan yang mereka inginkan. Ia melawan Kurdi dan menulis kepada Umar bahwa penaklukannya telah mencapai Azerbaijan, dan Umar mengangkatnya menjadi berkuasa. Schehrazur tetap terhubung dengan Mosul hingga Mosul terpisah pada akhir kekhalifahan Rashid. {cite:futuh-buldan-maarif-1407}
 
-Partai: [[person/uzra-ibn-qays|Azrah ibn Qays]] dan [[place/shahrazur|Shahrazur]].
+Nama terkait: [[person/uzra-ibn-qays|Ezra bin Qais]] و [[place/shahrazur|Shahrazor]].

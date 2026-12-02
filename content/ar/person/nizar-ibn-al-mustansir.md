@@ -1,11 +1,12 @@
 ---
 id: person/nizar-ibn-al-mustansir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/nizar-ibn-al-mustansir.md}
 ---
-## موجز
-نزار بن المستنصر، أخو المستعلي بالله العبيدي، الذي تنسب إليه الدعوة النزارية بقلعة ألموت؛ هرب في أيام أخيه إلى الإسكندرية فبايعه أمنها وساعده قاضيها ابن عمار ومتوليها افتكين. {cite:shadharat-dhahab p. 402}
+## نظرة عامة
+نزار بن المستنصر — شقيق المستعلي بالله العبيدي، الذي يرتبط به دعاة النزارية في ألموت؛ هرب في أيام أخيه إلى الإسكندرية، حيث أقسم له رئيس الأمن، مدعوما بقاضي ابن عمار وحاكمها افتطين. {cite:shadharat-dhahab p. 402}
 
 ## نهايته
-فنازلهم الأفضل أمير الجيوش فبرز له افتكين فهزمه، ثم نازلهم ثانياً وظفر بهم ورجع إلى القاهرة بافتكين ونزار، فذبح افتكين وبنى على نزار حائطاً فهلك، وذلك في صدر سنة خمس وتسعين وأربعمائة. {cite:shadharat-dhahab p. 402}
+حاصرهم الأفدال، أمير الجيوش؛ خرج إفتكين وهزم، ثم في حصار ثان انتصر الأفضال وعاد إلى القاهرة مع افتكين ونزار — حيث قطع رأس افتكين، وبني سور فوق نزار حتى مات في بداية عام 495. {cite:shadharat-dhahab p. 402}

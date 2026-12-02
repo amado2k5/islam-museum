@@ -2,11 +2,11 @@
 id: person/aqil-ibn-abdallah-of-najran
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/aqil-ibn-abdallah-of-najran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/aqil-ibn-abdallah-of-najran.md}
 ---
 ## Özet
-“Akil bin Abdullah”, Beni Huthayme kabilesinin El-Hadi'ye güvenlikleri için gönderdiği Necran halkının şeyhlerinden biridir {cite:sira-hadi-ila-al-haqq p.293}.
+Aqeel bin Abdullah, Necran şeyhlerinden biriydi ve Banu Khuthaymah tarafından Al-Hadi'ye sığınma talebinde gönderildi. {cite:sira-hadi-ila-al-haqq p.293}.
 
 ## Detaylar
-El-Hadi onlara uygun bir randevu sözü verdi ancak kesin bir taahhütte bulunmadı. İki gün beklemesini istediler ve o da bunu kabul etti {cite:sira-hadi-ila-al-haqq p.293}. Sayfa resminde "Akil" adı geçiyor, ancak metinde onun soyu, kabilesi veya konumu hakkında, sadece Necran şeyhlerinden biri olduğu dışında, herhangi bir bilgi verilmiyor. Ona başka hiçbir şey atfedilmiyor. [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|Olayı inceleyin]].
+El-Hadi güzel vaatler verdi ama söz vermedi. İki gün beklediler ve onları gördüler {cite:sira-hadi-ila-al-haqq p.293}. 'Aqil' ismi sayfa resmi gibi okunur ve metinde soyu, kabilesi veya konumu belirtilmez, sadece Necran şeyhlerinden biri olduğu belirtilir, bu yüzden onunla ilgili başka bir şey yoktur. Bkz. [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|Etkinlik]].

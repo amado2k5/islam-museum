@@ -2,15 +2,16 @@
 id: person/al-ala-ibn-wahb
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-ala-ibn-wahb.md}
 ---
-## خلاصہ
-العلاء بن وہب بن عبد بن وہبان، بنو عامر بن لؤی میں سے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+العلاء ابن وہب بن عبد بن وہبان، بنو عامر ابن لوئی سے۔ {cite:futuh-buldan-maarif-1407}
 
-## ماہ اور ہمدان کی ولایت
-بلاذری بیان کرتے ہیں کہ سعد بن ابی وقاص نے عثمان کے لیے انہیں ماہ اور ہمدان کا والی بنایا۔ ہمدان والوں نے عہد شکنی کی اور بغاوت کی، تو وہ ان سے لڑے یہاں تک کہ وہ ان کے فیصلے پر اتر آئے۔ {cite:futuh-buldan-maarif-1407}
+## کیا اور وہ ہیں کا اصول
+البلدری روایت کرتا ہے کہ سعد بن ابی وقاص نے اپنی مہہ پر نظر رکھی اور ہمدان عثمان کی ملکیت ہے۔ اس نے ہمدان کے لوگوں سے غداری کی اور ان کا عہد توڑ دیا، اس لیے اس نے ان سے لڑائی کی یہاں تک کہ وہ اس کے قبضے میں آ گئے۔ {cite:futuh-buldan-maarif-1407}
 
-## صلح
-انہوں نے زمین کے خراج اور سر کے جزیے کے ساتھ مسلمانوں کے لیے ایک لاکھ درہم پر صلح کی، اور شرط رکھی کہ ان کے مال، عزت یا اولاد سے تعرض نہ کیا جائے۔ {cite:futuh-buldan-maarif-1407}
+## امن
+انہوں نے ان سے زمین کے ٹیکس، گولیوں کے سر پر ٹیکس، اور مسلمانوں کے لیے ایک لاکھ درہم کے حوالے سے صلح کی۔ اس میں یہ شرط رکھی گئی کہ انہیں جائیداد، عزت یا اولاد میں نقصان نہیں پہنچائے گا۔ {cite:futuh-buldan-maarif-1407}
 
-اضافی ماخذ درکار ہے: ڈیٹا ان واقعات کی تاریخ نہیں بتاتا۔
+ڈیٹا ان واقعات کی تاریخ نہیں بتاتا، جس کے لیے اضافی ماخذ کی ضرورت ہوتی ہے۔

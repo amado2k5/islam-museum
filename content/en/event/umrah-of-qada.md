@@ -1,12 +1,13 @@
 ---
 id: event/umrah-of-qada
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/umrah-of-qada.md}
 ---
 ## Summary
-In Dhu al-Qa'da of the seventh year after the hijra, the Prophet set out with two thousand of his Companions — those who had witnessed the Hudaybiyya peace — carrying a rider's arms and sixty sacrificial camels, bound for Mecca to make up their umra as the Hudaybiyya terms prescribed. {cite:mubarakpuri-raheeq}
+In the month of Dhu al-Qa'da in the seventh year after the Hijra, the Prophet set out with two thousand of his Companions — those who had witnessed the peace of Hudaybiyya — carrying the weapons of a horseman and sixty sacrificial camels, heading to Mecca to perform their umra according to the terms prescribed by Hudaybiyya. {cite:mubarakpuri-raheeq}
 
-When the Muslims drew near Mecca, Quraysh came out of their houses and climbed the hilltops — Jabal Qu'ayqi'an and Abu Qubays — to watch them; they had spread word that Yathrib's fever had stricken and worn out the Muslims. The Prophet ordered his companions to jog in the first three circuits and to bare the shoulder, showing sturdiness and strength, saying: "God have mercy on a man who shows them strength in himself today." {cite:sahih-al-bukhari}
+When the Muslims approached Mecca, the Qurayshites came out of their homes and climbed the hilltops – Jabal Qu'ayqi'an and Abu Qubays – to observe them; they had spread the rumor that Yathrib fever had struck and exhausted the Muslims. The Prophet ordered his companions to run the first three laps with bare shoulders, showing vigor and strength, and said: "May God have mercy on the one who shows them his inner strength today." {cite:sahih-al-bukhari}
 
-The Prophet entered Mecca chanting the talbiya on his she-camel al-Qaswa', [[person/abdullah-ibn-rawaha|Abdullah ibn Rawaha]] before him girt with his sword chanting verses: "make way, sons of disbelievers, from his path — today we strike you for its revelation." He circumambulated, ran the sa'y, sacrificed at Marwa and shaved his head. He married the lady [[person/maymuna-bint-al-harith|Maymuna bint al-Harith]] and consummated the marriage at Sarif after leaving Mecca when the three days ended, in keeping with the pact. This umra left a deep mark on Quraysh's souls, paving the way for the Islam of its great knights like Khalid ibn al-Walid and Amr ibn al-As. {cite:mubarakpuri-raheeq}
+The Prophet entered Mecca reciting the talbiya on his camel al-Qaswa', preceded by [[person/abdullah-ibn-rawaha|Abdullah ibn Rawaha]], sword in hand, chanting verses: "Son of the unbelievers, turn away from his way! Today, we punish you for his revelation. " He performed the circumambulation, walked the sa'y, sacrificed to Marwa, and shaved his head. He married [[person/maymuna-bint-al-harith|Maymuna bint al-Harith]] and consummated the marriage in Sarif after leaving Mecca, once the three days had passed, in accordance with the pact. This umra deeply marked the souls of the Qurayshites, paving the way for the Islam of its great knights such as Khalid ibn al-Walid and Amr ibn al-As. {cite:mubarakpuri-raheeq}

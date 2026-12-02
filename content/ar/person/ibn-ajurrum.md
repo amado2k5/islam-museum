@@ -1,14 +1,15 @@
 ---
 id: person/ibn-ajurrum
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-ajurrum.md}
 ---
 ## نظرة عامة
-محمد بن محمد بن داود الصنهاجي، أبو عبد الله، المعروف بابن آجروم: نحوي اشتهر برسالته «الأجرومية» المطبوعة، وقد شرحها كثيرون {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}. مولده ووفاته بفاس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
+محمد بن محمد بن داود السنهاجي، أبو عبد الله، المعروف باسم ابن أجروم، كان نحويا مشهورا برسالته «العجرمية»، التي طبعت وعلق عليها الكثيرون {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}. ولد وتوفي في فاس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
 
-## مؤلفاته
-له «فرائد المعاني في شرح حرز الأماني»، ويعرف بشرح الشاطبية، ومنه مجلدان، الأول والثاني، يرجح الزركلي أنهما بخطه، في خزانة الرباط {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}. ويذكر أن له مصنفات أخرى وأراجيز {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
+## الأعمال
+كتب «فرايد المعاني في الشرق هرز الأماني»، المعروف بشرح الشاطبية؛ وهما مجلدان منه، الأول والثاني، يعتقد الزرقلي أنه قد يكون بخط يده، في مكتبة الرباط {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}. تضيف المدخلة أنه كان لديه أعمال وأرجوزات أخرى {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
 
-## وفاته
-يضع الأعلام ولادته سنة ٦٧٢ هـ الموافقة ١٢٧٣ م، ووفاته سنة ٧٢٣ هـ الموافقة ١٣٢٣ م، في فاس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
+## التواريخ
+يعلن العلام ميلاده عام 672 ه، أي 1273 م، وموته بسنة 723 ه، أي 1323 م، في فاس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.

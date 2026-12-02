@@ -2,14 +2,15 @@
 id: group/yunusiyya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/yunusiyya.md}
 ---
-## خلاصہ
-یونسیہ فقرا کا ایک گروہ ہے جو شیخ یونس بن یوسف المخارقی کی طرف منسوب ہے، اور وہ انہی کے نام سے پہچانے جاتے ہیں۔ {cite:wafayat-ayan p.256-257}
+## جائزہ
+یونسی درویشوں کا ایک فرقہ ہے، جس کا نام شیخ یونس بن یوسف المخریقی کے نام پر رکھا گیا ہے، اور انہیں ان کے نام سے جانا جاتا ہے۔ {cite:wafayat-ayan p.256-257}
 
 ## ان کے شیخ
-ابن خلکان بیان کرتے ہیں کہ یونس اپنے پیروکاروں کی نظر میں "مجذوب" تھے جن کا کوئی شیخ نہ تھا۔ وہ اس شخص کو مجذوب کہتے ہیں جس کا کوئی شیخ نہ ہو، اور ان کی مراد یہ ہے کہ وہ خیر اور نیکی کی راہ کی طرف کھینچا گیا۔ {cite:wafayat-ayan p.256-257}
+ابن خلیکان ذکر کرتے ہیں کہ ان کے پیروکاروں کی نظر میں یونس بغیر شیخ کے "مجدوب" تھا۔ انہوں نے جن لوگوں کو شیخ مجدوب نہیں کہا جاتا تھا، یعنی وہ نیکی اور راستبازی کے راستے کی طرف مائل تھے۔ {cite:wafayat-ayan p.256-257}
 
-ان کی قبر ان کے گاؤں قنیہ میں ہے، جو دارا کے علاقوں میں سے ہے، اور وہ مشہور ہے اور اس کی زیارت کی جاتی ہے۔ {cite:wafayat-ayan p.256-257}
+ان کی قبر ان کے گاؤں القانیہ میں درہ علاقے میں واقع ہے، اور یہ مشہور ہے اور دیکھنے کے لیے اچھی جگہ ہے۔ {cite:wafayat-ayan p.256-257}
 
-مزید ماخذ کی ضرورت ہے: یونس کی تاریخ اور اس گروہ کے واقعات۔
+ایک دوسرا ماخذ درکار ہے: یونس کی کہانی اور خانقاہی کہانیاں۔

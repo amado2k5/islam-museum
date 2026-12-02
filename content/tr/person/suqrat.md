@@ -2,13 +2,13 @@
 id: person/suqrat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/suqrat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/suqrat.md}
 ---
-## Özet
-Sokrates'in oğlu Sokrates, İbn el-Nadim tarafından alimler ve bilgelerin şehri olarak tanımlanan Atina şehrindendi. {cite:fihrist-ibn-al-nadim p.343}
+## Genel Bakış
+İbn el-Nadim'in alimler ve bilgeler şehri olarak tanımladığı Atina şehrinden Sphronskos'un oğlu Sokrates'in {cite:fihrist-ibn-al-nadim p.343}.
 
-## İbn el-Nadim tarafından anlatıldı
-İbn el-Nadim, onun münzevi, etkileyici ve bilge bir hatip olduğunu ve Yunanlıların onu karşı çıktığı için öldürdüğünü söyler. Artakserks'i öldüren kralın onun yoldaşlarından biri olduğu belirtilir. {cite:fihrist-ibn-al-nadim p.343}
+## İbn el-Nadim'in anlattığı gibi
+İbn el-Nadim, onun münzevi, hitabetli ve bilge biri olduğunu, Yunanlıların onu öldürdüğünü çünkü onlara karşı olduğunu söyler. İdamını emreden kralın Artakserks olduğunu ve Platon'un arkadaşlarından biri olduğunu belirtir {cite:fihrist-ibn-al-nadim p.343}.
 
-İshaq ibn Hunayn soyundan, Sokrates'in Platon'a yakın yaşadığı bildirilir. "Sokrates"in anlamının "Kahkaha Taşıyıcısı" olduğu belirtilir. {cite:fihrist-ibn-al-nadim p.343}
+İshaq ibn Hunayn'ın el yazısından, Sokrates'in Platon'un çağına yakın yaşadığı aktarılır. "Sokrates"in anlamını "çenenin taşıyıcısı" (zeki misk) olarak verdiği söylenir {cite:fihrist-ibn-al-nadim p.343}.

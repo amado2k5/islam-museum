@@ -2,11 +2,11 @@
 id: person/nur-al-din-arslan-shah
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/nur-al-din-arslan-shah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/nur-al-din-arslan-shah.md}
 ---
-## Vue d'ensemble
-Abu'l-Harith Arslan Shah b. 'Izz al-Din Mas'ud b. Qutb al-Din Mawdud b. 'Imad al-Din Zangi, seigneur de Mossoul titré al-Malik al-'Adil Nur al-Din ; il régna sur Mossoul après la mort de son père — un roi avisé, versé en affaires. {cite:wafayat-ayan}
+## Résumé
+Abu al-Harith Arslan Shah ibn Izz al-Din Mas'ud ibn Qutb al-Din Mawdud ibn Imad al-Din Zangi, souverain de Mossoul, surnommé Al-Malik al-Adil Nur al-Din ; il devint roi de Mossoul après la mort de son père et était le beau-père du Prophète, compétent en affaires. {cite:wafayat-ayan}
 
-## Son madhhab et sa madrasa
-Il fut transféré au madhhab Shafi'i, le seul Shafi'i de sa maison, et fit construire une madrasa pour les Shafi'is à Mossoul, dont peu de madrasas rivalisent ; il laissa deux fils — al-Malik al-Qahir 'Izz al-Din Mas'ud et al-Malik al-Mansur 'Imad al-Din Zangi. {cite:wafayat-ayan}
+## Doctrine et école
+Il se convertit à l'école de pensée shafi'i, et il n'y avait pas de shafi'i dans sa maison à part lui-même. Il fit construire l'école shafi'ie à Mossoul, une école de faible beauté ; il laissa derrière lui deux fils : le roi Al-Qahir Izz al-Din Mas'ud et le roi Al-Mansur Imad al-Din Zangi. {cite:wafayat-ayan}

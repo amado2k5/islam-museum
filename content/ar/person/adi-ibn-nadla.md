@@ -1,17 +1,18 @@
 ---
 id: person/adi-ibn-nadla
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/adi-ibn-nadla.md}
 ---
 ## موجز
-من بني عدي بن كعب، هاجر إلى الحبشة مع ابنه النعمان وهلك بها. {cite:ibn-hisham-saqqa 4/9}
+هاجر إلى الحبشة مع ابنه النعمان من بني عدي بن كعب وتوفي هناك. {cite:ibn-hisham-saqqa 4/9}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق في بني عدي مع عروة بن عبد العزى، وقال إنه هلك بأرض الحبشة. {cite:ibn-hisham-saqqa 4/9} وقال إن ابنه النعمان بن عدي كان معه. {cite:ibn-hisham-saqqa 4/9}
+ذكره ابن إسحاق بين بني العادي إلى جانب عروه بن عبد العزا وقال إنه مات في أراضي الحبشة. {cite:ibn-hisham-saqqa 4/9} قال إنه كان مع ابنه النعمان بن عادي. {cite:ibn-hisham-saqqa 4/9}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-adi|بني عدي بن كعب]] {cite:ibn-hisham-saqqa 4/9}
+وفقا لابن إسحاق، نسبه بني [[group/banu-adi|عدي بن كع]] b'a {cite:ibn-hisham-saqqa 4/9} يراقب طالما
 
 ## ملاحظات المصدر والتمريض
-- نسبه المطبوع ⁦(ابن نضلة بن عبد العزى)⁩ يلتقي بنسب عروة بن عبد العزى، فيكون عروة عمّه بحسب النسب، ولا يذكر النص القرابة ⁦(ص9)⁩.
+- نسبه المطبوع ⁦(ابن نظلى بن عبد العزا)⁩ يتداخل مع نسب عروة بن عبد العزا؛ وهذا يجعل عروة عمه حسب شجرة عائلته، ولا يوجد ذكر للقرابة في النص ⁦(ص. 9)⁩.

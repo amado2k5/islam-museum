@@ -1,11 +1,12 @@
 ---
 id: place/sinai-peninsula
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/sinai-peninsula.md}
 ---
 ## موجز
-عند ياقوت، «سينا» اسم موضع بالشام يضاف إليه الطور فيقال طور سيناء، وهو الجبل الذي كلّم الله فيه موسى بن عمران، وهو كثير الشجر. {cite:mujam-al-buldan-sader-1995 3 p.300} ويذكر ياقوت أن الجوهري قال إنه جبل بالشام، {cite:mujam-al-buldan-sader-1995 4 p.48} وأن عنده بليدا فتح صلحا في السنة التاسعة من الهجرة، وأن الجبل بقرب أيلة. {cite:mujam-al-buldan-sader-1995 4 p.48}
+عند مدخل ياقوت، سينا مكان شام أضيف إليه كلمة طور، لذا يسمى طور سينا، الجبل الذي تحدث عليه الله إلى موسى بن عمران؛ إنه غني بالأشجار. {cite:mujam-al-buldan-sader-1995 3 p.300} يروي ياقوت ادعاء الجوهري بأنه جبل من الشام {cite:mujam-al-buldan-sader-1995 4 p.48} ويضع جبلا بالقرب من عيلا حيث تأسست قرية بموجب معاهدة في السنة التاسعة من الهجرة. {cite:mujam-al-buldan-sader-1995 4 p.48}
 
-## التعيين
-شبه الجزيرة في السجل تعيين حديث من ويكي بيانات، ولم يرد في نص ياقوت أن الاسم يشمل شبه الجزيرة كلها، فالنص يصف الجبل والموضع.
+## التعريف
+يحدد المدخل شبه الجزيرة من خلال مدخله في ويكيداتا. يصف نص ياقوت الجبل وموقعه، وليس شبه الجزيرة بأكملها.

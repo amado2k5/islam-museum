@@ -1,13 +1,14 @@
 ---
 id: event/uhud-burial-of-martyrs
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/uhud-burial-of-martyrs.md}
 ---
-## موجز
-بعد انصراف المشركين أشرف [[person/muhammad|النبي]] على شهداء [[place/uhud|أحد]]. أمر بردّ من نُقل قتيله إلى المدينة، وأن يُدفنوا في مضاجعهم بثيابهم، بعد نزع الحديد والجلود، بلا غسل. {cite:mubarakpuri-raheeq p.281}
+## نظرة عامة
+بعد انسحاب المشركين، [[person/muhammad|النبي]] تجاوزت شهداء [[place/uhud|الأحد]]. أمر بإعادة من نقل موتاهم إلى المدينة، ودفنوا في أماكن استراحتهم بملابسهم بعد إزالة الحديد والجلد، دون غسل. {cite:mubarakpuri-raheeq p.281}
 
 ## الدفن
-كان يجمع الاثنين والثلاثة في القبر ويقدّم أكثرهم أخذاً للقرآن. ودُفن عبد الله بن عمرو بن حرام وعمرو بن الجموح في قبر واحد لمحبتهما. {cite:mubarakpuri-raheeq p.281}
+كان يضع اثنين أو ثلاثة في قبر واحد، ويضع القبر الذي يحتوي على معظم القرآن. عبد الله بن عمرو بن حرام وعمرو بن الجماعة دفنا في قبر واحد لمحبتهما لبعضهما البعض. {cite:mubarakpuri-raheeq p.281}
 
-وجدوا [[person/hanzala-ibn-abi-amir|حنظلة]] يقطر ماء، فقال النبي إن الملائكة تغسله، فسمي غسيل الملائكة. ووجدوا [[person/musab-ibn-umayr|مصعب بن عمير]] ولم يجدوا له كفناً إلا بردة. {cite:mubarakpuri-raheeq p.281}
+وجدوا [[person/hanzala-ibn-abi-amir|هانزالا]] ماء يتساقط من الماء، وقال النبي إن الملائكة كانوا يغسله، فدعى "مغسول الملائكة". وجدوا [[person/musab-ibn-umayr|مصعب بن عمير]] ولم يجد له أي كفن سوى عباءة مخططة. {cite:mubarakpuri-raheeq p.281}

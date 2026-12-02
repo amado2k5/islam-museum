@@ -2,15 +2,15 @@
 id: concept/asma-al-musawwir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-musawwir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asma-al-musawwir.md}
 ---
 
 ## Özet
-El-Musavvar: El-Musavvar: El-Musavvür, O'nu en iyi biçimde istediği gibi yaratmıştır. El-Tirmidi'de {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 13. isimdir; İbn Kayyim el-Cevziyyah, bu isimleri açıklamak için Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı eserinde bir bölüm ayırmıştır.
+El-Musavwar: El-Musavwar: O'nun iradesine göre en iyi halleriyle yaratılmış tasvir edilen. Bu, El-Tirmidi'deki Ebu Hureyre'nin hadislerinde bahsedildiği gibi, Allah'ın en güzel isimleri listesinde on üçüncü isimdir {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, Celal-Afham'da bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-İsim, 59:24 [[passage/quran-59-24|gibi ayetlerde geçer]].
+Bu isim aşağıdaki dizelerde geçer: [[passage/quran-59-24|59:24]].
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.

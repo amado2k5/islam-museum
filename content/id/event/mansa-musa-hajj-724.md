@@ -2,13 +2,14 @@
 id: event/mansa-musa-hajj-724
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mansa-musa-hajj-724.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/mansa-musa-hajj-724.md}
 ---
+
 ## Ringkasan
-Ibn Khaldun menyebutkan perjalanan [[person/mansa-musa|Mansa Musa]], raja Mali, ke Hijaz pada tahun 724 H, dalam prosesi yang mengejutkan rakyat Mesir dan Hejaz. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun, Raja Mali [[person/mansa-musa|Mansa Musa]] Mereka menyebutkan perjalanan ke Hijaz pada tahun 724 H, yang menyertai prosesi yang mengejutkan rakyat Mesir dan Hijaz. {cite:tarikh-ibn-khaldun-ibar}
 
-## Prosesi
-Musim panasnya melebihi dua belas ribu, mengenakan kubah brokat dan sutra Yaman. Ia memukau orang-orang di setiap rumah dengan sentuhan makanan dan permen, dan Mesir kemudian berbicara tentang kemurahan hatinya dan kehebatan raja Mali. {cite:tarikh-ibn-khaldun-ibar}
+## prosesi
+Selirnya berjumlah lebih dari dua belas ribu, mengenakan abaya dari sutra dan sutra Yaman. Ia memberikan hadiah makanan lezat dan permen kepada rakyat di setiap lantai, dan sejak saat itu, di Mesir, kemurahan hati dan kemuliaan raja Mali telah disebutkan. {cite:tarikh-ibn-khaldun-ibar}
 
-Ia menambahkan bahwa ia ingin membangun rumah di dasar sultannya, yang dibangun dengan baik dan beratap kapur. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun juga menjelaskan bahwa ia berniat membangun bangunan kuat di pusat kerajaannya, dihiasi dengan kapur. {cite:tarikh-ibn-khaldun-ibar}

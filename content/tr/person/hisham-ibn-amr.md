@@ -2,13 +2,13 @@
 id: person/hisham-ibn-amr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hisham-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/hisham-ibn-amr.md}
 ---
-Şövalyeliği ve aile bağlarını sürdürmesiyle tanınan soylu bir Mekkeli olan Hisham bin Amri al-Kurashi, geceleri yiyecek ve giysi taşıyan bir deve taşıyarak Ebu Talib halkına gelirdi. Halkın ağzına ulaştığında burnunu bırakır ve ona vururdu. Halk içeri girer, Banu Haşim ve Banu el-Muttalib onu alırdı. {cite:mubarakpuri-raheeq}
+## Özet
+Hisham ibn Amr Umari Quraishi, Mekke'den saygın bir adamdı, iyiliği ve aile bağlarını sürdürmesiyle tanınırdı. Geceleri, yiyecek ve giysi dolu bir demet taşıyarak Ebu Talib halkına gelir, bir vadinin ağzına ulaştığında dizgini bırakır ve ona vururdu; deve vadiye girer, Banu Haşim ve Banu Mutlab onu alırdı. {cite:mubarakpuri-raheeq}
 
-Kesinti kararının iptalinin başlıca itici gücü oldu; [[person/zuhayr-ibn-abi-umayya|Zuhayr ibn Ebi Umeyye]]'ye gitti, o da annesinin kardeşlerinden bahsetti, sonra [[person/mutim-ibn-adi|el-Mu'tamim ibn 'Adi]]'ye, sonra [[person/abu-al-bakhtari-ibn-hisham|Ebu el-Bakhtari ibn Hişam]]'a ve son olarak [[person/zamaa-ibn-al-aswad|Zum'a ibn al-Aswad'a]] gitti; ta ki onlar Hacun'da buluşup fermanı bozup antlaşmayı iptal edeceklerine söz verene kadar. {cite:mubarakpuri-raheeq}
+Boykot Dönemi'ni kıran hareketin ilk itici gücü oldu. O [[person/zuhayr-ibn-abi-umayya|Zuhair ibn Abi Umayyah]] Onlara gidip anne tarafındaki akrabalarını hatırlattı, sonra [[person/mutim-ibn-adi|Mu'taim bin Uday]], yani [[person/abu-al-bakhtari-ibn-hisham|Ebu el-Behtari bin Hişam]], yani [[person/zamaa-ibn-al-aswad|Zamaa bin Aswad]] Hatta Hagon'da buluşup antlaşmayı bozup anlaşmayı bozmaya karar verdiler. {cite:mubarakpuri-raheeq}
 
-
-## Boykot Gazetesi'nin çürütülmesinde (Al-Raheeq Al-Khatmum, s. 110)
-Geceleri gizlice vadideki Banu Haşim'e yiyecek getirirdi ve Sahifa'yi çürütme çabasını başlatan oydu, bu yüzden [[person/zuhayr-ibn-abi-umayya|Zuhayr ibn Abi Umayyah]] ([[event/nullification-of-boycott-covenant|Neqbid Sahifa]]) {cite:mubarakpuri-raheeq p.110} yanına gitti.
+## Boykot anlaşmasının ihlali hakkında (The Sealed Prisoner, sayfa 110)
+Geceleri vadilerde Banu Haşim'e gizlice yiyecek dağıttı ve antlaşmayı bozma girişimini başlatan oydu, [[person/zuhayr-ibn-abi-umayya|Zuhair ibn Abi Umayyah]] Ben ([[event/nullification-of-boycott-covenant|sözleşmeyi bozmak]]) {cite:mubarakpuri-raheeq p.110}۔

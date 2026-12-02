@@ -1,16 +1,17 @@
 ---
 id: event/muhammad-ibn-al-baith-revolt
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/muhammad-ibn-al-baith-revolt.md}
 ---
-## موجز
-مرند قرية صغيرة نزلها حلبس أبو البعيث، ثم حصّنها البعيث وابنه [[person/muhammad-ibn-al-buayth|محمد بن البعيث]]، وبنى بها قصوراً. وفي خلافة المتوكل خالف محمد، فحاربه [[person/buna-al-saghir|بنا الصغير]] مولى أمير المؤمنين حتى ظفر به. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+كانت مارند قرية صغيرة استقر فيها حلباس، والد البايث. الباث وابنه [[person/muhammad-ibn-al-buayth|محمد بن البوايث]] تحصينها وبنت فيها قصورا. في خلافة المتوكل تمرد محمد، و [[person/buna-al-saghir|بنه الصغير]]، عميل قائد المؤمنين، قاتله حتى هزمه. {cite:futuh-buldan-maarif-1407}
 
 ## النتيجة
-حمل بنا محمداً إلى سرّ من رأى، وهدم حائط [[place/marand|مرند]] وذلك القصر. {cite:futuh-buldan-maarif-1407}
+أخذ بونا محمد إلى سامراء، وهدم سور [[place/marand|ماراند]] وذلك القصر. {cite:futuh-buldan-maarif-1407}
 
 ## النسب
-يذكر المصدر أن البعيث من ولد عتيب بن عمرو بن وهب بن أفصى بن دعمي بن جديلة بن أسد بن ربيعة، ويورد قولاً آخر: عتيب بن عوف بن سنان. {cite:futuh-buldan-maarif-1407}
+يقول المصدر إن البعث كان من نسل عتيب بن عمرو بن وهب بن أفسى بن ديمي بن جديلة بن أسد بن ربيعة، ويعطي وجهة نظر أخرى: عتيب بن عوف بن سنان. {cite:futuh-buldan-maarif-1407}
 
-يحتاج إلى مصدر إضافي: لا تاريخ محدداً في البيانات.
+هناك حاجة إلى مصدر ثان: البيانات لا تعطي تاريخا محددا.

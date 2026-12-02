@@ -2,10 +2,11 @@
 id: person/koprulu-mehmed-pasha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/koprulu-mehmed-pasha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/koprulu-mehmed-pasha.md}
 ---
 ## Ringkasan
-Wazir Agung Ottoman, meninggal pada tahun 1072 H / 1661 M. {cite:dawlat-uthmaniyya-salabi p.307-308}
+Perdana menteri Ottoman, yang meninggal pada tahun 1072 H / 1661 M. {cite:dawlat-uthmaniyya-salabi p.307-308}.
 
-Al-Salabi percaya bahwa ia adalah pendiri keluarga Koprilli, dan negara tersebut didirikan pada masa pemerintahan Sultan Mehmed IV ketika Eropa membentuk Aliansi Suci Austria, Polandia, Venesia, para biarawan Malta, Paus, dan Rusia untuk melawan arus Islam. Disebutkan bahwa ia mengembalikan prestise negara dan berkontribusi dalam menangkis serangan musuh serta memperkuat negara, diikuti oleh putranya Ahmed Koprilli. {cite:dawlat-uthmaniyya-salabi p.307-308}
+## Posisi Tentara Salib
+Salabi mengatakan bahwa ia adalah pendiri dinasti Köprülü, dan bahwa dinasti tersebut mendukung kekaisaran selama masa pemerintahan Sultan Mehmed IV, ketika Eropa berusaha melawan kemajuan Islam dengan membentuk "aliansi suci dengan para biarawan Austria, Polandia, Venesia, Malta, Paus, dan Rusia." Disebutkan bahwa ia mengembalikan status kekaisaran, ikut serta dalam menangkis serangan musuh, dan memperkuat kekaisaran, serta putranya Ahmed Köprülü mengikuti jejaknya. {cite:dawlat-uthmaniyya-salabi p.307-308}.

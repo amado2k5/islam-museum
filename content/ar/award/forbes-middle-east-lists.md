@@ -1,15 +1,16 @@
 ---
 id: award/forbes-middle-east-lists
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/award/forbes-middle-east-lists.md}
 ---
 
 ## موجز
-قوائم فوربس الشرق الأوسط قوائم ترتيب سنوية تنشرها المجلة لشركات المنطقة وبنوكها، منها قائمة أعلى 30 بنكا قيمة وقائمة أكبر 100 شركة مدرجة. {cite:forbes-middle-east-lists-2025} يسجّلها المتحف ترتيبا كما نشرته المجلة، لا حكما على قيمة أي جهة.
+قوائم فوربس الشرق الأوسط هي تصنيفات سنوية تنشرها مجلة الشركات والبنوك في المنطقة، بما في ذلك أكثر 30 بنكا قيمة وأفضل 100 شركة مدرجة. {cite:forbes-middle-east-lists-2025} يسجلها المتحف كتصنيفات تنشرها المجلة، وليس كأحكام على قيمة أي شخص.
 
 ## في المتحف
-من المدرجين فيها [[listing/kfh|بيت التمويل الكويتي]]، خامسا بين البنوك وتاسعا بين الشركات المدرجة سنة 2025. {cite:forbes-middle-east-lists-2025}
+من بين هذه المدرجات [[listing/kfh|بيت تمويل الكويت]]، خامسا بين البنوك والتاسع بين الشركات المدرجة في عام 2025. {cite:forbes-middle-east-lists-2025}
 
 ## المراجع
 - فوربس الشرق الأوسط، قوائم 2025. {cite:forbes-middle-east-lists-2025}

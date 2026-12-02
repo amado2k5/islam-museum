@@ -2,10 +2,15 @@
 id: concept/bay-al-muharramat
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/bay-al-muharramat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/bay-al-muharramat.md}
 ---
-## Visión general
-En el hadiz número cuarenta y cinco de las adiciones de Ibn Rajab, se encuentra la prohibición de vender cosas prohibidas: «Dios y Su Mensajero han prohibido la venta de vino, carroña, carne de cerdo e ídolos». Lo que está prohibido comer o de lo que no se puede obtener beneficio en su forma original, está, por lo tanto, prohibido vender. Ibn Rajab extrae la extensión de la prohibición a su precio de la historia de la grasa animal de la carroña, sobre la cual el que preguntó si podía usarse para brea, aceite e iluminación, y la respuesta fue «No, está prohibido»; y de las palabras «Dios maldiga a los judíos, porque Dios les prohibió la grasa, así que la fundieron, la vendieron y se comieron su precio». La regla es que lo que está prohibido en su sustancia está prohibido en su precio, y cambiar su forma no lo hace lícito. {cite:ibn-rajab-jami-ulum-hikam} (*Jami al-ulum wal-hikam*, p. 871)
+## Resumen
+La prohibición de vender objetos prohibidos en el cuadragésimo quinto hadiz de las adiciones de Ibn Rajab: «En verdad, Alá y Su Mensajero prohibieron la venta de vino, carroña, cerdo e ídolos» — prohibiendo así la venta de lo que está prohibido comer o beneficiarse de ello tal cual. La cadena de prohibición hasta el precio queda evidenciada por la historia de las grasas de carroña, sobre la que preguntó para pintar, engrasar y ganarse la vida, y dijo: «No, está prohibido». Y en su dicho: «Dios luchó contra los judíos; en verdad, Dios les prohibió las grasas, así que las embellecieron, luego las vendieron y comieron su precio» — la regla es que lo prohibido está prohibido por su precio, y cambiar su imagen no lo permite (Jami' al-Ulum wal-Hikam, p. 871). {cite:ibn-rajab-jami-ulum-hikam}
 
-Lo que no se registra aquí requiere una fuente adicional.
+A menos que se mencione aquí, se necesita una fuente adicional.
+
+## Del libro Fundamentos de la economía islámica: Parte dos (pp. 101–200 del archivo PDF)
+El autor menciona un hadiz de Jabir: Alá y Su Mensajero prohibieron la venta de vino, carroña, cerdo e ídolos, y que las grasas de los cuerpos muertos se usan para recubrir los barcos y usarlos para bañarse. También presenta las opiniones de Ibn Hajar, Malik, Al-Shafi'i y Abu Hanifa respecto a la venta de aceite impuro. {cite:usul-iqtisad-islami-0660 p. 126} {cite:usul-iqtisad-islami-0660 p. 127}.
+
+El autor cree que el beneficio legítimo tiene un precio, y considera poco clara la afirmación de quienes impiden beneficiarse de una impureza mientras permiten su venta, y afirma que el asunto requiere una aclaración textual y racional precisa {cite:usul-iqtisad-islami-0660 p. 128} {cite:usul-iqtisad-islami-0660 p. 129}.

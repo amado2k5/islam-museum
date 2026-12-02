@@ -2,12 +2,14 @@
 id: person/janada-ibn-abi-umayya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/janada-ibn-abi-umayya.md}
 ---
-## خلاصہ
-جنادہ بن ابی امیہ الازدی، جنہیں بلاذری ان لوگوں میں شمار کرتے ہیں جن سے حدیث روایت کی گئی۔ انہوں نے ابوبکر، عمر اور معاذ بن جبل سے ملاقات کی، اور سنہ 80 ہجری میں وفات پائی۔ {cite:futuh-buldan-maarif-1407 p. 330}
+
+## جائزہ
+جندہ ابن ابی امیہ الازدی، جن کا ذکر البلدھوری نے ان لوگوں میں کیا جن کی احادیث منتقل ہوئیں۔ انہوں نے ابو بکر، عمر اور معاذ ابن جبل سے ملاقات کی اور 80 ہجری میں وفات پائی۔ {cite:futuh-buldan-maarif-1407 p. 330}
 
 ## فتوحات
-معاویہ نے انہیں رودس بھیجا، جسے انہوں نے سنہ 53 ہجری میں طاقت سے فتح کیا اور وہاں مسلمانوں کی ایک جماعت کو آباد کیا۔ پھر سنہ 54 ہجری میں ارواد فتح کیا، اور اقریطش پر حملہ کیا۔ معاویہ کی وفات کے بعد یزید نے انہیں لکھا کہ رودس کا قلعہ گرا کر واپس آ جائیں۔ {cite:futuh-buldan-maarif-1407}
+معاویہ نے اسے رودس بھیجا، جہاں اس نے 53 ہجری میں فتح کی، اور وہ مسلمانوں کے ایک گروہ کے ساتھ آباد ہوا۔ اس کے بعد اس نے 54 ہجری میں ارواد پر قبضہ کیا اور کریٹ کو لوٹا۔ جب معاویہ فوت ہوا، یزید نے اسے خط لکھا کہ وہ رودس کا قلعہ گرا دے اور واپس جائے۔ {cite:futuh-buldan-maarif-1407}
 
-دیکھیں [[event/conquest-of-rhodes|فتح رودس]]، [[event/conquest-of-arwad|فتح ارواد]] اور [[event/conquest-of-iqritish|اقریطش پر حملہ]]۔
+دیکھیں [[event/conquest-of-rhodes|روڈز پر حملہ]], [[event/conquest-of-arwad|ارواد پر حملہ]] y [[event/conquest-of-iqritish|کریٹ میں دراندازی]].

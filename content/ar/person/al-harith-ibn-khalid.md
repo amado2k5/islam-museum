@@ -1,17 +1,18 @@
 ---
 id: person/al-harith-ibn-khalid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/al-harith-ibn-khalid.md}
 ---
 ## موجز
-صحابي من بني تيم بن مرة، هاجر إلى الحبشة مع امرأته ريطة وقدم في السفينتين. {cite:ibn-hisham-saqqa 4/5}
+رفيق بني تيم بن مررى؛ هاجر إلى الحبشة مع زوجته ريتا ووصل على كلتا السفينتين. {cite:ibn-hisham-saqqa 4/5}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق من بني تيم، ومعه امرأته ريطة بنت الحارث بن جبيلة. {cite:ibn-hisham-saqqa 4/5} وسمّى ابنه موسى بن الحارث بن خالد بن صخر بن عامر في الهالكين من الأبناء. {cite:ibn-hisham-saqqa 4/10}
+يذكره ابن إسحاق من بين بني تيم، مع زوجته ريتا بنت الحارث بن جبيلة. {cite:ibn-hisham-saqqa 4/5} وسم ابنه موسى بن الحارث بن خالد بن صخر بن أمير من بين الأطفال الذين لقوا حتفهم. {cite:ibn-hisham-saqqa 4/10}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-tahm|بني تيم بن مرة]] {cite:ibn-hisham-saqqa 4/5}
+وفقا لابن إسحاق، ينتمي إلى [[group/banu-tahm|بني تيم بن مرى]] {cite:ibn-hisham-saqqa 4/5}
 
 ## ملاحظات المصدر والتمريض
-- تعارض في الكتاب: ذُكرت ريطة في ص5 أنها «هلكت بأرض الحبشة»، وفي ص11 أنها «هلكت بالطريق»؛ انظر ريطة.
+- هناك تناقض في الكتاب: في الصفحة 5 يقول إن رايتا "هلك في أرض الحبشة" وفي الصفحة 11 يقول إنه "هلك في الطريق"؛ انظر رايتا.

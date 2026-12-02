@@ -1,14 +1,15 @@
 ---
 id: person/gennadios-scolarios
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/gennadios-scolarios.md}
 ---
-## موجز
-أجناديوس، البطريرك الذي انتخبه نصارى القسطنطينية بعد الفتح على رواية الصلابي.
+## نظرة عامة
+جيناديوس، مسيحيي البطريرك القسطنطينية الذين انتخبوا بعد الفتح، حسب رواية السلبي.
 
 ## تنصيبه
-يذكر الكتاب أن [[person/mehmed-ii|الفاتح]] اجتمع بالأساقفة وطمأنهم إلى المحافظة على عقائدهم وشرائعهم وبيوت عبادتهم، وأمرهم بتنصيب بطريرك جديد فانتخبوا أجناديوس {cite:dawlat-uthmaniyya-salabi p. 111}.
+يقول الكتاب إن محمد الثاني التقى بالأساقفة، وأكد لهم أن عقائدهم وقوانينهم وبيوت عبادتهم ستبقى محفوظة، وأمر بتعيين بطريرك جديد — حيث انتخبوا جيناديوس {cite:dawlat-uthmaniyya-salabi p. 111}.
 
 ## لقاء السلطان
-توجه في موكب حافل من الأساقفة إلى مقر السلطان فاستقبله بحفاوة وتناول معه الطعام وتحدثا في موضوعات دينية وسياسية واجتماعية، وخرج وقد تغيرت فكرته عن السلاطين العثمانيين والمسلمين — على ما يصوره الكتاب {cite:dawlat-uthmaniyya-salabi p. 112}.
+جاء في موكب رسمي من الأساقفة إلى مقر السلطان، واستقبل بشرف كبير، وتناول معه العشاء وتحدث عن الأمور الدينية والسياسية والاجتماعية — وغادر، كما يصور الكتاب، نظرته إلى السلاطين العثمانيين والمسلمين تغيرت تماما {cite:dawlat-uthmaniyya-salabi p. 112}.

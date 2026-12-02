@@ -2,17 +2,17 @@
 id: person/ramla-bint-abi-awf
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ramla-bint-abi-awf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ramla-bint-abi-awf.md}
 ---
 ## Resumen
-De Banu Sahm, esposa de al-Muttalib ibn Azhar al-Zuhri; emigró a Abisinia y allí dio a luz a su hijo Abdullah. {cite:ibn-hisham-saqqa 4/7}
+De Banu Sahm, esposa de Al-Muttalib ibn Azhar Al-Zuhri; ella emigró a Abisinia y allí dio a luz a su hijo Abdullah. {cite:ibn-hisham-saqqa 4/7}
 
-## En el capítulo sobre los emigrantes abisinios
-Ibn Ishaq la nombra esposa de al-Muttalib ibn Azhar al-Zuhri, y la relaciona con Abu Awf ibn Dubayra ibn Sa'id ibn Sa'd ibn Sahm. {cite:ibn-hisham-saqqa 4/7} La incluye entre las mujeres emigrantes a Abisinia de Banu Sahm. {cite:ibn-hisham-saqqa 4/11}
+## En el capítulo de emigrantes abisinios
+Ibn Ishaq se refirió a ella como la mujer Al-Muttalib ibn Azhar al-Zuhri y la vinculó con Abu Awf ibn Dhubayrah ibn Sa'id ibn Sa'd ibn Sahm. {cite:ibn-hisham-saqqa 4/7} Lo considera uno de los inmigrantes abisinios procedentes de Banu Sahm. {cite:ibn-hisham-saqqa 4/11}
 
 ## Tribu
-Según Ibn Ishaq, ella pertenece a [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/7}.
+Según Ibn Ishaq, está asociado con [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/7}
 
-## Notas de la fuente y marcadores de duda
-- Su linaje es Sahmi y su esposo Zuhri; aparece en la lista de mujeres bajo Banu Sahm (pág. 11).
+## Notas de origen y marcadores de duda
+- Su linaje es Sahmi y su marido Zuhri; aparece en la narrativa de las mujeres bajo Bani Sahm (p.11).

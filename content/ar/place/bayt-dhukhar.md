@@ -1,11 +1,12 @@
 ---
 id: place/bayt-dhukhar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/bayt-dhukhar.md}
 ---
-## موجز
-بيت ذخار جبل ذكره الكتاب في خبر عام 288هـ: وكان [[person/al-hadi-yahya-al-rassi|الهادي]] قد صعد جبل بيت ذخار، واستخلف على شبام محمد بن عباد، فدخل المخالفون شبام فقُتل ابن عباد {cite:sira-hadi-ila-al-haqq p.19}.
+## نظرة عامة
+بيت دهخار هو جبل ذكر في رواية عام 288 ه. [[person/al-hadi-yahya-al-rassi|الهادي]] صعد جبل بيت ظهر وترك محمد بن عباد نائبا له في شيبام، ودخل المعارضون شيبام وقتلوا ابن عباد. {cite:sira-hadi-ila-al-haqq p.19}
 
-## التعريف بالموضع
-يقول محقق الكتاب في الحاشية إنه لم يجد الاسم فيما وقف عليه من كتب الجغرافيين العرب، وإن نصاً في «البرق اليماني» يشعر بأنه قريب من شبام، وإن الهمداني في «صفة جزيرة العرب» يذكر أن جبل ذخار جبل كبير في وادي مور {cite:sira-hadi-ila-al-haqq p.19}. وتعيين الموضع على الخريطة يحتاج إلى مرجع آخر.
+## تحديد المكان
+في حاشية هامشية يقول المحرر إنه لم يجد الاسم في الجغرافيين العرب الذين استشارهم، وأن فقرة في البرق اليماني تشير إلى أنها قريبة من الشيبام، وأن الحمداني، في صفة جزيرة العرب، يقول إن جبل ظهر جبل كبير في وادي ماور. {cite:sira-hadi-ila-al-haqq p.19} إصلاحها على الخريطة تحتاج إلى مرجع آخر.

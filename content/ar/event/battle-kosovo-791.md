@@ -1,13 +1,14 @@
 ---
 id: event/battle-kosovo-791
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-kosovo-791.md}
 ---
-## موجز
-وصل السلطان [[person/murad-i-uthmani|مراد الأول]] بجيوشه إلى كوسوفو في البلقان، فنشب القتال وانتهى بانتصار المسلمين. {cite:dawlat-uthmaniyya-salabi p.60-61}
+## نظرة عامة
+سلطان [[person/murad-i-uthmani|مراد الأول]] وصل مع جيوشه إلى كوسوفو في البلقان. اندلعت المعارك وانتهت بانتصار للمسلمين. {cite:dawlat-uthmaniyya-salabi p.60-61}
 
 ## بعد المعركة
-يروي الصلابي أن السلطان خرج يتفقد ساحة المعركة ويدعو للقتلى ويطمئن على الجرحى. فقام جندي صربي كان قد تظاهر بالموت، وزعم أنه يريد إعلان إسلامه، ثم طعن السلطان بخنجر مسموم. {cite:dawlat-uthmaniyya-salabi p.60-61}
+يروي السلبي أن السلطان خرج لتفقد ساحة المعركة، يصلي من أجل الموتى ويطمئن الجرحى. قام جندي صربي تظاهر بالموت وادعى أنه يريد إعلان اعتناقه الإسلام، ثم طعن السلطان بخنجر مسموم. {cite:dawlat-uthmaniyya-salabi p.60-61}
 
-توفي السلطان في ١٥ شعبان سنة ٧٩١هـ وهو في الخامسة والستين، ومن وصاياه الأخيرة طاعة ابنه يزيد وترك تعذيب الأسرى. التاريخ الميلادي مشتق ولم يرد في المصدر. {cite:dawlat-uthmaniyya-salabi p.60-61} يحتاج إلى مصدر إضافي لتأكيد التاريخ.
+توفي السلطان في 15 شعبان 791 ه عن عمر يناهز خمسة وستين. من بين آخر تعليماته طاعة ابنه يزيد والتخلي عن تعذيب الأسرى. التاريخ الغريغوري مشتق ولا يظهر في المصدر. هناك حاجة إلى مصدر إضافي لتأكيد التاريخ. {cite:dawlat-uthmaniyya-salabi p.60-61}

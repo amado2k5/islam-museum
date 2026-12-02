@@ -2,12 +2,13 @@
 id: person/aq-sunqur-bursuqi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/aq-sunqur-bursuqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/aq-sunqur-bursuqi.md}
 ---
-## Özet
-Musul Emiri ve Selçuklu Sultan Mahmud'un komutanlarından biri olan Aq Sunqur al-Barsuqi. Haçlı cihadına katıldı. 520 Hicri / 1126 yılında Musul Büyük Camii'nde namaz kılırken Batiniyler tarafından öldürüldü. {cite:dawlat-uthmaniyya-salabi p. 35}
+## Genel Bakış
+Musul'un efendisi ve Selçuklu Sultanı Mahmud'un komutanlarından biri olan Aq Sunqur al-Barsuqi. Haçlılara karşı cihada katıldı. 520 Hicri (1126 M.S.) yılında, Musul Büyük Camii'nde namaz kılırken el-Batini tarafından suikaste uğradı. {cite:dawlat-uthmaniyya-salabi p.35}
 
-El-Sallabi, İbn el-Atir'in onu iyi bir Türk Memlük, alimleri ve doğru insanları seven ve belirlenen zamanlarda namaz kıldığı şeklinde tanımlar. {cite:dawlat-uthmaniyya-salabi p. 35}
+El-Nasabi, İbn el-Athir'in kendisine verdiği tanımı alimleri ve doğru insanları seven doğru bir Türk Memlükü olarak aktarır ve programına duaları da eklemiştir. {cite:dawlat-uthmaniyya-salabi p.35}
 
-Ek bir kaynak gerekir: Hicri takviminden türetilen Gregoryen yıl.
+## Araştırmacılar İçin Notlar
+- Gregoryen yıl, İslami (Hicri) yılından türemiştir ve ek bir kaynak gerektirir.

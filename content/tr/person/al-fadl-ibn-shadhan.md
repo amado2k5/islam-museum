@@ -2,11 +2,11 @@
 id: person/al-fadl-ibn-shadhan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-fadl-ibn-shadhan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-fadl-ibn-shadhan.md}
 ---
 ## Genel Bakış
-El-Fadl ibn Şadhan bin El-Halil, Ebu Muhammed el-Azdi el-Naysaburi, İmam Şii hukukçuları arasında, yani İmam Şiilerden gelen bir teoloji âlimiydi. 260 Hicri'de, yani 874 M.S.'de öldü ve el-Zerkali doğum yılını {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149} belirtmemiştir.
+Bu bir İmam ve bir Şii, bir alimdir. Kayıt, el-Zerkali tarafından belirtilen şekilde geçmektedir: El-Fadl ibn Şadhan ibn el-Halil, Ebu Muhammed el-Azdi el-Nesaburi, bir ilahiyatçı ve İmamiyiye'nin hukukçularından biri; 260 Hicri / 874 yılında ölmüştür ve doğum yılı belirtilmemiştir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}.
 
 ## Eserleri
-El-Zerkali, "İbn Kerem'in Çürütmesi", "İnanç", "İslam'ın Sınavı", "İkili Argümanın Çürütülmesi", "Aşırılıkçıların Çürütmesi", "Tek Tanrıcılık" ve "Batiniyye ve Karmatların Reddi" {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149} dahil olmak üzere yaklaşık 180 kitap yazdığını belirtmiştir.
+El-Zerkali, "El-Ridha ala İbn Kerem," "El-İman," "İslam Mesleği", "El-Rida 'ala el-Damgha el-Tanvaniyya", "El-Ridha 'ala el-Ghalaat," "Tevhid" ve "El-Rida 'ala el-Abtiniya ve el-Qurmiyye" dahil olmak üzere yaklaşık 180 kitabı olduğunu söylüyor. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}.

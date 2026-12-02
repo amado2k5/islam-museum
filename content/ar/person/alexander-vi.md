@@ -1,11 +1,12 @@
 ---
 id: person/alexander-vi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/alexander-vi.md}
 ---
 ## موجز
-إسكندر السادس، بابا روما بعد [[person/innocent-viii|إينوسنت الثامن]]، في عهد [[person/bayazid-ii|بايزيد الثاني]] {cite:dawlat-uthmaniyya-salabi p. 164}.
+الثامن. من إنوسنت [[person/innocent-viii|ثم البابا ألكسندر السادس]], [[person/bayazid-ii|بايزيد الثاني]] خلال الفترة {cite:dawlat-uthmaniyya-salabi p. 164}.
 
-## موت جم والحلف
-ينقل الصلابي أن الأمير [[person/jem-sultan|جم]] انتقل إلى حبس إسكندر السادس بعد موت سلفه فلم يُبق عليه كثيراً حيث قُتل، واتهمت كتب التاريخ في ذلك بايزيد الثاني الذي تخلص من خطر أخيه — وهو اتهام ينقله الكتاب عن المؤرخين لا يقرره بنفسه {cite:dawlat-uthmaniyya-salabi p. 164}. ويذكر أن إسكندر السادس أقام بناءً على طلب البنادقة حلفاً ضد العثمانيين ضم فرنسا وإسبانيا بعد استيلاء العثمانيين على لبانتو {cite:dawlat-uthmaniyya-salabi p. 173}.
+## لقد جاء الموت والتحالف
+السلبي، الأمير [[person/jem-sultan|سلف جيم]] يذكر أنه بعد وفاته، سجن على يد الإسكندر السادس ولم يبق طويلا عندما قتل. تتهم كتب التاريخ بايزيد الثاني بالقضاء على خطر أخيه—ويذكر المؤرخون أن الكتاب لا يثبت وجوده بهذا الاتهام {cite:dawlat-uthmaniyya-salabi p. 164}. يذكر أن ألكسندر السادس، بناء على طلب الفينيسيين، شكل تحالفا ضد العثمانيين بضم فرنسا وإسبانيا بعد أن أسر العثمانيون شعب البانتو {cite:dawlat-uthmaniyya-salabi p. 173}.

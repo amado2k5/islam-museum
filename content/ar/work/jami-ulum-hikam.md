@@ -1,13 +1,14 @@
 ---
 id: work/jami-ulum-hikam
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/jami-ulum-hikam.md}
 ---
-## موجز
-شرح لابن رجب الحنبلي ⁦(ت 795هـ)⁩ على خمسين حديثاً من جوامع الكلم، سمّاه «جامع العلوم والحكم في شرح خمسين حديثاً من جوامع الكلم». وهو شرح على [[work/arbaun-nawawi|أربعين النووي]]، وللمؤلف: [[person/ibn-rajab|ابن رجب]]. {cite:ibn-rajab-jami-ulum-hikam}
+## نظرة عامة
+تعليق من [[person/ibn-rajab|ابن رجب الحنبلي]] ⁦(تفي 795 ه)⁩ على خمسين حديثا من الكلام الشامل، بعنوان "جامع العلوم والحكمة: شرح خمسين حديثا من الجامعة". وهو شرح على [[work/arbaun-nawawi|الأربعون حديث النواوي]]. {cite:ibn-rajab-jami-ulum-hikam}
 
-## بنية الكتاب
-أملى ابن الصلاح ستة وعشرين حديثاً في مجلس «الأحاديث الكلية». وزاد عليها النووي حتى تمت اثنين وأربعين في «الأربعين». وألحق ابن رجب ثمانية أحاديث فكملت خمسين. {cite:ibn-rajab-jami-ulum-hikam}
+## هيكل الكتاب
+كتب ابن صلاح ستة وعشرين حديثا في جلسته عن "الحديث الكليي". أضاف النواوي إليها حتى بلغوا اثنين وأربعين في "الأربع". وأضاف ابن رجب ثمانية أحاديث، فبلغ المجموع خمسين. {cite:ibn-rajab-jami-ulum-hikam}
 
-ويقول ابن رجب إنه لا يتقيد بألفاظ النووي في تراجم الرواة ولا في العزو إلى الكتب. وذلك في مقدمة المؤلف ص 26–28. {cite:ibn-rajab-jami-ulum-hikam}
+يقول ابن رجب إنه في مدخلاته الذاتية وفي مراجعاته إلى الكتب، لا يقيد بصياغة النواوي. هذا موجود في مقدمة المؤلف، الصفحات 26–28. {cite:ibn-rajab-jami-ulum-hikam}

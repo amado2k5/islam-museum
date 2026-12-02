@@ -1,12 +1,12 @@
 ---
 id: practice/walima
 lang: es
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/practice/walima.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-es-2026-12-01, source: content/ar/practice/walima.md}
 ---
 ## Visión general
-El walima es comida preparada para una ocasión, especialmente el banquete de bodas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
+Un banquete es un plato preparado para ocasiones específicas, especialmente un banquete de boda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
 
-## Sentencia
-La mayoría la considera sunna, no obligatoria — si fuera obligatoria se exigiría de los vivos y de la finca como otras cuotas; una opinión shafií, una visión malini y un informe de Ahmad citado por Ibn 'Aqil lo consideran obligatorio, sobre el informe de 'Abd al-Rahman b. 'Awf: el Profeta vio el rastro amarillo en él, dijo: "Me casé con una mujer ansari" y le dijo: "Dad un banquete, aunque sea con una oveja." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
+## Decisión
+La mayoría la considera una sunnah, no obligatoria — y si fuera obligatoria, sería exigida a los barrios y distritos como otros derechos; un punto de vista shafií, un punto de vista mequí y un informe de Ahmad citado por Ibn Aqil que lo hace obligatorio, basado en la narración de Abd al-Rahman ibn Awf: El Profeta vio una marca amarilla en él y dijo: "Me casé con una mujer Ansar", y le dijo: "Se celebrará un banquete aunque sea con solo una oveja." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}

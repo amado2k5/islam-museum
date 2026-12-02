@@ -1,14 +1,15 @@
 ---
 id: person/muhammad-ii-mutawakkil-saadi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ii-mutawakkil-saadi.md}
 ---
 ## موجز
-ابن عبد الله الغالب السعدي؛ آخر منازعي عمه عبد الملك على العرش {cite:dawlat-uthmaniyya-salabi p. 258-265}.
+ابن عبد الله الغالب؛ آخر منافس لعمه عبد الملك على العرش {cite:dawlat-uthmaniyya-salabi p. 258-265}.
 
-## تبعية المسيحيين
-تابع خطة أبيه في مسالمة الدول المسيحية وعقد اتفاقاً تجارياً مع إنجلترا، ثم تعاهد مع [[person/sebastian-i-portugal|سبستيان]] على التنازل عن جميع شواطئ المغرب مقابل طرد عمه، فأقام في سبته أربعة أشهر ورافق الحملة البرتغالية ببضع مئات {cite:dawlat-uthmaniyya-salabi p. 258-260}.
+## الاعتماد المسيحي
+مواصلا سياسة والده المؤيدة للمسيحية، وقع معاهدة تجارية مع إنجلترا، ثم تعهد بكامل ساحل المغرب [[person/sebastian-i-portugal|سيباستيان]] لطرد عمه؛ أقام أربعة أشهر في سبتة وانضم إلى الغزو مع بضع مئات من الرجال {cite:dawlat-uthmaniyya-salabi p. 258-260}.
 
-## رسالة العلماء والنهاية
-كتب لأهل المغرب يستنصرهم بالنصارى فردّ عليه علماء المغرب رسالة تفضح استعانته بالكفار على المسلمين؛ وغرق في نهر وادي المخازن يوم الموقعة {cite:dawlat-uthmaniyya-salabi p. 261-265}.
+## إجابة العلماء والنهاية
+كتب يحشد شعب المغرب إلى المسيحيين؛ رد العلماء كشف عن تجنيده للكفار ضد المسلمين. غرق في نهر وادي المخازين يوم المعركة {cite:dawlat-uthmaniyya-salabi p. 261-265}.

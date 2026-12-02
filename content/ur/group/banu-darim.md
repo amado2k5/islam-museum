@@ -2,10 +2,11 @@
 id: group/banu-darim
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/banu-darim.md}
 ---
-## خلاصہ
-یہ [[group/banu-tamim|بنو تمیم]] کی ایک شاخ ہے جس کا نسب ابن ہشام نے یوں بیان کیا ہے: دارم بن مالک بن حنظلہ بن مالک بن زید مناۃ بن تمیم۔ {cite:ibn-hisham-saqqa 4/206}
+## جائزہ
+شاخ [[group/banu-tamim|بنی تمیم]]، جیسا کہ ابن ہشام نسب دیتے ہیں: دارم ابن ملک ابن حناللہ ابن ملک بن زید منات ابن تمیم۔ {cite:ibn-hisham-saqqa 4/206}
 
-## ابن ہشام کی سیرت میں
-بنو دارم میں سے [[person/utarid-ibn-hajib|عطارد بن حاجب]]، [[person/al-aqra-ibn-habis|الاقرع بن حابس]] اور [[person/al-hutat-ibn-yazid|الحتات بن یزید]] [[event/delegation-of-banu-tamim|بنو تمیم کے وفد]] میں تھے۔ {cite:ibn-hisham-saqqa 4/206} {cite:ibn-hisham-saqqa 4/207} زبرقان سے منسوب اشعار میں ہے کہ حجاز کی سرزمین میں دارم جیسا کوئی نہیں، اور محققین اس پر تبصرہ کرتے ہیں کہ دارم بنو تمیم میں سے ہیں۔ {cite:ibn-hisham-saqqa 4/211} حسان نے اپنے جواب میں ان سے خطاب کیا: «بنی دارم فخر نہ کرو»۔ {cite:ibn-hisham-saqqa 4/212} محققین ایک اور مقام پر ذکر کرتے ہیں کہ حتات بنو مجاشع سے ہیں، اور بنو مجاشع دارم میں سے ہیں۔ {cite:ibn-hisham-saqqa 4/206}
+## ابن ہشام کی سوانح حیات میں
+وہ بنی ڈریم سے آیا تھا [[person/utarid-ibn-hajib|عترید بن حاجب]], [[person/al-aqra-ibn-habis|العقراء بن حبس]] و [[person/al-hutat-ibn-yazid|الحاتات بن یزید]] میں [[event/delegation-of-banu-tamim|بنی تمیم کی وفد]]. {cite:ibn-hisham-saqqa 4/206} {cite:ibn-hisham-saqqa 4/207} زبریقان کی نقل کردہ آیات میں یہ دعویٰ کیا گیا ہے کہ حجاز کی سرزمین میں دریم جیسا کوئی وجود نہیں؛ مدیران نے نوٹ کیا ہے کہ دارم بنو تمیم سے تعلق رکھتے ہیں۔ {cite:ibn-hisham-saqqa 4/211} جواب میں، حسن نے ان سے مخاطب ہوتے ہوئے کہا: "بنی دارم، بڑائی مت کرو۔" {cite:ibn-hisham-saqqa 4/212} دیگر جگہوں پر مدیران کا ذکر ہے کہ الحطاتہ بنو مجشی سے تعلق رکھتے تھے، جو داریم سے تعلق رکھتے تھے۔ {cite:ibn-hisham-saqqa 4/206}

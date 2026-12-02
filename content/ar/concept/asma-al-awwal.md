@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-awwal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/concept/asma-al-awwal.md}
 ---
 
 ## موجز
-الأول: الأول الذي ليس قبله شيء. وهو الاسم رقم 73 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+الأول: الأول، الذي لا يسبقه شيء. هذا هو الاسم الثالث والسبعون في قائمة أجمل أسماء الله، كما ورد في حديث أبو هريرة عن الترمذي {cite:jami-al-tirmidhi}; يكرس ابن قيم الجوزية فصلا لشرح هذه الأسماء في جلال الأفهام {cite:jala-afham-ibn-qayyim}.
 
 ## في القرآن
-ورد الاسم في آيات، منها: [[passage/quran-50-15|50:15]]، [[passage/quran-57-3|57:3]].
+يظهر هذا الاسم في أبيات، بما في ذلك: [[passage/quran-50-15|50:15]], [[passage/quran-57-3|57:3]].
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}؛ ومن الروايات التي ورد فيها الاسم: [[passage/muwatta-1-174|1.174]].
+وروا في حديث أبي حريرة: "الله له تسعة وتسعون اسما، مئة ما عدا واحد؛ ومن يذكرها يدخل الجنة." {cite:sahih-muslim}. من بين الروايات التي تحتوي على هذا الاسم: [[passage/muwatta-1-174|1.174]].

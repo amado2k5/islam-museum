@@ -1,18 +1,19 @@
 ---
 id: person/nizar-ibn-maadd
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/nizar-ibn-maadd.md}
 ---
 
-## موجز
-نزار بن [[person/maadd-ibn-adnan|معد]] بن [[person/adnan|عدنان]]؛ تفرقت بطون معد من ولده نزار، وقيل لم يكن لمعد ولد غيره، وكان لنزار أربعة أولاد تشعبت منهم أربع قبائل عظيمة: [[group/iyad|إياد]] و[[group/anmar-ibn-nizar|أنمار]] و[[group/rabia-ibn-nizar|ربيعة]] و[[group/mudar-ibn-nizar|مضر]] {cite:mubarakpuri-raheeq p.20} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}.
+## نظرة عامة
+نزار بن [[person/maadd-ibn-adnan|ماد]] ابن [[person/adnan|عدنان]]. امتدت فروع معاد من ابنه نزار. يقول البعض إن ماد لم يكن له ابن آخر. كان لدى نزار أربعة أبناء، تفرعت منهم أربعة قبائل عظيمة: [[group/iyad|إياد]], [[group/anmar-ibn-nizar|أنمار]], [[group/rabia-ibn-nizar|ربيعة]] و [[group/mudar-ibn-nizar|مدار]] {cite:mubarakpuri-raheeq p.20} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}.
 
-## أولاده
-ربيعة ومضر هما اللذان كثرت بطونهما واتسعت أفخاذهما {cite:mubarakpuri-raheeq p.20}. وأمه في رواية الرحيق معانة بنت جرشم بن جلهمة الجرهمي، تزوجها معد لما رجع إلى مكة بعد انكشاف ضغط بختنصر {cite:mubarakpuri-raheeq p.28} {cite:rahma-lil-alamin 2/48}.
+## أبناؤه
+ربعة ومدار هما الاثنان اللذان نمت فروعهما كثيرا وانتشرت عشيرتهما على نطاق واسع {cite:mubarakpuri-raheeq p.20}. في رواية الرحيق، كانت والدته معانى بنت جرهم بن جلهمة الجرحمي، التي تزوجها معاد عندما عاد إلى مكة بعد انكشاف ضغط نبوخذ نصر {cite:mubarakpuri-raheeq p.28} {cite:rahma-lil-alamin 2/48}.
 
 ## ما لم يُذكر هنا
-قصة قسمة نزار ميراثه بين بنيه عند المسعودي مذكورة في بيانات هذا المدخل.
+قصة تقسيم نزار لميراثه بين أبنائه، كما يرويها المسعودي، مسجلة في بيانات هذا الدخل.
 
-## للزوار الصغار
-نزار ابن معد؛ أولاده الأربعة صاروا أربع قبائل كبيرة، أشهرها مضر وربيعة.
+## للزوار الشباب
+كان نزار ابن معاد. أصبح أبناؤه الأربعة أربع قبائل عظيمة، أشهرها مدار وربيعة.

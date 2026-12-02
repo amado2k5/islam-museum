@@ -1,13 +1,14 @@
 ---
 id: place/cartagena
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/cartagena.md}
 ---
 ## Overview
-Cartagena: a coastal city in eastern Spain. Ibn Jubayr mentioned it on his way to Granada. {cite:geonames-gazetteer}
+Cartagena: a coastal city in eastern Spain. Ibn Jubayr mentioned it during his trip to Granada. {cite:geonames-gazetteer}
 
-An additional source is needed for the journey itself.
+An additional source is needed for the trip itself.
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute holds this place as record no. 2365651, typed as an archaeological site and a populated place, under the preferred name «Cartagena (Municipio)»; its parent in the hierarchy is «Murcia (Comunidad autónoma, Provincia)». Among its recorded names are «Carthago Nova», «Carthagène». {cite:idai-gazetteer 2365651}
+The iDAI directory of the German Archaeological Institute lists this place under number 2365651, classifying it as an archaeological site and inhabited place, under the preferred name "Cartagena (Municipio)"; its relative authority is "Murcia (Comunidad autónoma, Provincia)". Among its recorded names are "Carthago Nova" and "Cartagena". {cite:idai-gazetteer 2365651}

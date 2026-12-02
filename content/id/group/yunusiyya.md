@@ -2,15 +2,15 @@
 id: group/yunusiyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/group/yunusiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/group/yunusiyya.md}
 ---
-## Ringkasan
-Al-Younisiyah adalah kelompok orang miskin, dinamai menurut Sheikh Yunus bin Yusuf Al-Mukhariqi, dan mereka dikenal olehnya. {cite:wafayat-ayan p.256-257}
+## Ikhtisar
+Yunusis adalah sekte para dervish, dinamai menurut Sheikh Yunus bin Yusuf Al-Mukhariqi, dan dikenal dengan namanya. {cite:wafayat-ayan p.256-257}
 
 ## Sheikh mereka
-Ibn Khallikan menyebutkan bahwa Yunus dianggap oleh para sahabatnya tertarik tanpa sheikh. Mereka menyebut seseorang tanpa sheikh 'Majdhub,' yang berarti ia tertarik pada jalan kebaikan dan kebenaran. {cite:wafayat-ayan p.256-257}
+Ibn Khallikan menyebutkan bahwa di mata para pengikutnya, Yunus adalah "Majdub" tanpa sheikh. Mereka menyebut mereka yang tidak memiliki Sheikh Majdub, artinya ia tertarik pada jalan kebaikan dan kebenaran. {cite:wafayat-ayan p.256-257}
 
-Makamnya berada di desanya Qeniya, bagian dari Dara, dan ia terkenal serta sering dikunjungi. {cite:wafayat-ayan p.256-257}
+Makamnya terletak di desanya Al-Qaniya di daerah Durra, dan tempat ini terkenal serta tempat yang bagus untuk dikunjungi. {cite:wafayat-ayan p.256-257}
 
-Butuh sumber tambahan: Sejarah Berita Yunus dan Ta'ifa.
+Sumber kedua diperlukan: kisah Yunus dan narasi monastik.

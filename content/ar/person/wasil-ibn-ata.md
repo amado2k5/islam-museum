@@ -1,18 +1,18 @@
 ---
 id: person/wasil-ibn-ata
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/wasil-ibn-ata.md}
 ---
+## نظرة عامة
+وسيل بن عطا الغزل، أبو حذيفة، شيخ المعتزلة. يذكر المسعودي أنه كان مؤلف وجهة نظر الموقف الوسيط بين المنصبين، وأن المعتزلة سميت على هذا العقيدة {cite:muruj-al-dhahab p.208}.
 
-## موجز
-واصل بن عطاء الغزال، أبو حذيفة، شيخ المعتزلة. يذكر المسعودي أنه صاحب القول بالمنزلة بين المنزلتين، وبهذا الباب سميت المعتزلة. {cite:muruj-al-dhahab p.208}
-
-## الوفاة والمولد
-يذكر المسعودي أنه مات سنة 131هـ. {cite:muruj-al-dhahab p.208} وفي تكملة الفهرست أنه ولد سنة 80هـ بالمدينة وتوفي سنة 131. {cite:fihrist-ibn-al-nadim p.525}
+## الوفاة والميلاد
+يذكر المسعودي أنه توفي في عام 131 ه. يقول الملحق في الكتاب المقدس إنه ولد في عام 80 ه في المدينة وتوفي عام 131 {cite:muruj-al-dhahab p.208} {cite:fihrist-ibn-al-nadim p.525}.
 
 ## عمرو بن عبيد
-ينقل الفهرست أنه كان طويل العنق، فعابه عمرو بن عبيد. فرد عليه واصل بأن من عاب الصنعة فقد عاب الصانع. فاسترجع عمرو وقال إنه لا يعود إلى مثلها. {cite:fihrist-ibn-al-nadim p.525}
+يذكر الفهريست أنه كان له عنق طويل، وانتقده عمرو بن عبيد على ذلك. رد وسيل بأن من ينتقد الحرفة ينتقد الحرفي. طلب عمرو المغفرة وقال إنه لن يعود إلى مثل ذلك {cite:fihrist-ibn-al-nadim p.525}.
 
-## مصنفاته
-من عناوين مصنفاته في الفهرست: أصناف المرجئة، والتوبة، والمنزلة بين المنزلتين، ومعاني القرآن، والخطب في التوحيد والعدل. {cite:fihrist-ibn-al-nadim p.525}
+## أعماله
+من بين عناوين أعماله في الكتاب الفهري: أنواع المرجيعة، التوبة، الموقف الوسيط بين الموقفين، معاني القرآن، وخطبه عن الوحدة الإلهية والعدل {cite:fihrist-ibn-al-nadim p.525}.

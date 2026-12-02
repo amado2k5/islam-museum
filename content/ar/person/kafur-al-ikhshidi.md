@@ -1,14 +1,16 @@
 ---
 id: person/kafur-al-ikhshidi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/kafur-al-ikhshidi.md}
 ---
-## موجز
-الأستاذ كافور مملوك الإخشيد محمد بن طغج، وصار صاحب مصر بعده {cite:tarikh-khulafa-minhaj-1434 p. 615,620}.
+
+## نظرة عامة
+الأستاذ كفور، محرر الإخشيد محمد بن تغج، الذي أصبح حاكم مصر بعده. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}
 
 ## صعوده
-اشتراه الإخشيد، وتقدم عنده حتى صار أكبر قواده لعقله ورأيه وشجاعته، ثم صار أتابك ولده من بعده. وكان الابن صغيراً، فبقي الاسم لأبي القاسم أنوجور والدست لكافور، فأحسن سياسة الأمور إلى أن مات أنوجور {cite:shadharat-dhahab p. 29}.
+اشتراه الإخشاد، وتقدم في خدمته حتى أصبح أعظم قادته بسبب حكمه ونصائحه وشجاعته. ثم أصبح وصي ⁦(عتابج)⁩ على ابن الإخشيد بعده. كان الابن صغيرا، فبقي اسم الحكم مع أبو القاسم أنوجور والإدارة الحقيقية مع كافور، الذي أدار الأمور جيدا حتى وفاة أونوجور. {cite:shadharat-dhahab p. 29}
 
 ## بعد وفاته
-يذكر السيوطي أنه لما مات اختل النظام وقلت الأموال على الجند، فكتب جماعة إلى المعز العبيدي يطلبون عسكراً ليسلموا إليه مصر {cite:tarikh-khulafa-minhaj-1434 p. 615,620}.
+يقول السيوتي إنه عندما مات كافور، انهار النظام وانفدت الأموال المتاحة للجنود. كتبت مجموعة إلى المعز العبيدي تطلب منه إرسال جيش للسيطرة على مصر. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}

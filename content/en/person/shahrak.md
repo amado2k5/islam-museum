@@ -1,13 +1,14 @@
 ---
 id: person/shahrak
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/shahrak.md}
 ---
-## Overview
-Shahrak, marzban and governor of Fars. The transmitted account describes the Arab arrival in Fars as the greatest challenge he faced, and says he gathered a large force and marched until he reached Rayshahr {cite:futuh-buldan-maarif-1407}.
+## Summary
+Marzban of Persia and his governor Shahrak. The material sent describes him as the greatest encounter he faced when the Arabs arrived in Persia, so he gathered large groups and marched until he reached Rishahr. {cite:futuh-buldan-maarif-1407}
 
-## Rayshahr
-He took part in the [[event/battle-of-rayshahr|Battle of Rayshahr]], where Sawwar ibn Hammam al-Abdi struck him with a spear and killed him from his horse. He posted a man with a group in a valley, and ordered them to kill any fugitive who passed through it {cite:futuh-buldan-maarif-1407}.
+## Reshahr
+He participated in [[event/battle-of-rayshahr|Battle of Rishahr]], where Suwar ibn Hammam al-Abdi was stabbed and killed by his horse. He assigned a man to the valley in groups and ordered that no fugitives pass by unless they killed him. {cite:futuh-buldan-maarif-1407}
 
-The entry needs an additional source.
+Additional sources are needed.

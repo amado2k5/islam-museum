@@ -1,17 +1,18 @@
 ---
 id: person/abdullah-ibn-jafar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/abdullah-ibn-jafar.md}
 ---
 ## موجز
-ابن جعفر بن أبي طالب وأسماء بنت عميس، ولد في أرض الحبشة. {cite:ibn-hisham-saqqa 4/3}
+ولد ابن جعفر بن أبي طالب وأسماء بنت أميس في أراضي الحبشة. {cite:ibn-hisham-saqqa 4/3}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق مع جعفر وزوجته أسماء حين عدّ المهاجرين من بني هاشم، وقال إن أسماء ولدته بأرض الحبشة. {cite:ibn-hisham-saqqa 4/3} وأعاد ذكره في «أبنائهم بالحبشة» أول من ذكر من الرجال الخمسة المولودين هناك. {cite:ibn-hisham-saqqa 4/11}
+ذكر ابن إسحاق الذين هاجروا من بني هاشم مع جعفر وزوجته أسمى، وقال إن أسماء أنجبته في أراضي الحبشة. {cite:ibn-hisham-saqqa 4/3} ذكره مرة أخرى في عمله 'أبناء الحبشة'؛ كان أول الرجال الخمسة الذين ولدوا هنا. {cite:ibn-hisham-saqqa 4/11}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-hashim|بني هاشم]] {cite:ibn-hisham-saqqa 4/3}
+وفقا لابن إسحاق، بني [[group/banu-hashim|هاشم]]'e {cite:ibn-hisham-saqqa 4/3} ينسب
 
-## الرواية عن علي ⁦(الصلابي)⁩
-يذكره الصلابي في الرواة عن علي، ابن أخيه، فيقول إنه ولد بأرض الحبشة، وإنه أول مولود في الإسلام، وإنه توفي سنة 80هـ وهو ابن تسعين سنة {cite:sallabi-ali-vol1 p. 70} {cite:sallabi-ali-vol1 p. 71}.
+## السرد من علي ⁦(السلبي)⁩
+عندما يروي السلبي عن ابن أخيه علي، يذكره؛ أنه ولد في الحبشة، وأنه أول شخص ولد في الإسلام، وأنه ولد في سنة الثمانين هجري، عن عمر التسعين. {cite:sallabi-ali-vol1 p. 70} {cite:sallabi-ali-vol1 p. 71} يقول إنه توفي عن عمر يناهز 199 عاما.

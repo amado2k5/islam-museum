@@ -2,11 +2,11 @@
 id: place/k-tahya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/k-tahya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/k-tahya.md}
 ---
-## Özet
-Kütahya, Alman Arkeoloji Enstitüsü tarafından Kütahya eyaletinde yerleşim ve arkeolojik bir alan olarak tescil edilen bir alandır. {cite:idai-gazetteer 2283104}
+## Genel Bakış
+Kütahya, Alman Arkeoloji Enstitüsü tarafından Kütahya ilçesinde bir yerleşim ve arkeolojik alan olarak listelenmiştir. {cite:idai-gazetteer 2283104}
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğunda bu alanın 2283104 numarası 'Kütahya' olarak kaydedilmiş, bu da onu yerleşim alanı ve arkeolojik alan olarak sınıflandırmış ve dizinin kökeni Kütahya ilidir. İsimleri arasında 'Kütahya', 'Κιουτάχεια,' ve 'Kotiaion' bulunur ve Geonymes'teki 305268 numarasıyla bağlantılıdır. {cite:idai-gazetteer 2283104}
+Alman Arkeoloji Enstitüsü'nün iDAI dizininde bu alan, tercih edilen "Kutahya" adı altında, 2283104 numaralı olarak, yerleşim alanı ve arkeolojik alan olarak sınıflandırılmıştır; Kutahya İlçesi ile ilişkilidir. "Kutahya" isimleri arasında "Κιουτάχεια," "Kution" ve bu alan GeoNames numarası 305268 ile bağlantılıdır. {cite:idai-gazetteer 2283104}

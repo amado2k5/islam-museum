@@ -2,15 +2,15 @@
 id: award/forbes-middle-east-lists
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/award/forbes-middle-east-lists.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/award/forbes-middle-east-lists.md}
 ---
 
 ## Özet
-Forbes Orta Doğu listeleri, dergi tarafından bölgedeki şirketler ve bankalar için yayımlanan yıllık sıralama listeleridir; bunlar arasında en değerli 30 banka ve en çok listelenen 100 şirket bulunmaktadır. {cite:forbes-middle-east-lists-2025} Müze, bunları derginin yayımladığı sırayla kaydeder, herhangi bir varlığın değeri hakkında bir yargı olarak değil.
+Forbes Orta Doğu listeleri, bölgedeki şirketler ve bankalar dergisi tarafından yayımlanan yıllık sıralamalardır; en değerli 30 banka ve en iyi 100 listelenen şirket yer alır. {cite:forbes-middle-east-lists-2025} Müze, bunları dergi tarafından yayımlanan sınıflandırmalar olarak kaydeder, kimsenin değerine dair bir yargı olarak değil.
 
 ## Müzede
-Kuveyt Finans Evi'[[listing/kfh|nde listelenenler]] arasında, 2025'te bankalar arasında beşinci, halka açık şirketler arasında dokuzuncu sırada. {cite:forbes-middle-east-lists-2025}
+Bu standlar arasında [[listing/kfh|Kuveyt Finans Evi]], 2025 yılında bankalar arasında beşinci ve halka açık şirketler arasında dokuzuncu sırada yer aldı. {cite:forbes-middle-east-lists-2025}
 
 ## Kaynaklar
 - Forbes Orta Doğu, 2025 Listeleri. {cite:forbes-middle-east-lists-2025}

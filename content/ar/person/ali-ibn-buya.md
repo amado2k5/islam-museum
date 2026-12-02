@@ -1,13 +1,14 @@
 ---
 id: person/ali-ibn-buya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-buya.md}
 ---
-## موجز
-عماد الدولة علي بن بويه أكبر الإخوة البويهيين. يروي السيوطي أنه كان ابن صياد فقير، وصار قائداً لمرداويج، ثم استقل فهزم نائب الخليفة محمد بن ياقوت واستولى على فارس سنة 322هـ. وقاطع الراضي على ما ملك بثمانمئة ألف ألف درهم في السنة، ثم ماطل في دفع المال. {cite:tarikh-khulafa-minhaj-1434 p.598,603}
+## نظرة عامة
+عماد الدولة علي بن بويا، أكبر الإخوة البويهيين. يروي السيوتي أنه كان ابن صياد فقير، وأصبح قائدا تحت قيادة المردوية. ثم أصبح مستقلا، وهزم نائب الخليفة محمد بن يعقوب، واستولى على فارس في عام 322 ه. اتفق مع الراضي على الاحتفاظ بما يملكه مقابل ثمانمائة مليون درهم سنويا، ثم أجل دفع المال. {cite:tarikh-khulafa-minhaj-1434 p.598,603}
 
 ## اللقب والوفاة
-لقّبه المستكفي «عماد الدولة» حين دخل أخوه أحمد بغداد. {cite:tarikh-khulafa-minhaj-1434 p.613} وسأل معز الدولة المطيع سنة 338هـ أن يشرك معه أخاه عماد الدولة، ثم مات عماد الدولة في العام نفسه. {cite:tarikh-khulafa-minhaj-1434 p.616}
+أعطاه المستكفي لقب "عماد الدولة" عندما دخل أخوه أحمد بغداد. {cite:tarikh-khulafa-minhaj-1434 p.613} في عام 338 ه، طلب معز الدولة من المطعي أن يضيف إليه أخاه عماد الدولة، وتوفي عماد الدولة في نفس العام. {cite:tarikh-khulafa-minhaj-1434 p.616}
 
-ويذكر ابن الأثير وفاته بشيراز في جمادى الآخرة سنة 338هـ. {cite:kamil-ibn-al-athir p.366}
+ابن الأثير يذكر وفاته في شيراز في جمعة الأخيرة 338 ه. {cite:kamil-ibn-al-athir p.366}

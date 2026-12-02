@@ -1,15 +1,16 @@
 ---
 id: person/qutba-ibn-amir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/qutba-ibn-amir.md}
 ---
 
 ## موجز
-قطبة بن عامر بن حديدة الأنصاري الخزرجي؛ أحد النفر الستة من الخزرج الذين لقوا النبي في لقاء العقبة الأول ومن نقبائها الاثني عشر، شهد بدراً والعقبات {cite:mubarakpuri-raheeq ص426}.
+قطبة بن أمير بن حديدة الأنصاري الخزرجي؛ واحد من ستة خزراج الذين التقوا بالنبي في أول اجتماع للعقبة، وأحد نوابه الاثني عشر — شهد بدر والنامور {cite:mubarakpuri-raheeq p. 426}.
 
-## سرية خثعم
-أمره النبي في صفر سنة 9هـ على [[event/sariyya-of-qutba-to-khatham|سرية عشرين رجلاً]] على عشرة أبعرة يعتقبونها إلى حي من [[group/khathum|خثعم]] بناحية تبالة، فشنّ الغارة واقتتلوا قتالاً شديداً وساق المسلمون النعم والنساء والشاء إلى المدينة {cite:mubarakpuri-raheeq ص426}.
+## وحدة الخاثام
+في صفر سنة 9 ه وضعه النبي عليه [[event/sariyya-of-qutba-to-khatham|وحدة مكونة من عشرين رجلا]] على عشرة جمال كانوا يركبون بالتناوب، إلى قبيلة من [[group/khathum|خاعثام]] في منطقة طبلة؛ شن الغارة، خاضوا قتالا شرسا، وطرد المسلمون الماشية والنساء والأغنام إلى المدينة {cite:mubarakpuri-raheeq p. 426}.
 
-## للزوار الصغار
-كان قطبة من أوائل أهل المدينة الذين آمنوا بالنبي في العقبة قبل الهجرة، وشهد بدراً، وقاد بعد ذلك سرية في جنوب الجزيرة.
+## للزوار الشباب
+كان قطبا من أوائل أهل المدينة الذين آمنوا بالنبي في العقبة قبل الهجرة؛ شهد بدر وقاد لاحقا فرقة في جنوب شبه الجزيرة.

@@ -2,12 +2,14 @@
 id: person/muslim-ibn-uqba-al-murri
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muslim-ibn-uqba-al-murri.md}
 ---
-## خلاصہ
-مسلم بن عقبہ المری، یزید کی طرف سے مدینہ کی طرف بھیجے گئے لشکر کے قائد۔ یزید نے خود انہیں مسعودی کے مطابق «مسرف» کا لقب دیا۔ {cite:muruj-al-dhahab p.67-69}
 
-## مسعودی کے ہاں
-مسعودی بیان کرتے ہیں کہ انہوں نے مدینہ کو خوف زدہ کیا، لوٹا اور اس کے باشندوں کو قتل کیا، اور لوگوں سے اس بات پر بیعت لی کہ وہ یزید کے غلام ہوں گے۔ انہوں نے مدینہ کو «گندا» کہا۔ علی بن الحسین اور علی بن عبد اللہ بن عباس کے سوا سب نے ان کی بیعت کی۔ {cite:muruj-al-dhahab p.67-69}
+## جائزہ
+مسلم ابن عقبہ المراری یزید کی فوج کے کمانڈر تھے جو مدینہ کے خلاف تھے۔ المقصودی کے مطابق یزید نے خود کو "فضول خرچی" قرار دیا۔ {cite:muruj-al-dhahab p.67-69}
 
-پھر وہ مکہ کی طرف گئے اور قدید میں 64ھ میں فوت ہو گئے، تو حصین بن نمیر کو اپنا جانشین بنایا۔ {cite:muruj-al-dhahab p.67-69}
+## المسعودی میں
+المسعودی بیان کرتے ہیں کہ انہوں نے پرانے شہر کو دہشت زدہ کیا، لوٹا، اس کے لوگوں کو قتل کیا، اور ان کی وفاداری اس شرط پر قبول کی کہ وہ یزید کے غلام بنیں۔ انہوں نے اسے "گندے" قرار دیا۔ لوگوں نے اسے بنایا سوائے علی ابن الحسین اور علی ابن عبداللہ ابن العباس۔ {cite:muruj-al-dhahab p.67-69}
+
+اس کے بعد وہ مکہ گئے اور 64 ہجری میں القادر میں وفات پا گئے، اور الحسین ابن نمیر کو اپنا جانشین مقرر کیا۔ {cite:muruj-al-dhahab p.67-69}

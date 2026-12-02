@@ -2,13 +2,14 @@
 id: person/imran-ibn-al-fasil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/imran-ibn-al-fasil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/imran-ibn-al-fasil.md}
 ---
-## Özet
-İmran ibn el-Fasayl el-Barjami, Sijistan'ın fetihleriyle ilgili anlatımlarda adı geçen bir Arap adamdı. Deve Savaşı'ndan sonra Hasakah ibn Atab al-Habti ile birlikte 'Samalik al-Araplar' grubuyla Sijistan'a gitti ve birlikte Zaranj'a girdiler. {cite:futuh-buldan-maarif-1407}
 
-## Rajaz'da
-Al-Baladhuri onlar hakkında söylenen bir ifadeyi aktardı: İbn el-Fasail ve Arap serserilerle açlık ve savaş müjdesi ver, çünkü ne gümüş ne de altın onları yok edemez. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+İmran ibn el-Fasayl el-Barcumi, Sijistan'ın fethi raporlarında adı geçen Arap bir adamdır. Deve Savaşı'ndan sonra, Hasakah ibn 'Atab al-Habati ve bir grup 'yerinden edilmiş Arap' ile birlikte Sijistan'a gitti ve Zarang'a girdi. {cite:futuh-buldan-maarif-1407}
 
-Sayfa numarası verilerde belirtilmemiştir; ek kaynak gereklidir.
+## Dizede
+Al-Baldhuri, Raaz'dan onlar hakkında söylenen bir ayet anlatır: "Sigistan, fraksiyonun oğlu ve evsiz Araplarla açlık ve savaş haberine ulaştı, çünkü ne gümüş ne de altın onları küçümsemez." {cite:futuh-buldan-maarif-1407}
+
+Sayfa numarası verilerde belirtilmemiştir. Ek bir kaynak gerektirir.

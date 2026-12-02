@@ -1,10 +1,11 @@
 ---
 id: person/al-khazin-al-baghdadi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/al-khazin-al-baghdadi.md}
 ---
 ## موجز
-علاء الدين علي بن محمد بن إبراهيم البغدادي، المعروف بالخازن، مفسر ومحدث؛ يذكر سجل بيبليسيما سنتي ١٢٨٠م و١٣٤١م {cite:biblissima Q16866}. وهو صاحب تفسير «لباب التأويل».
+علاء الدين علي بن محمد بن إبراهيم البغدادي، المعروف باسم الخزين، كان خبير تفسر وعالم حديث؛ ذكر سجلات الكتاب المقدس من عامي 1280 و1341 ميلادي {cite:biblissima Q16866}. وهو مؤلف التفسير 'لباب التول'.
 ## في المصادر
-تضع بطاقة المتحف ولادته سنة ١٢٧٩م ووفاته سنة ١٣٤١م، فيختلف التاريخان بسنة عن سجل بيبليسيما؛ ونسبته «البغدادي» دليل على صلة ببغداد لا على إقامة مثبتة {cite:biblissima Q16866}.
+تذكر بطاقات المتحف ميلاده في عام 1279 ميلادي ووفاته في عام 1341 ميلادي، لذا فإن التاريخين يختلفان بسنة واحدة عن سجلات الكتابة؛ ونسب الكتاب إلى 'البغدادي' دليل على ارتباطه ببغداد، وليس بمقر إقامة قائم {cite:biblissima Q16866}.

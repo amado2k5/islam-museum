@@ -2,10 +2,11 @@
 id: person/husayn-al-aqadi-horseman-292
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/husayn-al-aqadi-horseman-292.md}
 ---
-## خلاصہ
-«حسین العقدی» ان سواروں میں ہے جو تہامہ کی لڑائی میں ساتھیوں کی پسپائی کے وقت ہادی کے ساتھ رہے {cite:sira-hadi-ila-al-haqq p.296} {cite:sira-hadi-ila-al-haqq p.297}۔
+## جائزہ
+"حسین العکادی" ان نائٹس میں شامل ہیں جو الہادی کے ساتھ رہے جب اس نے تیہاما کی جنگ میں اپنے ساتھیوں کو شکست دی {cite:sira-hadi-ila-al-haqq p.296} {cite:sira-hadi-ila-al-haqq p.297}.
 
-## تفصیل
-کتاب اس شخص کا نسب، وطن یا لڑائی کے بعد کا حال اس فہرست میں نام کے سوا کہیں نہیں دیتی جس میں سواروں کے نام ہیں۔ اس کا نام ص296 کے آخر میں شروع ہوتا ہے اور اس کا دوسرا حصہ «العقدی» ص297 کے شروع میں ہے؛ صفحے کی تصویر پر اسے اعراب کے ساتھ العَقَدی پڑھا گیا۔ وہ [[event/al-hadi-stands-with-seven-horsemen-and-the-eight-names-292|ان کے ناموں والے واقعے]] میں آتا ہے۔
+## تفصیلات
+کتاب صرف اس شخص، اس کے ملک کی نسل کا ذکر کرتی ہے، اور جنگ کے بعد اس کے ساتھ جو کچھ ہوا وہ نائٹس کی فہرست میں اس کے نام سے آگے نہیں آتا۔ اس کا نام صفحہ 296 کے نیچے شروع ہوتا ہے، اور دوسرا حصہ، "الاقادی"، صفحہ 297 پر شروع ہوتا ہے؛ تصویر میں اسے العقادی کی آواز کے طور پر پڑھا گیا ہے۔ ظاہر ہوتا ہے [[event/al-hadi-stands-with-seven-horsemen-and-the-eight-names-292|وہ واقعہ جس میں یہ شامل ہے]].

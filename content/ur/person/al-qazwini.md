@@ -2,12 +2,13 @@
 id: person/al-qazwini
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-qazwini.md}
 ---
-## خلاصہ
-زکریا بن محمد القزوینی «عجائب المخلوقات» اور «آثار البلاد وأخبار العباد» کے مصنف ہیں۔ حاجی خلیفہ کے مطابق انھوں نے یہ کتاب سنہ 674ھ میں لکھی۔ {cite:kashf-zunun-furqan p. 179-180}
+## جائزہ
+زکریا ابن محمد القزوینی نے "تخلیق کے عجائبات" اور "زمین کے نشانات اور خادم تعلقات" کے مصنف ہیں، جنہیں الحاج خلیفہ نے 674 ہجری میں تحریر کیا ہے۔ {cite:kashf-zunun-furqan p. 179-180}
 
 ## وفات
-ان کے شاگرد ابن الفوطی بیان کرتے ہیں کہ ان کی وفات محرم سنہ 682ھ میں ہوئی۔ {cite:kashf-zunun-furqan p. 179-180} ڈیٹا میں درج عیسوی تاریخ ⁦(تقریباً 1283ء)⁩ ہجری تاریخ سے اخذ کی گئی ہے۔ ڈیٹا میں ہے کہ وہ فارس اور وسط ایشیا کے اہلِ علم و کتابت میں سے تھے۔
+ان کے شاگرد ابن الفؤتی بیان کرتے ہیں کہ وہ محرم 682 ہجری میں وفات پا گئے۔ {cite:kashf-zunun-furqan p. 179-180} اعداد و شمار میں درج گریگورین تاریخ ⁦(تقریبا 1283 عیسوی)⁩ ہجری تاریخ سے حاصل کی گئی ہے۔ یہ اعداد و شمار انہیں فارس اور وسطی ایشیا کے ایک تعلیم یافتہ شخص اور مصنف کے طور پر بیان کرتے ہیں۔
 
-اضافی ماخذ درکار ہے: ان کی ولادت کی تاریخ اور زندگی کی تفصیلات۔
+ان کی تاریخ پیدائش اور ان کی زندگی کی تفصیلات کے لیے اضافی ذرائع درکار ہیں۔

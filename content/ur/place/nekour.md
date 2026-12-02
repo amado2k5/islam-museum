@@ -2,10 +2,11 @@
 id: place/nekour
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/nekour.md}
 ---
-## خلاصہ
-نکور مراکش کے اقصیٰ حصے میں ریف کے ساحل پر ایک قدیم شہر ہے، جو دو دریاؤں کے درمیان واقع ہے۔ ابنِ خلدون کے مطابق ان میں سے ایک دریا نکور کہلاتا ہے اور اس کا منبع کزنایہ کے علاقے میں ہے۔ یہ غمارہ کے بنو صالح بن منصور کے بادشاہوں کا مقام تھا۔ {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+## جائزہ
+ناکور ایک قدیم شہر ہے جو مراکش کے دوسری طرف ریف کے ساحل پر واقع ہے، دو دریاؤں کے درمیان، جن میں سے ایک کو ناکور بھی کہا جاتا ہے، اور اس کا منبع کازانایا کی سرزمین ہے، ابن خلدون کے مطابق۔ یہ بنو صالح بن منصور الغمارہ کی سلطنت کا مرکز تھا۔ {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
 
-## اس کی بربادی
-ابنِ خلدون نے ذکر کیا کہ سن 244 ہجری میں مجوس اپنے بیڑوں کے ساتھ اس پر حملہ آور ہوئے اور آٹھ دن تک اسے لوٹتے رہے۔ سن 317 ہجری میں موسیٰ بن ابی العافیہ نے اسے ویران کر دیا، اور اس کے بعد یہ آباد نہ ہو سکا۔ {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+## اس کے کھنڈرات
+ابن خلدون ذکر کرتے ہیں کہ مجوسیوں نے 244 ہجری میں اپنی بیڑوں کے ساتھ ان پر حملہ کیا اور آٹھ دن تک لوٹ لیا۔ وہ یہ بھی کہتے ہیں کہ موسیٰ ابن ابی العفیہ نے اسے 317 ہجری میں تباہ کر دیا۔ یہ خالی رہا اور اس کے بعد کبھی دوبارہ آباد نہیں ہوا۔ {cite:tarikh-ibn-khaldun-ibar p.1662-1663}

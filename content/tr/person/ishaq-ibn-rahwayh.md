@@ -2,14 +2,18 @@
 id: person/ishaq-ibn-rahwayh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ishaq-ibn-rahwayh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ishaq-ibn-rahwayh.md}
 ---
-## Özet
-İbn İbrahim, İbn Rahvey olarak bilinir. El-Mes'udi, onun 238 Hicri yılında öldüğünü belirtir. {cite:muruj-al-dhahab p.512}
 
-İbn el-Nadim'e göre, Ahmed ibn Hanbal'ın önde gelen yoldaşlarından İbrahim el-Mervazi'nin oğludur ve 'El-Beyn' adlı fıkıh kitabını ve tefsir üzerine bir kitabı kaleme almıştır. {cite:fihrist-ibn-al-nadim p.321}
+## Genel Bakış
+İbn Rahvey olarak bilinen İshaq ibn İbrahim. El-Mes'udi, 238 Hicri yılında öldüğünü söyler. {cite:muruj-al-dhahab p.512}
 
-Ahmed Amin, onu Sufyan ibn 'Uyaynah, Waki' ibn al-Cerrah ve Şube ibn al-Hajac ile birlikte bölgelere gidip hadislerini ve bu terfeketleri toplayan önde gelen hadis âlimlerinden biri olarak kabul eder. {cite:duha-islam p.491}
+## İbn el-Nadim'de
+İbn el-Nedem'e göre, İbn İbrahim el-Mervazi, Ahmed bin Hanbal'ın kıdemli arkadaşlarından biriydi ve *El-Bayan* adlı fıkıh üzerine bir kitap ve bir tafsir kitabı yazdı. {cite:fihrist-ibn-al-nadim p.321}
 
-Doğum tarihi hakkında iki görüş vardır: Shirazi'ye göre 161 Hicri veya 166 H ve 238 Hicri'de Nişapur'da öldüğü. {cite:tabaqat-fuqaha-abbas-1981}
+## In Ahmed Amin
+Ahmed Amin, onu Sufyan ibn 'Ayna, Vak' ibn Cerrah ve Şube ibn al-Hacc ile birlikte şehirlere gidip hadislerini ve içlerindeki tefsirleri toplayan önde gelen hadis âlimlerinden biri olarak kabul eder. {cite:duha-islam p.491}
+
+## Tarihler
+Shirazi'ye göre iki doğum yeri vardır: 161 Hicri veya 166 Hübri. 238 H yılında Nişapur'da öldü. {cite:tabaqat-fuqaha-abbas-1981}

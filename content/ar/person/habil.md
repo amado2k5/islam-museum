@@ -1,13 +1,14 @@
 ---
 id: person/habil
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/habil.md}
 ---
 ## موجز
-ابن آدم الذي قُتل، وكان صاحب ماشية. يروي الثعلبي أنه قرّب كبشاً سميناً من خيار ماشيته، فقُبل قربانه. {cite:qisas-anbiya-thaalabi-edition p.44}
+ابن آدم الذي قتل، ومربي ماشية. يروي الثلبي أنه قدم كبشا سمينا من أفضل قطيعه، فقبل القربان {cite:qisas-anbiya-thaalabi-edition p.44}.
 
-## في الرواية
-يذكر الكتاب أن هابيل أضمر الرضا بالله والتسليم لأمره. {cite:qisas-anbiya-thaalabi-edition p.44} وأنه امتنع عن أن يبسط يده على أخيه، فقال إن الله يتقبل من المتقين، ثم قتله قابيل. {cite:qisas-anbiya-thaalabi-edition p.45}
+## في التقرير
+يقول الكتاب إن هابيل كان يرضى داخليا بأمر الله وخضوعه لأمرته {cite:qisas-anbiya-thaalabi-edition p.44}. يقول إنه رفض رفع يده على أخيه، قائلا إن الله لا يقبل إلا من يحذرون من الظلم، ثم قتله قبيل {cite:qisas-anbiya-thaalabi-edition p.45}.
 
-تذكر رواية عن ابن عمر أن المقتول كان أشد من قاتله، لكن التحرّج منعه من أن يبسط يده على أخيه. {cite:qisas-anbiya-thaalabi-edition p.45}
+تقول إحدى روايات ابن عمر إن القتيل كان أقوى من قاتله، لكن ضميره منعه من رفع يده ضد أخيه {cite:qisas-anbiya-thaalabi-edition p.45}.

@@ -1,14 +1,15 @@
 ---
 id: person/al-mufarraj-ibn-sallam
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mufarraj-ibn-sallam.md}
 ---
-## موجز
-المفرج بن سلام، ويرد في نسخة «المفرخ»، قام بعد خلفون البربري في الأرض الكبيرة {cite:futuh-buldan-maarif-1407 p. 328}.
+## نظرة عامة
+المفرج بن السلم، الذي كتب في نسخة واحدة "المفرخ"، الذي قام في الأرض العظيمة بعد خلفون البربري. {cite:futuh-buldan-maarif-1407 p. 328}
 
-## الفتح والمقتل
-عند البلاذري فتح أربعة وعشرين حصناً واستولى عليها. وكتب إلى صاحب البريد بمصر يسأل عقد الإمام على ناحيته ليخرج من حد المتغلبين. وبنى مسجداً جامعاً، ثم شغب عليه أصحابه فقتلوه {cite:futuh-buldan-maarif-1407 p. 328}. انظر [[event/al-mufarraj-fortresses|حصون المفرج]].
+## الفتح والموت
+يقول البلذوري إنه استولى على أربعة وعشرين حصنا واستولى عليها. كتب إلى موظف البريد في مصر يطلب من الإمام تأكيد حكمه على منطقته، حتى يتمكن من مغادرة حدود المغتصبين. بنى مسجدا جماعيا، ثم قام رفاقه بالتمرد ضده وقتلوه. {cite:futuh-buldan-maarif-1407 p. 328} انظر [[event/al-mufarraj-fortresses|حصون المفرج]].
 
 ## ملاحظات للباحثين
-- لا تحديد لزمانه في البيانات؛ يحتاج إلى مصدر إضافي.
+- البيانات لا تعطي تاريخا لوقته، وتحتاج إلى مصدر إضافي.

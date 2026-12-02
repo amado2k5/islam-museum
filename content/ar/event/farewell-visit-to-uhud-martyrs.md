@@ -1,15 +1,16 @@
 ---
 id: event/farewell-visit-to-uhud-martyrs
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/farewell-visit-to-uhud-martyrs.md}
 ---
 
 ## موجز
-زار النبي شهداء أحد في أوائل صفر سنة 11هـ فصلى عليهم كالمودّع للأحياء والأموات، وقال من المنبر إنه فرطهم وإنه لينظر إلى حوضه {cite:mubarakpuri-raheeq ص464}.
+في أوائل صفر 11 ه زار النبي شهداء أحد وصلى عليهم كمن يودع الأحياء والموت، وقال من المنبر إنه سيذهب أمامهم ليرى حوضه {cite:mubarakpuri-raheeq p. 464}.
 
-## خبر الوقعة
-في أوائل صفر سنة 11هـ خرج النبي إلى [[place/uhud|أحد]] فصلى على الشهداء كالمودّع للأحياء والأموات {cite:mubarakpuri-raheeq ص464؛ sahih-al-bukhari}. ثم انصرف إلى المنبر فقال: إني فرطكم وإني شهيد عليكم، وإني والله لأنظر إلى حوضي الآن، وإني أعطيت مفاتيح خزائن الأرض، وإني والله ما أخاف أن تشركوا بعدي ولكني أخاف عليكم أن تنافسوا فيها {cite:mubarakpuri-raheeq ص464؛ sahih-al-bukhari}.
+## الحساب
+في أوائل صفر 11 ه، خرج النبي إلى [[place/uhud|الأحد]] وصلوا على الشهداء كمن يودع الأحياء والأوث {cite:mubarakpuri-raheeq p. 464; sahih-al-bukhari}. ثم عاد إلى المنبر وقال: "أذهب أمامكم وأشاهد عليكم؛ وباله، أنظر إلى حوضي حتى الآن؛ لقد أعطيت مفاتيح خزائن الأرض؛ وباله، لا أخشى أن تصدقوا آخرين بالله بعدي، بل أخشى أن تتنافسوا على ذلك" {cite:mubarakpuri-raheeq p. 464; sahih-al-bukhari}.
 
-## للزوار الصغار
-قبل وفاته زار النبي قبور شهداء أحد وصلى عليهم كأنه يودّعهم، ثم طمأن أصحابه أنه يسبقهم إلى الحوض.
+## للزوار الشباب
+قبل وفاته، زار النبي قبور شهداء أحود وصلى عليهم كما لو كان يودعهم، ثم طمأن صحابه بأنه سيذهب قبلهم إلى الحوض.

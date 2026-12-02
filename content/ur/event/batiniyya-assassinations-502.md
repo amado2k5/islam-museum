@@ -2,10 +2,11 @@
 id: event/batiniyya-assassinations-502
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/batiniyya-assassinations-502.md}
 ---
 ## خلاصہ
-سنہ 502ھ میں باطنیہ نے ہمدان میں اصفہان کے قاضی القضاۃ عبید اللہ بن علی الخطیبی کو قتل کیا، اصفہان میں عید الفطر کے دن حنفی مفتی ابو العلاء صاعد بن محمد البخاری کو قتل کیا، اور آمل کی جامع مسجد میں محرم کی گیارہ تاریخ جمعہ کے دن شافعیہ کے شیخ ابو المحاسن عبد الواحد بن اسماعیل الرویانی کو قتل کیا، جب وہ درس املاء کروا رہے تھے۔ {cite:shadharat-dhahab p. 484}.
+502 ہجری میں، اصفہان کے اعلیٰ قاضی باطنییہ کو حمدان میں عبید اللہ ابن علی الخطیبی نے قتل کر دیا؛ عید الاضحیٰ کو حنفی مفتی ابو الاعلیٰ سعید بن محمد البخاری کو اصفہان میں قتل کر دیا گیا؛ اور جمعہ، گیارہ محرم کو شافعی شیخ ابو المحسن عبد الواحد ابن اسماعیل الریانی کو جمعہ کے روز محرم کی گیارہویں تاریخ کو مسجد امول میں ڈکٹیٹ دیتے ہوئے قتل کر دیا گیا۔ {cite:shadharat-dhahab p. 484}.
 
-## اس کا اثر
-ہر امیر اور عالم ان کے خطرے سے ڈر گیا، کیونکہ وہ لوگوں پر دلیری سے حملے کرنے لگے تھے۔ {cite:shadharat-dhahab p. 484}.
+## اثر
+انہیں جو بڑا نقصان پہنچایا وہ بے پناہ تھا، اور ہر شہزادہ اور عالم ان سے ڈرتا تھا کیونکہ انہوں نے لوگوں کے خلاف بہادری دکھائی {cite:shadharat-dhahab p. 484}.

@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-mundhir-al-naysaburi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-mundhir-al-naysaburi.md}
 ---
 ## نظرة عامة
-محمد بن إبراهيم بن المنذر النيسابوري، أبو بكر، فقيه مجتهد من الحفاظ، وكان شيخ الحرم بمكة. ولد سنة 242 هـ الموافقة 856 م، وتوفي بمكة سنة 319 هـ الموافقة 931 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}.
+محمد بن إبراهيم بن المنذر النيصبوري، المعروف بأبو بكر، كان فقها يمارس الإجتهاد وأحد حفظي الأحاديث؛ وكان شيخ الحرام في مكة. ولد في عام 242 ه ⁦(856 م)⁩ وتوفي في مكة عام 319 ه ⁦(931 م)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}.
 
-## مؤلفاته وما قيل فيه
-نقل الزركلي عن الذهبي قوله إن ابن المنذر صاحب الكتب التي لم يصنف مثلها {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}. وذكر من كتبه «المبسوط» في الفقه، و«الأوسط في السنن والإجماع والاختلاف» مخطوطاً، و«الإشراف على مذاهب أهل العلم» مخطوطاً، والموجود منه الجزء الثالث في الفقه، و«اختلاف العلماء» مخطوطاً، والموجود منه الجزء الأول، و«تفسير القرآن» مخطوطاً في مجلد كبير، وغير ذلك {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}.
+## أعماله وما قيل عنه
+يروي الزركلي أن الذهبي قال إن ابن المنذر كان مؤلف كتب لم يؤلفها أحد {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}. يذكر "المبسوت" في الفقه؛ "الأوسط في السنان والجماعة والاستقلال" في المخطوطة؛ "الإشراف على المدهب اهل العلم"، بمخطوطة، ولا يزال الجزء الثالث منه في الفقه؛ و"اختيار العلماء"، في المخطوطة، ولا يزال الجزء الأول منها محفوظا؛ و"تفسير القرآن"، في المخطوطة، مجلد كبير؛ وغيرها {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}.

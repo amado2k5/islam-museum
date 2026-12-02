@@ -2,14 +2,18 @@
 id: person/ishaq-ibn-rahwayh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ishaq-ibn-rahwayh.md}
 ---
 
-## خلاصہ
-اسحاق بن ابراہیم، جو ابن راہویہ کے نام سے معروف ہیں۔ مسعودی ذکر کرتے ہیں کہ ان کی وفات 238 ہجری میں ہوئی۔ {cite:muruj-al-dhahab p.512}
+## جائزہ
+اسحاق ابن ابراہیم، جنہیں ابن رحوہ کے نام سے جانا جاتا ہے۔ المسعودی کہتے ہیں کہ وہ 238 ہجری میں وفات پا گئے۔ {cite:muruj-al-dhahab p.512}
 
-ابن النديم کے نزدیک وہ ابراہیم المروزی کے بیٹے تھے، احمد بن حنبل کے بڑے اصحاب میں سے، اور ان کی فقہ میں «البیان» نامی کتاب ہے اور تفسیر میں بھی ایک کتاب۔ {cite:fihrist-ibn-al-nadim p.321}
+## ابن الندیم میں
+ابن الندّم کے مطابق، ابن ابراہیم المروازی احمد ابن حنبل کے سینئر صحابہ میں سے تھے، جنہوں نے فقہ پر کتاب *البیان* اور تفسیر پر کتاب لکھی۔ {cite:fihrist-ibn-al-nadim p.321}
 
-احمد امین انہیں ان ائمۂ حدیث میں شمار کرتے ہیں جنہوں نے شہروں کا سفر کر کے وہاں کی حدیثیں اور ان میں مروی تفسیر جمع کی، سفیان بن عیینہ، وکیع بن الجراح اور شعبہ بن الحجاج کے ساتھ۔ {cite:duha-islam p.491}
+## احمد امین میں
+احمد امین انہیں ان ممتاز احادیث علماء میں شمار کرتے ہیں جو اپنے احادیث اور ان میں شامل تشریحات جمع کرنے کے لیے شہروں کا سفر کرتے تھے، ان کے ساتھ سفیان ابن عینہ، وقف بن جراح، اور شعبہ بن الحجاج بھی شامل تھے۔ {cite:duha-islam p.491}
 
-ان کی ولادت کے بارے میں دو قول ہیں: شیرازی کے مطابق 161 ہجری یا 166 ہجری، اور وفات نیشاپور میں 238 ہجری میں ہوئی۔ {cite:tabaqat-fuqaha-abbas-1981}
+## تاریخیں
+شیرازی کے مطابق، دو جگہیں ہیں: 161 ہجری یا 166 ہجری۔ وہ 238 ہجری میں نیشاپور میں وفات پا گئے۔ {cite:tabaqat-fuqaha-abbas-1981}

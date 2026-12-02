@@ -1,15 +1,17 @@
 ---
 id: person/miharish-ibn-al-majli
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/miharish-ibn-al-majli.md}
 ---
-## موجز
-مهارش بن المجلي العقيلي أمير عربي من [[group/banu-uqayl|بني عقيل]]، صاحب حديثة عانة على الفرات. {cite:muntazam-ibn-al-jawzi p.113}
 
-## إيواء الخليفة
-آوى الخليفة العباسي القائم بأمر الله سنة كاملة، لما أخرجه البساسيري وقريش بن بدران من بغداد سنة 450هـ. {cite:muntazam-ibn-al-jawzi p.113}
+## نظرة عامة
+محارش بن المجلس، أمير عربي [[group/banu-uqayl|بني عقيل]]، سيد مدينة عنا على الفرات. {cite:muntazam-ibn-al-jawzi p.113}
 
-يصفه ابن الجوزي بأنه «حسن الطريقة»، وأنه تولى خدمة الخليفة بنفسه حتى عاد مكرماً بعد مقتل البساسيري. {cite:muntazam-ibn-al-jawzi p.113} {cite:shadharat-dhahab p.296}
+## إعطاء الملجأ للخليفة
+لجأ إلى الخليفة العباسي القائم بعمرو الله لمدة عام كامل، بعد أن طرده البساسيري وقريش بن بدران من بغداد في عام 450 من الهجرة. {cite:muntazam-ibn-al-jawzi p.113}
 
-وعنده قال القائم شعره المشهور في الحديثة. {cite:muntazam-ibn-al-jawzi p.114}
+يصفه ابن الجوزي بأنه شخص ذو "حسن السيدة" ويقول إنه كان هو نفسه يخدم الخليفة حتى عاد مكرما بعد وفاة البساسري. {cite:muntazam-ibn-al-jawzi p.113} {cite:shadharat-dhahab p.296}
+
+وهناك ألف القائم قصيدته الشهيرة عن الحديث. {cite:muntazam-ibn-al-jawzi p.114}

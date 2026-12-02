@@ -1,15 +1,16 @@
 ---
 id: person/malik-ibn-murra-al-rahawi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/malik-ibn-murra-al-rahawi.md}
 ---
 
-## موجز
-مالك بن مرة الرهاوي رسول ملوك حمير إلى النبي. جاء بخبر إسلامهم ومفارقتهم الشرك، وقد بعثه زرعة ذو يزن. {cite:ibn-hisham-saqqa p.235-237}
+## نظرة عامة
+مالك بن مرى الرحاوي، مبعوث ملوك الحمير إلى النبي. جلب أخبار إسلامهم وتخليهم عن الشرك، وأرسله زارعة ذو يزن. {cite:ibn-hisham-saqqa p.235-237}
 
 ## الرسالة
-لقي النبي في المدينة عند عودته من تبوك. {cite:ibn-hisham-saqqa p.235-237} انظر [[event/letter-of-himyar-kings|كتاب ملوك حمير]].
+التقى بالنبي في المدينة أثناء عودته من تبوك. {cite:ibn-hisham-saqqa p.235-237} انظر [[event/letter-of-himyar-kings|رسالة ملوك حمير]].
 
-## كتاب النبي إلى حمير
-ذكره النبي في كتابه إلى حمير بين رسله الذين أميرهم معاذ بن جبل. وجاء في الكتاب أنه بلّغ الخبر وحفظ الغيب، وأنه حدّث بأن زرعة أسلم من أول حمير. {cite:ibn-hisham-saqqa p.235-237} انظر [[event/mission-of-muadh-to-yemen|بعثة معاذ إلى اليمن]].
+## رسالة النبي إلى حمير
+ذكره النبي في رسالته إلى حمير بين مبعوثيه، وكان قائده معاذ بن جبل. تقول الرسالة إنه نقل الخبر واحتفظ بالخفاء، وأنه ذكر أن زرعة أصبحت أول مسلمة بين الحميار. {cite:ibn-hisham-saqqa p.235-237} انظر [[event/mission-of-muadh-to-yemen|مهمة معاذ إلى اليمن]].

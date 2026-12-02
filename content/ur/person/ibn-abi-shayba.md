@@ -2,13 +2,14 @@
 id: person/ibn-abi-shayba
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-abi-shayba.md}
 ---
 ## جائزہ
-عبد اللہ بن محمد بن ابی شیبہ عبسی، بطور مولیٰ، کوفی، ابوبکر، حدیث کے حافظ تھے۔ ترجمہ ان کی ولادت 159ھ برابر 776ء اور وفات 235ھ برابر 849ء بتاتا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}۔
+عبداللہ ابن محمد ابن ابی شیبہ العبسی، کوفی رجحان ابو بکر کے ذریعے، حدیث کے حفظ کرنے والے تھے۔ یادیں ان کی پیدائش 159 ہجری، یعنی 776 عیسوی اور وفات 235 ہجری، یعنی 849 عیسوی تک جاتی ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}.
 
 ## تصانیف
-زرکلی لکھتے ہیں کہ حدیث میں ان کی کئی کتابیں ہیں، ان میں المسند؛ المصنف فی الاحادیث والآثار، مطبوع، پانچ اجزاء میں؛ کتاب الایمان، مطبوع؛ اور کتاب الزکاۃ، مطبوع {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}۔
+الزرکالی ذکر کرتے ہیں کہ انہوں نے حدیث پر کتابیں لکھیں، جن میں مسند؛ مسنۃ الحدیث و التقاریر ⁦(جو پانچ جلدوں میں شائع ہوئی)⁩، چھپی ہوئی کتاب ایمان؛ اور چھپی ہوئی کتاب زکات شامل ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}.
 
-## وفات
-ان کی وفات 235ھ برابر 849ء میں ہوئی {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}۔ ترجمہ مختصر ہے اور اس سے زیادہ کچھ نہیں کہتا۔
+## Décès
+وہ سال 235 ہجری، یعنی 849 عیسوی میں وفات پا گئے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}. داخلہ مختصر ہے اور اس سے زیادہ کچھ نہیں کہتا۔

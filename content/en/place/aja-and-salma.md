@@ -1,14 +1,15 @@
 ---
 id: place/aja-and-salma
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/aja-and-salma.md}
 ---
 ## Overview
-Aja and Salma: two mountains in northern Najd. After the [[group/al-azd|Azd]] had moved north, [[group/tayy|Banu Tayy]] set out for them, settled there, and stayed until the two mountains came to be known as the Mountains of Tayy. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
+Aja and Salma: two mountains in northern Najd. After the departure of the [[group/al-azd|Azd to the north]], [[group/tayy|the Banu Tayy]] settled there and stayed there until the two mountains became known as the Tayy Mountains. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
 
 ## What is not mentioned here
-The Sealed Nectar does not describe the two mountains or fix their location; fixing their coordinates awaits a check against a geographical dictionary.
+The Sealed Nectar does not describe the two mountains nor specify their location; determining their coordinates awaits verification in a geographical dictionary.
 
 ## For young visitors
-Two large mountains in the north of the Arabian Peninsula, where the tribe of Tayy lived; people called them "the Mountains of Tayy".
+Two large mountains in the north of the Arabian Peninsula, where the Tayy tribe lived; they were called "the Tayy mountains."

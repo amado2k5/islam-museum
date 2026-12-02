@@ -2,13 +2,13 @@
 id: event/mutah-martyrdom-of-ibn-rawaha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mutah-martyrdom-of-ibn-rawaha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/mutah-martyrdom-of-ibn-rawaha.md}
 ---
 ## Ringkasan
-Ketika Ja'far tewas di [[event/battle-of-mutah|Mu'tah]], Abdullah ibn Rawaha [[person/abd-allah-ibn-rawaha|mengambil]] panji dan ragu untuk menyerbu. Ia menyalahkan dirinya sendiri dengan tamparan lalu turun dari kuda. {cite:ibn-hisham-saqqa}
+Jafar [[event/battle-of-mutah|Kematian]] Ketika aku menjadi martir, [[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]] Ia membawa bendera tetapi ragu untuk ikut bertarung. Ia menegur dirinya sendiri dalam sebuah bait puisi lalu jatuh. {cite:ibn-hisham-saqqa}
 
-Sepupunya datang kepadanya dengan sepotong daging, dan dia menggerogotinya. Kemudian dia mendengar amarah di antara orang-orang, membuangnya, dan maju untuk bertarung sampai dia terbunuh. {cite:ibn-hisham-saqqa}
+Sepupu mereka memberi mereka sepotong daging, dan mereka memakannya sekali. Kemudian mereka mendengar keributan di antara orang-orang, jadi mereka meninggalkannya, maju ke depan, dan menjadi martir selama pertempuran. {cite:ibn-hisham-saqqa}
 
-## Visi
-Ibn Hisham menyebutkan bahwa Nabi melihat tempat tidurnya di Surga, condong menjauh dari ranjang Zayd dan Ja'far, karena ia ragu sejenak lalu pergi. {cite:ibn-hisham-saqqa}
+## Mimpi
+Ibn Hisham menceritakan bahwa Nabi Muhammad melihat dalam mimpi bahwa takhtanya di Surga agak jauh dari takhta Zayd dan Ja'far, karena mereka ragu sejenak lalu melangkah maju. {cite:ibn-hisham-saqqa}

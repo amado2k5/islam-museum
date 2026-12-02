@@ -1,16 +1,17 @@
 ---
 id: event/treaty-of-ukaydir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/treaty-of-ukaydir.md}
 ---
 ## موجز
-قدم خالد بأكيدر على النبي، فحقن النبي دمه وصالحه على الجزية ثم خلّى سبيله، فرجع إلى قريته. {cite:ibn-hisham-saqqa 4/170}
+أحضر خالد العكادير إلى النبي، الذي عفا عن حياته، وأبرم معه معاهدة سلام مقابل دفع الجزية، ثم أطلق سراحه وعاد إلى قريته. {cite:ibn-hisham-saqqa 4/170}
 
-## الرواية
-ثم إن خالداً قدم بأكيدر على النبي، فحقن له دمه، وصالحه على الجزية، ثم خلّى سبيله، فرجع إلى قريته. {cite:ibn-hisham-saqqa 4/170}
+## القصة
+ثم أحضر خالد العكايدير إلى النبي، الذي عفا عن حياته، وأبرم معه معاهدة سلام مقابل دفع الجزية، ثم أطلق سراحه وعاد إلى قريته. {cite:ibn-hisham-saqqa 4/170}
 
-وقال رجل من طيئ يقال له بجير بن بجرة أبياتاً يذكر فيها قول النبي لخالد وما صنعت البقر تلك الليلة. {cite:ibn-hisham-saqqa 4/170}
+رجل من قبيلة الطاي يدعى بجر بن بجارا تلاوى آيات تذكر فيها كلمات النبي لخالد وما فعله الماشية البرية تلك الليلة. {cite:ibn-hisham-saqqa 4/170}
 
-## علامات التمريض والشك
-- لا يذكر النص مقدار الجزية.
+## علامات الضعف والشك
+- النص لا يحدد مقدار الجزية.

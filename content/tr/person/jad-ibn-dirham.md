@@ -2,12 +2,14 @@
 id: person/jad-ibn-dirham
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/jad-ibn-dirham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/jad-ibn-dirham.md}
 ---
-## Özet
-Marwan ibn Muhammed'e atfedilen kişi El-Ca'd ibn Dirhem'dir, bu yüzden ona 'Mervan el-Ca'di' denir. İbn el-Nadim'e göre, Mervan ve oğlunun öğretmeniydi, bu yüzden onu sapkınlığa dahil etmiştir. {cite:fihrist-ibn-al-nadim p.472-473}
 
-Hisham ibn Abd al-Malik, Halifeliği sırasında Khalid ibn Abdullah al-Kasri ile hapis süresini uzattıktan sonra onu öldürdü. Al-Ja'd ailesinin Hisham'a zayıflıklarından ve hapis süresinden şikayet eden bir hikaye anlattığı söylenir; bu yüzden Hisham, Halid'e ölümünü yazdı, bu yüzden Hadha gününde Halid'i öldürdü ve bunu kurbanın yerine getirdi; bunu Hisham'ın emriyle kürsüde açıkladı. {cite:fihrist-ibn-al-nadim p.472-473}
+## Genel Bakış
+Mervan ibn Muhammed'e atfedilen El-Jad ibn el-Dirhem, bu yüzden "Mervan el-Cadi" adını almıştır. İbn el-Nadim, Mervan ve oğulları için öğretmen olduğunu ve onları yeniliğe çektiğini söyler. {cite:fihrist-ibn-al-nadim p.472-473}
 
-Bu rapor İbn el-Nadim tarafından anlatılmakta olup, biçimi 'Qil'dir. Müzenin bilgilerinde [[person/marwan-ibn-muhammad|Mervan bin Muhammed]], [[person/hisham-ibn-abd-al-malik|Hişam bin Abd al-Malik]] ve [[person/khalid-ibn-abdallah-al-qasri|Halid el-Kasri yer]] almaktadır.
+## Ölümü
+Hisham ibn Abd al-Malik, uzun süre Halifeliği sırasında Halid bin Abdullah el-Kasri ile hapis geçirdikten sonra onun ölümünü emretti. Al-Jaad ailesinin Hiham'a zayıflıklarından ve uzun hapis cezasından şikayet eden bir dilekçe sunduğu söylenir; bu yüzden Hisham, Halid'e yazarak idamını talep etti. Halid, Kurban Bayramı günü onu öldürdü ve kurbanın yerine geçti; Hisham'ın emriyle kurban kürsüsünden duyuruldu. {cite:fihrist-ibn-al-nadim p.472-473}
+
+Bu anlatım İbn el-Nadim'den gelmektedir ve "söylemek" fiiliyle birlikte. Ayrıca müzenin verilerinden bahsedin [[person/marwan-ibn-muhammad|Mervan bin Muhammed]], [[person/hisham-ibn-abd-al-malik|Hisham bin Abd al-Malik]] و [[person/khalid-ibn-abdallah-al-qasri|Halid el-Kasr]].

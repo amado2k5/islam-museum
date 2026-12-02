@@ -1,12 +1,14 @@
 ---
 id: person/muhammad-ibn-al-hanafiyya
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/muhammad-ibn-al-hanafiyya.md}
 ---
+## Abstract
+Ibn Ali bin Abi Talib was a woman from Banu Hanifa. At his death, his father advised him to honor his two brothers, Hasan and Husayn, and told them to treat him as his sword and his father's son. {cite:muruj-al-dhahab p.703}
 
-## Overview
-Son of Ali ibn Abi Talib by a woman of the Banu Hanifa. When his father was dying, he charged him to honour his two brothers al-Hasan and al-Husayn, charged them with him, and said that he was their sword and the son of their father. {cite:muruj-al-dhahab p.703}
+Al-Mas'udi recounted that Ibn al-Zubayr criticized Ali in his sermon, upon which Ibn al-Hanafi came and placed a chair in front of the pulpit and defended his father before Quraysh. {cite:muruj-al-dhahab p.76-77}
 
-## Ibn al-Zubayr
-Al-Mas'udi relates that Ibn al-Zubayr spoke against Ali in his sermon, and Ibn al-Hanafiyya came and set a chair for him in front of the pulpit, and defended his father in the presence of Quraysh. {cite:muruj-al-dhahab p.76-77}
+## Narration from his father Ali (Al-Sallabi)
+Al-Sallabi considers him one of Ali's family and narrates from him. He was the son of the Hanafis and was born during the caliphate of Umar. His death is commemorated according to the following views: 73 Hiri, some 80 Hijri, some 81 Hijri, some 82 Hijri, some 93 Hijri {cite:sallabi-ali-vol1 p. 71} He said.

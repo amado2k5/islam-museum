@@ -1,11 +1,12 @@
 ---
 id: person/razin-ibn-muawiya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/razin-ibn-muawiya.md}
 ---
 ## موجز
-أبو الحسن رزين بن معاوية العبدري الأندلسي السرقسطي مصنف تجريد الصحاح؛ روى كتاب البخاري عن أبي مكتوم بن أبي ذر وكتاب مسلم عن الحسين القطري، وجاور بمكة دهراً، وتوفي في المحرم سنة خمس وثلاثين وخمسمائة. {cite:shadharat-dhahab p. 586}
+أبو الحسن رازين بن معاوية العبدري الأندلسي السراقصي، مؤلف *تجريد السيحاء*، نقل كتاب البخاري من أبو مكتوم بن أبي ذر وكتاب مسلم من الحسين القطري. أقام في مكة لفترة طويلة وتوفي في محرم عام 535. {cite:shadharat-dhahab p. 586}
 
-## كتابه عند ابن الأثير
-يصف [[person/ibn-al-athir-al-jazri|ابن الأثير]] كتاب رزين [[work/tajrid-al-sihah|تجريد الصحاح]] بأنه أكبر كتب الجمع بين الأصول وأعمّها، لأنه حوى الكتب الستة، ويأخذ عليه وضع أحاديث في غير أبوابها، والتكرار والترك، وإدخال فقه مالك وتراجم أبواب البخاري؛ وعلى نقده بنى [[work/jami-al-usul|جامع الأصول]]. {cite:jami-al-usul-arnaut-2016 p. 57} {cite:jami-al-usul-arnaut-2016 p. 61}
+## كتابه في رواية ابن الأثير
+[[person/ibn-al-athir-al-jazri|ابن الأثير]] يصف رازين [[work/tajrid-al-sihah|تجري السيحة]] كأكبر وأكثر التجميعات شمولا التي جمعت بين الكتب المصدرية، لأنها احتوت على جميع الكتب الستة، مع انتقامها بسبب الحديث الخاطئ والتكرار والحذف، وعلى تضمين فقه مالك وعناوين فصول البخاري؛ [[work/jami-al-usul|جامع الأصل]] نشأت من هذا النقد. {cite:jami-al-usul-arnaut-2016 p. 57} {cite:jami-al-usul-arnaut-2016 p. 61}

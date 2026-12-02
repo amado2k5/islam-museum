@@ -2,10 +2,11 @@
 id: person/abd-al-aziz-al-darawardi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-aziz-al-darawardi.md}
 ---
 ## جائزہ
-عبد العزیز بن محمد بن عبید دراوردی، ولاء کے اعتبار سے جہنی، مدنی، ابو محمد، محدث تھے۔ وہ 186ھ بمطابق 802ء میں فوت ہوئے؛ زرکلی نے سالِ ولادت نہیں دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}۔
+عبدالعزیز ابن محمد بن عبید الدوردی، الجہانی بالوفا، مدینہ، ابو محمد، ایک عالم حدیث تھے۔ وہ 186 ہجری ⁦(802 عیسوی)⁩ میں وفات پا گئے، اور الزرکالی نے ان کی پیدائش کا سال ذکر نہیں کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}.
 
-## ان سے روایت کرنے والے اور نسبت
-ان سے بہت سے لوگوں نے روایت کی، جن میں سفیان اور شعبہ ہیں۔ زرکلی اضافہ کرتے ہیں کہ ان کا حافظہ خراب تھا، اور یہ حکم کسی کی طرف منسوب نہیں کرتے۔ ان کی نسبت دراورد کی طرف ہے جو خراسان کا ایک گاؤں ہے اور ان کا اصل وہیں سے تھا؛ ان کی ولادت اور وفات مدینہ میں ہوئی {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}۔
+## اس کے اور اس کی نسل کے راوی
+ان کے بارے میں بہت سے راوی روایت کرتے ہیں، جن میں سفیان اور شبہہ شامل ہیں۔ الزرقالی مزید کہتے ہیں کہ وہ کم یاد شدہ ہیں اور یہ حکم کسی کو منسوب نہیں کیا گیا۔ انہیں دارور سے منسوب کیا جاتا ہے، جو خراسان کے گاؤں میں سے ایک ہے، اور ان کی پیدائش اور وفات مدینہ میں {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}.

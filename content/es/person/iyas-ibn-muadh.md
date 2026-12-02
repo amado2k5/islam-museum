@@ -2,13 +2,14 @@
 id: person/iyas-ibn-muadh
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/iyas-ibn-muadh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/iyas-ibn-muadh.md}
 ---
-Iyas ibn Mu'adh ibn Anas al-Awsi, un joven de Yathrib, que llegó a La Meca en una delegación de su pueblo, entre ellos Abu al-Haysar Anas ibn Rafi'. Buscaban una alianza con Quraysh contra el Khazraj, poco antes de la batalla de Bu'ath. {cite:mubarakpuri-raheeq}
 
-El Profeta vino a ellos, se sentó con ellos, los llamó al Islam y les recitó el Corán. Iyas dijo: «Pueblo mío, por Dios, esto es mejor que lo que vinisteis a buscar». Abu al-Haysar cogió un puñado de polvo de al-Batha y le golpeó la cara con él, diciendo: "Déjanos en paz, porque por mi vida vinimos por algo distinto a esto." Iyas guardó silencio. Regresaron a Yathrib, y Iyas no vivió mucho tiempo. Murió declarando la unidad de Dios, magnificándole y alabándole. {cite:mubarakpuri-raheeq}
+## Sinopsis
+Iyas bin Mu'adh bin Anas al-Awsi era un joven de Yathrib. Llegó a La Meca con una delegación de su pueblo, incluido Abu al-Haysar Anas bin Rafi', exigiendo un juramento de los Quraysh contra Khazraj, justo antes de la batalla de Baaz. {cite:mubarakpuri-raheeq}
 
+El profeta se le acercó, se sentó a su lado, le invitó al Islam y recitó el Corán ante él. Iyas dijo: «Oh pueblo, por Dios, esto es mejor que lo que habéis venido a buscar». Abu al-Haysar tomó un puñado de barro de Batha y le golpeó en la cara, diciendo: Dejadnos en silencio, hemos venido por algo distinto a esto. Iyas guardó silencio; luego regresó a Yathrib, y no tardó mucho en morir Iyas mientras recitaba Tahleel, Takbir y alababa a Alá. {cite:mubarakpuri-raheeq}
 
-## En la temporada (al-Raheeq al-Makhtum p.132)
-Llegó en una delegación de los Aws buscando una alianza con los Quraysh contra los Khazraj. El Profeta se sentó con él y les presentó el Islam poco antes de la batalla de Bu'ath, a principios del undécimo año de la misión ([[event/offering-islam-to-the-tribes|Ofreciendo el Islam a las tribus]]) {cite:mubarakpuri-raheeq p.132}.
+## En la temporada («Al-Raheeq Al-Makhutum» p.132)
+Llegaron en la delegación de Aws exigiendo un juramento de los Quraysh contra Khazraj, y el Profeta se sentó con ellos y les presentó el Islam. Esto tuvo lugar poco antes de la batalla de Baaz, al comienzo del undécimo año de la Profecía. ([[event/offering-islam-to-the-tribes|Presentando el islam ante las tribus]]) {cite:mubarakpuri-raheeq p.132}.

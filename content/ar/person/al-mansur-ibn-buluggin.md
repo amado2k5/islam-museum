@@ -1,17 +1,18 @@
 ---
 id: person/al-mansur-ibn-buluggin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mansur-ibn-buluggin.md}
 ---
-## موجز
-المنصور بن بلكين بن زيري الصنهاجي ثاني ملوك آل زيري بإفريقية. خلف أباه في ولاية العبيديين {cite:tarikh-ibn-khaldun-ibar}.
+## نظرة عامة
+المنصور بن بلوجين بن زيري السنهاجي، ثاني حكام الزريديين في إفريقيا. خلف والده كحاكم للفاطميين. {cite:tarikh-ibn-khaldun-ibar}
 
-## الحرب على صاحب الحمار
-قاد حرباً على أبي يزيد مخلد بن كيداد، الملقب صاحب الحمار، حين ثار على الدولة الفاطمية وحاصرها في مقرها. وتنتهي الرواية بأن الغلبة كانت للمنصور فقتله {cite:tarikh-ibn-khaldun-ibar}.
+## الحرب ضد رجل الحمار
+قاد حربا ضد أبو يزيد مخلاد بن قيد، الملقب برجل الحمار، عندما ثار على الدولة الفاطمية وحاصرها في مقرها. ينتهي الرواية بالنصر الذي يذهب إلى المنصور الذي قتله. {cite:tarikh-ibn-khaldun-ibar}
 
-## الدولة الحمادية
-عقد لأخيه حماد على أشير والمسيلة، وكان ذلك أصل دولة آل حماد في المغرب الأوسط {cite:tarikh-ibn-khaldun-ibar}.
+## دولة الحماض
+عين أخاه حماد على أشير والمسيلة، وكان ذلك هو أصل دولة بني حماد في وسط الغرب. {cite:tarikh-ibn-khaldun-ibar}
 
 ## ملاحظات للباحثين
-- المصدر العبر لابن خلدون، والبيانات لا تحدد الصفحة الدقيقة في الملخص؛ ولا تواريخ مثبتة. يحتاج إلى مصدر إضافي.
+- المصدر هو "الإبار" لابن خلدون. البيانات لا تسجل الصفحة الدقيقة في الملخص، ولا توجد تواريخ. يحتاج إلى مصدر إضافي.

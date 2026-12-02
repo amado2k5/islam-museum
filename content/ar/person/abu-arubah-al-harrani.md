@@ -2,10 +2,11 @@
 id: person/abu-arubah-al-harrani
 lang: ar
 source_lang: en
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), translation from English"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-arubah-al-harrani.md}
 ---
-## موجز
-أبو عروبة الحراني، الحسين بن أبي معشر محمد بن مودود السلمي، محدّث من حرّان، وُلد نحو سنة 222هـ/837م. وتقول مادة الموسوعة ⁦(وقّعها ف. روزنتال)⁩ إن أخباره لا تُعرف إلا أسماء شيوخه وتلاميذه، وبعضهم مشهور جدًا. {cite:encyclopaedia-of-islam-2 vol. 1 p. 125}
+## نظرة عامة
+أبو أروبة الحراني، الحسين بن أبي مشار محمد بن مودود السلامي، كان عالم حديث في حران، ولد حوالي 222/837. تقول موسوعة، الموقع من ف. روزنتال، إنه لا يعرف تقريبا عن حياته سوى أسماء معلميه وتلاميذه، بعضهم مشهور جدا. {cite:encyclopaedia-of-islam-2 vol. 1 p. 125}
 
-## مؤلفاته
-ربما تولّى القضاء أو الإفتاء في حرّان. ويقول ابن عساكر، كما ينقل الذهبي، إنه كان يميل إلى بني أمية. وذكر الفهرست أن له كتابًا واحدًا، مجموعة أحاديث يرويها عن شيوخه، ويُرجَّح أنه الطبقات التي ينسبها الذهبي إليه. وله تاريخ حرّان أو تراجم علمائها، وكتاب الأوائل. {cite:encyclopaedia-of-islam-2 vol. 1 p. 126}
+## الأعمال
+قد يكون قاضيا أو مفتيا في حران. يقول ابن عسقر، الذي نقل عنه الظهابي، إنه كان من أنصار الأمويين. وفقا للفهريست، كتب عملا واحدا، مجموعة من التقاليد التي نقلت بسلطة معلميه، ويبدو أنها نفس الطبقة التي يستشهد بها الذهبي باسمه. لا يزال مقتطف من الطبقة عن الرجال حول محمد محفوظا في دمشق. وينسب إليه أيضا كتابة تاريخ الحران، أو مجموعة من السير الذاتية لعلماء الحران، وكتاب العويل. {cite:encyclopaedia-of-islam-2 vol. 1 p. 126}

@@ -1,22 +1,23 @@
 ---
 id: person/abbad-ibn-qays-mutah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abbad-ibn-qays-mutah.md}
 ---
 
-## موجز
-[[person/abbad-ibn-qays-mutah|عبّاد بن قيس بن عَبْسة]] الأنصاري الخزرجي، شهد بدرًا مع أخيه سُبيع بن قيس، وقُتل يوم مؤتة {cite:usd-al-ghaba ص628}.
+## نظرة عامة
+[[person/abbad-ibn-qays-mutah|عباد بن قيص بن عبصى]] الأنصاري الخزرجي. شهد بدر مع أخيه سبيب بن قيس، وقتل في يوم المعتة. {cite:usd-al-ghaba p. 628}
 
-## نسبه
-من بني عدي بن كعب من الخزرج، وقيل اسم أبيه عيشة {cite:usd-al-ghaba ص628}.
+## النسب
+كان من بني عدي بن كعب من الخزرج. ويقال أيضا إن اسم والده كان عائشة {cite:usd-al-ghaba p. 628}.
 
-## بدر ومؤتة
-شهد بدرًا هو وأخوه سُبيع بن قيس، وقُتل يوم مؤتة {cite:usd-al-ghaba ص628}.
+## بدر ومعا
+شهد بدر مع أخيه صبي بن قيس، وقتل في معتة {cite:usd-al-ghaba p. 628}.
 
-## للزوار الصغار
-عباد بن قيس من الأنصار، شهد بدرًا مع أخيه، وقُتل في مؤتة.
+## للزوار الشباب
+كان عباد بن قيص من الأنصار. شهد بدر مع أخيه وقتل في مؤتة.
 
 ## ملاحظات للباحثين
-- اختلاف اسم أبيه بين «قيس» و«عيشة»، أشار إليه ابن الأثير بقوله «وقيل» ولم نرجّح.
-- تفاصيل مقتله في مؤتة لم ترد في النص المقروء؛ تُراجع في ابن إسحاق والواقدي قبل إضافتها.
+- يعطى اسم والده بشكل مختلف مثل "قيس" و"عائشة". يدخل ابن الأثير الثاني ب "يقول" ⁦(«وقيل»)⁩، ولم نفضل أيا منهما.
+- تفاصيل وفاته في معتة لا تظهر في النص الذي قرأناه. يجب التحقق منها مع ابن إسحاق والوقيدي قبل إضافتها.

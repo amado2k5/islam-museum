@@ -2,15 +2,16 @@
 id: group/banu-al-harith-al-khazraj
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/banu-al-harith-al-khazraj.md}
 ---
-## خلاصہ
-[[group/al-khazraj|خزرج]] کا ایک بطن، یعنی بنو الحارث بن الخزرج الاکبر بن حارثہ، جو بلحارث کے نام سے معروف ہیں۔ {cite:samhudi-wafa-al-wafa p.210-211}
+## جائزہ
+شاخ [[group/al-khazraj|ال، خزراج]]: بنو الحارث ابن الخزراج الاکبر ابن حارثہ، جنہیں بالی الحارث کے نام سے جانا جاتا ہے۔ {cite:samhudi-wafa-al-wafa p.210-211}
 
-## گھر
-وہ [[place/medina|مدینہ]] میں وادیِ بطحان کے مشرق کی بلندیوں اور صُعیب کی مٹی میں اترے۔ انہوں نے ایک قلعہ بنایا جس کے نام پر [[place/al-sunh|سنح]] کا علاقہ مشہور ہوا۔ {cite:samhudi-wafa-al-wafa p.210-211}
+## ان کے گھر
+وہ العولی میں آباد ہوئے، جو وادی بیتھان کے مشرق میں اور سعیب کے مزار کے قریب ہے، [[place/medina|شہر]]. انہوں نے مضبوط گھر اور ایک علاقہ تعمیر کیا [[place/al-sunh|سنت]] اس کا نام اس کے نام پر رکھا گیا تھا۔ {cite:samhudi-wafa-al-wafa p.210-211}
 
-سنح میں جشم اور زید، حارث کے دو بیٹے رہتے تھے۔ وہیں [[person/abu-bakr|ابو بکر]] کا گھر تھا اپنی بیوی بنت خارجہ بن زید کے ساتھ، اور ان کے اور نبی کے گھر کے درمیان ایک میل کا فاصلہ تھا۔ {cite:samhudi-wafa-al-wafa p.210-211}
+جشام اور زید، الحارث کے بیٹے، بڑھاپے میں زندہ تھے۔ [[person/abu-bakr|ابو بکر]] ان کا وہاں اپنی بیوی، خریجہ بن زید کی بیٹی، کے ساتھ ایک گھر تھا، اور یہ نبی کے گھر سے ایک میل دور تھا۔ {cite:samhudi-wafa-al-wafa p.210-211}
 
-## انصار کے گھروں میں ان کا درجہ
-صحیح روایت میں فضیلت کے اعتبار سے یہ انصار کے گھروں میں تیسرے نمبر پر ہیں۔ {cite:sahih-al-bukhari 3807}
+## ان کی حیثیت حامیوں کے گھروں میں
+آڈیو رپورٹس کی عمدگی میں، وہ انصار خاندانوں میں تیسرے نمبر پر ہیں۔ {cite:sahih-al-bukhari 3807}

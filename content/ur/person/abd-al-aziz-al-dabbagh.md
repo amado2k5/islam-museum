@@ -2,10 +2,11 @@
 id: person/abd-al-aziz-al-dabbagh
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-aziz-al-dabbagh.md}
 ---
 ## جائزہ
-عبدالعزیز بن مسعود، ابو فارس، دباغ، حسنی اشراف میں سے ایک صوفی تھے۔ ان کی پیدائش اور وفات فاس میں ہوئی۔ وہ 1095ھ بمطابق 1684ء میں پیدا ہوئے اور 1132ھ بمطابق 1720ء میں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}۔
+عبدالعزیز بن مسعود، ابو فارس، ایک چمڑا ساز تھا، جو حسنی اشرافیہ میں صوفی تھا۔ وہ فاس میں پیدا ہوا اور وہیں وفات پا گیا۔ وہ 1095 ہجری میں پیدا ہوا، جو 1684 عیسوی کے برابر ہے، اور 1132 ہجری میں وفات پا گیا، جو 1720 عیسوی کے برابر ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}.
 
-## زرکلی ان کے بارے میں کیا کہتے ہیں
-وہ ان پڑھ تھے، نہ پڑھ سکتے تھے نہ لکھ سکتے تھے، اور ان کے پیروکار ان کی تعریف اور ان سے خارقِ عادت باتیں نقل کرنے میں مبالغہ کرتے تھے۔ احمد بن مبارک لمطی نے ان کی خصلتوں اور ان کے درمیان ہونے والی گفتگو پر «الابریز من کلام سیدی عبدالعزیز» لکھی جو دو حصوں میں چھپی ہوئی ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}۔
+## الزرکالی نے اپنے بارے میں کیا کہا
+وہ ناخواندہ تھے، نہ پڑھتے تھے نہ لکھتے تھے، اور ان کے پیروکار ان کی تعریف میں مبالغہ آرائی کرتے اور ان کے بارے میں غیر معمولی کہانیاں سناتے۔ احمد بن مبارک اللامتی نے کتاب "الابریز من کلام سیدی عبدالعزیز" دو جلدوں میں لکھی، جس میں ان کی خصوصیات اور ان کے درمیان مکالمے شامل تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}.

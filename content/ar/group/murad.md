@@ -1,11 +1,12 @@
 ---
 id: group/murad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/murad.md}
 ---
-## موجز
-قبيلة يمانية يعدّها ابن إسحاق مع زبيد في [[group/madhhij|مذحج]] حين استعمل النبي فروة بن مسيك «على مراد وزبيد ومذحج كلها». {cite:ibn-hisham-saqqa 4/229}
+## نظرة عامة
+قبيلة يمنية يعتبرها ابن إسحاق من بين زبيد [[group/madhhij|مادهيج]]، عندما عين النبي فروه بن مسيك "على مراد وزبيد وكل المدهج". {cite:ibn-hisham-saqqa 4/229}
 
 ## في سيرة ابن هشام
-أصابتها [[group/banu-hamdan|همدان]] قبيل الإسلام في [[event/battle-of-al-radm|يوم الردم]] حتى أثخنوها. {cite:ibn-hisham-saqqa 4/228} وقدم منها [[person/farwa-ibn-musayk|فروة بن مسيك]] على النبي مفارقاً لملوك كندة فأسلم؛ انظر [[event/delegation-of-farwa-ibn-musayk|قدوم فروة بن مسيك]]. {cite:ibn-hisham-saqqa 4/228} {cite:ibn-hisham-saqqa 4/229} ومنها [[person/qays-ibn-makshuh|قيس بن مكشوح]] سيد قومه الذي دعاه عمرو بن معدي كرب إلى الذهاب إلى النبي فأبى وسفّه رأيه. {cite:ibn-hisham-saqqa 4/230}
+قبل الإسلام بقليل، [[group/banu-hamdan|حمدان]] ضربهم على [[event/battle-of-al-radm|يوم الردم]] وألحق بهم خسائر فادحة. {cite:ibn-hisham-saqqa 4/228} منهم جاءوا [[person/farwa-ibn-musayk|فروه بن مسيك]] إلى النبي، منفصلا عن ملوك كيندا، واعتنق الإسلام؛ انظر [[event/delegation-of-farwa-ibn-musayk|وصول فاروه بن مسيك]]. {cite:ibn-hisham-saqqa 4/228} {cite:ibn-hisham-saqqa 4/229} منهم جاءوا [[person/qays-ibn-makshuh|قيس بن مخشوه]]، سيد شعبه، الذي دعاه عمرو بن مادي كريب للذهاب إلى النبي؛ رفض وسخر من رأيه. {cite:ibn-hisham-saqqa 4/230}

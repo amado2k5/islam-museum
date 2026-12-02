@@ -1,13 +1,14 @@
 ---
 id: event/balat-al-shuhada
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/balat-al-shuhada.md}
 ---
-## موجز
-يذكر المقري في «نفح الطيب» أن [[person/abd-al-rahman-al-ghafiqi|عبد الرحمن بن عبد الله الغافقي]]، أمير الأندلس، غزا أرض الإفرنجة. وأصيب عسكره في رمضان سنة 114هـ بموضع يعرف [[place/balat-al-shuhada|ببلاط الشهداء]]، وبه عُرفت الغزوة. {cite:nafh-tib-maqqari p. 272}
+## نظرة عامة
+يروي المقري في "نفية الطيب" أن [[person/abd-al-rahman-al-ghafiqi|عبد الرحمن بن عبد الله الغافقي]]، أمير الأندلس، غزا أرض الفرنجة. تعرض جيشه لضرب في رمضان 114 ه في مكان يعرف ب [[place/balat-al-shuhada|بلطة الشهداء]]، وأصبحت الغارة معروفة بها. {cite:nafh-tib-maqqari p. 272}
 
 ## قراءة حديثة
-يذكر كتاب الصلابي عن الدولة الأموية أن القائد حاول إحياء مشروع موسى بن نصير بعد نحو عشرين عاماً من ضياعه. ويرى الكتاب أن موسى كان يخطط لعبور جبال البرانس، وأن استدعاء الوليد له قطع المشروع. {cite:salabi-umayyad-state-2020 p.79-80}
+يقول كتاب السلبي عن الدولة الأموية إن القائد حاول إحياء مشروع موسى بن نصير بعد حوالي عشرين عاما من فقدانه. يرى الكتاب أن موسى كان يخطط لعبور جبال البرانس، وأن استدعاء الوليد له أنهى المشروع. {cite:salabi-umayyad-state-2020 p.79-80}
 
-التاريخ الميلادي ⁦(نحو تشرين الأول/أكتوبر 732م)⁩ محسوب بالتحويل.
+التاريخ الغريغوري ⁦(حوالي أكتوبر 732 ميلادي)⁩ مشتق من التحول الديني.

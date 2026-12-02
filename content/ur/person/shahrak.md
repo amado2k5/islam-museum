@@ -2,12 +2,13 @@
 id: person/shahrak
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/shahrak.md}
 ---
 ## خلاصہ
-شہرک فارس کا مرزبان اور اس کا والی تھا۔ منقول مواد کے مطابق اس کے نزدیک عربوں کا فارس آنا سب سے بڑا مسئلہ تھا، تو اس نے ایک بڑا لشکر جمع کیا اور ریشہر تک گیا۔ {cite:futuh-buldan-maarif-1407}
+فارس کا کپتان اور اس کا حکمران شہرک۔ منتقل شدہ مواد کے مطابق اسے سب سے بڑی تصادم قرار دیا گیا ہے جس کا سامنا اس نے کیا جب عرب فارس پہنچے، بڑے گروہ جمع کیے اور رشار تک مارچ کیا۔ {cite:futuh-buldan-maarif-1407}
 
-## ریشہر
-وہ [[event/battle-of-rayshahr|ریشہر کی جنگ]] میں شریک ہوا، اور اسی جنگ میں سوار بن ہمام عبدی نے اسے نیزہ مار کر اس کے گھوڑے سے گرا کر قتل کر دیا۔ اس نے ایک وادی پر ایک شخص کو ایک گروہ کے ساتھ مقرر کیا، اور انہیں حکم دیا کہ وہاں سے کوئی بھاگنے والا گزرے تو اسے قتل کر دیں۔ {cite:futuh-buldan-maarif-1407}
+## مہینہ
+حصہ لیں [[event/battle-of-rayshahr|رچرڈ کی جنگ]]، جہاں سوار بن حمام العبدی نے اس کے گھوڑے کو چھرا گھونپ کر قتل کر دیا۔ اس نے ایک آدمی کو گروپوں میں وادی میں بھیجا اور حکم دیا کہ کوئی مفرور اس وقت تک نہ گزرے جب تک کہ وہ اسے قتل نہ کرے۔ {cite:futuh-buldan-maarif-1407}
 
-اس موضوع پر مزید ماخذ درکار ہے۔
+مزید وسائل کی ضرورت ہے۔

@@ -2,12 +2,11 @@
 id: person/unayf-ibn-milla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/unayf-ibn-milla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/unayf-ibn-milla.md}
 ---
-
-## Özet
-Jadham'dan [[group/banu-dubayb|al-Dhubayb'dan]], Hasan ibn Millah [[person/hassan-ibn-milla|'ın kardeşi; Rigal mollasının atında Zeyd ibn Haritha'nın]] ordusuna onunla birlikte [[person/abu-zayd-ibn-amr-al-dubaybi|gitti]]. Yoldaşları dilinden korktu ve sadece Hassan konuşmasını tavsiye etti. {cite:ibn-hisham-saqqa 4/262} Ordudan bir şövalye onları götürdüğünde, onu saldırmaya teşvik etmek için İslam öncesi dilden bir kelime söyledi, ancak Hasan onu durdurdu ve o gece Rifa'ah ibn Zayd'a gitti. {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263}
+## Genel Bakış
+Kim o? [[group/banu-dubayb|Ayı]] Aman Tanrım, kardeşim. [[person/hassan-ibn-milla|Hasan bin Millah]]. Onunla ve onunla birlikte binerdi [[person/abu-zayd-ibn-amr-al-dubaybi|Ebu Zaid bin Amr]] Zaid ibn Haritha'nın ordusuna, Mila Raghal'ın atına binerek. Yoldaşları dilinden korktu ve sadece Hassan'ın konuşacağına karar verdiler. {cite:ibn-hisham-saqqa 4/262}. Ordudan bir şövalye onları püskürttüğünde, İslam'ın önünde savaşmalarını teşvik eden bir söz söyledi, Hasan onu bağladı ve o gece Rifa ibn Zayd'a gitti {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263}.
 
 ## Roman İşaretleri
-- Rapor, İbn İshaq'a göre [[event/raid-of-zayd-on-judham|Jadham Savaşı]] bağlamından, isimlendirilmiş bir aktarım zinciri olmadan alınmıştır. {cite:ibn-hisham-saqqa 4/262}
+- Rapor, şu bağlamda sunulmaktadır [[event/raid-of-zayd-on-judham|Goodham Baskını]] İbn İşak'ta, isimsiz bir zincir olmadan. {cite:ibn-hisham-saqqa 4/262}

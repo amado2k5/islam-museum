@@ -1,18 +1,12 @@
 ---
 id: building/bibi-ka-maqbara
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/brookes-gardens-of-paradise-1987, pp. 160-161"
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/building/bibi-ka-maqbara.md}
 ---
-## موجز
-بيبي كا مقبرة في أورنگ‌آباد بالدكن ضريح لزوج [[person/aurangzeb-mughal|أورنگزيب]] الأولى، على مثال [[building/taj-mahal|تاج محل]]. وينسبه [[person/john-brookes|بروكس]] إلى أورنگزيب نفسه. {cite:brookes-gardens-of-paradise-1987 p.160}
+## نظرة عامة
+مقبرة بيبي في أورانجاباد في الدكن هي قبر الزوجة الأولى ل [[person/aurangzeb-mughal|أورنجزيب]]، مستوحى من [[building/taj-mahal|تاج محل]]. [[person/john-brookes|بروكس]] وينسب ذلك إلى أورنجزيب نفسه. {cite:brookes-gardens-of-paradise-1987 p.160}
 
-## رأي بروكس فيه
-يرى بروكس أنه نسخة ضعيفة من تصميم التاج، وأن كثرة عناصره المبنية في الغالب بالجص لأسباب اقتصادية تخلق أثراً قلقاً لا يلائم فكرة الضريح، ويستدل به على أن ذروة التصميم المغولي قد مضت؛ وهذا حكمه. ويربط ذلك بضيق الخزانة بعد برنامج البناء الكبير في عهد شاه جهان. {cite:brookes-gardens-of-paradise-1987 p.160} {cite:brookes-gardens-of-paradise-1987 p.161}
+## تقييم بروكس
+اعتبرها بروكس نسخة ضعيفة من نموذج تاج التاج: حيث خلقت عناصرها الكثيرة، المصنوعة في الغالب من الجبس للاقتصاد، مما خلق تأثيرا قلقا يتعارض مع غرض القبر وأظهر أن ذروة الفن المغولي قد انتهى؛ هذا هو حكمه. ربطه بنزاد الكنز الذي تركه برنامج بناء شاه جهان. {cite:brookes-gardens-of-paradise-1987 p.160} {cite:brookes-gardens-of-paradise-1987 p.161}

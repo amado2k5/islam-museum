@@ -1,11 +1,12 @@
 ---
 id: person/ahmad-ibn-yahya-ibn-al-hadi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/ahmad-ibn-yahya-ibn-al-hadi.md}
 ---
-## موجز
-ابن الإمام الهادي، صحبه إلى نجران سنة 294هـ، وأرسله لصرف بني ربيعة من راحة فصرفهم وجاء بهم إليه.
+## نظرة عامة
+ابن الإمام الهادي، الذي رافقه إلى نجران في عام 294 من الهجرة؛ أرسل لطرد بني الربيعة من الرحة، فأعادهم إلى والده.
 
 ## تفصيل
-يذكر الكتاب أن أحمد بن يحيى كان مع أبيه في مسيره إلى نجران ومعه جماعة من بني عمه، وأن الهادي أرسله إلى راحة في شعبان 294هـ، فلما وصل وجد القوم قد اشتبكوا فصرف بني ربيعة ومن معهم وجاء بهم إلى الهادي. وفي الكتاب أنه قاد الجماعة التي ذهبت من عند أبيه، وليس فيه تاريخ ميلاد أو وفاة له في هذه الصفحات.
+يذكر الكتاب أن أحمد بن يحيى رافق والده في السير إلى نجران مع مجموعة من أبناء عمومته، وأن الهادي أرسله إلى رحة في شعبان في عام 294 من الهجرة. عند وصوله، وجد كلا الجانبين في قتال، وصد بني الربيع ورفاقهم، وأحضرهم أمام والده. لا تذكر هذه الصفحات تواريخ الميلاد أو الوفاة.

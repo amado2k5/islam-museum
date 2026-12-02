@@ -1,15 +1,16 @@
 ---
 id: event/mushayil-revolt
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mushayil-revolt.md}
 ---
-## موجز
-عند البلاذري انتقض أهل أرمينية في ولاية [[person/hasan-ibn-qahtaba|الحسن بن قحطبة الطائي]]، وكان رئيسهم [[person/mushayil-al-armani|موشائيل الأرمني]]. {cite:futuh-buldan-maarif-1407 p.295}
+## نظرة عامة
+يروي البلذوري أن شعب أرمينيا تمرد في حكم [[person/hasan-ibn-qahtaba|الحسن بن قحطابا الطائي]]، وكان قائدهم هو [[person/mushayil-al-armani|مشيل الأرمني]]. {cite:futuh-buldan-maarif-1407 p.295}
 
-## الخبر
-جاء ذلك بعد عزل ابن أسيد وبكار بن مسلم العقيلي. فبعث [[person/al-mansur|المنصور]] الأمداد وعليهم عامر بن إسماعيل. وواقع الحسن موشائيل فقُتل وتفرقت جموعه، واستقامت له الأمور. {cite:futuh-buldan-maarif-1407 p.295}
+## الحدث
+جاء ذلك بعد إقالة ابن السيد وبكر بن مسلم العقيلي. [[person/al-mansur|المنصور]] وأرسل تعزيزات تحت قيادة أمير بن إسماعيل. التقى الحسن مشيل في المعركة، فقتل وتفرق جحافله، وتم ترتيب الأمور للحسن. {cite:futuh-buldan-maarif-1407 p.295}
 
-ويذكر البلاذري أنه نُسب إلى الحسن نهر الحسن ببيلقان، وباغ الحسن ببرذعة، والضياع المعروفة بالحسنية. {cite:futuh-buldan-maarif-1407 p.295}
+يقول البلذوري إن نهر الحسن في البيلاقان، وباغ الحسن في برداع، والعقارات المعروفة باسم الحسنية سميت باسم الحسن. {cite:futuh-buldan-maarif-1407 p.295}
 
-التاريخ في خلافة المنصور، تقدير مشتق، ويحتاج إلى مصدر إضافي.
+التاريخ يقع في خلافة المنصور؛ إنه تقدير مشتق ويحتاج إلى مصدر إضافي.

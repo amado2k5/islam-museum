@@ -2,16 +2,17 @@
 id: concept/hilal-fiqh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/hilal-fiqh.md}
 ---
 ## خلاصہ
-ہلال لغت میں چاند کی ایک خاص حالت کو کہتے ہیں، اور اصطلاح میں مہینے کی پہلی رات نظر آنے والی روشن جھلک۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552}
+لغوی معنوں میں، ہلال چاند کو ایک خاص حالت میں ظاہر کرتا ہے؛ تکنیکی طور پر، یہ چاند کے روشن حصے کو پہلی رات میں پہلی بار دیکھنا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552}
 
-## چاند کی تاریخیں بطور اوقات
-شریعت نے چاند کو لوگوں کے اوقات قرار دیا ہے: مؤجل معاملات، حج اور روزے کے اوقات، اور وہ امور جن کے شرعی احکام ہیں جیسے عدت، دودھ پلانے کی مدت اور ایلاء کی مہلت۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553}
+## ہلال نقصان کی طرح ہے
+قانون ساز لوگوں کے لیے ہلال کے اوقات مقرر کرتا تھا: لین دین، رسومات ⁦(حج، روزہ اور اس کی خلاف ورزی کرنا)⁩، اور قانونی اثرات جیسے انتظار کے ادوار، دودھ پلانے کے ادوار، اور پرہیز کے ادوار کو مؤخر کرنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553}
 
-## عبادات اور معاملات
-عبادات کے اوقات صرف شریعت مقرر کرتی ہے، جبکہ معاملات کے اوقات فریقین کے اتفاق سے طے ہوتے ہیں، اور مطلق مہینے کو قمری مہینہ سمجھا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
+## عبادت اور لین دین
+صرف قانون ساز عبادت کے اوقات کا تعین کرتا ہے؛ لین دین کا وقت فریقین کے درمیان طے پایا جاتا ہے، اور غیر مشروط مہینہ قمری مہینہ سمجھا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
 
-## چاند کا چھوٹا یا بڑا ہونا
-مہینے کے آغاز کے تعین میں چاند کا بڑا یا چھوٹا ہونا معیار نہیں، بلکہ اصل معیار رؤیت کی رات ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
+## ہلال کا سائز
+ہلال کا سائز مہینے کے آغاز کی علامت نہیں ہے؛ اصل بات دیکھنے کی رات ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}

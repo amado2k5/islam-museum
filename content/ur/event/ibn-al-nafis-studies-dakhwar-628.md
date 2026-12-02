@@ -2,10 +2,11 @@
 id: event/ibn-al-nafis-studies-dakhwar-628
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-al-nafis-studies-dakhwar-628.md}
 ---
 ## خلاصہ
-ابن نفیس نے دمشق میں شیخ مہذب الدین دخوار، دمشق کے شیخ الطب، سے طب پڑھی اور صنعت اور علاج میں مہارت حاصل کی {cite:tarikh-islam-dhahabi s.a. 687 p. 312}؛ دخوار کی وفات 628ھ/1230ء میں ہوئی، اس لیے یہ تحصیل اس سے پہلے کی ہے {cite:encyclopaedia-of-islam-2 vol. 3 p. 897} {cite:shadharat-dhahab p. 127-128}۔
+ابن النفیس نے دمشق کے شیخ طب شیخ محب الدین الدخور کے زیر نگرانی طب کی تعلیم حاصل کی اور ہنر اور علاج میں نمایاں مقام حاصل کیا {cite:tarikh-islam-dhahabi s.a. 687 p. 312}; الدخور 628/1230 میں وفات پا گئے، لہٰذا پیشہ ورانہ تربیت کا دور اس سال سے پہلے تھا {cite:encyclopaedia-of-islam-2 vol. 3 p. 897} {cite:shadharat-dhahab p. 127-128}.
 
-## «المبدعون» کی روایت
-طارق سویدان کے مطابق 629ھ میں بائیس سال کی عمر میں ایک بخار آیا جس کا علاج اطباء نے غلط کیا؛ اس سے اطباء کے بارے میں بدگمانی ہوئی اور انھوں نے طب پڑھنے کا عزم کیا۔ والد نے مخالفت کی پھر دمشق کے نوری اسپتال میں داخل کرایا جہاں مہذب الدین عبد الرحیم اور عمران اسرائیلی سے پڑھے {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:05:30} {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:07:30}۔
+## تخلیق کاروں کا ناول
+طارق السویدان بیان کرتے ہیں کہ 629 ہجری میں بائیس سال کی عمر میں ڈاکٹروں کے غلط علاج کے باعث انہیں ایک بخار لاحق ہوا، جس کی وجہ سے وہ ڈاکٹروں کے خلاف ہو گئے اور طب کی طرف گئے۔ ان کے والد نے اعتراض کیا، پھر انہیں دمشق کے نوری ہسپتال میں داخل کروا دیا، جہاں انہوں نے محب الدین عبد الرحیم اور عمران الاسرائیلی کی نگرانی میں تعلیم حاصل کی {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:05:30} {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:07:30}.

@@ -1,13 +1,14 @@
 ---
 id: event/conquest-of-qinnasrin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-qinnasrin.md}
 ---
-## موجز
-يروي البلاذري أن [[person/abu-ubayda-ibn-al-jarrah|أبا عبيدة]] سار بعد اليرموك إلى حمص ثم إلى [[place/qinnasrin|قنسرين]]، وعلى مقدمته [[person/khalid-ibn-al-walid|خالد بن الوليد]]. فقاتله أهلها ثم لجأوا إلى حصنهم وطلبوا الصلح، فصالحهم على مثل صلح حمص. {cite:futuh-buldan-maarif-1407 p.197}
+## نظرة عامة
+يروي البلذوري أنه بعد يرموك [[person/abu-ubayda-ibn-al-jarrah|أبو عبيدة]] سار إلى حمص ثم إلى [[place/qinnasrin|قناسرين]]، مع [[person/khalid-ibn-al-walid|خالد بن الوليد]] على رأس طليعه. قاتله شعبه، ثم لجأ إلى حصنهم وطلبوا السلام، فعقد معهم السلام بشروط مثل شروط حمص. {cite:futuh-buldan-maarif-1407 p.197}
 
-## نقض الصلح
-كان حاضر قنسرين لتنوخ. دعاهم أبو عبيدة إلى الإسلام فأسلم بعضهم، وأقام بنو صالح بن حلوان من قضاعة على النصرانية. ثم بلغه أن أهل قنسرين نقضوا، فوجه إليهم [[person/al-simt-ibn-al-aswad|السمط بن الأسود الكندي]] فحصرهم وفتحها. {cite:futuh-buldan-maarif-1407 p.197}
+## خرق المعاهدة
+كان رئيس القنصرين من التنوخ. دعاهم أبو عبيضة إلى الإسلام، واحتضنه بعضهم، بينما بقي بني صالح بن حلوان من القاعدة مسيحيين. ثم وصلته أخبار أن شعب القنصرين قد خرقوا المعاهدة، فأرسل ضدهم [[person/al-simt-ibn-al-aswad|السمت بن الأسود الكندي]]، الذي حاصرهم وأخذوه. {cite:futuh-buldan-maarif-1407 p.197}
 
-وصالح أبو عبيدة أهل حاضر حلب على [[concept/jizya|الجزية]]، ثم أسلموا بعد ذلك. والفتح جزء من [[event/conquest-of-syria|فتح الشام]]. التاريخ تقريبي ومشتق.
+عقد أبو عبيدة السلام مع شعب حضر حلب من أجل [[concept/jizya|جزية]]، وأصبحت لاحقا مسلمة. الفتح جزء من [[event/conquest-of-syria|غزو سوريا]]. التاريخ تقريبي ومشتق.

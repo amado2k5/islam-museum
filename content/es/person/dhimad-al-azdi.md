@@ -2,12 +2,15 @@
 id: person/dhimad-al-azdi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/dhimad-al-azdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/dhimad-al-azdi.md}
 ---
-Dimad ibn Tha'laba al-Azdi, de Azd Shanu'a en Yemen. Practicaba conjuros y trataba a la gente por los vientos y la locura. Llegó a La Meca y escuchó a su gente necia decir que Mahoma estaba loco, y dijo: «Si tan solo hubiera visto a este hombre, quizá Dios lo sanaría a través de mí». {cite:sahih-muslim}
 
-Cuando se encontró con el Profeta, dijo: "Mahoma, practico la invocación contra este viento; ¿la aceptarás?" El Profeta dijo: "Seguramente toda alabanza es de Dios. Lo alabamos y buscamos Su ayuda. A quien Dios guíe, nadie puede desviar; a quien deje por el camino, nadie puede guiar. Doy testimonio de que no hay dios sino Dios solo, sin compañero, y que Mahoma es Su siervo y mensajero..." Estas palabras abrumaron a Dimad. Le pidió que las repitiera, y lo hizo tres veces, y luego dijo: "He oído las palabras de adivinos, poetas y hechiceros, pero nunca he oído palabras como las vuestras. Dame tu mano y te prometeré sobre el Islam." Prometió en su propio nombre y en nombre de su pueblo. {cite:sahih-muslim}
+## Sinopsis
+Zamad bin Thalaba Azdi pertenecía a la tribu de Azd Shinwa en Yemen. Solía soplar en el aire y tratar la enfermedad del viento y la locura. Cuando llegó a La Meca, escuchó de la gente insensata de allí que Mahoma estaba loco, así que dijo que si conocía a esa persona, quizá Alá lo sanaría a través de sus manos. {cite:sahih-muslim}
 
-## Su Islam en La Meca (El néctar sellado, p. 134)
-Era de Azd Shanu'a, en Yemen, y practicaba conjuros contra el viento. Oyó a la gente necia de La Meca decir que el Profeta estaba loco, y dijo: «Si yo llegara a este hombre, quizá Dios lo sanaría a través de mí». Cuando el Profeta le presentó la khutba, dijo: «He oído las palabras de los adivinos, las palabras de los hechiceros y las palabras de los poetas, pero nunca he oído palabras como estas de los tuyos». Luego se comprometió al Islam {cite:mubarakpuri-raheeq p. 134} {cite:sahih-muslim 2/525}.
+## Reunión y lealtad
+Cuando se encontró con el Profeta, dijo: 'Solo en este viento; ¿lo necesitas?' El Profeta pronunció las palabras del Sermón de Peregrinación, que incluían alabanza, búsqueda de ayuda, la autoridad de la guía y el error en manos de Alá, y testimonio de la unidad y la profecía. Estas palabras afectaron profundamente a Zamad; le pidió que las repitiera tres veces y dijo que había escuchado las palabras de adivinos, poetas y magos, pero nunca había oído tales palabras. Luego juró lealtad al Islam, tanto por sí mismo como por su nación. {cite:sahih-muslim}
+
+## Su Islam en La Meca (Al-Raheeq Al-Makhtum, p. 134)
+Era de Azd al-Shinu'ah y solía tratar el viento. Al oír de la gente necia de La Meca que el Profeta estaba loco, dijo que si yo acudía a esa persona, quizá Alá lo sanaría a través de mis manos. Cuando el Profeta pronunció el sermón ante ellos, dijo que había escuchado las palabras de adivinos, magos y poetas, pero nunca había oído palabras como las vuestras, y luego juró lealtad al Islam. {cite:mubarakpuri-raheeq p.134} {cite:sahih-muslim 2/525}۔

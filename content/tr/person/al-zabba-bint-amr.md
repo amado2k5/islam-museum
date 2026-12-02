@@ -2,12 +2,13 @@
 id: person/al-zabba-bint-amr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-zabba-bint-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-zabba-bint-amr.md}
 ---
-## Özet
-Al-Zab'a bint Amr ibn Dharb ibn Hassan ibn Udhaynah, babasından sonra hüküm süren bir kraliçeydi. Babasının krallığı, Romalılar tarafından Levant'ın doğusundan Fırat'a kadar uzanıyordu ve evi Khanuqa ile Qarqisiya arasındaki boğazdaydı. {cite:muruj-al-dhahab p.409-412}
+## Genel Bakış
+El-Zabba, babasından sonra hüküm süren kraliçe Amr ibn Zarb ibn Hasan ibn 'Adina'nın kızıydı. Babasının krallığı, Bizanslılar adına doğu Suriye'den Fırat Nehri'ne kadar uzanıyordu ve evi Hanqa Boğazı ile Qarkısiya'daydı. {cite:muruj-al-dhahab p.409-412}
 
-Jadhima kendini kıskanarak onu öldürdü. Sonra Qasir, yatağının altından kazdığı bir tünelden deve üzerinde bir kutuda ona girdi ve kılıcını ona çekerek çıktı. {cite:muruj-al-dhahab p.409-412}
+## Büyükbabalarıyla olan hikayesi
+Büyükbabalarını onu özlemeye zorladı, ta ki onu öldürene kadar. Sonra saray, yatağının altından kazdığı bir tünelden deveyle taşıdığı bir kutuda ona geldi ve kılıcını çekerek ona doğru gitti. {cite:muruj-al-dhahab p.409-412}
 
-Al-Mas'udi, bazılarının yüzüğünü emdiğini ve bunun bir saat zehri olduğunu söylediğini söyler; o da "Amr'ın değil, benim elimle." der. Şehir yıkıldı ve çocuklar yakalandı. {cite:muruj-al-dhahab p.409-412}
+Al-Masoudi, bazılarının onun yüzüğünü emdiğini ve içinde bir saat içinde etkili olan zehir içerdiğini söylediğini ve "Amr'ın eli değil, benim elimle" dediğini söylüyor. Şehir yıkıldı ve çocuklar esir alındı. {cite:muruj-al-dhahab p.409-412}

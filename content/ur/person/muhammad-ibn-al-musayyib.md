@@ -2,11 +2,12 @@
 id: person/muhammad-ibn-al-musayyib
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-al-musayyib.md}
 ---
-## خلاصہ
-ابو الدرداء محمد بن المسیب بن رافع بن مقلد، بنو عقیل کے امیر۔ ابو طاہر اور ان کے ساتھیوں کو قتل کرنے کے بعد انہوں نے موصل کا رخ کیا اور اس پر قبضہ کر کے وہاں اپنی حکومت کی بنیاد رکھی۔ {cite:tarikh-ibn-khaldun-ibar}
 
-بہاء الدولہ نے ابو جعفر حجاج بن ہرمز کو بھیجا تو وہ اس پر غالب آ گئے۔ پھر محمد اپنی قوم اور جمع ہونے والے عرب قبائل کے ساتھ ان کی طرف بڑھے، تو فتح دیلم کو حاصل ہوئی۔ انہوں نے 386ھ ⁦(996ء، تاریخوں کی تبدیلی کے ساتھ)⁩ وفات پائی، ان کے بعد ان کے بھائی علی حاکم ہوئے، پھر حکومت ان کے دوسرے بھائی مقلد کے پاس مستقل ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+ابو الدرداء محمد ابن المسیب ابن رفیع ابن مقلد، ایک شہزادہ [[group/banu-uqayl|بنی عقیل]]. اس نے ابو طاہر اور اس کے ساتھیوں کو قتل کرنے کے بعد موصل میں ان کی حکومت قائم کی، وہاں مارچ کیا اور اسے قبضے میں لے لیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-دیکھیں: [[group/banu-uqayl|بنو عقیل]]۔
+## موصل
+بہاء الدولہ نے ابو جعفر الحجاج ابن ہرمز کو بھیجا، جس نے انہیں شکست دی۔ محمد نے اپنے لوگوں اور عربوں کے ساتھ ان کے خلاف مارچ کیا، اور فتح دیلام کو ملی۔ وہ 386 ہجری ⁦(996 عیسوی، جیسا کہ تبدیلی کا رواج ہے)⁩ میں وفات پا گئے، اور ان کے بھائی علی نے ان کی جگہ لی، یہاں تک کہ ان کے بھائی المقلید کے لیے حکومت مکمل ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar}

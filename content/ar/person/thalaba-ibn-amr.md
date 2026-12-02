@@ -1,15 +1,15 @@
 ---
 id: person/thalaba-ibn-amr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/thalaba-ibn-amr.md}
 ---
+## نظرة عامة
+ثلبة بن [[person/amr-ibn-amir-muzayqiya|عمرو مزيقية]]، من [[group/al-azd|أزد]]. انطلق في هجرة الأزد نحو الحجاز واستقر بين الذلابية و [[place/dhu-qar|ذو قار]]. عندما كبر ابنه وازدادت قوته، انطلق إلى [[place/medina|المدينة]]، استقر هناك وجعلها منزله {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
 
-## موجز
-ثعلبة بن [[person/amr-ibn-amir-muzayqiya|عمرو مزيقياء]] من [[group/al-azd|الأزد]]؛ عطف في هجرة الأزد نحو الحجاز فأقام بين الثعلبية و[[place/dhu-qar|ذي قار]]، فلما كبر ولده وقوي ركنه سار نحو [[place/medina|المدينة]] فأقام بها واستوطنها {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
+## العوس والخزرج
+يقول الرحيق المختوم إن من أبناء هذه الثعلبة كانوا [[group/al-aws|ذا أوز]] و [[group/al-khazraj|الخزراج]]، وهما ابنا حارثا بن ثعلبة {cite:mubarakpuri-raheeq p.17}. وفي مكان آخر، يذكر المؤلف تفضيل سليمان النضاوي بأن الأنصار، من العوس والخزرج، لم يكونوا من عائلة القحطان بل من عائلة [[person/nabit|نبيت بن إسماعيل]] {cite:mubarakpuri-raheeq p.20} {cite:tarikh-ard-al-quran 2/78-86}. لذلك، فإن نسبهم محل جدل بين علماء الأنساب.
 
-## الأوس والخزرج
-يذكر الرحيق المختوم أن من أبناء ثعلبة هذا [[group/al-aws|الأوس]] و[[group/al-khazraj|الخزرج]]، ابني حارثة بن ثعلبة {cite:mubarakpuri-raheeq p.17}. وينقل المؤلف في موضع آخر ترجيح سليمان الندوي أن الأنصار من الأوس والخزرج لم يكونوا من آل قحطان بل من آل [[person/nabit|نابت بن إسماعيل]] {cite:mubarakpuri-raheeq p.20} {cite:tarikh-ard-al-quran 2/78-86}، فنسبهم محل خلاف بين النسابين.
-
-## للزوار الصغار
-ثعلبة جدّ الأوس والخزرج، القبيلتين اللتين سكنتا المدينة ونصرتا النبي بعد الهجرة.
+## للزوار الشباب
+كان ثلبة جد الاوس والخزرج، وهما قبيلتان عاشتا في المدينة ودعمتا النبي بعد الهجرة.

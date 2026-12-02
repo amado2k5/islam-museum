@@ -2,12 +2,13 @@
 id: event/uhud-defection-of-hypocrites
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/uhud-defection-of-hypocrites.md}
 ---
-## خلاصہ
-احد کی طرف جاتے ہوئے، شوط کے قریب، [[person/abdullah-ibn-ubayy|عبداللہ بن ابی]] تقریباً تین سو جنگجوؤں کے ساتھ الگ ہو گیا۔ اس کا بہانہ یہ تھا کہ نبی کریم نے ٹھہرنے کے بارے میں اس کی رائے نہیں مانی۔ مبارکپوری کے نزدیک اس علیحدگی نے پہلی بار وہ نفاق ظاہر کیا جو چھپا ہوا تھا۔ {cite:mubarakpuri-raheeq p.253}
+## جائزہ
+احود جاتے ہوئے، الشط کے قریب، [[person/abdullah-ibn-ubayy|عبداللہ بن عبی]] وہ تقریبا تین سو جنگجوؤں کے ساتھ پیچھے ہٹ گئے۔ ان کا موقف تھا کہ نبی نے شہر میں رہنے کے بارے میں ان کی رائے قبول نہیں کی۔ المبارک فوری کا ماننا ہے کہ اس واپسی نے پہلی بار چھپی ہوئی منافقت کو بے نقاب کیا۔ {cite:mubarakpuri-raheeq p.253}
 
-## ثابت قدمی
-اوس کے بنو حارثہ اور خزرج کے بنو سلمہ واپس لوٹنے کا ارادہ کرنے لگے، پھر ثابت قدم رہے۔ جابر کے والد عبداللہ بن حرام نے منافقین کو واپس لانے کی کوشش کی مگر وہ نہ مانے۔ {cite:mubarakpuri-raheeq p.253}
+## سختی
+الاوس کے بنو حارثہ اور بنو سلیمہ الخزراج واپس آنے والے تھے، لیکن وہ مضبوطی سے ڈٹے رہے۔ عبداللہ ابن حرام، جابر کے والد، نے منافقوں کو پیچھے دھکیلنے کی کوشش کی، لیکن انہوں نے انکار کر دیا۔ {cite:mubarakpuri-raheeq p.253}
 
-یہ [[event/battle-of-uhud|غزوۂ احد]] کا حصہ ہے۔
+یہ اس کا حصہ ہے [[event/battle-of-uhud|معرکہ احد]].

@@ -1,15 +1,14 @@
 ---
 id: person/amir-al-shabi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/amir-al-shabi.md}
 ---
-## موجز
-أُرسل عامر الشعبي رسولاً من الخليفة عبد الملك بن مروان إلى ملك الروم. {cite:salabi-umayyad-state-2020 p.56-57}
+## نظرة عامة
+أرسل أمير الشعبي مبعوثا من الخليفة عبد الملك بن مروان إلى ملك البيزنطيين. {cite:salabi-umayyad-state-2020 p.56-57}
 
-يروي الكتاب أن ملك الروم عدّ إرسال الخليفة رسولاً بلا حراسة دليلاً على قصد الغدر به، وأن الشعبي ردّ بما نجا به. {cite:salabi-umayyad-state-2020 p.56-57}
+## التقرير
+يروي الكتاب أن ملك البيزنطيين فسر إرسال الخليفة لمبعوث غير مرافقة كعلامة على نية خيانته، وأن الشعبي رد بطريقة أنقذته. {cite:salabi-umayyad-state-2020 p.56-57}
 
-ويعلّق صاحب الكتاب بأن نيات الروم لم تكن سليمة مع المسلمين حتى في زمن الصلح والمراسلات؛ وهذا تعليقه هو. {cite:salabi-umayyad-state-2020 p.56-57}
-
-## الرواية عن علي ⁦(الصلابي)⁩
-يذكره الصلابي في الرواة عن علي، وينقل عنه قوله: «أدركت خمسمائة من الصحابة» {cite:sallabi-ali-vol1 p. 73}.
+يعلق مؤلف الكتاب على أن نوايا البيزنطيين تجاه المسلمين لم تكن جيدة حتى في أوقات الهدنة والمراسلات؛ هذا هو تعليق المؤلف. {cite:salabi-umayyad-state-2020 p.56-57}

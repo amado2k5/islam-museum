@@ -1,10 +1,12 @@
 ---
 id: event/conquest-of-tripoli-libya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-tripoli-libya.md}
 ---
-## موجز
-عند البلاذري عن علي بن أبي طلحة، نزل [[person/amr-ibn-al-as|عمرو بن العاص]] [[place/atrabulus|أطرابلس]] سنة ٢٢، فقوتل ثم افتتحها عنوة. وأصاب فيها أحمال بزّيون كثيرة مع تجار، فباعها وقسم ثمنها بين المسلمين. {cite:futuh-buldan-maarif-1407 p.316}
+## نظرة عامة
+يروي البلدوري، بناء على سلطة علي بن أبي طلحة، أن [[person/amr-ibn-al-as|عمرو بن العاص]] نزل في [[place/atrabulus|طرابلس]] وفي عام 22 ه، خاضت القتال ثم استولى عليها بالقوة. أخذ هناك العديد من القماش البيزنطي من التجار، وباعها وقسم ثمنها بين المسلمين. {cite:futuh-buldan-maarif-1407 p.316}
 
-وكتب إلى [[person/umar-ibn-al-khattab|عمر]] أنهم بلغوا أطرابلس، وبينها وبين إفريقية تسعة أيام، وسأله الإذن بغزوها. فنهاه عمر وقال إنها ليست إفريقية بل مفرِّقة غادرة. وعلّل البلاذري ذلك بأن أهلها كانوا يؤدون شيئاً لملك الروم ثم يغدرون به. {cite:futuh-buldan-maarif-1407 p.316}
+## الرسالة إلى عمر
+كتب إلى [[person/umar-ibn-al-khattab|عمر]] وأنهم وصلوا إلى طرابلس، التي تبعد تسعة أيام سيرا عن إفريقية، وطلبوا إذنه لغزوها. منعه عمر، وقال إنها ليست إفريقية بل مكان للانقسام والخيانة. يفسر البلذوري ذلك بأن شعبها كان يدفع شيئا لملك البيزنطيين ثم يخونه. {cite:futuh-buldan-maarif-1407 p.316}

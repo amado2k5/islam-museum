@@ -2,14 +2,12 @@
 id: event/umrah-of-qada
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/event/umrah-of-qada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/umrah-of-qada.md}
 ---
-في ذي القعدة من السنة السابعة للهجرة، خرج النبي في ألفين من أصحابه — ممن شهدوا صلح الحديبية — ومعهم سلاح الراكب وستون بدنة من الهدي، قاصدين مكة لقضاء عمرتهم كما نصت بنود صلح الحديبية. {cite:mubarakpuri-raheeq}
+## Özet
+Hicradan sonraki yedinci yılın Zul el-Kaide ayında, Peygamber, Hudeybiye Antlaşması'na tanık olan iki bin sahabesiyle birlikte, bir süvari silahları ve altmış kurban hayvanı taşıyarak, Hudeybiyyah'ın koyduğu koşullara göre Umre'yi kılmak üzere Mekke'ye doğru yola çıktı. {cite:mubarakpuri-raheeq}
 
-ولما دنا المسلمون من مكة خرجت قريش من دورها وصعدوا رؤوس الجبال كجبل قعيقعان وأبي قبيس ينظرون إليهم، وقد أشاعوا أن المسلمين أصابتهم حمى يثرب وأنهكتهم؛ فأمر النبي أصحابه بالرمل في الأشواط الثلاثة الأولى والاضطباع لإظهار الجلد والقوة، وقال: «رحم الله امرأً أراهم اليوم من نفسه قوة». {cite:sahih-al-bukhari}
+Müslümanlar Mekke'ye yaklaştığında, Qureyşliler evlerinden ayrılıp Cebel Kaykan ve Ebu Kubeyz tepelerine tırmandılar; Yazreb ateşinin Müslümanları yorduğu ve yorgun saldığına dair bir dedikodu yaydılar. Peygamber, sahabelerine ilk üç turda çıplak omuz koşmalarını, güç ve canlılık göstermelerini emretti ve şöyle dedi: "Bugün onlara iç güçlerini gösterenlere Allah rahmet etsin." {cite:sahih-al-bukhari}
 
-ودخل النبي مكة وهو يلبي على ناقته القصواء، وبينه يديه [[person/abdullah-ibn-rawaha|عبد الله بن رواحة]] متوشحاً سيفه يرتجز: «خلوا بني الكفار عن سبيله، اليوم نضربكم على تنزيله»، فطاف وسعى ونحر الهدي بمروة وحلق رأسه؛ وتزوج السيدة [[person/maymuna-bint-al-harith|ميمونة بنت الحارث]] وبنى بها بسرف بعد خروجه من مكة إثر انقضاء الأيام الثلاثة وفاءً بالعهد، فتركت هذه العمرة أثراً بالغاً في نفوس قريش مهد لإسلام فرسانها الكبار كخالد بن الوليد وعمرو بن العاص. {cite:mubarakpuri-raheeq}
-
-## حضانة ابنة حمزة ⁦(الصلابي)⁩
-في عمرة القضاء سنة 7هـ، لما أراد النبي الخروج من مكة تبعته ابنة [[person/hamza|حمزة]] تنادي يا عم، فتنازع فيها [[person/ali-ibn-abi-talib|علي]] و [[person/jafar-ibn-abi-talib|جعفر]] و [[person/zayd-ibn-haritha|زيد]]، فقضى بها النبي لخالتها، وذلك مفصل في [[event/custody-of-hamzas-daughter|حضانة ابنة حمزة]] {cite:sallabi-ali-vol1 p.103}.
+Peygamber, el-Kastu'nun devesinde tepeyi okuyarak Mekke'ye girdi ve ben ondan önce gittim [[person/abdullah-ibn-rawaha|Abdullah bin Al-Rawaha]] Elinde kılıçla şu ayetleri tekrarladı: "Ey kâfirlerin oğlu, onun yolundan uzak dur! Bugün onun vahyi için seni cezalandırıyoruz." "Uçtu, kurban hayvanlarını yürüttü, Merve'yi kesti ve başını tıraş etti. Evlendi [[person/maymuna-bint-al-harith|Maimouna bint al-Harith]] Evlilik, Mekke'den ayrıldıktan sonra üç gün sonra, antlaşmaya göre tamamlandı. Bu Umre, Kureyşlilerin ruhlarını derinden etkiledi ve Halid bin Velid ile Amr ibn al-as gibi büyük şövalyelerin din değiştirmesinin yolunu açtı. {cite:mubarakpuri-raheeq}

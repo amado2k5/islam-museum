@@ -2,11 +2,12 @@
 id: person/mukaththir-ibn-isa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/mukaththir-ibn-isa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/mukaththir-ibn-isa.md}
 ---
-## Özet
-Mekke Emiri Prens Mukathir bin İsa. İbn el-Athir, Abi Kubey Dağı'nda bir kale inşa ettiğini belirtir; bu yüzden Halife Emir el-Hac Taşkin onun görevden alınmasını ve [[person/dawud-ibn-isa|yerine kardeşi Davud]]'un kurulmasını emretti. {cite:kamil-ibn-al-athir p. 77-78}
 
-## 571 Hicce Savaşı
-571 Hicce'de Mekke'de şiddetli bir savaş çıktı ve el-Hac Medine'ye saldırdı. Mukathur kalesine kaçtı ve orada kuşatıldı, ardından kaleyi terk edip kardeşi Davud ile birlikte Mekke'den yürüdü. {cite:kamil-ibn-al-athir p. 77-78}
+## Genel Bakış
+Mekke Emiri Prens Mukassar ibn İsa. İbn el-Athir, Ebu Kubey Dağı'nda bir kale inşa ettiğini ve halifenin Hac Emiri'nin tahttan indirilmesini ve kardeşinin göreve getirilmesini emrettiğini söyler [[person/dawud-ibn-isa|David]] Yerine. {cite:kamil-ibn-al-athir p. 77-78}
+
+## Zuli Hicce Savaşı 571 Hicri
+571 Hicri Zulü'nde Mekke'de şiddetli bir savaş çıktı ve el-Haccac şehre saldırdı. Mukadzir kalesine kaçtı ve orada kuşattı; sonra Mekke'yi terk etti ve kardeşi Davud komutayı devraldı. {cite:kamil-ibn-al-athir p. 77-78}

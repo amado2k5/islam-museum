@@ -1,19 +1,20 @@
 ---
 id: group/ashja
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/group/ashja.md}
 ---
 
 ## موجز
-بنو أشجع بن ريث بن غطفان بن سعد بن قيس عيلان؛ بطن غطفاني على ساحل تهامة، منهم مسروق الأشجعي التابعي وسباع الأشجعيون، وكانوا مع غطفان في وقعة الخندق {cite:tarikh-al-tabari} {cite:kamil-ibn-al-athir} {cite:mubarakpuri-raheeq p.16}.
+بني أشعع بن ريث بن قطفان بن سعد بن قيس عيلان؛ تشمل قبيلة الغتافاني على ضفاف تيهاما أيضا مسرق الأشجعي التابي والسبائي في أشجايون؛ وقد قاتل هؤلاء إلى جانب الغطفان في معركة الخندق {cite:tarikh-al-tabari}, {cite:kamil-ibn-al-athir} و {cite:mubarakpuri-raheeq p.16} وقد تم تضمينها.
 
-## النسب والموطن
-النسب والموطن: أشجع بن ريث بن غطفان؛ من بطون غطفان الثلاثة عبس وذبيان وأشجع، ودارهم بساحل الحجاز {cite:tarikh-al-tabari}.
+## شجرة العائلة والموطن
+النسب والاستيطان: أششاء بن ريث بن غتافان؛ جاءوا من ثلاث عشائر في غتافان: عبس، ذبيان، وعشجة، وكانت منازلهم على ضفاف نهر الحجاز {cite:tarikh-al-tabari}.
 
 ## في الإسلام والتاريخ
-بنو أشجع بطن من غطفان؛ منهم التابعي مسروق الأشجعي.
+بني أشعة هي عشيرة من الغتافان؛ ومن بينهم التابئي مسرق الأشجة.
 
 ## للزوار الصغار
-Banu Ashja' is a Ghatafan clan; the Successor Masruq was one of them.
+بني أشعة هي عشيرة من الغتافان؛ وكان خليفة مسرق واحدا منهم.
 

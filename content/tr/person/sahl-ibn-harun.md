@@ -2,17 +2,17 @@
 id: person/sahl-ibn-harun
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sahl-ibn-harun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sahl-ibn-harun.md}
 ---
-## Özet
-Sahl ibn Harun, Beyt el-Hikma'nın sahibi ve hikmet hazinesinin katibi. {cite:duha-islam p.427}
+## Genel Bakış
+Bilgelik Evi'nin başı ve Bilgelik Hazineleri'nin yazarı Sahl ibn Harun {cite:duha-islam p.427}.
 
 ## Yunan Muhasebecisi
-İbn Nabata, el-Ma'mun'un onu Kıbrıs'tan getirilen Yunan kitaplarının hazinesinin koruyucusu yaptığını belirtir. Bunlar, adanın sahibi onu yatıştırıp hazineyi talep ettiğinde el-Me'mun'a devredilen filozof kitaplarıdır. {cite:duha-islam p.427}
+İbn Nubata, el-Me'mun'u Kıbrıs'tan getirilen Yunan kitaplarının hazinesinin koruyucusu olarak atadığını anlatır. Bunlar, adanın lorduyla barış yapan ve o hazineyi talep eden el-Me'mun'a verilen filozof kitaplarıydı {cite:duha-islam p.427}.
 
-## Edebiyat
-Modern Arap şairleri arasındaydı ve 'Duha al-Islam'a göre popülizmle suçlananlardan biriydi. {cite:duha-islam p.435}
+## Edebi Eserleri
+Çağdaş Arap şairlerinden biriydi ve İslam'ın açıklığına göre, Şabiye olmakla suçlananlar arasında yer alıyordu {cite:duha-islam p.435}.
 
 ## Araştırmacılar İçin Notlar
-- Makale sadece 'Duha al-Islam'dan alınmıştır. Ek bir kaynak gerekir.
+- Giriş tamamen İslam'ın fedakarlıklarına dayanıyor. Ek bir kaynak gerekiyor.

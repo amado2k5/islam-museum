@@ -2,11 +2,11 @@
 id: person/bujayr-ibn-zuhayr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/bujayr-ibn-zuhayr.md}
 ---
+## جائزہ
+[[person/bujayr-ibn-zuhayr|بوجر بن زہیر]] ابن ابی سلمیٰ المزانی، شاعر اور مشہور شاعر کے بھائی [[person/kab-ibn-zuhayr|کعب بن زہیر]]. ابن حجر کہتے ہیں کہ انہوں نے "اپنے بھائی سے پہلے اسلام قبول کیا"؛ تفصیلات کعب کے داخلی دروازے پر ملتی ہیں۔ {cite:ibn-hajar-isaba p.132}
 
-## خلاصہ
-[[person/bujayr-ibn-zuhayr|بجیر بن زہیر]] بن ابی سلمیٰ مزنی شاعر، مشہور شاعر [[person/kab-ibn-zuhayr|کعب بن زہیر]] کے بھائی۔ {cite:ibn-hajar-isaba p.132}. ابن حجر کے مطابق وہ اپنے بھائی سے پہلے مسلمان ہوئے، اور اس کی تفصیل کعب کے تذکرے میں ہے {cite:ibn-hajar-isaba p.132}.
-
-## فتحِ مکہ کا دن
-ابن اسحاق نے ان کے لیے [[event/conquest-of-mecca|فتحِ مکہ]] کے بارے میں کچھ اشعار روایت کیے، جن میں وہ اپنی قوم کی جنگ کا ذکر کرتے ہیں، کہ انہوں نے نبی کو صاف دلی پر عہد دیے تھے، اور وہ ایک ہزار سلیم اور ایک ہزار بنو عثمان کے ساتھ علی الصبح مکہ پہنچ گئے {cite:ibn-hajar-isaba p.132}. ⁦(اشعار کا متن یہاں نقل نہیں کیا گیا؛ مطبوعہ متن کی طرف رجوع کریں۔)⁩
+## یوم فتح
+ابن اسحاق ان کے لیے آیات سناتے ہیں [[event/conquest-of-mecca|مکہ کی فتح]]، جہاں ذکر ہے کہ اس کے لوگ لڑے اور نبی سے نیک نیتی کے وعدے کیے، اور وہ ہزار سلیم اور ہزار بنو عثمان کے ساتھ مکہ آئے۔ {cite:ibn-hajar-isaba p.132} ⁦(ہم یہاں آیات کا متن نقل نہیں کرتے؛ چھپی ہوئی تحریر دیکھیں۔)⁩ 

@@ -2,11 +2,13 @@
 id: person/yusuf-i-nasrid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yusuf-i-nasrid.md}
 ---
-## خلاصہ
-ابو الحجاج یوسف بن اسماعیل بن نصر غرناطہ کے سلطان تھے۔ ابن خلدون کے بیان میں وہ [[person/abu-al-hasan-nasrid|ابو الحسن نصری]] کے اقتدار کے جانشین تھے، اور [[person/muhammad-v-nasrid|محمد پنجم]] کے والد تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+ابو الحجاج یوسف ابن اسماعیل ابن نصر، سلطان غرناطہ۔ ابن خلدون کے مطابق، وہ خلیفہ تھے [[person/abu-al-hasan-nasrid|ابو الحسن النصری]] فیصلے میں۔ وہ اس کا باپ تھا [[person/muhammad-v-nasrid|محمد پنجم]] {cite:tarikh-ibn-khaldun-ibar}.
 
-755 ہجری میں عیدالفطر کے دن عید گاہ میں ایک سیاہ فام شخص نے خنجر سے وار کر کے انھیں قتل کر دیا، جو سازش کے تحت بھیجا گیا تھا۔ ابن خلدون نے اس سازش کو محل کی بعض لونڈیوں کی طرف منسوب کیا ہے، ایک روایت کے مطابق۔ اس کے بعد اندلس کے لوگوں نے ان کے بیٹے محمد پنجم کو تخت پر بٹھایا، مگر ان کے آزاد کردہ غلام رضوان نے انھیں پردے میں رکھا اور خود اقتدار پر قابض ہو گیا۔ {cite:tarikh-ibn-khaldun-ibar}
+## وفات
+انہیں 755 ہجری میں عید الفطر کے نماز خانے میں ایک سیاہ فام شخص نے چھری مار دی جس نے اس مقصد کے لیے اسے لگایا تھا۔ ایک روایت کے مطابق، ابن خلدون نے اس سازش کا الزام محل میں موجود کچھ غلاموں سے سنایا۔ پھر الاندلس کے لوگوں نے ان کے بیٹے محمد پنجم کو مقرر کیا، لیکن ان کے مؤکل رضوان نے انہیں روک کر گرفتار کر لیا {cite:tarikh-ibn-khaldun-ibar}.
 
-وہ [[polity/emirate-of-granada|امارتِ غرناطہ]] کے حکمران تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+وہ ایک حکمران تھا۔ [[polity/emirate-of-granada|پرنسپلٹی آف گرانادا]] {cite:tarikh-ibn-khaldun-ibar}.

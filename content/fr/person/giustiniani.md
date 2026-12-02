@@ -2,14 +2,14 @@
 id: person/giustiniani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/giustiniani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/giustiniani.md}
 ---
-## Vue d'ensemble
-Giustiniani, commandant des défenseurs de Constantinople lors du siège de 857/1453, selon le récit d'al-Salabi.
+## Résumé
+Justinien, le chef des défenseurs de Constantinople lors du siège de 857 H/1453 AD, selon les archives d'al-Sallabi.
 
-## Maintien de la brèche
-Il lutta jusqu'à l'épuisement contre la brèche que les canons ottomans ouvrirent dans la vallée du Lycus le 18 avril — une étroite brèche épaisse de flèches et de projectiles {cite:dawlat-uthmaniyya-salabi p. 96}.
+## Défense des vulnérabilités
+Elle défendit vaillamment la brèche ouverte par les défenseurs ottomans dans la vallée de Likos le 18 avril, qui était étroite et cible de flèches et de projectiles fortement dirigés vers les assaillants {cite:dawlat-uthmaniyya-salabi p. 96}.
 
-## Blessés, retirés
-Lors de l'assaut final, il fut grièvement blessé, quitta le champ de bataille et s'enfuit à bord d'un navire ; l'empereur Constantin prit lui-même le commandement de la défense à sa place {cite:dawlat-uthmaniyya-salabi p. 110}.
+## Blessures et retrait
+Lors de l'attaque finale, il fut grièvement blessé, il se retira du champ de bataille et monta à bord d'un navire en fuite, afin que l'Empereur se replie [[person/constantine-xi-palaiologos|Constantin lui-même]] prit le commandement des défenseurs à sa place {cite:dawlat-uthmaniyya-salabi p. 110}.

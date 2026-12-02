@@ -1,11 +1,12 @@
 ---
 id: person/shurahbil-ibn-al-harith
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/shurahbil-ibn-al-harith.md}
 ---
-## موجز
-شرحبيل بن الحارث بن عمرو الكندي، من [[group/kinda|كندة]]، وابن [[person/al-harith-ibn-amr-al-kindi|الحارث بن عمرو الكندي]] وأخو [[person/hujr-ibn-al-harith-al-kindi|حجر بن الحارث]]. ملّكه أبوه على بكر بن وائل وبني حنظلة وأسيد والرباب. {cite:kamil-ibn-al-athir p.410-411}
+## نظرة عامة
+شرحبيل بن الحارث بن عمرو الكيندي، من [[group/kinda|نوعا ما]]، ابن [[person/al-harith-ibn-amr-al-kindi|الحارث بن عمرو الكندي]] وأخ [[person/hujr-ibn-al-harith-al-kindi|حجر بن الحارث]]. عينه والده مولا على بكر بن وائل، بني حنزلة، عسيد، والرباب {cite:kamil-ibn-al-athir p.410-411}.
 
-## يوم الكلاب الأول
-لما هلك الحارث وتشتت أمر بنيه، زحف شرحبيل بجموعه إلى ماء الكلاب بين البصرة والكوفة، فاقتتل مع أخيه سلمة. طعنه أبو حنش التغلبي فألقاه عن فرسه، وأخذ رأسه وبعث به إلى سلمة. {cite:kamil-ibn-al-athir p.410-411}
+## اليوم الأول للكلاب
+عندما توفي الحارث وتشتت شؤون أبنائه، سار شراهبيل بقواته إلى مياه الكلاب بين البصرة والكوفة، وقاتل إلى جانب أخيه سلامة. طعنه أبو حناش التغلبي، وجعله يسقط من حصانه، وأخذ رأسه، وأرسله إلى سلامة {cite:kamil-ibn-al-athir p.410-411}.

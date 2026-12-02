@@ -1,15 +1,16 @@
 ---
 id: event/mutah-khalid-command-withdrawal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mutah-khalid-command-withdrawal.md}
 ---
-## موجز
-بعد مقتل القادة الثلاثة في [[event/battle-of-mutah|مؤتة]] رفع [[person/thabit-ibn-aqram|ثابت بن أقرم]] الراية ورفض تولي القيادة. فاجتمع المسلمون على [[person/khalid-ibn-al-walid|خالد بن الوليد]]. {cite:ibn-hisham-saqqa}
+## نظرة عامة
+بعد وفاة القادة الثلاثة في [[event/battle-of-mutah|معتاح]], [[person/thabit-ibn-aqram|ثابت بن أكرم]] أخذوا العلم لكنهم رفضوا تولي القيادة. ثم تجمع المسلمون حولهم [[person/khalid-ibn-al-walid|خالد بن الوليد]]. {cite:ibn-hisham-saqqa}
 
-دافع خالد عن الجيش ثم انسحب بهم سالمين. {cite:ibn-hisham-saqqa}
+دافع خالد عن الجيش ثم أنقله إلى بر الأمان أثناء انسحابه. {cite:ibn-hisham-saqqa}
 
-## روايتان
-روى ابن هشام عن الزهري رواية مغايرة، فيها أن الله فتح عليهم. {cite:ibn-hisham-saqqa}
+## طابقان
+يذكر ابن هشام، حسب الزهري، رواية أخرى منحهم الله فيها النصر. {cite:ibn-hisham-saqqa}
 
-ويروي البخاري عن خالد قوله: «لقد انقطعت في يدي يوم مؤتة تسعة أسياف، فما بقي في يدي إلا صفيحة يمانية». {cite:sahih-al-bukhari 4265}
+يذكر البخاري، بحسب خالد أن الأخير قال: "انكسرت تسعة سيوف في يدي يوم المعتة، ولم يبق في يدي سوى سيف يمني واحد." {cite:sahih-al-bukhari 4265}

@@ -1,11 +1,12 @@
 ---
 id: person/al-qasim-ibn-muhammad-ibn-abi-bakr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-qasim-ibn-muhammad-ibn-abi-bakr.md}
 ---
-## موجز
-القاسم بن محمد بن أبي بكر الصديق، فقيه المدينة ومن أفضل أهل زمانه؛ كان يلازم خالته عائشة في الفتوى ويجالس ابن عباس ويجلس مع أبي هريرة وابن عمر. قال ابن شوذب عن يحيى بن سعيد: ما أدركنا بالمدينة أحداً نفضّله على القاسم. {cite:siyar-alam-nubala-ideas-house p.3072}
+## نظرة عامة
+القاسم بن محمد بن أبي بكر الصدق، فقيه المدينة وأحد أفضل رجال عصره؛ كان يقترب من عمته عائشة في الفتوى وجلس مع ابن عباس وأبو حريرة وابن عمر. ذكر ابن شوداب يحيى بن سعيد قائلا: لم نعرف أحدا في المدينة نفضله على القاسم. {cite:siyar-alam-nubala-ideas-house p.3072}
 
-## مكانته
-كان أعلم الناس بالسنة عند أهل عصره حتى قيل ما كان الرجل يُعدّ رجلاً حتى يعرف السنة، وقال ابن عيينة أعلم الناس بحديث عائشة ثلاثة: القاسم وعروة وعمرة. وكان ممن يحدّث بالحديث على حروفه مع ابن سيرين ورجاء بن حيوة. توفي نحو سنة عشر ومئة، وترك مئة ألف وهي له حلال كما قال أيوب. {cite:siyar-alam-nubala-ideas-house p.3072}
+## الوضع
+اعتبره المعاصرون أكثر الرجال علما في السنة، حتى قيل إن الإنسان لا يعتبر رجلا حتى يعرف السنة؛ ذكر ابن العيينة الثلاثة الأكثر علما في حديث عائشة وهم القاسم، العروة، والعمرة. وكان من بين الذين نقلوا الأحاديث حرفا حرفا، مع ابن سيرين ورجا بن حيوى. توفي حوالي عام 110 ه تاركا مئة ألف ثروة شرعية، كما أشار أيوب. {cite:siyar-alam-nubala-ideas-house p.3072}

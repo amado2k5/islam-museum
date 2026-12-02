@@ -2,12 +2,13 @@
 id: event/solar-eclipse-836
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/solar-eclipse-836.md}
 ---
-## خلاصہ
-ابن العماد اپنی کتاب «شذرات الذہب» میں ذکر کرتے ہیں کہ 836 ہجری کے شوال کی اٹھارہ تاریخ کو سورج کا بہت بڑا گرہن ہوا۔ {cite:shadharat-dhahab p. 224}
+## جائزہ
+ابن عماد اپنی تصنیف "شذرہ الظہب" میں ذکر کرتے ہیں کہ ایک بڑا سورج گرہن 18 شوال 836 ہجری کو ہوا۔ {cite:shadharat-dhahab p. 224}
 
-## واقعہ
-گرہن عصر کے بعد سے مغرب کے قریب تک رہا۔ لوگوں نے گرہن کی نماز ادا کی اور سمجھا کہ سورج گہن زدہ ہو کر غروب ہو گیا، پھر کچھ پہلے ہی وہ روشن ہو گیا۔ {cite:shadharat-dhahab p. 224}
+## کہانی
+یہ ظاہر کرتا ہے کہ گرہن دوپہر کی دعا کے فورا بعد شروع ہوا اور غروب آفتاب تک جاری رہا۔ پھر لوگ گرہن کی دعا کرتے تھے، یہ سمجھتے ہوئے کہ سورج ابھی گرہن میں غروب ہو چکا ہے، اس سے پہلے کہ سورج غروب ہونے سے کچھ پہلے غائب ہو جائے۔ {cite:shadharat-dhahab p. 224}
 
-عیسوی تاریخ اخذ شدہ تبدیلی ہے، اور آج اس کے لیے کسی اضافی ماخذ کی ضرورت ہے۔ {cite:shadharat-dhahab p. 224}
+گریگورین کیلنڈر کی تاریخ کا حساب لگایا گیا تھا اور اسے جدید ذرائع سے تصدیق کرنا ضروری ہے۔

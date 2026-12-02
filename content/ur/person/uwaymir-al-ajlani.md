@@ -2,14 +2,15 @@
 id: person/uwaymir-al-ajlani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/uwaymir-al-ajlani.md}
 ---
 
 ## خلاصہ
-عویمر العجلانی، بنو عجلان سے تعلق رکھنے والے [[group/ansar|انصار]] کے صحابی۔ نبی کے تبوک سے واپسی کے بعد 9ھ میں ان کے اور ان کی بیوی کے درمیان [[event/lian-between-uwaymir-and-his-wife|لعان]] ہوا۔ {cite:mubarakpuri-raheeq ص439}
+[[group/ansar|حمایتی]] اویمیر العجلانی، اپنے قبیلے کی بنی عجلان شاخ کے ساتھی، نبی کی تبوک سے واپسی کے بعد ہجری کیلنڈر کے نویں سال میں، {cite:mubarakpuri-raheeq ص439} اس کے اور اس کی بیوی کے درمیان [[event/lian-between-uwaymir-and-his-wife|وہ لعنت کی قسم کھاتا ہے۔]].
 
-## لعان کا واقعہ
-عویمر نے اپنی بیوی پر تہمت لگائی، تو دونوں نے نبی کے سامنے وہ قسمیں کھائیں جو سورہ نور میں مقرر کی گئی ہیں، پھر نبی نے ان دونوں میں جدائی کرا دی۔ {cite:mubarakpuri-raheeq ص439}
+## توہین کا واقعہ
+شوہر نے اپنی بیوی کو گھر سے نکال دیا، جس کے نتیجے میں انہوں نے ایک دوسرے کو نبی کے سامنے قرآن کی سورۃ نور میں ذکر شدہ نام سے لعنت دی، جس پر نبی نے انہیں جدا کر دیا {cite:mubarakpuri-raheeq ص439}.
 
-## چھوٹے زائرین کے لیے
-عویمر نے اپنی بیوی پر نبی کے سامنے الزام لگایا، تو آپ نے ان دونوں کے درمیان وہ حکم نافذ کیا جو قرآن نے مقرر کیا ہے، پھر ان میں جدائی کرا دی۔
+## نوجوان زائرین کے لیے
+اوویمر نے نبی کے سامنے اپنی بیوی پر الزام لگایا؛ اسی لیے نبی نے قرآن میں مذکور باہمی لعنت کے اصول کو اپنایا اور پھر انہیں جدا کر دیا۔

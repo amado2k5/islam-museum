@@ -1,12 +1,14 @@
 ---
 id: work/aqida-wasitiyya
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/work/aqida-wasitiyya.md}
 ---
-## Overview
-A treatise on the creed of the People of the Sunna and the Community, written by [[person/ibn-taymiyya|Ibn Taymiyya]] in 698 AH in reply to a request from one of the judges of Wasit. A session to discuss it was held in Damascus in 705 AH. {cite:aqida-wasitiyya}
+## Summary
+"Al-Aqeedah al-Wasitiyyah" is a treatise on the creed of Ahl al-Sunnah wal Jama'ah, which [[person/ibn-taymiyya|Ibn Taymiyyah]] He wrote in 698 AH at the request of a Qazi of Wasit. A council was held in Damascus in 705 AH. {cite:aqida-wasitiyya}
 
-The cover of the edition states that it was written in 698 AH at the request of one of the judges of Wasit. This is a single source, so the date of composition needs a further source.
+According to the book's cover, it was compiled in 698 AH at the request of a Qazi of Wasit. This is the same source, so an additional source is required for the date of compilation.
 
-The treatise opens with an introduction on the creed of the saved sect. It then has sections on the divine names and attributes, the speech of God and the Qur'an, the vision of God, the Last Day, predestination, faith, the Companions, the family of the Prophet, the miracles of saints, following the early Muslims, and enjoining good. The edition adds an account of the debate held in 705 AH. {cite:aqida-wasitiyya}
+## Structure
+The treatise begins with the preface of the beliefs of the group who are saved from salvation. Then there are chapters on names and attributes, the words of Allah and the Quran, the vision of Allah, the Hereafter, destiny, faith, the Companions, Ahl al-Bayt, miracles of the saints, following the Salaf, and the encouragement of goodness. The edition also includes the incident of the debate session in 705 AH. {cite:aqida-wasitiyya}

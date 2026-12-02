@@ -1,17 +1,18 @@
 ---
 id: person/amr-ibn-umayya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/amr-ibn-umayya.md}
 ---
 ## موجز
-مهاجر من بني أسد بن عبد العزى هلك بأرض الحبشة؛ غير عمرو بن أمية الضمري الذي أرسله النبي إلى النجاشي. {cite:ibn-hisham-saqqa 4/7}
+مهاجر من بني أسد بن عبد العزا الذي مات في أرض الحبشة؛ وليس عمرو بن أمية الدمري الذي أرسله النبي إلى النغوس. {cite:ibn-hisham-saqqa 4/7}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق في «سائر مهاجرة الحبشة» من بني أسد، وقال إنه هلك بأرض الحبشة. {cite:ibn-hisham-saqqa 4/7} وأعاد ذكره في «الهالكين منهم» بأرض الحبشة. {cite:ibn-hisham-saqqa 4/10} وهو غير [[person/amr-ibn-umayya-al-damri|عمرو بن أمية الضمري]]، رسول النبي إلى النجاشي في الفصل نفسه. {cite:ibn-hisham-saqqa 4/3}
+ذكره ابن إسحاق في "بقية المهاجرين الحبشيين" من بني أسد، قائلا إنه هلك في أرض الحبشة. {cite:ibn-hisham-saqqa 4/7} يذكره مرة أخرى ضمن "الذين هلكو" في أرض الحبشة. {cite:ibn-hisham-saqqa 4/10} هو غير [[person/amr-ibn-umayya-al-damri|عمرو بن أمية الدمري]]، مبعوث النبي إلى النغوس في نفس الفصل. {cite:ibn-hisham-saqqa 4/3}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-asad|بني أسد بن عبد العزى]] {cite:ibn-hisham-saqqa 4/7}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-asad|بني أسد بن عبد العزا]] {cite:ibn-hisham-saqqa 4/7}
 
 ## ملاحظات المصدر والتمريض
-- تشابه الاسم مع عمرو بن أمية الضمري: الأول أسدي هلك بالحبشة، والثاني ضمري أرسله النبي إلى النجاشي؛ لا تُدمج السيرتان.
+- يتداخل الاسم مع عمرو بن أمية الدامري: الأول هو أسدي الذي هلك في الحبشة، والثاني دامري أرسله النبي إلى النجوس؛ السيرة الذاتية غير مدمجة.

@@ -2,11 +2,11 @@
 id: person/aqil-ibn-abdallah-of-najran
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/aqil-ibn-abdallah-of-najran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/aqil-ibn-abdallah-of-najran.md}
 ---
-## Vue d'ensemble
-« Aqil ibn Abdallah » est mentionné parmi les anciens du peuple de Najran que Banu Khuthaym envoyèrent à al-Hadi pour demander leur sécurité {cite:sira-hadi-ila-al-haqq p.293}.
+## Résumé
+« Aqil ibn Abdullah » était l'un des cheikhs du peuple de Najran, envoyé par les Banu Khuthaymah à al-Hadi pour chercher refuge {cite:sira-hadi-ila-al-haqq p.293}.
 
 ## Détails
-Al-Hadi leur fit de bonnes promesses et ne céda rien, et lorsqu'ils demandèrent deux jours, il leur accorda un répit {cite:sira-hadi-ila-al-haqq p.293}. Le nom indique « Aqil » sur l'image de la page ; le texte ne donne aucune lignée, tribu ou fonction au-delà du fait qu'il fut un ancien de Najran, et rien de plus ne lui est attribué. Voir [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|l'événement]].
+Al-Hadi promit de belles promesses mais ne leur fixa rien. Ils l'attendirent pendant deux jours et il les vit {cite:sira-hadi-ila-al-haqq p.293}. Le nom « Aqil » est lu comme une image de page, et le texte ne mentionne pas sa lignée, sa tribu ou sa position, sauf qu'il fut l'un des cheikhs de Najran, donc rien d'autre n'est associé à lui. Voir [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|L'événement]].

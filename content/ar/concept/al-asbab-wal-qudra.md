@@ -1,14 +1,15 @@
 ---
 id: concept/al-asbab-wal-qudra
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/al-asbab-wal-qudra.md}
 ---
 ## موجز
-يرى الشعراوي أن الإنسان يرى الأشياء تستجيب له فيظن أن له سيطرة عليها، كالأرض والكهرباء والطائرة والتلفاز، وينسى أن الله خلق قوانينها وخصائصها. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
+يرى الشعروي أن الإنسان يرى الأشياء تستجيب له ويظن أنه يسيطر عليها: الأرض، الكهرباء، الطائرة، التلفزيون. ينسى أن الله خلق قوانينها وخصائصها. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
 
-## الذاتية لله
-يقرر الشعراوي أن الذاتية لله وحده، لأن الإنسان يبدأ محتاجاً ويختم محتاجاً، وأن ما حوله متغير بغير إرادته، وأن القوة تنتهي بالشيخوخة. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
+## الاكتفاء الذاتي ملك لله
+يرى الشعراوي أن الاكتفاء الذاتي يعود لله وحده، فالإنسان يبدأ في الحاجة وينتهي في الحاجة، والأشياء من حوله تتغير دون إرادته، وتمر القوة مع التقدم في العمر. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
 
 ## رأي المؤلف
-هذا تفسير الشعراوي ويُنسب إليه. عُرض موقفه من السببية، ولم تُراجع آراء علم الكلام أو الفلسفة في المسألة؛ يُحال إليها قبل الاستشهاد.
+هذه هي قراءة الشعراوي وتنسب إليه. موقفه من السببية مذكور هنا؛ لم يتم التحقق من الكالام والآراء الفلسفية حول السببية ويجب التحقق منها قبل الاستشهاد.

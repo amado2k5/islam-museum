@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/brookes-gardens-of-paradise-1987, pp. 146-147"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/brookes-gardens-of-paradise-1987, pp. 146-147"
 ---
 ## خلاصہ
 چشمہ شاہی ⁦(«شاہی چشمہ»)⁩ ڈل جھیل کے اوپر پہاڑ کی ڈھلوان پر ایک چھوٹا باغ ہے جو ایک مشہور چشمے کے گرد بنا؛ [[person/john-brookes|بروکس]] کا نقشہ اسے 1632ء کا بتاتا ہے اور [[person/shah-jahan-mughal|شاہجہاں]] سے منسوب کرتا ہے۔ {cite:brookes-gardens-of-paradise-1987 p.146} {cite:brookes-gardens-of-paradise-1987 p.147}

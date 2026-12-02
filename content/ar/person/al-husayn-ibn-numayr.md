@@ -1,10 +1,14 @@
 ---
 id: person/al-husayn-ibn-numayr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-husayn-ibn-numayr.md}
 ---
-## موجز
-الحصين بن نمير قائد شامي استخلفه مسرف بن عقبة على جيش أهل الشام عند موته بقديد. يروي المسعودي أنه سار إلى مكة وأحاط بها، ونصب المجانيق والعرادات عليها وعلى المسجد من الجبال والفجاج. فانهدمت الكعبة واحترقت البنية لثلاث خلون من ربيع الأول سنة 64هـ، قبل وفاة يزيد بأحد عشر يوماً. {cite:muruj-al-dhahab p.69}
+## نظرة عامة
+الحسين بن نمير، قائد سوري عينه مصحف بن عقبة على جيش الشعب السوري بعد وفاته في قديد. {cite:muruj-al-dhahab p.69}
 
-قائمة مصادر الصفحة تضم أيضاً كتاباً عن الدولة الأموية، لكن البيانات لا تحدد ما أخذ منه. وهذا يحتاج إلى مصدر إضافي.
+## حصار مكة
+يروي المسعودي أنه سار إلى مكة وحاصرها، وأقام منجنيقات ومنجنيلات عليها وعلى المسجد الحرام من الجبال والممرات. دمرت الكعبة واحترق مبناها في الثالث من ربيع الأوول 64 ه، قبل أحد عشر يوما من وفاة يزيد ه. {cite:muruj-al-dhahab p.69}
+
+تتضمن قائمة المصادر في هذه الصفحة أيضا كتابا عن الدولة الأموية، لكن البيانات لا توضح ما تم أخذه منها. هذا يحتاج إلى مصدر إضافي.

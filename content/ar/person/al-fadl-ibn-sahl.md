@@ -1,15 +1,16 @@
 ---
 id: person/al-fadl-ibn-sahl
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-fadl-ibn-sahl.md}
 ---
-## موجز
-الفضل بن سهل، وزير المأمون. رفع المأمون منزلته سنة ست وتسعين ومائة، وعقد له على المشرق وسماه «ذا الرياستين». {cite:tabari-tarikh-abu-al-fadl j.8 p.424}
+## نظرة عامة
+الفضل بن الصهل، وزير المأمون. رفع المأمون مكانته في عام 196 ه وعينه على الشرق، ومنحه لقب "حامل الأمرين". {cite:tabari-tarikh-abu-al-fadl j.8 p.424}
 
-## في الخبر
-كتب إليه طاهر بعد وقعة الري كتاباً ذكر فيه أن رأس علي بن عيسى بين يديه وخاتمه في إصبعه. {cite:muruj-al-dhahab p.376}
+## في التقرير
+بعد معركة الراي، كتب له طاهر رسالة ذكر فيها أن رأس علي بن عيسى أمامه وخاتمه في إصبعه. {cite:muruj-al-dhahab p.376}
 
-يذكر المسعودي أنه غلب على المأمون حتى ضايقه في جارية أراد شراءها، ثم قُتل. وادعى قوم أن المأمون دسّ عليه من قتله. {cite:muruj-al-dhahab p.399}
+يروي المسعودي أنه سيطر على المأمون لدرجة أنه ضغط عليه بسبب عبدة أراد شرائها، ثم قتل بعدها. ادعى بعض الناس أن المأمون أرسل شخصا ليقتله. {cite:muruj-al-dhahab p.399}
 
-هذا الادعاء منسوب إلى «قوم» عند المسعودي، ولا يُقرّر هنا. يحتاج إلى مصدر إضافي: ظروف مقتله وتاريخه.
+ينسب المسعودي هذا الادعاء إلى "بعض الأشخاص"، ولم يتم إثباته هنا. تحتاج ظروف وتاريخ قتله إلى مصدر إضافي.

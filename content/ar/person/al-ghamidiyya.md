@@ -1,15 +1,16 @@
 ---
 id: person/al-ghamidiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-ghamidiyya.md}
 ---
 
 ## موجز
-المرأة الغامدية، امرأة من قبيلة غامد جاءت النبي سنة 9هـ فاعترفت على نفسها بالفاحشة {cite:mubarakpuri-raheeq ص439}.
+المرأة الغامدية، امرأة من قبيلة غاميد جاءت إلى النبي في سنة 9 ه واعترفت بنفسها بالذنب الجسيم {cite:mubarakpuri-raheeq p. 439}.
 
-## اعترافها و[[event/stoning-of-al-ghamidiyya|رجمها]]
-جاءت فاعترفت على نفسها أمام النبي فردّها مراراً، ثم أخرّها حتى ولدت ابنها وفطمته، فرُجمت بعد فطامه {cite:mubarakpuri-raheeq ص439}. وقال النبي فيها إنها قد تابت توبة لو قُسمت بين سبعين من أهل المدينة لوسعتهم {cite:sahih-muslim}.
+## اعترافها و [[event/stoning-of-al-ghamidiyya|رجم]]
+جاءت واعترفت أمام النبي، الذي أدار ظهرها مرارا وتكرارا، ثم أجلها حتى أنجبت ابنها وفطمه؛ وتم رفضها بعد فطامه {cite:mubarakpuri-raheeq p. 439}. قال النبي عنها إنها توبت عن توبة كانت ستكفيهم إذا قسمت بين سبعين من شعب المدينة {cite:sahih-muslim}.
 
-## للزوار الصغار
-اعترفت امرأة بذنب كبير أمام النبي وأصرّت على تحمل عقوبته بعد أن كبر طفلها، ووصف النبي توبتها بأنها كانت عظيمة جداً.
+## للزوار الشباب
+اعترفت امرأة بخطيئة جسيحة أمام النبي وأصرت على تحمل عقوبتها بعد أن يكبر طفلها؛ وصف النبي توبتها بأنها عظيمة حقا.

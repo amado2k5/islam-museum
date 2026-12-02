@@ -1,18 +1,19 @@
 ---
 id: building/al-madrasa-al-nizamiyya-baghdad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/al-madrasa-al-nizamiyya-baghdad.md}
 ---
-## موجز
-المدرسة النظامية ببغداد أولى المدارس التي أنشأها الوزير [[person/nizam-al-mulk|نظام الملك الطوسي]] وأشهرها. أخذ في بنائها سنة 457هـ. {cite:tarikh-islam-hasan-ibrahim p.25} {cite:tarikh-islam-hasan-ibrahim p.285}
+## نظرة عامة
+كانت مدرسة نظامية في بغداد أول المدارس التي أسسها الوزير [[person/nizam-al-mulk|نظام الملك الطوسي]]، والأكثر شهرة. بدأ البناء في عام 457 ه. {cite:tarikh-islam-hasan-ibrahim p.25} {cite:tarikh-islam-hasan-ibrahim p.285}
 
 ## الفروع
-تفرعت عنها نظائر في نيسابور وأصفهان وهراة والبصرة والموصل وآمد. {cite:tarikh-islam-hasan-ibrahim p.285}
+تم إنشاء مدارس دينية مماثلة بعد ذلك في نيشابور، أصفهان، هرات، البصرة، الموصل وعمد. {cite:tarikh-islam-hasan-ibrahim p.285}
 
-## التدريس والمكانة
-عُهد فيها بالتدريس إلى إمام الحرمين الجويني، ثم إلى أبي إسحاق الشيرازي. وصارت من أمهات المعاهد السنية التي احتذتها المدارس التالية في بغداد وغيرها. {cite:tarikh-islam-hasan-ibrahim p.285}
+## التدريس والوضع
+تم إسناد التعليم هناك أولا إلى إمام الحرمين الجويني، ثم إلى أبو إسحاق الشيرازي. أصبح أحد المعاهد السنية الرئيسية، ولاحقا اتبعت المدارس الدينية في بغداد وأماكن أخرى نموذجه. {cite:tarikh-islam-hasan-ibrahim p.285}
 
-صلّى فيها الخلفاء، وزارها نظام الملك بنفسه متفقداً خزانتها. {cite:tarikh-islam-hasan-ibrahim p.285}
+كان الخلفاء يصلون فيه، وزار نظام الملك نفسه المكتبة بنفسه. {cite:tarikh-islam-hasan-ibrahim p.285}
 
-انظر أيضاً [[building/al-madrasa-al-bayhaqiyya|المدرسة البيهقية]] التي يرى السبكي والسيوطي أنها سبقت نظام الملك.
+انظر أيضا [[building/al-madrasa-al-bayhaqiyya|مدرسة بيحقية]]، التي اعتبرها السبكي والسويوتي أقدم من نظام الملك.

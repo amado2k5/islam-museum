@@ -2,11 +2,13 @@
 id: person/salama-ibn-hisham
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/salama-ibn-hisham.md}
 ---
-## خلاصہ
-سلمہ بن ہشام بن العاص بن مغیرہ مخزومی ابو جہل کے بھائی تھے، اور انہیں صحابہ اور جنگجوؤں میں شمار کیا جاتا ہے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+سلمہ بن هشام بن العاص ابن المغیرہ المخزومی، ابو جہل کے بھائی، صحابہ اور جنگجوؤں میں شامل تھے {cite:futuh-buldan-maarif-1407}.
 
-وہ موتہ سے بچ نکلے، اور بیان کیا گیا ہے کہ اس لشکر کے بارے میں جو باتیں کہی گئیں ان پر شرمندگی کے باعث انہوں نے نماز چھوڑ دی۔ {cite:futuh-buldan-maarif-1407}
+## ما'تا اور اس کی موت
+وہ المعت سے فرار ہو گئے، اور کہا جاتا ہے کہ انہوں نے اپنی فوج کے بارے میں کہی گئی باتوں پر شرمندگی کی وجہ سے نماز سے دستبرداری اختیار کی {cite:futuh-buldan-maarif-1407}.
 
-بلاذری نے انہیں [[event/battle-of-ajnadayn|اجنادین کی جنگ]] کے شہداء میں ذکر کیا ہے، جمادی الاولیٰ 13 ہجری میں، اور کہا جاتا ہے کہ وہ محرم 14 ہجری میں مرج الصفر میں قتل ہوئے۔ اس لیے ماخذ کے نزدیک ان کے سالِ وفات میں اختلاف ہے، اور عیسوی تاریخ کی تبدیلی اخذ کردہ ہے جو تقریباً 634 عیسوی کے قریب ہے۔ {cite:futuh-buldan-maarif-1407 p.156}
+البلدوری انہیں شہداء میں یاد کرتے ہیں [[event/battle-of-ajnadayn|اگنادین کی جنگ]] جمادہ العلا میں سال 13 ہجری میں۔ یہ بھی کہا جاتا ہے کہ وہ محرم کے مرج الصفار میں سال 14 ہجری میں مارا گیا۔ اس کی وفات کا سال ماخذ میں متنازعہ ہے، اور یہ تبدیلی تقریبا 634 عیسوی کے عام دور سے شروع ہوتی ہے۔ {cite:futuh-buldan-maarif-1407 p.156}.

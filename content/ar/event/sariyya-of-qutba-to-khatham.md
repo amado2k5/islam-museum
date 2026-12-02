@@ -1,15 +1,16 @@
 ---
 id: event/sariyya-of-qutba-to-khatham
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/sariyya-of-qutba-to-khatham.md}
 ---
 
 ## موجز
-سرية بعثها النبي في صفر سنة 9هـ بقيادة [[person/qutba-ibn-amir|قطبة بن عامر بن حديدة]] الأنصاري إلى حي من [[group/khathum|خثعم]] بناحية تبالة بالقرب من تربة {cite:mubarakpuri-raheeq ص426}.
+غارة أرسلها النبي في صفر عام 9 ه [[person/qutba-ibn-amir|قطبة بن أمير بن حديدة]] الأنصاري، إلى عشيرة من [[group/khathum|خاثام]] في منطقة طبالا قرب تورباه {cite:mubarakpuri-raheeq p. 426}.
 
-## خبر السرية
-خرج قطبة في عشرين رجلاً على عشرة أبعرة يعتقبونها، فشنّ الغارة فاقتتلوا قتالاً شديداً حتى كثر الجرحى في الفريقين جميعاً، وقتل قطبة من قتل، وساق المسلمون النعم والنساء والشاء إلى المدينة {cite:mubarakpuri-raheeq ص426}.
+## الغارة
+انطلق قطبا مع عشرين رجلا على عشرة جمال يركبون بالتناوب؛ شن الغارة وقاتلوا بشراسة حتى ازداد عدد الجرحى من الجانبين — قتل قطبا من قتل — وطرد المسلمون الماشية والنساء والأغنام إلى المدينة {cite:mubarakpuri-raheeq p. 426}.
 
-## للزوار الصغار
-قاد قطبة — أحد رجال الأنصار الأوائل — سرية صغيرة ركب نصفها الإبل ونصفها مشى بالتناوب، وقاتلوا بشدة في جنوب الجزيرة وعادوا إلى المدينة.
+## للزوار الشباب
+قاد قطبة — أحد أوائل الأنصار — فرقة صغيرة، نصفها يمتطي الجمال ونصفها يمشي بالتناوب؛ قاتلوا بشراسة في جنوب شبه الجزيرة وعادوا إلى المدينة.

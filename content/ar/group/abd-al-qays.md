@@ -1,14 +1,15 @@
 ---
 id: group/abd-al-qays
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/abd-al-qays.md}
 ---
-## موجز
-قبيلة من ربيعة في [[place/bahrayn|البحرين]]؛ يسمّي ابن إسحاق [[person/al-jarud-al-abdi|الجارود]] «أخا عبد القيس». {cite:ibn-hisham-saqqa 4/221}
+## نظرة عامة
+قبيلة من الربيعة في [[place/bahrayn|البحرين]]; ابن إسحاق يدعو [[person/al-jarud-al-abdi|الجارود]] "أخ عبد القيس". {cite:ibn-hisham-saqqa 4/221}
 
 ## في سيرة ابن هشام
-قدم الجارود في [[event/delegation-of-abd-al-qays|وفد عبد القيس]] على النبي فأسلم وأسلم أصحابه. {cite:ibn-hisham-saqqa 4/221} ولما مات النبي رجع من أسلم من القبيلة إلى دينهم الأول مع [[person/al-gharur-ibn-al-mundhir|الغرور بن المنذر]]، فقام الجارود ودعاهم إلى الإسلام. {cite:ibn-hisham-saqqa 4/222} وكان النبي قد بعث [[person/al-ala-ibn-al-hadrami|العلاء بن الحضرمي]] قبل فتح مكة إلى [[person/al-mundhir-ibn-sawa|المنذر بن ساوى العبدي]] فأسلم، وكان العلاء أميراً للنبي على البحرين. {cite:ibn-hisham-saqqa 4/222}
+الجارود جاء معهم [[event/delegation-of-abd-al-qays|وفد عبد القيس]] واعتنق النبي الإسلام، وأصحابه اعتنقوه أيضا. {cite:ibn-hisham-saqqa 4/221} عندما توفي النبي، عاد من القبيلة الذين اعتنقوا دينهم السابق تحت حكم [[person/al-gharur-ibn-al-mundhir|الغغر بن المنذر]]; وقف الجارود ودعاهم للعودة إلى الإسلام. {cite:ibn-hisham-saqqa 4/222} قبل فتح مكة، أرسله النبي [[person/al-ala-ibn-al-hadrami|العلاء بن الحضرمي]] إلى [[person/al-mundhir-ibn-sawa|المنذر بن سوى العبدي]]، الذي اعتنق الإسلام؛ كان العلاء واليا للنبي على البحرين. {cite:ibn-hisham-saqqa 4/222}
 
 ## ما لم يُذكر هنا
-وفادتهم الأولى سنة 5هـ مع الأشج العصري وسؤالهم عن الأشربة من الرحيق المختوم والصحيحين. {cite:mubarakpuri-raheeq p.445}
+وفدهم الأول في سنة 5 ه، مع العحج الأسري، وأسئلتهم حول المشروبات كما هو مسجل في الرحيق المختوم والصحيحين. {cite:mubarakpuri-raheeq p.445}

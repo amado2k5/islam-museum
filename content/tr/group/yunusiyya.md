@@ -2,15 +2,15 @@
 id: group/yunusiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/yunusiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/group/yunusiyya.md}
 ---
-## Özet
-Al-Younisiyah, Şeyh Yunus bin Yusuf Al-Mukhariqi'nin adını taşıyan bir yoksullar grubudur ve onlar onun tarafından bilinir. {cite:wafayat-ayan p.256-257}
+## Genel Bakış
+Yunusiler, Şeyh Yunus bin Yusuf Al-Mukhariqi'nin adını taşıyan bir derviş mezhebidir ve onun adıyla bilinirler. {cite:wafayat-ayan p.256-257}
 
 ## şeyhleri
-İbn Hallikan, Yunus'un yoldaşları tarafından şeyhsiz çekici biri olarak görüldüğünü belirtir. Şeyhi olmayan birine 'Majdhub' derler, yani iyilik ve doğruluk yoluna çekilmiştir. {cite:wafayat-ayan p.256-257}
+İbn Hallikan, takipçilerinin gözünde Yunus'un şeyhsiz "Majdub" olduğunu belirtir. Şeyhi olmayanlara Majdub derlerdi, yani iyilik ve doğruluk yoluna çekilmiştir. {cite:wafayat-ayan p.256-257}
 
-Mezarı Dara'nın bir parçası olan Qeniya köyündedir ve ünlü ve ziyaret edilmiştir. {cite:wafayat-ayan p.256-257}
+Mezarı, Durra bölgesindeki Al-Qaniya köyünde yer almakta olup, iyi bilinen ve ziyaret edilebilecek bir yerdir. {cite:wafayat-ayan p.256-257}
 
-Ek bir kaynak gerekiyor: Yunus ve Ta'ifa Haberleri Tarihi.
+İkinci bir kaynak gereklidir: Yunus'un hikayesi ve manastır anlatıları.

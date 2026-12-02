@@ -2,12 +2,13 @@
 id: person/al-zaghal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-zaghal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-zaghal.md}
 ---
-## Özet
-El-Zaghl olarak bilinen Ebu Abdullah Muhammed bin Sa'd, Granada'da Sultan Ebu el-Hasan'ın kardeşiydi. {cite:nafh-tib-maqqari p.518}
+## Genel Bakış
+El-Zaghal olarak bilinen Ebu Abdullah Muhammed bin Sa'd, Granada'da Sultan Ebu el-Hasan'ın kardeşiydi. {cite:nafh-tib-maqqari p.518}
 
-Hristiyan savaşının gerçekleştiği gün Malaga'daydı. Al-Maqri, yaklaşık üç bin kişinin öldürüldüğünü ve yaklaşık iki bininin, aralarında yaklaşık otuz soylu da dahil olmak üzere, esir alındığını belirtir. {cite:nafh-tib-maqqari p.518}
+## Malaga'da
+Bu, Malaga'da Hristiyan savaşının gerçekleştiği gündü. Al-Maqri, yaklaşık üç bininin öldüğünü ve yaklaşık iki bininin esir alındığını, bunların arasında yaklaşık otuz önemli şahsiyetin de bulunduğu belirtir. {cite:nafh-tib-maqqari p.518}
 
-O zaman kardeşi epilepsiye ve görme kaybına yakalayamazdı, bu yüzden onu bıraktı ve tahttan çekildi. Kral olarak onun yerine geçti, yeğeni Ebu Abdullah ise düşman esaretinde kaldı. {cite:nafh-tib-maqqari p.519}
+Kardeşinin görme kaybı ve acı çektiği için ilişkisi zorlaşınca, kardeşi krallığı ona devretti. Sonra krallığın kontrolünü tek başına ele aldı, yeğeni Ebu Abdullah ise düşman esaretinde kaldı. {cite:nafh-tib-maqqari p.519}

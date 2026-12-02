@@ -1,16 +1,18 @@
 ---
 id: person/jasas-ibn-murra
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jasas-ibn-murra.md}
 ---
-## موجز
-جساس بن مرة بن ذهل بن شيبان البكري، قاتل كليب بن ربيعة. {cite:kamil-ibn-al-athir p.391-392}
 
-## مقتل كليب
-يروي ابن الأثير أن كليباً رمى ضرع ناقة جارة خالة جساس [[person/al-basus-bint-munqidh|البسوس]]، فصاحت «واذلاه». فعلم جساس أنه ساق إلى صدره القتل، وطلب غرة كليب حتى أدركه فطعنه. {cite:kamil-ibn-al-athir p.391-392}
+## نظرة عامة
+جاساس بن مرا بن ذهل بن شيبان البكري، قاتل كليب بن ربعة. {cite:kamil-ibn-al-athir p.391-392}
 
-ولما عوتب قال لأبيه مرة إنها طعنة يجتمع بنو وائل لها غداً رقصاً. {cite:kamil-ibn-al-athir p.391-392}
+## قتل كليب
+يروي ابن الأثير أن كليب أطلق النار على ضرع جمل أنثى تعود لجارة عمة جاساس من جهة الأم [[person/al-basus-bint-munqidh|الباسوس]]، الذي صرخ "يا إذلالي!" فهم جاساس أن كليب جلب الموت على صدره، فنظر إلى ثغرة في كوليب حتى وجد له وطعنه. {cite:kamil-ibn-al-athir p.391-392}
 
-## حرب البسوس
-اشتعلت بقتله حرب البسوس بين بكر وتغلب أربعين سنة. وهو من [[group/bakr-ibn-wail|بكر بن وائل]]. {cite:kamil-ibn-al-athir p.391-392}
+وعندما وبخ، قال لوالده ذات مرة إن هذه طعنة يجتمع فيها بني وايل غدا للرقص. {cite:kamil-ibn-al-athir p.391-392}
+
+## حرب الباسوس
+اندلعت حرب الباسوس بين بكر وتغليب بسبب قتله واستمرت أربعين عاما. هو من [[group/bakr-ibn-wail|بكر بن وائل]]. {cite:kamil-ibn-al-athir p.391-392}

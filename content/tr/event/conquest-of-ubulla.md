@@ -2,12 +2,13 @@
 id: event/conquest-of-ubulla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-ubulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-ubulla.md}
 ---
-## Özet
-Al-Baladhuri, [[person/utba-ibn-ghazwan|Utbah bin Gazvan]]'ın El-Abla'ya [[place/ubulla|baskın düzenlediğini ve zorla fethettiğini anlatır. Ömer'e bunun Bahreyn, Umman, Hindistan ve Çin'in Bölünmesi olduğunu yazmış ve mektubu Nafi' ibn al-Haris al-Thaqafi ile birlikte göndermiştir. {cite:futuh-buldan-maarif-1407}]]
+## Genel Bakış
+Al-Baldhouri şöyle anlatıyor [[person/utba-ibn-ghazwan|Utbah bin Ghazwan]] mağara [[place/ubulla|Al-Aboula]] Zorla ele geçirdi. Umar'a buranın Bahreyn, Umman, Hindistan ve Çin'in limanı olduğunu yazdı ve mektubu Nafi ibn al-Haris el-Tahafi ile birlikte gönderdi. {cite:futuh-buldan-maarif-1407}
 
-Sonra Fırat Nehri'ni geçip halkını esir aldılar. [[person/mujashi-ibn-masud-al-sulami|Mücashi ibn Mas'ud al-Sulami]] Fırat'ı yönetti ve zorla fethetti. Utbah önce El-Madhar'a, ardından Dastmisan ve Abr Kubbad'a yürüdü ve El-Fedrec ile Fırat arasındaki bölge barışçıldı, geri kalan Abala ise zorla ele geçirildi. {cite:futuh-buldan-maarif-1407}
+## Sonraki Kampanya
+Fırat Nehri'ni geçip halkını yendiler ve [[person/mujashi-ibn-masud-al-sulami|Majashi bin Masoud Al-Salami]] Fırat Nehri'ni geçerek zorla ele geçirdi. Utbah, önce Al-Madhar'a, oradan önce Dastmisan ve Abbar'a yürüdü. Al-Fahraj ile Fırat arasında bir anlaşmaya varıldı ve Al-Aboula'nın geri kalanı zorla ele geçirildi. {cite:futuh-buldan-maarif-1407}
 
-Atbah'tan Ardah bint al-Harith [[person/arda-bint-al-harith|, onlarla birlikte kışkırtıcı ayetler okudu. Ziyad ganimeti]] [[person/ziyad-ibn-abi-sufyan|paylaştı ve genç bir adamdı. {cite:futuh-buldan-maarif-1407}]]
+[[person/arda-bint-al-harith|Arda bint al-Harith]], Otba'nın eşi, savaşmaya teşvik eden dizeler okudu. Ganimetler şu şekilde bölündü [[person/ziyad-ibn-abi-sufyan|Ziad]], o zamanlar bir çocuktu. {cite:futuh-buldan-maarif-1407}

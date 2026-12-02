@@ -1,11 +1,12 @@
 ---
 id: place/nekour
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/nekour.md}
 ---
-## موجز
-نكور مدينة قديمة على ساحل الريف في المغرب الأقصى، بين نهرين أحدهما نكور ومخرجه من بلاد كزناية، بحسب ابن خلدون. كانت دار ملك بني صالح بن منصور من غمارة. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+## نظرة عامة
+نكور مدينة قديمة تقع على ساحل الريف في المغرب الآخر، بين نهرين، أحدهما يسمى أيضا نكور ومنبع ذلك في أرض كازانايا، بحسب ابن خلدون. كانت مقر مملكة بني صالح بن منصور الغمارة. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
 
 ## خرابها
-ذكر ابن خلدون أن المجوس غزوها في أساطيلهم سنة 244هـ فاستباحوها ثمانية أيام، وأن موسى بن أبي العافية خرّبها سنة 317هـ، فبقيت خالية ولم تُعمّر بعده. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+يذكر ابن خلدون أن المجوس هاجموه بأساطيلهم في عام 244ه ونهبوه لمدة ثمانية أيام. ويقول أيضا إن موسى بن أبي العفية دمرها في عام 317 ه. ظلت خالية ولم يعاد توطينها بعد ذلك. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}

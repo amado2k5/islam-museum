@@ -1,11 +1,12 @@
 ---
 id: person/ali-ibn-isa-ibn-mahan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-isa-ibn-mahan.md}
 ---
-## موجز
-علي بن عيسى بن ماهان أمير الأمين. يذكر السيوطي أن الأمين ولّاه بلاد الجبال سنة 195هـ، فخرج بأربعين ألفاً لقتال المأمون، فهزمه طاهر بن الحسين في أقل من أربعة آلاف، وقُتل وحُمل رأسه إلى المأمون. {cite:tarikh-khulafa-minhaj-1434 p.475} وقد شارك في [[event/battle-of-rayy-195|معركة الري سنة 195هـ]] بصفة المهزوم.
+## نظرة عامة
+علي بن عيسى بن المهان، قائد الأمين. يقول السيوتي إن الأمين عينه على الأراضي الجبلية عام 195 ه، وانطلق مع أربعين ألف رجل لمحاربة المأمون. هزمه طاهر بن الحسين بأقل من أربعة آلاف رجل، فقتل وحمل رأسه إلى المأمون. {cite:tarikh-khulafa-minhaj-1434 p.475} شارك في [[event/battle-of-rayy-195|معركة الراي عام 195 ه]] كواحد من المهزومين.
 
-## روايات المسعودي
-يذكر المسعودي أنه قال في طاهر إنه شوكة من أغصانه وشرارة من ناره، وأن عساكره لما دنت من الري عدل إلى رستاق فهزمه طاهر وذبحه رجل يعرف بطاهر بن الراجي. {cite:muruj-al-dhahab p.375-376}
+## في المسعودي
+يقول المسعودي إنه قال عن طاهر إنه شوكة من أغصانه وشرارة من ناره. عندما اقتربت قواته من الراي استدار إلى حي، حيث هزمه طاهر، وذبحه رجل يدعى طاهر بن الراجي. {cite:muruj-al-dhahab p.375-376}

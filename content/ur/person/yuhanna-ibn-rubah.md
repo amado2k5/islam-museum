@@ -2,16 +2,17 @@
 id: person/yuhanna-ibn-rubah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yuhanna-ibn-rubah.md}
 ---
 ## خلاصہ
-ایلہ کا حاکم۔ وہ تبوک میں نبی کے پاس آیا، ان سے صلح کی اور جزیہ دینے پر راضی ہوا، اور نبی نے اسے امان نامہ لکھ کر دیا۔ {cite:ibn-hisham-saqqa 4/169}
+سید آیلا؛ وہ نبی کے پاس تبوک میں آئے، ان سے صلح کی، اور انہیں جزیہ دیا—اور نبی نے انہیں محفوظ گزرنے کا حکم دیا۔ {cite:ibn-hisham-saqqa 4/169}
 
 ## غزوۂ تبوک میں
-ابن اسحاق نے اس کا ذکر «یحنہ بن رؤبہ، ایلہ کا حاکم» کے نام سے کیا، اور کہا کہ وہ تبوک میں نبی کے پاس آیا، ان سے صلح کی اور جزیہ دینے پر راضی ہوا۔ {cite:ibn-hisham-saqqa 4/169} نبی نے اہلِ ایلہ کے لیے اس کو امان نامہ لکھ کر دیا۔ {cite:ibn-hisham-saqqa 4/169}
+ابن اسحاق انہیں "یحنا ابن ربع، ایلیا کے مالک" کہتے ہیں، کہتے ہیں کہ وہ تبوک میں نبی کے پاس آئے، ان سے صلح کی اور انہیں جزیہ دیا۔ {cite:ibn-hisham-saqqa 4/169} نبی نے انہیں آئیلے کے لوگوں کی محفوظ گزرگاہ کا حکم دیا۔ {cite:ibn-hisham-saqqa 4/169}
 
 ## قبیلہ
-ابن اسحاق نے اس کی نسبت یہ بیان کی: ایلہ کا حاکم۔ {cite:ibn-hisham-saqqa 4/169}
+ابن اسحاق کی ان کی نسل یہ ہے: سید عیلہ۔ {cite:ibn-hisham-saqqa 4/169}
 
-## ماخذ اور احتیاط کے نوٹس
-- نام «یحنہ» کی املا صفحہ 169 کی تصویر سے لی گئی ہے؛ یہاں ان کے مذہب کی صراحت نہیں ہے۔
+## ماخذ اور نرسنگ نوٹس
+- نام "جوہانا" کی ہجے صفحہ 169 پر موجود تصویر سے لی گئی ہے؛ اس کا مذہب یہاں ذکر نہیں ہے۔

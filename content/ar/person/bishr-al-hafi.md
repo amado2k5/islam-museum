@@ -1,11 +1,12 @@
 ---
 id: person/bishr-al-hafi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/bishr-al-hafi.md}
 ---
-## موجز
-أبو نصر بشر بن الحارث بن عبد الرحمن بن عطاء المروزي، الحافي البغدادي، من أعلام زهاد أهل بغداد وعبّادها في القرن الثالث؛ ولد سنة اثنتين وخمسين ومئة، وتوفي ببغداد سنة سبع وعشرين ومئة. ويصفه ابن النديم بأنه العابد الزاهد، ويذكر له كتاب «الزهد». {cite:siyar-alam-nubala-ideas-house p.1204} {cite:fihrist-ibn-al-nadim p.261} {cite:muruj-al-dhahab p.453}
+## نظرة عامة
+أبو نصر بشر بن الحارث بن عبد الرحمن بن عطا المروزي، المعروف باسم الحافي، كان من أشهر الزهاد والعبادة في بغداد في القرن الثالث. ولد في عام 152 ه، وتوفي في بغداد عام 227 ه. يصفه ابن النديم بأنه العابد الزاهد ويذكر له عملا عن التخلي ⁦(الزهد)⁩. {cite:siyar-alam-nubala-ideas-house p.1204} {cite:fihrist-ibn-al-nadim p.261} {cite:muruj-al-dhahab p.453}
 
-## سيرته
-سمع شريك القاضي وحماد بن زيد وابن المبارك وغيرهم، وروى عنه شيوخ الحديث، ثم اشتهر بعدله على العلم حتى قيل إنه دفن كتبه؛ وصار اسمه في بغداد علماً على التعفف والإخلاص، ونقل الذهبي عن أهل زمانه أن من زار قبره انتفع به كما ينتفع بزيارة الصالحين. {cite:siyar-alam-nubala-ideas-house p.1204-1205}
+## الحياة
+سمع من شارك القاضي، حماد بن زيد، ابن مبارك وآخرين، وروا منه أساتذة حديث بارزون. لاحقا أصبح مشهورا بتفضيله للتقوى على العلم حتى قيل إنه دفن كتبه. أصبح اسمه مرفوقا في بغداد للنكران الذاتي الدقيق، ويذكر الذاهابي أن قبره زار للبركة. {cite:siyar-alam-nubala-ideas-house p.1204-1205}

@@ -2,14 +2,16 @@
 id: person/dihya-al-kalbi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/dihya-al-kalbi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/dihya-al-kalbi.md}
 ---
-Abu al-Fadl Dihya ibn Khalifa ibn Farwa al-Kalbi al-Qudai'i, un distinguido Compañero, uno de los hombres más bellos en rostro y forma de la Península Arábiga. {cite:mubarakpuri-raheeq}
 
-Jibril solía acudir al Profeta con la imagen de Dihya, debido al esplendor de su apariencia y al buen porte que Dios le había otorgado. Dihya fue testigo de las batallas con el Mensajero de Dios después de Uhud, la Trinchera y la promesa de Ridwan. {cite:sahih-al-bukhari}
+## Sinopsis
+Abu al-Fadl Dahya bin Khalifa bin Farwah Kalbi Qudai fue un compañero muy respetado y contado entre las personas más bellas de la península arábiga. {cite:mubarakpuri-raheeq}
 
-En el sexto año de la hijra, el Profeta lo eligió como emisario, llevando su carta a Heraclio, emperador de los romanos. Dihya la entregó al gobernador de Busra, quien debía entregarla al emperador en Iliya' (Jerusalén). Heraclio leyó la carta y habló cordialmente con Dihya. Dihya presenció la batalla de Yarmuk, se estableció en Damasco, vivió en al-Mazza y murió durante el califato de Mu'awiya. {cite:mubarakpuri-raheeq}
+Gabriel acudía a menudo al Profeta en forma de Dihiyah, porque Alá le había bendecido con la virtud y la dignidad de la creación. Participó junto al Mensajero de Alá en las batallas, la Trinchera y el Juramento de Ridwan después de Uhud. {cite:sahih-al-bukhari}
 
-## La redada contra él de camino de vuelta
-Ibn Ishaq relata que Dihya regresó de César, quien le había recompensado y vestido. Cuando desembarcó en Wadi Shinar, al-Hunayd ibn Awis y su hijo, de Banu al-Dubayb, lo saquearon y se llevaron lo que tenía. Un grupo de al-Dubayb lo recuperó para él. Acudió al Profeta, se lo dijo y le pidió que vengara a al-Hunayd y a su hijo. Esto se convirtió [[event/raid-of-zayd-on-judham|en la expedición de Zayd ibn Haritha contra Judham]] {cite:ibn-hisham-saqqa 4/261}.
+El profeta lo envió como embajador en el año 6 de la Hégira con su carta a Heraclio, rey de los romanos. Entregó la carta al gobernante de Basora, para que pudiera entregarla al emperador en Elías (Jerusalén). Heraclio leyó la carta y habló con Dihiya con gran cortesía. Dihiya participó en Yarmouk, desembarcó en Damasco, se estableció en Mazza y murió durante el califato de Muawiya. {cite:mubarakpuri-raheeq}
+
+## Ataque de regreso
+Ibn Ishaq narra que Dihiyah regresaba de César con un trofeo y ropa, cuando Hunayd ibn Aws de Banu Dhubayb y su hijo los atacaron en el valle de Shinar y se llevaron sus pertenencias. Algunos de los Banu Dhubayb devolvieron esos bienes. Dhiyah acudió al Profeta, informó de la noticia y exigió la sangre de Hunayd y de su hijo; de él [[event/raid-of-zayd-on-judham|La campaña de Zaid bin Haritha contra la lepra.]] Sí, lo hizo. {cite:ibn-hisham-saqqa 4/261}

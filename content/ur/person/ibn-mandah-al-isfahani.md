@@ -2,13 +2,14 @@
 id: person/ibn-mandah-al-isfahani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-mandah-al-isfahani.md}
 ---
 ## خلاصہ
-محمد بن اسحاق بن محمد بن یحییٰ بن مندہ، ابوعبداللہ حافظ اصبہانی، حدیث اور حفظ کے گھرانے سے؛ اصبہان میں صفر سنہ 396ھ میں وفات پائی۔ {cite:muntazam-ibn-al-jawzi j.7 p.233}
+محمد ابن اسحاق ابن محمد بن یحییٰ ابن مندا، ابو عبداللہ حافظ الاصفہانی، ایک ایسے خاندان سے تعلق رکھتے تھے جو حدیث اور حفظ کے لیے مشہور تھے۔ وہ سال 396 ہجری میں صفار کے شہر اصفہان میں وفات پا گئے۔ {cite:muntazam-ibn-al-jawzi j.7 p.233}
 
-## ان کا سفر اور تصانیف
-انہوں نے ابومسعود کے شاگردوں، یونس بن حبیب اور ابوالعباس محبوبی سے سماع کیا، شہروں کا سفر کیا، بہت کچھ لکھا، اور تاریخ اور کتابُ الشیوخ تصنیف کی۔ {cite:muntazam-ibn-al-jawzi j.7 p.233}
+## ان کے سفر اور کام
+انہوں نے ابو مسعود، یونس ابن حبیب، اور ابو العباس المحبوبی کے صحابہ سے سنا۔ انہوں نے کئی زمینوں کا سفر کیا، وسیع تحریریں کیں، اور شیوخ کے بارے میں تاریخ اور کتابیں جمع کیں۔ {cite:muntazam-ibn-al-jawzi j.7 p.233}
 
-## ان کے حافظے کی گواہی
-ابوالعباس جعفر بن محمد بن معتز حافظ نے کہا: "میں نے ابوعبداللہ بن مندہ سے بڑھ کر حافظ کسی کو نہیں دیکھا۔" ایک دن میں نے ان سے پوچھا کہ کسی شیخ کا سماع کتنی روایات پر مشتمل ہوتا ہے؟ تو انہوں نے کہا: "پانچ ہزار۔" {cite:muntazam-ibn-al-jawzi j.7 p.233}
+## اس کی یاد کی گواہی
+حافظ ابو العباس جعفر ابن محمد بن المعتز نے کہا: "میں نے کسی کو ابو عبداللہ بن مندہ سے بہتر یاد نہیں دیکھا۔" ایک دن میں نے ان سے پوچھا کہ شیخ کی سماعت کتنی روایات کرے گی، تو انہوں نے کہا: "پانچ ہزار۔" {cite:muntazam-ibn-al-jawzi j.7 p.233}

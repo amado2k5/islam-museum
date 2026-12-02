@@ -1,11 +1,12 @@
 ---
 id: person/umm-kulthum-bint-abi-bakr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umm-kulthum-bint-abi-bakr.md}
 ---
-## موجز
-أم كلثوم بنت أبي بكر الصديق التيمية؛ تابعية مات أبوها وهي حمل فوُلدت بعد وفاته. {cite:ibn-hajar-isaba p.2030}
+## نظرة عامة
+أم كلثوم بنت أبي بكر الصديق التيمية؛ وريثة توفي والدها وهي لا تزال في رحمها، فولدت بعد وفاته. {cite:ibn-hajar-isaba p.2030}
 
-## روايتها
-روت عن أم سلمة قصة المسك الذي بعثت به إلى نساء النبي؛ ورواه الثوري عن يحيى بن حميد عن زينب بنت أبي سلمة عن أمها عنها، وأخرجه ابن حبان في صحيحه، وأخرجه ابن منده من طريق محمد بن سعيد عن حميد بن نافع عنها. ولها رواية أخرى عن عائشة في صحيح مسلم، وروى عنها جابر بن عبد الله الأنصاري الصحابي. {cite:ibn-hajar-isaba p.2030-2031}
+## إرسالها
+نقلت من أم سلمة قصة المسك الذي أرسل إلى زوجات النبي؛ نقل الثوري ذلك من يحيى بن حميض من زينب بنت أبي سلامة من والدتها منها، وأدرجها ابن هبان في صحيته، ونقل ابن مندا ذلك عن طريق محمد بن سعيد من حمود بن نافع منها. لديها تقرير آخر من عائشة في صحيحة مسلم، والرفيق جابر بن عبد الله الأنصاري الذي نقل منها. {cite:ibn-hajar-isaba p.2030-2031}

@@ -2,11 +2,13 @@
 id: person/amir-al-shabi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/amir-al-shabi.md}
 ---
-## خلاصہ
-عامر الشعبی کو خلیفہ عبدالملک بن مروان نے رومیوں کے بادشاہ کے پاس قاصد بنا کر بھیجا۔ {cite:salabi-umayyad-state-2020 p.56-57}
+## جائزہ
+امیر الشعبی نے خلیفہ عبد الملک ابن مروان کی طرف سے بازنطینی بادشاہ کے پاس ایک ایلچی بھیجا۔ {cite:salabi-umayyad-state-2020 p.56-57}
 
-کتاب بتاتی ہے کہ رومی بادشاہ نے خلیفہ کے قاصد کو بغیر محافظوں کے بھیجنے کو اس کے دھوکے کے ارادے کی علامت سمجھا، اور شعبی نے وہ جواب دیا جس سے وہ بچ نکلے۔ {cite:salabi-umayyad-state-2020 p.56-57}
+## رپورٹ
+کتاب میں بیان کیا گیا ہے کہ بازنطینی بادشاہ نے خلیفہ کے ساتھ ایک اکیلے ایلچی بھیجنے کو اس کے غداری کے ارادے کی علامت سمجھا، اور الشعبی نے اس طرح جواب دیا کہ وہ بچا گیا۔ {cite:salabi-umayyad-state-2020 p.56-57}
 
-کتاب کا مصنف تبصرہ کرتا ہے کہ صلح اور خط و کتابت کے زمانے میں بھی رومیوں کی نیت مسلمانوں کے ساتھ درست نہیں تھی؛ یہ تبصرہ مصنف کا اپنا ہے۔ {cite:salabi-umayyad-state-2020 p.56-57}
+مصنف تبصرہ کرتا ہے کہ بازنطینیوں کے مسلمانوں کے لیے ارادے جنگ بندی اور خط و کتابت کے دوران بھی اچھے نہیں تھے؛ یہ مصنف کا تبصرہ ہے۔ {cite:salabi-umayyad-state-2020 p.56-57}

@@ -1,17 +1,18 @@
 ---
 id: person/amr-ibn-jahm
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/amr-ibn-jahm.md}
 ---
 ## موجز
-ابن جهم بن قيس، رافق أباه إلى الحبشة وقدم معه في السفينتين. {cite:ibn-hisham-saqqa 4/5}
+ابن جحام بن قيس؛ رافق والده إلى الحبشة ووصل معه على السفينتين. {cite:ibn-hisham-saqqa 4/5}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق ابناً لجهم بن قيس مع أخيه خزيمة، ومعهما أمهما أم حرملة. {cite:ibn-hisham-saqqa 4/5} وعدّ جهماً وامرأته وابنيه في الحصيلة «رجلاً» واحداً، فلا يُعدّ الابن هنا رجلاً مستقلاً في الستة عشر. {cite:ibn-hisham-saqqa 4/5}
+ابن إسحاق سميه ابن جهم بن قيس مع أخيه خزيمة، ووالدتهما أم حرمالا معهم. {cite:ibn-hisham-saqqa 4/5} يعد جاهم وزوجته وابنيه في السجل ك "رجل" واحد — لذا لا يعتبر الابن رجلا مستقلا بين الستة عشر هنا. {cite:ibn-hisham-saqqa 4/5}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-abd-dar|بني عبد الدار]] {cite:ibn-hisham-saqqa 4/5}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-abd-dar|بنو عبد الدار]] {cite:ibn-hisham-saqqa 4/5}
 
 ## ملاحظات المصدر والتمريض
-- عدّ ابن إسحاق جهماً ومن معه «رجلاً» واحداً في مجموع الستة عشر ⁦(ص5)⁩؛ فعدّ الأبناء مفرداً غير مضمون.
+- كان ابن إسحاق يعتبر جحم ومن معهم "رجل" واحد في مجموع الستة عشر ⁦(ص. 5)⁩؛ لذا لا يضمن وجود عد منفصل للأبناء.

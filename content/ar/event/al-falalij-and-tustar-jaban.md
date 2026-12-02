@@ -1,17 +1,18 @@
 ---
 id: event/al-falalij-and-tustar-jaban
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-falalij-and-tustar-jaban.md}
 ---
-## موجز
-يروي البلاذري أن خالداً أتى الفلاليج منصرفه من بانقيا، ثم وجّه جيشاً إلى جابان في [[place/tustar|مستر]] فهرب منه. {cite:futuh-buldan-maarif-1407 p. 343-344}
+## نظرة عامة
+يروي البلضوري أن خالد جاء إلى الفلالج في طريق عودته من بنقية، ثم أرسل جيشا إلى جبل في [[place/tustar|توستار]]، وهرب جابان منه. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## الفلاليج
-أتى خالد الفلاليج منصرفه من بانقيا، وكان بها جمع للعجم فتفرقوا ولم يلق كيداً. ثم رجع إلى الحيرة. {cite:futuh-buldan-maarif-1407 p. 343-344}
+## الفلليج
+وصل خالد إلى الفلالج في طريق عودته من بنقية. كان هناك تجمع من الفرس، لكنهم تفرقوا، ولم يواجه مقاومة. ثم عاد إلى الحيرة. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## جابان بمستر
-بلغ خالداً أن [[person/jaban|جابان]] في جمع عظيم بمستر. فوجّه إليه [[person/al-muthanna-ibn-haritha|المثنى بن حارثة]] الشيباني و[[person/hanzala-al-katib|حنظلة بن الربيع]] الأسدي من بني تميم، وهو الذي يقال له حنظلة الكاتب. فلما انتهيا إليه هرب. {cite:futuh-buldan-maarif-1407 p. 343-344}
+## جابان في توستار
+وصل خبر إلى خالد أن [[person/jaban|جابان]] كان في توستار مع مضيف عظيم. أرسل [[person/al-muthanna-ibn-haritha|المثنى بن حارثى]] الشيباني و [[person/hanzala-al-katib|حنزلة بن الربيع]] الأسدي من بني تميم، الذي يدعى حنزلة الكاتب. عندما وصلوا إليه، هرب. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
 ## ملاحظات
-تذكر البيانات أن الحدث في مسير خالد سنة 12هـ تقريباً، والتاريخ مشتق ويحتاج إلى مصدر إضافي.
+تضع البيانات الحدث في مسيرة خالد، حوالي عام 12 ه. التاريخ مشتق ويحتاج إلى مصدر إضافي.

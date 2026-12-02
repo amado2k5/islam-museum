@@ -1,13 +1,14 @@
 ---
 id: person/suqrat
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/suqrat.md}
 ---
-## موجز
-سقراط بن سقراطيس من أهل مدينة إثينة، وصفها ابن النديم بمدينة العلماء والحكماء. {cite:fihrist-ibn-al-nadim p.343}
+## نظرة عامة
+سقراط، ابن سفرونسكوس، من مدينة أثينا، التي يصفه ابن النديم بأنها مدينة العلماء والحكماء {cite:fihrist-ibn-al-nadim p.343}.
 
-## كما يرويه ابن النديم
-يقول ابن النديم إنه كان زاهداً خطيباً حكيماً، وإن اليونانيين قتلوه لأنه خالفهم. ويذكر أن الملك الذي تولى قتله أرطخشت، وأن أفلاطون من أصحابه. {cite:fihrist-ibn-al-nadim p.343}
+## كما يروي ابن النديم
+يقول ابن النديم إنه كان زاهدا، متحدثا بليغا، ورجلا حكيما، وأن اليونانيين قتلوه لأنه عارضهم. ويذكر أن الملك الذي أمر بقتله كان أرتخشست، وأن أفلاطون كان من رفاقه {cite:fihrist-ibn-al-nadim p.343}.
 
-وينقل عن خط إسحاق بن حنين أن سقراط عاش قريباً مما عاش أفلاطون. ويورد أن معنى «سقراطيس» قيل إنه «ماسك الضحة». {cite:fihrist-ibn-al-nadim p.343}
+ينقل من خط يد إسحاق بن حنين أن سقراط عاش قريبا من عمر أفلاطون. ويقال إنه يعطي معنى "سقرطي" بأنه "حامل الفك" ⁦(المسك الدهاة)⁩ {cite:fihrist-ibn-al-nadim p.343}.

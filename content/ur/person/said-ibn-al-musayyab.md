@@ -2,13 +2,14 @@
 id: person/said-ibn-al-musayyab
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/said-ibn-al-musayyab.md}
 ---
-## خلاصہ
-سعید بن المسیب بڑے تابعین اور مدینہ کے فقہاء میں سے تھے۔ «الرحیق المختوم» انہیں اس بیان میں ذکر کرتی ہے کہ جاہلیت کے وہ مویشی جو ان کے طاغوتوں کے تھے۔ {cite:mubarakpuri-raheeq p.37}
+## جائزہ
+سعید بن المسیب، جو مدینہ کے عظیم خلیفاء اور فقہاء میں سے ایک تھے۔ ان کا ذکر مہر بند رس سے قبل از اسلام دور کے مویشیوں کے بارے میں بیان کیا گیا ہے، جو ان کے بتوں میں شامل تھے۔ {cite:mubarakpuri-raheeq p.37}.
 
-## «الرحیق المختوم» کے مقدمے میں
-«الرحیق المختوم» نقل کرتی ہے کہ سعید بن المسیب نے صراحت کی کہ بحیرہ، سائبہ، وصیلہ اور حامی مویشی جاہلیت کے طاغوتوں کے تھے۔ {cite:mubarakpuri-raheeq p.37} {cite:sahih-al-bukhari 1/499} دیکھیے [[concept/sacred-livestock-jahiliyya|بحیرہ اور سائبہ]]۔
+## سیل شدہ رس کے سامنے
+مہر بند شہد میں ذکر ہے کہ سعید ابن المسیب نے ذکر کیا کہ جھیل کے مویشی، سعیبہ، وسلہ، اور گوشت جاہل لوگوں کے بتوں کے تھے۔ {cite:mubarakpuri-raheeq p.37} {cite:sahih-al-bukhari 1/499}. دیکھیں [[concept/sacred-livestock-jahiliyya|جھیل اور سائبا]].
 
-## جو یہاں نہیں لکھا گیا
-ان کی سیرت، فقہ اور روایت ان کے اپنے مصادر سے شامل کی جائے گی؛ یہ اندراج ان کی مخصوص کتاب سے ابھی تک نہیں لکھا گیا۔
+## یہاں کیا بات نہیں کی گئی
+ان کی سوانح حیات، فقہ، اور فقہ شامل کیے جائیں گے اور ان کے اپنے ذرائع سے حوالہ دیے جائیں گے۔ یہ اندراج ابھی تک ان کے نام سے منسوب کتاب سے نہیں لکھی گئی۔

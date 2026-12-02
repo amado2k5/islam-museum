@@ -2,13 +2,15 @@
 id: person/abd-al-masih-ibn-amr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-masih-ibn-amr.md}
 ---
-## موجز
-عبد المسیح بن عمرو بن قیس بن حیان بن بقیلہ، جن کا نام حارث تھا، ازد کے قبیلے سے تھے۔ {cite:futuh-buldan-maarif-1407 p.339}
 
-## اہلِ حیرہ کی طرف سے مذاکرات
-بلاذری کے مطابق وہ بڑی عمر کے تھے جب وہ اہلِ حیرہ کی طرف سے خالد بن ولید کے پاس مذاکرات کے لیے گئے، اور ان دونوں کے درمیان ایک مشہور مکالمہ ہوا۔ انہوں نے ہر سال سو ہزار ادا کرنے پر صلح کی، اور یہ 12ھ میں عراق سے مدینہ لایا جانے والا پہلا مال تھا۔ {cite:futuh-buldan-maarif-1407 p.339} دیکھیے [[event/conquest-of-al-hira|حیرہ کی فتح]]۔
+## جائزہ
+عبدالمسیح بن عمرو ابن قیص ابن حیان ابن باقیلہ۔ باقیلہ کا نام الحارث تھا۔ وہ ازد سے تعلق رکھتے تھے۔ {cite:futuh-buldan-maarif-1407 p.339}
 
-## محققین کے لیے نوٹ
-- ممکن ہے کہ یہ وہی شخص ہوں جن کا صفحہ [[person/abd-al-masih-ibn-buqayla|عبد المسیح بن بقیلہ]] ہے، یا اس کا مکرر ہوں؛ اس کے لیے نظرِ ثانی درکار ہے۔
+## الحیرہ کے لوگوں کی جانب سے مذاکرات
+البلدھوری کہتے ہیں کہ وہ بوڑھے تھے جب وہ خالد بن الولید کے پاس الحیرہ کے لوگوں کی طرف سے مذاکرات کرنے گئے، اور ان کے درمیان ایک معروف تبادلہ ہوا۔ انہوں نے سالانہ ایک لاکھ ادا کرنے پر اتفاق کیا، اور یہ سال 12 ہجری میں عراق سے مدینہ منتقل ہونے والی پہلی رقم تھی۔ {cite:futuh-buldan-maarif-1407 p.339} دیکھیں [[event/conquest-of-al-hira|الجھن کھولیں]].
+
+## محققین کے لیے نوٹس
+- یہ وہی شخص ہو سکتا ہے جس کا ذکر انٹری میں کیا گیا ہو۔ [[person/abd-al-masih-ibn-buqayla|عبدالمسیح ابن باقیلا]], یا اس کا نقل ورژن۔ اس میں ترمیم کی ضرورت ہے۔

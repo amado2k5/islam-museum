@@ -1,10 +1,14 @@
 ---
 id: person/al-ashraf-khalil
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-ashraf-khalil.md}
 ---
-## موجز
-الملك الأشرف صلاح الدين خليل بن قلاوون سلطان مملوكي، تسلطن بعد أبيه قلاوون سنة 689هـ. يذكر السيوطي أنه أظهر أمر الخليفة بعد أن كان خاملاً في أيام أبيه، فخطب الخليفة بالناس وذكر توليته أمر الإسلام، ثم خطب خطبة جهادية حرّض فيها على أخذ بغداد. وفي سنة 691هـ حاصر قلعة الروم. وقُتل بترجة في المحرم سنة 693هـ. {cite:tarikh-khulafa-minhaj-1434 p.730}
+## نظرة عامة
+الملك الأشرف صلاح الدين خليل بن قلاون، سلطان مملوكي، الذي وصل إلى السلطة بعد والده قلاون في عام 689 ه. {cite:tarikh-khulafa-minhaj-1434 p.730}
 
-وفي «شذرات الذهب» أنه تولى السلطنة بعد والده المنصور قلاوون في ذي القعدة سنة 689هـ. {cite:shadharat-dhahab p.422}
+## فترة حكمه
+يقول السيوتي إنه كشف عن موقف الخليفة بعد أن كان الخلف غير نشط في أيام والده. جعل الخليفة يعظ الناس ويذكر تعيينه في شؤون الإسلام. ثم ألقى خطبة عسكرية يحث فيها على الاستيلاء على بغداد. في 691 ه حاصر قلعة الرومان. قتل في ترجة في محرم عام 693 ه. {cite:tarikh-khulafa-minhaj-1434 p.730}
+
+يقول شظهرة الذهب إنه استولى على السلطنة بعد والده المنصور قلاون في ذو القاعدة 689 ه. {cite:shadharat-dhahab p.422}

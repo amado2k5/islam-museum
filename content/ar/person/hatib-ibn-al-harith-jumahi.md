@@ -1,17 +1,18 @@
 ---
 id: person/hatib-ibn-al-harith-jumahi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hatib-ibn-al-harith-jumahi.md}
 ---
 ## موجز
-من بني جمح، هاجر إلى الحبشة مع امرأته فاطمة بنت المجلل وابنيه محمد والحارث، وهلك هناك مسلماً. {cite:ibn-hisham-saqqa 4/7}
+من بني جمعة؛ هاجر إلى الحبشة مع زوجته فاطمة بنت المجلال وأبنائه محمد والحارث، ومات هناك مسلما. {cite:ibn-hisham-saqqa 4/7}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق في «سائر مهاجرة الحبشة» من بني جمح، ومعه ابناه محمد والحارث وامرأته فاطمة بنت المجلل، وقال إنه هلك هناك مسلماً. {cite:ibn-hisham-saqqa 4/7} وقال إن امرأته وابنيه قدموا في إحدى السفينتين. {cite:ibn-hisham-saqqa 4/7} وأعاده في الهالكين بأرض الحبشة. {cite:ibn-hisham-saqqa 4/10}
+ذكره ابن إسحاق في "بقية المهاجرين الحبشيينيين" من بني جمعة، مع أبنائه محمد والحارث وزوجته فاطمة بنت المجلس، قائلا إنه قتل هناك كمسلم. {cite:ibn-hisham-saqqa 4/7} يقول إن زوجته وابنيه جاءا في إحدى السفينتين. {cite:ibn-hisham-saqqa 4/7} يذكره مرة أخرى بين الذين هلكوا في أرض الحبشة. {cite:ibn-hisham-saqqa 4/10}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-jumah|بني جمح]] {cite:ibn-hisham-saqqa 4/7}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-jumah|بني جمعة]] {cite:ibn-hisham-saqqa 4/7}
 
 ## ملاحظات المصدر والتمريض
-- اختلاف الضبط في اسم أم الأبناء بين «المجلل» ⁦(بالجيم)⁩ و«المحلل» ⁦(بالحاء)⁩ في نسخ الكتاب؛ حاشية المحققين ص7.
+- تختلف تهجئة اسم والدة الأطفال بين "المجلال" ⁦(جم)⁩ و"المحلال" ⁦(ه)⁩ في نسخ الكتاب؛ ملاحظة المحررين ص. 7.

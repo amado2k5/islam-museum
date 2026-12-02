@@ -1,17 +1,18 @@
 ---
 id: person/sahl-ibn-harun
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sahl-ibn-harun.md}
 ---
-## موجز
-سهل بن هارون، صاحب بيت الحكمة وكاتب على خزائن الحكمة. {cite:duha-islam p.427}
+## نظرة عامة
+سهل بن هارون، رئيس بيت الحكمة وكاتب خزائن الحكمة {cite:duha-islam p.427}.
 
-## خازن كتب اليونان
-يذكر ابن نباتة أن المأمون جعله خازناً لخزانة كتب اليونان التي حُملت من قبرص. وهي كتب الفلاسفة التي نُقلت للمأمون لما هادن صاحب الجزيرة وطلب منه تلك الخزانة. {cite:duha-islam p.427}
+## حافظ الكتب اليونانية
+يروي ابن نوباطة أن المأمون جعله أمينا لخزينة الكتب اليونانية التي جلبت من قبرص. كانت هذه كتب الفلاسفة التي سلمت للمأمون عندما أبرم السلام مع سيد الجزيرة وطلب منه تلك الخزينة {cite:duha-islam p.427}.
 
-## أدبه
-كان من شعراء العربية المحدثين، ومن المتهمين بالشعوبية بحسب «ضحى الإسلام». {cite:duha-islam p.435}
+## أعماله الأدبية
+كان من الشعراء العرب المعاصرين، ووفقا لضوح الإسلام، كان من المتهمين بالشبية {cite:duha-islam p.435}.
 
 ## ملاحظات للباحثين
-- المادة من «ضحى الإسلام» وحده. يحتاج إلى مصدر إضافي.
+- المدخل يعتمد على ضحاء الإسلام فقط. يحتاج إلى مصدر إضافي.

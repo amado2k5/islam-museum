@@ -1,12 +1,13 @@
 ---
 id: concept/ard-al-mahshar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/ard-al-mahshar.md}
 ---
 
-## موجز
-أرض المحشر الأرض التي يحشر الله عليها الخلائق يوم القيامة؛ يذكر القرآن تبديل الأرض: في يوم تتغير الأرض والسماوات ويقف الخلق أمام ربهم الواحد الغالب [[passage/quran-14-48|آية تبدل الأرض]] {cite:tafsir-ibn-kathir}.
+## نظرة عامة
+أرض التجمع هي الأرض التي يجمع الله فيها المخلوقات في هذا اليوم؛ القرآن يتحدث عن تغير الأرض، والآية عن اليوم الذي ستحل فيه الأرض والسماوات ويظهر الجميع أمام الوحيد، المسيطر [[passage/quran-14-48|الآية عن تغير الأرض]] {cite:tafsir-ibn-kathir}.
 
 ## في الحديث
-في حديث سهل بن سعد عند الشيخين: يحشر الناس يوم القيامة على أرض بيضاء عفراء كقرس النقي، ليس فيها علم لأحد {cite:sahih-al-bukhari} {cite:sahih-muslim}. ويذكر ابن كثير عند تفسير الآية أن الأرض تبدل بأرض أخرى بيضاء نقية {cite:tafsir-ibn-kathir}.
+في رواية سهل بن سعد ورد في الصحيحين: يجتمع الناس في هذا اليوم على أرض بيضاء ونقية كالدقيق الفاخر، بلا نقاط مرجعية لأحد {cite:sahih-al-bukhari} {cite:sahih-muslim}. وعن هذه الآية، يذكر ابن كثير أن الأرض تحولت إلى أرض أخرى، بيضاء ونظيفة {cite:tafsir-ibn-kathir}.

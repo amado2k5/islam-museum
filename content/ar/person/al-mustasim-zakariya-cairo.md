@@ -1,16 +1,15 @@
 ---
 id: person/al-mustasim-zakariya-cairo
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mustasim-zakariya-cairo.md}
 ---
-## موجز
-زكريا بن إبراهيم بن المستمسك بن الحاكم، لقبه المستعصم بالله، خليفة عباسي في القاهرة تولى الأمر مرتين وانتهى مخلوعاً. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## نظرة عامة
+زكريا بن إبراهيم بن المستمسك بن الحكيم، الملقب بالمستصم بالله، خليفة عباسي في القاهرة شغل المنصب مرتين وانتهى به المطاف معلولا. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
 
-## خلافتاه
-أقامه أتابك أينبك البدري خليفة سنة 779هـ، بلا مبايعة ولا إجماع كما يقول السيوطي، فدامت أولى خلافتيه خمسة عشر يوماً حتى عاد [[person/al-mutawakkil-ala-llah|المتوكل]]. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## خلافتاته الاثنتان
+يقول السيوتي إن العتابك عينبك البدري جعله خليفة في عام 779 ه دون ولاء أو توافق، فاستمرت خلافته الأولى خمسة عشر يوما حتى [[person/al-mutawakkil-ala-llah|المتوكل]] عادت. {cite:tarikh-khulafa-minhaj-1434 p. 759-761} ثم أعطاه برقوق الولاء بعد وفاة أخيه الواثق عمر، واستمر ذلك حتى عام 791 ه. وفي ذلك العام ندم برقوق على ذلك، وأعاد المتوكل وخلع زكريا. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
 
-ثم بايعه برقوق بعد موت أخيه الواثق عمر، فاستمر إلى سنة 791هـ. وفي تلك السنة ندم برقوق، فأعاد المتوكل وخلع زكريا. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
-
-## آخر أمره
-بقي في داره حتى مات مخلوعاً. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## سنواته الأخيرة
+بقي في منزله حتى توفي أثناء الإفصاح. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}

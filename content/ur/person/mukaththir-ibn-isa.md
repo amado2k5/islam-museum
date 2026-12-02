@@ -2,10 +2,12 @@
 id: person/mukaththir-ibn-isa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mukaththir-ibn-isa.md}
 ---
-## خلاصہ
-امیر مکثر بن عیسیٰ، مکہ کے امیر۔ ابن الاثیر بیان کرتے ہیں کہ انہوں نے ابو قبیس پہاڑ پر ایک قلعہ بنایا، تو خلیفہ نے امیر الحاج طاشتکین کو حکم دیا کہ انہیں معزول کر کے ان کی جگہ ان کے بھائی [[person/dawud-ibn-isa|داود]] کو مقرر کریں۔ {cite:kamil-ibn-al-athir p. 77-78}
 
-## ذوالحجہ 571ھ کی جنگ
-ذوالحجہ 571ھ میں مکہ میں ایک سخت جنگ ہوئی، جس میں حاجیوں نے شہر پر حملہ کیا۔ مکثر اپنے قلعے کی طرف بھاگے اور وہاں محصور ہو گئے، پھر وہ قلعہ چھوڑ کر مکہ سے نکل گئے، اور ان کے بھائی داود امارت کے حقدار ہوئے۔ {cite:kamil-ibn-al-athir p. 77-78}
+## جائزہ
+شہزادہ مقصر ابن عیسیٰ، امیر مکہ۔ ابن الاثیر کہتے ہیں کہ انہوں نے کوہ ابو قبیس پر قلعہ تعمیر کیا، اور خلیفہ نے امیر حج کو معزول کرنے اور اس کے بھائی کو تخت پر بٹھانے کا حکم دیا [[person/dawud-ibn-isa|ڈیوڈ]] اس کی جگہ۔ {cite:kamil-ibn-al-athir p. 77-78}
+
+## ذوالحجہ کی جنگ 571 ہجری
+ذو الهجری 571 ہجری میں مکہ میں شدید جنگ چھڑ گئی، جس کے دوران الحجاج نے شہر پر حملہ کیا۔ مقدر اپنے قلعے کی طرف بھاگ گیا اور وہاں محاصرہ کر لیا؛ پھر وہ مکہ چھوڑ گیا اور اس کے بھائی داؤد نے کمان سنبھالی۔ {cite:kamil-ibn-al-athir p. 77-78}

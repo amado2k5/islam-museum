@@ -2,12 +2,15 @@
 id: person/dhimad-al-azdi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/dhimad-al-azdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/dhimad-al-azdi.md}
 ---
-Yemen'deki Azd Shan'a'dan Dhamad ibn Tha'laba al-Azdi, ritüeller yapar, rüzgar ve delilik için tedavi ederdi. Mekke'ye geldi ve oradaki aptalların Muhammed'in deli olduğunu söylediklerini duydu. Dedi ki: Eğer bu adamı görseydim, belki Allah onu kendi ellerimle iyileştirirdi. {cite:sahih-muslim}
 
-Onunla karşılaştığında dedi ki: Ey Muhammed, ben bu rüzgardan daha yücelim, sen de öyle misin? Peygamber şöyle dedi: "Allah'a hamdolsun, O'nu övüyor ve yardımını dileriz. Allah kimi yönlendirirse onu kimse yoldan saptıramaz; Kimin yoldan saptırırsa, kimse yol gösteremez. Şahitlik ederim ki, yalnızca Allah'tan başka, ortaksız bir tanrı yoktur ve Muhammed O'nun kulu ve elçisidir..."; bu sözler onu şaşırttı ve üç kez hatırladı, şairlerin ve büyücülerin sözlerini duydum, senin gibi sözler hiç duymadım. Elini ver, İslam için sana bağlılık ederim, o yüzden O'na ve O'nun halkına bağlılık yemini et. {cite:sahih-muslim}
+## Özet
+Zamid bin Thalba Azdi, Yemen'deki Azd Shanawa kabilesindendi. Hava üfler, rüzgar hastalığı ve deliliği tedavi ederdi. Mekke'ye geldiğinde, oradaki aptal insanlardan Muhammed'in deli olduğunu duydu ve bu kişiyle karşılaşırsa belki Tanrı'nın onu kendi elleriyle iyileştireceğini söyledi. {cite:sahih-muslim}
 
-## Mekke'deki İslam'ı (Al-Raheeq Al-Makhtum, s. 134)
-O, Yemen'in en kötü şöhretlilerindendi, rüzgardan yükseldi. Mekke'nin aptallarının Peygamber'in deli olduğunu söylediklerini duydu, bu yüzden dedi ki: Eğer bu adama gelmiş olsaydın, belki Allah onu benim ellerimle iyileştirirdi. Peygamber ona vaazı sunduğunda, şöyle dedi: Kahinlerin, büyücülerin ve şairlerin sözlerini duydum ama senin gibi kelimeleri hiç duymadım. O halde İslam'a bağlılık yemini et {cite:mubarakpuri-raheeq p.134} {cite:sahih-muslim 2/525}.
+## Tanışma ve Sadakat
+Peygamber ile karşılaştığında şöyle dedi: "Bu rüzgarda esiyorum; buna ihtiyacınız var mı?" Peygamber, Hac vaazının sözlerini anlattı; bunlar arasında yüceltme, yardım dileği, Allah'ın elindeki rehberlik ve yanlış yönlendirme otoritesi ve birlik ile peygamberliğe tanıklık yer aldı. Bu sözler Zamad'ı derinden etkiledi; üç kez tekrarlaması istendi ve falcıların, şairlerin ve büyücülerin sözlerini duyduğunu, ancak daha önce böyle sözleri duymadığını söyledi. Sonra İslam'a, kendine ve ulusuna bağlılık yemini etti. {cite:sahih-muslim}
+
+## Mekke'deki İslamları (Al-Raheeq Al-Makhtum, s. 134)
+Kötülüğü bastıran ve rüzgarı tedavi eden oydu. Mekke'nin aptal halkından Peygamber'in deli olduğunu duyunca, eğer bu kişiye gidersem belki Allah'ın ellerimle onu iyileştireceğini söyledi. Peygamber onların önünde vaaz verdiğinde, falcıların, büyücülerin ve şairlerin sözlerini duyduğunu, ama senin gibi sözleri hiç duymadığını söyledi, sonra İslam'a bağlılık yemini etti. {cite:mubarakpuri-raheeq p.134} {cite:sahih-muslim 2/525}۔

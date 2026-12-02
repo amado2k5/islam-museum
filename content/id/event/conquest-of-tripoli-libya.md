@@ -2,10 +2,11 @@
 id: event/conquest-of-tripoli-libya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/conquest-of-tripoli-libya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-tripoli-libya.md}
 ---
-## Ringkasan
-Menurut al-Baladhuri dari Ali ibn Abi Talhah, Amr [[person/amr-ibn-al-as|ibn al-As menetap di]] [[place/atrabulus|Tripoli]] pada tahun 22, dibunuh, lalu menaklukkannya secara paksa. Ia mengangkut muatan minyak zaitun bersama para pedagang, menjualnya, dan membagi harganya kepada umat Muslim. {cite:futuh-buldan-maarif-1407 p.316}
+## Ikhtisar
+Al-Balduri menceritakan, berdasarkan otoritas Ali ibn Abi Talha, bahwa [[person/amr-ibn-al-as|Amr ibn al-As]] Turun di [[place/atrabulus|Tripoli]] Pada tahun 22 H, kastil itu bertempur dan kemudian disita secara paksa. Di sana, ia mengambil banyak kain Bizantium dari para pedagang, menjualnya, dan membagi harganya di antara umat Muslim. {cite:futuh-buldan-maarif-1407 p.316}
 
-Ia menulis kepada [[person/umar-ibn-al-khattab|Umar]] bahwa mereka telah sampai di Tripoli, dan akan sembilan hari antara Tripoli dan Ifriqiya, dan ia meminta izin untuk menyerangnya. Umar menghentikannya, mengatakan itu bukan Ifriqiya melainkan penyebar pengkhianat. Al-Baladhuri menjelaskan bahwa rakyatnya dulu membayar sesuatu kepada raja Brum lalu mengkhianatinya. {cite:futuh-buldan-maarif-1407 p.316}
+## Surat kepada Omar
+Ditulis kepada [[person/umar-ibn-al-khattab|usia]] Mereka tiba di Tripoli, yang jaraknya sembilan hari berjalan kaki dari Ifriqiya, dan meminta izin untuk menyerangnya. Umar mencegahnya, mengatakan bahwa itu bukan Ifriqiya melainkan tempat perpecahan dan pengkhianatan. Al-Baldhuri menjelaskan hal ini dengan mengatakan bahwa rakyatnya dulu membayar sesuatu kepada raja Bizantium lalu mengkhianatinya. {cite:futuh-buldan-maarif-1407 p.316}

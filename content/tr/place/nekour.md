@@ -2,11 +2,11 @@
 id: place/nekour
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/nekour.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/nekour.md}
 ---
-## Özet
-Nakour, uzak Mağrip'te, Rif kıyısında, iki nehir arasında yer alan antik bir şehirdir; bunlardan biri Nakour'dur ve çıkışı Kaznaya topraklarından gelir, İbn Haldun'a göre. Burası, Ghumara'dan Banu Salih bin Mansur'un evidir. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+## Genel Bakış
+Nakur, Fas'ın diğer tarafında, Rif kıyısında, iki nehir arasında yer alan antik bir şehirdir; bunlardan biri aynı zamanda Nakur olarak da adlandırılır ve kaynağı İbn Haldun'a göre Kazanaya topraklarındadır. Banu Salih bin Mansur al-Ghamara Krallığı'nın merkeziydi. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
 
 ## kalıntıları
-İbn Haldun, Magların 244 Hicri yılında filolarıyla yağmaladığını ve sekiz gün boyunca ihlal ettiğini, Musa ibn Abi el-Afiyya'nın ise 317 Hicri'de burayı yok ettiğini, ardından boş ve ıssız bıraktığını belirtmiştir. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+İbn Haldun, Magi'lerin 244 Hicri yılında filolarıyla ona saldırdığını ve sekiz gün boyunca yağmaladığını belirtir. Ayrıca Musa ibn Abi el-Afiye'nin 317 Hicri'de burayı yok ettiğini söyler. Boş kaldı ve sonrasında bir daha yerleşilmedi. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}

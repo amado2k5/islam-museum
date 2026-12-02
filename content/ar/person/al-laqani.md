@@ -1,11 +1,12 @@
 ---
 id: person/al-laqani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-laqani.md}
 ---
 ## نظرة عامة
-إبراهيم بن إبراهيم بن حسن اللقاني، أبو الإمداد، برهان الدين، فاضل متصوف مصري مالكي {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}. نسبته إلى لقانة من البحيرة بمصر {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}. ولا يذكر الزركلي سنة مولده، وتوفي سنة 1041 هـ الموافقة 1631 م قرب العقبة عائداً من الحج {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}.
+إبراهيم بن إبراهيم بن حسن اللاقاني، أبو العمداد، برهان الدين، كان عالما مالكي مصريا وصوفي {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}. نصبه من لقنة في البحيرة في مصر {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}. لا يذكر الزركلي سنة الميلاد؛ توفي في 1041 ه ⁦(1631 م)⁩ بالقرب من العقبة أثناء عودته من الحج {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}.
 
-## مؤلفاته
-ذكر الزركلي من كتبه «جوهرة التوحيد»، مطبوعاً، وهي منظومة في العقائد، و«بهجة المحافل»، مخطوطاً، في التعريف برواة الشمائل، وحاشية على مختصر خليل في الفقه، و«نشر المآثر فيمن أدركتهم من علماء القرن العاشر» وهو تراجم لم يتمه، و«قضاء الوطر»، مخطوطاً، حاشية على العسقلاني في مصطلح الحديث {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}.
+## أعماله
+ذكر الزركلي من بين كتبه "جوهرة التوحيد"، المطبوعة، قصيدة عن المعتقدات؛ "بهجة المحفل"، بمخطوطة، عن تقديم رواة الشماعيل؛ شرح على مختصر خليل في الفقه؛ "نشر المحاضر في الحكم أدراكتوهم من علماء القرن العاشر"، سيرة لم يكملها؛ و"مدى الوتر"، في مخطوطة، شرح للأسقلاني بمصطلحات الحديث {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}.

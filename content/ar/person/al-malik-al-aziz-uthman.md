@@ -1,15 +1,16 @@
 ---
 id: person/al-malik-al-aziz-uthman
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-malik-al-aziz-uthman.md}
 ---
-## موجز
-الملك العزيز عماد الدين عثمان بن صلاح الدين. استقرت له مصر لما مات أبوه سنة 589هـ. {cite:tarikh-khulafa-minhaj-1434 p. 693}
+## نظرة عامة
+الملك العزيز عماد الدين عثمان بن صلاح الدين. تم استيطان مصر له عندما توفي والده في 589 ه {cite:tarikh-khulafa-minhaj-1434 p. 693}.
 
-مات سنة 595هـ فأُقيم ابنه المنصور، فوثب عمه [[person/al-malik-al-adil-ayyub|الملك العادل]] وتملّك مصر. {cite:tarikh-khulafa-minhaj-1434 p. 694}
+توفي في عام 595 ه، وتم تعيين ابنه المنصور، لكن عمه [[person/al-malik-al-adil-ayyub|الملك العادل]] نهض واستولى على مصر {cite:tarikh-khulafa-minhaj-1434 p. 694}.
 
-## عند المقريزي
-ويذكر المقريزي أن القاهرة سكنها الملك العزيز بعد أبيه صلاح الدين. {cite:khitat-maqrizi-1998 p.1001}
+## وفقا للمقريزي
+يقول المقريزي إنه بعد والده صلاح الدين، كان الملك العزيز يسكن في مقر القاهرة {cite:khitat-maqrizi-1998 p.1001}.
 
-ويذكر أنه في أيامه قبض ديوان الزكاة في مصر على تاجر وطالبه بزكاة ما معه، فبحث العزيز في جباية الزكاة فسمع فيها أقوالاً شنيعة، فأمر بأن يُفوَّض تقدير الزكاة إلى أرباب الأموال. {cite:khitat-maqrizi-1998 p.352}
+ويقول إنه في عهد العزيز، صادرت إدارة الزكات في مصر بضائع تاجر وطالبت بالزكاة على ما يحمله. بحث العزيز في جمع الزكاة، وسمع تقارير صادمة عنها، وأمر بأن يترك التقييم لأصحاب الممتلكات {cite:khitat-maqrizi-1998 p.352}.

@@ -2,10 +2,11 @@
 id: person/zayn-al-din-yusuf-irbil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/zayn-al-din-yusuf-irbil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/zayn-al-din-yusuf-irbil.md}
 ---
-## Özet
-Zeynetin Yusuf bin Zeyneddin Ali, Erbil'in hükümdarıydı. Namazdin'e askerleriyle katıldı, hastalandı ve 586 Hicri yılının 18 Ramazan'ında öldü. [[person/muzaffar-al-din-kokburi|Muzafferdin dışında]] kardeşi ya da başka çocuğu yoktu. {cite:kamil-ibn-al-athir p. 199}
+## Genel Bakış
+Zeyneddin Yusuf, Zeynetin Ali'nin oğlu, Erbil'in efendisi. Ordularıyla birlikte Selahaddin'e geldi, hastalandı ve Ramazan ayının on sekizinde 586 H.S. öldü. Kardeşi yoktu, sadece [[person/muzaffar-al-din-kokburi|Muzaffer al-Din]], ne de bir oğul {cite:kamil-ibn-al-athir p. 199}.
 
-Erbil halkının yazarı Mücahiddin Qaymaz, kendisine olan arzuları ve iyi davranışları nedeniyle onu yönetmesini istedi, ancak Salah al-Din'den korktuğu için cesaret edemedi. Salah al-Din, Erbil'i Zaffar al-Din'e kadar kesti, ona Şehrazur ve eserleri, Derband Qarbabli ile Harran ve Edessa'dan gelen Banu Qifjak'ı ekledi. {cite:kamil-ibn-al-athir p. 199}
+## Erbil Halifeliği
+Erbil halkı, Mücahiddin Qymaz'a yazarak gelişini talep etti ve onu ve iyi davranışlarını tercih ettikleri için onları hükümdar olarak atadı. Sadnadin korkusuyla bunu yapmaya cesaret edemedi. Bunun üzerine Salaheddin, Erbil'i Muzaffar al-Din'e verdi ve Şerazur ile çevresindeki bölgeleri, Derband Qarbaglı ve Bani Qafqaq'ı, karşılığında Harran ve ipotek aldı {cite:kamil-ibn-al-athir p. 199}.

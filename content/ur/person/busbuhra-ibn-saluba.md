@@ -2,16 +2,16 @@
 id: person/busbuhra-ibn-saluba
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/busbuhra-ibn-saluba.md}
 ---
+## جائزہ
+بوسبہرہ بن سالوبا، بانگویا کے ایک شخص، جن کا ذکر بالدھوری نے اپنی امن رپورٹ میں کیا۔ {cite:futuh-buldan-maarif-1407 p.342}
 
-## خلاصہ
-بصبہری بن صلوبا، بانقیا کے باشندوں میں سے ایک شخص، جن کا ذکر بلاذری نے اس شہر کے صلح کے واقعے میں کیا ہے {cite:futuh-buldan-maarif-1407 p.342}.
+## امن پانکیا
+البلدھوری بیان کرتا ہے کہ وہ باہر گیا تھا [[person/jarir-ibn-abd-allah-al-bajali|جریر بن عبداللہ البجالی]] پینیشیا کے لوگوں کی جانب سے انہوں نے لڑائی پر معذرت کی اور امن کی پیشکش کی۔ ژاریئر نے ان سے صلح کی اور بدلے میں ایک ہزار درہم اور تیالیسان دیے۔ {cite:futuh-buldan-maarif-1407 p.342} دیکھیں [[event/baniqya-sulh|امن پانکیا]].
 
-## صلحِ بانقیا
-بلاذری روایت کرتے ہیں کہ وہ بانقیا کے لوگوں کی طرف سے [[person/jarir-ibn-abd-allah-al-bajali|جریر بن عبداللہ بجلی]] کے پاس گئے، لڑائی سے معذرت کی اور صلح کی پیشکش کی۔ جریر نے ان سے ایک ہزار درہم اور ایک طیلسان پر صلح کی {cite:futuh-buldan-maarif-1407 p.342}. دیکھیے [[event/baniqya-sulh|صلحِ بانقیا]].
+خالد نے اسے ایک خط لکھا، اور تایالیسان نے بھیجا [[person/abu-bakr|ابو بکر]]، جس نے اسے حسین ابن علی کو دیا۔ {cite:futuh-buldan-maarif-1407 p.342}
 
-خالد نے ان کے نام ایک خط لکھا، اور طیلسان [[person/abu-bakr|ابو بکر]] کے پاس بھیجا، تو انہوں نے اسے حسین بن علی کو ہبہ کر دیا {cite:futuh-buldan-maarif-1407 p.342}.
-
-## نوٹ
-ان کی ولادت اور وفات کا سال ڈیٹا میں موجود نہیں؛ اس کے لیے ایک اضافی ماخذ درکار ہے۔
+## نوٹس
+- ڈیٹا ان کی پیدائش یا وفات کے سال درج نہیں کرتا، جس کے لیے اضافی ماخذ کی ضرورت ہوتی ہے۔

@@ -1,15 +1,16 @@
 ---
 id: event/battle-of-fakhkh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-fakhkh.md}
 ---
-## موجز
-وقعة فخ هي المعركة التي قُتل فيها الحسين بن علي بن الحسن بن الحسن بن علي بن أبي طالب ⁦(انظر [[person/husayn-ibn-ali-sahib-fakhkh|الحسين صاحب فخ]])⁩ على ستة أميال من مكة يوم التروية، في أيام الخليفة الهادي. {cite:muruj-al-dhahab p. 316-330}
+## نظرة عامة
+معركة الفخ هي المعركة التي قتل فيها الحسين بن علي بن الحسن بن الحسن بن علي بن أبي طالب ⁦(انظر [[person/husayn-ibn-ali-sahib-fakhkh|الحسين، سيد الفخ]])⁩، على بعد ستة أميال من مكة، في يوم التروية، في أيام الخليفة الهادي. {cite:muruj-al-dhahab p. 316-330}
 
 ## الناجون
-نجا من القتلة أخواه موسى ويحيى ابنا عبد الله. سار يحيى إلى الديلم مستجيراً، فباعه صاحب الديلم من عامل الرشيد بمائة ألف درهم فقُتل. {cite:muruj-al-dhahab p. 316-330}
+نجا اثنان من إخوة القتلة، موسى ويحيى، أبناء عبد الله. ذهب يحيى إلى الديلام طالبا الحماية، لكن سيد الديلام باعه لوكيل الرشيد مقابل مئة ألف درهم، فقتل. {cite:muruj-al-dhahab p. 316-330}
 
-وفي رواية ينقلها المسعودي أنه أُلقي في بركة فيها سباع جُوّعت فأمسكت عن أكله، فبُني عليه ركن بالجص والحجر وهو حي. {cite:muruj-al-dhahab p. 316-330}
+في رواية يرويها المسعودي، ألقي في بركة مع وحوش جائعة، امتنعت عن أكله، فبني فوقه عمود من الجير والحجر وهو لا يزال حيا. {cite:muruj-al-dhahab p. 316-330}
 
-يحتاج إلى مصدر إضافي: تاريخ الوقعة غير مذكور في بيانات المدخل.
+يحتاج إلى مصدر إضافي: تاريخ المعركة غير مذكور في إدخال البيانات.

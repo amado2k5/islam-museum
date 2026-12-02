@@ -1,17 +1,19 @@
 ---
 id: person/fatima-bint-al-harith-ibn-khalid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-ar-2026-12-01, source: content/ur/person/fatima-bint-al-harith-ibn-khalid.md}
 ---
+
 ## موجز
-ابنة الحارث بن خالد وريطة، وُلدت بأرض الحبشة، وهي الوحيدة التي بقيت من ولد ريطة. {cite:ibn-hisham-saqqa 4/11}
+حارث بن خالد وابنة ريتا، اللذان ولدا في أرض الحبشة وبقيا من نسل ريتا {cite:ibn-hisham-saqqa 4/11}۔
 
 ## في فصل مهاجرة الحبشة
-ذكرها ابن إسحاق «بنتاً» لريطة ولدتها هناك وقدمت معها، ولم يبقَ من ولدها غيرها، ويقال لها فاطمة. {cite:ibn-hisham-saqqa 4/11} وعدّها في الإناث الخمس المولودات بالحبشة. {cite:ibn-hisham-saqqa 4/11}
+ذكرها ابن إسحاق بأنها "ابنة" ريتا، التي أنجبتها وعادت معها. لم يبق أحد من نسيلها سواها، وكانت تسمى فاطمة {cite:ibn-hisham-saqqa 4/11}۔ أعدها ابن إسحاق من بين خمس فتيات ولدن في الحبشة {cite:ibn-hisham-saqqa 4/11}۔
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-tahm|بني تيم بن مرة]] {cite:ibn-hisham-saqqa 4/11}
+وفقا لابن إسحاق، فإن صلتهما [[group/banu-tahm|بني تيم بن مرح]] من {cite:ibn-hisham-saqqa 4/11}۔
 
-## ملاحظات المصدر والتمريض
-- عبارة «يقال لها فاطمة» تمريض في تسميتها.
+## ملاحظات وشكوك حول المصدر
+- عبارة "تم مناداته" باسمه هي تعبير غير مؤكد عن اسمه.

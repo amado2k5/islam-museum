@@ -2,14 +2,15 @@
 id: person/al-faiz-fatimid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-faiz-fatimid.md}
 ---
-## خلاصہ
-الفائز بنصر اللہ عیسیٰ بن الظافر، سیوطی کے مطابق عبیدی سلطنت کے تیرہویں حکمران تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.674}
+## جائزہ
+فتح کا فاتح اللہ عیسیٰ بن الظفیر تھا، جو السویٹی کے دور میں غلام ریاست کے تیرہویں حکمران تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.674}
 
-## واقعہ میں
-انہیں ان کے والد الظافر کے بعد 549ھ میں حکمران بنایا گیا، وہ ایک کم سن بچہ تھے، اور اس دور میں مصریوں کا معاملہ کمزور پڑ گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.674}
+## ان کا دور حکومت
+انہیں اپنے والد الظفیر کے بعد 549 ہجری میں تخت پر رکھا گیا، جب وہ ایک چھوٹے لڑکے تھے، اور مصریوں کی اتھارٹی کمزور ہو گئی۔ {cite:tarikh-khulafa-minhaj-1434 p.674}
 
-مستنجد کی خلافت کے آغاز میں ان کا انتقال ہوا، اور ان کے بعد العاضد لدین اللہ قائم ہوئے، جو بنو عبید کے آخری خلیفہ تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.679}
+وہ المستنجد کی خلافت کے آغاز میں وفات پا گئے، اور ان کے بعد الادید، لی الدین اللہ، بنی عبید کے آخری خلیفہ آئے۔ {cite:tarikh-khulafa-minhaj-1434 p.679}
 
-«العبیدیۃ» اور «بنو عبید» کی اصطلاحات سیوطی کا نام ہیں، میوزیم کا نام نہیں۔ اضافی ماخذ درکار ہے کہ ان کی ولایت اور وفات کی ہجری تاریخ مکمل طور پر متعین کی جائے۔
+"العبیدید" اور "بنی عبید" کے الفاظ السویتی کے نام سے ماخوذ ہیں، نہ کہ خود میوزیم سے۔ ان کے تخت نشینی اور وفات کی صحیح ہجری تاریخ کے لیے ایک اضافی ماخذ درکار ہے۔

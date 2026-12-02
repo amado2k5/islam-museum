@@ -1,14 +1,15 @@
 ---
 id: person/uzun-hasan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/uzun-hasan.md}
 ---
 ## موجز
-أوزون حسن، حسن بك بن علي بك بن قرا بلوك، متملك العراقين وأذربيجان وديار بكر. {cite:shadharat-dhahab p. 335}
+أوزون حسن، حسن بي بن علي بي بن قارا بولوك، حكام العراق وأذربيجان وديار بكر. {cite:shadharat-dhahab p. 335}
 
 ## وفاته
-توفي في جمادى الآخرة أو رجب سنة اثنتين وثمانين وثمانمائة. {cite:shadharat-dhahab p. 335}
+توفي في جمعة الأخيرة أو رجب في عام ثمانمائة واثمان وثمانين. {cite:shadharat-dhahab p. 335}
 
-## عند الصلابي
-يذكر الصلابي أن [[person/mehmed-ii|محمد الفاتح]] هزمه وهو «لا يلتزم بعهد ويناصر أعداء العثمانيين من أي ملة كانت»، وأنه لما وقع في يد الفاتح عدد كبير من الأسرى استثناه منهم العلماء وأصحاب المعارف كالقاضي محمد الشريحي فأكرمه غاية الإكرام {cite:dawlat-uthmaniyya-salabi p. 139}.
+## في السلبي
+ذكر السلبي أن [[person/mehmed-ii|محمد الفاتح]] هزمه عندما "لم يكن ملزما بالمعاهدات ودعم الأعداء العثمانيين بغض النظر عن طائفتهم"، وعندما وقع العديد من الأسرى في يد الفاتح، استبعده علماء وعلماء مثل الحكيم محمد الشريحي، مكرمين إياه بأعلى درجات الشرف {cite:dawlat-uthmaniyya-salabi p. 139}.

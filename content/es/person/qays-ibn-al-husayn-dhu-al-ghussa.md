@@ -2,15 +2,14 @@
 id: person/qays-ibn-al-husayn-dhu-al-ghussa
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/qays-ibn-al-husayn-dhu-al-ghussa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/qays-ibn-al-husayn-dhu-al-ghussa.md}
 ---
+## Resumen
+Qays ibn al-Husayn Dhu al-Ghasa llegó con Khalid bin al-Walid en el año 10 de la Hégira [[group/banu-al-harith-ibn-kab|De la delegación de Banu al-Haris bin Ka'b]] y provenía de una delegación a la que el Profeta ordenó gobernar a su propio pueblo. {cite:ibn-hisham-saqqa}
 
-## Visión general
-Qays ibn al-Husayn, Dhu al-Ghussa, de la delegación de [[group/banu-al-harith-ibn-kab|Banu al-Harith ibn Ka'b]] que acompañó a Khalid ibn al-Walid en el año 10 de la Hégira. El Profeta lo designó como jefe de su pueblo. {cite:ibn-hisham-saqqa}
+## Título
+Los investigadores de Ibn Hisham afirman que fue llamado 'Dhu al-Ghassa' porque experimentó algo parecido a 'ghiss' cuando habló. {cite:ibn-hisham-saqqa}
 
-## El título
-Los editores de Ibn Hisham dicen que lo llamaban "Dhu al-Ghussa" porque cada vez que hablaba, sufría algo parecido a ahogarse. {cite:ibn-hisham-saqqa}
-
-## La delegación
-Se convirtió al Islam junto con Banu al-Harith ibn Ka'b de la mano de Khalid en el año 10 de la Hégira, y formó parte de su delegación. Véase [[event/mission-of-khalid-to-banu-al-harith|la misión de Khalid a Banu al-Harith]]. {cite:ibn-hisham-saqqa}
+## Al-Wafd
+En el décimo año del calendario de la Hijria, se convirtió al islam desde Khalid junto con Banu al-Haris ibn Ka'b y vino con su delegación; véase también [[event/mission-of-khalid-to-banu-al-harith|El deber de Khalid hacia Banu al-Harit]]. {cite:ibn-hisham-saqqa}

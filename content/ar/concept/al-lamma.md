@@ -1,20 +1,21 @@
 ---
 id: concept/al-lamma
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/al-lamma.md}
 ---
 ## موجز
-يقول الشيخ عمر عبد الكافي إن للملك لمة وللشيطان لمة، أي خاطر أو إلهام يقع في القلب من كل منهما. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00} ويصف لمة الملك بأنها وعد بالخير وتصديق للحق. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
+يقول الشيخ عمر عبد الكافي إن الملاك والشيطان لكل منهما إلهام، لاما يأتي إلى القلب. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00} يصف إلهام الملاك بأنه وعد بالخير يؤكد الحقيقة. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
 
-## لمة الملك ولمة الشيطان
-يقول الشيخ إن للملك لمة وللشيطان لمة، ولكل منهما جولة. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
+## لامة الملاك والشيطان
+يقول الشيخ إن الملاك له إلهام والشيطان له إلهام، وأن لكل منهما دوره. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
 
-## لمة الملك
-يقول الشيخ إن لمة الملك وعد بالخير وتصديق للحق. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
+## إلهام الملاك
+يقول الشيخ إن إلهام الملاك يعد بالخير ويؤكد الحقيقة. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
 
-## لمة الشيطان
-يذكر الشيخ لمة الشيطان مقابل لمة الملك، لكن العبارة التي تصفها مشوشة في التسجيل فلا يُنقل مضمونها هنا (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
+## إلهام الشيطان
+يذكر الشيخ إلهام الشيطان على النقيض، لكن المقطع الذي يصفه مشوش في النص، لذا لا يذكر محتواه هنا (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
 
-## علامة الإصابة: توافق القول والفعل
-يقول الشيخ إن من وافق قوله فعله فذلك الذي أصاب، أما ما يقابل ذلك فالعبارة فيه مشوشة في التسجيل (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:13:00}
+## علامة على الإرشاد الصحيح: الكلمة والفعل
+يقول الشيخ إن من يوافق على عمله قد أصاب الهدف (needs_source: the statement is partly garbled in the transcript, and the reverse case is not clear). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:13:00}

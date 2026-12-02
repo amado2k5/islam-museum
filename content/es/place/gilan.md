@@ -2,11 +2,19 @@
 id: place/gilan
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/gilan.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/gilan.md}
 ---
+## Resumen
+Dos valles formaban una llanura entre las montañas Daylam y el mar Caspio, que Julio consideraba la 'generación' según Ptolomeo y Estrabón, y era famosa por la seda. {cite:farghani-elements-astronomy p. 450}
 
-## En el Mu'jam al-buldan de Yaqut
-Yaqut describe Gilan como el nombre de muchas tierras más allá de Tabaristan, sin ninguna ciudad grande, solo aldeas en prados entre montañas. Cita a Abu al-Mundhir Hisham ibn Muhammad, que hizo de Gilan y Muqan hijos de Kashij, hijo de Yafith, hijo de Noé, y señala que los persas dicen Kilan. {cite:mujam-al-buldan-sader-1995 2 p.201}
+Llanura de Jilan que se extiende entre las montañas [[place/daylam|Al-Daylam]] y el mar Caspio. Golio lo considera el "Geli" según Ptolomeo y Estrabón, y menciona que el Shah Abbas trabajó en subyugar a su pueblo del mismo modo que él luchaba por someter a Daylam. {cite:farghani-elements-astronomy p. 450}
 
-Muchos eruditos, especialmente juristas, llevan su nombre. Entre ellos está Abu Mansur Bay ibn Ja'far al-Gili, jurista shafi'í que estudió fiqh con Ibn al-Bayda'i y oyó hadiz, ejerció la judicatura en Bab al-Taq y murió a comienzos de Muharram del año 452 H. {cite:mujam-al-buldan-sader-1995 2 p.201}
+Su suelo es húmedo y blando, su aire es pesado y su agua es insalubre para muchos. Hay abundantes huertos y árboles, y los granos solo prosperan en sus bordes. {cite:farghani-elements-astronomy p. 451}
+
+La región es famosa por la seda, hasta el punto de que Shah Abbas le dijo al enviado del rey de la India que India está en su reino más bajo porque le traen seda Gilan. El comentarista menciona que los aldeanos consideran sagrado el gusano de seda y lo atribuyen a Ayyub. {cite:farghani-elements-astronomy p. 452}
+
+## En Mu'jam al-buldan de Yaqut
+Yaqut menciona que Jilan es el nombre de muchas tierras más allá de Tabaristán, y que no tiene una gran ciudad, sino más bien aldeas en praderas entre las montañas. Se narra por Abu al-Mundhir Hisham ibn Muhammad que Jilan y Muqan son hijos de Kashij ibn Japheth ibn Nuh, y que los no árabes dicen Kilan. {cite:mujam-al-buldan-sader-1995 2 p.201}
+
+Se le atribuyen eruditos, especialmente juristas, entre ellos Abu Mansur Bay ibn Ja'far al-Jili, un jurista shafií que estudió jurisprudencia bajo la tutela de Ibn al-Baydawi, escuchó hadices, ocupó el cargo de juez en Bab al-Taq y murió al comienzo de Muharram en el año 452 H. {cite:mujam-al-buldan-sader-1995 2 p.201}

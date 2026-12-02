@@ -1,16 +1,17 @@
 ---
 id: person/luayy-ibn-ghalib
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/luayy-ibn-ghalib.md}
 ---
 
 ## موجز
-أبو كعب وعامر وسماح وعوف؛ من كعب بن لؤي قريش البطاح ومن إخوته قريش الظواهر، ومن عامر بن لؤي بنو عامر بن لؤي الذين منهم سهيل بن عمرو {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}.
+والد كعب وأمير وسماء وعوف؛ ومن كعب ينحدر قريش الوادي وإخوته القريش من الأطراف، بما في ذلك بني أمير بن اللوعي — عشيرة سهيل بن عمرو {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}.
 
-## موضعه في النسب
-كان لؤي بن غالب من سادات قريش، وكان شديد البأس، وقاتل عن حرم مكة يوم أراد ملوك العرب إخراج قريش منها {cite:ibn-hisham-sira 1/1-4}.
+## مكانته في السلالة
+كان لؤي بن غالب من قادة قريش المصمم الذي قاتل من أجل مزار مكة عندما حاول الملوك العرب طرد القريش {cite:ibn-hisham-sira 1/1-4}.
 
 ## للزوار الصغار
-لؤي بن غالب من أجداد النبي في القسم الذي اتفق عليه علماء النسب، من عدنان إلى عبد الله بن عبد المطلب.
+لؤي بن غالب هو أحد أسلاف النبي في الجزء من السلالة التي يتفق عليها علماء الأنساب، من عدنان إلى عبد الله بن عبد المتطلب.
 

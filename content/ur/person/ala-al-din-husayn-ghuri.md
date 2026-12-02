@@ -2,13 +2,16 @@
 id: person/ala-al-din-husayn-ghuri
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ala-al-din-husayn-ghuri.md}
 ---
-## خلاصہ
-علاء الدین حسین بن حسین، غور کے بادشاہ، جو «جہانسوز» کے لقب سے مشہور تھے، [[polity/ghurid-dynasty|غوری سلطنت]] کے حکمرانوں میں سے تھے۔ وہ اپنے بھائی [[person/suri-ibn-husayn-ghuri|شوری]] کے قتل کے بعد غور کے بادشاہ بنے {cite:tarikh-ibn-khaldun-ibar}۔
+## جائزہ
+علاء الدین حسین ابن الحسین، بادشاہ غور جنہیں "جہانسوز" کہا جاتا تھا، حکمرانوں میں سے ایک [[polity/ghurid-dynasty|ریاست الغوری]]. اس نے اپنے بھائی کے نام پر گور کی سلطنت پر قبضہ کیا [[person/suri-ibn-husayn-ghuri|شوریٰ]] قتل۔ {cite:tarikh-ibn-khaldun-ibar}
 
-انہوں نے غور کے پہاڑوں اور شہر بیروزکوہ پر قبضہ کیا، اور وہاں سلطان سنجر کے نام کا خطبہ پڑھوایا۔ پھر 547ھ میں غزنی کی طرف بڑھے، اس پر قبضہ کیا اور اسے جلا دیا، اپنے ان دو بھائیوں کا بدلہ لینے کے لیے جنہیں بہرام شاہ نے قتل کیا تھا {cite:tarikh-ibn-khaldun-ibar}۔
+## ان کی فتوحات
+اس نے غور پہاڑوں اور بیروزکوہ شہر پر قبضہ کیا، اور وہاں سلطان سنجار کو خطبہ دیا۔ پھر وہ 547 ہجری میں غزنی کی طرف بڑھا، اسے فتح کیا اور اپنے دو بھائیوں کے بدلے میں اسے جلا دیا جنہیں بہرام شاہ نے قتل کیا تھا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-انہوں نے بلخ پر قبضہ کیا اور سلطان سنجر سے جنگ کی۔ سنجر نے انہیں قید کیا، پھر خلعت دے کر انہیں بیروزکوہ واپس بھیج دیا {cite:tarikh-ibn-khaldun-ibar}۔
+اس نے بلخ پر قبضہ کیا اور خود سلطان سنجر سے لڑائی کی؛ سنجر نے اسے گرفتار کیا، پھر اسے کریم کے کپڑے پہنائے اور بیروزکوہ واپس بھیج دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ان کے بھتیجوں غیاث الدین اور شہاب الدین نے ان کے خلاف بغاوت کی اور ان سے لڑے یہاں تک کہ وہ شکست کھا گئے۔ انہوں نے انہیں تخت پر بٹھایا اور خود اقتدار پر قابض ہو گئے۔ ان کا انتقال 556ھ میں ہوا، اور پھر غیاث الدین نے امر سنبھال لیا {cite:tarikh-ibn-khaldun-ibar}۔
+## اس کا اختتام
+اس کے بھتیجے، غیاث الدین اور شہاب الدین، اس کے خلاف بغاوت کر کے اس سے لڑتے رہے یہاں تک کہ وہ شکست کھا گیا۔ انہوں نے اسے تخت پر بٹھایا اور پھر اس پر قبضہ کر لیا۔ وہ 556 ہجری میں وفات پا گیا، اور غیاث الدین نے اقتدار سنبھالا۔ {cite:tarikh-ibn-khaldun-ibar}

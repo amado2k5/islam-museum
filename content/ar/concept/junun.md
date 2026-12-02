@@ -1,17 +1,20 @@
 ---
 id: concept/junun
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/junun.md}
 ---
 
-## موجز
+## نظرة عامة
 
-الجنون في الاصطلاح اختلال في العقل يمنع الأفعال والأقوال من أن تترتب عليها آثارها المعتبرة شرعا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6558}
+في القانون، الجنون هو اضطراب في العقل يمنع الأفعال والكلمات من تحقيق تأثيرها الصحيح. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6558}
 
-## أثره في العبادات والتصرفات
-يسقط التكليف عن المجنون، ولا تصح تصرفاته القولية كالهبة والوصية والوقف، ولا تجب عليه العبادات البدنية كالصلاة، وكذلك لا جزية عليه عند الجمهور. وتجب الزكاة في ماله ويخرجها عنه وليه عند جمهور المذاهب الأربعة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6564} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6566} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6567}
+## تأثير العبادة والمعاملات
 
-## القصاص والحد
-لا قصاص على من قتل وهو مجنون، ويؤخذ منه المال لا البدن، وتعد عمد الصبي والمجنون خطأ في الدية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6561} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6574}
+المجنون غير مسؤول، لذا فإن معاملاته النطوية مثل الهبات والوصايا والوقف غير صحيحة، ولا يلزم بالعبادة الجسدية مثل الصلاة. كما يرى الأغلبية أنه لا تستحق جزية منه. الزكاة مستحقة على ممتلكاته، وولي أمره يدفعها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6564} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6566} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6567}
+
+## الانتقام والعقاب
+
+لا يستحق أي انتقام من المجنون الذي يقتل؛ تقع المسؤولية على ممتلكاته، ويعتبر فعل الطفل أو المجنون المقصود عرضا مقابل أموال دم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6561} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6574}
 

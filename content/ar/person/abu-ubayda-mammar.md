@@ -1,13 +1,14 @@
 ---
 id: person/abu-ubayda-mammar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-ubayda-mammar.md}
 ---
-## موجز
-أبو عبيدة معمر بن المثنى نحوي، مولى آل تيم بن مرة بن كعب بن لؤي. {cite:muruj-al-dhahab p.199}
+## نظرة عامة
+أبو عبيضة معمر بن المثنى، نحوية وتابع لبني تيم بن مرا بن كعب بن لعي. {cite:muruj-al-dhahab p.199}
 
-## كتاب الواحدة
-يذكر المسعودي أنه قيل إنه ألّف «كتاب الواحدة» في مناقب العرب ومثالبها. ويُنسب الكتاب إلى ألسنة المتنازعين في مجلس هشام: الأبرش الكلبي والعباس بن الوليد وخالد بن مسلمة المخزومي والنضر بن مريم الحميري. وفي رواية أخرى أنه من تأليف غيره من الشعوبية. {cite:muruj-al-dhahab p.199}
+## كتاب الواحد
+يقول المسعودي إنه كتب "كتاب الواحد" عن فضائل وعيوب العرب. ينسب الكتاب إلى المتحدثين في نزاع في جلسة هشام: الأبراش الكلبي، العباس بن الوليد، خالد بن مسلمة المخزومي والنادر بن مريم الحميا. يذكر تقرير آخر أنه كتبه شخص آخر من الشوبية. {cite:muruj-al-dhahab p.199}
 
-نسبة الكتاب إليه موضع خلاف في المصدر نفسه.
+ما إذا كان الكتاب له محل جدل في المصدر نفسه.

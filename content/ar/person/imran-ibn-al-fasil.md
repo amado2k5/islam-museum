@@ -1,13 +1,15 @@
 ---
 id: person/imran-ibn-al-fasil
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/imran-ibn-al-fasil.md}
 ---
-## موجز
-عمران بن الفصيل البرجمي رجل من العرب، ذُكر في أخبار فتوح سجستان. خرج مع حسكة بن عتاب الحبطي في جماعة من «صماليك العرب» إلى سجستان بعد وقعة الجمل، فدخلوا زرنج. {cite:futuh-buldan-maarif-1407}
 
-## في الرجز
-نقل البلاذري رجزاً قيل فيهم، معناه: بشّر سجستان بالجوع والحرب مع ابن الفصيل وصعاليك العرب، فلا فضة تفنيهم ولا ذهب. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+عمران بن الفصيل البرجومي، رجل عربي ذكر في تقارير فتح سيجستان. بعد معركة الجمل خرج مع حسكة بن عطاب الحباتي ومجموعة من "العرب المشردين" إلى سيجستان، ودخلوا زرنگ. {cite:futuh-buldan-maarif-1407}
 
-رقم الصفحة غير مذكور في البيانات؛ يحتاج إلى مصدر إضافي.
+## في الآية
+يروي البلذوري آية من رجاز قيلت عنهم، ومعناها هو: "بلغ سيجستان بشارة الجوع والحرب مع ابن الفصيل والعرب المتشردين، فلا فضة ولا ذهب ستنهدهم." {cite:futuh-buldan-maarif-1407}
+
+رقم الصفحة غير مذكور في البيانات. يحتاج إلى مصدر إضافي.

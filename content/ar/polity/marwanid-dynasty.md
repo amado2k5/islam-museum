@@ -1,18 +1,18 @@
 ---
 id: polity/marwanid-dynasty
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/polity/marwanid-dynasty.md}
 ---
-
-## موجز
-دولة بني مروان الأكراد بديار بكر بعد بني حمدان. يبين ابن خلدون أنهم ليسوا من العرب. {cite:tarikh-ibn-khaldun-ibar p.1104}
+## نظرة عامة
+دولة المروانيين للأكراد في ديار بكر، بعد الحمدانيين. يحدد ابن خلدون أنهم لم يكونوا عربا. {cite:tarikh-ibn-khaldun-ibar p.1104}
 
 ## التأسيس
-أسسها [[person/bad-al-kurdi|باد الكردي]] الحسين بن دوشك الذي تغلب على آمد وديار بكر. ثم قام بعده أبو علي بن مروان ابن أخته، فاستولى على حصن كيفا وضبط ديار بكر. {cite:tarikh-ibn-khaldun-ibar p.1104}
+تأسست بواسطة [[person/bad-al-kurdi|باد الكردي]]، الحسين بن دشاك، الذي هزم أميد وديار بكر. وبعده جاء أبو علي بن مروان ابن أخته، الذي استولى على قلعة كيفا وحافظ على ترتيب ديار بكر. {cite:tarikh-ibn-khaldun-ibar p.1104}
 
 ## النهاية
-امتد ملك أبنائه حتى انقرض أمرهم مع قيام دول السلاجقة. {cite:tarikh-ibn-khaldun-ibar p.1104}
+استمر حكم أبنائه حتى انتهى ارتباطهم مع صعود الدول السلاجقية. {cite:tarikh-ibn-khaldun-ibar p.1104}
 
 ## ما لم يُذكر هنا
-لا تواريخ في البيانات؛ يحتاج إلى مصدر إضافي.
+البيانات لا تحتوي على تاريخ؛ يتطلب وجود مصدر ثان.

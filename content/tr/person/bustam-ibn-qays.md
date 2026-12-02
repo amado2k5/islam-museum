@@ -2,17 +2,16 @@
 id: person/bustam-ibn-qays
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/bustam-ibn-qays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/bustam-ibn-qays.md}
 ---
+## Genel Bakış
+Bastam bin Qays bin Mas'ud Al-Shaybani (Sahabelerin babasının evreni), Dhu al-Jidyan olarak bilinir, bir usta [[group/banu-shayban|Bani Shaiban]] İslam öncesi dönemde. {cite:kamil-ibn-al-athir p.461}
 
-## Özet
-Bastem ibn Qays ibn Mas'ud al-Sheybani, Abu al-Sahba', lakabı Dhu al-Jadayn, [[group/banu-shayban|İslam öncesi dönemde Banu Şeyban]]'ın ustasıydı. {cite:kamil-ibn-al-athir p.461}
+## raporları
+İbn el-Athir, Banu al-Dibba'ya saldırdığını ve Cemal Malik bin el-Müttafaq'ı esir aldığını belirtir. {cite:kamil-ibn-al-athir p.461}
 
-## Haberleri
-İbn el-Athir, Banu Dabba'ya baskın düzenlediğini ve Malik ibn al-Muntafiq'in develerine saldırdığını belirtir. {cite:kamil-ibn-al-athir p.461}
+Kız Kardeşler Günü'nde, Zafran adlı siyah atıyla yoldaşlarını koruyan halkın arkasındayken öldürüldü. Hakkında çok şiir yazıldı ve halk şöyle derdi: "Uyanış gününde mühüre tabi tutuldular." {cite:kamil-ibn-al-athir p.461}
 
-Kız kardeşinin günü öldürüldü ve El-Zaafartan adlı sert atıyla yoldaşlarını koruyan son kişi oldu. Şiirle çok etkilendi ve halk şöyle derdi: "Uyanış gününde İslam'ı gülümseyerek kucakladılar." {cite:kamil-ibn-al-athir p.461}
-
-## Not
-Verilerde doğum veya ölüm yılı belirtilmemiştir; ek kaynak gereklidir.
+## Notlar
+- Veriler, doğum veya ölüm yıllarını kaydetmiyor, bu da ek bir kaynak gerektiriyor.

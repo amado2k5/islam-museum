@@ -1,19 +1,20 @@
 ---
 id: person/ali-ibn-rasul
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-rasul.md}
 ---
-## موجز
-علي بن رسول التركماني مؤسس دولة بني رسول باليمن ⁦([[polity/rasulid-dynasty|الدولة الرسولية]])⁩ بحسب ابن خلدون. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+علي بن رسول، المؤسس التركماني ل [[polity/rasulid-dynasty|الدولة الرسولية]] في اليمن، وفقا لابن خلدون. {cite:tarikh-ibn-khaldun-ibar}
 
-## سيرته
-كان أستاذ دار الملك المسعود يوسف بن الكامل، فاستخلفه على اليمن لما ارتحل إلى مكة مريضاً. {cite:tarikh-ibn-khaldun-ibar}
+## مسيرته المهنية
+كان خادم بلاط المسعود يوسف بن الكميل، وعينه نائبا له على اليمن عندما ذهب في الحج مريضا. {cite:tarikh-ibn-khaldun-ibar}
 
-خلع موسى الأشرف بن المسعود واستبد بملك اليمن. وأخذ بدعوة الكامل في مصر، وبعث أخويه رهناً على الطاعة. {cite:tarikh-ibn-khaldun-ibar}
+أطاح بموسى الأشريف بن المسعود واستولى على حكم اليمن. تبنى دعوة الكميل في مصر، وأرسل أخويه كرهائن لطاعته. {cite:tarikh-ibn-khaldun-ibar}
 
 ## وفاته
-هلك سنة 629هـ ⁦(نحو 1232م، والتحويل مشتق)⁩ فولي ابنه المنصور عمر. {cite:tarikh-ibn-khaldun-ibar}
+توفي في عام 629 ه ⁦(حوالي 1232 ميلادي؛ التحول الديني)⁩، وخلفه ابنه المنصور عمر. {cite:tarikh-ibn-khaldun-ibar}
 
 ## ملاحظات للباحثين
-- المعلومات من ابن خلدون وحده؛ يحتاج إلى مصدر إضافي.
+- المعلومات مأخوذة من ابن خلدون وحده؛ فهي بحاجة إلى مصدر إضافي.

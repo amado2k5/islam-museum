@@ -1,12 +1,15 @@
 ---
 id: person/ismail-ibn-ayyash
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ismail-ibn-ayyash.md}
 ---
-## موجز
-إسماعيل بن عياش العنسي الحمصي، من محدثي الشام في القرن الثاني. يذكر البلاذري أن عبد الملك بن صالح كتب إليه يستفتيه في أمر أهل قبرس. {cite:futuh-buldan-maarif-1407 p.213}
 
-فأجابه أنهم أذلاء مقهورون يغلبهم الروم على أنفسهم ونسائهم، وأنه يحق على المسلمين أن يمنعوهم ويحموهم، وأن يُقرّوا على عهدهم وذمتهم. واستشهد بكتاب حبيب بن مسلمة لأهل تقليس، وبأن الوليد بن يزيد أجلاهم إلى الشام فاستقبحه المسلمون واستعظمه الفقهاء فردّهم يزيد بن الوليد. {cite:futuh-buldan-maarif-1407 p.213}
+## نظرة عامة
+إسماعيل بن عيش الأنسي الحمسي، عالم حديث في بلاد الشام في القرن الثاني هجري. {cite:futuh-buldan-maarif-1407 p.213}
 
-يرتبط بحدث [[event/fuqaha-consulta-on-cyprus|استفتاء الفقهاء في أمر قبرس]].
+## حكم بشأن قبرص
+يقول البلذوري إن عبد الملك بن صالح كتب إليه يطلب رأيا قانونيا عن شعب قبرص. أجاب بأنهم كانوا متواضعين وخاضعين، والذين تغلب عليهم الرومان بأنفسهم ونساءهم؛ وأن من واجب المسلمين حمايتهم والدفاع عنهم، والحفاظ عليهم في عهدهم وحمايتهم. استشهد برسالة حبيب بن المسلمة إلى أهل تبليسي، وحقيقة أن الوليد بن يزيد نفاهم إلى سوريا، وهو ما وجده المسلمون مقززا وجد الفقهاء قبرا، فأعادهم يزيد بن الوليد. {cite:futuh-buldan-maarif-1407 p.213}
+
+انظر [[event/fuqaha-consulta-on-cyprus|مشاورة الفقهاء بشأن قبرص]].

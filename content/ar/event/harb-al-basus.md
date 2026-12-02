@@ -1,16 +1,17 @@
 ---
 id: event/harb-al-basus
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/harb-al-basus.md}
 ---
-## موجز
-حرب البسوس بين بكر وتغلب ابني وائل. يصفها ابن الأثير بأنها أطول أيام العرب وأشهرها. {cite:kamil-ibn-al-athir p.390-397}
+## نظرة عامة
+كانت حرب الباسوس بين البكر والتغلب، ابني وائل. يصفها ابن الأثير بأنها الأطول والأشهر من أيام العرب. {cite:kamil-ibn-al-athir p.390-397}
 
 ## السبب
-كان [[person/kulayb-ibn-rabia|كليب بن ربيعة]] التغلبي قد حمى أرضاً لا يقربها إلا محارب. فدخلتها ناقة سعد بن شميس الجرمي، جار [[person/jasas-ibn-murra|جساس بن مرة]]. فرمى كليب ضرعها بسهم، فصاحت [[person/al-basus-bint-munqidh|البسوس بنت منقذ]]، خالة جساس: واذلاه. {cite:kamil-ibn-al-athir p.390-397}
+[[person/kulayb-ibn-rabia|كليب بن ربيعة التغلبي]] حمى أرضا لا يقترب منها أحد سوى المحارب. جمال سعيد بن شمس الجرمي، زميلة [[person/jasas-ibn-murra|جاساس بن مرى]] دخلت إليها. أطلق كليب سهما على ضرعها، و [[person/al-basus-bint-munqidh|الباسوس بنت منقذ]] صاحت عمة جاساس: "يا للأسف على إذلالنا!" {cite:kamil-ibn-al-athir p.390-397}
 
 ## الحرب
-طلب جساس غرة كليب حتى طعنه فقضى نحبه. فثار أخوه [[person/al-muhalhil|مهلهل بن ربيعة]] يطلب بثأره. ودارت الحرب بين [[group/bakr-ibn-wail|بكر]] و[[group/banu-taghlib|تغلب]] أربعين سنة، بحسب المصدر. {cite:kamil-ibn-al-athir p.390-397}
+راقب جاساس لحظة إهمال كوليب حتى طعنه ومات. أخوه [[person/al-muhalhil|المهلهل بن ربيعة]] روز تبحث عن الانتقام. الحرب بين [[group/bakr-ibn-wail|بكر]] و [[group/banu-taghlib|تغليب]] استمر ذلك لمدة أربعين عاما، وفقا للمصدر. {cite:kamil-ibn-al-athir p.390-397}
 
-يحتاج إلى مصدر إضافي: التاريخ تقريبي ومشتق من التقليد.
+هناك حاجة إلى مصدر إضافي: التاريخ تقريبي ومشتق من التقليد.

@@ -1,15 +1,17 @@
 ---
 id: person/duqaq-ibn-tutush
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/duqaq-ibn-tutush.md}
 ---
-## موجز
-دقاق بن تتش بن ألب أرسلان حكم دمشق بعد مقتل أبيه [[person/tutush|تتش]] سنة 488هـ. {cite:tarikh-ibn-khaldun-ibar}
 
-## ملك دمشق
-كان بقلعة دمشق لما قتل أبوه، فاستدعاه ساوتكين الخادم للملك. فسار ووصل دمشق قبل أن يدركه أخوه [[person/ridwan-ibn-tutush|رضوان]]. وأشار عليه باغيسيان صاحب أنطاكية بالاستبداد بدمشق على أخيه ففعل. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+حكم دقاق بن توتوش بن ألب أرسلان دمشق بعد والده [[person/tutush|توتوش]] قتل في عام 488ه ه. {cite:tarikh-ibn-khaldun-ibar}
 
-استوزر الخوارزمي وحكّمه في دولته. وتوفي سنة 497هـ ⁦(نحو 1104م، تحويل مشتق، والتاريخ على الرواية)⁩. {cite:tarikh-ibn-khaldun-ibar}
+## حاكم دمشق
+كان في قلعة دمشق عندما قتل والده. استدعاه الخصي سوتاكين للحكم، فانطلق ووصل إلى دمشق قبل أخيه [[person/ridwan-ibn-tutush|رضوان]] تمكن من الإمساك به. نصحه باغيسيان، سيد أنطاكية، بأن يتصرف بشكل مستقل عن أخيه في دمشق، ففعل ذلك. {cite:tarikh-ibn-khaldun-ibar}
 
-بعد وفاته استقل أتابكه طغركين بالملك، وخطب لأخيه تلتاش، وكان صبياً مراهقاً. {cite:tarikh-ibn-khaldun-ibar}
+عين الخوارزمي وزيره ومنحه السلطة على دولته. توفي في عام 497 ه ⁦(حوالي 1104 م)⁩ في التحول المشتب، في تاريخ تلاه التقرير). {cite:tarikh-ibn-khaldun-ibar}
+
+بعد وفاته، تولى أتابجه توغتاكين الحكم لنفسه وأعلن أخاه توتوش حاكما؛ كان توتوش شابا بلغ للتو سن المراهقة. {cite:tarikh-ibn-khaldun-ibar}

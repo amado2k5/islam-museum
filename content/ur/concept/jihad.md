@@ -2,25 +2,26 @@
 id: concept/jihad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/jihad.md}
 ---
 
 ## خلاصہ
 
-فقہ میں جہاد دشمن سے قتال ہے۔ یہ عمومی طور پر فرض ہے اور بعض حالات میں فرضِ عین ہو جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6583} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6588}
+فقہ میں جہاد دشمن سے لڑنا ہے، اور بعض صورتوں میں یہ عام طور پر واجب اور واجب ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6583} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6588}
 
-## قتال سے پہلے دعوت
+## لڑائی سے پہلے کال کریں اور حالات
 
-مسلمان دشمن کے علاقے میں داخل ہوں تو پہلے کفار کو اسلام کی دعوت دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6602} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6603}
+کافروں کو اسلام کی طرف بلایا جاتا ہے اس سے پہلے کہ وہ ان سے لڑیں اگر مسلمان ان کے گھروں میں داخل ہوں، اور اس کے فرض پر مکاتب فکر مختلف ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6602} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6603}
 
-## کون نکلے
+## جو جہاد میں جاتا ہے
 
-صفوں کے مقابل ہونے پر موجود لوگوں کا ڈٹے رہنا لازم ہے۔ والدین کی اجازت اور عورتوں کے نکلنے کے احکام مختلف ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6590} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6597}
+جب دونوں قطاریں ملتی ہیں تو حال کو ثابت قدم رہنے میں مدد ملتی ہے۔ بچے کو والدین کی اجازت کے بغیر باہر نہیں جانا چاہیے جب تک کہ جہاد ضروری نہ ہو، اور عورتوں کے لیے صرف ضرورت کے لیے باہر جانا ناپسند ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6590} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6597}
 
-## جنگ کے احکام
+## جنگ میں فیصلے
 
-غدر، غلول اور مثلہ حرام ہیں۔ ضرورت کے وقت جانوروں کو مارنے اور مال تلف کرنے کی اجازت ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6608} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6610} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6615}
+دھوکہ دہی، چوری اور معذوری ممنوع ہے، اور فقیہ جانوروں کو مارنے اور ضرورت پڑنے پر املاک کو نقصان پہنچانے کی اجازت دیتے ہیں، اور شیوخ کے قتل کے حوالے سے اختلاف رائے رکھتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6608} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6610} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6615}
 
-## محاصرہ اور صلح
+## محاصرہ اور جنگ بندی
 
-امام قلعے کا محاصرہ جاری رکھے یہاں تک کہ اہلِ قلعہ اسلام لائیں، مال دیں یا پسند کیے گئے حکم پر راضی ہوں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}
+اگر امام کسی قلعے کا محاصرہ کرے تو اسے اس وقت تک دفاع کرنا ہوگا جب تک اس کا خاندان ہتھیار نہ ڈال دے، یا وہ پیسے دے دیں یا کوئی نیک حکم قبول نہ کریں۔ مصالحت صرف ایک مخصوص مدت کے لیے جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}

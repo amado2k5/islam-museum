@@ -2,11 +2,11 @@
 id: place/philadelphia
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/philadelphia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/place/philadelphia.md}
 ---
-## Vue d'ensemble
-Philadelphie est une localité de Pennsylvanie, aux États-Unis, selon l'iDAI.gazetteer. {cite:idai-gazetteer 2092977}
+## Résumé
+Selon le catalogue de l'Institut archéologique allemand, Philadelphie est une zone peuplée de l'État de Pennsylvanie, aux États-Unis. {cite:idai-gazetteer 2092977}
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2092977, avec le nom privilégié « Philadelphie », classé comme lieu habité ; son autorité de rattachement est « Pennsylvanie (État) », une unité administrative. Parmi les noms répertoriés figurent « Philly » (anglais), « Filadelfia » (italien) et « Филадельфия » (russe). Ce lieu est associé au numéro GeoNames 4560349. {cite:idai-gazetteer 2092977}
+Le catalogue de l'Institut archéologique allemand répertorie cette zone sous son nom préféré « Philadelphie » sous le numéro 2092977 ; cette zone est classée comme zone d'habitation, et son origine la plus élevée dans la série est l'unité administrative appelée « Pennsylvania (State) ». Parmi les noms qu'elle enregistre figurent « Philly » en anglais, « Philadelphia » en italien et « Филадельфия » en russe. L'emplacement est relié au numéro 4560349 à Geumiz. {cite:idai-gazetteer 2092977}

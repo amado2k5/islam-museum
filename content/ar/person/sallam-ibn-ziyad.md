@@ -1,13 +1,14 @@
 ---
 id: person/sallam-ibn-ziyad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sallam-ibn-ziyad.md}
 ---
-## موجز
-سلم بن زياد بن أبي سفيان ابن [[person/ziyad-ibn-abi-sufyan|زياد بن أبي سفيان]]. كان والي خراسان لمعاوية ويزيد، وينسب إليه نهر سلم بالبصرة. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+سلم بن زياد بن أبي سفيان، ابن [[person/ziyad-ibn-abi-sufyan|زياد بن أبي سفيان]]. كان محافظا لخراسان في معاوية ويزيد البحرية، وينسب إليه نهر السلام في البصرة {cite:futuh-buldan-maarif-1407}.
 
-## ما ذكره البلاذري
-ذكر البلاذري أن يزيد ولّاه خراسان فصالحه أهل خوارزم على أربعمائة ألف، وعبر النهر ومعه امرأته، وهي أول عربية عبرت به. ثم أغرمه ابن الزبير أربعة آلاف ألف درهم وحبسه، فنقب السجن. وولّاه عبد الملك خراسان، ومات بالبصرة. {cite:futuh-buldan-maarif-1407}
+## ما يذكره البلذوري
+يروي البلدوري أن يزيد عينه على خراسان، وأن أهل خوارزم أبرموا معه سلاحا مقابل أربعمائة ألف. عبر النهر مع زوجته، التي كانت أول امرأة عربية تعبره. ثم غرمه ابن الزبير أربعة ملايين درهم وسجنه، لكنه حفر عبر سور السجن. عينه عبد الملك على خراسان، وتوفي في البصرة {cite:futuh-buldan-maarif-1407}.
 
-يحتاج إلى مصدر إضافي: لا تذكر البيانات صفحات الرواية.
+يحتاج الإدخال إلى مصدر إضافي. البيانات لا تسجل مراجع صفحات الحساب.

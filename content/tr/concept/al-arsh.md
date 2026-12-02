@@ -2,15 +2,15 @@
 id: concept/al-arsh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-arsh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/al-arsh.md}
 ---
 
-## Özet
+## Genel Bakış
 
-İslami mezhebde Taht, en büyük yaratılıştır. İmam El-Tahavi metninde "Taht ve Taht gerçektir ve Taht'tan ve altındakilerden bağımsızdır" {cite:aqida-tahawiyya} demiştir.
+İslam doktrininde Taht (Taht) en büyük yaratılıştır. Tahawi metni şöyle der: "Taht ve Taht gerçektir, Allah'ın Taht'a ya da onun altındakine ihtiyacı yoktur." {cite:aqida-tahawiyya}.
 
-Taht, Kur'an'da yükselme ve yükselme noktalarında anılır ve inanç kitapları, Ehl-sünnet'in inançları içinde onun niteliği ve onayını ele alır.
+Kur'an, Taht'tan ilahi yükseliş ve yüceltme bağlamında bahseder. Doktrinsel uygulamalar, Taht'ın Sünni inançlar arasında varlığını doğrular.
 
-## Görünmeyenin bağlamında
-En büyük yaratık ve çatısı; En Merhametli, ona yakışır şekilde, koşullanmadan ve karşılaştırmadan kurdu.
+## Görünmez Dünyada
+Taht en büyük yaratıktır ve ona hükmeder. Merhametli Taht, O'na uygun şekilde kurulmuştur, nasıl olduğunu belirtmeden veya O'na herhangi bir benzerlik atfedilmeden.

@@ -2,14 +2,16 @@
 id: person/miharish-ibn-al-majli
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/miharish-ibn-al-majli.md}
 ---
-## خلاصہ
-مہارش بن المجلی عقیلی ایک عرب امیر تھے، جو [[group/banu-uqayl|بنو عقیل]] سے تعلق رکھتے تھے اور فرات پر واقع حدیثہ عانہ کے مالک تھے۔ {cite:muntazam-ibn-al-jawzi p.113}
 
-## خلیفہ کو پناہ
-سنہ 450 ہجری میں جب بساسیری اور قریش بن بدران نے عباسی خلیفہ القائم بامر اللہ کو بغداد سے نکالا، تو مہارش نے انہیں پورے ایک سال تک پناہ دی۔ {cite:muntazam-ibn-al-jawzi p.113}
+## جائزہ
+مہارش بن المجلس، ایک عرب شہزادہ [[group/banu-uqayl|بنی عقیل]]، فرات کے کنارے ایک شہر کا مالک۔ {cite:muntazam-ibn-al-jawzi p.113}
 
-ابن الجوزی انہیں "اچھے طرزِ عمل والا" کہتا ہے، اور بیان کرتا ہے کہ انہوں نے بساسیری کے قتل کے بعد عزت کے ساتھ واپسی تک خود خلیفہ کی خدمت انجام دی۔ {cite:muntazam-ibn-al-jawzi p.113} {cite:shadharat-dhahab p.296}
+## خلیفہ کو پناہ دینا
+انہوں نے 450 ہجری میں الباسیری اور قریش ابن بدران کے ہاتھوں بغداد سے نکال دیے جانے کے بعد عباسی خلیفہ القائم ابن عمراللہ کے پاس ایک سال کے لیے پناہ لی۔ {cite:muntazam-ibn-al-jawzi p.113}
 
-اسی مقام پر القائم نے حدیثہ کے بارے میں اپنا مشہور شعر کہا۔ {cite:muntazam-ibn-al-jawzi p.114}
+ابن الجوزی انہیں "اچھے کردار" کے حامل شخص کے طور پر بیان کرتے ہیں اور کہتے ہیں کہ وہ خود خلیفہ کی خدمت کرتے رہے یہاں تک کہ وہ البساری کی وفات کے بعد عزت کے ساتھ واپس آئے۔ {cite:muntazam-ibn-al-jawzi p.113} {cite:shadharat-dhahab p.296}
+
+وہاں، القائم نے حدیث پر اپنی مشہور نظم تحریر کی۔ {cite:muntazam-ibn-al-jawzi p.114}

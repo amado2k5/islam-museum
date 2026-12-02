@@ -2,11 +2,12 @@
 id: concept/ard-al-mahshar
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ard-al-mahshar.md}
 ---
 
-## خلاصہ
-میدانِ حشر وہ زمین ہے جس پر اللہ قیامت کے دن مخلوق کو جمع کرے گا؛ قرآن زمین کی تبدیلی بیان کرتا ہے: وہ دن جب زمین و آسمان بدل دیے جائیں گے اور سب واحد و قہار اللہ کے سامنے آئیں گے کے بارے میں [[passage/quran-14-48|زمین بدلنے کی آیت]] {cite:tafsir-ibn-kathir}۔
+## جائزہ
+اجتماع کی سرزمین وہ زمین ہے جہاں خدا آج مخلوقات جمع کرتا ہے؛ قرآن زمین کی تبدیلی کی بات کرتا ہے، اور آیت اس دن کی بات کرتی ہے جب زمین اور آسمان تقسیم ہوں گے اور ہر کوئی واحد اور غالب کے سامنے ظاہر ہوگا [[passage/quran-14-48|زمین کی تبدیلی کے بارے میں آیت]] {cite:tafsir-ibn-kathir}.
 
 ## حدیث میں
-صحیحین میں سہل بن سعد کی روایت ہے: قیامت کے دن لوگ سفید پاکیزہ زمین پر جمع کیے جائیں گے جیسے خالص آٹا، جس میں کسی کے لیے کوئی نشان نہ ہو گا {cite:sahih-al-bukhari} {cite:sahih-muslim}۔ ابن کثیر اس آیت پر لکھتے ہیں کہ زمین دوسری سفید پاک زمین سے بدل دی جائے گی {cite:tafsir-ibn-kathir}۔
+سہل بن سعد کی روایت میں دونوں صحیحوں میں ذکر آتا ہے: اس دن لوگ سفید اور پاک زمین پر جمع ہوتے ہیں جیسے عمدہ آٹا، بغیر کسی کے حوالہ کے {cite:sahih-al-bukhari} {cite:sahih-muslim}. اس آیت کے بارے میں ابن کثیر ذکر کرتے ہیں کہ زمین ایک اور زمین میں بدل گئی ہے، سفید اور صاف {cite:tafsir-ibn-kathir}.

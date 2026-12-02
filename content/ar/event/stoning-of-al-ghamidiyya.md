@@ -1,15 +1,16 @@
 ---
 id: event/stoning-of-al-ghamidiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/stoning-of-al-ghamidiyya.md}
 ---
 
 ## موجز
-رُجمت [[person/al-ghamidiyya|المرأة الغامدية]] سنة 9هـ بعد أن جاءت فاعترفت على نفسها بالفاحشة {cite:mubarakpuri-raheeq ص439}.
+[[person/al-ghamidiyya|المرأة الغامدية]] تم تدميرها في السنة التاسعة هجري بعد أن جاءت واعترفت بالإهانة ضد نفسها {cite:mubarakpuri-raheeq p. 439}.
 
-## خبر الوقعة
-اعترفت على نفسها أمام النبي فردّها حتى اعترفت اعترافاً تاماً وأصرّت، ثم أخرّها حتى ولدت ابنها وفطمته فرُجمت بعد الفطام {cite:mubarakpuri-raheeq ص439؛ sahih-muslim}. وقال النبي فيها إنها قد تابت توبة لو قُسمت بين سبعين من أهل المدينة لوسعتهم {cite:sahih-muslim}.
+## الحساب
+اعترفت أمام النبي، الذي رفضها حتى اعترفت بالكامل وأصرت؛ ثم أجل الاعتراف حتى أنجبت ابنها وفطمته — وتم رفضها بعد الفطام {cite:mubarakpuri-raheeq p. 439; sahih-muslim}. قال عنها النبي إنها توبت عن توبة، ولو قسمت بين سبعين من أهل المدينة لكانت كافية لهم {cite:sahih-muslim}.
 
-## للزوار الصغار
-اعترفت امرأة بذنب كبير وأصرّت على تحمل عقوبته بعد أن ولدت طفلها وفطمته، ووصف النبي توبتها بأنها كانت عظيمة.
+## للزوار الشباب
+اعترفت امرأة بخطيئة جسيمة وأصرت على تحمل عقوبتها بعد أن أنجبت وفطامها — ووصف النبي توبتها بأنها كانت عظيمة.

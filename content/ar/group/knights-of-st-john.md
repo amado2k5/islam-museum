@@ -1,11 +1,12 @@
 ---
 id: group/knights-of-st-john
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/group/knights-of-st-john.md}
 ---
 ## موجز
-فرسان القديس يوحنا، جماعة عسكرية صليبية مقرها جزيرة رودس في العهد العثماني الأول {cite:dawlat-uthmaniyya-salabi p. 164}.
+فرسان القديس يوحنا خلال الفترة العثمانية الأولى {cite:dawlat-uthmaniyya-salabi p. 164} كانت مجموعة عسكرية صليبية متمركزة في جزيرة رودس.
 
 ## رهينة ثمينة
-ينقل الصلابي أن الأمير [[person/jem-sultan|جم]] لجأ إليهم بعد هزيمته أمام أخيه [[person/bayazid-ii|بايزيد الثاني]]، فعقد مع رئيسهم اتفاقاً نقضه تحت ضغط بايزيد فصار جم سجيناً لديهم، وكسبوا بهذه الرهينة الخطيرة امتيازات تارة من بايزيد وتارة من أنصار جم بالقاهرة، ثم باعوه إلى البابا [[person/innocent-viii|إينوسنت الثامن]] بأموال ضخمة {cite:dawlat-uthmaniyya-salabi p. 164}.
+السلبي، [[person/jem-sultan|الأمير جيم]] شقيق بايزيد الثاني [[person/bayazid-ii|بعد أن هزمت على أيديهم]] وأنه لجأ، وألغى الاتفاق الذي أبرمه مع قادتهم تحت ضغط بايزيد وأخذ جيم معهم أسيرا. وبفضل هذا الرهائن الخطير، كانوا أحيانا يحصلون على امتيازات من بايزيد، وأحيانا من أنصار جسيم في القاهرة، وتم أخذه من قبل البابا. [[person/innocent-viii|إلى إينوسنت الثامن]] باعوه بمبلغ كبير {cite:dawlat-uthmaniyya-salabi p. 164}.

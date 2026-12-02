@@ -1,13 +1,13 @@
 ---
 id: work/hassan-elegy-for-the-prophet
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/hassan-elegy-for-the-prophet.md}
 ---
+## نظرة عامة
+مرثية ألفها [[person/hassan-ibn-thabit|حسن بن ثابت]] عن النبي، الذي نقل عنه ابن هشام من أبو زيد الأنصاري. {cite:ibn-hisham-saqqa 4/317} تبدأ بالمدينة كآثار ومكان إقامة الرسل، وتذكر حجرته وقبره الذي غطته الأرض، وتقول إن البكاء لا يكفيه والأرض بكت عليه. وينتهي بالقول إن مصائب يوم وفاة محمد لا تضاهى بأي شيء. {cite:ibn-hisham-saqqa 4/318}
 
-## موجز
-قصيدة رثاء قالها [[person/hassan-ibn-thabit|حسان بن ثابت]] في النبي يرويها ابن هشام عن أبي زيد الأنصاري. {cite:ibn-hisham-saqqa 4/317} تبدأ بالمدينة رسماً للرسول ومعهداً، وتذكر حجراته وقبره الذي واراه التراب، وتقول إن البكاء لا يكفي عنه، وإن الأرض بكته؛ وتختم بأن الرزية يوم مات فيه محمد لا يعدلها شيء. {cite:ibn-hisham-saqqa 4/318}
-
-## علامات الرواية
-- القصيدة تُعرض بالمعنى هنا، ولفظها كما في الطبعة؛ ويشرح محققو الطبعة كلماتها ⁦(الرسم، الآيات، المعالم)⁩. {cite:ibn-hisham-saqqa 4/317}
-- يذكر ابن هشام اختلاف نسخ في بيت «تُطفى» و«تُفنى» (4/318). {cite:ibn-hisham-saqqa 4/318}
+## ملاحظات حول الإرسال
+- القصيدة هنا معطى بمعنى؛ وصياغة القصيدة كما في الطبعة، حيث يشرح محرروها كلماتها ⁦(الآثار، العلامات، المعالم)⁩. {cite:ibn-hisham-saqqa 4/317}
+- يشير ابن هشام إلى فرق بين النسخ في سطر يقول "تنطفئ" في سطر و"هلك" في آخر. {cite:ibn-hisham-saqqa 4/318}

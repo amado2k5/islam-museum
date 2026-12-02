@@ -2,13 +2,15 @@
 id: person/malik-ibn-murra-al-rahawi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/malik-ibn-murra-al-rahawi.md}
 ---
-## خلاصہ
-مالک بن مرہ رہاوی حمیر کے بادشاہوں کے قاصد تھے جو نبی کے پاس آئے۔ وہ ان کے اسلام لانے اور شرک چھوڑنے کی خبر لائے، اور انہیں زرعہ ذو یزن نے بھیجا تھا۔ {cite:ibn-hisham-saqqa p.235-237}
 
-## قاصد کا پیغام
-وہ مدینہ میں تبوک سے نبی کی واپسی کے وقت آپ سے ملے۔ {cite:ibn-hisham-saqqa p.235-237} دیکھیے [[event/letter-of-himyar-kings|حمیر کے بادشاہوں کا خط]]۔
+## جائزہ
+مالک ابن مورا الرحاوی، گدھے بادشاہوں کے پیغمبر کے پاس۔ انہوں نے ان کے اسلام اور مشرک ترک کرنے کی خبر دی، اور زراء ذو یزان نے انہیں بھیجا۔ {cite:ibn-hisham-saqqa p.235-237}
 
-## حمیر کے نام نبی کا خط
-نبی نے حمیر کے نام اپنے خط میں انہیں ان قاصدوں میں شمار کیا جن کا امیر معاذ بن جبل کو بنایا گیا تھا۔ اس خط میں یہ بھی ہے کہ انہوں نے خبر پہنچائی اور غیب کو محفوظ رکھا، اور یہ بیان ہوا کہ زرعہ حمیر میں سب سے پہلے اسلام لائے۔ {cite:ibn-hisham-saqqa p.235-237} دیکھیے [[event/mission-of-muadh-to-yemen|یمن کی طرف معاذ کی بعثت]]۔
+## مشن
+انہوں نے مدینہ میں نبی سے ملاقات کی جب وہ تبوک سے واپسی کر رہے تھے۔ {cite:ibn-hisham-saqqa p.235-237} دیکھیں [[event/letter-of-himyar-kings|حمیر کے بادشاہوں کا خط]].
+
+## نبی کا گدھوں کے لیے پیغام
+نبی نے اپنے سفیروں میں ہمیر کو لکھے گئے خط میں ان کا ذکر کیا، اور ان کے رہنما معاذ ابن جبل تھے۔ خط میں کہا گیا ہے کہ انہوں نے یہ خبر پہنچائی اور اسے راز میں رکھا، اور زورہ حمیاروں میں پہلے مسلمان بنے۔ {cite:ibn-hisham-saqqa p.235-237} دیکھیں [[event/mission-of-muadh-to-yemen|معاذ کا یمن کے لیے مشن]].

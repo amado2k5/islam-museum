@@ -1,11 +1,12 @@
 ---
 id: place/euboea
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/euboea.md}
 ---
-## موجز
-وابية جزيرة في اليونان، ويسجل المتحف لها نقطة تمثيلية عند خط عرض 38.5 وخط طول 24 تقريبًا، وتصنف في إقليم الأندلس وأوروبا. {cite:wikidata} {cite:geonames-gazetteer} ولا تحمل هذه الصفحة بعدُ رواية من مصدر مقروء عن الجزيرة نفسها.
+## نظرة عامة
+إيوبويا جزيرة يونانية؛ يسجل المتحف نقطة تمثيلية لها عند حوالي 38.5 درجة شمالا و24 درجة شرقا ويصنفها ضمن منطقة أوروبا. {cite:wikidata} {cite:geonames-gazetteer} هذه الصفحة لا تحتوي بعد على سرد للجزيرة نفسها من مصدر قرأ لهذه الجولة.
 
 ## في نوميسما
-يربط فهرس نوميسما للعملات هذا المدخل بالمفهوم «euboea»، وفي نقطة بياناته 108 من السكات أو أنواعها تذكره إقليمًا، أي منطقة إصدار لا دار سك ولا جهة مصدرة، وتسمّيه 6 من مفاهيمه الأخرى مفهومًا أعمّ. {cite:nomisma euboea}
+تربط مفردات نوميسما النقودية هذا الإدخال بمفهوم «إيوبويا»، ونقطة نهايته تسجل 108 عملات أو أنواع عملات تسميها كمنطقتها، أي منطقة إصدار وليس دار سك أو سلطة إصدار؛ 6 مفاهيم أخرى من نوميسما تسميها كمصطلح أوسع. {cite:nomisma euboea}

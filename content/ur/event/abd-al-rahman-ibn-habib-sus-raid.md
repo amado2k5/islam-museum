@@ -2,12 +2,13 @@
 id: event/abd-al-rahman-ibn-habib-sus-raid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/abd-al-rahman-ibn-habib-sus-raid.md}
 ---
-## خلاصہ
-بلاذری روایت کرتے ہیں کہ عبداللہ بن الحبحاب، جو بنی سلول کے آزاد کردہ غلام تھے، جب افریقیہ پر عامل مقرر ہوئے تو انہوں نے [[person/abd-al-rahman-ibn-habib-al-fihri|عبدالرحمن بن حبیب الفہری]] کو [[place/sus-al-aqsa|سوس]] اور سوڈان کی سرزمین کی طرف مہم پر بھیجا۔ {cite:futuh-buldan-maarif-1407 p. 324}
+## جائزہ
+البلدھاری کا ذکر ہے کہ عبداللہ بن الحہاب، جو بنو السلول کے ایجنٹ تھے، افریقہ کے صدر مقرر ہونے کے بعد بھیجے [[person/abd-al-rahman-ibn-habib-al-fihri|عبدالرحمن بن حبیب الفہری]] ایک مشن کی قیادت کرنے کے لیے [[place/sus-al-aqsa|کیڑے]] ریاست سوڈان میں۔ {cite:futuh-buldan-maarif-1407 p. 324}
 
-## کامیابی
-بلاذری کہتے ہیں کہ انہیں ایسی کامیابی ملی کہ کسی نے ویسی نہیں دیکھی۔ اور انہوں نے اس علاقے کی عورتوں میں سے دو لونڈیاں پائیں، جنہیں «تراجان» کہا جاتا تھا۔ اور ایک نسخے کے حاشیے میں ہے کہ وہ «البربرواجان» نامی جنس سے تھیں۔ {cite:futuh-buldan-maarif-1407 p. 324}
+## فتح
+بیلدوری کہتے ہیں کہ انہوں نے ایسی فتح حاصل کی جو کسی نے پہلے کبھی نہیں دیکھی تھی۔ انہوں نے اس ملک کی دو خواتین کو گرفتار کیا، جنہیں "تراجان" کہا جاتا تھا۔ ایک نقل میں ایک معمولی نوٹ سے ظاہر ہوتا ہے کہ وہ ایک قوم سے تعلق رکھتی ہیں جنہیں "بارباروجن" کہا جاتا ہے۔ {cite:futuh-buldan-maarif-1407 p. 324}
 
-جس کے لیے مزید ماخذ درکار ہے: تاریخ، اور عیسوی تبدیلی اخذ شدہ ہے۔
+ایک اضافی ماخذ کی ضرورت ہے: تاریخ؛ مشترکہ دور کی طرف منتقلی اخذ کی گئی ہے۔

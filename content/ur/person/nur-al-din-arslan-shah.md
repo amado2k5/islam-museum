@@ -2,10 +2,11 @@
 id: person/nur-al-din-arslan-shah
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/nur-al-din-arslan-shah.md}
 ---
 ## خلاصہ
-ابو الحارث ارسلان شاہ بن عز الدین مسعود بن قطب الدین مودود بن عماد الدین زنگی، موصل کا مالک لقب ملک عادل نور الدين؛ باپ کی وفات کے بعد موصل کا بادشاہ بنا — ممیز اور امور کا جاننے والا۔ {cite:wafayat-ayan}
+ابو الحارث ارسلان شاہ ابن عزالدین مسعود بن قطب الدین مودود بن عمادالدین زنگی، گورنر موصل، جنہیں الملک العادل نور الدین کہا جاتا تھا؛ وہ اپنے والد کی وفات کے بعد موصل کے بادشاہ بنے۔ وہ نبی کے والد اور ان کے محسن تھے، اور کاروباری امور میں ماہر تھے۔ {cite:wafayat-ayan}
 
-## مذہب اور مدرسہ
-شافعی مذہب اختیار کیا اور اپنے گھر میں واحد شافعی تھا، موصل میں شافعیوں کے لیے ایسا مدرسہ بنایا جس کی خوبصورتی کا نایاب مثال ہے؛ دو بیٹے چھوڑے — ملک قاہر عز الدین مسعود اور ملک منصور عماد الدين زنگی۔ {cite:wafayat-ayan}
+## عقیدہ اور اسکول
+وہ شافعی مکتب کے پیروکار تھے، اور ان کے گھرانے میں صرف ان کے علاوہ کوئی شافعی نہیں تھا۔ انہوں نے موصل میں شافعی اسکول تعمیر کیا، جو کم خوبصورتی کا حامل ہے؛ انہوں نے دو بیٹے چھوڑے: بادشاہ القاہر عزالدین مسعود اور بادشاہ منصور عمادالدین زنجی۔ {cite:wafayat-ayan}

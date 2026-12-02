@@ -2,14 +2,14 @@
 id: person/al-sirafi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-sirafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-sirafi.md}
 ---
-## Özet
-Abu Sa'id al-Hasan ibn Abdullah ibn al-Marzuban al-Sirafi, [[place/baghdad|Bağdat]]'ta {cite:wafayat-ayan p.72-73} yaşamış ünlü bir dilbilimci idi.
+## Genel Bakış
+Ebu Said el-Hasan ibn Abdullah ibn el-Marzuban el-Sirafi, tanınmış bir dilbilgisi ve dilbilimciydi; [[place/baghdad|Bağdat]]. {cite:wafayat-ayan p.72-73}
 
 ## Eserleri
-Sibawayh'in kitabının açıklaması ve İbn Hallikan, araştırmalar yoluyla başkalarının bulamadığı şeyleri netleştirdiğini söyledi. Sonra 'Al-İqna'yı yazdı ve tamamlamadan öldü, oğlu Ebu Muhammed Yusuf {cite:wafayat-ayan p.72-73} ise tamamladı.
+Safaviye kitabı üzerine bir tefsir yazdı ve İbn Halikan, araştırmada başkalarının görmediği şeyleri görmek için geldiğini söylüyor. Sonra "El-Akna"yı yazdı ve tamamlamadan öldü, oğlu Ebu Muhammed Yusuf ise tamamladı. {cite:wafayat-ayan p.72-73}
 
-## Konsey
-Bağdat'ta bir toplantı düzenledi ve burada alimler ona kitap okuyordu ve katılımcıları arasında Dar al-Ilm'in hazinedarı Abd al-Salam al-Basri {cite:wafayat-ayan p.72-73} da vardı.
+## Toplama
+Bağdat'ta bir oturum düzenledi ve alimler ona kitap okudu; yoldaşları arasında Bilgi Evi'nin koruyucusu Abdülselam el-Basri de vardı. {cite:wafayat-ayan p.72-73}

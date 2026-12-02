@@ -2,13 +2,16 @@
 id: person/muhammad-ibn-al-qasim
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-al-qasim.md}
 ---
-## خلاصہ
-محمد بن القاسم الثقفی، جنہوں نے ولید بن عبد الملک کے دورِ خلافت میں سندھ فتح کیا۔ {cite:salabi-umayyad-state-2020 p.101-102}
 
-کتاب کے بیان کے مطابق حجاج نے انہیں سندھ کی سرحد کا عامل بنایا اور ان کے ساتھ شام کے چھ ہزار سپاہی کیے۔ مہم نے دیبل، نیرون، الرور اور ملتان فتح کیے، اور داہر دریائے مہران کے کنارے ہونے والی جنگ میں قتل ہوا۔ روایت ہے کہ مہم کے اخراجات ساٹھ ملین درہم تک پہنچے۔ پھر صالح بن عبد الرحمن نے انہیں معزول کر کے واسط میں قید کر دیا، اور ان کی موت کے بارے میں روایات مختلف ہیں۔ {cite:salabi-umayyad-state-2020 p.102-107}
+## جائزہ
+محمد ابن القاسم الدکافی، جو خلافت الولید بن عبدالملک کے دور میں زنجیر کے فاتح تھے۔ {cite:salabi-umayyad-state-2020 p.101-102}
 
-بلاذری کے بیان میں ولید نے انطاکیہ میں سندھ کے زطوں کا ایک گروہ منتقل کیا، جنہیں محمد بن القاسم نے حجاج کی طرف بھیجا تھا۔ {cite:futuh-buldan-maarif-1407 p.221-222}
+## مہم
+کتاب میں کہا گیا ہے کہ الحجاج کو سندھ کی سرحدوں کے پار تعینات کیا گیا اور اس میں چھ ہزار شامی فوجی شامل کیے گئے۔ اس مہم نے دیبول، نیرو، روور اور ملتان پر قبضہ کیا، اور ظہیر مہران دریا کی لڑائی میں مارا گیا۔ کہا جاتا ہے کہ مہم کے اخراجات ساٹھ ملین درہم تھے۔ پھر صالح ابن عبد الرحمن نے انہیں جلاوطن کر کے واسط میں قید کر دیا، اور ان کی موت کی خبریں مختلف ہیں۔ {cite:salabi-umayyad-state-2020 p.102-107}
 
-دیکھیں: [[event/conquest-of-sind-89|سندھ کی فتح]]۔
+البلدری روایت کرتا ہے کہ الولید نے سندھ زوت کے ایک گروہ کو انطاکیہ منتقل کیا، جسے محمد ابن قاسم نے الحجاج بھیجا۔ {cite:futuh-buldan-maarif-1407 p.221-222}
+
+دیکھیں [[event/conquest-of-sind-89|سندھ کی یلغار]].

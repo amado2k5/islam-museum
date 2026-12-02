@@ -2,11 +2,13 @@
 id: person/al-zaghal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-zaghal.md}
 ---
-## خلاصہ
-ابو عبداللہ محمد بن سعد، جو الزغل کے نام سے معروف تھے، غرناطہ میں سلطان ابو الحسن کے بھائی تھے {cite:nafh-tib-maqqari p.518}۔
+## جائزہ
+ابو عبداللہ محمد ابن سعد، جنہیں الزغال کے نام سے جانا جاتا ہے، غرناطہ میں سلطان ابو الحسن کے بھائی تھے۔ {cite:nafh-tib-maqqari p.518}
 
-جس دن ہسپانوی عیسائی مالقہ کے قریب لڑائی میں آئے، وہ مالقہ میں تھے۔ مقری ذکر کرتے ہیں کہ ان میں سے تقریباً تین ہزار قتل ہوئے اور تقریباً دو ہزار قید کیے گئے، جن میں تقریباً تیس بڑے سردار تھے {cite:nafh-tib-maqqari p.518}۔
+## مالاگا میں
+یہ مالاگا میں عیسائی جنگ کے دن تھا۔ المقری کہتا ہے کہ تقریبا تین ہزار مارے گئے اور تقریبا دو ہزار گرفتار ہوئے، جن میں تقریبا تیس نمایاں شخصیات شامل تھیں۔ {cite:nafh-tib-maqqari p.518}
 
-پھر ان کے بھائی کا معاملہ مرگی اور بینائی جانے کی وجہ سے بگڑ گیا، تو بھائی نے انہیں آگے کیا اور اپنی حکومت ان کے سپرد کر دی۔ اس کے بعد وہ بادشاہ بن گئے، جبکہ ان کے بھتیجے ابو عبداللہ دشمن کی قید میں رہے {cite:nafh-tib-maqqari p.519}۔
+جب اس کے بھائی کے تعلقات اس کی بینائی کے نقصان اور تکلیف کی وجہ سے مشکل ہو گئے، تو اس کے بھائی نے اسے سلطنت سونپ دی۔ اس کے بعد اس نے سلطنت کا کنٹرول اکیلے سنبھالا، جبکہ اس کا بھتیجا ابو عبداللہ دشمن کی قید میں رہا۔ {cite:nafh-tib-maqqari p.519}

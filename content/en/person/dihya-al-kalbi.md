@@ -1,14 +1,17 @@
 ---
 id: person/dihya-al-kalbi
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/person/dihya-al-kalbi.md}
 ---
-Abu al-Fadl Dihya ibn Khalifa ibn Farwa al-Kalbi al-Qudai'i, a distinguished Companion, among the most beautiful of men in face and form in the Arabian Peninsula. {cite:mubarakpuri-raheeq}
 
-Jibril would often come to the Prophet in Dihya's likeness, because of the splendour of appearance and fine bearing that God had given him. Dihya witnessed the battles with the Messenger of God after Uhud, the Trench and the pledge of Ridwan. {cite:sahih-al-bukhari}
+## Synopsis
+Abu al-Fadl Dahya bin Khalifa bin Farwah Kalbi Qudai was a highly respected companion who was counted among the most beautiful people of the Arabian Peninsula. {cite:mubarakpuri-raheeq}
 
-In the sixth year of the hijra, the Prophet chose him as envoy, carrying his letter to Heraclius, emperor of the Romans. Dihya handed it to the governor of Busra, who was to deliver it to the emperor at Iliya' (Jerusalem). Heraclius read the letter and talked with Dihya cordially. Dihya witnessed the battle of Yarmuk, settled in Damascus, lived in al-Mazza, and died during the caliphate of Mu'awiya. {cite:mubarakpuri-raheeq}
+Gabriel often came to the Prophet in the form of Dihiyah, because Allah had blessed him with the virtue and dignity of creation. He participated alongside the Messenger of Allah in the battles, the Trench, and the Pledge of Ridwan after Uhud. {cite:sahih-al-bukhari}
 
-## The raid on him on the way back
-Ibn Ishaq relates that Dihya returned from Caesar, who had rewarded and clothed him. When he alighted in Wadi Shinar, al-Hunayd ibn Awis and his son, of Banu al-Dubayb, raided him and took what he had. A group from al-Dubayb recovered it for him. He came to the Prophet, told him, and asked him to avenge al-Hunayd and his son. This became [[event/raid-of-zayd-on-judham|Zayd ibn Haritha's expedition against Judham]] {cite:ibn-hisham-saqqa 4/261}.
+The prophet sent him as ambassador in 6 A.H. with his letter to Heraclius, king of the Romans. He gave the letter to the ruler of Basra, so that he could deliver it to the emperor at Elijah (Jerusalem). Heraclius read the letter and spoke with Dihiya in great courtesy. Dihiya participated in Yarmouk, landed in Damascus, settled in Mazza, and died during the caliphate of Muawiya. {cite:mubarakpuri-raheeq}
+
+## Attack on the way back
+Ibn Ishaq narrates that Dihiyah was returning from Caesar with a prize and clothing, when Hunayd ibn Aws of Banu Dhubayb and his son attacked them in the valley of Shinar, and took their belongings. Some of the Banu Dhubayb returned those goods. Dhiyah came to the Prophet, and reported the news, and demanded the blood of Hunayd and his son; from him [[event/raid-of-zayd-on-judham|Zaid bin Haritha's campaign towards leprosy.]] It did. {cite:ibn-hisham-saqqa 4/261}

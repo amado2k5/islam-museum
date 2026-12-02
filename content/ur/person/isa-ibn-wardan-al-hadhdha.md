@@ -2,12 +2,13 @@
 id: person/isa-ibn-wardan-al-hadhdha
 lang: ur
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/isa-ibn-wardan-al-hadhdha.md}
 ---
 ## خلاصہ
 
-ابو الحارث عیسیٰ بن وردان مدنی حذاء، [[person/abu-jafar-al-qari|ابو جعفر]] کی قراءت کے دو راویوں میں سے ایک ہیں؛ دوسرے [[person/sulayman-ibn-jammaz|ابن جماز]] ہیں۔ تقریباً 160ھ میں فوت ہوئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 189}
+ابو الحارث عیسیٰ ابن وردان المدنی الحدیث راویوں میں سے ایک ہیں [[person/abu-jafar-al-qari|ابو جعفر کی تلاوت میں]] اکٹھے [[person/sulayman-ibn-jammaz|ابن جمال]]. وہ تقریبا سال 160 ہجری میں وفات پا گئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
-## ان کا مقام
+## اس کی صورتحال
 
-ابن الجزری انہیں اعلیٰ درجے کا قاری، قراءت کا ضابط اور محقق، [[person/nafi-al-madani|نافع]] کے قدیم ساتھیوں اور ابو جعفر کے قراءت میں شاگردوں میں سے بتاتے ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 189} انہوں نے ابو جعفر پر پڑھا۔ {cite:nashr-dahman-damascus-1345-v1 p. 188} اسماعیل بن جعفر انصاری نے ان پر اور سلیمان بن جماز پر پڑھا، اور کسائی نے اسماعیل سے قراءت کے حروف روایت کیے۔ {cite:nashr-dahman-damascus-1345-v1 p. 183}
+ابن الجزاری نے کہا کہ وہ مطالعہ کے ماہر، استاد اور نیک استاد تھے، اور وہ ابتدائی صحابہ میں شامل تھے [[person/nafi-al-madani|سنوپ ڈاگ۔]] صحابہ میں ابو جعفر بھی تلاوت میں شامل تھا۔ {cite:nashr-dahman-damascus-1345-v1 p. 189} وہ ابو جعفر کو دہرایا کرتے تھے۔ {cite:nashr-dahman-damascus-1345-v1 p. 188} وہ ابو جعفر اور سلیمان بن جامع اسماعیل بن جعفر انصاری کو تلاوت کرتے تھے، اور اسماعیل سے وہ سورتیں سناتے تھے جو وہ پڑھتے تھے۔ {cite:nashr-dahman-damascus-1345-v1 p. 183}

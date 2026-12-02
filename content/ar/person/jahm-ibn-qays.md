@@ -1,17 +1,18 @@
 ---
 id: person/jahm-ibn-qays
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jahm-ibn-qays.md}
 ---
 ## موجز
-صحابي من بني عبد الدار، هاجر إلى الحبشة مع امرأته وولديه، وقدم في السفينتين. {cite:ibn-hisham-saqqa 4/5}
+رفيق بني عبد الدار؛ هاجر إلى الحبشة مع زوجته وابنيه، وجاء على السفينتين. {cite:ibn-hisham-saqqa 4/5}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق من بني عبد الدار في السفينتين، ومعه ابناه عمرو وخزيمة، وامرأته أم حرملة بنت عبد الأسود التي هلكت بأرض الحبشة. {cite:ibn-hisham-saqqa 4/5} وقال إن الابنين كانا له من أم حرملة. {cite:ibn-hisham-saqqa 4/5}
+يسميه ابن إسحاق من بني عبد الدار في السفينتين، مع أبنائه عمرو وخزيمة وزوجته أم حرملا بنت عبد الأسود، الذين لقوا حتفهم في أرض الحبشة. {cite:ibn-hisham-saqqa 4/5} يقول إن الولدين كانا من أم هارمالا. {cite:ibn-hisham-saqqa 4/5}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-abd-dar|بني عبد الدار]] {cite:ibn-hisham-saqqa 4/5}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-abd-dar|بنو عبد الدار]] {cite:ibn-hisham-saqqa 4/5}
 
 ## ملاحظات المصدر والتمريض
-- عدّ ابن إسحاق جهماً وابنيه وامرأته «رجلاً» واحداً في مجموع الستة عشر؛ فلا يتعيّن عدّ الأبناء رجالاً مستقلين ⁦(ص5)⁩.
+- كان ابن إسحاق يعتبر جحم وابناه وزوجته "رجل" واحدا في مجموع ستة عشر؛ لذا لا ينبغي احتساب الأبناء كرجال منفصلين ⁦(ص. 5)⁩.

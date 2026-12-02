@@ -2,10 +2,11 @@
 id: place/el-mahalla-el-kubra
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/el-mahalla-el-kubra.md}
 ---
-## خلاصہ
-المحلہ الکبریٰ جرمن آثاریاتی ادارے کے اشاریے میں تقریباً 30.97 درجے شمال اور 31.17 درجے مشرق پر، 17 میٹر کی بلندی پر، آباد مقام کے طور پر درج ہے۔ {cite:idai-gazetteer 2769263}
+## جائزہ
+المحلہ الکبری جرمن انسٹی ٹیوٹ آف آرکیالوجی کے iDAI.gazetteer رجسٹر میں تقریبا 30.97° شمال، 31.17° مشرق، اور 17 میٹر کی بلندی پر ایک آباد جگہ کے طور پر رجسٹرڈ ہے۔ {cite:idai-gazetteer 2769263}
 
-## آئی ڈی اے آئی اشاریے میں
-جرمن آثاریاتی ادارے کا اشاریہ نمبر 2769263 پر اس مقام کو ترجیحی نام «Mehalla el-Kobra» سے درج کرتا ہے، اسے آباد مقام کی قسم میں رکھتا ہے، اور دیگر ناموں میں «al-Mahalla al-Kubra» [عربی]، «المحلة الكبرى» [عربی] دیتا ہے۔ اس کی بالائی اکائی «al-Gharbiyya (Muhafazat)» ہے جو انتظامی اکائی ہے۔ ریکارڈ میں یہ شناخت کنندے ملتے ہیں: GeoNames 360829۔ {cite:idai-gazetteer 2769263}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن آثار قدیمہ کے ادارے iDAI.gazetteer ⁦(نمبر 2769263)⁩ نے اس جگہ کو ترجیحی نام "محلات کوبرا" کے تحت درج کیا ہے، جسے ایک آباد جگہ کے طور پر درجہ بند کیا گیا ہے، اور دیگر نام جیسے "المحلہ الکبرا" [عربی]، "المحلہ الکبرا" [عربی]۔ اس کا مرکزی یونٹ "الغربیہ ⁦(محفوظ)⁩" ہے، جو ایک انتظامی یونٹ ہے۔ رجسٹر میں GeoNames 360829 کے شناختی نام شامل ہیں۔ {cite:idai-gazetteer 2769263}

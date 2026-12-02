@@ -2,10 +2,10 @@
 id: person/al-khazin-al-baghdadi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-khazin-al-baghdadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-khazin-al-baghdadi.md}
 ---
 ## Özet
-Alaa al-Din Ali ibn Muhammed bin İbrahim el-Bağdadi, nam-ı diğer El-Hasin, bir tefsir ve hadis âlimiydi; 1280 ve 1341 yıllarına ait Biblisima kayıtlarını {cite:biblissima Q16866} anmaktadır. Tefsir 'Lubab al-Ta'wil'in yazarıdır.
+Ala al-Din Ali ibn Muhammed bin İbrahim el-Bağdadi, Al-Hazin olarak bilinir, Kuran tefsiri konusunda uzman ve modern bir âlimdi; 1280 ve 1341 yıllarına ait İncil kayıtlarından bahsetmiştir {cite:biblissima Q16866}. 'Lubab al-Tuwal' adlı tefsirin yazarıdır.
 ## Kaynaklarda
-Müzenin kartında doğumunun 1279 MS, ölümünün ise 1341 olarak kaydedildiği için iki tarih İncil kayıtlarından bir yıl farklılık gösterir; 'el-Bağdadi' olarak atfedilmesi, yerleşik ikametgahı değil, Bağdat ile bağlantının kanıtıdır {cite:biblissima Q16866}.
+Müze kayıtlarında doğumunun 1279'da ve ölümü 1341'de olduğu belirtilir, bu nedenle iki tarih yazılı kayıtlardan bir yıl farklılık gösterir; kitabın 'al-Baghdadi'ye atfedilmesi, onun Bağdat ile bağlantısının kanıtıdır, mevcut bir ikametgahla değil {cite:biblissima Q16866}.

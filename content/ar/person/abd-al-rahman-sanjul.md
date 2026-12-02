@@ -1,11 +1,13 @@
 ---
 id: person/abd-al-rahman-sanjul
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abd-al-rahman-sanjul.md}
 ---
-## موجز
-عبد الرحمن شنجول ابن [[person/al-mansur-ibn-abi-amir|المنصور بن أبي عامر]]، ولقبه شنجول أي «شانجة الصغير». قام بالأمر بعد أخيه المظفر، وتلقب الناصر لدين الله، وقيل المأمون. {cite:nafh-tib-maqqari p. 460-461}
 
-## ولاية العهد
-سار على سنة أبيه وأخيه في الحجر على الخليفة [[person/hisham-ii-al-muayyad|هشام]]. ثم طلب من هشام أن يوليه عهده، فكتب له العهد في ربيع الأول سنة 398هـ. ويذكر المقري أن ذلك كان مثار الفتنة التي انتهت بأسره وقتله. {cite:nafh-tib-maqqari p. 460-461}
+## نظرة عامة
+عبد الرحمن سنجول، ابن [[person/al-mansur-ibn-abi-amir|المنصور بن أبي أمير]]، الذي يعني لقبه سانجول "سانشو الصغير". تولى إدارة الشؤون بعد أخيه المظفر واتخذ لقب الناصر للدين الله، ويقال إنه المامون. {cite:nafh-tib-maqqari p. 460-461}
+
+## الخلافة
+اتبع عادة والده وأخيه في إبقاء الخليفة تحت وصاية [[person/hisham-ii-al-muayyad|هشام]]. ثم طلب من هشام أن يعينه وريثا، وكتب له الفعل في ربيع الأوال 398 ه. يقول المقري إن هذا كان سبب الخلاف الذي انتهى بالقبض عليه وإعدامه. {cite:nafh-tib-maqqari p. 460-461}

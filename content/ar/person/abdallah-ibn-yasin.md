@@ -1,12 +1,14 @@
 ---
 id: person/abdallah-ibn-yasin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abdallah-ibn-yasin.md}
 ---
-## موجز
-عبد الله بن ياسين الجزولي فقيه، وهو الداعية المؤسس لدعوة المرابطين، وتُذكر وفاته نحو سنة 451هـ ⁦(تقدير مشتق من الموسوعة)⁩. {cite:mawsuat-a3lam-ulama-adaba}
+## نظرة عامة
+عبد الله بن ياسين الجزولي، فقيه ومؤسس دعوة المرابطين. ذكر وفاته حوالي عام 451 ه، وهو تقدير مشتق من الموسوعة. {cite:mawsuat-a3lam-ulama-adaba}
 
-يروي ابن خلدون أن الفقيه وجاج بن زلو اللمطي بعثه من سجلماسة مع وفد لمتونة العائدين من الحج ليعلّمهم القرآن ويقيم لهم الدين، فاستصعبوا علمه وطرحوه. فأعرض عنهم وترهّب في جزيرة بحر النيل مع يحيى بن عمر اللمتوني ومن تبعهما حتى بلغوا ألفاً. {cite:tarikh-ibn-khaldun-ibar p.1645}
+## المكالمة
+يروي ابن خلدون أن الفقيه وجاج بن زلو اللامتي أرسله من سيجلماسا مع وفد من اللمتونا العائدين من الحج، ليعلمهم القرآن ويؤسس لهم الدين. وجدوا تعليمه صعبا فطردوه. ابتعد عنهم واحتل عزلة في جزيرة في دلتا النيل مع يحيى بن عمر اللمتوني ومن تبعوهم، حتى وصلوا إلى ألف شخص. {cite:tarikh-ibn-khaldun-ibar p.1645}
 
-وقال لهم إن ألفاً لن تُغلب من قلة، وإن القيام بالحق والدعوة إليه تعيّن عليهم. فخرجوا وقاتلوا من استعصى من قبائل لمتونة وكدالة ومسوفة حتى رجعوا إلى الحق. {cite:tarikh-ibn-khaldun-ibar p.1645}
+قال لهم إن ألف لن يهزموا بسبب نقص العدد، وأن الوقوف على الحقيقة والدعوة إليها واجب عليهم. خرجوا وقاتلوا من قبائل لامتونا وكادالا وماسوفا الذين قاوموا، حتى عادوا إلى الحقيقة. {cite:tarikh-ibn-khaldun-ibar p.1645}

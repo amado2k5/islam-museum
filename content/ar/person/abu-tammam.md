@@ -1,14 +1,15 @@
 ---
 id: person/abu-tammam
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-tammam.md}
 ---
-## موجز
-أبو تمام الطائي شاعر كبير. يذكر السيوطي قصيدته المشهورة في فتح المعتصم عمورية سنة 223هـ. {cite:tarikh-khulafa-minhaj-1434 p.523}
+## نظرة عامة
+أبو تممام الطائي، شاعر عظيم. يذكر السيوتي قصيدته الشهيرة عن فتح المعتصم للأموريوم عام 223 ه. {cite:tarikh-khulafa-minhaj-1434 p.523}
 
-## قصيدة عمورية
-يروي السيوطي أن المنجمين حكموا للخليفة [[person/al-mutasim-abi-ishaq|المعتصم]] عند تجهزه بأن الطالع نحس وأنه سيُهزم، فكان من النصر ما لم يكن في الحسبان. ومن قصيدة أبي تمام في ذلك الفتح مطلعها «السيف أصدق أنباء من الكتب». {cite:tarikh-khulafa-minhaj-1434 p.523}
+## قصيدة الأموريوم
+يروي السويوتي أنه عندما [[person/al-mutasim-abi-ishaq|المعتصم]] وبعد أن استعد، حكم الفلكيون على الخليفة بأن النذير كان غير محظوظ وأنه سيهزم، لكن النصر جاء فوق كل توقعات. تبدأ إحدى أبيات قصيدة أبو تمام عن ذلك الفتح: "السيف أصدق في تقارير الكتب من الكتب." {cite:tarikh-khulafa-minhaj-1434 p.523}
 
-## مؤلفاته
-ينسب المسعودي إليه [[work/hamasa-abu-tammam|كتاب الحماسة]]، ويذكر أن من الناس من سماه «كتاب الخبية». ويذكر أيضاً أن أبا بكر الصولي صنف كتاباً في أخباره وشعره. {cite:muruj-al-dhahab p.463} وتربط بيانات المتحف الحماسة به استناداً إلى {cite:wafayat-ayan}.
+## أعماله
+ينسب إليه المسعودي [[work/hamasa-abu-tammam|حماسة]]. ويقول إن بعض الناس أطلقوا عليه "كتاب الخبية". ويقول أيضا إن أبو بكر السلي كتب كتابا عن تقارير وشعره. {cite:muruj-al-dhahab p.463} تربط بيانات المتحف الحماسة به بناء على {cite:wafayat-ayan}.

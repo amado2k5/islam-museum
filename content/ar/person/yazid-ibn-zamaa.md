@@ -1,15 +1,16 @@
 ---
 id: person/yazid-ibn-zamaa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/yazid-ibn-zamaa.md}
 ---
 
 ## موجز
-صحابي قرشي من بني المطلب بن أسد؛ شارك في [[event/battle-of-hunayn|غزوة حنين]] واستُشهد فيها حين جمح به فرسه المسمى الجناح {cite:ibn-hisham-saqqa 4/101}.
+رفيق قريش بني المتطالب بن أسد؛ قاتل خلال [[event/battle-of-hunayn|حملة حنين]] واستشهد عندما فر حصانه المسمى الجناح معه {cite:ibn-hisham-saqqa 4/101}.
 
 ## استشهاده
-روى ابن إسحاق أن يزيد بن زمعة بن الأسود بن المطلب استُشهد يوم حنين بعد أن جمح به فرس له يقال له الجناح فصرعه وقتله في أثناء القتال {cite:ibn-hisham-saqqa 4/101}.
+يروي ابن إسحاق أن يزيد بن زمعة بن الأسود بن الطالب استشهد في يوم الحنين بعد أن هرب معه أحد خيوله المسمى الجناح، ورماه بعيدا، وقتله أثناء القتال {cite:ibn-hisham-saqqa 4/101}.
 
-## للزوار الصغار
-صحابي من قريش شارك في معركة حنين واستشهد فيها بعد أن سقط عن فرسه في أثناء المعركة.
+## للزوار الشباب
+رفيق قريش شارك في معركة حنين واستشهد عندما سقط عن حصانه أثناء القتال.

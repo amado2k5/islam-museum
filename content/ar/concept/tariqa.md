@@ -1,16 +1,17 @@
 ---
 id: concept/tariqa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tariqa.md}
 ---
 
-## موجز
-الطريقة في اصطلاح المتأخرين الطريق الصوفي المنظم المنتسب إلى شيخ وسلكُه؛ من أظهر المصطلحات في تاريخ الصوفية بعد القرن السادس الهجري {cite:trimingham-sufi-orders-1998}.
+## نظرة عامة
+الطريقة في الاستخدام اللاحق هي الطريق الصوفي المنظم المرتبط بالشيخ وطريقه — من أبرز المصطلحات في التصوف بعد القرن السادس هجري {cite:trimingham-sufi-orders-1998}.
 
-## الخطوط والانتشار
-يصف تريمنغهام تشعب خطوط الطرق الرئيسة — القادرية والنقشبندية والمولوية وغيرها — وامتدادها عبر العالم الإسلامي {cite:trimingham-sufi-orders-1998 pp. 31+}؛ وتنسب كتب الببليوغرافيا الطرق إلى أربابها {cite:kashf-zunun-furqan}.
+## في المصادر
+تصف تريمنغهام تفرع الطوائف الرئيسية — القادرية، النقشبندية، المولوية وغيرها — عبر العالم الإسلامي {cite:trimingham-sufi-orders-1998 pp. 31+}; تنسب الأعمال الببليوغرافية هذه الأوامر إلى أسمائها {cite:kashf-zunun-furqan}.
 
-## من درس الشيخ عمر عبد الكافي: شرح كتاب الفوائد ⁦(الحلقة 9)⁩
+## من محاضرات الشيخ عمر عبد الكافي عن شرح كتاب الفواد ⁦(الحلقة 9)⁩
 
-ينقل الشيخ قولًا في السلوك مفاده أن بين العبد وبين الله والجنة قنطرة تقطع بخطوات: خطوة عن نفسه فيما بينه وبين الناس، وخطوة عن نفسه مع الله. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:33:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:34:00} ⁦(needs_source: نسبة القول والشيخ غير واضحة)⁩
+يروي الشيخ قولا في السفر الروحي يقول إن هناك جسرا بين العبد والله والالجنة بين العبد وبين الشخص وبين الشخص في التعامل مع الناس، وخطوة بعيدا عن الذات مع الله. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:33:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:34:00} (needs_source: the attribution is unclear in the recording)

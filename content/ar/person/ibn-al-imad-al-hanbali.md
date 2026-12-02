@@ -1,15 +1,16 @@
 ---
 id: person/ibn-al-imad-al-hanbali
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-imad-al-hanbali.md}
 ---
 
 ## نظرة عامة
-عبد الحي بن أحمد بن محمد ابن العماد العكري الحنبلي، أبو الفلاح، مؤرخ وفقيه وعالم بالأدب. ولد في صالحية دمشق، كما يذكر الزركلي {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
+عبد الحي بن أحمد بن محمد بن العماد العكري الحنبلي، أبو الفلاح، كان مؤرخا وفقها ورجل أدب. يقول الزرقلي إنه ولد في حي الصالحية في دمشق {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
 
-## حياته ووفاته
-أقام في القاهرة مدة طويلة، ثم مات بمكة حاجا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}. ويؤرخ عنوان ترجمته عند الزركلي وفاته بسنة 1089 هـ، الموافقة لسنة 1679 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
+## الحياة والموت
+عاش في القاهرة لفترة طويلة وتوفي في مكة أثناء الحج {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}. يعود عنوان إدخاله إلى وفاته إلى عام 1089 ه، أي عام 1679 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
 
-## مؤلفاته
-أشهر كتبه «شذرات الذهب في أخبار من ذهب»، وهو في ثمانية أجزاء {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}. وله «شرح متن المنتهى» في فقه الحنابلة، و«شرح بديعية ابن حجة» وهو مخطوط في قطر، ورسائل منها «معطية الأمان من حنث الأيمان»، وهي بخطه، وكانت عند الزركلي {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
+## الأعمال
+أشهر كتبه هو "شظهرة الذهب في أخبار مان الذهب"، المكون من ثمانية أجزاء {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}. كما كتب شرحا على الدليل الشرعي الحنبلي المنطاحة، وشرحا على بدعية ابن الحجة ⁦(مخطوطة في قطر)⁩، ورسائل من بينها معتية الأمان من هانث العيمان، التي بحوزته الزركلي {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.

@@ -2,12 +2,13 @@
 id: person/salih-ibn-abd-al-rahman
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/salih-ibn-abd-al-rahman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/salih-ibn-abd-al-rahman.md}
 ---
-## Ringkasan
-Salih ibn Abd al-Rahman adalah mantan Banu Tamim, dan ayahnya adalah tawanan dari Sijistan. Menurut al-Baladhuri, Zadan Farukh ibn Biri, juru tulis [[person/al-hajjaj-ibn-yusuf|al-Hajjaj, menulis dalam bahasa]] Arab dan Persia. Zadan Farukh mengaitkannya dengan al-Hajjaj, yang menenangkan hatinya, dan ia menerjemahkan Diwan Kharaj al-Sawad dan seluruh Irak ke dalam bahasa Arab. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Saleh ibn Abd al-Rahman, rekan Banu Tamim, dan ayahnya adalah salah satu tawanan Sistan. Menurut al-Balduri, ia menulis dalam bahasa Arab dan Persia kepada Zadan Farukh ibn Biri, sekretaris [[person/al-hajjaj-ibn-yusuf|Peziarah]]. Zadan Faroukh menyerahkannya kepada Al-Hajjaj, yang datang mendukungnya, dan ia memindahkan catatan pajak tanah di Al-Sawad dan seluruh Irak ke dalam bahasa Arab {cite:futuh-buldan-maarif-1407}.
 
-Ia diangkat menjadi gubernur Irak dan merupakan salah satu lawan paling sengit al-Hajjaj. Muhammad ibn al-Qasim diberhentikan dari rantai dan dipenjara di Wasit sebagai balas dendam atas saudaranya yang dibunuh al-Hajjaj. {cite:salabi-umayyad-state-2020 p.106}
+## Irak dan pemerintahannya
+Ia diangkat sebagai pemimpin Irak. Ia adalah salah satu lawan paling sengit al-Hajjaj: ia mengusir Muhammad ibn al-Qasim dari rantai dan memenjarakannya di Wasit sebagai balas dendam atas saudaranya yang telah dibunuh al-Hajjaj {cite:salabi-umayyad-state-2020 p.106}.
 
-Al-Sallabi menyebutkan bahwa [[person/sulayman-ibn-abd-al-malik|Sulayman]] mempercayakan pajak Irak kepadanya, tetapi Yazid ibn al-Muhallab tidak menetapkan pajak tersebut karena ia melihat orang-orang yang berpengetahuan tentang masalah pajak itu menguntungkan. {cite:salabi-umayyad-state-2020 p.146}
+Laporan negatif menyebutkan bahwa [[person/sulayman-ibn-abd-al-malik|Solomon]] Ia dipercayakan untuk pajak tanah di Irak, dan Yazid ibn al-Muhallab tidak menunjuknya dalam pajak tanah karena ia percaya Saleh telah mendidik orang dalam urusan pajak. {cite:salabi-umayyad-state-2020 p.146}.

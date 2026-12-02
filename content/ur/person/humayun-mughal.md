@@ -2,11 +2,11 @@
 id: person/humayun-mughal
 lang: ur
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-3-mt, source: "content/ar/person/humayun-mughal.md"}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/humayun-mughal.md}
 ---
-## نظرۃ عامہ
-سلطان ہمایوں بن بابر شاہ، ہندوستان کے بادشاہ؛ ان کی موت کا سبب چھت سے گرنا تھا، اور ان کی وفات کی فارسی تاریخ یہ کہی گئی: «همايون بادشاه از بام افتاد»، جیسا کہ «النور» میں مذکور ہے۔ {cite:shadharat-dhahab p. 333-334}.
+## جائزہ
+سلطان ہمایوں بن بابر، بادشاہ بھارت — ان کی موت کی وجہ چھت سے گرنا تھا؛ ان کی وفات کی فارسی تاریخ میں لکھا ہے "ہمایوں بادشاہ از بام افتاد" — جیسا کہ روشنی میں بیان کیا گیا ہے {cite:shadharat-dhahab p. 333-334}.
 
-## شذرات الذہب میں
-ابن العماد سلطان ہمایوں بن بابر کی وفات کو 962 ہجری کے واقعات میں درج کرتے ہیں۔ وہ کہتے ہیں کہ ان کی موت کا سبب چھت سے گرنا تھا، اور جس نے ان کی وفات کی تاریخ کا فارسی جملہ کہا اس نے کہا: «همايون بادشاه از بام افتاد» ⁦(بادشاہ ہمایوں چھت سے گر گیا)⁩؛ اور یہ بات وہ کتاب «النور السافر» سے نقل کرتے ہیں۔ {cite:shadharat-dhahab vol. 10 p. 483}
+## سونے کے ٹکڑے میں
+ابن عماد نے سلطان ہمایوں ابن بابر کی موت 962 ہجری کے واقعات کے دوران درج کی ہے۔ وہ کہتے ہیں کہ ان کی موت کی وجہ چھت سے گرنا تھا، اور جنہوں نے ان کی موت کا کرونوگرام لکھا انہوں نے فارسی میں کہا، "ہمایوں بادشاہ بلام افتاد" ⁦(بادشاہ ہمایوں چھت سے گرا)⁩؛ وہ یہ بات کتاب النور السفیر سے لیتے ہیں۔ {cite:shadharat-dhahab vol. 10 p. 483}

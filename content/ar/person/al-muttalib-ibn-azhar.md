@@ -1,17 +1,18 @@
 ---
 id: person/al-muttalib-ibn-azhar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-muttalib-ibn-azhar.md}
 ---
 ## موجز
-من بني زهرة، هاجر إلى الحبشة مع امرأته رملة بنت أبي عوف وهلك بها، وولد له هناك عبد الله. {cite:ibn-hisham-saqqa 4/7}
+من بني زهرة؛ هاجر إلى الحبشة مع زوجته رملى بنت أبي عوف ومات هناك، ولد عبد الله هناك. {cite:ibn-hisham-saqqa 4/7}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق في «سائر مهاجرة الحبشة» من بني زهرة، ومعه امرأته رملة بنت أبي عوف بن ضبيرة، وقال إنه هلك بأرض الحبشة وولدت له هناك عبد الله. {cite:ibn-hisham-saqqa 4/7} وأضاف أنه كان يقال إن ابنه عبد الله أول رجل ورث أباه في الإسلام. {cite:ibn-hisham-saqqa 4/7}
+يذكره ابن إسحاق في "بقية المهاجرين الحبشيين" من بني زهرة، مع زوجته رملى بنت أبي عوف بن دبيرة، قائلا إنه مات في أرض الحبشة وأنجبت له عبد الله هناك. {cite:ibn-hisham-saqqa 4/7} ويضيف أنه قيل إن ابنه عبد الله كان أول رجل يرث والده في الإسلام. {cite:ibn-hisham-saqqa 4/7}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-zuhra|بني زهرة]] {cite:ibn-hisham-saqqa 4/7}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-zuhra|بني زهرة]] {cite:ibn-hisham-saqqa 4/7}
 
 ## ملاحظات المصدر والتمريض
-- قال ابن إسحاق: «فكان يقال: إن كان لأولَ رجل وَرِث أباه في الإسلام» ⁦(ص7)⁩، وهي عبارة تمريض ولا تُنسب إلى جزم.
+- قال ابن إسحاق: "وكان يقال إنه أول رجل ورث والده في الإسلام" ⁦(ص. 7)⁩ — وهي صيغة شك لا تنسب إلى اليقين.

@@ -2,12 +2,13 @@
 id: person/al-aghab-ibn-salim
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-aghab-ibn-salim.md}
 ---
-## خلاصہ
-الاغلب بن سالم مرو الروذ کے رہنے والے تھے، اور بلاذری کے مطابق مسودہ کے ساتھ خراسان سے آئے۔ ہادی نے انہیں مغرب کا والی بنایا۔ {cite:futuh-buldan-maarif-1407 p.326}
+## جائزہ
+الاغلب ابن سلیم مارو الروض سے تھے، جو عباسیوں کے حامیوں کے ساتھ خراسان سے آئے تھے، البالدری کے مطابق۔ الہادی نے انہیں مراکش پر تعینات کیا۔ {cite:futuh-buldan-maarif-1407 p.326}
 
-## ان کا قتل
-تیونس سے سرحدی لشکر کے ایک فرد حریش نے انہیں قیروان میں گھیرا، تو وہ نکل کر ان سے لڑے۔ لڑائی میں ایک تیر انہیں لگا اور وہ گر کر فوت ہو گئے، اور ان کے ساتھیوں کو ان کے زخمی ہونے کا علم نہ ہو سکا، اس لیے انہیں "الاغلب الشہید" کہا گیا۔ {cite:futuh-buldan-maarif-1407 p.326}
+## قتل
+اسے قیروان میں تیونس کی سرحدی فوج کے حوریث نے محاصرہ کر لیا۔ وہ اس سے لڑنے نکلا۔ جنگ میں اسے تیر لگا اور وہ مر گیا جبکہ اس کے ساتھی اس کے زخم سے بے خبر تھے، اس لیے اسے "شہید اگلاب" کہا گیا۔ {cite:futuh-buldan-maarif-1407 p.326}
 
-ان کی وفات ہادی کی ولایت میں، تقریباً 786ء کے قریب ہوئی، اور یہ تاریخ اخذ شدہ تبدیلی ہے۔ تفصیل کے لیے: [[event/death-of-al-aghab|الاغلب کا قتل]]۔
+ان کی موت الہادی کے دور حکومت میں تقریبا 786 عیسوی میں ہوئی؛ گریگورین تاریخ اخذ کی گئی۔ تفصیلات کے لیے، دیکھیں [[event/death-of-al-aghab|قبضہ کرنے والوں کو قتل کرنا]].

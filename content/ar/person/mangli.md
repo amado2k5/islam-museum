@@ -1,15 +1,16 @@
 ---
 id: person/mangli
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/mangli.md}
 ---
 
-## موجز
-منكلي صاحب همذان وأصفهان والري وما بينها من بلاد الجبل. ملكها بعد قتله سيده أيتغمش. {cite:kamil-ibn-al-athir p.364-365}
+## نظرة عامة
+مانغلي، سيد حماذان وأصفهان والري وأراضي الجبل بينهم. استولى على السلطة بعد قتله معلمه أيتاغميش. {cite:kamil-ibn-al-athir p.364-365}
 
 ## المواجهة
-يذكر ابن الأثير أن الديوان الخلافي ناصبه العداء. وجهّز الخليفة الناصر عليه ائتلافاً من أوزبك بن البهلوان وجلال الدين الإسماعيلي، وعسكراً مقدمه مظفر الدين كوكبري صاحب إربل. {cite:kamil-ibn-al-athir p.364-365}
+يقول ابن الأثير إن ديوان الخلافة كان معاديا له. أعد الخليفة الناصر ضده تحالفا من الأوزبك بن البهلوان وجلال الدين الإسماعيلي، وجيش بقيادة مظفر الدين كوكبري، سيد أربيل. {cite:kamil-ibn-al-athir p.364-365}
 
 ## نهايته
-انهزم منكلي وقُتل هارباً في جمادى الأولى سنة 612هـ، الموافق أيلول 1215م تقريباً، وهو تاريخ مشتق. وتولى مماليكه أغلمش بلاده. {cite:kamil-ibn-al-athir p.364-365}
+هزم مانغلي وقتل أثناء فراره في جمعة العلا عام 612 ه، حوالي سبتمبر 1215 ميلادي، وهو تاريخ مشتق عليه. ثم استولى المماليك على أراضيه تحت حكم أغلميش. {cite:kamil-ibn-al-athir p.364-365}

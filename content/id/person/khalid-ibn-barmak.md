@@ -2,12 +2,14 @@
 id: person/khalid-ibn-barmak
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/khalid-ibn-barmak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/khalid-ibn-barmak.md}
 ---
-## Ringkasan
-Khalid ibn Barmak adalah leluhur [[group/barmakids|keluarga menteri Barmakid]]. Keluarga ini menelusuri garis keturunannya ke Barmak, yang memegang gelar penguasa kuil Nubahar di Balkh. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
 
-Ia menonjol pada era Abbasiyah awal karena kemampuan administratif dan keuangannya. Ia dipercayakan oleh Al-Saffah untuk Jabatan Imam Kharaj dan Jabatan Hakim Al-Jund, dan ia mengambil alih Kementerian Eksekusi setelah kematian Abu Salama Al-Khallal. Ia bekerja sebagai penasihat Al-Mansur dan pengawas urusan keuangan, dan namanya bersinar dalam pembangunan Baghdad. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
+## Ikhtisar
+Khalid bin Barmak, Salaf [[group/barmakids|Parmakid]] Keluarga para menteri. Keluarga ini berasal dari nama Barmak, yang merupakan gelar penjaga kuil Nubahar di Balkh. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
 
-Ia mempertahankan posisinya selama masa pemerintahan al-Mahdi, yang mengangkatnya ke Persia pada tahun 163 H. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
+## Karier Profesionalnya
+Ia muncul pada awal masa Abbasiyah berkat kemampuan administratif dan keuangannya. Al-Safah mempercayakan kepadanya Biro Pajak Tanah dan Biro Angkatan Darat, dan setelah kematian Abu Salama Al-Khallal, ia menjabat sebagai Menteri Eksekutif. Ia bekerja sebagai penasihat Al-Mansur dan pengawas urusan keuangan, dan namanya menjadi terkenal dalam pembangunan Baghdad. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}
+
+Ia mempertahankan posisinya selama masa pemerintahan al-Mahdi, yang mengangkatnya sebagai gubernur Persia pada tahun 163 H. {cite:tarikh-dawla-abbasiyya-taqqush p. 97}

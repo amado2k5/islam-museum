@@ -1,17 +1,18 @@
 ---
 id: person/said-ibn-abd-qays
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/said-ibn-abd-qays.md}
 ---
 ## موجز
-من بني الحارث بن فهر، هاجر إلى الحبشة؛ ثاني ثلاثة نفر ذكرهم ابن إسحاق من بني الحارث في سائر المهاجرين. {cite:ibn-hisham-saqqa 4/10}
+من بني الحارث بن الفهر؛ هاجر إلى الحبشة — وهو الثاني من بين ثلاثة رجال ابن إسحاق اسمه بني الحارث بين بقية المهاجرين. {cite:ibn-hisham-saqqa 4/10}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق في بني الحارث بن فهر من «سائر مهاجرة الحبشة»، ونسبه إلى عبد قيس بن لقيط بن عامر بن أمية بن ظرب بن الحارث بن فهر. {cite:ibn-hisham-saqqa 4/10}
+يذكره ابن إسحاق من بين بني الحارث بن فهر في "بقية المهاجرين الحبشي"، ويرجعه إلى عبد قيس بن لقيت بن أمير بن أمية بن زرب بن الحارث بن فهر. {cite:ibn-hisham-saqqa 4/10}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-al-harith|بني الحارث بن فهر]] {cite:ibn-hisham-saqqa 4/10}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-al-harith|بني الحارث بن فهر]] {cite:ibn-hisham-saqqa 4/10}
 
 ## ملاحظات المصدر والتمريض
-- الاسم في ملف المتحف «سعد»؛ وبقي المعرّف على «said» لأنه غير قابل للتغيير؛ القراءة المطبوعة «سعد» ⁦(ص10)⁩.
+- الاسم في ملف المتحف هو "سعد"; يبقى المعرف "قال" لأنه لا يمكن تغييره; القراءة المطبوعة هي "سعد" ⁦(ص. 10)⁩.

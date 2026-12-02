@@ -2,11 +2,11 @@
 id: person/abd-al-aziz-al-darawardi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abd-al-aziz-al-darawardi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/abd-al-aziz-al-darawardi.md}
 ---
 ## Visión general
-Abd al-Aziz ibn Muhammad ibn Ubayd al-Darawardi, al-Juhani por cliente, al-Madani, Abu Muhammad, era un erudito en hadices. Murió en 186 H, 802 d. C.; al-Zirikli no indica el año de nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}.
+Abdul Aziz bin Muhammad bin Ubaid Al-Darawardi, Al-Juhani con lealtad, Medina, Abu Muhammad, erudito del hadic. Murió en 186 H (802 d.C.), y Al-Zarkali no menciona su año de nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}.
 
-## Los que narraron de él, y su nombre
-Muchos narraron sus experiencias, entre ellos Sufyan y Shu'ba. Al-Zirikli añade que su memoria era deficiente, sin atribuir el juicio a nadie en particular. Su nombre remite a Darawurd, una aldea de Jorasán, de donde procedía su familia; nació y murió en Medina {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}.
+## Narradores de él y su linaje
+Muchos narradores hablan de él, incluidos Sufyan y Shu'bah. Al-Zarkali añade que está menos memorizado, y este veredicto no se atribuye a nadie. Su atribución es a Darward, una de las aldeas de Jorasán, sus orígenes allí, así como su nacimiento y muerte en Medina {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}.

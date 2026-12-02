@@ -2,14 +2,14 @@
 id: person/qubad-ibn-firuz
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/qubad-ibn-firuz.md}
 ---
 
-## خلاصہ
+## جائزہ
+قباد ابن فیروز، ساسانی فارسیوں کا بادشاہ۔ الطبری نے انہیں "قباد ابن فیروز کا دور" کے عنوان سے ذکر کیا ہے، اور وہ ان کے دور حکومت اور امور کے بارے میں بھی ذکر کرتے ہیں۔ {cite:tabari-tarikh-abu-al-fadl j.2 p.90}
 
-قباذ بن فیروز ساسانی فارس کے بادشاہوں میں سے ایک بادشاہ تھے۔ طبری نے اسے «قباذ بن فیروز کی بادشاہت کا ذکر» کے عنوان کے تحت ذکر کیا ہے، اور وہاں اس کے دورِ حکومت کی مدت اور واقعات کے بارے میں جو کہا گیا وہ روایت کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.2 p.90}
-
-یہاں اس کی مزید تفصیلات دستیاب نہیں؛ اس کے لیے مزید ماخذ درکار ہے۔
+یہاں کوئی اور تفصیلات درج نہیں کی گئیں؛ اضافی ذرائع کی ضرورت ہے۔
 
 ## دینوری کے ہاں
-[[person/abu-hanifa-al-dinawari|دینوری]] کہتے ہیں کہ قباذ نے تینتالیس سال حکومت کی اور مرتے وقت انوشیروان کو جانشین بنایا اور اسے بدگمانی پر ملامت کی۔ {cite:akhbar-tiwal-amir p. 67} اس نے زمین کی پیمائش شروع کی تاکہ بٹائی کی جگہ مقررہ خراج ہو، مگر مکمل کرنے سے پہلے مر گیا۔ {cite:akhbar-tiwal-amir p. 71}
+[[person/abu-hanifa-al-dinawari|الدناواری]] وہ کہتے ہیں کہ کواد نے تینتالیس سال حکومت کی اور اپنی موت کے بستر پر القاعدہ کو انوشیروان کے حوالے کر دیا اور ان کے شکوک و شبہات پر ان کی سرزنش کی۔ {cite:akhbar-tiwal-amir p. 67} انہوں نے زمین کا سروے شروع کیا تاکہ فصلوں کی تقسیم کی جگہ ایک مقررہ زمین ٹیکس لگایا جا سکے، لیکن وہ مکمل ہونے سے پہلے ہی انتقال کر گئے۔ {cite:akhbar-tiwal-amir p. 71}

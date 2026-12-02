@@ -1,12 +1,13 @@
 ---
 id: concept/ard-al-mahshar
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/ard-al-mahshar.md}
 ---
 
 ## Overview
-The gathering ground is the earth on which God gathers creation on the Day; the Qur'an names the earth's changing the verse on the day on which the earth and heavens are replaced, all appearing before the One, the Subduer [[passage/quran-14-48|the earth-changing verse]] {cite:tafsir-ibn-kathir}.
+The land of gathering is the land on which God gathers creatures on this Day; the Quran speaks of the earth's change, the verse about the day when the earth and the heavens will be replaced and when all will appear before the Only One, the Dominator [[passage/quran-14-48|The verse about the change of the earth]] {cite:tafsir-ibn-kathir}.
 
 ## In the hadith
-In Sahl ibn Sa'd's report in the two Sahihs: people are gathered on the Day on a white, pure land like fine flour, with no landmark for anyone {cite:sahih-al-bukhari} {cite:sahih-muslim}. Ibn Kathir at the verse records the earth changed for another earth, white and clean {cite:tafsir-ibn-kathir}.
+In the account of Sahl ibn Sa'd reported in the two Sahihs: people are gathered on this Day on a land as white and pure as fine flour, with no reference points for anyone {cite:sahih-al-bukhari} {cite:sahih-muslim}. Regarding this verse, Ibn Kathir reports that the earth is changed into another earth, white and clean {cite:tafsir-ibn-kathir}.

@@ -1,14 +1,16 @@
 ---
 id: person/ibn-sida
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-sida.md}
 ---
-## موجز
-أبو الحسن علي بن أحمد المعروف بابن سيده المرسي، فقيه وإمام في اللغة والعربية. من أشهر كتبه «المحكم». {cite:nafh-tib-maqqari p.31}
 
-## في بلاط دانية
-ينقل المقري عن «المطمح» أنه انقطع إلى الموفق صاحب دانية. وجد عنده الفراغ للعلم، وصنف «المحكم»، وهو في وصف المقري أبدع كتاب وأحكم. {cite:nafh-tib-maqqari p.31} انظر [[work/al-muhkam-ibn-sida|المحكم]].
+## نظرة عامة
+أبو الحسن علي بن أحمد، المعروف باسم ابن سيدا المرسي، فقيه وإمام في اللغة والقواعد. من أشهر كتبه *المحكم* ⁦(الثبات)⁩. {cite:nafh-tib-maqqari p.31}
 
-## بعد موت الموفق
-لما مات الموفق خاف ابن سيده من ابنه إقبال الدولة، ففر إلى بعض الأعمال المجاورة. وكتب إليه منها قصيدة يستعطفه بها، مطلعها: «ألا هل إلى تقبيل راحتك اليمنى سبيل». {cite:nafh-tib-maqqari p.31}
+## في بلاط دينيا
+يروي المقري من *المطلق* أنه كرس نفسه للموفق، سيد الدينية. هناك وجد فرصا للتعلم وكتب *المحكم*، الذي وصفه المقري بأنه الأكثر أصالة وأصالة الكتاب. {cite:nafh-tib-maqqari p.31} انظر [[work/al-muhkam-ibn-sida|المحكم]].
+
+## بعد وفاة المفيد
+عندما توفي الوفاق، خاف ابن سيدا من ابنه إقبال الدولة وفر إلى إحدى المناطق المجاورة. ومن هناك كتب له قصيدة يطلب فيها رضاه، بدأا: "هل هناك طريقة لتقبيل يدك اليمنى؟" {cite:nafh-tib-maqqari p.31}

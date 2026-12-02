@@ -1,18 +1,13 @@
 ---
 id: person/abd-al-hamid-lahori
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/beach-grand-mogul-1978 scan pp. 76, 78"
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abd-al-hamid-lahori.md}
 ---
-## موجز
-عبد الحميد اللاهوري مؤلف [[work/padshahnama-lahori|«پادشاهنامه»]] الأشهر، سيرة [[person/shah-jahan-mughal|شاه جهان]] الرسمية التي نسختها المصورة في [[object/windsor-padshahnama|وندسور]]. وقد اعتمد في القسم الأول على «پادشاهنامه» محمد أمين القزويني الذي تمّ سنة 1646م، فلم يكن ليبدأ نصه قبل ذلك بحسب ميلو كليفلاند بيتش. {cite:beach-grand-mogul-1978 p. 76}
 
-## من نصه
-ينقل بيتش عنه وصف عرش شاه جهان في السنة الثامنة من الحكم، ليبين أن الأوصاف المعاصرة للعرش لا تتفق في عدد الأعمدة ومادتها، وإن اتفقت على الطواويس. {cite:beach-grand-mogul-1978 p. 78}
+## موجز
+كتب عبد الحميد لهوري أشهر الكتب [[work/padshahnama-lahori|بادشاه نامة]]، السيرة الرسمية ل [[person/shah-jahan-mughal|شاه جهان]] النسخة المصورة منها تقع في [[object/windsor-padshahnama|ويندسور]]. استخدم في جزءه الأول كتاب بادشاه محمد أمين قزويني الذي أكمل عام 1646، بحيث يلاحظ ميلو كليفلاند بيتش أنه لم يكن بإمكانه أن يبدأ نصه قبل ذلك التاريخ. {cite:beach-grand-mogul-1978 p. 76}
+
+## وفقا لنصه
+يستشهد بيتش بوصفه لعرش شاه جهان للسنة الثامنة من الحكم ليظهر أن الروايات المعاصرة تختلف في عدد ومواد مقالاته، رغم أن الجميع يتفقون على الطواويس. {cite:beach-grand-mogul-1978 p. 78}

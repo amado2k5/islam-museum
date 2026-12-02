@@ -1,11 +1,12 @@
 ---
 id: person/al-zubayr-ibn-bakkar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-zubayr-ibn-bakkar.md}
 ---
-## موجز
-الزبير بن بكار، الإمام الحافظ النسابة، قاضي مكة، أبو عبد الله القرشي الأسدي المكي؛ توفي في ذي القعدة سنة سبع وخمسين ومئتين. {cite:tazkirat-al-huffaz j.2 p.475}
+## نظرة عامة
+الزبير بن البكر، أبو عبد الله القرشي الأسدي من مكة، كان الإمام الحفظ والمؤرخ الذي شغل منصب قاضي مكة. توفي في ذو القاعدة عام 257 ه. {cite:tazkirat-al-huffaz j.2 p.475}
 
-## روايته وعلمه بالأنساب
-حدَّث عن سفيان بن عيينة وأنس بن عياض والنضر بن شميل وعبد الله بن نافع الصائغ وخلق كثير، وروى عنه البخاري وابن أبي الدنيا وإسماعيل الوراق والقاضي المحاملي ويوسف الأزرق وآخرون؛ وثَّقه الدارقطني، وقال الخطيب إنه كان ثقة، عالماً بالنسب وأخبار المتقدمين، وله مصنف في نسب قريش. {cite:tazkirat-al-huffaz j.2 p.475}
+## النقل والتعلم
+رواى من سفيان بن عيينة، أنس بن إعاد، الندر بن شميل، عبد الله بن نافي السعيغ والعديد غيرهم؛ روا عنه البخاري، وابن أبي الدنية، وإسماعيل الوراق، والقاضي المحملي، ويوسف الأزرق وآخرون. وقد اعتمده الدراقوني، ووصفه الخطيب بأنه موثوق وعالم في الأنساب وروايات الأجيال الأولى، مع عمل جامع عن نسب القريشيش. {cite:tazkirat-al-huffaz j.2 p.475}

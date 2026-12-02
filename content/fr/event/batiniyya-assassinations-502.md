@@ -2,15 +2,11 @@
 id: event/batiniyya-assassinations-502
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/batiniyya-assassinations-502.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/event/batiniyya-assassinations-502.md}
 ---
 ## Résumé
-En 502 H, les Batiniyya tuèrent à Hamadhan le grand cadi d'Ispahan, Ubayd Allah ibn Ali al-Khatibi. À Ispahan, le jour de l'Aïd al-Fitr, ils tuèrent le mufti hanafite Abu al-Ala Sa'id ibn Muhammad al-Bukhari. Dans la mosquée du vendredi d'Amul, le 11 Muharram, ils tuèrent le cheikh chaféite Abu al-Mahasin Abd al-Wahid ibn Isma'il al-Ruyani pendant qu'il dictait {cite:shadharat-dhahab p. 484}.
+En l'an 502 H, le juge en chef d'Ispahan, Batiniyah à Hamdhan, fut tué par Ubaydullah ibn Ali al-Khabini ; Lors de l'Aïd al-Adha, le mufti hanafite Abu al-Ala' Sa'id bin Muhammad al-Bukhari fut tué à Ispahan ; et le vendredi, onzième jour de Muharram, le cheikh shafi'i Abu al-Mahasin Abd al-Wahid bin Ismail al-Ruyani fut tué alors qu'il dictait à la mosquée d'Amol le vendredi, onzième jour de Muharram. {cite:shadharat-dhahab p. 484}.
 
-## Son effet
-Le mal qu'ils firent alarma chaque émir et chaque savant, en raison de l'audace avec laquelle ils attaquaient les gens {cite:shadharat-dhahab p. 484}.
+## Effet
+Le grand mal qu'ils subirent fut immense, et chaque prince et érudit les craignait à cause du courage qu'ils montraient contre le peuple {cite:shadharat-dhahab p. 484}.

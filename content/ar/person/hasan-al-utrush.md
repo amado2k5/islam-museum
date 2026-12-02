@@ -1,13 +1,15 @@
 ---
 id: person/hasan-al-utrush
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hasan-al-utrush.md}
 ---
-## موجز
-الحسن بن علي العلوي الأطروش علوي من العصر العباسي. يذكر السيوطي في تاريخ الخلفاء أن الديلم، وكانوا مجوساً، أسلموا على يده سنة 302هـ. {cite:tarikh-khulafa-minhaj-1434 p.588}
 
-## نهايته عند المسعودي
-يروي المسعودي أنه انهزم أمام ماكان بن كاكي الديلمي، ولحقته خيول خراسان والجبل والديلم والأتراك، وفيهم أسفار بن شيرويه. فانحاز إلى طاحونة قرب آمل قصبة طبرستان، وقد تخلى عنه أنصاره، فقُتل هناك. {cite:muruj-al-dhahab p.721}
+## نظرة عامة
+الحسن بن علي العلوي، المعروف بالأطرش، أحد علاء فترة العباسيين. يذكر السيوتي في "تاريخ الخلفة" أن الديلام، الذين كانوا من المجوس، اعتنقوا الإسلام على يده في عام 302 ه. {cite:tarikh-khulafa-minhaj-1434 p.588}
 
-هذه الصفحة تعتمد على مصدرين فقط، وتحتاج إلى مصدر إضافي.
+## نهايته في المسعودي
+يروي المسعودي أنه هزم أمام مكان بن كاكي الديلامي، وطارده فرسان من خراسان والجبل والديلام والأتراك، من بينهم أسفر بن شيروية. انسحب إلى طاحونة قرب عامول، عاصمة طببريستان، عندما تخلى عنه أنصاره، وقتل هناك. {cite:muruj-al-dhahab p.721}
+
+تعتمد هذه الصفحة على مصدرين فقط، وتحتاج إلى مصدر إضافي.

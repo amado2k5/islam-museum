@@ -2,15 +2,16 @@
 id: person/al-muaddal-ibn-ali-ibn-al-layth
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-muaddal-ibn-ali-ibn-al-layth.md}
 ---
 ## خلاصہ
-معدّل بن علی بن لیث صفار، سجستان پر صفاریوں کے آخری امیر {cite:kamil-ibn-al-athir p. 47}۔
+المعذل ابن علی ابن اللیث السفار، جو سغستان پر سفاری خاندان کے آخری حکمران تھے {cite:kamil-ibn-al-athir p. 47}.
 
-## اسیری
-سنہ 298ھ میں سامانی لشکر نے، حسین بن علی مروروذی کی قیادت میں، ان کا محاصرہ کیا؛ انہوں نے صلح کر لی اور اپنے لیے امان مانگی۔ اور انہیں اپنے ساتھ قیدی بنا کر بخارا لے گئے {cite:kamil-ibn-al-athir p. 47}۔
+## خاندان
+اسے 298 ہجری میں الحصین ابن علی المعروفی کی قیادت میں سامانی فوج نے محاصرے میں لے لیا، جس نے اس سے صلح کی اور اس کی حفاظت کی ضمانت دی۔ وہ اسے اپنے ساتھ قیدی بنا کر بخارا لے گیا {cite:kamil-ibn-al-athir p. 47}.
 
-امیر احمد بن اسماعیل نے حکم دیا کہ انہیں اور سبکری کو بغداد لے جایا جائے، چنانچہ دونوں کو دو ہاتھیوں پر سوار کر کے سب کے سامنے نمایاں کرتے ہوئے شہر میں داخل کیا گیا {cite:kamil-ibn-al-athir p. 47}۔
+شہزادہ احمد بن اسماعیل نے حکم دیا کہ جہازوں کو منتقل کر کے بغداد میں چھپایا جائے، جہاں انہوں نے انہیں دو مشہور سلطنتوں کا دورہ کرنے کی اجازت دی {cite:kamil-ibn-al-athir p. 47}.
 
-## محققین کے لیے نوٹ
-- ایک ہی ماخذ، ابنِ اثیر کی الکامل، پر انحصار ہے؛ اس کے لیے اضافی ماخذ درکار ہے۔
+## محققین کے لیے نوٹس
+- ایک ماخذ ابن الاثیر کی "الکامل" ہے، اور مزید ذرائع کی ضرورت ہے۔

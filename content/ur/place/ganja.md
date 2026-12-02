@@ -2,12 +2,13 @@
 id: place/ganja
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/ganja.md}
 ---
-## خلاصہ
-یاقوت کنجہ کو ایک بڑا شہر اور ارّان کے ملک کا دارالحکومت بتاتے ہیں، اور لکھتے ہیں کہ اہلِ ادب اسے جنزہ کہتے تھے۔ {cite:mujam-al-buldan-sader-1995 4 p.482}
+## جائزہ
+یاقوت کانگا کو ایک عظیم شہر اور زمین آران کا دارالحکومت قرار دیتے ہیں؛ ادبی شخصیات اسے جانزا کہتی تھیں۔ {cite:mujam-al-buldan-sader-1995 4 p.482}
 
-## یاقوت کا بیان
-یاقوت کے مطابق کنجہ ارّان کا قصبہ تھا، اور اہلِ ادب اسے جیم، نون اور زے کے ساتھ جنزہ کہتے تھے۔ {cite:mujam-al-buldan-sader-1995 4 p.482} وہ اسے لرستان کے علاقے میں خوزستان اور اصفہان کے درمیان واقع ایک اور کنجہ سے الگ کرتے ہیں۔ {cite:mujam-al-buldan-sader-1995 4 p.482}
+## روبی انٹرنس
+یاقوت کا دعویٰ ہے کہ کانگا آران کا مرکزی شہر تھا اور علماء نے اسے جانزا کا نام دیا، جس میں حروف C، N، اور Z تھے۔ {cite:mujam-al-buldan-sader-1995 4 p.482} یہ اسے لستان کے علاقے میں واقع دیگر کنجا سے ممتاز کرتا ہے، جو خوزستان اور اصفہان کے درمیان واقع ہیں۔ {cite:mujam-al-buldan-sader-1995 4 p.482}
 
-یہ اندراج مختصر ہے اور اس میں شہر کی تاریخ نہیں دی گئی۔ اسے آج کے آذربائیجان کے شہر سے جوڑنا ریکارڈ کی اپنی شناخت ہے، یاقوت کے متن کا حصہ نہیں۔
+یہ مضمون مختصر ہے اور شہر کی تاریخ کو دوبارہ نہیں دیکھتا۔ آذربائیجان کے جدید شہر کی تعریف مصنف کے اپنے دائرہ کار کا مفروضہ ہے، لیاقت کی نہیں۔

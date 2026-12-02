@@ -2,14 +2,15 @@
 id: person/fakhita-bint-qaraza
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/fakhita-bint-qaraza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/fakhita-bint-qaraza.md}
 ---
-## Özet
-Fakhta bint Qarza el-Kurashiyye, [[person/muawiya-ibn-abi-sufyan|Muaviye bin Ebi Sufyan'ın]] eşiydi. {cite:futuh-buldan-maarif-1407 p.208}
 
-## Kıbrıs İstilası
-28 Hicri'de [[event/first-raid-on-cyprus|Kıbrıs'a yapılan ilk seferde]], Osman'ın karısıyla birlikte yelken açması şartını yerine getirerek [[person/uthman-ibn-affan|onu yanında taşıdı]] ; aksi takdirde gitmezdi. {cite:futuh-buldan-maarif-1407 p.208}
+## Genel Bakış
+Fakhta bint Qarza al-Qurashiyya, eşi [[person/muawiya-ibn-abi-sufyan|Muaviye bin Ebi Sufyan]]. {cite:futuh-buldan-maarif-1407 p.208}
+
+## Kıbrıs'a Baskın
+Onu yanında götürdü [[event/first-raid-on-cyprus|Kıbrıs'a İlk Baskın]] 28 Hicri yılında, koşullara göre [[person/uthman-ibn-affan|Osman]] Eşiyle denizde yelken açmak zorundadır ya da hiç yelken açmaz. {cite:futuh-buldan-maarif-1407 p.208}
 
 ## El-Mes'udi Romanı
-Al-Mada'ini, Muaviy'nin bir hadım ile ona üzerindeyken girdiğini ve başını kapattığını Al-Mas'udi'den anlattı. Bunu sordu ve o da onu sakatlamanın Allah'ın yasakladığı şeyleri yapmadığını söyledi. Bundan sonra kul olarak kutsal yerine girmedi. {cite:muruj-al-dhahab p.610}
+Al-Mu'da'ini, Al-Mas'udi'nin kitabında, Muaviy'nin bir hadım ile birlikte ona girdiğini, kadın açıkken başını örttüğünü anlatır. Ona bunu sorar, o da bir adamı sakatlamanın Allah'ın yasakladığı şeye aykırı olmadığını söyler. Bundan sonra köle, eşlerine girmesine izin verilmezdi. {cite:muruj-al-dhahab p.610}

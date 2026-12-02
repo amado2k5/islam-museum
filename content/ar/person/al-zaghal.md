@@ -1,12 +1,14 @@
 ---
 id: person/al-zaghal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-zaghal.md}
 ---
-## موجز
-أبو عبد الله محمد بن سعد، المعروف بالزغل، أخو السلطان أبي الحسن في غرناطة. {cite:nafh-tib-maqqari p.518}
+## نظرة عامة
+أبو عبد الله محمد بن سعد، المعروف بالزغال، شقيق السلطان أبو الحسن في غرناطة. {cite:nafh-tib-maqqari p.518}
 
-كان بمالقة يوم وقعة النصارى عندها. ويذكر المقري أنه قُتل منهم نحو ثلاثة آلاف وأُسر نحو ألفين، منهم نحو ثلاثين من الأكابر. {cite:nafh-tib-maqqari p.518}
+## في مالقة
+كان في مالقة يوم معركة المسيحيين هناك. يقول المقري إن حوالي ثلاثة آلاف منهم قتلوا وأسر حوالي ألفين، من بينهم حوالي ثلاثين شخصية بارزة. {cite:nafh-tib-maqqari p.518}
 
-ثم تعذر أمر أخيه بالصرع وذهاب بصره، فقدّمه أخوه وخلع له نفسه. فاستقل بالملك بعده، بينما بقي ابن أخيه أبو عبد الله في أسر العدو. {cite:nafh-tib-maqqari p.519}
+وعندما أصبحت علاقة أخيه صعبة، بسبب فقدانه بصره ومعاناته، قدمه أخوه وسلم له المملكة. ثم سيطر على المملكة وحده، بينما بقي ابن أخيه أبو عبد الله في أسر العدو. {cite:nafh-tib-maqqari p.519}

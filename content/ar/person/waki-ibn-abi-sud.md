@@ -1,17 +1,17 @@
 ---
 id: person/waki-ibn-abi-sud
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/waki-ibn-abi-sud.md}
 ---
-
-## موجز
-وكيع بن أبي سود التميمي، ذكره البلاذري في فتوح البلدان. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+الوكي بن أبي سعود التميمي، ذكره البلذوري في فتوح البلدان {cite:futuh-buldan-maarif-1407}.
 
 ## في البصرة
-يروي البلاذري أنه كتب إلى عدي بن أرطاة حين استشار أهل البصرة في حفر نهر. قال له إن لم يحفر لهم نهراً فلا البصرة لهم بدار. {cite:futuh-buldan-maarif-1407}
+يروي البلذوري أنه كتب إلى عدي بن ارتات عندما استشار أهل البصرة حول حفر نهر. قال له إنه إذا لم يحفر لهم نهرا، فلن تكون البصرة موطنا لهم {cite:futuh-buldan-maarif-1407}.
 
 ## في خراسان
-كان على بني تميم بخراسان فعزله عنهم قتيبة. ويذكر الكتاب أنه حين قتل قتيبة بني الأهثم قال إنه لن يصلي لرباً لم يغضب لهم، ويحكي أن الصلاة فاتته. {cite:futuh-buldan-maarif-1407}
+كان فوق بني تميم في خراسان، وأبعدته قطيبة عنهم. يذكر الكتاب أنه عندما قتل قطيبة بني الأثم، قال إنه لن يصلي لوردا لا يغضب من أجلهم، وأن الصلاة لم تغضبه {cite:futuh-buldan-maarif-1407}.
 
-هذه رواية البلاذري، وتحتاج إلى مصدر إضافي لتحديد معناها وسياقها.
+هذه تقارير البلضوري، وتحتاج إلى مصدر إضافي لتحديد معناها وسياقها.

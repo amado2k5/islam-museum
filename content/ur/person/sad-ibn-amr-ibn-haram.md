@@ -2,12 +2,13 @@
 id: person/sad-ibn-amr-ibn-haram
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sad-ibn-amr-ibn-haram.md}
 ---
-## خلاصہ
-سعد بن عمرو بن حرام انصاری کو عمار بن یاسر نے، جو عمر کے کوفہ کے عامل تھے، انبار سے آگے کے علاقے میں ایک لشکر کے ساتھ بھیجا، جیسا کہ بلاذری بیان کرتے ہیں {cite:futuh-buldan-maarif-1407 p.246}.
+## جائزہ
+سعد بن عمرو بن حرام الانصاری کو عمار بن یاسر، گورنر کوفہ، نے عمر کے پاس بھیجا تھا، جو ایک فوج کی قیادت میں انبار کے پیچھے علاقوں پر حملہ کرنے کے لیے تھا، البلدھوری کے مطابق {cite:futuh-buldan-maarif-1407 p.246}.
 
-## ہیت
-فرات کے قلعوں کے باشندے ہیت تک آئے اور امان مانگی، تو انہوں نے انہیں امان دی، اور اہلِ ہیت کے گرجا کا آدھا حصہ ان کے لیے مستثنیٰ رکھا {cite:futuh-buldan-maarif-1407 p.246}. دیکھیے [[event/conquest-of-hit|ہیت کی فتح]].
+## پھونک مارو
+فرات کے قلعوں کے لوگ اس کے پاس ہٹ تک آئے، محفوظ گزرگاہ کی درخواست کی، اور اس نے انہیں یہ اجازت دی۔ ہٹ کے لوگوں کو اپنی چرچ کا آدھا حصہ چھوڑنے سے مستثنیٰ قرار دیا گیا {cite:futuh-buldan-maarif-1407 p.246}. دیکھیں [[event/conquest-of-hit|ہٹ پر حملہ]].
 
-کہا گیا ہے کہ ان سے پہلے مذلاج بن عمرو السلمی یہاں تھے، جنہوں نے اس کی فتح کا انتظام کیا اور حدیثہ شہر آباد کیا {cite:futuh-buldan-maarif-1407 p.246}.
+یہ بھی کہا جاتا ہے کہ مدلج ابن عمرو السلیمی ان سے پہلے وہاں موجود تھے، اور انہوں نے حدیث کے عرصہ پر قبضہ کیا اور اسے تعمیر کیا {cite:futuh-buldan-maarif-1407 p.246}.

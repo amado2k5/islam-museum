@@ -1,14 +1,16 @@
 ---
 id: person/abd-al-rauf-al-manawi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abd-al-rauf-al-manawi.md}
 ---
-## موجز
-عالم شافعي قاهري مشارك في أنواع من العلوم؛ أخذ عن علي بن غانم المقدسي وحمدان الفقيه ومحمد البكري، وعنه سليمان البابلي وعلي الأجهوري. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
 
-## مصنفاته
-من تصانيفه «التيسير» في شرح الجامع الصغير، و«فيض القدير»، و«تيسير الوقوف على غوامض أحكام الوقوف»، و«شرح التحرير» في فروع الفقه الشافعي، و«الإتحافات السنية بالأحاديث القدسية». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
+## نظرة عامة
+عالم شفعي من القاهرة، ملم بعدة تخصصات. درس على يد علي بن غانم المقدسي، حمدان الفقيه، ومحمد البكري، ودرس تحت إشراف سليمان البابلي وعلي الأجوري. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
 
-## تمييز
-هو غير شرف الدين المناوي صاحب الترجمة السابقة في الموسوعة.
+## الأعمال
+تشمل أعماله التيسير ⁦(تفسير على جامع الصغير)⁩، فيض القادر، تيسير الوقوف على تفاصيل قواعد الأسس الدينية، تفسيرا على التحرير على الشريعة الشافعية، وفتح السنية على الأحاديث المباركة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5160}
+
+## التميز
+هو ليس شرف الدين المناوي، الذي له مدخله الخاص.

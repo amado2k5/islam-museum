@@ -2,14 +2,15 @@
 id: person/sulayman-ibn-tarkhan-al-taymi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sahih-sira-umari-ulum-hikam-1994 PDF pp. 56", note: "section added to earlier prose" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sulayman-ibn-tarkhan-al-taymi.md}
 ---
-## خلاصہ
-ابو المعتمر سلیمان بن طرخان تیمی، بصرہ کے محدث تھے۔ انہوں نے صحابی انس بن مالک اور کئی تابعین سے روایت کیا۔ {cite:mawsuat-a3lam-ulama-adaba}
+## جائزہ
+ابو المتمر سلیمان بن ترخان التمیمی، جو بصرہ کے روایتی تھے۔ انہوں نے ساتھی انس بن ملک اور کئی خلیفوں سے روایت کی {cite:mawsuat-a3lam-ulama-adaba}.
 
-موسوعہ اعلام العلماء والادباء کے مطابق وہ ہجری 46 ⁦(عیسوی 666)⁩ میں پیدا ہوئے اور ہجری 143 ⁦(عیسوی 760)⁩ میں فوت ہوئے۔ {cite:mawsuat-a3lam-ulama-adaba}
+## تاریخیں
+وہ 46 ہجری ⁦(666 عیسوی)⁩ میں پیدا ہوئے اور 143 ہجری ⁦(760 عیسوی)⁩ میں وفات پا گئے، جیسا کہ انسائیکلوپیڈیا آف اسکالرز اینڈ جنریشنز میں بیان ہے۔ {cite:mawsuat-a3lam-ulama-adaba}.
 
-## العمری کی «السیرۃ النبویۃ الصحیحہ» میں
-[[person/akram-diya-al-umari|اکرم ضیاء العمری]] انہیں سیرت نگاری کے پیش روؤں میں ذکر کرتے ہیں: سلیمان بن طرخان تیمی ⁦(وفات 143ھ)⁩ «تابعین میں سے ثقہ محدث»، جو جرح و تعدیل کے علما میں شمار ہوتے ہیں، اور جن کی کتاب «السیرۃ الصحیحہ» ایک حصے کے سوا مفقود ہے؛ ابن حجر نے ان کی سیرت دیکھی تھی۔ {cite:sahih-sira-umari-ulum-hikam-1994 p.56}
+## العمری کی کتاب The Authentic Prophetic Biography میں
+[[person/akram-diya-al-umari|اکرم ضیاء العمری]] انہیں سوانح نگاری کے پیش روؤں میں شامل کیا گیا ہے: سلیمان ابن ترخان التمی ⁦(وفات 143 ہجری)⁩، جو "خلفاء کے معتبر حدیث عالم" تھے، راویوں کے ناقدین میں شمار ہوتے ہیں اور کتاب *مستند سوانح حیات* کے مصنف تھے، جو انہوں نے سوائے ایک حصے کے کھو دی؛ ابن حجر نے ان کی سوانح عمری دیکھی۔ {cite:sahih-sira-umari-ulum-hikam-1994 p.56}
 

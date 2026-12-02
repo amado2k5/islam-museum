@@ -1,17 +1,19 @@
 ---
 id: person/ibn-kullab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-kullab.md}
 ---
-## موجز
-عبد الله بن محمد بن كلاب القطان، يصفه ابن النديم بأنه من بابية الحشوية. كانت له مناظرات مع عباد بن سليمان. {cite:fihrist-ibn-al-nadim p.255-256}
+
+## نظرة عامة
+عبد الله بن محمد بن كلاب القطان، الذي وصفه ابن النديم بأنه أحد البابيين بين الحشوية. أجرى مناظرات مع عباد بن سليمان. {cite:fihrist-ibn-al-nadim p.255-256}
 
 ## قوله ونقد عباد
-كان يقول إن كلام الله هو الله. وكان عباد يقول إنه نصراني بهذا القول. {cite:fihrist-ibn-al-nadim p.255-256}
+كان يقول إن كلمة الله هي الله. قال عباد إنه بهذا القول كان مسيحيا. {cite:fihrist-ibn-al-nadim p.255-256}
 
-## خبر فثيون
-يروي ابن النديم عن أبي العباس البغوي أنهم دخلوا على فثيون النصراني في دار الروم، فسأله عن ابن كلاب، فقال إنه كان يجيئه ويجلس إلى زاوية فيها، وأنه أخذ هذا القول. {cite:fihrist-ibn-al-nadim p.255-256}
+## رواية فتحيون
+يروي ابن النديم من أبو العباس البغاوي أن الناس كانوا يدخلون إلى فتحيون المسيحي في بيت الرومان، وأنه سألهم عن. قال إن ابن الكلاب كان يأتي إليه ويجلس في زاوية هناك، وأنه أخذ هذا القول منه. {cite:fihrist-ibn-al-nadim p.255-256}
 
 ## كتبه
-له كتاب الصفات، وكتاب خلق الأفعال، وكتاب الرد على المعتزلة. {cite:fihrist-ibn-al-nadim p.255-256}
+كتب *السفات* ⁦(الصفات)⁩، و*خلق الأفعال*، و*الرضعاء المعتزلة* ⁦(دحض المعتزلة)⁩. {cite:fihrist-ibn-al-nadim p.255-256}

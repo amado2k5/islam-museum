@@ -1,13 +1,14 @@
 ---
 id: place/ganja
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/ganja.md}
 ---
-## موجز
-كنجة مدينة عظيمة، وهي قصبة بلاد أران، وأهل الأدب يسمونها جنزة. {cite:mujam-al-buldan-sader-1995 4 p.482}
+## نظرة عامة
+يصف ياقوت كانجا بأنها مدينة عظيمة وعاصمة أرض أران؛ وكان رجال الأدب يسمونها جانزا. {cite:mujam-al-buldan-sader-1995 4 p.482}
 
-## في معجم البلدان لياقوت
-ينص ياقوت على أن كنجة قصبة بلاد أران، ويذكر أن أهل الأدب يسمونها «جنزة» بالجيم والنون والزاي. {cite:mujam-al-buldan-sader-1995 4 p.482} ويفرّق بينها وبين كنجة أخرى من نواحي لرستان بين خوزستان وأصبهان. {cite:mujam-al-buldan-sader-1995 4 p.482}
+## مدخل ياقوت
+يدعي ياقوت أن كانجا كانت المدينة الرئيسية في أران وأن العلماء أطلقوا عليها اسم جانزا، مع الحروف ج و ن و ز. {cite:mujam-al-buldan-sader-1995 4 p.482} يميزها عن كانجا أخرى تقع في منطقة لوستان، بين خوزستان وأصفهان. {cite:mujam-al-buldan-sader-1995 4 p.482}
 
-المدخل قصير، ولا يذكر ياقوت فيه تاريخ المدينة. وتحديدها بالمدينة الحديثة في أذربيجان هو تحديد السجل نفسه، لا نص ياقوت.
+المقال موجز ولا يعيد تتبع تاريخ المدينة. التعريف بالمدينة الحديثة أذربيجان هو فرضية خاصة بالمؤلف، وليس لياقت.

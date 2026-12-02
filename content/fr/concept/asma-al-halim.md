@@ -2,18 +2,15 @@
 id: concept/asma-al-halim
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/asma-al-halim.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/concept/asma-al-halim.md}
 ---
-## Vue d’ensemble
-al-Halim — Le Longanime. C’est le nom numéro 32 dans l’énumération des plus beaux noms de Dieu du hadith d’Abu Hurayra chez al-Tirmidhi {cite:jami-al-tirmidhi} ; Ibn Qayyim al-Jawziyya a consacré un chapitre de Jala' al-Afham à l’explication de ces noms {cite:jala-afham-ibn-qayyim}.
+
+## Résumé
+Le Narrateur : Celui qui ne hâte pas la punition des pécheurs mais leur accorde la miséricorde. C'est le 32e nom de la liste des Très Belles Noms d'Allah mentionnés dans le hadith d'Abou Huraira à Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah consacre un chapitre à expliquer ces noms afin de clarifier la compréhension {cite:jala-afham-ibn-qayyim}.
 
 ## Dans le Coran
-Le nom apparaît dans le Coran, notamment en : [[passage/quran-11-87|11:87]].
+Ce nom apparaît dans des versets, notamment : [[passage/quran-11-87|11:87]].
 
-## Dans la Sunna
-Abu Hurayra rapporte : « Dieu a quatre-vingt-dix-neuf noms — cent moins un ; celui qui les énumère entre au Paradis » {cite:sahih-muslim}.
+## Par an
+Il est narré dans le hadith d'Abu Huraira : « En effet, Allah a quatre-vingt-dix-neuf noms, cent sauf un ; quiconque les mentionnera entrera au Paradis. » {cite:sahih-muslim}.

@@ -2,15 +2,15 @@
 id: concept/al-arsh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/al-arsh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/al-arsh.md}
 ---
 
-## Ringkasan
+## Ikhtisar
 
-Takhta dalam ajaran Islam adalah ciptaan terbesar. Imam Al-Tahawi menyatakan dalam teksnya bahwa "Takhta dan Takhta itu nyata, dan mereka independen dari Takhta dan segala sesuatu di bawahnya" {cite:aqida-tahawiyya}.
+Dalam doktrin Islam, Takhta (Takhta) adalah ciptaan terbesar. Teks Tahawi mengatakan: "Takhta dan Takhta itu nyata, dan Tuhan tidak membutuhkan Takhta atau apa pun yang ada di bawahnya." {cite:aqida-tahawiyya}.
 
-Takhta disebutkan dalam Al-Qur'an pada tempat kenaikan dan ketinggian, dan kitab-kitab iman membahas atribut dan penegasannya dalam apa yang diyakini Ahl al-Sunnah.
+Al-Qur'an menyebutkan Takhta dalam kaitannya dengan pengangkatan dan transendensi ilahi. Praktik doktrinal menegaskan keberadaannya di antara kepercayaan Sunni.
 
-## Dalam konteks yang tak terlihat
-Makhluk terbesar dan atapnya; Yang Maha Penyayang menegakkan dirinya dengan cara yang pantas, tanpa syarat atau perbandingan.
+## Di Dunia Tak Terlihat
+Takhta adalah makhluk terbesar dan menguasainya. Yang Penyayang ditetapkan di atasnya dengan cara yang sesuai untuk-Nya, tanpa menjelaskan bagaimana atau mengaitkan kemiripan dengan Dia.

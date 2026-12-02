@@ -1,11 +1,12 @@
 ---
 id: place/sabzevar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/place/sabzevar.md}
 ---
 ## موجز
-سبزوار مدينة في محافظة خراسان رضوي في إيران. {cite:idai-gazetteer 2733406}
+سبزوار هي مدينة في محافظة خراسان رضوي، إيران. {cite:idai-gazetteer 2733406}
 
 ## في فهرس المعهد الألماني للآثار
-يدرج فهرس iDAI.gazetteer التابع للمعهد الألماني للآثار هذا الموضع برقم 2733406 باسمه المفضل «Sabzevar»، ويصنفه موضعًا آهلًا، وأصله في التسلسل الإداري «Chorāsān-e Razavi (Ostan)». ومن أسمائه المسجلة «Sabzawār» و«سبزوار» بالفارسية و«Sabzevar» بالإنجليزية. ويربطه برقم 118063 في GeoNames. {cite:idai-gazetteer 2733406}
+يدرج فهرس iDAI.gazetteer الصادر عن المعهد الألماني للآثار هذا المكان بالرقم 2733406 في اسمه المختار، "سبزفار"، مما يصنفه كمكان مناسب، وأصله في التسلسل الإداري هو "تشوراسان رضوي ⁦(أستان)⁩". من بين أسماؤه المدرجة "سبزوار" و"سبزوار" بالفارسية، وكذلك "سبزوار" بالإنجليزية. يربطه هذا المكان بالرقم 118063 في GeoNames. {cite:idai-gazetteer 2733406}

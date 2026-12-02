@@ -2,17 +2,17 @@
 id: person/sahib-ibn-abbad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/sahib-ibn-abbad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/sahib-ibn-abbad.md}
 ---
-## Ringkasan
-Sahabat Ismail ibn Abbad al-Talqani, wazir keluarga Buyid dan pemilik kas terkenal tersebut. {cite:kashf-zunun-furqan p.527-528}
+## Ikhtisar
+Sahabat Ismail ibn Abbad al-Talaqani, menteri Buyid dan pemilik perpustakaan terkenal {cite:kashf-zunun-furqan p.527-528}.
 
-## perbendaharaan
-Penulis 'Kashf al-Zunun' mengutip bahwa perpustakaannya berisi seratus tujuh belas ribu buku. Dilaporkan dari Ibn Khallikan bahwa ia biasa membawa tiga puluh kalimat dari buku-buku sastra, dan ketika ia mencapai 'Al-Aghani,' ia membuangnya. {cite:kashf-zunun-furqan p.527-528}
+## Perpustakaannya
+Penulis Kashf al-Zun mengutip pernyataannya bahwa perpustakaannya berisi seratus tujuh belas ribu buku. Ibn Khallikan juga menyebutkan bahwa ia biasa bepergian dengan tiga puluh buku sastra, dan setelah memperoleh Kitab Nyanyian, ia tidak lagi membutuhkan istirahat {cite:kashf-zunun-furqan p.527-528}.
 
 ## Karya-karyanya
-Data [[work/akhbar-al-wuzara-sahib|mengaitkan berita para menteri kepadanya]]. {cite:kashf-zunun-furqan p.527-528}
+Catatan dikaitkan dengan dirinya [[work/akhbar-al-wuzara-sahib|Berita Kementerian]] {cite:kashf-zunun-furqan p.527-528}.
 
 ## Catatan untuk Peneliti
-- Angka-angka tersebut dikutip dari novel. Sumber tambahan diperlukan.
+- Angka-angka dikutip dari laporan. Entri tersebut memerlukan sumber tambahan.

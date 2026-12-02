@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/brookes-gardens-of-paradise-1987, pp. 141-147"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/brookes-gardens-of-paradise-1987, pp. 141-147"
 ---
 ## تعریف
 چادر مغل باغ میں دو چبوتروں کو جوڑنے والی پتھر کی ڈھلوان ہے جس پر پانی تیزی سے بہتا ہے؛ اس کی سطح نقش یا ابھار سے کھردری کی جاتی ہے تاکہ پانی کی لہریں اور چمک بڑھیں۔ مسلسل آبشاروں کے ساتھ یہ کشمیر کے سیڑھی دار باغوں کی سطحوں کو جوڑنے کا ایک ذریعہ تھی۔ {cite:brookes-gardens-of-paradise-1987 p.141}

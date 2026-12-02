@@ -2,14 +2,13 @@
 id: person/al-aghab-ibn-salim
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-aghab-ibn-salim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-aghab-ibn-salim.md}
 ---
+## Ikhtisar
+Al-Aghlab ibn Sulaym berasal dari Marw al-Rawd, yang berasal dari Khurasan bersama pendukung Abbasiyah, menurut al-Baldari. Al-Hadi menunjuknya sebagai pemimpin Maroko. {cite:futuh-buldan-maarif-1407 p.326}
 
-## Ringkasan
-Al-Aghlab ibn Salim berasal dari Marw al-Rudh, dan delegasi dari Khurasan membawa wajib militer menurut al-Baladhuri. Al-Hadi menunjuknya ke Maroko. {cite:futuh-buldan-maarif-1407 p.326}
+## Pembunuhan
+Ia dikepung oleh Horaith, dari tentara perbatasan Tunisia, di Kairouan. Ia keluar untuk melawannya. Ia terkena panah dalam pertempuran dan tewas saat rekan-rekannya tidak menyadari lukanya, sehingga ia dijuluki "Uglab yang menjadi syahid." {cite:futuh-buldan-maarif-1407 p.326}
 
-## Pembunuhannya
-Ia dikepung oleh Harish dari Jund al-Thaghr dari Tunis di Kairouan, yang pergi melawannya. Ia terkena panah dalam pertempuran dan tewas, dan rekan-rekannya tidak mengetahui nasibnya, sehingga ia dijuluki 'Al-Aghlab si Martir.' {cite:futuh-buldan-maarif-1407 p.326}
-
-Ia meninggal di provinsi al-Hadi, sekitar tahun 786 M, dan perpindahan ini diturunkan. Untuk detail: [[event/death-of-al-aghab|pembunuhan Al-Aghlab]].
+Kematiannya terjadi selama pemerintahan al-Hadi sekitar tahun 786 M; Sejarah Gregorian diturunkan. Untuk detailnya, lihat [[event/death-of-al-aghab|Membunuh Penghuni]].

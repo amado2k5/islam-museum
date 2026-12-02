@@ -1,18 +1,19 @@
 ---
 id: concept/asma-al-wadud
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/asma-al-wadud.md}
 ---
 
-## موجز
-الودود: المحب لعباده الصالحين المحبوب لهم. وهو الاسم رقم 47 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+## نظرة عامة
+الودود — الأكثر محبة. وهو رقم الاسم 47 في تعداد أجمل أسماء الله في حديث أبو هريرة في الترمذي {cite:jami-al-tirmidhi}; خصص ابن قيم الجوزية فصلا من جلاء الأفهام لشرح هذه الأسماء {cite:jala-afham-ibn-qayyim}.
 
 ## في القرآن
-ورد الاسم في آيات، منها: [[passage/quran-85-14|85:14]].
+الاسم موجود في القرآن، ومن بينها: [[passage/quran-85-14|85:14]].
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+يذكر أبو هرييرة: "الله له تسعة وتسعون اسما — مئة أقل من واحد؛ ومن يعددها يدخل الجنة" {cite:sahih-muslim}.
 
 ## في حياة الناس
-ومن الصالحين: عُرفت رابعة العدوية بأدعيتها في محبة الله وحده، فصارت في التراث مثال العبد الذي أحب ربه أصدق حب. {cite:khulasat-al-siyar}
+من بين الصالحين: تذكر ربيعة العدوية لصلواتها المحبة لله وحده، لتصبح في التقليد شخصية الخادم الذي يحب ربه بصدق. {cite:khulasat-al-siyar}

@@ -1,18 +1,18 @@
 ---
 id: object/al-uzza
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/object/al-uzza.md}
 ---
-
 ## موجز
-العزى الصنم الذي اتخذه العرب ب[[place/wadi-nakhla|وادي نخلة]] بعد مناة واللات، وهي مع [[object/manat|مناة]] و[[object/al-lat|اللات]] أكبر أوثانهم في عرض الرحيق المختوم {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
+العزا هو التمثال الذي اعتاده العرب [[place/wadi-nakhla|وادي نخلة]] بعد منات والله. مع [[object/manat|مانات]] و [[object/al-lat|اللط]]، كان من أعظم أصنامهم في رواية الرحيق المختوم {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
-## في ترتيب الأصنام
-من أقدم أصنامهم مناة، ثم اتخذوا اللات في الطائف، ثم اتخذوا العزى بوادي نخلة، هذه الثلاث أكبر أوثانهم، ثم كثر الشرك وكثرت الأوثان في كل بقعة من الحجاز {cite:mubarakpuri-raheeq p.35}. مراسم عبادتها في [[concept/ibadat-al-asnam-jahiliyya|عبادة الأصنام في الجاهلية]].
+## على ترتيب التماثيل
+ومن أقدم أصنامهم كانت منات. ثم استولوا على اللات في الطائف، ثم استولوا على العزا في وادي نخلى. هؤلاء الثلاثة كانوا أعظم أصنامهم. ثم تكاثرت الشرك، وتضاعفت الأصنام في كل جزء من الحجاز {cite:mubarakpuri-raheeq p.35}. تغطي طقوس عبادته ب [[concept/ibadat-al-asnam-jahiliyya|عبادة الأصنام في الجاهلية]].
 
 ## ما لم يُذكر هنا
-تعظيم قريش للعزى وبعث خالد بن الوليد لهدمها بعد الفتح في مداخلها.
+تبجيل قريش للعزا، وإرسال خالد بن الوليد بعد الفتح لهدمها عند مداخلها.
 
-## للزوار الصغار
-العزى صنم في وادٍ بين مكة والطائف، كانت قريش تعظمه حتى هُدم بعد فتح مكة.
+## للزوار الشباب
+العزا هو تمثال في واد بين مكة والطائف. كان القريش يبجلها حتى تم هدمه بعد فتح مكة.

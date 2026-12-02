@@ -2,10 +2,12 @@
 id: person/ibn-al-nahhas-al-dimashqi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-al-nahhas-al-dimashqi.md}
 ---
-## خلاصہ
-محیی الدین احمد بن ابراہیم بن النحاس دمشقی شافعی۔ ابن العماد «شذرات الذہب» میں بیان کرتے ہیں کہ انہوں نے جہاد پر «مصارع العشاق» نامی ایک مفصل کتاب لکھی جسے خود مختصر کیا، اور ان کی «تنبيه الغافلين عن أعمال الجاهلين» بھی ہے جو واقعات اور بدعات کے بارے میں ہے۔ {cite:shadharat-dhahab p. 113-114}
+
+## جائزہ
+محی الدین احمد بن ابراہیم بن النحاس الدمشقی الشافعی ہیں۔ ابن عماد نے *شذرۃ الظہب* میں کہا کہ انہوں نے مقدس جنگ پر ایک مختصر کتاب لکھی جس کا عنوان ہے *عاشقوں کے معاملات*، جسے انہوں نے خود مختصر کیا۔ انہوں نے *تنبیح الغفلین من امل الجاہلین* بھی لکھی جو واقعات اور جدتوں کے بارے میں ہے۔ {cite:shadharat-dhahab p. 113-114}
 
 ## وفات
-[[place/dimyat|دمیاط]] پر فرنگیوں کے حملے کے وقت وہ شہر کے کچھ لوگوں کے ساتھ نکلے، تو ایک بڑی لڑائی ہوئی جس میں وہ 814 ہجری میں قتل ہوئے۔ میلادی تاریخ میں تبدیلی اخذ شدہ ہے۔ {cite:shadharat-dhahab p. 113-114}
+مارے گئے [[place/dimyat|دمیاطہ]] جب فرانکوں نے اس پر حملہ کیا۔ وہ اس کے لوگوں کے ایک گروہ کے ساتھ گیا، ایک عظیم جنگ لڑی، اور 814 ہجری میں مارا گیا۔ وہ گریگورین کیلنڈر کی طرف لوٹتا ہے۔ {cite:shadharat-dhahab p. 113-114}

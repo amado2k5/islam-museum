@@ -2,12 +2,13 @@
 id: place/akka
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/akka.md}
 ---
-## موجز
-عکا شام کے ساحل پر جند اردن میں واقع ایک شہر ہے۔ ابن اثیر اسے ساحل کے شہروں کی ماں اور صلیبی جنگوں کے دور میں اسلام کا ناقابلِ تسخیر قلعہ کہتے ہیں۔ {cite:kamil-ibn-al-athir p. 149}
+## جائزہ
+عکا ⁦(عکہ)⁩: لیوانٹ کے ساحل پر، اردن کے علاقے میں واقع ایک شہر۔ ابن الاثیر اسے ساحلی سرحدوں کی ماں اور صلیبی جنگوں کے دور میں اسلام کا ناقابل شکست قلعہ قرار دیتے ہیں۔ {cite:kamil-ibn-al-athir p. 149}
 
 ## فتح اور محاصرہ
-اسے [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین یوسف بن ایوب]] نے حطین کی جنگ کے بعد سنہ 583ھ میں بدھ کے دن فتح کیا۔ {cite:kamil-ibn-al-athir p. 149}
+[[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین یوسف ابن ایوب]] اس نے اسے 583 ہجری میں حطین کی جنگ کے بعد بدھ کے دن فتح کیا۔ {cite:kamil-ibn-al-athir p. 149}
 
-پھر فرنگیوں نے دو سال اس کا محاصرہ کیا، اور جمعہ کے دن 17 جمادی الآخرہ 587ھ کو اس پر قبضہ کر لیا۔ ابن اثیر بیان کرتے ہیں کہ انہوں نے وہاں مسلمان قیدیوں کو منگل کے دن 27 رجب کو قتل کیا۔ {cite:kamil-ibn-al-athir p. 205-207}
+پھر فرانکوں نے اسے دو سال تک محاصرے میں رکھا اور جمعہ، سترہویں جمادہ الآخرہ، سال 587 ہجری کو اس پر قبضہ کر لیا۔ ابن الاثیر ذکر کرتا ہے کہ انہوں نے وہاں مسلم قیدیوں کو منگل، ستائیس رجب کو قتل کیا۔ {cite:kamil-ibn-al-athir p. 205-207}

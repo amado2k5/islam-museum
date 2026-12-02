@@ -2,16 +2,17 @@
 id: person/al-harith-ibn-khalid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-harith-ibn-khalid.md}
 ---
 ## خلاصہ
-بنو تیم بن مرہ کے صحابی، جنھوں نے اپنی بیوی ریطہ کے ساتھ حبشہ ہجرت کی اور دونوں کشتیوں میں پہنچے۔ {cite:ibn-hisham-saqqa 4/5}
+بنو تیم ابن مرہ کا ساتھی؛ وہ اپنی بیوی ریتا کے ساتھ حبشہ ہجرت کر گیا اور دونوں جہازوں پر پہنچا۔ {cite:ibn-hisham-saqqa 4/5}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انھیں بنو تیم میں سے ذکر کیا، اور ان کے ساتھ ان کی بیوی ریطہ بنت الحارث بن جبیلہ تھیں۔ {cite:ibn-hisham-saqqa 4/5} اور انھوں نے ہلاک ہونے والے بیٹوں میں ان کے بیٹے موسیٰ بن الحارث بن خالد بن صخر بن عامر کا نام لیا۔ {cite:ibn-hisham-saqqa 4/10}
+ابن اسحاق نے انہیں بنی تیم میں ذکر کیا ہے، ان کی بیوی ریتا بنت الحارث ابن جبیلہ کے ساتھ۔ {cite:ibn-hisham-saqqa 4/5} ان کے بیٹے موسیٰ بن الحارث بن خالد بن صخر بن عامر ان بچوں میں شامل تھے جو فوت ہوئے۔ {cite:ibn-hisham-saqqa 4/10}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا نسب [[group/banu-tahm|بنو تیم بن مرہ]] سے ہے۔ {cite:ibn-hisham-saqqa 4/5}
+ابن اسحاق کے مطابق، وہ [[group/banu-tahm|بنی تیم بن مری]] {cite:ibn-hisham-saqqa 4/5}
 
-## ماخذ کی نوعیت اور تحفظات
-- کتاب میں تضاد ہے: ص5 میں ریطہ کے بارے میں لکھا ہے کہ وہ «حبشہ کی سرزمین میں ہلاک ہوئیں»، اور ص11 میں ہے کہ وہ «راستے میں ہلاک ہوئیں»؛ دیکھیے ریطہ۔
+## ماخذ اور نرسنگ نوٹس
+- کتاب میں ایک تضاد ہے: صفحہ 5 پر لکھا ہے کہ رائتا "حبشہ کی سرزمین میں ہلاک ہو گیا"، اور صفحہ 11 پر لکھا ہے کہ وہ "راستے میں مر گیا"؛ دیکھیں رائتا۔

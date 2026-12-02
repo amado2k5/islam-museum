@@ -1,15 +1,16 @@
 ---
 id: person/khunays-ibn-khalid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/khunays-ibn-khalid.md}
 ---
 
 ## موجز
-صحابي من [[group/khuzaa|خزاعة]] يكنى أبا صخر وحليف بني منقذ؛ كان في خيل [[person/khalid-ibn-al-walid|خالد بن الوليد]] يوم فتح مكة، واستُشهد ب[[place/al-khandama|الخندمة]] مع [[person/kurz-ibn-jabir-al-fihri|كرز بن جابر الفهري]] {cite:ibn-hisham-saqqa 4/50}.
+رفيق ل [[group/khuzaa|خزعة]] مع الكونية أبو صخر، حليف بني منقيد؛ كان في سلاح الفرسان [[person/khalid-ibn-al-walid|خالد بن الوليد]] في اليوم الذي غزت فيه مكة، واستشهدت في [[place/al-khandama|الخندمة]] مع [[person/kurz-ibn-jabir-al-fihri|كورز بن جابر الفهري]] {cite:ibn-hisham-saqqa 4/50}.
 
 ## استشهاده
-شذّ خنيس وكرز عن الجادة فسلكا مسلكًا واجه فيه المقاتلين بأسفل مكة عند الخندمة، فأصيب خنيس فقُتل، ودافع عنه كرز حتى قُتل دونه {cite:ibn-hisham-saqqa 4/50}.
+انحرف خنيس وكرز عن الطريق وسلكوا طريقا حيث التقوا بالمقاتلين في أسفل مكة بجانب الخاندمة؛ ضرب خونيس وقتل، ودافع عنه كورز حتى قتل هو أيضا {cite:ibn-hisham-saqqa 4/50}.
 
-## للزوار الصغار
-صحابي من قبيلة خزاعة استشهد مع رفيقه كرز في معركة الخندمة صبيحة يوم فتح مكة.
+## للزوار الشباب
+رفيق قبيلة خوزعة الذي استشهد مع رفيق كورز في معركة الخندمة صباح فتح مكة.

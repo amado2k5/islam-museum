@@ -2,14 +2,14 @@
 id: person/uzun-hasan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/uzun-hasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/uzun-hasan.md}
 ---
-## Vue d'ensemble
-Uzun Hasan — Hasan Beg né 'Ali Beg né Qara Yuluk — souverain des deux Iraks, l'Azerbaïdjan et Diyar Bakr. {cite:shadharat-dhahab p. 335}
+## Résumé
+Uzun Hasan, Hassan Bey bin Ali Bey bin Qara Buluk, souverains d'Irak, d'Azerbaïdjan et de Diyarbakir. {cite:shadharat-dhahab p. 335}
 
 ## Sa mort
-Il mourut à Jumada II ou Rajab 882. {cite:shadharat-dhahab p. 335}
+Il mourut à Jumada al-Akhirah ou Rajab en l'an huit cent quatre-vingt-deux. {cite:shadharat-dhahab p. 335}
 
-## À al-Salabi
-Al-Salabi rapporte que [[person/mehmed-ii|Mehmed II]] le vainquit — « un seigneur qui ne respecta aucun pacte et soutint les ennemis ottomans de toute confession » — et que parmi les nombreux captifs tombés entre les mains du sultan, il exclut les érudits et les hommes de savant, tels que le juge Muhammad al-Sharihi, qu'il honora vivement {cite:dawlat-uthmaniyya-salabi p. 139}.
+## À Al-Salabi
+Al-Sallabi a mentionné que [[person/mehmed-ii|Muhammad le Conquérant]] il l'a vaincu lorsqu'il « n'était pas lié par des traités et soutenait les ennemis ottomans quelle que soit leur secte », et lorsque de nombreux captifs tombèrent entre les mains du conquérant, des érudits comme Hakim Muhammad Al-Shurayhi l'exclurent, lui accordant la plus haute distinction {cite:dawlat-uthmaniyya-salabi p. 139}.

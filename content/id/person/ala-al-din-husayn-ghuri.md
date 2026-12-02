@@ -2,14 +2,16 @@
 id: person/ala-al-din-husayn-ghuri
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ala-al-din-husayn-ghuri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/ala-al-din-husayn-ghuri.md}
 ---
-## Ringkasan
-Ala al-Din al-Husayn ibn Husayn, Raja Ghor, dijuluki 'Jahansuz,' adalah salah satu [[polity/ghurid-dynasty|penguasa dinasti Ghurid]]. Raja Ghor setelah kematian saudaranya [[person/suri-ibn-husayn-ghuri|, Shury]]. {cite:tarikh-ibn-khaldun-ibar}
+## Ikhtisar
+Ala al-Din al-Husayn ibn al-Husayn, raja Ghor, dijuluki "Jahansuz," salah satu penguasa [[polity/ghurid-dynasty|Negara Bagian Al-Ghuri]]. Ia merebut kerajaan Gor atas nama saudaranya [[person/suri-ibn-husayn-ghuri|Shura]] Pembunuhan. {cite:tarikh-ibn-khaldun-ibar}
 
-Ia merebut Pegunungan Ghor dan kota Birozkuh, serta menyampaikan khotbah di sana kepada Sultan Sanjar. Ia kemudian berbaris ke Ghazni pada tahun 547 H, di mana ia memerintah dan membakarnya sebagai balas dendam atas saudara-saudaranya yang telah dibunuh oleh Bahram Shah. {cite:tarikh-ibn-khaldun-ibar}
+## Penaklukannya
+Ia merebut pegunungan Ghor dan kota Birozkuh, dan menyampaikan khotbah di sana kepada Sultan Sinjar. Ia kemudian berbaris menuju Ghazni pada tahun 547 H, merebutnya, dan membakarnya sebagai balas dendam atas dua saudaranya yang telah dibunuh oleh Bahram Shah. {cite:tarikh-ibn-khaldun-ibar}
 
-Ia memerintah Balkh dan melawan Sultan Sanjar, merebut Sanjar, lalu menggulingkan dan mengembalikannya ke Birozkuh. {cite:tarikh-ibn-khaldun-ibar}
+Ia menangkap Balkh dan bertarung langsung melawan Sultan Sanjar; Sanjar menangkapnya, lalu memakaikan krim dan mengembalikannya ke Birozkuh. {cite:tarikh-ibn-khaldun-ibar}
 
-Keponakannya Ghiyath al-Din dan Shihab al-Din memberontak dan melawannya hingga ia dikalahkan, mendudukkannya di atas takhta, dan mengambil alih kendalinya. Ia meninggal pada tahun 556 H, sehingga Ghiyath al-Din mengambil alih. {cite:tarikh-ibn-khaldun-ibar}
+## Akhir Hidupnya
+Keponakannya, Ghiyath al-Din dan Shihab al-Din, memberontak dan melawannya hingga ia dikalahkan. Mereka menempatkannya di tahta lalu merebut kekuasaan atas dirinya. Ia meninggal pada tahun 556 H, dan Ghiyath al-Din mengambil alih kekuasaan. {cite:tarikh-ibn-khaldun-ibar}

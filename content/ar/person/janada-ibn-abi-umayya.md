@@ -1,13 +1,15 @@
 ---
 id: person/janada-ibn-abi-umayya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/janada-ibn-abi-umayya.md}
 ---
-## موجز
-جنادة بن أبي أمية الأزدي، ذكره البلاذري فيمن رُوي عنهم الحديث. لقي أبا بكر وعمر ومعاذ بن جبل، ومات سنة 80هـ. {cite:futuh-buldan-maarif-1407 p. 330}
 
-## الفتوح
-بعثه معاوية إلى رودس ففتحها عنوة سنة 53هـ وأنزلها قوماً من المسلمين. ثم فتح أرواد سنة 54هـ، وغزا إقريطش. فلما مات معاوية كتب إليه يزيد يأمره بهدم حصن رودس والعودة. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+جندة بن أبي أمية الأزدي، الذي ذكره البلذوري بين من نقلت أحاديثهم. التقى بأبو بكر وعمر ومعاذ بن جبل، وتوفي في عام 80 هجرة. {cite:futuh-buldan-maarif-1407 p. 330}
 
-انظر [[event/conquest-of-rhodes|فتح رودس]] و[[event/conquest-of-arwad|فتح أرواد]] و[[event/conquest-of-iqritish|غزو إقريطش]].
+## الفتوحات
+أرسله معاوية إلى رودس، التي اقتحمها في عام 53 من الهجرة واستوطن مع مجموعة من المسلمين. ثم استولى على عرواد في سنة 54 من الهجرة ونهب كريت. عندما مات معاوي، كتب له يزيد يأمره بهدم قلعة رودس والعودة. {cite:futuh-buldan-maarif-1407}
+
+انظر [[event/conquest-of-rhodes|غزو رودس]], [[event/conquest-of-arwad|غزو أرواد]] y [[event/conquest-of-iqritish|التوغل في كريت]].

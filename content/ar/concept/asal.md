@@ -1,14 +1,15 @@
 ---
 id: concept/asal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/asal.md}
 ---
 ## موجز
-العسل في اللغة لعاب النحل، جعله الله شفاء للناس، والعرب تسمي كل ما يُستلذ عسلاً {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+في المعجم، العسل هو لعاب النحلة، الذي خلقه الله كعلاج للناس؛ يستخدم العرب الكلمة لأي شيء يعثر عليه حلوا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
 
-## التداوي بالعسل
-يجوز التداوي بالعسل، وقال جمهور العلماء إن في العسل شفاء للناس، وذلك في آية النحل {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603}.
+## العسل كدواء
+استخدام العسل كدواء مجاز، ويقرأ معظم العلماء الآية القرآنية على أنها تقول إن العسل يحتوي على الشفاء {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603}.
 
 ## زكاة العسل
-ذهب الحنفية والحنابلة إلى وجوب العشر في العسل، واشترط الحنفية أن يكون النحل في أرض العشر {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11604}. وذهب المالكية والشافعية إلى أنه لا زكاة في العسل {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}. ويرى الحنابلة والزهري أن نصابه عشرة أفراق، وأبو حنيفة يوجب العشر في قليله وكثيره {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}.
+يرى الحنفيون والحنبليون أن العسل مستحق عشر العشور؛ أما الحنفية فيشترط أن يكون النحل على أرض العشور {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11604}. المالكيون والشافعيون يرون أن العسل لا يحمل زكاة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}. الحنبليون والزهريون يحددون عتبة العشرة فرق؛ أبو حنيفة تطلب عشر من أي مبلغ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}.

@@ -1,15 +1,16 @@
 ---
 id: place/biqa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/biqa.md}
 ---
-## موجز
-البقاع أرض واسعة بين بعلبك وحمص ودمشق، يذكرها ياقوت في معجم البلدان باسم بقاع كلب. {cite:mujam-al-buldan-sader-1995 1 p.470}
+## نظرة عامة
+البقاع هي الأرض الواسعة بين بعلبك وحمص ودمشق التي وصفها يعقوب في مجمع البلدان تحت اسم بقاع كلب. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
 ## في معجم البلدان
-يشرح ياقوت الاسم بأن البقاع جمع بقعة، ويقول إن موضعا يقال له بقاع كلب قريب من دمشق، وهو أرض واسعة بين بعلبك وحمص ودمشق فيها قرى كثيرة ومياه غزيرة نميرة. {cite:mujam-al-buldan-sader-1995 1 p.470}
+يشرح يعقوب الاسم كجمع لكلمة بقعة، وهي قطعة من الأرض، ويقول إن مكانا يدعى بيقاع كلب يقع بالقرب من دمشق: أرض واسعة بين بعلبك، حمص ودمشق بها العديد من القرى ومياه حلوة وفيرة. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
-ويذكر أن أكثر شرب هذه الضياع من عين تخرج من جبل، يقال لها عين الجر. ويقول إن بالبقاع هذه قبر إلياس النبي، وهذا قول ياقوت في الموضع. {cite:mujam-al-buldan-sader-1995 1 p.470}
+يقول إن معظم مياه الشرب في هذه العقارات تأتي من ينبوع ينبع من جبل يدعى عين الجر، وأن قبر النبي إلياس ⁦(إيليا)⁩ موجود في هذا البقاعي، وهو بيان يعود لياقت نفسه. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
-ولم يذكر ياقوت في هذا المقال تاريخا ولا تفصيلا عمرانيا، وإنما حدّد الموضع ومياهه ومزاره. {cite:mujam-al-buldan-sader-1995 1 p.470}
+المدخل لا يذكر تواريخ ولا تفاصيل عن الاستيطان؛ يحدد المكان ومياهه وضريحه. {cite:mujam-al-buldan-sader-1995 1 p.470}

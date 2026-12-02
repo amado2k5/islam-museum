@@ -1,12 +1,13 @@
 ---
 id: concept/al-ard
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/al-ard.md}
 ---
 
-## موجز
-العرض مشهد من مشاهد يوم القيامة: عرض الخلائق على الله عز وجل للحساب والجزاء، قال تعالى: «وقفوهم إنهم مسؤولون» [[passage/quran-37-24|آية الإيقاف]] {cite:tafsir-ibn-kathir}.
+## نظرة عامة
+الظهور هو مشهد اليوم الذي تقدم فيه المخلوقات لله لتروي أفعالها وتتلقى أجرها. [[passage/quran-37-24|آية الحكم]] يشير إلى حكمهم في انتظار الاستجواب {cite:tafsir-ibn-kathir}.
 
 ## في النصوص
-يصف القرآن عرضهم صفًّا: في عرض الخلق على ربهم صفًّا وعودتهم كما خلقهم أول مرة [[passage/quran-18-48|آية العرض صفا]]. وفي الحديث أن الله يقف العباد بين يديه حتى يلجمهم العرق، ويأتي عرقهم إلى آذانهم {cite:sahih-muslim} {cite:sahih-al-bukhari}.
+في [[passage/quran-18-48|بيت الظهور في الصفوف]]، يصورهم القرآن في صفوف أمام ربهم، يعودون إليه كما خلقهم أولا. في الحديث، يجعل الله الخدم يقفون أمامه حتى يصل العرق إلى أفواههم ويصل إلى آذانهم {cite:sahih-muslim} {cite:sahih-al-bukhari}.

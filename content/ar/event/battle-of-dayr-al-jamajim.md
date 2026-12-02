@@ -1,11 +1,12 @@
 ---
 id: event/battle-of-dayr-al-jamajim
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-dayr-al-jamajim.md}
 ---
-## موجز
-وقعة دير الجماجم جرت بين الحجاج وعبد الرحمن بن محمد بن الأشعث. أوردها الطبري في سنة ٨٢هـ، وذكر أن بعضهم جعلها في سنة ٨٣هـ. {cite:tabari-tarikh-abu-al-fadl j.6 p.346} وذكر ترتيب الصفوف يومها. {cite:tabari-tarikh-abu-al-fadl j.6 p.349}
+## نظرة عامة
+دارت معركة دير الجماعة بين الحجاج وعبد الرحمن بن محمد بن الأشعث. يضعها الطبري في عام 82 ه، ويقول إن البعض يضعها في 83 ه. {cite:tabari-tarikh-abu-al-fadl j.6 p.346} يصف ترتيب خطوط المعركة في ذلك اليوم. {cite:tabari-tarikh-abu-al-fadl j.6 p.349}
 
 ## رواية المسعودي
-يذكر المسعودي أن الحجاج وابن الأشعث التقيا بدير الجماجم، وكانت بينهم نيف وثمانون وقعة تفانى فيها خلق كثير سنة ٨٢هـ. وكانت الدائرة على ابن الأشعث، فمضى حتى بلغ ملوك الهند، ولم يزل الحجاج يحتال في قتله حتى قُتل وأُتي برأسه. {cite:muruj-al-dhahab p.123}
+يقول المسعودي إن الحجاج وابن العشاث التقيا في دير الجماعة. وقعت بينهما حوالي ثمانين معركة قتل فيها عدد كبير منهم، في عام 82 ه. ذهبت الأفضلية لابن العشث، واستمر حتى وصل إلى ملوك الهند. استمر الحجاج في التخطيط لقتله حتى قتل، وأحضر رأسه إلى الحجاج. {cite:muruj-al-dhahab p.123}

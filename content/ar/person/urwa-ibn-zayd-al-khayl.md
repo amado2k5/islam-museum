@@ -1,14 +1,15 @@
 ---
 id: person/urwa-ibn-zayd-al-khayl
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/urwa-ibn-zayd-al-khayl.md}
 ---
-## موجز
-عروة بن زيد الخيل الطائي قائد ذكره البلاذري في فتوح العراق وبلاد الري {cite:futuh-buldan-maarif-1407 p.351-352}.
+## نظرة عامة
+عروة بن زيد الخييل الطائي، قائد ذكره البلذوري في رواياته عن فتح العراق وأراضي ري {cite:futuh-buldan-maarif-1407 p.351-352}.
 
 ## في العراق
-وجهه أبو عبيد إلى الزوابي، فصالح دهقانها على مثل صلح باروسما. وقاتل يوم الجسر قتالاً شديداً، قال البلاذري إنه عدل قتال جماعة. وكتب المثنى معه إلى عمر بالخبر {cite:futuh-buldan-maarif-1407 p.351-352}.
+أرسله أبو عبيد إلى الظوابي، وأبرم السلام مع صاحب الأرض بنفس شروط سلام بروشمة. قاتل بشراسة في يوم الجسر، ويقول البلاذري إنه كان مساويا لمواجهة مجموعة من الرجال. كتب المثنى إلى عمر بالخبر برفقته {cite:futuh-buldan-maarif-1407 p.351-352}.
 
-## في الري
-بعثه عمر بأمر عمار إلى الري ودستبا في ثمانية آلاف بعد شهرين من نهاوند، فظهر على جموع الديلم وأهل الري. ثم خلف أخاه حنظلة وقدم على عمر بالبشارة، فسماه «البشير» {cite:futuh-buldan-maarif-1407 p.351-352}.
+## في راي
+أرسله عمر بأمر من عمار إلى راي ودستابا مع ثمانية آلاف رجل، بعد شهرين من نهاوند. انتصر على جيوش الديلام وأهل راي. ثم ترك أخاه هندلا مكانه وجاء إلى عمر بالبشارة السارة، فسماه عمر "حامل البشارة" {cite:futuh-buldan-maarif-1407 p.351-352}.

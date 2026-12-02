@@ -2,11 +2,11 @@
 id: place/new-york-city
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/new-york-city.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/new-york-city.md}
 ---
-## Visión general
-La ciudad de Nueva York es una ciudad de los Estados Unidos. {cite:idai-gazetteer 2090485}
+## Resumen
+Nueva York es una ciudad de Estados Unidos. {cite:idai-gazetteer 2090485}
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán enumera este lugar con el n.º 2090485 y el nombre preferido «New York», clasificado como lugar poblado; su superior en la jerarquía es «United States of America». Entre los nombres que registra figuran «NYC» (inglés), «New York» (francés) y «Novum Eboracum» (latín). Vincula el lugar con GeoNames n.º 5128581 y con el lugar n.º 1839 de Arachne. {cite:idai-gazetteer 2090485}
+El índice iDAI.gazetteer del Instituto Arqueológico Alemán enumera este lugar con 2090485 número bajo su nombre elegido, "New York", lo que lo clasifica como el lugar adecuado, y su origen en la jerarquía administrativa es "Estados Unidos de América". Entre sus nombres listados se encuentran "NYC" en inglés, "New York" en francés y "Novum Eboracum" en latín. El sitio lo asocia con el número 5128581 en GeoNames y con el número 1839 en Arachne. {cite:idai-gazetteer 2090485}

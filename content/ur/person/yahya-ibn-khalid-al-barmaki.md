@@ -2,11 +2,13 @@
 id: person/yahya-ibn-khalid-al-barmaki
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yahya-ibn-khalid-al-barmaki.md}
 ---
-## خلاصہ
-یحییٰ بن خالد برمکی ہارون الرشید کے وزیر تھے۔ وہ [[person/khalid-ibn-barmak|خالد بن برمک]] کے بیٹے اور [[group/barmakids|برامکہ]] خاندان کے فرد تھے۔ {cite:tarikh-dawla-abbasiyya-taqqush}
+## جائزہ
+یحییٰ بن خالد البرمکی، وزیر رشید، بیٹے [[person/khalid-ibn-barmak|خالد بن برمک]] اور ایک [[group/barmakids|پاراماکڈز]] {cite:tarikh-dawla-abbasiyya-taqqush}.
 
-مسعودی کے بیان کے مطابق جب رشید بحرِ قلزم کو بحرِ روم سے ملانے کا ارادہ کر رہا تھا تو یحییٰ نے اسے خبردار کیا کہ رومی حرمین سے لوگوں کو اچک سکتے ہیں، چنانچہ رشید نے یہ ارادہ ترک کر دیا۔ {cite:muruj-al-dhahab p.558} وہ علم اور بصیرت کے مالک تھے، اور ان کی ایک مجلس تھی جہاں علمِ کلام کے ماہرین اور مختلف آرا و مذاہب کے لوگ جمع ہوتے تھے۔ {cite:muruj-al-dhahab p.357-358}
+## اسے سکھاؤ
+المسعودی بیان کرتے ہیں کہ جب الرشید نے بحیرہ احمر کو بحیرہ روم سے جوڑنا چاہا، تو یحییٰ نے اس کی توجہ اس امکان کی طرف مبذول کرائی کہ بازنطینی دونوں مقدس شہروں کے لوگوں کو قبضے میں لے سکتے ہیں، لیکن الرشید نے ایسا کرنے سے گریز کیا {cite:muruj-al-dhahab p.558}. وہ ایک عالم اور غور و فکر کرنے والے انسان تھے، اور ان کی ایک کونسل تھی جہاں الہیات کے لوگ، رائے عامہ کے رہنما، اور فرقے جمع ہوتے تھے {cite:muruj-al-dhahab p.357-358}.
 
-ابن ندیم کے بیان کے مطابق سیبویہ ان کے ہاں عراق آئے، اور انہوں نے سیبویہ کی ملاقات کسائی اور اخفش سے کرائی۔ انہوں نے ایک شخص کو ہندوستان بھیجا تاکہ وہاں سے دوائیں لائے اور ان کے مذاہب لکھے۔ برامکہ ہندوستان کے علماء اور اطباء کی سرپرستی کرتے تھے۔ {cite:fihrist-ibn-al-nadim p.143} {cite:fihrist-ibn-al-nadim p.484}
+ابن الندیم کا ذکر ہے کہ صفویہ ان کی تلاش میں عراق آئے اور انہوں نے انہیں الکسائی اور الأفخر کے ساتھ جمع کیا۔ انہوں نے ایک شخص کو ہندوستان بھیجا تاکہ وہ منشیات لے کر آئے اور ان کے مذاہب لکھیں، اور برمکیوں نے ہندوستانی علماء اور ڈاکٹروں کا خیال رکھا {cite:fihrist-ibn-al-nadim p.143} {cite:fihrist-ibn-al-nadim p.484}.

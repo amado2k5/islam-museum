@@ -1,13 +1,14 @@
 ---
 id: work/lumat-al-itiqad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/lumat-al-itiqad.md}
 ---
-## موجز
-رسالة موجزة في عقيدة أهل السنة على مذهب السلف، ألفها موفق الدين [[person/ibn-qudama-al-maqdisi|ابن قدامة المقدسي]] الحنبلي. {cite:lumat-al-itiqad}
+## نظرة عامة
+رسالة قصيرة عن عقيدة أهل السنة وفقا لطريق المسلمين الأوائل، كتبها موفق الدين [[person/ibn-qudama-al-maqdisi|ابن قيمة المقدسي]]، الهانبالي. {cite:lumat-al-itiqad}
 
-## بناء الرسالة
-تبدأ بصفات الله وكلامه ورؤية المؤمنين له، ثم تمر بالقدر والإيمان، والإيمان بما أخبر به النبي من الإسراء والمعراج وأشراط الساعة والقبر والبعث والحوض والصراط والشفاعة. {cite:lumat-al-itiqad}
+## كيف يتم بناء الرسالة
+يبدأ بصفات الله، وخطابه، ورؤية الله من قبل المؤمنين. ثم ينتقل إلى القدر والإيمان؛ إلى الإيمان بما رواه النبي عن رحلة الليل والصعود، وعلامات الساعة، والقبر، والقيامة، والحوض، والجسر، والشفاعت. {cite:lumat-al-itiqad}
 
-ثم تذكر ختم النبوة بمحمد، وترتيب الخلفاء، والعشرة المبشرين بالجنة، والتكفير، والطاعة للحكام، ومحبة الصحابة، وتنتهي بهجران أهل البدع. {cite:lumat-al-itiqad}
+ثم يذكر ختم النبوة في محمد، وترتيب الخلفاء، والعشرة الموعودين بالجنة، والحنيمة، والطاعة للحكام، ومحبة الصحابة، وينتهي بتجنب أهل الابتكار. {cite:lumat-al-itiqad}

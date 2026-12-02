@@ -2,10 +2,11 @@
 id: person/yazid-ibn-abd-al-madan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yazid-ibn-abd-al-madan.md}
 ---
-## خلاصہ
-یزید بن عبد المدان [[group/banu-al-harith-ibn-kab|بنو الحارث بن کعب]] کے اس وفد میں شامل تھے جو 10 ہجری میں نبی کے پاس آیا۔ انھوں نے چوتھی بار نبی کو جواب دیتے ہوئے کہا کہ ہم وہ لوگ ہیں جو روکے جانے پر آگے بڑھتے ہیں۔ اور انھوں نے نبی سے کہا: ہم نے نہ آپ کی تعریف کی اور نہ خالد کی، ہم نے تو اس اللہ کی حمد کی جس نے آپ کے ذریعے ہمیں ہدایت دی۔ {cite:ibn-hisham-saqqa}
+## جائزہ
+یزید بن عبدالمدن، وفد سے [[group/banu-al-harith-ibn-kab|بنو الحارث ابن کعب]] وہ جو 10 ہجری میں نبی کے پاس آیا۔ وہی ہے جس نے چوتھی بار نبی کو جواب دیا، کہا: "ہم ہی ہیں جو آگے بڑھتے ہیں جب وہ دباؤ ڈالیں۔" انہوں نے کہا: "ہم نہ آپ کی تعریف کرتے ہیں اور نہ خالد کی حمد کرتے ہیں؛ ہم نے اللہ کی تعریف کی ہے جس نے ہمیں تیرے ذریعے رہنمائی کی۔" {cite:ibn-hisham-saqqa}.
 
-## اسلام
-سیرت کے مطابق وہ اپنی قوم کے ساتھ 10 ہجری میں خالد کے ہاتھ پر مسلمان ہوئے اور اپنے وفد کے ساتھ آئے ⁦(ابن ہشام ص240)⁩۔ وہ [[event/mission-of-khalid-to-banu-al-harith|بنو الحارث کی طرف خالد کی مہم]] میں بھی مذکور ہیں۔ {cite:ibn-hisham-saqqa p.240}
+## ان کا اسلام
+سوانح حیات میں ذکر ہے کہ انہوں نے خالد کے ہاتھوں 10 ہجری میں اپنے لوگوں کے ساتھ اسلام قبول کیا اور ان کے وفد میں شامل ہوئے ⁦(ابن ہشام، ص 240)⁩۔ ان میں سے ذکر ہے [[event/mission-of-khalid-to-banu-al-harith|خالد کا مشن بنی الحارث]] {cite:ibn-hisham-saqqa p.240}.

@@ -2,13 +2,14 @@
 id: person/muslim-ibn-uqba-al-murri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muslim-ibn-uqba-al-murri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/muslim-ibn-uqba-al-murri.md}
 ---
-## Özet
-Müslüman bin Uqbah el-Marri, Yezid'in ordusunun Medine'ye komutanıydı. Yazid, el-Mes'udi'ye {cite:muruj-al-dhahab p.67-69} göre kendisine 'Musarifan' derdi.
 
-## El-Masoudi'de
-El-Mes'udi, şehrin yağmalanmasından korktuğunu, halkını öldürdüğünü ve Yezid'e köle olarak bağlılık yemini ettiğini anlatır. Buraya 'Tanna' adını verdi. Halk ona bağlılık yemini etti, sadece Ali ibn el-Hüseyin ve Ali ibn Abdullah ibn al-Abbas {cite:muruj-al-dhahab p.67-69}.
+## Genel Bakış
+Müslim bin Uqbah el-Murari, Medine'ye karşı Yezid'in ordusunun komutanıydı. El-Maksudi'ye göre Yezid kendini "israfçı" olarak tanımladı. {cite:muruj-al-dhahab p.67-69}
 
-Daha sonra Mekke'ye yürüdü ve 64 Hicri yılında, el-Hüseyin bin Numayr'ın {cite:muruj-al-dhahab p.67-69} yerine geçerek Kadid'de öldü.
+## El-Mesudi'de
+El-Mes'udi, eski şehri terörize ettiğini, yağmaladığını, halkını öldürdüğünü ve onların Yazid'e köle olmaları şartıyla itaat ettiğini anlatır. Şehri "pis" olarak tanımlamıştır. Şehri Ali bin Hüseyin ve Ali ibn Abdullah ibn el-Abbas hariç insanlar yaratmıştır. {cite:muruj-al-dhahab p.67-69}
+
+Daha sonra Mekke'ye gitti ve 64 Hicri'de El-Kadir'de öldü; yerine El-Hüseyin bin Numayr'ı atadı. {cite:muruj-al-dhahab p.67-69}

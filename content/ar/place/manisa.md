@@ -1,11 +1,12 @@
 ---
 id: place/manisa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/manisa.md}
 ---
-## موجز
-مانيسا موضع مسجل في الفهرس الألماني. ولم يظهر له ذكر في الجزأين الأولين من معجم البلدان لياقوت، فتقتصر هذه الصفحة على ما سجله فهرس المعهد الألماني للآثار.
+## نظرة عامة
+مانيسا مكان مسجل في السجل الألماني. لم يظهر في أول مجلدين من مجمع البلدان لياقت، لذا تحافظ هذه الصفحة على ما يسجله iDAI.gazetteer.
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2283121 واسمه المفضل «Manisa»، ويصنفه مكانًا آهلًا، وأبوه في التسلسل «Manisa (Provinz)» وهو وحدة إدارية. ومن أسمائه المسجلة «Magnesia ad Sipylum»، «Saruhan» و«Manissa». ويربطه بمعرّفات خارجية هي: جيونيمز 304827 وأراكني 1208019. {cite:idai-gazetteer 2283121}
+يدرج موقع iDAI.gazetteer هذا المكان تحت رقم 2283121 مع الاسم المفضل «مانيسا»، ويصنف كمكان مأهول؛ والاسم الأم في التسلسل الهرمي هو «مانيسا ⁦(بروفينز)⁩» ⁦(وحدة إدارية)⁩. من بين أسمائها المسجلة «ماجنيزيا أد سيبيلوم»، «ساروهان» و«مانيسا». يربط المكان بأسماء الجيونيمز رقم 304827 وأراكني رقم 1208019. {cite:idai-gazetteer 2283121}

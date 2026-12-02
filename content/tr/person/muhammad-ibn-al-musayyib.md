@@ -2,12 +2,12 @@
 id: person/muhammad-ibn-al-musayyib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-ibn-al-musayyib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/muhammad-ibn-al-musayyib.md}
 ---
-## Özet
-Banu Akil Emiri Ebu el-Derde Muhammed bin Musayyib ibn Rafi' ibn Muqallid. Ebu Tahir ve yoldaşlarını öldürdükten sonra Musul'da hüküm sürdü, oraya yürüdü ve yönetti. {cite:tarikh-ibn-khaldun-ibar}
 
-Baha' al-Dawla, Ebu Ca'fer el-Haccac bin Hurmuz'u gönderdi, o da üstün geldi, böylece halkı ve toplanan Araplar ona doğru yürüdü. Böylece zafer Daylam'a gitti. 386 Hicri yılında (996 M.S. olarak tanımlanır) öldü. Kardeşi Ali hükümdar olarak atandı ve taht kardeşleri el-Muqallid için yerleşti. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Ebu el-Derde Muhammed bin el-Musayyib ibn Rafi' ibn Muqallid, bir prens [[group/banu-uqayl|Bani Aqil]]. Ebu Tahir ve yoldaşlarını öldürdükten sonra Musul'da onların yönetimini kurdu, oraya yürüdü ve şehri ele geçirdi. {cite:tarikh-ibn-khaldun-ibar}
 
-Bkz: [[group/banu-uqayl|Banu Aqil]].
+## Musul
+Baha' al-Dawla, Abu Ja'far al-Hajcaj ibn Hurmuz'u gönderdi ve o da onları yendi. Muhammed, halkı ve yanında toplanan Araplarla birlikte ona karşı yürüdü ve zafer Daylam'a gitti. 386 Hicri'de (M.S. 996, dönüşümün geleneklerine göre) öldü ve yerine kardeşi Ali geçti; ta ki kardeşleri el-Muqallid için yönetim tamamlanana kadar. {cite:tarikh-ibn-khaldun-ibar}

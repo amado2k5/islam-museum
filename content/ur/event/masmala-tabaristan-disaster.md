@@ -2,12 +2,13 @@
 id: event/masmala-tabaristan-disaster
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/masmala-tabaristan-disaster.md}
 ---
-## خلاصہ
-البلاذری بیان کرتے ہیں کہ معاویہ نے [[person/masmala-ibn-hubayra|مصقلہ بن ہبیرہ]] کو [[place/tabaristan|طبرستان]] کا والی بنایا، تو وہ اور ان کا لشکر ہلاک ہو گئے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدھاری روایت کرتے ہیں کہ معاویہ نے انہیں دیکھا [[person/masmala-ibn-hubayra|مسملہ بن حبیرہ]] اوپر [[place/tabaristan|تبرستان]] اور وہ اور اس کی فوج ہلاک ہو گئے۔ {cite:futuh-buldan-maarif-1407}
 
-## ہلاکت
-ان کے ساتھ دس ہزار لوگ کیے گئے، کہا جاتا ہے بیس ہزار۔ دشمن نے ان کے ساتھ فریب کیا اور انہیں رعب دکھایا یہاں تک کہ وہ ملک کے اندر بہت آگے چلے گئے۔ جب وہ تنگ راستوں سے گزرے تو دشمن نے ان پر راستہ روک لیا اور ان کے سروں پر پتھر لڑھکائے، تو سارا لشکر اور مصقلہ ہلاک ہو گئے۔ لوگوں میں یہ مثل بن گئی: «یہاں تک کہ مصقلہ طبرستان سے واپس آ جائے»۔ {cite:futuh-buldan-maarif-1407}
+## تباہی
+اسے دس ہزار آدمی دیے گئے، یا کہا جاتا ہے کہ بیس ہزار۔ دشمن نے اسے دھوکہ دیا اور اپنی طاقت دکھائی، یہاں تک کہ وہ زمین میں گہرائی تک جا گرا۔ جب وہ گزرگاہیں عبور کر گئے، دشمن نے ان کے پیچھے راستہ اختیار کیا اور ان کے سروں پر پتھر پھینک دیے، اور پوری فوج ماسمالا کے ساتھ ہلاک ہو گئی۔ لوگوں نے بھی یہی کیا: "جب تک وہ مسمالا کو طبرا سے واپس نہ لے آئے۔" {cite:futuh-buldan-maarif-1407}
 
-تاریخ: مزید ماخذ درکار ہے۔
+تاریخ کو ایک اضافی ماخذ کی ضرورت ہے۔

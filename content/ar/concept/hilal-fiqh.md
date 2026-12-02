@@ -1,17 +1,18 @@
 ---
 id: concept/hilal-fiqh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/hilal-fiqh.md}
 ---
 ## موجز
-الهلال في اللغة القمر في حالة خاصة، وفي الاصطلاح ما يُرى من المضيء من القمر أول ليلة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552}
+الهلال بالمعنى المعجمي هو القمر في حالة معينة؛ تقنيا هو أول رؤية للجزء المضيء من القمر في الليلة الأولى. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552}
 
-## الأهلة مواقيت
-جعل الشارع الأهلة مواقيت للناس، تُؤقَّت بها المعاملات القابلة للتأجيل، وتُعرف بها أوقات العبادات كالحج والصوم والفطر، وما يترتب عليه أثر شرعي كالعدة ومدة الرضاع ومدة الإيلاء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553}
+## الهلال كالأضرار
+كان المشرع يحدد أوقات الهلال للناس: التأجيل المعاملات، الطقوس ⁦(الحج، الصيام وكسره)⁩، والأمور ذات الآثار القانونية مثل فترة الانتظار، فترة الرضاعة، وفترة الامتناع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553}
 
-## توقيت العبادات والمعاملات
-لا يُوقَّت للعبادات إلا الشارع، وأما توقيت المعاملات فاتفاقي، ويُحمل الشهر المطلق على الهلالي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
+## العبادة والمعاملات
+فقط المشرع هو من يحدد أوقات العبادة؛ ويتم الاتفاق على مواعيد المعاملات بين الأطراف، ويعتبر الشهر غير المشروط شهرا قمريا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
 
-## كبر الهلال وصغره
-لا يُعوَّل على كبر الهلال أو صغره في تحديد أول الشهر، وإنما هو ابن ليلة الرؤية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
+## حجم الهلال
+حجم الهلال ليس دليلا على بداية الشهر؛ ما يهم هو ليلة الرؤية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}

@@ -1,15 +1,16 @@
 ---
 id: event/death-of-ibrahim
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/death-of-ibrahim.md}
 ---
 
 ## موجز
-توفي [[person/ibrahim-ibn-muhammad|إبراهيم]] بن النبي من [[person/maria-al-qibtiyya|مارية القبطية]] بالمدينة صغيراً في 28 أو 29 شوال سنة 10هـ {cite:mubarakpuri-raheeq ص475}.
+[[person/ibrahim-ibn-muhammad|إبراهيم]]، ابن النبي من قبل [[person/maria-al-qibtiyya|ماريا القبطية]]، توفي في المدينة المبكرة في 28 أو 29 شوال 10 ه {cite:mubarakpuri-raheeq p. 475}.
 
-## خبر الوقعة
-أولدت مارية القبطية للنبي ابنه إبراهيم، فتوفي صغيراً بالمدينة في حياته في 28 أو 29 من شهر شوال سنة 10هـ وفق 27 يناير سنة 632م {cite:mubarakpuri-raheeq ص475}. ووقف النبي على قبره تدمع عيناه وقال: العين تدمع والقلب يحزن ولا نقول إلا ما يرضي ربنا، وإنا بك يا إبراهيم لمحزونون {cite:sahih-al-bukhari}. وكان إبراهيم آخر من مات من أولاده في حياته، فلم يبق له ولد {cite:mubarakpuri-raheeq ص473، 475}.
+## الحساب
+أنجبت ماريا القبطية للنبي ابنه إبراهيم، الذي توفي في الطفولة في المدينة في حياته في 28 أو 29 شوال 10 ه، وهو ما يعادل 27 يناير 632 م {cite:mubarakpuri-raheeq p. 475}. وقف النبي عند قبره ودموع في عينيه وقال: العين تبكي والقلب يحزن، ونحن لا نقول إلا ما يرضي ربنا؛ ونحن حزينون عليك، إبراهيم. {cite:sahih-al-bukhari}. كان إبراهيم آخر أبنائه الذين توفوا في حياته؛ ولم يبق أي طفل له {cite:mubarakpuri-raheeq pp. 473, 475}.
 
-## للزوار الصغار
-مات إبراهيم ابن النبي وهو صغير، فبكى عليه وقال إن العين تدمع والقلب يحزن لكننا لا نقول إلا ما يرضي الله.
+## للزوار الشباب
+إبراهيم، ابن النبي، مات وهو لا يزال صغيرا. بكى عليه وقال إن العين تبكي والقلب يحزن، لكننا نقول فقط ما يرضي الله.

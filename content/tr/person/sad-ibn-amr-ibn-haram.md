@@ -2,13 +2,13 @@
 id: person/sad-ibn-amr-ibn-haram
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sad-ibn-amr-ibn-haram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sad-ibn-amr-ibn-haram.md}
 ---
-## Özet
-Sa'd ibn Amr ibn Haram al-Ansari, Küfe'deki Ömer bin Yasir tarafından Anbar üzerindeki bölgeyi savunmak üzere bir orduyla gönderildi, al-Baladhuri'ye {cite:futuh-buldan-maarif-1407 p.246}.
+## Genel Bakış
+Al-Baldhuri'ye göre, Sa'd ibn Amr ibn Haram al-Ansari, Kufe valisi Ammar bin Yasir tarafından Anbar'ın arkasındaki topraklara saldırmak üzere bir ordu başında Umar'a gönderildi {cite:futuh-buldan-maarif-1407 p.246}.
 
-## Vur
-Fırat kalelerinin halkı ona Het'e kadar geldi ve güvenlik istedi, bu yüzden onları güvence altına aldı ve Het halkını kiliselerinin yarısından muaf tuttu {cite:futuh-buldan-maarif-1407 p.246}. Bkz [[event/conquest-of-hit|. Heit'in fethedilmesi]].
+## Üfle
+Fırat kalelerinin halkı, güvenli geçiş talebinde bulunmak için Hit'e kadar geldi ve o da bunu kabul etti. Hit halkı, kiliselerinin yarısının bırakılmasından muaf tutuldu {cite:futuh-buldan-maarif-1407 p.246}. bak [[event/conquest-of-hit|Hit İstilası]].
 
-Medlaj bin Amr el-Sulami'nin ondan önce olduğu ve burayı fetheden ve hadisi {cite:futuh-buldan-maarif-1407 p.246} inşa eden kişi olduğu söylenir.
+Ayrıca, Mudlij bin Amr el-Süleymi'nin ondan önce orada olduğu ve hadis kulduzunu ele geçirip inşa edenin kendisi olduğu da söylenir {cite:futuh-buldan-maarif-1407 p.246}.

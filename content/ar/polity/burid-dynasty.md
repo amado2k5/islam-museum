@@ -1,16 +1,17 @@
 ---
 id: polity/burid-dynasty
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/burid-dynasty.md}
 ---
-## موجز
-الدولة البورية، دولة الأتابك [[person/tughtakin-zahir-al-din|طغركين]] وبنيه في دمشق. بدأت سنة 497هـ ⁦(1104م)⁩ وانتهت سنة 549هـ ⁦(1154م)⁩ بدخول نور الدين محمود بن زنكي دمشق. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+دولة البوريد، دولة الأتابغ [[person/tughtakin-zahir-al-din|تغتاكين]] وأبناؤه في دمشق. بدأت في عام 497 ه ⁦(1104 م)⁩ وانتهت في 549 ه ⁦(1154 م)⁩، عندما دخل نور الدين محمود بن زنقي دمشق. {cite:tarikh-ibn-khaldun-ibar}
 
-## طغركين
-كان طغركين من موالي تتش. استقل بالملك لما توفي دقاق سنة 497هـ. {cite:tarikh-ibn-khaldun-ibar}
+## تغتاكين
+كان تغتاكين مملوكا من توتوش. أصبح مستقلا في السلطة عندما توفي دقاق في عام 497 ه. {cite:tarikh-ibn-khaldun-ibar}
 
-حارب الفرنج حتى لقي ملوكهم بمرج الصفر سنة 520هـ. وتوفي سنة 522هـ. {cite:tarikh-ibn-khaldun-ibar}
+حارب الفرنجة حتى التقى بملوكهم في مرج السفر عام 520 ه. توفي في 522 ه. {cite:tarikh-ibn-khaldun-ibar}
 
-## بنو بوري
-ملك بعده ابنه تاج الدولة بوري، ثم بنوه. وانقرضت دولتهم حين استولى نور الدين محمود بن زنكي على دمشق سنة 549هـ. {cite:tarikh-ibn-khaldun-ibar}
+## بانو بوري
+حكم ابنه تاج الدولة بوري بعده، ثم حكم أبناؤه. انتهت دولتهم عندما استولى نور الدين محمود بن زنقي على دمشق في عام 549 ه. {cite:tarikh-ibn-khaldun-ibar}

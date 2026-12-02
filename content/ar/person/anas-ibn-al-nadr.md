@@ -1,16 +1,16 @@
 ---
 id: person/anas-ibn-al-nadr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/anas-ibn-al-nadr.md}
 ---
-
-## موجز
-[[person/anas-ibn-al-nadr|أنس بن النضر الأنصاري الخزرجي]] من المقاتلين الثابتين في [[event/battle-of-uhud|غزوة أحد]]، ومن المشهورين بموقفه حين اضطرب المسلمون لخبر مقتل النبي {cite:mubarakpuri-raheeq ص262}.
+## نظرة عامة
+[[person/anas-ibn-al-nadr|أنس بن الناضر الأنصاري الخزرجي]]، أحد المقاتلين الثابتين في [[event/battle-of-uhud|معركة أحد]]، واشتهر بموقفه عندما دخل المسلمون في حالة من الارتباك بسبب خبر قتل النبي. {cite:mubarakpuri-raheeq p.262}
 
 ## موقفه في أحد
-حين انهارت معنويات بعض المسلمين، وقال بعضهم إن النبي قد قُتل، مرّ بهم أنس بن النضر وقد ألقوا بأيديهم، فقال: «ما تصنعون بالحياة بعده؟ قوموا فموتوا على ما مات عليه رسول الله» {cite:mubarakpuri-raheeq ص265}.
+عندما انهار معنويات بعض المسلمين وقال بعضهم إن النبي قد قتل، مر بجانبهم أنس بن النادر وهم قد وضعوا أسلحتهم. قال: "ماذا ستفعلون بالحياة بعده؟ انهضوا وموتوا كما مات رسول الله." {cite:mubarakpuri-raheeq p.265}
 
 ## ملاحظات للباحثين
-- تاريخ وفاته وموضع استشهاده لم يُقرآ بعد في المصادر المحلية؛ لذلك لم تُذكر هنا.
-- الرواية من الرحيق المختوم، وهو يحيل فيها إلى أحاديث البخاري؛ لم نقابلها بعد بنص البخاري نفسه.
+- تاريخ وفاته ومكان استشهاده لم تقرأ بعد في المصادر المحلية، لذا لم يتم تحديدهما هنا.
+- الرواية مأخوذة من "الرخ المختوم"، الذي يشير فيه إلى أحاديث البخاري؛ لم نقارنه بعد بنص البخاري نفسه.

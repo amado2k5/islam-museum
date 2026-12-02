@@ -2,13 +2,13 @@
 id: event/masmala-tabaristan-disaster
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/masmala-tabaristan-disaster.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/masmala-tabaristan-disaster.md}
 ---
-## Özet
-Al-Baladhuri, Muawiya'nın [[person/masmala-ibn-hubayra|Musaqalah ibn Hubayra]] [[place/tabaristan|'yı Tabaristan'a]] atadığını ve kendisinin ordusunun öldüğünü anlatır. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Baldhari, Muawiya'nın onu gördüğünü anlatır [[person/masmala-ibn-hubayra|Masmala bin Hubayra]] Yukarıda [[place/tabaristan|Tabaristan]], ve o ve ordusu hayatını kaybetti. {cite:futuh-buldan-maarif-1407}
 
 ## Yıkım
-On bin ekledi, ya da yirmi bin denir. Düşman neredeyse onu ezdi ve o da topraklara girene kadar hayranlıkla izledi. Boğazları geçtiklerinde düşman onları yakalayıp başlarına taş attı ve tüm ordu ile Musaqalah öldü. Halk onu bir atasözü olarak kullandı: "Tabaristan'dan dönene kadar." {cite:futuh-buldan-maarif-1407}
+Ona on bin asker verildi, ya da denir ki yirmi bin. Düşman onu kandırdı ve güçlerini gösterdi, ta ki toprağa derinlemesine dalana kadar. Geçitleri geçtiklerinde, düşman arkalarından yolu aldı ve taşları başlarının üzerine yuvarladı, tüm ordu Masmala ile birlikte hayatını kaybetti. Halk da aynısını yaptı: "Masmala Tabra'dan dönene kadar." {cite:futuh-buldan-maarif-1407}
 
-Tarih: Ek kaynak gerekiyor.
+Tarih ek bir kaynağa ihtiyaç duyar.

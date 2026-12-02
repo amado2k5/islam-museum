@@ -2,11 +2,15 @@
 id: person/mari-jata
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mari-jata.md}
 ---
-## خلاصہ
-ماری جاطہ [[polity/mali-empire|مالی سلطنت]] کے بانی اور ابن خلدون کے نزدیک مغربی سوڈان کے سب سے بڑے بادشاہ تھے۔ ان کے ہاں «جاطہ» کا مطلب شیر اور «ماری» کا مطلب بادشاہ ہے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-انہوں نے صوصو کے لوگوں پر غلبہ پایا اور ان کے ہاتھ سے غانہ کی قدیم بادشاہت چھین لی۔ یوں ان کی حکومت دریائے نیل سے بحر اوقیانوس تک پھیل گئی۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+میری جاتا، بانی [[polity/mali-empire|مالی سلطنت]] ابن خلدون کے مطابق، جو مغربی سوڈان کے سب سے بڑے بادشاہ تھے۔ ان کی زبان میں "جاتا" کا مطلب شیر ہے، اور "ماری" کا مطلب بادشاہ۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ابن خلدون ان کی وفات کا سال متعین نہیں کرتے۔ بیانات میں دیا گیا تقریبی سال اخذ شدہ ہے، اور اس کے لیے اضافی ماخذ کی ضرورت ہے۔ ان کے بعد حکومت [[person/mansa-musa|منسا موسیٰ]] کے پاس آئی۔
+## ان کی فتوحات
+اس نے سوسو کے لوگوں کو شکست دی اور گھانا کے لوگوں کی سابقہ سلطنت چھین لی۔ اس نے نیل سے لے کر بحر اوقیانوس تک حکومت کی۔ {cite:tarikh-ibn-khaldun-ibar}
+
+## ان کی وفات اور جانشینی
+ابن خلدون نے اپنی وفات کا سال واضح نہیں کیا۔ اعداد و شمار میں جو تقریبا تاریخ دی گئی ہے وہ اخذ کی گئی ہے اور اس کے لیے اضافی ماخذ کی ضرورت ہے۔ اس کے بعد ان کی جگہ اختیار کے طور پر [[person/mansa-musa|مانسا موسیٰ]].

@@ -1,15 +1,16 @@
 ---
 id: person/murara-ibn-al-rabi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/murara-ibn-al-rabi.md}
 ---
 ## موجز
-أحد الثلاثة المخلّفين، من بني عمرو بن عوف، سمّاه كعب بن مالك مع هلال بن أمية حين سأل هل لقي هذا أحد غيره. {cite:ibn-hisham-saqqa 4/175, 178}
+واحد من الثلاثة الذين تركوا خلفهم، لبني عمرو بن عوف؛ يذكره كعب بن مالك مع هلال بن أمية عندما سئل عما إذا كان هناك من واجه هذا المصير. {cite:ibn-hisham-saqqa 4/175, 178}
 
 ## في القصة
-ذُكر اسمه في فاتحة الباب مع كعب وهلال، وتخلف عن غير شك ولا نفاق بحسب ابن إسحاق. {cite:ibn-hisham-saqqa 4/175} وقال كعب إن الناس ذكروا له «رجلين صالحين فيهما أسوة»، وإن صاحبيه استكانا وقعدا في بيتيهما أثناء المقاطعة. {cite:ibn-hisham-saqqa 4/178}
+ذكر اسمه في بداية الفصل مع كعب وهلال؛ بقي خلفه دون شك أو نفاق حسب ابن إسحاق. {cite:ibn-hisham-saqqa 4/175} يقول كعب إن الناس ذكروا له "رجلين صالحين يعدوهما نموذج"، وأن رفيقيه بقيا بخضوع في بيوتهما أثناء المقاطعة. {cite:ibn-hisham-saqqa 4/178}
 
 ## ملاحظات المصدر والتمريض
-- «العمري» نسبة إلى بني عمرو بن عوف، ضُبطت على صورة الصفحة.
-- لا يزيد النص عن الاسم والقبيلة والحال في المقاطعة.
+- "العامري" هو الاسم الذي ينسب إلى بني عمرو بن عوف، كما هو مقروء في صورة الصفحة.
+- النص لا يقول أكثر من الاسم، والقبيلة، وحالته في المقاطعة.

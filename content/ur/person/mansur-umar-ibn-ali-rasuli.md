@@ -2,11 +2,15 @@
 id: person/mansur-umar-ibn-ali-rasuli
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mansur-umar-ibn-ali-rasuli.md}
 ---
-## خلاصہ
-الملک المنصور عمر بن علی بن رسول یمن میں [[polity/rasulid-dynasty|بنو رسول]] کے دوسرے بادشاہ تھے، اور وہ [[person/ali-ibn-rasul|علی بن رسول]] کے بیٹے تھے۔ وہ سنہ 629ھ میں اپنے والد کے بعد تخت پر بیٹھے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ابن خلدون بتاتے ہیں کہ جب ملک کامل سنہ 635ھ میں مصر میں فوت ہوا اور بنو ایوب آپس کے فتنے میں مشغول ہوئے، تو یمن میں ان کی طاقت بڑھ گئی۔ انہوں نے «المنصور» کا لقب اختیار کیا اور وہ خراج بند کر دیا جو وہ مصر کو بھیجا کرتے تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+بادشاہ المنصور عمر بن علی بن رسول، دوسرے [[polity/rasulid-dynasty|بنی رسول]] یمن کے حکمران، اور بیٹے [[person/ali-ibn-rasul|علی بن رسول]]. انہوں نے 629 ہجری میں اپنے والد کی جگہ سنبھالی۔ {cite:tarikh-ibn-khaldun-ibar}
 
-زیدی امام المتوکل احمد بن حسین کو، جب انہوں نے بغاوت کا ارادہ کیا، قلعہ ملا میں محصور کیا گیا۔ پھر ان کے مملوکوں کی ایک جماعت نے ان کے بھتیجے حسن کی ملی بھگت سے ان پر حملہ کر کے سنہ 648ھ میں انہیں قتل کر دیا۔ {cite:tarikh-ibn-khaldun-ibar}
+## حکمت
+ابن خلدون کہتے ہیں کہ جب الکمیل 635 ہجری میں مصر میں فوت ہوا، جب ایوبی اپنے اندرونی تنازعات میں مصروف تھے، تو یمن میں اس کی طاقت بڑھ گئی۔ اس نے المنصور کا لقب اختیار کیا اور مصر کو بھیجی گئی خراج روک دی۔ {cite:tarikh-ibn-khaldun-ibar}
+
+## اس کا اختتام
+زیدی امام احمد بن حسین المتوکل نے مالا کے قلعے کا محاصرہ کیا جب وہ بغاوت کا ارادہ رکھتے تھے۔ پھر مملوکوں کے ایک گروہ نے اس کے بھائیوں، حسن کے بیٹوں کے ساتھ ملی بھگت میں اس کے خلاف بغاوت کی اور 648 ہجری میں اسے قتل کر دیا۔ {cite:tarikh-ibn-khaldun-ibar}

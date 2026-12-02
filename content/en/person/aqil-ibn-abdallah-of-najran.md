@@ -1,11 +1,12 @@
 ---
 id: person/aqil-ibn-abdallah-of-najran
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/aqil-ibn-abdallah-of-najran.md}
 ---
-## Overview
-"Aqil ibn Abdallah" is named among the elders of the people of Najran whom Banu Khuthaym sent to al-Hadi to ask safety for them {cite:sira-hadi-ila-al-haqq p.293}.
+## Summary
+'Aqil ibn Abdullah' was one of the sheikhs of the people of Najran who was sent by Banu Khuthaymah to al-Hadi to seek refuge {cite:sira-hadi-ila-al-haqq p.293}.
 
-## Detail
-Al-Hadi promised them well and cut nothing, and when they asked two days he gave them respite {cite:sira-hadi-ila-al-haqq p.293}. The name reads "Aqil" in the page image; the text gives no lineage, tribe or office beyond that he was an elder of Najran, and nothing more is ascribed to him. See [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|the event]].
+## Details
+Al-Hadi promised beautiful promises but did not set anything for them. They waited for him for two days and he saw them {cite:sira-hadi-ila-al-haqq p.293}. The name 'Aqil' is read as a page image, and the text does not mention his lineage, tribe, or position, except that he was one of the sheikhs of Najran, so nothing else is associated with him. See [[event/the-fight-at-the-lane-gate-and-the-cutting-of-the-palms-of-banu-khuthaym-292|the event]].

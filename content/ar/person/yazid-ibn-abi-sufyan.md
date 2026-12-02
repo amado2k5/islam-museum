@@ -1,13 +1,14 @@
 ---
 id: person/yazid-ibn-abi-sufyan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yazid-ibn-abi-sufyan.md}
 ---
-## موجز
-يزيد بن أبي سفيان بن حرب، أخو [[person/muawiya-ibn-abi-sufyan|معاوية]]، من الصحابة والقادة، وأمير جند دمشق. لما أراد [[person/abu-bakr|أبو بكر]] غزو الشام بعد فراغه من الردة، عزل خالد بن سعيد بن العاص عن لوائه بإشارة [[person/umar-ibn-al-khattab|عمر]] ودفعه إلى يزيد. فسار به ومعاوية يحمله بين يديه، وسلك طريق تبوك. {cite:futuh-buldan-maarif-1407 p.149-150} وهو من المشاركين في [[event/mobilisation-for-syria|التعبئة لفتح الشام]].
+## نظرة عامة
+يزيد بن أبي سفيان بن حرب، شقيق [[person/muawiya-ibn-abi-sufyan|معاوية]]، رفيق وقائد، وأمير جيش دمشق. عندما [[person/abu-bakr|أبو بكر]] أراد غارة على سوريا بعد الانتهاء من الردة، فأزال خالد بن سعيد بن العاص من رايته، بناء على نصيحة [[person/umar-ibn-al-khattab|عمر]]، وسلمها ليزيد. انطلق بها، وكان معاوية يحملها أمامه، وسلك طريق تبوك {cite:futuh-buldan-maarif-1407 p.149-150}. شارك في [[event/mobilisation-for-syria|التعبئة لغزو سوريا]].
 
-## الإمارة
-عند الواقدي ولّاه أبو بكر دمشق من أقاليم الشام الثلاثة. وعند أبي يخنف قال أبو بكر للأمراء: «إن اجتمعتم على قتال فأميركم أبو عبيدة وإلا فيزيد». {cite:futuh-buldan-maarif-1407 p.149-150}
+## القيادة
+وبحسب الوقيدي، عينه أبو بكر فوق دمشق، إحدى المحافظات الثلاث في سوريا. وبحسب أبو مخنف، قال أبو بكر للقادة: "إذا اتحدتم للقتال، فإن قائدكم هو أبو عبيدة؛ وإلا فيزيد" {cite:futuh-buldan-maarif-1407 p.149-150}.
 
-توفي بطاعون عمواس سنة 18هـ تقريباً، وهذا التاريخ مشتق في البيانات. {cite:futuh-buldan-maarif-1407}
+توفي في وباء عامواس حوالي عام 18 ه، وهذا التاريخ مشتق في البيانات {cite:futuh-buldan-maarif-1407}.

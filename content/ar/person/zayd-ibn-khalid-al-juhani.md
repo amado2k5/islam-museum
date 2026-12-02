@@ -1,14 +1,15 @@
 ---
 id: person/zayd-ibn-khalid-al-juhani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/zayd-ibn-khalid-al-juhani.md}
 ---
-## موجز
-زيد بن خالد الجهني، صحابي مختلف في كنيته بين أبي زرعة وأبي عبد الرحمن وأبي طلحة. {cite:ibn-hajar-isaba p.515}
+## نظرة عامة
+زيد بن خالد الجوحني، أحد صحابه المعروفين بأبو زورة، أبو عبد الرحمن وأبو طلحة. {cite:ibn-hajar-isaba p.515}
 
-## روايته ومشاهده
-روى عن النبي وعن عثمان وأبي طلحة وعائشة، وروى عنه ابناه خالد وأبو حرب ومولاه أبو عمرة وعبيد الله بن عبد الله بن عتبة وأبو سلمة وآخرون. وشهد الحديبية، وكان معه لواء جهينة يوم الفتح، وحديثه في الصحيحين وغيرهما. {cite:ibn-hajar-isaba p.515}
+## نشراته وحملاته
+نقل عن النبي ومن عثمان أبو طلحة وعائشة؛ وأبناؤه خالد وأبو حرب، ومحرره أبو عمرة، وعبيد الله بن عبد الله بن عتبة، وأبو سلامة وآخرون نقلوا منه. شهد الحديبية، وحمل راية جحينة يوم الفتح، وحديثه موجود في الصحيحين وأماكن أخرى. {cite:ibn-hajar-isaba p.515}
 
 ## وفاته
-قال ابن البرقي وغيره إنه مات سنة ثمان وسبعين بالمدينة وله خمس وثمانون سنة، وقيل مات سنة ثمان وستين، وقيل مات قبل ذلك في خلافة معاوية بالمدينة. {cite:ibn-hajar-isaba p.515}
+قال ابن البرقي وآخرون إنه توفي عام 78 ه في المدينة عن عمر يناهز خمسة وثمانين؛ وقيل أيضا في عام 68، وقيل إنه توفي في وقت سابق من خلافة معاوية في المدينة. {cite:ibn-hajar-isaba p.515}

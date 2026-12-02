@@ -2,14 +2,15 @@
 id: event/ibn-al-ashath-tabaristan-campaign
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-al-ashath-tabaristan-campaign.md}
 ---
-## خلاصہ
-عبیداللہ بن زیاد نے [[person/muhammad-ibn-al-ashath-al-kindi|محمد بن اشعث بن قیس کندی]] کو [[place/tabaristan|طبرستان]] کا حاکم بنایا۔ یہ بات بلاذری نے بیان کی ہے {cite:futuh-buldan-maarif-1407}۔
+## جائزہ
+عین عبیداللہ بن زیاد [[person/muhammad-ibn-al-ashath-al-kindi|محمد بن الاشعث بن قیس الکندی]] اوپر [[place/tabaristan|تبرستان]]، بیلڈوری کے مطابق۔ {cite:futuh-buldan-maarif-1407}
 
-## واقعہ
-محمد نے وہاں کے لوگوں سے صلح کی اور ان سے معاہدہ کیا۔ پھر جب وہ اندر داخل ہوئے تو لوگوں نے تنگ راستوں پر قبضہ کر لیا اور ان کے بیٹے ابوبکر کو قتل کر دیا۔ محمد بچ نکلے {cite:futuh-buldan-maarif-1407}۔
+## اکاؤنٹ
+محمد نے اس کے لوگوں سے صلح کی اور ان سے معاہدہ کیا۔ پھر انہوں نے اسے اندر جانے کا وقت دیا، اس کے خلاف راستے پر قبضہ کیا، اور اس کے بیٹے ابو بکر کو قتل کر دیا۔ محمد بھاگ گیا۔ {cite:futuh-buldan-maarif-1407}
 
-اس کے بعد بھی مسلمان اس سرحد پر حملے کرتے رہے، مگر دشمن کے علاقے میں گہرائی تک جانے سے محتاط رہتے تھے {cite:futuh-buldan-maarif-1407}۔
+اس کے بعد، مسلمانوں نے ان سرحدوں پر حملے جاری رکھے، دشمن کے علاقے میں گہری دراندازی کے خوف مچاتے ہوئے۔ {cite:futuh-buldan-maarif-1407}
 
-جس والی نے انہیں مقرر کیا وہ [[person/ubayd-allah-ibn-ziyad|عبیداللہ بن زیاد]] تھے۔ تاریخ ڈیٹا میں درج نہیں، اس لیے مزید ماخذ درکار ہے۔
+گورنر جس نے انہیں مقرر کیا وہ تھا [[person/ubayd-allah-ibn-ziyad|عبید اللہ بن زیاد]]. تاریخ ڈیٹا میں ذکر نہیں کی گئی: اضافی ماخذ درکار ہے۔

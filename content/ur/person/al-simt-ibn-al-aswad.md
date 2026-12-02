@@ -2,12 +2,13 @@
 id: person/al-simt-ibn-al-aswad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-simt-ibn-al-aswad.md}
 ---
-## خلاصہ
-السمط بن الاسود الکندی، ابو عبیدہ بن الجراح کے لشکر کے ایک کمانڈر، شام کی فتوحات میں۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+السمت ابن اسود الکندی، ابو عبیدہ ابن جراح کی فوج میں شام کی فتح میں کمانڈر۔ {cite:futuh-buldan-maarif-1407}
 
 ## فتوحات میں
-ابو عبیدہ نے [[event/conquest-of-hims|حمص]] کی فتح کے بعد انھیں وہاں کا والی بنایا، اور کہا گیا ہے کہ والی شرحبیل بن السمط تھے۔ پھر جب قنسرین والوں نے عہد توڑا تو انھیں وہاں بھیجا، انھوں نے ان کا محاصرہ کیا اور [[event/conquest-of-qinnasrin|قنسرین کی فتح]] کی۔ {cite:futuh-buldan-maarif-1407}
+ابو عبیدہ نے انہیں مقرر کیا [[event/conquest-of-hims|حمص]] فتح ہونے کے بعد، اگرچہ کہا جاتا ہے کہ حکمران شرحبیل ابن السمت تھا۔ پھر اس نے اسے قنصرین بھیجا جب وہاں کے لوگوں نے عہد توڑا؛ اس نے انہیں محاصرہ کیا اور اسے لے لیا، [[event/conquest-of-qinnasrin|قنصرین پر حملہ]]. {cite:futuh-buldan-maarif-1407}
 
-عبادہ بن نسی نے عبدالرحمن بن غنم سے روایت کیا کہ وہ قنسرین میں السمط کے ساتھ مرابطہ پر رہے، اور السمط نے جو گائے اور بکریاں ہاتھ آئیں ان میں سے کچھ لوگوں میں تقسیم کیں اور باقی مالِ غنیمت میں رکھ دیں۔ {cite:futuh-buldan-maarif-1407}
+عبادة ابن ناصی نے عبدالرحمن بن غنام سے روایت کی کہ وہ قنصرین کی حفاظت السامت کے ساتھ کرتے تھے، اور السمت نے اپنی کمائی کے مویشی اور بھیڑوں کا حصہ ان میں تقسیم کیا اور باقی مال غنیمت میں رکھ دیا۔ {cite:futuh-buldan-maarif-1407}

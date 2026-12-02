@@ -2,10 +2,13 @@
 id: person/al-husayn-ibn-numayr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-husayn-ibn-numayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-husayn-ibn-numayr.md}
 ---
-## Özet
-El-Hüseyin bin Numayr, Musrif bin Üqbe tarafından Kamid'de öldükten sonra Şam halkının ordusunun başına halef olarak atanan bir Levant komutanıydı. El-Mes'udi, Mekke'ye yürüdüğünü, onu kuşattığını ve dağlardan ve el-Facec'den camiye ve üzerine mancınıklar ve kanolar yerleştirdiğini anlatır. Kabe çöktü ve yapı, 64 Hicri yılında, Rabbi'l-Avvel'den üç gün önce, Yezid'in ölümünden on bir gün önce yandı. {cite:muruj-al-dhahab p.69}
+## Genel Bakış
+El-Hüseyin bin Namir, Kaddid'de öldükten sonra Muşaf bin Ükba tarafından Suriye Halk Ordusu komutanı olarak atanan bir Suriyeli komutandı. {cite:muruj-al-dhahab p.69}
 
-Sayfadaki kaynak listesinde ayrıca Emevi devleti hakkında bir kitap da yer almakta, ancak verilerde neyin alındığı belirtilmemektedir. Bunun için ek bir kaynak gereklidir.
+## Mekke Kuşatması
+El-Mes'udi, Mekke'ye yürüdüğünü, kuşattığını ve dağlardan ve geçitlerden Mescid-i ve Büyük Camii üzerine mancınıklar ve toplar yerleştirdiğini anlatır. Kabe yıkıldı ve yapısı, Yazıd'ın ölümünden on bir gün önce, 64 H Rebi'l-Awwal'ın üçüncüsünde yakıldı. {cite:muruj-al-dhahab p.69}
+
+Bu sayfadaki kaynaklar listesinde Emevi devleti hakkında bir kitap da yer almakta, ancak veriler ondan neyin alındığını netleştirmemektedir. Bunun için ek bir kaynak gereklidir.

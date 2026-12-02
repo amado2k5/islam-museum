@@ -1,12 +1,12 @@
 ---
 id: person/umayya-ibn-abi-al-salt
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umayya-ibn-abi-al-salt.md}
 ---
+## نظرة عامة
+أمية بن أبي السلت الثقفي، الشاعر، الذي كان من بين الذين تحدثوا عن الألوهية قبل الإسلام. يذكره الراحيق المختوم مع قاسم بن سعيدة وزيد بن عمرو، ومن بين الذين اعتقد قريش أن النبي يشبهه في هذا الصدد {cite:muruj-al-dhahab p.240}.
 
-## موجز
-أمية بن أبي الصلت الثقفي الشاعر، وكان من المتكلمين في الألوهية قبل الإسلام؛ يذكره الرحيق المختوم مع قس بن ساعدة وزيد بن عمرو في ما ظنت قريش أن النبي يشبههم فيه. {cite:muruj-al-dhahab p.240}
-
-## في الرحيق المختوم ⁦(ص77)⁩
-ينقل الرحيق المختوم عن محمد الغزالي أن قريشاً حين ترامت إليها أنباء [[event/al-dawa-al-sirriyya|الدعوة السرية]] لم تعرها اهتماماً، ولعلها حسبت محمداً أحد الديّانين الذين يتكلمون في الألوهية وحقوقها كما صنع أمية بن أبي الصلت وقس بن ساعدة وعمرو بن نفيل وأشباههم {cite:mubarakpuri-raheeq p.77} {cite:fiqh-al-sira-al-ghazali p.76}.
+## في الرحيق المختوم ⁦(ص. 77)⁩
+يذكر الرحيق المختوم، من محمد الغزالي، أنه عندما تصل أخبار [[event/al-dawa-al-sirriyya|النداء السري ⁦(الدعوة السريعة)⁩]] وصلوا إلى قريش ولم يعروا الأمر اهتماما. ربما اعتبروا محمد من الأتقاء الذين يتحدثون عن الألوهية وحقوقها، كما فعل أمية بن أبي السلت، قصص بن سعيدة، عمرو بن نفيل وما شابههم {cite:mubarakpuri-raheeq p.77} {cite:fiqh-al-sira-al-ghazali p.76}.

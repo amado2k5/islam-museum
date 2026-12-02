@@ -2,15 +2,15 @@
 id: person/abd-al-masih-ibn-amr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-masih-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abd-al-masih-ibn-amr.md}
 ---
 
-## Özet
-Abd al-Masih ibn Amr ibn Qays ibn Hayyan ibn Buqayla, adı Buqayla al-Harith idi, El-Azd'dan. {cite:futuh-buldan-maarif-1407 p.339}
+## Genel Bakış
+Abd al-Masih ibn Amr ibn Qays ibn Hayyan ibn Baqaila. Baqayla'nın adı Al-Harith'ti. Azd'dandı. {cite:futuh-buldan-maarif-1407 p.339}
 
-## Kafa Karışıklığı Halkı İçin Müzakere
-El-Baladhuri, Halid bin el-Velid'e giderek el-Hirah halkıyla müzakere etmeye gittiğinde yaşlıydı ve aralarında ünlü bir diyalog yaşandı. Yıllık yüz bin ödenmesi konusunda anlaştılar; bu, 12 Hicri yılında Irak'tan Medine'ye getirilen ilk miktardı. {cite:futuh-buldan-maarif-1407 p.339} Bkz. [[event/conquest-of-al-hira|Feth el-Hirah]].
+## Al-Hira halkı adına müzakere etmek
+Al-Baldhuri, el-Hirah halkı adına müzakere etmek üzere Halid bin el-Velid'e gittiğinde yaşlı olduğunu ve aralarında bilinen bir takasın gerçekleştiğini söylüyor. Yılda yüz bin ödemeyi kabul ettiler ve bu, 12 Hicri yılında Irak'tan Medine'ye transfer edilen ilk paraydı. {cite:futuh-buldan-maarif-1407 p.339} bak [[event/conquest-of-al-hira|Karışıklığı açın]].
 
 ## Araştırmacılar İçin Notlar
-- 'Abdülmesih ibn Bakila [[person/abd-al-masih-ibn-buqayla|'nın aynı yazarı]] olabilir ya da tekrarlayıcısı olabilir ; gözden geçirilmelidir.
+- Belki de girişte bahsedilen aynı kişi olabilir. [[person/abd-al-masih-ibn-buqayla|Abdülmesih bin Baqila]], ya da onun bir kopyası olabilir. Bu revizyona ihtiyaç duyuyor.

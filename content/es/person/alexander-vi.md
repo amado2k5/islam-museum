@@ -2,11 +2,11 @@
 id: person/alexander-vi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/alexander-vi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/alexander-vi.md}
 ---
 ## Resumen
-Alejandro VI, papa después de [[person/innocent-viii|Inocencio VIII]], durante el reinado de [[person/bayazid-ii|Bayezid II]] {cite:dawlat-uthmaniyya-salabi p. 164}.
+VIII. De Inocencio [[person/innocent-viii|entonces el papa Alejandro VI]], [[person/bayazid-ii|Bayezid II]] Durante el periodo {cite:dawlat-uthmaniyya-salabi p. 164}.
 
-## La muerte de Cem y la liga
-Al-Salabi relata que el príncipe [[person/jem-sultan|Cem]] pasó a estar bajo la custodia de Alejandro tras la muerte de Inocencio y fue asesinado poco después; las crónicas, como relata el libro más que afirmarlo, acusan a Bayezid II de haberse deshecho de su hermano {cite:dawlat-uthmaniyya-salabi p. 164}. A petición de Venecia, Alejandro VI formó una liga de Francia y España contra los otomanos tras la caída de Lepanto {cite:dawlat-uthmaniyya-salabi p. 173}.
+## La muerte ha llegado y la alianza
+Al-Sallabi, príncipe [[person/jem-sultan|El predecesor de Cem]] Relata que tras su muerte fue encarcelado por Alejandro VI y no permaneció mucho tiempo cuando fue asesinado. Los libros de historia acusan a Bayezid II de eliminar el peligro de su hermano—los historiadores afirman que el libro no lo verifica según esta acusación {cite:dawlat-uthmaniyya-salabi p. 164}. Se afirma que Alejandro VI, a petición de los venecianos, formó una alianza contra los otomanos anexionando Francia y España después de que los otomanos capturaran al pueblo bantú {cite:dawlat-uthmaniyya-salabi p. 173}.

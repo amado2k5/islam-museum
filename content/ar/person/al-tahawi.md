@@ -1,17 +1,18 @@
 ---
 id: person/al-tahawi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-tahawi.md}
 ---
-## موجز
-أبو جعفر أحمد بن محمد بن سلامة الطحاوي الأزدي الحنفي المصري، إمام محدث فقيه، له «مشكل الآثار» و«معاني الآثار» و«العقيدة الطحاوية» {cite:aqida-tahawiyya}.
+## نظرة عامة
+أبو جعفر أحمد بن محمد بن سلامة الطهاوي الأزدي الحنفي المصري، عالم حديث بارز وفقيه، مؤلف "مشكيل الأثر"، "معاني الاثر" و"العقيدة الطهوية". {cite:aqida-tahawiyya}
 
-## العلم
-قيل إنه أخذ العلم عن نحو ثلاثمئة شيخ {cite:aqida-tahawiyya}.
+## تعلمه
+ويقال إنه استعار المعرفة من حوالي ثلاثمائة شيخ. {cite:aqida-tahawiyya}
 
 ## عقيدته
-صرّح في مقدمة عقيدته بأنه على اعتقاد فقهاء الملة أبي حنيفة وأبي يوسف ومحمد بن الحسن {cite:aqida-tahawiyya}.
+في مقدمة عقيدته يعلن أنه يعتمد على معتقدات فقهاء الجماعة، أبو حنيفة، أبو يوسف ومحمد بن الحسن. {cite:aqida-tahawiyya}
 
-## تاريخاه
-وُلد سنة 239هـ وتوفي بمصر سنة 321هـ بحسب التعريف الموجز في طبعة دار ابن حزم. هذا مصدر واحد، فالتاريخان يحتاجان إلى مصدر ثان {cite:aqida-tahawiyya}.
+## مواعيده
+ولد في عام 239 ه وتوفي في مصر عام 321 ه، وفقا للسيرة الذاتية المختصرة في طبعة دار بن حازم. هذا مصدر واحد، لذا يحتاج التاريخان إلى مصدر ثان. {cite:aqida-tahawiyya}

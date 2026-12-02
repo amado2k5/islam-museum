@@ -2,11 +2,11 @@
 id: place/plovdiv
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/plovdiv.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/plovdiv.md}
 ---
-## Özet
-Plovdiv, Alman Arkeoloji Enstitüsü tarafından Plovdiv belediyesi sınırları içinde yerleşim ve arkeolojik alan olarak tescillenmiş bir alandır. {cite:idai-gazetteer 2066626}
+## Genel Bakış
+Plovdiv'deki Alman Arkeoloji Enstitüsü, Plovdiv belediyesi sınırları içinde yerleşim alanı ve arkeolojik alan olarak kayıtlıdır. {cite:idai-gazetteer 2066626}
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğunda bu alan 2066626 numarasıyla 'Philippopel' olarak kaydedilir ve yerleşim alanı ile arkeolojik alan olarak sınıflandırılır; dizinin kökeni ise Plovdiv belediyesine dayanır. İsimleri arasında 'Filibe', 'Φιλιππούπολη,' 'Plovdiv' bulunur ve Geumimes'teki 728193 numarasıyla bağlantılıdır. {cite:idai-gazetteer 2066626}
+Alman Arkeoloji Enstitüsü'nün iDAI.gazetteer web sitesi, bu yeri 2066626 altında tercih edilen 'Philippopil' adıyla listeler ve yerleşim yeri ile arkeolojik alan olarak sınıflandırılır; hiyerarşideki ana alan Plovdiv belediyesidir. 'Philippi', 'Φιλιππούπολη' ve 'Plóvdev' tarafından kaydedilen isimler arasında, yer 728193 coğrafi isimlerle bağlantılıdır. {cite:idai-gazetteer 2066626}

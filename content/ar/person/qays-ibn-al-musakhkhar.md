@@ -1,13 +1,14 @@
 ---
 id: person/qays-ibn-al-musakhkhar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/qays-ibn-al-musakhkhar.md}
 ---
 
-## موجز
-صحابي شاعر من بني يعمر؛ يذكره ابن إسحاق في موضعين من الجزء الرابع: في [[event/battle-of-mutah|مؤتة]] له شعر يعتذر فيه مما جرى يومئذ ويمدح خالد بن الوليد، {cite:ibn-hisham-saqqa 4/25} وفي [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|غزوة زيد بن حارثة الثانية لبني فزارة]] قتل [[person/masada-ibn-hakama|مسعدة بن حكمة]] وقال في ذلك شعراً، وأمره زيد بقتل [[person/umm-qirfa|أم قرفة]] فقتلها. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266}
+## نظرة عامة
+رفيق وشاعر بني يعمور. يذكره ابن إسحاق في مكانين في المجلد الرابع. في [[event/battle-of-mutah|موعتا]] ألف أبيات يعتذر فيها عما حدث في ذلك اليوم ويمجد خالد بن الوليد {cite:ibn-hisham-saqqa 4/25}. في [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|الغارة الثانية لزيد بن حارثا على بني فزارة]], [[person/masada-ibn-hakama|مسعدة بن حكمة]] قتل، وكتب الشاعر أبيات عنه. أمر زيد [[person/umm-qirfa|أم قرفة]] قتلت، وقتلت هي {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266}.
 
 ## علامات الرواية
-- ضبط اسم أبيه: «المسحّر» في الطبعة، وفي بعض النسخ بخلافه كما يشير المحققون. {cite:ibn-hisham-saqqa 4/266}
-- شعره في مقتل مسعدة يُعرض بالمعنى لا بالنص.
+- ذكر اسم والده ك "الموصحر" في الطبعة، وفي بعض المخطوطات الأخرى، كما يشير المحررون. {cite:ibn-hisham-saqqa 4/266}
+- أبياته عن قتل المسعدة تعبر عن المعنى وليس بالنص.

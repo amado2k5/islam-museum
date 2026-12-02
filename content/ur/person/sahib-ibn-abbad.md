@@ -2,16 +2,17 @@
 id: person/sahib-ibn-abbad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sahib-ibn-abbad.md}
 ---
-## خلاصہ
-الصاحب اسماعیل بن عباد الطالقانی، آل بویہ کے وزیر اور مشہور کتب خانے کے مالک۔ {cite:kashf-zunun-furqan p.527-528}
+## جائزہ
+صحابہ اسماعیل ابن عباد الطلاقانی، بوئیدوں کے وزیر اور ایک معروف لائبریری کے مالک {cite:kashf-zunun-furqan p.527-528}.
 
-## ان کا کتب خانہ
-«کشف الظنون» کے مصنف ان سے نقل کرتے ہیں کہ ان کے کتب خانے میں ایک لاکھ سترہ ہزار جلدیں تھیں۔ ابن خلکان کے حوالے سے نقل کیا گیا ہے کہ وہ ادب کی کتابوں کے تیس اونٹوں کا بوجھ اپنے ساتھ رکھتے تھے، اور جب ان کے پاس «الأغانی» پہنچی تو انہیں ان سب کی ضرورت نہ رہی۔ {cite:kashf-zunun-furqan p.527-528}
+## ان کی لائبریری
+کشف الزون کے مصنف نے اپنے بیان کا حوالہ دیا ہے کہ ان کی لائبریری میں ایک لاکھ سترہ ہزار جلدیں تھیں۔ ابن خلکان یہ بھی ذکر کرتے ہیں کہ وہ تیس ادبی کتابیں لے کر سفر کرتے تھے، اور جب انہوں نے کتاب غزل حاصل کی تو انہیں آرام کی ضرورت نہیں رہی {cite:kashf-zunun-furqan p.527-528}.
 
-## تصانیف
-ڈیٹا میں ان کی طرف [[work/akhbar-al-wuzara-sahib|أخبار الوزراء]] منسوب کی گئی ہے۔ {cite:kashf-zunun-furqan p.527-528}
+## ان کے کام
+ریکارڈز ان کے نام منسوب کیے گئے ہیں [[work/akhbar-al-wuzara-sahib|وزارت کی خبریں]] {cite:kashf-zunun-furqan p.527-528}.
 
-## محققین کے نوٹس
-- اعداد روایت سے نقل کیے گئے ہیں۔ اس کے لیے اضافی مصدر درکار ہے۔
+## محققین کے لیے نوٹس
+- اعداد و شمار رپورٹ سے حوالہ دیے گئے ہیں۔ اندراج کے لیے اضافی ماخذ درکار ہے۔

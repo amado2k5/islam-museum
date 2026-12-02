@@ -1,17 +1,18 @@
 ---
 id: person/sahib-ibn-abbad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sahib-ibn-abbad.md}
 ---
-## موجز
-الصاحب إسماعيل بن عباد الطالقاني، وزير آل بويه وصاحب الخزانة المشهورة. {cite:kashf-zunun-furqan p.527-528}
+## نظرة عامة
+الصاحب إسماعيل بن عباد الطلاقاني، وزير البويهيين ومالك مكتبة معروفة {cite:kashf-zunun-furqan p.527-528}.
 
-## خزانته
-ينقل صاحب «كشف الظنون» عنه قوله إن خزانته اشتملت على مئة ألف وسبعة عشر ألف مجلد. وينقل عن ابن خلكان أنه كان يستصحب حمل ثلاثين جملاً من كتب الأدب، فلما وصل إليه «الأغاني» استغنى به عنها. {cite:kashf-zunun-furqan p.527-528}
+## مكتبته
+يقتبس مؤلف كشف الزون قوله إن مكتبته احتوت على مئة وسبعة عشر ألف مجلد. ويذكر أيضا ابن خلكان أنه كان يسافر مع ثلاثين جملة من كتب الأدب، وأنه بمجرد حصوله على كتاب الأغاني لم يعد بحاجة للراحة {cite:kashf-zunun-furqan p.527-528}.
 
-## مؤلفاته
-تنسب إليه البيانات [[work/akhbar-al-wuzara-sahib|أخبار الوزراء]]. {cite:kashf-zunun-furqan p.527-528}
+## أعماله
+تنسب السجلات إليه [[work/akhbar-al-wuzara-sahib|أخبار الوزارة]] {cite:kashf-zunun-furqan p.527-528}.
 
 ## ملاحظات للباحثين
-- الأعداد منقولة عن الرواية. يحتاج إلى مصدر إضافي.
+- الأرقام مقتبسة من التقرير. يحتاج المدخل إلى مصدر إضافي.

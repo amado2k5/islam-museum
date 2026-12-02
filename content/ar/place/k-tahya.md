@@ -1,11 +1,12 @@
 ---
 id: place/k-tahya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/k-tahya.md}
 ---
-## موجز
-كوتاهية موضع يسجله المعهد الألماني للآثار موضعًا مأهولًا وموقعًا أثريًا، ضمن ولاية كوتاهية. {cite:idai-gazetteer 2283104}
+## نظرة عامة
+تدرج كوتاهيا من قبل المعهد الألماني للآثار كمستوطنة وموقع أثري ضمن مقاطعة كوتاهيا. {cite:idai-gazetteer 2283104}
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2283104 باسم «Kütahya»، ويصنفه موضعًا مأهولًا وموقعًا أثريًا، وأصله في التسلسل ولاية كوتاهية. ويورد من أسمائه «كوتاهيا»، «Κιουτάχεια»، «Kotiaion»، ويربطه بـالرقم 305268 في جيونيمز. {cite:idai-gazetteer 2283104}
+يدرج دليل iDAI التابع للمعهد الألماني للآثار هذا المكان تحت الرقم 2283104، تحت الاسم المفضل "كوتاهيا"، مصنفا كمكان مأهول وموقع أثري؛ وهو مرتبط بمقاطعة كوتاهيا. من بين الأسماء التي يذكرها "كوتاهيا"، "Κιουτάχεια"، "كوتيون"، ويرتبط هذا الموقع برقم GeoNames رقم 305268. {cite:idai-gazetteer 2283104}

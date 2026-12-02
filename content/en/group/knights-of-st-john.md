@@ -1,11 +1,12 @@
 ---
 id: group/knights-of-st-john
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/group/knights-of-st-john.md}
 ---
-## Summary
-The Knights of St John, the crusading military order based on Rhodes in the early Ottoman era {cite:dawlat-uthmaniyya-salabi p. 164}.
+## Abstract
+The Knights of Saint John during the first Ottoman period {cite:dawlat-uthmaniyya-salabi p. 164} It was a Crusader military group stationed on the island of Rhodes.
 
-## A precious hostage
-Al-Salabi records that Prince [[person/jem-sultan|Cem]] sought refuge with them after his defeats by [[person/bayazid-ii|Bayezid II]]; his compact with their Grand Master was broken under Bayezid's pressure, and Cem became their prisoner — a hostage that bought privileges now from Bayezid, now from his Cairo backers — until they sold him to Pope [[person/innocent-viii|Innocent VIII]] for a great price {cite:dawlat-uthmaniyya-salabi p. 164}.
+## valuable hostage
+Al-Sallabi, [[person/jem-sultan|Prince Cem]] Bayezid II's brother [[person/bayazid-ii|After being defeated by them]] that he had taken refuge, canceled the agreement he had made with their leaders under Bayezid's pressure, and took Cem captive with them. Thanks to this dangerous hostage, they sometimes gained privileges from Bayezid, sometimes from Cem's supporters in Cairo, and he was taken by the Pope. [[person/innocent-viii|To Innocent VIII]] They sold it for a large sum {cite:dawlat-uthmaniyya-salabi p. 164}.

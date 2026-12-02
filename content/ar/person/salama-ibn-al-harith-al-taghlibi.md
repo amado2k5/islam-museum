@@ -1,14 +1,18 @@
 ---
 id: person/salama-ibn-al-harith-al-taghlibi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/salama-ibn-al-harith-al-taghlibi.md}
 ---
-## موجز
-سلمة بن الحارث بن عمرو الكندي هو أصغر أبناء [[person/al-harith-ibn-amr-al-kindi|الحارث بن عمرو الكندي]]، من [[group/kinda|كندة]]، وأخو [[person/hujr-ibn-al-harith-al-kindi|حجر بن الحارث]] و[[person/shurahbil-ibn-al-harith|شرحبيل بن الحارث]]. {cite:kamil-ibn-al-athir p.410-412}
+## نظرة عامة
+سلامة بن الحارث بن عمرو الكيندي، أصغر أبناء [[person/al-harith-ibn-amr-al-kindi|الحارث بن عمرو الكندي]], من [[group/kinda|نوعا ما]]، وأخو [[person/hujr-ibn-al-harith-al-kindi|حجر بن الحارث]] و [[person/shurahbil-ibn-al-harith|شرحبيل بن الحارث]] {cite:kamil-ibn-al-athir p.410-412}.
 
-ملّكه أبوه على تغلب والنمر بن قاسط وبني سعد بن زيد مناة من تميم، فأخرجته تغلب عنها. التجأ إلى بكر بن وائل فأذعنوا له وقالوا لا يملكنا غيرك. فدعاهم المنذر بن امرئ القيس إلى طاعته فأبوا، فكان من ذلك يوم أوارة الأول. {cite:kamil-ibn-al-athir p.410-412}
+## حكم التاغلب
+جعله والده حاكما على تغلب، والنمر بن قاسم وبني سعد بن زيد منات من تميم. طرده التاغلب من أراضيهم. لجأ إلى بكر بن وائل، الذي خضع له وقال إنه لا أحد غيره سيحكمهم. دعاهم المنذر بن عمرو القيس لطاعته، فرفضوا، مما أدى إلى أول يوم عوارة {cite:kamil-ibn-al-athir p.410-412}.
 
-وفي حرب إخوته بعد وفاة أبيه زحف بتغلب والصنائع إلى ماء الكلاب، فكان له الغلب في يوم الكلاب الأول. {cite:kamil-ibn-al-athir p.410-412}
+## الحروب مع إخوته
+بعد وفاة والدهما، في الحرب مع إخوته، سار مع التاغلب والمساعدين إلى مياه الكلب، وفاز في اليوم الأول من الكلاب {cite:kamil-ibn-al-athir p.410-412}.
 
-تاريخ ولادته ووفاته غير مذكور في بيانات المتحف، ويحتاج إلى مصدر إضافي. وعنوان الصفحة في المتحف «التغلبي» بينما اسمه المعروض «الكندي»؛ ولعل ذلك لولايته على تغلب.
+## ملاحظات للباحثين
+- تواريخ ميلاده ووفاته غير مذكورة في بيانات المتحف، ويحتاج المدخل إلى مصدر إضافي. عنوان الصفحة في المتحف هو "التغلبي"، بينما الاسم كما هو موضح هو "الكيندي"؛ قد يعكس هذا حكمه على تغلب.

@@ -2,10 +2,11 @@
 id: work/hirz-al-amani-wa-wajh-al-tahani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/hirz-al-amani-wa-wajh-al-tahani.md}
 ---
-## موجز
-«حرز الامانی ووجہ التہانی» شاطبی کی منظوم کتاب ہے، جو «شاطبیہ» کے نام سے معروف ہے اور سات قراءات پر ہے۔ {cite:matn-shatibiyya-ghawthani-2010 p.1} ایڈیشن کے مقدمے میں بتایا گیا ہے کہ ناظم نے اس میں وہ سب کچھ جمع کیا جو سات قاریوں سے متواتر ہے: نافع، ابن کثیر، ابو عمرو، ابن عامر، عاصم، حمزہ اور کسائی۔ {cite:matn-shatibiyya-ghawthani-2010 p.3}
+## خلاصہ
+"عمانی ڈھال اور اس کا تہانی چہرہ" الشاطبی کی تحریر، جسے الشاطبیہ کے نام سے جانا جاتا ہے، قرآن کریم کی سات قرائتوں پر مبنی ایک شعری تصنیف ہے {cite:matn-shatibiyya-ghawthani-2010 p.1}. اصلاح شدہ ایڈیشن کے تعارف میں کہا گیا ہے کہ مصنف نے سات قاریوں کی نقل جمع کی: نفع، ابن کثیر، ابو عمرو، ابن عامر، عاصم، حمزہ، اور القصی {cite:matn-shatibiyya-ghawthani-2010 p.3}.
 
-## یہاں معتمد ایڈیشن
-یہ مقامی ممسوحہ ایڈیشن ہے، غوثانی پریس کا ⁦(پانچواں ایڈیشن، 2010ء)⁩، جس کے ابتدائی صفحات ہی پڑھے گئے ہیں۔ اس کا متن کسی دوسرے نسخے سے ملایا نہیں گیا، اس لیے اس مواد کو روایت یا تعلیمِ قراءت میں سند کے طور پر نہیں لیا جا سکتا۔
+## یہاں استعمال ہونے والا ایڈیشن
+گوتھیانی پریس کا مقامی اسکین شدہ ایڈیشن ⁦(پانچواں ایڈیشن، 2010)⁩ صرف اس کے پہلے صفحات پر پڑھا گیا۔ اس کا متن کسی دوسرے ایڈیشن سے موازنہ نہیں کیا گیا، اور یہ اندراج پڑھائی کی ترسیل یا تعلیم کے لیے استعمال نہیں ہوتا۔

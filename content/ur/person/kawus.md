@@ -2,13 +2,15 @@
 id: person/kawus
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/kawus.md}
 ---
-## خلاصہ
-کاوس، اشروسنہ کا بادشاہ۔ {cite:futuh-buldan-maarif-1407}.
 
-## صلح اور اس کا ٹوٹنا
-فضل بن سہل نے اس سے ایک رقم کے عوض صلح کی، اس شرط پر کہ مسلمان اس کے ملک پر حملہ نہیں کریں گے۔ مگر جب مامون مدینۃ السلام پہنچا تو اس نے صلح توڑ دی، اور اس کے بیٹے حیدر نے اپنے قہرمان اثیر کو قتل کر دیا۔ {cite:futuh-buldan-maarif-1407}.
+## جائزہ
+کاووس، اوشیروسانا کا بادشاہ۔ {cite:futuh-buldan-maarif-1407}
+
+## اس کا معاہدہ اور عدم تعمیل
+الفضل ابن سهل نے ان سے جزیہ کے بدلے امن پر دستخط کیے، شرط یہ تھی کہ مسلمان ان کی زمینیں نہ لوٹیں۔ انہوں نے معاہدہ توڑ دیا جب المأمون امن شہر ⁦(بغداد)⁩ پہنچے اور اپنے بیٹے حیدر، اپنے معزز کمانڈر کو قتل کر دیا۔ {cite:futuh-buldan-maarif-1407}
 
 ## ہتھیار ڈالنا
-جب احمد بن ابی خالد نے مختصر راستے سے اس کے خلاف لشکر کشی کی تو اس نے ہتھیار ڈال دیے اور مدینۃ السلام پہنچ کر اسلام ظاہر کیا۔ مامون نے اسے اس کا ملک واپس دے دیا، پھر اس کے بعد اس کے بیٹے حیدر نے حکومت سنبھالی۔ {cite:futuh-buldan-maarif-1407}.
+جب احمد ابن ابی خالد نے اسے سب سے مختصر راستہ لینے پر مجبور کیا، تو اس نے ہتھیار ڈال دیے اور امن کے شہر پہنچ گیا، جہاں اس نے اسلام قبول کیا۔ المأمون نے اس کی زمینیں واپس کر دیں، اور اس کے بعد اس کا بیٹا حیدر ان پر حکومت کرنے لگا۔ {cite:futuh-buldan-maarif-1407}

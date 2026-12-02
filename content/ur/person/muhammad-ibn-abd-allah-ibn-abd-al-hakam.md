@@ -2,11 +2,14 @@
 id: person/muhammad-ibn-abd-allah-ibn-abd-al-hakam
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-abd-allah-ibn-abd-al-hakam.md}
 ---
-## خلاصہ
-ابو عبداللہ محمد بن عبداللہ بن عبدالحکم مصری، فقیہ۔ انہوں نے مالک کے شاگردوں ابن وہب اور اشہب سے سماع کیا، اور [[person/al-shafii|شافعی]] کی صحبت اختیار کی اور ان سے فقہ حاصل کی۔ {cite:tabaqat-fuqaha-abbas-1981 p.52}
 
-محنت کے دور میں ⁦(خلقِ قرآن کے مسئلے میں)⁩ انہیں بغداد میں ابن ابی دؤاد کے پاس لے جایا گیا، مگر جو مطالبہ ان سے کیا گیا اسے انہوں نے تسلیم نہیں کیا اور انہیں مصر واپس بھیج دیا گیا۔ مصر میں ان کی ریاست انہی پر ختم ہوئی۔ {cite:tabaqat-fuqaha-abbas-1981 p.52}
+## جائزہ
+ابو عبداللہ محمد بن عبداللہ بن عبد الحکم المصری، ایک فقہ۔ انہوں نے ابن وہب اور اشاب سے مالک کے صحابہ سے سنا، اور وہ ان کے ساتھ جاتے تھے [[person/al-shafii|الشافعی]] انہوں نے ان کی نگرانی میں قانون کی تعلیم حاصل کی۔ {cite:tabaqat-fuqaha-abbas-1981 p.52}
 
-شیرازی بیان کرتے ہیں کہ ان کی وفات دو سو ساٹھ سے کچھ زیادہ سنہ میں ہوئی۔ ان کی تاریخِ وفات میں اختلاف ہے، اس لیے مزید ماخذ کی ضرورت ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p.52}
+## انکوئزیشن عدالتیں
+قرآن کی تخلیق کے حوالے سے انکوئزیشن عدالتوں میں انہیں بغداد لے جایا گیا اور ابن ابی داد کے پاس لے جایا گیا۔ انہوں نے درخواست کا جواب نہیں دیا، اس لیے وہ مصر واپس چلے گئے۔ انہوں نے مصر میں قیادت حاصل کی۔ {cite:tabaqat-fuqaha-abbas-1981 p.52}
+
+الشیرازی کہتے ہیں کہ وہ تقریبا سال 260 میں وفات پا گئے۔ وفات کی تاریخ متنازع ہے اور مزید ذرائع کی ضرورت ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p.52}

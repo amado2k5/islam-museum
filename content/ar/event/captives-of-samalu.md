@@ -1,18 +1,19 @@
 ---
 id: event/captives-of-samalu
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/captives-of-samalu.md}
 ---
-## موجز
-يروي البلاذري أن [[person/al-mahdi|المهدي]] أغزى ابنه [[person/harun-al-rashid|هارون الرشيد]] سنة 163هـ، فحاصر أهل ضمالو. {cite:futuh-buldan-maarif-1407 p.234}
+## نظرة عامة
+يروي البلذوري أن [[person/al-mahdi|المهدي]] أرسل ابنه [[person/harun-al-rashid|هارون الرشيد]] في حملة عام 163 ه، وحاصر شعب سامالو. {cite:futuh-buldan-maarif-1407 p.234}
 
-## الأمان
-سأل أهل ضمالو، وتسميها العامة سمالو، الأمانَ لعشرة أهل بيوت فيهم القومس. فأجابهم الرشيد، واشترطوا ألا يفرَّق بينهم. فأُنزلوا ببغداد على باب الشماسية، وسُمي موضعهم سمالو. {cite:futuh-buldan-maarif-1407 p.234}
+## التوصيل الآمن
+طلب شعب سامالو، الذين يسمهم عامة الناس سامالو، السير الآمن لعشرة منازل، من بينهم القميون. وافق الرشيد بشرط ألا يفصلوا. استقروا في بغداد عند بوابة الشمسية، وسمي مكانهم سامالو. {cite:futuh-buldan-maarif-1407 p.234}
 
-وفي رواية أخرى يوردها البلاذري أنهم نزلوا على حكم المهدي، فأبقى حياتهم وجمعهم في ذلك الموضع. {cite:futuh-buldan-maarif-1407 p.234}
+في تقرير آخر قدمه البلضوري، خضعت لحكم المهدي الذي عفا عن حياتهم وجمعهم في ذلك المكان. {cite:futuh-buldan-maarif-1407 p.234}
 
-## من بقي في الحصن
-يذكر البلاذري أن الرشيد أمر بالنداء على من بقي في الحصن فبيعوا. وأُخذ حبشي كان يشتم الرشيد والمسلمين فصُلب على برج من أبراجه. {cite:futuh-buldan-maarif-1407 p.234}
+## الذين بقوا في الحصن
+يقول البلذوري إن الرشيد أمر بإجراء نداء لمن بقي في القلعة، فباعوا. تم أخذ حبشي كان يشتبه الرشيد والمسلمين ووصل على أحد أبراجها. {cite:futuh-buldan-maarif-1407 p.234}
 
-انظر [[place/baghdad|بغداد]].
+انظر أيضا [[place/baghdad|بغداد]].

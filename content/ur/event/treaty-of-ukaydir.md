@@ -2,15 +2,16 @@
 id: event/treaty-of-ukaydir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/treaty-of-ukaydir.md}
 ---
 ## خلاصہ
-خالد، اکیدر کو نبی کریم کے پاس لائے، تو آپ نے اس کی جان بخش دی، اس سے جزیہ پر صلح کی اور اسے رہا کر دیا، پھر وہ اپنی بستی کو لوٹ گیا۔ {cite:ibn-hisham-saqqa 4/170}
+خالد العکادر کو نبی کے پاس لایا گیا، جنہوں نے ان کی جان معاف کی، اور جزیہ ادا کرنے کے بدلے ان سے امن معاہدہ کیا، پھر انہیں رہا کر کے اپنے گاؤں واپس چلے گئے۔ {cite:ibn-hisham-saqqa 4/170}
 
-## روایت
-خالد اکیدر کو نبی کریم کے پاس لے آئے، تو آپ نے اس کی جان بخشی، اس سے جزیہ پر صلح کی، پھر اسے رہا کر دیا، تو وہ اپنی بستی کو لوٹ گیا۔ {cite:ibn-hisham-saqqa 4/170}
+## کہانی
+پھر خالد العکیدر کو نبی کے پاس لایا گیا، جنہوں نے ان کی جان معاف کی، جزیہ ادا کرنے کے بدلے ان سے امن معاہدہ کیا، پھر انہیں رہا کر کے اپنے گاؤں واپس چلے گئے۔ {cite:ibn-hisham-saqqa 4/170}
 
-بنو طے کے ایک شخص بجیر بن بجرہ نے چند شعر کہے جن میں نبی کریم کا خالد سے کہا گیا قول اور اس رات گائیوں کے ساتھ جو ہوا، اس کا ذکر ہے۔ {cite:ibn-hisham-saqqa 4/170}
+تائی قبیلے کے ایک شخص بجار بن بجارا نے نبی کے خالد سے کیے گئے الفاظ اور اس رات جنگلی مویشیوں کے کیے گئے کاموں کی آیات پڑھیں۔ {cite:ibn-hisham-saqqa 4/170}
 
-## تشکیک اور علامات
-- متن میں جزیہ کی مقدار بیان نہیں ہوئی۔
+## کمزوری اور شک کی علامات
+- متن میں جزیہ کی مقدار کی وضاحت نہیں کی گئی۔

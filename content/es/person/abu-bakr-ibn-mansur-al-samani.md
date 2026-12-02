@@ -2,11 +2,11 @@
 id: person/abu-bakr-ibn-mansur-al-samani
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-bakr-ibn-mansur-al-samani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/abu-bakr-ibn-mansur-al-samani.md}
 ---
-## Visión general
-Abu Bakr Ibn Mansur al-Sam'ani, el hafiz de Marw, padre del hafiz Abu Sa'd al-Sam'ani; brillante en hadices y su conocimiento, fiqh y sus sutilezas —siendo shafi'í—, adab y sus artes, historia, genealogía y predicación. Viajó, impartió conferencias en Bagdad, Nishapur, Isfahán, Kufa y el Hiyaz, dictó mucho y superó a sus contemporáneos. {cite:shadharat-dhahab p. 509}
+## Resumen
+Abu Bakr ibn Mansur al-Sam'ani, erudito de hadices al-Marwazi, padre del erudito de hadiz Abu Sa'd al-Sam'ani, experto en hadiz, conocimiento, jurisprudencia y su sutilez—era un Shafi'i—, literatura, arte, historia, genealogía y da'wah; viajó y escuchó Bagdad, Nishapur, Isfahán, Kufa y El Hijaz, dictando ampliamente, superando a sus pares. {cite:shadharat-dhahab p. 509}
 
-## Elogio
-'Abd al-Ghafir lo llamó "el imán, hijo del imán, hijo del imán y padre del imán". Murió en 510 a los cuarenta y tres años. {cite:shadharat-dhahab p. 509}
+## Alabanza
+Abd al-Ghafir dijo: Él era el Imán, hijo del Imán, hijo del Imán y padre del Imán; murió en el año quinientos diez a la edad de cuarenta y tres años. {cite:shadharat-dhahab p. 509}

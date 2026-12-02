@@ -1,16 +1,16 @@
 ---
 id: person/al-miqdad-ibn-amr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-miqdad-ibn-amr.md}
 ---
 
 ## موجز
-المقداد بن عمرو البهراني، تبنّاه الأسود بن عبد يغوث الزهري فاشتُهر بالمقداد بن الأسود؛ من السابقين إلى الإسلام {cite:tabaqat-ibn-sad} {cite:ibn-hisham-sira}.
+المقداد بن عمرو البحراني، تبناه الأسود بن عبد يغوث الزهري حتى أصبح معروفا باسم المقداد بن الأسود؛ من أوائل الإسلام {cite:tabaqat-ibn-sad} {cite:ibn-hisham-sira}.
 
 ## دوره في بدر
-كان أحد فارسَي الجيش الإسلامي وأسندت إليه قيادة الميسرة {cite:mubarakpuri-raheeq p.205}. وفي [[event/badr-council|المجلس الاستشاري]] بوادي ذي أفران قام بعد أبي بكر وعمر فقال كلمته المشهورة: لن نقول لك كما قالت بنو إسرائيل لموسى «اذهب أنت وربك فقاتلا»، بل «لو سرت بنا إلى برك الغماد لجالدنا معك من دونه حتى تبلغه»؛ فدعا له النبي بخير {cite:mubarakpuri-raheeq p.209}.
+كان واحدا من فارسين في الجيش الإسلامي وتولى قيادة الجناح الأيسر {cite:mubarakpuri-raheeq p. 205}. في [[event/badr-council|المجلس]] في وادي الضعفران قام خلف أبو بكر وعمر ونطق كلماته الشهيرة: لن نخبركم كما قال بني إسرائيل لموسى: "اذهبوا أنت وربكم وقاتلوا" — بل "لو سارتم معنا إلى بارك الغماد فسنقاتل إلى جانبكم حتى تصلوا إليه"؛ صلى النبي من أجل الخير له {cite:mubarakpuri-raheeq p. 209}.
 
 ## بعد بدر
-عاش إلى خلافة عثمان ومات بالجرف قرب المدينة سنة ثلاث وثلاثين على المشهور {cite:tabaqat-ibn-sad}.
-
+عاش في خلفة عثمان وتوفي في الجرف قرب المدينة في السنة الثالثة والثلاثين، حسب الرواية المعروفة {cite:tabaqat-ibn-sad}.

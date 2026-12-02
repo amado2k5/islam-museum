@@ -2,12 +2,12 @@
 id: concept/al-hisab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-hisab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/al-hisab.md}
 ---
 
 ## Özet
-Kıyamet Günü'ndeki hesaplaşma Kitap ve Sünnet'te belirlenmiştir: Her kişi imamına çağrılacak ve o da tüm kitaplarını alacaktır. Sağ eli verilenlere hafif bir hesapla hesap verecek ve sevinçle ailesine dönecek, arkasından verilenler ise hesap verecek.
+Kıyamet gününde hesaplaşma hükmü Kur'an ve Sünnet ile belirlenmiştir: her halk rehberiyle birlikte çağrılır, herkes kaydını alır—sağ elinde alan kolay bir hesapla yargılanır ve sevinçle geri döner; arkadan alan ise yıkımı ister.
 
 ## Metinlerde
-Hadiste Allah, müminin günahlarını sorana kadar ona yaklaşır, günahlarını kabul eder ve sonra şöyle der: 'Onları bu dünyada sizin için sakladım, bugün de affedeceğim.' — Hesap veren cezalandırılır.
+Hadiste Allah, günahlarını itiraf etmek için müminine yaklaşır, sonra şöyle der: "Onları dünyada senin için örttüm ve bugün seni affediyorum"—ve anlatımını ayrıntılı inceleyenleri cezalandırır.

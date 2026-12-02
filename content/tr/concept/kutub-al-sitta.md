@@ -2,14 +2,14 @@
 id: concept/kutub-al-sitta
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/kutub-al-sitta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/kutub-al-sitta.md}
 ---
-## Özet
-Sonraki alimlerin terimleriyle altı kitap: [[work/sahih-al-bukhari|Sahih al-Buhari]], [[work/sahih-muslim|Sahih Müslüman]], [[work/sunan-abi-dawud|Sunan Ebi Davud]], [[work/jami-al-tirmidhi|Cami'l-Tirmidi]], [[work/sunan-al-nasai|Sünen el-Nasa]]'i ve [[work/sunan-ibn-majah|Sünan İbn Mace]]. {cite:sahih-al-bukhari} {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi} {cite:sunan-al-nasai} {cite:sunan-ibn-majah}
+## Genel Bakış
+Altı kitap, sonraki bilim insanlarının terminolojisine göre şunlardır: [[work/sahih-al-bukhari|Sahih al-Buhari]], [[work/sahih-muslim|Gerçek Müslüman]], [[work/sunan-abi-dawud|Sunan Abi Davud]], [[work/jami-al-tirmidhi|Cami el-Tirmidhi]], [[work/sunan-al-nasai|Sunan el-Nasa'i]]، و [[work/sunan-ibn-majah|Sinan bin Majah]]. {cite:sahih-al-bukhari} {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi} {cite:sunan-al-nasai} {cite:sunan-ibn-majah}
 
-## Statüsü
-Bunlar, bölümlere göre düzenlenmiş en önemli hadis koleksiyonlarıdır. Beşinci yüzyıl H.M.'den bu yana ulusun Peygamber hadislerinde en kapsamlı kaynak haline gelmiştir. Bu tarihi belirlemek için ek bir kaynak gereklidir.
+## Statüleri
+Bunlar, bölümlere göre düzenlenmiş aktarım zincirlerini içeren en önde gelen hadis koleksiyonlarıdır. Beşinci yüzyıl Hj.'den bu yana toplumda Peygamberlik hadisleri için en geniş referans olmuştur. Bu tarihi doğrulamak için ek bir kaynağa ihtiyaç vardır.
 
-## Sayma farkı
-Bazıları Sunan İbn Majah yerine [[work/muwatta-malik|Malik'in Muwatta]]'sı veya Musnad Ahmad'ını içerir. {cite:muwatta-malik}
+## Sayım farkları
+Bunlardan bazıları şunlardır [[work/muwatta-malik|Mota Malik]] Ya da Sinan ibn Majah yerine Musnad Ahmad. {cite:muwatta-malik}

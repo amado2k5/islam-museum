@@ -1,16 +1,17 @@
 ---
 id: person/al-suhayli
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-suhayli.md}
 ---
-## موجز
-أبو القاسم عبد الرحمن بن عبد الله السهيلي، إمام مالكي نحوي حافظ من الأندلس، صاحب «الروض الأنف» في شرح سيرة ابن هشام {cite:shadharat-dhahab p.751-752}.
+## نظرة عامة
+أبو القاسم عبد الرحمن بن عبد الله السهيلي، نحوي مالكي وإمام حفظ من الأندلس، مؤلف "الروض الأنوف"، وهو تفسير على حياة ابن هشام. {cite:shadharat-dhahab p.751-752}
 
-## مؤلفاته
-من كتبه «الإعلام بما أبهم القرآن من الأسماء والأعلام» و«نتائج النظر». وله أبيات «الفرج» المشهورة، وروى ابن دحية عنه خبرها {cite:shadharat-dhahab p.751-752}.
+## أعماله
+من بين كتبه "الإسلام بيمة أبهام القرآن من الأسماء والعلام" و"نطئي النظر". لديه أيات معروفة من "الفراج"، وروى ابن ضحية رواية عنها. {cite:shadharat-dhahab p.751-752}
 
-## علمه وسيرته
-كان ضريراً، أخذ القراءات عن جماعة وروى عن ابن العربي وغيره. برع في العربية واللغات والأخبار، وعُرف بالصلاح والورع والقناعة {cite:shadharat-dhahab p.751-752}.
+## تعليمه وحياته
+كان أعمى، يتلقى القراءات من مجموعة، ويروي من ابن العربي وآخرين. كان متفوقا في العربية واللغات والروايات، وكان معروفا بالبر والتقوى والرضا. {cite:shadharat-dhahab p.751-752}
 
-توفي سنة 581هـ، والتحويل الميلادي مشتق {cite:shadharat-dhahab p.752}.
+توفي في عام 581 ه، وتم اشتقاق التحول الغريغوري. {cite:shadharat-dhahab p.752}

@@ -1,15 +1,16 @@
 ---
 id: group/banu-abd-manaf
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/group/banu-abd-manaf.md}
 ---
 
 ## Summary
-Banu Abd Manaf ibn Qusayy — Quraysh of the hollows and the Prophet's house: Hashim, al-Muttalib, Abd Shams and Nawfal, the sons of Abd Manaf, to whose line the siqaya, rifada, liwa and ifada fell in the casting of the offices {cite:mubarakpuri-raheeq p.31} {cite:ibn-hisham-sira 1/125-132}.
+Banu Abd Manaf ibn Qusayy — Quraysh of the Prophet's hollows and house: Hashim, al-Muttalib, Abd Shams and Nawfal, sons of Abd Manaf, to whose lineage fell the siqaya, rifada, liwa and ifada in the formation of the offices {cite:mubarakpuri-raheeq p.31} {cite:ibn-hisham-sira 1/125-132}.
 
-## Lineage and home
-النسب والبيوت: أولاد عبد مناف أربعة: هاشم جد النبي والعباس، والمطلب جد جعفر وعقيل، وعبد شمس جد أمية وذريتها، ونوفل جد المطلب بن أبي وداعة وورقة بن نوفل وجبير بن مطعم {cite:ibn-hisham-sira 1/107} {cite:isaba}.
+## Lineage and origin
+Lineage and houses: The descendants of Abd Manaf are four: Hashim, the ancestor of the Prophet and Abbas; Al-Muttalib, the ancestor of Ja'far and Aqil; Abd Shams, the ancestor of Omeyya and his descendants; Nawfal, the ancestor of Al-Muttalib bin Abi Wada'ah; Waraqah bin Nawfal; and Jubayr bin Mut'im {cite:ibn-hisham-sira 1/107} {cite:isaba}.
 
 ## In Islam and history
 بنو عبد مناف بيت النبي في قريش؛ منهم هاشم والمطلب وعبد شمس ونوفل.

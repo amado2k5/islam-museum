@@ -2,16 +2,16 @@
 id: group/banu-al-harith-al-khazraj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/banu-al-harith-al-khazraj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/group/banu-al-harith-al-khazraj.md}
 ---
-## Özet
-[[group/al-khazraj|Khazraj]] ailesinin bir klanıdır; bunlar Al-Harith bin Al-Khazraj Yaşlı bin Haritha'nın oğullarıdır, Balharith olarak bilinir. {cite:samhudi-wafa-al-wafa p.210-211}
+## Genel Bakış
+Şube [[group/al-khazraj|Al, Khazraj]]: Banu al-Harith ibn al-Khazraj al-Akbar ibn Haritha, Bali al-Harith olarak bilinir. {cite:samhudi-wafa-al-wafa p.210-211}
 
-## Ev
-Şehre Vadi Bathan'ın doğusundaki Al-Awali'ye ve Turbah Sa' [[place/medina|ib]]'e yerleştiler. Sanah alt bölgesinde [[place/al-sunh|adını taşıyan Atma'yı inşa]] ettiler. {cite:samhudi-wafa-al-wafa p.210-211}
+## evleri
+Vadi Bitan'ın doğusundaki Al-Awali'ye ve Saib'in türbesine yerleştiler. [[place/medina|Şehir]]. Tahkimatlı evler ve bir alan inşa ettiler [[place/al-sunh|Sünnet]] Adı onun adına verildi. {cite:samhudi-wafa-al-wafa p.210-211}
 
-El-Sanah Ceşm ve Zeyd, El-Harit'in oğulları olarak burada yaşardı. Burası [[person/abu-bakr|Ebu Bekir]] 'in eşi Harice bin Zeyd ile birlikte eviydi ve Peygamber'in evi ile arasında bir soy vardı. {cite:samhudi-wafa-al-wafa p.210-211}
+Al-Harith'in oğulları Jasham ve Zaid, yaşlılıkta yaşadılar. [[person/abu-bakr|Ebu Bekir]] Orada Khurija bin Zayd'in kızı olan eşiyle birlikte bir evi vardı ve Peygamber'in evinden bir mil uzaklıktaydı. {cite:samhudi-wafa-al-wafa p.210-211}
 
-## Taraftarların rollerindeki sıralamaları
-Sahih erdeminde Ansar rolünde üçüncü sıradadırlar. {cite:sahih-al-bukhari 3807}
+## Destekçilerin evleri arasındaki statüleri
+Sesli raporların mükemmelliğinde, Ansar haneleri arasında üçüncü sıradadırlar. {cite:sahih-al-bukhari 3807}

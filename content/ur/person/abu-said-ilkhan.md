@@ -2,15 +2,16 @@
 id: person/abu-said-ilkhan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-said-ilkhan.md}
 ---
-## خلاصہ
-ابو سعید بن خدابندہ، اپنے والد کے بعد تاتاریوں کے بادشاہ، جن کا انتقال 736ھ میں ہوا۔ {cite:tarikh-khulafa-minhaj-1434 p.735}
+## جائزہ
+ابو سعید ابن خدابندہ، جو اپنے والد کے بعد تاتار ایلخان تھے، 736 ہجری میں وفات پا گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.735}
 
-## سیوطی کے ہاں
-سیوطی بیان کرتے ہیں کہ انہوں نے عدل کا حکم دیا اور سنت قائم کی، اور خطبے میں شیخین، پھر عثمان، پھر علی کے لیے ترضّی کی دعا کا حکم دیا؛ ان کے عہد میں بہت سے فتنے تھم گئے۔ سیوطی انہیں تاتاری بادشاہوں میں بہترین اور اچھے طریقے والا بیان کرتے ہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.735}
+## سویوتی میں
+السیوطی کہتے ہیں کہ انہوں نے انصاف اور سنت کے نفاذ کا حکم دیا۔ اپنے جمعہ کے خطبے میں، انہوں نے دو شیخوں کو خدا کی منظوری کے لیے طلب کرنے کا حکم دیا، پھر عثمان، پھر علی۔ ان کے دور میں بہت سے مسائل رک گئے۔ السیوطی انہیں بہترین اور ایماندار تاتار بادشاہوں میں سے ایک قرار دیتے ہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.735}
 
-وہ اضافہ کرتے ہیں کہ ان کے بعد تاتاریوں کی حکومت پھر قائم نہ ہوئی، بلکہ وہ منتشر ہو گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.735}
+وہ مزید کہتا ہے کہ اس کے بعد کوئی بھی جیتا یا منتشر نہیں ہوا۔ {cite:tarikh-khulafa-minhaj-1434 p.735}
 
-## نوٹ
-یہ روایت صرف سیوطی کی ہے، اس کے لیے اضافی ماخذ درکار ہے۔
+## محققین کے لیے نوٹس
+- یہ ال-سیوٹی کا واحد ناول ہے؛ ایک اضافی ماخذ کی ضرورت ہے۔

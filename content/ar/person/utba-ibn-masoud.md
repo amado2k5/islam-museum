@@ -1,17 +1,18 @@
 ---
 id: person/utba-ibn-masoud
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/utba-ibn-masoud.md}
 ---
-## موجز
-صحابي من هذيل، حليف لبني زهرة، هاجر إلى الحبشة وقدم في السفينتين. {cite:ibn-hisham-saqqa 4/5}
+## نظرة عامة
+رفيق هدهيل، حليف بني زهرة، الذي هاجر إلى الحبشة ووصل على السفينتين. {cite:ibn-hisham-saqqa 4/5}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق مع عامر بن أبي وقاص من بني زهرة، ووصفه بأنه «حليف لهم من هذيل». {cite:ibn-hisham-saqqa 4/5}
+يسميه ابن إسحاق مع أمير بن أبي وقاص بين بني زهرة، واصفا إياه بأنه "حليف هضائل". {cite:ibn-hisham-saqqa 4/5}
 
 ## في الإصابة
-ترجم له ابن حجر في «الإصابة» برقم ٥٨٧٣: «عتبة بن مسعود الهذلي أخو عبد الله لأبويه»، ويروي عن الزهري أنه قال ما كان عبد الله بأقدم هجرة من عتبة ولكن عتبة مات قبله — ورواه عبد الرزاق بلفظ «ما كان بأفقه» — وأنه هاجر إلى الحبشة فأقام بها إلى أن قدم مع جعفر بن أبي طالب، وقيل قدم قبل ذلك وشهد أحداً وما بعدها. {cite:ibn-hajar-isaba p.1000}
+ابن حجر يذكره في الإسباة، رقم 5873: "عتبة بن مسعود الحذالي، الأخ الكامل لعبد الله"; من الزهري: لم يكن عبد الله في الهجرة قبل عتبة، لكن عتبة ماتت قبله — وينقل عبد الرزاق ذلك في عبارته "لم يكن أكثر شغفا منه" — وهاجر إلى الحبشة حيث بقي حتى جاء مع جعفر بن أبي طالب؛ ويقال أيضا إنه جاء سابقا وشهد العهد وما تلاه ذلك. {cite:ibn-hajar-isaba p.1000}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-zuhra|بني زهرة]] {cite:ibn-hisham-saqqa 4/5}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-zuhra|بني زهرة]] {cite:ibn-hisham-saqqa 4/5}

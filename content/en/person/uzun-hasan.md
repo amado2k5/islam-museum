@@ -1,14 +1,15 @@
 ---
 id: person/uzun-hasan
 lang: en
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/uzun-hasan.md}
 ---
-## Overview
-Uzun Hasan — Hasan Beg b. 'Ali Beg b. Qara Yuluk — sovereign of the two Iraqs, Azerbaijan and Diyar Bakr. {cite:shadharat-dhahab p. 335}
+## Summary
+Uzun Hasan, Hassan Bey bin Ali Bey bin Qara Buluk, rulers of Iraq, Azerbaijan, and Diyarbakir. {cite:shadharat-dhahab p. 335}
 
-## His death
-He died in Jumada II or Rajab 882. {cite:shadharat-dhahab p. 335}
+## His Death
+He died in Jumada al-Akhirah or Rajab in the year eight hundred eighty-two. {cite:shadharat-dhahab p. 335}
 
-## In al-Salabi
-Al-Salabi records that [[person/mehmed-ii|Mehmed II]] defeated him — "a lord who kept no covenant and backed the Ottomans' foes of whatever creed" — and that of the many captives who fell into the sultan's hands he excepted the scholars and men of learning, such as the judge Muhammad al-Sharihi, whom he honoured greatly {cite:dawlat-uthmaniyya-salabi p. 139}.
+## In Al-Salabi
+Al-Sallabi mentioned that [[person/mehmed-ii|Muhammad the Conqueror]] defeated him when "not bound by treaties and supported the Ottoman enemies regardless of their sect," and when many captives fell into the hands of the conqueror, scholars and scholars such as Hakim Muhammad Al-Shurayhi excluded him, honoring him with the highest honor {cite:dawlat-uthmaniyya-salabi p. 139}.

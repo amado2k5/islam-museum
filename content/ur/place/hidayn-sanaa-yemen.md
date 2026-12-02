@@ -2,10 +2,11 @@
 id: place/hidayn-sanaa-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/hidayn-sanaa-yemen.md}
 ---
-## خلاصہ
-حدین نامی جگہ جہاں لوگ نکلے اور جہاں [[person/al-hadi-yahya-al-rassi|ہادی]] اپنے تمام لشکر کے ساتھ شوال 288ھ میں گئے؛ وہاں لڑائی ہوتی رہی ([[event/abu-al-atahiya-holds-the-fort-of-alab-and-the-fight-at-hidayn-288]]) اور [[person/ali-ibn-sulayman-ibn-al-qasim|علی بن سلیمان]] اور [[person/abu-al-atahiya-ibn-bishr|ابو العتاہیہ]] وہیں گرے ([[event/the-deaths-of-ali-ibn-sulayman-and-abu-al-atahiya-at-hidayn-288]]) {cite:sira-hadi-ila-al-haqq p.232}۔
+## جائزہ
+ایک جگہ جسے ہدین کہتے ہیں جہاں مرد باہر جاتے ہیں اور کہاں [[person/al-hadi-yahya-al-rassi|الہادی]] انہوں نے اپنی پوری فوج کے ساتھ شوال 288 ہجری میں مارچ کیا؛ وہاں لڑائیاں ہوئیں ([[event/abu-al-atahiya-holds-the-fort-of-alab-and-the-fight-at-hidayn-288]]) و [[person/ali-ibn-sulayman-ibn-al-qasim|علی بن سلیمان]] و [[person/abu-al-atahiya-ibn-bishr|ابو العطیہ]] وہ وہاں گر گیا ([[event/the-deaths-of-ali-ibn-sulayman-and-abu-al-atahiya-at-hidayn-288]]) {cite:sira-hadi-ila-al-haqq p.232}.
 
 ## تفصیل
-محقق لکھتا ہے: غایۃ الامانی 1:183، طبر حدین؛ ہمدانی سے کہ طبر صنعاء کے قریب ایک پہاڑ ہے؛ اور ایک جدید مصنف سے کہ حدین کے پہاڑ صنعاء کے جنوب میں قریباً سات کلومیٹر پر ہیں {cite:sira-hadi-ila-al-haqq p.232}۔ عجائب گھر یہ محقق کے حوالے سے بیان کرتا ہے اور اس کی تصدیق نہیں کی۔
+مدیر نے غیاۃ العمانی 1:183، طبر الحیدان کا حوالہ دیا ہے؛ الحمدانی کے مطابق، طبر صنعاء کے قریب ایک پہاڑ ہے؛ اور ایک حالیہ مصنف کے مطابق، حیدین پہاڑ صنعاء کے جنوب میں، تقریبا سات کلومیٹر دور واقع ہیں {cite:sira-hadi-ila-al-haqq p.232}. میوزیم اس معلومات کو ناشر کی ملکیت کے طور پر بغیر کسی تصدیق کے منتقل کرتا ہے۔

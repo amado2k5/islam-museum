@@ -1,13 +1,14 @@
 ---
 id: event/abd-al-rahman-enters-andalus
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/abd-al-rahman-enters-andalus.md}
 ---
-## موجز
-يذكر السيوطي أنه في سنة 138هـ دخل عبد الرحمن بن معاوية بن هشام بن عبد الملك الأموي إلى [[place/al-andalus|الأندلس]] واستولى عليها. وبقيت في يد أولاده إلى ما بعد الأربع مئة. {cite:tarikh-khulafa-minhaj-1434 p. 423-425}
+## نظرة عامة
+يذكر السيوتي أنه في عام 138 هجري دخل عبد الرحمن بن معاوية بن هشام بن عبد المالك الأموي [[place/al-andalus|الأندلس]] واستولى عليها. وظلت في يد أحفاده حتى بعد عام 400. {cite:tarikh-khulafa-minhaj-1434 p. 423-425}
 
-## في رواية السيوطي
-يصفه بأنه من أهل العلم والعدل، وأن أمه بربرية. وينقل قولهم: «ملك الدنيا ابنا بربريتين: المنصور وعبد الرحمن بن معاوية». ويذكر أنه تلقب بالأمير ولم يتلقب بأمير المؤمنين، وكذلك بنوه. {cite:tarikh-khulafa-minhaj-1434 p. 423-425} وكان الخليفة المعاصر [[person/al-mansur|المنصور]].
+## في رواية السويوتي
+وصف بأنه رجل معلم وعادل، وكانت والدته بربرية. يقتبس السيوتي القول: "كان العالم يحكمه ولدان من نساء بربريات: المنصور وعبد الرحمن بن معاوية." يقال إنه اتخذ لقب أمير بدلا من أمير المؤمنين، وكذلك فعل أبناؤه. {cite:tarikh-khulafa-minhaj-1434 p. 423-425} كان الخليفة المعاصر [[person/al-mansur|المنصور]].
 
-يحتاج إلى مصدر إضافي: التاريخ، والتحويل إلى الميلادي مشتق.
+يحتاج إلى مصدر إضافي: التاريخ؛ يتم اشتقاق التحويل إلى CE.

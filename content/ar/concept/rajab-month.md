@@ -1,17 +1,18 @@
 ---
 id: concept/rajab-month
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/rajab-month.md}
 ---
-## تعريفه وفضله
-رجب الشهر السابع، وهو الأصب والفرد لأنه شهر حرام منفرد بين شهور حلال، وكانت العرب تعظمه وسمته شهر الله الأصم لأنه لا يسمع فيه صلصلة السلاح. {cite:athar-baqiya-thaqafa-2008}
+## التعريف والتميز
+رجب هو الشهر السابع، المسمى العساب والعزلة، وهو شهر مقدس يقف وحيدا بين الأشهر غير المقدسة؛ كرمه العرب وأطلقوا عليه اسم شهر الصم الإلهي، إذ لم يسمع فيه أي تصادم للأسلحة. {cite:athar-baqiya-thaqafa-2008}
 
-## حرمته
-هو أحد الأشهر الحرم بنص سورة التوبة، فحرم فيه القتال إلا لدفع صائل عند الجمهور، وتغلظ الذنوب فيه قيلا لمن قاتل ظالما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## قدسته
+وهو أحد الأشهر المقدسة حسب نص سورة التوبة؛ يحظر فيها القتال إلا لصد المعتدي، ومن وجهة نظر الأغلبية، والخطيئة فيها أشد على المعتدي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## ما وقع فيه
-اعتمر النبي في رجب سنة سبع عمرة القضاء بدل العمرة التي صدّ عنها، وروي أن الإسراء والمعراج كان في رجب لكن لم يثبت فيه نص معتمد. {cite:mubarakpuri-raheeq}
+## ما حدث فيه
+قام النبي بأداء عمرة في رجب في السنة السابعة، و"عمرة القدة" بدلا من التي أعيد إليها؛ كما ذكر أن الرحلة الليلية في رجب لكن لا نص موثوق يثبت ذلك. {cite:mubarakpuri-raheeq}
 
-## ما لا يثبت فيه
-لم يثبت في ليلة النصف من رجب ولا في الرغائب فضل صحيح عند المحدثين، وكثير من الأحاديث في فضل رجب ضعيفة أو موضوعة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## ما الذي لم يتم إثباته
+لا يثبت أي فضيلة سليمة لليلة منتصف رجب أو صلاة راغيب بين علماء الأحاديث؛ العديد من التقارير عن تميز رجب ضعيفة أو ملفقة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

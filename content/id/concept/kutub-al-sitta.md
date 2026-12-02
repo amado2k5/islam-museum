@@ -2,14 +2,14 @@
 id: concept/kutub-al-sitta
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/kutub-al-sitta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/kutub-al-sitta.md}
 ---
-## Ringkasan
-Enam buku dalam terminologi para ulama kemudian: [[work/sahih-al-bukhari|Sahih al-Bukhari]], [[work/sahih-muslim|Sahih Muslim]], [[work/sunan-abi-dawud|Sunan Abi Dawood]], [[work/jami-al-tirmidhi|Jami' al-Tirmidhi]], [[work/sunan-al-nasai|Sunan al-Nasa'i]], dan [[work/sunan-ibn-majah|Sunan Ibn Majah]]. {cite:sahih-al-bukhari} {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi} {cite:sunan-al-nasai} {cite:sunan-ibn-majah}
+## Ikhtisar
+Enam buku tersebut, menurut terminologi para sarjana berikutnya, adalah: [[work/sahih-al-bukhari|Sahih al-Bukhari]], [[work/sahih-muslim|Muslim yang otentik]], [[work/sunan-abi-dawud|Sunan Abi Dawood]], [[work/jami-al-tirmidhi|Jami al-Tirmidhi]], [[work/sunan-al-nasai|Sunan al-Nasa'i]]، و [[work/sunan-ibn-majah|Sinan bin Majah]]. {cite:sahih-al-bukhari} {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi} {cite:sunan-al-nasai} {cite:sunan-ibn-majah}
 
-## Statusnya
-Ini adalah kumpulan hadis paling menonjol yang disusun berdasarkan bab. Ini telah menjadi referensi paling komprehensif bangsa dalam hadis Nabi sejak abad kelima H. Sumber tambahan diperlukan untuk menentukan tanggal ini.
+## Status mereka
+Ini adalah kumpulan hadis paling menonjol yang berisi rantai transmisi yang diatur berdasarkan bab. Ini adalah referensi terluas dalam masyarakat untuk hadis Nabi sejak abad kelima H. Sumber tambahan diperlukan untuk mengonfirmasi sejarah ini.
 
-## Menghitung perbedaan
-Beberapa termasuk [[work/muwatta-malik|Muwatta]] atau Musnad Ahmad karya Malik menggantikan Sunan Ibn Majah. {cite:muwatta-malik}
+## Perbedaan dalam penghitungan
+Beberapa di antaranya antara lain [[work/muwatta-malik|Mota Malik]] Atau Musnad Ahmad menggantikan Sinan ibn Majah. {cite:muwatta-malik}

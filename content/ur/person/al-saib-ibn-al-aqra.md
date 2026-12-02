@@ -2,13 +2,14 @@
 id: person/al-saib-ibn-al-aqra
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-saib-ibn-al-aqra.md}
 ---
-## خلاصہ
-السائب بن الاقرع الثقفی۔ بلاذری روایت کرتے ہیں کہ عمر نے انھیں نعمان بن مقرن کے نام خط دے کر بھیجا اور غنائم کا نگران بنایا، اور ان سے کہا کہ باطل کو نہ اٹھانا اور حق کو نہ روکنا۔ {cite:futuh-buldan-maarif-1407 p.427}
+## جائزہ
+سیب بن اقرا الحقی۔ البلدھوری روایت کرتے ہیں کہ عمر نے انہیں النعمان ابن المقرین کو خط بھیجا، انہیں غنیمت کے لیے مقرر کیا اور کہا کہ جھوٹ غالب نہیں آنا چاہیے اور نہ ہی سچائی حرام ہونی چاہیے۔ {cite:futuh-buldan-maarif-1407 p.427}
 
-## غنائم
-السائب نے غنائم جمع کیں اور تقسیم کیں۔ ذو الموینتین ان کے پاس آئے اور انھیں قلعے میں موجود نخیرکان کے خزانے کا پتہ دیا، تو وہ قلعے پر چڑھے اور جواہرات کے دو صندوق لے آئے، اور عمر کے حکم سے انھیں بیچ دیا۔ {cite:futuh-buldan-maarif-1407 p.428}
+## انعامات
+السائب نے مال غنیمت جمع کیا اور تقسیم کر دیا۔ ذو المعیتین اس کے پاس آیا اور اسے قلعے میں موجود نخرکان کا خزانہ دکھایا۔ وہ اوپر گیا، دو زیورات کے صندوق لیے اور عمر کے حکم پر انہیں فروخت کر دیا۔ {cite:futuh-buldan-maarif-1407 p.428}
 
-## نوٹ
-یہ خبر صرف بلاذری کے ہاں ہے، اس لیے اضافی ماخذ درکار ہے۔
+## محققین کے لیے نوٹس
+- یہ رپورٹ صرف بیلڈوری کی طرف سے ہے اور اس کے لیے اضافی ماخذ درکار ہے۔

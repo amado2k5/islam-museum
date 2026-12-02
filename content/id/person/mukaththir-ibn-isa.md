@@ -2,11 +2,12 @@
 id: person/mukaththir-ibn-isa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/mukaththir-ibn-isa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/mukaththir-ibn-isa.md}
 ---
-## Ringkasan
-Pangeran Mukathir ibn Isa, Emir Mekah. Ibn al-Athir menyebutkan bahwa ia membangun benteng di Gunung Abi Qubays, sehingga Khalifah Amir al-Hajj Tashkin memerintahkan pemindahannya dan pendirian saudaranya [[person/dawud-ibn-isa|Dawud]] sebagai penggantinya. {cite:kamil-ibn-al-athir p. 77-78}
 
-## Perang Dhu al-Hijjah tahun 571 H
-Terjadi perang sengit di Mekah pada Dhu al-Hijjah 571 H, di mana al-Hajj menyerang Madinah. Mukathur melarikan diri ke bentengnya dan dikepung di sana, lalu meninggalkannya dan berangkat dari Mekah, dengan saudaranya Dawud mengambil alih emirat. {cite:kamil-ibn-al-athir p. 77-78}
+## Ikhtisar
+Pangeran Muqassar ibn Isa, Emir Mekah. Ibn al-Athir mengatakan ia membangun benteng di Gunung Abu Qubays, dan khalifah memerintahkan Emir Haji dicopot dan saudaranya diangkat [[person/dawud-ibn-isa|David]] Menggantikannya. {cite:kamil-ibn-al-athir p. 77-78}
+
+## Perang Dhu al-Hijjah 571 H
+Pada Dhu al-Hijrah 571 H, perang sengit pecah di Mekah, di mana al-Hajjaj menyerang kota tersebut. Muqaddhir melarikan diri ke bentengnya dan mengepung di sana; kemudian ia meninggalkan Mekah dan saudaranya Dawud mengambil alih komando. {cite:kamil-ibn-al-athir p. 77-78}

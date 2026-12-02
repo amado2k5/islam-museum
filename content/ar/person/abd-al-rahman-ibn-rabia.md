@@ -1,15 +1,16 @@
 ---
 id: person/abd-al-rahman-ibn-rabia
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-rahman-ibn-rabia.md}
 ---
-## موجز
-عبد الرحمن بن ربيعة أمير [[place/bab-al-abwab|الباب]] ⁦(باب الأبواب)⁩ في خلافة [[person/uthman-ibn-affan|عثمان]]. قتل سنة 32هـ في غزوه نحو [[place/balanjar|بلنجر]]. {cite:kamil-ibn-al-athir p. 503 v.2}
+## نظرة عامة
+عبد الرحمن بن ربيعة، أمير [[place/bab-al-abwab|باب ⁦(بوابة البوابات)⁩]] في خلافة [[person/uthman-ibn-affan|عثمان]]. قتل في عام 32ه خلال غارته نحو [[place/balanjar|بالانجار]]. {cite:kamil-ibn-al-athir p. 503 v.2}
 
-## غزوة بلنجر
-كتب إليه عثمان ينهاه عن اقتحام الدروب بالمسلمين، خشية أن يقتلوا. ولم يرجع عن مقصده، فاجتمع عليه الترك والخزر وقاتلوه قتالاً شديداً، فقتل. وكان يقال له «ذو النور»، وهو اسم سيفه. {cite:kamil-ibn-al-athir p. 503 v.2}
+## الغارة على بالانجار
+كتب له عثمان يمنعه من إرسال المسلمين إلى الممرات خوفا من قتلهم. لم يتراجع عن هدفه، فتجمع الأتراك والخزر ضده وقاتلوه بشراسة، فقتل. كان يدعى "ذو النور" ⁦("صاحب النور")⁩, وهو اسم سيفه. {cite:kamil-ibn-al-athir p. 503 v.2}
 
-يذكر ابن الأثير أن أهل بلنجر وضعوا جسده في تابوت يستسقون به. {cite:kamil-ibn-al-athir p. 503 v.2}
+يقول ابن الأثير إن أهل بلنجر وضعوا جسده في تابوت واستخدموه لطلب المطر. {cite:kamil-ibn-al-athir p. 503 v.2}
 
-تاريخ الوفاة مشتق من السنة الهجرية، والتحويل غير مؤكد.
+تاريخ وفاته مشتق من السنة الهجرية، والتحول غير مؤكد.

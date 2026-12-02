@@ -2,13 +2,13 @@
 id: place/al-tabasayn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-tabasayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/al-tabasayn.md}
 ---
-## Özet
-İki Taba, biri Tabas diğeri yoldaş olan iki kaledir; palmiye ağaçlarıyla kaplı bir kaledir ve Horasan'a açılan kapıdır. Abdullah ibn Badil ibn Warqa'al-Khuza'i, Ebu Musa'dan bir savaşçı olarak onlara ulaştı ve ganimetleri ele geçirdi. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Tabsain: Biri Tabas diğeri Kareen olarak adlandırılan kalelerdir. Bunlar çok sayıda palmiye ağacı bulunan topraklardır ve Horasan'a açılan kapıdır. Abdullah ibn Badil ibn Waraqa al-Khaza'i, Ebu Musa tarafından gönderilen bir baskınla onlara ulaşmış ve ganimet almıştır. {cite:futuh-buldan-maarif-1407}
 
-## Uzlaşma
-Ailelerinden bir grup Ömer'e geldi, altmış bin dolar barıştı, yetmiş beş bin denir ve onlara bir mektup yazdı. Abdullah bin Amir, Horasan'ı işgal ettiğinde barışmalarını teyit etti. {cite:futuh-buldan-maarif-1407}
+## Barış
+İki kalenin halkı Ömer'e geldi ve altmış bin, denildiği gibi yetmiş beş bin karşılığında onunla bir antlaşma yaptı ve onlara bir mektup yazdı. Abdullah ibn Amir, Horasan'a saldırdığında barışlarını teyit etti. {cite:futuh-buldan-maarif-1407}
 
-Ek bir kaynak gerektirir: Giriş verilerinde sayfadan bahsedilmiyor.
+Ek bir kaynak gereklidir: giriş verileri sayfa numarasını sağlamaz.

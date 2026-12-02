@@ -1,19 +1,20 @@
 ---
 id: polity/uqaylid-dynasty
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/uqaylid-dynasty.md}
 ---
-## موجز
-الدولة العقيلية دولة بني عقيل بن كعب بن ربيعة بن عامر بن صعصعة، بالموصل والجزيرة. أسسها في عرض ابن خلدون [[person/muhammad-ibn-al-musayyib|محمد بن المسيب]]. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+## نظرة عامة
+دولة العقلية لبني عقيل بن كعب بن ربيعة بن أمير بن صسعداء، في الموصل والجزيرة. يضع ابن خلدون تأسيسها في [[person/muhammad-ibn-al-musayyib|محمد بن المسيب]]. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
 ## الصعود
-استفحل أمرهم عند فشل دولة بني حمدان. فملكها أبو الدرداء محمد بن المسيب، ثم أخوه المقلد الملقب حسام الدولة، بضمان بهاء الدولة البويهي. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+ازدادت علاقتهما عندما فشلت دولة الحمدانيين. كان أبو الدرداء محمد بن المسييب يسيطر عليها، ثم أخوه المقلد، المعروف باسم حسام الدولة، تحت كفالة بهاء الدولة البوييدي. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-كان للمقلد الموصل والكوفة والقصر والجامعان. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+كان للمقلد الموصل والكوفة والقصر والمسجدان. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-## الخلفاء
-تداولها أبناؤه قرواش وبدران وذراعهم، حتى أفضت إلى مسلم بن قريش. ومدّ مسلم ملكها إلى الشام وحلب. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+## الحكام
+خلف أبناؤه قيراوش وبدران وأخوهم بعضهم البعض، حتى انتقلت إلى مسلم بن قريشيش. وسع المسلم حكمه إلى سوريا وحلب. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
 ## ما لم يُذكر هنا
-يحتاج إلى مصدر إضافي: تاريخ البداية والنهاية.
+هناك حاجة إلى مصدر ثان: تواريخ البداية والنهاية.

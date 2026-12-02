@@ -2,10 +2,11 @@
 id: place/plovdiv
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/plovdiv.md}
 ---
-## خلاصہ
-پلوودیف کو جرمن آثاریاتی ادارہ آباد مقام اور آثاریاتی مقام کے طور پر درج کرتا ہے، جو بلدیہ پلوودیف کے تحت ہے۔ {cite:idai-gazetteer 2066626}
+## جائزہ
+پلوودیو میں جرمن انسٹی ٹیوٹ آف آرکیالوجی کو پلوودیو میونسپلٹی کے اندر ایک آباد مقام اور آثار قدیمہ کی جگہ کے طور پر رجسٹرڈ ہے۔ {cite:idai-gazetteer 2066626}
 
-## آئی ڈائی گزیٹیئر میں
-جرمن آثاریاتی ادارے کا اشاریہ اس مقام کو نمبر 2066626 کے تحت ترجیحی نام «Philippopel» کے ساتھ آباد مقام اور آثاریاتی مقام کے طور پر درج کرتا ہے؛ درجہ بندی میں اس کا والد بلدیہ پلوودیف ہے۔ درج ناموں میں «Filibe»، «Φιλιππούπολη»، «Plovdiv» شامل ہیں، اور یہ مقام کو جیونیمز نمبر 728193 سے جوڑتا ہے۔ {cite:idai-gazetteer 2066626}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن انسٹی ٹیوٹ آف آرکیالوجی کی iDAI.gazetteer ویب سائٹ پر اس جگہ کو 2066626 کے تحت ترجیحی نام 'فلپوپل' کے تحت درج کیا گیا ہے، اور اسے ایک آباد اور آثار قدیمہ کی جگہ کے طور پر درجہ بندی کیا گیا ہے؛ درجہ بندی میں مرکزی مقام پلوودیو میونسپلٹی ہے۔ 'فلپی'، 'Φιλιππούπολη' اور 'پلوودیو' کے ناموں میں، یہ جگہ جغرافیائی ناموں سے منسلک 728193 ہے۔ {cite:idai-gazetteer 2066626}

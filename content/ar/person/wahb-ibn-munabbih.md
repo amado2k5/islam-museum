@@ -1,17 +1,17 @@
 ---
 id: person/wahb-ibn-munabbih
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/wahb-ibn-munabbih.md}
 ---
-
-## موجز
-وهب بن منبه، أبو عبد الله، من الأبناء. ذكره المسعودي وابن خلدون. {cite:muruj-al-dhahab p.191}
+## نظرة عامة
+وهب بن منبي أبو عبد الله من أبناء ⁦(أبنا)⁩. ذكره المسعودي وابن خلدون {cite:muruj-al-dhahab p.191}.
 
 ## الوفاة
-مات بصنعاء وهو ابن تسعين سنة، سنة 104هـ وقيل سنة 110هـ. ويشير المسعودي إلى أن أصحاب التواريخ اختلفوا في وفاته. {cite:muruj-al-dhahab p.191}
+توفي في صنعاء عن عمر يناهز التسعين، في عام 104 ه، ويقال إنه في سنة 110 ه. يشير المسعودي إلى أن كتاب التاريخ اختلفوا عند وفاته {cite:muruj-al-dhahab p.191}.
 
-## عند ابن خلدون
-يعده ابن خلدون فيمن أدخلوا في التفسير أخبار بني إسرائيل الموضوعة، التي حذر منها الرسول في الحديث الذي نقله. {cite:muqaddima-ibn-khaldun p.27}
+## في ابن خلدون
+يعتبره ابن خلدون من بين الذين جلبوا في التفسير الروايات الكاذبة لبني إسرائيل، والتي حذر منها الرسول في حديث نقل عنه ابن خلدون {cite:muqaddima-ibn-khaldun p.27}.
 
-هذا حكم ابن خلدون، وتقييم علماء آخرين له يحتاج إلى مصدر إضافي.
+هذا حكم ابن خلدون. تقييمات العلماء الآخرين عنه تحتاج إلى مصدر إضافي.

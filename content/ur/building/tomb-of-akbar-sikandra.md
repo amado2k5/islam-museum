@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/brookes-gardens-of-paradise-1987, pp. 136, 154"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/brookes-gardens-of-paradise-1987, pp. 136, 154"
 ---
 ## خلاصہ
 سکندرہ ⁦([[place/agra|آگرہ]] کے قریب)⁩ میں [[person/jalal-al-din-akbar|اکبر]] کا مقبرہ بادشاہ نے اپنی زندگی میں، اپنا مقبرہ خود بنوانے کی تیموری روایت کے مطابق، شروع کیا اور اس کے بیٹے نے مکمل کیا۔ {cite:brookes-gardens-of-paradise-1987 p.136}

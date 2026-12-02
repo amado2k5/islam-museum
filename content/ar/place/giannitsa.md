@@ -1,11 +1,12 @@
 ---
 id: place/giannitsa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/giannitsa.md}
 ---
-## موجز
-يانيتسا مدينة في وحدة بيلا الإقليمية في مقدونيا اليونانية، يسجلها المعهد الألماني للآثار موضعًا مأهولًا وموقعًا أثريًا. {cite:idai-gazetteer 2299219}
+## نظرة عامة
+يانيتسا هي مدينة تقع في الوحدة الإقليمية بيلا في مقدونيا اليونانية، وقد سجلها المعهد الألماني للآثار كمكان مأهول وموقع أثري. {cite:idai-gazetteer 2299219}
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2299219 باسم «Giannitsa» بالألمانية، ويصنفه موقعًا أثريًا وموضعًا مأهولًا، وأصله في التسلسل الإداري وحدة بيلا. ويورد من أسمائه «Γιαννιτσά» باليونانية و«Яница» بالروسية و«Yiannitsá» و«Yenitsá». ويربطه بالرقم 733776 في جيونيمز وبمعرّفات في أراكنه وزينون. {cite:idai-gazetteer 2299219}
+يدرج iDAI.gazetteer التابع للمعهد الألماني للآثار هذا المكان تحت رقم 2299219 مع الاسم المفضل «جيانيتسا» ⁦(بالألمانية)⁩، ويصنف كموقع أثري ومكان مأهول؛ والدته في التسلسل الهرمي هي الوحدة الإدارية بيلا. من بين الأسماء التي يسجلها: «Γιαννιτσά» ⁦(باليونانية)⁩، «Яница» ⁦(بالروسية)⁩، «يانيتسا» و«ينيتسا». يربط المكان بأسماء الجيونيمز رقم 733776 ومعرفات أراكني وزينون. {cite:idai-gazetteer 2299219}

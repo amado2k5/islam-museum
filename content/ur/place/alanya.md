@@ -2,10 +2,11 @@
 id: place/alanya
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/alanya.md}
 ---
-## خلاصہ
-الانیا ترکی کے صوبہ انطالیہ کا ایک قصبہ اور ضلع ہے۔ یہ صفحہ جرمن اشاریے کے اندراج پر قائم ہے۔
+## جائزہ
+الانیا ترکی کے صوبہ انطالیہ کا ایک شہر اور علاقہ ہے، اور یہ صفحہ جرمن جغرافیائی ڈائریکٹری میں فراہم کردہ معلومات کے مطابق ہے۔
 
-## آئی ڈی اے آئی اشاریے میں
-جرمن آثاریاتی ادارے کا اشاریہ آئی ڈی اے آئی اس مقام کو نمبر 2280263 کے تحت ترجیحی نام «Alanya» [جرمن] کے ساتھ درج کرتا ہے اور اسے آباد مقام کے درجے میں رکھتا ہے؛ درجہ بندی میں اس کا والد «Antalya (Provinz)» ہے جو انتظامی اکائی ہے۔ دیگر ناموں میں «Coracesium»؛ «Alaia»؛ «ألانيا» [عربی] شامل ہیں۔ اندراج کے ساتھ یہ شناختیں ہیں: جیو نیمز 324190، GND 4206264-0۔ {cite:idai-gazetteer 2280263}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن انسٹی ٹیوٹ آف آرکیالوجی ⁦(نمبر 2280263)⁩ کی iDAI.gazetteer ویب سائٹ اس مقام کو مقامی مقام کے طور پر ترجیحی نام "الانیا" [جرمن میں] کے تحت درج کرتی ہے؛ اس کی الحاقی اتھارٹی "انطالیہ ⁦(پرووینز)⁩" ہے، جو ایک انتظامی یونٹ ہے۔ یہ "کیوراسیم"، "الایا"، اور "الانیا" [عربی میں] کے ناموں کے تحت بھی درج ہے۔ اس کے شناختی نام 324190 اور GND 4206264-0 ہیں۔ {cite:idai-gazetteer 2280263}

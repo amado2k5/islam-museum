@@ -1,12 +1,16 @@
 ---
 id: person/hashim-ibn-utba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hashim-ibn-utba.md}
 ---
-## موجز
-هاشم بن عتبة بن أبي وقاص الزهري، ويعرف بالمرقال. وهو من بني أبي وقاص. وقد ذكر البلاذري أنه ذهبت عينه يوم [[event/battle-of-yarmuk|اليرموك]]، فيمن ذهبت أعينهم فيه، مثل الأشعث بن قيس وقيس بن مكشوح. {cite:futuh-buldan-maarif-1407}
 
-يذكر المسعودي أنه كان على مدد الشام إلى القادسية: خمسة آلاف فارس من ربيعة ومضر وألف من اليمن، ومعهم القعقاع بن عمرو، بعد فتح دمشق بشهر. {cite:muruj-al-dhahab p. 609}
+## نظرة عامة
+هاشم بن عتبة بن أبي وقاص الزهري، المعروف بالمرقل. كان من بني أبي وقاص. يذكر البلذوري أنه فقد عينه في يوم [[event/battle-of-yarmuk|يارموك]]، وآخرين فقدوا أعينهم هناك، مثل الأشعث بن قيس وقيس بن مكسوح. {cite:futuh-buldan-maarif-1407}
 
-وعند المسعودي قُتل بصفين هو وذو الكلاع صاحب راية حمير. وتناول ابنه اللواء حين قتل. ووقف علي على مصرعه ومصرع من قتل حوله من الأسلميين، فترحم عليهم وأنشد بيتاً في مدحهم. {cite:muruj-al-dhahab p. 674-675}
+## في القادسية
+يروي المسعودي أنه قاد التعزيزات المرسلة من سوريا إلى القادسية: خمسة آلاف فارس من ربيعة ومدر، وألف من اليمن، معهم القعاقع بن عمرو، بعد شهر من فتح دمشق. {cite:muruj-al-dhahab p. 609}
+
+## في سيفين
+وبحسب المسعودي، قتل في صفين مع ذو الكلع، حامل راية الحميار. رفع ابنه الراية عندما قتل. وقف علي فوق جثته وجثث الأسلميين التي قتلت حوله؛ طلب رحمة الله عليهم وتلاقى آية في مدحهم. {cite:muruj-al-dhahab p. 674-675}

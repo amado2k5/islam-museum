@@ -2,10 +2,11 @@
 id: person/abu-khirash-huwaylid-al-hudhali
 lang: ar
 source_lang: en
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), translation from English"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-khirash-huwaylid-al-hudhali.md}
 ---
-## موجز
-أبو خراش حويلد بن مرة الهذلي شاعر مخضرم من هذيل، أسلم ومات في خلافة عمر، لدغته حية وهو يستقي ماءً لحجاج يمنيين كانوا يُلزمون الخليفة بدية. وقّع المدخل هـ. بيريس. {cite:encyclopaedia-of-islam-2 vol. 1 p. 155}
+## نظرة عامة
+أبو خيراش حويلد بن مرى الهدلي كان شاعرا عربيا من المحرم العربي، شاعرا من فترة الانتقال من الفترة ما قبل الإسلام من قبيلة هضايل. تقول موسوعة، الموقع من قبل ح. بيريز، إنه أصبح مسلما وتوفي تحت خلافة عمر، بسبب لدغة أفعى أثناء سحبه للحجاج اليمنيين، الذين طلب منهم دفع دماء الخليفة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 155}
 
-## سرعته وإخوته
-يعدّه المؤرخون من فرسان الجاهلية الذين يسبقون الخيل في العدو، وشاركه هذه المزية تسعة من إخوته، أبو جندب وعروة والأحبّ والأسود وأبو الأسود وعمرو وزهير وسفيان، وكانوا شعراء مرموقين. وطُبع ديوانه بليبزيغ سنة 1933م بتحقيق ج. هيل. {cite:encyclopaedia-of-islam-2 vol. 1 p. 155}
+## سبيد وإخوته
+يعتبر من بين المحاربين ما قبل الإسلام الذين كانوا يستطيعون الركض أسرع من الخيول، وهو تميز يشترك فيه مع إخوته التسعة أبو جندب، وعروة، الأحباب، الأسود، أبو الأسود، عمرو، زهير وسفيان، الذين كانوا أيضا شعراء ذوي مكانة. نشر ديوانه بواسطة ج. هيل ⁦(لايبزيغ، 1933)⁩. {cite:encyclopaedia-of-islam-2 vol. 1 p. 155}

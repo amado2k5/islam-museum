@@ -2,11 +2,15 @@
 id: person/yahya-ibn-yamur
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yahya-ibn-yamur.md}
 ---
-## خلاصہ
-یحیی بن یعمر لیثی بصری، ابو سلیمان، تابعین کے علماء میں سے، ۱۲۹ھ میں وفات پائی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3496}
+## جائزہ
+یحییٰ ابن یمور اللیطی البصری، ابو سلیمان، خلیفاء میں ایک عالم ⁦(وفات 129 ہجری)⁩۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3496}
 
-## مصحف کی نقطہ کاری اور قراءت کی سند میں
+## ٹرانسپورٹیشن اور دفتر
+انہوں نے عثمان، علی، عمار، ابو ظهر، اور ابو ہریرہ سے روایت کی۔ کہا جاتا ہے کہ وہ قرآن کی نقول شائع کرنے والے پہلے شخص تھے، اس لیے الحجاج نے انہیں مرو میں جج مقرر کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3496}
 
-زرکشی، مصحف پر پہلے نقطے لگانے والوں کی خبروں کے ضمن میں، بتاتے ہیں کہ ابن سیرین کے پاس ایک مصحف تھا جس پر یحییٰ بن یعمر نے ان کے لیے نقطے لگائے۔ {cite:burhan-dar-al-hadith-2006 p. 177} سیوطی انہیں ان لوگوں میں گنتے ہیں جن کے بارے میں کہا گیا کہ انہوں نے سب سے پہلے شکل و نقط رکھے، ابو الاسود، حسن بصری اور نصر بن عاصم کے ساتھ۔ {cite:itqan-suyuti-calcutta-1852 p. 868} «النشر» میں ہے کہ انہوں نے ابو الاسود دؤلی پر پڑھا اور ابو عمرو بن العلاء اور عبد اللہ بن ابی اسحاق حضرمی نے ان پر۔ {cite:nashr-dahman-damascus-1345-v1 p. 143}
+## مشاف کے نکات اور ریڈنگ سیریز میں
+
+الزرکاشی نے مشاوف کے پہلے کاشتکار کے بیانات میں ذکر کیا ہے کہ ابن سرین کے پاس ایک مشرف تھا جو یحییٰ ابن یامر نے اس کے لیے قائم کیا تھا۔ {cite:burhan-dar-al-hadith-2006 p. 177} السیوتی نے انہیں ان لوگوں میں شامل کیا ہے جنہوں نے ابو الاسود، الحسن البصری، اور نصر ابن عاصم کے ساتھ پہلے حرف علت اور حروف علت کے نشان دیے۔ {cite:itqan-suyuti-calcutta-1852 p. 868} نصر ایڈیشن میں، انہوں نے ابو الاسود الداعی کے تحت تعلیم حاصل کی، اور ابو عمرو بن العلاء اور عبداللہ ابن ابی اسحاق الحضرمی نے بھی ان کے تحت تعلیم حاصل کی۔ {cite:nashr-dahman-damascus-1345-v1 p. 143}

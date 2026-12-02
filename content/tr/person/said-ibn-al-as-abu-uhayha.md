@@ -2,17 +2,17 @@
 id: person/said-ibn-al-as-abu-uhayha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/said-ibn-al-as-abu-uhayha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/said-ibn-al-as-abu-uhayha.md}
 ---
 ## Özet
-Ebu Halid, Amr ve Aban; Taif yakınlarındaki El-Dhuraybah'ta servetiyle birlikte öldü. İbn İshaq, oğlu Amr'a okuduğu ayetleri anlatır. {cite:ibn-hisham-saqqa 4/4}
+Ebu Halid, Amr ve Aban'ın kozmolojisi. Taif bölgesindeki bir ahırda mülkünün yakınında öldü. İbn İshaq, oğlu Amr için yazdığı bazı dizeleri alıntıladı. {cite:ibn-hisham-saqqa 4/4}
 
 ## Etiyopyalı göçmenler bölümünde
-İbn İshak, onu Amr ibn Sa'id'in babası olarak anmış ve oğlu Amr için okuduğu ayetleri ona atfetmişti. {cite:ibn-hisham-saqqa 4/4} Taif yakınlarındaki El-Hureybe'de orada serveti varken öldüğünü söyledi. {cite:ibn-hisham-saqqa 4/4}
+İbn İshak, onu Amr ibn Sa'id'in babası olarak görmüş ve oğlu Amr için yazdığı dizeleri ona atfetmişti. {cite:ibn-hisham-saqqa 4/4} Taif bölgesindeki Zariba mülkünün yakınında öldüğünü söyledi. {cite:ibn-hisham-saqqa 4/4}
 
 ## Kabile
-İbn İshak'a göre, soyunu Banu [[group/banu-abd-shams|Abd Şems]] 'e {cite:ibn-hisham-saqqa 4/4} kadar takip eder
+İbn İşak'a göre, aralarındaki bağ [[group/banu-abd-shams|Bani Abd Shams]] Evet, öyle. {cite:ibn-hisham-saqqa 4/4}
 
-## Kaynak ve hemşirelik notları
-- "Al-Dhareeba" konum adı sayfa 4'te gösterildiği gibi çizilmiştir; bu grupta konumu sağlanamamıştır.
+## Köken ve Gelenek Üzerine Notlar
+- Yerin adı 'Zarba' olarak 4. sayfadaki resme göre yazılmıştır; bu sefer yeri araştırılmamıştır.

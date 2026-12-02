@@ -1,14 +1,15 @@
 ---
 id: person/ahmad-al-wattasi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ahmad-al-wattasi.md}
 ---
 ## موجز
-الملك الوطاسي المهزوم في [[event/battle-bir-uqba-943|موقعة بئر عقبة]] سنة ٩٤٣هـ/١٥٣٦م {cite:dawlat-uthmaniyya-salabi p. 221}.
+هزم ملك الواتاسيين في [[event/battle-bir-uqba-943|بئر عقبة]] في عام 943/1536 {cite:dawlat-uthmaniyya-salabi p. 221}.
 
 ## الهزيمة
-تخلت عنه قبائل الخلوط التي كانت القوة الأمامية لجيشه فنشرت الفوضى فيه، فهُزم أمام السعديين قرب وادي العبيد {cite:dawlat-uthmaniyya-salabi p. 221}.
+انشقت قبائل الخلوت التي شكلت طليعة جيشه ونشرت الفوضى فيها؛ سقط أمام السعادة قرب وادي العابد {cite:dawlat-uthmaniyya-salabi p. 221}.
 
-## التقرب من البرتغال
-قرّبته الهزيمة من البرتغال فوقّع معها معاهدة أحد عشر عاماً تضع المغاربة المقيمين في ضواحي أصيلا وطنجة والقصر الصغير تحت قضاء ملك فاس، وتجيز للرعايا الوطاسيين التجارة هناك باستثناء الأسلحة والمحظورات، وتحظر شراء الغنائم المأخوذة من المغاربة من المراكب العثمانية والفرنسية {cite:dawlat-uthmaniyya-salabi p. 221-222}.
+## نحو البرتغال
+دفعته الهزيمة إلى عقد معاهدة لمدة أحد عشر عاما مع البرتغال، وضع المغاربة حول عاصلة وطنجة وقصر الأصغر تحت سلطة ملك فاس، وسمح بالتجارة للمواطنين الوطاسيين هناك باستثناء الأسلحة والمهربات، وحظر شراء الغنائم التي أخذت من المغاربة من السفن العثمانية أو الفرنسية {cite:dawlat-uthmaniyya-salabi p. 221-222}.

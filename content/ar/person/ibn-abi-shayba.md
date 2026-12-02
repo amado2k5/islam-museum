@@ -1,14 +1,15 @@
 ---
 id: person/ibn-abi-shayba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ibn-abi-shayba.md}
 ---
 ## نظرة عامة
-عبد الله بن محمد بن أبي شيبة العبسي، مولاهم، الكوفي، أبو بكر، حافظ للحديث. تؤرخ ترجمته ولادته بسنة 159 هـ الموافقة 776م ووفاته بسنة 235 هـ الموافقة 849م {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}.
+عبد الله بن محمد بن أبي شيبة العبسي، من خلال النزعة الكوفي أبو بكر، كان حفظا للحديث. تعود الذكريات إلى ميلاده إلى عام 159 ه، أي عام 776 م، ووفاته إلى 235 ه، أي 849 م. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}.
 
-## مؤلفاته
-ذكر الزركلي أن له في الحديث كتباً، منها المسند، والمصنف في الأحاديث والآثار، مطبوع في خمسة أجزاء، وكتاب الإيمان، مطبوع، وكتاب الزكاة، مطبوع {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}.
+## الأعمال
+يذكر الزركلي أنه كتب كتبا عن الأحاديث، منها المسند؛ ومصنى الأحاديث والتقارير، المطبوعة في خمسة أجزاء؛ وكتاب الإيمان المطبوع؛ وكتاب الزكاة المطبوع {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}.
 
-## وفاته
-توفي سنة 235 هـ الموافقة 849م {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}. والترجمة قصيرة لا تزيد على هذا.
+## Décès
+توفي في عام 235 ه، أي عام 849 ميلادي. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 pp. 117-118}. المدخل قصير ولا يقول شيئا أكثر.

@@ -2,13 +2,13 @@
 id: person/shahrak
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/shahrak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/shahrak.md}
 ---
 ## Özet
-İran'ın Marzbanı ve valisi Şehrak. İletilen materyal, Araplar Pers'e geldiğinde karşılaştığı en büyük karşılaşma olarak tanımlanır, bu yüzden büyük bir grup topladı ve Rishahr'a kadar yürüdü. {cite:futuh-buldan-maarif-1407}
+Perslerin kaptanı ve hükümdarı Şehrak. Gönderilen materyaller, Araplar Pers'e ulaştığında karşılaştığı en büyük çatışma olarak tanımlanır; büyük gruplar toplayıp Rashhar'a kadar yürürler. {cite:futuh-buldan-maarif-1407}
 
-## Reshahr
-[[event/battle-of-rayshahr|Rishahr Muharebesi]]'ne katıldı; burada Suwar bin Hammam al-Abdi'nin atı tarafından bıçaklanıp öldürüldüğü yer aldı. Vadiye bir grup halinde bir adam gönderdi ve onlara kaçak geçmemelerini, sadece kendisini öldürmelerini emretti. {cite:futuh-buldan-maarif-1407}
+## Ay
+Katılım [[event/battle-of-rayshahr|Richard Muharebesi]], burada Suwar ibn Hammam al-Abdi atını bıçaklayıp öldürdü. Vadiye bir adam gönderdi ve kaçak olmamasını emretti, ancak onu öldürürlerse geçti. {cite:futuh-buldan-maarif-1407}
 
-Ek bir kaynağa ihtiyacı var.
+Ek kaynaklara ihtiyaç vardır.

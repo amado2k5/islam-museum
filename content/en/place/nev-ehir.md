@@ -1,11 +1,12 @@
 ---
 id: place/nev-ehir
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/place/nev-ehir.md}
 ---
-## Overview
-Nevşehir is a city recorded by the German Archaeological Institute as a populated place in Nevşehir Province. {cite:idai-gazetteer 2194610}
+## Summary
+Nowshahr is a city listed by the German Archaeological Institute as a populated site within the province of Nowshahr. {cite:idai-gazetteer 2194610}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2194610 with the preferred name «Nevşehir», classed as a populated place; its parent in the hierarchy is the administrative unit Nevşehir Province. It records the Arabic form «نوشهر» and names in Turkish, English, German, French and other languages, and it links the place to GeoNames no. 303831. {cite:idai-gazetteer 2194610}
+The German Archaeological Institute's catalog records this site with the number 2194610 as 'Nevşehir,' classifying it as a habitable place, and its origin in the administrative hierarchy is the province of Nevşehir. Its Arabic name is 'Nowşehir,' and the names are given in Turkish, English, German, French, and others, as well as related to the 303831 number in Geonimez. {cite:idai-gazetteer 2194610}
