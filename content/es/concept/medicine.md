@@ -2,17 +2,14 @@
 id: concept/medicine
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/medicine.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-02, source: content/en/concept/medicine.md}
 ---
-## Resumen
-Al comienzo del primer libro del Canon de la Medicina, Ibn Sina define la medicina como la ciencia mediante la cual se conocen las condiciones del cuerpo humano, en términos de lo que se vuelve sano y lo que se aparta de la integridad, para que la salud presente pueda mantenerse y lo que se ha perdido pueda recuperarse. {cite:canon-ibn-sina-print-v1 p.13}
+## Visión general
+[[person/ibn-sina|Ibn Sina (Avicenna)]] establecer la definición de medicina en la primera enseñanza de Fann 1 del primer libro del Canon, "Sobre la definición de la medicina y sus sujetos entre las cosas naturales". {cite:canon-ibn-sina-print-v1 p. 13} La medicina era la ciencia por la cual se conocen los estados del cuerpo humano en la medida en que el cuerpo está sano y en la medida en que se aparta de la salud. {cite:canon-ibn-sina-print-v1 p. 13} Registró el dicho de que la medicina es en parte teórica y en parte práctica, y sostuvo que ambas partes son conocimiento. {cite:canon-ibn-sina-print-v1 p. 13} Una parte era la ciencia de los principios de la medicina, la otra la ciencia de cómo practicarla. {cite:canon-ibn-sina-print-v1 p. 13} La parte teórica limitaba la instrucción a la creencia establecida, y sus ejemplos eran que las fiebres son de tres tipos y los temperamentos nueve. {cite:canon-ibn-sina-print-v1 p. 13} Por práctica él no se refería a la acción en sí misma, ni a los movimientos corporales; su ejemplo era que en las inflamaciones calientes se aplicaba primero lo que repele, enfría y disuelve. {cite:canon-ibn-sina-print-v1 p. 13} Se objetó que los estados del cuerpo son tres: salud, enfermedad y un tercer estado que no es ninguno de los dos. {cite:canon-ibn-sina-print-v1 p. 14} Su respuesta fue que apartarse de la salud ya incluye la enfermedad. {cite:canon-ibn-sina-print-v1 p. 14}
 
-## Medicina: teoría y práctica
-Ibn Sina explica que la medicina se divide en teórica y práctica. Lo que quiere decir con esto no es una división entre enseñar la ciencia y llevar a cabo el trabajo; más bien, una de sus dos partes es la ciencia de sus principios, y la otra es la ciencia de cómo practicarla. {cite:canon-ibn-sina-print-v1 p.13}
+## Los sujetos
+Dado que la medicina considera el cuerpo en cuanto es saludable o se aleja de la salud, era necesario conocer sus causas y accidentes. {cite:canon-ibn-sina-print-v1 p. 14} Sostenía que las causas son de cuatro tipos: material, eficiente, formal y final. {cite:canon-ibn-sina-print-v1 p. 14} Las causas materiales eran las cosas en las que se constituyen la salud y la enfermedad; el sujeto más cercano era un órgano o un espíritu, y el sujeto más lejano los humores. {cite:canon-ibn-sina-print-v1 p. 14} Las causas eficientes eran aquellas que alteran o preservan los estados del cuerpo. {cite:canon-ibn-sina-print-v1 p. 14} Las causas formales eran los temperamentos, los poderes que surgen después de ellos y las composiciones. {cite:canon-ibn-sina-print-v1 p. 14} Las causas finales eran las acciones, y el conocimiento de las acciones requería conocimiento de los poderes. {cite:canon-ibn-sina-print-v1 p. 15}
 
-## Sus temas y causas
-Entre los temas de la medicina en su relato se encuentran los elementos, los temperamentos, los humores, los órganos, los espíritus, las facultades y las acciones, junto con los estados del cuerpo de salud, enfermedad y equilibrio, y sus causas. Las causas de la salud y la enfermedad son de cuatro tipos: materiales, eficientes, formales y definitivas. Como menciona Ibn Sina en el margen, estas son las cuatro causas que Aristóteles abordó. {cite:canon-ibn-sina-print-v1 p.14} {cite:canon-ibn-sina-print-v1 p.15}
-
-## Lo que se toma de la filosofía natural
-El médico toma de la ciencia de la naturaleza algunos principios, como los elementos y la esencia de los temperamentos y humores, y no está obligado a demostrarlos dentro de su oficio. {cite:canon-ibn-sina-print-v1 p.17} Sobre los temperamentos, dice que el médico debe tomar del filósofo natural lo que concierne a la moderación. {cite:canon-ibn-sina-print-v1 p.19}
+## El objetivo
+En cuanto a la realización de la investigación, su tarea era preservar la salud y eliminar la enfermedad. {cite:canon-ibn-sina-print-v1 p. 15} Como médico, uno solo tenía que concebir algunas de estas cosas en cuanto a su esencia. {cite:canon-ibn-sina-print-v1 p. 15} Censuraba a los médicos que se proponían demostrar los elementos y el temperamento. {cite:canon-ibn-sina-print-v1 p. 15}
