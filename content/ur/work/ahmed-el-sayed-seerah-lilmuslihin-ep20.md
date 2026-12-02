@@ -102,7 +102,7 @@ translators: []
 - وہ سات سو مسلمانوں اور تین ہزار مشرکین کے درمیان شدید گتھم گتھا لڑائی اور شروع میں مسلمانوں کی واضح برتری کا بیان کرتا ہے، اور آل عمران کی وہ آیت ذکر کرتا ہے جس کے مطابق اللہ نے اپنا وعدہ پورا کیا جب وہ دشمن کو قتل کر رہے تھے۔ {cite:podcast-ahmed-el-sayed seerah-lilmuslihin/ep20}
 - وہ براء سے روایت کرتا ہے کہ قریش کی عورتیں، جن میں ہند بنت عتبہ بھی تھیں، پہاڑ میں اتنی تیزی سے بھاگیں کہ ان کے پازیب نظر آنے لگے۔ {cite:podcast-ahmed-el-sayed seerah-lilmuslihin/ep20}
 
-اس حصے سے متعلق عجائب گھر کے اندراجات: [[event/uhud-first-duel|احد میں پہلا معرکہ]]، [[person/hamza|حمزة بن عبد المطلب]]، [[event/uhud-banner-struggle|مکی بینر کے لیے جدوجہد]]، [[event/uhud-banner-bearers|احد میں قریش کے معیار پر جنگ]]، [[group/banu-abd-dar|بنو عبد الدار]]، [[person/abu-sufyan-ibn-harb|ابو سفیان بن حرب]]، [[event/uhud-initial-victory|احد میں مسلمانوں کی ابتدائی فتح]]، [[person/al-bara-ibn-azib|البراء بن عازب]]، [[person/hind-bint-utba|ہند بنت عتبہ]]
+اس حصے سے متعلق عجائب گھر کے اندراجات: [[event/uhud-first-duel|احد میں پہلا معرکہ]]، [[person/hamza|حمزة بن عبد المطلب]]، [[event/uhud-banner-struggle|مکی بینر کے لیے جدوجہد]]، [[event/uhud-banner-struggle|احد میں قریش کے معیار پر جنگ]]، [[group/banu-abd-dar|بنو عبد الدار]]، [[person/abu-sufyan-ibn-harb|ابو سفیان بن حرب]]، [[event/uhud-initial-victory|احد میں مسلمانوں کی ابتدائی فتح]]، [[person/al-bara-ibn-azib|البراء بن عازب]]، [[person/hind-bint-utba|ہند بنت عتبہ]]
 
 ### وحشی کے ہاتھوں حمزہ کی شہادت
 
@@ -110,7 +110,7 @@ translators: []
 - وہ روایت کرتا ہے کہ وحشی ایک غلام تھا جسے اس شخص کے گھر والوں نے، جسے حمزہ نے بدر میں مارا تھا، حمزہ کو قتل کرنے پر آزادی کا وعدہ دیا تھا، اور اس نے لڑائی نہیں کی بلکہ ایک چٹان کے پیچھے چھپ کر تاک میں رہا۔ {cite:podcast-ahmed-el-sayed seerah-lilmuslihin/ep20}
 - وہ کہتا ہے کہ وحشی نے حمزہ کی غفلت کے لمحے برچھی پھینکی جو ان کے پیٹ میں لگی، حمزہ نے اس پر ٹوٹ پڑنے کی کوشش کی مگر گر گئے اور شہید ہو گئے، اس جگہ جو تیر اندازوں کی پہاڑی کے مشرقی جانب تھی۔ {cite:podcast-ahmed-el-sayed seerah-lilmuslihin/ep20}
 
-اس حصے سے متعلق عجائب گھر کے اندراجات: [[person/hamza|حمزة بن عبد المطلب]]، [[person/wahshi-ibn-harb|وحشی بن حرب]]، [[event/uhud-martyrdom-of-hamza|احد میں حمزہ بن عبدالمطلب کی شہادت]]، [[event/martyrdom-of-hamza|حمزہ بن عبدالمطلب کی شہادت]]، [[place/archers-hill|تیر اندازوں کی پہاڑی۔]]
+اس حصے سے متعلق عجائب گھر کے اندراجات: [[person/hamza|حمزة بن عبد المطلب]]، [[person/wahshi-ibn-harb|وحشی بن حرب]]، [[event/martyrdom-of-hamza|احد میں حمزہ بن عبدالمطلب کی شہادت]]، [[event/martyrdom-of-hamza|حمزہ بن عبدالمطلب کی شہادت]]، [[place/archers-hill|تیر اندازوں کی پہاڑی۔]]
 
 ### تیر اندازوں کا مورچہ چھوڑنا اور خالد کا پیچھے سے حملہ
 

@@ -17,11 +17,11 @@ translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ### یہاں پیش آنے والے واقعات
 - [[event/battle-of-uhud|غزوۂ احد]] ⁦(625ء)⁩
 - [[event/uhud-deployment|احد میں اسلامی لشکر کی ترتیب اور تیر اندازوں کے دستے کا تعین]] ⁦(625ء)⁩
-- [[event/uhud-banner-bearers|احد میں مشرکین کے علم برداروں کے ساتھ لڑائی اور ان کا خاتمہ]] ⁦(625ء)⁩
+- [[event/uhud-banner-struggle|احد میں مشرکین کے علم برداروں کے ساتھ لڑائی اور ان کا خاتمہ]] ⁦(625ء)⁩
 - [[event/uhud-burial-of-martyrs|شہدائے احد کی تدفین]] ⁦(625ء)⁩
 - [[event/uhud-defense-of-the-prophet|احد میں رسول اللہ کا دفاع]] ⁦(625ء)⁩
 - [[event/uhud-khalid-flanking|احد میں خالد بن ولید کی جانب سے پہلو پر حملے کی حرکت]] ⁦(625ء)⁩
-- [[event/uhud-martyrdom-of-hamza|احد میں حمزہ بن عبدالمطلب کی شہادت]] ⁦(625ء)⁩
+- [[event/martyrdom-of-hamza|احد میں حمزہ بن عبدالمطلب کی شہادت]] ⁦(625ء)⁩
 - [[event/uhud-withdrawal-to-shib|احد میں پہاڑ کی گھاٹی کی طرف منظم پسپائی]] ⁦(625ء)⁩
 - [[event/farewell-visit-to-uhud-martyrs|احد کے شہداء کی آخری زیارت]] ⁦(632ء)⁩
 
