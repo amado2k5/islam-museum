@@ -2,11 +2,19 @@
 id: person/al-abbi-muhammad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-abbi-muhammad.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code translator subagent (prose-gaps claude-person-16)", model: claude-haiku-5-5, run: claude-person-16-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
-## Visión general
-Muhammad ibn Khalfa ibn Umar al-Washtati al-Abbi al-Maliki, erudito malikí de usul (leyes jurídicas) perteneciente a la escuela de estudios del Magreb. Era conocido por sus conocimientos en ciencias racionales, su capacidad de memorización y su erudición precisa, y se le atribuye su origen en la aldea de Abba, en Túnez. {cite:mawsuat-a3lam-ulama-adaba p.222-224}
+
+## Resumen
+Muhammad ibn Jalfa ibn Umar al-Washtati al-Abbi al-Maliki, jurista malikí especialista en los fundamentos del derecho (usul), de los sabios del Magreb. Era conocido por las ciencias racionales, por su memoria y su rigor, y se le atribuye al pueblo de Abba, en Túnez. {cite:mawsuat-a3lam-ulama-adaba p.222-224}
 
 ## Fechas
-Nació alrededor del año 1344 d. C. (alrededor del 745-747 H; la fuente proporciona un rango en lugar de un año exacto) y murió en el año 828 H (1424 d. C.). {cite:mawsuat-a3lam-ulama-adaba p.222-224}
+Nació hacia 1344 d. C. (hacia 745–747 AH; la fuente da un margen y no un solo año) y murió en 828 AH (1424 d. C.). {cite:mawsuat-a3lam-ulama-adaba p.222-224}
+
+## En al-Zirikli: su vida
+Muhammad ibn Jalfa ibn Umar al-Abbi al-Washtani, el malikí; al-Zirikli da su muerte en 827 AH (1424 d. C.) y no da año de nacimiento. {cite:al-aalam vol. 6 p. 115} Fue un erudito en hadices de Túnez; su nisba procede de Abba, una de sus aldeas, y en 808 AH asumió la judicatura de al-Yazira. {cite:al-aalam vol. 6 p. 115} En sus notas, al-Zirikli añade que un catálogo que cita, el Fihrisat al-Yaza'ir, sitúa su muerte en 828 AH. {cite:al-aalam vol. 6 p. 115}
+
+## En al-Zirikli: sus obras
+Entre sus libros figura Ikmal Ikmal al-Mu'lim, un comentario en siete partes al Sahih de Muslim, que reúne a al-Mazari, Iyad, al-Qurtubi y al-Nawawi con añadidos de las palabras de su maestro Ibn Arafa. {cite:al-aalam vol. 6 p. 115} Escribió también un comentario a al-Mudawwana, y murió en Túnez. {cite:al-aalam vol. 6 p. 115}

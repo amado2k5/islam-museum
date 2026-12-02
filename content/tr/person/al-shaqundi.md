@@ -2,11 +2,19 @@
 id: person/al-shaqundi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-shaqundi.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code translator subagent (prose-gaps claude-person-16)", model: claude-haiku-5-5, run: claude-person-16-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
+
 ## Özet
-Ebu el-Velid İsmail bin Muhammed el-Şaqandi el-Endülüs, [[work/risalat-al-shaqundi-fadl-al-andalus|el-Endülüs'ün düşmanın doğruluğuna tercih edilmesi üzerine bir]] risalenin yazarıdır; el-Maqri bu esere Nafh al-Tib'de defalarca atıfta bulunmuştur. {cite:nafh-tib-maqqari p.612-613}
+Ebü'l-Velîd İsmâil b. Muhammed eş-Şakundî el-Endelüsî; Mağrib'in karşı kıyısına karşı Endülüs'ün üstünlüğü hakkındaki [[work/risalat-al-shaqundi-fadl-al-andalus|bir risalenin]] sahibi, ki Makkarî bu risaleye «Nefhü't-Tîb»de defalarca atıf yapar. {cite:nafh-tib-maqqari p.612-613}
 
 ## Sözlerinden
-Granada'yı Endülüs'ün Şam'ı olarak tanımlar; burada soylular, bilginler ve şairler de yoksun değildir. Onun görüşüne göre Sevilla'nın güzelliklerinden biri ılıman iklimi ve suyunun tazeliğidir. {cite:nafh-tib-maqqari p.612-613} {cite:nafh-tib-maqqari p.550-551}
+Gırnata'yı Endülüs diyarının Şam'ı olarak niteler ve orada asla soylulardan, âlimlerden ve şairlerden boş kalmadığını söyler. Onun gözünde İşbiliye'nin güzelliklerinden biri havasının ılımlılığı ve suyunun tatlılığıdır. {cite:nafh-tib-maqqari p.612-613} {cite:nafh-tib-maqqari p.550-551}
+
+## Zirikli'ye Göre: Hayatı
+İsmâil b. Muhammed, Ebü'l-Velîd eş-Şakundî. Zirikli'ye göre vefatı 629 H. (1232 M.) yılındadır; doğum yılını belirtmez. {cite:al-aalam vol. 1 p. 323} Şakunde'den, şiir yazan bir Endülüslü edip olup orada doğmuş, İşbiliye'de vefat etmiştir. {cite:al-aalam vol. 1 p. 323} Bir süre Ciyan yakınındaki Bâyâse'de ve Mürsiye bölgesine bağlı Lorka'da kadılık yaptı. {cite:al-aalam vol. 1 p. 323}
+
+## Zirikli'ye Göre: Eserleri
+Endülüs'ün fazileti hakkında, en meşhur şehirlerini tasvir eden bir risalesi vardır; bu risale İspanyolcaya çevrilerek yayımlanmıştır; ayrıca «Menâkılü'd-Dürer ve Menâbitü'z-Zehr» adlı bir eseri vardır. {cite:al-aalam vol. 1 p. 323}

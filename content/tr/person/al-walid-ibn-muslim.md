@@ -2,8 +2,16 @@
 id: person/al-walid-ibn-muslim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-walid-ibn-muslim.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code translator subagent (prose-gaps claude-person-16)", model: claude-haiku-5-5, run: claude-person-16-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
+
 ## Özet
-El-Velid bin Müslim, Ebu el-Abbas el-Dimashki, Banu Umeyye'nin özgür adamı, hadis âlimi, el-Avzai'nin sahabi, el-Avzai, Sufyan el-Thawri, Malik, el-Leyt ve diğerlerinden rivayet etmiştir. El-Leyt ibn Sa'd, Baqiyya ibn al-Walid, Abdullah ibn Wahb, Ahmed ibn Hanbel ve diğerleri tarafından rivayet edilmiştir ve onlar onun görkeliği ve gerçekliği konusunda oybirliğiyle hemfikir olmuşlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16652} Hadis üzerine yaklaşık yetmiş kitap yazmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16652}
+Ebü'l-Abbas el-Velîd b. Müslim ed-Dimaşkî, Emevîlerin mevlâsı, hadis hafızı ve Evzâî'nin talebesi. Evzâî, Sufyân es-Sevrî, Mâlik ve Leys'ten rivayette bulundu; ondan Leys b. Sa'd, Bakıyye b. el-Velîd, Abdullah b. Vehb ve Ahmed b. Hanbel ve başkaları rivayet etti. Âlimler onun yüksekliği ve güvenilirliği konusunda birleşmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16652} Hadis alanında yaklaşık yetmiş kitabı olduğu bilinir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16652}
+
+## Zirikli'ye Göre: Hayatı
+Velîd b. Müslim el-Emevî, velâ yoluyla Emevîlere bağlı, Dımaşklı, Ebü'l-Abbas. Zirikli'ye göre doğumu 119 H. (737 M.), vefatı 195 H. (810 M.) yılındadır. {cite:al-aalam vol. 8 p. 122} Zirikli onu zamanının Şam âlimi ve hadis hafızlarından biri olarak niteler. {cite:al-aalam vol. 8 p. 122} Hacdan dönerken Zü'l-Merve'de vefat etti. {cite:al-aalam vol. 8 p. 122}
+
+## Zirikli'ye Göre: Eserleri
+Hadis ve tarihte yetmiş eseri vardır; bunlar arasında «es-Sünen» ve «el-Megâzî» bulunur. Söylenirdi ki Velîd'in eserlerini yazan kişi kadılığa layıktır. {cite:al-aalam vol. 8 p. 122}

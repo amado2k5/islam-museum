@@ -2,10 +2,18 @@
 id: person/hasan-ibn-umran-al-batih
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hasan-ibn-umran-al-batih.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code translator subagent (prose-gaps claude-person-16)", model: claude-haiku-5-5, run: claude-person-16-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
-## Özet
-Al-Hasan bin Imran bin Shaheen, Al-Bata'ih'in yazarı. Babası kırk yıl süren saltanatın ardından 369 Hicri'de öldüğünde, onun yerine geçti. {cite:kamil-ibn-al-athir p. 514}
 
-İbn el-Athir, 'Adud al-Dawla'nın o dönemde el-Beytih işlerine göz diktiğini, bu yüzden orduları bakanı el-Mütahhar bin Abdullah ile birlikte hazırladığını ve el-Beytih'e giren nehir ve nehirleri kapattığını belirtir. El-Hasan bu barajların bazılarını aştı, su onları yok etti ve kendisiyle el-Mutahhar arasında bir su savaşı çıktı; bu savaşta el-Hasan galip geldi. {cite:kamil-ibn-al-athir p. 514}
+## Özet
+Hasan b. İmrân b. Şâhîn, el-Bataih'in sahibi. Babası 369 H.'de kırk yıllık bir yönetimden sonra vefat edince onun yerine geçti. {cite:kamil-ibn-al-athir p. 514}
+
+İbnü'l-Esîr, Adudüddevle'nin o sırada Bataih bölgesine göz diktiğini; veziri el-Mutahhar b. Abdullah'ın komutasında askerler gönderdiğini, Bataih'e giren geçitleri ve nehirleri tıkadığını anlatır. Hasan bu setlerin bazılarını yıktı, su bunları götürdü; Hasan ile el-Mutahhar arasında suda bir çarpışma oldu ve galibiyet Hasan'ın oldu. {cite:kamil-ibn-al-athir p. 514}
+
+## Zirikli'ye Göre: Hayatı
+Hasan b. İmrân b. Şâhîn. Zirikli'ye göre vefatı 372 H. (982 M.) yılındadır. {cite:al-aalam vol. 2 p. 209}
+
+## Zirikli'ye Göre: Emirliği
+Vasıt ile Basra arasındaki Bataih'te Benî Şâhîn emirlerinin ikincisiydi; babası 369 H.'de vefat edince bağımsız olarak yönetimi devraldı. {cite:al-aalam vol. 2 p. 209} Bağdat ordularının saldırıları bir sonuç vermedi; bu durum yaklaşık üç yıl sürdü. {cite:al-aalam vol. 2 p. 209} Bir grup, kardeşi Ebü'l-Ferec'in kışkırtmasıyla onu öldürdü. {cite:al-aalam vol. 2 p. 209}

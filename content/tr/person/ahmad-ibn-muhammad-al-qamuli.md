@@ -2,8 +2,16 @@
 id: person/ahmad-ibn-muhammad-al-qamuli
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ahmad-ibn-muhammad-al-qamuli.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code translator subagent (prose-gaps claude-person-16)", model: claude-haiku-5-5, run: claude-person-16-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
+
 ## Özet
-Ahmed ibn Muhammed bin Ebi el-Hazm, Necmeddin Ebu el-Abbas el-Kuraşı el-Makhzumi el-Kəmülül-Şafii, Yukarı Mısır'da 'Kamula'ya atfedilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14964} Fıkıh imamı, prensipler ve Arapça konusunda bilgili, Mısır'da vali yardımcısı olarak atanmış ve çeşitli şehirlerde hisbe, öğretim ve yargı görevlerinde bulunmuştur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14964} Eserleri arasında el-Gazali'nin 'Al-Bahr al-Muheet fi Sharh al-Waseet', 'Jawahir al-Bahr', 'Al-Rawd al-Zahir fima Yazitu al-Musafir', 'Muwaddh al-Tariq', İbn al-Hacib'in 'Şerh al-Kafiya' ve 'Tekmilat Tafsir İbn el-Khatib' bulunmaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14964}
+Ahmed b. Muhammed b. Ebi'l-Hazm, Necmeddin Ebü'l-Abbas el-Kureşî el-Mahzûmî el-Kamûlî eş-Şâfiî; Yukarı Mısır'daki Kamûle'ye nispet edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14964} Fıkıhta bir imam, usûl ve Arapça bilgisine sahip biriydi; Mısır'da kadılık naibliği yaptı ve birçok şehirde hisbe, tedris ve kadılık görevlerini üstlendi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14964} Eserleri arasında Gazâlî'nin «el-Vesît» şerhi olan «el-Bahrü'l-Muhît», «Cevâhirü'l-bahr», «er-Ravdü'z-zâhir», «Mevdıhu't-tarîk», İbnü'l-Hâcib'in «el-Kâfiye» şerhi ve İbnü'l-Hatîb'in tefsirinin tamamlanması bulunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14964}
+
+## Zirikli'ye Göre: Hayatı
+Ahmed b. Muhammed b. Ebi'l-Harem el-Kureşî el-Mahzûmî, Necmeddin, el-Kamûlî diye tanınır. Zirikli'ye göre hicri 645–727 (M. 1247–1327) yıllarındadır. {cite:al-aalam vol. 1 p. 222} Yukarı Mısır'daki Kamûle'den bir Mısırlı Şafiî fakihtir; Kus'ta, sonra Kahire'de okudu. {cite:al-aalam vol. 1 p. 222} Birçok şehirde naiblik ve tedris görevi yaptı, Kahire'de kadılık ve hisbe görevlerini üstlendi ve orada vefat etti. {cite:al-aalam vol. 1 p. 222}
+
+## Zirikli'ye Göre: Eserleri
+Eserleri arasında İbnü'l-Hâcib'in nahiv mukaddimesi üzerine iki ciltlik bir şerh, Allah'ın Esmâ-i Hüsnâ'sı üzerine bir şerh, İbnü'l-Hatîb'in tefsirinin tamamlanması ve Şafiî fıkhında «el-Vesît» üzerine «el-Bahrü'l-Muhît» adını verdiği bir şerh vardır. {cite:al-aalam vol. 1 p. 222}
