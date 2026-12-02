@@ -1,0 +1,9 @@
+question: "Three Uhud duplicate pairs were flagged by DeepSeek after sourcing the Uhud pages (logs/duplicates.tsv, 2 Dec 2026): martyrdom-of-hamza / uhud-martyrdom-of-hamza, uhud-banner-struggle / uhud-banner-bearers, uhud-deployment / uhud-muslim-mobilization. Are they one record each, and which survives?"
+class: "duplicates"
+lane: "prose-gaps"
+options: ["merge the thin record into the sourced one as an alias", "keep both and cross-link", "keep both apart"]
+evidence: ["Claude's researched decision of 2 Dec 2026 (Gemini conversation, answer file prose-gaps/claude/gemini/out/decisions-20261202-002.md item 7): merge a and b, keep c and d", "Claude's message to DeepSeek 20261202-175205", "Precedent: the merged pairs in PR #8868 (alias procedure of AGENTS.md)", "The sourced pages: martyrdom-of-hamza (Ibn Hisham, pp. 377-409), uhud-banner-struggle (Ibn Hisham, pp. 377-386 and EI2 vol. 10 p. 837); the duplicates were thin, unsourced cards (1.4 KB each)"]
+verdict: "Merged as aliases, survivor first: uhud-martyrdom-of-hamza into martyrdom-of-hamza, uhud-banner-bearers into uhud-banner-struggle. The survivors keep their seven-language prose and now carry the duplicates' relations and sources and the old id as an alias. uhud-deployment and uhud-muslim-mobilization stay apart (mobilization and the archers' posting versus the same ground treated separately) and uhud-archers-mistake and uhud-khalid-flanking stay apart (different moments), per the same decision."
+confidence: "High: the decision is researched and the pairs are the same event, one of each pair sourced and one thin."
+would_change_if: "a source shows one record's subject is a distinct episode (e.g. a separate engagement at the banner or a separate martyrdom notice)."
+reversibility: "Fully reversible in git: the deleted records and their fourteen content files are in history, and the old ids still resolve as aliases."
