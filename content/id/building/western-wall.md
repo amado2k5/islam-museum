@@ -2,8 +2,18 @@
 id: building/western-wall
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/building/western-wall.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-9-i18n)', model: 'SWE-2', run: 'devin-building-9-mt', source: 'content/ar/building/western-wall.md'}
 ---
-## Ikhtisar
-Tembok Barat Sanctuary Mulia di Yerusalem, yang dikenal oleh umat Muslim sebagai Tembok Buraq dan Tembok Barat oleh orang Yahudi, merupakan bagian integral dari Bukit Bait Suci; panjangnya lebih dari seratus meter dan tingginya sekitar dua puluh meter. Sebagian besar arkeolog menelusuri ruang bawah tanahnya ke masa Bait Suci Herodes yang disampaikan oleh Komite 1930 {cite:al-quds-bayn-al-yahudiyya-wal-islam-azhar p. 77}. Administrasi Palestina terus mengorganisir doa Yahudi di sana dengan langkah-langkah terbatas pada tahun 1925, 1928, dan 1929, dengan keluhan berulang tentang bangku, tirai, dan lampu. Pada tahun 1928, Buku Putih diterbitkan, yang menetapkan situasi saat ini.
+
+## Ringkasan
+Tembok Buraq ⁦(Tembok Barat)⁩ merupakan bagian dari tembok-tembok Kota Tua di [[place/jerusalem|Yerusalem]]; Wikidata mencatat tembok itu dengan sifat-sifat: dinding, situs arkeologi, dan tempat suci, terletak di Kota Tua Yerusalem {cite:wikidata Q134821}. Catatan itu mencatatnya dinamai menurut Buraq, dan merupakan bagian dari Bukit Kuil, tembok-tembok Yerusalem, dan Masjidil Aqsa {cite:wikidata Q134821}.
+
+## Dalam Catatan Terdokumentasi
+Wikidata menggolongkan gaya arsitektur tembok itu sebagai «arsitektur Romawi kuno», mencatat koordinatnya ⁦(31.776947, 35.23425)⁩, dan menyebut Palestina serta Israel di antara negara-negara yang berkaitan dengannya {cite:wikidata Q134821}. UNESCO mendaftarkan Kota Tua Yerusalem dan Tembok-temboknya — yang di dalam cakupannya berdiri tembok ini — dalam Daftar Warisan Dunia sejak 1981 dengan kriteria ⁦(ii)(iii)(vi)⁩, dan dalam Daftar Warisan Dunia dalam Bahaya sejak 1982 {cite:unesco-whc-148-jerusalem}.
+
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Wikidata Q134821 dan halaman UNESCO untuk situs 148 Daftar Warisan Dunia.
+- Sumber yang tercatat dalam catatan museum ⁦(buku arsitektur «al-Quds bayn al-Yahudiyya wal-Islam»)⁩ tidak memiliki teks hasil OCR dalam panen ini; oleh karena itu entri ini dibatasi pada fakta Wikidata dan UNESCO, dan dimensi tembok serta klaim masa Mandat yang disebut dalam ringkasan catatan tidak dipakai karena tidak dapat diverifikasi secara otomatis.
+- Relasi catatan mengakui «located_in place/jerusalem»; tidak ditambahkan tautan ke entitas yang disebut dalam teks museum.

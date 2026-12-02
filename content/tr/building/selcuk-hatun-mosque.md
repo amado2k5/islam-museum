@@ -2,11 +2,21 @@
 id: building/selcuk-hatun-mosque
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/selcuk-hatun-mosque.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-9-i18n)', model: 'SWE-2', run: 'devin-building-9-mt', source: 'content/ar/building/selcuk-hatun-mosque.md'}
 ---
 
-## Sonuç
-'Selçuk Hatun Camii, kuzeydeki yedinci tepenin bitişiğinde, geniş Millet Caddesi üzerinde yer almaktadır. Mehmed I'in kızı ve daha sonra Fatih II. Mehmed'in teyzesi Selçuk Hatun tarafından kurulmuştur. 1485 yılında öldü ve camisi o tarihte inşa edildi.' {cite:freely-ottoman-architecture-2011 p.211-212}
+## Özet
+Selçuk Hatun Camii, [[place/istanbul|İstanbul]]'da yedinci tepenin kuzey tarafına yayılan geniş Millet Caddesi üzerindedir {cite:freely-ottoman-architecture-2011 p. 196}. Camiyi, Sultan I. Mehmed'in kızı ve [[person/mehmed-ii|Sultan Mehmed Fatih]]'in halası olan Selçuk Hatun kurmuştur {cite:freely-ottoman-architecture-2011 p. 196}.
 
-'On yedinci yüzyılda, cami bir yangında kısmen yok oldu ve Siyah hadımların başı Abbas Ağa tarafından yeniden inşa edildi; 1956'da Melt Caddesi genişletildiğinde, cami yıkılıp orijinal yerine çok uzak olmayan bir yerde yeniden inşa edildi. Yeniden inşanın ne ölçüde eski plana uyulduğu bilinmemekle birlikte, cami çok güzel ve yenileme kabul edilebilir.' {cite:freely-ottoman-architecture-2011 p.212}
+## Tarih
+Selçuk Hatun 1485'te vefat etti; bu yüzden caminin muhtemelen o tarihlerden olduğu düşünülür {cite:freely-ottoman-architecture-2011 p. 196}. On yedinci yüzyılda camide kısmi bir yangın çıktı ve baş kavaşa haseki Abbas Ağa tarafından yeniden onarıldı {cite:freely-ottoman-architecture-2011 p. 197}. Ardından 1956'da Millet Caddesi genişletildiğinde cami yıkılıp eski yerinin yakınında yeniden inşa edildi {cite:freely-ottoman-architecture-2011 p. 197}.
+
+## Yapının Durumu
+Yeniden yapılan binanın eski plana ne ölçüde uyduğu belirsizdir; buna rağmen Freely camiyi oldukça güzel ve en azından restorasyonunu kabul edilebilir sayar {cite:freely-ottoman-architecture-2011 p. 197}.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynak: John Freely, «A History of Ottoman Architecture» ⁦(WIT Press 2011)⁩, «The Emergence of Classical Ottoman Architecture» başlıklı bölümün 4.5 maddesi; taranmış sayfalar 211-212 ⁦(basılı 196-197)⁩.
+- Kayıtta yeniden inşaatın 1956'da Millet Caddesi genişletilirken yapıldığı belirtilir; Freely caminin yıkılıp civarda yeniden kurulduğunu kaydeder ama eski plana sadakat derecesini açıklamaz.
+- Freely, «Ağa»nın tam adını ve görevi yalnızca «baş kara hadım» ⁦(chief black eunuch)⁩ olarak belirtir.
