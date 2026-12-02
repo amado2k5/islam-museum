@@ -2,8 +2,8 @@
 id: person/silkan-ibn-salama
 lang: en
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/silkan-ibn-salama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/person/silkan-ibn-salama.md}
 ---
 ## Summary
 Abu Na'ila al-Ansari, his name was Salkan ibn Salama ibn Waqsh ibn Zughbah ibn Za'ura ibn Abd al-Ashhal, al-Awsi al-Ashhali, brother of Salamah ibn Waqsh; it is also said that his name was Sa'd, and Salkan was a nickname, and he was famous for his kunya. {cite:ibn-hajar-isaba p.1778}

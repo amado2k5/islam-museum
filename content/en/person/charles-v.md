@@ -2,8 +2,8 @@
 id: person/charles-v
 lang: en
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/charles-v.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/person/charles-v.md}
 ---
 ## Summary
 Charles V — "Charles Kent" in the Salabi text — Holy Roman Empire Emperor during his reign [[person/sulayman-al-qanuni|The Great Solomon]] {cite:dawlat-uthmaniyya-salabi p. 201-202}.

@@ -2,8 +2,8 @@
 id: person/sharif-abu-jafar
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sharif-abu-jafar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/sharif-abu-jafar.md}
 ---
 ## نظرة عامة
 زعيم الحنبلي في بغداد في عهد القائم والمقتدي. يروي ابن الجوزي أنه وقف ضد أبو نصر بن القشيري العشري، حتى نزاع شوال 469 ه {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.

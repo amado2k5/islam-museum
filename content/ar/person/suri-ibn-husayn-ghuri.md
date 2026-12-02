@@ -2,8 +2,8 @@
 id: person/suri-ibn-husayn-ghuri
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/suri-ibn-husayn-ghuri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/suri-ibn-husayn-ghuri.md}
 ---
 ## نظرة عامة
 شوري بن حسين، ملك غور. تولى العرش بعد مقتل أخيه محمد بن حسين، وتم صلب عند بوابة [[place/ghazna|غزنة]] في عام 544ه {cite:tarikh-ibn-khaldun-ibar}.

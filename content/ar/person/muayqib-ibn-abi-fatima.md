@@ -2,8 +2,8 @@
 id: person/muayqib-ibn-abi-fatima
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muayqib-ibn-abi-fatima.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/muayqib-ibn-abi-fatima.md}
 ---
 ## موجز
 مهاجر إلى الحبشة جاء على السفينتين؛ كان حارس عمر بن الخطاب على خزينة المسلمين، وكانت رباطه ببيت سعيد بن العس. {cite:ibn-hisham-saqqa 4/4}

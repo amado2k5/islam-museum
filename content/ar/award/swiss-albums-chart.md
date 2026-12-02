@@ -1,9 +1,9 @@
 ---
 id: award/swiss-albums-chart
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/award/swiss-albums-chart.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/award/swiss-albums-chart.md}
 ---
 
 ## موجز

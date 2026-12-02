@@ -2,8 +2,8 @@
 id: person/said-ibn-al-musayyab
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/said-ibn-al-musayyab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/said-ibn-al-musayyab.md}
 ---
 ## نظرة عامة
 سعيد بن المسيب، أحد الخلفاء الكبير وأحد فقهاء المدينة المنورة. يذكره الرحيق المختوم في روايته عن ماشية الجاهلية التي كانت من أصنامهم {cite:mubarakpuri-raheeq p.37}.

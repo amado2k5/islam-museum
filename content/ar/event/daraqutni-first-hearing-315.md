@@ -2,8 +2,8 @@
 id: event/daraqutni-first-hearing-315
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/daraqutni-first-hearing-315.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/daraqutni-first-hearing-315.md}
 ---
 ## موجز
 في بغداد، سمع الدرقوني من أبو القاسم البغاوي، وابن أبي داود، وابن سعيد، والحسين بن المحملي، والعديد غيرهم — جميعهم من جيل كبار شيوخ بغداد الذين توفوا حوالي 316–318، لذا جاء سمعه عنهم قبل أن يبلغ العاشرة أو نحو ذلك {cite:tarikh-islam-dhahabi p.101} {cite:muntazam-ibn-al-jawzi j.7 p.183}.

@@ -2,8 +2,8 @@
 id: person/tawus-ibn-kaysan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/tawus-ibn-kaysan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/tawus-ibn-kaysan.md}
 ---
 ## موجز
 طوس بن كيسان، أبو عبد الرحمن اليماني الجنادي، من أكثر المتدينين؛ سمع زيد بن ثات، عائشة، أبو حريرة، زيد بن عرقام، ابن عباس، ومجموعة من الناس، بينما روا عنه ابنه عبد الله، الزهري، إبراهيم بن ميسرة، أبو الزبير المكي، عبد الله بن أبي نجيه، حنزالة بن أبي سفيان، وآخرين — وهو من أبرز العلماء والممارسة. {cite:tazkirat-al-huffaz j.1 p.87-88}

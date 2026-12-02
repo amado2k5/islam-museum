@@ -2,8 +2,8 @@
 id: person/ramla-bint-abi-awf
 lang: en
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/ramla-bint-abi-awf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/person/ramla-bint-abi-awf.md}
 ---
 ## Summary
 From Banu Sahm, the wife of Al-Muttalib ibn Azhar Al-Zuhri; she migrated to Abyssinia and gave birth to her son Abdullah there. {cite:ibn-hisham-saqqa 4/7}

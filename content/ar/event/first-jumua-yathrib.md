@@ -2,8 +2,8 @@
 id: event/first-jumua-yathrib
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/first-jumua-yathrib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/first-jumua-yathrib.md}
 ---
 ## نظرة عامة
 وفقا لرواية عبد الرحمن بن كعب بن مالك، فإن أول صلاة جمعة في الإسلام كانت يقودها [[person/asad-ibn-zurara|أسعد بن زوراة]] في حرة بني بياضة، عند نقي الخاتمة [[place/medina|المدينة]]; كانوا أربعين رجلا. {cite:samhudi-wafa-al-wafa p.236-237}

@@ -2,8 +2,8 @@
 id: group/nuba
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/nuba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/group/nuba.md}
 ---
 ## نظرة عامة
 وفقا للبلضوري، كان النوبة شعبا يطلق السهام على المسلمين حتى يطفئوا العيون، وكانوا يطلق عليهم "رماة العيون". وطنهم هو [[place/nuba|نوبة]]. {cite:futuh-buldan-maarif-1407 p.331-332}

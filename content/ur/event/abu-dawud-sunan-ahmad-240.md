@@ -2,10 +2,11 @@
 id: event/abu-dawud-sunan-ahmad-240
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/abu-dawud-sunan-ahmad-240.md}
 ---
-## خلاصہ
-کہا جاتا ہے کہ ابو داؤد نے «سنن» مرتب کی اور امام احمد کے سامنے پیش کی تو انہوں نے اسے پسند اور خوب فرمایا {cite:tarikh-islam-dhahabi p. 359}؛ چونکہ احمد 241ھ میں فوت ہوئے، یہ عرض اس سے پہلے واقع ہوا۔
+## جائزہ
+کہا جاتا ہے کہ ابو داوود نے یہ سنت تصنیف کی اور اسے امام احمد کو پیش کیا، جنہوں نے اس کی تعریف کی اور اسے منظور کیا {cite:tarikh-islam-dhahabi p. 359}; چونکہ احمد 241 میں وفات پا گئے، اس لیے فیس اس سال سے پہلے ریکارڈ کی گئی۔
 
 ## پانچ لاکھ سے چار ہزار آٹھ سو تک
-ابن داسہ نے ان سے سنا: میں نے رسول اللہ سے پانچ لاکھ حدیثیں لکھیں اور ان میں سے چن کر کتاب السنن میں چار ہزار آٹھ سو حدیثیں جمع کیں، جن میں صحیح اور اس کے مشابہ و قریب ذکر کیے {cite:tarikh-islam-dhahabi p. 360}۔ وہ پہلے شخص ہیں جنہوں نے احادیث کے ساتھ ان کی قدر و قیمت پر تفصیلی ملاحظے شامل کیے، جس سے اپنے شاگرد ترمذی کی زیادہ منظم تنقید کی راہ ہموار ہوئی {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}۔
+ابن داسا نے سنا کہ میں نے رسول اللہ وسلم کی طرف سے پانچ لاکھ روایات لکھی اور جو میں نے سنت میں شامل کیا وہ منتخب کیا—چار ہزار آٹھ سو روایات—اور صحیح روایات اور ان سے مشابہت رکھنے والی یا قریب ترین روایات کا ذکر کیا {cite:tarikh-islam-dhahabi p. 360}. وہ پہلے شخص تھے جنہوں نے روایات کے لیے ان کی اہمیت پر تفصیلی نوٹس شامل کیے، جس سے ان کے شاگرد الترمذی پر زیادہ منظم تنقید کی راہ ہموار ہوئی {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.

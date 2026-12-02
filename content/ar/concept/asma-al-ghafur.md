@@ -1,9 +1,9 @@
 ---
 id: concept/asma-al-ghafur
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/concept/asma-al-ghafur.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/asma-al-ghafur.md}
 ---
 
 ## موجز
@@ -12,5 +12,5 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## في القرآن
 يظهر الاسم في الآيات التالية: [[passage/quran-10-107|10:107]], [[passage/quran-12-98|12:98]], [[passage/quran-15-49|15:49]], [[passage/quran-18-58|18:58]], [[passage/quran-28-16|28:16]], [[passage/quran-34-2|34:2]], [[passage/quran-39-53|39:53]], [[passage/quran-42-5|42:5]], [[passage/quran-46-8|46:8]], [[passage/quran-67-2|67:2]], [[passage/quran-85-14|85:14]].
 
-## في السنة
+## السنوي
 ويروي في حديث أبو حريرة: "الله له تسعة وتسعون اسما إلا اسم واحد، مئات الاسم؛ ومن يعد يدخل الجنة." {cite:sahih-muslim}.

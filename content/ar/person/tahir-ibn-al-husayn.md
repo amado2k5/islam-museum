@@ -2,8 +2,8 @@
 id: person/tahir-ibn-al-husayn
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/tahir-ibn-al-husayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/tahir-ibn-al-husayn.md}
 ---
 ## نظرة عامة
 طاهر بن الحسين، قائد عباسي، استولى على بغداد في عام 198 ه وأصبح واليا لخراسان في عام 205 ه {cite:tabari-tarikh-abu-al-fadl j.8 p.472} {cite:tabari-tarikh-abu-al-fadl j.8 p.577}.

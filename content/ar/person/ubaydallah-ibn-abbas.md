@@ -2,8 +2,8 @@
 id: person/ubaydallah-ibn-abbas
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ubaydallah-ibn-abbas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ubaydallah-ibn-abbas.md}
 ---
 ## نظرة عامة
 عبيد الله بن العباس بن عبد المطلق، ابن عم علي بن أبي طالب. يذكره السلبي من بين حكام علي، كحاكم لليمن والبحرين {cite:sallabi-ali-vol1 p.358}.

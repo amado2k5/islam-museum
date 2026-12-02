@@ -2,8 +2,8 @@
 id: concept/akhlaq
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/akhlaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/concept/akhlaq.md}
 ---
 Akhlaq is the firm disposition of the soul whose actions proceed with ease, without deliberation: if good deeds proceed from it, the character is good, and if they are bad, it is bad — this is the definition given by Ibn al-Qayyim and by those who followed him in the books of ethics {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 

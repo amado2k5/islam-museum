@@ -2,8 +2,8 @@
 id: concept/muamalat
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/muamalat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/concept/muamalat.md}
 ---
 Mu'amalat, according to jurist usage, is the division of fiqh that governs transactions between people — contracts, property, marriage, and what is related — as opposed to worship, which is the servant's relationship with his Lord {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 

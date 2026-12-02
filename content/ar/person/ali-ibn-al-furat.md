@@ -2,8 +2,8 @@
 id: person/ali-ibn-al-furat
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-al-furat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ali-ibn-al-furat.md}
 ---
 ## نظرة عامة
 علي بن الفرات، وزير عباسي في عهد المقتدر. يقول الطبري إنه عين وزيرا للمرة الثانية في 304 ه، وأنه هو وابنه اعتقلوا في 312 ه، وأمر المقتدر بقتلهما. {cite:tabari-tarikh-abu-al-fadl j.11 p.59} {cite:tabari-tarikh-abu-al-fadl j.11 p.104} {cite:tabari-tarikh-abu-al-fadl j.11 p.105}

@@ -2,8 +2,8 @@
 id: person/abu-mikhnaf
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/abu-mikhnaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/abu-mikhnaf.md}
 ---
 ## Overview
 Abu Mikhnaf Lut ibn Yahya al-Azdi al-Ghamidi, akhbari Kufien. Ibn al-Nadim says that scholars said he surpassed others in knowledge of the accounts and conquests of Iraq. {cite:fihrist-ibn-al-nadim p. 292-293}

@@ -1,9 +1,9 @@
 ---
 id: place/velez-malaga
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/velez-malaga.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/velez-malaga.md}
 ---
 ## نظرة عامة
 فيليز-مالقة، أو بالاش ملاقا، هي واحدة من المدن الواقعة شرق [[place/malaga|مالقة]]. استجابت لنداء السلطان الأسير أبو عبد الله، وأعلن السلام هناك. {cite:nafh-tib-maqqari p.520}

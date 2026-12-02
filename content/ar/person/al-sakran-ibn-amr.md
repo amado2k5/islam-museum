@@ -2,8 +2,8 @@
 id: person/al-sakran-ibn-amr
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-sakran-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-sakran-ibn-amr.md}
 ---
 ## نظرة عامة
 [[person/al-sakran-ibn-amr|السكران بن عمرو]] ابن عبد شمس بن عبد واضي القرشي العامري، أخ [[person/suhayl-ibn-amr|سهيل بن عمرو]]. ذكره موسى بن عقبة بين المهاجرين إلى الحبشة، ويقول ابن إسحاق الشيء نفسه. {cite:ibn-hajar-isaba p.591} انظر [[event/first-migration-to-abyssinia|الهجرة الأولى إلى الحبشة]].

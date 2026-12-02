@@ -2,8 +2,8 @@
 id: place/kerman
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/kerman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/kerman.md}
 ---
 ## في معجم البلدان لياقوت
 يعطي ياقوت كرمان فتحة، ثم رسالة صامتة وراهبة أخيرة، ويقول إن الفتحى هي الحرف المتحرك الأكثر تأكيدا رغم أن القصة تذكر أحيانا. {cite:mujam-al-buldan-sader-1995 4 p.454} يصف مقاطعة مشهورة ومنطقة مأهولة كبيرة بين فارس ومكران وسيجستان وخوراسان، غنية بالنخيل والمحاصيل والماشية، ويقارن بالبصرة في كمية التمور؛ ومن بين مدنها يذكر جيروفت، بام، سيرجان وبردسير. {cite:mujam-al-buldan-sader-1995 4 p.454} واستشهدا بالبششاري، يقول إنها منطقة تشبه فارس والبصرة والخراسان في نواح مختلفة، وشعبها سنة وطيب، لكنها سقطت في خراب بعد أن كانت واحدة من أكثر الأراضي ازدهارا في عهد السلاجقة. {cite:mujam-al-buldan-sader-1995 4 p.454}

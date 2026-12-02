@@ -2,8 +2,8 @@
 id: event/yaqut-qifti-meeting-609
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/yaqut-qifti-meeting-609.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/yaqut-qifti-meeting-609.md}
 ---
 ## موجز
 في عام 609/1212، أحضر وكيل الكتاب أبو علي القيلوي ياقوت أمام قاضي الأكرم بن القفطي، وزير حلب، حاملا الكتب التي جمعها {cite:mawsuat-a3lam-ulama-adaba p. 277}. كان لقاء أول مليء بالاهتمام، ومع ذلك أصبح القفطي لاحقا أعظم راعي لياقت.

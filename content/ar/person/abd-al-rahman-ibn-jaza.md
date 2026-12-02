@@ -1,9 +1,9 @@
 ---
 id: person/abd-al-rahman-ibn-jaza
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/abd-al-rahman-ibn-jaza.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-rahman-ibn-jaza.md}
 ---
 ## موجز
 عبدالرحمن بن جوز التاي، [[person/ali-ibn-abi-talib|بقلم علي بن أبي طالب]] سيجيستان [[place/sijistan|'a]] وقتل على يد الحسكة بن عتاب الحباطي. {cite:futuh-buldan-maarif-1407}

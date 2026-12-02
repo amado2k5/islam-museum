@@ -2,8 +2,8 @@
 id: work/al-ilam-bil-hurub
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/al-ilam-bil-hurub.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/work/al-ilam-bil-hurub.md}
 ---
 ## نظرة عامة
 كتاب لأبو الحجاج يوسف البياسي، جمع للأمير أبو زكريا يحيى بن عبد الواحد من الحفصيين، حاكم أفريقيا، في مجلدين. {cite:wafayat-ayan p.238}

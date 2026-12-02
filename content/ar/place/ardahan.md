@@ -1,9 +1,9 @@
 ---
 id: place/ardahan
 lang: ar
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/place/ardahan.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/ardahan.md}
 ---
 ## نظرة عامة
 أردهان هي مدينة في شرق تركيا، تقع على خط عرض حوالي 41 درجة و8 دقائق شمالا و42 درجة و42 دقيقة شرقا، على ضفاف نهر كوروتشاي الذي يتحول إلى كورا. تقع على ارتفاع حوالي 1800 متر فوق مستوى سطح البحر. {cite:encyclopaedia-of-islam-2 vol. 1 p. 674}

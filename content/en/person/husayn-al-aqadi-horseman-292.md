@@ -2,8 +2,8 @@
 id: person/husayn-al-aqadi-horseman-292
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/husayn-al-aqadi-horseman-292.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/husayn-al-aqadi-horseman-292.md}
 ---
 ## Overview
 "Husayn al-Aqadi" is among the horsemen who stayed with al-Hadi when his companions were defeated at the Battle of Tihama {cite:sira-hadi-ila-al-haqq p.296} {cite:sira-hadi-ila-al-haqq p.297}.

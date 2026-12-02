@@ -1,9 +1,9 @@
 ---
 id: event/konya-jimri-karamanid-675
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/konya-jimri-karamanid-675.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/konya-jimri-karamanid-675.md}
 ---
 ## موجز
 بين 675 و677/1277-78، احتل الكرامانيون في جزر الثور الغربي قونية مؤقتا ونصبوا ما يسمى سلطان السلاجقة يدعى جمري هناك. {cite:encyclopaedia-of-islam-2 vol. 5.1 pp. 287-288}

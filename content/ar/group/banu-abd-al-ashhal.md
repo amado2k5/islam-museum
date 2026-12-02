@@ -2,8 +2,8 @@
 id: group/banu-abd-al-ashhal
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/banu-abd-al-ashhal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/group/banu-abd-al-ashhal.md}
 ---
 ## نظرة عامة
 فرع من [[group/al-aws|العوس]]: بني عبد الأظهر بن جشام بن الحارث بن الخزراج الأصغر. {cite:samhudi-wafa-al-wafa p.202-204}

@@ -2,8 +2,8 @@
 id: group/abd-al-qays
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/abd-al-qays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/group/abd-al-qays.md}
 ---
 ## نظرة عامة
 قبيلة من الربيعة في [[place/bahrayn|البحرين]]; ابن إسحاق يدعو [[person/al-jarud-al-abdi|الجارود]] "أخ عبد القيس". {cite:ibn-hisham-saqqa 4/221}

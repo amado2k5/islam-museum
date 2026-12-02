@@ -2,8 +2,8 @@
 id: person/abraham-maslow
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abraham-maslow.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abraham-maslow.md}
 ---
 ## موجز
 يقدم طارق السويدان إبراهيم ماسلو كمؤلف ل "هرم الاحتياجات البشرية"، الذي نشر عام 1943، والذي ينظم احتياجات الإنسان من الفسيولوجية إلى تحقيق الذات {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:32:30}.

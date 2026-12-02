@@ -2,8 +2,8 @@
 id: event/turanshah-takes-zabid-569
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/turanshah-takes-zabid-569.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/turanshah-takes-zabid-569.md}
 ---
 ## نظرة عامة
 يروي ابن الأثير أن صلاح الدين وعائلته طلبوا من نور الدين الإذن لإرسال [[person/shams-al-dawla-turanshah|شمس الدولة تورانشاه]] إلى اليمن للهجوم [[person/abd-al-nabi-sahib-zabid|عبد النبي]]، سيد [[place/zabid|زابيد]]، لأنه قطع الخطبة العباسية. أعطى نور الدين الإذن. {cite:kamil-ibn-al-athir p.52-53}

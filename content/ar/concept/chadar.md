@@ -2,9 +2,9 @@
 id: concept/chadar
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/chadar.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/chadar.md}
 ---
 ## التعريف
 التشادر هو منحدر حجري مائل في الحديقة المغولية يربط بين شرفين، يندفع الماء من حولهما، وسطحه مكسور بنقوش أو نتوءات لزيادة التموج واللمعان. مع شلالات متواصلة كان أحد وسائل ربط مستويات حدائق كشمير المدرجة. {cite:brookes-gardens-of-paradise-1987 p.141}

@@ -2,8 +2,8 @@
 id: place/umm-dunayn
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/umm-dunayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/umm-dunayn.md}
 ---
 ## نظرة عامة
 أم دونين مكان [[person/amr-ibn-al-as|عمرو بن العاص]] وصل بعد [[place/bilbays|بيلبايز]]. قاتله الرومان بشدة هناك وكان النصر بطيئا، فكتب إلى [[person/umar-ibn-al-khattab|عمر]] طلبا للمساعدة، وأرسل عمر أربعة آلاف، ليصل عدد قواته إلى ثمانية آلاف. {cite:futuh-misr-amir-1999 p. 87}

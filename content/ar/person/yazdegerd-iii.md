@@ -2,8 +2,8 @@
 id: person/yazdegerd-iii
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yazdegerd-iii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/yazdegerd-iii.md}
 ---
 ## نظرة عامة
 آخر ملوك الساسانيين. عندما ساءت الأمور على الفرس، بحث رستم والفيروزان عن أبناء خسرو. يقال إن صبيا يدعى يزدجرد بقي من سلالة شهريار بن خسرو، وكانت والدته من بدوريا، وأخذوها معه {cite:tabari-tarikh-abu-al-fadl j.3 p.477}.

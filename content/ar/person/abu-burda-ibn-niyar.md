@@ -2,8 +2,8 @@
 id: person/abu-burda-ibn-niyar
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-burda-ibn-niyar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-burda-ibn-niyar.md}
 ---
 ## موجز
 أبو بردا بن نيار الأنصاري، عم البراء بن عزيز من جهة الأم — وهو رأي موثق جيدا، رغم أن البعض جعله عما من جهة الأب. شهد بدر والمعارك التي تلتها. {cite:ibn-hajar-isaba p.1628-1629}

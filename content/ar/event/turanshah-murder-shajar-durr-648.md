@@ -2,8 +2,8 @@
 id: event/turanshah-murder-shajar-durr-648
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/turanshah-murder-shajar-durr-648.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/turanshah-murder-shajar-durr-648.md}
 ---
 ## نظرة عامة
 يروي السويوتي أن الفرنجة استولوا على دمياط عام 647 ه بينما كان السلطان الملك الصالح مريضا، وتوفي في منتصف شعبان. خادمة [[person/shajar-al-durr|شجار الدور]] أخفى موته وأرسل إلى ابنه [[person/turanshah|تورانشاه]]. {cite:tarikh-khulafa-minhaj-1434 p.709}

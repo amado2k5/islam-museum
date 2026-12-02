@@ -2,8 +2,8 @@
 id: event/ibn-khaldun-parents-die-black-death-1349
 lang: en
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/event/ibn-khaldun-parents-die-black-death-1349.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/event/ibn-khaldun-parents-die-black-death-1349.md}
 ---
 ## Summary
 In 1349 AD, the Black Death struck [[place/tunis|Tunisia]], kill [[person/ibn-khaldun|his father and mother Ibn Khaldun]]. {cite:britannica-ibn-khaldun}

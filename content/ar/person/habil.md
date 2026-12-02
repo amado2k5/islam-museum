@@ -2,8 +2,8 @@
 id: person/habil
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/habil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/habil.md}
 ---
 ## موجز
 ابن آدم الذي قتل، ومربي ماشية. يروي الثلبي أنه قدم كبشا سمينا من أفضل قطيعه، فقبل القربان {cite:qisas-anbiya-thaalabi-edition p.44}.

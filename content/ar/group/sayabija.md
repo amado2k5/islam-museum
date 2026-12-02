@@ -2,8 +2,8 @@
 id: group/sayabija
 lang: ar
 source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/group/sayabija.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-02, source: content/es/group/sayabija.md}
 ---
 ## نظرة عامة
 كان السايابيا شعبا خدموا في الجيش الفارسي، ومن بينهم أسرى الفرس من شعب السند. {cite:futuh-buldan-maarif-1407}

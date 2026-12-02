@@ -2,8 +2,8 @@
 id: person/murara-ibn-al-rabi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/murara-ibn-al-rabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/murara-ibn-al-rabi.md}
 ---
 ## موجز
 واحد من الثلاثة الذين تركوا خلفهم، لبني عمرو بن عوف؛ يذكره كعب بن مالك مع هلال بن أمية عندما سئل عما إذا كان هناك من واجه هذا المصير. {cite:ibn-hisham-saqqa 4/175, 178}

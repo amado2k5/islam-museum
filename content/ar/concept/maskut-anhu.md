@@ -1,9 +1,9 @@
 ---
 id: concept/maskut-anhu
 lang: ar
-source_lang: ur
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-ar-2026-12-01, source: content/ur/concept/maskut-anhu.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/maskut-anhu.md}
 ---
 ## موجز
 صامت لا يوجد فيه حظر مكتوب ولا التزام. {cite:ibn-rajab-jami-ulum-hikam}
@@ -13,4 +13,4 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ويروي من أبو دردا أن من يصمت يغفر له، ويروي من سلمان أنه من بين الذين غفر الله. وفي صمتها، يوجد العدم الأصلي كما يعرض ابن رجب. {cite:ibn-rajab-jami-ulum-hikam}
 
-هذا مبني على باب [[concept/halal-haram|حلال وحرم]]. {cite:ibn-rajab-jami-ulum-hikam}
+هذا مستند إلى الفصل المتعلق ب [[concept/halal-haram|حلال وحرم]]. {cite:ibn-rajab-jami-ulum-hikam}

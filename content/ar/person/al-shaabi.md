@@ -2,8 +2,8 @@
 id: person/al-shaabi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-shaabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-shaabi.md}
 ---
 ## نظرة عامة
 أمير بن شراهيل الشعبي، فقيه الكوفة. توفي في عام 104 ه حسب وجهة نظر واحدة؛ ويقال أيضا عام 107 ه، ويقال إنه كان عمره اثنان وثمانين عاما، حسب كتاب "طبقات الفقهاء" للشيرازي. {cite:tabaqat-fuqaha-abbas-1981}

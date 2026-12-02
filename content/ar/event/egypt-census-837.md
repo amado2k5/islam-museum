@@ -2,8 +2,8 @@
 id: event/egypt-census-837
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/egypt-census-837.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/egypt-census-837.md}
 ---
 ## نظرة عامة
 تسجل "شظايا الذهب" عام 837 ه كونت النساجين في الإسكندرية وقرى مصر، وتقارن ذلك بما كان عليه سابقا. {cite:shadharat-dhahab p. 226}

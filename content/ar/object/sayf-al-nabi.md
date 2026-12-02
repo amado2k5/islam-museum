@@ -2,8 +2,8 @@
 id: object/sayf-al-nabi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/object/sayf-al-nabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/object/sayf-al-nabi.md}
 ---
 ## نظرة عامة
 سيف يعرف باسم سيف [[person/muhammad|النبي]]. يروي البخاري أن [[person/ali-zayn-al-abidin|علي بن الحسين]] جاء إلى المدينة من [[person/yazid-ibn-muawiya|يزيد بن معاوية]] بعد مقتل الحسين، و [[person/al-miswar-ibn-makhrama|المسوار بن مخرمة]] عرض أن يحتفظ به له. {cite:sahih-al-bukhari 3110}

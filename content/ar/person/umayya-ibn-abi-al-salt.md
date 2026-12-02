@@ -2,8 +2,8 @@
 id: person/umayya-ibn-abi-al-salt
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umayya-ibn-abi-al-salt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/umayya-ibn-abi-al-salt.md}
 ---
 ## نظرة عامة
 أمية بن أبي السلت الثقفي، الشاعر، الذي كان من بين الذين تحدثوا عن الألوهية قبل الإسلام. يذكره الراحيق المختوم مع قاسم بن سعيدة وزيد بن عمرو، ومن بين الذين اعتقد قريش أن النبي يشبهه في هذا الصدد {cite:muruj-al-dhahab p.240}.

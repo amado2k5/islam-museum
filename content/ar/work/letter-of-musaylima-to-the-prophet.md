@@ -2,8 +2,8 @@
 id: work/letter-of-musaylima-to-the-prophet
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/letter-of-musaylima-to-the-prophet.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/work/letter-of-musaylima-to-the-prophet.md}
 ---
 ## نظرة عامة
 رسالة قصيرة [[person/musaylima|مسيلمة]] أرسل إلى النبي مع رسولين في نهاية السنة العاشرة ه. انظر [[event/musaylimas-letter-and-the-prophets-reply|رسالة مسيلمة ورد النبي]]. {cite:ibn-hisham-saqqa 4/247}

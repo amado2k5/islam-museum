@@ -2,8 +2,8 @@
 id: person/umara-al-yamani
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umara-al-yamani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/umara-al-yamani.md}
 ---
 ## نظرة عامة
 أمارة بن أبي الحسن اليماني، شاعر كان في مصر. [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]] صلبه في الثاني من رمضان عام 569 ه {cite:kamil-ibn-al-athir p.52-54}.

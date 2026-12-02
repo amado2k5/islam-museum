@@ -2,8 +2,8 @@
 id: event/ibn-al-tiqtaqa-fakhri-mosul-701
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ibn-al-tiqtaqa-fakhri-mosul-701.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/ibn-al-tiqtaqa-fakhri-mosul-701.md}
 ---
 ## موجز
 بين جمادة الثانية وشوال عام 701 ⁦(فبراير إلى أوائل يونيو 1302)⁩، خلال إقامته في الموصل في طريقه إلى تبريز، كتب ابن التقطاق تاريخه الفخري لفخر الدين عيسى بن إبراهيم من الموصل {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.

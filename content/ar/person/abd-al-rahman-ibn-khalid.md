@@ -2,8 +2,8 @@
 id: person/abd-al-rahman-ibn-khalid
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-rahman-ibn-khalid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-rahman-ibn-khalid.md}
 ---
 ## نظرة عامة
 وصف عبد الرحمن بن خالد بن الوليد المخزومي القرشي بأنه قائد شرس بين أتباع الكنيسة {cite:alam-zirikli-1927-v2 pdf p. 93}.

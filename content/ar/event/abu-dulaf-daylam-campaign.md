@@ -2,8 +2,8 @@
 id: event/abu-dulaf-daylam-campaign
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/abu-dulaf-daylam-campaign.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/abu-dulaf-daylam-campaign.md}
 ---
 ## نظرة عامة
 [[person/abu-dulaf-al-qasim|أبو دلاف القاسم بن عيسى]] غار [[place/daylam|دايلام]] في خلافة المأمون. كان لاحقا حاكما في خلافة المعتصم، في الأيام التي [[person/afshin|الأفشين]] كان حاكم الجبال. {cite:futuh-buldan-maarif-1407}

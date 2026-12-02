@@ -2,8 +2,8 @@
 id: event/death-abu-dawud-basra-275
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/death-abu-dawud-basra-275.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/death-abu-dawud-basra-275.md}
 ---
 ## نظرة عامة
 توفي أبو داود في السادس عشر من شوال في عام مئتين وخمسة وسبعين {cite:tarikh-islam-dhahabi p. 362}، فبراير 889 {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}، في البصرة، المدينة التي جعلها وطنه.

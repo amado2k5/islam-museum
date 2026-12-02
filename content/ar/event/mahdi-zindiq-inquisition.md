@@ -1,9 +1,9 @@
 ---
 id: event/mahdi-zindiq-inquisition
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mahdi-zindiq-inquisition.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/mahdi-zindiq-inquisition.md}
 ---
 ## نظرة عامة
 يدعي السيوتي أن في [[person/al-mahdi|-مهدي]] اضطهد الهراطقة ⁦(الزانادقة)⁩ وأبادى العديد منهم. يدعي أن المهدي كان أول من أمر بكتابة كتب جدل لدحض الهراطقة وغير المؤمنين. {cite:tarikh-khulafa-minhaj-1434 p.440,443}

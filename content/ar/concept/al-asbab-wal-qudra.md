@@ -2,8 +2,8 @@
 id: concept/al-asbab-wal-qudra
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/al-asbab-wal-qudra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/al-asbab-wal-qudra.md}
 ---
 ## موجز
 يرى الشعروي أن الإنسان يرى الأشياء تستجيب له ويظن أنه يسيطر عليها: الأرض، الكهرباء، الطائرة، التلفزيون. ينسى أن الله خلق قوانينها وخصائصها. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}

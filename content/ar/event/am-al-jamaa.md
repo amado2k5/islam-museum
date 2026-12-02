@@ -1,9 +1,9 @@
 ---
 id: event/am-al-jamaa
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/am-al-jamaa.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/am-al-jamaa.md}
 ---
 ## نظرة عامة
 سنة الوحدة ⁦(أم الجماعة)⁩ تتوافق مع 41 ساعة، وهي السنة التي يمر فيها [[person/hasan-ibn-ali|الحسن]] تنازل عن الخلافة لصالح [[person/muawiya-ibn-abi-sufyan|معاوية]]. ثم تولى معاوية السيطرة على الخلافة في شهر ربيع الخير أو جمادة العلا. {cite:tarikh-khulafa-minhaj-1434 p.325}

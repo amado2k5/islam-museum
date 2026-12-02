@@ -2,8 +2,8 @@
 id: person/umar-al-suhrawardi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umar-al-suhrawardi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/umar-al-suhrawardi.md}
 ---
 ## نظرة عامة
 عمر السهروردي — نموذج شعب التوحيد وشيخ الغنوصيين في نظر الطريق؛ شيخ شيوخ بغداد، الذي أنهى معه رئاسة تدريب المورديين وشيخية العراق؛ كان يرافقه عمه أبو النجب السهروردي والشيخ عبد القادر، ويستمع إلى أبو القاسم بن الفضلان. {cite:shadharat-dhahab p. 153-155}

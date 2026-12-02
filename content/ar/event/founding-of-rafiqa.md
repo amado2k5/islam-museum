@@ -2,8 +2,8 @@
 id: event/founding-of-rafiqa
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/founding-of-rafiqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/founding-of-rafiqa.md}
 ---
 ## نظرة عامة
 يقول البلضوري إن الرفقعة لم يكن له بقايا قديمة، وأن [[person/al-mansur|المنصور]] بناه في عام 155 ه على نمط مدينته في بغداد. نشر قوات من خراسان فيها. {cite:futuh-buldan-maarif-1407 p.247}

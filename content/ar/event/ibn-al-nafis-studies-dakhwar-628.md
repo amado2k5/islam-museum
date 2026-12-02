@@ -2,8 +2,8 @@
 id: event/ibn-al-nafis-studies-dakhwar-628
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ibn-al-nafis-studies-dakhwar-628.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/ibn-al-nafis-studies-dakhwar-628.md}
 ---
 ## موجز
 درس ابن النفيس الطب على يد الشيخ محب الدين الدخوار، شيخ الطب في دمشق، وتفوق في الحرفة والعلاج {cite:tarikh-islam-dhahabi s.a. 687 p. 312}; توفي الدخور في 628/1230، لذا فإن فترة التدريب المهني سبقت ذلك العام {cite:encyclopaedia-of-islam-2 vol. 3 p. 897} {cite:shadharat-dhahab p. 127-128}.

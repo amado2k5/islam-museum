@@ -2,8 +2,8 @@
 id: group/banu-yafran
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/banu-yafran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/group/banu-yafran.md}
 ---
 ## نظرة عامة
 بني يفران من الزناطة، ويصفهم ابن خلدون بأنهم من أعظم قبائل الأمازيغ في المغرب. لديهم فروع كثيرة منتشرة في أوطانهم. {cite:tarikh-ibn-khaldun-ibar}

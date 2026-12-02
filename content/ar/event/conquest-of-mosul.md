@@ -2,8 +2,8 @@
 id: event/conquest-of-mosul
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-mosul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/conquest-of-mosul.md}
 ---
 ## نظرة عامة
 يروي البلذوري أن عمر عين [[person/utba-ibn-farqad|عتبة بن فرقد السلامي]] على الموصل في عام 20 ه، وقاتل أهل نينوى. استولى على حصنها الشرقي بالقوة وعبر دجلة، وأبرم أهل الحصن الآخر معه السلام على الجيزية وبإذن لمن أراد المغادرة. {cite:futuh-buldan-maarif-1407}

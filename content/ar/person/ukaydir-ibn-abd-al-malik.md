@@ -2,8 +2,8 @@
 id: person/ukaydir-ibn-abd-al-malik
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ukaydir-ibn-abd-al-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ukaydir-ibn-abd-al-malik.md}
 ---
 ## موجز
 ملك دومات الجندل، من كندا ومسيحي من ابن إسحاق؛ أسره خالد بن الوليد، ورحم النبي دمه وصلح معه من أجل الجزية. {cite:ibn-hisham-saqqa 4/169}

@@ -2,8 +2,8 @@
 id: building/dar-al-baida-fustat
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/dar-al-baida-fustat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/building/dar-al-baida-fustat.md}
 ---
 ## نظرة عامة
 يقول ابن عبد الحكم إن عبد الرحمن بن العديس البلوي قام بترتيب البيت الأبيض؛ ويقول آخرون إنه كان محكمة مفتوحة أمام المسجد وبيت [[person/amr-ibn-al-as|عمرو بن العاص]]، حيث كانت خيول المسلمين تقف عند باب المسجد. {cite:futuh-misr-amir-1999 p. 152}
