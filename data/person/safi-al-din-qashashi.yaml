@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لصفي الدين القشاشي المدني، شيخ الصوفية والمحدثين بمكة في القرن السابع عشر وشيخ إبراهيم الكوراني؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Safi al-Din al-Qashashi of Medina, the seventeenth-century Meccan Sufi and hadith master who taught Ibrahim al-Kurani; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Safi al-Din al-Qashashi de Medina, el sufí mecano y maestro de hadices del siglo XVII que enseñó a Ibrahim al-Kurani; su entrada aún no ha sido revisada en la página."
-  fr: "Fiche provisoire de Safi al-Din al-Qashashi de Médine, le soufi mecquois et maître de hadiths du XVIIe siècle qui a enseigné à Ibrahim al-Kurani; son entrée n'est pas encore vérifiée sur la page."
-  ur: "مدینہ کے صفی الدین القشاشی کے لیے ڈرافٹ کارڈ، سترہویں صدی کے مکی صوفی اور حدیث کے استاد جنہوں نے ابراہیم الکرانی کو پڑھایا؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "On yedinci yüzyılda Mekke'deki Sufi ve hadis âlimlerinin şeyhi Safi al-Din el-Kaşişi el-Medanî ile Şeyh İbrahim el-Kurani tarafından hazırlanmış ön kart; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan oleh Safi al-Din al-Qashashi al-Madani, sheikh para sufi dan ulama hadis di Mekah pada abad ketujuh belas, serta Sheikh Ibrahim al-Kurani; biografinya belum ditinjau di halaman tersebut."
+  ar: هو أحمد بن محمد بن يونس، صفي الدين الدجاني القشاشي، متصوف فاضل، توفي سنة 1071 هـ. {cite:al-aalam vol. 1 p. 239} أصله من القدس من آل الدجاني، وانتقل جده يونس إلى المدينة وكان متصوفاً متقشفاً فاحترف بيع القشاشة، وهي سقط المتاع، فعرف بالقشاشي. {cite:al-aalam vol. 1 p. 239}
+  en: Ahmad ibn Muhammad ibn Yunus, Safi al-Din al-Dajani al-Qashashi, was a Sufi of merit who died in 1071 AH. {cite:al-aalam vol. 1 p. 239} His family came from Jerusalem, of the Dajani family; his grandfather Yunus moved to Medina, where, as an austere Sufi, he took up selling qashasha (discarded goods) and so became known as al-Qashashi. {cite:al-aalam vol. 1 p. 239}
+  ur: "احمد بن محمد بن یونس، صفی الدین الدجانی القشاشی، ایک باکمال صوفی تھے جن کا انتقال 1071ھ میں ہوا۔ {cite:al-aalam vol. 1 p. 239} ان کا خاندان یروشلم کے دجانی خاندان سے تھا، اور ان کے دادا یونس مدینہ منتقل ہو گئے، جو ایک زاہد صوفی تھے اور انہوں نے سامانِ کہنہ ⁦(قشاشہ)⁩ بیچنے کا پیشہ اختیار کیا، اسی لیے وہ القشاشی کے نام سے مشہور ہوئے۔ {cite:al-aalam vol. 1 p. 239}"
+  tr: "Ahmed bin Muhammed bin Yunus, Safiyyüddin ed-Dacânî el-Kaşşâşî, 1071 H. yılında vefat eden erdemli bir sufidir. {cite:al-aalam vol. 1 p. 239} Ailesi Kudüs'ün Dacânî ailesindendi; dedesi Yunus Medine'ye yerleşmiş, zahid bir sufi olarak kaşşâşe (değersiz eşya) satmayı meslek edinmiş ve bu yüzden el-Kaşşâşî diye tanınmıştır. {cite:al-aalam vol. 1 p. 239}"
+  id: "Ahmad bin Muhammad bin Yunus, Shafiyuddin al-Dajani al-Qashashi, adalah seorang sufi yang berjasa dan wafat pada tahun 1071 H. {cite:al-aalam vol. 1 p. 239} Keluarganya berasal dari Yerusalem, dari keluarga Dajani; kakeknya, Yunus, pindah ke Madinah, dan sebagai sufi yang zuhud ia berdagang barang-barang bekas (qashasha), sehingga dikenal sebagai al-Qashashi. {cite:al-aalam vol. 1 p. 239}"
+  fr: "Ahmad ibn Muhammad ibn Yunus, Safi al-Din al-Dajani al-Qashashi, fut un soufi de valeur, mort en 1071 AH. {cite:al-aalam vol. 1 p. 239} Sa famille venait de Jérusalem, de la famille al-Dajani ; son grand-père Yunus s'installa à Médine, où, soufi austère, il se mit à vendre de la qashasha (rebuts) et fut ainsi connu sous le nom d'al-Qashashi. {cite:al-aalam vol. 1 p. 239}"
+  es: "Ahmad ibn Muhammad ibn Yunus, Safi al-Din al-Dajani al-Qashashi, fue un sufí meritorio que murió en 1071 AH. {cite:al-aalam vol. 1 p. 239} Su familia procedía de Jerusalén, de la familia al-Dajani; su abuelo Yunus se trasladó a Medina, donde, como sufí austero, se dedicó a vender qashasha (desechos), y por ello fue conocido como al-Qashashi. {cite:al-aalam vol. 1 p. 239}"
 wings: [people]
 regions: [arabia]
 periods: [period/gunpowder-empires]
@@ -32,7 +32,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/medina, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/al-aalam] }

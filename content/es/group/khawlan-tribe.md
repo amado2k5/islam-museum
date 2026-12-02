@@ -1,0 +1,18 @@
+---
+id: group/khawlan-tribe
+lang: es
+source_lang: en
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-6-mt, source: "content/en/group/khawlan-tribe.md" }
+---
+## Resumen
+Los Jawlan, según el artículo «Khawlan» de la Encyclopaedia of Islam, 2.ª edición, son una tribu de gran antigüedad que hoy se divide en dos ramas: Jawlan al-Aliya, que habita al sureste de Saná, en los cursos altos del wadi Dhana y que hoy pertenece a los Bakil, y Jawlan al-Sham, que habita al noroeste de Saada, justo al sur de la frontera con el Hiyaz. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan}
+
+## Tierra y gentes
+El artículo describe el gran territorio de los Jawlan como muy montañoso, famoso por el cultivo de cereales y uvas, con Yahana como capital. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} Indica que los Jawlan se componen de numerosos clanes y familias independientes, rara vez bajo un solo gobernante, dispersos en innumerables aldeas fortificadas, y que siempre han sido zaidíes leales. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} La otra rama, conocida también como Jawlan al-Sham, Jawlan b. Amir o Jawlan b. Quda'a, vive en las montañas al noroeste de Saada, en la ruta Saná-La Meca. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} También es zaidí, tiene su propio jeque y no mantiene contacto alguno con los Jawlan del sur. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan}
+
+## Genealogía e historia antigua
+Los genealogistas árabes dan como antepasado epónimo a Jawlan b. Amr b. Malik b. al-Harith b. Murra, y el artículo remonta la línea hasta Kahlan b. Saba'. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} Señala que Nashwan afirma que los Jawlan al-Aliya también pertenecían a Quda'a, de modo que la distinción entre ambas tribus puede entenderse como regional más que genealógica. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} Von Wissmann ha sugerido que la tribu ocupó originalmente toda la zona entre Saada y Sirwah, y que fue dividida en dos ramas por la invasión de los Hashid y los Bakil. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} La referencia más antigua en las inscripciones antiguas, probablemente a la rama meridional y fechada como muy tarde a finales del siglo III a. C., cuenta que Saba' y Jawlan atacaron una caravana minea. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan}
+
+## La época del Profeta y las conquistas
+En Sha'ban del año 10/noviembre de 631, unos enviados de los Jawlan se presentaron ante Muhammad en Medina y profesaron el islam en nombre de su tribu. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} El propio Profeta les enseñó las doctrinas del islam; prometieron destruir su ídolo Amm Anas y recibieron el habitual regalo de honor, doce onzas de plata. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} Tras la muerte del Profeta, se sumaron en un primer momento al movimiento general de apostasía, pero Ya'la b. Munya, a quien el califa Abu Bakr envió contra ellos con una expedición, los devolvió al islam en el año 11/632. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} Dieron refugio a los dos príncipes persas Jushaysh y Fayruz, expulsados de Saná por la rebelión árabe encabezada por Qays b. Abd Yaghuth, y los apoyaron hasta que llegó la ayuda desde Medina. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} Tras la apertura de sus tierras al islam en el año 13/634 o 14/635, los jawlaníes desempeñaron un papel importante entre los árabes del sur que tomaron parte en la conquista de Egipto y se establecieron allí. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan}

@@ -1,17 +1,17 @@
 id: polity/taifa-of-murcia
 class: polity
 kind: emirate
-label: { ar: "طائفة مرسية", en: "Taifa of Murcia", es: "Taifa de Murcia", fr: "Taïfa de Murcie", ur: "مرسیا کا طائفہ", tr: "Murcia mezhebi", id: "Sekte Murcian" }
+label: { ar: "طائفة مرسية", en: "Taifa of Murcia", es: "Taifa de Murcia", fr: "Taïfa de Murcie", ur: "مرسیا کا طائفہ", tr: "Mürsiye Taifesi", id: "Taifa Murcia" }
 summary:
-  ar: "طائفة مرسية ⁦(١١٤٥–١١٧٢)⁩."
-  en: "The Taifa of Murcia (1145–1172)."
-  es: "La Taifa de Murcia (1145-1172)."
-  fr: "La Taifa de Murcie (1145-1172)."
-  ur: "مرسیا کا طائفہ (1145-1172)۔"
-  tr: "Murcian Tarikatı (1145–1172)."
-  id: "Ordo Murcia (1145–1172)."
+  ar: "طائفة مرسية إمارة في جنوب شرق الأندلس حكمها ابن مردنيش من منتصف القرن السادس الهجري حتى وفاته سنة 567هـ/1172م، فانتقلت بعدها إلى الموحدين."
+  en: "The taifa of Murcia was a principality of south-eastern al-Andalus ruled by Ibn Mardanish from the mid-6th/12th century until his death in 567/1172, after which it passed to the Almohads."
+  es: "La taifa de Murcia fue un principado del sureste de al-Ándalus gobernado por Ibn Mardanish desde mediados del siglo VI de la hégira hasta su muerte en 567/1172; después pasó a los almohades."
+  fr: "La taïfa de Murcie fut une principauté du sud-est de l'al-Andalus, gouvernée par Ibn Mardanish à partir du milieu du VIe siècle de l'hégire jusqu'à sa mort en 567/1172 ; elle passa ensuite aux Almohades."
+  ur: "طائفہ مرسیہ جنوب مشرقی اندلس کی ایک امارت تھی، جس پر چھٹی صدی ہجری کے وسط سے ابن مردنیش نے حکومت کی، یہاں تک کہ 567ھ/1172ء میں ان کی وفات ہوئی، اور اس کے بعد یہ موحدین کے ہاتھ میں چلی گئی۔"
+  tr: "Mürsiye taifesi, güneydoğu Endülüs'te bir beylikti; 6./12. yüzyılın ortasından itibaren İbn Merdenîş tarafından yönetildi; onun 567/1172'de ölümünden sonra Muvahhidlere geçti."
+  id: "Taifa Murcia adalah kerajaan kecil di tenggara al-Andalus yang diperintah Ibnu Mardanisy sejak pertengahan abad ke-6 H/ke-12 M hingga wafatnya pada 567 H/1172 M, setelah itu ia jatuh ke tangan kaum Muwahhidun."
 wings: []
-sources: [source/wikidata]
+sources: [source/wikidata, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q104178103" }
 provenance:
   layer: own-research
@@ -19,4 +19,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: battles-sides-wave
-status: { review: draft, completeness: 1 }
+status: { review: published, completeness: 1 }
