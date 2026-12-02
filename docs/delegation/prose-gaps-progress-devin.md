@@ -514,3 +514,10 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-place-5: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
 - - 2026-12-02 packet devin-object-5: 15 entities, languages ar,en drafted (ur,tr,id from ar; fr,es from en pending MT).
 - - 2026-12-02 packet devin-place-6: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- 2026-12-02 packet devin-building-7: LANDED PR #8852 (verifier PASS after fixes).
+- 2026-12-02 packet devin-place-5: LANDED PR #8852 (verifier PASS after fixes).
+- 2026-12-02 packet devin-object-5: LANDED PR #8852 (verifier PASS after fixes).
+- 2026-12-02 packet devin-place-6: LANDED PR #8853 (verifier 6351f6fb PASS after fact fixes).
+- 2026-12-02 packet devin-building-9: 11 entities x7 langs complete; check:packet PASS; verifier running.
+- 2026-12-02 packet devin-place-7: 20 entities; ur MT finishing (14 files).
+- 2026-12-02 packet devin-building-10: 15 entities ar/en done; fr/es + ur/tr/id MT running.
