@@ -32,3 +32,7 @@ Written by Claude only. Lane document: [`../agents/lanes/prose-gaps.md`](../agen
 - claude-person-g9: 9 person records enriched (ar, en); 12 new source records; Gemini facts cited by entry or section, never by page
 - claude-person-g10: 10 person records enriched (ar, en); 13 new source records; Gemini facts cited by entry or section, never by page
 - claude-person-g11: 6 person records enriched (ar, en); 14 new source records; Gemini facts cited by entry or section, never by page
+- claude-person-web-1: 6 person records enriched (ar, en) from TDV articles read on the web; 0 new source records
+- claude-person-9: 24 existing person pages enriched (ar, en) from al-Zirikli, al-A'lam; 1 placeholder summary replaced; 5 outdated notes removed (dawud-ibn-yazid, al-hasan-ibn-sahl, al-mufaddal, abd-al-rahman-al-sufi, amin-al-khuli)
+- claude-misc-6: 12 records enriched (ar, en) from EI2 (5 polity, 5 group, 2 practice); 10 placeholder summaries replaced; none sent to Gemini
+- claude-person-10: 11 existing person pages enriched (ar, en) from Ibn Khallikan, al-Zirikli and Ibn al-Imad; no placeholder summaries; no older notes removed

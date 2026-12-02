@@ -2,12 +2,16 @@
 id: person/ahmad-ibn-yahya-tha-lab
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ahmad-ibn-yahya-tha-lab.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-10-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
-## Visión general
-Abu al-Abbas Ahmad ibn Yahya ibn Zayd al-Shaybani al-Kufi, conocido como Tha'lab, fue un filólogo y gramático de Kufa. Fue cliente de los Banu Shayban. De él se transmiten numerosos dichos sobre gramática. {cite:mawsuat-a3lam-ulama-adaba}
+## Panorama
+Abu al-Abbas Ahmad ibn Yahya ibn Zayd al-Shaybani al-Kufi, conocido como Tha'lab, filólogo y gramático de Kufa. Era cliente de los Banu Shayban. Se transmiten de él numerosas sentencias sobre gramática. {cite:mawsuat-a3lam-ulama-adaba}
 
-La fuente indica que nació en el año 200 H (815 d. C.) y murió en el año 291 H (903 d. C.). Ambas fechas provienen de una misma fuente y requieren una segunda. {cite:mawsuat-a3lam-ulama-adaba}
+La fuente indica que nació en 200 AH (815 CE) y murió en 291 AH (903 CE). {cite:mawsuat-a3lam-ulama-adaba}
 
-Se le atribuye su libro [[work/ikhtilaf-al-nuhat-thalab|Ikhtilaf al-Nuhat. {cite:kashf-zunun-furqan}]]
+Se le atribuye su libro [[work/ikhtilaf-al-nuhat-thalab|Ikhtilaf al-Nuhat]]. {cite:kashf-zunun-furqan}
+
+## En el al-A'lam de al-Zirikli
+Al-Zirikli lo llama Ahmad ibn Yahya ibn Zayd ibn Sayyar al-Shaybani por clientela, Abu al-Abbas, conocido como Tha'lab, y sitúa su vida entre 200 y 291 AH (816-914 CE). {cite:al-aalam vol. 1 p. 267} Fue el imam de los kufíes en gramática y lengua, transmisor de poesía y hadicista, conocido por su memoria y veracidad, confiable y de autoridad; nació y murió en Bagdad. {cite:al-aalam vol. 1 p. 267} Hacia el final de su vida quedó sordo, fue derribado por un caballo, cayó en un hoyo y murió en el acto. {cite:al-aalam vol. 1 p. 267} Entre sus libros figuran al-Fasih, Qawa'id al-shi'r, comentarios a los diwanes de Zuhayr y de al-A'sha, al-Majalis, Ma'ani al-Qur'an, Ma talhan fihi al-amma, Ma'ani al-shi'r, al-Shawadhdh e I'rab al-Qur'an. {cite:al-aalam vol. 1 p. 267}

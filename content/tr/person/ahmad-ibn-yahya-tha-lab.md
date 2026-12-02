@@ -2,12 +2,16 @@
 id: person/ahmad-ibn-yahya-tha-lab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ahmad-ibn-yahya-tha-lab.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-10-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Ebu el-Abbas Ahmed bin Yahya ibn Zayd al-Shaybani al-Kufi, Tha'lab olarak bilinen, Kufi dilbilimci ve dilbilgicisiydi. Banu Şeyban'ın özgür bir adamıydı. Dilbilgisi konusunda birçok görüş ondan aktarılmıştır. {cite:mawsuat-a3lam-ulama-adaba}
+Ebu el-Abbas Ahmed bin Yahya bin Zeyd eş-Şeybani el-Kufi, Sa'leb olarak bilinen, Kufeli bir dilbilimci ve nahivci. Şeybanoğulları'nın mevlasıydı. Ondan nahiv konusunda birçok söz nakledilmektedir. {cite:mawsuat-a3lam-ulama-adaba}
 
-Kaynak, onun 200 Hicri (815 M.S) yılında doğduğunu ve 291 H (903 M.S.) yılında öldüğünü belirtir. İkisi de aynı kaynaktan olduğu için ikinci bir kaynak gereklidir. {cite:mawsuat-a3lam-ulama-adaba}
+Kaynak, 200 hicri (815 miladi) yılında doğduğunu ve 291 hicri (903 miladi) yılında vefat ettiğini belirtir. {cite:mawsuat-a3lam-ulama-adaba}
 
-'İhtilhil al-Nujhat' [[work/ikhtilaf-al-nuhat-thalab|adlı kitap ona atfedilmiştir]]. {cite:kashf-zunun-furqan}
+Ona nispet edilen kitap [[work/ikhtilaf-al-nuhat-thalab|İhtilafü'n-Nuhat]]'tır. {cite:kashf-zunun-furqan}
+
+## Zirikli'nin el-A'lam'ında
+Zirikli onu, mevlâ olarak Ahmed bin Yahya bin Zeyd bin Seyyar eş-Şeybani, Ebu'l-Abbas, Sa'leb olarak adlandırır ve hayatını 200-291 hicri (816-914 miladi) arasında gösterir. {cite:al-aalam vol. 1 p. 267} Kufelilerin nahiv ve dil alanındaki imamı, şiir râvisi ve hadis âlimiydi; hafızası ve doğruluğuyla tanınır, güvenilir ve hüccet biriydi; Bağdat'ta doğdu ve orada öldü. {cite:al-aalam vol. 1 p. 267} Hayatının sonlarına doğru sağırlaştı, bir at tarafından tekmelendi, bir çukura düştü ve hemen öldü. {cite:al-aalam vol. 1 p. 267} Kitapları arasında el-Fasih, Kavaidü'ş-şi'r, Züheyr ve el-A'şa divanlarına şerhler, el-Mecalis, Me'ani'l-Kur'an, Ma telhenü fihi'l-amme, Me'ani'ş-şi'r, eş-Şevazz ve İ'rabü'l-Kur'an bulunmaktadır. {cite:al-aalam vol. 1 p. 267}

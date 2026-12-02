@@ -696,6 +696,11 @@ claims:
     agent: "Devin subagent (prose-gaps building)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-10
+    gap: prose
+    class: person
+    slugs: [bashshar-ibn-burd, bishr-ibn-ghiyath-al-marisi, hammad-ibn-abi-hanifa, al-walid-ibn-tarif-al-shari, al-mustali-fatimid, ali-al-adawi-al-saidi, ibn-duqmaq, ibn-bashkuwal-khalaf, al-hasan-ibn-sufyan-al-nasawi, ahmad-ibn-yahya-tha-lab, abu-al-abbas-ibn-al-qass-al-tabari]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
   - id: c-20261202-prose-gaps-devin-place-4-sources
     gap: prose
     class: source
