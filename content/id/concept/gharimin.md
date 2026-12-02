@@ -1,0 +1,18 @@
+---
+id: concept/gharimin
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-02, source: content/ar/concept/gharimin.md}
+---
+## Ringkasan
+Al-Gharimun adalah jamak dari gharim, dan dalam bahasa berarti orang yang berhutang {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11994} Dan Al-Zughaj mengatakan bahwa merekalah yang terikat oleh hutang dalam tugas pengangkutan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11994}. Dan dalam istilah, mereka adalah para debitur yang tidak mampu membayar utangnya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11994} Dan Mujahid berkata bahwa mereka adalah kaum yang dibebani hutang tanpa korupsi dan tanpa pemborosan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11994}. Dan mereka termasuk delapan golongan yang telah dijelaskan oleh ayat mengenai penyaluran sedekah dalam [[passage/quran-9-60|Qur'an 9:60]] {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11994}. Dan tidak ada perselisihan di antara para fuqaha mengenai hak mereka atas bagian dari [[concept/zakat|Zakat]] {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11994}.
+
+## Memukul para penagih utang
+Dan para orang yang berhutang yang berhak menerima zakat ada tiga jenis {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9167}. Adapun jenis pertama adalah orang yang memiliki hutang untuk kepentingan dirinya sendiri, ini disepakati secara umum {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9167}. Adapun jenis kedua adalah orang yang berhutang untuk memperbaiki hubungan antara sesama {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9167}. Adapun jenis ketiga adalah orang yang berhutang karena jaminan hutang, yang diperhitungkan adalah bahwa baik penjamin maupun yang dijamin sama-sama dililit kesulitan, dan jenis ini disebutkan oleh Syafi'iyah, sedangkan Maliki tidak secara tegas menyatakan hukumnya sejauh yang kami ketahui {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9168}.
+
+## Syarat kelayakan dan pembayaran zakat
+Dan salah satu syaratnya adalah bahwa ia tidak boleh dari Ahlul Bait, dan menurut Hanafi ada pendapat yang membolehkan memberikan bagian untuk para budak dari Ahlul Bait. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9167}. Dan para Malikiyah mensyaratkan bahwa seseorang tidak boleh berutang untuk menerima zakat {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9167}. Dan para Malikiyah, Syafi'iyah, dan Hanabilah mensyaratkan bahwa agamanya tidak berada dalam dosa {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9167}. Dan salah satu syaratnya adalah bahwa ia tidak mampu untuk membayar dari harta yang dimilikinya, baik yang wajib zakat maupun yang tidak wajib zakat, yang melebihi kebutuhannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9167} Dan jika seseorang mengaku memiliki hutang, jika hal itu samar, maka tidak diterima kecuali dengan bukti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11995} Dan para Hanbali menyatakan bahwa jika orang yang mengeluarkan zakat ingin memberikan zakat hartanya kepada orang yang berhutang, maka diperbolehkan baginya untuk memberikannya kepada orang tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 11994}.
+
+## Memperbaiki hubungan antar sesama
+Dan mazhab Syafi'i dan Hanbali berpendapat bahwa orang yang berhutang untuk memperbaiki hubungan sesama diberikan zakat baik dia kaya maupun miskin {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9168}. Dan menurut mazhab Hanafi, orang yang menanggung hutang tidak diberikan zakat kecuali jika dia tidak memiliki nishab yang tersisa dari hutangnya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9168}.

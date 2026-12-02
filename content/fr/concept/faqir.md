@@ -1,0 +1,18 @@
+---
+id: concept/faqir
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/concept/faqir.md}
+---
+## Vue d'ensemble
+Lexicalement, faqir est le contraire de ghani, celui qui possède peu de biens, et la pauvreté est le contraire de la richesse {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12437}. Les Shafi'is et les Hanbalis le définissaient comme quelqu'un qui ne possède rien du tout, ou qui possède peu de biens ou de revenus qui ne suffisent pas {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12437}. Les Hanafis le définissaient comme quelqu'un qui possède moins qu'un nisab de richesse croissante, ou l'équivalent d'un nisab de richesse non croissante totalement consommée par ses besoins {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12437}. Les Malikis le définissaient comme quelqu'un qui possède quelque chose qui ne suffit pas pour sa nourriture annuelle {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12437}. Les catégories de [[concept/zakat|Zakat (impôt d'aumône)]] sont limitées à huit, que [[passage/quran-9-60|Qur'an 9:60]] énumère {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9158}. Certains soutenaient que les pauvres et les nécessiteux constituent une seule catégorie {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12438}.
+
+## Conditions
+Selon le consensus des juristes, la zakat ne peut pas être versée à un non-croyant {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12438}. Une autre condition est qu'il ne soit pas esclave, même si son maître est pauvre, puisque son entretien lui incombe, sauf pour le mukatab, à qui la zakat est donnée {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12439}. La pauvreté n'exclut pas son logement, ses vêtements portés pour l’apparence, ou le serviteur dont il a besoin {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12439}. Un étudiant en sciences, empêché d’étudier à cause de son travail pour vivre, est pauvre et peut recevoir la zakat {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12439}. En revanche, celui qui se consacre à l’adoration surérogatoire ne reçoit pas la zakat {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12439}.
+
+## Le montant donné
+Les Malikites et les Hanbalites, dans la doctrine de l'école, et d'un point de vue avec les Shâfi‘ites, soutenaient qu'il reçoit suffisamment pour lui-même et ses personnes à charge pour une année complète {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12439}. Les Shâfi‘ites, dans leur vue bien transmise, et les Hanbalites, dans un rapport, soutenaient qu'il reçoit ce qui assure la suffisance de manière permanente {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12439}. Les Hanafites soutenaient que celui qui ne possède pas de nisab zakatable reçoit moins de deux cents dirhams ou la somme entière, et que lui en donner davantage est détesté {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 12439}.
+
+## Les pauvres et les nécessiteux
+Lorsque "les pauvres" est utilisé seul, il inclut [[concept/miskin|The destitute (al-miskin)]], et vice versa aussi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9158}. Les juristes différaient sur lequel des deux est dans le plus grand besoin {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9158}. Les Shafi‘ites et les Hanbalites soutenaient que l’homme pauvre est plus nécessiteux que le nécessiteux, arguant que Dieu les a mentionnés en premier dans le verset {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9158}. Les Hanafites et les Malikites soutenaient que le nécessiteux est plus nécessiteux que le pauvre {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9159}.

@@ -1,0 +1,18 @@
+---
+id: concept/miskin
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-02, source: content/ar/concept/miskin.md}
+---
+## Ringkasan
+Al-miskin dalam bahasa dengan kasrah pada huruf mim, dan Al-Fayruz Abadi mengatakan dengan fathah pada huruf mim: orang yang tidak memiliki apa-apa, atau memiliki sesuatu yang tidak cukup baginya, atau yang kemiskinan menempatinya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Adapun dalam istilah, para fuqaha berbeda pendapat mengenai batas orang miskin {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Maka para ulama Hanafi dan Maliki berpendapat bahwa orang yang tidak memiliki apa-apa {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Dan para ulama Syafi'i berpendapat bahwa bagi siapa yang mampu dengan harta atau penghasilan, itu sudah termasuk sebahagian dari kebutuhan yang cukup dan tidak mencukupi seluruh kebutuhan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Dan para Hanbali berpendapat bahwa orang yang mendapatkan sebagian besar kecukupan atau setengahnya dari penghasilan atau selainnya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}.
+
+## Definisi orang miskin
+Para pengikut Hanafi berpendapat bahwa [[concept/faqir|The poor (al-faqir)]] adalah orang yang memiliki harta di bawah nisab dari harta yang berkembang, atau memiliki nisab tetapi tidak berkembang yang habis untuk kebutuhannya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Sedangkan para pengikut Maliki berpendapat bahwa orang miskin adalah orang yang memiliki sesuatu yang tidak mencukupi kebutuhan setahunannya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Sedangkan pengikut Syafi'i berpendapat bahwa orang miskin adalah orang yang tidak memiliki harta dan penghasilan yang mampu memenuhi kebutuhannya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Pengikut Hanbali berpendapat bahwa orang miskin adalah orang yang sama sekali tidak menemukan apa-apa, atau menemukan sesuatu yang sedikit dari kecukupan yang kurang dari setengahnya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Hubungan antara orang miskin dan orang sangat miskin adalah bahwa keduanya merupakan nama yang menunjukkan kebutuhan, dan keduanya termasuk tujuan distribusi zakat dan sedekah {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}.
+
+## Sang malang adalah bank
+Tidak ada perselisihan di antara para fuqaha bahwa orang miskin dianggap sebagai salah satu dari saluran [[concept/zakat|Zakat]] {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14459}. Mayoritas fuqaha berpendapat bahwa orang miskin memiliki bagian dalam seperlima harta rampasan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14461}. Tidak ada perselisihan di antara para fuqaha mengenai keabsahan wakaf untuk orang miskin {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14461}. Dan jika diketahui seorang pria memiliki harta lalu dia mengklaim bahwa hartanya rusak, dan bahwa dia miskin atau faqir, maka klaimnya tidak diterima kecuali dengan bukti {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 14461}.
+
+## Manakah yang lebih membutuhkan
+Para ahli fikih berbeda pendapat tentang mana yang lebih membutuhkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9158}. Jadi, para ulama Syafi'i dan Hanbali berpendapat bahwa orang miskin lebih membutuhkan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9158}. Dan menurut pendapat Hanafi dan Maliki, orang miskin lebih membutuhkan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9159}. Dan Al-Dusuqi menukil pendapat bahwa orang miskin dan fakir adalah satu golongan, yaitu orang yang tidak memiliki penghidupan tahunan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9159}.

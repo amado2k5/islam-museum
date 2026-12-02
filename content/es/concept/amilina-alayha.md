@@ -1,0 +1,18 @@
+---
+id: concept/amilina-alayha
+lang: es
+source_lang: en
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-02, source: content/en/concept/amilina-alayha.md}
+---
+## Visión general
+El artículo afirma que el imán debe enviar a los cobradores para que tomen el [[concept/zakat|Zakat (impuesto de limosna)]] y lo dividan entre los que tienen derecho a él. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9152} Nombra los tipos de cobradores: el recolector, el divididor, el colector de los dueños de la riqueza y el registrador. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153}
+
+## Las condiciones
+Se requiere que el recaudador sea musulmán; no se nombra a un no musulmán, porque el cargo es una autoridad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153} Debe ser justo, digno de confianza y confiable, no traicionero y no parcial en la distribución. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153} Debe conocer sobre el zakat, porque necesita saber lo que se toma y lo que no. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153} No debe ser de la familia del Profeta, y en esta condición los juristas difieren. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153}
+
+## Confianza y salario
+El cobrador debe custodiar la propiedad del zakat, un fideicomiso en sus manos hasta que la entregue a los que tienen derecho. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9155} El trabajador puede recibir lo que le corresponde del propio zakat, bajo las condiciones establecidas para el colector. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} Permite pagarle desde el [[concept/bayt-al-mal|Bayt al-mal (tesoro público)]], lo cual se vuelve obligatorio si él no es del pueblo del zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} Los malikíes y los shafiíes hacen obligatorio el pago desde el tesoro público donde el trabajo no es normalmente necesario, como en el pastoreo, la guardia y la conducción. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} Los hanbalíes dan al pastor, al guardia y a los semejantes de ellos del zakat como a otros trabajadores. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} El colector no puede tomar nada del zakat excepto el salario que se le da. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} Los Hanafis pagan al trabajador según su trabajo, lo que le basta a él y a sus ayudantes, no medido por la octava parte, y no se le da más de la mitad del zakat que recauda, incluso si su trabajo es mayor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164} Los shafiíes y los hanbalíes sostienen que el imán puede contratar al trabajador mediante un contrato válido por un salario conocido. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164} Los shafiíes sostienen que al trabajador no se le da más de una octava parte del zakat; si su salario lo excede, la diferencia se completa con el tesoro público, y se dijo: de las porciones restantes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164} Si el imán, un gobernador provincial o el juez que actúa en su nombre se encarga de recaudar y repartir el zakat, no puede tomar nada de él, porque su sustento proviene del tesoro público y su trabajo es general. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164}
+
+## Riqueza
+La pobreza no es una condición para el trabajador, afirma el artículo, porque él recibe por su trabajo, no por su pobreza. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164} Esto se apoya con un informe que dice que la limosna no es lícita para un hombre rico excepto en cinco casos, siendo uno de ellos el trabajador, según se remonta a Ibn Maja de Abu Sa'id al-Khudri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164}
