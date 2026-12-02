@@ -18,3 +18,8 @@ Abd al-Haqq bin Abd al-Rahman bin Abd Allah al-Azdi al-Isybili, Abu Muhammad; az
 
 ## Karya dan wafat
 Di antara kitabnya adalah *al-Mu'tall min al-Hadith* dan *al-Ahkam asy-Syar'iyyah* dalam tiga kitab: besar, kecil, dan sedang. {cite:al-aalam vol. 3 p. 281} Termasuk pula *al-Jami' al-Kabir* dan sebuah kitab besar tentang kata-kata langka dalam Al-Qur'an dan hadis, serta banyak lainnya. {cite:al-aalam vol. 3 p. 281} Az-Zirikli menyebutkan bahwa ia ditimpa suatu ujian dan wafat di Bijaya setelahnya. {cite:al-aalam vol. 3 p. 281}
+
+## Dalam Nafh al-Tib karya al-Maqqari
+Sheikh Abdul Haq Al-Ishbili Al-Azdi, penulis buku "Al-Aqaba" dan "Al-Ahkam." {cite:nafh-tib-maqqari p.333}
+
+Al-Maqri mengutip ayat-ayat dalam 'Nafh al-Tib' di mana ia mengatakan bahwa dalam kematian dan akhirat ada kepedulian dan pengingat bagi mereka yang memiliki intelek, dan ia menyarankan untuk mengambil dua sifat sebelum kematian: kesehatan fisik dan waktu luang. {cite:nafh-tib-maqqari p.333}

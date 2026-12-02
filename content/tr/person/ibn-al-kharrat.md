@@ -18,3 +18,8 @@ Abdülhak b. Abdurrahman b. Abdullah el-Ezdî el-İşbîlî, Ebu Muhammed; Zirik
 
 ## Eserleri ve ölümü
 Kitapları arasında «el-Mu'tell mine'l-hadîs» ve üç kitap halinde «eş-Şer'iyyetü'l-ahkâm» (büyük, küçük ve orta) bulunur. {cite:al-aalam vol. 3 p. 281} Ayrıca «el-Câmi'u'l-kebîr» ile Kur'an ve hadisin nadir kelimeleri üzerine büyük bir kitap ve daha pek çok eser vardır. {cite:al-aalam vol. 3 p. 281} Zirikli, kendisine bir sıkıntının geldiğini ve bunun ardından Bicâye'de öldüğünü belirtir. {cite:al-aalam vol. 3 p. 281}
+
+## el-Makkari'nin Nefhu't-Tib'inde
+"El-Akabe" ve "El-Ahkam" kitaplarının yazarı Şeyh Abdul Hak El-İşbili El-Azdi. {cite:nafh-tib-maqqari p.333}
+
+Al-Maqri, 'Nafh al-Tib'de ölüm ve ahirette zekâya sahip olanlar için endişe ve hatırlatma olduğunu belirten ayetleri aktarır ve ölümden önce iki özelliği ele geçirmeyi tavsiye eder: fiziksel sağlık ve boş zaman. {cite:nafh-tib-maqqari p.333}
