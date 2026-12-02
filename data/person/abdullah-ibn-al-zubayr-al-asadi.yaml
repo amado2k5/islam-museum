@@ -21,6 +21,6 @@ sources: [source/muruj-al-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
-died: { edtf: "694", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isfahani (Kitab al-Aghani)" }
+died: { edtf: "694", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass. This is the death date of the Kufan poet Abd Allah ibn al-Zubayr ibn al-Ashyam al-Asadi, about 75 AH, after al-Zirikli, al-A'lam vol. 4 p. 87 {cite:al-aalam vol. 4 p. 87}; whether the man of the Muruj al-Dhahab report is that poet is not stated by either source.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/iraq, note: "Deserter in the al-Hajjaj-era Iraqi campaigns described in al-Mas'udi; location inferred from the Iraqi context.", sources: [source/muruj-al-dhahab], confidence: low }
