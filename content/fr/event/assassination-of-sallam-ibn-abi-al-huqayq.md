@@ -2,16 +2,21 @@
 id: event/assassination-of-sallam-ibn-abi-al-huqayq
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/assassination-of-sallam-ibn-abi-al-huqayq.md
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/event/assassination-of-sallam-ibn-abi-al-huqayq.md}
 ---
-## Résumé
-Quand les musulmans en eurent fini avec les Banu Qurayza, les champions des Khazraj entreprirent de tuer Sallam ibn Abi al-Huqayq (Abu Rafi') à Khaybar ; Abu Rafi' était un marchand du Hijaz et l'un des grands chefs des juifs d'al-Nadir, qui avait rallié les Coalisés contre Médine et leur avait fourni d'abondants fonds. {cite:mubarakpuri-raheeq}
+## Vue d'ensemble
+Après la Tranchée et les Banu Qurayza, Ibn Ishaq se tourne vers [[person/sallam-ibn-abi-al-huqayq|Sallam ibn Abi al-Huqayq (Abu Rafi')]], Abu Rafi', qui avait amené les confédérés contre le Prophète. Les [[group/al-khazraj|al-Khazraj]] demandèrent la permission de le tuer à [[place/khaybar|Khaybar]], pour égaler les [[group/al-aws|al-Aws]] qui avaient tué [[person/kab-ibn-al-ashraf|Ka'b ibn al-Ashraf]], et il la donna. {cite:ibn-hisham-sira p. 482} Ibn Ishaq le rapporte de Muhammad ibn Muslim ibn Shihab al-Zuhri, d'Abdullah ibn Ka'b ibn Malik. {cite:ibn-hisham-sira p. 482}
 
-Cinq cavaliers des Khazraj demandèrent au Prophète la permission de le tuer, par émulation avec les Aws, qui avaient tué Ka'b ibn al-Ashraf ; le Prophète la leur donna et plaça à leur tête [[person/abdullah-ibn-atik|Abdullah ibn Atik]], en leur interdisant de tuer femmes et enfants. {cite:sahih-al-bukhari}
+## L'avis
+Cinq partirent de Banu Salama, il leur était interdit de tuer un enfant ou une femme : [[person/abdullah-ibn-atik|Abdullah ibn Atik]], Mas'ud ibn Sinan, [[person/abdullah-ibn-unays|Abdullah ibn Unays]], [[person/abu-qatada-al-ansari|Abu Qatada al-Ansari]] al-Harith ibn Rib'i et Khuza'i ibn Aswad, un allié des Aslam. {cite:ibn-hisham-sira p. 483} Ils arrivèrent chez lui pendant la nuit ; sa femme sortit, ils dirent qu'ils étaient des Arabes cherchant des provisions, et elle les laissa entrer. {cite:ibn-hisham-sira p. 483} Ils verrouillèrent la pièce ; lorsqu'elle cria, chaque homme leva son épée, puis se rappela l'interdiction et se retint. {cite:ibn-hisham-sira p. 483}
 
-Ils se dirigèrent de nuit vers Khaybar, et Abdullah ibn Atik mit à profit sa connaissance de la langue des juifs, les appelant dans cette langue jusqu'à ce qu'une femme lui ouvre la porte ; il se glissa dans la chambre d'Abu Rafi', au milieu de sa famille, et le frappa du sabre jusqu'à l'achever. Sur le chemin du retour, Abdullah sauta, tomba et se brisa la jambe, la banda avec son turban, et ils vinrent trouver le Prophète et l'informèrent. Le Prophète dit : « étends ta jambe » ; il la caressa, et ce fut comme si elle n'avait jamais souffert. {cite:sahih-al-bukhari}
+Ils l'ont frappé ; Ibn Unays se pencha sur son ventre jusqu'à ce que la lame le traverse, en disant « qatni qatni », assez. {cite:ibn-hisham-sira p. 483} Ibn Atik tomba de l'échelle et se fit mal à la main, et Ibn Hisham dit qu'on raconte que c'était sa jambe. {cite:ibn-hisham-sira p. 483} Dans un égout, ils attendirent pendant que les Juifs fouillaient ; lorsque ceux-ci désespérèrent et revinrent vers lui, sa femme regarda son visage et dit qu'il était mort, par le Dieu des Juifs. {cite:ibn-hisham-sira p. 483}
+
+Ils se disputèrent devant le Prophète au sujet du meurtre ; il demanda leurs épées et dit à propos de celle d'Ibn Unays qu'elle l'avait tué, voyant en elle la trace de nourriture. {cite:ibn-hisham-sira p. 483}
+
+## Ce que l'avis dit et ne dit pas
+Il ne donne aucune date, aucun lieu au-delà de Khaybar. {cite:ibn-hisham-sira p. 483} Dans la liste d'Ibn Ishaq de ceux qui ont rassemblé les confédérés, Sallam et Abu Rafi' sont deux hommes distincts. {cite:ibn-hisham-sira p. 264}
+
+## À propos de cet enregistrement
+Le document date le meurtre du 5 Dhu al-Hijja de l'an 5 de l'Hégire, nomme une forteresse et qualifie Sallam de marchand et financier ; l'avis ne donne ni date ni forteresse, et ne le qualifie ni de marchand ni de financier. {cite:ibn-hisham-sira pp. 482-483}
