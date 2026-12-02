@@ -2,10 +2,20 @@
 id: person/abd-al-rahman-al-sufi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-rahman-al-sufi.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code subagent (prose-gaps translation)"
+  model: claude-haiku-5-5
+  run: prose-gaps-translate-claude-person-9
+  source: "content/ar/person/abd-al-rahman-al-sufi.md"
 ---
+
 ## Özet
-Abd al-Rahman ibn Umar Abu al-Husayn al-Sufi al-Razi, doğum yılı 903 M.S. ve ölümü 986 yılında İncil kayıtlarında {cite:biblissima Q16843} yer alan İranlı bir astronomdu. Sabit gezegenler üzerine yazdığı kitabıyla tanınır.
-## Kaynaklarda
-Müze kartında soyunu 'El-Razi' olarak kaydeder, bu da sulama ile bağlantısını gösterir ve orada ikamet ettiğini kanıtlamaz; bu sayfa henüz biyografik bir kitapta {cite:biblissima Q16843} okunmadığı için ayrıntılı yaşam öyküsü içermez.
+Abdurrahman ibn Ömer Ebü'l-Hüseyin es-Sûfî er-Râzî, Fars ülkesinden bir gökbilimci; Biblissima kaydına göre 903 M.'de doğup 986 M.'de öldü. {cite:biblissima Q16843} Sabit yıldızların suretleri üzerine kitabıyla tanınır.
+
+## el-A'lâm'daki biyografisi
+Zirikli, Abdurrahman ibn Ömer ibn Sehl es-Sûfî er-Râzî, Ebü'l-Hüseyin'in biyografisini verir; hayatını 291 H. ile 376 H. arasına (903 - 986 M.) yerleştirir ve onu Rey'li bir gökbilimci olarak niteler. {cite:al-aalam vol. 3 p. 319} Adudüddevle'ye bağlandı ve onun müneccimi oldu. {cite:al-aalam vol. 3 p. 319} Eseri «el-Kevâkibü's-sâbite», Batlamyus'un «Mecisti» (Almagest) kitabına dayanır; yalnızca onu izlemekle yetinmedi, bütün yıldızları tek tek gözlemledi ve konumlarını ve büyüklüklerini belirledi. {cite:al-aalam vol. 3 p. 319}
+
+Eserleri arasında «el-Amel bi'l-Usturlâb» (asturlapla çalışma) vardır; Zirikli bunun Rabat kütüphanesinde kötü bir nüshası bulunduğunu belirtir. Ayrıca «Metârihu'ş-şuâât» ve Ezheriyye'de gökbilimle ilgili, «Semavî yıldız suretleri» adıyla anılan bir urcuza vardır. {cite:al-aalam vol. 3 p. 319}

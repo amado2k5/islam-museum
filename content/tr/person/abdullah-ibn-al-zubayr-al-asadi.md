@@ -2,12 +2,24 @@
 id: person/abdullah-ibn-al-zubayr-al-asadi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abdullah-ibn-al-zubayr-al-asadi.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code subagent (prose-gaps translation)"
+  model: claude-haiku-5-5
+  run: prose-gaps-translate-claude-person-9
+  source: "content/ar/person/abdullah-ibn-al-zubayr-al-asadi.md"
 ---
+
 ## Özet
-Kaynaklarda belirtilen Abdullah ibn al-Zubayr al-Asadi adlı bir adam, bir raporda şöyle demiştir: [[person/al-hajjaj-ibn-yusuf|El-Hacac]], el-Muhaleb'i gönderen Umeyr ibn Dabi'yi öldürdüğünde korkmuş şekilde dışarı çıkmıştır. {cite:muruj-al-dhahab p. 122}
+Abdullah ibn ez-Zübeyr el-Esedî adında bir adam; kaynaklar onu tek bir haberde anar: [[person/al-hajjaj-ibn-yusuf|Haccâc]], Mühelleb'in birliğinden Umeyr ibn Dâbi'yi öldürdüğünde korkuyla kaçtı. {cite:muruj-al-dhahab p. 122}
 
-Halkından İbrahim adında bir adam onunla karşılaştı, Umair'in öldürüldüğünü anlattı ve zaman geçtikçe el-Haccac'ın kılıcını kınına sokmayacağını söyleyen bir ayet okudu. {cite:muruj-al-dhahab p. 122}
+Ona kavminden İbrâhîm adlı biri rastladı; ona Umeyr'in öldürüldüğünü haber verdi ve Haccâc'ın kılıcını ömür boyu kınına koymayacağı anlamında bir beyit okudu. {cite:muruj-al-dhahab p. 122}
 
-Bu [[person/abdullah-ibn-al-zubayr|Abdullah ibn al-Zubeyr]] ibn al-Awwam değildir; iki ismi birbirine bağlamak için ek bir kaynak gerekebilir.
+Bu kişi [[person/abdullah-ibn-al-zubayr|Abdullah ibn ez-Zübeyr]] ibn el-Avvâm değildir; iki ismin birbirine bağlanması ek bir kaynak gerektirebilir.
+
+## el-A'lâm'daki biyografisi
+Zirikli, Abdullah ibn ez-Zübeyr ibn el-Eşeym el-Esedî'nin biyografisini verir; onu Emevî devletinin şairlerinden ve onun taraftarlarından sayar; Kûfe'de doğup yerleşmiştir; vefatını yaklaşık 75 H. (695 M.) olarak tarihlendirir. {cite:al-aalam vol. 4 p. 87} Hicvedici biriydi, insanlar şerrinden korkardı. Mus'ab ibn ez-Zübeyr Kûfe'ye hâkim olunca esir olarak getirildi; Mus'ab onu serbest bıraktı ve ikram etti; o da onu medheden bir şiir yazdı ve ona bağlandı; Mus'ab'ın öldürülmesinden sonra gözleri kör oldu. {cite:al-aalam vol. 4 p. 87} Zirikli, Abdülmelik ibn Mervân'ın hilafeti döneminde öldüğünü ve Dr. Yahyâ el-Cebûrî'nin bulunabilen şiirlerini Bağdat'ta basılmış bir divanda topladığını söyler. {cite:al-aalam vol. 4 p. 87}
+
+Bu sayfada Mürûcü'z-zeheb'den aktarılan haberle Zirikli'nin biyografisi aynı adı taşır; ancak burada verildikleri şekliyle iki kaynak da bunların aynı kişiye ait olduğunu belirtmez.

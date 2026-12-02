@@ -25,7 +25,7 @@ relations:
   - { type: ruler_of, target: place/damascus, sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/salih-ismail-takes-damascus-637, role: "الآخذ", sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/shaqif-handed-to-franks-638, role: "المسلِّم", sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
