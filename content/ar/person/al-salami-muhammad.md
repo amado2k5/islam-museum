@@ -2,8 +2,8 @@
 id: person/al-salami-muhammad
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-salami-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-salami-muhammad.md}
 ---
 ## نظرة عامة
 أبو الحسن محمد بن عبد الله بن الحارث بن عبد الله بن الوليد بن المغيره المخزومي السلمي — من دار السلام، بغداد — الشاعر الشهير من بيت الوليد بن المغيرة شقيق خالد بن الوليد؛ يقول الثعاليبي عنه: من أكثر شعوب العراق شعرية بلا شك. {cite:wafayat-ayan}

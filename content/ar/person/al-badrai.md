@@ -2,8 +2,8 @@
 id: person/al-badrai
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-badrai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-badrai.md}
 ---
 ## نظرة عامة
 البدرائي، العالم الفارائي؛ درس في النظامية، وأجرى مراسلات الديوان أكثر من مرة، ونقل إلى حلب ودمشق ومصر وبغداد؛ وبنى في دمشق المدرسة الكبرى التي سميت باسمه، البدرعية. {cite:shadharat-dhahab p. 277}

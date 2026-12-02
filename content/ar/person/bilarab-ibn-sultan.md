@@ -2,8 +2,8 @@
 id: person/bilarab-ibn-sultan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/bilarab-ibn-sultan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/bilarab-ibn-sultan.md}
 ---
 ## نظرة عامة
 كان بلعربي بن سلطان بن سيف بن مالك اليعروبي ثالث أئمة يروبيين في عمان. يصنفه الزركيلي من بين الإباديين، وهي مدرسة متميزة عن الأغلبية السنية، ويذكر وفاته عام 1104 ه، 1693 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.

@@ -2,8 +2,8 @@
 id: person/ibn-al-dahan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-dahan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ibn-al-dahan.md}
 ---
 ## موجز
 أبو محمد سعيد بن مبارك بن علي بن عبد الله، المعروف بابن الدهان اللغداي اللغدي؛ سمع الحديث من أبو القاسم حبة الله بن الحسين وأبو غالب أحمد بن الحسن بن المنحال — الإمام في القواعد في عصره. {cite:wafayat-ayan}

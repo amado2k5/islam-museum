@@ -2,8 +2,8 @@
 id: person/asbat-ibn-muhammad
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/asbat-ibn-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/asbat-ibn-muhammad.md}
 ---
 ## نظرة عامة
 عسبت بن محمد، أبو محمد الكوفي، كان ناقلا للحديث توفي في عام 200 ه، حوالي 815 ميلادي ⁦(التحول المستخلص)⁩، وفقا للصفدي وابن العماد {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 249} {cite:shadharat-dhahab vol. 2 p. 474}.

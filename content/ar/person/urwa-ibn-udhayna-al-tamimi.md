@@ -2,8 +2,8 @@
 id: person/urwa-ibn-udhayna-al-tamimi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/urwa-ibn-udhayna-al-tamimi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/urwa-ibn-udhayna-al-tamimi.md}
 ---
 ## نظرة عامة
 عروة بن عذينة التميمي، شقيق بلال الخريج. يروي المسعودي أنه كان أول من قال: "لا حكم إلا من الله" عندما مر بجانبه الأشعث أثناء قراءته لوثيقة التحكيم لبني تميم بفرح {cite:muruj-al-dhahab p.683-684}.

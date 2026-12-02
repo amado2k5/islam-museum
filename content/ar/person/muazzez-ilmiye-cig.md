@@ -2,11 +2,11 @@
 id: person/muazzez-ilmiye-cig
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/muazzez-ilmiye-cig.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/muazzez-ilmiye-cig.md}
 ---
 ## موجز
 
 معزز إلمية تشيغ — ولد باسم معزيز إلمية إيتيل — كان عالم آثار وكاتبا تركيا، ولد في 20 يونيو 1914 في بورصة لأبوين من التتار القرم هاجروا إلى الإمبراطورية العثمانية قبل أسابيع قليلة من الحرب العالمية الأولى {cite:wikipedia-cig-en}{cite:wikipedia-cig-tr}. عملت كمعلمة في بورصة وإسكيشيهير، ثم التحقت بكلية اللغات والتاريخ والجغرافيا في جامعة أنقرة عام 1936، حيث درست علم الموت تحت إشراف هانز غوستاف غوتربوك وبينو لاندسبرجر، وهما عالمان ألمان فربا من الرايخ الثالث، وتخرجا عام 1940{cite:wikipedia-cig-en}. وفي نفس العام، انضمت إلى متحف الشرق القديم في إسطنبول، متخصصة في الألواح المسمارية — حيث نسخت وفهرست ونشرت ملخصات لحوالي 3,000 لوح من أرشيف يضم 74,000 لوحة — وبقيت هناك حتى تقاعدها في عام 1972{cite:wikipedia-cig-en}.
 
-بعد تقاعده، كتب تشيغ أكثر من عشرين كتابا ومئات المقالات، بما في ذلك الترجمة التركية (1990) لكتاب "التاريخ يبدأ بالسومر" {cite:wikipedia-cig-en} بقلم صموئيل كرامر. أصبحت واحدة من أشهر المدافعات عن العلمانية وحقوق المرأة في تركيا، وفي كتابها عام 2005 "فتانداشليك تبكيلريم" جادلت بأن الحجاب كان يرتديه في الأصل من قبل البغايا في المعابد السومرية؛ وتمت محاكمتها في عام 2006 بتهمة التحريض على الكراهية لأسباب دينية، وقالت للمحكمة: "أنا امرأة علم. لم أهين أحدا قط" وتمت تبرئتها في الجلسة الأولى {cite:wikipedia-cig-en}{cite:wikipedia-cig-tr}. توفيت في مرسين في 17 نوفمبر 2024 عن عمر يناهز 110 سنوات و150 يوما، وهي أكبر شخص مسجلة في تركيا {cite:wikipedia-cig-tr}{cite:wikidata-cig}.
+بعد تقاعده، كتب تشيغ أكثر من عشرين كتابا ومئات المقالات، بما في ذلك الترجمة التركية (1990) لكتاب "التاريخ يبدأ بالسومر" {cite:wikipedia-cig-en} بقلم صموئيل كرامر. أصبحت واحدة من أشهر المدافعات عن العلمانية وحقوق المرأة في تركيا، وفي كتابها عام 2005 "فاتانداشليك تبكيلريم" جادلت بأن الحجاب كان يرتديه في الأصل من قبل العاهرات في المعابد السومرية؛ وتمت محاكمتها في عام 2006 بتهمة التحريض على الكراهية لأسباب دينية، وقالت للمحكمة: "أنا امرأة علمية. لم أهين أحدا قط" وتمت تبرئتها في الجلسة الأولى {cite:wikipedia-cig-en}{cite:wikipedia-cig-tr}. توفيت في مرسين في 17 نوفمبر 2024 عن عمر يناهز 110 سنوات و150 يوما، وهي أكبر شخص مسجلة في تركيا {cite:wikipedia-cig-tr}{cite:wikidata-cig}.

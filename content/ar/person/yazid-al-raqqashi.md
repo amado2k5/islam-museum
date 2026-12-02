@@ -2,8 +2,8 @@
 id: person/yazid-al-raqqashi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yazid-al-raqqashi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/yazid-al-raqqashi.md}
 ---
 ## نظرة عامة
 يزيد الرقاشي، مرسل ورفيق النعمة اسمه في المسعودي. في إحدى الليالي تحدث مع أبو العباس، الذي طلب منه أن يروي أجمل ما سمعه، واختار تقريرا عن بني هاشم {cite:muruj-al-dhahab p. 257-261}.

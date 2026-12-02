@@ -2,8 +2,8 @@
 id: person/yaqub-ibn-al-sukayt
 lang: en
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/yaqub-ibn-al-sukayt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/person/yaqub-ibn-al-sukayt.md}
 ---
 ## Summary
 Ya'qub ibn al-Sikkit was an imam in Arabic, entrusted by al-Mutawakkil to educate his children. {cite:tarikh-khulafa-minhaj-1434 p. 541}

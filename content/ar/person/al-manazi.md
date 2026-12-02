@@ -2,8 +2,8 @@
 id: person/al-manazi
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/al-manazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/al-manazi.md}
 ---
 ## نظرة عامة
 أبو نصر أحمد بن يوسف السليمي المنازي، كاتب؛ من بين الشعراء البارزين والنموذجيين – وزير أبو نصر أحمد بن مروان الكردي، سيد ميافاريقين وديار بكر – وأرسل إلى القسطنطينية أكثر من مرة. {cite:wafayat-ayan}

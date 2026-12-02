@@ -2,8 +2,8 @@
 id: event/umar-ibn-abd-al-aziz-ends-cursing-ali
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/umar-ibn-abd-al-aziz-ends-cursing-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/umar-ibn-abd-al-aziz-ends-cursing-ali.md}
 ---
 ## نظرة عامة
 [[person/umar-ibn-abd-al-aziz|عمر بن عبد العزيز]] أنهى ممارسة اللعنة الأموية [[person/ali-ibn-abi-talib|علي بن أبي طالب]] ومن المدرجات، وأرسلت رسالة إلى المقاطعات المختلفة تطلب منهم التنازل عنها. {cite:khudari-umayyad-state p.330}

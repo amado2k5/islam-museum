@@ -1,9 +1,9 @@
 ---
 id: work/safinat-al-najah
 lang: ar
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/work/safinat-al-najah.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/work/safinat-al-najah.md}
 ---
 
 ## موجز
@@ -15,6 +15,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## الشرح والدروس
 يحتوي هذا الكتاب على شروحات مثل كفاية المصطفي، ونواهل العطار، وششفة السجى {cite:al-mutun-al-ilmiyya-azhar}.
 
-## للزوار الصغار
+## للزوار الشباب
 سفينة الخلاص، أول كتاب شافعي في مدارس حضرموت وإندونيسيا.
 

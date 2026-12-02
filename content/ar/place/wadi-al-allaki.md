@@ -2,8 +2,8 @@
 id: place/wadi-al-allaki
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/wadi-al-allaki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/wadi-al-allaki.md}
 ---
 ## نظرة عامة
 العلاكي هو اسم وادي في النوبة السفلى، يقع بين النيل وساحل البحر الأحمر، على بعد حوالي 62 ميلا جنوب أسوان. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}

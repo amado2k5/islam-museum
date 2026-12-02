@@ -2,8 +2,8 @@
 id: person/al-dai-ibn-zuray
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/al-dai-ibn-zuray.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/al-dai-ibn-zuray.md}
 ---
 ## نظرة عامة
 الداعي بن أبي السعود بن الزرعي بن العباس بن المكرم الحمداني، أول رجل يعينه بني الزرعي وأول من أعاد توحيد السلطة بعد بني السليمي. {cite:tarikh-ibn-khaldun-ibar}

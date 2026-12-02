@@ -2,8 +2,8 @@
 id: person/lutfi-pasha
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/lutfi-pasha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/lutfi-pasha.md}
 ---
 ## Overview
 Lutfi Pasha ibn Abd al-Mu'in al-Albani was a learned man among the viziers of the Ottoman state; he died around 970 H (1562 AD). {cite:al-aalam v.5 p.243}

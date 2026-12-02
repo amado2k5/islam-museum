@@ -1,9 +1,9 @@
 ---
 id: person/nowroz-khan
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/nowroz-khan.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/nowroz-khan.md}
 ---
 
 نواب نوروز ⁦(نوروز)⁩ خان — دادا نوروز، "الجد نوروز" للبلوش — كان زعيم قبيلة الزركزاي ⁦(زهري)⁩ في جهلوان في خانية كلات، وقائد تمرد البلوش في 1958–60. سنة ميلاده غير معروفة على وجه اليقين: بداية المقال الإنجليزي يقول "1868؟"، ونصها يشير فقط إلى أنه ولد في ستينيات أو سبعينيات القرن التاسع عشر، ويكيداتا تدرج عام 1874، وهو السنة المدرجة في أرشيفها. ما هو مؤكد أنه في عام 1958، كان رجلا مسنا، أهم شخصية قبلية في بلاده، يقود شعبا رحل في الغالب في جبال جهالاوان. {cite:wikipedia-nowroz-khan-en} {cite:wikidata-nowroz-khan}

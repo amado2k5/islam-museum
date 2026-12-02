@@ -2,8 +2,8 @@
 id: person/bulos-al-habis
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/bulos-al-habis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/bulos-al-habis.md}
 ---
 ## موجز
 بولوس الحبس، الراهب الكاتب؛ كان يعيش في كهف في جبل الحلوان قرب القاهرة — ويقال إنه صادف كنز الحكيم وشاركه مع الفقراء والمحترمين في كل مجتمع، حتى انتشر شهرته؛ وكان يرد على المصادرين بمبلغ هائل، ستمائة ألف دينار، بالإضافة إلى ما أعطاه للفقراء. {cite:wafayat-ayan}

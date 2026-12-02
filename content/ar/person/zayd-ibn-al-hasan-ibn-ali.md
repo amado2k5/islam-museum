@@ -2,8 +2,8 @@
 id: person/zayd-ibn-al-hasan-ibn-ali
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/zayd-ibn-al-hasan-ibn-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/zayd-ibn-al-hasan-ibn-ali.md}
 ---
 ## نظرة عامة
 يذكر كتاب السلبي "الدولة الأموية" أن زيد بن الحسن بن علي كتب من المدينة إلى الوليد بن عبد الملك، متفقا معه على عزل سليمان خوفا من الوليد {cite:salabi-umayyad-state-2020 p.182-183}.

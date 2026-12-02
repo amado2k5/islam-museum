@@ -2,8 +2,8 @@
 id: person/abd-al-aziz-al-alawi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-aziz-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-aziz-al-alawi.md}
 ---
 ## نظرة عامة
 عبد العزيز بن الحسن بن محمد الحسني العلوي ⁦(أبو فارس)⁩، كان سلطان المغرب وابن سلطانها، وأخو السلطان الشرعي مولاي يوسف بن الحسن. يعطي الزركلي ولادته في عام 1298 ه، 1881 م، ووفاته في عام 1363 ه، وطبعت في عام 1944 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 16}.

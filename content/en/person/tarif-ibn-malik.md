@@ -2,8 +2,8 @@
 id: person/tarif-ibn-malik
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/tarif-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/tarif-ibn-malik.md}
 ---
 ## Overview
 Tarif ibn Malik led the reconnaissance expedition towards al-Andalus. The book states that it had five hundred soldiers, including about a hundred cavalrymen, and that he was a Berber Muslim {cite:salabi-umayyad-state-2020 p.67}.

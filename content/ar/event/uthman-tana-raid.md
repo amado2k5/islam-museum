@@ -2,8 +2,8 @@
 id: event/uthman-tana-raid
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/uthman-tana-raid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/uthman-tana-raid.md}
 ---
 ## نظرة عامة
 يروي البلضوري أن [[person/umar-ibn-al-khattab|عمر]] معين [[person/uthman-ibn-abi-al-as|عثمان بن أبي العاص الثقفي]] فوق البحرين وعمان في عام 15 ه، وأرسل جيشا إلى [[place/tana|تانا]]. {cite:futuh-buldan-maarif-1407}

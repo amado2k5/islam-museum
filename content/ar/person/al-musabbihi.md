@@ -2,8 +2,8 @@
 id: person/al-musabbihi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-musabbihi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-musabbihi.md}
 ---
 ## نظرة عامة
 أمير المختار عز الملك محمد بن عبيد الله بن القاسم بن أحمد المصبهي، كاتب؛ كان في خدمة الحكيم بعمرو الله، رب مصر، في عام 397 وترأس ديوان الترتيب. {cite:wafayat-ayan}

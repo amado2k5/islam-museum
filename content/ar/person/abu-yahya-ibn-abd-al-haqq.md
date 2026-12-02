@@ -2,8 +2,8 @@
 id: person/abu-yahya-ibn-abd-al-haqq
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-yahya-ibn-abd-al-haqq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-yahya-ibn-abd-al-haqq.md}
 ---
 ## نظرة عامة
 أبو يحيى بن عبد الحق المريني، ابن [[person/abd-al-haqq-ibn-mahyu|عبد الحق بن مهيو]]، الذي تولى إدارة بانو مارين بعد أخيه [[person/muhammad-ibn-abd-al-haqq-marinid|محمد]]. {cite:tarikh-ibn-khaldun-ibar}

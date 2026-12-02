@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-al-jayyib-al-alami
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-al-jayyib-al-alami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/muhammad-ibn-al-jayyib-al-alami.md}
 ---
 ## نظرة عامة
 كان محمد بن الجيب العالمي شاعرا مغربيا ورجل أدب من فرع النشرة علميون، وهم من نسل القديس المغربي عبد السلام بن المشش. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}

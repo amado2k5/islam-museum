@@ -2,8 +2,8 @@
 id: person/abu-bakr-ash-shahid-hafsid
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-bakr-ash-shahid-hafsid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-bakr-ash-shahid-hafsid.md}
 ---
 ## نظرة عامة
 أبو بكر بن يحيى الواثق بن محمد بن يحيى بن عبد الواحد كان أحد ملوك الدولة الحفصية في تونس. يؤرخ الإدخال وفاته إلى عام 709 ه، أي عام 1309 م، ولا يذكر سنة الميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}.

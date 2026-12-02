@@ -1,9 +1,9 @@
 ---
 id: work/al-bayquniyya
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/work/al-bayquniyya.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/work/al-bayquniyya.md}
 ---
 
 ## موجز
@@ -15,6 +15,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## الشروحات والدرس
 يتضمن الكتاب تعليق المؤلف على "التنقية"، وشرحا على البرموي، وتعليق محمد عبد الكريم عبد الله {cite:al-mutun-al-ilmiyya-azhar} تتضمن أيضا تعليقات.
 
-## للزوار الصغار
+## للزوار الشباب
 البيقونية قصيدة قصيرة تحافظ على أسماء أنواع وفئات الأحاديث.
 

@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-ahmad-ibn-hafs
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-ahmad-ibn-hafs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/muhammad-ibn-ahmad-ibn-hafs.md}
 ---
 ## نظرة عامة
 محمد بن أحمد بن حفص البخاري، أبو عبد الله، يدعى الذاهابي الإمام والمفتي وعالم بخارى {cite:siyar-alam-nubala-ideas-house ص3222}. يقول إنه درس الفقه تحت إشراف والده وأن أهل بخارى درسوا الفقه تحت إشراف {cite:siyar-alam-nubala-ideas-house ص3222}. ويضيف أنه كان من أئمة الإسلام والسنة، وله أعمال وسمعة عظيمة {cite:siyar-alam-nubala-ideas-house ص3222}.

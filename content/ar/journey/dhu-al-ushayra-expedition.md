@@ -2,8 +2,8 @@
 id: journey/dhu-al-ushayra-expedition
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/journey/dhu-al-ushayra-expedition.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/journey/dhu-al-ushayra-expedition.md}
 ---
 ## نظرة عامة
 في جمعة العلا من السنة الثانية ه، [[person/muhammad|النبي]] انطلق مع مئة وخمسين من المهاجرين، أو يقال مئتين، لاعتراض قافلة قريش العائدة من سوريا. وصل إلى ذو العشيرة ووجد أن القافلة قد مرت بها عدة أيام {cite:mubarakpuri-raheeq pp.199-200}.

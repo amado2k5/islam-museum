@@ -2,8 +2,8 @@
 id: person/maan-ibn-yazid-ibn-al-akhnas
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/maan-ibn-yazid-ibn-al-akhnas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/maan-ibn-yazid-ibn-al-akhnas.md}
 ---
 ## موجز
 معن بن يزيد بن الأخناس السلامي، أبو يزيد، رفيق بني مالك بن الخفاف. روى من النبي، وروى عنه أبو الجويرية الجرمي، وصحيل بن ضيرة، وعطبة بن رفيع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}

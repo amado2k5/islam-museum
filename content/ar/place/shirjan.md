@@ -2,8 +2,8 @@
 id: place/shirjan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/shirjan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/shirjan.md}
 ---
 ## نظرة عامة
 شيرجان هي مدينة في كرمان. يذكر البلذوري أن مجشي بن مسعود السلامي غزاها بالقوة بعد أيام من الحصار وهجوم خيول شعبها. ترك رجلا فيها، ثم غادر العديد من أهلها. {cite:futuh-buldan-maarif-1407} كيرمان مغطى في [[place/kirman|صفحته الخاصة]].

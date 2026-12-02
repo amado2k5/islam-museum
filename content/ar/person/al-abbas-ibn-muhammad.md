@@ -2,8 +2,8 @@
 id: person/al-abbas-ibn-muhammad
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-abbas-ibn-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-abbas-ibn-muhammad.md}
 ---
 ## نظرة عامة
 كان العباس بن محمد بن علي بن عبد الله أخا للخلفاء العباسيين الأوائل، أبو العباس الصفاء وأبو جعفر المنصور، وعم مؤسسي السلالة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 31}

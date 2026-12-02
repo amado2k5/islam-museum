@@ -1,9 +1,9 @@
 ---
 id: person/al-hasan-ibn-zayd-al-dai
 lang: ar
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/al-hasan-ibn-zayd-al-dai.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-hasan-ibn-zayd-al-dai.md}
 ---
 ## نظرة عامة
 الحسن بن زيد الداعي إلا الحق، زعيم تيار العلاء في طبرستان. واصل هذا التيار في سنة 250 من الهجرة في الراي وبين الديلم، وكان أول بني الحسن الثلاثة في دولة طبرستان. {cite:tarikh-khulafa-minhaj-1434 p.795}

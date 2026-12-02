@@ -2,8 +2,8 @@
 id: person/ali-ibn-yahya-al-munajjim
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-yahya-al-munajjim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ali-ibn-yahya-al-munajjim.md}
 ---
 ## نظرة عامة
 علي بن يحيى المنججم من بني المنجم. يروي المسعودي رواية رواها علي بنفسه. {cite:muruj-al-dhahab p.521-522}

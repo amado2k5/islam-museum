@@ -2,8 +2,8 @@
 id: person/muhammad-al-faqih-al-yunini
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/muhammad-al-faqih-al-yunini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/muhammad-al-faqih-al-yunini.md}
 ---
 ## Overview
 Muhammad ibn Ahmad ibn Abd Allah, Abu Abd Allah, Taqi al-Din al-Yunini, was a Hafiz Hanbali hadith; al-Zirikli states that he belonged to the lineage of Ja'far al-Sadiq. He gives his years from 572 H (1176 AD) to 658 H (1260 AD). {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 322}.

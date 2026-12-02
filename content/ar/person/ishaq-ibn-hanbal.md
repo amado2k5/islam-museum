@@ -2,8 +2,8 @@
 id: person/ishaq-ibn-hanbal
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/ishaq-ibn-hanbal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/ishaq-ibn-hanbal.md}
 ---
 ## نظرة عامة
 إسحاق بن حنبل بن هلال بن أسد الشيباني، الذي يذكر أيضا سيرته الذاتية كعم الإمام أحمد. ولد عام 161 ه وتوفي في 252 ه {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.

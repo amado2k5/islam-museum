@@ -2,8 +2,8 @@
 id: place/rayo
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/rayo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/rayo.md}
 ---
 ## نظرة عامة
 رايو مدينة صغيرة تقع في أرض كالابريا على شاطئ البحر، وفقا للإدريسي. تحتوي على العديد من الفواكه والخضروات. تقع على بعد سبعة أميال من [[place/messina|ميسينا]] في جزيرة صقلية. {cite:nuzhat-al-mushtaq-2002 p.627}

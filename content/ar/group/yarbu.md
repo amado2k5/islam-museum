@@ -1,9 +1,9 @@
 ---
 id: group/yarbu
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/group/yarbu.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/group/yarbu.md}
 ---
 
 ## موجز
@@ -15,6 +15,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## في الإسلام والتاريخ
 بني يربوع فرع من التميم؛ ومن بينهم الكعكة بن عمرو.
 
-## للزوار الصغار
+## للزوار الشباب
 بني يربوع هي عشيرة تميم — موطن القعقاع بن عمرو.
 

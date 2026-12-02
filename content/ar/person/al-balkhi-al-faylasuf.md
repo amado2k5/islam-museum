@@ -2,8 +2,8 @@
 id: person/al-balkhi-al-faylasuf
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-balkhi-al-faylasuf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-balkhi-al-faylasuf.md}
 ---
 ## نظرة عامة
 البلخي الفيلسوف، الرجل الذي قرأ الرازي منه الفلسفة. كان من بلخ، وسافر كثيرا في أنحاء البلاد، وكان لديه معرفة جيدة بالفلسفة والعلوم القديمة. {cite:fihrist-ibn-al-nadim p.416}

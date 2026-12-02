@@ -1,9 +1,9 @@
 ---
 id: place/arshdhuna
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/place/arshdhuna.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/arshdhuna.md}
 ---
 ## موجز
 وفقا للإدريسي، كانت مدينة بين مالقة وقرطبة. كانت هذه المنطقة وإنتكرا مدينتين خاليتهما بسبب الصراعات إلى جانب إنتقرة، وكانت لهما مكانة كبيرة خلال حكم ابن أبي أمير. {cite:nuzhat-al-mushtaq-2002 p.570}

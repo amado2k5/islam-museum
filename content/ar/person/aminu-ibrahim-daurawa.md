@@ -1,9 +1,9 @@
 ---
 id: person/aminu-ibrahim-daurawa
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/aminu-ibrahim-daurawa.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/aminu-ibrahim-daurawa.md}
 ---
 # أمینو إبراهيم دوراوا
 
@@ -11,6 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## التعليم والعمل
 
-التحق داوراوة بجامعة بايرو في كانو عام 2004 لدراسة الإعلام الجماهيري لكنه لم يتخرج، ثم التحق بفرع كانو بجامعة بنين، الذي لم يكمله أيضا. أسس فيلق الحسبا في كانو وقاده من 2015 إلى 2019 — واستقال في مايو 2019 — قبل أن يعيده الحاكم أبا كبير يوسف إلى منصبه في 2023. يقدم برنامجا تعليميا إذاعيا بعنوان "تامبايا مبودين إليمي" ⁦("السؤال هو مفتاح المعرفة")⁩, ويشتهر بظهوره العلني: ففي عام 2017، أخبر أمير كانو، سانوسي لاميدو سانوسي، أن اقتراحه لتعدد الزوجات سينتهك القرآن، وتحت قيادته، حظرت كانو حسبا محطة إذاعية من استخدام تعبير "الجمعة السوداء". {cite:wikipedia-daurawa-en} {cite:wikipedia-daurawa-ha}
+التحق داوراوا بجامعة بايرو في كانو عام 2004 لدراسة الاتصال الجماهيري لكنه لم يتخرج، ثم التحق بفرع كانو من جامعة بنين، الذي لم يكمله أيضا. أسس فيلق الحسبا في كانو وقاده من 2015 إلى 2019 — واستقال في مايو 2019 — قبل أن يعيده الحاكم أبا كبير يوسف إلى منصبه في 2023. يقدم برنامجا تعليميا إذاعيا بعنوان "السؤال هو مفتاح المعرفة"، ويشتهر بظهوره العلني: ففي عام 2017، أخبر أمير كانو، سانوسي لاميدو سانوسي، أن اقتراحه بتعدد الزوجات ينتهك القرآن، وتحت قيادته، حظرت قناة كانو حسبا محطة إذاعية من استخدام تعبير "الجمعة السوداء". {cite:wikipedia-daurawa-en} {cite:wikipedia-daurawa-ha}
 
 يضع نص المقال الإنجليزي دوراوة شخصيا "تحت مجموعة الإسعافات الأولية لجماعة الإزلاء البديعة الوعيمتين المعروفة باسم الازالة"، وتكرر المقالة الهوسة نفس البيان بكلمات متشابهة تقريبا؛ تعتمد القيم السنية والماليشية فقط على صندوق المعلومات غير المشار إليه في المقال الإنجليزي ⁦(الاسم السني، فقه المالكي)⁩ الذي يحمل قيمة "الإسلامية السنية" من ويكيداتا، التي لا تذكر أي مدرسة قانونية، ولا يذكر أي نص مذهبها. {cite:wikipedia-daurawa-en} {cite:wikipedia-daurawa-ha} {cite:wikidata-daurawa}

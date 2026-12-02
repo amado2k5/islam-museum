@@ -2,8 +2,8 @@
 id: person/al-nasir-ahmad-rasulid
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-nasir-ahmad-rasulid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-nasir-ahmad-rasulid.md}
 ---
 ## نظرة عامة
 الملك الناصر أحمد بن الأشراف، إسماعيل بن الأفدل عباس، سيد اليمن لبني الرسول. {cite:shadharat-dhahab p. 190}

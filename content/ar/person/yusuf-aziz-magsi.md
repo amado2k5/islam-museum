@@ -2,8 +2,8 @@
 id: person/yusuf-aziz-magsi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yusuf-aziz-magsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/yusuf-aziz-magsi.md}
 ---
 
 نواب مير يوسف عزيز مغسي ⁦(1908 – 31 مايو 1935)⁩ كان كاتبا وناشطا قوميا بلوشيا من جهل مغسي، زعيم قبيلة المجسي، وبالاشتراك مع عبد العزيز كرد كان من مؤسسي جماعة اتحاد البلوشان وبلوشستان، أول حزب سياسي مفتوح في بلوشستان. يصفه تاريخ الصحوة لرجل إ. أ. رحمن بأنه "شاعر، وكاتب قصص قصيرة، ومحرض وشخصية كاريزمية في تاريخ بلوشستان". {cite:wikipedia-yusuf-aziz-magsi-en} {cite:wikipedia-yusuf-aziz-magsi-ur} {cite:wikidata-yusuf-aziz-magsi} {cite:dawn-balochistans-undying-dream}

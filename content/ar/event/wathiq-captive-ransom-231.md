@@ -2,8 +2,8 @@
 id: event/wathiq-captive-ransom-231
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/wathiq-captive-ransom-231.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/wathiq-captive-ransom-231.md}
 ---
 ## نظرة عامة
 يقول السيوتي إنه في عام 231 ه الخليفة [[person/al-wathiq|الواثق]] فدى ألف وستمائة من الأسير المسلمين من البيزنطيين. {cite:tarikh-khulafa-minhaj-1434 p. 530}

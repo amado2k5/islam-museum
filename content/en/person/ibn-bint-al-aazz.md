@@ -2,8 +2,8 @@
 id: person/ibn-bint-al-aazz
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/ibn-bint-al-aazz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/ibn-bint-al-aazz.md}
 ---
 ## Summary
 Ibn Bint al-A'azz, qadi chief of Egypt; he took office under Jumada I in 878 and was dismissed in 879 during Ramadan — or is said to deviate himself — and limited himself to teaching at the Salihiyya. {cite:shadharat-dhahab p. 644}

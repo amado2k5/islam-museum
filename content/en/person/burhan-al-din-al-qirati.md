@@ -2,8 +2,8 @@
 id: person/burhan-al-din-al-qirati
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/burhan-al-din-al-qirati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/burhan-al-din-al-qirati.md}
 ---
 ## Overview
 Ibrahim ibn Abdallah ibn Muhammad ibn Askar al-Ta'i, known as Burhan al-Din al-Qirati, was a poet and one of the notable figures of Cairo. Al-Zirikli indicates his birth in 726 AD, 1326 AD, and his death in 781 AD, 1379 AD. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
