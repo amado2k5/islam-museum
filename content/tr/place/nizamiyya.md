@@ -2,12 +2,20 @@
 id: place/nizamiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/nizamiyya.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/ar/place/nizamiyya.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-Bağdat'taki Nizamiyya Okulu, Alp Arslan'ın bakanı Nizam al-Mulk tarafından inşa edilmiş ve 459 H.S. yılında tamamlanmıştır. {cite:tarikh-khulafa-minhaj-1434 p. 645-646}
+Nizâmiyye Medresesi'ni, Alp Arslan'ın veziri Nizâmülmülk yaptırdı; 459 hicrî yılında tamamlandı ve ders vermesi için Şeyh Ebû İshâk eş-Şîrâzî'ye verildi; fukahayı eğitmek için yapılan ilk medrese olduğu söylenir.
 
-Ebu İshaq el-Şirazi [[person/abu-ishaq-al-shirazi|bunu öğretmeye karar verdi]]. El-Suyuti, bunun "hukukçular için inşa edilen ilk okul" olduğunu ve 'hemşirelik' şeklinde başlattığını bildiriyor; bu sözün kesin kesin değil deniyor. {cite:tarikh-khulafa-minhaj-1434 p. 645-646}
+## Konum ve bağlam
+Nizâmiyye, Süyûtî'nin Târihü'l-Hulefâ'sında 459 hicrî yılı olayları içinde, Muktedî Billâh hilafetinde geçer; mezhepler ve ilim tarihi bağlamında anılır.
 
-Al-Suyuti, Nizam al-Mulk'u bir bakan olarak anıyor ve onu tanıtmak için müzede bir sayfa var: [[person/nizam-al-mulk|Nizam al-Mulk]]. Okulun yeri [[place/baghdad|Bağdat']] ta.
+## Metinlerde
+Süyûtî, Zehebî'den naklen onun sözünü aktarır: Nizâmülmülk vezir olunca, kendisinden önceki vezir Amîdülmülk'ün Asharîler'e sövdüğü uygulamayı kaldırdı, Şafiîlik'i savundu, İmâmü'l-Haremeyn'i ve Ebû'l-Kâsim el-Kuşeyrî'yi ağırladı, Nizâmiyye'yi yaptırdı; «fukahayı eğitmek için yapılan ilk medrese olduğu söylenir» {cite:tarikh-khulafa-minhaj-1434 p. 645}. 459 yılında «Nizâmiyye Medresesi Bağdat'ta tamamlandı ve ders vermesi için Şeyh Ebû İshâk eş-Şîrâzî'ye verildi» {cite:tarikh-khulafa-minhaj-1434 p. 646}. İnsanlar toplandı ama o gelmedi ve kayboldu; İbnü's-Sabbâğ — «eş-Şâmil»in yazarı — ders verdi; sonra Şeyh Ebû İshâk'a yumuşak davranarak cevap vermesi sağlandı ve o ders verdi {cite:tarikh-khulafa-minhaj-1434 p. 646}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Târihü'l-Hulefâ, Minhec 1434 baskısı, yerel dijital metin; sayfa numaraları matbu sayfalardır.
+- «Fukahayı eğitmek için yapılan ilk medrese» ifadesi Süyûtî metni içinde Zehebî'den «söylendi» kaydıyla aktarılmıştır — olduğu gibi nakledilmiştir.

@@ -2,8 +2,20 @@
 id: place/zahr-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/zahr-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/ar/place/zahr-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Ini adalah Zahr, tempat di mana Abu [[person/abu-al-atahiya-ibn-bishr|al-Atahiyah]] diangkat sebagai Abu al-Ghasham dan sekelompok dari keluarga Ya'far {cite:sira-hadi-ila-al-haqq p.216}, dengan gubernurnya [[person/ubaydallah-ibn-muhammad-al-hasani|adalah Ubayd Allah ibn Muhammad al-Hasani]] {cite:sira-hadi-ila-al-haqq p.217}. Dari penerusnya datang dukungan kepada al-Hadi Bishubam {cite:sira-hadi-ila-al-haqq p.217}, kemudian anak buahnya memanggil Darb Dahfar, yang membuka penjara dan menetap di sana {cite:sira-hadi-ila-al-haqq p.219}. Dari sana, 'Ibn Ya'far' dibawa ke Sana'a {cite:sira-hadi-ila-al-haqq p.220}. Teks ini ditulis sebagai 'Zahir' tanpa bentuk di sebagian besar tempat dan dalam beberapa bentuk, tanpa menyebutkan lokasinya, sehingga museum tidak menyediakan koordinat. Lihat [[event/the-men-of-zahr-break-the-prison-and-al-hadi-warns-ali-ibn-sulayman-288]].
+Zahr adalah sebuah tempat di Yaman; banyak orang yang lari dari San'am setelah terbunuhnya Ibn Abi 'Abbad pergi ke sana; di sana dibuat penjara bagi Abu al-Gisham dan Al Ya'fur yang bersamanya; ketika Ubayd Allah b. Muhammad lari ke San'a', penduduk tempat itu membebaskan tahanan.
+
+## Lokasi dan latar
+Zahr disebut dalam Sîrat al-Hadi ilâ al-Haqq di antara berita perang-perang al-Hadi melawan Al Ya'fur dan Al Tarif di San'a' dan sekitarnya, setelah terbunuhnya Ibn Abi 'Abbad dan kekalahan penduduk San'a'.
+
+## Dalam teks
+Pencerita mengatakan bahwa ketika Ibn 'Abbad terbunuh, rakyat lari ke segala arah menuju San'a', al-Bun, dan Zahr; ketika orang-orang yang menjadi arah Ubayd Allah b. Muhammad mendekati al-Hadi membawa bantuan dari Zahr, sebagian berkata kepada sebagian: Ibn Abi 'Abbad telah terbunuh; «mereka meratapi terbunuhnya Ibn Abi 'Abbad, lalu Ubayd Allah b. Muhammad lari ke San'a' dan meninggalkan Zahr tanpa seorang pun; kaum itu masuk, membebaskan Abu al-Gisham b. Tarif dan Al Ya'fur yang bersamanya, dan mereka tinggal di Zahr» {cite:sira-hadi-ila-al-haqq printed pp. 216-219}. Ia menyebut bahwa ia telah «membuat di Zahr Abu al-Gisham dan sekelompok orang bersamanya» dalam rangka penjara Al Ya'fur {cite:sira-hadi-ila-al-haqq printed p. 216}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Sîrat al-Hadi ilâ al-Haqq, tahkik Suhayl Zakkar, teks digital lokal; posisi pada halaman cetak 216-219.
+- Rekaman sîrah menulis tempat itu «Zahr» tanpa ya'; koordinat rekaman belum ditetapkan.

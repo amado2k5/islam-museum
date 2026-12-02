@@ -2,8 +2,20 @@
 id: place/al-haira-hamdan-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/al-haira-hamdan-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/ar/place/al-haira-hamdan-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Al-Ha'irah adalah sebuah kota di Hamdan tempat [[person/al-hadi-yahya-al-rassi|al-Hadi menetap]] dan tinggal selama dua hari tanpa air atau pakan kecuali sedikit. Ia membawa para ulama hadis, yang kemudian mengamankan besi dan membawanya ke [[place/khiwan|Khaywan]] {cite:sira-hadi-ila-al-haqq p.203}. Narator mengatakan bahwa Tuhan meletakkan berkat di air kecil kota karena al-Hadi tinggal di sana, sebuah mukjizat yang dikaitkan dengan Imam tetapi tidak disetujui oleh museum. Tidak ada koordinat untuk itu. Lihat [[event/al-hadi-at-al-haira-seizes-the-offenders-and-goes-by-khiwan-to-athafit-288]].
+Al-Ha'ira adalah sebuah kota di negeri Hamdan; al-Hadi singgah di sana pada Muharam 288 H dan tinggal di tempat itu selama dua hari tanpa air dan bekal yang layak disebut, mencari di sana kaum muhaddits yang telah menyinggung para jamaah haji.
+
+## Lokasi dan latar
+Al-Ha'ira disebut dalam Sîrat al-Hâdî ilâ al-Haqq dalam keberangkatannya dari Sa'dah pada awal tahun 288 H, antara Sa'dah dan Khawwân, di wilayah pegunungan Hamdan.
+
+## Dalam teks
+Pencerita mengisahkan bahwa al-Hadi «berjalan hingga sampai ke sebuah kota milik Bani Hamdan yang disebut Al-Hâ'ira; sebagian penduduk kota itu dari golongan orang bodoh yang telah menyinggung para jamaah haji. Ketika ia turun di kota itu, ia mengutus kepada penduduknya; ketika ia memerintahkan mereka mendatangkan para muhaddits, mereka segera pergi mencarinya. Ia tinggal di kota itu selama dua hari tanpa air dan bekal, kecuali sedikit barang yang diangkut untuk pasukan dari tempat yang jauh» {cite:sira-hadi-ila-al-haqq printed p. 203}. Ia menyebut bahwa ketika al-Hadi sampai di kota itu, Allah menjadikan air yang sedikit itu berkah hingga para muhaddits didatangkan, diikat dengan besi, dan ia berangkat bersama mereka menuju Khawwân {cite:sira-hadi-ila-al-haqq printed p. 203}. Ia juga menyebut bahwa al-Hadi memberikan panji kepada Ali b. Muhammad di Al-Hâ'ira, dan ia membawanya di antara kedua tangannya hingga masuk Shibâm {cite:sira-hadi-ila-al-haqq printed pp. 205-206}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Sîrat al-Hâdî ilâ al-Haqq, tahkik Suhayl Zakkar, teks digital lokal; posisi pada halaman cetak 203.
+- Koordinat rekaman dari GeoNames ⁦(الحرية في مديرية منبه، محافظة صعدة)⁩; identitas sesuai konteks sîrah dan belum diverifikasi di lapangan.

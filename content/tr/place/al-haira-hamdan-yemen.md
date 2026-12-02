@@ -2,8 +2,20 @@
 id: place/al-haira-hamdan-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-haira-hamdan-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/ar/place/al-haira-hamdan-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-El-Hairah, el-Hadi'nin Hamdan [[person/al-hadi-yahya-al-rassi|'da]] yerleştiği ve iki gün boyunca su ve yem olmadan kaldığı bir kasabadır; sadece az miktarda su ve yem kalmıştır. Hadis alimlerini getirmiş, demir temin edip [[place/khiwan|Hayvan]]'a {cite:sira-hadi-ila-al-haqq p.203} götürmüştür. Rivayetçi, Allah'ın kasabanın küçük suyuna kutsamalar koyduğunu çünkü el-Hadi orada kalmıştır; bu mucize imama atfedilir ancak müze tarafından onaylanmamıştır. Bunun için koordinat yoktur. Bkz. [[event/al-hadi-at-al-haira-seizes-the-offenders-and-goes-by-khiwan-to-athafit-288]].
+Al-Hâ'ira, Hamdan ülkesinde bir kasabadır; Hâdî Muharrem 288 hicrîde oraya indi ve bahsedilecek su ve erzak olmadan iki gün konakladı; orada kendisine haccı taciz eden muhaddisleri arıyordu.
+
+## Konum ve bağlam
+Al-Hâ'ira, Hâdî'nin Sa'de'den ayrılışının başlarında, Sa'de ile Hivân arasında, Hamdan'ın dağlık topraklarında Hâdî'nin sîresinde geçer.
+
+## Metinlerde
+Sâri, Hâdî'nin «Hamdân'ın Al-Hâ'ira denilen bir kasabasına varıncaya kadar yürüdüğünü; kasabanın bazı ahalisinin sefahat içinde haccı taciz ettiğini; kasabaya inince ahalisine haber gönderdiğini; muhaddisleri getirmelerini emredince onların derhâl arayışa çıktıklarını; ve kasabada iki gün, uzaktan ordu için getirilen az bir şey dışında, su ve erzak olmadan kaldığını» anlatır {cite:sira-hadi-ila-al-haqq printed p. 203}. Hâdî kasabaya varınca Allah'ın o az sudan bereket yarattığını, muhaddislerin getirilip demirle bağlandığını ve Hivân'a doğru götürüldüğünü kaydeder {cite:sira-hadi-ila-al-haqq printed p. 203}. Ayrıca Hâdî'nin Al-Hâ'ira'da Ali b. Muhammed'e sancak verdiğini ve onun bunu elinde taşıyarak Şibâm'a girdiğini de anar {cite:sira-hadi-ila-al-haqq printed pp. 205-206}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Hâdî'nin sîresi, Suhayl Zekkar tahkiki, yerel dijital metin; yer basılı sayfa 203.
+- Kayıt koordinatları GeoNames'ten ⁦(الحرية في مديرية منبه، محافظة صعدة)⁩; kimlik sîre bağlamıyla uyumlu, sahada doğrulanmadı.
