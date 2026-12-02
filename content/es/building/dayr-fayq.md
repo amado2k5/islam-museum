@@ -2,11 +2,18 @@
 id: building/dayr-fayq
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/dayr-fayq.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/dayr-fayq.md}
 ---
-## Visión general
-Se dice que el monasterio de Fayq fue el primer monasterio de los cristianos. Abu Nuwas lo menciona en un poema en el que describe a un joven cristiano al que amaba. {cite:umari-masalik-1924 p. 336-337}
 
-## Lo que no se cubre aquí
-Los datos no indican la ubicación del monasterio ni su fecha. Hace falta otra fuente.
+## Resumen
+Dayr Fayq se encuentra en la ladera del Fayq, entre ésta y el lago de Tiberíades, a la sombra de una montaña conectada con Aqaba, tallada en piedra; al-Shabashiti afirma que es el primer monasterio jamás construido y que Jesús solía acudir al lugar donde se construyó este monasterio {cite:umari-masalik-1924}.
+
+## Sitio
+Al-Umari describe a Dayr Fayq como situada en la ladera del Fayq, entre ésta y el lago de Tiberíades, a la sombra de una montaña conectada con Aqaba, tallada en piedra, habitada y frecuentada, y los cristianos la visitan y la veneran {cite:umari-masalik-1924}. Al-Shabashiti dice que se dice que fue el primer monasterio jamás construido, que Jesús solía acudir al lugar donde se construyó este monasterio y sentarse junto a esa piedra, y que quienquiera de los cristianos que entrara en ese lugar rompe un trozo de la piedra como bendición {cite:umari-masalik-1924}.
+
+## Abu Nuwas en él
+Al-Umari relata que Abu Nuwas compuso un poema mencionando este monasterio en el que se dirige a un joven cristiano al que amaba, citando sus versos como "Dayr al-Nubahhar, luego Dayr Fayq" {cite:umari-masalik-1924}.
+
+## Notas curatoriales
+- La fuente decía: Ibn Fadl Allah al-Umari, Masalik al-Absar fi Mamalik al-Amsar, impresión de 1924, impresa pp. 336-337 (escaneo 374-375).

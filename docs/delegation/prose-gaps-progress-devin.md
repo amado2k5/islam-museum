@@ -431,3 +431,5 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - Drafted round 2: devin-building-3, devin-object-2, devin-place-2 complete in all 7 languages (check:packet PASS, verifier subagents running); devin-building-4, devin-object-3, devin-place-3 drafted ar/en and their 5-language document-translation round is in the same Word queue.
 - align_packetize.py now also skips entities already carried by packets/landed manifests (previously only packets/translate), preventing re-packetization of landed records whose prose still scores "partial".
 - - 2026-12-02 packet devin-align-385: 1 entities, languages fr (align track, document translation).
+- - 2026-12-02 packet devin-building-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+- - 2026-12-02 packet devin-place-2: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).

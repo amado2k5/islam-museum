@@ -2,17 +2,18 @@
 id: building/arnavut-pasha-bath-eger
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 168"
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/building/arnavut-pasha-bath-eger.md}
 ---
-## جائزہ
-یہ حمام ایگر قلعے سے تقریباً 500 میٹر جنوب میں ہے؛ سترھویں صدی کے ابتدائی برسوں میں بنا، اور مصنف کے مطابق اس کے بانی بودا کے آخری حاکم عبدالرحمن عبدی پاشا تھے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 168}
 
-## تاریخ
-عثمانی دور کے بعد اس کے گرد عمارتیں جوڑ کر اسے وسعت دی گئی اور یہ اب بھی چالو ہے؛ اس کا مرکزی ہال ہشت پہلو اور گنبد دار ہے جس میں گرم پانی کا حوض ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 168}
+## خلاصہ
+ارناؤت پاشا تھرمل باتھ [[place/eger|ڈریگ]]، جو ایجار قلعے سے تقریبا 500 میٹر جنوب میں واقع ہے، سترہویں صدی کے اوائل میں عبد الرحمن عبدی پاشا، جو بودا کے آخری گورنر تھے، نے تعمیر کیا تھا۔ اس کا مرکزی ہال آٹھ کونوں والا گنبد نما ہے اور اس میں ایک ہاٹ ٹب ہے، اور یہ اب بھی فعال ہے {cite:yilmaz-ottoman-architecture-hungary-2024}.
+
+## باتھ روم
+ہنگری میں عثمانی فن تعمیر کے مقامات کے دو لسانی رہنما میں اس نشان کو 'ارناؤٹ پاشا کپلاکاسی' کے طور پر ایگر میں، تورک فورڈو، فورڈو اسٹریٹ 3 پر درج کیا گیا ہے، جس میں اسے ایگر قلعے سے تقریبا 500 میٹر جنوب میں واقع بتایا گیا ہے، اور یہ سترہویں صدی کے اوائل میں عبدالرحمن عبدی پاشا نے تعمیر کیا تھا، جو بودا کے آخری گورنر تھے {cite:yilmaz-ottoman-architecture-hungary-2024}. اسے عثمانی دور کے بعد شامل کی گئی عمارتوں سے بڑھایا گیا، جو اب بھی استعمال میں ہیں، اور اس کا مرکزی ہال آٹھ کونوں والا منصوبہ اور محرابی چھت پر مشتمل ہے جس میں گرم غسل کا حوض ہے {cite:yilmaz-ottoman-architecture-hungary-2024}.
+
+## ادارہ
+عبدالرحمن عبدی پاشا، بودا کے آخری گورنر، نے 1686 کے محاصرے کے خلاف تقریبا 16,000 عثمانی فوجیوں کے ساتھ دو ماہ اور چھ ماہ تک شہر کا دفاع کیا، اور وہ تقریبا اسی سال کی عمر میں ان لڑائیوں میں شہید ہوئے {cite:yilmaz-ottoman-architecture-hungary-2024}. ہنگری والوں نے اس جگہ پر ایک یادگاری قبر کا پتھر نصب کیا جس پر کندہ کاری تھی، جو بودا قلعے کے سیاجوش پاشا ٹاور میں تھا۔ اسے 1926 میں کالمان جیسلی نے ترک قبروں سے متاثر ہو کر ڈیزائن کیا تھا، اور اس پر ترکی اور ہنگری کے متون پرانے اور نئے دونوں رسم الخط میں درج ہیں {cite:yilmaz-ottoman-architecture-hungary-2024}. اس کے زوال کے ساتھ، بودا—جو ایک سو پچاس سال تک ترک شہر تھا—آخرکار عثمانی حکمرانی سے آزاد ہو گیا، اور پھر ہنگری کے دیگر حصے ایک کے بعد ایک کھو دیے گئے {cite:yilmaz-ottoman-architecture-hungary-2024}.
+
+## تفتیش کاروں کے لیے نوٹس
+- تحریری ماخذ: Mehmet Emin Yilmaz، "ہنگری میں عثمانی فن تعمیر کے لیے رہنما" (2024)، پرنٹ شدہ E-05 کارڈ صفحہ 168 اور BP-12 کارڈ صفحات 54-55۔

@@ -2,13 +2,16 @@
 id: place/al-ahri
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/al-ahri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-place-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/place/al-ahri.md}
 ---
-## Ringkasan
-Sebaliknya, ini adalah kuil sebagian besar India, yang sering dikunjungi oleh orang-orang dari negeri jauh, menurut Al-Masoudi. {cite:muruj-al-dhahab p. 557}
 
-## Deskripsi Al-Masoudi
-Ia memiliki sebuah kota yang didedikasikan untuk patung ini, dan di sekitarnya seribu maqsura memiliki tetangga yang satu-satunya perhatian adalah memuliakan patung ini, seperti yang diceritakan Al-Mas'udi. {cite:muruj-al-dhahab p. 557}
+## Kesimpulan
+Sebaliknya, ini adalah sebuah kuil di sebagian besar tanah di India, yang disebut oleh Al-Mas'udi sebagai salah satu rumah dan bangunan terkenal; orang-orang mengunjunginya dari tanah yang luas, dan memiliki sebuah kota yang memiliki seribu pagar di sekitarnya, yang satu-satunya perhatian adalah menghormati arca ini.
 
-Butuh sumber tambahan: Posisi hari ini.
+## Dalam indeks Al-Mas'udi
+Dalam katalog Padang Emas di bawah bab "Penyebutan Rumah Besar, Kuil yang Dihormati, Rumah Api, dan Berhala," disebutkan: Kisah Kuil Besar di India, yang dikenal sebagai Al-Durri — diceritakan dalam edisi yang disetujui dalam daftar sumber dengan nama Al-Ahri — dan ini di India merujuk pada tanah luas {cite:muruj-al-dhahab}. Dan ada negara yang berdiri di atasnya dan di sekitarnya seribu kamar dengan tetangga yang tidak berusaha memuliakan patung India ini {cite:muruj-al-dhahab}. Di tempat yang sama dalam indeks, Al-Mas'udi menyebutkan kisah kuil yang berisi arca di tanah Multan di Sungai Mehran di tanah Sindh {cite:muruj-al-dhahab}.
+
+## Catatan untuk Penyidik
+- Sumber yang dapat dibaca: Muruj al-Dhahab; lokasi yang dirujuk adalah indeks bab-bab buku dalam salinan yang diekstrak, dan nama tersebut dapat muncul dalam teks dalam bentuk lain.
+- Saat ini, dibutuhkan sumber tambahan untuk menentukan lokasi geografis.

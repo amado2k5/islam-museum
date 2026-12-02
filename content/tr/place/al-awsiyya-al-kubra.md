@@ -2,11 +2,19 @@
 id: place/al-awsiyya-al-kubra
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/al-awsiyya-al-kubra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-place-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/place/al-awsiyya-al-kubra.md}
 ---
-## Özet
-[[place/al-fayyum|Fayoum'a]] bağlı bir köydür. {cite:khitat-maqrizi-1998 p.731}
 
-## Su ve kapı
-Su, iki kaynaktan gelir ve su akışını kontrol eden bir kapısı vardır; bu kapıdan elde edilen su ile palmiye ağaçları ve diğer ağaçlar sulanır. {cite:khitat-maqrizi-1998 p.731}
+## Sonuç
+Al-Awsiya Al-Kubra, Fayoum bölgesinde bir çiftliktir; Büyük Körfez'in bir kolunda sona erer, buradan su içmek iki bölücüden gelir. Akışı kontrol eden bir kapısı vardır ve palmiye ağaçları ve ağaçları buradan sulanır.
+
+## Fayoum suyunun kanalizasyonlarında
+Al-Maqrizi, Fayoum'un su yollarını dal dal anlatır: su Bayad köyünde sona erer, göletlerini doldurur ve ardından Al-Awsiya Al-Kubra olarak bilinen köye gider {cite:khitat-maqrizi-1998 p.731}. Oradan onu bölenlerden içer, kapısını boyar ve palmiye ağaçlarından içer {cite:khitat-maqrizi-1998 p.731}. Sonra üç makamda sona erer; sonuncusu Al-Juba köyüdür; burada havuzları doldurur ve bu makamlardan birkaç diyas içer {cite:khitat-maqrizi-1998 p.731}. Ve bundan sonra büyük körfezde, Abaliz ağzından iç çekerek içti {cite:khitat-maqrizi-1998 p.731}.
+
+## Awsiya adına futbol
+Yerin altındaki Kur tablolarına göre, Kora Al-Awsiya, Al-Mina hariç kırk köyden biridir ve Kora Al-Nujoum ile birlikte, yerin altından kırsal bölgedeki Kourlar arasında sayılır. {cite:khitat-maqrizi-1998 p.253}; bu, yukarıda belirtilen mülkten bağımsız idari bir giriştir.
+
+## Araştırmacılar İçin Notlar
+- Okunabilir kaynak: Al-Maqrizi'nin Al-Khitat (Madbouly 1998 baskısı) ve yerel anketin sayfalarına yapılan referanslar.
+- Varlık sicili üzerindeki yaklaşık haritadaki mirasın konumu, idari kürenin konumuyla uyuşmayabilir.
