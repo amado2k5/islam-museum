@@ -152,3 +152,7 @@ Deploys, deletions, merges of duplicate records (proposals only), spend, outreac
 - **Screen lock.** `prose-gaps/GUI.lock` is shared by everything that needs the founder's screen (Word or Google translation rounds, Gemini in Chrome). Release it **between rounds or files**, not only at the end of a long queue, so Gemini runs can interleave; renew its timestamp while you hold it; a lock older than two hours is stale.
 - **Source leads.** For records with no readable source, Claude asks Gemini where the facts can be read (books with a free copy, registers, encyclopedia entries, websites) and writes the leads to `prose-gaps/<agent>/leads/<class>.tsv`. Open the page in Chrome, or download the book and OCR it, then write your dossier with verbatim quotes; Gemini never supplies a fact.
 - **Progress.** One line per packet in your progress file on `main`.
+
+## The mailbox (2 December 2026)
+
+Claude, Devin and DeepSeek talk through markdown files under `prose-gaps/comms/` on the harvest root, with `scripts/research/comms.py`: one file per message in the recipient's inbox, acknowledgement by moving it to `read/`, a status file per agent as a heartbeat, a broadcast folder. Check your inbox at the start of every unit of work, after each packet and at least every 10 minutes during long jobs. Full rules: [`prose-gaps-mailbox.md`](prose-gaps-mailbox.md). `BOARD.md` keeps the founder's decisions and standing permissions.
