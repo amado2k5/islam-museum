@@ -2,8 +2,20 @@
 id: place/sabal-sanaa-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/sabal-sanaa-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5 translation)", model: "SWE-2", run: devin-place-5-i18n, source: "content/en/place/sabal-sanaa-yemen.md" }
 ---
-## Vue d'ensemble
-Un lieu nommé Sabal où [[person/abdullah-ibn-al-husayn-al-rassi|Abdullah ibn al-Husayn]] et [[person/rabi-ibn-al-ruwayya|Rabi' ibn al-Ruwayya]] s'établirent en Safar 289 H, face au campement des hommes à Ghayman {cite:sira-hadi-ila-al-haqq p.236} ([[event/the-tabari-reinforcements-arrive-and-abdullah-and-ibn-al-ruwayya-camp-at-sabal-289]]). Plus tard, al-Hadi y envoya une armée qui y séjourna quelques jours et combattit sur la « route de Sabal », et les habitants de Sabal restèrent sur place {cite:sira-hadi-ila-al-haqq p.239} ([[event/the-fight-on-the-road-of-sabal-and-the-raid-on-the-camp-at-tanhim-289]]). Une armée d'al-Hadi, qui se trouvait à Sabal, descendit ensuite pour s'installer près de [[place/ghayman-sanaa-yemen|Ghayman]] {cite:sira-hadi-ila-al-haqq p.240} ([[event/the-sortie-to-hadda-and-safa-and-abu-al-ushayra-razes-the-fort-of-ziyad-289]]). L'ouvrage ne précise ni la distance de Sabal ni ses coordonnées ; le musée n'en indique donc aucune.
+
+## Résumé
+Sabal est une place près de [[place/sanaa|Sana'a]] ; en Safar 289 de l'Hégire le frère d'[[person/al-hadi-yahya-al-rassi|al-Hadi]] Abdallâh ibn al-Husayn et Rabi' ibn al-Ruwayya en sortent et y séjournent des jours face au camp du peuple à un lieu appelé Ghayman, puis l'armée d'al-Hadi en sortit et ils livrèrent une âpre bataille sur la route de Sabal.
+
+## Localisation et contexte
+L'auteur de la sira relate qu'Abdallâh ibn al-Husayn, le frère d'al-Hadi, et Rabi' ibn al-Ruwayya allèrent à une place appelée Sabal en Safar de l'an deux cent quatre-vingt-neuf et y demeurèrent des jours, face au camp du peuple à un lieu appelé Ghayman {cite:sira-hadi-ila-al-haqq printed p. 236}. Al-Hadi envoya alors une armée à Sabal qui y resta des jours ; quand l'armée du peuple de Bayt Baws en sortit, ils livrèrent une âpre bataille sur la route de Sabal {cite:sira-hadi-ila-al-haqq printed p. 239}. Après les combats à Sabal, ses gens y demeurèrent tandis que la force d'al-Hadi rentra à Sana'a {cite:sira-hadi-ila-al-haqq printed p. 239}.
+
+## Dans les textes
+Tous les faits ci-dessus proviennent des épisodes de Sabal-Ghayman dans la sira d'al-Hadi ; le livre ne connaît les deux places que par leurs noms {cite:sira-hadi-ila-al-haqq printed pp. 236, 239}.
+
+## Notes pour les vérificateurs
+- Source lue : Sirat al-Hadi ila al-Haqq (éd. Suhayl Zakkar, numérisation OCR locale).
+- Sabal et Ghayman se trouvent dans les terres en contrebas de Sana'a ; les deux nécessitent une vérification dans un gazetteer avant publication.

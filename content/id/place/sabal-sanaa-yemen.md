@@ -2,8 +2,20 @@
 id: place/sabal-sanaa-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/sabal-sanaa-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5-i18n)", model: "SWE-2", run: "devin-place-5-mt", source: "content/ar/place/sabal-sanaa-yemen.md" }
 ---
+
 ## Ringkasan
-Sebuah tempat bernama Sabal pernah dihuni oleh [[person/abdullah-ibn-al-husayn-al-rassi|Abdullah ibn al-Husayn]] dan [[person/rabi-ibn-al-ruwayya|al-Rabi' ibn al-Ruwayya]] pada Safar 289 H, berhadapan dengan pasukan rakyat di Ghayman {cite:sira-hadi-ila-al-haqq p.236} [[event/the-tabari-reinforcements-arrive-and-abdullah-and-ibn-al-ruwayya-camp-at-sabal-289]]. Kemudian al-Hadi memerintahkan pasukan untuk berbaris ke sana, tinggal di sana selama beberapa hari, dan mereka bertempur di 'Darb Sabal.' Penduduk Sabal tinggal di sana {cite:sira-hadi-ila-al-haqq p.239} [[event/the-fight-on-the-road-of-sabal-and-the-raid-on-the-camp-at-tanhim-289]]. Ada pasukan al-Hadi yang berkemah di sana bersama [[place/ghayman-sanaa-yemen|Ghayman]] {cite:sira-hadi-ila-al-haqq p.240} dan [[event/the-sortie-to-hadda-and-safa-and-abu-al-ushayra-razes-the-fort-of-ziyad-289]]). Buku tersebut tidak menyebutkan jaraknya dari Sana'a atau koordinatnya, sehingga museum tidak menyediakan koordinat.
+Sablu adalah tempat dekat [[place/sanaa|Shan'a']]; pada Safar 289 H, saudara [[person/al-hadi-yahya-al-rassi|al-Hadi]], Abdullah bin al-Husayn, dan Rabi' bin ar-Ruwayyah pergi ke sana dan tinggal beberapa hari berhadapan dengan kemah kaum di Ghayman, lalu pasukan al-Hadi keluar ke sana dan mereka bertempur di jalannya dengan sengit.
+
+## Lokasi dan latar
+Penulis sirat mengisahkan bahwa Abdullah bin al-Husayn, saudara al-Hadi, dan Rabi' bin ar-Ruwayyah berada di tempat bernama Sablu pada Safar tahun dua ratus delapan puluh sembilan, tinggal di sana beberapa hari berhadapan dengan kemah kaum di tempat bernama Ghayman {cite:sira-hadi-ila-al-haqq printed p. 236}. Lalu al-Hadi mengirim pasukan ke Sablu yang tinggal di sana beberapa hari; ketika pasukan Bait Baws keluar melawan kaum, mereka bertempur di jalan Sablu dengan sengit {cite:sira-hadi-ila-al-haqq printed p. 239}. Setelah pertempuran Sablu, penduduknya tinggal di sana dan rombongan al-Hadi berangkat ke Shan'a {cite:sira-hadi-ila-al-haqq printed p. 239}.
+
+## Dalam teks
+Semua peristiwa di atas berasal dari bab Sa'lu dan Ghayman dalam sirat al-Hadi; kitab itu tidak mengenal kedua tempat itu lebih dari nama keduanya {cite:sira-hadi-ila-al-haqq printed pp. 236, 239}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Sirat al-Hadi ila al-Haqq ⁦(edisi Suhayl Zakkar, pindaian lokal)⁩.
+- Sablu dan Ghayman adalah dua tempat di daerah Salih di bawah Shan'a'; keduanya perlu dicocokkan dengan Mu'jam al-Buldan sebelum publikasi.

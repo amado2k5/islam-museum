@@ -2,8 +2,20 @@
 id: place/afqayn-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/afqayn-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: "devin-place-6-mt", source: "content/en/place/afqayn-yemen.md" }
 ---
-## Vue d'ensemble
-Afqayn est un lieu où les Akilis et leurs cousins, [[group/al-mahadhir-saada|les Mahadhirs]], cultivaient des vignes. {cite:sira-hadi-ila-al-haqq p.190} [[person/al-hadi-yahya-al-rassi|Al-Hadi]] s'y rendit et ordonna de couper les vignes des [[group/al-akiliyyun-saada|Akilis]], ne laissant que celles des Mahadhirs. {cite:sira-hadi-ila-al-haqq p.190} Quelques jours plus tard, il apprit que les bêtes des Mahadhirs s'y étaient retrouvées avec un groupe d'entre eux, et il envoya des hommes pour piller le lieu. {cite:sira-hadi-ila-al-haqq p.193} {cite:sira-hadi-ila-al-haqq p.194} Afqayn n'a pas de coordonnées et le livre ne donne aucune indication pour s'y rendre. Voir [[event/al-hadi-razes-akili-houses-and-cuts-vines-at-saada-and-afqayn-287]] et [[event/raid-on-afqayn-and-the-return-of-the-fifth-to-the-mahadhir-287]].
+
+## Résumé
+Afqayn est un lieu proche de Sa'da, dans le district de Khawlan, où les Akilis et leurs parents les Mahadhir possédaient des vignobles ; al-Hadi fit couper les vignes des Akilis et laissa celles des Mahadhir, puis ses pillards s'y abattirent et s'emparèrent de ses chameaux, chevaux, esclaves, moutons et ânes.
+
+## Localisation et contexte
+Al-Hamdani cite Afqayn parmi les repères de Khawlan, près de Sa'da, avec les cultures, les vignobles et le mont Ubbadar {cite:sifat-jazirat-al-arab p. 97}. L'épisode de la sira relève des guerres d'al-Hadi contre les Akilis et Rabi'a autour de Sa'da et 'Allaf.
+
+## Dans les textes
+La description qu'al-Hamdani fait des hauteurs de Khawlan cite Afqayn parmi ses repères, aux côtés des cultures, des vignobles et du mont Ubbadar {cite:sifat-jazirat-al-arab p. 97}. Dans la sira : « les Akilis et leurs parents les Mahadhir avaient des vignobles en un lieu appelé Afqayn » {cite:sira-hadi-ila-al-haqq printed p. 189}. Al-Hadi se rendit à ce lieu et ordonna de couper les vignobles des Akilis — ils le furent — tandis que ceux des Mahadhir restèrent intacts {cite:sira-hadi-ila-al-haqq printed pp. 189-190}. Ali ibn Muhammad et Muhammad ibn al-Qasim al-Alawi pillèrent ensuite Afqayn, s'emparèrent de ce qui s'y trouvait en chameaux, chevaux, esclaves, moutons et ânes, et revintent vers al-Hadi avec le butin {cite:sira-hadi-ila-al-haqq printed p. 190}.
+
+## Notes pour les vérificateurs
+- Sources lues : Sirat al-Hadi ila al-Haqq (éd. Suhayl Zakkar) ; Sifat Jazirat al-Arab (al-Hamdani, éd. Müller 1884), OCR local.
+- Le texte écrit le nom « Ufqayn » une fois et « Afqayn » ailleurs ; la fiche est intitulée « Afqayn ».

@@ -3,6 +3,19 @@ id: place/al-darb-banu-rabia-yemen
 lang: ar
 source_lang: ar
 translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5)", model: "Devin", run: devin-place-5, source: "سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار)⁩؛ مسح محلي" }
 ---
-## موجز
-الدرب موضع لبني ربيعة، «حصين وعز» بحسب الكتاب، نزل به [[person/al-hadi-yahya-al-rassi|الهادي]] بعد [[place/karawi-banu-rabia-yemen|كراوي]] وأقام أياماً حتى استراحت خيله {cite:sira-hadi-ila-al-haqq p.101}. وإليه عاد بعد معركة [[place/athafit|أثافت]] الثانية، وهو موضع قليل الزرع قليل الماء، وفيه غيل زاد ماؤه بحسب أهل الموضع {cite:sira-hadi-ila-al-haqq p.104} {cite:sira-hadi-ila-al-haqq p.105}. لا إحداثيات في النص. انظر [[event/al-hadi-at-al-darb-and-abu-al-qasim-joins-285]] و[[event/end-of-the-battle-and-the-camp-at-al-darb-285]].
+
+## الخلاصة
+الدرب موضع حصين بيماء بني ربيعة في اليمن؛ نزل به [[person/al-hadi-yahya-al-rassi|الهادي]] أياماً حتى استراحت خيله واجتمع له الناس، ولزم به لأنه موضع حصين، ووقف به على بابه حتى نفذ العسكر والأثقال.
+
+## الموضع والسياق
+يسوق مؤلف السيرة خط الهادي إلى موضع لبني ربيعة يسمى الدرب، ووصفه بأنه «موضع حصين وعز»، وأقام فيه أياماً حتى استراحت خيله واستعدت أموره للقتال {cite:sira-hadi-ila-al-haqq printed p. 101}. واجتمع إليه الناس يوم الخميس لثلاث عشرة من شوال، وانضم إليه ولده أبو القاسم في جماعة منخولان {cite:sira-hadi-ila-al-haqq printed p. 101}. ويقول المؤلف إنما لزم الهادي درب بني ربيعة لأنه كان موضعاً حصيناً {cite:sira-hadi-ila-al-haqq printed p. 110}. ثم إن الهادي لما خرج من [[place/sanaa|صنعاء]] إلى [[place/saada|صعدة]] وقف به على باب الدرب حتى نفذ العسكر والأثقال {cite:sira-hadi-ila-al-haqq printed p. 241}.
+
+## في النصوص
+كل الوقائع أعلاه من فصول سيرة الهادي في مسير صعدة وأثافت: نزول الدرب، واجتماع الناس يوم الخميس، ولزوم الهادي له لعزته، ووقوفه ببابه حتى نفذت العساكر {cite:sira-hadi-ila-al-haqq printed pp. 101, 110, 241}.
+
+## ملاحظات للمحققين
+- المصدر المقروء: سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار، مسح محلي)⁩.
+- موضع الدرب في صالح ما دون صعدة؛ يحتاج مطابقة مع المعاجم قبل النشر.

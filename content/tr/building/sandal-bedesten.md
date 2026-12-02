@@ -2,11 +2,19 @@
 id: building/sandal-bedesten
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/sandal-bedesten.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/sandal-bedesten.md" }
 ---
 
-## Sonuç
-'Erken saltanatında, Bayezid II, kardeşi Cem ile birlikte Taç Savaşı'na girdi. Cem'in 1495'teki ölümünden sonra, fatihten miras kalanları devleti genişletmenin ötesine taşımaya adadı. Devletin ekonomisi özellikle İstanbul gelişti; ünlü kapalı pazarın genişlemesi, Bayezid'in fatih tarafından yaptıklarından daha büyük sandaletler kurmasına yol açtı.' {cite:freely-ottoman-architecture-2011 p.208-209}
+## Özet
+[[place/istanbul|İstanbul]]'daki Sandal Bedesteni — Kapalı Çarşı'nın içinde Sultan II. Bayezid'in kurduğu kapalı çarşı — Fâtih Sultan Mehmed'in bedesteninden daha büyüktür ve yirmi kubbe ile beş sıra hâlinde örtülüdür {cite:freely-ottoman-architecture-2011 p. 194}.
 
-'Sandalet, beş sırada dörtlü yirmi kubbeyi kaplar; içinde üçer sırada on iki dikdörtgen sütun bulunur ve dört tarafın ortasında girişler bulunur. Dükkanlar sadece dış duvarlarda yer alırken, iç kısım artık kapalı bir ticaret pazarına dönüşmüştür.' {cite:freely-ottoman-architecture-2011 p.209}
+## Ekonomik arka plan
+Freely'e göre II. Bayezid, saltanatının başında kardeşi Cem'le olan veraset savaşına dalmıştı; Cem'in ١٤٩٥'te ölümünden sonra imparatorluğun sınırlarını genişletmekten çok babası Fâtih'in kazandıklarını pekiştirmeye odaklandı ve bunun sonucunda ekonomi, özellikle İstanbul'da, hızla gelişti — Kapalı Çarşı'nın genişlemesi bunu gösterir {cite:freely-ottoman-architecture-2011 p. 193}. Bu, Bayezid'i Kapalı Çarşı'da Sandal Bedesteni olarak bilinen, Fâtih'in inşa ettiğinden daha büyük yeni bir çarşı yapısına yöneltti {cite:freely-ottoman-architecture-2011 p. 194}.
+
+## Mimari tanım
+Sandal Bedesteni, beş sırada dörder olmak üzere yirmi kubbeyle örtülüdür; bunlar içeride dört sırada üçer olmak üzere on iki dikdörtgen payanda tarafından taşınır ve dört tarafın ortasında girişler vardır {cite:freely-ottoman-architecture-2011 p. 194}. Dükkânlar yalnızca dış duvarlarda sıralanır; iç mekân bugün bir alışveriş merkezidir {cite:freely-ottoman-architecture-2011 p. 194}.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynak: Freely, A History of Ottoman Architecture (2011), ss. 193–194.

@@ -2,8 +2,20 @@
 id: place/zabwa-sanaa-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/zabwa-sanaa-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/zabwa-sanaa-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-Dhubwah ('Dhubwah' olarak basılmıştır), Cuma gecesi el-Hadi'nin ordusu tarafından saldırıya uğrayan bir grup askerin ganimet aldığı yerdir {cite:sira-hadi-ila-al-haqq p.236} [[event/the-night-raid-on-zabwa-and-the-death-of-abu-al-qasim-al-jafari-289]]). "Jabal Dhubwah" [[person/abdullah-ibn-al-husayn-al-rassi|da Abdullah ibn al-Husayn]] ve Abu al-Kasim halkla buluşmuş, birbirleriyle savaşmış ve grup {cite:sira-hadi-ila-al-haqq p.239} tarafından yenilmiştir) [[event/the-keeper-of-the-fort-at-adudan-feigns-surrender-and-the-ambush-is-found-289]]. Kitapta yer detayları veya koordinatlar verilmemiştir ve okunması sayfa görseli tarafından desteklenmektedir.
+Ẓabwah bir dağ ve yerdir; kavmin orada bir ordusu vardı. el-Hâdî ilâ'l-Haqq, Ṣafar 289'ın cuma gecesi ona baskın yaptı, oradaki bir grubu öldürüp mal aldı; burada Bît Bûs'un atlarıyla şiddetli çarpışma oldu.
+
+## Konum ve bağlam
+Haber, Sîre-i Hâdî'de 289 sonu ve 290 başı olayları içinde geçer; kavim San'â'ya yakın Ṣanimâ'da toplanmıştı.
+
+## Metinlerde
+Cuma gecesi el-Hâdî ilâ'l-Haqq bir orduyla Ẓabwah'a çıktı; orada kavmin ordusu vardı; onlara baskın yaptı, orada bir grubu öldürdü ve mal aldı {cite:sira-hadi-ila-al-haqq printed p. 236}. Cuma günü — on yedi Ṣafar — ordusuyla karşılaşmaya çıktı; Bît Bûs'un atları ve onların kadınları, içlerinden el-Hâdî'nin ordusuna girenler karşı koydu ve şiddetle çarpıştılar {cite:sira-hadi-ila-al-haqq printed p. 236}. Bu çarpışmada Ebû'l-Ḳâsim el-Cemferî, Caʿfer b. Ebî Ṭâlib'in evladından, öldürüldü {cite:sira-hadi-ila-al-haqq printed p. 236}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Sîre-i Hâdî ilâ'l-Haqq (Süheyl Zekâr tahkiki), yerel dijital metin.
+- Kayıt yönlendirici koordinatları yeri Hulân'da San'â'nın doğusunda bir kesimde yerleştirir.

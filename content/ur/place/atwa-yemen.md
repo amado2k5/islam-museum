@@ -2,7 +2,20 @@
 id: place/atwa-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/atwa-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## خلاصہ
-اتوہ وہ جگہ ہے جہاں لوگوں نے [[person/al-hadi-yahya-al-rassi|ہادی]] کو [[place/madar-yemen|مدر]] سے جانے کا مشورہ دیا؛ وہ وہاں اترے، چند دن رہے اور وہاں سے ہمدان میں منادی بھیجے {cite:sira-hadi-ila-al-haqq p.247}، اور منگل رجب کی پہلی کی مڈبھیڑ وہیں ہوئی {cite:sira-hadi-ila-al-haqq p.247} {cite:sira-hadi-ila-al-haqq p.248} ⁦([[event/the-fights-near-bayt-hadir-and-the-withdrawal-by-matara-and-madar-to-atwa-290]]، [[event/al-tarif-attack-al-hadi-at-atwa-on-1-rajab-and-the-hamdani-wing-gives-way-290]])⁩۔ کتاب نہ مدر سے اس کا فاصلہ دیتی ہے نہ اس کے نقاط، اور او سی آر اور صفحے کی تصویر نام کی قراءت پر متفق ہیں۔
+اتوہ خولان کے ملک میں ایک مقام ہے جہاں الہادی مدر میں اپنے لوگوں کے مشورے سے اترے جب اس کی فوج کم ہوئی، اور وہاں کئی دن رہے؛ پھر آل طریف نے 290ھ کے رجب کے پہلے دن اس سے ملے تو اس کی ہمدانی میمنہ شکست کھائی اور الہادی اس کے بعد مدر کی لڑائی میں شہید ہوئے۔
+
+## مقام اور پس منظر
+یہ خبر سیرت میں 290ھ کے آخر میں آتی ہے، جب الہادی کی دانت دشت خولان کی لڑائیوں کے بعد تنگ ہو گئی اور لوگوں نے اسے وسیع تر مقام پر جانے کی التجا کی۔
+
+## متون میں
+جب الہادی کے پاس کے لوگ کم ہو گئے اور وہ مدر میں تھوڑی سی فوج کے ساتھ مقیم تھا، آل طریف بہت سی فوجوں میں اٹھے اور اس کے قریب اتر آئے، تو لوگوں نے اسے مشورہ دیا کہ وہ مدر سے اتر کر اتوہ کہلانے والے مقام پر جائے؛ وہ اٹھا اور وہاں اترا اور کئی دن رہا {cite:sira-hadi-ila-al-haqq printed p. 247}۔ پھر وہ تیس تاریخ کے دن — رجب کا پہلا دن — اس کے مقام پر آئے، اس نے اپنی فوج نکالی اور اسے تیار کیا، اور اپنے ساتھ کے ہمدانیوں کو میمنہ بنائی {cite:sira-hadi-ila-al-haqq printed p. 247}۔ جب قوم قریب آئی تو اس نے اپنی میمنہ پر حملہ کیا، انہیں بھگایا اور ان میں سے قتل کیا {cite:sira-hadi-ila-al-haqq printed p. 248}۔
+
+## تصدیق نوٹس
+- پڑھا گیا ماخذ: سیرت الہادی الی الحق ⁦(تحقیق سہیل زکار)⁩، مقامی ڈیجیٹل متن۔
+- ریکارڈ کی ہدایت کار کوآرڈینیٹس مدر کے مقام کو نقطہ آغاز لیتی ہیں؛ اور اتوہ کا خود کا مقام کو میدان کی تصدیق درکار ہے۔

@@ -1,8 +1,21 @@
 ---
 id: place/al-akhtut-yemen
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: en
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6)", model: "Devin", run: devin-place-6, source: "Sirat al-Hadi ila al-Haqq (ed. Suhayl Zakkar)" }
 ---
-## Overview
-Al-Akhtut is a place where [[person/al-hadi-yahya-al-rassi|al-Hadi]] halted after [[place/dhamar|Dhamar]], where its people gathered to him and he admonished them; the narrator says it was corrupt because Ibrahim ibn Khalaf had been living there, and many left it when al-Hadi arrived before he went on to Mankath {cite:sira-hadi-ila-al-haqq p.213}. Two days after he reached Mankath he was told that some of the corrupt had shown themselves there and sent after them {cite:sira-hadi-ila-al-haqq p.213}. The book gives no coordinates for it and the museum does not guess them. See [[event/al-hadi-at-dhamar-hilan-and-al-akhtut-288|al-Hadi at Dhamar and al-Akhtut]].
+
+## Summary
+Al-Akhtut is a place in Yemen where al-Hadi halted in 288 AH after Dhamar, stayed some days, then departed for Mankath; the narrator calls the town corrupt because Ibrahim ibn Khalaf resided there.
+
+## Location and context
+Al-Akhtut is named in the sira on al-Hadi's march from Sana'a through Dhamar toward the east, within the events of 288 AH.
+
+## In the texts
+Al-Hadi departed from Dhamar and marched until he halted at al-Akhtut, where the people of the town gathered to him; he admonished them and told them what was incumbent on them, for the town was corrupt — Ibrahim ibn Khalaf had been residing there and vice was manifest {cite:sira-hadi-ila-al-haqq printed pp. 212-213}. When al-Hadi reached al-Akhtut, a group of the corrupt left the town, and he stayed there some days before departing for Mankath {cite:sira-hadi-ila-al-haqq printed p. 213}.
+
+## Curatorial notes
+- Source read: Sirat al-Hadi ila al-Haqq (ed. Suhayl Zakkar), local OCR.
+- The source text carries explicit detail elsewhere in the episode; only the context needed here is reproduced.

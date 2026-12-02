@@ -2,12 +2,22 @@
 id: place/qandahar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/qandahar.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/qandahar.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Kandahar adalah sebuah kota di jalur dari Sijistan ke India. [[person/abbad-ibn-ziyad|Kota ini direbut oleh Abbad ibn Ziyad]] setelah pertempuran, dan pria Muslim terluka di sana. {cite:futuh-buldan-maarif-1407}
+Qandahar adalah kota di perbatasan Sind; dalam Futuh al-Buldan ditaklukkan dua kali: sekali oleh 'Abbad bin Ziyad dari arah Sijistan, dan sekali pada masa pemerintahan Hisyam bin 'Amr al-Taghlibi atas perbatasan Sind. Di sana ada kisah rumah/kuil yang diruntuhkan dan di tempatnya dibangun masjid.
 
-Narasi menyebutkan bahwa ia mengerjakan contoh topi panjangnya, yang disebut 'Al-Abadiyyah.' Narasi juga mengutip Ibn Mufragh di dalamnya: 'Di Kandahar, siapa pun yang menulis kematiannya di Kandahar akan dilempari batu hingga mati tanpa dia.' {cite:futuh-buldan-maarif-1407}
+## Lokasi dan latar
+Qandahar termasuk kota-kota terkemuka perbatasan Sind dan penaklukannya termasuk penaklukan timur awal yang terpenting. al-Baladzuri dalam penyebutan pertamanya menyebut 'Abbad bin Ziyad menyerbunya dari Sijistan; dalam yang kedua, Hisyam bin 'Amr al-Taghlibi datang dengan kapal, menaklukannya, meruntuhkan al-Badd dan membangun masjid di tempatnya.
 
-Memerlukan sumber tambahan: nomor halaman dan tanggal tidak termasuk dalam data museum.
+## Dalam teks
+al-Baladzuri menyebut bahwa 'Abbad bin Ziyad bergerak dari perbatasan Sind melalui Sijistan hingga tiba di Qandahar; ia bertempur dengan penduduknya, mengalahkan dan memukul mundur mereka, lalu menaklukannya setelah beberapa orang Muslim terluka {cite:futuh-buldan-maarif-1407 p. 610}. Ia mengabarkan bahwa 'Abbad melihat qalansuwa penduduknya sangat tinggi lalu membuatnya, sehingga ia dinamai al-'Abbadiyyah {cite:futuh-buldan-maarif-1407 p. 610}. al-Baladzuri mengutip Ibn Mufarrij: «Qinduhâr — barang siapa kematiannya ditulis di Qunduhâr, kabar itu diterjemahkan di hadapannya» — {cite:futuh-buldan-maarif-1407 p. 610}
+
+Dan pada masa pemerintahan Hisyam bin 'Amr al-Taghlibi atas perbatasan Sind, ia datang ke Qandahar dengan kapal, menaklukannya, meruntuhkan al-Badd dan membangun masjid di tempatnya; negeri itu menjadi subur pada masa kekuasaannya sehingga orang-orang mendoakan berkah baginya {cite:futuh-buldan-maarif-1407 p. 624}.
+
+## Catatan untuk verifier
+- «al-Badd» dalam sumber mungkin nama kuil/gereja; tafsirnya perlu diperiksa dalam konteks penaklukan.
+- «Qalans» dalam sumber adalah qalansuwa — tutup kepala — sebagaimana disebut al-Baladzuri; istilahnya akan dipastikan dalam terjemahan.

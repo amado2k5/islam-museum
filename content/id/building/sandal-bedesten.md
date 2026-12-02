@@ -2,11 +2,19 @@
 id: building/sandal-bedesten
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/building/sandal-bedesten.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/sandal-bedesten.md" }
 ---
 
-## Kesimpulan
-'Pada awal pemerintahannya, Bayezid II terlibat dalam Perang Mahkota bersama saudaranya Cem. Setelah kematian Cem pada tahun 1495 M, ia mendedikasikan usahanya untuk mengkonsolidasikan apa yang diwariskan dari sang penakluk di luar perluasan negara. Ekonomi negara berkembang pesat, terutama Istanbul, yang dibuktikan dengan perluasan pasar tertutup yang terkenal, yang mendorong Bayezid untuk mendirikan sandal yang lebih besar daripada yang dibuat oleh sang penakluk.' {cite:freely-ottoman-architecture-2011 p.208-209}
+## Ringkasan
+Bedesten Sandal di [[place/istanbul|Istanbul]], pasar tertutup yang didirikan Sultan Bayezid II di dalam Pasar Besar, lebih besar daripada bedesten yang dibangun Sultan Mehmed sang Penakluk, dan ditutupi dua puluh kubah dalam lima baris {cite:freely-ottoman-architecture-2011 p. 194}.
 
-'Sandal menutupi dua puluh kubah dalam lima baris masing-masing empat, dengan dua belas pilar persegi panjang dalam empat baris masing-masing tiga di dalamnya, dan pintu masuk di tengah dari keempat sisinya. Toko-toko hanya berada di dinding luar, sementara bagian dalamnya kini menjadi pasar komersial tertutup.' {cite:freely-ottoman-architecture-2011 p.209}
+## Latar ekonomi
+Freely menjelaskan bahwa pada awal pemerintahannya Bayezid II sibuk dengan perang suksesi melawan saudaranya Cem; setelah kematian Cem pada ١٤٩٥, ia lebih berkonsentrasi memperkuat warisan ayahnya Fâtih daripada memperluas wilayah kekaisaran, dan akibatnya ekonomi berkembang pesat, terutama di Istanbul, sebagaimana tampak dari perluasan Kapalı Çarşı {cite:freely-ottoman-architecture-2011 p. 193}. Hal itu mendorong Bayezid mendirikan bangunan pasar baru di Pasar Besar yang dikenal sebagai Bedesten Sandal, lebih besar daripada yang dibangun Fâtih {cite:freely-ottoman-architecture-2011 p. 194}.
+
+## Deskripsi arsitektur
+Bedesten Sandal ditutupi dua puluh kubah dalam lima baris berisi empat kubah, ditopang di dalam oleh dua belas pilar persegi panjang dalam empat baris berisi tiga, dengan pintu masuk di tengah keempat sisi {cite:freely-ottoman-architecture-2011 p. 194}. Toko-toko hanya berjajar di dinding luar, sementara bagian dalam kini dipakai sebagai pusat perbelanjaan {cite:freely-ottoman-architecture-2011 p. 194}.
+
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Freely, A History of Ottoman Architecture (2011), hlm. 193–194.

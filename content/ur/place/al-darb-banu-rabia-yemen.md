@@ -2,7 +2,20 @@
 id: place/al-darb-banu-rabia-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5-i18n)", model: "SWE-2", run: "devin-place-5-mt", source: "content/ar/place/al-darb-banu-rabia-yemen.md" }
 ---
+
 ## خلاصہ
-الدرب بنو ربیعہ کا ایک مقام ہے، کتاب کے الفاظ میں «مضبوط اور محفوظ»، جہاں [[person/al-hadi-yahya-al-rassi|ہادی]] نے [[place/karawi-banu-rabia-yemen|کراوی]] کے بعد پڑاؤ ڈالا اور کئی دن ٹھہرے یہاں تک کہ گھوڑے آرام پا گئے {cite:sira-hadi-ila-al-haqq p.101}۔ وہ [[place/athafit|اثافت]] کی دوسری لڑائی کے بعد یہیں لوٹے؛ یہ کم کھیتی اور کم پانی کی جگہ ہے جس میں ایک غیل ہے جس کا پانی مقام والوں کے بیان کے مطابق بڑھ گیا {cite:sira-hadi-ila-al-haqq p.104} {cite:sira-hadi-ila-al-haqq p.105}۔ متن کوئی نقاط نہیں دیتا۔ دیکھیے [[event/al-hadi-at-al-darb-and-abu-al-qasim-joins-285]] اور [[event/end-of-the-battle-and-the-camp-at-al-darb-285]]۔
+الدرب یمن میں بنو ربیعہ کی سرزمین کا ایک مضبوط موضع ہے؛ [[person/al-hadi-yahya-al-rassi|الہادی]] وہاں چند دن ٹھہرے یہاں تک کہ اس کے گھوڑے آرام کر گئے اور لوگ اس کے پاس جمع ہوئے، اور وہ اس میں بنا رہا کیونکہ یہ مضبوط موضع تھا، اور وہ اس کے دروازے پر کھڑا رہا یہاں تک کہ لشکر اور سامان گزر گیا۔
+
+## مقام اور پس منظر
+سیرت کا مؤلف الہادی کے راستے کو بنو ربیعہ کے ایک موضع الدرب تک بیان کرتا ہے اور اسے «مضبوط اور أعز موضع» کہتا ہے، اور وہ وہاں چند دن رہا یہاں تک کہ اس کے گھوڑے آرام کر گئے اور اس نے لڑائی کے لیے اپنی تیاری مکمل کیں {cite:sira-hadi-ila-al-haqq printed p. 101}۔ جمعرات کے دن — شووال کی تیرہویں تاریخ پر — لوگ اس کے پاس جمع ہوئے اور اس کا بیٹا ابو القاسم منخولان کے ایک گروہ سمیت اس سے ملا {cite:sira-hadi-ila-al-haqq printed p. 101}۔ مؤلف کہتا ہے کہ الہادی الدرب میں اس لیے بنا رہا کیونکہ یہ مضبوط موضع تھا {cite:sira-hadi-ila-al-haqq printed p. 110}۔ پھر جب الہادی [[place/sanaa|صنعاء]] سے [[place/saada|صعدہ]] کی طرف روانہ ہوا تو وہ الدرب کے دروازے پر کھڑا رہا یہاں تک کہ لشکر اور سامان گزر گیا {cite:sira-hadi-ila-al-haqq printed p. 241}۔
+
+## متون میں
+مذکورہ تمام واقعات الہادی کی سیرت کے ابواب — صعدہ اور اثافت کے سفر — سے ہیں: الدرب میں ٹھہراؤ، جمعرات کو لوگوں کا جمع ہونا، اس کی عزت کی وجہ سے اس کا وہاں رہنا، اور اس کے دروازے پر کھڑا رہنا یہاں تک کہ لشکر گزر گئے {cite:sira-hadi-ila-al-haqq printed pp. 101, 110, 241}۔
+
+## تصدیق نوٹس
+- پڑھے گئے ذرائع: سيرة الهادي إلى الحق ⁦(تحقيق سهيل زكار، مسح محلي)⁩۔
+- الدرب کا موضع صالح کے نیچے صعدہ کے راستے میں ہے؛ اشاعت سے پہلے معاجم سے مطابقت کی ضرورت ہے۔

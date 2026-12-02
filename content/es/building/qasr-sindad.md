@@ -2,14 +2,20 @@
 id: building/qasr-sindad
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/qasr-sindad.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/en/building/qasr-sindad.md" }
 ---
-## Visión general
-Un palacio en Irak, cerca del Nilo, en la tierra de al-Azir, a orillas del río Sindad. Era el hogar de los Al Muhriq. {cite:umari-masalik-1924 p. 229}
 
-## En la poesía
-Al-Aswad ibn Ya'fur compuso su célebre oda en la que menciona a los Al Muhriq y a Iyad, a la gente de al-Khawarnaq, de al-Sadir y de Ma'rib, y el palacio de almenas sobre el Sindad. {cite:umari-masalik-1924 p. 229}
+## Resumen
+Qasr Sindad en Irak, cerca de al-Nil en la tierra de al-Uzayr junto al río Sindad, era la morada de los Al Muharriq; allí pronunció al-Aswad ibn Ya'fur su célebre poema {cite:umari-masalik-1924 p. 229}.
 
-## Lo que necesita fuente
-El emplazamiento exacto del palacio y su fecha: hace falta otra fuente.
+## Sitio y linaje
+En su capítulo sobre las ruinas célebres subsistentes, al-Umari registra Qasr Sindad: «en Irak, cerca de al-Nil, en la tierra de al-Uzayr, junto al río Sindad, y era la morada de los Al Muharriq» {cite:umari-masalik-1924 p. 229}. Cita luego versos de al-Aswad ibn Ya'fur que lamentan a los Al Muharriq y a Iyad: «¿Qué puedo esperar tras la casa de Muharriq, que dejó sus moradas, y tras Iyad? — la gente de al-Khawarnaq y al-Sadir, de Ma'rib y del palacio de balcones de Sindad» {cite:umari-masalik-1924 p. 229}.
+
+## Lugar en el relato
+Qasr Sindad aparece en los capítulos de al-Umari sobre las ruinas célebres subsistentes de la primera era —entre Qasr al-Dahhak y el muro circundante por un lado, y al-Khawarnaq y al-Sadir por otro— presentado como un sitio preislámico, no como un edificio en pie en su época {cite:umari-masalik-1924 p. 229}.
+
+## Notas de conservación
+- Fuente leída: Ibn Fadl Allah al-Umari, Masalik al-Absar fi Mamalik al-Amsar, edición de 1924, p. 229 ⁦(escaneo 267)⁩.
+- El texto no da la fecha de construcción del palacio ni su estado en la época del autor; el material se limita a lo que transmite sobre las ruinas preislámicas.

@@ -2,8 +2,21 @@
 id: place/al-ghayl-al-bawn-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-ghayl-al-bawn-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/al-ghayl-al-bawn-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-Balbun'da Al-Ghayl adlı bir köydür; burası Abu Ziyad ve [[person/sasaa-ibn-jafar-al-hamdani|Sa'sa'ah ibn Ja'far'ın]] kamplarının bulunduğu tahkimatlı bir kaledir {cite:sira-hadi-ila-al-haqq p.224}. [[person/al-hadi-yahya-al-rassi|Al-Hadi]] orada akşama kadar şiddetle savaştı, sonra Raydah'a döndü {cite:sira-hadi-ila-al-haqq p.224}. 286 Hicri yılında hadis âlimlerinin hapsedildiği Sa [[place/al-ghayl-saada|'dah yakınlarındaki Al-Ghayl]] değildir, ancak isim tutarlıdır. Bkz. [[event/al-hadi-fights-abu-ziyad-and-sasaa-at-al-ghayl-in-al-bawn-288]].
+el-Ghayl, el-Bûn'da Yemen ülkelerinde sağlam bir köydür; Ebû Ziyâd ve Sa'sa'a'nın yenilgilerinden sonra onların ordugâhı oldu. el-Hâdî ilâ'l-Haqq onların peşinden oraya vardı ve onlarla şiddetli savaş etti, akşama dek sürdü — 288 yılı olayları içindedir.
+
+## Konum ve bağlam
+Köy, Sîre-i Hâdî'de el-Bûn ve civarında Âl Târif ile taraftarlarına karşı el-Hâdî'nin olaylarında geçer. Metin adını «el-Fîl» diye yazar; bu, el-Bûn'da yenilenlerin ordugâhı olan yerdir.
+
+## Metinlerde
+Müellif, Ebû Ziyâd ve Sa'sa'a'nın yanlarındakiyle yenilip el-Bûn'da el-Fîl denen, sağlam bir hisar olan ve ordugâhlarının bulunduğu köye ulaştıklarını anlatır {cite:sira-hadi-ila-al-haqq printed p. 224}. el-Hâdî ilâ'l-Haqq onların peşinden gidip el-Fîl'de onlarla şiddetli savaş etti; akşama kadar sürdü {cite:sira-hadi-ila-al-haqq printed p. 224}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Sîre-i Hâdî ilâ'l-Haqq (Süheyl Zekâr, Dârü'l-Fikr tahkiki), hasat diskinde yerel dijital metin.
+- Metindeki ad «el-Fîl», kayıt başlığı ise «el-Ghayl fi'l-Bûn»; doğrulayıcının iki adın örtüşmesini teyit etmesi gerekir.
+- Yıl 288 H, kaynak kaydına ve Sîre içeriğine göre.
