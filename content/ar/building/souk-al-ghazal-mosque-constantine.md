@@ -2,9 +2,9 @@
 id: building/souk-al-ghazal-mosque-constantine
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/souk-al-ghazal-mosque-constantine.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/building/souk-al-ghazal-mosque-constantine.md}
 ---
 ## نظرة عامة
 يقع مسجد سوق الغزل بجانب قصر البكي التاريخي في [[place/constantine|قسطنطين]]، التي يقول المؤلف إنها غزت في عام 1519. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} وفقا لنقشها، بنيت على يد كلياني حسين بك في عام 1731. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}

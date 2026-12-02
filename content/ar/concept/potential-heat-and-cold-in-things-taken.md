@@ -2,8 +2,8 @@
 id: concept/potential-heat-and-cold-in-things-taken
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/potential-heat-and-cold-in-things-taken.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/potential-heat-and-cold-in-things-taken.md}
 ---
 ## موجز
 يشرح ابن سينا أنه عندما نقول إن شيئا يؤخذ أو يطبق ساخنا أو باردا، فإننا نعني أنه في الفعالية وليس في الفعل: إنه قد يكون أكثر حرارة أو برودة من أجسامنا {cite:canon-ibn-sina-print-v1 p.132}.

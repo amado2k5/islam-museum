@@ -2,8 +2,8 @@
 id: concept/canon-natural-pulse-of-each-genus
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-natural-pulse-of-each-genus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/canon-natural-pulse-of-each-genus.md}
 ---
 ## موجز
 في الفصل الرابع يذكر ابن سنة ما هو طبيعي في كل جنس من النبضة {cite:canon-ibn-sina-print-v1 p.173}.

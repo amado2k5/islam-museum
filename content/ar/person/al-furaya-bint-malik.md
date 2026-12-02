@@ -2,9 +2,9 @@
 id: person/al-furaya-bint-malik
 lang: ar
 source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/al-furaya-bint-malik.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-02, source: content/es/person/al-furaya-bint-malik.md}
 ---
 
 الفريعة بنت مالك بن سنان الخدرية الأنصارية، أخت أبو سعيد الخدري؛ وتسمى أيضا الفاريعة. شاركت في قسم الرضوان مع النبي وفي الكتب الأربعة من السنة التي نقلت إليها. يشير العنوان إلى أن تاريخ وفاتها غير واضح ⁦(؟ - 2)⁩، وهو التاريخ الذي لا يقرأ هنا كتاريخ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17457}

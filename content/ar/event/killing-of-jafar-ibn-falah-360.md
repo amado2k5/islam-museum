@@ -2,8 +2,8 @@
 id: event/killing-of-jafar-ibn-falah-360
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/killing-of-jafar-ibn-falah-360.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/killing-of-jafar-ibn-falah-360.md}
 ---
 ## موجز
 في عام 360 ه، قتل جعفر بن فلاح القتامي، الحاكم العبيدي لسوريا، على يد الحسن بن أحمد القرمطي، المعروف باسم العسام {cite:shadharat-dhahab p. 29}.

@@ -2,8 +2,8 @@
 id: event/death-of-yazid-iii
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/death-of-yazid-iii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/death-of-yazid-iii.md}
 ---
 ## نظرة عامة
 [[person/yazid-ibn-al-walid|يزيد بن الوليد]]، المعروف باسم النقيس، توفي في السابع ذو الحجة 126 ه، في نفس العام الذي تولى فيه الخلافة. {cite:tarikh-khulafa-minhaj-1434 p.408-409}

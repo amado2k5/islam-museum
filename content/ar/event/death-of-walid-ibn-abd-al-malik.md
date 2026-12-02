@@ -2,8 +2,8 @@
 id: event/death-of-walid-ibn-abd-al-malik
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/death-of-walid-ibn-abd-al-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/death-of-walid-ibn-abd-al-malik.md}
 ---
 ## نظرة عامة
 توفي الخليفة الأموي الوليد بن عبد الملك في منتصف جمادة الأخيرة 96 ه يوم السبت، وفقا للسلبي. {cite:salabi-umayyad-state-2020 p.140-141}

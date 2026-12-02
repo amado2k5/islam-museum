@@ -2,8 +2,8 @@
 id: concept/prophet-biography-in-european-scholarship
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/prophet-biography-in-european-scholarship.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/prophet-biography-in-european-scholarship.md}
 ---
 ## نظرة عامة
 في فصل "السيرة النبوية وكتاب *حياة محمد*"، يقدم شكيب أرسلان قراءة لكتاب إميل ديرمنحم، الباحث الفرنسي، عن حياة النبي. هذا وصف لقراءة المؤلف لكتاب آخر، وليس حكما على سيرة النبي. {cite:stoddard-arslan-hadir-1923}

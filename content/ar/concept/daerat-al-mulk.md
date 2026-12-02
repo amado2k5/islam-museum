@@ -2,8 +2,8 @@
 id: concept/daerat-al-mulk
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/daerat-al-mulk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/daerat-al-mulk.md}
 ---
 ## نظرة عامة
 ينقل ابن خلدون ثمانية مقودات سياسية، مستمدة مما أشار إليه الكتاب المنسوب إلى أرسطو في السياسة. هي مرتبطة معا، وتعود نهايتها إلى بداياتها في دائرة بلا حافة ثابتة: "العالم حديقة سياجها هو الدولة؛ الدولة سلطة تعيش من خلالها السنة؛ السنة سياسة يحكمها الملك؛ الملك هو نظام مدعوم بالجيش؛ الجيش هو مساعدون يعولون من الثروة؛ الثروة هي مكون يجمعه الرعايا؛ الرعايا خدم يجمعهم العدالة؛ والعدالة هي ما هو مألوف ويقوم به أعمدة العالم"، ثم نعود إلى بداية القول. وبنفس المعنى يقول المبادد بهرام بن بهرام: قوة الملك ليست مكتملة بدون القانون؛ الشريعة لا تستقر بدون الملك؛ الملك لا يملك مجد بدون البشر؛ لا يستقر الناس بدون ثروة؛ الثروة لا طريق لها إلا من خلال الزراعة؛ والزراعة لا طريق لها إلا عبر العدالة. وقول الملك أنوشيروان: الجيش بالقوات، والجنود بالثروة، والثروة بضريبة الأرض، وضريبة الأرض بالزراعة، والزراعة بالعدالة؛ رأس الجميع هو إشراف الحاكم نفسه على حالة رعاياه. يرى ابن خلدون أن الكتاب شرح هذه المبادئ وتفاصيلها دون تعليم من أرسطو أو تعليم من مباد، وأن رسائل ابن المكافئ وكتاب *سراج الملك* لأبو بكر الترطوشي تحتوي على العديد من أسئلتها بطريقة الخطبية. {cite:muqaddima-ibn-khaldun p.44-45}

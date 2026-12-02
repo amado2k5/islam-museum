@@ -1,9 +1,9 @@
 ---
 id: concept/khatar-fiqh
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/khatar-fiqh.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/khatar-fiqh.md}
 ---
 ## موجز
 الختار من الناحية المعجمية على شفا الهلاك والخوف من الفقدان، وهو سؤال معلق بين الوصول وعدم الوصول؛ المراهنة هي مختارا. تعريض النفس للخطر المميت ممنوع بالاتفاق، لأن حفظ الحياة هو أحد أعظم أهداف الشريعة؛ ويقتبس الآية عن عدم إلقاء النفس في الهلاك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7729} الإعفاءات من أجل الخطر: يمكن أن يأكل الجيف من قبل شخص يجبر على الجوع، ويمكن استخدام النبيذ لابتلاع جزء مخنق عندما تكون الحياة في خطر، ويجب قطع عضو مريض إذا كان الخروج منه مهددا للحياة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7729} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7730} الصعوبات التي تشكل خطرا على الحياة أو السلامة الجسدية توفر الراحة: الوضس الجاف ضروري عندما يهدد الماء الحياة أو الطرف، ويقطع الحج عندما يكون السفر محفوفا بالمخاطر، ويحظر السفر البحري إذا كان الموت محتملا، ويوقف الصيام للمرضى والمرضعات والحوامل إذا كانت حياتهم أو حياة الطفل في خطر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7730} الجهاد استثناء، ويسمح بالمخاطرة بالحياة فيه لأن الصعوبة هي طبيعتها؛ ويحظر هروب عدو أكبر؛ كما يستثنى صد المعتدي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7730} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7731} إزالة الغدة أو العضو المريض: يحظر إذا كان الجرح يشكل خطرا أكبر على الحياة من تركه، ويسمح به إذا لم يكن هناك خطر أو إذا كان هناك خروج أكثر خطورة؛ يجب على الغريب الذي يقطعها دون إذن أن ينتقم إذا توفي المريض. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7731} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7732} عقود المخاطر هي تلك التي تتأرجح بين الوجود والعدم وبين الفوز والخسارة، مثل المراهنات والقمار؛ السباق قانوني تحت شروط معينة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7732}

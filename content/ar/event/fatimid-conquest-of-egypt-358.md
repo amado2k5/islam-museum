@@ -2,8 +2,8 @@
 id: event/fatimid-conquest-of-egypt-358
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fatimid-conquest-of-egypt-358.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/fatimid-conquest-of-egypt-358.md}
 ---
 ## نظرة عامة
 الخليفة [[person/al-muizz-li-din-allah|المعز لدين الله]] أرسل قائده [[person/jawhar-al-siqilli|جوهر]] إلى مصر، التي استولت عليها ورسمت مدينة القاهرة في شعبان 358 ه. {cite:tarikh-khulafa-minhaj-1434 p.620-622}

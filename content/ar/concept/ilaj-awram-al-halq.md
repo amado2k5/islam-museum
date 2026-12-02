@@ -2,8 +2,8 @@
 id: concept/ilaj-awram-al-halq
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ilaj-awram-al-halq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/ilaj-awram-al-halq.md}
 ---
 ## التخرج، الملكية المحددة، والضغط
 وما يساعد أيضا في ذلك: حلق التاج ثم طلائه بما وصفه — هذا في البداية — ثم الانتقال إلى المقيمات، ثم إلى الفتحات القوية، إلى درجة ما وصفه؛ والعطس بمساعدة ما وصفه. من بين الأشياء المجربة التي تعمل بخصائصها الخاصة في أورام الكوينسي، اللويتين واللوزتين — أعضاء الحلق مجتمعة — بفائدة كبيرة: تؤخذ الخيوط، خاصة المصبوغة بالبنفسجي البحري، ويخنق بها أفعى، ثم يحيط عنق من لديه هذه الأورام بها — وهذا يفيده بفائدة قوية وعظيمة ومذهلة تتجاوز المتوقعة ⁦(يقول الكتاب إن الأشياء المجربة تعمل بخصائص محددة، استمر في نسبه كما جاء ووضع أمام المؤسس)⁩. الحليب من الأدوية النبيلة. ينتهي الأمر بما يطرد ويلين ويهدأ الآلام؛ وعند استخدام ما يثبته أو يحل أو ينضج حالة الجسم في الارتخاء والصلابة يجب الانتباه — حيث يصبح القوي أقوى في الصلب، ويلين في الارتخاء — وأيضا يؤخذ العمر والمزاج والموسم والعادة؛ يمكن تمييز أورام اللوانة واللوزتين واسترخائها للقطع، وفصل مخصص لذلك. من طرق العلاج الضغط على المكان، وثلاث أماكنها: عندما تتحرك الفقرة؛ في رفع اللياقة واللوزتين التي تحتاج إلى رفع من السقوط؛ وفي الأورام البلغمية عندما تضيق الممرين، ويستخدم الضغط لإزالتها وتعقيقها {cite:canon-ibn-sina-print-v2 p.291}

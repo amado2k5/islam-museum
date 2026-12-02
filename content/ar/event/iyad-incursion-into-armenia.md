@@ -2,8 +2,8 @@
 id: event/iyad-incursion-into-armenia
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/iyad-incursion-into-armenia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/iyad-incursion-into-armenia.md}
 ---
 ## نظرة عامة
 يسرد البلذوري الأراضي التي [[person/iyyad-ibn-ghanm|إياد بن غنم]] تم غزوها في الجزيرة وحدود أرمينيا في عام 19 ه وأيام محرم 20 ه. وهي جزء من [[event/conquest-of-jazira|فتح الجزيرة]]. {cite:futuh-buldan-maarif-1407 p.242}

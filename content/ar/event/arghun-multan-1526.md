@@ -2,8 +2,8 @@
 id: event/arghun-multan-1526
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/event/arghun-multan-1526.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/event/arghun-multan-1526.md}
 ---
 ## موجز
 هزم اللانكانيون في عام 1526 ميلادي على يد أراغون، الذي تعاون مع المغول، وأصبح ملتان تابعا لملكهم {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

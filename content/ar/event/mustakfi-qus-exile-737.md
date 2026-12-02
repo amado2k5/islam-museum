@@ -1,9 +1,9 @@
 ---
 id: event/mustakfi-qus-exile-737
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mustakfi-qus-exile-737.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/mustakfi-qus-exile-737.md}
 ---
 ## نظرة عامة
 في عام 736 ه، اندلع نزاع بين الخليفة [[person/al-mustakfi-billah|المستكفي]] والسلطان [[person/al-nasir-muhammad-ibn-qalawun|الناصر محمد بن قلاون]]. تم اعتقال الخليفة وسجن في برج، ومنع من لقاء أي شخص. {cite:tarikh-khulafa-minhaj-1434 p.736,739}

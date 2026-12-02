@@ -2,13 +2,14 @@
 id: concept/dhul-qada-month
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/dhul-qada-month.md}
 ---
 ## تعریف اور نام
-ذوالقعدہ گیارہواں مہینہ ہے، اسے اس لیے یہ نام ملا کہ عرب اس کی حرمت کے احترام میں سفر اور حملوں سے بیٹھ جاتے تھے؛ یہ چار حرمت والے مہینوں میں سے ہے۔ {cite:athar-baqiya-thaqafa-2008}
+ذو القعدہ گیارہواں مہینہ ہے، جس کا نام ان عربوں کے نام پر رکھا گیا ہے جو اس کی حرمت کے احترام میں سفر اور حملوں پر بیٹھتے ہیں؛ یہ چار مقدس مہینوں میں سے ایک ہے۔ {cite:athar-baqiya-thaqafa-2008}
 
-## سیرت میں
-ساتویں سال کے ذوالقعدہ میں نبی کریم نے عمرۃ القضا کیا اور مکہ میں تین دن رہے، اور آٹھویں سال کے ذوالقعدہ میں ہوازن سے لوٹ کر عمرۃ الجعرانہ کیا۔ {cite:mubarakpuri-raheeq}
+## سیرا میں
+ساتویں سال ذو القعدہ میں نبی وسلم نے حضرت محمد وسلم کی عمرہ ادا کی، مکہ میں تین دن رہے، اور ذو القعدہ میں آٹھویں سال میں حوزان سے واپسی کے بعد پڑوسیوں کی عمرہ کی۔ {cite:mubarakpuri-raheeq}
 
-## حرمت اور احکام
-یہ تین متواتر حرمت والے مہینوں کا پہلا ہے؛ جمهور کے نزدیک اس میں قتال حرام ہے سوائے دفاع کے، اور اسی میں حاجی حج کے لیے احرام باندھتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## اس کی تقدس اور قوانین
+تین مسلسل مقدس مہینے کھول دیے جاتے ہیں؛ اکثریت کے نقطہ نظر سے، لڑائی صرف دفاعی طور پر ممنوع ہے، اور اس دوران زائرین حج کے لیے احرام ریاست میں داخل ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

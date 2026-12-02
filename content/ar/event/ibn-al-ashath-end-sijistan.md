@@ -2,8 +2,8 @@
 id: event/ibn-al-ashath-end-sijistan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ibn-al-ashath-end-sijistan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/ibn-al-ashath-end-sijistan.md}
 ---
 ## نظرة عامة
 [[person/abd-al-rahman-ibn-muhammad-ibn-al-ashath|عبد الرحمن بن محمد بن الأصعث]] انفصلوا عن ولاء عبد الملك بن مروان والحجاج، وخرجوا إلى [[place/sijistan|سيستان]]، وانتهت علاقته هناك، حسب قول البلضوري. {cite:futuh-buldan-maarif-1407}

@@ -2,8 +2,8 @@
 id: event/sanjar-qara-khitai-defeat-536
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/sanjar-qara-khitai-defeat-536.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/sanjar-qara-khitai-defeat-536.md}
 ---
 ## موجز
 في عام 536 ه، وقعت معركة عظيمة بين السلطان سنجر والأتراك غير المسلمين خلف نهر أوكسوس {cite:shadharat-dhahab p. 591}.

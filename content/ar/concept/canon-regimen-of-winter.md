@@ -2,8 +2,8 @@
 id: concept/canon-regimen-of-winter
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-regimen-of-winter.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/canon-regimen-of-winter.md}
 ---
 ## موجز
 في الشتاء يزيد ابن سنة من الكدح وسخاء الطعام؛ بالنسبة للجنوبيين، يزرع النشاطات ويقلل الطعام، ويصنع خبز الشتاء من القمح الأقوى من خبز الصيف، وتؤكل خضروات مثل الملفوف والسلق والكرفس {cite:canon-ibn-sina-print-v1 pp.258-259}.

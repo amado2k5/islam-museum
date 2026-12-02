@@ -2,9 +2,9 @@
 id: concept/mana-a
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/mana-a.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/concept/mana-a.md}
 ---
 ## Summary
 In the lexicon, mana'a means power and honor: you have mana'a when you have close ones to defend it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15069}

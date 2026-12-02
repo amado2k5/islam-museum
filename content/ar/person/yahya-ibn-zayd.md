@@ -2,8 +2,8 @@
 id: person/yahya-ibn-zayd
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yahya-ibn-zayd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/yahya-ibn-zayd.md}
 ---
 ## نظرة عامة
 تم البحث عن يحيى بن زيد في خراسان. كتب يوسف بن عمر إلى نصر بن سيار عن قدومه، وكتب نصر إلى الحسن بن زيد ليحقق في الأمر {cite:tabari-tarikh-abu-al-fadl j.7 p.228} {cite:tabari-tarikh-abu-al-fadl j.7 p.229}. يروي الطبري أنه قتل في سنة 125 ه {cite:tabari-tarikh-abu-al-fadl j.7 p.228}.

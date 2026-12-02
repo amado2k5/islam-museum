@@ -2,8 +2,8 @@
 id: event/battle-of-al-rayy-195
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-al-rayy-195.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/battle-of-al-rayy-195.md}
 ---
 ## نظرة عامة
 يروي المسعودي أن الأمين أرسل علي بن عيسى بن ماهان على رأس جيش كبير نحو خراسان، فانعطف إلى منطقة في الري. واجهه طاهر بن الحسين مع حوالي أربعة آلاف فارس. {cite:muruj-al-dhahab p.375-376}

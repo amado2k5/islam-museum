@@ -2,8 +2,8 @@
 id: concept/ukht
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ukht.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/ukht.md}
 ---
 ## التعريف
 الأخت (ukht). الأخت هي من ولدت لنفس الأب والأم أو لأحدهما؛ يمكن أيضا استخدام الكلمة لكلمة أو ظرفية للشقيقة، والاستخدام القانوني لا يختلف عن المعجم. الأخت الحليبة هي من رضعتك أمها، أو رضاعت أمها، أو التي رضعت معك امرأة عزباء، أو زوجة رجل أعزب رضعتك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1904}

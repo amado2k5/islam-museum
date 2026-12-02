@@ -2,8 +2,8 @@
 id: concept/zij-sabi-half-day-arc-and-hours-of-a-star
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-half-day-arc-and-hours-of-a-star.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/zij-sabi-half-day-arc-and-hours-of-a-star.md}
 ---
 ## موجز
 بمجرد معرفة الفرق، يضاف إلى تسعين درجة إذا كانت مسافة النجم عن خط الاستواء شمالا وأخذها من تسعين درجة إذا كان جنوبا؛ والنتيجة هي نصف قوس النجم النهاري. سدس هذا النصف هو أوقات ساعته فوق الأرض. {cite:zij-sabi-nallino-byblion p.53}.

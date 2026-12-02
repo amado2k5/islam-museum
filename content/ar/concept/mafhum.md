@@ -2,9 +2,9 @@
 id: concept/mafhum
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/mafhum.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/mafhum.md}
 ---
 ## موجز
 في استخدام النظرية القانونية، المعنى الضمني ⁦(مافوم)⁩ هو ما تشير إليه الصياغة دون أن تكون في المكان الذي يقال: حكم لشيء غير مذكور، أو حالة منه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}

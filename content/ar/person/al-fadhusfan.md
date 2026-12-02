@@ -1,11 +1,12 @@
 ---
 id: person/al-fadhusfan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-fadhusfan.md}
 ---
-## موجز
-الفادوسفان مرزبان أصبهان، شيخ مسنّ. عاصره ابن بديل بحسب البلاذري. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+الفذوظفان، المرزبان ⁦(الحاكم العسكري)⁩ لأصفهان، رجل مسن. ابن باديل كان معاصره، حسب البلادري. {cite:futuh-buldan-maarif-1407}
 
-## الصلح
-يروي البلاذري أنه كاتب أهل المدينة فخذلوه، فخرج بثلاثين رامياً هارباً يريد كرمان ليلحق بيزدجرد. تبعه ابن بديل فبارزه، فوقعت ضربته على قربوس سرجه فكسرته. فعرض عليه الصلح عن أهل بلده، فقبل وسلّم المدينة. {cite:futuh-buldan-maarif-1407}
+## السلام
+يروي البلذوري أنه كان سكرتيرا لسكان المدينة، الذين خذلوه. خرج مع ثلاثين راميا هاربين نحو كرمان لينضم إلى يزدجرد. تبعه ابن بديل وتحداه في قتال فردي، فضربته ضربت على مقبض سرجه وكسرته. ثم عرض نيابة عن قومه، فقبل المدينة واستسلم. {cite:futuh-buldan-maarif-1407}

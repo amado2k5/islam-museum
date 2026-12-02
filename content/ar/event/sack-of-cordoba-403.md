@@ -2,8 +2,8 @@
 id: event/sack-of-cordoba-403
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/sack-of-cordoba-403.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/sack-of-cordoba-403.md}
 ---
 ## نظرة عامة
 يقول المقري في "نفية الطيب" [[person/sulayman-al-mustain-cordoba|سليمان المستعين]] ودخل البربر معه [[place/cordoba|قرطبة]] بالقوة في عام 403 ه بعد حصار. {cite:nafh-tib-maqqari p.464-465}

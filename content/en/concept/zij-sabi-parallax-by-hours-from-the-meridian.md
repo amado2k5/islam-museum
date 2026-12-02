@@ -2,8 +2,8 @@
 id: concept/zij-sabi-parallax-by-hours-from-the-meridian
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-parallax-by-hours-from-the-meridian.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/concept/zij-sabi-parallax-by-hours-from-the-meridian.md}
 ---
 ## Summary
 Al-Battani shows that parallax in tables varies with the distance, in equal hours, of the degree of the Moon relative to the celestial midline. This distance is determined in hours and recorded in parallax tables for the climate closest to the latitude of the location. {cite:zij-sabi-nallino-byblion p.124}.

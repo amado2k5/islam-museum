@@ -2,8 +2,8 @@
 id: polity/seljuk-kirman
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/seljuk-kirman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/polity/seljuk-kirman.md}
 ---
 ## نظرة عامة
 السلاجقة في كرمان، فرع من بيت السلاجقة، أسسه قورت بك، عماد الدين قارة أرسلان، في 433ه ⁦(1041 م)⁩. استمرت إمارتهم في كرمان حتى انقرضت في نهاية القرن السادس هجري. {cite:tarikh-islam-hasan-ibrahim p.90-91}

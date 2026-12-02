@@ -1,9 +1,9 @@
 ---
 id: event/antioch-sulayman-477
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/antioch-sulayman-477.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/antioch-sulayman-477.md}
 ---
 ## نظرة عامة
 في 477 نسمة، [[person/sulayman-ibn-qutlumush|سليمان بن قطلموش]]، حاكم السلاجقة في قونية وأكسراي سار نحو سوريا واستولى على أنطاكية من البيزنطيين. كان البيزنطيون يسيطرون عليها منذ عام 358 ه. {cite:tarikh-khulafa-minhaj-1434 p.651-652}

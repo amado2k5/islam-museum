@@ -2,8 +2,8 @@
 id: event/caliphate-of-umar-ibn-abd-al-aziz
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/caliphate-of-umar-ibn-abd-al-aziz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/caliphate-of-umar-ibn-abd-al-aziz.md}
 ---
 ## نظرة عامة
 في عام 99 ه، تم تعيين عمر بن عبد العزيز خليفة في دابق، بعد أن كتب سليمان بن عبد الملك وصيته التي سماه فيه. {cite:tabari-tarikh-abu-al-fadl j.6 p.550} {cite:tabari-tarikh-abu-al-fadl j.6 p.551}

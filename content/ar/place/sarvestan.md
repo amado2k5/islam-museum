@@ -2,8 +2,8 @@
 id: place/sarvestan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/sarvestan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/sarvestan.md}
 ---
 ## نظرة عامة
 في جامع البلدان، تقع سرويستان في منطقة فارس بين شيراز وفاسا، وتضم قرى وبساتين وأراض زراعية. {cite:mujam-al-buldan-sader-1995 3 p.217}

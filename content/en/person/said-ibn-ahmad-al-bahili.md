@@ -2,8 +2,8 @@
 id: person/said-ibn-ahmad-al-bahili
 lang: en
 source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/said-ibn-ahmad-al-bahili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-02, source: content/es/person/said-ibn-ahmad-al-bahili.md}
 ---
 ## Overview
 Sa'id ibn Ahmad ibn Sa'id ibn Salm al-Bahili, the most prominent of the Bahila {cite:muntazam-ibn-al-jawzi p.100}.

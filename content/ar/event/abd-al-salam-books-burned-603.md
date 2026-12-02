@@ -1,9 +1,9 @@
 ---
 id: event/abd-al-salam-books-burned-603
 lang: ar
-source_lang: ur
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-ar-2026-12-01, source: content/ur/event/abd-al-salam-books-burned-603.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/abd-al-salam-books-burned-603.md}
 ---
 ## موجز
 في سنة 603 هجري، اعتقل الخليفة ركني عبد السلام بن الشيخ عبد القادر الجيلي، وأحرق كتبه، وأدين فساده. كان هو نفسه الذي تآمر ضد ابن الجوزي حتى وقع في المشاكل.

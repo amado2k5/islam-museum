@@ -2,8 +2,8 @@
 id: event/musa-tirmidh-takeover
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/musa-tirmidh-takeover.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/musa-tirmidh-takeover.md}
 ---
 ## Overview
 Al-Baladhuri reports that [[person/musa-ibn-abdallah-ibn-khazim|Musa ibn Abd Allah ibn Khazim al-Sulami]] went to Samarkand, where its king, [[person/tarkhun|Tarkhun]], showed him his honor. Later, Tarkhun expelled him after one of his companions killed a Sogdian man. {cite:futuh-buldan-maarif-1407}

@@ -1,9 +1,9 @@
 ---
 id: event/said-ibn-uthman-assassination
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/said-ibn-uthman-assassination.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/said-ibn-uthman-assassination.md}
 ---
 ## نظرة عامة
 تقرير البلادوري يذكر أن [[person/said-ibn-uthman|سعيد بن عثمان]] أخذ إلى المدينة الرهائن الذين أسرهم بين السغديين. وزع ملابسهم وأحزمة عملائه، وألبسهم أردية صوفية، وأمرهم بالعناية بالماء والعمل. {cite:futuh-buldan-maarif-1407}

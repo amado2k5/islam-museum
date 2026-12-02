@@ -2,13 +2,14 @@
 id: event/muawiya-prayer-belly
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/muawiya-prayer-belly.md}
 ---
-## خلاصہ
-بلاذری «فتوح البلدان» میں بیان کرتے ہیں کہ [[person/muawiya-ibn-abi-sufyan|معاویہ]] نے فتح مکہ کے سال [[person/muhammad|نبی]] کے لیے کاتب کا کام کیا۔ ایک دن نبی نے انہیں بلایا تو وہ کھانا کھا رہے تھے اور دیر سے آئے، تو نبی نے فرمایا: «اللہ اس کا پیٹ کبھی نہ بھرے»۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری نے اپنی کتاب "ملکوں کی فتحات" میں بیان کیا ہے کہ [[person/muawiya-ibn-abi-sufyan|معاویہ]] لکھا گیا ہے [[person/muhammad|نبی]] فتح کے سال میں۔ ایک دن، نبی وسلم نے انہیں کھانا کھاتے ہوئے بلایا، لیکن وہ دیر سے پہنچے، تو نبی وسلم نے فرمایا: "اللہ ان کے پیٹ کو تسکین نہ دے۔" {cite:futuh-buldan-maarif-1407}
 
-## اس دعا کا اثر
-معاویہ کہا کرتے تھے کہ مجھے رسول اللہ کی دعا لگ گئی۔ اس روایت کے مطابق وہ دن میں سات بار کھانا کھاتے تھے، کبھی زیادہ اور کبھی کم۔ {cite:futuh-buldan-maarif-1407}
+## دعا کا اثر
+معاویہ کہا کرتے تھے: رسول اللہ وسلم کی نماز مجھ پر غالب آ گئی ہے۔ اس روایت کے مطابق، وہ روزانہ سات کھانے کھاتے تھے، کبھی زیادہ اور کبھی کم۔ {cite:futuh-buldan-maarif-1407}
 
-## یہاں درج نہیں
-صفحے کے بیانات میں اس روایت کی سند درج نہیں، نہ صفحہ نمبر، اور نہ ہی محدثین کی اس خبر پر رائے۔ اس کے لیے اضافی ماخذ درکار ہے۔
+## یہاں کیا بات نہیں کی گئی
+ڈیٹا میں رپورٹ سیریز، صفحہ نمبر، یا حدیث کے علماء کا نقطہ نظر شامل نہیں ہے۔ اس کے لیے اضافی ماخذ کی ضرورت ہے۔

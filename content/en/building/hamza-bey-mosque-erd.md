@@ -2,8 +2,8 @@
 id: building/hamza-bey-mosque-erd
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/building/hamza-bey-mosque-erd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/building/hamza-bey-mosque-erd.md}
 ---
 ## Overview
 The mosque takes Hamza Bey's name from the palanka, or redoubt, he built during the Ottoman era; built under Suleiman the Magnificent, it was repaired in the 1660s by İsmail Pasha, governor of Buda. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}

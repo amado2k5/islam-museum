@@ -2,8 +2,8 @@
 id: person/al-bisati
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/al-bisati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/al-bisati.md}
 ---
 ## شمس الدين البيساتي
 القاضي العظيم شمس الدين البيساتي، وهو نحوي مالكي ولد في جمادة الأولى 760 ه في بساط، استقر في مصر حيث درس العديد من التخصصات. كان طالبا بارزا منذ شبابه، اكتسب سمعة متزايدة وتفوق في العلوم العقلانية، والنحو العربي، والبلاغة، والبلاغة، وأساسيين في الفقه؛ كتب عن هذه المواضيع وفي الفقه. عاش طويلا في مشقة، نائما على أغطية القصب. ثم تغير حظه: عين لتدريس القانون المالكي في كلية جمال الدين الأستاذ، ثم رئاسة ضريح الملك الناصر، ثم التدريس في البرقية والشيخونية. حل محل ابن عمه كقاض، وفي عام 823 ه، عين رئيس قضاة مصر. شغل هذا المنصب لمدة عشرين عاما دون أن يعزل أبدا. كان قد استمع إلى التقي البغدادي وآخرين، لكنه لم يولهم اهتماما كبيرا. تشمل أعماله "المغني" في الفقه، و"شفاء الغليل" على اختصار الشيخ خليل، وشرحا على الفاري لابن الحاجب وشرح المتوال، وشرحا على تفسير المتالي للقطب، وشرحا على المواقف من العدود، وملاحظات عن التولي للبيضاوي، ومقدمة لأسس الدين. درس تحت إشرافه عدة علماء بارزين في ذلك الوقت، منهم الشيخ والإمام الشمني والقاضي الأكبر محي الدين المالكي، قاضي مكة. توفي بسبب المغص في 12 رمضان 842 ه، وهطلت أمطار غزيرة بعد دفنه. توفي في القاهرة {cite:shadharat-dhahab p. 245-246}.

@@ -2,8 +2,8 @@
 id: event/hakam-ibn-amr-khurasan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/hakam-ibn-amr-khurasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/hakam-ibn-amr-khurasan.md}
 ---
 ## نظرة عامة
 تعيين زياد [[person/al-hakam-ibn-amr|الحكم بن عمرو الغفاري]] فوق خراسان. يصفه المصدر بأنه عفيف وأنه كان رفيقا. {cite:futuh-buldan-maarif-1407}

@@ -2,8 +2,8 @@
 id: event/alid-raid-on-medina-271
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/alid-raid-on-medina-271.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/alid-raid-on-medina-271.md}
 ---
 ## نظرة عامة
 في الأول من صفر 271 ه، دخل محمد وعلي، أبناء الحسن بن جعفر العلوي، المدينة العذراء، وقتلوا مجموعة من شعبها، وطالبوا الناس بالمال. {cite:muntazam-ibn-al-jawzi p.101} القائد المذكور في بيانات المتحف هو [[person/muhammad-ibn-al-hasan-al-alawi|محمد بن الحسن العلوي]].

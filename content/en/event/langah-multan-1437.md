@@ -2,8 +2,8 @@
 id: event/langah-multan-1437
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/langah-multan-1437.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/langah-multan-1437.md}
 ---
 ## Overview
 As the Sayyids' grip on the region weakened, Multan became the center of the Langah dynasty, which ruled between 1437 and 1526 {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

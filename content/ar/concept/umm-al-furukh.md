@@ -2,8 +2,8 @@
 id: concept/umm-al-furukh
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/umm-al-furukh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/umm-al-furukh.md}
 ---
 ## التعريف
 أم الفرخ هي حالة مسماة في الوراثة مع زوج، وأم، وأختان من الجانب الكامل أو الأب، واثنين أو أكثر من الأشقاء-الرحميين. سميت بهذا الاسم نسبة إلى العديد من الحصص التي ترتفع فيها، مثل طائر محاط بصغاره. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}

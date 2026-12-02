@@ -2,8 +2,8 @@
 id: event/mecca-flood-867
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mecca-flood-867.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/mecca-flood-867.md}
 ---
 ## نظرة عامة
 في ربيع الخير 867 ه، ضرب فيضان عظيم [[place/mecca|مكة]] ودخلوا المسجد المقدس، حيث بلغ مستوى الماء حوالي ارتفاع قفل باب الكعبة، وفقا ل "شذرة الذهب". {cite:shadharat-dhahab p. 314}

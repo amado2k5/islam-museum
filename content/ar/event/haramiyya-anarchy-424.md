@@ -2,8 +2,8 @@
 id: event/haramiyya-anarchy-424
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/haramiyya-anarchy-424.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/haramiyya-anarchy-424.md}
 ---
 ## موجز
 في عام 424 ه كانت بغداد في حالة اضطراب تحت حكم قطاع الطرق، الذين أخذوا أموال الناس في وضح النهار، وقتلوا رجال رئيس الشرطة، وأخذوا بضائع بقيمة 10,000 دينار من تاجر واحد {cite:shadharat-dhahab p. 227}.

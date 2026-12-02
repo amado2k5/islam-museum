@@ -2,8 +2,8 @@
 id: place/archidona
 lang: ar
 source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/place/archidona.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-02, source: content/tr/place/archidona.md}
 ---
 ## موجز
 وفقا للإدريسي، هي مدينة تقع بين مالقة وقرطبة، على بعد خمسة وثلاثين ميلا منه ومن مالقة. يذكر أنه بعد حكم ابن أبي أمير، تم إجلاؤه من قبل المتمردين في الأندلس. {cite:nuzhat-al-mushtaq-2002 p.570}

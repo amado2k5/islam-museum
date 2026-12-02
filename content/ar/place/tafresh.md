@@ -2,8 +2,8 @@
 id: place/tafresh
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/tafresh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/tafresh.md}
 ---
 ## نظرة عامة
 تفرش هي مدينة في محافظة المركزي في إيران، وسجلها المعهد الألماني للآثار كمكان مأهول ووحدة إدارية. {cite:idai-gazetteer 2768410}

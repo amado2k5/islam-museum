@@ -2,8 +2,8 @@
 id: event/jundishapur-aman
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/jundishapur-aman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/jundishapur-aman.md}
 ---
 ## نظرة عامة
 يروي البلضوري أن [[person/abu-musa-al-ashari|أبو موسى العشعرري]] أبرمت السلام مع شعب جوندايسابور على شروط المرور الآمن. {cite:futuh-buldan-maarif-1407}

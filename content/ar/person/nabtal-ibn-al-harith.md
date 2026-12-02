@@ -2,8 +2,8 @@
 id: person/nabtal-ibn-al-harith
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/nabtal-ibn-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/nabtal-ibn-al-harith.md}
 ---
 ## موجز
 واحد من اثني عشر رجلا بنوا مسجد الدرار على يد ابن إسحاق؛ نسبه: من بني دوبيعة. {cite:ibn-hisham-saqqa 4/174}

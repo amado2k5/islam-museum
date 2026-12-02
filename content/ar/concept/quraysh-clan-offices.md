@@ -2,8 +2,8 @@
 id: concept/quraysh-clan-offices
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/quraysh-clan-offices.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/quraysh-clan-offices.md}
 ---
 ## نظرة عامة
 يروي السيوتي من ابن إسحاق أنه لم يكن له ملك تعود إليه جميع الأمور. كان لكل عشيرة سلطة عامة لرئيسها. {cite:tarikh-khulafa-minhaj-1434}

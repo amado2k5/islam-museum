@@ -2,8 +2,8 @@
 id: event/mangli-fall-612
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mangli-fall-612.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/mangli-fall-612.md}
 ---
 ## نظرة عامة
 يروي ابن الأثير أن في جمعة العلا 612 ه [[person/mangli|مانغلي]] سيد همدان، أصفهان والري، هزم وقتل أثناء فروبه. {cite:kamil-ibn-al-athir p.364-365}

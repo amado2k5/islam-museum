@@ -2,8 +2,8 @@
 id: event/palestine-earthquake-460
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/palestine-earthquake-460.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/palestine-earthquake-460.md}
 ---
 ## Summary
 In 460 H, an earthquake struck Palestine and other regions. It caused 15,000 deaths in Ramla {cite:shadharat-dhahab p. 315}.

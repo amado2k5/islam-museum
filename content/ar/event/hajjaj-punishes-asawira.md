@@ -2,8 +2,8 @@
 id: event/hajjaj-punishes-asawira
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/hajjaj-punishes-asawira.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/hajjaj-punishes-asawira.md}
 ---
 ## نظرة عامة
 المصدر يذكر أن العسويرة ⁦(فرسان الفرس في خدمة المسلمين)⁩ لم يقاتلوا مع المسلمين في معركة الجمل أو في صفين، ولا في أي من حروبهم حتى يوم مسعود. لقد قاتلوا بعد ذلك في الربضة، وشاركوا في قضية ابن الأصعث مع [[person/al-hajjaj-ibn-yusuf|الحجاج]]. {cite:futuh-buldan-maarif-1407}

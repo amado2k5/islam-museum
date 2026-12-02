@@ -2,8 +2,8 @@
 id: event/prophets-seal
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/prophets-seal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/prophets-seal.md}
 ---
 ## Summary
 [[person/anas-ibn-malik|Anas ibn Malik]] reports that when [[person/muhammad|the Prophet]] wished to send a letter to the King of the Romans, he was pointed out that they did not read any letter that was not sealed. It was then that he had a silver ring made. {cite:futuh-buldan-maarif-1407}

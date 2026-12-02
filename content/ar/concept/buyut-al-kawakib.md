@@ -2,8 +2,8 @@
 id: concept/buyut-al-kawakib
 lang: ar
 source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/concept/buyut-al-kawakib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-02, source: content/es/concept/buyut-al-kawakib.md}
 ---
 ## نظرة عامة
 وفقا للمسودي، ادعى البعض أن من بين البيوت السبعة المبجلة التي سميت على اسم الكواكب يوجد البيت المقدس ⁦(الكعبة)⁩، وقالوا إنه بيت زحل، ولهذا السبب صمد، لأن طبيعة زحل هي المقاومة. هناك بيت المريخ على جبل في أصفهان، الذي كان دائما يجعله شديد النار في ناره. هناك بيت المندوسان في الهند، الذي يحتوي على حجارة مغناطيسية. هناك النوبهار في البلخ، بناه منشير باسم القمر، وكان حراسها البرمكيين، علامة على من شغل هذا المنصب. هناك بيت الغمدان في صنعاء، بناه الضحاك باسم الزهرة. أخذ هؤلاء الشعوب أصنام وتماثيل من الكواكب على شبيه، وبنوا بيتا وملاذا لكل تمثال، لأنهم رأوا الكواكب تختفي وأمرهم حكماؤهم بذلك. {cite:muruj-al-dhahab p.537-539}

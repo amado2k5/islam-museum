@@ -2,8 +2,8 @@
 id: event/cordoba-embassies-336
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/cordoba-embassies-336.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/cordoba-embassies-336.md}
 ---
 ## نظرة عامة
 في عام 336 ه جاء مبعوثون لحاكم القسطنطينية إلى الناصر، [[person/abd-al-rahman-iii-al-nasir|عبد الرحمن]]، حاملين هديته، واحتفل الناصر بوصولهم في [[place/madinat-al-zahra|الزهرة]]. يصف المقري تزيين القصر وخروج الجنود مسلحين. {cite:nafh-tib-maqqari p.400}

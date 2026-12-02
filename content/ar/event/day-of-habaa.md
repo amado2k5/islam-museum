@@ -2,8 +2,8 @@
 id: event/day-of-habaa
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/day-of-habaa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/day-of-habaa.md}
 ---
 ## نظرة عامة
 يوم الحباء هو أحد أيام العرب قبل الإسلام. فيه قتل بني عباس [[person/hudhayfa-ibn-badr|هديفة بن بدر الفزاري]]، سيد غتافان. {cite:ansab-al-ashraf p. 15-16}

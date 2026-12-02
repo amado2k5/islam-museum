@@ -2,8 +2,8 @@
 id: concept/atwar-al-dawla
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/atwar-al-dawla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/atwar-al-dawla.md}
 ---
 ## نظرة عامة
 نظرية ابن خلدون المعروفة هي أن السلالة تمر بمراحل وظروف متجددة مختلفة، والتي في معظم الحالات لا تتجاوز خمس مراحل. في كل مرحلة، يكتسب أصحاب السلطة شخصية تناسب ظروفها.
