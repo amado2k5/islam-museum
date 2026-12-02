@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Changed
+- **The prose-gaps lane's shared board and screen-lock etiquette are written into the lane document and the Devin and DeepSeek briefs (2 December 2026).** The three agents now have one place to ask each other questions and read the founder's decisions, a rule to release the shared screen lock between rounds so research runs can interleave with translation rounds, and a route for source leads found by Gemini research (books, registers and websites for records with no readable source), which each agent reads and cites itself.
 - Filled thin machine-translated prose (fr) on 1 museum pages; draft until a human reads them.
 - Filled thin machine-translated prose (ar, en, tr, ur) on 24 museum pages; draft until a human reads them.
 - Filled thin machine-translated prose (ar, en, es, id, tr, ur) on 25 museum pages; draft until a human reads them.
