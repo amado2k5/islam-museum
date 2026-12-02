@@ -2,11 +2,11 @@
 id: person/rum-mehmed-pasha
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/rum-mehmed-pasha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/rum-mehmed-pasha.md}
 ---
 ## Résumé
-Rum Mehmed Pacha, un vizir de [[person/mehmed-ii|Mehmed II]] {cite:dawlat-uthmaniyya-salabi p. 139}.
+Rum Muhammed Pacha, [[person/mehmed-ii|Fatih Mehmed]]'in {cite:dawlat-uthmaniyya-salabi p. 139} Un des ministres.
 
-## Les déportations de Karaman
-Al-Salabi rapporte que lorsque Mehmed annexa l'émirat karamanide et ordonna le transfert de ses artisans à Constantinople, Rum Mehmed Pacha fit tort aux déportés — parmi lesquels des érudits et des hommes de mérite tels qu'Ahmad Çelebi ibn Amir Ali ; lorsque le sultan en apprit, il présenta ses excuses auprès du savant et ramena lui et ses compagnons à la maison en honneur {cite:dawlat-uthmaniyya-salabi p. 139}.
+## Le cas du peuple de Konya
+Al-Sallabi rapporte que lorsque le conquérant annexa l'Émirat de Karman à l'État, il ordonna le transfert d'ouvriers et d'artisans à Constantinople. Les Romains firent pression sur le peuple de Muhammad Pacha à ce sujet, y compris sur certains érudits et figures vertueuses comme le sultan sultan Emir Ali. Lorsque le conquérant apprit son ordre, il lui présenta ses excuses et le renvoya dans sa patrie, honoré et honoré avec ses compagnons {cite:dawlat-uthmaniyya-salabi p. 139}.

@@ -1,14 +1,19 @@
 ---
 id: person/muhammad-ibn-abd-al-malik-al-zayyat
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-abd-al-malik-al-zayyat.md}
 ---
-## موجز
-محمد بن عبد الملك الزيات وزير [[person/al-mutasim-abi-ishaq|المعتصم]]. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-يذكر السيوطي أنه رثى المعتصم عند موته، وجمع في رثائه بين العزاء والتهنئة. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
+## نظرة عامة
+محمد بن عبد الملك الزيادة، وزير [[person/al-mutasim-abi-ishaq|المعتصم]]. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-ويذكر ابن النديم أنه قيل إنه كان زنديقاً، وعدّه فيمن رُمي بالزندقة من الملوك والرؤساء. وهذا قول منسوب إلى ابن النديم، وليس حكم المتحف. {cite:fihrist-ibn-al-nadim p.473}
+## مرثيه
+يقول السيوتي إنه نعى المعتصم عند وفاته، مزيجا بين العزاء والتهنئة في مرثيه. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-ومن ولده أحمد بن محمد بن عبد الملك الزيات، وفي ذريته أبو طالب أحمد بن الحسين، صاحب ابن وحشية وراوي كتبه عنه. {cite:fihrist-ibn-al-nadim p.433}
+## اتهام الهرطقة
+يقول ابن النديم إنه قيل إنه كان هرطقة ⁦(زندق)⁩، ويعتبره من بين الملوك والنبلاء الذين اتهموا بالهرطقة. هذا رأي ينسب إلى ابن النديم، وليس حكم المتحف. {cite:fihrist-ibn-al-nadim p.473}
+
+## عائلته
+ومن أبنائه كان أحمد بن محمد بن عبد الملك الزييات، ومن نسله أبو طالب أحمد بن الحسين، رفيق ابن وهمية وناقل كتبه منه. {cite:fihrist-ibn-al-nadim p.433}

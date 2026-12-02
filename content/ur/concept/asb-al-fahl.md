@@ -2,10 +2,17 @@
 id: concept/asb-al-fahl
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asb-al-fahl.md}
 ---
 ## خلاصہ
-لغت میں عسب فحل کے ضراب کو کہتے ہیں، یعنی نر جانور کا مادہ سے ملنا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}۔
+لغت میں، asb مادہ کی ملاپ ہے، یعنی مادہ کے لیے اس کا ڈھانپنا؛ اس کا مطلب اس کا منی یا ملاپ کی فیسیں بھی ہو سکتی ہیں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
 
-## حکم
-فقہاء کا اتفاق ہے کہ عسب فحل کی بیع جائز نہیں، کیونکہ نبی کریم نے اس سے منع فرمایا، اور اس کی علت یہ ہے کہ عقد کے وقت یہ ضراب موجود نہیں ہوتا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}۔
+## اسٹالین سروس کی فروخت
+ماہرین قانون اس بات پر متفق ہیں کہ نبوی ممانعت کی وجہ سے گھوڑے کی خدمت بیچنا جائز نہیں ہے، اور وہ وضاحت کرتے ہیں کہ معاہدہ طے کرنے کے وقت یہ خدمت ابھی موجود نہیں تھی {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}.
+
+## ملاپ کے لیے گھوڑا کرایہ پر لینا
+حنفیوں کی اکثریت، جو شافعیوں میں سب سے زیادہ معزز رائے اور حنبلی کا مرکزی موقف ہے، اس کی ممانعت کرتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}. مالکی اس کی اجازت مخصوص مدت یا محدود تعداد میں دیتے ہیں، لیکن اس وقت تک نہیں جب تک مادہ حاملہ نہ ہو جائے؛ حنبلی صرف ضرورت کی صورت میں اجازت دیتے ہیں جب کوئی مفت سروس فراہم نہ کرتا ہو {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+
+## مقامات تلاش کریں
+ملازمت 'اجرتوں' کے تحت سنبھالی جاتی ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.

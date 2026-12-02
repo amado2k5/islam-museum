@@ -1,14 +1,15 @@
 ---
 id: concept/canon-the-douche-and-its-uses
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-the-douche-and-its-uses.md}
 ---
 ## موجز
-يعد ابن سينا النطولات علاجات جيدة لما يحتاج أن يحلل من الرأس وغيره من الأعضاء ولما يحتاج أن يبدل مزاجه، ويرتب استعمالها بالحار أولاً ثم الماء البارد ليشتد إن لم تكن فضول منصبة، وبالعكس إن كان الأمر بخلافه {cite:canon-ibn-sina-print-v1 p.289}.
+يعتبر ابن سينا الدوشات علاجات جيدة لما يجب إذابته من الرأس والأعضاء الأخرى وما يحتاج إلى تغيير طباعه، ويأمر باستخدامها أولا بالماء الساخن ثم الماء البارد لتقوية الجزء عندما لا تتدفق فائضات إلى الأسفل، والعكس عندما يكون العكس {cite:canon-ibn-sina-print-v1 p.289}.
 
-## منافعها
-النطولات علاجات جيدة لما يحتاج أن يحلل من الرأس وغيره من الأعضاء، ولما يحتاج أن يبدل مزاجه، والأعضاء المحتاجة إلى التنطيل بالحار والبارد {cite:canon-ibn-sina-print-v1 p.289}.
+## فوائده
+الدوش هو علاج جيد لما يحتاج إلى إذابة من الرأس وأعضاء أخرى، ولما يحتاج إلى تغيير طباعه، وللأعضاء التي تحتاج إلى دش ساخن أو بارد {cite:canon-ibn-sina-print-v1 p.289}.
 
-## الترتيب
-فإن لم يكن هناك فضول منصبة استعمل أولاً النطول مسخناً ثم يستعمل الماء البارد ليشتد، وإن كان الأمر بالخلاف بدأ بالبارد {cite:canon-ibn-sina-print-v1 p.289}.
+## ترتيب الاستخدام
+إذا لم تكن هناك فائض يتدفق، يستخدم أولا الدوش الدافئ ثم الماء البارد حتى يتماسك الجزء; وإذا كان العكس، يبدأ بالبارد {cite:canon-ibn-sina-print-v1 p.289}.

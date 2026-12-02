@@ -2,12 +2,13 @@
 id: person/zarara-ibn-udas
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/zarara-ibn-udas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/zarara-ibn-udas.md}
 ---
-## Özet
-Zurarah ibn Adas el-Tamimi, Banu Darim'den bir şef, [[group/banu-darim|Banu Darim]]'den. {cite:kamil-ibn-al-athir p. 412}
+## Genel Bakış
+Zurara bin Adas Al-Tamimi, Banu Al-Darim'in ustası [[group/banu-darim|Bani Dream]] {cite:kamil-ibn-al-athir p. 412}.
 
-As'ad ibn 'Amr ibn al-Mundhir al-Lakhmi onun tarafından emzirildi ve Suwayd ibn 'Abd Allah ibn Darim onu öldürdü. 'Amr ibn al-Mundhir ile bir baskına çıktı ama başarısız oldu, bu yüzden ona Tayy'e para vermesini tavsiye etti, böylece yakalandı, öldürüldü ve ganimetleri alındı ve bu Tayy'in kalbinde ona karşı bir kin olarak kaldı. {cite:kamil-ibn-al-athir p. 412}
+## Onun Hikayesi
+'Ad ibn Amr ibn al-Mundhir al-Lakhmi bakıldı ve Suweyd ibn Abdullah ibn Darim öldürüldü. Amr ibn al-Mundhir ile bir baskın düzenledi ve başarısız oldu. Ona parayı Tay'a ödemesini tavsiye etti, bu yüzden yakalandı, öldürüldü ve malları el konuldu; bu durum Tayy'nin kalbinde ona karşı kaldı {cite:kamil-ibn-al-athir p. 412}.
 
-Amr ibn Malqat al-Ta'i kralı ona karşı kışkırttı. Bunun üzerine Zurarah geceleyin halkının yanına gitti ve hastalandı. Ölümünde oğlu Hajib'e Banu Nahshal'dan hizmetkarlarını yanına getirmesini, yeğenine de Amr ibn Malqat'a bakmasını emretti. {cite:kamil-ibn-al-athir p. 412}
+Amr ibn Multaq al-Tai, kralı ona karşı kışkırttı. Sonra Zurar gece halkının yanına çıktı ve hastalandı. Ölümünden sonra oğlu Hacib, oğullarının Banu Nahshal'a götürülmesini emretti ve yeğeni Umar ibn Maltaqit'i görevlendirdi {cite:kamil-ibn-al-athir p. 412}.

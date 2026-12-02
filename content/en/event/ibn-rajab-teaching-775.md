@@ -1,12 +1,13 @@
 ---
 id: event/ibn-rajab-teaching-775
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ibn-rajab-teaching-775.md}
 ---
 
 ## Overview
-Ibn Rajab taught in [[place/damascus|Damascus]] in the madrasas al-Hanbaliyya, al-Sharifiyya and al-'Umariyya al-Shaykhiyya, and in al-Turba al-'Izziyya, and he lived at al-Madrasa al-Sukkariyya at al-Qusa'in. {cite:encyclopaedia-of-islam-2 vol. 3 p. 934} {cite:ibn-rajab-jami-ulum-hikam p. 14}
+Ibn Rajab taught at [[place/damascus|Damascus]] in the madrasas al-Hanbaliyya, al-Sharifiyya, and al-'Umariyya al-Shaykhiyya, as well as in al-Turba al-'Izziyya, and he resided at al-Madrasa al-Sukkariyya, near al-Qusa'in. {cite:encyclopaedia-of-islam-2 vol. 3 p. 934} {cite:ibn-rajab-jami-ulum-hikam p. 14}
 
-## The preaching sessions
-Ibn al-Imad writes: 'his sessions of counsel broke hearts and were blessed and beneficial to the public; every faction gathered around him and hearts inclined to him in love', and 'he knew nothing of people's affairs and never frequented the holders of office'. {cite:ibn-rajab-jami-ulum-hikam p. 14}
+## Preaching sessions
+Ibn al-Imad reports: "his council sessions touched hearts and were blessed and useful to the population; all factions gathered around him and hearts turned to him with affection," and "he was not interested in people's affairs and never associated with those in positions of authority." {cite:ibn-rajab-jami-ulum-hikam p. 14}

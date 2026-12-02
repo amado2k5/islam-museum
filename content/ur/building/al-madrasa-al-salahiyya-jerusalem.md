@@ -2,10 +2,11 @@
 id: building/al-madrasa-al-salahiyya-jerusalem
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/al-madrasa-al-salahiyya-jerusalem.md}
 ---
 ## خلاصہ
-یروشلم کا صلاحیہ مدرسہ سلطان صلاح الدین ایوبی نے 588ھ ⁦(1192ء)⁩ میں قائم کیا، شہر کی بازیابی کے بعد صلیبیوں کے خانقاہ اور منسلک سینٹ این کی گرجا گھر میں، اور اس مجموعے کو شافعی علماء کا مدرسہ بنا دیا۔ {cite:archnet} {cite:tarikh-islam-hasan-ibrahim}
+الصالحیہ اسکول [[place/jerusalem|یروشلم]] یہ 588 ہجری (1192) میں سلطان صلاح الدین نے صلیبیوں کے خانقاہ میں قائم کیا اور جب انہوں نے شہر دوبارہ حاصل کیا تو اس نے سینٹ ہنہ کی چرچ کو شامل کیا، جس سے یہ کمپلیکس شافعی علماء کے لیے کالج میں تبدیل ہو گیا۔ {cite:archnet} {cite:tarikh-islam-hasan-ibrahim}
 
 ## تاریخ
-صلیبیوں نے بارہویں صدی میں یہ مقام گرجا اور خانقاہ کے طور پر بنایا؛ صلاح الدین نے اسے تعلیمی وقف بنا کر اساتذہ اور طلبہ مقرر کیے اور اس پر جائیدادیں وقف کیں۔ یہ صدیوں تک اپنا مذہبی اور تعلیمی کردار برقرار رکھے رہا اور بازیابی کے بعد یروشلم کے ابتدائی ایوبی اوقاف میں شمار ہوتا ہے۔ {cite:tarikh-islam-hasan-ibrahim} {cite:tei-epigraphie}
+صلیبیوں نے بارہویں صدی میں اس جگہ کو چرچ اور خانقاہ کے طور پر تعمیر کیا؛ صلاح الدین نے اسے تعلیمی وقفہ بنایا، اساتذہ اور طلبہ مقرر کیے، اور جائیداد دی۔ انہوں نے صدیوں تک اپنا مذہبی اور تعلیمی کردار برقرار رکھا—اور یروشلم کی بحالی کے بعد ایوبی اوقاف میں شامل تھے۔ {cite:tarikh-islam-hasan-ibrahim} {cite:tei-epigraphie}

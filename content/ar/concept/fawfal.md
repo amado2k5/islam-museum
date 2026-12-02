@@ -1,20 +1,22 @@
 ---
 id: concept/fawfal
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/fawfal.md}
 ---
 
 ## الماهية
-ثمرة نبات في الهند يشبه شكله شكل الجوزبوا إلا أن الفوفل أحمر اللون شديد الكسر وتتفرك أجزاؤه عند الكسر، له رائحة طيبة، وأهل الهند يتناولونه لطيب النكهة ويحمر الأسنان، وقوته قريبة من قوة الصندل {cite:canon-ibn-sina-print-v1 p.625}
+ثمرة نبات هندي يشبه شكل جوزة الطيب، باستثناء أن الفالفال أحمر وصعب الكسر، وأجزاء تنهار عند كسرها؛ لها رائحة لطيفة، ويعتبرها شعب الهند رائحة عطرة، وتجعل الأسنان حمراء وقوتها قريبة من خشب الصندل {cite:canon-ibn-sina-print-v1 p.625}
 
 ## الطبع
-بارد في الثالثة يابس فيها {cite:canon-ibn-sina-print-v1 p.625}
+البرودة والجاف من الدرجة الثالثة من الداخل {cite:canon-ibn-sina-print-v1 p.625}
 
 ## الأفعال والخواص
-مبرد بقوة قابض {cite:canon-ibn-sina-print-v1 p.625}
+منعش للغاية وقابض {cite:canon-ibn-sina-print-v1 p.625}
 
 ## الأورام والبثور
-جيد للأورام الحارة الغليظة {cite:canon-ibn-sina-print-v1 p.625}
+جيد للتورم الدافئ والكثيف {cite:canon-ibn-sina-print-v1 p.625}
 
 ## أعضاء العين
-موافق لمن به التهاب في عينه، ويمنع المواد من المطبقات ضمادا {cite:canon-ibn-sina-print-v1 p.625}
+مناسب للشخص الذي يعاني من التهاب العين، وفي الكمادات، يمنع المواد من الاستقرار على الجفون {cite:canon-ibn-sina-print-v1 p.625}

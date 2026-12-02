@@ -1,14 +1,15 @@
 ---
 id: concept/dharq-fiqh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/dharq-fiqh.md}
 ---
 ## موجز
-الذرق خرء الطائر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8418}
-ذرق الطيور المأكولة اللحم طاهر عند جمهور الفقهاء كالحمام والعصافير، ونجس عند الشافعية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8419}
-وذرق ما لا يؤكل لحمه كالباز والغراب نجس عند الجمهور، وهو الأصح عند الحنفية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8420}
+الدارق هو فضلات طائر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8418}
+أما الطيور التي تأكل لحمها، مثل الحمام والعصافير، فالغالبية تحتفظ بالفضلات النقي؛ أما الشافعيون فيأخذونها نجسا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8419}
+أما الطيور التي لا يؤكل لحمها، مثل الصقر والغراب، فالفضلات غير طاهرة لدى الغالبة، وهذا هو الرأي الأكثر توازنا في الحنفية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8420}
 
-## العفو عن النجاسة منه
-يعفى عن القليل منه عند أكثر الفقهاء لمشقة الاحتراز عنه، ويقدر القليل عرفا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8420}
-وعند الحنفية يعفى عن الذرق الخفيف ما دون ربع الثوب، ويعد محمد من الحنفية النجاسة من الغليظة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8421}
+## المبالغ المعفية
+معظم الفقهاء يبررون جزءا صغيرا منه لأنه من الصعب تجنبه، وما يعتبر صغيرا يتم تحديده بالعرف. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8420}
+يعذر الحنفيون أقل من ربع الثوب للنوع الأخف؛ ومحمد بينهم يعتبره نجسا كثيفا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8421}

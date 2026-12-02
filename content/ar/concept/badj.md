@@ -2,20 +2,21 @@
 id: concept/badj
 lang: ar
 source_lang: en
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/badj.md}
 ---
 ## موجز
-BADJ هي الصيغة المعربة من الكلمة الفارسية bäsh من العصر الإسلامي {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-إن عبارة bazh u säw ليست نادرة، ويُستخدم التعبير bazh-i rüm للإشارة إلى الجزية والتعويضات التي دفعها حكام الإمبراطورية الرومانية الشرقية للفرس المنتصرين {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-يستخدم الشاعر الغزنوي Bahråmi كلمة bash بينما يستخدم الشاعر Babā Fighäni من القرن الخامس عشر كلمة bădi {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-تُفسر كلمات bäshbän و bazhkh ah و bäzhdăr بأنها تعني الرغبة في الرسوم أو الجمارك المفروضة {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-في كتاب Burhăn-i Kați، ذُكر أن المصطلح قد طُبق على الأموال والهدايا بالإضافة إلى معاني العشور والرسوم الجمركية {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-أصبحت الكلمة مصطلحاً مالياً شائعاً بين الأتراك لأن العديد من الدول التركية تأسست في المنطقة الفارسية بدءاً من الغزنويين والسلاجقة، ولأن الإدارة السلجوقية حافظت على التقاليد السامانية والغزنوية {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-كانت الفارسية هي اللغة الرسمية في آسيا الصغرى تحت حكم السلاجقة والإيلخانيين {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-تظهر الوثائق أن الكلمة طُبقت على أشكال مختلفة من الضرائب بالإضافة إلى استخدامها للإشارة إلى الضريبة بشكل عام {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-قدم نصير الدين الطوسي رسالة تحتوي على آرائه في السياسة والمال إلى الإيلخاني Abäkă {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-يترجم Yaltkaya المصطلح إلى رسوم جمركية في نص غامض {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-يوضح Minorsky أن الـ bådi المشار إليه في السياق يجب أن يكون الـ vandari أو ضريبة حماية المسافر المفروضة في الأراضي الإيلخانية للحفاظ على السلام والأمن في طرق القوافل والبحيرات {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-تُستخدم الكلمة أيضاً للإشارة إلى ضريبة الثلث عند مناقشة الإصلاحات الزراعية لغazan {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-تعد النصوص التشريعية أكثر فائدة لتحديد معنى مثل هذه الكلمة، لكن أقدم النصوص ذات الصلة الخاصة بـ Ak Koyünlü لم تصل إلينا في أشكالها الأصلية {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-ناقش I. H. هذه القوانين لأول مرة {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+بادج هو الشكل العربي للكلمة الفارسية باش من العصر الإسلامي {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+عبارة bazh u säw ليست نادرة، ويستخدم تعبير bazh-i rüm في إشارة إلى الجزية والتعويض الذي يدفعه حكام الإمبراطورية الرومانية الشرقية للفرس المنتصرين {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+يستخدم الشاعر الحزنوي بهرومي باش، بينما يستخدم الشاعر الخامس عشر بابا فيغاني البادي {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+تشرح كلمات bäshbän، bazhkh ah و bäzhdăr بأنها الرغبة في فرض رسوم أو رسوم جمركية {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+في بورهان كاتسي، يذكر أن المصطلح كان يستخدم للنقود والهدايا بالإضافة إلى معاني العشور والرسوم الجمركية {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+أصبحت الكلمة مصطلحا تقنيا ماليا حاليا بين الأتراك لأن عدة دول تركية تأسست في المنطقة الفارسية بدءا من الغزنويين والسلدجوق، ولأن إدارة سالديوك حافظت على تقاليد السمانيين والغزنويين {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+كانت الفارسية اللغة الرسمية لآسيا الصغرى في عهد السالدجوك والإلخانيين {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+تظهر الوثائق أن الكلمة كانت تستخدم لتشمل أشكال مختلفة من الضرائب بالإضافة إلى استخدامها للضرائب بشكل عام {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+قدم نصير الدين طوسي رسلا يحتوي على آرائه حول السياسة والمالية إلى الأبكا الإلخانيين {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+يالتكايا تترجم المصطلح إلى رسوم الجمارك في مقطع غامض {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+يظهر مينورسكي أن البودي المشار إليه في السياق يجب أن يكون ضريبة حماية المسافرين أو الفانداري المفروضة في دومينيونز الإلخانيد للحفاظ على السلام والأمن على طرق القوافل والبحيرات {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+تستخدم الكلمة أيضا للإشارة إلى ضريبة الثلث عند مناقشة إصلاحات الزراعة في غزان {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+النصوص التشريعية أكثر فائدة في تحديد معنى هذه الكلمة، لكن أقدم النصوص ذات الصلة في أك كوينلو لم تدرج بشكلها الأصلي {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+تمت مناقشة هذه القوانين لأول مرة بواسطة إ. ه. {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.

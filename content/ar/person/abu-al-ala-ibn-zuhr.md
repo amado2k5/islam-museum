@@ -1,11 +1,12 @@
 ---
 id: person/abu-al-ala-ibn-zuhr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-al-ala-ibn-zuhr.md}
 ---
-## موجز
-أبو العلاء زهر بن عبد الملك الإيادي الإشبيلي، طبيب الأندلس وصاحب التصانيف؛ أخذ عن أبيه وحدث عن أبي علي الغساني وجماعة، ونال دنيا عريضة ورياسة كبيرة وله شعر رائق — نُكب في الآخر من الدولة. {cite:shadharat-dhahab p. 554-555}
+## نظرة عامة
+أبو العلاء زهر بن عبد الملك الإيادي من إشبيلية، طبيب الأندلس ومؤلف أعمال؛ ورث من والده، نقل من أبو علي الغساني وجماعة، وحصل على رئاسة عالمية واسعة — بشعر جميل — وتعرض متأخرا للضرب من قبل الدولة. {cite:shadharat-dhahab p. 554-555}
 
-## شعره ومنزلته
-قال ابن الأبار: له شعر رائق ورياسة عظيمة وأموال عظيمة، وهو أحد شيوخ أبي الخطاب بن دحية، وكان يحفظ شعر ذي الرمة وهو ثلث اللغة مع معرفة الطب التامة، وأهل بيته كلهم وزراء علماء؛ توفي سنة خمس وعشرين وخمسمائة. {cite:shadharat-dhahab p. 554-555}
+## مكانته
+قال ابن العبار: شعر جميل، رئاسة عظيمة، ثروة عظيمة؛ أحد شيوخ أبو الخطاب بن ضحية؛ حفظ بيت ذوالرمة — ثلث اللغة — إلى جانب معرفة كاملة بالطب، وكان جميع أهل بيته علماء وزراء. توفي في عام 525. {cite:shadharat-dhahab p. 554-555}

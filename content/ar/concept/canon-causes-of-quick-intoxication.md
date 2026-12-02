@@ -1,14 +1,15 @@
 ---
 id: concept/canon-causes-of-quick-intoxication
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-causes-of-quick-intoxication.md}
 ---
 ## موجز
-يعدد ابن سينا أسباب سرعة السكر فيراها في ضعف الدماغ أو كثرة الأخلاط فيه أو قوة الشراب أو قلة الغذاء وسوء التدبير، ويقول إن علاج ما كان لضعف الرأس كعلاج النزلة المتقادمة {cite:canon-ibn-sina-print-v1 p.239}.
+يذكر ابن سينا أسباب التسمم السريع بأنها ضعف الدماغ، ووجود الكثير من الخلافات، وقوة النبيذ، وقلة الطعام، ونظامه الغذائي الضعيف، ويقول إن ما يحدث من الرأس الضعيف يعامل كأنه الكاتار القديم {cite:canon-ibn-sina-print-v1 p.239}.
 
 ## الأسباب
-وسرعة السكر تكون لضعف الدماغ، أو لكثرة الأخلاط فيه، وتكون لقوة الشراب، وتكون لقلة الغذاء وسوء التدبير فيه وفيما يتصل به {cite:canon-ibn-sina-print-v1 p.239}.
+السكر السريع يأتي من ضعف الدماغ، ومن العديد من الأخلاط فيه، ومن قوة النبيذ، ومن قلة الطعام وسوء الإدارة له وما يصاحب معه {cite:canon-ibn-sina-print-v1 p.239}.
 
-## علاج ضعف الرأس
-والذي لضعف الرأس فعلاجه علاج النزلة المتقادمة من اللطوخات المذكورة في ذلك الباب، ولا يشربن منه إلا قليلاً {cite:canon-ibn-sina-print-v1 p.239}.
+## الرأس الضعيف
+ما ينشأ من ضعف الرأس يعتبر كأنه جثة قديمة، مع ذكر اللصقات في ذلك الفصل، ويشرب هذا الشخص القليل فقط {cite:canon-ibn-sina-print-v1 p.239}.

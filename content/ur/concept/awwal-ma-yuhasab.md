@@ -2,11 +2,12 @@
 id: concept/awwal-ma-yuhasab
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/awwal-ma-yuhasab.md}
 ---
 
-## خلاصہ
-بندے کا پہلا حساب قیامت کے دن نماز کا ہو گا؛ اگر نماز درست ہوئی تو باقی عمل بھی درست، بگڑی تو سب بگڑا {cite:jami-al-tirmidhi}۔
+## جائزہ
+دن میں خادم کا پہلا بیان اس کی دعا کے لیے ہے؛ اگر دعا درست ہو تو باقی اعمال جائز ہیں، اور اگر غلط ہو تو باقی باطل ہے۔ {cite:jami-al-tirmidhi}.
 
 ## حدیث میں
-ترمذی میں ہے کہ قیامت کے دن بندے کے اعمال میں پہلی چیز جس کا حساب ہوگا نماز ہے {cite:jami-al-tirmidhi}۔ ابن مسعود کی روایت میں ترمذی کے ہاں: آدم کے بیٹے کے قدم قیامت کے دن اپنے رب کے پاس سے اس وقت تک نہ ہٹیں گے جب تک پانچ باتیں نہ پوچھی جائیں — عمر کہاں گزاری، جوانی کہاں بیٹھائی، مال کہاں سے کمایا اور کہاں خرچ کیا، اور علم پر کیا عمل کیا {cite:jami-al-tirmidhi}۔ ابن ماجہ میں نماز کا حساب ان سوالوں میں شمار ہے {cite:sunan-ibn-majah}۔
+الترمذی میں لکھا ہے کہ ایک خادم کو دن میں سب سے پہلے اس کی دعا کا شمار کیا جاتا ہے {cite:jami-al-tirmidhi}. ابن مسعود کی روایت الترمذی میں، آدم کے بیٹے کے قدم اس دن نہیں ہلتے جب وہ اپنے رب کا انتظار کر رہا ہوتا ہے جب تک کہ اس سے پانچ سال کے بارے میں پوچھا نہ جائے: اس کی زندگی اور اس نے کیسے گزاری، جوانی اور اسے کیسے پہنا، اس کی دولت—کہاں کمائی اور کہاں خرچ کی—اور اس نے جو کچھ جانتا تھا اس کے ساتھ کیا کیا {cite:jami-al-tirmidhi}. ابن ماجہ دعا کو خادموں سے مانگنے والوں میں شامل کرتے ہیں {cite:sunan-ibn-majah}.

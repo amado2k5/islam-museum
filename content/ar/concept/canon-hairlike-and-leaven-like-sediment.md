@@ -1,14 +1,15 @@
 ---
 id: concept/canon-hairlike-and-leaven-like-sediment
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-hairlike-and-leaven-like-sediment.md}
 ---
 ## موجز
-يذكر ابن سينا أن الشعري ينعقد في الكلية من رطوبة مستطيلة بفعل حرارة، وأن الشبيه بقطع الخمير المنقوع يدل على ضعف المعدة والأمعاء وسوء الهضم وربما على تناول اللبن والجبن. {cite:canon-ibn-sina-print-v1 p.195}.
+يقول ابن سينا إن الرواسب الشبيهة بالشعر تتجمع في الكلى نتيجة رطوبة مطولة تعمل عليها الحرارة، وأن الرواسب الشبيهة بقطع الخمير المبللة تظهر ضعف في المعدة والأمعاء وسوء الهضم، ربما بسبب تناول الحليب والجبن. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## الشعري
-الشعري لانعقاد رطوبة مستطيلة من حرارة فاعلة فيها، وربما كان أبيض وربما كان أحمر، ويكون انعقاده في الكلية، وقيل إنه ربما كان أشباراً في طوله. {cite:canon-ibn-sina-print-v1 p.195}.
+## يشبه الشعر
+الرواسب الشبيهة بالشعر ناتجة عن رطوبة مطولة تتكون بفعل الحرارة التي تؤثر عليها؛ قد تكون بيضاء أو حمراء وتترسخ في الكلى، ويقال إنها قد تمتد لمسافة طويلة. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## الشبيه بقطع الخمير
-الشبيه بقطع الخمير المنقوع يدل على ضعف المعدة والأمعاء وسوء الهضم فيهما، وربما كان سببه تناول اللبن والجبن. {cite:canon-ibn-sina-print-v1 p.195}.
+## مثل قطع الخمير
+تظهر الرواسب مثل قطع الخمير المنقوعة ضعف في المعدة والأمعاء وسوء الهضم فيها، وقد يكون السبب تناول الحليب والجبن. {cite:canon-ibn-sina-print-v1 p.195}.

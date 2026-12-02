@@ -1,15 +1,16 @@
 ---
 id: concept/inzaa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/inzaa.md}
 ---
 ## التعريف
-الإنزاء لغة حمل الحيوان على النزو، وهو الوثب، ولا يقال إلا للشاء والدواب والبقر في معنى السفاد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
-وعسب الفحل قيل هو الكراء الذي يؤخذ على ضرابه، وقيل ضرابه، وقيل ماؤه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
+الإنزاع هي جعل حيوانا يركب حيوانا آخر للتكاثر؛ تستخدم الكلمة للأغنام والوحوش والأبقار. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
+أما الصب الفحل ⁦(رسوم الفرس)⁩ فهي الإيجار المدفوع مقابل التغطية، أو التغطية نفسها، أو بذرته. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
 
 ## الحكم
-- الإنزاء الذي لا يضر، كإنزاء الخيل على مثلها أو على الحمير، جائز. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
-- إنزاء الحمير على الخيل مكروه عند بعض الفقهاء، لحديث علي: «إنما يفعل ذلك الذين لا يعلمون»، وسبب النهي أنه يقلل الخيل ويضعفها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
-- أجاز الحنفية إنزاء الحمير على الخيل وعكسه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
-- الإنزاء على الدابة المرهونة يمتنع عند الشافعية إن ظن أنها تلد قبل حلول الدين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
+- التغطية التي لا تضر، مثل حصان مع فرس أو حمار، قانونية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
+- تغطية الأفراس بالحمير يكره بعض الفقهاء، مستفيدين من حديث علي الذي يقول "فقط من لا يعرفون يفعلون ذلك"؛ والسبب هو أنه يضعف الخيول ويقلها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
+- يسمح الحنفية للحمير بتغطية الأفراس والعكس صحيح. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
+- يرفض الشافعيون تغطية الحيوان المرهن إذا كان من المتوقع أن يولد قبل استحقاق الدين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}

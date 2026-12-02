@@ -1,11 +1,12 @@
 ---
 id: event/tabari-return-baghdad-256
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/tabari-return-baghdad-256.md}
 ---
-## موجز
-رجع الطبري من مصر إلى بغداد نحو سنة ٢٥٦هـ/٨٧٠م، فانقضت بذلك سنون رحلته في طلب العلم، واستقر بها خمسين سنة بقية عمره متفرغاً للتدريس والتصنيف {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## نظرة عامة
+عاد الطبري من مصر إلى بغداد حوالي عام 256/870، منهيا بذلك فترة سفره ودراسته؛ واستقر هناك لمدة خمسين عاما ليعيش، مكرسا وقته للتدريس والكتابة {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
 
-## خمسون سنة من التصنيف
-ينقل ابن الجوزي أن الطبري مكث أربعين سنة يكتب في كل يوم أربعين ورقة، وأنه لما عرض تفسيره في ثلاثين ألف ورقة استطالوه فاختصره في نحو ثلاثة آلاف ورقة ومثله في التاريخ {cite:muntazam-ibn-al-jawzi p. 171-172}.
+## خمسون عاما من الكتابة
+يذكر ابن الجوزي أن الطبري قضى أربعين عاما يكتب أربعين ورقة يوميا، وعندما قدم شرحه الذي احتوى على ثلاثين ألف ورقة، اعتبر أنه طويل جدا ليكتمل في حياته، فقلصه إلى حوالي ثلاثة آلاف ورقة — وفعل الشيء نفسه في التاريخ {cite:muntazam-ibn-al-jawzi p. 171-172}.

@@ -2,19 +2,19 @@
 id: concept/habb-al-samna
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/habb-al-samna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/habb-al-samna.md}
 ---
 
 ## Doğa
-Kol hizasında kaprik bir ağaç, beyaz yapraklı, çok beyaz değil, meyvesi sütlü biber gibi, sütlü. {cite:canon-ibn-sina-print-v1 p.490}
-Bazıları şöyle dedi: Kitapta Yunanca bir isimle anılan başka bir bitkinin tohumu ve burada terk edilmiş. Editörün kenar notuna göre, bu Kurdmana'dır. {cite:canon-ibn-sina-print-v1 p.490}
+Yaklaşık bir kol boyunda, soluk yapraklı, çok beyaz olmayan bir çöl çalısı, meyveleri biber gibi, yağlı ve süt gibidir. {cite:canon-ibn-sina-print-v1 p.490}
+Bazıları bunun Yunanca olarak adlandırılan başka bir bitkinin tohumu olduğunu söyler, ancak burada bırakılmıştır. Editörün notunda cardamana olarak belirtilmiştir. {cite:canon-ibn-sina-print-v1 p.490}
 
 ## Baskı
-Sıcaktan hafif nemliye kadar. {cite:canon-ibn-sina-print-v1 p.490}
+Sıcak, az nemli. {cite:canon-ibn-sina-print-v1 p.490}
 
 ## Üyelerin Faydaları
-Süsleme: Şişmanlatır ve gelişir. {cite:canon-ibn-sina-print-v1 p.490}
-Gıda organları: Midede yavaşlar, bu yüzden sindirildiğinde yiyeceği artar. {cite:canon-ibn-sina-print-v1 p.490}
-Hakime sunulan bir öğretmen raporu: Sallanma organları: boşalmayı artırır ve avucunu tahriş eder. {cite:canon-ibn-sina-print-v1 p.490}
+Dekorasyon: dolgunlaştırma ve güzelleştirme. {cite:canon-ibn-sina-print-v1 p.490}
+Sindirim organları: midede yavaştır, ancak sindirildiğinde bol miktarda besin sağlarlar. {cite:canon-ibn-sina-print-v1 p.490}
+Kurucunun yargısına adanmış etiketli ek: Dışkı: meni artırır ve arzuyu uyandırır. {cite:canon-ibn-sina-print-v1 p.490}
 

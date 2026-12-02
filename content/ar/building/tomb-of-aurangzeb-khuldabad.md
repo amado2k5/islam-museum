@@ -1,18 +1,13 @@
 ---
 id: building/tomb-of-aurangzeb-khuldabad
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/brookes-gardens-of-paradise-1987, p. 160"
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/tomb-of-aurangzeb-khuldabad.md}
 ---
-## موجز
-قبر الإمبراطور [[person/aurangzeb-mughal|أورنگزيب]] ⁦(ت 1707م)⁩ في خلدآباد قرب عاصمته الجنوبية أورنگ‌آباد في الدكن، وقد مات وهو في حملاته هناك. {cite:brookes-gardens-of-paradise-1987 p.160}
+## نظرة عامة
+قبر الإمبراطور [[person/aurangzeb-mughal|أورنجزيب]] ⁦(توفي عام 1707)⁩ في خلدآباد قرب عاصمته الجنوبية أورانجاباد في الدكن، حيث توفي أثناء حملته الانتخابية. {cite:brookes-gardens-of-paradise-1987 p.160}
 
 ## بساطته
-يصفه [[person/john-brookes|بروكس]] بأنه متواضع جداً بالقياس إلى أضرحة من سبقه من المغول: حظيرة مربعة صغيرة يحيط بها سور رخامي بسيط. ويذكر أن أورنگزيب كان يقضي ما يفضل من وقته عن شؤون الدولة في نسخ المصحف بيده، وكانت النسخ تباع، وأوصى ألا يُنفق على بناء قبره إلا من ثمنها. {cite:brookes-gardens-of-paradise-1987 p.160} وفي أورنگ‌آباد أيضاً [[building/bibi-ka-maqbara|الضريح]] الذي بناه لزوجه الأولى على مثال تاج محل. {cite:brookes-gardens-of-paradise-1987 p.160}
+[[person/john-brookes|بروكس]] يصفها بأنها متواضعة للغاية بجانب قبور حكام المغول السابقين: ساحة مربعة صغيرة مع جدار من الرخام البسيط. يسجل أن أورنجزيب قضى ما استطاع من شؤون الدولة في نسخ القرآن يدويا؛ تم بيع النسخ، وأمر بأن تنفق الأموال من تلك المبيعات فقط على بناء قبره. {cite:brookes-gardens-of-paradise-1987 p.160} كما تضم أورانجاباد [[building/bibi-ka-maqbara|قبر]] بنى لزوجته الأولى على طراز تاج محل. {cite:brookes-gardens-of-paradise-1987 p.160}

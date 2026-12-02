@@ -1,13 +1,13 @@
 ---
 id: person/mir-damad
 lang: ar
-source_lang: ar
-translators: []
-status: { review: published }
-provenance: { generated_by: "Claude Code (Lane B6 worker, packet b6-oxford-5)", model: claude-sonnet-5-5, run: b6-oxford-5-2026-11-16, source: "The Oxford Dictionary of Islam, t125 entries e1522, read through the Wayback Machine (captures listed in data provenance)" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/mir-damad.md}
 ---
 ## موجز
-فيلسوف ولاهوتي فارسي من العصر الصفوي توفي سنة 1630، بحسب قاموس أكسفورد للإسلام. {cite:oxford-dictionary-of-islam e1522}
+فيلسوف ولاهوتي من عصر الصفويين توفي عام 1630، وفقا لقاموس أكسفورد للإسلام. {cite:oxford-dictionary-of-islam e1522}
 
 ## في قاموس أكسفورد للإسلام
-يذكر قاموس أكسفورد للإسلام المير داماد ⁦(ت 1630)⁩، ويُعرف أيضاً بمير محمد باقر بن شمس الدين محمد الأسترابادي، فيلسوفاً ولاهوتياً فارسياً من العصر الصفوي وأحد أبرز رجال مدرسة أصفهان. ويشير إلى ما تميّز به من تركيب لافت بين فلسفة ابن سينا المشائية وفلسفة الإشراق عند حكمة الإشراق، وإلى مساعيه لدمج التشيع والتصوف. وتاريخ الوفاة عند القاموس، 1630، يختلف عن 1631 في البطاقة الأولية أعلاه؛ ويُعرض القولان ولا يُحسم بينهما. {cite:oxford-dictionary-of-islam e1522}
+يذكر قاموس أكسفورد للإسلام مير داماد ⁦(توفي 1630)⁩، المعروف أيضا باسم مير محمد باقر بن شمس الدين محمد أسترآبادي، كفيلسوف ولاهوتي من عصر الصفويين من فارس وأحد الشخصيات الرئيسية في مدرسة أصفهان. يبرز هذا القاموس مزجه اللافت بين فلسفة ابن سينا المتنقلة مع الفلسفة الاستنارية لحكمة الإشراق، وعمله في جمع الشيعة والتصوف معا. يختلف عام وفاة القاموس، 1630، عن عام 1631 في بطاقة التجنيد أعلاه؛ كلاهما مذكور ولم يتم التأكيد عليهما. {cite:oxford-dictionary-of-islam e1522}

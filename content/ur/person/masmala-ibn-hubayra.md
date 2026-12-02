@@ -2,14 +2,18 @@
 id: person/masmala-ibn-hubayra
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/masmala-ibn-hubayra.md}
 ---
 ## خلاصہ
-مصقلہ بن ہبیرہ بن شبل، بنو ثعلبہ بن شیبان بن ثعلبہ بن عکابہ میں سے تھے۔ {cite:futuh-buldan-maarif-1407}
+مصقولہ ابن حبیرہ ابن شبل، بنی ثلبہ ابن شیبان بن ثلبہ ابن ثلبہ ابن عکابہ سے۔ {cite:futuh-buldan-maarif-1407}
 
-## طبرستان کی ولایت
-معاویہ نے انہیں طبرستان کا والی بنایا اور ان کے ساتھ دس ہزار افراد کا لشکر شامل کیا۔ دشمن نے انہیں دھوکے سے اندر تک آنے دیا، پھر راستوں کے درے بند کر دیے اور چٹانیں لڑھکائیں، جس سے وہ اور ان کا لشکر ہلاک ہو گئے۔ {cite:futuh-buldan-maarif-1407} اسی واقعے کو [[event/masmala-tabaristan-disaster|طبرستان میں مصقلہ کی تباہی]] کہا جاتا ہے۔
+## طبارستان صوبہ
+معاویہ طبارستان نے اسے مقرر کیا اور دس ہزار لوگوں کو اپنی کمان میں جمع کیا۔ دشمن نے اسے بہکایا یہاں تک کہ وہ آگے بڑھا، آبنائے پر قبضہ کیا اور پتھر توڑ دیے۔ وہ اور اس کی فوج ہلاک ہو گئے۔ {cite:futuh-buldan-maarif-1407} اور اسی میں [[event/masmala-tabaristan-disaster|تبرستان میں ایک پالش شدہ آفت]].
 
-ان کا واقعہ ایک کہاوت بن گیا: «یہاں تک کہ مصقلہ طبرستان سے واپس آ جائے»۔ {cite:futuh-buldan-maarif-1407}
+ان کی رپورٹ، مثال کے طور پر، یہ بن گئی: "جب تک وہ طبرستان سے مقلعہ واپس نہ آئے۔" {cite:futuh-buldan-maarif-1407}
 
-اس کے لیے ایک اضافی ماخذ درکار ہے: صفحے کا نمبر اور واقعے کی تاریخ۔
+اضافی ماخذ درکار ہے: صفحہ نمبر، واقعہ کی تاریخ۔
+
+## اہواز ⁦(السلابی کی کتاب سے)⁩
+کتاب میں ذکر ہے کہ مصقولہ بن حبیرہ الشیبانی علی کے احواز میں ایک کمانڈر تھے، اس لیے انہوں نے علی کے کچھ سپاہیوں سے قیدی خریدے اور انہیں مکمل قیمت ادا کیے بغیر آزاد کر دیا، پھر معاویہ فرار ہو گئے {cite:sallabi-ali-vol1 p. 350}. کتاب میں یہ اس بات کا حصہ ہے کہ علی کو بعض گورنروں کے درمیان تنازعات کا سامنا کرنا پڑا، جیسے ہمدان اور اہواز میں {cite:sallabi-ali-vol1 p. 350}{cite:sallabi-ali-vol1 p. 351}.

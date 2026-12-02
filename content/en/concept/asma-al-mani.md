@@ -1,12 +1,13 @@
 ---
 id: concept/asma-al-mani
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-mani.md}
 ---
 
-## Overview
-al-Mani — The Withholder. It is name number 90 in the enumeration of God's most beautiful names in the hadith of Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya devoted a chapter of Jala' al-Afham to explaining these names {cite:jala-afham-ibn-qayyim}.
+## Summary
+Al-Muni': the One who withholds what He wills with His wisdom, the Giver of what He wills with His justice. This is the 90th name in the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira in Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in 'Jala al-Afham' {cite:jala-afham-ibn-qayyim}.
 
-## In the Sunna
-Abu Hurayra reports: 'God has ninety-nine names — a hundred less one; whoever enumerates them enters Paradise' {cite:sahih-muslim}.
+## Per year
+He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.

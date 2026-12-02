@@ -1,12 +1,13 @@
 ---
 id: event/muhyi-al-din-yahya-death-738
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/muhyi-al-din-yahya-death-738.md}
 ---
 
 ## موجز
-توفي محيي الدين يحيى بن فضل الله، صاحب ديوان الإنشاء بدمشق ثم بالديار المصرية وكاتب السر الشريف، في تاسع رمضان سنة ٧٣٨هـ وله ثلاث وتسعون سنة، بعد أن استعفى من المنصب وعزم على التحول إلى الشام ليموت بها؛ فاستقر بعده ابنه الأصغر القاضي علاء الدين في كتابة السر {cite:durar-kamina-jil-1993 1/425-426} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
+محي الدين يحيى بن فضل الله، رئيس الديوان في دمشق آنذاك في مصر وكاتب السير الشريف، توفي في 9 رمضان 738 عن عمر يناهز الثالثة والتسعين، بعد أن استقال من منصبه مع إذن للعودة إلى سوريا ليموت هناك؛ تم تعيين ابنه الأصغر، قاضي علاء الدين، ككاتيب السير بعده {cite:durar-kamina-jil-1993 1/425-426} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
 
-## تفصيل
-أجاز له الرشيد بن مسلمة، وسمع سنة ٦٥٩هـ بمصر من النجيب الحراني وبدمشق من ابن عبد الدائم، وحدث بالكثير وتفرد، وكان صدرًا معظمًا بديع الكتابة كثير الأموال والعقار؛ ودُفن بسفح قاسيون في صفر سنة ٧٣٩هـ {cite:durar-kamina-jil-1993 1/425-426}.
+## التفاصيل
+كان يحمل إجازة من الرشيد بن مسلمة، وسمع حديثا في القاهرة عام 659 من نجيب الحراني وفي دمشق من ابن عبد الداعيم، ونقل الكثير؛ رجل عظيم وثقيل ذو أسلوب فاخر وثروة عظيمة، دفن عند سفح القسيون في السفر عام 739 {cite:durar-kamina-jil-1993 1/425-426}.

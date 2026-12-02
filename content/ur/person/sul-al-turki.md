@@ -2,12 +2,13 @@
 id: person/sul-al-turki
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sul-al-turki.md}
 ---
-## خلاصہ
-صول ترکی، ایک بادشاہ تھے جنہیں ترکوں نے اپنی سلطنت پر مقرر کیا، جب انہوں نے جرجان کی دیوار پر غلبہ پا لیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+ترکی کا سیول، جسے ترکوں نے گورگان وال پر قبضے کے بعد حکمران بنایا۔ بلدھوری نے ذکر کیا {cite:futuh-buldan-maarif-1407}.
 
-## یزید بن المہلب کے ساتھ
-صول نے خراسان کے راستے میں یزید بن المہلب کے سامنے اطاعت کا پیغام بھیجا۔ یزید نے انہیں دہستان میں اور پھر بحیرہ میں چھ ماہ تک محصور رکھا۔ محاصرہ اس صلح پر ختم ہوا کہ ان کی جان، مال اور ان کے اہل بیت میں سے تین سو افراد کو امان دی جائے گی، اور بحیرہ حوالے کیا جائے گا۔ وہ [[event/yazid-jurjan-campaign|یزید کی جرجان کی مہم]] میں شریک بھی رہے۔ {cite:futuh-buldan-maarif-1407}
+## یزید ابن المحلب کے ساتھ
+انہوں نے خراسان جاتے ہوئے یزید ابن المحلب کو تپ دق متعارف کروایا۔ یزید نے انہیں دھیستان میں اور پھر بحیرہ میں چھ ماہ تک محاصرے میں رکھا۔ محاصرہ ایک معاہدے پر ختم ہوا: ان کی حفاظت، جائیداد، اور ان کے خاندان کے تین سو افراد کے بدلے بہیرہ کی ہتھیاری کے بدلے۔ شریک [[event/yazid-jurjan-campaign|یزید کی گورگان کے خلاف مہم]] {cite:futuh-buldan-maarif-1407}.
 
-کتاب میں ابو عبیدہ معمر بن المثنیٰ کا یہ قول نقل ہوا ہے کہ صول قتل کر دیے گئے۔ {cite:futuh-buldan-maarif-1407}
+کتاب میں ابو عبیدہ معمر بن المثنی کا بھی حوالہ دیا گیا ہے کہ سلطان کو قتل کیا گیا {cite:futuh-buldan-maarif-1407}.

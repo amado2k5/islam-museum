@@ -2,9 +2,11 @@
 id: event/conquest-shaqif-578
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/conquest-shaqif-578.md}
 ---
-## خلاصہ
-سنہ 578 ہجری کے صفر میں مسلمانوں نے شقیف فتح کیا، جو «حبس جلدک» کے نام سے معروف ہے، اور یہ طبریہ کے علاقوں میں سے ہے۔ ابن الاثیر روایت کرتے ہیں کہ جب فرنگیوں کو صلاح الدین کے مصر سے شام کی طرف جانے کی خبر ملی تو وہ کرک میں جمع ہو گئے، اور شام کی طرف سے ان کے علاقے خالی ہو گئے۔ {cite:kamil-ibn-al-athir p.110}
+## جائزہ
+صفر 578 ہجری میں، مسلمانوں نے الشقیف، جسے حبس ہلدک کہا جاتا ہے اور طبریہ کے علاقے میں واقع ہے، پر قبضہ کیا۔ ابن الاثیر بیان کرتے ہیں کہ جب فرانکوں کو صلاح الدین کے مصر سے شام کی طرف مارچ کا علم ہوا تو وہ کرک میں جمع ہو گئے اور ان کی زمینیں شام کے ساتھ خالی کر دی گئیں۔ {cite:kamil-ibn-al-athir p.110}
 
-اس پر [[person/izz-al-din-farrukhshah|عز الدین فرخشاہ]] نے شام کے لشکر جمع کیے اور فرنگیوں کے علاقوں پر حملہ کیا، دبوریہ اور اس کے ارد گرد لوٹ مار کی، اور شقیف فتح کیا۔ مسلمانوں کو اس سے بڑی تکلیف پہنچ رہی تھی، اس لیے وہ خوش ہوئے، اور انہوں نے صلاح الدین کو خوشخبری بھیجی۔ {cite:kamil-ibn-al-athir p.111}
+## فتح
+[[person/izz-al-din-farrukhshah|عزالدین فرخششاہ]] اس نے شامی فوجوں کو جمع کیا اور فرانک علاقوں پر حملہ کیا، دبوریہ اور اس کے آس پاس کو لوٹا، اور الشقیف پر قبضہ کر لیا۔ مسلمانوں کو اس کی وجہ سے بھاری نقصان اٹھانا پڑا، اور وہ اس پر خوش ہوئے۔ اس نے صلاح الدین کو خوشخبری بھیجی۔ {cite:kamil-ibn-al-athir p.111}

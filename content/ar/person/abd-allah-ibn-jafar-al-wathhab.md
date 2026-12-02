@@ -1,11 +1,12 @@
 ---
 id: person/abd-allah-ibn-jafar-al-wathhab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-allah-ibn-jafar-al-wathhab.md}
 ---
-## موجز
-عبد الله بن جعفر المعروف بابن الوثاب؛ كان منتسباً إلى الطائع لله، فلما قُبض على الطائع وخُلع هرب وتنقل في البلاد، وصار إلى البطيحة وأقام عند مهذب الدولة ثم خرج. {cite:muntazam-ibn-al-jawzi j.7 p.206-207}
+## نظرة عامة
+عبد الله بن جعفر، المعروف باسم ابن الوثاب؛ كان مرتبطا بالطائي لله، وعندما تم القبض على الطائي وعزله فر متجولا في الأراضي حتى وصل إلى الباتيحة حيث أقام مع المذهذب الدولة قبل أن يمضي قدما. {cite:muntazam-ibn-al-jawzi j.7 p.206-207}
 
-## ادعاؤه الخلافة
-نفذ القادر من أحضره مقبوضاً عليه فحبس ثم هرب، فمضى إلى جيلان وادعى أنه هو الطائع لله، وذكر لهم علامات عرفها بحكم أنسه بدار الخلافة فقبلوه وعظموه، وزوجه ابن العباس أحد أمرائهم ابنته، وأقام له الدعوة في بلده وأطاعه أهل نواحٍ أخر وأدوا إليه العشر؛ ثم ورد قوم منهم إلى بغداد فانكشف لهم حاله فانصرف عنهم. {cite:muntazam-ibn-al-jawzi j.7 p.206-207}
+## المطالبة بالخلافة
+أعطى القادر المال لمن جلبه؛ سجنه، ثم هرب إلى جلان وادعى أنه الطائي للله بنفسه، مذكرا علامات عرفها من قربه من قصر الخلافة — قبلوه وكرمواه؛ زوج ابن العباس، أحد أمراءهم، ابنته، وأسس الدعوة في بلده، وأطيعه أهل المناطق الأخرى ودفعوا له العشور — حتى وصل مجموعة منهم إلى بغداد، وانكشفت علاقته، فتبحولوه. {cite:muntazam-ibn-al-jawzi j.7 p.206-207}

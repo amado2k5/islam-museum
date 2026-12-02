@@ -1,15 +1,17 @@
 ---
 id: person/marzuq-abu-al-khasib
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/marzuq-abu-al-khasib.md}
 ---
-## موجز
-مرزوق أبو الخصيب مولى خازم بن خزيمة، ونسب إليه قصر الخصيب بالكوفة. {cite:futuh-buldan-maarif-1407}
 
-## حيلة طبرستان
-تذكر بيانات المتحف أنه احتال للمنصور لفتح طبرستان، وفي ذلك [[event/marzuq-ispahbadh-ruse|حيلة مرزوق مع الأصبهبذ]]. ضربه الأميران وحلقا رأسه ولحيته، فادعى عند الأصبهبذ أنهما أساءا إليه وهرب إليه. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+ينسب إليه مرزق أبو الخسيب، زميل الخاظم بن الخزيمة، وقصر الخاسيب في الكوفة. {cite:futuh-buldan-maarif-1407}
 
-حتى وثق به الأصبهبذ، فدله على عورات العرب، واحتال للباب حتى فتح المسلمون المدينة. {cite:futuh-buldan-maarif-1407}
+## خدعة طبارستان
+تشير بيانات المتحف إلى أنه وضع خطة ضد فتح المنصور لطبرسة، وهي [[event/marzuq-ispahbadh-ruse|خدعة مرزق مع الإسفاباد]]. ضربه قائدان وحلقوا رأسه ولحيته، وادعى للإسباهباد أنهم ظلموا إليه، ففر إليه. {cite:futuh-buldan-maarif-1407}
 
-يحتاج إلى مصدر إضافي: رقم الصفحة، وتاريخ الحادثة.
+وثق به الإسباهباد، وقاده إلى نقاط ضعف العرب، وابتكر طريقا إلى البوابة حتى استولى المسلمون على المدينة. {cite:futuh-buldan-maarif-1407}
+
+رقم الصفحة وتاريخ الحدث يحتاجان إلى مصدر إضافي.

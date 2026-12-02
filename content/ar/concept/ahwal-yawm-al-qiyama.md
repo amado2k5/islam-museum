@@ -1,12 +1,13 @@
 ---
 id: concept/ahwal-yawm-al-qiyama
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ahwal-yawm-al-qiyama.md}
 ---
 
-## موجز
-الأهوال ما يعترض الخلائق يوم القيامة من الشدائد قبل استقرارهم على الحساب؛ سماها القرآن يوم الفزع ويوم الحسرة ويوم التلاق {cite:tafsir-ibn-kathir}.
+## نظرة عامة
+الرعب هو الصعوبات التي تواجه الخلق في اليوم الذي يسبق استقراره في الحساب؛ يسميه القرآن يوم الرعب، يوم الندم، ويوم اللقاء {cite:tafsir-ibn-kathir}.
 
 ## في النصوص
-ذكر القرآن مشاهد هول اليوم: تكوير الشمس وانتثار الكواكب وتسيير الجبال [[passage/quran-81-1|أول سورة التكوير]]، وانشقاق السماء بالغمام ونزول الملائكة [[passage/quran-25-25|آية انشقاق السماء]]، وسؤال المرضَى والصغار والكبار في موقف لا يُخفى {cite:tafsir-ibn-kathir}. وفي السنة أن الناس يحشرون حفاة عراة غرلاً وأن أول من يُكسى إبراهيم، وأن المؤمن يُعرق حتى يبلغ العرق ما شاء الله {cite:sahih-al-bukhari}.
+يصور القرآن أهوال اليوم: الشمس مطوية للأعلى، النجوم متناثرة، الجبال تتحرك [[passage/quran-81-1|افتتاح سورة التكوير]]، السماء انشقت بسحب وأنزلت الملائكة [[passage/quran-25-25|مقطع السماء المنفصل]] {cite:tafsir-ibn-kathir}. في السنة يجتمع الناس حفاة القدمين، عراة وغير مختونين، إبراهيم الأول يرتدي ملابس، والمؤمن يتعرق كما شاء الله {cite:sahih-al-bukhari}.

@@ -1,17 +1,18 @@
 ---
 id: person/habiba-bint-ubaydullah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/habiba-bint-ubaydullah.md}
 ---
 ## موجز
-ابنة عبيد الله بن جحش وأم حبيبة؛ بها كانت أمها تُكنى أم حبيبة، خرجت بها أمها من مكة ورجعت بها معها. {cite:ibn-hisham-saqqa 4/6}
+ابنة عبيدالله بن جهش وأم حبيبة؛ ومن والدتها منحتها كونية أم حبيبة. حملتها والدتها خارج مكة وأعادتها معها. {cite:ibn-hisham-saqqa 4/6}
 
 ## في فصل مهاجرة الحبشة
-ذكرها ابن إسحاق ابنةً لعبيد الله بن جحش، وقال إن بها كانت أم حبيبة بنت أبي سفيان تكنى. {cite:ibn-hisham-saqqa 4/6} وقال في سرد النساء إن أمها خرجت بها من مكة ورجعت بها معها. {cite:ibn-hisham-saqqa 4/10}
+يذكر ابن إسحاق ابنتها عبيد الله بن جحش، قائلا إن أم حبيبة بنت أبي سفيان أعطتها كونية منها. {cite:ibn-hisham-saqqa 4/6} في قائمة النساء يقول إن والدتها حملتها خارج مكة وأعادتها معها. {cite:ibn-hisham-saqqa 4/10}
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-umayya|بني أمية بن عبد شمس]] {cite:ibn-hisham-saqqa 4/6}
+تنتمي، حسب ابن إسحاق، إلى [[group/banu-umayya|بني أمية بن عبد شمس]] {cite:ibn-hisham-saqqa 4/6}
 
 ## ملاحظات المصدر والتمريض
-- لم تُعدّ في «أبنائهم بالحبشة» ⁦(ص11)⁩؛ والنص يقول إن أمها «خرجت بها من مكة»، فيُفهم أنها وُلدت قبل الخروج.
+- ولا تحتسب من بين "أطفالهم في الحبشة" ⁦(ص. 11)⁩; يقول النص إن والدتها "حملتها خارج مكة"، لذا يفهم أنها ولدت قبل المغادرة.

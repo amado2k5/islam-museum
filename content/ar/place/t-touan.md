@@ -1,11 +1,12 @@
 ---
 id: place/t-touan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/t-touan.md}
 ---
-## موجز
-تطوان موضع مسجل في الفهرس الألماني. ولم يظهر له ذكر في الجزأين الأولين من معجم البلدان لياقوت، فتقتصر هذه الصفحة على ما سجله فهرس المعهد الألماني للآثار.
+## نظرة عامة
+طيوان هو مكان مسجل في السجل الألماني. لم يظهر في أول مجلدين من كتاب يعقوب "جامع البلدان"، لذا تحافظ هذه الصفحة على ما يسجله iDAI.gazetteer.
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2770734 واسمه المفضل «Tatuan»، ويصنفه مكانًا آهلًا، وأبوه في التسلسل «Marokko» وهو وحدة إدارية. ومن أسمائه المسجلة «Tétouan» و«tiṭwān» والصورة بالحرف العربي «تطوان». ولا يسجل لهذا الموضع أي معرّف خارجي. {cite:idai-gazetteer 2770734}
+يدرج موقع iDAI.gazetteer هذا المكان تحت رقم 2770734 مع الاسم المفضل «تاتوان»، ويصنف كمكان مأهول؛ أما الاسم الأم في التسلسل الهرمي فهو «ماروكو» ⁦(وحدة إدارية)⁩. ومن بين أسمائها المسجلة «تتوان» و«تيتوان» والشكل العربي «تطوان». ولا يسجل أي معرفات خارجية لهذا الإدخال. {cite:idai-gazetteer 2770734}

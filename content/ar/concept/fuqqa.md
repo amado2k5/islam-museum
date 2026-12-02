@@ -1,26 +1,28 @@
 ---
 id: concept/fuqqa
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/fuqqa.md}
 ---
 
 ## الماهية
 معروف {cite:canon-ibn-sina-print-v1 p.637}
 
 ## الاختيار
-أصله المتخذ من خبز الحواري ونعنع وكرفس، فإنه ليس المتخذ من الخبز المطبوخ كالمتخذ من الخبز العجين الفطير {cite:canon-ibn-sina-print-v1 p.637}
+الأفضل هو ما يصنع من خبز الدقيق المكرر مع النعناع والكرفس، لأن ما يصنع من الخبز المخبوز ليس مثل ما يصنع من خبز العجين غير المخمر {cite:canon-ibn-sina-print-v1 p.637}
 
 ## الأفعال والخواص
-نفاخ يولد أخلاطا رديئة، رديء الغذاء، ومضرته بأعضاء الحيوان أنه بحيث إن نقع فيه العاج لينه فيسهل عليه العمل، والذي يتخذ من الخبز الحواري والكرفس والنعنع جيد الكيموس موافق جدا للمحرورين {cite:canon-ibn-sina-print-v1 p.637}
+إنه عاصف، يسبب أخلاط سيئة، وطعام سيء، وضرره لأعضاء الكائنات الحية يكون لدرجة أن العاج المنقوع فيه يلين ويصبح سهل الاستخدام؛ النوع المصنوع من الخبز المكرر والكرفس والنعناع له صلصة جيدة ويناسب أصحاب الغضب الحار. {cite:canon-ibn-sina-print-v1 p.637}
 
 ## آلات المفاصل
-يضر بالعصب جدا {cite:canon-ibn-sina-print-v1 p.637}
+إنه يضر العصب بشكل كبير {cite:canon-ibn-sina-print-v1 p.637}
 
 ## أعضاء الرأس
-يضر بحجب الدماغ {cite:canon-ibn-sina-print-v1 p.637}
+يضر بأغشية الدماغ {cite:canon-ibn-sina-print-v1 p.637}
 
 ## أعضاء الغذاء
-المتخذ منه من الحواري جيد للمعدة الحارة {cite:canon-ibn-sina-print-v1 p.637}
+النوع المصنوع من الخبز المكرر مفيد لحرارة المعدة {cite:canon-ibn-sina-print-v1 p.637}
 
 ## أعضاء النفض
-المتخذ بالشعير يدر البول ويضر بالكلى والمثانة {cite:canon-ibn-sina-print-v1 p.637}
+النوع المصنوع من الشعير يعزز البول ويضر الكلى والمثانة {cite:canon-ibn-sina-print-v1 p.637}

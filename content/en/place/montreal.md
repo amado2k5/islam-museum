@@ -1,11 +1,12 @@
 ---
 id: place/montreal
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/place/montreal.md}
 ---
-## Overview
+## Summary
 Montreal is a city in Canada. {cite:idai-gazetteer 2091730}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2091730 with the preferred name «Montreal / Quebec», classed as a populated place; its parent in the hierarchy is «Canada». Among the names it records are «Montreal» (English), «Montréal» (French) and «Mons Regius» (Latin). It links the place to GeoNames no. 6077243. {cite:idai-gazetteer 2091730}
+The iDAI.gazetteer index from the German Archaeological Institute lists this location with 2091730 number under its chosen name, "Montreal / Quebec," classifying it as a well-known place, with its origins in the administrative hierarchy as "Canada." Among its listed names are "Montreal" in English, "Montréal" in French, and "Mons Regius" in Latin. The site links it to the 6077243 in GeoNames. {cite:idai-gazetteer 2091730}

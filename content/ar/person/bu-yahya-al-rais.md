@@ -1,11 +1,12 @@
 ---
 id: person/bu-yahya-al-rais
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/bu-yahya-al-rais.md}
 ---
 ## موجز
-قائد باديس بإمرة حسن بن خير الدين، لُقب بحق سيد مضيق جبل طارق {cite:dawlat-uthmaniyya-salabi p. 247-251}.
+قائد باديس، بقيادة حسن بن خير الدين، يحمل بحق لقب سيد مضيق جبل طارق {cite:dawlat-uthmaniyya-salabi p. 247-251}.
 
-## سيد المضيق
-عينه حسن سنة ٩٦٥هـ/١٥٥٨م فخرب الساحل الأسباني من قرطاجنة إلى رأس سانت فنست؛ وذكر تقرير أسباني لفرانسوا دي ايبانيير أن له أربع سفن حربية في المضيق وسفينتين في باديس وثالثة قيد الصنع، فلم تستطع السفن العبور دون إذنه وعم الخوف سكان الساحل حتى عزله حسن أواخر ٩٧١هـ/١٥٦٣م {cite:dawlat-uthmaniyya-salabi p. 247-251}.
+## سيد المديك
+عينه حسن في عام 965 هجري/1558 ودمر السواحل الإسبانية من قرطاجنة إلى رأس سانت فنسنت؛ ذكر تقرير فرانسوا دي إيبانيير الإسباني أن أربع سفن حربية كانت في المضيق، واثنتان في باديس، وثالثة قيد الإنشاء. لم تستطع السفن المرور دون إذنه، وانتشرت المخاوف بين سكان الساحل؛ حتى قتله حسن في عام 971 هجري/1563 ميلادي. {cite:dawlat-uthmaniyya-salabi p. 247-251} حتى تم خلعه أخيرا من العرش.

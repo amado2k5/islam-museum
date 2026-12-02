@@ -1,11 +1,12 @@
 ---
 id: place/djerba
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/djerba.md}
 ---
 ## Overview
-Djerba is an island, the largest of North Africa, according to the Pleiades gazetteer. {cite:pleiades 344440}
+Djerba is an island, the largest in North Africa, according to the Pleiades geographical directory. {cite:pleiades 344440}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Meninx/Lotophagitis/Girba (island)» (Pleiades no. 344440), classed as an island, with a time span from 330 BCE to 2100 CE. Among the names it records are «Meninx» in Greek, «Djerba» in English and «Lotophagitis insula» in Latin. It notes that modern Djerba is the largest island of North Africa. {cite:pleiades 344440}
+Pléiades, the open geographic directory of ancient sites, lists this place under the name "Meninx/Lotophagitis/Girba (island)" (Pléiades no. 344440), classified as an island, with a period ranging from 330 BC to 2100 AD. Among the names he mentions are "Meninx" in Greek, "Djerba" in French, and "Lotophagitis insula" in Latin. It should be noted that Djerba is today the largest island in North Africa. {cite:pleiades 344440}

@@ -2,12 +2,13 @@
 id: event/mutah-return-to-medina
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mutah-return-to-medina.md}
 ---
-## خلاصہ
-جب [[event/battle-of-mutah|موتہ]] کا لشکر مدینہ کے قریب پہنچا تو نبی کریم اور مسلمان اس کے استقبال کو نکلے، اور بچے دوڑتے ہوئے آئے۔ جعفر کے بیٹے کو طلب کیا گیا تو عبد اللہ کو لایا گیا، آپ نے انھیں اپنے سامنے اٹھا لیا۔ {cite:ibn-hisham-saqqa}
+## جائزہ
+جب فوج [[event/battle-of-mutah|مناسب]] وہ مدینہ کے قریب گیا، نبی اور مسلمان اس کے استقبال کے لیے باہر نکلے، اور بچے دوڑنے لگے۔ اس نے ابن جعفر سے ملنے کی درخواست کی، تو اس نے عبداللہ کو لے کر اپنے پاس لے آیا۔ {cite:ibn-hisham-saqqa}
 
-## نبی کریم کا قول
-کچھ لوگ لشکر پر مٹی ڈال رہے تھے اور چیخ رہے تھے «اے بھگوڑو!»۔ نبی کریم نے جواب دیا: «یہ بھگوڑے نہیں، بلکہ انشاء اللہ پلٹ کر حملہ کرنے والے ہیں۔» {cite:ibn-hisham-saqqa}
+## نبی کے الفاظ
+کچھ لوگوں نے فوج پر مٹی پھینکی اور پکارا، "تم جو بھاگ رہے ہو!" نبی نے جواب دیا، "وہ دشمن نہیں بلکہ وہ ہیں جو خدا کی مرضی سے دوبارہ لڑائی شروع کریں گے۔" {cite:ibn-hisham-saqqa}
 
-[[person/salama-ibn-hisham|سلمہ بن ہشام]] رسوائی کے خوف سے اپنے گھر میں ہی رہے۔ {cite:ibn-hisham-saqqa}
+[[person/salama-ibn-hisham|سلامہ بن ہشام]] وہ گھر پر رہا، شکست کے خوف میں۔ {cite:ibn-hisham-saqqa}

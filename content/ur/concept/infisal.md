@@ -2,11 +2,28 @@
 id: concept/infisal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/infisal.md}
 ---
 ## تعریف
-انفصال لغت میں کٹ جانا ہے، اور اتصال کی ضد ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3536}
+علیحدگی منقطع ہونے کی زبان ہے، جو علیحدگی کی اطاعت کرتی ہے اور تعلق کے بالکل برعکس ہوتی ہے، اور یہ ظاہری اور پوشیدہ دونوں ہو سکتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3536}
 
-## حکم
-- جدا شدہ اعضاء: میت کے جدا شدہ اعضاء کو بعض فقہاء غسل دے کر نماز پڑھ کر دفن کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3536}
-- سقط: زندہ پیدا ہو کر مر جائے تو بڑے کی طرح، اور مردہ پیدا ہو تو نماز نہیں بلکہ دفن کیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3537}
+## متعلقہ اصطلاحات
+- البینونہ: جس کا مطلب علیحدگی ہے، اور یہ عام طور پر غیر قابل واپسی طلاق میں استعمال ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3536}
+
+## الگ الگ حصے
+- جو چیزیں علیحدگی سے پہلے دیکھنا منع ہے، وہ بعد میں بھی منع ہیں، جیسے کہ نجی حصوں کے حصے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3536}
+- عورت کا ایک مرد کے ساتھ جنسی تعلق مقررہ سزا نہیں ہوتا، چاہے یہ عمل ممنوع ہی کیوں نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3536}
+- جو کچھ مرحوم کے حصوں سے الگ ہوتا ہے اسے دھویا جاتا ہے، اس پر نماز پڑھی جاتی ہے اور دفن کیا جاتا ہے، جیسا کہ بعض فقہاء کہتے ہیں، اور انہوں نے صحابہ سے منتقل ہونے والی باتوں کا حوالہ دیا ہے۔ ابو حنیفہ اور مالک نے فرمایا: اگر جسم کا زیادہ تر حصہ مل جائے تو اس پر نماز جنازہ ادا کی جاتی ہے؛ ورنہ نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3536}
+- شافعی سفارش کرتے ہیں کہ جو چیزیں زندہ سے جدا کی گئی ہوں جیسے ہاتھ، ناخن اور بال انہیں لپیٹ کر دفن کیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3536}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3537}
+
+## جنین اور لڑکے کی علیحدگی
+- اگر زندہ رہتے ہوئے اسقاط حمل ہو جائے اور پھر فوت ہو جائے، تو نام رکھنے، وراثت، اور جرائم جیسے نہانا، دعا کرنا، اور تدفین میں اسے بالغ سمجھا جاتا ہے۔ کچھ مالکیوں نے ساتویں دن سے پہلے نام رکھنے میں استثنا دیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3537}
+- اگر مرحوم کو مرحوم سے جدا کیا جائے تو اس پر نماز جنازہ ادا نہیں کی جاتی اور اسے دفن کیا جانا چاہیے۔ دھونے اور لپیٹنے میں فرق ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3537}
+- مرحوم شخص فقہاء کے اتفاق رائے سے وراثت نہیں پاتا۔ حنفیوں کے مطابق، جو شخص گناہ کے اعمال سے جدا ہوتا ہے وہ گناہ کے حکم ⁦(گناہ گار کے عمل)⁩ سے وارث ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3537}
+
+## شریک حیات کی علیحدگی
+یہ تین اقسام میں سے ایک ہو سکتی ہے: منسوخی یا منسوخی، طلاق، یا موت۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3537}
+
+## استثنا میں علیحدگی
+مستثنیٰ اور مستثنیٰ کی طویل مدت کے لیے علیحدگی اعتراف میں، اور حلف استثناء کو کالعدم قرار دیتا ہے۔ یہ بھی کہا جاتا ہے کہ یہ اس وقت تک معتبر ہے جب تک اسمبلی برقرار ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3537}

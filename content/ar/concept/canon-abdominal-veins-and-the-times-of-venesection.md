@@ -1,14 +1,15 @@
 ---
 id: concept/canon-abdominal-veins-and-the-times-of-venesection
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-abdominal-veins-and-the-times-of-venesection.md}
 ---
 ## موجز
-يذكر ابن سينا عرقين على البطن أحدهما على الكبد والآخر على الطحال، ثم يقسم أوقات الفصد وقتين، وقت اختيار وقت ضرورة {cite:canon-ibn-sina-print-v1 pp.298-299}.
+ابن سينا يذكر وعاءين على البطن، واحد فوق الكبد والآخر فوق الطحال، ثم يقسم أوقات الاستئصال إلى اثنين، وقت الاختيار ووقت الضرورة {cite:canon-ibn-sina-print-v1 pp.298-299}.
 
-## عرقا البطن
-ومن العروق التي تفصد في البدن عرقان على البطن: أحدهما موضوع على الكبد والآخر موضوع على الطحال، ويفصد الأيمن في الاستسقاء والأيسر في علل الطحال {cite:canon-ibn-sina-print-v1 p.298}.
+## الوعاتان في البطن
+من بين الأوعية المفتوحة في الجسم يوجد اثنان على البطن، واحد فوق الكبد والآخر فوق الطحال; الأيمن مفتوح في حالة التسخر، واليسرى في أمراض الطحال {cite:canon-ibn-sina-print-v1 p.298}.
 
-## وقت الاختيار ووقت الضرورة
-واعلم أن الفصد له وقتان: وقت اختيار ووقت ضرورة. فالوقت المختار فيه ضحوة النهار بعد تمام الهضم والنفض، وأما وقت الاضطرار فهو الوقت الموجب الذي لا يسوغ تأخيره ولا يلتفت فيه إلى سبب مانع {cite:canon-ibn-sina-print-v1 pp.298-299}.
+## زمن الاختيار ووقت الضرورة
+اعلم أن للاستئصال الوريدية وقتان، وقت اختيار ووقت ضرورة. الوقت المختار هو منتصف الصباح بعد اكتمال الهضم والإخلاء، بينما وقت الإكراه هو الوقت الذي يجعله مستحقا، ولا يمكن تأجيله ولا يعير فيه أي اعتبار لسبب مانع {cite:canon-ibn-sina-print-v1 pp.298-299}.

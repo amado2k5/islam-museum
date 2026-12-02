@@ -1,15 +1,16 @@
 ---
 id: concept/dhaqn-fiqh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/dhaqn-fiqh.md}
 ---
 ## موجز
-الذقن في اللغة مجتمع اللحيين من أسفلهما، ويطلق على الوجه كله. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8422}
-الذقن من الوجه فيجب غسله في الوضوء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8423}
+في المفردات، يشير مصطلح "ذقن" إلى مفصل عظمي الفك السفلي الذي تنمو عليه الأسنان السفلية؛ يستخدم للإشارة إلى كامل الوجه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8422}
+الذقن جزء من الوجه ويجب غسله أثناء الطقوس. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8423}
 
 ## غسل اللحية
-إن كانت اللحية خفيفة وجب غسل البشرة تحتها، وإن كانت كثيفة وجب غسل ظاهرها دون باطنها لعسر إيصال الماء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8423} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}
+إذا كانت اللحية رقيقة، يجب غسل الجلد تحتها؛ وإذا كانت كثيفة، يجب غسل شعيرات السطح ولكن لا تغسل الجلد تحتها، لأن الماء لا يصل إليها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8423} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}
 
-## دية اللحيين
-يوجب الشافعية والحنابلة دية كاملة في اللحيين إن قلعا معا، ونصف الدية في أحدهما، وتجب دية الأسنان معهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}
+## عظم الفك
+يحدد الشافعيون والحنبليون ديا كاملة إذا تم خلع الفكين، ونصف ديا إذا تم خلع واحد فقط؛ الأسنان التي تتكون منها تحمل ديا خاصة بها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}

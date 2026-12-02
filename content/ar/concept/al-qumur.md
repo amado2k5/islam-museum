@@ -1,10 +1,12 @@
 ---
 id: concept/al-qumur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/al-qumur.md}
 ---
-## في حدوثه
-القمور قد يحدث من الضوء الغالب والبياض الغالب كما يغلب إذا أديم النظر في الثلج، فلا يرى الأشياء أو يراها من قريب ولا يراها من بعيد لضعف الروح، وإذا نظر إلى الألوان تخيل أن عليها بياضاً {cite:canon-ibn-sina-print-v2 p.216}
+## كيف يحدث ذلك
+وفقا للقانون، يمكن أن ينشأ القمور من ضوء سائد وبيض، كما عندما يحدق المرء في الثلج لفترة طويلة. لم يعد المرء يرى الأشياء، أو يراها عن قرب وليس من بعيد، بسبب ضعف العقل؛ الألوان تبدو مغطاة بالأبيض. {cite:canon-ibn-sina-print-v2 p.216}
 ## معالجته
-يؤمر بإدامة النظر في الألوان الخضر والاسمانجونية وتعليق الألوان السود أمام البصر، وقد يكمد ويكتحل وقد تفتح العين على بخار وقد تكمد بما يعرف من ذلك ⁦(أسماء الأدوية والأبخرة والكمادات والكحل لا تحمل)⁩ {cite:canon-ibn-sina-print-v2 p.216}
+يوصي المؤلف بإبقاء النظرة مثبتة على الألوان الخضراء والزرقاء وتعليق الأشياء السوداء أمام العين. كما يذكر التحفيز وقطرات العين للعين، أو فتح العين على البخار، أو التحفيز بوسائل معروفة ⁦(أسماء العلاجات، والأبخرة، والاستفزازات، وقطرات العين غير متوفرة)⁩. {cite:canon-ibn-sina-print-v2 p.216}

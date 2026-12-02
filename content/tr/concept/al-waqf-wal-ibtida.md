@@ -2,11 +2,15 @@
 id: concept/al-waqf-wal-ibtida
 lang: tr
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/al-waqf-wal-ibtida.md}
 ---
 
-Cezeriyye der: «harflerin tecvidi üzerine duraklamaları ve başlamaları bilmek gerekir» — vakıf, nefes almak veya anlamı ayırmak için kelimenin sonunda sesin kesilmesi; ibtidâ ise vakıftan sonra okumaya başlanan yerdir {cite:ar-wikisource}.
+## Kapı
+İbn el-Cezari şöyle demiştir: "Harfleri mükemmelleştirdikten sonra, duraklama ve başlangıcı bilmelisin." Duraklama, okuyucunun bir kelimenin sonunda sesi durdurup nefes almak veya anlamı netleştirmek için duraklatmasıdır. Başlangıç, duraklamadan sonra okunmanın devam ettiği zamandır {cite:ar-wikisource}.
 
-Metin vakfı üç dereceye ayırır: tâmm — sonrasına bağlılığı olmayan; kâfî — lafzen bağlı anlamca bağlı olmayan; hasen — anlamca bağlı ama durması caiz olan; sonra kabîh — anlamı tamamlanmamış olup ancak mecburiyetle durulan ve öncesinden başlanan. Ve bitirir: «Kur'an'da vacip vakıf yoktur, haram da yoktur — sebebi olanlar hariç» {cite:ar-wikisource}.
+## Vakıf Bölümleri
+Şair, tamamlanmadıktan sonra bağışı üç seviyeye ayırdı: tamamlanmış, yani sonrasında olana bağlı olmayan; yeterli, anlamsal değil, sözlü bağlılık içeren; ruhsal bir bağlılık içeren ve duraklatılabilir; ve sonra anlam olarak tam olmayan ve ancak zorlandığında duraksatılan ve ondan önce başlayan çirkin olan. Son olarak, "Kur'an'da zorunlu veya yasak bir bağlayıcı yoktur, sadece bir nedeni olan şey vardır." {cite:ar-wikisource}.
 
-Gelenek mushaflarında vakıf işaretleri vardır — vacip durak mîmi, durmama lâmı, caiz cîmi, kala, sıla ve üç nokta — ayrıntıları matbaalara göre değişir; bunlar bağlayıcı metin değil nüsha geleneğidir ve son söz âlimlerin açıklamalarınındır {cite:ar-wikisource}.
+## Kur'an'da Durma Belirtileri
+Taklit Kur'anları, duraklama noktalarına gerekli duraklama meemi, durdurulamazın lamı, jim, izin verilen jim ve üç nokta gibi semboller yerleştirmiştir. Detayları matbaaya göre değişir; bu metin kopya temelli bir gelenektir, kesin bir metin değildir ve son söz alimlerin pozisyonları açıklamasıdır. {cite:ar-wikisource}.

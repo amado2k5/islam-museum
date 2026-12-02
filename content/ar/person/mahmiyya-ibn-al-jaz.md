@@ -1,17 +1,18 @@
 ---
 id: person/mahmiyya-ibn-al-jaz
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/mahmiyya-ibn-al-jaz.md}
 ---
 ## موجز
-صحابي من زبيد حليف بني سهم، هاجر إلى الحبشة وقدم في السفينتين، وجعله النبي على خمس المسلمين. {cite:ibn-hisham-saqqa 4/5}
+رفيق زبيد، حليف بني سحم؛ هاجر إلى الحبشة، وجاء بسفينتين، ووضعه النبي على الخامسة للمسلمين. {cite:ibn-hisham-saqqa 4/5}
 
 ## في فصل مهاجرة الحبشة
-ذكره ابن إسحاق من بني سهم، ووصفه بأنه «حليف لهم من بني زبيد»، وقال إن النبي جعله على خمس المسلمين. {cite:ibn-hisham-saqqa 4/5} وأشار هامش المحققين إلى أن ضبط اسم أبيه يُروى بتشديد الزاي بلا همز، وأن الصواب فيه الهمز، وكذا قيّده الدارقطني ⁦(ص5)⁩.
+يسميه ابن إسحاق من بني سحم، واصفا إياه بأنه "حليف لهم من بني زبيد"، ويقول إن النبي وضعه على الخامس للمسلمين. {cite:ibn-hisham-saqqa 4/5} تشير ملاحظة المحررين إلى أن اسم والده مرتبط بكلمة زي مزدوجة بدون حمزة، والشكل الصحيح يحتوي على الحمزة، كما حددها الدراقتني ⁦(ص. 5)⁩.
 
 ## القبيلة
-ينتسب بحسب ابن إسحاق إلى [[group/banu-sahm|بني سهم]] {cite:ibn-hisham-saqqa 4/5}
+ينتمي، حسب ابن إسحاق، إلى [[group/banu-sahm|بنو سهم]] {cite:ibn-hisham-saqqa 4/5}
 
 ## ملاحظات المصدر والتمريض
-- ضبط «الجزء»: يُروى بتشديد الزاي بلا همز والصواب بالهمز عند الدارقطني ⁦(هامش المحققين ص5)⁩.
+- قراءة "الجزاء": مرتبطة بالزئي المزدوج بدون حمزة؛ الصيغة الصحيحة هي حمزة على الدرقتني ⁦(ملاحظة المحررين ص. 5)⁩.

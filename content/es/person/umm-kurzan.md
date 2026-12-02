@@ -2,16 +2,16 @@
 id: person/umm-kurzan
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/umm-kurzan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/umm-kurzan.md}
 ---
 ## Visión general
-Umm Kurzan, una mujer de Bajila {cite:futuh-buldan-maarif-1407}.
+Um Kurzan, una mujer de Bajila {cite:futuh-buldan-maarif-1407}.
 
-## El barrio de al-Sawad
-Al-Baladhuri relata que su gente devolvió una cuarta parte de al-Sawad. Ella le dijo a Jarir que su padre había muerto y que su parte estaba fijada en al-Sawad, y que ella no se sometería {cite:futuh-buldan-maarif-1407}.
+## El distrito de al-Sawad
+al-Baladhuri informa que su pueblo entregó una cuarta parte de al-Sawad. Le dijo a Jarir que su padre había muerto y que su parte estaba fijada en al-Sawad, y que no se sometería {cite:futuh-buldan-maarif-1407}.
 
-Jarir le dijo que su pueblo había aceptado. Ella dijo: «No me convertiré al Islam hasta que me lleves en una dócil camella con un manto rojo y llenes mis manos de oro». Él lo hizo {cite:futuh-buldan-maarif-1407}.
+Jarir le dijo que su pueblo había aceptado. Ella dijo: "No me haré musulmana hasta que me lleves en un camello dócil con una capa roja encima, y no llenes mis manos de oro." Lo hizo {cite:futuh-buldan-maarif-1407}.
 
 ## Notas para investigadores
-- La página del libro no se indica en los datos. La entrada necesita una fuente adicional.
+- La página del libro no aparece indicada en los datos. La entrada requiere una fuente adicional.

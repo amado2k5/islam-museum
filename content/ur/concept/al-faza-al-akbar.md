@@ -2,11 +2,11 @@
 id: concept/al-faza-al-akbar
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/al-faza-al-akbar.md}
 ---
+## جائزہ
+"سب سے بڑا دہشت" سورۃ الانبیہ سے قرآنی محاورہ ہے۔ آیت میں کہا گیا ہے کہ یہ ان پر نہیں آئے گا اور فرشتے انہیں اس دن کے اعلان کے ساتھ قبول کریں گے جو ان سے وعدہ کیا گیا ہے ⁦([[passage/quran-21-103|سب سے بڑی دہشت کی آیت]])⁩ {cite:tafsir-ibn-kathir}.
 
-## خلاصہ
-الفزع الأكبر سورۃ انبیاء کا قرآنی لفظ ہے: نیکوں کا بڑی گھبراہٹ سے محفوظ رہنا اور فرشتوں کا خوشخبری کے ساتھ استقبال کے بارے میں [[passage/quran-21-103|الفزع الأكبر کی آیت]] {cite:tafsir-ibn-kathir}۔
-
-## تفسیر میں
-مفسرین اس کی تعیین میں مختلف ہیں — دن کی بڑی ہولناکی، خود پھونک، یا حشر کی عمومی ہول — اور اس پر متفق کہ جن کے لیے اللہ کی بھلائی پہلے سے ثابت ہے وہ اس سے غمگین نہ ہوں گے {cite:tafsir-ibn-kathir} {cite:mufhim-qurtubi-v7} {cite:tafsir-tabari-shakir-v16}۔
+## تشریح میں
+مفسرین اس بات پر مختلف ہیں کہ اس کا مطلب کیا ہے: اس دور کا سب سے بڑا خوف، خود روح، یا عمومی طور پر جمع ہونے کا خوف۔ وہ اس بات پر متفق ہیں کہ یہ ان لوگوں پر اثر انداز نہیں ہوتا جن کا خدا نے بہترین وعدہ کیا تھا {cite:tafsir-ibn-kathir} {cite:mufhim-qurtubi-v7} {cite:tafsir-tabari-shakir-v16}.

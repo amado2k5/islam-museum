@@ -2,22 +2,22 @@
 id: concept/haith
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/haith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/haith.md}
 ---
 
-## Ringkasan
+## Ikhtisar
 
-Tembok dan ensiklopedia membahas aturan tembok bersama dan hak untuk menempatkan kayu di atasnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
+Heath adalah tembok, dan ensiklopedia membahas aturan dinding bersama serta pemasangan balok di atasnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
 
-## Tembok bersama dan memaksa pasangan
+## Tembok Bersama dan Tugas Mitra
 
-Mitra terpaksa berkontribusi pada pembangunan dinding bersama jika runtuh, jika fondasinya tidak dapat dibagi sesuai dengan keran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
+Ketika dinding bersama runtuh, keran melihat bahwa mitra lain mungkin terpaksa ikut serta dalam rekonstruksinya, karena fondasi tidak dapat dipisahkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
 
-## Meletakkan kayu di dinding tetangga
+## Memasang balok di dinding tetangga
 
-Hanbal dan Shafi'i tua berpendapat bahwa tetangga dipaksa membiarkan tetangganya menancapkan kayu ke dindingnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
+Hanbaliyyin dan pandangan lama Shafi'i berpendapat bahwa tetangga mungkin dipaksa mengizinkan tetangganya menempatkan balok di dindingnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
 
-## Pembongkaran Tembok
+## Pembongkaran
 
-Jika ada kekhawatiran bahwa tembok bersama akan runtuh, maka harus dihancurkan, dan mitra mengambil kembali bagian lainnya darinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}
+Ketika ada ketakutan akan runtuhnya tembok bersama, tembok itu harus diruntuhkan, dan pasangan yang jatuh dapat mengambil bagiannya dari yang lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}

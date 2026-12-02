@@ -2,13 +2,13 @@
 id: place/madinat-al-fil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/madinat-al-fil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/madinat-al-fil.md}
 ---
-## Özet
-Fil şehri, kaynağa göre Harezm'in en zorlu şehridir. Kaynak, Ali ibn Mücahid'in Semerkant olduğunu söylediğini aktarır. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Kaynağa göre, Fil Şehri Harezm'in en sağlam şehridir. Kaynağa göre, Harezm'in şehri Ali ibn Mücahid'i alıntılamaktadır; o da buranın Semerkant olduğunu iddia etmektedir. {cite:futuh-buldan-maarif-1407}
 
 ## Al-Fath
-Kaynak, Umeyye ibn Abdullah ibn Halid bin Asid'in burayı ele geçirdiğini, ancak geri döndüklerini belirtir. Yezid bin el-Muhallab almak istedi ama başaramadı, bu yüzden Qutaybah bin Müslim ele geçirdi. Kaynak bu konuda Ka'b al-Ashthari'yi de aktarıyor. {cite:futuh-buldan-maarif-1407}
+Kaynak, Umayyah ibn Abdullah ibn Khalid ibn 'Said'in yağmaladığını ancak sakinlerinin anlaşmaya karşı geldiğini belirtir. Yazid ibn al-Mahal burayı ele geçirmeye çalıştı ancak başaramadı; sonunda Qutaybah ibn Muslim ele geçirdi. Kaynak bu konuda Ka'b al-Ash'ari'yi kaynak olarak belirtir. {cite:futuh-buldan-maarif-1407}
 
-Tarihler maddi verilerde belirtilmemiştir. Ek bir kaynak gereklidir.
+Tarihler makale verilerinde belirtilmemiştir. Ek kaynak gereklidir.

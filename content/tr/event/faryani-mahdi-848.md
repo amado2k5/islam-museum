@@ -2,12 +2,13 @@
 id: event/faryani-mahdi-848
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/faryani-mahdi-848.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/faryani-mahdi-848.md}
 ---
+## Friani kendisini Mehdi olarak tanıtıyor
+848 Hicri yılında, Şeyh Şemseddin Muhammed bin Ahmed al-Faryani el-Mağribi, kutsal topraklarda yüksek ve zorlu dağlar olan Cebel-Hamidah'a gitti; burası sadece bir adamın geçtiği yüksek ve zorlu dağlardır ve en yüksek zirvesinde tarlalar, kaynaklar ve bağlarla dolu düz bir ovadır. Burada bazı büyük güçlü uluslar yaşardı ve sığınanlar Sultan ve ordusuyla savaşsalar bile barış içinde yaşarlardı. El-Faryani orada yerleşti ve kendisinin Mehdi olduğunu iddia etti; sözü orada değiş tokuş edildi. {cite:shadharat-dhahab p. 261-262}۔
 
-## Mahdi Friani Takımı
+Kahire'ye geldi ve el-Maqrizi'nin evini sık sık ziyaret etti, Adna köylerinde ve kırsalda dolaştı, vaatlerde bulundu ve insanlara hatırlattı. Birçok eski tarihi ve gazeteyi ezberledi ve Peygamberlik hadislerini ve rivayetçilerini bildiğini iddia etti. Maliki okulundan ayrıldı ve Şafii okulunu takip ettiğini, Nablus'un yargıcı olduğunu iddia etti, ta ki ortaya çıkarılanları açıklayana kadar.
 
-848 Hicri yılında, Şeyh Şemseddin Muhammed bin Ahmed el-Faryani el-Mağribi, kutsal topraklardaki Hamida Dağları'na yöneldi; bu dağlar yüksek, tırmanması zordur ve birden fazla yolu barındıramayan bir yol yoktur. En yüksek dağ, ekilen topraklar, kaynaklar, bağlar ve sığınacak son derece güçlü ve dirençli insanlarla dolu bir ovadır; padişah onlarla savaşsa bile, o onsuz da sığınabilir. El-Faryani onlarla kaldı ve Kendisinin Mehdi olduğunu iddia etti, ancak el-Kahtani olduğu söylenir ve işleri orada tartışılmıştır. Kahire'ye gelir, sık sık el-Maqrizi'yi ziyaret eder, düzenli olarak alt bölge köylerine gider, randevular yapar ve insanları hatırlatır. Geçmişteki birçok tarihi ve haberi hatırladı, Peygamber hadisleri ve rivayetçilerini bildiğini iddia etti, Malik'in okulundan saparak Şafii mezhebinin takipçisi oldu ve kendisinden görünenler ortaya çıkana kadar Nablus'un hakimi olarak görev yaptı {cite:shadharat-dhahab p. 261-262}.
-
-Bu çağrı, Memlük devleti arasında Mahdi'yi beklemekle ilgili tartışmayı yansıtıyordu: adam, tarikatlar arasında gidip gelen bir yargıç ve tarihleri ezberleyen bir vaizdi, ardından Filistin ormanlarında iddiasını duyuruyordu.
+## Açıklama
+Bu iddia, Memlük devletinin kenarlarında beklenen bir Mehdi biçiminde var olanı ifade eder: adam bir yargıçtı ve Filistin ormanları üzerindeki iddiasını açıklamadan önce tarihleri hatırlayan saygın bir geç gelendi.

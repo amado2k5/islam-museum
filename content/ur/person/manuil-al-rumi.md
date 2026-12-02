@@ -2,11 +2,14 @@
 id: person/manuil-al-rumi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/manuil-al-rumi.md}
 ---
-## خلاصہ
-منویل رومی ایک خواجہ سرا تھا جسے قسطنطین بن ہرقل نے تین سو کشتیوں میں جنگجوؤں کے ساتھ بھیجا۔ وہ سنہ 25ھ، اور کہا گیا ہے سنہ 23ھ میں، [[place/alexandria|اسکندریہ]] میں داخل ہوا اور وہاں کے مسلمان مرابطین کو قتل کیا، سوائے ان کے جو بھاگ کر بچ گئے۔ {cite:futuh-buldan-maarif-1407 p.310}
 
-[[person/amr-ibn-al-as|عمرو بن عاص]] پندرہ ہزار کے لشکر کے ساتھ ان کی طرف بڑھے اور انہیں شکست دے کر اسکندریہ تک پیچھے دھکیل دیا۔ وہ شہر میں قلعہ بند ہو گئے اور انہوں نے عرادات نصب کیں، تو عمرو نے منجنیقیں لگائیں یہاں تک کہ اس کی دیواریں ٹوٹ گئیں، پھر وہ تلوار کے ساتھ شہر میں داخل ہوئے اور منویل کو قتل کر دیا۔ {cite:futuh-buldan-maarif-1407 p.310}
+## جائزہ
+مانوئل رومن، ایک خصرا جو قسطنطین کے بیٹے ہراکلیئس نے تین سو جہازوں کے ساتھ بھیجا تھا۔ وہ داخل ہوا [[place/alexandria|الیگزینڈریا]] سن 25 ہجری میں، اور کہا جاتا ہے کہ 23 ہجری میں، جو اسلامی گڑھ سے تھے وہ مارے گئے، سوائے ان کے جو فرار ہو کر فرار ہوئے۔ {cite:futuh-buldan-maarif-1407 p.310}
 
-دیکھیے [[event/roman-recapture-of-alexandria|اسکندریہ کا رومیوں کے ہاتھوں دوبارہ قبضہ]]۔
+## عمر کا جواب
+[[person/amr-ibn-al-as|عمرو ابن العاص]] اس نے پندرہ ہزار آدمیوں کے ساتھ اس کے خلاف مارچ کیا اور انہیں اسکندریہ تک شکست دی۔ انہوں نے وہاں پناہ لی اور ایک منجنیق نصب کیا، اور عمر نے محاصرے کی مشینیں نصب کیں یہاں تک کہ اس کی دیواریں فتح کر لیں۔ پھر وہ تلوار لے کر اس میں داخل ہوا اور مانوئل کو مار ڈالا۔ {cite:futuh-buldan-maarif-1407 p.310}
+
+دیکھیں [[event/roman-recapture-of-alexandria|اسکندریہ کی رومی بحالی]].

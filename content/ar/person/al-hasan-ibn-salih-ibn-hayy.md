@@ -1,15 +1,15 @@
 ---
 id: person/al-hasan-ibn-salih-ibn-hayy
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-hasan-ibn-salih-ibn-hayy.md}
 ---
-## موجز
-الحسن بن صالح بن حي فقيه ومتكلم، يعدّه ابن النديم من كبار الشيعة الزيدية وعلمائهم. {cite:fihrist-ibn-al-nadim p.253}
+## نظرة عامة
+الحسن بن صالح بن حي، فقيه ولاهوتي، يعتبره ابن النديم من كبار الشيعة الزيدية وعلمائهم. {cite:fihrist-ibn-al-nadim p.253}
 
 ## حياته
-ولد سنة 100هـ ومات متخفياً سنة 167هـ في رواية الشيرازي، وقيل سنة 168هـ. وهذا الخلاف مسجّل في بيانات المتحف على أن الوفاة موضع خلاف. {cite:tabaqat-fuqaha-abbas-1981} ويذكر ابن النديم أن وفاته سنة 168هـ. {cite:fihrist-ibn-al-nadim p.253}
+ولد في عام 100 ه وتوفي مختبئا في عام 167 ه حسب تقرير الشيرازي، رغم أنه يقال إنه كان 168 ه. تم تسجيل هذا الخلاف في بيانات المتحف، مع وضع تاريخ الوفاة على أنه محل نزاع. {cite:tabaqat-fuqaha-abbas-1981} يقول ابن النديم إن وفاته كانت في عام 168 ه. {cite:fihrist-ibn-al-nadim p.253}
 
-## مؤلفاته وأسرته
-له كتاب التوحيد، وكتاب إمامة ولد علي من فاطمة، وكتاب الجامع في الفقه. وله أخوان على مذهبه، هما علي بن صالح وصالح بن صالح، وكان علي متكلماً. {cite:fihrist-ibn-al-nadim p.253}
-
+## أعماله وعائلته
+كتب كتاب "التوحيد"، وهو كتاب عن إماة نسل علي من خلال فاطمة، وكتاب "الجامعي في الفقه". كان لديه أخوان يشاركان مدرسته، علي بن صالح وصالح بن صالح، وكان علي عالم دين. {cite:fihrist-ibn-al-nadim p.253}

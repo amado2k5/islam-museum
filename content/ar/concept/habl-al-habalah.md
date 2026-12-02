@@ -1,22 +1,23 @@
 ---
 id: concept/habl-al-habalah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/habl-al-habalah.md}
 ---
 
 ## موجز
 
-حبل الحبلة ولد الجنين الذي في بطن الناقة في اللغة، ونتاج النتاج في الاصطلاح. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+حبل الحبالة، في المعجم، هو الطفل في رحم جملة، وفي المعنى الفني هو نسل الذرية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
 
-## معناه
+## المعنى
 
-حبل الحبلة: الحبل مصدر حبلت المرأة، ويقال لكل بهيمة تلد إذا حملت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+هابل هو الاسم اللفظي لحيوان أنثوي يحمل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
 
-## حكم بيعه
+## حكم البيع
 
-اتفق الفقهاء على أن بيع حبل الحبلة حرام والعقد باطل، لحديث ابن عمر في النهي عنه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790}
+يتفق الفقهاء على أن بيع حبل الحبالا محرم والعقد لاغ، وفقا لحديث ابن عمر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790}
 
-## المعنى المنهي عنه
+## ما هو المحظور
 
-اختلف الفقهاء في المعنى المنهي عنه. فذهب الحنفية والشافعية في قول إلى أنه بيع ما سيحمله الحمل بعد أن يولد، لأنه بيع معدوم غير مقدور على تسليمه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790} وقال المالكية والشافعية إنه بيع الجزور بثمن مؤجل إلى أن تنتج الناقة، وسبب النهي أنه بيع إلى أجل مجهول. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790}
+يختلف الفقهاء حول المعنى المحرم. فالحنفيين، وأحد الرأي الشافعي، يفهمونه على أنه بيع ما سيحمله الصغار بعد ولادته، وهو سلعة مجهولة لا يمكن تسليمها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790} فقرأ المالكي والشافعيون ذلك على أنه بيع جمل بسعر مؤجل حتى تلد جمل أنثى وتلد الجمل التالية في رحمها أيضا، وهو بيع لمبلغ غير معروف. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790}

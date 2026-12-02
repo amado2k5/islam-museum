@@ -2,12 +2,12 @@
 id: event/ibn-rajab-teaching-775
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibn-rajab-teaching-775.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/ibn-rajab-teaching-775.md}
 ---
 
-## Ringkasan
-Ibn Rajab belajar di [[place/damascus|Damaskus]] di sekolah Hanbaliyyah, Sharifiyyah, dan Umariyyah Shaykhi, serta di Al-Turba Al-Aziyah, dan ia tinggal di Sekolah Al-Sukkariyya di Al-Qasa'in. {cite:encyclopaedia-of-islam-2 vol. 3 p. 934} {cite:ibn-rajab-jami-ulum-hikam p. 14}
+## Ikhtisar
+Ibn Rajab belajar di [[place/damascus|Damaskus]] Ia bersekolah di Hanbiliya, Sharifiyya, dan Al-Umariyyah Shaykyya, serta di Al-Turbah Al-Aziyah, dan ia tinggal di Sekolah Al-Sukkariyya dekat Al-Qusayn. {cite:encyclopaedia-of-islam-2 vol. 3 p. 934} {cite:ibn-rajab-jami-ulum-hikam p. 14}
 
-## Papan Pengingat
-Ibn al-Imad berkata: "Pertemuan peringatannya diberkati dan bermanfaat bagi hati dan masyarakat umum. Perbedaan berkumpul di sekelilingnya, dan hati cenderung mencintainya." Ia berkata: "Ia tidak tahu apa-apa tentang urusan orang dan tidak pernah ragu kepada siapa pun yang berwenang." {cite:ibn-rajab-jami-ulum-hikam p. 14}
+## Sesi khotbah
+Ibn al-Imad menyebutkan: "Sidang-sidang dewannya menyentuh hati dan diberkati serta bermanfaat bagi rakyat; semua faksi berkumpul di sekelilingnya, dan hati berbalik kepadanya dengan cinta," dan "ia tidak peduli pada urusan rakyat dan tidak pernah berhubungan dengan mereka yang berkuasa." {cite:ibn-rajab-jami-ulum-hikam p. 14}

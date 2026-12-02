@@ -1,11 +1,12 @@
 ---
 id: work/tarjuman-al-ashwaq
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/tarjuman-al-ashwaq.md}
 ---
 ## موجز
-«ترجمان الأشواق» ديوان شعر نظمه محيي الدين بن عربي، وتنشره دار المعرفة في بيروت (2005) بعنوان «ديوان ترجمان الأشواق» {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.1}. تفتتح الطبعة الديوان بأبيات يقول فيها الشاعر إنه عربي النسب يهوى العرب، {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.6}.
+"ترجم الرغبات"، مجموعة شعرية من تأليف محي الدين بن عربي. نشرت بواسطة دار المعرفة في بيروت (2005) تحت عنوان "ديوان ترجومان الأشواق" {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.1}. تفتتح الطبعة المجموعة بأبيات يقول فيها الشاعر إنه من أصل عربي ويحب العرب {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.6}.
 
-## ملاحظة على الطبعة
-عنوان الديوان واسم المعتني بالطبعة يقرؤهما التعرف الضوئي (OCR) بصورة مشوشة، فلم يُعتمدا بعد من مصدر ثانٍ. وتُكتب الأبيات هنا بوصفها مفتتح الطبعة فقط، ولم يُنقل منها شيء إلى هذه المادة.
+## ملاحظة حول الطبعة
+يتم قراءة عنوان المجموعة واسم الشخص الذي أعد الطبعة بواسطة التعرف البصري على الحروف (OCR) بشكل مشوش، لذا لم يتم الاعتماد عليهما بعد من مصدر ثان. توصف الأبيات هنا فقط كبداية للطبعة، ولم يتم نقل أي منها إلى هذا الإدخال بأي منها.

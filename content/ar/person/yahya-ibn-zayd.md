@@ -1,14 +1,14 @@
 ---
 id: person/yahya-ibn-zayd
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yahya-ibn-zayd.md}
 ---
-## موجز
-يحيى بن زيد طُلب في خراسان. كتب يوسف بن عمر إلى نصر بن سيار بمسيره، وكتب نصر إلى الحسن بن زيد أن ينظر فيه. {cite:tabari-tarikh-abu-al-fadl j.7 p.228} {cite:tabari-tarikh-abu-al-fadl j.7 p.229} ويذكر الطبري أنه قُتل سنة 125هـ. {cite:tabari-tarikh-abu-al-fadl j.7 p.228}
+## نظرة عامة
+تم البحث عن يحيى بن زيد في خراسان. كتب يوسف بن عمر إلى نصر بن سيار عن قدومه، وكتب نصر إلى الحسن بن زيد ليحقق في الأمر {cite:tabari-tarikh-abu-al-fadl j.7 p.228} {cite:tabari-tarikh-abu-al-fadl j.7 p.229}. يروي الطبري أنه قتل في سنة 125 ه {cite:tabari-tarikh-abu-al-fadl j.7 p.228}.
 
 ## رواية المسعودي
-يروي المسعودي أنه ظهر بالجوزجان في خراسان آخر سنة 125هـ منكراً للظلم، فأرسل إليه نصر بن سيار سلم بن أحوز المازني، فقُتل بسهم في صدغه وصُلب بالجوزجان. {cite:muruj-al-dhahab p. 200}
+يروي المسعودي أنه قام في الجزجان في خراسان في نهاية سنة 125 ه، مشيرا إلى الظلم. أرسل له نصر بن سيار سالم بن أحواز المزيني، فقتل بسهم في صدغه وصلب في الجزجان {cite:muruj-al-dhahab p. 200}.
 
-ثم أنزل [[person/abu-muslim-al-khurasani|أبو مسلم]] جثته وصلى عليها، وأظهر أهل خراسان النياحة عليه سبعة أيام، ولم يولد مولود إلا سُمي يحيى أو زيداً. وكان يكثر التمثل بشعر الخنساء. {cite:muruj-al-dhahab p. 200}
-
+ثم [[person/abu-muslim-al-khurasani|أبو مسلم]] أنزل جسده وصلى عليه. حداد أهل خراسان عليه سبعة أيام، ولم يولد طفل بل اسمه يحيى أو زيد. كان كثيرا ما يقتبس آيات الخانسة {cite:muruj-al-dhahab p. 200}.

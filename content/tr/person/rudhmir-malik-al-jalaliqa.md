@@ -2,14 +2,15 @@
 id: person/rudhmir-malik-al-jalaliqa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/rudhmir-malik-al-jalaliqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/rudhmir-malik-al-jalaliqa.md}
 ---
-## Özet
-Celalqa kralı Radhamir, 332 Hicri'ye kadar ondan önce Kral Ardun ve ondan önce Adhushan idi; bu da Al-Mas'udi'nin {cite:muruj-al-dhahab p.359-360} belirttiği gibidir.
+
+## Genel Bakış
+Rudemir, Galcianların kralı, 332 Hicri'ye kadar. Onun öncesinde taht Ordoño'ya aitti, ondan önce ise Al-Mas'udi'nin bahsettiği gibi Edafonso'ya aitti {cite:muruj-al-dhahab p.359-360}.
 
 ## Bakan
-Öldürülen bakan Abdurrahman el-Nasir'in kardeşi Umiyyə bin İshaq'tan koruma istedi ve onu Müslümanların hatalarına yönlendirdi {cite:muruj-al-dhahab p.359-360}.
+Umeyye bin İshaq'ı veziri olarak atadı ve öldürülen Abdurrahman el-Nasir'in bakanının kardeşi olarak atadı ve Emeviyler ona Müslümanların zayıflıklarını gösterdiler {cite:muruj-al-dhahab p.359-360}.
 
-## Samoura Muharebesi
-Kendisi ile Endülüs hükümdarı Abd al-Rahman arasındaki savaş, 327 Hicri yılında Şavval'deki Samura'da gerçekleşti. Al-Mas'udi'ye göre yaklaşık elli bin Müslüman hendekten geçtikten sonra öldürüldü {cite:muruj-al-dhahab p.359-360}.
+## Simancas Muharebesi
+Savaş, 327 Hicri yılının Şevval'inde Simancas'ta Endülüs'ün lordu Abd al-Rahman ile gerçekleşti. El-Mes'udi'ye göre, siperden geçtikten sonra yaklaşık elli bin Müslüman öldürüldü {cite:muruj-al-dhahab p.359-360}.

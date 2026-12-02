@@ -1,14 +1,15 @@
 ---
 id: event/tughril-entry-baghdad-447
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tughril-entry-baghdad-447.md}
 ---
-## موجز
-يذكر الصلابي أن [[person/tughril-beg|طغرل بك]] أنهى نفوذ البويهيين في [[place/baghdad|بغداد]] سنة 447هـ. ولما دخل عاصمة الخلافة استقبله الخليفة [[person/al-qaim-billah|القائم بأمر الله]] استقبالاً عظيماً. {cite:dawlat-uthmaniyya-salabi p.28-29}
+## نظرة عامة
+يقول السلبي إن [[person/tughril-beg|طغريل بيك]] أنهى تأثير البويهيين في [[place/baghdad|بغداد]] في عام 447 ه. عندما دخل مقر الخلافة، كان الخليفة [[person/al-qaim-billah|القائم بعمر الله]] استقبلته بشرف كبير. {cite:dawlat-uthmaniyya-salabi p.28-29}
 
 ## ألقابه
-خلع عليه الخليفة وأجلسه إلى جواره ولقبه بالسلطان ركن الدين، وأمر بنقش اسمه على العملة وذكره في خطبة مساجد بغداد وغيرها. وحلّ السلاجقة منذ ذلك محل البويهيين في الأمر ببغداد. {cite:dawlat-uthmaniyya-salabi p.28-29}
+ألبس الخليفة ملابسه، وجلس بجانبه، وأعطاه لقب السلطان ركن الدين؛ وأمر بسك اسمه على العملات وذكره في خطبة مساجد بغداد وأماكن أخرى. ومنذ ذلك الحين، حل السلاجقة محل البويهيين في السلطة في بغداد. {cite:dawlat-uthmaniyya-salabi p.28-29}
 
-## المصاهرة
-تزوج الخليفة من ابنة جغري بك أخي طغرل بك سنة 448هـ، وتزوج طغرل بك من ابنة الخليفة في شعبان 454هـ. وتوفي في رمضان 455هـ عن سبعين عاماً. {cite:dawlat-uthmaniyya-salabi p.28-29}
+## الزواج المختلط
+تزوج الخليفة من ابنة جاغري بك، شقيق طغريل بغ، في عام 448 ه، وتزوج تغريل بغ من ابنة الخليفة في شعبان 454 ه. توفي في رمضان 455 ه عن عمر يناهز السبعين. {cite:dawlat-uthmaniyya-salabi p.28-29}

@@ -1,12 +1,13 @@
 ---
 id: concept/alamat-al-subat-min-al-bard-al-sadhij
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/alamat-al-subat-min-al-bard-al-sadhij.md}
 ---
 
 ## العلامات
-إذا كان السبات من برد ساذج من خارج فعلامته أن يكون بعقب برد شديد يصيب الرأس من خارج، أو لبرد في داخل البدن والدماغ، ولا يجد في الوجه تهيجاً ولا في الأجفان، ويكون اللون إلى الخضرة، والنبض متمدداً إلى الصلابة مع تفاوت شديد {cite:canon-ibn-sina-print-v2 p.91}
+عندما تكون الغيبوبة من برد بسيط من الخارج، فإن علامتها هي أنها تأتي بعد نزلة برد شديدة تضرب الرأس من الخارج، أو نزلة برد داخل الجسم والدماغ؛ لا يوجد احمرار في الوجه أو الجفون، ويميل اللون إلى الأخضر، ويمتد النبض إلى الصلابة بشكل غير منتظم {cite:canon-ibn-sina-print-v2 p.91}
 
-## المآل
-وجميع أصناف السبات الكائن عن برد الدماغ في جوهره، أو عن دواء مشروب، يتبعه فساد في الذكر والفكر {cite:canon-ibn-sina-print-v2 p.92} ومن الناس من قال إن سبات البرد الساذج أخف من سبات المادة الرطبة، وليس ذلك بالقول السديد الصحة، بل ربما كان قوياً جداً {cite:canon-ibn-sina-print-v2 p.92}
+## التوقعات
+جميع أنواع الغيبوبة التي تأتي من البرد في مادة الدماغ، أو من مشروب يشرب منه، تتبعها فساد في الذاكرة والتفكير {cite:canon-ibn-sina-print-v2 p.92} قال البعض إن غيبوبة البرد البسيط أخف من غيبوبة المادة الرطبة؛ هذا ليس قولا صحيحا، فقد تكون قوية جدا {cite:canon-ibn-sina-print-v2 p.92}

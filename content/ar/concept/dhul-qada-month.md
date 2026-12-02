@@ -1,14 +1,15 @@
 ---
 id: concept/dhul-qada-month
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/dhul-qada-month.md}
 ---
-## تعريفه واسمه
-ذو القعدة الشهر الحادي عشر، سمي لقعود العرب فيه عن الأسفار والغارات إعظاما لحرمته، وهو أحد الأشهر الحرم الأربعة. {cite:athar-baqiya-thaqafa-2008}
+## التعريف والاسم
+ذو القعده هو الشهر الحادي عشر، سمي على اسم العرب الذين يجلسون في الرحلات والغارات تكريما لقدسته؛ وهو واحد من الأشهر الأربعة المقدسة. {cite:athar-baqiya-thaqafa-2008}
 
-## في السيرة
-في ذي القعدة سنة سبع اعتمر النبي عمرة القضاء بمكة ثلاثة أيام، وفي ذي القعدة سنة ثمان اعتمر عمرة الجعرانة بعد رجوعه من هوازن. {cite:mubarakpuri-raheeq}
+## في السيرا
+في ذو القعدة في السنة السابعة أدى النبي عمرة القداة، حيث أقام في مكة ثلاثة أيام، وفي ذو القعدة في السنة الثامنة عمرة الجيرنة بعد عودته من الحوازن. {cite:mubarakpuri-raheeq}
 
-## حرمته وأحكامه
-هو أول الأشهر الحرم الثلاثة المتتابعة، ويحرم فيه القتال عند الجمهور إلا دفعا، وفيه يحرم الحجاج من مكة وميقات عرفة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## قدستها وقوانينها
+يفتح الأشهر الثلاثة المقدسة المتتالية؛ يحظر فيه القتال من وجهة نظر الأغلبية إلا دفاعيا، وفيه يدخل الحجاج الإحرام للحج. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

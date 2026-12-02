@@ -2,12 +2,13 @@
 id: person/shah-shuja-muzaffari
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/shah-shuja-muzaffari.md}
 ---
-## خلاصہ
-شاہ شجاع بن محمد بن مظفر، مظفری خاندان کے سب سے مشہور حکمران تھے۔ ان کی حکومت شیراز اور کرمان پر تھی۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+شاہ شجاع بن محمد بن المظفر، مظفر کے سب سے مشہور حکمران اور شیراز و کرمان کے حکمران۔ {cite:tarikh-ibn-khaldun-ibar}.
 
-## ان کی زندگی
-سنہ 760ھ میں ان کے بھائی محمود نے ان پر زور زبردستی کی اور شاہ ولی کے ساتھ مل کر انہیں اندھا کر دیا، پھر وہ تخت پر بیٹھے۔ ان کا دور شیراز کا سنہری زمانہ تھا جس میں تعمیر، علم اور شاعری کا چرچا رہا، اور وہاں علما، شعرا اور ہنرمند جمع ہوئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## حکمت
+760 ہجری میں، اس کے بھائی محمود نے ایک بادشاہ کے ساتھ مل کر اقتدار سنبھالا اور اسے اندھا کر دیا؛ پھر وہ تخت پر بیٹھا {cite:tarikh-ibn-khaldun-ibar}. ان کے دن شیراز کے سنہری دور تھے، جہاں تعلیم، تعلیم اور شاعری کا دور تھا، جہاں علماء، شاعر، اور کاریگر جمع ہوتے تھے۔
 
-وہ سنہ 787ھ میں فوت ہوئے، تو ان کے بیٹے زین العابدین اصفہان میں خود مختار ہو گئے، اور شیراز اور فارس میں ان کے جانشین ان کے بھتیجے شاہ ولی کے بیٹے منصور ہوئے۔ {cite:tarikh-ibn-khaldun-ibar}
+وہ 787 ہجری میں وفات پا گئے۔ پھر ان کے بیٹے زین العابدین نے اصفہان، شیراز اور فارس میں آزادی کا اعلان کیا، اور ان کی جگہ منصور بنا، جو شاہ ولی کے بھتیجے تھے۔ {cite:tarikh-ibn-khaldun-ibar}.

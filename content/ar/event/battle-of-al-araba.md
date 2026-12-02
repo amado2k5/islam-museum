@@ -1,13 +1,14 @@
 ---
 id: event/battle-of-al-araba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-al-araba.md}
 ---
-## موجز
-يروي البلاذري أن [[person/yazid-ibn-abi-sufyan|يزيد بن أبي سفيان]] بلغه أن جمعاً للروم في العربة من أرض فلسطين، فوجّه إليهم [[person/abu-umama-al-sudayy|أبا أمامة الصدي بن عجلان الباهلي]]. فأوقع بهم وقتل عظيمهم ثم انصرف. {cite:futuh-buldan-maarif-1407 p.151-152}
+## نظرة عامة
+يروي البلذوري أن [[person/yazid-ibn-abi-sufyan|يزيد بن أبي سفيان]] سمع أن قوة بيزنطية تجمعت في العربة في أرض فلسطين. أرسل ضدهم [[person/abu-umama-al-sudayy|أبو أمامة الساداي بن عجلان البهيلي]]. ألحق بهزيمة قاسية، وقتل قائدهم، ثم انسحب. {cite:futuh-buldan-maarif-1407 p.151-152}
 
-## رواية أبي مخنف
-ينقل البلاذري عن أبي مخنف أن ستة قواد من الروم نزلوا العربة في ثلاثة آلاف، فهزمهم أبو أمامة وقتل أحد القواد. ثم تبعهم إلى الدابية فهزمهم وغنم المسلمون غنماً حسناً. {cite:futuh-buldan-maarif-1407 p.151-152}
+## رواية أبو مخناف
+يروي البلضوري، مقتبس عن أبو مخنف، أن ستة قادة بيزنطيين كانوا يعسكرون في العربة مع ثلاثة آلاف رجل. هزمهم أبو أما وقتل أحد القادة. ثم طاردهم إلى الدبية، وهزمهم هناك، وأخذ المسلمون غنائم فاخرة. {cite:futuh-buldan-maarif-1407 p.151-152}
 
-ويضيف أن مشايخ من أهل الشام عدّوها أول وقائع المسلمين. وهي من [[event/conquest-of-syria|فتح الشام]]، وتاريخها التقريبي سنة ١٣هـ مشتق. {cite:futuh-buldan-maarif-1407 p.151-152}
+ويضيف أن شيوخ الشعب السوري اعتبروها أول معركة للمسلمين. وهي تعود إلى [[event/conquest-of-syria|غزو سوريا]]، وتاريخها التقريبي يعود إلى 13 ه ه. {cite:futuh-buldan-maarif-1407 p.151-152}

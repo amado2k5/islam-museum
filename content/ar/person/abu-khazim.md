@@ -1,16 +1,17 @@
 ---
 id: person/abu-khazim
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-khazim.md}
 ---
-## موجز
-أبو خازم قاضٍ، يذكره السيوطي في «تاريخ الخلفاء» في خبره مع [[person/al-mutadid|المعتضد]]. {cite:tarikh-khulafa-minhaj-1434 p. 576}
+## نظرة عامة
+أبو خازم، القاضي الذي ذكره السيوتي في "تاريخ الخلفاء" في روايته عن [[person/al-mutadid|المعتد]]. {cite:tarikh-khulafa-minhaj-1434 p. 576}
 
-## موقفه من المعتضد
-وجّه إليه المعتضد أن له على رجل مالاً، وأن غرماءه أثبتوا ذلك عنده. فقال أبو خازم إن أمير المؤمنين يذكر ما قاله له حين قلّده، وإنه أخرج الأمر من عنقه وجعله في عنقه. وإنه لا يجوز أن يحكم في مال رجل لمدّعٍ إلا ببينة. {cite:tarikh-khulafa-minhaj-1434 p. 576}
+## موقفه أمام المعتد
+أرسل له الخليفة أن رجلا مدين له بالمال، وأن دائنيه قد أثبتوا ذلك أمامه. أجاب أبو خازم أن قائد المؤمنين تذكر ما قاله عندما تعيينه، وأنه أخذ الموضوع من عنقه ووضعه على رقبته، وأنه ليس من الجائز أن يحكم على ممتلكات رجل للمدعي إلا بالدليل. {cite:tarikh-khulafa-minhaj-1434 p. 576}
 
-فامتنع الشاهدان من الشهادة فزعاً، ولم يُدفع إلى المعتضد شيء. {cite:tarikh-khulafa-minhaj-1434 p. 576}
+رفض الشاهدان الإدلاء بشهادته خوفا، ولم يسلم شيء للمتعاد. {cite:tarikh-khulafa-minhaj-1434 p. 576}
 
-## ما يحتاج إلى مصدر
-اسمه الكامل وتاريخ وفاته يحتاج إلى مصدر إضافي.
+## ملاحظات للباحثين
+- اسمه الكامل وتاريخ وفاته يحتاجان إلى مصدر إضافي.

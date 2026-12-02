@@ -2,13 +2,13 @@
 id: person/shah-shuja-muzaffari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/shah-shuja-muzaffari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/shah-shuja-muzaffari.md}
 ---
-## Özet
-Şah Şuca ibn Muhammed ibn el-Muzaffar, Banu el-Muzaffar'ın en ünlü kralı, Şiraz ve Kerman kralı. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Şah Şuca bin Muhammed bin El-Muzaffar, Muzaffar'ın en ünlü hükümdarı ve Şiraz ile Kerman'ın beyi. {cite:tarikh-ibn-khaldun-ibar}.
 
-## Biyografisi
-Kardeşi Mahmud ve Kohl, Şah ile birlikte onu yönetti; Şah 760 Hicri'de tahta çıktı ve tahta çıktı. Günleri, Şiraz'ın mimari, bilgi ve şiirle altın hayatı oldu; alimleri, şairleri ve zanaatkârları bir araya getirdi. {cite:tarikh-ibn-khaldun-ibar}
+## Bilgelik
+760 Hicri'de, kardeşi Mahmud, bir hükümdar olan bir kralla birlikte iktidarı ele geçirip onu kör etti; ardından tahta çıktı {cite:tarikh-ibn-khaldun-ibar}. Günleri, Şiraz'ın inşa etme, öğrenme ve şiirde altın çağıydı; burada bilginler, şairler ve zanaatkârlar bir araya gelirdi.
 
-787 Hicri yılında öldü, bu yüzden oğlu Zeyn el-Abidin İsfahan'da bağımsız oldu, Şiraz'da tahta geçti ve yeğeni Şah Vali Faris Mansur Şiraz'da onun yerine geçti. {cite:tarikh-ibn-khaldun-ibar}
+787 Hicri'de öldü. Sonra oğlu Zain el-Abidin İsfahan, Şiraz ve Pers'te bağımsızlığını ilan etti; yerine Şah Veli'nin yeğeni Mansur geçti. {cite:tarikh-ibn-khaldun-ibar}.

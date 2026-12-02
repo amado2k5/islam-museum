@@ -2,11 +2,12 @@
 id: building/samanveren-mosque
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/samanveren-mosque.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/samanveren-mosque.md}
 ---
 
-## Sonuç
-'Saman ve Warn Camii, yani 'Saman Müfettişi Camii', fatih döneminde saman denetçisi olan Sinan Ağa adlı bir adam tarafından inşa edilmiştir ve ismi buradan gelmektedir. Orijinal minaresinin kalıntılarında tuğlalarla yaprakları andıran süslemelere sahip, tuğla ve kerpiçten yapılmış şirin bir yapıdır. Mevcut minarede, balkon yerine müezzin için bir kemer vardır; bu modern restorasyonun bir parçasıdır.' {cite:freely-ottoman-architecture-2011 p.145-146}
+## Genel Bakış
+Samanferin Kami Camii, yani "Saman Müfettiş Camii", İstanbul'daki Ağzlikı Sokağı'nın üst tepesinde yer almaktadır; Mehmed Fatih döneminde saman müfettişi olan Sinan Ağa adlı bir adam tarafından inşa edilmiştir, bu yüzden adı buradan gelir {cite:freely-ottoman-architecture-2011 pp.130-131}.
 
-'Caminin kendisi, zemin katın bodrum katının birinci katında, neredeyse tam bir ikiz gibidir; her ikisi de fatih dönemine tarihlenmektedir, ancak kesin tarihleri bilinmemektedir.' {cite:freely-ottoman-architecture-2011 p.146}
+## Mimari
+Orijinal mozolesinin kalıntılarında egzotik yaprak benzeri tuğla süslemelere sahip eski tuğla ve taş bir yapıdır; mevcut minare, müezzin'in kemerli loggiasının yerini almış olup, modern bir restorasyonun parçasıdır {cite:freely-ottoman-architecture-2011 p.131}. Caminin kendisi, kubbeli zemin katın üstünde birinci katta yer almakta olup, bitişiğindeki Teymurtaş Camii'nin yarı ikizidir; her ikisi de Fatih dönemine aittir ancak kesin tarihleri bilinmemektedir {cite:freely-ottoman-architecture-2011 pp.131-132}.

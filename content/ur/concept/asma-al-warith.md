@@ -2,14 +2,15 @@
 id: concept/asma-al-warith
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-warith.md}
 ---
 
-## موجز
-الوارث: وارث — مخلوق کے فنا کے بعد باقی، زمین اور اس پر سب کا وارث۔ یہ ترمذی کی روایت میں اسمائے حسنیٰ کی گنتی کا نمبر 97 ہے {cite:jami-al-tirmidhi}؛ ابن قیم جوزیہ نے جلاء الافہام میں ان ناموں کی تشریح کا باب الگ کیا {cite:jala-afham-ibn-qayyim}۔
+## خلاصہ
+وارث: وہ جو تخلیق کے خاتمے کے بعد زندہ رہتے ہیں اور زمین اور اس میں موجود ہر چیز کے وارث بنتے ہیں۔ یہ اللہ کے سب سے خوبصورت ناموں کی فہرست میں سترنواں نام ہے جو ترمذی کے ابو ہریرہ کے حدیث میں ذکر ہوا ہے {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے ان ناموں کی وضاحت کے لیے ایک باب وقف کیا ہے جو سمجھ کی وضاحت میں شامل ہیں۔ {cite:jala-afham-ibn-qayyim}.
 
 ## قرآن میں
-یہ نام قرآن کی آیات میں آیا ہے، ان میں: [[passage/quran-2-233|2:233]].
+یہ نام آیات میں آتا ہے، جن میں شامل ہیں: [[passage/quran-2-233|2:233]].
 
 ## سنت میں
-ابو ہریرہ کی روایت: «اللہ کے نامیران نام ہیں، سو کم ایک؛ جو انہیں یاد رکھے جنت میں داخل ہوگا» {cite:sahih-muslim}۔
+انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.

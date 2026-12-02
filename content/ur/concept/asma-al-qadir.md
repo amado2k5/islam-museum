@@ -2,14 +2,15 @@
 id: concept/asma-al-qadir
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-qadir.md}
 ---
 
-## موجز
-القادر: قادر — ہر چیز پر قدرت والا، جس سے کوئی چیز عاجز نہیں۔ یہ ترمذی کی روایت میں اسمائے حسنیٰ کی گنتی کا نمبر 69 ہے {cite:jami-al-tirmidhi}؛ ابن قیم جوزیہ نے جلاء الافہام میں ان ناموں کی تشریح کا باب الگ کیا {cite:jala-afham-ibn-qayyim}۔
+## خلاصہ
+القادر: جو بھی ہر وہ کام کر سکتا ہے جو اس کے لیے ناممکن نہ ہو۔ یہ اللہ کے سب سے خوبصورت ناموں کی فہرست میں انتسٹھ واں نام ہے، جیسا کہ ابو ہریرہ کے حدیث میں الترمذی سے ذکر ہوا ہے {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے "جلالہ" الافام میں ان ناموں کی وضاحت کے لیے ایک باب وقف کیا ہے {cite:jala-afham-ibn-qayyim}.
 
 ## قرآن میں
-یہ نام قرآن کی آیات میں آیا ہے، ان میں: [[passage/quran-6-65|6:65]].
+یہ نام آیات میں آتا ہے، جن میں شامل ہیں: [[passage/quran-6-65|6:65]].
 
 ## سنت میں
-ابو ہریرہ کی روایت: «اللہ کے نامیران نام ہیں، سو کم ایک؛ جو انہیں یاد رکھے جنت میں داخل ہوگا» {cite:sahih-muslim}۔
+انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.

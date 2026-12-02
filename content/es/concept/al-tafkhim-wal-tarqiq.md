@@ -1,12 +1,16 @@
 ---
 id: concept/al-tafkhim-wal-tarqiq
 lang: es
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/al-tafkhim-wal-tarqiq.md}
 ---
 
-Las siete letras de isti'la «خص ضغط قظ» se hacen pesadas por la elevación de la lengua, y las de itbaq entre ellas son las más fuertes — «la letra de isti'la hazla pesada, y distingue las itbaq como las más fuertes», dice Ibn al-Jazari, quien en el capítulo del tarqiq advierte de no pesantear el sonido del alef {cite:ar-wikisource}.
+## La raíz del asunto
+Las siete letras isti'la «خص ضغط قظ» se vuelven pesadas por el levantamiento de la lengua, y las letras itbaq entre ellas son las más pesadas — «la letra de isti'la hace pesada y destaca al itbaq como el más fuerte, como qal y al-asa», dice Ibn al-Jazari — quien en el capítulo de tarqiq advierte contra hacer pesado el alef {cite:ar-wikisource}.
 
-El ra es pesada cuando lleva fath o damm o es átona tras ellos, y ligera «cuando es kasrada, igualmente tras un kasr dondequiera que sea átona» — salvo kasr accidental o letra de isti'la precedente, casos en que la Jazariyya registra el desacuerdo en los llamados lugares de «فرق» {cite:ar-wikisource}.
+## Las letras ra
+El ra se vuelve pesado cuando lleva fath o damm o sigue tras un fath o damm, y ligero "cuando está kasr, igual después de un kasr dondequiera que esté quieto" — a menos que el kasr sea incidental o preceda una letra isti'la, en cuyo caso la Jazariyya registra el desacuerdo en los lugares de "separación" (فرق) {cite:ar-wikisource}. El matn también aclara el takrir de ra's cuando se duplica.
 
-El lam del nombre divino es pesada tras fath o damm — «como Abd Allah» — y ligera tras kasr: regla conocida de los lectores en su capítulo de los lams {cite:ar-wikisource}.
+## La lam del nombre divino
+El lam del nombre divino se vuelve pesado después de fath o damm, «como Abd Allah», y ligero después de kasr — una regla conocida por los lectores y que se mantiene en su capítulo de lams {cite:ar-wikisource}.

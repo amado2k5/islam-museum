@@ -1,11 +1,12 @@
 ---
 id: building/al-madrasa-al-salahiyya-jerusalem
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/al-madrasa-al-salahiyya-jerusalem.md}
 ---
 ## موجز
-المدرسة الصلاحية في [[place/jerusalem|القدس]] مدرسة أنشأها السلطان صلاح الدين الأيوبي سنة ٥٨٨هـ ⁦(١١٩٢م)⁩ في دير الصليبيين وكنيسة القديسة حنة الملاصقة، بعد استعادته المدينة، وحوّل المجمع مدرسةً لعلماء الشافعية. {cite:archnet} {cite:tarikh-islam-hasan-ibrahim}
+مدرسة الصالحية في [[place/jerusalem|القدس]] تأسست في عام 588 ه (1192) على يد السلطان صلاح الدين في دير الصليبيين وضمت كنيسة القديسة حنة بعد أن استعاد المدينة، محولا المجمع إلى كلية للعلماء الشافعيين. {cite:archnet} {cite:tarikh-islam-hasan-ibrahim}
 
 ## التاريخ
-بنى الصليبيون الموقع كنيسةً وديراً في القرن الثاني عشر الميلادي، فجعله صلاح الدين وقفاً تعليمياً وعيّن فيه مدرسين وطلاباً وأوقف عليه أملاكاً. وبقي يؤدي وظيفته الدينية والتعليمية قروناً، وهو من أوائل الأوقاف الأيوبية في القدس بعد التحرير. {cite:tarikh-islam-hasan-ibrahim} {cite:tei-epigraphie}
+بنى الصليبيون الموقع ككنيسة ودير في القرن الثاني عشر؛ جعله صلاح الدين وقفا تعليميا، وعين معلمين وطلابا، ومنحه ممتلكات. احتفظ بدوره الديني والتعليمي لقرون — وكان من أوائل الوقف الأيوبي في القدس بعد استعادته. {cite:tarikh-islam-hasan-ibrahim} {cite:tei-epigraphie}

@@ -1,11 +1,12 @@
 ---
 id: person/stephen-iii-moldavia
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/stephen-iii-moldavia.md}
 ---
 ## موجز
-استفان، زعيم البوغدان ⁦(ملدافيا)⁩ في عهد [[person/mehmed-ii|محمد الفاتح]] {cite:dawlat-uthmaniyya-salabi p. 135}.
+ستيفن، سيد مولدافيا ⁦(بوغدان)⁩ تحت حكم [[person/mehmed-ii|محمد الثاني]] {cite:dawlat-uthmaniyya-salabi p. 135}.
 
 ## الكمين في الغابة
-ينقل الصلابي أن استفان كمن لجيش الفاتح في إحدى معارك البلقان متخفياً مع جيشه خلف الأشجار الكثيفة، فانهمرت نيران المدافع على المسلمين وكاد الاضطراب يسود لولا أن صاح الفاتح في جنوده «كونوا جند الله» وأمسك الترس واستل سيفه واندفع بهم إلى الغابة، فدارت معركة بالسيوف من الضحى إلى الأصيل مُزّق فيها الجنود البوغدانية وسقط استفان عن جواده ولم ينجُ إلا بصعوبة {cite:dawlat-uthmaniyya-salabi p. 135}.
+يروي السلبي كمينه لجيش محمد في البلقان: مختبئا مع رجاله خلف غابة كثيفة، وأغرق نيران مدافعه صفوف المسلمين في حالة شبه فوضى حتى صرخ السلطان "كونوا جنود الله"، وأخذ الدرع والسيف، وقاد الهجوم إلى الغابة. استمر القتال بالسيوف من الصباح حتى الليل؛ تمزقت القوات المولدوفية وسقط ستيفن عن حصانه، بالكاد نجا {cite:dawlat-uthmaniyya-salabi p. 135}.

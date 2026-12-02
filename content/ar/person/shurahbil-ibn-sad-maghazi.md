@@ -1,16 +1,16 @@
 ---
 id: person/shurahbil-ibn-sad-maghazi
 lang: ar
-source_lang: ar
-translators: []
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sahih-sira-umari-ulum-hikam-1994 PDF pp. 55", note: "section added to earlier prose" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/shurahbil-ibn-sad-maghazi.md}
 ---
-## موجز
-شرحبيل بن سعد مولى من موالي الأنصار بالمدينة. يعدّه أحمد أمين من الدعامة الأولى في كتابة المغازي، مع أبان بن عثمان وعروة بن الزبير ووهب بن منبه. {cite:duha-islam p.639-642} روى عنه في السيرة عبد الله بن أبي بكر بن حزم. {cite:duha-islam p.639}
+## نظرة عامة
+شرف بيل بن سعد، أحد عملاء الأنصار في المدينة. يعتبره أحمد أمين من أوائل أعمدة كتابة الحملات ⁦(المغازي)⁩، إلى جانب أبان بن عثمان، وعروة بن الزبير، ووهب بن منابح {cite:duha-islam p.639-642}. وقد رواه عبد الله بن أبي بكر بن حازم في السيرة الذاتية {cite:duha-islam p.639}.
 
 ## الوفاة
-توفي سنة 123هـ، كما في ضحى الإسلام. {cite:duha-islam p.639}
+توفي في سنة 123 ه، وفقا للضحية الإسلام {cite:duha-islam p.639}.
 
-## في «السيرة النبوية الصحيحة» للعمري
-يقول [[person/akram-diya-al-umari|أكرم ضياء العمري]] إن شرحبيل بن سعد المدني ⁦(ت 123هـ)⁩ «صدوق اختلط بآخرة»، مات وقد قارب المائة، وإن ابن خزيمة وابن حبان أخرجا حديثه في صحيحيهما، وينقل قول ابن عيينة: لم يكن أحد أعلم بالمغازي والبدريين منه. {cite:sahih-sira-umari-ulum-hikam-1994 p.55}
+## في كتاب العمري السيرة النبوية الصحيحة
+[[person/akram-diya-al-umari|أكرم ضياء العمري]] يقول إن شرحبيل بن سعد المدني ⁦(توفي 123ه ه)⁩ كان "صادقا، لكن ذاكرته أصبحت مشوشة في الشيخوخة"، وتوفي عن عمر يقارب المئة؛ وأن ابن خزيمة وابن هبان أدرجا حديثه في صحيحيتهم؛ ويقتبس من ابن عيينة: لم يكن أحد يعرف الحملات ورجال بدر أفضل منه. {cite:sahih-sira-umari-ulum-hikam-1994 p.55}
 

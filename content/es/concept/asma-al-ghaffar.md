@@ -2,15 +2,15 @@
 id: concept/asma-al-ghaffar
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/asma-al-ghaffar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/asma-al-ghaffar.md}
 ---
 
-## Visión general
-al-Ghaffar — El Perdonador Eterno. Es el nombre número 14 en la enumeración de los nombres más hermosos de Dios en el hadiz de Abu Hurayra en al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya dedicó un capítulo de Jala' al-Afham a explicar estos nombres {cite:jala-afham-ibn-qayyim}.
+## Resumen
+Al-Ghaffar: Los pecados de los siervos más perdonadores, misericordiosos y más perdonadores, por grandes que sean. Esto lo afirma Al-Tirmidhi en los hadices de Abu Huraira {cite:jami-al-tirmidhi} Como se mencionó, es el nombre número 14 en la lista de los Nombres Más Bellos de Alá; Ibn Qayyim al-Jawziyyah explicó estos nombres en Jala al-Afham {cite:jala-afham-ibn-qayyim} Dedicó una sección en su obra titulada.
 
 ## En el Corán
-El nombre aparece en el Corán, entre ellos: [[passage/quran-38-66|38:66]], [[passage/quran-39-5|39:5]], [[passage/quran-40-42|40:42]].
+El nombre aparece en los siguientes versos: [[passage/quran-38-66|38:66]], [[passage/quran-39-5|39:5]], 40 [[passage/quran-40-42|:42]].
 
-## En la Sunna
-Abu Hurayra informa: 'Dios tiene noventa y nueve nombres, cien menos uno; quien los enumere entrará en el Paraíso' {cite:sahih-muslim}.
+## Anual
+Está narrado en un hadiz por Abu Huraira: "En efecto, Alá tiene noventa y nueve nombres, excepto uno, cientos de nombres; quien cuente entrará en el Paraíso." {cite:sahih-muslim}.

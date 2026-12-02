@@ -2,11 +2,27 @@
 id: concept/ahl-al-diwan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ahl-al-diwan.md}
 ---
 ## تعریف
-دیوان فارسی لفظ ہے، جس میں فوج اور وظیفہ پانے والوں کے نام لکھے جاتے ہیں۔ فقہاء کے نزدیک یہ وہ رجسٹر ہے جس میں ریاستی ملازمین کے نام درج ہوں جنہیں بیت المال سے وظیفہ ملتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3614}
+دیوان فارسی زبان میں عربی زبان میں استعمال ہونے والا لفظ ہے جس کا مطلب ہے اخبارات اور کتابوں کا مجموعہ، اور یہ فوج اور عوام کی طرف سے تحفے کے ذریعے لکھی جاتی ہے۔ فقہاء کے مطابق، یہ وہ نوٹ بک ہے جس میں سرکاری ملازمین کے نام درج ہوتے ہیں جن کے پاس عوامی خزانے میں خوراک یا چندہ ہوتا ہے، اور یہ اس جگہ کی طرف اشارہ کرتا ہے جہاں نوٹ بک رکھی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3614}
+- دیوان کے لوگ: وہ لوگ جو اس سے روزی حاصل کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3614}
 
-## حکم
-- اس کا آغاز حضرت عمر بن خطاب نے کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3614}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3615}
-- ابوبکر اور علی کے نزدیک وظیفہ میں برابری تھی، جبکہ عمر اور عثمان کے نزدیک سابقہ اسلام کی بنیاد پر ترجیح تھی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3615}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3616}
+## پہلا جس نے اسے سیٹ کیا
+عمر بن الخطاب، دو رپورٹس کے مطابق: ایک اس لیے کہ ابو ہریرہ نے انہیں بحرین سے پیسے لائے تھے، اور دوسری اس لیے کہ انہیں فوجوں کے پیچھے چلنے کے لیے پیسے چاہیے تھے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3614}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3615}
+
+## ان کی اقسام
+- فوجی ارکان، تنظیمی شرائط کے ساتھ: پختگی، آزادی، اسلام، لڑائی کے نقصان دہ اثرات سے حفاظت، حوصلہ، اور تمام کام سے پرہیز کرنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3615}
+- جن کے پاس اختیار ہے: جیسے گورنر، قاضی، عالم، مالی پیغامبر، نماز کے رہنما، اور مؤذن۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3615}
+- ضرورت مند لوگ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3615}
+
+## دیوان بینکس
+امام الحرامین نے فرمایا: پہلی قسم محتاج اور زکات کے سب سے مستحق ہیں؛ دوسری جماعت وہ ہیں جنہیں امام اسلام کے لیے وقف کرنے کے لیے کافی ہے، اور وہ کرائے کے سپاہی ہیں جو مسلمانوں کی مدد کرتے ہیں اور جو دین کے ستون قائم کرنے کے لیے مقرر کیے جاتے ہیں جیسے قاضی، مفتی اور فقہ؛ اور تیسری جماعت بنی ہاشم اور بنی مطلب، جنہیں ان کی دولت اور یاد ضرورت کے لیے نہیں دی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3615}
+
+## دینے میں تفریق
+- ابو بکر اور علی: دیوان کے لوگوں کے درمیان آبادکاری، جو الشافعی اور ملک کا نقطہ نظر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3615}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3616}
+- عمر اور عثمان: اسلام میں برتری کو ترجیح دینا، اور عمر نے نبی کے ساتھ رشتہ داری بڑھائی، ابو حنیفہ، احمد اور عراقی فقہاء کی رائے کو اپنایا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3616}
+
+## اس کا عقلمند عورت سے تعلق
+کچھ فقہاء نے دیوان کے لوگوں کو ایک 'اقیلہ' کے طور پر ذکر کیا ہے جو خون کی رقم رکھتی ہے، جبکہ اصل میں 'عقیلہ ایک رشتہ داری یا قبیلہ تھا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3616}

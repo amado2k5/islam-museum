@@ -2,11 +2,12 @@
 id: building/timurtas-mosque-istanbul
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/timurtas-mosque-istanbul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/timurtas-mosque-istanbul.md}
 ---
 
-## Sonuç
-'Timurtaş Camii, Saman ve Şan Camii'ne yakın, Davuğlu Sokağı, 'İbn Dev' Sokağı'nda yer almakta olup, ona çok benziyor; ayrıca tuğla ve taştan yapılmış bodrum zemin katı üzerine inşa edilmiş ve büyük bir ahşap revakı var.' {cite:freely-ottoman-architecture-2011 p.146}
+## Genel Bakış
+Teymurtaş Kemi, İstanbul'da Semanvereen Kemi Caddesi'nin karşısındaki tepenin altında, "Devin Sokağı'nın Oğlu" Devoğlu Sokağı Caddesi üzerinde yer almaktadır; komşusu gibi, Mehmed Fatih döneminden kalma eski bir camidir, ancak kesin tarihi bilinmemektedir {cite:freely-ottoman-architecture-2011 p.132}.
 
-'Minaresi alışılmadıktır: balkon yerine tamamen kapalıdır ve üzerinde müezzin'in çağırdığı dört küçük kesişen açıklık vardır. Saman ve Warn camilerinin aynı türden olduğu, neredeyse fatih döneminden ikizler gibi göründüklerine inanılmaktadır, ancak her birinin tam tarihleri bilinmemektedir.' {cite:freely-ottoman-architecture-2011 p.146-147}
+## Mimari
+Samanferin Kami'ye çok benzer: kubbeli zemin katta tuğla ve taştan inşa edilmiş, büyük ahşap bir portiko ile {cite:freely-ottoman-architecture-2011 p.132}. Alışılmadık minaresinin balkonu yoktur; tamamen kapalıdır ve üst kısmına yakın dört küçük ızgara açıklık müezzinin çağrısına hizmet eder — Freilly'nin Samanferinlerin bir zamanlar paylaştığına inandığı tür, neredeyse ikiz cami gibi görünmektedir {cite:freely-ottoman-architecture-2011 p.132}.

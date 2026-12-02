@@ -1,14 +1,15 @@
 ---
 id: event/treaty-crepy-1544
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/treaty-crepy-1544.md}
 ---
 ## Summary
-Treaty between [[person/charles-v|Charles V]] and the king of France at Crépy-en-Laonnois, 18 September 1544 {cite:dawlat-uthmaniyya-salabi p. 232}.
+Treaty between [[person/charles-v|Charles V]] and the King of France at Crépy-en-Laonnois, on September 18, 1544 {cite:dawlat-uthmaniyya-salabi p. 232}.
 
-## Context
-Al-Salabi ties it to Charles's disaster before Algiers and the pressure of the Protestant rising in Germany: he had attacked north-eastern France, been repulsed under Châteaudun's walls, and had to leave for Germany {cite:dawlat-uthmaniyya-salabi p. 232}.
+## Background
+Al-Salabi draws a link between this event and the disaster Charles suffered before Algiers, as well as the pressure exerted by the Protestant revolt in Germany: he had attacked northeastern France, had been pushed back to the outskirts of Châteaudun, and had to retreat to Germany {cite:dawlat-uthmaniyya-salabi p. 232}.
 
-## Outcome
-By it [[person/khayr-al-din-barbarossa|Khayr al-Din]]'s forces evacuated Toulon and returned to Istanbul, carrying Elba and the coastal towns' booty on the way {cite:dawlat-uthmaniyya-salabi p. 232}.
+## Result
+Through this, the forces of [[person/khayr-al-din-barbarossa|Khayr al-Din]] evacuated Toulon and returned to Istanbul, taking with them the loot from the coastal cities and Elba during the journey {cite:dawlat-uthmaniyya-salabi p. 232}.

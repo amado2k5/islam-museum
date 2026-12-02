@@ -1,21 +1,22 @@
 ---
 id: place/wadi-al-mushaqqaq
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/wadi-al-mushaqqaq.md}
 ---
 
-## نبذة
-وادٍ في طريق عودة النبي من تبوك فيه ماء قليل يخرج من وشل. {cite:ibn-hisham-saqqa 4/171}
+## موجز
+واد في طريق عودة النبي من تبوك، حيث يخرج القليل من الماء من التسرب ⁦(الوسل)⁩. {cite:ibn-hisham-saqqa 4/171}
 
 ## الموقع
-لم تُسجَّل للمكان بعد معلومات عن موقعه في المتحف.
+لم يتم تسجيل أي معلومات عن موقعها بعد في المتحف.
 
 ## في المتحف
-تضم مواد المتحف عن هذا المكان: الأحداث التي جرت فيه: 1.
+تشمل مواد المتحف عن هذا المكان أحداثا وقعت هنا: 1.
 
-### الأحداث التي جرت فيه
-- [[event/water-of-wadi-al-mushaqqaq|ماء وادي المشقق]] ⁦(630م)⁩
+### الأحداث التي جرت هنا
+- [[event/water-of-wadi-al-mushaqqaq|مياه وادي المشاق]] ⁦(630 ميلادي)⁩
 
 ## ما تغطيه هذه الصفحة
-هذه الصفحة جامعة لما يربطه المتحف بالمكان من أحداث وأشخاص ومبانٍ، وليست وصفًا تاريخيًّا كاملًا له؛ ويُضاف وصف المكان وتاريخه من المصادر الأصلية مع الدفعات القادمة.
+تجمع هذه الصفحة ما يربطه المتحف بالمكان: الأحداث، الأشخاص والمباني. ليست وصفا تاريخيا كاملا للمكان. سيتم إضافة وصف للمكان وتاريخه من مصادر أولية في الدفعات القادمة.

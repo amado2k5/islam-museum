@@ -2,11 +2,11 @@
 id: place/djerba
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/djerba.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/djerba.md}
 ---
 ## Visión general
-Djerba es una isla, la mayor del norte de África, según el gazetteer Pleiades. {cite:pleiades 344440}
+Djerba es una isla, la más grande del norte de África, según el directorio geográfico de las Pléyades. {cite:pleiades 344440}
 
-## En el gazetteer Pleiades
-Pleiades, el gazetteer abierto de lugares antiguos, enumera este lugar con el título «Meninx/Lotophagitis/Girba (island)» (n.º 344440 de Pleiades), clasificado como isla, con un lapso temporal de 330 a. C. a 2100 d. C. Entre los nombres que registra figuran «Meninx» en griego, «Djerba» en inglés y «Lotophagitis insula» en latín. Señala que la Djerba moderna es la mayor isla del norte de África. {cite:pleiades 344440}
+## En el boletín de las Pléyades
+Pléiades, el directorio geográfico abierto de sitios antiguos, lista este lugar bajo el nombre de "Meninx/Lotophagitis/Girba (isla)" (Pléiades nº 344440), clasificado como isla, con un periodo que va del 330 a.C. al 2100 d.C. Entre los nombres que menciona se encuentran "Meninx" en griego, "Djerba" en francés y "Lotophagitis insula" en latín. Cabe señalar que hoy Djerba es la isla más grande del norte de África. {cite:pleiades 344440}

@@ -2,14 +2,15 @@
 id: place/jabal-al-nur
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/jabal-al-nur.md}
 ---
 
-## موجز
-جبل النور [[place/mecca|مکہ]] سے تقریباً دو میل کے فاصلے پر ایک پہاڑ ہے۔ اس میں [[place/ghar-hira|غارِ حرا]] ہے، جہاں [[person/muhammad|نبی]] بعثت سے پہلے رمضان کا مہینہ تنہائی میں گزارتے تھے، اور اسی غار میں ان پر پہلی وحی ⁦([[event/first-revelation|بدءِ الوحی]])⁩ نازل ہوئی۔ {cite:mubarakpuri-raheeq p.65} {cite:rahma-lil-alamin 1/47}۔
+## خلاصہ
+ماؤنٹ نور ایک پہاڑ ہے جو تقریبا دو میل دور ہے [[place/mecca|مکہ]]، جس میں [[place/ghar-hira|ہیرا غار]] کون تھا [[person/muhammad|نبی]] اس مہینے کے دوران، رمضان کا مہینہ جب مشن مکمل نہیں ہوا تھا، اور اسی مہینے میں ان پر پہلی وحی نازل ہوئی ⁦([[event/first-revelation|مکاشفہ کا آغاز]])⁩ {cite:mubarakpuri-raheeq p.65} {cite:rahma-lil-alamin 1/47}.
 
-## جو یہاں بیان نہیں ہوا
-کتاب نہ پہاڑ کی بلندی بیان کرتی ہے نہ اس کے نام کی وجہ؛ کتب البلدان میں جو بات آتی ہے کہ اس کا قدیم نام حرا تھا، اس کے لیے ایسا ماخذ درکار ہے جسے پڑھا اور حوالے میں لایا جا سکے۔
+## یہاں کیا بات نہیں کی گئی
+کتاب پہاڑ، اس کی بلندی، یا اس کے نام کی وجہ بیان نہیں کرتی؛ جو کتابوں میں ہے وہ ہے کہ اس کا پرانا نام ہیرا پڑھنے اور حوالہ دینے کے لیے ماخذ کا تقاضا کرتا ہے۔
 
-## چھوٹے بچوں کے لیے
-جبل النور مکہ کے قریب ایک پہاڑ ہے، جس کی چوٹی پر غارِ حرا ہے، جہاں نبی عبادت کیا کرتے تھے۔
+## نوجوان زائرین کے لیے
+جبل النور مکہ کے قریب ایک پہاڑ ہے، جس کی چوٹی پر حیرہ کی غار ہے، جہاں نبی عبادت کرتے تھے۔

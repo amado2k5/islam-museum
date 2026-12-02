@@ -2,12 +2,16 @@
 id: concept/infirad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/infirad.md}
 ---
 ## تعریف
-انفراد لغت میں تفرد کے معنی میں ہے، اور فقہاء اسے اسی معنی میں استعمال کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3515}
+لسانی طور پر، 'التحریر' ⁦(انفرادیت)⁩ ایک فعل اسم ہے جس کا مطلب انفرادیت ہے، اور فقہاء کا استعمال اس سے انحراف نہیں کرتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3515}
 
-## حکم
-- اولیاء کا انفراد: جمہور شافعیہ اور حنابلہ کے نزدیک قرعہ ڈالا جائے، اور حنفیہ کے نزدیک ہر ولی نکاح کر سکتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3515}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3516}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3517}
-- وکیلین کا انفراد: اگر موکل نے ہر ایک کو اختیار دیا ہو تو جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3518}
-- وصیین یا ناظرین کا انفراد: جمہور کے نزدیک جب موصی نے دونوں کو اکٹھا مقرر کیا ہو تو کوئی ایک تنہا تصرف نہیں کر سکتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3519}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3520}
+## ان کے فیصلوں میں فقہ کے ابواب
+- سرپرستوں میں سے کسی ایک کی خصوصی شادی: اگر سرپرست مرتبے اور رشتہ داری میں برابر ہوں اور جھگڑالو ہوں، تو شافعی اور حنبلی کے مطابق ان میں قرعہ ڈالا جاتا ہے؛ مالکیوں کے مطابق قاضی فیصلہ کرتا ہے کہ وہ کس کو بہتر سمجھتا ہے؛ اور حنفیوں کے مطابق ہر ایک شادی کر سکتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3515}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3516}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3517}
+- نابالغ کی جائیداد کا انتظام کر کے سرپرست کی واحد ملکیت: مالکی خاندان کے مطابق، اگر کوئی چچا یا بڑے بھائی اس حق کا انتظام کرتا ہے تو تقسیم جاری رہتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3517}
+- دو ایجنٹوں میں سے کسی ایک کی خصوصی نمائندگی: یہ جائز ہے اگر پرنسپل ہر ایک کو خصوصی حق تفویض کرے۔ حنفی مکتب کے مطابق، یہ ان صورتوں میں جائز ہے جہاں اتفاق رائے کے لیے باہمی اتفاق ضروری نہ ہو، جیسے تنازعات۔ خرید، فروخت اور شادی صرف ان کے اتحاد کے ذریعے جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3518}
+- ایک شراکت دار کی انفرادیت: مالک کی شراکت داری میں یہ صرف باہمی رضامندی یا باہمی اتفاق سے جائز ہے، اور آزاد شدہ ملکیت کی شراکت داری میں یہ فقہاء کے اتفاق رائے سے جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3519}
+- کسی ایک ٹرسٹی یا نگران کی انفرادیت: اکثریتی فقہاء کے مطابق، اگر وہ دونوں کے لیے وصیت نامہ کرے اور ملاقات کا واضح طور پر بیان یا مقرر کرے تو دونوں اکیلے نہیں ہیں، لیکن اگر واضح طور پر بیان کی گئی ہو تو یہ جائز ہے۔ ابو یوسف نے کہا کہ یہ جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3519}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3520}
+- بیوی کی خصوصی رہائش: زیادہ تر فقہاء کے مطابق اسے ایسا گھر رکھنے کا حق حاصل ہے جس کا گھر بند اور منسلک ہو، لیکن مالکی مکتب کے مطابق، اگر یہ شرط ہو کہ وہ شوہر کے رشتہ داروں یا رشتہ داروں کے ساتھ رہتی ہے تو وہ اس کا دعویٰ نہیں کرتی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3520}

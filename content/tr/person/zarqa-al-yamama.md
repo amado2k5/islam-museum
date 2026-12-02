@@ -2,10 +2,11 @@
 id: person/zarqa-al-yamama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/zarqa-al-yamama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/zarqa-al-yamama.md}
 ---
-## Özet
-Zarqa' al-Yamama, Jidis'ten Zarqa kadını Rabah ibn Murrah'ın kız kardeşi Yamama bint Murrah'dır. Al-Mas'udi, onun dünyada daha büyük bir vizyonu olmadığını anlatır; çünkü biniciyi üç gecelik bir yolculukta görebilmektedir. {cite:muruj-al-dhahab p. 455-456}
+## Genel Bakış
+Zarqa' al-Yamama, Jidis'ten mavi gözlü bir kadın olan Rabbah ibn Murr'un kız kardeşi Yamama bint Mur'dur. Al-Mas'udi, onu dünyada daha keskin kimse görmediği için tanımlar: üç gece uzaktaki bir şövalyeyi görmüştür {cite:muruj-al-dhahab p. 455-456}.
 
-Ağaçlar ilerlerken halkını Hasan'ın ordusu hakkında uyardı, ancak onlar onu reddetti ve Hassan onları yok etti. Sonra gözlerinin oyulmasını emretti ve içinde siyah damarlar buldu. Bunun, sürme olarak kullandığı Al-Ithamd adlı siyah bir taş olduğunu söyledi. Onu Çene kapısında çarmıha gerilmesini emretti ve adı Al-Yamama'ya verildi. {cite:muruj-al-dhahab p. 455-456}
+## Hasan Ordusu
+Ağaçlar hareket etmeye başlayınca halkını Hasan'ın ordusu hakkında uyardı, onlar da onu yalan ilan etti ve Hassan onu yok etti. Sonra gözlerinin söndürülmesini emretti ve gözlerinde siyah damarlar bulundu. Kâh, bunun antimon adı verilen siyah bir taş olduğunu ve sürme sürmek için kullandığını söyledi. Onu Juw kapısında çarmıha germesini emretti ve adı Yamama oldu {cite:muruj-al-dhahab p. 455-456}.

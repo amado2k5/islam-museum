@@ -2,11 +2,11 @@
 id: concept/canon-sensitive-organs-and-harsh-drugs
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-sensitive-organs-and-harsh-drugs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/canon-sensitive-organs-and-harsh-drugs.md}
 ---
 ## Özet
-İbn Sina, organın gücünü değerlendirmek için üçüncü bir yol ekler: duyuların zekası ve yorgunluğu. Hassas sinir organları, sokan gibi düşük kaliteli, ekşi ve zararlı ilaçlardan kaçınır ve kullanımından kaçınılması gereken üç türü sıralar {cite:canon-ibn-sina-print-v1 p.270}.
+İbn Sina, organın gücünü ölçmek için üçüncü bir yöntem ekliyor: keskinlik veya hareketsizlik; yani, yüksek hassas sinir organlarında, organik veya zararlı olsun, küçük haplar gibi düşük kaliteli ilaçlardan kaçınır ve kaçınılması gereken üç ilaç kategorisinden bahseder {cite:canon-ibn-sina-print-v1 p.270}.
 
-## Üç tür
-Kaçınılması gereken üç tür ilaç vardır: çözücüler ve kuvvet soğutucuları; bunlar çinko, kurşun tozu, yanmış bakır ve benzeri ürünler gibi farklı yöntemlere sahiptir. Bu, organın doğasına göre ilacın detaylı seçimini tamamlar {cite:canon-ibn-sina-print-v1 p.270}.
+## Üç kategori
+Kaçınılması gereken ilaçlar üç kategoriye ayrılır: çözünen maddeler, güçleri soğuyanlar ve yeşil, beyaz kurşun, yanmış bakır gibi çelişkili özelliklere sahip olanlar. Böylece, ilaç seçimi hesaplaması organın doğasına göre tamamlanır {cite:canon-ibn-sina-print-v1 p.270}.

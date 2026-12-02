@@ -1,14 +1,15 @@
 ---
 id: concept/canon-throbbing-pain
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-throbbing-pain.md}
 ---
 ## موجز
-سبب الوجع الضرباني ورم حار لا بارد، إذ البارد لا يوجع إلا أن يستحيل إلى الحار، ويحدث إذا كان العضو المجاور حساساً وقربه شريانات تضرب دائماً {cite:canon-ibn-sina-print-v1 p.150}.
+الألم النابض ناتج عن تورم ساخن وليس بارد، لأن التورم البارد لا يؤلم إلا إذا أصبح ساخنا؛ ينشأ عندما يكون العضو المجاور حساسا وشرايين قريبة تنبض باستمرار {cite:canon-ibn-sina-print-v1 p.150}.
 
 ## السبب
-سبب الوجع الضرباني ورم حار غير بارد، إذ البارد، صلباً كان أو ليناً، لا يوجع إلا أن يستحيل إلى الحار. وتفسير الضربان في حاشية الطبعة أنه وجع ناتج من نبض الشرايين {cite:canon-ibn-sina-print-v1 p.150}.
+سبب الألم النابض هو تورم ساخن وليس باردا، لأن الألم البارد، سواء كان صلبا أو ناعما، لا يؤلمه إلا إذا أصبح ساخنا. تشرح ملاحظة المحرر في النسخة المطبوعة النبض على أنه ألم ناتج عن نبض الشرايين {cite:canon-ibn-sina-print-v1 p.150}.
 
-## الشرح
-يحدث الوجع الضرباني من الورم الحار إذا كان العضو المجاور له حساساً وبقربه شريانات تضرب دائماً؛ فما دام العضو سليماً أحسّ بحركة الشريان في غور، فإذا ألم وورم صار ضربانه موجعاً {cite:canon-ibn-sina-print-v1 p.150}.
+## التفسير
+الألم النابض يأتي من تورم ساخن عندما يكون العضو المجاور حساسا وله شرايين قريبة منها تنبض باستمرار. بينما يكون ذلك العضو سليما، فإنه يشعر بحركة الشريان بعمق فقط؛ وبمجرد أن يشعر بالألم والتورم، يبدأ الخفقان نفسه بالألم {cite:canon-ibn-sina-print-v1 p.150}.

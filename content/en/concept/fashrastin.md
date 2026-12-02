@@ -1,27 +1,28 @@
 ---
 id: concept/fashrastin
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/fashrastin.md}
 ---
 
 ## Nature
-This is of the genus of fashra, with a leaf like the large ivy, and its root is black outside and yellow within {cite:canon-ibn-sina-print-v1 p.628}
+It is a plant of the genus Fashra, with leaves similar to that of great ivy, and its root is black on the outside and yellow on the inside {cite:canon-ibn-sina-print-v1 p.628}
 
 ## Actions and properties
-Like fashra in its actions, but a little weaker {cite:canon-ibn-sina-print-v1 p.628}
+Like Fashra in his actions, but a bit weaker {cite:canon-ibn-sina-print-v1 p.628}
 
 ## Joints
-It also benefits palsy greatly {cite:canon-ibn-sina-print-v1 p.628}
+This is also very beneficial for paralysis {cite:canon-ibn-sina-print-v1 p.628}
 
 ## Organs of the head
-Its heart, eaten when it first comes up, acts on epilepsy as fashra does {cite:canon-ibn-sina-print-v1 p.628}
+Its heart, consumed from its first appearance, acts on epilepsy just as fashra does {cite:canon-ibn-sina-print-v1 p.628}
 
 ## Organs of the chest
-It cleanses the chest {cite:canon-ibn-sina-print-v1 p.628}
+It purifies the chest {cite:canon-ibn-sina-print-v1 p.628}
 
 ## Excretory organs
-Its heart, eaten when it first comes up, promotes urine, and it does what fashra does in all of this {cite:canon-ibn-sina-print-v1 p.628}
+Its heart, consumed from its first appearance, promotes diuresis, and it does what fashra does in all this {cite:canon-ibn-sina-print-v1 p.628}
 
-## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-The book lists that its heart, eaten when it first comes up, brings on the menses {cite:canon-ibn-sina-print-v1 p.628}
+## Uterus, menstruation, fetus, and desire (list of labeled books, at the founder's discretion)
+The book states that her heart, consumed from its first appearance, causes menstruation {cite:canon-ibn-sina-print-v1 p.628}

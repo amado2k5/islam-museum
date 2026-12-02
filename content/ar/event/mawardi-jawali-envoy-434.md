@@ -1,11 +1,12 @@
 ---
 id: event/mawardi-jawali-envoy-434
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mawardi-jawali-envoy-434.md}
 ---
 ## موجز
-في سنة أربع وثلاثين وأربعمائة افتُتحت الجوالي في أول المحرم، فأنفذ الملك [[person/jalal-al-dawla|جلال الدولة]] من منع أصحاب الخليفة عنها وأخذ ما استخرجوه منها، فشقّ على الخليفة [[person/al-qaim-bi-amr-illah|القائم]] ذلك وخرج توقيعه إلى جلال الدولة وكان [[person/al-mawardi|الماوردي]] هو الرسول {cite:muntazam-ibn-al-jawzi j.8 p.455-456}.
+في عام 434 ه تم افتتاح الجاولي في أوائل محرم، وقام الملك [[person/jalal-al-dawla|جلال الدولة]] أرسل رجالا لمنع خدم الخليفة من دخولها واستيلاء على ما جمعوه. كان هذا يثقل كاهل الخليفة [[person/al-qaim-bi-amr-illah|القائم]]، وأرسلت مذكرته إلى جلال الدولة مع [[person/al-mawardi|المفاردي]] كرسول {cite:muntazam-ibn-al-jawzi j.8 p.455-456}.
 
-## التوقيع
-يقول الماوردي: «خرج التوقيع من الخليفة وكنت أنا الرسول»، وفيه إنكار عدوله عن شهوده والوفاء بعقوده، وما جرى من الاعتراض على الجوالي في جبايتها بعد تسليمها إلى الوكلاء نقضٌ لما عقده، والتعويل على عهده {cite:muntazam-ibn-al-jawzi j.8 p.455-456}. ويعدّها معجم الإسلام ثالث مهماته الأربع {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
+## المرسوم
+يقول الموردي: "الدستور خرج من الخليفة وكنت رسولا." يدين الرسالة تنابخه عن شهوده واحترام قسمه، ويرى أن الاعتراض على جمع الجولي بعد تسليمه للوكلاء ينفي ما تعهد به {cite:muntazam-ibn-al-jawzi j.8 p.455-456}. يعتبر EI2 هذه المهمات الثالثة من بين مهماته الأربع {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.

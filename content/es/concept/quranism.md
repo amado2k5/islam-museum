@@ -2,13 +2,13 @@
 id: concept/quranism
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/quranism.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/quranism.md}
 ---
 
-## Visión general
-El Coranismo es una corriente moderna que restringe la autoridad religiosa únicamente al Corán y cuestiona la autoridad del hadic; la investigación lo sitúa en el debate profético-autoridad moderno {cite:musa-hadith-scripture-2008}.
+## Resumen
+El Coranismo es un movimiento de hadices que limita su razón únicamente al Corán y cuestiona la autoridad del hadic; la investigación académica sobre este tema se remonta al siglo XIX. {cite:musa-hadith-scripture-2008} desde el principio hasta los debates sobre la autoridad profética.
 
-## Perspectivas
-- **Marco suní:** la Sunna es una segunda fuente autorizada inseparable del Libro, como sostiene Risala de al-Shafi'i {cite:risala-shafii}.
-- **Académico:** un cargo nacido de los debates de autoridad de los siglos XIX y XX, no una escuela clásica {cite:musa-hadith-scripture-2008}.
+## Opiniones
+- **Marco suní:** Sunnah es una segunda fuente gubernamental inseparable del Libro; como se afirma en el tratado de Al-Shafi'i {cite:risala-shafii}.
+- **Investigación académica:** Una postura moderna nacida de los debates sobre la autoridad de los hadices en los siglos XIX y XX no es de una escuela antigua {cite:musa-hadith-scripture-2008}.

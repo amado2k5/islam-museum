@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-wahid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/concept/asma-al-wahid.md}
 ---
 
 ## موجز
-الواحد: الواحد الذي لا شريك له في ذاته وصفاته وأفعاله. وهو الاسم رقم 66 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+الواحد: الذي لا شريك في الجوهر والطبيعة والفعل. هذا هو الاسم السادس والستون في قائمة أجمل أسماء الله المذكورة في حديث أبو حريرة من الترمذي {cite:jami-al-tirmidhi}; يكرس ابن قيم الجوزية فصلا لشرح هذه الأسماء في شرح الفهم {cite:jala-afham-ibn-qayyim}.
 
 ## في القرآن
-ورد الاسم في آيات، منها: [[passage/quran-12-39|12:39]]، [[passage/quran-13-16|13:16]]، [[passage/quran-14-48|14:48]]، [[passage/quran-38-65|38:65]]، [[passage/quran-39-4|39:4]]، [[passage/quran-40-16|40:16]].
+يظهر هذا الاسم في أبيات، بما في ذلك: [[passage/quran-12-39|12:39]], [[passage/quran-13-16|13:16]], [[passage/quran-14-48|14:48]], [[passage/quran-38-65|38:65]], [[passage/quran-39-4|39:4]], [[passage/quran-40-16|40:16]].
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+وروا في حديث أبي حريرة: "الله له تسعة وتسعون اسما، مئة ما عدا واحد؛ ومن يذكرها يدخل الجنة." {cite:sahih-muslim}.

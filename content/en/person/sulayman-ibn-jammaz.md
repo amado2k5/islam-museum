@@ -1,13 +1,14 @@
 ---
 id: person/sulayman-ibn-jammaz
 lang: en
-source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/sulayman-ibn-jammaz.md}
 ---
-## Overview
+## Abstract
 
-Abu al-Rabi' Sulayman ibn Muslim ibn Jammaz al-Zuhri of Medina is one of the two transmitters of the reading of [[person/abu-jafar-al-qari|Abu Ja'far]], with [[person/isa-ibn-wardan-al-hadhdha|Ibn Wardan]]. He died shortly after 170 AH. {cite:nashr-dahman-damascus-1345-v1 p. 189}
+Abu al-Rabi' Sulayman ibn Muslim ibn Jammaz al-Zurri, his freed slave al-Madani, [[person/abu-jafar-al-qari|]] Ibn Wardan [[person/isa-ibn-wardan-al-hadhdha|One of the narrators of Abu Ja'far's recitation with]] He was one of them. He died shortly after the year 170 Hijri. {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
-## His standing
+## Status
 
-Ibn al-Jazari calls him an eminent, exact and noble reader, sought out for the readings of Abu Ja'far and Nafi', which he took by reading them to both. {cite:nashr-dahman-damascus-1345-v1 p. 189} [[person/ismail-ibn-jafar-al-ansari|Isma'il ibn Ja'far al-Ansari]] read on him, and also on Nafi' and Shayba ibn Nisah. {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}
+Ibn al-Jazari described him as a distinguished and well-educated Shivabar, a noble and well-intentioned reader in the recitations of Abu Ja'far and Nafi, and he accidentally transmitted this addition from them. {cite:nashr-dahman-damascus-1345-v1 p. 189} Ismail ibn Ja'far al-Ansari (biography) also gave him [[person/ismail-ibn-jafar-al-ansari|]] and Ismail was also recited to Nafi and Shaybah ibn Nasah. {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}

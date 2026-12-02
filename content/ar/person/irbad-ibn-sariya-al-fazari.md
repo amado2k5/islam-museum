@@ -1,17 +1,18 @@
 ---
 id: person/irbad-ibn-sariya-al-fazari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/irbad-ibn-sariya-al-fazari.md}
 ---
 ## موجز
-سابع البكائين، من فزارة؛ ذكره ابن إسحاق فيمن استحملوا النبي في غزوة تبوك فلم يجد ما يحملهم عليه. {cite:ibn-hisham-saqqa 4/161}
+السابع من البكاء، من فزارة؛ يذكره ابن إسحاق من بين الذين طلبوا من النبي الخيول في حملة التبوك عندما لم يجد شيئا ليحملها. {cite:ibn-hisham-saqqa 4/161}
 
 ## في غزوة تبوك
-ذكره ابن إسحاق سابع البكائين، من فزارة، في الرجال السبعة الذين أتوا النبي يستحملونه فقال لا أجد ما أحملكم عليه فتولوا وأعينهم تفيض من الدمع. {cite:ibn-hisham-saqqa 4/161}
+ابن إسحاق يعينه السابع من البكاء، من الفازارة، من بين الرجال السبعة الذين جاءوا يطلبون من النبي الخيول — قال إنه لم يجد شيئا ليحملهم، فالتفتوا وأعينهم تفيض بالدموع. {cite:ibn-hisham-saqqa 4/161}
 
 ## القبيلة
-نسبه ابن إسحاق: من فزارة. {cite:ibn-hisham-saqqa 4/161}
+ابن إسحاق يذكر نسبه: من فزارة. {cite:ibn-hisham-saqqa 4/161}
 
 ## ملاحظات المصدر والتمريض
-- أشار المحققون إلى خلاف في تسمية بعض البكائين ⁦(حاشية ص161)⁩.
+- يشير المحررون إلى خلاف حول أسماء بعض البكاء ⁦(ملاحظة ص. 161)⁩.

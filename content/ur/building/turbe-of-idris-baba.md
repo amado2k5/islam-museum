@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 120-121"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 120-121"
 ---
 ## جائزہ
 ادریس بابا کا مقبرہ پیچ کی فصیل کے باہر شہر کے شمال مغرب میں نیار گلی پر ایک چھوٹے جنگل میں، ایک سابق مسلم قبرستان کی زمین پر ہے؛ یہ اینٹ کا ہشت پہلو گنبد دار مقبرہ ہے اور [[person/gul-baba|گل بابا]] کے مقبرے کے ساتھ ہنگری میں باقی دو بکتاشی مزاروں میں سے ایک۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121} مؤرخ ابراہیم پیچوی نے 1591ء میں ادریس بابا سے اپنی گفتگو لکھی، اور اولیا چلبی نے 1663ء میں پیچ کے بیان میں ان کا ذکر کیا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}

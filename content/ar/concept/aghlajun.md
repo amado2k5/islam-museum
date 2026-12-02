@@ -1,14 +1,16 @@
 ---
 id: concept/aghlajun
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/aghlajun.md}
 ---
 
 ## الماهية والاختيار
-خشب يؤتى به من بلاد الهند وبلاد الغرب، فيه صلابة وتنقيط وطيب الرائحة، وله قشر كالجلد موشّى بألوان مختلفة {cite:canon-ibn-sina-print-v1 p.356}.
+خشب جلب من الهند ومن الأراضي الغربية. صلب، مرقط وذو رائحة لطيفة، له لحاء يشبه الجلد مميز بألوان متنوعة {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## الطبع والأفعال
-لم يذكر النص طبعه في هذا الموضع {cite:canon-ibn-sina-print-v1 p.356}.
+المقطع لا يعطي أي طابع لذلك في هذه المرحلة {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## المنافع بحسب الأعضاء
-في الزينة: إذا مُضغ أو تُمضمض بطبيخه طيّب النكهة، وقد يُهيّأ ذروراً يُذرّ على البدن ليطيّب رائحته، ويُستعمل في البخور بدل الكندر {cite:canon-ibn-sina-print-v1 p.356}. وفي أعضاء الغذاء: إذا شُرب من الأصل بمقدار معيّن منع من لزوجة المعدة، وينفع من وجع الكبد {cite:canon-ibn-sina-print-v1 p.356}. وفي أعضاء النفض: ينفع شربه من قرحة الأمعاء والمغص، وهذا ما يشهد به ديسقوريدوس {cite:canon-ibn-sina-print-v1 p.356}.
+الزخرفة: تمضغ أو تستخدم كغسول فم في الغلي، وتحلي النفس؛ ويمكن تحويلها إلى مسحوق يرش على الجسم لرائحتها، وتستخدم في البخور بدلا من اللبان {cite:canon-ibn-sina-print-v1 p.356}. المعدة: جرعة محسوبة من الجذور، تمنع لزوجة المعدة وتساعد على ألم الكبد {cite:canon-ibn-sina-print-v1 p.356}. الأعضاء الإخراجية: شربها يساعد في تقرحات الأمعاء والشكوى؛ يقول الكتاب إن ديوسكوريدس يشهد على ذلك {cite:canon-ibn-sina-print-v1 p.356}.

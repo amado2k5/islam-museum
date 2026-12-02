@@ -1,20 +1,21 @@
 ---
 id: concept/amm-uncle
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/amm-uncle.md}
 ---
 ## موجز
-العم أخو الأب، والجمع أعمام وعمومة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11841}.
+'آم هو أخو الأب؛ الجمع هو 'مام' أو 'أمومة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11841}.
 
-## في الميراث
-ينفرد العم الشقيق بالتعصيب، ويحجبه الأب والجد والأخ وابن الأخ وإن نزل، والعم لأم من ذوي الأرحام {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11841} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11842}.
+## الميراث
+العم من جهة الأب الكامل الدم له الأولوية كعميل بعيد؛ الأب والجد والإخوة وأبناء الإخوة يمنعونه. العم من جهة الأم من الأقارب البعيدين {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11841} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11842}.
 
-## في الجنازة والنكاح
-اختلف الفقهاء في ترتيبه في غسل الميت والصلاة عليه {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11842}. وفي ولاية النكاح يأتي بعد الأب والجد والأخ وابن الأخ، ويرى الجمهور أن له إجبار موليته، ويرى الحنفية أنه لا يجبر الكبيرة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11842} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11843}.
+## غسل الموتى والزواج
+يختلف الفقهاء حول مكانه في غسل ودعاء الموتى {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11842}. في وصاية الزواج يأتي بعد الأب والجد والإخوة والأخوة؛ ويسمح له الأغلبية بإجبار وصيته، بينما ينكر الحنفية إجبار امرأة بالغة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11842} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11843}.
 
-## في الحضانة
-يلي العم في الحضانة بحسب ترتيب الإرث، ويقدم العم الشقيق على العم لأب {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11843}.
+## الحضانة
+في الحجز يصنف حسب الميراث، والعم الكامل الدم يسبق نصف الدم {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11843}.
 
 ## مواطن البحث
-تُنظر أحكام الإرث في «إرث»، والحضانة في «حضانة»، والعمة في «عمة» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
+يعامل الميراث تحت «الوراث»، والحضانة تحت «الحدانة»، والعمة من جهة الأب تحت «أما» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.

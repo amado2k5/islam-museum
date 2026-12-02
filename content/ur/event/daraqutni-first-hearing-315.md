@@ -2,10 +2,11 @@
 id: event/daraqutni-first-hearing-315
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/daraqutni-first-hearing-315.md}
 ---
-## جائزہ
-دارقطنی نے بغداد میں ابوالقاسم بغوی، ابن ابی داؤد، ابن صاعد، حسین بن محاملی اور بہتوں سے سنا — سب انہی بزرگ مشائخ کی نسل سے تھے جو تقریباً 316–318ھ میں فوت ہوئے، لہٰذا ان سے سماعت دس برس کی عمر کے لگ بھگ ہوئی {cite:tarikh-islam-dhahabi p.101} {cite:muntazam-ibn-al-jawzi j.7 p.183}۔
+## خلاصہ
+بغداد میں، الدرقونی نے ابو القاسم الباغاوی، ابن ابی داؤد، ابن سعید، الحسین ابن المحمدی اور کئی دیگر سے سنا — جو سب بغداد کے عظیم شیوخ کی نسل سے تھے جو تقریبا 316–318 میں وفات پا گئے، اس لیے انہوں نے ان کے بارے میں تقریبا دس سال کی عمر سے پہلے ہی سنا {cite:tarikh-islam-dhahabi p.101} {cite:muntazam-ibn-al-jawzi j.7 p.183}.
 
-## صفار کے مجلس میں جوانی
-منقول ہے کہ جوانی میں وہ اسماعیل صفار کے مجلس میں جز نقل کر رہے تھے جب صفار املا کرا رہے تھے؛ کہا گیا کہ نقل کے ساتھ سماعت صحیح نہیں، تو انہوں نے جواب دیا کہ میری فہم تمہاری فہم سے مختلف ہے، پھر املا شدہ اٹھارہ حدیثیں اسانید و متون سمیت ترتیب سے آخر تک گنوائیں اور لوگ حیران رہ گئے {cite:muntazam-ibn-al-jawzi j.7 pp.183-184} {cite:tarikh-islam-dhahabi pp.102-103}۔
+## پیلے دائرے میں نوجوان
+کہا جاتا ہے کہ اپنی جوانی میں وہ اسماعیل الصفار کے حلقے میں جاتے تھے جب وہ 'قصلہ' کی تحریر کر رہے ہوتے تھے؛ انہیں بتایا گیا کہ جو 'صبد' سنتا ہے اس کے پاس صحیح آسمان نہیں ہوتا، تو انہوں نے جواب دیا کہ ان کی سمجھ ان کی مشکل سمجھ سے مختلف ہے۔ پھر انہوں نے اٹھارہ احادیثیں گنی جو انہوں نے لکھی، جن میں نقل کی زنجیریں اور آخری حدیث تک ترتیب کے مطابق متون شامل تھے، جنہوں نے لوگوں کو حیران کر دیا {cite:muntazam-ibn-al-jawzi j.7 pp.183-184} {cite:tarikh-islam-dhahabi pp.102-103}.

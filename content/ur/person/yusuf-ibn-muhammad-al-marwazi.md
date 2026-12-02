@@ -2,9 +2,11 @@
 id: person/yusuf-ibn-muhammad-al-marwazi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yusuf-ibn-muhammad-al-marwazi.md}
 ---
-## خلاصہ
-یوسف بن محمد بن یوسف مروزی کو متوکل نے اپنی خلافت کے دو برسوں کے لیے آرمینیا کا والی بنایا۔ انھوں نے خلاط میں اس علاقے کے بطریق بقراط بن اشوط کو گرفتار کیا اور اسے سرِ من رأیٰ بھیج دیا۔ ان کے عامل ملاء بن احمد نے سیسجان میں دیر الاقداح کی حرمت پامال کی، جس پر بطریقوں نے آپس میں خط و کتابت کی اور خویثیہ کو ابھارا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+یوسف ابن محمد بن یوسف المروازی۔ المتوکل نے انہیں اپنی خلافت کے دو سال کے لیے آرمینیا کا گورنر مقرر کیا۔ انہوں نے بخراد کو خلات میں گرفتار کیا، جس نے انہیں خبردار کیا اور انہیں سامرا لے گئے۔ ان کے ایجنٹ، ملا ابن احمد، نے سیساجان میں خانقاہ جام کی خلاف ورزی کی، اس لیے بزرگوں نے خطوط کا تبادلہ کیا اور خفیہ طور پر خویثیہ کو پیغامات بھیجے {cite:futuh-buldan-maarif-1407}.
 
-خویثیہ نے یوسف پر اس وقت حملہ کیا جب ان کے ساتھی گاؤں میں بکھرے ہوئے تھے۔ انھوں نے انھیں قتل کر دیا اور ان کے لشکر کا سامان اپنے قبضے میں لے لیا۔ تفصیل کے لیے دیکھیں [[event/killing-of-yusuf-al-marwazi|یوسف مروزی کا قتل]]۔ {cite:futuh-buldan-maarif-1407}
+## وفات
+انہوں نے پیٹرن میں اس کے خلاف بغاوت کی، جب اس کے ساتھی دیہاتوں میں بکھر گئے، اسے قتل کر دیا اور اس کی فوج پر قبضہ کر لیا۔ دیکھیں [[event/killing-of-yusuf-al-marwazi|یوسف المروادی کا قتل]] {cite:futuh-buldan-maarif-1407}.

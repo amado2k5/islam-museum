@@ -1,12 +1,13 @@
 ---
 id: building/khawarnaq-palace
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/khawarnaq-palace.md}
 ---
 
-## موجز
-قصر الخورنق من قصور الحيرة المشهورة التي ضربت بها العرب الأمثال؛ اختلف أهل الأثر في بانيه فقال الهيثم بن عدي: الذي أمر ببنائه النعمان بن امرئ القيس بن عمرو بن عدي ملك ثمانين سنة وبناه في ستين سنة، وكان بانيه رجلاً من الروم يقال له سنمار {cite:mujam-al-buldan v4}.
+## نظرة عامة
+كان قصر الخوارناق من بين القصور الشهيرة في الحيرة التي اعتبرها العرب ككلمات مرافقة؛ يختلف الناقلون حول بنائه — يقول الهيثم بن عدي إنه أمر به النعمان بن إمري القيس، الذي حكم ثمانين عاما وبناه في ستين عاما، وكان مهندسه بيزنطي يدعى سنمار {cite:mujam-al-buldan v4}.
 
 ## في المصادر
-يذكر ياقوت للخورنق معانٍ أخرى: بلداً بالمغرب، وقرية على نصف فرسخ من بلخ تُدعى خبنك، وموضعاً بالكوفة قال فيه أبو منصور إنه نهر؛ أما الخورنق الذي ذكرته العرب في أشعارها فهو عند أهل الأثر قصر كان بظهر الحيرة {cite:mujam-al-buldan v4}.
+يسجل ياقوت أيضا معاني أخرى للاسم: بلد في الغرب، وقرية تبعد نصف فرسخ عن بلخ تسمى خبنك، ومكان في الكوفة أطلق عليه أبو منصور اسم النهر؛ لكن خوارناق في الشعر والمثل العربي هو، في نظر التقليديين، القصر على أطراف الحيرة {cite:mujam-al-buldan v4}.

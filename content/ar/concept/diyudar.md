@@ -1,18 +1,20 @@
 ---
 id: concept/diyudar
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/diyudar.md}
 ---
 
 ## الماهية والاختيار
-الماهية: هو جنس من الأبهل يُقال له الصنوبر الهندي، وتشبه عيدانه عيدان الزرنباد، وفيه حدّة يسيرة. وشير ديودار، وهو لبنه، حار حريف مُعطِّش. {cite:canon-ibn-sina-print-v1 p.440}
-الطبع: يبسه في الثالثة أكثر من حرّه. {cite:canon-ibn-sina-print-v1 p.440}
+الطبيعة: نوع من الصنوبر يسمى الصنوبر الهندي، سيقان الصنوبر تشبه سيقان الزرناباد؛ له حدة خفيفة. حليبه ساخن ونفاذي وسبب العطش. {cite:canon-ibn-sina-print-v1 p.440}
+الطباع: جفافه، من الدرجة الثالثة، أكبر من حرارته. {cite:canon-ibn-sina-print-v1 p.440}
 
 ## الأفعال والخواص
-لبنه فيه حرافة تحرق، وفي قيء جوهره قبض. {cite:canon-ibn-sina-print-v1 p.440}
+حليبه له نفاذة حارقة، وجوهره المقيء مقيء له قاص. {cite:canon-ibn-sina-print-v1 p.440}
 
 ## المنافع بحسب الأعضاء
-آلات المفاصل: جيّد لاسترخاء العصب والفالج واللقوة، ولا شيء أفضل منه في ذلك. {cite:canon-ibn-sina-print-v1 p.440}
-أعضاء الرأس: ينفع من الأمراض الباردة في الدماغ. {cite:canon-ibn-sina-print-v1 p.440}
-أعضاء الغذاء: لبنه يُعطّش. {cite:canon-ibn-sina-print-v1 p.440}
-أعضاء النفض: يفتّت الحصاة في الكلية والمثانة، ويحبس الطبيعة، ويزيل استرخاء المقعدة عند القعود في طبيخه. {cite:canon-ibn-sina-print-v1 p.440}
+المفاصل: جيدة للترهل العصبي، الشلل والشلل الوجهي؛ الكتاب يقول إن لا شيء أفضل لهذه الحالات. {cite:canon-ibn-sina-print-v1 p.440}
+الرأس: مفيد لأمراض نزلات البرد في الدماغ. {cite:canon-ibn-sina-print-v1 p.440}
+الأعضاء الهضمية: حليبها يسبب العطش. {cite:canon-ibn-sina-print-v1 p.440}
+الأعضاء الإخراجية: يقوم بتفكيك الحصى في الكلى والمثانة، ويربط الأمعاء، ويزيل ترهل الشرج عند الجلوس في غليها. {cite:canon-ibn-sina-print-v1 p.440}

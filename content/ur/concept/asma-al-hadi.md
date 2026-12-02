@@ -2,14 +2,15 @@
 id: concept/asma-al-hadi
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-hadi.md}
 ---
 
-## موجز
-الهادي: ہادی — جو بندوں کو حق کی طرف رہنمائی کرے اور راستہ دکھائے۔ یہ ترمذی کی روایت میں اسمائے حسنیٰ کی گنتی کا نمبر 94 ہے {cite:jami-al-tirmidhi}؛ ابن قیم جوزیہ نے جلاء الافہام میں ان ناموں کی تشریح کا باب الگ کیا {cite:jala-afham-ibn-qayyim}۔
+## جائزہ
+الہادی — رہنما۔ یہ ابو ہریرہ کے حدیث میں اللہ کے سب سے خوبصورت ناموں کی فہرست میں نام کا نمبر 94 ہے {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے ان ناموں کی وضاحت کے لیے 'تفہیم کی وضاحت' سے ایک باب مختص کیا {cite:jala-afham-ibn-qayyim}.
 
 ## سنت میں
-ابو ہریرہ کی روایت: «اللہ کے نامیران نام ہیں، سو کم ایک؛ جو انہیں یاد رکھے جنت میں داخل ہوگا» {cite:sahih-muslim}۔
+ابو ہریرہ کہتے ہیں: "اللہ کے نام ننانوے ہیں — ایک سو کم ایک سے؛ جو گنے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
 
 ## لوگوں کی زندگیوں میں
-اور سیرت میں ہدایت کا تجلی: سلمان فارسی کا حق کی تلاش میں سفر، مجوسیت سے مسیحیت تک، یہاں تک کہ اللہ نے مدینے میں اسلام کی ہدایت دی۔ {cite:mubarakpuri-raheeq}
+سیرہ میں رہنمائی کے مظاہروں میں سلمان فارسی کا سچائی کی تلاش کا سفر ہے—زرتشتیت سے عیسائیت تک—یہاں تک کہ خدا نے انہیں مدینہ میں اسلام کے لیے بچایا۔ {cite:mubarakpuri-raheeq}

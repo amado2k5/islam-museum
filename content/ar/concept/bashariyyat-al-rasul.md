@@ -1,14 +1,15 @@
 ---
 id: concept/bashariyyat-al-rasul
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/bashariyyat-al-rasul.md}
 ---
 ## موجز
-يرى الشعراوي أن بشرية الرسول ضرورية لتمام الرسالة، لأنه لا بد أن يكون من جنس قومه ليكون قدوة يطبق المنهج أمامهم. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}
+يرى الشعروي أن إنسانية الرسول ضرورية لاكتمال الرسالة: يجب أن يكون من نوع شعبه ليكون نموذجا يطبق الطريقة أمامهم. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}
 
-## اعتراض الكفار
-يعرض الشعراوي اعتراض الكفار على بشرية الرسول بآيات مثل قوله تعالى في سورة الفرقان، ويذكر أن أهل مكة عرفوه بالصدق والأمانة قبل الرسالة، فشكوكهم مفتعلة. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}
+## اعتراض الكافر
+يعرض الشعروي اعتراض الكفار على إنسانية الرسول، ويلاحظ أن المكة كانوا يعرفونه صادقا وجديرا بالثقة قبل مهمته، لذا كانت شكوكهم مصطنعة. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}
 
 ## رأي المؤلف
-هذا تفسير الشعراوي ويُنسب إليه. لم تُعرض آراء أخرى في بشرية الرسول، ولم تُراجع بعد.
+هذه قراءة الشعراوي وتنسب إليه. لا توجد وجهة نظر أخرى عن إنسانية الرسول في هذه الصفحات، ولم يتم التحقق منها.

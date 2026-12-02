@@ -1,14 +1,16 @@
 ---
 id: concept/isfanakh
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/isfanakh.md}
 ---
 
 ## الماهية والاختيار
-الإسفاناخ هو السبانخ، وهو فارسي معرّب، كما يُفيده هامش المحقق {cite:canon-ibn-sina-print-v1 p.375}. والكتاب يذكره معروفاً لا يحتاج إلى وصف {cite:canon-ibn-sina-print-v1 p.375}.
+الإسفانخ تعني السبانخ. تشير هامش المحرر إلى التعريف وتصف الكلمة بأنها استعارة فارسية إلى العربية {cite:canon-ibn-sina-print-v1 p.375}. يتعامل الكتاب مع الأمر كمعروف جيدا دون أن يقدم أي وصف {cite:canon-ibn-sina-print-v1 p.375}.
 
 ## الطبع والأفعال
-بارد رطب في آخر الأولى {cite:canon-ibn-sina-print-v1 p.375}. مليّن، وغذاؤه أجود من غذاء السرمق {cite:canon-ibn-sina-print-v1 p.375}. وفيه قوّة جالية غسّالة، ويقمع الصفراء، وربما نفرت المعدة عن ورقه، فيُروَق ثم يؤكل {cite:canon-ibn-sina-print-v1 p.375}.
+بارد ورطب في نهاية الدرجة الأولى {cite:canon-ibn-sina-print-v1 p.375}. إنه ملين، وقيمته الغذائية أفضل من بورسلان {cite:canon-ibn-sina-print-v1 p.375}. له قوة تنظيف وغسل ويقمع الصفراء؛ أحيانا يرفض المعدة الورقة، فيجعلها مقبولة ثم تؤكل {cite:canon-ibn-sina-print-v1 p.375}.
 
 ## المنافع بحسب الأعضاء
-في أعضاء النفس والصدر: ينفع من الصدر والرئة الحارة أكلاً وطلاءً {cite:canon-ibn-sina-print-v1 p.375}. في آلات المفاصل: ينفع أوجاع الظهر الدموية {cite:canon-ibn-sina-print-v1 p.375}. في أعضاء النفض: ليّن للبطن {cite:canon-ibn-sina-print-v1 p.375}.
+الصدر والرئة: يساعد في علاج مشاكل الصدر والرئتين الساخنة، سواء تم تناولها أو تطبيقها {cite:canon-ibn-sina-print-v1 p.375}. المفاصل: يساعد في آلام الظهر الناتجة عن الدم {cite:canon-ibn-sina-print-v1 p.375}. الأعضاء الإخراجية: ترخي الأمعاء {cite:canon-ibn-sina-print-v1 p.375}.

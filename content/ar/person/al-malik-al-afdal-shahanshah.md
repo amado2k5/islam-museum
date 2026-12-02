@@ -1,11 +1,12 @@
 ---
 id: person/al-malik-al-afdal-shahanshah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-malik-al-afdal-shahanshah.md}
 ---
-## موجز
-أبو القاسم شاهنشاه الملقب الملك الأفضل بن أمير الجيوش بدر الجمالي؛ ولي الوزارة موضع أبيه في حياته لما مرض، وأقام المستعلي أحمد مقام أبيه المستنصر واستمر على الوزارة، وكان حسن التدبير فحل الرأي. {cite:wafayat-ayan}
+## نظرة عامة
+أبو القاسم شاهنشاه، الملقب بالملك الأفدال، ابن أمير الجيوش بدر الجمالي؛ تولى الوزير بدلا من والده أثناء مرضه، ونصب المستعلي أحمد بدلا من والده المستنصر، وظل وزيرا — رجلا ذا إدارة جيدة وحكم حاسم. {cite:wafayat-ayan}
 
-## مقتله
-وهو الذي أقام الآمر بن المستعلي موضع أبيه في المملكة ودبر دولته وحجر عليه ومنعه من ارتكاب الشهوات، فحمله ذلك على أن عمل على قتله، فأُوثب عليه جماعة فقتلوه؛ وكان يسكن بمصر في دار الملك التي على نحر النيل. {cite:wafayat-ayan}
+## اغتياله
+هو من وضع الأمير بن المستعلي مكان والده، وأدار دولته وحبسه، منعا إياه من الغفران — مما دفع الأمير للعمل من أجل قتله؛ قفزت عليه عصابة وقتلوه. كان يقيم في مصر عند دار الملك على ضفاف النيل. {cite:wafayat-ayan}

@@ -2,19 +2,15 @@
 id: building/qubbat-al-mazalim-muhtadi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-13
-  source: content/en/building/qubbat-al-mazalim-muhtadi.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/building/qubbat-al-mazalim-muhtadi.md}
 ---
-## Vue d’ensemble
-Coupole à quatre portes bâtie par [[person/al-muhtadi|al-Muhtadi]] (255–256 H), où il entendait les plaintes du peuple et de l’élite. {cite:tarikh-dawla-abbasiyya-taqqush p.166}
+## Vue d'ensemble
+Un dôme construit par le calife [[person/al-muhtadi|al-Muhtadi]] (255–256 H), avec quatre portes. Il s'y assit pour entendre les plaintes du peuple ordinaire et de l'élite. {cite:tarikh-dawla-abbasiyya-taqqush p.166}
 
-## Dans ses réformes
-Taqqush dit qu’al-Muhtadi commença par lui-même, abandonnant faste et parures, ordonnant le bien et interdisant le mal. Chaque vendredi, il allait à la mosquée du vendredi, prêchait et dirigeait la prière ; il surveillait les bureaux gouvernementaux. {cite:tarikh-dawla-abbasiyya-taqqush p.166}
+## Dans le contexte de ses réformes
+Taqqush explique qu'al-Muhtadi a commencé son programme de réforme avec lui-même : il s'est dépouillé de la faste et de l'ornement de la vie, et a imposé ce qui est juste et interdit ce qui est mal. Chaque vendredi, il allait à la mosquée de la congrégation, prêchait au peuple et le guidait dans la prière, et il supervisait les bureaux gouvernementaux. {cite:tarikh-dawla-abbasiyya-taqqush p.166}
 
-Sa sévérité pesa lourdement sur peuple et élite, qui finirent par se lasser. {cite:tarikh-dawla-abbasiyya-taqqush p.166}
+Il ajoute que sa sévérité pesait lourdement sur le peuple ordinaire et l'élite, jusqu'à ce qu'ils en finissent par se lasser. {cite:tarikh-dawla-abbasiyya-taqqush p.166}
 
-L’emplacement à [[place/samarra|Samarra]] vient des données du musée.
+L'emplacement du dôme dans [[place/samarra|Samarra]] est indiqué dans les données du musée.

@@ -1,11 +1,12 @@
 ---
 id: event/konya-jimri-karamanid-675
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/konya-jimri-karamanid-675.md}
 ---
 ## موجز
-في سنوات ٦٧٥–٦٧٧هـ/١٢٧٧–١٢٧٨م احتل القرمانيون قونية مؤقتًا قادمين من جبال طوروس الغربية، ونصّبوا فيها سلجوقيًا زائفًا عُرف بجمري. {cite:encyclopaedia-of-islam-2 vol. 5.1 pp. 287-288}
+بين 675 و677/1277-78، احتل الكرامانيون في جزر الثور الغربي قونية مؤقتا ونصبوا ما يسمى سلطان السلاجقة يدعى جمري هناك. {cite:encyclopaedia-of-islam-2 vol. 5.1 pp. 287-288}
 
-## مقدمة الانحسار
-كانت هذه أول حلقة في انتقال مراكز النشاط السياسي عن قونية مع قيام الحماية المغولية على الأناضول السلجوقي وتعاظم المشيخات التركمانية الطرفية على حسابها؛ ومع ذلك احتفظت المدينة بحيوية ثقافية ودينية تُشهد عليها أوقاف وعمائر أمراء القرمانيين وأعيانهم. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 288}
+## أول علامة على التراجع
+مثل هذا الحدث بداية التحول التدريجي للمراكز السياسية بعيدا عن قونية، حيث تم تأسيس الحماية المغولية على الأناضول السلاجقة واكتسبت الإمارات التركمانية الطرفية أهمية على حساب العاصمة؛ ومع ذلك، احتفظت المدينة بالحيوية الثقافية والدينية، كما يتضح من الوقف والبناءات التي كلفها أمراء الكارامانيون والشخصيات البارزة. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 288}

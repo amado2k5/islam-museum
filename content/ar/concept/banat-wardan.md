@@ -1,20 +1,21 @@
 ---
 id: concept/banat-wardan
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/banat-wardan.md}
 ---
-
 ## الماهية والاختيار
-خنافس وصراصير {cite:canon-ibn-sina-print-v1 p.414}. وفي الهامش أن هذا الاسم يعني الخنافس والصراصير.
+الخنافس والصراصير {cite:canon-ibn-sina-print-v1 p.414}. ملاحظة المحرر تعطي هذا المعنى.
 
 ## الطبع والأفعال
-الطبع غير مذكور بصيغة مستقلة في هذا المدخل {cite:canon-ibn-sina-print-v1 p.414}.
+هذا الدليل لا يوفر طبيعا مميزا {cite:canon-ibn-sina-print-v1 p.414}.
 
 ## المنافع بحسب الأعضاء
-أعضاء النفض: ينفع من أوجاع الأرحام والكلى بعد أن يُكسر تحليله بزيت وموم ومح البيض، ويدرّ البول والطمث، ويُسقط {cite:canon-ibn-sina-print-v1 p.414}، وينفع مع قردمانا البواسير {cite:canon-ibn-sina-print-v1 p.414}.
+الأعضاء الإخراجية: ينسب إليها الكتاب تأثيرا ضد آلام الرحم والكلى بعد أن يقلل تأثيرها المعالج بالزيت والشمع وصفار البيضة؛ ويقال إنها تعزز البول والحيض وتطرد [الجنين] {cite:canon-ibn-sina-print-v1 p.414}. مع القاردومانا، ستساعد في مكافحة البواسير {cite:canon-ibn-sina-print-v1 p.414}.
 
-الحمّيات: نافع للنافض {cite:canon-ibn-sina-print-v1 p.414}.
+الحمى: قد تساعد في مقاومة القشعريرة {cite:canon-ibn-sina-print-v1 p.414}.
 
-السموم: ينفع من سموم الهوام {cite:canon-ibn-sina-print-v1 p.414}.
+السموم: قد تساعد ضد سموم الحيوانات الصغيرة {cite:canon-ibn-sina-print-v1 p.414}.
 
-الأبدال: بدله قيسور {cite:canon-ibn-sina-print-v1 p.414}.
+البدلاء: البديل هو القيسور {cite:canon-ibn-sina-print-v1 p.414}.

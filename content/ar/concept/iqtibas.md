@@ -1,17 +1,18 @@
 ---
 id: concept/iqtibas
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/iqtibas.md}
 ---
 ## التعريف
-الاقتباس في اللغة طلب القبس، وفي الاصطلاح تضمين المتكلم كلامه شيئا من القرآن أو الحديث على وجه لا يشعر بأنه منهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3155}
+إقتباس هو نسج قطعة من القرآن أو الحديث في الكلام الخاص بالإنسان حتى لا يقدم كاقتباس. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3155}
 
-## أنواعه
-ينقسم إلى ما لم يُنقل فيه المقتبَس عن معناه الأصلي، وإلى ما نُقل فيه عن معناه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3155}
+## الأنواع
+إما أن تحتفظ الكلمات المستعارة بمعناها أو حيث تتحول إلى معنى جديد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3155}
 
-## حكمه
-يجيزه جمهور الفقهاء في الجملة إذا كان لمقاصد شرعية، ولا يجوز في الكلام الفاسد. واشتهر عند المالكية تحريمه، وفرق بعضهم بين الشعر والنثر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3156}
+## الحكم
+يسمح معظم الفقهاء بذلك عموما لأغراض مشروعة، لكن ليس في الكلام الفاسد. المالكيين معروفون بمنعه وبعضهم يميز بين الشعر والنثر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3156}
 
-## تقسيم السيوطي
-نقل السيوطي عن شرح بديعية ابن حجة أنه ثلاثة: مقبول في الخطب والمواعظ والعهود، ومباح في الغزل والرسائل والقصص، ومردود، وهو على ضربين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3157}
+## فرقة السويوتي
+السيوتي، مستشهدا بابن الحجة، يقدم ثلاثة أنواع: مقبولة في الخطب والتنبيهات والعهود؛ مسموح بها في الحب الشعر والرسائل والحكايات؛ ومرفوضة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3157}

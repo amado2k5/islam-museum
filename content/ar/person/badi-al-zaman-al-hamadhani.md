@@ -1,13 +1,14 @@
 ---
 id: person/badi-al-zaman-al-hamadhani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/badi-al-zaman-al-hamadhani.md}
 ---
-## موجز
-أبو الفضل أحمد بن الحسين، المعروف ببديع الزمان الهمذاني، صاحب «المقامات» والرسائل. يصفه كتاب «شذرات الذهب» بأنه فصيح وشاعر مجيد، ويذكر أن الحريري اقتدى به في مقاماته. {cite:shadharat-dhahab p.158-159}
+## نظرة عامة
+أبو الفضل أحمد بن الحسين، المعروف باسم بادع الزمان الحماضني، مؤلف "المقامات" والرسائل. يصفه "شذرة الذهب" بأنه بليغ وشاعر ممتاز، ويقول إن الحريري تبعه في مقامه. {cite:shadharat-dhahab p.158-159}
 
-توفي بهراة يوم الجمعة الحادي عشر من جمادى الآخرة سنة 398هـ. وتذكر الرواية أنه مات مسموماً، وقيل أصابته سكتة فعُجّل دفنه. {cite:shadharat-dhahab p.158-159}
+توفي في هرات يوم الجمعة الحادي عشر من جمادة الأخيرة 398 ه. يقول التقرير إنه تعرض للتسمم، ويقال أيضا إنه أصيب بسكتة دماغية ودفن بسرعة. {cite:shadharat-dhahab p.158-159}
 
 ## أعمال في مدونة OpenITI
-تحفظ مدونة OpenITI لهذا المؤلف تحت المعرّف 0398BadicZamanHamadhani 2 من الأعمال، منها: ديوان بديع الزمان الهمذاني، مقامات بديع الزمان الهمذاني. {cite:openiti-corpus 0398BadicZamanHamadhani}
+يحتوي مجموعة OpenITI على عملين تحت المعرف المؤلف 0398BadicZamanHamadhani، من بينهما: Diwan; Maqamat. {cite:openiti-corpus 0398BadicZamanHamadhani}

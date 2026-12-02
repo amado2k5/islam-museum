@@ -1,17 +1,19 @@
 ---
 id: concept/hurba
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/hurba.md}
 ---
 
 ## الماهية
-يقال لها أيضاً اسم آخر من أصل يوناني، وهو متروك هنا. وهي بزر مثلث كالحربة، ورقه مثلث شبيه بورق نبات آخر يسميه الكتاب باسم يوناني، وهو متروك هنا. {cite:canon-ibn-sina-print-v1 p.488}
+يمنحها الكتاب اسما آخر من أصل يوناني، لكنه ترك هنا. إنها بذرة ثلاثية الزوايا تشبه الرمح، بورقة ثلاثية الزوايا تشبه ورقة نبات آخر يسميه الكتاب باليونانية أيضا. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## الطبع
-البستاني حرارته قليلة، والبري حرارته في الثانية. {cite:canon-ibn-sina-print-v1 p.488}
+النوع الحديقي يحتوي على حرارة قليلة؛ النوع البري حار من الدرجة الثانية. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## المنافع بحسب الأعضاء
-الجراح والقروح: يدمل طريّه الجراحات. {cite:canon-ibn-sina-print-v1 p.488}
-أعضاء الغذاء: قشره بالخل على الطحال، وورقه يابساً إذا شُرب أبرأ الطحال. {cite:canon-ibn-sina-print-v1 p.488}
-تقرير مُعلَّم، يُعرض على الحكم: يُقال إنه يدرّ، خصوصاً ورقه، ولا يبيّن الكتاب أهو للبول أم للطمث. {cite:canon-ibn-sina-print-v1 p.488}
+الجروح والقرحات: عشبها الطازج يشفي الجروح. {cite:canon-ibn-sina-print-v1 p.488}
+أعضاء الهضم: قشرته المغطاة بالخل على الطحال، وورقه المجفف الذي يشربه، يقال إنه يعالج الطحال. {cite:canon-ibn-sina-print-v1 p.488}
+الإدراج المعنون، مخصص لحكم المؤسس: يقول الكتاب إنه يعزز التدفق، خاصة الورقة، ولا يذكر ما إذا كان البول أو الحيض يقصد به. {cite:canon-ibn-sina-print-v1 p.488}
 

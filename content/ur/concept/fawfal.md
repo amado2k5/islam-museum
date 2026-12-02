@@ -2,20 +2,21 @@
 id: concept/fawfal
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/fawfal.md}
 ---
 
 ## ماہیت
-ہند کے ایک پودے کا پھل جس کی شکل جائفل جیسی ہے مگر فوفل سرخ رنگ اور توڑنے میں سخت ہے، اور توڑنے پر اس کے ٹکڑے بھربھرے ہو جاتے ہیں؛ اس کی خوشبو اچھی ہے، اہلِ ہند اسے منہ کی خوشبو کے لیے کھاتے ہیں، یہ دانتوں کو سرخ کرتا ہے اور اس کی قوت صندل کی قوت کے قریب ہے {cite:canon-ibn-sina-print-v1 p.625}۔
+بھارتی پودے کا پھل جائفل سے مشابہت رکھتا ہے، سوائے اس کے کہ فالف سرخ اور ٹوٹنے میں مشکل ہوتا ہے، اور جو حصے ٹوٹنے پر گر جاتے ہیں ان کی خوشبو خوشگوار ہوتی ہے۔ بھارت کے لوگ اسے خوشبودار سمجھتے ہیں، جس سے دانت سرخ ہوتے ہیں اور یہ صندل کی لکڑی کے قریب مضبوط ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.625}
 
 ## مزاج
-تیسرے درجے میں ٹھنڈا اور اسی میں خشک ہے {cite:canon-ibn-sina-print-v1 p.625}۔
+ٹھنڈا اور خشک تیسری درجے کا اندرونی حصہ {cite:canon-ibn-sina-print-v1 p.625}
 
-## افعال اور خواص
-بہت ٹھنڈک دینے والا اور قابض ہے {cite:canon-ibn-sina-print-v1 p.625}۔
+## افعال اور خصوصیات
+انتہائی تازگی بخش اور دلکش {cite:canon-ibn-sina-print-v1 p.625}
 
 ## ورم اور پھنسیاں
-گرم اور سخت ورموں کے لیے اچھا ہے {cite:canon-ibn-sina-print-v1 p.625}۔
+گرم اور گھنی سوجن کے لیے موزوں {cite:canon-ibn-sina-print-v1 p.625}
 
-## آنکھ کے اعضاء
-جس کی آنکھ سوجی ہوئی ہو اس کے لیے موزوں ہے، اور ضماد کے طور پر پپوٹوں کی طرف مادوں کو آنے سے روکتا ہے {cite:canon-ibn-sina-print-v1 p.625}۔
+## آنکھوں کے اعضاء
+آنکھوں کی سوزش میں مبتلا افراد کے لیے موزوں، اور کمپریس میں، یہ مادے پلکوں پر بیٹھنے سے روکتا ہے۔ {cite:canon-ibn-sina-print-v1 p.625}

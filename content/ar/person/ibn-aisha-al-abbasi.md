@@ -1,15 +1,16 @@
 ---
 id: person/ibn-aisha-al-abbasi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-aisha-al-abbasi.md}
 ---
 
-## موجز
-إبراهيم بن محمد بن عبد الوهاب بن إبراهيم الإمام، من ولد العباس بن عبد المطلب، وقد وصفه المسعودي بأنه أخو السفاح والمنصور. ركب إليه المأمون بالليل إلى المطبق حتى قتله سنة 209هـ، وقُتل معه محمد بن إبراهيم الأفريقي. {cite:muruj-al-dhahab p.428}
+## نظرة عامة
+إبراهيم بن محمد بن عبد الوهاب بن إبراهيم الإمام، من نسل العباس بن عبد المتطلب. يصفه المسعودي بأنه أخ الصفة والمنصور. ركب المأمون إليه ليلا إلى سجن المتحفظ وقتله في 209 ه. قتل محمد بن إبراهيم الأفريقي معه. {cite:muruj-al-dhahab p.428}
 
-## صلبه
-يقول المسعودي إنه أول عباسي صُلب في الإسلام. {cite:muruj-al-dhahab p.428}
+## الصلب
+يقول المسعودي إنه كان أول عباسي يصلب في الإسلام. {cite:muruj-al-dhahab p.428}
 
 ## ما لم يُذكر هنا
-نسبه كما ورد في الخبر يحتاج إلى مصدر إضافي، فالعبارة تصفه بأنه أخو السفاح والمنصور وفي الوقت نفسه من نسل الإمام إبراهيم.
+نسبه كما ورد في الرواية يحتاج إلى مصدر إضافي، إذ أن الصياغة تسميه أخا للصفاء والمنصور، كما تضعه أيضا من نسل الإمام إبراهيم.

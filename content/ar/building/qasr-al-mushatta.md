@@ -1,16 +1,17 @@
 ---
 id: building/qasr-al-mushatta
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/qasr-al-mushatta.md}
 ---
-## موجز
-قصر صحراوي غير تام البناء، يُنسب إلى الخليفة الوليد بن يزيد بن عبد الملك ⁦(125–126هـ)⁩. تهدم معظمه. {cite:umayyad-birth-to-fall-2006 p. 160}
+## نظرة عامة
+قصر صحراوي غير مكتمل، ينسب إلى الخليفة الوليد بن يزيد بن عبد الملك ⁦(125–126 ه)⁩. معظم منه انهار. {cite:umayyad-birth-to-fall-2006 p. 160}
 
-## زخارفه
-نقلت أهم زخارف واجهته الجنوبية المنحوتة في الحجر الجيري إلى برلين. أهداها السلطان العثماني عبد الحميد إلى الإمبراطور الألماني غليوم الثاني، ووضعت في متحف برلين من سنة 1903م. {cite:umayyad-birth-to-fall-2006 p. 160}
+## زخرفته
+أهم النقوش في واجهتها الجنوبية، المنحوتة في الحجر الجيري، نقلت إلى برلين. أعطاها السلطان العثماني عبد الحميد إلى الإمبراطور الألماني فيلهلم الثاني، وهي محفوظة في متحف برلين منذ عام 1903 ميلادي. {cite:umayyad-birth-to-fall-2006 p. 160}
 
-## تخطيطه
-وصف الكتاب بناء مستطيلاً تكتنفه أبراج نصف دائرية. مدخله يفضي إلى فناء، ثم فناء أكبر يليه الجناح الملكي وقاعة العرش ذات الحنيات الثلاث. {cite:umayyad-birth-to-fall-2006 p. 161}
+## خطته
+يصف الكتاب مبنى مستطيلا تحيط به أبراج نصف دائرية. يؤدي مدخله إلى ساحة، ثم إلى ساحة أكبر، تليها الجناح الملكي وقاعة العرش ذات الثلاثة تجاويف. {cite:umayyad-birth-to-fall-2006 p. 161}
 
-ويرى الباحثون أن إحدى الحجرات كانت مسجد القصر. {cite:umayyad-birth-to-fall-2006 p. 161}
+يعتقد الباحثون أن إحدى الغرف كانت مسجد القصر. {cite:umayyad-birth-to-fall-2006 p. 161}

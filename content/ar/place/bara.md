@@ -1,13 +1,14 @@
 ---
 id: place/bara
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/bara.md}
 ---
-## موجز
-البارة بلدة وكورة في ناحية حلب، يذكرها ياقوت في معجم البلدان ويفرق بينها وبين بارة أخرى في إقليم الجزيرة الخضراء بالأندلس. {cite:mujam-al-buldan-sader-1995 1 p.320}
+## نظرة عامة
+البراء هي مدينة ومنطقة في منطقة حلب. يسجلها يعقوب في معجم البلدان ويميزها عن البراء الأخرى في منطقة الجزيرة الجزيرة في الأندلس. {cite:mujam-al-buldan-sader-1995 1 p.320}
 
 ## في معجم البلدان
-يقول ياقوت إن البارة بليدة وكورة من نواحي حلب، وبها حصن، وإنها ذات بساتين، وإنهم يسمونها زاوية البارة. {cite:mujam-al-buldan-sader-1995 1 p.320}
+يقول يعقوب إن البراء بلدة صغيرة ومنطقة في منطقة حلب، بها حصن غني بالحدائق، وتسمى زويات البرة. {cite:mujam-al-buldan-sader-1995 1 p.320}
 
-ثم يذكر أن البارة اسم لإقليم آخر من أعمال الجزيرة الخضراء بالأندلس، فيه جبال شامخة، وقد ثارت من أهله فتن قديما وحديثا، وهو بلد ثمر لا بلد زرع. وهذا الإقليم غير بارة حلب، وقد جمعهما ياقوت تحت رأس واحد لاتفاق الاسم. {cite:mujam-al-buldan-sader-1995 1 p.320}
+ثم يقول إن البراء هو أيضا اسم منطقة في محافظة الجزيرة الخضراء في الأندلس، ذات جبال شاهقة، وقد ارتفع شعبها في تمرد منذ زمن بعيد حتى يومه، أرض الفاكهة أكثر من الحبوب. تلك المنطقة ليست مدينة حلب؛ يعقوب يضع الاثنين تحت عنوان واحد لأن الاسم مشترك. {cite:mujam-al-buldan-sader-1995 1 p.320}

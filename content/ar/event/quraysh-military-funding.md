@@ -1,16 +1,17 @@
 ---
 id: event/quraysh-military-funding
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/quraysh-military-funding.md}
 ---
-## موجز
-قبل أحد باعت قريش ألف بعير لجمع خمسين ألف دينار تموّل بها حربها على المسلمين. يذكر صاحب الرحيق المختوم الخبر ضمن [[event/preparation-for-uhud|الاستعداد لأحد]]، ويؤرخه بشوال سنة 3هـ. {cite:mubarakpuri-raheeq p.248}
+## نظرة عامة
+قبل أن يبيع أحد قريش ألف جمل لجمع خمسين ألف دينار لتمويل حربهم ضد المسلمين. يدرج مؤلف "الرجل المختوم" التقرير في [[event/preparation-for-uhud|التحضير للحُد]]، ويؤرخ إلى شوال هجري. {cite:mubarakpuri-raheeq p.248}
 
-## ما يذكره المصدر
-جمعت قريش المال ببيع ألف بعير، فبلغ ما جمعته خمسين ألف دينار. وخُصّص المبلغ لتمويل الحرب. {cite:mubarakpuri-raheeq p.248}
+## ما يقوله المصدر
+جمع قريش المال ببيع ألف جمل، وما جمعوه وصل إلى خمسين ألف دينار. تم تخصيص المبلغ لتمويل الحرب. {cite:mubarakpuri-raheeq p.248}
 
-التاريخ الميلادي في بيانات المتحف ⁦(مارس 625م)⁩ مشتق من التاريخ الهجري.
+التاريخ الغريغوري في بيانات المتحف ⁦(مارس 625 ميلادي)⁩ مشتق من التاريخ الهجري.
 
-## تنبيه
-يحتاج إلى مصدر إضافي: التاريخ مؤرخ عند مصدر واحد، ولم يُضف مصدر ثانٍ بعد.
+## ملاحظة
+يتم تسجيل التاريخ من خلال مصدر واحد، ولم يضاف بعد مصدر ثان.

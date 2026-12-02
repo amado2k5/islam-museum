@@ -1,17 +1,18 @@
 ---
 id: concept/alaqa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/alaqa.md}
 ---
 ## موجز
-العلقة في اللغة الدم الجامد الغليظ، وهي طور من أطوار الجنين تتخلق منه المضغة، وتسبقها النطفة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11791}.
+في المعجم، ألقة هو دم كثيف متجلط، أو دم يتخثر قبل أن يجف. هو مرحلة من الجنين يتطور منها كتلة اللحم، ويتبع قطرة السائل المنوي {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11791}.
 
-## حكم إسقاط العلقة
-ذهب جمهور الفقهاء من المالكية والشافعية والحنابلة إلى حرمة إسقاطها. وأباح الحنفية إسقاط الحمل قبل مائة وعشرين يوماً على ما فصلوه، وحمله بعضهم على حال العذر {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
+## مما يسبب فقدان الجلطة
+يرى المالكيون والشافعيون والحنبليون أن فقدان الجلطة ممنوع. يسمح الحنفيون بفقدان الحمل قبل مئة وعشرين يوما بشروط حددتها؛ بعضهم يقدر ذلك على أنه يقتصر على الضرورة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
 
-## الغرة وأثر السقط
-لا تجب الغرة عند جمهور الفقهاء بإلقاء العلقة، وأوجبها المالكية. وتعتبر المرأة عند الجمهور غير نفساء بإلقائها، وعند المالكية تعتبر نفساء وتنقضي بها العدة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
+## الغورة وتأثيراتها
+الغالبية لا يحتجن إلى غورة لفقدان الجلطة؛ أما المالكي فيها. الغالبية لا تحتسب المرأة كنزيف بعد الولادة، بينما المالكي يحتسبونها، وتنتهي فترة الانتظار بذلك {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
 
 ## مواطن البحث
-تُنظر أحكام الغرة في «غرة»، والنفاس في «نفاس»، والعدة في «عدة» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
+تعالج قواعد الغورة تحت «الغراء»، والنزيف بعد الولادة تحت «النفاس»، وفترة الانتظار تحت «العدة» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.

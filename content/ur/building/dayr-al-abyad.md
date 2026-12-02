@@ -2,10 +2,11 @@
 id: building/dayr-al-abyad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/dayr-al-abyad.md}
 ---
-## خلاصہ
-دیرِ ابیض ایک دیر ہے جو سفید پتھر سے بنایا گیا، اسی سے اس کا نام پڑا۔ یہ نیل کے مغربی کنارے پر، اس ٹیلے کے کنارے پر ہے جو کھیتی پر جھانکتا ہے، [[place/akhmim|اخمیم]] کے سامنے؛ یہ دیرِ بو شنودہ ہے۔ {cite:umari-masalik-1924 p. 374-375}
+## جائزہ
+سفید خانقاہ ایک خانقاہ ہے جو سفید پتھر سے بنی ہے، اور اس کا نام اسی کے نام پر رکھا گیا ہے۔ یہ دریائے نیل کے مغرب میں، چٹان کے کنارے پر واقع ہے جو کاشت شدہ زمینوں کو دیکھتی ہے، اخمیم کے سامنے ⁦([[place/akhmim|اخمیم]])⁩، جو بو شنودہ خانقاہ ہے۔ {cite:umari-masalik-1924 p. 374-375}
 
-## العمری کا بیان
-ابن فضل اللہ العمری سلطان کے ساتھ یہاں سے گزرے اور اس کا بیان کیا۔ نیل سے ایک لمبی نہر نکلتی ہے جو دیر کے مشرق میں ایک وسیع تالاب پر ختم ہوتی ہے، جس پر نہروں کی گاد سے بنی ایک ٹیکری جھانکتی ہے۔ وہ کہتے ہیں کہ انہوں نے سردی اور بہار میں اس کی جیسی خوشگواری نہیں دیکھی۔ {cite:umari-masalik-1924 p. 374-375}
+## العمری کی تفصیل
+ابن فضل اللہ العمری سلطان کے ساتھ اس کے پاس سے گزرا اور اس کی تفصیل دی۔ نیل سے ایک لمبا نہر بہتا ہے اور خانقاہ کے مشرق میں ایک وسیع حوض میں ختم ہوتا ہے، جس پر نہروں سے مٹی کا ڈھیر نظر آتا ہے۔ وہ کہتے ہیں کہ انہوں نے کبھی سردیوں اور بہار میں اتنی نرم چیز نہیں دیکھی۔ {cite:umari-masalik-1924 p. 374-375}

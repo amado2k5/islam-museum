@@ -2,14 +2,15 @@
 id: person/mujir-al-din-al-ulaymi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/mujir-al-din-al-ulaymi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/mujir-al-din-al-ulaymi.md}
 ---
-## Özet
-Yargıç Mucir al-Din Abu al-Yaman Abd al-Rahman al-Alimi al-Hanbali, [[work/al-uns-al-jalil|Kudüs ve Hebron tarihine dair asil bir yakınlık kitabının]] yazarıdır. Yaklaşık 927 Hicri yılında vefat etti. {cite:kashf-zunun-furqan p. 649-650}
 
-## Al-Anas Al-Jalil
-Kudüs'ün tarihlerinin bir özetini derledi ve olaylar ile ölümler hakkında kısa bir anlatım ekledi. Yazmaya 900 Hicce Züresi'nde başladı ve dört ay sonra tamamladı. {cite:kashf-zunun-furqan p. 649-650}
+## Genel Bakış
+Yargıç Mujir al-Din Abu al-Yaman Abd al-Rahman al-'Alami al-Hanbali, yazar [[work/al-uns-al-jalil|El-Anas El-Celil Kudüs ve Hebron Tarihinde]] (Kudüs ve Hebron Tarihindeki Asil Yoldaş). Yaklaşık 927 Hicri yılında öldü. {cite:kashf-zunun-furqan p. 649-650}
 
-## Ölüm yılı
-Kaşf el-Zunun 927 Hicri yılını belirtmiş ve 928 H yılında editörleri tarafından korunmuştur. {cite:kashf-zunun-furqan p. 649}
+## İncil
+Kudüs'ün tarihinin özünü topladı ve olaylar ile ölümlerin bir özetini ekledi. 900 Hicce'de yazmaya başladı ve dört ay sonra tamamladı. {cite:kashf-zunun-furqan p. 649-650}
+
+## Ölüm tarihi
+*Kaşf el-Zünun* metni 927 Hicri'ye atıfta bulunurken, editörleri 928 Hicri yılını korur. {cite:kashf-zunun-furqan p. 649}

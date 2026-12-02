@@ -1,22 +1,23 @@
 ---
 id: concept/haith
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/haith.md}
 ---
 
-## موجز
+## نظرة عامة
 
-الحائط الجدار، وتعرض له الموسوعة أحكام الجدار المشترك وحق وضع الخشب عليه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
+هايث هو الجدار، والموسوعة تتناول قواعد الجدار المشترك وتركيب العوارض عليه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
 
-## الجدار المشترك وإجبار الشريك
+## الجدار المشترك وواجب الشريك
 
-يجبر الشريك على الإسهام في عمارة الجدار المشترك إذا تهدم، إذا تعذرت قسمة أساسه عند الحنفية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
+عندما ينهار الجدار المشترك، يرى الحنفيون أن الشريك الآخر قد يجبر على المشاركة في إعادة بنائه، حيث لا يمكن تقسيم الأساس. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
 
-## وضع الخشب على جدار الجار
+## تثبيت العوارض على جدار الجار
 
-ترى الحنابلة وقديم قول الشافعي أن الجار يجبر على أن يمكّن جاره من غرز خشبه في جداره. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
+يرى الهانبليون والرأي الشافعي القديم أن الجار قد يجبر على السماح لجاره بوضع عوارض في جداره. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
 
-## هدم الحائط
+## الهدم
 
-إذا خيف سقوط الحائط المشترك وجب هدمه، ويرجع الشريك على الآخر بحصته. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}
+عندما يخشى سقوط الجدار المشترك، يجب إسقاطه، ويمكن للشريك الذي يسقط ذلك أن يطالب بنصيبه من الآخر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}

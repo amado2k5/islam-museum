@@ -1,15 +1,17 @@
 ---
 id: concept/jadhwar
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/jadhwar.md}
 ---
 
 ## الماهية والاختيار
-الماهية: قطع تشبه الزراوند وأدق منه وفي قوته وأفضل منه، ينبت مع البيش ويضعف نبات البيش بجواره {cite:canon-ibn-sina-print-v1 p.429}. حاشية المحقق تذكر أن لفظه سنسكريتي الأصل وتذكر اسمه العلمي، وهذا لا يُستعمل هنا {cite:canon-ibn-sina-print-v1 p.429}.
+قطع مثل الزاراوند، أنعم منها وبنفس القوة، أفضل منه؛ تنمو مع ال bish وتضعف البيش بجانبها {cite:canon-ibn-sina-print-v1 p.429}. تشير حاشية المحرر إلى أصل سنسكريتي واسم لاتيني، وهما غير مستخدمين هنا.
 
 ## الأفعال والخواص
-قال ابن ماسرجويه إنه في فعله كالدرونج إلا أنه أضعف منه، وينقد المؤلف: إن كان المعنى أن الجدوار أضعف فقد أساء القائل، وإن كان المعنى أن الدرونج أضعف فلا يبعد ذلك؛ ولا رواية مأثورة لابن ماسرجويه في هذا {cite:canon-ibn-sina-print-v1 p.429}.
+يذكر ابن مسرجويه قوله إنه يعمل مثل الدرنج لكنه أضعف. يعارض المؤلف ذلك: إذا كان يعني أن الجدوار أضعف، فالادعاء خاطئ؛ وإذا كان يعني أن الدرنج أضعف، فهذا ممكن؛ ولا يوجد تقرير منقول من ابن مسرجويه يدعم هذا التشبيه {cite:canon-ibn-sina-print-v1 p.429}.
 
 ## المنافع بحسب الأعضاء
-السموم: هو ترياق السموم كلها من الأفعى والبيش وغيره {cite:canon-ibn-sina-print-v1 p.429}.
-الأبدال: بدله في الترياق الزرنباد {cite:canon-ibn-sina-print-v1 p.429}.
+السموم: هي جزء من الثيرياك ضد جميع السموم، بما في ذلك تلك الخاصة بالأفعى والبيش {cite:canon-ibn-sina-print-v1 p.429}.
+البدلاء: زرناباد هو البديل في الكتاب في الثيرياك {cite:canon-ibn-sina-print-v1 p.429}.

@@ -1,14 +1,15 @@
 ---
 id: person/shams-al-din-ibn-al-mawsili
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/shams-al-din-ibn-al-mawsili.md}
 ---
 ## نظرة عامة
-محمد بن محمد بن عبد الكريم بن رضوان البعلي، شمس الدين، ابن الموصلي: أديب وعالم بالفقه {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}. ولد في بعلبك، وتعلم بها وبدمشق وحماة، وتوفي بطرابلس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}.
+محمد بن محمد بن عبد الكريم بن رضوان البالي، شمس الدين، المعروف باسم ابن المسيلي، كان أدبيا وعالما في الفقه {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}. ولد في بعلبك، ودرس هناك وفي دمشق وحماة، وتوفي في طرابلس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}.
 
-## مؤلفاته
-من كتبه «بهجة المجالس ورونق المجالس» في خمس مجلدات، و«الدر المنتظم» نظم فيه فقه اللغة للثعالبي، و«لوامع الأنوار» مخطوط في نظم غريب الموطأ ومسلم لابن قرقول، ونظم «المنهاج» للنووي {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}. وله نظم ونثر {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}.
+## الأعمال
+تشمل كتبه «بهجة المجلس والربيع المجالي» في خمسة مجلدات؛ «الدرب المنتزم»، حيث وضع فقه الأثليبي في شعر؛ «لوامي الأنور»، وهو مخطوطة تعبر عن كلمات نادرة للمواتة وللمسلمين بعد ابن قرقل؛ وأيضا تهيئة شعرية لكتاب النووي «المنهاج» {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}. كما ترك الشعر والنثر {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}.
 
-## وفاته
-يضع الأعلام ولادته سنة ٦٩٩ هـ الموافقة ١٣٠٠ م، ووفاته سنة ٧٧٤ هـ الموافقة ١٣٧٢ م {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}.
+## التواريخ
+يعلن العلام ميلاده في عام 699 ه، أي ما يعادل 1300 م، وموته ب 774 ه، أي 1372 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}.

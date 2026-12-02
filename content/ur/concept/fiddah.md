@@ -2,26 +2,27 @@
 id: concept/fiddah
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/fiddah.md}
 ---
 
 ## ماہیت
-مشہور ہے {cite:canon-ibn-sina-print-v1 p.624}۔
+وہ معروف ہیں {cite:canon-ibn-sina-print-v1 p.624}
 
 ## مزاج
-ٹھنڈک اور خشکی دینے والی {cite:canon-ibn-sina-print-v1 p.624}۔
+ٹھنڈک اور خشک کرنا {cite:canon-ibn-sina-print-v1 p.624}
 
-## افعال اور خواص
-اس کا میل بہت قابض ہے اور اس میں کھینچنے اور خشک کرنے کی قوت ہے؛ اس کا برادہ دوسری دواؤں کے ساتھ ملایا جائے تو لیس دار رطوبتوں میں نافع ہے {cite:canon-ibn-sina-print-v1 p.624}۔
+## افعال اور خصوصیات
+اس کا سلیگ بہت کٹھن ہوتا ہے اور خشک کرنے کی خصوصیات رکھتا ہے؛ اس کا ریفریجرینٹ دیگر ادویات کے ساتھ ملا کر چپچپے نمی کے لیے فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.624}
 
 ## ورم اور پھنسیاں
-خارش اور کھجلی کے لیے بہت اچھی ہے {cite:canon-ibn-sina-print-v1 p.624}۔
+چھلکوں اور خارش کے خلاف بہت مؤثر {cite:canon-ibn-sina-print-v1 p.624}
 
 ## سر کے اعضاء
-اس کا برادہ دوسری دواؤں کے ساتھ ملا کر منہ کی بدبو میں نافع ہے {cite:canon-ibn-sina-print-v1 p.624}۔
+اس کے مالیکیولز، دیگر ادویات کے ساتھ مل کر، بدبو دار سانس کے خلاف فائدہ مند ہیں۔ {cite:canon-ibn-sina-print-v1 p.624}
 
-## آنکھ کے اعضاء
-چاندی کی سلائی سے سرمہ لگایا جائے تو بینائی بڑھاتا اور آنکھ کو صاف کرتا ہے {cite:canon-ibn-sina-print-v1 p.624}۔
+## آنکھوں کے اعضاء
+سلور اسٹک کے ساتھ کوہل لگانے سے نظر بہتر ہوتی ہے اور آنکھیں کھل جاتی ہیں {cite:canon-ibn-sina-print-v1 p.624}
 
 ## سینے کے اعضاء
-اس کا برادہ دوسری دواؤں کے ساتھ دھڑکن میں نافع ہے {cite:canon-ibn-sina-print-v1 p.624}۔
+اس کے فارمولیشنز دل کی دھڑکن کے لیے دیگر مفید ادویات کے ساتھ ہیں {cite:canon-ibn-sina-print-v1 p.624}

@@ -1,11 +1,13 @@
 ---
 id: concept/ahl-i-waris
 lang: ar
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/ahl-i-waris.md}
 ---
-## موجز
-«أهل وارث» لفظ شائع بين مسلمي إندونيسيا بمعنى الوارث في العربية. أُخذ من الاستعمال الفارسي، ووصل إلى أرخبيل الهند الشرقية. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
 
-## حساب موسوعة الإسلام
-تسجل موسوعة الإسلام ⁦(الطبعة الثانية)⁩ أن اللفظ شائع بين مسلمي إندونيسيا بمعنى «وارث» في العربية، وأنه أُخذ من الاستعمال الفارسي ووصل إلى الأرخبيل بهذا الطريق. وتحيل قائمة المراجع إلى دراسة عن الألفاظ العربية المعربة في الملايوية. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
+## موجز
+يستخدم التعبير أهل وارس بشكل شائع بين السكان المسلمين في إندونيسيا، بمعنى الوارث العربي، الذي يعني "الوريث". نشأ من الاستخدام الفارسي، وقد وصل إلى أرخبيل الهند الشرقية.
+
+## في موسوعة الإسلام
+تشير موسوعة الإسلام ⁦(الطبعة الثانية)⁩ إلى أن هذا التعبير يستخدم عادة بين السكان المسلمين في إندونيسيا بمعنى الوارث العربي. وقد استعار من الاستخدام الفارسي ووصل إلى الأرخبيل. تشير قائمة المراجع في المقال إلى دراسة الاقتراضات من الملايو إلى العربية. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}

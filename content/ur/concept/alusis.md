@@ -2,20 +2,21 @@
 id: concept/alusis
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/alusis.md}
 ---
 
 ## ماہیت
-کچھ نے دعویٰ کیا کہ اہلِ طبرستان عالوسیس کو بربہم کہتے ہیں؛ یہ ہر لحاظ سے بچھوا بوٹی کی طرح کا پودا ہے مگر اس کے پتے زیادہ ملائم ہیں اور مسلنے پر بہت بدبودار مہک اٹھتی ہے، اس کے پھول باریک اور پھل چھوٹے ارغوانی ہیں، اور کہا جاتا ہے کہ شور زمینوں، راستوں اور کھنڈرات میں اگتا ہے {cite:canon-ibn-sina-print-v1 p.621}۔
+کچھ لوگوں کا دعویٰ تھا کہ تبرستان کے لوگ الویسس بربھم کہتے ہیں؛ یہ ایک ایسا پودا ہے جو ہر لحاظ سے نیٹل سے مشابہت رکھتا ہے، سوائے اس کے کہ اس کا پتہ بچھو کے پتوں سے نرم ہوتا ہے، اور جب رگڑا جاتا ہے تو اس سے بہت بدبو آتی ہے؛ اس کے پھول خوبصورت اور چھوٹے جامنی پھل ہوتے ہیں۔ کہا جاتا ہے کہ یہ نمکین دلدلوں، سڑکوں اور ملبے میں اگتا ہے {cite:canon-ibn-sina-print-v1 p.621}
 
-## افعال اور خواص
-اس کی قوت سختی کو تحلیل کرنے والی ہے {cite:canon-ibn-sina-print-v1 p.621}۔
+## افعال اور خصوصیات
+اس کی مضبوطی سختی کو پگھلا دیتی ہے {cite:canon-ibn-sina-print-v1 p.621}
 
-## زخم اور قروح
-خبیث اور آکلہ قروح میں نافع ہے {cite:canon-ibn-sina-print-v1 p.621}۔
+## زخم اور زخم
+مہلک اور غذائی السر کے لیے فائدہ مند {cite:canon-ibn-sina-print-v1 p.621}
 
 ## ورم اور پھنسیاں
-نیم گرم ضماد کے طور پر سرطانی ورموں، خنازیر اور دوسرے ورموں میں نافع ہے {cite:canon-ibn-sina-print-v1 p.621}۔
+کینسر زدہ سوجن، سکروفولا اور دیگر سوجن کے لیے نیم گرم کمپریس کے طور پر مفید {cite:canon-ibn-sina-print-v1 p.621}
 
 ## سر کے اعضاء
-پتوں اور شاخوں کی قوت کان کے پیچھے اور لوزتین کے ورم کے لیے نافع ہے {cite:canon-ibn-sina-print-v1 p.621}۔
+پتے اور راڈز کی مضبوطی کان کے پیچھے سوجن اور ٹانسلز کے لیے فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.621}

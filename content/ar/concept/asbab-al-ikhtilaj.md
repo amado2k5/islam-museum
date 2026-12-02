@@ -1,11 +1,12 @@
 ---
 id: concept/asbab-al-ikhtilaj
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/asbab-al-ikhtilaj.md}
 ---
-## القوة والمادة والأعراض النفسانية
-أسباب الاختلاج قوة مبردة ومادة رطبة، وقد يعرض الاختلاج من الأعراض النفسانية كثيراً خصوصاً من الفرح وكذلك يعرض من الغم والغضب وغير ذلك لأن الحركة من الروح قد تحلل المواد رياحاً {cite:canon-ibn-sina-print-v2 p.160}
+## فعاليات هيئة التدريس، المادة، والروحانية
+أسباب الإختيلاج هي القدرة المبردة والمادة الرطبة؛ غالبا ما ينشأ الإختيلاج من أحداث نفسية، خاصة الفرح، ولكن أيضا الحزن والغضب وحالات مشابهة، لأن حركة العقل يمكن أن تذيب المادة في رياح {cite:canon-ibn-sina-print-v2 p.160}
 
-## ما ينذر به
-الاختلاج إذا عم البدن أنذر بسكتة أو كزاز، وإذا دام بالمراق أنذر بالمالنخوليا، وإذا دام بالوجه أنذر باللقوة، واختلاج الجفن قد يعقبه ورم في الحجاب فإنه من توابعه {cite:canon-ibn-sina-print-v2 p.160}
+## ما يعلن عنه
+وإذا كان معمرا على الجسم كله، فيشير إلى السكتة الدماغية أو الكزاز؛ ويستمر في الصدغين، فيشير إلى الكآبة؛ ويستمر في الوجه، ويشير إلى شلل الوجه؛ ويمكن أن يتبع ارتعاش الجفن تورم في الحجاب الحاجز، وهو أحد العواقب {cite:canon-ibn-sina-print-v2 p.160}

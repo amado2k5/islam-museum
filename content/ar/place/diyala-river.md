@@ -1,13 +1,14 @@
 ---
 id: place/diyala-river
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/diyala-river.md}
 ---
-## موجز
-نهر ديالى نهر كبير قرب بغداد، يعرفه ياقوت في معجم البلدان بأنه نهر بعقوبا الأعظم ونهر تامرا. {cite:mujam-al-buldan-sader-1995 2 p.495}
+## نظرة عامة
+ديالة هو نهر كبير بالقرب من بغداد يرتبط به يعقوب في معجم البلدان بنهر بعقوبة العظيم ونهر تمرة. {cite:mujam-al-buldan-sader-1995 2 p.495}
 
 ## في معجم البلدان
-يضبط ياقوت الاسم بفتح أوله وإمالة اللام، ويقول إنه نهر كبير بقرب بغداد، وهو نهر بعقوبا الأعظم يجري في جنبها. {cite:mujam-al-buldan-sader-1995 2 p.495}
+يحدد ياقوت الاسم ب ديالى، مع فتح في الحرف الأول وإيمالا على اللام، ويسميه نهرا كبيرا قرب بغداد، النهر الكبير لبقوبة الذي يتدفق بجانب تلك المدينة. {cite:mujam-al-buldan-sader-1995 2 p.495}
 
-ويقول إنه الحد بين طريق خراسان والخالص، وإنه نهر تامرا بعينه، أي أن الاسمين عنده لنهر واحد. وليس في المقال أكثر من هذا من طول أو منبع أو خبر. {cite:mujam-al-buldan-sader-1995 2 p.495}
+يقول إنه الحدود بين طريق خراسان وطريق الخالس، وأنه نهر تمارة نفسه، لذا بالنسبة له الاسمان هما نهر واحد. المدخل لا يذكر شيئا أكثر عن مساره أو مصدره أو تاريخه. {cite:mujam-al-buldan-sader-1995 2 p.495}

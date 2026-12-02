@@ -2,11 +2,11 @@
 id: event/tughril-takes-rayy-435
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/tughril-takes-rayy-435.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/tughril-takes-rayy-435.md}
 ---
 ## Özet
-Dört yüz otuz beş yılında, Selçuklu Tuğrlubug Rayy'i ele geçirdi ve orada öldürme ve yağmalama yoluyla ordusunu kaybetti, geriye sadece yaklaşık üç bin kişi kaldı {cite:shadharat-dhahab p. 254}.
+435 Hicri'de, Selçuklu lideri Tuğril Beg Ray şehrini ele geçirdi. Ordusu burada çatışma ve yağmalamalar sonrası ağır kayıplar verdi, şehirde sadece yaklaşık 3.000 kişi kaldı {cite:shadharat-dhahab p. 254}.
 
-## El-Mawardi'nin Mesajı
-Tuğrlubeg'in elçileri Bağdat'a geldi ve Halife el-Kadir Billah, Kadi el-Mawardi'yi ülkede yaptıklarını eleştirmek ve tebaasına iyilik yapması için gönderdi. Tuğril Beg onu kabul etti ve halifenin mesajına saygı gösterdi {cite:shadharat-dhahab p. 254}.
+## Al-Mawardi'den bir mesaj
+Tughril Beg'in elçileri Bağdat'a gitti. Halife el-Kadir Billah, Kadi el-Murdi'yi işgal altındaki topraklardaki eylemleri nedeniyle azarlamak ve yerel halka iyi davranmasını emretmek üzere onu karşılamaya gönderdi. Tuğril Beg, halifenin mesajı onuruna onu saygıyla karşıladı {cite:shadharat-dhahab p. 254}.

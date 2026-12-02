@@ -1,17 +1,18 @@
 ---
 id: building/kahf-jibril-qasyun
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/kahf-jibril-qasyun.md}
 ---
-## موجز
-مسجد في كهف على جبل قاسيون في [[place/damascus|دمشق]]، يسمى كهف جبريل. {cite:umari-masalik-1924 p. 209}
+## نظرة عامة
+مسجد في كهف على جبل القاسيون في [[place/damascus|دمشق]]، المسمى كهف جبرائيل. {cite:umari-masalik-1924 p. 209}
 
-## بناؤه
-ابتدأ ببنائه أبو الفرج محمد بن عبد الله بن المعلم سنة 370هـ. وتذكر الرواية أنه رأى في النوم جبريل يأمره أن يبني مسجداً يصلى فيه ويذكر فيه اسم الله. {cite:umari-masalik-1924 p. 209}
+## بنائه
+بدأ أبو الفراج محمد بن عبد الله بن المعلم ببنائه في عام 370 ه. يقول الرواية إنه رأى جبرائيل في حلم، وأمره ببناء مسجد يصلي فيه الله ويذكر. {cite:umari-masalik-1924 p. 209}
 
 ## وصفه
-وصفه العمري بأنه مسجد فسيح، مفروش بالرخام الأبيض، وأعمدته كلها من الرخام. وأضاف أنه لا يخلو من سكنى الصلحاء، معموراً بالذكر. {cite:umari-masalik-1924 p. 209}
+يصفه العمري بأنه مسجد واسع مرصوف بالرخام الأبيض، بكل أعمدة الرخام. ويضيف أنه لا يخلو أبدا من الصالحين، ويظل مليئا بالذكرى. {cite:umari-masalik-1924 p. 209}
 
-## ما يحتاج إلى مصدر
-الرؤيا خبر منقول عن العمري وحده، ويحتاج إلى مصدر إضافي.
+## ما الذي يحتاج إلى مصدر
+الحلم هو تقرير ينقله العمري وحده، ويحتاج إلى مصدر إضافي.

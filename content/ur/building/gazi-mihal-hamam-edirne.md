@@ -2,18 +2,19 @@
 id: building/gazi-mihal-hamam-edirne
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/gazi-mihal-hamam-edirne.md}
 ---
 
 ## خلاصہ
-غازی مہال کا حمام تونجہ پر اسی نام کے پل کے مشرقی سرے پر ہے؛ یہ ادرنہ کا قدیم ترین حمام ہے جو اب بند اور کھنڈر ہے {cite:freely-ottoman-architecture-2011 p.94}۔
+غازی محال حمام اسی نام کے پل کے مشرقی داخلی دروازے پر واقع ہے جو ٹونکا دریا پر ہے؛ یہ ادیرنے کا سب سے پرانا غسل خانہ ہے، جو اب ویران اور کھنڈر کی حالت میں ہے۔ {cite:freely-ottoman-architecture-2011 p.94}.
 
 ## بانی اور تاریخ
-کتبہ اسے 1406ء بتاتا ہے؛ بنانے والا غازی مہال ایک یونانی نواب تھا جو مسلمان ہو کر عثمانی خدمت میں آیا — اسی نے پل اور دوسری طرف مسجد بھی بنوائی {cite:freely-ottoman-architecture-2011 p.94}۔
+کتبہ غسل خانہ کی تاریخ 1406 کا بتاتی ہے؛ یہ غازی میہال نے تعمیر کروایا تھا، جو ایک یونانی اشرافیہ تھا اور اسلام قبول کیا اور عثمانی خدمت میں شامل ہو گیا—وہی شخص جس نے دوسری طرف پل اور مسجد تعمیر کی تھی {cite:freely-ottoman-architecture-2011 p.94}.
 
-## چھوٹے سائلین کے لیے
-ادرنہ کا سب سے پرانا حمام 1406ء میں ایک نئے مسلمان سردار نے بنایا — اور آج بھی کھڑا ہے اگرچہ کھنڈر۔
+## نوجوان زائرین کے لیے
+ادرن کا سب سے قدیم غسل خانہ 1406 میں ایک نئے عثمانی کمانڈر نے تعمیر کیا تھا—اور یہ اب بھی موجود ہے، اگرچہ اسے تباہ کر دیا گیا ہے۔
 
 ## تحقیقی نوٹس
-- پڑھا گیا ماخذ: Freely, A History of Ottoman Architecture (2011)، ص94 ⁦(غازی مہال حمام)⁩۔
-- اس دفعے میں ریکارڈ بنایا گیا۔
+- ماخذ یہ تھا: فریلی، *عثمانی فن تعمیر کی تاریخ* (2011)، صفحہ 94 ⁦(حمام غازی محل)⁩۔
+- ریکارڈ اسی بیچ میں بنایا گیا تھا۔

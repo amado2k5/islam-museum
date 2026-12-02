@@ -2,16 +2,16 @@
 id: person/khuzayma-ibn-mudrika
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/khuzayma-ibn-mudrika.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/khuzayma-ibn-mudrika.md}
 ---
 
 ## Özet
-Ebu Kinanah, Asad, Amr ve Awn; Peygamber'in Qureyş Kinana ve Banu Kinanah'tan, ayrıca Banu Asad ibn Khuzaymah kabilesinden {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}.
+Kinana'nın babası Asad, Amr ve Awn; Kinana'dan peygamberler Kureyş ve Banu Kinana türemiştir, Asad bin Khuzaymah'tan ise Banu Asad bin Khuzaymah kabilesi gelir. {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}.
 
-## Soy ağacındaki yeri
-Oğlu Kinana, Kureyş soyunu paylaşan atadır; Banu Asad ibn Khuzaymah, şiir ve cömertliğiyle en ünlü Arap klanıdır; ve Qays Aylan {cite:tarikh-al-tabari} {cite:ansab-al-ashraf} klanından başka bir klandan Banu Amr ibn Khuzaymah.
+## Soy içindeki statüsü
+Oğlu Kinana, Kurayshi soyunun buluştuğu atadır: Şiir ve cömertliğiyle ünlü kabilelerden biri olan Banu Asad ibn Khuzaymah ve diğer Kaysiyye kabilesinden Banu Amr ibn Khuzaymah {cite:tarikh-al-tabari} {cite:ansab-al-ashraf}.
 
 ## Genç ziyaretçiler için
-Huzeyme ibn Mudrikah, soybilim alimleri tarafından kabul edilen yeminde Peygamber'in atalarından biriydi; Adnan'dan Abdullah ibn Abd al-Muttalib'e kadar.
+Houzayma ibn Mudrikah, soybilimciler tarafından kabul edilen soy ağacı kısmında Peygamber'in atalarından biridir; Adnan'dan Abdullah ibn Abdül-Muttalib'e kadar.
 

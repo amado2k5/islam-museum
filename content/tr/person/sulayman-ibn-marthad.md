@@ -2,12 +2,13 @@
 id: person/sulayman-ibn-marthad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sulayman-ibn-marthad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sulayman-ibn-marthad.md}
 ---
-## Özet
-Süleyman ibn Marthad, Banu Sa'd ibn Malik ibn Sabiyah ibn Qays ibn Tha'laba ibn 'Ukabah, el-Ma'raid ibn Rabi'ah'dan. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Süleyman ibn Mirsad, Banu Sa'd ibn Malik ibn Subiyah ibn Qays ibn Tha'labah ibn Ukaba'dan, Rabi'ah cemaatinden {cite:futuh-buldan-maarif-1407}.
 
-İbn Hazım'ın Horasan üzerindeki saltanatı sırasında meydan okundu ve İbn el-Zubeyr'in yönetimi konusunda anlaştılar. İbn el-Zubeyr onu Horasan valisi olarak atadığında, İbn el-Zubeyr'in bir halife değil, evde sığınak arayan biri olduğunu söyleyerek bunu kabul etmedi. {cite:futuh-buldan-maarif-1407}
+## Horasan
+Horasan ile ilgili olarak İbn Hazım ile yapılan Salim Antlaşması'na karşı çıktı ve konuyu İbn el-Zubeyr'in yargısına sevk etmeyi kabul ettiler. İbn el-Zubeyr onu Horasan valisi olarak atadığında, İbn el-Zubeyr bunu kabul etmedi ve İbn el-Zubeyr'in bir halife değil, Kutsal Ev'de sığınan biri olduğunu söyledi {cite:futuh-buldan-maarif-1407}.
 
-İbn Hazim altı bin yaşındayken onunla savaştı, on beş bin yaşındayken Süleyman ile 'Ey Nasr, yaklaş.' sloganıyla savaştı. Kays bin Asim al-Sulami tarafından öldürüldü ve başı sallanıyordu. {cite:futuh-buldan-maarif-1407}
+İbn Hazım altı bin adamla savaşırken, Süleyman on beş bin askerle savaştı ve sloganı "Ey Nasr, yanına gel" idi. Qays ibn Asim al-Salami onu öldürdü ve kafasını kesti {cite:futuh-buldan-maarif-1407}.

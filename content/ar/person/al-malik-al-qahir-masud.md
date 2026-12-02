@@ -1,11 +1,12 @@
 ---
 id: person/al-malik-al-qahir-masud
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/al-malik-al-qahir-masud.md}
 ---
-## موجز
-صاحب الموصل السلطان الملك القاهر عز الدين أبو الفتح مسعود بن السلطان نور الدين أرسلان شاه بن مسعود الأتابكي الزنكي؛ ولد سنة تسعين وخمسمائة وتملك بعد أبيه وله سبع عشرة سنة، وكان موصوفاً بالملاحة والعدل والسماحة. {cite:shadharat-dhahab p. 62}
+## نظرة عامة
+سيد الموصل — السلطان الملك القاهر عز الدين أبو الفتح مسعود بن سلطان نور الدين أرسلان شاه بن مسعود العتابجيدي زنجيد؛ ولد عام 590، حكم بعد والده وهو في السابعة عشرة من عمره، وصف بأنه وسيم وعادل وكريم. {cite:shadharat-dhahab p. 62}
 
 ## وفاته
-قيل إنه سُمّ ومات في ربيع الآخر سنة خمس عشرة وستمائة وله خمس وعشرون سنة، وعظم على الرعية فقده؛ وولي بعده بعهد منه ولده نور الدين أرسلان شاه ويسمى أيضاً علياً وله عشر سنين، فمات في أواخر السنة أيضاً. {cite:shadharat-dhahab p. 62}
+قيل إنه قد تم تسميمه؛ توفي في ربيع الثاني عام 615 عن عمر يناهز الخامسة والعشرين، وشعر الناس بفقدانه بعمق. بعد أن حكم بنفسه، ابنه نور الدين أرسلان شاه — المعروف أيضا ب"علي — في العاشرة من عمره، الذي توفي أيضا في نهاية العام." {cite:shadharat-dhahab p. 62}

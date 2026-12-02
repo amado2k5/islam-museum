@@ -2,17 +2,12 @@
 id: building/rustem-pasha-bath-szekesfehervar
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 176-177"
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/rustem-pasha-bath-szekesfehervar.md}
 ---
 ## جائزہ
-اس حمام کا وقف نامہ اسے صدرِ اعظم رستم پاشا کے حکم سے بنا بتاتا ہے، جبکہ ہنگری کی اشاعتیں اسے گوزلجہ رستم پاشا سے منسوب کرتی ہیں؛ یہ سیکیشفہیروار ⁦(استولنی بلغراد)⁩ کے قلعے کے اندر ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 177}
+اس غسل خانہ کی اوقاف کی دستاویز میں درج ہے کہ یہ گرینڈ وزیر رستم پاشا کے حکم پر تعمیر کیا گیا تھا، جبکہ ہنگری کی اشاعتیں اسے گوزیلچے روستم پاشا کے منسوب کرتی ہیں؛ یہ سیکیسیویروار قلعہ ⁦(استولنی بیلگراد)⁩ کے اندر واقع ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 177}
 
 ## تاریخ
-عثمانی دور کے بعد بے استعمال ہو کر کھنڈر ہوا، اور اس کی باقیات ایک دوہرا حمام دکھاتی ہیں جس میں مردانہ حصہ زنانہ سے بڑا ہے؛ مردانہ حصے کا گرم کمرہ، خلوتیں اور بھٹی کھلی ہیں، اور گرم کمرہ شش پہلو ہے جو اناطولیہ اور روم ایلی کے حماموں میں نادر ہے؛ مصنف اس کی حفاظت پر زور دیتے ہیں۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 177}
+عثمانی دور کے خاتمے کے بعد یہ استعمال سے باہر ہو گیا اور کھنڈر بن گیا۔ اس کے باقیات میں مردوں کے لیے ایک ڈبل باتھ روم دکھایا گیا ہے جو خواتین کے حصے سے بڑا ہے؛ گرم کمرہ، نجی کمرے، نجی مردوں کا سائیڈ اوون کھلا ہے، اور گرم کمرہ چھ کونوں والا ہے، جو اناطولیہ اور رومیل کے غسل خانوں میں نایاب ہے؛ مصنف اس کے تحفظ کی تلقین کرتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 177}

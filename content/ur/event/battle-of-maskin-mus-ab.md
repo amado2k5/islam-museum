@@ -2,13 +2,13 @@
 id: event/battle-of-maskin-mus-ab
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-of-maskin-mus-ab.md}
 ---
-
-## خلاصہ
-خضری بیان کرتے ہیں کہ جب عبد الملک بن مروان عراق کی طرف جانا چاہتے تھے تو مصعب بن زبیر نے تیاری کی اور ان کے ہراول پر ابراہیم بن اشتر کو مقرر کیا۔ دونوں لشکر مسکن کے مقام پر ملے۔ {cite:khudari-umayyad-state p.301}
+## جائزہ
+الخضری روایت کرتے ہیں کہ جب عبدالملک ابن مروان عراق چاہتا تھا، تو اس نے مصعب بن الزبیر کو تیار کیا اور ابراہیم ابن العشتر کو اپنی صف اول میں رکھا۔ دونوں فوجیں مسکین میں آمنے سامنے آئیں۔ {cite:khudari-umayyad-state p.301}
 
 ## نتیجہ
-عراق کے بہت سے لوگوں نے عبد الملک سے خط و کتابت کر رکھی تھی۔ جب جنگ ہوئی تو اہلِ عراق شکست کھا گئے، اور مصعب اپنے چند مخلص ساتھیوں کے ساتھ رہ گئے یہاں تک کہ قتل ہوئے۔ عبد الملک کوفہ میں داخل ہوئے۔ {cite:khudari-umayyad-state p.301}
+بہت سے عراقیوں نے عبدالملک سے خط و کتابت کا تبادلہ کیا تھا۔ جب جنگ ہوئی تو عراق کے لوگ شکست کھا گئے، اور مصعب چند وفادار مردوں کے ساتھ رہے یہاں تک کہ وہ مارے گئے۔ عبد الملک کوفہ میں داخل ہو گئے۔ {cite:khudari-umayyad-state p.301}
 
-کتاب جنگ کی تاریخ بیان نہیں کرتی، اس لیے یہاں اس کی تاریخ درج نہیں کی گئی۔ مزید ماخذ درکار ہے۔
+کتاب میں لڑائی کی تاریخ کا ذکر نہیں ہے، اس لیے یہاں کوئی ریکارڈ شدہ تاریخ موجود نہیں۔ اضافی ماخذ کی ضرورت ہے۔

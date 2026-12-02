@@ -1,12 +1,13 @@
 ---
 id: person/husayn-ibn-husayn-al-hashidi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/husayn-ibn-husayn-al-hashidi.md}
 ---
 
-## موجز
-داعية القرامطة في نجران في رواية الكتاب، من حاشد ومن موالي بني أمية، نزل قرية رِجلاء من نجران، ولم يُعثر عليه حين أُحيط بمنزله سنة 294هـ.
+## نظرة عامة
+في رواية الكتاب، المبشر القرمطي في نجران: رجل من حشد وعميل لبني أمية، كان يقيم في قرية رجلة في نجران. لم يعثر عليه في منزله عندما تم تطويق منزله في عام 294 ه.
 
 ## تفصيل
-يذكر الكتاب أن داعية القرامطة كان حسين بن حسين من حاشد، من موالي بني أمية، نازلاً بقرية من نجران يقال لها رِجلاء. أحاط به القاسم بن محمد فلم يجده في منزله. ويعدّ الكتاب الحركة القرمطية في اليمن منذ 291هـ في الهامش، ولا يذكر له تاريخ ولادة أو وفاة.
+يذكر الكتاب اسم المبشر القرمطي باسم حسين بن حسين، من حاشد وعميل لبني أمية، المقيم في قرية رجلة في نجران. حاصر القاسم منزله ولم يجده هناك. تشير الحاشية إلى تاريخ الحركة القرماتية في اليمن إلى عام 291 ه. لا يذكر الكتاب تواريخ الميلاد أو الوفاة.

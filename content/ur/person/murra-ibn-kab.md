@@ -2,15 +2,16 @@
 id: person/murra-ibn-kab
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/murra-ibn-kab.md}
 ---
 
 ## خلاصہ
-مرة بن كعب نبوی نسب کے متفق شدہ حصے کی ایک کڑی ہے — اس کا ذکر اہل سیر اور نساب کی کتابوں میں عدنان سے عبداللہ بن عبدالمطلب تک کی زنجیر میں آتا ہے {cite:mubarakpuri-raheeq p.48}۔
+کلاب، طیم، اور جلاق کے والد؛ کعب اور کلاب کے درمیان متفقہ نسب میں ایک ربط — تیم بن مرہ سے۔ بنی تیم قبیلہ ابو بکر اور طلحہ بن عبیداللہ سے نسل رکھتا ہے {cite:mubarakpuri-raheeq p.48} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
 
-## نسب میں مقام
-In Murra's progeny God joined the Prophet's house and the Siddiq's house: Banu Kilab ibn Murra hold the Prophet through Qusayy, and Banu Taym ibn Murra hold Abu Bakr {cite:isaba} {cite:ansab-al-ashraf}.۔
+## اس کی نسل میں حیثیت
+مرہ کی نسل میں، خدا نے نبی کے گھر کو حق کے گھر سے جوڑا: بنی کلاب ابن مرسی نبی کو مسیسیپی کے پار تھامے رکھتے تھے، اور بنو تیم بن مورا ابو بکر کو اٹھاتے تھے۔ {cite:isaba} {cite:ansab-al-ashraf}.
 
-## چھوٹے زائرین کے لیے
-مرة بن كعب نبی کے وہ اجداد ہیں جن پر نساب متفق ہیں۔
+## نوجوان زائرین کے لیے
+مارا ابن کعب پیغمبر کے آباؤ اجداد میں سے ایک ہیں جو نسب کے ماہرین نے متفقہ نسب نامے میں شامل کیے ہیں، عدنان سے لے کر عبداللہ بن عبدالطالب تک۔
 

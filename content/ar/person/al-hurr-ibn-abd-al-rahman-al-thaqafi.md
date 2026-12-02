@@ -1,16 +1,16 @@
 ---
 id: person/al-hurr-ibn-abd-al-rahman-al-thaqafi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-hurr-ibn-abd-al-rahman-al-thaqafi.md}
 ---
-## موجز
-الحر بن عبد الرحمن الثقفي والٍ على الأندلس في العصر الأموي. {cite:salabi-umayyad-state-2020 p.83}
+## نظرة عامة
+الحر بن عبد الرحمن الخلفي، حاكم الأندلس في الفترة الأموية. {cite:salabi-umayyad-state-2020 p.83}
 
-## ولايته
-نقل مقر الإمارة من إشبيلية، حيث كان يحكم عبد العزيز بن موسى، إلى قرطبة. وغزا بلاد الفرنجة ونواحي أربونة، فسبى وغنم وعاد بالأسرى والغنائم. {cite:salabi-umayyad-state-2020 p.83-84}
+## فترة حكمه
+نقل مقر الحكومة من إشبيلية، حيث كان عبد العزيز بن موسى، يحكم إلى قرطبة. هاجم أراضي الفرنجة ومناطق ناربون، وأخذ أسرى وغنائم، وعاد مع الأسرى والغنائم. {cite:salabi-umayyad-state-2020 p.83-84}
 
-وبانشغاله بالغزو في الشمال الشرقي انتعشت مقاومة بلاي في الشمال الغربي، فعاد إلى قتالها قبل أن يعزله عمر بن عبد العزيز. {cite:salabi-umayyad-state-2020 p.83-84}
+بينما كان مشغولا بالغارات في الشمال الشرقي، عادت مقاومة البولاي في الشمال الغربي، وعاد للقتالهم قبل أن يطرده عمر بن عبد العزيز. {cite:salabi-umayyad-state-2020 p.83-84}
 
-يحتاج إلى مصدر إضافي: الكتاب لا يذكر تواريخ دقيقة لولايته.
-
+لا يذكر الكتاب تواريخ دقيقة لفترة حكمه، مما يحتاج إلى مصدر إضافي.

@@ -1,13 +1,14 @@
 ---
 id: person/abu-al-harith-al-layth
 lang: en
-source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/abu-al-harith-al-layth.md}
 ---
-## Overview
+## Abstract
 
-Abu al-Harith al-Layth ibn Khalid of Baghdad is one of the two transmitters of the reading of [[person/al-kisai|al-Kisa'i]], with [[person/abu-umar-al-duri|al-Duri]]. He died in 240 AH. {cite:nashr-dahman-damascus-1345-v1 p. 183}
+Abu al-Haris al-Layt bin Khalid al-Baghdadi, [[person/al-kisai|al-Kisai']] With al-Duri [[person/abu-umar-al-duri|One of the narrators of reading together]] He was one of them. He passed away in the year 240 Hijri. {cite:nashr-dahman-damascus-1345-v1 p. 183}
 
-## His standing
+## Status
 
-Ibn al-Jazari calls him reliable, a firm upholder of the reading, exact and a verifier, and quotes al-Dani that he was among the leading companions of al-Kisa'i. {cite:nashr-dahman-damascus-1345-v1 p. 183} From him Muhammad ibn Yahya, who died in 288 AH, took the reading; al-Dani called him the most distinguished of Abu al-Harith's pupils. {cite:nashr-dahman-damascus-1345-v1 p. 183}
+Ibn al-Jazari says he read it reliably, repudiatedly, and meticulously, and quotes Al-Hafiz al-Dani as one of al-Qisa'i's leading companions. {cite:nashr-dahman-damascus-1345-v1 p. 183} Muhammad ibn Yahya, who died in 288 AH, acquired this craft from him, and al-Dani described him as the most distinguished companion of Abu al-Harit. {cite:nashr-dahman-damascus-1345-v1 p. 183} According to Ibn al-Jazari, the chains in al-Kisai's narration are the second chain after al-Duri's narration.

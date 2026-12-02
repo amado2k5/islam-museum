@@ -2,10 +2,11 @@
 id: person/rum-mehmed-pasha
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/rum-mehmed-pasha.md}
 ---
 ## خلاصہ
-روم محمد پاشا، [[person/mehmed-ii|محمد فاتح]] کے وزیروں میں سے {cite:dawlat-uthmaniyya-salabi p. 139}۔
+رم محمد پاشا، [[person/mehmed-ii|فتح محمد]]'اندر {cite:dawlat-uthmaniyya-salabi p. 139} پادریوں میں سے ایک۔
 
-## قرمان کے منتقلین کا واقعہ
-صلابی نقل کرتا ہے کہ جب فاتح نے قرمان کی امارت سلطنت میں ملا لی اور کاریگروں و صنعتکاروں کو قسطنطنیہ منتقل کرنے کا حکم دیا تو روم محمد پاشا نے لوگوں پر ظلم کیا، جن میں علماء اور اہلِ فضل بھی تھے جیسے عالم احمد چلبی بن امیر علی؛ جب فاتح کو اس کا علم ہوا تو اس نے عالم سے معذرت کی اور اسے اور اس کے ساتھیوں کو عزت و تکریم کے ساتھ وطن لوٹایا {cite:dawlat-uthmaniyya-salabi p. 139}۔
+## کونیا کے لوگوں کا مقصد
+الصلبی بیان کرتا ہے کہ جب فاتح نے امارت کرمان کو ریاست میں شامل کیا تو اس نے مزدوروں اور کاریگروں کو قسطنطنیہ منتقل کرنے کا حکم دیا۔ رومیوں نے اس سلسلے میں محمد پاشا کے لوگوں پر دباؤ ڈالا، جن میں کچھ علماء اور نیک شخصیات جیسے سلطان سلطان امیر علی شامل تھیں۔ جب فاتح کو اس کے حکم کا علم ہوا تو اس نے اس سے معافی مانگی اور اسے اپنے ساتھیوں کے ساتھ عزت اور عزت کے ساتھ واپس لوٹا {cite:dawlat-uthmaniyya-salabi p. 139}.

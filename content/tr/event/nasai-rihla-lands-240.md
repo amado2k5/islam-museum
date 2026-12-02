@@ -2,11 +2,11 @@
 id: event/nasai-rihla-lands-240
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/nasai-rihla-lands-240.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/nasai-rihla-lands-240.md}
 ---
 ## Özet
-El-Nasa'i, 240. yüzyıldan sonra Horasan, Irak, Şam, Mısır, Hicaz ve Arap Yarımadası'ndaki bir grup şeyhten haber aldı ve Marw, Nişapur ve ötesine {cite:tarikh-islam-dhahabi p. 106} seyahat etti {cite:tazkirat-al-huffaz j.2 p. 617}.
+240/854'ten sonra el-Nasa'i, Horasan, Irak, Şam, Mısır, Hicaz ve Cazira'daki birçok şeyhin öğretilerini takip etti ve Merv, Nişapur ve ötesine seyahat etti {cite:tarikh-islam-dhahabi p. 106} {cite:tazkirat-al-huffaz j.2 p. 617}.
 
-## Öğretmenleri
-Duyduğu en önemli isimler arasında Qutaybah ibn Sa'id, İshaq ibn Rahwayh, Hisham ibn Ammar, İsa ibn Hammad, Hüseyin ibn Mansur al-Sulami al-Nisaburi, Amr ibn Zurarah, Muhammed ibn al-Nadr al-Marwazi, Ebu Kurayb ve Suwaid ibn Nasr {cite:tarikh-islam-dhahabi p. 106} vardı; Oryantalistler, Mısır'a yerleşmeden önceki seyahatlerini uzun sürdüğünü belirtirler {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}.
+## Sahipleri sitede bulunuyor
+Bunlar arasında en ünlüleri arasında Qutaybah ibn Sa'id, İshaq ibn Rahvey, Hisham ibn Ammar, İsa ibn Hammad, el-Hüseyin bin Mansur el-Salami el-Nisbari, Amr ibn Zarrah, Muhammed ibn el-Nadir el-Mervazi, Ebu Kurayb ve Suwaid ibn Nasr bulunmaktadır {cite:tarikh-islam-dhahabi p. 106}; Anlatımlara göre, Mısır'a yerleşmeden önce uzun mesafeler gezdi {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}.

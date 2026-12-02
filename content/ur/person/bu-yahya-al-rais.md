@@ -2,10 +2,11 @@
 id: person/bu-yahya-al-rais
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/bu-yahya-al-rais.md}
 ---
 ## خلاصہ
-حسن بن خیر الدین کے ماتحت بادس کا سردار، جسے حق میں آبنائے جبل الطارق کا سید کہا گیا {cite:dawlat-uthmaniyya-salabi p. 247-251}۔
+بادیس کے کمانڈر، جن کی قیادت حسن بن خیرالدین کر رہے تھے، جائز طور پر جبل الطارق کے آبنائے کے ماسٹر کا لقب رکھتے ہیں {cite:dawlat-uthmaniyya-salabi p. 247-251}.
 
-## آبنائے کا سید
-965ھ/1558ء میں مقرر ہو کر اس نے قرطاجنہ سے راس سانت فنست تک ہسپانوی ساحل لوٹا؛ فرانسوا دی ایبانییر کی ہسپانوی رپورٹ کے مطابق اس کے پاس آبنائے میں چار جنگی جہاز، بادس میں دو اور ایک زیر تعمیر تھا — اس کی اجازت کے بغیر کوئی جہاز گزر نہ سکتا اور ساحل کے باشندوں پر خوف چھا گیا، یہاں تک کہ حسن نے آخر 971ھ/1563ء میں اسے برطرف کیا {cite:dawlat-uthmaniyya-salabi p. 247-251}۔
+## مسٹر میڈک
+حسن نے انہیں 965 ہجری / 1558 عیسوی میں مقرر کیا اور قرطاج سے کیپ سینٹ ونسنٹ تک ہسپانوی ساحلوں کو تباہ کر دیا؛ فرانسوا ڈی ایبانیئر کی رپورٹ میں کہا گیا کہ چار جنگی جہاز تنگی میں تھے، دو بادیس میں، اور تیسرا زیر تعمیر تھا۔ جہاز اس کی اجازت کے بغیر نہیں گزر سکتے تھے، اور ساحلی باشندوں میں خوف پھیل گیا یہاں تک کہ حسن نے اسے 971 ہجری / 1563 عیسوی میں قتل کر دیا۔ {cite:dawlat-uthmaniyya-salabi p. 247-251} یہاں تک کہ آخرکار اسے تخت سے ہٹا دیا گیا۔

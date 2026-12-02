@@ -1,18 +1,13 @@
 ---
 id: person/junayd-al-baghdadi-painter
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/titley-persian-miniature-painting-1983 scan pp. 27"
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/junayd-al-baghdadi-painter.md}
 ---
 ## موجز
-جنيد البغدادي مصور عمل في مجمع [[person/ahmad-jalayir|السلطان أحمد الجلائري]]، وتنسب إليه نورا تيتلي على الأرجح كل تصاوير [[object/khamsa-khvaju-kirmani-bl-add-18113|مخطوطة قصائد خواجو كرماني]] ⁦(بغداد 1396م)⁩، لنقش على إحدى الصور ⁦(الورقة 45ب)⁩ ينسبها إليه وإلى السلطان أحمد. {cite:titley-persian-miniature-painting-1983 p. 27}
+جنايد البغدادي رسام يعمل في [[person/ahmad-jalayir|مجمع السلطان أحمد الجلاييري]]، ومن المرجح أن نورا تتلي مرتبطة بكل [[object/khamsa-khvaju-kirmani-bl-add-18113|صورة لخواجو كرماني]] ⁦(بغداد 1396 ميلادي)⁩، كنقش على إحدى الصور ⁦(الورقة 45ب)⁩ المرتبطة به وبسلطان أحمد. {cite:titley-persian-miniature-painting-1983 p. 27}
 
-## ما يُعرف عنه
-يذكر [[person/dust-muhammad-haravi|دوست محمد]] أن جنيدًا كان تلميذ المصور شمس الدين الذي عمل في رعاية أويس ⁦(ت 1374م)⁩، وتقول تيتلي إنه لا يعرف عنه شيء غير ذلك. {cite:titley-persian-miniature-painting-1983 p. 27}
+## ما هو معروف عنه
+دوست محمد [[person/dust-muhammad-haravi|ذكرات]] وأن جنايدة كانت تلميذة للمصور شمس الدين، الذي عمل تحت رعاية أويس ⁦(توفي 1374 ميلادي)⁩، ويقول تايتلي إنه لا يعرف عنها سوى هذا. {cite:titley-persian-miniature-painting-1983 p. 27}

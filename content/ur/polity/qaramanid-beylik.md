@@ -2,14 +2,14 @@
 id: polity/qaramanid-beylik
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/polity/qaramanid-beylik.md}
 ---
+## جائزہ
+قرامانی، جو رومیوں کی سرزمین میں ترکمان شہزادے تھے۔ انہوں نے بازنطینیوں کی سرزمین کا ایک حصہ سیواس اور عثمانیوں کی سرزمین کے درمیان، انطاکیہ اور العلیہ سے لے کر سمندری پہاڑوں کے کنارے قونیہ تک قبضے میں لیا۔ {cite:tarikh-ibn-khaldun-ibar p.1553-1554}
 
-## خلاصہ
-بنو قرمان روم کے علاقے کے ترکمان امراء تھے۔ انہوں نے روم کے ایک حصے پر غلبہ پایا جو سیواس اور بنو عثمان کے علاقے کے درمیان تھا، انطاکیہ اور العلایا سے لے کر بحری پہاڑوں تک اور قونیہ تک۔ {cite:tarikh-ibn-khaldun-ibar p.1553-1554}
+## آغاز
+وہ آرمینیا کی سرحدوں پر تھے۔ ان کے آباؤ اجداد نے 720 ہجری میں ہشوش کے بیٹے، لون کے بیٹے، جو آرمینیائیوں میں سیس کا بادشاہ تھا، کو شکست دی۔ {cite:tarikh-ibn-khaldun-ibar p.1553-1554}
 
-## اصل
-وہ آرمینیہ کی سرحدوں کے قریب رہتے تھے۔ ان کے ایک فرد وجدہم نے 720ھ میں سیس کے آرمینی بادشاہ ہیشوش بن لیعون کو شکست دی۔ {cite:tarikh-ibn-khaldun-ibar p.1553-1554}
-
-## بنو عثمان کے ساتھ
-ان کے اور بنو عثمان کے درمیان رابطہ اور رشتہ داری تھی۔ ترکمانوں کے فتنوں کے دور میں ان کا اقتدار قائم رہا، یہاں تک کہ ان کی حکومتیں بنو عثمان کے بادشاہوں کے تابع ہو گئیں۔ {cite:tarikh-ibn-khaldun-ibar p.1553-1554}
+## بنی عثمان کے ساتھ
+ان کے اور عثمانیوں کے درمیان روابط اور شادیاں ہوئیں۔ ان کا تعلق ترکمان تنازعے کے دوران بھی جاری رہا یہاں تک کہ ان کی ریاستیں عثمانی بادشاہوں کے قبضے میں آ گئیں۔ {cite:tarikh-ibn-khaldun-ibar p.1553-1554}

@@ -2,9 +2,11 @@
 id: person/thabit-ibn-qutba
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/thabit-ibn-qutba.md}
 ---
-## خلاصہ
-ثابت بن قطبہ خزاعی۔ وہ اور ان کے بھائی حریث [[person/musa-ibn-abdallah-ibn-khazim|موسیٰ بن عبد اللہ بن خازم]] کے ساتھ ترمذ میں تھے، پھر انہوں نے [[person/tarkhun|طرخون]] سے مدد مانگی۔ موسیٰ پر ان کا اثر بڑھ گیا تو ان سے کہا گیا کہ تمہارے لیے صرف نام ہے، جبکہ لشکر کے اصل مالک وہ دونوں ہیں۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+ثابت بن قطب الخزائی۔ وہ اور اس کا بھائی ہوریٹیو تھے [[person/musa-ibn-abdallah-ibn-khazim|موسیٰ بن عبداللہ بن خاظم]] اور انہوں نے مدد مانگی [[person/tarkhun|تاریکھون]]. موسیٰ پر ان کا اعتماد بڑھ گیا، اور اسے بتایا گیا: "نام صرف تمہارا ہے، اور وہ فوج کے مالک ہیں۔" {cite:futuh-buldan-maarif-1407}.
 
-جب حریث ایک تیر سے مارے گئے تو موسیٰ کے ساتھیوں نے چاہا کہ ثابت سے بھی نجات پائیں۔ وہ حشورا کی طرف چلے گئے اور طرخون سے مدد طلب کی۔ طرخون اسی ہزار سپاہیوں کے ساتھ ترمذ میں موسیٰ کے مقابل آیا، پھر موسیٰ نے رات کو اچانک حملہ کیا تو عجمی لشکر اپنے ملکوں کو لوٹ گیا۔ {cite:futuh-buldan-maarif-1407}
+## ہوریتھ
+جب ہوریتھ تیر سے مارا گیا، تو موسیٰ کے ساتھیوں نے اسے ختم کرنے کی کوشش کی۔ وہ حشورا کے لوگوں میں شامل ہو گیا اور ترخون سے مدد کی درخواست کی۔ موسیٰ نے پھر اسی ہزار فوجیوں کے ساتھ ترمیز کا محاصرہ کیا اور ان پر رات کا حملہ کیا، جس سے غیر عرب اپنی زمینوں پر واپس چلے گئے {cite:futuh-buldan-maarif-1407}.

@@ -2,14 +2,15 @@
 id: event/abu-hamza-raid-on-medina
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/abu-hamza-raid-on-medina.md}
 ---
-## خلاصہ
-طبری ذکر کرتے ہیں کہ سنہ 130ھ میں قدید کے مقام پر ابو حمزہ الخارجی کی جنگ ہوئی، پھر وہ مدینہ میں داخل ہوئے۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.393} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
+## جائزہ
+الطبری ذکر کرتے ہیں کہ 130 ہجری میں ابو حمزہ کی خریجی جنگ قدید میں ہوئی، پھر وہ مدینہ میں داخل ہوئے۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.393} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
 
-وہ سنہ 128ھ میں عبداللہ بن یحییٰ طالب الحق سے بھی ملے تھے۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.348}
+انہوں نے عبداللہ ابن یحییٰ، جو طالب الحق کے نام سے جانے جاتے ہیں، سے سال 128 ہجری میں ملاقات کی۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.348}
 
-جس کے لیے مزید ماخذ درکار ہے: تاریخ طبری کی فہرست سے ہے، اور واقعے کی تفصیل بیانات میں نہیں۔
+ایک اضافی ماخذ درکار ہے: تاریخ صرف الطبری کے انڈیکس سے لی گئی ہے، اور ڈیٹا میں لڑائی کی تفصیلات شامل نہیں ہیں۔
 
 ## خلیفہ بن خیاط کے ہاں
-[[person/khalifa-ibn-khayyat|خلیفہ بن خیاط]] قدید کی لڑائی کو سنہ 130 میں رکھتے ہیں: اہلِ مدینہ جمعرات 9 صفر کو قدید میں ابو حمزہ سے ملے اور شکست کھائی؛ پھر وہ قدید کے مقتولین کے نام دیتے ہیں۔ {cite:tarikh-khalifa-umari-1985 p. 391} {cite:tarikh-khalifa-umari-1985 p. 392} {cite:tarikh-khalifa-umari-1985 p. 393}
+[[person/khalifa-ibn-khayyat|خلیفہ بن الخیاط]] القادر کی جنگ 130 میں واقع ہے: مدینہ کے لوگ ابو حمزہ سے جمعرات کو القادر میں ملے، جو صفر کی نویں تاریخ کو تھا، اور شکست کھائے؛ اس کے بعد انہوں نے قدید میں شہداء کی فہرست پیش کی۔ {cite:tarikh-khalifa-umari-1985 p. 391} {cite:tarikh-khalifa-umari-1985 p. 392} {cite:tarikh-khalifa-umari-1985 p. 393}

@@ -2,10 +2,11 @@
 id: event/yaqut-sold-baghdad-580
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yaqut-sold-baghdad-580.md}
 ---
 ## خلاصہ
-بلاد روم سے بہت چھوٹی عمر میں قیدی بنا کر بغداد لایا گیا، پانچ یا چھ سال کا تھا، اور تاجر عسکر بن نصر حموی نے خریدا جو 606ھ میں فوت ہوا {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}۔
+یاقوت کو بہت کم عمری میں رومی زمینوں سے گرفتار کیا گیا اور پانچویں یا چھٹے سال میں بغداد لے جایا گیا، جہاں تاجر عسکر ابن النصر الحماوی 606 ہجری میں وفات پا گئے {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}.
 
-## کتب خانہ میں
-مولیٰ نے اس کا نام یاقوت رکھا — موالیوں کو جواہر کے نام دینے کی عادت — ساتھ عبداللہ کا نام جوڑا اور کتب خانے میں ڈالا تاکہ تجارت کے حساب سنے، کیونکہ عسکر خود انپڑھ تھا اور تجارت کے سوا کچھ نہیں جانتا تھا {cite:encyclopaedia-of-islam-2 vol. 11 p. 264} {cite:shadharat-dhahab p. 121} {cite:mawsuat-a3lam-ulama-adaba p. 277}۔
+## کتاب میں
+اس کے استاد نے اسے یعقوبہ کا نام دیا—جو مولی کو دیا گیا جواہرات میں سے ایک تھا—اور اس کا نام عبداللہ رکھا، پھر اسے ایک کتاب میں شامل کیا تاکہ وہ اس کی مہارت سے فائدہ اٹھا سکے۔ ایک ناخواندہ سپاہی، تحریر میں ماہر اور تجارت کے علاوہ علم رکھنے والا {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}, {cite:shadharat-dhahab p. 121}, {cite:mawsuat-a3lam-ulama-adaba p. 277}.

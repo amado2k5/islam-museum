@@ -1,20 +1,22 @@
 ---
 id: concept/alusis
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/alusis.md}
 ---
 
 ## الماهية
-زعم قوم أن عالوسيس يسميه أهل طبرستان بربهم، وهو نبات يشبه القريص في جميع الأشياء إلا أن ورقه أشد ملاسة من ورق القريص، وإذا فرك ورقه فاحت منه رائحة منتنة جدا، وله زهر دقاق وثمر صغار فرفيري، وينبت في السباخات وفي الطرق والخرابات فيما يقال {cite:canon-ibn-sina-print-v1 p.621}
+ادعى البعض أن سكان طبارستان يسمون ألوسيس بارباهام؛ إنه نبات يشبه القراص في كل شيء، باستثناء أن ورقته أنعم من ورقة القراص، وعند فركها تصدر رائحة كريهة جدا؛ له أزهار جميلة وثمار صغيرة بنفسجية، ويقال إنه ينمو في المستنقعات المالحة، وعلى الطرق، وفي الأنقاض {cite:canon-ibn-sina-print-v1 p.621}
 
 ## الأفعال والخواص
-قوته محللة للجسأ {cite:canon-ibn-sina-print-v1 p.621}
+قوتها تذيب الصلابة {cite:canon-ibn-sina-print-v1 p.621}
 
 ## الجراح والقروح
-نافع من القروح الخبيثة والآكلة {cite:canon-ibn-sina-print-v1 p.621}
+مفيد للقرح الخبيثة والغذائية {cite:canon-ibn-sina-print-v1 p.621}
 
 ## الأورام والبثور
-نافع من الأورام السرطانية والخنازير والأورام الأخر ضمادا فاترا {cite:canon-ibn-sina-print-v1 p.621}
+مفيد ككمادة فاترة للتورمات السرطانية، والسكروفولا، وغيرها من التورمات {cite:canon-ibn-sina-print-v1 p.621}
 
 ## أعضاء الرأس
-قوة الورق والقضبان نافعة لورم خلف الأذن واللوزتين {cite:canon-ibn-sina-print-v1 p.621}
+قوة الورقة والقضبان مفيدة للتورم خلف الأذن واللوزتين {cite:canon-ibn-sina-print-v1 p.621}

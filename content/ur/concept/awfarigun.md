@@ -2,13 +2,13 @@
 id: concept/awfarigun
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/awfarigun.md}
 ---
-
 ## ماہیت اور انتخاب
-کتاب اس کی تفسیر رومی دادی بتاتی ہے {cite:canon-ibn-sina-print-v1 p.380}۔ مدوّن کے حاشیے میں اس پودے کا نام دازی دیا گیا ہے {cite:canon-ibn-sina-print-v1 p.380}۔
+کتاب اس کا نام اسی طرح بیان کرتی ہے جیسے یہ رومن ڈائس کی وضاحت کرتی ہے۔ {cite:canon-ibn-sina-print-v1 p.380}. ایڈیٹر کا نوٹ یاد رکھیں: دازی پلانٹ کا نام {cite:canon-ibn-sina-print-v1 p.380}.
 
-## افعال اور خواص
-اعضائے اخراج: پیشاب لاتی ہے اور حد اعتدال میں حیض بھی لاتی ہے {cite:canon-ibn-sina-print-v1 p.381}۔ آلات جوڑ: کتاب کے مطابق چالیس دن متواتر پینے سے عرق النسا ٹھیک ہوتا ہے {cite:canon-ibn-sina-print-v1 p.381}۔ بخار: اس کا بیج پینے سے ربع کا بخار جاتا ہے {cite:canon-ibn-sina-print-v1 p.381}۔
+## افعال اور خصوصیات
+فضلہ اعضاء: کتاب کہتی ہے کہ یہ پیشاب کو بہاتا ہے اور حیض کو معتدل کرتا ہے {cite:canon-ibn-sina-print-v1 p.381}. جوڑ: کتاب میں کہا گیا ہے کہ چالیس مسلسل دن تک اسے پینا سائٹیکا کا علاج کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.381}. بخار: کتاب کہتی ہے کہ اس کا بیج، جب پیا جاتا ہے، تو کوارٹ فیور غائب ہو جاتا ہے {cite:canon-ibn-sina-print-v1 p.381}.
 
-حیض کی بات کتاب کی فہرست ہے، سفارش نہیں، اور فیصلے کے لیے لاگ میں ہے۔
+قواعد کے بارے میں بیان مصنفین کی فہرست ہے، سفارش نہیں، اور بانی کے فیصلے تک ریکارڈ کیا جاتا ہے۔

@@ -2,15 +2,15 @@
 id: person/thalaba-ibn-hatib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/thalaba-ibn-hatib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/thalaba-ibn-hatib.md}
 ---
 ## Özet
-İbn İshaq'a göre Zarar Camii'ni inşa eden on iki adamdan biri; soyu Banu Umayyah ibn Zayd'den gelmektedir. {cite:ibn-hisham-saqqa 4/174}
+İbn İshaq tarafından inşa edilen El-Dayrar Camii'ni inşa eden on iki adamdan biri; soyu Banu Umeyye bin Zayd'dir. {cite:ibn-hisham-saqqa 4/174}
 
-## El-Darrar Camii'nde
-İbn İshaq, Peygamber'in Tabuk'tan döndüğünde yıkılmasını emrettiği camiyi inşa edenler arasında onu, saymıştır. {cite:ibn-hisham-saqqa 4/174}
+## El-Deirar Camii'nde
+İbn İshaq, Peygamber'in Tabuk'tan döndüğünde yıkılmasını emrettiği camiyi inşa edenlerin listesinde onu anmaktadır. {cite:ibn-hisham-saqqa 4/174}
 
 ## Kaynak ve hemşirelik notları
-- İbn İshaq, bu yerdeki adamdan sadece soyundan ve on iki arasında olan isminden bahseder.
-- Kitapta grubun "ikiyüzlüler" olarak tanımlanması burada bu özel adama atfedilmemiştir; ve "aralarında" ayeti (s. 174) ifadesinde geçmektedir.
+- İbn İshaq, burada bulunan adamdan sadece soyundan ve On İkiler arasındaki adından bahseder.
+- Kitapta grubun "ikiyüzlü" olarak tanımlanması burada bu adamla özel olarak ilgili değildir; aksine, ayetin atfedilmesi onlara topluca uygulanır (s. 174).

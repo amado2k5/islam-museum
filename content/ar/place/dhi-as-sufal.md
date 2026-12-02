@@ -1,11 +1,12 @@
 ---
 id: place/dhi-as-sufal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/dhi-as-sufal.md}
 ---
-## موجز
-يرد موضع ذي السفال في فهرس المعهد الألماني للآثار بوصفه موضعًا مأهولًا قرب خط عرض 13.83 شمالًا وخط طول 44.11 شرقًا، على ارتفاع 1857 مترًا. {cite:idai-gazetteer 2773916}
+## نظرة عامة
+تم تسجيل دهي أس سوفال في سجل iDAI.gazetteer التابع للمعهد الألماني للآثار كمكان مأهول عند حوالي 13.83° شمالا، 44.11° شرقا، على ارتفاع 1,857 مترا. {cite:idai-gazetteer 2773916}
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار ورقمه 2773916 هذا الموضع بالاسم المفضل «Dhī as Sufāl»، ويصنفه موضعًا مأهولًا، ومن أسمائه الأخرى «Dhī Sufāl» [العربية]، «Dhi as-Sufal» [العربية]، «ذي السفال» [العربية]، «ذي سفال» [العربية]. ووحدته الأم «ʾIbb (muḥāfaẓāt)» وهي وحدة إدارية. ويحمل السجل المعرفات GeoNames 76154. {cite:idai-gazetteer 2773916}
+يسجل المعهد الألماني للآثار iDAI.gazetteer ⁦(رقم 2773916)⁩ هذا المكان تحت الاسم المفضل «ذي السفال»، مكتوب كمكان مأهول، مع أسماء إضافية «ذي سفال» [العربية]، «ذي السفال» [العربية]، «ذي السفال» [العربية]، «ذي سفال» [العربية]. وحدته الأم هي «ʾإب ⁦(محتفاط)⁩»، وهي وحدة إدارية. يحمل السجل المعرفات GeoNames 76154. {cite:idai-gazetteer 2773916}

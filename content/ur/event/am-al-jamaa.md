@@ -2,13 +2,14 @@
 id: event/am-al-jamaa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/am-al-jamaa.md}
 ---
-## خلاصہ
-«عام الجماعۃ» سنہ 41ھ ہے، جب [[person/hasan-ibn-ali|حسن]] نے خلافت [[person/muawiya-ibn-abi-sufyan|معاویہ]] کے حق میں چھوڑ دی۔ معاویہ ربیع الآخر یا جمادی الاولیٰ سے اس پر قائم ہوئے۔ {cite:tarikh-khulafa-minhaj-1434 p.325}
+## جائزہ
+اتحاد کا سال ⁦(ام الجماعة)⁩ 41 گھنٹے کے برابر ہے، جو وہ سال ہے جس میں [[person/hasan-ibn-ali|الحسن]] جانشینی سے دستبردار ہو کر [[person/muawiya-ibn-abi-sufyan|معاویہ]]. معاویہ نے پھر ربیع الخیر کے مہینے میں خلافت کا کنٹرول سنبھالا، جسے جمادہ العلا بھی کہا جاتا ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.325}
 
 ## نام
-اس سال کا نام اس لیے ہے کہ اس میں امت ایک خلیفہ پر جمع ہو گئی۔ اور اسی سال معاویہ نے مروان بن الحکم کو مدینہ کا والی بنایا۔ {cite:tarikh-khulafa-minhaj-1434 p.325}
+اس سال کا نام اس لیے رکھا گیا کیونکہ یہ جماعت ایک واحد خلیفہ کے تحت متحد تھی۔ اسی سال، معاویہ نے مروان ابن الحکم کو المناورہ کا گورنر مقرر کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.325}
 
-## ملاحظہ
-سیوطی مہینے کے بارے میں یقین نہیں کرتے۔ عیسوی تاریخ اخذ شدہ ہے، اور سند ایک ہی ماخذ ہے۔ مزید ماخذ درکار ہے۔
+## نوٹ
+سیوٹی مہینے کی درست تاریخ کی تصدیق نہیں کرتا۔ گریگورین کیلنڈر کی تاریخ ایک واحد ماخذ پر مبنی نتیجہ ہے اور اس کے لیے کسی اضافی ماخذ سے تصدیق درکار ہوتی ہے۔

@@ -1,15 +1,16 @@
 ---
 id: person/tamim-ibn-zayd
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/tamim-ibn-zayd.md}
 ---
-## موجز
-تميم بن زيد الأتبي ولي السند بعد الجنيد. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+تميم بن زيد العتابي، حاكم السند بعد الجنيد {cite:futuh-buldan-maarif-1407}.
 
-## ولايته
-يذكر البلاذري أنه ضعف ووهن، وكان من أسخياء العرب. وجد في بيت المال بالسند ثمانية عشر ألف ألف درهم طاطرية فأسرع في إنفاقها. {cite:futuh-buldan-maarif-1407}
+## فترة حكمه
+يذكر البلدوري أنه كان ضعيفا وضعيفا، وأنه كان من أكثر العرب سخاء. وجد ثمانية عشر مليون درهم تطرية في خزينة السند، فسارع في إنفاقها {cite:futuh-buldan-maarif-1407}.
 
-كتب إليه الفرزدق في إقفال خنيس اليربوعي. فلما أشكل عليه الاسم، أمر بإقفال كل من كان اسمه على مثل تلك الحروف. {cite:futuh-buldan-maarif-1407}
+كتب له الفرازدق عن إقالة خنيس اليربوعي. وعندما لم يكن الاسم واضحا له، أمر بفصل كل من يحمل اسمه حروف كهذه {cite:futuh-buldan-maarif-1407}.
 
-مات قريباً من الديبل بماء الجواميس، وفي أيامه خرج المسلمون عن بلاد الهند. {cite:futuh-buldan-maarif-1407}
+توفي بالقرب من الديبول، عند مياه الجاموس، وفي أيامه انسحب المسلمون من أراضي الهند {cite:futuh-buldan-maarif-1407}.

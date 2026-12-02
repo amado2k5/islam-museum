@@ -2,10 +2,11 @@
 id: person/al-malik-al-said-baraka
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-malik-al-said-baraka.md}
 ---
 ## خلاصہ
-ملک سعید برکہ خان ناصر الدین ابو المعالی محمد بن ملک ظاہر بيبرس؛ باپ کے بعد صفر 676 میں تخت پر بیٹھا — حسین، سخی، اچھے اخلاق کا نوجوان، عادل، نرم، احسان کرنے والا اور خیر سے محبت کرنے والا، اٹھارہ برس کا۔ {cite:shadharat-dhahab p. 632}
+بادشاہ سید برکہ خان ناصر الدین ابو الماعلیٰ محمد بن الملك الظہیر بیبرس نے اپنے والد کی جگہ چھہترویں سال میں صفار میں سنبھالی۔ وہ ایک مہربان، فیاض اور مہربان نوجوان تھے جن کی خصوصیات انصاف، مہربانی، مہربانی اور نیکی سے محبت تھیں۔ ان کی عمر اٹھارہ سال تھی۔ {cite:shadharat-dhahab p. 632}
 
-## معزولی اور وفات
-اسے عہدے سے ہٹا دیا گیا اور وہ کچھ ماہ کرک میں رہا، پھر ذی قعدہ کے وسط میں قلعۂ کرک میں اچانک قریب فوت ہوا؛ ڈیڑھ برس بعد باپ کی تربہ منتقل کیا گیا اور اس کے بعد بھائی خضر نے حکومت کی۔ {cite:shadharat-dhahab p. 632}
+## حیثیت اور وفات
+انہیں اس عہدے سے ہٹا دیا گیا اور وہ کئی ماہ کارک میں رہے۔ وہ تقریبا اچانک ذو القعدہ کے وسط میں کرک قلعے میں انتقال کر گئے۔ ڈیڑھ سال بعد، انہیں ان کے والد کی قبر پر منتقل کر دیا گیا، جس کے بعد ان کے بھائی خضر تخت نشین ہوئے۔ {cite:shadharat-dhahab p. 632}

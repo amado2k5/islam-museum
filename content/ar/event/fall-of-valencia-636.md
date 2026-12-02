@@ -1,15 +1,16 @@
 ---
 id: event/fall-of-valencia-636
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/fall-of-valencia-636.md}
 ---
-## موجز
-غلب العدو على بلنسية صلحاً يوم الثلاثاء السابع عشر من صفر سنة 636هـ. {cite:nafh-tib-maqqari p.464}
+## نظرة عامة
+استولى العدو على فالنسيا بموجب معاهدة يوم الثلاثاء، 17 من شهر صفار 636 ه. {cite:nafh-tib-maqqari p.464}
 
-## الاستغاثة
-كاتب ابن الأبار سلطان إفريقية مستغيثاً بقصيدة. فبادر السلطان بإعانة أهلها، وشحن الأساطيل بالمال والأقوات والكسى، إلى أن غلب العدو عليها. {cite:nafh-tib-maqqari p.464}
+## المكالمة
+أرسل ابن العبار رسالة إلى سلطان إفريقيا، مصحوبة بقصيدة طلب فيها مساعدته. سارع السلطان لمساعدة شعبه وحمل السفن بالمال والطعام والملابس حتى سيطر العدو. {cite:nafh-tib-maqqari p.464}
 
-وتعاهد أهلها مع النصراني على أن يسلّمهم في أنفسهم سنة 637هـ. {cite:nafh-tib-maqqari p.464}
+أبرم سكانها اتفاقا مع المسيحي، بموجبه سيعفو عن حياتهم في عام 637 ه. {cite:nafh-tib-maqqari p.464}
 
-تاريخ الحدث بالميلاد مشتق بالتحويل. {cite:nafh-tib-maqqari p.464}
+يتم تحويل تاريخ الحدث وفقا للتقويم الغريغوري. {cite:nafh-tib-maqqari p.464}

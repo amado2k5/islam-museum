@@ -2,16 +2,16 @@
 id: concept/dusar
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/dusar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/dusar.md}
 ---
 
 ## Naturaleza y selección
-Hierba cuya hoja se asemeja a la del trigo pero es más suave; su fruto tiene dos o tres cáscaras con una pelusa parecida a un pelo; su jugo es mejor que la hierba {cite:canon-ibn-sina-print-v1 p.439}. La nota al pie solo da el nombre.
+Esencia: Hierba cuyas hojas se parecen a hojas de trigo pero son blandas, y cuyo fruto tiene dos o tres velos que recuerdan al pelo, y su jugo es mejor que el de la hierba {cite:canon-ibn-sina-print-v1 p.439}. El investigador lo identificó por nombre y tipo, pero este no se utilizó {cite:canon-ibn-sina-print-v1 p.439}.
 
 ## Temperamento y acciones
-Temperamento: caliente en el primer grado y seco en el segundo {cite:canon-ibn-sina-print-v1 p.439}. Acciones: secante y disolvente {cite:canon-ibn-sina-print-v1 p.439}.
+Temperamento: Caliente en la primera y seca en la segunda {cite:canon-ibn-sina-print-v1 p.439}. Verbos y propiedades: dentro se seca y se pudre {cite:canon-ibn-sina-print-v1 p.439}.
 
-## Usos por órgano
-Hinchazones: suaviza las hinchazones que han comenzado a endurecerse y previene el endurecimiento {cite:canon-ibn-sina-print-v1 p.439}.
-Ojos: ayuda a la condición que el libro llama al-gharb {cite:canon-ibn-sina-print-v1 p.439}.
+## Usos del órgano
+Tumores y acné: suaviza los tumores endurecidos y evita que se endurezcan {cite:canon-ibn-sina-print-v1 p.439}.
+Órgano ocular: beneficioso desde el 'Oeste' {cite:canon-ibn-sina-print-v1 p.439}.

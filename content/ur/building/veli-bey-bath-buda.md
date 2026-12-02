@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 32-33"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 32-33"
 ---
 ## جائزہ
 یہ حمام بودا کے بیگلربیگی صوقوللو مصطفیٰ پاشا نے 1569ء میں بنوایا اور ولی بے حمام یا قیصر ⁦(چاسار)⁩ حمام کہلاتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} اس کا مرکزی ہال ہشت پہلو حوض کے گرد چار ایوانوں اور چار خلوتوں پر مرتب ہے؛ عثمانی دور کے بعد اس کا ٹھنڈا کمرہ ہٹا دیا گیا اور دوسری عمارتیں جوڑ کر وسعت دی گئی۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}

@@ -1,11 +1,12 @@
 ---
 id: place/akhisar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/akhisar.md}
 ---
-## موجز
-آق حصار مدينة في ولاية مانيسا، يسجلها المعهد الألماني للآثار موضعًا مأهولًا، ويورد لها الاسم القديم «Thyatira». {cite:idai-gazetteer 2283106}
+## نظرة عامة
+أخيسار هي مدينة في محافظة مانيسا، وسجلها المعهد الألماني للآثار كمكان مأهول، وسميت اسم «ثياتيرا» بين أسمائها. {cite:idai-gazetteer 2283106}
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2283106 باسم «Akhisar» بالألمانية، ويصنفه موضعًا مأهولًا، وأصله في التسلسل الإداري ولاية مانيسا. ويورد من أسمائه «Thyatira» و«Axari» و«Azarion» و«Aq Hisar»، ويربطه بالرقم 324698 في جيونيمز. {cite:idai-gazetteer 2283106}
+يدرج iDAI.gazetteer التابع للمعهد الأثري الألماني هذا المكان تحت رقم 2283106 بالاسم المفضل «أخيسار» ⁦(بالألمانية)⁩، ويصنف كمكان مأهول؛ أما الوحدة الأم في التسلسل الهرمي فهي الوحدة الإدارية مقاطعة مانيسا. ومن بين الأسماء التي يسجلها «ثياتيرا»، «أكساري»، «أزاريون» و«آق حصار»، ويربط المكان بأسماء الجيونيمز رقم 324698. {cite:idai-gazetteer 2283106}

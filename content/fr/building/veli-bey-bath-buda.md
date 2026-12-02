@@ -2,15 +2,12 @@
 id: building/veli-bey-bath-buda
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-16
-  source: content/en/building/veli-bey-bath-buda.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/building/veli-bey-bath-buda.md}
 ---
-## Vue d’ensemble
-Bâti par Sokollu Mustafa Pacha en 1569, dit Veli Bey ou Császár, « empereur ». Salle à quatre iwans et quatre pièces privées autour du bassin octogonal ; salle froide supprimée après les Ottomans, autres ajouts. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}
+## Vue d'ensemble
+Ce bain fut construit par Sokollu Mustafa Pacha, gouverneur de Buda, en 1569, et est connu sous le nom de Bain Veli Bey ou Bain Császár (« Bain de l'Empereur »). {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} Sa salle principale est aménagée avec quatre iwans et quatre pièces privées autour d'une piscine octogonale ; sa salle froide fut supprimée après la fin de la domination ottomane et elle fut agrandie avec d'autres ajouts. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}
 
-## Sources
-Ayverdi le juge plus avancé que Rudas, distribution parfaite des pièces et iwans, seulement défavorisé par l’éloignement du centre. On y aurait lavé les morts ; Gül Baba l’aurait demandé selon Evliya. Bain thermal actif entre hôpitaux, hôtels et piscines. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}
+## Dans les sources
+Ekrem Hakkı Ayverdi écrivit qu'il était architecturalement plus avancé que le bain « Colonne verte » (Rudas), parfait dans l'agencement des pièces et des iwans, et qu'il ne restait en retard que parce qu'il se trouvait plus loin du centre. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} On raconte que les morts étaient lavés avec son eau à l'époque ottomane, et Evliya Çelebi rapporte que Gül Baba demanda à être lavé avec cette eau. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} C'est toujours un bain thermal en activité, entouré d'hôpitaux, d'hôtels et de piscines. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}

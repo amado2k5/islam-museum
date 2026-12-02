@@ -1,13 +1,14 @@
 ---
 id: building/fas-jdid
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/building/fas-jdid.md}
 ---
 ## Overview
-Fez al-Jadid is the new city founded by Sultan [[person/abu-yusuf-yaqub-marini|Abu Yusuf Yaqub ibn Abd al-Haqq al-Marini]], alongside the old city of [[place/fes|Fez]]. {cite:tarikh-ibn-khaldun-ibar}
+Fez al-Jadid is the new city founded by the sultan [[person/abu-yusuf-yaqub-marini|Abu Yusuf Yaqub ibn Abd al-Haqq al-Marini]], next to the old town of [[place/fes|Fès]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Founding
-Ibn Khaldun reports that when the sultan had settled in the west, his rule was secure, and his entourage and his visitors had grown, he decided to lay out a city to house his commanders and troops. He founded the new city as the seat of the Marinid dynasty and the residence of its sultan and army. {cite:tarikh-ibn-khaldun-ibar}
+## Foundation
+Ibn Khaldun reports that when the sultan was established in the west, his power secured, his entourage, and his visitors growing, he decided to lay out a city for his commanders and troops. He founded the new city as the seat of the Marinid dynasty and residence of the sultan and his army. {cite:tarikh-ibn-khaldun-ibar}
 
-He then ordered the building of the citadel of the city of Meknes. {cite:tarikh-ibn-khaldun-ibar}
+He then ordered the construction of the citadel of Meknes. {cite:tarikh-ibn-khaldun-ibar}

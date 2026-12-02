@@ -1,11 +1,12 @@
 ---
 id: event/death-al-ashari-324
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/death-al-ashari-324.md}
 ---
-## موجز
-توفي أبو الحسن الأشعري ببغداد سنة أربع وعشرين وثلاثمائة الموافقة ٩٣٥–٩٣٦م، وحطّ عليه جماعة من الحنابلة والعلماء {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} {cite:fihrist-ibn-al-nadim pp. 648-649}.
+## نظرة عامة
+توفي أبو الحسن الأشعرري في بغداد عام 324/935-6، وانضم مجموعة من الحنبلي والعلماء لانتقاد أفكاره {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} {cite:fihrist-ibn-al-nadim pp. 648-649}.
 
-## وصيته الأخيرة
-وروى البيهقي عن زاهر بن أحمد السرخسي قال: لما قرب حضور أجل أبي الحسن الأشعري في داره ببغداد دعاني فأتيته فقال: «أشهد عليّ أني لا أكفّر أحداً من أهل القبلة، لأن الكل يشيرون إلى معبود واحد، وإنما هذا كله اختلاف العبارات» {cite:siyar-alam-nubala 15/86}.
+## إرادته
+يروي البيحقي عن طريق ظاهر بن أحمد السرخسي: عندما اقترب نهاية الأشعري، وكان في بغداد، اتصل بي وقال: "شاهد أنني أعلن أن لا أحد من المسلمين لا يجب أن يعتبر كافرا، فالجميع يلجأ إلى نفس موضوع العبادة؛ إنه فقط اختلاف في التعبير." {cite:siyar-alam-nubala 15/86}.

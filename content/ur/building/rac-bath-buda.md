@@ -2,17 +2,12 @@
 id: building/rac-bath-buda
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 42-43"
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/rac-bath-buda.md}
 ---
 ## جائزہ
-تبخانہ ⁦(دباغ خانہ)⁩ حمام عثمانی دور کے دباغوں کے محلے ⁦(تابان)⁩ کے نام پر ہے اور آج راچ حمام کہلاتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43} 1560 کی دہائی میں بنا یہ حمام صوقوللو مصطفیٰ پاشا نے پیشت کے قاضی مولانا حسن آفندی سے خرید کر وقف کیا؛ بودا کے دوسرے حماموں کی طرح ہشت پہلو حوض کے گرد ایوانوں پر مرتب ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43}
+تابخانی حمام ⁦("چمڑے کی دکانیں")⁩ کا نام عثمانی ٹیننگ ضلع ⁦(تابان)⁩ کے نام پر رکھا گیا تھا جہاں یہ واقع تھا، اور اب اسے راک باتھ کے نام سے جانا جاتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43} یہ 1660 کی دہائی میں تعمیر کیا گیا تھا، جسے سوکولو مصطفیٰ پاشا نے بیسٹ کے قاضی، مولانا حسن افندی سے خریدا تھا، اور اس کی مالی معاونت کی گئی تھی؛ دیگر بودا حماموں کی طرح، اسے ایک آٹھ کونوں والے تالاب کے گرد ایوان کے ساتھ ڈیزائن کیا گیا تھا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43}
 
 ## آج
-کئی سیاحوں نے اس کے پانی کو بہت سی بیماریوں کا علاج بتایا۔ دوسری جنگِ عظیم میں سخت نقصان کے بعد اس کی مرمت ہوئی اور اسے ایک بڑے گرم پانی کے مرکز سے جوڑ دیا گیا، اور نئی عمارتوں میں گھرا ہونے سے یہ باہر سے دکھائی نہیں دیتا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43}
+بہت سے مسافروں نے بتایا کہ اس کا پانی کئی بیماریوں کا علاج کرتا ہے۔ یہ دوسری جنگ عظیم میں شدید نقصان پہنچا، بحال کیا گیا، اور ایک بڑے تھرمل کمپلیکس سے منسلک ہوا، اور آس پاس کی نئی عمارتوں کی وجہ سے باہر سے نظر نہیں آتا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43}

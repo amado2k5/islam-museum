@@ -1,11 +1,12 @@
 ---
 id: concept/canon-reckoning-the-dose-from-the-organ
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-reckoning-the-dose-from-the-organ.md}
 ---
 ## موجز
-يقرر ابن سينا أن مقدار الدواء يعرف بالحدس الصناعي من طبيعة العضو ومن مقدار المرض ومن الأشياء التي تدل بملاءمتها، وهي الجنس والسن والعادة والفصل والبلد والصناعة والقوة والسحنة، وأن معرفة طبيعة العضو تتضمن أربعة أمور: مزاجه وخلقته ووضعه وقوته {cite:canon-ibn-sina-print-v1 pp.268-269}.
+يذكر ابن سنة أن كمية الدواء معروفة من خلال التخمين الفني من طبيعة العضو، وحجم المرض، والأشياء التي تشير إلى صلاحيتها، وهي الجنس، العمر، العادة، الموسم، البلد، الحرفة، القوة والبشرة، وأن معرفة طبيعة العضو تشمل أربعة أمور: طباعه، خلقه، موقعه وقوته {cite:canon-ibn-sina-print-v1 pp.268-269}.
 
-## المزاج
-إذا عرف مزاج العضو الطبيعي ومزاجه المرضي عرف بالحدس الصناعي كم بعد عن مزاجه الطبيعي فعرف مقدار ما يرده إليه. مثاله: إن كان المزاج الصحي بارداً والمرض حاراً فقد بعد بعداً كثيراً فيحتاج إلى تبريد كثير، وإن كان كلاهما حارين كفى تبريد يسير {cite:canon-ibn-sina-print-v1 p.268}.
+## الطبع
+بمجرد معرفة المزاج الطبيعي للعضو وطباعه المريضة، تظهر التخمينات الماهرة مدى ابتعاده عن طبيعته الطبيعية، وبالتالي كم القدر المطلوب لإعادته. على سبيل المثال، إذا كان المزاج الصحي باردا والمرض ساخنا، فقد انحرف كثيرا ويحتاج إلى الكثير من التبريد؛ إذا كان كلاهما ساخنا، فإن التبريد الخفيف يكفي {cite:canon-ibn-sina-print-v1 p.268}.

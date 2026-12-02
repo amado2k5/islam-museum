@@ -2,15 +2,15 @@
 id: concept/asma-dhu-al-jalal-wal-ikram
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-dhu-al-jalal-wal-ikram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asma-dhu-al-jalal-wal-ikram.md}
 ---
 
 ## Özet
-Dhu al-Jalal wa al-Ikram: büyüklük ve onur sahibi. Ebu Hureyre'nin hadislerinde {cite:jami-al-tirmidhi} bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 85. sıradadır; İbn Qayyim al-Jawziyyah bu isimleri açıklamak için 'Cela' el-Afham'da {cite:jala-afham-ibn-qayyim} bir bölüm ayırmıştır.
+Zhu'l-Celal ve Ekram: büyüklük ve cömertliğin sahibi. Tirmidi'nin Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın en güzel isimleri listesinde 85. sırada yer alır {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, "Celala" el-Afham'da bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-İsim, 55:27 [[passage/quran-55-27|gibi dizelerde geçer]].
+Bu isim aşağıdaki dizelerde geçer: [[passage/quran-55-27|55:27]].
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.

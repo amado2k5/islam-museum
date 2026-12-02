@@ -1,11 +1,12 @@
 ---
 id: place/drama
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/place/drama.md}
 ---
-## موجز
-دراما موضع يسجله المعهد الألماني للآثار موضعًا مأهولًا وموقعًا أثريًا، ضمن محافظة دراما. {cite:idai-gazetteer 2099673}
+## نظرة عامة
+تسجل المعهد الألماني للآثار دراما كمكان مأهول وموقع أثري ضمن المنطقة الإقليمية لدراما. {cite:idai-gazetteer 2099673}
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2099673 باسم «Drama»، ويصنفه موضعًا مأهولًا وموقعًا أثريًا، وأصله في التسلسل محافظة دراما. ويورد من أسمائه «Δράμα»، «ذراما»، «Dhráma»، ويربطه بـالرقم 736364 في جيونيمز. {cite:idai-gazetteer 2099673}
+يدرج iDAI.gazetteer التابع للمعهد الألماني للآثار هذا المكان بالرقم 2099673 والاسم المفضل "دراما"، مصنفا كمكان مأهول وموقع أثري؛ أعلى عنصر في التسلسل الهرمي هو منطقة دراما الإقليمية. من بين الأسماء التي يسجلها "Δράμα"، "ذراما"، "Dhráma"، ويربط الموقع بأسماء الجغرافية رقم 736364. {cite:idai-gazetteer 2099673}

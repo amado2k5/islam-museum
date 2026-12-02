@@ -2,10 +2,11 @@
 id: event/ibn-qadi-shuhba-khutba-aziz-842
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-qadi-shuhba-khutba-aziz-842.md}
 ---
 ## خلاصہ
-جب امیر اینال حکمی، نائب الشام، نے بغاوت کی اور دمشق میں مخلوع سلطان ملک العزیز یوسف بن برسبای کا نام دعا و بیعت میں لوایا، تو قاضی القضاۃ تقی الدین ابن قاضی شہبہ نے جمعہ کے دن جامع بنی امیہ کے منبر سے عزیز کے لیے دعا کی — جب کہ قلعہ دمشق میں خطبہ سلطان ملک الظاہر جقمق کے نام تھا۔ {cite:suluk-maqrizi p. 1112}
+جب دمشق کے نائب، شہزادہ عنال الحکمی، نے اپنی اطاعت توڑ کر دمشق میں عوامی طور پر نصیحت کی، جس سے سلطان الملك العزیز یوسف بن برسبائی کی سلامتی، اعتماد اور دعائیں بحال ہوئیں، تو چیف جج تقی الدین ابن قاضی شہبا نے جمعہ کو مسجد اموی کے منبر پر العزیز کے لیے دعا کی، اور سلطان الملك الظہیر جہماق نے دمشق کے قلعے میں اپنا خطبہ دیا۔ {cite:suluk-maqrizi p. 1112}
 
-## جقمق کا حساب
-جقمق نے جکمی کے اس واقعے کی خطبہ اس پر حقد رکھی اور یہ بعد کے عزل کا سبب بنا۔ {cite:nujum-zahira 15/523}
+## جاجماق اکاؤنٹ
+بادشاہ ظہیر جمماق نے ان سے نفرت کی کیونکہ انہوں نے یاکمیا واقعے پر تقریر کی؛ یہ تقریر بعد میں ان کی برطرفی کی ایک وجہ بنی۔ {cite:nujum-zahira 15/523}

@@ -2,11 +2,13 @@
 id: place/ibiza
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/ibiza.md}
 ---
-## موجز
-ایبیزا جزائر بلیار کا ایک جزیرہ ہے۔ ابن جبیر صقلیہ سے اندلس جاتے ہوئے اس سے گزرے۔ {cite:geonames-gazetteer}
-مزید ماخذ درکار ہے: مقام کی تفصیل جغرافیائی لغت سے لی گئی ہے، اور ابن جبیر کے بیان کے لیے سفرنامے کے متن سے حوالہ درکار ہے۔
+## جائزہ
+یابیسا بیلیرک جزائر میں ایک جزیرہ ہے۔ ابن جبیر اس سے گزرے جب وہ سسلی سے اندلس جاتے تھے۔ {cite:geonames-gazetteer}
 
-## آئی ڈی اے آئی اشاریے میں
-جرمن آثاریاتی ادارے کا اشاریہ iDAI.gazetteer اس مقام کو نمبر 2359879 کے تحت درج کرتا ہے، اسے آباد مقام قرار دیتا ہے، ترجیحی نام «Ibiza (Ciudad)» ہے، اور اس کی درجہ بندی میں یہ «Ibiza (Isla)» کے تحت ہے، اور درج شدہ ناموں میں Ebusim، Ибица، Vila d'Eivissa شامل ہیں۔ {cite:idai-gazetteer 2359879}
+ایک اضافی ماخذ کی ضرورت ہے: مقام کا ڈیٹا جغرافیائی ریکارڈ سے لیا گیا ہے، اور ابن جبیر کا بیان سفر کے متن سے حوالہ دینا ضروری ہے۔
+
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن آثار قدیمہ انسٹی ٹیوٹ iDAI.gazetteer نے اس جگہ کو ایک 2359879 نمبر کے طور پر درج کیا، جو ایک آباد جگہ کے طور پر لکھا گیا تھا، جس کی ترتیب میں 'ایبیزا ⁦(سیوداد)⁩' کے تحت ترجیحی نام 'ایبیزا ⁦(سیوداد)⁩' تھا، اور رجسٹرڈ ناموں میں ایبیسیم اور ویا دیویسا شامل تھے۔ {cite:idai-gazetteer 2359879}

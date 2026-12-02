@@ -1,11 +1,12 @@
 ---
 id: event/mawardi-qadi-ustuwa-baghdad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mawardi-qadi-ustuwa-baghdad.md}
 ---
 ## موجز
-بعد إتمام دراسته بالبصرة وبغداد صار [[person/al-mawardi|الماوردي]] مدرّسًا، ولفت إليه سعة علمه وتنوّعه أنظار الأمراء فوُلي القضاء في بلدان عدة، منها أستوى قرب [[place/nishapur|نيسابور]]، ثم قضاء بغداد نفسها {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
+بعد إكمال دراسته في البصرة وبغداد، [[person/al-mawardi|المفاردي]] أصبح معلما؛ جذب اتساع معرفته انتباه السلطات، وعين قاضيا في عدة مدن — بما في ذلك أوستوا بالقرب منها [[place/nishapur|نيشابور]] — قبل تولي هذا المنصب في بغداد نفسها {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
 
-## قضاء وخدمة
-يقول ابن الجوزي في ترجمته إنه «ولي القضاء ببلدان كثيرة»، وكان يقول: «بسطت الفقه في أربعة آلاف ورقة وقد اختصرته في أربعين»، يريد بالمبسوط الحاوي وبالختصر الإقناع {cite:muntazam-ibn-al-jawzi j.8 p.199}.
+## دور القاضي وخدمته
+يقول ابن الجوزي عنه في سيرته الذاتية إنه "خدم كقاضي في أماكن كثيرة"؛ كان يقول: "نشرت الفقه على أربعة آلاف ورقة ثم لخصتها إلى أربعين"، مشيرا في المصطلح الأول إلى الحوي، وفي الثانية إلى الإقناع {cite:muntazam-ibn-al-jawzi j.8 p.199}.

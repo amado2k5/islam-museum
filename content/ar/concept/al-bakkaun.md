@@ -1,12 +1,13 @@
 ---
 id: concept/al-bakkaun
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/al-bakkaun.md}
 ---
 ## موجز
-سبعة رجال من الأنصار وغيرهم أتوا النبي يطلبون ما يحملهم إلى تبوك فلم يجد ما يحملهم عليه فتولوا وأعينهم تفيض من الدمع حزناً. {cite:ibn-hisham-saqqa 4/161}
+جاء سبعة رجال من الأنصار وآخرون إلى النبي طالبين خيول إلى تبوك؛ لم يجد شيئا ليحملهم، فعادوا إلى الوراء، وعيونهم تفيض بالدموع من الحزن. {cite:ibn-hisham-saqqa 4/161}
 
-## في سيرة ابن إسحاق
-- سمّاهم ابن إسحاق «البكائين» ثم عدّهم سبعة: سالم بن عمير، وعلبة بن زيد، وأبو ليلى عبد الرحمن بن كعب، وعمرو بن حمام بن الجموح، وعبد الله بن المغفل المزني، وهرمي بن عبد الله، وعرباض بن سارية. {cite:ibn-hisham-saqqa 4/161}
-- وفي الأسماء خلاف نبّه عليه المحققون وابن إسحاق نفسه في اسم عبد الله بن المغفل ⁦(أو عبد الله بن عمرو المزني)⁩. {cite:ibn-hisham-saqqa 4/161}
+## في كتاب ابن إسحاق "سيرة"
+- يسميهم ابن إسحاق "البكايون" ويعدد سبعة: سليم بن أمير، ألبا بن زيد، أبو ليلى عبد الرحمن بن كعب، عمرو بن همام بن الجموح، عبد الله بن المفضل الموزني، الحرمي بن عبد الله، وعبد بن السارية. {cite:ibn-hisham-saqqa 4/161}
+- هناك خلاف حول الأسماء التي لاحظها المحررون، وابن إسحاق نفسه، حول عبد الله بن المفضل ⁦(أو عبد الله بن عمرو الموزني)⁩. {cite:ibn-hisham-saqqa 4/161}

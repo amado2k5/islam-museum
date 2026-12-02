@@ -1,14 +1,15 @@
 ---
 id: person/taj-al-din-yildiz
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/taj-al-din-yildiz.md}
 ---
-## موجز
-تاج الدين الدز من أول مماليك شهاب الدين الغوري وأكبرهم منزلة عنده، وصاحب كرمان بين غزنة ولهاور. {cite:kamil-ibn-al-athir p.304-305}
+## نظرة عامة
+تاج الدين يلدز، أحد أوائل المماليك في شهاب الدين الغوري والأعلى في تقديره. كان سيد كرمان، بين غزنة ولحاور {cite:kamil-ibn-al-athir p.304-305}.
 
-## مقتل مولاه
-يذكر ابن الأثير أن مولاه قُتل سنة 602هـ. فخرج الدز يستقبل المحفة، وقبّل الأرض على عادته في حياته. ثم كُشف عنه، فلما رآه ميتاً مزق ثيابه وصاح وبكى، فأبكى الناس. {cite:kamil-ibn-al-athir p.304-305}
+## وفاة معلمه
+يذكر ابن الأثير أن سيده قتل في عام 602 ه. خرج يلدز ليقابل الطفل، وقبل الأرض كما كان عادته في حياة سيده. ثم رفع الغطاء، وعندما رآه ميتا، مزق ملابسه وصرخ وبكى، وجعل الناس يبكون {cite:kamil-ibn-al-athir p.304-305}.
 
 ## غزنة
-طمع في ملك غزنة، فتسلّم خزانة شهاب الدين من الوزير مؤيد الملك بميل الأتراك إليه. وادعى أن غياث الدين محمود جعله نائبه فيها. {cite:kamil-ibn-al-athir p.304-305}
+كان يطمع في حكم غزنة. استولى على خزينة شهاب الدين من الوزير معين الملك، عندما ميل الأتراك إليه. ادعى أن غياث الدين محمود جعله نائبا له هناك {cite:kamil-ibn-al-athir p.304-305}.

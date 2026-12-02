@@ -1,14 +1,15 @@
 ---
 id: building/babri-masjid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/babri-masjid.md}
 ---
 
-## موجز
-مسجد بابري في أيودهيا بالهند، بني في العصر المغولي ⁦(يُروى سنة 1528م)⁩ وهُدم في ديسمبر 1992م؛ موضوع النزاع التاريخي والقانوني المعروف {cite:noorani-babri-2003}.
+## نظرة عامة
+مسجد بابري في أيودهيا، الذي بني في الحقبة المغولية ⁦(يعود تاريخه تقليديا إلى 1528)⁩ وهدم في ديسمبر 1992؛ موضوع نزاع تاريخي وقانوني موثق {cite:noorani-babri-2003}.
 
-## الآراء
-- **الرواية الإسلامية:** مسجد وقفي عامر بني في عهد بابر وظل قائما حتى هدمه سنة 1992م {cite:noorani-babri-2003}.
-- **البحث الأكاديمي:** تُوزن دعاوى الموقع بالوثائق والتنقيب والتقاضي لا بقبول أي رواية مطلقة {cite:noorani-babri-2003}.
-- **الدعوى الهندوسية:** الموقع عندهم موضع مولد راما ⁦(رام جنم بهومي)⁩ أُقيم المسجد مكان معبده {cite:noorani-babri-2003}.
+## وجهات النظر
+- **رواية مسلمة:** مسجد وقف فعال بني تحت حكم بابر وظل قائما حتى هدمه عام 1992 {cite:noorani-babri-2003}.
+- **الأكاديمي:** تزن مطالب الموقع من خلال الوثائق، وتقارير الحفريات، والتقاضي بدلا من أي سرد يؤخذ على محمل الجد {cite:noorani-babri-2003}.
+- **الادعاء الهندوسي:** الموقع يبجل كمكان ولادة راما ⁦(رامجانمابومي)⁩، المسجد الذي يقف حيث كان معبد {cite:noorani-babri-2003}.

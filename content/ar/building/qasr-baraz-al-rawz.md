@@ -1,12 +1,13 @@
 ---
 id: building/qasr-baraz-al-rawz
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/qasr-baraz-al-rawz.md}
 ---
 
-## موجز
-قصر براز الروز قرب بغداد؛ بنى المعتضد باللّٰه أبنية جليلة ببراز الروز، وفي سنة سبع وثمانين ومائتين ⁦(287هـ)⁩ دخل بغداد من متنزهه بها وأمر ببناء قصر في موضع اختاره منها فحُملت إليه الآلات وابتُدئ بعمله {cite:muntazam-ibn-al-jawzi v12 pp.335,410}.
+## نظرة عامة
+كان قصر براز الروز يقع بالقرب من بغداد؛ أقام المعتدي مبان جميلة في براز الروز، وفي عام 287 ه دخل بغداد من منتزه الترفيه هناك وأمر ببناء قصر في موقع اختاره، وجلب المعدات وبدأ العمل {cite:muntazam-ibn-al-jawzi v12 pp.335,410}.
 
 ## في المصادر
-يذكر ابن الجوزي أن المعتضد استوبأ بغداد لاختلاط هوائها بدخان الأسواق فخطّ الثريا وبناها ووصلها بقصر الحسني وانتقل إليها، وبنى أبنية جليلة ببراز الروز، ولما اعتل في آخر أيامه طلب صحة الهواء فأمر ببناء قصر فوق الشماسية ومات قبل استتمامه {cite:muntazam-ibn-al-jawzi v12 p335}.
+يروي ابن الجوزي أن المعتدي وجد أن هواء بغداد غير صحي بسبب دخان الأسواق، فقام ببناء الثرية، وربطه بقصر الحساني وانتقل إليه، وبنى مبان جميلة في براز الروض؛ وعندما مرض في أيامه الأخيرة، أمر ببناء قصر فوق الشماسية ليكون هواء نقيا لكنه توفي قبل أن يكتمل {cite:muntazam-ibn-al-jawzi v12 p335}.

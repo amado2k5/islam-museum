@@ -2,15 +2,15 @@
 id: concept/istidlal-min-al-lisan-wa-al-wajh-wa-al-raqaba
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/istidlal-min-al-lisan-wa-al-wajh-wa-al-raqaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/istidlal-min-al-lisan-wa-al-wajh-wa-al-raqaba.md}
 ---
 
 ## Lidah, wajah, leher, dan saraf
-Lidah sering menunjukkan keadaan otak, sama seperti putihnya menunjukkan Lithrghus, pertama dengan kekuningannya dan kedua oleh kehitamannya dibandingkan Franitus. Lidah juga menunjukkan dominasi kuning dan penghijauan pembuluh darah di bawahnya sebagai tanda gangguan pemiliknya {cite:canon-ibn-sina-print-v2 pp.20-21}. Inferensi tidak didasarkan pada warna lidah seperti warna mata, yang sangat khusus pada otak. Adapun warna lidah, dapat digunakan untuk menunjukkan kondisi lambung {cite:canon-ibn-sina-print-v2 p.21}.
+Warna lidah sering menunjukkan kondisi otak, sama seperti warna putihnya menunjukkan lesu, pneumonia kuning yang kemudian berubah menjadi hitam, dan dominasi kuning pada kehijauan pembuluh dasar menunjukkan epilepsi pada pemiliknya {cite:canon-ibn-sina-print-v2 pp.20-21}. Menafsirkan warna lidah tidak dapat dibandingkan dengan warna mata, yang sangat spesifik pada otak; warna lidah dapat digunakan untuk menyimpulkan kondisi lambung {cite:canon-ibn-sina-print-v2 p.21}.
 
-Adapun wajah, lemak dan kemerahannya menunjukkan dominasi darah; kekurangannya dengan kuning menunjukkan dominasi kuning; kelemahannya terhadap keributan menunjukkan dominasi kekeringan hitam; dan iritasi menunjukkan dominasi darah dan air, setelah itu adalah kondisi sementara yang bukan asli {cite:canon-ibn-sina-print-v2 p.21}
+Sedangkan untuk wajah, minyak dan kemerahan menunjukkan penyebaran darah, sedangkan rasa sakit dengan kekuningan menunjukkan penyebaran kuning kuning, kulit kusam menunjukkan penyebaran empedu hitam kering, dan kemerahan menunjukkan penyebaran darah dan air, asalkan kondisi ini bersifat gejala dan bukan asli. {cite:canon-ibn-sina-print-v2 p.21}.
 
-Jika leher kuat dan tebal, itu menunjukkan kekuatan dan kelimpahan kekuatan otak; jika pendek dan presisi, sebaliknya {cite:canon-ibn-sina-print-v2 p.21}. Jika leher siap menerima babi dan tumor, penyebabnya bukan kelemahan melainkan kekuatan pencernaan di otak dan kekuatan pendorongnya. Sisi leher rentan terhadap apa yang didorong otak oleh daging kelenjar lunak di dalamnya {cite:canon-ibn-sina-print-v2 p.21}, begitu juga dengan uvula, amandel, dan gigi {cite:canon-ibn-sina-print-v2 p.21}.
+Jika leher kuat dan tebal, itu menunjukkan kekuatan dan kelimpahan kemampuan otak; jika pendek dan kurus, sebaliknya {cite:canon-ibn-sina-print-v2 p.21}. Jika rentan terhadap pembengkakan dan scruffola, penyebabnya bukan kelemahan leher, melainkan gangguan fungsi pencernaan dan fungsi pengeluaran yang terganggu, karena area leher menerima apa yang ditolak otak, selain jaringan kelenjar lunak yang terkandung di dalamnya {cite:canon-ibn-sina-print-v2 p.21}. Hal yang sama berlaku untuk pinggang, amandel, dan gigi {cite:canon-ibn-sina-print-v2 p.21}.
 
-Adapun saraf, jika menjadi kuat, mengembang, dan jalur yang mereka orbitkan menjadi lebih kuat, itu menunjukkan kekuatan otak, dan sebaliknya menunjukkan kebalikannya {cite:canon-ibn-sina-print-v2 p.21}
+Adapun saraf, ketika menjadi kuat dan tebal serta jalur yang mereka lalui kuat, itu menunjukkan kekuatan otak, dan sebaliknya {cite:canon-ibn-sina-print-v2 p.21}

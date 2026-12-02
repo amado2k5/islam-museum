@@ -1,13 +1,15 @@
 ---
 id: person/musawir-al-shari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/musawir-al-shari.md}
 ---
-## موجز
-مساور الشراري زعيم من [[group/khawarij|الخوارج]] خرج على الموصل في أيام الخليفة المنصور، على ما يحكيه ابن خلدون {cite:tarikh-ibn-khaldun-ibar}.
 
-## الخروج على الموصل
-هزم أهل الموصل في ولاية عقبة بن محمد بن الأشعث، وتغلب على المدينة، وكثر أتباعه. وهلك في حربه مع العساكر سنة 263هـ عند ابن خلدون {cite:tarikh-ibn-khaldun-ibar}.
+## نظرة عامة
+مصوير الشريعي، أحد قادة [[group/khawarij|الخوارجيون]] الذي ثار ضد الموصل في أيام الخليفة المنصور، حسب ابن خلدون. {cite:tarikh-ibn-khaldun-ibar}
 
-يحتاج إلى مصدر إضافي: ذكر ابن خلدون المنصور وسنة 263هـ معاً، والفرق بين التاريخين ظاهر في البيانات.
+## الانتفاضة ضد الموصل
+هزم شعب الموصل في حكم عقبة بن محمد بن الأشعث، وتغلب على المدينة، ونما عدد أتباعه. وفقا لابن خلدون، توفي في حربه مع الجيوش في عام 263 ه. {cite:tarikh-ibn-khaldun-ibar}
+
+هناك حاجة إلى مصدر ثان: ابن خلدون يذكر المنصور وسنة 263 ه معا، والفارق بين هذين التاريخين واضح في البيانات.

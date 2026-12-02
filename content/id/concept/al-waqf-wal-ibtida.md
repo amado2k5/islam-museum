@@ -2,11 +2,15 @@
 id: concept/al-waqf-wal-ibtida
 lang: id
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/al-waqf-wal-ibtida.md}
 ---
 
-Jazariyya berkata: «setelah tajwid huruf-hurufmu, engkau mesti mengetahui tempat-tempat waqaf dan permulaan» — waqaf adalah memutus bunyi di akhir kata untuk bernapas atau memisahkan makna, dan ibtida' adalah tempat memulai kembali setelah waqaf {cite:ar-wikisource}.
+## Pintu
+Ibn al-Jazari berkata: "Setelah Anda menyempurnakan huruf-huruf, Anda harus mengetahui jeda dan awal." Berhenti adalah ketika pembaca menghentikan suara di akhir kata untuk bernapas atau memperjelas maknanya. Awal adalah saat pembacaan dilanjutkan setelah berhenti sejenak {cite:ar-wikisource}.
 
-Matan membagi waqaf menjadi tiga tingkat: tam — tak berkaitan dengan yang sesudahnya; kafi — berkaitan lafaz tetapi tidak makna; hasan — berkaitan makna namun boleh berhenti; lalu qabih — maknanya belum tuntas dan hanya boleh berhenti terpaksa dengan memulai dari sebelumnya. Dan ditutup: «tidak ada waqaf wajib dalam Al-Qur'an dan tidak ada yang haram, kecuali yang ada sebabnya» {cite:ar-wikisource}.
+## Bagian Endowment
+Penyair membagi wakaf menjadi tiga tingkat setelah tidak selesai: lengkap, yang tidak bergantung pada apa yang berikutnya; cukup, yang melibatkan keterikatan verbal daripada semantik; baik, yang mengandung keterikatan spiritual dan dapat dijeda; dan kemudian yang buruk, yang tidak lengkap maknanya dan hanya berhenti ketika dipaksa dan dimulai di hadapannya. Ia mengakhiri dengan mengatakan, "Tidak ada anugerah yang wajib atau terlarang dalam Al-Qur'an kecuali yang memiliki sebab." {cite:ar-wikisource}.
 
-Mushaf tradisi memuat tanda-tanda waqaf — mim waqaf wajib, lam larangan berhenti, jim boleh, qala, shila dan tiga titik — yang rinciannya berbeda antarpenerbit; ini konvensi naskah, bukan teks mengikat, dan kata akhir tetap pada penjelasan para ulama {cite:ar-wikisource}.
+## Tanda-tanda Berhenti dalam Al-Qur'an
+Al-Qur'an peniruan menempatkan simbol di tempat jeda, seperti meem yang diperlukan, lam yang tak terhentikan, jim, jim yang diizinkan, dan tiga titik. Detailnya bervariasi tergantung pada mesin cetak; ini adalah tradisi berbasis salinan, bukan teks definitif, dan kata akhir tetap penjelasan para ulama tentang posisi tersebut. {cite:ar-wikisource}.

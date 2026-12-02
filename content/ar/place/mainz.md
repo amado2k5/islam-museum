@@ -1,11 +1,12 @@
 ---
 id: place/mainz
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/mainz.md}
 ---
-## موجز
-ماينتس مدينة في ألمانيا، وتعتمد هذه الصفحة على ما سجله الفهرس الألماني.
+## نظرة عامة
+ماينز مدينة في ألمانيا، وهذه الصفحة تحافظ على ما سجله المخطط الألماني.
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2052457 واسمه المفضل «Mainz» [الألمانية]، ويصنفه مكانًا آهلًا، وأبوه في التسلسل «Mainz und Mainz-Bingen (Kreisfreie Stadt und Landkreis)» وهو وحدة إدارية. ومن أسمائه الأخرى «Mayence» [الفرنسية]، «Moguntiacum» [اللاتينية]، «ماينتس» [العربية]. وتحمل سجلاته المعرّفات: جيونيمز 2874225، بليادس 109169، الفهرس الوطني الألماني (GND) 4037124-4. {cite:idai-gazetteer 2052457}
+يسجل المعهد الألماني للآثار iDAI.gazetteer ⁦(رقم 2052457)⁩ هذا المكان تحت الاسم المفضل «ماينز» [بالألمانية]، مصنفا كمكان مأهول؛ أما الاسم الأم في التسلسل الهرمي فهو «ماينز وماينز-بينغن (Kreisfreie Stadt und Landkreis)»، وهي وحدة إدارية. تشمل الأسماء الأخرى «Mayence» [الفرنسية]؛ «Moguntiacum» [اللاتينية]؛ «ماينتس» [العربية]. تحمل المعرفات GeoNames 2874225، Pleiades 109169، GND 4037124-4. {cite:idai-gazetteer 2052457}

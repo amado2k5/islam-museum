@@ -2,10 +2,11 @@
 id: place/dhi-as-sufal
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/dhi-as-sufal.md}
 ---
-## خلاصہ
-ذی السفال جرمن آثاریاتی ادارے کے اشاریے میں تقریباً 13.83 درجے شمال اور 44.11 درجے مشرق پر، 1857 میٹر کی بلندی پر، آباد مقام کے طور پر درج ہے۔ {cite:idai-gazetteer 2773916}
+## جائزہ
+دیہی ایس۔ سووال جرمن انسٹی ٹیوٹ آف آرکیالوجی کے iDAI.gazetteer رجسٹر میں تقریبا 13.83° شمال، 44.11° مشرقی اور 1,857 میٹر کی بلندی پر ایک آباد جگہ کے طور پر درج ہے۔ {cite:idai-gazetteer 2773916}
 
-## آئی ڈی اے آئی اشاریے میں
-جرمن آثاریاتی ادارے کا اشاریہ نمبر 2773916 پر اس مقام کو ترجیحی نام «Dhī as Sufāl» سے درج کرتا ہے، اسے آباد مقام کی قسم میں رکھتا ہے، اور دیگر ناموں میں «Dhī Sufāl» [عربی]، «Dhi as-Sufal» [عربی]، «ذي السفال» [عربی]، «ذي سفال» [عربی] دیتا ہے۔ اس کی بالائی اکائی «ʾIbb (muḥāfaẓāt)» ہے جو انتظامی اکائی ہے۔ ریکارڈ میں یہ شناخت کنندے ملتے ہیں: GeoNames 76154۔ {cite:idai-gazetteer 2773916}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن آثار قدیمہ انسٹی ٹیوٹ iDAI.gazetteer ⁦(نمبر 2773916)⁩ اس جگہ کو ترجیحی نام "ذی الصفال" کے تحت درج کرتا ہے، جو ایک آباد جگہ کے طور پر لکھا جاتا ہے، اور اضافی نام جیسے "ذی سفال" [عربی]، "ذی السفل" [عربی]، "ذی السفل" [عربی]۔ اس کی اصل اکائی "ʾib ⁦(میٹرائزڈ)⁩" ہے، جو ایک انتظامی یونٹ ہے۔ رجسٹر میں شناخت کنندگان GeoNames 76154 شامل ہیں۔ {cite:idai-gazetteer 2773916}

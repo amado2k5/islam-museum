@@ -1,17 +1,19 @@
 ---
 id: concept/bahman
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/bahman.md}
 ---
 
 ## الماهية والاختيار
-قطع خشبية، هي أصول مجففة متشجنة متغضنة، وهي نوعان، أبيض وأحمر {cite:canon-ibn-sina-print-v1 p.387}. العنوان في الأصل مشوّه في الصورة الممسوحة، ويُعرف الدواء من هامش المحقق الذي يشبهه بأصل الفجل الغليظ، يُقطع ويُجفف قبل الاستعمال {cite:canon-ibn-sina-print-v1 p.388}.
+قطع جذور خشبية جافة وملتوية ومجعدة من نوعين، بيضاء وحمراء {cite:canon-ibn-sina-print-v1 p.387}. العنوان تضرر في المسح، ويتم تحديد الدواء من خلال ملاحظة المحرر التي تشبه ذلك بجذر فجل سميك مقطوع وجفف قبل الاستخدام {cite:canon-ibn-sina-print-v1 p.388}.
 
 ## الطبع والأفعال
-حار يابس في الثانية {cite:canon-ibn-sina-print-v1 p.387}. مسمّن {cite:canon-ibn-sina-print-v1 p.387}.
+حار وجاف من الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.387}. يزيد السمنة {cite:canon-ibn-sina-print-v1 p.387}.
 
 ## المنافع بحسب الأعضاء
-أعضاء الصدر: يقوّي القلب جداً وينفع من الخفقان {cite:canon-ibn-sina-print-v1 p.387}. أعضاء النفض: يزيد في المني زيادة بيّنة، وهذا قول الكتاب في القوة الجنسية، يُسجَّل كما ورد {cite:canon-ibn-sina-print-v1 p.387}.
+الصدر: يقوي القلب كثيرا ويساعد على الخفقان {cite:canon-ibn-sina-print-v1 p.387}. الأعضاء الإخراجية: يقول الكتاب إنه يزيد من السائل المنوي بوضوح. هذا هو بيان الكتاب عن القوة الجنسية ومسجل كما هو مكتوب {cite:canon-ibn-sina-print-v1 p.387}.
 
-## البدائل
-بدله مثله، ويُذكر بدل آخر هو التودري، ولم تُنقل النسب {cite:canon-ibn-sina-print-v1 p.387}.
+## البدلاء
+بديلها من نفس النوع، كما يذكر الكتاب بديلا ثانيا، وهو التوداري. النسب غير مذكورة هنا {cite:canon-ibn-sina-print-v1 p.387}.

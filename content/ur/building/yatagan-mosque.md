@@ -2,8 +2,12 @@
 id: building/yatagan-mosque
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/yatagan-mosque.md}
 ---
 
-## خلاصہ
-'یاتاغان جامعی چھٹی پہاڑی پر قدیم بازنطینی زمینی دیواروں کے بالکل اندر واقع ہے۔ فاتح کے زمانے میں اس کے توپ خانے کے سردار حاجی الیاس آغا نے بنوائی؛ یہ سادہ مستطیل طرز کی ہے جس میں لکڑی کا رواق اور لکڑی کی چھت و بالکونی ہے۔ معماری مؤرخ اکرم حقّی ایوردی کے مطابق اس کی لکڑی کا کام مسجد کے ہم عصر ہے اور بہت اہم، مگر فریلی اسے بعید سمجھتا ہے کیونکہ اس محلے میں بار بار آگ لگی ہے اور لکڑی کا کام حالیہ معیارِ کم کا لگتا ہے۔' {cite:freely-ottoman-architecture-2011 p.152}
+## جائزہ
+یاتگان کامی استنبول کی قدیم دیواروں کے اندر چھٹے ٹیلے پر واقع ہے؛ یہ محمد فاتح کے دور میں اس کے ایک توپ خانے کے جنرل، حاجی الیاس آغا نے تعمیر کیا تھا۔ {cite:freely-ottoman-architecture-2011 p.137}.
+
+## معماری
+یہ ایک سادہ مستطیل شکل کی قسم ہے جس میں لکڑی کا محراب، چھت اور نمائش ہے۔ ترک فن تعمیر کے مورخ اکرم ہاکی ایوردی لکڑی کے کام کو مسجد کے ہم عصر اور اس لیے بہت اہمیت کا حامل سمجھتے ہیں؛ فری کا خیال ہے کہ یہ ممکن نہیں کیونکہ علاقے میں بار بار آگ لگتی ہے، کیونکہ لکڑی کا کام جدید تاریخ کے مقابلے میں کم معیار کا ہے {cite:freely-ottoman-architecture-2011 p.137}.

@@ -1,11 +1,12 @@
 ---
 id: person/ibrahim-ibn-yaqub-al-juzajani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibrahim-ibn-yaqub-al-juzajani.md}
 ---
 ## نظرة عامة
-إبراهيم بن يعقوب بن إسحاق السعدي الجوزجاني، أبو إسحاق، محدث الشام وأحد الحفاظ المصنفين المخرجين الثقات. نسبته إلى جوزجان من كور بلخ بخراسان، ومولده فيها {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. رحل إلى مكة ثم البصرة ثم الرملة، وأقام في كل منها مدة، ونزل دمشق فسكنها إلى أن مات {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. ويعطي الأعلام وفاته سنة 259هـ، أي 873م، ولا يذكر سنة ميلاده {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}.
+إبراهيم بن يعقوب بن إسحاق السعدي الجزجاني، أبو إسحاق، كان عالم حديث سوريا وأحد المذكرين والمؤلفين والناقلين الذين يعتبرون موثوقين. نصبه إلى جوزجان، في منطقة بلخ في خرسان، حيث ولد {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. سافر إلى مكة، ثم البصرة، ثم الرملة، وأقام في كل منها، واستقر في دمشق، حيث عاش حتى وفاته {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. يعلن العلام وفاته عام 259 ه، أي 873 م، ولا سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}.
 
-## مؤلفاته
-له كتاب في الجرح والتعديل وكتاب في الضعفاء {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. وقال ابن كثير، كما ينقل الزركلي، إن له مصنفات منها «المترجم فيه علوم غزيرة وفوائد كثيرة» {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}.
+## أعماله
+لديه كتاب عن النقد والاعتماد ⁦(الجراح والتعادل)⁩ وكتاب عن الراويين الضعفاء ⁦(الدعافة)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. يروي الزرقلي أن ابن كثير قال إنه لديه أعمال من بينها «الترجمة الفلسفة الغزيرة والفويض كثيرة» ⁦(الكلمات المطبوعة في المدخل)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}.

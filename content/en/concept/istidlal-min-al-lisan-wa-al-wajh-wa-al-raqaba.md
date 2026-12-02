@@ -1,15 +1,16 @@
 ---
 id: concept/istidlal-min-al-lisan-wa-al-wajh-wa-al-raqaba
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/istidlal-min-al-lisan-wa-al-wajh-wa-al-raqaba.md}
 ---
 
-## Tongue, face, neck and nerves
-The tongue often indicates by its colour the state of the brain, as it indicates by its whiteness lethargus, by yellowness first and blackening second faranitus, and by a prevalence of yellow with greening of the vessels beneath it the epileptic condition of its owner {cite:canon-ibn-sina-print-v2 pp.20-21} Inference from the colour of the tongue is not like inference from the colour of the eye, which is very particular to the brain; the colour of the tongue may be used to infer the states of the stomach {cite:canon-ibn-sina-print-v2 p.21}
+## Tongue, face, neck, and nerves
+The color of the tongue often indicates the state of the brain, just as its whiteness indicates lethargy, its yellow then blackening color pneumonia, and the predominance of yellow with the greening of the underlying vessels indicates the epileptic state of its owner {cite:canon-ibn-sina-print-v2 pp.20-21}. The interpretation of tongue color is not comparable to eye color, which is very specific to the brain; tongue color can be used to deduce the state of the stomach {cite:canon-ibn-sina-print-v2 p.21}.
 
-As for the face, fatness and redness indicate the prevalence of blood, leanness with yellowness the prevalence of yellow bile, leanness with dullness the prevalence of black-bilious dryness, and flushing the prevalence of blood and wateriness, provided these are accidental states and not original ones {cite:canon-ibn-sina-print-v2 p.21}
+As for the face, fat and redness indicate the prevalence of blood, thinness with yellowing indicates the prevalence of yellow bile, thinness with dull complexion indicates the prevalence of black bilious dryness, and redness indicates the prevalence of blood and water, provided these are accidental states and not original states {cite:canon-ibn-sina-print-v2 p.21}.
 
-The neck, if strong and thick, indicates a strength of the brain's powers and its abundance, and if short and thin, the opposite {cite:canon-ibn-sina-print-v2 p.21} If it is ready to receive scrofula and swellings, the cause is not weakness in it but weakness of the digesting power in the brain and strength of the expelling power, since the regions of the neck receive what the brain expels, with the soft glandular flesh in them {cite:canon-ibn-sina-print-v2 p.21} The state of the uvula, tonsils and teeth is likewise {cite:canon-ibn-sina-print-v2 p.21}
+The neck, if strong and thick, indicates great vigor and abundance of cerebral faculties, and if short and thin, the opposite {cite:canon-ibn-sina-print-v2 p.21}. If it is prone to scrofula and swelling, the cause is not neck weakness, but a weakness in the brain's digestive function and a weakness in the expulsion function, because the neck regions receive what the brain expels, along with the soft glandular tissues they contain {cite:canon-ibn-sina-print-v2 p.21}. The same goes for the condition of the uvula, tonsils, and teeth {cite:canon-ibn-sina-print-v2 p.21}.
 
-As for the nerves, when they grow strong and thick and the paths they run along are strong, they indicate the strength of the brain, and the opposite indicates the opposite {cite:canon-ibn-sina-print-v2 p.21}
+As for nerves, when they become strong and thick and the pathways they take are strong, they indicate the strength of the brain, and the opposite indicates the opposite {cite:canon-ibn-sina-print-v2 p.21}

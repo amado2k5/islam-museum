@@ -2,11 +2,11 @@
 id: place/alti-shahr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/alti-shahr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/alti-shahr.md}
 ---
 ## Genel Bakış
-Altishahr, 'altı şehir' anlamına gelir ve Çin Türkistanı'nın ya da Sincan'ın bir bölümünün adıdır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 445}
+Altishahr, 'altı şehir' anlamına gelir ve Çin Türkistanı'nın ya da Xinjiang'ın bir bölümünün adıdır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 445}
 
 ## Altı Şehir
-Bunlar Kucha, Aq Su, Ush Turfan (veya Uch Turvan), Kashgar Virkand ve Khten'dir. İsmin ilk olarak on sekizinci yüzyılda ortaya çıktığı görülmektedir. Bazen Kashgar ile Virkand arasındaki Yanghisar yedinci şehir olarak eklenir, ardından Kucha veya Uch Turfan'dan biri atlanır. Bu nedenle, ülke modern kaynaklarda bazen 'yedi şehir' anlamına gelen 'Jettishahr' olarak adlandırılır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 445}
+Bu isimler Kucha, Aq Su, Ush Turvan (veya Ush Turvan), Kashgar Virkend ve Khtin'dir. Bu ismin ilk olarak on sekizinci yüzyılda ortaya çıktığı anlaşılmaktadır. Bazen Kaşgar ile Virkand arasındaki Yangisar yedinci şehir olarak eklenir, ardından Kuça veya Uch Turfan şehirlerinden biri çıkarılır. Bu nedenle, ülke modern kaynaklarda bazen 'yedi şehir' anlamına gelen 'Jettishahr' olarak adlandırılır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 445}

@@ -2,13 +2,20 @@
 id: concept/araq
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/araq.md}
 ---
 ## خلاصہ
-لغت میں عرق وہ پانی ہے جو بالوں کی جڑوں سے جلد کے ذریعے نکلتا ہے۔ فقہاء اسے دو معنوں میں استعمال کرتے ہیں: بدن سے رسنے والا پسینہ، اور شراب سے کشید کیا ہوا نشہ آور عرق {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11568}۔
+لسانیات میں، 'عراق' سے مراد شاعری کی جڑیں ہیں، جیسے کہ جلد کا پانی۔ فقیہ اسے دو معنوں میں استعمال کرتے ہیں: جسم سے جو خارج ہوتا ہے، اور شراب سے ٹپکنے والا نشہ آور مادہ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11568}.
 
-## انسان کا پسینہ
-فقہاء کے نزدیک انسان کا پسینہ مطلقاً پاک ہے، خواہ مسلمان ہو یا کافر، ہوشیار ہو یا نشے میں، یا حیض اور جنابت کی حالت میں ہو {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11569}۔
+## انسانی نسل
+فقہاء کا ماننا ہے کہ نسل انسان بالکل پاک ہے؛ مسلمان اور غیر مسلم، جاگنے والے اور نشے میں، پاک اور حیض والے اور جناکہ میں کوئی فرق نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11569}.
 
-## جانور کا پسینہ
-مالکیہ کے نزدیک ہر زندہ جانور کا پسینہ پاک ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11570}۔ شافعیہ اور حنابلہ کے نزدیک پسینے کا حکم جانور کے حکم کے تابع ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11570} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11571}۔
+## جانوروں کا پسینہ
+حنفیوں نے جانوروں کی رگوں کو پاکیزہ، ناپاک، ناپسندیدہ اور مشکوک میں تقسیم کیا۔ پاک خوراک اور گھوڑوں کا پسینہ ہے؛ ناپاک کتوں، سوروں اور مویشیوں کا پسینہ ہے؛ ناپسندیدہ بلی کا پسینہ ہے، ایک جان بوجھ کر مرغی، پرندوں کے جانوروں اور گھریلو باشندوں کا بھی؛ اور جو مشکوک ہے وہ گدھوں اور خچروں کا خون ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11569} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11570}. مالکیوں کا ماننا تھا کہ ہر زندہ جانور کا پسینہ پاک ہوتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11570}. شافعیوں اور حنبلیوں کا ماننا تھا کہ نسل پر حکم جانوروں کے حکم پر منحصر ہے، اگرچہ وہ ناپاک ہونے کے تعین میں مختلف ہیں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11570} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11571}.
+
+## شراب سے نکالا ہوا پسینہ
+شراب سے نکلنے والا پسینہ شراب کے حکم کے تابع ہے؛ یہ ناپاک ہے، اور اس کے پینے والے کو محدود کرنا چاہیے، اور حنفیوں کے پسندیدہ نظریے کے مطابق اس کا ایک قطرہ پینا تجویز کیا جاتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11571}.
+
+## مقامات تلاش کریں
+'پاکیزگی اور ناپاکی' کی اصطلاحات میں تفصیلی پاکیزگی اور ناپاکی {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11571}.

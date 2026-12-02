@@ -1,13 +1,15 @@
 ---
 id: person/luqman-al-akbar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/luqman-al-akbar.md}
 ---
-## موجز
-لقمان بن عاد، ويسميه المسعودي لقمان الأكبر. تنسب إليه الروايات بناء سد سبأ المسناة الذي ذكر أنه كان فرسخاً في فرسخ. {cite:muruj-al-dhahab p.489}
+
+## نظرة عامة
+لقمان بن عد، الذي يسميه المسعودي لقمان الأكبر. تنسب إليه التقارير بناء سد سبا، وهو جسر يقال إنه صنع فرساخ بواسطة فرسخ. {cite:muruj-al-dhahab p.489}
 
 ## طول العمر
-يذكر المسعودي في «أخبار الزمان» عند حديثه عن طول الأعمار أنه عمّر من قومه عمر النسور. ويضيف أن العرب أكثرت في وصف طول عمر النسر وضربت به الأمثال، وكذلك في صحة بدن الغراب. {cite:muruj-al-dhahab p.492}
+يقول المسعودي في *أخبار الزمان* عندما يتحدث عن طول العمر، إنه عاش بين شعبه عمر النسور. ويضيف أن العرب كانوا متساهلين في وصف طول عمر النسر واستخدموه كمثل، وكذلك صحة جسد الغراب. {cite:muruj-al-dhahab p.492}
 
-الخبر منقول عن المسعودي وحده، ويحتاج إلى مصدر إضافي.
+التقرير صادر عن المسعودي وحده، ويحتاج إلى مصدر إضافي.

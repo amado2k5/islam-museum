@@ -2,10 +2,11 @@
 id: building/dayr-al-kalb
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/dayr-al-kalb.md}
 ---
-## خلاصہ
-دیرِ الکلب معلنایا کے قریب ایک دیر ہے، ایک پہاڑ کے دامن میں جس پر پانی بہتا ہے۔ اس کے حجرے پہاڑ کی چڑھائی پر ایک دوسرے کے اوپر بنے ہیں۔ {cite:umari-masalik-1924 p. 254}
+## جائزہ
+دیر الکلب معلانیہ کے قریب ایک خانقاہ ہے، جو ایک پہاڑی ڈھلوان پر واقع ہے جہاں سے پانی بہتا ہے۔ اس کے سیل ایک دوسرے کے اوپر پہاڑ کی چوٹی پر چڑھتے ہوئے بنائے گئے تھے۔ {cite:umari-masalik-1924 p. 254}
 
-## العمری کا بیان
-یہاں زیتون، انار، مہندی، انگور، زعفران اور بہت سا نرگس ہے، اور اس کے راہبوں کے میدانوں میں کھیت ہیں۔ یعقوب نے اسے دنیا کے تین عجائبات میں شمار کیا، اور ذکر کیا کہ کتے کے کاٹے کا زہر اتارنے میں اس کی خاصیت ہے۔ اس کا ایک میلہ ہے جس میں عیسائی قیام کے لیے اور مسلمان سیر و تفریح کے لیے جمع ہوتے ہیں۔ {cite:umari-masalik-1924 p. 254}
+## العمری کی تفصیل
+اس میں زیتون، انار، مرتھل، انگور، زعفران اور بہت سے نرگس شامل ہیں، اور اس کے راہب میدانوں میں کھیت رکھتے ہیں۔ یعقوب نے اسے دنیا کے تین عجائبات میں شمار کیا اور کہا کہ یہ پاگل کتے کے کاٹنے کے علاج کی خاصیت رکھتا ہے۔ یہ ایک تہوار منعقد کرتا ہے جہاں عیسائی قیام کے لیے آتے ہیں اور مسلمان آتے ہیں تاکہ اپنا وقت گزار سکیں۔ {cite:umari-masalik-1924 p. 254}

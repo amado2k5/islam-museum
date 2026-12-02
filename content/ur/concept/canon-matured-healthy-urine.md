@@ -2,13 +2,14 @@
 id: concept/canon-matured-healthy-urine
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/canon-matured-healthy-urine.md}
 ---
 ## خلاصہ
-آٹھویں فصل میں ابن سینا پکے ہوئے، صحت مند اور بہترین پیشاب کا وصف بیان کرتے ہیں: معتدل گاڑھا پن، ترنج کی طرف مائل لطیف رنگ، اچھی تلچھٹ اور معتدل بو۔ {cite:canon-ibn-sina-print-v1 p.197}۔
+آٹھویں باب میں، ابن سینا ایک پختہ، صحت مند اور بہترین پاؤلا کا ذکر کرتے ہیں: معتدل ساخت، نرم لیموں رنگ کے ساتھ، قابل تعریف ذخائر اور ہلکی خوشبو کے ساتھ۔ {cite:canon-ibn-sina-print-v1 p.197}.
 
-## وصف
-اس کی گاڑھاپن معتدل ہوتا ہے، رنگ ترنج کی طرف مائل لطیف، اور بیان کردہ اچھی تلچھٹ سفید، ہلکی، چکنی، ہموار اور گول؛ اور بو معتدل ہوتی ہے، نہ بدبودار نہ مردہ۔ {cite:canon-ibn-sina-print-v1 p.197}۔
+## تفصیل
+اس کی ساخت معتدل اور ہموار لیموں جیسا رنگ ہوتا ہے، جس میں بیان کردہ قسم کی قابل تعریف جھلکیاں شامل ہیں: سفید، ہلکی، ہموار، یکساں، گول، اور اس کی خوشبو معتدل، نہ ناگوار اور نہ ہی مدھم۔ {cite:canon-ibn-sina-print-v1 p.197}.
 
-## تیز بیماری میں علامت
-ایسا پیشاب اگر نہایت تیز بیماری میں اچانک نظر آئے تو دوسرے دن افاقہ ہونے کی علامت ہے۔ {cite:canon-ibn-sina-print-v1 p.197}۔
+## شدید بیماری کی علامت
+اگر کسی بہت سنگین بیماری میں اچانک پیشاب آ جائے تو یہ دوسرے دن پرسکون ہونے کی علامت ہے۔ {cite:canon-ibn-sina-print-v1 p.197}.

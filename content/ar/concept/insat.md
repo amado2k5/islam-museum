@@ -1,17 +1,18 @@
 ---
 id: concept/insat
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/insat.md}
 ---
 ## التعريف
-الإنصات لغة واصطلاحا: السكوت للاستماع. وعرّفه بعضهم بالسكوت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
+الإنسات، من حيث المعجبات والاستخدام، هو الصمت للاستماع؛ البعض يعرفه ببساطة بأنه صمت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
 
-## الألفاظ ذات الصلة
-- الاستماع: قصد السماع بغية فهم المسموع أو الاستفادة منه. والإنصات سكوت بقصد الاستماع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
-- السماع: مصدر سمع، ولا يشترط فيه قصد المسموع، ويشترط في الإنصات قصده. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+## مصطلحات ذات صلة
+- الإستيما': نية الاستماع من أجل فهم أو الاستفادة مما يسمع. الإنسات هو الصمت بهذا النية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
+- السما: السمع، الذي لا يتطلب النية تجاه ما يسمع، بينما الإنسات يفعل ذلك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
 
-## مواطن الإنصات
-- خطبة الجمعة: يرى الجمهور وجوب الإنصات على من حضر الجمعة، وفيه خلاف وتفصيل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
-- خطبة العيدين: حكمها كالجمعة عند الحنفية والشافعية، ويندب عند المالكية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
-- قراءة القرآن: الإنصات لها في الصلاة عند جهر الإمام بالقراءة، وخارجها، مطلوب شرعا، لقوله تعالى في سورة الأعراف ⁦(الآية 204)⁩. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+## حيث ينطبق التأمين
+- عظة الجمعة: الأغلبية تفرض اهتماما صامتا على الحاضرين؛ المسألة تحمل نزاعات وتفاصيل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+- خطب العيد: يعاملها الحنفيون والشافعيون كخطبة الجمعة؛ أما المالكي فيعتبرونه موصى به. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+- تلاوة القرآن: يسعى الصمت الانتباهي للشريعة سواء داخل الصلاة عندما يتلاو الإمام بصوت عال أو خارجها، استنادا إلى سورة العرف (7:204). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}

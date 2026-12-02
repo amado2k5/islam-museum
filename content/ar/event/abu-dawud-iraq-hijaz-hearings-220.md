@@ -1,11 +1,12 @@
 ---
 id: event/abu-dawud-iraq-hijaz-hearings-220
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/abu-dawud-iraq-hijaz-hearings-220.md}
 ---
-## موجز
-في سنة عشرين ومائتين صلّى أبو داود على عفّان ببغداد، ثم دخل البصرة وهم يقولون أمس مات عثمان بن الهيثم المؤذن — وقد مات في رجب من تلك السنة — فسمع من أبي عمرو الضرير مجلساً واحداً {cite:tarikh-islam-dhahabi p. 358}.
+## نظرة عامة
+في عام 2000، صلى أبو داود على عفان في بغداد، ثم دخل البصرة بينما كانوا يقولون إن عثمان بن الهيثم المذذين قد توفي في اليوم السابق — فقد توفي في رجب ذلك العام — وسمع أبو عمرو الدرير في جلسة واحدة هناك {cite:tarikh-islam-dhahabi p. 358}.
 
-## سماع بمكة أيام الحج
-وفي أيام الحج من السنة نفسها سمع بمكة من القعنبي وسليمان بن حرب وجماعة {cite:tarikh-islam-dhahabi p. 358}، ومن شيوخ البصرة مسلم بن إبراهيم وعبيد الله بن رجاء وأبي الوليد وأبي سلمة التبوذكي وخلق {cite:tarikh-islam-dhahabi p. 358}.
+## جلسات الاستماع في مكة خلال أيام الحج
+وفي أيام الحج من نفس العام سمع القنعبي، سليمان بن حرب وآخرين في مكة {cite:tarikh-islam-dhahabi p. 358} وفي البصرة سمع مسلم بن إبراهيم، عبيد الله بن رجا، أبو الوليد، أبو سلامة التبودحكي ودائرة من المعلمين {cite:tarikh-islam-dhahabi p. 358}.

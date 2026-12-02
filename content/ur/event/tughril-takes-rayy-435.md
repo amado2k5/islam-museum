@@ -2,10 +2,11 @@
 id: event/tughril-takes-rayy-435
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/tughril-takes-rayy-435.md}
 ---
 ## خلاصہ
-435 ہجری میں سلجوقی طغرل بیگ نے ری پر قبضہ کیا، اور وہاں قتل و غارت اور لوٹ مار سے اتنا نقصان پہنچایا کہ وہاں صرف تقریباً تین ہزار جانیں باقی رہ گئیں۔ {cite:shadharat-dhahab p. 254}
+435 ہجری میں، سلجوقیوں کے رہنما طغرل بیگ نے رے شہر پر قبضہ کر لیا۔ اس کی فوج کو وہاں لڑائی اور لوٹ مار کے بعد بھاری نقصان اٹھانا پڑا، جس کے نتیجے میں شہر میں صرف تقریبا 3,000 لوگ رہ گئے {cite:shadharat-dhahab p. 254}.
 
-## ماوردی کا پیغام
-طغرل بیگ کے قاصد بغداد آئے تو خلیفہ القادر باللہ نے قاضی ماوردی کو ان کے پاس بھیجا، تاکہ وہ ان کے علاقوں میں کیے گئے کاموں کی مذمت کریں اور رعایا کے ساتھ حسن سلوک کا حکم دیں۔ طغرل بیگ نے خلیفہ کے پیغام کی تعظیم میں ماوردی کا استقبال کیا اور ان کی عزت کی۔ {cite:shadharat-dhahab p. 254}
+## الموردی کا پیغام
+تغرل بیگ کے نمائندے بغداد گئے۔ خلیفہ القادر باللہ نے قاضی الموردی کو ان سے ملنے بھیجا تاکہ مقبوضہ علاقوں میں ان کے اعمال پر ان کی سرزنش کریں اور مقامی آبادی کے ساتھ اچھا سلوک کرنے کا حکم دیا جائے۔ طغرل بیگ نے خلیفہ کے پیغام کے احترام میں ان کا استقبال کیا {cite:shadharat-dhahab p. 254}.

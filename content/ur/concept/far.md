@@ -2,17 +2,18 @@
 id: concept/far
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/far.md}
 ---
 
 ## زینت
-اس کا خون مسے کاٹتا ہے، اور چوہے کی مینگنی داء الثعلب پر نافع ہے، خصوصاً شہد کے ساتھ لیپ کر کے اور خصوصاً جلائی ہوئی {cite:canon-ibn-sina-print-v1 p.635}۔
+اس کا خون مسوں کو کاٹتا ہے، اور چوہے کا گوبر ایلوپیشیا کے سوراخ پر فائدہ مند ہے، خاص طور پر اگر اسے شہد سے مسح کیا جائے، خاص طور پر جلنے کے دوران {cite:canon-ibn-sina-print-v1 p.635}
 
 ## سر کے اعضاء
-کہا گیا ہے کہ بھون کر خشک کیا جائے اور بچے کو کھلایا جائے تو اس کے منہ سے رال بہنا رک جاتی ہے {cite:canon-ibn-sina-print-v1 p.635}۔
+کہا جاتا ہے کہ یہ گرلنگ اور خشک کرنے کے لیے استعمال ہوتا ہے اور بچے کو کھانے کے لیے دیا جاتا ہے، جس سے منہ سے تھوک نکلنے سے روکتا ہے {cite:canon-ibn-sina-print-v1 p.635}
 
 ## اخراجی اعضاء
-کہا گیا ہے کہ چوہے کی مینگنی کندر اور شہد ملی شراب کے ساتھ پی جائے تو پتھری توڑتی ہے، اس کی بتی بچے کا پیٹ کھولتی ہے، اور پانی میں پکا کر پیشاب کی دشواری والا اس میں بیٹھے تو نافع ہے {cite:canon-ibn-sina-print-v1 p.635}۔
+کہا جاتا ہے کہ لوبان اور الکحل والے شہد میں بھگو کر چوہے کے گوبر پتھر توڑتے ہیں، ان کے سپوزیٹری بچے کی آنتوں کو آرام دیتے ہیں، اور پانی میں پکانا اور اس میں بیٹھنا ان لوگوں کے لیے فائدہ مند ہے جنہیں پیشاب کرنے میں دشواری ہوتی ہے {cite:canon-ibn-sina-print-v1 p.635}
 
-## زہر اور ڈنک
-لوگوں کا اتفاق ہے کہ چیر کر بچھو کے ڈنک پر رکھا جائے تو نافع ہے {cite:canon-ibn-sina-print-v1 p.635}۔
+## زہریلے مادے
+لوگ اس بات پر متفق تھے کہ تقسیم اور اسے بچھو کے ڈنک پر ڈالنا فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.635}

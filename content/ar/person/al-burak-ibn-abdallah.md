@@ -1,14 +1,15 @@
 ---
 id: person/al-burak-ibn-abdallah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/al-burak-ibn-abdallah.md}
 ---
-## موجز
-البرك بن عبد الله التميمي خارجي تميمي. يذكر السيوطي أنه تعاهد بمكة مع ابن ملجم وعمرو بن بكر على قتل الأمراء الثلاثة ليلة السابع عشر من رمضان سنة 40هـ. {cite:tarikh-khulafa-minhaj-1434 p.295}
+## نظرة عامة
+البراق بن عبد الله التميمي، أحد خوارجي بني تميم. يذكر السيوتي أنه عقد في مكة بيثا مع ابن الملجم وعمرو بن بكر لاغتيال الأمراء الثلاثة في ليلة السابع عشر من رمضان في عام 40 من هجرة. {cite:tarikh-khulafa-minhaj-1434 p.295}
 
-## الضربة
-اختار البرك معاوية، فضربه وهو ساجد فأصاب عجيزته، ولم يمت معاوية. {cite:tarikh-khulafa-minhaj-1434 p.295}
+## الإضراب
+اختار البراق معاوية وضربه وهو مسجد، فضربه على أردافه، لكن معاوية لم يمت. {cite:tarikh-khulafa-minhaj-1434 p.295}
 
-## اختلاف الاسم
-تذكر بيانات المتحف أن اسمه عند الطبري حجاج بن عبد الله الصريمي، وأن المسعودي سمّى الثالث زادويه مولى بني العنبر. {cite:tabari-tarikh-abu-al-fadl} {cite:muruj-al-dhahab}
+## فرق في الاسم
+تسجل سجلات المتحف أن اسمه في الطبري هو حجاج بن عبد الله السريمي، وأن المسعودي ذكر الرجل الثالث زادويه، زبون بني الأنبار. {cite:tabari-tarikh-abu-al-fadl} {cite:muruj-al-dhahab}

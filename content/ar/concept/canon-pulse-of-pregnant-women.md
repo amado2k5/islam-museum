@@ -1,11 +1,12 @@
 ---
 id: concept/canon-pulse-of-pregnant-women
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/concept/canon-pulse-of-pregnant-women.md}
 ---
 ## موجز
-في الفصل الخامس عشر، وهو في النبض الخاص بالنساء، يعلل ابن سينا نبض الحبلى بشدة الحاجة مع قوة متوسطة {cite:canon-ibn-sina-print-v1 p.181}.
+في الفصل الخامس عشر، عن نبض المرأة الغريب، يشرح ابن سنة نبض المرأة الحامل كحاجة قوية بقوة متوسطة {cite:canon-ibn-sina-print-v1 p.181}.
 
 ## الحاجة والقوة
-تشتد الحاجة فيهن بسبب مشاركة الولد في النسيم المستنشق، فكأن الحبلى تستنشق لحاجتين ولنفسين. أما القوة فلا تزداد ولا تنتقص كبير انتقاص إلا بمقدار ما يوجبه يسير إعياء لحمل الثقل. فلذلك تغلب أحكام القوة المتوسطة والحاجة الشديدة، فيعظم النبض ويسرع ويتواتر {cite:canon-ibn-sina-print-v1 p.181}.
+تزداد الحاجة فيهم لأن الطفل يشارك الهواء الذي يتنفسه، فتتنفس المرأة الحامل كما لو كان لديها حاجتان وحيتان. القوة لا تزيد ولا تنخفض كثيرا، باستثناء التعب الطفيف الناتج عن حمل العبء. لذلك، تسود متطلبات القوة المعتدلة والحاجة القوية، والنبض كبير وسريع ومتكرر {cite:canon-ibn-sina-print-v1 p.181}.

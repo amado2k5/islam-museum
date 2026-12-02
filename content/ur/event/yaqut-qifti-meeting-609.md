@@ -2,10 +2,11 @@
 id: event/yaqut-qifti-meeting-609
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yaqut-qifti-meeting-609.md}
 ---
 ## خلاصہ
-609ھ/1212ء میں ابو علی قیلوی نے یاقوت کو جمع کی ہوئی کتابوں سمیت حلب کے وزیر قاضی اکرم ابن قفطی کے حضور پیش کیا {cite:mawsuat-a3lam-ulama-adaba p. 277}۔ پہلی ملاقات سرد تھی، مگر بعد میں قفطی یاقوت کا سب سے بڑا سرپرست بنا۔
+609/1212 میں، کلرک ابو علی القیلوی نے یعقوب کو حلب کے وزیر قاضی اکرم ابن القفتی کے سامنے لے کر آیا، اور وہ کتابیں لے کر آئے جو اس نے جمع کی تھیں {cite:mawsuat-a3lam-ulama-adaba p. 277}. پہلا اجلاس دلچسپی سے بھرپور تھا، لیکن بعد میں القفتی لیاق کے سب سے بڑے سرپرست بن گئے۔
 
-## قفطی کی گواہی
-«انباہ الرواة» میں قفطی اس ملاقات کے بارے میں لکھتے ہیں کہ اس کے سامان میں صرف دو کتابیں تھیں جو خریدیں، اس کے چہرے اور گفتگو سے کچھ باتیں سمجھا اور جان لیا کہ وہ صحبت کے قابل نہیں {cite:mawsuat-a3lam-ulama-adaba p. 277}. یاقوت اس وقت اپنے بڑے سفر بغداد–شام–تبریز–بغداد 607-10ھ/1210-13ء پر تھا {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}۔
+## قفتی سرٹیفکیٹ
+ابہ الرواہ میں القفتی اس ملاقات کے بارے میں لکھتے ہیں: 'ان میں صرف دو کتابیں تھیں جو میں نے ان سے خریدیں؛ میں نے ان کی شکل و صورت اور گفتگو کا مطالعہ کیا، اور ان میں ایسی باتیں پیش گوئی کیں جنہیں میری بصیرت انکار نہیں کرتی تھی، اور میں جانتا تھا کہ وہ رفاقت کے لائق نہیں۔' {cite:mawsuat-a3lam-ulama-adaba p. 277}. اس وقت، یعقوب اپنے عظیم دور میں بغداد–شام–تبرز–بغداد، 607-10/1210-13 میں مصروف تھے {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.

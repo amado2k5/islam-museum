@@ -2,11 +2,11 @@
 id: event/yaqut-sold-baghdad-580
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/yaqut-sold-baghdad-580.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/yaqut-sold-baghdad-580.md}
 ---
 ## Resumen
-Capturado en territorio bizantino siendo aún muy pequeño, Yaqut fue llevado a Bagdad a los cinco o seis años y comprado por el mercader Askar ibn al-Nasr al-Hamawi, que murió en 606 {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}.
+Yaqut fue capturado de suelo romano a una edad muy temprana y llevado a Bagdad en el quinto o sexto año, donde el comerciante Askar ibn al-Nasr al-Hamawi, que murió en 606 H {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}.
 
-## En el kuttab
-Su amo lo llamó Yaqut —un nombre de gema, del tipo que se daba a los mawali—, le añadió el nombre Abd Allah y lo puso en el kuttab para que pudiera llevar las cuentas del negocio, pues el propio Askar era analfabeto y no sabía nada fuera del comercio {cite:encyclopaedia-of-islam-2 vol. 11 p. 264} {cite:shadharat-dhahab p. 121} {cite:mawsuat-a3lam-ulama-adaba p. 277}.
+## En el libro
+Su maestro le puso el nombre Yaquta—una de las piedras preciosas que se le daban al mawwali—y lo llamó Abdullah, luego lo llevó a un libro para que pudiera utilizar sus habilidades en la gestión de su oficio. Un soldado analfabeto, hábil en la caligrafía y sabio salvo en el comercio {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}, {cite:shadharat-dhahab p. 121}, {cite:mawsuat-a3lam-ulama-adaba p. 277}.

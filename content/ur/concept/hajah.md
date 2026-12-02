@@ -2,17 +2,22 @@
 id: concept/hajah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/hajah.md}
 ---
 
-## خلاصہ
+## جائزہ
 
-حاجت لغت میں محتاجی ہے، اور اصطلاح میں وہ ضرورت جس سے تنگی دور ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
+لفظ حاجہ عبرانی زبان میں "ضرورت" کے معنی رکھتا ہے؛ تکنیکی اصطلاح کے طور پر، یہ اس چیز کی طرف اشارہ کرتا ہے جو لوگوں کو مشکلات پر قابو پانے کے لیے درکار ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
 
-## کہاں حاجت کا لحاظ ہے
+## جہاں ضرورت اہم ہو
 
-عبادات میں مریض اور مسافر کی رخصت، اور عادات، معاملات اور جنایات میں حاجت کا لحاظ کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
+عبادت میں ضروریات کو مدنظر رکھا جاتا ہے، جیسا کہ مریضوں اور مسافروں کے لیے لچکدار قواعد، نیز رسم و رواج، لین دین اور خلاف ورزیوں میں ظاہر ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
 
 ## مثالیں
 
-حاجت کی وجہ سے وہ چیز مباح ہو جاتی ہے جو اس کے بغیر مباح نہیں، جیسے بیع عرایا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
+ضرورت ایسی چیزوں کی اجازت دیتی ہے جو بغیر ضرورت کے ممنوع ہیں، جیسے تازہ کھجوریں بیچنا بدلے میں خشک کھجوریں درخت پر رکھنا، یا ضرورت مندوں کے لیے چاندی کے پیالے میں رکھنا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
+
+## ضرورت بطور بنیاد
+
+اسکول اس بات پر اختلاف کرتے ہیں کہ آیا ضرورت خود ایک معیار ہے، چاہے متن کچھ بھی ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}

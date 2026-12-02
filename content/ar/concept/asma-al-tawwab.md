@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-tawwab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/concept/asma-al-tawwab.md}
 ---
 
 ## موجز
-التواب: التوّاب على عباده المقبل لتوبتهم مهما تكررت. وهو الاسم رقم 80 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+التواب ⁦(التواب)⁩: الذي يقبل توبة عبده الذين يأتون للتوبة، مهما عادوا مرات عديدة. الترمذي {cite:jami-al-tirmidhi} يحتل المرتبة الثمانين في قائمة أجمل أسماء الله المذكورة في أحاديث أبو حريرة. شرح ابن قيم الجوزية هذه الأسماء باستخدام 'جلا' الأفهام {cite:jala-afham-ibn-qayyim} خصص قسما في عمله بعنوان:
 
 ## في القرآن
-ورد الاسم في آيات، منها: [[passage/quran-2-128|2:128]]، [[passage/quran-2-160|2:160]]، [[passage/quran-2-37|2:37]]، [[passage/quran-2-54|2:54]]، [[passage/quran-9-104|9:104]]، [[passage/quran-9-118|9:118]].
+يظهر الاسم في السطور التالية: [[passage/quran-2-128|2:128]], [[passage/quran-2-160|2:160]], [[passage/quran-2-37|2:37]], [[passage/quran-2-54|2:54]], [[passage/quran-9-104|9:104]], [[passage/quran-9-118|9:118]].
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+ويروي في حديث أبو حريرة: "الله له تسعة وتسعون اسما إلا اسم واحد، مئات الاسم؛ ومن يعد يدخل الجنة." {cite:sahih-muslim}.

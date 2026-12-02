@@ -2,14 +2,13 @@
 id: concept/awfarigun
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/awfarigun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/awfarigun.md}
 ---
-
 ## Doğa ve Seçim
-Kitapta bu ismin açıklaması, Roma Dadi'si {cite:canon-ibn-sina-print-v1 p.380} olmasıdır. Editörün dipnotunda ise Dazi bitkisi {cite:canon-ibn-sina-print-v1 p.380} olarak belirtilmiştir.
+Kitap, adını Roma zarlarını açıkladığı gibi açıklar. {cite:canon-ibn-sina-print-v1 p.380}. Editörün notunu unutmayın: Dazi tesisinin adı {cite:canon-ibn-sina-print-v1 p.380}.
 
 ## Fiiller ve Özellikler
-Organları sarsır: Idrar söktürücü üretir ve muhtemelen adet dönemine {cite:canon-ibn-sina-print-v1 p.381} neden olur. Eklem makineleri: Kırk gün üst üste içilirse, siyatik iyileşir, Kitapta {cite:canon-ibn-sina-print-v1 p.381}. Ateşler: İçilirse, çeyrek ateşi {cite:canon-ibn-sina-print-v1 p.381} gider.
+Dışkı organları: Kitap, idrar akışını ve orta derecede adet dönemini sağladığını söylüyor {cite:canon-ibn-sina-print-v1 p.381}. Eklemler: Kitap, kırk gün üst üste içmenin siyatik hastalığını tedavi ettiğini belirtir. {cite:canon-ibn-sina-print-v1 p.381}. Ateş: Kitap, tohumunun içildiğinde quart ateşinin kaybolmasına neden olduğunu söylüyor {cite:canon-ibn-sina-print-v1 p.381}.
 
-Bu makaleye adet dönemini dahil etmek, kitaptan bir romandır; kurucunun kararında sunulmuş ve tavsiye olarak kabul edilmemiştir.
+Kurallarla ilgili açıklama, yazarların bir listesidir, tavsiye değildir ve kurucunun kararını beklerken kaydedilir.

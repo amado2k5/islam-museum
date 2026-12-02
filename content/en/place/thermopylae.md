@@ -1,11 +1,12 @@
 ---
 id: place/thermopylae
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/place/thermopylae.md}
 ---
-## Overview
-Pleiades describes Thermopylae as a narrow pass leading from Thessaly into Locris, the site of a pivotal battle of the Graeco-Persian wars in 480 BCE. {cite:pleiades 541140}
+## Synopsis
+The Pleiades describes Thermopylae as a narrow pass leading from Thessaly to Lucerys, and where a decisive battle of the Greco-Persian Wars took place in 480 BC. {cite:pleiades 541140}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, it lists this place under the title «Thermopylae» (Pleiades no. 541140), classed as a fort and a pass. Names recorded there include «Thermopylae» (30 BCE to 300 CE), «Thermopýlai» in Greek script «Θερμοπύλαι» (550 BCE to 300 CE) and «Thermopilai» (1700 to 2100 CE). {cite:pleiades 541140}
+Open Index of Places in the Ancient World Pleiades It lists the site with the title «Thermopylae» (Pleiades No. 541140) and describes it as a fortress and a pass. The names listed there include «Thermopylae» (30 BC to 300 AD), «Thermopýlai» in Greek script or «Θερμοπύλαι» (550 BC to 300 AD) and «Thermopilai» (1700 to 2100 AD). {cite:pleiades 541140}

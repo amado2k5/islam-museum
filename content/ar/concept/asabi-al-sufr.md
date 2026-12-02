@@ -1,14 +1,16 @@
 ---
 id: concept/asabi-al-sufr
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/asabi-al-sufr.md}
 ---
 
 ## الماهية والاختيار
-شكلها كالكف، أبلق من صفرة وبياض، صلب، فيه قليل حلاوة، ومنه أصفر مع غبرة بلا بياض {cite:canon-ibn-sina-print-v1 p.361}. ويفسّر الهامش أنه الكركم {cite:canon-ibn-sina-print-v1 p.361}.
+يصفه ابن سينا بأنه صلب، على شكل قبضة، مرقط بالأصفر والأبيض، وحلو قليلا. يميز نوعا مصفر مائل إلى الرمادي، بدون بقع بيضاء {cite:canon-ibn-sina-print-v1 p.361}. تحددها الحاشية بالكركم {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## الطبع والأفعال
-حار يابس في الثانية تقريباً {cite:canon-ibn-sina-print-v1 p.361}.
+في التصنيف الفكاطي للرسالة، يكون ساخنا وجاف، تقريبا من الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## المنافع بحسب الأعضاء
-محلّل للفضول الغليظة جداً {cite:canon-ibn-sina-print-v1 p.361}. وفي آلات المفاصل: له خاصية في نفع الأعضاء العصبية وآفاتها {cite:canon-ibn-sina-print-v1 p.361}. وفي أعضاء الرأس: ينفع من الجنون خاصة {cite:canon-ibn-sina-print-v1 p.361}.
+ينسب ابن سينا إليه القدرة على تبديد الأخلاط الكثيفة جدا {cite:canon-ibn-sina-print-v1 p.361}. تحت عنوان المفاصل، تقول الرسالة إنها مفيدة بشكل خاص للأعضاء العصبية وحالاتها {cite:canon-ibn-sina-print-v1 p.361}. تحت عنوان العنوان، تصف الرسالة أنه مفيد بشكل خاص ضد ما يسميه الجنون {cite:canon-ibn-sina-print-v1 p.361}.

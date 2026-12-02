@@ -2,15 +2,12 @@
 id: building/yatagan-mosque
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-16
-  source: content/en/building/yatagan-mosque.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/building/yatagan-mosque.md}
 ---
-## Vue d’ensemble
-Sixième colline juste dans les remparts byzantins, bâtie sous Mehmet le Conquérant par son général d’artillerie Hacı Ilyas Ağa. {cite:freely-ottoman-architecture-2011 p.137}
+
+## Vue d'ensemble
+Yatağan Camii se dresse sur la Sixième Colline, juste à l'intérieur des anciens remparts terrestres byzantins d'Istanbul ; elle fut construite à l'époque de Mehmet le Conquérant par l'un de ses généraux d'artillerie, Hacı Ilyas Ağa {cite:freely-ottoman-architecture-2011 p.137}.
 
 ## Architecture
-Simple rectangle à porche, toit et galerie de bois. Ayverdi croit ce bois contemporain, donc précieux ; Freely juge cela improbable vu les incendies fréquents et le bois récent de qualité médiocre. {cite:freely-ottoman-architecture-2011 p.137}
+Elle est de type rectangulaire simple avec un porche en bois, un toit en bois et une galerie. L'historien de l'architecture turc Ekrem Hakkı Ayverdi considère que le travail du bois est contemporain de la mosquée et donc d'un grand intérêt ; Freely pense que cela est hautement improbable compte tenu des incendies fréquents du quartier, jugeant le travail du bois comme un produit bien inférieur et d'une date très récente {cite:freely-ottoman-architecture-2011 p.137}.

@@ -1,12 +1,13 @@
 ---
 id: concept/bab-al-rayyan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/bab-al-rayyan.md}
 ---
 
-## موجز
-باب الريان باب من أبواب الجنة الثمانية خصّه الله للصائمين، لا ينازعهم فيه أحد. سمّي الريان من الريّ وهو ضد الظمأ، إشارة إلى ظمأ الصائمين في الدنيا {cite:sharh-sahih-muslim-al-nawawi}.
+## نظرة عامة
+باب الريان هو واحد من ثمانية بوابات لجنة، خصصها الله للصيام، ولا أحد ينافسه من خلاله. سمي من الراي — أي شبع الشرب، عكس العطش — إشارة إلى عطش الصيامين في هذا العالم {cite:sharh-sahih-muslim-al-nawawi}.
 
 ## في السنة
-في الصحيحين عن سهل بن سعد أن رسول الله قال: «في الجنة باب يقال له الريان، يدخل منه الصائمون يوم القيامة، لا يدخل منه أحد غيرهم؛ يقال: أين الصائمون؟ فيقومون، لا يدخل منه أحد غيرهم؛ فإذا دخلوا أغلق فلم يدخل منه أحد» {cite:sahih-al-bukhari}.
+في الصحيحين، من سهل بن سعد، قال النبي: «في الجنة هناك بوابة تسمى الريان؛ الصيام يدخل منها في يوم القيامة ولا يدخلها إلا هم. يقول: أين الصيام؟ يصعدون، ولا يدخلون إلا هم؛ وعندما يدخلون، يغلق ولا يدخل أحد بعدهم» {cite:sahih-al-bukhari}.

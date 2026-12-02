@@ -1,13 +1,14 @@
 ---
 id: person/rawh-ibn-abd-al-mumin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/rawh-ibn-abd-al-mumin.md}
 ---
-## موجز
+## نظرة عامة
 
-أبو الحسن روح بن عبد المؤمن بن عبدة بن مسلم الهذلي مولاهم البصري النحوي، أحد راويي قراءة [[person/yaqub-al-hadrami|يعقوب الحضرمي]] مع [[person/ruways-muhammad-ibn-al-mutawakkil|رويس]]. توفي سنة 234هـ أو 235هـ. {cite:nashr-dahman-damascus-1345-v1 p. 197}
+أبو الحسن روض بن عبد المؤمن بن عبدا بن مسلم الحصالي البصري، نحوي وأحد مرولين لقراءة [[person/yaqub-al-hadrami|يعقوب الحضرمي]]، مع [[person/ruways-muhammad-ibn-al-mutawakkil|الرواي]]. توفي في عام 234 أو 235 ه. {cite:nashr-dahman-damascus-1345-v1 p. 197}
 
-## مكانته
+## موقعه
 
-يقول ابن الجزري إنه كان مقرئاً جليلاً ثقة ضابطاً مشهوراً، من أجل أصحاب يعقوب وأوثقهم، وإن البخاري روى عنه في صحيحه. {cite:nashr-dahman-damascus-1345-v1 p. 197} وعدّ له أربعاً وأربعين طريقاً. {cite:nashr-dahman-damascus-1345-v1 p. 196} وأخذ عنه ابن وهب والزبيري. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+يصفه ابن الجزري بأنه قارئ بارز وموثوق ودقيق ومشهور، ومن أبرز وأبرز صحابة يعقوب، ويلاحظ أن البخاري روى عنه في صحيحه. {cite:nashr-dahman-damascus-1345-v1 p. 197} تحتوي على أربعة وأربعين خطا تنقل من الراوح، بما في ذلك خطوط ابن وهب والزبري. {cite:nashr-dahman-damascus-1345-v1 p. 196}

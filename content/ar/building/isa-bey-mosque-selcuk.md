@@ -1,12 +1,13 @@
 ---
 id: building/isa-bey-mosque-selcuk
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/isa-bey-mosque-selcuk.md}
 ---
 
-## موجز
-جامع عيسى بك في سلجوق قرب أفسس؛ وضع حجره سنة 1375م/777هـ {cite:kuran-mosque-early-ottoman p.160}.
+## نظرة عامة
+يقع مسجد عيسى بك في سلجوق قرب أفسس؛ وقد تم تدشينه في عام 1375 ⁦(777 ه)⁩ {cite:kuran-mosque-early-ottoman p.160}.
 
 ## في المصادر
-يذكره كوران في عداد الجوامع اللاحقة التي تحذو نمط الجامع الأموي بدمشق وجامع القيروان في التركيز على الرواق الأوسط، إلى جانب أولو جامع ديوريغي ⁦(1230م)⁩ ومسجد القلعة بأرضروم {cite:kuran-mosque-early-ottoman p.160}. ويلاحظ كوران أنه مع أولو جامع مانيسة ⁦(بُني بعده بسنة)⁩ من الجوامع الكبرى القليلة التي لها فناء النافورة قبل ظهورها في العمارة العثمانية منتصف القرن الخامس عشر، ويرجح أنهما أثّرا فيها تأثيراً مباشراً {cite:kuran-mosque-early-ottoman p.176}.
+يذكره كوران من بين المساجد اللاحقة التي تتبع نمط دمشق-قيروان الذي يعتمد على الممر المركزي المبسط، إلى جانب أولوكامي ديفريجي (1230) وكالي مسكيدي في أرزوروم {cite:kuran-mosque-early-ottoman p.160}. كما يشير إلى أنه، مع بناء مانيسا أولوكامي بعد عام، يعد من بين المساجد الكبرى النادرة التي كانت تمتلك ساحة نافورة قبل ظهور هذه المحاكم في العمارة العثمانية في منتصف القرن الخامس عشر — واقترح أن الزوج قد يكون أثرا مباشرة على ظهورها {cite:kuran-mosque-early-ottoman p.176}.

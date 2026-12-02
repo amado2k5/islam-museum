@@ -2,11 +2,11 @@
 id: event/kulayni-completes-kafi-328
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/kulayni-completes-kafi-328.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/kulayni-completes-kafi-328.md}
 ---
 ## Ringkasan
-Di Baghdad, [[person/al-kulayni|Al-Kulayni menyelesaikan]] buku ensiklopedisnya [[work/al-kafi|"Al-Kafi,"]] dan dikatakan bahwa ia mengerjakannya selama dua puluh tahun {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
+Di Baghdad, [[person/al-kulayni|Al-Kulayni]] Dia menyelesaikan pekerjaan besarnya, [[work/al-kafi|Cukup]] Konon ia mengerjakannya selama dua puluh tahun {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
 
-## Metodologi Buku
-Meskipun buku ini sebagian besar mengumpulkan hadits para Imam, buku ini dimaksudkan sebagai bukti bagi ajaran Imami yang dijadikan dasar teologi dan firih. Buku ini mengatur topik dan jarang mengutip pendapat para ulama Ibumu, seperti perluasan Al-Fadl ibn Shadhan tentang aturan warisan. Buku ini dibagi menjadi prinsip, cabang-cabang, dan buku Al-Rawdah {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
+## Struktur Kerja
+Meskipun pada dasarnya merupakan kumpulan tradisi para Imam, karya ini dirancang sebagai panduan yang dapat diandalkan bagi ajaran Imami dalam teologi dan yurisprudensi; oleh karena itu, karya ini diatur berdasarkan topik, dan pandangan para ulama Imami, seperti perkembangan Al-Fadl ibn Shadhan dalam hukum warisan, sangat disebutkan. Karya ini dibagi menjadi tiga bagian: Al-Usul, Al-Furu', dan Kitab Al-Rawdah {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.

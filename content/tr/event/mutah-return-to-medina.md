@@ -2,13 +2,13 @@
 id: event/mutah-return-to-medina
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/mutah-return-to-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/mutah-return-to-medina.md}
 ---
-## Özet
-Mu'tah'[[event/battle-of-mutah|ın ordusu]] Medine'ye yaklaştığında, Peygamber ve Müslümanlar onu karşılamaya çıktılar ve çocuklar büyük bir coşkuyla içeri girdiler. İbn Ca'far onu aradı, Abdullah getirildi ve önüne çıkarıldı. {cite:ibn-hisham-saqqa}
+## Genel Bakış
+Ordu [[event/battle-of-mutah|Uygun]] Medine'ye yaklaştı, Peygamber ve Müslümanlar onu karşılamaya çıktı, çocuklar koşmaya başladı. İbn Ca'fer'i görmek istedi, bu yüzden Abdullah'ı getirdi ve yanına getirdi. {cite:ibn-hisham-saqqa}
 
-## Peygamberin Sözü
-Bazı insanlar orduyu toz atmaya çağırıyor ve 'Ey kaçın' diye bağırıyordu. Peygamber şöyle cevap verdi: 'Onlar kaçmıyor, ama İnşallah doğru olanlardır.' {cite:ibn-hisham-saqqa}
+## Peygamber'in Sözleri
+Bazı insanlar orduya toz attı ve "Kaçan sizler!" diye bağırdı. Peygamber ise "Onlar düşman değil, Allah'ın isteğiyle savaşmaya devam edeceklerdir," diye yanıtladı. {cite:ibn-hisham-saqqa}
 
-Salamah ibn Hisham [[person/salama-ibn-hisham|]], utanç korkusuyla evde kaldı. {cite:ibn-hisham-saqqa}
+[[person/salama-ibn-hisham|Salama bin Hisham]] Evde kaldı, yenilgi korkusuyla devam etti. {cite:ibn-hisham-saqqa}

@@ -1,20 +1,22 @@
 ---
 id: concept/aliyun
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/aliyun.md}
 ---
 
 ## الماهية
-ومن الناس من يسميه عاليون وقوم يسمونه عالاريون، واشتقاق الاسمين جميعا من إجماد اللبن لأنه يجمده كالأنفحة، وهو نبات له ورق وقضبان شبيهان بورق وقضبان النبات المسمى الحرينان، وعليه زهر أبيض مائل إلى صفرة دقاق كثيف كثير طيب الرائحة، وينبت في الآجام والغياض {cite:canon-ibn-sina-print-v1 p.621}
+يسميه بعض الناس عليون وآخرون ألاريون، وكلا الاسمين مشتقا من تخثر الحليب، لأنه يخثره مثل المنفخة؛ وهو نبات له ورقة وعصي تشبه أوراق وعصي النبات المسمى هارينان، يحمل زهرة بيضاء تميل إلى الأصفر، ناعمة، كثيفة وغنية وعطرة حلوة، وينمو في الأدغال والبساتين {cite:canon-ibn-sina-print-v1 p.621}
 
 ## الأفعال والخواص
-زهره إذا تضمد به نفع من انفجار الدم {cite:canon-ibn-sina-print-v1 p.621}
+زهرته، التي توضع ككماد، تفيد انفجار الدم {cite:canon-ibn-sina-print-v1 p.621}
 
 ## الجراح والقروح
-وكذلك زهره وورقه ينفع من حرق النار {cite:canon-ibn-sina-print-v1 p.621}
+وكذلك فوائد الأزهار والأوراق التي تحترق بالنار {cite:canon-ibn-sina-print-v1 p.621}
 
 ## آلات المفاصل
-وقد يخلط بقيروطي متخذ بدهن الورد ويكسر بالملح حتى يبيض فينفع من التعب ووجع الإعياء {cite:canon-ibn-sina-print-v1 p.621}
+أحيانا يخلط مع مرهم شمع مصنوع من زيت الورد ويخصص بالملح حتى يبيض، مما يفيد التعب وألم الإرهاق {cite:canon-ibn-sina-print-v1 p.621}
 
 ## الرحم والطمث والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أن أصله يهيج شهوة الجماع {cite:canon-ibn-sina-print-v1 p.621}
+يذكر الكتاب جذوره في إثارة الرغبة في الجماع {cite:canon-ibn-sina-print-v1 p.621}

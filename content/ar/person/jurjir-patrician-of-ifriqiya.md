@@ -1,11 +1,12 @@
 ---
 id: person/jurjir-patrician-of-ifriqiya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jurjir-patrician-of-ifriqiya.md}
 ---
-## موجز
-يذكر ابن عبد الحكم أن سلطان إفريقية كان بمدينة يقال لها [[place/qartajanna|قرطاجنة]]، وعليها ملك يقال له جرجير، كان [[person/heraclius|هرقل]] استخلفه ثم خلعه جرجير، وضرب الدنانير على وجهه، وكان سلطانه ما بين أطرابلس إلى طنجة. {cite:futuh-misr-amir-1999 p. 246}
+## نظرة عامة
+يقول ابن عبد الحكم إن مقر السلطة في إفريقيا كان مدينة تسمى [[place/qartajanna|قرطاجانا]]، يحكمها ملك يدعى جورجير [[person/heraclius|هيراكليوس]] جعل نائبه؛ تخلى عنه جورجير وضرب الدينار بوجهه، وامتد حكمه من طرابلس إلى طنجة. {cite:futuh-misr-amir-1999 p. 246}
 
-## مقتله
-لما خرج [[person/abdullah-ibn-sad-ibn-abi-sarh|عبد الله بن سعد بن أبي سرح]] إلى إفريقية لقيه جرجير فقاتله فقُتل، وكان الذي ولي قتله فيما يزعمون [[person/abdullah-ibn-al-zubayr|عبد الله بن الزبير]]. {cite:futuh-misr-amir-1999 p. 246} ويروي ابن عبد الحكم خبراً عن ابنة جرجير وقعت في سهم رجل من الأنصار. {cite:futuh-misr-amir-1999 p. 248} انظر [[event/battle-of-sufetula-647|فتح إفريقية]].
+## وفاته
+عندما [[person/abdullah-ibn-sad-ibn-abi-sarh|عبد الله بن سعد بن أبي سرح]] تقدم نحو إفريقية، والتقى به جرجر في المعركة وقتل، وكان قاتله "كما يدعين". [[person/abdullah-ibn-al-zubayr|عبد الله بن الزبير]]. {cite:futuh-misr-amir-1999 p. 246} يروي ابن عبد الحكم أيضا عن ابنة جرجير، التي سقطت في نصيب رجل من الأنصار. {cite:futuh-misr-amir-1999 p. 248} انظر [[event/battle-of-sufetula-647|غزو إفريقيا]].

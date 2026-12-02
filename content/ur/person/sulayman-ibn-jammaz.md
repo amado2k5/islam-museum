@@ -2,12 +2,13 @@
 id: person/sulayman-ibn-jammaz
 lang: ur
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sulayman-ibn-jammaz.md}
 ---
 ## خلاصہ
 
-ابو الربیع سلیمان بن مسلم بن جماز زہری مدنی، [[person/abu-jafar-al-qari|ابو جعفر]] کی قراءت کے دو راویوں میں سے ایک ہیں؛ دوسرے [[person/isa-ibn-wardan-al-hadhdha|ابن وردان]] ہیں۔ 170ھ کے کچھ بعد فوت ہوئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 189}
+ابو الربیع سلیمان ابن مسلم ابن جامع الزوری، عبد المحرر المدانی، [[person/abu-jafar-al-qari|]] ابن وردان [[person/isa-ibn-wardan-al-hadhdha|ابو جعفر کی تلاوت کے ایک راوی کے ساتھ]] وہ انہی میں سے ایک تھے۔ وہ سال 170 ہجری کے فورا بعد وفات پا گئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
-## ان کا مقام
+## حیثیت
 
-ابن الجزری انہیں جلیل، ضابط اور نبیل قاری بتاتے ہیں جن کے پاس ابو جعفر اور نافع کی قراءت کے لیے آیا جاتا تھا اور جنہوں نے دونوں پر پڑھ کر قراءت لی۔ {cite:nashr-dahman-damascus-1345-v1 p. 189} [[person/ismail-ibn-jafar-al-ansari|اسماعیل بن جعفر انصاری]] نے ان پر پڑھا، نیز نافع اور شیبہ بن نصاح پر بھی۔ {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}
+ابن الجزاری نے انہیں ایک ممتاز اور تعلیم یافتہ شوابر قرار دیا، جو ابو جعفر اور نفی کی تلاوت میں نیک نیتی اور نیک نیتی والے قاری تھے، اور انہوں نے غلطی سے یہ اضافہ ان سے نقل کیا۔ {cite:nashr-dahman-damascus-1345-v1 p. 189} اسماعیل ابن جعفر الانصاری نے بھی انہیں ⁦(خودنوشت)⁩ دی [[person/ismail-ibn-jafar-al-ansari|]] اسماعیل نے نافع اور شیبہ بن نساح کو بھی تلاوت کی۔ {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}

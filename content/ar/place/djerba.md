@@ -1,11 +1,12 @@
 ---
 id: place/djerba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/djerba.md}
 ---
-## موجز
-جربة جزيرة، وهي أكبر جزر شمال أفريقيا بحسب فهرس بليادس. {cite:pleiades 344440}
+## نظرة عامة
+جربة هي جزيرة، الأكبر في شمال أفريقيا، وفقا للدليل الجغرافي للثريا. {cite:pleiades 344440}
 
 ## في فهرس بليادس
-يدرج فهرس بليادس المفتوح لمواضع العالم القديم هذا الموضع بعنوان «Meninx/Lotophagitis/Girba (island)» ورقمه 344440، ويصنفه جزيرة، مع نشاط موثق من 330 ق.م إلى 2100 م. ومن الأسماء المسجلة «Meninx» باليونانية و«Djerba» بالإنجليزية و«Lotophagitis insula» باللاتينية. ويذكر أن جربة الحالية أكبر جزيرة في شمال أفريقيا. {cite:pleiades 344440}
+يدرج هذا المكان في كتاب بليادس، الدليل الجغرافي المفتوح للمواقع القديمة، تحت اسم "مينينكس/لوتوفاجيتيس/جيربا ⁦(جزيرة)⁩" ⁦(عدد بليادس 344440)⁩، مصنفا كجزيرة، بفترة تتراوح من 330 قبل الميلاد حتى 2100 ميلادي. من بين الأسماء التي يذكرها "مينينكس" باليونانية، و"جربا" بالفرنسية، و"لوتوفاجيتس إنسولا" باللاتينية. يجدر بالذكر أن جربا هي اليوم أكبر جزيرة في شمال أفريقيا. {cite:pleiades 344440}

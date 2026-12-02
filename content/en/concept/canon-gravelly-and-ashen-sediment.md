@@ -1,14 +1,15 @@
 ---
 id: concept/canon-gravelly-and-ashen-sediment
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/concept/canon-gravelly-and-ashen-sediment.md}
 ---
 ## Summary
-Ibn Sina says gravelly sediment always shows a stone formed, forming or breaking up, and ashen sediment mostly shows phlegm or pus that lingered, changing colour and breaking into pieces. {cite:canon-ibn-sina-print-v1 p.195}.
+Ibn Sina says that heavy sediment always shows a stone formed, in formation, or decomposing, and ashy sediment mainly shows phlegm or pus that remained, changing color and breaking into pieces. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Gravelly
-Gravelly sediment always shows a stone, formed, forming or dissolving; the red kind is from the kidney, the non-red from the bladder. {cite:canon-ibn-sina-print-v1 p.195}.
+## Full of gravel
+The heavy sediment always shows a stone, formed, forming, or in dissolution; the red type comes from the kidney, the red not from the bladder. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Ashen
-Ashen sediment mostly shows phlegm or pus that was held so long that its colour changed and its parts broke up, and it may be due to an accidental burning of them. {cite:canon-ibn-sina-print-v1 p.195}.
+## pale
+The ash sediment mainly shows phlegm or pus that was retained for so long that it changed color and disintegrated, and it may be due to accidental burning. {cite:canon-ibn-sina-print-v1 p.195}.

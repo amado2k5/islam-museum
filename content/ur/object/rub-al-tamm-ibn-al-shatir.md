@@ -2,10 +2,11 @@
 id: object/rub-al-tamm-ibn-al-shatir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/object/rub-al-tamm-ibn-al-shatir.md}
 ---
-## خلاصہ
-ایک آلہ جو [[person/ibn-al-shatir|ابن الشاطر]] میقاتی نے [[place/damascus|دمشق]] میں بنایا۔ انہوں نے پایا کہ فلکی آلات ہر عرض البلد پر تمام فلکی کام پورے نہیں کرتے، اور زیادہ تر کاموں میں ان میں خلل آ جاتا ہے۔ {cite:kashf-zunun-furqan p.570-571}
+## جائزہ
+مشین سے بنایا گیا [[person/ibn-al-shatir|ابن الشاطیر]]، نماز کے اوقات کے ذمہ دار شخص ⁦(معین شدہ)⁩، میں [[place/damascus|دمشق]]. یہ پایا گیا کہ فلکیاتی آلات کسی بھی عرض بلد پر تمام فلکیاتی آپریشنز کی اجازت نہیں دیتے، اور یہ غلطی ان کے زیادہ تر افعال میں شامل ہو چکی ہے۔ {cite:kashf-zunun-furqan p.570-571}
 
-## اس کا مقصد
-«الربع التام» بنانا تاکہ اس سے تمام آفاق میں ہر طرح کے کام نکالے جا سکیں، آسان مقصد اور واضح دلیل کے ساتھ، «کشف الظنون» کے مطابق۔ {cite:kashf-zunun-furqan p.570-571}
+## ان کا مقصد
+اس نے "مکمل کوارٹر" ⁦(پورے کا اسپرنگ)⁩ تخلیق کیا تاکہ تمام آپریشنز ہر موسم میں، آسان نشانہ لگانے اور واضح ڈسپلے کے ساتھ، زون ڈیٹیکٹر کے مطابق کیے جا سکیں۔ {cite:kashf-zunun-furqan p.570-571}

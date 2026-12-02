@@ -1,11 +1,12 @@
 ---
 id: place/tafresh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/tafresh.md}
 ---
-## موجز
-تفرش مدينة في ولاية المركزي في إيران، يسجلها المعهد الألماني للآثار موضعًا مأهولًا ووحدة إدارية. {cite:idai-gazetteer 2768410}
+## نظرة عامة
+تفرش هي مدينة في محافظة المركزي في إيران، وسجلها المعهد الألماني للآثار كمكان مأهول ووحدة إدارية. {cite:idai-gazetteer 2768410}
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2768410 باسم «Tafresh»، ويصنفه وحدة إدارية وموضعًا مأهولًا، وأصله في التسلسل الإداري ولاية المركزي «Markazī». ويورد من أسمائه «تفرش» بالفارسية و«Тафреш» بالروسية. ويربطه بالرقم 113636 في جيونيمز. {cite:idai-gazetteer 2768410}
+يدرج iDAI.gazetteer التابع للمعهد الألماني للآثار هذا المكان تحت رقم 2768410 بالاسم المفضل «تفريش»، ويصنف كوحدة إدارية ومكان مأهول؛ أما الوحدة الأم في التسلسل الهرمي فهي الوحدة الإدارية محافظة المركازي. ومن بين الأسماء التي يسجلها «تفرش» ⁦(بالفارسية)⁩ و«تفرش» ⁦(بالروسية)⁩. يربط المكان بأسماء الجغرافية رقم 113636. {cite:idai-gazetteer 2768410}

@@ -2,13 +2,14 @@
 id: concept/ajr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ajr.md}
 ---
 ## خلاصہ
-فقہاء کے نزدیک أجر کام کا عوض ہے، خواہ اللہ کی طرف سے ہو یا بندوں کی طرف سے، اگرچہ اللہ کی طرف سے اجر اس کا فضل ہے۔ یہ منفعت کے بدل کے معنی میں بھی آتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+فقہاء کے لیے، AJR کام پر غور کرنا ہے، چاہے وہ خدا کی طرف سے ہو یا انسانوں سے، چاہے الہی انعام برکت ہی کیوں نہ ہو۔ یہ لفظ کسی جائیداد کے استعمال کی قیمت کی طرف بھی اشارہ کرتا ہے، مثلا گھر کے لیے یا گاڑی کی نقل و حمل کے لیے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
 
 ## قرآنی استعمال
-قرآن مجید نے دودھ پلانے والی عورت کو دیے جانے والے معاوضے کو أجر کہا ہے، اور عورت کے مہر کو بھی أجر کہا گیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+قرآن دودھ پلانے والی عورت کو دی جانے والی اجر اور عورت کو شادی کے تحفے کی طرف اشارہ کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
 
-## مواطن
-کام اور منفعت کے أجر کے مسائل فقہاء إجارہ کے ابواب میں ذکر کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+## قانونی ماہرین اس مسئلے کو حل کرتے ہیں
+وکلاء جائیداد کے انشورنس کے مقدمات یا لیز کے تحت کام کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}

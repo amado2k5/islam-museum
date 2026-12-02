@@ -2,15 +2,15 @@
 id: concept/asabi-al-sufr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asabi-al-sufr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asabi-al-sufr.md}
 ---
 
 ## Doğa ve Seçim
-Şekli palmiye benzer, sarı ve beyazla soluk, katı ve az tatlılık içerir, biraz sarı ve tozlu ama beyazlığı olmayan {cite:canon-ibn-sina-print-v1 p.361} vardır. Kenarı zerdeçal olarak açıklanır {cite:canon-ibn-sina-print-v1 p.361}.
+İbn Sina, onu sert, yumruk şeklinde, sarı ve beyaz benekli ve hafif tatlı olarak tanımlar. Beyaz beneksiz, sarımsı gri bir tiple karakterizedir. {cite:canon-ibn-sina-print-v1 p.361}. Kenar kısmı zerdeçalla işaretlenmiştir. {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Mizaç ve Davranışlar
-Sıcak, kuru, saniyede (yaklaşık {cite:canon-ibn-sina-print-v1 p.361}.
+Mesajın Foktik sınıflandırmasında ise neredeyse ikinci dereceden sıcak ve kurudur {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Üyelerin Faydaları
-Çok şiddetli merak {cite:canon-ibn-sina-print-v1 p.361} çözücüdür. Eklem aletlerinde: sinir organlarına ve onların rahatsızlıklarına fayda sağlama özelliklerine sahiptir {cite:canon-ibn-sina-print-v1 p.361}. Baş organlarda: özellikle delilik için faydalıdır {cite:canon-ibn-sina-print-v1 p.361}.
+İbn Sina, ona çok yoğun karışımları dağıtma yeteneği atfetmiştir {cite:canon-ibn-sina-print-v1 p.361}. 'Eklemler' başlığı altında, mesajda özellikle sinir organları ve durumları için faydalı olduğu belirtiliyor {cite:canon-ibn-sina-print-v1 p.361}. Başlık altında, mesaj bunu delilik olarak adlandırılan duruma karşı özellikle faydalı olarak tanımlar. {cite:canon-ibn-sina-print-v1 p.361}.

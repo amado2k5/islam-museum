@@ -1,11 +1,12 @@
 ---
 id: event/shams-al-din-disappears-645
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/shams-al-din-disappears-645.md}
 ---
 ## موجز
-سنة ٦٤٥هـ/١٢٤٧م اختفى [[person/shams-tabrizi|شمس الدين التبريزي]] في إحدى ليالي [[place/konya|قونية]] إلى الأبد. {cite:britannica-rumi}
+في إحدى الليالي عام 645/1247، اختفى شمس الدين من تبريز إلى الأبد في قونية. {cite:britannica-rumi}
 
-## ما ثبت بعد
-أثبت البحثُ في القرن العشرين أن شمساً قُتل حقاً، وليس ذلك بمعزل عن علم أبناء جلال الدين، الذين دفنوه على عجل قرب بئر لا تزال قائمة بقونية؛ وحوّلت هذه التجربة من الحب والشوق والفقد جلالَ الدين شاعراً، فنظم الغزليات والرباعيات وأدرج اسم شمس مكان تخلّصه في أكثر قصائده، فصار الديوان معروفاً بديوان شمس. {cite:britannica-rumi}
+## ما نثبته في النهاية
+أكدت الأبحاث التي أجريت في القرن العشرين أن شمس قد اغتيل بالفعل — وليس دون علم أبناء الرومي الذين سارعوا لدفنه قرب بئر لا يزال قائما في قونية. هذه التجربة من الحب والرغبة والفقدان حولت جلال الدين إلى شاعر: ألف غزلات ورباعيات ووقع معظم قصائده الغنائية باسم شمس بدلا من اسمه الخاص، مما جعل المجموعة تعرف باسم ديوان شمس. {cite:britannica-rumi}

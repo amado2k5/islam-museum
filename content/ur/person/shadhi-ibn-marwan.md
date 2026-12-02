@@ -2,12 +2,13 @@
 id: person/shadhi-ibn-marwan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/shadhi-ibn-marwan.md}
 ---
-## خلاصہ
-شاذی بن مروان [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]] کے دادا تھے۔ وہ دوین سے تھے، جو آذربائیجان کے آخری علاقے میں ہے، اور کرد روادیہ قبیلے کی بطنِ ہذبانیہ سے تھے۔ {cite:wafayat-ayan p. 140}
+## جائزہ
+شادی بن مروان، دادا [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]]. وہ داوین سے آئے تھے، جو آذربائیجان کے علاقے کے آخر میں واقع ہے، اور حکریہ شاخ کے راوادی کردوں میں سے ایک تھے {cite:wafayat-ayan p. 140}.
 
-## خاندان
-وہ اپنے دو بیٹوں شیرکوہ اور ایوب کو بغداد لے گئے، پھر تکریت میں اترے اور وہیں فوت ہوئے، اور ان کی قبر پر شہر کے اندر ایک گنبد ہے۔ {cite:wafayat-ayan p. 140}
+## ان کا خاندان
+اس نے اپنے دو بیٹوں، شرکو اور ایوب، کو بغداد لے گیا۔ پھر وہ تکریت میں آباد ہوئے، جہاں وہ فوت ہوا، اور شہر کے اندر اس کی قبر کے اوپر ایک گنبد ہے {cite:wafayat-ayan p. 140}.
 
-ابن خلکان کہتے ہیں کہ انہوں نے ان کے نسب کا بہت کھوج لگایا، لیکن شاذی کا کوئی اور باپ کسی نے نہیں بتایا۔ انہوں نے حرشی کی ترتیب دی ہوئی ایک ایسی فہرست کا ذکر کیا جو انہیں عدنان تک پہنچاتی ہے، تو اسے انہوں نے گھڑی ہوئی بات قرار دیا۔ {cite:wafayat-ayan p. 140}
+ابن خلکان کہتے ہیں کہ انہوں نے ان کی نسل کو وسیع پیمانے پر تلاش کیا اور کوئی ایسا شخص نہیں پایا جس نے الرضاحی کو دوسرا والد دیا۔ انہوں نے الہراشی کی طرف سے منسوب نسلوں کا حوالہ دیا جو انہیں عدنان سے جوڑتی تھیں اور انہیں من گھڑت سمجھتے ہیں {cite:wafayat-ayan p. 140}.

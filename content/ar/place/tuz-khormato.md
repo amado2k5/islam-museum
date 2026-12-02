@@ -1,11 +1,12 @@
 ---
 id: place/tuz-khormato
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/tuz-khormato.md}
 ---
-## موجز
-طوز خورماتو مدينة في العراق. ولم يرد لها مدخل في المجلدين الأول والثاني من معجم البلدان لياقوت الحموي، فتقتصر هذه الصفحة على ما يسجله فهرس بليادس. {cite:pleiades 320150993}
+## نظرة عامة
+توز خورماتو هي مدينة في العراق. لم تظهر في أول مجلدين من كتاب يعقوب "مجمع البلدان"، لذا تحافظ هذه الصفحة على ما سجله سجل الثريا. {cite:pleiades 320150993}
 
 ## في فهرس بليادس
-يدرج فهرس بليادس المفتوح لمواضع العالم القديم هذا الموضع بعنوان «Ṭūz Khūrmātū» ورقمه 320150993، ويصنفه موضع عثور. ويسجل له اسمًا بصيغتي «Ṭūz Khūrmātū» و«طوز خورماتو» من 1700 م إلى 2100 م، وهي حد أعلى مفتوح للعصر الحديث. ويقول وصفه إنه موضع عُثر فيه على نقش مسماري. ويستند موقعه إلى مصدرين هما OpenStreetMap وبيانات CIGS. {cite:pleiades 320150993}
+يدرج الثريا، المخطط المفتوح للأماكن القديمة، هذا المكان تحت عنوان «طوز خورماتو» ⁦(الثريا رقم 320150993)⁩، ويصنف كمكان للعثور. يسجل اسما واحدا بأشكال «طوز خورماتو» و«طوز خورماتو» من 1700 إلى 2100 ميلادي، وهو حد علوي مفتوح للفترة الحديثة. وصفه يقول فقط إن هذا هو مكان العثور على نقش مسماري. موقعه يستند إلى مصدرين، وهما OpenStreetMap وبيانات CIGS. {cite:pleiades 320150993}

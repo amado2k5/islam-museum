@@ -1,11 +1,12 @@
 ---
 id: event/jahiz-zayyat-fall-233
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/jahiz-zayyat-fall-233.md}
 ---
-## موجز
-اتصل الجاحظ في بغداد بالوزير محمد بن عبد الملك الزيات، فلما سقط ابن الزيات سنة ٢٣٣هـ/٨٤٧م كاد سقوطه يهوي بالرجلين جميعاً {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## نظرة عامة
+في بغداد، اقترب الجاهز من الوزير محمد بن عبد الملك الزيادة؛ وعندما سقط الزيادة من مكانته في 233/847، يقال إن هذا الحدث كان له عواقب قاتلة تقريبا على الرجلين {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
 
-## أصحابه بعد الزيات
-لزم الجاحظ بعد سقوط ابن الزيات قاضي القضاة أحمد بن أبي دؤاد ⁦(ت ٢٤٠هـ/٨٥٤م)⁩ وابنه محمد ⁦(ت ٢٣٩هـ/٨٥٣م)⁩، ثم الفتح بن خاقان ⁦(ت ٢٤٧هـ/٨٦١م)⁩، مع احتفاظه باستقلال واسع، ولم يكن قط من رجال البلاط {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## رعاته بعد الزيادات
+بعد فضيحة الزيادة، وضع الجاهز نفسه تحت حماية القاضي الرئيسي أحمد بن أبي عاد ⁦(توفي 240/854)⁩، وابنه محمد ⁦(توفي 239/853)⁩، قبل أن يلتحق بالفتح بن خاكان ⁦(توفي 247/861)⁩، مع الحفاظ على استقلاله الكبير؛ لم يكن أبدا من البلاط {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

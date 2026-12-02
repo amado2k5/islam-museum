@@ -2,13 +2,14 @@
 id: event/ibn-khaldun-court-tunis-1352
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-khaldun-court-tunis-1352.md}
 ---
-## خلاصہ
-1352ء کے لگ بھگ، تقریباً بیس برس کی عمر میں، [[person/ibn-khaldun|ابن خلدون]] کو [[place/tunis|تیونس]] کے دربار میں منصب ملا۔ {cite:britannica-ibn-khaldun}
+## جائزہ
+تقریبا 1352 میں، تقریبا بیس سال بعد، [[person/ibn-khaldun|ابن خلدون]] انہوں نے عدالت میں عہدہ حاصل کیا [[place/tunis|تیونس]]. {cite:britannica-ibn-khaldun}
 
-## سفر
-تین برس بعد وہ فاس میں مرینی سلطان کے کاتب ہو گئے۔ تقریباً دو برس بعد بغاوت میں شریک ہونے کے شبے میں انھیں قید ہوئی، اور قریباً دو برس کی قید کے بعد رہائی ملی۔ {cite:britannica-ibn-khaldun}
+## راستہ
+تین سال بعد، وہ فاس میں مرینید سلطان کے سیکرٹری بن گئے۔ تقریبا دو سال بعد، انہیں بغاوت میں شامل ہونے کے شبہ میں قید کر دیا گیا اور تقریبا دو سال بعد رہا کر دیا گیا۔ {cite:britannica-ibn-khaldun}
 
-## اہمیت
-یہ برس دربار کی خدمت کا آغاز تھے، جس میں وہ تیونس، فاس، غرناطہ، تلمسان اور بجایہ کے درمیان گھومتے رہے، ایسے دور میں جب سلطنتیں تیزی سے بنتی اور بکھرتی تھیں۔ {cite:britannica-ibn-khaldun}
+## یہ کیوں اہم ہے
+یہ سال ان کی خدمات کے آغاز تھے، جن میں کئی درباریں تیزی سے تیونس، فاس، گرانتا، تلمسان اور بجائیہ کے درمیان منتقل ہو گئیں، اس وقت جب سلطنتیں ابھر رہی تھیں اور ختم ہو رہی تھیں۔ {cite:britannica-ibn-khaldun}

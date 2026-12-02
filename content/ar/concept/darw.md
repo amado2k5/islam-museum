@@ -1,19 +1,21 @@
 ---
 id: concept/darw
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/darw.md}
 ---
 ## الماهية
-الضرو معروف، ورب الضرو، وهو صمغه، يجلب إلى مكة، ويسمى بهذا الاسم {cite:canon-ibn-sina-print-v1 p.721}
+الدرو معروف، وذهب الدرو إلى مكة ويطلق عليه هذا الاسم {cite:canon-ibn-sina-print-v1 p.721}
 
 ## الطبع
-حار في الثالثة رطب في الأولى {cite:canon-ibn-sina-print-v1 p.721}
+حار إلى الدرجة الثالثة ورطب حتى الدرجة الأولى {cite:canon-ibn-sina-print-v1 p.721}
 
 ## الأفعال والخواص
-جلاء محلل جذاب من عمق البدن، وصمغه صمغ في شجرة الكمكام، وهو كاللأذن في القوة، طيب يدخل في طيب النساء بحلب، كما طبعت الكلمة ولا تفسر هنا {cite:canon-ibn-sina-print-v1 p.721}
+تطهر، ذوب، وسحب من أعماق الجسد؛ صمغها هو صمغ من شجرة الكمكام، مثل اللذان في القوة، ورائحته تدخل، تدخل رائحة النساء بالحلب، كما أن الكلمة مطبوعة هنا ولا تشرح {cite:canon-ibn-sina-print-v1 p.721}
 
 ## أعضاء الرأس
-رب الضرو نافع جدا لسيلان الرطوبة من الفم وقروحه {cite:canon-ibn-sina-print-v1 p.721}
+رب الدرو مفيد جدا لتصريف الرطوبة من الفم وقرحه {cite:canon-ibn-sina-print-v1 p.721}
 
 ## أعضاء النفض
-فيه قوة عاقلة للبطن {cite:canon-ibn-sina-print-v1 p.721}
+هناك قوة في داخلها تربط البطن {cite:canon-ibn-sina-print-v1 p.721}

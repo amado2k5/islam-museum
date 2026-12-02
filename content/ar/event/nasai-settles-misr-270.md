@@ -1,11 +1,12 @@
 ---
 id: event/nasai-settles-misr-270
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/nasai-settles-misr-270.md}
 ---
 ## موجز
-سكن النسائي مصر بعد رحلاته، وكان ينزل بزقاق القناديل، فأخذ عنه الناس وانتشرت بها تصانيفه {cite:tarikh-islam-dhahabi p. 106} {cite:wafayat-ayan i p. 26}.
+بعد رحلاته، استقر النسائي في مصر حيث أقام في زقاق القنادل. هناك نقل تعاليمه وانتشرت أعماله {cite:tarikh-islam-dhahabi p. 106} {cite:wafayat-ayan i p. 26}.
 
-## بمصر
-وصف محمد بن المظفر الحافظ اجتهاده في العبادة بالليل والنهار، وخروجه إلى الغزو مع أمير مصر، وإقامته السنن المأثورة في فداء المسلمين، واحترازه عن مجالس السلطان {cite:tarikh-islam-dhahabi p. 108-109}؛ وقال الدارقطني: كان أفقه مشايخ مصر في عصره وأعلمهم بالحديث والرجال {cite:tarikh-islam-dhahabi p. 109}.
+## في مصر
+يصف محمد بن المظفر تفانيه الدائم للعبادة ليلا ونهارا، ومشاركته في الحملات العسكرية إلى جانب أمير مصر، واحترامه للممارسات التقليدية المتعلقة بفدية الأسرى المسلمين، بالإضافة إلى كراهيته لاجتماعات السلطان {cite:tarikh-islam-dhahabi p. 108-109}. اعتبره الدراقتني أكثر الشيوخ المصريين علما في عصره في الفقه والحديث وعلم الرواة {cite:tarikh-islam-dhahabi p. 109}.

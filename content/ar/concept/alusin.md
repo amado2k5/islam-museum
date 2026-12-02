@@ -1,14 +1,16 @@
 ---
 id: concept/alusin
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/alusin.md}
 ---
 
 ## الماهية والاختيار
-حشيشة تشبه الترمس، فسُمّيت لذلك ترمساً {cite:canon-ibn-sina-print-v1 p.376}. وتُعرف في بلادنا باسم ألوسن، وكانت تُعرف قديماً في بلاد الشام باسم حشيشة اللجأة، كما يُفيده هامش المحقق {cite:canon-ibn-sina-print-v1 p.376}.
+عشبة تشبه اللوبين ⁦(المصطلح)⁩، ومن هنا جاء اسم المصطلح {cite:canon-ibn-sina-print-v1 p.376}. تشير ملاحظة المحرر إلى أنه في بلده يعرف باسم ألوسين، وأنه كان يعرف سابقا في سوريا باسم عشبة اللاجة {cite:canon-ibn-sina-print-v1 p.376}.
 
 ## الطبع والأفعال
-حارة يابسة في الأولى {cite:canon-ibn-sina-print-v1 p.376}. تجفّف باعتدال وتجلو {cite:canon-ibn-sina-print-v1 p.376}.
+دافئ وجاف حتى الدرجة الأولى {cite:canon-ibn-sina-print-v1 p.376}. يجف بشكل معتدل وينظف {cite:canon-ibn-sina-print-v1 p.376}.
 
-## المنافع بحسب الأعضاء
-في الزينة: تنفع من الكلف، وتحلّل ذلك كله منه باعتدال {cite:canon-ibn-sina-print-v1 p.376}. في السموم: قال جالينوس إنه نافع بالخاصة من عضّة الكلب الكَلِب، وقد أبرأ جماعة، ولذلك يُسمّى باليونانية آلوسن {cite:canon-ibn-sina-print-v1 p.376}.
+## الاستخدامات حسب الأعضاء
+الجمال: يقال إنه مفيد ضد النمش، وكل ذلك يزيل بحركة معتدلة {cite:canon-ibn-sina-print-v1 p.376}. السموم: قال جالين إنه مفيد بشكل خاص ضد عضة كلب مسعور ونسب عدة علاجات له؛ لهذا السبب يسمى ألوسين في اليونانية {cite:canon-ibn-sina-print-v1 p.376}.

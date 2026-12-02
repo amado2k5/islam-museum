@@ -1,18 +1,13 @@
 ---
 id: person/akbar-shah-husaini
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/zebrowski-deccani-painting-1983 scan pp. 174, 186"
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/akbar-shah-husaini.md}
 ---
 ## موجز
-أكبر شاه حسيني ابن الشيخ [[person/shah-raju|شاه راجو]]، يصفه مارك زبروفسكي بأنه شاعر صوفي، شغوف بدراسة الفلسفة والأدب الهندوسيين، وصديق حميم للسلطان [[person/abul-hasan-qutb-shah|أبي الحسن]]. وقد ترجم كتبًا هندوسية إلى الفارسية، وكتب رسائل بالسنسكريتية ولغات هندية أخرى. {cite:zebrowski-deccani-painting-1983 p. 186}
+أكبر شاه حسيني، ابن القديس [[person/shah-raju|شاه راجو]]، وصفه مارك زيبروفسكي بأنه شاعر صوفي وطالب شغوف للفلسفة والأدب الهندوسي وصديق مقرب للسلطان [[person/abul-hasan-qutb-shah|أبو الحسن]]. ترجم كتبا هندوسية إلى الفارسية وكتب رسائل بالسنسكريتية ولغات هندية أخرى. {cite:zebrowski-deccani-painting-1983 p. 186}
 
-## في عهد أبي الحسن
-يرى المؤلف أن ما شهده عهد أبي الحسن من صعود نفوذ الهندوس — وزارة البرهمي التيلوگي مادنا، وإصدار الفرمانات بالفارسية مع ترجمة تيلوگية — قد يعكس الأثر التوفيقي لأكبر شاه حسيني؛ وهذا تقدير المؤلف. {cite:zebrowski-deccani-painting-1983 p. 186} وبقيت له صورتان، منها «أكبر شاه حسيني يقرأ كتاب أدعية» بتوقيع رحيم خان. {cite:zebrowski-deccani-painting-1983 p. 174} {cite:zebrowski-deccani-painting-1983 p. 186}
+## تحت حكم أبو الحسن
+يقترح المؤلف أن صعود النفوذ الهندوسي تحت قيادة أبو الحسن — وزارة البراهمية التيلجو مادانا وإصدار الفرمانز بالفارسية مع ترجمة التيلجو — قد يعكس التأثير المسكوني لأكبر شاه حسيني؛ هذا هو تقييم المؤلف. {cite:zebrowski-deccani-painting-1983 p. 186} لا تزال صورتان له، من بينهما أكبر شاه حسيني يقرأ كتاب صلوات، موقعة من رحيم خان. {cite:zebrowski-deccani-painting-1983 p. 174} {cite:zebrowski-deccani-painting-1983 p. 186}

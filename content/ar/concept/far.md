@@ -1,17 +1,19 @@
 ---
 id: concept/far
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/far.md}
 ---
 
 ## الزينة
-دمه يقطع الثآليل، وزبل الفأر على داء الثعلب نافع وخصوصا لطخا بالعسل وخصوصا المحرق {cite:canon-ibn-sina-print-v1 p.635}
+دمها يقطع الثآليل، وروث الفئران على الثعلبة البقعائية مفيد، خاصة إذا تم دهنها بالعسل وخاصة عند الحروق {cite:canon-ibn-sina-print-v1 p.635}
 
 ## أعضاء الرأس
-ذكر أنه إذا شوي وجفف وأطعم الصبي انقطع سيلان اللعاب من فمه {cite:canon-ibn-sina-print-v1 p.635}
+يقال إنه يحمل الشوى والتجفيف ويعطى للطفل ليأكله، ويوقف ذلك تساقط اللعاب من فمه {cite:canon-ibn-sina-print-v1 p.635}
 
 ## أعضاء النفض
-ذكر أن زبل الفأر إذا شرب بالكندر وأونو مالي فتت الحصاة، وإن حمل شيافه أطلق بطن الصبي، وإذا طبخ بالماء وقعد فيه من به عسر البول نفع {cite:canon-ibn-sina-print-v1 p.635}
+يقال إن روث الفئران المشروب باللبان والعسل الخمري يكسر الحجر، وأن تحاميلها تخفف أمعاء الطفل، وأن الطهي في الماء والجلوس فيه من يواجه صعوبة في التبول تستفيد {cite:canon-ibn-sina-print-v1 p.635}
 
 ## السموم
-اتفق الناس أنه إذا شق ووضع على لدغ العقرب نفع {cite:canon-ibn-sina-print-v1 p.635}
+اتفق الناس على أن الانقسام ووضعه على لسعة العقرب يستفيد {cite:canon-ibn-sina-print-v1 p.635}

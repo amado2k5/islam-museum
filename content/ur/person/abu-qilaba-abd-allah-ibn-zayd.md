@@ -2,13 +2,14 @@
 id: person/abu-qilaba-abd-allah-ibn-zayd
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-qilaba-abd-allah-ibn-zayd.md}
 ---
-## خلاصہ
-ابو قلابہ عبد اللہ بن زید بن عمرو جرمی ازدی، تابعین کے فقہاء میں سے، جن کا ذکر «طبقات الفقہاء» میں ہے۔ وہ شام میں 106 یا 107ھ میں فوت ہوئے۔ {cite:tabaqat-fuqaha-abbas-1981 p.47}
+## جائزہ
+ابو قبلہ عبداللہ بن زید بن عمر الجرمی الازدی، جو "طبقہ الفقہہ" سیکشن میں ذکر کیے گئے خلیفاء میں فقہاء میں سے ایک تھے۔ وہ شام میں سال 106 یا 107 ہجری میں وفات پا گئے۔ {cite:tabaqat-fuqaha-abbas-1981 p.47}
 
-## ان سے منسوب اقوال
-شیرازی مسلم بن یسار کا قول نقل کرتے ہیں: «اگر ابو قلابہ عجم سے ہوتے تو موبذ الموبذان ہوتے۔» اور وہ بیان کرتے ہیں کہ وہ عمر بن عبد العزیز کے پاس حاضر ہوئے، جب انہوں نے ان سے قسامہ کے بارے میں پوچھا۔ {cite:tabaqat-fuqaha-abbas-1981 p.47}
+## ان کے بارے میں کیا رپورٹ کیا گیا
+الشیرازی نے مسلم ابن یاسر کا قول نقل کیا ہے: "اگر ابو القبلہ عرب نہ ہوتا تو وہ مجوس سرداروں کا سردار ہوتا۔" وہ یہ بھی بیان کرتا ہے کہ ابو قلابہ عمر بن عبدالعزیز سے ملنے جاتا اور قصمہ کے بارے میں پوچھتا۔ {cite:tabaqat-fuqaha-abbas-1981 p.47}
 
-## تاریخِ وفات
-تاریخ میں اختلاف ہے، کیونکہ ماخذ دو ممکنہ سال ⁦(106 یا 107ھ)⁩ ذکر کرتا ہے، اس لیے اسے کم اعتماد کے درجے میں درج کیا گیا ہے۔ اس کے لیے اضافی ماخذ درکار ہے۔
+## وفات کی تاریخ
+تاریخ متنازع ہے: ماخذ دو ممکنہ سال، 106 یا 107 ہجری بتاتا ہے، اس لیے یہ یہاں کم اعتماد کے ساتھ درج ہے۔ ایک اضافی ماخذ کی ضرورت ہے۔

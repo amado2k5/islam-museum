@@ -2,12 +2,12 @@
 id: concept/asma-al-muqaddim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-muqaddim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asma-al-muqaddim.md}
 ---
 
 ## Özet
-El-Mukaddim: Hikmetiyle her şeyi, eylemi ve mevkiden önce gelen kişidir. Ebu Hureyre'nin Tirmidi'deki hadislerinde {cite:jami-al-tirmidhi} bahsedilen Allah'ın En Güzel İsimleri listesinde 71. isimdir; İbn Kayyim el-Cevziyyah bu isimleri açıklamak için Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı kitabında bir bölüm ayırmıştır.
+Sunan: Aklimetiyle tüm iradelerinde, eylemlerinde ve görevlerinde önde olan kişi. Bu, Ebu Hureyre'nin Tirmizi'deki hadislerinde bahsedilen Allah'ın en güzel isimleri listesinde yetmiş birinci addır {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, Celal-Afham'da bu isimleri açıklamak için bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.

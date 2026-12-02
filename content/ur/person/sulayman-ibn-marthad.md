@@ -2,11 +2,13 @@
 id: person/sulayman-ibn-marthad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sulayman-ibn-marthad.md}
 ---
-## خلاصہ
-سلیمان بن مرثد، بنو سعد بن مالک بن صبیعہ بن قیس بن ثعلبہ بن عکابہ کے مرائد میں سے تھے، جو ربیعہ کی شاخ ہے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+سلیمان ابن مرساد، جو بنی سعد بن ملک بن صبیہ بن قیص بن ثلبہ بن عکابہ سے ہیں، ربیعہ کمیونٹی سے تعلق رکھتے ہیں {cite:futuh-buldan-maarif-1407}.
 
-وہ خراسان پر ابن خازم کے ساتھ صلح کے معاہدے میں شامل تھے، اور دونوں نے فیصلہ ابن الزبیر کے حوالے کیا تھا۔ جب ابن الزبیر نے انہیں خراسان کا والی بنایا تو انہوں نے قبول کرنے سے انکار کیا، اور کہا کہ ابن الزبیر خلیفہ نہیں بلکہ بیت اللہ کی پناہ لینے والے ایک شخص ہیں۔ {cite:futuh-buldan-maarif-1407}
+## خراسان
+انہوں نے خراسان کے حوالے سے ابن خاظم کے ساتھ سلیم کے معاہدے کی مخالفت کی، اور انہوں نے اس معاملے کو ابن الزبیر کے فیصلے کے حوالے کرنے پر اتفاق کیا۔ جب ابن الزبیر نے انہیں خراسان کا گورنر مقرر کیا تو انہوں نے اسے قبول کرنے سے انکار کر دیا، یہ کہتے ہوئے کہ ابن الزبیر خلیفہ نہیں بلکہ ایک ایسا شخص ہے جس نے مقدس گھر میں پناہ لی {cite:futuh-buldan-maarif-1407}.
 
-ابن خازم نے چھ ہزار کے ساتھ ان سے جنگ کی، جبکہ سلیمان کے ساتھ پندرہ ہزار تھے اور ان کا شعار «یا نصر اقترب» تھا۔ انہیں قیس بن عاصم سلمی نے قتل کیا اور ان کا سر کاٹ لیا۔ {cite:futuh-buldan-maarif-1407}
+ابن خاظم نے چھ ہزار سپاہیوں کے ساتھ اس سے لڑائی کی، جبکہ سلیمان کے پاس پندرہ ہزار تھے، اور اس کا نعرہ تھا "اے نصر، اس کے قریب آؤ۔" قیس بن عاصم السلامی نے اسے قتل کر کے سر قلم کر دیا {cite:futuh-buldan-maarif-1407}.

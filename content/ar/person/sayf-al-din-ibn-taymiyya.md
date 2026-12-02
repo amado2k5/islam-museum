@@ -1,11 +1,12 @@
 ---
 id: person/sayf-al-din-ibn-taymiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sayf-al-din-ibn-taymiyya.md}
 ---
-## موجز
-سيف الدين ابن تيمية، خطيب حران وابن خطيبها الفخر؛ سمع بها من والده فخر الدين وعبد القادر الرهاوي وغيرهما، ورحل إلى بغداد فسمع من ابن سكينة وابن طبرزد وغيرهما، وأخذ الفقه عن غلام ابن المني. {cite:shadharat-dhahab p. 205}
+## نظرة عامة
+سيف الدين بن تيمية، خطيب حران وابن خطيبها الفخر؛ سمع هناك من والده فخر الدين، ومن عبد القادر الرحاوي وآخرين، وسافر إلى بغداد حيث سمع ابن سكينة، وابن تبرزاد وآخرين، وأخذ فقه من غلام بن الموني. {cite:shadharat-dhahab p. 205}
 
-## مجلسه
-رجع إلى حران وقام مقام أبيه بعد وفاته فكان يخطب ويعظ ويدرس ويلقي التفسير في الجامع على الكرسي؛ قال ابن حمدان: كان خطيباً نصيحاً رئيساً ثابتاً رزين العقل، وله تصنيف الزوائد على تفسير الوالد وإهداء القرب إلى ساكني الترب. {cite:shadharat-dhahab p. 205}
+## كرسيه
+عاد إلى حران وحل محل والده بعد وفاته — كان يعظ ويشجع ويعلم ويعطي التفسير من كرسي المسجد الجماعي؛ قال ابن حمدان إنه خطيب المستشار، رئيسا، حازم ومتزن. تشمل أعماله الزوايد التي تكمل تفسر والده و"إضاءة القرب إلا سكني الطرب". {cite:shadharat-dhahab p. 205}

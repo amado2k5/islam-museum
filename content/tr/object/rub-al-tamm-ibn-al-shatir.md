@@ -2,11 +2,11 @@
 id: object/rub-al-tamm-ibn-al-shatir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/rub-al-tamm-ibn-al-shatir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/object/rub-al-tamm-ibn-al-shatir.md}
 ---
-## Özet
-İbn el-Şatir [[person/ibn-al-shatir|el-Mikati tarafından Şam]]'da kurulan bir alet [[place/damascus|. Her sergide astronomik aletlerin tüm astronomik işlevler için yetersiz olduğunu ve bu eserlerin çoğunda kusurlar bulunduğunu buldu. {cite:kashf-zunun-furqan p.570-571}]]
+## Genel Bakış
+Makine yapımı [[person/ibn-al-shatir|İbn el-Şatir]], namaz saatlerinden sorumlu kişi (belirtilmiş), içinde [[place/damascus|Şam]]. Astronomik aletlerin herhangi bir enlemde tüm astronomik işlemlere izin vermediği ve bu hatanın hizmet ettikleri işlevlerin çoğuna sızdığı bulunmuştur. {cite:kashf-zunun-furqan p.570-571}
 
-## Amaç
-'Kaşf el-Zunun'a göre, tüm ufuklarda tüm eylemleri ortaya çıkarmak için 'mükemmel bir yer' belirledi; amaç kolaylığı ve açık kanıtla. {cite:kashf-zunun-furqan p.570-571}
+## Hedefi
+Bölge dedektörüne göre tüm işlemlerin tüm iklimlerde, kolay nişan alma ve net görüntü ile yapılabilmesini sağlayan "tam çeyrek" (bütünün yayı) oluşturuldu. {cite:kashf-zunun-furqan p.570-571}

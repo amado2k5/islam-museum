@@ -1,11 +1,12 @@
 ---
 id: concept/canon-preparing-the-humour-and-the-channels-before-evacuation
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-preparing-the-humour-and-the-channels-before-evacuation.md}
 ---
 ## موجز
-يوصي ابن سينا بأن يتقدم الإسهال والقيء تلطيف الخلط المراد استفراغه وتوسيع المجاري وفتحها فيريح ذلك البدن من التعب، وبأن تعويد الطبيعة اللين والإجابة بسهولة قبل الدواء القوي من التدابير المفلحة {cite:canon-ibn-sina-print-v1 p.277}.
+ينصح ابن سينا بأن يسبق التطهير والتقيؤ تخفيف العرق الذي يجب إخراجه وتوسيع وفتح القنوات، مما يمنع الجسم من التعب، ويعتبر أن الطبيعة المعتادة على الاستجابة السهلة والجاهزة قبل تناول دواء قوي من بين الإجراءات الناجحة {cite:canon-ibn-sina-print-v1 p.277}.
 
-## الإعداد
-يجب أن يتقدم قبل الإسهال والقيء بتلطيف الخلط الذي يريد استفراغه وتوسيع المجاري وفتحها، فإن ذلك يريح البدن من التعب. وتعويد الطبيعة لينا وإجابة إلى ما يراد من إسهال أو قيء بسهولة قبل استعمال الدواء القوي من إحدى التدابير المفلحة. والإسهال والقيء لأصحاب هزال المراق صعب متعب خطر {cite:canon-ibn-sina-print-v1 p.277}.
+## التحضير
+قبل التطهير والتقيؤ يجب تخفيف العرق المراد إخراجه وتوسيع وفتح القنوات، لأن ذلك يمنع الجسم من التعب. التعود على الطبيعة، قبل الدواء القوي، على النعومة والاستجابة السهلة للتطهير أو القيء المطلوب هو أحد الإجراءات الناجحة. التطهير والتقيؤ صعبان ومرهقان وخطيران للأشخاص الذين يعانون من هدر الوسواس {cite:canon-ibn-sina-print-v1 p.277}.

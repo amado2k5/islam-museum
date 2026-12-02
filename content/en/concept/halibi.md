@@ -1,19 +1,20 @@
 ---
 id: concept/halibi
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/halibi.md}
 ---
 
 ## Nature
-A plant called halibi because it has the property of curing swellings of the ureter, as a poultice or hung on the body; it is composed of powers, like the rose. {cite:canon-ibn-sina-print-v1 p.488}
+A plant called halibi because it has the property of treating ureter swelling, either as a poultice or applied to the body; it is composed of properties, like rose. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Temperament
-It has a cooling power together with some heat. {cite:canon-ibn-sina-print-v1 p.488}
+It has a cooling power associated with a certain amount of heat production. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Actions
-It dissolves, and has a cooling, expelling power. {cite:canon-ibn-sina-print-v1 p.488}
+It dissolves and has a refreshing and expelling power. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Uses by organ
-Swellings and pustules: the book says it cures the swelling arising in the ureter when hung on the body, let alone when applied as a poultice. {cite:canon-ibn-sina-print-v1 p.488}
+Swelling and pustules: the book claims it cures swelling that occurs in the ureter when it is hung on the body, and even more so when applied as a poultice. {cite:canon-ibn-sina-print-v1 p.488}
 

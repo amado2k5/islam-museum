@@ -1,16 +1,17 @@
 ---
 id: person/asim-ibn-bahdala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/asim-ibn-bahdala.md}
 ---
-## موجز
-عاصم بن بهدلة، يُكنّى أبا بكر، وهو ابن أبي النجود، مولى بني جذيمة بن مالك بن نصر بن قعين. {cite:fihrist-ibn-al-nadim p.74}
+## نظرة عامة
+عاصم بن بهدالة، كونية أبو بكر، المعروف باسم ابن أبي النجود، زميل بني الجوديمة بن مالك بن نصر بن القيين. {cite:fihrist-ibn-al-nadim p.74}
 
-## عند ابن النديم
-عدّه ابن النديم في الطبقة الثالثة من الكوفيين بعد يحيى بن وثاب، وذكر أنه مات سنة 128هـ. وقرأ على أبي عبد الرحمن السلمي وزر بن حبيش. {cite:fihrist-ibn-al-nadim p.74}
+## في ابن النديم
+يعتبره ابن النديم من الدرجة الثالثة من الكوفان بعد يحيى بن وثاب، ويقول إنه توفي عام 128 ه. قرأ مع أبو عبد الرحمن السلامي وزر بن حبيش. {cite:fihrist-ibn-al-nadim p.74}
 
-روى عنه أبو بكر بن عياش، وحفص بن سليمان البزاز. وتذكر الرواية أن القراءة التي أخذها عن عاصم ترتفع إلى علي بن أبي طالب برواية أبي عبد الرحمن السلمي. {cite:fihrist-ibn-al-nadim p.74}
+روا عنه أبو بكر بن عيش وحفص بن سليمان البازاز. يقول الرواية إن القراءة التي أخذها من عاصم تعود إلى علي بن أبي طالب من خلال رواية أبو عبد الرحمن السلمي. {cite:fihrist-ibn-al-nadim p.74}
 
 ## ملاحظات
-- النص الأصلي يخلط تاريخ وفاة أبي بكر بن عياش ⁦(193هـ)⁩ بسياق وفاة عاصم؛ لم أثبته. يحتاج إلى مصدر إضافي.
+- يمزج المصدر تاريخ وفاة أبو بكر بن أيش ⁦(193 ه)⁩ مع سياق وفاة عاصم؛ لم يسجل هذا هنا، ويحتاج إلى مصدر إضافي.

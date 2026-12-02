@@ -1,11 +1,12 @@
 ---
 id: event/daraqutni-muqri-al-balad-384
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/daraqutni-muqri-al-balad-384.md}
 ---
 ## موجز
-برع الدارقطني في القراءات وتصدر في آخر أيامه للإقراء {cite:tarikh-islam-dhahabi p.104}؛ وقال: كنت أنا والكتاني نسمع الحديث، فكانوا يقولون: يخرج الكتاني محدث البلد ويخرج الدارقطني مقرئ البلد، فخرجت أنا محدثاً والكتاني مقرئاً {cite:muntazam-ibn-al-jawzi j.7 p.184}.
+تفوق الدراقوتني في القرعة وفي أيامه الأخيرة تصدر القراءة العامة للقرآن {cite:tarikh-islam-dhahabi p.104}. قال: كنا أنا والكتاني نسمع الأحاديث معا، والناس يقولون 'الكتاني سيخرج محدثات المدينة، والدرقتني هو مقرا' — وأنا خرجت المحدثين والكتاني المقاري. {cite:muntazam-ibn-al-jawzi j.7 p.184}.
 
-## أمير المؤمنين في الحديث
-قال القاضي أبو الطيب الطبري: الدارقطني أمير المؤمنين في الحديث؛ وقال الخطيب: كان فريد دهره وقريع عصره ونسيج وحده وإمام وقته، انتهى إليه علم الأثر والمعرفة بعلل الحديث وأسماء الرجال مع الصدق والثقة وصحة الاعتقاد {cite:tarikh-islam-dhahabi pp.102-103}.
+## قائد المؤمنين في الحديث
+وقد وصفه القاضي أبو الطيب الطبري بأنه قائد المؤمنين في الأحاديث؛ وقال الخطيب إنه الوحيد في عصره والإمام في عصره، الذي انتهت إليه علم الروايات المنقولة وعيوب الحديث وأسماء رجاله، بالصدق والموثوقية والاعتقاد السليم {cite:tarikh-islam-dhahabi pp.102-103}.

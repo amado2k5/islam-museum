@@ -1,13 +1,14 @@
 ---
 id: person/yusuf-ibn-ali-al-hudhali
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yusuf-ibn-ali-al-hudhali.md}
 ---
-## موجز
+## نظرة عامة
 
-أبو القاسم يوسف بن علي بن جبارة الهذلي، رحل من المغرب إلى المشرق وطاف البلاد. توفي سنة 465هـ. {cite:nashr-dahman-damascus-1345-v1 p. 45}
+سافر أبو القاسم يوسف بن علي بن جبراءة الهدالي من المغرب إلى الشرق وزار أراضيها. توفي في عام 465 ه. {cite:nashr-dahman-damascus-1345-v1 p. 45}
 
-## كتاب الكامل
+## الكامل
 
-يذكر ابن الجزري أنه روى عن أئمة القراءة حتى انتهى إلى ما وراء النهر، وقرأ بغزنة وغيرها، وألّف «الكامل» جمع فيه خمسين قراءة عن الأئمة وألفاً وأربعمائة وتسعاً وخمسين رواية وطريقاً، وينقل عنه قوله إن جملة من لقيهم في هذا العلم ثلاثمائة وخمسة وستون شيخاً من آخر المغرب إلى باب فرغانة. {cite:nashr-dahman-damascus-1345-v1 p. 44} {cite:nashr-dahman-damascus-1345-v1 p. 45}
+يقول ابن الجزاري إنه أخذ من أساتذة القراءات حتى شرق النكسية، وقرأ في غزنة وأماكن أخرى، وكتب كتاب الكامل، جامعا خمسين قراءة من الأئمة مع ألف وأربعمائة وتسعة وخمسين ريوة وخطوط نقل؛ وينقل عن الهدلي أن من التقى بهم في هذا العلم كانوا ثلاثمائة وخمسة وستين معلما من المغرب البعيد حتى بوابة فرغانة. {cite:nashr-dahman-damascus-1345-v1 p. 44} {cite:nashr-dahman-damascus-1345-v1 p. 45}

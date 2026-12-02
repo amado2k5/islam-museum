@@ -1,14 +1,15 @@
 ---
 id: concept/ajr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/ajr.md}
 ---
 ## موجز
-الأجر عند الفقهاء العوض عن العمل، سواء أكان من الله أم من العباد، مع العلم بأن الأجر من الله تفضل منه. ويطلق بمعنى بدل المنفعة، سواء أكانت منفعة عقار كسكنى دار أو منفعة منقول كركوب سيارة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+بالنسبة للفقهاء، ال ajr هو الاعتبار للعمل، سواء جاء من الله أو من البشر، حتى لو كانت الثواب الإلهي نعمة. تشير الكلمة أيضا إلى سعر استخدام عقار، على سبيل المثال لإيواء منزل، أو للنقل بالسيارة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
 
-## استعمال القرآن
-سمّى القرآن الكريم ما يُعطى للمرضعة أجراً، وسمّى مهر المرأة أجراً. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+## الاستخدام القرآني
+القرآن يسمي أجر ما يعطى للمرأة المرضعة، وكذلك هبة الزواج من المرأة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
 
-## مواطن البحث
-يذكر الفقهاء مسائل الأجر على العمل والمنفعة ضمن مباحث الإجارة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+## حيث يتناول الخبراء القانونيون القضية
+يتعامل المحامون مع قضايا التأمين على الممتلكات أو العمل في إطار التأجير. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}

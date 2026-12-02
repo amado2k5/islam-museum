@@ -2,15 +2,15 @@
 id: concept/asma-al-warith
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/asma-al-warith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/asma-al-warith.md}
 ---
 
-## Visión general
-al-Warith — El Heredero. Es el nombre número 97 en la enumeración de los nombres más hermosos de Dios en el hadiz de Abu Hurayra en al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya dedicó un capítulo de Jala' al-Afham a explicar estos nombres {cite:jala-afham-ibn-qayyim}.
+## Resumen
+Herederos: aquellos que permanecen tras la extinción de la creación y heredan la tierra y todo lo que hay en ella. Este es el nombre número 97 en la lista de los Nombres Más Bellos de Alá mencionados en el hadiz de Abu Huraira por Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedica un capítulo a explicar estos nombres en la explicación de la comprensión {cite:jala-afham-ibn-qayyim}.
 
 ## En el Corán
-El nombre aparece en el Corán, entre ellos: [[passage/quran-2-233|2:233]].
+Este nombre aparece en versículos, incluyendo: [[passage/quran-2-233|2:233]].
 
-## En la Sunna
-Abu Hurayra informa: 'Dios tiene noventa y nueve nombres, cien menos uno; quien los enumere entrará en el Paraíso' {cite:sahih-muslim}.
+## Por año
+Está narrado en el hadiz de Abu Huraira: "En efecto, Alá tiene noventa y nueve nombres, cien excepto uno; quien los mencione entrará en el Paraíso." {cite:sahih-muslim}.

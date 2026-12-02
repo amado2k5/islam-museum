@@ -1,15 +1,16 @@
 ---
 id: event/abu-hamza-raid-on-medina
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/abu-hamza-raid-on-medina.md}
 ---
-## موجز
-يذكر الطبري أنه في سنة 130هـ وقعت وقعة أبي حمزة الخارجي بقديد {cite:tabari-tarikh-abu-al-fadl j.7 p.393}، ثم دخل المدينة. {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
+## نظرة عامة
+يذكر الطبري أنه في عام 130 ه، وقعت معركة الخوارج أبو حمزة في قديد، ثم دخل المدينة. {cite:tabari-tarikh-abu-al-fadl j.7 p.393} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
 
-وكان قد لقي عبد الله بن يحيى طالب الحق سنة 128هـ. {cite:tabari-tarikh-abu-al-fadl j.7 p.348}
+التقى بعبد الله بن يحيى، المعروف باسم طالب الحق، في عام 128 ه. {cite:tabari-tarikh-abu-al-fadl j.7 p.348}
 
-يحتاج إلى مصدر إضافي: التاريخ من فهرس الطبري وحده، ولا تفاصيل للوقعة في البيانات.
+يحتاج إلى مصدر إضافي: التاريخ مأخوذ من فهرس الطبري فقط، والبيانات لا تحتوي على تفاصيل عن المعركة.
 
 ## عند خليفة بن خياط
-يضع [[person/khalifa-ibn-khayyat|خليفة بن خياط]] وقعة قديد في سنة ثلاثين ومئة، ويذكر أن أهل المدينة التقوا بأبي حمزة بقديد يوم الخميس لتسع خلون من صفر فانهزموا، ثم يورد تسمية من قُتل بقديد. {cite:tarikh-khalifa-umari-1985 p. 391} {cite:tarikh-khalifa-umari-1985 p. 392} {cite:tarikh-khalifa-umari-1985 p. 393}
+[[person/khalifa-ibn-khayyat|خليفة بن الخيات]] تضع معركة القادر في عام 130: التقى أهل المدينة أبو حمزة في القادر يوم الخميس التاسع من صفر وهزموا؛ ثم قدم قائمة القتلى في قديد. {cite:tarikh-khalifa-umari-1985 p. 391} {cite:tarikh-khalifa-umari-1985 p. 392} {cite:tarikh-khalifa-umari-1985 p. 393}

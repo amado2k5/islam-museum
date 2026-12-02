@@ -1,11 +1,13 @@
 ---
 id: person/nasr-ibn-ahmad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/nasr-ibn-ahmad.md}
 ---
-## موجز
-نصر بن أحمد الساماني صاحب ما وراء النهر، توفي سنة 289هـ في أيام المعتضد، فانتقل الأمر إلى أخيه إسماعيل بن أحمد {cite:muruj-al-dhahab p.631-632}.
+
+## نظرة عامة
+توفي نصر بن أحمد السماني، حاكم شرق النهرة، في عام 289 من الهجرة في عهد المعتد، وانتقلت الحكم إلى أخيه إسماعيل بن أحمد {cite:muruj-al-dhahab p.631-632}.
 
 ## رواية ابن النديم
-يذكر ابن النديم أنه حبس الحسين بن علي المروزي داعي الإسماعيلية فمات في حبسه. ثم استمالَه النسفي وأدخله في الدعوة، وأغرمه دية المروزي مائة وتسعة عشر ألف دينار. ثم ندم وأظهر ندمه ومات {cite:fihrist-ibn-al-nadim p.266}.
+يروي ابن النديم أنه سجن الحسين بن علي المروزي، المبشر الإسماعيلي، وأنه توفي في السجن. ثم أقنعه الناسفي ودمجه في البعثة، مما أجبره على دفع تعويض عن وفاة المرواضي: 119,000 دينار. لاحقا، تاب النصفي وأظهر ندمه وتوفي {cite:fihrist-ibn-al-nadim p.266}.

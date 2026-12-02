@@ -1,11 +1,12 @@
 ---
 id: event/tirmidhi-settles-jami-265
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tirmidhi-settles-jami-265.md}
 ---
-## موجز
-استقر الترمذي ببلدته بعد أن استكمل رحلته العلمية وعكف على التأليف والمراجعة {cite:mawsuat-a3lam-ulama-adaba p. 451}.
+## نظرة عامة
+استقر الترمذي في بلدته بعد إكمال رحلته العلمية وكرس نفسه للتأليف والمراجعة {cite:mawsuat-a3lam-ulama-adaba p. 451}.
 
 ## الجامع وكتبه
-صنّف الجامع المعروف بسنن الترمذي — أحد الكتب الستة — في ٣٩٥٦ حديثاً على خمسين كتاباً حسنة التبويب، وألحق به كتاب العلل الصغير بياناً لمنهجه في تقسيم الحديث إلى صحيح وحسن وغريب، وهو جزء من الجامع ومدخل له {cite:mawsuat-a3lam-ulama-adaba p. 451-452} {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}؛ وعرضه على نقاد المشرق الإسلامي فأقروه عليه، وعدّ أن من عنده هذا الكتاب فكأنما في بيته نبي يتكلم {cite:mawsuat-a3lam-ulama-adaba p. 452}. وجمع أيضاً كتاب الشمائل المحمدية في أوصاف النبي {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.
+ألف الجامع المعروف باسم سنان الترمذي — وهو أحد الكتب الستة — مع 3,956 تقليدا على خمسين فصلا منظما جيدا، وأرافقه كتاب الإلال الأصغر كبيان لطريقته في تصنيف الأحاديث الصحيحة والحسن والغريب، وهي جزء لا يتجزأ وبوابة إلى الجامع {cite:mawsuat-a3lam-ulama-adaba p. 451-452} {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}; قدمه على منتقدي الشرق الإسلامي الذين وافقوا عليه، معتبرا أن من يملك هذا الكتاب كان لديه، كما لو كان نبيا يتحدث في بيته {cite:mawsuat-a3lam-ulama-adaba p. 452}. كما جمع كتاب الشمال المحمدية عن صفات النبي {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.

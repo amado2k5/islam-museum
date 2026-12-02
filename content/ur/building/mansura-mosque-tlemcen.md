@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/newcomb-decorative-tiles-north-africa-1929, pp. 28, 30"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/newcomb-decorative-tiles-north-africa-1929, pp. 28, 30"
 ---
 ## خلاصہ
 [[place/tlemcen|تلمسان]] سے تقریباً ڈیڑھ میل مغرب میں [[place/mansura-tlemcen|منصورہ]] میں ایک مسجد کے کھنڈر ہیں جس کے مینار کو بہت سے لوگ اہلِ مغرب کے بنائے ہوئے عمدہ ترین میناروں میں شمار کرتے ہیں۔ {cite:newcomb-decorative-tiles-north-africa-1929 p.28} {cite:newcomb-decorative-tiles-north-africa-1929 p.30}

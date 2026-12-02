@@ -4,13 +4,13 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/zebrowski-deccani-painting-1983 scan pp. 174, 186"
-  translator_of: content/ar/person/akbar-shah-husaini.md
+ generated_by: "Claude Code (OCR-harvest worker I)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/zebrowski-deccani-painting-1983 scan pp. 174, 186"
+ translator_of: content/ar/person/akbar-shah-husaini.md
 ---
 ## خلاصہ
 اکبر شاہ حسینی، بزرگ [[person/shah-raju|شاہ راجو]] کے بیٹے، کو مارک زیبروسکی ایک صوفی شاعر، ہندو فلسفہ و ادب کے پرجوش طالب علم اور سلطان [[person/abul-hasan-qutb-shah|ابو الحسن]] کے گہرے دوست بتاتے ہیں۔ انہوں نے ہندو کتابیں فارسی میں ترجمہ کیں اور سنسکرت اور دوسری ہندوستانی زبانوں میں رسائل لکھے۔ {cite:zebrowski-deccani-painting-1983 p. 186}

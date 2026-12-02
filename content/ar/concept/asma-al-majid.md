@@ -1,15 +1,16 @@
 ---
 id: concept/asma-al-majid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/concept/asma-al-majid.md}
 ---
 
 ## موجز
-المجيد: الواسع الكرم الشريف القدر. وهو الاسم رقم 48 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
+الماجد: الكريم والأشرف والأشرف. هذا هو الاسم الثامن والأربعون في قائمة أجمل أسماء الله، كما ذكر في حديث أبو هريرة عن الترمذي {cite:jami-al-tirmidhi}; يكرس ابن قيم الجوزية فصلا لشرح هذه الأسماء في جلال الأفهام {cite:jala-afham-ibn-qayyim}.
 
 ## في القرآن
-ورد الاسم في آيات، منها: [[passage/quran-50-1|50:1]]، [[passage/quran-85-15|85:15]].
+يظهر هذا الاسم في أبيات، بما في ذلك: [[passage/quran-50-1|50:1]], [[passage/quran-85-15|85:15]].
 
 ## في السنة
-جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+وروا في حديث أبي حريرة: "الله له تسعة وتسعون اسما، مئة ما عدا واحد؛ ومن يذكرها يدخل الجنة." {cite:sahih-muslim}.

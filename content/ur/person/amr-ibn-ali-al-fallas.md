@@ -2,10 +2,11 @@
 id: person/amr-ibn-ali-al-fallas
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/amr-ibn-ali-al-fallas.md}
 ---
 ## جائزہ
-عمرو بن علی بن بحر، ابو حفص سقاء فلاس، بصرہ کے رہنے والے محقق تھے۔ انہوں نے بغداد میں سکونت اختیار کی اور 249ھ بمطابق 864ء میں سُرَّ مَن رأی یعنی سامرا میں فوت ہوئے؛ زرکلی نے سالِ ولادت نہیں دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}۔
+عمرو ابن علی ابن بحر، ابو حفص، جو فالاس کے پانی لے جانے والے تھے، بصرہ سے تعلق رکھنے والے ایک عالم تھے۔ وہ بغداد میں آباد ہوئے اور 249 ہجری، 864 عیسوی میں سورہ من رعہ ⁦(سامرا)⁩ میں وفات پا گئے۔ ; الزرکلی نے سال پیدائش کا ذکر نہیں کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}.
 
-## حدیث میں مقام اور تصانیف
-وہ حدیث کے ثقہ حافظوں میں تھے، اور زرکلی کہتے ہیں کہ اصحابِ حدیث میں ایسے لوگ ہیں جو انہیں ابن المدینی پر ترجیح دیتے ہیں، کسی کا نام نہیں لیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}۔ ان کی کتابیں «المسند»، «العلل»، «التاریخ» اور تفسیر میں ایک کتاب ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}۔
+## احادیث اور کاموں میں ان کی حیثیت
+وہ احادیث کے قابل اعتماد حفظ کرنے والوں میں شامل تھے، اور الزرکلی کا ذکر ہے کہ کچھ لوگ انہیں ابن المدینی سے بالاتر رکھتے ہیں لیکن ان میں سے کسی کا ذکر نہیں کرتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}. انہوں نے "مسند" لکھی اور نقائص پر عمل کیا، "العلال"، "الطارقہ"، اور قرآن کی تفسیر کی کتاب "تفسیر"۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 82}.

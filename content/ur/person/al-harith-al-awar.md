@@ -2,12 +2,13 @@
 id: person/al-harith-al-awar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-harith-al-awar.md}
 ---
-## خلاصہ
-الحارث الاعور الہمدانی، کوفہ کے فقہاء میں سے۔ {cite:tabaqat-fuqaha-abbas-1981 p.43}
+## جائزہ
+الحارث العوار الحمدانی، کوفہ کے فقہ۔ {cite:tabaqat-fuqaha-abbas-1981 p.43}
 
-## کوفہ کے فقہاء میں ان کا مقام
-ابو اسحاق کہتے ہیں کہ کوفہ میں فرائض کا عبیدہ اور الحارث الاعور سے بڑھ کر کوئی عالم نہ تھا۔ ابن سیرین نے ان کے زمانے کے کوفہ کے چار فقہاء ذکر کیے: الحارث، عبیدہ، علقمہ اور شریح۔ الحارث اور عبیدہ کی ترتیب کے بارے میں روایت مختلف ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p.43}
+## کوفہ کے فقہاء میں ان کی حیثیت
+ابو اسحاق نے فرمایا کہ کوفہ میں وراثت کے قانون کے بارے میں عبیدہ اور حارث العوار سے زیادہ کوئی نہیں جانتا۔ ابن سیرین نے اپنے دور کے کوفہ کے چار فقہاء کا ذکر کیا: الحارث، العبیدة، القمہ، اور الشریحہ۔ الحارث اور العبیدہ کے طریقے نقل میں مختلف ہیں۔ {cite:tabaqat-fuqaha-abbas-1981 p.43}
 
-اسی کتاب کے متن کے مطابق وہ [[person/abdullah-ibn-masud|عبداللہ بن مسعود]] کے شاگردوں میں سے تھے۔ {cite:tabaqat-fuqaha-abbas-1981 p.43} یہ تعلق ایک ہی ماخذ پر مبنی ہے، اور اس کے لیے اضافی ماخذ درکار ہے۔ اور اس صفحے میں تاریخیں نہیں دی گئیں۔
+اسی کتاب میں معلوم ریکارڈ کے مطابق، طلبہ میں سے ایک [[person/abdullah-ibn-masud|عبداللہ بن مسعود]]. {cite:tabaqat-fuqaha-abbas-1981 p.43} یہ کنکشن ایک ہی ماخذ پر مبنی ہے اور اس کے لیے ایک اضافی ماخذ درکار ہے۔ صفحہ تاریخیں فراہم نہیں کرتا۔

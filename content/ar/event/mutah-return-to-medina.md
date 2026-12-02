@@ -1,13 +1,14 @@
 ---
 id: event/mutah-return-to-medina
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mutah-return-to-medina.md}
 ---
-## موجز
-لما دنا جيش [[event/battle-of-mutah|مؤتة]] من المدينة، خرج النبي والمسلمون لاستقباله، وجاء الصبيان يشتدون. طلب ابن جعفر، فأُتي بعبد الله فحمله بين يديه. {cite:ibn-hisham-saqqa}
+## نظرة عامة
+عندما كان جيش [[event/battle-of-mutah|معتاح]] اقترب من المدينة المنورة، خرج النبي والمسلمون لاستقباله، وبدأ الأطفال يركضون. طلب رؤية ابن جعفر، فأحضر عبد الله وأحضره إليه. {cite:ibn-hisham-saqqa}
 
-## كلمة النبي
-كان بعض الناس يحثون التراب على الجيش ويصيحون «يا فرار». فردّ النبي: «ليسوا بالفرار ولكنهم الكرار إن شاء الله». {cite:ibn-hisham-saqqa}
+## كلمات النبي
+رمى بعض الناس الغبار على الجيش وهتفوا: "يا أنتم الهربون!" أجاب النبي: "هم ليسوا عداء، بل من سيستأنفون القتال بمشيئة الله." {cite:ibn-hisham-saqqa}
 
-وبقي [[person/salama-ibn-hisham|سلمة بن هشام]] في بيته خشية العار. {cite:ibn-hisham-saqqa}
+[[person/salama-ibn-hisham|سلامة بن هشام]] بقي في المنزل، خائفا من الهزيمة. {cite:ibn-hisham-saqqa}

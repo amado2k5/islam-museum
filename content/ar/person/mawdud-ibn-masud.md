@@ -1,11 +1,12 @@
 ---
 id: person/mawdud-ibn-masud
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/mawdud-ibn-masud.md}
 ---
 ## موجز
-السلطان مودود بن مسعود بن محمود بن سبكتكين صاحب غزنة بعد عمه محمد بن محمود؛ لما مات أبوه مسعود بن محمود سنة ثلاث وثلاثين وأربعمائة قام عمه محمد مقامه، فخرج مودود بن مسعود على عمه فقبض عليه وعاد إلى غزنة واستتب له الأمر. {cite:muntazam-ibn-al-jawzi j.8 p.113}
+خلف السلطان مودود بن مسعود بن محمود بن سبكتجين، سيد غزنة بعد وفاة عمه محمد بن محمود، والده مسعود في عام 433. حل عمه محمد مكانه. سار مودود ضد عمه، وأسره وعاد إلى غزنة، وتم تسوية الأمر بالنسبة له. {cite:muntazam-ibn-al-jawzi j.8 p.113}
 
 ## وفاته
-توفي سنة اثنتين وأربعين وأربعمائة فقام مقامه عمه عبد الرشيد بن محمود {cite:muntazam-ibn-al-jawzi j.8 p.148}؛ وفي الشذرات: كانت دولته عشر سنين ومات في رجب سنة إحدى وأربعين وله تسع وعشرون سنة وأقاموا بعده ولده وهو صبي صغير ثم خلعوه. {cite:shadharat-dhahab p. 275}
+توفي في عام 442 وخلفه عمه عبد الرشيد بن محمود {cite:muntazam-ibn-al-jawzi j.8 p.148}; تنسب له الشادارات عشر سنوات من الحكم، ووفاته في رجب عام 441 عن عمر يناهز تسعة وعشرين، وأن ابنه — طفل صغير — تولى السلطة ثم عزل. {cite:shadharat-dhahab p. 275}

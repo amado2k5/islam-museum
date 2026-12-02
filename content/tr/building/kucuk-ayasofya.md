@@ -2,12 +2,11 @@
 id: building/kucuk-ayasofya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/kucuk-ayasofya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/kucuk-ayasofya.md}
 ---
-
-## Özet
-Ayasofya'nın Küçük Camii, aslen Aziz Sergius ve Bacchus'un Bizans kilisesiydi; Justinianus tarafından Ayasofya'dan kısa bir süre önce inşa edilmiştir; fetihten sonra camiye dönüştürülmüş ve bir yazıt, 1503 yılında Bayezid II {cite:freely-ottoman-architecture-2011 pp.206-207} döneminde Hüseyin Ağa Kabi Agassi (baş beyaz hadım) tarafından dönüştürüldüğünü kaydetmektedir.
+## Genel Bakış
+Kojuk Ayasofya Kilisesi, başlangıçta Aziz Sergius ve Bacchus'a adanmış bir Bizans kilisesiydi; Justinianus tarafından Ayasofya'nın inşasından kısa bir süre önce inşa edilmiştir; fetihten sonra camiye dönüştürülmüştür. Dönüşümün yazıtı, Bayezit II döneminde beyaz hadımların reisi Kapiğasi Hüseyin Agha tarafından 1503 yılına tarihlenmektedir {cite:freely-ottoman-architecture-2011 pp.206-207}.
 
 ## Mimari
-Freilly, kilisenin planını—sekizgen bir yapı, etrafı bir kare veya dikdörtgen ve üzerinde bir kubbe ile çevrili—Osmanlı camilerinin planlarından almıştır {cite:freely-ottoman-architecture-2011 p.22}.
+Kilise planı — kubbenin altında kare veya dikdörtgen bir alanda sekizgen olarak — Osmanlı cami planlarının tam bir ailesinin prototipi olarak kabul edilir {cite:freely-ottoman-architecture-2011 p.22}.

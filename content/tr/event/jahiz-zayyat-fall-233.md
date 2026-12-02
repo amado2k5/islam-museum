@@ -2,11 +2,11 @@
 id: event/jahiz-zayyat-fall-233
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/jahiz-zayyat-fall-233.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/jahiz-zayyat-fall-233.md}
 ---
-## Özet
-Bağdat'taki El-Cahiz, din adamı Muhammed bin Abdülmelik el-Zeyyat ile iletişime geçti. İbn el-Zayyat 233 Hicri / 847 yılında düştüğünde, neredeyse iki ayağıyla düşüyordu {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## Genel Bakış
+Bağdat'ta el-Huziyad, vezir Muhammed bin Abdülmelik el-Ziyada'ya yaklaştı; el-Zayada 233/847'de görevinden düştüğünde, bu olayın her iki adam için de neredeyse ölümcül sonuçlar doğurduğu söylenir {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
 
-## Al-Zayyat sonrası arkadaşları
-İbn el-Zayyat'ın düşüşünden sonra, El-Cahiz, Baş Yargıç Ahmed bin Ebi Du'ad'a (ö. 240 Hj/854 M.S.) ve oğlu Muhammed'e (ö. 239 H/853 M.S.), ardından El-Feth ibn Hakan'a (ö. 247 Hicri/861 M.S.) sadık kaldı; ancak geniş bağımsızlığını korudu ve hiçbir zaman saray görevlileri arasında olmadı {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## Artışlardan sonra sponsorları
+Artış skandalından sonra, el-Khadaz, başyargıç Ahmed ibn Ebi 'Ad'ın (ö. 240/854) ve oğlu Muhammed'in (ö. 239/853) koruması altına girdi; ardından büyük bağımsızlığını korurken İbn Hakan'ın (ö. 247/861) fethine katıldı; hiçbir zaman sarayın bir parçası olmadı {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

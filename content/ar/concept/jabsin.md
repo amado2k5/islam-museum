@@ -1,16 +1,18 @@
 ---
 id: concept/jabsin
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/jabsin.md}
 ---
 
 ## الماهية والاختيار
-هو حجر الجص، صفائحي أبيض مشفّ، وإذا أُحرق ازداد لطافة {cite:canon-ibn-sina-print-v1 p.424}. وفي الهامش أنه الجفصين {cite:canon-ibn-sina-print-v1 p.424}.
+إنه حجر الجبس، أبيض، متقشر وشفاف؛ وعندما يحترق، يصبح أنعم {cite:canon-ibn-sina-print-v1 p.424}. تسميه الحاشية جيفسين {cite:canon-ibn-sina-print-v1 p.424}.
 
 ## الطبع والأفعال
-الطبع: بارد يابس {cite:canon-ibn-sina-print-v1 p.424}. الأفعال: مغرّ يُوضع على نواحي النزوف فيقبض، وفيه لزوجة، وإذا أُحرق لطف وزاد تجفيفه {cite:canon-ibn-sina-print-v1 p.424}.
+الطباع: بارد وجاف {cite:canon-ibn-sina-print-v1 p.424}. الأفعال: قابض، يوضع على مناطق النزيف؛ له لزجة، وعندما يحترق يصبح أكثر نعومة ويجف أكثر {cite:canon-ibn-sina-print-v1 p.424}.
 
 ## المنافع بحسب الأعضاء
-أعضاء الرأس: تُطلى به الجبهة، أو يُغلّف به الرأس فيحبس الرعاف، لا سيما مع الطين الأرمني والعدس وماء الآس وقليل خلّ {cite:canon-ibn-sina-print-v1 p.424}.
-أعضاء العين: يُخلط ببياض البيض كي لا يتحجّر، ويوضع على الرمد الدموي {cite:canon-ibn-sina-print-v1 p.424}.
-السموم: هو من جملة السموم الخانقة، وهو في ذلك غاية {cite:canon-ibn-sina-print-v1 p.424}.
+الرأس: يفرد على الجبهة، أو الرأس ملفوف بها، مما يمنع نزيف الأنف، خاصة باستخدام الطين الأرمني، العدس، ماء الميرتل، وقليل من الخل {cite:canon-ibn-sina-print-v1 p.424}.
+العيون: ممزوجة مع بياض البيض حتى لا تتصلب، وتوضع على العيون الدموية {cite:canon-ibn-sina-print-v1 p.424}.
+السموم: من بين السموم الخانقة، وشديدة في ذلك {cite:canon-ibn-sina-print-v1 p.424}.

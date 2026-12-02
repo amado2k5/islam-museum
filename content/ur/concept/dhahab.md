@@ -2,22 +2,23 @@
 id: concept/dhahab
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/dhahab.md}
 ---
 ## ماہیت
-ایک شریف جوہر {cite:canon-ibn-sina-print-v1 p.719}۔
+شریف مادہ {cite:canon-ibn-sina-print-v1 p.719}
 
 ## مزاج
-لطیف اور معتدل {cite:canon-ibn-sina-print-v1 p.719}۔
+درست اور متوازن {cite:canon-ibn-sina-print-v1 p.719}
 
-## افعال اور خواص
-اس کا برادہ سودا کی دواؤں میں داخل ہوتا ہے، اور بہترین اور سب سے جلد شفا دینے والا داغنا وہ ہے جو سونے کی سلاخ سے ہو {cite:canon-ibn-sina-print-v1 p.719}۔
+## افعال اور خصوصیات
+یہ ذخائر ڈپریسنٹس میں جمع ہوتے ہیں، اور بہترین اور تیز ترین استری کا عمل سونے کے فائر آئرن سے کیا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.719}
 
-## زینت
-منہ میں رکھنا بدبو دور کرتا ہے، اور اس کا برادہ داء الثعلب اور داء الحیہ کی دواؤں میں، لیپ کی صورت میں اور ان کے مشروبات میں، داخل ہوتا ہے {cite:canon-ibn-sina-print-v1 p.719}۔
+## بیوٹی مصنوعات
+اسے منہ میں رکھنے سے بدبو دار سانس دور ہو جاتی ہے، اور اس کے مالیکیولز متاثرین، سوجن اور سانپ کی بیماری کے لیے ادویات میں داخل ہو جاتے ہیں، چاہے وہ استعمال میں ہو یا ان کے مشروبات میں {cite:canon-ibn-sina-print-v1 p.719}
 
-## آنکھ کے اعضاء
-سرمے کی صورت میں آنکھ کو قوت دیتا ہے {cite:canon-ibn-sina-print-v1 p.719}۔
+## آنکھوں کے اعضاء
+آنکھ کو آئی لائنر کی طرح مضبوط کرتا ہے {cite:canon-ibn-sina-print-v1 p.719}
 
 ## سینے کے اعضاء
-دل کے دردوں، دھڑکن اور حدیث النفس میں بہت نافع ہے {cite:canon-ibn-sina-print-v1 p.719}۔
+دل کے درد، دھڑکن کی دھڑکن اور درد کو نمایاں طور پر کم کرتا ہے {cite:canon-ibn-sina-print-v1 p.719}.

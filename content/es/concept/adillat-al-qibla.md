@@ -2,13 +2,13 @@
 id: concept/adillat-al-qibla
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/adillat-al-qibla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/adillat-al-qibla.md}
 ---
 ## Visión general
-Ibn Fadl Allah al-Umari dedicó un cuarto capítulo de su *Masalik al-absar* a la qibla y a los signos por los que se conoce. {cite:umari-masalik-1924 pp. 11, 128-129}
+Ibn Fadl Allah al-Umari dedicó el cuarto capítulo de su *Masalik al-absar* a la qibla y a las pistas que permiten encontrarla. {cite:umari-masalik-1924 pp. 11, 128-129}
 
 ## Métodos de orientación
-Al-Umari organiza la determinación de la dirección de la Ka'ba mediante cuatro signos: las estrellas, luego los vientos, luego las montañas y después los ríos. Los describe como los métodos en los que se basaba la gente de las ciudades antes de construcciones astronómicas precisas. {cite:umari-masalik-1924 pp. 11, 128-129}
+Al-Umari presenta cuatro pistas para determinar la dirección de la Kaaba, en este orden: las estrellas, los vientos, las montañas y los ríos. Los describe como los métodos en los que se basaban los habitantes de las ciudades antes de las construcciones astronómicas de precisión. {cite:umari-masalik-1924 pp. 11, 128-129}
 
-Los detalles de cada signo no están registrados aquí y necesitaría una fuente adicional.
+Los detalles de cada pista no se dan aquí y requerirían otra fuente.

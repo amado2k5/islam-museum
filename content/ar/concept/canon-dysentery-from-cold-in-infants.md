@@ -1,11 +1,12 @@
 ---
 id: concept/canon-dysentery-from-cold-in-infants
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-dysentery-from-cold-in-infants.md}
 ---
 ## موجز
-يذكر ابن سينا زحيراً يعرض للصبيان من برد يصيبهم، وعلاجه بدواء يدق وينخل ويعجن بسمن البقر العتيق ويسقى بماء بارد؛ وأسماء أدويته مشوهة في النص الممسوح فلا تذكر {cite:canon-ibn-sina-print-v1 p.219}.
+يذكر ابن سينا الزحار الذي يصيب الرضع بسبب نزلة برد تصيبهم، يعالج بدواء يغطى ويغربل، يعجن بسمن البقر القديم ويعطى في ماء بارد؛ أسماء أدوية الدواء مشوشة في النص الممسوح ضوئيا ولا تعطى {cite:canon-ibn-sina-print-v1 p.219}.
 
 ## العلاج
-وقد يعرض للصبيان زحير، وهو استطلاق البطن مع خروج دم يسير، من برد يصيبهم، فينفعهم أن يؤخذ من أدوية، من كل واحد منها ثلاثة دراهم، يدق وينخل ويعجن بسمن البقر العتيق ويسقى منه بماء بارد {cite:canon-ibn-sina-print-v1 p.219}. وأسماء الأدوية مشوهة في النص الممسوح فتركناها.
+قد يكون لدى الأطفال ظهير، وهو ارتخاء في البطن مع قليل من الدم، بسبب نزلة برد تصيبهم، ويساعدهم ذلك على تناول الأدوية، ثلاثة درهم من كل نوع، يتم دحنها وغربالها وتعجنها بسمن البقر القديم، وجرعة تعطى في ماء بارد {cite:canon-ibn-sina-print-v1 p.219}. أسماء المخدرات مشوشة في النص الممسوح ضوئيا وتم حذفها.

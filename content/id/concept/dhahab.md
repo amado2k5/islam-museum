@@ -2,23 +2,23 @@
 id: concept/dhahab
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/dhahab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/dhahab.md}
 ---
 ## Alam
-Jawhar Sharif {cite:canon-ibn-sina-print-v1 p.719}
+zat mulia {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Percetakan
-Ringan {cite:canon-ibn-sina-print-v1 p.719}
+Presisi dan seimbang {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Kata kerja dan Properti
-Cukurnya digunakan dalam obat hitam, dan setrika terbaik serta tercepat adalah setrika emas {cite:canon-ibn-sina-print-v1 p.719}
+Endapan ini disimpan dalam depresan, dan proses setrika terbaik serta tercepat dilakukan menggunakan besi api emas. {cite:canon-ibn-sina-print-v1 p.719}
 
-## Ornamen
-Menahan di mulut menghilangkan uap, dan pemotongnya digunakan dalam obat penyakit rubah, lapisan ular, serta minumannya {cite:canon-ibn-sina-print-v1 p.719}
+## Produk Kecantikan
+Menyimpannya di mulut menghilangkan bau mulut, dan molekulnya masuk ke dalam obat bagi korban, pembengkakan, dan penyakit ular, baik dalam aplikasi maupun dalam minuman mereka {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Organ mata
-Memperkuat mata seperti kohl {cite:canon-ibn-sina-print-v1 p.719}
+Memperkuat mata seperti eyeliner {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Organ dada
-Obat ini bermanfaat untuk sakit hati, palpitasi, dan berbicara pada diri sendiri secara mendalam {cite:canon-ibn-sina-print-v1 p.719}
+Secara signifikan meredakan nyeri jantung, palpitasi, dan nyeri {cite:canon-ibn-sina-print-v1 p.719}.

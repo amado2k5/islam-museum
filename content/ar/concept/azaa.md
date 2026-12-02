@@ -1,14 +1,16 @@
 ---
 id: concept/azaa
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/azaa.md}
 ---
 
 ## الماهية
-قال ديسقوريدوس إن العظاءة يسميها بعض الناس سورا، وهو حيوان مثل سام أبرص إلا أنه أخضر اللون بطيء الحركة مختلف الألوان، وزعم قوم أنه إذا دخل النار لا يحترق، وله قوة ضعيفة، ويخزن كما تخزن الذراريح، وتخرج أمعاؤه وتقطع يداه ورجلاه ويخزن بالعسل {cite:canon-ibn-sina-print-v1 p.620}
+قال ديوسكوريدس إن بعض الناس يسمون العذرة سورا؛ إنه حيوان يشبه السحل، إلا أنه أخضر، بطيء الحركة وذو ألوان متنوعة، وادعى البعض أنه إذا دخل النار لا يحترق. قوته ضعيفة، ويخزن كما يخزن خنفساء البثور، وتخرج أحشاءها وتقطع يديها وقدميه، وتحفظ في العسل {cite:canon-ibn-sina-print-v1 p.620}
 
 ## الجراح والقروح
-ينفع من الجرب مثل ما ينفع الذراريح، ويقع في المراهم المؤكلة والملائمة {cite:canon-ibn-sina-print-v1 p.620}
+يفيد القشور كما تفعل خنفساء البثور، ويدخل إلى مراهم مسببة للتآكل والمهدئة {cite:canon-ibn-sina-print-v1 p.620}
 
 ## الزينة
-ذنبه إذا طبخ بزيت حتى يتهرى يحلق الشعر {cite:canon-ibn-sina-print-v1 p.621}
+ذيله، المطهو في الزيت حتى يتفتت، يزيل الشعر {cite:canon-ibn-sina-print-v1 p.621}

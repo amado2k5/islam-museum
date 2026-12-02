@@ -2,17 +2,12 @@
 id: building/rudas-bath-buda
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 44-45"
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/rudas-bath-buda.md}
 ---
 ## جائزہ
-سبز ستون ⁦(یشیل دیرکلی)⁩ حمام دریائے ڈینیوب کے کنارے گرز الیاس ⁦(گیلرٹ)⁩ پہاڑی کے سامنے ہے اور بودا کے حاکم صوقوللو مصطفیٰ پاشا کے حکم سے 1556ء میں بنا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} یہ ہنگری کا سب سے شاندار ترکی گرم حمام ہے، دس میٹر قطر کے گنبد کے ساتھ، اور اس کا پانی سڑک کے پار گل بابا کے غار سے آتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
+یدیرکلی باث ⁦("سبز ستون")⁩ دریائے ڈینیوب کے کنارے واقع ہے، جو تل گورز ایلیاس ⁦(شیلیرت)⁩ کے سامنے ہے، اور اسے 1556 میں بودا کے گورنر سوکولو مصطفیٰ پاشا کے حکم پر تعمیر کیا گیا تھا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} یہ ہنگری کا سب سے پرتعیش ترک تھرمل باتھ ہے، جس کا گنبد دس میٹر قطر کا ہے، اور اس کا پانی سڑک کے بالکل پار گل بابا غار سے آتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
 
-## اندرون اور موجودہ حال
-اولیا چلبی کا بیان کردہ اندرون — بلند محرابوں والے آٹھ بڑے گنبد اور ایک عظیم حوض — آج تک سلامت ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} عثمانی دور کے بعد ملحقہ عمارتوں سے اسے وسعت دی گئی اور یہ اب بھی حمام کے طور پر کام کرتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
+## داخلی اور موجودہ صورتحال
+ایولیا چیلبی کے بیان کردہ اندرونی حصے — آٹھ بڑے گنبد جن کے گرد ایک بڑے تالاب کے گرد اونچی محرابیں ہیں — اب بھی مکمل ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} عثمانی دور حکومت کے خاتمے کے بعد اسے ضمنی عمارتوں کے ساتھ توسیع دی گئی اور یہ اب بھی غسل خانہ کے طور پر استعمال ہوتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}

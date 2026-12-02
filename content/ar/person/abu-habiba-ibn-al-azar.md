@@ -1,15 +1,16 @@
 ---
 id: person/abu-habiba-ibn-al-azar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-habiba-ibn-al-azar.md}
 ---
 ## موجز
-أحد الاثني عشر رجلاً الذين بنوا مسجد الضرار بحسب ابن إسحاق؛ نسبه: من بني ضبيعة بن زيد. {cite:ibn-hisham-saqqa 4/174}
+واحد من اثني عشر رجلا بنوا مسجد الديرار، حسب ابن إسحاق؛ نسبه: من بني دوبيعة بن زيد. {cite:ibn-hisham-saqqa 4/174}
 
-## في مسجد الضرار
-سمّاه ابن إسحاق في قائمة الذين بنوا المسجد الذي أمر النبي بهدمه عند عودته من تبوك. {cite:ibn-hisham-saqqa 4/174} ضُبط الاسم «الأزعر» بعد مراجعة صورة الصفحة. {cite:ibn-hisham-saqqa 4/174}
+## في مسجد الديرار
+ذكره ابن إسحاق في قائمة من بنوا المسجد الذي أمر النبي بهدمه عند عودته من تبوك. {cite:ibn-hisham-saqqa 4/174} يقرأ الاسم "العزر" بعد مراجعة صورة الصفحة. {cite:ibn-hisham-saqqa 4/174}
 
 ## ملاحظات المصدر والتمريض
-- لا يذكر ابن إسحاق في هذا الموضع عن الرجل غير نسبه واسمه بين الاثني عشر.
-- وصف الجماعة بأنها من «المنافقين» في الكتاب لا يُسند هنا إلى هذا الرجل بعينه؛ ونزول الآية «فيهم» جملة ⁦(ص174)⁩.
+- ابن إسحاق لا يذكر هنا شيئا أكثر من نسبه واسمه بين الاثني عشر.
+- وصف المجموعة بأنها "منافقون" في الكتاب لا ينسب هنا إلى هذا الرجل تحديدا؛ نسب الآية "بينهم" جماعي ⁦(ص. 174)⁩.

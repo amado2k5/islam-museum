@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 164-165"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 164-165"
 ---
 ## جائزہ
 یہ حمام قلعے کے جنوبی دروازے کے پاس فصیل کے دامن کی گلی میں ہے اور مراد ثالث کی بیوی اور فاتحِ ایگر محمد ثالث کی والدہ صفیہ سلطان کے حکم سے بنا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165} اس کی باقیات سے چار ایوانوں اور چار خلوتوں والا کلاسیکی ترکی حمام کا نقشہ معلوم ہوتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165}

@@ -2,11 +2,11 @@
 id: place/khawash
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/khawash.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/place/khawash.md}
 ---
-## Vue d'ensemble
-Khawash et Quzan sont deux villes situées sur la route du [[place/sijistan|Sistan]]. Al-Baladhuri rapporte qu'Abd al-Rahman ibn Samura y arriva après avoir traversé la vallée de Nasl et les conquit par la force. Voir aussi [[place/bust|Buste]]. {cite:futuh-buldan-maarif-1407}
+## Résumé
+Khawash et Quzan sont six villes sur la route [[place/sijistan|Direction le Sijistan]]. Al-Baladhuri mentionne qu'Abd al-Rahman ibn Samura vint les voir après avoir traversé la vallée Nasale et les conquit de force. Voir aussi [[place/bust|Bast]]. {cite:futuh-buldan-maarif-1407}
 
-## Dans le Mu'jam al-Buldan de Yaqut
-Yaqut indique que Khawash est une ville du Sijistan que ses habitants appellent Khash. Elle se situe à gauche du voyageur se dirigeant vers Bust, à une étape du Sijistan, et il la décrit comme étant parsemée de palmiers, d'arbres, de canaux d'eau souterrains et de sources. {cite:mujam-al-buldan-sader-1995 2 p.398}
+## Dans Mu'jam al-Buldan de Yaqut
+Yaqut al-Hamawi mentionne que Khawash est une ville du Sijistan, que ses habitants l'appellent « Khash », et qu'elle est située sur le côté gauche de la ville, en direction de Bast, avec une scène entre cette ville et Sijistan. Il décrit les palmiers, les arbres, les canaux et l'eau qui y vivent. {cite:mujam-al-buldan-sader-1995 2 p.398}

@@ -2,10 +2,11 @@
 id: concept/canon-sensitive-organs-and-harsh-drugs
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/canon-sensitive-organs-and-harsh-drugs.md}
 ---
 ## خلاصہ
-ابن سینا عضو کی قوت کے لحاظ کا تیسرا طریقہ بیان کرتے ہیں، یعنی حس کی تیزی یا کندی: تیز حس والے عصبی اعضا میں خراب کیفیت والی، چبھنے والی اور ایذا دینے والی دوائیں جیسے یتوعات سے بچا جاتا ہے، اور وہ تین قسمیں گنواتے ہیں جن کے استعمال سے پرہیز ہے {cite:canon-ibn-sina-print-v1 p.270}۔
+ابن سینا عضو کی طاقت ناپنے کے لیے تیسرا طریقہ بھی شامل کرتے ہیں، جو کہ تیزی یا غیر فعالیت ہے، یعنی: انتہائی حساس اعصابی اعضاء میں، وہ ناقص معیار کی دوائیوں، چاہے وہ نامیاتی ہوں یا نقصان دہ، جیسے چھوٹی گولیاں، سے پرہیز کرتے ہیں، اور تین اقسام کی دوائیوں کا ذکر کرتے ہیں جن سے پرہیز کرنا چاہیے {cite:canon-ibn-sina-print-v1 p.270}.
 
 ## تین اقسام
-جن دواؤں سے بچا جاتا ہے وہ تین قسم کی ہیں: تحلیل کرنے والی، قوت کے اعتبار سے ٹھنڈک پہنچانے والی، اور مخالف کیفیات والی جیسے زنگار، سفیدہ سرب، جلا ہوا تانبا اور ان جیسی چیزیں۔ اس کے ساتھ عضو کی طبیعت کے مطابق دوا کے انتخاب کا بیان پورا ہوتا ہے {cite:canon-ibn-sina-print-v1 p.270}۔
+جن ادویات سے پرہیز کرنا ہے انہیں تین اقسام میں تقسیم کیا جاتا ہے: محلول مادے جو ٹھنڈی ہو جاتی ہیں، اور وہ جن کی خصوصیات متضاد ہوتی ہیں جیسے سبز، سفید سیسہ، جلی ہوئی تانبا وغیرہ۔ لہٰذا، دوا کے انتخاب کا حساب عضو کی نوعیت کی بنیاد پر حتمی ہوتا ہے {cite:canon-ibn-sina-print-v1 p.270}.

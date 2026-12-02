@@ -1,14 +1,15 @@
 ---
 id: concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation.md}
 ---
 ## موجز
-يستدل ابن سينا من اختلاف نبض شقي الإنسان الواحد على أن الانبساط والانقباض من جرم الشريان نفسه {cite:canon-ibn-sina-print-v1 p.177}.
+من الفرق بين نبض جانبي شخص واحد، يجادل ابن سنة بأن التمدد والانقباض ينتميان إلى جوهر الشريان نفسه {cite:canon-ibn-sina-print-v1 p.177}.
 
-## اختلاف الشقين
-وقد يعرض لإنسان واحد أن يختلف مزاج شقيه فيكون أحد شقيه بارداً والآخر حاراً، فيعرض له أن يكون نبضا شقيه مختلفي الاختلاف الذي توجبه الحرارة والبرودة، فيكون الجانب الحار نبضه نبض المزاج الحار، والجانب البارد نبضه نبض المزاج البارد {cite:canon-ibn-sina-print-v1 p.177}.
+## جانبان مختلفان
+قد يحدث لشخص أن يختلف مزاج جانبيه، جانب بارد والآخر ساخن، بحيث تختلف نبضات الجانبين حسب الحاجة للحرارة والبرودة، والجانب الحار له نبض الجانب الحار والجانب البارد نبض الجانب البارد {cite:canon-ibn-sina-print-v1 p.177}.
 
-## ما يدل عليه
-ومن هذا يعلم أن النبض في انبساطه وانقباضه ليس على سبيل مد وجزر من القلب، بل على سبيل انبساط وانقباض من جرم الشريان نفسه {cite:canon-ibn-sina-print-v1 p.177}.
+## ما يظهره
+ومن هنا يعرف أن النبضة في توسعها وانكماش القلبية ليست تدويرا وهيارا من القلب، بل هي توسع وانكماش لمادة الشريان نفسه {cite:canon-ibn-sina-print-v1 p.177}.

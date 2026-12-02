@@ -2,12 +2,14 @@
 id: person/mutarrif-ibn-al-mughira
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mutarrif-ibn-al-mughira.md}
 ---
-## خلاصہ
-مطرف بن المغیرہ بن شعبہ، جو اپنے والد مغیرہ کے ساتھ معاویہ کے پاس گئے اور معاویہ کی تنہائی کا واقعہ ان سے روایت کیا۔ {cite:muruj-al-dhahab p.433-434}
 
-## ان کی روایت
-مسعودی بیان کرتے ہیں کہ مطرف نے اپنے والد سے معاویہ کی تنہائی کا واقعہ روایت کیا، اور بنو ہاشم کے بارے میں ان کا قول، اور «میرے بھائی ہاشم» کا ذکر، جسے پانچ بار پکارا جاتا ہے۔ یہ روایت زبیر بن بکار کے طریق سے، مدائنی کے واسطے سے ہے۔ {cite:muruj-al-dhahab p.433-434}
+## جائزہ
+مطریف بن المغیرہ بن الشعبہ، جو اپنے والد المغیرہ کے ساتھ معاویہ گئے اور معاویہ کی ذاتی ملاقات کی روایت سنائی۔ {cite:muruj-al-dhahab p.433-434}
 
-کہا گیا ہے کہ مامون کا اس حدیث کو سننا 212ھ میں معاویہ کے معاملے میں ان کی پکار کا سبب بنا۔ {cite:muruj-al-dhahab p.433-434}
+## سردی
+المسعودی روایت کرتے ہیں کہ معروف نے اپنے والد سے معاویہ کی ذاتی ملاقات کی کہانی اور بنی ہاشم اور "میرے بھائی ہاشم" کے بارے میں اس کے الفاظ بیان کیے، جنہیں انہوں نے پانچ بار پکارا تھا۔ یہ روایت الزبیر بن البکر سے ہے جو المدائینی سے ہے۔ {cite:muruj-al-dhahab p.433-434}
+
+کہا جاتا ہے کہ المأمون کی اس رپورٹ کی سماعت ہی اس کی وجہ سے اس نے معاویہ کے مقصد کے لیے 212 ہجری میں اپیل کی۔ {cite:muruj-al-dhahab p.433-434}

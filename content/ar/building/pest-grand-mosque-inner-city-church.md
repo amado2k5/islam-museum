@@ -1,18 +1,13 @@
 ---
 id: building/pest-grand-mosque-inner-city-church
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 70-71"
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/building/pest-grand-mosque-inner-city-church.md}
 ---
 ## نظرة عامة
-كانت كنيسة العذراء المباركة قرب جسر إليزابيث في بِشت تُعرف في العهد العثماني بالجامع الكبير، وقد أضيفت إليها مئذنة بعد أن جُعلت جامعاً باسم السلطان سليمان القانوني إثر فتحه القلعة. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
+كانت كنيسة السيدة العذراء المباركة، بجوار جسر إيزابيل في بست، تعرف في عهد العثمانيين باسم المسجد الكبير ⁦(كبير)⁩؛ أضيفت مئذنة بعد تحويلها إلى مسجد باسم سليمان العظيم، بعد فتحه للقلعة. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
 
-## تاريخه
-بعد نهاية الحكم العثماني هُدمت المئذنة وأعيدت كنيسة، وفي داخلها اليوم محراب من زمن استعمالها جامعاً، ونقش مرسوم باليد كُشف في الترميم الأخير نصه «الله، محمد، علي». {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
+## التاريخ
+عندما انتهى الحكم العثماني، هدم المئذنة وأصبحت كنيسة مرة أخرى؛ يوجد في الداخل محراب من زمن كونه مسجدا ونقش مرسوم يدويا اكتشف أثناء الترميم الحديث، مكتوب عليه "الله، محمد، علي." {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}

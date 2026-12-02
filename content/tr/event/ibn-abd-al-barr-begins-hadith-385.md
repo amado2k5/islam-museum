@@ -2,10 +2,10 @@
 id: event/ibn-abd-al-barr-begins-hadith-385
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ibn-abd-al-barr-begins-hadith-385.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/ibn-abd-al-barr-begins-hadith-385.md}
 ---
-## Konuşma talebi
-İbn Abdülbar, hadis alimi Ebu Bekir el-Hatib'in doğumundan üç yüz seksen yılda hadis aradı. Hadisi gayretle takip etti, hayran kaldı ve Endülüs {cite:tarikh-islam-dhahabi p. 137} {cite:tarikh-islam-dhahabi p. 141} adamları arasında seleflerini aşan bir ustalıkta üstün oldu.
+## Konuşma Görevi
+İbn Abd al-Barr, Hafız Ebu Bekir el-Hatib'in doğumundan bir yıl önce, 'üç yüz seksen' yaşında hadis araştırmalarına başladı ve bu alanda, kendisinden önceki Endülüslüleri aşan takıntılı bir bağlılıkla devam etti {cite:tarikh-islam-dhahabi p. 137} {cite:tarikh-islam-dhahabi p. 141}.
 ## Şeyhler
-Halef bin el-Kasım, Abdülvarit bin Sufyan, Ebu el-Velid bin Faradi, Ebu Ömer el-Talmanki ve yetmiş yaşama ulaşamayan bir gruptan rivayet etti. Hadislerde {cite:tarikh-islam-dhahabi p. 137} ve {cite:tarikh-islam-dhahabi p. 142} yolculuk etmedi. İbn Abd al-Mu'min'den Ebu Davud'un sünanını yüksek sesle dinledi ve İbn Daifun {cite:tarikh-islam-dhahabi p. 141} altında el-Za'ferani kitabını okudu.
+Halaki bin el-Kasım, Abdülvarit bin Sufyan, Ebu el-Velid bin el-Farad ve Ebu Amr el-Tilmanki'den — yetmişten az şeyh — iletti ve hadis almak için seyahat etmedi {cite:tarikh-islam-dhahabi p. 137} {cite:tarikh-islam-dhahabi p. 142}; Ebu Davud'un yüksek aktarım zincirini İbn Abdül-Mu'min'den duydu ve İbn Difin'in gözetiminde El-Za'ferani'nin kitabını okudu {cite:tarikh-islam-dhahabi p. 141}.

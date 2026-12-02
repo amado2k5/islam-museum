@@ -2,18 +2,18 @@
 id: concept/dahmast
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/dahmast.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/dahmast.md}
 ---
 
 ## Naturaleza y selección
-El laurel; se usa su baya, y su hoja y baya son las más fuertes, luego la corteza de la raíz {cite:canon-ibn-sina-print-v1 p.438}. La nota al pie del editor dice que es el laurel {cite:canon-ibn-sina-print-v1 p.438}; el libro remite el resto a la letra ghayn.
+laurel; se utilizan sus bayas, y sus hojas y bayas son las más resistentes, después de la corteza de la raíz {cite:canon-ibn-sina-print-v1 p.438}. La nota a pie de página del editor especifica que es el laurelo {cite:canon-ibn-sina-print-v1 p.438} ; El libro hace referencia al resto de la carta Ghayn.
 
 ## Temperamento
-Caluroso en el tercer grado y seco en el segundo {cite:canon-ibn-sina-print-v1 p.439}.
+Caliente hasta el tercer grado y seco hasta el segundo grado {cite:canon-ibn-sina-print-v1 p.439}.
 
-## Usos por órgano
-Articulaciones: buenas para la relajación del nervio, la parálisis y la parálisis facial {cite:canon-ibn-sina-print-v1 p.439}.
+## Usos del órgano
+Articulaciones: buenas para la relajación nerviosa, parálisis y parálisis facial {cite:canon-ibn-sina-print-v1 p.439}.
 Cabeza: su polvo provoca estornudos {cite:canon-ibn-sina-print-v1 p.439}.
-Alimento: ayuda a los tumores del hígado y del bazo {cite:canon-ibn-sina-print-v1 p.439}.
-Órganos excretores: ayuda con el cólico {cite:canon-ibn-sina-print-v1 p.439}.
+Alimentos: ayudan a combatir los tumores de hígado y bazo {cite:canon-ibn-sina-print-v1 p.439}.
+Órganos excretores: esto ayuda a aliviar el cólico {cite:canon-ibn-sina-print-v1 p.439}.

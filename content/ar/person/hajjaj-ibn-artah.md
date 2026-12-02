@@ -1,15 +1,16 @@
 ---
 id: person/hajjaj-ibn-artah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/hajjaj-ibn-artah.md}
 ---
 ## موجز
-حجاج بن أرطاة بن ثور النخعي، قاضٍ من أهل الكوفة، كان من رواة الحديث وحفاظه؛ استُفتي وهو ابن ست عشرة سنة، وولّي قضاء البصرة. {cite:al-aalam v.2}
+كان الحجاج بن ارتاح بن ثاور النخاعي، وهو قاض من الكوفة، من رواة وحفظ الأحاديث؛ أصدر فتوى في سن السادسة عشرة وعين قاضيا في البصرة. {cite:al-aalam v.2}
 
-توفي سنة 145هـ ⁦(762م)⁩ بخراسان. {cite:al-aalam v.2}
+توفي في عام 145 ه ⁦(762 م)⁩ في خراسان. {cite:al-aalam v.2}
 
-## في «فتوح البلدان — البلاذري ⁦(طبعة مؤسسة المعارف)⁩»
-الحجاج بن أرطاة، ويكنى أبا أرطاة. تذكر المادة أنه سار إلى الري مع المهدي، وأنه مات بها. {cite:futuh-buldan-maarif-1407}
+## في 'فتوح البلدان — البلذوري ⁦(طبعة مؤسسة معارف)⁩'
+الحجاج بن أرتاح، المعروف أيضا بأبو ارتاعة. تذكر المصادر أنه ذهب إلى راعي مع المهدي وتوفي هناك. {cite:futuh-buldan-maarif-1407}
 
-ما لم يُذكر هنا: نسبه وسنة وفاته وعمله، وتحتاج إلى مصدر إضافي.
+ما لم يذكر هنا: نسبه، سنة وفاته، مهنته، ومصادر إضافية مطلوبة.

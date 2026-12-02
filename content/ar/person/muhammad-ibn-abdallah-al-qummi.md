@@ -1,14 +1,17 @@
 ---
 id: person/muhammad-ibn-abdallah-al-qummi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-abdallah-al-qummi.md}
 ---
-## موجز
-محمد بن عبد الله القمي والٍ ولّاه المتوكل المعدن بمصر والقلزم وطريق الحجاز وحاج مصر. {cite:futuh-buldan-maarif-1407}
 
-يذكر البلاذري أنه حارب البجة في عدد يسير، فقلّد خيله الأجراس فنفرت إبلهم، وقُتل ملكهم. وصالح خلفه سنة 241هـ على الأتاوة والبقط. وهو قائد [[event/al-qummi-buja-war|حرب القمي مع البجة]]. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+محمد بن عبد الله القمي، الحاكم الذي عينه المتوكل على مناجم مصر والقلزم وطريق الحجاز والحجاج المصريين. {cite:futuh-buldan-maarif-1407}
 
-وفي رواية المقريزي عاد إلى بغداد ومعه ملكهم علي بابا. ثم ولّاه سعد الخادم البجة وطريق مكة، فنزل أسوان ومات بها. {cite:futuh-buldan-maarif-1407}
+## الحرب مع البوجا
+يقول البلذوري إنه قاتل البوجا بعدد قليل من الرجال. علق أجراس على خيوله، فشعرت جمالهم بالرعب، وقتل ملكهم. في عام 241 ه عقد السلام مع خليفته على جزية ودفع سنوي. وهو قائد [[event/al-qummi-buja-war|حرب القمي مع البوجا]]. {cite:futuh-buldan-maarif-1407}
 
-تاريخ وفاته التقريبي ⁦(نحو 843م)⁩ مشتق.
+وفي تقرير المقريزي عاد إلى بغداد مع ملكهم علي بابا. ثم عينه سعد الخادم على البوجا وطريق مكة؛ وخيم في أسوان وتوفي هناك. {cite:futuh-buldan-maarif-1407}
+
+تم اشتقاق تاريخ وفاته التقريبي ⁦(حوالي 843 ميلادي)⁩.

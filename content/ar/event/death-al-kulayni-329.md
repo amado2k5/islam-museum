@@ -1,11 +1,12 @@
 ---
 id: event/death-al-kulayni-329
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/death-al-kulayni-329.md}
 ---
 ## موجز
-مات [[person/al-kulayni|الكليني]] ببغداد سنة ٣٢٨/939-940 أو ٣٢٩/940-941؛ ورجّح معجم الإسلام الثانية لأن [[person/shaykh-al-tusi|الطوسي]] — وقد ذكر ٣٢٨ في فهرسته الأول — حدّد في رجاله المتأخر شعبان ٣٢٩/أيار 941 {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
+توفي الكليني في بغداد في 328/939-40 أو 329/940-41؛ تميل IS2 إلى الخيار الثاني، لأن [[person/shaykh-al-tusi|الطوسي]] — بعد أن أشار إلى 328 في السنة الأولى من فهريست — يحدد أنه شهر شعبان 329/مايو 941 في رجله اللاحق {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
 
-## جنازته وقبره
-صلى على جنازته الحسني الإمامي [[person/abu-qirat-muhammad-ibn-jafar|أبو قيراط محمد بن جعفر]]، ودُفن قرب باب الكوفة؛ ويقول تاريخ الإسلام في تراجم سنة ٣٢٩: «كان ببغداد وبها مات، وقبره ظاهر عليه لوح» {cite:encyclopaedia-of-islam-2 vol. 5 p. 401} {cite:tarikh-islam-dhahabi p. 250}.
+## الجنازة والقبر
+قاد صلاة الجنازة الإمامي الحساني [[person/abu-qirat-muhammad-ibn-jafar|أبو قيرات محمد بن جعفر]]، ودفن قرب باب الكوفة؛ يذكره تاريخ الإسلام في عام 329: "كان في بغداد وتوفي هناك، ولا يزال قبره المغطى بلوحة لا يزال مرئيا." {cite:encyclopaedia-of-islam-2 vol. 5 p. 401} {cite:tarikh-islam-dhahabi p. 250}.

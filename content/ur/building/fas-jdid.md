@@ -2,12 +2,13 @@
 id: building/fas-jdid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/fas-jdid.md}
 ---
-## خلاصہ
-فاس الجدید وہ نیا شہر ہے جسے سلطان [[person/abu-yusuf-yaqub-marini|ابو یوسف یعقوب بن عبدالحق المرینی]] نے [[place/fes|فاس]] کے پرانے شہر کے ساتھ بسایا۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+نیا فیض سلطان کی بنیاد پر قائم کردہ نیا شہر ہے [[person/abu-yusuf-yaqub-marini|ابو یوسف یعقوب ابن عبد الحق المرینی]]، پرانے شہر کے ساتھ [[place/fes|Fès]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## بسانا
-ابن خلدون بیان کرتے ہیں کہ جب سلطان نے ثوار کے مغرب میں قیام کیا، اور اس کی سلطنت مستحکم ہو گئی، اس کے ہمراہیوں کی تعداد بڑھی اور وفود کثرت سے آنے لگے، تو اس نے ایک ایسا شہر بسانے کا فیصلہ کیا جو اس کے رہنے اور لشکر کے لیے الگ ہو۔ تو اس نے نیا شہر بسایا، جو بنی مرین کی حکومت کا مرکز اور ان کے سلطان اور لشکر کی رہائش گاہ بنا۔ {cite:tarikh-ibn-khaldun-ibar}
+## قیام
+ابن خلدون ذکر کرتے ہیں کہ جب سلطان مغرب میں آباد ہوا تو اس کی اتھارٹی مستحکم ہوئی، اور اس کے ساتھیوں اور مہمانوں میں اضافہ ہوا، تو اس نے اپنے کمانڈروں اور فوجوں کے لیے ایک شہر بنانے کا فیصلہ کیا۔ اس نے نیا شہر مرینی خاندان کا مرکز اور سلطان و اس کی فوج کی رہائش گاہ کے طور پر قائم کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-پھر اس نے مکناس شہر کے قصبے کی تعمیر کا حکم دیا۔ {cite:tarikh-ibn-khaldun-ibar}
+اس کے بعد انہوں نے میکنس قلعہ کی تعمیر کا حکم دیا۔ {cite:tarikh-ibn-khaldun-ibar}

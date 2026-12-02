@@ -2,13 +2,14 @@
 id: person/sadr-al-din-al-khujandi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sadr-al-din-al-khujandi.md}
 ---
-## خلاصہ
-صدر الدین الخجندی اصفہان میں شافعیوں کے سربراہ تھے۔ ابن الاثیر ذکر کرتے ہیں کہ وہ وہاں کے حاکم کے بعد تمام اہلِ شہر پر فائق تھے {cite:kamil-ibn-al-athir p.238-239}.
+## جائزہ
+صدر الدین الخجندی، اصفہان میں شافعین کے سربراہ۔ ابن الاثیر ذکر کرتے ہیں کہ وہاں کے گورنر کے بعد وہ تمام لوگوں پر سب سے زیادہ حکمران تھے {cite:kamil-ibn-al-athir p.238-239}.
 
-## اصفہان کی حوالگی
-انہوں نے بغداد کے دیوان کو لکھا کہ جو بھی دیوان کے لشکروں میں سے آئے اسے شہر سونپنے کی پیشکش کرتے ہیں، کیونکہ اہلِ اصفہان خوارزم شاہ کے لشکر کو ناپسند کرتے تھے۔ پھر 591 ہجری میں خلیفہ ناصر کا لشکر پہنچا، خوارزمی شہر سے نکل گئے، اور خلیفہ کے لشکر نے شہر پر قبضہ کر لیا {cite:kamil-ibn-al-athir p.238-239}.
+## اصفہان ڈیلیوری
+اس نے بغداد کے دیوان کو خط لکھا، جس میں شہر کو کسی بھی دیوان کی فوج کے حوالے کرنے کی پیشکش کی، کیونکہ اصفہان کے لوگ خوارزم شاہ کی فوج کو ناپسند کرتے تھے۔ خلیفہ الناصر کی فوج 591 ہجری میں پہنچی، اور خوارزمیوں نے شہر چھوڑ دیا، اور خلیفہ کی فوج نے اسے فتح کر لیا {cite:kamil-ibn-al-athir p.238-239}.
 
 ## محققین کے لیے نوٹس
-- یہ مادہ صرف «الکامل» سے ہے۔ اضافی ماخذ درکار ہے۔
+- داخلہ صرف کیمیل پر منحصر ہے۔ ایک اضافی ذریعہ چاہیے۔

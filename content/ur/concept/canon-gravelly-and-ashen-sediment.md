@@ -2,13 +2,14 @@
 id: concept/canon-gravelly-and-ashen-sediment
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/canon-gravelly-and-ashen-sediment.md}
 ---
 ## خلاصہ
-ابن سینا کہتے ہیں کہ ریتلی تلچھٹ ہمیشہ پتھری کی علامت ہے جو بن چکی ہو، بن رہی ہو یا گھل رہی ہو، اور راکھ جیسی زیادہ تر بلغم یا ایسی پیپ پر دلالت کرتی ہے جو دیر ٹھہر کر رنگ بدل گئی اور ٹکڑے ہو گئی۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+ابن سینا کہتے ہیں کہ بھاری ذخائر ہمیشہ بنے ہوئے یا بننے یا گلنے کے عمل میں ظاہر ہوتے ہیں، جبکہ سرمئی ذخائر زیادہ تر باقی رہ جانے والے رس یا پیپ کی صورت میں ظاہر ہوتے ہیں جو رنگ بدلتے ہیں اور ٹکڑوں میں ٹوٹ جاتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.195}.
 
-## ریتلی
-ریتلی تلچھٹ ہمیشہ پتھری پر دلالت کرتی ہے، بنی ہوئی، بنتی ہوئی یا گھلتی ہوئی؛ اس میں سرخ گردے سے ہے اور غیر سرخ مثانے سے۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+## بجری سے بھرا ہوا
+بھاری ذخائر ہمیشہ پتھر کی شکل میں، بنے، بنے ہوئے یا پگھلنے کی حالت میں نظر آتے ہیں؛ سرخ قسم گردوں سے آتی ہے، اور سرخ قسم مثانے سے نہیں، مثانے سے۔ {cite:canon-ibn-sina-print-v1 p.195}.
 
-## راکھ جیسی
-راکھ جیسی تلچھٹ زیادہ تر بلغم یا ایسی پیپ کا پتا دیتی ہے جو دیر رکی رہنے سے رنگ بدل گئی اور اجزا ٹوٹ گئے، اور کبھی اس کے کسی عارضی جلنے سے بھی ہوتی ہے۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+## پیلا
+راکھ کے ذخائر زیادہ تر بلغم یا پیپ کی صورت میں ظاہر ہوتے ہیں جو طویل عرصے تک ذخیرہ کیے گئے ہوتے ہیں جب تک کہ وہ رنگ بدل کر ٹوٹ نہ جائیں، جو ممکنہ طور پر حادثاتی جلنے کی وجہ سے ہو سکتا ہے۔ {cite:canon-ibn-sina-print-v1 p.195}.

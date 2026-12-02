@@ -2,13 +2,14 @@
 id: person/al-burak-ibn-abdallah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-burak-ibn-abdallah.md}
 ---
-## خلاصہ
-البرک بن عبداللہ التمیمی خوارج کے تمیمی گروہ سے تھے۔ سیوطی ذکر کرتے ہیں کہ انہوں نے مکہ میں ابن ملجم اور عمرو بن بکر کے ساتھ عہد کیا کہ رمضان 40ھ کی سترھویں شب کو تین امیروں کو قتل کریں گے۔ {cite:tarikh-khulafa-minhaj-1434 p.295}
+## جائزہ
+البراق بن عبداللہ التمیمی، جو بنی تمیم کے خوارجیوں میں سے ایک تھا۔ السیوطی کا ذکر ہے کہ اس نے مکہ میں ابن الملجم اور عمرو ابن بکر کے ساتھ مل کر تین شہزادوں کو قتل کرنے کے لیے مکہ میں ایک گھر بنایا، سترہویں رمضان کی رات 40 ہجری۔ {cite:tarikh-khulafa-minhaj-1434 p.295}
 
-## حملہ
-البرک نے معاویہ کو نشانہ بنایا اور انہیں سجدے کی حالت میں ضرب لگائی، جس سے ان کے کولھے پر زخم آیا، مگر معاویہ فوت نہ ہوئے۔ {cite:tarikh-khulafa-minhaj-1434 p.295}
+## ہڑتال
+البراق نے معاویہ کو چنا اور مسجد میں اس کے کولہوں پر مارا، لیکن معاویہ نہیں مرا۔ {cite:tarikh-khulafa-minhaj-1434 p.295}
 
-## نام کا اختلاف
-میوزیم کے ڈیٹا کے مطابق طبری کے ہاں ان کا نام حجاج بن عبداللہ الصریمی ہے، اور مسعودی نے تیسرے شخص کا نام زاذویہ مولیٰ بنی العنبر بتایا ہے۔ {cite:tabari-tarikh-abu-al-fadl} {cite:muruj-al-dhahab}
+## نام کا فرق
+میوزیم کے ریکارڈز میں درج ہے کہ الطبری میں ان کا نام حجاج بن عبداللہ السریمی ہے، اور المسعودی نے تیسرے شخص، زادویح، جو بنو الانبار کا موکل تھا، کا ذکر کیا۔ {cite:tabari-tarikh-abu-al-fadl} {cite:muruj-al-dhahab}

@@ -2,10 +2,11 @@
 id: event/nuwayri-shaqhab-702
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/nuwayri-shaqhab-702.md}
 ---
 ## خلاصہ
-نويری نے 29 شعبان 702ھ/18 اپریل 1303ء کو امیر علاء الدین مغلطائی کے شانہ بشانہ منگولوں کے خلاف لڑائی میں حصہ لیا، اسی لیے اپنے دائرۃ المعارف کے فنِ تاریخ میں منگولوں کی جنگ اور شقحب کی فتح کو عینی شاہد کی حیثیت سے بیان کر سکے {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}۔
+النویری نے 29 شعبان 702 / 18 اپریل 1303 کو منگول شہزادہ علاء الدین کے ساتھ منگولوں کے خلاف جنگ میں حصہ لیا۔ اس کے لیے، انہوں نے منگولوں کے خلاف جنگ اور شغاب کی فتح کو اپنی انسائیکلوپیڈیا کے تاریخی حصے میں عینی شاہد کے طور پر بیان کیا {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.
 
-## شقحب کی فتح
-شقحب — دمشق کے قریب، اوائل رمضان 702ھ — وہ جنگ تھی جس میں مملوک شام پر آخری بڑی ایلخانی یلغار ٹوٹ گئی؛ ابن تیمیہ بھی وہاں موجود تھے۔ دیوانی کاتب کا مغلطائی کے ساتھ لڑنا اسے تفصیل مشاہدے سے بیان کرنے کا موقع بخشا {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}۔
+## انتصار شجب
+شہفر — دمشق کے قریب رمضان 702 کے اوائل میں — وہ لڑائی تھی جس نے مملوک شام پر آخری بڑے ایلخانی حملے کو توڑ دیا؛ ابن تیمیہ بھی موجود تھے۔ منگولوں کے ساتھ لڑنے والے دیوان افسر نے انہیں افواہوں کے بجائے مشاہدے کے ذریعے تفصیلات بیان کرنے کی اجازت دی {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.

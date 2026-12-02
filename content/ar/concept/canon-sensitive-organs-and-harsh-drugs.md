@@ -1,11 +1,12 @@
 ---
 id: concept/canon-sensitive-organs-and-harsh-drugs
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-sensitive-organs-and-harsh-drugs.md}
 ---
 ## موجز
-يضيف ابن سينا طريقاً ثالثاً لمراعاة قوة العضو هو ذكاء الحس وكلاله، فالأعضاء العصبية الذكية الحس يتوقى فيها الأدوية الرديئة الكيفية واللذاعة والمؤذية كاليتوعات، ويعدد ثلاثة أصناف يتحاشى استعمالها {cite:canon-ibn-sina-print-v1 p.270}.
+يضيف ابن سينا طريقة ثالثة لوزن قوة العضو، وهي حدة أو خمول معناه: في الأعضاء العصبية الحساسة بشدة يتجنب المخدرات ذات الجودة الرديئة، سواء كانت عضية أو ضارة، مثل الحبوب الصغيرة، ويذكر ثلاث فئات من المخدرات التي يجب تجنبها {cite:canon-ibn-sina-print-v1 p.270}.
 
-## الأصناف الثلاثة
-الأدوية التي يتحاشى عن استعمالها ثلاثة أصناف: المحللات، والمبردات بالقوة، والتي لها كيفيات مخالفة كالزنجار وأسفيذاج الرصاص والنحاس المحرق وما أشبهها. وبهذا ينتهي تفصيل اختيار الدواء بحسب طبيعة العضو {cite:canon-ibn-sina-print-v1 p.270}.
+## الفئات الثلاث
+الأدوية التي يجب تجنبها تنقسم إلى ثلاث فئات: المذابات، تلك التي تبرد في قوتها، وتلك ذات الصفات المتعارضة مثل الخضر، الرصاص الأبيض، النحاس المحترق وما شابه. وبهذا ينتهي حساب اختيار الدواء بناء على طبيعة العضو {cite:canon-ibn-sina-print-v1 p.270}.

@@ -1,11 +1,12 @@
 ---
 id: event/birth-al-mizzi-654
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/birth-al-mizzi-654.md}
 ---
 ## موجز
-وُلد جمال الدين أبو الحجاج يوسف بن الزكي عبد الرحمن بن يوسف بن علي بن عبد الملك بن أبي الزهر القضاعي الكلبي المزي في عاشر ربيع الآخر سنة ٦٥٤هـ بظاهر حلب {cite:tarikh-islam-dhahabi p. 486}، ويحدد ابن حجر الموضع بالمعقلية {cite:durar-kamina-jil-1993 4/457}، ونسبت دائرة المعارف إليه أنه وُلد قرب حلب من أصل عربي {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
+جمال الدين أبو الحجاج يوسف بن الزكي عبد الرحمن بن يوسف بن علي بن عبد الملك بن أبي الزهر القادري الكلبي المزي ولد في 10 ربيع الثاني 654 خارج حلب {cite:tarikh-islam-dhahabi p. 486}; ابن حجر يذكر المنصب بأنه المقيلية {cite:durar-kamina-jil-1993 4/457}، وتسجل موسوعة الإسلام أنه ولد بالقرب من حلب من أصل عربي {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
 
-## نشأته
-انتقل صغيراً مع والديه إلى المزة، وهي قرية عامرة خارج دمشق، فتلقى فيها تعليماً تقليدياً في القرآن وبعض الفقه {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}، وحفظ القرآن وتفقه للشافعي مدة {cite:tarikh-islam-dhahabi p. 488}.
+## النشأة
+انتقل مع والديه في طفولته إلى القرية المزدهرة خارج دمشق، حيث تلقى تعليما تقليديا في القرآن الكريم وبعض الفقه {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}; حفظ القرآن ودرس الفقه الشافعي لفترة {cite:tarikh-islam-dhahabi p. 488}.

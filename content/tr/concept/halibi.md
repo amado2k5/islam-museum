@@ -2,19 +2,19 @@
 id: concept/halibi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/halibi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/halibi.md}
 ---
 
 ## Doğa
-Üretra adı verilen bir bitki, bandajlama ve askı gibi iyileştirici özelliklere sahip ve gül gibi güçlü bir bileşik olduğu için kullanılır. {cite:canon-ibn-sina-print-v1 p.488}
+Bitki, üreter şişliğini tedavi etme özelliğine sahip olması, ister kompres olarak ister vücuda uygulanarak Halep olarak adlandırılır; gül benzeri özelliklere sahiptir. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Baskı
-Isı ile birlikte soğutma gücüne sahiptir. {cite:canon-ibn-sina-print-v1 p.488}
+Belirli bir miktarda ısı üretimiyle ilişkili soğutma kapasitesine sahiptir. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Fiiller ve Özellikler
-Analizör ve onu çalıştıran bir soğutma kuvveti var. {cite:canon-ibn-sina-print-v1 p.488}
+Erir ve ferahlatıcı, dışarı atıcı bir güce sahiptir. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Üyelerin Faydaları
-Tümörler ve püstüller: Üreter ona bağlıysa ve bununla pansuman yapılmasına ek olarak bir semptomu iyileştirir. {cite:canon-ibn-sina-print-v1 p.488}
+Şişlik ve sivilceler: Kitap, üreter vücutta asılı kaldığında oluşan şişliği tedavi ettiğini iddia eder ve kompresör olarak uygulandığında daha da fazla kullanılır. {cite:canon-ibn-sina-print-v1 p.488}
 

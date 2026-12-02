@@ -2,19 +2,20 @@
 id: concept/darw
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/darw.md}
 ---
 ## ماہیت
-ضرو معروف ہے، اور رب الضرو، جو اس کا گوند ہے، مکہ لایا جاتا ہے اور اسی نام سے پکارا جاتا ہے {cite:canon-ibn-sina-print-v1 p.721}۔
+ڈر مشہور ہے، اور ڈر مکہ گیا اور اسے یہ نام دیا گیا۔ {cite:canon-ibn-sina-print-v1 p.721}
 
 ## مزاج
-تیسرے درجے میں گرم اور پہلے میں تر {cite:canon-ibn-sina-print-v1 p.721}۔
+تیسری ڈگری تک گرمی اور پہلی ڈگری تک نمی {cite:canon-ibn-sina-print-v1 p.721}
 
-## افعال اور خواص
-جلا دینے والا، تحلیل کرنے والا اور بدن کی گہرائی سے کھینچنے والا؛ اس کا گوند کمکام کے درخت کا گوند ہے، قوت میں اللاذن کی طرح اور خوشبودار، عورتوں کی خوشبو میں حلب کے ساتھ داخل ہوتا ہے، جیسا کہ لفظ چھپا ہے اور یہاں اس کی تشریح نہیں کی گئی {cite:canon-ibn-sina-print-v1 p.721}۔
+## افعال اور خصوصیات
+یہ پاک کرتا ہے، پگھلتا ہے، اور جسم کی گہرائیوں سے نکالا جاتا ہے؛ اس کی گم کامکام کے درخت کی رال ہے، جیسے طاقتور درخت میں، اور اس کی خوشبو دودھنے میں داخل ہوتی ہے، عورتوں کی خوشبو دودھ دہنے میں داخل ہوتی ہے۔ یہ لفظ یہاں چھپا ہوا ہے اور وضاحت نہیں کی گئی {cite:canon-ibn-sina-print-v1 p.721}
 
 ## سر کے اعضاء
-رب الضرو منہ سے رطوبت کے بہنے اور منہ کے زخموں میں بہت نافع ہے {cite:canon-ibn-sina-print-v1 p.721}۔
+Derv منہ سے نمی نکالنے اور السر پیدا کرنے کے لیے بہت مفید ہے۔ {cite:canon-ibn-sina-print-v1 p.721}
 
 ## اخراجی اعضاء
-اس میں پیٹ کو روکنے والی قوت ہے {cite:canon-ibn-sina-print-v1 p.721}۔
+اس کے اندر ایک قوت ہے جو پیٹ کو باندھتی ہے {cite:canon-ibn-sina-print-v1 p.721}

@@ -2,14 +2,16 @@
 id: event/fariskur-louis-captured-648
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/fariskur-louis-captured-648.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/fariskur-louis-captured-648.md}
 ---
-## Resumen
-El año 648 H comenzó con los francos en Mansura, mientras que los musulmanes se enfrentaron a ellos con ventaja. Se les habían cortado las líneas de suministro y una enfermedad había afectado a sus caballos. Su rey, Luis, decidió marchar de noche hacia Damietta, pero los musulmanes se percataron {cite:shadharat-dhahab p. 247-248}.
+## Sinopsis
+Cuando comenzó el año 648 H, los británicos estaban en Mansurah y los musulmanes eran dominantes en su contra porque se habían cortado los suministros a los europeos y la enfermedad se había propagado entre sus caballos. Por ello, su rey Francisco tenía la intención de dirigirse hacia Damieta por la noche, pero los musulmanes se enteraron. {cite:shadharat-dhahab p. 247-248}۔
 
-Los francos habían construido un puente sobre el Nilo, pero dejaron una sección sin terminar. La gente cruzó ese hueco y los rodeó. Quinientos de los mejores jinetes de Luis se reunieron y cargaron contra los musulmanes en un solo ataque. Los musulmanes les abrieron paso, y cuando estuvieron en medio del grupo, los musulmanes los rodearon y ninguno de ellos escapó {cite:shadharat-dhahab p. 248}.
+## Puente y batalla
+Los francos habían construido un puente sobre el Nilo, parte del cual habían dejado atrás, y la gente lo cruzó y se reunió a su alrededor. Francisco fue rodeado por quinientos de sus valientes jinetes, y atacaron a los musulmanes en una sola manifestación. Los musulmanes les dejaron el camino, pero cuando llegaron entre ellos, los musulmanes los rodearon y ninguno sobrevivió. {cite:shadharat-dhahab p. 248}۔
 
-Luis capturó a la familia de Sayf al-Din al-Qaymari, quien había fundado el hospital en el barrio de Salihiyya de Damasco. Ibn Hamawiyya dijo que el número de prisioneros superaba los veinte mil, entre ellos reyes y hombres de alto rango; el número de muertos alcanzó los siete mil, y alrededor de doscientos musulmanes murieron como mártires {cite:shadharat-dhahab p. 248}.
+Los franceses capturaron a la familia de Saif ad-Din al-Qaymari, que había construido un maristán en Salihiya, en Damasco. Sa'd al-Din ibn Hamawayh dice que los prisioneros sumaban algo más de veinte mil, incluidos reyes y nobles, y que los muertos eran siete mil, y que unos doscientos musulmanes fueron mártires. {cite:shadharat-dhahab p. 248}۔
 
-Al-Malik al-Muʿazzam Turanshah le otorgó cincuenta túnicas de honor a los altos mandos francos. Luis se negó a usarlas y dijo que su reino era igual al del gobernante de Egipto, por lo que ¿cómo podría ponerse su túnica? Estuvo retenido en Mansura el primer día de Muharram. Entonces comenzaron las negociaciones para la devolución de Damietta y el pago de una gran suma de dinero {cite:shadharat-dhahab p. 248}.
+## Prisionero y paz
+Malik Mu'azzam Turan Shah dio cincuenta túnicas a los jefes de los francos, pero los franceses se negaron a llevarlas, diciendo: "Mi reino es igual al del rey de Egipto, ¿cómo puedo llevar sus túnicas?" Fue encarcelado en Mansura, y esto ocurrió el primer día de Muharram. Luego hubo negociaciones sobre el regreso a Damieta y la mercancía pesada. {cite:shadharat-dhahab p. 248}۔

@@ -1,14 +1,15 @@
 ---
 id: concept/foods-for-each-temperament
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/foods-for-each-temperament.md}
 ---
 ## موجز
-يوجز ابن سينا حاجة أصحاب الأمزجة من الغذاء: السوداوي إلى مرطب كثير مسخن قليل، والصفراوي إلى ما يرطب ويبرد، ومن يتولد فيه دم حار إلى أغذية باردة قليلة الغذاء، ومن يتولد فيه دم بلغمي إلى أغذية قليلة الغذاء فيها سخونة وتلطيف {cite:canon-ibn-sina-print-v1 p.229}.
+يحدد ابن سينا بإيجاز ما يحتاجه كل نوع من الأخلاط من الطعام: الكئيب، الترطيب الكبير والدفء، الصفراوي الذي يرطب ويبرد، من دمه أطعمة ساخنة باردة قليلة الغذاء، ومن دمه أطعمة بلغمية قليلة التغذية مع دفء وتوهين {cite:canon-ibn-sina-print-v1 p.229}.
 
-## السوداوي والصفراوي
-السوداوي يحتاج إلى غذاء مرطب كثيراً مسخن قليلاً، والصفراوي إلى ما يرطب ويبرد {cite:canon-ibn-sina-print-v1 p.229}.
+## كئيبا وعصبي
+الكئيب يحتاج إلى طعام يرطب كثيرا وقليل الدفء؛ والصفراء يحتاج إلى ما يرطب ويبرد {cite:canon-ibn-sina-print-v1 p.229}.
 
-## الدموي والبلغمي
-ومن كان الدم المتولد فيه حاراً فيحتاج إلى أغذية باردة قليلة الغذاء، ومن كان ما يتولد فيه من الدم بلغمياً فيحتاج إلى أغذية قليلة الغذاء فيها سخونة وتلطيف {cite:canon-ibn-sina-print-v1 p.229}.
+## ذات دم حار ودم بلغمي
+من يكون الدم الناتج فيه ساخنا يحتاج إلى أطعمة باردة قليلة التغذية؛ ومن يكون الدم المتولد فيه بلغميا يحتاج إلى أطعمة قليلة التغذية تحمل الدفء والتوهين {cite:canon-ibn-sina-print-v1 p.229}.

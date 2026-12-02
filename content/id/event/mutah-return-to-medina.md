@@ -2,13 +2,13 @@
 id: event/mutah-return-to-medina
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mutah-return-to-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/mutah-return-to-medina.md}
 ---
-## Ringkasan
-Ketika pasukan [[event/battle-of-mutah|Mu'tah]] mendekati Madinah, Nabi dan umat Muslim keluar untuk menemuinya, dan anak-anak itu datang dengan sangat intens. Ibn Ja'far mencarinya, sehingga Abdullah dibawa dan dibawa ke hadapannya. {cite:ibn-hisham-saqqa}
+## Ikhtisar
+Ketika tentara adalah [[event/battle-of-mutah|Cocok]] Ia mendekati Madinah, Nabi dan umat Muslim keluar untuk menerimanya, dan anak-anak mulai berlari. Ia meminta untuk bertemu Ibn Ja'far, lalu ia membawa Abdullah dan membawanya kepadanya. {cite:ibn-hisham-saqqa}
 
-## Firman Nabi
-Beberapa orang mendesak tentara untuk melemparkan debu dan berteriak, 'Wahai lari.' Nabi menjawab: 'Mereka tidak melarikan diri, tetapi mereka adalah orang benar, insya Allah.' {cite:ibn-hisham-saqqa}
+## Kata-kata Nabi
+Beberapa orang melemparkan debu ke arah tentara dan berteriak, "Kalian yang melarikan diri!" Nabi menjawab, "Mereka bukan musuh, melainkan mereka yang akan melanjutkan pertempuran atas kehendak Tuhan." {cite:ibn-hisham-saqqa}
 
-Salamah ibn Hisham [[person/salama-ibn-hisham|tinggal]] di rumah karena takut malu. {cite:ibn-hisham-saqqa}
+[[person/salama-ibn-hisham|Salama bin Hisham]] Dia tetap di rumah, takut kalah. {cite:ibn-hisham-saqqa}

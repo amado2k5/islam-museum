@@ -2,12 +2,13 @@
 id: concept/adillat-al-qibla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/adillat-al-qibla.md}
 ---
-## خلاصہ
-ابن فضل اللہ العمری نے «مسالک الابصار» کا چوتھا باب قبلے اور اس کے دلائل کے لیے مخصوص کیا۔ {cite:umari-masalik-1924 pp. 11, 128-129}
+## جائزہ
+ابن فضل اللہ العمری نے اپنی کتاب *المسالیق الابصار* کے چوتھے باب کو قبلہ اور اس کی دریافت کے شواہد کے لیے وقف کیا۔ {cite:umari-masalik-1924 pp. 11, 128-129}
 
-## استدلال کے طریقے
-العمری نے کعبہ کی سمت معلوم کرنے کے چار دلائل ترتیب دیے: ستارے، پھر ہوائیں، پھر پہاڑ، پھر دریا۔ وہ انہیں ان طریقوں کے طور پر بیان کرتے ہیں جن پر شہروں کے لوگ فلکی اصولوں کی باریک ایجادات سے پہلے اعتماد کرتے تھے۔ {cite:umari-masalik-1924 pp. 11, 128-129}
+## رہنمائی کے طریقے
+العمری چار شواہد پیش کرتے ہیں تاکہ کعبہ کی سمت معلوم کی جا سکے، اس ترتیب میں: ستارے، ہوائیں، پہاڑ اور دریا۔ وہ انہیں وہ سڑکیں قرار دیتے ہیں جن پر شہر کے باشندے فلکیاتی تعمیر سے پہلے انحصار کرتے تھے۔ {cite:umari-masalik-1924 pp. 11, 128-129}
 
-ہر دلیل کی تفصیل یہاں درج نہیں، اس کے لیے مزید ماخذ درکار ہے۔
+ہر گائیڈ کی تفصیلات یہاں ذکر نہیں کی گئیں اور اس کے لیے کسی اور ماخذ کی ضرورت ہے۔

@@ -2,11 +2,12 @@
 id: concept/bab-al-rayyan
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/bab-al-rayyan.md}
 ---
 
-## خلاصہ
-باب الریان جنت کے آٹھ دروازوں میں سے ایک ہے جو اللہ نے روزہ داروں کے لیے مخصوص کیا، ان کے سوا کوئی اس میں شریک نہیں۔ اس کا نام ریّ — پیاس بجھنے — سے ہے، دنیا میں روزہ داروں کی پیاس کی طرف اشارہ {cite:sharh-sahih-muslim-al-nawawi}۔
+## جائزہ
+باب الریان ایک کمیٹی کے آٹھ دروازوں میں سے ایک ہے جو خدا کی طرف سے روزے کے لیے مقرر کی گئی ہے، اور اس کے ذریعے کوئی اس کا مقابلہ نہیں کر سکتا۔ اسے 'راعی' کہا جاتا ہے — جس کا مطلب ہے پیاس کے مقابلے میں پینا پیٹ بھرنا، جو اس دنیا میں روزے رکھنے والوں کی پیاس کی طرف اشارہ کرتا ہے {cite:sharh-sahih-muslim-al-nawawi}.
 
 ## سنت میں
-صحیحین میں سہل بن سعد سے ہے کہ نبی نے فرمایا: «جنت میں ایک دروازہ ہے جسے الریان کہا جاتا ہے؛ قیامت کے دن روزہ دار اس سے داخل ہوں گے اور ان کے سوا کوئی داخل نہ ہوگا؛ کہا جائے گا روزہ دار کہاں ہیں؟ وہ کھڑے ہو جائیں گے اور ان کے سوا کوئی داخل نہ ہوگا؛ جب وہ داخل ہو جائیں گے تو دروازہ بند کر دیا جائے گا» {cite:sahih-al-bukhari}۔
+دو صحیح میں، جو سہل بن سعد سے ہیں، نبی فرمایا: "جنت میں ایک دروازہ ہے جسے الریان کہتے ہیں؛ روزہ قیامت کے دن داخل ہوتا ہے، اور صرف وہی داخل ہوتے ہیں۔ فرماتے ہیں: روزہ کہاں ہے؟ وہ چڑھتے ہیں، اور صرف وہی داخل ہوتے ہیں؛ اور جب وہ داخل ہوتے ہیں تو بند ہوتا ہے اور ان کے بعد کوئی داخل نہیں ہوتا۔" {cite:sahih-al-bukhari}.

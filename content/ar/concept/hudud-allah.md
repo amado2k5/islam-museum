@@ -1,17 +1,18 @@
 ---
 id: concept/hudud-allah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/hudud-allah.md}
 ---
 ## موجز
-يقرأ الشعراوي «حدود الله» في الميراث والنكاح وغيرهما فواصل تمنع التباس الحق بالحق أو بالباطل. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2036}
+يقرأ الشعروي "حدود الله" في الميراث والزواج والأحكام الأخرى كفاصل يمنع الحق من الاندماج مع آخر أو مع الظلم. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2036}
 
-## حد الملكية وحد الجوار
-يفرّق الشعراوي بين حد يُمنع فيه التعدي على ملك الغير، وحد يُقام لمنع الضرر بالجار، كأن يترك الزارع مسافة في أرضه حتى لا تتعدى المياه إلى أرض جاره. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2037}
+## حد الملكية وحدود الجيران
+يفصل بين حد لا يجوز تجاوزه في الملكية وحد يحدد لمنع ضرر الجار، مثل ترك فجوة في الأرض حتى لا تصل المياه إلى حقل الجار. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2037}
 
-## الأمر والنهي
-يقول الشعراوي إن قوله تعالى «تلك حدود الله فلا تعتدوها» يتعلق بالأوامر، وإن قوله «فلا تقربوها» يتعلق بالنواهي، فالنهي يُتجنَّب بالابتعاد عن مواضعه. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2037}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2038}
+## الأمر والحظر
+يقول إن "هذه هي حدود الله، لا تتجاوها" يتعلق بالوصايا، و"لا تقترب منها" يتعلق بالحظر، لذا يحافظ على الحظر بالابتعاد عن مناسباته. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2037}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2038}
 
-## ما لم يُعرض هنا
-هذا الباب تفسيري في الغالب، ولم يُعرض فيه خلاف فقهي محدد في هذه الصفحات.
+## غير متحقق هنا
+هذا المدخل في الغالب تفسيري، ولا يوجد خلاف قانوني محدد في هذه الصفحات.

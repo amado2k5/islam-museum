@@ -1,14 +1,15 @@
 ---
 id: place/tebnine
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/tebnine.md}
 ---
-## موجز
-تبنين في معجم البلدان بلدة في جبال بني عامر المطلة على بانياس، بين دمشق وصور. {cite:mujam-al-buldan-sader-1995 2 p.14}
+## نظرة عامة
+في مجمع البلدان، تبنين هي مدينة في جبال بني أمير تطل على بنيس، بين دمشق وصور. {cite:mujam-al-buldan-sader-1995 2 p.14}
 
 ## في معجم البلدان
-يضبط ياقوت الاسم بكسر التاء وتسكين الباء وكسر النون وياء ساكنة ونون أخرى، ثم يقول إنها بلدة في جبال بني عامر المطلة على بلد بانياس، بين دمشق وصور. والإدخال قصير ولا يذكر عمرانا ولا أعلاما ولا أحداثا، فهو يحفظ الضبط والموضع فقط. {cite:mujam-al-buldan-sader-1995 2 p.14}
+يحدد ياقوت نبرة الاسم، مع كسرا في الحرف الأول، وسوكون في الثاني، وكسرة على الراهبة، ثم يا صامتة وراهبة ثانية. يسميها مدينة في جبال بني أمير تطل على بلاد بني أمير بين دمشق وصور. المدخل قصير ولا يذكر أي مبان أو أشخاص أو أحداث، لذا يحتفظ فقط بالتهجئة والموقع. {cite:mujam-al-buldan-sader-1995 2 p.14}
 
 ## تعريف المتحف
-سجل المتحف يضع تبنين في محافظة النبطية بلبنان، وهذه قراءة المتحف لموضع ياقوت؛ فياقوت لا يذكر النبطية.
+سجل المتحف يضع تبنين في محافظة النبطية في لبنان. هذا هو تفسير المتحف لموقف يعقوب؛ لا يذكر يعقوب النبطية.

@@ -1,14 +1,16 @@
 ---
 id: person/rudhmir-malik-al-jalaliqa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/rudhmir-malik-al-jalaliqa.md}
 ---
-## موجز
-رذمير ملك الجلالقة إلى سنة 332هـ، وقبله على الملك أردون وقبله أذبوشن، كما يذكر المسعودي {cite:muruj-al-dhahab p.359-360}.
+
+## نظرة عامة
+رودمير، ملك الغاليسيين حتى عام 332 ه. قبله كانت الملكية في نصيب أوردونيو، وقبلها أديفونسو، كما يذكر المسعودي {cite:muruj-al-dhahab p.359-360}.
 
 ## وزيره
-استوزر أمية بن إسحاق، أخا وزير عبد الرحمن الناصر المقتول، فدله على عورات المسلمين {cite:muruj-al-dhahab p.359-360}.
+جعل أمية بن إسحاق وزيره، وأخ وزير عبد الرحمن الناصر الذي قتل، وأظهرت له الأموية نقاط ضعف المسلمين {cite:muruj-al-dhahab p.359-360}.
 
-## وقعة سمورة
-كانت الوقعة بينه وبين عبد الرحمن صاحب الأندلس بسمورة في شوال سنة 327هـ. قُتل فيها من المسلمين نحو خمسين ألفاً بعد عبورهم الخندق، بحسب المسعودي {cite:muruj-al-dhahab p.359-360}.
+## معركة سيمانكاس
+وقعت المعركة بينه وبين عبد الرحمن، سيد الأندلس، في سيمانكاس في شوال عام 327 ه. وبحسب المسعودي، قتل حوالي خمسين ألف مسلم هناك بعد عبورهم الخندق {cite:muruj-al-dhahab p.359-360}.

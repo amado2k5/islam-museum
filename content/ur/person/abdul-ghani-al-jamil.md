@@ -2,10 +2,11 @@
 id: person/abdul-ghani-al-jamil
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abdul-ghani-al-jamil.md}
 ---
 ## جائزہ
-عبد الغنی بن جمیل صاحبِ فضل، شاعر اور بغداد کے اعیان میں سے تھے۔ زرکلی نے الاعلام میں انہیں ابن جمیل کے عنوان کے تحت ذکر کیا ہے اور ان کے سال 1194 تا 1279ھ بمطابق 1780 تا 1863ء بتائے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 33}۔
+عبدالغنی بن جمیل ایک عالم، شاعر، اور بغداد کے سب سے نمایاں شخصیات میں سے ایک تھے۔ الزرقیلی نے ان کا ذکر ایک عالم میں ابن جمیل کے نام سے کیا ہے، جس میں ان کے سال 1194 سے 1279 ہجری، 1780 سے 1863 عیسوی کے درمیان ہیں۔ C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 33}.
 
-## سوانح
-وہ بغداد میں احناف کے مفتی رہے اور وہاں آلِ جمیل کے نام سے معروف خاندان کے سربراہ تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 33}۔ زرکلی لکھتے ہیں کہ عبداللہ بہاء الدین آلوسی نے ان کے بارے میں ایک کتاب لکھی جس کا نام الروض الخمیل فی مدائح عبد الغنی الجمیل ⁦(جیسا کہ چھپا ہے)⁩ رکھا {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 33}۔
+## زندگی
+انہوں نے بغداد میں حنفیوں کے مفتی کا عہدہ سنبھالا اور وہاں الجمیل کے نام سے جانے جانے والے خاندان کے سربراہ تھے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 33}. الزرقیلی میں لکھا ہے کہ عبداللہ بہائے الدین العلوسی نے ان کے بارے میں ایک کتاب لکھی جس کا عنوان تھا 'مادیہ عبدالغنی الجمیل کا خوبصورت باغ' ⁦(جیسا کہ عنوان شائع ہوتا ہے)⁩۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 33}.

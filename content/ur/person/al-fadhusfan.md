@@ -2,10 +2,11 @@
 id: person/al-fadhusfan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-fadhusfan.md}
 ---
 ## خلاصہ
-الفادوسفان اصبہان کا مرزبان اور ایک بوڑھا سردار تھا۔ بلاذری کے مطابق ابن بدیل اس کے ہم عصر تھے۔ {cite:futuh-buldan-maarif-1407}
+الفدوسفان، اصفہان کے مرزبان، ایک بزرگ شیخ۔ البلادری کے مطابق وہ ابن بدل کے ہم عصر تھے۔ {cite:futuh-buldan-maarif-1407}
 
 ## صلح
-بلاذری بیان کرتے ہیں کہ اس نے شہر والوں سے خط و کتابت کی مگر انہوں نے اس کا ساتھ چھوڑ دیا، تو وہ تیس تیر اندازوں کے ساتھ کرمان کی طرف بھاگا تاکہ یزدگرد سے جا ملے۔ ابن بدیل اس کے تعاقب میں آئے اور اس کے سامنے آ کر مقابلہ کیا، ان کی ضرب اس کی زین کے آگے کے حصے پر پڑی اور اسے توڑ دیا۔ پھر اس نے اپنے شہر والوں کی طرف سے صلح کی پیشکش کی، جو قبول ہوئی اور اس نے شہر حوالے کر دیا۔ {cite:futuh-buldan-maarif-1407}
+البلذوری روایت کرتا ہے کہ وہ مدینہ کے لوگوں کا خط و کتابت کرنے والا تھا، لیکن انہوں نے اسے چھوڑ دیا۔ وہ تیس بھاگتے ہوئے تیر اندازوں کے ساتھ کرمان کی تلاش میں بزدگرد کا پیچھا کرنے روانہ ہوا۔ ابن بدل نے اس کا پیچھا کیا اور اس کا سامنا کیا، اور اس کا وار زین پر لگا اور اسے توڑ دیا۔ اس نے اپنے شہریوں کی طرف سے اسے امن کی پیشکش کی، اور اس نے قبول کر کے مدینہ کو حوالے کر دیا۔ {cite:futuh-buldan-maarif-1407}

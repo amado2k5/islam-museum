@@ -1,11 +1,12 @@
 ---
 id: place/alti-shahr
 lang: ar
-source_lang: en
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/place/alti-shahr.md}
 ---
 ## نظرة عامة
-ألتي شهر، أي «المدن الست»، اسم لجزء من تركستان الصينية، أو سنكيانغ. {cite:encyclopaedia-of-islam-2 vol. 1 p. 445}
+ألتيشهر، التي تعني 'ست مدن'، هي اسم جزء من تركستان الصينية، أو شينجيانغ. {cite:encyclopaedia-of-islam-2 vol. 1 p. 445}
 
-## المدن الست
-وهي كوتشا وآق سو وأوش تورفان ⁦(أو أوتش تورفان)⁩ وكاشغر ويركند وختن. ويبدو أن الاسم ظهر أولًا في القرن الثامن عشر. وتُضاف أحيانًا يانغي حصار، بين كاشغر ويركند، بوصفها مدينة سابعة، فتُحذف عندئذ إحدى كوتشا أو أوتش تورفان. ولهذا تُسمى البلاد في المصادر الحديثة أحيانًا «جيتي شهر» أي «المدن السبع». {cite:encyclopaedia-of-islam-2 vol. 1 p. 445}
+## ست مدن
+هذه الأسماء هي كوتشا، آق سو، أوش تورفان ⁦(أو أوش تورفان)⁩، كاشغر فيركند، وختين. يبدو أن هذا الاسم ظهر لأول مرة في القرن الثامن عشر. أحيانا تضاف يانغيسار، بين كاشغر وفيركاند، كمدينة سابعة، ثم تم حذف إحدى مدن كوتشا أو أوتش تورفان. لهذا السبب، يطلق على البلاد أحيانا اسم 'جتيشهر' في المصادر الحديثة، وتعني 'سبع مدن'. {cite:encyclopaedia-of-islam-2 vol. 1 p. 445}

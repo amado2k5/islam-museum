@@ -1,14 +1,15 @@
 ---
 id: work/al-hawi-fi-al-tibb
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/al-hawi-fi-al-tibb.md}
 ---
 ## موجز
-كتاب «الحاوي في الطب» لأبي بكر [[person/al-razi-abu-bakr|الرازي]]، وهو كتاب طبي كبير. تعرض النسخة التي قرأناها مجلدها الأول، وفيه ثلاثة أجزاء: أمراض الرأس، وأمراض العين، وأمراض الأذن والأنف والأسنان. {cite:hawi-razi-dar-kutub-ilmiyya p.1}
+"الحوي في الطيب" ⁦(الكتاب الشامل في الطب)⁩ لأبو بكر [[person/al-razi-abu-bakr|الرازي]]، عمل طبي كبير. النسخة المقروءة هنا هي المجلد الأول، الذي يحتوي على ثلاثة أجزاء: أمراض الرأس، أمراض العين، وأمراض الأذن والأنف والأسنان {cite:hawi-razi-dar-kutub-ilmiyya p.1}.
 
 ## الجزء الأول
-يبدأ الجزء الأول بأمراض الرأس. {cite:hawi-razi-dar-kutub-ilmiyya p.5}
+يبدأ الجزء الأول بأمراض الرأس {cite:hawi-razi-dar-kutub-ilmiyya p.5}.
 
-## ملاحظة على الطبعة
-النسخة المقروءة طبعة بيروت الصادرة عن دار الكتب العلمية، ولم يُتحقق بعد من سنة الطبع ولا من تفاصيل المراجعة. ويذكر صفحة العنوان تاريخ وفاة المؤلف بصورة يصعب قراءتها في الاستخراج الآلي، فلم يُدوَّن هذا التاريخ هنا.
+## ملاحظة حول الطبعة
+النص المقروء هو طبعة بيروت التي نشرتها دار الكتوب العلمية. لم يتم التحقق بعد من سنة النشر وتفاصيل مراجعته. تعرض صفحة العنوان تاريخ وفاة المؤلف بشكل يصعب قراءته في الاستخلاص التلقائي، لذا لا يسجل هذا التاريخ هنا.

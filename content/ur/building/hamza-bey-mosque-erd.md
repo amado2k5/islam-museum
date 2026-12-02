@@ -2,17 +2,11 @@
 id: building/hamza-bey-mosque-erd
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 188-189"
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/hamza-bey-mosque-erd.md}
 ---
 ## جائزہ
-مسجد کا نام حمزہ بے کے نام پر ہے کیونکہ یہ اُس قلعچے ⁦(پلانقہ)⁩ میں تھی جو عثمانی دور میں حمزہ بے نے بنوایا؛ یہ سلیمان قانونی کے عہد میں بنی اور 1660 کی دہائی میں بودا کے حاکم اسماعیل پاشا نے اس کی مرمت کی۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}
+حمزہ بے کا نام اس صحن یا قلعے سے ماخوذ ہے جو انہوں نے عثمانی دور میں تعمیر کیا تھا؛ یہ سلیمان اعظم کے دور حکومت میں تعمیر ہوا اور 1860 کی دہائی میں بودا کے گورنر اسماعیل پاشا نے اسے بحال کیا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}
 
 ## تاریخ
-ہنگری میں ترک حکومت ختم ہونے کے بعد یہ ویران رہی اور 1838ء کے سیلاب میں گر گئی، صرف تراشیدہ پتھر کا مینار بچا جسے کے۔ فیرینتسی نے 1970–72ء میں بحال کیا، خراب حصے نئے بنائے اور کنکریٹ کی ایک علامتی محراب بنائی۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189} یہ ہنگری میں باقی تین ترک میناروں میں سے ایک ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}
+ہنگری میں ترک حکمرانی کے خاتمے کے بعد اسے ترک کر دیا گیا اور 1838 میں سیلاب سے تباہ کر دیا گیا؛ صرف اس کا پتھریلا مزار فلٹر شدہ پتھر سے بنا تھا، جسے 1970-1972 کے درمیان کے۔ فرینچزی نے بحال کیا، جس نے خراب شدہ حصے بحال کیے اور علامتی کنکریٹ کا قربان گاہ تعمیر کیا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189} یہ ہنگری میں باقی رہ جانے والے تین ترک میناروں میں سے ایک ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}

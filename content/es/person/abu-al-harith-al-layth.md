@@ -2,13 +2,13 @@
 id: person/abu-al-harith-al-layth
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-al-harith-al-layth.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/abu-al-harith-al-layth.md}
 ---
-## Visión general
+## Resumen
 
-Abu al-Harith al-Layth ibn Khalid de Bagdad es uno de los dos transmisores de la lectura de [[person/al-kisai|al-Kisa'i]], junto con [[person/abu-umar-al-duri|al-Duri]]. Murió en el año 240 de la Hégira. {cite:nashr-dahman-damascus-1345-v1 p. 183}
+Abu al-Haris al-Layt bin Khalid al-Baghdadi, [[person/al-kisai|al-Kisai']] Con al-Duri [[person/abu-umar-al-duri|Uno de los narradores de leer juntos]] Él fue uno de ellos. Falleció en el año 240 de la Hégira. {cite:nashr-dahman-damascus-1345-v1 p. 183}
 
-## Su posición
+## Estado
 
-Ibn al-Jazari lo describe como confiable, firme defensor de la lectura, exacto y verificador, y cita a al-Dani diciendo que fue uno de los principales compañeros de al-Kisa'i. {cite:nashr-dahman-damascus-1345-v1 p. 183} De él, Muhammad ibn Yahya, quien murió en el año 288 de la Hégira, tomó la lectura; al-Dani lo llamó el más distinguido de los discípulos de Abu al-Harith. {cite:nashr-dahman-damascus-1345-v1 p. 183}
+Ibn al-Jazari dice que lo leyó de forma fiable, repudiada y meticulosa, y cita a Al-Hafiz al-Dani como uno de los principales compañeros de al-Qisa'i. {cite:nashr-dahman-damascus-1345-v1 p. 183} Muhammad ibn Yahya, que murió en 288 H, adquirió esta técnica de él, y al-Dani lo describió como el compañero más distinguido de Abu al-Harit. {cite:nashr-dahman-damascus-1345-v1 p. 183} Según Ibn al-Jazari, las cadenas en la narración de al-Kisai son la segunda cadena tras la narración de al-Duri.

@@ -1,16 +1,17 @@
 ---
 id: group/hururiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/hururiyya.md}
 ---
-## موجز
-أول معسكر اعتزالي للخوارج، سُمّوا بحروراء، وهي قرية من قرى الكوفة اجتمعوا فيها. {cite:muruj-al-dhahab p.685}
+## نظرة عامة
+أول معسكر منسحب للخوارج، سمي على اسم حروعة، وهي قرية في الكوفة حيث تجمعوا. {cite:muruj-al-dhahab p.685}
 
-## الاجتماع في حروراء
-انحاز عن علي اثنا عشر ألفاً من القراء وغيرهم بعد صحيفة التحكيم. جعلوا عليهم شبيب بن ريعي التميمي، وعلى صلاتهم عبد الله بن الكواء اليشكري. {cite:muruj-al-dhahab p.685}
+## التجمع في هارورا'
+انفصل اثنا عشر ألفا، عن القارئ وغيرهم، عن علي بعد وثيقة التحكيم. وضعوا عليهم شبين بن رعي التميمي، وفوق صلواتهم عبد الله بن الكوى اليشقوري. {cite:muruj-al-dhahab p.685}
 
 ## مناظرة علي
-خرج إليهم علي وناظرهم، فدخلوا الكوفة. كانوا ينادونه وهو على المنبر: «جزعت من البلية ورضيت بالقضية، لا حكم إلا لله»، فيجيبهم: «حكم الله أنتظر فيكم». {cite:muruj-al-dhahab p.685}
+خرج علي إليهم وناقش معهم، فدخلوا الكوفة. وبينما كانوا ينادون عليه وهو على المنبر: "لقد حزنتم من المحاكمة وقبلتم التحكيم؛ لا حكم إلا حكم الله"، أجابهم: "أنتظر حكم الله عليكم." {cite:muruj-al-dhahab p.685}
 
-وانظر أيضاً [[group/khawarij|الخوارج]].
+انظر أيضا [[group/khawarij|الخوارج]].

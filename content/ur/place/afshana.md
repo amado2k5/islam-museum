@@ -2,15 +2,16 @@
 id: place/afshana
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/afshana.md}
 ---
-## موجز
-افشنہ [[place/bukhara|بخارا]] کے قریب ایک گاؤں ہے، جہاں [[person/ibn-sina|ابن سینا]] پیدا ہوئے۔
+## جائزہ
+افشانہ: ایک قریبی گاؤں [[place/bukhara|بخاری]], جہاں [[person/ibn-sina|سال کا بیٹا]] پیدا ہوا۔
 
-مزید ماخذ درکار ہے: اس مکان کے ڈیٹا میں اس بات کا کوئی ماخذ شامل نہیں۔
+ایک اضافی ماخذ کی ضرورت ہے: مقام کے ڈیٹا کے پاس اس معلومات کے لیے کوئی ماخذ نہیں ہے۔
 
-## یاقوت کی معجم البلدان میں
+## معجم البلدان میں
 
-یاقوت اس نام کو ہمزہ پر فتحہ، فاء پر سکون، نقطے والی شین پر فتحہ، اور آخر میں نون اور ہا کے ساتھ ضبط کرتے ہیں، اور اسے بخارا کے دیہات میں شمار کرتے ہیں۔ {cite:mujam-al-buldan-sader-1995 1 p.231}
+یعقوب نے اس نام کو حمزہ پر فتحہ، الفا پر سکون، ٹانگ پر نقطے والی فتحہ، اور آخری راہبہ اور الح کے ساتھ نام دیا۔ وہ افشنا کو بخارا کے دیہات میں شامل کرتے ہیں۔ {cite:mujam-al-buldan-sader-1995 1 p.231}
 
-یاقوت کا اندراج اتنا ہی مختصر ہے اور اس گاؤں کی مزید تفصیل نہیں دیتا۔ ابن سینا کی ولادت کا ذکر یاقوت سے نہیں، بلکہ موجودہ ریکارڈ اور اس کے اپنے ماخذوں سے ہے۔ {cite:mujam-al-buldan-sader-1995 1 p.231}
+یاقوت کا داخلہ بہت مختصر ہے۔ گاؤں کی مزید تفصیل فراہم نہیں کی گئی، اس لیے ایک سالہ بچے کی پیدائش کی تفصیلات موجودہ ریکارڈز اور ان کے اپنے ذرائع سے حاصل کی گئی ہیں، یاقت سے نہیں۔ {cite:mujam-al-buldan-sader-1995 1 p.231}

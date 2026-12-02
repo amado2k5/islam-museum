@@ -1,18 +1,19 @@
 ---
 id: concept/jahr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/jahr.md}
 ---
 
-## موجز
+## نظرة عامة
 
-الجهر والإسرار في العبادة يتعلقان بقدر رفع الصوت أو خفضه، وتختلف المذاهب في حدهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6639}
+تتعلق كلمة Jahr ⁦(مسموع)⁩ وsirr ⁦(أبكم)⁩ في العبادة بالصوت النطق القوي، وتختلف المدارس في حدود كل منهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6639}
 
-## الجهر في الصلاة
+## أصوات الصلاة
 
-يسن للإمام الجهر بالقراءة في الصلوات الجهرية عند المالكية والشافعية والحنابلة، ويرى الحنفية أنه مخير بين الجهر والإسرار. ويسن الإسرار بالتعوذ عند جمهور المذاهب. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6643}
+يقول المالكيون والشافعيون والحنبليون إن الإمام يتلو الصلوات بصوت مسموع؛ أما الحنفية فكان يتركونه يختارون بين الضوضاء والصمت. تمارس معظم المدارس السنة، باحثة عن اللجوء بصمت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6643}
 
-## مواضع أخرى
+## أماكن أخرى
 
-يسن جهر الإمام بالتسميع، ويختلف الفقهاء في جهر المنفرد بالتسليم. ويستحب الجهر بالخطبة وتفخيمها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6653}
+يقول الإمام بصوت عال رد التسبيح، ويختلف الفقهاء على أن المصلي الوحيد ينطق التحية بصوت عال. ينصح برفع الصوت أثناء العظة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6653}

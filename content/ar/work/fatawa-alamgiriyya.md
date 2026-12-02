@@ -1,13 +1,13 @@
 ---
 id: work/fatawa-alamgiriyya
 lang: ar
-source_lang: ar
-translators: []
-status: { review: published }
-provenance: { generated_by: "Claude Code (Lane B6 worker, packet b6-oxford-3)", model: claude-sonnet-5-5, run: b6-oxford-3-2026-11-16, source: "The Oxford Dictionary of Islam, t125 entries e638, read through the Wayback Machine (captures listed in data provenance)" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/fatawa-alamgiriyya.md}
 ---
 ## موجز
-الفتاوى العالمگيرية مدونة في المذهب الحنفي أمر بها الإمبراطور المغولي أورنگزيب، بحسب قاموس أكسفورد للإسلام. {cite:oxford-dictionary-of-islam e638}
+فتاوى العلمغرية هي مجموعة من الآراء القانونية الحنفية التي أعدها الحاكم المغولي أورنجزيب، وفقا لقاموس أكسفورد للإسلام. {cite:oxford-dictionary-of-islam e638}
 
 ## في قاموس أكسفورد للإسلام
-يصف قاموس أكسفورد للإسلام الفتاوى العالمگيرية بأنها جمع لآراء المذهب الحنفي المعتمدة، أمر بها الإمبراطور المغولي أورنگزيب عالمگير الذي حكم من 1658 إلى 1707، وأنجزها فريق من العلماء برئاسة الشيخ نظام برهانپوري. ويعدّها من أوسع موسوعات الفقه الحنفي، ويقول إنها ما زالت شديدة التأثير في جنوب آسيا. {cite:oxford-dictionary-of-islam e638}
+في قاموس أكسفورد للإسلام، تعد فتاوى العلمغرية مجموعة من الآراء القانونية الموثوقة للحنفيين. تم أمرها من قبل الحاكم المغولي أورنجزيب عالمغير، الذي حكم من 1658 حتى 1707، وأعدها مجموعة من العلماء الدينيين تحت إشراف الشيخ نظام برهانبوري. يصنفها القاموس من بين أكثر المختصات الحنفية اكتمالا ويقول إنها لا تزال تحمل وزنا كبيرا في جنوب آسيا. {cite:oxford-dictionary-of-islam e638}

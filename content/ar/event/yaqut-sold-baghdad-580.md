@@ -1,11 +1,12 @@
 ---
 id: event/yaqut-sold-baghdad-580
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/event/yaqut-sold-baghdad-580.md}
 ---
 ## موجز
-أُخذ ياقوت أسيراً من بلاد الروم وهو في غاية الصغر، وحُمل إلى بغداد في الخامسة أو السادسة، فابتاعه التاجر عسكر بن النصر الحموي المتوفى سنة ٦٠٦هـ {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}.
+تم أسر ياقوت من الأراضي الرومانية في سن صغيرة جدا وأخذ إلى بغداد في السنة الخامسة أو السادسة، حيث توفي التاجر عسكار بن النصر الحماوي، الذي توفي عام 606 ه {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}.
 
 ## في الكتاب
-سمّاه مولاه ياقوتاً — وهو من أسماء الأحجار الكريمة التي كانت تُطلق على الموالي — وألحق به اسم عبد الله، وأدخله الكتاب ليتعلم حتى ينتفع به في ضبط تجارته، فقد كان عسكر أمّياً لا يحسن خطاً ولا علماً سوى التجارة {cite:encyclopaedia-of-islam-2 vol. 11 p. 264} {cite:shadharat-dhahab p. 121} {cite:mawsuat-a3lam-ulama-adaba p. 277}.
+سماه معلمه يعقوبة—أحد الأحجار الكريمة التي أعطيت للموولي—وسماه عبد الله، ثم أدخله في كتاب ليدرس ليتمكن من الاستفادة من مهاراته في إدارة حرفته. جندي أمي ماهر في الكتابة وذو معرفة إلا في التجارة {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}, {cite:shadharat-dhahab p. 121}, {cite:mawsuat-a3lam-ulama-adaba p. 277}.

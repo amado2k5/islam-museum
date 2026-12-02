@@ -2,12 +2,13 @@
 id: person/sawran
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sawran.md}
 ---
-## خلاصہ
-سوران وہ شخصیت ہیں جن کا ذکر البلاذری نے [[event/al-mufarraj-fortresses|مفرج کے قلعوں]] کے واقعے میں کیا ہے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+سوران، ایک شخصیت جس کا ذکر بیلڈوری نے ایک رپورٹ میں کیا [[event/al-mufarraj-fortresses|المفارج کا قلعہ]] {cite:futuh-buldan-maarif-1407}.
 
-## البلاذری کے ہاں ان کا واقعہ
-مفرج بن سلام کے بعد وہ "الارض الکبیرہ" میں کھڑے ہوئے۔ انہوں نے اپنا قاصد [[person/al-mutawakkil|متوکل]] کے پاس بھیجا تاکہ وہ ان کے لیے عہد نامہ اور ولایت کا خط مانگے، لیکن قاصد کے واپس آنے سے پہلے ہی متوکل فوت ہو گئے۔ عہد نامہ معلق رہا یہاں تک کہ امیرُ المؤمنین کے آزاد کردہ غلام وصیف نے ان کے لیے اسے جاری کیا اور [[person/al-mustain|مستعین]] کے زمانے میں نافذ کیا۔ {cite:futuh-buldan-maarif-1407}
+## ان کی رپورٹ البلدھوری میں
+المفریج بن سلام کے بعد 'عظیم سرزمین' میں بغاوت کی۔ انہوں نے اپنا ایلچی بھیجا [[person/al-mutawakkil|المتوکل]] چارٹر اور تقرری کا خط طلب کرنے کے لیے، لیکن المتوکل ایلچی کے واپس آنے سے پہلے ہی انتقال کر گئے۔ چارٹر زیر التوا رہا جب تک کہ اسے واصف، جو قائد مومنین کے ایجنٹ تھے، نے جاری نہیں کیا اور اسی وقت اسے پھانسی دی گئی [[person/al-mustain|المستعین]] {cite:futuh-buldan-maarif-1407}.
 
-ایک نسخے میں ان کا نام "سودان" بھی آیا ہے۔ {cite:futuh-buldan-maarif-1407}
+ایک ورژن میں یہ نام "سوڈان" کے طور پر ظاہر ہوتا ہے {cite:futuh-buldan-maarif-1407}.

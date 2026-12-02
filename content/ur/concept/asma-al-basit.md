@@ -2,11 +2,12 @@
 id: concept/asma-al-basit
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-basit.md}
 ---
 
-## موجز
-الباسط: باسط — جو جسے چاہے رزق فراخ کرے اپنی فضل سے۔ یہ ترمذی کی روایت میں اسمائے حسنیٰ کی گنتی کا نمبر 21 ہے {cite:jami-al-tirmidhi}؛ ابن قیم جوزیہ نے جلاء الافہام میں ان ناموں کی تشریح کا باب الگ کیا {cite:jala-afham-ibn-qayyim}۔
+## خلاصہ
+البسط: وہ جو جس کو چاہے روزی فراہم کرتا ہے اور اپنی رحمت سے اسے بڑھاتا ہے۔ یہ ابو ہریرہ کی حدیث میں اللہ کے سب سے خوبصورت ناموں کی فہرست میں اکیسواں نام ہے جو الترمذی میں ذکر ہوا ہے {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے جلال الافام میں ان ناموں کی وضاحت کے لیے ایک باب وقف کیا ہے {cite:jala-afham-ibn-qayyim}.
 
 ## سنت میں
-ابو ہریرہ کی روایت: «اللہ کے نامیران نام ہیں، سو کم ایک؛ جو انہیں یاد رکھے جنت میں داخل ہوگا» {cite:sahih-muslim}۔
+انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.

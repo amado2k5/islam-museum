@@ -1,15 +1,15 @@
 ---
 id: concept/baliladj
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/baliladj.md}
 ---
-
 ## Nature and selection
-Close in nature to the myrobalan, and its kernel is sweet and near the hazelnut {cite:canon-ibn-sina-print-v1 p.398}.
+Close to myrobolan by nature; its almond is sweet and resembles hazelnut {cite:canon-ibn-sina-print-v1 p.398}.
 
 ## Temperament and actions
-Cold in the first degree and dry in the second {cite:canon-ibn-sina-print-v1 p.398}. It has a light cleansing power and an astringent power {cite:canon-ibn-sina-print-v1 p.398}.
+Cold at the first degree and dry at the second degree {cite:canon-ibn-sina-print-v1 p.398}. It has slightly cleansing and astringent properties {cite:canon-ibn-sina-print-v1 p.398}.
 
 ## Uses by organ
-Food organs: it strengthens the stomach by tanning and binding, and helps its looseness and moisture; nothing tans the stomach better {cite:canon-ibn-sina-print-v1 p.398}. Excretory organs: it sometimes binds the belly, and according to some only softens it, which is the apparent view; it helps the straight intestine and the anus greatly {cite:canon-ibn-sina-print-v1 p.398}.
+Food organs: it would strengthen the stomach by tanning and tightening it, helping against its sagging and moisture; nothing would tan it better {cite:canon-ibn-sina-print-v1 p.398}. Excretory organs: it sometimes tightens the belly; according to some, it only softens it, a view the book considers apparent; it would be very useful for the rectum and anus {cite:canon-ibn-sina-print-v1 p.398}.

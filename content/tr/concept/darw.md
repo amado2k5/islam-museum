@@ -2,20 +2,20 @@
 id: concept/darw
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/darw.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/darw.md}
 ---
 ## Doğa
-Düşman iyi bilinir ve onun yapıştırıcısı olan Kötülüğün Efendisi Mekke'ye getirilir ve bu isimle anılır {cite:canon-ibn-sina-print-v1 p.721}
+Durr iyi bilinir ve Durr Mekke'ye gitmiş ve bu isim verilmiştir. {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Baskı
-Üçüncüde sıcak, ilk {cite:canon-ibn-sina-print-v1 p.721} nem.
+Üçüncü dereceye kadar sıcak ve birinci dereceye kadar nemli {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Fiiller ve Özellikler
-Jalaa, vücudun derinliklerinden gelen çekici bir analizcidir ve sakızı kumkam ağacı gibidir, güçlü bir kulak gibidir, iyi ve Halep'teki kadınların iyiliğine girer, çünkü kelime burada basılmıştır ve açıklanmamıştır {cite:canon-ibn-sina-print-v1 p.721}
+Arındırır, erir ve vücudun derinliklerinden çekilir; sakızı Kamkam ağacından alınan reçinedir, güçlü olanlar gibi, kokusu girer, kadın kokusu sağıma girer. Kelime burada basılmıştır ve açıklanmamıştır {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Baş organları
-Kötülüğün Efendisi, ağızdan ve yaralarından nemi uzaklaştırmada çok faydalıdır {cite:canon-ibn-sina-print-v1 p.721}
+Derv, ağızdan nemi boşaltmak ve ülserlere neden olmak için çok faydalıdır. {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Üyelerin Tartışılması
-Karın için mantıklı bir güce sahiptir {cite:canon-ibn-sina-print-v1 p.721}
+İçinde karnını bağlayan bir güç var {cite:canon-ibn-sina-print-v1 p.721}

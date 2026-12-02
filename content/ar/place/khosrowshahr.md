@@ -1,11 +1,12 @@
 ---
 id: place/khosrowshahr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/khosrowshahr.md}
 ---
-## موجز
-خسروشهر بلدة في محافظة أذربيجان الشرقية، يسجلها المعهد الألماني للآثار موضعًا مأهولًا وموقعًا أثريًا. {cite:idai-gazetteer 2733884}
+## نظرة عامة
+خسروشهر هي مدينة في محافظة أذربيجان الشرقية، وقد سجلها المعهد الألماني للآثار كمكان مأهول وموقع أثري. {cite:idai-gazetteer 2733884}
 
 ## في فهرس المعهد الألماني للآثار
-يسجل فهرس المعهد الألماني للآثار هذا الموضع برقم 2733884 باسم «Khosrowshahr» بالحروف اللاتينية، ويصنفه موضعًا مأهولًا وموقعًا أثريًا، وأصله في التسلسل الإداري محافظة أذربيجان الشرقية. ويورد الاسم الفارسي «خسرو شهر»، ويربطه بالرقم 127219 في جيونيمز. {cite:idai-gazetteer 2733884}
+يدرج iDAI.gazetteer التابع للمعهد الألماني للآثار هذا المكان تحت رقم 2733884 مع الاسم المفضل «خسروشهر» ⁦(بالفارسية، بالترجمة اللاتينية)⁩، ويصنف كمكان مأهول وموقع أثري؛ والدته في التسلسل الهرمي هو الوحدة الإدارية محافظة أذربيجان الشرقية. يسجل الشكل الفارسي «خسرو شهر» ويربط المكان بالأسماء الجيولوجية رقم 127219. {cite:idai-gazetteer 2733884}

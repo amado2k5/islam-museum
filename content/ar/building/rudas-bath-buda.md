@@ -1,18 +1,13 @@
 ---
 id: building/rudas-bath-buda
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 44-45"
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/rudas-bath-buda.md}
 ---
 ## نظرة عامة
-يقع حمّام الأعمدة الخضراء على ضفة الدانوب قبالة تل گرز إلياس ⁦(گلرت)⁩، وبُني بأمر صوقوللي مصطفى باشا والي بودا سنة 1556. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} وهو أفخم حمّام حراري تركي في المجر، بقبة قطرها عشرة أمتار، ويأتيه الماء من مغارة گل بابا قبالته عبر الطريق. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
+يقع حمام يديركلي ⁦("العمود الأخضر")⁩ على ضفة نهر الدانوب المواجه لتل غورز إيلياس ⁦(جيليرت)⁩، وقد بني بأمر من سوكولو مصطفى باشا، حاكم بودا، في عام 1556. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} إنه أفخم حمام حراري تركي في المجر، بقبة قطرها عشرة أمتار، وتأتي مياهها من كهف غول بابا المقابل للطريق مباشرة. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
 
-## داخله وحاله
-الداخل الذي وصفه أوليا چلبي بثماني قباب كبيرة عالية العقود وحوض عظيم ما زال سليماً إلى اليوم. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} ووُسّع بعد نهاية الحكم العثماني بمبانٍ ملحقة، وما زال يؤدي وظيفته حمّاماً. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}
+## الوضع الداخلي والحاضر
+الداخلية التي وصفها إيفليا تشليبي — ثمانية قباب عظيمة ذات أقواس عالية حول بركة كبيرة — لا تزال سليمة. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45} تم توسيعها بمباني ملحقة بعد انتهاء الحكم العثماني ولا تزال تستخدم كحمام. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 45}

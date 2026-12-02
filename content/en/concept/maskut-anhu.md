@@ -1,14 +1,16 @@
 ---
 id: concept/maskut-anhu
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/concept/maskut-anhu.md}
 ---
-## Overview
-What is passed over in silence (*maskut 'anhu*) is what no text has mentioned either prohibiting or requiring. {cite:ibn-rajab-jami-ulum-hikam}
+## Synopsis
+A silent one in which there is neither a written prohibition nor an obligation. {cite:ibn-rajab-jami-ulum-hikam}
 
-The hadith of Abu Tha'laba al-Khushani divides legal obligation into four kinds: obligations, which must not be neglected; limits, which must not be exceeded; prohibitions, which must not be violated; and things God passed over in silence out of mercy to people, not out of forgetfulness, so they are not to be searched for. {cite:ibn-rajab-jami-ulum-hikam}
+## discomfort distribution
+Abu Thalaba al-Khashni's hadith divides suffering into four types: duties that should not be neglected, limits that should not be exceeded, prohibitions that should not be violated, and those things upon which Allah has remained silent out of mercy upon people without forgetfulness, so that they should not be investigated. {cite:ibn-rajab-jami-ulum-hikam}
 
-A report from Abu al-Darda' says that what is passed over in silence is pardoned, and one from Salman as a *mawquf* (ending at a Companion) says that it is among what God has pardoned. The original position regarding what is passed over in silence is the absence of prohibition, as Ibn Rajab sets out. {cite:ibn-rajab-jami-ulum-hikam}
+And it is narrated from Abu Darda that whoever remains silent is forgiven, and it is narrated from Salman that he is among those things Allah has forgiven. And in the silence of it, the original non-prohibition exists, as Ibn Rajab presents. {cite:ibn-rajab-jami-ulum-hikam}
 
-It is based on the chapter on [[concept/halal-haram|the lawful and the unlawful]]. {cite:ibn-rajab-jami-ulum-hikam}
+This is based on the chapter on [[concept/halal-haram|Halal and Haram]]. {cite:ibn-rajab-jami-ulum-hikam}

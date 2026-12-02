@@ -1,19 +1,21 @@
 ---
 id: concept/habb-al-qilqil
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/habb-al-qilqil.md}
 ---
 
 ## الماهية
-الأبيض أكبر من القرطم، ليس بخالص الاستدارة، ينكسر عن لبّ دهنيّ طيّب الطعم. {cite:canon-ibn-sina-print-v1 p.491}
-قال بعضهم: هو بزر الرمّان البرّي. وحسب حاشية المحقّق هو حبّ الرمان. {cite:canon-ibn-sina-print-v1 p.491}
+النوع الأبيض أكبر من زهرة الزعفر، وليس دائريا تماما، ويتحول إلى حبة دهنية ولذيذة. {cite:canon-ibn-sina-print-v1 p.491}
+يقول البعض إنها بذور رمان بري. ملاحظة المحرر تحدد ذلك كبذور رمان. {cite:canon-ibn-sina-print-v1 p.491}
 
 ## الأفعال والخواص
-مقليّه أخفّ. {cite:canon-ibn-sina-print-v1 p.491}
+النوع المحمص أخف وزنا. {cite:canon-ibn-sina-print-v1 p.491}
 
 ## المنافع بحسب الأعضاء
-آلات المفاصل: يقوّي الأبدان المسترخية. {cite:canon-ibn-sina-print-v1 p.491}
-الزينة: مسمّن. {cite:canon-ibn-sina-print-v1 p.491}
-أعضاء الرأس: مصدّع، وخصوصاً إذا تُنقل به على الشراب العتيق. {cite:canon-ibn-sina-print-v1 p.491}
-أعضاء الغذاء: الإكثار منه يتخم ويهيض، وإذا أُكل بالطبرزذ والسكر والعسل كان أجود هضماً، والمقليّ أجود، والصغير شديد اللذع للمعدة. {cite:canon-ibn-sina-print-v1 p.491}
+المفاصل: تقوي الأجسام المرتخية. {cite:canon-ibn-sina-print-v1 p.491}
+الزخرفة: تسمن. {cite:canon-ibn-sina-print-v1 p.491}
+أعضاء الرأس: يسبب صداعا، خاصة عند تناوله مع النبيذ المعتق. {cite:canon-ibn-sina-print-v1 p.491}
+أعضاء الهضم: الإفراط فيه يسبب الاكتمال وعسر الهضم؛ عند تناوله مع حلوى السكر والسكر والعسل فإنه يهضم بشكل أفضل؛ النوع المحمص أفضل؛ النوع الصغير يلسع المعدة بشدة. {cite:canon-ibn-sina-print-v1 p.491}
 

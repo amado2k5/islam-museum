@@ -2,10 +2,11 @@
 id: event/death-al-ashari-324
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/death-al-ashari-324.md}
 ---
-## خلاصہ
-ابو الحسن اشعری سن 324ھ، بمطابق 935-936ء، کو بغداد میں فوت ہوئے، اور حنابلہ اور علما کی ایک جماعت نے ان پر تنقید کی {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} {cite:fihrist-ibn-al-nadim pp. 648-649}۔
+## جائزہ
+ابو الحسن العشری 324/935-6 میں بغداد میں وفات پا گئے، اور حنبلی اور علماء کے ایک گروہ نے ان کے نظریات پر تنقید کی۔ {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} {cite:fihrist-ibn-al-nadim pp. 648-649}.
 
-## ان کی آخری وصیت
-بیہقی ظاہر بن احمد سرخسی سے روایت کرتے ہیں: جب بغداد میں ان کے گھر ان کا آخری وقت قریب آیا تو انہوں نے مجھے بلایا اور فرمایا: «گواہ رہو کہ میں اہلِ قبلہ میں سے کسی کو کافر نہیں کہتا، کیونکہ سب ایک ہی معبود کی طرف اشارہ کرتے ہیں؛ یہ سب محض عبارتوں کا اختلاف ہے» {cite:siyar-alam-nubala 15/86}۔
+## اس کی وصیت
+البیحقی ظہیر ابن احمد السرخسی کے ذریعے روایت کرتے ہیں: جب الاشعری کا خاتمہ قریب آیا، جب وہ بغداد میں تھے، انہوں نے مجھے فون کیا اور کہا: "گواہ ہوں کہ میں اعلان کرتا ہوں کہ کوئی مسلمان کافر نہیں سمجھا جائے گا، کیونکہ ہر کوئی عبادت کا ایک ہی موضوع اپناتا ہے؛ یہ صرف اظہار کا فرق ہے۔" {cite:siyar-alam-nubala 15/86}.

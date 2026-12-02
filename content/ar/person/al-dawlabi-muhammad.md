@@ -1,11 +1,12 @@
 ---
 id: person/al-dawlabi-muhammad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-dawlabi-muhammad.md}
 ---
-## موجز
-أبو بشر محمد بن أحمد بن حماد بن سعد الأنصاري بالولاء الوراق الرازي الدولابي؛ كان عالماً بالحديث والأخبار والتواريخ، سمع الأحاديث بالعراق والشام وروى عن محمد بن بشار وأحمد بن عبد الجبار العطاردي وخلق كثير؛ روى عنه الطبراني وأبو حاتم بن حبان البستي. {cite:wafayat-ayan}
+## نظرة عامة
+أبو بشر محمد بن أحمد بن حماد بن سعد الأنصاري من حيث الورق، من راي الدولبي؛ كان ملما بالحديث والأخبار والتاريخ، وقد سمع الأحاديث في العراق وسوريا ونقلت من محمد بن بششار وأحمد بن عبد الجبار العتريدي وعظيم؛ ونقل الطبراني وأبو حاتم بن هبان البسطي منه. {cite:wafayat-ayan}
 
-## تصانيفه
-له تصانيف مفيدة في التاريخ ومواليد العلماء ووفياتهم، واعتمد عليه أرباب هذا الفن في النقل وأخبروا عنه في كتبهم ومصنفاتهم المشهورة — فقد كان من الأعلام الذين يرجع إليهم وكان حسن التصنيف. {cite:wafayat-ayan}
+## أعماله
+لديه أعمال مفيدة عن التاريخ وولادة وموت العلماء؛ كان أساتذة هذا الفن يعتمدون عليه في النقل ويروون عنه في كتبهم وأعمالهم الشهيرة — وكان من بين المرجعين الذين استند إليهم الناس، وكاتبا بارعا. {cite:wafayat-ayan}

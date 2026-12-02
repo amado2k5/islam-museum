@@ -1,13 +1,14 @@
 ---
 id: concept/abjad-kings-etymology
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/abjad-kings-etymology.md}
 ---
-## موجز
-يروي المسعودي أن أحرف الجمل، وهي تسعة وعشرون حرفاً يدور عليها حساب الجمل، هي على أسماء ملوك قوم شعيب من بني المحض بن جندل بن يعصب بن مدين. {cite:muruj-al-dhahab p.459}
+## نظرة عامة
+يروي المسعودي أن حروف الأبجد، التي تضم تسعة وعشرين حرفا، والتي يستند إليها حساب قيم الحروف ⁦(حصاب الجمع)⁩، سميت على أسماء ملوك شعب شعيب من بني المهد بن جندل بن يصعب بن مديان. {cite:muruj-al-dhahab p.459}
 
 ## الأسماء
-وأبجد ملك مكة وما يليها من الحجاز. وهوز وحطي ملكان ببلاد وج، وهي أرض الطائف وما اتصل بها من نجد. وكلمن وسعفص وقرشت ملوك مدين، وقيل ببلاد مصر. {cite:muruj-al-dhahab p.459}
+كان أبجد ملك مكة ومحيطها في الحجاز. كان حواز وحطي ملكين في أرض الوج، وهي أرض الطائف وأجزاء نجد التي انضمت إليها. كان كلمان وصفاس وقراشات ملوك مديان، ويقال إنهم كانوا في أرض مصر. {cite:muruj-al-dhahab p.459}
 
-يذكر المسعودي أن في الأحرف أقوالاً غير هذا الوجه، ولا تفصلها البيانات هنا.
+يشير المسعودي إلى وجود روايات أخرى عن الرسائل غير هذه الرسائل، والتي لا توضحها السجلات هنا.

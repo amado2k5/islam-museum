@@ -2,11 +2,11 @@
 id: event/crusaders-pass-konya-490
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/crusaders-pass-konya-490.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/crusaders-pass-konya-490.md}
 ---
 ## Ringkasan
-Pada tahun 1097 M, pasukan Perang Salib Pertama menyeberangi [[place/konya|Konya]] (Iconia) dalam perjalanannya melalui Anatolia, tetapi tidak menemukan benteng yang berguna di sana, melainkan mendapat manfaat dari kebun buah di sekitarnya. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
+Pada tahun 1097, tentara Perang Salib Pertama melewati hampir [[place/konya|Konya]] (Iconium) selama perjalanannya melalui Anatolia; dia tidak menemukan benteng yang dapat digunakan di sana, tetapi dia bisa menikmati taman-taman di sekitar kota. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
 
 ## Basis Bizantium
-Selama berabad-abad penaklukan Arab, Konya adalah pangkalan militer Bizantium yang dihindari dan dikumpulkan oleh penyerang, baik ke Tarsus maupun ke Cappadocia melalui rute utara, itulah sebabnya jarang disebutkan dalam buku berita militer. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}
+Selama berabad-abad penaklukan Arab, Konya adalah pangkalan militer Bizantium yang sengaja dilewati oleh para penyerang, lebih memilih Tarsus atau Cappadocia dengan mengikuti rute utara; karena alasan ini, kota ini jarang disebutkan dalam sejarah militer. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 287}

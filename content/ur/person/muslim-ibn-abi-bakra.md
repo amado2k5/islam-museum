@@ -2,10 +2,12 @@
 id: person/muslim-ibn-abi-bakra
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muslim-ibn-abi-bakra.md}
 ---
-## خلاصہ
-مسلم بن ابی بکرہ، [[person/abu-bakra-al-thaqafi|ابو بکرہ الثقفی]] کے بیٹے، بصرہ کے بلال آباد میں تیسرے حمام کے مالک۔ وہ [[event/basra-bathhouse-permissions|بصرہ کے حماموں کی اجازت]] کے واقعے میں ذکر ہوتے ہیں۔ {cite:futuh-buldan-maarif-1407}
 
-## حمام کا واقعہ
-وہ حمام سے ہر روز تقریباً ایک ہزار درہم اور کافی کھانا لیتے۔ ان کے والد نے کہا کہ میں انہیں کسی سرکاری عہدے کا اہل نہیں سمجھتا، اور نہ ہی یہ دیکھتا ہوں کہ وہ نفع میں اپنے بھائیوں سے کم ہوں، اس لیے انہوں نے یہ حمام اپنے بھائی عبد الرحمن کے نام وصیت کیا۔ عبد الرحمن نے ان کی آمدنی ظاہر کی اور لوگوں کو حمام بنانے کی اجازت دی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+مسلم ابن ابی بکرہ، ابن [[person/abu-bakra-al-thaqafi|ابو بکرا التركفی]]، بصرہ کے تیسرے حمام کے مالک، بلآباد میں، اور ایک روایت میں ذکر کیے گئے [[event/basra-bathhouse-permissions|بصرہ میں حمام قائم کرنے کی اجازت]]. {cite:futuh-buldan-maarif-1407}
+
+## باتھ روم
+وہ روزانہ باتھ ہاؤس سے تقریبا ایک ہزار درہم اور بڑی مقدار میں کھانا لیتے تھے۔ ان کے والد نے کہا کہ وہ انہیں نوکری کے لیے موزوں نہیں سمجھتے اور اپنے بھائیوں کی مدد کی کمی نہیں دیکھتے، اس لیے انہوں نے غسل خانہ اپنے بھائی عبدالرحمن کے حوالے کر دیا۔ عبدالرحمن نے اپنی آمدنی ظاہر کی اور لوگوں کو حمام بنانے کی اجازت دی۔ {cite:futuh-buldan-maarif-1407}

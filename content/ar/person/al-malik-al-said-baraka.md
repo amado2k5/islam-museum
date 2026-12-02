@@ -1,11 +1,12 @@
 ---
 id: person/al-malik-al-said-baraka
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/al-malik-al-said-baraka.md}
 ---
 ## موجز
-الملك السعيد بركة خان ناصر الدين أبو المعالي محمد بن الملك الظاهر بيبرس؛ تملك بعد أبيه سنة ست وسبعين في صفر، وكان شاباً مليحاً كريماً حسن الطباع، فيه عدل ولين وإحسان ومحبة للخير، وله ثمانية عشر عاماً. {cite:shadharat-dhahab p. 632}
+خلف الملك السيد بركة خان ناصر الدين أبو المعلي محمد بن الملك الظاهر بيبرس والده في السنة السادسة والسبعين في صفر. كان شابا طيب القلب وكريم وطيب القلب يتمتع بالعدل واللطف واللطف ومحبة للخير. كان عمره ثمانية عشر عاما. {cite:shadharat-dhahab p. 632}
 
-## خلعه ووفاته
-فخلعوه من الأمر فأقام بالكرك أشهراً، ومات شبه الفجأة في نصف ذي القعدة بقلعة الكرك، ثم نقل بعد سنة ونصف إلى تربة والده، وتملك بعده أخوه خضر. {cite:shadharat-dhahab p. 632}
+## الوضع والوفاة
+أزالوا من هذا المنصب، وبقي في الكراك لعدة أشهر. توفي فجأة تقريبا في وسط ذو القعدة في قلعة كرك. بعد عام ونصف، نقل إلى قبر والده، وبعد ذلك تولى أخوه خضر العرش. {cite:shadharat-dhahab p. 632}

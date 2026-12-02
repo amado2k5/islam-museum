@@ -2,18 +2,14 @@
 id: concept/canon-causes-of-quick-intoxication
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/canon-causes-of-quick-intoxication.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/concept/canon-causes-of-quick-intoxication.md}
 ---
 ## Résumé
-Ibn Sina attribue l’ivresse rapide à un cerveau faible ou chargé d’humeurs, au vin fort, au manque d’aliments et au mauvais régime. Il traite le cas de faiblesse de tête comme le catarrhe ancien {cite:canon-ibn-sina-print-v1 p.239}.
+Ibn Sina cite les causes de l'intoxication rapide comme un cerveau faible, une abondance d'humour en lui, la force du vin, la manque de nourriture et un mauvais régime, et dit que ce qui résulte d'une tête faible est traité comme un vieux catarrhe {cite:canon-ibn-sina-print-v1 p.239}.
 
-## Causes
-Il cite faiblesse cérébrale, abondance d’humeurs cérébrales, force du vin, rareté et mauvaise gestion des aliments et de ce qui les accompagne {cite:canon-ibn-sina-print-v1 p.239}.
+## Les causes
+L'ivresse rapide vient d'un cerveau faible, de nombreux humours en lui, de la force du vin, et de la manque de nourriture et d'une mauvaise gestion de celui-ci et de ce qui l'accompagne {cite:canon-ibn-sina-print-v1 p.239}.
 
-## Tête faible
-Le livre renvoie au traitement du catarrhe ancien et aux emplâtres de ce chapitre, avec faible consommation de boisson {cite:canon-ibn-sina-print-v1 p.239}.
+## La tête faible
+Ce qui résulte d'une faiblesse de la tête est traité comme du vieux catarrhe, avec les pansements mentionnés dans ce chapitre, et une telle personne ne boit qu'un peu {cite:canon-ibn-sina-print-v1 p.239}.

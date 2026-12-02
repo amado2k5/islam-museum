@@ -2,10 +2,13 @@
 id: place/qantarat-al-sayf
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/qantarat-al-sayf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/place/qantarat-al-sayf.md}
 ---
-## Vue d'ensemble
-Al-Idrisi affirme qu'il faut deux jours de marche pour atteindre le pont d'al-Sayf depuis Mardah. Il le qualifie de merveille du monde : une forteresse imprenable se dresse sur le pont même, et ses habitants s'y abritent. On ne peut prendre le pont par les armes que par sa porte. {cite:nuzhat-al-mushtaq-2002 p.546}
+## Résumé
+Le Pont de l'Épée est un grand pont et une solide forteresse qui le protège, et Al-Idrisi le considère comme l'une des merveilles de la terre.
 
-Du pont à Qurriya, il y a deux étapes. Qurriya est une ville située en territoire romain, entourée de remparts imposants, l'une des places fortes les plus sûres et abritant de magnifiques demeures, avec de beaux jardins et de vastes domaines. On y cultive principalement des vignes et des figuiers. {cite:nuzhat-al-mushtaq-2002 p.547}
+## Détails
+Al-Idrisi mentionne qu'il faut deux jours entre Mardah et le Pont de l'Épée, le décrivant comme l'une des merveilles de la terre car c'est une forteresse solide sur ce même pont, et que ses habitants y sont fortifiés. Les combats ne font que retirer le pont de sa porte. {cite:nuzhat-al-mushtaq-2002 p.546}
+
+De Qantarat Al-Seif à la ville de Quriya, il y a deux étapes lumineuses. Quriya est une ville sous domination romaine, avec un solide mur, l'une des plus solides forteresses et les plus belles maisons, et elle possède des jardins et de beaux jardins. Ses plus grands fruits sont les vignes et les figuiers. De Quriya à Qamariya, il faut quatre jours. Qalamriya est une ville sur une montagne ronde avec trois portes. Elle se trouve sur la rivière Mandiq, dont le cours se joint à la mer, et à son embouchure se trouve la forteresse du Mont Mayor. Elle possède des puits sur la rivière, de nombreux vignobles et jardins, de nombreuses cultures, et ses habitants étaient les habitants de Shawka à l'époque romaine. {cite:nuzhat-al-mushtaq-2002 p.547} {cite:nuzhat-al-mushtaq-2002 p.547}

@@ -2,10 +2,11 @@
 id: place/samalut
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/samalut.md}
 ---
 ## خلاصہ
-آئی ڈائی گزیٹیئر سمالوط کو آباد مقام کے طور پر درج کرتا ہے، اور درجہ بندی میں اس کے اوپر محافظہ المنیا ہے۔ {cite:idai-gazetteer 2777626}
+جرمن انسٹی ٹیوٹ آف آرکیالوجی سامالوت کو ایک آباد مقام کے طور پر درج کرتا ہے، اور اس نظام کی ابتدا منیا صوبے میں ہوئی۔ {cite:idai-gazetteer 2777626}
 
-## آئی ڈی اے آئی اشاریے میں
-جرمن آثارِ قدیمہ ادارے کا آئی ڈائی گزیٹیئر اس مقام کو نمبر 2777626 کے تحت آباد مقام کے طور پر درج کرتا ہے، پسندیدہ نام «Samalut» عربی کا حرفی تبادلہ ہے۔ درجہ بندی میں اس کا بالائی مقام انتظامی اکائی «al-Minyā (Muhāfazat)» ہے۔ اس میں مزید نام درج نہیں، اور یہ مقام کو جیونیمز نمبر 349717 سے جوڑتا ہے۔ {cite:idai-gazetteer 2777626}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن انسٹی ٹیوٹ آف آرکیالوجی کے iDAI.gazetteer انڈیکس میں اس جگہ کو نمبر 2777626 کے طور پر درج کیا گیا ہے، اور اس کا پسندیدہ نام "سامالوت" ہے، جو عربی سے لفظی ترجمہ ہے۔ اس ترتیب میں اس کی اصل انتظامی اکائی "منیا ⁦(المحافات)⁩" ہے۔ اس جگہ کے لیے کوئی اور رجسٹرڈ نام درج نہیں ہیں، اور یہ جگہ جیو نیمز میں 349717 نمبر سے منسلک ہے۔ {cite:idai-gazetteer 2777626}
