@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-mercury-distance-and-apparent-size
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-mercury-distance-and-apparent-size.md}
 ---
 ## عطارد
-يذكر النص أن بعد عطارد الأبعد يبلغ مائة وستاً وستين مرة مثل نصف قطر الأرض، وأن اختلاف عظم قطره بين البعد الأبعد والأقرب يكون بمقدار الاثنين والثلث والربع عند الواحد، أي أن عظم قطره يتفاوت بنحو الاثنين والثلث والربع. ويُذكر أن قطره الظاهر أربع دقائق ونصف وسدس تقريباً، وأن عظم جرمه جزء من سبعة عشر جزءاً من جرم الأرض بالتقريب. {cite:zij-sabi-nallino-byblion pp.186-187}
+يحدد النص أبعد مسافة لعطارد بأنها مئة وستة وستين ضعف نصف قطر الأرض. ويعطى التفاوت في حجمه بين أبعد وأقرب مواقعه بحوالي اثنين وثلث وربع إلى واحد. قطره الظاهر حوالي أربعة ونصف وسدس دقيقة من القوس، وحجمه يعادل تقريبا جزء واحد من سبعة عشر من الأرض. {cite:zij-sabi-nallino-byblion pp.186-187}
 
-## الاحتراز في الأرقام
-بعض أرقام عطارد، مثل الجزء من السبعة عشر، مقروءة بصعوبة في المسح، وتُعرض على الأصل قبل الاستشهاد بها. {cite:zij-sabi-nallino-byblion pp.186-187}
+## الحذر من الأرقام
+بعض شخصيات ميركوري، مثل الجزء في الحلقة "سبعة عشر"، يصعب قراءتها في الفحص ويجب مقارنتها بالأصل قبل اقتباسها. {cite:zij-sabi-nallino-byblion pp.186-187}

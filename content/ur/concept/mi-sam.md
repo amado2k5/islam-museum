@@ -2,11 +2,17 @@
 id: concept/mi-sam
 lang: ur
 source_lang: ar
-translators: []
-status: { review: draft }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mi-sam.md}
 ---
 ## خلاصہ
-معصم لغت میں اس جگہ کو کہتے ہیں جہاں بازو پر کنگن پہنا جاتا ہے، یعنی بازو اور ہتھیلی کا جوڑ۔ اصطلاحی معنی بھی یہی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766}
+زبان میں، کلائی بازو پر بریسلٹ کی پوزیشن ہے، اور یہ بازو سے ہتھیلی کا جوڑ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766} کہنی اور جوڑ قریبی تعلق رکھتے ہیں؛ ہر کلائی جوڑ ہے، ہر جوڑ کلائی نہیں ہوتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766}
 
-## احکام
-وضو میں معصم کو دھونا واجب ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766} چوری اور ڈاکے میں جمہور فقہاء کے نزدیک ہاتھ معصم سے کاٹا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766} دونوں ہاتھ معصم سے کٹ جائیں تو پوری دیت، اور ایک ہاتھ کٹے تو آدھی دیت ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14767}
+## کلائی سے متعلق دفعات
+کلائی کو وضو کے دوران دھونا چاہیے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766} چوری اور ڈکیتی کے حوالے سے، زیادہ تر فقہاء نے کہا کہ ہاتھ کاٹنے کی جگہ کلائی ہے، جیسا کہ ابو بکر اور عمر کی رپورٹ اور ایک حدیث میں ہے کہ چور کا ہاتھ کہنی سے کاٹا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766}
+
+## انتقام اور والدین ہونا
+اگر کوئی دوسرے کا ہاتھ بازو سے کاٹتا ہے تو زیادہ تر فقہاء اس کا ہاتھ بازو سے نہیں کاٹتے۔ شافعی بدلہ لینے کے لیے کلائی کاٹتے ہیں کیونکہ وہ سب سے قریبی جوڑ ہے، اور باقی فیصلہ متاثرہ کو ملتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14767} ہاتھوں کی کلائیوں کو کاٹنے کے لیے مکمل خون کی رقم اور ہاتھوں کی کلائیوں کو کاٹنے کے لیے ہاف بلڈ منی کی ذمہ داری پر کوئی اختلاف نہیں، کیونکہ لفظ 'ہاتھ' استعمال ہونے پر ہتھیلی کی طرف اشارہ کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14767}
+
+## مقامات تلاش کریں
+وضو میں، لفظ 'وود' کو چوری میں 'چوری' کہا جاتا ہے، اور انتقام اور خون کے پیسے میں 'خون کی رقم' اور 'جرم' کہا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14767}

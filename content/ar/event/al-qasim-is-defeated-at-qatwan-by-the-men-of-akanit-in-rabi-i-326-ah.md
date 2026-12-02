@@ -1,12 +1,13 @@
 ---
-id: "event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah"
+id: event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah.md}
 ---
 
-## موجز
-يقع قتال بناحية مشرق همدان قرب أكانط، في موضع يسمى قطوان، فيعسكر أهل أكانط على القاسم بن أحمد فتقع الهزيمة على أصحابه ويقتل منهم كثير، فيعود إلى وروَر.
+## نظرة عامة
+وقعت معركة في شرق حمدان، بالقرب من أكانت، في مكان يدعى قطوان. خيم شعب عكانيت ضد القاسم بن أحمد، ورجاله يهزمون ويقتل الكثيرون، فيعود إلى الحرب الحربية.
 
 ## تفصيل
-يذكر الكتاب أن حربا وقعت بناحية مشرق همدان بالقرب من أكانط في موضع يقال له قطوان، وعسكر على القاسم بن أحمد أهل أكانط، فوقعت الهزيمة على أصحابه، وقتل منهم نفر كثير، فعاد إلى وروَر فأقام بها. وكان ذلك في شهر ربيع الأول من سنة ست وعشرين وثلاثمائة.
+يقول الكتاب إن معركة وقعت في شرق حمدان، بالقرب من أكانت، في مكان يدعى قطوان. خيم شعب عكانيت ضد القاسم بن أحمد، وهزم رجاله، قتل كثير منهم، فعاد إلى الحرب وبقي هناك. كان ذلك في ربيع الأول 326 ه. لا يذكر الكتاب أرقاما للقتلى سوى ذكر العدد.

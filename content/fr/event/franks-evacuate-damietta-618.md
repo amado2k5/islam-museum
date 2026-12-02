@@ -2,14 +2,16 @@
 id: event/franks-evacuate-damietta-618
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/franks-evacuate-damietta-618.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/event/franks-evacuate-damietta-618.md}
 ---
-## Résumé
-En 618 H, al-Malik al-Ashraf marcha pour prêter main-forte à son frère al-Kamil, accompagné de l'armée de Syrie. Les Francs sortirent de Damiette avec des cavaliers et des fantassins durant la période de crue du Nil. Ils campèrent près d'un canal, mais les musulmans percèrent le Nil à cet endroit, ce qui ne les empêcha pas d'atteindre Damiette. La flotte arriva et s'empara des bateaux francs ; environ huit cents cavaliers furent capturés, parmi lesquels le seigneur d'Acre et de nombreux fantassins {cite:shadharat-dhahab p. 79}.
+## Synopsis
+En l'an 618, Malik al-Ashraf partit en aide à son frère al-Kamil, et l'armée syrienne était à ses côtés. Durant les jours de l'agression du Nil, les étrangers quittèrent Damiette à cheval et à pied et campèrent sur un canal. Les musulmans relâchèrent l'eau du Nil sur celui-ci, empêchant les Britanniques d'atteindre Damiette. Puis la flotte navale arriva, captura les bateaux des Européens et captura environ huit cents cavaliers, dont le souverain d'Acre et de nombreux fantassins. {cite:shadharat-dhahab p. 79}
 
-Voyant leur défaite, ils demandèrent une trêve à condition de livrer Damiette à al-Kamil, ce qu'il accepta. Ses frères al-Muʿazzam et al-Ashraf vinrent alors à lui avec leurs armées en Rajab. Il organisa un grand banquet, fit venir les rois des Francs et leur offrit des présents, et ses frères se tinrent à son service. Ce fut un jour mémorable. {cite:shadharat-dhahab p. 79}
+## Paix et réception
+Lorsque les Européens virent leur impuissance, ils exigèrent la paix à condition de remettre Damiette à Al-Kamil, et Al-Kamil accepta. Puis, à Rajab, leurs deux frères, Al-Mu'azzam et Al-Ashraf, arrivèrent avec une armée. Al-Kamil organisa un grand festin, convoqua les rois étrangers et leur accorda des récompenses, tandis qu'Al-Mu'azzam et Al-Ashraf restèrent à leur service. Ce fut une journée mémorable. {cite:shadharat-dhahab p. 79}
 
-Raja al-Halli se leva alors et récita un poème dans lequel il désignait les trois frères {cite:shadharat-dhahab p. 79}.
+Puis Rajeh Al-Hilli se leva et récita une qasida à cette occasion, dans laquelle il pointa vers les trois frères. {cite:shadharat-dhahab p. 79}
 
-Cela mit fin à la campagne franque contre Damiette. Les Francs s'en étaient emparés en 616 H après avoir assiégé ses habitants et après qu'une épidémie de peste les eut frappés, mais ils la restituèrent deux ans plus tard, ayant perdu à cause de la faiblesse qu'ils avaient crue être une prise. La leçon de cet épisode resta longtemps gravée dans les mémoires, car on comprit que les terres d'Islam ne se conquièrent que par les faiblesses de leurs habitants, et non par la force de leurs ennemis {cite:shadharat-dhahab p. 66, 79}.
+## Course
+Ainsi, l'expédition des Européens prit fin, au cours de laquelle ils prirent Damiette en 616 Hijri, après avoir assiégé les habitants de la ville et répandu une épidémie là-bas. Deux ans plus tard, ils la revinrent avec la faiblesse qu'ils considéraient comme un butin de guerre. La leçon de cet incident resta longtemps ancrée dans le cœur des gens : que les villes islamiques ne sont pas conquises par la force mais par les erreurs de leurs habitants. {cite:shadharat-dhahab p. 66, 79}

@@ -2,10 +2,11 @@
 id: event/conquest-of-ayla-566
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/conquest-of-ayla-566.md}
 ---
-## خلاصہ
-سنہ 566 ہجری میں [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]] مصر سے فرنگیوں کے علاقوں کی طرف روانہ ہوئے، عسقلان، رملہ اور غزہ کے مضافات پر چھاپے مارے، اور فرنگی بادشاہ سے لڑ کر اسے شکست دی۔ پھر وہ مصر لوٹ آئے اور ربیع الآخر کے پہلے عشرے میں ایلہ فتح کیا۔ {cite:kamil-ibn-al-athir p. 31-32}
+## جائزہ
+سال 566 ہجری [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]] اس نے مصر سے فرانک علاقوں کی طرف مارچ کیا اور اشکلون، رملہ اور غزہ کے مضافات پر حملے کیے، فرانک بادشاہ سے لڑائی کی اور اسے شکست دی۔ اس کے بعد وہ مصر واپس آیا اور ربیع الثانی کے پہلے دس دنوں میں آیلا پر قبضہ کر لیا۔ {cite:kamil-ibn-al-athir p. 31-32}
 
 ## فتح
-ابن الاثیر بیان کرتے ہیں کہ صلاح الدین نے الگ الگ حصوں والی کشتیاں بنوائیں، انہیں اونٹوں پر لاد کر ایلہ تک لائے، وہاں انہیں جوڑ کر سمندر میں اتارا، اور شہر کا خشکی و سمندر دونوں سے محاصرہ کیا۔ {cite:kamil-ibn-al-athir p. 31-32} وہ ذکر کرتے ہیں کہ اس نے اہلِ شہر اور جو کچھ وہاں تھا اسے لوٹ لیا۔ {cite:kamil-ibn-al-athir p. 31-32}
+ابن الاثیر روایت کرتا ہے کہ صلاح الدین جہاز ٹکڑوں میں بناتا تھا اور انہیں اونٹوں پر ٹکڑوں میں لے جاتا تھا یہاں تک کہ وہ ایلا پہنچ گیا۔ اس نے انہیں جمع کیا، سمندر میں چھوڑ دیا، اور شہر کو زمین اور سمندر کے ذریعے محاصرہ کیا۔ {cite:kamil-ibn-al-athir p. 31-32} وہ یہ بھی کہتا ہے کہ اس نے اس کے لوگوں اور اس میں موجود ہر چیز کو لوٹ مار کے لیے حوالے کر دیا۔ {cite:kamil-ibn-al-athir p. 31-32}

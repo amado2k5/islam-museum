@@ -2,13 +2,13 @@
 id: event/yaqub-ibn-layth-takes-kirman
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/yaqub-ibn-layth-takes-kirman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/yaqub-ibn-layth-takes-kirman.md}
 ---
-## Ringkasan
-Pada tahun 255 H, terjadi konfrontasi antara Ya'qub ibn al-Layth dan Tuq ibn al-Mughlis di luar Kerman, setelah itu Ya'qub mengambil alih Kerman. {cite:tabari-tarikh-abu-al-fadl j.9 p.382}
+## Ikhtisar
+Pada tahun 255 H, terjadi konfrontasi antara Ya'qub ibn al-Layth dan Tawq ibn al-Mughlis dekat Kerman, setelah itu Ya'qub merebut Kerman. {cite:tabari-tarikh-abu-al-fadl j.9 p.382}
 
-## Setelah Karman
+## Setelah penaklukan Kerman,
 Kemudian Yaqub memasuki Persia dan menangkap Ali ibn al-Husayn ibn Quraysh. {cite:tabari-tarikh-abu-al-fadl j.9 p.384}
 
-Yang tidak disebutkan di sini: rincian konfrontasi dan hasil langsungnya. Sumber tambahan diperlukan. Sejarah insiden di museum didasarkan pada indeks Bagian Sembilan.
+Rincian pertemuan dan konsekuensi langsungnya tidak dibahas di sini; sumber tambahan akan diperlukan untuk melengkapi informasi ini. Tanggal peristiwa yang disebutkan di museum sesuai dengan yang tercantum dalam indeks volume sembilan.

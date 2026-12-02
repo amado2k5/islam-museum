@@ -1,14 +1,15 @@
 ---
 id: event/mecca-flood-865
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mecca-flood-865.md}
 ---
-## موجز
-تذكر «شذرات الذهب» أن [[place/mecca|مكة]] شهدت في صفر سنة 865هـ سيلاً عظيماً. {cite:shadharat-dhahab p. 313}
+## نظرة عامة
+تقرير "شذارة الذهب" يذكر أن [[place/mecca|مكة]] تعرضت لفيضان كبير في صفار 865 ه. {cite:shadharat-dhahab p. 313}
 
 ## ما يقوله المصدر
-لا يزيد النص المتاح على هذا الخبر: شهر الحادثة وسنتها ووصف السيل بأنه عظيم. أما حجم الأضرار أو عدد الضحايا فلم يرد في بيانات الصفحة، ويحتاج إلى مصدر إضافي.
+النص المتاح لا يقدم أي معلومات إضافية حول هذا الموضوع: فقط الشهر والسنة والوصف للفيضان باعتباره ذا أهمية. حجم الأضرار أو عدد الضحايا غير مذكور في البيانات على هذه الصفحة ويتطلب مصدرا إضافيا.
 
 ## التاريخ
-التاريخ بالهجري صفر 865هـ، وما يقابله بالميلادي ⁦(نحو نوفمبر 1460م)⁩ تحويل مشتق وليس نصاً في المصدر. {cite:shadharat-dhahab p. 313}
+التاريخ وفقا للتقويم الهجري هو سفر 865 ه. ما يعادله في التقويم الغريغوري ⁦(حوالي نوفمبر 1460 ميلادي)⁩ مشتق منه، ولم يذكر في المصدر. {cite:shadharat-dhahab p. 313}

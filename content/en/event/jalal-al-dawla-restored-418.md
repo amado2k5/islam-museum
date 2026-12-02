@@ -1,11 +1,12 @@
 ---
 id: event/jalal-al-dawla-restored-418
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/jalal-al-dawla-restored-418.md}
 ---
 ## Summary
-In 418 AH the court officials gathered in Baghdad and plotted against the caliph until he removed Abu Kalijar, and the khutba was restored to Jalal al-Dawla Abu Tahir {cite:shadharat-dhahab p. 209}.
+In 418 H, the high court officials gathered in Baghdad and plotted against the caliph until he deposed Abu Kalijar, and the reading of Jalal al-Dawla Abu Tahir's name was restored during the khutba {cite:shadharat-dhahab p. 209}.
 
 ## Context of the dispute
-The troops had turned to King Abu Kalijar when the sultan Sharaf al-Dawla died in 416 AH, and his name was read in the khutba in Baghdad. Then the court officials reversed course and demanded that the khutba be restored to Jalal al-Dawla, who had taken power in Basra {cite:shadharat-dhahab p. 204, 209}.
+After the death of Sultan Sharaf al-Dawla in 416 H, the troops rallied to King Abu Kalijar, and his name was mentioned during the khutba in Baghdad. Subsequently, the high officials reconsidered their position and demanded that the khutba be rededicated to Jalal al-Dawla, who had taken power in Basra {cite:shadharat-dhahab p. 204, 209}.

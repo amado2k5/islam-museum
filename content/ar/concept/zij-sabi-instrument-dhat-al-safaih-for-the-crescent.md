@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-instrument-dhat-al-safaih-for-the-crescent
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-instrument-dhat-al-safaih-for-the-crescent.md}
 ---
 ## موجز
-يصف البتاني طريقة رصد الهلال بآلة تسمى ذات الصفائح، فيُنصب عمود في موضع مكشوف الأفق بارتفاع القامة، ويُدار عليه دائرة مقسّمة بمائة وثمانين، ويُضبط مسطرة أو أنبوب على مركز الدائرة بحسب بُعد سمت الهلال عن المشرق أو المغرب، ثم تُعلَّق ذات الصفائح ويُرفع طرف المسطرة. {cite:zij-sabi-nallino-byblion p.137}.
+يصف البطاني رؤية الهلال باستخدام أداة تسمى ذت الصفائح. يوضع عمود في مكان ذو أفق مفتوح، على ارتفاع الإنسان؛ يرسم عليه دائرة مقسمة إلى درجات؛ يثبت مسطرة أو أنبوب في مركز الدائرة حسب مسافة اتجاه الهلال من الشرق أو الغرب؛ ثم تعلق الأداة ورفع نهاية المسطرة. {cite:zij-sabi-nallino-byblion p.137}.
 
-## اتجاه الرصد
-يقول البتاني إن الناظر يرى الهلال مع اتجاه المسطرة أو الأنبوب، فيكون خط بصره من موضع الرصد إلى موضع الهلال على هذا الاتجاه، ويعد ذلك صورة شكل ما وصفه. {cite:zij-sabi-nallino-byblion p.138}.
+## خط الرؤية
+يقول إن المراقب يرى الهلال باتجاه المسطرة أو الأنبوب، بحيث يمتد خط رؤيته من مكان الرؤية إلى القمر على ذلك الاتجاه؛ هذه صورة للشكل الذي وصفه. {cite:zij-sabi-nallino-byblion p.138}.

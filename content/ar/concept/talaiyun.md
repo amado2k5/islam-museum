@@ -1,14 +1,16 @@
 ---
 id: concept/talaiyun
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/talaiyun.md}
 ---
 
 ## الماهية
-يسمي الكتاب هذا النبات أبرون البري، وأيضاً الرجلة البرية، وساقه وورقه يشبه ساق الرجلة وورقها. وعند كل ورقة تنبت قضبان تتشعب منها ست أو سبع شعب صغار، ويظهر منها إذا فُرك رطوبة لزجة. وله زهر أبيض وينبت بين الكروم. وحاشية المحقق تعدّه حشيشة البرص. {cite:canon-ibn-sina-print-v1 p.507}
+يقول الكتاب إن هذا النبات يسمى أيضا البري البري والبيرسلان البري. يشبه ساقه وأوراقه تلك الخاصة بالخرطوش. من قاعدة كل ورقة تنمو فروع بها ستة أو سبعة براعم صغيرة، وعند فركه يظهر رطوبة لزجة. له زهرة بيضاء وينمو بين الكروم. تسميه ملاحظة المحرر عشبة الجذام. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## الطبع
-بارد رطب. {cite:canon-ibn-sina-print-v1 p.507}
+بارد ورطب. {cite:canon-ibn-sina-print-v1 p.507}
 
-## الزينة
-يُضمد ورقه على البرص فيُترك ساعات ثم يُستعمل بعده دقيق الشعير. وإذا دُقّ ولُطّخ به البهق في الشمس وترك حتى يجف ثم مُسح، يبرئه كثيراً. {cite:canon-ibn-sina-print-v1 p.507}
+## الزينة والجذام
+يقال إن كمادات الأوراق على الجذام، تترك لفترة ثم تتبعها دقيق الشعير، علاج جيد. طحن ووضع على البهاق، ثم تركه تحت الشمس لتجف ومسحه، يشفى كثيرا، كما يقول الكتاب. {cite:canon-ibn-sina-print-v1 p.507}

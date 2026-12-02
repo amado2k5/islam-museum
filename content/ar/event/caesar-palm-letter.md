@@ -1,15 +1,16 @@
 ---
 id: event/caesar-palm-letter
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/caesar-palm-letter.md}
 ---
-## موجز
-تروي الرواية أن قيصر كتب إلى [[person/umar-ibn-al-khattab|عمر بن الخطاب]] يسأله عن شجرة وصفها له رسله، وأن عمر أجابه. {cite:tarikh-khulafa-minhaj-1434}
+## نظرة عامة
+تقول الرواية إن قيصر كتب إلى [[person/umar-ibn-al-khattab|عمر بن الخطاب]] سأل عن شجرة وصفها له مبعوثيه، فأجاب عليه عمر. {cite:tarikh-khulafa-minhaj-1434}
 
-## الرسالتان
-وصف قيصر في رسالته شجرة تخرج كآذان الحمير، ثم تنشق كاللؤلؤ، وتخضر كالزمرد، وتحمر كالياقوت، ثم تنضج حلوة الطعم، ثم تيبس فتكون زاداً للمقيم والمسافر. وقال إنه لا يعرفها إلا من شجر الجنة إن صدقه رسله. {cite:tarikh-khulafa-minhaj-1434}
+## الحرفتان
+في رسالته وصف قيصر شجرة تخرج كآمع الحمير، ثم تنشق كاللآلئ، وتتحول إلى خضراء كالزمرد وحمراء كالياقوت، ثم تنضج حلوا حسب الطعم، ثم تجف وتصبح مصدر طعام للساكن والمسافر. قال إنه يعرفها فقط كشجرة من الجنة، إذا كان مبعوثوه صادقين. {cite:tarikh-khulafa-minhaj-1434}
 
-وكتب عمر في جوابه إن رسله صدقوه، وإن هذه الشجرة عندهم هي التي أنبتها الله على مريم حين ولدت عيسى. ودعاه إلى تقوى الله وألا يتخذ عيسى إلهاً. {cite:tarikh-khulafa-minhaj-1434}
+كتب عمر في رده أن مبعوثيه قالوا الحقيقة، وأن هذه الشجرة، كما عرفوها، هي التي جعلها الله تنمو لمريم عندما أنجبت يسوع. دعاه إلى خوف الله وألا يأخذ يسوع إلها. {cite:tarikh-khulafa-minhaj-1434}
 
-لا تذكر بيانات الكيان رقم الصفحة ولا سند الخبر؛ يحتاج إلى مصدر إضافي.
+المصدر لا يذكر رقم صفحة ولا سلسلة التقرير. يحتاج إلى مصدر إضافي.

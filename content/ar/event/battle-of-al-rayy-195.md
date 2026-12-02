@@ -1,15 +1,16 @@
 ---
 id: event/battle-of-al-rayy-195
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-al-rayy-195.md}
 ---
-## موجز
-يروي المسعودي أن الأمين أرسل علي بن عيسى بن ماهان في جيش كبير نحو خراسان، فمال إلى رستاق من رساتيق الري. وأقبل طاهر بن الحسين في نحو أربعة آلاف فارس. {cite:muruj-al-dhahab p.375-376}
+## نظرة عامة
+يروي المسعودي أن الأمين أرسل علي بن عيسى بن ماهان على رأس جيش كبير نحو خراسان، فانعطف إلى منطقة في الري. واجهه طاهر بن الحسين مع حوالي أربعة آلاف فارس. {cite:muruj-al-dhahab p.375-376}
 
-## المواجهة
-يذكر المسعودي أن عباس بن الليث ضرب ضربة بيديه جميعاً، وأن طاهراً سُمّي بذلك ذا اليمينين. وذبح علياً رجل يُعرف بطاهر بن الراجي، وتنازعوا في خاتمه ورأسه. {cite:muruj-al-dhahab p.375-376}
+## اللقاء
+يقول المسعودي إن عباس بن الليث ضرب بكلتا يديه، وأن طاهر كان يدعى ذو اليمنين ⁦(رب اليدين)⁩. رجل يعرف باسم طاهر بن الراجي ذبح علي، وتشاجروا على خاتمه ورأسه. {cite:muruj-al-dhahab p.375-376}
 
-كتب طاهر إلى الفضل بن سهل أن رأس علي بين يديه وخاتمه في إصبعه، فسُرّ المأمون وسُلّم عليه بالخلافة. {cite:muruj-al-dhahab p.375-376}
+كتب طاهر إلى الفضل بن سهل أن رأس علي أمامه وخاتمه في إصبعه، فسر المأمون وأن الخلافة مرهونة له. {cite:muruj-al-dhahab p.375-376}
 
-لا يعطي المصدر هنا تاريخاً؛ يحتاج إلى مصدر إضافي.
+المصدر لا يعطي تاريخا هنا. يحتاج إلى مصدر إضافي.

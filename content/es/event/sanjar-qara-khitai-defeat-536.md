@@ -2,11 +2,11 @@
 id: event/sanjar-qara-khitai-defeat-536
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/sanjar-qara-khitai-defeat-536.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/sanjar-qara-khitai-defeat-536.md}
 ---
 ## Resumen
-En 536 H tuvo lugar una gran batalla entre el sultán Sanjar y los turcos no musulmanes más allá del Oxus {cite:shadharat-dhahab p. 591}.
+En el año 536 H, tuvo lugar una gran batalla entre el sultán Sanjar y los turcos no musulmanes más allá del Oxus {cite:shadharat-dhahab p. 591}.
 
 ## La derrota y sus consecuencias
-Los musulmanes fueron golpeados, y Sanjar escapó con un pequeño grupo, tan reducido que llegó a Balkh con solo seis hombres. Su esposa y su hija fueron hechas cautivas, y murieron 100 000 o más de su ejército. Los turcos sumaban 300 000 jinetes, dirigidos por Kuhan el Qara Khitai, quien, a pesar de la grandeza de su Estado, era justo y no concedió a nadie un iqta' en su reino {cite:shadharat-dhahab p. 591, 594}.
+Los musulmanes fueron atacados y Sanjar huyó con un pequeño grupo, tan pequeño que llegó a Balkh con solo seis hombres. Su esposa e hija fueron capturadas, y más de 100.000 soldados de su ejército murieron. Los turcos, que sumaban 300.000 jinetes, estaban liderados por Kuhan, el Qara Khitai, quien, a pesar de la grandeza de su estado, era justo y no concedió iqta a nadie en su reino {cite:shadharat-dhahab p. 591, 594}.

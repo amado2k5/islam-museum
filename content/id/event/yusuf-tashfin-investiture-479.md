@@ -2,11 +2,11 @@
 id: event/yusuf-tashfin-investiture-479
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/yusuf-tashfin-investiture-479.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/yusuf-tashfin-investiture-479.md}
 ---
-## Ringkasan
-Pada tahun 479 H, [[person/yusuf-ibn-tashfin|Yusuf ibn Tashfin]], penguasa Ceuta dan Marrakesh, mengirim pesan kepada Khalifah [[person/al-muqtadi-billah|al-Muqtadi]] meminta agar ia memberinya jabatan kesultanan dan mewarisi tanah yang dimilikinya. {cite:tarikh-khulafa-minhaj-1434 p.652}
+## Ikhtisar
+Pada tahun 479 H, [[person/yusuf-ibn-tashfin|Yusuf bin Tashfin]] Sayyid dari Ceuta dan Marrakech, dikirim kepada Khalifah [[person/al-muqtadi-billah|Pengikut]] Ia meminta agar diberikan gelar Sultan dan memastikan kepemilikan atas tanah yang ia kuasai. {cite:tarikh-khulafa-minhaj-1434 p.652}
 
-## Tiruan
-Al-Muqtadi mengirimkan gelar 'Khul', Al-A'alam, dan Taqlid, serta memberinya gelar 'Panglima Muslim.' Yusuf bersukacita atas hal ini, dan para ahli hukum Maroko senang dengannya. Al-Suyuti menyebutkan bahwa dialah yang mendirikan kota Marrakech. {cite:tarikh-khulafa-minhaj-1434 p.652}
+## Instalasi
+Pengikut itu mengirimkan pakaian upacara, panji, dan lambang serta memberinya gelar "Pemimpin Muslim." Yusuf senang dengan hal ini, dan para ahli hukum Maghreb merasa puas dengannya. Menurut Al-Suyuti, dialah yang mendirikan kota Marrakech. {cite:tarikh-khulafa-minhaj-1434 p.652}

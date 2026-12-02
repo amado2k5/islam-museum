@@ -2,10 +2,11 @@
 id: concept/zij-sabi-solar-eclipse-conjunction-limit
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-solar-eclipse-conjunction-limit.md}
 ---
-## اجتماع اور گرہنی حدود
-سورج گرہن کا باب اجتماع پر اوسط عرضی حرکت کو جانچ کر شروع ہوتا ہے۔ اگر وہ اجتماع اور امتلا کے صفحات کے اوپر درج سورجی گرہنی حدود کے درمیان ہو تو گرہن ممکن ہے؛ اگر ان سے زیادہ یا کم ہو تو کسی اقلیم میں گرہن نہیں ہوتا۔ پھر دیکھا جاتا ہے کہ اجتماع دن میں ہے یا طلوع یا غروب کے قریب، تاکہ معلوم ہو کہ سارا گرہن نظر آئے گا یا حصہ۔ {cite:zij-sabi-nallino-byblion p.161}
+## کنجنکشن اور ایکلپس کی حدود
+سورج گرہن کا باب مڈ لیٹیٹیوڈ کی حرکت کا جائزہ لے کر شروع ہوتا ہے جو کنجکشن صفحے پر ہوتا ہے۔ اگر یہ کنجکشن صفحے پر چھپی ہوئی سورج گرہن کی حدوں اور پورے چاند کے صفحے کے درمیان آتا ہے، تو گرہن ممکن ہے؛ اگر یہ زیادہ ہو یا پیچھے ہٹ جائے تو کسی بھی موسم میں گرہن نہیں ہوگا۔ پھر اکاؤنٹنٹ پوچھتا ہے کہ آیا کنجکشن دن کے دوران ہوتا ہے یا سورج نکلنے یا غروب ہونے کے قریب، تاکہ دیکھا جا سکے کہ پورا یا کچھ حصہ نظر آتا ہے یا نہیں۔ {cite:zij-sabi-nallino-byblion p.161}
 
-## حدود کی پابندی
-متن کہتا ہے کہ جہاں گرہن یقینی نہ ہو وہاں یہ حدود فیصلے کے لیے کام آتی ہیں، اور شک دو قیمتوں کے درمیان ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.161}
+## حد بندی کی پابندی
+متن میں کہا گیا ہے کہ جب گرہن غیر یقینی ہوتا ہے تو حدیں فیصلہ کرنے کے لیے استعمال ہوتی ہیں، اور یہ غیر یقینی صورتحال دو اقدار کے درمیان ہوتی ہے۔ {cite:zij-sabi-nallino-byblion p.161}

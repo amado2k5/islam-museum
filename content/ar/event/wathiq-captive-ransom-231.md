@@ -1,16 +1,17 @@
 ---
 id: event/wathiq-captive-ransom-231
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/wathiq-captive-ransom-231.md}
 ---
-## موجز
-يذكر السيوطي أن الخليفة [[person/al-wathiq|الواثق]] افتدى من الروم في سنة 231هـ ألفاً وست مئة أسير مسلم. {cite:tarikh-khulafa-minhaj-1434 p. 530}
+## نظرة عامة
+يقول السيوتي إنه في عام 231 ه الخليفة [[person/al-wathiq|الواثق]] فدى ألف وستمائة من الأسير المسلمين من البيزنطيين. {cite:tarikh-khulafa-minhaj-1434 p. 530}
 
-## شرط الفداء
-ينقل السيوطي أن [[person/ahmad-ibn-abi-duad|ابن أبي دؤاد]] قال: من قال من الأسرى إن القرآن مخلوق خلّصوه وأعطوه دينارين، ومن امتنع تركوه في الأسر. {cite:tarikh-khulafa-minhaj-1434 p. 530}
+## حالة الفدية
+يروي السيوتي أن [[person/ahmad-ibn-abi-duad|ابن أبي دواد]] قال: من يقول إن القرآن خلق سيطلق سراحه ويعطى دينارين، ومن يرفض يترك في الأسر. {cite:tarikh-khulafa-minhaj-1434 p. 530}
 
-يحتاج إلى مصدر إضافي لتأكيد الواقعة وتفاصيلها، فالمتحف لا يملك إلا هذا الموضع من الكتاب.
+هناك حاجة إلى مصدر ثان لتأكيد الحدث وتفاصيله، حيث أن المتحف يحتوي فقط على هذا المقطع من الكتاب.
 
 ## عند خليفة بن خياط
-يذكر [[person/khalifa-ibn-khayyat|خليفة بن خياط]] في سنة إحدى وثلاثين ومئتين الفداء، وأن القائم عليه أحمد بن سعيد بن سلم الباهلي، وأن من فودي نحو من أربعة آلاف رجل وستمئة سوى النساء والصبيان. {cite:tarikh-khalifa-umari-1985 p. 480}
+[[person/khalifa-ibn-khayyat|خليفة بن الخيات]] يسجل فدية عام 231، التي أجراها أحمد بن سعيد بن سالم البحيلي، حيث تم فداء حوالي 4600 رجل بالإضافة إلى النساء والأطفال. {cite:tarikh-khalifa-umari-1985 p. 480}

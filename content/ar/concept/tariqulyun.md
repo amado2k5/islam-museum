@@ -1,20 +1,22 @@
 ---
 id: concept/tariqulyun
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tariqulyun.md}
 ---
 
 ## الماهية
-قال ديسقوريدوس إنه نبات ينبت في السواحل، إذا فاض ماء البحر غطّاه، وليس في جوف الماء ولا بعيداً عنه. وورقه شبيه بورق الطاطيس إلا أنه أغلظ، وساقه نحو شبر مشقوق الأعلى. {cite:canon-ibn-sina-print-v1 p.506}
+يصف الديوسكوريدس نباتا من السواحل. عندما يرتفع البحر يغطي النبات، لكنه ليس تحت الماء ولا منفصلا عنه. تشبه أوراقه تلك الموجودة في النبات المسمى أتاتيس، لكنها أكثر سمكا، وساقه طوله تقريبا ومتفرع عند الأعلى. {cite:canon-ibn-sina-print-v1 p.506}
 
-## اللون والأصل
-يذكر الكتاب أن لونه يتغير ثلاث مرات في النهار: أبيض بالغداة، ومائل إلى الفرفيري نصف النهار، وأحمر قانٍ بالعشي. وأصله أبيض طيب الرائحة، إذا ذيق أسخن اللسان. {cite:canon-ibn-sina-print-v1 p.507}
+## اللون والجذر
+يقول الكتاب إن النبات يتغير لونه ثلاث مرات في اليوم: أبيض في الصباح، شبه بنفسجي في منتصف النهار، وأحمر فاتح في المساء. جذوره أبيض وذو رائحة عطرة، وعند تذوقه يدفئ اللسان. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## الطبع
-مائل إلى الحرارة. {cite:canon-ibn-sina-print-v1 p.507}
+يميل إلى الحرارة. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## أعضاء النفض
-إذا شُرب منه مقدار يسير بشراب أسهل البطن أكثر من الماء وأدرّ البول. ولم يُنقل المقدار هنا. {cite:canon-ibn-sina-print-v1 p.507}
+كمية صغيرة منها عند تناولها في النبيذ تطهر البطن أكثر من الماء وتزيد من البول. يتم استبعاد هذا القياس نفسه في هذا المنشور. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## السموم
-وقد يُتخذ لدفع ضرر السموم قبل سائر البادزهرات. {cite:canon-ibn-sina-print-v1 p.507}
+يقول الكتاب إنه يؤخذ لتجنب ضرر السموم قبل الترياق الآخر. {cite:canon-ibn-sina-print-v1 p.507}

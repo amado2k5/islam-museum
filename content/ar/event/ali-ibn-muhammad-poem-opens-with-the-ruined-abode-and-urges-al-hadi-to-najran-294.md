@@ -1,11 +1,12 @@
 ---
 id: event/ali-ibn-muhammad-poem-opens-with-the-ruined-abode-and-urges-al-hadi-to-najran-294
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ali-ibn-muhammad-poem-opens-with-the-ruined-abode-and-urges-al-hadi-to-najran-294.md}
 ---
-## موجز
-تفتتح قصيدة علي بن محمد بوقوف الشاعر على ديار درست، ثم تدعو الإمام إلى الخروج إلى نجران.
+## نظرة عامة
+تبدأ قصيدة علي بن محمد في معسكر مدمر ثم تدعو الإمام للخروج إلى نجران.
 
 ## تفصيل
-قصيدة من الكامل تبدأ بوقوف الشاعر على ديار قد درست وخلت من أهلها، ويصف فيها ما كان في أيام الشباب من لهو ونعيم، وفي ذلك ما يطول به الوصف في الكتاب؛ والمتحف يسجل شكل المطلع فقط ولا يورد الوصف. وتصل القصيدة في ص332 إلى موضع الدعوة إلى الصبر وترك التذكّر، ثم تنتقل إلى مدح الإمام الهادي، وفي ذلك ترك للتشبيب بعد بيت الدعوة. والقصيدة نظم في كتاب زيدي على لسان أتباع الإمام، ومدحها وفخرها للشاعر لا للمتحف.
+تبدأ قصيدة بوزن الكميل بوقوف الشاعر أمام معسكر سقط في خراب وفقد شعبه، وتذكر ملذات شبابه هناك. يطبع الكتاب وصفا طويلا لنساء تلك الأيام؛ يسجل المتحف فقط شكل الافتتاح، وليس ذلك الوصف. بحلول الصفحة 332، تتحول القصيدة من المكان الذكرى إلى نداء لوضعه جانبا ثم إلى دعوة للعمل، ثم إلى مدح الإمام. القصيدة في كتاب زيدي، بصوت أتباع الإمام؛ مدحها وكبرياؤها يعودان للشاعر.

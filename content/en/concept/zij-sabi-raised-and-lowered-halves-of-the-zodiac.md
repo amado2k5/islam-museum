@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-raised-and-lowered-halves-of-the-zodiac
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-raised-and-lowered-halves-of-the-zodiac.md}
 ---
-## The raised and the lowered
-The parts that fall opposite to one another are called raised and lowered. The parts of the southern half, from the beginning of Libra to the end of Pisces, are called the lowered; the parts of the northern half, from the beginning of Aries to the end of Virgo, are called the raised. The growth of the day in the northern parts equals that of their opposite parts. {cite:zij-sabi-nallino-byblion pp.199-200}
+## Reading and lowering
+The parts that are opposite each other are called raised and lowered. The parts of the southern half, from the beginning of Libra to the end of Pisces, are called the lowered parts; the parts of the northern half, from the beginning of Aries to the end of Virgo, are called the raised parts. The growth of the day in the northern parts is equal to that of their opposite parts. {cite:zij-sabi-nallino-byblion pp.199-200}
 
 ## Reading the names
-The name lowered is read from a disturbed phrase on page 199, and the reading given is the closest to the context. {cite:zij-sabi-nallino-byblion p.199}
+The lowered name is read from a disturbed sentence on page 199, and the given reading is the closest to the context. {cite:zij-sabi-nallino-byblion p.199}

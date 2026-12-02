@@ -2,15 +2,15 @@
 id: concept/maysam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/maysam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/maysam.md}
 ---
 
 ## Alam dan Pilihan
-Biji yang menyerupai kupu-kupu segitiga yang dipotong menjadi kuning, harum, yang menguap darinya. Di antaranya ada seorang tukang kebun berdaun tiga, liar, dan seorang Mesir yang membuat roti dari benih itu, yang tampak seperti tombak. Dalam catatan kaki peneliti, dinyatakan bahwa 'Maysam' adalah butir susu {cite:canon-ibn-sina-print-v1 p.568}.
+Biji mirip terpentin, berbentuk segitiga, kuning dan beraroma manis. Di antara alat yang digunakan untuk mengukus; ada jenis taman tiga daun, jenis liar, dan jenis Mesir yang digunakan untuk membuat roti, yang tampaknya adalah tombak. Catatan kaki editor menunjukkan bahwa meysam adalah kacang pan {cite:canon-ibn-sina-print-v1 p.568}.
 
 ## Percetakan
-Berkebun sedang sedang, liar saat panas, dan kering {cite:canon-ibn-sina-print-v1 p.568}.
+Jenis taman sedang sedang, tipe liar berada di derajat kedua panas dan kekeringan {cite:canon-ibn-sina-print-v1 p.568}.
 
 ## Kata kerja dan Properti
-Tukang kebun dengan tiga daun sedikit kering, sedangkan daun liar lebih kuat {cite:canon-ibn-sina-print-v1 p.569}.
+Tipe taman tiga daun mengering dengan sedikit tenaga, sedangkan tipe liar lebih kuat. {cite:canon-ibn-sina-print-v1 p.569}.

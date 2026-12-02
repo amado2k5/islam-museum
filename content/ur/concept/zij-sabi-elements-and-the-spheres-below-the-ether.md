@@ -2,10 +2,11 @@
 id: concept/zij-sabi-elements-and-the-spheres-below-the-ether
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-elements-and-the-spheres-below-the-ether.md}
 ---
-## عناصر اور اثیر
-متن کہتا ہے کہ چاند کے فلک کے نیچے چار عناصر ہیں، یعنی زمین، پانی، ہوا اور آگ، اور ان سے اوپر وہ اثیر ہے جس میں سیارے چلتے ہیں۔ یہ چار زمینی طبائع کے اصول ہیں، اور سورج، چاند اور ستاروں کے اثر سے چیزیں ان کے ذریعے مختلف ہوتی ہیں۔ متن مرکز زمین سے اثیر تک کا فاصلہ زمین کے نصف قطر کے ضربوں میں بیان کرتا ہے، مگر وہ اعداد بگڑے ہوئے ہیں اور یہاں نہیں دیے گئے۔ {cite:zij-sabi-nallino-byblion pp.185-186}
+## عناصر اور ایتھر
+متن میں کہا گیا ہے کہ چاند کے کرہ کے نیچے چار عناصر ہیں: زمین، پانی، ہوا اور آگ، اور ان کے اوپر وہ ایتھر ہے جس میں سیارے حرکت کرتے ہیں۔ یہ چار زمین کی فطرت کے اصول ہیں، اور چیزیں اسی طرح مختلف ہوتی ہیں کیونکہ سورج، چاند اور ستارے ان پر اثر انداز ہوتے ہیں۔ زمین کے مرکز سے ایتھر تک فاصلہ زمین کے رداس کے مضارب سے طے ہوتا ہے؛ یہ اعداد الجھے ہوئے ہیں اور یہاں ذکر نہیں کیے گئے۔ {cite:zij-sabi-nallino-byblion pp.185-186}
 
-## بگڑے ہوئے اعداد
-عناصر کے فاصلوں کے اعداد بگڑے ہوئے ہیں اس لیے نقل نہیں کیے گئے؛ تحقیق کے وقت لاطینی متن سے ملائے جائیں۔ {cite:zij-sabi-nallino-byblion pp.185-186}
+## پریشان شخصیات
+آئٹم اسپیس نمبرز منتقل کیے جاتے ہیں اور منتقل نہیں کیے گئے؛ انہیں لاطینی متن کے ساتھ چیک کرنا ضروری ہے۔ {cite:zij-sabi-nallino-byblion pp.185-186}

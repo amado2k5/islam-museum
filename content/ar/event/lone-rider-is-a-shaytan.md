@@ -1,15 +1,16 @@
 ---
 id: event/lone-rider-is-a-shaytan
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/lone-rider-is-a-shaytan.md}
 ---
 
 ## القصة
-يرويه مالك عن عبد الرحمن بن حرملة عن عمرو بن شعيب عن أبيه عن جده أن النبي قال: الراكب شيطان، والراكبان شيطانان، والثلاثة ركب {cite:muwatta-maruf-1997} [[passage/muwatta-31-2801|الموطأ 2801]].
+يذكر مالك أن عبد الرحمن بن حرملة، وعمرو بن شويب ووالده وجده قالوا إن النبي قال: "المسافر الوحيد شيطان، والمسافران هما شيطانان، وثلاثة يشكلون مجموعة من المسافرين {cite:muwatta-maruf-1997} [[passage/muwatta-31-2801|موواتا 2801]].
 
 ## المعنى
-في هذا الأثر أن السير وحده معرّض للشيطان، وأن الصحبة في السفر صيانة من وساوسه ومكائده {cite:muwatta-maruf-1997}.
+وفقا لهذا السرد، فإن السفر بمفرده يعرض الإنسان لتأثير الشيطان، بينما يوفر صحبته على الطريق الحماية من همساته ومكائده {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-من أحاديث السفر في الموطأ؛ يعرضه متصفح الشياطين والجن في قسم الشياطين {cite:muwatta-maruf-1997}.
+هذا السرد جزء من الأحاديث عن رحلة المواتة؛ يصنفها المتصفح "جن والشياطين" في قسم الشياطين {cite:muwatta-maruf-1997}.

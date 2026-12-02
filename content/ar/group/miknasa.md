@@ -1,11 +1,12 @@
 ---
 id: group/miknasa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/miknasa.md}
 ---
-## موجز
-مكناسة بطن من زناتة من قبائل البربر. يذكر ابن خلدون أنهم ظواعن في مواطن ملوية وكرسيف وسجلماسة والهبط. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+ميكناسا فرع من الزاناتة، إحدى قبائل البربر. يقول ابن خلدون إنهم كانوا رحل في أراضي الملية، كرسف، الجلماسة والحبت. {cite:tarikh-ibn-khaldun-ibar}
 
-## عند ابن خلدون
-دان أهل سجلماسة منهم أول الإسلام بدين الصفرية من الخوارج، واختطوا مدينة سجلماسة سنة 140هـ. وكانت لهم دولتا بني واسول وبني أبي العافية ملوك تسول وفاس. ثم انقسمت رياستهم في فتن المغرب إلى أن استفحل أمر مغراوة عليهم، ثم جاءت دولة المرابطين. {cite:tarikh-ibn-khaldun-ibar}
+## في ابن خلدون
+أعلن سكان سيجلماسة من بينهم في بداية الإسلام عقيدة الصفرية للخواريج، وأسسوا مدينة سجلماسة في عام 140 ه. كان لديهم دولتان، بني الوصل وبني أبي العفية، ملوك تسول وفاس. ثم انقسمت قيادتهم خلال صراع المغرب، حتى ازدادت سلطة المغاروة عليهم، ثم جاءت الدولة المرابطة. {cite:tarikh-ibn-khaldun-ibar}

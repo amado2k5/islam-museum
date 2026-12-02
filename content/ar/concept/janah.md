@@ -1,15 +1,17 @@
 ---
 id: concept/janah
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/janah.md}
 ---
 
 ## الماهية والاختيار
-الجناح من أجنحة الطير {cite:canon-ibn-sina-print-v1 p.426}. الاختيار: خيرها أجنحة الدجاج، وأجنحة الإوز صالحة الهضم {cite:canon-ibn-sina-print-v1 p.426}.
+جناح طائر. أفضلها جناح الدجاج؛ أجنحة الإوز سهلة الهضم {cite:canon-ibn-sina-print-v1 p.426}.
 
 ## الطبع والأفعال
-الأفعال: الجناح ينقص في الغذاء لكثرة الحركة والرياضة، ويكثر لكثرة اللحم فيه ولقربه من القلب {cite:canon-ibn-sina-print-v1 p.426}.
+الأفعال: الجناح أخف كالطعام بسبب كثرة الحركة والتمارين، وأثقل بسبب اللحم الموجود فيه وقربه من القلب {cite:canon-ibn-sina-print-v1 p.426}.
 
 ## المنافع بحسب الأعضاء
-الأورام والبثور: يُقال فيما يُقال إن ريش جناح الورشان إذا خُلط مع مثله بنجاً وأُحرق وسُحق وجُعل في الخبز كالملح حلّل الخنازير في الرقبة بغير حديد، وكذلك إذا رُدّ على الخبز {cite:canon-ibn-sina-print-v1 p.427}.
-أعضاء النفض: قيل إن الخبز المعمول بما ذُكر يُطلق البطن ويسهّل جداً {cite:canon-ibn-sina-print-v1 p.427}.
+التورمات والبثور: يقال إن ريش جناح الحمامة، الممزوج بنفس كمية الزينة، المحرق والمضغوط، ووضعه في الخبز كالملح، يذيب الانتفاخات الخشنة في الرقبة بدون السكين؛ ونفس الشيء عند وضعه مرة أخرى على الخبز {cite:canon-ibn-sina-print-v1 p.427}.
+الأعضاء الإخراجية: يقال إن الخبز المصنوع بهذه الطريقة يرخي الأمعاء وينظف بشكل كبير {cite:canon-ibn-sina-print-v1 p.427}.

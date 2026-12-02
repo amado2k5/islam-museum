@@ -1,12 +1,13 @@
 ---
 id: event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294.md}
 ---
 
-## موجز
-بعد أن لم يجب الهادي ابن بسطام إلى إطلاق علي بن الربيع، طلب القرامطة الذين أخذهم الهادي، فأطلقهم وردّ معهم سفير ابن بسطام.
+## نظرة عامة
+بعد أن رفض الهادي طلب ابن بستام بتحرير علي بن الربيع، طلب ابن بستام الأسرى القرماتيين الذين أخذهم الهادي. أطلق الهادي سراحهم وأرسل مبعوث ابن بستم معهم.
 
 ## تفصيل
-يذكر الكتاب أن الهادي لم يجب ابن بسطام إلى ما سأل من إطلاق ابن الربيع، فطلب ابن بسطام القرامطة الذين أخذهم الهادي، فأطلقهم الهادي وردّ معهم سفيره. ولا يذكر الكتاب يوماً لهذه الواقعة، وهي في سياق سنة 294هـ قبل ما يذكره من أمر ذي الحجة. والكتاب يروي الأمر من جهة الراوي، فلا يُنسب إليه قصد غير ما ذكره.
+يقول الكتاب إنه عندما لم يقبل الهادي طلب ابن بستم بإطلاق سراح علي بن الربيع، توجه ابن بستم إلى الأسرى القرماتيين الذين أخذهم الهادي. أطلق الهادي سراحهم وأرسل مبعوث ابن بستم معهم. لا يذكر الكتاب يوما لهذه الحادثة؛ فهي تقع في عام 294 ه، قبل أحداث ذو الحجة التي تلتها.

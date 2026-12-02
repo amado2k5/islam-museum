@@ -1,29 +1,31 @@
 ---
 id: concept/mawizaj
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/mawizaj.md}
 ---
 
 ## الماهية والاختيار
-هو الزبيب الجبلي، وهو حب أسود متغضن كالحمص الأسود {cite:canon-ibn-sina-print-v1 p.564}.
+زبيب الجبل، حبة سوداء مجعدة مثل الحمص الأسود {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## الطبع
-حار يابس في الثالثة {cite:canon-ibn-sina-print-v1 p.564}.
+حار وجاف من الدرجة الثالثة {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## الأفعال والخواص
-محرق أكال حاد حريف {cite:canon-ibn-sina-print-v1 p.564}.
+يحترق، يأكل، يكون لاذا وحادا {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## الزينة
-يقتل القمل وخصوصاً مع الزرنيخ {cite:canon-ibn-sina-print-v1 p.564}.
+يقتل القمل، خاصة مع الزرنيخ {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## الجراح والقروح
-ومع الزرنيخ أو وحده على الجرب والتقشير {cite:canon-ibn-sina-print-v1 p.564}.
+مع الزرنيخ أو بمفرده، على القشور والقشرة {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## أعضاء الرأس
-يمضغ ليتحلب البلغم والرطوبة عن الدماغ، ويطبخ في الخل فيتمضمض به لوجع الأسنان ورطوبة اللثة، ويبرئ مع العسل القلاع الرديء {cite:canon-ibn-sina-print-v1 p.564}.
+يمضغ بحيث يخرج البلغم والرطوبة من الدماغ؛ يغلى في الخل ويستخدم كشطف لعلاج آلام الأسنان ورطوبة اللثة، ومع العسل يشفي تقرحات الفم السيئة {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## أعضاء الغذاء
-يسقى بماء القراطن فيقيء كيموساً لزجاً، والمقدار المذكور لا ينقل هنا {cite:canon-ibn-sina-print-v1 p.564}.
+عندما يعطى مع ماء القاراتين، يجعل الشخص يتقيأ كيما لزجا؛ الكمية المذكورة غير منسوخة هنا {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## أعضاء النفض
-في سقيه خطر فإنه يقرح المثانة، وإذا كان مع المصلحات وبقدر معتدل نقاها {cite:canon-ibn-sina-print-v1 p.564}.
+شربه خطير، لأنه يسبب تقرحا في المثانة؛ مع التصحيحات وبدرجة معتدلة يقول الكتاب إنه طهرها {cite:canon-ibn-sina-print-v1 p.564}.

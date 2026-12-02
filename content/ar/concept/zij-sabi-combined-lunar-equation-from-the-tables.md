@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-combined-lunar-equation-from-the-tables
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-combined-lunar-equation-from-the-tables.md}
 ---
 ## موجز
-يبين البتاني أن الحاصل من الجدول الثالث هو تعديل الخاصة، وأن الحاصل من الجدول الرابع هو تعديل البُعد، فإن كانت الخاصة المعدّلة أقل من مائة وثمانين درجة زِيد التعديل المركّب على وسط القمر، وإن كانت أكثر نُقص منه. {cite:zij-sabi-nallino-byblion p.112}.
+يشرح البطاني أن الشكل من الجدول الثالث هو معادلة الشذوذ، والشكل من الجدول الرابع هو معادلة الاستطالة. إذا كان الشذوذ المصحح أقل من مئة وثمانين درجة، تضاف المعادلة المركبة إلى متوسط مكان القمر، وإذا كانت أكبر يتم طرحها. {cite:zij-sabi-nallino-byblion p.112}.
 
-## الجدول الخامس والإضافة
-يُنظر الجدول الخامس للمقدار الذي يُضاف إلى التعديل المفرد بحسب الدقائق، ويُجمع ما يحصل إلى التعديل المفرد لتحصل الزيادة المركّبة، ثم يُضاف أو يُنقص من وسط القمر بحسب الموضع. {cite:zij-sabi-nallino-byblion p.112}.
+## الطاولة الخامسة والإضافة
+الجدول الخامس يعطي المبلغ المضاف إلى المعادلة الموحدة حسب المحاضر؛ تضاف النتيجة إلى المعادلة المفردة لتكوين التركيب، ثم تضاف أو تطرح من متوسط مكان القمر حسب الموقع. {cite:zij-sabi-nallino-byblion p.112}.

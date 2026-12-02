@@ -1,12 +1,13 @@
 ---
-id: "event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah"
+id: event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah.md}
 ---
 
 ## Overview
-The stars scatter on the night of Wednesday, eight days before the end of Jumada II of that year, and it recurs so often that people grow afraid.
+The stars scatter across the night sky on Wednesday, eight days before the end of Jumada II that year, and the phenomenon repeats so often that people are starting to worry.
 
 ## Detail
-The book records a fall of stars in a note headed 'the falling of the stars', on the Wednesday night eight days before the end of Jumada II of the same year, and says it recurred until people were alarmed. The year is read from the preceding events of 300 AH; the sentence itself does not state it.
+The book mentions a meteor shower in a note entitled "the falling stars," which is from Wednesday night, eight days before the end of Jumada II of the same year, and specifies that the phenomenon repeated until people became alarmed. The year is inferred from previous events dating from 300 H; however, this information is not explicitly mentioned in the sentence itself.

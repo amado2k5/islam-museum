@@ -2,8 +2,17 @@
 id: concept/milh
 lang: ur
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/milh.md}
 ---
-## خلاصہ
-نمک کھانے کو لذیذ بناتا ہے، اور اس کے احکام میں طہارت، تیمم اور سود شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14998}
+## تعریف
+لسانیات میں، 'نمک' وہ چیز ہے جو کھانے کو مزیدار، مؤنث اور مذکر بناتی ہے، جبکہ مؤنث شکلیں زیادہ بار آتی ہیں، اور جمع 'میلا' ہے۔ تکنیکی معنی لسانیات سے مختلف نہیں ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997}
+
+## نمک کے ساتھ پانی کے ساتھ وضو کرنا متغیر
+حنفیوں نے کہا کہ نمک بننے والے پانی سے وضو کرنا جائز ہے، نہ کہ نمک گھلانے والے پانی سے، کیونکہ نمک جیسا ہے ویسا ہی رہتا ہے۔ الزیلائی نے گرمیوں میں جمنے والے اور سردیوں میں پگھلنے والے نمکین پانی سے وضو کرنے سے منع کیا، اور ابن عابدین اس کی طرف مائل تھے۔ مالکیوں کے مطابق نمک کے ساتھ پانی بدلنے سے کوئی نقصان نہیں ہوتا۔ شافعیوں کے مطابق پاکیزگی کی نفی کی تین وجوہات ہیں، اور حنبلی اس پانی سے نفرت کرتے ہیں جسے معدنی نمک کی بجائے پانی کے نمک سے بدل دیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14998}
+
+## نمک کے ساتھ تایمام
+شافعی اور حنبلی کا ماننا ہے کہ صرف مٹی کے ساتھ تیمم کرنا چاہیے، اس لیے نمک جائز نہیں۔ حنفیوں کے مطابق پانی میں نمک جائز نہیں، اور الجبلی میں دو روایات ہیں۔ مالکیوں کے مطابق، یہ اس وقت تک جائز ہے جب تک کہ وہ اپنی معدنیات میں ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14998}
+
+## کیونکہ یہ سود خور پیسہ ہے
+نمک ان اشیاء میں سے ایک ہے جس میں حدیث واضح طور پر سود کو منع کرتی ہے، جو کہ: "نمک نمک کے برابر ہے، سوائے اس کے کہ مقدار برابر ہو۔" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14998}

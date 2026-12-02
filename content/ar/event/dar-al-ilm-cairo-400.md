@@ -1,16 +1,17 @@
 ---
 id: event/dar-al-ilm-cairo-400
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/dar-al-ilm-cairo-400.md}
 ---
-## موجز
-يذكر ابن العماد في «شذرات الذهب» أن [[person/al-hakim-bi-amr-allah|الحاكم بأمر الله]] أقبل على التأله والدين نحو سنة 400هـ، فأمر بإنشاء دار العلم بمصر. {cite:shadharat-dhahab p. 165-166}
+## نظرة عامة
+يقول ابن العماد في "شظهرة الذهب" إن [[person/al-hakim-bi-amr-allah|الحكيم بعمر الله]] تحول إلى العبادة والدين حوالي عام 400 ه، وأمر بتأسيس بيت المعرفة ⁦(دار العلم)⁩ في مصر. {cite:shadharat-dhahab p. 165-166}
 
-## ما ذكره المصدر
-- أحضر في الدار الفقهاء والمحدثين، وعمّر الجامع الحاكمي بالقاهرة، وكثر الدعاء له. {cite:shadharat-dhahab p. 165-166}
-- بقي الحال كذلك ثلاث سنين. {cite:shadharat-dhahab p. 165-166}
-- ثم أخذ يقتل أهل العلم، وأغلق الدار، ومنع من فعل كثير من الخير. {cite:shadharat-dhahab p. 165-166}
+## ما يذكره المصدر
+- جلب فقهاء وتقليديين إلى المنزل، وبنى مسجد الحكيمي في القاهرة، وأصبحت الصلاة له متكررة. {cite:shadharat-dhahab p. 165-166}
+- استمر الأمر على هذا النحو لمدة ثلاث سنوات. {cite:shadharat-dhahab p. 165-166}
+- ثم بدأ يقتل العلماء، وأغلق المنزل، ومنع العديد من الأعمال الصالحة. {cite:shadharat-dhahab p. 165-166}
 
 ## التأريخ
-تاريخ الواقعة سنة 400هـ كما في المصدر، والسنة الميلادية ⁦(نحو 1009م)⁩ محسوبة بالتحويل. ولم يُذكر مصدر ثانٍ للتاريخ هنا، فهو يحتاج إلى مصدر إضافي.
+تاريخ الحدث هو 400 ه كما في المصدر، والسنة الغريغوري ⁦(حوالي 1009 ميلادي)⁩ مشتقة عن طريق التحويل. لا يوجد مصدر ثان للتاريخ هنا، لذا يحتاج إلى مصدر إضافي.

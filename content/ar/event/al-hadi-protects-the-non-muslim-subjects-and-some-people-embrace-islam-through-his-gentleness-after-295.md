@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295"
+id: event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295.md}
 ---
 
-## موجز
-كان الهادي يتفقد أهل الذمة، ويقول إن الحكم جار عليهم، ويتوعد من يؤذيهم، وكان الواحد والاثنان والمرأة والمرأتان يُسلمون لرفقه وعدله.
+## نظرة عامة
+تفقد الهادي حال المحميين، وقال إن القاعدة تنطبق عليهم، وحذر من أن أي شخص يؤذيهم سيحاسب عليها. اعتنق رجل أو اثنان وامرأة أو اثنان الإسلام بسبب لطفه وعداله.
 
 ## تفصيل
-كان يتفقد أهل الذمة ويقول إن الحكم جار عليهم، وقد أوصى بهم رسول الله، ويقول لهم: من آذاكم فأعلموني به، ومن اطلع على محرمكم أو تعرض لكم فأحللت به ما أحل بمن نكث عهد الله وعهد رسوله. وكان لا يزال يسلم الواحد والاثنان، والمرأة والمرأتان، لما يرون من رفقه وعدله.
+ففحص المحميين وقال إن القانون ينطبق عليهم، وأن الرسول أمر بالعناية بهم. وقال لهم: من يؤذيكم فأخبرني عنه، ومن نظر إلى حرمكم أو هاجمكم، سأجلب له ما حدث لمن خالفوا عهد الله ورسله. ظل رجل أو اثنان، وامرأة أو اثنتان، يأتون إلى الإسلام بسبب اللطف والعدل الذي رأوه فيه.

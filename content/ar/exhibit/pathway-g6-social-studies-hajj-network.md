@@ -1,12 +1,13 @@
 ---
 id: exhibit/pathway-g6-social-studies-hajj-network
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/exhibit/pathway-g6-social-studies-hajj-network.md}
 ---
 
-## موجز
-درس للصف السادس عن الحج بوصفه شبكة عالمية: ما يفعله الحجاج في مكة، ومن أين يأتون منذ قرون، وكيف يرتبط مجتمع مسلم في كندا اليوم بالعالم عبر هذه الرحلة.
+## نظرة عامة
+درس للصف السادس عن الحج كشبكة عالمية: ماذا يفعل الحجاج في مكة، حيث جاءوا لقرون، وكيف يرتبط المجتمع المسلم في كندا اليوم بالعالم من خلال هذه الرحلة.
 
 ## للمعلم
-ستون دقيقة: خمس عشرة للمراحل على الخريطة، وعشرون للخطوتين التاريخيتين، وخمس وعشرون لخطوة المجتمع المحلي وورقة العمل. المتحف لا يحمل بعدُ مداخل عن المسلمين في كندا؛ هذه الخطوة من المعلم والضيف.
+ستون دقيقة: خمس عشرة للخطوات على الخريطة، عشرون للخطوتين التاريخيتين، خمسة وعشرون لمرحلة المجتمع المحلي وورقة العمل. لا يملك المتحف بعد وثائق عن المسلمين في كندا؛ هذه الخطوة تخص المعلم والضيف.

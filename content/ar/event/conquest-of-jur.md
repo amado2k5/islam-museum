@@ -1,13 +1,14 @@
 ---
 id: event/conquest-of-jur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-jur.md}
 ---
-## موجز
-جور مدينة أردشير خرة. يروي البلاذري أن [[person/harim-ibn-hayyan|هرم بن حيان]] كان مقيماً عليها، وأن المسلمين كانوا يعانونها ثم ينصرفون عنها. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+الجر هي مدينة أردشير خورة. يروي البلذوري أن [[person/harim-ibn-hayyan|حاريم بن حيان]] كان متمركزا هناك، وأن المسلمين استمروا في مهاجمتها ثم الانسحاب منها. {cite:futuh-buldan-maarif-1407}
 
 ## الفتح
-لما نزل [[person/abd-allah-ibn-amir|ابن عامر]] بها قاتلوه ثم تحصنوا. ففتحها بالسيف عنوة سنة 29هـ. وروي أنها غُزيت عدة سنين فلم يقدر عليها، حتى دخل المسلمون المدينة من مدخل خفي لها. {cite:futuh-buldan-maarif-1407}
+عندما [[person/abd-allah-ibn-amir|ابن أمير]] نزل أمامه، قاتلوه ثم تحصنوا. أخذه بالسيف وبالقوة في عام 29 ه. يقال إنه تعرض للغارات لعدة سنوات دون أن يستولى عليه، حتى دخل المسلمون المدينة من مدخل سري إليها. {cite:futuh-buldan-maarif-1407}
 
-وفتح ابن عامر كذلك الكاريان وفشجان من دارابجرد، ولم تكونا دخلتا في صلح الهربذ وانتقضتا.
+كما غزا ابن أمير الكريان وفشجان من دارابجرد، اللذين لم يدخلا في معاهدة الحربض وكسرها.

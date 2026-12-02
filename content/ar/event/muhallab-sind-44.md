@@ -1,13 +1,14 @@
 ---
 id: event/muhallab-sind-44
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/muhallab-sind-44.md}
 ---
-## موجز
-في سنة 44هـ، في أيام معاوية، غزا [[person/al-muhallab-ibn-abi-sufra|المهلب بن أبي صفرة]] ثغر الهند، فبلغ بنّة والأهوار بين الملتان وكابل، ولقيه العدو فقاتله. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+في عام 44 ه، في أيام معاوية، [[person/al-muhallab-ibn-abi-sufra|المحلبة بن أبي سفرا]] هاجم حدود الهند، ووصل إلى بنا والمستنقعات بين ملتان وكابول، وواجهه العدو وقاتلهم. {cite:futuh-buldan-maarif-1407}
 
-## تحذيف الخيل
-لقي المهلب في بلاد [[place/qiqan|القيقان]] ثمانية عشر فارساً من الترك على خيل محذوفة، فقاتلوه وقُتلوا جميعاً. فقال المهلب ما معناه: ما جعل هؤلاء الأعاجم أولى منا بالتشمير. فحذف خيله، وصار أول من فعل ذلك من المسلمين بحسب الرواية. {cite:futuh-buldan-maarif-1407}
+## تقييد الخيول
+في أرض [[place/qiqan|القيقان]] التقى المحل بثمانية عشر فارسا تركيا على خيول مقيدة. قاتلوه وقتل الجميع. قال المحلب شيئا من هذا القبيل: هؤلاء الأجانب ليسوا أكثر من منا الحق في التجهيز. فقام بتجميد خيوله، ووفقا للرواية كان أول المسلمين الذين فعل ذلك. {cite:futuh-buldan-maarif-1407}
 
-يحتاج إلى مصدر إضافي: لم تُحدَّد في البيانات الصفحة ولا رواية ثانية.
+هناك حاجة إلى مصدر ثان: البيانات لا تعطي تاريخا ولا سردا ثانيا.

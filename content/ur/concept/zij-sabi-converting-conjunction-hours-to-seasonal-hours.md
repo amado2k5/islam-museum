@@ -2,10 +2,11 @@
 id: concept/zij-sabi-converting-conjunction-hours-to-seasonal-hours
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-converting-conjunction-hours-to-seasonal-hours.md}
 ---
 ## خلاصہ
-البتانی معتدل اجتماعی گھنٹوں کو موسمی گھنٹوں میں بدلتے ہیں، انہیں دن یا رات کے گھنٹوں کے وقت پر تقسیم کر کے، تاکہ طلوعِ آفتاب یا غروبِ آفتاب سے موسمی گھنٹوں کی تعداد نکلے، اور باقی حصہ گھنٹے کا جزو ہو۔ پھر طول کے فرق کو پندرہ پر تقسیم کر کے نتیجہ کسی دوسرے شہر کی طرف منتقل کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.143}۔
+البیٹین مساوی کنجکشن گھنٹوں کو موسمی گھنٹوں میں تبدیل کرتا ہے، انہیں دن یا رات کے گھنٹوں کی لمبائی سے تقسیم کر کے؛ موسمی گھنٹوں کی تعداد سورج نکلنے یا غروب آفتاب سے لی جاتی ہے، اور باقی گھنٹے کا حصہ ہوتا ہے۔ پھر نتیجہ طول بلد کے فرق کو پندرہ سے تقسیم کر کے کسی اور مقام پر منتقل کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.143}.
 
-## آدھی رات سے پہلے یا بعد
-اگر موسمی گھنٹوں میں اجتماع آدھی رات سے پہلے ہو تو وہ اس سے پہلے ہے، اور بعد میں ہو تو بعد میں؛ آدھی رات سے جتنا پہلے یا بعد ہو اسے شمار کیا جاتا ہے تاکہ رات میں دقیق وقت معلوم ہو۔ {cite:zij-sabi-nallino-byblion p.144}۔
+## آدھی رات سے پہلے یا بعد میں
+اگر جوڑی موسمی اوقات میں آدھی رات سے پہلے ہو تو یہ آدھی رات سے پہلے ہے؛ اگر بعد میں ہو تو آدھی رات سے پہلے یا بعد کی رقم کا حساب لگایا جاتا ہے تاکہ رات کا درست وقت معلوم کیا جا سکے۔ {cite:zij-sabi-nallino-byblion p.144}.

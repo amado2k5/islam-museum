@@ -1,17 +1,19 @@
 ---
 id: concept/rakhama
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/rakhama.md}
 ---
 
 ## أعضاء الرأس
-تقطر مرارتها مع دهن البنفسج في الجانب المقابل للشقيقة ولوجع الأذن، ويسعط بها الصبيان أو تقطر في آذانهم لما يصيبهم مما يسمى ريح الصبيان {cite:canon-ibn-sina-print-v1 p.668}
+تسقط العصا بزيت البنفسجي على الجانب المقابل للصداع النصفي وألم الأذن، وتعطى للأولاد كرائحة السعوط أو تسقط في آذانهم لما يسمى ريح الأولاد {cite:canon-ibn-sina-print-v1 p.668}
 
 ## أعضاء العين
-يكتحل بمرارتها بالماء البارد لبياض العين {cite:canon-ibn-sina-print-v1 p.668}
+يستخدم المرارة ككحل مع ماء بارد لتغطية بياض العين {cite:canon-ibn-sina-print-v1 p.668}
 
 ## السموم
-قال ابن البطريق إن مرارتها تجفف في إناء من زجاج في الظل ويكتحل بها في جانب لسعة الأفعى، ويقول المؤلف إنه لا يصدق بذلك، وقد ذكر بعضهم أنها جربت لسم العقرب والحية والزنبور فكانت نافعة، ويحسبها المؤلف طلاء {cite:canon-ibn-sina-print-v1 p.668}
+قال ابن البطريق إن مرارته تجف في وعاء زجاجي في الظل وتستخدم كالكحل على جانب لسعة الأفعى، ويقول المؤلف إنه لا ينسب إليها؛ وقد ذكر البعض أنها جربت لسم العقرب والأفعى والدبور وكانت مفيدة، ويرى المؤلف أنها دختها {cite:canon-ibn-sina-print-v1 p.668}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-قيل إن زبلها يسقط الجنين إذا تبخرت به المرأة {cite:canon-ibn-sina-print-v1 p.668}
+يقال إن فضلاته، التي تستخدم كتعمير، تسبب فقدان الجنين {cite:canon-ibn-sina-print-v1 p.668}

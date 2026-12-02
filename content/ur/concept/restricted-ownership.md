@@ -1,15 +1,15 @@
 ---
 id: concept/restricted-ownership
 lang: ur
-source_lang: en
-translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-ur-2026-11-19, source: content/en/concept/restricted-ownership.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/restricted-ownership.md}
 ---
-## تعارف
-مصنف ملکیت کے باب کی بنیاد اس اصول پر رکھتے ہیں کہ حقیقی مالک اللہ ہے، انسان محض امین و خلیفہ ہے، اور نجی ملکیت کو تسلیم کیا گیا ہے مگر اسے عوامی حقوق کے ذریعے محدود کیا گیا ہے {cite:usul-iqtisad-islami-0660 p. 50} {cite:usul-iqtisad-islami-0660 p. 56}۔
+## جائزہ
+مصنف نے جائیداد پر باب اس اصول پر بنایا ہے کہ اصل مالک خدا ہے، انسان ایجنٹ ہیں، اور نجی ملکیت کو عوامی حقوق کے ذریعے تسلیم کیا جاتا ہے لیکن محدود ہے {cite:usul-iqtisad-islami-0660 p. 50} {cite:usul-iqtisad-islami-0660 p. 56}.
 
-## عوامی ملکیت اور چراگاہیں
-مصنف وضاحت کرتے ہیں کہ سرکاری محفوظ چراگاہ ⁦(حمیٰ)⁩ ریاست کی نجی ملکیت نہیں ہے اور اس میں من مانا تصرف نہیں کیا جا سکتا، کیونکہ عمر نے فرمایا کہ مال اللہ کا ہے اور بندے اللہ کے ہیں {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}۔
+## عوامی ملکیت اور ذخائر
+مصنف وضاحت کرتا ہے کہ عوامی ذخیرہ ⁦(ہیما)⁩ ریاست کی ذاتی ملکیت نہیں ہے اور اسے اپنی مرضی سے فروخت نہیں کیا جا سکتا، کیونکہ عمر نے کہا کہ دولت خدا کی ہے اور بندے خدا کے ہیں {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}.
 
-## بین الاقوامی ملکیت
-مصنف اس تصور کو کھلے سمندروں اور بین الاقوامی پانیوں تک وسعت دیتے ہوئے انہیں پوری انسانیت کی مشترکہ ملکیت قرار دیتے ہیں {cite:usul-iqtisad-islami-0660 p. 61} {cite:usul-iqtisad-islami-0660 p. 62}۔
+## بین الاقوامی جائیداد
+مصنف اس تصور کو کھلے سمندر اور بین الاقوامی پانیوں تک پھیلاتا ہے، اور انہیں انسانیت کی مشترکہ ملکیت سمجھتا ہے {cite:usul-iqtisad-islami-0660 p. 61} {cite:usul-iqtisad-islami-0660 p. 62}.

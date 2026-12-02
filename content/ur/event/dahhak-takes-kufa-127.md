@@ -2,9 +2,11 @@
 id: event/dahhak-takes-kufa-127
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/dahhak-takes-kufa-127.md}
 ---
-## خلاصہ
-طبری کی خیاط کی روایت کے مطابق، جب شام مروان بن محمد ⁦([[person/marwan-ibn-muhammad|مروان بن محمد]])⁩ کے لیے مستحکم ہو گیا تو اس نے ابن ہبیرہ کو عراق کا والی مقرر کیا۔ پھر [[person/abdallah-ibn-umar-ibn-abd-al-aziz|عبد اللہ بن عمر بن عبد العزیز]] نے کوفہ کے عامل [[person/al-dahhak-ibn-qays-al-shaybani|ضحاک بن قیس شیبانی]]، خوارج کے امیر، سے صلح کر لی، اس شرط پر کہ کوفہ اور اس کے نواح، جو ضحاک کے قبضے میں آ چکے تھے، ضحاک کے لیے ہوں، اور واسط، میسان، تستر، اہواز اور فارس ابن عمر کے لیے ہوں۔ {cite:tabari-khayyat-part2 p.641}
+## جائزہ
+ناول "دی سسٹرز" میں، جب شام آباد ہوا [[person/marwan-ibn-muhammad|مروان بن محمد]]، ابن حبیرہ کو عراق کا گورنر مقرر کیا۔ [[person/abdallah-ibn-umar-ibn-abd-al-aziz|عبداللہ بن عمر بن عبدالعزیز]]، کوفہ کے گورنر نے امن قائم کیا [[person/al-dahhak-ibn-qays-al-shaybani|الذحک بن قیس الشیبانی]]، خوارجیوں کے امیر کے طور پر، اس شرط پر کہ دہک کو وہ سب ملے جو اس نے کوفہ اور اس کے آس پاس کی زمینوں سے قبضہ کیا تھا، اور ابن عمر واسط، میسان، ستار، اہواز اور فارس حاصل کرے۔ {cite:tabari-khayyat-part2 p.641}
 
-ضحاک نے ذوالقعدہ میں موصل پر قبضہ کیا۔ پھر ابن ہبیرہ نے غزہ کے مقام پر کئی دن ان سے لڑائی کی، ان کے کئی سردار قتل ہوئے اور خوارج شکست کھا گئے۔ منصور بن جمہور نے اہلِ کوفہ کو جمع کیا تو ابن ہبیرہ نے ان سے لڑ کر انہیں شکست دی، پھر کوفہ میں اترا اور وہاں سے خوارج کو نکال دیا۔ {cite:tabari-khayyat-part2 p.642} {cite:tabari-khayyat-part2 p.643}
+## لڑائی
+الخوک نے ذو القاعدہ میں موصل پر قبضہ کر لیا۔ پھر ابن حبیرہ نے کئی دن غزہ میں لڑائی کی، اپنے کچھ رہنماؤں کو قتل کیا اور خوارجیوں کو شکست دی۔ منصور ابن جمهر نے کوفہ کے لوگوں کو جمع کیا، ان سے لڑائی کی، ابن حبیرہ نے انہیں شکست دی، پھر کوفہ گیا اور خوارجیوں کو نکال باہر کر دیا۔ {cite:tabari-khayyat-part2 p.642} {cite:tabari-khayyat-part2 p.643}

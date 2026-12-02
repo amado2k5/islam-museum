@@ -1,16 +1,17 @@
 ---
 id: event/qutam-death-samarqand
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/qutam-death-samarqand.md}
 ---
-## موجز
-كان [[person/qutam-ibn-al-abbas|قثم بن العباس]] مع سعيد بن عثمان في خراسان، وتوفي بسمرقند. يذكر البلاذري أنه يقال إنه استشهد بها. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+[[person/qutam-ibn-al-abbas|القطب بن العباس]] كان مع سعيد بن عثمان في خراسان، وتوفي في سمرقند. يقول البلذوري إنه استشهد هناك. {cite:futuh-buldan-maarif-1407}
 
-## ما يذكره المصدر
-قدم قثم على سعيد بن عثمان بخراسان، فعرض عليه سعيد من الغنيمة خمسة أسهم. فقال: لا، ولكن أعطني سهماً لي وسهماً لفرسي. {cite:futuh-buldan-maarif-1407}
+## ما يقوله المصدر
+جاء القمر إلى سعيد بن عثمان في خراسان، فعرض عليه سعيد خمسة حصص من الغنائم. قال: لا، بل أعطني حصة واحدة لي وحصة لحصاني. {cite:futuh-buldan-maarif-1407}
 
-ولما بلغت وفاته عبد الله بن العباس قال: «شتان ما بين مولده ومقبره». ثم أقبل يصلي، وقرأ الآية التي في الاستعانة بالصبر والصلاة. {cite:futuh-buldan-maarif-1407}
+وعندما وصل خبر وفاته إلى عبد الله بن عباس قال: "كم يبعد ميلاده وقبره؟" ثم بدأ يصلي وتلو الآية عن طلب العون بالصبر والدعاء. {cite:futuh-buldan-maarif-1407}
 
-## تنبيه
-يحتاج إلى مصدر إضافي: الخبر هنا من مصدر واحد، ولم تُضف مصادر أخرى أو رأي أكاديمي بعد.
+## ملاحظة
+يأتي هذا التقرير من مصدر واحد ويحتاج إلى مصدر إضافي.

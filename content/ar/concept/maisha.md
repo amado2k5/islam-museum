@@ -1,13 +1,13 @@
 ---
 id: concept/maisha
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
 status: draft
-provenance: { generated_by: "Devin (SWE-2 Medium)", model: swe-2-medium, run: usra-browser-b1, source: "source/tanzil-quran; source/sahih-al-bukhari" }
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/maisha.md}
 ---
 ## التعريف
-المعاش ما يعاش به المرء من مال وقوت وكسوة ونفقة، والرزق في كتاب الله من فضله على عباده: «وفي السماء رزقكم وما توعدون». ونمط المعيشة في القرآن ميزان بين الإسراف والتقتير. {cite:tanzil-quran}
+المائشة هي ما يعيش عليه الإنسان — الممتلكات، المعيشة، الملابس والنفقة — والرزق في كتاب الله هو نعمته على عبدهم: «في السماء رزقكم وما وعدكم به». نمط الحياة القرآني هو توازن بين الإسراف والبخل. {cite:tanzil-quran}
 
-## النفقة على الأهل
-من المعاش في بيت المسلم النفقة الواجبة على الزوج لأهله وعلى الوالد للولد: «الرجال قوامون على النساء بما فضل الله بعضهم على بعض وبما أنفقوا من أموالهم». وبنى الفقهاء على ذلك أبواب النفقات: نفقة الزوجة والأقارب والولد والخادم، بالمعروف وبقدر الاستطاعة. {cite:tanzil-quran} {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## إعالة الأسرة
+في بيت المسلمين، تشمل معيشة الزوج النفقة المستحقة من الزوج لعائلته ومن الأب للطفل: «الرجال هم مربون النساء بما فضل الله بعضهم على غيرهم وبما ينفقونه من ثرواتهم». على هذا بنى الفقهاء فصول الفقهاء: نفقة الزوجة، والأقارب، والطفل، والخادم، بالعدل وبالإمكانات. {cite:tanzil-quran} {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

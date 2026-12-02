@@ -2,10 +2,11 @@
 id: concept/zij-sabi-saturn-distance-and-size
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-saturn-distance-and-size.md}
 ---
 ## زحل
-متن کہتا ہے کہ زحل کا جسم اس کے قریب اور دور ترین مقامات کے درمیان بدلتا ہے، اس کا وسطی بُعد تقریباً پندرہ ہزار اور پانچ سو ہے، آخری عدد بگڑا ہوا ہے، اور وسطی قطر سورج کے قطر کا اٹھارہواں حصہ۔ اس کا قطر زمین کے قطر سے تقریباً چار اور ایک سدس گنا، اور جرم تقریباً اناسی گنا۔ {cite:zij-sabi-nallino-byblion p.189}
+متن سے ظاہر ہوتا ہے کہ زحل کا سائز اس کے قریب ترین اور دور ترین مقامات کے درمیان مختلف ہوتا ہے، اور اس کا اوسط فاصلہ تقریبا پندرہ ہزار پانچ سو مقامات ہے، آخری عدد واضح نہیں، اور اس کا اوسط قطر سورج کا اٹھارہ قطر ہے۔ اس کا قطر زمین کا تقریبا چھٹا حصہ ہے، اور اس کا ماس زمین کے وزن سے تقریبا اچھتر گنا ہے۔ {cite:zij-sabi-nallino-byblion p.189}
 
-## اعداد کی قراءت
-زحل کا وسطی بُعد اور جسم بگڑے ہوئے اسکین سے پڑھے گئے ہیں، اس لیے اصل سے تصدیق طلب ہیں۔ {cite:zij-sabi-nallino-byblion p.189}
+## اعداد و شمار پڑھیں
+زحل کا اوسط فاصلہ اور سائز ایک ہلچل والے سروے کے ذریعے پڑھا جاتا ہے اور اسے اصل ورژن میں تصدیق کرنا ضروری ہے۔ {cite:zij-sabi-nallino-byblion p.189}

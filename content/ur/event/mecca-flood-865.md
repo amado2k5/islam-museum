@@ -2,13 +2,14 @@
 id: event/mecca-flood-865
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mecca-flood-865.md}
 ---
-## خلاصہ
-«شذرات الذہب» بیان کرتی ہے کہ [[place/mecca|مکہ]] میں صفر سنہ 865ھ میں ایک بڑا سیلاب آیا۔ {cite:shadharat-dhahab p. 313}
+## جائزہ
+"گولڈن نائف" رپورٹ میں ذکر ہے کہ [[place/mecca|مکہ]] یہ سیفر 865 ہجری میں ایک بڑے سیلاب کا شکار ہوا۔ {cite:shadharat-dhahab p. 313}
 
 ## ماخذ کیا کہتا ہے
-دستیاب عبارت اس خبر سے زیادہ کچھ نہیں بتاتی: واقعے کا مہینہ، سال، اور یہ کہ سیلاب بڑا تھا۔ نقصانات کی مقدار یا ہلاک ہونے والوں کی تعداد صفحے کے بیانات میں نہیں، اس کے لیے مزید ماخذ درکار ہے۔
+دستیاب متن اس موضوع پر کوئی اضافی معلومات فراہم نہیں کرتا: صرف مہینہ، سال، اور سیلاب کی تفصیل کو اہم قرار دیتا ہے۔ نقصان کی حد یا جانی نقصان کی تعداد اس صفحے پر موجود ڈیٹا میں ذکر نہیں کی گئی اور اضافی ذرائع کی ضرورت ہے۔
 
 ## تاریخ
-ہجری تاریخ صفر 865ھ ہے، اور اس کے مقابل عیسوی تاریخ ⁦(تقریباً نومبر 1460ء)⁩ اخذ کردہ تبدیلی ہے، ماخذ کا متن نہیں۔ {cite:shadharat-dhahab p. 313}
+ہجری کیلنڈر کے مطابق تاریخ کتاب 865 ہجری ہے۔ گریگورین کیلنڈر ⁦(تقریبا نومبر 1460 عیسوی)⁩ میں اس کے مساوی تاریخ اسی سے ماخوذ ہے، لیکن ماخذ میں اس کا ذکر نہیں ہے۔ {cite:shadharat-dhahab p. 313}

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-moon-occults-stars-and-planets
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-the-moon-occults-stars-and-planets.md}
 ---
 ## خلاصہ
-چاند دوسرے ستاروں اور سیاروں کو نظر سے چھپا سکتا ہے جب اس کا ظاہری راستہ طول اور عرض میں ان کے مطابق ہو۔ اسی طرح سیارے بھی ایک دوسرے کو ڈھانپ سکتے ہیں جب نچلا سیارہ اوپر والے کے نیچے سے گزرے۔ {cite:zij-sabi-nallino-byblion p.83}۔
+چاند دوسرے ستاروں اور سیاروں کو اس وقت چھپا سکتا ہے جب اس کا ظاہری راستہ طول بلد اور عرض البلد میں اس کے راستے سے میل کھاتا ہو۔ جب نیچے والا حصہ اوپر سے گزرتا ہے تو سیارے ایک دوسرے سے بھی چھپ سکتے ہیں۔ {cite:zij-sabi-nallino-byblion p.83}.
 
-## کسوف سے فرق
-البتانی اس احتجاب کو شمسی کسوف کے ساتھ رکھتے ہیں: چھوٹی قریب کی جسامت بڑی دور کی جسامت کو ڈھانپ لیتی ہے۔ چاند ستاروں کے قریب سے گزرتے وقت انہیں چھپاتا ہے، مگر یہ ہر گزر پر نہیں بلکہ جب راستے ملتے ہوں تب ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.84}۔
+## گرہن کے ساتھ فرق
+یہ کمبل اس کور کو سورج گرہن کے قریب رکھتا ہے: قریب موجود چھوٹا جسم بڑے دور دراز جسم کو ڈھانپتا ہے۔ چاند ستاروں کو اس وقت ڈھانپتا ہے جب وہ گزرتا ہے، لیکن صرف جب ان کے راستے ملتے ہیں، ہر گزرگاہ میں نہیں۔ {cite:zij-sabi-nallino-byblion p.84}.

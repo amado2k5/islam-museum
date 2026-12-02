@@ -2,15 +2,16 @@
 id: event/yazid-ii-forty-days
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yazid-ii-forty-days.md}
 ---
-## خلاصہ
-سیوطی روایت کرتے ہیں کہ [[person/yazid-ibn-abd-al-malik|یزید بن عبد الملک]] نے ولی بننے کے بعد کہا: [[person/umar-ibn-abd-al-aziz|عمر بن عبد العزیز]] کی سیرت پر چلو۔ {cite:tarikh-khulafa-minhaj-1434 p. 399}
+## جائزہ
+السیوتی بیان کرتے ہیں کہ [[person/yazid-ibn-abd-al-malik|یزید ابن عبد الملک]] انہوں نے اقتدار میں آنے پر کہا: "انہوں نے اپنے رویے سے فیصلہ کیا [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]." {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
-## گواہی
-ان کے پاس چالیس بزرگ لائے گئے، جنہوں نے گواہی دی کہ خلفاء پر نہ حساب ہے نہ عذاب۔ یہ وہ بات ہے جو سیوطی نے نقل کی ہے، اور یہ یہاں محض نقل شدہ خبر ہے، اس پر کوئی حکم نہیں لگایا گیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 399}
+## گواہ
+چالیس شیخوں کو ان کے پاس لایا گیا اور انہوں نے گواہی دی کہ خلفاء کے لیے کوئی حساب یا سزا نہیں ہے۔ یہی وہ روایت ہے جو السیوطی بیان کرتے ہیں، اور یہ ایک روایت ہے جو یہاں بغیر کسی فیصلے کے منتقل کی گئی ہے۔ {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
 ## واپسی
-سیوطی ابن الماجشون سے نقل کرتے ہیں کہ یزید نے چالیس دن تک عمر کی سیرت پر عمل کیا، پھر اس سے پھر گئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 399}
+السیوطی ابن المجشون سے روایت کرتے ہیں کہ انہوں نے عمر کی وجہ سے چالیس دن تک اپنی حکومت بڑھائی، پھر اس سے ہٹ گئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
-اس سیرت کی جگہ جو چیز آئی، وہ یہاں درج نہیں۔ اس کے لیے اضافی ماخذ درکار ہے۔
+جو بات یہاں شامل نہیں ہے: اس رویے کی جگہ کس چیز نے لی۔ اس کے لیے ایک اضافی ماخذ کی ضرورت ہے۔

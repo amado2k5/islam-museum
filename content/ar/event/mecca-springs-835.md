@@ -1,14 +1,15 @@
 ---
 id: event/mecca-springs-835
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/mecca-springs-835.md}
 ---
-## موجز
-تذكر «شذرات الذهب» أن عيون [[place/mecca|مكة]] أُجريت في سنة 835هـ حتى دخلت المدينة. فامتلأت بها برك باب المعلى، ومرت على الصفا وسوق الليل، وعمّ النفع بها. {cite:shadharat-dhahab p. 222}
+## نظرة عامة
+تقرير "شظهرة الذهب" يذكر أن مصادر [[place/mecca|مكة]] تم نقلها في عام 835 ه ووصلت في النهاية إلى المدينة. امتلأت أحواض باب المعلي بفضلها، وتدفق الماء عبر الصفا والسوق الليلي، مما قدم فائدة عامة. {cite:shadharat-dhahab p. 222}
 
-## ما يقوله المصدر
-لا تسمّي البيانات من أجرى العيون ولا مصدر مائها ولا تكلفة العمل. يحتاج ذلك إلى مصدر إضافي.
+## ما يشير إليه المصدر
+لا تحدد البيانات من جلب هذه المصادر، أو من أين جاءت المياه، أو ما كانت التكلفة. لذلك من الضروري الرجوع إلى مصدر إضافي.
 
 ## التاريخ
-سنة 835هـ، ومقابلها الميلادي ⁦(نحو 1431–1432م)⁩ تحويل مشتق. {cite:shadharat-dhahab p. 222}
+عام 835 ه، وهو ما يتوافق حسب تقدير مع تاريخ بين 1431 و1432 ميلادي. {cite:shadharat-dhahab p. 222}.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance.md}
 ---
 ## خلاصہ
-البتانی بطلیموس پر یہ اعتراض کرتے ہیں کہ انہوں نے جن دو کسوفات سے استدلال کیا ان میں سورج کا قطر ثابت مانا، اور وہ کہتے ہیں کہ ان کے رصد سے سورج کے سب سے دور اور سب سے قریب فاصلے کے درمیان قطر میں واضح تبدیلی ظاہر ہوئی، اگرچہ وہ بذاتِ خود تھوڑی ہے۔ {cite:zij-sabi-nallino-byblion p.84}۔
+الباطنی بطلیموس کو الزام دیتے ہیں کہ انہوں نے دو گرہن کے دوران سورج کے قطر کو مستقل سمجھا، اور دلیل دیتے ہیں کہ ان کے اپنے مشاہدات میں سورج کے قطر میں واضح تبدیلی دکھائی دیتی ہے، اگرچہ یہ خود میں چھوٹا فرق ہے۔ {cite:zij-sabi-nallino-byblion p.84}.
 
-## تبدیلی کی مقدار
-وہ کہتے ہیں کہ سورج کا قطر اپنے دو فاصلوں کے درمیان تقریباً دو دقیقے اور ایک تہائی تک بدلتا ہے، اور اسی سے ان کے نزدیک کسوفی پیمائشیں درست بیٹھتی ہیں؛ اس کے بغیر، ان کے بقول، نتیجہ کئی گنا بڑھ جاتا۔ {cite:zij-sabi-nallino-byblion p.88}۔
+## رقم تبدیل کریں
+وہ کہتے ہیں کہ سورج کا قطر دو فاصلوں کے درمیان تقریبا دو سے ایک تہائی منٹ تک مختلف ہوتا ہے، اور یہ پیمائشیں بالکل ان کی نظر کے دائرہ کار میں ظاہر ہوتی ہیں؛ ان کے مطابق، اس کے بغیر، نتیجہ بہت بڑا ہوتا۔ {cite:zij-sabi-nallino-byblion p.88}.

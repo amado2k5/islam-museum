@@ -1,13 +1,14 @@
 ---
 id: event/battle-of-anisha-634
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-anisha-634.md}
 ---
-## موجز
-يذكر المقري وقعة أنيشة التي قُتل بها الحافظ [[person/abu-al-rabi-al-kilai|أبو الربيع الكلاعي]] يوم الخميس لعشر بقين من ذي الحجة سنة ٦٣٤هـ. {cite:nafh-tib-maqqari p.477}
+## نظرة عامة
+يصف المقري معركة أنيشة، حيث حافظ [[person/abu-al-rabi-al-kilai|أبو الربيع الكيلاي]] قتل يوم الخميس، قبل عشرة أيام من نهاية ذو الحجة 634 ه. {cite:nafh-tib-maqqari p.477}
 
-## مقتل الكلاعي
-لم يزل متقدماً أمام الصفوف مقبلاً على العدو، ينادي بالمنهزمين: «أعن الجنة تفرون». وكان يقول إن منتهى عمره سبعون سنة لرؤيا رآها صغيراً. ورثاه تلميذه ابن الأبار بقصيدته الميمية. {cite:nafh-tib-maqqari p.477}
+## وفاة الكيلاي
+كان دائما في مقدمة الصفوف، يواجه العدو، ينادي الهاربين: "هل تهرون من الجنة؟" كان يقول إن نهاية حياته ستكون سبعين عاما، بسبب حلم رآه في طفولته. كان تلميذه ابن العبار ينعى عليه في مرثية مقفاة بالميم. {cite:nafh-tib-maqqari p.477}
 
-تطابق هذه الصفحة وقعة أنيجة في المصدر نفسه والصفحة نفسها؛ يحتاج إلى مراجعة للدمج.
+هذه الصفحة تطابق معركة أنيجا في نفس المصدر وعلى نفس الصفحة. تحتاج إلى مراجعة للدمج.

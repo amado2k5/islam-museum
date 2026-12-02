@@ -1,12 +1,15 @@
 ---
 id: event/haramiyya-anarchy-424
 lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/haramiyya-anarchy-424.md}
 ---
 ## موجز
-في سنة أربع وعشرين وأربعمائة اشتد الخطب ببغداد بأمر الحرامية وأخذوا أموال الناس عياناً وقتلوا مساحب الشرطة وأخذوا لتاجر ما قيمته عشرة آلاف دينار {cite:shadharat-dhahab p. 227}.
+في عام 424 ه كانت بغداد في حالة اضطراب تحت حكم قطاع الطرق، الذين أخذوا أموال الناس في وضح النهار، وقتلوا رجال رئيس الشرطة، وأخذوا بضائع بقيمة 10,000 دينار من تاجر واحد {cite:shadharat-dhahab p. 227}.
 
-## البرجمي
-حتى نقّب الناس — لا يحسبون أن يقدر أحد على ذلك — خوفاً من أميرهم البرجمي الذي اشتهر عنه أنه لا ينعرض لامرأة ولا يدع أحداً يأخذ عليها شيئاً {cite:shadharat-dhahab p. 227}.
+## البرجامي
+اقتحم الناس المنازل، وهو ما كانوا يظنون أنه لا يستطيع فعله أحد، خوفا من زعيمهم البرجمي. كان معروفا بأنه لم يلمس امرأة أبدا ولا يسمح لأحد بأخذ شيء منها {cite:shadharat-dhahab p. 227}.
 
-## اشتداد البلاء
-ثم في سنة ست وعشرين زاد بلاء الحرامية وجاهروا بأخذ الأموال وإظهار الفسق والفجور والإفطار في رمضان حتى تملّكوا بغداد في المعنى {cite:shadharat-dhahab p. 230}.
+## تفاقم المشاكل
+في عام 426 ه ازداد ضرر قطاع الطرق. أخذوا المال علنا، وأظهروا الفساد، وأصبحوا صيارا علنا في رمضان، حتى سيطروا فعليا على بغداد {cite:shadharat-dhahab p. 230}.

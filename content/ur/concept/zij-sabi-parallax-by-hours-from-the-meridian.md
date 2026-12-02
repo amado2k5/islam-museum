@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-by-hours-from-the-meridian
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-parallax-by-hours-from-the-meridian.md}
 ---
 ## خلاصہ
-البتانی بتاتے ہیں کہ جداول میں اختلافِ منظر اس فاصلے کے ساتھ بدلتا ہے جو چاند کے درجے کا وسط السماء کی لکیر سے معتدل گھنٹوں میں ہو؛ یہ فاصلہ گھنٹوں میں نکال کر اس اقلیم کے جدول میں داخل کیا جاتا ہے جو شہر کے عرض سے قریب ہو۔ {cite:zij-sabi-nallino-byblion p.124}۔
+یہ کمبل ظاہر کرتا ہے کہ جدولوں میں فرق چاند کے درجے کے برابر گھنٹوں کے فاصلے کے ساتھ مختلف ہوتا ہے، جو آسمانی درمیانی لائن کے مقابلے میں ہوتا ہے۔ یہ فاصلہ گھنٹوں میں طے کیا جاتا ہے اور جغرافیائی عرض بلد کے قریب ترین آب و ہوا کے نظریاتی ویرینس ٹیبلز میں درج ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.124}.
 
-## گھنٹوں کی سمت
-اگر چاند وسط السماء کی لکیر کے مغرب کی جانب ہو تو زوال کے بعد کے گھنٹے دیکھے جاتے ہیں، اور مشرق کی جانب ہو تو زوال سے پہلے کے گھنٹے، بشرطیکہ گھنٹے جدول کی آخری قطاروں سے کم ہوں۔ {cite:zij-sabi-nallino-byblion p.124}۔
+## گھنٹہ وار رہنمائی
+اگر چاند وسط آسمان کے مغرب میں ہو تو یہ گھنٹے دوپہر میں تلاش کیے جاتے ہیں؛ اگر یہ مشرق میں ہے تو دوپہر سے پہلے تلاش کیا جاتا ہے، بشرطیکہ یہ گھنٹے میزوں پر آخری قطاروں کے گھنٹوں سے کم ہوں۔ {cite:zij-sabi-nallino-byblion p.124}.

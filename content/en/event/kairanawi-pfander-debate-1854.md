@@ -1,12 +1,13 @@
 ---
 id: event/kairanawi-pfander-debate-1854
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/kairanawi-pfander-debate-1854.md}
 ---
-## The exchange — what each side said
-- **Pfander**: opened with the 'Balance of Truth' case — the Bible as self-attesting: prophetic fulfilment across the Testaments, and Islam too late to overturn the earliest Christian transmission; he attacked the Qur'an's probative standing.
-- **Kairanawi**: reversed the order — before weighing the claim, weigh the instrument — putting the criticism of the Bible's transmission (corruption in narration, manuscript families, multiplying readings): the book argued from must first prove its own text's soundness.
-- **Pfander**: defended the biblical source-base and the church's tradition, turning the corruption question from letter to doctrinal sense.
-- **Kairanawi**: built toward 'Izhar al-Haqq' — if human transmission is shown in the text, arguing from it against another fails; and the measure is single: whatever establishes the Book establishes the Qur'an better.
-- **The verdict**: the public debate broke off after two days; Kairanawi wrote 'Izhar al-Haqq' expanding the arguments, and the printed text became the debate's widest-reaching document in modern polemics. {cite:wikipedia-kairanawi} {cite:researchgate-pfander-legacy}
+## The debate – what each party said
+- **Pfander**: began by presenting the argument of the "Balance of Truth" – the Bible as proof in itself: fulfillment of prophecies through the various Testaments, and Islam being too late to question the oldest Christian transmission; he criticized the probative value of the Quran.
+- **Kairanawi**: reversed the order: before evaluating the argument, one must evaluate the instrument; he therefore focused his attention on the critique of biblical transmission (corruption of narratives, different families of manuscripts, multiplicity of interpretations): according to him, the book must first prove the reliability of its own text.
+- **Pfander**: defended the reliability of biblical sources and the Church's tradition, transforming the issue of corruption by shifting it from literal to doctrinal aspects.
+- **Kairanawi**: developed his argument in view of the work entitled "Izhar al-Haqq": if human transmission is demonstrated in the text, any argument based on this text against another text becomes void; and the criterion is unique: everything that establishes the validity of the book also establishes, and more convincingly, the validity of the Quran.
+- The result: the public debate was interrupted after two days; Kairanawi then wrote "Izhar al-Haqq," developing the arguments presented, and the published text became the most widely circulated document resulting from this debate in the context of modern controversies. {cite:wikipedia-kairanawi} {cite:researchgate-pfander-legacy}.

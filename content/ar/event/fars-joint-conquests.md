@@ -1,16 +1,17 @@
 ---
 id: event/fars-joint-conquests
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fars-joint-conquests.md}
 ---
-## موجز
-اجتمع [[person/abu-musa-al-ashari|أبو موسى الأشعري]] و[[person/uthman-ibn-abi-al-as|عثمان بن أبي العاص]] في آخر خلافة عمر، ففتحا أرجان وشيراز وسينيز في [[place/fars|بلاد فارس]]. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+في نهاية خلافة عمر، [[person/abu-musa-al-ashari|أبو موسى العشعرري]] و [[person/uthman-ibn-abi-al-as|عثمان بن أبي العاص]] اجتمعوا وغزوا أراجان وشيراز وسينيس في [[place/fars|أرض فارس]]. {cite:futuh-buldan-maarif-1407}
 
-## أرجان وشيراز
-فتحا أرجان صلحاً على الجزية والخراج. وفتحا شيراز، وهي من أرض أردشير خرة، على أن يكونوا ذمة يؤدون الخراج إلا من أحب الجلاء، ولا يُقتلوا ولا يُستعبدوا. {cite:futuh-buldan-maarif-1407}
+## أراجان وشيراز
+استولوا على أراجان بموجب معاهدة، وضريبة الاقتراع وضريبة الأراضي. استولوا على شيراز، وهي من أرض أردشير خورة، بشرط أن يكون شعبها محميين كمواطنين يدفعون الضريبة، باستثناء من يرغب في المغادرة، وألا يقتلوا أو يستعبدوا. {cite:futuh-buldan-maarif-1407}
 
-## سينيز وغيرها
-فتحا سينيز وتركا أهلها عماراً للأرض. وفتح عثمان حصن جنابا بأمان، وجرا وكازرون والنوبندجان. {cite:futuh-buldan-maarif-1407}
+## سينيس وآخرون
+غزوا سينيس وتركوا شعبها لزراعة الأرض. استولى عثمان على قلعة جنابة بأمان، وكذلك جراحة، كازارون والنوبندجان. {cite:futuh-buldan-maarif-1407}
 
-فتح [[person/harim-ibn-hayyan|هرم بن حيان العبدي]] قلعة شبير عنوة بعد حصار وقتال. {cite:futuh-buldan-maarif-1407}
+[[person/harim-ibn-hayyan|حارم بن حيان العبدي]] استولوا على حصن شوابير بالقوة، بعد حصار ومعارك. {cite:futuh-buldan-maarif-1407}

@@ -1,11 +1,12 @@
 ---
 id: event/qarmatians-enter-kufa-375
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/qarmatians-enter-kufa-375.md}
 ---
 ## موجز
-في ربيع الأول سنة خمس وسبعين وثلثمائة هجم جيش القرامطة على [[place/kufa|الكوفة]] فهزم الغسّاوي ابن السوداء أميرها فهرب إلى [[place/baghdad|بغداد]]، ودخلوها. {cite:muntazam-ibn-al-jawzi j.7 p.145}
+في ربيع الأوول 375 ه، هاجم جيش القرميين [[place/kufa|الكوفة]]. هزمت حاكمها، الغسوي بن الصدة، الذي فر إلى [[place/baghdad|بغداد]]، ودخلت المدينة. {cite:muntazam-ibn-al-jawzi j.7 p.145}
 
-## الراية العلوية
-جُعلت فيها يوم الجمعة الراية العلوية ونودي بركوب الناس إلى الطاعة، وبعد ثلاثة أيام أُمر أهلها بقصد صوف ربيعة، فوقع حريق بين العلويين والقرامطة أهرق ما بينهم من الدماء. {cite:muntazam-ibn-al-jawzi j.7 p.145}
+## علم العاليد
+في يوم الجمعة، رفع علم العلاء وصدر إعلان يدعو السكان للانضمام إلى القتال طاعة. بعد ثلاثة أيام، أمر السكان بالتوجه إلى سوق صوف الربيعة ⁦(سوف ربيعة)⁩، واندلعت مواجهة عنيفة بين العلاء والقرميين، مما أدى إلى وفاة العديد من الجانبين. {cite:muntazam-ibn-al-jawzi j.7 p.145}

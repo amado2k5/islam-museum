@@ -2,20 +2,20 @@
 id: concept/kharatin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/kharatin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/kharatin.md}
 ---
 ## Baskı
-Gidebileceğim kadarıyla, {cite:canon-ibn-sina-print-v1 p.717}
+Beklediğim gibi sıcak olmalı, {cite:canon-ibn-sina-print-v1 p.717}
 
-## yaralar
-Sinir ameliyatlarını pulpuyla pansuman yapmak için kullanılır, bu da onu çok faydalı kılar; üzerindeki pansuman süresi bulaşmaz {cite:canon-ibn-sina-print-v1 p.718}
+## ülserler
+Sinir yaralarını sıkıştırılmış haliyle kompres olarak kapatır ve bu çok faydalı olur; kompresin yerinde kaldığı süre verilmez {cite:canon-ibn-sina-print-v1 p.718}
 
 ## Baş organları
-Kaz yağı ile pişirmek kulak ağrısı için faydalıdır ve dişin karşısındaki tarafa yağ damlatılabilir {cite:canon-ibn-sina-print-v1 p.718}
+Kaz yağından yapılan kaynatıcılığı kulak ağrılarını tedavi etmek için faydalıdır ve dişin karşı tarafına yağ eklenebilir {cite:canon-ibn-sina-print-v1 p.718}
 
-## Gıda organları
-Boya ile içildiğinde sarılığı giderir {cite:canon-ibn-sina-print-v1 p.718}
+## Besin organları
+Haşlanmış üzüm suyu (Tila') ile tüketildiğinde sarılığı tedavi eder {cite:canon-ibn-sina-print-v1 p.718}
 
 ## Üyelerin Tartışılması
-Çakıl taşı boyası ile sulanır ve çakıl da faydalıdır {cite:canon-ibn-sina-print-v1 p.718}
+Haşlanmış üzüm suyu ile verildiğinde, idrara çıkmayı teşvik eder ve taşlara da fayda sağlar {cite:canon-ibn-sina-print-v1 p.718}.

@@ -1,12 +1,13 @@
 ---
-id: "event/fighting-at-musur-with-the-qudmiyyin-ends-with-the-qarmatians-back-at-jabal-musur-in-rabi-i-304-ah"
+id: event/fighting-at-musur-with-the-qudmiyyin-ends-with-the-qarmatians-back-at-jabal-musur-in-rabi-i-304-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/fighting-at-musur-with-the-qudmiyyin-ends-with-the-qarmatians-back-at-jabal-musur-in-rabi-i-304-ah.md}
 ---
 
-## خلاصہ
-مسور کے لوگوں اور قدمیین میں لڑائی ہوتی ہے، اور احمد بن یحییٰ کے قائد کے دباؤ کے بعد قرامطہ ربیع الاول 304ھ میں جبل مسور لوٹ جاتے ہیں۔
+## جائزہ
+الموسور کے لوگوں اور قذامی کے درمیان لڑائی چھڑ گئی، اور قرمتی لوگ 304 ہجری میں ربیع الاول میں جبل مسور واپس چلے گئے جب کمانڈر احمد ابن یحییٰ نے انہیں پیچھے دھکیل دیا۔
 
 ## تفصیل
-مسور کے لوگوں اور قدمیین کے درمیان سخت لڑائی ہوتی ہے، یہاں تک کہ کلابح کا علاقہ داخل، جلایا اور لوٹا جاتا ہے۔ مسور کے لوگ احمد بن یحییٰ سے مدد مانگتے ہیں، جو ایک قائد لشکر کے ساتھ بھیجتا ہے۔ وہ باری تک دباؤ ڈالتے ہیں، قرامطہ پیچھے ہٹ کر شکست کھاتے ہیں اور ربیع الاول 304ھ میں جبل مسور لوٹ جاتے ہیں۔
+الموسور کے لوگوں اور قدامیوں کے درمیان شدید لڑائی چھڑ گئی؛ الکلبیہ کے علاقے میں گھس کر آگ لگا دی گئی اور لوٹ لیا گیا۔ مسوار کے لوگوں نے احمد ابن یحییٰ کو طلب کیا، جس نے انہیں ایک فوجی کمانڈر بھیجا۔ انہوں نے باری میں دشمن پر دباؤ ڈالا، لیکن قرمتی پیچھے ہٹ گئے اور شکست کھا گئے، پھر اسی سال ⁦(304 ہجری)⁩ کے ربیع العوال میں مسور پہاڑ واپس چلے گئے۔

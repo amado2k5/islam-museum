@@ -1,15 +1,16 @@
 ---
 id: event/yawm-al-jufar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/yawm-al-jufar.md}
 ---
-## موجز
-يوم الجفار، ويسمى الصيلم لكثرة من قُتل فيه. يرويه ابن الأثير بين أيام العرب قبل الإسلام. {cite:kamil-ibn-al-athir p. 466}
+## نظرة عامة
+يوم الجفر، المعروف أيضا باسم السيلام بسبب كثرة القتلى فيه، رواه ابن الأثير من أيام العرب قبل الإسلام. {cite:kamil-ibn-al-athir p. 466}
 
 ## ما جرى
-على رأس الحول من يوم النسار اجتمع من العرب من شهدوه برؤسائهم، فالتقوا بالجفار. صبرت [[group/banu-tamim|تميم]] فعظم القتل في [[group/banu-amir-ibn-sasaa|بني عامر]]، وخاصة في بني عمرو بن تميم. {cite:kamil-ibn-al-athir p. 466}
+في ذكرى يوم النصار، اجتمع العرب الذين شهدوا ذلك مع رؤسائهم، واجتمعون في الجفار. [[group/banu-tamim|تميم]] ثابت، وازداد القتل بين [[group/banu-amir-ibn-sasaa|بني أمير]]، خاصة بين بني عمرو بن تميم. {cite:kamil-ibn-al-athir p. 466}
 
-يذكر ابن الأثير أن مالك بن كعب، المعروف بجواب قنب العير، هرب عن ضرتيه. وينقل شعراً لبشر بن أبي خازم في عصبة تميم. {cite:kamil-ibn-al-athir p. 466}
+يقول ابن الأثير إن مالك بن كعب، المعروف بجواب قنب العر، هرب من زوجتيه. يقتبس قصيدة لبشر بن أبي خازم عن جماعة تميم. {cite:kamil-ibn-al-athir p. 466}
 
-ما لم يُذكر هنا: عدد القتلى. التاريخ تقريبي.
+ما لم يغطي هنا: عدد القتلى. التاريخ تقريبي.

@@ -1,15 +1,16 @@
 ---
 id: event/fitna-points-to-the-east
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fitna-points-to-the-east.md}
 ---
 
 ## القصة
-يرويه مالك عن عبد الله بن دينار عن عبد الله بن عمر أنه قال: رأيت رسول الله يشير إلى المشرق ويقول: ها، إن الفتنة هاهنا، إن الفتنة هاهنا، من حيث يطلع قرن الشيطان {cite:muwatta-maruf-1997} [[passage/muwatta-31-2794|الموطأ 2794]].
+يروي مالك من عبد الله بن دينار عن عبد الله بن عمر الذي قال: رأيت رسول الله يشير إلى الشرق ويقول: هنا — الفتنة هنا، الفتنة هنا — من حيث يرتفع قرن الشيطان {cite:muwatta-maruf-1997} [[passage/muwatta-31-2794|موواتا 2794]].
 
 ## المعنى
-في هذا الأثر أن النبي أشار إلى المشرق موضع طلوع قرن الشيطان وقال إن الفتنة منه؛ فهو من أحاديث الفتن التي ربطت جهة الفتنة بأوقات الشيطان {cite:muwatta-maruf-1997}.
+في هذا البيان أشار النبي إلى الشرق، حيث يرتفع قرن الشيطان، وقال إن الفتنة هناك؛ إنها تنتمي إلى أحاديث الفتنة التي تربط اتجاه المحاكمة بزمن الشيطان {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-من أحاديث الفتن في الموطأ؛ يعرضه المتصفح في قسم الشياطين {cite:muwatta-maruf-1997}.
+من أحاديث الفتنة في المواطة؛ يظهر هذا المتصفح ذلك في قسم الشياطين {cite:muwatta-maruf-1997}.

@@ -1,13 +1,14 @@
 ---
 id: event/tayyi-hajj-raid-289
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tayyi-hajj-raid-289.md}
 ---
-## موجز
-يذكر السيوطي أن طيئاً خرجت على الركب العراقي في سنة 287هـ لتأخذه. فقاتلهم أمير الركب أبو الأغر خليفة بن المبارك يوماً وليلة، وقُتل صالح أمير العرب، وأُسر خلق كثير من قومه. ودخل الحجاج بالأسرى وبالرؤوس على الرماح. {cite:tarikh-khulafa-minhaj-1434 p.575-576}
+## نظرة عامة
+يقول السويوتي إن الطاي ثار على قافلة الحجاج العراقية في عام 287 ه للاستيلاء عليها. قاتل أمير القافلة، أبو الأغهر خليفة بن المبارك، ليوم وليلة؛ [[person/salih-ibn-madrak|صالح، أمير العرب]]، قتل، وأسر عدد كبير من قومه. أحضر الحجاج الأسرى ورؤوس الرماح. {cite:tarikh-khulafa-minhaj-1434 p.575-576}
 
-## وثبة سنة 289
-وفي سنة 289هـ وثبت طيء وأميرهم [[person/salih-ibn-madrak|صالح بن مدرك]] فانتهبوا الركب العراقي. وذهب للحجاج ما قيمته ألف ألف مثقال. {cite:tarikh-khulafa-minhaj-1434 p.575-576}
+## صعود 289
+في عام 289 ه ارتفع الطاي تحت حكم أميرهم [[person/salih-ibn-madrak|صالح بن مدرك]] ونهبوا القافلة العراقية. فقدت الحجاج بضائع بقيمة مليون مثقال. {cite:tarikh-khulafa-minhaj-1434 p.575-576}
 
-كان [[person/abu-al-agharr|أبو الأغر]] أمير الركب في الواقعة الأولى. ونص السيوطي يقول «سنة سبع» ويحتاج تحديد العقد إلى مصدر إضافي.
+[[person/abu-al-agharr|أبو الأغار]] كان أمير القافلة في القضية الأولى. نص السيوتي يقول "السنة السابعة"، وتحديد العقد يحتاج إلى مصدر إضافي.

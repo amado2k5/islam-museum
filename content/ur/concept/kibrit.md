@@ -2,18 +2,19 @@
 id: concept/kibrit
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/kibrit.md}
 ---
 
 ## مزاج اور افعال
-چوتھے درجے تک گرم اور خشک۔ باریک کرنے والا، کھینچنے والا اور نہایت محلل۔ {cite:canon-ibn-sina-print-v1 p.520}
+گرم اور خشک چوتھے درجے تک۔ ڈھیلا، کھینچنا، اور بہت سخت کرنا۔ {cite:canon-ibn-sina-print-v1 p.520}
 
-## آرائش
-برص کی دواؤں میں سے ہے، خاص کر وہ جسے آگ نے نہ چھوا ہو۔ بطم کے صمغ کے ساتھ ملا کر یہ ناخنوں کے نشان دور کرتا ہے، اور سرکے کے ساتھ بہق پر استعمال ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.520}
+## ظاہری استعمال
+لیوکوڈرما کے خلاف ایک دوائی، خاص طور پر وہ جو پہلے کبھی آگ سے متاثر نہ ہوئی ہوں۔ یہ ٹرپینٹائن گم کے ساتھ ملایا جاتا ہے، ناخنوں پر نشان ہٹاتا ہے، اور وائٹلیگو کے لیے سرکہ کے ساتھ استعمال کیا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.520}
 
-## زخم، خارش اور کھجلی
-زخمی خارش، زخموں اور گھاووں پر لگایا جاتا ہے؛ خارش کے لیے نطرون کے ساتھ جسم دھویا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.520}
+## زخم، خارش اور خارش
+گیلاج زخموں اور السر والے زخموں کے لیے استعمال ہوتا ہے؛ خارش کے لیے جسم کو نیٹرون سے دھویا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.520}
 
 ## جوڑ اور سر
-یہ نطرون اور پانی کے ساتھ گاؤٹ پر لیپ ہے۔ اس کی دھونی زکام کو روکتی ہے، اور سرکے اور شہد کے ساتھ پھٹے ہوئے کان پر استعمال ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.520}
+یہ گاؤٹ ساس ہے جس میں نائٹرون اور پانی شامل ہوتا ہے۔ یہ موتیا بند روکنے والا ہے، اور سرکہ اور شہد کے ساتھ اسے پھٹے ہوئے کان پر استعمال کیا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.520}
 

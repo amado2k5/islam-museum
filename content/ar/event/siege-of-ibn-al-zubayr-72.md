@@ -1,16 +1,17 @@
 ---
 id: event/siege-of-ibn-al-zubayr-72
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/siege-of-ibn-al-zubayr-72.md}
 ---
-## موجز
-يروي المسعودي أن الحجاج حاصر [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|ابن الزبير]] في [[place/mecca|مكة]] خمسين ليلة، من هلال ذي القعدة سنة 72هـ. {cite:muruj-al-dhahab p. 104-105}
+## نظرة عامة
+يروي المسعودي أن الحجاج حاصر [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|ابن الزبير]] في [[place/mecca|مكة]] لمدة خمسين ليلة، من القمر الجديد ذو القعدة 72 ه. {cite:muruj-al-dhahab p. 104-105}
 
 ## الحصار
-أقام الحجاج بالطائف شهوراً ثم زحف إلى مكة. ولما ظفر بأبي قبيس كتب إلى عبد الملك، فكبّر مع أهله ومن في جامع دمشق، واتصل التكبير بأهل الأسواق. {cite:muruj-al-dhahab p. 104-105}
+بقي الحجاج في الطائف لأشهر ثم تقدم نحو مكة. عندما استولى على أبو قبيس، كتب إلى عبد المالك، الذي ابترح مع عائلته ومن في مسجد دمشق، وانتشرت صرخة "الله أكبر" في الأسواق. {cite:muruj-al-dhahab p. 104-105}
 
-## الحج في أثناء الحصار
-يذكر المسعودي أن ابن الزبير منع الحجاج من الطواف بالبيت. ووقف الحجاج بالناس بعرفة محرماً في درع ومغفر، وهو ابن إحدى وثلاثين سنة. ونحر ابن الزبير بمكة ولم يخرج إلى عرفة. {cite:muruj-al-dhahab p. 104-105}
+## الحج خلال الحصار
+يقول المسعودي إن ابن الزبير منع الحجاج من الالتفاف حول البيت. وقف الحجاج مع الناس في عرفات بولاية الإحرام مرتديا معطفا من الدرع وخوذة، وهو في الحادية والثلاثين من عمره. ذبح ابن الزبير في مكة ولم يخرج إلى عرفات. {cite:muruj-al-dhahab p. 104-105}
 
-تاريخ الحصار في بيانات الكيان غير مدوَّن بصيغة منظمة، ويحتاج إلى مصدر إضافي.
+تاريخ الحصار غير مسجل بشكل منظم في البيانات، ويحتاج إلى مصدر إضافي.

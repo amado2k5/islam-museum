@@ -1,15 +1,16 @@
 ---
 id: event/prostrations-of-forgetfulness-rebuke-shaytan
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/prostrations-of-forgetfulness-rebuke-shaytan.md}
 ---
 
 ## القصة
-يرويه مالك عن زيد بن أسلم عن عطاء بن يسار مرسلاً: إذا شك أحدكم في صلاته فلم يدر كم صلى أثلاثاً أم أربعاً فليصل ركعة وليسجد سجدتين وهو جالس قبل التسليم؛ فإن كانت الركعة خامسة شفعها بالسجدتين، وإن كانت رابعة فالسجدتان ترغيم للشيطان {cite:muwatta-maruf-1997} [[passage/muwatta-1-252|الموطأ 252]].
+يروي مالك من زيد بن أسلم من عطا بن يسار المرسل: إذا شكك أحدكم في صلاته ولا يعرف إن كان قد صلى ثلاث أو أربعة، فليصلي رك أ واحدا ويسجد مرتين جالسا أمام السلام؛ إذا كانت الرك الخامسة فسجدتا يكملانها، وإذا كان الرابع فالسجدان هما توبيخ للشيطان {cite:muwatta-maruf-1997} [[passage/muwatta-1-252|موواتا 252]].
 
 ## المعنى
-في هذا الأثر أن سجدتي النسيان إذا كانت الصلاة تامة رغيماً للشيطان — تنفيراً له عما وسوس به في صلاة المصلي {cite:muwatta-maruf-1997}.
+في هذا التقرير، سجدت النسيان، عند انتهاء الصلاة، تعتبران للشيطان — ردا له على ما همس به في صلاة المصلي {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-من فقه الصلاة في الموطأ؛ يعرضه متصفح الشياطين والجن في قسم الشياطين {cite:muwatta-maruf-1997}.
+من فقه الصلاة للمواطة؛ يظهر متصفح الجن والشياطين ذلك في قسم الشياطين {cite:muwatta-maruf-1997}.

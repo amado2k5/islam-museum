@@ -2,14 +2,14 @@
 id: event/arghun-multan-1526
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/arghun-multan-1526.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/event/arghun-multan-1526.md}
 ---
-## Vue d'ensemble
-Les Langahs furent vaincus en 1526 par les Arghuns, qui s’allièrent aux Mughals et firent de Multan une dépendance de leur empire {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## Résumé
+Les Lankais furent vaincus en 1526 apr. J.-C. par l'Aragon, qui coopérait avec les Mongols, et Multan devint le vassal de leur roi {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## Une province moghole
-Après la période d’intermède des Sur dans l’histoire indo-musulmane, Multan devint la capitale d’une importante province de l’empire moghol, comme le détaille l’A’in-i Akbari {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## Serre moghole
+Après l'effondrement de l'ère Sur dans l'histoire islamique indienne, Multan devint une importante capitale à effet de serre de l'Empire moghol, comme le décrit Ayn Akbari dans sa description de la région {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## Une longue période de stabilité
-La ville connut une longue période de stabilité sous les Mughals, jusqu’en 1752, date à laquelle Hmad Shah Durrani força l’empereur à céder les provinces de Lahore et de Multan {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## L'ère de la stabilité
+La ville connut une longue période de stabilité sous les Mongols, jusqu'en 1752 après J.-C., lorsque Ahmad Shah al-Durrani força l'empereur à céder les territoires souterrains de Lahore et de Multan {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

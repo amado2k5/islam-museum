@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-order-of-the-bodies-by-size
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-order-of-the-bodies-by-size.md}
 ---
-## ترتيب العظم
-يذكر النص ترتيب أجرام العالم بحسب عظمها: أعظمها الشمس، ثم الخمسة عشر كوكباً المذكورة في القدر الأول، ثم المشتري، ثم زحل، ثم باقي الكواكب الثابتة في العظم الثاني، ثم المريخ، ثم الأرض، ثم القمر، ثم الزهرة، وأصغرها عطارد. {cite:zij-sabi-nallino-byblion p.189}
+## ترتيب الحجم
+يعطي النص ترتيب أجسام العالم حسب الحجم: الشمس أولا، ثم الخمسة عشر نجما المسماة بالقدر الأول، ثم المشتري، ثم زحل، ثم النجوم الثابتة الأخرى ذات القدر الثاني، ثم المريخ، ثم الأرض، ثم القمر، ثم الزهرة، وأخيرا عطارد، أصغر أجسام العالم. {cite:zij-sabi-nallino-byblion p.189}
 
-## المقادير الستة
-يقسم النص الكواكب الثابتة الموجودة في الصور إلى ستة أقدار، وكل طبقة دون الخمسة عشر كوكباً ينقص عظمها إلى أن ينتهي إلى القدر السادس، فيكون عظم الكوكب فيه مثل عظم الأرض ستة عشر مرة. {cite:zij-sabi-nallino-byblion pp.189-190}
+## الستة درجات
+يقسم النص النجوم الثابتة في الأشكال إلى ستة مقادير؛ كل فئة تحت الخمسة عشر نجما تقل حجمها إلى القدر السادس، حيث يكون حجم النجم ستة عشر ضعف حجم الأرض. {cite:zij-sabi-nallino-byblion pp.189-190}

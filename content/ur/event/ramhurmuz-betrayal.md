@@ -2,13 +2,14 @@
 id: event/ramhurmuz-betrayal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ramhurmuz-betrayal.md}
 ---
-## خلاصہ
-البلاذری ذکر کرتے ہیں کہ ابو موسیٰ نے [[place/ramhurmuz|رامہرمز]] کے باشندوں سے ایک صلح ⁦(متارکہ)⁩ کی، پھر وہ مدت ختم ہو گئی تو انھوں نے [[person/abu-maryam-al-hanafi|ابو مریم الحنفی]] کو ان کی طرف بھیجا جنھوں نے ان سے صلح کر لی۔ پھر انھوں نے عہد شکنی کی، تو ابو موسیٰ نے اپنے آخری ایام میں اسے طاقت سے فتح کیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری کا ذکر ہے کہ ابو موسیٰ نے رہائشیوں کے ساتھ جنگ بندی کی [[place/ramhurmuz|ریمہورمز]]. جب جنگ بندی ختم ہوئی، اس نے بھیجا [[person/abu-maryam-al-hanafi|ابو مریم الحنفی]] ان کے خلاف، یوں ان سے صلح ہو گئی۔ بعد میں، انہوں نے اس معاہدے کی خلاف ورزی کی، اور ابو موسیٰ نے اپنی زندگی کے آخری حصے میں زبردستی شہر پر قبضہ کر لیا۔ {cite:futuh-buldan-maarif-1407}
 
-## ماخذ کا بیان
-صلح آٹھ لاکھ یا نو لاکھ درہم پر ہوئی تھی۔ پھر رامہرمز کے باشندوں نے صلح توڑ دی، تو آخری فتح طاقت کے ذریعے ہوئی۔ {cite:futuh-buldan-maarif-1407}
+## یہی وہ بات ہے جس کا ماخذ ذکر کرتا ہے
+آٹھ لاکھ درہم یا نو لاکھ کے عوض امن طے پایا۔ بعد میں، رامہورمز کے باشندوں نے معاہدہ توڑ دیا، اور حتمی فتح طاقت کے ذریعے کی گئی۔ {cite:futuh-buldan-maarif-1407}
 
 ## نوٹ
-اس خبر کے لیے ایک اضافی ماخذ درکار ہے: یہ روایت صرف ایک ماخذ سے آئی ہے، اور ابھی دوسرے ماخذ یا علمی رائے شامل نہیں کی گئی۔
+یہ کہانی ایک ہی ماخذ سے آئی ہے اور اس کے لیے ایک اضافی ماخذ درکار ہے۔

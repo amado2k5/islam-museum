@@ -12,4 +12,4 @@ Le deuxième jour du mois de Shawwal de l’année 970 H, une grande et terrible
 
 ## Comment elle est restée gravée dans leur mémoire
 
-Les habitants de la région s’en souviennent encore et datent les événements à partir de cette date ; ils l’appellent « l’inondation de la couronne » (sayl al-iklil). Le juriste Abd Allah ibn Ahmad ibn Fallah al-Hadrami a mentionné sa date dans un vers, en disant : une inondation dans la vallée du Hadramawt a causé des dégâts… et, dans le sommeil de la couronne d’étoiles, vous avez dormi. {cite:shadharat-dhahab p. 357}.
+Les habitants de la région s’en souviennent encore et datent les événements à partir de cette date ; ils l’appellent « l’inondation de la couronne » (sayl al-iklil). Le juriste Abd Allah ibn Ahmad ibn Fallah al-Hadrami a mentionné sa date dans un vers, en disant : une inondation dans la vallée du Hadramawt a causé des dégâts, et dans le sommeil de la couronne d’étoiles, vous avez dormi. {cite:shadharat-dhahab p. 357}.

@@ -2,15 +2,15 @@
 id: concept/jarad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/jarad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/jarad.md}
 ---
 
 ## Doğa ve Seçim
-Çekirge: zengin, şişman ve kanatsızdır {cite:canon-ibn-sina-print-v1 p.427}.
+En iyisi kanatsız Gradwit Lotrot {cite:canon-ibn-sina-print-v1 p.427}.
 
 ## Üyelerin Faydaları
-Al-Zina: bacakları siğilleri çıkarır, denildiği gibi {cite:canon-ibn-sina-print-v1 p.427}.
-Gıda organları: Birçok tur alınır, başları ve uzuvları alınır, biraz kuru asetat yapılır ve ascites için içilmesi için verilir {cite:canon-ibn-sina-print-v1 p.427}.
-Uzuvları sallama: İdrarın damıtılması için faydalıdır ve buharlaştırıldığında özellikle kadınlarda zorlukları hafifletir, ayrıca hemoroidleri buharlaştırabilir {cite:canon-ibn-sina-print-v1 p.427}.
-Zehirler: Kanatsız bıldırcın, ızgarada pişirilip akrepleri sokmak için yenir {cite:canon-ibn-sina-print-v1 p.427}.
+Süsleme: Bacaklarının siğilleri çıkardığı söylenir. {cite:canon-ibn-sina-print-v1 p.427}.
+Yiyecek: Birkaç shot alın, başını ve uçlarını çıkarın, biraz kuru mersin ekleyin; damlatma gibi için. {cite:canon-ibn-sina-print-v1 p.427}.
+Dışkı organları: İdrar yapma zorluğuna yardımcı olurlar; idrara çıkma zorluğunu sterilize ederler ve özellikle kadınlarda idrar yapma zorluğunu azaltırlar. Doktor bunları yığın şeklinde sterilize eder. {cite:canon-ibn-sina-print-v1 p.427}.
+Zehirler: büyük olanlar, kanat için uygun olmayan, kavrulup akrep sokmalarına neden olacak şekilde yenir {cite:canon-ibn-sina-print-v1 p.427}.

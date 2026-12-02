@@ -2,16 +2,16 @@
 id: event/silves-recovery-586
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/silves-recovery-586.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/silves-recovery-586.md}
 ---
-## Özet
-El-Makkari, Hicri 586 yılında Yakub el-Mansur el-Muvahhid'in Frankların [[place/silves|Silves'i fethettiğini öğrendiğini]], bunun üzerine bizzat oraya gidip şehri kuşattığını ve ele geçirdiğini anlatır. {cite:nafh-tib-maqqari p. 384}
+## Genel Bakış
+El-Maqri, 586 Hicri yılında Ya'qub al-Mansur al-Muwahhidi'ye Frankların burayı ele geçirdiğine dair haber ulaştığını belirtir [[place/silves|ormanlar]]. Kendisi oraya gitti, kuşattı ve tekrar yakaladı. {cite:nafh-tib-maqqari p. 384}
 
-## geri alma
-Bunun üzerine El-Mansur, kırk yıl önce Frankların Müslümanlardan aldığı dört şehri fetheden bir Almohad ve Arap ordusu gönderdi. {cite:nafh-tib-maqqari p. 384}
+## Kurtarma
+Al-Mansur hemen Almohadlar ve Araplardan oluşan bir ordu göndererek Frankların kırk yıl önce Müslümanlardan ele geçirdiği dört şehri geri aldı. {cite:nafh-tib-maqqari p. 384}
 
-## ateşkes
-Toledo hükümdarı ondan korktu ve ateşkes istedi, bu yüzden ona beş yıllık bir ateşkes verdi. {cite:nafh-tib-maqqari p. 384}
+## Ateşkes
+Otoritesinden korkan Sayyid Toledo, ateşkes talep etti ve aralarında beş yıllık bir ateşkes imzalandı. {cite:nafh-tib-maqqari p. 384}
 
-Lider: [[person/yaqub-al-mansur-al-muwahhidi|Yakub el-Mansur]]. Ve tarih, türetilmiş bir dönüşümdür.
+Lider [[person/yaqub-al-mansur-al-muwahhidi|Yaqub al-Mansur]]. Tarih indirimle dönüştürülür.

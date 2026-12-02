@@ -1,14 +1,15 @@
 ---
 id: event/balkh-qara-khitai-594
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/balkh-qara-khitai-594.md}
 ---
-## موجز
-يروي ابن الأثير في «الكامل» أن صاحب بلخ توفي سنة 594هـ، وكان تركياً اسمه أزيه، يحمل الخراج كل سنة إلى الخطا. {cite:kamil-ibn-al-athir p. 252-253}
+## نظرة عامة
+يروي ابن الأثير في "الكميل" أن سيد بلخ توفي في عام 594 ه. كان تركيا يدعى عزيز، كان يدفع الجزية سنويا للخيتاي. {cite:kamil-ibn-al-athir p. 252-253}
 
-## ملك الغورية بلخ
-سار إليها [[person/baha-al-din-sam-bamiyani|بهاء الدين سام]] صاحب باميان، فملكها وقطع الحمل إلى الخطا وخطب لغياث الدين. {cite:kamil-ibn-al-athir p. 252-253}
+## الغوريون يستولون على بلخ
+[[person/baha-al-din-sam-bamiyani|بهاء الدين سام]] سار سيد باميان إليها وأخذها. قطع الجزية عن الخيتاي وألقيت العظة باسم غياث الدين. {cite:kamil-ibn-al-athir p. 252-253}
 
-## رد الفعل
-أرسل خوارزم شاه تكش إلى الخطا يستنجدهم على غياث الدين. فعبر ملك الخطا بجيش مقدمه طاينكوا جيحون في جمادى الآخرة، في الشتاء، فلقيهم عسكر غياث الدين فانهزموا. {cite:kamil-ibn-al-athir p. 252-253}
+## ردود الفعل
+أرسل خوارزم شاه تكيش إلى الخيتاي طالبا مساعدتهم ضد غياث الدين. عبر ملك الخيتاي نهر أوكسوس في شهر جمادة الأخيرة في الشتاء، مع جيش يقوده طليعة الطيانكوى. واجههم جيش غياث الدين وهزموا. {cite:kamil-ibn-al-athir p. 252-253}

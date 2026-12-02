@@ -1,26 +1,28 @@
 ---
 id: concept/nukhala
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/nukhala.md}
 ---
 
 ## الطبع
-حار يابس في الأولى {cite:canon-ibn-sina-print-v1 p.578}.
+حار وجاف من الدرجة الأولى {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## الأفعال والخواص
-فيها جلاء وتليين وتنقية كثير، ولا تبلغ الكرسنة، وتحلل الرياح والبلغم {cite:canon-ibn-sina-print-v1 p.578}.
+له الكثير من التنقية واللينة والتنقية، رغم أنه لا يصل إلى الفيتش المر، ويذيب الرياح والبلغم {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## الأورام والبثور
-بالخل الثقيف على ابتداء الورم الحار، وتبل بالشراب فيضمد بها أورام الثدي الحارة، وتفش أورام البلغم والريح {cite:canon-ibn-sina-print-v1 p.578}.
+مع خل قوي في بداية الانتفاخ الساخن؛ يرطب بالنبيذ كمادة للتورم الساخن في الصدر، وينثر تورمات البلغم والرياح {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## الجراح والقروح
-بالخل الثقيف على تقرح الجرب، يضمد بها حاراً {cite:canon-ibn-sina-print-v1 p.578}.
+مع خل قوي على تقرحات القشرة، يوضع ككمادات دافئة {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## أعضاء الصدر والنفس
-تليّن الصدر بجلائها، وخصوصاً حسو مائها بالسكر مع دهن اللوز، وتبل بالشراب فتنفع من أورام الثدي {cite:canon-ibn-sina-print-v1 p.578}.
+يلين الصدر عن طريق تنظيفه، خاصة عشيشه من الماء مع السكر وزيت اللوز، وعندما يبلل بالنبيذ يساعد على انتفاخ الثدي {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## أعضاء النفض
-تحرك الأمعاء على دفع ما فيها، وحسوها إذا تحسي لين البطن {cite:canon-ibn-sina-print-v1 p.578}.
+يحرك الأمعاء لدفع ما بداخلها، وعندما يرتشف، يرتخي العصيدة البطن {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## السموم
-تنفع من لسعة العقرب والأفعى ضماداً {cite:canon-ibn-sina-print-v1 p.578}.
+كمادة تساعد في تخفيف لسعة العقرب والأفعى {cite:canon-ibn-sina-print-v1 p.578}.

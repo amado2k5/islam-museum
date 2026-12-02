@@ -2,11 +2,11 @@
 id: event/sanjar-qara-khitai-defeat-536
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/sanjar-qara-khitai-defeat-536.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/sanjar-qara-khitai-defeat-536.md}
 ---
 ## Özet
-Beş yüz otuz altıncı yılda, Sultan Sanjar ile nehrin ötesindeki Kufras Türkleri arasında büyük bir destan yaşanmıştır {cite:shadharat-dhahab p. 591}.
+536 Hicri yılında, Sultan Sanjar ile gayrimüslim Türkler arasında Oxus Nehri arkasında büyük bir savaş yaşandı {cite:shadharat-dhahab p. 591}.
 
-## Yenilgi ve Sonuçları
-Müslümanlar yaralandı ve Sanjar az sayıda adamla kaçarak Balkh'a altı canda ulaştı. Eşi ve kızı esir alındı, ordusundan yüz bin veya daha fazla kişi öldü. Türkler, devletinin büyüklüğüne rağmen adil olan ve kimseye krallığı üzerinde feodal bir toprak vermeyen Kukhan al-Karakhata'i liderliğinde üç yüz bin süvariyle birlikteydi {cite:shadharat-dhahab p. 591, 594}.
+## Yenilgi ve sonuçları
+Müslümanlar yenildi ve Sanjar o kadar küçük bir grupla kaçtı ki sadece altı adamla Balkh'a ulaştı. Eşi ve kızı esir alındı ve ordusundan 100.000'den fazla asker öldü. 300.000 süvari olan Türkler, devletinin büyüklüğüne rağmen adil olan ve krallığında kimseye hiçbir şey yapmayan Khitay kıtası Kohan tarafından yönetildi {cite:shadharat-dhahab p. 591, 594}.

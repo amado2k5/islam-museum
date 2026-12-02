@@ -1,14 +1,15 @@
 ---
 id: event/demolition-of-husayn-tomb
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/demolition-of-husayn-tomb.md}
 ---
-## موجز
-في سنة 236هـ أمر الخليفة [[person/al-mutawakkil|المتوكل]] بهدم قبر الحسين وما حوله من الدور، وأن يُجعل مزارع، ومنع الناس من زيارته. فحُرث الموضع وبقي صحراء. {cite:tarikh-khulafa-minhaj-1434 p.539}
+## نظرة عامة
+في عام 236ه ه، الخليفة [[person/al-mutawakkil|المتوكل]] أمر بهدم قبر الحسين والمنازل المحيطة به، وتحويل المكان إلى أرض زراعية، ومنع الناس من زيارته. تم حرث الموقع وبقي صحراء. {cite:tarikh-khulafa-minhaj-1434 p.539}
 
 ## ردود الفعل
-يذكر السيوطي أن المتوكل كان معروفاً بالنصب، وأن المسلمين تألموا لذلك. وكتب أهل بغداد شتمه على الحيطان والمساجد، وهجاه الشعراء. ومن الأبيات المنقولة أن بني أمية إن كانوا قد قتلوا ابن بنت نبيهم ظلماً، فقد أتاه بنو أبيه بمثله بقبره مهدوماً. {cite:tarikh-khulafa-minhaj-1434 p.539}
+يقول السيوتي إن المتوكل كان معروفا بعداءه لعائلة النبي، وأن المسلمين تألموا بذلك. كتب أهل بغداد اللعنات ضده على الجدران والمساجد، وسخر منه الشعراء. ومن بين الأبيات المنقولة يقول إن الأمويين قتلوا ابن ابنة نبيئهم ظلما، فإن أقاربه من جهة الأب جلبوا على قبره نفس الشيء، مهدما. {cite:tarikh-khulafa-minhaj-1434 p.539}
 
 ## ملاحظة
-الوصف بالنصب ورد على لسان السيوطي. ولا يتضمن الملف مصدراً ثانياً: يحتاج إلى مصدر إضافي.
+الوصف "عدائي للعائلة" مكتوب على كلمات السويوتي. الملف لا يحتوي على مصدر ثان، ويحتاج إلى مصدر إضافي.

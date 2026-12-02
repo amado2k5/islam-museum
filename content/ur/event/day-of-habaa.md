@@ -2,13 +2,14 @@
 id: event/day-of-habaa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/day-of-habaa.md}
 ---
-## خلاصہ
-یوم الہباءۃ عربوں کے زمانۂ جاہلیت کے ایام میں سے ایک ہے۔ اس دن بنو عبس نے غطفان کے سردار [[person/hudhayfa-ibn-badr|حذیفہ بن بدر الفزاری]] کو قتل کیا۔ {cite:ansab-al-ashraf p. 15-16}
+## جائزہ
+حبہ کا دن اسلام سے پہلے عرب دنوں میں سے ایک ہے۔ اسی دن عباسیوں کو قتل کر دیا گیا [[person/hudhayfa-ibn-badr|حدیفہ بن بدر الفزاری]]، سید گٹافانے۔ {cite:ansab-al-ashraf p. 15-16}
 
-## خبر
-بنو ذبیان اور بنو عبس حلیف تھے۔ بلاذری «أنساب الأشراف» میں ذکر کرتے ہیں کہ حذیفہ بن بدر کا قتل طویل داحس و غبراء کی جنگ کے اسباب میں سے تھا، جو ایک طرف فزارہ اور عبد اللہ بن غطفان اور دوسری طرف عبس و ذبیان کے درمیان ہوئی۔ {cite:ansab-al-ashraf p. 15-16}
+## اکاؤنٹ
+بنو ذبیان اور بنو عباس اتحادی تھے۔ البلدوری نے "انصار الأشرف" میں روایت کی ہے کہ حذیفہ کا قتل ضحیحہ اور الغبرا کے درمیان طویل جنگ کی وجوہات میں سے ایک تھا، جس میں فزارہ اور عبداللہ بن قطفان ایک طرف اور عباس اور ذبیان دوسری طرف تھے۔ {cite:ansab-al-ashraf p. 15-16}
 
 ## تاریخ
-اس دن کی کوئی تحقیق شدہ تاریخ موجود نہیں۔ اس کا تخمینہ اسلام سے کچھ پہلے کا ہے، جب داحس و غبراء کی جنگ شروع ہو رہی تھی۔ {cite:ansab-al-ashraf p. 15} اس کے لیے اضافی مصدر درکار ہے۔
+اس دن کی کوئی تصدیق شدہ تاریخ موجود نہیں ہے۔ اندازہ ہے کہ یہ اسلام سے کچھ عرصہ پہلے کی بات ہے، جب دہس-غبری جنگ شروع ہوئی۔ {cite:ansab-al-ashraf p. 15} ایک اضافی ماخذ کی ضرورت ہے۔

@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-roman-and-egyptian-month-lengths
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/concept/zij-sabi-roman-and-egyptian-month-lengths.md}
 ---
 ## موجز
-يعدد البتاني شهور الروم كما يستعملها اليونانيون وأهل مصر من أيلول إلى آب، ويبيّن أيام كل شهر، وأن السنة تُكبس في الرابعة فيزاد فيها يوم، وتكون السنة الكبيسة تسعاً وعشرين يوماً في شباط. {cite:zij-sabi-nallino-byblion p.100}.
+يسرد الباتاني الأشهر الرومانية التي استخدمها اليونانيون والمصريون من سبتمبر إلى أغسطس، محددا أيام كل شهر، مشيرا إلى أن السنة مضغوطة على الرابع زائد يوم واحد، والسنة الكبيسة هي تسعة وعشرون يوما في فبراير. {cite:zij-sabi-nallino-byblion p.100}.
 
-## الكبيسة وسنة الروم
-يقرر البتاني أن أيام السنة الرومية تبلغ من حساب الشهور والكبس خمسة وستين يوماً وربعاً، وأن السنة الكبيسة تكون بتسعة وعشرين يوماً في شباط. {cite:zij-sabi-nallino-byblion p.100}.
+## السنوات الكبيسة والسنة الرومانية
+يذكر الباتاني أن أيام السنة الرومانية، مع احتساب الشهور والبستان، تمثل خمسة وستين يوما ربعيا، والسنة الكبيسة هي تسعة وعشرون يوما في فبراير. {cite:zij-sabi-nallino-byblion p.100}.

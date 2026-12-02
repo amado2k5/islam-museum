@@ -2,10 +2,11 @@
 id: concept/zij-sabi-cube-measure-for-comparing-bodies
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-cube-measure-for-comparing-bodies.md}
 ---
 ## خلاصہ
-البتانی مکعب، یعنی لمبائی ضرب چوڑائی ضرب گہرائی، سے اجرام کے حجم کا موازنہ کرتے ہیں۔ وہ دکھاتے ہیں کہ سورج کا جرم زمین کے حجم کا تقریباً ایک سو چھیاسٹھ اور تین اٹھویں گنا ہے، اور اسی طرح چاند سے بھی موازنہ کرتے ہیں۔ {cite:zij-sabi-nallino-byblion p.90}۔
+مکعب نما کمبل، یعنی لمبائی کو چوڑائی اور گہرائی سے ضرب دینے کے لیے، اجسام کے سائز کا موازنہ کرنے کے لیے استعمال ہوتا ہے۔ ایسا لگتا ہے کہ سورج کا جسم زمین کے سائز کا تقریبا ایک سو چھ اور ایک آٹھواں گنا ہے، اور اسے چاند سے بھی اسی طرح موازنہ کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.90}.
 
-## زمین کا مکعب بطور اکائی
-وہ زمین کے مکعب کو اکائی مانتے ہیں اور مذکورہ قطروں سے چاند اور سورج کے مکعب نکالتے ہیں؛ کئی بڑے اعداد خراب ہیں، اس لیے انہیں احتیاط کے ساتھ جیسا پڑھا گیا ویسا لکھا گیا ہے۔ {cite:zij-sabi-nallino-byblion p.91}۔
+## ارتھ کیوب ایک واحد یونٹ کے طور پر
+وہ زمین کے مکعب کو پیمائش کی اکائی کے طور پر لیتا ہے اور چاند اور سورج کے مکعب کو ظاہر کردہ قطر سے حساب کرتا ہے۔ کئی بڑے مجسمے خراب ہو چکے ہیں، اس لیے انہیں احتیاط سے پڑھے جانے کے طور پر ریکارڈ کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.91}.

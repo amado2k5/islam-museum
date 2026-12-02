@@ -2,11 +2,11 @@
 id: person/abdallah-ibn-yahya-al-yafai
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abdallah-ibn-yahya-al-yafai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abdallah-ibn-yahya-al-yafai.md}
 ---
-## Özet
-Ceuta'nın öğretmeni İmam Abdullah bin Yahya el-Yafii, Yemen'de bir dövücüden korkulduğu için öldü. O, sevdiği ve ölüm günü tartışmasına katıldığı söylemenin yazarıydı. Bazı insanların yolda üzerine düşüp kılıçlarla vurduğunu ama kılıçlarının kesilmediğini anlattı. Bu sorulduğunda şöyle dedi: Ben Yasin suresini okurdum. {cite:shadharat-dhahab p. 646-647}
+## Genel Bakış
+Alim İmam Abdullah ibn Yahya el-Yafa'i; Ceuta'da öğretmen olarak öldü. Onlardan biri Yemen'e giderken onu korkutmaya çalıştı—sözün yazarı onu sevdi ve ölüm gününde acısında yanındaydı. Yolda adamların ona saldırdığını ve kılıçlarla vurduğunu ancak kılıçlarının kesilmediğini anlattı; sorulduğunda şöyle dedi: "Yasin suresini okurdum." {cite:shadharat-dhahab p. 646-647}
 
 ## Eserleri
-Al-Ta'rif fi al-Fiqh adlı kitabı yazdı ve Banu Yahya şeyhlerinden Yafi'den bir adamın ihtiyacı olanı yerine getirmeye yetti; biyografisi 553 yılının haberlerinde yer almaktadır. {cite:shadharat-dhahab p. 646-647}
+Tafsir fi Fiqh adlı kitabı yazdı; bu kitabı Banu Yahya el-Yafi'nin bir şeyhine destekledi ve tanıttı. Çevirisi 553 yılına ait kayıtlarda geçmektedir. {cite:shadharat-dhahab p. 646-647}

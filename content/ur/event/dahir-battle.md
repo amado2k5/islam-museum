@@ -2,11 +2,13 @@
 id: event/dahir-battle
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/dahir-battle.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ [[person/muhammad-ibn-al-qasim|محمد بن قاسم]] نے اپنے بنائے ہوئے پل کے ذریعے مہران کو عبور کرنے کی تدبیر کی، جب کہ [[person/dahir|داہر]] اس سے غافل تھا۔ داہر ایک ہاتھی پر سوار تھا اور اس کے گرد ہاتھی تھے، اس کا سامنا ہوا اور دونوں کے درمیان سخت لڑائی ہوئی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/muhammad-ibn-al-qasim|محمد بن القاسم]] اس نے مہران کو پل پار کرنے کا طریقہ نکالا، جبکہ داہر اس پل سے توجہ ہٹا رہا تھا۔ [[person/dahir|داہر]] وہ ہاتھی پر اس سے ملے جو ہاتھیوں سے گھرا ہوا تھا، اور شدید لڑائی کی۔ {cite:futuh-buldan-maarif-1407}
 
-داہر ہاتھی سے اتر کر لڑا اور شام کے وقت قتل ہوا، اور اس کے ساتھی شکست کھا گئے۔ مدائنی کی روایت میں ہے کہ اسے بنی کلاب کے ایک شخص نے قتل کیا۔ {cite:futuh-buldan-maarif-1407}
+## داہر کی موت
+ظاہر نے گھوڑے سے اتر کر لڑائی کی، شام کے قریب مارا گیا، اور اس کے ساتھی شکست کھا گئے۔ مدعیوں کی رپورٹ میں، جس نے اسے قتل کیا وہ بنو کلب کا آدمی تھا۔ {cite:futuh-buldan-maarif-1407}
 
-مقام: [[place/mihran|مہران]]۔ اس معرکے کی تاریخ صفحے کے بیانات میں مذکور نہیں، اس کے لیے اضافی مصدر درکار ہے۔
+جگہ ہے [[place/mihran|المهران]]. لڑائی کی تاریخ صفحے پر ذکر نہیں کی گئی اور اس کے لیے اضافی ماخذ کی ضرورت ہے۔

@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295"
+id: event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295.md}
 ---
 
-## موجز
-نقل محمد بن سعيد أن الهادي كان يصلي بالناس الجماعة في صعدة ويعلمهم الفرائض ويفصل خصوماتهم برفق.
+## نظرة عامة
+يذكر محمد بن سعيد أن الهادي كان يقود الصلوات الجماعية في الصعداء، ويعلم واجبات الدين والميراث، ويحل النزاعات بلطف.
 
 ## تفصيل
-حدّث محمد بن سعيد أنه لما نزل الهادي إلى الحق صعدة وكان مقامه في دار الإمارة، صلى بالناس الصلاة جماعة ولا يقطعها ليلاً ولا نهاراً. وكان يجلس بين الصلاتين فيعلّم الناس فرائض الدين وفرائض المواريث، ويتحاكمون إليه فيبين لهم في رفق.
+يروي محمد بن سعيد أنه عندما نزل الهادي إلى صعودة وعاش في دار الحكومة، كان يقود الناس في الصلاة جماعية، دون أن يقصر الصلاة ليلا أو نهارا. بين الصلاة جلس وعلم الناس واجب الدين وواجب الميراث، فكانوا يجلبون خلافاتهم إليه، فشرح لهم الأمر بلطف.

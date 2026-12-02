@@ -2,12 +2,12 @@
 id: event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil.md}
 ---
 
-## Özet
-Ali ibn Muhammed bin Yahya ibn el-Hüseyin, 327 Hicri yılında, kendisini etkileyen bir hastalık nedeniyle Çarşamba günü, Recep'te altı gece kalmış halde vefat etti ve kuzeninden çok Akililere yönelmişti.
+## Genel Bakış
+Ali ibn Muhammed bin Yahya ibn el-Hüseyin, 327 Hicri Recep'in bitiminden altı gece önce, Çarşamba günü hastalıktan öldü. El-Aqil'e karşı bir miktar sempati gösterdi, bu da kuzenini etkiledi.
 
 ## Detaylar
-Kitapta, Ali ibn Muhammed bin Yahya ibn al-Hüseyin'in kuzeninden daha fazla Akiliyyin'e yöneldiği, onu ihanet etmeyi amaçladığı belirtilir; bu yüzden hastalanıp Çarşamba günü öldü, bu yılın Rajab'ında altı gece kalmıştı. Mektupta sadece akrabalık yoluyla kuzeninden bahsedilir.
+Kitapta, Ali ibn Muhammed ibn Yahya ibn al-Hüseyin'in kuzeni pahasına el-Aqil'e bir miktar sempati gösterdiği ve onu ihanet etmeyi amaçladığı belirtilir. Aynı yılın Recep'inin bitiminden altı gece önce, Çarşamba günü hastalandı ve öldü. Kitapta sadece kuzeni aile duaları aracılığıyla anılır.

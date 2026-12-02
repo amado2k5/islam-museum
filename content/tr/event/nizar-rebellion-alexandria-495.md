@@ -2,11 +2,11 @@
 id: event/nizar-rebellion-alexandria-495
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/nizar-rebellion-alexandria-495.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/nizar-rebellion-alexandria-495.md}
 ---
 ## Özet
-El-Musta'li Billah döneminde, kardeşi Nizar — Alamut Kalesi'nde ona atfedilen Nizar — kaçtı ve İskenderiye'ye girdi {cite:shadharat-dhahab p. 402}.
+Halife el-Musta'li Billah döneminde, kardeşi Nizari hareketini Alamut Kalesi'nden takip eden Nizar kaçtı ve İskenderiye'ye girdi {cite:shadharat-dhahab p. 402}.
 
-## İsyan ve bastırılması
-Güvenlik görevlisi ona bağlılık yemini etti ve hakim İbn Ammar ile koruyucusu Aftikin onu destekledi. El-Afdal ibn Badr el-Cemali onlarla yüzleşti ve Aftakin ile savaşmaya gitti, onu yendi. Sonra tekrar savaştı, onları yendi ve Aftakin ile Nizar ile birlikte Kahire'ye döndü, Aftakin'i katletti ve Nizar'ın etrafına bir duvar ördü, ancak Aftakin öldü {cite:shadharat-dhahab p. 402}.
+## Devrim ve bastırılması
+Medine halkı, yargıcı İbn Ammar ve vali Aftakin'in desteğiyle ona bağlılık yemini etti. Al-Afdal ibn Badr al-Jamali onlara saldırdı, bunun üzerine Aftakin onunla savaşmaya çıktı ve onu yendi. Al-Afdal tekrar saldırdı, kazandı ve Aftakin ile Nizar ile birlikte Kahire'ye döndü. Aftakin idam edildi, canlı canlı hapsedildi ve öldü {cite:shadharat-dhahab p. 402}.

@@ -1,13 +1,14 @@
 ---
 id: event/salm-ibn-zubayr-ordeal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/salm-ibn-zubayr-ordeal.md}
 ---
-## موجز
-عند البلاذري أنه لما مات يزيد بن معاوية انفض الناس عن [[person/sallam-ibn-ziyad|سلم بن زياد]]، فخرج من خراسان إلى [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|عبد الله بن الزبير]]. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلذوري أنه عندما توفي يزيد بن معاوية، تفرق الناس من [[person/sallam-ibn-ziyad|سلم بن زياد]]، وغادر خراسان إلى [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|عبد الله بن الزبير]]. {cite:futuh-buldan-maarif-1407}
 
 ## المحنة
-أغرمه ابن الزبير أربعة آلاف ألف درهم وحبسه. وكان سلم يتمنى لو أتى الشام وبقي في خدمة أخيه عبيد الله بن زياد. {cite:futuh-buldan-maarif-1407}
+غرمه ابن الزبير أربعة ملايين درهم وسجنه. تمنى سلام لو ذهب إلى سوريا وبقي في خدمة أخيه عبيد الله بن زياد. {cite:futuh-buldan-maarif-1407}
 
-بقي في مكة حتى حاصر [[person/al-hajjaj-ibn-yusuf|الحجاج]] ابن الزبير، فنقب السجن وصار إلى الحجاج ثم إلى عبد الملك. فولاه عبد الملك خراسان، فلما قدم البصرة مات بها. {cite:futuh-buldan-maarif-1407}
+بقي في مكة حتى [[person/al-hajjaj-ibn-yusuf|الحجاج]] حاصر ابن الزبير؛ اقتحم السجن وذهب إلى الحجاج، ثم إلى عبد الملك. عينه عبد الملك حاكما لخراسان، وعندما جاء إلى البصرة توفي هناك. {cite:futuh-buldan-maarif-1407}

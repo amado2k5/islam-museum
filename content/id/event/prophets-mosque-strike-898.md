@@ -2,16 +2,16 @@
 id: event/prophets-mosque-strike-898
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/prophets-mosque-strike-898.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/prophets-mosque-strike-898.md}
 ---
 ## Ringkasan
-Ibn al-Imad menyebutkan dalam 'Shadharat al-Dhahab' bahwa petir terjadi di Masjid Nabi di [[place/medina|Madinah]] pada tahun 898 H, tepat sebelum tengah hari Rabu, tanggal delapan belas Safar. {cite:shadharat-dhahab p. 368}
+Ibn al-Imad menceritakan, dalam *Shadhrah al-Dhahab*, bahwa petir menyambar Masjid Nabi pada tahun [[place/medina|Kota]] Pada tahun 898 H, tak lama sebelum tengah hari, pada hari Rabu, tanggal 18 Safar. {cite:shadharat-dhahab p. 368}
 
 ## Kerusakan
-Petir menyambar mercusuar utama, menghancurkan helm bulan sabitnya dan menyebabkan sebagian dek bawahnya jatuh. {cite:shadharat-dhahab p. 368}
+Petir menyambar menara utama; bulan sabit terbelah di atasnya, dan sebagian struktur bawahnya runtuh. {cite:shadharat-dhahab p. 368}
 
 ## Pada tahun yang sama
-Penulis menambahkan bahwa pada tahun itu wabah aneh melanda Bursa, dan sekitar setengahnya juga terbakar. {cite:shadharat-dhahab p. 368}
+Penulis menambahkan bahwa pada tahun yang sama, wabah aneh melanda Persia, dan sekitar setengahnya juga hancur oleh kebakaran. {cite:shadharat-dhahab p. 368}
 
-Tanggal hari Gregorian diambil dari kalender Hijriah.
+Tanggal kalender Gregorian berasal dari tanggal kalender Hijriah.

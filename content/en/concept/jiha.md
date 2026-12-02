@@ -1,22 +1,23 @@
 ---
 id: concept/jiha
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/jiha.md}
 ---
 
 ## Overview
 
-Jiha in the language is the place one faces or aims at. In fiqh it names the purpose to which property is assigned. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6667}
+Jiha in language is the place one faces or aims towards. In fiqh, it refers to the purpose to which ownership is attributed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6667}
 
-## Endowment for a perpetual purpose
+## Perpetual endowment
 
-An endowment for a purpose that never ends, such as the poor, is allowed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
+An endowment intended for an end, like that of the poor, is allowed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
 
-## Disputes over the purpose
+## Disputes over the objective
 
-If the giver says the payment was a gift and the receiver says it was part of the dower, the one who denies the contract is believed on oath. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
+If the donor claims that the payment was a gift and the recipient claims it was part of the dowry, the one who refuses the contract is considered under oath. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
 
 ## How a child follows Islam
 
-A child follows Islam when one of its parents converts, or when it is a foundling in Muslim territory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6670}
+A child follows Islam when one of their parents converts or when they are a child found on Muslim territory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6670}

@@ -1,14 +1,15 @@
 ---
 id: event/arghun-multan-1526
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/event/arghun-multan-1526.md}
 ---
 ## موجز
-هُزم اللنكاه سنة ١٥٢٦م على أيدي الأرغون المتعاونين مع المغول، فصارت الملتان تابعة لملكهم {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+هزم اللانكانيون في عام 1526 ميلادي على يد أراغون، الذي تعاون مع المغول، وأصبح ملتان تابعا لملكهم {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## صوبة مغولية
-بعد زوال عهد السور في تاريخ الهند الإسلامية أمسكت الملتان عاصمة صوبة هامة من صوبات الإمبراطورية المغولية، كما يفصله آين أكبري في وصف الجهات {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## بيت زجاجي المغول
+بعد انهيار عصر سور في التاريخ الإسلامي الهندي، أصبحت ملتان عاصمة هامة للدفيئات الزجاجية في الإمبراطورية المغولية، كما وصفتها عين أكبر في وصفها للمنطقة {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## زمن الاستقرار
-نعمت المدينة بزمن طويل من الاستقرار في ظل المغول، حتى كان سنة ١٧٥٢م حين ألزم أحمد شاه الدراني الإمبراطور بالتنازل عن صوبتي لهاور والملتان {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## عصر الاستقرار
+شهدت المدينة فترة طويلة من الاستقرار تحت حكم المغول، حتى عام 1752 ميلادي عندما أجبر أحمد شاه الدراني الإمبراطور على التنازل عن الأراضي السرية في لاهور وملتان {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

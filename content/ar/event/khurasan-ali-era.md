@@ -1,14 +1,15 @@
 ---
 id: event/khurasan-ali-era
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/khurasan-ali-era.md}
 ---
-## موجز
-يروي البلاذري أن [[person/mahwiya|ماهويه]] مرزبان مرو قدم على علي في الكوفة، فكتب له إلى الدهاقين والأساورة والدهشلارين أن يؤدوا إليه الجزية. فانتقضت عليهم خراسان. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلضوري أن [[person/mahwiya|محوية]] جاء مرزبان مرو إلى علي في الكوفة، وكتب عليه علي أن يدفع له ملاك الأراضي والفرسان والديقان ضريبة الاقتراع. ثم ثار خراسان ضدهم. {cite:futuh-buldan-maarif-1407}
 
 ## المبعوث
-بعث علي [[person/jada-ibn-hubayra|جعدة بن هبيرة المخزومي]] وأمه أم هانئ بنت أبي طالب، فلم يفتحها، ولم تُر خراسان هادئة حتى قتل علي. {cite:futuh-buldan-maarif-1407}
+علي أرسل [[person/jada-ibn-hubayra|جعادة بن حبيرة المخزومي]] وأمه أم هاني ابنة أبو طالب. لم يغزها، ولم ير خراسان في سلام حتى قتل علي. {cite:futuh-buldan-maarif-1407}
 
-## العمال
-يذكر أبو عبيدة أن أول عمال علي على خراسان [[person/abd-al-rahman-ibn-abra|عبد الرحمن بن أبرى]] مولى خزاعة، ثم جعدة. {cite:futuh-buldan-maarif-1407}
+## الحكام
+يذكر أبو عبيدة أن أول حاكم علي على خراسان كان [[person/abd-al-rahman-ibn-abra|عبد الرحمن بن عبرا]]، زبون خوزاعة، يليه جعدة. {cite:futuh-buldan-maarif-1407}

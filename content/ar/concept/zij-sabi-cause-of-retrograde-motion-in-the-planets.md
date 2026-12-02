@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-cause-of-retrograde-motion-in-the-planets
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-cause-of-retrograde-motion-in-the-planets.md}
 ---
 ## موجز
-يبيّن البتاني أن الكوكب المتحيّر يبدو راجعاً حين يكون في النصف الأقرب من فلك تدويره، وهو النصف الأسفل، إذ يتغير تعديله في اليوم الواحد أكثر من سيره الأوسط بالتعديل المحسوب، فيقع موضعه في فلك البروج أقل من الموضع السابق، ثم يعود إلى السير المقدَّم بعد أن يتجاوز نقطة مماسّ الفلك. {cite:zij-sabi-nallino-byblion p.98}.
+يظهر البطاني أن الكوكب المتجول يبدو وكأنه يتراجع عندما يكون في النصف السفلي أقرب إلى دورته الطولية، لأن معادلته تتغير في يوم أكثر من متوسط حركته. ثم يتأخر موقعه على البروج عن موقعه السابق، ويستأنف حركته الأمامية بعد تجاوز نقطة المماس للدورة الطولية. {cite:zij-sabi-nallino-byblion p.98}.
 
-## الرجوع ليس في ذات الكوكب
-يقرر البتاني أن الكوكب في ذاته لا رجوع له في سيره، وإنما يعرض ذلك من اختلاف مركز أفلاكه وحاله في فلك التدوير. {cite:zij-sabi-nallino-byblion p.98}.
+## ليس حركة من الكوكب نفسه
+يجادل بأن الكوكب لا يمتلك حركة رجعية بذاته؛ فظهوره يأتي من تغير مراكز كراته وموقعه على الدوران. {cite:zij-sabi-nallino-byblion p.98}.

@@ -2,13 +2,13 @@
 id: event/killing-of-badr-the-mutadids-slave
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/killing-of-badr-the-mutadids-slave.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/killing-of-badr-the-mutadids-slave.md}
 ---
-## Özet
-289 Hicri yılında, el-Taberi, Halife Mu'tadid'in kölesi Bedr'in öldürülmesinden bahsetti. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
+## Genel Bakış
+289 Hicri'de, el-Tabari, saldırganın hizmetkarı Bedr'in öldürüldüğünden bahseder. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
 
-## Sebebi el-Taberi'ye göre
-El-Taberi, el-Kasım bin Ubeyd Allah'ın, Bedr'in el-Mutafi'nin soyundan gelen halifeliği kaldırma planını bildireceğinden korktuğunu, bu yüzden onu yok etmeye çalıştığını belirtir. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
+## Reddetmeye göre, sebep
+El-Taberi, el-Kasım bin Ubeyd Allah'ın, Bedr'in el-Mu'tadid'in halefi el-Muktafi'nin karşısına çıkıp el-Kâsim'in planlarını ortaya çıkaracağından korktuğunu iddia eder: el-Mu'tadid'in oğullarından halifeliği devretme. Bu nedenle, Bedir'in ortadan kalkması için çalıştı. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
 
-Burada belirtilmedikçe: öldürme detayları ve diğer kaynak anlatımlar; ek bir kaynak gereklidir.
+Burada ele alınmayanlar: suç detayları ve diğer kaynaklardan alınan anlatımlar. Bu bilgileri desteklemek için ek kaynaklara ihtiyaç vardır.

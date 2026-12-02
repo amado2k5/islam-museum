@@ -2,12 +2,12 @@
 id: event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah.md}
 ---
 
-## Özet
-İbn Kaala, 299 Hicri yılında, Rabi'al-Awwal'dan on gece önce, Salı günü Dhamar'da yaralandı ve As'ad kasabaya yerleşti, işçilerini ilçelere dağıttı ve Dhamar'da ikamet etti.
+## Genel Bakış
+İbn Kayali, Rabi'al-Awwal 299 Hicri'nden on gece sonra, Salı günü Dhamar'da öldürülür. Esad şehri kontrol eder, yöneticilerini bölgelere gönderir ve Dhamar'da yaşar.
 
 ## Detaylar
-İbn Kayala, 299 Hicri yılında, Rabi'al-Awwal ayından on gece önce, Salı günü Dhamar'da yaralandı. As'ad kasabaya yerleşti, işçileri bölgelere dağıldı ve Dhamar'da ikamet etti. Bu dönemde Sana'a terk edildi ve Hakim Abd al-A'la ibn Muhammad vaaz ve namaza katıldı.
+Kitap, Rabi'al-Awwal 299 H.'den on gece sonra, Salı günü Dhamar'da İbn Kayyali tarafından 'vuruldu' olumsuz ifadesini kullanır. Bu kelime ölmüş veya yaralı anlamına gelebilir ve aynı cümle, bu müzenin tekrarlamadığı bir çağrı içermektedir. Asad Medine'de kalır, yöneticilerini bölgelere gönderir ve Dhamar'da kalır. Aynı sayfa, bu dönemde Sana'a'nın boş olduğunu ve Yargıç Abdul Alaa bin Muhammed'in vaaz ve namaz kılmak için geldiğini belirtir.

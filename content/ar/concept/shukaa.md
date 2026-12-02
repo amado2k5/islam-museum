@@ -1,26 +1,28 @@
 ---
 id: concept/shukaa
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/shukaa.md}
 ---
 
 ## الماهية
-نبات له أصل شبيه بالسعد شديد المرارة، وقد يسمى كثير العقد {cite:canon-ibn-sina-print-v1 p.676}
+نبات جذوره يشبه السود ويكون مررا جدا، ويسمى أحيانا نبات متعدد المفاصل {cite:canon-ibn-sina-print-v1 p.676}
 
 ## الأفعال والخواص
-قبضه أكثر من قبض الباذاورد، وخصوصا في قشره وأصله، وكذلك أقوى في كل شيء منه {cite:canon-ibn-sina-print-v1 p.676}
+قابضه أكبر من البادهاوورد، خاصة في لحاءه وجذوره، ولذلك فهو أقوى منه في كل شيء {cite:canon-ibn-sina-print-v1 p.676}
 
 ## أعضاء الرأس
-طبيخه نافع إذا تمضمض به من وجع الأسنان، وينفع هو وأصله من ورم اللهاة {cite:canon-ibn-sina-print-v1 p.677}
+غلي المحلول مفيد عند غرغرته لعلاج ألم الأسنان، وهو وجذوره يفيدان تورم العينة {cite:canon-ibn-sina-print-v1 p.677}
 
 ## أعضاء الغذاء
-ينفع المعدة والكبد {cite:canon-ibn-sina-print-v1 p.677}
+يفيد المعدة والكبد {cite:canon-ibn-sina-print-v1 p.677}
 
 ## أعضاء النفض
-طبيخ أصله حمولا وجلوسا فيه لأورام المقعدة {cite:canon-ibn-sina-print-v1 p.677}
+يستخدم غلي جذوره كتحاميل وحوض جلوس لعلاج تورمات الشرج {cite:canon-ibn-sina-print-v1 p.677}
 
 ## الحميات
-نافع من الحميات العتيقة وخصوصا للصبيان {cite:canon-ibn-sina-print-v1 p.677}
+مفيد للحمى القديمة، خاصة للأولاد {cite:canon-ibn-sina-print-v1 p.677}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أن طبيخ أصله يمنع من نزف النساء {cite:canon-ibn-sina-print-v1 p.677}
+يذكر الكتاب أن غلي جذوره يعيق نزيف النساء {cite:canon-ibn-sina-print-v1 p.677}

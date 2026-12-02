@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-venus-and-mercury-mean-motion-equals-the-suns
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-venus-and-mercury-mean-motion-equals-the-suns.md}
 ---
 ## موجز
-يقرر البتاني أن سير الزهرة وعطارد الأوسط مثل سير الشمس الأوسط، فتُستخرج حركتهما من الجداول بما يبقى من سير الشمس بعد تمام الحركة الوسطى في الطول، ويزيد خاصة الزهرة وعطارد على الجداول المسطورة في كتاب بطليموس بقدر يسير. {cite:zij-sabi-nallino-byblion p.99}.
+يجادل البطاني بأن متوسط حركة الزهرة وعطارد هو نفسه حركة الشمس المتوسطة؛ حركتهما مأخوذة من ما تبقى من حركة الشمس بمجرد اكتمال خط الطول المتوسط للكوكب. الأوج لكل منهما أعلى قليلا من ذلك المذكور في كتاب بطليموس. {cite:zij-sabi-nallino-byblion p.99}.
 
-## مقدار الزيادة في البعد
-يقول البتاني إن بُعد الزهرة يزيد على ما وضعه بطليموس بقريب من أربعة أجزاء ونصف، وبُعد عطارد بقريب من جزءين ونصف، وإنه أنقص ذلك بقدر الزمن بين بطليموس ورصده، وأضاف الزيادة اليومية. {cite:zij-sabi-nallino-byblion p.99}.
+## مبلغ الخصم
+يدعي أن ذروة الزهرة تتجاوز غروب بطليموس بحوالي أربعة أجزاء ونصف، وقمة عطارد بحوالي جزئين ونصف؛ لقد خفض هذه القيم بين زمن بطليموس وملاحظاته وأضاف الجزء اليومي. {cite:zij-sabi-nallino-byblion p.99}.

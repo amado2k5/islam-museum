@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-parallax-of-venus-and-mercury
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-parallax-of-venus-and-mercury.md}
 ---
 ## موجز
-يذكر البتاني أن اختلاف المنظر محسوس أيضاً في الزهرة وعطارد، غير أنه في عطارد أكثر لقربه من القمر، ولا سيما إذا كان في بُعده الأقرب، فيكون اختلاف منظره حينئذ مثل اختلاف منظر القمر في بُعده الأبعد. {cite:zij-sabi-nallino-byblion p.116}.
+يذكر البطاني أن اختلاف المنظر ملحوظ أيضا في الزهرة وعطارد، لكنه أقوى في عطارد لأنه أقرب إلى القمر، خاصة عندما يكون عطارد في أقرب نقطة له، حيث يساوي اختلاف منظره القمر في أبعد نقطة. {cite:zij-sabi-nallino-byblion p.116}.
 
 ## مقارنة بالقمر
-يقارن البتاني اختلاف منظر الزهرة وعطارد بمنظر القمر، فيذكر أن الأول أقل والثاني أكثر، لأن القرب من الأرض يحدّد مقدار الاختلاف. {cite:zij-sabi-nallino-byblion p.116}.
+قارن اختلاف الزهرة وعطارد باختلاف القمر، مشيرا إلى أن اختلاف الزهرة أصغر واختلاف عطارد أكبر، لأن القرب من الأرض يحدد مقدار اختلاف المنظر. {cite:zij-sabi-nallino-byblion p.116}.

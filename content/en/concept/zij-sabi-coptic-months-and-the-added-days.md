@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-coptic-months-and-the-added-days
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/zij-sabi-coptic-months-and-the-added-days.md}
 ---
 ## Summary
-Al-Battani lists the Coptic months from Tut to Abib and Bisra, gives each month thirty days, and notes five days added after the months called al-mulhaq. The Coptic year is 365 and a quarter days, with one day added every fourth year. {cite:zij-sabi-nallino-byblion p.101}.
+Al-Battani lists the Coptic months from Tut to Bashanes, Bouna, Abib, and Bseera, explaining that each month has thirty days, and five days are added after the months called supplements. The Coptic year reaches three hundred and sixty-five quarter days, and is added to the fourth day. {cite:zij-sabi-nallino-byblion p.101}.
 
-## The added days
-The five added days are called al-mulhaq; they come after the twelve months at the end of the Coptic year, and one more day is added in every fourth year, which al-Battani counts in the reckoning of the days. {cite:zij-sabi-nallino-byblion p.101}.
+## Extra day
+The five additional days are called supplements, and fall after twelve months at the end of the Coptic year, with additional days in the fourth year. Al-Battani considered this in the calculation of days. {cite:zij-sabi-nallino-byblion p.101}.

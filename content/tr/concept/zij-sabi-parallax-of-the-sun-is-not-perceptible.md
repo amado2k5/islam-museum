@@ -2,11 +2,11 @@
 id: concept/zij-sabi-parallax-of-the-sun-is-not-perceptible
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-parallax-of-the-sun-is-not-perceptible.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-parallax-of-the-sun-is-not-perceptible.md}
 ---
 ## Özet
-Al-Battani, güneşin görünümündeki farkın diğer gezegenlerde olduğu gibi fark edilmediğini ve Ptolemaios'un bunu bir ile iki yüz on oranında hesapladığını belirtir; bu da Dünya'nın merkezinden güneşe olan mesafedir. {cite:zij-sabi-nallino-byblion p.116}.
+Al-Battani, Güneş'in kesitinin diğer isimlendirilmiş cisimlerde olduğu gibi fark edilmez olduğunu ve Ptolemaios'un onu 1210'a bir, yani Güneş'in Dünya merkezinden olan mesafesi olarak sabitlediğini savunur. {cite:zij-sabi-nallino-byblion p.116}.
 
-## Pozisyon eşleştirme
-Al-Battani, güneşin görünür konumunun gerçek konumuna karşılık geldiğini söyler; çünkü gözlem anında güneşin hesaplanmasında görünüş farkı dahil edilmiştir; çünkü burç sınırı ve gözlem sonrası günün ortalamasından uzaklığı biliniyordu. {cite:zij-sabi-nallino-byblion p.116}.
+## Görsel ve gerçekçi mekanlar uyum içinde
+Güneşin görünür konumunun gerçek konumuna karşılık geldiğini iddia ediyor, çünkü güneşin değişimi gözlem anında güneşin hesabına zaten dahil edilmişti; çünkü takımyıldızların kenarı ve günün ekvatorundan uzaklığı gözlemlenmişti. {cite:zij-sabi-nallino-byblion p.116}.

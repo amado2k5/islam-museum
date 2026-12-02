@@ -2,18 +2,18 @@
 id: concept/qulimiya-al-fidda
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/qulimiya-al-fidda.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/qulimiya-al-fidda.md}
 ---
 
 ## Alam
-Tanaman ini dapat terbuat dari emas atau perak, atau tembaga, atau marqueshita, yaitu ampas yang naik di atas fondasi atau asap, dari mana pelat {cite:canon-ibn-sina-print-v1 p.651} diendapkan.
+Qalimiya dapat dibuat dari emas dan perak, atau dari tembaga dan dazzle; ini adalah puing-puing yang naik di atas besi cor, atau asap, dan yang berbentuk pelat {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Percetakan
-Dekat dengan Qilymia Gold and Cooler {cite:canon-ibn-sina-print-v1 p.651}
+Dekat Wilayah Emas, dan lebih sejuk {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Kata kerja dan Properti
-Bisa dikeringkan dan dibilasnya secara wajar tanpa perih, terutama untuk yang sudah dicuci. Lebih baik untuk salep, dan pengeringan serta penghilangannya dilakukan pada tubuh sedang daripada daging keras {cite:canon-ibn-sina-print-v1 p.651}
+Memiliki kekeringan dan pelepasan sedang tanpa pengelasan, terutama bentuk yang dicuci, yang lebih baik untuk salep; pengeringan dan pembersihan bekerja pada tubuh berukuran sedang, bukan pada organ keras {cite:canon-ibn-sina-print-v1 p.651}.
 
 ## Luka dan luka
-Obat ini bermanfaat untuk kudis dan luka keras serta basah pada salep {cite:canon-ibn-sina-print-v1 p.651}
+Meredakan gatal dan luka yang membandel dan lembap dengan salep yang disemprotkan {cite:canon-ibn-sina-print-v1 p.651}

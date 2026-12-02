@@ -2,12 +2,13 @@
 id: event/killing-of-ibn-aisha
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/killing-of-ibn-aisha.md}
 ---
-## خلاصہ
-سنہ 210ھ میں خلیفہ المامون نے ابن عائشہ اور ان کے ساتھیوں پر قابو پایا، پھر ابن عائشہ قتل کیے گئے اور ان کو سولی دی گئی۔ {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}
+## جائزہ
+210 ہجری میں، خلیفہ المأمون نے ابن عائشہ اور اس کے ساتھیوں کو گرفتار کیا، پھر ابن عائشہ کو قتل کر کے مصلوب کر دیا۔ {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}
 
-## مسعودی کے ہاں
-مسعودی بیان کرتے ہیں کہ المامون رات کے وقت مطبق کی طرف گئے یہاں تک کہ ابن عائشہ قتل ہوئے، اور وہ اسلام میں سولی دیا جانے والا پہلا عباسی تھے۔ ان کے ساتھ محمد بن ابراہیم الأفریقی بھی قتل ہوئے۔ وہ ایک شعر بھی نقل کرتے ہیں جو المامون نے ان کے قتل کے وقت پڑھا۔ {cite:muruj-al-dhahab p.428}
+## مسعودی کی روایت
+المسعدی کے مطابق، المأمون کو رات کو قید کیا گیا یہاں تک کہ ابن عائشہ کو قتل کر دیا گیا، اور وہ اسلام میں مصلوب ہونے والے پہلے عباسی تھے۔ محمد ابن ابراہیم افریقی ان کے ساتھ قتل ہوئے۔ وہ ایک آیت نقل کرتے ہیں جو کہا جاتا ہے کہ المأمون نے اسے قتل کرتے وقت پڑھی تھی۔ {cite:muruj-al-dhahab p.428}
 
-یہاں ذکر نہیں کیا گیا: ان کی گرفتاری کا سبب اور الزام کی تفصیل؛ اس کے لیے کسی اضافی مصدر کی ضرورت ہے۔
+یہاں جو بات شامل نہیں ہے: اس کی گرفتاری کی وجوہات اور اس پر عائد الزامات کی تفصیلات۔ اس کے لیے اضافی ذرائع درکار ہیں۔

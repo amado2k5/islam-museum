@@ -2,14 +2,14 @@
 id: event/sayl-al-aklil-970
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/sayl-al-aklil-970.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/sayl-al-aklil-970.md}
 ---
 
 ## Ringkasan
 
-Pada hari kedua Shawwal tahun 970 H, banjir besar dan besar di Hadramawt, yang belum pernah terdengar sebelumnya, menghancurkan banyak hal dari sisi itu dan merusak banyak pohon palem {cite:shadharat-dhahab p. 357}.
+Pada hari kedua Shawwal tahun 970 H, banjir besar dan mengerikan terjadi di Hadramawt yang belum pernah terdengar sebelumnya. Sebagian besar wilayah itu hancur dan banyak pohon palem hancur. {cite:shadharat-dhahab p. 357}.
 
-## Dia mengingatnya bersama keluarganya
+## Bagaimana orang-orangnya mengingatnya?
 
-Mereka mengingat dan mencatatnya, dan itu dikenal oleh mereka sebagai 'Banjir Mahkota'; ahli hukum Abdullah bin Ahmad bin Falah Al-Hadrami mencatat sejarahnya, mengatakan: "Banjir di Lembah Hadramaut dirusak oleh seorang buta — dalam tidur mahkota bintang, dia tertidur" {cite:shadharat-dhahab p. 357}.
+Penduduk wilayah itu mengingatnya dan mencatat peristiwa-peristiwa bersamanya; mereka menyebutnya banjir mahkota (banjir mahkota). Ahli hukum Abdullah bin Ahmad bin Falah Al-Hadrami memasukkan sejarahnya dalam sebuah ayat yang mengatakan: Banjir di Lembah Hadramaut lebih berbahaya, Dalam tidur mahkota bintang, aku tidur. {cite:shadharat-dhahab p. 357}.

@@ -1,15 +1,16 @@
 ---
 id: event/battle-of-wadi-lakka
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-wadi-lakka.md}
 ---
-## موجز
-وقعة بين [[person/tariq-ibn-ziyad|طارق بن زياد]] ولذريق ملك القوط على نهر لكة من أعمال شذونة، في الليالي الأخيرة من رمضان سنة 92هـ. {cite:salabi-umayyad-state-2020 p.69}
+## نظرة عامة
+معركة بين [[person/tariq-ibn-ziyad|طارق بن زياد]] ورودريك، ملك القوط، على نهر لاكا في منطقة شادونا، في الليالي الأخيرة من رمضان 92 ه. {cite:salabi-umayyad-state-2020 p.69}
 
 ## المعركة
-يذكر الكتاب أن الحرب استمرت ثمانية أيام، استشهد فيها ثلاثة آلاف من المسلمين. ثم انهزم القوط، وقيل إن لذريق غرق. {cite:salabi-umayyad-state-2020 p.69}
+يقول الكتاب إن الحرب استمرت ثمانية أيام، شهد خلالها ثلاثة آلاف مسلم. ثم هزم القوط، ويقال إن رودريك غرق. {cite:salabi-umayyad-state-2020 p.69}
 
-اختار طارق ميدان القتال بعناية، فأسند ميمنته إلى البحيرة وميسرته إلى الوادي، وجعل مؤخرته في جبال رتينا. {cite:salabi-umayyad-state-2020 p.69}
+اختار طارق ساحة المعركة بعناية: ثبت جناحه الأيمن على البحيرة، وجناحه الأيسر في الوادي، ووضع مؤخرته في جبال راتينا. {cite:salabi-umayyad-state-2020 p.69}
 
-التاريخ الميلادي غير مذكور في الكتاب.
+التاريخ الغريغوري غير مذكور في الكتاب.

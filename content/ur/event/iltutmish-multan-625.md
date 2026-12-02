@@ -2,13 +2,14 @@
 id: event/iltutmish-multan-625
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/iltutmish-multan-625.md}
 ---
-## خلاصہ
-625ھ/1228ء میں دہلی کے سلطان شمس الدین التتمش نے ناصر الدین قباجہ کو شکست دی اور ملتان سلطنتِ دہلی کا لازمی حصہ بن گیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+## جائزہ
+625/1228 میں، دہلی کے سلطان شمس الدین تمتمش نے ناصرالدین قباشا کو شکست دی، اور ملتان دہلی سلطنت کا لازمی حصہ بن گیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## قباجہ کی ریاست کا خاتمہ
-قباجہ اپنے آقا کے قتل کے بعد سے علاقے میں خود مختار ریاست چلا رہا تھا، مگر جلال الدین خوارزم شاہ سے 621ھ کے مقابلے میں کمزور ہو گیا؛ پھر التتمش نے اسے فیصلہ کن شکست دی {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+## قباشا ریاست کا خاتمہ
+قباشا نے اپنے آقا کے قتل کے بعد اس خطے میں ایک آزاد ریاست کی حکمرانی کی تھی، لیکن وہ 621 میں جلال الدین خوارزم شاہ کے ساتھ مقابلے سے کمزور حالت میں باہر آ گیا؛ پھر اس نے التم کو فیصلہ کن شکست دی {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## ضم کی اہمیت
-ملتان کے سلطنتِ دہلی میں شامل ہونے سے سندھ اور پنجاب پر غوری غلاموں کے تنازعہ بند ہوا؛ شہر دہلی کا ایک صوبہ بنا جہاں والی بدلتے رہے اور حملے اور بغاوتیں آتی رہیں {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+## الحاق کا کیا مطلب ہے؟
+ملتان کے دہلی سلطنت میں داخلے نے غورید مملوکوں کے درمیان سندھ اور پنجاب کے تنازعے کو ختم کر دیا؛ یہ شہر دہلی کا صوبہ بن گیا، جس کے حکمران حملوں اور بغاوتوں کے درمیان باری باری مارچ کرتے رہے {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

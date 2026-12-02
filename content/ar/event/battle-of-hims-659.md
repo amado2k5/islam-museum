@@ -1,11 +1,12 @@
 ---
 id: event/battle-of-hims-659
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-hims-659.md}
 ---
-## موجز
-في محرم سنة 659هـ اجتمع خلق من التتار الذين نجوا من يوم عين جالوت والذين كانوا بالجزيرة، فأغاروا على حلب ثم ساقوا إلى حمص. {cite:shadharat-dhahab p. 296}
+## نظرة عامة
+في محرم 659 ه تجمع عدد كبير من التتار الذين نجوا من يوم عين جالوت، والذين كانوا في الجزيرة، وهاجموا حلب ثم ساروا نحو حمص. {cite:shadharat-dhahab p. 296}
 
-## الوقعة
-يذكر ابن العماد أن حسام الدين الجوكندار والمنصور صاحب حماة والأشرف صاحب حمص كانوا على حمص في ألف وأربعمئة، والتتار في ستة آلاف. فحمل المسلمون حملة صادقة وكان النصر، وأبادوا أكثر التتار، وهرب مقدمهم بندرا. ويقول إنه لم يُقتل من المسلمين سوى رجل واحد. {cite:shadharat-dhahab p. 296}
+## المعركة
+يقول ابن العماد إن حسام الدين الجكندر، سيد حماة المنصور ورب حمص الأشرف، كانوا في حمص مع ألف وأربعمائة رجل، والتتار مع ستة آلاف. هاجم المسلمون بعزيمة حقيقية وحققوا النصر. دمروا معظم التتار، وفر قائدهم بندارا. يقول ابن العماد إن رجلا واحدا فقط من المسلمين قتل. {cite:shadharat-dhahab p. 296}

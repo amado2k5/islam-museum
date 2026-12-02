@@ -1,12 +1,15 @@
 ---
 id: event/baghdad-sectarian-war-483
 lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/baghdad-sectarian-war-483.md}
 ---
 ## موجز
-في سنة ثلاث وثمانين وأربعمائة قامت ببغداد فتنة عظيمة بين السنة والرافضة، قتل فيها عدد كثير وعجز والي البلد عن ضبطها {cite:shadharat-dhahab p. 368}.
+في عام 483 ه اندلعت صراع طائفي كبير في بغداد بين السنة والرفعة ⁦(الشيعة)⁩. قتل الكثيرون، ولم يستطع حاكم المدينة السيطرة عليه {cite:shadharat-dhahab p. 368}.
 
-## مجراها
-انتهت الفتنة باستطهار السنة بكثرة من معهم من أعوان الخليفة، حتى استكانت الشيعة ولزموا التقية وأجابوا إلى أن كُتب على مساجد الكرخ: خير الناس بعد رسول الله أبو بكر {cite:shadharat-dhahab p. 368}.
+## كيف انتهى الأمر
+انتهى الصراع بسيطرة السنة بفضل أعدادهم الأكبر ومساعدي الخليفة. تم إخضاع الشيعة ومارسوا التقية. قبلوا أن مساجد الكرخ تحمل نقشا: "أفضل الناس بعد رسول الله هو أبو بكر" {cite:shadharat-dhahab p. 368}.
 
-## سياقها
-جاءت الفتنة في سياق سلسلة طويلة من الحوادث المذهبية التي شهدتها بغداد في عصر الدولة البويهية والسلجوقية، منها واقعة سنة 422 المسجلة في هذا المتحف {cite:shadharat-dhahab p. 368}.
+## السياق
+ينتمي الصراع إلى سلسلة طويلة من الأحداث الطائفية التي شهدتها بغداد تحت حكم الدول البويهية والسلاجقة، بما في ذلك حادثة 422 التي سجلت في هذا المتحف {cite:shadharat-dhahab p. 368}.

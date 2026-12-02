@@ -1,12 +1,13 @@
 ---
-id: "event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over"
+id: event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over.md}
 ---
 
-## خلاصہ
-علی بن الفضل ربیع الآخر 303ھ میں المذیخرہ میں مرتا ہے اور اس کا بیٹا اس کی جگہ سنبھالتا ہے۔
+## جائزہ
+علی ابن الفضل ربیع الثانی میں 303 ہجری میں المتذقرہ میں وفات پا گئے اور ان کے بیٹے نے تخت سنبھالا۔
 
 ## تفصیل
-علی بن الفضل بیمار ہوتا ہے، کتاب کے مطابق اس کے پیٹ کے نچلے حصے سے بیماری پھوٹ پڑتی ہے، اور وہ بدترین حال میں مرتا ہے۔ اس کی وفات ربیع الآخر 303ھ کے وسط میں بدھ کے دن ہوئی۔ اس کا بیٹا المذیخرہ پر قابض ہو کر اپنے باپ کے بہت سے ساتھیوں کو قتل کرتا ہے۔ حاشیے میں خزرجی کا بیان نقل ہے کہ وہ فصد کے دوران زہر سے خفیہ طور پر مارا گیا۔ کتاب کی بددعائیں اس ریکارڈ میں نقل نہیں کی گئیں۔
+علی ابن الفضل بیمار ہو گئے؛ کتاب میں کہا گیا ہے کہ بیماری ان کے پیٹ کے نیچے سے آئی اور وہ اپنی بدترین حالت میں انتقال کر گئے۔ وہ بدھ کو، وسط ربیع الثانی 303 ہجری میں وفات پا گئے۔ ان کے بیٹے نے متخرہ کی کمان سنبھالی اور اپنے والد کے کئی ساتھیوں کو قتل کر دیا۔ مدیر کے نوٹ میں الخزرجی کا بیان نقل کیا گیا ہے کہ انہیں پیچھا کرتے ہوئے خفیہ طور پر زہر دیا گیا۔ کتاب کی لعنیں مرحوم اور ان کے بیٹے پر اس ریکارڈ میں دوبارہ شائع نہیں ہوئیں۔

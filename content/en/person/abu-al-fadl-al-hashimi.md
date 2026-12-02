@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b73, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/164" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b73, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/164" }
 ---
 ## Summary
 Abu al-Fadl al-Hashimi. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 537, sequence 538, on page 164. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}

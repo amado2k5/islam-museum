@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-the-moon-occults-stars-and-planets
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-the-moon-occults-stars-and-planets.md}
 ---
 ## موجز
-القمر قد يكسف سائر الكواكب ويسترها عن الأبصار إذا وافقت طريقته المرئية في الطول والعرض، وقد تكسف الكواكب بعضها بعضاً إذا مرّ الأدنى منها تحت ما فوقه. {cite:zij-sabi-nallino-byblion p.83}.
+يمكن للقمر إخفاء نجوم وكواكب أخرى عن الأنظار عندما يتطابق مساره الظاهر مع مسارها في خطوط الطول والعرض. يمكن للكواكب أيضا أن تختبئ من بعضها البعض عندما يمر الأسفل تحت الأعلى. {cite:zij-sabi-nallino-byblion p.83}.
 
-## مثال الفرق
-يضع البتاني هذا الاحتجاب بين الكسوف الشمسي وغيره: الشيء الصغير القريب يستر الكبير البعيد، فالقمر يستر الكواكب في وقت المرور، ولا يكون ذلك في كل المرور بل حين تتطابق المسارات. {cite:zij-sabi-nallino-byblion p.84}.
+## الفرق مع الكسوف
+يضع البطاني هذا الغطاء بجانب الكسوف الشمسي: الجسم الصغير المجاور يغطي الجسم البعيد الكبير. يغطي القمر النجوم عندما يمر بها، ولكن فقط عندما تتقاطع طرقهم، وليس في كل مرور. {cite:zij-sabi-nallino-byblion p.84}.

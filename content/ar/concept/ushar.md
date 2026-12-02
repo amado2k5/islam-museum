@@ -1,26 +1,28 @@
 ---
 id: concept/ushar
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ushar.md}
 ---
 
 ## الماهية
-شجرة أعرابية يمانية وهو أحد اليتوعات، وحكي أن من العشر ضربا يقتل الجلوس في ظله {cite:canon-ibn-sina-print-v1 p.620}
+شجرة عربية، يمنية، واحدة من الأشجار الصغيرة؛ يقال إن هناك نوعا من الأوشار يقتل الجلوس في ظله {cite:canon-ibn-sina-print-v1 p.620}
 
 ## الطبع
-حار يابس، وحره إلى الثالثة ويبسه في الرابعة {cite:canon-ibn-sina-print-v1 p.620}
+حار وجاف، حرارته تصل إلى الدرجة الثالثة وجفافها إلى الدرجة الرابعة {cite:canon-ibn-sina-print-v1 p.620}
 
 ## الأفعال والخواص
-فيه قبض معتدل {cite:canon-ibn-sina-print-v1 p.620}
+له قابض متوسط {cite:canon-ibn-sina-print-v1 p.620}
 
 ## الزينة
-ينفع من السعف والقوباء طلاء {cite:canon-ibn-sina-print-v1 p.620}
+عند تطبيقه كطلاء يفيد فروة الرأس والسعفاء {cite:canon-ibn-sina-print-v1 p.620}
 
 ## أعضاء الرأس
-يطلى على الرأس فيذهب الحرارة، ويطلى بالعسل على القلاع في فم الصبيان فيذهب به {cite:canon-ibn-sina-print-v1 p.620}
+عند وضعه على الرأس يزيل الحرارة، ويطبق مع العسل على القلاع في أفواه الأطفال يزيلها {cite:canon-ibn-sina-print-v1 p.620}
 
 ## أعضاء النفض
-يطلق البطن ويضعف الأمعاء {cite:canon-ibn-sina-print-v1 p.620}
+يقوم بتخفيف الأمعاء ويضعف الأمعاء {cite:canon-ibn-sina-print-v1 p.620}
 
 ## السموم
-منه صنف إن قعد الإنسان في ظله ضره وربما قتله فليحذر منه، ويقال إن لبنه يقتل ويفتت الرئة والكبد. وهذا تحذير يورده الكتاب لا إرشاد {cite:canon-ibn-sina-print-v1 p.620}
+هناك نوع يؤذي ظله الرجل الذي يجلس فيه وقد يقتله، لذا يجب تجنبه، ويقال إن عصاره الحليبي قاتل، يدمر الرئة والكبد. هذا تحذير يقدمه الكتاب، وليس نصيحة {cite:canon-ibn-sina-print-v1 p.620}

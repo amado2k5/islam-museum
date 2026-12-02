@@ -2,17 +2,22 @@
 id: concept/jiha
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/jiha.md}
 ---
 
-## خلاصہ
+## جائزہ
 
-لغت میں جہت وہ جگہ ہے جس کی طرف رخ کیا جائے۔ فقہ میں یہ اس مقصد کو کہتے ہیں جس کے لیے مال مختص کیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6667}
+زبان میں، 'الجیہ' وہ جگہ ہے جس کا سامنا کوئی شخص کرتا ہے یا جس کی طرف وہ کوشش کرتا ہے۔ فقہ میں یہ اس مقصد کی طرف اشارہ کرتا ہے جس سے ملکیت منسوب کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6667}
 
-## جہت پر وقف
+## مستقل اوقاف
 
-ایسی جہت پر وقف جائز ہے جو ختم نہ ہو، جیسے فقراء۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
+ایک مخصوص اینڈومنٹ کی اجازت دیتا ہے، جیسے کہ پور اینڈومنٹ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
 
-## تبعیتِ اسلام
+## گول کے بارے میں تنازعات
 
-بچہ اسلام کا تابع ہو جاتا ہے جب اس کے والدین میں سے کوئی مسلمان ہو جائے، یا وہ دار الاسلام میں لقیط ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6670}
+اگر عطیہ دہندہ دعویٰ کرے کہ ادائیگی تحفہ تھی اور وصول کنندہ دعویٰ کرتا ہے کہ یہ جہیز کا حصہ ہے، تو جو معاہدہ رد کرتا ہے اسے حلف کے تحت سمجھا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
+
+## ایک بچہ اسلام کی پیروی کیسے کرتا ہے؟
+
+بچہ اسلام کی پیروی کرتا ہے جب اس کے والدین میں سے کوئی اسے قبول کرتا ہے یا جب بچہ اسلامی سرزمین میں ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6670}

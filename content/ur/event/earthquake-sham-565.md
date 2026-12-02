@@ -2,12 +2,13 @@
 id: event/earthquake-sham-565
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/earthquake-sham-565.md}
 ---
-## خلاصہ
-شوال 565ھ میں شام میں ایک بڑا زلزلہ آیا، جیسا کہ «شذرات الذہب» میں مذکور ہے۔ {cite:shadharat-dhahab p. 696}
+## جائزہ
+شوال 565 ہجری میں شام میں ایک شدید زلزلہ آیا، جیسا کہ ایک کتاب "سونے کے ٹکڑے" میں ذکر ہے۔ {cite:shadharat-dhahab p. 696}
 
-## مذکور نقصانات
-ابن العماد بیان کرتے ہیں کہ دمشق کا بیشتر حصہ گر گیا، جس کے ساتھ جامع بنی امیہ کی منڈیریں بھی گریں۔ وہ مزید کہتے ہیں کہ حلب کے قلعے کا نصف اور اس کا دروازہ گر گیا، اور حماۃ کے اسی ہزار باشندے ہلاک ہو گئے۔ وہ کہتے ہیں کہ حصن الاکراد کا قلعہ ایسا گرا کہ اس کی فصیل کا کوئی نشان باقی نہ رہا۔ {cite:shadharat-dhahab p. 696}
+## رپورٹ شدہ نقصانات
+ابن العماد ذکر کرتے ہیں کہ دمشق کا زیادہ تر حصہ گر گیا، جیسا کہ اموی مسجد کی دیواریں بھی۔ وہ مزید کہتے ہیں کہ حلب کے قلعے اور اس کے دروازے کا آدھا حصہ گر گیا، اور حما کے 80,000 باشندے مارے گئے۔ وہ یہ بھی ذکر کرتے ہیں کہ العکراد کا قلعہ گر گیا، اور اس کی دیواروں کا کوئی نشان باقی نہیں۔ {cite:shadharat-dhahab p. 696}
 
-ان اعداد کی بنیاد صرف اسی ماخذ پر ہے، اس کے لیے اضافی ماخذ درکار ہے۔
+یہ اعداد و شمار صرف اسی ماخذ سے آتے ہیں؛ ایک اضافی ماخذ کی ضرورت ہوگی۔

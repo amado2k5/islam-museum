@@ -1,14 +1,15 @@
 ---
 id: concept/safar-month
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/safar-month.md}
 ---
-## تعريفه واسمه
-صفر الشهر الثاني من شهور السنة الهلالية، وقيل سمي صفرا لأن مكة كانت تخلو من أهلها لسفرهم فيه، وقيل لاصفرار الزمان. {cite:athar-baqiya-thaqafa-2008}
+## الاسم والتعريف
+الصفار هو الشهر الثاني من السنة القمرية؛ ويقال إنه سمي لأن مكة كانت تفرغ سكانها أثناء سفرهم، أو، وفقا لرواية أخرى، بسبب اصفرار الموسم. {cite:athar-baqiya-thaqafa-2008}
 
-## التشاؤم به في الجاهلية
-كان الجاهلية يتطيرون بصفر ويجعلونه شهر نحوسة لا يعقدون فيه النكاح ولا يقدمون فيه على أمر، فأبطل النبي ذلك بقوله: لا عدوى ولا صفر ولا هامة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## خرافة الجاهلية
+اعتبر العرب الجاهلية السفر غير محظوظين: لم يتزوجوا ولا يمارسوا الأعمال هناك. ألغى النبي هذا في قوله: لا عدوى، ولا صفر، ولا بومة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## ما وقع فيه
-وقعت في صفر من السيرة أحداث منها سرايا وغزوات، ولم يخصص الشرع له عبادة ولا نهى عن العمل فيه. {cite:mubarakpuri-raheeq}
+## ما حدث في الداخل
+تروي السيرة الرحلات والأحداث في صفر، ولا ينسب إليها القانون عبادة خاصة ولا يمنع أي عمل هناك. {cite:mubarakpuri-raheeq}

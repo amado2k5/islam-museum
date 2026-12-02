@@ -1,12 +1,13 @@
 ---
-id: "event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil"
+id: event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil.md}
 ---
 
-## موجز
-يموت علي بن محمد بن يحيى بن الحسين يوم الأربعاء لست ليال باقية من رجب سنة 327هـ بعلة أصابته، وكان قد مال إلى الأكيليين على ابن عمه.
+## نظرة عامة
+توفي علي بن محمد بن يحيى بن الحسين مرضا يوم الأربعاء، قبل ست ليال من نهاية شهر رجب 327 ه. أظهر بعض التعاطف مع العكيل، مما أثر على ابن عمه.
 
 ## تفصيل
-يذكر الكتاب أن علي بن محمد بن يحيى بن الحسين كان مائلا إلى الأكيليين على ابن عمه، يريد الغدر به، فأصابته علة توفي منها يوم الأربعاء لست ليال باقية من رجب من هذه السنة. والكتاب لا يذكر من ابن عمه إلا بالقرابة.
+يذكر الكتاب أن علي بن محمد بن يحيى بن الحسين أبدى بعض التعاطف مع العكيل، على حساب ابن عمه، بنية خيانته. أصيب بمرض، وتوفي يوم الأربعاء، قبل ست ليال من نهاية شهر رجب من نفس العام. يذكر الكتاب ابن عمه فقط من خلال صلاته العائلية.

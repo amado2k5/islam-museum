@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-year-transfer-day-shift-every-106-years
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/concept/zij-sabi-year-transfer-day-shift-every-106-years.md}
 ---
-## تقدم اليوم
-كلما انقضت مائة وست سنين تقدّم اليوم الذي كانت فيه السنة في الأصل من الشهر بيوم واحد. وإذا أردت أن تخفف الحساب تبدأ بعدد السنين فتقسمه على أربعة، ثم تُلقي ما يحصل من السنين أربعة أربعة، فما بقي تحسب له جزءاً من ستين، وتزيد ساعات التقويم بحسب ذلك. {cite:zij-sabi-nallino-byblion pp.197}
+## قدم طلبك اليوم
+كل مئة وست سنوات، يظهر اليوم الذي كانت فيه السنة الأصلية يوما واحدا. إذا أردت تقليل الحساب، تبدأ بعدد السنوات وتقسمها على أربعة، ثم تحصل على عدد السنوات كأربعة وتحتسب السنة المتبقية كجزء من ستين، وتزداد ساعات التقويم وفقا لذلك. {cite:zij-sabi-nallino-byblion pp.197}
 
-## تقريب بالكسر
-يذكر النص أن الزيادة في زمان السنة على الأيام التامة ثلاثة أجزاء واربع وعشرون دقيقة، وأن الحساب الدقيق يُحفظ بالأجزاء الصغيرة. وفي النص كثير من الأرقام مشوشة، فيُقتصر على الشكل. {cite:zij-sabi-nallino-byblion pp.197}
+## النهج الشرقي
+ينص النص على أن إضافة وقت السنة إلى الأيام الكاملة تتكون من ثلاثة أجزاء وأربعة وعشرون دقيقة، وأن هذا الحساب بالضبط محفوظ في أجزاء صغيرة. العديد من الأرقام في النص مختلطة، لذا فهي محدودة فقط بالتنسيق. {cite:zij-sabi-nallino-byblion pp.197}

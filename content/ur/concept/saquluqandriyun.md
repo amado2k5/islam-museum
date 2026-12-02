@@ -2,23 +2,24 @@
 id: concept/saquluqandriyun
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/saquluqandriyun.md}
 ---
 
 ## ماہیت
-کہا گیا کہ یہ ایک پتھریلا پودا ہے جو بہت سایہ والی جگہ اگتا ہے؛ بعض نے کہا کہ یہ اشقیل کی ایک قسم ہے، اور کسی نے کچھ اور کہا {cite:canon-ibn-sina-print-v1 p.595}۔
+کہا جاتا ہے کہ یہ ایک پتھریلا پودا ہے جو گھنے سایہ والے مقام پر اگتا ہے؛ کچھ لوگ کہتے ہیں کہ یہ پروں کی ایک قسم ہے، جبکہ کچھ اس کے برعکس کہتے ہیں {cite:canon-ibn-sina-print-v1 p.595}.
 
 ## مزاج
-پہلے درجے میں گرم اور دوسرے میں خشک {cite:canon-ibn-sina-print-v1 p.595}۔
+پہلی ڈگری میں گرم اور دوسری ڈگری میں خشک {cite:canon-ibn-sina-print-v1 p.595}.
 
-## افعال اور خواص
-لطیف اور گھلانے والا، اس میں زیادہ گرمی نہیں {cite:canon-ibn-sina-print-v1 p.596}۔
+## افعال اور خصوصیات
+نرم اور حل پذیر، بغیر زیادہ حرارت کے {cite:canon-ibn-sina-print-v1 p.596}.
 
-## نظامِ غذا
-تلی کو حیرت انگیز فائدہ دیتا ہے جب اس کے پتے کو پکائے ہوئے سرکے سے بنا سکنجبین کئی دن تک لی جائے، اور ہچکی اور یرقان میں مفید ہے {cite:canon-ibn-sina-print-v1 p.596}۔
+## خوراک کے اعضاء
+یہ تلی کے لیے بہت مددگار ہے جب اسے سرکہ سے بنے آکسی مل کے ساتھ لیا جائے جو کئی دنوں میں پکایا اور صاف کیا گیا ہو، اور یہ کپکپانے اور یرقان میں بھی مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.596}.
 
 ## اخراجی اعضاء
-گردے اور مثانے کی پتھری کو توڑتا ہے {cite:canon-ibn-sina-print-v1 p.596}۔
+یہ گردوں اور مثانے میں پتھری کو توڑتا ہے {cite:canon-ibn-sina-print-v1 p.596}.
 
 ## رحم، حیض اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کہا جاتا ہے کہ اگر لٹکایا جائے تو حمل کو روکتا ہے {cite:canon-ibn-sina-print-v1 p.596}۔
+کہا جاتا ہے کہ جب جسم سے جڑا ہوتا ہے تو حمل روکا جاتا ہے، جیسا کہ ذکر کیا گیا ہے {cite:canon-ibn-sina-print-v1 p.596}.

@@ -103,3 +103,43 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-01 packet devin-align-078: 25 entities, languages ar, tr, ur (align track, document translation).
 - - 2026-12-01 packet devin-align-079: 25 entities, languages ar, en, es, tr, ur (align track, document translation).
 - - 2026-12-01 packet devin-align-080: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-081: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-082: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-083: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-084: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-085: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-086: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-087: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-088: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-089: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-090: 25 entities, languages ar, en, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-091: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-092: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-093: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-094: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-095: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-096: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-097: 25 entities, languages ar, en, es, fr, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-098: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-099: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-100: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-101: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-102: 25 entities, languages ar, en, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-103: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-104: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-105: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-106: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-107: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-108: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-109: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-110: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-111: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-112: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-113: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-114: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-115: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-116: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-117: 25 entities, languages ar, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-118: 25 entities, languages ar, en, es, fr, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-119: 25 entities, languages ar, en, es, fr, id, tr, ur (align track, document translation).
+- - 2026-12-01 packet devin-align-120: 25 entities, languages ar, en, es, fr, tr, ur (align track, document translation).

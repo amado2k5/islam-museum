@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-jupiter-distance-and-size
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-jupiter-distance-and-size.md}
 ---
 ## المشتري
-يذكر النص أن عظم المشتري في بعده الأقرب إلى عظمه في بعده الأبعد يقارب الواحد والنصف والتسع، وأن بعده الأبعد اثنا عشر ألفاً وثمانمائة وأربعة وعشرون بالتقريب، وأن قطره في بعده الأوسط جزء من اثني عشر من قطر الشمس. وأن قطره مثل قطر الأرض أربع مرات وزائد يسير، وأن عظم جرمه مثل عظم الأرض قريباً من إحدى وثمانين مرة. {cite:zij-sabi-nallino-byblion p.188}
+يقول النص إن حجم المشتري عند أقرب مسافة له هو حوالي واحدة وتسعة من حجمه في أبعده. أبعد مسافة له تعطى بحوالي اثني عشر ألفا وثمانمائة وأربعة وعشرون، ومتوسط قطره كاثني عشر من قطر الشمس. قطره حوالي أربعة أضعاف قطر الأرض وأكثر قليلا، وحجمه حوالي واحد وثمانين ضعف حجم الأرض. {cite:zij-sabi-nallino-byblion p.188}
 
-## تحفظ على الأرقام
-أرقام البعد الأبعد للمشتري ونسبة العظم تقريبية في النص، والأرقام المنسوبة إلى الأوسط مشوشة في بعض مواضعها، فتُعرض على الأصل. {cite:zij-sabi-nallino-byblion p.188}
+## تحفظات على الأرقام
+أبعد مسافة للمشتري ونسبة حجمه تقريبية في النص، والأشكال المتوسطة مضطربة في بعض الأماكن، لذا يجب مقارنتها بالأصل. {cite:zij-sabi-nallino-byblion p.188}

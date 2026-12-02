@@ -2,10 +2,11 @@
 id: event/conquest-of-sabur
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/conquest-of-sabur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-sabur.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] datang ke Sabor pada tahun 23, atau dikatakan pada tahun 24, dan mendapati rakyatnya takut pada Muslim. Saudara Shahrak melihat dalam mimpi seorang pria Arab merampas bajunya, maka ia memohon perlindungan dan rekonsiliasi. Uthman berdamai dengannya dengan syarat ia tidak akan membunuh atau memenjarakannya, bahwa ia memiliki hati nurani dan mempercepat kekayaan. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Al-Baldhouri menceritakan bahwa [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] Ia datang ke Sabour pada tahun 23 H, juga dikatakan pada tahun 24 H, dan mendapati rakyatnya terkejut di antara umat Muslim. Saudara Shahrak melihat dalam mimpi seorang pria Arab melepas bajunya, sehingga ia meminta perjalanan yang aman dan damai. Uthman berdamai dengannya dengan syarat ia tidak akan membunuh atau menangkap siapa pun, memiliki kepercayaan, dan uang itu dibayarkan di muka. {cite:futuh-buldan-maarif-1407}
 
-Kemudian rakyat Sabor melanggar perjanjian itu, dan [[person/abu-musa-al-ashari|Abu Musa menaklukkannya secara paksa]] pada tahun 26, dengan Uthman ibn Abi al-As di garis depan. Kota itu adalah [[place/sabur|Sabur]]. {cite:futuh-buldan-maarif-1407}
+## Penetrasi dan pembukaan
+Kemudian rakyat Sabor melanggar perjanjian, dan [[person/abu-musa-al-ashari|Abu Musa]] Ia merebutnya dengan paksa pada tahun 26 H, dengan Uthman ibn Abi al-As di garis depan. Madinah adalah [[place/sabur|Sapur]]. {cite:futuh-buldan-maarif-1407}

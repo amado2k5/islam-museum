@@ -1,12 +1,13 @@
 ---
 id: event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295.md}
 ---
 
-## موجز
-ليلة الجمعة اجتمعت بنو الحارث في معسكرها، وتشاوروا فاستقر رأيهم على أن يخرجوا من كل بطن منهم عشرين رجلاً، يكونون كميناً في جانب القرية، ففعلوا ذلك.
+## نظرة عامة
+في ليلة الجمعة اجتمع بني الحارث في معسكرهم واستشاروا. اتفقوا على إرسال عشرين رجلا من كل فرع لنصب كمين على جانب من القرية، وفعلوا ذلك.
 
 ## تفصيل
-فاجتمعت بنو الحارث ليلة الجمعة في معسكرها، فتشاوروا، فاستقر رأيهم على أن يخرجوا من كل بطن منهم عشرين رجلاً، ويكونوا كميناً في جانب القرية، ففعلوا ذلك. وهذا آخر ما يثبته هذا السجل من الصفحة 369، ويتصل الكلام في الصفحة 370 بمشاورة أبي جعفر لعاقل بن عبد الله.
+في ليلة الجمعة اجتمع بني الحارث في معسكرهم واستشاروا، واتخذ حكمهم إرسال عشرين رجلا من كل فرع لنصب كمين في أحد جوانب القرية؛ وقد فعلوا ذلك. ينتهي السجل هنا عند أسفل الصفحة 369، حيث يستمر السرد في الصفحة 370 بتحذير عقيل بن عبد الله لأبو جعفر، الذي ينتمي إلى الحزمة التالية.

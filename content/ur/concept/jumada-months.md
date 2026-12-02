@@ -2,13 +2,14 @@
 id: concept/jumada-months
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/jumada-months.md}
 ---
-## تسمية
-جمادی الاولیٰ اور جمادی الآخرہ پانچواں اور چھٹا مہینہ ہیں، انہیں اس لیے جمادیٰ کہا گیا کہ نام رکھنے کے زمانے میں وہ سردی سے پانی کے جمنے کے موسم میں آتے تھے؛ انہیں جمادیان بھی کہا جاتا ہے۔ {cite:athar-baqiya-thaqafa-2008}
+## نام
+جماعة العلا اور جماعة الاخرہ پانچویں اور چھٹے مہینے ہیں، جن کے نام سرد موسم میں پانی کے جمنے کے بعد رکھے گئے ہیں جب یہ نام دیے جاتے تھے؛ انہیں الجزا بھی کہا جاتا ہے۔ {cite:athar-baqiya-thaqafa-2008}
 
-## سیرت میں
-جمادی الاولیٰ میں بعض غزوات اور جمادی الآخرہ میں سریے اور واقعات سیرت نگاروں نے درج کیے ہیں؛ دونوں کی عبادت میں کوئی مخصوص فضیلت نہیں۔ {cite:mubarakpuri-raheeq}
+## سیرا میں
+سوانح نگاروں کی رپورٹ کردہ مہمات جمادہ العلا میں ہوئیں، اور مشن اور واقعات آخری جمادہ میں ہوئے؛ ان میں سے کوئی بھی مخصوص عقیدتی درجہ نہیں رکھتا۔ {cite:mubarakpuri-raheeq}
 
-## حکم
-یہ غیر حرمت والے مہینے ہیں جن میں قتال اور کام جائز ہے، اور جو چاہے ان میں دیگر مہینوں کی طرح تطوع روزے رکھ سکتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## ان کا عہد
+یہ ناپاک مہینے ہیں جن میں لڑائی اور کام کرنے کی اجازت ہوتی ہے، اور جو چاہے وہ وہاں رضاکارانہ طور پر روزہ رکھ سکتا ہے جیسا کہ کسی بھی دوسرے مہینے میں ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

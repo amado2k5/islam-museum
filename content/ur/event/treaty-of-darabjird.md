@@ -2,12 +2,13 @@
 id: event/treaty-of-darabjird
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/treaty-of-darabjird.md}
 ---
-## خلاصہ
-[[person/uthman-ibn-abi-al-as|عثمان بن ابی العاص]] نے [[place/darabjird|دارابجرد]] میں ہربذ کے ساتھ صلح کی، جو ان کے علم اور دین کا مرکز تھا۔ ہربذ نے ایک مال ادا کرنے پر صلح کی، اور اس شرط پر کہ وہاں کے لوگ فارس کے ان دوسرے لوگوں کی طرح ہوں گے جن کے علاقے فتح ہوئے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+ایک جنگ بندی کا اختتام [[person/uthman-ibn-abi-al-as|عثمان ابن ابی العاص]] ہوربوڈ کے ساتھ [[place/darabjird|دارابگرڈ]]، جو ان کے علم اور مذہب کا مرکز تھا۔ ہوربدھ نے اس سے صلح کی اس شرط پر کہ اس کے لوگوں کے ساتھ دوسرے فارسیوں کی طرح سلوک کیا جائے جن کی زمینیں فتح کی گئیں۔ {cite:futuh-buldan-maarif-1407}
 
-## صلح کے بعد
-جہرم کے علاقے میں ایک گروہ جمع ہوا تو عثمان نے انہیں منتشر کیا اور اس کی زمین فتح کی۔ پھر وہ فسا آئے، تو وہاں کے بڑے نے دارابجرد جیسی صلح کر لی۔ کہا گیا ہے کہ ہربذ نے اس پر بھی صلح کی۔ {cite:futuh-buldan-maarif-1407}
+## امن کے بعد
+جہرم کے علاقے میں ایک بڑا اجتماع جمع ہوا؛ عثمان نے انہیں منتشر کر دیا اور اس کی زمین لے لی۔ پھر وہ فاسا آیا، اور اس کے رہنما نے داراگرد کی طرح اس سے صلح کی۔ کہا جاتا ہے کہ ہربد نے بھی اس سے صلح کر لی۔ {cite:futuh-buldan-maarif-1407}
 
-اس کے لیے کسی اضافی ماخذ کی ضرورت ہے: تاریخ اور رقم ادارے کے ڈیٹا میں درج نہیں ہیں۔
+تاریخ اور کل اس ادارے کے ڈیٹا میں ذکر نہیں کیے گئے اور اضافی ذرائع کی ضرورت ہے۔

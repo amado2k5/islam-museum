@@ -2,11 +2,11 @@
 id: concept/sacral-and-coccygeal-nerves
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/sacral-and-coccygeal-nerves.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/sacral-and-coccygeal-nerves.md}
 ---
 ## Özet
-Sinir Koleksiyonu'nun altıncı ve son bölümü, ilk sakral çiftin lomber sinirlerle bağlandığını, diğer çiftlerin ve kuyruk kuyruğundan büyüyen bireyin ise oturma, penis, mesane ve rahim kasında {cite:canon-ibn-sina-print-v1 p.83} yayıldığını belirtir.
+Sinir grubunun altıncı ve son bölümü, birinci sakral çiftin lomber sinirlerle birleştiğini ve kalan çiftlerin ile kuyruk sokumudan büyüyen tek sinirin anüs, penis, mesane ve rahim kaslarında difüzöz olduğunu belirtir {cite:canon-ibn-sina-print-v1 p.83}.
 
-## güzergahı
-Sakralın ilk çiftinin, bahsedildiği gibi bel ile iç içe olduğunu söylüyor. Diğer çiftler ve kuyruk sokuzu ucundan büyüyen birey, situs kası ve penisin kendisinde, mesane ve rahim kası, karın zarı, pubik kemiğinden gelen medial kısımlar ve sakrumdan çıkan kas {cite:canon-ibn-sina-print-v1 p.83} içinde dağılır.
+## Onların Yolu
+İlk sakral çiftin, daha önce de söylendiği gibi, bel sinirleriyle birleştiğini söylüyor. Kuyruk kuyruğunun ucundan çıkan tek sinir olan kalan çiftler, anal kaslar ve penisin kendisi, mesane ve rahim kasları, karın zarı, pubik kemiğinden giren iç kısımlar ve sakrumdan çıkan kaslar boyunca yayılıyor {cite:canon-ibn-sina-print-v1 p.83}.

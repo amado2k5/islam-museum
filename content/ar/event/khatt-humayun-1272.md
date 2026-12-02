@@ -1,11 +1,12 @@
 ---
 id: event/khatt-humayun-1272
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/khatt-humayun-1272.md}
 ---
-## موجز
-صدر الخط الهمايوني عام 1856م ⁦(1272هـ)⁩ باسم السلطان [[person/abd-al-majid-i-uthmani|عبد المجيد الأول]]، مؤكداً مبادئ خط كلخانة وزائداً امتيازات وحصانات لرعايا الدولة غير المسلمين. {cite:dawlat-uthmaniyya-salabi p.376} وقرئ في [[place/istanbul|إسطنبول]].
+## نظرة عامة
+صدر المرسوم الإمبراطوري ⁦(خط الهمايون)⁩ في عام 1856 ميلادي ⁦(1272 ه)⁩ باسم السلطان [[person/abd-al-majid-i-uthmani|عبد المجيد الأول]]، مؤكدا مبادئ مرسوم الغولهان وإضافة امتيازات وحصانات للرعايا غير المسلمين في الدولة. {cite:dawlat-uthmaniyya-salabi p.376} تم قراءته في [[place/istanbul|إسطنبول]].
 
-## ما تضمنه
-يصفه الصلابي بأنه أكثر جرأة من الأول وأكثر اندفاعاً نحو الاقتباس من الغرب. ومن مضامينه: إلغاء نظام الالتزام، والقضاء على الرشوة والفساد، والمساواة في التجنيد بين المسلمين وغيرهم، ومعاملة جميع الرعايا معاملة متساوية مهما كانت أديانهم ومذاهبهم. {cite:dawlat-uthmaniyya-salabi p.376}
+## ما الذي تحتويه
+يصفه السلبي بأنه أكثر جرأة من الأول وأكثر حرصا على الاقتباس من الغرب. من بين محتواه: إلغاء نظام الضرائب، وإنهاء الرشوة والفساد، والمساواة في التجنيد بين المسلمين وغيرهم، والمعاملة المتساوية لجميع الرعايا بغض النظر عن دياناتهم ومدارسهم. {cite:dawlat-uthmaniyya-salabi p.376}

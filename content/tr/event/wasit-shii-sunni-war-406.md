@@ -2,13 +2,13 @@
 id: event/wasit-shii-sunni-war-406
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/wasit-shii-sunni-war-406.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/wasit-shii-sunni-war-406.md}
 ---
-## Özet
-406. ve 407. yüzyıllara ait anlatımlarda, İbn el-Cewzi, Vasit'te Şiiler ile Sünniler arasındaki [[place/wasit|çekişmenin devam ettiğini, oradaki Şiiler ve Zeydilerin dükkanlarının yağmalanıp yakılmasına yol açtığını belirtir. {cite:muntazam-ibn-al-jawzi j.7 p.283}]]
+## Genel Bakış
+406 ve 407 Hicri yıllarına kadar uzanan anlatımlara göre, İbn el-Cewzi, Şiiler ile Sünniler arasındaki huzursuzlukların [[place/wasit|Öyle değil mi?]] Devam etti ve Şiiler ile Zeydilerin yaşadığı mahallelerin yağmalanıp yakıldığını. {cite:muntazam-ibn-al-jawzi j.7 p.283}
 
-## Sonuç
-Şii ve Alevi figürler Medine'den kaçtı, bu yüzden Banu Mazi'ye giderek destek aradılar. {cite:muntazam-ibn-al-jawzi j.7 p.283}
+## Sonuçlar
+Ali'nin ailesinden üst düzey Şiiler ve üyeler şehirden kaçarak yardım istemek için Bani Mazad'a gittiler. {cite:muntazam-ibn-al-jawzi j.7 p.283}
 
-Burada bahsedilmeyen şeyler: fitnenin nedenleri, partileri ve sonuçları ayrıntılı olarak. Ek bir kaynağa ihtiyaç vardır.
+Olayların nedenleri, ilgili farklı gruplar ve bu olayların sonuçları burada ele alınmamaktadır. Başka bir kaynaktan ek bilgi gerekecektir.

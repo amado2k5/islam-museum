@@ -1,11 +1,12 @@
 ---
 id: person/abdallah-ibn-al-ahmar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/abdallah-ibn-al-ahmar.md}
 ---
 ## موجز
-عبد الله بن الأحمر شاعر يذكره المسعودي في أخبار التوابين؛ حرّضهم على الخروج والقتال {cite:muruj-al-dhahab p.87-88}.
+عبد الله بن الأحمر كان شاعرا ذكره المسعودي في روايات الندم عليهم؛ فحرضهم على الانتفاض والقتال {cite:muruj-al-dhahab p.87-88}.
 
 ## شعره
-رثى الحسين بن علي، ولام شيعته على تخلفهم عنه، ومن أبياته التي ينقلها المسعودي قصيدة تبدأ بالصحو وتوديع الصبا، وأخرى يدعو فيها بالسقيا لقبر الحسين {cite:muruj-al-dhahab p.87-88}. لا تتوافر هنا تواريخ ولا نسب له، ويحتاج ذلك إلى مصدر إضافي.
+أعرب عن أسفه لحسين بن علي ولام أتباعه على تأخرهم. من بين الأبيات التي اقتبسها المسعودي قصيدة تبدأ بالقيام ووداع الشباب، وأخرى يصلي فيها من أجل الماء عند قبر حسين {cite:muruj-al-dhahab p.87-88}. لا يوجد تاريخ أو نسب له هنا، وهذا يتطلب مصادر إضافية.

@@ -2,11 +2,11 @@
 id: concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps.md}
 ---
 ## Özet
-Al-Battani, uzunluk ve enlem farkının tablolarının, ayın yedi bölgedeki görünümündeki farkı en uzun ilk günde yarım saatlik fark olarak çizdiğini ve ayın yedi bölgedeki görünümündeki farkı en uzun ilk günde yarım saatlik olarak çizdiğini belirtir. {cite:zij-sabi-nallino-byblion p.124}.
+Al-Battani, boylam ve enlem görme varyasyon tablolarının, İskenderiyeli bir astronom tarafından belirlendiğini, en uzun günün yarım saatlik fazlarında ay farkını yedi zirve olarak verdiğini ve güneşe olan görüş farkı çıkarıldıktan sonra ayın sinyallerin önüne çekildiğini iddia eder. {cite:zij-sabi-nallino-byblion p.124}.
 
-## Tabloların sahiplerine atanması
-Tablo metinde yazarına atfedilir ve isim görselde karışıktır, bu yüzden burada belirtilmemiştir. Al-Battani itirazı Ptolemaios'un kitabında çizilmiş tarafa koymuş ve eğilime göre anlaşmazlık olmuştur. {cite:zij-sabi-nallino-byblion p.124}.
+## Tabloları ayarla
+Metin tabloları yazarlarına atfeder, ancak isim taranmış ve burada belirtilmemiştir. Al-Battani yöntemi Ptolemaios'un kitabından almış ve doğrudan eğilime göre değiştirmiştir. {cite:zij-sabi-nallino-byblion p.124}.

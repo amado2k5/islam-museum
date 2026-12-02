@@ -1,17 +1,19 @@
 ---
 id: concept/lak
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/lak.md}
 ---
 
 ## الماهية والاختيار
-قال بعضهم وهو بولس: هو صمغ حشيشة شبيهة بالمر طيبة الرائحة، ويجب أن يستعمل بحذر. وغلطه الآخرون وقالوا هو الكهرباء. وقال بعضهم إن هذا هو اللك، لكن اللك في كثير من الخصال في قوة الكهرباء. وفي الهامش أنه صمغ نبات هندي {cite:canon-ibn-sina-print-v1 p.539}.
+قال البعض، لا سيما بولوس، إنه صمغ عشب يشبه المر، له رائحة حلوة، وأنه يجب استخدامه بحذر. ووصف آخرون ذلك خطأ وقالوا إنه كهربة ⁦(كهرابة)⁩؛ وقال آخرون إنه لاك لكنه يمتلك قوة العنبر في العديد من الصفات. تشير ملاحظة المحرر إلى أنه صمغ نبات هندي {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## الزينة
-مهزل بقوة شديدة {cite:canon-ibn-sina-print-v1 p.539}.
+تنحيف قوي {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## أعضاء الصدر والنفس
-ينفع من الخفقان {cite:canon-ibn-sina-print-v1 p.539}.
+يساعد الشعور بالنبض {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## أعضاء الغذاء
-ينفع الكبد ويقويها، وينفع من اليرقان والاستسقاء وأوجاع الكبد وسدد الكبد {cite:canon-ibn-sina-print-v1 p.539}.
+يساعد ويقوي الكبد، ويساعد في اليرقان، والاستسقاط، وألم الكبد، وانسدادات الكبد {cite:canon-ibn-sina-print-v1 p.539}.

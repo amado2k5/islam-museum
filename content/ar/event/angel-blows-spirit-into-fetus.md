@@ -1,15 +1,16 @@
 ---
 id: event/angel-blows-spirit-into-fetus
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/angel-blows-spirit-into-fetus.md}
 ---
 
 ## القصة
-من حديث عبد الله بن مسعود في الأربعين النووية بشرح ابن رجب: إن أحدكم يجمع خلقه في بطن أمه أربعين يوماً نطفة ثم يكون علقة مثل ذلك ثم يكون مضغة مثل ذلك، ثم يبعث الله الملك فينفخ فيه الروح ويؤمر بأربع كلمات: بكتب رزقه وأجله وعمله وشقي أو سعيد {cite:ibn-rajab-jami-ulum-hikam} [[passage/arbaun-04|الأربعون 4]].
+من حديث عبد الله بن مسعود في الأربعين من النواوي مع تفسير ابن رجب: كل واحد منكم يجمع في رحم أمه أربعين يوما كقطرة، ثم يتحول إلى جلطة هكذا، ثم كتلة مضغوطة هكذا؛ ثم يرسل الله الملاك الذي ينفخ فيه الروح ويأمر بأربعة أشياء: أن تكتب رزقه، ومهلته، وفعله، وهل كان بائسا أو مباركا {cite:ibn-rajab-jami-ulum-hikam} [[passage/arbaun-04|44]].
 
 ## المعنى
-في هذا الحديث أن الملك هو الذي ينفخ الروح في الجنين بأمر الله، وأن القدر — الرزق والعمل والأجل والسعادة أو الشقاوة — يُكتب عند النفخ {cite:ibn-rajab-jami-ulum-hikam}.
+في هذا الحديث الملاك هو الذي ينفخ الروح في الجنين بأمر الله، ويكتب الحكم — الرزق والفعل والفترة والبركة أو البؤس — في لحظة النفخ {cite:ibn-rajab-jami-ulum-hikam}.
 
 ## ملاحظات
-من أحاديث القدر في شرح ابن رجب على الأربعين؛ يعرضه متصفح الشياطين والجن في قسم الملائكة {cite:ibn-rajab-jami-ulum-hikam}.
+من حديث القدر في تفسير ابن رجب على الأربعين؛ يظهر متصفح الجن والشياطين ذلك في قسم الملائكة {cite:ibn-rajab-jami-ulum-hikam}.

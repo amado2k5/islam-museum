@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen.md}
 ---
 ## موجز
-يصف البتاني طريقة امتحان رؤية الهلال: تُقوَّم الشمس والقمر لوقت غروب الشمس من اليوم الثاني من الاجتماع، أي يوم تسعة وعشرين من الشهر العربي، ثم تُعرف مواضعهما ومقدار اختلاف المنظر في الطول والعرض، فيصح موضع القمر المرئي. {cite:zij-sabi-nallino-byblion p.130}.
+يصف البتاني اختبارا لرؤية الهلال أم لا: يحسبان الشمس والقمر لوقت غروب الشمس في اليوم الثاني بعد الاقتران، أي التاسع والعشرين من الشهر العربي؛ ثم توجد مواقعهما واختلاف القطر في خط الطول والخط، والذي يعطي المكان المرئي للقمر. {cite:zij-sabi-nallino-byblion p.130}.
 
-## الخطوة الأخيرة
-بعد تعيين البُعد المرئي يُعرف بُعد القمر عن الشمس بأجزاء المغارب، ثم يُقارن بقوس الرؤية المعدّل، فإن كان مثله أو أكثر فالهلال يُرى، وإن كان أقل فلا يُرى في ذلك البلد. {cite:zij-sabi-nallino-byblion p.131}.
+## الخطوة النهائية
+بمجرد تحديد المسافة المرئية، تؤخذ مسافة القمر عن الشمس في أجزاء من أوقات الغروب وتقارن بقوس الرؤية المصحح؛ إذا كانت مساوية أو تجاوزت القوس يرى الهال، وإذا كانت أقل فلا يرى في ذلك المكان. {cite:zij-sabi-nallino-byblion p.131}.

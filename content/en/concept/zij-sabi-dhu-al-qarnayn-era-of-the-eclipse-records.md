@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-dhu-al-qarnayn-era-of-the-eclipse-records
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/zij-sabi-dhu-al-qarnayn-era-of-the-eclipse-records.md}
 ---
 ## Summary
-Al-Battani dates his eclipses by years he calls the years of Dhu al-Qarnayn, which he says are counted from the death of Alexander. This is the era in which the four eclipses in this chapter are dated. {cite:zij-sabi-nallino-byblion p.85}.
+Al-Battani placed his eclipse period with the years he called the year of Dhu al-Qarnayn, mentioning that the eclipse was considered from Alexander's death; this period is the period on which the fourth eclipse date mentioned in this chapter is given. {cite:zij-sabi-nallino-byblion p.85}.
 
-## Reckoning the dates
-He gives each date by year, month and day, and each eclipse's middle time relative to noon at Raqqa or at Antioch. The dates are not converted to the Gregorian calendar here; any conversion would be derived and needs checking. {cite:zij-sabi-nallino-byblion p.85}.
+## Considering the date
+Al-Battani records dates as years, months, and days, and associates each eclipse with the noon in Raqqa or Antioch; he does not change those dates to the Gregorian calendar, and this conversion is a derivative that needs to be reviewed. {cite:zij-sabi-nallino-byblion p.85}.

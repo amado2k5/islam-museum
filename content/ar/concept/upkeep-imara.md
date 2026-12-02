@@ -1,17 +1,18 @@
 ---
 id: concept/upkeep-imara
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/upkeep-imara.md}
 ---
 ## موجز
-العمارة في اللغة ما يُعمر به الشيء، وتطلق على البناء. وفي الاصطلاح القيام بما يصلح الأرض أو البناء من إحياء وترميم وتجصيص {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11805}.
+في المعجم، الإمارا هو ما يصنع الشيء ليزدهر به، ويعني أيضا البناء. كمصطلح هو فعل ما يحافظ على الأرض أو المبنى في حالة جيدة، مثل إحياء الأرض وإصلاح المبنى {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11805}.
 
-## وجوب العمارة
-يجب على ناظر الوقف عمارته من ريعه أو مما شرطه الواقف، وعلى الولي عمارة عقار موليه، وعلى المحجور عليه عمارة أملاكه، وعلى ناظر المشترك طلب شريكه، ولا تجب على البالغ الرشيد عمارة أملاكه، ويندب عمارة الخراب ويكره تركها {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
+## واجب الصيانة
+يجب على مشرف الوقف أن يحتفظ بها في حالة إصلاح من دخلها أو مما حدده المؤسس؛ يجب على الوصي أن يحافظ على عقارات وصيه في حالة إصلاح؛ يجب على الشخص المقيد أن يحافظ على ممتلكاته في حالة إصلاح. البالغ الحر غير ملزم بالحفاظ على ممتلكاته قيد الإصلاح، رغم أن إهمال الأطلال يكره {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
 
-## عمارة المساجد
-عمارة المساجد فرض كفاية، وتكون بالعبادة ودرس العلم وتنظيفها {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
+## المسجد
+صيانة المساجد واجب جماعي، يتم تغطيته من خلال العبادة والتعليم والتنظيف {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
 
 ## مواطن البحث
-تُنظر أحكام المساجد في «مسجد»، والوقف في «وقف» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
+تعامل المساجد تحت «مسجد» والوقف تحت «الوقف» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.

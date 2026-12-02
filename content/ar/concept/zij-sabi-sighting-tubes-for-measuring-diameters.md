@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-sighting-tubes-for-measuring-diameters
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-sighting-tubes-for-measuring-diameters.md}
 ---
-## الشطبتان والعضادة
-لمن أراد أن يعرف قدر شيء من هذه الأقطار يتخذ عضادة ويركب فيها شطبتين مقورتين متقابلتين، ويجعل الثقب الذي يلي البصر صغيراً، والذي يلي الكوكب بقدر ما يجتمع فيه جرم الكوكب كله. ثم يقيس الشمس بمضادة أخرى على هذا القياس، فيعرف قطر الثقب الذي قاس به الشمس، ويقيسه إلى الثقب الذي قاس به الكوكب، ويكون القياس في موضع واحد من الأفق. {cite:zij-sabi-nallino-byblion pp.189-190}
+## الأنبوبان وذراع التصويب
+لتحديد حجم أحد هذه الأقطار، يصنع ذراع التصويب من أنبوبين منحنيين موضوعين مقابل بعضهما البعض. الثقب الأقرب إلى العين صغير، والفتحة في نهاية الجسم كبيرة بما يكفي لاستيعاب القرص الكامل للجسم. ثم يقاس الشمس بذراع ثان بنفس الطريقة، وتقارن الفتحتين، حيث يتم القياس في موقع واحد على الأفق. {cite:zij-sabi-nallino-byblion pp.189-190}
 
-## المقياس الواحد
-يقيد النص القياس بموضع واحد من الأفق، لأن الاختلاف الظاهر يتغير بالموضع، وهذا ما يعرف بالتجربة. {cite:zij-sabi-nallino-byblion p.190}
+## نقطة مرجعية
+يحدد النص القياس عند نقطة واحدة على الأفق، لأن الفرق الظاهر يختلف حسب الموقع. {cite:zij-sabi-nallino-byblion p.190}

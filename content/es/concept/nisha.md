@@ -2,27 +2,27 @@
 id: concept/nisha
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/nisha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/nisha.md}
 ---
 
 ## Temperamento
-Frío y seco en primer grado {cite:canon-ibn-sina-print-v1 p.579}.
+Frío y seco en el máximo grado {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Acciones y propiedades
-Tiene fortalecimiento y suavización. El libro indica la proporción de agua para cocinarla, que no se traslada aquí {cite:canon-ibn-sina-print-v1 p.579}.
+Tiene un efecto de fortalecimiento y suavización. El libro indica la proporción de agua utilizada para cocinar, que no se incluye aquí {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Usos cosméticos
-Con azafrán sobre las pecas, se eliminan {cite:canon-ibn-sina-print-v1 p.579}.
+Con azafrán sobre pecas, se eliminan {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Heridas y úlceras
-Cura úlceras y las cura {cite:canon-ibn-sina-print-v1 p.579}.
+Cura y repara úlceras {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Ojos
-Detiene el flujo de las cosas hacia el ojo {cite:canon-ibn-sina-print-v1 p.579}.
+Esto detiene el flujo de cosas hacia el ojo {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Pecho y respiración
-Ablanda el pecho, y una gacha hecha con ella mantiene el catarro alejado del cofre {cite:canon-ibn-sina-print-v1 p.579}.
+Ablanda el pecho, y una gachas hecha con ella impide que el catarro se extienda lejos del pecho {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Órganos excretores
-El nashastaj por sí solo, o con lentejas, une la naturaleza y evita el paso de la bilis {cite:canon-ibn-sina-print-v1 p.579}.
+Nashastaj por sí solo, o con lentejas, une la naturaleza e impide que la bilis pase {cite:canon-ibn-sina-print-v1 p.579}.

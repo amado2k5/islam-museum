@@ -2,15 +2,15 @@
 id: event/death-of-umm-kulthum-bint-muhammad
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/death-of-umm-kulthum-bint-muhammad.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/death-of-umm-kulthum-bint-muhammad.md}
 ---
 
 ## Resumen
-[[person/umm-kulthum-bint-muhammad|Umm Kulthum]], hija del Profeta y esposa de [[person/uthman-ibn-affan|Uthman ibn Affan]], murió en 9 H {cite:mubarakpuri-raheeq p. 439}.
+[[person/umm-kulthum-bint-muhammad|Oum Koulthoum]], hija del Profeta y esposa de [[person/uthman-ibn-affan|Othman ibn Affan]], falleció en 9 H {cite:mubarakpuri-raheeq p. 439}.
 
 ## Dhu al-Nurayn
-El Profeta se afligió profundamente por ella y dijo a Uthman: «si tuviera una tercera, te la habría dado en matrimonio». Uthman se había casado antes con su hermana Ruqayya, por lo cual se le llamó Dhu al-Nurayn, «el de las dos luces» {cite:mubarakpuri-raheeq p. 439}.
+El Profeta se entristeció profundamente por su muerte y dijo a 'Uthman: «Si hubiera tenido una tercera [esposa], te la habría dado en matrimonio.» 'Uthman se había casado con su hermana, Ruqayya, antes que ella—lo que explica por qué se le apodó Dhu al-Nurayn, «la de dos luces». {cite:mubarakpuri-raheeq p. 439}.
 
 ## Para los visitantes jóvenes
-Umm Kulthum, la hija del Profeta, murió y él se afligió profundamente por ella. Su esposo Uthman había estado casado antes con su hermana, por eso se le llamó «el de las dos luces».
+La hija del Profeta, um Kulthum, ha muerto, y él la lloró profundamente. Su marido, Uthman, ya se había casado con su hermana antes, y por eso le apodaban «el que tenía dos luces».

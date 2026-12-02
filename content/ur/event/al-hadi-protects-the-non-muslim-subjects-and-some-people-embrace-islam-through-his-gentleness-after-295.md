@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295"
+id: event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295.md}
 ---
 
-## خلاصہ
-ہادی ذمیوں کی خبر گیری کرتا، کہتا کہ حکم ان پر بھی جاری ہے، اور جو ان کو تکلیف دے اس کو خبردار کرتا۔ اس کی نرمی اور عدل دیکھ کر ایک دو مرد اور ایک دو عورتیں اسلام لاتے تھے۔
+## جائزہ
+الہادی نے محافظوں کی حالت کا معائنہ کیا، کہا کہ یہ اصول ان پر لاگو ہوتا ہے، اور خبردار کیا کہ جو بھی انہیں نقصان پہنچائے گا اسے جوابدہ ٹھہرایا جائے گا۔ ایک یا دو مرد، ایک یا دو خواتین نے ان کی مہربانی اور انصاف کی وجہ سے اسلام قبول کیا۔
 
 ## تفصیل
-وہ ذمیوں کی خبر گیری کرتے اور کہتے کہ حکم ان پر بھی جاری ہے، اور رسول اللہ نے ان کے بارے میں وصیت فرمائی تھی۔ وہ ان سے کہتے: جو تمہیں تکلیف دے مجھے بتاؤ، اور جو تمہاری حرمت کی طرف دیکھے یا تم پر حملہ کرے، اس پر وہی آئے گا جو عہد توڑنے والوں پر آیا۔ ایک دو مرد اور ایک دو عورتیں اس کی نرمی اور عدل دیکھ کر اسلام لاتے رہتے۔
+انہوں نے محفوظ لوگوں کا معائنہ کیا اور کہا کہ قانون ان پر لاگو ہوتا ہے، اور رسول نے ان کی دیکھ بھال کا حکم دیا ہے۔ انہوں نے کہا: جو بھی تمہیں نقصان پہنچائے، مجھے اس کے بارے میں بتاؤ، اور جو بھی تمہارے حرم کو دیکھے یا تم پر حملہ کرے، میں اسے وہی دوں گا جو خدا اور اس کے رسولوں کے عہد کی خلاف ورزی کرنے والوں کے ساتھ ہوا۔ ایک دو مرد، ایک یا دو عورتیں، اسلام میں آتے رہے کیونکہ انہوں نے اس میں مہربانی اور انصاف دیکھا۔

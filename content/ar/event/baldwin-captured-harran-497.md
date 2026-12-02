@@ -1,13 +1,14 @@
 ---
 id: event/baldwin-captured-harran-497
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/baldwin-captured-harran-497.md}
 ---
-## موجز
-في سنة 497هـ اجتمع سقمان بن أرتق وجكرمش صاحب الموصل على قتال الإفرنج، وهم يحاصرون حران. فتركا المنافسة بينهما، وقصداهم في سبعة آلاف من التركمان. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+في عام 497 ه، اتفق سوكمان بن أرتوق وجكرميش، سيد الموصل، على قتال الفرنجة الذين كانوا يحاصرون حران. تخلصوا عن التنافس بينهم وساروا نحو الفرنجة مع سبعة آلاف تركماني. {cite:tarikh-ibn-khaldun-ibar}
 
 ## النتيجة
-هُزم الإفرنج وأُسر القمص بردويل صاحب الرها. ثم تغلب أصحاب جكرمش على أخذه من أصحاب سقمان، فافترق الحليفان وعادا إلى ما بينهما من الفتن. {cite:tarikh-ibn-khaldun-ibar}
+هزم الفرنجة، وأسر الكونت بالدوين، سيد الرهاب. ثم سيطر رجال جيكارميش على الاستيلاء عليه من رجال سوكمان. انفصل الحلفان وعادا إلى الصراع الذي كان بينهما. {cite:tarikh-ibn-khaldun-ibar}
 
-المصدر في البيانات هو ابن خلدون وحده، بلا رقم صفحة. يحتاج إلى مصدر إضافي.
+المصدر في البيانات هو ابن خلدون وحده، بدون رقم صفحة. يحتاج إلى مصدر إضافي.

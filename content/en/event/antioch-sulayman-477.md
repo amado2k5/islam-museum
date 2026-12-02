@@ -1,14 +1,15 @@
 ---
 id: event/antioch-sulayman-477
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/antioch-sulayman-477.md}
 ---
 ## Overview
-In 477 AH [[person/sulayman-ibn-qutlumush|Sulayman ibn Qutlumush]], the Seljuk ruler of Konya and Aksaray, marched to Syria and took Antioch from the Byzantines. It had been in their hands since 358 AH. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
+In 477 inhabitants, [[person/sulayman-ibn-qutlumush|Sulayman ibn Qutlumush]], the Seljuk ruler of Konya and Aksaray, marched on Syria and took Antioch from the Byzantines. The Byzantines had controlled it since 358 H. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
 
 ## After the conquest
-He sent to Sultan Malikshah to bring him the good news. al-Suyuti quotes al-Dhahabi that the Seljuks were the rulers of the land of Rum, their rule lasted long, and some of them remained until the time of al-Malik al-Zahir Baybars. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
+he informed Sultan Malikshah of his victory. According to al-Suyuti, citing al-Dhahabi, the Seljuks were the masters of the land of Rum, their reign was long, and some of them remained in office until the time of al-Malik al-Zahir Baybars. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
 
 ## Note
-The Gregorian date is derived and rests on a single source. It needs an additional source.
+The date of the Gregorian calendar is derived and relies on a single source. An additional source is necessary.

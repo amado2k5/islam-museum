@@ -1,11 +1,12 @@
 ---
 id: event/franks-tripoli-503
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/franks-tripoli-503.md}
 ---
 ## Overview
-In "History of the Caliphs", al-Suyuti says the Franks took Tripoli in Syria in 503 AH after a siege that lasted years. {cite:tarikh-khulafa-minhaj-1434 p.660}
+In his work entitled "History of the Caliphs," al-Suyuti states that the Franks took Tripoli, Syria, in 503 H, after a siege that had lasted several years. {cite:tarikh-khulafa-minhaj-1434 p.660}
 
 ## The following year
-In the year after, the affliction of the Muslims at the hands of the Franks grew severe, and they were certain that the Franks would take most of Syria. The Muslims asked for a truce, the Franks refused, then made peace with them for many thousands of dinars. The book relates that the Franks broke their word afterwards. {cite:tarikh-khulafa-minhaj-1434 p.660}
+The following year, the difficulties faced by the Muslims at the hands of the Franks intensified, and they were convinced that the Franks would take control of most of Syria. The Muslims requested an armistice, the Franks refused, then made peace with them in exchange for several thousand dinars. The book recounts that the Franks did not honor their commitment afterward. {cite:tarikh-khulafa-minhaj-1434 p.660}

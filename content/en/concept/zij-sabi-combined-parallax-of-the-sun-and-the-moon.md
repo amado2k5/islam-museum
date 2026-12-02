@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-combined-parallax-of-the-sun-and-the-moon
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-combined-parallax-of-the-sun-and-the-moon.md}
 ---
 ## Summary
-Al-Battani computes the parallax of the Moon together with the Sun in the altitude circle. He takes the Sun's parallax from the second table and adds it to the Moon's, or subtracts it according to whether the distance is the farthest or nearest; the total is the parallax used in observing. {cite:zij-sabi-nallino-byblion p.120}.
+Al-Battani calculates the parallax of the Moon with that of the Sun in the circle of altitude. He takes the parallax of the Sun from the second table and adds it to that of the Moon, or subtracts it depending on whether the distance is the farthest or closest; the total is the parallax used for observation. {cite:zij-sabi-nallino-byblion p.120}.
 
 ## The order of the tables
-He enters the two results in the rows of the four tables that follow the table of the Sun, the third, fourth, fifth and sixth, and adds the matching minutes of each, scaled by their share of sixty. {cite:zij-sabi-nallino-byblion p.121}.
+He enters the two results into the rows of the four tables following the Sun table, the third, fourth, fifth, and sixth, and adds the corresponding minutes of each, proportional to their share of sixty. {cite:zij-sabi-nallino-byblion p.121}.

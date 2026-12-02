@@ -2,15 +2,15 @@
 id: event/abu-qatada-dream-ruling
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/abu-qatada-dream-ruling.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/abu-qatada-dream-ruling.md}
 ---
 
 ## Hikaye
-Al-Muwatta, Ebu Katadah bin Rabi'i'den Peygamber'in şöyle dediğini anlatır: "Doğru görüş Allah'tandır, sabır Şeytan'dandır" {cite:muwatta-maruf-1997} [[passage/muwatta-31-2750|Al-Muwatta 31:2750]].
+El-Müveme, Ebu Katede bin Rabi'den Peygamber'in şöyle dediğini rivayet eder: "İyi sabah Allah'tandır, kötü sabır Şeytandandır." {cite:muwatta-maruf-1997} [[passage/muwatta-31-2750|Moata 31:2750]].
 
-## Vasiyet
-Peygamber, rüya gören herkese Allah'a sığınmasını, soluna üç kez tükürmesini ve konuşmaktan kaçınmasını tavsiye etti {cite:muwatta-maruf-1997}. Bu öğüt, Şeytan'ın sahte rüyalara erişiminin kanıtlarından biridir {cite:muwatta-maruf-1997}.
+## Talimatlar
+Peygamber, rüya gören herkese Allah'a dönmesini, sol elini üç kez bıçaklamasını ve bundan bahsetmekten kaçınmasını emretti {cite:muwatta-maruf-1997}. Bu talimatlar, Şeytan'ın sahte rüyalarda payı olduğunun kanıtıdır {cite:muwatta-maruf-1997}.
 
 ## Notlar
-Bu hadis, Sünan ve Muwatta'daki vizyon bölümlerinden biridir; okuyucu hem rüyalar bölümünde hem de şeytanlar bölümünde birlikte sunar çünkü bunları birleştirir {cite:muwatta-maruf-1997}.
+Bu hadis, Sünnet'teki rüyalar ve ölüm bölümlerine aittir; bu tarayıcı ise rüyalar ve şeytanlar bölümlerinde onları birbirine bağladığı için gösterir {cite:muwatta-maruf-1997}.

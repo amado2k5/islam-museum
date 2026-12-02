@@ -1,17 +1,18 @@
 ---
 id: event/prophets-mosque-lightning-886
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/prophets-mosque-lightning-886.md}
 ---
 ## موجز
-في رمضان سنة 886هـ ضربت صاعقة المسجد النبوي فاحترق بشرارها، كما يروي ابن العماد في «شذرات الذهب». {cite:shadharat-dhahab p. 343-344}
+في رمضان 886ه ضرب البرق مسجد النبي واحترق من شراره، كما يروي ابن العماد في *شظهرة الذهب*. {cite:shadharat-dhahab p. 343-344}
 
 ## الأضرار
-احترق سقف المسجد وحواصله وخزائن كتبه وربعاته، ولم يبق من قناطره وأساطينه إلا اليسير. {cite:shadharat-dhahab p. 343-344}
+احترق سقف المسجد، مع مخازنه، وخزائن الكتب، وشاشاته الشبكية، ولم يتبق الكثير من أقواسه وأعمدته. {cite:shadharat-dhahab p. 343-344}
 
-## ما قيل فيه
-يورد المصنف بيتين قالهما بعضهم، فيهما أن النار طهّرت المكان مما لامسته أيدي الروافض. هذا قول القائل نفسه، ولا يقدّم المصدر له دليلاً. {cite:shadharat-dhahab p. 343-344}
+## ما قيل عنه
+يقتبس المؤلف بيتين من تأليفهما أحدهم، يقول فيهما إن النار طهرت مكان ما لمسته أيدي الرفيديين. هذه هي وجهة نظر من ألفها، ولا يقدم المصدر أي دليل على ذلك. {cite:shadharat-dhahab p. 343-344}
 
-## في السنة نفسها
-يذكر المصدر أن زلزلة هائلة وقعت بمكة في السابع عشر من المحرم من السنة، ولم يُسمع بمثلها. {cite:shadharat-dhahab p. 343-344}
+## في نفس العام
+وذكر المصدر أن زلزالا هائلا ضرب مكة في السابع عشر من محرم ذلك العام، ولم يسمع مثله من قبل. {cite:shadharat-dhahab p. 343-344}

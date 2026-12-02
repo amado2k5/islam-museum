@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-moon-shines-by-the-suns-light-and-phases
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-moon-shines-by-the-suns-light-and-phases.md}
 ---
 ## موجز
-يبين البتاني أن القمر يقبل الضوء من الشمس، وأن نصف كرته المواجه للشمس هو المضيء؛ فإذا كان النصف المواجه للأرض هو المضيء ظهر القمر كاملاً في منتصف الشهر، وإذا كان المضيء في الجهة البعيدة عن الأرض صار محاقاً. {cite:zij-sabi-nallino-byblion p.92}.
+يشرح البطاني أن القمر يستقبل الضوء من الشمس، وأن النصف المواجه للشمس هو النصف المستضير. عندما يكون النصف المواجه للأرض هو النصف المستضير، يظهر القمر مكتملا في منتصف الشهر؛ وعندما يدور النصف المستضير عكس الأرض، يكون جديدا. {cite:zij-sabi-nallino-byblion p.92}.
 
-## الشكل المُبيِّن
-يرسم البتاني دائرة لفلك القمر ومعها دائرة للشمس، ويقدّر نقطة للقمر في كل بُعد عن الشمس، ويبيّن كيف تظهر القطعة المضيئة تزداد وتنقص بحسب بُعد القمر عن الشمس على سطح الدائرة وفي الكرة. {cite:zij-sabi-nallino-byblion p.92}.
+## الرسم البياني
+يرسم دائرة لكرة القمر مع دائرة الشمس بجانبها، ويضع القمر على كل مسافة من الشمس، ويظهر كيف تنمو القطعة المضيئة وتتقلص مع هذه المسافة، أولا على دائرة مسطحة ثم على كرة. {cite:zij-sabi-nallino-byblion p.92}.

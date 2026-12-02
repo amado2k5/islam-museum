@@ -1,16 +1,17 @@
 ---
 id: event/ibn-amir-jayhun-crossing
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ibn-amir-jayhun-crossing.md}
 ---
-## موجز
-يروي البلاذري عن أبي عبيدة خبر [[person/abd-allah-ibn-amir|ابن عامر]] وما وراء النهر، وإحرامه شكراً لله. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلذوري من أبو عبيدة رواية [[person/abd-allah-ibn-amir|ابن أمير]] والأراضي خلف النهر، ووضعه على حالة الإحرام شكرا لله. {cite:futuh-buldan-maarif-1407}
 
-## الخبر
-فتح ابن عامر ما دون النهر. فلما بلغ ما وراءه خبره طلبوا إليه أن يصالحهم ففعل. ويقال إنه عبر النهر حتى أتى موضعاً، وقيل بل أتوه فصالحوه. وبعث من قبض ما صولحوا عليه، فأتته الدواب والوصائف والحرير والثياب. {cite:futuh-buldan-maarif-1407}
+## الحساب
+استولى ابن أمير على الأراضي على هذا الجانب من النهر. وعندما وصلت أخبار عنه إلى الأراضي الخلفية، طلبوا منه أن يصلح معهم، ففعل. ويقال إنه عبر النهر حتى وصل إلى مكان ما؛ ويقال أيضا إنهم جاؤوا إليه فعقد السلام. أرسل رجالا لجمع ما تم الاتفاق عليه، فجاءت إليه الحيوانات والعبدة والحرير والملابس. {cite:futuh-buldan-maarif-1407}
 
-## الإحرام
-ثم أحرم شكراً لله، واعتمر، وقدم على عثمان. {cite:futuh-buldan-maarif-1407}
+## الإهرام
+ثم ارتدى الإهرام شكرا لله، وأدى العمرة، وجاء إلى عثمان. {cite:futuh-buldan-maarif-1407}
 
-ويلاحظ البلاذري أن غير أبي عبيدة لم يذكر عبوره النهر ولا مصالحته أهل الجانب الشرقي. {cite:futuh-buldan-maarif-1407}
+يشير البلذوري إلى أنه باستثناء أبو عبيدة، لم يذكر أحد عبوره النهر أو مصالحته مع أهل الضفة البعيدة. {cite:futuh-buldan-maarif-1407}

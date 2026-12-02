@@ -2,11 +2,12 @@
 id: exhibit/pathway-g11-chw3m-crusades-muslim-side
 lang: ur
 source_lang: ar
-translators: ["Claude Fable 5.1 (claude-fable-5-1), draft translation from the Arabic"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/exhibit/pathway-g11-chw3m-crusades-muslim-side.md}
 ---
 
-## خلاصہ
-CHW3M کا ایک راستہ جو صلیبی جنگوں کی دو صدیاں مسلم مؤرخین کے قلم سے بیان کرتا ہے: 1099 میں یروشلم کا زوال، زنگی اور نور الدین، صلاح الدین، حطین اور 1187 میں یروشلم میں داخلہ، ایوبی اور مملوک صلیبی ریاستوں کے خاتمے تک۔
+## جائزہ
+CHW3M کا سفر دو متقاطع صدیوں کو بیان کرتا ہے جیسا کہ مسلم مورخین نے لکھا ہے: یروشلم کا زوال، 1099 میں زنگی اور نور الدین، صلاح الدین، حطین اور 1187 میں یروشلم میں داخلہ، ایوبی اور مملوک صلیبی ریاستوں کے اختتام تک۔
 
 ## استاد کے لیے
-پچھتر منٹ۔ بہتر ہے کہ صلیبی جنگوں کے کسی یورپی بیان کے بعد پڑھایا جائے تا کہ طلبہ موازنے پر کام کریں۔ میوزیم میں جنگوں کا بیان ماخذ کے مطابق ہے اور سنسنی سے گریز کرتا ہے؛ میوزیم کی آواز میں «دشمن» نہیں کہا جاتا۔
+پچھتر منٹ۔ بہتر ہے کہ صلیبی جنگوں کی یورپی کہانی کے بعد پڑھایا جائے تاکہ طلباء موازنہ کر سکیں۔ میوزیم کی جنگوں کی تفصیلات ذرائع کی پیروی کرتی ہیں اور سنسنی سے گریز کرتی ہیں؛ میوزیم کی آواز کبھی "دشمن" نہیں کہتی۔

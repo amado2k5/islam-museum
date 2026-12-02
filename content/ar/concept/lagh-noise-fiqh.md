@@ -1,12 +1,13 @@
 ---
 id: concept/lagh-noise-fiqh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/lagh-noise-fiqh.md}
 ---
 ## موجز
-اللغط بسكون الغين وفتحها الأصوات المبهمة المختلطة والجلبة التي لا تُفهم؛ واللغو ما لا معنى له ولا تترتب عليه آثار، والفرق أن اللغط يُقصد معناه واللغو قد لا يُقصد {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}.
+لاغ، في المعجم، هو ضوضاء مختلطة ومشوشة، ضجيج لا يمكن فهمه؛ لاغو هو كلام بلا معنى أو تأثير. الفرق هو أن لاغ له معنى مقصود، بينما لاغو قد لا يكون له معنى مقصود {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}.
 
 ## الحكم
-ذهب جمهور الفقهاء إلى استحباب خفض الصوت، ويكره اللغط في ثلاثة مواضع: عند السير في الجنازة، وفي القتال، وعند الذكر سواء بالقراءة أو الذكر أو التهليل أو الصلاة على النبي، لأثر قيس بن عباد {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}. واستثنى الجمهور التلبية في الحج، فيستحب فيها رفع الصوت، لحديث جبريل: مر أصحابك أن يرفعوا أصواتهم بالتلبية، وخاصة عند تغير الأحوال كالركوب والنزول {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13647}.
+ينصح معظم الفقهاء بخفض الصوت، وحمل الضوضاء غير المحبوبة في ثلاثة أماكن: أثناء الجنازة، وفي الحرب، وأثناء الذكرى، سواء بالتلاوة أو الدعاء أو التهليل أو بركة النبي، بناء على تقرير قيس بن عباد {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}. يستثني الغالبية طلبة الحج، حيث ينصح رفع الصوت، في حديث جبرائيل الذي يأمر صحابة النبي برفع أصواتهم في التلبية، خاصة عندما تتغير الحالة، مثل الصعود أو النزول أو الصعود {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13647}.
 

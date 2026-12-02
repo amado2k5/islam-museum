@@ -1,9 +1,12 @@
 ---
 id: event/battle-dinawar-526
 lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/battle-dinawar-526.md}
 ---
 ## موجز
-في سنة ست وعشرين وخمسمائة كانت الوقعة بناحية الدينور بين السلطان سنجر وبين ابني أخيه سلجوق شاه ومسعود {cite:shadharat-dhahab p. 558}.
+في عام 526 ه، وقعت معركة بالقرب من ديناوار بين السلطان سنجر وابن أخيه سليمان شاه ومسعود {cite:shadharat-dhahab p. 558}.
 
-## الوقعة وعواقبها
-قال ابن الجوزي كان مع سنجر مائة وسبعون ألفاً ومع مسعود ثلاثون ألفاً وبلغت القتلى أربعين ألفاً وقُتلوا قتلة جاهلية على الملك لا على الدين، وقتل ترجي أتابك سلجوق؛ وفرّ مسعود حتى دخل بين يدي سنجر فعفا عنه وأعاده إلى كنفه، وقرّر سلطنة بغداد لطغرل بك ورجع إلى خراسان {cite:shadharat-dhahab p. 558-559}.
+## المعركة وعواقبها
+قال ابن الجوزي إن السنجار كان لديه 170,000 رجل ومسعود 30,000. قتل حوالي 40,000، وماتوا على طريقة ما قبل الإسلام، يقاتلون من أجل السلطة بدلا من الدين. قتل طغرل عتابك سلجوق. هرب مسعود وقدم نفسه أمام سنجر، الذي سامحه وأعاده إلى حمايته. ثم ثبت سنجار سلطنة بغداد على طغرل بغ وعاد إلى خراسان {cite:shadharat-dhahab p. 558-559}.

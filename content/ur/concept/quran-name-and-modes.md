@@ -2,10 +2,11 @@
 id: concept/quran-name-and-modes
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/quran-name-and-modes.md}
 ---
 ## خلاصہ
-محمد متولی الشعراوی بیان کرتے ہیں کہ «قرآن» مصدر ہے قرأ سے، تو نام تلاوت پر دلالت کرتا ہے، اور اللہ نے اسے «کتاب» کہا تو یہ لکھے جانے پر دلالت کرتا ہے۔ اس طرح قرآن کے دو طریقے ہیں: سینوں میں محفوظ رکھا جانا اور سطروں میں درج کیا جانا۔ {cite:tafsir-sharawi-khawatir-scan p.14}
+محمد متولی الشعراوی بتاتے ہیں کہ "قرآن" ایک زبانی نام ہے جو تلاوت کی جڑ سے ماخوذ ہے، اس لیے یہ نام تلاوت کے لیے استعمال ہوتا ہے، جبکہ اللہ اسے کتاب کہتا ہے جو تحریر کی طرف اشارہ کرتا ہے۔ لہٰذا، قرآن کے حفظ اور تلاوت کے دو طریقے ہیں: اسے دل میں حفظ کیا جاتا ہے اور سطروں میں درج کیا جاتا ہے۔ {cite:tafsir-sharawi-khawatir-scan p.14}
 
-## مصنف کی رائے
-یہ لغوی فرق شعراوی کا ہے اور یہاں ان ہی کی طرف منسوب ہے۔ انہوں نے اس سے کوئی فقہی حکم نہیں نکالا، اور اسے ابھی علوم القرآن کی دوسری کتابوں کی لغوی آراء سے موازنہ نہیں کیا گیا۔
+## مصنف کا جائزہ
+یہ لسانی امتیاز شعاری امتیاز ہے، جس سے یہاں منسوب کیا گیا ہے۔ اس سے کوئی قانونی فیصلہ اخذ نہیں کیا گیا، اور نہ ہی ابھی تک اسے قرآنی علوم کے دیگر کاموں کے لغوی طریقوں سے موازنہ کیا گیا ہے۔

@@ -1,15 +1,16 @@
 ---
 id: event/passerby-between-prayer-is-shaytan
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/passerby-between-prayer-is-shaytan.md}
 ---
 
 ## القصة
-يرويه مالك عن زيد بن أسلم عن عبد الرحمن بن أبي سعيد الخدري عن أبيه: أمر النبي المصلي ألا يدع أحداً يمر بين يديه وأن يدفعه ما استطاع، فإن أبى فليقاتله فإنما هو شيطان {cite:muwatta-maruf-1997} [[passage/muwatta-1-421|الموطأ 421]].
+يروي مالك من زيد بن أسلم عن عبد الرحمن بن أبي سعيد الخدري عن والده: النبي أمر المصلي ألا يمر أحد بين يديه ويدفعه بعيدا قدر استطاعته؛ وإن رفض، فليقاتل معه فهو مجرد شيطان {cite:muwatta-maruf-1997} [[passage/muwatta-1-421|موواتا 421]].
 
 ## المعنى
-في هذا الأثر أن من يمر بين يدي المصلي معصية تشبه فعل الشيطان في قطع الصلاة، وقد شدد النبي في النهي عنه {cite:muwatta-maruf-1997}.
+في هذا التقرير، من يمر أمام المصلي يرتكب فعلا يشبه قطع الشيطان للصلاة، وكان النبي صارما في حرمه {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-من آداب الصلاة في الموطأ؛ يعرضه متصفح الشياطين والجن في قسم الشياطين {cite:muwatta-maruf-1997}.
+من آداب الصلاة في موواتا؛ يظهر متصفح الجن والشياطين ذلك في قسم الشياطين {cite:muwatta-maruf-1997}.

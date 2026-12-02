@@ -2,13 +2,13 @@
 id: event/luqa-nastura
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/luqa-nastura.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/luqa-nastura.md}
 ---
-## Özet
-El-Mes'udi, Peygamber'in hizmetkârı Maysarah ile Khadice ile ticaret için Levant'a gittiğini belirtir. Rahip, manastırından, bir bulutun gölgesinde ona bakarak, 'Bu bir peygamber ve peygamberlerin sonuncusudur.' dedi. {cite:muruj-al-dhahab p. 569-570}
+## Genel Bakış
+El-Mes'udi'ye göre, Peygamber, hizmetkârı Maysara ile birlikte Hadica'nın ticari işleri için Suriye'ye gitmiştir. Keşiş Nestor, onu inzivasından izlerken, bir bulut onu güneşten korurken onu bir peygamber ve peygamberlerin sonuncusu olarak tanımlamıştır. {cite:muruj-al-dhahab p. 569-570}
 
-## Zamanlama
-El-Mes'udi, Kabe'nin inşasından önceki dönemi dördüncü Fajjar'dan dört yıl, dokuz ay ve altı gün olarak kaydeder. {cite:muruj-al-dhahab p. 569-570}
+## Zaman Çizelgesi
+Al-Mas'udi bu olayı Fecr Savaşı'ndan dört yıl, dokuz ay ve altı gün sonra, Kabe'nin inşasından önce yaşatıyor. {cite:muruj-al-dhahab p. 569-570}
 
-Bu haber Al-Mas'udi tarafından aktarıldı ve müze, onun aktardığı şekilde sergileniyor ve ek bir kaynağa ihtiyaç duyuyor.
+Bu, Al-Masoudi tarafından aktarılan bir hikayedir. Müze, hikayeyi anlatıldığı gibi sunar, ancak ek bir kaynağa ihtiyaç duyar.

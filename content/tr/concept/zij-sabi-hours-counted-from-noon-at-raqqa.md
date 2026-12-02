@@ -2,11 +2,11 @@
 id: concept/zij-sabi-hours-counted-from-noon-at-raqqa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-hours-counted-from-noon-at-raqqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-hours-counted-from-noon-at-raqqa.md}
 ---
 ## Özet
-Öğle vaktinden sonraki günün ilk saatidir, yani gün batımında saat altı, geceye geçtiğinde saat on iki, ardından gün doğumundan öğlene kadar olan saatler yarından itibaren sayılır. {cite:zij-sabi-nallino-byblion p.108}.
+İlk saat öğleden başlıyor, bu bugün başlıyor; gün batımında altı, akşam on iki; sonra gün doğumundan bir sonraki öğlene kadar geri sayım başlar. {cite:zij-sabi-nallino-byblion p.108}.
 
-## Zamansal ve orta çalışma saatleri
-Gün saatleri, yani gün uzunluğuyla değişen saatler, orta saatlere dönüştürüldüğünde, tüm gündüz saatleri gündüz saatlerinin saatleriyle, gecenin saatleri ise gece saatlerinin saatleriyle çarpılır, ardından bölümde bahsedilen yöntem alt bölümlere ayrılır. {cite:zij-sabi-nallino-byblion p.108}.
+## Mevsimlik ve eşit çalışma saatleri
+Günün uzunluğuna göre değişen mevsimsel saatleri eşit saatlere dönüştürmek için, günün her saati günün bir saati, gecenin her saati ise gece saati ile çarpılır ve sınıflandırma yöntemi uygulanır. {cite:zij-sabi-nallino-byblion p.108}.

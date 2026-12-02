@@ -1,12 +1,13 @@
 ---
-id: "event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah"
+id: event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah.md}
 ---
 
-## موجز
-تبايع خولان أحمد بن يحيى، ثم يهزم عسكره أمام حسان بن عثمان في جمادى الآخرة سنة 322هـ.
+## نظرة عامة
+تعهد خولان لأحمد بن يحيى، وهزم جيشه على يد حسن بن عثمان في جمعة الثانية 322 ه.
 
 ## تفصيل
-وأتى جماعة من خولان إلى أحمد بن يحيى، فسألوه القيام، فبايعوه وحلفوا له، ووصلت كتب من همدان والأحلاف بنجران يستدعونه، فنهض إليهم يوم الأربعاء لثلاث عشرة ليلة خلت من جمادى الأولى سنة 322هـ، فصار إلى الأحلاف، ونزل براحة، واعتل علة شديدة. ووقع بينه وبين حسان حرب يوم الخميس لخمس مضت من جمادى الآخرة، وكان عسكره لا قائد فيه، فافترق الناس، وانهزموا، وقتل الحسن بن الهادي إلى الحق وجماعة من الناس.
+جاء مجموعة من خولان لم يأتوا إليه إلى أحمد بن يحيى، وطلبوا منه النهوض، وتعهدوا له ويقسمون. تنادي رسائل من حمدان ومن الأحلاف في نجران، وفي يوم الأربعاء، بعد ثلاثة عشر ليلة من جمادة الأولى 322 ه، انطلق، ووصل إلى الأحلف، وخيمه في رحا، وأصيب بمرض خطير. في يوم الخميس، بعد خمس ليال من جمادة الثانية، دارت معركة بينه وبين حسن. لا يوجد لجيشه قائد، وتفرق الرجال وهزموا، وقتل الحسن بن الهادي إلا الحق مع عدد من الآخرين، كما يذكر الكتاب.

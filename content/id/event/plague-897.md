@@ -2,13 +2,13 @@
 id: event/plague-897
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/plague-897.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/plague-897.md}
 ---
 ## Ringkasan
-Dalam peristiwa tahun 897 H, Ibn al-Imad mencatat dalam 'Shadharat al-Dhahab' sebuah wabah umum yang digambarkan sebagai sesuatu yang aneh dan belum pernah terjadi. {cite:shadharat-dhahab p. 368}
+Di antara peristiwa tahun 897 M, Ibn al-Imad melaporkan dalam *Shadhara al-Dhahab* tentang wabah pes yang meluas, yang ia gambarkan sebagai hal yang tidak biasa dan belum pernah terdengar sebelumnya. {cite:shadharat-dhahab p. 368}
 
-## Apa yang dikatakan sumber
-Penulis melaporkan bahwa dikatakan bahwa seperempat manusia di bumi meninggal dalam wabah itu. Ini adalah perkiraan yang dikaitkan dengan mereka yang memegangnya, dan kata benda verbalnya berbentuk 'telah diucapkan.' {cite:shadharat-dhahab p. 368}
+## Apa yang disebutkan oleh sumber
+Penulis menyebutkan bahwa dikatakan bahwa seperempat populasi dunia meninggal selama epidemi ini. Ini adalah perkiraan yang dikaitkan dengan mereka yang mengklaimnya; sumber menyampaikan klaim ini dengan frasa "Telah dikatakan." {cite:shadharat-dhahab p. 368}
 
-Nomor tersebut membutuhkan sumber tambahan untuk mendukung atau membatasinya.
+Formulir ini memerlukan sumber tambahan untuk mengonfirmasi atau memperumitnya.

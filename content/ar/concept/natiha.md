@@ -1,13 +1,14 @@
 ---
 id: concept/natiha
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/natiha.md}
 ---
 ## موجز
-النطيحة من نطحه غيره بقرنه فمات، وتشترك مع المنخنقة والموقوذة والمتردية في أنها ميتة بغير ذكاة، وكل نطيحة ميتة ولا عكس. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
+ناتيها حيوان يتجسد حتى الموت بقرون الآخرين. يشارك مع الحيوانات المخنوقة والمضروبة والساقطة حالة جثة ميتة قانونية غير مذبوحة، وكل حيوان ممزق هو جيف لكنه ليس العكس. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
 
-## الحكم الإجمالي
-النطيحة ميتة نجسة يحرم أكلها بنص سورة المائدة، ويستثنى ما أدرك وفيه حياة مستقرة وذكي ذكاة شرعية، والذكاة الشرعية قطع الحلقوم والمريء بمحدد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
-والتفصيل في مصطلح ميتة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+## القرار
+الحيوان المجروح هو جيف نجس ومحظور للأكل حسب آيات سورة المعادة. الاستثناء هو الحيوان ذو حياة راسخة ويذبح قانونيا بقطع القصبة الهوائية وذبحها بأداة حادة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+يتم معالجة الجيف بالكامل تحت إدخاله الخاص. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
 

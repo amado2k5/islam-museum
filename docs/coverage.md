@@ -235,10 +235,10 @@ Average sources per entity: **1.39** · Women share of persons with a recorded g
 | en | 36497 |
 | ar | 36497 |
 | ur | 36497 |
-| fr | 36466 |
-| es | 36467 |
-| tr | 36455 |
-| id | 36455 |
+| fr | 36467 |
+| es | 36468 |
+| tr | 36456 |
+| id | 36456 |
 
 ### Themes with no entries yet (4 of 132)
 

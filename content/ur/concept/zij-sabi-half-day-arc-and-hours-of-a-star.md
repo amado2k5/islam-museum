@@ -2,10 +2,11 @@
 id: concept/zij-sabi-half-day-arc-and-hours-of-a-star
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-half-day-arc-and-hours-of-a-star.md}
 ---
 ## خلاصہ
-اختلاف معلوم ہو جائے تو اگر ستارے کا معدل النہار سے بعد شمالی ہو تو اسے نوے درجے میں جمع کیا جاتا ہے اور جنوبی ہو تو نوے میں سے گھٹایا جاتا ہے؛ حاصل ستارے کی نصف قوسِ نہار ہے۔ اس نصف کا چھٹا حصہ زمین کے اوپر اس کے ساعات کے ازمان ہیں۔ {cite:zij-sabi-nallino-byblion p.53}۔
+جب فرق معلوم ہو جائے، تو اگر ستارے کا خط استوا سے فاصلہ شمال ہو تو اسے نوے ڈگری اور اگر وہ جنوب میں ہو تو نوے ڈگری شامل کر دیا جاتا ہے؛ نتیجہ ستارے کے دن کے قوس کا آدھا حصہ بنتا ہے۔ اس آدھے کا چھٹا حصہ زمین کے اوپر گھڑی کے اوقات ہے۔ {cite:zij-sabi-nallino-byblion p.53}.
 
-## محفوظ رکھنا اور چھٹا لینا
-متن نصف قوسِ نہار کو محفوظ رکھنے کو کہتا ہے کیونکہ آئندہ ابواب سب اسی کی طرف لوٹتے ہیں، پھر اس کا چھٹا حصہ لے کر اسے ایک ساعت کا زمانہ قرار دیتا ہے۔ یوں ستارے کی ساعاتِ نہاریہ سورج کی طرح چھ ہیں، جو دن کو بارہ زمانی ساعتوں میں بانٹنے کی پہلی تقسیم کے مطابق ہے۔ {cite:zij-sabi-nallino-byblion p.53}۔
+## رکھ لو، پھر چھٹا حصہ لے لو
+متن قاری کو بتاتا ہے کہ آدھے دن کا آرک برقرار رکھے کیونکہ بعد کے موسم اس پر واپس آتے ہیں، پھر اس کا بلاک زمین سے ایک گھنٹہ اوپر لے لیتے ہیں۔ لہٰذا، ستارے کے چوٹی کے دونوں طرف چھ گھنٹے ہوتے ہیں، سورج کی طرح، جو دن کی پچھلی تقسیم کو بارہ موسمی گھنٹوں میں تقسیم کرتے ہیں۔ {cite:zij-sabi-nallino-byblion p.53}.

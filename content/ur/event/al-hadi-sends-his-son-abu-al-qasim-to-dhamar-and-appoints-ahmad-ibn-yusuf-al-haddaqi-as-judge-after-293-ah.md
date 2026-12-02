@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-sends-his-son-abu-al-qasim-to-dhamar-and-appoints-ahmad-ibn-yusuf-al-haddaqi-as-judge-after-293-ah"
+id: event/al-hadi-sends-his-son-abu-al-qasim-to-dhamar-and-appoints-ahmad-ibn-yusuf-al-haddaqi-as-judge-after-293-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-hadi-sends-his-son-abu-al-qasim-to-dhamar-and-appoints-ahmad-ibn-yusuf-al-haddaqi-as-judge-after-293-ah.md}
 ---
 
-## خلاصہ
-ہادی اپنے بیٹے ابو القاسم کو ذمار بھیجتا ہے اور احمد بن یوسف الحداقی کو قاضی مقرر کرتا ہے۔ محمد بن یحیی اس علاقے میں قرامطہ سے لڑتا ہے، پھر قرامطہ کے ذمار کی طرف بڑھنے پر اپنے والد کے پاس صنعاء آ جاتا ہے۔
+## جائزہ
+الہادی اپنے بیٹے ابو القاسم کو ذمار بھیجتا ہے اور احمد ابن یوسف الحققی کو جج مقرر کرتا ہے۔ محمد ابن یحییٰ اس علاقے میں قرماطیوں سے لڑتا ہے، پھر جب وہ ذمار کی طرف بڑھتے ہیں تو وہ اپنے والد کے ساتھ صنعاء میں شامل ہو جاتا ہے۔
 
 ## تفصیل
-ہادی الی الحق نے اپنے بیٹے ابو القاسم کو ذمار بھیجا اور احمد بن یوسف الحداقی کو وہاں قاضی مقرر کیا۔ محمد بن یحییٰ اس علاقے میں قرامطہ سے لڑ رہا تھا۔ قرامطہ کی طاقت بڑھ گئی، عیسیٰ الیافعی نے ان کی مدد کی، اور وہ ذمار کی طرف بڑھے۔ محمد بن یحییٰ نکلا اور صنعاء میں اپنے والد ہادی کے پاس جا پہنچا۔
+الہادی نے اپنے بیٹے ابو القاسم کو ذمار بھیجا اور احمد ابن یوسف الحضقی کو وہاں جج مقرر کیا۔ محمد ابن یحییٰ اس علاقے میں قرماطیوں سے لڑ رہے تھے۔ قرمتی مضبوط ہو گئے، اور عیسیٰ الیافی نے ان کی مدد کی، تو وہ ذمار کی طرف روانہ ہوئے۔ محمد ابن یحییٰ اپنے والد الہادی کے ساتھ صنعا گئے۔

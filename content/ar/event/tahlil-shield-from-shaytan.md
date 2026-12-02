@@ -1,15 +1,16 @@
 ---
 id: event/tahlil-shield-from-shaytan
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tahlil-shield-from-shaytan.md}
 ---
 
 ## القصة
-يروي الموطأ عن أبي هريرة أن النبي أخبر أن من قال في يوم مئة مرة: لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، كانت له حرزا من الشيطان يومه ذلك حتى يمسي، ولم يأت أحد بأفضل مما جاء به إلا أحد عمل أكثر من ذلك {cite:muwatta-maruf-1997} [[passage/muwatta-1-560|الموطأ 560]].
+يروي المواطة عن أبي هريرة أن النبي قال إن من قال مئة مرة في اليوم "لا إله إلا الله وحده بدون شريك، فله الملكوت والسبحان له وقادر على كل شيء" — يصبح له حصنا ضد الشيطان في ذلك اليوم حتى المساء؛ لم يجلب له ما هو أفضل إلا من فعل أكثر {cite:muwatta-maruf-1997} [[passage/muwatta-1-560|موواتا 560]].
 
 ## المعنى
-في هذا الحديث أن الذكر يحصن صاحبه من الشيطان؛ فالتهليل المتكرر حرز يومي يحجب وساوسه {cite:muwatta-maruf-1997}.
+في هذا الحديث يقوي الذكرى صاحبه ضد الشيطان؛ أما التهليل المتكرر فهو حصن يومي يحجب همسه {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-من نصوص الحصن ضد الشياطين في السنن؛ يعرضه المتصفح في قسم الشياطين {cite:muwatta-maruf-1997}.
+من بين نصوص التحصين ضد الشياطين في السنة؛ يظهر هذا المتصفح ذلك في قسم الشياطين {cite:muwatta-maruf-1997}.

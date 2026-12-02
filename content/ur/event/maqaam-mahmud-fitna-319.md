@@ -2,16 +2,16 @@
 id: event/maqaam-mahmud-fitna-319
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/maqaam-mahmud-fitna-319.md}
 ---
+## جائزہ
+319 ہجری میں، بغداد میں آیت "کرائے کا اسٹیشن" کی تشریح پر بحث چھڑ گئی، جو ہے [[passage/quran-17-79|الاسراء 79]]. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-## خلاصہ
-سنہ 319ھ میں بغداد میں ایک قرآنی آیت کی تفسیر پر فتنہ اٹھا، جو [[passage/quran-17-79|الاسراء 79]] میں ہے۔ {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## تنازعہ
+السیوطی نے اپنی کتاب "تاریخ خلیفے" میں ذکر کیا کہ حنبلی نے اس بات کی تصدیق کی کہ اس کا ارادہ تھا کہ خدا نے اسے اپنے تخت پر بٹھایا، جبکہ دوسروں نے کہا کہ یہ شفاعت تھی۔ {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-## اختلاف
-سیوطی اپنی کتاب «تاریخ الخلفاء» میں بیان کرتے ہیں کہ حنابلہ کہتے تھے کہ اس کا مطلب یہ ہے کہ اللہ اسے اپنے عرش پر بٹھائے گا، جب کہ دوسروں نے کہا کہ اس سے مراد شفاعت ہے۔ {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## نتائج
+لڑائی جاری رہی یہاں تک کہ جھڑپوں میں بدل گئی، اور السیوٹی کا دعویٰ ہے کہ وہاں بڑی تعداد میں لوگ اپنی جانیں گنوا بیٹھے ہیں۔ {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-## نتیجہ
-جھگڑا بڑھتا گیا یہاں تک کہ لوگ آپس میں لڑ پڑے، اور سیوطی ذکر کرتے ہیں کہ اس میں بہت سے لوگ قتل ہوئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 593}
-
-ہر فریق کے تفصیلی دلائل: اس کے لیے مزید ماخذ کی ضرورت ہے۔
+ہر فریق کے تفصیلی دلائل کے لیے اضافی ذرائع درکار ہیں۔

@@ -1,23 +1,25 @@
 ---
 id: concept/tahlab
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/tahlab.md}
 ---
 
 ## الماهية
-معروف، والنهري مائي أرضي، والبحري أشد قبضاً. وأما طحلب الصخر، وهو حرار الصخر، فقد ذكرناه. {cite:canon-ibn-sina-print-v1 p.501}
+معروف. شكل النهر مائي وبري؛ الجزء البحري أكثر قابضية. أما الطحالب الصخرية، التي تسمى حرار الصخر، فقد تم وصفها أعلاه. {cite:canon-ibn-sina-print-v1 p.501}
 
 ## الطبع
 بارد. {cite:canon-ibn-sina-print-v1 p.501}
 
 ## الخواص
-حابس للدم في كل موضع طلاء، والبحري أشد. {cite:canon-ibn-sina-print-v1 p.501}
+يوقف الدم في كل مكان يستخدم فيه؛ البحرية أقوى. {cite:canon-ibn-sina-print-v1 p.501}
 
-## الأورام والبثور
-يجعل على الأورام الحارة والحمرة. {cite:canon-ibn-sina-print-v1 p.501}
+## تورم واحمرار
+يطبق على النتوءات الساخنة والاحمرار. {cite:canon-ibn-sina-print-v1 p.501}
 
 ## آلات المفاصل
-وعلى النقرس الحار وأوجاع المفاصل الحارة، وإذا أغلي بالزيت العتيق لين العصب. {cite:canon-ibn-sina-print-v1 p.501}
+يساعد في مكافحة النقرس الساخن وألم المفاصل الساخن؛ وعند غليه في زيت قديم، يلين الأوتار. {cite:canon-ibn-sina-print-v1 p.501}
 
 ## أعضاء النفض
-يضمد به قيلة الأمعاء فيضمرها. {cite:canon-ibn-sina-print-v1 p.501}
+يطبق ككمادة على تمزق الأمعاء لتضييقه. {cite:canon-ibn-sina-print-v1 p.501}

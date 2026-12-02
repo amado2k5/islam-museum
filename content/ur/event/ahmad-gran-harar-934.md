@@ -2,15 +2,16 @@
 id: event/ahmad-gran-harar-934
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ahmad-gran-harar-934.md}
 ---
-## خلاصہ
-«شذرات الذہب» ذکر کرتی ہے کہ سنہ 934ھ میں امام احمد، جن کا لقب «الجراد» تھا، نے حبشہ کے شہر ہرر کو فتح کیا۔ {cite:shadharat-dhahab p. 617}
+## جائزہ
+"شدرۃ الذهب" میں ذکر ہے کہ 934 ہجری میں امام احمد، جنہیں ٹڈی دل کہا جاتا ہے، نے حبشہ کے شہر حرار پر قبضہ کر لیا۔ {cite:shadharat-dhahab p. 617}
 
 ## فتح
-ہرر کے سلطان اس کے مقابلے سے کمزور پڑ گئے، اور امام احمد کا معاملہ بڑھتا گیا۔ انہوں نے حبشہ کے بہت سے علاقے فتح کیے، اور جہاد اور غزوات پر ہمیشگی کی۔ {cite:shadharat-dhahab p. 617}
+حرار کی طاقت کمزور ہو گئی اور وہ اس کا مقابلہ نہ کر سکا، اور امام احمد کی پوزیشن بڑھتی گئی۔ اس نے کئی ایتھوپیا کے علاقوں پر حملہ کیا اور جہاد اور حملے جاری رکھے۔ {cite:shadharat-dhahab p. 617}
 
-مؤلف مزید ذکر کرتے ہیں کہ کہا گیا ہے کہ ان کی فتوحات صحابہ کی فتوحات کے سوا کسی سے مشابہ نہیں، یہ وصف «الشذرات» کی طرف منسوب ہے، میوزیم کی طرف نہیں۔ {cite:shadharat-dhahab p. 617}
+مصنف مزید کہتا ہے کہ کہا جاتا ہے کہ اس کی فتوحات صرف کمپینینز کی فتوحات سے ملتی جلتی تھیں۔ یہ وضاحت "شادارارت" کو منسوب کی جاتی ہے، نہ کہ میوزیم کو۔ {cite:shadharat-dhahab p. 617}
 
-## ملاحظات
-عیسوی تاریخ سنہ 934ھ سے اخذ کی گئی ہے، اور اس کے لیے مزید ماخذ درکار ہے۔
+## نوٹس
+گریگورین تاریخ سال 934 ہجری سے ماخوذ ہے اور اس کے لیے ایک اضافی ماخذ درکار ہے۔

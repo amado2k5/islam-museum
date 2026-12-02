@@ -1,11 +1,12 @@
 ---
 id: event/ulu-cami-bursa-1396
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/ulu-cami-bursa-1396.md}
 ---
-## موجز
-بنى بايزيد الأول الجامع الكبير ⁦(أولو جامع)⁩ ببورصة في الأعوام 1396-1399م، وموّله بغنائم نصره في معركة نيقوبوليس في 24 سبتمبر 1396م. {cite:freely-ottoman-architecture-2011 p. 42}
+## نظرة عامة
+قام بايزيد الأول ببناء المسجد الكبير في بورصة ⁦(أولو جامي)⁩ بين عامي 1396 و1399 ميلادي، بفضل الموارد التي حصل عليها من غنائم انتصاره على الجيش الصليبي في نيكوبوليس في 24 سبتمبر 1396. {cite:freely-ottoman-architecture-2011 p. 42}
 
-## أعظم جوامع الأناضول
-يعدّه فريلي أعظم الجوامع الكبرى التي شُيّدت في الأناضول في القرنين اللذين سبقا فتح القسطنطينية سنة 1453م؛ يقسم اثنا عشر دعامة عظيمة داخله الفسيح إلى عشرين قبة، ومئذنتاه تركبان من ركنيه الشماليين، أولاهما بكتابة تذكر بايزيد الأول. {cite:freely-ottoman-architecture-2011 p. 42}
+## أكبر مسجد في الأناضول
+يعتبره البعض أكبر جميع المساجد الكبرى التي بنيت في الأناضول خلال القرنين السابقين لفتح القسطنطينية عام 1453؛ تقسم اثنا عشر عمودا ضخما داخله الواسع إلى عشرين خليجا تعلوها قباب، وترتفع مئذنتاهما من الزوايا الشمالية، الأولى تحمل نقشا يذكر اسم بايزيد الأول. {cite:freely-ottoman-architecture-2011 p. 42}

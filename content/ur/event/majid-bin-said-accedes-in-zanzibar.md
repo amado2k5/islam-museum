@@ -2,10 +2,11 @@
 id: event/majid-bin-said-accedes-in-zanzibar
 lang: ur
 source_lang: ar
-translators: ["Cursor (Grok 4.7)"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/majid-bin-said-accedes-in-zanzibar.md}
 ---
 ## خلاصہ
-[[person/majid-bin-said|ماجد بن سعید]] 19 اکتوبر 1856ء کو اپنے والد [[person/said-bin-sultan|سعید بن سلطان]] کی وفات پر زنجبار کو دارالحکومت بنانے والی عمانی سلطنت کے سلطان بنے۔ {cite:wikipedia-majid-bin-said-en}
+[[person/majid-bin-said|مجید بن سعید]] عمانی سلطنت کے سلطان اس کا دارالحکومت بن گئے [[place/zanzibar|زنجبار]], جب اس کے والد [[person/said-bin-sultan|سعید بن سلطان]] وہ 19 اکتوبر 1856 کو وفات پا گئے۔ {cite:wikipedia-majid-bin-said-en}
 
-## متنازع جانشینی
-ماجد اس سے پہلے زنجبار میں والد کے نائب تھے۔ سعید اسی دن سمندر میں وفات پا گئے، اور انگریزی مضمون تدفین مکوسورانی قبرستان، زنجبار میں درج کرتا ہے۔ {cite:wikipedia-said-bin-sultan-en} {cite:britannica-said-ibn-sultan} جانشینی متنازع تھی: بڑے بھائی ثوینی نے مسقط و عمان سنبھالے اور پوری مملکت کا دعویٰ کیا۔ {cite:wikipedia-majid-bin-said-en} برٹانیکا کہتی ہے کہ سعید کی وصیت نے مملکت ماجد ⁦(زنجبار)⁩ اور ثوینی ⁦(مسقط و عمان)⁩ کے درمیان تقسیم کر دی۔ {cite:britannica-said-ibn-sultan}
+## متنازعہ خلافت
+مجید پہلے ہی زنجبار میں اپنے والد کے نائب کے عہدے پر فائز تھا۔ سعید اس دن سمندر میں انتقال کر گئے، اور انگریزی مضمون میں ان کی تدفین زنجبار کے ماکوسورانی قبرستان میں درج ہے۔ {cite:wikipedia-said-bin-sultan-en} {cite:britannica-said-ibn-sultan} خلافت پر اختلاف ہوا: بڑے بھائی ثوینی نے مسقط اور عمان پر قبضہ کر لیا اور پوری وراثت کا دعویٰ کیا۔ {cite:wikipedia-majid-bin-said-en} برٹانیکا کہتی ہے کہ سعید کی وصیت نے زنجبار کے ماجد اور مسقط اور عمان کے ثوینی کے درمیان علاقے تقسیم کیے۔ {cite:britannica-said-ibn-sultan}

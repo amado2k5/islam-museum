@@ -1,15 +1,16 @@
 ---
 id: event/forelock-in-shaytans-hand
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/forelock-in-shaytans-hand.md}
 ---
 
 ## القصة
-يروي الموطأ عن أبي هريرة أن النبي قال: «الذي يرفع رأسه ويخفضه قبل الإمام فإنما ناصيته بيد شيطان» [[passage/muwatta-1-245|الموطأ 245]].
+يروي الموطة عن أبو هريرة أن النبي قال: "من رفع رأسه ونزله أمام الإمام - جبهته في يد الشيطان فقط" [[passage/muwatta-1-245|موواتا 245]].
 
 ## المعنى
-النبي حذّر من رفع الرأس قبل الإمام في الصلاة؛ فرفع الرأس والدنوّ منه قبل الإمام من آفات الصلاة، وجعل الشيطان قابضاً على ناصية من يفعل ذلك {cite:muwatta-maruf-1997}. وفي كتب الفقه يذكر هذا الحديث في أبواب الإمامة ورفع اليدين {cite:muwatta-maruf-1997}.
+حذر النبي من رفع الرأس أمام الإمام في الصلاة؛ فرفع الرأس والميل نحو الإمام أمامه من عيوب الصلاة، وجعل الشيطان حامل جبهة من يفعل ذلك {cite:muwatta-maruf-1997}. تذكر كتب الفقه هذا الحديث في فصول الإمامة ورفع الأيدي {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-هذا الحديث من نصوص التحذير من الشيطان في الصلاة؛ ويجمعه المتصفح مع بقية أخبار مباشرة الجن والبشر {cite:muwatta-maruf-1997}.
+هذا الحديث من التحذيرات من الشيطان في الصلاة؛ يجمعه هذا الحديث مع بقية تقارير الجن والشياطين التي تتعامل مع البشر {cite:muwatta-maruf-1997}.

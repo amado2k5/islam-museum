@@ -1,14 +1,15 @@
 ---
 id: event/conquest-of-hamadhan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-hamadhan.md}
 ---
-## موجز
-عند البلاذري وجه [[person/al-mughira-ibn-shuba|المغيرة بن شعبة]] [[person/jarir-ibn-abd-allah-al-bajali|جريراً البجلي]] إلى [[place/hamadhan|همذان]] سنة 23هـ، فقاتله أهلها وأصيبت عينه بسهم، ثم فتحها على مثل صلح نهاوند. {cite:futuh-buldan-maarif-1407 p.433}
+## نظرة عامة
+يروي البلذوري أن [[person/al-mughira-ibn-shuba|المغيرة بن الشعبة]] أرسل [[person/jarir-ibn-abd-allah-al-bajali|جيرير الباجالي]] إلى [[place/hamadhan|هماذان]] في عام 23 ه. قاتله شعبه، وأصاب عينه سهم. ثم اتخذه بشروط مثل شروط نيهاواند. {cite:futuh-buldan-maarif-1407 p.433}
 
 ## التاريخ
-قال البلاذري إن ذلك كان في آخر سنة 23هـ، وقال الواقدي: فتح جرير همذان سنة 24هـ بعد ستة أشهر من وفاة عمر. {cite:futuh-buldan-maarif-1407 p.433} وروى بعضهم أن المغيرة نفسه سار إليها وجرير على مقدمته.
+يقول البلذوري إن ذلك كان في نهاية عام 23 ه. يقول الواقدي إن جرير غزا حماذان في 24 ه، بعد ستة أشهر من وفاة عمر. {cite:futuh-buldan-maarif-1407 p.433} يروي البعض أن المقره نفسه سار نحوها، وكان جارير في طليعه.
 
-## النقض والصلح
-لما ولي سعد الكوفة لعثمان ولى [[person/al-ala-ibn-wahb|العلاء بن وهب]] ماه وهمذان، فنقض أهل همذان، ثم نزلوا على حكمه. صالحهم على خراج أرضهم و[[concept/jizya|جزية]] الرؤوس ومائة ألف درهم، ثم لا يعرض لهم في مال ولا حرمة ولا ولد. {cite:futuh-buldan-maarif-1407 p.433}
+## الخرق والمعاهدة
+عندما أصبح سعد واليا للكوفة لعثمان، عين [[person/al-ala-ibn-wahb|العلاء بن وهب]] على ماه وهمدان. كسر شعب هماذان العهد، ثم نزلوا تحت حكمه. أبرم معهم صلحا من أجل خراج أرضهم، [[concept/jizya|جزية]] لكل رأس، ومئة ألف درهم، ثم لا يجوز لأحد أن يتعرض للتحرش في ممتلكاته أو قداسته أو أطفاله. {cite:futuh-buldan-maarif-1407 p.433}

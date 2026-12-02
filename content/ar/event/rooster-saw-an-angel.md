@@ -1,15 +1,16 @@
 ---
 id: event/rooster-saw-an-angel
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/rooster-saw-an-angel.md}
 ---
 
 ## القصة
-يروي البخاري في أذان الصلاة أن الديك رأى ملكاً فصاح، فذكّر ذلك النبي بأذان الصلاة {cite:sahih-al-bukhari} [[passage/bukhari-3303|البخاري 3303]].
+يذكر البخاري في الفصل المخصص للاذان أن ديكا رأى ملاكا وبدأ يصيب؛ ذكر النبي هذا الحدث في ارتباط بالاذان {cite:sahih-al-bukhari} [[passage/bukhari-3303|بخاري 3303]].
 
 ## المعنى
-في هذا الخبر أن من أعلام وقت الصلاة ما يراه الديك من الملائكة؛ وهو من أدلة أن بين مخلوقات الله ما يرى ما لا يراه الإنسان {cite:sahih-al-bukhari}.
+في هذه القصة، من بين العلامات التي تعلن ساعة الصلاة ما يراه الديك من الملائكة؛ وهذا دليل على وجود مخلوقات الله من يستطيع رؤية ما لا يستطيع الإنسان رؤيته {cite:sahih-al-bukhari}.
 
 ## ملاحظات
-من أخبار رؤية المخلوقات للملائكة؛ يعرضه المتصفح في قسم الملائكة {cite:sahih-al-bukhari}.
+من بين القصص حول إدراك المخلوقات للملائكة، يقدمها هذا الملاح في القسم المخصص للملائكة {cite:sahih-al-bukhari}.

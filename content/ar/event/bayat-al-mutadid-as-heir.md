@@ -1,16 +1,17 @@
 ---
 id: event/bayat-al-mutadid-as-heir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/bayat-al-mutadid-as-heir.md}
 ---
-## موجز
-ذكر الطبري البيعة لأبي العباس بولاية العهد، وهو الذي لُقّب بالمعتضد بالله، ويختلف تحديد السنة بين روايتين. {cite:tabari-tarikh-abu-al-fadl j.10 p.22}
+## نظرة عامة
+يذكر الطبري قسم الولاء لأبو العباس كوريث ظاهر، الذي أعطي لقب المعتدي بالله. ذكر السنة بشكل مختلف في روايتين. {cite:tabari-tarikh-abu-al-fadl j.10 p.22}
 
 ## رواية الطبري
-في أخبار سنة 278هـ ذكر الطبري البيعة لأبي العباس بولاية العهد في صفر، ولقبه بالمعتضد بالله. {cite:tabari-tarikh-abu-al-fadl j.10 p.22} وفي أخبار سنة 279هـ ذكر خلع جعفر المفوّض من العهد وتولية المعتضد في المحرم. {cite:tabari-tarikh-abu-al-fadl j.10 p.28}
+في رواية عام 278 ه، يذكر الطبري القسم لأبو العباس كوريث الظاهر في صفر، ولقبه المعتدي بالله. {cite:tabari-tarikh-abu-al-fadl j.10 p.22} في حساب عام 279 ه يذكر عزل جعفر المفواض من الخلافة وتعيين المعتدي في محرم. {cite:tabari-tarikh-abu-al-fadl j.10 p.28}
 
-## رواية السيوطي
-يروي السيوطي أن المعتمد جلس مجلساً عاماً سنة 279هـ، وأشهد فيه على نفسه أنه خلع ابنه المفوض من ولاية العهد، وبايع لأبي العباس ولقبه المعتضد. {cite:tarikh-khulafa-minhaj-1434 p.569}
+## رواية السويوتي
+يروي السيوتي أن المعتدي عقد جلسة عامة في عام 279 ه، واستدعى فيها شهودا بأنه عزل ابنه المفواض من الخلافة، وأدى القسم لأبو العباس بلقب المعتد. {cite:tarikh-khulafa-minhaj-1434 p.569}
 
-التعارض بين السنتين 278 و279 قائم في المصادر، والمتحف لا يرجّح.
+الصراع بين عامي 278 و279 موجود في المصادر، ولا يؤيد المتحف أي منهما.

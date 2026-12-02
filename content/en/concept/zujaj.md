@@ -1,18 +1,19 @@
 ---
 id: concept/zujaj
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zujaj.md}
 ---
 
 ## Nature and selection
-Temperament: hot in the first degree and dry in the second. {cite:canon-ibn-sina-print-v1 p.461}
+Temperament: hot at first degree and dry at second. {cite:canon-ibn-sina-print-v1 p.461}
 
 ## Actions
-Actions: it has astringency and fineness. {cite:canon-ibn-sina-print-v1 p.461}
+Actions: it has astringency and finesse. {cite:canon-ibn-sina-print-v1 p.461}
 
 ## Uses by organ
-Head organs: it polishes the teeth, and grows hair when smeared with lily oil and when washed with it. {cite:canon-ibn-sina-print-v1 p.461}
-Head organs: washed with it, it cleans the al-abriya (a term the book uses) and polishes the teeth. {cite:canon-ibn-sina-print-v1 p.461}
-Eye organs: it clears the eye and removes its whiteness; the burnt form is stronger. {cite:canon-ibn-sina-print-v1 p.461}
-Excretory organs: the powdered and the burnt form are very helpful for bladder stone. {cite:canon-ibn-sina-print-v1 p.461}
+Head organs: it polishes teeth and makes hair grow when removed from lily oil and when washed. {cite:canon-ibn-sina-print-v1 p.461}
+Head organs: washed with it, it cleanses al-abriya (a term used in the book) and polishes teeth. {cite:canon-ibn-sina-print-v1 p.461}
+Ocular organs: it clears the eye and eliminates its whiteness; the burnt shape is stronger. {cite:canon-ibn-sina-print-v1 p.461}
+Excretory organs: the powder form and the burnt form are very useful for bladder stones. {cite:canon-ibn-sina-print-v1 p.461}

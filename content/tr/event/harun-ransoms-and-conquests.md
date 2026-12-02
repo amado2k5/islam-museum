@@ -2,13 +2,13 @@
 id: event/harun-ransoms-and-conquests
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/harun-ransoms-and-conquests.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/harun-ransoms-and-conquests.md}
 ---
-## Özet
-Al-Suyuti, [[person/harun-al-rashid|Al-Rashid]]'in 189 Hicri'de Bizanlılara teslim olduğunu, böylece krallıklarında hiçbir Müslüman mahkumun kalmadığını belirtir. {cite:tarikh-khulafa-minhaj-1434 p.463}
+## Genel Bakış
+Al-Siuti şunu belirtti [[person/harun-al-rashid|Al-Rasheed]] Romalılar, topraklarında hiçbir Müslüman esir kalmaması için 189 Hicri'de fidye talep etti. {cite:tarikh-khulafa-minhaj-1434 p.463}
 
-## 190 yılının fetihleri
-190 Hicri'de Heraklia fethedip ordularını Roma topraklarında konuşlandırdı. Şerahil ibn Ma'n ibn Zaida Slavların kalesini, Yazid ibn Mukhlad ise Malkonya'yı fethetti. [[person/humayd-ibn-mayuq|Hamid ibn Ma'yuf]] Kıbrıs'a yürüdü, burada yıkıldı, yakıldı ve on altı bin sakini esir alındı. {cite:tarikh-khulafa-minhaj-1434 p.463}
+## 190 Hicri Yılının Fetihleri
+190 Hicri'de Herakliya'yı ele geçirdi ve ordularını Roma topraklarına gönderdi. Şerail ibn Ma'in ibn Zaida Slav kalesini ele geçirdi, Yazid ibn Mikhlad ise Melkonya'yı ele geçirdi. [[person/humayd-ibn-mayuq|Hamoud bin Miwaq]] Kıbrıs'a yürüdü, orayı yok etti ve yaktı, on altı bin insanını aldı. {cite:tarikh-khulafa-minhaj-1434 p.463}
 
-Ek bir kaynak gerektirir: yüklem tek bir kaynaktan gelir ve 'Al-Adi'ye dönüşüm türetilir.
+Ek bir kaynağa ihtiyaç vardır: roman tek bir kaynağa dayanır ve Gregoryen dönüşümü türetilmiştir.

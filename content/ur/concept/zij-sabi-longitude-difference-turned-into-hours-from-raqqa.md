@@ -2,10 +2,11 @@
 id: concept/zij-sabi-longitude-difference-turned-into-hours-from-raqqa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-longitude-difference-turned-into-hours-from-raqqa.md}
 ---
 ## خلاصہ
-اگر رقہ کے علاوہ کسی اور شہر کے گھنٹے چاہیں تو شہروں کے طول کے جدول سے اس کے اور رقہ کے طول کا فرق لیں اور اسے پندرہ سے تقسیم کریں، تو حاصل فاصلے کے گھنٹے ہوں گے۔ اگر شہر کا طول رقہ سے زیادہ ہو تو یہ گھنٹے معتدل گھنٹوں سے گھٹائے جاتے ہیں، کیونکہ وہ شہر مشرق کی طرف ہے؛ اور اگر کم ہو تو جمع کیے جاتے ہیں۔ {cite:zij-sabi-nallino-byblion p.109}۔
+رقہ کے علاوہ کسی اور جگہ کے اوقات حاصل کرنے کے لیے، اس کی طول بلد اور رقہ کی لائن کے درمیان فرق کو شہر کی طول بلد کی جدول سے پندرہ سے تقسیم کریں؛ نتیجہ فاصلے کے گھنٹے بنتا ہے۔ اگر شہر کا طول بلد رقہ کی طول بلد سے زیادہ ہو تو فاصلے کے گھنٹے مساوی گھنٹوں سے منہا کر دیے جاتے ہیں، کیونکہ شہر مشرق میں واقع ہے؛ اگر کم ہو تو جمع کر دیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.109}.
 
-## پندرہ کا قاعدہ
-پندرہ پر تقسیم کا مطلب یہ ہے کہ طول کے ہر پندرہ درجے وقت کے ایک گھنٹے کے برابر ہیں؛ یہی وہ بات ہے جس سے طول کا فرق گھنٹوں کے فرق میں بدل جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.109}۔
+## پندرہ کا قانون
+پندرہ سے تقسیم ہونے کا مطلب ہے کہ ہر پندرہ ڈگری طول بلد ایک گھنٹے کے برابر ہے؛ یہی طول بلد کے فرق کو گھنٹوں کے فرق میں تبدیل کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.109}.

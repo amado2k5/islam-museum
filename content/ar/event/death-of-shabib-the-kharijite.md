@@ -1,13 +1,14 @@
 ---
 id: event/death-of-shabib-the-kharijite
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/death-of-shabib-the-kharijite.md}
 ---
-## موجز
-ذكر الطبري هلاك شبيب الخارجي سنة 77هـ في قول هشام بن محمد، وسنة 78هـ في قول غيره. {cite:tabari-tarikh-abu-al-fadl j.6 p.279} فالسنة مختلف فيها.
+## نظرة عامة
+يذكر الطبري وفاة شبيب الخريجي في عام 77 ه، وفقا لرواية هشام بن محمد، وفي 78 ه حسب آخرين. {cite:tabari-tarikh-abu-al-fadl j.6 p.279} لذلك فإن السنة محل نزاع.
 
 ## رواية المسعودي
-يذكر المسعودي أن فرس شبيب نفر به على جسر دجيل وعليه درع ومغفر، فألقاه في الماء ميتاً. ويروي أن الحجاج شقّ بطنه واستخرج قلبه فإذا هو كالحجر. فشقّه فإذا في داخله قلب صغير كالكرة، فشقّه فإذا علقة دم. {cite:muruj-al-dhahab p. 130}
+يروي المسعودي أن حصان شبيب اندفع معه إلى جسر دجيل وهو يرتدي درعا وخوذة، ورماه في الماء ميتا. يروي أن الحجاج شق بطنه وأخرج قلبه كالحجر. شقه، وداخله كان قلبا صغيرا ككرة، فشق ذلك، وكان هناك جلطة دم. {cite:muruj-al-dhahab p. 130}
 
-هذه الرواية عند المسعودي وحده هنا، وتحتاج إلى مصدر إضافي.
+هذه رواية المسعودي وحده هنا، وتحتاج إلى مصدر إضافي.

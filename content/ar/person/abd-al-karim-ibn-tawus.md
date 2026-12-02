@@ -1,11 +1,13 @@
 ---
 id: person/abd-al-karim-ibn-tawus
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abd-al-karim-ibn-tawus.md}
 ---
-## نظرة عامة
-عبد الكريم بن أحمد بن موسى، ابن طاووس العلوي الحسني، فقيه نسابة إمامي، أي من الإمامية. ولد في الحائر ونشأ ببغداد وتوفي في الكاظمية. يذكر الزركلي ولادته سنة 648 هـ الموافقة 1250 م ووفاته سنة 693 هـ الموافقة 1294 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}.
 
-## مؤلفاته
-ذكر الزركلي أن له كتبا، منها الشمل المنظوم في مصنفي العلوم، وفرحة الغري، مخطوط، في دار الكتب {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}.
+## نظرة عامة
+عبد الكريم بن أحمد بن موسى، ابن طوس العلوي الحسني، كان فقها وعالم نسب أمامي ⁦(شيعي اثني عشري)⁩، ويصفه الزركلي بذلك. ولد في الحائر، ونشأ في بغداد، وتوفي في الكاظمية. ولد الزركلي في عام 648 ه، 1250 م، ووفاته في 693 ه، 1294 م. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}.
+
+## أعماله
+يقول الزركلي إنه كتب كتبا، من بينها "الشمال المنصوم في المصنفى العلم" و"فرحت الغري"، مخطوطات، في دار القطب {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}. المدخل قصير ولا يقول المزيد.

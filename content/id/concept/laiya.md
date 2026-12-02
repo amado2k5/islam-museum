@@ -2,21 +2,21 @@
 id: concept/laiya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/laiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/laiya.md}
 ---
 
 ## Alam dan Pilihan
-Pohon ramping dengan mawar yang sedikit harum dirawat oleh lebah, menyerupai pohon Berawa dan Bosang sebagai penawar, meskipun penulis mengatakan hal itu tidak benar. Kekuatannya cocok untuk ferracyon tetapi lebih lemah, dan ini adalah pohon liar. Di pinggiran, pohon ini dianggap sebagai salah satu ferracyon liar {cite:canon-ibn-sina-print-v1 p.539}.
+Pohon di lereng bukit dengan bunga dengan aroma manis ringan merumput lebah; mungkin pohon yang disebut dalam teks (bacaan tidak pasti), meskipun penulis mengatakan ia tidak mengonfirmasi hal ini. Kekuatannya mirip dengan marobium, tetapi lebih lemah; itu adalah Yato' (Sberg). Catatan editor menempatkannya di antara pohon tanaman {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Percetakan
-Dry hot di bagian kedua, dan dikatakan dry hot hingga keempat {cite:canon-ibn-sina-print-v1 p.539}.
+Panas dan kering di derajat kedua; juga dikatakan panas dan kering hingga derajat keempat {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Kata kerja dan Properti
-Jika sesuatu dari susunya dibuang ke kolam ikan, maka susunya akan padam {cite:canon-ibn-sina-print-v1 p.539}.
+Buku itu mengatakan bahwa jika sebagian susunya dibuang ke kolam ikan, ia akan 'memadamkan' (yang merupakan ungkapan dalam buku) {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Organ makanan
-Muntah dengan kuat {cite:canon-ibn-sina-print-v1 p.539}.
+membuat seseorang muntah parah {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Membahas Anggota
-Air itu mudah {cite:canon-ibn-sina-print-v1 p.539}.
+Itu mengencerkan air. {cite:canon-ibn-sina-print-v1 p.539}.

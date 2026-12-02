@@ -2,12 +2,12 @@
 id: exhibit/pathway-g11-chw3m-baghdad-and-the-silk-roads
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/exhibit/pathway-g11-chw3m-baghdad-and-the-silk-roads.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/exhibit/pathway-g11-chw3m-baghdad-and-the-silk-roads.md}
 ---
 
 ## Visión general
-Un camino CHW3M en Bagdad en su siglo dorado y la red de rutas que la conectaba con Samarqand, Bujará y China: la ciudad, la Casa de la Sabiduría y el movimiento de traducción, al-Khwarizmi e Ibn Sina, y el comercio que transportaba papel, aprendizaje y personas.
+Un tour CHW3M por Bagdad en su edad dorada y la red de rutas que la conectaba con Samarcanda, Bujara y China: la ciudad, la Casa de la Sabiduría y el movimiento de traducción, al-Khwarizmi e Ibn Sina, y el comercio que transportaba papel, conocimiento y personas.
 
 ## Para el profesor
-Setenta y cinco minutos. Los nueve escalones forman tres estaciones (la ciudad, el aprendizaje, la carretera) por las que los grupos van rotando. El museo aún no tiene mapa de las Rutas de la Seda; usa el mapa del aula.
+Setenta y cinco minutos. Los nueve escalones forman tres estaciones (la ciudad, el aprendizaje, la carretera) que cruzan los grupos. El museo aún no dispone de un mapa de la Ruta de la Seda; utiliza el mapa del aula.

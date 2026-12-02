@@ -1,14 +1,15 @@
 ---
 id: event/siege-of-multan-1398
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/siege-of-multan-1398.md}
 ---
-## موجز
-لما اجتاح تيمور لنك بلاد الهند سنة ١٣٩٨-١٣٩٩م حاصر حفيده بير محمد بن جهانكير الملتان ستة أشهر حتى أخذها {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## نظرة عامة
+عندما دخل تيمور لانغ الهند في 1398-1399، حاصر حفيده بير محمد بن جهانغير ملتان لمدة ستة أشهر حتى سقطت المدينة {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
 ## بعد الغزو
-في أعقاب الغزو صارت الملتان في قبضة خضر خان، مؤسس دولة السيديين القصيرة العمر بدلهي، فانقطعت بذلك صلتها الأولى بحكّام دلهي القدامى {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+في أعقاب الغزو، خضعت ملتان لسيطرة خدر خان، مؤسس سلالة السيد القصيرة في دلهي، مما قطع أول صلة دائمة للمدينة بحكام دلهي السابقين {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## في ذاكرة المدينة
-ظلت المدينة — بعد قرن تقريباً — مركز دولة اللنكاه التي قاومت اللوديين حتى ١٥٢٦م، فالحصار التيموري كان بداية قرن جديد من تاريخها {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## في ذكرى المدينة
+بعد حوالي قرن، أصبحت المدينة مركز مملكة لانغا، التي قاومت اللودي حتى عام 1526؛ وهكذا، فتح حصار التيموريين فترة جديدة مدتها مئة عام في تاريخها {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

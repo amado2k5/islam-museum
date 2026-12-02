@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-year-transfer-day-shift-every-106-years
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/concept/zij-sabi-year-transfer-day-shift-every-106-years.md}
 ---
-## The advance by one day
-Every hundred and six years the day of the month on which the year stood at the start shifts earlier by one day. To shorten the work, the years are divided into groups of four, and the remainder is reckoned as a fraction and added to the calendar hours. {cite:zij-sabi-nallino-byblion p.197}
+## Apply today
+Every one hundred and six years, the day in which the year originally belonged is shown as one day. If you want to reduce the calculation, you start with the number of years and divide by four, then get the number of years as four and the remaining year counts as part of sixty, and the calendar hours increase accordingly. {cite:zij-sabi-nallino-byblion pp.197}
 
-## The fractional shortcut
-The text gives the excess of the year over whole days as three parts and twenty-four minutes, and says the exact reckoning is kept in small parts. Several numbers in the passage are disturbed, so only the form is reported. {cite:zij-sabi-nallino-byblion p.197}
+## Incisional approach
+The text states that adding the time of year to the whole days is three parts twenty-four minutes and that this exact calculation is preserved in small parts. Many numbers in the text are mixed, so they are limited only by format. {cite:zij-sabi-nallino-byblion pp.197}

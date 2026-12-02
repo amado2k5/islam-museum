@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-shadow-shape-depends-on-the-suns-size
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-shadow-shape-depends-on-the-suns-size.md}
 ---
 ## Summary
-Al-Battani shows that the shadow is neither a cylinder of equal width nor an endlessly widening cone. Because the Sun is larger than the Earth the shadow narrows to a point in the air; had the Sun been equal to the Earth the shadow would keep one width, and had it been smaller the shadow would widen. {cite:zij-sabi-nallino-byblion p.84}.
+Al-Battani shows that the shadow is neither a cylinder of the same width nor a cone that continuously expands. Because the Sun is larger than the Earth, the shadow narrows to a point in the air; if the Sun were equivalent to the Earth, the shadow would retain a width, and if it were smaller, the shadow would widen. {cite:zij-sabi-nallino-byblion p.84}.
 
-## Effect on the eclipses
-It follows that the lunar eclipse varies with the Moon's position in the shadow, and not every planet is eclipsed at each opposition, since the shadow does not reach all their centres. {cite:zij-sabi-nallino-byblion p.84}.
+## Effect on eclipses
+It follows that the lunar eclipse varies according to the position of the Moon in the shadow, and that not all planets are eclipsed at every opposition, since the shadow does not reach all their centers. {cite:zij-sabi-nallino-byblion p.84}.

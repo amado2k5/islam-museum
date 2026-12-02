@@ -2,8 +2,17 @@
 id: concept/munqila
 lang: ur
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/munqila.md}
 ---
-## خلاصہ
-منقلہ وہ زخم ہے جو ہڈی کو توڑ دے، اس میں بالاجماع قصاص نہیں اور اس کی دیت پندرہ اونٹ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15080} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15081}
+## تعریف
+'منصلہ' کی زبان 'حجہ' ہے ⁦(ہڈی حرکت دینے والی ہڈی)⁩، یعنی وہ ٹوٹتی ہے جب تک کہ ہڈیوں کا بستر باہر نہ آ جائے۔ حنفیوں نے اسے اس شخص کے طور پر بیان کیا جس کا جرم ہڈی کی منتقلی اور تبدیلی تک محدود ہے؛ مالکی مکتب کو ہڈی کی تہہ کو حرکت دینے والے کے طور پر؛ شافعی ہڈی کو حرکت دینے والے کے طور پر بیان کرتے ہیں، چاہے وہ صاف ہو یا ٹوٹی ہو؛ حنبلی اسے وہ شخص قرار دیتے ہیں جو ہڈی کو صاف اور توڑتا ہے، اور ہڈیوں کو توڑ کر حرکت دیتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15080} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15081}
+
+## انتقام کی کوئی ذمہ داری نہیں
+قانون دانوں میں اس بات پر کوئی اختلاف نہیں کہ منتقل شدہ جائیداد کے لیے سزا کی ضرورت نہیں کیونکہ اس میں نظم و ضبط کی کمی ہے اور انتقامی کارروائی کا شدید خطرہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15081}
+
+## خون کا پیسہ
+اس کتاب میں روایت ہے کہ نبی نے یمن کے لوگوں کو لکھا کہ منقالہ میں پندرہ اونٹ ہیں، اور ابن المنذر نے اس معاملے پر علماء کے اتفاق رائے کی رپورٹ دی۔ شافعیوں نے یہ شرط رکھی کہ اس خون کے پیسے واجب ہونے کے لیے اسے ایک آزاد مسلمان کی طرف سے وضاحت اور وضاحت کے ساتھ ذکر کرنا ضروری ہے، اور اگر یہ بغیر وضاحت کے ہاشیمہ ہے تو صحیح دس اونٹ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15081}
+
+## ملٹی پلیکس
+مالکیوں نے کہا کہ فرض متعدد ذرائع سے ضرب ہے اگر وہ ان میں سے کچھ سے جڑے نہ ہوں؛ اگر وہ جڑے ہوئے ہوں تو وہ ایک ہے، اور اگر وہ متعدد ہوں اور ڈھیلے وار کریں تو ہر زخم کا اپنا حکم ہے۔ حنبلیوں نے متعدد زخموں کی وضاحت معلوم طریقے سے کی، اس لیے دونوں کے درمیان رکاوٹ کو زخمی کرنے سے محراب تبدیل ہو جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15081} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15082} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15083}

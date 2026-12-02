@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-matters-for-solar-eclipses
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-parallax-matters-for-solar-eclipses.md}
 ---
 ## خلاصہ
-البتانی کے نزدیک یہ اختلاف زیادہ تر شمسی کسوفات کی علت سے متعلق ہے، اور اسے افق کے ہر مقام پر اس کی مقدار جانے بغیر پوری طرح سمجھا نہیں جا سکتا؛ قمری کسوفات میں اس کی ضرورت نہیں، کیونکہ زمین کا سایہ ہر ناظر کے لیے ایک ہی ہے۔ {cite:zij-sabi-nallino-byblion p.115}۔
+الباطانی کا ماننا ہے کہ اس فرق کو جاننا سورج گرہن میں بنیادی طور پر اہم ہے، اور اسے مکمل طور پر محسوس نہیں کیا جا سکتا جب تک کہ افق کے ہر نقطے پر اس کی شدت معلوم نہ ہو۔ چاند گرہن کو ایسی اصلاح کی ضرورت نہیں ہوتی، کیونکہ زمین کا سایہ ہر ناظر کے لیے ایک جیسا ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.115}.
 
-## شمسی اور قمری کسوف کا موازنہ
-وہ کہتے ہیں کہ قمری کسوف اس وقت ہوتا ہے جب زمین چاند سے سورج کو اوجھل کرے، جبکہ شمسی کسوف میں چاند سورج کو چھپاتا ہے، تو یہ زمین پر ناظر کے مقام پر منحصر ہوتا ہے؛ اسی لیے شمسی کسوف میں اختلافِ منظر کی تصحیح لازم ہے۔ {cite:zij-sabi-nallino-byblion p.115}۔
+## سورج اور چاند گرہن کا موازنہ
+وہ کہتے ہیں کہ چاند گرہن اس وقت ہوتا ہے جب زمین سورج کو چاند سے روکتی ہے، جبکہ گرہن وہ چاند ہے جو سورج کو روکتا ہے، اس لیے یہ اس بات پر منحصر ہے کہ مشاہدہ کرنے والا زمین پر کہاں کھڑا ہے؛ اسی وجہ سے، سورج گرہن کو پیرالیکس کے لیے درست کرنا ضروری ہے۔ {cite:zij-sabi-nallino-byblion p.115}.

@@ -1,15 +1,16 @@
 ---
 id: event/sadaqa-last-stand-501
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/sadaqa-last-stand-501.md}
 ---
-## موجز
-يروي ابن خلدون أن صدقة بن منصور المزيدي أجار سرخاب بن كيخسرو وامتنع من تسليمه، فسار السلطان محمد بن ملك شاه من بغداد آخر رجب سنة 501هـ. فلقيه صدقة وقُتل. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+يروي ابن خلدون أن صدقة بن منصور المزيدي قدم الحماية لسرخاب بن كيخسرو ورفض تسليمه. انطلق السلطان محمد بن مالك شاه من بغداد في نهاية رجب 501 ه، والتقى به صدقة وقتل. {cite:tarikh-ibn-khaldun-ibar}
 
 ## المعركة
-يذكر ابن خلدون أن عبادة وخفاجة تخاذلتا عن صدقة، وأن الأكراد رغبوا في المواعد. فحمل صدقة على الترك وهو ينادي أنه ملك العرب. فأصابه سهم، وجذبه غلام تركي اسمه برغش وقتله. {cite:tarikh-ibn-khaldun-ibar}
+يقول ابن خلدون إن عبادة وخفاجة تخلوا عن سدقة، وفضل الأكراد وعود السلطان. هاجم صدقة الأتراك، ناديا أنه ملك العرب. أصابه سهم، فقام عبد تركي يدعى برغش بسحبه وقتله. {cite:tarikh-ibn-khaldun-ibar}
 
-حُمل رأسه إلى السلطان فأرسله إلى بغداد. وقُتل من أصحابه ثلاثة آلاف أو أكثر، وأُسر ابنه دبيس. والمكان المسجّل في البيانات هو [[place/hilla|الحلة]]. {cite:tarikh-ibn-khaldun-ibar}
+أخذ رأسه إلى السلطان، الذي أرسله إلى بغداد. قتل ثلاثة آلاف أو أكثر من رفاقه، وأسر ابنه دوبايس. المكان المسجل في البيانات هو [[place/hilla|الحلة]]. {cite:tarikh-ibn-khaldun-ibar}
 
-الخبر من مصدر واحد، ويحتاج إلى مصدر إضافي.
+يأتي التقرير من مصدر واحد ويحتاج إلى مصدر إضافي.

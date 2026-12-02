@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-elements-and-the-spheres-below-the-ether
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-elements-and-the-spheres-below-the-ether.md}
 ---
-## الأسطقسات والأثير
-يذكر النص أن ما دون فلك القمر من الأسطقسات الأربعة، وهي الأرض والماء والهواء والنار، وأن ما فوق ذلك هو الأثير الذي تجري فيه الكواكب، وأن مبادئ الطبائع الأرضية هي هذه الأربعة وبها تختلف الأشياء بحسب ما يبلوها من الشمس والقمر والنجوم. ويُبين أن البُعد الذي بين مركز الأرض والأثير يتحدد بمقدار نصف قطر الأرض مرات محددة، والأرقام في هذا الموضع مشوشة. {cite:zij-sabi-nallino-byblion pp.185-186}
+## العناصر والأثير
+يقول النص إنه تحت الكرة القمرية توجد العناصر الأربعة: الأرض، الماء، الهواء والنار، وفوقها الأثير الذي تتحرك فيه الكواكب. هذه الأربعة هي مبادئ الطبيعة الأرضية، وتختلف الأمور بموجبها حيث تؤثر الشمس والقمر والنجوم عليها. يحدد المسافة من مركز الأرض إلى الأثير بمضاعفات نصف قطر الأرض؛ هذه الأرقام مشوشة ولا تذكر هنا. {cite:zij-sabi-nallino-byblion pp.185-186}
 
-## الأرقام المشوشة
-أرقام الأبعاد المذكورة للعناصر مشوشة، فلا تُنقل؛ ويُعرض عليها عند التحقيق في الأصل اللاتيني. {cite:zij-sabi-nallino-byblion pp.185-186}
+## الشخصيات المضطربة
+يتم تحريك أرقام مسافات العناصر ولا يتم نقلها؛ يجب التحقق منها مقابل النص اللاتيني. {cite:zij-sabi-nallino-byblion pp.185-186}

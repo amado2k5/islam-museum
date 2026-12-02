@@ -1,15 +1,16 @@
 ---
 id: event/khalid-frightening-dream
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/khalid-frightening-dream.md}
 ---
 
 ## القصة
-بلغني عن يحيى بن سعيد أن خالد بن الوليد قال لرسول الله: إني أروع في منامي. فقال له رسول الله: قل: أعوذ بكلمات الله التامة، من غضبه وعقابه وشر عباده، ومن همزات الشياطين وأن يحضرون. ويذكر المحقق أن الحديث مشهور مسندا وغير مسند {cite:muwatta-maruf-1997} [[passage/muwatta-31-2737|الموطأ 31:2737]].
+وصلني من يحيى بن سعيد أن خالد بن الوليد قال لرسول الله: أنا خائف في أحلامي. قال له رسول الله: قل: أطلب ملجأ إلى كلمات الله الكاملة من غضبه وعقابه ومن شر عبيديه، ومن تحفيز الشياطين وحضورهم. يذكر المحقق أن الحديث معروف جيدا سواء كان مرتبطا أو منفصلا {cite:muwatta-maruf-1997} [[passage/muwatta-31-2737|موواتا 31:2737]].
 
 ## المعنى
-في هذا الخبر أن الأحلام قد تكون مخيفة فيكون سببها همزات الشياطين، وأن التعوذ بكلمات الله التامات هو الدواء المشروع {cite:muwatta-maruf-1997}.
+في هذا التقرير، يمكن أن تكون الأحلام مخيفة، وسببها هو تحفيز الشياطين، والعلاج القانوني هو البحث عن الملجأ إلى كلمات الله الكاملة {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-يجمع بين قسمي الأحلام والشياطين؛ يعرضه المتصفح في القسمين {cite:muwatta-maruf-1997}.
+ينضم إلى قسمي الأحلام والشياطين؛ يعرض هذا المتصفح ذلك في كلا القسمين {cite:muwatta-maruf-1997}.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-coptic-months-and-the-added-days
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-coptic-months-and-the-added-days.md}
 ---
 ## خلاصہ
-البتانی قبطی مہینے توت سے ابیب اور بسری تک گنواتے ہیں، ہر مہینہ تیس دن کا بتاتے ہیں، اور مہینوں کے بعد پانچ دن ملحق کہلاتے ہیں؛ قبطی سال 365 دن اور ایک چوتھائی کا ہوتا ہے، اور ہر چوتھے سال ایک دن زیادہ ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.101}۔
+البطانی نے توت سے باشانس، بونا، اباب اور بصیرہ تک قبطی مہینے گنوائے، اور وضاحت کی کہ ہر مہینے میں تیس دن ہوتے ہیں، جن کے بعد پانچ دن اضافی ہوتے ہیں جنہیں سپلیمنٹس کہا جاتا ہے۔ قبطی سال تین سو پینسٹھ چوتھائی دن تک پہنچ جاتا ہے، اور چوتھے دن میں شامل ہو جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.101}.
 
-## ملحق دن
-پانچ اضافی دنوں کو ملحق کہا جاتا ہے؛ یہ بارہ مہینوں کے بعد قبطی سال کے آخر میں آتے ہیں، اور ہر چوتھے سال ایک دن اور شامل ہوتا ہے، جسے البتانی دنوں کے حساب میں شمار کرتے ہیں۔ {cite:zij-sabi-nallino-byblion p.101}۔
+## اضافی دن
+یہ پانچ اضافی دن ضمیمے کہلاتے ہیں، اور یہ قبطی سال کے آخر میں بارہ ماہ بعد آتے ہیں، اور چوتھے سال میں اضافی دن آتے ہیں۔ الباطانی نے اسے دنوں کے حساب میں شامل کیا۔ {cite:zij-sabi-nallino-byblion p.101}.

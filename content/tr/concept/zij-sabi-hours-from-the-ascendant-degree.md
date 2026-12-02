@@ -2,11 +2,11 @@
 id: concept/zij-sabi-hours-from-the-ascendant-degree
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-hours-from-the-ascendant-degree.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-hours-from-the-ascendant-degree.md}
 ---
 ## Özet
-Beklenen doğuşun saatlerini bilmek istiyorsanız, ona bakın: eğer burçların ardışıklığında güneşin derecesi ile karşılığı arasındaysa, zaman gündüzdür; eğer derecesi ile güneşin derecesi arasındaysa, zaman gecedir. {cite:zij-sabi-nallino-byblion p.111}.
+Belirli bir yükseliş yönünden saatleri bulmak için ona bakın: bayrakların sırasına göre güneşin derecesi ile karşıtı arasında yer alıyorsa, zaman gündüzdür; eğer güneşin derecesinin tam tersindeyse, saat gecedir. {cite:zij-sabi-nallino-byblion p.111}.
 
-## Saatlerin üretimi
-Eğer saat gündüzse, gün doğumu bölgedeki doğuştan daha azsa, geriye kalan gün doğumundan beri astronomide geçen ve günün saatlerine bölünmüş olanıdır; geceyse, güneşin doğuşu eksik sayılır ve gece saatlerinin saatlerine bölünür. {cite:zij-sabi-nallino-byblion p.111}.
+## Saat Sayısı
+Gündüzse, iklimdeki yükselme derecesinden gün doğumu çıkarılır; geriye gün doğumundan itibaren dönen yay ve günün saatlerine bölünür. Gece ise, karşı gün doğumu çıkarılır ve sonuç gece saatlerine bölünür. {cite:zij-sabi-nallino-byblion p.111}.

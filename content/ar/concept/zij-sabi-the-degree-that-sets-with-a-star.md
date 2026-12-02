@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-the-degree-that-sets-with-a-star
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-the-degree-that-sets-with-a-star.md}
 ---
 ## موجز
-لمعرفة الدرجة التي يغيب منها الكوكب تؤخذ الأزمان التي بإزاء الدرجة النظيرة للدرجة التي تتوسط السماء مع الكوكب في ذلك الإقليم، ثم تُزاد عليها نصف اختلاف النهارين إن كان نصف قوس الكوكب أكبر، وتُنقص منها إن كان أقل، فيخرج مطلع الدرجة المقابلة للدرجة التي يغيب معها، ونظيرتها هي التي تغرب مع غروب الكوكب. {cite:zij-sabi-nallino-byblion p.54}.
+لتحديد درجة غروب النجم، نأخذ الأزمنة مقابل الدرجة المقابلة للدرجة التي تصل إلى النجم في ذلك المناخ ونضيف نصف فرق اليومين إذا كان نصف قوس النجم أكبر أو يطرحه إذا كان أصغر؛ والنتيجة هي ارتفاع الدرجة المقابلة لدرجة الغروب، وعكس تلك الدرجة هي التي تغرب مع النجم. {cite:zij-sabi-nallino-byblion p.54}.
 
-## النجم بلا عرض
-وإذا لم يكن للكوكب عرض لم يختلف مروره في وسط السماء، وكان طلوعه وغروبه مع الجزء الذي هو فيه من فلك البروج، وهذا يعيد ما قيل في الباب السابق عن الكوكب الذي بلا عرض. {cite:zij-sabi-nallino-byblion p.54}.
+## نجم بلا خط عرض
+إذا لم يكن للنجم خط عرض، فإن مروره عبر منتصف السماء لا يختلف، ويرتفع ويغرب مع الجزء من البروج الذي يقف فيه، وهو ما يكرر ما قيل في الفصل السابق عن نجم بلا خط عرض. {cite:zij-sabi-nallino-byblion p.54}.

@@ -2,10 +2,11 @@
 id: event/mustarshid-routs-dubays-517
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mustarshid-routs-dubays-517.md}
 ---
 ## خلاصہ
-سن 517 ہجری کے آغاز میں خلیفہ المسترشد باللہ اور دبیس الاسدی آمنے سامنے ہوئے۔ دبیس سرکشی اور بغاوت میں حد سے بڑھ گیا تھا اور اس نے اپنے لشکر سے بغداد لوٹنے کا وعدہ کر رکھا تھا۔ {cite:shadharat-dhahab p. 533}
+517 ہجری کے آغاز میں، خلیفہ المسترشد باللہ نے دبیس الاسدی سے ملاقات کی۔ دبیوں میں مغرور اور باغی ہو گئے، اور انہوں نے اپنی فوج سے وعدہ کیا کہ وہ بغداد کو لوٹے گا {cite:shadharat-dhahab p. 533}.
 
-## معرکہ
-المسترشد نے اس دن اپنی تلوار سونت لی اور ایک ٹیلے پر کھڑا ہو گیا۔ دبیس کا لشکر شکست کھا گیا اور اس کے بہت سے لوگ مارے گئے، جبکہ خلیفہ کے لشکر کے تقریباً بیس آدمی شہید ہوئے۔ خلیفہ فتح یاب اور کامیاب ہو کر واپس لوٹا، اور دبیس بصرہ کے اطراف میں لوٹ مار اور قتل کرتا ہوا بھاگ گیا۔ {cite:shadharat-dhahab p. 533}
+## جنگ
+اسی دن، المسترشد نے تلوار نکالی اور ایک پہاڑی پر پوزیشن سنبھالی۔ دبئی کی فوجیں شکست کھا گئیں اور بہت سے مارے گئے۔ تقریبا بیس خلیفہ کے آدمی بھی مارے گئے۔ خلیفہ فاتح اور خدا کی حمایت کے ساتھ واپس آیا۔ الدبئی فرار ہوا اور حملے کیے، اور انہوں نے بصرہ کے قریب لوٹ مار کی اور قتل کیا {cite:shadharat-dhahab p. 533}.

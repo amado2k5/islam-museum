@@ -1,11 +1,12 @@
 ---
 id: event/al-hadi-reaches-najran-at-al-hisn-and-muhammad-ibn-ubaydallah-meets-him-at-al-kathib-294
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-hadi-reaches-najran-at-al-hisn-and-muhammad-ibn-ubaydallah-meets-him-at-al-kathib-294.md}
 ---
-## موجز
-وصل الهادي نجران فنزل بالحصن، ثم التقى محمد بن عبيد الله به في الكثيب، ولم يبق معه أحد من بني الحارث.
+## نظرة عامة
+وصل الهادي إلى نجران ونزل في الحصن؛ قابله محمد بن عبيدالله في الكاتب، ولم يبق معه أي من بني الحارث.
 
 ## تفصيل
-وصل الهادي نجران لسبع بقين من رجب، ونزل بموضع يقال له الحصن. وفي اليوم الثاني من مقدمه اجتمع إليه أولياؤه من شاكر وثقيف ووادعة والأحلاف، فسار بهم وبعساكره حتى بلغ موضعاً يقال له الكثيب، فلقيه هناك محمد بن عبيد الله مع ولده وأصحابه ومن بني عبد المدان، ولم يبق معه من بني الحارث أحد، لأنهم كانوا قد خافوا حين قدموا فتغيبوا وكرهوا لقاء الهادي.
+وصل الهادي إلى نجران قبل سبعة أيام من نهاية رجب ونزل في مكان يدعى الحصن. في اليوم الثاني من وصوله اجتمع أنصاره من شاكر وثقيف ودعوة والأهلف إليه، وسار معهم ومع قواته إلى مكان يدعى الكاتب. هناك التقى به محمد بن عبيدالله، مع أبنائه ورفاقه ورجال بني عبد المدان. لم يبق معه أي من بني الحارث: فقد خافوا عند وصولهم، واختبأوا، وكرهوا لقاء الهادي. تاريخ الوصول يعود إلى 23 رجاب؛ اللقاء في اليوم الثاني بعده، حوالي 25 رجاب، مشتق من النص.

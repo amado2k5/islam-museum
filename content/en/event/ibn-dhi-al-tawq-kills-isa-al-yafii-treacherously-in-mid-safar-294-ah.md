@@ -1,12 +1,13 @@
 ---
-id: "event/ibn-dhi-al-tawq-kills-isa-al-yafii-treacherously-in-mid-safar-294-ah"
+id: event/ibn-dhi-al-tawq-kills-isa-al-yafii-treacherously-in-mid-safar-294-ah
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ibn-dhi-al-tawq-kills-isa-al-yafii-treacherously-in-mid-safar-294-ah.md}
 ---
 
 ## Overview
-In mid-Safar 294 AH Ibn Dhi al-Tawq kills Isa al-Yafi'i and some of his companions by treachery. Al-Yafi'i's surviving followers seek safety in Sanaa.
+In the middle of the month of Safar 294 H, Ibn Dhi al-Tawq treacherously assassinated Isa al-Yafi'i and some of his companions. The remaining disciples of al-Yafi'i then took refuge in Sanaa.
 
-## Detail
-The book dates this to the middle of Safar of the same year, 294 AH, and calls the killing treachery. Ibn Dhi al-Tawq, the Qarmatian, is named as the actor. Isa al-Yafi'i had earlier helped the Qarmatians, according to the book. His surviving men then sought safety in Sanaa.
+## Details
+The book places this event in the middle of the month of Safar of the same year, 294 H, and describes it as an assassination committed by treachery. Ibn Dhi al-Tawq, a Qarmatian, is identified as the author of this act. According to the book, Isa al-Yafi'i had previously helped the Qarmatians. His remaining men then sought refuge in Sanaa.

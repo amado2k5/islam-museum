@@ -1,11 +1,12 @@
 ---
 id: event/shiraz-wall-abu-kalijar-425
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/shiraz-wall-abu-kalijar-425.md}
 ---
 ## موجز
-بنى [[person/abu-kalijar|أبو كاليجار]] البويهي سور مدينة [[place/shiraz|شيراز]] الذي ذكره ابن الأثير في حوادث سنة خمس وعشرين وأربعمائة، فبلغ طوله اثني عشر ألف ذراع وعرضه ثمانية أذرع وله أحد عشر باباً، وفُرغ منه نحو سنة أربعين وأربعمائة. {cite:tarikh-islam-hasan-ibrahim p. 15}
+حاكم البويضيين [[person/abu-kalijar|أبو كليجار]] بنى سور مدينة [[place/shiraz|شيراز]]، والتي سجلها ابن الأثير في أحداث عام 425؛ كان طوله اثني عشر ألف ذراع وعرضه ثمانية ذراعات، مع أحد عشر بوابة، واكتمل حوالي عام 440. {cite:tarikh-islam-hasan-ibrahim p. 15}
 
-## سور باثني عشر باباً
-سجّل ابن الأثير في حوادث سنة 425هـ أن أبا كاليجار البويهي أعاد مَمْدان إلى أملاكه وبنى سور مدينة شيراز؛ وبلغ طول السور اثني عشر ألف ذراع وعرضه ثمانية أذرع وكانت له أحد عشر باباً، وفُرغ من بنائه نحو سنة 440هـ. {cite:tarikh-islam-hasan-ibrahim p. 15}
+## جدار من أحد عشر بوابة
+يسجل ابن الأثير في أحداث عام 425 ه أن أبو كليجار البوي أعاد ممتلكات الممدان وبنى سور مدينة شيراز؛ بلغ طول السور اثني عشر ألف ذراع وعرض ثمانية ذراعات، وكان يحتوي على أحد عشر بوابة، واكتمل بنائه حوالي عام 440 ه. {cite:tarikh-islam-hasan-ibrahim p. 15}

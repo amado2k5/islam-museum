@@ -1,26 +1,28 @@
 ---
 id: concept/qalqand
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/qalqand.md}
 ---
 
 ## الماهية
-يذكر المحقق في الهامش أن القلقند هو الزاج الأخضر {cite:canon-ibn-sina-print-v1 p.651}
+يشير المحرر في حاشية إلى أن القلقند هو زهرة خضراء {cite:canon-ibn-sina-print-v1 p.651}
 
 ## الطبع
-حار يابس إلى الرابعة {cite:canon-ibn-sina-print-v1 p.651}
+حار وجاف حتى الدرجة الرابعة {cite:canon-ibn-sina-print-v1 p.651}
 
 ## الأفعال والخواص
-مجفف مصلب مكثف للبدن أكال، فيه قبض وإحراق {cite:canon-ibn-sina-print-v1 p.651}
+تجفيف، تصلب، تكثيف الجسم وتآكل، مع قابض واحتراق {cite:canon-ibn-sina-print-v1 p.651}
 
 ## الجراح والقروح
-ينفع من نواصير الأنف {cite:canon-ibn-sina-print-v1 p.651}
+يفيد الناسور في الأنف {cite:canon-ibn-sina-print-v1 p.651}
 
 ## أعضاء الرأس
-يمنع الرعاف، وإذا قطر منه قطرة محلولة في الماء في الأنف نقى الرأس، وهو من جملة الأدوية المنقية للأذن النافعة من أوجاعها الباردة، ويقتل الديدان التي في الأذن {cite:canon-ibn-sina-print-v1 p.651}
+يمنع نزيف الأنف، وعندما تسقط قطرة منه مذابة في الماء في الأنف ينظف الرأس؛ وهو من الأدوية التي تنظف الأذن وتفيد آلام البرد، وتقتل الديدان في الأذن {cite:canon-ibn-sina-print-v1 p.651}
 
 ## أعضاء النفض
-ينفع للديدان وحب القرع مع العسل. وتركت الجرعة {cite:canon-ibn-sina-print-v1 p.651}
+مع العسل يعطى للديدان والدودة الشريطية. يتم حذف القياس {cite:canon-ibn-sina-print-v1 p.651}
 
 ## السموم
-يدفع مضرة الفطر {cite:canon-ibn-sina-print-v1 p.651}
+يطرد ضرر الفطر {cite:canon-ibn-sina-print-v1 p.651}

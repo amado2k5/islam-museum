@@ -1,20 +1,22 @@
 ---
 id: concept/mahudana
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/mahudana.md}
 ---
 
 ## الماهية والاختيار
-هو الذي يقال له حب الملوك، وشجرته في بلادنا تسمى السيسبان، ويشبه ورقه السمك الصغار في طول أصبع، وثمرته ثلاث ثلاث مثل البنادق الكبار، وقد يكون أصغر، في كل ثمرة ثلاث حبات سود {cite:canon-ibn-sina-print-v1 p.568}.
+يسمى حبة الملوك، وشجرة العسل في بلدنا تسمى سيسابان؛ ورقتها تشبه السمكة الصغيرة، بطول إصبع، وثمارها تأتي على شكل ثلاثة مثل البندق الكبير أو أصغر، مع ثلاث بذور سوداء في كل ثمرة {cite:canon-ibn-sina-print-v1 p.568}.
 
 ## الطبع
-حار يابس في الثالثة {cite:canon-ibn-sina-print-v1 p.568}.
+حار وجاف من الدرجة الثالثة {cite:canon-ibn-sina-print-v1 p.568}.
 
 ## آلات المفاصل
-نافع بإسهاله من أوجاع المفاصل والنقرس وعرق النسا {cite:canon-ibn-sina-print-v1 p.568}.
+يساعد في تطهير آلام المفاصل والنقرس وعرق النسا {cite:canon-ibn-sina-print-v1 p.568}.
 
 ## أعضاء الغذاء
-ينفع من الاستسقاء، ويقيء بقوة، ولا يوافق المعدة {cite:canon-ibn-sina-print-v1 p.568}.
+يساعد على الاستسقاء، ويجعل الشخص يتقيأ بعنف، ولا يناسب المعدة {cite:canon-ibn-sina-print-v1 p.568}.
 
 ## أعضاء النفض
-يسهل كاليتوعات، ويطبخ ورقه في مرقة الديك الهرم فينفع من القولنج ويدر. وللكتاب في عدد حباته وطريقة شربها أن مضغها أبلغ إسهالاً وابتلاعها بحالها ألين؛ والأعداد المذكورة لا تنقل هنا. ويسهل مرة وبلغماً {cite:canon-ibn-sina-print-v1 p.568}.
+يطهر مثل البقعات، ويغلى ورقه في مرق ديك قديم، مما يساعد على المغص ويعزز البول. يقول الكتاب عن أخذ بذوره أن مضغها يطهر بقوة أكبر وابتلاعها كاملة أنعم؛ الكونتات التي يسميها لا تنسخ هنا. تطهر الصفراء والبلغم {cite:canon-ibn-sina-print-v1 p.568}.

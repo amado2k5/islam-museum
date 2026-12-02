@@ -1,20 +1,22 @@
 ---
 id: concept/maya
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/maya.md}
 ---
 
 ## الماهية والاختيار
-قالوا: الرطب منها ما ينحلب بنفسه صمغاً ومنها ما يستخرج بالطبيخ. والمتحلب بنفسه أصفر وإذا عتق ضرب إلى الذهبية وهو عزيز. والمستحلب بالقشر هو الأسود، وذلك أنه يستحلب بطبخ قشر تلك الشجرة، فما يحلب فهو الميعة الرطبة، وما بقي كالثفل والثجير فهو اليابسة. وفي حاشية المحقق أن الميعة هي لبنى {cite:canon-ibn-sina-print-v1 p.567}.
+قالوا: النوع الرطب إما يتدفق من تلقاء نفسه كصمغ أو يسحب بالغليان. ما يتدفق من تلقاء نفسه يكون أصفر، وعند تعتيق يتحول إلى الذهب، وهو نادر. ما يرسم باللحاء هو الأسود، الذي يسحب بغلي لحاء تلك الشجرة؛ ما يسحب هو المايا الرطبة، وما يبقى كبقايا ولب هو الجاف. تقول هامش المحرر إن المايا هي اللوبنا {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## الأفعال والخواص
-قد تكلمنا في قوى الرطبة واليابسة أن فيها قبضاً وتجفيفاً {cite:canon-ibn-sina-print-v1 p.567}.
+لقد تحدثنا عن قوى الرطب والجاف: فهما قابضان وجفافا {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## أعضاء الرأس
-قال بعضهم إنها حارة يابسة تنزل الرطوبة من الدماغ وتنقيه، وهذا خلاف المنعقد فيها لأنها مصدعة {cite:canon-ibn-sina-print-v1 p.567}.
+قال البعض إنه ساخن وجاف، ويخفض الرطوبة من الدماغ وينقيها؛ وهذا يتعارض مع ما هو معروف به، لأنه يسبب الصداع {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## أعضاء الغذاء
-اليابسة تنفع بلة المعدة {cite:canon-ibn-sina-print-v1 p.567}.
+النوع الجاف يساعد على رطوبة المعدة {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## أعضاء النفض
-الميعة اليابسة تمسك الطبيعة {cite:canon-ibn-sina-print-v1 p.567}.
+المايا الجاف يقيد الأمعاء {cite:canon-ibn-sina-print-v1 p.567}.

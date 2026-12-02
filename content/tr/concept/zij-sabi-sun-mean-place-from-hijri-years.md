@@ -2,11 +2,11 @@
 id: concept/zij-sabi-sun-mean-place-from-hijri-years
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-sun-mean-place-from-hijri-years.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-sun-mean-place-from-hijri-years.md}
 ---
 ## Özet
-Al-Battani, orta güneşin Hicri yıllarında da istendiğini, yani Hicri yılının bulunduğunuz yılla birlikte alındığını ve bunun Arap yıllarından toplanan yıllar satırında güneş hareketi tablosunda istendiğini, ardından bahsedilen çizim uygulandığını açıklar. {cite:zij-sabi-nallino-byblion p.107}.
+Al-Batani, güneşin ortalama konumunun Hicri yıllardan itibaren de bulunabileceğini gösterir: Hicri yıl, cari yılla birlikte alınır ve birleşik Arap yılları serisinde güneş hareketi tablosunda incelenir; ardından önceki prosedür izlenir. {cite:zij-sabi-nallino-byblion p.107}.
 
-## Eşleştirme Örneği
-Al-Battani, rollerin seçilmesinden sonra dört kapıdaki hareketin güneşin merkezini verdiğini ve merkezin iki tarih fark etmeksizin aynı kaldığını belirtir; bu tanım, gezegen ortamını çıkarmak için kullanılan bir örnektir. {cite:zij-sabi-nallino-byblion p.107}.
+## Yöntemi kontrol edin
+Dört bölümdeki hareketin, tam daireler çıkarıldıktan sonra güneşin ortalama konumunu verdiğini ve ortalamanın hangi tarih kullanılırsa kullanılsın aynı olduğunu söyler; bu, gezegenlerin ortalamasını belirlemek için bir model işlevi görür. {cite:zij-sabi-nallino-byblion p.107}.

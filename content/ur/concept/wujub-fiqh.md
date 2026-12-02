@@ -2,13 +2,14 @@
 id: concept/wujub-fiqh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/wujub-fiqh.md}
 ---
 ## خلاصہ
-وجوب لغت میں ثابت ہونے اور لازم ہونے کو کہتے ہیں، فقہاء کے نزدیک ذمے پر واجب کا بوجھ ہونا ہے، اور اصولیین کے نزدیک حکم کا مکلف کے افعال سے متعلق ہونا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
+لغوی معنوں میں فرض ایک تصدیق اور فرض ہے؛ فقہاء کے لیے یہ ذمہ دار کی ذمہ داری کی ادائیگی ہے، جبکہ اوسولی کے علماء کے لیے یہ حکم کو ذمہ دار شخص کے اعمال سے جوڑنا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
 
-## ایجاب اور وجوب
-ایجاب فعل کا ایسا مطالبہ ہے جس میں ترک کی ممانعت ہو، اور واجب مکلف کا اپنا فعل ہے۔ جب حکم شارع کی طرف منسوب ہو تو اسے ایجاب کہتے ہیں، اور مکلف کی طرف منسوب ہو تو وجوب۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## قیادت اور ذمہ داری
+حکم ⁦(جاب)⁩ ایک ایسی درخواست ہے جو ترک کرنے کو روکے؛ فرض شخص کا اپنا عمل ہے۔ حکم کو حجاب کہا جاتا ہے جب اسے قانون ساز کے نام دیا جائے، اور فرض اس وقت ہوتا ہے جب شخص نشے کا عادی ہو جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
 
-## وجوب اور وجوبِ ادا
-زرکشی کے نزدیک شافعیہ کے ہاں وجوب اور وجوبِ ادا میں کوئی فرق نہیں، جبکہ حنفیہ کی اکثریت ان میں فرق کرتی ہے: وجوب ذمے کا بوجھ ہے، اور وجوبِ ادا اس بوجھ کو اتارنے کا مطالبہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## ایڈا کی ذمہ داری اور ذمہ داری
+الشافی الزرکشی فرض اور نقصان کی ذمہ داری میں فرق نہیں کرتے؛ زیادہ تر حنفی ان میں فرق کرتے ہیں: فرض وہ قرض ہے جو شخص پر عائد کیا گیا ہے، اور فرض قرض کی ادائیگی کا مطالبہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}

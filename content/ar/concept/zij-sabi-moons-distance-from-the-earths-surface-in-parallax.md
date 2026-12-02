@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-moons-distance-from-the-earths-surface-in-parallax
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-moons-distance-from-the-earths-surface-in-parallax.md}
 ---
 ## موجز
-يبين البتاني أن البُعد الأبعد للقمر عن الأرض ستون جزءاً إذا كان نصف قطر الأرض جزءاً واحداً، وأن البُعد عن ظهر الأرض يتبع ذلك، وأن نصف قطر فلك التدوير في هذا الموضع مقروء بصعوبة في الصورة، فلا يُثبت هنا عدده. {cite:zij-sabi-nallino-byblion p.116}.
+يقول البطاني إن أبعد مسافة للقمر عن الأرض هي ستين جزءا عندما يكون نصف نصف قطر الأرض جزءا واحدا؛ أما بعدته عن سطح الأرض فتتبع من ذلك. يقرأ نصف قطر الحلقة في هذه المرحلة بصعوبة في المسح، لذا لا يتم تسجيل رقمه هنا. {cite:zij-sabi-nallino-byblion p.116}.
 
-## اللازم في الحساب
-إذا كان مركز فلك التدوير في نقطة البُعد الأبعد صار البُعد الأبعد للقمر عن مركز الأرض هو المقدار الذي تُحسب به الرؤية عن ظهر الأرض، وهذا الحساب شرط لإتمام الاختلاف في الكسوفات. {cite:zij-sabi-nallino-byblion p.116}.
+## ما يتطلبه الحساب
+عندما يكون مركز الدائرة في النقطة البعيدة، فإن أبعد مسافة للقمر عن مركز الأرض هي الشكل المستخدم للرؤية من سطح الأرض؛ هذا الحساب هو شرط لإكمال المقطع المنظري في الكسوف. {cite:zij-sabi-nallino-byblion p.116}.

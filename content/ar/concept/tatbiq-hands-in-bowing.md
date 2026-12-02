@@ -1,14 +1,15 @@
 ---
 id: concept/tatbiq-hands-in-bowing
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tatbiq-hands-in-bowing.md}
 ---
-## موجز
-التطبيق أن يجعل المصلي بطن إحدى كفيه على بطن الأخرى ويجعلهما بين ركبتيه وفخذيه في الركوع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5305}
+## نظرة عامة
+تاتبيك هو العابد الذي يضع الجانب الداخلي من راحة اليد على الجانب الداخلي للجانب الآخر ويضعه بين ركبتيه وفخذيه في الانحناء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5305}
 
-## حكمه
-يرى جمهور الفقهاء كراهته، واستدلوا بما روي عن مصعب بن سعد أنه صلى إلى جنب أبيه فطبق بين كفيه، فنهاه أبوه وقال: «كنا نفعله فنهينا عنه، وأمرنا أن نضع أيدينا على الركب». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
+## الحكم
+معظم الفقهاء لا يحبونه، مستشهدين بمعه مصعب بن سعد الذي صلى بجانب والده، وربطت راحتي يديه وحرمه قائلا: «كنا نفعل ذلك ونحرم، وأمرت بوضع أيدينا على الركب». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
 
-## من رأى أنه السنة
-كان عبد الله بن مسعود وصاحباه علقمة والأسود يرون أن السنة التطبيق، وأخذ به إبراهيم النخعي وأبو عبيدة، وعلّل النووي فعلهم بأنه لم يبلغهم الناسخ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
+## الذين اعتبروه السنة
+ابن مسعود ورفاقه القامة والأسود اعتبروا التتبك سنة؛ وأخذها النخاعي وأبو عبيدة، ويشرح النووي أن الإلغاء لم يصلهم بعد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}

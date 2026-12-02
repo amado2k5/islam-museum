@@ -2,26 +2,27 @@
 id: concept/rutab
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/rutab.md}
 ---
 
 ## انتخاب
-ہر قسم کا تازہ توڑا ہوا {cite:canon-ibn-sina-print-v1 p.664}۔
+تمام اقسام سے نئے منتخب کیے گئے {cite:canon-ibn-sina-print-v1 p.664}
 
 ## مزاج
-دوسرے درجے میں گرم، پہلے میں تر، اور کہا گیا کہ اس کی گرمی تری سے زیادہ ہے؛ اس کی سب قسمیں برابر نہیں، بلکہ جو جتنی میٹھی ہو اتنی گرم {cite:canon-ibn-sina-print-v1 p.664}۔
+دوسرے درجے میں گرم، پہلی میں نمی، اور کہا جاتا ہے کہ اس کا درجہ حرارت نمی سے زیادہ ہوتا ہے؛ اس کی اقسام سب برابر نہیں ہوتیں، لیکن جتنا میٹھا ٹائپ ہو، اتنا ہی زیادہ گرم ہوتا ہے {cite:canon-ibn-sina-print-v1 p.664}
 
-## افعال اور خواص
-اس سے پیدا ہونے والا خون جلد سڑنے والا اور ناقص ہے، اور بادام اور جلنجبین اسے درست کرتے ہیں، پہلے کاہو لینے اور آخر میں سرکہ اور سکنجبین لینے کے ساتھ {cite:canon-ibn-sina-print-v1 pp.664-665}۔
+## افعال اور خصوصیات
+نتیجہ خیز خون جلد ہی سڑ جاتا ہے اور کمزور ہو جاتا ہے، اور بادام اور جلانجاپائن اس مسئلے کو حل کرتے ہیں، جس کے آخر میں پہلے سے تیار شدہ سلاد، سرکہ، اور سائکینجیپائن شامل ہوتے ہیں {cite:canon-ibn-sina-print-v1 pp.664-665}
 
-## نظامِ ہضم اور غذا کے اعضاء
-ٹھنڈے معدے کے لیے نافع ہے {cite:canon-ibn-sina-print-v1 p.665}۔
+## خوراک کے اعضاء
+معدے کی سردی کے لیے فائدہ مند {cite:canon-ibn-sina-print-v1 p.665}
 
-## تنفس کے اعضاء
-حنجرہ اور آواز کو نقصان دیتا ہے {cite:canon-ibn-sina-print-v1 p.665}۔
+## روح کے اعضاء
+لیرنکس اور آواز کو نقصان پہنچاتا ہے {cite:canon-ibn-sina-print-v1 p.665}
 
 ## اخراجی اعضاء
-طبیعت کو نرم کرتا ہے {cite:canon-ibn-sina-print-v1 p.665}۔
+یہ پاخانے کو نرم کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.665}
 
 ## رحم، حیض، جنین اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب درج کرتی ہے کہ یہ منی کے جوہر میں اضافہ کرتا ہے {cite:canon-ibn-sina-print-v1 p.665}۔
+کتاب میں ذکر ہے کہ یہ منی میں اضافہ کرتا ہے {cite:canon-ibn-sina-print-v1 p.665}

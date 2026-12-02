@@ -2,11 +2,11 @@
 id: concept/zij-sabi-conjunction-needs-latitude-agreement
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-conjunction-needs-latitude-agreement.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-conjunction-needs-latitude-agreement.md}
 ---
 ## Uzunluk ve genişlik
-İki gezegen genişlikten daha kısa uzunlukta bitişikse, karşılaştırmaları doğru değildir; tam bir karşılaştırma, uzunluk, genişlik ve yön açısından uyuşmadıkça gerçekleşmez ve sonra biri diğerinden yarı kütleye ulaşana kadar çift kalırlar. Eğer zıt taraflardaysa, kavuşum olarak kabul edilmezler. {cite:zij-sabi-nallino-byblion pp.198}
+İki gezegen birbirine yakınsa ve uzunluk olarak genişlikten daha küçükse, karşılaştırmaları yanlıştır; tam bir karşılaştırma ancak uzunluk, genişlik ve yön üzerinde hemfikir olurlarsa ve biri diğerinden yarım kütle uzaklaşana kadar birleşik kalırlarsa elde edilir. Eğer zıt taraflardadırlarsa, kavuşum olarak kabul edilmezler. {cite:zij-sabi-nallino-byblion pp.198}
 
-## Nesnelerin Yakınlığı
-İki cismin toplamının yarısı, iki gezegen arasındaki yakınsama derecesini gösterir; bu da yukarıda bahsedilen çaprazlara işaret eder. {cite:zij-sabi-nallino-byblion p.198}
+## Yakın nesneler
+Her iki cismin sayısının yarısı, iki gezegen arasındaki yakınsama derecesini gösterir ve bu da bahsedilen çapa atıfta bulunur. {cite:zij-sabi-nallino-byblion p.198}

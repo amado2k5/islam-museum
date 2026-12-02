@@ -1,12 +1,13 @@
 ---
-id: "event/author-charges-ibn-al-fadl-with-deviant-doctrine-at-al-mudhaykhira-in-297-ah"
+id: event/author-charges-ibn-al-fadl-with-deviant-doctrine-at-al-mudhaykhira-in-297-ah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/author-charges-ibn-al-fadl-with-deviant-doctrine-at-al-mudhaykhira-in-297-ah.md}
 ---
 
-## موجز
-يتهم المؤلف ابن الفضل، بعد عودته إلى المذيخرة، بإظهار المجوسية والأمر بما حرّمه الإسلام، وبقتل من امتنع. والمتحف ينقل هذه الاتهامات بوصفها اتهامات المؤلف، لا وقائع مثبتة.
+## نظرة عامة
+في المضحية، يتهم المؤلف ابن الفضل بإعلان المجوسية، وإصدار أوامر لأعمال يحظرها الإسلام، وقتل من رفض. يسجل المتحف هذه التهم كتهم من المؤلف، وليس كحقائق مثبتة.
 
 ## تفصيل
-فلما صاروا إلى المذيخرة أظهر ابن الفضل المجوسية، وأمرهم بنكاح المحارم وشرب الخمر، وحرم الحلال وأحل الحرام، وأن من امتنع قُتل. ويذكر المؤلف أن أمره شمل أفعالا محرمة في حق النساء. ويذكر أيضا أنه رفض ما جاء به الإسلام، وادعى لنفسه صفة لا تكون إلا لله.
+يذكر الكتاب أنه في المتضيخرة اعتنق ابن الفضل المجوسية، وأمر بالزواج بدرجات محرمة وشرب الخمر، وأعلن الحلال محرما والمحرم، وأمر بقتل من يرفض. ويضيف أن أوامره شملت أفعالا ضد النساء وصفها المؤلف بأنها محرمة، وأنه رفض ما يعلمه الإسلام وادعى لقبا يخص الله وحده. هذه هي التهم التي وجهها المؤلف نفسه، كتبت من جهة الهادي. السرد التفصيلي للأفعال ضد النساء غير مرتب هنا.

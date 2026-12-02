@@ -2,10 +2,11 @@
 id: event/damascus-ismaili-massacre-523
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/damascus-ismaili-massacre-523.md}
 ---
 ## خلاصہ
-سنہ 523ھ میں دمشق میں تقریباً چھ ہزار ایسے افراد قتل کیے گئے جن پر اسماعیلی عقیدے کا الزام لگایا جاتا تھا {cite:shadharat-dhahab p. 546}۔
+523 ہجری میں، دمشق میں تقریبا 6,000 افراد جن پر اسماعیلی مذہب سے تعلق کا الزام تھا، قتل کیے گئے {cite:shadharat-dhahab p. 546}.
 
 ## پس منظر
-بہرام الاستراباذی شام میں داخل ہوا تو اس نے کئی لوگوں کے دل میں اپنا مقصد چھپا رکھا تھا۔ طغتکین نے اسے بانیاس کا حاکم بنا دیا، جو طغتکین کی بری ترین غلطیوں میں سے تھا۔ بہرام نے دمشق میں ایک داعی مقرر کیا، اس کے پیروکار وہاں بڑھ گئے، اور اس نے شام کے کئی قلعوں پر قبضہ کر لیا، جن میں قدموس بھی شامل تھا، اور بانیاس کی امان فرنگیوں کے حوالے کر دی گئی۔ {cite:shadharat-dhahab p. 546}
+بہرام الاستراآبادی شام میں داخل ہوا اور خفیہ طور پر اپنے پیروکاروں کی بڑی تعداد کو وہاں جمع کیا۔ اس نے اسے ٹائٹاکین، بانیاس میں مقرر کیا، جو ٹائٹاکین کے غلط فیصلوں میں سے ایک تھا، اور اسے دمشق میں بہرام کے لیے اسماعیلی مبلغ مقرر کیا گیا۔ اس کے حامیوں کی تعداد بڑھی اور انہوں نے کئی شامی قلعوں پر قبضہ کر لیا، جن میں العاقدس بھی شامل تھا۔ بنیاس کی حفاظت فرانکوں کے سپرد کر دی گئی {cite:shadharat-dhahab p. 546}.

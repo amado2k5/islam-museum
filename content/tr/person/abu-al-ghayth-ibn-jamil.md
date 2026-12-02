@@ -2,11 +2,11 @@
 id: person/abu-al-ghayth-ibn-jamil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-al-ghayth-ibn-jamil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abu-al-ghayth-ibn-jamil.md}
 ---
-## Özet
-Yemen şeyhlerinin şeyhi Ebu el-Ghaith bin Cemil; görevinin başında yolun önünde bir mızrak gibiydi. Kervana binmek için pusuda beklerken, 'Ey gözün sahibi, gözünü göze al.' Bir an onu rahatsız etti ve Allah'a döndü, iradesinin samimiyetini ortaya koydu. {cite:shadharat-dhahab p. 264-265}
+## Genel Bakış
+Yemen şeyhlerinin şeyhi Ebu el-Ghay bin Jamil, ilişkisinin başında kurnaz bir hırsızdı—bir kervan beklerken, "Gözün koruyucusu, sana bir göz var" diye bağıran bir ses duydu ve bu ses onu sarsacak kadar güçlü bir şekilde üzerine düştü; Allah'a döndü ve hedefin samimiyetini gösterdi. {cite:shadharat-dhahab p. 264-265}
 
-## arkadaşı
-İlk olarak Şeyh Ali bin Aflah el-Zubeydi eşlik etti, ardından Şeyh Ali el-Ahdal vardı; okuma yazma bilmiyordu ve hakikatler, parlak durumlar ve görünür mucizeler teolojisine sahipti; hakkında bir tasavvuf kitabı yazıldı. {cite:shadharat-dhahab p. 264-265}
+## Şirketi
+Önce Şeyh Ali bin İflah El-Zubeydi ile, sonra Şeyh Ali El-Ahl ile kaldı; okuma yazma bilmiyordu ve gerçekler, şaşırtıcı durumlar ve görünür mucizeler üzerine bir söylem yaptı, onun hakkında Sufizm hakkında bir kitap yazdı. {cite:shadharat-dhahab p. 264-265}

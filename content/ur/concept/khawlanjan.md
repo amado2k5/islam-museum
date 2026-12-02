@@ -2,28 +2,29 @@
 id: concept/khawlanjan
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/khawlanjan.md}
 ---
 ## ماہیت
-مڑے ہوئے ٹکڑے، سرخ اور سیاہ، تیز ذائقے والے، خوشبودار اور ہلکے، چین کے ملک سے لائے جاتے ہیں؛ ماسرجویہ نے کہا کہ یہ عین خسرودارو ہے {cite:canon-ibn-sina-print-v1 p.709}۔
+مڑے ہوئے سرخ اور سیاہ ٹکڑے، تیز ذائقے والے، خوشبودار اور ہلکے پھلکے ہوئے، چین سے لائے گئے؛ ماسرجاوی نے کہا کہ انہوں نے خود دارو کو کھو دیا {cite:canon-ibn-sina-print-v1 p.709}
 
 ## مزاج
-دوسرے درجے میں گرم خشک {cite:canon-ibn-sina-print-v1 p.709}۔
+گرم اور خشک دوسری کلاس {cite:canon-ibn-sina-print-v1 p.709}
 
-## افعال اور خواص
-لطیف اور ہواؤں کو تحلیل کرنے والا {cite:canon-ibn-sina-print-v1 p.709}۔
+## افعال اور خصوصیات
+چھپی ہوئی اور مدھم ہوتی ہوائیں {cite:canon-ibn-sina-print-v1 p.709}
 
 ## زینت
-سانس کو خوشبودار کرتا ہے {cite:canon-ibn-sina-print-v1 p.709}۔
+روح کو میٹھا بناتا ہے {cite:canon-ibn-sina-print-v1 p.709}
 
-## غذائی اعضاء
-معدے کے لیے اچھا اور کھانا ہضم کرنے والا {cite:canon-ibn-sina-print-v1 p.709}۔
+## خوراک کے اعضاء
+معدے اور ہاضمے کے لیے فائدہ مند {cite:canon-ibn-sina-print-v1 p.709}
 
 ## اخراجی اعضاء
-قولنج اور گردوں کے درد میں نافع ہے {cite:canon-ibn-sina-print-v1 p.709}۔
+کولک اور گردے کے درد کے لیے فوائد {cite:canon-ibn-sina-print-v1 p.709}
 
 ## رحم، حیض، جنین اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب کہتی ہے کہ یہ باہ میں مدد دیتا ہے؛ کتاب سے منسوب نقل، بلا سفارش {cite:canon-ibn-sina-print-v1 p.709}۔
+کتاب کہتی ہے کہ یہ خواہش میں مدد دیتی ہے؛ ایک رپورٹ جو کتاب سے منسوب ہے، بغیر کسی سفارش کے {cite:canon-ibn-sina-print-v1 p.709}
 
-## متبادل
-کتاب اس کا بدل «قرفہ قرنفل» بتاتی ہے، دونوں لفظ ساتھ ساتھ چھپے ہیں اور درمیان میں کوئی حرف عطف نہیں {cite:canon-ibn-sina-print-v1 p.709}۔
+## متبادل کھلاڑی
+کتاب میں ایک متبادل کا ذکر ہے، "لونگ دار چینی"، جہاں دونوں الفاظ ایک ساتھ چھپے ہیں بغیر کسی جڑنے والے الفاظ کے {cite:canon-ibn-sina-print-v1 p.709}

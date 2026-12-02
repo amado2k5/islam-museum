@@ -1,15 +1,16 @@
 ---
 id: event/the-prophets-dream-of-the-lofty-assembly
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/the-prophets-dream-of-the-lofty-assembly.md}
 ---
 
 ## القصة
-في الترمذي حديث قدسي أن النبي قال: أتاني الليلة ربي تبارك وتعالى في أحسن صورة، أحسبه قال في المنام، فقال: يا محمد هل تدري فيم يختصم الملأ الأعلى؟ قال: قلت: لا. قال: فوضع يده بين كتفي... {cite:jami-al-tirmidhi} [[passage/tirmidhi-3233|الترمذي 3233]].
+في جامع الترمذي حديث قدسي قال فيه النبي: الليلة جاءني ربي المبارك والسلم إلى أجمل صورة — أعتقد أنه قال في حلم — وقال: يا محمد، هل تعرف عن ماذا يخلافون المجلس الأعلى؟ قلت: لا. وضع يده بين كتفي. {cite:jami-al-tirmidhi} [[passage/tirmidhi-3233|ترمذي 3233]].
 
 ## المعنى
-هذا الحديث القدسي من نصوص الرؤيا التي فيها مخاطبة ربانية؛ وفيه أن رؤيا النبي قد تكون في يقظة أو مناما على اختلاف الروايات {cite:jami-al-tirmidhi}.
+هذا الحديث القدسي هو من نصوص الرؤية التي تحتوي على خطاب إلهي؛ قد تكون رؤية النبي في اليقظة أو النوم حسب الروايات المختلفة {cite:jami-al-tirmidhi}.
 
 ## ملاحظات
-من نصوص الرؤيا والملائكة في الترمذي؛ يعرضه المتصفح في قسمي الأحلام والملائكة {cite:jami-al-tirmidhi}.
+من بين نصوص الرؤية والملائكة في ترميذي؛ يعرض هذا المتصفح ذلك في أقسام الأحلام والملائكة {cite:jami-al-tirmidhi}.

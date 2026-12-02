@@ -2,13 +2,13 @@
 id: event/luqa-nastura
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/luqa-nastura.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/luqa-nastura.md}
 ---
 ## Visión general
-Al-Mas'udi dice que el Profeta salió hacia Siria en el comercio de Khadija con su siervo Maysara. El monje Nestor lo miró desde su ermita, cuando una nube lo cubría con su sombra, y dijo que este es un profeta y el último de los profetas. {cite:muruj-al-dhahab p. 569-570}
+Según Al-Mas'udi, el Profeta fue a Siria por asuntos comerciales de Jadija, acompañado por su sirviente Maysara. El monje Néstor lo observaba desde su ermita, mientras una nube le protegía del sol, y afirmó que era un profeta y el último de los profetas. {cite:muruj-al-dhahab p. 569-570}
 
 ## Cronología
-Al-Mas'udi lo sitúa cuatro años, nueve meses y seis días después de la guerra de al-Fujjar, y antes de la construcción de la Ka'ba. {cite:muruj-al-dhahab p. 569-570}
+Al-Mas'udi sitúa este acontecimiento cuatro años, nueve meses y seis días después de la guerra de al-Fujjar, y antes de la construcción de la Ka'ba. {cite:muruj-al-dhahab p. 569-570}
 
-Este es un relato que al-Mas'udi transmite. El museo lo presenta tal como él lo da, y necesita una fuente adicional.
+Esta es una historia relatada por Al-Mas'udi. El museo la presenta tal y como la transmitió, pero requiere una fuente adicional.

@@ -1,15 +1,16 @@
 ---
 id: group/tanukh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/tanukh.md}
 ---
-## موجز
-تنوخ قبيلة يسوق المسعودي نسبها هكذا: تنوخ بن مالك بن فهم بن تيم اللات بن الأزد بن وبرة بن ثعلبة بن حلوان بن عمران بن الحاف بن قضاعة بن مالك بن حمير. {cite:muruj-al-dhahab p.425}
+## نظرة عامة
+تنوخ هي قبيلة يعطي نسبها المسعودي كما يلي: تنوخ بن مالك بن فهم بن تيم اللات بن الأزد بن وبارة بن ثعلبة بن حلوان بن عمران بن الحافي بن القوداء بن مالك بن الحميار. {cite:muruj-al-dhahab p.425}
 
 ## ملوكهم
-يذكر المسعودي أن أول من ملك من تنوخ النعمان بن عمرو بن مالك، ثم ابنه عمرو، ثم الحواري بن النعمان. ويقول إنه لم يملك من تنوخ غيرهم. {cite:muruj-al-dhahab p.425}
+يروي المسعودي أن أول من حكم تنوح كان النعمان بن عمرو بن مالك، ثم ابنه عمرو، ثم الحواري بن النعمان. يقول إنه لم يحكم أحد آخر تنخ غيرهم. {cite:muruj-al-dhahab p.425}
 
-ثم وردت سليح الشام فغلبت على تنوخ وتنصّرت. {cite:muruj-al-dhahab p.425}
+ثم جاء صالح إلى سوريا، وتغلب على تانوخ وأصبح مسيحيا. {cite:muruj-al-dhahab p.425}
 
-يحتاج إلى مصدر إضافي: التواريخ، ومصدر ثانٍ لما سبق.
+غير مغطى هنا: التواريخ، ومصدر ثان لما سبق. هناك حاجة إلى مصدر ثان.

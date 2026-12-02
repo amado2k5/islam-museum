@@ -1,26 +1,28 @@
 ---
 id: concept/sus
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/sus.md}
 ---
 
 ## الطبع
-أصله معتدل، فإن ضرب إلى شيء ضرب إلى حرارة ورطوبة {cite:canon-ibn-sina-print-v1 p.593}.
+جذوره معتدلة، وإذا كانت تميل إلى شيء ما، تميل إلى الدفء والرطوبة {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## الأورام والبثور
-عصارته على الداحس، وكذلك أصله {cite:canon-ibn-sina-print-v1 p.593}.
+عصاره تترسب على نبات الويتلو، وكذلك جذوره {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## الجراح والقروح
-عصارته للجراحات {cite:canon-ibn-sina-print-v1 p.593}.
+عصيره مخصص للجروح {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## أعضاء الصدر
-يلين قصبة الرئة وينقيها، وينفع الرئة والحلق، ويصفي الصوت {cite:canon-ibn-sina-print-v1 p.593}.
+يقوم بتليين وتنظيف القصبة الهوائية، ويساعد الرئتين والحلق، وينقي الصوت {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## أعضاء الغذاء
-يسكن العطش لرطوبته، وكذلك ينفع من التهاب المعدة {cite:canon-ibn-sina-print-v1 p.593}.
+يروي العطش بفضل رطوبته ويساعد أيضا في تخفيف التهاب المعدة {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## أعضاء النفض
-أصله ينفع من الظفرة وعصارته أقوى، وينفع حرقة البول وقروح الكلى والمثانة وجربها {cite:canon-ibn-sina-print-v1 p.593}.
+يذكر الكتاب جذر الجمد الجنبي، الذي يكون عصيره أقوى، وكذلك لاحتراق البول وللقرح وقشور الكلى والمثانة {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## الحميات
-ينفع من الحميات العتيقة {cite:canon-ibn-sina-print-v1 p.593}.
+يساعد في الحمى القديمة {cite:canon-ibn-sina-print-v1 p.593}.

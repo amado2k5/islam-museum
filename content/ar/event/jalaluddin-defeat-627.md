@@ -1,14 +1,15 @@
 ---
 id: event/jalaluddin-defeat-627
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/jalaluddin-defeat-627.md}
 ---
-## موجز
-في رمضان سنة 627هـ كسر خصوم جلال الدين الخوارزمي جيشه، كما يروي ابن العماد. {cite:shadharat-dhahab p.127}
+## نظرة عامة
+في رمضان 627 ه كسر أعداء جلال الدين الخوارزمي جيشه، كما يروي ابن العماد. {cite:shadharat-dhahab p.127}
 
-## الخبر
-خاف أهل الشام وغيرهم من الخوارزمية، فاتفقوا على حرب جلال الدين، والتقوه في رمضان فكسروه واستباحوا عسكره. وهرب إلى خلاط في سبعة أنفس، ثم إلى أذربيجان. {cite:shadharat-dhahab p.127}
+## الحساب
+كان شعب سوريا وغيرهم يخشى الخوارزميين، ووافقوا على شن حرب على جلال الدين. قابلوه في رمضان، وهزموه ونهبوا معسكره. فر إلى خلات مع سبعة رجال، ثم إلى أذربيجان. {cite:shadharat-dhahab p.127}
 
-## الصلح
-أرسل جلال الدين إلى الملك الأشرف يطلب الصلح، وأمنت خلاط. وينقل ابن العماد عن الموفق عبد اللطيف أن الخوارزمية هُزموا بيسير من المؤونة. {cite:shadharat-dhahab p.127}
+## السلام
+أرسل جلال الدين إلى الملك الأشرف طالبا السلام، وحصل خلات على الأمان. ينقل ابن العماد من الموفاق عبد اللطيف أن خوارزميين هزموا بقليل من المؤن. {cite:shadharat-dhahab p.127}

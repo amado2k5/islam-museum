@@ -2,26 +2,27 @@
 id: concept/mughath
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mughath.md}
 ---
 
 ## ماہیت اور انتخاب
-بعض نے کہا کہ یہ جنگلی انار کی جڑ ہے، جو اس بات سے میل نہیں کھاتا کہ اس کا بیج باہ کو موافق ہے اور اسے قوت سے حرکت دیتا ہے {cite:canon-ibn-sina-print-v1 p.559}۔
+کچھ لوگوں نے کہا کہ یہ جنگلی انار کی جڑ ہے، جو یہ خبر نہیں دیتا کہ اس کے بیج جنسی صلاحیت کے لیے موزوں ہیں اور اسے شدید تحریک دیتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## مزاج
-دوسرے درجے تک گرم اور تیسرے میں تر {cite:canon-ibn-sina-print-v1 p.559}۔
+درجہ حرارت دوسری ڈگری اور تیسری ڈگری پر نمی ہوتی ہے {cite:canon-ibn-sina-print-v1 p.559}.
 
-## افعال اور خواص
-اعضاء کو قوت دیتا ہے {cite:canon-ibn-sina-print-v1 p.559}۔
+## افعال اور خصوصیات
+اعضاء کو مضبوط کرتا ہے {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## زینت
-موٹا کرتا ہے {cite:canon-ibn-sina-print-v1 p.559}۔
+وہ بڑھتا ہے {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## جوڑ
-لیپ کیا جائے تو موچ، ٹوٹ اور پٹھوں کی کمزوری میں مفید ہے؛ نقرس اور تشنج میں مفید ہے اور جوڑوں کی سختی کے لیے اچھا ہے {cite:canon-ibn-sina-print-v1 p.559}۔
+کمپریس کے طور پر استعمال ہونے سے یہ مڑنے، فریکچر، اور پٹھوں کی کمزوری سے لڑنے میں مدد دیتا ہے؛ یہ گاؤٹ اور درد میں مدد دیتا ہے، اور جوڑوں کی سختی کے لیے فائدہ مند ہے۔ {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## سینہ اور سانس
-حلق اور پھیپھڑے کی سختیوں کو نرم کرتا ہے {cite:canon-ibn-sina-print-v1 p.559}۔
+گلے اور پھیپھڑوں کی سختی کو کم کرتا ہے {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## رحم، حیض اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب کے مطابق یہ باہ کو حرکت دیتا ہے، خصوصاً اس کا بیج {cite:canon-ibn-sina-print-v1 p.559}۔
+کتاب کہتی ہے کہ یہ جنسی خواہش کو جگاتا ہے، خاص طور پر اس کے بیج کو {cite:canon-ibn-sina-print-v1 p.559}.

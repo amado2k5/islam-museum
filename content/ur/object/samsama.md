@@ -2,12 +2,13 @@
 id: object/samsama
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/object/samsama.md}
 ---
 ## خلاصہ
-[[person/amr-ibn-madikarib|عمرو بن معد یکرب]] الزبیدی کی مشہور تلوار۔ مہدی نے اسے موسیٰ الہادی کو بخش دیا۔ {cite:muruj-al-dhahab p.323-324}
+تلوار [[person/amr-ibn-madikarib|عمرو بن معاد کراب]] الزبیدی، مشہور شخص۔ اس نے اسے مہدی کو موسیٰ الہادی کو دیا۔ {cite:muruj-al-dhahab p.323-324}
 
-## خبر
-ہادی خلیفہ ہوئے تو تلوار منگوائی اور اسے اپنے سامنے رکھا، ساتھ دینار کی ایک تھیلی تھی، اور شاعروں کو اجازت دی کہ اس پر کہیں۔ ابن یامین البصری نے سب سے پہلے کہا: «حاز صمصامة الزبيدي عمرو»۔ {cite:muruj-al-dhahab p.323-324}
+## خبریں
+الہادی کے خلافت سنبھالنے کے بعد، انہوں نے تلوار طلب کی اور اسے اپنے سامنے دیناروں کے گٹھے کے ساتھ رکھا، تاکہ شاعروں کو اس کے بارے میں بات کرنے کا موقع ملے۔ ابن یامین البصری نے بحث کا آغاز اس طرح کیا: "الزبیدی کے متن نے عمرو حاصل کیا۔" {cite:muruj-al-dhahab p.323-324}
 
-پھر ہادی نے تلوار اسے بخش دی، اور اس نے تھیلی شاعروں میں بانٹ دی۔ بعد میں ہادی نے اس سے پچاس ہزار میں خرید لی۔ {cite:muruj-al-dhahab p.323-324}
+الہادی نے اسے دیا، اور مکاتل نے اسے شاعروں میں تقسیم کیا۔ پھر الہادی نے اسے پچاس ہزار میں خریدا۔ {cite:muruj-al-dhahab p.323-324}

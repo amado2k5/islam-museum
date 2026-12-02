@@ -2,26 +2,27 @@
 id: concept/tamr-hindi
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/tamr-hindi.md}
 ---
 
 ## ماہیت
-معروف؛ ہندوستان سے لایا جاتا ہے {cite:canon-ibn-sina-print-v1 p.686}۔
+مشہور ہے؛ بھارت سے درآمد شدہ {cite:canon-ibn-sina-print-v1 p.686}
 
 ## انتخاب
-سب سے اچھا اور عمدہ نیا تازہ ہے جو مرجھایا نہ ہو اور سکڑا نہ ہو، اور جس کی کھٹاس سچی ہو {cite:canon-ibn-sina-print-v1 p.686}۔
+سب سے بہترین اور سب سے بہترین وہ تازہ نیا ہے جو مرجھایا یا مرجھایا نہیں، اور اس کی اصل تیزابیت {cite:canon-ibn-sina-print-v1 p.686}
 
 ## مزاج
-دوسرے درجے میں سرد خشک {cite:canon-ibn-sina-print-v1 p.686}۔
+سرد اور خشک سیکنڈ کلاس {cite:canon-ibn-sina-print-v1 p.686}
 
-## افعال اور خواص
-اجاص سے زیادہ لطیف اور کم تر تری والا مسہل {cite:canon-ibn-sina-print-v1 p.686}۔
+## افعال اور خصوصیات
+EGAS کے مقابلے میں زیادہ درست جراثیم کش اور کم نمی {cite:canon-ibn-sina-print-v1 p.686}
 
-## نظامِ ہضم اور غذا کے اعضاء
-قے اور بخاروں کی پیاس میں نافع ہے، اور بہت قے سے ڈھیلے ہو جانے والے معدے کو سکیڑتا ہے {cite:canon-ibn-sina-print-v1 p.686}۔
+## خوراک کے اعضاء
+یہ بخار کی صورت میں قے اور پیاس کو بہتر بناتا ہے، اور بار بار قے کی وجہ سے ڈھیلا معدہ سخت کرتا ہے {cite:canon-ibn-sina-print-v1 p.686}
 
 ## اخراجی اعضاء
-صفرا کو خارج کرتا ہے؛ کتاب اس کے جوشاندے کی خوراک کی مقدار بتاتی ہے جو یہاں چھوڑ دی گئی {cite:canon-ibn-sina-print-v1 p.686}۔
+وہ زرد صفرا کھولتا ہے؛ کتاب میں اس کے خاص ابالنے کی خوراک کا ذکر ہے، جو یہاں چھوڑا گیا ہے {cite:canon-ibn-sina-print-v1 p.686}
 
 ## بخار
-غشی اور بے چینی والے بخاروں میں نافع ہے، خاص طور پر جب طبیعت کے نرم ہونے کی ضرورت ہو {cite:canon-ibn-sina-print-v1 p.686}۔
+یہ بخار، بے ہوشی اور دست کے لیے فائدہ مند ہے، خاص طور پر جب آنتوں کو نرم کرنے کی ضرورت ہو {cite:canon-ibn-sina-print-v1 p.686}

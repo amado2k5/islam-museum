@@ -2,12 +2,13 @@
 id: event/plague-839
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/plague-839.md}
 ---
 ## خلاصہ
-ابن العماد نے اپنی «شذرات الذہب» میں سنہ 839ھ کی ایک وسیع طاعون کی لہر درج کی ہے۔ یہ برسا دام میں ایک بڑے طاعون سے شروع ہوئی، جو چار ماہ جاری رہا، پھر عمان کے علاقوں میں وبا پھیل گئی۔ {cite:shadharat-dhahab}
+ابن العماد نے *شذرہ الذهب* میں 839 ہجری میں طاعون کی وسیع لہر کا ذکر کیا ہے۔ یہ ایک عظیم طاعون سے شروع ہوا جو فارس میں چار ماہ تک جاری رہا، پھر وبا عمان کی سرزمین تک پہنچی۔ {cite:shadharat-dhahab}
 
 ## پھیلاؤ
-طاعون ہرات میں پھیل گیا، اور ماخذ کے مطابق کہا گیا ہے کہ وہاں مرنے والوں کی تعداد آٹھ لاکھ تھی۔ پھر وبا یمن کے سارے علاقوں، بربر کے علاقوں اور حبشہ تک پھیل گئی۔ {cite:shadharat-dhahab}
+وبا ہرات میں پھیلی، اور ذرائع کے مطابق کہا جاتا ہے کہ وہاں آٹھ لاکھ لوگ مارے گئے۔ یہ وبا پھر یمن، بربر علاقوں اور حبشہ میں پھیل گئی۔ {cite:shadharat-dhahab}
 
-اس واقعے کی تاریخ ہجری سال سے اخذ کی گئی ہے، اور یہاں جس ماخذ پر انحصار ہے وہ کوئی مخصوص صفحہ نہیں دیتا۔ اس کے لیے اضافی ماخذ درکار ہے۔
+اس واقعے کی تاریخ ہجری سال سے لی گئی ہے۔ یہاں حوالہ دیا گیا ماخذ کسی مخصوص صفحے کا ذکر نہیں کرتا؛ ایک اضافی ماخذ کی ضرورت ہے۔

@@ -1,17 +1,18 @@
 ---
 id: event/muhallab-khurasan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/muhallab-khurasan.md}
 ---
-## موجز
-يذكر البلاذري في «فتوح البلدان» أن الحجاج بن يوسف ولي خراسان مع العراقين، فولى عليها [[person/al-muhallab-ibn-abi-sufra|المهلب بن أبي صفرة]] سنة 99. والمهلب اسمه ظالم بن سراق، من الأزد، ويكنى أبا سعيد. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلذوري في "فتوح البلدان" أن الحجاج بن يوسف منح والية خراسان مع العراقين، وعين [[person/al-muhallab-ibn-abi-sufra|المحلبة بن أبي سفرا]] وفوقها في عام 99 ه. كان اسم المحل ظالم بن سراق من العزد، وكونيه أبو سعيد. {cite:futuh-buldan-maarif-1407}
 
-## غزواته
-غزا مغازي كثيرة، وفتح الختل وقد انتقضت، وفتح خجنده. فأدت إليه السغد الأتاوة، وغزا كش ونسف. {cite:futuh-buldan-maarif-1407}
+## حملاته
+شن العديد من الحملات، واحتل الخوتال التي تمردت، واحتل خوجندة. دفع له الصغديون الجزية، فهاجم كوش ونصاف. {cite:futuh-buldan-maarif-1407}
 
 ## وفاته
-رجع فمات بزاغول من مرو الروذ بالشوصة. وكان بدء علته الحزن على ابنه [[person/al-mughira-ibn-al-muhallab|المغيرة بن المهلب]]. {cite:futuh-buldan-maarif-1407}
+عاد وتوفي في زغول في مرو الروض في الشوشة. كان بداية مرضه حزنا على ابنه [[person/al-mughira-ibn-al-muhallab|المغيرة بن المحلوب]]. {cite:futuh-buldan-maarif-1407}
 
 ## ما لم يُذكر هنا
-لا تتضمن البيانات رقم الصفحة. وتحتاج السنة المذكورة (99) إلى مصدر ثانٍ، لأن البيانات لا تحمل تاريخاً مؤرخاً للحدث.
+البيانات لا تتضمن رقم صفحة. السنة المذكورة ⁦(99 ه)⁩ تحتاج إلى مصدر ثان، لأن البيانات لا تعطي سجلا مؤرخا للحدث.

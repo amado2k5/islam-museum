@@ -2,10 +2,11 @@
 id: concept/zij-sabi-shape-of-the-crescent-drawn-by-its-tips
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-shape-of-the-crescent-drawn-by-its-tips.md}
 ---
 ## خلاصہ
-البتانی بیان کرتے ہیں کہ ہلال کو کس طرح بنایا جائے جیسا وہ نظر آتا ہے: اس کے دونوں طرفین کا اعتدال، بروجی پٹی سے ان کا میل، اور روشنی کی مقدار۔ چاند کا دائرہ اور اس میں روشن حصہ سورج کے فاصلے کے اجزاء کے مطابق کھینچا جاتا ہے، اور دونوں طرفوں کا میل خطِ اعتدال کے مقابل معلوم کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.135}۔
+الباطانی بیان کرتے ہیں کہ ہلال کو کیسے دیکھتے ہوئے بنایا جائے: اس کے سروں کی استحکام، زودیاک بیلٹ سے ان کا جھکاؤ، اور روشنی کی مقدار۔ وہ چاند اور اس کے اندر روشن حصہ سورج سے فاصلے کے مطابق بناتے ہیں، اور دونوں سروں کے اعتدال کے ساتھ جھکاؤ تلاش کرتے ہیں۔ {cite:zij-sabi-nallino-byblion p.135}.
 
-## معاون خطوط
-وہ دائرے کو دو قطروں سے تقسیم کرتے ہیں اور افق سے عمودی خطوط کھینچتے ہیں؛ ہلال جس نقطے تک پہنچتا ہے وہ ان خطوط کی محیط کے ساتھ تقاطع سے متعین ہوتا ہے، اور روشنی کی مقدار ہر عدد کے اجزاء پر پڑھی جاتی ہے۔ {cite:zij-sabi-nallino-byblion p.136}۔
+## رہنما اصول
+دائرہ دو ترچھوں سے تقسیم ہوتا ہے اور افق سے عمودی لکیریں کھینچی جاتی ہیں؛ وہ نقطہ جہاں ہلال پہنچتا ہے وہ اس جگہ مقرر ہوتا ہے جہاں یہ خطوط سمندر سے ملتی ہیں، اور ہر حصے کی گنتی پر روشنی کی مقدار پڑھی جاتی ہے۔ {cite:zij-sabi-nallino-byblion p.136}.

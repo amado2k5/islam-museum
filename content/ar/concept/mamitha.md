@@ -1,20 +1,22 @@
 ---
 id: concept/mamitha
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/mamitha.md}
 ---
 
 ## الماهية والاختيار
-هي أمثال بلاليظ صفر اللون إلى السواد سهلة الكسر، فيها مرارة وجوهر مائي وأرضي، وبرودة مائيتها غير شديدة بل كماء الغدران، وأصلها حشيشة تكون بمنبج ساطعة الرائحة مرة الطعم زعفرانية العصارة {cite:canon-ibn-sina-print-v1 p.567}.
+كتل من الأصفر إلى الأسود، سهلة الكسر، مع مرارة ومادة مائية وترابية؛ برودة مياهه ليست شديدة بل مثل ماء البركة؛ أصلها عشبة في منبج ذات رائحة قوية، وطعم مر، وعصيرته ذات لون الزعفران {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## الطبع
-باردة يابسة في الأولى {cite:canon-ibn-sina-print-v1 p.567}.
+بارد وجاف من الدرجة الأولى {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## الأفعال والخواص
-قابض قبضاً صالحاً {cite:canon-ibn-sina-print-v1 p.567}.
+قابض بدرجة الصوت {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## الأورام والبثور
-نافع من الأورام الحارة الغليظة، ويشفي الحمرة غير القوية العظيمة في الأبدان الصلبة دون الصغيرة والأبدان الناعمة لأنه يفرط عليها بالتجفيف {cite:canon-ibn-sina-print-v1 p.567}.
+مفيد للتورمات الكثيفة الساخنة، ويعالج القرمزيات التي ليست قوية أو جيدة في الأجسام الصلبة، ولكن ليست الصغيرة أو في الأجسام اللينة، لأنها تجففها أكثر من اللازم {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## أعضاء العين
-ينفع في أدوية الرمد في ابتدائه {cite:canon-ibn-sina-print-v1 p.567}.
+يساعد في علاج التهاب العيون عند بدايته {cite:canon-ibn-sina-print-v1 p.567}.

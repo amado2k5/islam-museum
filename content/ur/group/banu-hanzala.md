@@ -2,15 +2,16 @@
 id: group/banu-hanzala
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/banu-hanzala.md}
 ---
-## خلاصہ
-یہ [[group/banu-tamim|تمیم]] کی ایک شاخ ہے، یعنی بنو حنظلہ بن مالک بن زید مناۃ بن تمیم۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+شاخ [[group/banu-tamim|تمیم]]: بنو حنزالہ بن ملک بن زید منات بن تمیم۔ {cite:futuh-buldan-maarif-1407}
 
 ## مالک بن نویرہ کے ساتھ
-نبی نے مالک بن نویرہ کو ان کی زکوٰۃ پر مقرر کیا تھا۔ جب نبی کی وفات ہوئی تو انہوں نے ان کے ہاتھ میں جو فرائض تھے وہ چھوڑ دیے اور ان سے کہا: اپنے مال کا معاملہ خود سنبھالو، اے بنو حنظلہ۔ {cite:futuh-buldan-maarif-1407}
+نبی نے مالک ابن نویرہ کو ان کی صدقہ جمع کرنے کے لیے مقرر کیا۔ جب وہ وفات پا گئے تو ملک نے ملک کو ان کے ذمہ داریوں سے آزاد کر دیا اور کہا: "تمہاری دولت تمہارے معاملات سے ہے، اے حنزلہ کے بیٹو۔" {cite:futuh-buldan-maarif-1407}
 
-ابو قتادہ انصاری نے مالک کے قتل کے قصے میں گواہی دی کہ انہوں نے ہتھیار رکھ دیے تھے اور اذان دی تھی۔ {cite:futuh-buldan-maarif-1407}
+ابو قتادہ الانصاری نے ملک کے قتل کی روایت میں گواہی دی کہ انہوں نے اپنے ہتھیار رکھ دیے اور اذان بن گئے۔ {cite:futuh-buldan-maarif-1407}
 
-## سجاح
-انہی میں سے سجاح بنت اوس تھیں، اور کہا گیا ہے کہ وہ بنت الحارث تھیں، جنہوں نے ارتداد کے واقعات میں نبوت کا دعویٰ کیا۔ {cite:futuh-buldan-maarif-1407}
+## ساجہ
+ان میں السجاح بنت اوس بھی شامل تھے، یا کہا جاتا ہے بنت الحارث، جنہوں نے ارتداد کے واقعات کے دوران نبوت کا دعویٰ کیا۔ {cite:futuh-buldan-maarif-1407}

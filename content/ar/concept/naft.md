@@ -1,35 +1,37 @@
 ---
 id: concept/naft
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/naft.md}
 ---
 
 ## الماهية والاختيار
-الأبيض معروف النوع، والأسود هو صفوة القار البابلي وغيره {cite:canon-ibn-sina-print-v1 p.581}.
+الأبيض هو النوع المعروف، والأسود هو النقاء في نغمة بابل وغيرها {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## الطبع
-حار يابس إلى الرابعة {cite:canon-ibn-sina-print-v1 p.581}.
+حار وجاف حتى الدرجة الرابعة {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## الأفعال والخواص
-لطيف، وخصوصاً الأبيض، محلل مذيب مفتح للسدد {cite:canon-ibn-sina-print-v1 p.581}.
+ناعم، خاصة العوائق البيضاء التي تذوب وتذوب وتفتح {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## آلات المفاصل
-ينفع من أوجاع الوركين وأوجاع المفاصل، وخصوصاً الأبيض {cite:canon-ibn-sina-print-v1 p.581}.
+يساعد في تخفيف آلام الوركين والمفاصل، خاصة الأبيض {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## أعضاء الرأس
-النفط الأزرق ينفع من أوجاع الأذن الباردة {cite:canon-ibn-sina-print-v1 p.581}.
+النفثا الزرقاء تساعد في تخفيف آلام الأذن الباردة {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## أعضاء العين
-ينفع بياض العين والماء النازل {cite:canon-ibn-sina-print-v1 p.581}.
+يساعد في تقليل بياض العين والمياه المتساقطة {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## أعضاء الصدر والنفس
-يذكر الكتاب نفعه للربو والسعال العتيق، وطريقة الاستعمال المذكورة لا تنقل هنا {cite:canon-ibn-sina-print-v1 p.581}.
+يذكره الكتاب للربو والسعال القديم؛ طريقة الاستخدام التي يقدمها لا تنتقل هنا {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## أعضاء النفض
-يسكن المغص والرياح، وإذا اتخذ منه فتيلة قتل الديدان، وخصوصاً الأسود، وكله يدر البول {cite:canon-ibn-sina-print-v1 p.581}.
+يهدئ المغص والرياح، وعندما يصنع فتيلا يقتل الديدان، خاصة السوداء؛ وكل ذلك يثير البول {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## الرحم والطمث والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يدر الطمث، ويكسر رياح المثانة وبرد الرحم {cite:canon-ibn-sina-print-v1 p.581}.
+يثير الدورة الشهرية ويكسر رياح المثانة وبرودة الرحم {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## السموم
-ينفع من اللسوع {cite:canon-ibn-sina-print-v1 p.581}.
+يساعد في اللسعات {cite:canon-ibn-sina-print-v1 p.581}.

@@ -1,14 +1,17 @@
 ---
 id: event/sariyya-of-abdullah-ibn-unays
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/sariyya-of-abdullah-ibn-unays.md}
 ---
-## موجز
-يروي الواقدي بسنده أن [[person/muhammad|النبي]] بلغه أن سفيان بن خالد الهذلي جمع الجموع بعرنة وما حولها، فدعا [[person/abdullah-ibn-unays|عبد الله بن أنيس]] وبعثه وحده في سرية ليقتله. {cite:al-waqidi-maghazi p. 531–532}
+## نظرة عامة
+يروي الواقيدي بسلسلته أن [[person/muhammad|النبي]] سمع أن سفيان بن خالد الهدالي جمع قوات في أورانا وحولها، فدعا [[person/abdullah-ibn-unays|عبد الله بن العنايس]] وأرسله وحده مع وحدة لقتله. {cite:al-waqidi-maghazi p. 531–532}
 
-أوصاه النبي بأن يعرفه بوصفه، فقال إن الرجل سيهيبه ويجد له قشعريرة عند رؤيته، وقد أخبره ابن أنيس أنه لا يهاب الرجال، فكان ذلك علامته. {cite:al-waqidi-maghazi p. 532}
+## الوصف
+قال له النبي أن يتعرف عليه من وصفه: كان يثير فيه الرهبة، وسيشعر بقشعريرة عندما يراه. قال له ابن عنيس إنه لا يخاف من الناس، وكانت هذه علامة. {cite:al-waqidi-maghazi p. 532}
 
-تروي الرواية أن ابن أنيس خرج متنكراً بانتسابه إلى خزاعة، فمر بقديد وعرنة، حتى لقي سفيان في بطن عرنة يمشي ومعه الأحابيش، فعرفه بالصفة، فدنا منه واندسّ في جمعه متظاهراً بالموافقة، ليتمكن منه. {cite:al-waqidi-maghazi p. 532}
+## النهج
+يقول الرواية إن ابن العنيز انطلق متنكرا، مدعيا أنه من نسل خوزاعة. مر بقدس وأورانا، حتى التقى بسفيان في أسفل أورانا وهو يمشي مع الأحابيش. تعرف عليه من الوصف، واقترب منه وانضم إليه متظاهرا بالموافقة، حتى يتمكن من الاقتراب منه. {cite:al-waqidi-maghazi p. 532}
 
-وقد اكتفيت هنا بهذا القدر من الرواية، ولم أعرض خاتمتها، وتُراجع في موضعها.
+لقد اقتصرت هذا الحساب على هذا القدر ولم أعط استنتاجه، الذي تم تبنيه بدلا منه.

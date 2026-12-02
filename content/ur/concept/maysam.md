@@ -2,14 +2,15 @@
 id: concept/maysam
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/maysam.md}
 ---
 
 ## ماہیت اور انتخاب
-بطم سے مشابہ دانہ، تین پہلو کٹاؤ والا، زردی مائل اور خوشبودار، ان چیزوں میں سے جن کی دھونی دی جاتی ہے؛ ایک باغی قسم تین پتوں والی ہے، ایک جنگلی، اور ایک مصری جس سے روٹی بنائی جاتی ہے اور غالباً وہی حربہ ہے۔ محقق کا حاشیہ کہتا ہے کہ میسم حبّ البان ہے {cite:canon-ibn-sina-print-v1 p.568}۔
+ایک بیج جو ٹرپینٹائن سے ملتا جلتا ہے، مثلثی شکل کا کراس سیکشن میں، پیلا اور خوشبودار ہے۔ بھاپ دینے کے لیے استعمال ہونے والے اوزاروں میں تین پتوں والا باغ کی ایک قسم، جنگلی قسم، اور روٹی بنانے کے لیے مصری قسم شامل ہے، جو نیزہ لگتی ہے۔ مدیر کے حاشیے میں بتایا گیا ہے کہ میسام پین بین ہے {cite:canon-ibn-sina-print-v1 p.568}.
 
 ## مزاج
-باغی معتدل ہے اور جنگلی گرمی اور خشکی میں دوسرے درجے میں {cite:canon-ibn-sina-print-v1 p.568}۔
+باغ کی قسم معتدل ہے، جنگلی قسم دوسرے درجے کی گرمی اور خشک سالی میں ہوتی ہے {cite:canon-ibn-sina-print-v1 p.568}.
 
-## افعال اور خواص
-تین پتوں والی باغی قسم قوت میں ہلکی خشک کرنے والی ہے، اور جنگلی زیادہ قوی {cite:canon-ibn-sina-print-v1 p.569}۔
+## افعال اور خصوصیات
+تین پتوں والی باغیچہ قسم کم زور کے ساتھ خشک ہوتی ہے، جبکہ جنگلی قسم زیادہ طاقتور ہوتی ہے۔ {cite:canon-ibn-sina-print-v1 p.569}.

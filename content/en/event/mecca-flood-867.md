@@ -1,14 +1,15 @@
 ---
 id: event/mecca-flood-867
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mecca-flood-867.md}
 ---
 ## Overview
-In Rabi al-Akhir 867 AH a great flood struck [[place/mecca|Mecca]] and entered the Sacred Mosque until the water rose to about the height of the Ka'ba's door-lock, according to the "Shadharat al-Dhahab". {cite:shadharat-dhahab p. 314}
+In Rabi al-Akhir 867 H, a great flood struck [[place/mecca|Mecca]] and entered the sacred Mosque, the water level reaching about the height of the Kaaba door lock, according to the "Shadharat al-Dhahab." {cite:shadharat-dhahab p. 314}
 
-## What the source says
-The source gives the month and the year and describes the height of the water in the Sacred Mosque. The data gives no details of losses or the length of the flood, which needs an additional source.
+## What the source indicates
+The source specifies the month and year of the event and describes the water level in the Holy Mosque. The data provide no details regarding losses or the duration of the flood, which requires an additional source.
 
 ## Date
-Rabi al-Akhir 867 AH, with a Gregorian equivalent (around January 1463 CE) that is derived. {cite:shadharat-dhahab p. 314}
+Rabi al-Akhir 867 H, which roughly corresponds to January 1463 AD, a derived date. {cite:shadharat-dhahab p. 314}

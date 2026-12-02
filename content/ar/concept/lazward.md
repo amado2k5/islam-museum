@@ -1,26 +1,28 @@
 ---
 id: concept/lazward
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/lazward.md}
 ---
 
 ## الماهية والاختيار
-قوته كقوة لزاق الذهب وأضعف يسيراً. وفي الهامش أنه حجر الأزوريت {cite:canon-ibn-sina-print-v1 p.538}.
+قوتها هي قوة اللحام الذهبي، أضعف قليلا. تسميه ملاحظة المحرر حجر الأزوريت {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## الطبع
-حار في الثانية يابس في الثالثة {cite:canon-ibn-sina-print-v1 p.538}.
+حار في الدرجة الثانية وجاف في الدرجة الثالثة {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## الأفعال والخواص
-له قوة لذاعة معفنة وجالية مع حدة وقبض يسير، وفيه احتراق وتقريح {cite:canon-ibn-sina-print-v1 p.538}.
+له قوة لسعة وتعفن وتطهير مع حدة وقليل من القابضة، كما أنه يحترق ويتعرض للتقرحات {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## الزينة
-يسقط الثآليل {cite:canon-ibn-sina-print-v1 p.538}.
+يجعل الثآليل تتساقط {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## أعضاء العين
-يحسن الأشفار ويكثرها، وقيل ذلك لخاصية فيه، وقيل لاستفراغه الأخلاط الرديئة المانعة لنبات الشعر نباتاً جيداً {cite:canon-ibn-sina-print-v1 p.538}.
+يحسن ويسمك حواف الجفن؛ ويقال إن هذا خاصية فيه، ويقال أيضا إنه ناتج عن تفريغ الأخلاط السيئة التي تمنع نمو الشعر بشكل جيد {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## أعضاء الصدر والنفس
-ينفع من البهر {cite:canon-ibn-sina-print-v1 p.538}.
+يساعد في ضيق التنفس {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## أعضاء النفض
-يدر البول إدراراً صالحاً شرباً واحتمالاً، ويسهل السوداء وكل مخالط للدم فيه غلظ، وينفع من وجع الكلى {cite:canon-ibn-sina-print-v1 p.538}.
+يجلب البول بشكل جيد، سواء كنت مخمورا أو كبيساري، ويفك الصفراء السوداء وكل ما يختلط بالدم الكثيف، ويساعد في ألم الكلى {cite:canon-ibn-sina-print-v1 p.538}.

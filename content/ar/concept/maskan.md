@@ -1,13 +1,13 @@
 ---
 id: concept/maskan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
 status: draft
-provenance: { generated_by: "Devin (SWE-2 Medium)", model: swe-2-medium, run: usra-browser-b1, source: "source/tanzil-quran; source/sahih-al-bukhari; source/al-adab-al-mufrad" }
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/maskan.md}
 ---
 ## التعريف
-المسكن بيت المسلم وسكناه، جعله الله للناس قرارا وذكر في كتابه البيوت والحجرات والديار. ومن سكنى الزواج قوله تعالى «لتسكنوا إليها»، فالسكن اسم للسكينة وللمسكن معا. وأشهر مساكن المسلمين حجرات أزواج النبي ملاصقة للمسجد النبوي، وبيوت أصحابه حولها في المدينة. {cite:tanzil-quran} {cite:sahih-al-bukhari}
+المسكان هو بيت وسكن المسلم؛ جعل الله البيوت ملاذا للناس، وذكر كتابه البيوت والغرف والمساكن. في الزواج، «لكي تجد فيها راحة» يسمي كل من المسكن والراحة نفسها. أشهر المساكن الإسلامية هي غرف زوجات النبي المجاورة لمسجد النبي، وبيوت الصحابة المحيطة به في المدينة. {cite:tanzil-quran} {cite:sahih-al-bukhari}
 
-## أدب المسكن
-للمسكن في الإسلام أدب: لا يدخله أحد إلا باستئذان وسلام، وصانت الشريعة عوراته وستره، وجعلت للحجرات حرماتها، وللجار على جاره في السكنى حقوقا مكتوبة. وفي الفقه أحكام السكنى والإجارة وما يصلح مسكنا شرعا. {cite:al-adab-al-mufrad}
+## آداب المنزل
+للبيت آداب الإسلام: لا يدخل أحد بدون إذن وتحية؛ الشريعة تحرس خصوصيته وحجبه وقدسية غرفه؛ الجار له حقوق مكتوبة على الجار في المسكن. تتناول الفقه أحكام السكن والإيجار وما يعتبر مسكن شرعي. {cite:al-adab-al-mufrad}

@@ -2,14 +2,15 @@
 id: group/zughba-arabs
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/zughba-arabs.md}
 ---
-## خلاصہ
-زغبہ [[group/banu-hilal|بنو ہلال بن عامر]] کا ایک بطن ہے۔ ابن خلدون بیان کرتے ہیں کہ ان کے مساکن زناتہ کے علاقے میں تھے، اور وہ بڑی تعداد میں تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+فلف ایک شاخ ہے [[group/banu-hilal|بنی ہلال]] ابن عامر۔ ابن خلدون کہتے ہیں کہ ان کے آبائی علاقے زانتا کی زمینوں میں تھے، اور وہ کئی قوموں میں شامل تھے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## ان کے واقعات
-زاب، بسکرہ اور ان کے درمیان کے علاقے اور تلمسان کے اطراف تک کا علاقہ ان کے زیر تسلط تھا۔ ان کے اور تلمسان کے امراء بنو یعلیٰ کے درمیان جنگیں اور معرکے ہوئے جو طویل عرصے تک چلتے رہے۔ {cite:tarikh-ibn-khaldun-ibar}
+## ان کی تاریخ
+زاب اور بکرا کے علاقے، اور یہاں تک کہ تلمسان کے علاقے بھی ان کے زیر حکمرانی تھے۔ ان کے اور تلمسان کے شہزادوں بنی یعال کے درمیان طویل جنگیں اور تصادم ہوئے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ذکر ہے کہ مغرب اوسط کے فتنوں میں عربوں کے زیادہ تر سردار انہی میں سے اٹھے، بنو عبد الواد اور بنو مرین کے زمانے میں۔ {cite:tarikh-ibn-khaldun-ibar}
+ابن خلدون کہتے ہیں کہ وسطی مغرب کے تنازعے میں زیادہ تر عرب رہنما بنو عبد الواد اور بنو المرین کے دور میں اپنے درمیان سے ابھرے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-مزید ماخذ کی ضرورت ہے: تواریخ، اور ابن خلدون کے علاوہ کوئی دوسرا ماخذ۔
+دوسرا ماخذ درکار ہے: تاریخیں، اور ابن خلدون کے علاوہ ایک اور ماخذ۔

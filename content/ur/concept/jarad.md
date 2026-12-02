@@ -2,14 +2,15 @@
 id: concept/jarad
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/jarad.md}
 ---
 
 ## ماہیت اور انتخاب
-ٹڈی: بہترین وہ ہے جو موٹی ہو اور جس کے پر نہ ہوں {cite:canon-ibn-sina-print-v1 p.427}۔
+سب سے بہترین ہے بغیر پروں والا گریڈوٹ لوٹروٹ {cite:canon-ibn-sina-print-v1 p.427}.
 
 ## اعضاء کے مطابق فوائد
-زینت: اس کی ٹانگیں مسے ہٹاتی ہیں، جیسا کہا جاتا ہے {cite:canon-ibn-sina-print-v1 p.427}۔
-غذا: اس کی گول ٹڈیوں کی ایک تعداد لی جاتی ہے، سر اور اطراف نکال کر تھوڑے خشک مرٹل کے ساتھ رکھی جاتی ہے، اور استسقا میں جیسی ہیں ویسی ہی پی جاتی ہیں {cite:canon-ibn-sina-print-v1 p.427}۔
-اخراج کے اعضا: پیشاب کے قطرے آنے میں نافع ہے؛ اس کی دھونی سے عسر البول میں آرام آتا ہے، خاص طور پر عورتوں میں، اور بواسیر کے لیے دھونی دی جاتی ہے {cite:canon-ibn-sina-print-v1 p.427}۔
-زہر: بغیر پروں کی موٹی ٹڈیاں بھون کر بِچھو کے ڈنک کے لیے کھائی جاتی ہیں {cite:canon-ibn-sina-print-v1 p.427}۔
+سجاوٹ: کہا جاتا ہے کہ اس کی ٹانگیں مسے نکالتی ہیں۔ {cite:canon-ibn-sina-print-v1 p.427}.
+کھانا: کئی شاٹس لیں، سر اور سرے ہٹائیں، اور تھوڑا خشک مرٹل ڈالیں؛ ویسے ہی پیئیں جیسا کہ گرنے کے ساتھ ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.427}.
+فضلہ اعضاء: یہ پیشاب میں دشواری میں مدد دیتے ہیں؛ پیشاب کو جراثیم سے پاک کرتے ہیں اور خاص طور پر خواتین میں پیشاب کی دشواری کو کم کرتے ہیں۔ ڈاکٹر انہیں ڈھیر کی شکل میں جراثیم سے پاک کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.427}.
+زہر: بڑے، پروں کے لیے موزوں نہیں، بھونا اور کھایا جاتا ہے تاکہ بچھو کے ڈنک لگ جائیں {cite:canon-ibn-sina-print-v1 p.427}.

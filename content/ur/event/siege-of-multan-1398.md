@@ -2,13 +2,14 @@
 id: event/siege-of-multan-1398
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/siege-of-multan-1398.md}
 ---
-## خلاصہ
-جب 1398-99ء میں تیمور لنگ ہندوستان میں داخل ہوا تو اس کے پوتے پیر محمد بن جہانگیر نے ملتان کا چھ ماہ کا محاصرہ کیا یہاں تک کہ شہر گر گیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+## جائزہ
+جب تیمور لنگ 1398-1399 میں ہندوستان میں داخل ہوئے، تو ان کے پوتے پیر محمد بن جہانگیر نے ملتان کا محاصرہ چھ ماہ تک کیا یہاں تک کہ شہر گر گیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
 ## حملے کے بعد
-حملے کے نتیجے میں ملتان خضر خان کے زیر اثر آیا، جو دہلی کی قلیل مدتی سید سلطنت کا بانی بنا، جس سے شہر کا دہلی کے قدیم حکمرانوں سے پہلا طویل رشتہ منقطع ہوا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+حملے کے بعد، ملتان خالد خان کے کنٹرول میں آ گیا، جو دہلی میں شارٹ سید کے سید خاندان کے بانی تھے، اور اس سے شہر کا دہلی کے سابقہ حکمرانوں سے پہلا مستقل تعلق منقطع ہو گیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
 ## شہر کی یاد میں
-تقریباً ایک صدی کے اندر شہر لنگاہ ریاست کا مرکز بن گیا جس نے 1526ء تک لودھیوں کا مقابلہ کیا — یوں تیموری محاصرہ اس کے تاریخ کے نئے سو برس کا آغاز بنا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}۔
+تقریبا ایک صدی بعد، یہ شہر لانگا کی بادشاہت کا مرکز بن گیا، جس نے 1526 تک لودی کا مقابلہ کیا؛ یوں تیموری محاصرے نے اس کی تاریخ میں ایک نیا صدی کا آغاز کیا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

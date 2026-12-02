@@ -1,12 +1,13 @@
 ---
 id: concept/umm-al-furukh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/umm-al-furukh.md}
 ---
 ## التعريف
-أم الفروخ لقب لمسألة من مسائل الميراث فيها: زوج، وأم، وأختان شقيقتان أو لأب، واثنان فأكثر من أولاد الأم، وسميت بذلك لكثرة السهام العائلة فيها، شبهت بطائر وحوله أفراخه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
-ويقال لها البلجاء لوضوحها، والشريحية لوقوعها في زمن القاضي شريح، ويقال إنه لقب لكل مسألة عائلة إلى عشرة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+أم الفرخ هي حالة مسماة في الوراثة مع زوج، وأم، وأختان من الجانب الكامل أو الأب، واثنين أو أكثر من الأشقاء-الرحميين. سميت بهذا الاسم نسبة إلى العديد من الحصص التي ترتفع فيها، مثل طائر محاط بصغاره. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+ويسمى أيضا البلجة لوضوحه، والشريحية، نسبة إلى القاضي الشريحة الذي نشأ في زمنه؛ يقول البعض إن الاسم ينطبق على أي حالة تصل إلى عشرة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
 
-## الأنصبة
-للزوج النصف، وللأختين لغير أم الثلثان، وللأم السدس، ولأولاد الأم الثلث، ومجموع ذلك عشرة، وأصلها من ستة على قول الجمهور. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}
+## الأسهم
+يأخذ الزوج نصف، والأختان الكاملتان أو الأختان من جهة الأب تأخذ ثلثين، والأم تأخذ سدا، والأشقاء الرحميون يأخذون الثلث؛ المجموع عشرة، والقاعدة ستة حسب رأي الأغلبية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}

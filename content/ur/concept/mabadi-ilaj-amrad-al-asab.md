@@ -2,11 +2,12 @@
 id: concept/mabadi-ilaj-amrad-al-asab
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mabadi-ilaj-amrad-al-asab.md}
 ---
 
-## اعصاب کی تنقی
-علاج کا راستہ اعصاب کی تنقی اور ان کے امزجہ کی تبدیلی میں ہے؛ کیونکہ جن چیزوں کے مجموعی استفراغ کی سب سے زیادہ ضرورت ہے وہ سرد مواد ہیں، اور ان کے مستفرغات مضبوط ادویہ ہیں ⁦(ان کے نام نقل نہیں کیے گئے)⁩، اور ان کے لطیف مستفرغات میں خشک حمام اور معتدل ورزش ہیں {cite:canon-ibn-sina-print-v2 p.135}۔
+## اعصابی صفائی
+علاج اعصاب کو صاف کرنے اور ان کی عادات بدلنے پر مشتمل ہے؛ جو چیز مکمل طور پر ختم کرنا ضروری ہے وہ سرد مادے ہیں، جن کے نشہ آور مادے طاقتور نشہ آور مادے ہیں ⁦(جن کے نام ذکر نہیں کیے گئے)⁩، جبکہ اعصاب نکالنے کے نرم ذرائع میں خشک غسل اور معتدل ورزشیں شامل ہیں {cite:canon-ibn-sina-print-v2 p.135}
 
-## ورزش سے مزاج کی تبدیلی
-اور تنقی کے بعد ورزش اس کے مزاج کی بہترین بدلنے والی ہے، اور ہر عضو کے لیے اس کے لائق؛ اور چاہیے کہ نرم تر سے آغاز ہو اور درجہ بدرجہ معتدل قوت والے تک پہنچے {cite:canon-ibn-sina-print-v2 p.135}۔
+## ورزش کے ذریعے موڈ میں تبدیلی
+صفائی کے بعد ورزش بہترین مزاج کی تبدیلی ہے؛ ہر رکن کا اپنا مزاج ہوتا ہے؛ آپ کو نرم سے شروع کرنا چاہیے اور آہستہ آہستہ معتدل طاقت والی چیز کی طرف بڑھنا چاہیے {cite:canon-ibn-sina-print-v2 p.135}

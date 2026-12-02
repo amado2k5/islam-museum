@@ -2,14 +2,15 @@
 id: event/soothsayer-episode-banu-sad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/soothsayer-episode-banu-sad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/soothsayer-episode-banu-sad.md}
 ---
-## Ringkasan
-Halima al-Sa'diyyah [[person/halima-al-sadiyya|menceritakan]], seperti yang dilaporkan oleh al-Bayhaqi di Dalail al-Nubuwah, bahwa ketika ia melihat apa yang terjadi pada anak laki-laki yang dadanya terluka, ia membawanya ke seorang pendeta di Banu Sa'd untuk dirawat. Ketika ia mendengar kisah itu langsung dari anak itu, ia langsung bangkit dan memanggil eksekusi, karena ia melihat dalam dirinya apa yang ditakuti oleh rakyatnya. {cite:dalail-al-nubuwwa-bayhaqi p. 312–313}
+## Ikhtisar
+[[person/halima-al-sadiyya|Hilmat Al-Saadiya]], seperti yang diceritakan Al-Bayhaqi dalam "Dalail al-Nubuwwah," di mana ia mengatakan bahwa ketika ia melihat apa yang terjadi pada anak itu ketika ia membuka dadanya, ia membawanya ke seorang peramal di antara Banu Sa'd untuk diobati. Peramal itu mendengar kisah itu langsung dari anak itu, langsung berdiri, dan memerintahkan eksekusi karena ia melihat sesuatu dalam dirinya yang ia takutkan untuk rakyatnya. {cite:dalail-al-nubuwwa-bayhaqi p. 312–313}
 
-Halima menolak dan mengambil anak itu dari tangannya, lalu kembali bersamanya ke Mekah. Diceritakan bahwa setiap hari dia melihat jejak parfum dan dua pria muncul di tubuhnya. {cite:dalail-al-nubuwwa-bayhaqi p. 313}
+## Kembalinya
+Halima menolak dan merebut anak itu dari tangannya, lalu kembali bersamanya ke Mekah. Dia menceritakan bahwa setiap hari dia melihat jejak parfum pada anak itu dan dua pria muncul di atasnya. {cite:dalail-al-nubuwwa-bayhaqi p. 313}
 
-Dalam perjalanan pulang, diceritakan bahwa dia menempatkan Nick di Gerbang Besar Mekah untuk buang air besar. Dia mendengar keributan keras tetapi tidak menemukannya, lalu dia kembali kepadanya setelah dia pergi mencarinya. Cerita ini termasuk dalam laporan tanda-tanda awal menurut Al-Bayhaqi, yang disampaikan melalui rantai transmisi dan tidak disajikan sebagai penilaian atas kejadian tersebut. {cite:dalail-al-nubuwwa-bayhaqi p. 313–314}
+Dalam perjalanan pulang, dia mengatakan bahwa dia meletakkannya di Gerbang Besar Mekah untuk memenuhi kebutuhannya, dan dia mendengar suara benturan keras. Dia tidak menemukannya, lalu kembali kepadanya setelah mencarinya. Pernyataan ini termasuk di antara peringatan dalam Al-Bayhaqi; surat itu diberikan dengan rantainya dan tidak disajikan sebagai penilaian atas peristiwa tersebut. {cite:dalail-al-nubuwwa-bayhaqi p. 313–314}
 
-Insiden ini disebutkan di sini berdasarkan apa yang dilaporkan Al-Bayhaqi dari Halimah, dan ia menarik kembali insiden [[event/shaqq-al-sadr|peti yang]] terbelah sebagai gantinya.
+Kejadian ini disebutkan di sini sesuai dengan apa yang diceritakan Al-Bayhaqi tentang Halima, dan sebaiknya dibaca bersama [[event/shaqq-al-sadr|dada terbelah]] Menggantikannya.

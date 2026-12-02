@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-planetary-apogee-shifts-with-the-centres-place
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-planetary-apogee-shifts-with-the-centres-place.md}
 ---
 ## موجز
-إذا كان مركز فلك التدوير بين نقطتين من الفلك الخارج أقل من نصف دائرته، صار موضع البعد الأبعد الحقيقي للكوكب مختلفاً عن البعد الأوسط؛ فيزيد الموضع الحقيقي على الأوسط أو ينقص بحسب موضع المركز. {cite:zij-sabi-nallino-byblion p.97}.
+عندما يقع مركز الدائرة بين نقطتين من خارج المركز وأقل من نصف دائرته، تختلف النقطة الحقيقية البعيدة عن الكوكب عن النقطة الوسطى؛ أما المكان الحقيقي فيكون فوق أو أقل من المتوسط، حسب موقع المركز. {cite:zij-sabi-nallino-byblion p.97}.
 
-## أثره في التعديل
-يترتب على ذلك أن الكوكب إذا كان في النصف الذي يقرب من الأرض يزاد تعديل المركز على التعديل، وإذا كان في النصف الآخر يُنقص منه، وهذا ما يبيّن حصة كل تعديل من الزيادة والنقصان. {cite:zij-sabi-nallino-byblion p.97}.
+## التأثير على المعادلة
+وبالتالي، عندما يكون الكوكب في النصف الأقرب إلى الأرض، تضاف معادلة المركز إلى المعادلة، وعندما تكون في النصف الآخر، تطرح؛ وهذا يحدد حصة كل معادلة بين الزيادة والانخفاض. {cite:zij-sabi-nallino-byblion p.97}.

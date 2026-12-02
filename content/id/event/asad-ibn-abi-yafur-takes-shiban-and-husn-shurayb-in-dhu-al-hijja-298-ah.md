@@ -2,12 +2,12 @@
 id: event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah.md}
 ---
 
-## Ringkasan
-As'ad ibn Abi Ya'far berangkat dari Sana'a menuju Shibam dalam perang Qarmatia pada hari Kamis, delapan hari tersisa dari Dhu al-Hijjah pada tahun 298 H. Ia mendaki gunung, mengusir orang Qarmatia, dan memaksa masuk ke benteng Shurayb.
+## Ikhtisar
+Asad ibn Abi Yafur meninggalkan Sana'a menuju Syaiban pada hari Kamis, delapan malam sebelum akhir Dhu al-Hijjah 298 H. Ia mendaki gunung, mengusir Qarmatian, dan dengan paksa merebut benteng Sharib.
 
 ## Detail
-Ia masuk ke sana, mendaki gunung, dan mengusir mereka. Ia memaksa masuk ke benteng Shurayb dan tinggal beberapa hari. Ia diberitahu bahwa Ibn al-Fadl telah bangkit dari Al-Mudhaykhirah dengan niat mencari Sana'a, dan Ibn Kayala meninggalkan Dhamar.
+Kitab itu mengatakan Asad memasuki Shayban, mendaki gunung, mengusir Qarmatian, lalu merebut benteng Sharib secara paksa dan tinggal selama beberapa hari. Kemudian terdengar bahwa Ibn al-Fadl berangkat dari Al-Mudhikhira ke Sana'a, dan Ibn Kayali mundur dari Dhamar. Peristiwa berikutnya berlanjut dalam putaran perang ini.

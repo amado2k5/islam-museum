@@ -1,14 +1,16 @@
 ---
 id: concept/tufariyus
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tufariyus.md}
 ---
 
 ## الماهية
-قال ديسقوريدوس إنه عشبة كثيرة القضبان في شكل العصا، تشبه النبات المسمى كمادريوس، وورقها دقيق شبيه بورق الحمص، وينبت كثيراً في بلاد قليقيا. إذا أُخذ رطباً شُرب بخل وماء، وإذا كان يابساً شُرب طبيخه. وحاشية المحقق تعدّه عشبة الطحال. {cite:canon-ibn-sina-print-v1 p.508}
+يصف ديوسكوريدس عشبة ذات سيقان كثيرة تشبه القضبان، على شكل نبات يسمى كامادريوس، بأوراق رقيقة تشبه أوراق الحمص. ينمو كثيرا في كيليكيا. يؤخذ طازجا، ويشرب مع الخل والماء؛ وعندما يجف، يشرب غليها. تسميه ملاحظة المحرر عشبة الطحال. {cite:canon-ibn-sina-print-v1 p.508}
 
 ## الطحال
-يحلل طبيخه أورام الطحال تحليلاً شديداً، وكذلك إذا تُضمّد به مع التين والخل نفع المطحولين منفعة بيّنة. {cite:canon-ibn-sina-print-v1 p.508}
+يذيب غلي الطحال بقوة. يساعدهم كمادة منه مع التين والخل، توضع على من يعانون في الطحال، على الوضوح. {cite:canon-ibn-sina-print-v1 p.508}
 
 ## السموم
-وينفع ضماده بخل وحده من نهش الهوام. {cite:canon-ibn-sina-print-v1 p.508}
+الكمادة بالخل وحده تساعد في لدغات الكائنات السامة. {cite:canon-ibn-sina-print-v1 p.508}

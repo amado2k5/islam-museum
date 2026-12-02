@@ -1,12 +1,13 @@
 ---
-id: "event/qarmatians-enter-sanaa-in-rajab-294-ah-and-hold-it-for-three-years"
+id: event/qarmatians-enter-sanaa-in-rajab-294-ah-and-hold-it-for-three-years
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/qarmatians-enter-sanaa-in-rajab-294-ah-and-hold-it-for-three-years.md}
 ---
 
-## خلاصہ
-رجب 294ھ کی پہلی تاریخ، ہفتے کے دن، قرامطہ صنعاء میں داخل ہو کر اسے تاراج کرتے ہیں اور علویوں کے گھروں سمیت شہر کے لوگوں کو قتل کرتے ہیں۔ وہ تین سال گیارہ دن کم شہر پر قابض رہتے ہیں۔
+## جائزہ
+ہفتہ، رجب 294 ہجری کے پہلے دن کو، قرمتی صنعا میں داخل ہوئے، اسے لوٹا اور علویوں اور دیگر کے گھروں میں موجود لوگوں کو قتل کر دیا۔ انہوں نے شہر کو تین سال کم گیارہ دن تک اپنے قبضے میں رکھا۔
 
 ## تفصیل
-کتاب کے مطابق قرامطہ نے صنعاء میں علویوں کے گھروں اور دوسری جگہوں پر موجود سب لوگ قتل کیے اور بڑا مال لوٹا۔ وہ شہر اور اس کے نواح پر تین سال گیارہ دن کم قابض رہے، شہر کو ویران کیا، اور بیماری سے ان کے بہت سے لوگ مر گئے۔ اسعد اور ابن کیالہ قدم اور جراح عثر کی طرف گئے۔
+کتاب میں ایک لوٹ مار بیان کی گئی ہے جس میں قرماطیوں نے علوی اور دیگر گھروں میں ملنے والے ہر شخص کو قتل کر دیا اور بڑی غنیمت حاصل کی۔ کہا گیا ہے کہ انہوں نے صنعا اور اس کے آس پاس تین سال تک گیارہ دن کم کر کے قبضہ کیا، شہر کو تباہ کیا، اور پھر مردا کے بہت سے لوگوں کو قتل کیا۔ اسد اور ابن کیالی قدم گئے اور جراح غثر۔ ہجری کتاب کی تاریخیں جیسا کہ چھپی ہوئی ہیں ذکر کریں۔

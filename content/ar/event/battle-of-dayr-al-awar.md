@@ -1,13 +1,14 @@
 ---
 id: event/battle-of-dayr-al-awar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/battle-of-dayr-al-awar.md}
 ---
-## موجز
-يروي المسعودي أن عبد الله بن علي خالف المنصور، ودعا إلى نفسه من كان معه من أهل الشام، وزعم أن السفاح جعل الخلافة لمن انتدب لقتل مروان. {cite:muruj-al-dhahab p.279}
+## نظرة عامة
+يروي المسعودي أن عبد الله بن علي تمرد على المنصور ودعا إلى معه من أهل سوريا، مدعيا أن الصفاء هو من صنع الخلافة لمن تعهد بقتل مروان. {cite:muruj-al-dhahab p.279}
 
 ## الحرب
-بعث المنصور إليه أبا مسلم، فكانت بينهما حروب كثيرة في دير الأعور ببلاد نصيبين. وصبر الفريقان شهوراً واحتفروا الخنادق، ثم انهزم عبد الله وسار في خواصه إلى البصرة وعليها أخوه سليمان بن علي. {cite:muruj-al-dhahab p.279}
+أرسل المنصور أبو مسلم ضده، ودارت بينهما العديد من الحروب في دير الأعمى ⁦(دير العوار)⁩ في أراضي النسيبين. صمد الطرفان لأشهر وحفروا خنادق. ثم هزم عبد الله وذهب مع رفاقه المقربين إلى البصرة، حيث كان شقيقه سليمان بن علي. {cite:muruj-al-dhahab p.279}
 
-لا يعطي المصدر هنا تاريخاً؛ يحتاج إلى مصدر إضافي.
+المصدر لا يعطي تاريخا هنا. يحتاج إلى مصدر إضافي.

@@ -1,11 +1,13 @@
 ---
 id: person/abd-al-karim-ibn-tawus
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/abd-al-karim-ibn-tawus.md}
 ---
+
 ## Overview
-Abd al-Karim ibn Ahmad ibn Musa, Ibn Tawus al-Alawi al-Hasani, was an Imami (Twelver Shi'i) jurist and genealogist, and al-Zirikli labels him so. He was born in al-Ha'ir, grew up in Baghdad and died in al-Kazimiyya. Al-Zirikli gives his birth as 648 AH, 1250 CE, and his death as 693 AH, 1294 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}.
+Abd al-Karim ibn Ahmad ibn Musa, Ibn Tawus al-Alawi al-Hasani, was an Imamite jurist and genealogist (Twelver Shiite), and al-Zirikli describes him as such. He was born in al-Ha'ir, grew up in Baghdad, and died in al-Kazimiyya. Al-Zirikli gives his birth in 648 H, 1250 AD, and his death in 693 H, 1294 AD. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}.
 
 ## His works
-Al-Zirikli says he wrote books, among them al-Shaml al-Manzum fi Musannafi al-Ulum and Farhat al-Ghari, in manuscript, in the Dar al-Kutub {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}. The entry is short and says nothing more.
+Al-Zirikli says he wrote books, among them al-Shaml al-Manzum fi Musannafi al-Ulum and Farhat al-Ghari, manuscripts, at the Dar al-Kutub {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}. The entry is short and says no more.

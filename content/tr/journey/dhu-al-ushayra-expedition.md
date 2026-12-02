@@ -2,16 +2,16 @@
 id: journey/dhu-al-ushayra-expedition
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/journey/dhu-al-ushayra-expedition.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/journey/dhu-al-ushayra-expedition.md}
 ---
-## Özet
-Peygamber [[person/muhammad|]], 2 H yılında Cumadelu-Avval'da, yüz elli, ya da denir ki iki yüz kişi, Levant'tan dönen Kureyş'in leşini yakalamak için göçmenlerden yola çıktı. Bu kabileye ulaştı ve kervanın onu günler fark etmediğini gördü. {cite:mubarakpuri-raheeq p.199-200}
+## Genel Bakış
+Hicri ikinci yılın El-Ula Cuma günü, [[person/muhammad|Peygamber]] Suriye'den dönen Qureyş kervanını durdurmak için yüz elli göçmenle, yani iki yüz kişiyle yola çıktı. Dhu al-Ashira'ya ulaştı ve kervanın birkaç gündür oradan geçtiğini gördü {cite:mubarakpuri-raheeq pp.199-200}.
 
 ## Yol
-Otuz deve üzerinde peşlerinden koşuyordular. Ve Yanbu bölgesinde Dhu al-'Ishrah. {cite:mubarakpuri-raheeq p.199-200}
+Sırayla otuz üç deve bindiler. Dhu al-Ishra, Yanbu bölgesinde yer almaktadır {cite:mubarakpuri-raheeq pp.199-200}.
 
 ## Sonuç
-Bu sefer sırasında Banu Madlij ve Damra ile saldırmazlık antlaşması yapıldı. Bu kervan, Badr Büyük Muharebesi'nin sebebi oldu. {cite:mubarakpuri-raheeq p.199-200}
+Bu seferde Banu Madlij ve Damra ile saldırmazlık anlaşması imzaladı. Bu kervan, Badr al-Kabir Muharebesi'nin sebebidir {cite:mubarakpuri-raheeq pp.199-200}.
 
-Aynı olay Dhu al-Aşira Savaşı [[event/expedition-of-dhu-al-ushayra|'nda da]] yaşandı.
+Aynı olay şu şekilde tanımlanır [[event/expedition-of-dhu-al-ushayra|Dhu al-Ashira Seferi]].

@@ -1,15 +1,16 @@
 ---
 id: event/said-bukhara-host
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/said-bukhara-host.md}
 ---
-## موجز
-عند البلاذري أن معاوية ولّى [[person/said-ibn-uthman|سعيد بن عثمان بن عفان]] خراسان، فقطع النهر وكان أول من قطعه بجنده. وكان معه [[person/rufay-abu-al-aliya|رفيع أبو العالية الرياحي]]. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يقول البلذوري إن معاوية عين [[person/said-ibn-uthman|سعيد بن عثمان بن عفان]] عبر خراسان، وعبر النهر، وكان أول من فعل ذلك مع قواته. [[person/rufay-abu-al-aliya|رفاي أبو العلياء الريحي]] كان معه. {cite:futuh-buldan-maarif-1407}
 
-## اللقاء في بخارا
-لما بلغ [[person/khatun-of-bukhara|خاتون]] عبوره النهر حملت إليه الصلح. ثم أقبل أهل السغد والترك وأهل كش ونسف إلى سعيد في مئة وعشرين ألفاً، فالتقوا في [[place/bukhara|بخارا]]. وكانت خاتون قد ندمت على إدائها الأتاوة ونكثت العهد. {cite:futuh-buldan-maarif-1407}
+## الاجتماع في بخارى
+عندما [[person/khatun-of-bukhara|خاتون]] عندما علمت أنه عبر النهر، أرسلت له عرض سلام. ثم جاء الصغديون والأتراك وأهل كوش ونصاف ضد سعيد بمئة وعشرين ألفا، والتقوا في [[place/bukhara|بخارى]]. ندم خاتون على دفع الجزية وكسر العهد. {cite:futuh-buldan-maarif-1407}
 
-انصرف عبد لسعيد ببعض من كان في تلك الجموع فانكسر الباقون. فأعطت خاتون الرهن وأعادت الصلح، ودخل سعيد مدينة بخارا. {cite:futuh-buldan-maarif-1407}
+انسحب عبد من سعيد مع بعض من في الاجتماعات، وتم كسر الباقين. أعطى خاتون العهد وأعاد السلام، ودخل سعيد مدينة بخارى. {cite:futuh-buldan-maarif-1407}
 
-العدد ⁦(مئة وعشرون ألفاً)⁩ كما رواه البلاذري، ويحتاج إلى مصدر إضافي.
+رقم المئة والعشرين ألفا هو كما يرويه البلاذوري، ويحتاج إلى مصدر إضافي.

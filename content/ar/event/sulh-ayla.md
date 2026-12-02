@@ -1,16 +1,17 @@
 ---
 id: event/sulh-ayla
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/sulh-ayla.md}
 ---
-## موجز
-عند البلاذري أتى [[person/yuhanna-ibn-rubah|يحنة بن رؤبة]] صاحب [[place/ayla|أيلة]] النبي وهو بتبوك، فصالحه على جزية. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يقول البلذوري إن [[person/yuhanna-ibn-rubah|يوحنا بن روبا]]، سيد [[place/ayla|أيلا]]، جاء إلى النبي أثناء وجوده في تبوك، وأبرم معه صلحا من أجل ضريبة الاقتراع. {cite:futuh-buldan-maarif-1407}
 
-## الصلح
-جعل عليهم ديناراً في السنة على كل حالم من أهل أرضه، فبلغ ذلك ثلاثمائة دينار. واشترط عليهم ضيافة من يمر بهم من المسلمين. وكتب لهم [[person/muhammad|النبي]] كتاباً بأن يُحفظوا ويُمنعوا. {cite:futuh-buldan-maarif-1407}
+## السلام
+فرض دينار سنويا على كل بالغ حر في أرضه، بلغ ذلك ثلاثمائة دينار. واشترط أن توفر الضيافة لأي مسلم يمر بجانبهم. ال [[person/muhammad|النبي]] كتبت لهم رسالة تفيد بضرورة حمايتهم والدفاع عنهم. {cite:futuh-buldan-maarif-1407}
 
 ## بعد ذلك
-روي عن طلحة الأيلي أن عمر بن عبد العزيز لم يزد على أهل أيلة شيئاً فوق الثلاثمائة. {cite:futuh-buldan-maarif-1407}
+ويروى من طلعة العيلي أن عمر بن عبد العزيز لم يضف شيئا لشعب عيلا أكثر من الثلاثمائة. {cite:futuh-buldan-maarif-1407}
 
-الصلح جزء من [[event/expedition-to-tabuk|غزوة تبوك]]، ويتصل بمفهوم [[concept/jizya|الجزية]]. التاريخ مشتق من تاريخ الغزوة.
+السلام جزء من [[event/expedition-to-tabuk|بعثة تابوك]]، ويرتبط بمفهوم [[concept/jizya|ضريبة الاقتراع]]. التاريخ مشتق من تاريخ البعثة.

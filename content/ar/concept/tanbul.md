@@ -1,17 +1,19 @@
 ---
 id: concept/tanbul
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tanbul.md}
 ---
 
 ## الماهية
-أوراق شجرة تنبت في الهند وفي موضع يقال له النغر، ورقه شبيه بورق الليمون وكذلك أغصانه؛ وأهل الهند يتناولونه مع النورة والفوفل، وعند المضغ يصبغ الأسنان صبغا أحمر وله رائحة طيبة، ويحبون تناوله ويديمونه في أكثر أوقاتهم ويفتخرون بذلك {cite:canon-ibn-sina-print-v1 p.690}
+أوراق شجرة تنمو في الهند وفي مكان يدعى النغر، وورقتها مثل ورقة الليمون وأغصانها كذلك؛ يأخذها سكان الهند مع النورا والفول، حيث يلطخ المضغ الأسنان باللون الأحمر ولها رائحة لطيفة، ويحبون تناولها والاحتفاظ بها معظم وقتهم ويفتخرون بها {cite:canon-ibn-sina-print-v1 p.690}
 
 ## الزينة
-يطيب النكهة ويزيل البخر ويحمر الأسنان، وقيل إن عصارة ورقه مع الشراب تجلو البهق {cite:canon-ibn-sina-print-v1 p.690}
+ينعم بحلية النفس، يزيل رائحة الفم ويحمر الأسنان؛ ويقال إن عصير ورقته مع المشروب ينقع البهاق {cite:canon-ibn-sina-print-v1 p.690}
 
 ## أعضاء الرأس
-يقوي العمور ويشد اللثة، ويمضغ الهنود له دائما {cite:canon-ibn-sina-print-v1 p.690}
+إنها تقوي العلكة وتثبيتها، وشعب الهند يمضغها دائما لهذا الغالبية {cite:canon-ibn-sina-print-v1 p.690}
 
 ## أعضاء الغذاء
-يقوي فم المعدة ويقوي على الهضم، ويكسر الرياح ويطيب الجشاء، ولذلك يمضغه أهل الهند دائما {cite:canon-ibn-sina-print-v1 p.690}
+يقوي فم المعدة والهضم، ويقطع الرياح ويحلى التجشؤ، ولهذا السبب يمضغها سكان الهند دائما {cite:canon-ibn-sina-print-v1 p.690}

@@ -1,18 +1,19 @@
 ---
 id: listing/ziraat-katilim
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/listing/ziraat-katilim.md}
 ---
 
 ## موجز
-زراعت المشاركة بنك مشاركة حكومي في تركيا، أُسس في 12 مايو 2015، ويملكه صندوق الثروة السيادي التركي. {cite:wikipedia-ziraat-katilim-en} وهو من مجموعة زراعت المالية، التي يضم أكبر بنوك تركيا بعدد الفروع والأصول. {cite:wikipedia-ziraat-katilim-en}
+زيارة كاتليم هو بنك مشاركة عامة في تركيا، تأسس في 12 مايو 2015 ويملكها صندوق الثروة التركي. {cite:wikipedia-ziraat-katilim-en} تنتمي إلى مجموعة زرعات المالية، التي تضم أكبر بنك في تركيا من حيث الفروع والأصول. {cite:wikipedia-ziraat-katilim-en}
 
 ## الافتتاح
-أُقيم حفل افتتاحه الرسمي في 29 مايو 2015 بحضور رئيس الجمهورية التركية، وفُتح أول حساب فيه للرئيس أردوغان. {cite:wikipedia-ziraat-katilim-en}
+أقيم حفل الافتتاح الرسمي له في 29 مايو 2015 مع رئيس تركيا، وتم فتح أول حساب للرئيس أردوغان. {cite:wikipedia-ziraat-katilim-en}
 
 ## التراخيص
-يحمل تراخيص الصيرفة الإسلامية للمشاركة في الربح والخسارة وتمويل الأفراد وبطاقات الائتمان. {cite:wikipedia-ziraat-katilim-en}
+تحمل تراخيص مصرفية إسلامية لتقاسم الأرباح والخسائر، والتمويل الاستهلاكي، وبطاقات الائتمان. {cite:wikipedia-ziraat-katilim-en}
 
 ## المراجع
-- ويكيبيديا الإنجليزية، «Ziraat Katılım»، المراجعة 1326530333. {cite:wikipedia-ziraat-katilim-en}
+- ويكيبيديا الإنجليزية، "زيارة كاتيليم"، مراجعة 1326530333. {cite:wikipedia-ziraat-katilim-en}

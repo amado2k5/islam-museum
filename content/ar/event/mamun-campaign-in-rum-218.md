@@ -1,14 +1,15 @@
 ---
 id: event/mamun-campaign-in-rum-218
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mamun-campaign-in-rum-218.md}
 ---
-## موجز
-يروي المسعودي أن [[person/abd-allah-al-mamun|المأمون]] غزا أرض الروم سنة 218هـ، وكان قد شرع في بناء الطوانة على فم الدرب مما يلي طرسوس. {cite:muruj-al-dhahab p.434-435}
+## نظرة عامة
+يروي المسعودي أن [[person/abd-allah-al-mamun|المأمون]] غزا أرض البيزنطيين في عام 218 ه، بعد أن بدأ بناء حصن التوانة عند مصب الممر على الجانب المتجه نحو طرسوس. {cite:muruj-al-dhahab p.434-435}
 
-## رسول ملك الروم
-أرسل ملك الروم رسولاً بالبديدون يخيره بين رد نفقته، أو إخراج كل أسير مسلم، أو إعمار ما خربت النصرانية. فصلى المأمون ركعتين واستخار، ورد الثلاثة وقال إنه ليس بينه وبين الملك إلا السيف. {cite:muruj-al-dhahab p.434-435}
+## مبعوث الملك البيزنطي
+أرسل الملك البيزنطي مبعوثا برسالة يمنحه خيار سداد نفقاته، أو إطلاق سراح كل أسير مسلم، أو إعادة بناء ما دمره المسيحية. صلى المأمون ركعتين وطلب الهداية من الله، ثم أعاد الشروط الثلاثة وقال إنه لا يوجد شيء بينه وبين الملك سوى السيف. {cite:muruj-al-dhahab p.434-435}
 
-## الفتوح والوفاة
-ففتح خمسة عشر حصناً، ثم نزل على عين البديدون، وفيها كانت وفاته. {cite:muruj-al-dhahab p.434-435}
+## الفتوحات والوفاة
+استولى على خمسة عشر حصنا، ثم معسكر عند نبع البدون، حيث توفي. {cite:muruj-al-dhahab p.434-435}

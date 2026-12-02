@@ -1,23 +1,25 @@
 ---
 id: concept/shahmanj
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/shahmanj.md}
 ---
 
 ## الطبع
-حار يابس في الثانية، والحاشية أنه الشاه بانك {cite:canon-ibn-sina-print-v1 p.676}
+حار وجاف من الدرجة الثانية؛ ملاحظة المحرر تقول إنه شاه بانك {cite:canon-ibn-sina-print-v1 p.676}
 
 ## الأفعال والخواص
-محلل ملطف جدا، وإذا وضع تحت وساد الصبيان نفع من لعاب أفواههم {cite:canon-ibn-sina-print-v1 p.676}
+ذوبان ودقيق جدا؛ عندما يوضع تحت وسادة الأولاد يفيد لعاب أفواههم {cite:canon-ibn-sina-print-v1 p.676}
 
 ## آلات المفاصل
-ينفع من الفالج طلاء وسعوطا وشربا بالشراب {cite:canon-ibn-sina-print-v1 p.676}
+يفيد الشلل كمسح، وكمسح، وكمشروب يؤخذ مع شراب ⁦(شراب)⁩ {cite:canon-ibn-sina-print-v1 p.676}
 
 ## أعضاء الرأس
-إذا سعط بمائه نقى الدماغ، وينفع أيضا من اللقوة والصرع شربا بالشراب {cite:canon-ibn-sina-print-v1 p.676}
+عندما يتم إخماده كماء ينظف الدماغ، كما يفيد الشلل الوجهي والصرع عند شربه مع مشروب {cite:canon-ibn-sina-print-v1 p.676}
 
 ## أعضاء الغذاء
-ينفع من رطوبات المعدة، وينفع من لعاب أفواه الصبيان إذا وضع تحت رؤوسهم فيما زعموا {cite:canon-ibn-sina-print-v1 p.676}
+يفيد رطوبة المعدة، وكما زعموا، لعاب أفواه الأولاد عند وضعه تحت رؤوسهم {cite:canon-ibn-sina-print-v1 p.676}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أنه ينفع من رياح الرحم {cite:canon-ibn-sina-print-v1 p.676}
+يذكر الكتاب أنه يفيد رياح الرحم {cite:canon-ibn-sina-print-v1 p.676}
