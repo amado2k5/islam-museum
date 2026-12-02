@@ -17,7 +17,7 @@ regions: [levant-iraq]
 roles: [ruler, military]
 relations:
   - { type: ruled_over, target: place/mosul, sources: [source/kamil-ibn-al-athir], confidence: low, note: "en: 'Mujahid al-Din Qaymaz — the governing hand of Nur al-Din's house: appointed to Mosul's citadel in Dhu al-" }
-sources: [source/kamil-ibn-al-athir]
+sources: [source/kamil-ibn-al-athir, source/wafayat-ayan]
 provenance:
   layer: own-research
   source: "الكامل في التاريخ — ابن الأثير، مسح kamilt00_201908، ص 263"
