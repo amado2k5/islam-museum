@@ -2,23 +2,20 @@
 id: concept/zift
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zift.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/concept/zift.md}
 ---
+## Vue d'ensemble
+[[person/ibn-sina|Ibn Sina (Avicenna)]] a donné au goudron une entrée sous la lettre zay de la deuxième jumla du deuxième livre du Canon, la jumla des [[concept/al-adwiya-al-mufrada|Les remèdes simples et composés (al-adwiya al-mufrada wal-murakkaba)]]. {cite:canon-ibn-sina-print-v1 p. 463} L'entrée occupe une page entière : identité selon Dioscoride, puis vertus et propriétés, ensuite ornements, enflures, blessures, les organes et poisons. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Nature et sélection
-Nature : Dioscoride dit que la juge, aussi appelée ighra », a deux sortes : une jugée de la mer Noire qui coule et pénètre dans les pommades, du type bitume, et une pic de montagne. La pièche de montagne est la résine qui coule du sapin et des autres pins ; elle est d'abord humide puis est séchée en ébullition, et la majeure partie provient du sapin. L'huile de goudron est proche du goudron et est obtenue en distillant sa forme humide pendant qu'elle est bouillie. {cite:canon-ibn-sina-print-v1 p.463}
+## Les deux sortes
+Il a rapporté de Dioscoride que le goudron, appelé aussi ighra, est de deux sortes. {cite:canon-ibn-sina-print-v1 p. 463} La sorte de mer est noire et fluide ; elle entre dans les onguents et appartient à la classe des qar, et à côté se trouve une sorte de montagne sauvage. {cite:canon-ibn-sina-print-v1 p. 463} La sorte sauvage est l'exsudat du sapin et d'autres types de pin. {cite:canon-ibn-sina-print-v1 p. 463} Au début, il est humide, puis il peut être séché par cuisson, et la majorité provient du sapin. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Actions
-Actions : il mûrit les humeurs épaisses, nettoie et réchauffe ; le type humide mûrit davantage, le sec sèche davantage, et il pénètre dans les pommades. {cite:canon-ibn-sina-print-v1 p.463}
+## Son action
+Il en fit un maturateur d'humeurs épaisses et un nettoyant chauffant. {cite:canon-ibn-sina-print-v1 p. 463} Il distingua ensuite le humide du sec : l'humide mûrit davantage, le sec sèche davantage, et le type sec est utilisé dans les onguents. {cite:canon-ibn-sina-print-v1 p. 463}
 
-## Utilisations par l'orgue
-Ornement : il élimine la blancheur des ongles et fait entrer le sang dans les organes pour qu'ils s'engraissent, surtout lorsqu'il est appliqué puis retiré avec force. Étalé sur les fissures du pied et d'autres organes, il les répare, et comme cataplasme, il fait pousser des poils dans l'alopécie que le livre appelle la maladie du renard. {cite:canon-ibn-sina-print-v1 p.463}
-Gonflements et pustules : il adoucit les gonflements durs, surtout les plus humides ; avec de la farine d'orge, il est utilisé sur les gonflements scrofuleux ; mélange à du soufre ou à l'écorce de sapin, il empêche la rampée des fourmis, indique le livre ; et il aide à éliminer les abcès de toutes les glandes. {cite:canon-ibn-sina-print-v1 p.463}
-Plaies et ulcères : il dégage les croûtes et fait pousser de la chair dans les ulcères profonds, surtout avec de la poudre d'encens et du miel ; il nettoie les ulcères pleins d'humeurs pourries, et le type sec sèche davantage dans les plaies. {cite:canon-ibn-sina-print-v1 p.463}
-Articulations : elle aide à contrer les gonflements musculaires. {cite:canon-ibn-sina-print-v1 p.463}
-Organes de la tête : les organes secs comme les humides sont bons pour les ulcères de la tête. {cite:canon-ibn-sina-print-v1 p.463}
-Organes oculaires : la fumée de la goubre améliore les cils, fait pousser les paupières, empêche les larmes, comble les ulcères de l'œil et renforce la vue. {cite:canon-ibn-sina-print-v1 p.463}
-Organes thoraciques : elle aide contre la toux froide sèche, surtout avec les amandes et le sucre, ainsi que contre la pleurésie et la pneumonie ; elle atténue l'expectoration et mûrit ; avec l'huile d'amande sa maturation est plus grande, à elle seule son nettoyage est moindre que sa maturation, et avec le sucre, l'inverse. Elle empêche la crachée de sang ; léchée avec du miel, elle aide à vomir le pus ; et la goubrée humide frottée sur la gorge est bonne pour le quinsy. {cite:canon-ibn-sina-print-v1 p.463}
-Organes excréteurs : c'est un laxatif doux, dont une grande partie purge ; administré comme lavement pour les gonflements chauds sur les fissures de l'anus, il les guérit. {cite:canon-ibn-sina-print-v1 p.463}
-Poisons : il contrebalance les poisons, et une fois appliqué, il aide les morsures de vipères. {cite:canon-ibn-sina-print-v1 p.463}
+## Ce que le Canon en liste
+Il note qu'il soulève le blanc des ongles et attire le sang vers les organes afin qu'ils engraissent. {cite:canon-ibn-sina-print-v1 p. 463} La même liste lui attribue la propriété d'adoucir les gonflements durs, en particulier les types humides, d'enlever les croûtes et de faire croître la chair dans les ulcères profonds, et que le type sec est encore plus asséchant dans ce cas et encore plus dans les plaies. {cite:canon-ibn-sina-print-v1 p. 463} Il lui attribue également le bénéfice sur les gonflements des muscles, ainsi qu'une fumée qui améliore les cils, fait croître les paupières, freine les larmes, comble les ulcères de l'œil et renforce la vue. {cite:canon-ibn-sina-print-v1 p. 463} De plus, il lui attribue le bénéfice sur la toux froide sèche, l'aide à l'expectoration et la maturation dans la pleurésie et la pneumonie, et le considère comme un laxatif qui desserre l'abdomen lorsqu'il y a excès. {cite:canon-ibn-sina-print-v1 p. 463}
+
+## Contre les poisons
+Il raconte qu'il était utilisé contre les poisons et lui attribue un bénéfice pour la morsure d'une vipère. {cite:canon-ibn-sina-print-v1 p. 463}

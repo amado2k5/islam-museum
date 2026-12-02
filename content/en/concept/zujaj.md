@@ -1,19 +1,18 @@
 ---
 id: concept/zujaj
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zujaj.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02a", source: "source/canon-ibn-sina-print-v1, p. 461" }
 ---
+## Overview
+[[person/ibn-sina|Ibn Sina (Avicenna)]] gave glass its entry in the second jumla of Book II, the jumla that sets out the [[concept/al-adwiya-al-mufrada|Simple and compound drugs (al-adwiya al-mufrada wal-murakkaba)]], in the letter zay. {cite:canon-ibn-sina-print-v1 p. 461} The entry is short, with no section on its substance: it opens with the temperament, then the organs of the head, then the actions, then the eye and the organs of excretion. {cite:canon-ibn-sina-print-v1 p. 461}
 
-## Nature and selection
-Temperament: hot at first degree and dry at second. {cite:canon-ibn-sina-print-v1 p.461}
+## Temperament and action
+Glass was hot in the first degree and dry in the second. {cite:canon-ibn-sina-print-v1 p. 461} Its action was astringency and fineness. {cite:canon-ibn-sina-print-v1 p. 461}
 
-## Actions
-Actions: it has astringency and finesse. {cite:canon-ibn-sina-print-v1 p.461}
+## Teeth, hair and head
+Rubbed with lily oil, it made the hair grow, and washing with it did the same. {cite:canon-ibn-sina-print-v1 p. 461} Washed on the head, it cleansed the scurf and polished the teeth. {cite:canon-ibn-sina-print-v1 p. 461}
 
-## Uses by organ
-Head organs: it polishes teeth and makes hair grow when removed from lily oil and when washed. {cite:canon-ibn-sina-print-v1 p.461}
-Head organs: washed with it, it cleanses al-abriya (a term used in the book) and polishes teeth. {cite:canon-ibn-sina-print-v1 p.461}
-Ocular organs: it clears the eye and eliminates its whiteness; the burnt shape is stronger. {cite:canon-ibn-sina-print-v1 p.461}
-Excretory organs: the powder form and the burnt form are very useful for bladder stones. {cite:canon-ibn-sina-print-v1 p.461}
+## Eye and bladder
+It cleared the eye and took away its whiteness. {cite:canon-ibn-sina-print-v1 p. 461} The burnt form was the stronger. {cite:canon-ibn-sina-print-v1 p. 461} Powdered and burnt, it was counted very useful against stone of the bladder. {cite:canon-ibn-sina-print-v1 p. 461}

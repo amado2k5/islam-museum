@@ -2,21 +2,20 @@
 id: concept/zibaq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/zibaq.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-02, source: content/en/concept/zibaq.md}
 ---
+## Visión general
+[[person/ibn-sina|Ibn Sina (Avicenna)]] incluyó el mercurio bajo la letra zay de la segunda jumla del segundo libro del Canon, la jumla que expone los [[concept/al-adwiya-al-mufrada|Fármacos simples y compuestos (al-adwiya al-mufrada wal-murakkaba)]]. {cite:canon-ibn-sina-print-v1 p. 458} La entrada ocupa una sola página: primero la identidad, luego el temperamento, después los poderes y propiedades, el adorno, las heridas, las articulaciones y los órganos de la cabeza, el ojo y la excreción, y finalmente los venenos. {cite:canon-ibn-sina-print-v1 p. 458}
 
-## Naturaleza y selección
-Naturaleza: parte del mercurio se extrae de su mineral, y parte de sus piedras mediante fuego, como se extrae oro y plata. Cuando es puro, sin tierra ni piedra mezclada, es similar en color al cinabrio. Galeno y otros pensaban que se hacía como sublimado, porque se extrae por fuego; el libro sostiene que esto no se deduece, ya que el cinabrio se produce a partir de azufre, y el mercurio puede extraerse de él como del cinabrio mineral, que es la sustancia del mercurio. {cite:canon-ibn-sina-print-v1 p.458}
-Temperamento: frío y húmedo en segundo grado. {cite:canon-ibn-sina-print-v1 p.458}
+## Su mineral e identidad
+Distinguió dos orígenes para el mercurio: una parte se deriva de su mineral, y otra parte se extrae de las piedras de su mineral mediante el fuego. {cite:canon-ibn-sina-print-v1 p. 458} Las piedras de su mineral, cuando son puras, las describió como de color cinabrio, y sostuvo que es el cinabrio el que toma su color de ellas. {cite:canon-ibn-sina-print-v1 p. 458} Informó que Galeno y otros suponían que se fabricaba como murtak porque se extrae mediante el fuego, y rechazó esa opinión, sosteniendo que el cinabrio se hace a partir del mercurio con azufre. {cite:canon-ibn-sina-print-v1 p. 458}
 
-## Acciones
-Acciones: su sublimado es astringente. {cite:canon-ibn-sina-print-v1 p.458}
+## Temperamento
+Lo hizo frío y húmedo en el segundo grado, en el [[concept/temperament|Temperamento (al-mizaj)]] del esquema de los médicos. {cite:canon-ibn-sina-print-v1 p. 458} Su sublimado lo describió como astringente. {cite:canon-ibn-sina-print-v1 p. 458}
 
-## Usos del órgano
-Adorno: la forma asesinada es un remedio para los piojos y para la queja que el libro llama Sibyan, con aceite de rosa. {cite:canon-ibn-sina-print-v1 p.458}
-Heridas y úlceras: la forma eliminada se utiliza para la sarna con aceite de rosa, y con remedios para la sarna y úlceras graves. {cite:canon-ibn-sina-print-v1 p.458}
-Articulaciones: su vapor provoca parálisis y temblores. {cite:canon-ibn-sina-print-v1 p.458}
-Órganos craneales: su humo le quita la audición; la boca fumigada con él también se ve afectada. {cite:canon-ibn-sina-print-v1 p.458}
-Órganos oculares: su humo le quita la vista. {cite:canon-ibn-sina-print-v1 p.458}
-Venenos: el mercurio sublimado es mortal por su corte fuerte; su remedio fuerte es beber leche y vomitar. Se dice que Galeno no tenía experiencia con ello. Algunos dicen que la forma asesinada mata por su peso, lo que el libro califica como un relato sin sustancia. Mata ratones, y alimañas y serpientes huyen de su humo. {cite:canon-ibn-sina-print-v1 p.458}
+## Lo que el Canon lista para ello
+Él registra que la forma muerta ingresó remedios para los piojos y liendres y para la sarna. {cite:canon-ibn-sina-print-v1 p. 458} Atribuía a su vapor la provocación de parálisis, temblor y el entrelazamiento de la fatiga. {cite:canon-ibn-sina-print-v1 p. 458} Su humo, decía, quita la audición y fuma la boca, y su humo quita la vista. {cite:canon-ibn-sina-print-v1 p. 458} Agrega que mata ratones, y que las alimañas y serpientes huyen de su humo. {cite:canon-ibn-sina-print-v1 p. 458}
+
+## De lo que advierte
+Contó que el sublimado de mercurio era mortal por la intensidad de su corte, y informó que Galeno no tenía experiencia de ello. {cite:canon-ibn-sina-print-v1 p. 458} También informó la opinión de que la forma muerta mata por su peso, ya que consume lo que encuentra, y llamó a eso una declaración no verificada. {cite:canon-ibn-sina-print-v1 p. 458}
