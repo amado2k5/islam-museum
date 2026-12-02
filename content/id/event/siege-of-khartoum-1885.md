@@ -1,0 +1,15 @@
+---
+id: event/siege-of-khartoum-1885
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-02, source: content/ar/event/siege-of-khartoum-1885.md}
+---
+## Ringkasan
+Entri «MEHDÎLER» dalam Ensiklopedia Islam Turki (TDV) adalah referensi dalam bahasa Turki, topiknya adalah Gerakan Mahdiyah di [[place/sudan|Sudan]], bukan hanya pengepungan [[place/khartoum|Khartoum]] saja. {cite:tdv-mehdiler web entry}
+
+## Berita
+Pendahuluan menyajikan gerakan tersebut sebagai pemberontakan terhadap pemerintahan Mesir-Turki di Sudan (1881-1898). {cite:tdv-mehdiler web entry} Dan muncul di antara pejabat tinggi seorang perwira Inggris bernama Charles George Gordon (Gordon Pasha), yang ditugaskan untuk administrasi modern dan menghentikan perdagangan budak. {cite:tdv-mehdiler web entry} Pada Agustus 1881, Rauf Pasha mengirim 200 tentara untuk membawa [[person/muhammad-ahmad|Muhammad Ahmad]] Ke Khartoum, dan al-Mahdi mengalahkan mereka dalam pertempuran pertamanya dengan pasukan pemerintah. {cite:tdv-mehdiler web entry} Dan karena khawatir bahwa Mahdi juga akan menguasai selatan, pemerintah Inggris menugaskan Gordon untuk mengambil langkah-langkah yang diperlukan, dan dia diangkat oleh Khedive [[person/muhammad-tawfiq-pasha|Tewfik Pasha]] Sebagai gubernur umum yang bertanggung jawab atas sistem dan keamanan. {cite:tdv-mehdiler web entry} Dan Gordon mulai melakukan persiapan di Khartoum, namun keluarnya Othman Daqna menutup jalur Laut Merah ke Sungai Nil. {cite:tdv-mehdiler web entry} Dan Barbari jatuh ke tangan pasukan Mahdi pada Mei 1884, sehingga jalur utara sepanjang Sungai Nil terputus, dan tekanan terhadap Khartoum meningkat. {cite:tdv-mehdiler web entry} Setelah pengepungan yang panjang, kota itu ditaklukkan dan Gordon terbunuh. {cite:tdv-mehdiler web entry} Dan pengantar menambahkan bahwa Al-Mahdi, yang bermaksud menyerahkan Gordon dan menyelamatkan [[person/ahmad-urabi|Ahmad 'Urabi]] Salah satu pemimpin nasional Mesir, yang ditawan oleh Inggris, sangat marah dengan perbuatan yang terjadi tanpa sepengetahuannya. {cite:tdv-mehdiler web entry} Dengan jatuhnya Khartoum, Al-Mahdi menguasai seluruh Sudan, dan memindahkan pusatnya ke [[place/omdurman|Omdurman]], dan meninggal pada 22 Juni 1885, dan digantikan oleh Abdullah bin Muhammad al-Ta'ishi. {cite:tdv-mehdiler web entry}
+
+## Apa yang disebutkan oleh pengantar dan apa yang tidak disebutkan
+Entri tersebut tidak memberikan tanggal jatuhnya Khartoum, tidak menyebutkan durasi pengepungan selain menyebutnya panjang, tidak menyebutkan pasukan yang terlibat, maupun rincian pembunuhan Gordon; tanggal terdekat di dalamnya adalah jatuhnya Berber pada Mei 1884 dan wafatnya Mahdi pada 22 Juni 1885. {cite:tdv-mehdiler web entry} Entri tersebut juga menyebutkan bahwa tentara Mesir-Britania gabungan pimpinan Lord Kitchener mengambil al-Umdurman pada tahun 1898. {cite:tdv-mehdiler web entry}
