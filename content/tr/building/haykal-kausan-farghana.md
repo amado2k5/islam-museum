@@ -2,19 +2,20 @@
 id: building/haykal-kausan-farghana
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/building/haykal-kausan-farghana.md}
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/haykal-kausan-farghana.md" }
 ---
 
-## Sonuç
-Kausan Evi, Al-Omari'ye göre ulusların saygı duyduğu yedi evden biridir, 'Hacjad evleri' arasında sayılır ve bunların dördüncüsüdür. Kaws Al-Malik tarafından [[place/farghana|Fergana]] Ve güneşe yaklaşan gezegenlere tapanlar ona gelirdi {cite:umari-masalik-1924 p. 223}.
+## Yedi Ev
+el-Umari, milletlerin yücelttiği yedi evin yeryüzünde olduğunu belirtir; her birinin yedi gezegenden birinin tapınağı olduğuna inanırlar {cite:umari-masalik-1924 p. 222}. Gezegenleri gündüz ve gecenin bazı saatlerinde gizli görünce onlar için heykeller yaptılar, evler ve tapınaklar inşa ettiler; onları yüceltirlerse gök cisimleri onların iradesiyle hareket edecek ve kendilerine fayda getirecek kurbanlar sunacaklarını sandılar {cite:umari-masalik-1924 p. 222}.
 
-## Gezegenlere ve evlerine tapınma
-İbn Fadlallah Al-Omeri, ulusların saygı duyduğu evlerin çok olduğunu belirtir; bunların ilki, gezegenlerin tapınanlarının saygı duyduğu evlerdi: yedi ev, her biri hareket eden yedi gezegenden birinin yapısı olarak kabul edilir, gezegenlerin Tanrı'nın emriyle hareket eden canlı, konuşan bedenler olduğuna inanırlardı. Onlara yararları için adaklar getirirlerdi. Gündüz ve bazen gece gizlenmiş halde gördüklerinde, onlar için heykeller yaptılar, evler ve yapılar inşa ettiler; bu heykelleri onurlandırırlarsa daha yüksek bedenlerin niyetleriyle hareket edeceğini düşündüler {cite:umari-masalik-1924 p. 222}. El-Omari ayrıca Allah'ın sözlerini şu sözlerle anlatır: [[passage/quran-39-3|Onlara sadece bizi Allah'a yaklaştırmaları için tapıyoruz]] {cite:umari-masalik-1924 p. 222}.
+## Kâvûs'un Evi
+Dördüncüsü Kâvûs'un evidir; onu [[person/kawus|Kâvûs]] [[place/farghana|Fergana]] şehrinde yaptırdı; kendini güneşe yaklaştırmak isteyen onlardan biri ona gelirdi {cite:umari-masalik-1924 p. 223}. [[person/al-bakri-abu-ubayd|Ebu 'Ubeyd el-Bekrî]] ise [[person/al-mutasim|el-Mu'tasım]]'ın onu yıktığını belirtir; yıkılışına dair nazik bir haber Kitâbü'z-Zamân'da aktarılır {cite:umari-masalik-1924 p. 223}.
 
-## Evin konumu ve yıkımı
-Dördüncü ev, Fergana şehrinde Kral Kaws tarafından inşa edilen Kawsan Evi'dir ve bazıları güneşe yaklaşmak için buraya gelirdi {cite:umari-masalik-1924 p. 223}. Ebu Übeyd el-Bekri şöyle dedi: El-Mu'tasim onu yıktı ve yıkımıyla ilgili hoş bir haber Zaman Kitabı'nda bahsediliyor {cite:umari-masalik-1924 p. 223}. El-Omari, aynı sayfada diğer evleri de listeler: İsfahan Dağı'nın zirvesindeki Faris Evi, Justire'ye yaklaşmak isteyenlerin ziyaret ettiği yer; Mars'a yaklaşmak isteyenler için Hindistan'daki Mandarasan Evi; Sana'a'da Al-Dahhak tarafından inşa edilen ve Zahra'ya yaklaşmak isteyenlerin ziyaret ettiği ancak Uthman ibn Affan tarafından yıkılan Tamdan Evi; Çin'in üst kesiminde bir ev; ve Sablıların ziyaret ettiği Balkh şehrinde Matushahr al-Hindi tarafından inşa edilen Nubahar Evi {cite:umari-masalik-1924 p. 223}.
+## Diğer Evler
+Anılan evler arasında şunlar da vardır: [[place/isfahan|İsfahan]]'ın dağ tepesi üzerindeki Fars evi; Hint diyarlarındaki Mîndrâsân evi; Dahhâk'ın [[place/sanaa|Sana]]'da yaptırdığı Tudamân evi; Çin'in en yüksek diyarındaki ev; ve Hindli Mûtûşhur'un [[place/balkh|Belh]]'te yaptırdığı Nûbeybâr evi {cite:umari-masalik-1924 p. 222-223}.
 
 ## Araştırmacılar İçin Notlar
-- Yayınlanmış kaynak: İbn Fadlallah al-'Umari, 'Masalik al-Absar fi Mamalik al-Amsar', 1924 baskısı, bölüm 'Uluslar Arasındaki Onurlu Evler', basılı s. 222-223 (inceleme 260-261).
+- Okunan kaynak: el-Umari, Mesalik el-Ebsar, Mısır Dar el-Kütüb el-Mısriye baskısı 1924, 1. cilt, taranan sayfa numaraları 260–261 ⁦(basılı 222–223)⁩.
+- Kaynak Kâvûs'un evinin yıkılışını el-Bekrî üzerinden el-Mu'tasım'a nispet eder; Kitâbü'z-Zamân'da anlatılan nazik haberin metni okunan bölümde geçmediği için burada aktarılmadı.

@@ -2,22 +2,20 @@
 id: building/great-mosque-djenne
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/great-mosque-djenne.md}
+provenance: {generated_by: 'Devin subagent (prose-gaps building-8 fr/es translation)', model: 'devin-subagent', run: 'devin-building-8-fr-es', source: 'content/en/building/great-mosque-djenne.md'}
 ---
 
-## Resumen
-La Gran Mezquita de [[place/djenn|Djenné]] en Malí es la mezquita histórica de barro más grande de la región subsahariana, y muchos consideran su construcción el mayor logro del estilo arquitectónico sudano-saheliano; la comunidad la construyó en 1906 sobre los restos de una mezquita preexistente {cite:archnet site/6395}.
+## Construcción y marco
+La comunidad construyó la Gran Mezquita de Yenné en 1906 sobre los restos de una mezquita preexistente; es la mezquita histórica de tierra más grande de la región subsahariana y es considerada por muchos como el mayor logro del estilo arquitectónico sudano-sahélico {cite:archnet site/6395}. Se alza en el centro de Yenné junto al mercado, lo que la convierte en el punto social focal de la ciudad {cite:archnet site/6395}.
 
-## Entorno y ciudad
-La mezquita se encuentra en el centro de Djenné junto al mercado, lo que la convierte en el punto social central de la ciudad {cite:archnet site/6395}. Archnet registra que en 1988 el sitio fue incluido en la Lista del Patrimonio Mundial de la UNESCO junto con toda la Ciudad Vieja {cite:archnet site/6395}.
+## Preservación
+La mezquita es mantenida por el esfuerzo comunitario anual de mantenimiento coordinado por el barey-ton, la corporación local de masones tradicionales que posee capacidades técnicas en arquitectura de tierra y que también es considerada poseedora de poderes mágicos {cite:archnet site/6395}. La restauración del Programa Aga Khan para las Ciudades Históricas, realizada enteramente por personal propio por falta de contratistas cualificados, proporcionó formación en conservación en el propio trabajo a más de 120 masones de la comunidad; el sitio está registrado como restaurado de 2008 a 2010 ⁦(1429–1431 AH)⁩ {cite:archnet site/6395}. En 1988, el sitio fue incluido en la Lista del Patrimonio Mundial de la UNESCO junto con toda la Ciudad Vieja {cite:archnet site/6395}.
 
-## Barro y mantenimiento
-La arquitectura de la mezquita de barro de Mali está directamente relacionada con la arquitectura doméstica local: se utiliza tierra para crear mortero de barro y yeso de barro, y solo una madera mínima de palma para andamios y tejados, porque la madera es un bien raro y costoso; las paredes son gruesas y estrechas para proteger el interior del calor, absorbiendo el calor del día y liberándolo por la noche para que el interior se mantenga fresco {cite:archnet site/3465}. La Gran Mezquita también cuenta con rejillas de ventilación en el techo con tapones cerámicos fabricados por las mujeres del pueblo, que pueden retirarse por la noche para ventilar el interior {cite:archnet site/3465}. Los canteros han integrado andamios de madera de palma en la construcción no como vigas, sino como andamios permanentes para los trabajadores que aplican yeso anualmente durante el festival de primavera para restaurar la mezquita {cite:archnet site/3465}.
-
-## Mantenimiento y restauración comunitaria
-La mezquita ha sido preservada gracias al esfuerzo anual comunitario de mantenimiento coordinado por el barey-ton, la corporación local de canteros tradicionales que posee capacidades técnicas en arquitectura de tierra y que también se considera poseedora de poderes mágicos {cite:archnet site/6395}. Bajo el Programa de Ciudades Históricas Aga Khan, se llevó a cabo una gran campaña de conservación íntegramente interna, debido a la falta de contratistas cualificados para la conservación de monumentos en Djenné; esto permitió formación en conservación en el puesto de trabajo para más de 120 canteros comunitarios, y el lugar está registrado como restaurado entre 2008 y 2010 (1429-1431 H) {cite:archnet site/6395}.
+## Técnicas de las mezquitas de tierra
+En la ficha de Archnet sobre las mezquitas de tierra de Malí: la tierra se usa para crear mortero de barro y revoque de barro, y un mínimo de madera de palmera para los andamios y los techos, porque la madera es un bien raro y costoso; los muros son gruesos y se adelgazan hacia arriba para proteger el interior del calor {cite:archnet site/3465}. Durante el día los muros absorben el calor que se libera durante toda la noche, manteniendo el interior fresco durante todo el día, y la Gran Mezquita de Yenné tiene respiraderos de techo con tapas cerámicas —hechas por las mujeres de la ciudad— que pueden retirarse por la noche para ventilar el interior {cite:archnet site/3465}. Los masones han integrado el andamio de madera de palmera en la construcción no como vigas sino como andamio permanente para los obreros que aplican cada año, durante la fiesta de primavera, el revoque para restaurar la mezquita {cite:archnet site/3465}.
 
 ## Notas curatoriales
-- Fuente: Registros del sitio de Archnet 6395 (proyecto de restauración de la mezquita) y 3465 (ensayo fotográfico), leí las instantáneas de Wayback Machine porque el sitio en vivo bloquea las búsquedas automáticas.
+- Fuentes leídas: fichas de Archnet 6395 y 3465.
+- La fuente bibliográfica registrada del registro (Prussin, Hatumere 1986) no está disponible como texto recolectado, por lo que la prosa se apoya únicamente en Archnet.

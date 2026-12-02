@@ -1,20 +1,21 @@
 ---
 id: building/ishak-pasha-mosque-topkapi
 lang: ar
-source_lang: en
-translators: ["Devin subagent (prose-gaps building-4), draft translation"]
+source_lang: ar
+translators: []
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-4)", model: "Devin", run: devin-building-4, source: "John Freely, A History of Ottoman Architecture (WIT Press 2011), pp. 197-199" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-8)", model: "Devin", run: devin-building-8, source: "John Freely, A History of Ottoman Architecture (WIT Press 2011), printed pp. 197-199" }
 ---
 
-## الخلاصة
-جامع إسحاق باشا في إسطنبول بناه سنة 1486م [[person/ishak-pasha|إسحاق باشا]]، وزير [[person/mehmed-ii|السلطان محمد الفاتح]] ثم الوزير الأعظم للسلطان بايزيد الثاني، وهو يقع خارج أسوار قصر طوب قابي مباشرة في الاتجاه المنحدر نحو مرمرة {cite:freely-ottoman-architecture-2011}.
+## الموقع والبناء
+يقع جامع إسحاق باشا خارج أسوار [[building/topkapi-palace|طوب قابي]] الدفاعية الخارجية مباشرة، على بعد قليل نزولاً نحو مرمرة من البوابة السلطانية {cite:freely-ottoman-architecture-2011 p. 197}. وقد بُني الجامع والحمّام الكبير المقابل له في الشارع سنة ١٤٨٦م على يد [[person/ishak-pasha|إسحاق باشا]] الذي كان وزيراً في عهد الفاتح ووزيراً أعظم في عهد بايزيد الثاني {cite:freely-ottoman-architecture-2011 p. 198}. ويصفه كريتوولوس في سيرته للفاتح بأنه «رجل من أحكم الناس، خبير في مجالات كثيرة، ولا سيما قائد عسكري وشجاع» {cite:freely-ottoman-architecture-2011 p. 198}.
 
-## الباني والمكان
-يقع جامع إسحاق باشا، كما يسميه فريلي، خارج الأسوار الدفاعية الخارجية لقصر طوب قابي مباشرة، على بعد قصير نزولاً عن التل نحو مرمرة من باب السلطان؛ وبُني المسجد والحمّام الكبير المقابل له في الشارع سنة 1486م على يد إسحاق باشا، الذي كان وزيراً في عهد الفاتح والوزير الأعظم في عهد بايزيد الثاني {cite:freely-ottoman-architecture-2011}. ويذكر المؤرخ البيزنطي كريتوڤولوس في سيرته للفاتح أن إسحاق باشا كان «رجل الرأي الأسلم، ذا خبرة في مجالات كثيرة، لاسيما قائد عسكري ورجل شجاعة» {cite:freely-ottoman-architecture-2011}.
+## المخطط
+الجامع بأبسط مخططاته: قاعة مربعة مغطاة بقبة، وقد فقد رواقه الذي كان في الأصل بتصميم «قبتين وثلاثة أعمدة» الغريب، وأفضل نماذجه الباقية [[building/kazancilar-mosque|جامع القزنجلر]] {cite:freely-ottoman-architecture-2011 p. 198-199}. والمنارة في الزاوية الشمالية الغربية من المبنى، والجامع رُمّم عدة مرات ترميمات ليست جيدة، وزخارفه الداخلية بشعة في نظر فريلي {cite:freely-ottoman-architecture-2011 p. 199}.
 
-## المخطط والترميم
-المسجد، الذي يهمّ في الغالب لقدم عهده، على أبسط المخططات: قاعة مربعة مغطاة بقبة، وقد فقد رواقه الذي كان أصلاً من ذلك التصميم الغريب ذي القبتين والثلاثة أعمدة، وأفضل نماذجه الباقية جامع قزانجيلار {cite:freely-ottoman-architecture-2011}. والمئذنة في الركن الشمالي الغربي للمبنى، وقد رُمّم المسجد مرات عدة ترميماً غير موفق، وزخارف داخله صارخة الطراز {cite:freely-ottoman-architecture-2011}. أما الحمّام المقابل فكان أعظم منه بكثير، ولا بد أنه كان فخماً جداً، وإن كان يبدو أنه افتقر إلى صُقُلق صحيح {cite:freely-ottoman-architecture-2011}.
+## الحمّام المقابل
+الحمّام على الجانب الآخر من الشارع أكبر من الجامع بكثير، ولا بد أنه كان فخماً يوماً، ويبدو أنه افتقر إلى سوغولوق صحيح {cite:freely-ottoman-architecture-2011 p. 199}.
 
 ## ملاحظات للمحققين
-- المصدر المقروء: John Freely, A History of Ottoman Architecture (WIT Press, 2011)، القسم 4.6، المطبوعة ص 197-199 ⁦(مسح 212-214)⁩.
+- المصدر المقروء: فريلي، A History of Ottoman Architecture (2011)، النص الممسوح رقم الصفحات ٢١٢–٢١٤ ⁦(المطبوع ١٩٧–١٩٩)⁩، القسم ٤.٦.
+- خلاصة السجل تقول إن الحمّام «خراب جزئياً»؛ المقطع المقروء من فريلي لا يذكر حالته الحالية، فلم تُدرج في المتن.

@@ -738,6 +738,20 @@ claims:
     agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-8
+    gap: prose
+    class: building
+    slugs: [dayr-al-tur, dayr-fayq, dayr-hind-al-aqdam, dayr-hizqil, divrigi-ulu-mosque, gedik-ahmet-pasha-hamam, great-mosque-djenne, haykal-kausan-farghana, hurmali-balkapan-hans, ishak-pasha-mosque-topkapi, qasr-shams-al-muluk]
+    agent: "Devin subagent (prose-gaps building-8)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-4
+    gap: prose
+    class: object
+    slugs: [kisa-al-nabi, minbar-kutubiyya, tiraz-132-new-york, qadah-al-nabi, naal-al-nabi, tiraz-va-10, qita-tiraz-9, jahiz-tawus, makhutat-burda]
+    agent: "Devin subagent (prose-gaps object-4)"
+    state: done
+    date: "2026-12-02"
   - id: c-20261202-prose-gaps-claude-person-12
     gap: prose
     class: person

@@ -2,18 +2,19 @@
 id: building/gedik-ahmet-pasha-hamam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/building/gedik-ahmet-pasha-hamam.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/gedik-ahmet-pasha-hamam.md" }
 ---
 
-## Sonuç
-Banyo [[person/gedik-ahmed-pasha|Gadak Ahmed Paşa]] İstanbul'da, şehirdeki en eski çalışan hamamdır; yaklaşık MS 1475 yılında üçüncü höyük üzerine inşa edilmiştir. Restore edilmiş ve hâlâ yakınlardaki pazarı ziyaret edenler tarafından ziyaret edilmektedir {cite:freely-ottoman-architecture-2011}.
+## İnşaat ve Hamî
+[[place/istanbul|İstanbul]]'un en eski işleyen hamamı [[person/gedik-ahmed-pasha|Gedik Ahmed Paşa]] Hamamı'dır ve Üçüncü Tepe'de yer alır; yaklaşık 1475'te inşa edilmiştir {cite:freely-ottoman-architecture-2011 p. 126-127}. Gedik Ahmed Paşa, Sultan II. Mehmet'in 1473–1474 yıllarında ve bir kez daha 1476'da sadrazamıydı; Azak fethinde donanmaya komuta etti, İtalya'nın topuğunda Otranto'yu fethetti ve 1482'de II. Bayezid onu idam ettirdi {cite:freely-ottoman-architecture-2011 p. 127}. Hamam, çevresindeki mahalleye adını verdi {cite:freely-ottoman-architecture-2011 p. 127}.
 
-## Albani ve Tarihçe
-John Freilly, Gadak Ahmed Paşa hamamını şehirdeki en eski faal Türk hamamı olarak tanımlar. Hamam, yaklaşık 1475 yılında Fatih'in Büyük Veziri Gadak Ahmed Paşa tarafından 1473-4 ve tekrar 1476 yıllarında inşa edilmiştir; Hamam, Azov'un fethinde filoya liderlik etmiş ve İtalya'nın Ka'ab kentindeki Otranto'yu ele geçirmiş, ardından 1482 yılında II. Bayezid döneminde idam edilmiştir {cite:freely-ottoman-architecture-2011}.
+## Mimari Tasvir
+Hamama ait soğukluk alışılmadık derecede geniş ve resmidir: kubbeli büyük bir alan, etrafında revaklar ve odalar; birisi sağda çok karmaşık bir sarkıtlı (muqarnas) tavanla örtülüdür {cite:freely-ottoman-architecture-2011 p. 127}. Sıcaklık ise haç biçiminde bir plana sahiptir, ancak haçın alt kolu kesilmiş ve soğukluğun bir parçası yapılmıştır; haçın köşeleri kubbelerle örtülü odalar oluşturur {cite:freely-ottoman-architecture-2011 p. 127}.
 
-## Planlama
-Hamam, çevredeki mahalleye adını vermiştir ve olağanüstü geniş ve görkemli soğuk bir bölüme (Soghluk) sahiptir; bu alan, nişlerle çevrili bir kubbe ve küçük odalarla çevrili, yüksek süslemeli muqarnas tavanı bulunan büyük bir kapalı alandan oluşur {cite:freely-ottoman-architecture-2011}. Isı bölümü (ısı) için planı çapraz şekillidir, ancak haçın alt kolu kesilerek soğuk bölümün bir parçası haline getirilmiştir, haçın köşeleri ise tonozlu odalar oluşturur {cite:freely-ottoman-architecture-2011}. Hamam restore edildi ve şimdi parlak yeni mermerle parlıyor; komşu pazar bölgesindeki işçiler ve tüccarlar tarafından sıkça ziyaret ediliyor {cite:freely-ottoman-architecture-2011}.
+## Bugünkü Durumu
+Hamam restore edildi ve parlak yeni mermerle ışıldıyor; çarşı mahallesinde çalışanlar ve esnaflar arasında çok gezilir {cite:freely-ottoman-architecture-2011 p. 127}.
 
 ## Araştırmacılar İçin Notlar
-- Okunabilir kaynak: John Freile, "History of Osmanlı Mimarisi" (WIT Press, 2011), ss. 126-128 (tarama 141-142), bölüm 3.5 basılmıştır.
+- Okunan kaynak: Freely, A History of Ottoman Architecture (2011), taranan sayfa numaraları 141–142 ⁦(basılı 126–127)⁩, bölüm 4.6.

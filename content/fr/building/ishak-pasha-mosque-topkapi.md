@@ -2,19 +2,20 @@
 id: building/ishak-pasha-mosque-topkapi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/building/ishak-pasha-mosque-topkapi.md}
+provenance: {generated_by: 'Devin subagent (prose-gaps building-8 fr/es translation)', model: 'devin-subagent', run: 'devin-building-8-fr-es', source: 'content/en/building/ishak-pasha-mosque-topkapi.md'}
 ---
 
-## Résumé
-La mosquée İshak Pacha à Istanbul a été construite en 1486 par [[person/ishak-pasha|İshak pacha]], vezir de [[person/mehmed-ii|Sultan Mehmed le Conquérant]] puis grand vezir du sultan Bayezid II; elle se dresse juste à l'extérieur des murs du palais de Topkapı, sur la pente descendant vers la Marmara {cite:freely-ottoman-architecture-2011}.
+## Site et patronage
+İshak Pasha Camii se dresse juste à l'extérieur des murailles de défense extérieures du [[building/topkapi-palace|Topkapı Sarayı]], à peu de distance en contrebas de la Porte Impériale vers la mer de Marmara {cite:freely-ottoman-architecture-2011 p. 197}. La mosquée et le grand hamam de l'autre côté de la rue furent construits en 1486 par [[person/ishak-pasha|İshak Pasha]], qui fut vezir sous Fatih et grand vezir sous Bayezid II {cite:freely-ottoman-architecture-2011 p. 198}. Kritovoulos écrit dans sa biographie de Fatih qu'Ishak Pasha était « un homme du plus sage genre, expérimenté en de nombreuses sphères, mais surtout chef militaire et homme de courage » {cite:freely-ottoman-architecture-2011 p. 198}.
 
-## Mécène et cadre
-İshak Pasha Camii se dresse, comme Freely le nomme, juste à l'extérieur des murs de défense extérieurs de Topkapı Sarayı, un peu plus bas de la colline vers la Marmara depuis la porte impériale; la mosquée et le grand hamam de l'autre côté de la rue furent construits en 1486 par İshak Pacha, qui fut vezir sous Fatih et grand vezir sous Beyazit II {cite:freely-ottoman-architecture-2011}. L'historien byzantin Kritovoulos écrit dans sa biographie de Fatih qu'İshak Pacha était « un homme de la plus grande sagesse, expérimenté dans de nombreux domaines, mais surtout un chef militaire et un homme de courage » {cite:freely-ottoman-architecture-2011}.
+## Plan
+La mosquée, au plan le plus simple, est une salle carrée couverte par un dôme ; elle a perdu son porche, qui était à l'origine de l'étrange conception à deux dômes et trois colonnes dont l'exemple le mieux conservé est [[building/kazancilar-mosque|Kazancılar Camii]] {cite:freely-ottoman-architecture-2011 p. 198-199}. Le minaret se trouve à l'angle nord-ouest du bâtiment ; la mosquée a été restaurée plusieurs fois, pas très bien, et sa décoration intérieure est hideuse, de l'avis de Freely {cite:freely-ottoman-architecture-2011 p. 199}.
 
-## Plan et restauration
-La mosquée, particulièrement intéressante en raison de son âge, présente un plan le plus simple: une pièce carrée couverte d'un dôme; elle a perdu son porche, qui était à l'origine d'un curieux design à deux dômes à trois colonnes, dont l'exemple le mieux conservé est Kazancılar Camii {cite:freely-ottoman-architecture-2011}. Le minaret se trouve à l'angle nord-ouest du bâtiment, et la mosquée a été restaurée plusieurs fois, pas très bien, sa décoration intérieure étant désormais hideuse {cite:freely-ottoman-architecture-2011}. Le hamam de l'autre côté de la rue est immensément plus grand que la mosquée, a dû être autrefois très grandiose et semble manquer d'un véritable soğukluk {cite:freely-ottoman-architecture-2011}.
+## Le hamam d'en face
+Le hamam de l'autre côté de la rue est énormément plus grand que la mosquée, a dû être autrefois très grandiose, et semble avoir manqué d'un soğukluk correct {cite:freely-ottoman-architecture-2011 p. 199}.
 
-## Notes de conservation
-- Source: John Freely, A History of Ottoman Architecture (WIT Press, 2011), section 4.6, imprimé pp. 197-199 (numérisation 212-214).
+## Notes curatoriales
+- Source lue : Freely, A History of Ottoman Architecture (2011), pages de scan 212–214 (imprimées 197–199), section 4.6.
+- Le résumé du record appelle le hamam « partiellement en ruines » ; le passage lu de Freely ne donne pas son état actuel, donc cette affirmation n'est pas utilisée dans la prose.

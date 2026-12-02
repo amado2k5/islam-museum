@@ -2,18 +2,20 @@
 id: building/dayr-al-tur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/building/dayr-al-tur.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/dayr-al-tur.md" }
 ---
 
-## Sonuç
-Tur Dağı'ndaki Deir al-Tur, eteğinde yuvarlak, geniş bir dağ, dağlara bağlı hiçbir şey yok, aralarında [[place/tiberias|Tiberias]] Al-Jawn, vadiye, çayıra ve Tiberias'a bakar; büyük bir kaynak ve taştan inşa edilmiş bir manastır, çevresi birçok bağla çevrilidir. İsa'nın öğrencileri için burada dönüşüm geçirdiği iddia edildiği için Dönüşüm Manastırı olarak bilinir {cite:umari-masalik-1924}.
+## Konum
+Deyr el-Tur, Tur Dağı'nda yer alır; el-Umari'ye göre Tur, tabanı geniş yuvarlak bir dağdır; hiçbir dağ ona bitişmez ve yalnızca [[place/tiberias|Taberiye]] ile el-Cevlan arasındaki tek bir yol vardır, ve o da el-Gûr ve el-Merc ovaları ile Taberiye'ye hâkimdir {cite:umari-masalik-1924 p. 337}. Dağda çok bol su veren bir pınar vardır; kıble yönüne bakan manastır taştan yapılmıştır ve çevresinde şarabını sıktıkları çok sayıda üzüm bağı vardır {cite:umari-masalik-1924 p. 337}.
 
-## Dağ ve manastır
-Al-Omari, Tur'u tabanında yuvarlak, geniş bir dağ olarak tanımlar; ona hiçbir dağ bağlantısı yoktur ve Tiberya ile Jawn arasında sadece bir yol vardır. Vadiye, çayıra ve Tiberya'ya bakar. Bol miktarda su veren bir pınarı vardır ve kıble üzerindeki manastır taştan inşa edilmiştir; çevresinde sıkıştırılmış birçok bağ vardır {cite:umari-masalik-1924}. Burası Dönüşüm Manastırı olarak bilinir çünkü İsa'nın dirildikten sonra öğrencilerine burada dönüştüğünü, ta ki kendini gösterene kadar ve onların da onu tanıdığını iddia ederler. {cite:umari-masalik-1924}.
+## Adı
+el-Tecelli Deyri olarak da bilinir, çünkü onlar İsa'nın göğe kaldırıldıktan sonra havarilerine tecelli ettiğini, kendini onlara gösterdiğini ve böylece onu tanıdıklarını iddia ederler {cite:umari-masalik-1924 p. 337}. Dipnotta el-Umari bu manastırı, Tur yarımadasında eski ve yeni çağda meşhur olan ve Yakut'un Tur Sina Deyri adını verdiği manastırdan ayırır ve onun bu olmadığını vurgular {cite:umari-masalik-1924 p. 337}.
 
-## Saç içinde
-Al-Muhallal ibn Yamut ibn al-Mazra', ona Sina Dağı'na yaptığı yolculuğu anlatan dizeler okumuştur; genç bir adam hızla sevdiği şeye ulaşmıştır. Manastırının üzerine bardaklar dökmüş, arkadaşlarına üzüm suyu içtirmiş, al-Shabishti de benzer ayetleri okumuştur. {cite:umari-masalik-1924}. Al-Omari, bu manastırı Yaqut'un Tur Sina Manastırı adında bahsettiği manastırdan ayıran bir kenar notu ekler; bunun geçmişte ve günümüzde Tur Yarımadası'nda (günümüzde Tur Sina Manastırı olarak bilinir) pek bilinmediğini belirtir {cite:umari-masalik-1924}.
+## Şiirde
+Rivayet edilir ki el-Muhallil b. Yâmût b. el-Mezze', sevdiği şeylerin peşinden koşan gençlerle Tur Dağı'na kaçtığında oraya dizeler yazdı {cite:umari-masalik-1924 p. 337-338}.
 
 ## Araştırmacılar İçin Notlar
-- Kaynak: İbn Fadlallah al-Omari, "Masalik al-Absar fi Mamalik al-Amsar," 1924 baskısı, basılı s. 337-338 (inceleme 375-376).
+- Okunan kaynak: el-Umari, Mesalik el-Ebsar, Mısır Dar el-Kütüb el-Mısriye baskısı 1924, 1. cilt, taranan sayfa numaraları 375–376 ⁦(basılı 337–338)⁩.
+- Umari'nin kitaplarındaki girdi kısadır; kaynak manastırın inşasını ve sonraki durumunu anmaz.

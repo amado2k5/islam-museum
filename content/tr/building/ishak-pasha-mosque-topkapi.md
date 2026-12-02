@@ -2,19 +2,20 @@
 id: building/ishak-pasha-mosque-topkapi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/building/ishak-pasha-mosque-topkapi.md}
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/ishak-pasha-mosque-topkapi.md" }
 ---
 
-## Sonuç
-İstanbul'daki İsaak Paşa Camii 1486 yılında inşa edilmiştir [[person/ishak-pasha|Ishaq Paşa]], Bakan [[person/mehmed-ii|Fatih Sultan Mehmed]] O zamanlar Topkapı Sarayı'nın duvarlarının hemen dışında, Marmara yamacında bulunan Sultan II. Bayezid'in Sadrazami {cite:freely-ottoman-architecture-2011}.
+## Konum ve İnşaat
+İshak Paşa Camii, [[building/topkapi-palace|Topkapı]]'nın dış savunma duvarlarının hemen dışında, Marmara'ya doğru biraz inerek Sultan Kapısı'ndan yakın bir mesafede yer alır {cite:freely-ottoman-architecture-2011 p. 197}. Cami ve karşısındaki büyük hamam 1486'da [[person/ishak-pasha|İshak Paşa]] tarafından yapıldı; o, Fatih döneminde vezir, II. Bayezid döneminde sadrazamdı {cite:freely-ottoman-architecture-2011 p. 198}. II. Kritovoulos onu Fatih'in biyografisinde 'en akıllı insanlardan biri, birçok alanda uzman, özellikle askeri komutan ve cesur' diye tanımlar {cite:freely-ottoman-architecture-2011 p. 198}.
 
-## İnşaatçı ve mekan
-Freli'nin adlandırdığı gibi Tişak Paşa Camii, Topkapı Sarayı'nın dış savunma duvarlarının hemen dışında, Bab al-Sultan'dan Marmara yönüne doğru kısa bir mesafede yer almaktadır; cami ve karşısındaki büyük hamam, 1486 yılında fatih döneminde vezir ve Bayezid II döneminde sadrazam olan İşak Paşa tarafından inşa edilmiştir {cite:freely-ottoman-architecture-2011}. Bizanslı tarihçi Cretovolus, fatihin biyografisinde İshaq Paşa'nın "birçok alanda deneyimli, özellikle askeri lider ve cesur bir adam" olduğunu belirtir. {cite:freely-ottoman-architecture-2011}.
+## Plan
+Cami en sade planlarından biridir: kubbeyle örtülü kare bir salon; özgün 'iki kubbe ve üç sütun' garip tasarımına sahip revakını kaybetmiştir; kalan en iyi örnekleri [[building/kazancilar-mosque|Kazancılar Camii]]'dir {cite:freely-ottoman-architecture-2011 p. 198-199}. Minare binanın kuzeybatı köşesindedir; cami birkaç kez onarım gördü ama iyi değildi; iç süslemesi Freely'ye göre çirkindir {cite:freely-ottoman-architecture-2011 p. 199}.
 
-## Yerleşim ve Restorasyon
-Esas olarak antik yapısı nedeniyle önemli olan cami, en basit tasarımlara dayanır: kubbeyle kaplı kare bir salon, ancak başlangıçta iki kubbeli ve üç sütunlu o garip tasarıma ait olan kemerli yapısı kaybolmuştur. En iyi günümüze ulaşan örneği Qezancilar Camii'dir {cite:freely-ottoman-architecture-2011}. Minare, binanın kuzeybatı köşesinde yer almakta olup, cami birkaç kez restore edilmiş ancak başarısız restorasyon yapılmış, içi çarpıcı süslemelerle {cite:freely-ottoman-architecture-2011}. Karşı banyo olduğundan çok daha büyüktü ve çok lüks olmalıydı, ancak uygun tüylü bir süslemeden yoksun gibi görünüyor {cite:freely-ottoman-architecture-2011}.
+## Karşıdaki Hamam
+Ham, sokağın öbür tarafında, camiden çok daha büyüktür; bir zamanlar görkemli olmalıydı; doğru bir soğukluk yok gibi görünür {cite:freely-ottoman-architecture-2011 p. 199}.
 
 ## Araştırmacılar İçin Notlar
-- Okunabilir kaynak: John Freely, A History of Ottoman Architecture (WIT Press, 2011), bölüm 4.6, basılı s. 197-199 (tarama 212-214).
+- Okunan kaynak: Freely, A History of Ottoman Architecture (2011), taranan sayfa numaraları 212–214 ⁦(basılı 197–199)⁩, bölüm 4.6.
+- Kayıt özeti hamamı 'kısmen harap' diye niteler; Freely'nin okunan bölümü mevcut durumunu anmaz; bu yüzden metne alınmadı.

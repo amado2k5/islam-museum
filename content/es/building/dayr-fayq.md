@@ -2,18 +2,20 @@
 id: building/dayr-fayq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/dayr-fayq.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-8 fr/es translation)', model: 'devin-subagent', run: 'devin-building-8-fr-es', source: 'content/en/building/dayr-fayq.md'}
 ---
 
-## Resumen
-Dayr Fayq se encuentra en la ladera del Fayq, entre ésta y el lago de Tiberíades, a la sombra de una montaña conectada con Aqaba, tallada en piedra; al-Shabashiti afirma que es el primer monasterio jamás construido y que Jesús solía acudir al lugar donde se construyó este monasterio {cite:umari-masalik-1924}.
+## Ubicación
+Dayr Fayq se alza sobre la ladera de Fayq, entre esta y el lago de [[place/tiberias|Tiberíades]], a resguardo del viento de una montaña conectada con el Aqaba; está labrado en la piedra, habitado y frecuentado, y los cristianos lo visitan y lo veneran {cite:umari-masalik-1924 p. 336}.
 
-## Sitio
-Al-Umari describe a Dayr Fayq como situada en la ladera del Fayq, entre ésta y el lago de Tiberíades, a la sombra de una montaña conectada con Aqaba, tallada en piedra, habitada y frecuentada, y los cristianos la visitan y la veneran {cite:umari-masalik-1924}. Al-Shabashiti dice que se dice que fue el primer monasterio jamás construido, que Jesús solía acudir al lugar donde se construyó este monasterio y sentarse junto a esa piedra, y que quienquiera de los cristianos que entrara en ese lugar rompe un trozo de la piedra como bendición {cite:umari-masalik-1924}.
+## El nombre
+Al-Shabashiti dice que se pretende que sea el primer monasterio jamás construido {cite:umari-masalik-1924 p. 336}. La fuente también consigna que todo cristiano que entra en ese lugar se desprende un fragmento de la piedra allí existente como bendición {cite:umari-masalik-1924 p. 336}.
 
-## Abu Nuwas en él
-Al-Umari relata que Abu Nuwas compuso un poema mencionando este monasterio en el que se dirige a un joven cristiano al que amaba, citando sus versos como "Dayr al-Nubahhar, luego Dayr Fayq" {cite:umari-masalik-1924}.
+## En poesía
+[[person/abu-nuwas|Abu Nuwas]] compuso un poema en el que menciona este monasterio y se dirige a un joven cristiano que amaba; al-Umari cita sus versos iniciales {cite:umari-masalik-1924 p. 337}.
 
 ## Notas curatoriales
-- La fuente decía: Ibn Fadl Allah al-Umari, Masalik al-Absar fi Mamalik al-Amsar, impresión de 1924, impresa pp. 336-337 (escaneo 374-375).
+- Fuente leída: Masalik al-Absar de al-Umari, impresión de El Cairo 1924, vol. 1, páginas de escaneo 374–375 (impresas 336–337).
+- La afirmación de «primer monasterio» se transmite a través de al-Shabashiti con la reserva de la fuente «se pretende», y se conserva como tal aquí.

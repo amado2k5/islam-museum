@@ -2,19 +2,20 @@
 id: building/haykal-kausan-farghana
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/building/haykal-kausan-farghana.md}
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/haykal-kausan-farghana.md" }
 ---
 
-## Kesimpulan
-Rumah Kausan adalah salah satu dari tujuh rumah yang dihormati oleh bangsa-bangsa menurut Al-Omari, termasuk dalam 'rumah Hajjad,' dan merupakan rumah keempat di antaranya. Rumah ini dibangun oleh Kaws Al-Malik di kota [[place/farghana|Fergana]] Dan beberapa penyembah planet yang mendekati matahari akan datang kepadanya {cite:umari-masalik-1924 p. 223}.
+## Tujuh Rumah
+Al-Umari menyebut bahwa rumah-rumah yang dimuliakan umat-umat ada tujuh di bumi; mereka memandang masing-masing sebagai kuil dari tujuh planet yang bergerak {cite:umari-masalik-1924 p. 222}. Karena mereka melihat planet-planet tersembunyi pada siang hari dan pada beberapa jam malam, mereka membuat arca-arca bagi mereka, membangun rumah-rumah dan kuil-kuil bagi mereka, dengan mengira bahwa jika mereka memuliakannya, jasad-jasad langit akan bergerak atas kemauan mereka, dan mereka mempersembahkan kurban kepadanya agar bermanfaat bagi mereka {cite:umari-masalik-1924 p. 222}.
 
-## Pemujaan planet dan rumahnya
-Ibn Fadlallah Al-Omari menyebutkan bahwa rumah-rumah yang dihormati bangsa-bangsa itu banyak, yang pertama adalah apa yang dihormati para penyembah planet: tujuh rumah di bumi, masing-masing dianggap sebagai struktur salah satu dari tujuh planet yang bergerak, percaya bahwa planet-planet itu adalah tubuh hidup yang berbicara dan bergerak atas perintah Tuhan. Mereka membawa persembahan untuk kebaikan mereka. Ketika mereka melihat mereka tersembunyi di siang hari dan kadang di malam hari, mereka membuat patung untuk mereka dan membangun rumah serta struktur untuk mereka, berpikir bahwa jika mereka menghormati patung-patung ini, tubuh-tubuh yang lebih tinggi akan bergerak sesuai dengan niat mereka {cite:umari-masalik-1924 p. 222}. Al-Omari juga mengutip firman Allah Yang Maha Kuasa sebagai riwayat dari perkataan mereka: [[passage/quran-39-3|Kami tidak menyembah mereka kecuali agar mereka membawa kami lebih dekat kepada Allah dengan kerendahan hati]] {cite:umari-masalik-1924 p. 222}.
+## Rumah Kâusân
+Yang keempat adalah rumah Kâusân; ia dibangun oleh [[person/kawus|Kâus]] di kota [[place/farghana|Fergana]]; siapa pun dari mereka yang ingin mendekati matahari datang kepadanya {cite:umari-masalik-1924 p. 223}. [[person/al-bakri-abu-ubayd|Abu 'Ubaid al-Bakrî]] menyebut bahwa [[person/al-mutasim|al-Mu'tashim]] menghancurkannya; atas kehancurannya ada berita menarik yang disebut dalam Kitab az-Zaman {cite:umari-masalik-1924 p. 223}.
 
-## Lokasi rumah dan pembongkarannya
-Rumah keempat adalah Rumah Kawsan, dibangun oleh Raja Kaws di kota Fergana, dan beberapa dari mereka datang ke sana untuk mendekati matahari {cite:umari-masalik-1924 p. 223}. Abu Ubaid al-Bakri berkata: Al-Mu'tasim telah merobohkannya, dan ada laporan yang menyenangkan tentang pembongkarannya yang disebutkan dalam Kitab Waktu {cite:umari-masalik-1924 p. 223}. Al-Omari mencantumkan di halaman yang sama rumah-rumah lainnya: Rumah Faris di puncak Gunung Isfahan, yang pernah dikunjungi oleh mereka yang ingin mendekati Justire; Rumah Mandarasan di India bagi mereka yang ingin mendekati Mars; Rumah Tamdan, dibangun oleh Al-Dahhak di Sana'a, yang dikunjungi oleh mereka yang ingin mendekati Zahra, namun dihancurkan oleh Uthman ibn Affan; sebuah rumah di bagian atas Tiongkok; dan Rumah Nubahar, dibangun oleh Matushahr al-Hindi di kota Balkh, yang pernah dikunjungi oleh orang Sabia {cite:umari-masalik-1924 p. 223}.
+## Rumah-rumah Lainnya
+Di antara rumah-rumah yang disebutkan juga: rumah Persia di puncak gunung [[place/isfahan|Isfahan]], rumah Mindarâsân di negeri India, rumah Tudâmân yang dibangun ad-Dahhâk di [[place/sanaa|Shan'â]], rumah di negeri tertinggi Tiongkok, dan rumah Nûbayhâr yang dibangun orang India Mûtûsyahr di [[place/balkh|Balkh]] {cite:umari-masalik-1924 p. 222-223}.
 
-## Catatan untuk Penyidik
-- Sumber terbitan: Ibn Fadlallah al-'Umari, 'Masalik al-Absar fi Mamalik al-Amsar,' edisi 1924, bagian 'Rumah Terhormat di antara Bangsa,' dicetak hlm. 222-223 (survei 260-261).
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Masalik al-Absar karya al-Umari, cetakan Dar al-Kutub al-Misriyyah 1924, jilid 1, nomor halaman pindaian 260–261 ⁦(cetak 222–223)⁩.
+- Sumber menisbahkan penghancuran rumah Kâusân kepada al-Mu'tashim melalui Abu 'Ubaid al-Bakrî; berita menarik tentang penghancurannya yang dikisahkan dalam Kitab az-Zaman tidak dikutip di sini karena tidak ada dalam bagian yang dibaca.

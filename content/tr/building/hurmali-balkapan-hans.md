@@ -2,19 +2,17 @@
 id: building/hurmali-balkapan-hans
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/building/hurmali-balkapan-hans.md}
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/hurmali-balkapan-hans.md" }
 ---
 
-## Sonuç
-Khan al-Khurmali ve Khan al-Balqaban pazar caddesindeki en eski ticari binalardır ve Altın Boynuz'un yanında uzanır. [[place/istanbul|İstanbul]], ve bunların Orta Bizans döneminden geldiğine inanılmaktadır {cite:freely-ottoman-architecture-2011}.
+## Altın Boynuz Kıyısındaki İki Han
+[[place/istanbul|İstanbul]]'da Haliç'in (Altın Boynuz) kenarındaki çarşı sokağı boyunca, Fatih döneminin iki en eski ticari yapısı Hurmali Han ve Bâlkapân Han'dır; orta Bizans dönemine ait oldukları düşünülür {cite:freely-ottoman-architecture-2011 p. 133}. Hurmali Han'ın, yani 'Hurma Hanı'nın uzun dar bir avlusu vardır; bir araştırmacı onu 6. veya 7. yüzyıla tarihler {cite:freely-ottoman-architecture-2011 p. 133}. Bâlkapân Han'ı, yani 'Bal Deposu Hanı'nı [[person/evliya-celebi|Evliya Çelebi]] anar ve onun kendi zamanında, yani 17. yüzyıl ortasında, Mısırlı bal tüccarlarının mülkiyetinde olduğunu söyler {cite:freely-ottoman-architecture-2011 p. 133}.
 
-## İddia edilen Tarihçe
-John Freilly, Osmanlı mimarisi tarihinde bu iki hanın şehirdeki en eski ticari binalar arasında olduğunu ve Orta Bizans dönemine ait olduklarına inanılır; Tarih Hanı Harmali Han'ın, bazı bilginlerin altıncı veya yedinci yüzyıla atfettiği uzun ve dar bir avluya sahiptir {cite:freely-ottoman-architecture-2011}. Bal deposunun hanı Han el-Balqaban'dan bahsedilir; Uliya Çelebi, kendi zamanında, on yedinci yüzyılın ortalarında, Mısır bal tüccarlarının kralı olduğunu söyler {cite:freely-ottoman-architecture-2011}.
-
-## Balkanlar'ın altındaki bodrumlar
-Han, esas olarak avlunun ortasındaki bir kulübeden merdivenlerle erişilen geniş Bizans tonozlarından faydalanır: "ağ kemik" deseninde devasa tuğla kubbeler taşıyan devasa dikdörtgen tuğla sütunlar, en az iki bin metrekarelik bir alanı kaplayan {cite:freely-ottoman-architecture-2011}. Freilly, bu bodrumların ve zemin katındaki altyapının en azından 4. veya 5. yüzyıldan beri bu alandaki birçok ünlü depo veya depodan biri olduğuna inanır; bu depo, Osmanlı İstanbul'unun ilk ticaret merkezi haline gelen eski pazar bölgesinin bir parçasıydı {cite:freely-ottoman-architecture-2011}.
+## Bâlkapân'ın Altındaki Kubbeler
+Bâlkapân Han'ın kubbeleri en çok ilgi çekendir: büyük dikdört tuğla ayaklar, başak desenli devasa bir tuğla tavanı taşır; bu en az iki bin metrekarelik alanı kaplar {cite:freely-ottoman-architecture-2011 p. 133}. Bu kubbeler ve yeraltı yapıları, şüphesiz, en az 4. veya 5. yüzyıldan beri bu konumda bilinen tahıl ambarlarından veya depolarından biriydi; eski çarşı mahallesinin parçasıydı ve Osmanlı İstanbul'unun ilk ticaret merkezi oldu {cite:freely-ottoman-architecture-2011 p. 133}.
 
 ## Araştırmacılar İçin Notlar
-- Okunabilir kaynak: John Freely, A History of Ottoman Architecture (WIT Press, 2011), bölüm 4.6, basılı s. 133-134 (inceleme 148-149).
+- Okunan kaynak: Freely, A History of Ottoman Architecture (2011), taranan sayfa numaraları 148–149 ⁦(basılı 133–134)⁩, bölüm 4.6.
+- Bizans tarihi kaynakta 'düşünülür' ifadesiyle verilmiş ve bir araştırmacının görüşü yalnızca Hurmali Han içindir; ikisi de nispetli bırakıldı.

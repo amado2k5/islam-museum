@@ -2,19 +2,20 @@
 id: building/ishak-pasha-mosque-topkapi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/ishak-pasha-mosque-topkapi.md}
+provenance: {generated_by: 'Devin subagent (prose-gaps building-8 fr/es translation)', model: 'devin-subagent', run: 'devin-building-8-fr-es', source: 'content/en/building/ishak-pasha-mosque-topkapi.md'}
 ---
 
-## Resumen
-La mezquita İshak Pasha en Estambul fue construida en 1486 por [[person/ishak-pasha|İshak Pasha]], vezir de [[person/mehmed-ii|Sultán Mehmed el Conquistador]] y posteriormente gran vezir del sultán Bayezid II; se encuentra justo fuera de las murallas del Palacio de Topkapı, en la ladera que baja hacia la Mármara {cite:freely-ottoman-architecture-2011}.
+## Sitio y patronazgo
+İshak Pasha Camii se alza justo fuera de las murallas de defensa exteriores del [[building/topkapi-palace|Topkapı Sarayı]], a poca distancia cuesta abajo de la Puerta Imperial hacia el mar de Mármara {cite:freely-ottoman-architecture-2011 p. 197}. La mezquita y el gran hamam del otro lado de la calle fueron construidos en 1486 por [[person/ishak-pasha|İshak Pasha]], que fue visir bajo Fatih y gran visir bajo Bayezid II {cite:freely-ottoman-architecture-2011 p. 198}. Kritovoulos escribe en su biografía de Fatih que Ishak Pasha era «un hombre del más sabio género, experimentado en muchas esferas, pero sobre todo un líder militar y un hombre de coraje» {cite:freely-ottoman-architecture-2011 p. 198}.
 
-## Patrón y ambientación
-İshak Pasha Camii se alza, como lo llama Freely, justo fuera de las murallas exteriores de defensa de Topkapı Sarayı, un poco más abajo de la colina hacia la Mármara desde la Puerta Imperial; la mezquita y el gran hamam al otro lado de la calle fueron construidos en 1486 por İshak Pasha, que fue vezir bajo Fatih y gran vezir bajo Beyazit II {cite:freely-ottoman-architecture-2011}. El historiador bizantino Kritovoulos escribe en su biografía de Fatih que İshak Pasha fue «un hombre del más sabio tipo, experimentado en muchos ámbitos, pero especialmente un líder militar y un hombre de valor» {cite:freely-ottoman-architecture-2011}.
+## Planta
+La mezquita, de la planta más sencilla, es una sala cuadrada cubierta por una cúpula; ha perdido su porche, que era originalmente del curioso diseño de dos cúpulas y tres columnas cuyo mejor ejemplo conservado es [[building/kazancilar-mosque|Kazancılar Camii]] {cite:freely-ottoman-architecture-2011 p. 198-199}. El minarete está en la esquina noroeste del edificio; la mezquita ha sido restaurada varias veces, no muy bien, y su decoración interior es horrible, en opinión de Freely {cite:freely-ottoman-architecture-2011 p. 199}.
 
-## Planificación y restauración
-La mezquita, de interés principalmente por su antigüedad, tiene el diseño más sencillo: una sala cuadrada cubierta por una cúpula; ha perdido su pórtico, que originalmente tenía un curioso diseño de dos cúpulas y tres columnas, cuyo ejemplo mejor conservado es Kazancılar Camii {cite:freely-ottoman-architecture-2011}. El minarete se encuentra en la esquina noroeste del edificio, y la mezquita ha sido restaurada varias veces, no muy bien, con su decoración interior ahora horrible {cite:freely-ottoman-architecture-2011}. El hamam al otro lado de la calle es enormemente más grande que la mezquita, debió de ser en su día muy grandioso y parece carecer de un soğukluk propiamente dicho {cite:freely-ottoman-architecture-2011}.
+## El hamam de enfrente
+El hamam del otro lado de la calle es enormemente más grande que la mezquita, debe haber sido en otro tiempo muy grandioso, y parece haber carecido de un soğukluk adecuado {cite:freely-ottoman-architecture-2011 p. 199}.
 
 ## Notas curatoriales
-- Fuente: John Freely, A History of Ottoman Architecture (WIT Press, 2011), sección 4.6, impreso pp. 197-199 (escaneo 212-214).
+- Fuente leída: Freely, A History of Ottoman Architecture (2011), páginas de escaneo 212–214 (impresas 197–199), sección 4.6.
+- El resumen del registro llama al hamam «parcialmente en ruinas»; el pasaje leído de Freely no declara su estado actual, por lo que esa afirmación no se utiliza en la prosa.
