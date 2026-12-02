@@ -524,3 +524,5 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-building-9: 11 entities, languages ar,en drafted (ur,tr,id from ar; fr,es from en pending MT).
 - - 2026-12-02 packet devin-building-10: 15 entities; ar,en drafted; ur,tr,id from ar and fr,es from en machine-translated (draft, not read by a human).
 - - 2026-12-02 packet devin-object-6: 15 entities, languages ar,en drafted (five-language machine translation pending).
+- - 2026-12-02 packet devin-place-7: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+devin-place-7 (train 12, PR 8864)

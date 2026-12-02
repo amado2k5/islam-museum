@@ -2,8 +2,20 @@
 id: place/wadan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/wadan.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/ar/place/wadan.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-El-İdrisi'ye göre, palmiye ağaçlarının bulunduğu topraklar batı ve kuzeye bağlıdır. Refah içindeydi, ancak İslam'ın gelişinden sonra halkı çöle kaçtı ve geriye sadece bir halkın kalıntıları kaldı. Davud'un eski şehri harabe. Çoğu sakin, yiyecek olarak bitki kökleri kazar ve güvendikleri develere sahiptir. {cite:nuzhat-al-mushtaq-2002 p.115}
+Vedân, batı ile kuzey arasında deniz tarafına bitişik hurma adacıklarından oluşan bir topraktır; eskiden en imar edilmiş topraklardandı ve hükümdarlık halk arasında miras olarak kalırdı; sonra İslam gelip ahlîsi Müslümanlardan korktu, çöl ülkelerine kaçarak dağıldılar; şimdi orada sadece harap Dâvûd şehri ve bir grup Sudanlı kalmıştır.
+
+## Konum ve bağlam
+Vedân, Nüzhetü'l-Müştâk'ta ikinci iklimin üçüncü bölümünde, Kavâr, Tâcûvân-ı Mecûs ve Fazzân ülkeleriyle birlikte Batı Sudan ülkelerinin anlatımında geçer.
+
+## Metinlerde
+İdrîsî şöyle der: «Vedân toprağına gelince, o, batı ile kuzey arasında deniz tarafına bitişik hurma adacıklarından oluşur; eskiden en imar edilmiş topraklardandı ve hükümdarlık halkında miras olarak türeyen yeni bir şeydi; İslam dininin gelişiyle ahlîsi Müslümanlardan korktu ve çöl ülkelerine kaçarak dağıldılar; şimdi orada sadece Dâvûd şehri kaldı ve o da şimdi haraptır» {cite:nuzhat-al-mushtaq-2002 p. 115}. Ahlîsin çoğunun kum bitkilerinden olan Egristûs — kendilerinde Neçîl denen — köklerini kazdığını; onu kurutup taşla dövdükleri ve onunla beslenmek için ekmek yaptıklarını; develerinin az olduğunu ve çoğunun kesilmiş deve eti yiyip deve sütü içtiğini anar {cite:nuzhat-al-mushtaq-2002 p. 115}. Wikidata kaydı Vedân'ı Q679352 tanımlayıcısıyla tanımlar {cite:wikidata Q679352}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Nüzhetü'l-Müştâk'ın 2002 Kahire baskısı, yerel dijital metin; kayıttaki sayfa numaraları tarama dizinleridir.
+- Tarafın İslâm'ın gelişinden sonra yazıldığı İdrîsî'nin çağına en çok uyar; harabın tarihini belirtmez.

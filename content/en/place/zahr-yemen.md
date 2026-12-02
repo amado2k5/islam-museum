@@ -1,8 +1,21 @@
 ---
 id: place/zahr-yemen
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: en
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7)", model: "Devin", run: devin-place-7, source: "Sirat al-Hadi ila al-Haqq, ed. Suhayl Zakkar (Dar al-Fikr)" }
 ---
-## Overview
-It is Zahr, a place with a prison in which [[person/abu-al-atahiya-ibn-bishr|Abu al-Atahiya]] put Abu al-Ghasham and a group of Al Ya'fur {cite:sira-hadi-ila-al-haqq p.216}, under its governor [[person/ubaydallah-ibn-muhammad-al-hasani|Ubaydallah ibn Muhammad al-Hasani]] {cite:sira-hadi-ila-al-haqq p.217}. Reinforcements came from its district to al-Hadi at Shibam {cite:sira-hadi-ila-al-haqq p.217}, and then its men shouted at the gate of Zahr, opened the prison and stayed there {cite:sira-hadi-ila-al-haqq p.219}; from it Ibn Ya'fur was taken to Sana'a {cite:sira-hadi-ila-al-haqq p.220}. The text writes it without vowels in most places and with them in some, and does not say where it is, so the museum puts down no coordinates. See [[event/the-men-of-zahr-break-the-prison-and-al-hadi-warns-ali-ibn-sulayman-288]].
+
+## Summary
+Zahr is a place in Yemen to which many of those routed from San'a' fled after the killing of Ibn Abi Abbad; a prison was set there for Abu al-Ghasham and those of Al Ya'fur with him, and the people of the place opened the prison after Ubayd Allah ibn Muhammad fled to San'a'.
+
+## Location and context
+Zahr appears in the Sirat al-Hadi ila al-Haqq within the accounts of al-Hadi's wars on Al Ya'fur and Al Tarif around San'a', after the killing of Ibn Abi Abbad and the rout of San'a''s people.
+
+## In the texts
+The narrator says that when Ibn Abbad was killed the people fled in every direction to San'a', al-Bawn and Zahr; when those whom Ubayd Allah ibn Muhammad had sent as reinforcements to al-Hadi drew near from Zahr, some said to one another that Ibn Abi Abbad had been killed — 'and they fell on him over the killing of Ibn Abi Abbad; Ubayd Allah ibn Muhammad came out fleeing to San'a' and left Zahr with no one in it, and the people entered and opened the prison for Abu al-Ghasham ibn Tarif and those of Al Ya'fur with him, and they stayed at Zahr' {cite:sira-hadi-ila-al-haqq printed pp. 216-219}. He adds that among those jailed at Zahr 'they placed a group, Abu al-Ghasham with them' {cite:sira-hadi-ila-al-haqq printed p. 216}.
+
+## Curatorial notes
+- Source read: Sirat al-Hadi ila al-Haqq, ed. Suhayl Zakkar, local OCR with printed-page markers; the place sits on printed pp. 216-219.
+- The sira spells the place 'Zahr' without a final yā'; the record's coordinates are not yet fixed.

@@ -2,8 +2,20 @@
 id: place/samh-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/samh-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/ar/place/samh-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Ia mengizinkan sebuah tempat di mana [[person/al-hadi-yahya-al-rassi|al-Hadi]] menetap setelah Yaklā, sehingga ia memerintahkan rakyatnya untuk berkumpul di sekitarnya, dan ia tinggal di sana selama beberapa hari hingga awal Rabi' al-Awwal, di mana ia memberikan mata pencaharian kepada rakyat. Ia memberikan seorang wanita sebuah pertanian di sana melawan Abu al-Atahiyah, lalu menunjuk Zayd ibn Abi al-Abbas al-Futaimi {cite:sira-hadi-ila-al-haqq p.212}. Tidak ada koordinat dalam buku dan museum tidak menebaknya. Lihat [[event/al-hadi-leaves-sanaa-by-bir-al-khawlani-and-yakla-for-samh-288|al-Khoutur dalam Samh]] wa [[event/a-woman-claims-an-estate-from-abu-al-atahiya-and-al-hadi-gives-judgment-for-her-288|Khabar al-Marah wa al-Di'iya]].
+Semh adalah sebuah tempat di negeri Hamdan; al-Hadi singgah di sana pada Safar 288 H dan tinggal beberapa hari hingga awal bulan Rabi' al-Awwal; di sanalah ia memutuskan terhadap seorang wanita atas Abu al-Atahiyyah untuk ladang yang dirampas ayahnya.
+
+## Lokasi dan latar
+Semh disebut dalam Sîrat al-Hadi ilâ al-Haqq dalam perjalanannya di negeri Hamdan, setelah singgah di tempat bernama Bi'r al-Khawlani lalu tempat bernama Kilâ; ia terletak antara Semh dan Dhamar, termasuk negeri pegunungan Hamdan.
+
+## Dalam teks
+Pencerita mengatakan: «Lalu al-Hadi berangkat keesokan harinya dan singgah di tempat bernama Semh. Ia memanggil penduduk negeri itu, memberitahu mereka hak dan kewajiban mereka, dan tinggal di Semh beberapa hari hingga awal bulan Rabi' al-Awwal» {cite:sira-hadi-ila-al-haqq printed pp. 211-212}. Selama tinggalnya, seorang wanita berteriak di depan pintu al-Hadi: «Wahai Amir al-Mu'minin, adililah aku dari Abu al-Atahiyyah» ⁦(dalam naskah: Abu al-Matahiyyah; yang benar Abu al-Atahiyyah)⁩; al-Hadi mengutus kepadanya dan berkata: adililah wanita ini {cite:sira-hadi-ila-al-haqq printed pp. 211-212}. Para saksi menyaksikan ladang yang dirampas ayahnya untuk wanita itu; al-Hadi memutuskan ladang itu untuknya, memerintahkannya mengambilnya, dan ia mengambilnya; ia berangkat dan mengangkat seorang dari al-Futaymiyyin bernama Zayd b. Abi al-Abbas sebagai wali di Semh {cite:sira-hadi-ila-al-haqq printed pp. 211-212}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Sîrat al-Hadi ilâ al-Haqq, tahkik Suhayl Zakkar, teks digital lokal; posisi pada halaman cetak 211-212.
+- Koordinat rekaman dari GeoNames ⁦(سمح في مديرية دروان أنيس، محافظة ذمار)⁩; identitas sesuai konteks sîrah dan belum diverifikasi di lapangan.
