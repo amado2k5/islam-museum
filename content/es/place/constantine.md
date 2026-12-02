@@ -2,13 +2,18 @@
 id: place/constantine
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/place/constantine.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-place-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/place/constantine.md}
 ---
-## Visión general
-Constantina: una ciudad del este de Argelia. Ibn Battuta pasó por ella en su viaje. {cite:rihla-ibn-battuta-1958} {cite:geonames-gazetteer}
 
-La correspondencia con el sitio antiguo necesita una fuente adicional.
+## Resumen
+Constantino es una ciudad norteafricana por la que pasó Ibn Battuta en su camino de Béjaïa a Túnez, donde acampó fuera bajo una fuerte lluvia y fue homenajeado por su gobernador sherif Ibn al-Hasan, quien lavó su ropa y les dio prendas y dinero.
 
-## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán registra este lugar como el registro n.º 2042624, tipificado como localidad poblada, con el nombre preferido «Constantine»; su elemento superior en la jerarquía es «Algerien (Algeria)». Entre sus nombres registrados figura «Cirta». {cite:idai-gazetteer 2042624}
+## Ubicación y contexto
+Ibn Battuta llegó a Constantino procediendo de Béjaïa por su camino hacia Túnez, y acampó a las afueras, donde las fuertes lluvias obligaron al grupo a refugiarse en casas por la noche {cite:rihla-ibn-battuta-1958 vol.1 p.6}. El registro identifica la ciudad con el elemento de Wikidata Q187346 {cite:wikidata Q187346}.
+
+## En los textos
+A la mañana siguiente, el gobernador de la ciudad, uno de los sheriffs llamado Ibn al-Hasan, vino a verles {cite:rihla-ibn-battuta-1958 vol.1 p.6}. Al ver sus ropas ensuciar por la lluvia, ordenó que las lavaran en su casa; el ihram se había desgastado, así que envió un reemplazo en tela Mulaykiyya y entregó dos dinares de oro {cite:rihla-ibn-battuta-1958 vol.1 p.6}. Desde Constantino los viajeros continuaron hasta Bône, donde pasaron días y luego continuaron hacia Túnez {cite:rihla-ibn-battuta-1958 vol.1 pp.6–7}.
+
+## Notas curatoriales
+- Fuente: Rihlat Ibn Battuta, Majallat al-Mashriq, edición 1958, vol. 1, pp. 6–7.

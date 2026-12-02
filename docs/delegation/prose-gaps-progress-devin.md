@@ -435,6 +435,9 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-place-2: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
 - - 2026-12-02 packet devin-align-386: 6 entities, languages id, tr (align track, document translation).
 - - 2026-12-02 packet devin-building-4: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+- - 2026-12-02 packet devin-object-2: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+- - 2026-12-02 packet devin-object-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+- - 2026-12-02 packet devin-place-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
 
 ### Status update (2 December 2026, ~07:00)
 
@@ -450,3 +453,10 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - devin-object-3 and devin-place-3 retranslations complete by subagent (ur/tr/id from corrected ar; place-3 also en→fr/es for herat); check:packet PASS on both (105 files each).
 - devin-object-2 retranslation nearly complete; two ur files pending via a fresh subagent.
 - - 2026-12-02 packet devin-building-4: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+
+### Status update (2 December 2026, ~09:30)
+
+- Drafted train 4: devin-object-2, devin-object-3, devin-place-3 — verifier round-2 had FAILED on Word-MT meaning inversions; round-3 source disambiguation plus full subagent retranslation of the affected ur/tr/id files (and place-3 en→fr/es herat) resolved them; re-verifier PASS on object-3, targeted FAILs on object-2/place-3 all fixed (one truncated ur file regenerated, minas-najran retranslated, herat tr washing-verb fix, minor garbles). check:packet PASS 105 files each.
+- - 2026-12-02 packet devin-object-2: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+- - 2026-12-02 packet devin-object-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
+- - 2026-12-02 packet devin-place-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).

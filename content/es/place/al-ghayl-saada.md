@@ -2,8 +2,18 @@
 id: place/al-ghayl-saada
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/al-ghayl-saada.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-place-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/place/al-ghayl-saada.md}
 ---
-## Visión general
-Al-Ghayl es una aldea cerca de [[place/saada|Sa'da]], «a media milla aproximadamente» de ella, «una aldea de los Banu Hamza y los Banu Sa'd, en la que están los Futaymi, que son de sus hombres de confianza y de afecto». {cite:sira-hadi-ila-al-haqq p.133} [[person/al-hadi-yahya-al-rassi|Al-Hadi]] encarceló allí a los que había expulsado de Najran en [[event/al-hadi-seventeen-days-at-najran-and-the-prisoners-sent-to-al-ghayl-286]] y encargó a Muhammad ibn Ubaydallah que los vigilara en [[event/al-hadi-leaves-saada-for-khiwan-and-the-dry-journey-286]]. El índice del libro enumera «al-Ghayl» en las pp. 133, 163, 274, 413 y 484; el libro no da coordenadas.
+
+## Resumen
+Al-Ghayl es una aldea Sa'da de Banu Hamza y Banu Sa'd donde los seguidores de al-Hadi fueron encarcelados y los Harithiyyin retenidos; se encontraba en las rutas de sus ejércitos, y su gente volvió a reunirse allí en los años convulsos posteriores al 312 H.
+
+## Ubicación y contexto
+Al-Ghayl se encuentra en Sa'da, en la carretera de Shibam hacia Sa'da. En el sira es una aldea de Banu Hamza y Banu Sa'd, entre ellos los Futaymis que estaban entre sus hombres de confianza y gente de su cariño {cite:sira-hadi-ila-al-haqq p.133}.
+
+## En la Sira
+Los Harithiyyin fueron encarcelados en al-Ghayl, y al-Hadi encargó a Abu Muhammad ibn Ubayd Allah al-Alawi su cuidado y la revisión diaria de sus hierros {cite:sira-hadi-ila-al-haqq p.133}. Ahmad ibn Abbad reunió a algunos que le obedecían y pretendían marchar sobre Muhammad ibn Ubayd Allah en la última hora de su día para que se lanzaran sobre él en al-Ghayl, destruyeran lo que había en él y liberaran a los prisioneros {cite:sira-hadi-ila-al-haqq p.163}. Más tarde, el grupo de al-Hadi salió a reunirse con los hijos de Ibn Ya'fur hasta que se encontraron en al-Ghayl {cite:sira-hadi-ila-al-haqq p.247}. En el viaje desde Shibam el narrador dice: "Salimos de Shibam hasta llegar a al-Ghayl, donde nos encontramos con los agentes de al-Da'am que estaban en al-Bawn" {cite:sira-hadi-ila-al-haqq p.274}. En los años de conflicto posteriores al 312 H, al-Hasan fue a su casa en al-Ghayl, mientras que al-Qasim fue a Banu Hayy, e Ibn al-Dahhak se alojó en al-Ghayl con el enfermo al-Hasan {cite:sira-hadi-ila-al-haqq pp.413–414}.
+
+## Notas curatoriales
+- Fuente: Sirat al-Hadi ila al-Haqq, ed. Suhayl Zakkar, Beirut: Dar al-Fikr.
