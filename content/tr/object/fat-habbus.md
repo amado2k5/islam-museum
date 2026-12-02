@@ -2,9 +2,15 @@
 id: object/fat-habbus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/fat-habbus.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-8)", model: "SWE-2", run: devin-object-8-mt, source: "content/ar/object/fat-habbus.md" }
 ---
+## Genel bakış
+New York Metropolitan Museum of Art'ta bir resimli el yazmasından sayfa, envanter numarası 56.20; başlığı «üzüm sıkan adamlar» ve Dioscorides'in «Materia Medica» (Tıbbi Madde) eserinin bir sayfasıdır {cite:met-open-access}. Kayıtlı tarihi: 621 hicri /1224 tarihli {cite:met-open-access}.
 
-## Özet
-Dioscorides'in 621 Hicri / 1224 M.S. tarihli tıbbi materyalinden bir sayfa: Üzüm Basan Adamlar, Irak veya Yarımadanın Kuzeyi; Bağdat Kopyası. Metropolitan Sanat Müzesi'nde korunmaktadır. {cite:met-open-access}
+## Tanım
+Kayıtlı sanatçı Abdullah bin Fazl'dır {cite:met-open-access}. Kayıtlı malzeme: kağıt üzerinde mürekkep, opak suluboya ve altın {cite:met-open-access}.
+
+## Elde etme
+Kayıtlı bağış satırı: satın alma, bilinmeyen bağış, 1956 {cite:met-open-access}.
