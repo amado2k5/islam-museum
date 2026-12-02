@@ -422,3 +422,12 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-align-382: 25 entities, languages ar, en, es, fr, tr, ur (align track, document translation).
 - - 2026-12-02 packet devin-align-383: 25 entities, languages ar, en, es, id, tr, ur (align track, document translation).
 - - 2026-12-02 packet devin-align-384: 24 entities, languages ar, en, tr, ur (align track, document translation).
+
+### Status update (2 December 2026, ~03:00)
+
+- Align trains 5-10 landed: PRs #8806/#8807/#8809/#8810/#8811/#8812/#8814 covering packets devin-align-159..384 — all 384 align packets are now landed; every align.tsv record that could be filled by document translation has been filled.
+- Residual sweep against post-train main: only 7 records still have a wholly missing language — person/umar-ibn-al-khattab (fr, fixed by hand-patching two dropped bold markers in the Word output and re-importing; packet devin-align-385, check:packet PASS) and 6 oversized works (kitab-al-manazir, albuyout-alamena, alwaad-alhaq, mawkib-al-nour, sharh-saheeh-al-bukhare, wa-nal9a-al-aheba) missing tr+id; dedicated one-record-per-file docx built for ar→tr and ar→id (443KB-1.4MB sources, above the usual 340k-char batch cap) and queued in the final Word round.
+- The remaining ~2,840 "partial" records are a metric artifact: their prose is real translated text but shorter than the 500-char/2-heading "full" bar, so they cannot be improved by translation alone — they need drafting enrichment, which is the drafted-prose track.
+- Drafted round 2: devin-building-3, devin-object-2, devin-place-2 complete in all 7 languages (check:packet PASS, verifier subagents running); devin-building-4, devin-object-3, devin-place-3 drafted ar/en and their 5-language document-translation round is in the same Word queue.
+- align_packetize.py now also skips entities already carried by packets/landed manifests (previously only packets/translate), preventing re-packetization of landed records whose prose still scores "partial".
+- - 2026-12-02 packet devin-align-385: 1 entities, languages fr (align track, document translation).

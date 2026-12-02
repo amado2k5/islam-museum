@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Changed
+- Filled thin machine-translated prose (fr) on 1 museum pages; draft until a human reads them.
 - Filled thin machine-translated prose (ar, en, tr, ur) on 24 museum pages; draft until a human reads them.
 - Filled thin machine-translated prose (ar, en, es, id, tr, ur) on 25 museum pages; draft until a human reads them.
 - Filled thin machine-translated prose (ar, en, es, fr, tr, ur) on 25 museum pages; draft until a human reads them.
