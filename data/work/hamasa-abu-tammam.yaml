@@ -14,10 +14,11 @@ wings: []
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 languages: [ar]
-sources: [source/wafayat-ayan]
+sources: [source/wafayat-ayan, source/hamasa-abu-tammam-ed-1916]
 provenance:
   layer: own-research
   source: "وفيات الأعيان — ابن خلكان ⁦(حرف الياء)⁩ ص 238-239"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-wafayat-batch-3
+  model: "unknown (record made by Devin; sources line extended by DeepSeek for this page)"
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
