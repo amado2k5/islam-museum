@@ -530,3 +530,4 @@ devin-place-7 (train 12, PR 8864)
 - 2026-12-02 packet devin-place-8: 20 entities, 7 languages, landed PR 8869 (train 13).
 - - 2026-12-02 packet devin-building-11-sources: 17 source records for packet devin-building-11.
 - - 2026-12-02 packet devin-object-7: 15 entities, languages ar,en drafted (five-language machine translation pending).
+- - 2026-12-02 packet devin-object-9-sources: 22 source records for packet devin-object-9.
