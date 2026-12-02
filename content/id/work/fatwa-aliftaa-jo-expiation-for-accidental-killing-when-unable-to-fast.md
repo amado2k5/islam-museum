@@ -2,22 +2,36 @@
 id: work/fatwa-aliftaa-jo-expiation-for-accidental-killing-when-unable-to-fast
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-expiation-for-accidental-killing-when-unable-to-fast.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-02, source: content/ar/work/fatwa-aliftaa-jo-expiation-for-accidental-killing-when-unable-to-fast.md}
 ---
 
 ## Ringkasan
 
-Sebuah pertanyaan tentang seseorang yang menyebabkan pembunuhan jiwa secara tidak sengaja dan ketidakmampuan berpuasa akibat kerja keras, [[group/general-iftaa-department-jordan|disampaikan bahwa Departemen Fatwa Jenderal Yordania]], yang diakui oleh para Syafi'i, adalah bahwa puasa tetap wajib baginya, dan pandangan yang berlawanan adalah melanjutkan memberi makan enam puluh orang miskin, menyimpulkan bahwa tidak ada salahnya memberinya makan, mengikuti pendapat ini. {cite:aliftaa-jo fatwa 3935}
+Pertanyaan tentang siapa yang menyebabkan kematian seseorang tanpa sengaja dan tidak bisa berpuasa karena pekerjaan yang berat. Departemen Fatwa Umum Yordania yang diterima dalam mazhab Syafi'i menyatakan bahwa puasa tetap menjadi tanggungannya dan tidak berubah menjadi memberi makan, dan kesulitan membolehkan menundanya sampai mampu, kemudian mereka menyebutkan pendapat tentang memberi makan enam puluh orang miskin menurut Syafi'i sebagai lawan dari yang diterima dan menurut Hanbali dalam pendapat lain, dan mereka memilihnya untuk fatwa, sehingga disimpulkan bahwa tidak ada masalah baginya dalam memberi makan sebagai pengganti mengikuti fatwa tersebut. {cite:aliftaa-jo fatwa 3935}
 
 ## Pertanyaannya
 
-Penanya ditanya tentang seseorang yang secara tidak sengaja menyebabkan kematian jiwa dan tidak bisa berpuasa karena kerja keras. Apa putusan terhadapnya? {cite:aliftaa-jo fatwa 3935}
+Penanya bertanya tentang hukum bagi orang yang menyebabkan terbunuhnya jiwa tanpa sengaja dan yang tidak mampu berpuasa karena pekerjaan berat, serta apa yang menjadi kewajibannya dalam hal itu. {cite:aliftaa-jo fatwa 3935}
 
 ## Jawabannya
 
-Panel menjawab bahwa yang dipercaya dalam mazhab Syafi'i, yang merupakan pendapat mayoritas, adalah bahwa seseorang yang tidak dapat berpuasa sebagai penebusan atas pembunuhan tidak akan beralih ke makan tetapi tetap bertanggung jawab. Jika ia meninggal, wali-walinya memiliki pilihan antara berpuasa atas namanya atau memberi makan enam puluh orang yang membutuhkan, berdasarkan makna yang tampak dari teks tersebut. {cite:aliftaa-jo fatwa 3935} Saya mengutip pernyataan [[person/al-khatib-al-shirbini|Al-Khatib Al-Sharbini]] dalam Mughni Al-Muhtaj bahwa penebusan mengikuti teks, bukan analogi, dan bahwa Tuhan hanya menyebut pembebasan dan puasa sebagai penebusan atas pembunuhan. {cite:aliftaa-jo fatwa 3935} Ia mengatakan bahwa kesulitan atau penyakit yang membuat puasa sangat sulit memungkinkan penundaan puasa sampai seseorang mampu melakukannya. [[person/al-nawawi|Al-Nawawi]] mengutip dalam Al-Majmu bahwa penebusan yang disebabkan oleh tidak agresi sama seperti penebusan atas pembunuhan yang tidak sengaja, tanpa bantahan. {cite:aliftaa-jo fatwa 3935} Saya menyebutkan pendapat lain di antara para Syafi'i seperti yang [[person/abu-ishaq-al-shirazi|dilaporkan oleh Al-Shirazi]], dan pendapat lain di antara para Hanbalis seperti yang [[person/ibn-qudama-al-maqdisi|dilaporkan oleh Ibn Qudamah]] dalam Al-Mughni, bahwa orang cacat memberi makan enam puluh orang miskin untuk setiap orang yang membutuhkan dengan panjang waktu, serupa dengan penebusan zihar dan hubungan seksual selama hari Ramadan. {cite:aliftaa-jo fatwa 3935} Ia mengatakan bahwa pendapat ini dapat dipilih sebagai fatwa karena memenuhi tujuan penebusan dosa dan memperbaiki kekurangan. Ia menyimpulkan bahwa tidak ada salahnya bagi seseorang yang tidak mampu berpuasa untuk memberi makan enam puluh orang miskin, mengikuti pandangan yang berlawanan antara para Syafi'i dan pendapat lain di antara Hanbali. {cite:aliftaa-jo fatwa 3935}
+Dewan membahas masalah ini dalam empat tahap: yang dipegang oleh mazhab Syafi'i, hukum kesulitan, pendapat lain dan dalilnya, kemudian pilihannya untuk fatwa. {cite:aliftaa-jo fatwa 3935}
 
-## Tentang rekaman ini
+### Yang diterima menurut Syafi'iyah
 
-Departemen Fatwa Umum Yordania menerbitkan fatwa ini di situs webnya aliftaa.jo nomor 3935 tertanggal 30 Desember 2024. {cite:aliftaa-jo fatwa 3935} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penerbitnya, dan tidak ada fatwa yang diterbitkan.
+Yang dianut dalam mazhab Syafi'i, yang merupakan mazhab mayoritas ulama, adalah bahwa orang yang tidak mampu berpuasa dalam [[concept/kaffara|Penebusan]] atas pembunuhan tidak beralih ke memberi makan orang miskin, tetapi puasa tetap menjadi tanggungannya, hingga ketika dia meninggal, wali-walinya memilih antara berpuasa mewakilinya atau memberi makan enam puluh orang miskin, sesuai dengan penampakan teks ayat [[passage/quran-4-92|Qur'an 4:92]]. {cite:aliftaa-jo fatwa 3935} Dan dia mengutip perkataan Al-Sharbini dalam [[work/mughni-al-muhtaj|Penyanyi dari yang membutuhkan]] bahwa tebusan atas pembunuhan seperti zihar dalam urutan, tetapi tidak ada memberi makan di dalamnya jika tidak mampu berpuasa dalam Al-Azhhar, terbatas pada yang dinyatakan di dalamnya, karena yang diikuti dalam tebusan adalah teks, bukan qiyas, dan Allah tidak menyebutkan dalam tebusan pembunuhan selain pembebasan budak dan puasa. {cite:aliftaa-jo fatwa 3935}
+
+### Kesulitan dan keterlambatan
+
+Adapun kesulitan dalam berpuasa, atau penyakit yang membuat puasa menjadi sangat berat, maka diperbolehkan untuk menangguhkannya sampai orang tersebut menemukan kekuatan yang memungkinkannya melakukan kafarat. {cite:aliftaa-jo fatwa 3935} Dan diriwayatkan dari An-Nawawi dalam [[work/al-majmu-sharh-al-muhadhdhab|Al-Majmu' Sharh Al-Muhadhdhab]] bahwa kafarat jika tidak disengaja seperti kafarat pembunuhan tidak sengaja, maka diperbolehkan menunda tanpa perbedaan pendapat karena hal itu dimaklumi. {cite:aliftaa-jo fatwa 3935}
+
+### Pendapat lain dan pilihannya untuk fatwa
+
+Dan mazhab Syafi'i, berbeda dengan Al-Mu'tamad dan Hanbali dalam pendapat lain mereka, mengatakan bahwa membayar fidyah diperbolehkan bagi orang yang tidak mampu berpuasa dengan memberi makan enam puluh orang miskin, masing-masing orang miskin menerima minimal satu mud makanan, dengan alasan bahwa tidak ada cara lain untuk melakukan kafarah selain memberi makan, dan dengan qiyas pada kafarah zhihar serta kafarah merusak puasa dengan jima' pada siang hari Ramadan. {cite:aliftaa-jo fatwa 3935} Dan dari Al-Syirazi dalam [[work/al-muhadhdhab-fi-fiqh-al-shafii|Al-Muhadhdhab dalam Yurisprudensi Imam Al-Shafi'i]] diriwayatkan salah satu dari dua pendapat mengatakan bahwa dia wajib memberi makan enam puluh orang miskin, masing-masing satu mud makanan, dan dari Ibnu Qudamah dalam [[work/al-mughni|penyanyi]] bahwa memberi makan enam puluh orang miskin adalah wajib, dan meskipun tidak disebutkan secara spesifik dalam teks Al-Quran, hal itu disebutkan dalam padanannya sehingga dapat diqiyaskan. {cite:aliftaa-jo fatwa 3935} Dan dikatakan bahwa pendapat ini dapat dipilih untuk fatwa karena merealisasikan tujuan syariat kafarah, yaitu harapan menutupi aib dan dosa serta menebus kekurangan orang yang wajib. {cite:aliftaa-jo fatwa 3935}
+
+Dan saya menyimpulkan bahwa tidak ada dosa bagi orang yang tidak mampu berpuasa untuk memberi makan enam puluh orang miskin, setiap orang miskin mendapatkan satu mud, mengikuti pendapat yang sesuai dengan yang diterima di kalangan Syafi'i dan pendapat lain di kalangan Hanbali. {cite:aliftaa-jo fatwa 3935}
+
+## Tentang fatwa ini
+
+Dewan Fatwa Umum Yordania menerbitkan fatwa ini di situsnya aliftaa.jo dengan nomor 3935 pada tanggal 30 Desember 2024, dan ini adalah fatwa penelitian tentang hukuman yang dikeluarkan oleh Komite Fatwa. {cite:aliftaa-jo fatwa 3935} Museum mencatat naskah sebagai dokumen yang dikaitkan dengan pihak yang mengeluarkannya, dan tidak mengeluarkan keputusan sendiri.

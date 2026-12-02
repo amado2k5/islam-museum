@@ -3,20 +3,33 @@ id: work/fatwa-aliftaa-jo-duplicate-books-in-a-mosque-library
 lang: en
 source_lang: ar
 translators: []
+provenance: {generated_by: DeepSeek, model: deepseek-flash, run: prose-gaps-2026-12-02f, source: "aliftaa.jo fatwa 3860, read 2 Dec 2026"}
 ---
 
 ## Summary
 
-A question on moving surplus duplicate copies from a mosque library to other libraries, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that the ruling depends on how each book reached the library, and that the decision rests with the Ministry of Awqaf. {cite:aliftaa-jo fatwa 3860}
+A question about a mosque library full of duplicate books beyond need, and their removal elsewhere. Jordan's General Iftaa Department answered that the ruling depends on how each book reached the library: what was endowed on the mosque stays there in principle; what was bought from donations or given without an endowment may be sold for the library's interest or need, and the decision rests with the Ministry of Awqaf. {cite:aliftaa-jo fatwa 3860}
 
 ## The question
 
-The questioner said a mosque library has filled with surplus duplicate copies that take up space, which arrived either by purchase from donations, as gifts from authors, or as endowments, and asked whether they may be moved to other libraries. {cite:aliftaa-jo fatwa 3860}
+The questioner said the library takes up part of the space inside the mosque and that the books came by purchase from donations, by authors' gift, or by endowment for God's sake generally or for the library. {cite:aliftaa-jo fatwa 3860}
 
 ## The answer
 
-The Department answered that what is endowed to a specific mosque should in principle stay there and may not be moved or sold without a lawful reason; if it wears out, or a replacement has been brought and it cannot be used in the mosque, it may be moved to another mosque to fulfil the endowment's purpose, quoting [[person/al-nawawi|al-Nawawi]]'s Rawdat al-Talibin and I'anat al-Talibin. {cite:aliftaa-jo fatwa 3860} What was bought from donations and not endowed by the administrator, or given by authors without stating it is an endowment, may be sold or disposed of when needed, with the proceeds spent on the library, since it is the mosque's property, as it quoted from al-Nawawi. {cite:aliftaa-jo fatwa 3860} Something a person placed in the mosque for worshippers' use without intending an endowment or gift is a loan that remains its owner's property. {cite:aliftaa-jo fatwa 3860} It concluded that the decision in these matters rests with the Ministry of Awqaf, Islamic Affairs and Holy Places as the endowments' administrator under Awqaf Law no. 32 of 2001. {cite:aliftaa-jo fatwa 3860}
+The Department divided what is placed in [[concept/masjid|Mosque (masjid)]] into cases, each with its own ruling, setting out four: endowment, purchase, gift and loan. {cite:aliftaa-jo fatwa 3860}
 
-## About this record
+### What was endowed
 
-Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 3860, dated 20 March 2024. {cite:aliftaa-jo fatwa 3860} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+What is placed intending an endowment, its substance remaining, falls under the rules of [[concept/waqf-fiqh|Waqf (endowment, fiqh)]]: no one owns it, and disposing of it without a lawful ground is unlawful. {cite:aliftaa-jo fatwa 3860} What is endowed on a particular mosque stays there in principle and may not be moved or sold without a lawful justification, since disposing of it defeats its purpose of serving Muslims. {cite:aliftaa-jo fatwa 3860}
+
+### Bought or gifted
+
+What was bought from donations and not endowed by the administrator may be sold for the library's interest even if not worn; if endowed, it takes the endowment's ruling, and worn books, or a like brought to serve the worshippers, may be sold or moved once use in the mosque is impossible and they are a burden on it, since moving them realises the endowment's purpose. {cite:aliftaa-jo fatwa 3860} It cited al-Nawawi in [[work/rawdat-al-talibin|Rawdat al-Talibin]] that the sounder of two views is that a mosque's worn mats, its rotting woodwork and the Ka'ba's curtains are sold when no use or beauty remains, and I'anat al-Talibin that mats and lamps may be moved to another mosque if the mosque has no need of them, and not otherwise. {cite:aliftaa-jo fatwa 3860} Authors' gifts that do not state an endowment may be sold when needed, and al-Nawawi holds that what the administrator buys or is given and accepts may be sold when needed without disagreement, being property, and becomes an endowment once endowed. {cite:aliftaa-jo fatwa 3860}
+
+### Loans and ministry
+
+What is placed for the worshippers' use, such as a book its owner places without intending endowment or gift, takes the rules of a loan and remains his property. {cite:aliftaa-jo fatwa 3860} The Department noted that the law entrusts the Ministry of Awqaf with supervising mosques as the endowments' administrator, citing article 18/a of Awqaf Law no. 32 of 2001, and concluded that the decision belongs to the bodies responsible for endowment property. {cite:aliftaa-jo fatwa 3860}
+
+## About this fatwa
+
+The Department published the fatwa on aliftaa.jo as no. 3860, dated 20 March 2024, a research fatwa under the rulings on mosques. {cite:aliftaa-jo fatwa 3860} The museum records the text as a document attributed to its issuer and issues no ruling.

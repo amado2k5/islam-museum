@@ -2,22 +2,34 @@
 id: work/fatwa-aliftaa-jo-duplicate-books-in-a-mosque-library
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-duplicate-books-in-a-mosque-library.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-02, source: content/ar/work/fatwa-aliftaa-jo-duplicate-books-in-a-mosque-library.md}
 ---
 
 ## Ringkasan
 
-Pertanyaan tentang penghapusan salinan duplikat berlebih dari perpustakaan masjid untuk perpustakaan lain, yang dijawab [[group/general-iftaa-department-jordan|oleh Departemen Fatwa Jenderal Yordania]] bahwa putusan tersebut bervariasi tergantung bagaimana buku tersebut sampai ke perpustakaan, dan keputusan ada di tangan Kementerian Awqaf. {cite:aliftaa-jo fatwa 3860}
+Pertanyaan tentang perpustakaan masjid yang penuh dengan salinan buku yang berulang dan berlebihan, serta tentang hukum mengeluarkannya untuk kepentingan perpustakaan lain. Departemen Fatwa Umum Yordania menjawab bahwa hukumnya berbeda tergantung pada cara buku tersebut sampai ke perpustakaan, buku yang diwakafkan untuk masjid tertentu sebaiknya tetap berada di situ, sedangkan buku yang dibeli dari sumbangan atau diberikan sebagai hadiah tanpa wakaf bisa digunakan untuk kepentingan atau kebutuhan, dan keputusan akhir dikembalikan kepada Kementerian Wakaf sebagai pengelola wakaf. {cite:aliftaa-jo fatwa 3860}
 
 ## Pertanyaannya
 
-Penanya menyebutkan bahwa perpustakaan masjid dipenuhi salinan yang tidak diperlukan dan memenuhi sebagian perpustakaan, dan salinan tersebut dikirim melalui pembelian dari donasi, donasi dari penulis, atau dana abadi. Ia menanyakan tentang aturan pemindahan salinan tersebut ke perpustakaan lain. {cite:aliftaa-jo fatwa 3860}
+Penyampai pertanyaan menyebutkan bahwa perpustakaan menempati sebagian ruang di dalam masjid, dan buku-bukunya diperoleh dengan membeli dari sumbangan, atau hadiah dari para penulis, atau wakaf bagi Allah Ta'ala secara umum atau untuk perpustakaan, dan bertanya tentang hukum mengeluarkan salinan yang berulang dari sana untuk kepentingan perpustakaan lain. {cite:aliftaa-jo fatwa 3860}
 
 ## Jawabannya
 
-Pengadilan menjawab bahwa apa yang dianugerahi masjid asli tertentu tetap ada di dalamnya, dan tidak diperbolehkan dipindahkan atau dijual kecuali untuk alasan yang sah. Jika dipakai atau dibawa dan terbukti tidak dapat digunakan di masjid, diperbolehkan untuk memindahkannya ke masjid lain untuk memenuhi tujuan wakaf. Surat tersebut mengutip dari [[person/al-nawawi|Al-Nawawi]] dalam Rawdat al-Talibin dan bantuan para mahasiswa. {cite:aliftaa-jo fatwa 3860} Apa pun yang dibeli dari sumbangan tetapi tidak dihentikan oleh pengawas, atau diberikan oleh penulis tanpa izin wakaf, diperbolehkan dijual dan dialihkan untuk kebutuhan dan digunakan untuk kepentingan perpustakaan, karena itu adalah milik masjid, sebagaimana dilaporkan dari Al-Nawawi. {cite:aliftaa-jo fatwa 3860} Apa yang seseorang tempatkan di masjid untuk kepentingan jamaah tanpa niat memberikan atau memberikan dianggap sebagai pinjaman dan tetap menjadi milik pemilik. {cite:aliftaa-jo fatwa 3860} Pengadilan menyimpulkan bahwa keputusan mengenai hal-hal ini berada di tangan Kementerian Wakaf, Urusan Islam, dan Tempat Suci sebagai wali wakaf berdasarkan Undang-Undang Wakaf No. 32 tahun 2001. {cite:aliftaa-jo fatwa 3860}
+Dewan membagi apa yang ditempatkan di [[concept/masjid|Masjid]] menjadi beberapa kasus, masing-masing memiliki hukumnya sendiri, dan dijelaskannya dalam empat kategori: wakaf, pembelian, hadiah, dan pinjaman. {cite:aliftaa-jo fatwa 3860}
 
-## Tentang rekaman ini
+### Apa yang berhenti di masjid
 
-Departemen Fatwa Umum Yordania mempublikasikan fatwa ini di situs webnya aliftaa.jo nomor 3860 tertanggal 20 Maret 2024. {cite:aliftaa-jo fatwa 3860} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penerbitnya, dan tidak ada fatwa yang dikeluarkan.
+Apa yang ditempatkan dengan maksud wakaf dengan tetap mempertahankan aslinya dikenai [[concept/waqf-fiqh|Berhenti]], sehingga tidak dimiliki dan tidak boleh diperjualbelikan tanpa alasan yang sah, dan apa yang diwakafkan untuk masjid tertentu pada dasarnya tetap berada di sana, dan tidak boleh dipindahkan atau dijual kecuali untuk alasan syar'i sebagai penghormatan terhadap kehendak pemberi wakaf, karena berurusan dengannya akan menunda tujuan utamanya, yaitu manfaat umum bagi umat Muslim. {cite:aliftaa-jo fatwa 3860}
+
+### Apa yang dibeli dari sumbangan dan yang diberikan sebagai hadiah
+
+Barang-barang yang dibeli dari sumbangan para dermawan dan tidak dihentikan oleh pengawas boleh dijual dan digunakan untuk kepentingan, meskipun tidak rusak, dan dapat digunakan untuk kepentingan perpustakaan. Jika pengawas menahannya sebagai wakaf, maka akan berlaku aturan wakaf. Jika buku-buku yang diwakafkan rusak atau diganti dengan yang serupa, boleh dijual atau dipindahkan jika terbukti tidak mungkin dimanfaatkan di masjid karena menjadi beban, karena memindahkannya ke masjid lain adalah untuk mencapai tujuan wakaf, dan jika tidak dipindahkan akan menghambat pemanfaatan secara keseluruhan. {cite:aliftaa-jo fatwa 3860} Dan hal ini didukung oleh perkataan An-Nawawi dalam [[work/rawdat-al-talibin|Rawdat al-Talibin, Omda al-Salikin]] bahwa pendapat yang paling tepat terkait batasan masjid jika rusak, tiang-tiangnya jika lapuk, dan tirai Ka'bah jika tidak ada manfaat atau keindahan lagi adalah dijual agar tidak sia-sia dan tempat tidak sempit tanpa manfaat, dan menurut pemilik I'anatut Thalibin bahwa tikar dan lampu-lampu masjid jika masjid tidak membutuhkannya boleh dipindahkan ke masjid lain, jika tidak maka tidak. {cite:aliftaa-jo fatwa 3860} Barang yang dihadiahkan oleh pengarang tanpa menyatakan bahwa itu wakaf boleh dijual jika ada kebutuhan, dan saya mengutip dari An-Nawawi bahwa barang yang dibeli oleh pengawas untuk masjid atau yang dihadiahkan kepadanya oleh pemberi dan diterima dapat dijual jika ada kebutuhan tanpa perselisihan karena itu milik pribadi, dan jika diwasiatkan menjadi wakaf maka menjadi wakaf secara pasti. {cite:aliftaa-jo fatwa 3860}
+
+### telanjang dan pengembalian keputusan kepada kementerian
+
+Apa yang diletakkan untuk kenyamanan para jamaah, seperti buku yang dibuat oleh penulisnya tanpa niat untuk diwakafkan atau dihadiahkan, tunduk pada hukum pinjaman dan penempatannya di masjid tidak menghilangkan kepemilikan pemiliknya. {cite:aliftaa-jo fatwa 3860} Disebutkan bahwa undang-undang menugaskan Kementerian Wakaf untuk mengawasi dan mengelola masjid sebagai pengelola wakaf, dan mengutip Pasal 18/a dari Undang-Undang Wakaf No. 32 Tahun 2001, dan disimpulkan bahwa keputusan dalam masalah ini diserahkan kepada pihak yang bertanggung jawab atas aset wakaf, yaitu kementerian, yang memutuskan yang paling tepat dan layak. {cite:aliftaa-jo fatwa 3860}
+
+## Tentang fatwa ini
+
+Dewan Fatwa Umum Yordania menerbitkan fatwa ini di situsnya aliftaa.jo dengan nomor 3860 pada tanggal 20 Maret 2024, dan ini adalah fatwa penelitian tentang ketentuan masjid yang dikeluarkan oleh Komite Fatwa. {cite:aliftaa-jo fatwa 3860} Museum mencatat naskah sebagai dokumen yang dikaitkan dengan pihak yang mengeluarkannya, dan tidak mengeluarkan keputusan sendiri.
