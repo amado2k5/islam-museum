@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- Object packet 9 companion — 22 new source records (museum pages, encyclopaedia articles, catalogues) backing the fifteen object-9 dossiers.
 - Object packet 7 — 15 objects: Iranian Gombroon-ware ceramics and a Safavid-style cup at the V&A, Mughal daggers and a mother-of-pearl mace, an Istanbul coffee pot, two Iznik dishes, the Met's Damascus Room period room and two illustrated folios (a Divan of Hafiz and a Dioscorides translation page), and two Cleveland Museum of Art Islamic works (an Ilkhanid balustrade fragment and a chained demon drawing).
 - Building packet 11 companion — 17 new source records (Banglapedia, Iranica, UNESCO WHC, TDV, Madain Project, Tehrantimes,_castillosnet, beticaromana, rhc, qomlib, caoi, yoldaolmak, voyage-tunisie, aziz-ahmad) backing the fifteen building-11 dossiers.
 - **The local-model agent can now build dossiers for thin pages (2 December 2026).** `scripts/research/local_draft.py dossiers` (with `LM_DOSSIER_ONLY=1`) extracts and quote-checks a dossier for a thin person page, from the bottom of the located queue, and copies it where the rented server and the Claude assemblers draft from it; its drafting mode had run out of persons with no prose at all.
