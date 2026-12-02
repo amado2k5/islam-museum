@@ -10,13 +10,13 @@ label:
   tr: "Al Muzaffar Sultanlığı (Gujarat)"
   id: "Kesultanan Al Muzaffar (Gujarat)"
 summary:
-  ar: "بطاقة أولية لآل مظفر، أسرة سلاطين كجرات من ١٤٠٧ إلى ١٥٧٣م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Muzaffarids, the sultans' house that ruled Gujarat from 1407 to 1573; its sources are not yet checked on the page."
-  es: "Boceto de ficha para los Muzaffarids, la casa de sultanes que gobernó Gujarat desde 1407 hasta 1573; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour les Muzaffarides, la maison des sultans qui a régné sur le Gujarat de 1407 à 1573; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "مظفریوں کے لیے ڈرافٹ کارڈ، سلطانوں کا گھر جس نے 1407 سے 1573 تک گجرات پر حکومت کی۔ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "1407-1573 yılları arasında Gujarat sultanlarının ailesi olan Muzaffar ailesinin ön kartı; sayfadaki kaynakları henüz gözden geçirilmemiştir."
-  id: "Kartu awal keluarga Muzaffar, keluarga sultan Gujarat dari tahun 1407 hingga 1573 M; sumbernya di halaman tersebut belum ditinjau."
+  ar: "سلطنة كجرات أسسها مظفر شاه سنة 810هـ/1407م وكان والي كجرات لسلطان دلهي، وانتهت عظمتها بمقتل بهادر شاه سنة 943هـ/1537م، ثم ضمّها أكبر سنة 1572-1573م."
+  en: "The sultanate of Gujarat was founded in 810/1407 by Muzaffar Shah, formerly governor of Gujarat for the Dihli sultan; its greatness ended with Bahadur Shah's murder in 943/1537 and Akbar annexed it in 1572-3."
+  es: "El sultanato de Guyarat fue fundado en 810/1407 por Muzaffar Shah, antiguo gobernador de Guyarat por cuenta del sultán de Delhi; su grandeza terminó con el asesinato de Bahadur Shah en 943/1537, y Akbar lo anexionó en 1572-1573."
+  fr: "Le sultanat du Gujarat fut fondé en 810/1407 par Muzaffar Shah, naguère gouverneur du Gujarat pour le sultan de Dihli ; sa grandeur prit fin avec l'assassinat de Bahadur Shah en 943/1537, et Akbar l'annexa en 1572-1573."
+  ur: "سلطنتِ گجرات مظفر شاہ نے 810ھ/1407ء میں قائم کی، جو دہلی سلطان کے لیے گجرات کے والی تھے؛ اس کی عظمت بہادر شاہ کے 943ھ/1537ء میں قتل پر ختم ہوئی، اور اکبر نے 1572-1573ء میں اسے ملحق کر لیا۔"
+  tr: "Gucerat Sultanlığı, Delhi sultanı adına Gucerat valisi olan Muzaffer Şah tarafından 810/1407'de kuruldu; büyüklüğü Bahadır Şah'ın 943/1537'de öldürülmesiyle sona erdi ve Ekber 1572-1573'te sultanlığı ilhak etti."
+  id: "Kesultanan Gujarat didirikan pada 810 H/1407 M oleh Muzaffar Syah, yang sebelumnya menjadi gubernur Gujarat untuk sultan Dihli; kebesarannya berakhir dengan terbunuhnya Bahadur Syah pada 943 H/1537 M, dan Akbar menganeksasinya pada 1572-1573 M."
 wings: [time]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [south-asia]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q727118
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }

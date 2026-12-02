@@ -10,9 +10,13 @@ label:
   tr: "Kuba Hanlığı"
   id: "Khanat Quba"
 summary:
-  ar: إمارة مستقلة في أذربيجان الحالية بين 1747م و1806م.
-  tr: "1747 ile 1806 yılları arasında günümüz Azerbaycan'ında bağımsız bir prenslikti."
-  id: "Sebuah kerajaan merdeka di Azerbaijan saat ini antara tahun 1747 dan 1806."
+  ar: "خانية قوبا خانية في شرق القوقاز بين باكو ودربند، لم تعرف الاستقلال إلا في القرن الثامن عشر، وامتد نفوذها في عهد الخان فتح علي، ثم احتلها الروس سنة 1806م."
+  en: "The Quba khanate was a khanate of the eastern Caucasus between Baku and Derbend that was independent only in the 18th century; its influence extended under Fath Ali Khan, and the Russians occupied it in 1806."
+  tr: "Kuba Hanlığı, Bakü ile Derbent arasında Doğu Kafkasya'da bir hanlıktı; yalnızca 18. yüzyılda bağımsızdı. Etkisi Han Feth Ali döneminde genişledi ve Ruslar 1806'da hanlığı işgal etti."
+  id: "Khanat Quba adalah khanat di Kaukasus timur antara Baku dan Derbent yang merdeka hanya pada abad ke-18; pengaruhnya meluas di bawah Khan Fath Ali, dan Rusia menduduki wilayah ini pada 1806."
+  ur: "خانیِ قوبا مشرقی قفقاز میں باکو اور دربند کے درمیان ایک خانیت تھی، جو صرف اٹھارہویں صدی میں آزاد رہی؛ فتح علی خان کے دور میں اس کا اثر بڑھا، اور روسیوں نے 1806ء میں اس پر قبضہ کر لیا۔"
+  fr: "Le khanat de Quba fut un khanat du Caucase oriental entre Bakou et Derbent, indépendant seulement au XVIIIe siècle ; son influence s'étendit sous le khan Fath Ali, et les Russes l'occupèrent en 1806."
+  es: "El janato de Quba fue un janato del Cáucaso oriental entre Bakú y Derbent que solo fue independiente en el siglo XVIII; su influencia se extendió bajo Fath Ali Jan, y los rusos lo ocuparon en 1806."
 wings: []
 regions:
 - anatolia-balkans
@@ -20,6 +24,7 @@ external_ids:
   wikidata: Q1740542
 sources:
 - source/bosworth-new-islamic-dynasties-1996
+- source/encyclopaedia-of-islam-2
 provenance:
   layer: cc0
   source: Wikidata (CC0) subset; entity linked by P140 Islam; book source per source/bosworth-new-islamic-dynasties-1996
@@ -27,5 +32,5 @@ provenance:
   model: claude-haiku-5-5
   run: wikidata-insertion-S1
 status:
-  review: draft
+  review: published
   completeness: 1

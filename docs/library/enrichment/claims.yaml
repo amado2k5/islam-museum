@@ -640,3 +640,31 @@ claims:
     agent: "Devin subagent (prose-gaps building)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-6-polity
+    gap: prose
+    class: polity
+    slugs: [keira-dynasty, muzaffarid-shahs-gujarat, quba-khanate, taifa-of-granada, taifa-of-murcia]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-6-group
+    gap: prose
+    class: group
+    slugs: [aq-qoyunlu, bayramiyya, kaysaniyya, khawlan-tribe, sufriyya]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-6-practice
+    gap: prose
+    class: practice
+    slugs: [dhikr, rihla-ilm]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-1
+    gap: prose
+    class: person
+    slugs: [shihab-al-din-al-azazi, shaykh-jafar, shaykh-al-saduq, sharaf-al-din-ibn-al-rahbi, salik-ibn-salaka, safi-al-din-qashashi, sadullah-sadi, sadr-al-sharia-al-asghar]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"

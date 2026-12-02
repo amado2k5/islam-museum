@@ -1,0 +1,15 @@
+---
+id: polity/taifa-of-granada
+lang: en
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps misc)", model: claude-sonnet-5-5, run: prose-gaps-misc-6, source: "Encyclopaedia of Islam, 2nd ed., articles 'Gharnata' (vol. 2, entry cited) and 'Zirids' (vol. 11 p. 515)" }
+---
+## Overview
+The taifa of Granada, according to the articles "Gharnata" and "Zirids" in the Encyclopaedia of Islam, 2nd edition, was a Berber principality of al-Andalus founded at Granada by Zawi b. Ziri, of a Sanhaja branch of the Zirids, shortly after the fall of the Amirids and the outbreak of civil strife; under four successive amirs it lasted almost 80 years (403-83/1013-90), until the last amir, Abd Allah b. Buluggin, was deposed. {cite:encyclopaedia-of-islam-2 vol. 11 p. 515}
+
+## The Zirids arrive
+The article "Gharnata" says that Granada did not come into prominence in Spanish history until the early 5th/11th century, when a collateral branch of the Sanhaja Zirids, ruling at the Qal'a of the Banu Hammad and later at Bougie, realized that its power was waning and offered its services to the minister of Hisham II, al-Muzaffar, son and successor of al-Mansur Ibn Abi Amir. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Zawi b. Ziri came at its head and became one of the most important, and most turbulent, of the Berber army recruited by the Amirids. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} They took the side of the leader of the Berber party in Spain, Sulayman al-Musta'in, and contributed to his succession to the caliphate; when Sulayman rewarded his chief followers with fiefs he allotted them the district of Elvira, whose capital was soon supplanted by its neighbour Granada, a more recent foundation hitherto inhabited mainly by Jews. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata}
+
+## Zirid Granada
+The article quotes the last amir, Abd Allah, who says in his Memoirs that the Zirids gazed astonished on that lovely plain, furrowed by streams and clothed in trees, and decided to found a city there. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} The amirs Habus (409-29/1019-38) and Badis (429-65/1038-73) gave their capital a strong surrounding wall, which still exists inside the present town from the gate of Elvira to the Puerta Nueva. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} The palace of the Zirids occupied the upper part of al-Qasaba al-qadima, and nothing of it remains beyond a cistern and some wall pieces. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} The article adds that after the consolidation of the dynasty under Habus and Badis, which it says had the effective support of the Jewish viziers Samuel and his son, Granada was the scene of a notorious pogrom whose victims included the vizier Yusuf and a large number of his co-religionists. Just after this, it says, Badis, old and conscious of the threat to his rule, spent large sums making the old alcazaba strategically impregnable. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata}

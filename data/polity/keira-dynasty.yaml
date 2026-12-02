@@ -10,13 +10,13 @@ label:
   tr: "Kira Hanedanı"
   id: "Dinasti Kira"
 summary:
-  ar: "بطاقة أولية لسلالة كيرة، بيت سلطنة دارفور الحاكم من القرن السابع عشر حتى ١٩١٦م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Keira dynasty, the ruling house of the Darfur sultanate from the seventeenth century until 1916; its sources are not yet checked on the page."
-  es: "Ficha de borrador de la dinastía Keira, la casa reinante del sultanato de Darfur desde el siglo XVII hasta 1916; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour la dynastie Keira, la maison régnante du sultanat du Darfour du XVIIe siècle à 1916; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "سترھویں صدی سے 1916 تک دارفر سلطنت کے حکمران گھرانے کیرا خاندان کے لیے ڈرافٹ کارڈ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "Darfur Sultanlığı'nın on yedinci yüzyıldan 1916'ya kadar hüküm süren hanedanının ön kartı; sayfadaki kaynakları henüz gözden geçirilmemiştir."
-  id: "Kartu awal dari dinasti Kira, rumah penguasa Kesultanan Darfur dari abad ketujuh belas hingga 1916; sumber-sumbernya di halaman belum ditinjau."
+  ar: "الكيرا الأسرة المالكة لسلطنة دار فور في السودان، من الكنجارة إحدى قبائل الفور؛ أول حكامها المسلمين التاريخيين سليمان سولونج نحو 1050هـ/1640م، وضُمّت دار فور إلى السودان الإنجليزي المصري سنة 1916م."
+  en: "The Keira were the royal dynasty of the sultanate of Dar Fur in the Sudan, sprung from the Kunjara tribe of the Fur; the first historical Muslim ruler was Sulayman Solong about 1050/1640, and Dar Fur was annexed to the Anglo-Egyptian Sudan in 1916."
+  es: "Los Keira fueron la dinastía reinante del sultanato de Darfur en Sudán, procedente de los Kunyara, una de las tribus de los fur; su primer gobernante musulmán histórico fue Sulayman Solong, hacia 1050/1640, y Darfur fue anexionado al Sudán anglo-egipcio en 1916."
+  fr: "Les Keira furent la dynastie royale du sultanat du Darfour au Soudan, issue des Kunjara, l'une des tribus fur ; leur premier souverain musulman historique fut Sulayman Solong, vers 1050/1640, et le Darfour fut annexé au Soudan anglo-égyptien en 1916."
+  ur: "کیرا دارفور سلطنت کا شاہی خاندان تھا، جو فور کے کنجارہ قبیلے سے نکلا؛ اس کے پہلے تاریخی مسلمان حکمران سلیمان سولونج تھے، تقریباً 1050ھ/1640ء میں، اور دارفور کو 1916ء میں انگلو-مصری سوڈان میں شامل کر لیا گیا۔"
+  tr: "Kira, Sudan'daki Darfur Sultanlığı'nın hükümdar hanedanıydı; Fur'un kabilelerinden Kunconâra'dan geliyordu. İlk tarihî Müslüman hükümdarı yaklaşık 1050/1640'ta Süleyman Solong'du; Darfur 1916'da Anglo-Mısır Sudan'ına katıldı."
+  id: "Kira adalah dinasti penguasa Kesultanan Darfur di Sudan, berasal dari suku Kunjara dari kaum Fur; penguasa Muslim historis pertamanya adalah Sulayman Solong sekitar 1050 H/1640 M, dan Darfur dianeksasi ke dalam Sudan Anglo-Mesir pada 1916."
 wings: [time]
 periods: [period/gunpowder-empires]
 regions: [egypt-nile]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q6383807
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }

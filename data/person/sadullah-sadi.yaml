@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لسعد الله سعدي أفندي، شيخ الإسلام العثماني، توفي سنة ١٥٣٩م؛ تذكره كتب التاريخ ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Sadullah Sadi Efendi, the Ottoman shaykh al-Islam, d. 1539; the source entry is not yet checked on the page."
-  es: "Ficha de borrador para Sadullah Sadi Efendi, el jeque otomano al-Islam, fallecido en 1539; la entrada de la fuente aún no ha sido verificada en la página."
-  fr: "Fiche de candidature de Sadullah Sadi Efendi, le cheikh ottoman al-Islam, décédé en 1539; la source n'est pas encore vérifiée sur la page."
-  ur: "سعد اللہ سعدی آفندی، عثمانی شیخ الاسلام کے لیے ڈرافٹ کارڈ، ڈی۔ 1539; صفحہ پر سورس کا اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "1539 yılında ölen Osmanlı İslam Şeyhi Saadallah Saadi Effendi'nin ön kartı; tarih kitaplarında anılır, ancak biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Saadallah Saadi Effendi, Sheikh Islam Ottoman, yang meninggal pada tahun 1539 M; ia dikenang dalam buku sejarah, namun biografinya belum pernah diulas di halaman."
+  ar: هو سعد الله بن عيسى بن أمير خان، المشهور بسعدي جلبي أو سعدي أفندي، قاض حنفي من علماء الروم، أصله من ولاية قسطموني، وتوفي سنة 945 هـ، أي 1539م. {cite:al-aalam vol. 3 p. 88} كان منشؤه ووفاته في الآستانة، وعمل في التدريس وولي القضاء بها مدة. {cite:al-aalam vol. 3 p. 88}
+  en: Sa'd Allah ibn Isa ibn Amir Khan, known as Sa'di Chelebi or Sa'di Efendi, was a Hanafi judge counted among the scholars of Rum, originally from the province of Kastamonu. He died in 945 AH (1539 CE). {cite:al-aalam vol. 3 p. 88} He was raised and died in Istanbul, where he taught and served as a judge for a period. {cite:al-aalam vol. 3 p. 88}
+  ur: "سعد اللہ بن عیسیٰ بن امیر خان، جو سعدی چلبی یا سعدی افندی کے نام سے مشہور ہیں، روم کے علماء میں شمار ہونے والے حنفی قاضی تھے، اصلاً قسطمونی کے صوبے سے تعلق رکھتے تھے، اور 945ھ ⁦(1539ء)⁩ میں انتقال کیا۔ {cite:al-aalam vol. 3 p. 88} ان کی نشوونما اور وفات استنبول میں ہوئی، جہاں انہوں نے کچھ عرصہ تدریس کی اور قضا کے منصب پر فائز رہے۔ {cite:al-aalam vol. 3 p. 88}"
+  tr: "Sa'dullah bin İsa bin Emir Han, Sa'di Çelebi veya Sa'di Efendi olarak bilinir; Rum âlimleri arasında sayılan Hanefi bir kadıdır, aslen Kastamonu vilayetindendir ve 945 H. (1539 M.) yılında vefat etmiştir. {cite:al-aalam vol. 3 p. 88} Yaşamı ve ölümü İstanbul'da geçmiş, orada bir süre ders vermiş ve kadılık yapmıştır. {cite:al-aalam vol. 3 p. 88}"
+  id: "Sa'dullah bin Isa bin Amir Khan, dikenal sebagai Sa'di Chelebi atau Sa'di Efendi, adalah seorang hakim bermazhab Hanafi yang termasuk ulama Rum, berasal dari provinsi Kastamonu, dan wafat pada tahun 945 H (1539 M). {cite:al-aalam vol. 3 p. 88} Ia dibesarkan dan wafat di Istanbul, tempat ia mengajar dan menjabat sebagai hakim untuk beberapa waktu. {cite:al-aalam vol. 3 p. 88}"
+  fr: "Sa'd Allah ibn Isa ibn Amir Khan, connu sous les noms de Sa'di Chelebi ou Sa'di Efendi, était un juge hanafite compté parmi les savants de Rum, originaire de la province de Kastamonu. Il mourut en 945 AH (1539 apr. J.-C.). {cite:al-aalam vol. 3 p. 88} Il fut élevé et mourut à Istanbul, où il enseigna et exerça la fonction de juge pendant un temps. {cite:al-aalam vol. 3 p. 88}"
+  es: "Sa'd Allah ibn Isa ibn Amir Khan, conocido como Sa'di Chelebi o Sa'di Efendi, fue un juez hanafí contado entre los eruditos de Rum, originario de la provincia de Kastamonu. Murió en 945 AH (1539 d. C.). {cite:al-aalam vol. 3 p. 88} Se crio y murió en Estambul, donde enseñó y ejerció como juez durante un tiempo. {cite:al-aalam vol. 3 p. 88}"
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
@@ -23,7 +23,7 @@ died: { edtf: "1539", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/daday-district, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q2674056)" }
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/al-aalam]
 external_ids:
   wikidata: Q6094496
 provenance:
@@ -33,5 +33,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0056
 status:
-  review: draft
+  review: published
   completeness: 1
