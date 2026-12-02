@@ -1,0 +1,18 @@
+---
+id: concept/amilina-alayha
+lang: tr
+source_lang: ar
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/concept/amilina-alayha.md}
+---
+## Özet
+Madde, İmamın [[concept/zakat|Zekat]] toplamak ve hak sahiplerine dağıtmak için habercileri göndermesi gerektiğini kararlaştırır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9152} Ayrıca habercilerin türleri olduğunu belirtir: Zekâtı toplayanlar, dağıtıcılığını yapanlar, mal sahiplerini bir araya getirenler ve bunu yazanlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153}
+
+## Şartlar
+Saidin Müslüman olması şart koşulur; zekat işinde gayrimüslim kullanılmaz çünkü bu bir vekilliktir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153} Adil, güvenilir ve emin biri olmalı, toplama sırasında hıyanet etmeyecek ve zulmetmeyecektir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153} Zekat konularında fıkıh bilgisine sahip olmalı, çünkü ne alınacağını ve ne alınmayacağını bilmesi gerekir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153} Aileden olmaması gerekir; bu şart konusunda fakihler arasında görüş ayrılığı vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9153}
+
+## Güven ve ücret
+Ve zekâtı taşıyan kişinin zekât malını koruması gerektiği kararlaştırılmıştır, çünkü bu, elinde doğru kişilerine ulaştırana kadar bir emanet niteliğindedir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9155} Madde, işçiye hakkını, önceki şartlarla birlikte zekâtın kendisinden verme hakkını tanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} ve ondan verilmesine izin verir [[concept/bayt-al-mal|Beyt el-Mal]] Ve bu, eğer zekat verilmesi gereken kişilerden biri değilse gerekli olur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} Maliki ve Şafii alimleri, işin genellikle gerek duyulmadığı durumlarda, örneğin çoban, bekçi ve şoför için, devlet hazinesinin belirlenmesini ifade ederler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} Hanbeliler, çoban ve bekçi gibi kişilerin, diğer çalışanlar gibi zekât alacağını söylediler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} Ve zekâtı taşıyan kimse, imamın ona verdiği ücret dışında kendisi için zekâttan hiçbir şey alamaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9154} Hanefîler, işçiye yaptığı işin karşılığı olarak ödeme yapılacağını, ona ve yardımcılarına yetebilecek kadar verileceğini, bunun belirli bir bedel ile değil, işin karşılığı olarak olacağını, yaptığı iş daha fazla olsa bile topladığı zekâtın yarısından fazla verilmeyeceğini söylemişlerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164} Şafii ve Hanbeli mezheplerine göre, imamın işçiyi belirli bir ücret karşılığında geçerli bir kira ile kiralama hakkı vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164} Şafii mezhebine göre, çalışana zekâttan zekât miktarından fazla verilmez; eğer ücreti zekât bedelinden fazla olursa, fazlası Hazine'den tamamlanır veya kalan okuşlardan verilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164} Ve imam, bölge valisi veya kadı, ondan önce zekatı alıp dağıttıysa, ondan bir şey alması caiz değildir; çünkü geçimini devlet hazinesinden sağlar ve işi genel bir iştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164}
+
+## zenginlik
+Ve yoksulluğun, çalışanlardan alan bir kişi için şart olmadığına karar verildi, çünkü o, yoksulluğu için değil, çalışması karşılığında alır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164} Bununla ilgili olarak, sadaka zenginlere beş kişi dışında helal değildir, bunlardan biri de üzerinde çalışanıdır, şeklinde bir hadisten delil getirilmiştir; bu hadisi İbn Mâce, Ebu Said el-Hudri’den rivayet etmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9164}
