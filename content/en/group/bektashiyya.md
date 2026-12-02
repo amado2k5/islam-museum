@@ -2,12 +2,17 @@
 id: group/bektashiyya
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps misc)", model: claude-sonnet-5-5, run: prose-gaps-misc-7, source: "Encyclopaedia of Islam, 2nd ed., article 'Bektashiyya', vol. 1 entry cited by headword (printed page not certain)" }
 ---
-
 ## Overview
-The Bektashi order is an Anatolian-Balkan Sufi order traced to Haji Bektash, famous for its Janissary link and its Alid doctrines {cite:birge-bektashi-1937}.
+The Bektashiyya, according to the article "Bektashiyya" in the Encyclopaedia of Islam, 2nd edition, is a dervish order in Turkey whose patron is Haji Bektash. The beliefs and rites below are given as the article reports them; several of them are not those of Sunni Islam. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya}
 
-## Perspectives
-- **Sunni frame:** counted among the tarîqas of the Ottoman realm, with reservations recorded about its heterodox features {cite:trimingham-sufi-orders-1998}.
-- **Academic:** a composite order combining Sufi, Alid and local saint traditions, deeply implanted in the Balkans {cite:birge-bektashi-1937}.
+## Haji Bektash and the beginnings
+The article calls the biography of Haji Bektash in the order's tradition legendary, its purpose being to link the saint with famous religious personalities and to account for the order's later political importance; it says it is out of the question that he was in relation with Orkhan or consecrated the Janissary corps. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} It treats as certain the appearance, in the 7th/13th century among the dervishes of Anatolia, of Haji Bektash from Khurasan, probably a disciple of Baba Ishaq, whose revolt took place in 638/1240; according to Koprulu's researches the order originated from the circle of his disciples. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} The order, whose immediate predecessors appear to have been the Abdalan-i Rum, already existed in the 8th/14th century; at the beginning of the 10th/16th century the grand master Balim Sultan, the second Pir, gave it its definite form. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya}
+
+## Belief and practice as the article describes them
+In regions where the order absorbed Muslim as well as Christian sects it came to include a large part of the population, and the article reports a kind of mixed religion of Islamic and Christian elements arising in places such as southern Anatolia; related communities such as the Qizilbash stood in certain relations to it. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} The article speaks of Muslim ritual and worship among the Bektashis, even including the salat, but says that in their secret doctrines they are Shi'is acknowledging the twelve imams and holding Ja'far al-Sadiq in high esteem; it reports that they unite Ali with Allah and Muhammad in a trinity. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} They mourn from 1 to 10 Muharram and venerate the Alid martyrs; in the 9th/15th century the number speculations of the Hurufis spread among them, and the article adds that they believe in the migration of souls. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} The whole order was governed by the Chelebi, who resided in the mother-monastery over the tomb of Haji Bektash between Kirshehir and Kayseri; the celibates had their own grand master, the dede, the head of a single lodge is the baba, and the grades are ashik, muhibb and dervish. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} The Bektashis wear a white cap of four or twelve folds; four symbolises the four gates (sharia, tariqa, marifa, haqiqa) and twelve the imams, and a characteristic mark is the twelve-fluted taslim tashi worn round the neck. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya}
+
+## The Janissaries and the modern period
+The article says the order's political importance was due to its connexion with the Janissaries, over whom the Bektashis had acquired exclusive authority by the second half of the 9th/15th century at the latest. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} When Mahmud II destroyed the Janissaries in 1241/1826 many Bektashi monasteries were destroyed too; the order began to revive towards the middle of the 19th century. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} In autumn 1925 the Bektashis, like all dervish orders in Turkey, were dissolved; today they continue in the Balkans, particularly in Albania where their chief monastery is in Tirana, and by certain documents 30,000 Bektashis remained in Turkey in 1952. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya}

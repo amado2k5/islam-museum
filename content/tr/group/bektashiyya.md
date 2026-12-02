@@ -2,13 +2,18 @@
 id: group/bektashiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/bektashiyya.md}
+translators: ['Claude Code translator subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-misc-7-translate, source: "machine translation of the Arabic page of this record, which cites the Encyclopaedia of Islam, 2nd ed., article 'Bektashiyya'" }
+status: { review: published }
 ---
-
 ## Özet
-Bektaşi tarikatı, Hacı Bektaş'a atfedilen Anadolu-Balkan Sufi tarikatıdır; Yeniçerilerle bağlantısı ve Tavliya doktrinleriyle ünlüdür {cite:birge-bektashi-1937}.
+Bektaşilik, Encyclopaedia of Islam'ın ikinci baskısındaki «البكتاشية» (Bektaşiyye) maddesine göre, Türkiye'de bir tasavvuf yoludur ve piri Hacı Bektaş'tır. Aşağıda yer alan inanç ve ritüeller, madde tarafından anlatıldığı şekilde aktarılmıştır; bunların bir kısmı Sünni İslam'a uygun değildir. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya}
 
-## Görüşler
-- **Sünni Çerçeve:** Osmanlı başkentindeki Sufi tarikatlarından biri olarak kabul edilir ve açıklamasına dair notlar {cite:trimingham-sufi-orders-1998}.
-- **Akademik Araştırma:** Sufizm, ibadet ve yerel aziz geleneklerini birleştiren, Balkanlar'a derin kök salmış karmaşık bir yöntem {cite:birge-bektashi-1937}.
+## Hacı Bektaş ve başlangıç
+Madde, tarikat geleneğindeki Hacı Bektaş biyografisini efsanevi sayar; amacının velisini ünlü dini şahsiyetlere bağlamak ve tarikatın sonraki siyasi önemini açıklamak olduğunu söyler; Orhan ile bir ilişkisi olduğunun veya Yeniçeri ocağını kutsadığının düşünülemeyeceğini belirtir. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} Madde, yedinci hicri/on üçüncü miladi yüzyılda Anadolu dervişleri arasında Horasan'dan gelen Hacı Bektaş'ın ortaya çıkışını kesin kabul eder; muhtemelen 638/1240'ta isyanı gerçekleşen Baba İshak'ın öğrencisiydi; Köprülü'nün araştırmalarına göre tarikat onun öğrencilerinin halkasından doğdu. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} Tarikat sekizinci hicri/on dördüncü miladi yüzyılda zaten vardı ve doğrudan öncüsünün «Rum Abdalları» olduğu anlaşılıyor; onuncu hicri/on altıncı miladi yüzyılın başında büyük mürşit Balım Sultan, «İkinci Pir», ona kesin biçimini verdi. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya}
+
+## Maddenin anlattığı biçimiyle inanç ve uygulama
+Tarikat, nüfusun büyük bir kısmını oluşturan Müslüman ve Hristiyan mezhepleri kendi bünyesine aldığı bölgelerde, Güney Anadolu gibi yerlerde İslami ve Hristiyani unsurlardan oluşan karma bir dinin ortaya çıktığını madde bildirir; Kızılbaş gibi topluluklarla da belirli ilişkileri vardı. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} Madde, Bektaşilerdeki İslami ritüel ve ibadetlerden, namaz dahil, söz eder; ancak gizli doktrinlerinde on iki imamı tanıyan ve Ca'fer es-Sadık'ı yüksek bir değerle anan Şii olduklarını söyler; Ali'yi Allah ve Muhammed ile birlikte bir teslis içinde birleştirdiklerini bildirir. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} 1-10 Muharrem arasında matem tutarlar ve Alevi şehitlerini yüceltirler; dokuzuncu hicri/on beşinci miladi yüzyılda aralarında Hurufilerin sayısal spekülasyonları yayıldı; madde ayrıca ruhların göçüne inandıklarını ekler. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} Tüm tarikatı, Kırşehir ile Kayseri arasında Hacı Bektaş'ın türbesi üzerindeki ana tekkede ikamet eden Çelebi yönetirdi; bekâr olanların kendi yüksek şeyhi vardı, ona «dede» denirdi; bir tekkenin başı «baba»dır, ve izleyici dereceleri «âşık», «muhib» ve «derviş»tir. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} Bektaşiler dört veya on iki kıvrımlı beyaz bir külah giyerler; dört, «dört kapı»yı simgeler: şeriat, tarikat, marifet ve hakikat; on iki ise imamları; ayırt edici işaretlerinden biri, boyunda asılı duran on iki köşeli «teslim taşı»dır. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya}
+
+## Yeniçeriler ve modern dönem
+Madde, tarikatın siyasi önemini Yeniçeri ocağıyla bağlantısına bağlar; Bektaşiler, en geç dokuzuncu hicri/on beşinci miladi yüzyılın ikinci yarısından itibaren bu ocak üzerinde münhasır yetki elde etmişlerdi. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} II. Mahmud 1241/1826'da Yeniçeri ocağını ortadan kaldırdığında tarikatın pek çok tekkesi yıkıldı; on dokuzuncu yüzyılın ortalarından itibaren canlanma başladı. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya} 1925 sonbaharında, Türkiye'deki diğer derviş tarikatları gibi Bektaşilik de kapatıldı; bugün Balkanlar'da, özellikle merkez tekkesinin Tiran'da bulunduğu Arnavutluk'ta varlığını sürdürmektedir; bazı belgelere göre 1952'de Türkiye'de 30 bin Bektaşi kalmıştı. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. Bektashiyya}

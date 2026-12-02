@@ -9,13 +9,13 @@ label:
 roles: [ruler]
 gender: male
 summary:
-  ar: "بطاقة أولية لإبراهيم بن حمدان التغلبي، قائد حمداني القرن العاشر، توفي سنة ٩٢١م؛ تذكره كتب التاريخ ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ibrahim ibn Hamdan al-Taghlibi, the tenth-century Hamdanid commander, d. 921; the source entry is not yet checked on the page."
-  es: "Ficha de borrador para Ibrahim ibn Hamdan al-Taghlibi, comandante hamdaní del siglo X, fallecido en 921; la entrada de la fuente aún no ha sido verificada en la página."
-  fr: "Fiche d'engagement d'Ibrahim ibn Hamdan al-Taghlibi, commandant hamdanide du Xe siècle, mort en 921; la source n'est pas encore vérifiée sur la page."
-  ur: "دسویں صدی کے ہمدانی کمانڈر ابراہیم بن حمدان الطغلبی کے لیے ڈرافٹ کارڈ۔ 921; صفحہ پر سورس کا اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "921 yılında ölen, onuncu yüzyılın Hamdani komutanı İbrahim ibn Hamdan el-Taghlibi'nin ön kartı; tarih kitaplarında anılmakta ve biyografisi henüz sayfada gözden geçirilmemiştir."
-  id: "Kartu pendahuluan Ibrahim ibn Hamdan al-Taghlibi, seorang komandan Hamdani abad ke-10, yang meninggal pada tahun 921 M; ia dikenang dalam buku sejarah, dan biografinya belum pernah diulas di halaman."
+  ar: "إبراهيم بن حمدان التغلبي أحد الأمراء في أيام المقتدر العباسي، وُلّي ديار ربيعة فلم تطل إقامته فيها وعاجلته وفاته، وذكر الزركلي وفاته سنة 308 هـ. {cite:al-aalam vol. 1 p. 37}"
+  en: "Ibrahim ibn Hamdan al-Taghlibi was one of the emirs in the days of the Abbasid caliph al-Muqtadir. He was given charge of Diyar Rabia, but his stay was short, and al-Zirikli gives his death as 308 AH. {cite:al-aalam vol. 1 p. 37}"
+  es: "Ibrahim ibn Hamdan al-Taghlibi fue uno de los emires en tiempos del califa abasí al-Muqtadir; recibió el mando de Diyar Rabi'a, pero su estancia fue breve y la muerte se le adelantó. Al-Zirikli fija su muerte en 308 AH (920 EC). {cite:al-aalam vol. 1 p. 37}"
+  fr: "Ibrahim ibn Hamdan al-Taghlibi fut l'un des émirs du temps du calife abbasside al-Muqtadir ; il reçut le Diyar Rabia, mais son séjour fut bref et la mort le surprit. Al-Zirikli fixe sa mort à 308 de l'hégire (920 de l'ère chrétienne). {cite:al-aalam vol. 1 p. 37}"
+  ur: "ابراہیم بن حمدان التغلبی عباسی خلیفہ المقتدر کے زمانے کے امیروں میں سے تھے، جنہیں دیار ربیعہ کی ولایت دی گئی مگر وہاں ان کا قیام مختصر رہا اور وفات نے انہیں آ لیا؛ زرکلی نے ان کی وفات 308 ہجری ⁦(920 عیسوی)⁩ بتائی ہے۔ {cite:al-aalam vol. 1 p. 37}"
+  tr: "İbrahim bin Hamdan et-Taglibî, Abbâsî Halifesi el-Muktedir zamanında emirlerden biriydi. Diyâr-ı Rebîa'nın idaresi kendisine verildi, ama orada uzun kalamadı ve ecel kendisine yetişti; Zirikli vefatını 308 Hicri (920 M.) olarak verir. {cite:al-aalam vol. 1 p. 37}"
+  id: "Ibrahim bin Hamdan al-Taghlibi adalah salah seorang amir pada masa khalifah Abbasiyah al-Muqtadir; ia diberi wewenang atas Diyar Rabi'ah, tetapi masa tinggalnya singkat dan ajal lebih dulu menjemputnya. Al-Zirikli mencatat wafatnya pada 308 H (920 M). {cite:al-aalam vol. 1 p. 37}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
@@ -23,7 +23,7 @@ died: { edtf: "0921", calendar: julian, precision: year, note: "From Wikidata Q2
 relations:
   - { type: born_in, target: place/upper-mesopotamia, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/diyar-rabi-a, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/kamil-ibn-al-athir, source/wikidata]
+sources: [source/kamil-ibn-al-athir, source/wikidata, source/al-aalam]
 external_ids:
   wikidata: Q28713373
 provenance:
@@ -33,5 +33,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0049
 status:
-  review: draft
+  review: published
   completeness: 1

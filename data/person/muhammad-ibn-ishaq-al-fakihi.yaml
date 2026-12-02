@@ -9,13 +9,13 @@ label:
 roles: [historian]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحمد بن إسحاق الفاكهي، مؤرخ مكة وصاحب أخبارها؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhammad ibn Ishaq al-Fakihi, the historian of Mecca and author of its annals; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Muhammad ibn Ishaq al-Fakihi, historiador de La Meca y autor de sus anales; su entrada aún no ha sido revisada en la página."
-  fr: "Fiche provisoire de Muhammad ibn Ishaq al-Fakihi, historien de La Mecque et auteur de ses annales; son entrée n'est pas encore vérifiée sur la page."
-  ur: "مکہ کے مورخ اور اس کی تاریخ کے مصنف محمد ابن اسحاق الفکیحی کے لیے ڈرافٹ کارڈ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Mekke tarihçisi ve raporlarının yazarı Muhammed ibn İshaq el-Fakhi tarafından hazırlanan ön kart; biyografisi henüz sayfada incelenmemiştir."
-  id: "Sebuah kartu pendahuluan oleh Muhammad ibn Ishaq al-Fakhi, sejarawan Mekah dan penulis laporannya; biografinya belum diulas di halaman tersebut."
+  ar: "هو محمد بن إسحاق بن العباس الفاكهي، مؤرخ من أهل مكة، كان معاصرا للأزرقي متأخرا عنه في الوفاة، وله «تاريخ مكة» طبع قسم منه. {cite:al-aalam vol. 6 p. 28}"
+  en: "Muhammad ibn Ishaq ibn al-Abbas al-Fakihi was a historian from Mecca, a contemporary of al-Azraqi who outlived him. He wrote a Tarikh Makka, part of which has been printed. {cite:al-aalam vol. 6 p. 28}"
+  es: "Muhammad ibn Ishaq ibn al-Abbas al-Fakihi, historiador de La Meca, contemporáneo de al-Azraqi y que le sobrevivió, fue autor de una Tarij Makka de la que se ha publicado una parte. {cite:al-aalam vol. 6 p. 28}"
+  fr: "Muhammad ibn Ishaq ibn al-Abbas al-Fakihi, historien de La Mecque, contemporain d'al-Azraqi et mort après lui, est l'auteur d'une Tarikh Makka dont une partie a été imprimée. {cite:al-aalam vol. 6 p. 28}"
+  ur: "وہ محمد بن اسحاق بن العباس الفاکہی، مکہ کے مورخ تھے، ازرقی کے ہم عصر اور ان کے بعد فوت ہونے والے؛ زرکلی نے ان کی وفات 272 ہجری ⁦(885 عیسوی)⁩ کے بعد بتائی ہے۔ ان کی «تاریخ مکہ» کا ایک حصہ چھپ چکا ہے۔ {cite:al-aalam vol. 6 p. 28}"
+  tr: "Muhammed bin İshak bin el-Abbas el-Fâkihî, Mekkeli bir tarihçi, Ezrakî'nin çağdaşı ve ondan sonra vefat eden biridir. Zirikli vefatını 272 Hicri (885 M.) sonrası olarak verir. Eseri «Târîhu Mekke»'nin bir kısmı basılmıştır. {cite:al-aalam vol. 6 p. 28}"
+  id: "Muhammad bin Ishaq bin al-Abbas al-Fakihi, sejarawan Mekah yang sezaman dengan al-Azraqi dan wafat setelahnya; ia menulis Tarikh Makka yang sebagiannya telah dicetak. {cite:al-aalam vol. 6 p. 28}"
 wings: [people]
 regions: [arabia]
 periods: [period/abbasid-early]
@@ -32,7 +32,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/mecca, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/al-aalam] }

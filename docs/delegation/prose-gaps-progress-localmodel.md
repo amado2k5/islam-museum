@@ -1,1 +1,2 @@
 - localmodel-person-1: 8 person records (ar, en) from al-A'lam entries, drafted by the local model and verified by a Claude verifier; 2 of the 10 drafts rejected as misidentified (shams-al-din-ibn-muhammad-adal, sheikh-mustafa-ceylon)
+- localmodel-person-1b: 12 person records drafted (ar, en) by the local model from dictionary entries and verified by Claude; 3 more excluded for wrong identity (imran-ibn-uyayna, muhammad-ibn-ali-al-hadi, mehmed-sadik-pasha); sentences deleted by the judge: 1, by the self-check: 17

@@ -9,13 +9,13 @@ label:
 roles: [poet, scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لمهذب الدين الرومي، أديب وشاعر القرن الثالث عشر، توفي سنة ١٢٢٥م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhdhab al-Din al-Rumi, the thirteenth-century literary scholar and poet, d. 1225; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de Muhdhab al-Din al-Rumi, erudito literario y poeta del siglo XIII, fallecido en 1225; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche provisoire de Muhdhab al-Din al-Rumi, érudit et poète du XIIIe siècle, mort en 1225; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "تیرھویں صدی کے ادبی عالم اور شاعر، محذب الدین الرومی کے لیے ڈرافٹ کارڈ، ڈی۔ 1225; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "13. yüzyıl yazarı ve şairi Muhadhdeddin al-Rumi'nin ön kartı; 1225 yılında vefat etti; önemli kişilerin sözlüklerinde adı geçmektedir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Muhadhdhab al-Din al-Rumi, seorang penulis dan penyair abad ke-13, yang meninggal pada tahun 1225 M; ia disebutkan dalam kamus tokoh-tokoh terkenal dan biografinya belum pernah diulas di halaman tersebut."
+  ar: "هو ياقوت بن عبد الله الرومي، أبو الدر، الملقب مهذب الدين، شاعر من أهل بغداد ووفاته بها، كان مولى لأبي منصور الجيلي التاجر وتعلم في المدرسة النظامية. {cite:al-aalam vol. 8 p. 131}"
+  en: "Yaqut ibn Abd Allah al-Rumi, Abu al-Durr, with the honorific Muhadhdhab al-Din, was a poet of Baghdad who died there. He was the freedman of the merchant Abu Mansur al-Jili and studied at the Nizamiyya school. {cite:al-aalam vol. 8 p. 131}"
+  es: "Yaqut ibn Abd Allah al-Rumi, Abu al-Durr, con el título de Muhadhdhab al-Din, fue un poeta de Bagdad, donde murió; fue liberto del mercader Abu Mansur al-Jili y estudió en la escuela Nizamiyya. Al-Zirikli fija su muerte en 622 AH (1225 EC). {cite:al-aalam vol. 8 p. 131}"
+  fr: "Yaqut ibn Abd Allah al-Rumi, Abu al-Durr, dit Muhadhdhab al-Din, poète de Bagdad où il mourut, fut l'affranchi du marchand Abu Mansur al-Jili et étudia à l'école Nizamiyya. Al-Zirikli fixe sa mort à 622 de l'hégire (1225 de l'ère chrétienne). {cite:al-aalam vol. 8 p. 131}"
+  ur: "یاقوت بن عبد اللہ الرومی، ابو الدر، جن کا لقب مہذب الدین تھا، بغداد کے شاعر تھے اور وہیں فوت ہوئے؛ وہ ابو منصور الجیلی تاجر کے مولیٰ تھے اور مدرسہ نظامیہ میں پڑھے۔ زرکلی نے ان کی وفات 622 ہجری ⁦(1225 عیسوی)⁩ بتائی ہے۔ {cite:al-aalam vol. 8 p. 131}"
+  tr: "Yâkût bin Abdullah er-Rûmî, Ebü'd-Dürr künyeli, Mühezzibüddin lakabıyla anılan Bağdat şairidir; orada vefat etmiştir. Bağdatlı tüccar Ebû Mansûr el-Cîlî'nin azatlısıydı ve Nizâmiyye Medresesi'nde öğrenim gördü. Zirikli vefatını 622 Hicri (1225 M.) olarak verir. {cite:al-aalam vol. 8 p. 131}"
+  id: "Yaqut bin Abdullah al-Rumi, Abu al-Durr, bergelar Muhadhdhab al-Din, adalah penyair Baghdad yang wafat di sana; ia bekas budak pedagang Abu Mansur al-Jili dan belajar di madrasah Nizhamiyyah. Al-Zirikli mencatat wafatnya pada 622 H (1225 M). {cite:al-aalam vol. 8 p. 131}"
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0072
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Association inferred from the nisba in the name 'Muhdhab al-Din al-Rumi'; specific residence not individually documented.", sources: [source/al-aalam] }

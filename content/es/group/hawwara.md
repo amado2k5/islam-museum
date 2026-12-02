@@ -2,14 +2,18 @@
 id: group/hawwara
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/hawwara.md}
+translators: ['Claude Code translator subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-misc-7-translate, source: "machine translation of the English page of this record, which cites the Encyclopaedia of Islam, 2nd ed., article 'Hawwara'" }
+status: { review: published }
 ---
-## Visión general
-Los Hawwara son ramas de los Baranis, entre las tribus bereberes. Eran nómadas asentados, y algunos de ellos cruzaron la arena hacia tierras desérticas. {cite:tarikh-ibn-khaldun-ibar}
+## Resumen
+Los hawwara, según el artículo «Hawwara» de la Encyclopaedia of Islam, segunda edición, son un pueblo bereber; el artículo, descartando las leyendas que les atribuyen un origen yemení, señala que los antiguos autores árabes no coinciden en su lugar dentro de la familia bereber. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara} Al-Istajri (340/951) los cuenta entre los butr, mientras que la mayoría de los genealogistas bereberes y árabes, según se recoge en Ibn Jaldún, los considera una tribu de los baranis, descendiente de Hawwar b. Awrigh b. Burnus. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara}
 
-Sus tierras natales estaban a la orilla de Trípoli y lo que hay más allá de ella, en Barqa, y en la montaña Hawwara, que lleva su nombre, en Ifriqiya. {cite:tarikh-ibn-khaldun-ibar}
+## Territorios y migraciones
+En los primeros tiempos, dicen Ibn Jurradadhbih y al-Mas'udi, los hawwara vivían en el país de Ayas (Oea), es decir, la Tripolitania, que entonces pertenecía a los rum, los bizantinos. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara} Parece que en las últimas décadas del siglo I de la hégira (VII d. C.), en los grandes movimientos de pueblos dirigidos por Kusayla y después por la Kahina, varias fracciones hawwaríes abandonaron la Tripolitania y se extendieron por el norte de África; otras los siguieron con ocasión de la revuelta jariyí que estalló hacia 122/740. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara} Convertidos al islam a finales del siglo I de la hégira o comienzos del II (VIII d. C.), los hawwara abrazaron con fervor las doctrinas jariyíes, siendo sucesivamente sufríes, ibadíes y nukkaríes, y participaron en todas las revueltas de la secta, desde la sublevación sufrí de Ukasha y Abd al-Wahid al-Hawwari en 124/742 hasta la revuelta de Abu Yazid (331-335/943-947) y el levantamiento de 342/953. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara} Algunos hawwara, que reconocían la soberanía de los emires aglabíes, se establecieron en Sicilia, mientras que otros llegaron al Ahaggar. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara}
 
-Ibn Khaldun dice que entre ellos estaba Abd al-Wahid ibn Yazid, quien se levantó contra Handhala ibn Safwan junto con Ukasha al-Fazari, y los derrotó y mató en el año 124 H. Yahya ibn Funas, de ellos, se levantó contra Yazid ibn Hatim en el año 156 H. Muyahid ibn Muslim, uno de ellos, estuvo entre los comandantes de Abd al-Rahman ibn Habib. Algunos de ellos nombrados también cruzaron a al-Ándalus con Tariq. {cite:tarikh-ibn-khaldun-ibar}
+## Jefes y declive
+Sus jefes reconocían por lo general la supremacía nominal de las diversas dinastías del norte de África e incluso de la España musulmana, y a veces se organizaban en pequeños estados independientes; los debilitó la presión de los fatimíes hacia mediados del siglo IV de la hégira (X d. C.) y la del emir hafsí Abu Zakariyya' a comienzos del siglo VII de la hégira (XIII d. C.). {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara} En tiempos de Ibn Jaldún, la mayor parte de los hawwara nómadas de Ifriqiya se habían fundido con los árabes pastores, cuya lengua y modo de vida habían adoptado; solo los hawwara de Marruecos parecen haber disfrutado de una situación más próspera en los siglos VII y VIII de la hégira (XIII y XIV d. C.), y a comienzos del siglo VIII de la hégira (XIV d. C.) llegaron a ser muy poderosos en la región de Tamesna. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara}
 
-Esto necesita una segunda fuente: todas las fechas aquí proceden de una sola fuente.
+## Las tierras de los hawwara
+En Tripolitania, antigua patria de las tribus hawwaríes, se menciona desde hacia mediados del siglo II de la hégira (VIII d. C.) una ard Hawwara, el país de los hawwara, y una de las puertas de la ciudad de Trípoli se llamaba Bab Hawwara. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara} Según Ibn Jaldún, los hawwara de Barqa cultivaron tierras entre Alejandría y el antiguo El Cairo, y una fracción participó en la conquista fatimí de Egipto en 358/969; los califas fatimíes les concedieron una extensión de tierra. {cite:encyclopaedia-of-islam-2 vol. 3 s.v. Hawwara}

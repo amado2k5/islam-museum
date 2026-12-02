@@ -10,13 +10,13 @@ label:
   tr: "Şeybanî Devleti"
   id: "Negara Shaybanid"
 summary:
-  ar: "بطاقة أولية للدولة الشيبانية، سلالة بني شيبان الأوزبك التي ورثت خوارزم وما وراء النهر وقاتلت الصفويين من ١٥٠٠ إلى ١٥٩٩م؛ لم تُراجع مصادرها على الصفحة بعد."
-  en: "Draft card for the Shaybanid dynasty, the Uzbek house of Banu Shayban ruling Transoxiana and Khwarezm against the Safavids from 1500 to 1599; its sources are not yet checked on the page."
-  es: "Ficha de borrador de la dinastía Shaybanid, la casa uzbeka de Banu Shayban que gobernó Transoxiana y Khwarezm contra los safávidas desde 1500 hasta 1599; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour la dynastie Shaybanide, la maison ouzbèke des Banu Shayban qui régna sur la Transoxiane et le Khwarezm contre les Safavides de 1500 à 1599; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "شیبانی خاندان کے لیے ڈرافٹ کارڈ، 1500 سے 1599 تک صفویوں کے خلاف حکومت کرنے والے بنو شیبان کا ازبک گھر ٹرانسکسیانا اور خوارزم؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "Şeybani devleti, Özbek Şeyban hanedanının ön kartı; bu hanedan, Harezm ve Transoksiana'yı miras alan ve 1500-1599 yılları arasında Safevilerle savaşan Özbek Şeyban hanedanının ön kartı; sayfadaki kaynakları henüz gözden geçirilmemiştir."
-  id: "Kartu awal negara Shaybanid, dinasti Shayban Uzbek yang mewarisi Khwarezm dan Transoxiana serta berperang melawan Safavid dari tahun 1500 hingga 1599 M; sumbernya di halaman tersebut belum ditinjau."
+  ar: "سلالة تركية مغولية من أعقاب شيبان بن جوجي، وبخاصة فرعا الأبو الخيريين والعرب شاهيين اليادكاريين، انتزعت في مطلع القرن العاشر الهجري/السادس عشر الميلادي ما وراء النهر وخوارزم من التيموريين، وتنازعت مع الصفويين على خراسان."
+  en: "A Turco-Mongol dynasty descended from Shiban son of Jochi, chiefly the Abu al-Khayrid and Arabshahid-Yadgarid branches, which took Transoxania and Khwarazm from the Timurids in the early 10th/16th century and contested Khurasan with the Safawids."
+  es: "Dinastía turco-mongola descendiente de Shiban, hijo de Jochi, sobre todo sus ramas abu al-jayrí y arabshah-yadgarí, que arrebataron Transoxiana y Jwarazm a los timúridas a comienzos del siglo X de la hégira (XVI d. C.) y disputaron Jorasán a los safávidas."
+  fr: "Dynastie turco-mongole issue de Shiban, fils de Joachi, surtout ses branches abu al-khayride et arabshahide-yadgaride, qui arrachèrent la Transoxiane et le Khwarezm aux Timourides au début du Xe siècle de l'hégire (XVIe siècle) et disputèrent le Khorassan aux Safavides."
+  ur: "ترکی-منگول خاندان جو شیبان بن جوجی کی اولاد سے تھا، خاص طور پر ابو الخیری اور عرب شاہ یادگاری شاخیں؛ اس نے دسویں صدی ہجری/سولہویں صدی عیسوی کے آغاز میں تیموریوں سے ماوراء النہر اور خوارزم چھینے اور خراسان پر صفویوں سے کشمکش کی۔"
+  tr: "Cuci'nin oğlu Şiban'ın soyundan gelen bir Türk-Moğol hanedanı; özellikle Ebu'l-Hayriyye ve Arabşah-Yadigarî kolları. Onuncu hicri/on altıncı miladi yüzyılın başında Timurlulardan Maveraünnehir ile Harezm'i aldı ve Horasan üzerinde Safevilerle çekişti."
+  id: "Dinasti Turko-Mongol keturunan Syiban bin Juci, khususnya cabang Abu al-Khayriyah dan Arabsyah-Yadgariyah, yang pada awal abad kesepuluh Hijriah/keenam belas Masehi merebut Transoksiana dan Khwarazm dari Timuriyah serta bersaing dengan Safawi atas Khurasan."
 wings: [time]
 periods: [period/gunpowder-empires]
 regions: [persia-central-asia]
@@ -30,7 +30,7 @@ end:
   precision: year
   status: tradition
   derived: true
-sources: [source/tarikh-ibn-khaldun-ibar]
+sources: [source/tarikh-ibn-khaldun-ibar, source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q856361
 provenance:
@@ -39,4 +39,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }
