@@ -2,18 +2,19 @@
 id: event/uqba-strangling-of-the-prophet
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/uqba-strangling-of-the-prophet.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/event/uqba-strangling-of-the-prophet.md}
 ---
 
 ## Özet
-Uqbah bin Ebi Mu'ayt [[person/uqba-ibn-abi-muayt|, Peygamber'i Kabe taşında namaz kılırken giysisiyle]] boğdu. [[person/abu-bakr|Ebu Bekir onu]] itti ve dedi ki: "Bir adamı öldürüp 'Rabbim, Allah' diyecek misin?" {cite:mubarakpuri-raheeq p.100} {cite:sahih-al-bukhari 1/544}.
+Kureyş'in ileri gelenleri [[place/al-hijr|taş]]'de toplanıp Peygamber'den şikayet ettiler, o da evin etrafında tavaf ederken yanlarından geçti ve onu gizlice dürttüler. Ertesi gün, bir kişi gibi ona hücum ettiler ve etrafını sardılar, bir kişi de cüppesini avucuna aldı. [[person/abu-bakr|Abu Bakr al-Siddiq]] onun önüne geçip ağlayarak dedi ki: Rabbim Allah diyen bir adamı mı öldüreceksiniz? {cite:ibn-hisham-sira p. 132} {cite:ibn-hisham-sira p. 133}
 
-## Roman
-Kitap, Abdullah ibn Amr ibn al-As'tan rivayet eder; Kureyşler hicrde toplanıp Peygamber'i anmıştır. Üç kez etraflarını dolaştırdığında, ona göz kırptılar ve sonra dediler: Ruhumun elinde olan O'nunla, seni kurban edilmek üzere getirdim. Halk onun sözüne inandı, sonra ona koştular ve Ebu Bekir ağlarken bir pelerinini kaptı ve 'Birini öldürecek misin?' diyerek Rabbim {cite:mubarakpuri-raheeq p.100} derdi. Urve bin al-Zubeyr'den El-Buhari'nin rivayetinde, Uqbah giysisini Peygamber'in boynuna doladı ve onu ağır bir şekilde boğdu. Ebu Bekir onu omuzlarından tutup itti {cite:mubarakpuri-raheeq p.100} {cite:sahih-al-bukhari 1/544}.
+## Haberler
+İbn İshak'tan, Yahya bin Urve bin Zübeyr'den, babası Urve'den, Abdullah bin Amr bin el-As'dan rivayet edildiğine göre, dedi ki: Onların yanındaydım; bir gün seçkin kişiler bir araya gelmişti, dediler ki: Biz bu adamın işine karşı sabır göstermekte şimdiye kadar gördüğümüzden öte bir şey görmedik. Onlar böyle konuşurken, Peygamber çıktı ve geldi, köşeye ulaşana kadar yürüdü, sonra etraflarında tavaf ederek geçti. Onu işaret ettiler, o da üçüncü kez durdu ve dedi ki: «Dinliyor musunuz ey Kureyş topluluğu! Andolsun ki, canımı elinde tutan Allah’a yemin ederim, size kurban için geldim». {cite:ibn-hisham-sira p. 132}
 
-## Araştırmacılar İçin Notlar
-- Rivayetler, bu eylemin Kureyş'in Peygamber'e verdiği en ağır zarar olduğunu gösterir; İbn Amr ibn al-As'ın da belirttiği gibi {cite:mubarakpuri-raheeq p.100}.
+Ertesi gün bazıları birbirlerini azarlamaya başlayınca: „Siz de ondan duyduğunuzu ve ona dair olanı hatırladınız; ta ki siz karşılaştığınızda hoşlanmadığınız şeyi bıraktınız,“ dedi. Peygamber onlara göründüğünde, hepsi bir adam gibi üzerlerine atladı ve onu çevrelediler; bir adamlarından biri onun cüppesinden tuttu. Bunun üzerine Ebubekir onun önüne geçip ağlayarak: „Bir adamı, 'Rabbim Allah’tır' dediği için mi öldürüyorsunuz?“ dedi. Sonra ondan uzaklaştılar ve bu, Mekkeliler’in ondan gördüğü en şiddetli tepkiydi. {cite:ibn-hisham-sira p. 133} İbn İshak şöyle dedi: Bize, Ebu Bekir’in kızlarından Ümmü Kulthum’un ailesinden biri şöyle dedi: „Ebubekir o gün geri döndü, başı sakalını çekmelerinden dolayı yarılmış bir haldeydi.“ {cite:ibn-hisham-sira p. 133}
 
-## Genç ziyaretçiler için
-Peygamber hicrde namaz kılırken, Mekke'den biri onu giysisiyle boğdu. Ebu Bekir geldi, onu itti ve dedi ki: 'Efendim Allah' diyen bir adamı öldürecek misin?
+## Haberin ne dediği ve ne demediği
+Haber, elbiseyi birlikte tutan kişi kim diye belirtmez, peygamberi boğduğunu ya da elbisesini boynuna sardığını da söylemez, ayrıca Ebû Bekir’in omuzlarından tuttuğunu ve ittiğini de belirtmez. {cite:ibn-hisham-sira p. 133} Sîre [[person/uqba-ibn-abi-muayt|Uqba ibn Abi Mu'ayt]]'i başka iki yerde daha anmaktadır: evinde ona zarar veren komşularının arasında, bunlardan biri, rivayet edildiğine göre, namaz kılarken üzerine koyun rahmi atıyordu; ve bir keresinde ondan bir şey duyduktan sonra yüzüne tükürdü. Abiyy bin Halef bunu istediğinde, ikisinde de boğma olayı yoktur. {cite:ibn-hisham-sira p. 191} {cite:ibn-hisham-sira p. 167}
+
+Süreçte boğma eylemi Ukbe'ye atfedilir ve Ebu Bekir'in onu omuzlarından tuttuğu ve ittiği belirtilir; taşkınlık ve Ebu Bekir'in sözleri siyerde sabittir, boğma ise orada yoktur. {cite:ibn-hisham-sira p. 133}

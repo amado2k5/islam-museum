@@ -2,15 +2,19 @@
 id: event/shaytan-unmasked-before-hijra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/shaytan-unmasked-before-hijra.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/event/shaytan-unmasked-before-hijra.md}
 ---
 
-## Hikaye
-Biyografide, Peygamber Medine'ye göç etmeye karar verdiğinde, Banu Şeybe'den bir şeyh ona Mekke'de kalmasını tavsiye eder ve "Sıkıntı getirdin, o zaman halkın arasında mahvolmuş kalacaksın" dediği belirtilir {cite:ibn-hisham-sira} {cite:muruj-al-dhahab}.
+## Özet
+Kureyş, Peygamber hakkında işini topladığında, ileri gelenleri [[place/dar-al-nadwa|Dar Al-Nadwa]]'de toplandı; [[person/iblis|Iblis]] bir yaşlı bilge kılığına girerek onlara engel oldu, içeri girdi ve işaret etti, sonra [[person/abu-jahl|Abu Jahl (Amr ibn Hisham)]]'in görüşünü onayladı ve bu şekilde dağıldılar. {cite:ibn-hisham-sira p. 221} {cite:ibn-hisham-sira p. 222}
 
-## Şeyha Kaşf
-Peygamber insan olmadığını fark ettiğinde, "Allah'tan başka bir tanrı olmadığına ve Muhammed'in Allah'ın Elçisi olduğuna şahit olarak şahit olurum" demesini ısrarla istedi. Şeyh bunu söylemeyi reddetti ve kaçtı, böylece sahabeler onun Allah'ın göçü engellemek için gönderdiği şeytan olduğunu anladılar {cite:sahih-al-bukhari} {cite:ibn-hisham-sira}.
+## Haberler
+İbn İshak'tan, suçlanmayan kişilerden, Abdullah bin Ebi Necih'ten, Mucahid bin Cebr ve suçlanmayan diğer kişilerden, İbn Abbas'tan rivayet edildi. Şöyle dedi: Söz verdikleri günün sabahında, buna 'Kalabalık Günü' denilirdi, şeytan onlara saygın bir yaşlı kişi kılığında çıkarak karşılarına çıktı. Eve kapının önünde durdu. Onu görünce şöyle dediler: 'Bu yaşlı kimdir?' Şeytan dedi ki: 'Nejd halkından bir yaşlı, söz verdiğiniz şeyi duymuş, ne söylediğinizi dinlemek için geldi ve umarım ki size fikir ve öğüt açısından bir eksiklik bırakmaz.' {cite:ibn-hisham-sira p. 221}
 
-## Anlamı
-Bu olay, İblis'in haberi doğrudan iletmesiyle ilgili biyografideki en açık metinlerden biridir; biyografi kitaplarında mağara ve Peygamber'in Yathrib'e göçü [[passage/bukhari-3905|hikayesi, yani uzun göç hikayesi ile birleştirilmiştir. Tarayıcıda]], Peygamber ile Şeytan arasındaki çatışmanın bir bölümü olarak okunur; Şeytan hizmetkarlarını yanıltmaya yemin etmişti {cite:ibn-hisham-sira} {cite:muruj-al-dhahab}.
+Kureyş’in ileri gelenleri evde toplandılar, bazılarından biri dedi ki: Onu demire vurun ve kapıyı kapatın, dedi ki Şeyh Necdî: «Hayır Allah’a yemin ederim, bu sizin için doğru bir fikir değil», ve onlara uyarıda bulundu ki işi kapının arkasından arkadaşlarına çıkmasın. Sonra bir kişi dedi ki: Onu sırtımızın üzerinden çıkaralım ve yurdumuzdan sürgün edelim, Şeyh bunu da reddetti. Sonra Ebu Cehil dedi ki: «Her kabileden genç ve güçlü bir delikanlı alalım», herkes ona tek hamlede vursun, kanı kabileler arasında dağılır. Şeyh dedi ki: «Adamın söylediği budur, bu fikir, başka fikir yok.» Bunun üzerine topluluk buna göre dağıldı. {cite:ibn-hisham-sira p. 222}
+
+## Haberin ne dediği ve ne demediği
+Haber, konuşan kişiyi Şeytan olarak adlandırıyor, sonra onun ağzından «Nacdi şeyhi» olarak devam ediyor, kendini açığa çıkarmıyor ve haberde ondan şahitlik istedikleri ya da bunun için geri çekildiği veya kaçtığı belirtilmiyor. Ayrıca peygamberin mecliste bulunduğunu ya da şeyhin Mekke'de kalması için nasihatte bulunduğunu veya kavminin onu korkuttuğunu söylemiyor. {cite:ibn-hisham-sira p. 221} {cite:ibn-hisham-sira p. 222}
+
+Kayıt ise, şeyhi peygamberi vaaz etmeye ve korkutmaya yönlendirir, ondan kendisi hakkında sorular sorar; peygamber şahitlik etmekten kaçınır, açığa çıkarak kaçar ve sahabeler onu tanır; bu durum Sîre'de yoktur. {cite:ibn-hisham-sira p. 221}

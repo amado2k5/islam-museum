@@ -2,17 +2,19 @@
 id: event/uqba-strangling-of-the-prophet
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/uqba-strangling-of-the-prophet.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-02, source: content/en/event/uqba-strangling-of-the-prophet.md}
 ---
+
 ## Visión general
-Mientras el Profeta oraba en el Hijr de la Ka’ba, [[person/uqba-ibn-abi-muayt|‘Uqba ibn Abi Mu’ayt]] intentó estrangularlo con su propia vestimenta. [[person/abu-bakr|Abu Bakr]] se interpuso y lo apartó, diciendo: “¿Acaso matarían a un hombre por decir: ‘Mi Señor es Dios’?” {cite:mubarakpuri-raheeq p.100} {cite:sahih-al-bukhari 1/544}
+Los jefes de Quraysh se reunieron en [[place/al-hijr|al-Hijr]] quejándose del Profeta, y mientras él pasaba junto a ellos circunvalando la Casa, lo empujaron. Al día siguiente, se lanzaron sobre él como un solo hombre y lo rodearon, y uno de ellos agarró el borde de su capa. [[person/abu-bakr|Abu Bakr al-Siddiq]] se paró frente a él llorando: ¿matarías a un hombre por decir "mi Señor es Dios"? {cite:ibn-hisham-sira p. 132} {cite:ibn-hisham-sira p. 133}
 
-## El informe
-El libro relata, según Abd Allah ibn Amr ibn al-As, que los Quraysh se reunieron en el Hijr y hablaron del Profeta. Después de que éste los rodeó tres veces y ellos lo insultaron con palabras, él dijo: “Juro por Aquel en cuyas manos está mi alma, que he venido a vosotros con el castigo”. Sus palabras calaron en la gente, y entonces se abalanzaron sobre él; uno de ellos agarró el cuello de su capa, mientras Abu Bakr lloraba y decía: “¿Acaso matarían a un hombre por decir: ‘Mi Señor es Dios’?” {cite:mubarakpuri-raheeq p.100}. Según el informe de al-Bukhari, transmitido por Urwa ibn al-Zubayr, ‘Uqba rodeó el cuello del Profeta con su vestimenta y lo estranguló violentamente, hasta que Abu Bakr lo agarró por los hombros y lo apartó {cite:mubarakpuri-raheeq p.100} {cite:sahih-al-bukhari 1/544}.
+## El aviso
+El informe es de Ibn Ishaq, de Yahya ibn Urwa de su padre de Abdallah ibn Amr ibn al-As, presente cuando los jefes se reunieron en al-Hijr y dijeron que no habían visto algo como lo que habían soportado de este hombre. Él vino caminando, tocó la esquina y los pasó circundando; lo empujaron, y la tercera vez se detuvo: «¿Oís, compañía de Quraysh? Por Aquel en cuya mano está mi alma, les he traído matanza.» {cite:ibn-hisham-sira p. 132}
 
-## Notas para investigadores
-- Según los relatos, este acto fue el más grave que los Quraysh infligieron al Profeta, tal como afirma el propio Ibn Amr ibn al-As {cite:mubarakpuri-raheeq p.100}.
+Al día siguiente se culparon mutuamente por haberlo dejado cuando él los enfrentó. Se topó con ellos; se lanzaron sobre él como un hombre, y un hombre agarró el conjunto de su capa. Abu Bakr se quedó frente a él llorando: ¿matarías a un hombre por decir "mi Señor es Dios"? Luego lo abandonaron, y eso fue lo peor que vio Quraysh hacerle. Ibn Ishaq dijo: una de los miembros de la familia de um Kulthum bint, Abi Bakr, me contó que dijo: Abu Bakr regresó ese día con la cabeza separada por su tirón de la barba. {cite:ibn-hisham-sira p. 133}
 
-## Para los visitantes jóvenes
-Mientras el Profeta oraba en el Hijr, un hombre de La Meca intentó estrangularlo con su vestimenta. Abu Bakr se acercó, lo apartó y dijo: “¿Acaso matarían a un hombre por decir: ‘Mi Señor es Dios’?”
+## Lo que dice y no dice
+No nombra al hombre que tomó el manto, no dice que alguien asfixiara al Profeta ni que le pusiera una prenda alrededor del cuello, y no dice que Abu Bakr le agarrara los hombros y lo empujara. {cite:ibn-hisham-sira p. 133} La sira menciona a [[person/uqba-ibn-abi-muayt|Uqba ibn Abi Mu'ayt]] en otros dos lugares: entre los vecinos que le hicieron daño en su casa, uno de los cuales, se dijo, le arrojaría la matriz de oveja mientras él rezaba (p. 191); y como alguien que lo escuchó y luego le escupió en la cara a demanda de Ubayy ibn Khalaf (p. 167). Ninguno de estos es un asfixia. {cite:ibn-hisham-sira p. 191} {cite:ibn-hisham-sira p. 167}
+
+El registro atribuye el atragantamiento a Uqba y hace que Abu Bakr le agarre los hombros y lo empuje; en la sira el asalto y las palabras están allí, el atragantamiento no lo está. {cite:ibn-hisham-sira p. 133}

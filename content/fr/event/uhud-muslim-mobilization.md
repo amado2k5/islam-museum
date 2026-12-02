@@ -2,18 +2,26 @@
 id: event/uhud-muslim-mobilization
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/uhud-muslim-mobilization.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/event/uhud-muslim-mobilization.md}
 ---
 ## Vue d'ensemble
-[[person/muhammad|le Prophète]] apprit que l'armée de Quraysh se dirigeait vers [[place/medina|Médine]], il tint un conseil militaire, puis prépara son armée à partir pour Uhud. {cite:mubarakpuri-raheeq p.252}
+Lorsque les Quraysh cessèrent de faire face à [[place/medina|Médine]], [[person/muhammad|Muhammad]] dit aux musulmans : « J'ai vu du bien : du bétail être abattu, une encoche dans la lame de mon épée et ma main dans une armure solide, que j'ai interprété comme étant Médine. » {cite:ibn-hisham-sira p. 377}
+Ibn Hisham rapporte de certaines personnes savantes que le bétail était des compagnons à tuer et l'encoche un homme de sa maison à tuer. {cite:ibn-hisham-sira p. 377}
 
-## Le conseil
-Le Prophète estima qu'il devait rester à Médine et combattre les polythéistes dans ses ruelles, et Abd Allah ibn Ubayy approuva son choix. Mais les jeunes Compagnons qui avaient manqué Badr insistèrent pour partir, jusqu'à ce qu'il cède à leur demande. {cite:mubarakpuri-raheeq p.252}
+## L'avis
+Il a dit : « Si vous jugez bon de rester à Médine et de les laisser là où ils se sont arrêtés, ils resteront dans le pire endroit ; s'ils entrent, nous les combattrons là. » {cite:ibn-hisham-sira p. 377}
+Les hommes honorés du martyre à Uhud, et d'autres qui avaient manqué [[place/badr|Badr]], dirent : « Messager de Dieu, sors avec nous, afin qu'ils ne nous considèrent pas comme des lâches et des faibles. » {cite:ibn-hisham-sira p. 378}
+[[person/abdullah-ibn-ubayy|Abdullah ibn Ubayy]] a dit : « Restez à Médine et ne sortez pas vers eux. » {cite:ibn-hisham-sira p. 378}
+Les gens l'ont pressé jusqu'à ce qu'il entre dans sa maison et mette son armure ce vendredi après la prière. {cite:ibn-hisham-sira p. 378}
+Ils le regrettèrent quand il sortit : « Nous avons forcé le Messager de Dieu. » Il dit : « Un prophète qui a revêtu son armure ne la quitte pas avant de combattre. » {cite:ibn-hisham-sira p. 378}
+Il est sorti avec mille de ses compagnons. {cite:ibn-hisham-sira p. 378}
+Il se prépara pour la bataille, porta deux cottes de mailles et remit la bannière à [[person/musab-ibn-umayr|Mus'ab ibn Umayr]]. {cite:ibn-hisham-sira p. 379}
 
-Les données indiquent que [[person/hamza|Hamza]] a insisté pour sortir, et que [[person/sad-ibn-muadh|Sa'd ibn Mu'adh]] a dit au peuple : « Vous avez forcé le Messager de Dieu à sortir, alors renvoyez-lui la question. » {cite:mubarakpuri-raheeq}
+## Ce que l'avis dit et ne dit pas
+Il ne nomme que le Prophète et Abdullah ibn Ubayy comme orateurs. {cite:ibn-hisham-sira p. 377} {cite:ibn-hisham-sira p. 378}
+Ceux qui ont insisté sont des hommes martyrisés à Uhud et des hommes qui ont manqué Badr, aucun nommé. {cite:ibn-hisham-sira p. 378}
+Il ne donne aucun chiffre pour le conseil et aucun moment pour celui-ci ; il dit que l'armement a eu lieu le vendredi après la prière. {cite:ibn-hisham-sira p. 378}
 
-## Les entreprises
-Le Prophète revêtit ses deux cottes de mailles, ceignit son épée et divisa son armée en trois compagnies : la compagnie des Émigrants sous la bannière de [[person/musab-ibn-umayr|Musab ibn Umayr]], la compagnie des Aws sous la bannière d’Usayd ibn Hudayr et la compagnie des Khazraj sous la bannière d’ [[person/hubab-ibn-al-mundhir|al-Hubab ibn al-Mundhir]]. {cite:mubarakpuri-raheeq p.252}
-
-C'était le vendredi 6 Shawwal 3 H selon al-Mubarakfuri. {cite:mubarakpuri-raheeq p.251} L'événement fait partie de [[event/battle-of-uhud|la bataille d'Uhud]].
+## À propos de cet enregistrement
+Cet enregistrement est une paire de doublons avec [[event/uhud-deployment|Déploiement musulman à Uhud et poste des archers]], enregistré pour une fusion ; son résumé ajoute de jeunes Compagnons et trois bannières alors que l'avis mentionne des hommes et une bannière, Mus'ab. {cite:ibn-hisham-sira p. 378}
