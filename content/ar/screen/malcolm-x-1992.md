@@ -1,12 +1,12 @@
 ---
 id: screen/malcolm-x-1992
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/malcolm-x-1992.md}
 ---
-
-## موجز
-«مالكولم إكس» فيلم عن حياة المسلمين المعاصرة صدر سنة 1992 من إنتاج الولايات المتحدة، من إخراج [[person/spike-lee|سبايك لي]]. ومن أبرز ممثليه [[person/denzel-washington|دنزل واشنطن]]، و[[person/angela-bassett|أنجيلا باسيت]]، و[[person/albert-hall|ألبرت هال]]، و[[person/al-freeman-jr|آل فريمان جونيور]]، و[[person/delroy-lindo|ديلروي ليندو]]. فيلم سبايك لي بطولة دنزل واشنطن عن سيرة مالكوم إكس من الجريمة إلى أمة الإسلام إلى الإسلام السني بعد حجه إلى مكة؛ من أشهر السير السينمائية الأمريكية. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"مالكوم إكس" هو فيلم عن الحياة الإسلامية المعاصرة، صدر عام 1992، أنتج في الولايات المتحدة، وأخرجه [[person/spike-lee|سبايك لي]]. من أبرز المؤدين فيها [[person/denzel-washington|دينزل واشنطن]], [[person/angela-bassett|أنجيلا باسيت]], [[person/albert-hall|قاعة ألبرت]], [[person/al-freeman-jr|آل فريمان جونيور]] و [[person/delroy-lindo|ديلروي ليندو]]. فيلم سبايك لي من بطولة دينزل واشنطن عن حياة مالكولم إكس من الجريمة إلى أمة الإسلام إلى الإسلام السني بعد رحلته إلى مكة؛ واحد من أشهر الأفلام السيرة الذاتية الأمريكية. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/malcolm-x|مالكوم إكس]]، و[[practice/hajj|الحج]]. ومن الجوائز والتكريمات المسجلة له: National Board of Review: Top Ten Films. {cite:wikidata}
+يتناول هذا العمل [[person/malcolm-x|مالكوم إكس]] و [[practice/hajj|الحج]]. من بين الجوائز والتكريمات المسجلة له: مجلس المراجعة الوطني: أفضل عشرة أفلام. {cite:wikidata}

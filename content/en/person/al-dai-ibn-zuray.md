@@ -1,13 +1,14 @@
 ---
 id: person/al-dai-ibn-zuray
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/al-dai-ibn-zuray.md}
 ---
 ## Overview
-Al-Da'i ibn Abi al-Sa'ud ibn al-Zurayi ibn al-Abbas ibn al-Mukarram al-Hamdani, the first named man of the Banu al-Zurayi and the first to gather rule after the Banu al-Sulayhi. {cite:tarikh-ibn-khaldun-ibar}
+Al-Da'i ibn Abi al-Sa'ud ibn al-Zurayi ibn al-Abbas ibn al-Mukarram al-Hamdani, the first man appointed by the Banu al-Zurayi and the first to reunite power after the Banu al-Sulayhi. {cite:tarikh-ibn-khaldun-ibar}
 
-## Taking Aden
-He took Aden from the hands of the lord of al-Za'aza'i after great difficulty and costs among the Bedouin. He died seven months after taking it, in 533 AH, and his son al-Aghar succeeded him. {cite:tarikh-ibn-khaldun-ibar}
+## Capture of Aden
+He took Aden from the lord of al-Za'aza'i after great difficulties and expenses among the Bedouins. He died seven months after taking it, in 533 H, and his son al-Aghar succeeded him. {cite:tarikh-ibn-khaldun-ibar}
 
-The museum's data count him as the founder of the [[polity/zurayid-dynasty|Zurayid state]]. The conversion of his death year to 1138 CE is derived.
+Museum data counts him as the founder of the [[polity/zurayid-dynasty|Zurayid State]]. The conversion of his year of death to 1138 AD is derived.

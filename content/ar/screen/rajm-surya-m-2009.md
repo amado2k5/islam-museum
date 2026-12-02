@@ -1,12 +1,12 @@
 ---
 id: screen/rajm-surya-m-2009
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/rajm-surya-m-2009.md}
 ---
-
-## موجز
-«رجم ثريا م» فيلم عن حياة المسلمين المعاصرة صدر سنة 2009 من إنتاج الولايات المتحدة وإيران، من إخراج [[person/cyrus-nowrasteh|سیروس نورسته]]. ومن أبرز ممثليه [[person/shohreh-aghdashloo|شهره اغداشلو]]، و[[person/mozhan-marno|موزان مارني]]، و[[person/jim-caviezel|جيم كافيزل]]، و[[person/parviz-sayyad|None]]، و[[person/vida-ghahremani|None]]. فيلم أمريكي-إيراني عن قصة ثريا منوجهري المتهمة ظلماً بالزنا فرُجمت في قرية إيرانية؛ مبني على كتاب الصحافي فريدون صاحب جام. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"رجم سورايا م." هو فيلم عن الحياة الإسلامية المعاصرة، صدر عام 2009، وأنتج في الولايات المتحدة وإيران، وأخرجه [[person/cyrus-nowrasteh|سايروس نوراسته]]. من أبرز المؤدين فيها [[person/shohreh-aghdashloo|شهرة أغداشلو]], [[person/mozhan-marno|موزهان مارنو]], [[person/jim-caviezel|جيم كافيزل]], [[person/parviz-sayyad|لا شيء]] و [[person/vida-ghahremani|لا شيء]]. فيلم أمريكي-إيراني عن قصة سورايا منوتشهري، التي اتهمت ظلما بالزنا ورجمت في قرية إيرانية، مستندا إلى كتاب للصحفية فريدون صاحبجام. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-ومن الجوائز والتكريمات المسجلة له: Satellite Award for Best Actress – Motion Picture. {cite:wikidata}
+من بين الجوائز والتكريمات المسجلة له: جائزة ساتلايت لأفضل ممثلة – فيلم. {cite:wikidata}

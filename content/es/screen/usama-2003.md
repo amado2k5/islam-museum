@@ -2,11 +2,11 @@
 id: screen/usama-2003
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-20), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-20, source: content/en/screen/usama-2003.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/screen/usama-2003.md}
 ---
 ## Visión general
-«Osama» es una película sobre la vida musulmana contemporánea, estrenada en 2003, producida en Afganistán e Irán y dirigida por [[person/siddiq-barmak|Siddiq Barmak]]. Su protagonista es [[person/marina-golbahari|Marina Golbahari]]. La película afgana de Siddiq Barmak, la primera película afgana tras la era talibán, trata sobre una niña que se disfraza de niño con el nombre de Osama para mantener a su familia bajo el régimen talibán; ganó el Globo de Oro. {cite:wikidata} {cite:imdb}
+"Osama" es una película sobre la vida musulmana contemporánea, estrenada en 2003. Coproducida en Afganistán e Irán, está dirigida por [[person/siddiq-barmak|Siddiq Barmak]]. [[person/marina-golbahari|Marina Golbahari]] interpreta el papel principal. La primera película afgana dirigida por Siddiq Barmak tras la llegada al poder por parte de los talibanes, narra la historia de una joven que se disfraza de niño bajo el nombre de Osama para mantener a su familia. La película ganó el Globo de Oro. {cite:wikidata} {cite:imdb}
 
 ## Contexto y recepción
-La obra figura en el índice de la sala de proyecciones con sus datos y enlaces externos.
+La obra aparece listada en el directorio de la sala de proyección con sus datos y enlaces externos.

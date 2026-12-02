@@ -2,11 +2,11 @@
 id: person/ahmad-ibn-ismail-al-taliqani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ahmad-ibn-ismail-al-taliqani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ahmad-ibn-ismail-al-taliqani.md}
 ---
 ## Genel Bakış
-Ahmed bin İsmail bin Yusuf el-Talqani, Radieddin el-Kazini, Kazvinli bir vaiz ve hadis alimi, doğup {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97} öldü. Bir süre Bağdat'ta yaşadı, Nizamiyye'de eğitim gördü ve Şafii fıhhi imamıydı {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}. Doğumu ve ölümü A'lam 512 Hicri (1118 Mildi) ve 590 Hicri (1194 MİS {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97} yıllarında kaydedilmiştir.
+Ahmed ibn İsmail ibn Yusuf el-Talabani, el-Radieddin el-Kazwini, doğumlu ve ölümüyle Kazvinli bir vaiz ve hadis âlimiydi {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}. Bir süre Bağdat'ta kaldı ve Nizamiyye'de eğitim aldı; burada ya Şafii fıkı alanında okudu {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}. Al-Allam, doğumunu ve ölümünü 512 Hicri (1118 M.S.) ve 590 Hicri (1194 M.S.) yıllarında belirtir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}.
 
 ## Eserleri
-"Al-Tibyan fi Masa'il al-Qur'an" adlı eserin Halluliyyah ve Jahmiyye'ye yanıt olarak ve Chester Beatty'nin 3557 {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97} numarasında el yazması baskısı olan "Ta'rif al-Asab Sawa al-Sabil" adlı eserleri kaleme aldı.
+Huluwiyyah ve Jahmiyyah'a yanıt verdiği "Al-Tibyan fi Masa'il al-Qur'an" adlı eseri ve Chester Beatty ile 3557 numaralı el yazısıyla "Yedinci Bahar'ın En Zor Pınarlarının Tarihi"ni yazdı. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}.

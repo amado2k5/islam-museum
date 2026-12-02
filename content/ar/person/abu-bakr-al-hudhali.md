@@ -1,14 +1,15 @@
 ---
 id: person/abu-bakr-al-hudhali
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-bakr-al-hudhali.md}
 ---
 ## نظرة عامة
-سلمة بن عبد الله، أبو بكر الهذلي، بصري، عالم بأيام العرب وأخبارها وأحد أصحاب الحديث. يذكر الصفدي وفاته سنة تسع وخمسين ومائة للهجرة، أي 775 أو 776 م بحسب التقويم المقرون {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 15 pp. 201–202}.
+سلمة بن عبد الله، أبو بكر الهدالي، كان بصريا، عالما في أيام العرب ورواياتهم، وأحد ناقلي الأحاديث. يذكر الصفادي وفاته عام 159 ه، أي عام 775 أو 776 ميلادي في الجداول المعتادة ⁦(المشتقة)⁩ {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 15 pp. 201–202}.
 
-## سيرته
-لقي الزهري والحسن البصري ومحمد بن سيرين، وكان في صحابة المنصور، وكان أخباريًا علامة {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 15 pp. 201–202}. ويذكر الصفدي أن ياقوتًا أورد اسمه سلمة، وأن الشيخ شمس الدين قال سلمى بن عبد الله بن سلمى {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 15 pp. 201–202}.
+## الحياة
+التقى بالزهري، الحسن البصري، ومحمد بن سيرين، وكان برفقة الخليفة المنصور، وكان ناقلا متعلما للتقارير التاريخية ⁦(الأخبري)⁩ {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 15 pp. 201–202}. يضيف الصفادي أن يعقوب أعطاه اسم سلامة، بينما أطلق عليه الشيخ شمس الدين اسم سلمى بن عبد الله بن سلمى {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 15 pp. 201–202}.
 
-## أقوال العلماء فيه
-ينقل الصفدي أن يحيى القطان لم يرضه، وأن ابن معين قال فيه إنه ليس بشيء، وأن أحمد ضعفه، وأن البخاري قال ليس بالحافظ، وأن ابن ماجة روى له {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 15 pp. 201–202}.
+## الأحكام عليه
+يروي الصفادي أن يحيى القطان لم يكن راضيا عنه، وأن ابن معين قال إنه لا يستحق، وأن أحمد وصفه بالضعيف، وأن البخاري قال إنه غير متذكر موثوق، وأن ابن ماجاح نقل منه {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 15 pp. 201–202}.

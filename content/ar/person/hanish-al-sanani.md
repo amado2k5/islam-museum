@@ -1,16 +1,18 @@
 ---
 id: person/hanish-al-sanani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hanish-al-sanani.md}
 ---
-## موجز
-حنش بن عبد الله الصنعاني، تابعي كان مع علي بالكوفة، ثم قدم مصر بعد مقتله فعُدّ في المصريين، كما يذكر المقري في «نفح الطيب» {cite:nafh-tib-maqqari p.314}.
+
+## نظرة عامة
+جاء حناش بن عبد الله السنعاني، خليفته الذي كان مع علي في الكوفة، إلى مصر بعد مقتل علي واعتبر من المصريين كما ذكر المقري في "نفح الطيب". {cite:nafh-tib-maqqari p.314}.
 
 ## مواقفه
-كان ممن قام مع ابن الزبير على عبد الملك بن مروان، فعفا عنه عبد الملك {cite:nafh-tib-maqqari p.314}.
+كان من بين الذين ثاروا مع ابن الزبير ضد عبد الملك بن مروان، وعفا عنه عبد المالك. {cite:nafh-tib-maqqari p.314}.
 
 ## الأندلس
-قيل إنه ثالث التابعين الذين دخلوا الأندلس. ويزعم أهل سرقسطة أنه مات عندهم ولم يرجع إلى المشرق، وقبره عندهم مشهور يتبركون به {cite:nafh-tib-maqqari p.314}.
+يقال إنه كان ثالث الخلفاء الذين دخلوا الأندلس. يدعي أهل سرقسطة أنه توفي بينهم ولم يعد إلى الشرق، وقبره هناك معروف جيدا ويطلب البركة. {cite:nafh-tib-maqqari p.314}.
 
-هذه أخبار منقولة بصيغة «قيل» و«يزعم»، وتحتاج إلى مصدر إضافي.
+تقدم هذه التقارير بصيغة "يقال ذلك" و"يدعين"، وتحتاج إلى مصدر إضافي.

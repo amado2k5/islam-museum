@@ -1,13 +1,14 @@
 ---
 id: person/elena-nikolova
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/elena-nikolova.md}
 ---
-# إيلينا نيكولوفا
+# إلينا نيكولوفا
 
-## نبذة
-إيلينا نيكولوفا مؤسِّسة مدونة «مسلمة تسافر» (MuslimTravelGirl.com) ومنشئتها، وهي مدونة للسفر الحلال. يصفها ملفها في موقع ترافل ماسيف بأنها أول امرأة تحصل على اعتماد المُسوِّق الإسلامي المعتمد في المملكة المتحدة، ويذكر أنها نشأت في كورفو حيث أدارت أسرتها فندقًا. {cite:travelmassive-elena-nikolova}
+## موجز
+إيلينا نيكولوفا هي مؤسسة ومؤسسة مدونة MuslimTravelGirl.com، وهي مدونة للسفر الحلال. تصفها ملفها في Travel Massive بأنها أول امرأة تصبح مسوقة إسلامية معتمدة في المملكة المتحدة، وتشير إلى أنها نشأت في كورفو، حيث كانت عائلتها تدير فندقا. {cite:travelmassive-elena-nikolova}
 
-## مدونة مسلمة تسافر
-تعرّف إيلينا بنفسها في موقعها مدوِّنة سفر حائزة جوائز تساعد المسلمين منذ 2012 على التخطيط لعطلات حلال ورحلات عمرة ذاتية التخطيط بتكلفة أقل. وتكتب أيضًا مقالات سفر شهرية لمجلات نمط الحياة الإسلامية وتتحدث في مؤتمرات السفر الحلال. {cite:muslimtravelgirl-website} {cite:travelmassive-elena-nikolova}
+## فتاة مسافرة مسلمة
+على موقعها الإلكتروني تقدم نفسها كمدونة سفر حائزة على جوائز ساعدت المسلمين منذ 2012 على تخطيط عطلات حلال ورحلات عمرة بنفسك بتكلفة أقل. كما تكتب مقالات سفر شهرية لمجلات نمط الحياة الإسلامي وتتحدث في مؤتمرات السفر الحلال. {cite:muslimtravelgirl-website} {cite:travelmassive-elena-nikolova}

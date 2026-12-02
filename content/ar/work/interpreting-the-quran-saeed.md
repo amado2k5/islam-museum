@@ -1,15 +1,15 @@
 ---
 id: work/interpreting-the-quran-saeed
 lang: ar
-source_lang: ar
-translators: []
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1b", source: "Catalogue, digital-library and scanned-book records listed in sources, read 18 and 24 November 2026" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/interpreting-the-quran-saeed.md}
 ---
 ## موجز
 
-«تفسير القرآن: نحو مقاربة معاصرة» كتاب بالإنجليزية لعبد الله سعيد، نشرته دار روتليدج في نيويورك، ويؤرخه سجل الفهرسة بسنة 2005. {cite:openlibrary-interpreting-the-quran-saeed} ويذكر السجل أنه يضم إحالات مرجعية وكشافًا. {cite:openlibrary-interpreting-the-quran-saeed}
+*تفسير القرآن: نحو نهج معاصر* هو كتاب من تأليف عبد الله سعيد، نشرته دار روتليدج في نيويورك؛ سجل الكتالوج يؤرخ ذلك إلى عام 2005. {cite:openlibrary-interpreting-the-quran-saeed} يشير السجل إلى أنه يتضمن مراجع ببليوغرافية وفهرس. {cite:openlibrary-interpreting-the-quran-saeed}
 
 ## النشر والطبعات
 
-تبدأ فصوله بسياق الجدل حول التفسير، والصلة بين الوحي والتفسير، ثم التفسير القائم على الأثر والنصية، والتفسير القائم على العقل. {cite:openlibrary-interpreting-the-quran-saeed} ثم تتناول المرونة في قراءة النص، والنسخ وإعادة التفسير، والمعنى بوصفه تقريبًا، وتعقّد المعنى، والسياق الاجتماعي التاريخي. {cite:openlibrary-interpreting-the-quran-saeed} ويختم بالنصوص الأخلاقية التشريعية وسلّم القيم. {cite:openlibrary-interpreting-the-quran-saeed}
+تبدأ فصوله بسياق النقاش حول التفسير والوحي والتفسير، ثم تتحول إلى التفسير القائم على التقليد والنصوص والتفسير القائم على العقل. {cite:openlibrary-interpreting-the-quran-saeed} تتناول الفصول اللاحقة المرونة في قراءة النص، والإلغاء وإعادة التفسير، والمعنى كتقريب، وتعقيد المعنى والسياق الاجتماعي التاريخي. {cite:openlibrary-interpreting-the-quran-saeed} تختتم بنصوص أخلاقية قانونية وتسلسلا هرميا للقيم. {cite:openlibrary-interpreting-the-quran-saeed}

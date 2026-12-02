@@ -1,15 +1,15 @@
 ---
 id: person/burtuqiz-yusuf-ibn-muhammad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/burtuqiz-yusuf-ibn-muhammad.md}
 ---
-
-## موجز
-برتقيز، واسمه يوسف بن محمد بن سليمان بن عبد الله، وكنيته أبو المحاسن ونسبته الزغواني، فقيه حنفي من زغوان في تونس. تذكر الموسوعة أنه عالم بأصول الفقه، وله عناية بالتقييد، ونظم شعراً. {cite:mawsuat-a3lam-ulama-adaba p.289}
+## نظرة عامة
+برطقيز، المسمى يوسف بن محمد بن سليمان بن عبد الله، كونيا أبو المحاسين، ونسبعة الزغواني، فقيه حنفي من زغوان في تونس. تذكر الموسوعة أنه كان عالما في مبادئ الفقه، يهتم بقيود الكتابة، ويؤلف أبيا. {cite:mawsuat-a3lam-ulama-adaba p.289}
 
 ## الحياة
-وُلد نحو سنة 1092هـ ⁦(1681م)⁩، وتوفي سنة 1148هـ ⁦(1735م)⁩، وفق الموسوعة. {cite:mawsuat-a3lam-ulama-adaba p.289}
+وفقا للموسوعة، ولد حوالي عام 1092 ه ⁦(1681 ميلادي)⁩ وتوفي في 1148 ه ⁦(1735 ميلادي)⁩. {cite:mawsuat-a3lam-ulama-adaba p.289}
 
-## ملاحظة
-لا تتوفر في بيانات الصفحة تفاصيل عن شيوخه وتلاميذه ومؤلفاته؛ يحتاج إلى مصدر إضافي.
+## ملاحظات
+- لا تقدم الصفحة أي تفاصيل عن معلميه أو طلابه أو أعماله، مما يتطلب مصدرا إضافيا.

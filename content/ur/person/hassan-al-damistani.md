@@ -2,10 +2,11 @@
 id: person/hassan-al-damistani
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/hassan-al-damistani.md}
 ---
 ## جائزہ
-حسن بن محمد بن علی بن خلف دمستانی امامی فاضل تھے، یعنی امامیہ کے علما میں سے۔ وہ بحرین کے ایک گاؤں دمستان کے رہنے والے تھے، وہاں سے قطیف منتقل ہوئے اور وہیں فوت ہوئے۔ مطبوعہ متن ان کی وفات 1181ھ بمطابق 1767ء بتاتا ہے اور سالِ پیدائش نہیں بتاتا {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}۔
+حسن ابن محمد بن علی ابن خلف الدمستانی ایک امامی عالم تھے، یعنی امامیہ کے علماء میں سے ایک۔ وہ دمستان، بحرین کے گاؤں میں سے ایک سے آئے تھے اور وہاں سے قطیف منتقل ہوئے، جہاں ان کا انتقال ہوا۔ مطبوعہ متن میں ان کی وفات 1181 ہجری / 1767 عیسوی میں ذکر ہے، لیکن سال پیدائش کا ذکر نہیں کیا گیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}.
 
 ## کتابیں
-زرکلی ان کی کتابوں میں «التہذیب» کے رجال کی توضیح میں «انتخاب الجید من تنبیہات السید» مخطوط، اور بغداد میں موجود «دیوان شعر» مخطوط کا ذکر کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}۔ الاعلام میں یہ مدخل مختصر ہے اور اس سے زیادہ کچھ نہیں بتاتا۔
+الزرکلی نے اسے ایک مسودے میں "سید کی تعریف سے نیکی کا انتخاب" کہا، جب انہوں نے بغداد کے مسودے میں "التحدیب" اور "شیر کا دیوان" کے راویوں کی وضاحت کی ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}. ٹیگ میں اندراج مختصر ہے اور اس سے زیادہ کچھ نہیں کہتا۔

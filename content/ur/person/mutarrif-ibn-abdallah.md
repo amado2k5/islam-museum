@@ -2,10 +2,12 @@
 id: person/mutarrif-ibn-abdallah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mutarrif-ibn-abdallah.md}
 ---
-## خلاصہ
-مطرف بن عبد اللہ، جنہوں نے عمر بن عبد العزیز کے نام ایک وعظ آمیز خط لکھا، جو مسعودی نے نقل کیا ہے۔ اس کے علاوہ ڈیٹا میں ان کے بارے میں کچھ درج نہیں؛ اس کے لیے مزید ماخذ درکار ہے۔ {cite:muruj-al-dhahab p.175}
 
-## ان کا خط
-انہوں نے خلیفہ کو لکھا کہ دنیا سزا کا گھر ہے، جس میں وہ لوگ مال جمع کرتے ہیں جو عقل نہیں رکھتے، اور جس سے وہ لوگ دھوکا کھاتے ہیں جن کے پاس علم نہیں۔ انہوں نے نصیحت کی کہ اس میں اس شخص کی طرح رہو جو اپنا زخم دوا سے ٹھیک کرتا ہے، اور بیماری کے انجام کے ڈر سے دوا کی سختی پر صبر کرتا ہے۔ {cite:muruj-al-dhahab p.175}
+## جائزہ
+مطاری بن عبداللہ، جو ایک سیکرٹری تھے، نے عمر بن عبدالعزیز کو ایک خطبہ نما خط لکھا، جس کا ذکر المسعودی میں ہوا۔ یہ اعداد و شمار ان کے بارے میں مزید کچھ فراہم نہیں کرتے؛ ایک دوسرا ذریعہ درکار ہے۔ {cite:muruj-al-dhahab p.175}
+
+## ان کا مشن
+انہوں نے خلیفہ کو لکھا کہ یہ دنیا سزا کا گھر ہے، جہاں بے وجہ لوگ دولت جمع کرتے ہیں اور ان لوگوں کو دھوکہ دیتے ہیں جو نہیں جانتے۔ انہوں نے انہیں نصیحت کی کہ وہ ایسے ہوں جو زخم کو شفا دیتا ہے اور بیماری کے نتائج کے خوف سے سختی برداشت کرتا ہے۔ {cite:muruj-al-dhahab p.175}

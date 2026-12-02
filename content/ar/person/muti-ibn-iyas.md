@@ -1,17 +1,18 @@
 ---
 id: person/muti-ibn-iyas
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muti-ibn-iyas.md}
 ---
 
-## موجز
-مطيع بن إياس شاعر من موالي الفرس في العصر العباسي الأول. يذكر أحمد أمين أنه ممن رُمي بالزندقة. {cite:duha-islam p.139}
+## نظرة عامة
+مطيع بن عياس، شاعر من الفروع في أوائل الفترة العباسية. يقول أحمد أمين إنه كان من بين المتهمين بالهرطقة. {cite:duha-islam p.139}
 
-## الاتهام بالزندقة
-ينقل أحمد أمين أنه كان من مؤيدي المذهبين المانوي والديصاني، وأنه اشتهر بالزندقة مع الحمادين الثلاثة وبشار بن برد وابن المقفع وابن أبي العوجاء وصالح بن عبد القدوس. {cite:duha-islam p.139} {cite:duha-islam p.149}
+## اتهام الهرطقة
+يروي أحمد أمين أنه دعم العقائد المانوية والديسانية، وأنه اشتهر بالهرطقة مع الحمادين الثلاثة: بشار بن برد، ابن المكافع، ابن أبي العوجة وصالح بن عبد القدوس. {cite:duha-islam p.139} {cite:duha-islam p.149}
 
-هذا حكم المصدر وليس حكم المتحف.
+هذا حكم المصدر، وليس حكم المتحف.
 
-## نادرة
-يروي أحمد أمين أن الشعراء مدحوا المهدي، فلما فرغ مطيع بدأ حديثاً بإسناد مرسل عن النبي في المهدي. {cite:duha-islam p.304}
+## حكاية شخصية
+يروي أحمد أمين أن الشعراء مدحوا المهدي، وعندما انتهى مطي، بدأ خطابا بسلسلة متواصلة من نقل النبي عن المهدي. {cite:duha-islam p.304}

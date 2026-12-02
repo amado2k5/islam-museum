@@ -1,12 +1,14 @@
 ---
 id: person/yunus-al-mukhariqi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yunus-al-mukhariqi.md}
 ---
-## موجز
-يونس بن يوسف بن مساعد الشيباني ثم المخارقي، شيخ الفقراء اليونسية المنسوبين إليه. ذكر ابن خلكان أنه كان رجلاً صالحاً. وحين سأل أصحابه عن شيخه قالوا إنه لم يكن له شيخ، وإنه كان «مجذوباً»، أي جُذب إلى طريق الخير. وينقلون له كرامات. {cite:wafayat-ayan p.256-257}
+## نظرة عامة
+يونس بن يوسف بن موسى الشيباني المخاريقي، شيخ الدراويش اليونسي المنسوب إليه. يذكر ابن خلكان أنه كان رجلا صالحا. عندما سئل رفاقه عن شيخهم، قالوا إنه ليس لديه شيخ خاص به، وأنه "منجذب واحد" ⁦(مجدوب)⁩، أي منجذب إلى طريق الخير. يرويونه العجائب {cite:wafayat-ayan p.256-257}.
 
-توفي في قريته القنية من أعمال دارا سنة 619هـ وقد ناهز التسعين، وقبره فيها مشهور. وذكر المقريزي سنة 719هـ، ويرى النص أنها سبق قلم. {cite:wafayat-ayan p.256-257}
+## الوفاة
+توفي في قريته القنية، إحدى أحياء درا، في عام 619 ه، وكان قد بلغ التسعين تقريبا من عمره، وقبره هناك معروف جيدا. يذكر المقريزي عام 719 ه، ويعتبر النص ذلك زلة قلم {cite:wafayat-ayan p.256-257}.
 
-والمذكور في البيانات أنه مؤسس [[group/yunusiyya|اليونسية]]. {cite:wafayat-ayan}
+وفقا للبيانات، هو مؤسس [[group/yunusiyya|اليونسية]] {cite:wafayat-ayan}.

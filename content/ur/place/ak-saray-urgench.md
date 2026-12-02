@@ -1,11 +1,12 @@
 ---
 id: place/ak-saray-urgench
 lang: ur
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/ak-saray-urgench.md}
 ---
-## موجز
-آق سرائے، یعنی «سفید محل»، خوارزم میں جرجانج ⁦(اورگنج)⁩ کے قریب ایک محل تھا، جو اب بھی «شیبانیات» میں مذکور ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
+## خلاصہ
+اکسرے، جس کا مطلب ہے "سفید محل"، خوارزم میں گرجنگ ⁦(ارزنگ)⁩ کے قریب ایک محل ہے، اور آج بھی "شیبانیہ" میں ذکر ہوتا ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
 
 ## انسائیکلوپیڈیا آف اسلام کا بیان
-انسائیکلوپیڈیا آف اسلام ⁦(ایڈیشن دوم)⁩ کی غیر موقع مادّہ «آق سرائے» جرجانج کے قریب ایک محل بیان کرتی ہے، جسے اب اورگنج کہا جاتا ہے، اور جو «شیبانیات» میں مذکور ہے، یعنی شیبانیوں کے بارے میں ترکی زبان کا بیان۔ شہر سبز میں تیمور کے لیے اسی نام سے بنائے گئے محل کے لیے مادّہ «کاش» کی طرف رجوع کرنے کو کہا گیا ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
+اسلامی انسائیکلوپیڈیا ⁦(دوسرا ایڈیشن)⁩ میں "اک سرے" کا اندراج، جو غیر معلوم ہے، گرجان کے قریب ایک محل کا ذکر کرتا ہے، جو اب ارگنگ کہلاتا ہے، اور یہ ترکی زبان میں شیبانی کے بارے میں لکھی گئی "شیبانیہ" میں بھی ذکر ہے۔ یہ اندراج بانی تیمور کے محل سے متعلق داخلی دروازے "کاش" کی طرف اشارہ کرتا ہے جو سبز مہینے میں اسی نام کے ساتھ واقع ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}

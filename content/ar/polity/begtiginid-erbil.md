@@ -1,13 +1,14 @@
 ---
 id: polity/begtiginid-erbil
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/begtiginid-erbil.md}
 ---
-## موجز
-أتابكية أربل البجتجنية، تنسب إلى بكتكين، وهو مملوك من الجيش السلجوقي ولي أربل. دامت في الجزيرة إلى أن دخلت في طاعة بني أيوب ثم المغول، بحسب حسن إبراهيم حسن. {cite:tarikh-islam-hasan-ibrahim}
+## نظرة عامة
+أتابيت البغتجينيين في أربيل، سمي على اسم بكتكين، وهو مملوكي من جيش السلاجقة أصبح حاكما لأربيل. استمر في الجزيرة حتى وقع تحت حكم الأيوبيين ثم المغول، وفقا لحسن إبراهيم حسن. {cite:tarikh-islam-hasan-ibrahim}
 
-## أشهر أمرائها
-أشهرهم زين الدين علي كوجك بن بكتكين، نائب الموصل. ثم ابنه المظفر كوكبوري بن زين الدين، صاحب أربل وحران. مال كوكبوري إلى صلاح الدين الأيوبي وصار من كبار أمرائه. {cite:tarikh-islam-hasan-ibrahim}
+## أبرز حكامها
+وكان أبرزهم زين الدين علي كوجوك بن بكتكين، حاكم الموصل. ثم ابنه المظفر كوكبوري بن زين الدين، سيد أربيل وحران. ميل كوكبوري إلى صلاح الدين الأيوبي وأصبح أحد أمراءه الكبار. {cite:tarikh-islam-hasan-ibrahim}
 
-يحتاج إلى مصدر إضافي: التواريخ الدقيقة لقيام الأتابكية ونهايتها غير مسجلة في بيانات الكيان.
+هناك حاجة إلى مصدر ثان: التواريخ الدقيقة لتأسيس ونهاية البوابة غير مسجلة في بيانات الكيان.

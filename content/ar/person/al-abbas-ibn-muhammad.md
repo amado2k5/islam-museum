@@ -2,13 +2,14 @@
 id: person/al-abbas-ibn-muhammad
 lang: ar
 source_lang: en
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), translation from English"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-abbas-ibn-muhammad.md}
 ---
-## موجز
-العباس بن محمد بن علي بن عبد الله، أخو الخليفتين العباسيين الأولين أبي العباس السفاح وأبي جعفر المنصور، وعم مؤسسي الدولة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 31}
+## نظرة عامة
+كان العباس بن محمد بن علي بن عبد الله أخا للخلفاء العباسيين الأوائل، أبو العباس الصفاء وأبو جعفر المنصور، وعم مؤسسي السلالة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 31}
 
-## المسيرة
-ساعد في استرداد ملطية سنة 139هـ / 756م. وبعد ثلاث سنوات ولاّه المنصور الجزيرة وثغورها المتاخمة. عُزل سنة 155هـ / 772م، لكن اسمه يتردد في السنين التالية، وإن كان دوره السياسي قليلاً. وتميز كثيراً في الحروب مع البيزنطيين. وفي سنة 159هـ / 775–776م وضعه المهدي على رأس الجند الذين جُمعوا لحملة على آسيا الصغرى، فأدى المهمة بنجاح كبير. {cite:encyclopaedia-of-islam-2 vol. 1 p. 31}
+## المسيرة المهنية
+ساعد في استعادة ملاطية في 139/756. بعد ثلاث سنوات عينه المنصور حاكما للجزيرة والمنطقة الحدودية المجاورة. تمت إقالته في 155/772، لكن اسمه ظل يظهر في السنوات التالية، رغم أنه لم يلعب دورا سياسيا كبيرا. برز كثيرا في الحروب ضد البيزنطيين. في 159/775–6 وضعه المهدي على رأس القوات التي تم تجنيدها لحملة إلى آسيا الصغرى، ونفذ تلك المهمة بنجاح كبير. {cite:encyclopaedia-of-islam-2 vol. 1 p. 31}
 
-## وفاته
-توفي سنة 186هـ / 802م. {cite:encyclopaedia-of-islam-2 vol. 1 p. 31}
+## الوفاة
+توفي في عام 186/802. {cite:encyclopaedia-of-islam-2 vol. 1 p. 31}

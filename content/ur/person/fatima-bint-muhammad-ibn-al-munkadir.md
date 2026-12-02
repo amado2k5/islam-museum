@@ -2,11 +2,12 @@
 id: person/fatima-bint-muhammad-ibn-al-munkadir
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/fatima-bint-muhammad-ibn-al-munkadir.md}
 ---
 ## خلاصہ
-فاطمہ بنت محمد بن المنکدر [[place/medina|مدینہ]] کی عابدہ اور تابعی [[person/muhammad-ibn-al-munkadir|محمد بن المنکدر]] کی بیٹی تھیں، جنہیں [[person/ibn-al-jawzi|ابن الجوزی]] نے [[work/sifat-al-safwa|صفۃ الصفوہ]] میں مدینہ کی معروف عابدات میں دوسرے نمبر پر ذکر کیا ہے۔ {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+فاطمہ بنت محمد ابن المنقادر ایک مذہبی خاتون تھیں [[place/medina|شہر]]، خلیفہ کی بیٹی [[person/muhammad-ibn-al-munkadir|محمد بن المنقادر]] کون ہے [[person/ibn-al-jawzi|ابن الجوزی]] شہر کی معروف مذہبی خواتین میں دوسرے نمبر پر ہے۔ [[work/sifat-al-safwa|اشرافیہ کی خصوصیات]]. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
 
-## صفۃ الصفوہ میں
-وہ ابراہیم بن مسلم قرشی سے روایت کرتے ہیں کہ وہ دن روزے میں گزارتیں، اور جب رات چھا جاتی تو غمگین آواز میں پکارتیں: رات ٹھہر گئی، اندھیرا گھل مل گیا، ہر محبوب اپنے محبوب کے پاس چلا گیا — اور تنہائی میں اللہ سے دعا کرتیں کہ انہیں آگ سے آزاد کر دے۔ {cite:sifat-al-safwa-tartusi-2012 p.370-371}
-محقق بتاتے ہیں کہ بیہقی نے «شعب الایمان» میں ان کا ذکر کیا ہے۔ {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+## صفوی کی وضاحت میں
+ابراہیم بن مسلم القرشی سے ذکر آتا ہے کہ وہ اپنے دن روزہ رکھتی تھیں، اور جب رات ہوئی تو اداس آواز میں پکارتیں: رات پرسکون ہو گئی ہے، اندھیرا مل گیا ہے، اور ہر عاشق اپنے محبوب کے پاس گیا ہے—اپنی تنہائی میں خدا سے دعا کی کہ وہ اسے آگ سے آزاد کرے۔ {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+مدیر نے نوٹ کیا کہ البیحقی نے اس کا ذکر *شعب الایمان* میں کیا۔ {cite:sifat-al-safwa-tartusi-2012 p.370-371}

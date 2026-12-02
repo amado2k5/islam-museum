@@ -1,19 +1,20 @@
 ---
 id: work/al-rahbiyya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/work/al-rahbiyya.md}
 ---
 
 ## موجز
-الرحبية في علم الفرائض نظم أبي بكر الرحبي عبد الرحمن بن محمد الشافعي ⁦(ت. بعد 571هـ)⁩ في نحو مائتين وخمسة عشر بيتاً على بحر البسيط؛ أشهر متون الفرائض وعليها كثرة الشروح {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+الرحبية في علم الفراعت: ألف أبو بكر الرحبي أعمالا تتكون من حوالي مئتين وخمسة عشر بيتا بأسلوب بسيط؛ هذه هي أشهر النصوص التراثية التي تحتوي على العديد من الشروحات {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
 ## المؤلف
-المؤلف: الرحبي شافعي المذهب من أهل الشام.
+المؤلف: الرحبي الشافعي هي مدرسة شافعية من شعب بلاد الشام.
 
-## الشروح والدرس
-عليها شرح القرافي وشرح الشنقيطي وشرح ابن حجر? لا — عليها شروح الشافعية المتأخرين وهي عمدة درس الفرائض {cite:al-mutun-al-ilmiyya-azhar}.
+## الشروحات والدرس
+ويشمل التفسيرات للكرافي، والشنقيتي، وابن حجر. لا — يشمل التفهيد الشافعي اللاحق وهو المصدر الرئيسي لدرس الميراث {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## للزوار الصغار
-الرحبية قصيدة تحفظ أحكام المواريث على طريقة المدرسة الشافعية.
+الرحبية هي قصيدة تحافظ على أحكام الميراث بأسلوب المدرسة الشافعية.
 

@@ -2,10 +2,11 @@
 id: screen/mat-kilau-2022
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/mat-kilau-2022.md}
 ---
-## خلاصہ
-«مات کیلاؤ» ایک تاریخی ڈرامائی فلم ہے جو 2022ء میں ملائیشیا میں بنی، جسے [[person/syamsul-yusof|شمسول یوسف]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/adi-putra|None]]، [[person/beto-kusyairy|None]]، [[person/fattah-amin|None]]، [[person/yayan-ruhian|یایان روحیان]] اور [[person/wan-hanafi-su|None]] شامل ہیں۔ ایک ملائیشیائی رزمیہ فلم جو جنگجو مات کیلاؤ اور انیسویں صدی کے آخری عشرے میں پاہنگ میں برطانوی استعمار کے خلاف ان کی بغاوت کے بارے میں ہے؛ ملک کی تاریخ میں سب سے زیادہ کمائی کرنے والی ملائیشیائی فلموں میں سے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"میٹ کیلو" ایک تاریخی ڈرامہ فلم ہے جو 2022 میں ریلیز ہوئی، ملائیشیا میں تیار اور ہدایت کاری کی گئی [[person/syamsul-yusof|سیامسول یوسف]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/adi-putra|کچھ نہیں]], [[person/beto-kusyairy|کچھ نہیں]], [[person/fattah-amin|کچھ نہیں]], [[person/yayan-ruhian|یایان روہیان]] و [[person/wan-hanafi-su|کچھ نہیں]]. ایک مہاکاوی ملائیشین فلم جو جنگجو میٹ کیلاو اور 1890 کی دہائی میں پاہانگ میں برطانوی نوآبادیات کے خلاف اس کے انقلاب کے بارے میں ہے؛ ملک کی تاریخ کی سب سے زیادہ کمائی کرنے والی ملائیشین فلم۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+کام پروجیکشن روم انڈیکس میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہوتا ہے۔

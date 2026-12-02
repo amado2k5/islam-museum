@@ -2,11 +2,14 @@
 id: person/salim-ali
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/salim-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/salim-ali.md}
 ---
+
+# Salem Ali
+
 ## Resumen
+Salim Muizuddin Abdul Ali (12 de noviembre de 1896 – 20 de junio de 1987) fue un ornitólogo y naturalista indio, apodado el 'Hombre Pájaro de la India'. Fue el primer indio en realizar estudios sistemáticos de aves por toda la India. Sus libros sobre ornitología popularizaron esta ciencia en todo el país. {cite:wikipedia-salim-ali-en} Nació en Bombay en una familia Sulaymaniyah en Buhari, siendo el noveno y menor hijo de Muiz al-Din Abdul Ali; quedó huérfano a una edad temprana y fue criado por su tío Amir al-Din Taybji, y el ave de garganta amarilla fue cazada de niño y presentada a W. S. Millard de la Sociedad de Historia Natural de Bombay como un punto de inflexión en su vida hacia el estudio serio de las aves. {cite:wikipedia-salim-ali-en} No hay ningún artículo sobre ello en la Wikipedia árabe; este texto se basa en los artículos en inglés y urdu y en Wikidata.
 
-Sálim Moizuddin Abdul Ali (12 de noviembre de 1896 – 20 de junio de 1987) fue un ornitólogo y naturalista indio, conocido como el Hombre Pájaro de la India. Fue el primer indio en realizar estudios sistemáticos de aves por toda la India, y sus libros de aves popularizaron la ornitología en el país. {cite:wikipedia-salim-ali-en} Nació en Bombay en una familia Sulaimani Bohra, siendo el noveno y más joven hijo de Moizuddin Abdul Ali; huérfano joven, fue criado por su tío materno Amiruddin Tyabji, y un gorrión de garganta amarilla al que había abatido de niño — identificado por W. S. Millard de la Sociedad de Historia Natural de Bombay — lo orientó hacia el estudio serio de las aves. {cite:wikipedia-salim-ali-en}
-
-Después de 1947, Ali se convirtió en la figura clave detrás de la Sociedad de Historia Natural de Bombay, utilizando su influencia para conseguir el apoyo gubernamental, establecer el santuario de aves de Bharatpur (actual Parque Nacional Keoladeo) y evitar la destrucción del Valle Silencioso en Kerala. {cite:wikipedia-salim-ali-en} Su Libro de las Aves Indias apareció en 1941, y junto con Sidney Dillon Ripley escribió el Manual de diez volúmenes de las aves de la India y Pakistán; su autobiografía, La caída de un gorrión, fue publicada en 1985. {cite:wikipedia-salim-ali-en} {cite:wikipedia-salim-ali-ur} Recibió el Padma Bhushan en 1958 y el Padma Vibhushan en 1976, y falleció en Bombay el 20 de junio de 1987. {cite:wikipedia-salim-ali-en} {cite:wikidata-salim-ali}
+## Sus obras y honores
+Después de 1947, Salem Ali se convirtió en la figura central detrás de la Sociedad de Historia Natural de Bombay, utilizando su influencia para reunir el apoyo gubernamental para ella, establecer el Santuario de Aves de Bharatpur (hoy Parque Nacional Kilaudeo) y evitar la destrucción del Valle del Silencio en Kerala. {cite:wikipedia-salim-ali-en} Su libro 'The Birds of India' se publicó en 1941, y Sidney Dillon Ripley coescribió la obra de diez partes 'Birds of India and Pakistan's Guide'. Su autobiografía 'The Fall of the Bird' apareció en 1985. {cite:wikipedia-salim-ali-en} {cite:wikipedia-salim-ali-ur} Recibió el Padma Bhushan en 1958 y el Padma Bhushan en 1976, y falleció en Bombay el 20 de junio de 1987. {cite:wikipedia-salim-ali-en} {cite:wikidata-salim-ali}

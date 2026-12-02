@@ -2,13 +2,14 @@
 id: person/abu-zurah-al-dimashqi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-zurah-al-dimashqi.md}
 ---
 ## جائزہ
-عبدالرحمن بن عمرو بن عبداللہ بن صفوان النصری، ابو زرعہ الدمشقی، زرکلی کے الفاظ میں اپنے زمانے میں حدیث اور رجالِ حدیث کے ائمہ میں سے تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}۔ زرکلی کے مطابق ان کی وفات 280 ہجری مطابق 893 عیسوی ہے اور سالِ ولادت مذکور نہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}۔
+عبدالرحمن بن عمرو بن عبداللہ بن صفوان النصری، ابو زوراء الدمشقی، الزرکلی کے مطابق، حدیث اور اس کی روایات کی سمجھ میں اپنے دور کے سب سے نمایاں مرجاعات میں سے ایک تھے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}. الزرکلی نے ان کی وفات 280 ہجری 893 عیسوی میں درج کی، بغیر پیدائش کا سال ذکر کیے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.
 
-## سوانح
-وہ دمشق کے باشندے تھے اور وہیں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}۔
+## زندگی
+وہ دمشق سے تھے اور وہیں وفات پا گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.
 
 ## تصانیف
-انہوں نے تاریخ اور علل الرجال پر ایک کتاب لکھی، جس کا پہلا حصہ استنبول کے فاتح کتب خانے میں نمبر 4250 پر مخطوط ہے اور میمنی نے اس کے بارے میں لکھا کہ وہ اشاعت کے لائق ہے؛ حدیث اور فقہ میں ان کے کئی اجزا پر مشتمل مسائل بھی ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}۔
+انہوں نے تاریخ اور راویوں کی خامیوں پر ایک کتاب لکھی؛ پہلا حصہ آج بھی استنبول کے فاتح مجموعے میں شمارہ 4250 میں محفوظ ہے، اور المائیمانی نے اس کے بارے میں لکھا کہ یہ اشاعت کے لیے موزوں ہے؛ انہوں نے حدیث اور فقہ کے بارے میں کئی جلدوں میں سوالات بھی چھوڑے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.

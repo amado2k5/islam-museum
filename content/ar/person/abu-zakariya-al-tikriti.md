@@ -1,14 +1,15 @@
 ---
 id: person/abu-zakariya-al-tikriti
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-zakariya-al-tikriti.md}
 ---
 ## نظرة عامة
-يحيى بن القاسم بن مفرج بن درع، أبو زكريا الثعلبي، ويضع الزركلي بعدها علامة استفهام مع احتمال التغلبي، التكريتي. يصفه الزركلي بأنه فاضل أديب من فقهاء الشافعية {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 162}. يذكر الزركلي ولادته سنة 531 هـ الموافقة 1136 م ووفاته سنة 616 هـ الموافقة 1219 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 162}.
+يحيى بن القاسم بن مفرج بن دار، أبو زكريا الثلبي، وأضاف الزركلي سؤالا عن التغلبي، التكريتي. يصفه الزركلي بأنه رجل متعلم وكاتب، أحد فقهاء الشافعيين {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 162}. يعلن ولادته في عام 531 ه، 1136 م، ووفاته في 616 ه، 1219 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 162}.
 
-## سيرته
-ولد بتكريت وولي قضاءها، ثم انتقل إلى بغداد سنة 607 هـ فولي تدريس المدرسة النظامية، وتوفي ببغداد {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 162-163}.
+## حياته
+ولد في تكريت وخدم كقاضي لها، ثم انتقل إلى بغداد في عام 607 ه وعين للتدريس في النظامية، وتوفي في بغداد {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 162-163}.
 
-## مؤلفاته وأقوال معاصريه
-ينقل الزركلي عن ابن النجار أنه صنف في المذهب والخلاف والأدب {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 163}. وينقل عن سبط ابن الجوزي قوله إن له منه إجازة، ويقول إن سبط ابن الجوزي أورد بيتين من شعره {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 163}.
+## الكتابات وما قاله المعاصرون
+يقتبس الزركيلي ابن النجار الذي كتبه عن قانون المدرسة والخلافة والآداب الجميلة {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 163}. وينقل عن سيبت بن الجوزي قوله إنه يحمل إجازة منه، ويقول إن سيبت بن الجوزي استشهد ببيتين من شعره {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 163}.

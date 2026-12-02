@@ -1,14 +1,15 @@
 ---
 id: person/safa-al-din-isa-al-bandanijy
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/safa-al-din-isa-al-bandanijy.md}
 ---
 ## Overview
-Abu al-Huda Safa' al-Din Isa ibn Jalal al-Din Musa al-Bandanijy al-Qadiri al-Naqshbandi al-Baghdadi. A Sufi scholar of Baghdad, from both the Qadiriyya and Naqshbandiyya orders, and called after Bandanijin {cite:mawsuat-a3lam-ulama-adaba}.
+Abu al-Huda Safa' al-Din Isa ibn Jalal al-Din Musa al-Bandanijy al-Qadiri al-Naqshbandi al-Baghdadi. Sufi scholar from Baghdad, from both the Qadiriyya and Naqshbandiyya orders, and named after Bandanijin {cite:mawsuat-a3lam-ulama-adaba}.
 
 ## Dates
-The encyclopedia gives his birth as 1203 AH (1788 CE) and his death as 1283 AH (1866 CE). It classes him as a saint on the basis of transmitted report {cite:mawsuat-a3lam-ulama-adaba}.
+The encyclopedia lists his birth in 1203 H (1788 AD) and his death in 1283 H (1866 AD). It classifies him as a saint based on the transmitted report {cite:mawsuat-a3lam-ulama-adaba}.
 
 ## Notes for researchers
-- The entry rests on the encyclopedia Mawsu'at A'lam al-Ulama' wa al-Udaba' alone, with no page numbers. It needs an additional source.
+- The entry is based solely on the encyclopedia Mawsu'at A'lam al-Ulama' wa al-Udaba', without page numbers. It requires an additional source.

@@ -2,12 +2,12 @@
 id: screen/rabee-qurtuba-2003
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/screen/rabee-qurtuba-2003.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/screen/rabee-qurtuba-2003.md}
 ---
 
 ## Özet
-"Kurtuba Baharı", 2003 yılında Suriye'de [[person/hatem-ali|Hatem Ali'nin yönettiği tarihi bir drama dizisidir]]. Başrollerinde [[person/taim-hasan|Taim Hassan]], [[person/jamal-suliman|Cemal Süleyman]], [[person/mohamed-miftah|Muhammed Miftah]], [[person/nesreen-tafesh|Nisreen Tafesh]] ve [[person/ramez-atallah|Ramez Atallah yer almaktadır]]. Hatem Ali'nin bu Suriye dizisi, Endülüs çatışmasını ve 1009'da Kurtuba'da Emevi Halifeliğinin düşüşünü konu almaktadır; Endülüs hakkında en iyi Arap dramalarından biri olarak kabul edilir. {cite:wikidata} {cite:imdb}
+"Cordoba Baharı", 2003 yılında yayımlanan tarihi bir drama dizisidir ve Suriye tarafından yapımcılığı ve yönetmenliği yapılmıştır [[person/hatem-ali|Hatem Ali]]. Buradaki En İyi Oyuncular [[person/taim-hasan|Aralarında Tim Hassan da var.]], [[person/jamal-suliman|Cemal Süleyman]], [[person/mohamed-miftah|Mohamed Miftah]], [[person/nesreen-tafesh|Nisreen Tafsh]]، و [[person/ramez-atallah|Ramiz Attallah]]. Hatim Ali tarafından yazılan ve 1009'da Cordoba'da Emevi Halifeliği'nin düşüşünü ve Endülüs kaosunu konu alan Suriye dizisidir; Endülüs hakkında en iyi Arap dramalarından biridir. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, [[place/cordoba|Kurtuba]] ve [[place/al-andalus|Endülüs'ü konu almaktadır]].
+Bu çalışma şunları içerir [[place/cordoba|Córdoba]] و [[place/al-andalus|Endülüs]].

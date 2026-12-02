@@ -2,13 +2,13 @@
 id: person/abu-al-ushara-al-darimi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-al-ushara-al-darimi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abu-al-ushara-al-darimi.md}
 ---
 ## Özet
-Bir anlatıcı, babasından rivayet eden Darim al-Tamimi'ye ve ondan Hammad ibn Salamah'a atfedilmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
+Tamim'den gelen Al-Duraym kolunun adını taşıyan bir verici; Tamim, babası ve çevresindekilerden Hamad bin Salamah'dan anlatmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
 
 ## Eleştirmenlerin Kararları
-Peygamber'den on beş hadis ona atfedilmiştir. İbn Hajar, onların aktarım zincirlerinin karanlık olduğunu ve İbn Hibban'ın güvenilir olanlar arasında bahsettiğini söylemiştir. İbn Sad bunun bilinmediğini söylerken, El-Buhari ismi, hadisi ve babasından duyulan hakkında bazı bilgiler olduğunu belirtmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
+Peygamber'den gelen on beş haber ona atfedilmektedir. İbn Hajar, kayıtlarının güvenilir olmadığını, İbn Hibban'ın onu güvenilir gördüğünü, İbn Sa'd'ın onu bilinmeyen olarak tanımladığını, El-Buhari'nin ise adı, raporu ve babasından duyulan bilgilerin şüpheli olduğunu belirtmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
 
-Burada Hukukçular Ekinde bahsediliyor ve müzeden bu konuda herhangi bir karar yok.
+Burada Hukukçular Ekinde belirtilmiştir; kararlar müze tarafından verilmiş ve verilmemiş olarak kaydedilmiştir.

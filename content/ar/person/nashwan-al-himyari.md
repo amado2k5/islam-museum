@@ -1,16 +1,18 @@
 ---
 id: person/nashwan-al-himyari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/nashwan-al-himyari.md}
 ---
-## موجز
-أبو سعيد نشوان بن سعيد الحميري عالم يمني من ذي مرائد، من أحد ملوك اليمن، ومن كتّاب اللغة في زمانه {cite:mawsuat-a3lam-ulama-adaba p.294}.
+
+## نظرة عامة
+أبو سعيد نشوان بن سعيد الهميري، عالم يمني من ذو مريد، من ملوك اليمن، وأحد كتاب لغة عصره. {cite:mawsuat-a3lam-ulama-adaba p.294}
 
 ## ما نعرفه
-تذكر الموسوعة وفاته سنة 573هـ ⁦(نحو 1178م)⁩، وهي رواية مبنية على المصدر وحده. {cite:mawsuat-a3lam-ulama-adaba p.294}
+تشير الموسوعة إلى أنه توفي في عام 573 ه ⁦(حوالي 1178 ميلادي)⁩. هذا التقرير يعتمد فقط على ذلك المصدر. {cite:mawsuat-a3lam-ulama-adaba p.294}
 
-يحتاج إلى مصدر إضافي: مؤلفاته، وشيوخه، وتاريخ ميلاده.
+هناك حاجة إلى مصدر إضافي للحصول على معلومات عن أعماله، وأساتذته، وتاريخ ميلاده.
 
 ## أعمال في مدونة OpenITI
-تحفظ مدونة OpenITI لهذا المؤلف تحت المعرّف 0573NashwanHimyari 3 من الأعمال، منها: الحور العين، شمس العلوم ودواء كلام العرب من الكلوم. {cite:openiti-corpus 0573NashwanHimyari}
+يحتوي مجموعة OpenITI على 3 أعمال تحت معرف المؤلف 0573NashwanHimyari، منها: Hur Cin; شمس كولوم. {cite:openiti-corpus 0573NashwanHimyari}

@@ -2,12 +2,11 @@
 id: screen/baraka-yuqaabil-baraka-2016
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/screen/baraka-yuqaabil-baraka-2016.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/screen/baraka-yuqaabil-baraka-2016.md}
 ---
-
-## Özet
-[[person/mahmoud-sabbagh|Mahmud Sabbagh'ın]] yönettiği 2016 yapımı bir Suudi Arabistan komedi filmidir. Başrollerinde [[person/hisham-fageeh|Hisham Fageeh]] ve [[person/fatima-al-banawi|Fatima Al-Banawi yer almaktadır]]. Sabbagh'ın ilk Suudi romantik komedisi olan film, Cidde'de bir belediye çalışanı ile farklı bir dünyadan gelen bir kızın hikayesini anlatarak muhafazakâr bir toplumda sosyal sınırları sorgulatır. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Kutsama Kutsama Buluşuyor" 2016 yılında yayımlanan, Suudi Arabistan'da yapımcılığını ve yönetmenliğini üstlenen bir komedidir [[person/mahmoud-sabbagh|Mahmoud Sabah]]. En önde gelen oyuncular arasında [[person/hisham-fageeh|Hisham Fajaa]] و [[person/fatima-al-banawi|Fatima Al-Banawi]]. Mahmoud Sabah'ın ilk Suudi romantik filmi, Cidde'de başka bir dünyadan gelen bir belediye çalışanı ve genç bir kızın hikayesini anlatıyor; bu film, muhafazakar bir toplumda sosyal sınırlar üzerine bir tartışmayı tetikledi. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, sergi salonu kataloğunda verileri ve harici bağlantılarıyla birlikte kayıtlıdır.
+Çalışma, verileri ve dış bağlantılarıyla birlikte projeksiyon odası dizininde listelenmiştir.

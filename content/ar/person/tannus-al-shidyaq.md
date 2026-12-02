@@ -1,20 +1,19 @@
 ---
 id: person/tannus-al-shidyaq
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance: { generated_by: "Claude Code (OCR-harvest worker L)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "alam-zirikli-1927-v2 PDF p. 52" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/tannus-al-shidyaq.md}
 ---
 ## موجز
-طنوس بن يوسف الشدياق الحدثي، مؤرخ من الموارنة، بحسب ترجمته في الطبعة الأولى من «الأعلام». {cite:alam-zirikli-1927-v2 p. 52}
+كان طنوس بن يوسف الشيدياق من الحديث مؤرخا مارونيا، وفقا لمشاركته في الطبعة الأولى من العلام. {cite:alam-zirikli-1927-v2 p. 52}
 
-## حياته
-يذكر الزركلي أنه ولد في الحدث بلبنان، وخدم الأمراء الشهابيين، ثم صار قاضياً على نصارى لبنان. {cite:alam-zirikli-1927-v2 p. 52}
+## الحياة
+يقول الزركلي إنه ولد في الحديث في لبنان، وخدم أمراء الشهابية، ثم أصبح قاضيا للمسيحيين في لبنان. {cite:alam-zirikli-1927-v2 p. 52}
 
-## مؤلفاته
-من كتبه: «أخبار الأعيان في جبل لبنان» وهو مطبوع، و«مختصر تاريخ البطريرك اسطفان الدويهي الإهدني» وهو مخطوط، ويحيل الزركلي إلى «آداب اللغة» لزيدان. {cite:alam-zirikli-1927-v2 p. 52}
+## الأعمال
+تشمل كتبه أخبار العيان في جبل لوبنان، الذي طبع، وملخصا لتاريخ البطريرك استيفان الدويحي من إهدن، في مخطوطة؛ يستشهد الزريكلي بكتاب زايدان أدب اللغة. {cite:alam-zirikli-1927-v2 p. 52}
 
 ## ما لم يُذكر هنا
-سنة وفاته في رأس الترجمة غير مقروءة بوضوح في النص الضوئي.
+سنة وفاته في رأس المدخل غير واضحة في OCR.

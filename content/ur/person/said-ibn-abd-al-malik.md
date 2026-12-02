@@ -2,13 +2,14 @@
 id: person/said-ibn-abd-al-malik
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/said-ibn-abd-al-malik.md}
 ---
-## خلاصہ
-سعید بن عبد الملک بن مروان، جن کا لقب «سعید الخیر» تھا۔ وہ خلیفہ [[person/abd-al-malik-ibn-marwan|عبد الملک بن مروان]] کے بیٹے اور [[group/banu-umayya|بنو امیہ]] میں سے تھے، اور وہ زہد و تقویٰ کا اظہار کرتے تھے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+سعید ابن عبد الملك ابن مروان، جنہیں "سعید الخیر" کہا جاتا ہے۔ ابن الخلیفہ [[person/abd-al-malik-ibn-marwan|عبد الملک ابن مروان]] کون ہے [[group/banu-umayya|اموی]]، جنہوں نے ریاضت دکھائی {cite:futuh-buldan-maarif-1407}.
 
-## ان سے منسوب نہر
-بلاذری بیان کرتے ہیں کہ جس جگہ ان کی نہر ہے وہ درندوں سے بھرا ہوا جنگل تھا، تو ولید نے اسے ان کو جاگیر کے طور پر دیا۔ یہ بھی کہا گیا ہے کہ جاگیر عمر بن عبد العزیز نے دی تھی۔ انہوں نے وہ مشہور نہر کھدوائی اور وہاں آبادی کی۔ {cite:futuh-buldan-maarif-1407}
+## اس سے منسوب دریا
+البلدھوری کا ذکر ہے کہ اس کے دریا کا مقام شکاریوں سے بھرا ہوا جھاڑی تھا، اور الولید نے اسے عطا کیا۔ کچھ کہتے ہیں کہ عمر ابن عبدالعزیز نے اسے دیا۔ اس نے اپنے نام سے جانے جانے والے دریا کو کھودا اور وہاں زمین کو ترقی دی {cite:futuh-buldan-maarif-1407}.
 
-## محققین کے نوٹس
-- مصدر میں یہ روایت مختلف ہے کہ جاگیر کس نے دی۔ کوئی مخصوص صفحہ درج نہیں، اس کے لیے اضافی مصدر درکار ہے۔
+## محققین کے لیے نوٹس
+- ذرائع اس بارے میں اختلاف کرتے ہیں کہ زمین کس نے دی۔ کوئی مخصوص صفحہ نہیں ہے، اور اندراج کے لیے اضافی ماخذ درکار ہے۔

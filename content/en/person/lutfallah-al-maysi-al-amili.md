@@ -1,11 +1,12 @@
 ---
 id: person/lutfallah-al-maysi-al-amili
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/lutfallah-al-maysi-al-amili.md}
 ---
 ## Overview
-Lutfallah ibn Abd al-Karim ibn Ibrahim ibn Ali ibn Abd al-Ali al-Maysi was an Imami jurist from the people of Mays in Jabal Amil {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}. Al-Zirikli describes him as Imami; this is a non-Sunni school, named here as a label and not as a judgement {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}. He died in Isfahan; al-Zirikli gives his death as 1032 AH, 1623 CE, and prints no birth year {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}.
+Lutfullah ibn Abd al-Karim ibn Ibrahim ibn Ali ibn Abd al-Ali al-Maysi, an Imami jurist from the Mays community in Jabal Amel (Jabal Amel) {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242} (1). Al-Zarkali describes him as a scholar of the law of faith, and the Imamiyyah is a non-Sunni school of thought, which here is stated as a statement, not a verdict {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}. He died in Isfahan, and al-Zarkali mentions his death in 1032 AH (1623 AD) but does not mention his year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}.
 
-## Works
-Al-Zirikli lists al-I'tikafiyya, in manuscript, on jurisprudence {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}.
+## His works
+He wrote "Al-I'tikafiyah," a manuscript in the field of law {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}.

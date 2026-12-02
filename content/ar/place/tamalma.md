@@ -1,14 +1,15 @@
 ---
 id: place/tamalma
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/tamalma.md}
 ---
-## موجز
-تملمة مدينة صغيرة من أرض كوار، على أربع عشرة مرحلة شرقي مدينة كوكو. جامعة فيها بشر كثير ولا سور لها، وهي على جبل صغير لكنه منيع بأجراف قد أحاطت به من جميع جهاته. ولها نخيل ومواش، وشرب أهلها من مياه الآبار وماؤها بعيد القعر عن وجه الأرض. {cite:nuzhat-al-mushtaq-2002 p. 29}
+## نظرة عامة
+تامالما هي بلدة صغيرة في أرض كاوار، تقع على بعد أربعة عشر مرحلة شرق مدينة كوكو. هي مكتظة بالسكان ولا يوجد بها سور كامل؛ تقع على تل صغير لكنه قوي، محاط بمنحدرات من جميع الجهات. تحتوي على أشجار النخيل والماشية، ويشرب سكانها من الآبار التي تقع مياهه عميقا تحت السطح. {cite:nuzhat-al-mushtaq-2002 p. 29}
 
-## الشب
-بها معدن شب ليس بالكثير الجودة، ويبيعونه في كوار، ويخلطه التجار بالشب الطيب ويسافرون به إلى جميع الجهات. {cite:nuzhat-al-mushtaq-2002 p. 29}
+## ألوم
+يوجد منجم ألوم ليس عالي الجودة؛ يبيعونه في كاوار، ويخلطه التجار مع ألوم جيد ويحملونه في كل الاتجاهات. {cite:nuzhat-al-mushtaq-2002 p. 29}
 
-## الجوار
-ومن مدينة كوكو إلى مدينة غانة شهر ونصف شهر. {cite:nuzhat-al-mushtaq-2002 p. 29} وبلاد كوار يحويها بطن واد يأتي من جهة الجنوب مارًّا إلى الشمال، ومنها قصر أم عيسى وانكلاس وتلملة. {cite:nuzhat-al-mushtaq-2002 p. 117} {cite:nuzhat-al-mushtaq-2002 p. 118}
+## الجيران
+من مدينة كوكو إلى مدينة غانا يستغرق شهر ونصف. {cite:nuzhat-al-mushtaq-2002 p. 29} تقع أرض كوار في مجرى واد ينبع من الجنوب ويمتد شمالا، وتشمل مدنها قصر أم عيسى، إنكلاس وتلميلا. {cite:nuzhat-al-mushtaq-2002 p. 117} {cite:nuzhat-al-mushtaq-2002 p. 118}

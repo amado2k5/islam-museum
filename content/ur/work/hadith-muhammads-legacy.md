@@ -2,14 +2,14 @@
 id: work/hadith-muhammads-legacy
 lang: ur
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art2b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art2b", source: "content/ar/work/hadith-muhammads-legacy.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/hadith-muhammads-legacy.md}
 ---
-## موجز
+## خلاصہ
 
-«حدیث: قرونِ وسطیٰ اور جدید دنیا میں محمد کی میراث» جوناتھن براؤن کی انگریزی کتاب ہے جو ون ورلڈ، آکسفورڈ نے 2009 میں شائع کی۔ {cite:openlibrary-hadith-muhammads-legacy-brown} فہرستی ریکارڈ اسے حدیث کی جمع و تنقید کا وسیع تعارف کہتا ہے؛ اس کے مطابق اسلامی فقہ کا بڑا حصہ صرف قرآن سے نہیں بلکہ حدیث سے آتا ہے، اور بہت سی روایات کی تاخیر سے تدوین نے علما کے سامنے ان کی تاریخی صحت کے پیچیدہ سوالات رکھے۔ {cite:openlibrary-hadith-muhammads-legacy-brown}
+*حدیث: محمد کی میراث وسطی اور جدید دنیا میں* جوناتھن اے۔ سی۔ براؤن کی کتاب ہے، جو 2009 میں آکسفورڈ میں ون ورلڈ نے شائع کی۔ {cite:openlibrary-hadith-muhammads-legacy-brown} کیٹلاگ اسے احادیث کے مجموعے اور تنقید کے جامع تعارف کے طور پر بیان کرتا ہے؛ یہ نشاندہی کرتا ہے کہ اسلامی قانون کا زیادہ تر حصہ صرف قرآن سے نہیں بلکہ حدیث سے آتا ہے، اور بہت سی حالیہ رپورٹس کی دستاویزات نے علماء کو تاریخی صداقت کے پیچیدہ سوالات کا سامنا کیا ہے۔ {cite:openlibrary-hadith-muhammads-legacy-brown}
 
 ## اشاعت اور ایڈیشن
 
-یہ جدید اسلام میں حدیث کے مقام پر بحث کا بھی جائزہ لیتی ہے، اور اس میں اصطلاحات کی فرہنگ، مفصل کتابیات اور وضاحتی خاکے شامل ہیں۔ {cite:openlibrary-hadith-muhammads-legacy-brown}
+یہ جدید اسلام میں حدیث کی حیثیت کے بارے میں بحث کا بھی جائزہ لیتا ہے، جس میں ایک لغت، وسیع کتابیات، اور تشریحی خاکے شامل ہیں۔ {cite:openlibrary-hadith-muhammads-legacy-brown}

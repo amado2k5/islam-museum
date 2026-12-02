@@ -2,12 +2,13 @@
 id: person/sharaf-yaqub-hajj-amir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sharaf-yaqub-hajj-amir.md}
 ---
-## خلاصہ
-امیر شرف یعقوب بن محمد موصلی شام میں رہے اور وہاں ترقی کی۔ {cite:kamil-ibn-al-athir p.438}
+## جائزہ
+شہزادہ شرف یعقوب بن محمد المسیلی۔ وہ شام میں رہے اور وہاں اعلیٰ مقام تک پہنچے {cite:kamil-ibn-al-athir p.438}.
 
-## حج کی امارت
-سنہ 620ھ میں وہ شام کے حاجیوں کے امیر تھے۔ بہت سے عرب جمع ہوئے جو حاجیوں کا راستہ روکنا چاہتے تھے، تو انہوں نے نرمی اور رعب دونوں سے انہیں روکا، پھر مال اور کپڑوں کے ذریعے ان سے مصالحت کی۔ انہوں نے سب کو اپنے مال سے دیا اور حاجیوں سے ایک درہم بھی نہ لیا۔ {cite:kamil-ibn-al-athir p.438}
+## رہنما حج
+620 ہجری میں، وہ شام میں زائرین کے کمانڈر تھے۔ عرب ایک بڑی تعداد میں جمع ہوئے تاکہ ان کے راستے کو بند کر سکیں، اور انہیں خواہش اور خوف کے ملے جلے جذبات سے قتل کر دیا گیا۔ پھر اس نے انہیں پیسوں اور کپڑوں سے پرسکون کیا۔ اس نے اپنی دولت سے سب کچھ دیا، لیکن زائرین سے کچھ نہیں لیا، ایک درہم بھی نہیں۔ {cite:kamil-ibn-al-athir p.438}.
 
-ابن اثیر کہتے ہیں کہ انہوں نے ایک اچھا کام کیا، ان کے پاس بہت سے علوم تھے، اور وہ مضبوط دین کی طرف لوٹ آئے تھے۔ {cite:kamil-ibn-al-athir p.438}
+ابن الاثیر کہتے ہیں کہ انہوں نے ایک نیک کام کیا، ان کا علم بہت تھا، اور وہ ایک مضبوط مذہب کی طرف لوٹے {cite:kamil-ibn-al-athir p.438}.

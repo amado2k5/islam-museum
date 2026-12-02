@@ -2,10 +2,11 @@
 id: screen/brick-lane-2007
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/brick-lane-2007.md}
 ---
-## خلاصہ
-«بریک لین» ایک فلم ہے جو 2007ء میں برطانیہ میں بنی، جسے [[person/sarah-gavron|None]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/tannishtha-chatterjee|تانیشٹھا چٹرجی]]، [[person/satish-kaushik|ستیش کوشک]]، [[person/bernard-holley|برنارڈ ہولی]] اور [[person/christopher-simpson|کرسٹوفر سمپسن]] شامل ہیں۔ سارہ گیورون کی برطانوی فلم جو مونیکا علی کے مشہور ناول پر مبنی ہے: لندن میں ایک بنگالی مسلمان بیوی جو فرض اور خواہش کے درمیان پھنسی ہے؛ فلمبندی کے وقت بریک لین کے معاشرے میں اعتراضات اٹھے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"بریک لین" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، 2007 میں ریلیز ہوئی، برطانیہ میں تیار کی گئی، اور ہدایت کاری کی: [[person/sarah-gavron|سارہ گافرون]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/tannishtha-chatterjee|تنیشتھا چٹرجی]], [[person/satish-kaushik|ستیش کوشک]], [[person/bernard-holley|برنارڈ ہولی]] و [[person/christopher-simpson|کرسٹوفر سمپسن]]. یہ ایک برطانوی فلم ہے جس کی ہدایت کاری سارہ گیورون نے کی، جو مونیکا علی کے مشہور ناول 'ایک بنگلہ دیشی مسلمان بیوی لندن میں فرض اور خواہش کے درمیان پھٹی ہوئی ہے' سے ماخوذ ہے؛ فلم نے فلم بندی کے دوران برک لین کمیونٹی میں احتجاج کو جنم دیا۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+یہ کام معائنہ کے کمرے کے انڈیکس میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہوتا ہے۔

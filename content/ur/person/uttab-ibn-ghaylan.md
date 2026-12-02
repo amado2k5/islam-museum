@@ -2,13 +2,13 @@
 id: person/uttab-ibn-ghaylan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/uttab-ibn-ghaylan.md}
 ---
+## جائزہ
+عتاب بن غلان الثکافی، جس کا ذکر المسعودی نے الولید بن عقبہ کی رپورٹ میں کیا {cite:muruj-al-dhahab p.630}.
 
-## خلاصہ
-عتاب بن غیلان الثقفی کا ذکر مسعودی نے ولید بن عقبہ کے واقعے میں کیا ہے۔ {cite:muruj-al-dhahab p.630}
+## اس کے بارے میں کیا کہا جاتا ہے
+المسعودی روایت کرتے ہیں کہ الولید ابن عقبہ نے نشے میں چار یونٹس کے ساتھ نماز فجر کی قیادت کی، پھر ان سے کہا: "کیا تم چاہتے ہو کہ میں تمہارے لیے مزید شامل کروں؟" عتاب نے سخت جواب دیا اور کہا کہ وہ صرف ان لوگوں پر حیران تھے جنہوں نے انہیں گورنر مقرر کیا {cite:muruj-al-dhahab p.630}.
 
-## ان سے منسوب روایت
-مسعودی بیان کرتے ہیں کہ ولید بن عقبہ نے نشے کی حالت میں لوگوں کو صبح کی نماز چار رکعت پڑھائی، پھر کہا: کیا تم چاہتے ہو کہ میں اس میں کچھ اضافہ کروں؟ عتاب نے سخت لہجے میں جواب دیا اور کہا کہ انہیں اس شخص پر حیرت ہے جسے ان کی طرف گورنر بنا کر بھیجا گیا۔ {cite:muruj-al-dhahab p.630}
-
-ان کا نسب، تاریخ حیات اور کردار مزید ماخذ کا تقاضا کرتے ہیں۔
+اس کی نسل، زندگی کی تاریخیں، اور کردار اضافی ذرائع کا تقاضا کرتے ہیں۔

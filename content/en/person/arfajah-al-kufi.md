@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b48, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/135" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b48, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/135" }
 ---
 ## Summary
 Arfajah al-Kufi, known among the devout and among the worshippers, who kept vigil in prayer through the night. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 482 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on page 135. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}

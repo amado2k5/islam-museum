@@ -1,14 +1,15 @@
 ---
 id: person/muhammad-arabzade
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-arabzade.md}
 ---
 ## نظرة عامة
-محمد بن محمد، الشهير بعرب زاده، فقيه حنفي رومي، له نظم وتأليف بالعربية. يذكر الزركلي مولده سنة 919 هـ الموافقة 1513 م ووفاته سنة 969 هـ الموافقة 1562 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
+محمد بن محمد، المعروف باسم عربزاد، كان فقها حنفيا من روم ⁦(الأراضي العثمانية)⁩ كتب الشعر والكتب بالعربية. يعلن الزركلي ميلاده في عام 919 ه، 1513 م، ووفاته في 969 ه، 1562 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
 
-## حياته
-كان مدرسا في بروسة ثم في إستانبول. وغضب عليه شيخ الإسلام، فضرب ونفي إلى بروسة مدة سنتين، ثم عفي عنه فأعيد إلى التدريس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}. ثم عين قاضيا في القاهرة، وركب البحر، فلما اجتاز رودس غرق بعض ركاب السفينة وكان منهم {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
+## الحياة
+درس في بورصة ثم في إسطنبول. غضب منه الشيخ الإسلام، فتعرض للضرب ونفي إلى بورصة لمدة عامين؛ ثم عفوا عنه وأعيد إلى التدريس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}. ثم عين قاضيا في القاهرة وذهب إلى البحر؛ وعندما مرت السفينة رودس، غرق بعض ركابها، وكان هو من بينهم {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
 
-## مؤلفاته
-له حواش على عدة كتب، منها حاشية على الهداية في الفقه، مخطوطة، في مكتبة عاشر، وحاشية على أنوار التنزيل، مخطوطة، في بغداد في 353 ورقة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
+## الأعمال
+كتب شروحات على عدة كتب، من بينها شرح عن الهيداية في القانون، ومخطوطة في مكتبة آشير، وشرح عن أنور التنزل، مخطوطة في بغداد، من 353 ورقة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.

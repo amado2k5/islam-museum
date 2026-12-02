@@ -2,13 +2,14 @@
 id: person/ahmad-al-arusi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ahmad-al-arusi.md}
 ---
 ## جائزہ
-احمد بن موسیٰ بن داؤد العروسی، شہاب الدین، زرکلی کے الفاظ میں مصر کے ایک فاضل عالم تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}۔ زرکلی کے مطابق ان کی وفات 1208 ہجری مطابق 1793 عیسوی ہے اور سالِ ولادت مذکور نہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}۔
+احمد ابن موسیٰ ابن داود العروسی ⁦(شہاب الدین)⁩ کے مطابق، الزرکلی کے مطابق، ایک شاندار مصری عالم تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}. الزرقالی اپنی وفات 1208 ہجری، 1793 عیسوی لکھتے ہیں، بغیر پیدائش کا سال ذکر کیے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.
 
-## سوانح
-وہ مصر میں منوفیہ کے مضافات کی بستی منیۃ عروس میں پیدا ہوئے اور ازہر میں تعلیم پائی {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}۔ زرکلی کی اس ترجمے میں ازہر کی مشیخت کا ذکر نہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}۔
+## زندگی
+وہ منیات عروس میں پیدا ہوئے، جو مصر کے منوفیہ کا ایک دور دراز علاقہ ہے، اور اپنی تعلیم الازہر میں حاصل کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}. الزرکالی کے داخلے میں الازہر کی صدارت کا ذکر نہیں ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.
 
 ## تصانیف
-زرکلی ان کی کتابوں میں نظم التنویر فی اسقاط التدبیر کی شرح، اور ملوی کی سمرقندیہ پر تصنیف کا حاشیہ گنواتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}۔
+الزرقیلی اپنی کتابوں میں منصوبہ بندی کو نظر انداز کرنے کے بارے میں روشن خیالی کے تلفظ پر ایک تبصرہ اور سامرقندیہ میں ملاوی کے کام پر ایک تبصرہ ذکر کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.

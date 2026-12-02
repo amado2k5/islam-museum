@@ -2,10 +2,11 @@
 id: person/abu-awana-al-yashkuri
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-awana-al-yashkuri.md}
 ---
-## تعارف
-ابو عوانہ، امام، حافظ ثبت اور بصرہ کے محدث، وضاح بن عبداللہ یشکری۔ انہوں نے سفیان ثوری، شعبہ، قیس بن ربیع، ربیع زہرانی، محمد بن عبید بن حساب، مسدد، لوین، سعید بن ابی عروبہ، ہمام اور بہت سے محدثین سے روایت کیا۔ {cite:siyar-alam-nubala-ideas-house p.4119}
+## جائزہ
+ابو عوانہ — بصرہ کے عین اور روایتی امام اور حافظ، الوضاح بن عبداللہ الیشقوری؛ یہ روایت سفیان الثوری، شبہ، قیس بن الربیع، الربیع الزہرانی، محمد بن عبید بن حسب، مسداد، لووین، سعید بن ابی عروبہ، حمام اور کئی دیگر سے روایت کی گئی ہے۔ {cite:siyar-alam-nubala-ideas-house p.4119}
 
-## علماء کی رائے
-یحییٰ بن سعید قطان نے کہا: ان کی حدیث سفیان کی حدیث سے کتنی مشابہ ہے، البتہ قتادہ کے بارے میں وہ اتنے مضبوط نہیں۔ عفان نے شعبہ سے سنا کہا: اگر ابو عوانہ تمہیں اپنی کتاب سے حدیث بیان کریں تو صحیح ہے، مگر ان کا حفظ کچھ نہ ہے۔ ۱۷۶ھ میں وفات پائی۔ {cite:siyar-alam-nubala-ideas-house p.4119-4120}
+## اس کے ناقدین
+یحییٰ ابن سعید القطان نے فرمایا: ان کی حدیث سفیان سے کتنی ملتی جلتی ہے—حالانکہ وہ القتادہ میں زیادہ مضبوط نہیں ہیں۔ انہوں نے عفان الشعبہ کو کہتے سنا: اگر ابو اعوان آپ کو اپنی کتاب سے بیان کرتا ہے تو وہ صحت مند ہے، لیکن اس کی یادداشت بے وقعت ہے۔ وہ سال 176 ہجری میں وفات پا گئے۔ {cite:siyar-alam-nubala-ideas-house p.4119-4120}

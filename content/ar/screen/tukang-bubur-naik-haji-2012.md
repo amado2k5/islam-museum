@@ -1,12 +1,13 @@
 ---
 id: screen/tukang-bubur-naik-haji-2012
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/screen/tukang-bubur-naik-haji-2012.md}
 ---
 
 ## موجز
-«بائع العصيدة يحج» مسلسل عن حياة المسلمين المعاصرة صدر سنة 2012 من إنتاج إندونيسيا، من إخراج [[person/ucik-supra|None]]. ومن أبرز ممثليه [[person/mat-solar|None]]، و[[person/uci-bing-slamet|None]]، و[[person/nani-widjaja|None]]، و[[person/citra-kirana|None]]، و[[person/andi-arsyil-rahman|None]]. مسلسل إندونيسي طويل عن بائع عصيدة فقير يدّخر لأداء الحج؛ من أطول الدراما الدينية الإندونيسية عرضاً وأكثرها شعبية في رمضان. {cite:wikidata}
+"بائع العصيدة يذهب للحج" هو مسلسل تلفزيوني إندونيسي صدر عام 2012 عن الحياة الإسلامية المعاصرة، من إخراج [[person/ucik-supra|لا شيء]]. الطاقم الرئيسي يشمل [[person/mat-solar|لا شيء]], [[person/uci-bing-slamet|لا شيء]], [[person/nani-widjaja|لا شيء]], [[person/citra-kirana|لا شيء]]، و [[person/andi-arsyil-rahman|لا شيء]]. يروي هذا المسلسل الإندونيسي طويل الأمد قصة بائع عصيدة فقير يدخر لأداء الحج؛ وهو واحد من أقدم وأشهر الدراما الدينية الإندونيسية، خاصة خلال شهر رمضان. {cite:wikidata}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+تدرج هذه الأعمال في كتالوج مساحة المعرض مع بياناتها وروابطها الخارجية.

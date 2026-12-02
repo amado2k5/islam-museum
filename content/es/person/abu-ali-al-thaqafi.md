@@ -2,12 +2,12 @@
 id: person/abu-ali-al-thaqafi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-ali-al-thaqafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/abu-ali-al-thaqafi.md}
 ---
 ## Resumen
-Muhammad ibn Abd al-Wahhab al-Thaqafi al-Naysaburi — el maestro Abu 'Ali — fue el imán que se unió al fiqh, kalam, predicación, escrupulosidad e intelecto, y el shaykh de al-Hakim de Nishapur. Comenzó a estudiar ya muy tarde, mostró el sufismo abiertamente en Nishapur y habló de los sufíes en los mejores términos.
+Muhammad ibn Abd al-Wahhab ibn Abd al-Rahman al-Thaqafi al-Nisaburi, maestro de Abu Ali, un imán ejemplar respetado que combinaba fiqh, teología, predicación, piedad e intelecto, maestro maestro de Abu Abdullah al-Nisaburi. Buscó conocimiento en la vejez, fue testigo del surgimiento del sufismo en Nishapur y habló extensamente sobre los sufíes.
 
-Abu'l-Qasim al-Shirwani dijo: "Nadie más inteligente que Abu 'Ali al-Thaqafi nació en el Islam." Al-Shibli envió a un hombre a Nishapur durante un año entero para llevar de vuelta las sesiones matutinas y vespertinas de Abu 'Ali, y calificó sus discursos matutinos como "milagrosos en la ciencia de las realidades." Cuando Ibn Khuzayma le planteó preguntas y le vio escribir las respuestas, le dijo: "Ninguno de nosotros podrá emitir fatwa mientras vivas." Ibn Surayj dijo: "nadie más erudito en fiqh vino jamás a nosotros desde Jurasan."
+Abu al-Qasim al-Shirwani dijo: Nadie nacido en el Islam es más sabio que Abu Ali al-Thaqafi. Se narra que Abu Bakr al-Shibli envió a un hombre a Nishapur para llevar reuniones de Abu Ali por la mañana y la tarde durante todo un año. Cuando se lo transmitió, dijo: La declaración matutina de este hombre en conocimiento de la verdad es un milagro. Ibn Khuzaymah narra que buscó una fatwa sobre estas cuestiones, llamó a un obispo, y dijo a Abu Ali al-Thaqafi: Respuesta. Empezó a escribir esas respuestas, e Ibn Khuzaymah las meditó una por una. Al terminar, le dijo: Oh Abu Ali, no nos está permitido emitir una fatwa mientras estés vivo. Y de Abu al-Abbas Ibn Surayj: Todo lo que nos viene de Jorasán es más sabio que él.
 
-Murió una noche de jueves y fue enterrado el viernes 23 de Jumada I 328, a los ochenta y nueve años; al-Hakim, que asistió a su funeral, dijo que nunca vio una reunión así en Nishapur después de él.
+Murió el viernes por la noche y fue enterrado el viernes, día veintitrés de Jumada al-Awwal, 328 H, a la edad de ochenta y nueve años. Al-Hakim, que presenció la oración fúnebre por él, dijo: No recuerdo haber visto nunca una reunión así en Nishapur después.

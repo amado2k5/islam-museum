@@ -1,11 +1,12 @@
 ---
 id: person/al-hafiziyya-arghwan
 lang: en
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/al-hafiziyya-arghwan.md}
 ---
 ## Overview
-Arghwan, founder of the Hafiziyya madrasa, aunt of al-Malik al-Mu'azzam Turanshah b. al-Malik al-Salih Najm al-Din; a slave-girl of the bustard whom al-Malik al-'Adil freed — she acquired great wealth, endowed it, and built the Hafiziyya madrasa with its great garden; a lady, trustworthy and honoured. {cite:shadharat-dhahab p. 248-249}
+Arghwan, founder of the Hafiziyya madrasa, aunt of al-Malik al-Mu'azzam Turanshah ibn al-Malik al-Salih Najm al-Din; a slave designated by an unclear expression in the Arabic text and rendered as "de l'ostarde" in English, she was freed by al-Malik al-Adil. She acquired a great fortune, amassed an endowment, and built the Hafiziyya madrasa with its large garden; she was a trustworthy and honored lady. {cite:shadharat-dhahab p. 248-249}
 
-## Her death
-She died at Cairo on 20 Sha'ban 648 and was buried in her madrasa. {cite:shadharat-dhahab p. 248-249}
+## His death
+She died in Cairo on 20 Sha'ban 648 H and was buried in her madrasa. {cite:shadharat-dhahab p. 248-249}

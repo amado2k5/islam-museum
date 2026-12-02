@@ -2,10 +2,13 @@
 id: person/abu-al-nur-al-tunisi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-al-nur-al-tunisi.md}
 ---
 ## خلاصہ
-شیخ ابو النور التونسی المکی، مکہ کے مقیم۔ بچپن سے پینتیس سال کی عمر تک وہ اللہ کے خوف، شوق، بے قراری اور ہیبت میں ایسے رہے کہ دہشت ان کی جان لینے کے قریب پہنچ گئی، اور اس کے لیے انہوں نے خود کو کوڑے مارے اور عقل ان سے دور رہی۔ {cite:shadharat-dhahab p. 573}
 
-## پندرہ دن میں ایک ختم
-وہ ہر پندرہ دن میں دو تہائی قرآن ختم کرتے اور ہمیشہ روزے رکھتے۔ وہ اتنے پاکیزہ تھے کہ کہا گیا وہ دھوپ میں نہیں چلتے تھے اور ان کا سایہ نہیں دیکھا جاتا تھا۔ ان کا انتقال 931ھ کے رمضان میں ہوا۔ {cite:shadharat-dhahab p. 573-574}
+شیخ ابو النور التونیسی المکی، جو مکہ میں مقیم تھے۔ انہوں نے بچپن سے پینتیس سال کی عمر تک ایک ایسی حالت میں زندگی گزاری جو وجد، تڑپ، خوف اور خدا کے لیے عقیدت کے عالم میں تھی، اتنی شدید کہ دہشت نے انہیں تقریبا مار ڈالا، اور ان کا ذہن آزمایا گیا {cite:shadharat-dhahab p. 573}.
+
+## ہر دو ہفتے بعد قرآن کی تلاوت
+
+ہر پندرہ دن بعد، وہ قرآن کے دو تہائی حصے کی تلاوت مکمل کرتے اور مسلسل روزہ رکھتے۔ وہ اتنے پاک تھے کہ کہا جاتا تھا کہ وہ سورج کے نیچے نہیں چلتے اور ان کا کوئی سایہ نہیں تھا۔ وہ رمضان میں 931 میں وفات پا گئے {cite:shadharat-dhahab p. 573-574}.

@@ -1,15 +1,16 @@
 ---
 id: person/abu-bakr-ibn-al-harith-ibn-hisham
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-bakr-ibn-al-harith-ibn-hisham.md}
 ---
-## موجز
-أبو بكر بن الحارث بن هشام قرشي مخزومي. يذكره المسعودي في خبر نصحه [[person/husayn-ibn-ali|الحسين بن علي]] حين همّ بالخروج إلى الكوفة. {cite:muruj-al-dhahab p.55}
+## نظرة عامة
+أبو بكر بن الحارث بن هشام القرشي المخزومي. يذكره المسعودي في تقرير نصيحته إلى [[person/husayn-ibn-ali|الحسين بن علي]] عندما قرر الخروج إلى الكوفة. {cite:muruj-al-dhahab p.55}
 
 ## نصيحته للحسين
-ذكّره بما صنعوا بأبيه وأخيه، وقال له ما معناه: أيقاتلك من وعدك أن ينصرك، ويخذلك من أنت أحب إليه ممن ينصره؟ وطلب منه أن يذكر الله في نفسه. فقال له الحسين: جزاك الله خيراً، فقد أجهدك رأيك. {cite:muruj-al-dhahab p.55}
+ذكره بما فعلوه بأبيه وأخيه، وقال شيئا مثل: "هل من وعدك سيساعد في القتال، وهل سيتخلى عنك من يحبك أكثر من من من يساعدك؟" طلب منه أن يتذكر الله في روحه. قال الحسين: "ليجزك الله، فقد أثقل عليك رأيك." {cite:muruj-al-dhahab p.55}
 
-ثم دخل على والي مكة وقال إن كثيراً من الناصحين يُعصون، وإنه نصح للحسين. {cite:muruj-al-dhahab p.55}
+ثم دخل إلى والي مكة وقال إن العديد من المستشارين يعصون، وأنه نصح الحسين. {cite:muruj-al-dhahab p.55}
 
-ما لم يُذكر هنا: سنة مولده ووفاته. يحتاج إلى مصدر إضافي.
+البيانات لا تذكر تواريخ ميلاده ووفاته؛ هناك حاجة إلى مصدر ثان.

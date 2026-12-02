@@ -2,13 +2,14 @@
 id: person/abu-ali-husayn-nammusi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-ali-husayn-nammusi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/abu-ali-husayn-nammusi.md}
 ---
-## Abu ʿAli Husayn al-Sufi
 
-Abu ʿAli Husayn al-Sufi, enterrado en la orilla de Bulaq. Al-Manawi, en su "Tabaqat", dice que fue un maestro de transformaciones, un sufí completo y un shaykh de todo tipo de dulzura y perfección, de aspecto apuesto, mostrando plenamente las marcas de la santidad. A menudo cambiaba de forma: un visitante lo encontraba como un león, luego otro como soldado, otro como campesino o elefante, y así sucesivamente. Otros decían que cambiar de forma era su práctica constante, de noche y de día, incluso en forma de bestias de presa y ganado.
+## Abu Ali Hussein al-Sufi
 
-Sus enemigos vinieron a matarlo, lo abatieron con espadas por la noche y lo arrojaron a un montón lejano. Por la mañana lo encontraron de pie rezando en su cabaña. Permaneció en reclusión en un campo frente a la puerta de Bab al-Bahr durante cuarenta años, sin comer ni beber nada. La puerta del aislamiento se cerró, con solo una abertura por la que entraba el aire, y la gente decía que practicaba alquimia y magia. Después salió y mostró maravillas y actos extraordinarios. Cada vez que alguien le pedía algo, lo sacaba del aire y se lo entregaba. Sus seguidores acogían a los hijos de los Nammus y los criaban, y llegaron a llamarse los Nammusiyya. Qaytbay mandó ejecutar a algunos de ellos cuando se pusieron eufóricos y pronunciaron lo que contradecía la ley. Este es el final del relato de al-Manawi {cite:shadharat-dhahab p. 350-351}.
+Abu Ali Husayn, el sufí, está enterrado en la costa de Bulaq; Al-Manawi dice en su Tabaqat que es un verdadero sufí y un experto en diversos tipos de gentileza y perfección, que en esta forma es comprensiva. Tiene una autoridad espiritual limitada y cambia con frecuencia. Uno entra y lo encuentra con siete años, luego otro entra y le encuentra un guerrero, otro entra y le encuentra un campesino o una villa, y así sucesivamente. Otros dicen que la transformación es constante día y noche, incluso en forma de animales y bestias.
 
-Murió alrededor del año 891 H {cite:shadharat-dhahab p. 350-351}.
+Sus enemigos entraron para matarlo, le apuñalaron con espadas por la noche y lo arrojaron a un montón lejano. Lo encontraron de pie rezando en su rincón. Se escondió en un campo a las afueras de Bab al-Bahr durante cuarenta años, sin comer ni beber. Bab al-Khalwa era un edificio con solo un nicho que servía como punto de entrada aérea. La gente decía: 'Practicaba química y semiología.' Luego salía y mostraba milagros y cosas sobrenaturales. Cuando alguien preguntaba algo, lo sacaba del aire y se lo daba. Su grupo solía coger niños mosquitos y criarlos, por eso se les llamaba 'mosquitos'. Qaitbay golpeó a algunos de ellos en el cuello cuando se postraban y hablaban contra la ley. El final de las palabras de Al-Manawi.
+
+Murió alrededor del año ochocientos noventa y uno {cite:shadharat-dhahab p. 350-351}.

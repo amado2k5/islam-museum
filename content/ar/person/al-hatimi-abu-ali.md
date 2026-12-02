@@ -1,11 +1,12 @@
 ---
 id: person/al-hatimi-abu-ali
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-hatimi-abu-ali.md}
 ---
-## موجز
-أبو علي محمد بن الحسن بن المظفر الكاتب اللغوي البغدادي المعروف بالحاتمي؛ أحد الأعلام العاهان المطلعين المكثرين، أخذ الأدب عن أبي عمر الزاهد غلام ثعلب وروى عنه أخباراً وأملاها في مجالس الأدب وأخذ عنه جماعة منهم القاضي أبو القاسم التنوخي. {cite:wafayat-ayan}
+## نظرة عامة
+أبو علي محمد بن الحسن بن المظفر كاتب، لغوي في بغداد معروف باسم الحاتيمي؛ كان من العلماء المثقفين والقراء الواسع — أخذ الأدب من أبو عمر الزاهد، مولى ثلاب، ونقل الأخبار منه وأملأهم في دوائر الأدب؛ وأخذت منه مجموعة من بينهم القاضي أبو القاسم التنوخي. {cite:wafayat-ayan}
 
-## الرسالة الحاتمية
-له «الرسالة الحاتمية» التي شرح فيها ما جرى بينه وبين أبي الطيب المتنبي من إظهار سرقاته وإبانة عيوب شعره وقد دلت على غزارة مادته وتوفر اطلاعه. {cite:wafayat-ayan}
+## الحامية
+ويعد رسالة الهاتيمية الذي يروي ما دار بينه وبين أبو الطيب المتنبي — كاشفا عن انتحال المتنبي وكشف عيوب شعره — وأثبت وفرة مادته واتساع قراءته. {cite:wafayat-ayan}

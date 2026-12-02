@@ -2,11 +2,11 @@
 id: person/al-saih-al-alawi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-saih-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-saih-al-alawi.md}
 ---
-## Ringkasan
-Al-Sa'ih Al-Alawi, Abu Bakr Ali ibn Muhammad al-Khurasani, seorang Sufi keturunan al-Hasan ibn Ali. Ibn al-Nadim menyebutkan bahwa ia mempelajari seni alkimia menurut para ulama di bidang ini. {cite:fihrist-ibn-al-nadim p.506}
+## Ikhtisar
+Al-Sa'ih Al-Alawi Abu Bakr Ali bin Muhammad Al-Khurasani adalah keturunan Sufi Al-Hasan bin Ali. Ibn Al-Nadim mengatakan bahwa seni kimia berhasil baginya, menurut pendapat orang-orang dalam kerajinan ini. {cite:fihrist-ibn-al-nadim p.506}
 
-## Dia memindahkannya dan menulisnya
-Ia melakukan perjalanan ke seluruh negeri karena takut pada dirinya sendiri dari sang penguasa. Buku-bukunya sampai ke Ibn al-Nadim dari pegunungan, termasuk: Surat Yatim Piatu, Batu Murni, Manfaat Tak Berarti, Penyucian Tersembunyi, Asal-usul, Puisi, Darah, Telur, dan Operasi Airnya. {cite:fihrist-ibn-al-nadim p.506}
+## Perjalanan dan bukunya
+Ia bepergian antar negeri karena takut pada penguasa atas dirinya sendiri. Buku-bukunya sampai ke Ibn al-Nadim dari daerah pegunungan, termasuk "Risalah al-Yatim," "Al-Hajar al-Tahir," "Alam Murni Al-Khafi," "Al-Tahir al-Khafi," "Al-Usul," serta karya-karya tentang puisi, darah, telur, dan pembuatan airnya. {cite:fihrist-ibn-al-nadim p.506}

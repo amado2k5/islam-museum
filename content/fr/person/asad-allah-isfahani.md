@@ -2,12 +2,12 @@
 id: person/asad-allah-isfahani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/asad-allah-isfahani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/asad-allah-isfahani.md}
 ---
 
-## Vue d'ensemble
-Asad Allah Isfahani était un célèbre forgeron d'épées persan, un shamshirsaz, de l'époque du Shah Abbas Ier. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
+## Encyclopédie islamique : Un aperçu
+Asadollah al-Isfahani était un célèbre sabreur perse, l'un des brefleurs durant le règne du Shah Abbas Ier. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
 
-## Le casque
-La légende raconte que le sultan ottoman offrit un casque au Shah Abbas et offrit une somme d'argent à quiconque pourrait le couper en deux avec une épée. Asad fabriqua une épée qui y parvint et, en récompense, Shah Abbas remitit la taxe aux forgerons, qui restèrent exemptés jusqu'à l'époque des Qajar (A. K. S. Lambton, Islamic Society in Persia, 1954). {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
+## casque
+On raconte que le sultan ottoman envoya un casque à Shah Abbas et offrit une somme d'argent à quiconque pourrait le diviser en deux avec une épée. Asad fabriqua l'épée et y parvint, si bien que Shah Abbas exempta les forgerons de leurs impôts, et ils restèrent libres jusqu'à l'ère qajar (Lambton, The Islamic Society in Persia, 1954). {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}

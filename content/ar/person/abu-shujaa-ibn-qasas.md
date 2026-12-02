@@ -1,11 +1,12 @@
 ---
 id: person/abu-shujaa-ibn-qasas
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-shujaa-ibn-qasas.md}
 ---
-## موجز
-أبو شجاع بن قساس، الراهب الذي ظهرت في مدة القبض على الآمر المصادرات على يده؛ كان في ابتداء حاله يخدم ولي الدولة أبا البركات بن يحيى بن أبي الليث، ثم اتصل بالآمر وبذل له في مصادرة قوم من النصارى مائة ألف دينار فأطلق يده فيهم، وتسلسل الحال إلى أن عم البلاد جميع رؤساء مصر وقضاتها وكتابها. {cite:wafayat-ayan}
+## نظرة عامة
+أبو شجاع بن قصاص، الراهب الذي ظهرت عليه مصادرات عهد الأمير؛ في بداية علاقته خدم والي الدولة أبو البركات بن يحيى بن أبي الليث، ثم انضم إلى الأمير، وعرض عليه مئة ألف دينار لجذب مجموعة من المسيحيين — وتركت يده عليهم، وتسدلت الأمور حتى شملت جميع الزعماء والقضاة والكتيب في مصر. {cite:wafayat-ayan}
 
 ## نهايته
-صار يركب بسروج محلاة بالذهب والفضة ويجلس في دهليز قاعة لباس الخطباء بالجامع العتيق بمصر يستدعي الناس للمصادرة، إلى أن قتله المقداد والي مصر وصُلب عند الجسر. {cite:wafayat-ayan}
+كان يركب بسروج مزينة بالذهب والفضة، ويجلس في بهو قاعة الوعاظ في المسجد القديم في مصر يستدعي الناس للمصادرة — حتى قتله المقداد، حاكم مصر، وتم صله على الجسر. {cite:wafayat-ayan}

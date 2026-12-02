@@ -1,11 +1,12 @@
 ---
 id: person/burhan-al-din-al-sinjari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/burhan-al-din-al-sinjari.md}
 ---
 ## موجز
-برهان الدين السنجري قاضي القضاة؛ ولي قضاء مصر وحدها مدة في دولة الصالح ثم آذاه الوزير بهاء الدين ونكبه. {cite:shadharat-dhahab p. 690}
+برهان الدين السنجاري، قاضي القدت؛ شغل منصب قاضي مصر وحده لفترة في دولة الصالح، ثم أضر به الوزير بهاء الدين وألحقه بالمدمر. {cite:shadharat-dhahab p. 690}
 
-## تقلباته
-فلما مات ولي الوزارة للملك السعيد وبقي مدة ثم عزل وضربه الشجاعي، ثم ولي الوزارة ثانياً ثم عزل وأوذي، ثم ولي قضاء القضاة بالإقليم فتوفي بعد عشرين يوماً فيقال إنه سم، وولي بعده تقي الدين بن بنت الأعز. {cite:shadharat-dhahab p. 690}
+## انتكاساته
+عندما توفي الوزير، تولى منصب الوزير خلفا للملك السعيد، وبقي في المنصب لفترة، ثم عزل وضرب على يد الشجاعي؛ ثم أصبح وزيرا مرة أخرى، ثم أطيح به واعتدأ، ولاحقا رئيس القاضي للمحافظة، وتوفي بعد عشرين يوما. يقال إنه تم تسميمه، وخلفه تقي الدين بن بنت العاز. {cite:shadharat-dhahab p. 690}

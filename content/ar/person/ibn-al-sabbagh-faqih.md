@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-sabbagh-faqih
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ibn-al-sabbagh-faqih.md}
 ---
 ## موجز
-ابن الصباغ الفقيه الشافعي صاحب كتاب الشامل؛ لما فرغت المدرسة النظامية ببغداد سنة تسع وخمسين وأربعمائة وقرر للتدريس فيها أبو إسحاق الشيرازي فاختفى لقوله إن الموضع مغصوب، درس ابن الصباغ فيها عشرين يوماً حتى أجاب الشيرازي. {cite:muntazam-ibn-al-jawzi j.8 p.246; shadharat-dhahab p. 315}
+ابن الصباغ، الفقيه الشافعي، مؤلف *الشميل*؛ عندما اكتملت مدرسة نظامية في بغداد عام 459 وحصل أبو إسحاق الشيرازي على ثقتها، اختبأ — قائلا إن الموقع قد تم اغتصاب — حتى أن ابن الصباغ درس هناك لمدة عشرين يوما حتى استسلم الشيرازي. {cite:muntazam-ibn-al-jawzi j.8 p.246; shadharat-dhahab p. 315}
 
-## القيامة عليه
-ولما تكلم بعضهم في جواز جلوس ابن الصباغ في المدرسة وهو الذي قال «لولا أني ما أديت فيها الفرض لكنت من الهالكين» بلغ نظام الملك فقامت عليه القيامة. {cite:muntazam-ibn-al-jawzi j.8 p.598}
+## الصراخ
+عندما استند البعض إلى شرعية جلوس ابن الصباح في المدرسة — الذي قال: "لو لم أقم بواجبي هناك، لكنت ضائعا" — وصل هذا إلى نظام الملك وارتفعت السماء ضده. {cite:muntazam-ibn-al-jawzi j.8 p.598}

@@ -1,13 +1,13 @@
 ---
 id: person/muhammad-ibn-abi-al-qasim-al-hashimi
 lang: ar
-source_lang: ar
-translators: []
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b48, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/135-136" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-abi-al-qasim-al-hashimi.md}
 ---
 ## موجز
-محمد بن أبي القاسم الهاشمي مولاهم، كان من المؤانسين بذكره والمشهورين بالإجابة في دعوته، وقارب المائة. يترجم له [[person/abu-nuaym-al-asbahani-ahmad|أبو نعيم]] في الجزء العاشر من «[[work/hilyat-al-awliya|حلية الأولياء]]» ⁦(الترجمة 484)⁩ في الصفحة 135 وأول الصفحة 136. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}
+محمد بن أبي القاسم الهاشمي، موكليهم، ومن المقربين من ذكرى الله والمعروف باستجابته للصلاة؛ لقد اقترب من مئة عام. [[person/abu-nuaym-al-asbahani-ahmad|أبو نعم]] يعطيه إشعارا رقم 484 في المجلد العاشر من [[work/hilyat-al-awliya|هليات العولية]], في الصفحة 135 وبداية الصفحة 136. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}
 
-## وعظه للجبار
-روى محمد بن أبي القاسم، وكان قد قارب المائة، أنه وعظ جبارًا فأمر به فقُطعت يداه ورجلاه، وحُمل إلى متعبده، فجاء إخوانه يلومونه، فقال: لا تعزوني، ولكن هنّئوني بما ساق الله إليّ. ثم قال: إلهي، أصبحت في منزلة الرغائب أنظر إلى المجائب. إلهي، أنت تتودد بنعمك إلى من يؤذيك، فكيف توددك إلى من يؤذى فيك! {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}
+## تحذيره للطاغية
+روى محمد بن أبي القاسم، الذي اقترب من مئة عام، أنه وبخ طاغية فأمره بقطع يديه وقدميه، فحمل إلى عبادته. جاء إخوته ليلومه؛ قال: لا تعزيني، بل بارأني على ما جلبه لي الله. فقال: يا إلهي، لقد وصلت إلى مكان الرغبات وأرى العجائب. يا إلهي، تظهر محبتك لمن يؤذيك؛ كم تزيد محبتك تجاه من يتضرر من أجلك. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}

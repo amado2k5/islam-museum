@@ -1,14 +1,15 @@
 ---
 id: practice/sujud-tilawa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/practice/sujud-tilawa.md}
 ---
-## موجز
-السجود لغةً الخضوع والتطامن والتذلل ووضع الجبهة بالأرض؛ وخصّت الشريعة السجود بالركن المعروف من الصلاة وما يجري مجراه من سجود القرآن وسجود الشكر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}
+## نظرة عامة
+السجود هو التواضع، خفض النفس، ووضع الجبهة على الأرض؛ والشريعة احتفظت به للجزء المعروف من الصلاة وما يشبهه — سجود القرآن وسجود الامتنان. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}
 
-## سجود القرآن
-سجود التلاوة مما يجري مجرى سجود الصلاة عند الفقهاء؛ وقد قسّم الراغب السجود إلى سجود باختيار وهو للإنسان وبه يستحق الثواب، وسجود تسخير وهو للإنسان والحيوان والجماد دلالةً على كونها مخلوقة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}
+## السجود القرآني
+قسم الراغب السجود إلى إرادي — الذي ينتمي للإنسان ويحصل على الجزاء — وسجود الخضوع، الذي ينتمي للإنسان والحيوانات والأشياء الجامدة كشهادة صامتة على أنهم مخلوقون. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}
 
-## صفة السجود
-أكمل السجود أن يسجد على سبعة أعضاء: الجبهة مع الأنف واليدين والركبتين والقدمين، لحديث «أمرت أن أسجد على سبعة أعظم». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9406}
+## شكله
+أكثر السجود اكتمالا هو على سبعة أطراف: الجبهة مع الأنف، اليدان، الركبتان والقدمان — "أمرت أن أسجد على سبعة أطراف." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9406}

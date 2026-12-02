@@ -1,16 +1,18 @@
 ---
 id: person/marwan-ibn-abi-al-janub
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/marwan-ibn-abi-al-janub.md}
 ---
-## موجز
-مروان بن أبي الجنوب شاعر ذكرته مصادر المتحف في مجلس [[person/al-mutawakkil|المتوكل]]. {cite:tarikh-khulafa-minhaj-1434 p.541-542}
+
+## نظرة عامة
+مروان بن أبي الجنب، شاعر ذكرت مصادر المتحف في اجتماع [[person/al-mutawakkil|المتوكل]]. {cite:tarikh-khulafa-minhaj-1434 p.541-542}
 
 ## الجائزة
-ينقل السيوطي أن المتوكل أجازه على قصيدة بمئة ألف وعشرين ألفاً وخمسين ثوباً. ويروي أنه قال في الخليفة بيتاً معناه أنه خشي أن يطغى، وطلب إمساك العطاء، فأجابه المتوكل بأنه لن يمسك حتى يغرقه جوده. {cite:tarikh-khulafa-minhaj-1434 p.541-542}
+يروي السيوتي أن المتوكل كافأه على قصيدة بمئة وعشرين ألف وخمسين ثوبا. كما يروي أنه قال آية عن الخليفة تعني أنه كان يخشى أن يصبح طاغيا، وطلب حجب الهدايا. أجاب المتوكل بأنه لن يمنعها حتى يغرقه كرمه. {cite:tarikh-khulafa-minhaj-1434 p.541-542}
 
-## عند المسعودي
-يذكر المسعودي أنه قال شعراً في بيعة المتوكل لأولاده الثلاثة، وخاطب الخليفة بـ«يا عاشر الخلفاء». {cite:muruj-al-dhahab p.519-520}
+## في المسعودي
+يقول المسعودي إنه ألف أبيات عن قسم الولاء الذي ألقاه المتوكل لأبنائه الثلاثة، وخاطب الخليفة قائلا "يا عشر الخلفاء". {cite:muruj-al-dhahab p.519-520}
 
-يحتاج إلى مصدر إضافي: تاريخ مولده ووفاته ونسبه الكامل.
+تاريخ ميلاده، ووفاته، ونسبه الكامل يحتاج إلى مصدر إضافي.

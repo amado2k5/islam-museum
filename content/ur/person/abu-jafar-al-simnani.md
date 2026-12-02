@@ -2,16 +2,17 @@
 id: person/abu-jafar-al-simnani
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-jafar-al-simnani.md}
 ---
 ## جائزہ
-محمد بن احمد بن محمد، ابو جعفر سمنانی، قاضی۔ ابن الجوزی انہیں «المنتظم» میں 444ھ کی وفیات میں ذکر کرتے ہیں {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}۔ وہ 361ھ میں پیدا ہوئے اور بغداد میں رہائش اختیار کی {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}۔
+محمد ابن احمد بن محمد، ابو جعفر السیمانانی، قاضی۔ ابن الجوزی نے انہیں المنتزم میں ان لوگوں میں ذکر کیا ہے جو 444 ہجری میں وفات پا گئے۔ {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}. وہ 361 ہجری میں پیدا ہوئے اور بغداد میں آباد ہوئے {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
 
-## اساتذہ اور علم
-انہوں نے علی بن عمر سکری، دارقطنی، ابن حبابہ اور دوسروں سے روایت کی، اور ابن الجوزی انہیں عالم، صاحب فضل اور سخی بتاتے ہیں {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}۔
+## اساتذہ اور تعلیم
+یہ علی ابن عمر السکری، الدرکوتینی، ابن حباب اور دیگر سے ملتا ہے، اور ابن الجوزی نے انہیں تعلیم یافتہ، نیک اور فیاض قرار دیا ہے {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
 
-## ان کا مسلک اور مجلس
-ابن الجوزی کہتے ہیں کہ وہ اصول میں اشعری مسلک پر تھے، اور ان کے گھر میں مناظرے کی ایک مجلس ہوتی تھی {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}۔
+## ان کا اسکول اور اجتماع
+ابن الجوزی کہتے ہیں کہ بنیادی طور پر وہ الاشعری کا عہدہ رکھتے تھے، اور وہ اپنے گھر میں مباحثے کا اجتماع منعقد کرتے تھے {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
 
 ## وفات
-ان کی وفات 444ھ کے ربیع الاول میں موصل میں ہوئی جہاں وہ قاضی تھے، بینائی جاتی رہنے کے بعد {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}۔
+وہ ربیع الاول 444 ہجری میں موصل میں جہاں وہ جج تھے، اپنی بینائی کھونے کے بعد وفات پا گئے {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.

@@ -2,16 +2,16 @@
 id: person/abu-imran-al-fasi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-imran-al-fasi.md}
 ---
+## جائزہ
+ابو عمران الفاسی، جو پانچویں صدی میں قیروان کے مالکی مکتب کے شیخ تھے، جیسا کہ ابن خلدون نے "العبار" میں ذکر کیا ہے۔ {cite:tarikh-ibn-khaldun-ibar p. 1645}
 
-## خلاصہ
-ابو عمران الفاسی پانچویں صدی میں قیروان میں مالکی مذہب کے شیخ تھے، جیسا کہ ابن خلدون «العبر» میں ذکر کرتے ہیں {cite:tarikh-ibn-khaldun-ibar p. 1645}.
+## کدالا وفد
+کدالا کے وفد نے واپس آنے والے زائرین سے ملاقات کی اور ان سے کہا کہ وہ اپنے ایک شاگرد کو ان کے پاس بھیجیں۔ انہوں نے انہیں ایک مناسب شخص کی طرف رہنمائی کی اور حجاج بن زلو اللاماتی کو سیجلماسہ میں خط لکھا۔ {cite:tarikh-ibn-khaldun-ibar p. 1645}
 
-## کدالہ کا وفد
-کدالہ کا ایک وفد حج سے واپس آتے ہوئے ان سے ملا، تو انہوں نے درخواست کی کہ ان کے کسی شاگرد کو ان کے ساتھ بھیجا جائے۔ انہوں نے ان کے لیے ایک موزوں شخص کی طرف رہنمائی کی، اور سجلماسہ میں وجاج بن زلو اللمطی کے نام خط لکھا {cite:tarikh-ibn-khaldun-ibar p. 1645}.
+واج کو یہ کام سونپا گیا کہ وہ کسی ایسے شخص کو تلاش کریں جس پر وہ مذہب اور فقہ میں بھروسہ کر سکیں۔ {cite:tarikh-ibn-khaldun-ibar p. 1645}
 
-اور انہوں نے وجاج کو ہدایت دی کہ ان کے لیے ایسے شخص کو تلاش کریں جس کے دین اور فقہ پر اعتماد ہو {cite:tarikh-ibn-khaldun-ibar p. 1645}.
-
-## جس چیز کے لیے ماخذ درکار ہے
-ان کا پورا نام اور وفات کی تاریخ کے لیے دوسرے ماخذ کی ضرورت ہے۔
+## محققین کے لیے نوٹس
+- ان کا مکمل نام اور وفات کی تاریخ اضافی ذرائع کی ضرورت ہے۔

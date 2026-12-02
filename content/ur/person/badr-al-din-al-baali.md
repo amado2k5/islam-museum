@@ -2,10 +2,11 @@
 id: person/badr-al-din-al-baali
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/badr-al-din-al-baali.md}
 ---
 ## جائزہ
-محمد بن علی بن احمد بن عمر بن یعلیٰ، ابو عبد اللہ، بدر الدین بعلی، بعلبک میں حنابلہ کے شیخ تھے، اور وہاں فتویٰ کا دارومدار انہی پر تھا۔ زرکلی ان کی وفات 778ھ بمطابق 1376ء بتاتے ہیں اور سالِ ولادت نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 286}۔
+محمد ابن علی ابن احمد بن عمر بن یعالہ، ابو عبداللہ، جنہیں بدرالدین البالی کہا جاتا ہے، بعلبک کے حنبلی شیخ تھے، اور انہوں نے اس علاقے میں قانونی فیصلے جاری کیے۔ الزرکلی ان کی وفات کو 778 ہجری ⁦(1376 عیسوی)⁩ میں بیان کرتے ہیں، بغیر اس کی پیدائش کا سال بتائے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 286}.
 
 ## تصانیف
-زرکلی ان کی «مختصر الفتاویٰ المصریہ» کا ذکر کرتے ہیں جو مطبوع ہے اور جس کا نام انہوں نے «التسہیل» رکھا؛ یہ «الدرر المضیہ من الفتاویٰ المصریہ» کا اختصار ہے، جسے زرکلی [[person/ibn-taymiyya|ابن تیمیہ]] کی طرف منسوب کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 286}۔
+الزرکلی اپنی کتاب کو مختصر الفتاوے المصریہ چھپی ہوئی فتوے کہتے ہیں، جسے انہوں نے المشعل کا نام دیا؛ وہ مصری فتووں سے کتاب الدرار المدیا کا خلاصہ کرتے ہیں، جسے الزرکلی نے منسوب کیا ہے [[person/ibn-taymiyya|ابن تیمیہ]] {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 286}.

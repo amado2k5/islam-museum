@@ -1,11 +1,12 @@
 ---
 id: person/fakhr-al-din-ibn-al-shaykh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/fakhr-al-din-ibn-al-shaykh.md}
 ---
-## موجز
-فخر الدين ابن الشيخ، ابن شيخ الشيوخ صدر الدين الجويني، نائب السلطنة؛ كان رئيساً محتشماً سيداً معظماً ذا عقل ورأي ودهاء وشجاعة وكرم. {cite:shadharat-dhahab p. 246-247}
+## نظرة عامة
+فخر الدين بن الشيخ، ابن الشيخ الشيخ الشيخ صدر الدين الجويني، نائب السلطنة؛ زعيم محترم، سيد موقر في العقل والحكم والمكر والشجاعة والكرم. {cite:shadharat-dhahab p. 246-247}
 
-## سجنه ومعاركه
-سجنه السلطان سنة أربعين وقاسى شدائد وبقي في الحسن ثلاث سنين ثم أخرجه وأنعم عليه وقدمه على الجيش؛ قاد فتح عسقلان وطبرية سنة أربع وأربعين، وكان بدمياط يوم نازلها الفرنج سنة سبع وأربعين، وطُعن يوم المنصورة فجاءته ضربتان في وجهه فسقط. {cite:shadharat-dhahab p. 246-247}
+## السجن والمعارك
+سجنه السلطان في عام 640؛ تحمل المصاعب وبقي في الحصن ثلاث سنوات، ثم أفرج عنه وتكرمه ووضع في الجيش. قاد فتح عسقلان وطبرية في 644، وكان في دمياط يوم حاصرها الفرنجة عام 647، وفي يوم منصوره طعن — ضربتان في وجهه وسقط. {cite:shadharat-dhahab p. 246-247}

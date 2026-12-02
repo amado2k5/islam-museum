@@ -2,12 +2,13 @@
 id: person/sayah-al-sindi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sayah-al-sindi.md}
 ---
-## خلاصہ
-سیاہ سندی سندھ کے ایک سردار تھے، جن کا واقعہ خلافتِ [[person/umar-ibn-al-khattab|عمر بن خطاب]] کے دور میں اہواز کی فتح کے سیاق میں آتا ہے۔ {cite:umayyad-birth-to-fall-2006 p. 111}
+## جائزہ
+صیہ السندی، سندھ کے ایک رہنما۔ ان کی رپورٹ خلافت کے دوران اہواز کی فتح کے سیاق و سباق میں آتی ہے [[person/umar-ibn-al-khattab|عمر ابن الخطاب]] {cite:umayyad-birth-to-fall-2006 p. 111}.
 
-## ان کا اسلام اور ان کی قوم
-انہوں نے [[person/abu-musa-al-ashari|ابو موسیٰ اشعری]] سے درخواست کی کہ وہ اور ان کی قوم اسلام میں داخل ہو جائیں، اس شرط پر کہ وہ ان کے ساتھ مل کر عجمیوں سے جنگ کریں گے، اور انہوں نے ان کے لیے وظیفہ اور جہاں چاہیں رہنے کی اجازت مانگی۔ ابو موسیٰ نے عمر کو لکھا تو عمر نے منظوری دے دی۔ {cite:umayyad-birth-to-fall-2006 p. 111}
+## اس کی تبدیلی اور اس کے لوگ
+پوچھو [[person/abu-musa-al-ashari|ابو موسیٰ الاشاراری]] انہوں نے اور ان کے لوگوں نے اسلام قبول کیا اس شرط پر کہ وہ ان کے ساتھ غیر عربوں کے خلاف لڑیں، اور جہاں چاہیں ان کے لیے تنخواہ اور رہائش مقرر کریں۔ ابو موسیٰ نے عمر کو خط لکھا، جس نے اتفاق کیا {cite:umayyad-birth-to-fall-2006 p. 111}.
 
-فتح کے بعد وہ بصرہ میں اترے اور [[group/banu-tamim|بنو تمیم]] کے حلیف بن گئے، اور ان میں سے بہت سے لوگ بیت المال اور صرافی کے کاموں میں لگ گئے۔ {cite:umayyad-birth-to-fall-2006 p. 111}
+فتح کے بعد، وہ بصرہ میں آباد ہوئے اور اتحادی بن گئے [[group/banu-tamim|بنی تمیم]]، ان میں سے بہت سے خزانے اور پیسے کے تبادلے میں کام کرتے تھے {cite:umayyad-birth-to-fall-2006 p. 111}.

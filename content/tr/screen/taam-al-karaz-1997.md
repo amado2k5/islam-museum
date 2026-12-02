@@ -2,12 +2,12 @@
 id: screen/taam-al-karaz-1997
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/screen/taam-al-karaz-1997.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/screen/taam-al-karaz-1997.md}
 ---
 
 ## Özet
-"Kirazın Tadı", [[person/abbas-kiarostami|Abbas Kiarostami'nin yönettiği, çağdaş Müslüman yaşamını konu alan 1997 yapımı bir İran filmidir]]. Filmin en öne çıkan oyuncularından biri [[person/homayoun-ershadi|Homayoun Ershadi'dir]]. Kiarostami'nin Altın Palmiye ödüllü filmi, Tahran'da intihar etmesi durumunda kendisini gömecek birini arayan bir adamın hikayesini anlatır; yaşam ve ölüm hakkındaki dini tartışmalar anlatı içinde kesişir. {cite:wikidata} {cite:imdb}
+"Kirazların Tadı", 1997 yılında vizyona giren, İran tarafından yapımcılığı ve yönetmenliğini üstlenen, çağdaş İslam yaşamı hakkında bir filmdir [[person/abbas-kiarostami|Abbas Kiarostami]]. En önde gelen temsilcilerinden biri [[person/homayoun-ershadi|Kendisi Humayun Erchardi'dir]]. Altın Palme kazanan Abbas Kiarostami'nin filmi, intihar ederse yardım edecek birini arayan bir adamın Tahran'da araba kullanmasını anlatıyor; film, yaşam ve ölüm üzerine dini tartışmalarla kesişiyor. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Aldığı ödüller ve onurlar arasında Altın Palmiye de bulunmaktadır. {cite:wikidata}
+Aldığı ödüller ve onurlar arasında Altın Palmiye. {cite:wikidata}

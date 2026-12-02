@@ -1,20 +1,21 @@
 ---
 id: person/sharif-sharifov
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sharif-sharifov.md}
 ---
 
 # شريف شريفوف
 
 ## موجز
 
-شريف نايدهاجافوفيتش شريفوف ⁦(وُلد في 11 نوفمبر 1988 في غونوخ، مقاطعة شارودينسكي، داغستان)⁩ مصارع روسي أذربيجاني في المصارعة الحرة، من أصل أفاري.{cite:wikipedia-sharif-sharifov-ar}
+شريف نايدهافوفيتش شريفوف ⁦(ولد في 11 نوفمبر 1988 في غونوخ، منطقة تشارودينسكي، داغستان)⁩ هو مصارع حر سابق روسي-أذربيجاني.{cite:wikipedia-sharif-sharifov-en}
 
-## مسيرته
+## المسيرة المهنية
 
-فاز بالميدالية الذهبية في الألعاب الأولمبية الصيفية 2012 في لندن في وزن 84 كغ بعد فوزه على البورتوريكي خايمي إسبينال، وبالميدالية البرونزية في أولمبياد ريو 2016 في وزن 86 كغ.{cite:wikipedia-sharif-sharifov-ar}{cite:wikipedia-sharif-sharifov-en} وكان بطل العالم سنة 2011 في إسطنبول وبطل أوروبا سنة 2019، ونال برونزية ألعاب التضامن الإسلامي 2017 في باكو.{cite:wikipedia-sharif-sharifov-en}
+فاز بلقب العالم في إسطنبول عام 2011 واللقب الأوروبي عام 2019، وأنهى البطولة الأولى في بطولة العالم كما حصل على برونزية في بطولة أوروبا في وقت سابق من مسيرته.{cite:wikipedia-sharif-sharifov-en} في أولمبياد لندن 2012 فاز بالميدالية الذهبية في سباق 84 كجم، متغلبا على خايمي إسبينال من بورتو ريكو.{cite:wikipedia-sharif-sharifov-en} في ريو 2016 فاز بالبرونزية في فئة 86 كجم، متفوقا على بي شينغفينغ وزبيغنيو بارانوفسكي، وخسر أمام عبد الرشيد سادولايف، وتغلب على بيدرو سيبالوس في التصفيات.{cite:wikipedia-sharif-sharifov-en} كما حصل على الميدالية البرونزية في ألعاب التضامن الإسلامية 2017 في باكو.{cite:wikipedia-sharif-sharifov-en} تذكر المقالة العربية أصله كأفار ومقر إقامته في مخاتشكالا في روسيا.{cite:wikipedia-sharif-sharifov-ar}
 
 ## المراجع
 
-{{cite:wikipedia-sharif-sharifov-ar}} {{cite:wikipedia-sharif-sharifov-en}} {{cite:wikipedia-sharif-sharifov-az}} {{cite:wikidata-sharif-sharifov}}
+{{cite:wikipedia-sharif-sharifov-en}} {{cite:wikipedia-sharif-sharifov-az}} {{cite:wikipedia-sharif-sharifov-ar}} {{cite:wikidata-sharif-sharifov}}

@@ -1,14 +1,15 @@
 ---
 id: person/al-masarjisi-abu-al-hasan
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/al-masarjisi-abu-al-hasan.md}
 ---
-## Overview
-Abu al-Hasan Muhammad ibn Ali ibn Sahl al-Masarjisi, a Shafi'i jurist, who died in 383 AH. {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+## Summary
+Abu al-Hasan Muhammad ibn Ali ibn Sahl al-Masarjisi, a Shafi'i jurist, died in 383 AH {cite:tabaqat-fuqaha-abbas-1981 p. 61}.
 
-## Studies and teaching
-He studied under [[person/abu-ishaq-ibrahim-al-marwazi|Abu Ishaq al-Marwazi]] and went out with him to Egypt, and he was a master of the school. He taught at Nishapur, and its jurists took from him. The judge Abu al-Tayyib al-Tabari, al-Shirazi's teacher, studied jurisprudence under him. {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+## Jurisprudence and Teaching
+He studied law under the guidance of [[person/abu-ishaq-ibrahim-al-marwazi|Abu Ishaq al-Marwazi]] and traveled to Egypt. He was very well versed in the school of thought {cite:tabaqat-fuqaha-abbas-1981 p. 61}. He taught at Nishapur and studied his legal scholars from him. Therefore, Hakim Abu al-Tayyib al-Tabari, al-Shirazi's teacher {cite:tabaqat-fuqaha-abbas-1981 p. 61}, studying law.
 
-## Notes for researchers
-- Al-Shirazi gives 383 AH as the year of his death; the editor's note says that Ibn Khallikan gives 384 AH. {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+## Note to Researchers
+- According to al-Shirazi, the year of death was 383 AH, and in the editor's footnotes, Ibn Khallikan mentioned 384 AH. {cite:tabaqat-fuqaha-abbas-1981 p. 61}.

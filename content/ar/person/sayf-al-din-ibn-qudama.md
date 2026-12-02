@@ -1,11 +1,12 @@
 ---
 id: person/sayf-al-din-ibn-qudama
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sayf-al-din-ibn-qudama.md}
 ---
-## موجز
-سيف الدين ابن قدامة الحافظ الحنبلي، ابن شيخ الإسلام موفق الدين ابن قدامة؛ ولد بالجبل وسمع من جده الكثير ومن أبي اليمن الكندي ورحل فسمع ببغداد، وكتب بخطه الكثير وصنف. {cite:shadharat-dhahab p. 225}
+## نظرة عامة
+سيف الدين بن قدمة، حافظ الحنبلي — ابن شيخ الإسلام موفق الدين بن قدمة؛ ولد في الجبل، سمع الكثير من جده ومن أبو اليمن الكيندي، سافر وسمعه في بغداد، كتب الكثير بخط يده وكتب التأليف. {cite:shadharat-dhahab p. 225}
 
-## ثناء الذهبي
-قال الذهبي: كان ثقة حافظاً ذكياً متيقظاً مليح الخط عاملاً بالأثر آمراً بالمعروف قوالاً بالحق، ولو طال عمره لساد أهل زمانه علماً وعملاً؛ وألف مجلداً كبيراً في الرد على الحافظ محمد بن طاهر المقدسي بإباحته للسماع. {cite:shadharat-dhahab p. 225}
+## مدح الظهابي
+قال الذاهابي إنه "جدير بالثقة، حافظ ذكي، يقظ، ذو يد بارعة، يعمل بالأثر، يأمر بالحق ويقول الحق — ولو كانت حياته طويلة لكان قاد معاصريه في المعرفة والأعمال"؛ ألف مجلدا كبيرا يدحض فيه الحافظ محمد بن طاهر المقدسي بإذن السام. {cite:shadharat-dhahab p. 225}

@@ -2,14 +2,13 @@
 id: person/molla-sinan-al-din-yusuf
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/molla-sinan-al-din-yusuf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/molla-sinan-al-din-yusuf.md}
 ---
+## Mulla Sinan al-Din Yusuf bin Khidr Bey
 
-## Mulla Sinan al-Din Yusuf ibn Khidr Bey
+Mulla Sinan al-Din Yusuf ibn Khadr Bey, seorang Hanafi. Ia adalah seorang terpelajar dengan pengetahuan luas tentang ilmu rasional dan wahyu, memiliki kecerdasan yang tajam dan tajam. Karena kecerdasannya, sifatnya menimbulkan keraguan dan keberatan, dan ia jarang peduli untuk membuktikan kebenaran pertanyaan. Ayahnya menegurnya karena hal itu, dan suatu kali, saat mereka makan daging bersama, ia berkata kepadanya: "Kecurigaanmu sudah sampai pada titik di mana kau mungkin curiga hidangan ini terbuat dari tembaga." Ia menjawab bahwa itu mungkin, karena indra bisa saja melayang. Ayahnya marah dan membenturkan kepalanya ke piring.
 
-Mulla Sinan al-Din Yusuf ibn Khidr Bek al-Hanafi; ia adalah pria yang berbudi luhur yang sangat memahami ilmu pengetahuan, rasionalitasnya, dan putusan hukum, memiliki kecerdasan dan wawasan. Pikiran tajamnya sering menimbulkan keraguan dan kecurigaan, dan ia jarang memperhatikan penyelidikan. Ayahnya bahkan menegurnya karena hal itu, mengatakan bahwa suatu hari, saat makan daging bersamanya, keraguan telah mencapai tingkat di mana seseorang mungkin meragukan bahwa piring ini terbuat dari tembaga. Ia berkata, 'Mungkin karena indra memiliki kesalahan.' Ayahnya marah dan memukul kepalanya dengan piring itu.
+Ketika ayahnya meninggal, usianya sekitar dua puluh tahun. Sultan Muhammad memberinya salah satu dari delapan kolej, kemudian sebuah rumah hadis di Edirne, dan kemudian menjadikannya guru pribadinya. Dia taat pada kebersamaannya dan tidak pernah jauh dari itu. Ketika budak yang dibebaskan Ali al-Qashji datang, dia belajar ilmu matematika bersamanya dan menulis komentar atas komentar al-Jaghmini tentang Qadi Zada. Sultan mengangkatnya menjadi menteri pada tahun 875 H. Kemudian, perselisihan pecah antara dia dan sultan, yang berujung pada pemecatan dan penahanannya. Para ulama kota berkumpul dan mengatakan bahwa dia harus dibebaskan, jika tidak mereka akan membakar buku-buku mereka di Mahkamah Agung dan meninggalkan kekuasaan raja. Dia kemudian dibawa masuk, diserahkan kepada mereka, dan ditugaskan sebagai hakim Hisar al-Sufla selain perguruan tingginya.
 
-Ketika ayahnya meninggal, ia berusia sekitar dua puluh tahun, sehingga Sultan Muhammad memberinya salah satu dari delapan sekolah. Ia kemudian mengajar Hadits di Edirne, kemudian menjadikannya guru, mendedikasikan diri pada perusahaannya, dan tidak pernah meninggalkannya. Ketika Moulay Ali al-Qushji datang, ia belajar ilmu matematika darinya dan menulis catatan pinggir pada komentar al-Jaghmini tentang Qadi Zada. Sultan mengangkatnya sebagai menteri pada tahun 1975. Kemudian terjadi kesepakatan antara ia dan Sultan yang menyebabkan ia dipecat dan dipenjara. Para ulama kota berkumpul dan mengatakan ia harus dibebaskan, jika tidak kami akan membakar buku-buku kami di Pengadilan Tinggi dan meninggalkan kerajaannya. Ia diusir dan diserahkan kepada mereka, yang memberinya distrik bawah Sisar beserta sekolahnya.
-
-Ia meninggal sekitar tahun delapan ratus sembilan puluh satu {cite:shadharat-dhahab p. 351-352}.
+Ia meninggal sekitar tahun 891 AH {cite:shadharat-dhahab p. 351-352}.

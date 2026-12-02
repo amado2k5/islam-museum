@@ -2,12 +2,11 @@
 id: screen/qamar-bani-hashim-2008
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/screen/qamar-bani-hashim-2008.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/screen/qamar-bani-hashim-2008.md}
 ---
-
-## Özet
-"Qamar Bani Haşim", Suriye tarafından üretilen ve Mohammed Al-Sheikh Najib [[person/q12239794|'in yönettiği 2008 yılında yayımlanan tarihi bir drama]] dizisidir. Muhammed Aziziya tarafından hazırlanan, Banu Haşim'i Abdul Muttalib'den Peygamber'in misyonuna kadar anlatan bir Suriye dizisi; Peygamber'in izini göstererek tasvir etme sorusuna, görevden önce Mekke'nin hikayesini anlatır. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Qamar Bani Hashim", 2008 yılında yayınlanan, Suriye'de yapımcılığını ve yönetmenliğini üstlenen tarihi bir drama dizisidir [[person/q12239794|Mohamed Sheikh Najib]]. Muhammed Aziziyah tarafından yazılan ve Banu Haşim hakkında yazılmış bir Suriye dizisidir; Abdul Muttalib'den Peygamber'in misyonuna kadar, Peygamber'in kişiliğinden çok etkisini göstererek temsil etme sorusuna yanıt verir ve Peygamberlik arifesinde Mekke'nin hikayesini anlatır. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, [[person/muhammad|İslam öncesi Muhammed]], [[place/mecca|Mekke]] ve [[period/pre-islamic-arabia|Arap Yarımadası'nı ele]] alır. Peygamber şahsen yer almaz.
+Bu çalışma ele alınmaktadır [[person/muhammad|Muhammed]], [[place/mecca|Mekke'den]] و [[period/pre-islamic-arabia|İslam'dan önce Arapçadan]]. Peygamber kendini göstermez.

@@ -4,12 +4,12 @@ lang: ur
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker H), translation"]
 status:
-  review: published
+ review: published
 provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/welch-india-art-and-culture-1985, printed pp. 129-130"
+ generated_by: "Claude Code (OCR-harvest worker H)"
+ model: claude-opus-5-5
+ run: ocr-harvest-2026-11-04
+ source: "source/welch-india-art-and-culture-1985, printed pp. 129-130"
 ---
 ## جائزہ
 شہزادہ دانیال بنگال کے سلطان [[person/alauddin-husain-shah-bengal|علاء الدین حسین شاہ]] ⁦(حکومت 1493–1518)⁩ کے بیٹے تھے؛ سائمن ڈگبی نے، جنہوں نے ان کا کتبہ پہلی بار ترجمہ کیا، انہیں حسین شاہ کے اٹھارہ بیٹوں میں سے ایک بتایا۔ {cite:welch-india-art-and-culture-1985 p. 130}

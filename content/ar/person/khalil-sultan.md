@@ -1,13 +1,14 @@
 ---
 id: person/khalil-sultan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/khalil-sultan.md}
 ---
 ## موجز
 
-وُلد خليل سلطان في هراة في 24 جمادى الثانية 786هـ ⁦(13 أغسطس 1384م)⁩، وهو ابن [[person/miran-shah|ميران شاه]] من زوجته سوين بيك الملقبة بخانزاده، وحفيد [[person/timur-lang|تيمور]] من جهة أبيه.{cite:wikipedia-khalil-sultan-en}{cite:wikidata-khalil-sultan} نال في حياة جده حظوة خاصة، وتميّز في حملة الهند، ومُنح سنة 1402 حكم وادي فرغانة.{cite:wikipedia-khalil-sultan-en}
+ولد خليل سلطان في هرات في 24 جمادة الثانية 786 ه ⁦(13 أغسطس 1384 م)⁩. كان الابن [[person/miran-shah|ميران شاه]] وزوجته سوين بيغ، الملقب بخانزاده، وأحفاده [[person/timur-lang|الشرق]] من جهة والده. {cite:wikipedia-khalil-sultan-en}{cite:wikidata-khalil-sultan} تلقى معاملة خاصة خلال حياة جده، وأظهر إنجازاته في الحملة في الهند، ومنح السلطة على وادي فرغانة في عام 1402. {cite:wikipedia-khalil-sultan-en}
 
-ولما توفي تيمور سنة 1405 رأى خليل نفسه وريثه، فاستولى على سمرقند وعلى خزانة جده، ونصَّب الأمير الطفل محمد جهانكير خاناً صورياً، وضرب السكة باسمه وقُرئت الخطبة له.{cite:wikipedia-khalil-sultan-en} لكن موقفه أخذ يضعف: كرهه نبلاء سمرقند لنفوذ زوجته شاد ملك آغا التي يصوّرها التراث الروائي المعادي سبباً لكثير من أخطائه — ويحذّر وودز من أن هذه الصورة من صنع رواية خصومة — وضربت المجاعة المدينة في عهده.{cite:wikipedia-khalil-sultan-en} وفي 13 مايو 1409 دخل عمه شاه رخ سمرقند دون قتال، فسلَّم خليل نفسه إليه، فأعاد إليه زوجته الأسيرة وعيَّنه حاكماً على الريّ.{cite:wikipedia-khalil-sultan-en}
+عندما توفي تيمور في عام 1405، اعتبر خليل نفسه وريثه، فاستولى على سمرقند وخزينة جده، وعين الأمير الشاب محمد جهانغير خانا دمية، وسك عملات باسمه، وألقيت خطبة الجمعة باسمه. {cite:wikipedia-khalil-sultan-en} ومع ذلك، بدأ موقعه يضعف: فقد كرهه نبلاء سمرقند بسبب تأثير زوجته شاد مالك آغا، التي كانت تصنف حسب التقاليد العدائية كسبب للعديد من أخطائه—وحذر وودز من أن هذا التصوير كان نتاج روايات معادية—وضرب المدينة المجاعة خلال حكمه. {cite:wikipedia-khalil-sultan-en} في 13 مايو 1409، دخل عمه شاروخان سمرقند دون مقاومة، واستسلم له خليل. أعاد شاروخان زوجته الأسيرة إليه وعينها حاكمة للري. {cite:wikipedia-khalil-sultan-en}
 
-توفي خليل سلطان في الريّ في 3 نوفمبر 1411 ⁦(وتجعل ويكي بيانات وفاته في 4 نوفمبر)⁩.{cite:wikipedia-khalil-sultan-en}{cite:wikidata-khalil-sultan} قال حافظ أبرو و«نسخ جهان آرا» إنه مات بمرض، وعدَّ وودز موته طبيعياً، أما ابن عربشاه فزعم أن شاه رخ دسَّ له السم — وهو زعم لا يسلّم به وودز.{cite:wikipedia-khalil-sultan-en}
+توفي خليل سلطان في راي في 3 نوفمبر 1411 ⁦(ويكيداتا تذكر تاريخ وفاته في 4 نوفمبر)⁩.{cite:wikipedia-khalil-sultan-en}{cite:wikidata-khalil-sultan} قال حافظ أبرو ونسخ جهان آرا إنه توفي بسبب المرض، واعتبر وودز موته طبيعيا، بينما ادعى ابن عربشاه أن شاروخان سممه—وهو ادعاء لم يقبله وودز.{cite:wikipedia-khalil-sultan-en}

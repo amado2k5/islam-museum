@@ -1,14 +1,15 @@
 ---
 id: person/hanzala-ibn-khalid-abu-malik
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/hanzala-ibn-khalid-abu-malik.md}
 ---
 
 ## Overview
-Hanzala ibn Khalid al-Tamimi, known as Abu Malik, from Qazvin, mentioned by al-Baladhuri in "The Conquests of the Lands". {cite:futuh-buldan-maarif-1407}.
+Hanzala ibn Khalid al-Tamimi, known as Abu Malik of Qazvin, mentioned by al-Baladhuri in "The Conquests of the Lands." {cite:futuh-buldan-maarif-1407}.
 
-## The matter of Dastabi
-Al-Baladhuri reports that he worked until all of Dastabi was assigned to Qazvin, after it had been divided between al-Rayy and Hamadhan. A man of his own town heard him say: "I gathered it, and I am Abu Malik." He answered him: "Rather, you have ruined it, and you are Abu Halik." {cite:futuh-buldan-maarif-1407}.
+## The Dastabi question
+Al-Baladhuri reports that he worked until all of Dastabi was assigned to Qazvin, after it had been divided between al-Rayy and Hamadhan. A man from his own city heard him say: "I have gathered it, and I am Abu Malik." He replied: "On the contrary, you have ruined it, and you are Abu Halik." {cite:futuh-buldan-maarif-1407}.
 
 The page number is not recorded in the data.

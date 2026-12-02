@@ -1,17 +1,18 @@
 ---
 id: question/what-are-five-pillars
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/question/what-are-five-pillars.md}
 ---
 
-## الجواب المختصر
-أركان الإسلام الخمسة كما يذكرها الحديث الصحيح: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإيتاء الزكاة، وصوم رمضان، وحج البيت لمن استطاع.
+## الإجابة المختصرة
+الأعمدة الخمسة للإسلام، كما ذكرها الحديث الصحيح: الشهادة على أنه لا إله إلا الله وأن محمد رسول الله؛ إقامة الصلاة؛ إعطاء الزكاة؛ الصيام في رمضان؛ والحج إلى البيت لمن يستطيع.
 
-## الجواب المفصل
-أركان الإسلام الخمسة هي الأعمال التي بُني عليها الإسلام في الحديث الصحيح {cite:sahih-al-bukhari 8}، وتفصيلها في مدخل [[concept/five-pillars|أركان الإسلام الخمسة]].
-وهي: الشهادة، ثم [[practice/salah|الصلاة]]، ثم [[practice/zakat|الزكاة]]، ثم [[practice/sawm-ramadan|صيام رمضان]]، ثم [[practice/hajj|الحج]] لمن استطاع إليه سبيلاً.
-والركن الأول هو [[concept/shahada|الشهادة]]، وهو الباب الذي يدخل منه المسلم إلى الإسلام، ويرتبط به [[concept/tawhid|التوحيد]] أصل العقيدة.
+## إجابة مفصلة
+الأعمدة الخمسة للإسلام هي الأفعال التي بني عليها الإسلام، كما تقول الحديث الصحيح {cite:sahih-al-bukhari 8}. تفاصيلهم موجودة في الإدخال على [[concept/five-pillars|الأعمدة الخمسة للإسلام]].
+هي: الشهادة إذا [[practice/salah|الصلاة]]، إذن [[practice/zakat|الزكاة]]، إذن [[practice/sawm-ramadan|صيام رمضان]]، إذن [[practice/hajj|الحج]] لمن يستطيع القيام بالرحلة.
+العمود الأول هو [[concept/shahada|الشهادة]]، البوابة التي يدخل منها المسلم الإسلام. وهي مرتبطة ب [[concept/tawhid|توحيد]]، جذر الإيمان.
 
 ## ما لم يُذكر هنا
-التفاصيل والخلافات تُضاف في مداخلها المرتبطة.
+تضاف التفاصيل والخلافات في الإدخالات ذات الصلة.

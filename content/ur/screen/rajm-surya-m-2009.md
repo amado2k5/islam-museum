@@ -2,10 +2,11 @@
 id: screen/rajm-surya-m-2009
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/rajm-surya-m-2009.md}
 ---
-## خلاصہ
-«ثریا ایم کی سنگساری» ایک فلم ہے جو 2009ء میں امریکہ اور ایران کی پروڈکشن میں بنی، جسے [[person/cyrus-nowrasteh|سائرس نوراستہ]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/shohreh-aghdashloo|شہرہ آغداشلو]]، [[person/mozhan-marno|موژان مارنو]]، [[person/jim-caviezel|جم کیویزیل]]، [[person/parviz-sayyad|None]] اور [[person/vida-ghahremani|None]] شامل ہیں۔ ایک امریکی-ایرانی فلم جو ثریا منوچہری کی کہانی پر ہے، جنہیں ناحق زنا کا الزام لگا کر ایک ایرانی گاؤں میں سنگسار کیا گیا؛ صحافی فریدون صاحب جام کی کتاب پر مبنی۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"سوریا ایم پر سنگسار کرنا" معاصر اسلامی زندگی کے بارے میں ایک فلم ہے، جو 2009 میں ریلیز ہوئی، امریکہ اور ایران میں تیار کی گئی، اور ہدایت کاری میں [[person/cyrus-nowrasteh|سائرس نوراسٹے]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/shohreh-aghdashloo|آغداشلو کی شہرت]], [[person/mozhan-marno|موزھان مارنو]], [[person/jim-caviezel|جم کیویزل]], [[person/parviz-sayyad|کچھ نہیں]] و [[person/vida-ghahremani|کچھ نہیں]]. ایک امریکی-ایرانی فلم جو ثریا منوشھری کی کہانی پر مبنی ہے، جنہیں ایک ایرانی گاؤں میں ناجائز طور پر کا الزام لگا کر سنگسار کیا گیا، اور یہ فلم صحافی فریدون صاحبجام کی کتاب پر مبنی ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-اس کے ریکارڈ شدہ انعامات اور اعزازات میں شامل ہیں: Satellite Award for Best Actress – Motion Picture۔ {cite:wikidata}
+ان کے لیے ریکارڈ کیے گئے ایوارڈز اور اعزازات میں شامل ہیں: سیٹلائٹ ایوارڈ برائے بہترین اداکارہ – فلم۔ {cite:wikidata}

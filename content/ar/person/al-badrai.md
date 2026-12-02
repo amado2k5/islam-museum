@@ -1,11 +1,12 @@
 ---
 id: person/al-badrai
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-badrai.md}
 ---
-## موجز
-البدرائي العلامة الفرضي؛ درس بالنظامية وترسل غير مرة وحدث بحلب ودمشق ومصر وبغداد، وبنى بدمشق المدرسة الكبيرة المشهورة به المعروفة بالبدرائية. {cite:shadharat-dhahab p. 277}
+## نظرة عامة
+البدرائي، العالم الفارائي؛ درس في النظامية، وأجرى مراسلات الديوان أكثر من مرة، ونقل إلى حلب ودمشق ومصر وبغداد؛ وبنى في دمشق المدرسة الكبرى التي سميت باسمه، البدرعية. {cite:shadharat-dhahab p. 277}
 
-## ثناؤه
-قال الذهبي: كان فقيهاً عالماً ديناً صدراً محتشماً جليل القدر وافر الحرمة متواضعاً دمث الأخلاق منبسطاً؛ وولي القضاء ببغداد على كره وتوفي بعد خمسة عشر يوماً في ذي القعدة وعافاه الله من كائنة التتار؛ قال السيوطي: نسبة إلى بادرايا قرية من عمل واسط. {cite:shadharat-dhahab p. 277}
+## مديح
+قال الذاهابي إنه "فقه-عالم، تقي، شخصية محترمة، متحفظة، ذات قيمة نبيلة وقداسة وفيرة، متواضع، لطيف الطبع، وقريب منها"؛ تولى حكم بغداد على مضض وتوفي بعد خمسة عشر يوما في ذو القعدة — فقد أنقذه الله من مصائب التتار. السيوتي: من بدرية، قرية في أراضي الوسيط. {cite:shadharat-dhahab p. 277}

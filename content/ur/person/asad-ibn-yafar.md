@@ -2,13 +2,14 @@
 id: person/asad-ibn-yafar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/asad-ibn-yafar.md}
 ---
-## خلاصہ
-اسعد بن یعفر قلعۂ کحلان کے صاحب تھے جو وہیں مقیم تھے، اور 332ھ میں یمن کے مخالیف کے حاکم تھے اور وہاں بہت معزز تھے۔ {cite:muruj-al-dhahab p.540}
+## جائزہ
+اسعد بن یسعد، جو کہلان قلعے کے مالک تھے جہاں وہ رہتے تھے، اور 332 ہجری میں یمن کے علاقوں کے گورنر تھے، وہاں احترام اور احترام کے لیے مقیم تھے۔ {cite:muruj-al-dhahab p.540}
 
-## غمدان
-اسعد نے غمدان بنانے کا ارادہ کیا، تو یحییٰ بن حسین حسنی نے انہیں مشورہ دیا کہ اس میں ہاتھ نہ ڈالیں، کیونکہ اس کی تعمیر ایک ایسے لڑکے کے ہاتھوں ہوگی جو سبا اور مآرب کی سرزمین سے نکلے گا۔ {cite:muruj-al-dhahab p.540}
+## گھومدان
+وہ قمدان تعمیر کرنا چاہتے تھے، اور یحییٰ ابن حسین نے انہیں نصیحت کی کہ وہ اس میں مداخلت نہ کریں کیونکہ اس کی تعمیر ایک لڑکے کرے گا جو صبا اور عرب کی سرزمین چھوڑ چکا تھا۔ {cite:muruj-al-dhahab p.540}
 
 ## نوٹس
-- واحد ماخذ مسعودی کی «مروج الذہب» ہے؛ اضافی ماخذ کی ضرورت ہے۔ شناخت «asad-ibn-yafar» اور نام «اسعد بن یعفر» دونوں درج ہیں؛ نام کی تصحیح ضروری ہے۔
+- واحد ماخذ "مروج الظہب" از المسعودی ہے اور اس کے لیے اضافی ماخذ کی ضرورت ہے۔ شناخت کنندہ "اسد بن یفور" اور نام "اسعد بن یفور" استعمال ہوئے؛ نام کی تصدیق ضروری ہے۔

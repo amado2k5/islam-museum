@@ -1,11 +1,12 @@
 ---
 id: person/al-alusi-abu-said-al-muayyad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-alusi-abu-said-al-muayyad.md}
 ---
-## موجز
-أبو سعيد المؤيد بن محمد بن علي بن محمد الألوسي الشاعر المشهور؛ كان من أعيان شعراء عصره كثير الغزل والهجاء، مدح جماعة من رؤساء العراق وله ديوان؛ ذكره ابن النجار في تاريخ بغداد فقال: ولد بألوس قرية بقرب الحديثة ونشأ بدجيل ودخل بغداد وصار جاوشاً في أيام المسترشد بالله، وكان منقطعاً إلى الوزير عون الدين يحيى بن هبيرة وله فيه مدائح جيدة. {cite:wafayat-ayan}
+## نظرة عامة
+أبو سعيد المؤيد بن محمد بن علي بن محمد العلوسي، الشاعر الشهير؛ من بين أبرز شعراء عصره، الغني بشعر الحب والسخرية — كان يمدح جماعة من زعماء العراق وله ديوان. يذكره ابن النجار في تاريخ بغداد: ولد في علوس، قرية قرب الحديثة، نشأ في دجيل، دخل بغداد وأصبح جاويشا في أيام المسترشيد، متعلقا بالوزير عون الدين يحيى بن حبيرة التي كتبت عليه مدائحا جميلة. {cite:wafayat-ayan}
 
-## نكبته
-ثم عثر به الدهر فحبس، ولقيه ابن خلكان سنة خمس وخمسين وخمسمائة وقد غشي بصره من ظلمة المطمورة التي كان محبوساً بها. {cite:wafayat-ayan}
+## سوء حظه
+ثم تعثر به الحظ وسجن؛ قابله ابن خلكان في عام 555، وكان بصره مغطى بظلام المتورة التي كان يحتجز فيها. {cite:wafayat-ayan}

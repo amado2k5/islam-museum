@@ -2,13 +2,12 @@
 id: question/what-is-hadith
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/question/what-is-hadith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/question/what-is-hadith.md}
 ---
+## Kısa cevap
+Peygamberlik hadisleri, Peygamber'in bir söz, eylem veya anlaşma olarak aktardığı şeydir. Müslümanlar için ise Kur'an'dan sonra ikinci mevzuat kaynağıdır.
 
-## özlü cevap
-Peygamberlik hadisi, Peygamber'den söylenen, eylem veya onay şeklinde aktarılan bir şeydir ve Müslümanlar arasında Kur'an'dan sonra ikinci yasal düzenleme kaynağıdır.
-
-## Detaylar
-Hadisler, Sahih al-Buhari ve Sahih Muslim [[work/sahih-al-bukhari|gibi önemli koleksiyonlarda toplandı]] ve hadis terimleri bilimi [[concept/mustalah-al-hadith|onun hizmetinde ortaya çıktı]].
-Peygamberlik Hadislerinin [[concept/al-hadith-al-nabawi|girişi, onun anlamını ve eserlerini sunar ve]] [[work/quran|kur'an'ın yasama ilkeleriyle]] bağlantılıdır.
+## Detaylı cevap
+Hadisler büyük gruplar halinde toplanırdı, örneğin [[work/sahih-al-bukhari|Sahih al-Buhari]] Ve doğru olan Müslümandır ve bilgidir [[concept/mustalah-al-hadith|Hadis Terminolojisi]] Görünüşe göre ona hizmet ediyordu.
+Giriş [[concept/al-hadith-al-nabawi|Peygamberlik Hadisleri]] Anlamını ve gruplarını tanımlar ve ile ilişkilidir [[work/quran|Kuran-ı Kerim]] Yasama kökenlerinden biri.

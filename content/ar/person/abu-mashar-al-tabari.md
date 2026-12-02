@@ -1,13 +1,14 @@
 ---
 id: person/abu-mashar-al-tabari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-mashar-al-tabari.md}
 ---
-## موجز
+## نظرة عامة
 
-عبد الكريم بن عبد الصمد الطبري المعروف بأبي معشر، من أهل مكة. توفي سنة 478هـ. {cite:nashr-dahman-damascus-1345-v1 p. 45}
+عبد الكريم بن عبد الصمد الطبري، المعروف بأبو مشهر من مكة. توفي عام 478 ه. {cite:nashr-dahman-damascus-1345-v1 p. 45}
 
 ## جمعه للقراءات
 
-ألف كتاب «التلخيص في القراءات الثمان» وكتاب «سوق العروس»، وقد ذكر ابن الجزري أن في «سوق العروس» ألفاً وخمسمائة وخمسين رواية وطريقاً، وأن [[person/yusuf-ibn-ali-al-hudhali|الهذلي]] وأبا معشر أكثر من علمه جمعاً في القراءات، ولا يعلم بعدهما أكثر منهما إلا أبا القاسم عيسى بن عبد العزيز الإسكندري صاحب «الجامع الأكبر» المتوفى سنة 629هـ. {cite:nashr-dahman-damascus-1345-v1 p. 45} ويدخل «التلخيص» في أسانيد ابن الجزري، فقد قرأ به جماعة على أبي نصر أحمد بن مسرور الخباز. {cite:nashr-dahman-damascus-1345-v1 p. 129}
+كتب اللحس في القرعة الثمن وسوق العروس. يقول ابن الجزاري إن سوق العروس يحتوي على ألف وخمسمائة وخمسين ريوة وخطوط نقل، وأن [[person/yusuf-ibn-ali-al-hudhali|الهدالي]] وأبو مشهر هما الرجلان اللذان جمعا أكبر عدد من القراءات بين كل ما عرفه؛ وبعدهما لا يعرف أحدا جمع أكثر من ذلك سوى أبو القاسم عيسى بن عبد العزيز من الإسكندرية، مؤلف الجامع الأكبر، الذي توفي عام 629 ه. {cite:nashr-dahman-damascus-1345-v1 p. 45} يظهر اللحس في سلسلة ابن الجزاري، حيث قرأ مجموعة منها لأبو نصر أحمد بن مسرور الخباز. {cite:nashr-dahman-damascus-1345-v1 p. 129}

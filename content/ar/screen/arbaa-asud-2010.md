@@ -1,12 +1,12 @@
 ---
 id: screen/arbaa-asud-2010
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/arbaa-asud-2010.md}
 ---
-
-## موجز
-«أربعة أسود» فيلم كوميدي صدر سنة 2010 من إنتاج بريطانيا، من إخراج [[person/chris-morris|كريس موريس]]. ومن أبرز ممثليه [[person/riz-ahmed|ريز أحمد]]، و[[person/kayvan-novak|كايفان نوفاك]]، و[[person/nigel-lindsay|نايجل ليندسي]]، و[[person/adeel-akhtar|عديل اختر]]، و[[person/benedict-cumberbatch|بيندكت كامبرباتش]]. كوميديا سوداء لكريس موريس عن خلية جهادية بريطانية فاشلة؛ أثارت جدلاً حين عرضها لأنها سخّفت الإرهابيين أنفسهم لا المسلمين. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"أسود الأربعة" هو فيلم كوميدي صدر عام 2010، أنتج في بريطانيا العظمى وأخرجه [[person/chris-morris|كريس موريس]]. من بين أبرز اللاعبين فيها [[person/riz-ahmed|ريز أحمد]], [[person/kayvan-novak|كايفان نوفاك]], [[person/nigel-lindsay|نايجل ليندسي]], [[person/adeel-akhtar|عديل أختر]] و [[person/benedict-cumberbatch|بنديكت كامبرباتش]]. كوميديا سوداء من تأليف كريس موريس عن خلية جهادية بريطانية فاشلة؛ أثارت جدلا لأنها سخرت من الإرهابيين أنفسهم، وليس المسلمين. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+يدرج العمل في فهرس غرفة الإسقاط مع بياناته وروابطه الخارجية.

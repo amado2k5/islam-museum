@@ -2,14 +2,14 @@
 id: person/ahmad-al-bazanti
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ahmad-al-bazanti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ahmad-al-bazanti.md}
 ---
 ## Visión general
-Ahmad ibn Muhammad ibn Zayd al-Sakuni por cliente (bi-l-wala'), Abu Ja'far al-Bazanti, fue un hombre que aprendió de Kufa. Al-Zirikli da su muerte en 221 H, 836 d. C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}.
+Ahmed ibn Muhammad ibn Zayd al-Sakuni es recordado por su lealtad a Abu Ja'far al-Bazanti, un distinguido erudito de Kufa. Al-Zerkali atribuyó su muerte al año 221 de la Hégira, es decir, al 836 d.C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} corresponde al año.
 
-## Vida
-Al-Zirikli afirma haber conocido a los dos imanes, al-Rida y Abu Ja'far, y haber gozado de gran prestigio entre ellos {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. El museo señala, fuera del texto de la entrada, que el término «imán» en este contexto sigue el uso imamí (chií duodecimano) y no el suní.
+## Biografía
+Al-Zarkali afirma que conoció a dos imanes, al-Ridha y Abu Ja'far, y que gozaba de un gran estatus entre ellos {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. No del texto biográfico de Al-Mutahah, pero aquí se explica que el término 'Imam' se aplica a la terminología de los Doce Imanes y no al término Ahl al-Sunnah.
 
-## Sus obras
-Al-Zirikli enumera entre sus libros al-Jami' y al-Nawadir {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}.
+## Obras
+Al-Zarkali, "Al-Cami" y "Al-Nawadir" {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} Mencionó sus libros.

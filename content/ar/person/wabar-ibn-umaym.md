@@ -1,14 +1,14 @@
 ---
 id: person/wabar-ibn-umaym
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/wabar-ibn-umaym.md}
 ---
+## نظرة عامة
+وبر بن أميم، من العرب المنقرضين الأصليين، كما ذكر المسعودي في مروج الذهب {cite:muruj-al-dhahab p.456}.
 
-## موجز
-وبار بن أميم من العرب العاربة البائدة، كما يذكر المسعودي في مروج الذهب. {cite:muruj-al-dhahab p.456}
+## التقرير
+يرجع المصري نسبه إلى لوذ بن إيرام بن سام بن نوح. يقول إنه غادر مع ابنه ومن تبعوه، واستقر في أرض تسمى وبار، المعروفة برمال عجج. ويذكر أنه ضربهم انتقام وأنهم هلكوا بسبب وقاحتهم على الأرض {cite:muruj-al-dhahab p.456}.
 
-## الخبر
-نسبه المسعودي إلى لاوذ بن إرم بن سام بن نوح. ويقول إنه سار بولده ومن تبعه فنزل بأرض وبار، وهي المعروفة برمل عالج. وينقل أن نقمة أصابتهم فهلكوا بسبب بغيهم في الأرض. {cite:muruj-al-dhahab p.456}
-
-هذا الخبر من رواية المسعودي وحده هنا، ويحتاج إلى مصدر إضافي.
+يأتي هذا التقرير فقط من المسعودي في هذا المنشور، ويتطلب مصدرا إضافيا.

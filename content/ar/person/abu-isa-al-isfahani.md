@@ -2,10 +2,11 @@
 id: person/abu-isa-al-isfahani
 lang: ar
 source_lang: en
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), translation from English"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-isa-al-isfahani.md}
 ---
-## موجز
-أبو عيسى الأصفهاني يهودي ادّعى أنه المسيح المنتظر، ووقّع المدخل س. م. ستيرن. وتضعه الموسوعة في عهد عبد الملك بن مروان، أو مروان الثاني عند غيرها. وأبرز آرائه أنه أقرّ بصحة الإسلام والنصرانية لغير اليهود. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
+## نظرة عامة
+كان أبو عيسى الإصفهاني مدعيا يهوديا للقب المسيح. تضعه موسوعة، الموقع من س. م. ستيرن، تحت إشراف الأموي عبد الملك بن مروان، أو حسب آخرين في عهد مروان الثاني. أبرز عقاده هو اعترافه بأن الإسلام والمسيحية صحيحان لغير اليهود. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
 
-## مقتله وطائفته
-قُتل في معركة مع المسلمين، وبقيت طائفته المسماة العيسوية إلى القرن العاشر الميلادي. وتحيل الموسوعة إلى البيروني وابن حزم والشهرستاني والمقريزي، وإلى تاريخ اليهود لغراتس. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
+## الوفاة والطائفة
+قتل في معركة ضد المسلمين. استمرت طائفته، المسماة الإساوية، حتى القرن العاشر. يستشهد المقال بتاريخ البروني، ابن حازم، الشهرستاني، والمقريزي، وتاريخ اليهود لح. غريتز. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}

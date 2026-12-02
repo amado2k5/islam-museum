@@ -2,16 +2,17 @@
 id: person/il-ghazi-of-mardin
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/il-ghazi-of-mardin.md}
 ---
 
-## خلاصہ
-نجم الدین ایلغازی بن ارتق ترکمانی، ماردین کے حاکم تھے، جنہوں نے اپنے بھائی سقمان کے بعد یہ ولایت سنبھالی۔ یہ دونوں بھائی شام کے حاکم تتش کے امیروں میں سے تھے۔ 516 ہجری میں وفات پائی۔ {cite:shadharat-dhahab p.529}
+## جائزہ
+نجم الدین الغازی ابن ارتوق ترکمانی، جو ماردین کا سردار تھا، اور وہاں اپنے بھائی سکمان کے بعد آیا۔ یہ بھائی امیر توتوش کے تھے، جو شام کے سردار تھے۔ وہ 516 ہجری میں وفات پا گئے۔ {cite:shadharat-dhahab p.529}
 
-## سیرت
-تتش کی اولاد کی وفات کے بعد انہوں نے حلب پر قبضہ کیا، اور میافارقین پر بھی۔ ابن العماد انہیں بہادر شہسوار، کثرت سے جہاد کرنے والا اور بہت سخی بیان کرتے ہیں۔ {cite:shadharat-dhahab p.529}
+## ان کا پیشہ ورانہ کیریئر
+توتوش کے بیٹوں کی موت کے بعد اس نے حلب پر قبضہ کیا اور میافارقین پر قبضہ کر لیا۔ ابن العماد اسے ایک بہادر اور بہادر نائٹ کے طور پر بیان کرتا ہے، جو لوٹ مار اور سخاوت کی طرف مائل تھا۔ {cite:shadharat-dhahab p.529}
 
-## ان کے بعد
-ان کے بعد ماردین کی حکومت ان کے بیٹے حسام الدین تمرتاش کے پاس گئی۔ {cite:shadharat-dhahab p.529}
+## اس کے بعد
+ان کے بعد ان کے بیٹے حسام الدین تمرتاش نے مارڈن میں تخت سنبھالا۔ {cite:shadharat-dhahab p.529}
 
-سالِ وفات ڈیٹا میں تقریباً ⁦(1122 عیسوی)⁩ شمار کیا گیا ہے۔ اضافی ماخذ درکار ہے۔
+وفات کا سال تقریبا اعداد و شمار میں ذکر ہے ⁦(1122 عیسوی)⁩۔ ایک اضافی ماخذ کی ضرورت ہے۔

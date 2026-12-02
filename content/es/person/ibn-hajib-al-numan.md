@@ -2,11 +2,11 @@
 id: person/ibn-hajib-al-numan
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-hajib-al-numan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ibn-hajib-al-numan.md}
 ---
 ## Resumen
-'Ali ibn 'Abd al-'Aziz ibn Ibrahim ibn Bayan, Abu'l-Hasan; nacido en 340; fue katib de al-Ta'i' y luego de al-Qadir desde Shawwal 386, escribiendo para dos califas durante cuarenta años; su padre había servido en el visirato de Abu 'Umar al-Mahalla; era elocuente. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
+Ali ibn Abdulaziz ibn Ibrahim ibn Bayan Abu al-Hasan; Nació en el año 340 de la Hégira, primero en el año 386 de la Hijria en Shawwal, y luego como al-Qadir Billah durante cuarenta años escribiendo a dos califas. Su padre había servido al servicio de Abu Umar al-Mahalla; era un orador. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
 
-## Su muerte y su sucesor
-Murió en Rajab 421 y fue enterrado en Barakat Zalzal, luego trasladado a los cementerios de los Quraysh en 425; su hijo Abu'l-Fadl lo sucedió en el cargo de escribano durante ocho meses, luego fue destituido por falta de méritos. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
+## Muerte y sucesor
+Murió en Rajab en el año 421 de la Hégira, fue enterrado en una oración por el terremoto y luego trasladado a los cementerios de Quraysh en el año 25 H; su hijo Abu al-Fadl ocupó su lugar por escrito durante ocho meses hasta que fue despedido por falta de bienes. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}

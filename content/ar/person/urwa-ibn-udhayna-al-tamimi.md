@@ -1,14 +1,15 @@
 ---
 id: person/urwa-ibn-udhayna-al-tamimi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/urwa-ibn-udhayna-al-tamimi.md}
 ---
-## موجز
-عروة بن أذينة التميمي أخو بلال الخارجي. يذكر المسعودي أنه كان أول من قال «لا حكم إلا لله» حين مر به الأشعث وهو يقرأ صحيفة التحكيم على بني تميم فرحاً {cite:muruj-al-dhahab p.683-684}.
+## نظرة عامة
+عروة بن عذينة التميمي، شقيق بلال الخريج. يروي المسعودي أنه كان أول من قال: "لا حكم إلا من الله" عندما مر بجانبه الأشعث أثناء قراءته لوثيقة التحكيم لبني تميم بفرح {cite:muruj-al-dhahab p.683-684}.
 
-## الموقف من الصحيفة
-قال عروة للأشعث: أتحكمون في دين الله الرجال؟ ثم شد عليه بسيفه، فوقعت الضربة في عجز فرسه ونجا الأشعث {cite:muruj-al-dhahab p.683-684}.
+## موقفه من الوثيقة
+قال عروة للأشعث: "هل تجعل الناس حكام في دين الله؟" ثم هاجمه بسيفه. وقعت الضربة على مؤخرة حصانه، وهرب العشاث {cite:muruj-al-dhahab p.683-684}.
 
-## من أول من حكم
-ينقل المسعودي في موضع آخر أنه قيل إن عروة أول من حكم بصفين، وقيل يزيد بن عاصم المحاربي، وقيل رجل من بني سعد بن زيد مناة. فالمسألة عنده مختلف فيها {cite:muruj-al-dhahab p.129}.
+## من كان أول من حكم؟
+يذكر المسعودي في مكان آخر أن عروة كان أول من حكم في صفين، وقيل إن يزيد بن عاصم المحربي، وقيل إنه رجل من بني سعد بن زيد منات. لذا فإن المسألة محل خلاف في رأيه {cite:muruj-al-dhahab p.129}.

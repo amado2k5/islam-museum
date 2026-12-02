@@ -2,12 +2,14 @@
 id: person/javidan-ibn-sahrak
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/javidan-ibn-sahrak.md}
 ---
-## خلاصہ
-جاویدان بن سہرک بابک کے استاد تھے، اور جبال البذ کے خرمیوں میں سے تھے۔ {cite:fihrist-ibn-al-nadim p.480-481}
 
-## ان کا واقعہ
-وہ دو ہزار بکریاں لے کر زنجان گئے اور انہیں بیچ دیا، پھر برف باری نے انہیں آ لیا تو وہ بلال اباذ گاؤں کی طرف لوٹ آئے۔ اس کے جزیرے نے انہیں ام بابک کے ہاں ٹھہرایا، اور بابک کو ہوشیار پا کر انہوں نے اس کی ماں سے اسے ماہانہ پچاس درہم پر طلب کیا۔ {cite:fihrist-ibn-al-nadim p.480-481}
+## جائزہ
+جاویدان ابن سحرک، بابک کے مالک، اور باد کے پہاڑوں میں الخورمیہ کے مردوں میں سے ایک۔ {cite:fihrist-ibn-al-nadim p.480-481}
 
-پھر ابو عمران ان کی طرف اٹھے، ان سے جنگ کی اور انہیں شکست دے کر قتل کر دیا۔ وہ اپنے پہاڑ کی طرف لوٹے تو تین دن بعد فوت ہو گئے۔ {cite:fihrist-ibn-al-nadim p.480-481}
+## تاریخ
+وہ دو ہزار بھیڑیں لے کر زنجان گیا اور بیچ دیا، لیکن برف نے اسے ڈھانپ لیا، اس لیے وہ بلال آباد گاؤں واپس چلا گیا۔ اس کے مالک نے اسے تمہارے والد کی والدہ کے گھر رکھا، اسے خوش مزاج پایا، اس لیے اس نے اپنی ماں سے ماہانہ پچاس درہم مانگے۔ {cite:fihrist-ibn-al-nadim p.480-481}
+
+پھر ابو عمران نے اس کے خلاف بغاوت کی، اس سے لڑائی کی، اسے شکست دی اور قتل کر دیا۔ وہ جبل واپس آیا اور تین دن بعد وفات پا گیا۔ {cite:fihrist-ibn-al-nadim p.480-481}

@@ -2,10 +2,11 @@
 id: person/muhammad-ibn-ahmad-al-utbi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-ahmad-al-utbi.md}
 ---
 ## جائزہ
-محمد بن احمد بن عبد العزیز اموی قرطبی اندلسی، ابو عبد اللہ، کو زرکلی مالکی فقیہ بتاتے ہیں۔ ان کی نسبت عتبی ولاء کے ذریعے عتبہ بن ابی سفیان بن حرب کی طرف ہے۔ وہ اندلس میں 255ھ بمطابق 869ء میں فوت ہوئے؛ زرکلی نے سالِ ولادت نہیں دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 307}۔
+محمد ابن احمد بن عبدالعزیز العماوی القرطوبی الاندلسی، ابو عبداللہ، جنہیں الزرکلی نے مالکی فقیہ قرار دیا ہے۔ ان کا نام، العتبی، 'الزبعینہ' کے زمرے سے 'عتبہ ابن ابی سفیان ابن حرب کی طرف اشارہ کرتا ہے۔' وہ 255 ہجری ⁦(869 عیسوی)⁩ میں الاندلس میں وفات پا گئے؛ الزرکلی نے ان کی پیدائش کا سال ذکر نہیں کیا۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 307}.
 
-## تصانیف
-ان کی کئی تصانیف ہیں، ان میں فقہِ مالک میں المستخرجۃ العتبیۃ علی الموطا مخطوط ہے، اور کراء الدور والارضین بھی مخطوط ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 307}۔
+## ان کے کام
+انہوں نے کئی تصانیف لکھیں، جن میں ملک کی فقہ پر "المستخرجہ العتبیہ علا المواطہ" اور "کیرہ الدور والعرادین" بھی ایک مخطوطہ میں شامل ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 307}.

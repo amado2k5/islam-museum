@@ -2,9 +2,12 @@
 id: person/muhammad-ibn-yusuf-al-thaqafi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-yusuf-al-thaqafi.md}
 ---
-## خلاصہ
-محمد بن یوسف الثقفی، [[person/al-hajjaj-ibn-yusuf|حجاج بن یوسف]] کے بھائی۔ حجاج نے انہیں یمن کا والی بنایا۔ بلاذری بیان کرتے ہیں کہ انہوں نے بری سیرت اختیار کی، رعایا پر ظلم کیا، لوگوں کی زمینیں ناحق لے لیں، جن میں حرجہ بھی شامل تھی، اور اہلِ یمن پر ایک ایسا خراج عائد کیا جسے انہوں نے مستقل محصول کا درجہ دے دیا۔ {cite:futuh-buldan-maarif-1407 p.99-100}
 
-جب [[person/umar-ibn-abd-al-aziz|عمر بن عبد العزیز]] خلیفہ بنے تو انہوں نے اپنے عامل کو حکم دیا کہ یہ محصول ختم کر کے صرف عشر پر اکتفا کرے۔ روایت کے مطابق انہوں نے کہا کہ یمن سے کثم کی ایک مٹھی بھی ان تک نہ پہنچے، یہ اس محصول کے برقرار رہنے سے زیادہ پسندیدہ ہے۔ پھر جب یزید بن عبد الملک خلیفہ بنے تو انہوں نے اسے بحال کرنے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407 p.99-100}
+## جائزہ
+محمد بن یوسف الثقافی، بھائی [[person/al-hajjaj-ibn-yusuf|الحجاج بن یوسف]]. الحجاج نے انہیں یمن میں مقرر کیا۔ البلدھوری کہتے ہیں کہ انہوں نے برا سلوک کیا، رعایا کے ساتھ زیادتی کی، لوگوں کی زمینیں بغیر حق کے چھین لیں، جن میں حصہ بھی شامل تھا، اور یمن کے لوگوں پر زمین کا ٹیکس عائد کیا، جس پر انہوں نے ان پر مقررہ محصول عائد کیا۔ {cite:futuh-buldan-maarif-1407 p.99-100}
+
+## بغاوت
+جب [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] جب وہ اقتدار میں آئے تو ان کے گورنر نے اس عہدے کو ختم کرنے اور عشر ادا کرنے کی ذمہ داری کا حکم دیا۔ رپورٹ کے مطابق انہوں نے کہا کہ وہ چند کتھم جو یمن سے ان تک نہیں پہنچے، ان کے لیے اس عہدے کے قیام سے زیادہ قیمتی تھے۔ جب یزید ابن عبد الملک نے اقتدار سنبھالا تو انہوں نے اسے بحال کرنے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407 p.99-100}

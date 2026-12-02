@@ -2,11 +2,11 @@
 id: person/nusayb-al-shair
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/nusayb-al-shair.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/nusayb-al-shair.md}
 ---
 ## Özet
-Şairin payı, köy vadisinden bir adama siyah bir köleydi, bu yüzden kendine yazdı ve Abdul Aziz bin Mervan'ı övdü, bu da ona sadakat kazandırdı; kunya'sı Ebu el-Hujna'ydı ve Ebu Muhcan denir. {cite:wafayat-ayan}
+Şairin payı, Wadi al-Qura'dan bir adama siyah bir köledirdi; kişisel bir satın alma sözleşmesi yazdı, ardından sadakatini satın alan Abdul Aziz bin Mervan'ı övdü. Evreni suçluların babasıydı, Abu Macan'ın dediği gibi. {cite:wafayat-ayan}
 
-## Süleyman'da
-Bir gün, o ve El-Farazdaq Süleyman bin Abdülmelik'e geldiler; o zamanlar halifeydi. El-Farazdak babasını övdü, fakat Süleyman ona öfkelenmiş gibi sırtını döndü. Süleyman onun anlatımından bir pay okudu ve Süleyman El-Ferazdaq'a şöyle dedi: Onu nasıl görüyorsun? Dedi ki: O, türünün en şiirsel olanıdır. {cite:wafayat-ayan}
+## Süleyman'dan Önce
+O zamanlar halife olan Süleyman bin Abdülmelik'in huzurunda El-Ferazdaq ile birlikte katıldı. El-Farazdaq babasını övdü ve Süleyman memnuniyetsizmiş gibi yüzünü döndü; sonra Nasib aynı şarkıyı tamamlamak için buluştu ve Süleyman El-Ferazdak'a sordu: Onu nasıl buluyorsun? O dedi ki: O, türünün en büyük şairidir. {cite:wafayat-ayan}

@@ -2,13 +2,11 @@
 id: work/mawsuat-a3lam-ulama-adaba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/mawsuat-a3lam-ulama-adaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/work/mawsuat-a3lam-ulama-adaba.md}
 ---
-## Özet
-Arap ve Müslüman alimler ve yazarlar tarafından alfabetik olarak çevrilen sekiz ciltlik kurumsal bir ansiklopedi. Arap Eğitim, Kültür ve Bilim Örgütü'nün projelerinden biridir. {cite:mawsuat-a3lam-ulama-adaba}
+## Genel Bakış
+Arap ve Müslüman alimler ile alimlerin biyografilerini alfabetik olarak düzenleyen sekiz ciltlik kurumsal bir ansiklopedi. Arap Eğitim, Kültür ve Bilim Örgütü'nün projelerinin bir parçasıdır. {cite:mawsuat-a3lam-ulama-adaba}
 
-## İçeriği ve yapısı
-Her bilimin kökeni, kökeni, başarıları ve eserleri ile birlikte dizinler ve kaynaklar içeren bir koleksiyon. {cite:mawsuat-a3lam-ulama-adaba}
-
-Birinci cilt 'Al-Abri' ile başlar ve 'Mahkum' ile sona erer. Basılı baskı 1-5 ve 7-8. ciltleri içerir ve altıncı cilt eksiktir. {cite:mawsuat-a3lam-ulama-adaba}
+## İçeriği ve Yapısı
+Kitap, her kişiliğin soyunu, eğitimi, başarıları ve yazıları, ayrıca dizinler ve kaynaklar derler. {cite:mawsuat-a3lam-ulama-adaba} Birinci cilt "İbranice" ile başlar ve "Al-Asir" ile sona erer. Danışma baskısı 1'den 5'e ve 7'den 8'e kadar olan ciltleri içerir; altıncı cilt eksiktir. {cite:mawsuat-a3lam-ulama-adaba}

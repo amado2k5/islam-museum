@@ -1,12 +1,12 @@
 ---
 id: screen/luwur-waktu-1999
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/luwur-waktu-1999.md}
 ---
-
-## موجز
-«ممر الزمن» مسلسل تعليمي صدر سنة 1999 من إنتاج إندونيسيا، من إخراج [[person/deddy-mizwar|None]] و[[person/aldisar-syafar|None]] و[[person/abdul-kadir|None]]. ومن أبرز ممثليه [[person/deddy-mizwar|None]]، و[[person/jourast-jordy|None]]، و[[person/zaskia-adya-mecca|None]]، و[[person/aditya-novika|None]]، و[[person/christy-jusung|None]]. مسلسل إندونيسي رمضاني عن عالم وأطفال يستكشفون الزمن والدين عبر آلة زمن في ستة مواسم؛ من أوائل الدراما الدينية-العلمية الإندونيسية وأكثرها شهرة للأجيال. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"لوور واكتو" هي سلسلة تعليمية صدرت عام 1999، أنتجت في إندونيسيا وأخرجها [[person/deddy-mizwar|لا شيء]], [[person/aldisar-syafar|لا شيء]] و [[person/abdul-kadir|لا شيء]]. من بين أبرز اللاعبين فيها [[person/deddy-mizwar|لا شيء]], [[person/jourast-jordy|لا شيء]], [[person/zaskia-adya-mecca|لا شيء، لا شيء]], [[person/aditya-novika|لا شيء]] و [[person/christy-jusung|لا شيء]]. سلسلة إندونيسية عن رمضان تروي قصة عالم وأطفال يستكشفون الزمن والدين عبر آلة زمن تمتد على ستة مواسم؛ واحدة من أولى وأشهر الدراما الدينية العلمية الإندونيسية منذ جيل. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+يدرج العمل في فهرس غرفة الإسقاط مع بياناته وروابطه الخارجية.

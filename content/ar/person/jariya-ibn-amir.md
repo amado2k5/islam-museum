@@ -1,15 +1,16 @@
 ---
 id: person/jariya-ibn-amir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jariya-ibn-amir.md}
 ---
 ## موجز
-أحد الاثني عشر رجلاً الذين بنوا مسجد الضرار بحسب ابن إسحاق؛ نسبه: لم يذكر ابن إسحاق عشيرته في هذا الموضع. {cite:ibn-hisham-saqqa 4/174}
+واحد من الاثني عشر رجلا الذين بنوا مسجد الدرار بحكم ابن إسحاق؛ نسبه: ابن إسحاق لم يذكر عشيرته في ذلك الوقت. {cite:ibn-hisham-saqqa 4/174}
 
-## في مسجد الضرار
-سمّاه ابن إسحاق في قائمة الذين بنوا المسجد الذي أمر النبي بهدمه عند عودته من تبوك. {cite:ibn-hisham-saqqa 4/174} وذكر معه ابنيه مجمّع بن جارية وزيد بن جارية. {cite:ibn-hisham-saqqa 4/174}
+## في مسجد ديرار
+يذكره ابن إسحاق في قائمة من بنوا المسجد الذي أمر النبي بهدمه عند عودته من تبوك. {cite:ibn-hisham-saqqa 4/174} يسمي معه أبنائه المجمع بن جريا وزيد بن جرية. {cite:ibn-hisham-saqqa 4/174}
 
 ## ملاحظات المصدر والتمريض
-- لا يذكر ابن إسحاق في هذا الموضع عن الرجل غير نسبه واسمه بين الاثني عشر.
-- وصف الجماعة بأنها من «المنافقين» في الكتاب لا يُسند هنا إلى هذا الرجل بعينه؛ ونزول الآية «فيهم» جملة ⁦(ص174)⁩.
+- لا يذكر ابن إسحاق هنا شيئا عن الرجل سوى اسمه ونسبه بين الاثني عشر.
+- وصف الكتاب للمجموعة بأنها "منافقون" غير مرتبط هنا بهذا الرجل تحديدا؛ فنسب الآية يغطيهم جميعا معا ⁦(ص. 174)⁩.

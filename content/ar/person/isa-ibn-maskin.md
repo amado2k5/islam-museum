@@ -1,17 +1,18 @@
 ---
 id: person/isa-ibn-maskin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/isa-ibn-maskin.md}
 ---
 ## نظرة عامة
-عيسى بن مسكين الإفريقي، أبو محمد، وصفه الذهبي بشيخ المالكية بالمغرب، وهو صاحب سحنون {cite:siyar-alam-nubala-ideas-house ص2994}.
+يصفه الذاهابي بأنه شيخ المدرسة المالكية في المغرب ورفيق السحنون {cite:siyar-alam-nubala-ideas-house ص2994}.
 
 ## شيوخه وتلاميذه
-ذكر الذهبي ممن أخذ عنه تميم بن محمد وحمدون بن مجاهد الكلبي ولقمان الفقيه وعبد الله بن مسرور بن الحجام {cite:siyar-alam-nubala-ideas-house ص2994}.
+يذكر الذهبي تميم بن محمد، حمدون بن مجاهد، لقمان الفقيه، وعبد الله بن مسرور بن الحجم من بين الذين استلموا العلم منه {cite:siyar-alam-nubala-ideas-house ص2994}.
 
-## سيرته وعمله
-قال الذهبي إنه كان ثقة ورعاً عابداً مجاب الدعوة، وإنه تولى القضاء مكرهاً فكان يستقي بالجرة بنفسه ويترك التكلف، وإن له تصانيف {cite:siyar-alam-nubala-ideas-house ص2994}.
+## الشخصية والعمل
+يقول الذاهابي إنه كان جديرا بالثقة ودقيقا ومتدينا، وأن صلواته استجيبت؛ فقد تولى منصب القاضي على مضض، وسحب الماء بنفسه بجرة وتجنب الطقوس، وترك كتابات {cite:siyar-alam-nubala-ideas-house ص2994}.
 
 ## وفاته
-توفي سنة 295 هـ {cite:siyar-alam-nubala-ideas-house ص2994}.
+توفي في عام 295 ه {cite:siyar-alam-nubala-ideas-house ص2994}.

@@ -1,11 +1,12 @@
 ---
 id: screen/yusuf-payambar-2008
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/screen/yusuf-payambar-2008.md}
 ---
 ## Overview
-"Yusuf the Prophet" is a faith series released in 2008, produced in Iran, directed by [[person/farajullah-salahshur|Farajullah Salahshur]]. Its leading performers include [[person/mostafa-zamani|Salam Hayuri]], [[person/mahmoud-pak-niat|Mahmoud Pak Niat]], [[person/katayoun-riahi|Katayoun Riahi]], [[person/jafar-dehghan|Jafar Dehghan]] and [[person/abbas-amiri-moghaddam|Abbas Amiri]]. An Iranian series of forty-five episodes telling the full story of the Prophet Yusuf, from his dream to the reunion with his father Ya'qub; dubbed into dozens of languages, and one of the most successful religious dramas produced in Iran. {cite:wikidata} {cite:imdb}
+"Yusuf the Prophet" is a religious series released in 2008, produced in Iran and directed by [[person/farajullah-salahshur|Farajullah Salahshur]]. Among its main players are [[person/mostafa-zamani|Hay Salami]], [[person/mahmoud-pak-niat|Mahmoud Pak Niat]], [[person/katayoun-riahi|Katayoun Riahi]], [[person/jafar-dehghan|Jafar Dehghan]] and [[person/abbas-amiri-moghaddam|Abbot Amiri]]. An Iranian series of forty-five episodes telling the complete story of the Prophet Yusuf, from his dream to his reunion with his father Ya'qub; dubbed in dozens of languages, and one of the most successful religious dramas produced in Iran. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
 This work deals with [[person/yusuf|Yusuf]].

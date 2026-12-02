@@ -1,11 +1,12 @@
 ---
 id: person/abu-bakr-ibn-qawam
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-bakr-ibn-qawam.md}
 ---
-## موجز
-الشيخ أبو بكر بن قوام بن علي بن قوام بن منصور بن علي البالسي، الزاهد القدوة بركة الشام، عمّ شيخ الذهبي محمد بن عمر؛ مولده سنة أربع وثلاثين وخمسمائة، ونشأ ببالس وهي بليدة صغيرة من أعمال حلب. {cite:siyar-alam-nubala-ideas-house p.1236}
+## نظرة عامة
+الشيخ أبو بكر بن قوام بن علي بن قوام بن منصور بن علي البليسي، الزاهد المثالي والمبارك في سوريا، وعم شيخ الذاهابي محمد بن عمر؛ ولد عام 534 ه ونشأ في باليس، وهي بلدة صغيرة في منطقة حلب. {cite:siyar-alam-nubala-ideas-house p.1236}
 
-## أحواله
-كان عابداً ورعاً قانتاً وافر النصيب صاحب مقامات وأحوال، كثير التواضع دائم البشر وافر الدين متبعاً للسنة داعياً لها، مقصوداً بالزيارة انتفع بصحبته جماعة؛ وكان شيخه ينهاه عن الكلام في الأحوال التي تطرقه. توفي سنة ثمان وخمسين وستمائة، وكان ولده النجم فتياً من الصالحين أيضاً. {cite:siyar-alam-nubala-ideas-house p.1236}
+## طريقته
+كان مخلصا، دقيقا، ثابتا بهدوء، غنيا بالحالات الروحية؛ متواضعا، دائما مبتهجا، وفرة بالدين، أتباع وداعي للسنة، يبحث عن زيارات — واستفاد الكثيرون من صحبته — بينما منعه شيخه من الحديث عن الحالات الصوفية التي حلت به. توفي في عام 658 ه؛ وكان ابنه النجم يعتبر أيضا من بين الشباب الصالحين. {cite:siyar-alam-nubala-ideas-house p.1236}

@@ -1,18 +1,19 @@
 ---
 id: person/abu-numayy-ii-sharif-mecca
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-numayy-ii-sharif-mecca.md}
 ---
 
 ## موجز
 
-الأمير أبو نمي محمد بن بركات الثاني بن محمد بن بركات بن حسن بن عجلان الحسني أمير مكة؛ ولد سنة عشر وتسعمائة، واستمر أميراً بمكة سنين كثيرة، شارك أباه قبل موته ثم استقل بعده {cite:shadharat-dhahab p. 424-425}.
+الأمير أبو نعمى محمد بن بركات الثاني بن محمد بن بركات بن حسن بن عجلان الحسني، أمير مكة. ولد في عام 910 ه وبقي أمير مكة لسنوات عديدة. شارك الحكم مع والده قبل وفاته ثم حكم بمفرده بعده. {cite:shadharat-dhahab p. 424-425}.
 
-## الإمرة والعزل
+## القيادة والإزالة
 
-عُزل بعد عام من سلطنة سليم وشاركه ابن عمه إدريس، ثم عاد إلى إمارة مكة إلى أن توفي يوم عاشوراء {cite:shadharat-dhahab p. 425}.
+تمت إقالته من منصبه بعد عام من بدء حكم سليم. شارك ابن عمه إدريس السلطة معه، ثم عاد إلى أمريت مكة حتى توفي في يوم عاشوراء. {cite:shadharat-dhahab p. 425}.
 
-## وصفه في النور السافر
+## وصفه في النور السفير
 
-قال صاحب النور السافر: ما رأيت بمكة أميراً أفصح منه ولا أمهر ولا أفضل فصاحة ولا أحسن نظماً ولا أبقى نثراً ولا أعطف ألباً ولا أدنى صيتاً، فامتاز بمحاسن كثيرة {cite:shadharat-dhahab p. 425}.
+قال مؤلف النور الصفير: "لم أر في مكة أميرا أكثر فصاحة، ولا أكثر مهارة وأكثر بلاغة، ولا أجمل في تأليف الشعر، ولا أكثر ديمومة في النثر، ولا أكثر رققة القلب، ولا أقل مكانة." كان يتميز بالعديد من الصفات الطيبة. {cite:shadharat-dhahab p. 425}.

@@ -1,11 +1,12 @@
 ---
 id: place/tukra
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/tukra.md}
 ---
-## موجز
-تُكرا قصر كبير على الطريق، بحسب الإدريسي. حوله أرض عامرة تُزرع، وتبعد عن قافز مرحلتين. {cite:nuzhat-al-mushtaq-2002 p.315}
+## نظرة عامة
+التوكرا قصر عظيم على الطريق، حسب الإدريسي. حوله أرض مزروعة ومأهولة، وتقع على بعد مرحلتين من القافز. {cite:nuzhat-al-mushtaq-2002 p.315}
 
 ## في فهرس بليادس
-يدرج فهرس بليادس المفتوح لمواضع العالم القديم هذا الموضع بعنوان «Arsinoe/Taucheira» ورقمه 373736، ويصنفه مستوطنة، مع نشاط موثق من 750 ق م إلى 2099 م؛ ومن أسمائه المسجلة «Arsinoe», «Tocra», «Tūkrah». وفي وصفه: تُرجَّح أصولها إغريقية ضمن مدن البنتابوليس في قورينائية، ثم صارت مستعمرة رومانية وحُصّنت بحلول عهد جستنيان. {cite:pleiades 373736}
+تدرج الثريا، الدليل المفتوح للأماكن القديمة، هذا المكان تحت عنوان «أرسينوي/تاوشيرا» ⁦(الثريا رقم 373736)⁩، مصنفة كمستوطنة، مع توثيق نشاط من 750 قبل الميلاد حتى 2099 ميلادي؛ تشمل الأسماء المسجلة «أرسينوي»، «توكرا»، «توكرا». في وصفها، قد تكون أرسينوي/تاوشيرا ⁦(توكرا الحديثة)⁩ في الأصل مؤسسة يونانية كانت جزءا من بنتابوليس برققة؛ وأصبحت مستعمرة رومانية وتم تحصينها بحلول عهد جستنيان. {cite:pleiades 373736}

@@ -2,10 +2,12 @@
 id: person/muhammad-ibn-al-husayn-zaydan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-ibn-al-husayn-zaydan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/muhammad-ibn-al-husayn-zaydan.md}
 ---
-## Özet
-Karkh bölgesinden olan Muhammed bin el-Hüseyin, lakaplı Zeydan olup, Ahmed ibn Abd al-Aziz ibn Abi Dulf'un kitabından alınmıştır. İbn el-Nadim, Abdullah ibn Maymun'un işlerine müdahale edenlerden biri olduğunu belirtmiştir. İbn el-Nadim onu astronomide yetenekli ve şudabi eğilimli biri olarak tanımlar. Ona ruh, akl, zaman, yer ve varlığa olan inancı ve yıldızların bir planı olduğunu söylemiştir. {cite:fihrist-ibn-al-nadim p.267}
 
-İbn el-Nadim, güvenilir bir kaynaktan alıntı yapar; astronomik hükümlerin sekizinci Kur'an'da devletin Perslere ve onların dinine devrini gösterdiğini iddia etmektedir. Bunlar yalnızca İbn el-Nadim'in tanımlarıdır ve bunlar hakkında yargı ek bir kaynak gerektirir.
+## Genel Bakış
+Ahmed ibn Abd al-Aziz ibn Ebi Duluf'un asasından olan Zaydan lakaplı Muhammed ibn el-Hüseyin, el-Karkh çevresindendir. İbn el-Nadim, onun işlerinde Abdullah ibn Maimun ile işbirliği yapanlardan biri olduğunu söyler. Onu astronomi konusunda yetenekli ve Showbi'nin eğilimlerine sahip biri olarak tanımlar. Ruhun, zihinin, zamanın, mekânın ve maddenin hüküm sürdüğü ve yıldızların hükmettiği görüşüne sahip olduğuna inanılır. {cite:fihrist-ibn-al-nadim p.267}
+
+## Tahmin
+İbn el-Nadim güvenilir bir kaynaktan anlatır ki, astronomik hükümler devletin Perslere ve onların dinine sekizinci kavuşumda devredildiğini göstermiştir. Bunlar yalnızca İbn el-Nadim'in tanımlarıdır ve bunları değerlendirmek için ek bir kaynak gereklidir.

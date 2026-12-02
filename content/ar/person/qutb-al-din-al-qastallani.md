@@ -1,11 +1,12 @@
 ---
 id: person/qutb-al-din-al-qastallani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/qutb-al-din-al-qastallani.md}
 ---
 ## موجز
-قطب الدين القسطلاني الإمام المصري ثم المكي؛ تفقه للشافعي وأفتى ورحل سنة تسع وأربعين فسمع ببغداد ومصر والشام والجزيرة، وكان ممن جمع بين العلم والعمل والهيبة والورع. {cite:shadharat-dhahab p. 695-696}
+قطب الدين القستالاني، الإمام — المصري ثم المكة — درس الفقه الشافعي، وألقى الفتوى، وسافر في عام 649، حيث استمع إلى الحديث في بغداد ومصر وسوريا والجزيرة. كان من يجمع بين العلم والممارسة، والكرامة والدقة. {cite:shadharat-dhahab p. 695-696}
 
-## مع ابن سبعين
-وكان بينه وبين ابن سبعين عداوة وينكر عليه بمكة كثيراً من أحواله، وقد صنف في الطائفة التي تسلك طريق ابن سبعين فبدأ بالحلاج وختم بالعفيف التلمساني؛ وكان مأوى الفقراء والواردين يبرهم ويعينهم، وطلب من مكة ففوضت له مشيخة دار الحديث الكاملية بالقاهرة. {cite:shadharat-dhahab p. 695-696}
+## ضد ابن سبعين
+كان هناك عداوة بينه وبين ابن صبئن، وندد في مكة بالكثير من تصرفات الرجل؛ وألف عملا عن الطائفة يتبع طريق ابن صبئن، يبدأ بالحلاج وينتهي بالعفيف التلمساني. كان ملاذا للفقراء والوافدين، لطيفا ومساعدا لهم؛ ودعي بعيدا عن مكة، ومنح له شيخة كاملة دار الحديث في القاهرة. {cite:shadharat-dhahab p. 695-696}

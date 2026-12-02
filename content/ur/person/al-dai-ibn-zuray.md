@@ -2,12 +2,13 @@
 id: person/al-dai-ibn-zuray
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-dai-ibn-zuray.md}
 ---
-## خلاصہ
-الداعی بن ابی السعود بن الزریع بن العباس بن المکرم الہمدانی بنو الزریع میں پہلے مذکور شخص تھے، اور بنو الصلیحی کے بعد وہ پہلے تھے جن کے ہاتھ میں حکومت جمع ہوئی۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+الداعی ابن ابی السعود ابن الزورعی ابن العباس ابن المکرم الحمدانی، جو بنی الزرعی کی طرف سے مقرر کیے گئے پہلے شخص تھے، اور بنی سلیمی کے بعد اقتدار کو دوبارہ متحد کرنے والے پہلے شخص تھے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## عدن کی فتح
-انہوں نے عدن کو صاحب الزعازع کے ہاتھ سے چھین لیا، بہت سی مشقت اور اعراب پر خرچ کے بعد۔ عدن فتح کرنے کے سات مہینے بعد 533ھ میں وفات پائی، اور ان کے بعد ان کے بیٹے الاغر جانشین ہوئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## عدن پر قبضہ کرنا
+عدن کو سید الزعئی سے بڑی مشکلات اور بدو قبائل کے بعد چھین لیا گیا۔ وہ 533 ہجری میں اس پر قبضہ کرنے کے سات ماہ بعد وفات پا گیا، اور اس کے بعد اس کے بیٹے الاغر نے تخت سنبھالا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-میوزیم کا ڈیٹا انہیں [[polity/zurayid-dynasty|دولت زریعیہ]] کا بانی شمار کرتا ہے۔ وفات کے سال کی تبدیلی 1138ء اخذ شدہ ہے۔
+میوزیم کے اعداد و شمار سے پتہ چلتا ہے کہ وہ ایک بانی تھے [[polity/zurayid-dynasty|زارید ریاست]]. اس کی وفات کا سال اس سے ماخوذ 1138 عیسوی کر دیا گیا ہے۔

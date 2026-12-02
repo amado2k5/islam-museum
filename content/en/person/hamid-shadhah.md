@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b96, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/394" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b96, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/394" }
 ---
 ## Summary
 Hamid ibn al-Musayyab ibn al-Husayn, the muezzin of the main mosque, called Shadhah. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 674, sequence 675, on page 394. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}

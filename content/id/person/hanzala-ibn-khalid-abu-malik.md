@@ -2,13 +2,14 @@
 id: person/hanzala-ibn-khalid-abu-malik
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/hanzala-ibn-khalid-abu-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/hanzala-ibn-khalid-abu-malik.md}
 ---
-## Ringkasan
-Hanzala ibn Khalid al-Tamimi, dikenal sebagai Abu Malik, dari Qazvin, disebutkan oleh al-Baladhuri dalam 'Futuh al-Buldan' {cite:futuh-buldan-maarif-1407}.
 
-## Pesanan Dustby
-Al-Baladhuri menceritakan bahwa ia berusaha hingga seluruh Dastibi menjadi bagian dari Qazvin, setelah wilayah itu dibagi antara Rayy dan Hamadhan. Seorang pria dari kotanya mendengar ia berkata: Aku mengutuknya saat aku menjadi Abu Malik, maka ia berkata kepadanya: Sebaliknya, kau telah merusaknya saat kau menjadi Abu al-Halak {cite:futuh-buldan-maarif-1407}.
+## Ikhtisar
+Hanzala ibn Khalid al-Tamimi, dikenal sebagai Abu Malik al-Qazwin, disebutkan oleh al-Baldhuri dalam "Futuhat al-Aradis." {cite:futuh-buldan-maarif-1407}.
 
-Nomor halaman tidak termasuk dalam data.
+## Isu Dastabi
+Al-Baldhouri menceritakan bahwa ia bekerja sampai seluruh Dastabi dialokasikan ke Qazvin, setelah Dastabi dibagi antara Rai dan Hamadan. Seorang pria dari kotanya mendengar ia berkata: "Aku telah mengumpulkannya, dan aku Abu Malik." Ia menjawab: "Sebaliknya, kau telah merusaknya, dan kau adalah ayah dari keadaanmu." {cite:futuh-buldan-maarif-1407}.
+
+Nomor halaman tidak tercatat dalam data.

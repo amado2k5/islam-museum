@@ -1,11 +1,12 @@
 ---
 id: person/sultan-ibn-murshid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sultan-ibn-murshid.md}
 ---
 ## نظرة عامة
-سلطان الثالث بن مرشد بن عدي اليعربي، عاشر الأئمة اليعربيين من الإباضية في عمان وآخرهم. والإباضية ليسوا من أهل السنة، وهذا ما يذكره الزركلي في وصفه. ويذكر وفاته سنة 1155 هـ الموافقة 1742 م ولا يذكر سنة مولده {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
+السلطان ⁦(الثالث)⁩ بن مرشد بن عدي اليعروبي كان العاشر والأخير من إئمة اليعريبة من الإباديين في عمان. الإباديون ليسوا سنة، ويصفه الزركلي بهذه المصطلحات. تذكر المدخل وفاته عام 1155 ه، 1742 م، ولا سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
 
-## إمامته وحروبه
-بويع له بعد خلع سيف بن سلطان سنة 1154 هـ. وقاتله سيف فظفر سلطان وخلصت له الحصون والبلاد، إلا أن سيفاً جاءه بجيش من إيران، فنشبت بينهما حروب أصيب فيها سلطان بجراحات توفي على أثرها {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}. والترجمة قصيرة فلا تزيد على ذلك.
+## أمته وحروبه
+أعطي قسم الولاء بعد خلع سيف بن سلطان في عام 1154 ه. قاتله سيف وانتصر سلطان، وجاءت إليه الحصون والأرض وحده. لكن سيف عاد بجيش من إيران، واندلعت حروب بينهما أصيب فيها سلطان وتوفي متأثرا بجراحه {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}. المدخل قصير ولا يقول المزيد.

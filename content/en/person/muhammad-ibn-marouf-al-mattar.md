@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b102, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/398" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b102, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/398" }
 ---
 ## Summary
 Muhammad ibn Ma'ruf al-Mattar, known as Mu'ammala, was one of those famous for asceticism, worship and scrupulousness, and was imam of the main mosque. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 680, sequence 681, on page 398. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398}

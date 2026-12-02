@@ -2,12 +2,13 @@
 id: person/al-rawwad-al-azdi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-rawwad-al-azdi.md}
 ---
-## خلاصہ
-الرواد الازدی تبریز میں اترے، پھر وہاں ان کے بیٹے الوجناء بن الرواد نے پڑاؤ ڈالا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+الرواد الازدی، جو تبریز میں آباد ہوئے، اور ان کے بیٹے الوجنہ بن الرواد نے ان کے بعد وہاں سکونت اختیار کی۔ {cite:futuh-buldan-maarif-1407}
 
 ## تبریز
-بلاذری ذکر کرتے ہیں کہ الوجناء اور ان کے بھائیوں نے وہاں عمارت بنائی اور اسے فصیل سے مضبوط کیا، تو لوگ ان کے ساتھ جہاد کے لیے نکلے۔ پھر الوجناء اور ازد کے آزاد کردہ غلام صدقہ بن علی نے آذربائیجان میں فساد اور لوٹ مار کی۔ بلاذری نے، جیسا کہ انھوں نے نقل کیا، ان دونوں کے فعل پر یہ حکم دیا ہے۔ {cite:futuh-buldan-maarif-1407}
+البلدھوری کہتے ہیں کہ الوجنہ اور ان کے بھائیوں نے اسے دیوار سے تعمیر اور مضبوط کیا، اور لوگوں نے اس پر حملے کیے۔ پھر الوجنہ اور صدقہ ابن علی، جو الازد کے ایجنٹوں میں سے ایک تھے، نے آذربائیجان میں بدعنوانی کو دبایا اور ہوا دی۔ یہ بالدری کا ان کے اعمال پر فیصلہ ہے، جیسا کہ وہ بیان کرتا ہے۔ {cite:futuh-buldan-maarif-1407}
 
-اضافی ماخذ درکار ہے: ان واقعات کی تاریخیں اور خود الرواد کی سیرت۔
+ان واقعات کی تاریخیں اور خود پیش روؤں کی زندگیوں کے لیے اضافی ذرائع درکار ہیں۔

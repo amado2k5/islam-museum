@@ -1,14 +1,15 @@
 ---
 id: person/makan-ibn-kaki
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/makan-ibn-kaki.md}
 ---
 
-## موجز
-ماكان بن كاكي الديلمي قائد ديلمي في طبرستان. يذكر ابن الأثير أن أسفار بن شيرويه كان من أصحابه، ثم أخرجه ماكان من عسكره. {cite:kamil-ibn-al-athir p.129-130}
+## نظرة عامة
+كان بن كاكي الديلامي، قائد الديلمي في طبرستان. يذكر ابن الأثير أن إسفر بن شيرويا كان من رفاقه وأن مكان طرده لاحقا من جيشه. {cite:kamil-ibn-al-athir p.129-130}
 
-## ما تذكره المصادر
-يروي ابن الأثير أن أخاه أبا الحسن بن كاكي قُتل في الري على يد العلوي الأسير عنده. ثم عاد ماكان إلى أسفار فحاربه، فانهزم أسفار. {cite:kamil-ibn-al-athir p.129-130}
+## ما تبلغ عنه المصادر
+يروي ابن الأثير أن أخاه أبو الحسن بن كاكي قتل في ري على يد أسير العليد الذي كان يحرسه. ثم عاد مكان إلى إسفر وقاتل ضده، لكن إسفر هزم. {cite:kamil-ibn-al-athir p.129-130}
 
-لا يتضح من البيانات تاريخ ولادته ولا وفاته، ويحتاج إلى مصدر إضافي.
+البيانات لا توضح تواريخ ميلادهم أو وفاتهم، وهناك حاجة إلى مصدر إضافي.

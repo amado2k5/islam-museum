@@ -1,13 +1,13 @@
 ---
 id: person/masud-ibn-al-harith-al-jahmi
 lang: ar
-source_lang: ar
-translators: []
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b62, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/147" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/masud-ibn-al-harith-al-jahmi.md}
 ---
 ## موجز
-مسعود بن الحارث الجهمي، العابد المجتهد المرضي. يترجم له [[person/abu-nuaym-al-asbahani-ahmad|أبو نعيم]] في الجزء العاشر من «[[work/hilyat-al-awliya|حلية الأولياء]]» ⁦(الترجمة المطبوعة 512)⁩ في الصفحة 147، وتسلسله 513. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
+كان مسعود بن الحارث الجهمي من العابدين المجتهدين والمحترمين. [[person/abu-nuaym-al-asbahani-ahmad|أبو نعم]] يعطيه إشعارا في المجلد العاشر من [[work/hilyat-al-awliya|هليات العولية]]، الرقم المطبوع 512، التسلسل 513، في الصفحة 147. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
 
-## رؤيا في المنام
-يروي سليمان بن موسى عن رجل رأى مسعود بن الحارث، أخا خالد، في النوم، فسأله: ما فعل بك ربك؟ قال: قرّبني وأدناني، وقال لي: يا مسعود، طال ما ترددت في طرقات الدنيا، وأنا عنك راض. وقد وردت أسماء في السند غير واضحة في المسح الضوئي، فلم تُثبت هنا. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
+## حلم
+يروي سليمان بن موسى رجل رأى مسعود بن الحارث إخو خالد في حلم وسأله: ماذا فعل بك ربك؟ قال: أحضرني وجذبني إليه، وقال لي: يا مسعود، طويلا كنت مشوشة في طرق الدنيا وأنا راض فيك. بعض الأسماء في السلسلة غير واضحة في الرسم الواضح ولم تذكر هنا. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}

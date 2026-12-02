@@ -2,10 +2,11 @@
 id: screen/qiyamat-ertugrul-2014
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/qiyamat-ertugrul-2014.md}
 ---
-## خلاصہ
-«قیامتِ ارطغرل» ایک تاریخی ڈرامائی سیریز ہے جو 2014ء میں ترکی میں بنی، جسے [[person/metin-gunay|متین گوناے]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/engin-altan-duzyatan|اینگن التان دوزیاتان]]، [[person/serdar-gokhan|سردار گوکھان]]، [[person/hulya-darcan|ہولیا دارجان]]، [[person/didem-balcin|دیدم بالجن]] اور [[person/kaan-tasaner|کان طاشانر]] شامل ہیں۔ ترکی کی سیریز جو ارطغرل بن سلیمان شاہ کے بارے میں ہے، جو عثمان کے والد اور سلطنت عثمانیہ کے بانی ہیں؛ ڈبنگ اور نشریات کے ذریعے عربی دنیا، پاکستان، بھارت اور جنوبی ایشیا میں وسیع مقبولیت حاصل کی۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"دیریلیس: ارطغرل" ایک تاریخی ڈرامہ سیریز ہے جو 2014 میں ریلیز ہوئی، ترکی میں تیار کی گئی اور ہدایت کاری کی: [[person/metin-gunay|متین گنے]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/engin-altan-duzyatan|اینگن آلتان دوزیاتان]], [[person/serdar-gokhan|سردار جوخان]], [[person/hulya-darcan|ہولیا ڈرکن]], [[person/didem-balcin|دیدم بالچن]] و [[person/kaan-tasaner|کان تاشنر]]. یہ ایک ترکی سیریز ہے جو ارطغرل ابن سلیمان شاہ کے بارے میں ہے، جو عثمان کے والد ہیں، جو سلطنت عثمانیہ کے بانی تھے؛ یہ عرب دنیا، پاکستان، بھارت، اور جنوبی ایشیا میں ڈبنگ اور تقسیم کی بدولت وسیع پیمانے پر پھیل گئی۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/ertugrul-ghazi|ارطغرل]]، [[place/anatolia|اناطولیہ]] اور [[period/mongol-post-mongol|منگولوں اور ان کے بعد کا دور]] کو پیش کرتا ہے۔
+یہ کام اس بات کا موضوع ہے [[person/ertugrul-ghazi|ارطغرل]], [[place/anatolia|اناطولیہ سے]], اگر [[period/mongol-post-mongol|صرف منگول دور اور اس کے بعد سے]].

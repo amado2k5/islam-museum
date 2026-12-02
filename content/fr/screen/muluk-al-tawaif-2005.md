@@ -2,11 +2,12 @@
 id: screen/muluk-al-tawaif-2005
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/screen/muluk-al-tawaif-2005.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/screen/muluk-al-tawaif-2005.md}
 ---
-## Vue d'ensemble
-« Muluk al-Tawa'if » est une série dramatique historique sortie en 2005, produite en Syrie, réalisée par [[person/hatem-ali|Hatem Ali]]. Parmi ses principaux acteurs figurent [[person/jamal-suliman|Jamal Suleiman]], [[person/ayman-zeidan|Ayman Zeidan]], [[person/taim-hasan|Taim Hassan]], [[person/sulaf-fawakherji|Sulaf Fawakherji]] et [[person/suzan-najm-aldeeen|Suzan Najm Eddine]]. Une série syrienne de Hatem Ali sur l'âge des rois des Taïfas à al-Andalus après la chute de Cordoue : al-Mu'tamid ibn Abbad, Ibn Zaydun et Wallada, et la lutte des villes contre les Almoravides. {cite:wikidata} {cite:imdb}
+
+## Résumé
+« Kings of the Taifs » est une série dramatique historique produite par la Syrie en 2005, réalisée par Hatem [[person/hatem-ali|Ali]] C'est une production entreprise par. Ses acteurs principaux [[person/jamal-suliman|Parmi Jamal Suleyman]], [[person/ayman-zeidan|Ayman]] Zidane, [[person/taim-hasan|Tim]] Hassan, [[person/sulaf-fawakherji|Sulaf Fawakherji]] et [[person/suzan-najm-aldeeen|Suzanne Najm al-Din]] est inclus. Une série syrienne écrite par Hatem Ali décrit la période des rois de la taïfa en Andalousie après la chute de Cordoue — al-Mu'tamid ibn Abbad, Ibn Zaydun et Vedun — ainsi que la lutte des villes contre les Almoravides. {cite:wikidata} {cite:imdb}
 
 ## Contexte et réception
-Cette œuvre traite d' [[place/al-andalus|al-Andalus]].
+Travail, [[place/al-andalus|Andalousie]] Ça couvre.

@@ -2,14 +2,15 @@
 id: person/hafs-al-fard
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/hafs-al-fard.md}
 ---
 
-## خلاصہ
-حفص الفرد، کنیت ابو عمرو، مرو کے رہنے والے۔ ابن ندیم انہیں «الفہرست» میں «مجبرہ» میں شمار کرتے ہیں؛ وہ ابتدا میں معتزلی تھے، پھر افعال کی تخلیق کے قائل ہو گئے {cite:fihrist-ibn-al-nadim p.255}۔
+## جائزہ
+حافظ الفرد، جو ابو عمرو کے بیٹے تھے اور مارو سے تھے۔ ابن الندیم انہیں جابریوں میں 'فخرسٹ' میں شمار کرتے ہیں اور کہتے ہیں کہ اپنی زندگی کے آغاز میں وہ معتزلی تھے، پھر ایمان رکھتے تھے کہ اللہ اعمال پیدا کرتا ہے۔ {cite:fihrist-ibn-al-nadim p.255}.
 
-## ان کا واقعہ
-ابن ندیم ذکر کرتے ہیں کہ وہ بصرہ آئے، ابو الہذیل کے بارے میں سنا، ان سے ملے اور ان کے ساتھ مناظرہ کیا، تو ابو الہذیل نے انہیں لاجواب کر دیا {cite:fihrist-ibn-al-nadim p.255}۔
+## ان کی کہانی
+ابن الندیم روایت کرتے ہیں کہ وہ بصرہ آئے، ابو الحداہل کے بارے میں سنا، ان سے ملاقات کی اور بحث کی، اور ابو الهداہل نے انہیں شکست دی۔ {cite:fihrist-ibn-al-nadim p.255}.
 
-## ان کی کتابیں
-ابن ندیم ان کی طرف کئی کتابیں منسوب کرتے ہیں، جن میں الاستطاعۃ، التوحید، النصاریٰ کا رد، معتزلہ کا رد، اور المخلوق کے بارے میں ابواب شامل ہیں {cite:fihrist-ibn-al-nadim p.255}۔
+## کتابیں
+ابن الندیم ان کے نام کتابیں منسوب کرتے ہیں، جن میں شامل ہیں: "القدرت"، "التوحید"، "مسیحیوں کی تردید"، "معتزلیوں کی تردید"، اور "مخلوقات کے ابواب"۔ {cite:fihrist-ibn-al-nadim p.255}.

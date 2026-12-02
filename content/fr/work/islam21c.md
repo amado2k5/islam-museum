@@ -2,20 +2,20 @@
 id: work/islam21c
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/islam21c.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/work/islam21c.md}
 ---
 
-# Islam21c (islam21c.com)
+# Islam 21C
 
 ## Résumé
 
-Islam21c est un site web musulman britannique dont la plus ancienne capture d'écran archivée, datée du 28 avril 2007, porte la devise « Un monde en mutation : un islam constant ». {cite:wayback-islam21c-2007}
-
-## Sources
-
-Ce site ne possède pas d'article Wikipédia et aucune source de presse ne l'a encore été consultée ; cette fiche se base sur sa plus ancienne capture archivée et sera complétée dès qu'une autre source sera consultée. {cite:wayback-islam21c-2007}
+« Islam21c » est un site islamique britannique publié en anglais. Le premier instantané de l'Internet Archive a été réalisé le 28 avril 2007, sous le slogan « Un monde en mutation, un islam déterminé. » {cite:wayback-islam21c-2007}
 
 ## Références
 
-- Capture d'écran d'Internet Archive du site islam21c.com, 28 avril 2007. {cite:wayback-islam21c-2007}
+Il n'existe aucun article sur Wikipédia pour ce site et aucune source journalistique n'a encore été informée ; ce document est basé sur le plus ancien instantané de l'Internet Archive et a été complété lors de sa lecture par une autre source. {cite:wayback-islam21c-2007}
+
+## Références
+
+- Instantané des archives Internet daté du islam21c.com, 28-04-2007. {cite:wayback-islam21c-2007}

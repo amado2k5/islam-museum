@@ -1,13 +1,14 @@
 ---
 id: person/lutfi-pasha
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/lutfi-pasha.md}
 ---
-## موجز
-لطفي باشا بن عبد المعين الألباني: فاضل من وزراء الدولة العثمانية، توفي نحو سنة 970هـ ⁦(1562م)⁩. {cite:al-aalam v.5 p.243}
+## نظرة عامة
+كان لطفي باشا بن عبد المعين الألباني رجلا متعلما بين وزراء الدولة العثمانية؛ توفي حوالي عام 970 ه ⁦(1562 ميلادي)⁩. {cite:al-aalam v.5 p.243}
 
-صنّف «الكنوز في حل الرموز» وهو شرح الأربعين حديثاً جمعها سنة 957هـ، و«خلاص الأمة في معرفة الأئمة». {cite:al-aalam v.5 p.243}
+كتب "الكنز في قاعة الرمز"، وهو تفسير على أربعين حديثا جمعه في عام 957 ه، بالإضافة إلى "خلص الأمة في معرفة العمة". {cite:al-aalam v.5 p.243}
 
 ## في ملف الاستناد Biblissima
-يسجل ملف الاستناد الفرنسي Biblissima هذا العَلَم تحت المعرّف Q10814 بصيغة الاسم «Lutfi Paşa (1488?-1563)»، وتتضمن الصيغة سنتي الميلاد والوفاة كما يوردهما الملف. {cite:biblissima Q10814}
+يدرج ملف السلطات الفرنسية في بيبليسيما هذا الشخص تحت المعرف Q10814 في صيغة "لطفي باشا ⁦(1488؟-1563)⁩"، حيث يشمل النموذج سنوات الميلاد والوفاة كما هو موضح في الملف. {cite:biblissima Q10814}

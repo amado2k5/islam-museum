@@ -1,11 +1,12 @@
 ---
 id: person/al-hafiziyya-arghwan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/al-hafiziyya-arghwan.md}
 ---
-## موجز
-أرغوان صاحبة المدرسة الحافظية، عمة الملك المعظم طوران شاه بن الملك الصالح نجم الدين؛ جارية البستد أعتقها الملك العادل فقبضت مالاً عظيماً وأوقفت وأنشأت مدرسة الحافظية وبها البستان الكبار، وهي سيدة ثقاة مكرمة. {cite:shadharat-dhahab p. 248-249}
+## نظرة عامة
+أرغوان، مؤسسة مدرسة حافظية، وعمة الملك معظم تورانشاه بن الملك الصالح نجم الدين؛ كانت عبدة تحمل تعبيرا غير واضح في النص العربي وتترجم إلى "دي لستارد" بالإنجليزية، وقد حررها الملك العادل. جمعت ثروة كبيرة، وجمعت وقفا، وبنت مدرسة حافظية بحديقتها الكبيرة؛ كانت سيدة جديرة بالثقة والشرف. {cite:shadharat-dhahab p. 248-249}
 
-## وفاتها
-توفيت بالقاهرة لعشرين خلون من شعبان سنة ثمان وأربعين وستمائة ودفنت بمدرستها. {cite:shadharat-dhahab p. 248-249}
+## وفاته
+توفيت في القاهرة في 20 شعبان 648 ه ودفنت في مدرستها. {cite:shadharat-dhahab p. 248-249}

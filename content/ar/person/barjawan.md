@@ -1,11 +1,12 @@
 ---
 id: person/barjawan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/barjawan.md}
 ---
 ## موجز
-الأستاذ أبو الفتوح برجوان الذي تنسب إليه حارة برجوان بالقاهرة؛ كان من خدام العزيز صاحب مصر ومدبري دولته وكان نافذ الأمر مطاعاً، نظر في أمور المملكة في شهر رمضان سنة سبع وثمانين وثلاثمائة واستقر على أيام الحاكم في ديار مصر والحجاز والشام والمغرب وأعمال المشرق، وكان أسود. {cite:wafayat-ayan}
+الأستاذ أبو الفتوح برجوان، الذي استمد اسمه منطقة برجوان في القاهرة، كان أحد المسؤولين ومديري الدولة في العزيز المصري، كفؤا ومطيعا. تولى شؤون المملكة في رمضان عام 387 وعين من قبل الحكيم لحكم مصر وحجاز وسوريا والمغرب البحري والمحافظات الشرقية. كان له لون داكن. {cite:wafayat-ayan}
 
-## تركته
-ولما قتل خلف ألف سراويل دبيقي بألف طقة حرير ومن الملابس والفرش والآلات والكتب ما لا يحصى كثرة. {cite:wafayat-ayan}
+## إرثه
+وعندما قتل، ترك وراءه ألف بنطال دوبايقي مبطن بالحرير وعددا لا يحصى من الملابس والأثاث والآلات والكتب. {cite:wafayat-ayan}

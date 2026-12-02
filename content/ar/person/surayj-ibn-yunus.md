@@ -1,11 +1,12 @@
 ---
 id: person/surayj-ibn-yunus
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/surayj-ibn-yunus.md}
 ---
-## موجز
-سريج بن يونس بن إبراهيم، الإمام القدوة الحافظ أبو الحارث المروزي ثم البغدادي؛ حدّث عن إسماعيل بن جعفر وهشيم بن بشير وعباد بن عباد ويوسف بن الماجشون وطبقتهم، وروى عنه مسلم والبخاري بواسطة والنسائي وبقي بن مخلد وأبو زرعة وأبو القاسم البغوي وعدد كثير. قال أحمد بن حنبل: صاحب خير، وقال صالح جزرة: ثقة جداً عابد. {cite:siyar-alam-nubala-ideas-house p.1771}
+## نظرة عامة
+سريج بن يونس بن إبراهيم، الإمام والمثال والحافظ أبو الحارث المروزي آنذاك في بغداد؛ روى من إسماعيل بن جعفر، هشايم بن البشير، عبد بن عباد، يوسف بن المجيشن وأمثالهم، بينما روا عنه المسلمون والبخاري عبر وسطاء الناسائي، باقي بن مخلد، أبو الزورة، أبو القاسم البقاوي والعديد غيرهم. وصفه أحمد بن حنبل بأنه "رجل صالح"، وصالح جزاره "جدير بالثقة وعباد." {cite:siyar-alam-nubala-ideas-house p.1771}
 
-## منزلته
-قال الذهبي: كان سريج من الأئمة العابدين، له أحوال، وكان رأساً في السنة. قال البخاري: مات في شهر ربيع الأول سنة خمس وثلاثين ومئتين. {cite:siyar-alam-nubala-ideas-house p.1771}
+## الوضع
+يقول الذهبي إن السريج كان أحد الأئمة العبادين، ورجل ذو حالة روحية ورئيس السنة. يرجح البخاري وفاته إلى ربيع الأول عام 235 ه. {cite:siyar-alam-nubala-ideas-house p.1771}

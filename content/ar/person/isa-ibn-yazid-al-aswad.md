@@ -1,16 +1,18 @@
 ---
 id: person/isa-ibn-yazid-al-aswad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/isa-ibn-yazid-al-aswad.md}
 ---
-## موجز
-عيسى بن يزيد الأسود من موالي العرب، ويصفه ابن خلدون بأنه من رؤوس الخوارج. {cite:tarikh-ibn-khaldun-ibar}
 
-## سجلماسة
-اجتمع إليه نحو أربعين من رجال مكناسة، فولّوه عليهم ونقضوا طاعة الخلفاء. وبنوا مدينة سجلماسة سنة 140هـ، ودخل سائر مكناسة في دينهم الصفري. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+عيسى بن يزيد الأسود، أحد عميل العرب، الذي وصفه ابن خلدون بأنه أحد قادة الخوارج. {cite:tarikh-ibn-khaldun-ibar}
 
-## آخر أمره
-ثم سخطوا أميرهم ونقموا عليه كثيراً من أحواله، فشدّوه كتافاً ووضعوه على قمة جبل إلى أن هلك سنة 155هـ. {cite:tarikh-ibn-khaldun-ibar}
+## سيجيلماسا
+تجمع حوله حوالي أربعون رجلا من مكنس، وعيناه فوقهم، وخالفوا طاعتهم للخلفاء. بنوا مدينة سيجلماسة في عام 140 ه، وانضمت جميع مكنس إلى عقيدتهم الصفري. {cite:tarikh-ibn-khaldun-ibar}
 
-التحويل إلى التاريخ الميلادي مشتق، ولم يرد في البيانات رقم الصفحة؛ يحتاج إلى مصدر إضافي. تنبيه: صنّفت البيانات تقليده «إباضي» وابن خلدون يذكر «الصفري»؛ يحتاج إلى مراجعة.
+## أيامه الأخيرة
+ثم غضبوا من أميرهم وحملوا الكثير من تصرفاته ضده. قيدوه ووضعوه على قمة جبل حتى توفي عام 155 ه. {cite:tarikh-ibn-khaldun-ibar}
+
+التحويل إلى التقويم الغريغوري مشتق، ولا يوجد رقم صفحة مذكور في البيانات؛ بل يحتاج إلى مصدر إضافي. ملاحظة: تصنف البيانات عقيدته على أنها عبادية، بينما يقول ابن خلدون صفري؛ وهذا يحتاج إلى مراجعة.

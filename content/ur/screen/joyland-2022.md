@@ -2,10 +2,11 @@
 id: screen/joyland-2022
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/joyland-2022.md}
 ---
-## خلاصہ
-«جوائے لینڈ» ایک فلم ہے جو 2022ء میں پاکستان میں بنی، جسے [[person/saim-sadiq|صائم صادق]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/alina-khan|علینہ خان]]، [[person/sarwat-gilani|None]]، [[person/sohail-sameer|سہیل سمیر]] اور [[person/sania-saeed|None]] شامل ہیں۔ صائم صادق کی پاکستانی فلم جو لاہور کے ایک خاندان کے بارے میں ہے جو اس وقت ہل جاتا ہے جب اس کا بیٹا ایک رقص کی ٹولی میں شامل ہو جاتا ہے؛ عارضی پابندی اور مذہبی بحث کا سبب بنی، پھر پابندی ہٹی اور کانز میں ایوارڈ جیتا۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"سرزمین خوشی" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 2022 میں ریلیز ہوئی، پاکستان میں تیار اور ہدایت کاری کی گئی [[person/saim-sadiq|سائم صادق]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/alina-khan|علینہ خان]], [[person/sarwat-gilani|کچھ نہیں]], [[person/sohail-sameer|سہیل سمیر]] و [[person/sania-saeed|کچھ نہیں]]. ایک پاکستانی فلم جس کی ہدایت کاری سعیم صادق نے کی، لاہور کے ایک خاندان کے بارے میں ہے جو اس وقت ہل گیا جب اس کا بیٹا ایک ڈانس گروپ میں شامل ہو گیا؛ اس سے عارضی پابندی اور مذہبی تنازعہ پیدا ہوا، پھر پابندی ہٹا دی گئی اور فلم نے کینز فلم فیسٹیول میں ایوارڈ جیتا۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-پاکستان میں اس کی نمائش پر پابندی لگی۔ {cite:wikidata} اس کے ریکارڈ شدہ انعامات اور اعزازات میں شامل ہیں: Jury Prize، Queer Palm۔ {cite:wikidata}
+پاکستان میں اس پر پابندی عائد کی گئی ہے۔ {cite:wikidata} ان میں سے جیوری پرائز اور کوئیر پام ایوارڈ شامل ہیں۔ {cite:wikidata}

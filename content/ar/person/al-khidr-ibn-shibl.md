@@ -1,11 +1,12 @@
 ---
 id: person/al-khidr-ibn-shibl
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-khidr-ibn-shibl.md}
 ---
-## موجز
-خطيب دمشق أبو البركات الخضر بن شبل الحارثي الدمشقي الفقيه الشافعي؛ درس بالغزالية والمجاهدية، وبنى له نور الدين مدرسته التي عند باب الفرج فدرس بها — وتعرف الآن بالعمادية لأن العماد الكاتب درس بها بعده فاشتهرت به. {cite:shadharat-dhahab p. 685-686}
+## نظرة عامة
+خطيب دمشق أبو البركة الخضر بن شبل الحارثي، فقيه الشافعي الدمشقي؛ درس في الغزالية والمجاهدين، وبنى له نور الدين المدرسة التي بناها باب الفراج حيث كان يدرس — المعروفة الآن باسم العمادية لأن العماد الكاتيب كان يعلم بعده وأصبح مشهورا بواسطته. {cite:shadharat-dhahab p. 685-686}
 
-## علمه
-كان واسع الحفظ ثبتاً في الرواية ذا ثروة ظاهرة وعالماً بالمذهب يتكلم في الأصول والخلاف؛ مولده سنة ست وثمانين وأربعمائة، وتوفي في ذي القعدة سنة اثنتين وستين ودفن بباب الفراديس. {cite:shadharat-dhahab p. 685-686}
+## تعلمه
+واسع الذاكرة، قوي في النقل، رجل ثري ظاهر، ملم بالمذاهب، يتحدث في الأسول والخلف؛ ولد عام 486، وتوفي في ذوالعدا عام 562 ودفن في باب الفراديس. {cite:shadharat-dhahab p. 685-686}

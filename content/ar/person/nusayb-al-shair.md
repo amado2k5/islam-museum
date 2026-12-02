@@ -1,11 +1,12 @@
 ---
 id: person/nusayb-al-shair
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/nusayb-al-shair.md}
 ---
 ## موجز
-نصيب الشاعر؛ كان عبداً أسود لرجل من أهل وادي القرى فكاتب على نفسه ومدح عبد العزيز بن مروان فاشترى ولاءه؛ وكنيته أبو الحجناء وقيل أبو محجن. {cite:wafayat-ayan}
+كان نصيب الشاعر عبدا أسود لرجل من وادي القرى؛ كتب عقد شراء ذاتي، ثم أثنى على عبد العزيز بن مروان الذي اشترى ولاءه. وكان كونياته أبو الجناة، كما قال أبو مجان. {cite:wafayat-ayan}
 
-## عند سليمان
-حضر يوماً هو والفرزدق عند سليمان بن عبد الملك وهو يومئذ خليفة فأنشد الفرزدق في مدح أبيه فأعرض عنه سليمان كالمغضب، فأنشد نصيب في رويتها فقال سليمان للفرزدق: كيف تراه؟ فقال: هو أشعر أهل جلدته. {cite:wafayat-ayan}
+## قبل سليمان
+حضر مع الفرازدق قبل سليمان بن عبد المالك، الذي كان حينها خليفة. تلاى الفرازدق في مدح والده فاستدار سليمان عنه كما لو كان غير راض؛ ثم تلاقى نصيب إكمالا بنفس القافية، فسأل سليمان الفرازدق: كيف تجده؟ قال: إنه أعظم شاعر من نوعه. {cite:wafayat-ayan}

@@ -2,14 +2,14 @@
 id: person/abu-ali-husayn-nammusi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-ali-husayn-nammusi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abu-ali-husayn-nammusi.md}
 ---
 
 ## Ebu Ali Hüseyin el-Sufi
 
-Bulak kıyısında gömülü Sufi Ebu Ali Hüseyin; El-Manavi Tebakat'ında onun tam bir Sufi ve çeşitli türde nezaket ve mükemmelliğin ustası olduğunu, bu biçimde kapsamlı olduğunu söyledi. Sınırlı bir manevi otoritesi vardı ve sık sık dönüşüyordu. Biri yedi yaşında girer ve onu bulurdu, sonra bir diğeri gelip onu bir asker olarak bulurdu, sonra bir diğeri bir çiftçi ya da villa bulurdu, ve benzeri. Diğerleri dönüşümün onun sürekli gündüz gece ve hayvanlar şeklinde, hatta hayvanlar ve hayvanlar şeklinde olduğunu söylerdi.
+Ebu Ali Hüseyin el-Sufi Bulak kıyısında defnedilmiştir; El-Manavi Tabakında gerçek bir Sufi olduğunu ve çeşitli iyilik ve mükemmellik türlerinde uzman olduğunu söyler ve bu biçimde kapsamlıdır. Sınırlı manevi otoritesi vardır ve sık sık değişir. Biri girer ve onu yedi yaşında bulur, sonra bir diğeri bir savaşçı bulur, sonra bir diğeri bir çiftçi ya da fil bulur ve benzeri. Bazıları dönüşümün gece gündüz, hatta hayvan ve hayvan şeklinde devam ettiğini söyler.
 
-Düşmanları içeri girip onu öldürdü, gece kılıçlarla kesti ve uzak bir yığına attı. Onu köşesinde dua ederken buldular. Bab al-Bahr dışındaki bir tarlada kırk yıl boyunca inzivada kaldı, ne yedi ne içti. Bab al-Khalwa, sadece havanın girdiği bir niş olan bir yapıdır. İnsanlar 'Kimya ve semioloji yapar.' derdi. Sonra dışarı çıkıp mucizeler ve doğaüstü şeyler gösterdi. Biri ona bir şey sorduğunda, onu havadan alıp ona verirdi. Grubu sivrisinek oğullarını alır büyütürdü, bu yüzden onlara 'sivrisinekler' denirdi. Qaitbay, bazıları secde edip kanuna aykırı konuştuğunda boynuna vurdu. Al-Manawi'nin sözlerinin sonu.
+Düşmanları onu öldürmek için içeri girdi, geceleri kılıçlarla kesti ve uzak bir yığına attı. Onu köşesinde dua ederken buldular. Bab al-Bahr dışındaki bir tarlada kırk yıl boyunca saklandı, ne yedi ne içti. Bab al-Khalwa, sadece hava giriş noktası olarak kullanılan bir boşlukla inşa edildi. İnsanlar 'Kimya ve semiyoloji yaptı.' derdi. Sonra dışarı çıkıp mucizeler ve doğaüstü şeyler yaptı. Biri bir şey sorduğunda, havadan alıp ona verirdi. Grubu sivrisinek çocuklarını alıp büyüttü, bu yüzden onlara 'sivrisinek' denildi. Quitbay, bazılarının secde edip yasaya karşı konuştuğunda boyunlarına vurdu. Al-Manawi'nin sözlerinin sonu.
 
-Yaklaşık sekiz yüz doksan bir {cite:shadharat-dhahab p. 350-351} yılında öldü.
+Yaklaşık sekiz yüz doksan bir yaşında öldü. {cite:shadharat-dhahab p. 350-351}.

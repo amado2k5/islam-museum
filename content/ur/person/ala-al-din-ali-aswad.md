@@ -2,10 +2,11 @@
 id: person/ala-al-din-ali-aswad
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ala-al-din-ali-aswad.md}
 ---
 ## جائزہ
-علی بن عمر اسود، علاء الدین قرہ حصاری، حنفی فقیہ اور علمائے روم یعنی اناطولیہ کے علما میں سے تھے؛ زرکلی ان کی وفات 800ھ بمطابق 1398ء بتاتے ہیں اور سالِ ولادت نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 316}۔
+علی ابن عمر الاسود، جنہیں علاء الدین القراحیساری کے نام سے جانا جاتا ہے، ایک حنفی فقیہ تھے اور رومیوں، اناطولیہ کے علماء میں سے ایک تھے۔ الزرکالی اپنی وفات کو سال 800 ہجری میں 1398 عیسوی میں بتاتے ہیں، بغیر پیدائش کے سال کے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 316}.
 
 ## تصانیف
-زرکلی ان کی کتابوں میں اصولِ فقہ پر «شرح المغنی» کا ذکر کرتے ہیں، جو ایک بڑی شرح ہے اور مخطوط کی صورت میں شستربیٹی کتب خانہ نمبر 3590 میں ہے؛ جس «المغنی» کی یہ شرح ہے وہ خبازی، عمر بن محمد متوفی 691ھ، کی تصنیف ہے جن کا ترجمہ الاعلام میں آگے آتا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 316}۔
+الزرقلی اپنی مفسر مفاہیم کو فقہ کے اصولوں پر مبنی تفسیر کہتے ہیں، جو چیسٹر بیٹی لائبریری ⁦(نمبر 3590)⁩ میں ایک اہم مخطوطہ تفسیر ہے؛ وہ وضاحت کرتے ہیں کہ المغنی بیکر عمر ابن محمد نے تصنیف کی، جو 691 ہجری میں وفات پا گئے اور بعد میں دنیا میں اپنی آمد بھی کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 316}.

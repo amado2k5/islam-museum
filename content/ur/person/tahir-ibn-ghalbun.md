@@ -2,12 +2,13 @@
 id: person/tahir-ibn-ghalbun
 lang: ur
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/tahir-ibn-ghalbun.md}
 ---
-## خلاصہ
+## جائزہ
 
-ابو الحسن طاہر بن عبد المنعم بن عبید اللہ بن غلبون حلبی، مصر میں آ بسے؛ ان کے والد امام اور استاد ابو الطیب [[person/abd-al-munim-ibn-ghulbun|عبد المنعم بن غلبون]] تھے۔ 10 ذی القعدہ 399ھ کو مصر میں فوت ہوئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 82}
+ابو الحسن طاہر ابن عبد المنعم ابن عبید اللہ ابن غلبون الحلبی مصر میں آباد ہوئے۔ ان کے والد امام اور استاد ابو الطیب تھے [[person/abd-al-munim-ibn-ghulbun|عبدالمنیم بن غلبون]]. وہ دسویں ذو القاعدہ ⁦(399 ہجری)⁩ کو مصر میں وفات پا گئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 82}
 
-## ان کی کتاب
+## ان کی تحریریں
 
-وہ «التذکرہ فی القراءات الثمان» کے مصنف ہیں، جو ان کتابوں میں سے ہے جن پر ابن الجزری نے «النشر» میں اعتماد کیا؛ ابن الجزری مصر میں اپنے استاد ابن الصائغ کی تلاوت کے واسطے سے مصنف تک اپنی سند دیتے ہیں اور اسے ایسی صحیح اور عالی سند کہتے ہیں جو مصر کے ضابط ائمہ سے متسلسل ہے۔ {cite:nashr-dahman-damascus-1345-v1 p. 82}
+وہ کتاب 'التذکر' فی القراء الثام کے مصنف ہیں، جو ان کتابوں میں سے ایک ہے جن پر ابن الجزاری نے اشاعت کے لیے انحصار کیا؛ ابن الجزاری نے اسے اپنے استاد ابن السعید کی مصر میں تلاوت کے ذریعے اپنی الگ سیریز دی، اور اسے ایک مضبوط اور نفیس زنجیر کے طور پر بیان کیا جو خاص طور پر مصری اساتذہ کے درمیان جڑی ہوئی ہے۔ {cite:nashr-dahman-damascus-1345-v1 p. 82}

@@ -1,11 +1,12 @@
 ---
 id: person/al-sarifini
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-sarifini.md}
 ---
-## موجز
-السريفيني الحافظ الحنبلي الفقيه نزيل دمشق؛ سمع ببغداد من ابن الأخضر وابن طبرزد، ورحل إلى الأقطار فسمع بأصبهان ونيسابور وهراة وبوشنج ودينور ونهاوند وتستر وطوس والموصل ودمشق وبيت المقدس وحران، وتفقه ببغداد على ابن التاريخي وأبي البقاء العكبري. {cite:shadharat-dhahab p. 218}
+## نظرة عامة
+السريفيني، حافظ الحنبلي والفقيه المقيم في دمشق؛ استمع إلى ابن الأخضر وابن تبرزاد في بغداد، ثم سافر في الأراضي، وسمع في أصفهان، نيشابور، هرات، بوشنج، دينور، نهاوند، توس، توس، موصل، دمشق، القدس وحران، وقرأ الفقه في بغداد تحت إشراف ابن الطريقيخي وأبو البقرة العكبري. {cite:shadharat-dhahab p. 218}
 
-## منزلته
-شيخ لدار حديث منبج ثم ولي دار الحديث التي للصاحب ابن شداد بحلب؛ قال البرزالي: حافظ دين ثقة، وقال أبو شامة: كان عالماً بالحديث ديناً متواضعاً. {cite:shadharat-dhahab p. 218}
+## مكانته
+شيخ دار الحديث في منبج، الذي كان حينها حامل دار الحديث الذي منحه صاحب بن شداد في حلب؛ وصفه البيرزالي بأنه "حافظ تقي وموثوق"، وأبو شمع "متعلم في الأحاديث، متدين، متواضع." {cite:shadharat-dhahab p. 218}

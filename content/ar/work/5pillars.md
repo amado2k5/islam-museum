@@ -1,20 +1,21 @@
 ---
 id: work/5pillars
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/work/5pillars.md}
 ---
 
-# فايف بيلرز (5Pillars)
+# 5Pillars (5pillarsuk.com)
 
 ## موجز
 
-«5Pillars» موقع أخبار إسلامي بريطاني، أقدم لقطة له في أرشيف الإنترنت في 26 ديسمبر 2014، يقدّم نفسه فيها بأنه «أخبار ورأي وتحليل للمسلمين البريطانيين»، بأبواب للمملكة المتحدة والعالم والرأي. {cite:wayback-5pillars-2014}
+5Pillars هو موقع إخباري إسلامي بريطاني، يقدم أرشيفه الأقدم، المؤرخ 26 ديسمبر 2014، تحت عنوان "أخبار وآراء وتحليلات المسلمين البريطانيين"، مع أقسام عن المملكة المتحدة والعالم والآراء. {cite:wayback-5pillars-2014}
 
 ## المصادر
 
-لا مقالة لهذا الموقع في ويكيبيديا، ولم يُقرأ عنه بعدُ مصدر صحفي؛ فهذا السجل مبني على أقدم لقطة له في أرشيف الإنترنت، ويُستكمل حين يُقرأ مصدر آخر. {cite:wayback-5pillars-2014}
+لا يحتوي هذا الموقع على مقال في ويكيبيديا ولم يتم الرجوع إلى أي مصدر صحفي حتى الآن؛ هذا المدخل مبني على أقدم لقطة شاشة مؤرشفة له وسيتم إكماله بمجرد الرجوع إلى مصدر آخر. {cite:wayback-5pillars-2014}
 
 ## المراجع
 
-- لقطة أرشيف الإنترنت لموقع 5pillarsuk.com، 2014-12-26. {cite:wayback-5pillars-2014}
+- لقطة شاشة من أرشيف الإنترنت لعام 5pillarsuk.com، 26/12/2014. {cite:wayback-5pillars-2014}

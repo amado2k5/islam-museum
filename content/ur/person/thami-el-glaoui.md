@@ -2,19 +2,24 @@
 id: person/thami-el-glaoui
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/thami-el-glaoui.md}
 ---
 
-# تہامی الکلاوی
+# الطحامی الکلاوی
 
 ## خلاصہ
 
-تہامی الکلاوی ⁦(1879ء – 23 جنوری 1956ء)⁩ 1912ء سے 1956ء تک مراکش ⁦(شہر)⁩ کے پاشا رہے۔{cite:wikipedia-thami-el-glaoui-ur}
+الطہامی المزواری الکلاوی ⁦(1879 – 23 جنوری 1956)⁩ مراکش کے پاشا تھے جو 1912 سے 1956 تک رہے، اور اٹلس کے رہنماؤں میں آخری اور سب سے مشہور تھے۔{cite:wikipedia-thami-el-glaoui-en}
 
-## زندگی
+## ان کی ابتدائی زندگی
 
-وہ 1879ء میں تلوات میں پیدا ہوئے؛ ان کے والد محمد بن حمو، معروف بہ «طیبيبت»، تلوات کے قائد تھے۔{cite:wikipedia-thami-el-glaoui-en} اپنے بڑے بھائی مدنی کی وفات پر 1918 میں وہ الکلاوی خاندان کے سربراہ بنے۔{cite:wikipedia-thami-el-glaoui-en} فرانسیسی زیرِ حمایت نظام کے حلیف کے طور پر وہ 1953 میں سلطان محمد پنجم کی معزولی کی سازش میں شریک رہے، پھر 25 اکتوبر 1955 کو انہوں نے ان کی بحالی اور مراکش کی آزادی قبول کر لی۔{cite:wikipedia-thami-el-glaoui-en} {cite:wikipedia-thami-el-glaoui-ar}
+وہ 1879 میں تلوات میں پیدا ہوئے، ان کے والد کمانڈر محمد بن حمو کے بیٹے تھے، جنہیں 'تبیت' کہا جاتا تھا اور وہ تلوات کے رہنما تھے۔{cite:wikipedia-thami-el-glaoui-en} اپنے والد کی وفات 1886 میں اور پھر بڑے بھائی سی محمد کی اسی سال وفات کے بعد، ان کے بھائی المدانی نے اقتدار سنبھالا اور الطہامی کو اپنا جانشین مقرر کیا۔{cite:wikipedia-thami-el-glaoui-en}
 
-## وفات
+## پاشا آف مراکش
 
-وہ 23 جنوری 1956 کو مراکش میں وفات پا گئے۔{cite:wikipedia-thami-el-glaoui-ur} {cite:wikipedia-thami-el-glaoui-ar}
+التحامی اپنے بڑے بھائی المدانی کی 1918 میں وفات کے بعد کلاوا کے سربراہ بنے، اور 1912 سے اپنی وفات تک مراکش کے پاشا کے طور پر خدمات انجام دیں۔{cite:wikipedia-thami-el-glaoui-en} وہ فرانسیسی پروٹیکٹوریٹ کے اتحادی تھے۔ 19 مئی 1953 کو انہوں نے ایک بیان جاری کیا جس میں انہوں نے پروٹیکٹوریٹ کے لیے اپنی دوستی اور وفاداری کا اعلان کیا۔ اسی سال اگست میں، فرانسیسیوں نے سلطان محمد پنجم کو معزول کر کے جلاوطن کر دیا، اور ابن عرفہ کو ان کی جگہ بٹھایا۔{cite:wikipedia-thami-el-glaoui-ar} {cite:wikipedia-thami-el-glaoui-en}
+
+## ان کے آخری دن اور وفات
+
+25 اکتوبر 1955 کو، الکلاوی نے محمد پنجم کی واپسی اور مراکش کی آزادی کو قبول کرنے کا اعلان کیا۔{cite:wikipedia-thami-el-glaoui-en} وہ 23 جنوری 1956 کو مراکش میں انتقال کر گئے۔{cite:wikipedia-thami-el-glaoui-en} {cite:wikipedia-thami-el-glaoui-ar}

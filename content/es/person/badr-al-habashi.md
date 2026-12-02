@@ -2,11 +2,11 @@
 id: person/badr-al-habashi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/badr-al-habashi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/badr-al-habashi.md}
 ---
 ## Resumen
-Badr al-Habashi, el gran emir; comandante de cien caballos en Damasco, en el emirato unos cuarenta años, famoso por su valor, inteligencia y consejo. {cite:shadharat-dhahab p. 770-771}
+Badr al-Habashi, el gran príncipe; fue comandante de cien jinetes en Damasco y vivió en el emirato durante unos cuarenta años, descrito como valiente, sabio y prudente. {cite:shadharat-dhahab p. 770-771}
 
-## Abolir el impuesto
-Ibn Shahba dijo: fue el primero en abolir el impuesto anual que se cobraba a los peregrinos para los beduinos —diez dirhams por cada camello—, pagándolo con su propio dinero; abolió el impuesto en 581 y permaneció abolido hasta la época de Ibn al-'Imad. {cite:shadharat-dhahab p. 770-771}
+## Eliminación de colecciones
+Ibn Shahba dijo: Fue el primero en cancelar lo que se recaudaba a los peregrinos cada año para los árabes por cada camello de diez dirhams; lo estableció con su propio dinero y abolió la recaudación en el año ochenta y uno, cancelándola así hasta la época de Ibn al-Imad. {cite:shadharat-dhahab p. 770-771}

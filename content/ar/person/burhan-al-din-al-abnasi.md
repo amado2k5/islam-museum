@@ -1,11 +1,12 @@
 ---
 id: person/burhan-al-din-al-abnasi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/burhan-al-din-al-abnasi.md}
 ---
 ## موجز
-برهان الدين الأبناسي شيخ الديار المصرية مربياً للطلبة؛ تخرج بمغلطاي وتفقه بالأسناوي والمنفلوطي، وبنى زاوية بالمقس ظاهر القاهرة يحسن فيها إلى الطلبة ويرتب لهم الرزق حتى صار أكثر الطلبة بالقاهرة تلامذته وأخذ عنه ابن حجر العسقلاني. {cite:shadharat-dhahab p. 10-11, 21-22}
+برهان الدين الأبنسي، شيخ مصر الذي ربى؛ تدرب على يد المغولطي، ودرس الفقه على يد الأسنوي والمنفلوطي، وبنى زوية في المقصص خارج القاهرة حيث كان يحسن الطلاب ويرتب مؤوناتهم حتى أصبح معظم طالبي القاهرة تلاميذه — ودرس ابن حجر العسقلاني تحت إشرافه. {cite:shadharat-dhahab p. 10-11, 21-22}
 
-## تعيينه ووفاته
-وعين للقضاء فتوارى وفتح المصحف فخرجت آية السجن، وحج فمات راجعاً في المحرم بعيون القصب قرب عقبة أيلة ورثاه زين الدين العراقي. {cite:shadharat-dhahab p. 10-11, 21-22}
+## تم تعيينه ثم رحل
+عين قاضيا، اختبأ وفتح المشاف — فظهرت آية السجن؛ وأدى الحج وتوفي عائدا في محرم عند عيون القساب قرب ممر العيلي، حيث حزن عليه زين الدين العراقي. {cite:shadharat-dhahab p. 10-11, 21-22}

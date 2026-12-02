@@ -1,13 +1,15 @@
 ---
 id: person/musa-ibn-rahhu
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/musa-ibn-rahhu.md}
 ---
-## موجز
-موسى بن رحو بن عبد الله بن عبد الحق المريني قائد من بني مرين، وهو أول من تولى رئاسة بني رحو على غزاة الأندلس، وهو [[group/marinid-ghazis-andalus|من غزاة المرينيين في الأندلس]] {cite:tarikh-ibn-khaldun-ibar}.
+
+## نظرة عامة
+موسى بن رحو بن عبد الله بن عبد الحق المريني، قائد مرينيين، أول من تولى قيادة بني رحو على غزاة الأندلس. هو [[group/marinid-ghazis-andalus|أحد غزاة المرين في الأندلس]]. {cite:tarikh-ibn-khaldun-ibar}
 
 ## في الأندلس
-لحق بجبال غمارة حين انتقض أمراء البيت على السلطان أبي يوسف. ثم عبر إلى الأندلس سنة 670هـ، فولّاه ابن الأحمر على جميع الغزاة المجاهدين هناك، لأنه كان كبيرهم ومحل سؤلهم {cite:tarikh-ibn-khaldun-ibar}.
+انسحب إلى جبال غمارة عندما انتفض أمراء البيت ضد السلطان أبو يوسف. ثم عبر إلى الأندلس في عام 670 ه ه، وعينه ابن الأحمر فوق جميع المهاربين المقدسين هناك، لأنه كان قائدهم ومن لجأوا إليه. {cite:tarikh-ibn-khaldun-ibar}
 
-خلفه في هذه الرئاسة أخوه عبد الحق، ثم ابنه حمّو {cite:tarikh-ibn-khaldun-ibar}.
+انتقلت قيادته لهذه القيادة إلى أخيه عبد الحق، ثم إلى ابنه حمو. {cite:tarikh-ibn-khaldun-ibar}

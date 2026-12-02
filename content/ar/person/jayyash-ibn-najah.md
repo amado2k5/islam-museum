@@ -1,16 +1,18 @@
 ---
 id: person/jayyash-ibn-najah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jayyash-ibn-najah.md}
 ---
-## موجز
-جياش بن نجاح، كنيته ابن القطاي، ثالث ملوك بني نجاح بزبيد. {cite:tarikh-ibn-khaldun-ibar}
 
-## قتل الصليحي
-لحق بجزيرة دهلك مع أخيه سعيد يتعلمان القرآن والآداب. ثم خالفا العسكر واتبعا علياً الصليحي فبيتاه في اللجم وهو متوجه إلى مكة، وتولى جياش قتله بيده سنة 473هـ. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+جياش بن نجاه، المعروف بالكونية ابن القطي، ثالث حكام بني نجاح في زابد. {cite:tarikh-ibn-khaldun-ibar}
 
-## ملكه
-هرب إلى عدن ثم إلى الهند حتى رجع واستولى على [[polity/najahid-dynasty|زبيد]]. خطب للعباسيين والصليحيون يخطبون للعبيديين. ويصفه ابن خلدون بالعدل. {cite:tarikh-ibn-khaldun-ibar}
+## قتل السليمي
+ذهب إلى جزيرة الضهلك مع أخيه سعيد لتعلم القرآن والأدب. ثم انفصلوا عن الجنود وتبعوا علي السليمي، ونصبوا له كمينا في اللجام أثناء توجهه إلى مكة؛ تعهد جياش بقتله بيده في عام 473 ه. {cite:tarikh-ibn-khaldun-ibar}
 
-هلك على رأس المئة الخامسة، فولي ابنه الفاتك. تاريخ الوفاة تقريبي ومشتق، ويحتاج إلى مصدر إضافي. {cite:tarikh-ibn-khaldun-ibar}
+## حكمه
+فر إلى عدن ثم إلى الهند، حتى عاد واستولى على [[polity/najahid-dynasty|زابيد]]. قرأ العظة للعباسيين، بينما قرأ السلايحيون للفاطميين. يصفه ابن خلدون بأنه عادل. {cite:tarikh-ibn-khaldun-ibar}
+
+توفي في مطلع القرن الخامس هجري، وخلفه ابنه الفاتح. تاريخ الوفاة تقريبي ومشتق ويحتاج إلى مصدر إضافي. {cite:tarikh-ibn-khaldun-ibar}

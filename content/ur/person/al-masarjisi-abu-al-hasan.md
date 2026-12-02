@@ -2,13 +2,14 @@
 id: person/al-masarjisi-abu-al-hasan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-masarjisi-abu-al-hasan.md}
 ---
-## موجز
-ابو الحسن محمد بن علی بن سہل ماسرجسی شافعی فقیہ، جن کی وفات 383 ہجری میں ہوئی۔ {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+## خلاصہ
+ابو الحسن محمد بن علی بن سهل المسرجیسی، جو ایک شافعی فقیہ تھے، 383 ہجری میں وفات پا گئے۔ {cite:tabaqat-fuqaha-abbas-1981 p. 61}.
 
-## فقہ کی تحصیل اور تدریس
-انہوں نے [[person/abu-ishaq-ibrahim-al-marwazi|ابو اسحاق مروزی]] سے فقہ حاصل کی اور ان کے ساتھ مصر کا سفر کیا، اور وہ مذہب میں پختہ تھے۔ {cite:tabaqat-fuqaha-abbas-1981 p. 61} انہوں نے نیشاپور میں درس دیا اور وہاں کے فقہاء نے ان سے علم لیا۔ قاضی ابو الطیب طبری، جو شیرازی کے استاد تھے، انہی سے فقہ پڑھے ہوئے تھے۔ {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+## فقہ اور تعلیم
+انہوں نے نگرانی میں قانون کی تعلیم حاصل کی [[person/abu-ishaq-ibrahim-al-marwazi|ابو اسحاق المروازی]] وہ مصر گئے۔ وہ علمی مکتبہ فکر کے بارے میں بہت جانتے تھے {cite:tabaqat-fuqaha-abbas-1981 p. 61}. انہوں نے نیشاپور میں تعلیم حاصل کی اور وہاں فقہ کی تعلیم حاصل کی۔ لہٰذا، حکیم ابو الطیب الطبری الشیرازی کے استاد تھے {cite:tabaqat-fuqaha-abbas-1981 p. 61}, لا اسٹڈی۔
 
 ## محققین کے لیے نوٹس
-- شیرازی کے ہاں وفات کا سال 383 ہجری ہے، اور محقق کے حاشیے میں ہے کہ ابن خلکان 384 ہجری ذکر کرتے ہیں۔ {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+- الشیرازی کے مطابق، سال وفات 383 ہجری تھا، اور محرر کے حاشیے کے نوٹس میں ابن خالقین نے 384 ہجری کا ذکر کیا ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p. 61}.

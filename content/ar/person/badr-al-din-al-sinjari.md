@@ -1,11 +1,12 @@
 ---
 id: person/badr-al-din-al-sinjari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/badr-al-din-al-sinjari.md}
 ---
 ## موجز
-بدر الدين السنجري قاضي القضاة؛ كان صدراً معظماً وجواداً ممدحاً، ولي قضاء بعلبك وغيرها قبل الثلاثين ثم عاد إلى سنجار فنفق على الصالح نجم الدين. {cite:shadharat-dhahab p. 544}
+بدر الدين السنجاري، قاضي القدت؛ كان مهيبا ومشيدا بكرمه، وشغل منصب القاضي في بعلبك وما بعده قبل الثلاثين، ثم عاد إلى سنجار وأنفق أنفقه على الملك الصالح نجم الدين. {cite:shadharat-dhahab p. 544}
 
-## صعوده وعزله
-فلما ملك الديار المصرية وفد عليه فولاه مصر والوجه القبلي ثم ولي قضاء القضاة بعد شرف الدين بن عين الدولة وباشر الوزارة، وكان له من الخيل والمماليك ما ليس لوزير مثله، ولم يزل في ارتقاء إلى أوائل الدولة الظاهرية فعزل ولزم بيته؛ توفي في رجب، وقيل: كان يرتشي ويظلم قاله في العبر. {cite:shadharat-dhahab p. 544}
+## الصعود والسقوط
+عندما استولى الصالح على مصر زاره، وأعطي مصر والمنطقة العليا ثم منصب القاضي الأعلى بعد شرف الدين بن عين الدولة، وأدار الوزير بالخيول والمماليك الذين لا يستطيع أي وزير منافستهم؛ ارتقى أكثر فأكثر حتى أطيح به في دولة الزاهديين المبكرة واحتجز في منزله؛ توفي في رجب — قيل إنه أخذ رشاوى وظلم، كما ورد في العبار. {cite:shadharat-dhahab p. 544}

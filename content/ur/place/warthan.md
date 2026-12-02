@@ -2,10 +2,11 @@
 id: place/warthan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/warthan.md}
 ---
-## موجز
-ورثان آذربائیجان کا ایک قصبہ ہے، جس میں وحش اور ارشف کے پلوں جیسا ایک پل ہے، جو بابک کے دنوں میں بنائے گئے تھے۔ اسے مروان بن محمد نے بنایا، اس کی زمین اور قلعے کو آباد کیا، اور یہ ان کی جاگیر بن گیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+ورتان آذربائیجان کا ایک شہر ہے، جس کا ایک پل واہش اور ارشاف پلوں سے مشابہت رکھتا ہے جو بابک کے دور میں بنائے گئے تھے۔ یہ مروان بن محمد نے تعمیر کیا تھا، جنہوں نے اس کی زمین اور قلعہ کو بحال کیا، اور یہ ان کی ملکیت بن گیا۔ {cite:futuh-buldan-maarif-1407}
 
-## بنو امیہ کے بعد
-البلاذری روایت کرتے ہیں کہ یہ بنو امیہ کی جاگیروں کے ساتھ زبیدہ ام جعفر کے قبضے میں چلا گیا، تو ان کے منتظمین نے اس کی فصیل گرا دی، پھر جلد ہی اس کی مرمت اور تجدید کر دی گئی۔ بابک سے جنگ کے دنوں میں افشین حیدر بن کاوس کا لشکر یہیں تھا، اور اس نے اس کا قلعہ مضبوط کیا۔ {cite:futuh-buldan-maarif-1407}
+## امویوں کے بعد
+البلدھوری بیان کرتا ہے کہ یہ عمارت اموی جائیداد کے ساتھ ضبط کر لی گئی اور جعفر کی والدہ زبیدہ کے حق میں ضبط کر لی گئی۔ وکسلوبا نے عمارت کی دیوار گرا دی، پھر جلد ہی اسے مرمت اور تجدید کی۔ افشین نے بابک کے ساتھ جنگ کے دوران حیدر ابن کاووس کو خیمہ لگایا اور اسے مضبوط کیا۔ {cite:futuh-buldan-maarif-1407}

@@ -1,12 +1,12 @@
 ---
 id: screen/qiyamat-ertugrul-2014
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/qiyamat-ertugrul-2014.md}
 ---
-
-## موجز
-«قيامة أرطغرل» مسلسل درامي تاريخي صدر سنة 2014 من إنتاج تركيا، من إخراج [[person/metin-gunay|متين جوناي]]. ومن أبرز ممثليه [[person/engin-altan-duzyatan|إنجين آلتان دوزياتان]]، و[[person/serdar-gokhan|سردار غوكهان]]، و[[person/hulya-darcan|هوليا دارجان]]، و[[person/didem-balcin|ديدم بلجين]]، و[[person/kaan-tasaner|كعان طاشانر]]. مسلسل تركي عن أرطغرل بن سليمان شاه والد عثمان مؤسس الدولة العثمانية؛ حقق انتشاراً واسعاً في العالم العربي وباكستان والهند وجنوب آسيا عبر الدبلجة والبث. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"ديريليش: أرطغرل" هو مسلسل درامي تاريخي صدر عام 2014، أنتج في تركيا، وأخرجه [[person/metin-gunay|متين غوناي]]. من بين أبرز اللاعبين فيها [[person/engin-altan-duzyatan|إنجين ألتان دوزياتان]], [[person/serdar-gokhan|سردار جوخان]], [[person/hulya-darcan|هوليا داركان]], [[person/didem-balcin|ديديم بالتشين]] و [[person/kaan-tasaner|كان تاشانير]]. سلسلة تركية عن أرطغرل بن سليمان شاه، والد عثمان، مؤسس الدولة العثمانية؛ انتشرت على نطاق واسع في العالم العربي وباكستان والهند وجنوب آسيا بفضل الدبلجة والتوزيع. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/ertugrul-ghazi|أرطغرل]]، و[[place/anatolia|الأناضول]]، و[[period/mongol-post-mongol|العصر المغولي وما بعده]].
+يتناول هذا العمل [[person/ertugrul-ghazi|أرطغرل]], [[place/anatolia|من الأناضول]]، إذا [[period/mongol-post-mongol|فقط من عصر المغول وما بعده]].

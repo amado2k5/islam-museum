@@ -1,13 +1,14 @@
 ---
 id: person/ibn-al-badhish-al-gharnati
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-badhish-al-gharnati.md}
 ---
-## موجز
+## نظرة عامة
 
-أبو جعفر أحمد بن علي بن أحمد بن خلف الأنصاري الغرناطي الخطيب المعروف بابن الباذش. توفي بغرناطة في جمادى الآخرة سنة 540هـ. {cite:nashr-dahman-damascus-1345-v1 p. 97}
+أبو جعفر أحمد بن علي بن أحمد بن خلف الأنصاري الغرناتي، الواعظ المعروف باسم ابن البدش. توفي في غرناطة في جمادة الثانية عام 540 ه. {cite:nashr-dahman-damascus-1345-v1 p. 97}
 
 ## كتابه
 
-يعدّه ابن الجزري إماماً حافظاً، ويذكر له كتاب «الإقناع في القراءات السبع»، ويقول إنه قرأ القرآن كله بمضمنه على أبي المعالي ابن اللبان، ثم يسوق أسانيده إلى المؤلف عبر أبي حيان وأبي جعفر ابن الزبير. {cite:nashr-dahman-damascus-1345-v1 p. 97} وفي موضع آخر يبين أن كتب مثل «الإقناع» و«الكامل» و«التلخيص» دخلت في أسانيد المقرئين وإجازاتهم دون إنكار من أحد، وأن القراءة سنة متبعة. {cite:nashr-dahman-damascus-1345-v1 p. 45}
+يسميه ابن الجزاري إما ومعلما حديثا ويذكر كتابه الإقناع في القراعة الصباحية، قائلا إنه قرأ القرآن كاملا لأبو المعالي بن اللبان بما يتوافق مع محتواه، ثم يعيد القيود إلى المؤلف عن طريق أبو حيان وأبو جعفر بن الزبير. {cite:nashr-dahman-damascus-1345-v1 p. 97} وفي مكان آخر يجادل بأن كتبا مثل الإقناع والكميل والتلخس استخدمت منذ زمن طويل في قيود ورخص القراء دون اعتراض من أحد، لأن القراءة تقليد متبع. {cite:nashr-dahman-damascus-1345-v1 p. 45}

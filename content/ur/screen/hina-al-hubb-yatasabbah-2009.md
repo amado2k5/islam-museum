@@ -2,10 +2,11 @@
 id: screen/hina-al-hubb-yatasabbah-2009
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/hina-al-hubb-yatasabbah-2009.md}
 ---
-## خلاصہ
-«جب محبت تسبیح کرتی ہے» ایک فلم ہے جو 2009ء میں انڈونیشیا میں بنی، جسے [[person/chaerul-umam|None]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/kholidi-asadil-alam|None]]، [[person/oki-setiana-dewi|None]]، [[person/alice-norin|ایلس نورین]]، [[person/andi-arsyil-rahman|None]] اور [[person/meyda-sefira|None]] شامل ہیں۔ حبیب الرحمن الشیرازی کے ناول پر مبنی انڈونیشی فلم جو ایک ازہری طالب علم کے بارے میں ہے جو قاہرہ میں علم، محبت اور رزق میں توازن رکھتا ہے؛ انڈونیشی دینی فلموں میں عوامی طور پر سب سے کامیاب۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"جب محبت جلال پاتا ہے" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 2009 میں ریلیز ہوئی، انڈونیشیا میں تیار اور ہدایت کاری کی گئی [[person/chaerul-umam|چارول کے سامنے]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/kholidi-asadil-alam|کچھ نہیں]], [[person/oki-setiana-dewi|کچھ نہیں]], [[person/alice-norin|ایلس نورین]], [[person/andi-arsyil-rahman|کچھ نہیں]] و [[person/meyda-sefira|کچھ نہیں]]. ایک انڈونیشین فلم جو حبیب الرحمن شیرازی کے ناول پر مبنی ہے، جو ایک الازہر طالب علم کے بارے میں ہے جو علم، محبت، اور قاہرہ میں زندگی کے درمیان توازن قائم کرتی ہے؛ انڈونیشین سب سے مشہور مذہبی فلموں میں سے ایک۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+کام پروجیکشن روم انڈیکس میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہوتا ہے۔

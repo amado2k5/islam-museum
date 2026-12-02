@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-muallim-al-wasiti
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-muallim-al-wasiti.md}
 ---
 ## موجز
-محمد بن علي المعروف بابن المعلم الواسطي الرثي الملقب نجم الدين؛ الشاعر المشهور، كان شاعراً رقيق الشعر لطيف المحاسن حاذق الطبع يكاد شعره يذوب من رقته، وطال في نظم القريض عمره وساعده على قوله زمانه، وأكثر القول في الغزل والمدح وفنون المقاصد، وكان سهل الألفاظ صحيح المعاني يغلب على شعره وصف الشوق والحب وذكر الصبابة والغرام فعلق القلوب. {cite:wafayat-ayan}
+محمد بن علي، المعروف باسم ابن المعلم الوسيطي الراثي، كان يلقب بنجم الدين؛ الشاعر الشهير — رقيق في الشعر، رقيق في الجمال، بارع في الطبيعة، شعره يكاد يذوب من أجل النعومة. عاش طويلا في صناعة القصيدات، وكان عمره يدعم كلامه؛ كتب أكثر بشعر الحب، والمديح وفنون الهدف، سهل الصياغة وصادق في المعنى، نغمات الشوق والحب والشغف تسود — لذا تتشابك القلوب. {cite:wafayat-ayan}
 
-## شعره عند الرفاعية
-وكان إذا نظم قصيدة حفظها الفقراء المنتسبون إلى الشيخ أحمد بن الرفاعي وغنوا بها في سماعاتهم. {cite:wafayat-ayan}
+## بين الرفاعيين
+كلما ألف قصيدة، كان الفقراء المرتبطون بالشيخ أحمد بن الرفاعي يحفظونها ويغنونها في جلسات السامة. {cite:wafayat-ayan}

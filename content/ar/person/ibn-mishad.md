@@ -1,13 +1,15 @@
 ---
 id: person/ibn-mishad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-mishad.md}
 ---
-## موجز
-شيخ من أهل الدينور، عُرف بين أهلها بالستر والتصوف والزهد. {cite:muruj-al-dhahab p.726}
 
-## الواقعة
-يروي المسعودي أنه خرج إلى ابن علان القزويني وبيده مصحف منشور، وقال له: اتق الله وارفع السيف عن هؤلاء المسلمين فلا ذنب لهم. فأمر ابن علان بأخذ المصحف من يده وضرب به وجهه، ثم أمر به فذُبح. {cite:muruj-al-dhahab p.726}
+## نظرة عامة
+شيخ من شعب دنور، معروف بينهم بتواضعه وتصوفه والزهد. {cite:muruj-al-dhahab p.726}
 
-يحتاج إلى مصدر إضافي: تاريخ الواقعة، واسمه الكامل، وسنة وفاته.
+## الحادثة
+يروي المسعودي أنه خرج إلى ابن علان القزويني وهو يحمل نسخة مفتوحة من القرآن في يده، وقال: "اخفا من الله، وارفع السيف عن هؤلاء المسلمين، لأنهم لم يرتكبوا خطيئة." أمر ابن ألان بأن تأخذ النسخة من يده وتضرب بها وجهه، ثم أمر بذبحه. {cite:muruj-al-dhahab p.726}
+
+تاريخ الحادثة، واسمه الكامل وسنة وفاته بحاجة إلى مصدر إضافي.

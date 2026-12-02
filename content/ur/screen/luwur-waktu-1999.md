@@ -2,10 +2,11 @@
 id: screen/luwur-waktu-1999
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/luwur-waktu-1999.md}
 ---
-## خلاصہ
-«ممر الزمن» ایک تعلیمی سیریز ہے جو 1999ء میں انڈونیشیا میں بنی، جسے [[person/deddy-mizwar|None]]، [[person/aldisar-syafar|None]] اور [[person/abdul-kadir|None]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/deddy-mizwar|None]]، [[person/jourast-jordy|None]]، [[person/zaskia-adya-mecca|None]]، [[person/aditya-novika|None]] اور [[person/christy-jusung|None]] شامل ہیں۔ رمضانی انڈونیشی سیریز جو ایک عالم اور بچوں کے بارے میں ہے جو ایک ٹائم مشین کے ذریعے وقت اور دین کی کھوج کرتے ہیں، چھ سیزن میں؛ ابتدائی انڈونیشی مذہبی-سائنسی ڈراموں میں سے اور نسلوں میں سب سے مشہور۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"لوئر واکتو" ایک تعلیمی سیریز ہے جو 1999 میں ریلیز ہوئی، انڈونیشیا میں تیار اور ہدایت کاری کی گئی [[person/deddy-mizwar|کچھ نہیں]], [[person/aldisar-syafar|کچھ نہیں]] و [[person/abdul-kadir|کچھ نہیں]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/deddy-mizwar|کچھ نہیں]], [[person/jourast-jordy|کچھ نہیں]], [[person/zaskia-adya-mecca|کچھ نہیں، کچھ نہیں]], [[person/aditya-novika|کچھ نہیں]] و [[person/christy-jusung|کچھ نہیں]]. رمضان کے بارے میں ایک انڈونیشی سیریز ایک سائنسدان اور بچوں کی کہانی بیان کرتی ہے جو وقت اور مذہب کو ایک وقت کی مشین کے ذریعے دریافت کرتے ہیں جو چھ موسموں پر محیط ہے؛ یہ ایک نسل کے پہلے اور مشہور انڈونیشی سائنسی مذہبی ڈراموں میں سے ایک ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+کام پروجیکشن روم انڈیکس میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہوتا ہے۔

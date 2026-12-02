@@ -2,10 +2,11 @@
 id: screen/muawiya-wal-hasan-wal-husayn-2011
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/muawiya-wal-hasan-wal-husayn-2011.md}
 ---
-## خلاصہ
-«معاویہ، حسن اور حسین» ایک تاریخی ڈرامائی سیریز ہے جو 2011ء میں بنی۔ اس کے نمایاں اداکاروں میں [[person/rasheed-assaf|رشید عساف]] شامل ہیں۔ ایک بڑی عربی مشترکہ پروڈکشن جو حسن کی خلافت سے ان کی صلح تک فتنہ کبریٰ کے واقعات، معاویہ کے معاملات اور کربلا کے بارے میں ہے؛ اہل بیت اور صحابہ کی تصویر کشی پر بحث چھیڑ دی۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"معاویہ، الحسن، اور الحسین" ایک تاریخی ڈرامہ سیریز ہے جو 2011 میں ریلیز ہوئی۔ اس کا سب سے نمایاں اداکار [[person/rasheed-assaf|رشید اساف]]. حسن کی خلافت سے لے کر اس کے پیش کردہ امن معاہدے تک، اور معاویہ و کربلا کے واقعات پر مبنی عظیم تنازعے پر مبنی ایک بڑی عرب مشترکہ سیریز؛ اس سیریز نے اہل بیت اور صحابہ کی تصویر کشی پر تنازعہ کھڑا کیا۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/hasan-ibn-ali|حسن بن علی]]، [[person/husayn-ibn-ali|حسین بن علی]]، [[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]]، [[event/battle-of-karbala|وقعۂ کربلا]]، [[period/rashidun|خلفائے راشدین کا دور]] اور [[period/umayyad|اموی دور]] کو پیش کرتا ہے۔ اور نبی خود کردار کے طور پر نہیں دکھائے گئے۔
+یہ کام اس بات کا موضوع ہے [[person/hasan-ibn-ali|الحسن بن علی]], [[person/husayn-ibn-ali|الحسین بن علی]], [[person/muawiya-ibn-abi-sufyan|معاویہ ابن ابی سفیان]], [[event/battle-of-karbala|کربلا کی جنگ]], [[period/rashidun|درست رہنمائی یافتہ خلیفوں کا دور]]، و [[period/umayyad|اموی دور]]. نبی ذاتی طور پر ظاہر نہیں ہوتا۔

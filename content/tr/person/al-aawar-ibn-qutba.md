@@ -2,14 +2,13 @@
 id: person/al-aawar-ibn-qutba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-aawar-ibn-qutba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-aawar-ibn-qutba.md}
 ---
-
-## Özet
-Al-A'war ibn Qutbah, Al-Mas'udi tarafından 'Muruj al-Dhahab'da El-Kadisiye Savaşları'ndaki Agawath Günü bağlamında anılır. O gün Şehriyar Sijistan öne çıktı ve ikisi de birbirini öldürdü. {cite:muruj-al-dhahab p.610-613}
+## Genel Bakış
+Al-'Awwar ibn Qutbah, "Muruj al-Dhahab"da Ağut Günü bağlamında el-Kadisiye savaşlarında bahsedilmiştir. O gün Şehryar el-Sistan tek bir savaş yaptı ve ikisi de birbirini öldürdü. {cite:muruj-al-dhahab p.610-613}
 
 ## Eskrimden sonra
-Yaralarından yaralandı, bu yüzden savaştan çıkarıldı ve savaş yeri ile Al-Adhib kalesi arasındaki tek palmiye ağacının altında dinlendi; el-Mes'ud tarafından kendisine atfedilen bir ayeti okudu. {cite:muruj-al-dhahab p.610-613}
+Al-Awar ağır yaralandı, savaştan çıkarıldı ve savaş alanı ile Al-Adheeb Kalesi arasındaki tek palmiye ağacının altında dinlendi. Al-Mas'adi'nin kendisine atfettiği bir ayet olduğunu söyledi. {cite:muruj-al-dhahab p.610-613}
 
-Ek bir kaynak gerekir: Bu haber dışındaki soyu ve biyografisi henüz kaydedilmemiştir.
+Soyu ve bu rapor dışındaki yaşamı ek bir kaynak gerektirir; henüz kaydedilmemiştir.

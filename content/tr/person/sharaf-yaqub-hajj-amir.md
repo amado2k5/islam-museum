@@ -2,13 +2,13 @@
 id: person/sharaf-yaqub-hajj-amir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sharaf-yaqub-hajj-amir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sharaf-yaqub-hajj-amir.md}
 ---
-## Özet
-Prens Şeraf Yaqub bin Muhammed el-Mevsili Levant'ta ikamet etti ve orada ilerledi. {cite:kamil-ibn-al-athir p.438}
+## Genel Bakış
+Prens Şeraf Yaqub bin Muhammed El-Mesili. Suriye'de kaldı ve orada yüksek bir statüye yükseldi {cite:kamil-ibn-al-athir p.438}.
 
-## Hac Emirliği
-620 H. yılında, Levant hacılarının komutanıydı. Araplar yollarını kapatmak için çok sayıda toplandı, bu yüzden arzu ve korkudan onları engelledi, sonra para ve giysiyle yaptı. Servetinden herkese verdi ama hacılardan bir dirhem bile almadı. {cite:kamil-ibn-al-athir p.438}
+## Hac Lideri
+620 Hile yılında, Suriye'deki hacıların komutanıydı. Araplar, yollarını kapatmak için büyük bir kalabalık halinde toplandılar ve arzu ve korku karışımıyla öldürüldüler. Sonra onları para ve giysiyle sakinleştirdi. Hepsini kendi servetinden verdi ama hacılardan tek bir dirhem bile almadı. {cite:kamil-ibn-al-athir p.438}.
 
-İbn al-Athir, onun güzel bir iş yaptığını, çok bilgiye sahip olduğunu ve sağlam bir dine inandığını söyler. {cite:kamil-ibn-al-athir p.438}
+İbn al-Athir, onun asil bir iş yaptığını, büyük bilgiye sahip olduğunu ve sağlam bir dine döndüğünü söyler {cite:kamil-ibn-al-athir p.438}.

@@ -1,8 +1,14 @@
 ---
 id: person/yahya-al-nahwi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yahya-al-nahwi.md}
 ---
-## موجز
-يحيى النحوي تلميذ ساوارى، وكان أسقفاً في بعض كنائس مصر على مذهب النصارى اليعاقبة. عند ابن النديم رجع عن عقيدة التثليث، فناظره الأساقفة فغلبهم، وسألوه الرجوع فأبى، فأسقطوه من منصبه. وعاش حتى فتح عمرو بن العاص مصر، فدخل عليه فأكرمه. وله كتاب الرد على برقلس في ثماني عشرة مقالة، وكتاب الرد على أرسطاليس في ست مقالات، وكتاب في أن كل جسم متناه فقوته متناهية. {cite:fihrist-ibn-al-nadim p.356-357}
+## نظرة عامة
+يحيى النهوي، تلميذ الساواري، وأسقف في بعض كنائس مصر للمسيحيين اليعاقبة. يذكر ابن النديم أنه تراجع عن عقيدة الثالوث. جادل الأساقفة معه وتغلبوا عليه وطلبوا منه العودة؛ رفض، فأزالوه من منصبه.
+
+عاش حتى فتح مصر على يد عمرو بن العس، ودخل إليه وكرمه.
+
+## أعماله
+كتب كتاب "دحض بروكلوس" في ثمانية عشر رسالة، وكتابا "دحض أرسطو" في ست رسالات، وكتابا عن مبدأ أن لكل جسم محدود قوة محدودة {cite:fihrist-ibn-al-nadim p.356-357}.

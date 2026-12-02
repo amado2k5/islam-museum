@@ -2,11 +2,11 @@
 id: person/abu-yusuf-al-qazwini
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-yusuf-al-qazwini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abu-yusuf-al-qazwini.md}
 ---
-## Özet
-Mu'tazillerin şeyhi ve üç yüzü aşkın büyük tafsirin yazarı Ebu Yusuf el-Kazwini Abd al-Salam ibn Muhammed ibn Yusuf ibn Bandar; Kadi Abd al-Jabbar ve Bayri'den kalam çalıştı, onlardan ve Ebu Ömer ibn Mehdi el-Farsi'den dinledi, ülkeyi dolaştı ve Mısır'a girdi. {cite:shadharat-dhahab p. 385}
+## Genel Bakış
+Ebu Yusuf el-Kazwini, Abdülselam bin Muhammed bin Yusuf ibn Bandar, önde gelen Mu'tazilite âlimi ve üç yüzü aşkın ciltlik büyük tefsirin (tefsir) yazarıydı; el-Bayri'de Kadi Abd al-Jabbar'ın yanında teoloji okudu, ondan haber aldı ve ayrıca Ebu Ömer bin Mehdi el-Farsi'yi dinledi. Çeşitli topraklardan geçti ve Mısır'a girdi. {cite:shadharat-dhahab p. 385}
 
-## Durum
-Birçok kitabın yazarıydı, son derece zeki ve bilgiye derin bağlıydı, ancak Mu'tazila'ya çağrıldı; 488 Hicri yılında Dhu'd-Qi'dah'ta öldü ve altmış beş yaşında bir aylıktı. {cite:shadharat-dhahab p. 385}
+## Onun resmi
+Kitap adamıydı, derin zekâya ve çeşitli alanlarda derin bilgiye sahipti, ancak emekli olmasını istedi. 488 yılında Dhu al-Kaide'de altmış beş yaş ve birkaç ay yaşında öldü. {cite:shadharat-dhahab p. 385}

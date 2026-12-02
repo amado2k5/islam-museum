@@ -1,14 +1,16 @@
 ---
 id: person/ibn-zuhr-al-hafid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ibn-zuhr-al-hafid.md}
 ---
-## موجز
-أبو بكر محمد بن عبد الملك بن زهر الإيادي، المعروف بالحفيد ابن زهر. من نوابغ الطب والأدب في الأندلس. {cite:al-aalam p.937}
+
+## نظرة عامة
+كان أبو بكر محمد بن عبد الملك بن زهر الإعادي، المعروف باسم ابن زهر الحافيظ، أحد أبرز الشخصيات في الطب والأدب في الأندلس. {cite:al-aalam p.937}
 
 ## الحياة
-ولد في [[place/seville|إشبيلية]]، وخدم دولتي [[polity/almoravid-dynasty|المرابطين]] و[[polity/almohad-caliphate|الموحدين]]، وتوفي في [[place/marrakesh|مراكش]]. {cite:al-aalam p.937}
+ولد في [[place/seville|إشبيلية]]، خدمت الولايات [[polity/almoravid-dynasty|المرابطون]] و [[polity/almohad-caliphate|الموحديون]]، وتوفي في [[place/marrakesh|مراكش]]. {cite:al-aalam p.937}
 
 ## الطب والأدب
-يذكر الزركلي أنه لم يكن في زمنه أعلم منه بصناعة الطب، وقد أخذها عن أبيه. وله «الترياق» في الطب، وشعر رقيق، وموشحات أجاد نظمها. {cite:al-aalam p.937}
+قال الزركلي إنه في زمنه لم يكن أحد يعرف فن الطب أفضل منه، وأنه ورثه من والده. كتب *الترياق* عن الطب، والشعر الرقيق، والموشحات، التي ألفها ببراعة. {cite:al-aalam p.937}

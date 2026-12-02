@@ -1,15 +1,16 @@
 ---
 id: person/shaghab-umm-al-muqtadir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/shaghab-umm-al-muqtadir.md}
 ---
-## موجز
-شغب أم الخليفة [[person/al-muqtadir-billah|المقتدر]]، وهي رومية وقيل تركية، واسمها غريب وقيل شغب. {cite:tarikh-khulafa-minhaj-1434 p. 585,589,591}
+## نظرة عامة
+شغب، والدة الخليفة [[person/al-muqtadir-billah|المقتدر]]. كانت من أصل بيزنطي، أو تركي، كما يقال عنها. كان اسمها غريب، أو شغاب {cite:tarikh-khulafa-minhaj-1434 p. 585,589,591}.
 
-## أخبارها
-فتحت مارستاناً بلغت نفقته في العام سبعة آلاف دينار. ونُهب لها ست مئة ألف دينار ليلة خلع ابنها. {cite:tarikh-khulafa-minhaj-1434 p. 585,589,591}
+## شؤونها
+أسست مستشفى بلغت تكلفته السنوية سبعة آلاف دينار. نهبت منها ستمائة ألف دينار في الليلة التي أطيح فيها بابنها {cite:tarikh-khulafa-minhaj-1434 p. 585,589,591}.
 
-وفي خلافة [[person/al-qahir-billah|القاهر]] صادرها وضربها حتى ماتت في العذاب. {cite:tarikh-khulafa-minhaj-1434 p. 597}
+في الخلافة [[person/al-qahir-billah|القاهر]] صادر ممتلكاتها وضربها حتى ماتت في عذاب {cite:tarikh-khulafa-minhaj-1434 p. 597}.
 
-وعند ابن الجوزي أنها عُذّبت بصنوف العذاب، وأنها جزعت لما بلغها قتل ابنها، وتوفيت بعده بنحو سبعة أشهر. {cite:muntazam-ibn-al-jawzi p. 545}
+وبحسب ابن الجوزي، فقد تعرضت للتعذيب بطرق مختلفة. حزنت عندما وصلها خبر مقتل ابنها، وتوفيت بعد حوالي سبعة أشهر منه {cite:muntazam-ibn-al-jawzi p. 545}.

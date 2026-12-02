@@ -2,9 +2,10 @@
 id: person/mansur-ibn-talha-al-tahiri
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mansur-ibn-talha-al-tahiri.md}
 ---
 ## خلاصہ
-منصور بن طلحہ بن طاہر بن حسین۔ ابن ندیم روایت کرتے ہیں کہ عبداللہ بن طاہر انہیں «آلِ طاہر کا فیصلہ کرنے والا» کہتے اور ان سے متاثر تھے، اور وہ مرو، آمل اور خوارزم کے حاکم تھے۔ {cite:fihrist-ibn-al-nadim p.170}
+منصور بن طلحہ ابن طاہر بن الحسین۔ ابن الندیم روایت کرتے ہیں کہ عبداللہ بن طاہر انہیں طاہر خاندان کا حکمران کہتے تھے اور ان کی تعریف کرتے تھے، اور وہ مارو، امل اور خوارزم کے حکمران تھے۔ {cite:fihrist-ibn-al-nadim p.170}
 
-فلسفہ میں ان کی مشہور کتابیں ہیں، جن میں موسیقی پر «المؤنس» شامل ہے۔ کندی نے اسے پڑھا تو کہا کہ یہ اپنے نام کی طرح واقعی مونس ⁦(دل بہلانے والی)⁩ ہے۔ ان کی دیگر تصانیف میں «الإبانۃ عن أفعال الفلک»، «الوجود»، عدد اور معدودات پر ایک رسالہ، اور «الدلیل والاستدلال» شامل ہیں۔ {cite:fihrist-ibn-al-nadim p.170}
+انہوں نے فلسفہ پر مشہور کتابیں تصنیف کیں، جن میں موسیقی پر 'المعانی' شامل ہے، جسے الکندی نے پڑھا اور کہا کہ وہ 'معاص' ہیں جیسا کہ اس کے مصنف نے انہیں کہا۔ انہوں نے 'الابانہ 'ان افعل الفلک'، 'الوجد' ⁦(اعداد و شمار پر ایک رسالہ)⁩، اور 'الدلیل و الاستدلال' تصنیف کیے۔ {cite:fihrist-ibn-al-nadim p.170}

@@ -2,13 +2,14 @@
 id: person/ibn-hurmuz
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-hurmuz.md}
 ---
 ## جائزہ
-عبدالرحمن بن ہرمز، ابو داود، بنو ہاشم کے موالی میں سے، اعرج کے نام سے معروف، مدینہ کے اہلِ علم میں حافظ اور قاری تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}۔ زرکلی لکھتے ہیں کہ ان کے والد کے نام میں اختلاف ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}۔
+عبدالرحمن ابن هرمز، ابو داؤد، جو بنی ہاشم کے ایجنٹوں میں سے ایک تھے، جنہیں الارج کہا جاتا تھا، مدینہ سے تعلق رکھنے والے ایک حفظ کنندہ اور قرآن پڑھنے والے تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. الزرقالی اپنے والد کے نام پر تنازعے کی طرف اشارہ کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.
 
-## استاذ اور مقام
-انہوں نے ابو ہریرہ کو پایا اور ان سے روایت لی {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}۔ زرکلی کے بقول وہ قرآن اور سنن میں سب سے پہلے نمایاں ہونے والے تھے، عرب کے انساب کے ماہر، وافر علم والے اور ثقہ تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}۔
+## استاد اور حیثیت
+انہوں نے ابو ہریرہ سے ملاقات کی اور ان سے چھینا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. الزرقالی کہتے ہیں کہ وہ قرآن اور سنت میں سب سے پہلے سامنے آنے والے تھے، اور عرب نسب نامے کے ماہر، علم میں مالا مال اور قابل اعتماد تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.
 
 ## وفات
-وہ ایک مدت تک اسکندریہ کی سرحدی چوکی پر مقیم رہے اور وہیں وفات پائی {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}۔ الاعلام ان کی وفات 117ھ بمطابق 735ء بتاتی ہے اور سالِ ولادت نہیں دیتی {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}۔
+انہوں نے کچھ عرصہ اسکندریہ کی سرحدی جگہ پر خدمات انجام دیں اور وہیں وفات پا گئیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. علام نے اپنی وفات کا اعلان سال 117 ہجری میں کیا، جو کہ سال 735 عیسوی کے برابر ہے، بغیر پیدائش کا سال ذکر کیے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.

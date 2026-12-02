@@ -2,10 +2,12 @@
 id: screen/tukang-bubur-naik-haji-2012
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/tukang-bubur-naik-haji-2012.md}
 ---
+
 ## خلاصہ
-«دلیا بیچنے والا حج کرتا ہے» ایک سیریز ہے جو 2012ء میں انڈونیشیا میں بنی، جسے [[person/ucik-supra|None]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/mat-solar|None]]، [[person/uci-bing-slamet|None]]، [[person/nani-widjaja|None]]، [[person/citra-kirana|None]] اور [[person/andi-arsyil-rahman|None]] شامل ہیں۔ ایک طویل انڈونیشی سیریز جو ایک غریب دلیا بیچنے والے کے بارے میں ہے جو حج کے لیے پیسے جمع کرتا ہے؛ انڈونیشی دینی ڈراموں میں سب سے طویل نشر ہونے والی اور رمضان میں سب سے مقبول۔ {cite:wikidata}
+"دلیہ بیچنے والا حج پر جاتا ہے" ایک انڈونیشین ٹیلی ویژن سیریز ہے جو 2012 میں جاری ہوئی اور معاصر اسلامی زندگی کے بارے میں ہے، جس کی ہدایت کاری نے کی [[person/ucik-supra|کچھ نہیں]]. مرکزی عملہ شامل ہے [[person/mat-solar|کچھ نہیں]], [[person/uci-bing-slamet|کچھ نہیں]], [[person/nani-widjaja|کچھ نہیں]], [[person/citra-kirana|کچھ نہیں]]، و [[person/andi-arsyil-rahman|کچھ نہیں]]. یہ طویل عرصے سے چلنے والی انڈونیشی سیریز ایک غریب دلیہ بیچنے والے کی کہانی بیان کرتی ہے جو حج کے لیے پیسے جمع کرتا ہے؛ یہ انڈونیشی قدیم ترین اور مشہور مذہبی ڈراموں میں سے ایک ہے، خاص طور پر رمضان کے مہینے میں۔ {cite:wikidata}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+یہ کام نمائش کے اسپیس کیٹلاگ میں اپنے ڈیٹا اور بیرونی روابط کے ساتھ شامل ہیں۔

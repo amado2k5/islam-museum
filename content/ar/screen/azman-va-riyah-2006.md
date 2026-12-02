@@ -1,12 +1,12 @@
 ---
 id: screen/azman-va-riyah-2006
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/azman-va-riyah-2006.md}
 ---
-
-## موجز
-«أزمنة ورياح» فيلم عن حياة المسلمين المعاصرة صدر سنة 2006 من إنتاج تركيا، من إخراج [[person/reha-erdem|ريها ارديم]]. ومن أبرز ممثليه [[person/taner-birsel|تانر اباد]]، و[[person/koksal-engur|None]]، و[[person/sevinc-erbulak|سفينتش إيربولاك]]، و[[person/selma-ergec|سلمى أرغتش]]، و[[person/elit-i-scan|أليت إيشجان]]. فيلم تركي لرها أردم عن ثلاثة أطفال في قرية أناضولية تنظم يومهم مواقيت الصلاة الخمس؛ من أجمل أفلام السينما عن إيقاع العبادة في الحياة الريفية. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"الأزمنة والرياح" هو فيلم عن الحياة الإسلامية المعاصرة، صدر عام 2006، أنتج في تركيا، وأخرجه [[person/reha-erdem|ريحا إردم]]. من أبرز المؤدين فيها [[person/taner-birsel|تانر بيرسل]], [[person/koksal-engur|لا شيء]], [[person/sevinc-erbulak|سيفينك إربولاك]], [[person/selma-ergec|سلمى إرجيتش]] و [[person/elit-i-scan|إليت إيشجان]]. فيلم تركي من إخراج ريحا إردم عن ثلاثة أطفال في قرية أناضولية ينظم يومهم بأوقات الصلوات الخمس؛ واحد من أجمل الأفلام عن إيقاع العبادة في الحياة الريفية. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+يدرج العمل في فهرس غرفة الفحص مع بياناته والروابط الخارجية.

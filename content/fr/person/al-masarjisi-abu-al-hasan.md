@@ -2,21 +2,14 @@
 id: person/al-masarjisi-abu-al-hasan
 lang: fr
 source_lang: en
-translation_of: ar@0feed78b68264c36b66acef45d92bfea8b91f033
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-01
-  source: content/en/person/al-masarjisi-abu-al-hasan.md and localized fields from
-    data/person/al-masarjisi-abu-al-hasan.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/al-masarjisi-abu-al-hasan.md}
 ---
-## Présentation
-Abu al-Hasan Muhammad ibn Ali ibn Sahl al-Masarjisi, un juriste chaféite, décédé en 383 de l’hégire. {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+## Résumé
+Abu al-Hasan Muhammad ibn Ali ibn Sahl al-Masarjisi, un juriste shafi'i, mourut en 383 H {cite:tabaqat-fuqaha-abbas-1981 p. 61}.
 
-## Études et enseignement
-Il étudia sous [[person/abu-ishaq-ibrahim-al-marwazi|Abu Ishaq al-Marwazi]] et sortit avec lui en Égypte, et il était un maître de l'école. Il enseignait à Nichapour, et ses juristes lui enlevaient. Le juge Abu al-Tayyib al-Tabari, le professeur d'al-Shirazi, a étudié la jurisprudence sous sa direction. {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+## Jurisprudence et enseignement
+Il étudia le droit sous la direction de [[person/abu-ishaq-ibrahim-al-marwazi|Abu Ishaq al-Marwazi]] et voyagea en Égypte. Il maîtrisait très bien l'école de pensée {cite:tabaqat-fuqaha-abbas-1981 p. 61}. Il enseigna à Nishapur et étudia auprès de lui ses érudients juridiques. Ainsi, Hakim Abu al-Tayyib al-Tabari, le maître d'al-Shirazi {cite:tabaqat-fuqaha-abbas-1981 p. 61}, étudiant le droit.
 
-## Notes pour les chercheurs
-- Al-Shirazi donne 383 de l’hégire comme l'année de sa mort ; la note de l'éditeur dit que Ibn Khallikan donne 384 de l’hégire. {cite:tabaqat-fuqaha-abbas-1981 p. 61}
+## Note aux chercheurs
+- Selon al-Shirazi, l'année de la mort était 383 H, et dans les notes de bas de page de l'éditeur, Ibn Khallikan mentionne 384 H. {cite:tabaqat-fuqaha-abbas-1981 p. 61}.

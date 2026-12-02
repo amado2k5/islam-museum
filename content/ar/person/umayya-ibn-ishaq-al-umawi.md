@@ -1,16 +1,17 @@
 ---
 id: person/umayya-ibn-ishaq-al-umawi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umayya-ibn-ishaq-al-umawi.md}
 ---
-## موجز
-أمية بن إسحاق الأموي أخو الوزير أحمد بن إسحاق، وكان بمدينة شنترين من ثغور الأندلس. {cite:muruj-al-dhahab p.359-360}
+## نظرة عامة
+أمية بن إسحاق الأموي، شقيق الوزير أحمد بن إسحاق. كان في مدينة شنتارين، إحدى الحصون الحدودية للأندلس {cite:muruj-al-dhahab p.359-360}.
 
 ## بعد مقتل أخيه
-قبض عبد الرحمن الناصر على أحمد بن إسحاق فقتله. فلما بلغ ذلك أمية عصى وصار في حيّز رذمير ملك الجلالقة، فأعانه على المسلمين ودله على عوراتهم، كما يروي المسعودي. {cite:muruj-al-dhahab p.359-360}
+اعتقال عبد الرحمن الناصر أحمد بن إسحاق وقتله. وعندما وصل ذلك إلى الأمية، تمرد ودخل تحت حماية روذمير، ملك الجلاقة. ساعده ضد المسلمين ووجهه إلى نقاط ضعفهم، كما يذكر المسعودي {cite:muruj-al-dhahab p.359-360}.
 
-خرج يوماً يتصيد فغلب غلمانه على المدينة ومنعوه، وكتبوا إلى عبد الرحمن. ثم استوزره رذمير وجعله في جملته. {cite:muruj-al-dhahab p.359-360}
+في أحد الأيام خرج للصيد، فسيطر خدمه على المدينة ومنعوه من دخولها، وكتبوا إلى عبد الرحمن. ثم جعله رودمير وزيره واعتبره من نبلاءه {cite:muruj-al-dhahab p.359-360}.
 
 ## العودة
-طلب أمية الأمان من عبد الرحمن، فقبله حسن قبول. {cite:muruj-al-dhahab p.359-360}
+طلب الأمية من عبد الرحمن المرور الآمن، فقبل ذلك بلطف {cite:muruj-al-dhahab p.359-360}.

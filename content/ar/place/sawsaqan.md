@@ -1,11 +1,12 @@
 ---
 id: place/sawsaqan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/place/sawsaqan.md}
 ---
 ## موجز
-السوسقان موضع فرجة كثير النزه، له مياه جارية وبساتين، بحسب الإدريسي. وبينه وبين مرو اثنا عشر ميلا. {cite:nuzhat-al-mushtaq-2002 p.477}
+السسوقان مكان لطيف جدا، بمياه جارية وبساتين فواكه، حسب قول الإدريسي. هذا المكان يبعد اثني عشر ميلا عن مارو. {cite:nuzhat-al-mushtaq-2002 p.477}
 
 ## في معجم البلدان لياقوت
-يضبط ياقوت الاسم بقاف بعد السين الثانية ونون في آخره، ويقول إنها قرية على أربعة فراسخ من مرو عند الرمل على طرف البرية. {cite:mujam-al-buldan-sader-1995 3 p.281} وينسب إليها طلحة بن محمد بن أحمد بن أبي غانم بن خير السوسقاني، سمع أبا الفضل محمد بن عبد الرزاق الماخواني، ومات سنة 527 هـ. {cite:mujam-al-buldan-sader-1995 3 p.281}
+صحح ياقوت الاسم بحرف 'قاف' بعد الحرف الثاني 'س' و'نون' في النهاية، وقال إنها قرية تبعد أربعة فرسخ عن مرو قرب الرمال على حافة الصحراء. {cite:mujam-al-buldan-sader-1995 3 p.281} يرتبط هذا الاسم بطلحة بن محمد بن أحمد بن أبي غنم بن خير السواقاني، الذي سمع عن أبو الفضل محمد بن عبد الرزاق المخواني وتوفي عام 527 ه. {cite:mujam-al-buldan-sader-1995 3 p.281}

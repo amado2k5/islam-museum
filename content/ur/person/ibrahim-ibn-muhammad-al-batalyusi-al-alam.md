@@ -2,14 +2,15 @@
 id: person/ibrahim-ibn-muhammad-al-batalyusi-al-alam
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibrahim-ibn-muhammad-al-batalyusi-al-alam.md}
 ---
 
-## خلاصہ
-ابو اسحاق ابراہیم بن محمد بن ابراہیم، جو الاعلم البطلیوسی کے نام سے معروف ہیں، ادیب، ماہرِ لغت اور قاری تھے۔ وہ بطلیوس میں پیدا ہوئے اور اشبیلیہ میں سکونت اختیار کی۔ وہ علمِ لغت، نحو اور اشعار کی شرحوں کی وجہ سے مشہور ہوئے۔ {cite:mawsuat-a3lam-ulama-adaba p.183-184}
+## جائزہ
+ابو اسحاق ابراہیم ابن محمد ابن ابراہیم، جو بٹالیوسی عالم کے نام سے جانے جاتے ہیں، ایک لسانیات دان اور قاری تھے۔ وہ باداخوز میں پیدا ہوئے اور سیویل میں رہتے تھے۔ وہ زبان، گرامر اور شاعری پر اپنی تشریحات کے لیے مشہور تھے۔ {cite:mawsuat-a3lam-ulama-adaba p.183-184}
 
-## وفات
-ان کی وفات تقریباً 637 ہجری ⁦(1239 عیسوی)⁩ میں ہوئی۔ مراجع ان کے سنِ وفات کے بارے میں 637، 642 اور 646 ہجری کے درمیان مختلف ہیں۔ {cite:mawsuat-a3lam-ulama-adaba p.183-184}
+## Décès
+وہ تقریبا 637 ہجری ⁦(1239 عیسوی)⁩ میں وفات پا گئے۔ ذرائع اس کی وفات کے سال کے بارے میں مختلف ہیں، جو 637، 642 اور 646 ہجری کے درمیان ہے۔ {cite:mawsuat-a3lam-ulama-adaba p.183-184}
 
-## نوٹ
-اس ہستی کا ماخذ ایک ہی انسائیکلوپیڈیا ہے۔ سنِ وفات اور ان کی تصانیف کی تفصیلات کی تصدیق کے لیے اضافی ماخذ درکار ہے۔
+## نوٹس
+یہ اندراج ایک واحد انسائیکلوپیڈیا پر مبنی ہے۔ ان کے کام کی وفات کے سال اور تفصیلات کی تصدیق کے لیے ایک اضافی ماخذ درکار ہے۔

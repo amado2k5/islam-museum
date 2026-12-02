@@ -1,11 +1,12 @@
 ---
 id: person/hibat-allah-ibn-makula
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hibat-allah-ibn-makula.md}
 ---
-## موجز
-هبة الله ابن ما كولا، وزير لجلال الدولة أبي طاهر مراراً، وكان حافظاً للقرآن عارفاً بالشعر والأخبار؛ في ربيع الآخر سنة سبع وعشرين وأربعمائة قُبض عليه وسُلّم إلى المرتضى إلى دار الملكة فمرض ويُئس منه. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
+## نظرة عامة
+هبت الله بن مكولا، وزير عدة مرات جلال الدولة أبو طاهر، محفظ القرآن ملم بالشعر والسجلات؛ في ربيع الثاني 427 تم القبض عليه وسلم إلى المرتضى في دار الملكة، حيث مرض ويأس منهم. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
 
 ## دفاع أخيه
-وراسل الخليفة في معنى أخيه قاضي القضاة أبي عبد الله بن ماكولا فدافع عنه وحامى، وكادت الحال من الأتراك تشرف على تسليمه أو خرق لا يتلافى، حتى كتب الخليفة إلى حاجب الحجاب: قد زاد الأمر في إطراح مراقبتنا وإسقاط حشمتنا؛ وخُنق بهيت في جمادى الآخرة سنة تسع وعشرين وأربعمائة. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
+تراسل الخليفة عن أخيه القاضي الأعلى أبو عبد الله بن مكولا، الذي دافع عنه وحمايته، بينما كاد وضع الأتراك أن يصل إلى مرحلة تسليمه أو خرق لا يمكن إصلاحه — حتى كتب الخليفة إلى الحاجيب: "لقد تجاوز الأمر حدوده في التخلي عن يقظتنا وفقدان كرامتنا"؛ وتم خنق هبات في جمادة الثانية 429. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}

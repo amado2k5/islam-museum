@@ -2,12 +2,11 @@
 id: person/abu-said-al-baraqai
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-said-al-baraqai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abu-said-al-baraqai.md}
 ---
 ## Özet
-Şam'ın büyük mistiklerinden biri olan Ebu Sa'id el-Baraq'i. [[person/abu-nuaym-al-asbahani-ahmad|Ebu Nuaym, onun biyografisini ']] Hilyat al-Awliya [[work/hilyat-al-awliya|'nın (basılı biyografi 510) onuncu cildinde 146. sayfada sunmaktadır ve sıralaması 511'dir. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}]]
+Ebu Sa'id el-Baraki, Suriye'deki önde gelen Tanrı uzmanlarından biriydi. [[person/abu-nuaym-al-asbahani-ahmad|Abu Evet]] Onuncu ciltte ona bir bildiri ayrılmıştır [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], basılan sayı 510, seri 511, sayfa 146. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
 
-## İbadette lösemi
-Ahmed bin Ebi el-Havari, Ebu Seyid el-Berakiyi'nden, Ubeyd Allah ibn Zuhr el-Haddad'dan, Salih el-Mari'den, Havşap'tan, el-Hasan'dan şu sözü anlatır: 'Taleveyi namazda, Kur'an'da ve anmada kontrol edin. Bulursanız, sevinin; bulamazsanız bilin, kapı kapalıdır.' {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
+## İbadette İmzade İmpati
+Ahmed bin Ebi el-Havari, Ebu Seyid el-Barkai, Ubeyd Allah ibn Zuhr al-Haddad, Salih al-Mawri, Hawshab, al-Hasan'dan rivayet eder: Duada, Kur'an'da ve hatırlatmalarda iyilik ara; bulursan devam et ve kurtul, bulamazsan bilin ki kapı kapalıdır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}

@@ -1,12 +1,15 @@
 ---
 id: person/mardanshah-ibn-zadhanfarrukh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/mardanshah-ibn-zadhanfarrukh.md}
 ---
-## موجز
-مردانشاه بن زادان فروخ ابن كاتب الحجاج الفارسي. {cite:futuh-buldan-maarif-1407 p.422}
 
-يروي البلاذري أن الحجاج لما ولى صالح بن عبد الرحمن نقل الديوان إلى العربية، فسأله مردانشاه كيف يصنع بدهوية وششوية. فقال صالح إنه يكتب عشراً ونصف عشر. فسأله عن «ويد» فقال: أكتبه أيضاً. {cite:futuh-buldan-maarif-1407 p.422}
+## نظرة عامة
+مردانشه بن زادان فروخ، الكاتب الفارسي للحجاج. {cite:futuh-buldan-maarif-1407 p.422}
 
-فدعا عليه مردانشاه بقوله إن الله قطع أصله من الدنيا كما قطع أصل الفارسية. {cite:futuh-buldan-maarif-1407 p.422}
+## السجل
+يروي البلذوري أنه عندما عين الحجاج صالح بن عبد الرحمن، نقل السجل إلى العربية. سأله مردانشه ماذا يفعل ب *الدهاوية* و*الشاوية*. أجاب صالح بأنه سيكتبهما ك "عشرة ونصف." طلب منه معلومات عن كلمة "ويد"، فأجاب صالح بأنه سيكتبها أيضا. {cite:futuh-buldan-maarif-1407 p.422}
+
+لعنه مردانش، قائلا إن الله قطع له جذر العالم كما قطع جذر الفارسي. {cite:futuh-buldan-maarif-1407 p.422}

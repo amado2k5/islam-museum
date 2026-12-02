@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Kudüs, Akka, Yafa ve Levant kıyısındaki birkaç toprak hükümdarı Bardawil al-Afranji, bu toprakları Müslümanlardan alan kişiydi; onları almak için Mısır'a gitti, ancak çiftliğe gönderildi, girdi, yaktı, camileri ve camilerini yaktı, engelli bir adamı ve kızını öldürdü, kızını göğsünden katletti. {cite:wafayat-ayan}
 
 ## Onun Sonu
-Hastayken oradan ayrıldı, Arish'e ulaşmadan önce yolda öldü. Yoldaşları karnını yarıp dolgusunu oraya attılar, ki bu madde günümüze kadar hazırlanmıştır. Cesedini bırakıp kemikleriyle birlikte gömdüler; ve Sham yolunda kumun ortasında bulunan Sarkha Bardawil ona atfedilir, oraya atılan taşlar ve insanlar der ki: bu... {cite:wafayat-ayan}
+Hastayken oradan ayrıldı, Arish'e ulaşmadan önce yolda öldü. Yoldaşları karnını yarıp dolgusunu oraya attılar, ki bu madde günümüze kadar hazırlanmıştır. Cesedini bırakıp kemikleriyle birlikte gömdüler; ve Sham yolunda kumun ortasında bulunan Sarkha Bardawil ona atfedilir, oraya atılan taşlar ve insanlar der ki: bu. {cite:wafayat-ayan}

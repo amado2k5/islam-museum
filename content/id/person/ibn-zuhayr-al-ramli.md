@@ -2,14 +2,16 @@
 id: person/ibn-zuhayr-al-ramli
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-zuhayr-al-ramli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/ibn-zuhayr-al-ramli.md}
 ---
 
 ## Ringkasan
 
-Shams al-Din Ahmad ibn Ahmad ibn Muhammad ibn Abdullah ibn Zuhayr ibn Khalil al-Ramli, yang saat itu al-Dimashqi al-Shafi'i, lahir di Ramla di Rabi' al-Awwal pada tahun 854 H, tumbuh di sana, dan sebelumnya dikenal sebagai Ibn al-Halawi. Ia kemudian pindah ke Damaskus dan menghafal al-Minhaj, Alfiyyah al-Nahw, al-Hadith, al-Shatibiyyat, dan al-Durra pada Tiga bacaan tersebut. Ia belajar bersama kelompok dan belajar di bawah bimbingan Ibn Nuyhan, Ibn Iraq, Abu Zur'ah al-Maqdisi, Ibn Imran, al-Taybi, al-Zayn al-Haythami, al-Muhibbb ibn al-Shahna, Ibn al-Hayem, Ja'far al-Sanhuri, dan lainnya. Ia juga mendengar tentang al-Jamal Abdullah ibn Jama'ah, penceramah Masjid Al-Aqsa, yang dikenal sebagai al-Awliyya {cite:shadharat-dhahab p. 520}.
+Shams al-Din Ahmad ibn Ahmad ibn Muhammad ibn Abdullah ibn Zuhayr ibn Khalil al-Ramli, yang kemudian menjadi seorang Shafi'i dari Damaskus. Ia lahir di Raml di Rabi' al-Awwal pada tahun 854 H dan tumbuh besar di sana. Dulu ia dikenal sebagai Ibn al-Halawi. Ia pindah ke Damaskus, menghafal al-Minhaj, al-Alfiyyah di al-Qawa'id, al-Hadith, al-Shatibiyyin, dan al-Durra dalam tiga bacaan s. Ia membaca Al-Qur'an di hadapan beberapa sheikh dan belajar dengan Ibn Nayhan, Ibn al-Iraq, Abu Zurah al-Maqdisi, Ibn Imran, al-Taybi, al-Zayn al-Haytami, al-Muhib ibn al-Shayyhna, Ibn al-Hayyim, Ja'far al-Sanhuri, dan lainnya. Ia mendengar hadis dari Jamal Abdullah ibn Jama'ah, pengkhotbah Masjid Al-Aqsa, termasuk serangkaian hadis yang disampaikan oleh yang pertama dari jenisnya {cite:shadharat-dhahab p. 520}.
 
-Ia diangkat sebagai wakil gubernur di Damaskus, yang meningkatkan reputasinya. Ia diangkat sebagai sheikh pembacaan di Masjid Umayyah, Rumah Hadis Ashrafiyya, tanah Ashrafiyyah, dan tanah um al-Salih setelah wilayah Beqa'i, dan kepemimpinan bacaan di Damaskus {cite:shadharat-dhahab p. 520} berakhir dengannya.
+## Postingan
 
-Ia meninggal pada hari Sabtu, tanggal sepuluh Dhu al-Hijjah, tahun sembilan ratus dua puluh tiga, dan dimakamkan di pemakaman Bab al-Saghir {cite:shadharat-dhahab p. 520}.
+Ia bekerja sebagai wakil hakim di Damaskus, di mana perilakunya baik. Ia diangkat sebagai kepala pembacaan Al-Qur'an di Masjid Umayyah, di Rumah Hadis di Ashrafiyyah, di makam Ashrafiyya, dan di makam um al-Salih setelah Beqa'i. Kepemimpinan pembacaan Al-Qur'an di Damaskus dialihkan ke {cite:shadharat-dhahab p. 520}.
+
+Ia meninggal pada hari Sabtu, tanggal sepuluh Dhu al-Hijjah 923, dan dimakamkan di pemakaman Bab al-Asghar {cite:shadharat-dhahab p. 520}.

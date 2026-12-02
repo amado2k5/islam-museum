@@ -2,10 +2,11 @@
 id: person/abu-ali-al-hashimi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-ali-al-hashimi.md}
 ---
 ## جائزہ
-محمد بن احمد بن ابی موسیٰ ہاشمی، ابو علی، قاضی اور حنبلی علما میں سے تھے، پیدائش اور وفات دونوں کے اعتبار سے بغداد کے۔ الاعلام میں ان کے سال 345ھ بمطابق 957ء سے 428ھ بمطابق 1037ء تک دیے گئے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314}۔
+محمد ابن احمد بن ابی موسیٰ الہاشمی ابو علی ایک قاضی اور حنبلی علماء میں سے ایک تھے، جو پیدائش اور وفات کے لحاظ سے بغداد سے تعلق رکھتے تھے۔ ایک عالم کی یادداشتوں سے پتہ چلتا ہے کہ وہ 345 ہجری ⁦(957 عیسوی)⁩ سے 428 ہجری ⁦(1037 عیسوی)⁩ کے درمیان زندہ رہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314}
 
-## ان کا مقام اور کتابیں
-وہ عباسی خلفا القادر باللہ اور القائم بامر اللہ کے منظورِ نظر تھے اور جامع المنصور میں ان کا ایک حلقۂ درس تھا۔ انھوں نے کتابیں لکھیں؛ زرکلی ان میں فقہ کی کتاب الارشاد اور خرقی کی کتاب کی شرح کا ذکر کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314}۔
+## میں نے سنا اور لکھا
+انہوں نے دو عباسی اماموں، عباسی خلیفہ القادر باللہ اور القائم بعمراللہ کی منظوری حاصل کی، اور مسجد المنصور میں تعلیمی حلقہ چلایا۔ انہوں نے کتابیں لکھیں: الزرکلی میں فقہ کی رہنمائی کا ذکر ہے، اور کتاب الخرقی پر ایک تفسیر {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314}.

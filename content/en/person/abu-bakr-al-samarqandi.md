@@ -1,11 +1,12 @@
 ---
 id: person/abu-bakr-al-samarqandi
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/abu-bakr-al-samarqandi.md}
 ---
 ## Overview
-Muhammad ibn al-Yaman, Abu Bakr al-Samarqandi, was a jurist, counted among the senior Hanafis. Al-Zirikli gives his death as 268 AH, 881 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 147}. The match with this card rests on the kunya, the nisba, the school and the period of death; other men may share the same kunya and nisba, so the identification is recorded as likely rather than certain.
+Muhammad ibn al-Yaman, Abu Bakr al-Samarqandi, was a jurist counted among the great Hanafists. Al-Zirikli gives his death in 268 H, 881 AD, without a year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 147}. Correspondence with this record is based on the kunya, the nisba, the school, and the time of death; other men may share the same kunya and the same nisba, so the identification is recorded as probable rather than certain.
 
 ## Works
-Al-Zirikli lists Ma'alim al-Din, al-Radd 'ala al-Karramiyya, and al-I'tisam, on hadith {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 147}.
+Al-Zirikli cites Ma'alim al-Din, al-Radd 'ala al-Karramiyya, and al-I'tisam, on the hadith {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 147}.

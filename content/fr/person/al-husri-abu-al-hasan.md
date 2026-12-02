@@ -2,11 +2,11 @@
 id: person/al-husri-abu-al-hasan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/al-husri-abu-al-hasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/al-husri-abu-al-hasan.md}
 ---
-## Vue d'ensemble
-Abu'l-Hasan al-Husri, muqri' et poète résident de Ceuta — 'Ali b. 'Abd al-Ghani al-Fihri, neveu d'Abu Ishaq al-Husri, auteur de Zahr al-Adab ; un muqri exigeant et un brillant poète aveugle — il quitta al-Qayrawan après sa ruine et les rois taifa se disputèrent pour lui, puis Tanger l'accueillit chez lui. {cite:shadharat-dhahab p. 386-387}
+## Résumé
+Le poète et parolier Abu al-Hasan al-Khusri, qui vivait à Ceuta, était le cousin d'Abu Ishaq al-Khusri, l'auteur de Zuhr al-Adab, Ali ibn Abdül-Ghani el-Fihri ; c'était un poète et poète vérifiable, un poète aveugle et faible. Après les ruines de Kairuan, il partit, les rois de la Taifa rivalisèrent et rivalisèrent avec lui, puis Tanger l'annexa. {cite:shadharat-dhahab p. 386-387}
 
-## Ses lectures et ses vers
-Versé dans les lectures et leurs parcours, il les enseigna à Ceuta et au-delà ; son diwan inclut l'ode envoûtante « Ô nuit de l'amant, quand viendra-t-il son lendemain ? » Il mourut en 488. {cite:shadharat-dhahab p. 386-387}
+## Lectures et poèmes
+Il connaissait bien les méthodes de lecture et les lectures et était lisé à des gens à Ceuta et ailleurs. Il écrivit également un recueil de poésie contenant une chanson intitulée « Oh Night of the Suburb, When Will It Come ? » ; Il mourut en l'an 488 de l'ère Hijri. {cite:shadharat-dhahab p. 386-387}

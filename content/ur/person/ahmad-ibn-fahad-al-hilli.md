@@ -2,10 +2,11 @@
 id: person/ahmad-ibn-fahad-al-hilli
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ahmad-ibn-fahad-al-hilli.md}
 ---
 ## جائزہ
-احمد بن محمد بن فہد اسدی حلی امامی فقیہ تھے، یعنی امامیہ کے عالم، جو شیعہ مذہب ہے۔ ان کی پیدائش الحلۃ السیفیہ میں ہوئی جس کی طرف ان کی نسبت ہے، اور ان کی وفات اور قبر کربلا میں ہے۔ مطبوعہ متن ان کی پیدائش 757ھ اور وفات 841ھ یعنی 1356ء اور 1437ء بتاتا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 227}۔
+احمد ابن محمد بن فہد الاسدی الحلی ایک امامی فقیہ اور امامیہ، جو ایک شیعہ مکتب ہے، کے عالم تھے۔ وہ سیفیہ ہلال میں پیدا ہوئے، جو ان کے نام پر ہے، اور وہ کربلا میں وفات پا گئے اور دفن ہوئے۔ چھپی ہوئی تحریر میں ان کی پیدائش 757 ہجری اور وفات 841 ہجری یعنی 1356 اور 1437 ہجری میں ذکر ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 227}.
 
 ## کتابیں
-زرکلی ان کی کتابوں میں «المہذب البارع الی شرح النافع»، «الموجز الحاوی» اور «المحرر» کا ذکر کرتے ہیں جو سب فقہ میں ہیں، اور مطبوع «عدۃ الداعی» اور مطبوع «التحصین فی صفات العارفین» کا۔ مدخل مختصر ہے اور اس سے زیادہ کچھ نہیں بتاتا {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 227}۔
+الزرقیلی نے فقہ میں 'خالق سوائے جلاوطن شہری'، 'الموجاز الحوی' اور 'المحرر' کا ذکر کیا ہے، اور چھپی ہوئی 'ادفات الداعی' اور 'الطہسین فی صفات العارفین' شائع کی گئی ہیں۔ تعارف مختصر ہے اور اس سے زیادہ کچھ نہیں کہتا {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 227}.

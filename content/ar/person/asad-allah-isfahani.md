@@ -1,12 +1,13 @@
 ---
 id: person/asad-allah-isfahani
 lang: ar
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/asad-allah-isfahani.md}
 ---
 
-## دائرة المعارف الإسلامية: نظرة عامة
-أسد الله الأصفهاني صانع سيوف فارسي مشهور، من صانعي السيوف ⁦(شمشيرساز)⁩ في عهد الشاه عباس الأول. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
+## الموسوعة الإسلامية: نظرة عامة
+كان أسدالله الإصفهاني مبارزا فارسيا مشهورا، وأحد المبارزين في عهد الشاه عباس الأول. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
 
-## الخوذة
-يُروى أن السلطان العثماني أرسل إلى الشاه عباس خوذة، وعرض مبلغًا من المال لمن يستطيع قطعها نصفين بسيف. فصنع أسد سيفًا حقق ذلك، فأعفى الشاه عباس صناع السيوف من ضريبتهم، وظلوا معفيين حتى العهد القاجاري ⁦(لامبتون، المجتمع الإسلامي في فارس، 1954م)⁩. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
+## خوذة
+يقال إن السلطان العثماني أرسل خوذة إلى شاه عباس وعرض مبلغا من المال على أي شخص يمكنه تقسيمها إلى نصفين بالسيف. صنع أسد السيف ونجح في ذلك، فأعفى شاه عباس صانعي السيوف من ضرائبهم، وظلوا أحرارا حتى عصر القاجار ⁦(لامبتون، الجمعية الإسلامية في فارس، 1954)⁩. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}

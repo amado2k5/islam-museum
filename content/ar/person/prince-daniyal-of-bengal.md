@@ -1,18 +1,13 @@
 ---
 id: person/prince-daniyal-of-bengal
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/welch-india-art-and-culture-1985, printed pp. 129-130"
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/prince-daniyal-of-bengal.md}
 ---
 ## نظرة عامة
-الأمير دانيال أحد أبناء السلطان [[person/alauddin-husain-shah-bengal|علاء الدين حسين شاه]] ملك بنغال ⁦(حكم 1493–1518)⁩، وقد عرّفه سايمن ديغبي، أول من ترجم نقشه، بأنه واحد من أبناء حسين شاه الثمانية عشر. {cite:welch-india-art-and-culture-1985 p. 130}
+كان الأمير دانيال ابن سلطان [[person/alauddin-husain-shah-bengal|علاء الدين حسين شاه]] من البنغال ⁦(حكم 1493-1518)⁩؛ سيمون ديغبي، الذي ترجم نقشه أولا، حدده كواحد من أبناء حسين شاه الثمانية عشر. {cite:welch-india-art-and-culture-1985 p. 130}
 
-## آثاره
-بنى في عهد أبيه مسجداً جامعاً في غور، وأُرّخ بناؤه في العاشر من ذي الحجة سنة 905هـ ⁦(7 يوليو 1500م)⁩ على [[object/dedicatory-inscription-of-prince-daniyal-gaur|لوح الوقف]] المحفوظ اليوم في متحف المتروبوليتان. {cite:welch-india-art-and-culture-1985 p. 129} {cite:welch-india-art-and-culture-1985 p. 130} واسمه كذلك على ضريح في مونغير مؤرخ سنة 1497. {cite:welch-india-art-and-culture-1985 p. 130} ويشير عنوان مقالة ديغبي المذكورة في ثبت الفهرس، «مصير دانيال»، إلى عناية الباحثين بسيرته. {cite:welch-india-art-and-culture-1985 p. 130}
+## أسساته
+في عهد والده، بنى مسجد جماعي في غور بتاريخ 10 ذو الهجة 905 ه ⁦(7 يوليو 1500)⁩ في [[object/dedicatory-inscription-of-prince-daniyal-gaur|لوح الإهداء]]، وهي الآن في متحف المتروبوليتان. {cite:welch-india-art-and-culture-1985 p. 129} {cite:welch-india-art-and-culture-1985 p. 130} يظهر اسمه أيضا على قبر في مونغير مؤرخ عام 1497. {cite:welch-india-art-and-culture-1985 p. 130} يشير عنوان مقال ديغبي المدرج في مراجع الكتالوج، "مصير دانيال"، إلى اهتمام علمي بمسيرته. {cite:welch-india-art-and-culture-1985 p. 130}

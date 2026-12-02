@@ -2,9 +2,10 @@
 id: person/lamii-celebi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/lamii-celebi.md}
 ---
 ## خلاصہ
-لامعي جلبي: عثمانی شاعر، عجائب گھر کے ریکارڈ میں بروصہ سے وابستہ۔ بیبلیسیما کا ریکارڈ ان کی زندگی 1473 اور 1532 عیسوی کے درمیان رکھتا ہے {cite:biblissima Q10897}۔
-## ماخذ میں
-بیبلیسیما کے ریکارڈ میں نام کی صورت «Mahmud Çelebi Lami'î» درج ہے اور اوپر کی دو تاریخیں؛ یہ ایک کھلا اتھارٹی ریکارڈ ہے جس میں زندگی کا بیان نہیں۔ ان کی ترجمہ نگاری تراجم کی کتابوں سے ابھی صفحے پر پڑھی نہیں گئی، اس لیے پرورش، اساتذہ اور تصانیف کی کوئی تفصیل اوپر کے بیان سے آگے نہیں دی گئی؛ وہ ان کتابوں سے بعد میں شامل ہوگی۔ {cite:biblissima Q10897}
+لامی چلبی: عثمانی شاعر، جو برسا میوزیم کے ریکارڈ میں منسلک ہے۔ بائبل کے ریکارڈ میں ان کی زندگی 1473 سے 1532 کے درمیان درج ہے۔ {cite:biblissima Q10897}
+## ذرائع میں
+بائبل کے ریکارڈ پر 'محمود چلبی لامیع' کا نام درج ہے اور اوپر ذکر کی گئی دو تاریخیں شامل ہیں؛ یہ ایک کھلا حوالہ ہے اور اس میں ان کی زندگی کا کوئی ذکر نہیں ہے۔ ان کی سوانحی لغات میں اندراج ابھی تک صفحے پر نہیں پڑھا گیا، اس لیے ان کی پرورش، اساتذہ یا تحریروں کے بارے میں یہاں کوئی تفصیل نہیں ہے سوائے اوپر دیے گئے کے؛ یہ کتابیں انہی کتابوں سے شامل کی جانی چاہئیں۔ {cite:biblissima Q10897}

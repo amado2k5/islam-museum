@@ -1,12 +1,12 @@
 ---
 id: screen/al-qiddis-al-majhul-2019
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/al-qiddis-al-majhul-2019.md}
 ---
-
-## موجز
-«الولي المجهول» فيلم كوميدي صدر سنة 2019 من إنتاج المغرب وفرنسا، من إخراج [[person/alaa-eddine-aljem|علاء الدين الجم]]. ومن أبرز ممثليه [[person/younes-bouab|يونس بواب]]، و[[person/anas-el-baz|أنس الباز]]، و[[person/salah-bensalah|صالح بن صالح]]. كوميديا مغربية لعلاء الدين الجم عن لص يدفن مسروقاته في قبر وهمي فيتحوّل المكان إلى مزار شعبي؛ مرثية مرحة عن التبرك والتدين الشعبي. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"القديس المجهول" هو فيلم كوميدي صدر عام 2019، أنتج في المغرب وفرنسا، وأخرجه [[person/alaa-eddine-aljem|علاء الدين الجيم]]. من بين أبرز اللاعبين فيها [[person/younes-bouab|يونس بوآب]], [[person/anas-el-baz|أنس الباز]] و [[person/salah-bensalah|صلاح بن صلاح]]. كوميديا مغربية من إخراج علاء الدين الجم عن لص يدفن غنائمه في قبر وهمي، ويتحول المكان إلى ملاذ شعبي؛ مرثية مفرحة عن البركة والتقوى الشعبية. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+يدرج العمل في فهرس غرفة الإسقاط مع بياناته وروابطه الخارجية.

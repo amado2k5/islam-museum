@@ -1,11 +1,12 @@
 ---
 id: person/ali-al-qitali-zade
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ali-al-qitali-zade.md}
 ---
 ## موجز
-المولى علي القتالي زاده؛ كان من القضاة الفضلاء الشعراء الظرفاء، ولد سنة ثمان عشرة وتسعمائة، وخالف في مسألة الضرب بالمشباب وألف فيه كتاباً، وكان له في حياة أبي السعود صيت جميل، وكان شاعراً حسن الذوق جميل الأدب له قصيدة «الطريد إلى الله ملتجي حرمه» شملت الفنون. {cite:shadharat-dhahab p. 388-389}
+مولى علي قطالي زاد، أحد القاضيين الذين كانوا شعراء وعقول بارعة، ولد عام 918. اختلف حول مسألة القتال مع الباستينادو وكتب كتابا عنها، وحظي بسمعة طيبة في حياة أبو السعود؛ شاعر ذو ذوق رفيع وجميل أدب، وكانت قصيدته "المنبوذ الباحث عن ملجأ في حرم الله" تشمل الفنون. {cite:shadharat-dhahab p. 388-389}
 
-## قتله
-وقتل بالطلسم في أنطاكية وقيل سقاه زوجته شيئاً في مرهقه فمات في سابع رمضان. {cite:shadharat-dhahab p. 388-389}
+## جريمة القتل
+قتل بالسحر في أنطاكية—أو يقال إن زوجته أعطته شيئا في مرضه الأخير؛ وتوفي في اليوم السابع من رمضان. {cite:shadharat-dhahab p. 388-389}

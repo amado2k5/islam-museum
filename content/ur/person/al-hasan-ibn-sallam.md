@@ -2,16 +2,17 @@
 id: person/al-hasan-ibn-sallam
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-hasan-ibn-sallam.md}
 ---
 ## جائزہ
-حسن بن سلام سواق، ابو علی بغدادی؛ ذہبی انہیں امام، ثقہ اور محدث کہتے ہیں {cite:siyar-alam-nubala-ideas-house ص1407}۔
+الحسن ابن سلام السوق، ابو علی البغداد، کو امام الذاہبی کہا جاتا ہے اور وہ حدیث کے معتبر عالم ہیں {cite:siyar-alam-nubala-ideas-house ص1407}.
 
-## اساتذہ اور تلامذہ
-انہوں نے عبیداللہ بن موسیٰ، ابو عبدالرحمن مقری، عمرو بن حکام، ابو نعیم، عفان بن مسلم اور دوسروں سے روایت کی {cite:siyar-alam-nubala-ideas-house ص1407}۔ ان سے ابن صاعد، اسماعیل صفار، عثمان بن سماک، ابوبکر نجاد، ابوبکر شافعی اور بہت سے دوسروں نے روایت کی {cite:siyar-alam-nubala-ideas-house ص1407}۔
+## ان کے اساتذہ اور طلبہ
+انہوں نے عبید اللہ ابن موسیٰ، ابو عبدالرحمن المقری، عمرو بن حکم، ابو نعمم، عفان ابن مسلم اور دیگر سے روایت کی {cite:siyar-alam-nubala-ideas-house ص1407}. ابن سعید (جن کی روایت حافظ الحمید، اسماعیل السفار، عثمان بن السمک، ابو بکر النجاد، ابو بکر الشافعی اور کئی دیگر نے روایت کی ہے {cite:siyar-alam-nubala-ideas-house ص1407}.
 
-## علما کی رائے
-خطیب بغدادی نے کہا کہ وہ ثقہ اور صدوق ہیں {cite:siyar-alam-nubala-ideas-house ص1407}۔
+## محققین نے کیا کہا
+الخطیب البغدادی نے انہیں قابل اعتماد اور ایماندار قرار دیا {cite:siyar-alam-nubala-ideas-house ص1407}.
 
 ## وفات
-ابوبکر شافعی نے کہا کہ ان کی وفات صفر 277ھ میں ہوئی {cite:siyar-alam-nubala-ideas-house ص1407}۔
+ابو بکر الشافعی نے ذکر کیا کہ وہ 277 ہجری میں صفر میں وفات پا گئے {cite:siyar-alam-nubala-ideas-house ص1407}.

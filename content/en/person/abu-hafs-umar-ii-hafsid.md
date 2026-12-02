@@ -1,11 +1,12 @@
 ---
 id: person/abu-hafs-umar-ii-hafsid
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/abu-hafs-umar-ii-hafsid.md}
 ---
 ## Overview
-Umar ibn Abi Bakr al-Mutawakkil ala Allah ibn Yahya ibn Ibrahim al-Hafsi, Abu Hafs, was one of the kings of the Muwahhids in Tunis, in al-Zirikli's wording. Al-Zirikli gives his years as 723 to 748 AH, 1323 to 1347 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}.
+Umar ibn Abi Bakr al-Mutawakkil ala Allah ibn Yahya ibn Ibrahim al-Hafsi, Abu Hafs, was one of the kings of the Muwahhids in Tunisia, according to al-Zirikli's terminology. Al-Zirikli places his years between 723 and 748 H, that is, between 1323 and 1347 AD. C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}.
 
 ## Career
-He was given the oath of allegiance after his father's death in 747 AH, and his brothers Abu al-Abbas, Khalid and Azzuz rose against him; he killed them all {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}. His time was short: some soldiers killed him near Gabes, and al-Zirikli puts his rule at ten months and 13 days {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}.
+After his father's death in 747 AH, he swore allegiance. His brothers Abu al-Abbas, Khalid, and Azzuz rebelled against him, but he killed them all {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}. His reign was brief: some soldiers killed him near Gabes, and al-Zirikli placed his rule at ten months and thirteen days {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}.

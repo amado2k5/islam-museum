@@ -2,11 +2,12 @@
 id: person/sabri-pasha
 lang: ar
 source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sabri-pasha.md}
 ---
 
-## حياته المهنية
-صبري باشا ضابط بحري عثماني ومؤلف. تخرج من الكلية البحرية، وتولى مناصب متعددة، وخدم زمناً في الحجاز وفي اليمن. توفي في إسطنبول سنة 1308هـ ⁦(1890م)⁩. {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
+## المسيرة المهنية
+كان صبري باشا ضابطا بحريا عثمانيا ومؤلفا. تخرج من الكلية البحرية، وشغل مناصب مختلفة وخدم لفترة في الحجاز وفي اليمن. توفي في إسطنبول عام 1308 ه (1890). {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
 
-## مؤلفاته عن جزيرة العرب
-ألّف كتباً تاريخية ووصفية عن جزيرة العرب، منها وصف مكة والمدينة «مرآة الحرمين» ⁦(ثلاثة مجلدات، إسطنبول 1301-1306هـ)⁩، وتاريخ الوهابيين «تاريخ الوهابيين» ⁦(إسطنبول 1296هـ)⁩. وله كذلك سيرة للنبي بعنوان «محمود السير» ⁦(أدرنة 1287هـ)⁩. {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
+## أعمال عن الجزيرة العربية
+كتب عددا من الأعمال التاريخية والوصفية عن الجزيرة العربية. من بينها سرد مكة والمدينة، وميرعة الحرامين ⁦(3 مجلدات، إسطنبول 1301-1306 ه)⁩، وتاريخ الوهابيين، تاريخ الوهابية ⁦(إسطنبول 1296 ه)⁩. كما كتب سيرة للنبي محمود السير ⁦(أدرنة 1287 ه)⁩. {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}

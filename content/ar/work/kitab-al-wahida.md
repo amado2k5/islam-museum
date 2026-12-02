@@ -1,14 +1,15 @@
 ---
 id: work/kitab-al-wahida
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/kitab-al-wahida.md}
 ---
-## موجز
-كتاب في مناقب العرب ومثالبها، يفرد كل واحدة منها بما لا يشاركها فيه غيرها. {cite:muruj-al-dhahab p.199}
+## نظرة عامة
+كتاب عن فضائل ورذائل العرب، يمنح كل قبيلة معالجتها الخاصة لما لا يشترك فيه مع الآخرين. {cite:muruj-al-dhahab p.199}
 
-## سبب تصنيفه
-يربط المسعودي تصنيفه بكلام جرى في مجلس هشام بن عبد الملك، بين الأبرش الكلبي والعباس بن الوليد وخالد بن مسلمة المخزومي والنضر بن مريم الحميري، في مناقب قحطان ونزار ومثالبهما. {cite:muruj-al-dhahab p.199}
+## لماذا كتبت
+يربط المسعودي تكوينها بنقاش جرى في مجمع هشام بن عبد المالك، بين الأبرش الكلبي، والعباس بن الوليد، وخالد بن مسلمة المخزومي، والنادر بن مريم الحمياري، حول فضائل وعيوب القحطان والنزار. {cite:muruj-al-dhahab p.199}
 
 ## المؤلف
-في نسبة الكتاب قولان مذكوران: قيل ألفه أبو عبيدة معمر بن المثنى على ألسنتهم، وقيل ألفه غيره من الشعوبية. {cite:muruj-al-dhahab p.199}
+هناك روايتان عن تأليف الكتاب. يقال إن أبو عبيدة معمر بن المثنى ألفه بكلماتهم، ويقال إن شخصا آخر من الشعبيين ألفه. {cite:muruj-al-dhahab p.199}

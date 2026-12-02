@@ -2,12 +2,13 @@
 id: person/abu-al-ushara-al-darimi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-al-ushara-al-darimi.md}
 ---
 ## خلاصہ
-یہ تمیم کی شاخ دارم سے منسوب راوی تھے جو اپنے والد سے روایت کرتے تھے، اور ان سے حماد بن سلمہ نے روایت کی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
+ایک ٹرانسمیٹر جو تمیم کے الدریم کی شاخ کے نام پر ہے، جو اپنے والد اور آس پاس کے لوگوں حمد بن سلمہ سے روایت کرتے تھے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
 
-## ناقدین کی رائے
-ان سے نبی  سے پندرہ احادیث منسوب ہیں۔ ابن حجر نے کہا کہ ان کی اسانید تاریک ہیں، ابن حبان نے انہیں ثقات میں شمار کیا، ابن سعد نے مجہول کہا، اور بخاری نے کہا کہ ان کے نام، ان کی حدیث اور والد سے ان کے سماع میں نظر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
+## ناقدین کے فیصلے
+نبی کی پندرہ رپورٹس ان سے منسوب ہیں۔ ابن حجار نے کہا کہ ان کے ریکارڈ ناقابل اعتبار ہیں، ابن حبان نے انہیں قابل اعتماد سمجھا، ابن سعد نے انہیں نامعلوم قرار دیا، اور البخاری نے کہا کہ ان کا نام، رپورٹ اور والد سے سننے پر شک ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
 
-یہ آرا نص کے مطابق درج ہیں، اور یہ میوزیم کا فیصلہ نہیں۔
+یہ یہاں قانونی ماہرین کے ضمیمہ میں ذکر کیا گیا ہے؛ فیصلے جاری شدہ کے طور پر ریکارڈ کیے جاتے ہیں اور میوزیم کی طرف سے جاری نہیں کیے جاتے۔

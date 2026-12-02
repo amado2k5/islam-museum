@@ -1,14 +1,15 @@
 ---
 id: person/sabiq-al-khwarizmi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sabiq-al-khwarizmi.md}
 ---
-## موجز
-سابق الخوارزمي مولى إبراهيم الإمام، دفع إليه الوصية إلى أخيه أبي العباس، بحسب المسعودي {cite:muruj-al-dhahab p.239-241}.
+## نظرة عامة
+كان صبيق الخوارزمي محررا من إبراهيم الإمام، وسلم له الوصية الموجهة إلى شقيق إبراهيم أبو العباس، بحسب المسعودي {cite:muruj-al-dhahab p.239-241}.
 
 ## الوصية
-أمره إبراهيم إن حدث به حدث من مروان أن يجد السير إلى الحميمة. فلما قضى إبراهيم أسرع ودفعها {cite:muruj-al-dhahab p.239-241}.
+أمره إبراهيم أنه إذا حدث شيء لإبراهيم على يد مروان، فعليه أن يسرع إلى الحميمة. وعندما جاء نهاية إبراهيم، أسرع صبيق وسلم الوصية {cite:muruj-al-dhahab p.239-241}.
 
 ## في الكوفة
-لقيه أبو حميد الطوسي بسوق الكناسة بالكوفة، فدله على أبي العباس ومن معه في دار الوليد بن سعد في بني أود {cite:muruj-al-dhahab p.239-241}.
+قابله أبو حامد الطسي في سوق الكنسا في الكوفة، ووجهه إلى أبو العباس ورفاقه في بيت الوليد بن سعد بين بني عود {cite:muruj-al-dhahab p.239-241}.

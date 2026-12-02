@@ -2,16 +2,17 @@
 id: person/al-kamal-al-suyuti
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-kamal-al-suyuti.md}
 ---
-## خلاصہ
-کمال محمد بن ابی بکر، مصنف جلال الدین السیوطی کے والد تھے۔ وہ خلیفہ المستکفی ثانی کے امام تھے اور ان کے ہاں ان کا بلند مقام تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.773-775}
+## جائزہ
+الکمال محمد ابن ابی بکر، مصنف جلال الدین السیوطی کے والد۔ وہ دوسرے خلیفہ المستکفی کے امام تھے اور ان کے ساتھ اعلیٰ عہدے پر فائز تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.773-775}
 
-## مستکفی کے یہاں
-سیوطی بتاتے ہیں کہ ان کے والد خلیفہ کے نزدیک بہت محترم تھے، اور انھوں نے خلیفہ کے لیے خلافت کے عہد نامے کی ایک نقل لکھی۔ {cite:tarikh-khulafa-minhaj-1434 p.773-775}
+## مصطفیٰ کے ساتھ
+السیوطی کہتے ہیں کہ ان کے والد کو خلیفہ کی نظر میں بہت عزت دی جاتی تھی، اور انہوں نے انہیں خلافت کے دستاویز کی ایک نقل لکھی۔ {cite:tarikh-khulafa-minhaj-1434 p.773-775}
 
-## بیٹے پر اثر
-وہ اپنے بیٹے سے نقل کرتے ہیں کہ وہ صرف ان کے گھر اور ان کی فضیلت میں پروان چڑھے، اور مستکفی کے بعد وہ صرف چالیس دن زندہ رہے۔ {cite:tarikh-khulafa-minhaj-1434 p.773-775}
+## ان کا اپنے بیٹے پر اثر
+السیوتی اپنے بیٹے کے الفاظ سناتے ہیں کہ وہ صرف اپنے گھر اور حق میں پرورش پائے تھے، اور مصطفیٰ کے بعد وہ چالیس دن سے زیادہ زندہ نہیں رہے۔ {cite:tarikh-khulafa-minhaj-1434 p.773-775}
 
 ## محققین کے لیے نوٹس
-- اس ڈیٹا میں ان کی ولادت اور وفات کی تاریخ نہیں ہے۔ اس کے لیے ایک اضافی ماخذ درکار ہے۔
+- ڈیٹا ان کی پیدائش یا وفات کی تاریخ درج نہیں کرتا۔ ایک اضافی ماخذ کی ضرورت ہے۔

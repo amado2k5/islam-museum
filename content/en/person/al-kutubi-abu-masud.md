@@ -1,11 +1,12 @@
 ---
 id: person/al-kutubi-abu-masud
 lang: en
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/al-kutubi-abu-masud.md}
 ---
-## Overview
-The hafiz Abu Mas'ud 'Abd al-Jalil b. Muhammad al-Kutubi of Isfahan; he died in Sha'ban 553 at eighty-seven, transmitting from Rizqallah al-Tamimi, Abu Bakr Ibn Maja al-Ibhari and a host. {cite:shadharat-dhahab p. 647}
+## Abstract
+Memorized by Abu Mas'ud Abdul Jalil ibn Muhammad al-Qutbi al-Isfahani; He died in Sha'ban at the age of eighty-seven in the year 553 AH. Rizq Allah al-Tamimi narrated from Abu Bakr bin Majah al-Ibakhri and others. {cite:shadharat-dhahab p. 647}
 
-## Praise
-Abu Musa al-Madini said: a prodigy in knowledge, manner and humility — a muhaddith in wording and memory on his preaching pulpit; Ibn Nasir al-Din said he was an imam-hafiz of the sons of muhaddithin; Ibn 'Asakir magnified him and Ibn al-Sam'ani praised him. {cite:shadharat-dhahab p. 647}
+## praise
+Abu Musa al-Madini said: He is a narrator in terms of knowledge, method, and humility; he narrates in speech and memorizes his sermons from the pulpit; Ibn Nasirdin said: He was an imam and memorizer among the children of two hadiths and was highly respected and praised by Ibn Asakir Ibn al-Sam'ani. {cite:shadharat-dhahab p. 647}

@@ -2,12 +2,12 @@
 id: person/abul-qasim-al-ismaili
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abul-qasim-al-ismaili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abul-qasim-al-ismaili.md}
 ---
 ## Özet
-İsmail ibn Muhammed ibn İsmail ibn İmam Ebu Bekir Ahmed ibn İbrahim el-İsmaili, İmam Ebu el-Kasım, Jurjan halkından, bilgi, erdem ve liderlik evinden geliyordu. Büyük bir lider, büyük bir âlimdi; anlayış, bilgi ve dindarlıkla vaaz verir, vaaz, organizasyon ve düzyazıda yetenekliydi. Dört yüz yetmiş yedinci yılda, bazılarına göre altıncı yılda, Jurjan'da doğdu. Büyükbabaları Ebu el-Ala' ve Ebu Bekir el-Sijzi'den hukuk aldı, babası, amcası el-Mufaddal, Hamza al-Sahmi ve hakim Ebu Ömer el-Bastami'den dinledi.
+İsmail ibn Muhammed ibn İsmail ibn İmam Ebu Bekir Ahmed ibn İbrahim el-İsmaili, İmam Ebu el-Kasım, bilgi, erdem ve liderlik ailesine mensup olan Al-Jurjan toplumundan geliyordu. Büyük bir lider ve büyük bir âlimdi; anlayış, bilgi ve takvayla vaaz verir, vaaz, organizasyon ve düzyazıda yetenekliydi. 477 yılında, bazılarına göre altıncı yılında, Jurjan'da doğdu. Atalarından Ebu Ala ve Ebu Bekir El-Saji'den hukuk aldı, ayrıca babası ve amcası El-Mufeddh Hamza El-Sahmi ile Hakim Ebu Ömer El-Bastami'den de öğrendi.
 
-Ebu Muhammed Abdullah bin Yusuf el-Jurcani onun hakkında şöyle demiştir: Kendi döneminin birleştiricisiydi ve fikıh, edebiyat, dindarlık ve münzevide eşsizdi. Kendisine gelen erdemli ve yabancıların gelişine cömert ve dikkatliydi. Ülkeye seyahat etti, oraya girdi ve orada Nişapur, Rey ve İsfahan gibi hadisleri anlattı. Hac için Bağdat'a girdi ve Ebu İshaq el-Şirazi onu karşıladı ve dedi ki: Hangisinin Barış Şehri'ne girerek mi yoksa Şeyh İmam'ı görerek mi daha mutlu olduğumu bilmiyorum — Bağdat halkı onun sözlerini takdir etti.
+Ebu Muhammed Abdullah ibn Yusuf el-Jurcani onun hakkında şöyle demiştir: Kendi zamanının tek tanrıcıydı ve hukuk, edebiyat, dindarlık ve münzevim alanlarında eşsizdi. Kendisine gelen soyluların ve yabancıların gelişine cömert ve dikkatliydi. O topraklara seyahat etti, oraya girdi ve orada Nişapur, Ray ve İsfahan gibi hadisleri duydular. Hac için Bağdat'a girdi ve Ebu İshaq el-Şirazi onu karşıladı ve şöyle dedi: Barış şehrine girmek mi yoksa imamı görmek mi hoşuma gitti — bu yüzden Bağdat halkına sözleri için teşekkür ederim.
 
-El-Kamil'i İbn Adi'nin anlattığı, Gorgan'ın Tarihi'ni ve diğerlerini anlattı; Zahir, Nahya, İbn el-Şahemi, İsmail el-Samarqandi, Ebu Mansur bin Khayrun ve diğerleri tarafından da ondan anlatıldı. Gorgan'da dört yüz yetmiş yedinci yılda öldü.
+El-Kumayl'dan İbn 'Adi, Tarih El-Kurban ve diğerleri tarafından anlatıldı; Zahir, Nahiya, İbn El-Şahami, İsmail el-Samarqandi, Ebu Mansur bin Khayrun ve diğerleri tarafından kendisinden anlatıldı. 477 H yılında Jorgan'da öldü.

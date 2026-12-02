@@ -1,11 +1,12 @@
 ---
 id: person/ali-ibn-tirad-al-zaynabi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-tirad-al-zaynabi.md}
 ---
 ## موجز
-الوزير الكبير أبو القاسم علي بن طراد الزينبي؛ وزير المسترشد والمقتفي، سمع من عمه أبي نصر الزينبي وأبي القاسم بن البصري، وكان صدراً مهيباً نبيلاً كامل السؤدد بعيد الغور دقيق النظر ذا رأي ودهاء وإقدام. {cite:shadharat-dhahab p. 597}
+الوزير العظيم أبو القاسم علي بن تيراد الزينبي؛ وزير المسترشد والمقتفي، الذي سمع الحديث من عمه أبو نصر الزينبي وأبو القاسم بن البصري — جبهة مهيبة ونبيلة ذات مكانة كاملة، عميقة، ثاقبة بصر، حكمة وذكاء وجرأة. {cite:shadharat-dhahab p. 597}
 
-## بيعته وعزله
-نهض بأعباء بيعة المقتفي وخلع الراشد في نهار واحد وكان الناس يتعجبون من ذلك؛ ولما تغير عليه المقتفي وهم بالقبض عليه احتمى بدار السلطان مسعود ثم خلص ولزم داره واشتغل بالعبادة والخير إلى أن مات في رمضان سنة ثمان وثلاثين وخمسمائة. {cite:shadharat-dhahab p. 597}
+## التنصيب والسقوط
+تحمل عبء بيعت المقتفي وخلع الرشيد في يوم واحد، مما أعجب به الناس؛ وعندما انقلب عليه المقتفي وقرر القبض عليه، لجأ إلى قصر السلطان مسعود، ثم هرب، وبقي في منزله وكرس نفسه للعبادة والأعمال الصالحة حتى توفي في رمضان 538. {cite:shadharat-dhahab p. 597}

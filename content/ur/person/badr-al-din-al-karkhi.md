@@ -2,10 +2,11 @@
 id: person/badr-al-din-al-karkhi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/badr-al-din-al-karkhi.md}
 ---
 ## جائزہ
-محمد بن محمد کرخی، بدر الدین، تفسیر کے عالم فقیہ تھے؛ مصر میں مشہور ہوئے اور وہیں وفات پائی۔ زرکلی ولادت 910ھ بمطابق 1504ء اور وفات 1006ھ بمطابق 1598ء بتاتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 61}۔
+محمد ابن محمد الکرخی، بدر الدین، ایک فقیہ اور تفسیر کے صوفی تھے، مصر میں مشہور اور وہیں وفات پا گئے۔ الزرکالی نے ان کی پیدائش 910 ہجری میں ذکر کی، جو 1504 عیسوی سے مطابقت رکھتی ہے، اور ان کی وفات 1006 ہجری میں، جو 1598 عیسوی کے برابر ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 61}.
 
-## تصانیف
-زرکلی ان کی کتابوں میں «مجمع البحرین» کا ذکر کرتے ہیں جو تفسیر جلالین پر حاشیہ ہے، چار مخطوط جلدوں میں، اور «المنہج الأسنی فی آیة الکرسی والأسماء الحسنیٰ» مخطوط {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 61}۔
+## ان کے کام
+الزرکالی اپنی کتاب 'مجمت البحرین' سے ذکر کرتے ہیں، جو چار جلدوں میں تفسیر الجلالین پر ایک حاشیے پر مبنی تفسیر ہے، اور 'آیت الکرسی و الاسماء میں سب سے بڑا طریقہ' الحسنہ کے مسودے میں ذکر کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 61}.

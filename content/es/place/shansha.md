@@ -2,12 +2,15 @@
 id: place/shansha
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/shansha.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/shansha.md}
 ---
-## Visión general
-Al-Idrisi describe Shansha como una ciudad hermosa con muchos árboles y cultivos, que contiene prensas de caña de azúcar y abundancia general. El canal de Shansha llega a ella desde el este, y los viajeros pasan a lo largo de él hasta la ciudad. {cite:nuzhat-al-mushtaq-2002 p.335}
+## Resumen
+Shaansha es una ciudad hermosa con muchos árboles y granjas, con molinos de caña de azúcar y una gran variedad de productos.
 
-Desde Shansha se desciende hacia el este hasta al-Buhat, a veinticuatro millas. Al-Buhat es una población con mercados y muchos beneficios, y tiene una antigua muralla construida de piedra. De allí, Safnas queda a dieciocho millas, una pequeña población civilizada. {cite:nuzhat-al-mushtaq-2002 p.335}
+## Detalles
+Al-Idrisi describe Shancha como una ciudad hermosa con muchos árboles y granjas, con prensas de caña de azúcar y abundantes recursos. La bahía de Shancha se extiende hasta ella desde el este, y los viajeros pasan por ella. Desde Damsis hasta Tenis, los viajeros descienden por el Nilo hasta Minyat Badr a unas dos millas, desde donde salen de la bahía de Shancha. {cite:nuzhat-al-mushtaq-2002 p.335}
 
-Desde Safnas el viajero gira al oeste tierra adentro hacia Tanah, en la orilla oriental del golfo de Tinnis, a veinticinco millas. Luego viene el lago al-Zar, cerca de al-Farama. {cite:nuzhat-al-mushtaq-2002 p.335}
+Desciende veinticuatro millas hasta la ciudad de Al-Buhat en el este, una ciudad bulliciosa con mercados y abundantes beneficios, con una antigua muralla de piedra. Desde allí, dieciocho millas hasta Sefnas, una pequeña ciudad civilizada. {cite:nuzhat-al-mushtaq-2002 p.335}
+
+Desde Sefnas, el viajero se dirige hacia el oeste por tierra hasta la ciudad de Tanah, situada en el golfo de Tenis en su orilla oriental, a veinticinco millas de distancia. Luego al lago Al-Zaar, que está cerca de Al-Farma. {cite:nuzhat-al-mushtaq-2002 p.335}

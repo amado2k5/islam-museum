@@ -2,13 +2,13 @@
 id: person/sabuq-qara-khan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sabuq-qara-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sabuq-qara-khan.md}
 ---
-## Özet
-Karahan, Kaşgar'ın Türk kralından önce gelmiş ve İbn Haldun'a {cite:tarikh-ibn-khaldun-ibar} göre Türkistan'da İslam'ı benimseyen ilk Türk kralıydı; Abd al-Malik olarak adlandırılmıştır.
+## Genel Bakış
+Sabuq Kara Han, Kaşgar'daki Türklerin hükümdarı ve Türkistan'ın İslam'a geçen ilk kralıydı. İbn Haldun'a göre Abd al-Malik olarak adlandırılmıştır {cite:tarikh-ibn-khaldun-ibar}.
 
 ## Krallığı
-Türkistan'ı vardı; merkezi Kaşgar, Sagun, Himu ve Mazaza zamanına kadar Çin'e bağlı bölgelerdi. O ve soyundan gelenler Saman'a itaat etti ve onları savaşlarında seferber ettiler {cite:tarikh-ibn-khaldun-ibar}.
+Türkistan onun yönetimi altındaydı; başkenti Kaşgar, Sajun, Humu ve onlarla bağlantılı topraklar, hatta Çin'e bitişik çöl bile vardı. O ve soyundan gelenler Samanilere itaat etti ve onları savaşlarına davet etti {cite:tarikh-ibn-khaldun-ibar}.
 
-Veriler onu [[polity/qarakhanid-dynasty|Karahanlı]] devletine ve Türkistan'daki ilk Müslüman kral olarak tanımlar.
+Kayıtlar bunu şu şekilde bağlıyor [[polity/qarakhanid-dynasty|Karahanlı Devleti]] hükümdarlarından biri olarak tanımlandı ve Türkistan'daki ilk Müslüman kral olarak tanımlandı.

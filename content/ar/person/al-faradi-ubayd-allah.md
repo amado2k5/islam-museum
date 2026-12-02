@@ -1,11 +1,12 @@
 ---
 id: person/al-faradi-ubayd-allah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-faradi-ubayd-allah.md}
 ---
-## موجز
-عبيد الله بن أحمد بن علي بن مهران أبو أحمد الفرضي المقرئ المحدث؛ سمع القاضي المحاملي ويوسف بن يعقوب وحضر مجلس أبي بكر بن الأنباري، وكان إماماً ثقة ورعاً زاهداً لا يعلم العلم إلا لله خالصاً. {cite:muntazam-ibn-al-jawzi j.7 p.278-279}
+## نظرة عامة
+عبيد الله بن أحمد بن علي بن مهران، أبو أحمد الفرادي، المقري والمحدثين؛ سمع قاضي المحملي ويوسف بن يعقوب وحضر دائرة أبو بكر بن الأنبري — إمام موثوق، متدين، لا يعرف إلا لله فقط. {cite:muntazam-ibn-al-jawzi j.7 p.278-279}
 
-## عادته وهيبته
-يبتدئ كل يوم بإقراء القرآن ثم يروي الحديث بنفسه حتى يستنفد وسعه، وكان له سمت وهيبة لا يتحرك ولا يعبث بشيء في مجلسه، وكان أبو حامد الاسفراييني إذا جاءه الفرضي يقوم من مجلسه ويمشي إلى باب مسجده حافياً استقبالاً له وإجلالاً؛ توفي ببغداد سنة ست وأربعمائة. {cite:muntazam-ibn-al-jawzi j.7 p.278-279}
+## زيه وكرامته
+كان يبدأ يوميا بتعليم القرآن، ثم نقل الحديث بنفسه حتى نفدت قوته؛ كان لديه ثقل ورهبة — لم يتحرك ولا يعبث بأي شيء في دائرته — وكان أبو حامد الإسفرايني، كلما جاء إليه الفارادي، كان ينهض من دائرته ويمشي حافي القدمين إلى باب المسجد ليستقبله ويكرمه. توفي في بغداد عام 406. {cite:muntazam-ibn-al-jawzi j.7 p.278-279}

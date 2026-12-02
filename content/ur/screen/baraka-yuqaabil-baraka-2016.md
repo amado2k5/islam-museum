@@ -2,10 +2,11 @@
 id: screen/baraka-yuqaabil-baraka-2016
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/baraka-yuqaabil-baraka-2016.md}
 ---
-## خلاصہ
-«برکہ برکہ سے ملتا ہے» ایک مزاحیہ فلم ہے جو 2016ء میں سعودی عرب میں بنی، جسے [[person/mahmoud-sabbagh|محمود صباغ]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/hisham-fageeh|ہشام فقیہ]] اور [[person/fatima-al-banawi|فاطمہ البنوی]] شامل ہیں۔ محمود صباغ کی پہلی سعودی رومانوی فلم جو جدہ میں ایک میونسپل ملازم اور ایک مختلف دنیا کی لڑکی کے بارے میں ہے؛ ایک قدامت پسند معاشرے میں سماجی حدود پر بحث چھیڑ دی۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"برکت برکت سے ملتی ہے" ایک کامیڈی ہے جو 2016 میں ریلیز ہوئی، سعودی عرب میں تیار اور ہدایت کاری کی گئی [[person/mahmoud-sabbagh|محمود صباح]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/hisham-fageeh|ہشام فوجہ]] و [[person/fatima-al-banawi|فاطمہ البناوی]]. محمود صباح کی پہلی سعودی رومانوی فلم جدہ میں ایک میونسپل ملازم اور ایک نوجوان لڑکی کی کہانی بیان کرتی ہے جو دوسرے دنیا سے تعلق رکھتی ہے؛ اس نے قدامت پسند معاشرے میں سماجی حدود پر بحث کو جنم دیا۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+کام پروجیکشن روم انڈیکس میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہوتا ہے۔

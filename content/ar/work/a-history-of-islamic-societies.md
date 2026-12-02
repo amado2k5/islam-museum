@@ -1,15 +1,15 @@
 ---
 id: work/a-history-of-islamic-societies
 lang: ar
-source_lang: ar
-translators: []
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3a", source: "Catalogue records and scanned books listed in sources, read 18 and 24 November 2026" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/a-history-of-islamic-societies.md}
 ---
 ## موجز
 
-«تاريخ المجتمعات الإسلامية» كتاب بالإنجليزية لإيرا م. لابيدوس، نشرته مطبعة جامعة كامبريدج سنة 1988 في ثلاثين صفحة تمهيدية و1002 صفحة، مع صور وخرائط. {cite:cca-library-history-of-islamic-societies} ويضم الكتاب قائمة مراجع في الصفحات 929–974 وفهرسًا، وقد صدرت له طبعة ثانية سنة 2002 وثالثة سنة 2014. {cite:archive-org-history-of-islamic-societies-1988}
+*تاريخ المجتمعات الإسلامية* هو كتاب لإيرا م. لابيدوس، نشر عن طريق دار نشر جامعة كامبريدج عام 1988 في xxx + 1002 صفحة، مع رسومات توضيحية وخرائط. {cite:cca-library-history-of-islamic-societies} يحتوي على قائمة ببليوغرافيا في الصفحات 929–974 وفهرس؛ صدر إصدار ثان في 2002 وثالث في 2014. {cite:archive-org-history-of-islamic-societies-1988}
 
 ## النشر والطبعات
 
-ويذكر وصف الطبعة الثانية الذي ينقله سجل الفهرسة أنها حدّثت عرض كل بلد ومنطقة من العالم الإسلامي حتى سنة 2001، وتتبعت نشأة المجتمعات الإسلامية وتطورها، وأضافت مباحث عن المرأة وعن أفغانستان والمسلمين في أوروبا وأمريكا والفلبين. {cite:archive-org-history-of-islamic-societies-1988}
+وصف الطبعة الثانية المقتبس في سجل الكتالوج يقول إنها جلبت تغطية كل دولة ومنطقة من العالم الإسلامي حتى عام 2001، وتتبع أصول وتطور المجتمعات الإسلامية، وأضافت مواد عن النساء وأفغانستان والمسلمين في أوروبا وأمريكا والفلبين. {cite:archive-org-history-of-islamic-societies-1988}

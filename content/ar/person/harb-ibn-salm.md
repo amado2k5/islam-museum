@@ -1,11 +1,13 @@
 ---
 id: person/harb-ibn-salm
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/harb-ibn-salm.md}
 ---
-## موجز
-حرب بن سلم بن زياد من العصر الأموي، وهو ابن [[person/sallam-ibn-ziyad|سلم بن زياد]]. يروي البلاذري في فتوح البلدان أن نهراً نُسب إليه، وأنه خاصم فيه عبد الأعلى بن عبد الله بن عامر. {cite:futuh-buldan-maarif-1407}
 
-## خبر النهر
-فلما توجه القضاء لعبد الأعلى، أتاه حرب وقال إنه ندم على الخصومة، وإن النهر له. فرد عبد الأعلى النهر إليه. ثم قال موالي عبد الأعلى لحرب إنه ما جاء إلا بعد أن توجه القضاء لصاحبهم. فأجاب حرب بأنه لن يرجع فيما جعله له أبداً. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+حرب بن سالم بن زياد، من الفترة الأموية، ابن [[person/sallam-ibn-ziyad|سالم بن زياد]]. يذكر البلذوري في "فتوحات الأراضي" أن نهر سمي باسمه، وأنه نزاع فيه مع عبد العلاء بن عبد الله بن أمير. {cite:futuh-buldan-maarif-1407}
+
+## سرد النهر
+وعندما جاء الحكم لصالح عبد العلاء، جاء إليه حرب وقال إنه يندم على النزاع وأن النهر له. أعاد عبد العلا النهر إليه. ثم قال زبلاء عبد العلا لحرب إنه جاء فقط بعد أن صدر الحكم لصالح سيدهم. أجاب حرب أنه لن يتراجع أبدا عما أعطاه إياه. {cite:futuh-buldan-maarif-1407}

@@ -2,11 +2,13 @@
 id: person/zayd-ibn-al-hasan-ibn-ali
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/zayd-ibn-al-hasan-ibn-ali.md}
 ---
-## خلاصہ
-صلابی کی کتاب «الدولة الأموية» کے مطابق زید بن حسن بن علی نے مدینہ سے ولید بن عبدالملک کو خط لکھا اور سلیمان کو معزول کرنے کی تائید کی، جس کی وجہ ولید کا خوف تھا۔ {cite:salabi-umayyad-state-2020 p.182-183}
+## جائزہ
+الصالبی کی کتاب "اموی ریاست" میں ذکر ہے کہ زید بن الحسن ابن علی نے مدینہ سے ولید بن عبدالملک کو خط لکھا، اور اس سے اتفاق کیا کہ سلیمان کو الولید کے خوف سے برطرف کیا جائے {cite:salabi-umayyad-state-2020 p.182-183}.
 
-جب [[person/sulayman-ibn-abd-al-malik|سلیمان]] خلیفہ بنے تو انھوں نے مدینہ کے اپنے والی کو حکم دیا کہ اس خط کے بارے میں پوچھے۔ جب زید نے اعتراف کیا تو سلیمان نے انھیں سو کوڑے مارنے اور ننگے پاؤں چلانے کا حکم دیا۔ قاصد کو [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] نے روک لیا اور کہا کہ وہ اس وقت تک نہیں جائے گا جب تک خلیفہ سے بات نہ کر لے۔ سلیمان بیمار ہوئے اور خلافت عمر تک پہنچی تو انھوں نے وہ خط پھاڑ دیا۔ {cite:salabi-umayyad-state-2020 p.182-183}
+## مشن
+جب [[person/sulayman-ibn-abd-al-malik|سلیمان]] وہ کامیاب ہوا اور اپنے گورنر مدینہ کو حکم دیا کہ وہ اس خط کے بارے میں اس سے پوچھ گچھ کرے۔ جب اس نے یہ بات قبول کی تو سلیمان نے حکم دیا کہ اسے سو کوڑے مارے جائیں اور ننگے پاؤں چلنے پر مجبور کیا۔ [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] رسول کو روک لیا گیا اور کہا گیا کہ وہ خلیفہ سے بات کرنے تک نہیں جائے گا۔ سلیمان بیمار ہو گیا، اور معاملہ عمر کے پاس چلا گیا، جس نے خط پھاڑ دیا {cite:salabi-umayyad-state-2020 p.182-183}.
 
-یہ وہ بات ہے جو کتاب بیان کرتی ہے، اور سزا کا واقعہ اسی طرح درج ہے جیسا اس میں آیا ہے۔
+یہی بات کتاب میں ذکر ہے، اور سزا ویسے ہی درج ہے جیسا کہ ظاہر ہوتی ہے۔

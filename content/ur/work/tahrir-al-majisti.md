@@ -2,10 +2,11 @@
 id: work/tahrir-al-majisti
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/tahrir-al-majisti.md}
 ---
-## موجز
-«تحریر المجسطی» [[person/nasir-al-din-al-tusi|نصیر الدین طوسی]] کی کتاب ہے، جو [[person/batlamus|بطلیموس]] کی «المجسطی» کی تحریر اور اس پر تعلیق ہے۔ تیرہ مقالات پر مشتمل ہے جو فصلوں میں بٹے ہیں، اور اس میں شکلیں اور جدول ہیں۔ {cite:tahrir-majisti-bl-add-23392 p.1}
+## خلاصہ
+"تحریر العظمت" ⁦(المجسی کا جائزہ)⁩ از [[person/nasir-al-din-al-tusi|ناصر الدین الطوسی]], "المجسی" پر جائزہ اور تبصرہ برائے [[person/batlamus|بطلیموس]]. اس میں تیرہ حروف شامل ہیں جو ابواب میں تقسیم ہیں، جن میں چارٹس اور جدولیں شامل ہیں {cite:tahrir-majisti-bl-add-23392 p.1}.
 
-## ڈیجیٹل نسخہ
-برٹش لائبریری کے مخطوطات کے ایک ذخیرے میں اس کتاب کا نمبر 23392 ہے، اور قطر کی قومی لائبریری نے اسے ڈیجیٹل طور پر شائع کیا ہے، جسے مفت دیکھا جا سکتا ہے۔ مخطوطے کے خاتمے میں لکھا ہے کہ اس کی شکلوں کی تکمیل قزوین میں جمادی الآخرہ 956ھ میں ہوئی۔ یہ نسخے کی تاریخ ہے، کتاب کی تالیف کی نہیں۔ {cite:tahrir-majisti-bl-add-23392 p.3}
+## ڈیجیٹل ورژن
+برٹش لائبریری کتاب کا ایک مسودہ ایڈ ایم ایس 23392 نمبر کے تحت محفوظ رکھتی ہے۔ یہ قطر نیشنل لائبریری نے ڈیجیٹل طور پر شائع کیا اور مفت دیکھنے کے لیے دستیاب ہے۔ مسودے کا لہجہ ظاہر کرتا ہے کہ اس کے منصوبے قزوین میں جمعہ الثانی 956 ہجری میں مکمل ہوئے۔ یہ کتاب کی تحریر کی تاریخ نہیں، نقل کی تاریخ ہے۔ {cite:tahrir-majisti-bl-add-23392 p.3}.

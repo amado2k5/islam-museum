@@ -1,11 +1,12 @@
 ---
 id: person/abu-yusuf-al-qazwini
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abu-yusuf-al-qazwini.md}
 ---
-## موجز
-أبو يوسف القزويني عبد السلام بن محمد بن يوسف بن بندار، شيخ المعتزلة وصاحب التفسير الكبير الذي يزيد على ثلاثمائة مجلد؛ درس الكلام على القاضي عبد الجبار وبائرى وسمع منه ومن أبي عمر بن مهدي الفارسي، وتنقل في البلاد ودخل مصر. {cite:shadharat-dhahab p. 385}
+## نظرة عامة
+أبو يوسف القزويني، عبد السلام بن محمد بن يوسف بن بندر، كان شيخ المعتزلين ومؤلف التفسير العظيم الذي يزيد عن ثلاثمائة مجلدة؛ درس الكلام على يد قاضي عبد الجبار في البائيري، وسمعه وكذلك أبو عمر بن مهدي الفارسي، وسافر عبر البلدان ودخل مصر. {cite:shadharat-dhahab p. 385}
 
-## حاله
-وكان صاحب كتب كثيرة وذكاء مفرطاً وتبحراً في المعارف إلا أنه كان داعية إلى الاعتزال؛ مات في ذي القعدة سنة ثمان وثمانين وأربعمائة وله خمس وستون سنة وأشهر. {cite:shadharat-dhahab p. 385}
+## صورته
+كان رجلا ذا كتب، ذو ذكاء عميق ومعرفة عميقة في التخصصات، لكنه دعا إلى اعتزل. توفي في ذو القاعدة عام 488 عن عمر يناهز خمسة وستين عاما وعدة أشهر. {cite:shadharat-dhahab p. 385}

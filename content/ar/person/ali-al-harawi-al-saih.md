@@ -1,11 +1,12 @@
 ---
 id: person/ali-al-harawi-al-saih
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ali-al-harawi-al-saih.md}
 ---
 ## موجز
-أبو الحسن علي بن أبي بكر بن علي المروي الأصل الموصلي المولد السائح المشهور نزيل حلب؛ طاف البلاد وأكثر من الزيارات وكاد يطبق الأرض بالدوران فلم يترك براً ولا بحراً ولا سبلاً ولا جبلاً من الأماكن التي يمكن قصدها ورؤيتها إلا رآها. {cite:wafayat-ayan}
+أبو الحسن علي بن أبي بكر بن علي، من أصل مروزي، من الموصل – المقيم الشهير للرحالة في حلب؛ سافر في الأراضي وقام بزيارات لا تحصى، تقريبا حول الأرض: لا أرض ولا بحر، ولا طريق أو جبل يمكن البحث عنه ورؤيته، لكنه رآه. {cite:wafayat-ayan}
 
-## أثره
-وما وصل إلى موضع إلا كتب خطه في حائطه — قال ابن خلكان: ولقد شاهدت ذلك في البلاد التي رأيتها مع كثرتها؛ وفي صقلية شاهد بركان إتنا واجتمع بابن الحجر. {cite:wafayat-ayan}
+## علامته التجارية
+أينما ذهب، كتب يده على حائطه—قال ابن خليكان: لقد رأيت هذا في العديد من البلدان التي زرتها بنفسي؛ في صقلية، شهد ثوران إيتنا والتقى ببن حجر. {cite:wafayat-ayan}

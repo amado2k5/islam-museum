@@ -2,10 +2,12 @@
 id: person/muhammad-ibn-yusuf-al-thaqafi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-ibn-yusuf-al-thaqafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/muhammad-ibn-yusuf-al-thaqafi.md}
 ---
-## Özet
-Muhammed bin Yusuf el-Safafi, [[person/al-hajjaj-ibn-yusuf|el-Haccac bin Yusuf'un]] kardeşi. El-Haccac onu Yemen valisi olarak atadı. El-Baladhuri, tebaasına kötü davrandığını, halkın topraklarını, hatta el-Harjah dahil, hakları olmadan aldığını ve Yemen halkına onlara bir vergi yüklediğini belirtir. {cite:futuh-buldan-maarif-1407 p.99-100}
 
-Ömer bin Abdülaziz [[person/umar-ibn-abd-al-aziz|iktidara geldiğinde]], valisine bu görevi kaldırmasını ve sadece ondalıkla sınırlamasını emretti. Anlatıma göre, Yemen'den bir avuç Katham'ın kendisine ulaşmamasının, bu pozisyonu onaylamaktan daha arzu edilir olduğunu söyledi. Yezid bin Abdül-Malik göreve başladığında, görevin geri verilmesini emretti. {cite:futuh-buldan-maarif-1407 p.99-100}
+## Genel Bakış
+Muhammed bin Yusuf el-Tekafi, kardeşi [[person/al-hajjaj-ibn-yusuf|El-Haccac bin Yusuf]]. Al-Hajjaj onu Yemen'e atadı. Al-Baldhuri, kötü davrandığını, tebaalara haksızlık ettiğini, insanların topraklarını, payları dahil, haksız yere aldığını ve Yemen halkına sabit bir vergi koyduğu toprak vergisi uyguladığını söylüyor. {cite:futuh-buldan-maarif-1407 p.99-100}
+
+## Darbe
+Ne zaman [[person/umar-ibn-abd-al-aziz|Ömer bin Abdülaziz]] İktidara geldiğinde, valisi bu görevin kaldırılmasını ve ondalık ödeme yükümlülüğünü emretti. Raporda, Yemen'den ulaşamayan birkaç Katham'ın bu pozisyonu kurmaktan daha değerli olduğunu söylediği belirtiliyor. Yezid bin Abdülmelik iktidara geldiğinde, görevin yeniden kurulmasını emretti. {cite:futuh-buldan-maarif-1407 p.99-100}

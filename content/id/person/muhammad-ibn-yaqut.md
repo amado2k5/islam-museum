@@ -2,10 +2,12 @@
 id: person/muhammad-ibn-yaqut
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-ibn-yaqut.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/muhammad-ibn-yaqut.md}
 ---
-## Ringkasan
-Muhammad ibn Yaqut adalah seorang komandan militer di Baghdad. Al-Muqtadir mengirimnya bersama anak-anak batu ke Al-Mashhadi ketika ia tiba di kawasan Mu'anis pada tahun 320 H. Ketika mereka mendekat, tentaranya mulai menyusup dan melarikan diri ke Baghdad, sehingga ia kembali ke Akbar, lalu mereka kembali ke Baghdad. Ia memberi isyarat kepada Al-Muqtadir untuk menemuinya. {cite:kamil-ibn-al-athir p.179-180}
 
-Menurut Ibn al-Athir, ia mengambil kerudung setelah menangkap Mu'nas, dan melihat kebencian Tarif al-Subkari dan al-Sajiyyah terhadapnya, ia bersembunyi dan melarikan diri ke ayahnya di Fars. Al-Qahir-nya menulis surat kepadanya menyalahkan ayahnya atas buru-buru melarikan diri dan menirunya sebagai gubernur Ahvaz. {cite:kamil-ibn-al-athir p.191}
+## Ikhtisar
+Muhammad ibn Ya'qub, seorang komandan militer di Baghdad. Ketika kabar tentang perjalanan Mu'inis pada tahun 320 H sampai ke al-Muqtadir, ia mengirimnya bersama halaman batu (anak-anak batu) ke makam. Ketika mereka mendekat, pasukannya menyusup dan melarikan diri ke Baghdad. Ia kembali ke Akbara, lalu mereka kembali ke Baghdad. Ia menyarankan al-Muqtadir untuk menghadapi musuh. {cite:kamil-ibn-al-athir p.179-180}
+
+## Setelah penangkapan Mu'inis
+Ibn al-Athir mengatakan ia mengambil posisi sebagai pelayan setelah penangkapan Mu'aynis. Melihat kebencian Tarif al-Subki dan halaman-halaman untuknya, ia bersembunyi dan melarikan diri ke ayahnya di Persia. Al-Qahir menulis kepadanya menegur karena buru-buru melarikan diri dan mengawasi lingkungan Ahwaz. {cite:kamil-ibn-al-athir p.191}

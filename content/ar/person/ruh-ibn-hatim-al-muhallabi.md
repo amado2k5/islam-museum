@@ -1,14 +1,15 @@
 ---
 id: person/ruh-ibn-hatim-al-muhallabi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ruh-ibn-hatim-al-muhallabi.md}
 ---
 ## نظرة عامة
-روح بن حاتم بن قبيصة بن المهلب الأزدي، أمير من الأجواد الممدوحين، توفي سنة 174 هـ الموافقة 791 م، ولا يذكر الزركلي سنة مولده {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
+روح بن حاتم بن القبيسة بن المحلوب الأزدي كان أميرا يعتبر من رجال الكرم المشاهير. يذكر الزركلي وفاته عام 174 ه ⁦(791 م)⁩ ولا سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
 
-## سيرته
-كان حاجبا للمنصور العباسي، وولاه المهدي بن المنصور السند، ثم نقله إلى البصرة فالكوفة {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}. وولاه الرشيد على فلسطين ثم صرفه عنها، فتوجه إلى بغداد، فوافق وصوله خبر وفاة أخيه يزيد بن حاتم أمير إفريقية، فأرسله الرشيد إليها واليا على القيروان سنة 171 هـ، فاستمر فيها إلى أن مات {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
+## المسيرة المهنية
+خدم كخادم للخليفة العباسي المنصور؛ وقام المهدي، ابن المنصور، بتعيينه على السند ثم نقله إلى البصرة والكفة {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}. عينه هارون الرشيد حاكما لفلسطين ثم استدعاه. في طريقه إلى بغداد وصلت أنباء وفاة أخيه يزيد بن حاتم، أمير إفريقيا، وأرسل الرشيد روح هناك كحاكم للقيروان في عام 171 ه. ظل في المنصب حتى وفاته {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
 
-## وفاته وصفته
-دفن إلى جانب أخيه، ويصفه الزركلي بأنه كان موصوفا بالعلم والشجاعة والحزم {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
+## الوفاة والشخصية
+دفن بجانب أخيه. يصفه الزركلي بأنه معروف بعلمه وشجاعته وعزيمته {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.

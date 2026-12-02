@@ -2,14 +2,15 @@
 id: person/ibn-zuhr-al-hafid
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-zuhr-al-hafid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/ibn-zuhr-al-hafid.md}
 ---
-## Ringkasan
-Abu Bakr Muhammad ibn Abd al-Malik ibn Zuhr al-Ayadi, dikenal sebagai cucu Ibn Zuhr. Salah satu jenius kedokteran dan sastra di al-Andalus. {cite:al-aalam p.937}
+
+## Ikhtisar
+Abu Bakr Muhammad ibn Abd al-Malik ibn Zuhr al-I'adi, yang dikenal sebagai Ibn Zuhr al-Hafiz, adalah salah satu tokoh paling terkemuka dalam bidang kedokteran dan sastra di al-Andalus. {cite:al-aalam p.937}
 
 ## Kehidupan
-Ia lahir di [[place/seville|Sevilla]], melayani negara [[polity/almoravid-dynasty|bagian Almoravid]] dan [[polity/almohad-caliphate|Almohad]], dan meninggal di [[place/marrakesh|Marrakesh]]. {cite:al-aalam p.937}
+Lahir pada [[place/seville|Sevilla]], melayani negara bagian [[polity/almoravid-dynasty|Almoravid]] و [[polity/almohad-caliphate|Almohad]], dan meninggal pada [[place/marrakesh|Marrakech]]. {cite:al-aalam p.937}
 
 ## Kedokteran dan Sastra
-Al-Zarkali menyebutkan bahwa pada zamannya, tidak ada yang lebih berpengetahuan darinya dalam seni kedokteran, dan ia mempelajarinya dari ayahnya. Ia menulis 'Al-Tariaq' dalam bidang kedokteran, puisi halus, dan muwashshahat yang ia ciptakan dengan baik. {cite:al-aalam p.937}
+Al-Zarkali mengatakan bahwa pada zamannya, tidak ada yang lebih memahami seni kedokteran daripada dirinya, dan bahwa ia mewarisinya dari ayahnya. Ia menulis *Al-Tariaq* tentang kedokteran, puisi halus, dan muwashshahat, yang ia ciptakan dengan penuh keahlian. {cite:al-aalam p.937}

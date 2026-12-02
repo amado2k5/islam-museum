@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b48, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/135-136" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b48, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/135-136" }
 ---
 ## Summary
 Muhammad ibn Abi al-Qasim al-Hashimi, their client, one of those intimate with God's remembrance and known for answered prayer; he came near a hundred years. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 484 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on page 135 and the start of page 136. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}

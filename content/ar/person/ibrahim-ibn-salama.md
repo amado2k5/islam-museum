@@ -1,14 +1,15 @@
 ---
 id: person/ibrahim-ibn-salama
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibrahim-ibn-salama.md}
 ---
 
-## موجز
-إبراهيم بن سلمة أحد الدعاة بخراسان. يذكره البلاذري في «فتوح البلدان» في حديثه عن الخورنق. {cite:futuh-buldan-maarif-1407 p.404}
+## نظرة عامة
+إبراهيم بن سلامة، أحد المبشرين ⁦(الدعاة)⁩ في خراسان. يذكره البلذوري في *فتوح البلدان* في روايته عن الخوارناق. {cite:futuh-buldan-maarif-1407 p.404}
 
 ## عند البلاذري
-عند البلاذري أُقطع الخورنق في «الدولة المباركة». وهو جد عبد الرحمن بن إسحاق القاضي بمدينة السلام في خلافة المأمون والمعتصم، وكان مولى للرباب. وأحدث قبة الخورنق في خلافة أبي العباس، ولم تكن قبل ذلك. {cite:futuh-buldan-maarif-1407 p.404}
+يقول البلذوري إن الخوارناق منح له في "الدولة المباركة". كان جد عبد الرحمن بن إسحاق القاضي في مدينة السلام ⁦(بغداد)⁩ في خلافة المأمون والمعتصم؛ وكان عميلا للرباب. ويقال إنه بنى قبة الخوارناق في خلافة أبو العباس، عندما لم تكن هناك قبة من قبلها. {cite:futuh-buldan-maarif-1407 p.404}
 
-لا تذكر البيانات سنة وفاته. يحتاج إلى مصدر إضافي.
+البيانات لا تسجل سنة وفاته. تحتاج إلى مصدر إضافي.

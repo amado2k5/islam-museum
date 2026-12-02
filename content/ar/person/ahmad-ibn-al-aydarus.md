@@ -1,11 +1,12 @@
 ---
 id: person/ahmad-ibn-al-aydarus
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ahmad-ibn-al-aydarus.md}
 ---
-## موجز
-القطب العارف بالله أحمد بن الشيخ حسين بن الشيخ عبد الله العيدروس؛ قال في النور: كان من سادات مشايخ الطريقة المكاشفين بأنوار الحقيقة، جمع له بين كمال الخلق والخلق وبسط المعرفة وصحة النية وصدق المعاملة، ومناقبه كثيرة وأحواله شهيرة. {cite:shadharat-dhahab p. 352}
+## نظرة عامة
+أحمد بن الشيخ حسين بن الشيخ عبد الله العيدار وصف بأنه قطب وعالم الله؛ يضعه النور من بين سادة شيوخ الطريق، الذين أصبحوا بنور الحق، مزودين بالكمال الأخلاقي والجسدي، والمعرفة الواسعة، والنية السليمة، والصدق في علاقاته، مع العديد من الفضائل والحالات الشهيرة. {cite:shadharat-dhahab p. 352}
 
 ## وفاته
-وتوفي في سابع جمادى الأولى بتريم، ورثاه والدي بمرثية عظيمة مطلعها: «تقضى فتمضي حكمها الأقدار — والصفو تحدث بعده الأكدار». {cite:shadharat-dhahab p. 352}
+توفي في 7 جمادا الأول في تريم؛ يقول الراوي إن والده حزن عليه في قصيدة عظيمة تبدأ ب: "الأكراه الأقدار واستمر في طريقه؛ بعد الماء الصافي يأتي الماء العكر. » {cite:shadharat-dhahab p. 352}

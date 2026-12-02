@@ -2,11 +2,11 @@
 id: person/al-husri-abu-al-hasan
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-husri-abu-al-hasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/al-husri-abu-al-hasan.md}
 ---
-## Visión general
-Abu'l-Hasan al-Husri, muqri' y poeta residente en Ceuta - 'Ali b. 'Abd al-Ghani al-Fihri, sobrino de Abu Ishaq al-Husri, autor de Zahr al-adab; un muqri' exigente y un brillante poeta ciego: abandonó al-Qayrawan después de su ruina y los reyes de taifas compitieron por él, luego Tánger lo acogió. {cite:shadharat-dhahab p. 386-387}
+## Resumen
+El poeta y letrista Abu al-Hasan al-Khusri, que vivía en Ceuta, era primo de Abu Ishaq al-Khusri, autor de Zuhr al-Adab, Ali ibn Abdül-Ghani el-Fihri; era un poeta y poeta verificable, un poeta ciego y débil. Tras las ruinas de Kairuan, se marchó; los reyes de Taifa compitieron y rivalizaron con él, y luego Tánger lo anexionó. {cite:shadharat-dhahab p. 386-387}
 
-## Sus lecturas y versos
-Versado en las lecturas y sus caminos, las enseñó en Ceuta y más allá; su diván incluye la fascinante oda «¡Oh noche del amante, ¿cuándo llegará su mañana?». Murió en 488. {cite:shadharat-dhahab p. 386-387}
+## Lecturas y poemas
+Conocía los métodos de lectura y las lecturas y se le leía a gente en Ceuta y en otros lugares. También escribió una colección de poesía que contenía una canción titulada "Oh Noche del Suburbio, ¿Cuándo Vendrá?"; Falleció en el año 488 de la Hégira. {cite:shadharat-dhahab p. 386-387}

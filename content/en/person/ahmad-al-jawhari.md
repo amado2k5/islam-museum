@@ -1,11 +1,12 @@
 ---
 id: person/ahmad-al-jawhari
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/ahmad-al-jawhari.md}
 ---
 ## Overview
-Ahmad ibn al-Hasan ibn Abd al-Karim al-Khalidi al-Jawhari was an Egyptian scholar of al-Azhar. He was born in 1096 AH, 1685 CE, and died in 1182 AH, 1768 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}. His father sold jewels, and the name came to him from that {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}.
+Ahmed ibn al-Hasan ibn Abd al-Karim al-Khalidi al-Jawhari is an Egyptian scholar from Al-Azhar. He was born in 1096 Hijri, that is, in 1685, and in 1182 Hijri, that is, in 1768 {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112} died. His father sold jewelry, so he was attributed to him {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}.
 
-## His books
-Al-Zirikli names "Munqidhat al-'Abid min Ribqat al-Taqlid", on the oneness of God; a treatise on "al-Gharaniq"; and a thabat in manuscript, a list of the names of his teachers {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}. The entry in al-A'lam is short and says nothing more.
+## Books
+Al-Zarkali mentioned his monotheistic books titled 'Munqidhat al-'Ubayd min Ribqa al-Taqlid' and a treatise called 'Al-Gharaniq' recorded in manuscripts under the names of his teachers {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}. The biographies of important people are brief, so nothing else is mentioned.

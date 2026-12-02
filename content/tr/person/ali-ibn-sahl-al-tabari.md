@@ -2,22 +2,22 @@
 id: person/ali-ibn-sahl-al-tabari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ali-ibn-sahl-al-tabari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ali-ibn-sahl-al-tabari.md}
 ---
-## Özet
-Ebu el-Hasan Ali bin Sahl el-Taberi, el-Haziyar bin Qaran'a mektup yazardı. El-Mutasim'in elinden İslam'ı benimsediğinde ona yakındı ve erdemi varlığında ortaya çıktı. {cite:fihrist-ibn-al-nadim p.412}
+## Genel Bakış
+Ebu el-Hasan Ali bin Sahl el-Tabari, el-Haziyar bin el-Kurayn'a yazdı. El-Mu'tasim döneminde Müslüman olduğunda ona daha da yakınlaştı ve saraydaki üstünlüğü ortaya çıktı. {cite:fihrist-ibn-al-nadim p.412}
 
-## Biyografisi
-Al-Mutawakkil onu yakın dostları arasında saydı ve edebiyat alanında bir konumdaydı. {cite:fihrist-ibn-al-nadim p.412}
+## Hayatı
+Al-Mutawakkil onu iyi dostları arasında saydı ve edebiyatta önemli bir konuma sahipti. {cite:fihrist-ibn-al-nadim p.412}
 
-## Eserleri
-- "Firdous al-Hikmah": yedi tür, otuz deneme ve üç yüz altmış bölüm içerir.
-- "Tuhfat al-Muluk".
-- "Hadra Defteri."
-- "Yiyeceklerin, İçeceklerin ve İçeceklerin Faydaları."
+## Kitaplar
+- "Firdaws al-Hikmah": yedi tür, otuz risale içeriyor ve üç yüz altmış bölümden oluşuyor.
+- "Haftat al-Muluk".
+- "Yaşlı Kişiyi Yanıt Et."
+- "Yiyecek, İçecek ve Kumarın Faydaları" (yiyeceklerin, içeceklerin ve ilaçların faydaları hakkında).
 
 {cite:fihrist-ibn-al-nadim p.412}
 
 ## Araştırmacılar İçin Notlar
-- Sadece 'indeks'ten alınan bilgi; ek bir kaynağa ihtiyaç vardır.
+- Bilgiler yalnızca "Al-Mahli"den alınmıştır ve ek kaynaklar gerektirir.

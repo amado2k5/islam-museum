@@ -2,17 +2,11 @@
 id: person/al-sadidi-physician
 lang: fr
 source_lang: en
-translation_of: ar@b3a2f52a9069bfca00ae20b219da767b2da589c7
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-13
-  source: content/en/person/al-sadidi-physician.md and localized fields from data/person/al-sadidi-physician.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/al-sadidi-physician.md}
 ---
-## Présentation
-Cheikh al-Sadid, Cheikh de la médecine en Égypte – Sharaf al-Din 'Abdallah b. 'Ali ; il a pris l'engin d'al-Muwaffaq Ibn al-Mutin, a servi al-'Adid seigneur de l'Égypte, a gagné la sainteté et une large standing et a vécu un âge ; Nafis al-Din Ibn al-Zubayr a étudié sous lui. {cite:shadharat-dhahab p. 789}
+## Résumé
+Le véritable cheikh, le cheikh de médecine en Égypte, Sharaf al-Din Abdullah ibn Ali ; il apprit des compétences auprès d'al-Muwaffaq ibn al-Mutteen, servit al-'Adid, le souverain d'Égypte, acquit une grande sainteté et prestige, vécut une longue vie et étudia auprès de Nafis al-Din ibn al-Zubayr. {cite:shadharat-dhahab p. 789}
 
 ## Sa richesse
-On raconte qu'al-Sadid gagna trente mille dinars en un seul jour  ; son élève Ibn al-Zubayr dit qu'il purifia al-Hafiz li-Din fils d'Allah et gagna environ cinquante mille dinars en or. Il meurt en 592. {cite:shadharat-dhahab p. 789}
+Certaines personnes racontent que le cheikh al-Sadid reçut trente mille dinars en une journée, et qu'Ibn al-Zubayr, son élève, raconta qu'il avait purifié le fils d'al-Hafiz li-Din Allah et reçu environ cinquante mille dinars en or ; il mourut en l'an cinq cent quatre-vingt-douze. {cite:shadharat-dhahab p. 789}

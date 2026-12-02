@@ -2,11 +2,11 @@
 id: person/sima-al-saji
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sima-al-saji.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sima-al-saji.md}
 ---
-## Özet
-Sima el-Saci, Bağdat'taki Saciyye'nin lideri ve lideri. İbn el-Athir [[person/al-qahir-billah|, el-Kahir Billah']] ın ondan korktuğunu ve bu yüzden onu öldürmeyi planladığını söylediğini belirtir; bu yüzden onlara silahlar ve Hujariyah'ın yazıcısını vermiştir. Birlik içinde birleşip ona karşı olanları öldürmüşlerdir. {cite:kamil-ibn-al-athir p.209-210}
+## Genel Bakış
+Sima el-Saci, Bağdat'taki Saciyye'nin lideri ve komutanı. İbn el-Athir şöyle belirtir [[person/al-qahir-billah|Al-Qahir Billah]] Ondan korkuyordu ve Sima'nın onu öldürmeyi planladığı söylendi. Sijia'ya silah verdi ve Harji'ye yazdı. Birbirlerine birleşeceklerine ve karşılarına çıkan herkesi öldüreceklerine yemin ettiler {cite:kamil-ibn-al-athir p.209-210}.
 
-## Kahire'nin Devrilmesi
-Sajiyya ve Al-Hujariya, 322 Hicri yılında, Cumada'l-Avval'den dokuz gün sonra, Çarşamba günü onunla birlikte toplandılar, eve yürüdüler, el-Qahir'i yakaladılar ve onu yakaladılar. {cite:kamil-ibn-al-athir p.209-210}
+## Kahire'nin Görevden Alınması
+Sajiya ve Harciyya, 322 Hicri yılının Cumadael-Ula'nın dokuzuncu günü Çarşamba günü onunla birlikte toplandı. Saray yönüne ilerlediler, Kahir'i yakaladılar ve onu kör ettiler {cite:kamil-ibn-al-athir p.209-210}.

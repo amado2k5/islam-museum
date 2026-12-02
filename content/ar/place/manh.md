@@ -1,11 +1,12 @@
 ---
 id: place/manh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/manh.md}
 ---
 ## موجز
-منح مدينة صغيرة في بلاد عمان في أسفل جبل شرم، بها نخيل وعيون ماء وهي على ضفة نهر الفلج. {cite:nuzhat-al-mushtaq-2002 p.158}
+منه هي بلدة صغيرة في أرض عمان عند سفح جبل شرم، تضم نخيل وينابيع، على ضفة نهر الفلج. {cite:nuzhat-al-mushtaq-2002 p.158}
 
-## التفصيل
-يقول الإدريسي إن منح مدينة صغيرة في أسفل جبل يسمى جبل شرم بها نخيل وعيون ماء وهي على ضفة نهر الفلج، ومن منح إلى صحار عمان غرباً مرحلتان وهي في أسفل جبل شرم حيث منبع نهر الفلج وهو نهر كبير عليه قرى وعمارات متصلة إلى أن يصب في البحر بمقربة قرية جلفارة {cite:nuzhat-al-mushtaq-2002 p.158}. ويذكر أن جبل شرم ينزل بأعلاه ثلج قليل، وأن بلاد عمان بالجملة بلاد حارة {cite:nuzhat-al-mushtaq-2002 p.158}. ويتصل بمدينتي نزوة وصحار على قدر نصف يوم مدينة منح {cite:nuzhat-al-mushtaq-2002 p.158}.
+## التفاصيل
+يقول الإدريسي إن منه بلدة صغيرة عند سفح جبل يدعى جبل شرم، بها نخيل وينابيع تقع على ضفة نهر الفلاگ؛ ومن منه إلى صحار في عمان غربا هي مرحلتان، وصحار أيضا تقع عند سفح جبل شرم حيث ينبع نهر الفلاگ، وهو نهر كبير تجري عليه القرى والمباني دون انقطاع حتى يصب في البحر بالقرب من قرية جولفارة {cite:nuzhat-al-mushtaq-2002 p.158}. ويضيف أن بعض الثلج يتساقط على قمة جبل شرم، رغم أن أرض عمان في الغالب بلد حار {cite:nuzhat-al-mushtaq-2002 p.158}.

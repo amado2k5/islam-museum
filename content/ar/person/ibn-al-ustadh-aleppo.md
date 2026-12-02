@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-ustadh-aleppo
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-ustadh-aleppo.md}
 ---
 ## موجز
-ابن الأستاذ قاضي حلب؛ اشتغل في المذهب وبرع في العلوم والحديث وأفتى ودرس وولي القضاء بحلب في الدولتين الناصرية والظاهرية؛ قال الذهبي: كان صدراً معظماً وافر الحرمة مجموع الفضائل. {cite:shadharat-dhahab p. 534-535}
+ابن الأستاذ، قاضي حلب؛ عمل في المذهب وتفوق في العلوم والحديث، وألقى الفتاوى، وعلم، وتولى الحكم في حلب تحت حكم سلتي النصيري والظاهري؛ قال الذاهابي إنه صدر محترم، عميق في التبجيل، مجمع في الفضائل. {cite:shadharat-dhahab p. 534-535}
 
-## مصنفه الضائع
-من تصانيفه شرح الوسيط في نحو عشر مجلدات لكن عز وجود شيء منه والظاهر أنه عدم في فتنة التتار بحلب فإنه أصيب بماله وأهله فيها؛ وقال السبكي: له حواش على فتاوى ابن الصلاح تدل على فضل كثير واستحضار للمذهب جيد. {cite:shadharat-dhahab p. 534-535}
+## تعليق تعليقه المفقود
+من بين أعماله كان هناك شرح على الوسط في حوالي عشرة مجلدات، لم يبق منها شيء تقريبا — ويبدو أنه فقد في كارثة التتار في حلب، حيث فقد ثروته وعائلته؛ وقال الصبكي إن لديه ملاحظات هامشية على فتاوى ابن صلاح تظهر تميزا وفيرا وفهما سليما للمذهب. {cite:shadharat-dhahab p. 534-535}

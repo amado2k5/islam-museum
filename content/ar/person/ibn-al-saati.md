@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-saati
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-saati.md}
 ---
 ## موجز
-ابن الساعاتي الشاعر المفلق بهاء الدين علي بن محمد بن رستم؛ قال ابن خلكان: له ديوان شعر يدخل في مجلدين أجاد فيه كل الإجادة، وآخر لطيف سماه مقطعات النيل، منه قوله في التقسيم البديع: «والطل في سلك الغصون كلؤلؤ رطب يصافحه النسيم فيسقط * والطير يقرأ والغدير صحيفة والريح يكتب والغرام ينقط». {cite:shadharat-dhahab}
+ابن السعدي، الشاعر اللامع بهاء الدين علي بن محمد بن رستم؛ يقول ابن خلكان إن لديه ديوان يملأ مجلدين من الإتقان الكامل، ومجلدة دقيقة تسمى *مقطعة النيل* — منه في قسمة دقيقة: 'الندى على الأغصان' يخيط كاللآلئ الرطبة والنسيم يهتز حتى تسقط؛ يقرأ الطائر: الجدول صفحة، والريح تكتب، والشغف يقطع." {cite:shadharat-dhahab}
 
-## وفاته
-أخبره ولده بالقاهرة أن أباه توفي يوم الخميس الثالث والعشرين من رمضان سنة أربع وستمائة بالقاهرة ودفن بسفح المقطم وعمره إحدى وخمسون سنة وستة أشهر واثنا عشر يوماً. {cite:shadharat-dhahab}
+## الوفاة
+أخبره ابنه في القاهرة أن والده توفي يوم الخميس الثالث والعشرين من رمضان 604 في القاهرة، مدفونا عند سفح المقتم، عن عمر يناهز واحد وخمسين سنة وستة أشهر واثنا عشر يوما. {cite:shadharat-dhahab}

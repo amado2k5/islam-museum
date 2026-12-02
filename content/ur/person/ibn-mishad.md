@@ -2,12 +2,14 @@
 id: person/ibn-mishad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-mishad.md}
 ---
-## خلاصہ
-دینور کے ایک شیخ، جو وہاں کے لوگوں میں پردہ داری، تصوف اور زہد کے لیے جانے جاتے تھے۔ {cite:muruj-al-dhahab p.726}
+
+## جائزہ
+ڈینور کے لوگوں کا ایک شیخ، جو اپنی عاجزی، تصوف اور ریاضت کے لیے مشہور ہے۔ {cite:muruj-al-dhahab p.726}
 
 ## واقعہ
-مسعودی روایت کرتے ہیں کہ وہ ابن علان القزوینی کے پاس ایک کھلا ہوا قرآن ہاتھ میں لے کر گئے اور کہا: اللہ سے ڈرو اور ان مسلمانوں سے تلوار اٹھا لو، کیونکہ ان کا کوئی گناہ نہیں۔ ابن علان نے حکم دیا کہ قرآن ان کے ہاتھ سے لے لیا جائے، اسے ان کے چہرے پر مارا جائے، پھر ان کو ذبح کر دیا جائے۔ {cite:muruj-al-dhahab p.726}
+المسعودی روایت کرتے ہیں کہ وہ ابن علان القزوینی کے پاس قرآن کی کھلی نقل ہاتھ میں لیے گئے اور کہا: "اللہ سے چھپ جاؤ اور ان مسلمانوں سے تلوار اٹھاؤ، کیونکہ انہوں نے کوئی گناہ نہیں کیا۔" ابن العلان نے حکم دیا کہ اس کی نقل اس کے ہاتھ سے لی جائے اور اس کے چہرے پر وار کیا جائے، پھر اسے ذبح کرنے کا حکم دیا۔ {cite:muruj-al-dhahab p.726}
 
-اضافی ماخذ کی ضرورت ہے: واقعے کی تاریخ، ان کا پورا نام اور ان کی وفات کا سال۔
+واقعے کی تاریخ، ان کا پورا نام، اور سال وفات کے لیے اضافی ذرائع درکار ہیں۔

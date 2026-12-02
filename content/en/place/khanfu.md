@@ -1,11 +1,12 @@
 ---
 id: place/khanfu
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/khanfu.md}
 ---
 ## Overview
-Khanfu is a city at the far end of the land of China, eight days' journey from Khanku. Al-Idrisi says he will describe it in the tenth part. {cite:nuzhat-al-mushtaq-2002 p.85}
+Khanfou is a city located at the tip of China, eight days' journey from Khanku. Al-Idrisi says he will describe it in the tenth part. {cite:nuzhat-al-mushtaq-2002 p.85}
 
 ## According to Ibn Khurradadhbih
-Ibn Khurradadhbih says that Khanfu was the greatest port for Chinese ships. It has fruit, vegetables, wheat, barley, rice and sugar cane. On every port of China there is a great river that ships enter with the tide. China has three hundred flourishing cities, of which ninety are famous. {cite:masalik-mamalik-ibn-khurdadhbih p.77}
+Ibn Khurradadhbih states that Khanfu was the largest port for Chinese ships. There were fruits, vegetables, wheat, barley, rice, and sugarcane. Each port in China is bordered by a large river that ships use according to the tides. China has three hundred prosperous cities, ninety of which are famous. {cite:masalik-mamalik-ibn-khurdadhbih p.77}

@@ -1,15 +1,16 @@
 ---
 id: person/al-ahwal-al-muharrir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-ahwal-al-muharrir.md}
 ---
-## موجز
-رجل من صنائع البرامكة ظهر في عصرهم، وكان عارفاً بمعاني الخط وأشكاله. {cite:fihrist-ibn-al-nadim p. 21}
+## نظرة عامة
+رجل من عملاء عائلة بارماكيد، ظهر في زمنهم ويعرف معاني وأشكال الخط. {cite:fihrist-ibn-al-nadim p. 21}
 
-## ما ذُكر عنه
-تكلم على رسوم الخط وقوانينه وجعله أنواعاً، وكان يحرر الكتب النافذة من السلطان إلى ملوك الأطراف في الطوامير. {cite:fihrist-ibn-al-nadim p. 21}
+## ماذا يقال عنه
+كان يتحدث عن الأعراف وقواعد الكتابة ويقسمها إلى أنواع، وكان يكتب الرسائل الملزمة من السلطان إلى ملوك الحدود على اللفائف الطويلة. {cite:fihrist-ibn-al-nadim p. 21}
 
-يصفه ابن النديم بأنه كان في نهاية الحرفة والوسخ، ومع ذلك سمحاً لا يليق على شيء. {cite:fihrist-ibn-al-nadim p. 21}
+يصفه ابن النديم بأنه بلغ قمة الحرفة والقذارة، لكنه كريم ولا يميل إلى القاعة في أي شيء. {cite:fihrist-ibn-al-nadim p. 21}
 
-يحتاج إلى مصدر إضافي: لا يذكر ملف البيانات اسمه ولا تاريخ وفاته.
+لا تسجل بيانات المتحف اسمه أو سنة وفاته، مما يتطلب مصدرا إضافيا.

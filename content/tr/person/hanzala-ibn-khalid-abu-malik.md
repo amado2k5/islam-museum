@@ -2,13 +2,14 @@
 id: person/hanzala-ibn-khalid-abu-malik
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hanzala-ibn-khalid-abu-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/hanzala-ibn-khalid-abu-malik.md}
 ---
-## Özet
-Hanzala ibn Halid el-Tamimi, Ebu Malik olarak bilinen, Kazvin'den, el-Baladhuri tarafından 'Futuh al-Buldan' {cite:futuh-buldan-maarif-1407} adlı eserinde bahsedilmiştir.
 
-## Dustby Düzeni
-Al-Baladhuri, tüm Dastibi'nin Kâzvin'in parçası olmasını beklediğini ve Rayy ile Hamadhan arasında bölündükten sonra bunu anlatır. Kasabasından bir adam onun şöyle dediğini duydu: Ebu Malikken lanet ettim, sonra ona dedi ki: Aksine, sen Ebu al-Halak {cite:futuh-buldan-maarif-1407} iken mahvettin.
+## Genel Bakış
+Hanzala ibn Khalid al-Tamimi, Abu Malik al-Qazwin olarak bilinir, al-Baldhuri tarafından "Futuhat al-Aradis"te bahsedilmiştir. {cite:futuh-buldan-maarif-1407}.
 
-Sayfa numarası verilere dahil edilmemiştir.
+## Dastabi Meselesi
+Al-Baldhouri, tüm Dastabi Qazvin'e tahsis edilene kadar çalıştığını anlatır; bu da Rai ile Hamadan'a bölündükten sonra. Şehrinden bir adam onun: "Topladım ve ben Ebu Malik'im." dediğini duydu. O da şöyle cevap verdi: "Aksine, sen mahvettin ve durumunun babasısın." {cite:futuh-buldan-maarif-1407}.
+
+Sayfa numarası verilerde kaydedilmez.

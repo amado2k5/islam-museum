@@ -1,19 +1,20 @@
 ---
 id: work/al-bayquniyya
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/work/al-bayquniyya.md}
 ---
 
-## Summary
-Al-Manzuma al-Bayquniyya in hadith terminology by Umar ibn Muhammad al-Bayquni (d. 1080 AH) — thirty-four rajaz lines memorising the divisions of hadith and the conditions of isnad and matn; the first mustalah text in the lessons {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Abstract
+Umar ibn Muhammad al-Bayquni's (d. 1080 Hijri) poem 'Al-Bayquniyyah fi Mushtaqil al-Hadith' is contained in thirty-four lines in rajaz meter; it preserves the categories of hadith, the conditions of chain narrations, and the texts; these are in lessons {cite:al-mutun-al-ilmiyya-azhar} and {cite:al-aalam} are the first texts of terminology.
 
-## The author
-المؤلف: البيقوني شامي حنفي? — شامي من أهل دمشق عاش في القرن الحادي عشر.
+## Author
+Author: Al-Bayquni Shami Hanafi? — A resident of Damascus who lived in the eleventh century.
 
-## Commentaries and teaching
-عليها شروح منها شرح المؤلف «التنقيح» وشرح البرماوي وشرح محمد عبد الكريم عبد الله {cite:al-mutun-al-ilmiyya-azhar}.
+## Explanations and Lesson
+The book includes the author's commentary on "El-Tanqih," a commentary on El-Barmavi, and Muhammad Abdulkarim Abdullah's {cite:al-mutun-al-ilmiyya-azhar} also includes comments.
 
-## For younger visitors
-Al-Bayquniyya is the short poem for the names and divisions of hadith.
+## For young visitors
+Al-Bayquniyah is a short poem that preserves the names of hadith genres and categories.
 

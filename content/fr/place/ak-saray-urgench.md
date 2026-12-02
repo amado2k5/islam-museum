@@ -2,12 +2,11 @@
 id: place/ak-saray-urgench
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/ak-saray-urgench.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/place/ak-saray-urgench.md}
 ---
-
 ## Résumé
-Ak Saray, « Palais Blanc », était un palais près de Gurgandj (Urgench) dans le Khwarezm, encore mentionné dans le Shaybaniade.
+Aq Sarai, qui signifie « Palais Blanc », est un palais près de Girjanj (Urzang) à Khwarezm, qui est encore mentionné dans le « Shaybaniyat ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
 
-## Compte de l'Encyclopédie de l'Islam
-L’article AK SARAY, non signé, de l’Encyclopédie de l’Islam (2e éd.) décrit un palais près de Gurgandj, ville aujourd’hui appelée Urgench, qui est encore mentionnée dans la Shaybaniade, récit en langue turque des Shaybanides. L’article renvoie le lecteur, pour le palais du même nom construit pour Timour à Shahr-i Sabz, à l’article KASH. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
+## Récit de l'Encyclopédie de l'Islam
+L'entrée « Aq Saray » dans l'Encyclopédie islamique (deuxième édition), qui n'est pas signée, mentionne un palais près de Gurjanj, la ville aujourd'hui appelée Urjanj, et est mentionnée dans « Shaybaniyat », écrit en turc à propos de Shaybani. L'entrée fait référence à l'entrée « Kash » concernant un palais construit pour le Timor à Shahr Sabz portant un nom similaire. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}

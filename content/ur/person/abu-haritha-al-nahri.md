@@ -2,14 +2,14 @@
 id: person/abu-haritha-al-nahri
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-haritha-al-nahri.md}
 ---
+## جائزہ
+ابو حارثہ النهری مہدی کے خزانے کے ذمہ دار تھے۔ {cite:muruj-al-dhahab p.302-303}
 
-## خلاصہ
-ابو حارثہ النہری مہدی کے مال کے خزانوں کے خازن تھے {cite:muruj-al-dhahab p.302-303}.
+## کیز کی کہانی
+المسعودی روایت کرتے ہیں کہ جب المہدی نے اپنے والد کے پیسے تقسیم کیے، ابو حارثی نے چابیاں اس کے سامنے پھینک دیں اور کہا، "خالی سیف کی چابیاں سے کیا مراد ہے؟" جب پیسے اندر آ گئے اور المهدی انہیں چیک کر رہے تھے، مہدی نے کہا: "تم ایک بے وقوف بدو ہو۔" انہوں نے جواب دیا کہ جب کچھ ہوتا ہے تو وہ انتظار نہیں کرتے کہ کوئی پیسے نکالنے کو کہا جائے۔ {cite:muruj-al-dhahab p.302-303}
 
-## چابیوں کا واقعہ
-مسعودی روایت کرتے ہیں کہ جب مہدی نے اپنے والد کا مال تقسیم کیا تو ابو حارثہ نے چابیاں ان کے سامنے پھینک کر کہا: خالی گھروں کی چابیوں کا کیا مطلب۔ جب مال آیا اور مہدی اس کی گنتی درست کرنے میں مشغول ہوئے تو مہدی نے ان سے کہا: تم دیہاتی احمق ہو۔ انہوں نے جواب دیا کہ جب کوئی واقعہ پیش آتا ہے تو وہ اس کا انتظار نہیں کرتا کہ مال نکالنے کا حکم دیا جائے {cite:muruj-al-dhahab p.302-303}.
-
-## تحقیق کرنے والوں کے لیے نوٹس
-- یہ خبر صرف مسعودی کی روایت سے ہے؛ اس کے لیے دوسرے ماخذ کی ضرورت ہے۔
+## محققین کے لیے نوٹس
+- یہ کہانی صرف المسعودی کی ہے؛ ایک دوسرا ماخذ درکار ہے۔

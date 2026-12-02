@@ -1,14 +1,15 @@
 ---
 id: person/sulayman-ibn-hisham
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sulayman-ibn-hisham.md}
 ---
-## موجز
-سليمان بن هشام بن عبد الملك، أموي ذكره المسعودي في مروج الذهب. {cite:muruj-al-dhahab p.212-213}
+## نظرة عامة
+سليمان بن هشام بن عبد المالك، أموي، ذكره المسعودي في مروج الذهب {cite:muruj-al-dhahab p.212-213}.
 
-## الرؤيا
-يحكي مؤانسه العلاء بن بنت ذي الكلاع أنه رأى، في آخر أيام يزيد الناقص وهما يشربان حذاء رصافة أبيه، كأنه في مسجد دمشق، ورجل بيده خنجر وعليه تاج ينشد أبياتاً عن اقتراب تشتت بني أمية وذهاب ملكهم. فقال له سليمان إن ما يأتي به الزمان قريب. وما اجتمعا على شراب بعد ذلك، وكانت سنة 132هـ من أمر المسودة ما كان. {cite:muruj-al-dhahab p.212-213}
+## الحلم
+يروي رفيقه في الشرب العلاء بن بنت ذي الكلاء أنه في الأيام الأخيرة ليزيد النقيس، عندما كان الاثنان يشربان بجانب رسافة والده، حلم أنه في مسجد دمشق، ورجل يحمل خنجرا وتاجا على رأسه يردد آيات عن اقتراب تشتت بني الأمية ونهاية حكمهم. قال له سليمان إن ما يجلبه الزمن قريب. لم يلتقيا على الخمر بعد ذلك، وفي عام 132 ه حدث ما حدث مع السوداء {cite:muruj-al-dhahab p.212-213}.
 
 ## الجزيرة
-يذكر المسعودي أنه اتصل بالخوارج بالجزيرة خوفاً من مروان. {cite:muruj-al-dhahab p.229}
+يروي المسعودي أنه تواصل مع الخوارج في الجزيرة خوفا من مروان {cite:muruj-al-dhahab p.229}.

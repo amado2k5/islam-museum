@@ -2,13 +2,14 @@
 id: work/marini-letter-al-salih-745
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/marini-letter-al-salih-745.md}
 ---
-## موجز
-مراکش کے بادشاہ سلطان ابو الحسن مرینی کے ایک خط کا نسخہ، جو انہوں نے ملک الصالح اسماعیل بن ملک ناصر محمد بن قلاوون کو لکھا۔ {cite:nafh-tib-maqqari p.390-391}
+## جائزہ
+سلطان ابو الحسن المارینی، بادشاہ مراکش، کی طرف سے بادشاہ الصالح اسماعیل، بادشاہ الناصر محمد ابن قلاون کے بیٹے کو خط کی نقل۔ {cite:nafh-tib-maqqari p.390-391}
 
-## پہنچنا
-یہ خط شعبان 745ھ کے نصف میں مصر پہنچا، اور کہا گیا ہے کہ آخری دس دنوں میں پہنچا۔ {cite:nafh-tib-maqqari p.390-391}
+## آمد
+یہ خط وسط شعبان 745 ہجری میں مصر پہنچا۔ کچھ کہتے ہیں کہ یہ اس کے آخری دس دنوں میں تھا۔ {cite:nafh-tib-maqqari p.390-391}
 
-## خط کے القاب
-بھیجنے والا خود کو امیر المسلمین، اللہ کی راہ میں جہاد کرنے والا، دو خطوں کا سلطان اور دو کناروں کا محافظ بیان کرتا ہے۔ وہ مخاطب کو «ہمارا بیٹا» کہہ کر پکارتا ہے۔ ناصر محمد کے القاب میں اس میں «نیک سلاطین کا والد» اور «جہاد کے نقوش کو زندہ کرنے والا» شامل ہیں۔ {cite:nafh-tib-maqqari p.390-391}
+## عنوانات
+بھیجنے والا خود کو مسلمانوں کے شہزادے کے طور پر بیان کرتا ہے، جو اللہ کی راہے، ساحل کا سلطان اور دونوں سرحدوں کا محافظ ہے۔ وہ وصول کنندہ کو "ہمارا بیٹا" کہہ کر مخاطب کرتا ہے۔ کتاب میں الناصر محمد کو دیے گئے القابات میں "باپ، صالح سلطانوں" اور "جہاد کے نشانات کو زندہ کرنا" شامل ہیں۔ {cite:nafh-tib-maqqari p.390-391}

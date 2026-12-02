@@ -1,12 +1,12 @@
 ---
 id: screen/shaheed-e-kufa-1995
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/shaheed-e-kufa-1995.md}
 ---
-
-## موجز
-«شهيد كوفه» مسلسل درامي تاريخي صدر سنة 1995 من إنتاج إيران، من إخراج [[person/davood-mir-bagheri|داود ميرباقري]]. ومن أبرز ممثليه [[person/dariush-arjmand|داريوش أرجمند]]، و[[person/mehdi-fathi|None]]، و[[person/behzad-farahani|بهزاد فراهاني]]، و[[person/vishka-asayesh|ويشكا آسايش]]، و[[person/jamshid-mashayekhi|جمشيد مشايخي]]. مسلسل إيراني لداوود مير باقري عن علي بن أبي طالب من بيعة النبي بالخلافة إلى استشهاده في محراب الكوفة؛ أكبر إنتاج إيراني عن حياة الإمام ويصوّره بوجه ظاهر. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"شهيد الكوفة" هو مسلسل درامي تاريخي صدر عام 1995، أنتج في إيران وأخرجه [[person/davood-mir-bagheri|داوود ميرباقري]]. من أبرز المؤدين فيها [[person/dariush-arjmand|داريوش أرجماند]], [[person/mehdi-fathi|لا شيء]], [[person/behzad-farahani|بهزاد فرهاني]], [[person/vishka-asayesh|فيشكا أسايش]] و [[person/jamshid-mashayekhi|جمشيد مشايخي]]. سلسلة إيرانية لداوود ميرباقري عن علي بن أبي طالب، من تعهد النبي بالخلافة إلى استشهاده في حرم الكوفة؛ أكبر إنتاج إيراني عن حياة الإمام، الذي يصوره بوجه ظاهر. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/ali-ibn-abi-talib|علي بن أبي طالب]]، و[[place/medina|المدينة المنورة]]، و[[place/kufa|الكوفة]]، و[[period/rashidun|عصر الخلفاء الراشدين]]. ولا يُظهر النبي شخصيًا.
+يتناول هذا العمل [[person/ali-ibn-abi-talib|علي بن أبي طالب]], [[place/medina|المدينة]], [[place/kufa|الكوفة]]، و [[period/rashidun|عصر الخلفاء الموجهين بحق]]. لا يظهر النبي شخصيا.

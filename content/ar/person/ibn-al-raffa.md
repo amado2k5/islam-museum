@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-raffa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ibn-al-raffa.md}
 ---
 ## موجز
-ابن الرفاع شيخ الشيوخ؛ كان أبوه قاضي حماة، وولد بدمشق سنة ست وثمانين وكان مفرط الذكاء؛ رحل به أبوه فسمع من ابن كليب جزء ابن عرفة ومن أبي المجد المسند كله. {cite:shadharat-dhahab p. 535-536}
+ابن الرفا، شيخ الشيوخ؛ كان والده قاضيا من حماة، ولد في دمشق عام 686 — ذو ذكاء استثنائي؛ سافر والده معه وسمع ابن "جوز العرافة" من ابن كليب وجميع مصندات أبو المجد. {cite:shadharat-dhahab p. 535-536}
 
-## خلقه ووفاته
-وله محفوظات كثيرة وفضائل شهيرة وحرمة وجلالة ولين جانب يكرم من يعرف ومن لا يعرف؛ مات بحماة ودفن بظاهرها في ثامن رمضان بتربة كان أعدها له، وله شعر. {cite:shadharat-dhahab p. 535-536}
+## الشخصية والوفاة
+كان لديه ذكريات كثيرة، فضائل مشهورة، قداسة وعظمة مع جانب لطيف — يكرم من يعرفهم ومن لا يعرفهم؛ توفي في حماة، ودفن في اليوم الثامن من رمضان في مخطط أعده، ويمتلك الشعر. {cite:shadharat-dhahab p. 535-536}

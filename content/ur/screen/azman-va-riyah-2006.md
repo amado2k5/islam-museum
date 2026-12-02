@@ -2,10 +2,11 @@
 id: screen/azman-va-riyah-2006
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/azman-va-riyah-2006.md}
 ---
-## خلاصہ
-«زمانے اور ہوائیں» ایک فلم ہے جو 2006ء میں ترکی میں بنی، جسے [[person/reha-erdem|ریحا ایردم]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/taner-birsel|تانر بیرسل]]، [[person/koksal-engur|None]]، [[person/sevinc-erbulak|سیوینچ ایربولک]]، [[person/selma-ergec|سلمیٰ ارگچ]] اور [[person/elit-i-scan|ایلیت ایشجان]] شامل ہیں۔ ریحا ایردم کی ترک فلم جو ایک اناطولی گاؤں کے تین بچوں کے بارے میں ہے جو اپنے دن کو پانچ نمازوں کے اوقات کے مطابق ترتیب دیتے ہیں؛ دیہی زندگی میں عبادت کے آہنگ پر سینما کی سب سے خوبصورت فلموں میں سے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"اوقات اور ہوائیں" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 2006 میں ریلیز ہوئی، ترکی میں تیار کی گئی، اور ہدایت کاری میں [[person/reha-erdem|ریحہ ایردم]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/taner-birsel|ٹینر پرسل]], [[person/koksal-engur|کچھ نہیں]], [[person/sevinc-erbulak|سیفنک ایربولک]], [[person/selma-ergec|سلمیٰ ارجچ]] و [[person/elit-i-scan|ایلیٹ ایشگان]]. ایک ترک فلم جس کی ہدایت کاری ریحہ اردم نے کی ہے، اناطولیہ کے ایک گاؤں میں تین بچوں کے بارے میں ہے جن کا دن پانچ نماز کے اوقات میں منظم ہوتا ہے؛ دیہی زندگی میں عبادت کے ردھم پر سب سے خوبصورت فلموں میں سے ایک۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+یہ کام معائنہ کے کمرے کے انڈیکس میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہوتا ہے۔

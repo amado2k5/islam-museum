@@ -1,11 +1,12 @@
 ---
 id: person/faris-al-din-aqtay
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/faris-al-din-aqtay.md}
 ---
 ## موجز
-فارس الدين أقطاي الأمير المعروف؛ كان يملك سبعمائة مملوك وتخاف دولته، وكان سيفاً منقطع النظير وشجاعاً فاتكاً؛ اتفقت شجرة الدر والملك المعز ومن معهما على سوء نياته فقالوا لا يقوى على إخراجه من مصر إلا بالحيلة. {cite:shadharat-dhahab}
+فارس الدين الأقتاي، الأمير الشهير؛ سيد سبعمائة مملوكي، كان من المفترض أن يكون لديه سيف لا مثيل له وقاتل شجاع. اتفق شجار الدر، والملك المعز وفريقهم على أن نيته كانت سيئة، قائلين إن المكر وحده يمكن أن يخرجه من مصر. {cite:shadharat-dhahab}
 
-## قتله
-فدعاه المعز إلى قلعة الجبل فخلا به ومهله فرده متعفناً قد ظهرت على ملامحه آثار الشر ودس السم فما دق حتى مات؛ وقيل ملزوزاً برمح فأشهد على إيصال فريضته لعبدة بن عبد الرحمن السلمي قاضي مدينته، وعد موته طليعة سقوط دولتهم وانتقاص ملكهم؛ له قصيدة في مدح النبي. {cite:shadharat-dhahab}
+## مقتل
+دعاه المعز إلى القلعة، وأخذه جانبا، وضربه وأعاده مصابا بكدمات على وجهه — فقد أعطاه السم وتوفي في عذاب؛ أو، قيل إنه دمر برمح، شهد فيائه ينسب إلى عبدا بن عبد الرحمن السلمي، قاضي بلدته. اعتبر موته بشؤون سقوط دولتهم؛ لديه قصيدة تمدح النبي. {cite:shadharat-dhahab}

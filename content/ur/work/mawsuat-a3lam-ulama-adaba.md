@@ -2,12 +2,11 @@
 id: work/mawsuat-a3lam-ulama-adaba
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/mawsuat-a3lam-ulama-adaba.md}
 ---
-## موجز
-آٹھ جلدوں پر مشتمل ایک ادارہ جاتی موسوعہ، جو حروفِ تہجی کے لحاظ سے عرب اور مسلم علماء و ادباء کے تراجم پیش کرتی ہے۔ یہ عرب تعلیم، ثقافت اور سائنس کی تنظیم کے منصوبوں میں سے ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
+## جائزہ
+آٹھ جلدوں پر مشتمل ایک ادارہ جاتی انسائیکلوپیڈیا، جس میں عرب اور مسلم علماء اور علماء کے افراد کی سوانح حیات حروف تہجی کے حساب سے ترتیب دی گئی ہے۔ یہ عرب تنظیم برائے تعلیم، ثقافت اور سائنس کے منصوبوں کا حصہ ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
 
 ## اس کا مواد اور ساخت
-ہر مشہور شخصیت کا نسب، نشوونما، کارنامے اور تصانیف جمع کی گئی ہیں، ساتھ فہرستیں اور مآخذ۔ {cite:mawsuat-a3lam-ulama-adaba}
-
-پہلی جلد «الابری» سے شروع ہو کر «الاسیر» پر ختم ہوتی ہے۔ پڑھے گئے نسخے میں جلدیں 1 تا 5 اور 7 تا 8 شامل ہیں، چھٹی جلد نہیں۔ {cite:mawsuat-a3lam-ulama-adaba}
+یہ کتاب ہر شخصیت کی نسل، تعلیم، کامیابیاں، اور تحریریں، ساتھ ہی اشاریے اور ذرائع مرتب کرتی ہے۔ {cite:mawsuat-a3lam-ulama-adaba} پہلا جلد "عبرانی" سے شروع ہوتا ہے اور "العسیر" پر ختم ہوتا ہے۔ مشاورتی ایڈیشن میں جلد 1 سے 5 اور 7 سے 8 تک شامل ہیں؛ چھٹا جلد غائب ہے۔ {cite:mawsuat-a3lam-ulama-adaba}

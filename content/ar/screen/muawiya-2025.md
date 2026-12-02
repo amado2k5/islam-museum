@@ -1,12 +1,12 @@
 ---
 id: screen/muawiya-2025
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/muawiya-2025.md}
 ---
-
-## موجز
-«معاوية» مسلسل درامي تاريخي صدر سنة 2025 من إنتاج السعودية، من إخراج [[person/tarek-alarian|طارق العريان]]. ومن أبرز ممثليه [[person/lojain-ismail|لجين إسماعيل]]، و[[person/eyad-nassar|إياد نصار]]، و[[person/souhir-ben-amara|سهير بن عمارة]]، و[[person/wael-sharaf|وائل شرف]]، و[[person/yazan-khalil|يزن خليل]]. مسلسل عربي إنتاج إم بي سي عن معاوية بن أبي سفيان وأحداث الفتنة وصدر الدولة الأموية؛ أثار عرضه جدلاً واسعاً حول تصوير الصحابة وتقديم وقائع الفتنة. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"معاوية" هو مسلسل درامي تاريخي صدر عام 2025، من إنتاج المملكة العربية السعودية، وإخراج [[person/tarek-alarian|طارق العريان]]. من أبرز المؤدين فيها [[person/lojain-ismail|لوجين إسماعيل]], [[person/eyad-nassar|إياد نصار]], [[person/souhir-ben-amara|سحر بن عمارة]], [[person/wael-sharaf|وائل شرف]] و [[person/yazan-khalil|يزان خليل]]. سلسلة عربية من إنتاج MBC عن معاوية بن أبي سفيان، والصراعات والدولة الأموية المبكرة؛ وقد أثار عرضها جدلا واسعا حول تصوير الصحابة وأحداث الصراع. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/muawiya-ibn-abi-sufyan|معاوية بن أبي سفيان]]، و[[period/umayyad|العصر الأموي]]، و[[place/damascus|دمشق]]. ولا يُظهر النبي شخصيًا. اعترضت عليه public and scholarly debate in 2025 over depicting Companions. {cite:wikidata}
+يتناول هذا العمل [[person/muawiya-ibn-abi-sufyan|معاوية بن أبي سفيان]], [[period/umayyad|العصر الأموي]]، و [[place/damascus|دمشق]]. لا يظهر النبي شخصيا. أثار نقاشا عاما وعلميا في عام 2025 حول تصوير الصحابة. {cite:wikidata}

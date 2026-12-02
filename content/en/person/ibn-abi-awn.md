@@ -1,12 +1,13 @@
 ---
 id: person/ibn-abi-awn
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/ibn-abi-awn.md}
 ---
 
 ## Overview
-Ibrahim ibn Muhammad ibn Abi Awn, one of al-Shalmaghani's followers. He was arrested with him. When he was ordered to slap him, he reached toward al-Shalmaghani's beard and head, and his hand trembled, so he kissed al-Shalmaghani's beard and head. He was crucified with him in Dhu al-Qa'da 322 AH, and both were burned with fire, as Ibn al-Athir relates. {cite:kamil-ibn-al-athir p.218-219}
+Ibrahim ibn Muhammad ibn Abi Awn, one of al-Shalmaghani's supporters. He was arrested with him. When he was ordered to slap him, he reached out his hand to al-Shalmaghani's beard and head, and his hand trembled, so he kissed al-Shalmaghani's beard and head. He was crucified with him at Dhu al-Qa'da in 322 H, and both were burned at the fire, as recounted by Ibn al-Athir. {cite:kamil-ibn-al-athir p.218-219}
 
 ## What this page does not include
-The data here do not give his birth date or anything of his life before this report. It needs an additional source.
+The data here give neither his date of birth nor anything about his life before this report. An additional source is needed.

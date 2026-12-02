@@ -2,10 +2,11 @@
 id: screen/hadath-2005
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/hadath-2005.md}
 ---
-## خلاصہ
-«ہدیہ: اسلام پسند انتہا پسندوں کی مغرب کے خلاف جنگ» ایک متنازع دستاویزی فلم ہے جو 2005ء میں امریکہ میں بنی، جسے [[person/raphael-shore|رافائیل شور]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/martin-gilbert|مارٹن گلبرٹ]]، [[person/khaleel-mohammed|None]] اور [[person/robert-s-wistrich|None]] شامل ہیں۔ رافائیل شور کی امریکی دستاویزی فلم جو سیاسی اسلام کو مغرب کے لیے وجودی خطرہ بنا کر پیش کرتی ہے؛ لاکھوں میں مفت تقسیم ہوئی اور اس پر تنقید ہوئی کہ اس نے جہادیت اور اسلام کو خلط ملط کیا۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"مینیا: مغرب کے خلاف انتہا پسند اسلام کی جنگ" ایک متنازعہ دستاویزی فلم ہے جو 2005 میں ریلیز ہوئی، جو امریکہ میں تیار اور ہدایت کاری کی گئی [[person/raphael-shore|رافیل شور]]. اس کے سب سے نمایاں فنکاروں میں شامل [[person/martin-gilbert|مارٹن گلبرٹ]], [[person/khaleel-mohammed|کچھ نہیں]] و [[person/robert-s-wistrich|کچھ نہیں]]. رافیل شور کی ہدایت کاری میں بننے والی ایک امریکی دستاویزی فلم سیاسی اسلام کو مغرب کے لیے وجودی خطرہ کے طور پر پیش کرتی ہے؛ اسے لاکھوں لوگوں نے مفت تقسیم کیا اور جہادیت کو اسلام کے ساتھ ملانے پر تنقید کی گئی۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+کام پروجیکشن روم انڈیکس میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہوتا ہے۔

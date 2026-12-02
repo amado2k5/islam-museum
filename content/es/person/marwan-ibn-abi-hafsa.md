@@ -2,16 +2,16 @@
 id: person/marwan-ibn-abi-hafsa
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/marwan-ibn-abi-hafsa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/marwan-ibn-abi-hafsa.md}
 ---
 
 ## Visión general
-Marwan ibn Abi Hafsa, un poeta que elogió [[person/al-mahdi|a al-Mahdi]] y Ma'n ibn Za'ida, según al-Mas'udi. {cite:muruj-al-dhahab p.275-312}
+Marwan ibn Abi Hafsa, un poeta que alababa [[person/al-mahdi|al-Mahdi]] y Ma'n ibn Za'ida, según al-Mas'udi. {cite:muruj-al-dhahab p.275-312}
 
 ## Entre Ma'n y al-Mahdi
-Al-Mas'udi relata que recibió cien mil dirhams de Ma'n ibn Za'ida por un poema en el que lo describía como la montaña en la que Nizar se refugia. {cite:muruj-al-dhahab p.275-312}
+Al-Mas'udi relata que tomó cien mil dirhams de Ma'n ibn Za'ida para un poema en el que lo describía como la montaña a la que Nizar se refugia. {cite:muruj-al-dhahab p.275-312}
 
-Cuando pidió permiso para entrar ante al-Mahdi, el califa se negó a dejarlo pasar. Entonces al-Hasan ibn Qahtaba habló con él, y entró y recitó su poema; al-Mahdi se complació con él y lo recompensó. {cite:muruj-al-dhahab p.275-312}
+Cuando pidió permiso para entrar en al-Mahdi, el califa se negó a admitirle. Entonces al-Hasan ibn Qahtaba le habló, y entró y recitó su poema; al-Mahdi se alegró de él y le recompensó. {cite:muruj-al-dhahab p.275-312}
 
 Los años de su vida y su linaje necesitan una fuente adicional.

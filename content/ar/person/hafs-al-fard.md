@@ -1,14 +1,16 @@
 ---
 id: person/hafs-al-fard
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hafs-al-fard.md}
 ---
-## موجز
-حفص الفرد، وكنيته أبو عمرو، من أهل مرو. يعدّه ابن النديم في «الفهرست» من «المجبرة»، وكان في أول أمره معتزلياً ثم قال بخلق الأفعال {cite:fihrist-ibn-al-nadim p.255}.
 
-## خبره
-يذكر ابن النديم أنه قدم البصرة وسمع بأبي الهذيل فاجتمع به وناظره، فقطعه أبو الهذيل {cite:fihrist-ibn-al-nadim p.255}.
+## نظرة عامة
+حافظ الفرد، الذي كان كونيه أبو عمرو من مرو. ابن النديم يعتبره من "الفهريست" بين الجابريين، ويقول إنه في بداية حياته كان معتزليا، ثم كان يرى أن الله يخلق الأفعال. {cite:fihrist-ibn-al-nadim p.255}.
+
+## قصته
+يروي ابن النديم أنه جاء إلى البصرة، وسمع عن أبو الهدهيل، والتقاه وناقش معه، وهزمه أبو الهدهيل. {cite:fihrist-ibn-al-nadim p.255}.
 
 ## كتبه
-ينسب إليه ابن النديم كتباً، منها: الاستطاعة، والتوحيد، والرد على النصارى، والرد على المعتزلة، والأبواب في المخلوق {cite:fihrist-ibn-al-nadim p.255}.
+ينسب إليه ابن النديم كتبا منها: "القدرات" ⁦(الاستطاعة)⁩، "التوحيد" ⁦(التوحيد)⁩، "دحض المسيحيين"، "دحض المعتزلة"، و"فصول عن المخلوق". {cite:fihrist-ibn-al-nadim p.255}.

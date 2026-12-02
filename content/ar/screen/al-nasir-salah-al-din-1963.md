@@ -1,12 +1,12 @@
 ---
 id: screen/al-nasir-salah-al-din-1963
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/al-nasir-salah-al-din-1963.md}
 ---
-
-## موجز
-«الناصر صلاح الدين» فيلم درامي تاريخي صدر سنة 1963 من إنتاج مصر، من إخراج [[person/youssef-chahine|يوسف شاهين]]. ومن أبرز ممثليه [[person/ahmad-mazhar|أحمد مظهر]]، و[[person/salah-zulfikar|صلاح ذو الفقار]]، و[[person/nadia-lotfi|نادية لطفي]]، و[[person/leila-fawzi|ليلى فوزي]]، و[[person/omar-el-hariri|عمر الحريري]]. فيلم مصري ليوسف شاهين بطولة أحمد مظهر عن صلاح الدين وتحرير القدس من الصليبيين، ومن أشهر الأفلام العربية عن الحروب الصليبية. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"الناصر صلاح الدين" هو فيلم درامي تاريخي صدر عام 1963، أنتج في مصر، وأخرجه [[person/youssef-chahine|يوسف شاهين]]. من أبرز المؤدين فيها [[person/ahmad-mazhar|أحمد مظهر]], [[person/salah-zulfikar|صلاح ذو الفقار]], [[person/nadia-lotfi|نادية لطفي]], [[person/leila-fawzi|ليلى فوزي]] و [[person/omar-el-hariri|عمر الحريري]]. فيلم مصري من إخراج يوسف شاهين من بطولة أحمد مظهر عن صلاح الدين وتحرير القدس من الصليبيين؛ واحد من أشهر الأفلام العربية عن الحروب الصليبية. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين يوسف بن أيوب الملك الناصر]]، و[[period/crusades-ayyubid-mamluk|الحروب الصليبية والأيوبيون والمماليك]]، و[[place/jerusalem|القدس]].
+يتناول هذا العمل [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين يوسف بن أيوب، الملك الناصر]], [[period/crusades-ayyubid-mamluk|الحملات الصليبية، والأيوبيون والمماليك]]، و [[place/jerusalem|القدس]].

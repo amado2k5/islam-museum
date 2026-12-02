@@ -1,15 +1,15 @@
 ---
 id: person/umm-talq
 lang: ar
-source_lang: ar
-translators: []
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.713" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umm-talq.md}
 ---
 ## موجز
-أم طلق عابدة من أهل [[place/basra|البصرة]] يذكرها ابن الجوزي في [[work/sifat-al-safwa|صفة الصفوة]]. {cite:sifat-al-safwa-tartusi-2012 p.713}
+أم تالك كانت امرأة متدينة من [[place/basra|البصرة]] سجل بواسطة ابن الجوزي في [[work/sifat-al-safwa|صفة الصفوة]]. {cite:sifat-al-safwa-tartusi-2012 p.713}
 
-## عبادتها وأقوالها
-يروي عن شعبة بن دخان أنها كانت تصلي في كل يوم وليلة أربعمائة ركعة وتقرأ من القرآن ما شاء الله، وعن عاصم الجحدري قولها: ما ملكت نفسي ما تشتهي منذ جعل الله لي عليها سلطاناً، وقولها: «النفس ملك إن أتبعتها، ومملوك إن أتعبتها». {cite:sifat-al-safwa-tartusi-2012 p.713} وعن سفيان بن عيينة أنها قالت لابنها طلق: ما أحسن صوتك بالقرآن، فليته لا يكون عليك وبالاً يوم القيامة، فبكى حتى غُشي عليه. {cite:sifat-al-safwa-tartusi-2012 p.713}
+## عبادتها وأمثالها
+يروي من شعيبة بن دخان أنها كانت تصلي أربعمائة ركعة كل يوم وليلا وتتلأت من القرآن كما شاء الله، ومن عاصم الجهداري كلماتها: "لم أعط نفسي ما تشتاق إليه منذ أن منحني الله السلطة عليها"، و"الروح ملكا إذا تبعتها، وعبدة إذا أمتعتها." {cite:sifat-al-safwa-tartusi-2012 p.713} من سفيان بن عينة قالت لابنها تالق: "كم صوتك في القرآن جميل — لا يثقل عليك في يوم القيامة"، فبكى حتى أغمي عليه. {cite:sifat-al-safwa-tartusi-2012 p.713}
 
-## للزوار الصغار
-عابدة من البصرة كانت تصلي كثيراً، وكانت تقول إن النفس تصير ملكاً عليك إن أطعتها في كل ما تريد.
+## للزوار الشباب
+امرأة متدينة من البصرة كانت تصلي كثيرا وكانت تقول إن الذات تصبح سيدك إذا أطاعتها في كل ما تريد.

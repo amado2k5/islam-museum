@@ -2,14 +2,14 @@
 id: work/the-great-arab-conquests
 lang: tr
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art3b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3b", source: "content/ar/work/the-great-arab-conquests.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/work/the-great-arab-conquests.md}
 ---
 ## Özet
 
-*The Great Arab Conquests: How the Spread of Islam Changed the World We Live In*, Hugh Kennedy'nin 2007'de Londra'da Weidenfeld & Nicolson tarafından 421 sayfa olarak, aynı yıl Philadelphia'da Da Capo Press tarafından yayımlanan kitabıdır. {cite:openlibrary-great-arab-conquests-2007}
+*Büyük Arap Fetihleri: İslam'ın Yayılması Yaşadığımız Dünyayı Nasıl Değiştirdi* Hugh Kennedy tarafından yazılmış bir kitaptır; 2007 yılında Londra'da Weidenfeld & Nicholson tarafından 421 sayfa olarak yayımlanmıştır ve aynı yıl Philadelphia'da Da Capo Publishing tarafından yayımlanmıştır. {cite:openlibrary-great-arab-conquests-2007}
 
 ## Yayın ve baskılar
 
-Yayıncı tanıtımına göre Arap fetihleri 632'den sonraki bir asrı biraz aşkın sürede İspanya'dan Orta Asya'ya ulaşmış, Sâsânî İmparatorluğu'nu yıkmış ve Bizans'ı küçültmüştür; kitap, uzun yıllardır genel okura yönelik ilk İngilizce anlatı olarak sunulur. {cite:archive-org-great-arab-conquests-kennedy}
+Yayınevi kitabı, 632'den sonraki bir yüzyıldan fazla bir sürede Arap fetihlerinin İspanya'dan Orta Asya'ya kadar uzandığını, Sasani İmparatorluğu'nu devirdiğini ve Bizans'ı küçülttüğünü belirtir. Kitap, bunu uzun yıllardan sonra sıradan okuyucular için İngilizce olarak anlatılan ilk anlatım olarak tanımlar. {cite:archive-org-great-arab-conquests-kennedy}

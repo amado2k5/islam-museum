@@ -1,14 +1,15 @@
 ---
 id: person/ibn-hilal-al-bakili
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-hilal-al-bakili.md}
 ---
 
-## موجز
-أبو نصر أحمد بن هلال البكيلي بن وصيف، عده ابن النديم من المحدثين. {cite:fihrist-ibn-al-nadim p.431}
+## نظرة عامة
+أبو نصر أحمد بن هلال الباقيلي بن واصف، الذي يعتبره ابن النديم من علماء الحديث. {cite:fihrist-ibn-al-nadim p.431}
 
-## كما يرويه ابن النديم
-يقول ابن النديم إنه هو الذي فتح أمر العزائم في الإسلام، وإن له أفعالاً عجيبة وخواتيم مجربة. {cite:fihrist-ibn-al-nadim p.431}
+## كما يروي ابن النديم
+يقول ابن النديم إنه كان أول من فتح مسألة العزم الروحي ⁦(العزائم)⁩ في الإسلام، وأنه كان لديه أعمال رائعة ونهايات مجربة. {cite:fihrist-ibn-al-nadim p.431}
 
-من كتبه: «الروح المتلاشية»، و«المفاخر في الأعمال»، و«تفسير ما قالته الشياطين لسليمان بن داود وما أخذ عليهم من العهود». {cite:fihrist-ibn-al-nadim p.431}
+كتبه، حسب ابن الندم، تشمل *الروح المتلاشية*، *المفخر في العامل* ⁦(التفاخر بالأفعال)⁩، و*تفسير ما قلاثو الشيطان للسليمان بن داود وما إخذى عليهم من الأحود* ⁦(تفسير على ما قاله الشياطين لسليمان ابن داود والعهود التي أخذت منهم)⁩. {cite:fihrist-ibn-al-nadim p.431}

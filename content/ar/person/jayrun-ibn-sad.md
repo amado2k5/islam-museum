@@ -1,15 +1,17 @@
 ---
 id: person/jayrun-ibn-sad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/jayrun-ibn-sad.md}
 ---
-## موجز
-جيرون بن سعد بن عاد من أخبار ما قبل الإسلام عند المسعودي. {cite:muruj-al-dhahab p.449}
+
+## نظرة عامة
+جيرون بن سعد بن عاد، وفقا لروايات ما قبل الإسلام للمسعودی. {cite:muruj-al-dhahab p.449}
 
 ## في دمشق
-يذكر المسعودي أنه حل بدمشق فمصرها، وجمع إليها عمد الرخام والمرمر وشيد بنيانها، وسماها إرم ذات العماد. {cite:muruj-al-dhahab p.449}
+يروي المسعودي أنه جاء إلى دمشق، وبناها كمدينة، وجمع أعمدة الرخام والمرمر هناك، ورفع مبانيه، وسماها إيرام الأعمدة. {cite:muruj-al-dhahab p.449}
 
-وفي سنة 332هـ كان الموضع سوقاً من أسواقها عند باب المسجد الجامع يعرف بجيرون. وجيرون بنيان عظيم كان قصر هذا الملك، عليه أبواب من نحاس عجيبة. {cite:muruj-al-dhahab p.449}
+في عام 332 ه، كان هذا المكان أحد أسواقه بالقرب من باب المسجد الكبير، المعروف باسم جيرون. كان جيرون مبنى كبيرا يمثل قصر هذا الملك، بأبواب برونزية رائعة. {cite:muruj-al-dhahab p.449}
 
-هذا خبر ينقله المؤلف، ويحتاج إلى مصدر إضافي.
+هذا التقرير مقدم من المؤلف ويتطلب مصدرا إضافيا.

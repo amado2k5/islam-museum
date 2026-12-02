@@ -2,12 +2,12 @@
 id: person/yazid-ibn-yazid
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b65, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/152" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yazid-ibn-yazid.md}
 ---
 ## خلاصہ
-یزید بن یزید سجدہ کرنے والے، حمد کرنے والے اور عبادت میں مضبوط تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 516)⁩ صفحہ 152 پر ان کا ترجمہ لکھا ہے؛ چھپا ہوا نمبر 516 ہے، تسلسل میں 517۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}
+یزید ابن یزید سجدہ کرنے والے تھے، تعریف و شکرگزاری کے لائق اور اپنی مخلصی میں مضبوط تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اس کا ذکر دسویں جلد میں کرتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ نمبر 516، سیریل 517، صفحہ 152 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}
 
-## سجدے کی دعا
-عثمان بن عمرو بن ابی عاصم نقل کرتے ہیں کہ انہوں نے خلیل بصری کو کہتے سنا: میں نے یزید بن یزید کو سجدے میں کہتے سنا: ہمارے نفس گناہوں سے آلودہ ہو گئے، تو ہمیں بخشش سے پاک کر دے۔ سند کے بعض نام اسکین میں واضح نہیں، اس لیے یہاں درج نہیں کیے گئے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}
+## سجدہ میں دعا
+عثمان بن عمرو ابن ابی عاصم روایت کرتے ہیں کہ انہوں نے خلیل البصری کو کہتے سنا کہ انہوں نے یزید ابن یزید کو سجدہ کرتے ہوئے کہتے سنا: ہماری روحیں گناہوں سے آلودہ ہو گئی ہیں، اس لیے ہمیں معافی سے پاک کر دو۔ اس سلسلے میں کچھ نام واضح طور پر مبہم ہیں اور یہاں ذکر نہیں ہوئے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}

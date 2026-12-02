@@ -1,14 +1,15 @@
 ---
 id: person/muzahim-ibn-khaqan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muzahim-ibn-khaqan.md}
 ---
 ## نظرة عامة
-مزاحم بن خاقان بن عرطوج، أو أرطوج، أبو الفوارس، قائد ومن ولاة العباسيين، تركي الأصل بغدادي المنشأ. يذكر الزركلي وفاته سنة 254 هـ الموافقة 868 م ولا يذكر سنة مولده {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
+مظهيم بن خاقان بن أرتج ⁦(أو أرتوج)⁩، أبو الفواريس، كان قائدا وأحد حكام العباسيين، تركي أصله ونشأ في بغداد. يذكر الزركلي أن وفاته كانت عام 254 ه 868 م، ولا سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
 
-## ولايته على مصر
-أرسله المعتز العباسي في جيش كبير من العراق سنة 252 هـ لإخماد ثورة نشبت في الإسكندرية على أمير مصر يزيد بن عبد الله، فقدمها وقمع الثورة. فولاه المعتز إمرة الديار المصرية سنة 253، وتتابعت الفتن في أيامه. وكان شديدا صلبا، وأبطل كثيرا من البدع وعاقب عليها {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
+## حاكم مصر
+أرسله الخليفة العباسي المعتز من العراق بجيش كبير في عام 252ه لقمع تمرد اندلع في الإسكندرية ضد أمير مصر يزيد بن عبد الله؛ وصل وسحق الثورة. ثم أعطاه المعتز قيادة مصر في عام 253، وتبعت الصراعات حلقة تلو الأخرى في أيامه. يصفه الزركلي بأنه صارم وحازم؛ وضع حدا للعديد من الابتكارات وعاقب من مارسها {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
 
-## وفاته
-توفي بمصر وهو في الإمارة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
+## الوفاة
+توفي في مصر وهو لا يزال في منصبه {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.

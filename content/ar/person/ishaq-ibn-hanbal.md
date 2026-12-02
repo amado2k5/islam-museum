@@ -1,11 +1,12 @@
 ---
 id: person/ishaq-ibn-hanbal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/ishaq-ibn-hanbal.md}
 ---
 ## نظرة عامة
-إسحاق بن حنبل بن هلال بن أسد الشيباني، ويترجم له الصفدي بوصفه عم الإمام أحمد. ولد سنة 161 هـ ومات سنة 252 هـ {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.
+إسحاق بن حنبل بن هلال بن أسد الشيباني، الذي يذكر أيضا سيرته الذاتية كعم الإمام أحمد. ولد عام 161 ه وتوفي في 252 ه {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.
 
-## روايته وتلاميذه
-سمع من يزيد بن هارون وطبقته، وروى عنه ابنه حنبل بن إسحاق وغيره {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}. ويقول الصفدي إنه كان ثقة، وإن بينه وبين الإمام أحمد ثلاث سنين، وإنه سمع عامة مشايخ الإمام أحمد، وإن إبراهيم الحربي وعبد الله بن الإمام أحمد رويا عنه {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.
+## سرده وطلابه
+سمع من يزيد بن هارون وزملائه في الصف، وكذلك ابنه حنبل بن إسحاق وآخرين رووا عنه قصصا {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}. قال الصفادي إنه كان موثوقا، وكان هناك فجوة ثلاث سنوات بينه وبين الإمام أحمد، وسمع معظم شيوخ الإمام أحمد، وكذلك إبراهيم الحربي وعبد الله بن الإمام أحمد، يرويون منه {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.

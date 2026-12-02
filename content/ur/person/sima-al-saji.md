@@ -2,10 +2,11 @@
 id: person/sima-al-saji
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sima-al-saji.md}
 ---
-## خلاصہ
-سیماء ساجی، ساجیہ کے سربراہ اور بغداد میں ان کے امیر تھے۔ ابن الاثیر ذکر کرتے ہیں کہ [[person/al-qahir-billah|قاہر باللہ]] ان سے ڈرتے تھے، پھر ان تک یہ خبر پہنچی کہ وہ اسے قتل کرنا چاہتے ہیں، تو انہوں نے ان لوگوں کو ہتھیار دیے اور حجریہ کو خط لکھا۔ پھر وہ اس بات پر متفق ہو گئے کہ ایک رائے پر جمع رہیں گے اور جو مخالفت کرے گا اسے قتل کریں گے۔ {cite:kamil-ibn-al-athir p.209-210}
+## جائزہ
+سیما الساجی، سجیہ کے رہنما اور بغداد میں ان کے کمانڈر۔ ابن الاثیر نے ذکر کیا کہ [[person/al-qahir-billah|القاہر باللہ]] وہ اس سے ڈرتا تھا اور اسے بتایا گیا کہ سیما اسے مارنے کا ارادہ رکھتا ہے۔ اس نے سیجیا کو ہتھیار دیے اور ہارجی کو خط لکھا۔ انہوں نے ایک دوسرے سے اتحاد کی قسم کھائی اور جو بھی ان کی مخالفت کرے اسے قتل کر دیں گے {cite:kamil-ibn-al-athir p.209-210}.
 
-## قاہر کی معزولی
-ساجیہ اور حجریہ بدھ کے دن جمع ہوئے، جو جمادی الاولیٰ کی نو تاریخ اور سن تین سو بائیس ہجری تھا۔ وہ محل کی طرف بڑھے، قاہر کو پکڑا اور ان کی آنکھیں پھوڑ دیں۔ {cite:kamil-ibn-al-athir p.209-210}
+## قاہرہ کی برطرفی
+ساجیہ اور حرجیہ اس کے ساتھ جمعہ کے نویں دن، جمادہ العلا کے نویں دن، سال 322 ہجری کے روز جمع ہوئے۔ وہ محل کی طرف بڑھے، قاہر کو گرفتار کیا اور اسے اندھا کر دیا {cite:kamil-ibn-al-athir p.209-210}.

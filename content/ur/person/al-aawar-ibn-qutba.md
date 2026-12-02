@@ -2,12 +2,13 @@
 id: person/al-aawar-ibn-qutba
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-aawar-ibn-qutba.md}
 ---
-## خلاصہ
-اعور بن قطبہ کا ذکر مسعودی نے "مروج الذہب" میں قادسیہ کی جنگوں میں یوم اغواث کے سیاق میں کیا ہے۔ اس دن سجستان کے شہریار سے ان کا مقابلہ ہوا، اور دونوں نے ایک دوسرے کو قتل کیا۔ {cite:muruj-al-dhahab p.610-613}
+## جائزہ
+العوار ابن قطبہ کا ذکر "مروج الظہب" میں آغوث کے دن کے تناظر میں القادسیہ کی جنگوں میں ملتا ہے۔ اس دن، شہریار السیستان نے ایک ہی جنگ لڑی اور دونوں نے ایک دوسرے کو مار ڈالا۔ {cite:muruj-al-dhahab p.610-613}
 
-## مبارزت کے بعد
-اعور کو شدید زخم لگے، انہیں میدان سے اٹھا کر وقعہ اور حصن العذیب کے درمیان واحد کھجور کے درخت کے نیچے آرام دیا گیا، اور وہاں انہوں نے ایک شعر کہا جو مسعودی ان کی طرف منسوب کرتے ہیں۔ {cite:muruj-al-dhahab p.610-613}
+## باڑ لگانے کے بعد
+العوار شدید زخمی ہوئے، جنگ سے نکلے گئے اور میدان جنگ اور العذیب قلعے کے درمیان واحد کھجور کے درخت کے نیچے آرام کر رہے تھے۔ انہوں نے کہا کہ المسعدی نے ان سے منسوب ایک آیت منسوب کی ہے۔ {cite:muruj-al-dhahab p.610-613}
 
-اضافی ماخذ درکار ہے: ان کا نسب اور ان کی سیرت اس واقعے کے باہر ابھی درج نہیں ہوئی۔
+اس کی نسل اور اس رپورٹ کے باہر زندگی کے لیے ایک اضافی ماخذ درکار ہے؛ یہ ابھی تک ریکارڈ نہیں ہوا۔

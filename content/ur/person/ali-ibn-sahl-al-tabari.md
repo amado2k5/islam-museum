@@ -2,21 +2,22 @@
 id: person/ali-ibn-sahl-al-tabari
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ali-ibn-sahl-al-tabari.md}
 ---
-## خلاصہ
-ابوالحسن علی بن سہل الطبری ہزیار بن قارن کے لیے لکھتے تھے۔ جب وہ معتصم کے ہاتھ پر اسلام لائے تو معتصم نے انہیں قریب کیا، اور دربار میں ان کی فضیلت ظاہر ہوئی۔ {cite:fihrist-ibn-al-nadim p.412}
+## جائزہ
+ابو الحسن علی بن سهل الطبری، جنہوں نے العزیز ابن القرین کو خط لکھا۔ جب وہ المعتصم کے دور میں مسلمان ہوئے تو وہ ان کے قریب ہو گئے اور دربار میں ان کی برتری واضح ہو گئی۔ {cite:fihrist-ibn-al-nadim p.412}
 
-## سیرت
-متوکل نے انہیں اپنے ندیموں میں شامل کیا، اور وہ ادب میں بلند مقام رکھتے تھے۔ {cite:fihrist-ibn-al-nadim p.412}
+## زندگی
+المتوکل نے انہیں اپنے اچھے صحابہ میں شامل کیا، اور وہ ادب میں نمایاں مقام رکھتے تھے۔ {cite:fihrist-ibn-al-nadim p.412}
 
-## مؤلفات
-- «فردوس الحکمہ»: سات انواع پر مشتمل، جس میں تیس مقالات ہیں اور تین سو ساٹھ باب ہیں۔
-- «تحفۃ الملوک»۔
-- «کناش الحضرہ»۔
-- «منافع الاطعمہ والاشربہ والمقاقیر»۔
+## کتابیں
+- "فردوس الحکمہ": سات اقسام، تیس رسالے اور تین سو ساٹھ ابواب پر مشتمل۔
+- "حفاط الملوک"۔
+- "کونش دی ایلڈر۔"
+- "خوراک، مشروبات، اور جوا کے فوائد" ⁦(خوراکوں، مشروبات، اور ادویات کے فوائد کے بارے میں)⁩۔
 
 {cite:fihrist-ibn-al-nadim p.412}
 
 ## محققین کے لیے نوٹس
-- معلومات صرف «الفہرست» سے ہیں؛ اضافی مصدر درکار ہے۔
+- یہ معلومات صرف "المحلی" سے لی گئی ہیں اور اضافی ذرائع کی ضرورت ہے۔

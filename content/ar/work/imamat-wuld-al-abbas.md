@@ -1,13 +1,14 @@
 ---
 id: work/imamat-wuld-al-abbas
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/imamat-wuld-al-abbas.md}
 ---
-## موجز
-كتاب ينسبه [[person/al-masudi|المسعودي]] إلى عمرو بن بحر الجاحظ بعنوان «إمامة ولد العباس». يذكر أن الجاحظ احتج فيه لمذهب الراوندية، وذكر فعل أبي بكر في فدك وقصته مع فاطمة ومطالبتها بإرثها من أبيها، واستشهادها بزوجها وابنيها وأم أيمن. {cite:muruj-al-dhahab p.224}
+## نظرة عامة
+كتاب بعنوان "إمامة الولد العباس" ⁦(إمامة أبناء العباس)⁩، والذي [[person/al-masudi|المسعودي]] ينسب إلى عمرو بن بحر الجاهيز. يقول المسعودي إن الجاهز فيها جادل بعقيدة الرواندية، وذكر فعل أبو بكر بشأن الفاضل، ونزاعته مع فاطمة حول ميراثها من والدها، واستئنافها لزوجها وابنيها وأم أيمن كشهود. {cite:muruj-al-dhahab p.224}
 
-## رأي المسعودي في غرض الكتاب
-يقول المسعودي إن الجاحظ لم يصنف الكتاب استقصاءً لحجج الراوندية، لأن ذلك لم يكن مذهبه، وإنما فعله تماجناً وتطرباً. {cite:muruj-al-dhahab p.224}
+## وجهة نظر المسعودي حول هدف الكتاب
+يقول المسعودي إن الجاهز لم يكتب الكتاب كاستعراض كامل لحجج الرواندية، لأن ذلك لم يكن عقيدته، وأنه فعل ذلك للترفيه وعرض للذكاء. {cite:muruj-al-dhahab p.224}
 
-هذا حكم المسعودي وحده، ولا يتحقق المتحف منه من مصدر آخر.
+هذا حكم المسعودي وحده؛ لم يتحقق المتحف من مصدر آخر.

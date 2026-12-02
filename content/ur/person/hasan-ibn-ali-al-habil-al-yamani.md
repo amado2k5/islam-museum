@@ -2,13 +2,14 @@
 id: person/hasan-ibn-ali-al-habil-al-yamani
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/hasan-ibn-ali-al-habil-al-yamani.md}
 ---
 ## جائزہ
-حسن بن علی بن جابر الہبل یمنی، صنعاء کے شاعر تھے جہاں ان کی پیدائش بھی ہوئی اور وفات بھی۔ زرکلی انہیں زیدی شاعر کہتے ہیں؛ زیدیت اہلِ سنت کی اکثریت سے الگ مکتب ہے۔ وہ ولادت 1048ھ بمطابق 1638ء اور وفات 1079ھ بمطابق 1668ء بتاتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}۔
+حسن بن علی بن جابر الحبیل الیمانی صنعا کے شاعر تھے، جہاں وہ پیدا ہوئے اور وفات پائے۔ الزرقالی انہیں زیدی شاعر قرار دیتے ہیں، کیونکہ زیدی مکتب فکر سنی اکثریت سے مختلف ہے، اور اس کا ذکر ان کی پیدائش 1048 عیسوی، 1638 عیسوی اور وفات 1079 عیسوی، 1668 عیسوی میں ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
 
-## سیرت
-ان کا خاندان قریۂ بنی الہبل سے تھا جو خولان کی ہجروں میں سے ایک ہجرہ ⁦(محفوظ بستی)⁩ ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}۔
+## زندگی
+ان کا خاندان بنی الحبیل گاؤں سے تعلق رکھتا تھا، جو خولان قبیلے کی ایک محفوظ بستی تھی {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
 
-## شاعری
-زرکلی انہیں تند لہجے کا شاعر کہتے ہیں جس کے کلام میں خوبی اور نزاکت ہے، اور بتاتے ہیں کہ ان کے دیوان کا ایک مخطوط نسخہ خود ان کے پاس ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}۔
+## بال
+الزرکلی انہیں ایک پرجوش شاعر کے طور پر بیان کرتے ہیں جو کاغذ کی کوالٹی کو محسوس کرتے ہیں، اور دعویٰ کرتے ہیں کہ ان کے پاس اپنے دیوان کی مخطوطہ کاپی ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.

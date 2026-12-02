@@ -1,12 +1,13 @@
 ---
 id: screen/qiyamat-uthman-2019
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/screen/qiyamat-uthman-2019.md}
 ---
 
 ## موجز
-«المؤسس عثمان» مسلسل درامي تاريخي صدر سنة 2019 من إنتاج تركيا، من إخراج [[person/metin-gunay|متين جوناي]]. ومن أبرز ممثليه [[person/nurettin-sonmez|نور الدين سونمز]]، و[[person/ragip-savas|راغب صواش]]، و[[person/burak-ozcivit|براق أوزجوید]]، و[[person/saruhan-hunel|صاروخان هونيل]]، و[[person/yurdaer-okur|يورداير أوكور]]. مسلسل تركي تابع لأرطغرل يتابع عثمان الأول وتأسيس الدولة العثمانية؛ من أكثر المسلسلات التركية التاريخية مشاهدةً في العالم. {cite:wikidata} {cite:imdb}
+"عثمان المؤسس" هو مسلسل درامي تاريخي صدر عام 2019، من إنتاج تركيا وإخراجه [[person/metin-gunay|بقلم متين جوناي]]. أبرز الممثلين هنا [[person/nurettin-sonmez|من بينهم نور الدين سونميز]], [[person/ragip-savas|راغب سافاش]], [[person/burak-ozcivit|بوراك أوزجويتشوت]]، سورخان هونيل [[person/saruhan-hunel|، و]] يوردير أوكور. [[person/yurdaer-okur|]] سلسلة تركية مرتبطة بأرطغرل بعد عثمان الأول وتأسيس الدولة العثمانية؛ وهي واحدة من أكثر المسلسلات التاريخية التركية مشاهدة في العالم. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/uthman-i-uthmani|عثمان بن أرطغرل]]، و[[place/anatolia|الأناضول]]، و[[polity/ottoman-empire|الدولة العثمانية]].
+يناقش هذا العمل [[person/uthman-i-uthmani|عثمان بن أرطغرل]], [[place/anatolia|الأناضول]]، و [[polity/ottoman-empire|الإمبراطورية العثمانية]].

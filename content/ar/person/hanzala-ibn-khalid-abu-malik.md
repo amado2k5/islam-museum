@@ -1,13 +1,15 @@
 ---
 id: person/hanzala-ibn-khalid-abu-malik
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/hanzala-ibn-khalid-abu-malik.md}
 ---
-## موجز
-حنظلة بن خالد التميمي، يكنى أبا مالك، من أهل قزوين، ذكره البلاذري في «فتوح البلدان» {cite:futuh-buldan-maarif-1407}.
 
-## أمر دستبى
-يروي البلاذري أنه سعى حتى صُيّرت دستبى كلها إلى قزوين، بعد أن كانت مقسومة بين الري وهمذان. وسمعه رجل من أهل بلده يقول: كوّرتها وأنا أبو مالك، فقال له: بل أفسدتها وأنت أبو هالك {cite:futuh-buldan-maarif-1407}.
+## نظرة عامة
+ذكر حنزلة بن خالد التميمي، المعروف بأبو مالك القزوين، الذي ذكره البلذوري في "فتوحات الأراضي". {cite:futuh-buldan-maarif-1407}.
 
-رقم الصفحة غير مثبت في البيانات.
+## مسألة الدستابي
+يروي البلذوري أنه عمل حتى تم تخصيص كل دستابي لقزوين، بعد أن قسمت بين الراي والحماذان. سمعه رجل من مدينته يقول: "لقد جمعتها، وأنا أبو مالك." فأجاب: "على العكس، لقد أفسدتها، وأنت أبو حالك." {cite:futuh-buldan-maarif-1407}.
+
+رقم الصفحة غير مسجل في البيانات.

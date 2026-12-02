@@ -2,18 +2,19 @@
 id: person/amin-al-din-yaqut-al-mawsili
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/amin-al-din-yaqut-al-mawsili.md}
 ---
-## خلاصہ
-امین الدین یاقوت موصلی، کاتب اور ابن الاثیر کے دوست، اور اپنے زمانے کے خطاط۔ {cite:kamil-ibn-al-athir p.426}
+## جائزہ
+امین الدین یعقوب، موصل کے کاتب، ابن الاثیر کے دوست، اور اپنے دور کے خطاط۔ {cite:kamil-ibn-al-athir p.426}
 
-## ابن الاثیر کی تعریف
-ابن الاثیر کہتے ہیں کہ ان کے زمانے میں کوئی ایسا نہ تھا جو ان جیسا لکھ سکے، اور نہ کوئی ابن البواب کے انداز کو ان جیسا ادا کر سکتا تھا۔ {cite:kamil-ibn-al-athir p.426}
+## مجید ابن الاثیر
+ابن الاثیر کہتے ہیں کہ ان کے زمانے میں کسی نے ان کے قریب کچھ نہیں لکھا، اور نہ ہی کسی نے ابن البوب کے طریقہ کار کو اس طرح دہرایا جیسا کہ انہوں نے کیا۔ {cite:kamil-ibn-al-athir p.426}
 
-وہ انہیں ادب اور دیگر علوم میں بہت سی خوبیوں کا حامل، بڑی بھلائی والا اور دنیا میں معروف بتاتے ہیں، اور لوگ ان کی تعریف پر متفق ہیں۔ {cite:kamil-ibn-al-athir p.426}
+وہ انہیں کئی دیگر ادبی اور سائنسی امتیازات رکھنے والے، بے شمار بھلائی اور دنیا بھر میں جانے جانے والے کے حامل قرار دیتے ہیں، اور کہتے ہیں کہ لوگ ان کی تعریف کرنے پر متفق ہیں۔ {cite:kamil-ibn-al-athir p.426}
 
 ## وفات
-انہوں نے سنہ 618 ہجری ⁦(تقریباً 1221ء)⁩ میں وفات پائی۔ {cite:kamil-ibn-al-athir p.426}
+وہ 618 ہجری ⁦(تقریبا 1221 عیسوی)⁩ میں وفات پا گئے۔ {cite:kamil-ibn-al-athir p.426}
 
-## محققین کے لیے نوٹ
-- معلومات صرف ابن الاثیر سے ہیں، جو ان کے دوست تھے؛ مزید ماخذ کی ضرورت ہے۔
+## محققین کے لیے نوٹس
+- معلومات صرف ابن الاثیر سے ملیں، جو ان کے دوست تھے، اور اضافی ذرائع کی ضرورت ہے۔

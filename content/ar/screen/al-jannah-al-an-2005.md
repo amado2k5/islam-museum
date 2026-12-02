@@ -1,12 +1,12 @@
 ---
 id: screen/al-jannah-al-an-2005
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/al-jannah-al-an-2005.md}
 ---
-
-## موجز
-«الجنة الآن» فيلم عن حياة المسلمين المعاصرة صدر سنة 2005 من إنتاج فلسطين وفرنسا وألمانيا وهولندا، من إخراج [[person/hany-abu-assad|هاني أبو أسعد]]. ومن أبرز ممثليه [[person/kais-nashef|قيس ناشف]]، و[[person/ali-suliman|علي سليمان]]، و[[person/lubna-azabal|لبنى أزابال]]، و[[person/hiam-abbass|هيام عباس]]، و[[person/amer-hlehel|عامر حليحل]]. فيلم هاني أبو أسعد عن صديقين فلسطينيين في نابلس يُختاران لعملية داخل إسرائيل؛ مرشح أوسكار عن فلسطين ومثير لجدل أخلاقي واسع. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"الجنة الآن" هو فيلم عن الحياة الإسلامية المعاصرة، صدر عام 2005، أنتج في فلسطين وفرنسا وألمانيا وهولندا، وأخرجه [[person/hany-abu-assad|هاني أبو أسد]]. من أبرز المؤدين فيها [[person/kais-nashef|قيس نشيف]], [[person/ali-suliman|علي سليمان]], [[person/lubna-azabal|لبنا أزابال]], [[person/hiam-abbass|هيام عباس]] و [[person/amer-hlehel|عامر هليل]]. فيلم هاني أبو الأسد عن صديقين فلسطينيين في نابلس تم اختيارهما لعملية داخل إسرائيل؛ مرشح للأوسكار عن فلسطين ومركز نقاش أخلاقي واسع. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-ومن الجوائز والتكريمات المسجلة له: Golden Calf for Best Feature Film، European Film Award for Best Screenwriter. {cite:wikidata}
+من بين الجوائز والتكريمات المسجلة له: العجل الذهبي لأفضل فيلم روائي، وجائزة الفيلم الأوروبي لأفضل كاتب سيناريو. {cite:wikidata}

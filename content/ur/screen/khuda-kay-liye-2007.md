@@ -2,10 +2,11 @@
 id: screen/khuda-kay-liye-2007
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/khuda-kay-liye-2007.md}
 ---
-## خلاصہ
-«خدا کے لیے» ایک فلم ہے جو 2007ء میں پاکستان میں بنی، جسے [[person/shoaib-mansoor|None]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/shaan-shahid|شان شاہد]]، [[person/naseeruddin-shah|نصیر الدین شاہ]]، [[person/fawad-afzal-khan|فواد افضل خان]]، [[person/iman-ali|ایمان علی]] اور [[person/hameed-sheikh|حمید شیخ]] شامل ہیں۔ شعیب منصور کی پاکستانی فلم جو دو موسیقار بھائیوں کے بارے میں ہے جو گیارہ ستمبر کے بعد انتہا پسندی اور اعتدال کے درمیان جدا ہو جاتے ہیں؛ دین، موسیقی اور جبری شادی پر پاکستان میں بڑا ہنگامہ کھڑا کیا۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"خدا کی لی" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 2007 میں ریلیز ہوئی، پاکستان میں تیار اور ہدایت کاری کی گئی [[person/shoaib-mansoor|کچھ نہیں]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/shaan-shahid|شان شاہد]], [[person/naseeruddin-shah|ناصرالدین شاہ]], [[person/fawad-afzal-khan|فؤاد افضل خان]], [[person/iman-ali|ایمان علی]] و [[person/hameed-sheikh|حمید شیخ]]. پاکستانی فلم 'شعیب منصور' جو دو موسیقار بھائیوں کے بارے میں ہے جو 11 ستمبر کے واقعات کے بعد انتہا پسندی اور اعتدال پسندی کے درمیان تقسیم ہو گئے، نے پاکستان میں مذہب، موسیقی اور جبری شادی کے حوالے سے شدید ہنگامہ برپا کر دیا۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+یہ کام معائنہ کے کمرے کے انڈیکس میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہوتا ہے۔

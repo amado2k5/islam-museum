@@ -2,10 +2,11 @@
 id: person/dhakhirat-al-din-ibn-al-qaim
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/dhakhirat-al-din-ibn-al-qaim.md}
 ---
 ## خلاصہ
-ذخیرة الدين، خلیفہ قائم بامر اللہ کا بیٹا؛ شعبان 440ھ میں خلیفہ کے حکم سے ختنہ ہوا اور منبروں پر ولی عہد کہا گیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.479}
+ذیکر الدین، اس خلیفہ کے بیٹے تھے جنہوں نے عمراللہ کی قیادت کی؛ شعبان 440 ہجری میں، انہیں خلیفہ کے حکم سے ختنہ کیا گیا اور منبر میں ظہیر کے نام سے ذکر کیا گیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.479}
 
 ## وفات
-ذوالقعدہ 447ھ میں فوت ہوا، اچھی نشو و نوا پائی، رزیت عظیم ہوئی: رئیس الرؤساء دار السلام کے ایوان میں تعزیت بیٹھا، لوگوں کو کپڑے پھاڑنے اور عمامے بگاڑنے کا حکم، ایوان پر سرادقا اور اس کے پیچھے تابوت — خلیفہ نمود ہوا اور نماز جنازہ پڑھی، پیچھے سے لوگ، چار تکبیریں — اور دار الخلافہ میں عزا کے دنوں میں ڈھول بجنا بند ہوا۔ {cite:muntazam-ibn-al-jawzi j.8 p.479}
+وہ 447 ہجری میں ذو القاعہ میں وفات پا گئے، اور وہ شائستہ تھے، اور آفت بہت بڑی تھی: راس العیسیٰ دارالسلام کے ونگ کے راہداری میں تعزیت کے لیے بیٹھے تھے، لوگوں کو حکم دیا کہ وہ اپنے کپڑے پھاڑیں اور پگڑیاں اتاریں، اور راہداری کے پار ایک ونگ قائم کی جس کے پیچھے تابوت تھا—خلیفہ باہر جا کر ان پر کے پیچھے موجود لوگوں کے ساتھ ان پر نماز پڑھا، چار تکبیر تہہ کیے—اور سوگ کے دنوں میں خلافت کے محل میں ڈھول کو خاموش کر دیا گیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.479}

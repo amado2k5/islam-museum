@@ -2,10 +2,11 @@
 id: person/ahmad-ibn-al-aydarus
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ahmad-ibn-al-aydarus.md}
 ---
-## خلاصہ
-قطب، عارف باللہ، احمد بن الشیخ حسین بن الشیخ عبد اللہ العیدروس؛ النور میں کہا گیا: طریقہ کے شیوخ میں سے سادات اور حقیقت کے انوار سے مکاشف ہونے والوں میں سے تھا — خُلق و خلق کی تکمیل، معرفت کی کشادگی، نیت کی صحت اور معاملے کی سچائی اس کے لیے جمع ہوئی؛ بہت مناقب اور مشہور احوال۔ {cite:shadharat-dhahab p. 352}
+## جائزہ
+احمد بن شیخ حسین بن شیخ عبداللہ العیدر کو اللہ کا قطب اور عالم قرار دیا گیا؛ نور نے انہیں اس راستے کے ماہرین میں شامل کیا جو سچائی کے نور بنے، اخلاقی اور جسمانی کمال، وسیع علم، نیک نیتوں، اور تعلقات میں ایمانداری کے ساتھ ساتھ کئی فضائل اور مشہور مثالیں حاصل کی۔ {cite:shadharat-dhahab p. 352}
 
 ## وفات
-7 جمادی الاولیٰ کو تریم میں فوت ہوا، اور میرے والد نے اس کا عظیم مرثیہ کہا جس کا مطلع ہے: "تقدیر نے اسے صرف کیا اور آگے بڑھی — صافی کے بعد کدورت آتی ہے"۔ {cite:shadharat-dhahab p. 352}
+وہ 7 جمادہ اول کو تریم میں وفات پا گئے؛ راوی کہتا ہے کہ ان کے والد نے ان کا سوگ منایا ایک عظیم نظم میں جو یوں شروع ہوتی ہے: "جبر تقدیر ہے، اور اپنے راستے پر چلتے رہو؛ صاف پانی کے بعد گدلا پانی آتا ہے۔" {cite:shadharat-dhahab p. 352}

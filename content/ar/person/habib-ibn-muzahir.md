@@ -1,14 +1,15 @@
 ---
 id: person/habib-ibn-muzahir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/habib-ibn-muzahir.md}
 ---
 ## نظرة عامة
-حبيب بن مظهر، أو مظاهر، أو مطهر، بن رئاب بن الأشتر بن حجوان الأسدي الكندي ثم الفقعسي، تابعي من القواد الشجعان. ويذكر الزركلي وفاته سنة 61 هـ الموافقة 680 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
+حبيب بن مظهر، ويكتب أيضا مزهر أو مطهر، ابن ريعب بن الأشتر بن حجوان الأسدي الكندي ثم الفقاسي، كان من التابيين وأحد القادة الشجعان. يذكر الزركلي أن وفاته كانت عام 61 ه 680 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
 
-## سيرته
-نزل الكوفة، وصحب [[person/ali-ibn-abi-talib|علي بن أبي طالب]] في حروبه كلها {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}. وكان يوم كربلاء على ميسرة [[person/husayn-ibn-ali|الحسين]] وعمره خمس وسبعون سنة {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
+## الحياة
+استقر في الكوفة ورافق [[person/ali-ibn-abi-talib|علي بن أبي طالب]] في كل حروبه {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}. في يوم كربلاء قاد الجناح الأيسر ل [[person/husayn-ibn-ali|الحسين]]، في سن الخامسة والسبعين {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
 
 ## يوم كربلاء
-عده الزركلي واحدا من سبعين رجلا استبسلوا في ذلك اليوم؛ وذكر أن الإمام عرض عليهم فأبوا، وقالوا إنه لا عذر لهم عند رسول الله إن قتل الحسين وفيهم عين تطرف، حتى قتلوا حوله {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
+يعده الزرقلي من بين سبعين رجلا قاتلوا حتى آخر القتال في ذلك اليوم؛ ويذكر أن الإمام قدم لهم عرضا عليهم ورفضوا، قائلين إنه لن يكون لديهم عذر أمام رسول الله إذا قتل الحسين بينما لا يزال أحدهم يرمش، وقتلوا حوله {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.

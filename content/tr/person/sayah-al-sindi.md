@@ -2,13 +2,13 @@
 id: person/sayah-al-sindi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sayah-al-sindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sayah-al-sindi.md}
 ---
-## Özet
-Siyat al-Sindi, Sindh'den bir liderdi ve hikayesi, [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]]'ın halifeliği sırasında Ahwaz'ın fethi bağlamında anıldı. {cite:umayyad-birth-to-fall-2006 p. 111}
+## Genel Bakış
+Sindh'li lider Sayah al-Sindi. Raporu, halifelik sırasında Ahwaz'ın fethi bağlamında yer alıyor [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]] {cite:umayyad-birth-to-fall-2006 p. 111}.
 
-## İslamı ve Ulusu
-Ebu [[person/abu-musa-al-ashari|Musa el-Eş'ari'den]], kendisini ve halkını Arap olmayanlarla birlikte savaşmaları şartıyla İslam'a dönüştürmesini istedi ve onlara izin verileceğini ve istedikleri yerde yaşayacaklarını şart koştu. Ebu Musa Ömer'e yazdı, o da kabul etti. {cite:umayyad-birth-to-fall-2006 p. 111}
+## Onun dönüşümü ve halkı
+Sor [[person/abu-musa-al-ashari|Abu Musa Al-Asharari]] O ve halkı, İslam'ı benimsediler; ancak Arap olmayanlarla birlikte savaşacaklar ve istedikleri yerde onlara maaş ve konut ayıracaklardı. Abu Musa Umar'a yazdı ve Umar da kabul etti {cite:umayyad-birth-to-fall-2006 p. 111}.
 
-Fetihten sonra Basra'ya yerleştiler ve [[group/banu-tamim|hazine ve para değişiminde çalışan Banu]] Tamim ile ittifak kurdular. {cite:umayyad-birth-to-fall-2006 p. 111}
+Fetihten sonra Basra'ya yerleştiler ve müttefik oldular [[group/banu-tamim|Bani Tamim]], birçoğu hazinede ve para değişiminde çalışıyordu {cite:umayyad-birth-to-fall-2006 p. 111}.

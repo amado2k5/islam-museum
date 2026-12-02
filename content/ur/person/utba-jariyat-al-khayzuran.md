@@ -2,10 +2,11 @@
 id: person/utba-jariyat-al-khayzuran
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/utba-jariyat-al-khayzuran.md}
 ---
-## خلاصہ
-عتبہ خیزران کی لونڈی تھیں۔ مسعودی بیان کرتے ہیں کہ ابوالعتاہیہ نے ان کے بارے میں اتنی زیادہ عشقیہ شاعری کی کہ ان کی مالکن سے شکایت ہوئی، تو مہدی نے انہیں کوڑے مروائے۔ {cite:muruj-al-dhahab p.305-306}
+## جائزہ
+عتبہ، عبد الخیزوران۔ المسعودی روایت کرتے ہیں کہ ابو العطاہیہ نے ان کے بارے میں کئی محبت بھرے اشعار لکھے، یہاں تک کہ انہوں نے ان کی معشوقہ سے شکایت کی، اور المہدی نے انہیں کوڑے مارے {cite:muruj-al-dhahab p.305-306}.
 
-## واقعہ
-جب عتبہ نے انہیں کوڑے کھاتے دیکھا تو ان کے آنسو بہہ نکلے۔ جب مہدی نے انہیں ابوالعتاہیہ کے حوالے کرنا چاہا تو عتبہ نے کہا کہ وہ اس بات پر راضی نہیں کہ انہیں ایک ایسے شخص کے حوالے کیا جائے جو گھڑے بیچنے والا ہو اور شاعری سے کمائی کرتا ہو۔ انہوں نے کہا کہ اگر وہ عتبہ کا عاشق ہوتا تو اسے اپنی آنکھ اور چاندی کے سوا کچھ اور یاد نہ آتا۔ {cite:muruj-al-dhahab p.305-306}
+## رپورٹ
+جب اس نے اسے کوڑے مارے جاتے دیکھا، تو اس کے گالوں پر آنسو بہنے لگے۔ جب مہدی اسے حوالے کرنے والا تھا، اس نے کہا کہ وہ صرف شاعری سے روزی کمانے کے لیے ایک ٹریکٹر بیچنے والے کو ملازمت دے کر مطمئن نہیں ہوگی۔ اس نے کہا کہ اگر وہ اوتبا سے محبت کرتا ہے تو وہ سونے اور چاندی سے دور مصروف رہے گا {cite:muruj-al-dhahab p.305-306}.

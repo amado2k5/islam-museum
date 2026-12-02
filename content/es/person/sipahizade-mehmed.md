@@ -2,11 +2,11 @@
 id: person/sipahizade-mehmed
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/sipahizade-mehmed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/sipahizade-mehmed.md}
 ---
 ## Visión general
-Muhammad ibn Ali, conocido como Sipahizade al-Brusawi, fue un hombre erudito de Bursa, en Turquía. La entrada en al-A'lam fecha su muerte en el año 997 de la Hégira (1589 d. C.) y no indica el año de su nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 292}.
+Muhammad ibn Ali, conocido como Sepahizadeh Al-Brusui, fue un destacado erudito de la comunidad Brusa en Turquía. Su fecha de muerte figura en la revista Tokoh como 997 H, equivalente a 1589 d.C., y su año de nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 292} No mencionado.
 
-## Sus libros
-Al-Zirikli nombra Awdah al-masalik ila marifat al-buldan wa-l-mamalik, en manuscrito, en el que ordenó el Taqwim al-buldan de Abu al-Fida letra por letra y agregó lo que recopiló de otras obras, y Unmudhaj al-funun, en manuscrito {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 292}.
+## Libros
+Al-Zarkali menciona 'El camino más claro hacia Ma'rifat al-Buldan wa al-Mamalik', un manuscrito en el que organizó alfabéticamente el libro Taqwim al-Buldan de Abu al-Fida, añadiéndolo a su colección de obras, y el manuscrito 'Modelo de las Artes' {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 292}.

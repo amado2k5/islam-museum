@@ -1,14 +1,14 @@
 ---
 id: person/yasir-rakhila
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yasir-rakhila.md}
 ---
-## موجز
-ياسر خادم الرشيد، ندبه الخليفة لأخذ رأس جعفر بن يحيى. {cite:muruj-al-dhahab p. 364-366}
+## نظرة عامة
+ياسر، خادم الراشد، الذي عينه الخليفة ليأخذ رأس جعفر بن يحيى {cite:muruj-al-dhahab p. 364-366}.
 
-## الخبر
-يروي المسعودي أن جعفراً قال له أن يرجع إلى الرشيد ويعلمه بأنه نفذ ما أمر، فإن ندم فستكون حياته على يديه جارية. فأسره ياسر إلى مضرب الرشيد، فلما سمعه يقول «ائتني به وإلا قتلتك قبله» عصب عيني جعفر وضرب عنقه. {cite:muruj-al-dhahab p. 364-366}
+## التقرير
+يروي المسعودي أن جعفر أخبره أن يعود إلى الرشيد ويخبره أنه نفذ ما أمره به. لو ندم، ستكون حياته على يد عبدة. أخذه ياسر أسره إلى خيمة الرشيد. عندما سمعه يقول: "أحضروه إلي أو سأقتلك قبله"، قام بعصابة عينيه وضرب عنقه {cite:muruj-al-dhahab p. 364-366}.
 
-ثم أمر الرشيد بضرب عنق ياسر نفسه، وقال إنه لا يقدر أن ينظر إلى قاتل جعفر. {cite:muruj-al-dhahab p. 364-366}
-
+ثم أمر الرشيد بضرب رقبة ياسر وقال إنه لا يستطيع تحمل النظر إلى قاتل جعفر {cite:muruj-al-dhahab p. 364-366}.

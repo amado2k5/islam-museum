@@ -1,12 +1,12 @@
 ---
 id: screen/qamar-bani-hashim-2008
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/qamar-bani-hashim-2008.md}
 ---
-
-## موجز
-«قمر بني هاشم» مسلسل درامي تاريخي صدر سنة 2008 من إنتاج سوريا، من إخراج [[person/q12239794|محمد الشيخ نجيب]]. مسلسل سوري لمحمد عزيزية عن بني هاشم من عبد المطلب إلى بعثة النبي؛ يجيب على سؤال تصوير النبي بإظهار أثره لا شخصه، ويصوّر قصة مكة قبيل البعثة. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"قمر بني هاشم" هو مسلسل درامي تاريخي صدر عام 2008، أنتج في سوريا وأخرجه [[person/q12239794|محمد الشيخ نجيب]]. سلسلة سورية من تأليف محمد عزيزية عن بني هاشم، من عبد المتطالب حتى مهمة النبي؛ تجيب على سؤال تمثيل النبي من خلال إظهار تأثيره بدلا من شخصيته، وتروي قصة مكة عشية البعثة. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/muhammad|محمد]]، و[[place/mecca|مكة المكرمة]]، و[[period/pre-islamic-arabia|شبه الجزيرة العربية قبل الإسلام]]. ولا يُظهر النبي شخصيًا.
+يتناول هذا العمل [[person/muhammad|محمد]], [[place/mecca|من مكة]] و [[period/pre-islamic-arabia|من العربية قبل الإسلام]]. لا يظهر النبي نفسه.

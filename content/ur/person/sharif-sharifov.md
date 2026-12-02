@@ -2,18 +2,19 @@
 id: person/sharif-sharifov
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sharif-sharifov.md}
 ---
 
 # شریف شریفوف
 
 ## خلاصہ
 
-شریف نائدہاجاووچ شریفوف ⁦(پیدائش 11 نومبر 1988، گونوخ، داغستان)⁩ روسی آذربائیجانی سابق فری اسٹائل پہلوان ہیں۔{cite:wikipedia-sharif-sharifov-en}
+شریف نائدھاوویچ شریفوف ⁦(پیدائش 11 نومبر 1988، گونوخ، چاروڈنسکی ریجن، داغستان)⁩ ایک سابق روسی-آذربائیجانی فری اسٹائل ریسلر ہیں۔{cite:wikipedia-sharif-sharifov-en}
 
-## کیرئیر
+## کیریئر
 
-وہ 2011 کے عالمی چیمپئن اور 2019 کے یورپی چیمپئن ہیں۔{cite:wikipedia-sharif-sharifov-en} لندن اولمپکس 2012 میں انھوں نے 84 کلو میں پورٹو ریکو کے خائمے ایسپینال کو شکست دے کر طلائی تمغہ جیتا، اور ریو 2016 میں 86 کلو میں کانسی کا تمغہ حاصل کیا۔{cite:wikipedia-sharif-sharifov-en}{cite:wikipedia-sharif-sharifov-ar} انھوں نے 2017 کے باکو اسلامی یکجہتی کھیلوں میں بھی کانسی کا تمغہ جیتا۔{cite:wikipedia-sharif-sharifov-en} عربی مضمون کے مطابق ان کا تعلق آوار نسل سے ہے اور ان کی رہائش مخچ قلعہ، روس میں ہے۔{cite:wikipedia-sharif-sharifov-ar}
+انہوں نے 2011 میں استنبول میں ورلڈ چیمپئن شپ اور 2019 میں یورپی ٹائٹل جیتا، اپنا پہلا ورلڈ چیمپئن شپ ٹائٹل مکمل کیا، اور اپنے کیریئر کے آغاز میں یورپی چیمپئن شپ میں کانسی کا تمغہ بھی جیتا۔{cite:wikipedia-sharif-sharifov-en} لندن 2012 اولمپکس میں، انہوں نے 84 کلوگرام کی دوڑ میں گولڈ میڈل جیتا، جہاں انہوں نے پورٹو ریکو کے جیمی ایسپینال کو شکست دی۔{cite:wikipedia-sharif-sharifov-en} ریو 2016 میں، انہوں نے 86 کلوگرام کیٹیگری میں کانسی کا تمغہ جیتا، بی شنگفینگ اور زبگنیف پارانووسکی کو شکست دی، عبدالرشید سادولیف سے ہار گئے، اور کوالیفائرز میں پیڈرو سیبالوس کو شکست دی۔{cite:wikipedia-sharif-sharifov-en} انہوں نے 2017 کے اسلامی یکجہتی کھیلوں میں باکو میں کانسی کا تمغہ بھی جیتا۔{cite:wikipedia-sharif-sharifov-en} عربی مضمون میں ان کی اصل آوار اور روس کے شہر ماخاچکالا میں رہائش کا ذکر ہے۔{cite:wikipedia-sharif-sharifov-ar}
 
 ## حوالہ جات
 

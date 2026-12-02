@@ -1,17 +1,18 @@
 ---
 id: person/khayr-al-din-al-ramli
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/khayr-al-din-al-ramli.md}
 ---
 ## نظرة عامة
-خير الدين بن أحمد بن علي، الأيوبي، العليمي، الفاروقي، فقيه باحث، له نظم، من أهل الرملة بفلسطين. تؤرخ ترجمته ولادته بسنة 993 هـ الموافقة 1585م ووفاته بسنة 1081 هـ الموافقة 1671م {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 327}.
+خير الدين بن أحمد بن علي، الأيوبي، العليمي، الفاروقي، كان فقها وباحثا أيضا ألف أبيات عن رملة في فلسطين. تؤرخ المدخل ميلاده إلى عام 993 ه، أي عام 1585 م، ووفاته إلى عام 1081 ه، أي ما يعادل عام 1671 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 327}.
 
-## سيرته
-ولد في الرملة ومات فيها. رحل إلى مصر سنة 1007 هـ فمكث في الأزهر ست سنين، ثم عاد إلى بلده فأفتى ودرس إلى أن توفي {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 327}.
+## الحياة
+ولد في الرمل وتوفي هناك. في عام 1007 ه سافر إلى مصر وأقام ست سنوات في الأزهر، ثم عاد إلى بلدته، حيث قدم آراء قانونية ودرس حتى وفاته {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 327}.
 
-## مؤلفاته
-ذكر الزركلي أن أشهر كتبه الفتاوى الخيرية، مطبوعة في مجلدين؛ ومظهر الحقائق، مخطوط، حاشية على البحر الرائق في فقه الحنفية؛ وديوان شعر، مخطوط؛ وغير ذلك {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 327}.
+## الأعمال
+يذكر الزركلي كأشهر كتبه الفتاوى الخيرية، المطبوعة في مجلدين؛ ثم مظهر الحقيق، بمخطوطة، وشرح على بحر الرائق في الفقه الحنفي؛ مجموعة شعرية مخطوطة؛ وأعمال أخرى {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 327}.
 
-## وفاته
-توفي في الرملة سنة 1081 هـ الموافقة 1671م {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 327}.
+## الوفاة
+توفي في الرملة عام 1081 ه، أي ما يعادل عام 1671 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 327}.

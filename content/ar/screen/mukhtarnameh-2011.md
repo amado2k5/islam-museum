@@ -1,12 +1,12 @@
 ---
 id: screen/mukhtarnameh-2011
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/mukhtarnameh-2011.md}
 ---
-
-## موجز
-«مختارنامه» مسلسل درامي تاريخي صدر سنة 2011 من إنتاج إيران، من إخراج [[person/davood-mir-bagheri|داود ميرباقري]]. ومن أبرز ممثليه [[person/fariborz-arabnia|فريبرز عربنيا]]، و[[person/mehdi-fakhimzadeh|None]]، و[[person/farhad-aslani|فرهاد أصلاني]]، و[[person/nasrin-moghanloo|None]]، و[[person/davoud-rashidi|داوود رشيدي]]. مسلسل إيراني لداوود مير باقري عن المختار بن أبي عبيد الثقفي وثورته في الكوفة للثأر لقتلى كربلاء؛ يصوّر أئمة أهل البيت بالوجوه وفق التقليد الشيعي. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"مختارنامه" هو مسلسل درامي تاريخي صدر عام 2011، أنتج في إيران وأخرجه [[person/davood-mir-bagheri|داوود ميرباقري]]. من أبرز المؤدين فيها [[person/fariborz-arabnia|فاريبورز أرابنيا]], [[person/mehdi-fakhimzadeh|لا شيء]], [[person/farhad-aslani|فرهاد أصلاني]], [[person/nasrin-moghanloo|لا شيء]] و [[person/davoud-rashidi|داوود رشيدي]]. سلسلة إيرانية لداود ميرباقري عن المختار بن أبي عبيد الثقافي وانتفاضته في الكوفة للانتقام لقتلى كربلاء؛ تصور أئمة أهل البيت بوجوه، تماشيا مع التقاليد الشيعية. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/al-mukhtar-ibn-abi-ubayd|المختار بن أبي عبيد]]، و[[event/battle-of-karbala|وقعة كربلاء]]، و[[place/kufa|الكوفة]]، و[[period/umayyad|العصر الأموي]]. ولا يُظهر النبي شخصيًا.
+يتناول هذا العمل [[person/al-mukhtar-ibn-abi-ubayd|المختار بن أبي عبيد]], [[event/battle-of-karbala|معركة كربلاء]], [[place/kufa|الكوفة]]، و [[period/umayyad|العصر الأموي]]. لا يظهر النبي شخصيا.

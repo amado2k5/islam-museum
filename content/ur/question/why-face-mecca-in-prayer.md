@@ -2,15 +2,17 @@
 id: question/why-face-mecca-in-prayer
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/question/why-face-mecca-in-prayer.md}
 ---
+
 ## مختصر جواب
-مسلمان نماز میں مکہ میں کعبہ کی طرف رخ کرتے ہیں؛ اور نماز کا پہلا قبلہ بیت المقدس تھا، پھر وہ کعبہ کی طرف بدل دیا گیا۔
+مسلمان نماز کے دوران مکہ میں کعبہ کا سامنا کرتے ہیں۔ نماز کی پہلی سمت یروشلم کی طرف تھی، اس کے بعد وہ کعبہ کی طرف مڑتی تھی۔
 
 ## تفصیلی جواب
-مسلمان نماز میں مسجد حرام میں کعبہ کی طرف رخ کرتے ہیں، اس رخ کو قبلہ کہا جاتا ہے، اور یہ [[place/mecca|مکہ]] میں معروف ہے۔
-تراث میں ہے کہ پہلا قبلہ قدس کی طرف تھا، پھر وہ کعبہ کی طرف بدل دیا گیا، جیسا کہ [[place/jerusalem|قدس]] کا اندراج بیان کرتا ہے۔
-قبلہ کے احکام کی تفصیل، اور اس کی سمت کیسے متعین کی جاتی ہے، [[practice/salah|نماز]] کے اندراج میں ہے۔
+مسلمان نماز کے دوران مکہ کی مسجد الحرام میں کعبہ کا سامنا کرتے ہیں۔ اس سمت کو قبلہ کہا جاتا ہے، اور یہ [[place/mecca|مکہ]].
+روایت کے مطابق پہلا قبلہ یروشلم کی طرف تھا، پھر اسے کعبہ میں تبدیل کر دیا گیا تاکہ وہ داخلی راستہ بن سکے [[place/jerusalem|یروشلم]] یہ چلتا ہے۔
+نماز میں قبلہ سے متعلق قواعد اور اسے کیسے معلوم کیا جائے تعارف میں بیان کیے گئے ہیں [[practice/salah|دعا]].
 
-## جو یہاں نہیں بیان ہوا
-تفصیلات اور اختلافات ان کے متعلقہ اندراجات میں شامل کیے جائیں گے۔
+## یہاں کیا بات نہیں کی گئی
+تفصیلات اور تضادات متعلقہ اندراجات میں شامل کیے جاتے ہیں۔

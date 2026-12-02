@@ -2,13 +2,14 @@
 id: person/hanzala-ibn-khalid-abu-malik
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/hanzala-ibn-khalid-abu-malik.md}
 ---
 
-## خلاصہ
-حنظلہ بن خالد تمیمی، کنیت ابو مالک، قزوین کے رہنے والے۔ بلاذری نے انہیں «فتوح البلدان» میں ذکر کیا {cite:futuh-buldan-maarif-1407}۔
+## جائزہ
+حنزلہ بن خالد التمیمی، جنہیں ابو مالک القزوین کے نام سے جانا جاتا ہے، کا ذکر البلدھوری نے "فتوحات العرادیس" میں کیا۔ {cite:futuh-buldan-maarif-1407}.
 
-## دستبیٰ کا معاملہ
-بلاذری روایت کرتے ہیں کہ انہوں نے کوشش کی یہاں تک کہ پورا دستبیٰ قزوین کے حصے میں دے دیا گیا، جبکہ پہلے یہ ری اور ہمدان کے درمیان بٹا ہوا تھا۔ ان کے ہم وطن ایک شخص نے سنا کہ وہ کہہ رہے ہیں: میں نے اسے جمع کر دیا اور میں ابو مالک ہوں۔ اس پر اس نے کہا: نہیں، تم نے اسے بگاڑ دیا اور تم ابو ہالک ہو {cite:futuh-buldan-maarif-1407}۔
+## دستابی کا مسئلہ
+البلدری روایت کرتے ہیں کہ انہوں نے اس وقت تک کام کیا جب تک کہ تمام دستابی قزوین کو نہ دی گئی، پھر اسے رائے اور ہمدان میں تقسیم کر دیا گیا۔ اس کے شہر کے ایک شخص نے انہیں کہتے سنا: "میں نے اسے جمع کر لیا ہے، اور میں ابو مالک ہوں۔" انہوں نے جواب دیا: "اس کے برعکس، تم نے اسے برباد کر دیا ہے، اور تم اپنی حالت کے والد ہو۔" {cite:futuh-buldan-maarif-1407}.
 
-ماخذ میں صفحہ نمبر درج نہیں۔
+صفحہ نمبر ڈیٹا میں درج نہیں ہوتا۔

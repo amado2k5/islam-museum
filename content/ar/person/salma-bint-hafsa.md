@@ -1,14 +1,15 @@
 ---
 id: person/salma-bint-hafsa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/salma-bint-hafsa.md}
 ---
-## موجز
-سلمى بنت حفصة أرملة [[person/al-muthanna-ibn-haritha|المثنى بن حارثة]] الشيباني، تزوجها سعد بن أبي وقاص بعده. {cite:muruj-al-dhahab p.610-612}
+## نظرة عامة
+سلمى بنت حفساء، أرملة [[person/al-muthanna-ibn-haritha|المثنى بن حارثة الشيباني]]. تزوجها سعد بن أبي وقاص بعده {cite:muruj-al-dhahab p.610-612}.
 
-## أبو محجن
-أطلقت [[person/abu-mihjan-al-thaqafi|أبا محجن الثقفي]] من محبسه ليلة القادسية، على عهده أن يعيد رجله إلى القيد. وأعارته البلقاء. ثم أخبرت سعداً خبرها فأطلقه. {cite:muruj-al-dhahab p.610-612}
+## أبو مهجان
+في ليلة القادسية أطلقت سراحها [[person/abu-mihjan-al-thaqafi|أبو مهجان الثكافي]] من سجنه، بشرط أن يعيد ساقه إلى القيد. أعارته البلقا. ثم روت لسعد قصتها، فأطلق سراحه {cite:muruj-al-dhahab p.610-612}.
 
-## الخلاف مع سعد
-جرى بينها وبين سعد كلام أغضبه، لأنها ذكرت المثنى. فأقامت مغاضبة له حتى صالحته صبيحة ليلة الهرير. {cite:muruj-al-dhahab p.610-612}
+## خلافها مع سعد
+نشأ خلاف بينها وبين سعد، أغضبه لأنها ذكرت المتنة. ظلت غاضبة منه حتى تصالحت معه صباح اليوم التالي لليلة الحرير {cite:muruj-al-dhahab p.610-612}.

@@ -1,11 +1,12 @@
 ---
 id: person/ahmad-ibn-sawada
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ahmad-ibn-sawada.md}
 ---
-## موجز
-أحمد بن سوادة أبو العباس يعرف بخشيش، كوفي الأصل نزل بغداد وحدث بها عن عبيدة بن حميد وزيد بن الحباب وغيرهما، وروى عنه وكيع القاضي وقاسم المطرز؛ قال الدارقطني: يعتبر بحديثه ولا يحتج به، وقال الخطيب: ما رأيت أحاديثه المستقيمة. {cite:muntazam-ibn-al-jawzi p. 102}
+## نظرة عامة
+أحمد بن الصوادة، أبو العباس، المعروف بخاشيش — من الكوفة أصلا، استقر في بغداد وله صلة من عبيدة بن حميد، زيد بن الحباب وآخرين؛ الوكي القاضي والقاسم المطرز نقلاه منه. الدراقوث: حديثه منظر إليه لكنه ليس دليلا؛ الخطيب: "لم أر شيئا سليما في حديثه." {cite:muntazam-ibn-al-jawzi p. 102}
 
-## نوبته
-وأنشد لنفسه منها: كن بذكر الله مشتغلاً عن جميع الناس معتزلاً؛ فقال له الحماز: أنت على السمع والطاعة أصلحك الله، إن المتوكل بعث إليك بعشرة آلاف درهم فخذها فما لك؟ فأحصر الفتح وسكت وأسر من الفرح؛ وتوفي سنة ثمان وخمسين ومائتين. {cite:muntazam-ibn-al-jawzi p. 102}
+## دوره
+ردد لنفسه: "انشغل بذكر الله، منسحب عن الجميع"؛ وقال له الحماز: "أنت ملزم بالسماع والطاعة، ليصلحك الله — لقد أرسل لك المتوكل عشرة آلاف درهم؛ خذها — ما الذي يؤلم؟" وضيقته الفرح وظل صامتا، مسرورا داخليا. توفي عام 258. {cite:muntazam-ibn-al-jawzi p. 102}
