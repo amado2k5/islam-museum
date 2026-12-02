@@ -2,11 +2,12 @@
 id: person/abdallah-ibn-buraydah
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abdallah-ibn-buraydah.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
-## Visión general
-Sucesor y juez entre los transmisores. Era de Kufa, residía en Basora y ostentaba el cargo de juez de Marw. Transmitió de su padre, Ibn Abbas, Ibn Umar y Abu Hurayra, y Ibn Ma'in, al-Ijli y Abu Hatim lo consideraron digno de confianza. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5154}
+## Resumen
+Un tabií y juez entre los transmisores. Era originario de Kufa, vivió en Basora y ocupó la judicatura de Merv. Transmitió de su padre, de Ibn Abbas, de Ibn Umar y de Abu Hurayra, y Ibn Ma'in, al-Ijli y Abu Hatim lo calificaron de fiable. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5154}
 
-## Nota sobre las fechas
-El encabezado se lee «(115 - 14 H)» en el OCR y se lee como muerte y luego nacimiento; la lectura necesita la imagen de la página.
+## En al-Zirikli
+Al-Zirikli, que da 14-115 AH (635-733 d. C.), lo nombra Abd Allah ibn Buraydah ibn al-Husayb al-Aslami, Abu Sahl, juez y transmisor de hadices. {cite:al-aalam vol. 4 p. 74} Era originario de Kufa, vivió en Basora y fue nombrado juez de Merv, cargo que ocupó hasta su muerte. {cite:al-aalam vol. 4 p. 74}

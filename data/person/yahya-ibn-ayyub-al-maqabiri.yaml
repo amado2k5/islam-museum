@@ -9,20 +9,20 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية ليحيى بن أيوب المقابري المصري، من كبار المحدثين؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Yahya ibn Ayyub al-Maqabiri of Egypt, a leading hadith transmitter; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Yahya ibn Ayyub al-Maqabiri de Egipto, un destacado transmisor de hadices; su entrada aún no ha sido verificada en la página."
-  fr: "Fiche provisoire de Yahya ibn Ayyub al-Maqabiri d'Égypte, un important transmetteur de hadiths; son entrée n'est pas encore vérifiée sur la page."
-  ur: "مصر کے یحییٰ بن ایوب المقابیری کے لیے ڈرافٹ کارڈ، ایک معروف حدیث ٹرانسمیٹر؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Önde gelen hadis âlimlerinden Yahya ibn Eyyüb el-Maqbari el-Masri tarafından hazırlanmış ön kart; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan oleh Yahya ibn Ayyub al-Maqbari al-Masri, salah satu ulama hadis terkemuka; biografinya belum ditinjau di halaman tersebut."
+  ar: "أبو زكريا البغدادي المقابري العابد، أحد أئمة الحديث والسنة، روى عن إسماعيل بن جعفر وطبقته، وتوفي في ربيع الأول وله ست وسبعون سنة."
+  en: "Abu Zakariyya al-Baghdadi al-Maqabiri, a devout man and one of the imams of hadith and the sunna, who narrated from Isma'il ibn Ja'far and his generation and died in Rabi' al-Awwal aged seventy-six."
+  es: "Abu Zakariyya al-Baghdadi al-Maqabiri, hombre devoto y uno de los imames del hadiz y la sunna, que transmitió de Isma'il ibn Ŷa'far y de su generación y murió en rabi' al-awwal a los setenta y seis años."
+  fr: "Abu Zakariyya al-Baghdadi al-Maqabiri, un dévot et l'un des imams du hadith et de la sunna, qui rapporta d'Isma'il ibn Ja'far et de sa génération et mourut en Rabi' al-Awwal à soixante-seize ans."
+  ur: "یحییٰ بن ایوب المقابری ابو زکریا البغدادی، عابد اور حدیث و سنت کے ائمہ میں سے ایک، جنھوں نے اسماعیل بن جعفر اور ان کے طبقے سے روایت کیا اور ربیع الاول میں چھہتر برس کی عمر میں وفات پائی۔"
+  tr: "Ebu Zekeriyyâ el-Bağdadî el-Makâbirî, âbid; hadis ve sünnet imamlarından biri; İsmail b. Ca'fer ve tabakasından rivayet etti ve Rebiü'l-evvel'de yetmiş altı yaşında vefat etti."
+  id: "Abu Zakariya al-Baghdadi al-Maqabiri, seorang ahli ibadah dan salah satu imam hadis serta sunnah; ia meriwayatkan dari Isma'il bin Ja'far dan generasinya, dan wafat pada Rabi' al-Awwal dalam usia tujuh puluh enam tahun."
 wings: [people]
 regions: [egypt-nile]
 periods: [period/abbasid-early]
 died: { edtf: "0848", precision: year, status: tradition, derived: true }
 relations:
   - { type: born_in, target: place/baghdad, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1530)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q106620032
 provenance:

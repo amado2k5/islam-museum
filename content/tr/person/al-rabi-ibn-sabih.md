@@ -2,14 +2,15 @@
 id: person/al-rabi-ibn-sabih
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-rabi-ibn-sabih.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
-
 ## Özet
-Banu Sa'd'ın özgür bırakılmış adamı El-Rabi' bin Subeyh el-Faqih, El-Hasan El-Basri'den anlatır. {cite:futuh-buldan-maarif-1407}
+er-Rebî' b. Subeyh, Benî Sa'd'ın mevlâlarından bir fakih; Hasan el-Basrî'den rivayet eder. {cite:futuh-buldan-maarif-1407}
 
-## El-Murata ve İstila
-Al-Baladhuri, Basra halkından servet topladığını, Abadan'ı tahkim ettiğini ve orada konuşlandığını belirtir. Daha sonra deniz yoluyla Hindistan'a fatih olarak gitmiş ve ölmüş, 160 Hicri yılında Jarathir adasında defnedilmiştir. {cite:futuh-buldan-maarif-1407}
+## Murabıtlık ve gazâ
+El-Belâzürî, onun Basralılardan topladığı parayla Abbâdân'ı tahkim ettiğini ve orada murabıt olduğunu bildirir. Sonra denizden gazâ için Hindistan'a çıktı, orada öldü ve Cerâir adasındaki bir adaya 160 H. yılında defnedildi. {cite:futuh-buldan-maarif-1407}
 
-Ek bir kaynak gerekir: Kayıtlı Gregoryen tarih (MS 777) ve biyografisinin geri kalanı belge gerektirir.
+## Ez-Ziriklî'de
+Ez-Ziriklî (vefatı 160 H., 777 M.) onun adını er-Rebî' b. Subeyh es-Sa'dî el-Basrî, Ebû Bekir olarak verir; Basra'da eser yazan ilk kişidir, ibadet eden ve takvalı biriydi, ancak hadis rivayetinde zayıflık vardı. {cite:al-aalam vol. 3 p. 15} Sind'e gazâ için çıktı, denizde öldü ve adalardan birine defnedildi. {cite:al-aalam vol. 3 p. 15}

@@ -885,6 +885,27 @@ claims:
     agent: "Devin subagent (prose-gaps place-7)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-18
+    gap: prose
+    class: person
+    slugs: [abu-al-hasan-al-bakri-egypt, ibn-al-qattan-al-misri, ubayd-allah-ibn-maruf, ibn-al-sammak, sulayman-ibn-dawud-al-hashimi, yahya-ibn-ayyub-al-maqabiri, adi-ibn-adi-al-kindi, jafar-ibn-shakir-al-saigh, ibn-barri-ali-ibn-muhammad, al-zahir-yahya-rasulid, al-muthanna-ibn-al-sabbah, ibrahim-ibn-yazid-al-taymi, al-asad-ibn-mammati, ibn-samun, al-nami, ibn-zubada, al-atawi, abu-bakr-al-yafai-qadi, abu-muhammad-abd-allah-ibn-muhammad-al-khwarazmi-al-bafi, al-husayn-ibn-al-fadl-al-bajali, al-mursi-lawraqi, sad-al-din-ibn-arabi, abd-allah-ibn-dinar]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-19
+    gap: prose
+    class: person
+    slugs: [idris-ibn-idris, musa-ibn-kab-al-tamimi, sulayman-al-bujayrami, al-isnawi-abd-al-rahim, al-aziz-ghiyath-al-din-muhammad, ali-al-akbar-ibn-al-husayn, ibn-atham-al-kufi-ahmad-ibn-muhammad, ibn-al-jazzar-ahmad, bayram-al-thani-muhammad, bilal-ibn-abi-burda, muhammad-ibn-talha-al-sajjad, al-jawzajani-ibrahim-ibn-yaqub, ibn-al-athir-imad-al-din, al-rabi-ibn-sabih, abdallah-ibn-buraydah, abd-al-malik-ibn-rifaa-al-fahmi, abd-al-qadir-al-baghdadi, abd-allah-al-shabibi, abu-bakr-ibn-abi-al-qasim-al-ahdal, ahmad-ibn-mustafa-ibn-al-khawja, abd-al-rahman-ibn-rustum, al-amidi-al-hasan-ibn-bishr]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-3
+    gap: prose
+    class: person
+    slugs: [ahmad-ibn-ibrahim-al-dawraqi, ahmad-ibn-hasan-al-nahwi, ahmad-ibn-al-nadr, ahmad-ibn-al-haim, abu-uthman-al-maghribi, abu-talib-yahya, abu-talib-al-zaynabi, abu-talib-abd-al-qadir-al-yusufi, abu-said-al-jannabi, abu-sahl-ibn-ziyad, abu-rabi-al-ilaqi, abu-jafar-al-hashmi, abu-ismail-muhammad-ibn-ismail-al-sulami, abu-ishaq-al-marwazi, abu-hamid-al-marwazi]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"
   - id: c-20261202-prose-gaps-devin-place-8
     gap: prose
     class: place

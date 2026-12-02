@@ -2,8 +2,14 @@
 id: person/yahya-ibn-ayyub-al-maqabiri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yahya-ibn-ayyub-al-maqabiri.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
+status: { review: published }
 ---
 ## Özet
-Yahya ibn Eyyub, imam, örnek, ezberci Ebu Zekeriye el-Bağdadi el-Maqabri, dindar ibadet eden; Şerik el-Kadi, İsmail bin Ca'far, 'Abbad bin 'Abbad, Abdullah ibn Vahb, Hüseym bin Beşîr, Halef ibn Halife ve benzerlerinden rivayet etti. Müslüman, Ebu Davud, Ebu Zur'ah, İbn Ebi Dunya, Ebu Ya'la el-Mevsili, Ebu el-Kasım el-Bağavi ve daha birçokları ondan rivayet etti. Ahmed ibn Hanbal şöyle dedi: O, sakinliği ve yumuşaklığı olan doğru bir adamdı. 234 Hicri yılında, Rabi'al-Awwal'dan on iki ay önce, Pazar günü vefat etti. {cite:siyar-alam-nubala-ideas-house p.4154}
+
+Yahya b. Eyyub; imam, âlim, örnek ve hâfız Ebu Zekeriyyâ el-Bağdadî el-Makâbirî, âbid. Şerîk el-Kadî, İsmail b. Ca'fer, Abbâd b. Abbâd, Abdullah b. Vehb, Huşeym b. Beşîr, Halef b. Halîfe ve benzerlerinin çağdaşlarından rivayette bulundu; ondan Müslim, Ebu Davud, Ebu Zür'a, İbnu Ebi'd-Dünyâ, Ebu Ya'lâ el-Mevsılî, Ebu'l-Kâsım el-Begavî ve pek çokları rivayette bulundu. Ahmed b. Hanbel onun için "salih, sükûnet ve vekar sahibi bir adam" dedi. Rebiü'l-evvel'in on iki gecesi geçtikten sonra, bir Pazar günü vefat etti. {cite:siyar-alam-nubala-ideas-house p.4154}
+
+## İbnu'l-İmad'ın yanında
+
+İbnu'l-İmad, onu 233 H. yılının vefatları arasında anar: Yahya b. Eyyub el-Makâbirî, Ebu Zekeriyyâ el-Bağdadî, ibadet eden, hadis ve sünnet imamlarından biri; İsmail b. Ca'fer ve tabakasından rivayet etmiş, Rebiü'l-evvel'de yetmiş altı yaşında vefat etmiştir. {cite:shadharat-dhahab vol. 3 p. 155}

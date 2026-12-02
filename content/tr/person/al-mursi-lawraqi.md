@@ -2,8 +2,14 @@
 id: person/al-mursi-lawraqi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-mursi-lawraqi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Levant'taki şivitçi ustası Al-Mursi al-Lorqi, okumaları İbn Hudhayl'in üç yoldaşı, ardından Abu al-Judh ve sonra al-Kindi'nin yanında çalıştı. Bağdat'ta İbn al-Akhdar'dan dinledi; teoloji, prensipler ve Arapça konusunda bilgiliydi. Bir süre okudu ve çalıştı, eserler yazdı, el-Aziziye'de vekil olarak ders verdi ve el-Adliyye'de okuma ve dilbilgisi şeyhi olarak atandı. Yedinci Recep'te vefat etti ve el-Şatibiyyah'ı anlattı. {cite:shadharat-dhahab p. 532}
+
+el-Mursî el-Lavrakî, Şam'da kıraat şeyhi; kıraatleri İbn Hüzeyl'in üç talebesinden, sonra Ebu'l-Cûd'dan, sonra el-Kindî'den okudu; Bağdat'ta İbnu'l-Ahdar'dan hadis dinledi. Kelam, usul ve Arapça'da bilgiliydi; okuttu, bir süre çalıştı, eserler yazdı; el-Azîziyye'de vekaleten ders verdi, el-Âdiliyye'de kıraat ve nahiv şeyhliğine getirildi; recep ayının yedisinde vefat etti ve «eş-Şâtıbiyye» şerhini yazmıştı. {cite:shadharat-dhahab p. 532}
+
+## Zirikli'nin yanında
+
+Zirikli, el-Lavrakî'yi ⁦(575–661h., 1180–1263m.)⁩ el-Kâsım b. Ahmed b. el-Muvaffak el-Endelüsî el-Mursî adıyla ele alır; Endülüslü bir Arapça bilginidir, nisbesi Mürsiye ilinin Lorka kasabasına dayanır; Irak ve Suriye'ye yolculuk etmiş, Dimeşk'te vefat etmiştir. {cite:al-aalam vol. 5 p. 172} Kitapları arasında dört ciltlik «Şerhu'l-Mufassal», «Şerhu'ş-Şâtıbiyye», nahiv alanında iki ciltlik «el-Mebâhisü'l-Kâmiliyye fî Şerhi'l-Cezûliyye» ve Endülüs'ten doğuya yolculuğunu anlatan bir kaside bulunur. {cite:al-aalam vol. 5 p. 172}

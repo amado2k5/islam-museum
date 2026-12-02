@@ -2,8 +2,14 @@
 id: person/al-zahir-yahya-rasulid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-zahir-yahya-rasulid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Kral el-Zahir Hazbereddin Abdullah, ya da Yahya ibn İsmail el-Rasuli olarak bilinir, Yemen kralıydı; 830 Hicri yılında Recep'te hüküm sürdü ve krallığı zayıfladı, Yemen krallıkları Arapların topraklarını ele geçirmesi nedeniyle zayıfladı. Bu durumda kaldı ve 842 Hicri yılında, Recep Savaşı günü Perşembe günü vefat etti. Ondan sonra oğlu Kral el-Eşref İsmail hüküm sürdü ve yaklaşık yirmi yıl yaşadı, itibarı daha da kötüleşti. {cite:shadharat-dhahab p. 243}
+
+el-Melikü'z-Zâhir Hizbirüddin Abdullah, ya da Yahya b. İsmail er-Resulî; Yemen kralı. Recep 830'da tahta çıktı. Bu dönemde krallığı zayıfladı, Yemen'in ülkeleri harap oldu; Araplar'ın bölgeleri ele geçirmesi yüzünden gelirleri azaldı. Bu durum, 842 yılı Recep ayının sonunda bir Perşembe günü ölünceye dek sürdü. Yerine yaklaşık yirmi yaşındaki oğlu el-Melikü'l-Eşref İsmail geçti ve tavrı kötüydü. {cite:shadharat-dhahab p. 243}
+
+## Zirikli'nin yanında
+
+Zirikli, ez-Zâhir er-Resulî'yi ⁦(842 H., 1438 M. yılında vefat)⁩ Yahya b. İsmail b. el-Abbas b. Ali adıyla ele alır; Eşref el-Evvel er-Resulî'nin oğlu olan el-Melik ez-Zâhir, Yemen'deki Resulî devletinin krallarındandır ve künyesi Hizbirüddin'dir. {cite:al-aalam vol. 8 p. 138} 830 H.'de yeğeni tahttan indirildikten sonra krallığı ele almış, yönetimi ölünceye dek sürmüş; Zebid'de vefat edip Taiz'de defnedilmiştir. Zirikli onu akıllı, düzenli bir yönetici ve övgüye değer tavırlı biri olarak niteler. {cite:al-aalam vol. 8 p. 138} Taiz'de bir medrese, Aden'de bir medrese daha yaptırmış, ikisine de geniş vakıflar ayırmıştır; ilimlerde bilgi iddiasında olduğu ve yazılarında kusurlu seci'ye özen gösterdiği söylenir. {cite:al-aalam vol. 8 p. 138}

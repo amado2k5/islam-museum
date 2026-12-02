@@ -2,14 +2,22 @@
 id: person/idris-ibn-idris
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/idris-ibn-idris.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
-
-## Visión general
+## Resumen
 Idris ibn Idris, hijo de [[person/idris-ibn-abdallah|Idris ibn Abdallah]]. Al-Mas'udi dice que ocupó el lugar de su padre después de que un agente de al-Mansur lo envenenara. {cite:muruj-al-dhahab p.285}
 
-## Nombre y terreno
-La tierra del Magreb llegó a ser conocida por ellos, y se decía que era "la tierra de Idris ibn Idris". {cite:muruj-al-dhahab p.285}
+## Nombre y tierra
+El Magreb llegó a conocerse por su nombre, y se decía «la tierra de Idris ibn Idris». {cite:muruj-al-dhahab p.285}
 
-Los datos no registran su año de nacimiento ni de fallecimiento. Se necesita una fuente adicional.
+## En al-Zirikli
+Al-Zirikli lo nombra Idris ibn Idris ibn Abd Allah ibn al-Hasan al-Muthanna, Abu al-Qasim, el segundo de los reyes idrisíes del Magreb extremo y fundador de Fez. {cite:al-aalam vol. 1 p. 278} Nació en Walila, en el Yabal Zarhun a unos 30 km de Meknes, y su padre murió cuando aún estaba por nacer; {cite:al-aalam vol. 1 p. 278} Rashid, el liberto de su padre, se ocupó de los asuntos de los bereberes hasta que fue asesinado en 186 AH, tras lo cual Abu Jalid al-Abdi se hizo cargo del niño. {cite:al-aalam vol. 1 p. 278}
+
+Cuando cumplió once años, los bereberes le juraron lealtad en la mezquita de Walila en 188 AH, y asumió el reino de su padre. {cite:al-aalam vol. 1 p. 278} Al-Zirikli lo describe como generoso, elocuente y resuelto, querido por sus súbditos, y dice que atrajo a su favor a los habitantes de Túnez, de la Trípoli occidental y de al-Ándalus. {cite:al-aalam vol. 1 p. 278}
+
+## Fez y la expansión de su poder
+Al-Zirikli dice que Walila se llenó de delegaciones y pobladores, así que en 192 AH fundó la ciudad de Fez y se trasladó allí. {cite:al-aalam vol. 1 p. 278} Hizo campaña en tierra de los masmuda y la conquistó, y las tribus nafza del Magreb central se le sometieron. {cite:al-aalam vol. 1 p. 278} Visitó Tremecén, reparó su muralla y su mezquita aljama, permaneció allí tres años y regresó a Fez. {cite:al-aalam vol. 1 p. 278}
+
+Añade que separó el Magreb extremo y el Magreb central de la llamada abasí, desde el Sus extremo hasta el uadi Chelif. {cite:al-aalam vol. 1 p. 278} La soberanía del Magreb quedó en sus manos, acuñó moneda con su nombre y murió en Fez. {cite:al-aalam vol. 1 p. 278}

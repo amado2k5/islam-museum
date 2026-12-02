@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبو إسماعيل محمد بن إسماعيل السلمي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Isma'il al-Sulami; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Abu Isma'il al-Sulami; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Abu Isma'il al-Sulami; l'entrée n'est pas encore cochée sur la page."
-  ur: "ابو اسماعیل السلمی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Ebu İsmail Muhammed bin İsmail el-Sulami'ye ait ön tanıtım kartı; biyografisi henüz bu sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu Ismail Muhammad bin Ismail Al-Sulami; biografinya belum ditinjau di halaman ini."
+  ar: "الحافظ أبو إسماعيل محمد بن إسماعيل السلمي الترمذي، وصفه ابن العماد بأنه أحد أعلام السنة؛ سمع محمد بن عبد الله الأنصاري وسعيد بن أبي مريم وطبقتهما وجمع وصنف، وقال ابن ناصر الدين: ثقة متقن، وذكر وفاته في سنة 280 هـ. {cite:shadharat-dhahab vol. 3 p. 330}"
+  en: "The hafiz Abu Isma'il Muhammad ibn Isma'il al-Sulami al-Tirmidhi, called one of the luminaries of the Sunna by Ibn al-Imad; he heard Muhammad ibn Abd Allah al-Ansari and Sa'id ibn Abi Maryam and their generation, compiled and wrote, was called trustworthy and exact by Ibn Nasir al-Din, and is recorded as dying in 280 AH. {cite:shadharat-dhahab vol. 3 p. 330}"
+  es: "El hafiz Abu Isma'il Muhammad ibn Isma'il al-Sulami al-Tirmidhi, uno de los faros de la Sunna según Ibn al-Imad; escuchó a al-Ansari y a Sa'id ibn Abi Maryam, fue tenido por digno de confianza y preciso por Ibn Nasir al-Din, y murió en 280 AH. {cite:shadharat-dhahab vol. 3 p. 330}"
+  fr: "Le hafiz Abu Isma'il Muhammad ibn Isma'il al-Sulami al-Tirmidhi, l'un des flambeaux de la Sunna selon Ibn al-Imad; il entendit al-Ansari et Sa'id ibn Abi Maryam, fut jugé digne de confiance et précis par Ibn Nasir al-Din, et mourut en 280 de l'hégire. {cite:shadharat-dhahab vol. 3 p. 330}"
+  ur: "الحافظ ابو اسماعیل محمد بن اسماعیل السلمی الترمذی، ابن العماد کے نزدیک سنت کے نامور علماء میں سے؛ محمد بن عبد اللہ الانصاری اور سعید بن ابی مریم سے سماع کیا، ابن ناصر الدین نے انہیں ثقہ اور متقن کہا، اور سنہ 280 ہجری میں ان کی وفات ذکر کی گئی۔ {cite:shadharat-dhahab vol. 3 p. 330}"
+  tr: "Hâfız Ebu İsmail Muhammed bin İsmail es-Sülemî et-Tirmizî; İbnü'l-İmâd'a göre Sünnet'in önde gelen âlimlerinden. Muhammed bin Abdullah el-Ensârî ve Said bin Ebî Meryem'den hadis dinledi; İbn Nâsırüddîn onu güvenilir ve sağlam saymıştır; 280 hicri yılında vefat etmiştir. {cite:shadharat-dhahab vol. 3 p. 330}"
+  id: "Al-Hafiz Abu Isma'il Muhammad bin Isma'il al-Sulami al-Tirmidhi, disebut oleh Ibn al-Imad sebagai salah seorang tokoh Sunnah; meriwayatkan dari Muhammad bin Abdullah al-Ansari dan Sa'id bin Abi Maryam, dinilai tepercaya dan teliti oleh Ibn Nasir al-Din, dan wafat pada tahun 280 H. {cite:shadharat-dhahab vol. 3 p. 330}"
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q107014558
 provenance:
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "893", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Siyar; al-Khatib al-Baghdadi, Tarikh Agrees with Wikidata Q107014558 (P570, a statement without a reference), item revision 2517520368, read on 13 November 2026.", sources: [source/wikidata] }
 relations:

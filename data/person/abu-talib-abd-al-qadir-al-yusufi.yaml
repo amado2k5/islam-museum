@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبو طالب عبد القادر اليوسفي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Talib Abd al-Qadir al-Yusufi; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Abu Talib Abd al-Qadir al-Yusufi; la entrada aún no ha sido verificada en la página."
-  fr: "Fiche de candidature d'Abu Talib Abd al-Qadir al-Yusufi; l'entrée n'est pas encore cochée sur la page."
-  ur: "ابو طالب عبد القادر الیوسفی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Ebu Talib Abdül Kadir El-Yüsifi'ye ait ön taslak kart; çevirisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu Talib Abdul Qadir Al-Yousifi; terjemahannya belum ditinjau di halaman ini."
+  ar: "أبو طالب اليوسفي، عبد القادر بن محمد بن عبد القادر البغدادي، روى الكتب الكبار عن ابن المذهب والبرمكي، ونقل ابن العماد عن «العبر» أنه كان ثقة عدلا رضيا عابدا؛ وتوفي في ذي الحجة من سنة 516 هـ وهو في عشر التسعين. {cite:shadharat-dhahab vol. 6 p. 81}"
+  en: "Abu Talib al-Yusufi, Abd al-Qadir ibn Muhammad ibn Abd al-Qadir al-Baghdadi, who transmitted the large books from Ibn al-Mudhhib and al-Barmaki and whom, according to al-Ibar as reported by Ibn al-Imad, was trustworthy, upright and devout; he died in Dhu al-Hijja of 516 AH, in his nineties. {cite:shadharat-dhahab vol. 6 p. 81}"
+  es: "Abu Talib al-Yusufi, Abd al-Qadir ibn Muhammad ibn Abd al-Qadir al-Baghdadi, que transmitió las grandes obras de Ibn al-Mudhhib y al-Barmaki; según Ibn al-Imad, digno de confianza, íntegro, bien considerado y devoto, murió en Dhu al-Hiyya de 516 AH, a los noventa años. {cite:shadharat-dhahab vol. 6 p. 81}"
+  fr: "Abu Talib al-Yusufi, Abd al-Qadir ibn Muhammad ibn Abd al-Qadir al-Baghdadi, qui transmit les grands livres d'Ibn al-Mudhhib et d'al-Barmaki ; selon Ibn al-Imad, qui cite al-Ibar, il était digne de confiance, intègre, estimé et dévot, et mourut en Dhu al-Hijja 516 de l'hégire, dans sa nonantaine. {cite:shadharat-dhahab vol. 6 p. 81}"
+  ur: "ابو طالب الیوسفی، عبد القادر بن محمد بن عبد القادر البغدادی، ابن المذہب اور البرمکی سے بڑی کتابیں روایت کیں؛ ابن العماد کے نقل کے مطابق وہ ثقہ، عادل، پسندیدہ اور عبادت گزار تھے، اور سنہ 516 ہجری میں ذوالحجہ میں نوے کے عشرے میں فوت ہوئے۔ {cite:shadharat-dhahab vol. 6 p. 81}"
+  tr: "Ebu Talib el-Yusufî, Abdülkadir bin Muhammed bin Abdülkadir el-Bağdadî; İbnü'l-Mezheb ve el-Bermeki'den büyük kitapları rivayet etmiş; İbnü'l-İmâd'ın nakline göre güvenilir, adil, beğenilen ve ibadet eden biriymiş. 516 hicri yılının zilhicce ayında, doksanlarının içinde vefat etti. {cite:shadharat-dhahab vol. 6 p. 81}"
+  id: "Abu Talib al-Yusufi, Abd al-Qadir bin Muhammad bin Abd al-Qadir al-Baghdadi, meriwayatkan kitab-kitab besar dari Ibn al-Mudhhib dan al-Barmaki; menurut Ibn al-Imad ia tepercaya, adil, diridhai dan tekun beribadah, dan wafat pada Dzulhijjah 516 H dalam usia sembilan puluhan. {cite:shadharat-dhahab vol. 6 p. 81}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/shadharat-dhahab]
 external_ids:
   wikidata: Q134545934
 provenance:
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 born: { edtf: "1030", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar)" }
 died: { edtf: "1122", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar) Agrees with Wikidata Q134545934 (P570, a statement without a reference), item revision 2445326446, read on 13 November 2026.", sources: [source/wikidata] }

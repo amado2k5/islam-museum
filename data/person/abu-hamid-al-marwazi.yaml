@@ -9,17 +9,17 @@ label:
 roles: [scholar, qadi]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي حامد المروزي، فقيه وقاضٍ القرن العاشر، توفي سنة ٩٧٣م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Hamid al-Marwazi, the tenth-century jurist and qadi, d. 973; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Abu Hamid al-Marwazi, jurista y cadí del siglo X, fallecido en 973; la entrada biográfica aún no ha sido verificada en la página."
-  fr: "Fiche de projet d'Abu Hamid al-Marwazi, juriste et cadi du Xe siècle, mort en 973; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "دسویں صدی کے فقیہ اور قاضی ابو حامد المروازی کے لیے ڈرافٹ کارڈ۔ 973; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Onuncu yüzyılda yaşamış, 973 yılında vefat etmiş bir hukukçu ve kadı olan Ebu Hamid el-Marvezi'nin ön profili; biyografik kitaplarda adı geçmektedir ve biyografisi bu sayfada henüz incelenmemiştir."
-  id: "Profil awal Abu Hamid al-Marwazi, seorang ahli hukum dan hakim abad ke-10, yang meninggal pada tahun 973 M; ia disebutkan dalam buku-buku biografi, dan biografinya belum diulas di halaman ini."
+  ar: "القاضي أبو حامد أحمد بن عامر بن بشر بن حامد المروروذي، الفقيه الشافعي كما أورده ابن خلكان، أخذ الفقه عن أبي إسحاق المروزي وصنف الجامع في المذهب وشرح مختصر المزني وصنف في أصول الفقه، ونزل البصرة ودرس بها وعنه أخذ فقهاء البصرة، وتوفي سنة 362 هـ. {cite:wafayat-ayan vol. 1 p. 69}"
+  en: "The judge Abu Hamid Ahmad ibn Amir ibn Bishr ibn Hamid al-Marwarrudhi (al-Marwazi), the Shafi'i jurist as Ibn Khallikan gives him; he took jurisprudence from Abu Ishaq al-Marwazi, wrote al-Jami' and a commentary on al-Muzani's Mukhtasar, wrote on legal theory, taught in Basra, where its jurists took from him, and died in 362 AH. {cite:wafayat-ayan vol. 1 p. 69}"
+  es: "El juez Abu Hamid Ahmad ibn Amir ibn Bishr ibn Hamid al-Marwarrudhi, jurista shafií según Ibn Jallikan; aprendió derecho con Abu Ishaq al-Marwazi, escribió al-Jami' y un comentario al Mujtasar de al-Muzani, enseñó en Basora, donde los juristas de la ciudad aprendieron de él, y murió en 362 AH. {cite:wafayat-ayan vol. 1 p. 69}"
+  fr: "Le juge Abu Hamid Ahmad ibn Amir ibn Bishr ibn Hamid al-Marwarrudhi, juriste chaféite selon Ibn Khallikan; il prit le droit auprès d'Abu Ishaq al-Marwazi, écrivit al-Jami' et un commentaire du Mukhtasar d'al-Muzani, et enseigna à Bassora où ses juristes apprirent de lui ; il mourut en 362 de l'hégire. {cite:wafayat-ayan vol. 1 p. 69}"
+  ur: "قاضی ابو حامد احمد بن عامر بن بشر بن حامد المروروذی، ابن خلکان کے ذکر کے مطابق شافعی فقیہ؛ ابو اسحاق المروزی سے فقہ پڑھی، مذہب میں «الجامع» لکھی، مختصر المزنی کی شرح کی، اصول فقہ میں تصنیف کی، بصرہ میں قیام کر کے وہاں درس دیا اور بصرہ کے فقہاء نے ان سے فقہ لی، اور سنہ 362 ہجری میں وفات پائی۔ {cite:wafayat-ayan vol. 1 p. 69}"
+  tr: "Kadı Ebû Hâmid Ahmed bin Âmir bin Bişr bin Hâmid el-Merveruzî; İbn Hallikân'ın naklettiğine göre Şâfiî fakih. Ebû İshâk el-Mervezî'den fıkıh okudu, el-Câmi'i yazdı, Muhtasar'ı şerh etti, usûl-i fıkıh üzerine eserler verdi. Basra'ya yerleşip ders verdi ve Basra fakihleri ondan öğrendi; 362 hicri yılında vefat etti. {cite:wafayat-ayan vol. 1 p. 69}"
+  id: "Qadi Abu Hamid Ahmad bin Amir bin Bishr bin Hamid al-Marwarrudhi, fakih Syafi'i sebagaimana disebut Ibn Khallikan; belajar dari Abu Ishaq al-Marwazi, menulis al-Jami', mensyarah Mukhtashar al-Muzani dan menulis tentang ushul fikih; menetap dan mengajar di Basra, dan wafat pada tahun 362 H. {cite:wafayat-ayan vol. 1 p. 69}"
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wafayat-ayan]
 external_ids:
   wikidata: Q12192865
 provenance:
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0058
 status:
-  review: draft
+  review: published
   completeness: 1
 occupations:
   - job: job/qadi

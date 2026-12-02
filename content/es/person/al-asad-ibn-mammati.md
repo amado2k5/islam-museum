@@ -2,8 +2,14 @@
 id: person/al-asad-ibn-mammati
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-asad-ibn-mammati.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "Ibn al-Imad, Shadharat al-Dhahab (text on the drive)" }
+status: { review: published }
 ---
 ## Visión general
-Abu'l-Makaram al-As'ad, Zakariya b. Abi Qudama b. Abi Malih, Mammati de Egipto, katib y poeta; fue inspector de los diwanes en Egipto, con virtudes y numerosas obras: versificó la sira del sultán Saladino y Kalila wa-Dimna, y posee un diwan que Ibn Khallikan vio en la mano de su hijo y del cual transmitió. Al-'Imad al-Isfahani lo menciona en el Kharida con extractos; la familia era cristiana y se convirtió al islam al comienzo del reinado de Saladino. {cite:wafayat-ayan}
+
+Abu'l-Makarim al-As'ad, Zakariya ibn Abi Qudama ibn Abi Malih, al-Mammati de Egipto, secretario y poeta; fue inspector de los diwanes en Egipto, tenía méritos y numerosas obras; versificó la biografía del sultán Salah al-Din y versificó Kalila wa-Dimna. Posee un diwan que Ibn Jallikan vio de mano de su hijo y del que extrajo pasajes. Al-Imad al-Isfahani lo menciona en la Jarida con extractos; la familia era cristiana y se convirtió al islam al inicio del reinado salahí. {cite:wafayat-ayan}
+
+## Según Ibn al-Imad
+
+Ibn al-Imad recoge entre las muertes del año 606 AH al-qadi al-As'ad Abu al-Makarim As'ad ibn al-Jatir Abi Sa'd Muhadhdhab ibn Mina ibn Zakariya ibn Abi Qudama ibn Abi Malih al-Mammati al-Misri, el secretario y poeta que fue inspector de los diwanes de Egipto, tenía méritos y numerosas obras, y versificó la biografía del sultán Salah al-Din y el libro Kalila wa-Dimna. {cite:shadharat-dhahab vol. 7 p. 38} Añade que murió un domingo, a finales de Yumada al-Ula, a los sesenta y dos años, en Alepo. {cite:shadharat-dhahab vol. 7 p. 39}

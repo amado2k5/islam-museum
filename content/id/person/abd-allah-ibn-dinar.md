@@ -2,11 +2,18 @@
 id: person/abd-allah-ibn-dinar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abd-allah-ibn-dinar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
+status: { review: published }
 ---
 ## Ringkasan
-Abdullah ibn Dinar, imam, ahli hukum, dan ahli hukum Abu Abd al-Rahman al-Umari al-Madani, mantan Abdullah ibn Umar; menceritakan dari hambanya yang telah dibebaskan Abdullah ibn Umar, Anas ibn Malik, Sulayman ibn Yasar, dan Abu Salih al-Samman, serta dari beliau Musa ibn Uqbah, Shu'bah, Malik, dua Sufya, Ruqa, Ismail ibn Humayd, dan banyak lainnya, dan haditsnya tercatat dalam kumpulan resmi. {cite:tazkirat-al-huffaz j.1 p.122-123}
 
-## Kematiannya
-Ia meninggal pada tahun seratus dua puluh tujuh pada usia delapan puluh enam tahun. {cite:tazkirat-al-huffaz j.1 p.123}
+Abdullah bin Dinar, imam dan faqih, Abu Abdurrahman al-Umari al-Madani, budak yang dimerdekakan (mawla) oleh Abdullah bin Umar. Ia meriwayatkan dari tuannya Abdullah bin Umar, Anas bin Malik, Sulaiman bin Yasar, dan Abu Shalih as-Samman; darinya meriwayatkan Musa bin Uqbah, Syu'bah, Malik, kedua Sufyan, Warqa', Isma'il bin Humaid, dan banyak lainnya. Haditsnya terdapat dalam kitab-kitab Sahih. {cite:tazkirat-al-huffaz j.1 p.122-123}
+
+## Wafatnya
+
+Ia wafat pada tahun 127 H dalam usia delapan puluh enam tahun. {cite:tazkirat-al-huffaz j.1 p.123}
+
+## Menurut Ibnu al-Imad
+
+Ibnu al-Imad mencatat wafatnya Abdullah bin Dinar, budak yang dimerdekakan oleh Ibnu Umar di Madinah, di antara wafatnya tahun 127 H, dan mengutip Ibnu Nasir al-Din bahwa ia orang yang teguh, tepercaya, dan cermat. {cite:shadharat-dhahab vol. 2 p. 118}

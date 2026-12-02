@@ -9,18 +9,18 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي ربيع الأيلاقي، الفقيه؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Rabi' al-Ilaqi, the jurist; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Abu Rabi' al-Ilaqi, el jurista; su entrada aún no ha sido verificada en la página."
-  fr: "Fiche de candidature pour Abu Rabi' al-Ilaqi, le juriste; son inscription n'est pas encore vérifiée sur la page."
-  ur: "فقیہ ابو ربیع العلقی کے لیے کارڈ کا مسودہ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Hukukçu Ebu Rabi el-Aylaki'ye ait ön tanıtım kartı; biyografisi henüz bu sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu Rabi’ al-Aylaqi, seorang ahli hukum; biografinya belum diulas di halaman ini."
+  ar: "طاهر بن عبد الله، أبو الربيع الإيلاقي التركي، نسبة إلى إيلاق من بلاد الشاش، فقيه شافعي تفقه بمرو على القفال وببخارى على الحليمي وبنيسابور على الزيادي، وأخذ الأصول عن أبي إسحاق الإسفراييني، وكان إمام بلاده، وذكر ابن العماد وفاته في سنة 466 هـ أو التي قبلها. {cite:shadharat-dhahab vol. 5 p. 283}"
+  en: "Tahir ibn Abd Allah, Abu al-Rabi' al-Ilaqi al-Turki, from Ilaq in the lands of al-Shash; he studied jurisprudence in Marw under al-Qaffal, in Bukhara under al-Halimi and in Nishapur under al-Zayyadi, took the principles from Abu Ishaq al-Isfarayini and was the imam of his country; Ibn al-Imad places his death in 466 AH or the year before. {cite:shadharat-dhahab vol. 5 p. 283}"
+  es: "Tahir ibn Abd Allah, Abu al-Rabi' al-Ilaqi al-Turki, jurista shafií de Ilaq, en tierras de al-Shash; estudió derecho en Marw, Bujara y Nishapur, tomó los fundamentos de Abu Ishaq al-Isfarayini, fue imán de su país, y Ibn al-Imad sitúa su muerte en 466 AH o el año anterior. {cite:shadharat-dhahab vol. 5 p. 283}"
+  fr: "Tahir ibn Abd Allah, Abu al-Rabi' al-Ilaqi al-Turki, juriste chaféite d'Ilaq dans le pays d'al-Shash; il étudia le droit à Marw, Boukhara et Nichapour, prit les fondements auprès d'Abu Ishaq al-Isfarayini, fut l'imam de son pays, et Ibn al-Imad place sa mort en 466 de l'hégire ou l'année précédente. {cite:shadharat-dhahab vol. 5 p. 283}"
+  ur: "طاہر بن عبد اللہ، ابو الربیع الایلاقی الترکی، شافعی فقیہ، جنہوں نے مرو میں قفال، بخارا میں حلیمی اور نیشاپور میں زیادی سے فقہ پڑھی، ابو اسحاق الاسفرائینی سے اصول لیے، اور اپنے ملک کے امام تھے؛ ابن العماد نے ان کی وفات سنہ 466 ہجری یا اس سے پہلے کے سال میں ذکر کی ہے۔ {cite:shadharat-dhahab vol. 5 p. 283}"
+  tr: "Tahir bin Abdullah, Ebu'r-Rebî el-Eylâkî et-Türkî; Şâş bölgesinin Eylâk'ına nisbetli bir Şâfiî fakih. Merv'de el-Kaffâl'dan, Buhârâ'da el-Halîmî'den, Nişabur'da ez-Zeyyâdî'den fıkıh okudu, usûlü Ebû İshâk el-İsfeyrâînî'den aldı ve ülkesinin imamıydı. İbnü'l-İmâd vefatını 466 hicri yılında veya ondan önceki yılda kaydetmiştir. {cite:shadharat-dhahab vol. 5 p. 283}"
+  id: "Tahir bin Abdullah, Abu al-Rabi' al-Ilaqi al-Turki, seorang fakih Syafi'i dari Ilaq di wilayah al-Shash; belajar fikih di Marw, Bukhara dan Naisabur, mengambil ushul dari Abu Ishaq al-Isfaraini, dan menjadi imam negerinya; Ibn al-Imad mencatat wafatnya pada tahun 466 H atau tahun sebelumnya. {cite:shadharat-dhahab vol. 5 p. 283}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
 died: { edtf: "1073", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q107092249
 provenance:
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/iraq, note: "Buyid-era jurist; the al-Ilaqi nisba gives only a broad Iraqi association. Region-level edge, flagged for review.", sources: [source/al-aalam], confidence: low }

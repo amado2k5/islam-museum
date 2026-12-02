@@ -2,8 +2,14 @@
 id: person/al-muthanna-ibn-al-sabbah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-muthanna-ibn-al-sabbah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-El-Müthanna ibn el-Sabbe, Ebu Abdullah el-Yamani, o zamanlar el-Makki el-Abnavi, önde gelen bir hadis anlatıcısıydı. Mücahid, Tavüs, İbn Ebi Mulayka, Ata ibn Ebi Rabah, Amr ibn Dinar ve diğerlerinden rivayet etti. Ondan İbn al-Mubarak, İsa ibn Yunus ve diğerleri vardı. İbn Ma'in güvenilir olduğunu söyledi, el-Tirmidi ve el-Nasa'i ise güvenilir olmadığını söyledi. En-Nasai başka bir yerde hadisin terk edildiğini, el-Darakutni ise zayıf olduğunu söyledi. (? - 149 Hj.) {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13365}
+
+el-Müsenna b. es-Sabbah, Ebu Abdullah el-Yemanî, sonra el-Mekkî el-Ebnâvî; hadis rivayetinde çok rivayet edenlerden. Mücahid, Tâvus, İbn Ebî Müleyke, Ata b. Ebî Rebah ve Amr b. Dinar'dan rivayette bulundu; ondan İbnu'l-Mübarek, İsa b. Yunus ve başkaları rivayette bulundu. İbn Main onun sika olduğunu söyledi; Tirmizî ve Nesâî "sika değildir" dedi, Nesâî başka bir yerde "metrûkü'l-hadîs" dedi, Dârakutnî ise "zayıf" dedi. ⁦(? - 149h.)⁩ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13365}
+
+## Zirikli'nin yanında
+
+Zirikli, el-Müsenna b. es-Sabbah'ı ⁦(149 H., 767 M. yılında vefat)⁩ el-Yemanî, sonra el-Mekkî el-Ebnâvî olarak anar; hadis rivayetinde çok rivayet edenlerden ve insanların en ibadetlilerinden biri olduğunu söyler. {cite:al-aalam vol. 5 p. 276} Aslı Yemen'deki Fars asıllı ebnâdan olup şöhret bulmuş ve Mekke'de vefat etmiştir. {cite:al-aalam vol. 5 p. 276} Uzun ömür sürmüş, aklı karışmış, rivayetlerinde yanılmalar olmuş ve bu yüzden zayıflar arasında sayılmıştır. {cite:al-aalam vol. 5 p. 276}

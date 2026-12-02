@@ -2,11 +2,17 @@
 id: person/sulayman-ibn-dawud-al-hashimi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-title: سليمان بن داود الهاشمي
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sulayman-ibn-dawud-al-hashimi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+title: "سليمان بن داود الهاشمي"
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
+status: { review: published }
 ---
 ## Özet
-Süleyman bin Davud ibn Ali ibn Abdullah ibn Abbas, Kuraşi'l-Haşimi, Ebu Eyyüb el-Bağdadi, İbn Abbas'ın evinden. O, el-Şafii ve diğerlerinden, Ahmed ibn Hanbal ve diğerlerinden rivayet etti.
 
-Ahmed ibn Hanbal şöyle dedi: Eğer bana millet için bir adam seçmem söylense, Süleyman bin Davud el-Haşimi'yi atardım. Ve el-Şafii'den: Bu iki adamdan, Süleyman ibn Davud ve Ahmed ibn Hanbal'dan daha bilge kimseyi görmedim. 2019 yılında öldü, denir ki 20. yıl.
+Süleyman b. Davud b. Ali b. Abdullah b. Abbas, el-Kureşî el-Hâşimî, Ebu Eyyub el-Bağdadî; İbn Abbas'ın soyundandır. Şâfiî ve başkalarından rivayette bulundu; ondan Ahmed b. Hanbel ve başkaları rivayette bulundu.
+
+Ahmed b. Hanbel şöyle dedi: "Bana ümmet için halife bırakacağım bir adam seçmem söylense, Süleyman b. Davud el-Hâşimî'yi halife bırakırdım." Şâfiî'den de: "Bu iki adamdan daha akıllı birini görmedim: Süleyman b. Davud ve Ahmed b. Hanbel." Hicri 219 yılında vefat etti; bir başka görüşe göre 220 yılında.
+
+## İbnu'l-İmad'ın yanında
+
+İbnu'l-İmad, 219 H. yılının vefatları arasında Ebu Eyyub Süleyman b. Davud b. Ali el-Hâşimî el-Abbâsî'yi anar; İsmail b. Ca'fer ve tabakasından dinlediğini, imam, hüccet, fâzıl ve şerefli biri olduğunu belirtir. {cite:shadharat-dhahab vol. 3 p. 92} Rivayete göre Ahmed b. Hanbel onu övmüş ve halifeliğe layık olduğunu söylemiştir. {cite:shadharat-dhahab vol. 3 p. 92}

@@ -2,8 +2,14 @@
 id: person/yahya-ibn-ayyub-al-maqabiri
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/yahya-ibn-ayyub-al-maqabiri.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "Ibn al-Imad, Shadharat al-Dhahab (text on the drive)" }
+status: { review: published }
 ---
 ## Visión general
-Yahya ibn Ayyub, el imán, erudito, ejemplar y hafiz Abu Zakariya al-Baghdadi al-Maqabiri el asceta; narró de Sharik el cadí, Isma'il ibn Ja'far, 'Abbad ibn 'Abbad, 'Abdallah ibn Wahb, Hushaym ibn Bashir, Khallaf ibn Khalifa y sus pares, mientras que Muslim, Abu Dawud, Abu Zur'a, Ibn Abi'l-Dunya, Abu Ya'la al-Mawsili, Abu'l-Qasim al-Baghawi y muchos otros narrados de él. Ahmad ibn Hanbal lo llamó "un hombre justo, tranquilo y digno". Murió el domingo 12 de Rabi' I de 234 AH. {cite:siyar-alam-nubala-ideas-house p.4154}
+
+Yahya ibn Ayyub, el imam, sabio, modelo y hafiz Abu Zakariya al-Baghdadi al-Maqabiri, asceta; transmitió de Sharik el qadí, Isma'il ibn Ŷa'far, Abbad ibn Abbad, Abd Allah ibn Wahb, Hushaym ibn Bashir, Jalaf ibn Jalifa y sus contemporáneos, mientras que de él transmitieron Muslim, Abu Dawud, Abu Zur'a, Ibn Abi al-Dunya, Abu Ya'la al-Mawsili, Abu al-Qasim al-Baghawi y muchos otros. Ahmad ibn Hanbal dijo de él: «un hombre piadoso, de quietud y dignidad». Murió un domingo, doce noches después del comienzo de rabi' al-awwal del año 234 AH. {cite:siyar-alam-nubala-ideas-house p.4154}
+
+## Según Ibn al-Imad
+
+Ibn al-Imad recoge entre las muertes del año 233 AH a Yahya ibn Ayyub al-Maqabiri, Abu Zakariyya al-Baghdadi, el devoto, uno de los imames del hadiz y de la sunna; transmitió de Isma'il ibn Ŷa'far y su generación, y murió en rabi' al-awwal a los setenta y seis años. {cite:shadharat-dhahab vol. 3 p. 155}

@@ -25,10 +25,10 @@ relations:
   - { type: child_of, target: person/husayn-ibn-ali }
   - { type: died_in, target: place/karbala }
 external_ids: { wikidata: "Q4115052", viaf: "36780642" }
-sources: [source/al-bidaya-wal-nihaya, source/wikidata]
+sources: [source/al-bidaya-wal-nihaya, source/wikidata, source/al-aalam]
 provenance:
   layer: own-research
   source: "wikidata-import deferred Q4115052; Bidaya 61 AH 'awlad al-Husayn Ali al-Akbar wa-Abd Allah' verified in OCR (line 20826)"
   generated_by: "Devin (SWE-2 Medium)"
   run: wd-deferred-12
-status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
+status: { review: published, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }

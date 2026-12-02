@@ -2,14 +2,14 @@
 id: person/al-mursi-lawraqi
 lang: fr
 source_lang: en
-translation_of: ar@fb04f0cb4259ef3e49f456c73dc744964b89300d
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-05
-  source: content/en/person/al-mursi-lawraqi.md and localized fields from data/person/al-mursi-lawraqi.yaml
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
-## Présentation
-Al-Mursi al-Lawraqi, cheikh des lecteurs en Syrie  ; il a lu les lectures sur trois compagnons d'Ibn Hudhayl, puis sur Abu'l-Jud, puis sur al-Kindi, et a entendu à Bagdad Ibn al-Akhdar  ; versé dans le kalam, les principes et l'arabe - il a enseigné iqra ', travaillé, écrit des livres, enseigné par le sous-état à l'''Aziziyya et tenu le machyakha d'iqra' et la grammaire à l'''Adiliyya ; il est mort le 7 Rajab après avoir commenté le Shatibiyya. {cite:shadharat-dhahab p. 532}
+## Vue d'ensemble
+
+Al-Mursi al-Lawraqi, cheikh des lecteurs du Coran en Syrie ; il lut les lectures auprès de trois compagnons d'Ibn Hudhayl, puis auprès d'Abu'l-Jud, puis auprès d'al-Kindi, et entendit à Bagdad Ibn al-Akhdar ; versé dans le kalam, les principes et l'arabe, il enseigna la récitation, travailla, écrivit des livres et enseigna par délégation à l'Aziziyya ; il tint la direction de l'enseignement de la récitation et de la grammaire à l'Adiliyya ; il mourut le 7 rajab, après avoir commenté la Shatibiyya. {cite:shadharat-dhahab p. 532}
+
+## Chez al-Zirikli
+
+Al-Zirikli (575-661 AH, 1180-1263 CE) le nomme al-Qasim ibn Ahmad ibn al-Muwaffaq al-Andalusi al-Mursi, savant en arabe d'al-Andalus, dont la nisba renvoie à Lorca dans la province de Murcie ; il voyagea en Irak et en Syrie et mourut à Damas. {cite:al-aalam vol. 5 p. 172} Ses livres comprennent un Sharh al-Mufassal en quatre volumes, un Sharh al-Shatibiyya, al-Mabahith al-Kamiliyya fi Sharh al-Juzuliyya (grammaire, deux volumes) et une qasida décrivant son voyage d'al-Andalus vers l'Orient. {cite:al-aalam vol. 5 p. 172}

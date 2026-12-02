@@ -2,10 +2,14 @@
 id: person/ibrahim-ibn-yazid-al-taymi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibrahim-ibn-yazid-al-taymi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
+status: { review: published }
 ---
 ## Özet
 
-İbrahim ibn Yezid bin Şerik el-Teymi, Ebu Asma, el-Kufi, bir Tabi'i. Enes ibn Malik, el-Harit ibn Suveyd, Abd al-Rahman ibn Abi Leyla ve babası Yezid bin Şerik'ten rivayet etti. Ebu Bişr el-Ahmasi, el-Hasan ibn Ubeydullah el-Nakhai, el-Hakam ibn 'Utaybah ve diğerleri ondan rivayet etti ve grup da ondan rivayet etti. Ebu Davud kırk yaşına gelmeden öldüğünü söyledi, diğerleri ise doksan iki hicri yılında öldüğünü söyledi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17452}
+İbrahim b. Yezid b. Şerîk et-Teymî, Ebu Esmâ, Kûfeli, tabiîn'den. Enes b. Mâlik, el-Hâris b. Süveyd, Abdurrahman b. Ebî Leylâ ve babası Yezid b. Şerîk'ten rivayette bulundu. Ondan Ebu Bişr el-Ahmesî, el-Hasan b. Ubeydullah en-Nehaî, el-Hakem b. Utbe ve başkaları rivayette bulundu; hadislerini kütüb-i sitte'nin tüm sahipleri almıştır. Ebu Davud, kırk yaşına varmadan öldüğünü söyler; bir başkasına göre hicri 92 yılında vefat etmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17452}
+
+## İbnu'l-İmad'ın yanında
+
+İbnu'l-İmad, 92 H. yılının olayları arasında Haccâc'ın Kûfeli meşhur zâhid ve âbid İbrâhim b. Yezid et-Teymî'yi öldürdüğünü, kırk yaşına gelmeden önce bu olduğunu ve Amr b. Meymûn el-Evdî ile bir cemaatten rivayet ettiğini kaydeder. {cite:shadharat-dhahab vol. 1 p. 362}

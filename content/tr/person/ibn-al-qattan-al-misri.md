@@ -2,12 +2,15 @@
 id: person/ibn-al-qattan-al-misri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-al-qattan-al-misri.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 
-## Şemseddin İbn el-Qattan el-Masri
+## Şemseddin İbnu'l-Kattan el-Mısri
 
-Şemseddin İbn el-Kattan bir Mısırlı Şafi'ydi; babası bir Kattan'dı ve aynı zamanda kardeşiydi. Bilgiyle meşguldü, çeyizdi, Şeyh Baha'eddin ibn Aqil ile yakındı, nişanlısı ise bir köle kızından olan kızıyla evliydi. Mısır'da yaşadı, ders verdi, fetva verdi ve kitaplar yazdı. İbn Hajar şöyle dedi: Onunla çalıştım ve bana yetki verdi. Okuma, Arapça ve aritmetikte yetenekliydi ve kardeşi tarafından yargıç olarak atandı, ancak ölümüne kadar bu durumda kaldı. Seksen yaşından {cite:shadharat-dhahab p. 112} büyük bir yaşta Şevval'ın sonlarında öldü.
+Şemseddin İbnu'l-Kattan el-Mısri eş-Şafii; babası ve kardeşi pamuk tüccarıydı. İlme yöneldi, bu alanda mahir oldu ve Şeyh Bahaeddin İbn Akil'in yanında kaldı; ondan olan bir cariyeden doğan kızı aracılığıyla kendisiyle hısım oldu. Mısır'a yerleşti, ders verdi, fetva verdi ve kitap yazdı. İbn Hacer şöyle dedi: "Ondan okudum ve bana icazet verdi." Kıraat, Arapça ve hesapta mahirdi; kardeşinin yerine yargı işlerinde vekillik yaptı ve ölünceye kadar bu göreve bağlı kaldı. Şevval ayının sonunda, seksen yaşını biraz aşmışken vefat etti {cite:shadharat-dhahab p. 112}.
 
-Zirikli, *el-A'lam*'da Sehavi'ye dayanarak hayatını 737-813 H olarak verir ve buradaki veri kaydı onu izler; *Şezerat ez-Zeheb* ise ölümünü 812 H'ye yerleştirir. {cite:al-aalam vol. 6 p. 287}
+## Zirikli'nin yanında
+
+Zirikli, İbnu'l-Kattan'ı ⁦(737–813h., 1337–1411m.)⁩ başlığı altında ele alır; adını Muhammed b. Ali b. Muhammed olarak verir, aslen Semennudlu, Mısırlı, Şemseddin olduğunu belirtir ve onu Kahire'den Şafii fakihleri arasında bir araştırmacı olarak tanımlar. {cite:al-aalam vol. 6 p. 287} Vefat tarihini 813h. olarak verir. {cite:al-aalam vol. 6 p. 287} İbn el-İmad da onun biyografisini 813h. yılının olaylarında zikreder. {cite:shadharat-dhahab vol. 9 p. 155} Yazdığı eserler arasında yedi kıraat üzerine «es-Sehl» ve bunun iki ciltlik şerhi «Bessu's-Sehl», İsnevi'nin Tabakat'ına bir zeyl, İbn Malik'in Elfiye'sine dört ciltten fazla bir şerh, fıkıh mirası ve hesap üzerine «Cem'u'ş-Şeml» ve Muzeni'nin Muhtasar'ına şerh olan «el-Meşrebü'l-Hennî» bulunur. {cite:al-aalam vol. 6 p. 287}

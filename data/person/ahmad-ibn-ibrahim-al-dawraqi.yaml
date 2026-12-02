@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأحمد بن إبراهيم الدورقي، محدث بغداد القرن التاسع، توفي سنة ٨٦٠م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ahmad ibn Ibrahim al-Dawraqi, the ninth-century Baghdad muhaddith, d. 860; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Ahmad ibn Ibrahim al-Dawraqi, el muhaddith de Bagdad del siglo IX, fallecido en 860; la entrada biográfica aún no ha sido verificada en la página."
-  fr: "Fiche de candidature pour Ahmad ibn Ibrahim al-Dawraqi, le muhaddith de Bagdad du IXe siècle, mort en 860; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "نویں صدی کے بغداد کے محدث احمد بن ابراہیم الدورقی کے لیے مسودہ کارڈ۔ 860; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Dokuzuncu yüzyılda Bağdat'ta yaşamış ve 860 yılında vefat etmiş hadis âlimi Ahmed ibn İbrahim el-Durki'nin ön profili; biyografik kitaplarda adı geçmektedir, ancak biyografisi bu sayfada henüz incelenmemiştir."
-  id: "Profil awal Ahmad ibn Ibrahim al-Durqi, seorang ulama hadits dari Baghdad pada abad kesembilan, yang meninggal pada tahun 860 M; ia disebutkan dalam buku-buku biografi, tetapi biografinya belum diulas di halaman ini."
+  ar: "أحمد بن إبراهيم بن كثير، أبو عبد الله العبدي البغدادي الدورقي، وصفه ابن العماد بأنه الحافظ الثقة؛ سمع جرير بن عبد الحميد وطبقته وصنف التصانيف الحسنة المفيدة، وذكر وفاته في سنة 246 هـ. {cite:shadharat-dhahab vol. 3 p. 211}"
+  en: "Ahmad ibn Ibrahim ibn Kathir, Abu Abd Allah al-Abdi al-Baghdadi al-Dawraqi, called the hafiz and the trustworthy by Ibn al-Imad; he heard Jarir ibn Abd al-Hamid and his generation and compiled good, useful works; his death is recorded under the year 246 AH. {cite:shadharat-dhahab vol. 3 p. 211}"
+  es: "Ahmad ibn Ibrahim ibn Kathir, Abu Abd Allah al-Abdi al-Baghdadi al-Dawraqi, llamado hafiz y digno de confianza por Ibn al-Imad; escuchó a Jarir ibn Abd al-Hamid, compuso obras útiles y su muerte se registra en el año 246 AH. {cite:shadharat-dhahab vol. 3 p. 211}"
+  fr: "Ahmad ibn Ibrahim ibn Kathir, Abu Abd Allah al-Abdi al-Baghdadi al-Dawraqi, qualifié de hafiz et de digne de confiance par Ibn al-Imad; il entendit Jarir ibn Abd al-Hamid et composa des ouvrages utiles, et sa mort est notée dans l'année 246 de l'hégire. {cite:shadharat-dhahab vol. 3 p. 211}"
+  ur: "احمد بن ابراہیم بن کثیر، ابو عبد اللہ العبدی البغدادی الدورقی، ابن العماد کے نزدیک حافظ اور ثقہ؛ انہوں نے جریر بن عبد الحمید اور ان کے طبقے سے سماع کیا، مفید تصانیف لکھیں، اور ان کی وفات سنہ 246 ہجری میں ذکر کی گئی ہے۔ {cite:shadharat-dhahab vol. 3 p. 211}"
+  tr: "Ebu Abdullah el-Abdî el-Bağdâdî ed-Devrakî olan Ahmed bin İbrahim bin Kesîr; İbnü'l-İmâd'a göre hafız ve güvenilir bir hadis âlimi. Cerîr bin Abdülhamid ve kuşağından rivayette bulunmuş, faydalı eserler yazmış ve 246 hicri yılında vefat etmiştir. {cite:shadharat-dhahab vol. 3 p. 211}"
+  id: "Ahmad bin Ibrahim bin Kathir, Abu Abdullah al-Abdi al-Baghdadi al-Dawraqi, disebut oleh Ibn al-Imad sebagai hafiz dan terpercaya; ia meriwayatkan dari Jarir bin Abdul Hamid dan generasinya, menulis karya-karya bermanfaat, dan wafat pada tahun 246 H. {cite:shadharat-dhahab vol. 3 p. 211}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/shadharat-dhahab]
 external_ids:
   wikidata: Q12178725
   viaf: "5317355"
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0044
 status:
-  review: draft
+  review: published
   completeness: 1
 born: { edtf: "784", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar); Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q12178725 (P569, a statement with a reference), item revision 2564405792.", sources: [source/wikidata] }
 died: { edtf: "860", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar); Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q12178725 (P570, a statement with a reference), item revision 2564405792.", sources: [source/wikidata] }

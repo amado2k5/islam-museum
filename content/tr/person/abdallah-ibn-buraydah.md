@@ -2,11 +2,12 @@
 id: person/abdallah-ibn-buraydah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abdallah-ibn-buraydah.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Hadis rivayetçileri arasında bir Tabî ve yargıçtı; aslen Kufe'den olan S'Sher, Basra'da yaşamış ve Marw'da yargıç olarak görev yapmıştır. Babası İbn Abbas, İbn Ömer, Ebu Huraira ve diğerlerinden rivayet etmiş, İbn Ma'in, Al-Ajli ve Abu Hatim tarafından doğrulanmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5154}
+Tâbiîn'den ve hadis ricalinden bir kadı; aslen Kûfeli, Basra'da yerleşmiş ve Merv'de kadılık yapmıştır. Babasından, İbn Abbâs'tan, İbn Ömer'den, Ebû Hureyre'den ve başkalarından rivayet etti; İbn Maîn, el-İclî ve Ebû Hâtim onu güvenilir saymıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5154}
 
-## Tarihle ilgili not
-Mevcut görseldeki çevirinin başlığı "(115 - 14 Hicri)" olarak yazılmış ve ölüm ardından doğum olarak okunmuştur; okumak sayfa görselinin gözden geçirilmesini gerektirir.
+## Ez-Ziriklî'de
+Ez-Ziriklî (14-115 H., 635-733 M.) onun adını Abdullah b. Büreyde b. el-Husayb el-Eslemî, Ebû Sehl olarak verir; hadis ricalinden bir kadıdır. {cite:al-aalam vol. 4 p. 74} Aslen Kûfeli olup Basra'da yaşadı ve Merv kadılığını üstlendi; ölünceye kadar bu görevde sebat etti. {cite:al-aalam vol. 4 p. 74}

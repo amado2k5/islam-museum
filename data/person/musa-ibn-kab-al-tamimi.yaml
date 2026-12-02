@@ -14,8 +14,8 @@ wings: [people]
 died: { edtf: "758", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari; Tarikh al-Islam" }
 relations:
   - { type: ruled_over, target: place/sind, sources: [source/futuh-buldan-maarif-1407] }
-sources: [source/futuh-buldan-maarif-1407]
-status: { review: draft, completeness: 1 }
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
+status: { review: published, completeness: 1 }
 provenance:
   layer: own-research
   generated_by: "Devin (SWE-2 High)"

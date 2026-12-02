@@ -2,12 +2,15 @@
 id: person/ibn-al-qattan-al-misri
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-qattan-al-misri.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 
-## Shams al-Din Ibn al-Qattan al-Masri
+## Syamsuddin Ibnu al-Qattan al-Misri
 
-Shams al-Din Ibn al-Qattan adalah seorang Shafi'i Mesir; ayahnya adalah seorang Qattan dan juga saudaranya. Ia terlibat dalam ilmu pengetahuan, menjadi mahawan, dan dekat dengan Sheikh Baha' al-Din ibn Aqil, dan tunangannya menikah dengan seorang putrinya dari seorang budak perempuan. Ia tinggal di Mesir, mengajar, menerbitkan fatwa, dan menulis buku. Ibn Hajar berkata: Saya belajar dengannya, dan ia memberi izin kepada saya. Ia mahir membaca, bahasa Arab, dan aritmatika, dan diangkat menjadi hakim oleh saudaranya, namun ia tetap dalam keadaan itu hingga meninggal. Ia meninggal pada akhir Shawwal pada usia lebih dari delapan puluh tahun {cite:shadharat-dhahab p. 112}.
+Syamsuddin Ibnu al-Qattan al-Misri asy-Syafi'i; ayahnya dan saudaranya adalah pedagang kapas. Ia menekuni ilmu, menjadi mahir di dalamnya, dan selalu menyertai Syekh Baha' al-Din Ibnu 'Aqil; ia menjadi kerabat melalui seorang putri dari sang syekh yang lahir dari budak perempuan. Ia menetap di Mesir, mengajar, mengeluarkan fatwa, dan menulis kitab. Ibnu Hajar berkata: "Aku belajar darinya dan ia memberiku ijazah." Ia mahir dalam qira'at, bahasa Arab, dan hitungan; ia menjadi wakil dalam urusan peradilan menggantikan saudaranya dan terus memegang jabatan itu hingga wafat. Ia wafat pada akhir Syawal, dalam usia lebih dari delapan puluh tahun {cite:shadharat-dhahab p. 112}.
 
-Al-Zirikli dalam *al-A'lam* mengutip al-Sakhawi dan menetapkan masa hidupnya 737-813 H, dan catatan data di sini mengikutinya, sedangkan *Shadharat al-Dhahab* menempatkan wafatnya pada 812 H. {cite:al-aalam vol. 6 p. 287}
+## Menurut al-Zirikli
+
+Al-Zirikli memuat biografi Ibnu al-Qattan ⁦(737–813 H, 1337–1411 M)⁩ dengan nama Muhammad bin Ali bin Muhammad, berasal dari Samannud, al-Misri, bergelar Syamsuddin, dan menyebutnya sebagai seorang peneliti di antara fukaha Syafi'iyah dari Kairo. {cite:al-aalam vol. 6 p. 287} Ia mencatat wafatnya pada tahun 813 H. {cite:al-aalam vol. 6 p. 287} Ibnu al-Imad juga mencantumkan riwayat hidupnya pada peristiwa-peristiwa tahun 813 H. {cite:shadharat-dhahab vol. 9 p. 155} Di antara karyanya adalah «as-Sahl» tentang tujuh qira'at dan syarahnya dalam dua jilid, «Bast as-Sahl»; sebuah lanjutan atas Tabaqat al-Isnawi; syarah atas Alfiyah Ibnu Malik lebih dari empat jilid; «Jam' ash-Shaml» tentang waris dan hitungan; dan «al-Masyrab al-Hani», syarah atas Mukhtasar al-Muzani. {cite:al-aalam vol. 6 p. 287}
