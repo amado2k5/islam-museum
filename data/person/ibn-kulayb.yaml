@@ -23,7 +23,7 @@ born:
   precision: month
   status: tradition
   derived: true
-  note: "ولد في صفر سنة خمسمائة {cite:shadharat-dhahab p. 807}؛ التحويل مشتق."
+  note: "ولد في صفر سنة خمسمائة {cite:shadharat-dhahab p. 807}؛ التحويل مشتق. وعند ابن خلكان: صفر سنة 505 {cite:wafayat-ayan vol. 3 p. 227-228}."
 died:
   edtf: "1200-01~"
   hijri: "0596-03"
@@ -40,7 +40,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch116
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ayan]
 status:
   review: published
   completeness: 3
