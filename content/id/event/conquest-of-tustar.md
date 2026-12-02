@@ -2,38 +2,20 @@
 id: event/conquest-of-tustar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/conquest-of-tustar.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-01, source: content/ar/event/conquest-of-tustar.md}
 ---
-## Ikhtisar
-Penaklukan Tustar, dan penaklukan Al-Hurmuzan: Alasannya adalah karena Yazdegerd, saat berada di Merv, terus membuat rakyat Persia menyesal atas apa yang telah meninggalkan kerajaan mereka, sehingga mereka bergerak, berkorespondensi dengan rakyat Ahvaz, dan setuju untuk mendukungnya. Umar menulis kepada Saad untuk mengirim pasukan besar ke Ahvaz bersama Al-Nu'man ibn Muqrin untuk berkemah di seberang Al-Hormuzan dan memverifikasi perintahnya. Ia menulis surat kepada Abu Musa untuk mengirim pasukan besar di bawah komando Sahl ibn Adi, ditemani oleh Al-Bara' ibn Malik, Majza'ah ibn Thawr, dan Arfajah ibn Harthamah—dengan demikian Ramhormoz ditaklukkan, dan Tastar serta Al-Hurmuzan ditangkap {cite:kamil-ibn-al-athir p. 367-368}.
+## Ringkasan
+Dikatakan: Pembukaan [[place/ramhurmuz|Ramhormoz]] dan [[place/tustar|Tutupi]] dan Sus terjadi pada tahun tujuh belas, ada yang mengatakan pada tahun sembilan belas, dan ada yang mengatakan pada tahun dua puluh. {cite:kamil-ibn-al-athir vol. 2 p. 367} Dan penyebabnya adalah bahwa Yazdegerd tetap berada di Marw menghasut rakyat Persia bersedih atas apa yang keluar dari kerajaan mereka, sehingga mereka bergerak dan saling menulis satu sama lain dan bersama warga [[place/al-ahwaz|Ahvaz]] membuat perjanjian untuk memberikan bantuan. {cite:kamil-ibn-al-athir vol. 2 p. 367} Maka [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] menulis kepada Sa'ad untuk mengirim tentara yang banyak ke Ahwaz bersama [[person/al-numan-ibn-muqarrin|al-Nu'man ibn Muqarrin]], dan agar segera turun ke depan [[person/hormuzan|Hurmuzan]] dan memastikan masalahnya. {cite:kamil-ibn-al-athir vol. 2 p. 367}
 
-## Di Al-Dinawari
-Al-Dinawari [[person/abu-hanifa-al-dinawari|menceritakan]] bahwa Ammar berbaris bersama setengah rakyat Kufa, dan di sisi kanan adalah Al-Bara' ibn Malik, dan di sebelah kiri adalah Majza'a ibn Thawr, dan mereka dibunuh. {cite:akhbar-tiwal-amir p. 130} Disebutkan bahwa seorang pria dari Madinah mengkhianati rakyatnya, sehingga ia menunjuk kepada Muslim ke sebuah pintu masuk di lorong Dujail, lalu membuka gerbang untuk dua ratus orang. {cite:akhbar-tiwal-amir p. 131} {cite:akhbar-tiwal-amir p. 132} Al-Hurmuzan menetap di bawah pemerintahan Panglima Orang Beriman dan mengirimnya ke Umar. {cite:akhbar-tiwal-amir p. 132}
+## Masir al-Nauman
+Dan Umar menulis kepada [[person/abu-musa-al-ashari|Abu Musa al-Ashari]] untuk mengirim pasukan yang banyak ke Ahwaz dan memerintahkan Sahl bin Udi, saudara Suhail, untuk memimpin mereka, serta mengirim bersama [[person/al-bara-ibn-malik|al-Bara' ibn Malik]] dan [[person/majzaa-ibn-thawr|Majza'a ibn Thawr al-Sadusi]] dan Arfajah bin Harthamah serta lainnya. {cite:kamil-ibn-al-athir vol. 2 p. 367} Maka Nu'man bin Muqrin keluar bersama penduduk Kufah, lalu berjalan menuju Ahwaz dengan mengendarai bagal menghindari kuda. {cite:kamil-ibn-al-athir vol. 2 p. 367} Nu'man dan Hurmuzan bertemu dengan Arbak, lalu mereka bertempur dengan pertempuran yang hebat, kemudian Allah mengalahkan Hurmuzan, sehingga ia meninggalkan Ramahramaz dan pergi menuju Tustar. {cite:kamil-ibn-al-athir vol. 2 pp. 367–368}
 
-## Menurut Al-Baladhuri: Pengepungan
-Al-Baladhuri menceritakan bahwa [[person/abu-musa-al-ashari|Abu Musa]] pergi ke [[place/tustar|Tustar]], sehingga Umar meminta bantuannya, sehingga [[person/ammar-ibn-yasir|Ammar ibn Yasir]] memberinya bantuan kepada rakyat Kufa. {cite:futuh-buldan-maarif-1407}
+## Pengepungan Tester
+Orang-orang Muslim berkumpul untuk bertahan, dan di sana Hermazan beserta pasukannya dari rakyat Persia, gunung-gunung, dan Ahvaz berada di parit-parit. {cite:kamil-ibn-al-athir vol. 2 p. 368} Umar mengirimkan Abu Musa dan menempatkannya di atas rakyat Basra, dan atas semuanya ditunjuk Abu Sabra bin Abi Rahm, lalu mereka mengepung mereka selama berbulan-bulan dan memperbanyak pembunuhan di antara mereka. {cite:kamil-ibn-al-athir vol. 2 p. 368} Al-Baraa bin Malik, yang merupakan saudara [[person/anas-ibn-malik|Anas ibn Malik]], terbunuh dalam pengepungan itu sampai pertempuran selesai sebanyak seratus duel. {cite:kamil-ibn-al-athir vol. 2 p. 368} Ketika pertempuran menjadi sengit, orang-orang Muslim meminta Al-Baraa untuk bersumpah kepada Tuhannya agar bisa mengalahkan mereka, lalu ia berdoa agar Allah mengalahkan mereka dan agar ia mati syahid, doanya pun dikabulkan, sehingga mereka mengalahkan musuh sampai memaksa mereka masuk ke parit-parit mereka. {cite:kamil-ibn-al-athir vol. 2 p. 368}
 
-## Persiapan
-Abu Musa menulis surat kepada Umar untuk meminta dukungannya, sehingga Umar memerintahkan Ammar untuk berjalan di antara rakyat Kufa. Ammar [[person/jarir-ibn-abd-allah-al-bajali|tiba di Jarir ibn Abdullah al-Bajali]]. {cite:futuh-buldan-maarif-1407}
+## Pintu masuk kota
+Kemudian seorang lelaki pergi kepada An-Nu'man untuk meminta keamanan darinya agar menunjukkan kepada mereka jalan masuk untuk mereka masuki, dan dia memberi isyarat kepada mereka untuk bangkit dari dekat keluar air karena mereka akan menyerbunya dari sana. {cite:kamil-ibn-al-athir vol. 2 p. 368} Maka mereka masuk ke dalam barisan sementara orang-orang di luar, ketika mereka memasuki kota mereka bersorak di dalam kota dan kaum Muslim di luar bersorak dan gerbang dibuka. {cite:kamil-ibn-al-athir vol. 2 p. 368} Dan Al-Harmazan menuju benteng kemudian bertahan di sana, dan mereka yang masuk mengelilinginya, kemudian dia turun kepada mereka berdasarkan keputusan Umar. {cite:kamil-ibn-al-athir vol. 2 p. 368}
 
-Narasi menyebutkan para pemimpin sayap kanan dan kiri, kavaleri, dan pasukan dalam kedua pasukan, termasuk Al-Bara' ibn Malik, Anas ibn Malik, Al-Bara' ibn Azib, Hudhayfah, dan Al-Nu'man ibn Muqrin. {cite:futuh-buldan-maarif-1407}
-
-## Pertempuran
-Rakyat Tastar melawan mereka dengan ganas. Ia membawa rakyat Basra dan Kufa hingga mereka mencapai gerbang Madinah. Ia bertarung melawan [[person/al-bara-ibn-malik|Al-Bara' ibn Malik]] di gerbang hingga ia tewas, dan [[person/hormuzan|Al-Hurmuzan]] masuk. {cite:futuh-buldan-maarif-1407}
-
-Tanggal: Membutuhkan sumber tambahan.
-
-## Menurut Al-Baladhuri: Al-Fath
-Muslim [[place/tustar|menaklukkan Tustar]], dipimpin [[person/abu-musa-al-ashari|oleh Abu Musa al-Ash'ari]], merebut [[person/hormuzan|Hormuz]], dan menaklukkan Umar. {cite:futuh-buldan-maarif-1407}
-
-## Pertempuran
-Sembilan ratus orang Tester tewas, dan enam ratus ditawan, lalu leher mereka dipukul. {cite:futuh-buldan-maarif-1407}
-
-## Entri
-Seorang non-Arab mempercayakan dirinya untuk menunjukkan kepada Muslim tempat kelemahan, sehingga ia memeluk agama dan menetapkan bahwa tempat itu ditetapkan untuk dirinya dan putranya. Abu Musa mengirim [[person/ashras-ibn-awf|Ashras ibn Awf]] dari Shayban bersamanya, dan ia membawanya ke Dujail di atas batu berbatu dan menunjukkannya ke Madinah. {cite:futuh-buldan-maarif-1407}
-
-Abu Musa menugaskan empat puluh orang bersama Majza'a ibn Thawr, diikuti oleh dua ratus orang pada malam hari. Pemandu membawa mereka ke Madinah, membunuh para penjaga, dan mengucapkan takbir di tembok. {cite:futuh-buldan-maarif-1407}
-
-## Hormozan
-Hormozan melarikan diri ke bentengnya. Abu Musa menyeberang pagi hari dan menguasai kota. Hormozan meminta perlindungan, tetapi Abu Musa hanya memberinya pemerintahan Umar, sehingga ia menetap di sana. {cite:futuh-buldan-maarif-1407}
+## Keluarga al-Harmzan
+Dan Abu Subrah mengirimkan sebuah delegasi kepada Umar, di antaranya Anas bin Malik dan [[person/al-ahnaf-ibn-qays|al-Ahnaf ibn Qays]] bersama mereka Hurmuzan. {cite:kamil-ibn-al-athir vol. 2 p. 369} Mereka tiba di Madinah dan mengenakan pakaian sutra yang bercampur emas serta mahkotanya kepadanya, yang dihiasi dengan batu yakut agar Umar dan umat Muslim melihatnya. {cite:kamil-ibn-al-athir vol. 2 p. 369} Mereka mendapati Umar di masjid bersandar pada jubahnya, dan ketika mereka datang, ia bangun, bersandar lagi, dan tidur; mereka duduk di depannya saat ia tidur dengan permata di tangannya. {cite:kamil-ibn-al-athir vol. 2 p. 369} Hurmuzan bertanya tentang pengawal dan penjaganya, dan dikatakan bahwa ia tidak memiliki pengawal, penjaga, ataupun penulis; ia berkata bahwa seharusnya ia seorang nabi, dan mereka berkata bahwa ia memang melakukan pekerjaan para nabi. {cite:kamil-ibn-al-athir vol. 2 p. 369} Ketika ia khawatir Umar akan membunuhnya sebelum ia memberitahunya keamanannya, Umar memberinya keamanan dari hal itu, dan ia dimintai air serta disajikan dalam cangkir tebal. {cite:kamil-ibn-al-athir vol. 2 p. 369} Umar berkata bahwa ia tidak memberi keamanan bagi pembunuh Mujazaa bin Thawr dan Al-Bara bin Malik. {cite:kamil-ibn-al-athir vol. 2 p. 369} Hurmuzan berkata bahwa Umar tertipu, dan ia tidak akan tertipu kecuali jika masuk Islam; kemudian ia masuk Islam, lalu Umar menetapkan zakat untuknya sebanyak dua ribu dan menempatkannya di Madinah. {cite:kamil-ibn-al-athir vol. 2 p. 370}

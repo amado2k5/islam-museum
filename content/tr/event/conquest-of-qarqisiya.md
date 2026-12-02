@@ -2,11 +2,26 @@
 id: event/conquest-of-qarqisiya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-qarqisiya.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-01, source: content/ar/event/conquest-of-qarqisiya.md}
 ---
 ## Özet
-[[place/qarqisiya|Qarqisiyya]], Masabdhan'ın fethinden sonra, on altıncı Hicri yılında Fırat üzerinde fethedildi; Sa'd ibn Ebi Vakkas, Ömer ibn Malik ibn Utbah'ı askerlerle gönderdi ve hemen zorla ele geçirdi, halkını cizye ödemeye zorladı; bu [[place/jazira|, Ömer bin Hattab'ın]] halifeliği sırasında yarımada ve Irak' [[person/umar-ibn-al-khattab|ın fetihlerinin bir parçasıydı. {cite:kamil-ibn-al-athir p. 350}]]
+Haşim Cilulâ'dan Medâin'e döndüğünde, Cezire halkının toplulukları toplanmıştı. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Ve o kalabalıkların işlerinden biri, Herakles'i Humus halkına güç vermesi ve Hit halkına asker göndermesi oldu. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+[[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]], Ömer bin Malik bin Utbe bin Nufel bin Abdümenaf'a bir ordu gönderdi ve o ordunun öncülüğüne Haris bin Yazid el-Amiri'yi atadı. {cite:kamil-ibn-al-athir vol. 2 p. 350}
 
-## Detaylar
-İbn al-Athir, yarımadanın halkının toplanıp Herakleios'u Hums halkına karşı gönderdiğini ve Hit halkına asker gönderdiğini anlatır. Sa'd, Ömer ibn Malik ibn Utbah ibn Nawfal ibn Abd Manaf'ı askerlerle gönderdi ve Al-Harith ibn Yazid al-Amiri {cite:kamil-ibn-al-athir p. 350}'yi öncüsüne yerleştirdi. Ömer bin Malik [[place/hit|, Hit'e doğru]] yürüdü ve halkı mevzilenmiş halde üzerine çöktü. Onların siperlerinde yakalandığını görünce, El-Khabiyyah'ı olduğu gibi bıraktı, El-Harit'i geride bıraktı, kuşattı ve halkın yarısıyla aniden Qarkis'e geldi, Qarkis de zorla aldı ve onlar karşılık verdi Vergi {cite:kamil-ibn-al-athir p. 350}. Al-Harit'e, eğer cevap verirlerse onları bırakması, aksi takdirde kendi görüşünü görene kadar kapılı hendek kazacağını yazdı. Al-Haris onlarla yazıştı ve onlar da vatanlarına dönmeyi kabul ettiler. Onları terk etti ve Ömer bin Malik'e yürüdü {cite:kamil-ibn-al-athir p. 350}. Aynı yılın öncesinde, Zirar ibn al-Khattab [[place/masabadhan|iki Sabdhanı zorla ele]] geçirip Adhayn ibn al-Hurmuzan'ı öldürdü. Sa'd ibn al-Hudhayl al-Asadi onu halefi olarak atadı. Söylenene göre, fethi [[event/battle-of-nahawand|Nahavand Savaşı]]'ndan {cite:kamil-ibn-al-athir p. 350} sonra gerçekleşti.
+## Hit Çukuru
+Ömer bin Malik, askerleriyle birlikte [[place/hit|Vur]]'e doğru çıktı, oradakilerle karşılaştı; çünkü onlar kendileri için hendek kazanmışlardı. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Ve Ömer bin Malik, Hit halkının hendeklerinde sığınışını görünce, Ahbiyye'yi olduğu gibi bıraktı ve Haris bin Yazid'i onların üzerine kuşatma yapması için bıraktı. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+
+## Garkisya'yı fethetmek
+Sonra Ömer bin Malik yarı insanlarla dışarı çıktı, ve [[place/qarqisiya|Kırgızistan]] aniden geldi. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+O, Ömer bin Malik tarafından zorla alındı ve ailesi cizye ödemeye razı oldu. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+
+## Kitap Harith'e
+Ömer bin Malik, Hâris bin Yazid'e yazdı: Eğer onlar razı olurlarsa, onları bırak ve çıkmalarına izin ver. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Ve eğer kabul etmezlerse, kendi hendeklerine kapılarıyla birlikte bir hendek kazsınlar, ondan sonrasını, ta ki onlara karşı görüşünü görene dek. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+
+## Uzlaşma
+Onları Harith ile yazıştı, bu yüzden ülkelerine dönmek için cevap verdiler. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Harith onlardan ayrıldı ve Ömer bin Malik'in yanına gitti. {cite:kamil-ibn-al-athir vol. 2 p. 350}

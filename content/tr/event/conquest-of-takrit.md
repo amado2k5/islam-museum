@@ -2,18 +2,17 @@
 id: event/conquest-of-takrit
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-takrit.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-01, source: content/ar/event/conquest-of-takrit.md}
 ---
+## Özet
+İbnü’l-Esîr, [[place/tikrit|Tikrit]]'in on altıncı yılın Cemaziye ayında fethedildiğini ve bunun sebebinin Enteaq'ın [[place/mosul|Musul]]'dan Tekrit'e gidip burayı korumak için hendeği kazması olduğunu, yanlarında Rumlar, Eyad, Tuğlab, Nemr ve Şeharca'nın bulunduğunu bildirir. {cite:kamil-ibn-al-athir vol. 2 p. 348} Bununla ilgili haberi [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]]'a ulaştırdı ve Saad da [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]'a yazdı; Ömer ona Abdullah bin Mu'tem'i kendisine göndermesini, önden gelenlere Rebiî bin Afkel'i, atlılara ise Arfece bin Herteme'yi görevlendirmesini emretti. {cite:kamil-ibn-al-athir vol. 2 p. 348}
 
-## Sonuç
-Tikrit, on altıncı yılda Dicle kıyısında Cumada'da ele geçirildi; Abdullah ibn al-Mu'tem, Umar'ın emriyle oraya geldi ve halkını kırk gün boyunca kuşattı {cite:kamil-ibn-al-athir p.348}.
+## Kuşatma
+Abdullah, Tekrit'e gitti ve Antak'a indi; onu ve beraberindekileri kırk gün kuşattı ve yirmi dört sefere çıktılar; onlar Cululâlılardan daha az tehlikeliydi. {cite:kamil-ibn-al-athir vol. 2 p. 348} Abdullah bin Mu'tem, Antak ile birlikte olan Araplara onu desteklemeye çağırmak için elçi gönderdi ve onlar ona hiçbir şeyi saklamıyorlardı. {cite:kamil-ibn-al-athir vol. 2 p. 348} Rumlar Müslümanları üstün görünce emirlerini bıraktılar ve mallarını gemilere taşıdılar; Tugbe, Eyad ve Nimr Abdullah'a haberi ulaştırdı ve ondan güvence istediler, onun yanında olduklarını bildirdiler. {cite:kamil-ibn-al-athir vol. 2 p. 348} Abdullah onlara, eğer dürüstlerse Müslüman olmalarını söyledi; onlar karşılık verdi ve Müslüman oldular. {cite:kamil-ibn-al-athir vol. 2 p. 348}
 
-## Kuşatma ve şehre giriş
-İbn el-Athir'e göre, 'Aqtiq, Romalılar, İyad, Taghlib, el-Nimr ve el-Şehrece eşliğinde Musul'dan Tikrit'e yürüdü ve orada bir hendek kazdı. Ömer Sa'd'a, Rabi' ibn al-Afkal liderliğinde Abdullah ibn al-Mu'tam'ı ve at sırtında 'Arfajah ibn Harthama'yı {cite:kamil-ibn-al-athir p.348} göndermesini yazdı. İbn al-Mu'tem kuşatıldı el-Aktıq ve arkadaşları kırk gün boyunca yirmi dört savaşta yürüdüler. El-Aqqat ile birlikte olan Arap yazıcı onları çağırdı. Bizanslılar Müslümanların yeniden ortaya çıkışını görünce komutanlarını bırakıp eşyalarını gemilere taşıdılar. Taglib, İyad ve el-Nimr güvenlik istedikten sonra Dicle Nehri'nin ötesindeki kapıları almaya karar verdiler {cite:kamil-ibn-al-athir p.348}. Müslümanlar büyüdü, Taghlib, Iyad ve Al-Nimr büyüdü ve kapıları ele geçirdi. Romalılar Müslümanların arkalarından geldiğini sandı, ancak her iki tarafın kılıçları onları yakaladı ve sadece İslam'a geçenler siper halkından kaçtı. Sonra İbn al-Mu'tem, Rabi' ibn al-Afkal'i haberin önceden geldiği Ninova ve Musul kalelerine gönderdi, antlaşmayı ele geçirip zimmi {cite:kamil-ibn-al-athir p.349} oldular.
+## Hendek almak
+Abdullah, onlara [[place/tigris|Dicle]]'yi takip eden kapıları almalarını ve büyüyüp gücünü yettiği herkesi öldürmelerini emretti. {cite:kamil-ibn-al-athir vol. 2 p. 348} Abdullah ve Müslümanlar saldırdı ve büyük bir sesle övgüde bulundular, Tugbaga, Iyad ve el-Nimr de övdüler ve kapıları aldılar. {cite:kamil-ibn-al-athir vol. 2 p. 348} Romalılar, Müslümanların Dicle'nin ardındaki yerden gelmiş olabileceklerini düşündüler ve Müslümanların bulunduğu kapılara yöneldiler; Müslümanların kılıçları ve o gece Müslüman olan Rubaîlerin kılıçları tarafından alındılar, hendek halkından sadece Tugbaga, Iyad ve el-Nimr'den Müslüman olanlar kurtulabildi. {cite:kamil-ibn-al-athir vol. 2 p. 349}
 
-## Genç ziyaretçiler için
-Dicle Nehri üzerindeki Tikrit şehri kırk gün boyunca Müslümanlar tarafından kuşatıldı; Romalılarla birlikte bir grup Arap vardı. Romalılar yenilgilerini görünce gemilere binip onları terk ettiler. O Araplar Müslümanlara döndü ve şehre girmelerine yardım etti.
-
-## Araştırmacılar İçin Notlar
-- Kaynak: İbn al-Athir'in Al-Kamil, Hasat Araştırmaları (Kamil-Tarikh/02-163053), s. 348-349, bölüm 'Tikrit ve Musul'dan on altıncı yıl olayları içinde.
+## Surlar ve ganimet
+Abdullah Rebia bin Al-Afkel, İki kaleye, yani [[place/nineveh|Ninova]] ve Musul’a gönderildi; Nemrut doğu kalesi ve Musul batı kalesiydi. O, haberi önde sürdü ve yanında Teklebi, Iyad ve En-Nemr’i çıkardı. {cite:kamil-ibn-al-athir vol. 2 p. 349} Bin Al-Afkel onları kalelere önderlik etti; haberi önde götürdüler, zafere ve ganimete ulaştılar, onları sevinçle karşıladılar ve kapılarda durdular. {cite:kamil-ibn-al-athir vol. 2 p. 349} Bin Al-Afkel geldi ve kalelere saldırdı, onlar barışa çağırdılar ve teslim oldular. {cite:kamil-ibn-al-athir vol. 2 p. 349} Ganimet paylaştırıldı; süvarinin payı üç bin dirhem, yaya askerin payı bin dirhem oldu; beşte birler (kısmı) Ömer’e gönderildi. Musul ordusunun başına Rebia bin Al-Afkel, haraç işine de Arfece bin Herteme getirildi. {cite:kamil-ibn-al-athir vol. 2 p. 349} İbn El-Athir der ki; denildi ki Ömer, Musul’a yönelmesi için Utbe bin Ferkad’ı görevlendirdi ve onu yirmi yılında fethetti; doğu kaleyi zorla aldı, Dicle’yi geçti ve batı kaledekilerle cizye karşılığı barıştı. {cite:kamil-ibn-al-athir vol. 2 p. 349}
