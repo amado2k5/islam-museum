@@ -2,13 +2,25 @@
 id: event/expedition-of-al-kudr
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02p", source: "source/ibn-hisham-sira, pp. 367, 644" }
 ---
-## Summary
-Only seven days after the Prophet's return from Badr, [[place/medina|Medina]]'s intelligence reported that the tribes of [[group/banu-sulaym|Banu Sulaym]] and [[group/ghatafan|Ghatafan]] were mustering forces to raid; the Prophet went out with two hundred riders in Shawwal 2 AH to surprise them. {cite:mubarakpuri-raheeq p. 234}
+## Overview
+Seven nights after his return from Badr, the Prophet [[person/muhammad|Muhammad]] went out himself against [[group/banu-sulaym|Banu Sulaym]], appointing [[person/siba-ibn-urfuta|Siba' ibn Urfuta]] al-Ghifari, or Ibn Umm Maktum, over [[place/medina|Medina]]. {cite:ibn-hisham-sira p. 367}
+He reached a water of theirs called [[place/al-kudr|al-Kudr]], stayed three nights, and returned to Medina without meeting any force. {cite:ibn-hisham-sira p. 367}
 
-## The march and the banner
-The Prophet left [[person/ibn-umm-maktum|Abdullah ibn Umm Maktum]] in charge of Medina; the expedition's banner was with [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. The army pressed on swiftly until it reached a water called [[place/al-kudr|Qarqarat al-Kudr]]. {cite:mubarakpuri-raheeq p. 234} {cite:zad-al-maad 2/90}
+## The notice
+Ibn Ishaq says that after coming to Medina from Badr the Prophet stayed only seven nights before going out himself against Banu Sulaym. {cite:ibn-hisham-sira p. 367}
+Ibn Hisham names the deputy over Medina as Siba' ibn Urfuta al-Ghifari, or Ibn Umm Maktum. {cite:ibn-hisham-sira p. 367}
+Ibn Ishaq continues that he reached a water of theirs called al-Kudr, stayed three nights, and returned to Medina without meeting any force. {cite:ibn-hisham-sira p. 367}
+He then stayed the rest of Shawwal and Dhu al-Qa'da, and during that stay most of the Quraysh captives were ransomed. {cite:ibn-hisham-sira p. 367}
 
-## The spoils and the return
-When the polytheists sensed the Muslims' approach they scattered and fled into the mountaintops and valley gorges; the Muslims drove off five hundred camels of their herds. The Prophet set aside the fifth and divided the rest among the fighters — two camels to each man — and returned to Medina after an absence of three days without fighting. {cite:mubarakpuri-raheeq p. 235} {cite:ibn-hisham-sira 2/44}
+## What it says and does not say
+The notice gives no year, no number of men, no banner and no banner-bearer. {cite:ibn-hisham-sira p. 367}
+It reports no fighting, no casualties and no spoils. {cite:ibn-hisham-sira p. 367}
+It names no opponent but Banu Sulaym; Ghatafan does not appear. {cite:ibn-hisham-sira p. 367}
+It says nothing of five hundred camels or divided spoils; its only material result is the ransom of most Quraysh captives in the stay that followed. {cite:ibn-hisham-sira p. 367}
+
+## About this record
+The museum record gives two hundred riders, Ali carrying the banner, five hundred camels taken and divided, and a gathering of Banu Sulaym and Ghatafan. {cite:ibn-hisham-sira p. 367}
+The notice has none of this: it names only Banu Sulaym, gives no number, banner or camels, and records the ransom of captives instead. The page follows the notice. {cite:ibn-hisham-sira p. 367}

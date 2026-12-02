@@ -2,12 +2,24 @@
 id: event/expedition-of-dumat-al-jandal
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/expedition-of-dumat-al-jandal.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/event/expedition-of-dumat-al-jandal.md}
 ---
-## Résumé
-Au mois de Rabi’ al-Awwal de la cinquième année de l’Hégire, les services de renseignement de Médine signalèrent que les tribus autour de Dumat al-Jandal – à la frontière d’al-Sham et d’al-Jawf – coupaient les routes et pillaient les voyageurs, et qu’elles avaient rassemblé des forces importantes dans l’intention de lancer une attaque contre Médine ; le Prophète confia le commandement de Médine à Siba’ ibn Urfuta al-Ghifari et partit avec mille combattants. {cite:mubarakpuri-raheeq}
+## Vue d'ensemble
+Après que le Prophète soit retourné à Médine, il y resta pendant des mois jusqu'à ce que Dhu al-Hijja soit passé, ce Hajj étant celui des polythéistes, et cela se passa dans la quatrième année de son arrivée à Médine. {cite:ibn-hisham-sira p. 452}
+Puis il sortit contre [[place/dumat-al-jandal|Dumat al-Jandal]]. {cite:ibn-hisham-sira p. 452}
 
-Le Prophète marcha de nuit et se dissimula pendant la journée afin de prendre l’ennemi par surprise, jusqu’à ce qu’il atteigne les environs de leurs habitations ; à l’annonce de son arrivée, ces forces se dispersèrent dans toutes les directions, abandonnant leurs troupeaux et leurs biens, que les musulmans s’emparèrent. {cite:mubarakpuri-raheeq}
+Ibn Hisham dit que c'était en Rabi' al-Awwal, et qu'il nomma [[person/siba-ibn-urfuta|Siba' ibn Urfuta]] al-Ghifari sur [[place/medina|Médine]]. {cite:ibn-hisham-sira p. 452}
 
-Le Prophète resta à Dumat al-Jandal pendant plusieurs jours et envoya des détachements dans les régions environnantes, concluant une trêve avec [[person/uyayna-ibn-hisn|Uyayna ibn Hisn]] al-Fazari. Cette expédition fut une démonstration éclatante de la puissance du jeune État islamique, située à l’extrême nord de la péninsule arabique, et elle permit d’assurer la sécurité de la route commerciale vers al-Sham. {cite:mubarakpuri-raheeq}
+Ibn Ishaq dit qu'il est revenu avant d'y arriver, qu'il n'a rencontré aucune force, et qu'il est resté à Médine pour le reste de cette année. {cite:ibn-hisham-sira p. 453}
+
+## L'avis
+Il n'y a pas de combat dans cela et aucune rencontre, seulement une sortie et un retour : le Prophète est sorti en direction de Dumat al-Jandal, est revenu avant de l’atteindre, et n’a rencontré aucune force. {cite:ibn-hisham-sira p. 453} L'avis ne nomme personne parmi les habitants de Dumat al-Jandal, et n'enregistre aucune rencontre ni aucun siège. {cite:ibn-hisham-sira p. 453}
+
+## Ce que l'avis dit et ne dit pas
+Il ne donne aucun nombre d'hommes, aucun combat, personne tué, aucun butin et aucun accord, et ne dit pas qu'il a atteint Dumat al-Jandal. {cite:ibn-hisham-sira p. 453} Dans la liste des vingt-sept expéditions qu'il a menées en personne, elle apparaît entre Badr al-Akhira et al-Khandaq, et elle ne fait pas partie des neuf au cours desquelles il y a eu combat. {cite:ibn-hisham-sira p. 644}
+
+Ibn Ishaq ne donne pas d'année pour cela : il date le séjour de Dhou al-Hijja de la quatrième année après l'arrivée, puis donne l'expédition ; Ibn Hicham ajoute seulement le mois ; le titre du chapitre le date de la cinquième année. {cite:ibn-hisham-sira p. 452}
+
+## À propos de cet enregistrement
+Le registre ajoute mille hommes, un accord avec Uyayna ibn Hisn et la sécurisation de la route commerciale, dont aucun n’est figuré dans l’avis. {cite:ibn-hisham-sira p. 453} Ce n’est pas non plus l’avis de l’expédition d’Abd al-Rahman ibn Awf à Dumat al-Jandal, qui est une mention distincte dans le livre. {cite:ibn-hisham-sira p. 654}

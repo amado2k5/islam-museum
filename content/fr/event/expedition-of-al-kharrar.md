@@ -2,14 +2,19 @@
 id: event/expedition-of-al-kharrar
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/expedition-of-al-kharrar.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/event/expedition-of-al-kharrar.md}
 ---
-## Résumé
-En Dhu al-Qa’da, 1 H (mai 623 apr. J.-C.), le Prophète envoya une troisième expédition (sariyya) sous le commandement de [[person/saad-ibn-abi-waqqas|Sa’d ibn Abi Waqqas]], avec vingt hommes des [[group/muhajirun|Muhajirun]], afin d’intercepter une caravane Quraysh qui passait près de [[place/al-kharrar|al-Kharrar]], près d’al-Juhfa {cite:mubarakpuri-raheeq p.198}.
+## Vue d'ensemble
+À la fin du récit de l'expédition d'al-Ushayra, Ibn Ishaq dit que le Prophète avait envoyé [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]] en expédition dans l'intervalle entre les expéditions, avec huit hommes des [[group/muhajirun|Les Muhajirun]] ; il partit jusqu'à atteindre [[place/al-kharrar|al-Kharrar]] dans la terre du [[place/hijaz|Hedjaz]], puis revint, n'ayant rencontré aucune force. {cite:ibn-hisham-sira p. 285}
 
-## Le déroulement et les résultats de l’expédition
-Le Prophète remit à l’expédition un drapeau blanc, porté par [[person/al-miqdad-ibn-amr|al-Miqdad ibn Amr]], et leur ordonna de ne pas aller au-delà d’al-Kharrar. Les combattants se déplacèrent à pied, se cachant le jour et marchant la nuit, jusqu’à atteindre al-Kharrar au matin du cinquième jour. Ils constatèrent que la caravane était passée la veille, et l’expédition retourna sans qu’il y ait eu d’affrontement {cite:mubarakpuri-raheeq p.198} {cite:zad-al-maad 2/84}.
+## L'avis
+L'avis se situe dans l'expédition d'al-Ushayra : le livre indique que le Prophète séjourne à al-Ushayra de Batn Yanbu' pendant Jumada I et quelques nuits de Jumada II, puis précise qu'il avait envoyé Sa'd en expédition dans l'intervalle entre les deux. {cite:ibn-hisham-sira p. 285} Il ne mentionne aucune rencontre, aucun combat et aucune mort, seulement une sortie vers al-Kharrar et un retour. {cite:ibn-hisham-sira p. 285}
 
-## D’après *Le Nectar Scellé* (pp. 197-200)
-En Dhu al-Qa’da de la première année, le Prophète envoya Sa’d ibn Abi Waqqas avec vingt cavaliers afin d’intercepter la caravane Quraysh. Ils ne dépassèrent pas al-Kharrar, car la caravane était passée la veille {cite:mubarakpuri-raheeq p.198}.
+Dans la liste des expéditions et des raids du Prophète, au nombre de trente-huit au total, l'expédition de Sa'd ibn Abi Waqqas à al-Kharrar se classe troisième dans le décompte, après Ubayda ibn al-Harith et Hamza, et certaines personnes placent l'expédition de Hamza avant celle d'Ubayda ; al-Kharrar ne figure pas dans la liste des vingt-sept expéditions qu'il a dirigées en personne. {cite:ibn-hisham-sira p. 644}
+
+## Ce que l'avis dit et ne dit pas
+Il ne donne aucun mois ni aucune année, aucune personne tuée et aucun captif, aucun caravansérail, que ce soit des Quraysh ou d'un autre, aucun étendard et aucun fanion, aucun des compagnons de Sa'd, aucun point de départ de Sa'd et aucune cible de l'expédition. {cite:ibn-hisham-sira p. 285} Les mots d'Ibn Ishaq laissent le mois indéterminé. {cite:ibn-hisham-sira p. 285} Le nom al-Kharrar réapparaît dans le livre sur la route de la Hijra, après Qudayd. {cite:ibn-hisham-sira p. 227}
+
+## À propos de cet enregistrement
+Le registre mentionne vingt hommes des Muhajirun, Dhu al-Qa'da de l'année 1, al-Kharrar près d'al-Juhfa, la caravane passant un jour plus tôt, et al-Miqdad ibn Amr portant la bannière blanche ; l'avis mentionne huit hommes et rien de tout cela. {cite:ibn-hisham-sira p. 285}

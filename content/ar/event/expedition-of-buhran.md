@@ -1,14 +1,26 @@
 ---
 id: event/expedition-of-buhran
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/expedition-of-buhran.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02p", source: "source/ibn-hisham-sira, pp. 369, 375, 644" }
 ---
 ## موجز
-كانت حملة البهران دورية قتالية كبيرة مكونة من ثلاثمائة مقاتل قادها النبي في ربيع الخير 3 ه ⁦(أكتوبر 624 م)⁩ إلى أرض تسمى [[place/buhran|بوهران]] — موقع تعدين في الحجاز، في منطقة الفرع بين مكة والمدينة. {cite:mubarakpuri-raheeq p. 245}
+بعد غزوة ذي أمر خرج النبي [[person/muhammad|محمد]] يريد [[group/quraysh|قريش]]، واستعمل على [[place/medina|المدينة المنورة]] [[person/abd-allah-ibn-umm-maktum|عبد الله بن أم مكتوم]]. {cite:ibn-hisham-sira p. 369}
+وبلغ [[place/buhran|بحران]] معدناً ب[[place/hijaz|الحجاز]] من ناحية الفرع، فأقام بها شهر ربيع الآخر وجمادى الأولى، ثم رجع ولم يلق كيداً. {cite:ibn-hisham-sira p. 369}
 
-## الهدف والمسيرة
-غادر النبي [[person/ibn-umm-maktum|عبد الله بن أم مكتوم]] مسؤول عن [[place/medina|المدينة]] وخرجوا بهدف مراقبة قريش وبني سليم، وتأمين الطرق ومنع أي تجمع يهدد المدينة. {cite:mubarakpuri-raheeq p. 245} {cite:zad-al-maad 2/91}
+## الخبر
+قال ابن إسحاق إن الخروج كان بعد ذي أمر وإن قريشاً كانت المقصد. {cite:ibn-hisham-sira p. 369}
+وزاد ابن هشام أن النبي استعمل على المدينة ابن أم مكتوم. {cite:ibn-hisham-sira p. 369}
+وقال ابن إسحاق إن النبي بلغ بحران معدناً بالحجاز من ناحية الفرع، فأقام بها شهر ربيع الآخر وجمادى الأولى، ثم رجع إلى المدينة ولم يلق كيداً. {cite:ibn-hisham-sira p. 369}
+ويذكر موضع لاحق أن إقامته بعد قدومه من بحران كانت جمادى الآخرة ورجباً وشعبان ورمضان، وأن قريشاً غزته بأحد في شوال سنة ثلاث. {cite:ibn-hisham-sira p. 375}
 
-بقي النبي في بوهران خلال شهور ربيع الخير وجمادة العلا في السنة الثالثة من الهجرة، ولم يواجه كمين أو معركة، وأعاد الجيش بأمان إلى المدينة. {cite:mubarakpuri-raheeq p. 245} {cite:ibn-hisham-sira 2/50}
+## ما يقوله وما لا يقوله
+لا يذكر الخبر سنة للغزوة، وإنما تستفاد سنة ثلاث من الإشارة اللاحقة إلى أحد. {cite:ibn-hisham-sira p. 375}
+ولا يعطي عدداً للخارجين، ولا يسمي لواءً ولا حاملاً له. {cite:ibn-hisham-sira p. 369}
+ولا يذكر قتالاً ولا قتلى ولا غنيمة. {cite:ibn-hisham-sira p. 369}
+وليس فيه أن جماعة تجمعت ببحران، ولا أنه خرج لاعتراض قافلة بعينها؛ فمقصده المسمى قريش. {cite:ibn-hisham-sira p. 369}
+
+## عن هذا السجل
+يجعل السجل المتحفي الخارجين ثلاثمائة، ويتحدث عن حشود لقريش ولبني سليم بناحية الفرع. {cite:ibn-hisham-sira p. 369}
+ولا يعطي الخبر عدداً، ولا يسمي خصماً غير قريش، ولا يذكر بني سليم. والصفحة تتبع الخبر. {cite:ibn-hisham-sira p. 369}
