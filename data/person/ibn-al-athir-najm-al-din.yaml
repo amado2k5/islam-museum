@@ -2,32 +2,34 @@ id: person/ibn-al-athir-najm-al-din
 class: person
 label: { ar: "ابن الأثير نجم الدين", en: "Ibn al-Athir Najm al-Din", es: "Ibn al-Athir Najm al-Din", fr: "Ibn al-Athir Najm al-Din", ur: "ابن اثیر نجم الدین" }
 names:
-  - { kind: full, lang: ar, value: "أحمد بن إسماعيل بن سعيد بن عبد الكريم الشيباني" }
+  - { kind: full, lang: ar, value: "أحمد بن إسماعيل بن أحمد بن سعيد" }
   - { kind: laqab, lang: ar, value: "نجم الدين" }
-  - { kind: nisba, lang: ar, value: "الجزري" }
+  - { kind: nisba, lang: ar, value: "الحلبي" }
+  - { kind: nisba, lang: ar, value: "القاهري" }
 gender: male
-roles: [writer, scholar]
+roles: [writer]
 traditions: [sunni]
-died: { edtf: "1336", hijri: "0737", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1336", hijri: "0737", calendar: julian, precision: year, status: tradition, note: "737 AH (1336 CE) after al-Zirikli, al-A'lam vol. 1 p. 97 {cite:al-aalam vol. 1 p. 97}; the Mawsu'at A'lam al-Ulama wa-l-Udaba gives the same year.", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "الكاتب نجم الدين أحمد بن إسماعيل بن سعيد الشيباني الجزري؛ من سلالة ابن الأثير الجزري، اشتهر بأدب الإنشاء والترسل وعمل بدواوين عصره بالموصل."
-  en: "The chancery writer Najm al-Din Ahmad ibn Isma'il ibn Sa'id al-Jazari al-Shaybani, of the Ibn al-Athir family; known for the art of insha' (official letter-writing) and served the chanceries of his day at Mosul."
-  es: "El escribano de la cancillería Najm al-Din Ahmad ibn Isma'il ibn Sa'id al-Jazari al-Shaybani, de la familia Ibn al-Athir; conocido por el arte del insha' (redacción de cartas oficiales) y sirvió en las cancillerías de su época en Mosul."
-  fr: "Le rédacteur de chancellerie Najm al-Din Ahmad ibn Isma'il ibn Sa'id al-Jazari al-Shaybani, de la famille Ibn al-Athir; connu pour l'art de l'insha' (rédaction de lettres officielles) et a servi les chancelleries de son époque à Mossoul."
-  ur: "چانسری مصنف نجم الدین احمد بن ابن ابن سعید الجزاری الشیبانی، ابن الثیر خاندان سے؛ انشا ⁦(سرکاری خط لکھنے)⁩ کے فن کے لیے جانا جاتا ہے اور موصل میں اپنے دور کے درباریوں کی خدمت کرتا تھا۔"
-  tr: "Yazar Necmeddin Ahmed bin İsmail ibn Sa'id al-Shaybani al-Jazari; İbn al-Athir al-Jazari'nin soyundan gelen, yazı ve yazışma edebiyatıyla ünlüydü ve döneminin Musul'daki diwanlarında çalıştı."
-  id: "Penulis Najm al-Din Ahmad ibn Ismail ibn Sa'id al-Shaybani al-Jazari; keturunan Ibn al-Athir al-Jazari, terkenal dengan sastra komposisi dan korespondensi serta bekerja di kalangan diwan pada masanya di Mosul."
+  ar: "أحمد بن إسماعيل بن أحمد بن سعيد، نجم الدين ابن الأثير ⁦(توفي 737هـ)⁩، حلبي الأصل قاهري، من كتّاب الإنشاء بمصر ومن الحاضرين دار العدل بين يدي السلطان، وهو ابن عماد الدين ابن الأثير؛ اختصر في «جوهر الكنز» كتاب أبيه «كنز البراعة»؛ وهو غير المؤرخ الموصلي عز الدين ابن الأثير الجزري {cite:al-aalam vol. 1 p. 97}."
+  en: "Ahmad ibn Isma'il ibn Ahmad ibn Sa'id, Najm al-Din ibn al-Athir (died 737 AH), of Aleppan origin and a Cairene, a secretary of insha' (chancery writing) in Egypt who attended the court of justice before the sultan and the son of Imad al-Din ibn al-Athir; he abridged his father's Kanz al-bara'a in Jawhar al-kanz; not the Mosul historian Izz al-Din ibn al-Athir al-Jazari {cite:al-aalam vol. 1 p. 97}."
+  es: "Ahmad ibn Ismail ibn Ahmad ibn Sa'id, Najm al-Din ibn al-Atir (m. 737 AH), de origen aleppino y cairota, secretario de insha' (redacción de cancillería) en Egipto que asistía al tribunal de justicia ante el sultán, e hijo de Imad al-Din ibn al-Atir; abrevió el Kanz al-bara'a de su padre en Jawhar al-kanz; no es el historiador de Mosul Izz al-Din ibn al-Atir al-Yazari {cite:al-aalam vol. 1 p. 97}."
+  fr: "Ahmad ibn Isma'il ibn Ahmad ibn Sa'id, Najm al-Din ibn al-Athir (mort en 737 H), d'origine alépine et cairote, secrétaire d'insha' (rédaction de chancellerie) en Égypte qui assistait au tribunal de justice devant le sultan, et fils d'Imad al-Din ibn al-Athir ; il abrégea le Kanz al-bara'a de son père dans Jawhar al-kanz ; il n'est pas l'historien de Mossoul Izz al-Din ibn al-Athir al-Jazari {cite:al-aalam vol. 1 p. 97}."
+  ur: "احمد بن اسماعیل بن احمد بن سعید، نجم الدین ابن الاثیر ⁦(وفات 737ھ)⁩، اصلاً حلب کے اور قاہرہ کے رہنے والے، مصر میں انشاء کے کاتب جو سلطان کے سامنے دارِ عدل میں حاضر ہوتے تھے اور عماد الدین ابن الاثیر کے بیٹے؛ «جوہر الکنز» میں انہوں نے والد کی «کنز البراعۃ» کا اختصار کیا؛ وہ موصل کے مؤرخ عز الدین ابن الاثیر الجزری نہیں ہیں {cite:al-aalam vol. 1 p. 97}۔"
+  tr: "Ahmed b. İsmâil b. Ahmed b. Saîd, Necmeddin İbnü'l-Esîr (ö. 737 H.); aslen Halepli, Kahire'de yaşamış, Mısır'da ins'â kâtibi, sultanın huzurunda adalet divanına katılan ve İmâdüddîn İbnü'l-Esîr'in oğlu; babasının Kenzü'l-berâa'sını Cevherü'l-kenz'de özetledi; Musullu tarihçi İzzüddîn İbnü'l-Esîr el-Cezerî değildir {cite:al-aalam vol. 1 p. 97}."
+  id: "Ahmad bin Ismail bin Ahmad bin Sa'id, Najmuddin Ibnu al-Atsir (wafat 737 H), berasal dari Aleppo dan tinggal di Kairo, sekretaris insya' (penulisan kanselerai) di Mesir yang menghadiri majelis keadilan di hadapan sultan, dan putra Imaduddin Ibnu al-Atsir; ia meringkas Kanz al-Bara'ah karya ayahnya dalam Jauhar al-Kanz; ia bukan sejarawan Mosul Izzuddin Ibnu al-Atsir al-Jazari {cite:al-aalam vol. 1 p. 97}."
 wings: [people]
 themes: [literature]
-periods: [period/mongol-post-mongol]
-regions: [levant-iraq]
+periods: [period/crusades-ayyubid-mamluk]
+regions: [egypt-nile]
 story_roles:
-  - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { role: official, status: tradition, sources: [source/al-aalam] }
 faith:
-  - { value: sunni, basis: tradition, note: "من بيت ابن الأثير العلمي بالموصل؛ يُسجَّل ضمن الإطار السني للمتحف." }
+  - { value: sunni, basis: tradition, note: "لم يذكر الزركلي مذهبه؛ أبوه عماد الدين شافعي عنده؛ يُسجَّل ضمن الإطار السني للمتحف." }
 relations:
-  - { type: lived_in, target: place/mosul }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  - { type: lived_in, target: place/cairo, confidence: medium, note: "Al-Zirikli, vol. 1 p. 97: al-Qahiri, a secretary of insha' in Egypt", sources: [source/al-aalam] }
+  - { type: child_of, target: person/ibn-al-athir-imad-al-din, confidence: high, note: "Al-Zirikli, vol. 1 p. 97: abridged his father's Kanz al-bara'a; vol. 1 p. 309 names his son Ahmad ibn Isma'il as the abridger", sources: [source/al-aalam] }
+sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba]
 status:
   review: published
   completeness: 3
