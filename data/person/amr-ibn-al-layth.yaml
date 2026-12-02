@@ -12,6 +12,6 @@ relations:
   - { type: ruled_over, target: place/sijistan, note: "Saffarid amir invested beyond the Balkh river.", sources: [source/muntazam-ibn-al-jawzi], confidence: high }
   - { type: traveled_to, target: place/balkh, note: "Defeated and taken at Balkh in 287.", sources: [source/muntazam-ibn-al-jawzi], confidence: medium }
   - { type: traveled_to, target: place/baghdad, note: "Brought to Baghdad a prisoner; his gifts had been paraded there earlier.", sources: [source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi], confidence: medium }
-sources: [source/muntazam-ibn-al-jawzi, source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab]
+sources: [source/muntazam-ibn-al-jawzi, source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/al-aalam]
 provenance: { layer: own-research, generated_by: "Claude (Haiku 5.5) from Apple Vision OCR of Tabari, batch 7", sources: [source/tabari-tarikh-abu-al-fadl] }
 status: { review: draft, completeness: 2, generated_by: "body pages read; Claude (Haiku 5.5)" }

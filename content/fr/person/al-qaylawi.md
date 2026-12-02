@@ -2,17 +2,24 @@
 id: person/al-qaylawi
 lang: fr
 source_lang: en
-translation_of: ar@66a9ca95de4f646b29f184e9c69c538fc023b2b4
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-11
-  source: content/en/person/al-qaylawi.md and localized fields from data/person/al-qaylawi.yaml
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-2-translate, source: "Ibn al-Imad, Shadharat al-Dhahab (extracted text)" }
+status: { review: published }
 ---
 ## Izz al-Din al-Qaylawi
 
-Izz al-Din ʿAbd al-Salam ibn Ahmad al-Qaylawi, un imam hanafite et érudit qui vivait au Caire. Il est né vers 780 de l’hégire à l'est de Bagdad. Il a mémorisé des livres de jurisprudence, les principes du droit, la grammaire et la rhétorique, et a entendu al-Bukhari d'Ibn al-Jardi. Il est ensuite devenu un hanafite et a pris les principes du droit, de la grammaire, de la médecine et du droit de l'héritage des cheikhs de Bagdad. Plus tard, il voyagea dans les pays des Perses après que Dieu l’eut sauvé de la grande épreuve de Timur Lang. Il est resté avec Diya al-Din al-Harawi, le Hanafi, puis s'est rendu à Arzinjan à Rum, où il a pris le soufisme de Shaykh Bar 'Ali al-Sivasi. Il est ensuite entré en Syrie, à Alep et à Jérusalem, où il a rencontré Shihab al-Din Ibn al-Haym, puis s'est rendu au Caire, où il a pris des hadiths d'al-Wali al-IraqIraqi et a enseigné. Les gens suivaient constamment ses leçons et en bénéficiaient grandement.
+Izz al-Din ʿAbd al-Salam ibn Ahmad al-Qaylawi, imam et savant hanafite établi au Caire. Il naquit vers 780 de l'Hégire sur la rive orientale de Bagdad ; il mémorisa des livres de jurisprudence, de principes du droit, de grammaire et de rhétorique, et entendit al-Bukhari auprès d'Ibn al-Jardi. Il devint ensuite hanafite et reçut des shaykhs de Bagdad l'enseignement des principes du droit, de la grammaire, de la médecine et du droit successoral. Il partit ensuite vers les terres persanes, après que Dieu l'eut sauvé de la grande épreuve de Timur Lang, et s'attacha à Diya al-Din al-Harawi, le hanafite ; puis il se rendit à Arzinjan, en terre de Rum, où il reçut le soufisme du shaykh Yar ʿAli al-Sivasi. Il entra ensuite en Syrie, à Alep et à Jérusalem, où il rencontra Shihab al-Din Ibn al-Haym, puis gagna le Caire, où il reçut le hadith d'al-Wali al-ʿIraqi et enseigna. Les gens assistaient constamment à ses leçons et profitèrent beaucoup de lui.
 
-C’était un homme bon et ascète qui préférait s’éloigner des gens, vivre avec chasteté et subvenir à ses besoins en cultivant. Il n'a jamais gagné une part des dirigeants de son temps. Il avait beaucoup de discipline et de patience dans les affaires des gens et leur dureté, et il ne se préoccupait pas d'écrire des livres. Il est mort au Caire en Ramadan 859 de l’hégire, après avoir dépassé quatre-vingts ans {cite:shadharat-dhahab p. 294-295}.
+C'était un homme bon et ascète, qui préférait se tenir à l'écart des gens, vivre dans la chasteté et subvenir à ses besoins par des cultures qu'il faisait lui-même. Il n'obtint aucune part des dirigeants de son temps ; il avait une grande discipline et une grande patience face aux affaires des gens et à leur dureté, et il ne se soucia pas d'écrire. Il mourut au Caire au mois de Ramadan 859 de l'Hégire, ayant dépassé quatre-vingts ans {cite:shadharat-dhahab p. 294-295}.
+
+## Chez Ibn al-Imad : son nisba et sa naissance
+Dans Shadharat al-Dhahab, parmi les décès de 859 de l'Hégire, Ibn al-Imad cite Izz al-Din Abd al-Salam ibn Ahmad ibn Abd al-Mun'im ibn Muhammad ibn Ahmad al-Qaylawi, imam hanafite et savant éminent établi au Caire ; il précise la prononciation du nisba (qaf, puis un ya sukun, puis un lam voyelle fatha, et après le waw le ya de relation) et dit qu'il renvoie à un village de la terre de Bagdad appelé Qaylawayh, comme Naftawayh. {cite:shadharat-dhahab vol. 9 p. 430} Il cite Burhan al-Din al-Biqa'i dans Unwan al-zaman : il naquit vers 780 de l'Hégire sur la rive orientale de Bagdad, y récita le Coran selon la transmission d'Asim, mémorisa des livres de jurisprudence, de principes du droit, de grammaire, de rhétorique et d'autres matières, et mémorisa énormément. {cite:shadharat-dhahab vol. 9 p. 430}
+
+## Chez Ibn al-Imad : ses maîtres à Bagdad
+Il rapporte qu'il entendit le Sahih d'al-Bukhari du shaykh Muhammad ibn al-Jardi et reçut de lui le fiqh hanbalite, ainsi que du shaykh Abd Allah ibn Aziz, du shaykh Mahmud dit Kariker, et d'autres ; il étudia aussi le fiqh chafiite, puis devint hanafite. {cite:shadharat-dhahab vol. 9 p. 430} Il reçut les principes du droit du shaykh Ahmad al-Dawalibi, la grammaire du shaykh Ahmad ibn al-Miqdad et d'autres, {cite:shadharat-dhahab vol. 9 p. 430} la médecine d'al-Muwaffaq al-Hamadhani et le droit successoral du shaykh Abd al-Qadir al-Wasiti, et il en tira profit pour d'autres choses encore. {cite:shadharat-dhahab vol. 9 p. 430-431}
+
+## Chez Ibn al-Imad : voyages en Perse, en Anatolie et en Syrie
+Il dit qu'il se rendit en terres persanes après que Dieu l'eut sauvé de la grande épreuve de Timur, fréquenta le hanafite Diya al-Din al-Harawi et reçut de lui le fiqh hanafite après avoir mémorisé le Majma' al-Bahrayn, et lut de nombreuses sciences auprès d'autres maîtres. {cite:shadharat-dhahab vol. 9 p. 431} Une note de l'édition identifie le Majma' al-Bahrayn wa-multaqa al-nahrayn comme un ouvrage sur le droit hanafite de Muzaffar al-Din Ahmad ibn Ali ibn Taghlib, connu sous le nom d'Ibn al-Sa'ati, mort en 694 de l'Hégire. {cite:shadharat-dhahab vol. 9 p. 431} Il se rendit ensuite à Arzinjan, en Anatolie, où il reçut le soufisme du shaykh Yar Ali al-Sivasi, puis entra en Syrie, à Alep et à Jérusalem, où il rencontra l'exemplaire savant Shihab al-Din Ibn al-Ha'im. {cite:shadharat-dhahab vol. 9 p. 431}
+
+## Chez Ibn al-Imad : le Caire et son caractère
+Il dit qu'il se rendit ensuite au Caire, où il reçut le hadith d'al-Wali al-ʿIraqi, d'al-Jamal al-Hanbali al-Jundi et d'al-Shams al-Shami ; il enseigna en plusieurs lieux du Caire et les gens le fréquentaient sans cesse, en tirant un grand profit. {cite:shadharat-dhahab vol. 9 p. 431} Al-Biqa'i, dans le résumé d'Ibn al-Imad, le décrit comme un homme bon et ascète, qui préférait se tenir à l'écart des gens, vivre dans la chasteté et se nourrir de cultures qu'il faisait pousser ; il ne reçut aucune équité des dirigeants de son temps en matière de biens terrestres, eut une grande discipline et supporta patiemment les soucis et la dureté des gens, et ne se soucia pas d'écrire. {cite:shadharat-dhahab vol. 9 p. 431} Il cite quelques-uns de ses vers, et Ibn al-Imad ajoute qu'il mourut au Caire pendant le Ramadan, ayant dépassé quatre-vingts ans. {cite:shadharat-dhahab vol. 9 p. 431}
