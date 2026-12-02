@@ -2,10 +2,20 @@
 id: place/al-buris-dimashq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-buris-dimashq.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-8-i18n)", model: "SWE-2", run: devin-place-8-mt, source: "content/ar/place/al-buris-dimashq.md", translation: "machine (unreviewed)" }
 ---
-## Özet
-Al-Baris, Şam'ın merkezinde garip bir yapıdır. Al-Mas'udi, onun zamanına kadar ayakta kaldığını ve eski çağlarda şarabın oraya aktığını belirtir. Şairlerin Gassan krallarını övmek için bu yapıdan bahsettiğini belirtir. {cite:muruj-al-dhahab p.555}
 
-Yapım tarihi ve adının nedeni için ek bir kaynağa ihtiyaç vardır.
+## Özet
+El-Bürîs, [[place/damascus|Şam]]'da eski çağlarda içinde şarap akan garip bir yapıdır; Mes'ûdî'nin zamanına kadar şehrin ortasında ayakta kalmıştı ve şairler onu Ma'rib'deki Gassânî kralları ile başkalarını övmek için anar {cite:muruj-al-dhahab p. 555}.
+
+## Konum ve bağlam
+Adı, Mes'ûdî'nin Mürûcü'z-Zeheb'inde Şam'ın harikaları bölümünde, Şam camiisinin aslı hakkındaki sözünden sonra geçer {cite:muruj-al-dhahab p. 555}.
+
+## Metinlerde
+Mes'ûdî der ki: «Ve Şam'da ayrıca el-Bürîs denen garip bir yapı da vardı; o zamana kadar şehrin ortasında duruyordu ve eski çağlarda içinde şarap akardı; şairler de onu Ma'rib'deki Gassânî kralları ile başkalarını övmek için anar» {cite:muruj-al-dhahab p. 555}.
+
+## Doğrulayıcı notları
+- Okunan metin: Mürûcü'z-Zeheb'in OpenITI sayısal çıkarımı (extracted/muruj/muruj.txt); kaynak kaydında esas alınan sayfa numarası basılı baskı sayfası 555'tir.
+- «el-Bürîs» çoğunlukla Şam'daki Burdü'r-Rasîd kapısı olarak yorumlanır; bu bir tayindir ve doğrulanması gerekir; metin onu eskiden içinde şarap akan garip yapı olarak betimler.
