@@ -2,10 +2,19 @@
 id: building/islamic-cultural-center-tempe
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-status:
-  review: published
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/islamic-cultural-center-tempe.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+status: { review: draft }
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/islamic-cultural-center-tempe.md}
 ---
-## Visión general
-El Islamic Cultural Center de Tempe, Arizona, fue construido en 1984 por M. Afzal Ibrahim, y Omar Khalidi lo cuenta entre los «diseños importados» trasplantados desde las tierras del islam. {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 4-5} {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9} Su arquitectura y su decoración se inspiraron en la [[building/dome-of-the-rock|Cúpula de la Roca]] de Jerusalén: un alminar y una cúpula dorada unidos a una estructura de ocho lados revestida de azulejos con aleyas coránicas en caligrafía. {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}
+
+## Resumen
+El Centro Cultural Islámico de Tempe, Arizona, fue construido en 1984 por M. Afzal Ibrahim, inspirado en la Cúpula de la Roca; cuenta con un minarete y una cúpula dorada adosados a una estructura de ocho lados adornada con azulejos {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 4-5}.
+
+## Subtítulos y diseño
+La leyenda de la exposición recoge que el Centro Cultural Islámico de Tempe, Arizona, fue construido en 1984 por M. Afzal Ibrahim; que la mezquita incluye un minarete y una cúpula dorada adosados a una estructura de ocho lados adornada con azulejos que representan versos del Corán, transcritos en caligrafía; y que la arquitectura y la decoración del Centro de Cultura Islámica se inspiraron en la Cúpula de la Roca de Jerusalén {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 4-5}. El pie de foto aparece en la sección "Diseño importado" del catálogo {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 4-5}.
+
+## Su lugar en el ensayo
+El ensayo que acompaña a Omar Khalidi enumera los Centros Culturales Islámicos en Washington, D.C. (1957), Tempe, Arizona (1984) y el Centro Islámico de Virginia en Richmond (1990) como ejemplos de la categoría de "Diseño Importado" — mezquitas que encarnan un diseño tradicional trasplantado íntegramente de tierras islámicas {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 4-5}.
+
+## Notas curatoriales
+- Fuente: Omar Khalidi y David Donnellon, Mezquitas en Estados Unidos de América y Canadá, catálogo fotográfico de la Embajada de EE.U. en Alemania, pie de foto pp. 4-5 (escaneo 5) y ensayo p. 4.

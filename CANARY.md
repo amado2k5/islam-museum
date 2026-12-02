@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- Building packet 4 — 15 mosques and monuments from Djenne to Topkapi, Ottoman Turkey to Cairo and Transoxiana.
 - **A local-model drafting agent for the prose-gaps lane (2 December 2026).** `scripts/research/local_draft.py` runs a language model on the founder's Mac (Ollama) as a fourth, slower drafter named `localmodel`: it reads one dictionary entry of Ibn Khallikan, al-Zirikli or Ibn al-Imad, keeps only facts whose verbatim quote a script finds in the entry, restates them in Arabic and English, and lets a second model delete any sentence it cannot support, so its packets are drafts that a separate verifier still checks before they land. The mailbox script gains the `localmodel` inbox and status file, and understands the commands PAUSE, RESUME, STOP, STATUS, SKIP and PRIORITY, so Claude, Devin and DeepSeek can steer it without a human.
 ### Changed
 - **Any agent can now join the prose-gaps mailbox with one command (2 December 2026).** `comms.py add-agent <name>` registers an agent of any vendor or kind in `comms/agents.txt` and creates its inbox, read folder and status file; the operating-model page also records the large-heap way to run the nine validation checks now that the museum has about 90,000 records.

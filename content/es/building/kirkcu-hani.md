@@ -2,11 +2,19 @@
 id: building/kirkcu-hani
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/kirkcu-hani.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+status: { review: draft }
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/kirkcu-hani.md}
 ---
 
 ## Resumen
-«El Kürkçü Hanı, o Han de los Peleteros, forma parte de la fundación de Mahmut Pasha, construido aproximadamente al mismo tiempo que su mezquita, lo que lo convierte en el han más antiguo de la ciudad. Los peleteros que le dan nombre siguen teniendo sus tiendas justo dentro de la entrada, y Evliya Çelebi, al describir el gran desfile de gremios celebrado por Murat IV en 1636, registra que los peleteros tenían sus tiendas en este han.» {cite:freely-ottoman-architecture-2011 p.141}
+El Kürkçü Hanı en Estambul — el Han de los Peleteros — es el han más antiguo de la ciudad; forma parte de los cimientos de Mahmut Pasha, construido aproximadamente al mismo tiempo que su mezquita, y los peleteros aún mantienen tiendas en su entrada {cite:freely-ottoman-architecture-2011}.
 
-«Originalmente constaba de dos grandes patios. El primero, casi cuadrado, de 45 por 40 metros, tenía unas 45 habitaciones en cada una de sus dos plantas, con una pequeña mezquita en el centro, hoy sustituida por un bloque moderno de viviendas. El segundo patio, al norte, era más pequeño y de forma muy irregular a causa de las calles adyacentes, con unas 30 habitaciones por planta; hoy está casi completamente en ruinas y el resto, deteriorado.» {cite:freely-ottoman-architecture-2011 p.141-142}
+## Atribución y antigüedad
+La llama libremente Kürkçü Hanı, o Han de los Peleteros, también parte de la fundación de Mahmut Pasha, construida aproximadamente al mismo tiempo que su mezquita, lo que la convierte en el han más antiguo de la ciudad {cite:freely-ottoman-architecture-2011}. Los peleteros a los que lleva su nombre aún tienen sus tiendas justo dentro de la entrada; [[person/evliya-celebi|Evliya Çelebi]], describiendo la gran procesión de los gremios comandados por Murat IV en 1636, dice que los peleteros tenían sus tiendas en este han {cite:freely-ottoman-architecture-2011}. Desafortunadamente, parte del han está en ruinas o ha desaparecido y el resto está deteriorado y bastante malacostumbrado {cite:freely-ottoman-architecture-2011}.
+
+## Los dos patios
+Originalmente constaba de dos grandes patios: el primero, casi cuadrado, mide 45 por 40 metros y tenía unas 45 habitaciones en cada una de sus dos plantas, con una pequeña mezquita en el centro ahora sustituida por un feo bloque de pisos modernos {cite:freely-ottoman-architecture-2011}. El segundo patio al norte era más pequeño y de forma muy irregular debido a la disposición de las calles adyacentes; tenía unas 30 habitaciones en cada planta y debía de ser muy atractivo por su irregularidad, pero ahora está casi completamente en ruinas {cite:freely-ottoman-architecture-2011}.
+
+## Notas curatoriales
+- Fuente: John Freely, A History of Ottoman Architecture (WIT Press, 2011), sección 3.4, impresa pp. 126-127 (escaneo 141-142).
