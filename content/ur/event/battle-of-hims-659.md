@@ -2,8 +2,8 @@
 id: event/battle-of-hims-659
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-of-hims-659.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/battle-of-hims-659.md}
 ---
 ## جائزہ
 محرم 659 ہجری میں، جزیرے پر موجود بڑی تعداد میں تاتار جو عین جالوت کے دن سے بچ گئے تھے، جمع ہوئے اور حلب پر حملہ کیا اور پھر حمص کی طرف مارچ کیا۔ {cite:shadharat-dhahab p. 296}

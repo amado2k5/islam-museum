@@ -2,8 +2,8 @@
 id: concept/asnaf-al-nufus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/asnaf-al-nufus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/asnaf-al-nufus.md}
 ---
 ## Genel Bakış
 İbn Haldun, algı yetilerinin düzenli olduğunu tanımlamıştır. İlk olarak, dış duyular araçlarıyla; sonra duyusal şeyleri tek bir durumda algılayan ses duyusu; sonra ise özünün soyut bir şeyini temsil eden hayal gücü. Aracı beyindeki ilk odadır. Sonra bireylerle ilgili anlamları algılayan takdir yetisi ve algılananı depolayan hafıza vardır; onların aracı arka odadır. Sonra düşüncenin gücü gelir, aracı orta odadır.

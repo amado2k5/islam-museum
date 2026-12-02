@@ -2,8 +2,8 @@
 id: concept/asnaf-al-nufus
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asnaf-al-nufus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asnaf-al-nufus.md}
 ---
 ## جائزہ
 ابن خلدون نے وضاحت کی کہ ادراک کی صلاحیتیں منظم ہیں۔ سب سے پہلے، بیرونی حواس اپنے اوزاروں کے ساتھ؛ پھر صحیح حس، جو حسی چیزوں کو ایک ہی حالت میں محسوس کرتی ہے؛ پھر تخیل، جو اپنے جوہر کی کسی تجریدی چیز کی نمائندگی کرتی ہے۔ اس کا آلہ دماغ کا پہلا کمرہ ہے۔ پھر اختیاری صلاحیت ہے، جو افراد سے متعلق معانی کو محسوس کرتی ہے، اور یادداشت، جو جو محسوس کیا گیا ہے اسے محفوظ کرتی ہے؛ ان کا آلہ پچھلا کمرہ ہے۔ پھر سوچ کی طاقت آتی ہے، جس کا آلہ درمیانی کمرہ ہے۔

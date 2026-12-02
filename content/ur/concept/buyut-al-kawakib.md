@@ -2,8 +2,8 @@
 id: concept/buyut-al-kawakib
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/buyut-al-kawakib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/buyut-al-kawakib.md}
 ---
 ## جائزہ
 المسوادی کے مطابق، کچھ نے دعویٰ کیا کہ ان سیاروں کے نام پر سات معزز گھروں میں مقدس گھر ⁦(کعبہ)⁩ ہے، اور وہ کہتے ہیں کہ یہ زحل کا گھر ہے، اسی لیے یہ قائم رہا، کیونکہ زحل کی فطرت مزاحمت ہے۔ اصفہان کے ایک پہاڑ پر مریخ کا گھر ہے، جو ہمیشہ اسے شدت سے رکھتا تھا۔ ہندوستان میں مندوسان کا گھر ہے، جس میں مقناطیسی پتھر موجود ہیں۔ بلخ میں نوبہار ہے، جسے منشیر نے چاند کا نام دیا، اور اس کے پارمیکی محافظ اس عہدے کی علامت تھے۔ صنعاء میں شمدان کا گھر ہے، جو الدهک نے زہرہ کے نام پر تعمیر کیا۔ ان لوگوں نے سیاروں سے مجسمے اور بتیاں حاصل کیں، اور ہر مجسمے کے لیے ایک گھر اور پناہ گاہ تعمیر کی کیونکہ انہوں نے سیاروں کو غائب ہوتے دیکھا اور ان کے دانشمندوں نے انہیں ایسا کرنے کا حکم دیا۔ {cite:muruj-al-dhahab p.537-539}

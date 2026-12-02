@@ -2,8 +2,8 @@
 id: concept/zij-sabi-second-inequality-from-the-moons-elongation
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-second-inequality-from-the-moons-elongation.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-second-inequality-from-the-moons-elongation.md}
 ---
 ## خلاصہ
 دوسرا عدم مساوات، جو چاند کے سورج کے مقابلے میں لمبائی کے بعد آتا ہے، سب سے زیادہ مشاہدہ شدہ کیس میں حدود کے تقریبا دو تہائی اور دو تہائی تک پہنچتا ہے۔ اس منفرد فرق کے علاوہ، کل مقدار تقریبا سات حصے اور چالیس منٹ تک پہنچ جاتی ہے۔ {cite:zij-sabi-nallino-byblion p.79}.

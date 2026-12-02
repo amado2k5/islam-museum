@@ -2,8 +2,8 @@
 id: concept/zij-sabi-cube-measure-for-comparing-bodies
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-cube-measure-for-comparing-bodies.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-cube-measure-for-comparing-bodies.md}
 ---
 ## خلاصہ
 مکعب نما کمبل، یعنی لمبائی کو چوڑائی اور گہرائی سے ضرب دینے کے لیے، اجسام کے سائز کا موازنہ کرنے کے لیے استعمال ہوتا ہے۔ ایسا لگتا ہے کہ سورج کا جسم زمین کے سائز کا تقریبا ایک سو چھ اور ایک آٹھواں گنا ہے، اور اسے چاند سے بھی اسی طرح موازنہ کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.90}.

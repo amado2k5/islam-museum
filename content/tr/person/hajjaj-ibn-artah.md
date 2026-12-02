@@ -2,8 +2,8 @@
 id: person/hajjaj-ibn-artah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/hajjaj-ibn-artah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/hajjaj-ibn-artah.md}
 ---
 ## Özet
 Kufe'den bir yargıç olan El-Haccac ibn İrtah ibn Tevr el-Nakha'i, bir rivayetçi ve hadis ezberciydi; on altı yaşında fetva verdi ve Basra'da yargıç olarak atandı. {cite:al-aalam v.2}

@@ -2,8 +2,8 @@
 id: event/mawdud-assassination-507
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mawdud-assassination-507.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/mawdud-assassination-507.md}
 ---
 ## جائزہ
 سن 507 ہجری میں [[person/mawdud|توسیع شدہ]] موصل کے مالک کو مسجد الحرام میں قتل کر دیا گیا۔ [[place/damascus|دمشق]] باتینی کے قاتل کے ذریعے۔ {cite:tarikh-khulafa-minhaj-1434 p. 661}

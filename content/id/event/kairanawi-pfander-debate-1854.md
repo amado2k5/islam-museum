@@ -2,8 +2,8 @@
 id: event/kairanawi-pfander-debate-1854
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/kairanawi-pfander-debate-1854.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/event/kairanawi-pfander-debate-1854.md}
 ---
 ## Debat – apa yang dikatakan masing-masing pihak
 - **Pfunder**: Ia memulai dengan menyajikan argumen "keseimbangan kebenaran"—Alkitab sebagai bukti itu sendiri: pemenuhan nubuat melalui berbagai perjanjian, dan Islam terlambat untuk mempertanyakan pesan-pesan Kristen paling awal; dan ia mengkritik nilai bukti Al-Quran.

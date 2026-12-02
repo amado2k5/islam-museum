@@ -2,8 +2,8 @@
 id: concept/zij-sabi-planetary-apogee-shifts-with-the-centres-place
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-planetary-apogee-shifts-with-the-centres-place.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-planetary-apogee-shifts-with-the-centres-place.md}
 ---
 ## خلاصہ
 جب دائرے کا مرکز مرکز کے باہر دو نقاط اور دائرے کے نصف سے بھی کم کے درمیان ہو، تو سیارے سے سب سے دور حقیقی نقطہ مرکزی نقطہ سے مختلف ہوتا ہے؛ حقیقی نقطہ اوسط سے اوپر یا نیچے ہوتا ہے، مرکز کی جگہ پر منحصر ہے۔ {cite:zij-sabi-nallino-byblion p.97}.

@@ -2,8 +2,8 @@
 id: event/battle-of-wadi-lakka
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/battle-of-wadi-lakka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/battle-of-wadi-lakka.md}
 ---
 ## Genel Bakış
 Savaş [[person/tariq-ibn-ziyad|Tariq bin Ziyad]] Gotların Kralı Roderick, Ramazan ayının son gecelerinde, Chadona bölgesindeki Lacka Nehri üzerinde. {cite:salabi-umayyad-state-2020 p.69}

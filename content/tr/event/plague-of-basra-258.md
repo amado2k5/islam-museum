@@ -2,8 +2,8 @@
 id: event/plague-of-basra-258
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/plague-of-basra-258.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/plague-of-basra-258.md}
 ---
 ## Özet
 258 Hicri'de, veba salgını Ahwaz ve Irak'ta ortaya çıktı ve Fid sınırlarına yayıldı; bu durum İbn el-Cevzi'nin *Al-Muntadim*'de bildirdiğine göre. {cite:muntazam-ibn-al-jawzi p. 100}

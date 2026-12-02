@@ -2,8 +2,8 @@
 id: event/nizar-rebellion-alexandria-495
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/nizar-rebellion-alexandria-495.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/nizar-rebellion-alexandria-495.md}
 ---
 ## خلاصہ
 خلیفہ المستعلی باللہ کے زمانے میں، ان کے بھائی نزار، جو نزاری تحریک کے ساتھ علموت قلعہ کے ذریعے آئے تھے، فرار ہو کر اسکندریہ میں داخل ہو گئے {cite:shadharat-dhahab p. 402}.

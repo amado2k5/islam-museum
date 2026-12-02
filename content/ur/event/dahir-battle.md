@@ -2,8 +2,8 @@
 id: event/dahir-battle
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/dahir-battle.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/dahir-battle.md}
 ---
 ## جائزہ
 البلدوری بیان کرتے ہیں کہ [[person/muhammad-ibn-al-qasim|محمد بن القاسم]] اس نے مہران کو پل پار کرنے کا طریقہ نکالا، جبکہ داہر اس پل سے توجہ ہٹا رہا تھا۔ [[person/dahir|داہر]] وہ ہاتھی پر اس سے ملے جو ہاتھیوں سے گھرا ہوا تھا، اور شدید لڑائی کی۔ {cite:futuh-buldan-maarif-1407}

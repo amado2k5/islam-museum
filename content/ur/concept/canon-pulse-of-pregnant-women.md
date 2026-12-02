@@ -2,8 +2,8 @@
 id: concept/canon-pulse-of-pregnant-women
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/canon-pulse-of-pregnant-women.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/canon-pulse-of-pregnant-women.md}
 ---
 ## خلاصہ
 پندرہویں باب میں، جو عورت کی عجیب نبض کے بارے میں ہے، ابن سنہ حاملہ عورت کی نبض کو ایک مضبوط ضرورت کے طور پر بیان کرتا ہے جس کی طاقت معتدل ہے {cite:canon-ibn-sina-print-v1 p.181}.

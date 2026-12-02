@@ -2,8 +2,8 @@
 id: place/khawash
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/khawash.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/place/khawash.md}
 ---
 ## Özet
 Khawash ve Quezan, yol üzerindeki altı şehirdir [[place/sijistan|Sigistan'a Gitmek]]. Al-Baldhuri, Abd al-Rahman ibn Samura'nın Wadi al-Anf'ı geçtikten sonra onlara gelip onları zorla fethettiğinden bahseder. Ayrıca bakınız [[place/bust|Bast]]. {cite:futuh-buldan-maarif-1407}

@@ -2,8 +2,8 @@
 id: event/jalal-al-dawla-restored-418
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/jalal-al-dawla-restored-418.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/jalal-al-dawla-restored-418.md}
 ---
 ## خلاصہ
 418 ہجری میں، سپریم کورٹ کے حکام بغداد میں جمع ہوئے اور خلیفہ کے خلاف سازش کی، یہاں تک کہ اس نے ابو کلیگر کو معزول کر دیا، اور خطبے کے دوران جلال الدولہ ابو طاہر کا نام دوبارہ پڑھا گیا {cite:shadharat-dhahab p. 209}.

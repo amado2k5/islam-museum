@@ -2,8 +2,8 @@
 id: event/battle-of-dayr-al-aqul
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/event/battle-of-dayr-al-aqul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/event/battle-of-dayr-al-aqul.md}
 ---
 ## Vue d'ensemble
 al-Mas'udi raconte que Ya'qub ibn al-Layth al-Saffar marcha vers l'Irak en 262 H avec de grandes armées, jusqu'à ce qu'il campe à Dayr al-Aqul, sur les rives du Tigre, entre Wasit et Bagdad. {cite:muruj-al-dhahab p.572-573}

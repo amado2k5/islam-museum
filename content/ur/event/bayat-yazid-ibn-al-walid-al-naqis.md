@@ -2,8 +2,8 @@
 id: event/bayat-yazid-ibn-al-walid-al-naqis
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/bayat-yazid-ibn-al-walid-al-naqis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/bayat-yazid-ibn-al-walid-al-naqis.md}
 ---
 ## جائزہ
 یہ اندراج یزید بن الولید ⁦(الناقس)⁩ کے ساتھ بیعت کے حلف کا احاطہ کرتا ہے، جو سال 126 ہجری میں ہوا۔ {cite:tabari-tarikh-abu-al-fadl j.7 p.262}

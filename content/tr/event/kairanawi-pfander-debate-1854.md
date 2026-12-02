@@ -2,8 +2,8 @@
 id: event/kairanawi-pfander-debate-1854
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/kairanawi-pfander-debate-1854.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/kairanawi-pfander-debate-1854.md}
 ---
 ## Tartışma – her iki tarafın söyledikleri
 - **Pfunder**: "Hakikat dengesi" argümanını sunarak başladı—İncil'i kendi başına kanıt olarak sundu: peygamberliklerin farklı antlaşmalar aracılığıyla gerçekleşmesi ve İslam'ın en erken Hristiyan mesajlarını sorgulamak için çok geç kalması; ve Kur'an'ın delil değerini eleştirdi.

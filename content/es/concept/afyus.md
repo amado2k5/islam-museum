@@ -2,8 +2,8 @@
 id: concept/afyus
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/afyus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/concept/afyus.md}
 ---
 ## Naturaleza y selección
 Pupil aphius, que es una sustancia que constreñe la pupila {cite:canon-ibn-sina-print-v1 p.379}. La nota del editor indica que es el nabo {cite:canon-ibn-sina-print-v1 p.379}. Esto no es lo mismo que afyun, el zumo de amapola, que tiene su propia entrada en este libro.

@@ -2,8 +2,8 @@
 id: concept/zij-sabi-hours-counted-from-noon-at-raqqa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/zij-sabi-hours-counted-from-noon-at-raqqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/concept/zij-sabi-hours-counted-from-noon-at-raqqa.md}
 ---
 ## Resumen
 La primera hora se cuenta desde el mediodía, que comienza el día; la sexta hora cae al atardecer, la duodécima al anochecer, y la cuenta atrás tiene lugar desde el amanecer hasta el mediodía siguiente. {cite:zij-sabi-nallino-byblion p.108}.

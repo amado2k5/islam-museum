@@ -2,8 +2,8 @@
 id: concept/iltimas
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/iltimas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/iltimas.md}
 ---
 ## تعریف
 Eltimas لغوی معنی میں تلاش ہے؛ اس کی بار بار آنے والی شکل کا مطلب ہے بار بار تلاش کرنا۔ تکنیکی طور پر، یہ برابر کے درمیان درخواست ہے، جہاں درخواست دہندہ اور درخواست کنندہ دونوں ایک ہی جگہ پر ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}

@@ -2,8 +2,8 @@
 id: concept/daerat-al-mulk
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/daerat-al-mulk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/daerat-al-mulk.md}
 ---
 ## جائزہ
 ابن خلدون آٹھ سیاسی پٹیاں بیان کرتے ہیں، جو ارسطو کی کتاب میں سیاست سے منسوب کی گئی ہیں۔ یہ آپس میں جڑے ہوئے ہیں، اور ان کا اختتام ان کی ابتدا سے ایک دائرے میں بغیر کسی مقررہ کنارے کے ہے: "دنیا ایک باغ ہے جسے ریاست نے گھیر رکھا ہے؛ ریاست ایک اتھارٹی ہے جس کے ذریعے سنی رہتے ہیں؛ سنت ایک ایسی سیاست ہے جو بادشاہ کے زیر انتظام ہے؛ بادشاہ ایک ایسا نظام ہے جسے فوج سہارا دیتا ہے؛ فوج دولت پر منحصر معاون ہے؛ دولت ایک جزو ہے جو رعایا جمع کرتا ہے؛ رعایا انصاف کے ذریعے متحد خادم ہیں؛ اور انصاف وہ ہے جو دنیا کے ستونوں کے ذریعے مانوس اور نافذ کیا جاتا ہے۔" پھر ہم بیان کے آغاز پر واپس آتے ہیں۔ اسی معنی میں، بادشاہ بہرام ابن بہرام کہتے ہیں: بادشاہت کی طاقت قانون کے بغیر مکمل نہیں ہوتی؛ شریعت بغیر بادشاہت کے مستحکم نہیں ہوتی؛ بادشاہ کو انسانوں کے بغیر جلال نہیں ملتا؛ لوگ دولت کے بغیر آباد نہیں ہو سکتے؛ دولت کا کوئی راستہ نہیں سوائے زراعت کے؛ اور زراعت کا کوئی راستہ نہیں سوائے انصاف کے۔ اور بادشاہ انوشیروان کا قول: فوج کے پاس فوج ہے، سپاہی دولت سے، دولت زمین کے ٹیکس سے، زمین ٹیکس زراعت سے، زراعت انصاف کے ذریعے؛ سب کا سربراہ حکمران کا اپنے رعایا کی حالت پر نگرانی ہے۔ ابن خلدون کا ماننا ہے کہ کتاب ان اصولوں اور تفصیلات کو ارسطو یا اصولوں کی تعلیم کے بغیر بیان کرتی ہے، اور ابن المقافی کے خطوط اور ابو بکر الطرطوشی کی کتاب *سراج الملک* میں ان کے کئی سوالات خطبے کے انداز میں شامل ہیں۔ {cite:muqaddima-ibn-khaldun p.44-45}

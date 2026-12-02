@@ -2,8 +2,8 @@
 id: place/archidona
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/place/archidona.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/place/archidona.md}
 ---
 ## Résumé
 Selon Al-Idrisi, c'est une ville située entre Malaga et Córdoba, à trente-cinq miles de lui et de Malaga. Il est indiqué qu'après le règne d'Ibn Abi Amir, il fut évacué par les rebelles en Andalousie. {cite:nuzhat-al-mushtaq-2002 p.570}

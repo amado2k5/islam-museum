@@ -2,8 +2,8 @@
 id: event/killing-of-badr-the-mutadids-slave
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/killing-of-badr-the-mutadids-slave.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/event/killing-of-badr-the-mutadids-slave.md}
 ---
 ## Visión general
 En el año 289 H, al-Tabari menciona el asesinato de Badr, esclavo del califa al-Mu'tadid. {cite:tabari-tarikh-abu-al-fadl j.10 p.89}

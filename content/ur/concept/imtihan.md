@@ -2,8 +2,8 @@
 id: concept/imtihan
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/imtihan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/imtihan.md}
 ---
 ## تعریف
 امتیازان، جو جڑ "کام" یا "خدمت" سے ماخوذ ہے، کسی چیز کے استعمال یا زوال کو ظاہر کرتا ہے۔ فقیہ اسے دو معنوں میں استعمال کرتے ہیں: تجارت ⁦(پیشہ ورانہ رویے)⁩ اور سود خوری ⁦(ابتدال)⁩، جس کا مطلب ہے کسی چیز کے استعمال کو روکنا نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}

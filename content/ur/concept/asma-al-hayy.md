@@ -2,11 +2,11 @@
 id: concept/asma-al-hayy
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-hayy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-hayy.md}
 ---
 ## جائزہ
-زندہ — ابدی زندگی۔ یہ اللہ کے سب سے خوبصورت ناموں کی فہرست میں نمبر 62 پر ہے جو ابو حریرہ کی حدیث میں الترمذی میں آتی ہے {cite:jami-al-tirmidhi} ; ابن قیم الجوزیہ نے ان ناموں کی وضاحت کے لیے 'تفہیم کی وضاحت' سے ایک باب مختص کیا {cite:jala-afham-ibn-qayyim}.
+زندہ — ابدی زندگی۔ یہ اللہ کے سب سے خوبصورت ناموں کی فہرست میں نمبر 62 پر ہے جو ابو حریرہ کی حدیث میں الترمذی میں آتی ہے {cite:jami-al-tirmidhi}; ابن قیم الجوزیہ نے ان ناموں کی وضاحت کے لیے 'تفہیم کی وضاحت' سے ایک باب مختص کیا {cite:jala-afham-ibn-qayyim}.
 
 ## قرآن میں
 یہ نام قرآن میں خاص طور پر درج ذیل میں آتا ہے: [[passage/quran-10-31|10:31]]، [[passage/quran-2-255|2:255]]، [[passage/quran-25-58|25:58]]، [[passage/quran-3-2|3:2]]، [[passage/quran-3-27|3:27]]، [[passage/quran-30-19|30:19]]، [[passage/quran-40-65|40:65]]، [[passage/quran-6-95|6:95]].

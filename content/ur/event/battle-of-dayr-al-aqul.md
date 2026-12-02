@@ -2,8 +2,8 @@
 id: event/battle-of-dayr-al-aqul
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-of-dayr-al-aqul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/battle-of-dayr-al-aqul.md}
 ---
 ## جائزہ
 المسعودی روایت کرتے ہیں کہ یعقوب بن اللیث الصفار نے 262 ہجری میں بڑی فوجوں کے ساتھ عراق کی طرف مارچ کیا، یہاں تک کہ اس نے دیر العاقل میں، جو دریائے دجلہ کے کنارے، واسط اور بغداد کے درمیان خیمہ لگایا۔ {cite:muruj-al-dhahab p.572-573}

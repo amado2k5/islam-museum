@@ -2,8 +2,8 @@
 id: concept/zij-sabi-equation-tables-for-the-planets
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-equation-tables-for-the-planets.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-equation-tables-for-the-planets.md}
 ---
 ## خلاصہ
 البطانی سیاروی مساوات کی جدولیں ترتیب دیتا ہے: چھٹا اوسط مساوات دیتا ہے، پانچواں تقسیم کی مقدار، ساتواں اضافہ کی مقدار، چوتھا اضافہ یا کمی کے منٹ، اور تیسرا دونوں مراکز کے درمیان اپوجی اور مرکز کے مساوات۔ {cite:zij-sabi-nallino-byblion p.95}.

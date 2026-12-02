@@ -2,8 +2,8 @@
 id: person/stephen-iii-moldavia
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/stephen-iii-moldavia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/stephen-iii-moldavia.md}
 ---
 ## خلاصہ
 اسٹیفن، مسٹر مولڈاویا ⁦(بوگدان)⁩ کے تحت [[person/mehmed-ii|محمد دوم]] {cite:dawlat-uthmaniyya-salabi p. 135}.

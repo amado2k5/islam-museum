@@ -2,8 +2,8 @@
 id: building/sharaf-al-dawla-observatory
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/sharaf-al-dawla-observatory.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/building/sharaf-al-dawla-observatory.md}
 ---
 ## جائزہ
 سلطان البوئی کی طرف سے حکم دیا گیا مشاہدہ [[person/sharaf-al-dawla|ریاست کی عزت]] میں [[place/baghdad|بغداد]] 378 ہجری میں، جو المأمون نے اپنے دور میں کیا تھا۔ {cite:muntazam-ibn-al-jawzi j.7 p.145}

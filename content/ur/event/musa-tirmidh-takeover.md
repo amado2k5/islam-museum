@@ -2,8 +2,8 @@
 id: event/musa-tirmidh-takeover
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/musa-tirmidh-takeover.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/musa-tirmidh-takeover.md}
 ---
 ## جائزہ
 بیلادوری رپورٹ میں ذکر ہے کہ [[person/musa-ibn-abdallah-ibn-khazim|موسیٰ بن عبداللہ بن خاظم السلامی]] وہ سمرقند گئی، جہاں اس نے حکومت کی، [[person/tarkhun|تاریکھون]]، اس کی عزت دکھائی۔ بعد میں، تارکون نے اسے نکال دیا جب اس کے ایک ساتھی نے ایک سوغدی شخص کو قتل کر دیا۔ {cite:futuh-buldan-maarif-1407}

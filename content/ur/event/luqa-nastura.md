@@ -2,8 +2,8 @@
 id: event/luqa-nastura
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/luqa-nastura.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/luqa-nastura.md}
 ---
 ## جائزہ
 المسعودی کے مطابق، نبی خدیجہ کے تجارتی امور کے لیے شام گئے، ان کے ساتھ ان کی خادمہ میسارہ بھی تھی۔ راہب نستور نے ان کی تنہائی سے ان کی نگرانی کی جبکہ ایک بادل انہیں سورج سے بچا رہا تھا، دعویٰ کرتے ہوئے کہ وہ نبی اور آخری نبی ہیں۔ {cite:muruj-al-dhahab p. 569-570}

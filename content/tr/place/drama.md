@@ -2,8 +2,8 @@
 id: place/drama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/drama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/place/drama.md}
 ---
 ## Genel Bakış
 Alman Arkeoloji Enstitüsü, Drama'yı bölgesel bölgede yerleşim alanı ve arkeolojik alan olarak kaydetmektedir. {cite:idai-gazetteer 2099673}

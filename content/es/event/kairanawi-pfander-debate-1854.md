@@ -2,8 +2,8 @@
 id: event/kairanawi-pfander-debate-1854
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/kairanawi-pfander-debate-1854.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/event/kairanawi-pfander-debate-1854.md}
 ---
 ## El debate: lo que dijo cada partido
 - **Pfander**: comenzó presentando el argumento del «Equilibrio de la Verdad» – la Biblia como prueba en sí misma: cumplimiento de profecías a través de los diversos Testamentos, y el Islam llegando demasiado tarde para cuestionar la transmisión cristiana más antigua; criticó el valor probatorio del Corán.

@@ -2,8 +2,8 @@
 id: event/harun-ransoms-and-conquests
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/harun-ransoms-and-conquests.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/harun-ransoms-and-conquests.md}
 ---
 ## Genel Bakış
 Al-Siuti şunu belirtti [[person/harun-al-rashid|Al-Rasheed]] Romalılar, topraklarında hiçbir Müslüman esir kalmaması için 189 Hicri'de fidye talep etti. {cite:tarikh-khulafa-minhaj-1434 p.463}
