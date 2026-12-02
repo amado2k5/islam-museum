@@ -2,14 +2,15 @@
 id: event/battle-of-wadi-lakka
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-of-wadi-lakka.md}
 ---
-## موجز
-[[person/tariq-ibn-ziyad|طارق بن زیاد]] اور قوط کے بادشاہ لذریق کے درمیان شذونہ کے علاقے میں نہرِ لکہ پر ہونے والی لڑائی، رمضان سنہ 92ھ کی آخری راتوں میں۔ {cite:salabi-umayyad-state-2020 p.69}
+## جائزہ
+جنگ کے درمیان [[person/tariq-ibn-ziyad|طارق بن زیاد]] روڈریک، گوٹھوں کا بادشاہ، چادونا کے علاقے میں لاکا دریا کے کنارے، رمضان 92 ہجری کی آخری راتوں میں۔ {cite:salabi-umayyad-state-2020 p.69}
 
-## معرکہ
-کتاب بیان کرتی ہے کہ جنگ آٹھ دن جاری رہی، جس میں تین ہزار مسلمان شہید ہوئے۔ پھر قوط کو شکست ہوئی، اور کہا گیا ہے کہ لذریق دریا میں غرق ہو گیا۔ {cite:salabi-umayyad-state-2020 p.69}
+## جنگ
+کتاب کہتی ہے کہ جنگ آٹھ دن جاری رہی، جس میں تین ہزار مسلمانوں نے گواہ بنے۔ پھر گوتھ شکست کھا گئے، اور کہا جاتا ہے کہ روڈریک ڈوب گیا۔ {cite:salabi-umayyad-state-2020 p.69}
 
-طارق نے لڑائی کا میدان احتیاط سے چنا؛ انھوں نے اپنا میمنہ جھیل کی طرف اور میسرہ وادی کی طرف رکھا، اور پشت رتینا کے پہاڑوں میں رکھی۔ {cite:salabi-umayyad-state-2020 p.69}
+طارق نے میدان جنگ کا انتخاب احتیاط سے کیا: اس نے اپنا دایاں پر جھیل پر، بایاں پر وادی میں، اور پچھلا حصہ رتینا پہاڑوں میں رکھا۔ {cite:salabi-umayyad-state-2020 p.69}
 
-اس کتاب میں میلادی تاریخ مذکور نہیں ہے۔
+کتاب میں گریگورین تاریخ کا ذکر نہیں ہے۔

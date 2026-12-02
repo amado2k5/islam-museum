@@ -1,26 +1,28 @@
 ---
 id: concept/nasrin
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/nasrin.md}
 ---
 
 ## الماهية والاختيار
-هو كالياسمين في القوة وأضعف منه، وكالنرجس، ودهنه قريب القوة من دهن الياسمين وأضعف {cite:canon-ibn-sina-print-v1 p.576}.
+إنه مثل الياسمين في القوة وأضعف، ويشبه النرجس؛ زيته قريب من زيت الياسمين في القوة وأضعف {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## الطبع
-حار يابس في الثانية {cite:canon-ibn-sina-print-v1 p.576}.
+حار وجاف من الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## الأفعال والخواص
-كل أصنافه منق ملطف، وزهره أخص بذلك {cite:canon-ibn-sina-print-v1 p.576}.
+جميع أنواعه تطهر وتخفف، وأزهارها بشكل خاص {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## آلات المفاصل
-ينفع من برد العصب فيما يقال {cite:canon-ibn-sina-print-v1 p.576}.
+يقال إنه يساعد في تخفيف برودة العصب {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## أعضاء الرأس
-يقتل الديدان في الآذان، وينفع من الطنين والدوي، وينفع من وجع الأسنان، والبري تلطخ به الجبهة فيسكن الصداع. وأصنافه تفتح سدد المنخرين {cite:canon-ibn-sina-print-v1 p.576}.
+يقتل الديدان في الأذنين، ويساعد على الطنين والرنين وآلام الأسنان؛ النوع البري يدهش على الجبهة ويهدأ الصداع. يفتح نوعه انسدادات في فتحتي الأنف {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## أعضاء الصدر والنفس
-ينفع أورام الحلق واللوزتين {cite:canon-ibn-sina-print-v1 p.576}.
+يساعد في تورم الحلق واللوزتين {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## أعضاء الغذاء
-يسكن القيء إذا شرب، والمقدار المذكور لا ينقل هنا، ويسكن الفواق، وخصوصاً البري منه {cite:canon-ibn-sina-print-v1 p.576}.
+عند السكر، يهدئ القيء ⁦(القياس المذكور لا ينتقل هنا)⁩ ويهدئ التقيؤ، خاصة النوع البري {cite:canon-ibn-sina-print-v1 p.576}.

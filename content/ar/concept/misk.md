@@ -1,29 +1,31 @@
 ---
 id: concept/misk
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/misk.md}
 ---
 
 ## الماهية والاختيار
-سرة دابة كالظبي، أو هو بعينه، له نابان أبيضان معقفان كقرنين. أجوده بسبب معدنه التبتي، وقيل بل الصيني، ثم الجرجيري، ثم الهندي البحري، ومن جهة اللون والرائحة الفقاحي الأصفر {cite:canon-ibn-sina-print-v1 p.553}.
+سرة الحيوان مثل الغزال، أو الحيوان نفسه، الذي له أنيابان أبيضان مخطوفان يشبهان القرون. الأفضل، من حيث الأصل، هو التبتي، أو كما يقول البعض الصيني، ثم الجيرجيري، ثم البحري الهندي؛ أفضل ما في اللون والرائحة هو الفقاهي الأصفر {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## الطبع
-حار يابس في الثانية، ويبسه عند بعضهم أرجح {cite:canon-ibn-sina-print-v1 p.553}.
+حار وجاف في الدرجة الثانية، وجفافه أكبر في نظر بعض الجهات {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## الأفعال والخواص
-لطيف مقو {cite:canon-ibn-sina-print-v1 p.553}.
+دقيق وتقوية {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## الزينة
-يبخر إذا وقع في الطبيخ {cite:canon-ibn-sina-print-v1 p.553}.
+يعطر عندما يسقط في طبق مطبوخ {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## أعضاء الرأس
-إذا استعط بالمسك مع زعفران وقليل كافور نفع الصداع البارد، ووحده أيضاً لما فيه من التحلل والقوة، وهو مقو للدماغ المعتدل {cite:canon-ibn-sina-print-v1 p.553}.
+عند إخماده بالزعفران وقليل من الكافور، يساعد في الصداع البارد، ووحده أيضا، بسبب قوته الذوبانية والذوبانة؛ يقوي الدماغ المتوازن {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## أعضاء العين
-يقوي العين وينشف رطوباتها ويجلو البياض الرقيق {cite:canon-ibn-sina-print-v1 p.553}.
+يقوي العين، ويجفف رطوبتها، وينزل بيضاء رقيق {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## أعضاء الصدر والنفس
-يقوي القلب ويفرح، وينفع من الخفقان والتوحش {cite:canon-ibn-sina-print-v1 p.553}.
+يقوي القلب ويبهجه، ويساعد على خفقان القلب وتهدئة الروح {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## السموم
-هو ترياق السموم، وخصوصاً البيش {cite:canon-ibn-sina-print-v1 p.553}.
+إنه ترياق للسموم، خاصة الأكونيت {cite:canon-ibn-sina-print-v1 p.553}.

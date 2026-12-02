@@ -1,14 +1,16 @@
 ---
 id: concept/mafhum
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: draft
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/mafhum.md}
 ---
 ## موجز
-المفهوم في الاصطلاح الأصولي ما دل عليه اللفظ لا في محل النطق، أي حكم لغير المذكور أو حال من أحواله، كدلالة النهي عن التأفيف للوالدين على تحريم ضربهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
+في استخدام النظرية القانونية، المعنى الضمني ⁦(مافوم)⁩ هو ما تشير إليه الصياغة دون أن تكون في المكان الذي يقال: حكم لشيء غير مذكور، أو حالة منه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
 
-## مفهوم الموافقة
-ما وافق المنطوق في الحكم، وهو حجة باتفاق، ويسمى فحوى الخطاب إن كان أولى بالحكم، ولحن الخطاب إن كان مساويا له، كتحريم إحراق مال اليتيم المفهوم من تحريم أكله. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+## الاتفاقية ⁦(مفهم الوفقة)⁩
+هذا تلميح يتفق مع الحكم المنطوق ويقبل بالإجماع. يسمى دلالة أقوى ⁦(فحوة الخطاب)⁩ عندما ينطبق بشكل أقوى، ودلالة متساوية ⁦(لهن الخطاب)⁩ عندما تنطبق بالتساوي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
 
-## مفهوم المخالفة
-ثبوت نقيض حكم المنطوق للمسكوت عنه، ويسمى دليل الخطاب. وهو حجة عند الجمهور إلا مفهوم اللقب، ومنهم من احتج بمفهوم اللقب. وينفي جمهور الحنفية مفهوم المخالفة في كلام الشارع فقط. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+## المعارضة ⁦(مفهم المخلافة)⁩
+وهذا يعطي الحكم المعاكس لما هو غير منطوق، ويسمى أيضا إشارة إلى الكلام. معظم الفقهاء يقبلونه إلا من الاسم فقط، وهو ما يقبله بعضهم. معظم الحنفيين يرفضونه فقط في كلام الشريع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}

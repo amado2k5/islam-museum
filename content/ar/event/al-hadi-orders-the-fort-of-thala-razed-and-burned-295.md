@@ -1,12 +1,13 @@
 ---
 id: event/al-hadi-orders-the-fort-of-thala-razed-and-burned-295
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/al-hadi-orders-the-fort-of-thala-razed-and-burned-295.md}
 ---
 
-## موجز
-نزل الهادي قرب حصن لبني الحارث يقال له ثلا، فأمر بهدمه وتحريقه، وبات تلك الليلة قريباً منه.
+## نظرة عامة
+اقترب الهادي من حصن بني الحارث يدعى ثلا، وأمر بتفكيكه وحرقه، وقضى الليل هناك.
 
-## تفصيل
-يذكر الكتاب أن عساكر الهادي انصرفت إلى حصن لبني الحارث يقال له ثلا، فنزل بالقرب منه، وأمر بهدمه وتحريقه، وبات تلك الليلة هناك. وفي آخر الليل أتى نفر من الأحلاف إلى اليأميين، فأخبروهم بأن نفراً من الوادعيين أغاروا على سرّ من أسرارهم، فكان ذلك مقدمة للحدث الذي يليه.
+## التفاصيل
+تذكر الرواية أنه بعد المطاردة، توجهت قوات الهادي نحو حصن بني الحارث يدعى ثلا. أقام معسكرا بالقرب منه، وأمر بتفكيكه وحرقه، وقضى الليل هناك. في وقت لاحق من تلك الليلة، ذهب رجال من الأحلاف إلى يام ليبلغوا أن مجموعة من الوداعة قد داهمت أحد قطعانهم المخفية. هذا هو الحدث الذي تلا ذلك.

@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-the-crescent-and-the-start-of-the-month
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-the-crescent-and-the-start-of-the-month.md}
 ---
 ## موجز
-يبين البتاني أن معرفة رؤية الهلال في أوائل الشهور وأواخرها متممة لما تقدم، لأن التاريخ العربي وأوائل شهوره يجريان على رؤية الأهلة، ومع ذلك فيها صعوبة من جهات كثيرة: قرب القمر من الشمس وبُعده، وعرضه، والمنظر، وقصر مطالع البروج وطولها. {cite:zij-sabi-nallino-byblion p.129}.
+يقول البطاني إن معرفة متى يمكن رؤية الهلال في بداية ونهاية الأشهر يكمل ما سبق، لأن التقويم العربي وبداية شهوره تتبع رؤية القمر الجديد. ومع ذلك، الأمر صعب من عدة جوانب: قرب القمر من الشمس وبعده، خط عرضه، اختلاف المنظر، وأوقات الصعود القصيرة أو الطويلة للأبراج. {cite:zij-sabi-nallino-byblion p.129}.
 
-## الرأي المتوارث
-يذكر البتاني أن المتأخرين من أهل زمانه قصروا عن إدراك دقائق الأشياء، فتوهم بعضهم أن بُعد الكوكب عن معدل النهار وعرضه يخرجان من قوس واحدة، وأن اختلاف المنظر ليس من قبل اختلاف الارتفاع، وهو رأي لا يوجبه القياس. {cite:zij-sabi-nallino-byblion p.129}.
+## الرأي الموروث
+يقول إن بعض رجال عصره، الذين كانوا يقصرون في النقاط الدقيقة، افترضوا أن مسافة الجسم عن خط الاستواء وخط العرض تأتي من قوس واحد، وأن اختلاف المنظر لا يأتي من الارتفاع؛ ويرى أن هذا الرأي غير مطلوب من خلال التفكير. {cite:zij-sabi-nallino-byblion p.129}.

@@ -1,22 +1,23 @@
 ---
 id: concept/jiha
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/jiha.md}
 ---
 
-## موجز
+## نظرة عامة
 
-الجهة في اللغة الموضع الذي يُتوجَّه إليه، وفي الفقه المقصد الذي يُضاف إليه المال. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6667}
+الجيها في اللغة هي المكان الذي يواجهه الشخص أو يهدف إليه. في الفقة، تشير إلى الغرض الذي تنسب إليه الملكية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6667}
 
-## الوقف على جهة
+## الوقف الدائم
 
-يجوز الوقف على جهة لا تنقطع، كالفقراء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
+يسمح بوقف مخصص لغاية، مثل وقف الفقراء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
 
-## اختلاف القابض والدافع
+## النزاعات حول الهدف
 
-إذا ادعى الدافع أنه أعطى هبة وادعى القابض أنه من المهر، فالقول قول المنكر للعقد بيمينه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
+إذا ادعى المتبرع أن الدفع كان هدية وادعى المستلم أنه جزء من المهر، يعتبر من يرفض العقد تحت القسم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6669}
 
-## جهات التبعية في الإسلام
+## كيف يتبع الطفل الإسلام
 
-يتبع الصغير الإسلام إذا أسلم أحد أبويه، أو كان لقيطا في دار الإسلام. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6670}
+يتبع الطفل الإسلام عندما يعتنق أحد والديه أو عندما يكون طفلا موجودا في الأراضي الإسلامية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6670}

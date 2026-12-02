@@ -1,13 +1,14 @@
 ---
 id: event/zanj-revolt-begins
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/zanj-revolt-begins.md}
 ---
-## موجز
-تختلف المصادر في سنة ظهور [[person/sahib-al-zanj|صاحب الزنج]] قرب البصرة. فالطبري يذكر أنه ظهر على فرات البصرة في شوال سنة 255هـ، وجمع إليه الزنج الذين كانوا يكسحون السباخ. {cite:tabari-tarikh-abu-al-fadl j.9 p.410}
+## نظرة عامة
+تختلف المصادر حسب السنة التي [[person/sahib-al-zanj|صاحب الزنج]] ظهر بالقرب من البصرة. يقول الطبري إنه ظهر على نهر الفرات في البصرة في شوال 255ه ه، وجمع إليه الزنج الذين كانوا ينظفون الأراضي المالحة. {cite:tabari-tarikh-abu-al-fadl j.9 p.410}
 
-## اختلاف الروايات
-يذكر الطبري في موضع آخر أن قدومه البصرة كان سنة 254هـ. {cite:tabari-tarikh-abu-al-fadl j.9 p.411} وعند المسعودي كان ظهوره ببئر نخل بمدينة الفتح وكرخ البصرة، في ليلة الخميس لثلاث بقين من رمضان سنة 255هـ، في خلافة المهتدي. {cite:muruj-al-dhahab p.568}
+## التقارير المختلفة
+يقول الطبري في مكان آخر إن وصوله إلى البصرة كان في عام 254 ه. {cite:tabari-tarikh-abu-al-fadl j.9 p.411} وبحسب المسعودي، كان ظهوره في بئر نخل بمدينة فتح وكرخ البصرة، في ليلة الخميس، قبل ثلاث ليال من نهاية رمضان 255 ه، في خلافة المهتدي. {cite:muruj-al-dhahab p.568}
 
-ويذكر السيوطي أن القتال مع الزنج استمر منذ ولاية المعتمد سنة 256هـ إلى سنة 270هـ، وفيها قُتل رأسهم. {cite:tarikh-khulafa-minhaj-1434 p.564}
+يقول السيوتي إن القتال مع الزنج استمر من خلافة المعتميد في عام 256 ه حتى عام 270 ه، عندما قتل قائدهم. {cite:tarikh-khulafa-minhaj-1434 p.564}

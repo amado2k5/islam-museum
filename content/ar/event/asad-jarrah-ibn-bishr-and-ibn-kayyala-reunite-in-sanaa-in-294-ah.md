@@ -1,12 +1,13 @@
 ---
-id: "event/asad-jarrah-ibn-bishr-and-ibn-kayyala-reunite-in-sanaa-in-294-ah"
+id: event/asad-jarrah-ibn-bishr-and-ibn-kayyala-reunite-in-sanaa-in-294-ah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/asad-jarrah-ibn-bishr-and-ibn-kayyala-reunite-in-sanaa-in-294-ah.md}
 ---
 
-## موجز
-يُخرج القرمطي الكوفي جراح بن بشر من شبام، فيكتب جراح وابن كيالة إلى أسعد بن أبي يعفر، فيقدم، ويقيمون جميعا في صنعاء ويُقرّون أحمد بن يوسف الحداقي على القضاء.
+## نظرة عامة
+يطرد الكوفي القرماطي جراح بن بشر من شيبان. يكتب جراح وابن كيالى إلى أسد بن أبي يفور، الذي جاء، ويحتفظ الثلاثة بأحمد بن يوسف الحضقي كقاض في صنعاء.
 
 ## تفصيل
-أخرج القرمطي الكوفي جراح بن بشر من شبام، فانهزم إلى صنعاء. وكتب جراح وابن كيالة إلى أسعد بن أبي يعفر أن يتقدم، ففعل، وأقاموا بها جميعا، وأقروا أحمد بن يوسف الحداقي على القضاء.
+يذكر الكتاب أن الكوفي القرماتيين طرد جراح بن بشر من شيبان وأن جراح هرب إلى صنعاء. كتب جراح وابن كيالى إلى أسعد بن أبي يفوري للتقدم، وقد فعل. بقي الثلاثة معا في صنعاء واحتفظوا بأحمد بن يوسف الحققي كقاض. ملاحظة هامشية في الطبعة المطبوعة تقول إن جراح وابن كيالى كانا عملاء لبني ياعفور وأن اسم كيالى كان الحسن.

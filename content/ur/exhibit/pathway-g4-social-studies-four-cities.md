@@ -2,11 +2,12 @@
 id: exhibit/pathway-g4-social-studies-four-cities
 lang: ur
 source_lang: ar
-translators: ["Claude Fable 5.1 (claude-fable-5-1), draft translation from the Arabic"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/exhibit/pathway-g4-social-studies-four-cities.md}
 ---
 
-## خلاصہ
-جماعت چہارم کا سبق سنہ 1500 سے پہلے کے معاشروں کے چار شہروں پر: لوگ وہاں کیسے رہتے تھے، کون حکومت کرتا تھا، وہ کیسے سیکھتے اور تجارت کرتے تھے، اور آج کی زندگی سے کیا ملتا ہے اور کیا الگ ہے۔
+## جائزہ
+چوتھے سال میں، انہوں نے 1500 سے پہلے چار کمیونٹی شہروں کا مطالعہ کیا: وہاں لوگ کیسے رہتے تھے، کون حکمرانی کرتا تھا، وہ کیسے سیکھتے اور اپنا کام کرتے تھے، آج ہماری زندگی کیسی ہے، اور کیا مختلف ہے۔
 
 ## استاد کے لیے
-ساٹھ منٹ: دس منٹ اسکرین پر چار شہروں کے نقشے کے لیے، تیس منٹ گروپوں میں مراحل کے لیے ⁦(ہر گروپ کو ایک شہر)⁩، بیس منٹ ورک شیٹ اور جماعت میں موازنے کے لیے۔ سبق کو ایک فرسٹ نیشن اور ایک انوئٹ معاشرے کے ساتھ جوڑیں جیسا شاخ کا تقاضا ہے۔
+ساٹھ منٹ: متوقع نقشے پر چار شہروں کے لیے دس، گروپ اسٹیجز کے لیے تیس ⁦(ہر گروپ میں ایک شہر)⁩، ورک شیٹ اور کلاس موازنہ کے لیے بیس۔ سبق کو ایک مقامی کمیونٹی اور ایک انوئٹ کمیونٹی سے جوڑیں، اجزاء کی ضروریات کے مطابق۔

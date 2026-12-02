@@ -1,29 +1,31 @@
 ---
 id: concept/qaiqahan
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/qaiqahan.md}
 ---
 
 ## الماهية
-صمغ كريه الطعم يجلب من بلاد العرب، وزعم بعضهم أنه السندروس وليس يثبت، وقد يتدخن به مع المر والميعة {cite:canon-ibn-sina-print-v1 p.653}
+صمغة ذات طعم غير مستفز جلبت من أرض العرب؛ ادعى البعض أنها سانداروس، لكنها غير معروفة؛ وتستخدم أيضا كعقيم بالمر والمايا {cite:canon-ibn-sina-print-v1 p.653}
 
 ## الأفعال والخواص
-فيه تغرية يسيرة {cite:canon-ibn-sina-print-v1 p.653}
+له قوة لصق طفيفة {cite:canon-ibn-sina-print-v1 p.653}
 
 ## الزينة
-ينقي آثار القروح سريعا، وفيه قوة مهزلة إذا شرب بسكنجبين أو ماء {cite:canon-ibn-sina-print-v1 p.653}
+ينظف آثار القرحة بسرعة، وله قدرة على الإهزال عند شربه مع ساكانجابين أو الماء {cite:canon-ibn-sina-print-v1 p.653}
 
 ## أعضاء الرأس
-لا يعدله شيء في إزالة وجع الأسنان وتساقط اللثة {cite:canon-ibn-sina-print-v1 p.653}
+لا شيء يضاهي إزالة ألم الأسنان وتراجع اللثة {cite:canon-ibn-sina-print-v1 p.653}
 
 ## أعضاء العين
-يجلو البصر {cite:canon-ibn-sina-print-v1 p.653}
+ينظف المشهد {cite:canon-ibn-sina-print-v1 p.653}
 
 ## أعضاء النفس
-ينفع من الربو بماء العسل، يستعمله المصارعون {cite:canon-ibn-sina-print-v1 p.653}
+يفيد الربو مع ماء العسل، ويستخدمه المصارعون {cite:canon-ibn-sina-print-v1 p.653}
 
 ## أعضاء الغذاء
-إذا شرب بسكنجبين أهزل الطحال جدا {cite:canon-ibn-sina-print-v1 p.653}
+سكرانة من ساكانجابين، فهذا يهدر الطحال بشكل كبير {cite:canon-ibn-sina-print-v1 p.653}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أنه يدر الطمث بماء العسل {cite:canon-ibn-sina-print-v1 p.653}
+يذكر الكتاب أنه يجلب الحيض مع ماء العسل {cite:canon-ibn-sina-print-v1 p.653}

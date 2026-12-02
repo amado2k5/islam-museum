@@ -2,27 +2,27 @@
 id: concept/tamr-hindi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tamr-hindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/tamr-hindi.md}
 ---
 
 ## Doğa
-Bilinen, Hindistan'dan getirildi {cite:canon-ibn-sina-print-v1 p.686}
+İyi bilinir; Hindistan'dan ithal edilmiştir {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Seçim
-En iyisi ve en iyisi, ne solan ne de solan, ekşiliği samimi olan nazik hadistir {cite:canon-ibn-sina-print-v1 p.686}
+En iyisi ve en iyisi, solmamış ya da solmamış taze yeni ve gerçek asiditesidir {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Baskı
-Soğuk kuru/saniye {cite:canon-ibn-sina-print-v1 p.686}
+Soğuk ve kuru ikinci sınıf {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Fiiller ve Özellikler
-Armuttan daha hafif ve daha az nem {cite:canon-ibn-sina-print-v1 p.686}
+EGAS'tan daha hassas bir dezenfektan ve daha az nem {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Gıda organları
-Diyetlerde kusma ve susuzluk için faydalıdır ve aşırı kusmadan kaynaklanan gevşemiş mide daralmasını hafifletir {cite:canon-ibn-sina-print-v1 p.686}
+Ateş durumlarında kusma ve susuzlukta fayda sağlar ve sık kusma nedeniyle gevşek mideyi sıkılaştırır {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Üyelerin Tartışılması
-Safra sorununu kolaylaştırır ve kitap, çorbanın piştiği miktarı netleştirmiştir. Burada bıraktım {cite:canon-ibn-sina-print-v1 p.686}
+Sarı safrayı çözer; kitapta burada bırakılan özel kaynatma dozundan bahsedilir {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Diyetler
-Özellikle doğada yumuşaklık ihtiyacı olduğunda bayılma ve sıkıntı içeren diyetler için faydalıdır {cite:canon-ibn-sina-print-v1 p.686}
+Özellikle bağırsakların yumuşatılması gerektiğinde bayılma ve ishal ile birlikte ateş için faydalıdır {cite:canon-ibn-sina-print-v1 p.686}

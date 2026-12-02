@@ -2,13 +2,14 @@
 id: event/qahir-musicians-ban
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/qahir-musicians-ban.md}
 ---
 ## خلاصہ
-سیوطی «تاریخ الخلفاء» میں روایت کرتے ہیں کہ سنہ 321 ہجری میں خلیفہ [[person/al-qahir-billah|القاہر باللہ]] نے گانے والیوں اور شراب کو حرام قرار دینے کا حکم دیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+السیوٹی نے *تاریخ خلیفہ* میں ذکر کیا ہے کہ سال 321 ہجری میں خلیفہ [[person/al-qahir-billah|القاہر باللہ]] انہوں نے گلوکاروں اور شراب کے استعمال پر پابندی کا حکم دیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
 
-## اقدامات
-گانے والوں کو گرفتار کیا گیا، زنخوں کو جلاوطن کیا گیا، آلاتِ لہو توڑ دیے گئے، اور لونڈیوں میں سے گانے والیوں کو بیچنے کا حکم دیا گیا، اس شرط پر کہ وہ سادہ ہوں۔ {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+## طریقہ کار
+گلوکاروں کو گرفتار کیا گیا، خواتین مردوں کو جلاوطن کیا گیا، موسیقی کے آلات تباہ کیے گئے، اور گلوکاروں کو صرف خواتین کے طور پر غلام کے طور پر بیچنے کا حکم دیا گیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
 
 ## مصنف کا نوٹ
-سیوطی مزید اضافہ کرتے ہیں کہ اس کے باوجود القاہر نشے سے ہوش میں نہیں آتے تھے اور گانا سننے سے نہیں رکتے تھے۔ یہ خود مصنف کا نوٹ ہے۔ {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+السیوطی مزید کہتے ہیں کہ القاہر اس سب کے باوجود خود پر قابو نہ پا سکا اور گانے خوشی سے سنتا رہا۔ یہ مصنف کا ذاتی نوٹ ہے۔ {cite:tarikh-khulafa-minhaj-1434 p. 597-598}

@@ -2,12 +2,13 @@
 id: event/killing-of-badr-the-mutadids-slave
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/killing-of-badr-the-mutadids-slave.md}
 ---
-## خلاصہ
-سنہ 289ھ میں طبری نے خلیفہ المعتضد کے غلام بدر کے قتل کا ذکر کیا۔ {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
+## جائزہ
+289 ہجری میں، الطبری بدر کے قتل کا ذکر کرتا ہے، جو حملہ آور کا خادم تھا۔ {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
 
-## طبری کے نزدیک سبب
-طبری بیان کرتے ہیں کہ قاسم بن عبیداللہ کو اندیشہ ہوا کہ بدر المکتفی کے پاس جا کر وہ بات بتا دے گا جو قاسم نے المعتضد کی اولاد سے خلافت پھیرنے کے بارے میں سوچی تھی، تو اس نے بدر کی ہلاکت کے لیے کوشش کی۔ {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
+## انکار کے مطابق، وجہ
+الطبری کا دعویٰ ہے کہ القاسم ابن عبید اللہ کو خدشہ تھا کہ بدر المقتفی کے سامنے پیش ہو جائے گا، جو المعتد کا جانشین تھا، اور القاسم کے منصوبے بے نقاب کر دے گا: خلافت کو المعتد کے بیٹوں سے منتقل کرنا۔ اسی وجہ سے اس نے بدر کو غائب کرنے کی کوشش کی۔ {cite:tabari-tarikh-abu-al-fadl j.10 p.89}
 
-یہاں ذکر نہیں کیا گیا: قتل کی تفصیلات اور دوسرے مصادر کی روایات؛ اس کے لیے کسی اضافی مصدر کی ضرورت ہے۔
+یہاں کیا شامل نہیں ہے: جرائم کی تفصیلات اور دیگر ذرائع سے بیانات۔ اس معلومات کی تکمیل کے لیے اضافی ذرائع کی ضرورت ہے۔

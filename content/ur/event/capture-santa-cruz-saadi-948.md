@@ -2,10 +2,11 @@
 id: event/capture-santa-cruz-saadi-948
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/capture-santa-cruz-saadi-948.md}
 ---
 ## خلاصہ
-948ھ/1541ء میں سعدیوں کا پرتگالیوں سے سانتا کروز کا قلعہ لینا {cite:dawlat-uthmaniyya-salabi p. 227}۔
+سعدی: پرتگالی، 948 ہجری / 1541 عیسوی۔ {cite:dawlat-uthmaniyya-salabi p. 227} اسی سال، انہوں نے پرتگالیوں سے سانتا کروز کا قلعہ قبضے میں لے لیا۔
 
-## عثمانی مدد
-صلابی [[person/joao-iii-portugal|جان سوم]] کے میڈرڈ کے سفیر کو لکھے خط سے نقل کرتا ہے — 22 رمضان 948ھ/دسمبر 1541ء — کہ سعدی حاکم کے پاس اب عثمانی توپ خانہ، جنگی آلات اور تربیت یافتہ سپاہ تھے جو محاصرے میں ظاہر ہوئے؛ اس سے آسفی اور أزمور کا رکھنا مشکل ہوا تو اس نے ان سے فوری نکلنے اور مازگان کی مضبوطی کا حکم دیا {cite:dawlat-uthmaniyya-salabi p. 227}۔
+## عثمانی امداد
+نیگیٹو تھرڈ [[person/joao-iii-portugal|. جونز]] میڈرڈ میں اپنے سفیر کو لکھی گئی ایک خط میں — 22 رمضان 948 ہجری / دسمبر 1541 عیسوی — میں اس نے کہا کہ سعدی حکمران کے پاس اب عثمانی توپ خانہ، جنگی مشینیں اور تربیت یافتہ فوجی موجود ہیں۔ یہ مواد سانتا کروز کے محاصرے کے دوران سامنے آیا اور صفی اور ازمور کو گرفتار کرنا مشکل بنا دیا؛ لہٰذا، اس نے فورا ان کی انخلا کا حکم دیا اور مازگان کو مضبوط کیا {cite:dawlat-uthmaniyya-salabi p. 227}.

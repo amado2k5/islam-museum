@@ -1,14 +1,15 @@
 ---
 id: concept/muharram-month
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/muharram-month.md}
 ---
-## تعريفه واسمه
-محرم أول شهور السنة الهلالية، وسمي محرما لتحريم القتال فيه عند العرب قبل الإسلام وبعده، وهو أحد الأشهر الحرم المذكورة في قوله تعالى: منها أربعة حرم. {cite:athar-baqiya-thaqafa-2008}
+## الاسم والتعريف
+محرم هو أول شهر من السنة القمرية، سمي نسبة إلى حرم القتال فيها بين العرب قبل وبعد الإسلام؛ وهو واحد من الأشهر الأربعة المقدسة المذكورة في الآية: أربعة منها مقدسة. {cite:athar-baqiya-thaqafa-2008}
 
-## فضله
-سمي في الحديث شهر الله المحرم، وجاء أن أفضل الصيام بعد رمضان شهر الله المحرم، فهو أفضل الشهور للصوم بعد رمضان. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## تميزها
+يسمى في الحديث شهر الله، وأفضل صيام بعد رمضان هو شهر الله، محرم، مما يجعله أفضل شهر للصيام بعد رمضان. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## عاشوراء
-عاشوراء يوم العاشر من محرم، صامه النبي وأمر بصيامه مخالفة لليهود، فقيل له إن اليهود والنصارى يعظمونه فقال لئن عشت إلى العام المقبل لنصومن التاسع، وصيامه يكفر سنة ماضية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## عاشورا
+عاشوراء هو العاشر من محرم. صامه النبي وأمر به مميزا عن اليهود؛ وعندما قيل له إن اليهود والمسيحيين يكترمون الصيام، قال: إذا عشت حتى العام المقبل فسأصوم التاسع أيضا. الصيام يكفر عن السنة الماضية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

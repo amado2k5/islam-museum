@@ -1,16 +1,17 @@
 ---
 id: event/maqaam-mahmud-fitna-319
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/maqaam-mahmud-fitna-319.md}
 ---
-## موجز
-في سنة 319هـ هاجت فتنة ببغداد بسبب تفسير آية «المقام المحمود»، وهي [[passage/quran-17-79|الإسراء 79]]. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## نظرة عامة
+في عام 319 ه، اندلع جدل في بغداد حول تفسير آية "المحطة المستأجرة"، والتي هي [[passage/quran-17-79|الإسراء 79]]. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-## الخلاف
-يذكر السيوطي في «تاريخ الخلفاء» أن الحنابلة قالوا إن معناها أن الله يقعده على عرشه، وقال غيرهم بل هي الشفاعة. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## النزاع
+ذكر السيوتي في كتابه "تاريخ الخلفاء" أن الحنبلي أكدوا أن قصده هو أن الله جعله يجلس على عرشه، بينما ادعى آخرون أنها كانت شفاعتا. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-## النتيجة
-دام الخصام حتى اقتتلوا، ويذكر السيوطي أن جماعة كثيرة قُتلت. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## العواقب
+استمر الشجار حتى تصاعد إلى اشتباكات، وتدعي السويوتي أن عددا كبيرا من الناس فقدوا حياتهم هناك. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-الحجج التفصيلية لكل فريق: يحتاج إلى مصدر إضافي.
+الحجج التفصيلية لكل طرف تتطلب مصدرا إضافيا.

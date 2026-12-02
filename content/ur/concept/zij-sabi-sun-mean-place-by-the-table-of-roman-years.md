@@ -2,10 +2,11 @@
 id: concept/zij-sabi-sun-mean-place-by-the-table-of-roman-years
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-sun-mean-place-by-the-table-of-roman-years.md}
 ---
 ## خلاصہ
-البتانی بتاتے ہیں کہ رومی تاریخ سے بروج میں سورج کا اوسط مقام کیسے نکالا جائے: مکمل سال ذو القرنین سے گنے جاتے ہیں اور بیس بیس کے حساب سے رومی سالوں کے جدول میں دیکھے جاتے ہیں، پھر مہینے اور دن جمع کیے جاتے ہیں، تو حمل کے پہلے نقطے سے سورج کا مقام نکلتا ہے۔ {cite:zij-sabi-nallino-byblion p.106}۔
+الباطنی وضاحت کرتے ہیں کہ رومی تاریخ کے برجوں پر سورج کی اوسط پوزیشن کیسے معلوم کی جائے: ذو القرنین دور کے مکمل شدہ سال رومی کیلنڈر میں سالوں کے مراحل میں حساب اور دیکھے جاتے ہیں؛ پھر مہینے اور دن جمع کیے جاتے ہیں، اور سورج کی پوزیشن حمل کے پہلے نقطے سے ظاہر ہوتی ہے۔ {cite:zij-sabi-nallino-byblion p.106}.
 
 ## حسابی ترتیب
-وہ سالوں، مہینوں اور دنوں سے درجے، دقائق اور ثوانی جمع کرتے ہیں، ہر ساٹھ ثانیے کو ایک دقیقہ اور ہر ساٹھ دقیقے کو ایک درجہ بناتے ہیں، پھر درجوں کے مجموع سے پورے دور نکالتے ہیں، اور جو دور سے کم بچے وہی مقام ہے۔ {cite:zij-sabi-nallino-byblion p.106}۔
+یہ سال، مہینے، اور دنوں کے ڈگریوں، منٹوں، اور سیکنڈز کو جمع کرتا ہے، اور ہر ساٹھ سیکنڈ سے ایک منٹ اور ہر ساٹھ منٹ کو ایک ڈگری پر برقرار رکھتا ہے؛ پھر کل اسکورز سے مکمل دائرے ہٹا دیتا ہے، اور جو مکمل دائرے کے نیچے رہ جاتا ہے وہ جگہ ہوتی ہے۔ {cite:zij-sabi-nallino-byblion p.106}.

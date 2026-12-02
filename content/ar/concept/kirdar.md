@@ -1,11 +1,12 @@
 ---
 id: concept/kirdar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/kirdar.md}
 ---
 ## موجز
-الكِردار لفظ فارسي، ويسمى في خوارزم حق القرار، ويطلق على ما يُبنى أو يُغرس في الأرض المحتكرة للوقف، وعلى الأراضي التي حازها الإمام لبيت المال ودفعها مزارعة بالنصف {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13241}.
+كيردار كلمة فارسية، تسمى في خوارزم حق الملكية. تشير إلى ما يبنى أو يزرع على أرض محتجزة بإيجار، والأراضي التي أخذها الحاكم لخزانة عامة ووزع للزراعة المشتركة على نصف المحصول {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13241}.
 
-## بيعه
-يجوز لمستأجري الأراضي المحتكرة للوقف ونحوها بيع ما أحدثوه فيها من بناء أو غرس أو كبس بالتراب، إذا كان الكردار معلوماً، لأن ما أحدثوه فيها ملكهم، ولهم في الأرض حق القرار، فيجوز لهم بيعه {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13241}. وأما الشفعة فيه فتفصيله في مدخل «كدك» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13241}.
+## البيع
+يمكن لمستأجري هذه الأراضي الممولة أو مشابهة بيع ما بنوه أو زرعوه أو ملؤوه بالأرض بمجرد معرفة الكردار، لأن ما صنعوه ملكهم ولديهم حق الملكية في الأرض {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13241}. يتم التعامل مع الحجز في الحجز في الإدخال الخاص بالمباريات {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13241}.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-direction-at-midpoint
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moon-eclipse-direction-at-midpoint.md}
 ---
-## دائرۂ البروج پر قائمہ زاویہ
-وسط گرہن میں سیاہی کی سمت دائرۂ البروج پر قائمہ زاویہ پر پڑتی ہے، یعنی وہاں جہاں وہ قوس جو دائرۂ البروج کے قطبوں اور چاند کے مقام سے گزرتی ہے افق سے ملتی ہے۔ وسط گرہن کے وقت کا معلوم طول کا زاویہ لے کر وسط کے طالع یا غارب کے سمت سے چاند کے عرض کے مخالف جانب کھینچا جاتا ہے، چاند کے شمال یا جنوب ہونے کے لحاظ سے۔ {cite:zij-sabi-nallino-byblion pp.156-157}
+## زودیاک پر دائیں زاویہ
+گرہن کے وسط میں، تاریکی کی سمت برج کے دائرے کے ساتھ عمودی زاویے پر ہوتی ہے، جہاں قوس زودیاک کے قطبوں سے ملتی ہے اور چاند کی پوزیشن افق سے ملتی ہے۔ گرہن کے وسط کے وقت کے لیے معلوم طول البلد زاویہ جو اس لمحے کے چڑھتے یا غروب ہونے والے نقطے سے لیا جاتا ہے، چاند کی عرض بلد کے مخالف سمت پر پایا جاتا ہے، اس بات پر منحصر ہے کہ چاند شمال کی طرف ہے یا جنوب۔ {cite:zij-sabi-nallino-byblion pp.156-157}
 
-## حصے کا اختتامی نوٹ
-متن کہتا ہے کہ جب چاند مشرق میں ہو اور عرض جنوب میں ہو تو زاویہ غارب کے سمت سے نکالا جاتا ہے، اور اگر مغرب میں ہو تو طالع کے سمت سے۔ یہ سب قواعد ایک ہی شکل پر ہوتے ہیں۔ {cite:zij-sabi-nallino-byblion p.157}
+## کلپ کا اختتامی نوٹ
+متن میں کہا گیا ہے کہ جب چاند مشرق اور عرض بلد جنوب ہو، تو زاویہ نقطہ سے لیا جاتا ہے، اور جب یہ مغرب میں ہوتا ہے تو اوپر اٹھتے نقطہ سے۔ یہ تمام قواعد ایسے سمجھے جاتے ہیں جیسے وہ ایک ہی شکل پر ہوں۔ {cite:zij-sabi-nallino-byblion p.157}

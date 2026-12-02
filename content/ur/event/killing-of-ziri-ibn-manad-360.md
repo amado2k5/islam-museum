@@ -2,13 +2,14 @@
 id: event/killing-of-ziri-ibn-manad-360
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/killing-of-ziri-ibn-manad-360.md}
 ---
 ## خلاصہ
-رمضان سنہ 360ھ میں زیری بن مناد الصنہاجی، جو المعزبن بادیس کے دادا تھے، جعفر الاندلسی کے ساتھ جنگ میں قتل ہوئے۔ {cite:shadharat-dhahab p. 29-30}
+رمضان 360 ہجری میں، معز ابن بادیس کے دادا زیری ابن مناد السنہاجی جعفر الاندلسی کے ساتھ اپنی جنگ میں مارے گئے {cite:shadharat-dhahab p. 29-30}.
 
-## گھوڑے کا گرنا
-ان کے اور جعفر الاندلسی کے درمیان دشمنیاں اور کینہ تھے جو جنگ تک جا پہنچے۔ جب دونوں فوجیں آمنے سامنے ہوئیں تو زیری کا گھوڑا ٹھوکر کھا کر گرا، وہ زمین پر گرے اور قتل ہو گئے۔ {cite:shadharat-dhahab p. 29-30}
+## گھوڑے سے گرنا
+اس اور جعفر کے درمیان دشمنی اور رنجشیں تھیں جو جنگ کا باعث بنیں۔ جب دونوں فوجیں ملیں، زیری کا گھوڑا لڑکھڑایا اور زمین پر گر گیا، جس سے وہ ہلاک ہو گیا {cite:shadharat-dhahab p. 29-30}.
 
-## اشیر کا بانی
-زیری اپنی جماعت میں سے پہلے بادشاہ تھے، اور انہوں نے افریقیہ میں شہر اشیر بسایا اور ابو یزید الخارجی کے زمانے میں اسے قلعہ بند کیا۔ وہ اچھی سیرت، بہادری اور سختی والے شخص تھے، اور تاہرت کے شہر کے صاحب بھی تھے۔ {cite:shadharat-dhahab p. 29-30}
+## بانی ایشر
+زیری اپنے لوگوں سے حکمرانی کرنے والا پہلا شخص تھا۔ اس نے افریقہ میں شہر اشیر تعمیر کیا اور اسے خریجوں ابو یزید کے دور میں مضبوط کیا۔ وہ ایک اچھے کردار والا، بہادر اور سخت گیر انسان تھا، اور صرف حکمرانی کرتا تھا {cite:shadharat-dhahab p. 29-30}.

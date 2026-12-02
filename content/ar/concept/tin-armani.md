@@ -1,32 +1,34 @@
 ---
 id: concept/tin-armani
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tin-armani.md}
 ---
 
 ## الماهية
-هو طين أحمر إلى الغبرة معروف، يستعمله الصائغون في صبغ الذهب، والألاني قريب منه في الفعل. {cite:canon-ibn-sina-print-v1 p.503}
+أرض رمادية مائلة إلى الحمراء، معروفة، يستخدمها صائغو الذهب في تلوين الذهب؛ الأرض المسماة ألاني قريبة منها أثناء العمل. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## الطبع
-بارد في الأولى يابس في الثانية. {cite:canon-ibn-sina-print-v1 p.503}
+بارد من الدرجة الأولى وجاف في الدرجة الثانية. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## الخواص
-يحبس الدم لأن تجفيفه في الغاية. {cite:canon-ibn-sina-print-v1 p.503}
+يوقف الدم، لأن جفافه شديد جدا. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## الأورام والبثور
-ينفع من الطواعين شرباً وطلاء، ويمنع سعي عفونة الأعضاء. {cite:canon-ibn-sina-print-v1 p.503}
+يساعد على الإصابة بالطاعون، إذا تم تناوله كمشروب وتطبيقه، ويمنع انتشار التعفن في الأعضاء. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## الجراح والقروح
-عجيب في أمر الجراحات. {cite:canon-ibn-sina-print-v1 p.503}
+إنه بارع في علاج الجروح. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## أعضاء الرأس
-يمنع النزلة، وينفع من القلاع. {cite:canon-ibn-sina-print-v1 p.503}
+يمنع الكاتارة ويساعد القلاعة. {cite:canon-ibn-sina-print-v1 p.503}
 
-## أعضاء الصدر والنفس
-جيد لنفث الدم، وينفع من السل والنوازل. {cite:canon-ibn-sina-print-v1 p.503}
+## أعضاء التنفس
+إنه جيد لبصق الدم ويساعد على الاستهلاك ونزول الأخلاط. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## أعضاء النفض
-جيد لقروح الأمعاء والإسهال ونزف الرحم ⁦(من مدرجات الكتاب، موسوم بذلك)⁩. {cite:canon-ibn-sina-print-v1 p.503}
+مفيد لقرح الأمعاء والإسهال، ولنزيف الرحم ⁦(قائمة كتب معنونة بعلامة)⁩. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## الحميات
-ينفع من الحميات السلية والوبائية خاصة، وقد سلم قوم من وباء عظيم لاعتيادهم شربه في شراب رقيق. {cite:canon-ibn-sina-print-v1 p.503}
+يساعد بشكل خاص في الحمى الاستهلاكية والوبائية؛ بعض الناس نجوا من وباء عظيم باعتادتهم على شربه في نبيذ خفيف. {cite:canon-ibn-sina-print-v1 p.503}

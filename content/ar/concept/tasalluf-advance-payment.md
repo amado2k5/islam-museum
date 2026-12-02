@@ -1,14 +1,15 @@
 ---
 id: concept/tasalluf-advance-payment
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tasalluf-advance-payment.md}
 ---
 ## موجز
-التسليف في اللغة التقديم، وفي المعاملات يُطلق على القرض، ويُطلق على البيع الذي يُعجَّل فيه الثمن وتُضبط السلعة بالوصف إلى أجل معلوم، وهو السَّلم عند الجمهور. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
+في المعجم، تعني التسليف تقديم شيء ما. في المعاملات يذكر القرض، وكذلك البيع الذي يدفع فيه السعر فورا وتسلم البضائع، المحددة بالوصف، بمدة محددة؛ وغالبية الناس يسمون هذا سلام. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
 
 ## الحكم الإجمالي
-السلف جائز بالكتاب والسنة والإجماع. وقد استُثني عقد السلم من منع بيع المعدوم لمصلحة الناس وتيسيرا عليهم، إذ يحتاج أرباب الزروع والتجارات إلى النفقة حتى تنضج الثمار. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} والقرض مندوب إليه، وهو مباح للمقترض، وقد أجمع المسلمون على جوازه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083}
+السلف حلال بالكتاب والسنة والتوافق. جعل الفقهاء السلام استثناء من حظر بيع ما لم يوجد بعد، لراحة الناس، لأن المزارعين والتجار يحتاجون إلى المال حتى تنضج محاصيلهم. يوصى بقرض ويسمح به للمقترض، ويتفق المسلمون على شرعيته. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083}
 
 ## مواطن البحث
-يُنظر تفصيل السَّلم في مصطلح «سَلَم»، وتفصيل القرض في مصطلح «قرض». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}
+يتم التعامل مع تفاصيل السلام تحت مصطلح "السلام"، وتفاصيل القرض تحت مصطلح "القرض". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}

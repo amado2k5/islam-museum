@@ -1,13 +1,14 @@
 ---
 id: event/earthquake-597
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/earthquake-597.md}
 ---
-## موجز
-تذكر شذرات الذهب لسنة 597هـ جوعاً شديداً وموتاً بالديار المصرية، ثم زلزلة عظيمة في شعبان قيل إنها عمّت أكثر الدنيا. {cite:shadharat-dhahab p. 809}
+## نظرة عامة
+تسجل "شظايا الذهب" ⁦(شذرة الذهب)⁩ عام 597 ه مجاعة شديدة ووفاة في أرض مصر، ثم زلزال عظيم في شعبان، ويقال إنه انتشر في معظم أنحاء العالم. {cite:shadharat-dhahab p. 809}
 
-## ما تنقله الشذرات
-يروي ابن العماد أن الجوع دام إلى نصف العام، وأن لحوم الآدميين بيعت. وينقل عن أبي شامة أن عشر الخلق ماتوا تحت الرمل، وأن نابلس هُدمت. ثم يذكر أن من هلك في تلك السنة أُحصي فكان ألف ألف ومئة ألف. {cite:shadharat-dhahab p. 809}
+## ما الذي تنقله الشظايا
+يروي ابن العماد أن المجاعة استمرت حتى منتصف السنة، وأن لحم الإنسان تم بيعه. ويذكر من أبو شمع أن عشر الناس ماتوا تحت الرمال، وأن نابلس دمرت. ثم يقول إن عدد الذين ماتوا ذلك العام كان قد بلغ ألف وألف ألف شخص. {cite:shadharat-dhahab p. 809}
 
-هذه أرقام ينقلها المصدر كما وردت، ولا تُعرف طريقة إحصائها. يحتاج إلى مصدر إضافي.
+هذه أرقام يقدمها المصدر كما هي، وطريقة عدها غير معروفة. هناك حاجة إلى مصدر إضافي.

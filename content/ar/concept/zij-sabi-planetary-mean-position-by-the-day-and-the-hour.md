@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-planetary-mean-position-by-the-day-and-the-hour
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-planetary-mean-position-by-the-day-and-the-hour.md}
 ---
-## وسط الكوكب ووسط الشمس
-لمعرفة موضع الكوكب المتحير من فلك البروج يُعرف وسط الكوكب في اليوم المطلوب والساعة المفروضة بأي التاريخين شئت، عربياً أو رومياً، ويُعرف وسط الشمس في الوقت نفسه. فإن كان الحساب لزحل والمشتري والمريخ نُقص وسط أيها شئت من وسط الشمس فما بقي فهو المقام. وإن كان الحساب للزهرة وعطارد فإن الذي يخرج من الجدول هو حاصة الكوكب ووسط الشمس، وهما المستعملان بدلاً من وسطيهما. {cite:zij-sabi-nallino-byblion pp.175-176}
+## متوسط الكوكب ومتوسط الشمس
+لتحديد مكان كوكب متجول على دائرة البروج، يتم إيجاد متوسطه لليوم المطلوب والساعة المعطاة، وفقا للتاريخ العربي أو الروماني، ويتم إيجاد متوسط الشمس لنفس اللحظة. بالنسبة لزحل، المشتري والمريخ، يطرح متوسط الكوكب من متوسط الشمس والباقي هو الشذوذ المستخدم. بالنسبة للزهرة وعطارد، يعطي الجدول شذوذ الكوكب مع متوسط الشمس، ويستخدم هذان الاثنان بدلا من متوسط الكوكب نفسه ومتوسط الشمس. {cite:zij-sabi-nallino-byblion pp.175-176}
 
-## ملاحظة على الصيغة
-صيغة هذا الموضع مشوشة في عدة مواضع، وقد نُقلت البنية كما تُقرأ من السياق، مع إحالة التفصيل إلى الأصل. {cite:zij-sabi-nallino-byblion pp.175-176}
+## ملاحظة حول الصياغة
+صياغة هذا المقطع مضطربة في عدة أماكن؛ يتم الإبلاغ عن الهيكل كما قرأ من السياق ويتم الإشارة إلى التفاصيل إلى الأصل. {cite:zij-sabi-nallino-byblion pp.175-176}

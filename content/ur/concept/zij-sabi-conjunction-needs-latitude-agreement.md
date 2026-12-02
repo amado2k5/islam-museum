@@ -2,10 +2,11 @@
 id: concept/zij-sabi-conjunction-needs-latitude-agreement
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-conjunction-needs-latitude-agreement.md}
 ---
-## طول اور عرض
-اگر دو اجسام طول میں قریب ہوں مگر عرض میں نہ ہوں تو ان کا اقتران درست نہیں؛ مکمل اقتران کے لیے طول، عرض اور سمت تینوں میں مطابقت لازم ہے۔ وہ اس وقت تک متصل رہتے ہیں جب تک ایک دوسرے سے اپنے دونوں جرموں کے مجموعے کے نصف کے برابر دور نہ ہو جائے۔ اگر وہ مختلف جانبوں میں ہوں تو ان کا اقتران شمار نہیں ہوتا۔ {cite:zij-sabi-nallino-byblion p.198}
+## لمبائی اور چوڑائی
+اگر دو سیارے لمبائی میں چوڑائی سے کم قریب ہوں تو ان کا موازنہ غلط ہے؛ مکمل موازنہ صرف اس صورت میں ممکن ہے جب وہ لمبائی، چوڑائی، اور سمت پر متفق ہوں، پھر جڑے رہیں جب تک کہ ایک دوسرے سے آدھا ماس دور نہ ہو جائے۔ اگر وہ مخالف طرف ہوں تو انہیں کنجکشن نہیں سمجھا جاتا۔ {cite:zij-sabi-nallino-byblion pp.198}
 
-## جرموں کی قربت
-دونوں جرموں کے مجموعے کے نصف سے ستاروں کے قرب کی حد معلوم ہوتی ہے، جیسا کہ قطروں کے باب میں پہلے بیان ہوا۔ {cite:zij-sabi-nallino-byblion p.198}
+## اشیاء کے قریب
+دونوں اجسام کی تعداد کا آدھا حصہ دونوں سیاروں کے درمیان کنورجنس کی ڈگری کو ظاہر کرتا ہے، جو مذکورہ قطر کی طرف اشارہ کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.198}

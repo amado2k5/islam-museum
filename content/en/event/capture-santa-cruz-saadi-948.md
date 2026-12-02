@@ -1,11 +1,12 @@
 ---
 id: event/capture-santa-cruz-saadi-948
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/event/capture-santa-cruz-saadi-948.md}
 ---
-## Summary
-The Sa'di capture of the fortress of Santa Cruz from the Portuguese in 948/1541 {cite:dawlat-uthmaniyya-salabi p. 227}.
+## Abstract
+Saadians: Portuguese, 948 Hijri / 1541 AD. {cite:dawlat-uthmaniyya-salabi p. 227} In the year, they captured the Santa Cruz fortress from the Portuguese.
 
-## The Ottoman aid
-Al-Salabi quotes [[person/joao-iii-portugal|João III]]'s letter to his Madrid ambassador — 22 Ramadan 948/December 1541 — that the Sa'di ruler now possessed Ottoman artillery, war engines and drilled troops, shown at the siege; that made holding Safi and Azemmour too hard, so he ordered their immediate evacuation and the fortifying of Mazagan {cite:dawlat-uthmaniyya-salabi p. 227}.
+## Ottoman Aid
+Al-Sallabi, III [[person/joao-iii-portugal|. John's]] From a letter he wrote to his ambassador in Madrid — 22 Ramadan 948 Hijri / December 1541 AD — he reports that the Saadi ruler now possesses Ottoman artillery, war machines, and trained soldiers. These materials appeared during the siege of Santa Cruz and made it difficult to capture Safi and Azemmour; therefore, he immediately ordered their evacuation and the fortification of Mazgan {cite:dawlat-uthmaniyya-salabi p. 227}.

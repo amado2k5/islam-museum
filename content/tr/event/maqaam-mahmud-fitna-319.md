@@ -2,16 +2,16 @@
 id: event/maqaam-mahmud-fitna-319
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/maqaam-mahmud-fitna-319.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/maqaam-mahmud-fitna-319.md}
 ---
-## Özet
-319 Hicri yılında, Bağdat'ta "Övgüye Değer İstasyon" ayetinin yorumu nedeniyle bir isyan patlak verdi; bu ayet [[passage/quran-17-79|El-İsra 79'dur]]. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## Genel Bakış
+319 Hicri'de, Bağdat'ta "kiralanan istasyon" ayetinin yorumu konusunda bir tartışma patlak verdi; bu ayet şöyledir [[passage/quran-17-79|Al-Isra 79]]. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-## Anlaşmazlık
-Al-Suyuti, 'Tarikh al-Khulafa'da Hanbalilerin bunun anlamının Tanrı'nın onu tahtına koyması olduğunu söylediğini, diğerlerinin ise bunun aracılık olduğunu belirttiğini belirtir. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## Çatışma
+Al-Suyuti, "Halifelerin Tarihi" adlı kitabında Hanbali'nin niyetinin Tanrı'nın onu tahtına oturtmak olduğunu doğruladığını, diğerlerinin ise bunun aracılık olduğunu belirttiğini belirtmiştir. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-## Sonuç
-Kavga, kavga edene kadar sürdü ve Al-Suyuti birçok kişinin öldüğünü belirtir. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## Sonuçlar
+Çatışma çatışmalara dönüşene kadar devam etti ve Al-Suyuti orada çok sayıda insanın hayatını kaybettiğini iddia etti. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-Her takım için ayrıntılı argümanlar: ek kaynak gerektirir.
+Her iki tarafın ayrıntılı argümanları ek kaynaklar gerektirir.

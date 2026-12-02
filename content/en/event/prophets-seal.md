@@ -1,13 +1,14 @@
 ---
 id: event/prophets-seal
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/prophets-seal.md}
 ---
 ## Summary
-[[person/anas-ibn-malik|Anas ibn Malik]] reports that when [[person/muhammad|the Prophet]] wished to write to the king of the Romans, he was told that they do not read a letter unless it is sealed. So he made a ring of silver. {cite:futuh-buldan-maarif-1407}
+[[person/anas-ibn-malik|Anas ibn Malik]] reports that when [[person/muhammad|the Prophet]] wished to send a letter to the King of the Romans, he was pointed out that they did not read any letter that was not sealed. It was then that he had a silver ring made. {cite:futuh-buldan-maarif-1407}
 
 ## Description of the seal
-Anas said that it was as if he were looking at the whiteness of the ring on the Prophet's hand. It was engraved with "Muhammad, Messenger of God." {cite:futuh-buldan-maarif-1407}
+Anas recounted that he seemed to see the whiteness of the ring on the Prophet's finger. It was engraved with: "Muhammad, Messenger of God." {cite:futuh-buldan-maarif-1407}
 
-The data for this entry cite no specific page or a wider text of the report. This needs an additional source.
+The data related to this entry do not refer to any specific page or to a broader document of the report. An additional source is required.

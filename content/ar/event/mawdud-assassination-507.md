@@ -1,13 +1,14 @@
 ---
 id: event/mawdud-assassination-507
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mawdud-assassination-507.md}
 ---
-## موجز
-في سنة 507هـ قُتل [[person/mawdud|مودود]] صاحب الموصل في جامع [[place/damascus|دمشق]] على يد باطني. {cite:tarikh-khulafa-minhaj-1434 p. 661}
+## نظرة عامة
+في عام 507 ه [[person/mawdud|مودود]] سيد الموصل قتل في المسجد الكبير [[place/damascus|دمشق]] بواسطة قاتل باتيني. {cite:tarikh-khulafa-minhaj-1434 p. 661}
 
-## الأحداث
-جاء مودود بعسكر ليقاتل ملك الفرنج بالقدس، فوقعت بينهم معركة. ثم رجع إلى دمشق، وبينما كان يصلي الجمعة في الجامع وثب عليه باطني فجرحه فمات من يومه. {cite:tarikh-khulafa-minhaj-1434 p. 661}
+## الفعاليات
+جلب مودود جيشا لمحاربة ملك الفرنجة في القدس، ودارت معركة بينهما. ثم عاد إلى دمشق، وأثناء صلائه صلاة الجمعة في المسجد، اندفع عليه باتيني وأصابه، وتوفي في نفس اليوم. {cite:tarikh-khulafa-minhaj-1434 p. 661}
 
-ينقل السيوطي أن ملك الفرنج كتب إلى صاحب دمشق أن أمة قتلت عميدها في يوم عيدها في بيت معبودها حقيقة بأن يبيدها الله. {cite:tarikh-khulafa-minhaj-1434 p. 661}
+يروي السيوتي أن ملك الفرنجة كتب إلى سيد دمشق أن شعبا قتل رئيسهم في يوم عيد العبادة، وأن الله يجب أن يدمرهم. {cite:tarikh-khulafa-minhaj-1434 p. 661}

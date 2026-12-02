@@ -1,15 +1,16 @@
 ---
 id: event/abdallah-ibn-sawar-qiqan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/abdallah-ibn-sawar-qiqan.md}
 ---
-## موجز
-في زمن معاوية ولى عبد الله بن عامر [[person/abdallah-ibn-sawar|عبد الله بن سوار العبدي]] ثغر الهند، ويقال إن معاوية هو الذي ولاه. فغزا القيقان وأصاب مغنماً، ثم وفد على معاوية وأهدى إليه خيلاً قيقانية وأقام عنده. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+في عهد معاوية، عين عبد الله بن أمير [[person/abdallah-ibn-sawar|عبد الله بن سوار العبدي]] عبر حدود الهند؛ ويقال إن معاوية هو نفسه من عينه. هاجم القيقان وأخذ غنائم، ثم ذهب إلى معاوية وقدم له خيول قيقاني، وبقي معه. {cite:futuh-buldan-maarif-1407}
 
-ثم رجع إلى [[place/qiqan|القيقان]]، فاستجاشوا الترك فقتلوه. {cite:futuh-buldan-maarif-1407}
+ثم عاد إلى [[place/qiqan|القيقان]]، واستدعوا الأتراك لمساعدته، وقتلوه. {cite:futuh-buldan-maarif-1407}
 
-## سخاؤه
-تذكر الرواية أنه كان سخياً، لم يوقد أحد ناراً في عسكره غير ناره. فرأى ذات ليلة ناراً فسأل عنها، فقيل له إنها لامرأة نفساء يُعمل لها خبيص، فأمر أن يُطعم الناس الخبيص ثلاثة أيام. {cite:futuh-buldan-maarif-1407}
+## كرمه
+تقول الرواية إنه كان كريما: لم يشعل أحد النار في معسكره سوى هو. في إحدى الليالي رأى نارا وسأل عنها. قيل له إنها لامرأة في حالة ولادة، كان يحضر لها طبق حلو ⁦(خابي)⁩. أمر بأن يطعم الناس الخبيز لمدة ثلاثة أيام. {cite:futuh-buldan-maarif-1407}
 
-يحتاج إلى مصدر إضافي: لا يذكر ملف البيانات تاريخاً للحدث.
+يحتاج إلى مصدر إضافي: ملف البيانات لا يحدد تاريخ الحدث.

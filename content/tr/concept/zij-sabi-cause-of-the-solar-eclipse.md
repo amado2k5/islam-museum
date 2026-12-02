@@ -2,11 +2,11 @@
 id: concept/zij-sabi-cause-of-the-solar-eclipse
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-cause-of-the-solar-eclipse.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-cause-of-the-solar-eclipse.md}
 ---
 ## Özet
-Güneş tutulması, ayın birleşme anında görüş ve güneş arasında kaymasıyla gerçekleşir; burç ölçeğinde merkezi Dünya'ya güneşten daha yakındır ve yakındaki küçük güneş uzak büyük olanı kaplar. {cite:zij-sabi-nallino-byblion p.84}.
+Güneş tutulması, Ay'ın Ay ile birlikte göz ile güneş arasında yer almasıyla gerçekleşir. Merkezi burç kuşağındadır ve Güneş'ten Dünya'ya daha yakındır, bu yüzden yakındaki küçük cisim uzaktaki büyük cismi gizler. {cite:zij-sabi-nallino-byblion p.84}.
 
 ## Kısmi ve tam tutulma
-Al-Battani, Ay'ın güneşin yolunu enlemde eğmesi durumunda, güneşle görüş arasındaki çemberin yarısından daha az olacağını, dolayısıyla sadece bir kısmının tutulacağını ve merkezi güneşin yan yoluna ne kadar yakınsa, tutulmanın daha büyük olacağını belirtir. {cite:zij-sabi-nallino-byblion p.83}.
+Ay, enlemde güneşin yolundan sapırsa, güneş ile göz arasında yarım daireden az bir mesafede yer alır; güneşin sadece bir kısmı gizlenir; ve merkezi güneşin yoluna ne kadar yakınsa, tutulma o kadar büyük olur. {cite:zij-sabi-nallino-byblion p.83}.

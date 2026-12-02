@@ -2,22 +2,23 @@
 id: concept/khamalawn
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/khamalawn.md}
 ---
-## افعال اور خواص
-یہ کسی چیز میں پی نہیں جاتی، بلکہ باہر سے استعمال ہوتی ہے، باہر سے لگائی جانے والی جلا دینے والی دواؤں میں اور نرم کرنے اور تحلیل کرنے والے ضمادوں میں شمار ہوتی ہے {cite:canon-ibn-sina-print-v1 p.717}۔
+## افعال اور خصوصیات
+یہ بالکل نہیں پیا جاتا، بلکہ باہر سے استعمال ہوتا ہے، اور بیرونی استعمال ہونے والی جراثیم کش ادویات کے درمیان، اور نرم اور حل شدہ کمپریس کے درمیان {cite:canon-ibn-sina-print-v1 p.717}
 
 ## زینت
-بہق پر لگائی جاتی ہے {cite:canon-ibn-sina-print-v1 p.717}۔
+یہ وائٹلیگو پر لاگو ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.717}
 
-## زخم اور قرحے
-جرب اور قوابی پر لگائی جاتی ہے، اور کھانے والے زخموں پر اس کا ضماد کیا جاتا ہے {cite:canon-ibn-sina-print-v1 p.717}۔
+## السر
+کرسٹ اور سانچوں پر لگائیں، اور کھانے کے زخموں کو کمپریس کی شکل میں ڈھانپ دیں {cite:canon-ibn-sina-print-v1 p.717}
 
 ## غذائی اعضاء
-سفید قسم کی جڑیں شراب کے ساتھ دی جاتی ہیں تو استسقاء والا ان سے فائدہ پاتا ہے {cite:canon-ibn-sina-print-v1 p.717}۔
+سفید جڑیں شراب کے ساتھ دی جاتی ہیں، اور وہ جڑیں جو گرم خول کے فوائد رکھتی ہیں {cite:canon-ibn-sina-print-v1 p.717}
 
 ## اخراجی اعضاء
-اس کی سفید قسم کی جڑیں کیڑوں کو مارتی ہیں {cite:canon-ibn-sina-print-v1 p.717}۔
+اس کی سفید قسم کی جڑیں مردہ کیڑوں کو مار دیتی ہیں {cite:canon-ibn-sina-print-v1 p.717}
 
-## زہر
-اس کی سیاہ قسم میں کوئی مہلک چیز ہے؛ کتاب سے منسوب نقل، بغیر کسی طریقے کے {cite:canon-ibn-sina-print-v1 p.717}۔
+## زہریلے مادے
+اس کے تاریک ورژن میں کچھ مہلک ہے؛ ایک رپورٹ جو کتاب سے منسوب ہے، بغیر کسی طریقہ کار کے {cite:canon-ibn-sina-print-v1 p.717}

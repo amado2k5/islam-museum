@@ -1,13 +1,14 @@
 ---
 id: group/mughtasila
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/mughtasila.md}
 ---
-## موجز
-المغتسلة قوم بنواحي دوميسان والبطائح، يذكر ابن النديم أن أبا ماني لحق بهم وأن ماني نشأ معهم على ملتهم. {cite:fihrist-ibn-al-nadim p.457}
+## نظرة عامة
+كان المغتسلة شعبا في مناطق دوميسان والمستنقعات. يقول ابن النديم إن أبو ماني انضم إليهم، وأن ماني نشأ بينهم في عقيدتهم. {cite:fihrist-ibn-al-nadim p.457}
 
-## عند ابن النديم
-يروي أن فتق أبا ماني هتف به هاتف في بيت الأصنام بطيسفون ألا يأكل لحماً ولا يشرب خمراً ولا ينكح امرأة. وبقيت بقاياهم في تلك النواحي إلى زمن ابن النديم. {cite:fihrist-ibn-al-nadim p.457}
+## وفقا لابن النديم
+ويذكر أن صوتا نادى فاتك، أبو ماني، في معبد الأصنام في تسفون، قائلا إنه لا يأكل اللحم ولا يشرب ولا يتزوج امرأة. وبقيت بقايا منهم في تلك الأحياء حتى زمن ابن النديم. {cite:fihrist-ibn-al-nadim p.457}
 
-يذكر أن رئيسهم يعرف بالحسيح وأنه شرع الملة، وكان لتلميذه اسم شمعون. وهم يوافقون المانوية في الأصلين ثم يفترق مذهبهم بعد. وفيهم من يعظّم النجوم. ويذكر أنه خرج منهم شيلي ثم بابك بن بهرام ثم مليح الخولاني. {cite:fihrist-ibn-al-nadim p.477-478}
+يقول إن رئيسهم كان معروفا باسم الهاسيح، وأنه أسس العقيدة، وأن تلميذه كان يحمل اسم شمعون. يتفقون مع المانويين على المبدأين، ثم تختلف عقيدتهم. بعضهم يقدس النجوم. يقول إن شايلي خرج منهم، ثم بابك بن بهرام، ثم مولى الخلاني. {cite:fihrist-ibn-al-nadim p.477-478}

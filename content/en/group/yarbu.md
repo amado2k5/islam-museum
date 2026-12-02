@@ -1,19 +1,20 @@
 ---
 id: group/yarbu
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/group/yarbu.md}
 ---
 
-## Summary
-Banu Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim — an upper-Najd Tamimi clan; from them in Islam al-Qa'qa' ibn Amr ibn Malik, a horseman of the Ridda wars and the conquests, and Yarbu' was among the Arab tribes richest in riders {cite:tarikh-al-tabari} {cite:kamil-ibn-al-athir} {cite:isaba}.
+## Abstract
+Banu Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim; is a branch of the Tamimi in the upper Najd. Among them in Islam are al-Ka'ka' ibn Amr ibn Malik, one of the knights of apostasy and conquest, and Banu Yarbu', who are among the most numerous Arab tribes in terms of cavalry {cite:tarikh-al-tabari}, {cite:kamil-ibn-al-athir}, {cite:isaba}.
 
-## Lineage and home
-النسب والموطن: يربوع بن حنظلة بن مالك بن زيد مناة بن تميم؛ دارهم باليمامة ونجد {cite:tarikh-al-tabari}.
+## Family Tree and Habitat
+Lineage and residence: Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim; their residences are in Al-Yamama and Najd {cite:tarikh-al-tabari}.
 
-## In Islam and history
-بنو يربوع بطن من تميم؛ منهم القعقاع بن عمرو.
+## In Islam and History
+Banu Yarbu' is a branch of the Tamim; among them is Al-Ka'ka ibn Amr.
 
-## For younger visitors
-بنو یربوع تميم کی ایک شاخ ہے۔
+## For young visitors
+Banu Yarbu' is a Tamim clan — home of al-Qa'qa' ibn Amr.
 

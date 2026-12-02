@@ -1,13 +1,14 @@
 ---
 id: event/killing-of-ibn-aisha
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/killing-of-ibn-aisha.md}
 ---
-## موجز
-في سنة 210هـ ظفر الخليفة المأمون بابن عائشة ورفقائه، ثم قُتل ابن عائشة وصُلب. {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}
+## نظرة عامة
+في عام 210 ه، أسر الخليفة المأمون ابن عائشة ورفاقه، ثم قتل ابن عائشة ووصلب. {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}
 
-## عند المسعودي
-يذكر المسعودي أن المأمون ركب إلى المطبق ليلاً حتى قُتل ابن عائشة، وأنه أول عباسي صُلب في الإسلام. وقُتل معه محمد بن إبراهيم الأفريقي. ويورد بيتاً تمثل به المأمون حين قتله. {cite:muruj-al-dhahab p.428}
+## رواية المسعودي
+وفقا للمسعدي، كان المأمون يسجن ليلا حتى قتل ابن عائشة، وكان أول عباسي يصلب في الإسلام. قتل محمد بن إبراهيم الإفريقي معه. يقتبس آية يقال إن المأمون تلاوها عندما قتله. {cite:muruj-al-dhahab p.428}
 
-ما لم يُذكر هنا: سبب القبض عليه وتفاصيل التهمة؛ يحتاج إلى مصدر إضافي.
+ما لم يتم تغطيته هنا: أسباب اعتقاله وتفاصيل التهم الموجهة إليه. وهذا يتطلب مصدرا إضافيا.

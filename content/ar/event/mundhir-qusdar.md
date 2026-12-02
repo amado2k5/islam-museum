@@ -1,16 +1,17 @@
 ---
 id: event/mundhir-qusdar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mundhir-qusdar.md}
 ---
-## موجز
-يروي البلاذري أن زياداً ولّى [[person/mundhir-ibn-al-jarud|المنذر بن الجارود العبدي]]، ويكنى أبا الأشعث، ثغر الهند. فغزا البوقان والقيقان، وظفر المسلمون وغنموا. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلذوري أن زياد عين [[person/mundhir-ibn-al-jarud|المنذر بن الجارود العبدي]]، كونياه كان أبو العاشث، عبر حدود الهند. هاجم البقان والقيقان، وانتصر المسلمون وأخذوا الغنائم. {cite:futuh-buldan-maarif-1407}
 
-## قصدار
-بثّ المنذر السرايا في بلاد العدو، وفتح [[place/qusdar|قصدار]] وسبى بها. وكان [[person/sinan-ibn-salama|سنان بن سلمة]] قد فتحها قبله، لكن أهلها نقضوا العهد، ومات سنان بها. {cite:futuh-buldan-maarif-1407}
+## القصدار
+أرسل المنذر فرق غارة إلى أراضي العدو، وغزا [[place/qusdar|القصدار]] وأخذوا أسرى هناك. [[person/sinan-ibn-salama|سنان بن سلامة]] لقد غزاها قبله، لكن شعبها خرق عهدهم، ومات سنان هناك. {cite:futuh-buldan-maarif-1407}
 
-وينقل المصدر قولاً بأن عبيد الله بن زياد ولّى سنان بن سلمة، وأن ابن حري كان على سراياه. {cite:futuh-buldan-maarif-1407}
+كما ذكر المصدر أن عبيد الله بن زياد عين سنان بن سلامة، وأن ابن حري كان مسؤولا عن فرق الغارات. {cite:futuh-buldan-maarif-1407}
 
 ## بعد ذلك
-يذكر البلاذري أن أهل البوقان مسلمون في زمانه، وأن عمران بن موسى البرمكي بنى بها مدينة سماها البيضاء في خلافة المعتصم. {cite:futuh-buldan-maarif-1407}
+يقول البلذوري إن أهل البقان كانوا مسلمين في زمنه، وأن عمران بن موسى البرمكي بنى هناك مدينة اسمها البيضاء في خلافة المعتصم. {cite:futuh-buldan-maarif-1407}

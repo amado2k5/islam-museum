@@ -1,16 +1,17 @@
 ---
 id: event/tabasayn-sulh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tabasayn-sulh.md}
 ---
-## موجز
-وجّه أبو موسى الأشعري عبد الله بن بديل بن ورقاء الخزاعي غازياً، فأتى كرمان ومضى حتى بلغ [[place/al-tabasayn|الطبسين]]. وهما حصنان، يقال لأحدهما طبس وللآخر قرين، فيهما نخل، وهما باب خراسان. فأصاب [[person/abdallah-ibn-budayl|ابن بديل]] مغنماً. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+أرسل أبو موسى الأشعري [[person/abdallah-ibn-budayl|عبد الله بن بدايل الخزائي]] كغزاة. جاء إلى كيرمان واستمر حتى وصل [[place/al-tabasayn|الطباسين]]. هاتان حصنان، واحدة تسمى طباط والأخرى قارن، وتحتوي على نخيل، وهما بوابة خراسان. ابن بديل أخذ غنائم هناك. {cite:futuh-buldan-maarif-1407}
 
-## الصلح
-أتى قوم من أهل الطبسين عمر بن الخطاب فصالحوه على ستين ألفاً، ويقال خمسة وسبعين ألفاً، وكتب لهم كتاباً. {cite:futuh-buldan-maarif-1407}
+## السلام
+جاء بعض أهل الطباسين إلى عمر بن الخطاب وتصالحوا معه مقابل ستين ألفا، أو يقال خمسة وسبعين ألفا، وكتب لهم رسالة. {cite:futuh-buldan-maarif-1407}
 
-## رواية أخرى
-يذكر البلاذري أن ابن بديل ربما توجه من أصبهان من تلقاء نفسه. {cite:futuh-buldan-maarif-1407}
+## حساب آخر
+يقول البلذوري إن ابن بديل ربما انطلق من أصفهان بمبادرته الخاصة. {cite:futuh-buldan-maarif-1407}
 
-يحتاج إلى مصدر إضافي لتحديد التاريخ.
+هناك حاجة إلى مصدر ثان لتحديد التاريخ.

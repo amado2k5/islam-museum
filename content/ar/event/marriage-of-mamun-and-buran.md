@@ -1,14 +1,15 @@
 ---
 id: event/marriage-of-mamun-and-buran
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/marriage-of-mamun-and-buran.md}
 ---
-## موجز
-في سنة 210هـ تزوج [[person/abd-allah-al-mamun|المأمون]] [[person/buran-bint-al-hasan-ibn-sahl|بوران]] بنت [[person/al-hasan-ibn-sahl|الحسن بن سهل]]. {cite:tarikh-khulafa-minhaj-1434 p. 487-488}
+## نظرة عامة
+في عام 210 ه [[person/abd-allah-al-mamun|المأمون]] متزوج [[person/buran-bint-al-hasan-ibn-sahl|بوران]]، ابنة [[person/al-hasan-ibn-sahl|الحسن بن سهل]]. {cite:tarikh-khulafa-minhaj-1434 p. 487-488}
 
-## الجهاز والاحتفال
-بلغ جهازها أربعين تكة مجوهرة وعشرة صناديق من اللآلئ واليواقيت. وخلع أبوها على القواد وأنفق عليهم سبعة عشر يوماً. وكتب رقاعاً بأسماء ضياع له ونثرها عليهم وعلى العباسيين، فمن وقعت في يده رقعة سُلمت له الضيعة. ونثر صينية مملوءة جوهراً بين يدي المأمون عند زفافها. {cite:tarikh-khulafa-minhaj-1434 p. 487-488}
+## المهر والاحتفال
+وصل مهرها إلى أربعين سوارا مرصعا بالجواهر وعشرة صناديق من اللؤلؤ والياقوت. كان والدها يمنح القادة رداء شرف وأنفق عليها لمدة سبعة عشر يوما. كتب مكاتب بأسماء ممتلكاته وزعها بين القادة والعباسيين؛ ومن يحصل على الخطأ يمنح تلك العقار. في الزفاف، نثر صينية مليئة بالجواهر أمام المأمون. {cite:tarikh-khulafa-minhaj-1434 p. 487-488}
 
-## الخراج
-أمر المأمون بحمل خراج فارس وكور الأهواز إلى الحسن بن سهل في سنة الزفاف. وينقل المسعودي عن محمد بن حازم الباهلي بيتاً في المناسبة. {cite:muruj-al-dhahab p. 424}
+## تكريم
+أمر المأمون بدفع ضريبة أراضي فارس ومناطق الأحواز، إلى الحسن بن سهل في سنة الزواج. يقتبس المسعودي آية لمحمد بن حازم البحيلي في تلك المناسبة. {cite:muruj-al-dhahab p. 424}

@@ -2,8 +2,11 @@
 id: event/abd-al-salam-books-burned-603
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/abd-al-salam-books-burned-603.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/abd-al-salam-books-burned-603.md}
 ---
 ## Ringkasan
-Pada tahun 6300 H, khalifah menangkap al-Rukni Abd al-Salam ibn Sheikh Abd al-Qadir al-Jili, membakar bukunya, dan ia dihukum atas tindakan tidak bermoral. Dialah yang menuduh Ibn al-Jawzi hingga ia tercemar. Wazir Ibn Yunus telah mengambil dari rumahnya buku-buku para filsuf, risalah Saudara-saudara tentang kesucian, buku-buku tentang sihir, dan pemujaan bintang, termasuk sebuah alamat kepada Saturnus dengan tulisan tangannya. Api besar dinyalakan di bawah masjid, buku-buku dibacakan dengan lantang, dan mereka yang menulisnya dikutuk, dan mereka yang percaya pada kitab tersebut dikutuk, sampai-sampai kutukan itu melampaui Sheikh Abd al-Qadir bahkan Imam Ahmad. Sekolah kakeknya diambil dari tangan ayahnya dan diserahkan kepada Ibn al-Jawzi {cite:shadharat-dhahab p. 16, 53-54}.
+Pada tahun 603 H, Khalifah Rukni Abd al-Salam ibn Sheikh Abd al-Qadir al-Jili ditangkap, buku-bukunya dibakar, dan korupsinya dikutuk. Ia sendiri bersekongkol melawan Ibn al-Jawzi hingga ia mengalami masalah.
+
+## Insiden Pembakaran Buku
+Wazir ibn Yunus mengambil dari rumahnya buku-buku filsuf 'Utusan Saudara-saudara Kesucian,' dan menulis tentang sihir dan pemujaan bintang, termasuk surat kepada Saturnus dalam surat pribadinya. Ia menyalakan api besar di bawah masjid, dan buku-buku dibacakan di depan semua orang, dan para juru tulis mengutuk mereka yang percaya, hingga kutukan itu sampai ke Sheikh Abd al-Qadir, bahkan Imam Ahmad. Sekolah kakeknya diambil dari ayahnya dan diserahkan kepada Ibn al-Jawzi. {cite:shadharat-dhahab p. 16, 53-54}

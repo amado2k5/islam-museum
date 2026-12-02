@@ -2,10 +2,11 @@
 id: concept/zij-sabi-hours-counted-from-noon-at-raqqa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-hours-counted-from-noon-at-raqqa.md}
 ---
 ## خلاصہ
-پہلا گھنٹہ اس دن سے گنا جاتا ہے جو دوپہر کے بعد شروع ہوتا ہے؛ چھٹا گھنٹہ غروب آفتاب پر آتا ہے، بارہواں رات میں داخل ہونے پر، اور پھر گنتی اگلے دن طلوع آفتاب سے دوپہر تک چلتی ہے۔ {cite:zij-sabi-nallino-byblion p.108}۔
+پہلا گھنٹہ دوپہر سے شروع ہوتا ہے، جو آج شروع ہوتا ہے؛ سورج غروب ہونے پر چھ بجے، اور رات کے وقت بارہ بجے؛ پھر کاؤنٹ ڈاؤن طلوع آفتاب سے اگلے دوپہر تک شروع ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.108}.
 
-## موسمی اور معتدل گھنٹے
-موسمی گھنٹوں کو، جو دن کی لمبائی کے ساتھ بدلتے ہیں، معتدل گھنٹوں میں بدلنے کے لیے دن کے ہر گھنٹے کو دن کے گھنٹوں کے وقت سے، اور رات کے ہر گھنٹے کو رات کے گھنٹوں کے وقت سے ضرب دیا جاتا ہے، پھر باب کا طریقہ اختیار کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.108}۔
+## موسمی اور مساوی اوقات
+دن کی لمبائی کے مطابق بدلنے والے موسمی گھنٹوں کو برابر گھنٹوں میں تبدیل کرنے کے لیے، دن کے ہر گھنٹے کو دن کے ایک گھنٹے سے ضرب دیا جاتا ہے، اور ہر رات کے گھنٹے کو رات کے گھنٹے سے ضرب دیا جاتا ہے، جس کے بعد درجہ بندی کا طریقہ استعمال کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.108}.

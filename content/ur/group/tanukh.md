@@ -2,14 +2,15 @@
 id: group/tanukh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/tanukh.md}
 ---
-## خلاصہ
-تنوخ ایک قبیلہ ہے جس کا نسب مسعودی یوں بیان کرتے ہیں: تنوخ بن مالک بن فہم بن تیم اللات بن الازد بن وبرہ بن ثعلبہ بن حلوان بن عمران بن الحاف بن قضاعہ بن مالک بن حمیر۔ {cite:muruj-al-dhahab p.425}
+## جائزہ
+تنوخ ایک قبیلہ ہے جس کی نسل المسعودی نے یوں بیان کی ہے: تنوخ بن ملک بن فہم بن تیم اللات بن العزد بن وبارہ بن ثلبہ بن حلوان بن عمران بن الحافی بن القدس بن ملک بن الحمیار۔ {cite:muruj-al-dhahab p.425}
 
 ## ان کے بادشاہ
-مسعودی ذکر کرتے ہیں کہ تنوخ میں سب سے پہلے بادشاہ بننے والے نعمان بن عمرو بن مالک تھے، پھر ان کے بیٹے عمرو، پھر حواری بن نعمان۔ ان کا کہنا ہے کہ تنوخ میں ان کے سوا کوئی اور بادشاہ نہیں ہوا۔ {cite:muruj-al-dhahab p.425}
+المسعودی روایت کرتے ہیں کہ سب سے پہلے تنوح پر حکمرانی کرنے والا النعمان بن عمرو بن مالک تھا، پھر اس کا بیٹا عمرو، اور پھر الحواری بن النعمان۔ وہ کہتے ہیں کہ تنخ پر ان کے علاوہ کوئی حکمرانی نہیں کرتا تھا۔ {cite:muruj-al-dhahab p.425}
 
-پھر سلیح شام آئے تو تنوخ پر غالب آ گئے اور وہ نصرانی ہو گئے۔ {cite:muruj-al-dhahab p.425}
+پھر صالح شام آیا، تنوخ کو شکست دی اور عیسائی بن گیا۔ {cite:muruj-al-dhahab p.425}
 
-مزید ماخذ کی ضرورت ہے: تواریخ، اور اوپر بیان کردہ بات کا دوسرا ماخذ۔
+یہاں تاریخیں شامل نہیں ہیں، اور اوپر بیان کردہ کے لیے ثانوی ماخذ۔ دوسرا ماخذ درکار ہے۔

@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-lunar-eclipse-only-near-the-nodes
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-lunar-eclipse-only-near-the-nodes.md}
 ---
 ## موجز
-يقرر البتاني في مطلع الباب الثالث والأربعين أن الكسوف القمري يحدث في الاستقبالات إذا كانت الحركة الوسطى للأرض، أي ظل الأرض، بين الحدود الكسوفية المرسومة في صفحات شهور الاجتماعات والمقابلات، فإن زاد القمر على تلك الحدود أو نقص عنها لم يُمكن أن ينكسف. {cite:zij-sabi-nallino-byblion p.146}.
+في بداية الفصل الثالث والأربعين، يرى البطاني أن خسوف القمر يمكن أن يحدث عند المعارضة فقط عندما يكون متوسط موقع الأرض، أي ظل الأرض، ضمن حدود الكسوف المرسومة في صفحات أشهر الاقتران والمعارضات. إذا تجاوز القمر تلك الحدود أو لم يصل إليها، فلا يمكن حدوث كسوف. {cite:zij-sabi-nallino-byblion p.146}.
 
-## العقدتان وقربهما
-يبين البتاني أن الكسوف يكون تامّاً إذا كان القمر في عمدة الرأس أو عمدة الذنب، فإن كان بعده عن إحداهما أكثر من ثلاث عشرة درجة من أمامها أو خلفها لم يمكن الكسوف، وإن كان أقل انكسف بقدر بُعده وقربه منها. {cite:zij-sabi-nallino-byblion p.146}.
+## العقد وقربها
+يقول إن الكسوف يكتمل عندما يكون القمر في رأس أو ذيل العقدة؛ إذا كانت مسافة القمر من أي عقدة أكثر من عدد معين من الدرجات أمام أو خلف، فلا يمكن حدوث كسوف، وإذا كان أقل يحدث حسب القرب. {cite:zij-sabi-nallino-byblion p.146}.

@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-parallax-of-the-sun-is-not-perceptible
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-parallax-of-the-sun-is-not-perceptible.md}
 ---
 ## موجز
-يقرر البتاني أن اختلاف المنظر في الشمس غير محسوس، كما هو في غيرها من الكواكب المذكورة، وأن بطليموس رسم ذلك بنسبة الواحد إلى الألف والمائتين والعشرة، وهي بُعد الشمس المرسل عن مركز الأرض. {cite:zij-sabi-nallino-byblion p.116}.
+يجادل البطاني بأن مقطع الشمس غير محسوس، كما هو الحال مع الأجسام الأخرى المسماة، وأن بطليموس ثبته بنسبة واحد إلى 1210، وهي مسافة الشمس عن مركز الأرض. {cite:zij-sabi-nallino-byblion p.116}.
 
-## تطابق المواضع
-يقول البتاني إن الموضع المرئي للشمس يوافق موضعها الحقيقي، لأن اختلاف المنظر قد دخل في حساب الشمس وقت الرصد، إذ عُلم حدّ فلك البروج وبُعده عن معدّل النهار بعد الرصد. {cite:zij-sabi-nallino-byblion p.116}.
+## الأماكن المرئية والواقعية تتناغم
+يدعي أن الموقع المرئي للشمس يتوافق مع موقعها الحقيقي، لأن اختلاف الشمس كان مدرجا بالفعل في حساب الشمس وقت الرصد، حيث كان حد الأبراج وبعده عن خط استواء النهار معروفين بالملاحظة. {cite:zij-sabi-nallino-byblion p.116}.

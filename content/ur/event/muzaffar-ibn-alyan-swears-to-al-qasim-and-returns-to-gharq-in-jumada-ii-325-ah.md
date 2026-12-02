@@ -1,12 +1,13 @@
 ---
-id: "event/muzaffar-ibn-alyan-swears-to-al-qasim-and-returns-to-gharq-in-jumada-ii-325-ah"
+id: event/muzaffar-ibn-alyan-swears-to-al-qasim-and-returns-to-gharq-in-jumada-ii-325-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/muzaffar-ibn-alyan-swears-to-al-qasim-and-returns-to-gharq-in-jumada-ii-325-ah.md}
 ---
 
-## خلاصہ
-مظفر بن علیان قاسم بن احمد سے خط و کتابت کرتا ہے، اسے اپنے علاقے میں حصے کا وعدہ دیتا ہے، قسم کھاتا ہے، اور جمادی الآخرہ 325ھ کے وسط میں ہفتے کے دن غرق لوٹ جاتا ہے۔
+## جائزہ
+مظفر بن علیان نے القاسم بن احمد سے رابطہ کیا، انہیں اپنی زمینوں کا حصہ دینے کا وعدہ کیا، ان سے بیعت کی، اور پھر ہفتہ کے دن، جمادہ الثانی کے وسط میں 325 ہجری کے قریب، مغرب کی طرف واپس چلے گئے۔
 
 ## تفصیل
-کتاب کے مطابق ابن الضحاک نے مظفر بن علیان کے ساتھ طے شدہ شرائط پوری نہ کیں۔ تب مظفر نے قاسم بن احمد سے خط و کتابت کی، اسے اپنے علاقے میں حصہ دینے پر راضی ہوا، اس سے قسم کھائی اور اسی سال جمادی الآخرہ کے وسط میں ہفتے کے دن غرق لوٹ گیا۔ قاسم مہینے کے آخر سے دو دن پہلے جمعرات کو وروَر واپس آیا۔
+روایت سے ظاہر ہوتا ہے کہ ابن الضحاک نے مظفر ابن علیان کے ساتھ اپنی ذمہ داریاں پوری نہیں کیں۔ اس کے بعد مظفر نے القاسم ابن احمد سے رابطہ کیا، اسے اپنی زمینوں کا کچھ حصہ دینے پر رضامندی ظاہر کی، اس سے بیعت کی، اور پھر اسی سال کے وسط جمادہ ثانی کے آس پاس ہفتہ کو دوبارہ ڈوب گیا۔ القاسم جمعرات کو دوبارہ جنگ میں شامل ہوئے، یعنی مہینے کے اختتام سے دو دن پہلے۔

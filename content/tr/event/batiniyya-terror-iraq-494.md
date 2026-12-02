@@ -2,13 +2,13 @@
 id: event/batiniyya-terror-iraq-494
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/batiniyya-terror-iraq-494.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/batiniyya-terror-iraq-494.md}
 ---
-## Özet
-'Tarikh al-Khulafa' adlı eserin yazarı, Batiniye'nin 494 Hicri'de Irak'ta geniş yayıldığını ve halkı öldürdüklerini belirtir. Tehditler o kadar şiddetlendi ki prensler giysilerinin altına zırh giymeye başladılar. {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
+## Genel Bakış
+"Halifelik Tarihi" adlı kitabın yazarı, Osmanlıların Irak'taki faaliyetlerinin 494 Hicri'de arttığını ve insan öldürdüklerini söylüyor. Tehlike o kadar büyüdü ki prensler kıyafetlerinin altına zırh giydiler. {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
 
-## Kim öldürdü
-Bunlar, Bağdat'ta Batiniyyalıların öldürdüğü 'Al-Bahr' adlı Şafii şeyhi [[person/al-ruwayni|Al-Ruyani]] dahil yaratıkları öldürdüler. {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
+## Bazı kurbanlar
+Birçok insanı öldürdüler, bunlar arasında [[person/al-ruwayni|Al-Ruyani]], "Al-Bahr" ve Bağdat'ta el-Batniye tarafından öldürülen Şeyh al-Shafi'i'nin yazarıdır. {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
 
-Buradaki aktörler fiil isim olarak tanımlanır. Veriler Batiniyya anlatımını içermemiştir. Ek bir kaynağa ihtiyaç vardır.
+Yazarlar burada aynı kaynak terimleriyle tanımlanmıştır. Veriler Patinia'nın kendisini içermemektedir. Ek bir kaynağa ihtiyaçları vardır.

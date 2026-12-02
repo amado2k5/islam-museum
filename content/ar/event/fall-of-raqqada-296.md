@@ -1,16 +1,17 @@
 ---
 id: event/fall-of-raqqada-296
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fall-of-raqqada-296.md}
 ---
-## موجز
-في رجب سنة 296هـ هزم [[person/abu-abd-allah-al-shii|أبو عبد الله الشيعي]] عسكر إبراهيم بن أبي الأغلب. وهرب [[person/ziyadat-allah-iii|زيادة الله]] إلى مصر، ودخل الشيعي رقادة. وبهذا انتهت دولة الأغالبة. {cite:tarikh-ibn-khaldun-ibar p.803-804}
+## نظرة عامة
+في رجب 296 ه [[person/abu-abd-allah-al-shii|أبو عبد الله الشيعي]] هزم جيش إبراهيم بن أبي الأغلب. [[person/ziyadat-allah-iii|زيادة الله]] فروا إلى مصر، ودخل الشيعة الرقادة. وبهذا، انتهى حكم الأغلابيين. {cite:tarikh-ibn-khaldun-ibar p.803-804}
 
-## دخول رقادة
-نزل الشيعي قصورها وفرّق دورها على كتامة. ونادى بالأمان، وجمع أموال زيادة الله وسلاحه وأمر بحفظها. {cite:tarikh-ibn-khaldun-ibar p.803-804}
+## دخول الرقة
+أقام في قصورها ووزع بيوتها بين الكوتاما. أعلن الأمان، وجمع ثروات وأسلحة زيادات الله وأمر بحراستها. {cite:tarikh-ibn-khaldun-ibar p.803-804}
 
-## قبل رقادة
-كان قد حاصر قسنطينة ففتحها على الأمان. وملك البلاد قصراً قصراً: بلزمة عنوة، وطبنة على الأمان، ثم باغاية ومرماجنة وتيفاش والقصرين. {cite:tarikh-ibn-khaldun-ibar p.803-804}
+## قبل الرقة
+حاصر قسطنطين واستولى عليه بشروط المرور الآمن. استولى على قصر البلد قصرا تلو الآخر: بولزيما بالقوة، ثم طبنة بشروط المرور الآمن، ثم باغيا، مرمجنا، تيفاش والقصرين. {cite:tarikh-ibn-khaldun-ibar p.803-804}
 
-تاريخ الحدث بالميلاد مشتق بالتحويل. {cite:tarikh-ibn-khaldun-ibar p.803}
+يتم تحويل تاريخ الحدث في التقويم الميلادي. {cite:tarikh-ibn-khaldun-ibar p.803}

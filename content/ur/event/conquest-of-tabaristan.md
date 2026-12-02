@@ -2,9 +2,11 @@
 id: event/conquest-of-tabaristan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/conquest-of-tabaristan.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ عثمان نے سنہ 29 ہجری میں [[person/said-ibn-al-as|سعید بن العاص]] کو کوفہ کا والی بنایا۔ طوس کے مرزبان نے ان کو اور بصرہ کے والی [[person/abd-allah-ibn-amir|عبداللہ بن عامر]] کو خراسان کی طرف بلایا، اس شرط پر کہ ان دونوں میں سے جو غالب آئے اسے وہ اس پر بادشاہ بنا دے گا۔ ابن عامر پہل کر گئے، تو سعید نے [[place/tabaristan|طبرستان]] پر حملہ کیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدھوری روایت کرتا ہے کہ عثمان نے مقرر کیا [[person/said-ibn-al-as|سعید بن العاص]] کوفہ کو سال 29 ہجری میں۔ پیٹریارکیٹ نے اسے طس میں اور [[person/abd-allah-ibn-amir|عبداللہ بن عامر]]، بصرہ کے گورنر، اور انہیں خراسان مدعو کیا اس شرط پر کہ وہ اس پر ایک بادشاہ مقرر کرے جو فاتح ہو۔ امیر کا بیٹا سب سے پہلے پہنچا، اور سعید نے حملہ کیا [[place/tabaristan|تبرستان]]. {cite:futuh-buldan-maarif-1407}
 
-کہا جاتا ہے کہ علی کے دو بیٹے [[person/hasan-ibn-ali|حسن]] اور [[person/husayn-ibn-ali|حسین]] اس غزوے میں ان کے ساتھ تھے۔ کہا گیا کہ وہ بغیر اس حکم کے گئے جو ان کے پاس آیا تھا۔ انہوں نے طمیسہ اور نامنہ فتح کیے، اور جرجان کے بادشاہ سے دو لاکھ درہم پر صلح کی۔ {cite:futuh-buldan-maarif-1407}
+## مہم
+کہا جاتا ہے کہ [[person/hasan-ibn-ali|الحسن]] و [[person/husayn-ibn-ali|الحسین]] علی کے بیٹے اس مہم میں اس کے ساتھ تھے۔ یہ بھی کہا جاتا ہے کہ اس نے بغیر کسی پیغام کے حملہ کیا۔ اس نے تومیسا اور منمانا لے لیے اور گورجان کے بادشاہ سے دو لاکھ درہم کے بدلے صلح کر لی۔ {cite:futuh-buldan-maarif-1407}

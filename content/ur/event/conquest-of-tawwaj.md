@@ -2,9 +2,11 @@
 id: event/conquest-of-tawwaj
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/conquest-of-tawwaj.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ عمر نے جب [[person/uthman-ibn-abi-al-as|عثمان بن ابی العاص]] کو بحرین اور عمان کا والی بنایا تو انہوں نے اپنے بھائی [[person/al-hakam-ibn-abi-al-as|حکم بن ابی العاص]] کو سمندر کے راستے فارس کی طرف عبد القیس، ازد، تمیم اور بنی ناجیہ کے لشکر کے ساتھ بھیجا۔ انہوں نے جزیرہ ابر کاوان فتح کیا، پھر [[place/tawwaj|توج]] کی طرف گئے جو اردشیر خرہ کی سرزمین میں ہے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدری روایت کرتے ہیں کہ جب عمر مقرر ہوا [[person/uthman-ibn-abi-al-as|عثمان ابن ابی العاص]] اپنے بھائی کو بحرین اور عمان کے ذریعے بھیجا [[person/al-hakam-ibn-abi-al-as|الحکم بن ابی العاص]] انہوں نے عبد القیس، الازد، تمیم، اور بنو نجیہ کی فوج کے ساتھ سمندر پار کر کے فارس کا رخ کیا۔ انہوں نے جزیرہ ابر کوان پر قبضہ کیا، پھر روانہ ہوئے [[place/tawwaj|تاج پہنانا]] اردشیر خورہ کی سرزمین میں۔ {cite:futuh-buldan-maarif-1407}
 
-ابو مخنف کی روایت میں عثمان بن ابی العاص خود سمندر پار کر کے فارس گئے، توج فتح کیا، وہاں مسجدیں بنائیں اور عبد القیس وغیرہ کو وہاں آباد کیا، اور وہاں سے ارجان پر حملے کرتے تھے۔ ابو مخنف کے سوا دوسروں نے کہا کہ فتح حکم نے کی اور سنہ 19 ہجری میں مسلمانوں کو وہاں آباد کیا۔ {cite:futuh-buldan-maarif-1407}
+## ایک اور بیان
+ابو مخناف کے روایت کے مطابق، عثمان ابن ابی العاص سمندر پار کر کے فارس پہنچے، وہاں طاج لیا، مساجد بنائیں، اور عبدالقیص اور دیگر وہاں آباد ہوئے، اور وہ اس سے پناہ گاہ تھے۔ دیگر لوگ، ابو مخنف کے ساتھ، کہتے ہیں کہ الحکم نے اسے فتح کیا اور 19 ہجری میں وہاں آباد ہوا۔ {cite:futuh-buldan-maarif-1407}

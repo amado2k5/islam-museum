@@ -1,14 +1,15 @@
 ---
 id: event/killing-of-abu-firas-361
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/killing-of-abu-firas-361.md}
 ---
-## موجز
-في ربيع الآخر سنة 361هـ قتل [[person/abu-firas-al-hamdani|أبو فراس الحمداني]] بصدد، وهي قرية في طرف البادية عند حمص، بحسب ابن الأثير. {cite:kamil-ibn-al-athir p.433}
+## نظرة عامة
+في غضب الخير 361 ه، [[person/abu-firas-al-hamdani|أبو فيراس الحمداني]] قتل في بادي، وهي قرية تقع على حافة الصحراء قرب حمص، بحسب ابن الأثير. {cite:kamil-ibn-al-athir p.433}
 
-## السبب
-وقعت وحشة بينه وبين ابن أخته أبي المعالي بن سيف الدولة، فجمع أبو المعالي الأعراب من بني كلاب. وأدركه قرغويه، فاستأمن أصحاب أبي فراس واختلط بهم. {cite:kamil-ibn-al-athir p.433}
+## الأسباب
+اندلع نزاع بينه وبين ابن أخيه أبو المعالي بن سيف الدولة، وجمع أبو المعالي بدو من قبيلة بني كلب. لحق به قرغوايه، فاستسلم أبو فراس وانضموا إلى العدو. {cite:kamil-ibn-al-athir p.433}
 
-## القتل
-أمر قرغويه غلاماً له بقتله، فأخذ رأسه وتركت جثته حتى دفنها أعراب. {cite:kamil-ibn-al-athir p.433}
+## الجريمة
+أمر قرغويه أحد عبيده بقتله. أخذ رأسه، وبقي جسده هناك حتى دفنه البدو. {cite:kamil-ibn-al-athir p.433}

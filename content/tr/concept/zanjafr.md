@@ -2,17 +2,17 @@
 id: concept/zanjafr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zanjafr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zanjafr.md}
 ---
 
 ## Doğa ve Seçim
-Öz: Bazıları gücünün kurtarılmanın gücü olduğunu, bazıları ise saddangın gücü olduğunu söylerdi. {cite:canon-ibn-sina-print-v1 p.461}
-Doğal olarak: En doğru olanı, sıcak ve kuru olması, sanki ikinci dönemin sonunda oldukları ve aksi söylenenler bilgisiz olmasıdır. {cite:canon-ibn-sina-print-v1 p.461}
+Doğa: Bazıları gücünün kurtarılmış olduğunu söylerken, diğerleri bunun hüzün gücü olduğunu söyler. {cite:canon-ibn-sina-print-v1 p.461}
+Mizaç: En doğru görüş, sıcak ve kuru, neredeyse ikinci derecenin sonuna gelmiş olduğudur; aksi söylenenler cehalettir. {cite:canon-ibn-sina-print-v1 p.461}
 
 ## Fiiller ve Özellikler
-Fiiller ve özellikler: Bazıları için tutuşu çekişinden daha güçlüdür, bazıları için ise çekişi tutuşundan daha güçlüdür. {cite:canon-ibn-sina-print-v1 p.461}
+Fiiller: Bazılarına göre, tutucu yerçekiminden daha güçlüdür; diğerlerine göre ise yerçekimi kuvveti tutuşundan daha güçlüdür. {cite:canon-ibn-sina-print-v1 p.461}
 
 ## Üyelerin Faydaları
-Yaralar ve ülserler: yaraları iyileştirir, etin yaralarla büyümesini sağlar ve yanma ile dökülmeyi önler. {cite:canon-ibn-sina-print-v1 p.461}
-Baş organları: diş aşınmasını önler. {cite:canon-ibn-sina-print-v1 p.461}
+Yaralar ve ülserler: Yaraları iyileştirir, et yaralara dönüşür ve kitabın 'Husaf' olarak adlandırdığı yangın ve yanıkların neden olduğu yanıkları önler. {cite:canon-ibn-sina-print-v1 p.461}
+Baş organları: Diş aşınmasını önler. {cite:canon-ibn-sina-print-v1 p.461}

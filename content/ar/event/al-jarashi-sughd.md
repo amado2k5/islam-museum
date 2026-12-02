@@ -1,19 +1,20 @@
 ---
 id: event/al-jarashi-sughd
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-jarashi-sughd.md}
 ---
-## موجز
-ولي [[person/said-ibn-amr-al-jarashi|سعيد بن عمرو الجرشي]] خراسان، ثم سار إلى [[place/sughd|السغد]] وافتتح عامة حصونها. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+[[person/said-ibn-amr-al-jarashi|سعيد بن عمرو الجراشي]] أصبح حاكم خراسان، ثم سار إلى [[place/sughd|سغد]] واحتل معظم حصونها. {cite:futuh-buldan-maarif-1407}
 
-## الولاية
-لما قدم سعيد خراسان أمر كاتبه بقراءة عهده. وكان الكاتب يلحن في القراءة، فقال سعيد للناس إن الأمير بريء من هذا اللحن. {cite:futuh-buldan-maarif-1407}
+## التعيين
+عندما جاء سعيد إلى خراسان، أمر سكرتيره بقراءة خطاب تعيينه. ارتكب السكرتير أخطاء في قراءته، وأخبر سعيد الناس أن الحاكم بريء من ذلك الخطأ. {cite:futuh-buldan-maarif-1407}
 
-## السغد
-وجّه سعيد إلى السغد يدعوهم إلى الطاعة والمراجعة، وكفّ عن قتالهم حتى أتته رسله بأنهم مقيمون على خلافه. فزحف إليهم، فانقطع عن عظيمهم نحو اثني عشر ألف رجل مائلين إلى الطاعة. {cite:futuh-buldan-maarif-1407}
+## سغد
+أرسل سعيد إلى سغد داعيا شعبها للطاعة وتغيير موقفهم. امتنع عن القتال معهم حتى عاد رسله قائلين إنهم استمروا في معارضته. ثم تقدم نحوهم، وانفصل حوالي اثني عشر ألف رجل يميلون للطاعة عن رئيسهم العظيم. {cite:futuh-buldan-maarif-1407}
 
-افتتح الجرشي عامة حصون السغد، ونال من المال نيلاً وافياً. {cite:futuh-buldan-maarif-1407}
+غزا الجراشي معظم حصون سغد وجمع ثروة كاملة. {cite:futuh-buldan-maarif-1407}
 
 ## ملاحظات
-لا تذكر البيانات تاريخاً للحدث؛ يحتاج إلى مصدر إضافي.
+البيانات لا تعطي تاريخا للحدث؛ تحتاج إلى مصدر إضافي.

@@ -1,11 +1,12 @@
 ---
 id: event/jem-sultan-bursa-886
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/jem-sultan-bursa-886.md}
 ---
-## موجز
-في الحرب الأهلية بعد وفاة محمد الفاتح سنة ٨٨٦هـ/١٤٨١م وقف أهل بورصة مع الأمير جم الذي بقي فيها سلطاناً ثمانية عشر يوماً وضرب بها السكك باسمه. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
+## نظرة عامة
+في الحرب الأهلية بعد وفاة محمد الثاني في 886/1481، وقف سكان بورصة إلى جانب الأمير جيم، الذي استمر في المدينة كسلطان لمدة ثمانية عشر يوما وضرب عملات باسمه. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
 
-## ثمانية عشر يوماً
-يذكر الصلابي أن جم كان مقيماً في بورصة حين بلغه خبر وفاة أبيه فأخذ بيعة أهلها، واقترح على أخيه بايزيد قسمة الدولة — أوروبا له وآسيا لجم — فرفض بايزيد مبدأ التقسيم وأعد جيشاً سار به إلى بورصة وهاجمها، ففرّ جم إلى سلطان المماليك قايتباي بمصر. {cite:dawlat-uthmaniyya-salabi p. 163} وقد خطط جم لأن يحكم الأناضول على الأقل وبورصة عاصمة له. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
+## ثمانية عشر يوما
+يكتب السلبي أن جم كان مقيما في بورصة عندما وصلته أنباء وفاة والده، وأخذ ولاء أهل البلدة؛ اقترح تقسيم الإمبراطورية — أوروبا لبايزيد، وآسيا لنفسه — لكن بايزيد رفض المبدأ نفسه، وسار جيشا نحو بورصة وهاجم، ففر جم إلى السلطان المماليك قيتباي في مصر. {cite:dawlat-uthmaniyya-salabi p. 163} كان جيم يخطط لحكم الأناضول على الأقل مع بورصة كعاصمته. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}

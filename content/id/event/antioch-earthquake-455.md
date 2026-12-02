@@ -2,12 +2,12 @@
 id: event/antioch-earthquake-455
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/antioch-earthquake-455.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/antioch-earthquake-455.md}
 ---
 
 ## Ringkasan
-Pada tahun empat ratus lima puluh lima, terjadi gempa bumi di Antiokhia, Latakia, dan sebagian tanah Romawi, dan di Dhu al-Hijjah, terjadi gempa bumi di tanah Wasit yang berlangsung lama. {cite:muntazam-ibn-al-jawzi j.8 p.566}
+Pada tahun 455 H, gempa bumi terjadi di Antiokhia, Latakia, dan sebagian tanah Roma (tanah Bizantium); pada Dhu al-Hijra tahun itu, gempa bumi terjadi di tanah Wasit yang berlangsung lama. {cite:muntazam-ibn-al-jawzi j.8 p.566}
 
 ## Adegan
-Pada tahun itu, terjadi wabah di Mudar, yang mengakibatkan sekitar seribu pemakaman per hari; tahun ini adalah ketika Sultan Tughrbek meninggal di Rayy, dan keponakannya Alp Arslan menggantikannya di kerajaan. Pada Muharram 456, gubernur Al-Kandari ditangkap dan digulingkan sebagai penguasa. {cite:muntazam-ibn-al-jawzi j.8 p.566,574-576}
+Pada tahun yang sama, wabah melanda Madar, di mana sekitar seribu pemakaman diadakan dalam satu hari. Ini juga tahun Sultan Taghribek meninggal di Rai, setelah itu keponakannya Alp Arslan mengambil alih kerajaan. Pada Muharram 456, Raja Umid dari Qanduri ditangkap, dan Nizam al-Mulk dianugerahi jubah kehormatan. {cite:muntazam-ibn-al-jawzi j.8 p.566,574-576}

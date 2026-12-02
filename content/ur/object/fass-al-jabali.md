@@ -2,12 +2,13 @@
 id: object/fass-al-jabali
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/object/fass-al-jabali.md}
 ---
-## خلاصہ
-خلافت کے خزانے سے سرخ یاقوت کا نگینہ جو جبلی کے نام سے معروف ہے، جسے مستعین نے 248 ہجری میں نکالا۔ {cite:muruj-al-dhahab p.548-549}
+## جائزہ
+خلافت کے خزانے سے ایک سرخ یاقوت کا جواہرات، جسے الجبالی کہا جاتا ہے۔ المستعین نے 248 ہجری میں نکالا۔ {cite:muruj-al-dhahab p.548-549}
 
-## خبرہ
-مسعودی بیان کرتے ہیں کہ رشید نے اسے چالیس ہزار دینار میں خریدا اور اس پر اپنا نام احمد کندہ کرایا۔ اور انہوں نے ذکر کیا کہ یہ ساسانی بادشاہوں کے ہاتھوں میں رہا، اور جو بادشاہ بھی اس پر نام کندہ کراتا وہ قتل ہو جاتا، تو اگلا بادشاہ اس نام کو مٹا دیتا۔ {cite:muruj-al-dhahab p.548-549}
+## ان کی کہانی
+المسعودی کہتے ہیں کہ الرشید نے یہ تحریر چالیس ہزار دینار میں خریدی اور اسے اپنے نام احمد کے ساتھ کندہ کیا۔ ذکر ہے کہ وہ قصرہ کے بادشاہوں کے ہاتھوں سے گزرا، اور اس پر کوئی بادشاہ کندہ نہیں ہوا تھا بغیر اس کے کہ وہ پرتشدد موت مرے، اس لیے اگلا شخص کتبہ کھردتا تھا۔ {cite:muruj-al-dhahab p.548-549}
 
-وہ بیان کرتے ہیں کہ یہ رات کو چراغ کی روشنی کی طرح چمکتا ہے اور اس میں تصویریں نظر آتی ہیں۔ یہ مقتدر کے زمانے میں ظاہر ہوا، پھر اس کا نشان جاتا رہا۔ {cite:muruj-al-dhahab p.548-549}
+وہ اسے رات کو چراغ کی روشنی کی طرح روشن کرنے والا قرار دیتے ہیں، جس میں اشکال ظاہر ہوتی ہیں۔ وہ المقتدر کے زمانے میں ظاہر ہوئے، پھر ان کے آثار غائب ہو گئے۔ {cite:muruj-al-dhahab p.548-549}

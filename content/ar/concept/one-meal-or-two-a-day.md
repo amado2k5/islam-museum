@@ -1,17 +1,18 @@
 ---
 id: concept/one-meal-or-two-a-day
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/one-meal-or-two-a-day.md}
 ---
 ## موجز
-يقول ابن سينا إن أوفق المرات للأكل المشبع أن يأكل يوماً وجبة ويوماً مرتين، بكرة وعشية، ويجب أن تراعى العادة مراعاة شديدة، فمن اعتاد مرتين فوجب ضعف وتوهنت قوته، ومن به ضعف هضم يتناول مرتين ويقلل الأكل في كل مرة {cite:canon-ibn-sina-print-v1 pp.230-231}.
+يقول ابن سنة إن الأنسب إيقاع لوجبة مرضية هو وجبة واحدة في يوم ووجبتين صباحا ومساء، في اليوم التالي؛ يجب مراقبة العادة عن كثب، فمن اعتاد على وجبتين يضعف بسبب حصره على وجبة واحدة، ومن يعاني من ضعف في الهضم يجب أن يأخذ وجبتين ويأكل أقل في كل واحدة {cite:canon-ibn-sina-print-v1 pp.230-231}.
 
 ## القاعدة
-أوفق المرات للأكل المشبع أن يأكل يوماً وجبة ويوماً مرتين، بكرة وعشية {cite:canon-ibn-sina-print-v1 p.230}.
+أنسب الأوقات لتناول وجبة مشبعة هي تناول الطعام مرة في يوم ومرتين في اليوم التالي، صباحا ومساء. {cite:canon-ibn-sina-print-v1 p.230}.
 
-## مراعاة العادة
-ويجب أن تراعى العادة في ذلك مراعاة شديدة، فإن من اعتاد مرتين فوجب ضعف ووهنت قوته، بل يجب، إن كان به ضعف هضم، أن يتناول مرتين ويقلل الأكل في كل مرة {cite:canon-ibn-sina-print-v1 p.230}.
+## عادة الاستماع
+يجب مراعاة العادات عن كثب، لأن المعتاد على وجبتين يضعف ويفقد قوته إذا تمسك بواحدة؛ أما إذا كان هضمه ضعيفا، فعليه أن يتناول وجبتين ويقلل من الطعام في كل وجبة {cite:canon-ibn-sina-print-v1 p.230}.
 
 ## العكس
-ومن اعتاد الوجبة فثنى عرض له ضعف وكسل واسترخاء {cite:canon-ibn-sina-print-v1 pp.230-231}.
+الشخص المعتاد على وجبة واحدة ويضاعف الوجبة يعاني من الضعف والخمول والركاخ {cite:canon-ibn-sina-print-v1 pp.230-231}.

@@ -2,12 +2,13 @@
 id: concept/suq-hiyaza
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/suq-hiyaza.md}
 ---
 ## خلاصہ
-بلاذری روایت کرتے ہیں کہ علی بازار نکلے تو دیکھا کہ لوگوں نے اپنی جگہیں گھیر رکھی ہیں، تو فرمایا: یہ ان کا حق نہیں، مسلمانوں کا بازار ان کی نماز گاہ کی طرح ہے، جو کسی جگہ پہلے پہنچا وہ اس دن کے لیے اس کا ہے یہاں تک کہ وہ اسے چھوڑ دے۔ {cite:futuh-buldan-maarif-1407 p.420}
+البلذوری روایت کرتے ہیں کہ علی بازار گئے اور دیکھا کہ ان کے خاندان نے اپنی جگہیں محفوظ کر لی ہیں، تو انہوں نے کہا: یہ ان کی نہیں ہے۔ مسلم بازار ان کی نماز کی جگہ کی طرح ہے۔ جو شخص پہلے کسی جگہ جاتا ہے اس کا دن ہوتا ہے جب تک وہ وہاں سے نہ نکلے۔ {cite:futuh-buldan-maarif-1407 p.420}
 
 ## علی کے بعد
-مغیرہ بن شعبہ کے زمانے میں لوگ بازار جاتے، تو جو کسی جگہ بیٹھتا وہ رات تک اس کا زیادہ حقدار ہوتا۔ پھر زیاد کے زمانے میں کہا گیا: جو کسی جگہ بیٹھے وہ جب تک وہاں ہو اس کا حقدار ہے۔ {cite:futuh-buldan-maarif-1407 p.421}
+المغیرہ ابن شبہہ کے زمانے میں، وہ صبح بازار جاتے تھے، اور جو بھی کسی جگہ ٹھہرتا تھا اسے رات تک اس پر زیادہ حق حاصل ہوتا تھا۔ جب زیاد وہاں ہوتا تو اس نے کہا: جو کوئی کسی جگہ بیٹھے گا وہ اس وقت تک زیادہ حق رکھتا ہے جب تک وہ وہاں رہے۔ {cite:futuh-buldan-maarif-1407 p.421}
 
-اس مسئلے کا تعلق [[concept/fay|فیء]] سے فتوح البلدان میں ہے۔
+مسئلے سے متعلق [[concept/fay|الفیاء]] ملکوں کی فتوحات میں۔

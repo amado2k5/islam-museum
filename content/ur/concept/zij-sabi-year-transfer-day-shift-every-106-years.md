@@ -2,10 +2,11 @@
 id: concept/zij-sabi-year-transfer-day-shift-every-106-years
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-year-transfer-day-shift-every-106-years.md}
 ---
-## ایک دن کا آگے بڑھنا
-ہر ایک سو چھ سال گزرنے پر وہ دن جو مہینے میں اصل میں تھا ایک دن پیچھے ہو جاتا ہے۔ حساب مختصر کرنے کے لیے سالوں کو چار چار کے گروہوں میں تقسیم کیا جاتا ہے اور باقی کو اسی حساب سے تقویمی گھنٹوں میں جمع کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.197}
+## آج ہی اپنی درخواست جمع کروائیں
+ہر ایک سو چھ سال بعد، جس دن اصل سال تھا وہ ایک دن آتا ہے۔ اگر آپ حساب کتاب کم کرنا چاہتے ہیں، تو آپ سالوں کی تعداد سے شروع کرتے ہیں اور اسے چار پر تقسیم کرتے ہیں، پھر آپ سالوں کی تعداد چار حاصل کرتے ہیں اور باقی سال کو ساٹھ کے حصے کے طور پر شمار کرتے ہیں، اور کیلنڈر کے گھنٹے اسی کے مطابق بڑھتے ہیں۔ {cite:zij-sabi-nallino-byblion pp.197}
 
-## کسر کا تقریبی طریقہ
-متن پورے دنوں پر سال کی زیادتی تین اجزا اور چوبیس دقیقے بتاتا ہے، اور کہتا ہے کہ دقیق حساب چھوٹے اجزا میں رکھا جاتا ہے۔ اس حصے کے کئی اعداد بگڑے ہوئے ہیں، اس لیے صرف ساخت بیان کی گئی ہے۔ {cite:zij-sabi-nallino-byblion p.197}
+## مشرقی نقطہ نظر
+متن میں کہا گیا ہے کہ سال کے وقت کو مکمل دنوں میں جمع کرنے کے لیے تین حصے اور چوبیس منٹ ہوتے ہیں، اور یہ درست حساب چھوٹے حصوں میں محفوظ کیا جاتا ہے۔ متن میں بہت سے اعداد مخلوط ہیں، اس لیے وہ صرف فارمیٹ کے لحاظ سے محدود ہیں۔ {cite:zij-sabi-nallino-byblion pp.197}

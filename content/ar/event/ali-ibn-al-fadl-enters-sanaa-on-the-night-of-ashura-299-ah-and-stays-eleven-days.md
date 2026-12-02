@@ -1,12 +1,13 @@
 ---
-id: "event/ali-ibn-al-fadl-enters-sanaa-on-the-night-of-ashura-299-ah-and-stays-eleven-days"
+id: event/ali-ibn-al-fadl-enters-sanaa-on-the-night-of-ashura-299-ah-and-stays-eleven-days
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ali-ibn-al-fadl-enters-sanaa-on-the-night-of-ashura-299-ah-and-stays-eleven-days.md}
 ---
 
-## موجز
-يدخل ابن كيالة صنعاء يوم السبت لثلاث ليال خلت من المحرم سنة 299هـ، ثم يدخلها ابن الفضل يوم الخميس ثم ليلة عاشوراء، ويقيم بها أحد عشر يوما، ثم يخرج إلى مدر.
+## نظرة عامة
+يدخل ابن كيالى صنعاء يوم السبت، بعد ثلاث ليال من محرم 299 ه. يأتي علي بن الفضل يوم الخميس ويدخل صنعاء في ليلة عاشوراء، ويقيم أحد عشر يوما قبل أن يغادر إلى مدار.
 
 ## تفصيل
-فدخل صنعاء يوم السبت لثلاث ليال خلت من المحرم مدخل سنة تسع وتسعين ومائتين، وقدم ابن الفضل يوم الخميس، فانهزم عنه الناس، ودخل صنعاء ليلة الجمعة ليلة عاشوراء، فأقام بها أحد عشر يوما، وصار أسعد وابن كيالة إلى الكلابح من بلد قدم، فأقاما بها أياما، وخرج ابن الفضل من صنعاء فصار إلى مدر، فأقام بها أياما، ثم عاد إلى شبام.
+يقول الكتاب إن ابن كيالى، القادم من ذمار، دخل صنعاء يوم السبت، ثلاث ليال في محرم 299 ه. جاء علي بن الفضل يوم الخميس وفر الناس قبله؛ دخل صنعاء في ليلة عاشوراء وبقي أحد عشر يوما. ذهب أسد وابن كيالى إلى الكلابية في منطقة قدم وبقيا لعدة أيام. غادر ابن الفضل صنعاء إلى مدار، وبقي عدة أيام ثم عاد إلى شيبان. تذكر الحاشية اسم الكلابية في صفة الجزيرة، الصفحة 113.

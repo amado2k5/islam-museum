@@ -1,13 +1,14 @@
 ---
 id: event/batiniyya-terror-iraq-494
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/batiniyya-terror-iraq-494.md}
 ---
-## موجز
-يذكر صاحب «تاريخ الخلفاء» أن أمر الباطنية كثر في العراق سنة 494هـ، وقتلوا الناس. واشتد الخطب حتى كان الأمراء يلبسون الدروع تحت ثيابهم. {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
+## نظرة عامة
+يقول مؤلف "تاريخ الخلافة" إن نشاط البطنية ازداد في العراق عام 494 ه، وأنهم قتلوا أشخاصا. أصبح الخطر كبيرا لدرجة أن الأمراء كانوا يرتدون دروعا تحت ملابسهم. {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
 
-## ممن قُتل
-قتلوا خلائق، منهم [[person/al-ruwayni|الروياني]] صاحب «البحر» شيخ الشافعية، قتله الباطنية ببغداد. {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
+## بعض الضحايا
+قتلوا العديد من الأشخاص، من بينهم [[person/al-ruwayni|الروياني]]، مؤلف "البحر" وشيخ الشافعي، الذي قتله البطنية في بغداد. {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
 
-وصف الفاعلين هنا بلفظ المصدر. ولم تورد البيانات رواية الباطنية أنفسهم. يحتاج إلى مصدر إضافي.
+المؤلفون موصوفون هنا بمصطلحات المصدر نفسها. البيانات لا تشمل حساب باتينيا نفسه. هم بحاجة إلى مصدر إضافي.

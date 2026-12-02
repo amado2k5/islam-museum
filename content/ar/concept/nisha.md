@@ -1,26 +1,28 @@
 ---
 id: concept/nisha
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/nisha.md}
 ---
 
 ## الطبع
-بارد يابس في الأولى {cite:canon-ibn-sina-print-v1 p.579}.
+بارد وجاف إلى أقصى درجات {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## الأفعال والخواص
-فيه تقوية وتليين. ويذكر الكتاب نسبة الماء الذي يطبخ به، ولا تنقل هنا {cite:canon-ibn-sina-print-v1 p.579}.
+له تأثير قوي وتلين. يشير الكتاب إلى نسبة الماء المستخدمة في الطهي، والتي لا تدرج هنا {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## الزينة
-بالزعفران على الكلف يذهبه {cite:canon-ibn-sina-print-v1 p.579}.
+مع الزعفران على النمش، يزيلها {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## الجراح والقروح
-يدمل القروح ويصلحها {cite:canon-ibn-sina-print-v1 p.579}.
+يشفي ويصلح القرحات {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## أعضاء العين
-يمنع سيلان المواد إلى العين {cite:canon-ibn-sina-print-v1 p.579}.
+هذا يوقف تدفق الأشياء نحو العين {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## أعضاء الصدر والنفس
-يلين الصدر، والحسو المتخذ منه يمنع النوازل عن الصدر {cite:canon-ibn-sina-print-v1 p.579}.
+يلين الصدر، ويمنع العصيدة المصنوعة منه انتشار الكاتار بعيدا عن الصدر {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## أعضاء النفض
-النشاستج وحده، وبالعدس، يعقل الطبيعة ويمنع اختلاف المرار {cite:canon-ibn-sina-print-v1 p.579}.
+ناشاستاج وحده، أو مع العدس، يربط الطبيعة ويمنع مرور الصفراء {cite:canon-ibn-sina-print-v1 p.579}.

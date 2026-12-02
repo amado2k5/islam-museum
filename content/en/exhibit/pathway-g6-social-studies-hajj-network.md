@@ -1,12 +1,13 @@
 ---
 id: exhibit/pathway-g6-social-studies-hajj-network
 lang: en
-source_lang: ar
-translators: ["Claude Fable 5.1 (claude-fable-5-1), draft translation from the Arabic"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/exhibit/pathway-g6-social-studies-hajj-network.md}
 ---
 
 ## Overview
-A Grade 6 lesson on the Hajj as a global network: what pilgrims do in Mecca, where they have come from for centuries, and how a Muslim community in Canada today is linked to the world through this journey.
+A sixth-grade lesson on Hajj as a global network: what pilgrims do in Mecca, where they have come from for centuries, and how a Muslim community in Canada today is connected to the world through this journey.
 
 ## For the teacher
-Sixty minutes: fifteen for the stages on a map, twenty for the two historical steps, twenty-five for the local-community step and the worksheet. The museum has no records yet on Muslims in Canada; that step belongs to the teacher and the guest.
+Sixty minutes: fifteen for the steps on a map, twenty for the two historical steps, twenty-five for the local community and worksheet stage. The museum does not yet have documents on Muslims in Canada; this step belongs to the teacher and the guest.

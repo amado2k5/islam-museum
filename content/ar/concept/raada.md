@@ -1,14 +1,16 @@
 ---
 id: concept/raada
 lang: ar
-source_lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/raada.md}
 ---
 
 ## أعضاء الرأس
-قيل إن الرعادة إذا وضعت على رأس المصدوع أذهبت الصداع، وقال جالينوس إنه يظن أنها إنما تفعل وهي حية، وأما الميتة فقد جربها فلم تفعل شيئا من ذلك، وهي السمكة المخدرة {cite:canon-ibn-sina-print-v1 p.669}
+يقال إنه عندما يوضع الرادا على رأس شخص يعاني من صداع، فإنه يزيل ذلك الصداع؛ يقول جالين إنه يفترض أنه يفعل ذلك فقط خلال حياته، أما المتوفى فقد جربه ولم يفعل ذلك أبدا؛ إنه السمك المخدر {cite:canon-ibn-sina-print-v1 p.669}
 
 ## آلات المفاصل
-قال بولس إن الدهن الذي تطبخ فيه هذه السمكة يسكن أوجاع المفاصل الحديثة إذا دهن به {cite:canon-ibn-sina-print-v1 p.669}
+قال بولس إن الزيت الذي يطهى فيه هذا السمك يهدئ آلام المفاصل الأخيرة عند دهن السمك {cite:canon-ibn-sina-print-v1 p.669}
 
 ## أعضاء النفض
-إن احتملت شدت المقعدة التي تبرز إلى خارج وضمت البواسير {cite:canon-ibn-sina-print-v1 p.669}
+إذا تم استخدامه كتحاميل، فإنه يشد فتحة الشرج البارزة ويجذب البواسير {cite:canon-ibn-sina-print-v1 p.669}

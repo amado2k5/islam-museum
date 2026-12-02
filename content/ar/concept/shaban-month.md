@@ -1,17 +1,18 @@
 ---
 id: concept/shaban-month
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/shaban-month.md}
 ---
-## تعريفه
-شعبان الشهر الثامن، وسمي شعبان لتشعب القبائل فيه للغارات بعد رجب، أو لشعبه أي ظهوره بين شهري رجب ورمضان. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## التعريف
+شعبان هو الشهر الثامن، وسمي نسبة إلى القبائل التي تنتشر في غاراتها بعد رجب أو لتفرع بين رجب ورمضان. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## صيامه
-كان النبي يصوم شعبان حتى يقال لا يفطر، وهو الشهر الذي ترفع فيه الأعمال، فأحب أن يرفع عمله وهو صائم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## إنه صيام
+صامه النبي كثيرا من شعبان حتى قيل إنه لم يكسر الصيام؛ إنه الشهر الذي تثار فيه الأفعال، وكان يحب الصيام عندما ترفع أفعاله. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## ليلة النصف
-في ليلة النصف من شعبان رويت أخبار في فضل قيامها وعفو الله فيها عن عباده إلا المشرك والمشاحن، واختلف العلماء في درجتها فقوّاها جماعة وضعفها آخرون. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## منتصف الليل
+تروي التقارير عن فضيلة حفظ ليلة منتصف شعبان وغفران الله لعبيده فيها إلا المشركين والحقد؛ اختلف العلماء في درجته، بعضهم قويها وآخرون أضعفه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## آداب آخره
-نهي عن تقدم رمضان بصوم يوم أو يومين إلا لمن كان يصوم صوما قبل ذلك، وكره صوم يوم الشك عند كثير من الفقهاء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## نهايته
+يحظر استبعاد رمضان بالصيام قبل يوم أو يومين، إلا من كان عادة الصيام سبقه للصيام، والصيام في يوم الشك يكره العديد من الفقهاء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

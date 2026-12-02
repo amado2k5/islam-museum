@@ -2,10 +2,11 @@
 id: concept/zij-sabi-planetary-first-appearance-beside-the-sun
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-planetary-first-appearance-beside-the-sun.md}
 ---
-## شعاع کے نیچے سے نکلنا
-زحل، مشتری اور مریخ کا مشرق میں صبحی پہلا ظہور وہ پہلا لمحہ ہے جب سورج ان سے آگے نکلنے کے بعد وہ شعاع سے باہر آتے ہیں۔ ہر سیارے کی تصحیح شدہ خاصہ دیکھی جاتی ہے: ایک متعین قیمت پر سیارہ صبح ظاہر ہو چکا ہوتا ہے، اور دوسری قیمت پر وہ شعاع میں داخل ہوتے وقت مغرب میں شام کو غائب ہوتا ہے۔ زہرہ اور عطارد کے چار احوال بھی اسی طرح شمار ہوتے ہیں۔ {cite:zij-sabi-nallino-byblion p.181}
+## سورج سے باہر نکلنا
+زحل، مشتری، اور مریخ کی مشرق میں پہلی صبح کی ظاہری شکل سورج کے گزرنے کے بعد سورج کی روشنی سے پہلی بار ظاہر ہوتی ہے۔ ہر سیارے کے لیے، درست شدہ غیر معمولی چیز کی جانچ کی جاتی ہے: ایک مخصوص قیمت پر، سیارہ صبح کے وقت ظاہر ہوتا ہے، اور دوسری قیمت پر شام کو غروب ہوتا ہے، جب سورج کے زیر اثر ہوتا ہے اور اس کی کرنوں سے چھپا ہوتا ہے۔ زہرہ اور مرکری کو ان کی چار حالتوں میں ایک ہی طریقے سے حساب کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.181}
 
-## متن میں خاصہ کی قیمتیں
-اس مقام کی خاصہ کی قیمتیں متن میں بگڑی ہوئی ہیں، اس لیے اعداد نقل نہیں کیے گئے؛ اصل سے تصدیق کے بعد ہی ان سے رجوع کیا جائے۔ {cite:zij-sabi-nallino-byblion p.181}
+## آف ٹیکسٹ ویلیوز
+اس مرحلے پر ذکر کی گئی بے قاعدگیاں متن میں دھندلی ہیں، اس لیے انہیں دہرایا نہیں جاتا؛ انہیں اصل میں تصدیق کرنا ضروری ہے۔ {cite:zij-sabi-nallino-byblion p.181}

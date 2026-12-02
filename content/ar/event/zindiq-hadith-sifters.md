@@ -1,13 +1,14 @@
 ---
 id: event/zindiq-hadith-sifters
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/zindiq-hadith-sifters.md}
 ---
-## موجز
-تروي كتب التاريخ أن [[person/harun-al-rashid|هارون الرشيد]] أخذ زنديقاً فأمر بضرب عنقه. {cite:tarikh-khulafa-minhaj-1434 p.467}
+## نظرة عامة
+تروي الكتب التاريخية أن [[person/harun-al-rashid|هارون الرشيد]] قبض على مهرطق ⁦(زندق)⁩ وأمر بضرب رقبته. {cite:tarikh-khulafa-minhaj-1434 p.467}
 
 ## الحوار
-سأله الزنديق عن سبب قتله، فأجاب الرشيد أنه يريح العباد منه. فقال الزنديق إنه وضع ألف حديث على رسول الله لم ينطق بحرف منها. فرد الرشيد أن أبا إسحاق الفزاري وعبد الله بن المبارك ينخلانها فيخرجانها حرفاً حرفاً. {cite:tarikh-khulafa-minhaj-1434 p.467}
+سأله البدقي لماذا يقتل، فأجاب الرشيد بأنه سيحرر خدام الله منه. قال الهرطقي إنه زور ألف حديث عن رسول الله لم ينطق بأي حرف. أجاب الرشيد أن أبو إسحاق الفزاري وعبد الله بن مبارك يفحصانها، ويخرجونها حرفا حرفيا. {cite:tarikh-khulafa-minhaj-1434 p.467}
 
-يرتبط الخبر بموضوع [[concept/ittisal-al-isnad|اتصال الإسناد]] وحفظ الحديث من الوضع. وهذه الرواية للسيوطي، ويحتاج إسنادها إلى مصدر إضافي.
+يرتبط التقرير بموضوع [[concept/ittisal-al-isnad|استمرارية السلسلة]] وحماية الحديث من التزوير. هذا تقرير السيوتي، وصحة سلسلته تحتاج إلى مصدر إضافي.

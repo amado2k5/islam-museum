@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august.md}
 ---
 ## موجز
-يذكر البتاني كسوفين قمريين قريبين: الأول في الثالث والعشرين من تموز بالرقة، انكسف فيه أكثر من نصف القطر وثلثه، والثاني في الثاني من آب، وكان أقل من قطره، وأُعطيت فيه أوقات الوسط بالساعات بعد الظهر. {cite:zij-sabi-nallino-byblion p.86}.
+يسجل البتاني كسفين قمري قريبين. الأول، في 23 تموز في الرقة، غطى أكثر من نصف وثلث قطر القمر؛ أما الثاني، في 2 أغسطس، فقد غطى أقل من قطره الكامل، وتم إعطاء المنتصف بعد ساعات من الظهر. {cite:zij-sabi-nallino-byblion p.86}.
 
-## الموازنة مع بطليموس
-يقول البتاني إن حساب بطليموس كان يقتضي أن يكون الكسوف الأول أكثر تمامًا وأن يتقدم وسطه بنحو نصف ساعة وربع، وأن الكسوف الثاني يتقدم وسطه بنحو نصف ساعة وثلث. ويعدّ الفرق دليلاً على الحاجة إلى تصحيح الحساب. {cite:zij-sabi-nallino-byblion p.87}.
+## المقارنة مع بطليموس
+يقول إن حساب بطليموس سيجعل الكسوف الأول أكثر اكتمالا وسيجعل وسطه أبكر بحوالي نصف ساعة وربع؛ أما الثاني، فسيكون وسطه أبكر بحوالي نصف ساعة وثلث. يأخذ الفجوة كدليل على أن الحساب يحتاج إلى تصحيح. {cite:zij-sabi-nallino-byblion p.87}.

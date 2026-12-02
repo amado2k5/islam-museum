@@ -1,15 +1,16 @@
 ---
 id: event/disheveled-hair-like-shaytan
 lang: ar
-source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/disheveled-hair-like-shaytan.md}
 ---
 
 ## القصة
-يرويه مالك عن زيد بن أسلم أن عطاء بن يسار أخبره أن رسول الله كان في المسجد، فدخل رجل ثائر الشعر واللحية، فأشار إليه رسول الله أن اخرج كأنه يعني إصلاح شعر رأسه ولحيته، ففعل الرجل ثم رجع، فقال رسول الله: ألا يكون هذا خيراً من أن يأتي أحدكم ثائر الشعر واللحية كأنه شيطان {cite:muwatta-maruf-1997} [[passage/muwatta-31-2732|الموطأ 2732]].
+يروي مالك من زيد بن أسلم أن عطا بن يسار أخبره أن رسول الله كان في المسجد، فدخل رجل ذو شعر ولحية مبعثرين؛ أشار له الرسول ليخرج ليصلح شعره ولحيته، وعندما عاد قال لي: أليس هذا أفضل من أن يأتي أحدكم بشعر ولحية مبعثرين كالشيطان؟ {cite:muwatta-maruf-1997} [[passage/muwatta-31-2732|موواتا 2732]].
 
 ## المعنى
-في هذا الأثر تشبيه الهيئة الثائرة بالشيطان في المروءة والوقار، وإرشاد النبي إلى إصلاح المظهر قبل دخول المسجد {cite:muwatta-maruf-1997}.
+في هذا التقرير، يشبه المظهر المبعثر بالشيطان في الرقي والكرامة، وتوجيه النبي لتثبيت المظهر قبل دخول المسجد {cite:muwatta-maruf-1997}.
 
 ## ملاحظات
-من آداب دخول المسجد في الموطأ؛ يعرضه متصفح الشياطين والجن في قسم الشياطين {cite:muwatta-maruf-1997}.
+من طريقة دخول المسجد في المواطة؛ يظهر متصفح الجن والشياطين ذلك في قسم الشياطين {cite:muwatta-maruf-1997}.

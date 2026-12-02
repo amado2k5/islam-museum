@@ -2,14 +2,14 @@
 id: event/palestine-earthquake-460
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/palestine-earthquake-460.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/palestine-earthquake-460.md}
 ---
 ## Ringkasan
-Pada tahun empat ratus enam puluh, gempa bumi di Palestina dan tempat lain menghancurkan lima belas ribu {cite:shadharat-dhahab p. 315} orang Ramla.
+Pada tahun 460 H, gempa bumi melanda Palestina dan daerah lainnya. Gempa ini menyebabkan kematian 15.000 orang di pasir {cite:shadharat-dhahab p. 315}.
 
-## Efeknya pada adegan
-Dua balkon Masjid Nabi runtuh, bumi terbelah dari harta karun, dan batu Yerusalem terbelah lalu kembali dan tercabik {cite:shadharat-dhahab p. 315}.
+## Dampaknya terhadap situs suci
+Dua menara masjid Nabi runtuh. Tanah terbuka, memperlihatkan harta karun. Sebuah batu di Yerusalem retak, lalu tertutup {cite:shadharat-dhahab p. 315}.
 
-## Resesi laut
-Laut tenggelam dari pantai selama perjalanan sehari, dan udara dingin bertiup dan meninggalkan orang-orang di tanahnya untuk mengumpulkan mereka, sehingga laut kembali dan menghancurkan banyak dari mereka. Gempa bumi ini mencapai Al-Rahba dan Kufa {cite:shadharat-dhahab p. 315}.
+## Laut surut
+Laut surut dari pantai selama sehari berjalan kaki. Laut menyebar ke tanah, dan orang-orang keluar untuk mengumpulkan sisa-sisa. Kemudian air kembali dan menyebabkan banyak korban. Gempa bumi melanda area luas dan borgol {cite:shadharat-dhahab p. 315}.

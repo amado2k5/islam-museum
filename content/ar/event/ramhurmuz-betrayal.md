@@ -1,14 +1,15 @@
 ---
 id: event/ramhurmuz-betrayal
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/ramhurmuz-betrayal.md}
 ---
-## موجز
-يذكر البلاذري أن أبا موسى هادن أهل رامهرمز، ثم انقضت الهدنة، فوجّه إليهم [[person/abu-maryam-al-hanafi|أبا مريم الحنفي]] فصالحهم. ثم غدروا، ففتحها أبو موسى عنوة في آخر أيامه. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يذكر البلذوري أن أبو موسى أبرم هدنة مع سكان [[place/ramhurmuz|رامهورمز]]. عندما انتهت الهدنة، أرسل [[person/abu-maryam-al-hanafi|أبو مريم الحنفي]] ضدهم، فعقد السلام معهم. لاحقا، انتهكوا هذا الاتفاق، واستولى أبو موسى على المدينة بالقوة قرب نهاية حياته. {cite:futuh-buldan-maarif-1407}
 
-## ما يذكره المصدر
-كان الصلح على ثمانمئة ألف درهم أو تسعمئة ألف. ثم نقض أهل [[place/ramhurmuz|رامهرمز]] الصلح، فكان الفتح الأخير بالقوة. {cite:futuh-buldan-maarif-1407}
+## هذا ما يذكره المصدر
+تم إبرام السلام مقابل ثمانمائة ألف درهم، أو تسعمائة ألف. لاحقا، خرق سكان رامهورمز الاتفاق، وتم الفتح النهائي بالقوة. {cite:futuh-buldan-maarif-1407}
 
-## تنبيه
-يحتاج إلى مصدر إضافي: الخبر هنا من مصدر واحد، ولم تُضف مصادر أخرى أو رأي أكاديمي بعد.
+## ملاحظة
+تأتي هذه القصة من مصدر واحد وتتطلب مصدرا إضافيا.

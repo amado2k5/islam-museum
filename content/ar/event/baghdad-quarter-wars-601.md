@@ -1,16 +1,17 @@
 ---
 id: event/baghdad-quarter-wars-601
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/baghdad-quarter-wars-601.md}
 ---
-## موجز
-يروي ابن الأثير في «الكامل» أن فتناً جرت في محلات [[place/baghdad|بغداد]] سنة 601هـ، في شعبان ورمضان. {cite:kamil-ibn-al-athir p. 297-298}
+## نظرة عامة
+يروي ابن الأثير في "الكميل" أن الخلاف اندلع في أحياء [[place/baghdad|بغداد]] في عام 601 ه، في شعبان ورمضان. {cite:kamil-ibn-al-athir p. 297-298}
 
-## الفتن
-في 17 شعبان وقع قتال بين أهل باب الأزج وأهل المأمونية، لأن أهل باب الأزج قتلوا سبعاً وأرادوا الطواف به فمنعهم أهل المأمونية. فجُرح خلق وقُتل جماعة. {cite:kamil-ibn-al-athir p. 297-298}
+## الصراع
+في السابع عشر من شعبان اندلعت قتال بين شعب باب الأعزاج وأهل المامونية. قتل أهل باب الأزج رجلا وأرادوا حمل جثته، لكن أهل المامونية منعوه. أصيب الكثيرون وقتل عدد منهم. {cite:kamil-ibn-al-athir p. 297-298}
 
-وفي 20 شعبان وقعت فتنة بين أهل قطفتا والقرية لسبب مشابه. وفي 9 رمضان اختصم أهل سوق السلطان وأهل الجعفرية، فاقتتلوا في مقبرة الجعفرية. {cite:kamil-ibn-al-athir p. 297-298}
+في 20 شعبان اندلع خلاف بين أهل قطفتا والقارية لنفس السبب. في 9 رمضان، تشاجر أهل سوق السلطان وأهل الجعفرية في مقبرة الجعفرية. {cite:kamil-ibn-al-athir p. 297-298}
 
-## ضبط الأمن
-لما كثرت الفتن، رتب الديوان أميراً كبيراً من مماليك الخليفة ومعه جماعة. فطاف في البلد وقتل من فيهم شبهة، فسكن الناس. {cite:kamil-ibn-al-athir p. 297-298}
+## الحفاظ على النظام
+ومع تصاعد الصراع، عين الديوان أميرا كبيرا من بين المماليك في الخليفة مع سرية. دار في المدينة وقتل من كانوا مشتبه بهم، وهدأ الناس. {cite:kamil-ibn-al-athir p. 297-298}

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years.md}
 ---
 ## خلاصہ
-البتانی کہتے ہیں کہ سورج کا بُعدِ اَبعد ثوابت کی حرکت کے ساتھ حرکت کرتا ہے جسے انہوں نے رصد سے پایا، اس لیے یہ ہر چھیاسٹھ رومی سال میں ایک درجہ چلتا ہے، اور اسی طرح قمری سالوں کی ایک مقررہ تعداد میں بھی ایک درجہ۔ {cite:zij-sabi-nallino-byblion p.108}۔
+الباطانی ذکر کرتے ہیں کہ سورج کی چوٹی مستقل ستاروں کی حرکت کے ساتھ حرکت کرتی ہے، جسے انہوں نے مشاہدے کے ذریعے دریافت کیا، اس لیے یہ ہر چھہتر رومی سالوں میں ایک ڈگری اور مخصوص قمری سالوں میں ایک ڈگری حرکت کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.108}.
 
-## حساب میں اس کا استعمال
-جب حساب عربی تاریخ سے ہو تو بُعد اسی طرح لیا جاتا ہے: کسی بھی تاریخ پر سورج کا بُعدِ اَبعد مذکورہ سال کے معلوم بُعد سے گنا جاتا ہے، اور تاریخ کے پہلے یا بعد میں ہونے کے مطابق گھٹایا یا بڑھایا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.108}۔
+## گورننس میں استعمال
+جب حساب عربی تاریخ استعمال کرتا ہے تو چوٹی کو اسی طرح سمجھا جاتا ہے: کسی بھی تاریخ پر سورج سے سب سے دور نقطہ کو متعلقہ سال کی معروف چوٹیوں میں شمار کیا جاتا ہے، پھر اس تاریخ کے پہلے یا بعد کے ہونے کے حساب سے منہا یا اضافہ کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.108}.

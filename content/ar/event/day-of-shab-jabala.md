@@ -1,14 +1,15 @@
 ---
 id: event/day-of-shab-jabala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/day-of-shab-jabala.md}
 ---
-## موجز
-يوم شعب جبلة من أيام العرب قبيل الإسلام، بين بني تميم وبني كلاب وأهله. شهده [[person/laqit-ibn-zurara|لقيط بن زرارة]] على تميم والرباب. {cite:ansab-al-ashraf p. 30-31}
+## نظرة عامة
+يوم الشيبة جبالا هو أحد أيام العرب قبل الإسلام بقليل، بين بني تميم وبني كلاب وشعبهم. [[person/laqit-ibn-zurara|لقيت بن زورارا]] شهدته في صفوف تميم والرباب. {cite:ansab-al-ashraf p. 30-31}
 
-## الخبر
-يذكر البلاذري في «أنساب الأشراف» أن لقيطاً أقبل على برذون مجفف بالديباج، عليه سرج مذهب من سروج كسرى، وكان أول عربي تجفف. ثم حجي بينه وبين [[person/shurayh-ibn-al-ahwas|شريح بن الأحوص]]، فأقحم فرسه الجرف، فطعنه شريح فسقط مرتثاً. ومات وهو يذكر امرأته دختنوس بنت النعمان، وضربته بنو عبس وهو ميت. {cite:ansab-al-ashraf p. 30-31}
+## الحساب
+يروي البلذوري في "أنسب الأشرف" أن لقيت جاء على حصان بني مغطى بالبروكاد، وسرج مذهبا من سروج خسرو، وكان أول عربي يغطيه البروكيد. ثم دارت مبارزة بينه و [[person/shurayh-ibn-al-ahwas|شريح بن الأحواس]]. سقط حصان لكيت فوق الضفة، وطعنه الشريه حتى سقط جريحا. توفي وهو يذكر زوجته دقطنوس، ابنة النعمان، وضربته بني أبس بعد موته. {cite:ansab-al-ashraf p. 30-31}
 
 ## التأريخ
-لا تاريخ محققاً لليوم. {cite:ansab-al-ashraf p. 30} ويحتاج إلى مصدر إضافي.
+لا يوجد تاريخ موثق لهذا اليوم. يحتاج إلى مصدر إضافي. {cite:ansab-al-ashraf p. 30}

@@ -1,14 +1,15 @@
 ---
 id: event/isfahan-caliphal-591
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/isfahan-caliphal-591.md}
 ---
-## موجز
-في سنة 591هـ دخل جيش الخليفة الناصر لدين الله أصفهان بعد أن عرض رئيس الشافعية فيها تسليم البلد. {cite:kamil-ibn-al-athir p.238}
+## نظرة عامة
+في عام 591 ه دخل جيش الخليفة الناصر لي الدين أصفهان بعد أن عرض رئيس الشافعيين هناك الاستسلام للمدينة. {cite:kamil-ibn-al-athir p.238}
 
-## الخبر
-جهّز الخليفة جيشاً بقيادة سيف الدين طغرل إلى أصفهان. وكان فيها عسكر لخوارزم شاه مع ولده، وأهلها يكرهونهم. فكتب [[person/sadr-al-din-al-khujandi|صدر الدين الخجندي]]، رئيس الشافعية، إلى الديوان ببغداد يبذل تسليم البلد. {cite:kamil-ibn-al-athir p.238}
+## الحساب
+جهز الخليفة جيشا بقيادة سيف الدين طغرل إلى أصفهان. كان هناك قوات من خوارزم شاه مع ابنه، ولم يعجبهم الشعب. [[person/sadr-al-din-al-khujandi|صدر الدين الخجندي]]، كتب رئيس الشافعيين إلى المحكمة في بغداد يعرض فيها استسلام المدينة. {cite:kamil-ibn-al-athir p.238}
 
 ## الدخول
-نزل جيش الديوان بظاهر البلد، فغادره الخوارزميون عائدين إلى خراسان، وأخذ بعض العسكر من ساقتهم من قدر عليه. ودخل عسكر الخليفة أصفهان وملكها. {cite:kamil-ibn-al-athir p.239}
+وصل جيش البلاط إلى أطراف المدينة، وغادر الخوارزميون إلى خراسان؛ تم القبض على بعض من خلفياتهم وأسرهم. دخل جيش الخليفة أصفهان واستولى عليها. {cite:kamil-ibn-al-athir p.239}

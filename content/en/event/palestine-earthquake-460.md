@@ -1,14 +1,15 @@
 ---
 id: event/palestine-earthquake-460
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/palestine-earthquake-460.md}
 ---
 ## Summary
-In 460 AH an earthquake struck Palestine and other lands. It killed 15,000 people of Ramla {cite:shadharat-dhahab p. 315}.
+In 460 H, an earthquake struck Palestine and other regions. It caused 15,000 deaths in Ramla {cite:shadharat-dhahab p. 315}.
 
-## Its effect on the holy sites
-Two minarets of the Prophet's Mosque fell. The earth split open and revealed treasures of money. A rock in Jerusalem split and then closed again {cite:shadharat-dhahab p. 315}.
+## Its impact on holy sites
+Two minarets of the Prophet's Mosque have collapsed. The earth has opened up, revealing treasures. A rock in Jerusalem cracked, then closed {cite:shadharat-dhahab p. 315}.
 
-## The sea withdraws
-The sea receded from the shore for a day's journey. It spread over the cold ground, and people went out to gather what was left. Then the water came back and killed a great number of them. The earthquake reached al-Rahba and Kufa {cite:shadharat-dhahab p. 315}.
+## The sea recedes
+The sea receded from the shore over a distance equivalent to a day's walking. It spread over the ground, and people came out to collect what was left. Then, the water returned and caused many casualties. The earthquake struck al-Rahba and Kufa {cite:shadharat-dhahab p. 315}.

@@ -1,14 +1,15 @@
 ---
 id: concept/nutfa
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/nutfa.md}
 ---
 ## موجز
-النطفة في اللغة ماء الرجل والمرأة، وتقع على القليل من الماء، وهي أول مراحل الجنين، ويتصل بها العلقة والمضغة والجنين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15757} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
+النطفة، في المعجم، هي سائل الرجل أو المرأة، وكمية صغيرة من الماء. وهي المرحلة الأولى من الجنين، تليها الجلطة ⁦(العلاقة)⁩، والكتلة ⁦(المدغة)⁩، والجنين ⁦(الجنين)⁩. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15757} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
 
-## الأحكام المتعلقة بالنطفة
-انقضاء العدة: جمهور الفقهاء على أن المرأة التي تلقي نطفة بعد الفرقة لا تنقضي عدتها بها، لأنها لم تثبت ولداً ولا حملاً. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
-إسقاط النطفة قبل نفخ الروح مختلف فيه، وإسقاط الجنين بعد النفخ محرم باتفاق. وتفصيل ذلك في الإجهاض. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
-الجناية على النطفة: لا شيء على الجاني، لأن السقط لم يثبت ولداً، ولأن الأصل براءة الذمة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
+## الأحكام بشأن النوتة
+فترة الانتظار: يرى معظم الفقهاء أن المجنون المطرد بعد الطلاق لا ينهي فترة الانتظار، لأنه غير مثبت أنه طفل أو حمل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
+طرد جنين قبل الروح محل نزاع؛ طرد الجنين بعد الروح ممنوع باتفاق. التفاصيل تحت الإجهاض. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
+إصابة المجند: المعتدي لا يدين له بشيء، لأن الإجهاض لم يثبت أنه طفل والغروب هو البراءة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
 

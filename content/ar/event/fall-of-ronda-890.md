@@ -1,14 +1,15 @@
 ---
 id: event/fall-of-ronda-890
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fall-of-ronda-890.md}
 ---
-## موجز
-في جمادى الأولى سنة 890هـ حاصر ملك قشتالة رندة. فهدم أسوارها وخرج أهلها على الأمان، وأطاعت له بلاد غربي مالقة. {cite:nafh-tib-maqqari p.520}
+## نظرة عامة
+في جومادا الأول عام 890 ه حاصر ملك قشتالة روندا. هدم أسوارها، وخرج شعبها بأمان، وأطاعته الأراضي غرب مالقة. {cite:nafh-tib-maqqari p.520}
 
-## رندة
-كان أهل رندة قد خرجوا لنصرة ذكوان وغيرها. بعد سقوطها فرّق الملك قوات على بعض الحصون ليحاصروا مالقة. {cite:nafh-tib-maqqari p.520}
+## روندا
+خرج شعب روندا لدعم دكوان وآخرين. بعد سقوطها، أرسل الملك قوات إلى بعض الحصون لحصار مالقة. {cite:nafh-tib-maqqari p.520}
 
 ## حملة رمضان
-في رمضان من العام توجه إلى حصن قنبيل، فهدم أسواره وخرج أهله بالأمان. واستولى على حصون منها مشاقر وحصن اللوز. ويقول المقري إنه لم يتوجه لناحية إلا استأصلها. {cite:nafh-tib-maqqari p.520}
+وفي رمضان من ذلك العام انطلق إلى قلعة قنبيل، وهدم أسوارها، وخرج أهلها بأمان. وأخذ منها حصون، والمشقر، وحصن اللووز. يقول المقري إنه لم يتجه إلى منطقة دون اقتلاعها. {cite:nafh-tib-maqqari p.520}

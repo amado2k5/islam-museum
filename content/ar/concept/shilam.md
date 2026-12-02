@@ -1,32 +1,34 @@
 ---
 id: concept/shilam
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/shilam.md}
 ---
 
 ## الماهية
-حشيشة تنبت بين الحنطة {cite:canon-ibn-sina-print-v1 p.672}
+عشبة تنمو بين القمح {cite:canon-ibn-sina-print-v1 p.672}
 
 ## الطبع
-يجوز أن يجعل في مبدأ الدرجة الأولى من الإسخان وفي نهاية الثانية من التجفيف {cite:canon-ibn-sina-print-v1 p.672}
+يمكن وضعه في بداية الدرجة الأولى من التسخين وفي نهاية الدرجة الثانية من التجفيف {cite:canon-ibn-sina-print-v1 p.672}
 
 ## الأفعال والخواص
-لطيف جلاء محلل {cite:canon-ibn-sina-print-v1 p.672}
+طائفة وذوبان {cite:canon-ibn-sina-print-v1 p.672}
 
 ## الزينة
-يطلى على البهق مع الكبريت فينفع {cite:canon-ibn-sina-print-v1 p.672}
+يدهن على البهاق بالكبريت والفوائد {cite:canon-ibn-sina-print-v1 p.672}
 
 ## الأورام والبثور
-يحلل الأورام والخنازير مع بزر الكتان، ويفجرها مع خرء الحمام وبزر الكتان {cite:canon-ibn-sina-print-v1 p.672}
+مع بذور الكتان تذيب التورمات والسكروفولا، ومع روث الحمام وبذور الكتان تنفجرها {cite:canon-ibn-sina-print-v1 p.672}
 
 ## الجراح والقروح
-يطلى النابت منه مع الحنطة على القروح ويذر عليها فينفع، ويطلى على القوباء، وقد يجعل على الجروح مع قشر الفجل ضمادا فينفع {cite:canon-ibn-sina-print-v1 p.672}
+ما ينمو منه مع القمح يدهن على القرحة ويرش عليها ويعود بذلك، ويدهن على السعفية، وأحيانا يوضع ككمادات على الجروح بقشرة الفجل وفوائد {cite:canon-ibn-sina-print-v1 p.672}
 
 ## آلات المفاصل
-يطبخ بماء القراطن ويضمد به عرق النسا {cite:canon-ibn-sina-print-v1 p.672}
+يطهى في ماء القراطين ويوضع كمادة على عرق النسا {cite:canon-ibn-sina-print-v1 p.672}
 
 ## أعضاء الرأس
-يسكر ويسدر {cite:canon-ibn-sina-print-v1 p.672}
+يثير الدهشة ويشعر بالدوار {cite:canon-ibn-sina-print-v1 p.672}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أنه إذا بخر به أعان على الحبل، خصوصا مع سويق الشعير {cite:canon-ibn-sina-print-v1 p.672}
+يذكر الكتاب أنه عند استخدامه كمادة تعقيم يساعد في الحمل، خاصة مع وجبة الشعير {cite:canon-ibn-sina-print-v1 p.672}

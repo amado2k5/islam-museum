@@ -1,17 +1,19 @@
 ---
 id: concept/kabid
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/kabid.md}
 ---
 
 ## الأفعال والخواص
-الدم المتولد عن الأكباد غليظ، وأصلحه كبد البط المسمن والدجاج المسمن {cite:canon-ibn-sina-print-v1 p.530}.
+الدم الناتج من الكبد كثيف؛ والأفضل هو كبد البط المسمين والدجاجة المسمنة {cite:canon-ibn-sina-print-v1 p.530}.
 
 ## أعضاء الرأس
-كبد الماعز، وخصوصاً التيس، يكشف أمر المصروع، وإذا أكل صرع صاحب الصرع. وكبد الوزغة على الأسنان المتآكلة يسكن وجعها {cite:canon-ibn-sina-print-v1 p.530}.
+يقال إن كبد الوزغ، وخاصة الماعز الذكر، يعرض المصاب بالصرع، الذي يصاب بنوبة عندما يأكله. كبد الوزغ على الأسنان المأكلة يهدئ ألمه {cite:canon-ibn-sina-print-v1 p.530}.
 
 ## أعضاء الغذاء
-كبد الذئب ينفع من أوجاع الكبد كلها. قال جالينوس: أما أنا فطرحتها في دواء الغافت فلم أجد لها زيادة نفع على الخالي منها. والكبد بطيئة السلوك في العروق إلا كبد البط المسمن {cite:canon-ibn-sina-print-v1 p.531}.
+يقال إن كبد الذئب يساعد في جميع آلام الكبد. قال جالين إنه وضعه في علاج الغريموني ولم يجد فائدة إضافية مقارنة بالعلاج بدونه. الكبد بطيء في المرور عبر الأوعية، باستثناء كبد البط المسمين {cite:canon-ibn-sina-print-v1 p.531}.
 
 ## السموم
-كبد الكلب الكلب يسقى فينفع لمعضوضه، وقد ذكروا أنه يمنع الفزع من الماء، وقد عاش بذلك قوم منهم، وكانوا عولجوا أيضاً بعلاجات أخرى {cite:canon-ibn-sina-print-v1 p.531}.
+يعطى كبد الكلب المصاب للشرب ويقال إنه يساعد من عضه؛ وقالوا إنه يمنع الخوف من الماء، وبعضهم عاش، رغم أنه عولج بعلاجات أخرى {cite:canon-ibn-sina-print-v1 p.531}.

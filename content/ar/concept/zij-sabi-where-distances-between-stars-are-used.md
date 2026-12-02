@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-where-distances-between-stars-are-used
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-where-distances-between-stars-are-used.md}
 ---
 ## موجز
-يعلن عنوان الباب أن معرفة هذه الأبعاد تُعلم بها بعد القمر عن الشمس على الحقيقة بحسب عرض القمر، ويقول البتاني في آخره إن أكثر ما يُحتاج إلى هذا الباب في عمل أمور المواليد، أي ما يتعلق بالمولد، وكلمة سابقة لذلك في الأصل تالفة في المسح الضوئي. فالباب نظري في طريقته، عملي في غايتين: بعد القمر المرئي من الشمس، وحساب المواليد. {cite:zij-sabi-nallino-byblion pp.61-65}.
+يعلن عنوان الفصل أن هذه المسافات تعطي المسافة الحقيقية للقمر عن الشمس حسب خط عرض القمر، ويقول البطاني في نهايته إن هذا الفصل هو الأكثر حاجة في العمل على الولادة، أي في مسائل الولادة؛ كلمة قبل ذلك في الأصل قد تضررت في المسح الضوئي. الفصل نظري في منهجه وعملي لهدفين: المسافة المرئية للقمر عن الشمس، ورسم الأصالة. {cite:zij-sabi-nallino-byblion pp.61-65}.
 
-## نهاية الباب
-وينتهي الباب عند هذه الإشارة إلى الغاية، ثم يبدأ الباب السابع والعشرون في مقدار طول أزمان السنة ومسير الشمس فيها. {cite:zij-sabi-nallino-byblion p.65}.
+## نهاية الفصل
+يختتم الفصل بهذه النغمة عن الهدف، ثم يبدأ الفصل 27 بطول السنة وحركة الشمس فيه. {cite:zij-sabi-nallino-byblion p.65}.

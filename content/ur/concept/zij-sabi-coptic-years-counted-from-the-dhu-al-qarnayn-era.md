@@ -2,10 +2,11 @@
 id: concept/zij-sabi-coptic-years-counted-from-the-dhu-al-qarnayn-era
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-coptic-years-counted-from-the-dhu-al-qarnayn-era.md}
 ---
 ## خلاصہ
-البتانی قبطی تاریخ ذو القرنین کے سالوں سے بدلتے ہیں: مکمل سالوں میں سے 287 گھٹاتے ہیں، باقی کو چوتھائی دنوں کے لیے چار پر تقسیم کرتے ہیں، اور جب کسر آئے اور شباط نہ ہو تو سال کبیسہ شمار ہوتا ہے، اور دن توت سے گنے جاتے ہیں۔ {cite:zij-sabi-nallino-byblion p.103}۔
+البطانی نے ذو القرنین کے سالوں سے قبطی تاریخ کو تبدیل کیا: 287 مکمل سال منہا کر کے باقی سال کو چار سے ایک چوتھائی دن سے تقسیم کیا۔ جب کوئی حصہ ظاہر ہو، نہ کہ کبیسه مہینہ ہو، تو سال کو لیپ سمجھا جاتا ہے اور دن توتات سے گنے جاتے ہیں۔ {cite:zij-sabi-nallino-byblion p.103}.
 
-## ثابت عدد 287
-اس قاعدے میں ذو القرنین کے سالوں سے گھٹایا گیا عدد 287 ایک خراب متن سے پڑھا گیا ہے، اس لیے احتیاط کے ساتھ جیسا پڑھا گیا ویسا لکھا گیا ہے اور لاطینی ترجمے میں اس کی جانچ ضروری ہے۔ {cite:zij-sabi-nallino-byblion p.103}۔
+## 287 درست کیا گیا
+اس قاعدے میں ذو القرنین کے سالوں سے مقرر شدہ مقررہ 287 کو خراب شدہ ہجے سے پڑھا جاتا ہے؛ اسے احتیاط سے پڑھنے کے قابل درج کیا جاتا ہے، اور لاطینی ترجمے میں اس کی تصدیق ضروری ہے۔ {cite:zij-sabi-nallino-byblion p.103}.

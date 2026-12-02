@@ -2,11 +2,11 @@
 id: concept/zij-sabi-sun-and-moon-show-no-retrogression
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-sun-and-moon-show-no-retrogression.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-sun-and-moon-show-no-retrogression.md}
 ---
 ## Özet
-Al-Battani, güneş ve ayın geriye doğru hareket göstermediğini, çünkü gün içindeki seyahatlerinin günün farklı ayarlamalarında çok kat arttığını, bu yüzden geriye doğru durumun gösterilmediğini, yörüngelerinin en yakın yarısında hissedilmeyen bir yolculuk olmasına rağmen onlarda gösterilmediğini açıklar. {cite:zij-sabi-nallino-byblion p.98}.
+Al-Battani, güneş ve ayın geriye doğru hareket etmediğini, çünkü farklı günlerin ayarlanmasıyla gündüz yolculuğunun çok arttığını, bu yüzden en yakın algılanamayan yarı yörüngede seyahat etmelerine rağmen geri dönüş durumu göstermediklerini açıklar. {cite:zij-sabi-nallino-byblion p.98}.
 
-## Sınav
-Al-Battani, bu gezegenlerin her birinin hareketini incelediğini ve beş gezegenin yörüngelerinde genellikle üç yerde karıştığını söylüyor: en uzak boyut, orta boyut ve en yakın boyut. {cite:zij-sabi-nallino-byblion p.99}.
+## Testler
+Al-Battani, bu gezegenlerin her birinin hareketlerini incelediğini ve beş gezegenin yörüngelerinde genellikle onları üç yerde karıştırdığını söyledi: en uzak boyut, orta boyut ve en yakın boyut. {cite:zij-sabi-nallino-byblion p.99}.

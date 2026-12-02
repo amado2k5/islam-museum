@@ -2,8 +2,23 @@
 id: concept/minbar-rulings
 lang: ur
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/minbar-rulings.md}
 ---
-## خلاصہ
-منبر خطیب کے چڑھنے کی سیڑھی ہے۔ اس کا بنانا سنت ہے، اور اس پر خطبہ دیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15053} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15054}
+## تعریف
+زبان میں، منبر ایک رقت ⁦(روحانی دعا)⁩ ہے جس پر واعظ یا واعظ چڑھتا ہے تاکہ ہجوم سے خطاب کرے، جس کا نام اس کی بلندی کی وجہ سے رکھا گیا ہے۔ علماء کا کہنا ہے کہ نبی نے ہجرت کے ساتویں سال میں اپنا منبر لیا، یا کچھ لوگ آٹھ سال میں، جب سہل بن سعد نے روایت کی کہ انہوں نے انصار سے ایک عورت کو بھیجا تھا کہ وہ اپنے خادم، بڑھئی کو بیٹھنے کے لیے لکڑیاں بنانے کا حکم دے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15053}
+
+## ان کی گود لینے اور عہدہ
+منبر کو اجتماع کے لیے سنت کے طور پر استعمال کرنا، اور اس پر خطبہ مقرر کیا گیا ہے، اور عبادت گزاروں کے لیے محراب کے دائیں طرف ہونا تجویز کیا جاتا ہے۔ شافعیوں کو بہت بڑا منبر پسند نہیں تھا جو عبادت گزاروں کے لیے بہت تنگ تھا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15054}
+
+## اگر مبلغ عہدہ سنبھالے تو اس کی حوالگی
+شافعیوں اور حنبلیوں کے مطابق، خطیب کو منبر پر چڑھتے وقت حاضرین سے سلام کرنا مناسب ہے، لیکن حنفیوں کے مطابق یہ مناسب نہیں ہے، اور مالکیوں کے مطابق چڑھنے کے بعد اسے ناپسند کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15054} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15055}
+
+## امام کی ضرورت کی طرف نزول
+شافعی امام کو منبر سے اترنے کی اجازت دیتے تھے، پھر منبر پر واپس آتے تھے، اور اگر وہ بولنے کے بعد نیچے اترتا ہے تو خطبہ دوبارہ شروع کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15055}
+
+## اپنے منبر پر دعا کرنا
+کچھ فقہاء نے کہا ہے کہ نبی کی قبر پر آنے والا اس کے منبر پر دو رکعہ نماز پڑھتا ہے اور وہاں دعا کرتا ہے، جیسا کہ حدیث میں بیان ہے: "میرے گھر اور منبر کے درمیان جنت کے باغات کا باغ ہے۔" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15055} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15056}
+
+## اس کے لیے قسم کو سخت کرنا
+مالکی منبر پر حلف کو سخت کرنا فرض سمجھتے ہیں، شافعی اس کی سفارش کرتے ہیں، حنبلی اگر قاضی اسے دیکھے تو اجازت دیتے ہیں، اور حنفی اسے جگہ پر سختی نہیں سمجھتے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}

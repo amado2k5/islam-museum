@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295"
+id: event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295.md}
 ---
 
-## خلاصہ
-محمد بن سعید بیان کرتے ہیں کہ ہادی صعدہ میں جماعت سے نماز پڑھاتا، دین اور وراثت کے فرائض سکھاتا اور جھگڑوں کا نرمی سے فیصلہ کرتا تھا۔
+## جائزہ
+محمد بن سعید ذکر کرتے ہیں کہ الہادی نے سعدہ میں جماعتی نمازوں کی قیادت کی، مذہب اور وراثت کے فرائض سکھائے، اور تنازعات کو نرمی سے حل کیا۔
 
 ## تفصیل
-محمد بن سعید بیان کرتے ہیں کہ جب ہادی الی الحق صعدہ میں اترے اور دارالامارہ میں ٹھہرے تو وہ لوگوں کو جماعت سے نماز پڑھاتے اور دن رات میں نماز کو کسی وقت ترک نہ کرتے۔ نمازوں کے درمیان بیٹھ کر وہ لوگوں کو دین کے فرائض اور وراثت کے فرائض سکھاتے، لوگ اپنے جھگڑے ان کے پاس لاتے اور وہ نرمی سے بات واضح کرتے۔
+محمد ابن سعید روایت کرتے ہیں کہ جب الہادی اسعود گئے اور سرکاری گھر میں رہتے تھے، تو وہ لوگوں کی جماعت میں نماز کی قیادت کرتے تھے بغیر دن یا رات نماز کو مختصر کیے۔ نماز کے دوران وہ بیٹھ کر لوگوں کو دین اور وراثت کے فرائض سکھاتے تاکہ وہ اپنے جھگڑے ان کے سامنے لے کر آئیں، اور وہ انہیں نرمی سے معاملہ سمجھاتے۔

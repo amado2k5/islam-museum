@@ -2,11 +2,11 @@
 id: event/musa-tirmidh-takeover
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/musa-tirmidh-takeover.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/musa-tirmidh-takeover.md}
 ---
 ## Visión general
-Al-Baladhuri relata que [[person/musa-ibn-abdallah-ibn-khazim|Musa ibn Abd Allah ibn Khazim al-Sulami]] llegó a Samarcanda, donde su rey [[person/tarkhun|Tarkhun]] lo honró. Luego Tarkhun lo expulsó cuando uno de sus compañeros mató a un hombre sogdiano. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri informa que [[person/musa-ibn-abdallah-ibn-khazim|Musa ibn Abd Allah ibn Khazim al-Sulami]] fue a Samarcanda, donde su rey, [[person/tarkhun|Tarkhun]], le mostró su honor. Más tarde, Tarkhun lo expulsó después de que uno de sus compañeros matara a un hombre sogdiano. {cite:futuh-buldan-maarif-1407}
 
 ## Tirmidh
-Musa fue al señor de Kush, y luego llegó a [[place/tirmidh|Tirmidh]], que era una fortaleza. Se alojó con su terrateniente, que le preparó comida; cuando hubo comido se acostó. El terrateniente le dijo que se marchara, y él respondió con palabras en el sentido de que no conocía casa como esta, y combatió a su gente. {cite:futuh-buldan-maarif-1407}
+Musa fue al señor de Kush y luego llegó a [[place/tirmidh|Tirmidh]], que era una fortaleza. Se quedó con su dueño, que preparó comida para él; después de comer, descansó. El dueño le pidió que se marchara, y él básicamente respondió que nunca había encontrado un hogar tan agradable y que luchó contra los habitantes. {cite:futuh-buldan-maarif-1407}

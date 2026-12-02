@@ -2,14 +2,15 @@
 id: event/companions-dream-of-laylat-al-qadr
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/companions-dream-of-laylat-al-qadr.md}
 ---
 
 ## کہانی
-مالک کو اطلاع ملی کہ رسول اللہ کے بعض صحابہ نے آخری عشرہ میں لیلۃ القدر کا خواب دیکھا، تو رسول اللہ نے کہا: میں تمہارا خواب دیکھتا ہوں کہ وہ آخری عشرہ میں متفق ہے؛ جو اس کی تلاش کرے وہ آخری عشرہ میں تلاش کرے۔ محقق بتاتے ہیں کہ یحیی نے اسے موقوفاً روایت کیا {cite:muwatta-maruf-1997} [[passage/muwatta-5-895|موطأ 895]]۔
+مالک نے کہا کہ صحابہ نے پچھلی دس راتوں میں لیلة القدر کو خواب میں دیکھا، تو رسول اللہ نے فرمایا: میں دیکھتا ہوں کہ تمہارے خواب آخری تہائی میں طے ہو چکے ہیں؛ اور جو اسے چاہے وہ آخری تہائی میں تلاش کرے۔ محقق ذکر کرتا ہے کہ یحییٰ نے اسے دیوار کی رپورٹ کے طور پر منتقل کیا {cite:muwatta-maruf-1997} [[passage/muwatta-5-895|موآتا 895]].
 
-## مطلب
-اس effect میں ہے کہ خواب عبادت کے اوقات کاثبوت بن سکتا ہے؛ نبی کا یہ کہنا کہ خواب آخری عشرہ میں متفق ہیں اس کی علامت ہے کہ وہی وعدہ شدہ رات ہے {cite:muwatta-maruf-1997}۔
+## معنی
+اس رپورٹ میں، خواب عبادت کے اوقات کا اجتماعی رہنما ہو سکتا ہے؛ نبی کا بیان کہ آخری تہائی میں طے شدہ خواب اس بات کی علامت ہیں کہ یہ وعدہ شدہ رات ہے {cite:muwatta-maruf-1997}.
 
 ## نوٹس
-موطأ کی رؤیا کی روایات میں سے؛ یہ براؤزر اسے خواب کے سیکشن میں دکھاتا ہے {cite:muwatta-maruf-1997}۔
+موآتا میں خوابوں کے متون میں، یہ براؤزر انہیں خوابوں کے سیکشن میں دکھاتا ہے {cite:muwatta-maruf-1997}.

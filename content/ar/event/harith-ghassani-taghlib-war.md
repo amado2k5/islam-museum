@@ -1,16 +1,17 @@
 ---
 id: event/harith-ghassani-taghlib-war
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/harith-ghassani-taghlib-war.md}
 ---
-## موجز
-غزوة [[person/al-harith-ibn-abi-shamir|الحارث بن أبي شمر الغساني]]، الملقب بالأعرج، على بني تغلب. خرج ملك [[group/ghassan|غسان]] في الشام فمر بأفاريق من [[group/banu-taghlib|تغلب]] فلم يستقبلوه. {cite:kamil-ibn-al-athir p.403}
+## نظرة عامة
+غارة [[person/al-harith-ibn-abi-shamir|الحارث بن أبي شامير الغساني]]، المسماة "العرج"، ضد [[group/banu-taghlib|تغليب]]. ملك [[group/ghassan|غسان]] في سوريا، مرت بعض الجماعات التغلبية التي لم تستقبله. {cite:kamil-ibn-al-athir p.403}
 
-## المحاورة
-توعدهم الحارث بغزوة تتركهم أيقاظاً لقدومه. فرد عليه [[person/amr-ibn-kulthum|عمرو بن كلثوم]] بأن القوم ما استيقظوا إلا نبل رأيهم وعزت جماعتهم. فتوعده الحارث باجتياث أصولهم. {cite:kamil-ibn-al-athir p.403}
+## التبادل
+هددهم الحارث بغارة ستجعلهم مستيقظين لهجومه. [[person/amr-ibn-kulthum|عمرو بن كلثوم]] أجابوا بأن الناس لم يستيقظوا إلا على حدة حكمهم وقوة عصابتهم. هدد الحارث بابتلاع ممتلكاتهم. {cite:kamil-ibn-al-athir p.403}
 
 ## القتال
-اقتتلوا قتالاً شديداً فانهزم الحارث وبنو غسان، وقتل أخو الحارث في عدد كثير. وقال فيه عمرو بن كلثوم معلقته، بحسب ابن الأثير. {cite:kamil-ibn-al-athir p.403}
+قاتلوا بشراسة، وهزم الحارث وبني غسان، وقتل أحد أخ الحارث بين عدد كبير. ألف عمرو بن الكلثوم قصيدته الشهيرة عنها، حسب ابن الأثير. {cite:kamil-ibn-al-athir p.403}
 
-يحتاج إلى مصدر إضافي: التاريخ تقريبي ومشتق من التقليد.
+هناك حاجة إلى مصدر إضافي: التاريخ تقريبي ومشتق من التقليد.

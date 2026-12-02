@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-distance-by-the-chords-of-the-parallax
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moon-distance-by-the-chords-of-the-parallax.md}
 ---
 ## خلاصہ
-چاند کا فاصلہ اوتار سے حساب ہوتا ہے: سمتِ راس کے نقطے سے اس کے فاصلے کا وتر دائرے کے نصف قطر سے ضرب دیا جاتا ہے اور اختلافِ منظر کے وتر پر تقسیم کیا جاتا ہے، تو اجزاء میں چاند کا زمین سے فاصلہ نکلتا ہے، ارتفاع کے وتر کی ہر درجے کے لیے ایک دقیقہ جمع کرتے ہوئے۔ {cite:zij-sabi-nallino-byblion p.128}۔
+چاند تک فاصلہ تاروں کے ذریعے نکالا جاتا ہے: جہاں کورڈ چوٹی کے نقطے سے فاصلے کو دائرے کے رداس سے ضرب دیتا ہے اور نظریاتی تبدیلی کے کورڈ سے تقسیم کرتا ہے، جس سے فاصلہ حصوں میں تقسیم ہوتا ہے، اور ہر بلندی کی ڈگری کے لیے ایک منٹ شامل کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.128}.
 
-## تناسب سے جانچ
-البتانی حساب کو تصحیح کے ساتھ دوبارہ کرتے ہیں اور کہتے ہیں کہ اس سے نکلنے والے اعداد رصد کے نتیجے کے قریب ہوتے ہیں؛ وہ فاصلے کو زمین کے نصف قطر اور فلک کے نصف قطر کی نسبت سے جوڑتے ہیں۔ {cite:zij-sabi-nallino-byblion p.128}۔
+## رشتہ دار کنٹرول
+الباطانی اپنی اصلاحی رائے دہراتے ہیں اور کہتے ہیں کہ جو اعداد وہ فراہم کرتے ہیں وہ مشاہدات کے قریب ہیں؛ وہ فاصلے کو زمین کے رداس اور کرہ کے رداس کے حوالے سے جوڑتے ہیں۔ {cite:zij-sabi-nallino-byblion p.128}.

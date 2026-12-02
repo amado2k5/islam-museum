@@ -1,12 +1,13 @@
 ---
-id: "event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah"
+id: event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah.md}
 ---
 
-## خلاصہ
-ہمدان کے مشرقی علاقے میں اکانط کے قریب قطوان نامی مقام پر لڑائی ہوتی ہے۔ اکانط کے لوگ قاسم بن احمد کے مقابل آتے ہیں، اس کے ساتھی شکست کھاتے ہیں اور بہت سے مارے جاتے ہیں، اور وہ وروَر لوٹ آتا ہے۔
+## جائزہ
+مشرقی حمدان میں، اکانت کے قریب، ایک جگہ قاتوان میں لڑائی ہوئی۔ اکانیت کے لوگ القاسم ابن احمد کے خلاف کیمپ لگائے، اور اس کے آدمیوں نے بہت سے لوگوں کو شکست دے کر قتل کیا، جس کے نتیجے میں وہ دوبارہ جنگ میں شامل ہو گیا۔
 
 ## تفصیل
-کتاب کے مطابق ہمدان کے مشرقی علاقے میں اکانط کے قریب قطوان نامی مقام پر لڑائی ہوئی۔ اکانط کے لوگوں نے قاسم بن احمد کے مقابل پڑاؤ ڈالا، اس کے ساتھی شکست کھا گئے، بہت سے مارے گئے، اور وہ وروَر لوٹ کر وہیں ٹھہرا۔ یہ ربیع الاول 326ھ کا واقعہ ہے۔ کتاب مرنے والوں کی تعداد صرف کثیر کہہ کر بیان کرتی ہے۔
+کتاب میں کہا گیا ہے کہ حمدان کے مشرق میں، اکانت کے قذوان نامی مقام پر ایک جنگ ہوئی۔ عکانیت لوگوں نے القاسم ابن احمد کے خلاف کیمپ لگایا، اپنے آدمیوں کو شکست دی، کئی کو مارا، اس لیے وہ دوبارہ جنگ میں شامل ہو گئے اور وہیں رہے۔ یہ ربیع الاول 326 ہجری میں ہوا۔ کتاب میں ہلاکتوں کی تعداد صرف تعداد کا ذکر ہے۔

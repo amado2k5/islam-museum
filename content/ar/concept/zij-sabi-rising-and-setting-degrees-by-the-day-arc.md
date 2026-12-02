@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-rising-and-setting-degrees-by-the-day-arc
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-rising-and-setting-degrees-by-the-day-arc.md}
 ---
 ## موجز
-يذكر البتاني جهة أخرى: تؤخذ أزمان مطالع الجزء الذي يتوسط السماء مع الكوكب في الفلك المستقيم، فيُزاد عليها نصف قوس نهار الكوكب وكذلك يُنقص منها نصفها، فالمزيد عليه هو مطالع نظير الدرجة التي يغيب منها، والمنقوص منه هو مطالع الدرجة التي يطلع معها في الإقليم، ثم تؤخذ الدرج بإزائها في الجدول. {cite:zij-sabi-nallino-byblion p.54}.
+يقدم البطاني طريقة أخرى: خذ أوقات الصعود للجزء الذي يبلغ ذروته بالنجم في الكرة اليمنى، أضف إليها قوس نصف يوم النجم وأخذه منها؛ المجموع هو صعود العكس لدرجة غروب النجم، والباقي هو ارتفاع درجة صعوده في المناخ، ثم تأخذ الدرجات المقابلة لها من الجدول. {cite:zij-sabi-nallino-byblion p.54}.
 
-## الرسم نفسه
-وهذه الجهة لا تحتاج إلى فرق النهارين، وإنما تستعمل نصف قوس نهار الكوكب مباشرة على أزمان مطالع الفلك المستقيم، وتصل إلى النتيجة نفسها من وجه آخر. {cite:zij-sabi-nallino-byblion p.54}.
+## نفس الإجراء عند باب آخر
+بهذه الطريقة لا تحتاج إلى فرق اليومين؛ تستخدم قوس نصف يوم النجم مباشرة على أوقات صعود الكرة اليمنى وتصل إلى نفس النتيجة من جانب آخر. {cite:zij-sabi-nallino-byblion p.54}.

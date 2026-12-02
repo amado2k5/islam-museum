@@ -2,11 +2,11 @@
 id: event/jalal-al-dawla-restored-418
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/jalal-al-dawla-restored-418.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/jalal-al-dawla-restored-418.md}
 ---
 ## Ringkasan
-Pada tahun empat ratus delapan belas, istana berkumpul di Baghdad dan berbalik melawan khalifah hingga Abu Kalijar diberhentikan, dan khotbah diperbarui kepada Jalal al-Dawla Abu Tahir {cite:shadharat-dhahab p. 209}.
+Pada tahun 418 H, pejabat Mahkamah Agung berkumpul di Baghdad dan bersekongkol melawan khalifah hingga ia menggulingkan Abu Kaligar, dan nama Jalal al-Dawla Abu Tahir dibaca ulang selama khotbah {cite:shadharat-dhahab p. 209}.
 
-## Konteks sengketa
-Para prajurit telah ditunjuk untuk Raja Abu Kalijar ketika Sultan Sharaf al-Dawla wafat pada tahun 1406 H, dan ia memberikan khotbah kepadanya di Baghdad. Kemudian istana kembali dan memaksakan pengangkatan kembali kepada Jalal al-Dawla, yang telah memerintah Basra {cite:shadharat-dhahab p. 204, 209}.
+## Konteks konflik
+Setelah kematian Sultan Sharaf al-Dawla pada tahun 416 H, pasukan berkumpul bersama Raja Abu Kalijar, dan namanya disebutkan dalam khotbah di Baghdad. Kemudian, pejabat senior mempertimbangkan kembali posisi mereka dan menuntut agar khotbah didedikasikan kembali kepada Jalal al-Dawla, yang telah mengambil alih kekuasaan di Basra {cite:shadharat-dhahab p. 204, 209}.

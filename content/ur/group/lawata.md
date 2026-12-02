@@ -2,13 +2,14 @@
 id: group/lawata
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/lawata.md}
 ---
-## خلاصہ
-لواتہ بربروں کا ایک قبیلہ ہے، جو بلاذری کے مطابق برقہ کی سرزمین پر معاہدے والے لوگ تھے۔ {cite:futuh-buldan-maarif-1407} دیکھیے [[event/sulh-barqa|برقہ کی صلح]]۔
+## جائزہ
+سوڈومی ایک بربر قبیلہ ہے، جو بلادوری کے مطابق برقا کی سرزمین میں اتحادی قوم ہے۔ {cite:futuh-buldan-maarif-1407} دیکھیں [[event/sulh-barqa|بارقا کا معاہدہ]].
 
-## عمرو بن العاص کی شرط
-[[person/amr-ibn-al-as|عمرو بن العاص]] نے ان کے ساتھ اپنی شرط میں لکھا: "تم پر لازم ہے کہ جزیے کے عوض اپنے بیٹوں اور عورتوں کو بیچ دو"۔ لیث بن سعد نے کہا: اگر وہ غلام ہوتے تو ان کے لیے ایسا کرنا جائز نہ ہوتا۔ {cite:futuh-buldan-maarif-1407}
+## ریاست عمرو ابن العاص
+[[person/amr-ibn-al-as|عمرو ابن العاص]] انہوں نے ان کے بیانات میں لکھا: "آپ کو اپنے بیٹوں اور بیویوں کو اپنے واجب الادا ووٹنگ ٹیکس کی ادائیگی کے طور پر بیچنا ہوگا۔" اللیث ابن سعد نے فرمایا: "چاہے وہ غلام بھی ہوں، ان کے لیے یہ جائز نہیں ہوگا۔" {cite:futuh-buldan-maarif-1407}
 
-## عمر بن عبدالعزیز کے زمانے میں
-عمر بن عبدالعزیز نے لواتی عورتوں کے بارے میں لکھا کہ جس کے پاس لواتی عورت ہو وہ اس کے والد سے رشتہ مانگے، یا اسے اس کے گھر والوں کے پاس واپس بھیج دے۔ {cite:futuh-buldan-maarif-1407}
+## عمر بن عبدالعزیز کے دور حکومت میں
+عمر ابن عبدالعزیز نے ان خواتین کے بارے میں لکھا جن کے پاس ایک ہم جنس پرست عورت تھی جسے اپنے والد سے پوچھنا پڑا یا اسے اپنے لوگوں کے پاس واپس کرنا پڑا۔ {cite:futuh-buldan-maarif-1407}

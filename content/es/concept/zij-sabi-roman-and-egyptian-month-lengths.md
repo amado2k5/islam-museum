@@ -2,11 +2,11 @@
 id: concept/zij-sabi-roman-and-egyptian-month-lengths
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/zij-sabi-roman-and-egyptian-month-lengths.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/zij-sabi-roman-and-egyptian-month-lengths.md}
 ---
 ## Resumen
-Al-Battani enumera los meses romanos tal como los usan los griegos y el pueblo de Egipto, desde Aylul hasta Ab, indica los días de cada uno y dice que el año se intercala cada cuatro, cuando febrero toma un día adicional. {cite:zij-sabi-nallino-byblion p.100}.
+Al-Battani enumera los meses romanos utilizados por griegos y egipcios desde septiembre hasta agosto, especificando los días de cada mes, señalando que el año se comprime en el cuarto, más un día, y el año bisiesto es de veintinueve días en febrero. {cite:zij-sabi-nallino-byblion p.100}.
 
-## Intercalación y año romano
-Sostiene que el año romano, contando los meses y la intercalación, asciende a 365 días y un cuarto, y que el año bisiesto tiene veintinueve días en febrero. {cite:zij-sabi-nallino-byblion p.100}.
+## Años bisiestos y Sunnah romana
+Al-Battani afirma que los días del año romano, contando meses y pistas, suman sesenta y cinco trimestres de día, y el año bisiesto es de veintinueve días en febrero. {cite:zij-sabi-nallino-byblion p.100}.

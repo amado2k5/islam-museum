@@ -2,14 +2,14 @@
 id: event/palestine-earthquake-460
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/palestine-earthquake-460.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/palestine-earthquake-460.md}
 ---
 ## Özet
-Dört yüz altmış yılında, Filistin ve başka yerlerde meydana gelen bir deprem Ramla'nın on beş bin {cite:shadharat-dhahab p. 315} insanını yok etti.
+460 Hicri'de bir deprem Filistin ve diğer bölgeleri vurdu. Kumda 15.000 kişinin ölümüne neden oldu {cite:shadharat-dhahab p. 315}.
 
-## Sahneler üzerindeki etkileri
-Peygamber Camii'nin iki balkonu çöktü, toprak zenginlik hazinelerinden ayrıldı ve Kudüs kayası parçalandı, sonra geri döndü ve parçalandı {cite:shadharat-dhahab p. 315}.
+## Kutsal alanlar üzerindeki etkisi
+Peygamber Camii'nin iki minaresi çöktü. Zemin açıldı ve hazineler ortaya çıktı. Kudüs'te bir kaya çatladı, sonra kapandı {cite:shadharat-dhahab p. 315}.
 
-## Deniz durgunluğu
-Deniz bir günlük yolculuk için kıyıdan battı, soğuk eserek insanları topladı, bu yüzden onlara geri döndü ve birçoğunu yok etti. Bu deprem Al-Rahba ve Kufa'ya {cite:shadharat-dhahab p. 315} ulaştı.
+## Deniz geri çekiliyor
+Deniz kıyıdan bir günlük yürüme mesafesine çekildi. Deniz yere yayıldı ve insanlar kalanları toplamak için dışarı çıktı. Sonra su geri döndü ve birçok can kaybına yol açtı. Deprem geniş alanı ve manşeti vurdu {cite:shadharat-dhahab p. 315}.

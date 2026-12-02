@@ -1,13 +1,14 @@
 ---
 id: group/banu-maghala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/banu-maghala.md}
 ---
-## موجز
-بطن من [[group/banu-al-najjar|بني النجار]]، وهم بنو عدي بن عمرو بن مالك؛ ومغالة أم عدي. {cite:samhudi-wafa-al-wafa p.222-223}
+## نظرة عامة
+فرع من [[group/banu-al-najjar|بني النجار]]: بني عدي بن عمرو بن مالك; كانت مغالا والدة عدي. {cite:samhudi-wafa-al-wafa p.222-223}
 
-## الدار وأطم فارع
-نزلوا ما كان على اليمين لمن وقف آخر البلاط مستقبل المسجد النبوي في [[place/medina|المدينة]]. وابتنوا أطم «فارع» الذي يواجه دور بني طلحة بن عبيد الله، ودخل لاحقاً في دار جعفر بن يحيى البرمكي. {cite:samhudi-wafa-al-wafa p.222-223}
+## البيت وحصن فارع
+جلسوا على الجانب إلى يمين أي شخص يقف في نهاية الطريق المعبد المواجه لمسجد النبي في [[place/medina|المدينة]]. بنوا الحصن المسمى "فاريع"، الذي يطل على بيوت بني طلحة بن عبيد الله، والذي دخل لاحقا إلى بيت جعفر بن يحيى البرمكي. {cite:samhudi-wafa-al-wafa p.222-223}
 
-في هذا الأطم كانت صفية عمة النبي يوم الخندق، وعندها [[person/hassan-ibn-thabit|حسان بن ثابت]]. وقال الزين المراغي إنه كان لثابت والد حسان. ووُجد فيه ابن صياد في حديث مسلم. {cite:samhudi-wafa-al-wafa p.222-223}
+في هذا الحصن كانت صفية، عمة النبي، في يوم الخندق، وكانت معها [[person/hassan-ibn-thabit|حسن بن ثابت]]. قال الزين المراغي إن الثابت كان والد حسن. وجد فيها ابن السيد في حديث مسلم. {cite:samhudi-wafa-al-wafa p.222-223}

@@ -2,14 +2,14 @@
 id: event/khalid-departure-syria
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/khalid-departure-syria.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/khalid-departure-syria.md}
 ---
 ## Visión general
-Al-Baladhuri relata que [[person/khalid-ibn-al-walid|Khalid]] partió de [[place/ayn-al-tamr|Ayn al-Tamr]] hacia Siria, y encargó a [[person/al-muthanna-ibn-haritha|al-Muthanna ibn Haritha]] que volviera a su autoridad sin flaquear ni desfallecer. {cite:futuh-buldan-maarif-1407 p.349-350}
+Al-Baladhuri informa que [[person/khalid-ibn-al-walid|Khalid]] Partido de [[place/ayn-al-tamr|Ayn al-Tamr]] para Siria, y acusado [[person/al-muthanna-ibn-haritha|al-Muthanna ibn Haritha]] volver a su mando sin flaquear ni mostrar el más mínimo signo de debilidad. {cite:futuh-buldan-maarif-1407 p.349-350}
 
 ## Cronología
-Su partida fue en Rabi al-Akhir, o según se dice Rabi al-Awwal, de 13 H. {cite:futuh-buldan-maarif-1407 p.349-350}
+Su partida tuvo lugar en Rabi' al-Akhir, o según algunas fuentes, en Rabi' al-Awwal, en el año 13 H. {cite:futuh-buldan-maarif-1407 p.349-350}
 
-## Relatos divergentes
-Al-Baladhuri da un relato según el cual Khalid vino de Ayn al-Tamr a Duma y la tomó, luego llegó a al-Hira, y desde allí siguió hacia Siria. Dice que el relato más correcto es que partió de Ayn al-Tamr. {cite:futuh-buldan-maarif-1407 p.349-350}
+## Diferencias entre las historias
+Al-Baladhuri informa de una versión según la cual Khalid dejó Ayn al-Tamr rumbo a Duma, la que tomó y luego se dirigió a al-Hira antes de continuar hacia Siria. Añade, sin embargo, que la versión más fiable es que partió directamente de Ayn al-Tamr. {cite:futuh-buldan-maarif-1407 p.349-350}

@@ -2,17 +2,18 @@
 id: event/sihr-against-the-prophet
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/sihr-against-the-prophet.md}
 ---
 
 ## کہانی
-صحیحین میں ہے کہ مدینہ کا ایک یہودی — جسے سیرت میں لبید بن الاعصم کہا گیا — نے نبی پر جادو کیا یہاں تک کہ ان کی حالت بگڑی {cite:sahih-al-bukhari} {cite:sahih-muslim}۔
+دونوں صحیحہ بیان کرتے ہیں کہ مدینہ سے تعلق رکھنے والے ایک یہودی — جس کا ذکر لاپید ابن الاسام کی سوانح حیات میں آیا — نے نبی کو جادو میں مبتلا کیا یہاں تک کہ ان کی حالت خراب ہو گئی {cite:sahih-al-bukhari} {cite:sahih-muslim}.
 
-## شفا
-جبریل نے نبی کو بتایا کہ وہ مسحور ہیں؛ معوذتیں نازل ہوئیں [[passage/quran-113|الفلق]] [[passage/quran-114|الناس]] تو وہ شفا پائے، اور جادو ان کے بستر کے نیچے کنوئیں سے نکالا گیا {cite:sahih-al-bukhari}۔
+## علاج
+جبرائیل نے نبی سے کہا کہ وہ جادو میں مبتلا ہے؛ اور دونوں ابواب نے پناہ ظاہر کی [[passage/quran-113|ال، فلاق]] [[passage/quran-114|لوگ]] وہ جلدی ٹھیک ہو گیا، اور میں نے اس کے بستر کے نیچے ایک کنویں سے جادو سنا {cite:sahih-al-bukhari}.
 
-## اعتراف اور اخراج
-ساحر معلوم ہوا، اس نے اعتراف کیا، اور اسے مدینہ سے نکال دیا گیا {cite:sahih-muslim}؛ سیرت نے یہ قصہ تفصیل کے ساتھ بیان کیا {cite:sira-ibn-ishaq-zakkar}۔
+## شناخت اور اخراج
+جادوگر کی شناخت کی گئی، اعتراف کیا گیا، اور شہر سے نکال دیا گیا {cite:sahih-muslim}; سوانح حیات کہانی کو تفصیل سے بیان کرتی ہے۔ {cite:sira-ibn-ishaq-zakkar}.
 
 ## نوٹس
-سیرت میں جادو کی یہ مشہور ترین روایت ہے، اور اس سے معلوم ہوتا ہے کہ جادو صرف جن نہیں بلکہ انسان بھی کر سکتے ہیں {cite:tafsir-ibn-kathir}۔
+یہ سیراح میں جادو پر سب سے مشہور رپورٹ ہے، جو دکھاتی ہے کہ جادو انسان کر سکتے ہیں، صرف جن نہیں۔ {cite:tafsir-ibn-kathir}.

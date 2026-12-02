@@ -1,12 +1,13 @@
 ---
-id: "event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil"
+id: event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil.md}
 ---
 
-## خلاصہ
-علی بن محمد بن یحییٰ بن الحسین رجب 327ھ کی آخری چھ راتیں باقی ہونے پر بدھ کے دن ایک بیماری سے وفات پاتے ہیں۔ وہ اکیلیوں کی طرف اپنے چچازاد کے مقابلے میں مائل ہو گئے تھے۔
+## جائزہ
+علی ابن محمد بن یحییٰ ابن حسین بدھ کے روز بیماری کے باعث انتقال کر گئے، رجب 327 ہجری کے اختتام سے چھ راتیں پہلے۔ انہوں نے العقیل کے لیے کچھ ہمدردی ظاہر کی، جس کا اثر ان کے کزن پر پڑا۔
 
 ## تفصیل
-کتاب کے مطابق علی بن محمد بن یحییٰ بن الحسین اپنے چچازاد کے خلاف اکیلیوں کی طرف مائل تھے اور اس سے غداری کا ارادہ رکھتے تھے۔ انہیں ایک بیماری لاحق ہوئی اور وہ اسی سال رجب کی آخری چھ راتیں باقی ہونے پر بدھ کو وفات پا گئے۔ کتاب چچازاد کا ذکر صرف رشتے سے کرتی ہے۔
+کتاب میں ذکر ہے کہ علی ابن محمد بن یحییٰ ابن حسین نے العقیل کے لیے کچھ ہمدردی ظاہر کی اور اپنے کزن کی قیمت پر اسے دھوکہ دینے کا ارادہ کیا۔ وہ بیمار ہو گئے اور بدھ کو انتقال کر گئے، یعنی اسی سال کے رجب کے اختتام سے چھ راتیں۔ کتاب میں صرف ان کے کزن کا ذکر ان کے خاندانی دعاؤں کے ذریعے کیا گیا ہے۔

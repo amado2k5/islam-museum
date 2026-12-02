@@ -2,12 +2,12 @@
 id: event/kairanawi-pfander-debate-1854
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/kairanawi-pfander-debate-1854.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/kairanawi-pfander-debate-1854.md}
 ---
-## Argüman — Her İki Tarafın Söyledikleri
-- **Vander**: 'Gerçeğin dengesi' argümanıyla başladı — İncil, kendisine karşı bir argüman olarak: iki ahitte İslam'ın geç kaldığını ve ilk Hristiyan aktarımını kabul etmediğini kehanetle doğruladı; ve Kur'an'ın delil değerini sorguladı.
-- **Kirani**: Sıralamayı tersine çevir: Davayı incelemeden önce inceleme aracı hakkında soruyor — kutsal metnin aktarımını (anlatının çarpıtılması, el yazmalarının kopyalanması ve çoklu okumalar) eleştiriyor ve alıntıladığı kitabın önce metninin gerçekliğini kanıtlaması gerektiğini söylüyor.
-- **Vander**: Kutsal Kitap kaynağını ve kilise geleneğini savundu ve çarpıtma meselesini kelime anlamdan ziyade doktrinsel anlam meselesiyle eşitledi.
-- **Kirani**: 'gerçeği ortaya çıkarmak' üzerine kuruludur — insan aktarımının metinde iç içe geçmiş olduğu kanıtlanırsa, başkalarına karşı argüman geçersiz kalır; ve standart aynıdır: Kitap'ın belirttiği şey, Kur'an'ın daha uygun olduğudur.
-- **Bölüm**: Kamu tartışması iki gün sonra kesintiye uğradı; Kirani "Gerçeği Göstermek" adlı eserini yazdı, argümanlarını genişletti ve basılı metin modern tartışmadaki en etkili belge oldu. {cite:wikipedia-kairanawi} {cite:researchgate-pfander-legacy}
+## Tartışma – her iki tarafın söyledikleri
+- **Pfunder**: "Hakikat dengesi" argümanını sunarak başladı—İncil'i kendi başına kanıt olarak sundu: peygamberliklerin farklı antlaşmalar aracılığıyla gerçekleşmesi ve İslam'ın en erken Hristiyan mesajlarını sorgulamak için çok geç kalması; ve Kur'an'ın delil değerini eleştirdi.
+- **Kairanawi**: Ters sıra: Argümanı değerlendirmeden önce araç değerlendirilmelidir; bu nedenle dikkatini kutsal kitap aktarımını eleştirmeye (anlatı yozması, farklı el yazması aileleri, çoklu yorumlar) odaklamıştır: ona göre, yazar önce kendi metninin güvenilirliğini kanıtlamalıdır.
+- **Bfunder**: Kutsal Kitap kaynaklarının ve kilise geleneklerinin güvenilirliğini savundu, yozlaşma meselesini kelimesi kelimesine değil, doktrinsel hale getirdi.
+- **Kiranawi**: Argümanını "Gerçeği Manifest Etmek" başlıklı çalışma ışığında geliştirdi: İnsan aktarımı metinde kanıtlanırsa, bu metne dayalı herhangi bir argüman geçersiz olur; standart benzersizdir: kitabın özgünlüğünü kanıtlayan her şey, Kur'an'ın özgünlüğünü daha ikna edici şekilde da ortaya koyar.
+- Sonuç olarak, genel tartışma iki gün sonra durdu; ardından Kiranawi "Gerçeği Açığa Çıkar" adlı eserini yazdı, sunulan argümanları geliştirdi ve yayımlanan metin, modern tartışma bağlamında bu tartışmanın en yaygın dolaşıma giren belgesi haline geldi. {cite:wikipedia-kairanawi} {cite:researchgate-pfander-legacy}.

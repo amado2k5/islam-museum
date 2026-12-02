@@ -2,10 +2,11 @@
 id: event/bab-al-taq-fitna-348
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/bab-al-taq-fitna-348.md}
 ---
-## خلاصہ
-جمادی الاولیٰ سنہ 348ھ میں [[place/baghdad|بغداد]] میں شیعہ اور اہل سنت کے درمیان فتنہ شدید ہو گیا۔ ان کے درمیان بہت سے لوگ قتل ہوئے، اور باب الطاق میں ایک بڑی آگ لگی۔ {cite:muntazam-ibn-al-jawzi p. 682}
+## جائزہ
+جمادہ العلا میں، 348 ہجری میں، شیعہ اور سنیوں کے درمیان تنازعہ شدت اختیار کر گیا [[place/baghdad|بغداد]]. دونوں طرف سے بہت سے لوگ مارے گئے، اور باب التاق میں ایک بڑی آگ بھڑک اٹھی۔ {cite:muntazam-ibn-al-jawzi p. 682}
 
-## مصدر میں
-ابن الجوزی «المنتظم» میں یہ خبر چند سطروں میں ذکر کرتے ہیں، اس کے اسباب اور اس میں شریک لوگوں کے نام بیان نہیں کرتے۔ حادثے کی عیسوی تاریخ ⁦(تقریباً جولائی 959ء)⁩ تبدیلی سے نکالی گئی ہے، مصدر میں منصوص نہیں۔ مزید ماخذ درکار ہے۔
+## ماخذ کیا کہتا ہے
+ابن الجوزی نے "المنتضیم" میں اس واقعے کا کئی سطروں میں ذکر کیا ہے۔ وہ نہ تو وجوہات بیان کرتے ہیں اور نہ ہی شرکاء کے نام۔ گریگورین تاریخ ⁦(تقریبا جولائی 959 عیسوی)⁩ نقل و حمل کے ذریعے حاصل کی جاتی ہے، ماخذ سے نہیں۔ اس کے لیے ایک اضافی ماخذ درکار ہے۔

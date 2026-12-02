@@ -2,10 +2,11 @@
 id: event/jami-al-tawba-632
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/jami-al-tawba-632.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/event/jami-al-tawba-632.md}
 ---
-## Résumé
-En 632 H, al-Malik al-Ashraf Musa ibn al-ʿAdil commença à transformer le caravansérail Zanjari en une mosquée, appelée la Mosquée de la Pénitence (Jami al-Tawba), à al-ʿAqibiyya, à Damas. Ce caravansérail était connu pour ses vices, ses actes répréhensibles et la consommation de vin, c’est pourquoi il lui donna le nom de Mosquée de la Pénitence et y adjoignit de nombreux biens en donation {cite:shadharat-dhahab p. 147-148}.
+## Synopsis
+En 632, Hijri Malik Ashraf Musa bin Adil commença à construire une grande mosquée à Aqibah à Damas sur le site de Zanjari Khan, appelée « Jami' al-Tawbah ». Ce khan était connu pour son immoralité et son immoralité, ses vices et sa consommation d'alcool, si bien qu'elle fut nommée Jami' al-Tawbah et de nombreuses dotations lui furent consacrées. {cite:shadharat-dhahab p. 147-148}
 
-Son nom fait référence à la nature du lieu avant sa transformation en mosquée : un caravansérail où l’on trouvait vin et débauche. Ainsi, le nom évoque un renversement de sens : la « pénitence » est devenue un édifice visible à Damas, plutôt qu’un simple concept. Les autres projets menés par al-Ashraf à Damas témoignent de la même approche. Il fit également construire la madrasa Ashrafiyya, la mosquée d’Abu al-Darda dans la citadelle de Damas, des mosquées en roseaux, les mosquées de Jarrah et Bayt al-Anbar, ainsi que celle de Harasta {cite:shadharat-dhahab p. 176}.
+## Signification du nom
+Le nom Jami' al-Tawbah fait référence à l'état antérieur du lieu, c'est-à-dire au Khan où se rassemblaient le vin et l'immoralité. Ainsi, le nom implique un renversement de sens : « Tawbah » est devenu non seulement un bouche-à-oreille mais un bâtiment apparent à Damas. Les monuments ashrafi à Damas témoignent du même schéma : Ashraf a également construit le Dar al-Hadith al-Ashrafiya, la mosquée d'Abu al-Darda dans la citadelle de Damas, ainsi que les mosquées de Kasab, Jarrah, Bayt al-Anbar et Harasta. {cite:shadharat-dhahab p. 176}

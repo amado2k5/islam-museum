@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-longitude-follows-ptolemy-with-corrections
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-longitude-follows-ptolemy-with-corrections.md}
 ---
 ## موجز
-يأخذ البتاني حركة القمر في الطول مما بقي في كتاب بطليموس، بعد أن يزيد عليه ما استدركه في حركة الشمس، أما حركته في الاختلاف فيأخذها كما وضعها بطليموس دون زيادة ولا نقصان. {cite:zij-sabi-nallino-byblion p.82}.
+يأخذ الباتاني حركة القمر في خط الطول مما تبقى في كتاب بطليموس، مضيفا التصحيح الذي أجراه على حركة الشمس. يأخذ حركته في عدم المساواة تماما كما عرفها بطليموس، دون جمع أو طرح. {cite:zij-sabi-nallino-byblion p.82}.
 
-## تصحيح حركة العرض
-وجد البتاني أن حركة عرض القمر في كتاب بطليموس تزيد بقدر دقائق يسيرة، فوزّعها على الزمن الذي بينه وبين الرصد، ونقصها من حركة العرض، ثم استعمل الباقي في الجداول. {cite:zij-sabi-nallino-byblion p.82}.
+## تصحيح حركة خطوط العرض
+لاحظ البطاني أن حركة خط العرض لدى بطليموس تتجاوز حركته ببضع دقائق. قسم هذه الدقائق على مدى الزمن بين بطليموس وملاحظاته الخاصة، وطرحها من حركة خط العرض، ثم استخدم الباقي في الجداول. {cite:zij-sabi-nallino-byblion p.82}.

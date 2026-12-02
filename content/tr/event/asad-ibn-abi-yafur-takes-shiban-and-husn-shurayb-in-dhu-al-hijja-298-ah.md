@@ -2,12 +2,12 @@
 id: event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah.md}
 ---
 
-## Özet
-As'ad ibn Abi Ya'far, 298 Hicri yılında Dhu al-Hijjah'dan sekiz gün kala, Perşembe günü Karmatya savaşında Sana'a'dan Şibab'a yola çıktı. Dağa tırmandı, Karmatlıları kovdu ve Şürayb kalesine zorla girdi.
+## Genel Bakış
+Esed bin Ebi Yafur, 298 Hicce yılının bitiminden sekiz gece önce, Perşembe günü Sana'a'dan Şeyban'a gider. Dağa tırmanır, Qarmatlıları kovar ve Şerib kalesini zorla ele geçirir.
 
 ## Detaylar
-Oraya girdi, dağa tırmandı ve onları kovdu. Zorla Şurayb kalesine girdi ve birkaç gün orada kaldı. İbn el-Fadl'ın Muhihhirah'tan yükselip Sana'a'yı aramak istediği bildirildi ve İbn Kayala Dhamar'dan ayrıldı.
+Kitapta Asad'ın Şeyban'a girdiği, dağa tırmandığı, Karmatlıları kovduğu, ardından Sharib kalesini zorla ele geçirdiği ve birkaç gün kaldığı söylenir. Sonra İbn el-Fadl'ın Al-Mudhikhira'dan Sana'a'ya doğru yola çıktığı ve İbn Kayali'nin Dhamar'dan çekildiği duyuldu. Bir sonraki olay bu savaş turunda devam ediyor.

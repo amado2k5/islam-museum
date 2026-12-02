@@ -2,24 +2,24 @@
 id: concept/qaranful
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/qaranful.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/qaranful.md}
 ---
 
 ## Doğa
-Çin sınırında bir bitki ve karanfil o bitkinin meyvesidir. Yasemine benzer ama siyahtır. Zeytin çekirdekleri olarak belirtilir, daha uzun ve koyu, saksı saksıdan daha güçlüdür {cite:canon-ibn-sina-print-v1 p.642}.
+Çin'in kenarında bir bitki ve karanfil bu bitkinin meyvesidir; yasemine benzer ama siyahtır, erkek kısmı zeytin çekirdeği gibi ama daha uzun ve siyahtır, diş etleri ise terebentin sakızı gibi güçlüdür {cite:canon-ibn-sina-print-v1 p.642}
 
 ## Seçim
-En iyisi kuru taze, akıllıca kokulu, tane benzeri {cite:canon-ibn-sina-print-v1 p.642}
+En iyisi, kuru, yumuşak bir taş gibi görünen ve parlak bir kokulu olanıdır {cite:canon-ibn-sina-print-v1 p.642}
 
 ## Baskı
-Sıcak kuru 3 {cite:canon-ibn-sina-print-v1 p.642}
+Üçüncü dereceye kadar sıcak ve kuru {cite:canon-ibn-sina-print-v1 p.642}
 
 ## Süslemeler
-Tatlar {cite:canon-ibn-sina-print-v1 p.642}
+Ruhu yumuşatır {cite:canon-ibn-sina-print-v1 p.642}
 
 ## Göz organları
-Görme yetmesini sınırlar ve körlüğe hem yiyecek hem de sürme gibi fayda sağlar {cite:canon-ibn-sina-print-v1 p.642}
+Görme yetmesini artırır ve film, yenilen göze veya eyeliner formunda olduğu için avantaj sağlar {cite:canon-ibn-sina-print-v1 p.642}
 
 ## Gıda organları
-Mide ve karaciğeri güçlendirir, kusma ve bulantıdan fayda sağlar {cite:canon-ibn-sina-print-v1 p.642}
+Mide ve karaciğeri güçlendirir, kusma ve bulantıyı iyileştirir {cite:canon-ibn-sina-print-v1 p.642}

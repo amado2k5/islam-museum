@@ -1,18 +1,19 @@
 ---
 id: event/hisham-taghlibi-sind
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/hisham-taghlibi-sind.md}
 ---
-## موجز
-ولّى الخليفة [[person/al-mansur|المنصور]] [[person/hisham-ibn-amr-al-taghlibi|هشام بن عمرو التغلبي]] السند. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+الخليفة [[person/al-mansur|المنصور]] معين [[person/hisham-ibn-amr-al-taghlibi|هشام بن عمرو التغلبي]] على السند. {cite:futuh-buldan-maarif-1407}
 
-## ما ذكره البلاذري
-يذكر البلاذري أن هشاماً فتح ما استغلق، ووجّه عمرو بن جمل في بوارج إلى نارند، وافتتح قشيراً وأصاب سبايا ورقيقاً كثيراً، وفتح الملتان. وكان بقندابيل جماعة من العرب المتغلبة فأجلاهم عنها. ثم أتى [[place/qandahar|القندهار]] في السفن ففتحها، وهدم البدّ وبنى مكانه مسجداً. {cite:futuh-buldan-maarif-1407}
+## ما يذكره البلذوري
+يقول البلذوري إن هشام فتح ما كان مغلقا، وأرسل عمرو بن جمال في سفن حربية إلى نارند، وفتح قاشير وأسر العديد من الأسرى والعبيد، وفتح ملتان. في قندبيل كان هناك مجموعة من التغلبيين العرب، فطردهم منها. ثم جاء بسفينة إلى [[place/qandahar|قندهار]] وغزاه، وهدم معبد التمثال هناك وبنى مكانه مسجدا. {cite:futuh-buldan-maarif-1407}
 
-وينقل أن البلاد أخصبت في ولايته فتبرّكوا به. {cite:futuh-buldan-maarif-1407}
+كما يذكر أن الأرض ازدهرت خلال فترة حكمه، وطلب الناس البركة من خلاله. {cite:futuh-buldan-maarif-1407}
 
-## الولاة بعده
-تولى ثغر السند بعده [[person/umar-ibn-hafs-hazarmard|عمر بن حفص هزار مرد]]، ثم [[person/dawud-ibn-yazid-ibn-hatim|داود بن يزيد بن حاتم]]. {cite:futuh-buldan-maarif-1407}
+## الحكام بعده
+بعده كانت حدود السند تحت سيطرة [[person/umar-ibn-hafs-hazarmard|عمر بن حفص هزارمرد]]، إذن [[person/dawud-ibn-yazid-ibn-hatim|داود بن يزيد بن حاتم]]. {cite:futuh-buldan-maarif-1407}
 
-التاريخ غير محدد في البيانات: يحتاج إلى مصدر إضافي.
+التاريخ غير مذكور في البيانات: هناك حاجة إلى مصدر إضافي.

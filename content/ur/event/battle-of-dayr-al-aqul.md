@@ -2,11 +2,11 @@
 id: event/battle-of-dayr-al-aqul
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-of-dayr-al-aqul.md}
 ---
+## جائزہ
+المسعودی روایت کرتے ہیں کہ یعقوب بن اللیث الصفار نے 262 ہجری میں بڑی فوجوں کے ساتھ عراق کی طرف مارچ کیا، یہاں تک کہ اس نے دیر العاقل میں، جو دریائے دجلہ کے کنارے، واسط اور بغداد کے درمیان خیمہ لگایا۔ {cite:muruj-al-dhahab p.572-573}
 
-## خلاصہ
-مسعودی بیان کرتے ہیں کہ یعقوب بن لیث صفار 262ھ میں بڑے لشکروں کے ساتھ عراق کی طرف بڑھے، یہاں تک کہ دجلہ کے کنارے، واسط اور بغداد کے درمیان، دیر العاقول میں اترے۔ {cite:muruj-al-dhahab p.572-573}
-
-## معرکہ
-خلیفہ المعتمد سامرا میں القائم کے پاس تھے اور انہوں نے اپنے بیٹے المفوض کو جانشین بنایا۔ پھر ابو احمد الموفق نے صفار سے اتوار کے دن، رجب 262ھ کی نو تاریخ کو، سیب بنی کوما کے پاس جنگ کی۔ یعقوب شکست کھا گئے، اور معتمد ان کی چال سے محفوظ رہے۔ {cite:muruj-al-dhahab p.572-573}
+## جنگ
+حملہ آور خلیفہ سامراء میں القائم کے ساتھ تھا اور اس نے اپنے بیٹے المفواد کو اپنا نائب مقرر کیا۔ پھر المفضل ابو احمد السفار نے اتوار کو یعقوب کا سامنا کیا، جو 262 ہجری میں رجب کی رات کے نو دن بعد تھا، سیب بنو القامہ میں، اور یعقوب کو شکست دی، جس سے المعتمد کو اس کی سازشوں سے بچا لیا۔ {cite:muruj-al-dhahab p.572-573}

@@ -2,14 +2,14 @@
 id: event/muawiya-prayer-belly
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/muawiya-prayer-belly.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/muawiya-prayer-belly.md}
 ---
-## Özet
-Al-Baladhuri, 'Futuh al-Buldan' da [[person/muawiya-ibn-abi-sufyan|Muaviyet'in fetih yılında]] Peygamber'e [[person/muhammad|yazdığını]] anlatır. Bir gün, yemek yerken Peygamber onu çağırdı ve o yavaşladı, 'Allah onun midesini asla doyurmasın.' dedi. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Baldhouri, "Ülkelerin Fetihleri" adlı eserinde şöyle anlatır [[person/muawiya-ibn-abi-sufyan|Muawiya]] Yazılmıştır [[person/muhammad|Peygamber]] Fetih yılında. Bir gün, Peygamber onu yemek yerken çağırdı, fakat o geç geldi, bu yüzden Peygamber şöyle dedi: "Allah onun midesini doyurmasın." {cite:futuh-buldan-maarif-1407}
 
-## Çağrının etkisi
-Muaviye derdi ki: Allah'ın Elçisi'nin çağrısı beni yakaladı. Bu rivayete göre, günde yedi öğün yerdi, az ya da az. {cite:futuh-buldan-maarif-1407}
+## Duanın etkisi
+Muawiya derdi ki: Allah'ın Elçisi'nin duası beni ele geçirdi. Bu rivayete göre, günde yedi öğün yedi, bazen daha fazla, bazen daha az. {cite:futuh-buldan-maarif-1407}
 
 ## Burada bahsedilmeyenler
-Veriler, rivayet zincirini, sayfa numarasını veya haâlim alimlerin raporla ilgili görüşlerini içermemektedir. Bunun için ek bir kaynak gereklidir.
+Verilerde rapor serisi, sayfa numarası veya hadis alimlerinin bakış açısı yer almıyor. Bu ek bir kaynak gerektiriyor.

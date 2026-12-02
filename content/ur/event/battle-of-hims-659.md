@@ -2,11 +2,11 @@
 id: event/battle-of-hims-659
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/battle-of-hims-659.md}
 ---
+## جائزہ
+محرم 659 ہجری میں، جزیرے پر موجود بڑی تعداد میں تاتار جو عین جالوت کے دن سے بچ گئے تھے، جمع ہوئے اور حلب پر حملہ کیا اور پھر حمص کی طرف مارچ کیا۔ {cite:shadharat-dhahab p. 296}
 
-## خلاصہ
-659ھ کے محرم میں تاتاریوں کا ایک گروہ جمع ہوا، جو عین جالوت کے دن سے بچ نکلے تھے اور جزیرہ میں تھے۔ انہوں نے حلب پر حملہ کیا، پھر حمص کی طرف بڑھے۔ {cite:shadharat-dhahab p. 296}
-
-## معرکہ
-ابن العماد بیان کرتے ہیں کہ حسام الدین الجوکندار، حماہ کے صاحب منصور اور حمص کے صاحب الاشرف حمص میں تھے، ان کے ساتھ ایک ہزار چار سو آدمی تھے، جبکہ تاتاریوں کی تعداد چھ ہزار تھی۔ مسلمانوں نے سچا حملہ کیا اور فتح پائی، اور تاتاریوں کی اکثریت ہلاک ہوئی، جبکہ ان کا سردار بندرا بھاگ گیا۔ ان کا کہنا ہے کہ مسلمانوں میں سے صرف ایک آدمی قتل ہوا۔ {cite:shadharat-dhahab p. 296}
+## جنگ
+ابن العماد کہتے ہیں کہ حسام الدین الجکندر، حمات المنصور کے ماسٹر اور حمص کے معزز لارڈ، ایک ہزار چار سو آدمیوں کے ساتھ حمص میں تھے، اور تاتاروں کے ساتھ چھ ہزار۔ مسلمانوں نے حقیقی عزم کے ساتھ حملہ کیا اور فتح حاصل کی۔ انہوں نے زیادہ تر تاتاروں کو تباہ کر دیا، اور ان کے رہنما بندر فرار ہو گئے۔ ابن العماد کہتے ہیں کہ صرف ایک مسلمان مارا گیا۔ {cite:shadharat-dhahab p. 296}

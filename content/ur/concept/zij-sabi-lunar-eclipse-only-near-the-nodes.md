@@ -2,10 +2,11 @@
 id: concept/zij-sabi-lunar-eclipse-only-near-the-nodes
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-lunar-eclipse-only-near-the-nodes.md}
 ---
 ## خلاصہ
-تینتالیسویں باب کے آغاز میں البتانی کہتے ہیں کہ قمری کسوف مقابلے کے وقت اسی صورت میں ہو سکتا ہے جب زمین کا وسطی مقام، یعنی زمین کا سایہ، اجتماع اور مقابلے کے مہینوں کے صفحات میں درج کسوفی حدود کے اندر ہو؛ اگر چاند ان حدود سے بڑھ جائے یا کم ہو تو کسوف نہیں ہو سکتا۔ {cite:zij-sabi-nallino-byblion p.146}۔
+باب تینتالیس کے آغاز میں، البطانی دلیل دیتے ہیں کہ چاند گرہن صرف اس وقت مخالفت میں ہو سکتا ہے جب زمین کی اوسط پوزیشن، یعنی زمین کا سایہ، ان مہینوں کے صفحات میں کھینچی گئی گرہن کی حدود کے اندر ہو۔ اگر چاند ان حدود سے تجاوز کرے یا اس تک نہ پہنچے تو کوئی گرہن نہیں ہو سکتا۔ {cite:zij-sabi-nallino-byblion p.146}.
 
-## عقدتیں اور ان کا قرب
-وہ کہتے ہیں کہ جب چاند رأس یا ذنب کی عمدہ پر ہو تو کسوف کامل ہوتا ہے؛ اگر چاند کا ان میں سے کسی ایک سے فاصلہ آگے یا پیچھے کسی معین درجے سے زیادہ ہو تو کسوف نہیں ہو سکتا، اور کم ہو تو قرب کے مطابق کسوف ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.146}۔
+## ہار اور اس کی قربت
+وہ کہتے ہیں کہ گرہن اس وقت مکمل ہوتا ہے جب چاند کسی نوڈ کے اوپر یا دم پر ہو؛ اگر چاند کا کسی نوڈ سے فاصلہ ایک مخصوص ڈگری سے زیادہ ہو تو گرہن نہیں ہو سکتا، اور اگر کم ہو تو قربت کے لحاظ سے ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.146}.

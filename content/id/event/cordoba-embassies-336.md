@@ -2,12 +2,14 @@
 id: event/cordoba-embassies-336
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/cordoba-embassies-336.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/cordoba-embassies-336.md}
 ---
-## Ringkasan
-Pada tahun 336 H, utusan Al-Nasir [[person/abd-al-rahman-iii-al-nasir|Abd al-Rahman]], penguasa Konstantinopel, datang dengan hadiahnya, dan ia merayakan kedatangan mereka di [[place/madinat-al-zahra|Al-Zahra]]. Al-Maqri menggambarkan dekorasi istana dan penagihan tentara dengan senjata. {cite:nafh-tib-maqqari p.400}
+## Ikhtisar
+Pada tahun 336 H, utusan gubernur Konstantinopel datang ke al-Nasir, [[person/abd-al-rahman-iii-al-nasir|Abd al-Rahman]], membawa hadiahnya, dan Al-Nasir merayakan kedatangan mereka di [[place/madinat-al-zahra|Venus]]. Al-Maqri menggambarkan dekorasi istana dan para prajurit yang pergi dengan membawa senjata. {cite:nafh-tib-maqqari p.400}
 
-Mereka menyerahkan surat raja mereka, yang tertulis di atas kertas berlapis emas dengan aksara Yunani. Al-Nasir memerintahkan para pengkhotbah untuk menyampaikan khotbah, dan mereka terkejut. [[person/mundhir-ibn-said-al-balluti|Mundhir ibn Sa'id Al-Baluti berdiri]], menyampaikan khotbah, dan membacakan puisi yang ia improvisasi sendiri. Al-Nasir mengangkatnya sebagai hakim setelahnya. {cite:nafh-tib-maqqari p.401}
+## Misi
+Mereka menyerahkan surat raja mereka, yang tertulis di atas perkamen berlapis emas dengan aksara Yunani. Al-Nasir memerintahkan para pengkhotbah untuk menyampaikan khotbah, dan mereka terkejut. Kemudian [[person/mundhir-ibn-said-al-balluti|Mundhir bin Saeed Al-Balouti]] Ia berdiri untuk berkhotbah dan membacakan puisi yang ia improvisasi sendiri. Kemudian Al-Nasir memberinya posisi penguasa. {cite:nafh-tib-maqqari p.401}
 
-Kemudian utusan datang dari Raja Slavia, Raja Jerman, dan raja Franka, dan Al-Nasir mengirim uskup bersama Utusan Slavia kepada raja mereka. {cite:nafh-tib-maqqari p.402}
+## Kedutaan berikutnya
+Kemudian utusan datang dari Raja Slavia, Raja Jerman, dan raja Franka, dan Al-Nasir mengirim seorang uskup bersama utusan Slavia kepada raja mereka. {cite:nafh-tib-maqqari p.402}

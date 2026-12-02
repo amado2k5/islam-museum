@@ -1,16 +1,17 @@
 ---
 id: event/maqaam-mahmud-fitna-319
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/maqaam-mahmud-fitna-319.md}
 ---
 ## Overview
-In 319 AH a strife broke out in Baghdad over the interpretation of the verse "the praised station", which is [[passage/quran-17-79|Al-Isra 79]]. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+In 319 H, a controversy broke out in Baghdad regarding the interpretation of the verse "the rented station," which is [[passage/quran-17-79|Al-Isra 79]]. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
 ## The dispute
-Al-Suyuti, in "History of the Caliphs", says that the Hanbalis held that its meaning is that God seats him on His throne, and others said it is intercession. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+Al-Suyuti, in his "History of the Caliphs," reports that the Hanbalis maintained that his meaning was that God made him sit on his throne, while others claimed it was an intercession. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-## Outcome
-The quarrel lasted until they fought, and al-Suyuti says that a great many people were killed. {cite:tarikh-khulafa-minhaj-1434 p. 593}
+## Consequences
+The quarrel continued until it escalated into clashes, and Al-Suyuti claims that a large number of people lost their lives there. {cite:tarikh-khulafa-minhaj-1434 p. 593}
 
-The detailed arguments of each side need an additional source.
+The detailed arguments of each side require an additional source.

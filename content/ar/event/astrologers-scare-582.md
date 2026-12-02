@@ -1,9 +1,12 @@
 ---
 id: event/astrologers-scare-582
 lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/astrologers-scare-582.md}
 ---
 ## موجز
-قال العماد الكاتب — وكان يومها في خدمة السلطان صلاح الدين: أجمع المنجمون في هذا العام في جميع البلاد على خراب العالم في شعبان، عند اجتماع الكواكب الستة في الميزان، بعلوفان الريح، وخوّفوا بذلك الأعاجم والروم، فشرعوا في حفر مغارات ونقلوا إليها الماء والزاد وتهيأوا {cite:shadharat-dhahab p. 753}.
+يبلغ العماد الكاتب، الذي كان حينها في خدمة السلطان صلاح الدين، أن علماء الفلك في جميع أنحاء البلاد اتفقوا على أن العالم سيدمر في شعبان ذلك العام، عندما التقت ستة كواكب في برج الميزان، مع عاصفة قوية. أخافوا الفرس والبيزنطيين، الذين حفروا كهوفا وتزويدوها بالماء والطعام {cite:shadharat-dhahab p. 753}.
 
-## ليلة بلا ريح
-فلما كانت الليلة التي عينها المنجمون لم يحدث شيء، قال العماد: «وكنا جلوساً عند السلطان والشموع توقد فلا تتحرك، ولم نر ليلة مثل ركودها» {cite:shadharat-dhahab p. 753}.
+## ليلة بلا رياح
+عندما جاءت الليلة التي ذكرها المنجمون، لم يحدث شيء. قال العماد: "كنا جالسين مع السلطان، والشموع كانت مشتعلة بلا حركة. لم نر ليلة بهذا السكون من قبل" {cite:shadharat-dhahab p. 753}.

@@ -1,14 +1,15 @@
 ---
 id: event/qahir-musicians-ban
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/qahir-musicians-ban.md}
 ---
 ## موجز
-يروي السيوطي في «تاريخ الخلفاء» أنه في سنة 321هـ أمر الخليفة [[person/al-qahir-billah|القاهر بالله]] بتحريم القيان والخمر. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+يذكر السويوطي في *تاريخ الخلفة*، أنه في عام 321 ه، الخليفة [[person/al-qahir-billah|القاهر بالله]] أمر بحظر المغنين واستهلاك النبيذ. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
 
 ## الإجراءات
-قبض على المغنين ونفى المخانيث، وكسر آلات اللهو، وأمر ببيع المغنيات من الجواري على أنهن سواذج. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+تم اعتقال المغنين، ونفي الرجال الأنثويين، وتدمير الآلات الموسيقية، وأمر ببيع المغنين العبيد كنساء فقط. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
 
-## ملاحظة المصنف
-يضيف السيوطي أن القاهر مع ذلك كان لا يصحو من السكر ولا يفتر عن سماع الغناء. هذه ملاحظة المصنف نفسه. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+## ملاحظة المؤلف
+يضيف السيوتي أن القاهر، رغم كل ذلك، لم يستطع السيطرة على نفسه واستمر في الاستماع إلى الأغاني بسرور. هذه هي ملاحظة المؤلف الشخصية. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}

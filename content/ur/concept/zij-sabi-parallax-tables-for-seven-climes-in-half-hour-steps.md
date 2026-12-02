@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps.md}
 ---
 ## خلاصہ
-البتانی کہتے ہیں کہ اختلافِ منظر کے طول اور عرض کے جداول اسکندریہ کے ایک عالم نے وضع کیے، جنہوں نے سات اقالیم میں چاند کا اختلافِ منظر سب سے لمبے دن کے نصف گھنٹے کے فرق سے دیا، اور اسے چاند کے بروج کے سروں پر ہونے کی صورت میں سورج کا اختلافِ منظر گھٹانے کے بعد لکھا۔ {cite:zij-sabi-nallino-byblion p.124}۔
+الباطانی کا دعویٰ ہے کہ طول بلد اور عرض البلد میں بصیرت کی تبدیلی کی جدولیں اسکندریہ کے ایک ماہر فلکیات نے طے کیں، جنہوں نے چاند کے فرق کو سات چوٹیوں تک سب سے طویل دن کے آدھے گھنٹے کے مراحل میں دیا، اور سورج سے وژن کے فرق کو منہا کرنے کے بعد چاند کو سگنلز کے سامنے لے آیا۔ {cite:zij-sabi-nallino-byblion p.124}.
 
-## جداول کی نسبت
-متن جداول کو ان کے مصنف کی طرف منسوب کرتا ہے، مگر نام اسکین میں خراب ہے اس لیے یہاں درج نہیں کیا گیا۔ البتانی نے بطلیموس کی کتاب کا طریقہ لیا اور میل کے مطابق اس میں تبدیلی کی۔ {cite:zij-sabi-nallino-byblion p.124}۔
+## میزیں سیٹ کریں
+متن جدولوں کو ان کے مصنف کے نام منسوب کرتا ہے، لیکن نام اسکین کیا گیا ہے اور یہاں ذکر نہیں کیا گیا۔ البطانی نے یہ طریقہ بطلیموس کی کتاب سے لیا اور براہ راست رجحان کے مطابق اس میں ترمیم کی۔ {cite:zij-sabi-nallino-byblion p.124}.

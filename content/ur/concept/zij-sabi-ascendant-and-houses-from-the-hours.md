@@ -2,10 +2,11 @@
 id: concept/zij-sabi-ascendant-and-houses-from-the-hours
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-ascendant-and-houses-from-the-hours.md}
 ---
 ## خلاصہ
-البتانی بتاتے ہیں کہ گزرے ہوئے گھنٹوں سے طالع اور باقی گیارہ بیوت کیسے معلوم ہوں؛ اگر وقت دن کا ہو تو گھنٹے طلوع آفتاب سے مقررہ گھنٹے تک لیے جاتے ہیں، اور اگر رات کا ہو تو غروبِ آفتاب سے۔ {cite:zij-sabi-nallino-byblion p.109}۔
+باتانی دکھاتا ہے کہ طلوع یا غروب آفتاب کے بعد گزرے ہوئے گھنٹوں کے چڑھنے والے اور دیگر گیارہ گھروں کو کیسے تلاش کیا جائے۔ اگر وقت دن کا ہو تو گھنٹے طلوع آفتاب سے مخصوص وقت تک لیے جاتے ہیں؛ اگر رات ہو تو وہ غروب آفتاب سے لیے جاتے ہیں۔ {cite:zij-sabi-nallino-byblion p.109}.
 
-## معتدل اور موسمی گھنٹے
-اگر گھنٹے معتدل ہوں تو انہیں ایک مقررہ عدد سے ضرب دیا جاتا ہے؛ اگر موسمی ہوں تو دن کے گھنٹے دن کے گھنٹوں کے وقت سے اور رات کے گھنٹے رات کے گھنٹوں کے وقت سے ضرب دیے جاتے ہیں، پھر طالع جدولوں کے مطالع سے پڑھا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.109}۔
+## برابر اور موسمی اوقات
+اگر گھنٹے برابر ہوں تو اسے ایک مقررہ عدد سے ضرب دیا جاتا ہے؛ اگر یہ موسمی ہو تو دن کے اوقات کو دن کے گھنٹوں کی لمبائی سے ضرب دیا جاتا ہے، اور رات کے اوقات کو رات کے گھنٹوں کی لمبائی سے ضرب دیا جاتا ہے، پھر جدولوں میں بڑھتا ہوا وقت پڑھا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.109}.

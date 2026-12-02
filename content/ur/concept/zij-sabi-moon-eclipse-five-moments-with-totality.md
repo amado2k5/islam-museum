@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-five-moments-with-totality
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moon-eclipse-five-moments-with-totality.md}
 ---
-## لمحات کی گنتی
-اگر چاند پورا گرہن زدہ نہ ہو تو گرہن کے تین لمحات ہیں: آغاز، وسط اور اختتام۔ یہی بات اس کلی گرہن کے لیے بھی ہے جس میں مکث نہ ہو۔ اگر مکث ہو تو پانچ لمحات ہوتے ہیں، یعنی وہی تین اور مکث کا آغاز اور مکث کا اختتام۔ {cite:zij-sabi-nallino-byblion p.152}
+## بار بار
+اگر پورا چاند گرہن نہ ہو، تو تین ادوار ہوتے ہیں: گرہن کا آغاز، اس کا درمیانی مرحلہ، اور گرہن کا مکمل۔ اسی طرح، اگر پورا گرہن نامکمل ہو تو کوئی دورانیہ نہیں ہوتا۔ لیکن اگر اس کی مدت ہو، تو اس کے پانچ ادوار ہوتے ہیں، جو تین ادوار ہوتے ہیں جو گرہن کے شروع اور ختم ہوتے ہیں۔ {cite:zij-sabi-nallino-byblion p.152}
 
-## عمومی معنی میں لمحات کیا ہیں
-متن کہتا ہے کہ یہ لمحات عمومی لفظوں میں بیان ہوئے ہیں اور بعد میں حساب سے درست کیے جاتے ہیں، کیونکہ ان کے درمیان عرض بدلتا ہے۔ {cite:zij-sabi-nallino-byblion p.152}
+## مطلق تقریر میں وقت کا مطلب
+متن میں کہا گیا ہے کہ یہ اوقات مطلق آراء میں ذکر کیے جاتے ہیں اور بعد کے حسابات کی حقیقت کے لیے درست کیے جاتے ہیں، کیونکہ یہ واقعات ادوار کے درمیان بدلتے رہتے ہیں۔ {cite:zij-sabi-nallino-byblion p.152}

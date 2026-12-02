@@ -2,14 +2,15 @@
 id: event/rooster-saw-an-angel
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/rooster-saw-an-angel.md}
 ---
 
 ## کہانی
-بخاری نماز کی اذان کے باب میں روایت کرتے ہیں کہ مرغے نے فرشتہ دیکھا اور بانگ دی، اور نبی نے اسے اذان کے بارے میں ذکر کیا {cite:sahih-al-bukhari} [[passage/bukhari-3303|بخاری 3303]]۔
+البخاری نے اذان کے باب میں ذکر کیا ہے کہ ایک مرغ نے فرشتہ دیکھا اور مارنا شروع کیا؛ نبی نے اس واقعے کا ذکر اذان کے سلسلے میں کیا {cite:sahih-al-bukhari} [[passage/bukhari-3303|بخاری 3303]].
 
-## مطلب
-اس خبر میں ہے کہ نماز کے وقت کی علامتوں میں مرغا فرشتوں میں سے کچھ دیکھتا ہے؛ یہ ان شواہد میں سے ہے کہ اللہ کی مخلوق میں سے بعض وہ دیکھتے ہیں جو انسان نہیں دیکھتا {cite:sahih-al-bukhari}۔
+## معنی
+اس کہانی میں، نماز کے وقت اعلان کیے گئے نشانیوں میں وہ ہے جو مرغ فرشتوں سے دیکھتا ہے؛ یہ خدا کی مخلوقات کے وجود کا ثبوت ہے جو وہ دیکھ سکتی ہیں جو انسان نہیں دیکھ سکتے {cite:sahih-al-bukhari}.
 
 ## نوٹس
-مخلوقات کے فرشتوں کو دیکھنے کی روایات میں سے؛ یہ براؤزر اسے فرشتوں کے سیکشن میں دکھاتا ہے {cite:sahih-al-bukhari}۔
+مخلوقات کی فرشتوں کے بارے میں ادراک کی کہانیوں میں سے ایک اس نیویگیٹر نے فرشتوں کے لیے مخصوص سیکشن میں پیش کی ہے {cite:sahih-al-bukhari}.

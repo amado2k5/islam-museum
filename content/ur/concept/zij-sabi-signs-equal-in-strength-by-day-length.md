@@ -2,10 +2,11 @@
 id: concept/zij-sabi-signs-equal-in-strength-by-day-length
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-signs-equal-in-strength-by-day-length.md}
 ---
-## دن کے لحاظ سے مساوی
-جو اجزا انقلاب کے دو نقطوں سے یکساں فاصلے پر ہوں وہ قوت میں مساوی ہیں، کیونکہ ان میں سے ہر ایک کا دن دوسرے کے دن کے برابر ہے۔ سرطان کے دس اجزا جوزا کے بیس اجزا کے برابر ہیں؛ حمل کے دس حوت کے بیس کے برابر؛ قوس کے پانچ اور جدی کے پچیس بھی مساوی ہیں، اور اسی طرح دو ستارے جو انقلاب سے یکساں فاصلے پر ہوں۔ {cite:zij-sabi-nallino-byblion pp.199-200}
+## دن کے وقت کے مساوی
+وہ حصے جو ایک جہت کے ذریعے اشتعال انگیزی کے دو نقطوں سے دور ہیں، طاقت میں برابر ہیں، کیونکہ ہر ایک کا دن دوسرے کے دن کے برابر ہے۔ سرطان کے دس حصے طاقت میں جوزا کے بیس حصوں کے برابر ہیں، حمل کے دس حصے مچھلی کے بیس حصے کے برابر ہیں، قوس کے پانچ حصے اور جدی کے پچیس حصے بھی برابر ہیں، اور اسی طرح دو سیارے دو حصوں کے برابر ہیں۔ {cite:zij-sabi-nallino-byblion pp.199-200}
 
-## دن کی زیادتی
-متن کہتا ہے کہ شمالی اجزا میں دن کی زیادتی جنوبی نظیر کے برابر ہے، اور پیمانے کسی ایک شکل سے اتفاقاً مل سکتے ہیں، جیسے قوس کا آغاز دلو کے آغاز سے تسدیس میں مل جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.200}
+## دن کے وقت اضافہ
+متن میں ذکر ہے کہ شمالی حصوں میں دن کی روشنی میں اضافہ جنوبی حصوں کی طرح ہے، اور ان میں سے ایک شکل کی تقدیر بھی مل سکتی ہے، اس لیے پہلا کمان پہلی بالٹی تک پہنچتا ہے اور گڑھے کی شکل میں مشترک ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.200}

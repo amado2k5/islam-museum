@@ -1,11 +1,12 @@
 ---
 id: event/hajj-disaster-357
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/hajj-disaster-357.md}
 ---
 ## موجز
-ورد في سنة سبع وخمسين وثلثمائة خبر الحاج بأن أكثر أهل الخراسانية هلكوا وهلكت جمالهم بالعطش، وأن من سلم منهم — وهم الأقل — لم يلحق يوم عرفة ولم يتمّ لهم الحج. {cite:muntazam-ibn-al-jawzi j.7 p.43}
+وصلت أخبار في عام 357 عن الحجاج: معظم الخراسانيين قد ماتوا، وماتت جمالهم من العطش. الذين نجوا، والذين كانوا قليلين، لم يصلوا إلى يوم عرفة، لذا لم تكتمل رحلتهم الحج. {cite:muntazam-ibn-al-jawzi j.7 p.43}
 
-## مَن حجّ
-لم يرد من مصر غير الإمام ونفر يسير معه، ولم يحج من أهل الشام أحد. يكشف الخبر عن حال الطرق إلى الحرمين في زمان تفرّق الدولة: فبين غارات الروم على الثغور والقرامطة على القوافل وسطوة المتغلبين، كان الوصول إلى مكة نفسه مظنّة الهلاك. {cite:muntazam-ibn-al-jawzi j.7 p.43}
+## من قام بالحج
+جاء فقط الإمام من مصر، مع مجموعة صغيرة معه، ولم يقم أحد من سوريا بالحج. يكشف التقرير حالة الطرق المؤدية إلى الحرمين في وقت كانت فيه الدولة قد انقسمت فيه: بين غارات البيزنطيين على الحدود، وهجمات القرماتيين على القوافل، وقوة من استولوا على السلطة، كان الوصول إلى مكة نفسها سببا محتملا للوفاة. {cite:muntazam-ibn-al-jawzi j.7 p.43}

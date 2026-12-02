@@ -2,10 +2,11 @@
 id: concept/pelvis
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/pelvis.md}
 ---
 ## خلاصہ
-عجز کے پاس دائیں بائیں دو ہڈیاں ہیں جو بیچ میں ایک مضبوط جوڑ سے ملتی ہیں؛ وہ اوپر کی تمام ہڈیوں کی بنیاد کی طرح ہیں اور نیچے والی ہڈیوں کو اٹھا کر منتقل کرتی ہیں {cite:canon-ibn-sina-print-v1 p.57}۔
+سیکرم پر دو ہڈیاں ہیں، دائیں اور بائیں، جو درمیان میں ایک مقررہ جوڑ سے جڑی ہوئی ہیں؛ یہ تمام اوپری ہڈیوں کی بنیاد بناتی ہیں اور نیچے کی ہڈیوں تک جاتی ہیں {cite:canon-ibn-sina-print-v1 p.57}.
 
 ## اس کے حصے
-ہر ہڈی چار حصوں میں بٹی ہے۔ بیرونی طرف والا حصہ حرقفہ اور خاصرے کی ہڈی کہلاتا ہے؛ سامنے والا عانے کی ہڈی؛ پیچھے والا ورک کی ہڈی؛ اور نیچے اندر کی طرف والا حقّ الفخذ، کیونکہ اس میں وہ گڑھا ہے جس میں ران کی ابھری ہوئی گیند داخل ہوتی ہے {cite:canon-ibn-sina-print-v1 pp.57-58}۔ اس ہڈی پر شریف اعضا رکھے ہیں جیسے مثانہ، رحم، مردوں میں منی کی نالیاں اور مقعد {cite:canon-ibn-sina-print-v1 p.58}۔
+دونوں ہڈیوں میں سے ہر ایک کو چار حصوں میں تقسیم کیا جاتا ہے۔ باہر کی طرف رخ کرنے والا حصہ کولیٹرل بون کہلاتا ہے؛ اگلا حصہ پبک ہڈی کہلاتا ہے؛ پچھلا حصہ اسکیئم کہلاتا ہے؛ اور نچلا اور اندرونی حصہ فیمرل کیویٹی ہے، کیونکہ یہ اس گہا کو لے جاتا ہے جس کے ذریعے محدب ران کی ہڈی کا سر داخل ہوتا ہے {cite:canon-ibn-sina-print-v1 pp.57-58}. اس ہڈی پر اعلیٰ اعضاء جیسے مثانہ، رحم، مردوں میں منی کی نالیاں اور مقعد ہوتے ہیں {cite:canon-ibn-sina-print-v1 p.58}.

@@ -1,15 +1,16 @@
 ---
 id: listing/kuwait-international-bank
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/listing/kuwait-international-bank.md}
 ---
 
 ## موجز
-بنك الكويت الدولي بنك إسلامي في مدينة الكويت يقدم خدمات مصرفية وتمويلية إسلامية للأفراد والشركات، ويخضع لرقابة بنك الكويت المركزي. {cite:wikipedia-kuwait-international-bank-en}
+بنك الكويت الدولي هو بنك إسلامي في مدينة الكويت يقدم خدمات مصرفية إسلامية وخدمات تمويل للأفراد والشركات، ويشرف عليه البنك المركزي الكويتي. {cite:wikipedia-kuwait-international-bank-en}
 
-## المسار
-أُسس سنة 1973 باسم بنك الكويت العقاري، وأُدرج سنة 1984، وأتم سنة 2007 تحوله إلى العمل وفق أحكام الشريعة كاملة واتخذ اسمه الحالي. {cite:wikipedia-kuwait-international-bank-en}
+## الخط
+تأسس البنك في عام 1973 تحت اسم بنك الكويت العقاري، وسجل في عام 1984، وأكمل تحوله في عام 2007 ليعمل بالكامل وفقا للشريعة، معتمدا اسمه الحالي. {cite:wikipedia-kuwait-international-bank-en}
 
 ## المراجع
-- ويكيبيديا الإنجليزية، «Kuwait International Bank»، المراجعة 1370112239. {cite:wikipedia-kuwait-international-bank-en}
+- ويكيبيديا الإنجليزية، "بنك الكويت الدولي"، مراجعة 1370112239. {cite:wikipedia-kuwait-international-bank-en}

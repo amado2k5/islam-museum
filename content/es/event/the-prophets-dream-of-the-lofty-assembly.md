@@ -7,7 +7,7 @@ provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claud
 ---
 
 ## La historia
-En el Jami' al-Tirmidhi, un hadiz qudsi en el que el Profeta dijo: esta noche mi Señor, bendito y exaltado, vino a mí en la forma más hermosa —creo que dijo en un sueño— y dijo: Oh Muhammad, ¿sabes sobre qué disputa la Asamblea Suprema? Dije: no. Puso Su mano entre mis hombros... {cite:jami-al-tirmidhi} [[passage/tirmidhi-3233|Tirmidhi 3233]].
+En el Jami' al-Tirmidhi, un hadiz qudsi en el que el Profeta dijo: esta noche mi Señor, bendito y exaltado, vino a mí en la forma más hermosa —creo que dijo en un sueño— y dijo: Oh Muhammad, ¿sabes sobre qué disputa la Asamblea Suprema? Dije: no. Puso Su mano entre mis hombros. {cite:jami-al-tirmidhi} [[passage/tirmidhi-3233|Tirmidhi 3233]].
 
 ## El significado
 Este hadiz qudsi es uno de los textos de la visión en los que hay una interpelación divina; la visión del Profeta puede ser en vigilia o en sueño según los distintos relatos {cite:jami-al-tirmidhi}.

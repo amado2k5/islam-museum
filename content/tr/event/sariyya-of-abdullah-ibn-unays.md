@@ -2,14 +2,16 @@
 id: event/sariyya-of-abdullah-ibn-unays
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/sariyya-of-abdullah-ibn-unays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/sariyya-of-abdullah-ibn-unays.md}
 ---
-## Özet
-El-Vaqidi, zinciriyle [[person/muhammad|Peygamber'in]] Sufyan bin Halid el-Hudhali'nin Arna ve çevresinde kalabalığı topladığını bildirdiğini, bu yüzden [[person/abdullah-ibn-unays|Abdullah ibn Anis'i]] çağırdığını ve onu tek başına bir birlikle öldürmesi için gönderdiğini rivayet eder. {cite:al-waqidi-maghazi p. 531–532}
+## Genel Bakış
+Al-Waqidi serisinde şöyle anlatır [[person/muhammad|Peygamber]] Sufyan bin Halid el-Hadali'nin Orana ve çevresinde kuvvet topladığını duyunca aradı [[person/abdullah-ibn-unays|Abdullah bin El-Anais]] Onu öldürmesi için bir birimle yalnız gönderin. {cite:al-waqidi-maghazi p. 531–532}
 
-Peygamber, onu tanımından tanımasını tavsiye etti ve adamın onu gördüğünde ürperteceğini söyledi. İbn Anis ona insanların ondan korkmadığını söyledi ve bu onun işaretiydi. {cite:al-waqidi-maghazi p. 532}
+## Açıklama
+Peygamber ona tanımıyla tanımını söyledi: Ona korku salır ve onu gördüğünde ürperirdi. İbn Anis ona insanlardan korkmadığını söylemişti ve bu bir işaretti. {cite:al-waqidi-maghazi p. 532}
 
-Anlatım, İbn Anis'in Huza'ah'a ait kılığında dışarı çıktığını, Kadid ve Arna'nın arasından geçtiğini, ta ki Sufyan ile Ahabish'le yürürken Arna'nın karnında karşılaşana kadar anlatır. Sufyan onu unvanından tanıdı, yanına yaklaştı ve kontrolü ele geçirmek umuduyla gizlice koleksiyonuna girdi. {cite:al-waqidi-maghazi p. 532}
+## Yaklaşım
+Rivayete göre, İbn el-Aniz kılık değiştirerek Huza'ah'ın soyundan geldiğini iddia ederek yola çıktı. Kudüs ve Urana'dan geçti, ta ki Ahabish'le yürürken Urana'nın eteğinde Sufyan ile karşılaşana kadar. Onu Al-Wasf'tan tanıdı, yanına yaklaştı ve ona katıldı ki ona yaklaşabilsin. {cite:al-waqidi-maghazi p. 532}
 
-Burada romanın bu kadarını anlattım, ne sonunu sundum, ne de yerine geri adım atmadım.
+Bu hesaplamayı bu kadar sınırladım ve sonucunu vermedim, sonuç kabul edildi.

@@ -1,15 +1,16 @@
 ---
 id: concept/jarad
 lang: en
-source_lang: ar
-translators: [ai]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/jarad.md}
 ---
 
 ## Nature and selection
-The best is the fat locust with no wings {cite:canon-ibn-sina-print-v1 p.427}.
+The best is the wingless Gradouet Loterut {cite:canon-ibn-sina-print-v1 p.427}.
 
 ## Uses by organ
-Adornment: its legs remove warts, it is said {cite:canon-ibn-sina-print-v1 p.427}.
-Food: a number of its round ones are taken, with the head and extremities removed, and a little dry myrtle is added; it is drunk as it is for dropsy {cite:canon-ibn-sina-print-v1 p.427}.
-Excretory organs: it helps with difficult urination; fumigated with it, it relieves difficulty in urinating, especially in women, and it is fumigated for piles {cite:canon-ibn-sina-print-v1 p.427}.
-Poisons: the fat wingless ones are roasted and eaten for a scorpion sting {cite:canon-ibn-sina-print-v1 p.427}.
+Ornament: its legs are said to remove warts. {cite:canon-ibn-sina-print-v1 p.427}.
+Food: several of its rounds are taken, with the head and ends removed, and a little dried myrtle is added; it is drunk, as with dropsies {cite:canon-ibn-sina-print-v1 p.427}.
+Excretory organs: it helps with difficult urination; fumigated with it, it relieves difficulty urinating, especially in women, and it is fumigated in a pile {cite:canon-ibn-sina-print-v1 p.427}.
+Poisons: the large, wingless ones are roasted and eaten to cause a scorpion sting {cite:canon-ibn-sina-print-v1 p.427}.

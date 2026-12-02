@@ -1,14 +1,16 @@
 ---
 id: concept/mana-a
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: draft
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/mana-a.md}
 ---
-## التعريف
-المنعة في اللغة العز والقوة، يقال: هو في منعة أي معه من يمنعه من عشيرته أو في عز قومه فلا يقدر عليه من يريده. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15069}
+## موجز
+في المعجم، تعني مانا القوة والشرف: لديك مانا عندما يكون لديك من يدافع عنها من يقربون. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15069}
 
-## اشتراط المنعة في البغي والحرابة
-من الشروط التي اشترطها الفقهاء لتحقق وصف البغي والحرابة أن يكون للبغاة والمحاربين منعة، وتفصيله في مصطلح بغاة وحرابة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15070}
+## التمرد واللصوص
+يشترط العلماء القانونيون أن يكون لدى المتمردين وقطاع الطرق مانا قبل أن يعتبر الهجوم باغي أو هيرابا. تتضمن هذه الإدخالات تفاصيل متعددة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15070}
 
-## استعانة البغاة بالمستأمنين
-ذهب الحنفية والشافعية والحنابلة إلى أنه إذا أعان المستأمنون البغاة ينتقض عهدهم ويصيرون كأهل الحرب. وإذا فعلوا ذلك مكرهين وكانت للبغاة منعة لم ينتقض عهدهم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15070}
+## زوار محميون يساعدون المتمردين
+يعتبر الحنفيون والشافعيون والحنبليون زوارا محميين يساعدون المتمردين على كسر العهد ويصبحون مثل مقاتلي الأعداء. إذا فعلوا ذلك تحت الإكراه، بينما يمتلك المتمردون المانا، فإن الاتفاق لا يكسر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15070}

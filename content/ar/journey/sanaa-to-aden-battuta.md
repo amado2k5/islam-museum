@@ -1,16 +1,17 @@
 ---
 id: journey/sanaa-to-aden-battuta
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/journey/sanaa-to-aden-battuta.md}
 ---
-## موجز
-مرحلة من رحلة [[person/ibn-battuta-muhammad|ابن بطوطة]] في اليمن. أقام في [[place/sanaa|صنعاء]] وزار جامعها، ثم سافر منها إلى [[place/aden|عدن]]. {cite:rihla-ibn-battuta-1958 p.159}
+## نظرة عامة
+مرحلة من [[person/ibn-battuta-muhammad|ابن بطوطة]] رحلة في اليمن. بقي في [[place/sanaa|صنعاء]] وزارت مسجدها الكبير، ثم سافرت منه إلى [[place/aden|عدن]] {cite:rihla-ibn-battuta-1958 p.159}.
 
 ## صنعاء
-يصف أمطارها بأنها وابلة متدفقة، وجامعها بأنه من أحسن الجوامع، وفيه أثر نبي من الأنبياء. {cite:rihla-ibn-battuta-1958 p.159}
+يصف أمطارها بأنها غزيرة وغزيرة، ومسجدها كواحد من أرقى المساجد، يحتوي على رفات أحد الأنبياء {cite:rihla-ibn-battuta-1958 p.159}.
 
 ## عدن
-مرسى بلاد اليمن على ساحل البحر الأعظم، تحف بها الجبال ولا مدخل إليها إلا من جانب واحد. لا زرع فيها ولا شجر ولا ماء، وبها صهاريج يجتمع فيها ماء المطر. {cite:rihla-ibn-battuta-1958 p.159}
+ميناء في أرض اليمن على ساحل البحر العظيم، محاط بالجبال، وله مدخل واحد فقط إليه. لا يوجد بها محاصيل ولا أشجار ولا ماء، لكنها تحتوي على خزانات تتجمع فيها مياه الأمطار {cite:rihla-ibn-battuta-1958 p.159}.
 
-لا يذكر النص مدة الطريق ولا تفاصيله.
+النص لا يذكر مدة الطريق أو تفاصيله.

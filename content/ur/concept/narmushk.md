@@ -2,20 +2,21 @@
 id: concept/narmushk
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/narmushk.md}
 ---
 
 ## ماہیت اور انتخاب
-یہ کلیاں، چھلکے اور ڈنڈیاں ہیں جو بسباسہ سے ملتی ہیں مگر سرخی میں کم اور زردی کی طرف مائل، خوشبودار، قدرے کسیلی، قوت میں ناردین کے قریب؛ اسے ناغبشت بھی کہتے ہیں {cite:canon-ibn-sina-print-v1 p.578}۔
+یہ کلیاں، خول اور کیلیکسیٹس ہیں جو خشخاش کی طرح ہیں لیکن کم سرخ، جو پیلے رنگ کی طرف مائل ہوتے ہیں، خوشبودار اور ہلکی سی کلچ کے ساتھ، نارڈین کی شدت کے قریب؛ جنہیں ناگبش بھی کہا جاتا ہے {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## مزاج
-تیسرے درجے میں گرم خشک {cite:canon-ibn-sina-print-v1 p.578}۔
+تیسری ڈگری تک گرم اور خشک {cite:canon-ibn-sina-print-v1 p.578}.
 
-## افعال اور خواص
-لطیف اور تحلیل کرنے والی {cite:canon-ibn-sina-print-v1 p.578}۔
+## افعال اور خصوصیات
+آخر میں اور پگھلنے کے عمل میں {cite:canon-ibn-sina-print-v1 p.578}.
 
-## نظامِ غذا
-ٹھنڈے معدے اور جگر کے لیے اچھی، سو سنبل جیسا فائدہ دیتی ہے {cite:canon-ibn-sina-print-v1 p.578}۔
+## خوراک کے اعضاء
+معدے اور جگر کو ٹھنڈا کرنے کے لیے فائدہ مند ہے، اس لیے یہ اسپائک کی طرح مدد دیتا ہے۔ {cite:canon-ibn-sina-print-v1 p.578}.
 
-## متبادل
-کتاب اس کا ایک متبادل بتاتی ہے جو ادرک، پستہ اور سنبل کے وزنی تناسب سے بنتا ہے؛ تناسب یہاں نقل نہیں کیے گئے {cite:canon-ibn-sina-print-v1 p.578}۔
+## متبادل کھلاڑی
+کتاب انہیں ادرک، پستہ، اور سنبل کے وزن کے تناسب کا متبادل پیش کرتی ہے؛ یہ تناسب یہاں درج نہیں ہیں {cite:canon-ibn-sina-print-v1 p.578}.

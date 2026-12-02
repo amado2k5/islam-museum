@@ -2,14 +2,14 @@
 id: event/mecca-flood-865
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mecca-flood-865.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/mecca-flood-865.md}
 ---
-## Ringkasan
-Shadharat al-Dhahab menyebutkan bahwa [[place/mecca|Mekah]] menyaksikan banjir besar di Safar pada tahun 865 H. {cite:shadharat-dhahab p. 313}
+## Ikhtisar
+Laporan "Golden Knife" menyebutkan bahwa [[place/mecca|Mekah]] Kota ini mengalami banjir besar pada Safar 865 H. {cite:shadharat-dhahab p. 313}
 
 ## Apa yang dikatakan sumber
-Teks yang tersedia dalam berita ini tidak menyebutkan bulan dan tahun insiden serta deskripsi banjir sebagai signifikan. Adapun tingkat kerusakan atau jumlah korban, hal itu tidak disebutkan dalam data halaman dan memerlukan sumber tambahan.
+Teks yang tersedia tidak memberikan informasi tambahan tentang topik ini: hanya bulan, tahun, dan deskripsi banjir sebagai signifikan. Tingkat kerusakan atau jumlah korban tidak disebutkan dalam data di halaman ini dan memerlukan sumber tambahan.
 
 ## Sejarah
-Tanggalnya dalam Hijri Safar 865 H, dan padanan dalam kalender Gregorian (sekitar November 1460 M) adalah transformasi turunan, bukan teks dalam sumbernya. {cite:shadharat-dhahab p. 313}
+Tanggal menurut kalender Hijriyah adalah Kitab 865 H. Padanan dalam kalender Gregorian (sekitar November 1460 M) berasal dari kalender ini, tetapi tidak disebutkan dalam sumber. {cite:shadharat-dhahab p. 313}

@@ -1,11 +1,12 @@
 ---
 id: event/aqsa-minbar-nur-al-din
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/aqsa-minbar-nur-al-din.md}
 ---
-## موجز
-أمر [[person/nur-al-din-mahmud-ibn-zangi|نور الدين محمود بن زنكي]] بصنع منبر للمدينة المقدسة سنة 1169م؛ جلبه [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]] إلى [[building/al-aqsa-mosque|الأقصى]] سنة 1187م وبقي فيه حتى أُحرق سنة 1969م. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+## نظرة عامة
+[[person/nur-al-din-mahmud-ibn-zangi|نور الدين محمود بن زنقي]] أمر بمينبار للمدينة المقدسة في عام 1169؛ [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]] جلبها إلى [[building/al-aqsa-mosque|الأقصى]] في عام 1187، حيث بقيت حتى دمره هجوم حريق متعمد في عام 1969. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
 
 ## ما جرى
-كان المنبر تحفة من تحف النجارة الشامية، صُنع بأمر نور الدين لبيت المقدس الذي كان يأمل استردادها من الصليبيين. وحين فتح صلاح الدين المدينة سنة 1187م أعاد المسجد إلى الإسلام وجدد زخرفة جدار القبلة كله ومنه المحراب، وجلب هذا المنبر فنُصب في المسجد. وبقي المنبر قائماً ثمانية قرون حتى أتت عليه نار مفتعلة سنة 1969م قبل أن يُدرس دراسة تامة. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+كان المنبار تحفة فنية من الخشب السوري، صنع بأمر من نور الدين للقدس، وكان يأمل في استعادته من الصليبيين. عندما استولى صلاح الدين على المدينة في عام 1187، أعاد تكريس المسجد، وجدد زخرفة كامل جدار القبلة بما في ذلك المحراب، ونصب هذا المنبار. ظل في المسجد لمدة ثمانية قرون حتى دمره حريق متعمد في عام 1969، قبل أن يدرس بالكامل. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}

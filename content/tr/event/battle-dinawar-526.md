@@ -2,11 +2,11 @@
 id: event/battle-dinawar-526
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-dinawar-526.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/battle-dinawar-526.md}
 ---
 ## Özet
-526 yılında, Dinur bölgesinde Sultan Sancar ile yeğenleri Selçuklu Şah ve Masud {cite:shadharat-dhahab p. 558} arasında savaş yaşandı.
+526 Hicri yılında, Dinavar yakınlarında Sultan Sancar ile yeğeni Süleyman Şah ve Masud arasında bir savaş yaşandı {cite:shadharat-dhahab p. 558}.
 
-## Olay ve Sonuçları
-İbn el-Cevzi şöyle demiştir: Sanjar'ın yüz yetmiş bin, Masud'un otuz bin vardı ve ölü sayısı kırk bine ulaştı. Onlar İslam öncesi katillerler tarafından din için değil, krallık için öldürüldüler. Taraji Atabeg Selçuklu öldürüldü; Mas'ud kaçtı, Sanjar'ın eline geçti, onu affetti ve korumasına geri verdi. Bağdat sultanlığını Tuğril Beg'e verdi ve {cite:shadharat-dhahab p. 558-559}'a döndü.
+## Savaş ve sonuçları
+İbn el-Cavazi, Sinjar'ın 170.000 askeri olduğunu, Mes'ud'un ise 30.000 askeri olduğunu söyledi. Yaklaşık 40.000 kişi öldürüldü ve İslam öncesi yöntemle, din yerine güç için savaşarak öldü. Tuğril Atabeg Selçuklu öldürüldü. Mesud kaçtı ve Sancar'a başvurdu, Sancar onu affetti ve korumasına geri döndü. Sonra Sinjar, Tughril Bagh üzerinde Bağdat Sultanlığı'nı kurdu ve Horasan'a döndü {cite:shadharat-dhahab p. 558-559}.

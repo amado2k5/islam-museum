@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295"
+id: event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295.md}
 ---
 
-## موجز
-يقف الهادي على الحبس فيأمر بتنقيته، ويأمر القراء فيه بتعليم من لا يقرأ، ثم ينظر في ديون المدينين وذنوب الجناة.
+## نظرة عامة
+يزور الهادي السجن، ويأمر بتنظيفه، ويطلب من القراء بين السجناء تعليم من لا يستطيعون القراءة، ثم يفحص ديون المدينين وجرائم المذنبين.
 
 ## تفصيل
-كان يقف على الحبس ثم يدخله، فيأمر بتنقيته، ويأمر من كان فيه من القراء بأن يعلّم من كان فيه لا يقرأ، ويسأل عن ذنوبهم وديونهم. فمن كان في دين نظر في جدته وإفلاسه، ومن كان في ذنب تفقد حاله وأمره، ثم يرجع وقد أمر ونهى في القرية كلها.
+وقف في السجن، ثم دخل وأمر بتنظيفه، وأمر القراء بين السجناء بتعليم من لا يستطيعون القراءة. سأل عن جرائمهم وديونهم. فبالنسبة للرجل المثقل بالديون كان ينظر في موارده وفقره، وبالنسبة لرجل مرتكب جريمة كان ينظر في حالته وقضيته. ثم عاد، بعد أن أصدر أوامر ومحظورات في جميع أنحاء المدينة. يستمر المقطع في أعلى الصفحة المطبوعة 387.

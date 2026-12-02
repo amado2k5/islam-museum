@@ -2,11 +2,11 @@
 id: concept/zij-sabi-coptic-years-counted-from-the-dhu-al-qarnayn-era
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-coptic-years-counted-from-the-dhu-al-qarnayn-era.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/zij-sabi-coptic-years-counted-from-the-dhu-al-qarnayn-era.md}
 ---
 ## Ringkasan
-Al-Battani mengubah kalender Koptik dari tahun-tahun Dhu al-Qarnayn: mengurangi dari tahun penuh dua ratus delapan puluh tujuh, dan membagi sisanya menjadi empat bagian. Jika ada jeda dan tidak ada sabat, tahun itu menjadi tahun kabisat, dan hari-hari dihitung sebagai 'murbei.' {cite:zij-sabi-nallino-byblion p.103}.
+Al-Battani mengubah tanggal Koptik dari tahun Dhu al-Qarnayn: mengurangi 287 tahun penuh, membagi sisanya dengan empat dengan seperempat hari. Ketika sebuah bagian muncul, bukan bulan kabisat, tahun dianggap sebagai lompatan dan hari dihitung dari tutat. {cite:zij-sabi-nallino-byblion p.103}.
 
-## bilangan konstan
-Angka 287, yang tidak ada dalam Sunni Dhu al-Qarnayn dalam aturan ini, dibaca dari teks yang terdistorsi di tempatnya, sehingga dicatat sebagai dibaca dengan hati-hati, dan verifikasi diminta dalam terjemahan Latin. {cite:zij-sabi-nallino-byblion p.103}.
+## Memperbaiki 287
+287 yang tetap ditetapkan dari tahun-tahun Dhu al-Qarnayn dalam aturan ini dibaca dari suku kata yang rusak; dicatat sebagai mudah dibaca, dengan hati-hati, dan harus diverifikasi dalam terjemahan Latin. {cite:zij-sabi-nallino-byblion p.103}.

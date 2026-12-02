@@ -2,8 +2,20 @@
 id: concept/mulazama
 lang: ur
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mulazama.md}
 ---
-## خلاصہ
-مُلازَمہ قرض خواہ کا اپنے قرض دار کے پیچھے لگے رہنا ہے تاکہ وہ حق وصول کر سکے۔ اس کی اجازت پر اتفاق ہے، اور شروط میں اختلاف ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14992} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14993}
+## تعریف
+زبان میں 'مازمہ' 'لزازم' ⁦(لزازم)⁩ سے ماخوذ ہے، جیسا کہ کہا جاتا ہے: 'میں مخالف سے منسلک ہو گیا'، یعنی میں اس سے منسلک ہو گیا۔ تکنیکی اصطلاحات میں، یہ قرض دہندہ کی طرف سے اپنے حق کی تکمیل کے لیے اپنایا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14992}
+
+## متعلقہ اصطلاحات
+زبان میں، 'قید' کا مطلب ہے ممانعت اور ضبط و حمل، اور اصطلاحات میں اس کا مطلب ہے کسی شخص کو روکنا اور اسے آزادانہ طور پر عمل کرنے اور کام کرنے سے روکنا۔ ان کے درمیان تعلق یہ ہے کہ ہر ایک ایک طریقہ کار ہے جو حقوق کی تکمیل کے لیے لیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14992}
+
+## قرض دار کی ذمہ داری پر فیصلہ۔
+تسلسل کے اصول کی جوازیت پر اکثریت میں کوئی اختلاف نہیں ہے، اور وہ اس کی جواز کی شرائط پر اختلاف رکھتے ہیں۔ ابو حنیفہ اور ان کے دو ساتھیوں کے مطابق، قرض دار مقروض کے لیے ذمہ دار ہو سکتا ہے چاہے اس کی دیوالیہ پن ثابت ہو، اور شافعیوں اور حنبلیوں کے مطابق، اگر مقروض کی دیوالیہ پن قاضی کے سامنے ثابت ہو جائے تو کوئی اسے کفالت کرنے کا حق نہیں رکھتا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14993} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14994}
+
+## اس کا طریقہ
+حنفی مکتب کے مطابق، قرض دہندہ مقروض کے ساتھ جہاں بھی جاتا ہے اس کے پیچھے جاتا ہے اور اسے نجی جگہ پر نہیں روکتا کیونکہ یہ حراست صرف قاضی کے ذریعے جائز ہے، اور غلامی دن کے وقت ہوتی ہے، رات کو نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14994}
+
+## دیگر دفعات
+اگر ضامن غیر حاضر ہو اور ضامن اسے لانے سے قاصر ہو تو ضامن کے ساتھ جا سکتا ہے؛ فراڈ کرنے والا تفویض کنندہ کے ساتھ جا سکتا ہے، اور تفویض کنندہ تفویض کنندہ کے ساتھ جا سکتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14994} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}

@@ -2,10 +2,11 @@
 id: person/abd-al-rahman-shaykhizade
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-rahman-shaykhizade.md}
 ---
 ## جائزہ
-عبد الرحمن بن محمد بن سلیمان، جو شیخی زادہ کے نام سے معروف ہیں اور داماد بھی کہلاتے ہیں، ترکی کے شہر گیلی بولو کے رہنے والے حنفی فقیہ اور قاضیِ عسکر تھے۔ مطبوعہ متن ان کی وفات 1078ھ بمطابق 1667ء بتاتا ہے اور سالِ پیدائش نہیں بتاتا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 332}۔
+عبدالرحمن ابن محمد بن سلیمان، جنہیں شیخ زادہ اور الدمد کے نام سے بھی جانا جاتا ہے، ترکی کے گلیپولی ⁦(کلیبولو)⁩ کے حنفی فقیہ تھے اور فوجی ججوں میں سے ایک تھے۔ چھپی ہوئی کتاب میں ان کی وفات 1078 ہجری، 1667 عیسوی میں ذکر ہے، لیکن پیدائش کا سال ذکر نہیں کیا گیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 332}.
 
 ## کتابیں
-زرکلی ان کی کتابوں میں دو جلدوں میں مطبوع «مجمع الانہر فی شرح ملتقی الابحر» کا ذکر کرتے ہیں جس کی تالیف سے وہ ادرنہ شہر میں فارغ ہوئے، اور ماتریدیہ اور اشاعرہ کے درمیان اختلافی مسائل پر مطبوع «نظم الفرائد» کا۔ مدخل مختصر ہے اور اس سے زیادہ کچھ نہیں بتاتا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 332}۔
+الزرقالی نے 'مشرق میں دریاؤں کے جھرمٹ کو ایورٹک سنگم' کہا ہے، جو دو جلدوں میں چھپی ہے، جسے انہوں نے شہر ادیرنے میں مکمل کیا، اور چھپی ہوئی 'نظام الفارید'، جو متوریدی اور اشعریوں کے درمیان فرق کے نکات کے بارے میں ہے۔ اندراج مختصر ہے اور اس سے زیادہ کچھ نہیں کہتا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 332}.

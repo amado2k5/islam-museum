@@ -2,10 +2,11 @@
 id: concept/zij-sabi-doubts-on-the-planets-latitudes-and-the-copy
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-doubts-on-the-planets-latitudes-and-the-copy.md}
 ---
 ## خلاصہ
-البتانی کہتے ہیں کہ زہرہ اور عطارد کے عرض رصد میں بطلیموس کی کتاب کے عرض سے کافی مختلف ہیں، اس لیے وہ کتاب میں ملنے والا طریقہ لیتے ہیں اور اسے رصد کے نتیجے کے قریب اور اس سے موافق کرتے ہیں۔ وہ یہ امکان بھی مانتے ہیں کہ خلل مترجم کی طرف سے ہو یا اس نسخے میں ہو جس سے کتاب ترجمہ ہوئی۔ {cite:zij-sabi-nallino-byblion p.100}۔
+الباطانی کہتے ہیں کہ زہرہ اور مرکری کے عرض بلد بطلیموس کی کتاب سے بہت مختلف ہیں، اس لیے وہ وہاں ملنے والے طریقہ کار کو ایک تخمینہ کے طور پر یا حتیٰ کہ مشاہدے کے مطابق ایڈجسٹ کرتے ہیں۔ وہ تسلیم کرتے ہیں کہ غلطی مترجم یا اس ورژن کی ہو سکتی ہے جس کی کتاب ترجمہ کی گئی ہو۔ {cite:zij-sabi-nallino-byblion p.100}.
 
-## مزید رصد کی ضرورت
-وہ معاملے کو فیصلے کے بجائے کھلا چھوڑتے ہیں، اور کتاب اور رصد کے فرق کو ایسی بات سمجھتے ہیں جسے زیادہ درست رصد ہی طے کرے گا؛ وہ بطلیموس کو غلط ہونے کا حکم نہیں دیتے۔ {cite:zij-sabi-nallino-byblion p.100}۔
+## ایک ایسا موضوع جس کا مزید گہرائی سے جائزہ لیا جائے گا
+وہ سوال کو کھلا چھوڑ دیتے ہیں نہ کہ کوئی فیصلہ نہیں، اور مشاہدے اور کتاب کے درمیان خلا کو ایک ایسی چیز کے طور پر دیکھتے ہیں جسے سب سے درست مشاہدہ حل کرنا ضروری ہے؛ وہ بطلیموس کو غلط قرار نہیں دیتے۔ {cite:zij-sabi-nallino-byblion p.100}.

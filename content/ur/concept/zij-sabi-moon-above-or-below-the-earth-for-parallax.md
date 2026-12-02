@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-above-or-below-the-earth-for-parallax
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moon-above-or-below-the-earth-for-parallax.md}
 ---
 ## خلاصہ
-منظر کا اطلاق کرنے سے پہلے حساب دان یہ طے کرتا ہے کہ چاند زمین کے اوپر ہے یا نیچے: اگر چاند کا درجہ غروب کرنے والے درجے اور طلوع کرنے والے درجے کے درمیان ہو اور وسط السماء کی جانب ہو تو وہ اوپر ہے، ورنہ نیچے۔ {cite:zij-sabi-nallino-byblion p.125}۔
+اس منظر کو لاگو کرنے سے پہلے، حساب کتاب یہ طے کرتا ہے کہ چاند زمین کے اوپر ہے یا نیچے: اگر چاند کا درجہ غروب آفتاب کے درجے اور عروج کے درجے کے درمیان ہو اور آسمان کے وسط کے کنارے پر ہو، تو وہ زمین کے اوپر ہے؛ اگر نہیں، تو یہ زمین کے نیچے ہے۔ {cite:zij-sabi-nallino-byblion p.125}.
 
-## برج کے لیے جدول
-جب معلوم ہو جائے کہ چاند زمین کے اوپر ہے تو اس کے درجے کا وسط السماء سے فاصلے کے گھنٹے اقلیم کے جدول میں داخل کیے جاتے ہیں، اور افق سے اس برج کے جدول کی گھنٹوں والی قطار میں تلاش کیے جاتے ہیں جس میں چاند ہے، پھر اگلے برج کا جدول لیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.125}۔
+## سائن ٹیبل
+جب معلوم ہو جائے کہ چاند زمین کے اوپر ہے، تو اس کے درجہ اور آسمان کے وسط کے درمیان فاصلے کے گھنٹے موسمی چارٹ میں درج کیے جاتے ہیں، اور افق سے چاند پر مشتمل برج کی جدول کے لیے گھنٹے کی لائن میں تلاش کیے جاتے ہیں؛ پھر اگلا زودیاک چارٹ استعمال کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.125}.

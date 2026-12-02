@@ -2,10 +2,11 @@
 id: event/fall-of-barcelona-185
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/fall-of-barcelona-185.md}
 ---
-## خلاصہ
-مقری روایت کرتے ہیں کہ حکم بن ہشام اور ان کے چچاؤں کے درمیان فتنے کے دوران فرنگیوں نے برشلونہ کا رخ کیا اور 185ھ میں اس پر قبضہ کر لیا۔ {cite:nafh-tib-maqqari p. 375}
+## جائزہ
+المقری ذکر کرتا ہے کہ الحکم ابن ہشام اور اس کے چچاؤں کے درمیان بدامنی کے دوران، فرانکوں نے بارسلونا کو نشانہ بنایا اور 185 ہجری میں اسے فتح کر لیا۔ {cite:nafh-tib-maqqari p. 375}
 
-## واقعہ
-مسلمانوں کے لشکر کچھ پیچھے رہ گئے۔ حکم نے لشکر حاجب عبد الکریم بن مغیث کے ساتھ جلالقہ کے علاقے کی طرف بھیجا، جنہوں نے وہاں سخت حملے کیے۔ دشمن تنگ گھاٹیوں کی طرف ان سے آگے نکل گیا، تو وہ ترتیب کے ساتھ واپس آئے، ان پر فتح پائی اور فتح کے ساتھ لوٹے۔ {cite:nafh-tib-maqqari p. 375}
+## کہانی
+اسلامی فوجیں اس علاقے میں دیر سے پہنچیں۔ الحکیم نے ان فوجوں کو، جن کی قیادت خادم عبد الکریم ابن مغث کر رہے تھے، گالک سرزمین بھیجا، جہاں انہوں نے دشمن کو بھاری نقصان پہنچایا۔ اس کے باوجود، دشمن نے اپنے سامنے تنگ راستوں میں پوزیشن حاصل کر لی، لیکن الحکیم نے اپنی فوجوں کو دوبارہ منظم کیا، فتح حاصل کی اور دشمن کو پیچھے دھکیل دیا۔ {cite:nafh-tib-maqqari p. 375}

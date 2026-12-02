@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b51, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/137-138" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b51, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/137-138" }
 ---
 ## Summary
 Abu Abd Allah al-Barani was one of the well-known worshippers. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 489 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on pages 137 and 138. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}

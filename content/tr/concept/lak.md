@@ -2,18 +2,18 @@
 id: concept/lak
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/lak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/lak.md}
 ---
 
 ## Doğa ve Seçim
-Bazıları, Paul şöyle dedi: Bu, mir benzeri ve hoş kokulu bir otun sakızıdır ve dikkatli kullanılmalıdır. Diğerleri yanlışlıkla elektrik olduğunu söyledi. Bazıları bunun dantel olduğunu söyledi, ancak dantelin elektrik gücünde birçok özelliği var. Kenarda, Hint bitkisinin {cite:canon-ibn-sina-print-v1 p.539} sakızıdır.
+Bazıları, özellikle Paulus, bunun tatlı bir kokusu olan mür benzeri bitkisel bir sakız olduğunu ve dikkatli kullanılması gerektiğini söyledi. Diğerleri ise yanlış tarif edip elektrolitik (elektrolitik) olduğunu söyledi; bazıları ise vernik olduğunu ancak birçok kalitede kehribar gücüne sahip olduğunu belirtti. Editörün notu, bunun Hint bitki sakızı olduğunu belirtiyor {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Süslemeler
-Aşırı yoğunlukta bir fars {cite:canon-ibn-sina-print-v1 p.539}.
+Güçlü zayıflama {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Göğüs ve solunum organları
-Kalp çarpıntısına yardımcı olur {cite:canon-ibn-sina-print-v1 p.539}.
+Nabzı hissetmeye yardımcı olur {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Gıda organları
-Karaciğere fayda sağlar ve güçlendirir, sarılık, asit, karaciğer ağrıları ve karaciğer tıkanıklığı {cite:canon-ibn-sina-print-v1 p.539} için faydalıdır.
+Karaciğeri destekler ve güçlendirir, sarılık, kanama, karaciğer ağrısı ve karaciğer tıkanıklıklarına yardımcı olur. {cite:canon-ibn-sina-print-v1 p.539}.

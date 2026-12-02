@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-moons-true-place-from-mean-and-anomaly
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-moons-true-place-from-mean-and-anomaly.md}
 ---
 ## موجز
-لمعرفة موضع القمر الحقيقي من فلك البروج في أي وقت، يُستخرج وسط الشمس ووسط القمر وخاصته لليوم والساعة المطلوبة، ثم يُنقص وسط الشمس من وسط القمر فيكون الباقي بُعد القمر الأوسط، ويُعمل بالجداول حتى يُحصل التعديل. {cite:zij-sabi-nallino-byblion p.111}.
+لإيجاد الموقع الحقيقي للقمر على الأبراج في أي وقت، نأخذ الشمس المتوسطة، والقمر المتوسط، والشذوذ للقمر لليوم والساعة المطلوبة. يتم طرح متوسط الشمس من متوسط القمر، والباقي هو متوسط استطالة القمر، ثم تعطي الجداول المعادلة. {cite:zij-sabi-nallino-byblion p.111}.
 
-## إدخال الخاصة والبعد
-تُدخَل الخاصة في سطرَي العدد من جداول تعديل القمر، ويُؤخذ مقابلها في الجدول الثالث، والدقائق المقابلة في الجدول الرابع، ثم يُحمل كل واحد منهما على حدته، فيكون ما يحصل في الجدول الثالث تعديل الخاصة. {cite:zij-sabi-nallino-byblion p.112}.
+## الدخول في الشذوذ والامتداد
+يتم إدخال الشذوذ في صفي أرقام جداول معادلات القمر؛ يؤخذ نظيره في الجدول الثالث والدقائق المطابقة في الرابع، كل منهما يحمل بشكل منفصل. ما يعطيه الجدول الثالث هو معادلة الشذوذ. {cite:zij-sabi-nallino-byblion p.112}.

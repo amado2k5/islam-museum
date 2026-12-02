@@ -2,10 +2,11 @@
 id: event/sanjar-qara-khitai-defeat-536
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/sanjar-qara-khitai-defeat-536.md}
 ---
 ## خلاصہ
-سنہ 536 ہجری میں سلطان سنجر اور ماوراء النہر کے کافر ترکوں کے درمیان ایک بڑا معرکہ ہوا۔ {cite:shadharat-dhahab p. 591}.
+536 ہجری میں، سلطان سنجر اور غیر مسلم ترکوں کے درمیان دریائے آکسس کے پیچھے ایک عظیم جنگ ہوئی {cite:shadharat-dhahab p. 591}.
 
 ## شکست اور اس کے نتائج
-اس معرکے میں مسلمانوں کو نقصان پہنچا، اور سنجر چند ہی ساتھیوں کے ساتھ بچ نکلا، یہاں تک کہ وہ صرف چھ آدمیوں کے ساتھ بلخ پہنچا۔ اس کی بیوی اور بیٹی قید ہو گئیں، اور اس کے لشکر میں سے ایک لاکھ یا اس سے زیادہ آدمی مارے گئے۔ ترکوں کی تعداد تین لاکھ گھڑ سواروں کی تھی، جن کی قیادت کوخان قراختائی کر رہا تھا، جو اپنی سلطنت کی وسعت کے باوجود ایسا عادل تھا کہ اس نے اپنی سلطنت میں کسی کو جاگیر نہیں دی۔ {cite:shadharat-dhahab p. 591, 594}.
+مسلمانوں کو شکست ہوئی، اور سنجر اتنے چھوٹے گروہ کے ساتھ فرار ہو گیا کہ وہ صرف چھ آدمیوں کے ساتھ بلخ پہنچ گیا۔ اس کی بیوی اور بیٹی گرفتار ہو گئیں، اور اس کی فوج کے 100,000 سے زائد فوجی مارے گئے۔ ترک، جن کی تعداد 300,000 گھڑ سواروں پر مشتمل تھی، کی قیادت کوہان، خیتائی کے براعظم نے کی، جو اپنی ریاست کی عظمت کے باوجود منصف تھا اور اپنی سلطنت میں کسی کو کوئی عمل نہیں دیتا تھا {cite:shadharat-dhahab p. 591, 594}.

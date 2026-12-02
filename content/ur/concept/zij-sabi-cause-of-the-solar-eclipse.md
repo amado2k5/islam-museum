@@ -2,10 +2,11 @@
 id: concept/zij-sabi-cause-of-the-solar-eclipse
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-cause-of-the-solar-eclipse.md}
 ---
 ## خلاصہ
-شمسی کسوف اس وقت ہوتا ہے جب اجتماع کے وقت چاند آنکھ اور سورج کے درمیان آ جائے۔ اس کا مرکز بروجی پٹی پر ہوتا ہے اور وہ سورج سے زمین کے زیادہ قریب ہے، تو قریب کی چھوٹی جسامت دور کی بڑی جسامت کو ڈھانپ لیتی ہے۔ {cite:zij-sabi-nallino-byblion p.84}۔
+سورج گرہن اس وقت ہوتا ہے جب چاند، چاند کے ساتھ مل کر، آنکھ اور سورج کے درمیان واقع ہوتا ہے۔ اس کا مرکز زودیاک بیلٹ پر ہوتا ہے اور یہ زمین کے قریب ہوتا ہے بنسبت سورج کے، اس لیے قریب موجود چھوٹا جسم دور کے بڑے جسم کو چھپا دیتا ہے۔ {cite:zij-sabi-nallino-byblion p.84}.
 
-## جزوی اور کلی کسوف
-وہ کہتے ہیں کہ اگر چاند عرض میں سورج کے راستے سے ہٹ جائے تو وہ سورج اور آنکھ کے درمیان نصف دائرے سے کم کے فاصلے پر ہوتا ہے، اس لیے سورج کا صرف کچھ حصہ ڈھکتا ہے؛ جتنا اس کا مرکز سورج کے راستے کے قریب ہو، کسوف اتنا بڑا ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.83}۔
+## جزوی اور مکمل گرہن
+وہ کہتے ہیں کہ اگر چاند عرض بلد پر سورج کے راستے سے ہٹ جائے، تو یہ سورج اور آنکھ کے درمیان آدھے دائرے سے بھی کم فاصلے پر ہوتا ہے؛ سورج کا صرف ایک حصہ چھپا ہوتا ہے؛ اور جتنا اس کا مرکز سورج کے راستے کے قریب ہو، اتنا ہی زیادہ گرہن ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.83}.

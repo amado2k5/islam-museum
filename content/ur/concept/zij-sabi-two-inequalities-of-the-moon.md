@@ -2,10 +2,11 @@
 id: concept/zij-sabi-two-inequalities-of-the-moon
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-two-inequalities-of-the-moon.md}
 ---
 ## خلاصہ
-البتانی کے مطابق چاند کی حرکت میں دو اختلافات ہیں: پہلا صرف اجتماع اور مقابلے کے وقت ظاہر ہوتا ہے، اور دوسرا سورج سے چاند کے فاصلے سے پیدا ہوتا ہے۔ حساب میں دونوں مل کر ایک ہی اثر بن جاتے ہیں۔ {cite:zij-sabi-nallino-byblion p.76}۔
+البطانی کا کہنا ہے کہ چاند کی حرکت میں دو انویرینٹس شامل ہیں۔ پہلا صرف اس وقت ظاہر ہوتا ہے جب سورج کے ساتھ جوڑا اور مخالف ہو؛ دوسرا چاند کے سورج سے فاصلے کی وجہ سے آتا ہے۔ یہ دونوں حساب میں ایک ہی اثر میں ملتے ہیں۔ {cite:zij-sabi-nallino-byblion p.76}.
 
-## دو اختلافات کی علیحدگی
-وہ اس واحد اختلاف کو الگ کرتے ہیں جو صرف اجتماع اور مقابلے میں ظاہر ہوتا ہے اور چاند کے فلکِ تدویر پر مقام سے جڑا ہے، اور دوسرے اختلاف کو جو سورج سے فاصلے کے ساتھ بدلتا ہے اور فلکِ خارج المرکز سے آتا ہے۔ {cite:zij-sabi-nallino-byblion p.76}۔
+## چیپٹر پیر
+یہ منفرد عدم مساوات کو الگ کرتا ہے، جو صرف کنورجنس اور تضادات میں ظاہر ہوتا ہے اور چاند کی ایپیسکرڈ سائیکل پر پوزیشن سے متعلق ہے، اور دوسرے عدم مساوات کو الگ کرتا ہے، جو چاند اور سورج کے فاصلے کو ٹریک کرتا ہے اور بیضوی کرہ سے آتا ہے۔ {cite:zij-sabi-nallino-byblion p.76}.

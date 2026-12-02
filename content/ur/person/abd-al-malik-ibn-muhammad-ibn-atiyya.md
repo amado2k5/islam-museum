@@ -2,13 +2,15 @@
 id: person/abd-al-malik-ibn-muhammad-ibn-atiyya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-malik-ibn-muhammad-ibn-atiyya.md}
 ---
-## موجز
-عبد الملک بن محمد بن عطیہ السعدی ایک سپہ سالار تھے، جنہیں مروان بن محمد نے 130ھ میں ایک لشکر کے ساتھ روانہ کیا۔ {cite:muruj-al-dhahab p.229}
+
+## جائزہ
+عبدالملک ابن محمد بن عطیہ السعدی، ایک کمانڈر جس نے مروان ابن محمد کو 130 ہجری میں فوج فراہم کی۔ {cite:muruj-al-dhahab p.229}
 
 ## ان کی مہم
-مسعودی بیان کرتے ہیں کہ انہوں نے وادی القریٰ میں بلخ بن عقبہ کو قتل کیا، پھر ابو حمزہ کو جا پکڑا اور انہیں اور ان کے بیشتر ساتھیوں کو قتل کیا، پھر جرش میں عبد اللہ بن یحییٰ کندی سے مڈبھیڑ ہوئی، جس میں انہوں نے ان کو اور ان کے بیشتر ساتھیوں کو قتل کیا، اور پھر صنعاء میں اترے۔ {cite:muruj-al-dhahab p.229}
+المسعودی روایت کرتے ہیں کہ انہوں نے وادی القری میں بلخ ابن عقبہ کو قتل کیا، پھر ابو حمزہ کا پیچھا کیا اور اسے اور اس کے زیادہ تر ساتھیوں کو قتل کیا، پھر جرش میں عبداللہ ابن یحییٰ الکندی سے ملا اور اسے اور اس کے زیادہ تر ساتھیوں کو قتل کیا، اور آخر کار صنعاء میں کیمپ کیا۔ {cite:muruj-al-dhahab p.229}
 
-## محققین کے لیے نوٹ
-- ان کی ولادت اور وفات کے بارے میں کوئی معلومات نہیں ہیں؛ اضافی ماخذ درکار ہے۔
+## محققین کے لیے نوٹس
+- ڈیٹا میں ان کی پیدائش یا موت کی معلومات شامل نہیں ہیں۔ ایک اضافی ماخذ کی ضرورت ہے۔

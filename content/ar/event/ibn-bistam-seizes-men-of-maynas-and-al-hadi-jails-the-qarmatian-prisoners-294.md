@@ -1,12 +1,13 @@
 ---
 id: event/ibn-bistam-seizes-men-of-maynas-and-al-hadi-jails-the-qarmatian-prisoners-294
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ibn-bistam-seizes-men-of-maynas-and-al-hadi-jails-the-qarmatian-prisoners-294.md}
 ---
 
-## موجز
-أُخذ ابن غبراء، أحد كبار القرامطة من أهل الهجر، ثم أخذ ابن بسطام نفراً من أهل ميناس من قرابته ومواليه وأوصلهم إلى الهادي فأمر بحبسهم.
+## نظرة عامة
+كان من بين المعتقلين زعيم قرماني بارز من الهجر، ابن غبرا. قبض ابن بستم على رجال ميناس وأقاربه وزبائنه، وأحضرهم إلى الهادي، الذي أمر بسجنهم.
 
 ## تفصيل
-يذكر الكتاب أن ابن غبراء من آل عاشد من كبار القرامطة ودعاتهم كان من أهل قرية الهجر. وأخذ ابن بسطام بعد ذلك نفراً من أهل قرية ميناس من بني عمه ومواليه، وصار بهم إلى الهادي، فأمر بهم فصُيّروا في الحبس. وفي الخبر أن الهادي عزم بعد ذلك على الخروج إلى صعدة، وأمر بقبض الجباية وبتعيين من يقوم بشؤون نجران.
+يقول الكتاب إن ابن غبرا، من عشيرة أشد، كان قرمطي كبير ومبشر من قرية الحجر الكبير. ثم أسر ابن بستام بعض رجال قرية ميناس، من أقاربه وزبائنه، وأحضرهم إلى الهادي، ووضعوا في السجن. ثم ينتقل المشهد إلى قرار الهادي بالذهاب إلى سعدا وأوامره بالضريبة ولمن بقوا مسؤولين عن نجران.

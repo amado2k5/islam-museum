@@ -1,12 +1,14 @@
 ---
 id: event/georgian-take-qars-604
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/georgian-take-qars-604.md}
 ---
-## موجز
-يذكر ابن الأثير في «الكامل» أن الكرج ملكوا سنة 604هـ حصن قرس من أعمال خلاط، بعد أن حاصروه مدة طويلة وضيقوا على من فيه وأخذوا دخل الولاية سنين. {cite:kamil-ibn-al-athir p.331}
+## نظرة عامة
+يذكر ابن الأثير في "الكميل" أنه في عام 604 ه استولى الجورجيون على حصن قارص، من مناطق الخلات، بعد حصارهم لفترة طويلة، وتضييق حياة من بداخله، واستولوا على إيرادات المحافظة لسنوات. {cite:kamil-ibn-al-athir p.331}
 
-لم ينجد أحد ممن نزل خلاط أهل الحصن. فلما طال الأمر على واليها صالح الكرج على تسليم القلعة مقابل مال كثير وإقطاع. {cite:kamil-ibn-al-athir p.331}
+## الاستسلام
+لم ينقذ أي من الذين نزلوا إلى خلات سكان القلعة. وعندما استمر الأمر بالنسبة للحاكم، عقد السلام مع الجورجيين بتسليم القلعة مقابل الكثير من المال والعقار. {cite:kamil-ibn-al-athir p.331}
 
-ويعلّق ابن الأثير بأنها صارت دار شرك بعد أن كانت دار توحيد. وهذا تعليقه هو. ثم يذكر موت ملكة الكرج واختلافهم، فكُفي شرهم إلى آخر السنة. {cite:kamil-ibn-al-athir p.331}
+يعلق ابن الأثير على أنه أصبح بيت تعدد الآلهة بعد أن كان بيتا للتوحيد. هذا تعليقه الخاص. ثم يذكر وفاة الملكة الجورجية وخلافهم، حتى تم إبعاد شرهم حتى نهاية العام. {cite:kamil-ibn-al-athir p.331}

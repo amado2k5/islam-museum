@@ -2,17 +2,18 @@
 id: concept/nura
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/nura.md}
 ---
 
 ## ماہیت اور انتخاب
-یہ پتھر اور ٹھیکری جیسے اجسام کی راکھ ہے {cite:canon-ibn-sina-print-v1 p.580}۔
+یہی وہ چیز ہے جو پتھریلے اور سیرامک اشیاء سے راکھ میں تبدیل ہو جاتی ہے {cite:canon-ibn-sina-print-v1 p.580}.
 
 ## مزاج
-جسے پانی نہ لگا ہو اور جسے ابھی پانی لگا ہو دونوں جلاتے ہیں؛ بجھایا ہوا چونا کچھ مدت رکھا رہے تو پھر جلاتا نہیں صرف گرم کرتا ہے، اور دھویا ہوا معتدل خشک ہے {cite:canon-ibn-sina-print-v1 p.580}۔
+چپٹا چونا جس تک پانی ابھی نہیں پہنچا، اور دوسرا جو ابھی پانی تک پہنچا ہے، دونوں جلتے ہیں؛ اگر فلیٹ چونا کچھ دیر رہ جائے تو وہ نہیں جلتا بلکہ صرف گرم ہو جاتا ہے، جبکہ دھلے ہوئے چونا معتدل اور خشک ہوتے ہیں {cite:canon-ibn-sina-print-v1 p.580}.
 
-## افعال اور خواص
-خون بہنا روکتا ہے؛ دھویا ہوا بغیر جلن کے خشک کرتا ہے، اور چونا روغنوں کے ساتھ ابالا جائے تو پکانے والا ہو جاتا ہے {cite:canon-ibn-sina-print-v1 p.580}۔
+## افعال اور خصوصیات
+یہ خون کا بہاؤ بند کر دیتا ہے؛ دھوئی ہوئی قسم بغیر چبھنے کے خشک ہو جاتی ہے، اور ابلا ہوا لیموں مرہم کے ساتھ پکایا جاتا ہے {cite:canon-ibn-sina-print-v1 p.580}.
 
-## زخم اور قرحے
-زائد گوشت کھاتا ہے؛ دھویا ہوا بھرتا اور آگ کے جلنے میں بہت مفید ہے {cite:canon-ibn-sina-print-v1 p.580}۔
+## زخم اور زخم
+زیادہ گوشت کھاتا ہے؛ دھویا ہوا گوشت شفا دیتا ہے اور آگ کو جلانے میں بہت مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.580}.

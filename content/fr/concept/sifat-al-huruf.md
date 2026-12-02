@@ -1,12 +1,16 @@
 ---
 id: concept/sifat-al-huruf
 lang: fr
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/concept/sifat-al-huruf.md}
 ---
 
-La sifa d'une lettre est la manière dont son son se produit à l'émission; c'est elle qui distingue les lettres partageant un makhraj ou s'en approchant — « quand deux lettres s'accordent en sifat et en makhraj, ce sont les jumelles », dit la Jazariyya {cite:ar-wikisource}.
+## Définition
+Le sifa d'une lettre est la manière dont son son se propage lorsqu'elle est prononcée ; c'est ce qui distingue les lettres qui partagent un makhraj ou s'en approchent — « lorsque deux lettres concordent en sifat et makhraj, elles forment la même paire », comme le dit le Jazariyya {cite:ar-wikisource}.
 
-La Jazariyya énumère les qualités par opposés {cite:ar-wikisource}: le jahr contre le hams, dont les lettres sont «فحثه شخص سكت»; la shidda contre la rakhawa avec une voie moyenne — les lettres de shidda «لفظ أجد قت بكت» et celles du milieu «لن عمر»; l'isti'la contre l'istifal, ses sept lettres «خص ضغط قظ»; et l'itbaq contre l'infitah — sad, dad, ta et za, que le même matn appelle les plus fortes à rendre lourdes.
+## Les qualités jumelées
+Le Jazariyya énumère les qualités selon leurs contraires {cite:ar-wikisource}: jahr (voix dure) contre les jambons (chuchoté), les lettres du jambon rassemblées en « فحثه شخص سكت » ; shidda contre rakhawa avec un chemin intermédiaire entre eux — les lettres shidda « لفظ أجد قت بكت » et les lettres du milieu « لن عمر » ; isti'la (élévation de la langue) contre istifal, les sept lettres isti'la « خص ضغط قظ » ; et itbaq (la langue pressée contre le palais) contre infitah — les sad, dad, ta et za, que le même matn appelle les lettres les plus fortes à devenir lourdes {cite:ar-wikisource}.
 
-Parmi les qualités, certaines n'ont pas d'opposé {cite:ar-wikisource}: le safir du sad, zay et sin; la qalqala de «قطب جد»; le lin du waw et du ya aphones précédés d'une voyelle ouverte; l'inhiraf du lam et du ra; le takrir du ra; le tafashshi du shin; et l'istitala du dad.
+## Les qualités sans opposés
+Parmi ces qualités figurent celles sans opposé {cite:ar-wikisource}: le safir (sifflet) du sad, du zay et du péché ; le qalqala (écho) du « قطب جد » ; la lin (douceur) du waw et de la ya immobiles précédés d'une voyelle ouverte ; l'inhiraf du lam et du ra ; le takrir du ra ; le tafashshi du tibia ; et l'istitala du père.

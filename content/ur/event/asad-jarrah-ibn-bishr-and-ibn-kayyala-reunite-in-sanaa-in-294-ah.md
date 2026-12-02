@@ -1,12 +1,13 @@
 ---
-id: "event/asad-jarrah-ibn-bishr-and-ibn-kayyala-reunite-in-sanaa-in-294-ah"
+id: event/asad-jarrah-ibn-bishr-and-ibn-kayyala-reunite-in-sanaa-in-294-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/asad-jarrah-ibn-bishr-and-ibn-kayyala-reunite-in-sanaa-in-294-ah.md}
 ---
 
-## خلاصہ
-کوفی قرمطی جراح بن بشر کو شبام سے نکال دیتا ہے۔ جراح اور ابن کیالہ اسعد بن ابی یعفر کو لکھتے ہیں، وہ آتے ہیں، اور تینوں صنعاء میں احمد بن یوسف الحداقی کو قاضی برقرار رکھتے ہیں۔
+## جائزہ
+الکوفی جراح ابن بشر کو شیبان سے نکال دیتا ہے۔ جراح اور ابن کیالی اسد ابن ابی یفور کو خط لکھتے ہیں، جو آیا تھا، اور تینوں احمد ابن یوسف الحقی کو صنعا میں جج رکھتے ہیں۔
 
 ## تفصیل
-کتاب کے مطابق کوفی قرمطی نے جراح بن بشر کو شبام سے نکال دیا اور جراح صنعاء بھاگ گیا۔ جراح اور ابن کیالہ نے اسعد بن ابی یعفر کو آگے بڑھنے کو لکھا، وہ آئے، اور تینوں صنعاء میں اکٹھے رہے اور احمد بن یوسف الحداقی کو قاضی رکھا۔ مطبوعہ نسخے کے حاشیے کے مطابق جراح اور ابن کیالہ بنی یعفر کے موالی تھے۔
+کتاب میں ذکر ہے کہ کوفی قرمتیان نے جراح ابن بشر کو شیبان سے نکال دیا اور جراح صنعاء فرار ہو گیا۔ جراح اور ابن کیالی نے اسعد ابن ابی یفوری کو آگے بڑھنے کے لیے خط لکھا، جو اس نے کیا۔ تینوں صنعا میں اکٹھے رہے اور احمد بن یوسف الحققی کو جج کے طور پر رکھا۔ چھپی ہوئی اشاعت میں ایک ضمنی نوٹ میں لکھا ہے کہ جراح اور ابن کیالی بنی یفور کے نمائندے تھے اور کیالی کا نام الحسن تھا۔

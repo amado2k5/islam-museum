@@ -2,14 +2,15 @@
 id: event/walid-welfare-decrees
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/walid-welfare-decrees.md}
 ---
-## خلاصہ
-سیوطی بیان کرتے ہیں کہ [[person/al-walid-ibn-abd-al-malik|ولید بن عبدالملک]] کے زمانے میں جہاد جاری رہا اور ان کی خلافت میں بڑی فتوحات ہوئیں۔ وہ انہیں ایک ظالم و جابر حکمران کہتے ہیں، یہ سیوطی کا حکم ہے، میوزیم کا نہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.367}
+## جائزہ
+السیوٹی کہتا ہے کہ [[person/al-walid-ibn-abd-al-malik|الولید بن عبد الملک]] اس نے اپنے دور میں مقدس جنگ کی حمایت کی اور اپنی خلافت کے دوران عظیم فتوحات حاصل کیں۔ وہ اسے ایک ظالم ظالم قرار دیتا ہے؛ یہ سویوٹی کی حکمرانی ہے، میوزیم کی حکمرانی نہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.367}
 
-## کمزوروں کے لیے مقرر کردہ انتظامات
-- وہ یتیموں کا ختنہ کراتے اور ان کے لیے معلم مقرر کرتے تھے۔
-- معذوروں کے لیے خادم، اور نابینا لوگوں کے لیے رہنما مقرر کیے۔
-- فقہاء، فقراء اور کمزوروں کو وظائف دیے، اور ان پر لوگوں سے سوال حرام کیا، اور ان کے لیے اتنا مقرر کیا جو ان کی کفالت کرے۔ {cite:tarikh-khulafa-minhaj-1434 p.367}
+## اس نے کمزوروں پر کیا مسلط کیا ہے
+- انہوں نے یتیموں کا ختنہ کیا اور ان کے لیے اساتذہ مقرر کیے۔
+- معذور افراد کے لیے مقرر کردہ ساتھی اور نابینا افراد کے لیے رہنما۔
+- انہوں نے فقہ، غریبوں اور کمزوروں کو الاٹمنٹ دی، لوگوں سے بھیک مانگنے سے روکا، اور ان پر کافی مسلط کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.367}
 
-ان کی خلافت کا دور 86 تا 96 ہجری ہے، اور عیسوی تبدیلی اخذ شدہ ہے۔
+ان کی خلافت ⁦(86–96 ہجری)⁩ کے دوران تاریخ اور مذہبی تبدیلی کی بنیاد رکھی گئی۔

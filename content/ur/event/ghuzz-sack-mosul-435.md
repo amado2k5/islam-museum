@@ -2,10 +2,11 @@
 id: event/ghuzz-sack-mosul-435
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ghuzz-sack-mosul-435.md}
 ---
 ## خلاصہ
-سنہ ۴۳۵ ہجری میں غز [[place/mosul|موصل]] میں داخل ہوئے۔ انہوں نے اس کے امیر [[person/qarwash-ibn-al-muqallad|قرواش بن المقلد]] کے اہلِ حرم کو پکڑ لیا، شہر میں فساد برپا کیا، اور ان کی رہائش گاہ سے دو لاکھ دینار سے زیادہ مال لوٹ لیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.459,489}
+435 میں، ہنس نے داخل ہوا [[place/mosul|موصل]]. انہوں نے ایک خاندان پر قبضہ کر لیا [[person/qarwash-ibn-al-muqallad|قروش بن المقلاد]]، اس کے شہزادے نے وہاں نقصان پہنچایا اور اپنے گھر سے دو لاکھ دینار سے زیادہ لوٹ لیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.459,489}
 
-## انجام
-ابو جعفر سمنانی کے سوتیلے بیٹے ابوالبرکات خلیفہ کے پاس ان کے خلاف مدد طلب کرنے پہنچے، اور شریف ابوالحسن بن جعفر نسابہ بھاگ کر آئے۔ قرواش اور [[person/dubays|دبیس بن علی بن مزید]] نے مل کر غز پر حملہ کرنے کا فیصلہ کیا اور ان میں سے بڑی تعداد کو قتل کیا۔ بغداد میں ملک ابو کالیجار کے نام کا جمعے کا خطبہ پڑھا گیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.459}
+## حادثے کے بعد
+ابو جعفر السنانی کے داماد ابو البرکات نے خلیفہ کے پاس ان کے خلاف حمایت حاصل کی، اور معزز ابو الحسن ابن جعفر النسابہ فرار ہو گئے۔ القروش اور [[person/dubays|دوبس بن علی بن میزید]] انہوں نے ہنس کو مارنے میں بھی حصہ لیا اور بڑی تعداد میں ہنس کو مار ڈالا۔ بغداد میں، جمعہ کا خطبہ بادشاہ ابو کلیجار کو دیا گیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.459}

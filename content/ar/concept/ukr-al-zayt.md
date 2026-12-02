@@ -1,23 +1,25 @@
 ---
 id: concept/ukr-al-zayt
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ukr-al-zayt.md}
 ---
 
 ## الماهية
-عكر الزيت إذا طبخ في إناء من نحاس قبرسي إلى أن يثخن ويصير مثل العسل كان صالحا لما يصلح له الحضض ويفضل على الحضض {cite:canon-ibn-sina-print-v1 p.623}
+وعندما تطهى رؤوس الزيت في وعاء من النحاس القبرياني حتى تصبح سميكة وتصبح كالعسل، تكون مناسبة لما يصلح له حدود وتتفوق على الحدود {cite:canon-ibn-sina-print-v1 p.623}
 
 ## أعضاء الرأس
-إذا طبخ بماء الحصرم إلى أن يثخن ولطخت به الأسنان المتأكلة قلعها {cite:canon-ibn-sina-print-v1 p.623}
+يطهى مع الفيرجوس حتى يصبح كثيفا ويدهش على الأسنان المتحللة، ثم يزيلها {cite:canon-ibn-sina-print-v1 p.623}
 
 ## أعضاء العين
-قد يقع في أخلاط الأدوية للعين {cite:canon-ibn-sina-print-v1 p.624}
+أحيانا تدخل إلى خلطات الأدوية للعين {cite:canon-ibn-sina-print-v1 p.624}
 
 ## أعضاء النفض
-إذا عتق كان أجود له وتهيأ منه حقنة نافعة للمعدة {cite:canon-ibn-sina-print-v1 p.624}
+عند تعتيق يصبح أفضل، ويتم إعداد حقنة شرجية مفيدة للمعدة {cite:canon-ibn-sina-print-v1 p.624}
 
 ## آلات المفاصل
-وما كان منه حديثا لم يطبخ فإنه إذا سحق وصب على المنقرسين والذين بهم وجع المفاصل نفعهم {cite:canon-ibn-sina-print-v1 p.624}
+الطازج الذي لم يطهى بعد، إذا سكب وضغطه على المصابين بالنقرس والذين يعانون من آلام في المفاصل، يفيدهم {cite:canon-ibn-sina-print-v1 p.624}
 
 ## الرحم والطمث والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أن الحقنة المتخذة من عكر الزيت المعتق نافعة لقروح الرحم {cite:canon-ibn-sina-print-v1 p.624}
+يذكر الكتاب الحقنة الشرجية التي تصنع من الرغوص المسنة بأنها مفيدة لتقرحات الرحم {cite:canon-ibn-sina-print-v1 p.624}

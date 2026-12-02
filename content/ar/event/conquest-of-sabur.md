@@ -1,10 +1,12 @@
 ---
 id: event/conquest-of-sabur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-sabur.md}
 ---
-## موجز
-يروي البلاذري أن [[person/uthman-ibn-abi-al-as|عثمان بن أبي العاص]] أتى سابور سنة ٢٣، ويقال سنة ٢٤، فوجد أهلها هائبين للمسلمين. رأى أخو شهرك في منامه رجلاً من العرب يسلبه قميصه، فطلب الأمان والصلح. صالحه عثمان على ألا يقتل أحداً ولا يسبيه، وأن تكون له ذمة ويعجّل مالاً. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلذوري أن [[person/uthman-ibn-abi-al-as|عثمان بن أبي العاص]] جاء إلى صبور في عام 23 ه، ويقال أيضا في 24 ه، ووجد شعبها مندهشين من المسلمين. رأى أخ شهرك في حلم رجلا من العرب يخلع قميصه، فطلب السير الآمن والسلام. صلح العثمان معه بشرط ألا يقتل أو يأسر أحد، وأن يكون له ذمة، وأن يدفع المال مقدما. {cite:futuh-buldan-maarif-1407}
 
-ثم نقض أهل سابور العهد، ففتحها [[person/abu-musa-al-ashari|أبو موسى]] عنوة سنة ٢٦، وعثمان بن أبي العاص على مقدمته. المدينة هي [[place/sabur|سابور]]. {cite:futuh-buldan-maarif-1407}
+## الاختراق والفتح
+ثم كسر شعب سابور العهد، و [[person/abu-musa-al-ashari|أبو موسى]] استولى عليها بالقوة في عام 26 ه، وكان عثمان بن أبي العاص في طليعه. المدينة هي [[place/sabur|سابور]]. {cite:futuh-buldan-maarif-1407}

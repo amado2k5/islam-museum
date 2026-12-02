@@ -1,13 +1,14 @@
 ---
 id: event/harun-ransoms-and-conquests
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/harun-ransoms-and-conquests.md}
 ---
-## موجز
-يذكر السيوطي أن [[person/harun-al-rashid|الرشيد]] فادى الروم سنة 189 حتى لم يبق في ممالكهم أسير مسلم. {cite:tarikh-khulafa-minhaj-1434 p.463}
+## نظرة عامة
+ذكر السيوتي أن [[person/harun-al-rashid|الرشيد]] فدى الرومان في عام 189 ه، حتى لم يبق أي أسير مسلم في أراضيهم. {cite:tarikh-khulafa-minhaj-1434 p.463}
 
-## فتوحات سنة 190
-في سنة 190 فتح هرقلة وبث جيوشه في أرض الروم. فافتتح شراحيل بن معن بن زائدة حصن الصقالبة، وافتتح يزيد بن مخلد ملقونية. وسار [[person/humayd-ibn-mayuq|حميد بن معيوف]] إلى قبرس فهدم وحرق وسبى من أهلها ستة عشر ألفاً. {cite:tarikh-khulafa-minhaj-1434 p.463}
+## فتوحات عام 190 ه
+في عام 190 ه استولى على هرقليا وأرسل جيوشه إلى أرض الرومان. استولى شرحيل بن معين بن زعيدة على قلعة السلاف، واستولى يزيد بن مخلاد على ملقونية. [[person/humayd-ibn-mayuq|حمود بن ميووق]] سار إلى قبرص، ودمرها وأحرقه، وأخذ ستة عشر ألفا من شعبها. {cite:tarikh-khulafa-minhaj-1434 p.463}
 
-يحتاج إلى مصدر إضافي: الخبر من مصدر واحد، والتحويل إلى الميلادي مشتق.
+هناك حاجة إلى مصدر إضافي: الرواية تستند إلى مصدر واحد، ويتم اشتقاق التحويل الغريغوري.

@@ -1,12 +1,15 @@
 ---
 id: concept/restricted-ownership
 lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/restricted-ownership.md}
 ---
 ## نظرة عامة
-يبني المؤلف باب الملكية على أن المالك الحق هو الله، وأن الناس مستخلفون، وأن الملكية الخاصة معترف بها لكنها مقيدة بالحقوق العامة {cite:usul-iqtisad-islami-0660 p. 50} {cite:usul-iqtisad-islami-0660 p. 56}.
+يبني المؤلف الفصل حول الملكية على مبدأ أن المالك الحقيقي هو الله، وأن البشر هم الوكيل، وأن الملكية الخاصة معترف بها لكنها مقيدة بالحقوق العامة {cite:usul-iqtisad-islami-0660 p. 50} {cite:usul-iqtisad-islami-0660 p. 56}.
 
-## الملكية العامة والحِمى
-يشرح المؤلف أن الحمى العام ليس ملكًا خاصًا للدولة، فلا يجوز التصرف فيه، لأن عمر قال إن المال مال الله والعباد عباد الله {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}.
+## الملكية العامة والاحتياطيات
+يشرح المؤلف أن الاحتياطي العام ⁦(هيما)⁩ ليس ملكية خاصة للدولة ولا يجوز التصرف فيه بإرادته، لأن عمر قال إن الثروة لله والخدم لله {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}.
 
 ## الملكية الدولية
-يوسّع المؤلف المفهوم إلى البحار العالية والمياه الدولية، فيراها ملكًا عامًّا للإنسانية {cite:usul-iqtisad-islami-0660 p. 61} {cite:usul-iqtisad-islami-0660 p. 62}.
+يمتد المؤلف هذا المفهوم ليشمل البحار المفتوحة والمياه الدولية، معتبرا إياها ملكية مشتركة للبشرية {cite:usul-iqtisad-islami-0660 p. 61} {cite:usul-iqtisad-islami-0660 p. 62}.

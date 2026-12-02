@@ -1,12 +1,13 @@
 ---
 id: exhibit/pathway-g11-chw3m-crusades-muslim-side
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/exhibit/pathway-g11-chw3m-crusades-muslim-side.md}
 ---
 
-## موجز
-مسار لمقرر CHW3M يروي قرنَي الحروب الصليبية كما كتبها المؤرخون المسلمون: سقوط القدس سنة 1099، وزنكي ونور الدين، وصلاح الدين وحطين ودخول القدس سنة 1187، والأيوبيون والمماليك حتى نهاية الممالك الصليبية.
+## نظرة عامة
+رحلة CHW3M تروي القرنين المتقاطعين كما كتبها المؤرخون المسلمون: سقوط القدس عام 1099، زنغي ونور الدين، صلاح الدين، حطين ودخول القدس عام 1187، الأيوبيون والمماليك حتى نهاية دول الصليبيين.
 
 ## للمعلم
-خمس وسبعون دقيقة. يُفضّل تدريس المسار بعد روايةٍ أوروبية للحروب الصليبية ليعمل الطلاب على المقارنة. وصف المعارك في المتحف يلتزم المصادر ويتجنّب التهويل؛ لا يُقال «عدو» في صوت المتحف.
+خمسة وسبعون دقيقة. من الأفضل التدريس بعد سرد أوروبي للحملات الصليبية، حتى يتمكن الطلاب من العمل على المقارنة. تتبع أوصاف معارك المتحف المصادر وتتجنب الإحساس؛ صوت المتحف لا يقول أبدا "عدو".

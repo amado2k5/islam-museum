@@ -2,27 +2,27 @@
 id: concept/nisha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/nisha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/nisha.md}
 ---
 
 ## Baskı
-İlk {cite:canon-ibn-sina-print-v1 p.579} soğuk kuru.
+Soğuk ve kuru sonuna kadar {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Fiiller ve Özellikler
-Güçlendirici ve yumuşatıcı etkileri vardır. Kitapta pişirildiği su yüzdesinden bahsedilir ve burada {cite:canon-ibn-sina-print-v1 p.579} alıntılanmamıştır.
+Güçlü ve yumuşatıcı bir etkisi vardır. Kitap, burada listelenmemiş olan yemek pişirmede kullanılan su oranına atıfta bulunur {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Süslemeler
-Safran ile melazma ile birlikte geçiyor {cite:canon-ibn-sina-print-v1 p.579}.
+Çillerin üzerinde safran varsa, gider {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Yaralar ve yaralar
 Ülserleri iyileştirir ve onarır {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Göz organları
-Göze madde akışını engeller {cite:canon-ibn-sina-print-v1 p.579}.
+Bu, nesnelerin göze doğru akışını durdurur {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Göğüs ve solunum organları
-Göğsü yumuşatır ve ondan türetilen 'hasso' göğüsten yeni vakaların çıkmasını önler {cite:canon-ibn-sina-print-v1 p.579}.
+Göğsü yumuşatır ve ondan yapılan lapanın göğüsten uzağa yayılmasını engeller. {cite:canon-ibn-sina-print-v1 p.579}.
 
 ## Üyelerin Tartışılması
-Sadece nişasta ve mercimek sadece doğayı mantıklı hale getirir ve acıyı önler {cite:canon-ibn-sina-print-v1 p.579}.
+Nastag tek başına ya da mercimek ile birlikte doğayı bağlar ve safra geçişini engeller {cite:canon-ibn-sina-print-v1 p.579}.

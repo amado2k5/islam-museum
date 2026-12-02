@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-mars-distance-and-apparent-size
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-mars-distance-and-apparent-size.md}
 ---
 ## المريخ
-يذكر النص أن المريخ يتفاوت عظمه بين بعديه الأبعد والأقرب، وأن عظمه في بعده الأقرب سبعة أمثال عظمه في بعده الأبعد، وأن بعده الأبعد ثمانية آلاف واثنان وعشرون مرة مثل نصف قطر الأرض، وأن بعده الأوسط نحو أربعة آلاف وخمسمائة وأربعة وثمانين مرة. وأن قطر المريخ الظاهر درجتان ودقيقة تقريباً، وعظم جرمه في بعده الأوسط قدر جزء من عشرين من قطر الشمس. {cite:zij-sabi-nallino-byblion pp.187-188}
+ينص النص على أن الحجم الظاهر للمريخ يختلف بين أبعد وأقرب مواقعه، وأن أقرب حجم له هو سبعة أضعاف أبعد حجمه. أبعد مسافة له تعطى ب ثمانية آلاف واثنين وعشرين ضعف نصف قطر الأرض، والمسافة الوسطى حوالي أربعة آلاف وخمسمائة وأربعة وثمانون. قطره الظاهر حوالي درجتين ودقيقة، ومتوسط قطره يعطى كعشرين قطره الشمس. {cite:zij-sabi-nallino-byblion pp.187-188}
 
-## الأرقام المرجوعة
-أرقام البعد الأوسط للمريخ وقطره الظاهر تحتاج إلى مراجعة في الأصل اللاتيني، فقد قرئت من مسح مشوش. {cite:zij-sabi-nallino-byblion pp.187-188}
+## الأرقام التي سيتم تأكيدها
+يجب التحقق من المسافة الوسطى للمريخ وقطره الظاهر مقارنة بالنص اللاتيني، حيث قرئت من مسح مضطرب. {cite:zij-sabi-nallino-byblion pp.187-188}

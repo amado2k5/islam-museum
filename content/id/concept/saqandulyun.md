@@ -2,27 +2,27 @@
 id: concept/saqandulyun
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/saqandulyun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/saqandulyun.md}
 ---
 
 ## Tumor dan jerawat
-Dibuat dengan lelehan pada semut {cite:canon-ibn-sina-print-v1 p.607}
+Kami memberikannya dengan pengobatan keras pada herpes. {cite:canon-ibn-sina-print-v1 p.607}
 
 ## Luka dan luka
-Dibuat dengan sathab di pergelangan tangan {cite:canon-ibn-sina-print-v1 p.607}
+Oleskan lapisan kasar pada fistula {cite:canon-ibn-sina-print-v1 p.607}
 
 ## Organ kepala
-Ia merokok maspout itu, mengoleskannya minyak di kepala Franitis dan Lethargis, lalu meneteskan cairan basahnya ke telinga yang terinfeksi, yang sangat bermanfaat untuk sakit kepala {cite:canon-ibn-sina-print-v1 p.607}
+Kemalasan disterilkan dengan minyak ini; minyak dioleskan ke kepala orang yang menderita ginkgo dan malas; jus lembapnya dituangkan ke telinga yang menyenangkan; sangat bermanfaat untuk sakit kepala {cite:canon-ibn-sina-print-v1 p.607}
 
 ## Organ dada
-Obat ini membantu mengatasi kesulitan bernapas dan asma {cite:canon-ibn-sina-print-v1 p.607}
+Manfaat dari kesulitan bernapas dan asma {cite:canon-ibn-sina-print-v1 p.607}
 
 ## Organ makanan
-Asal-usulnya bermanfaat untuk nyeri hati dan penyakit kuning {cite:canon-ibn-sina-print-v1 p.607}
+Akarnya meredakan nyeri hati dan mendapat manfaat dari penyakit kuning {cite:canon-ibn-sina-print-v1 p.607}
 
 ## Membahas Anggota
-Memudahkan dahak {cite:canon-ibn-sina-print-v1 p.607}
+Menghilangkan lendir {cite:canon-ibn-sina-print-v1 p.607}
 
 ## Rahim, menstruasi, dan paah (laporan berjudul yang ditangguhkan tentang putusan pendiri)
-Buku tersebut menyebutkan bahwa penyakit ini mendapat manfaat dari asfiksia rahim {cite:canon-ibn-sina-print-v1 p.607}
+Buku tersebut menyebutkan bahwa obat ini bermanfaat untuk asfiksia rahim {cite:canon-ibn-sina-print-v1 p.607}

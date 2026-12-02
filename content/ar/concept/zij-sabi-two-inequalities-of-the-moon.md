@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-two-inequalities-of-the-moon
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-two-inequalities-of-the-moon.md}
 ---
 ## موجز
-يقرر البتاني أن لحركة القمر اختلافين: الأول يظهر وحده في أوقات الاجتماع مع الشمس والمقابلة لها، والثاني يتولد من بُعد القمر عن الشمس، ثم يتركب الاختلافان فيصيران أثراً واحداً في الحساب. {cite:zij-sabi-nallino-byblion p.76}.
+يجادل البطاني بأن حركة القمر تنطوي على متباينين. الأولى تظهر فقط عند التقارن والمعارضة مع الشمس؛ والثانية تأتي من مسافة القمر عن الشمس. يجتمع الاثنان في تأثير واحد في الحساب. {cite:zij-sabi-nallino-byblion p.76}.
 
-## التمييز بين الاختلافين
-يفصل البتاني الاختلاف المفرد الذي يُرى عند الاجتماعات والمقابلات فقط، وهو مرتبط بموضع القمر من فلك التدوير، عن الاختلاف الثاني الذي يتبع بُعد القمر عن الشمس ويأتي من الفلك الخارج المركز. {cite:zij-sabi-nallino-byblion p.76}.
+## فصل الاثنين
+يفصل بين المتباينة الفريدة، التي تظهر فقط عند التقاربات والتناقضات والمرتبطة بموقع القمر على دورته الإبسكيرية، عن المتباينة الثانية التي تتبع مسافة القمر عن الشمس وتأتي من الكرة اللامركزية. {cite:zij-sabi-nallino-byblion p.76}.

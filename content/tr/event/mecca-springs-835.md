@@ -2,14 +2,14 @@
 id: event/mecca-springs-835
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/mecca-springs-835.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/mecca-springs-835.md}
 ---
-## Özet
-Şadharat el-Dhahab, [[place/mecca|Mekke'nin kaynaklarının]] 835 Hicri yılında Medine'ye girene kadar işletildiğini belirtir. Bab el-Mualla'nın havuzları onlarla doldu, Safa ve gece pazarının üzerinden geçti ve faydaları yayıldı. {cite:shadharat-dhahab p. 222}
+## Genel Bakış
+"Golden Glass" raporunda kaynakların belirtildiği belirtilir [[place/mecca|Mekke]] 835 Hicri'de taşındı ve sonunda şehre ulaştı. Bab el-Mu'alla havzaları bununla doldu ve su Safa ile gece pazarından akarak genel bir fayda sağladı. {cite:shadharat-dhahab p. 222}
 
-## Kaynağın söyledikleri
-Veriler göz muayenecisini, su kaynağını veya işçilik maliyetini belirtmiyor. Ek bir kaynak gerektiriyor.
+## Kaynağın atıfta bulunduğu şey
+Veriler, bu kaynakları kimin getirdiğini, suyun nereden geldiğini veya maliyetinin ne olduğunu belirtmemektedir. Bu nedenle, ek bir kaynağa atıfta bulunmak gerekir.
 
 ## Tarihçe
-835 Hicri yılında ve karşılık gelen Gregoryen karşılığında (yaklaşık 1431–1432 MS), türev dönüşümdür. {cite:shadharat-dhahab p. 222}
+835 H yılı, 1431 ile 1432 MS arasında bir tarihe denk geldiği tahmin edilmektedir. {cite:shadharat-dhahab p. 222}.

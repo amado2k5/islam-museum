@@ -1,26 +1,28 @@
 ---
 id: concept/rasas
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/rasas.md}
 ---
 
 ## الماهية
-قد قيل في باب الأسرب، وهذا هو القلعي، وأما أسفيذاجه وأصناف اتخاذه فنذكره في الأقراباذين {cite:canon-ibn-sina-print-v1 p.668}
+قيل في الفصل عن العسروب، وهذا هو القلع؛ أما عن الإسفدج وأنواع تحضيره، فسنذكرها في الأكربدين {cite:canon-ibn-sina-print-v1 p.668}
 
 ## الاختيار
-لطيفه هو المحرق والأسفيذاج، ويجب أن تتوقى رائحته عند الإحراق {cite:canon-ibn-sina-print-v1 p.668}
+أجمل ما فيه هو الشكل المحترق والإسفيداج، ويجب حماية رائحته عند الحرق {cite:canon-ibn-sina-print-v1 p.668}
 
 ## الطبع
-بارد رطب {cite:canon-ibn-sina-print-v1 p.668}
+بارد ورطب {cite:canon-ibn-sina-print-v1 p.668}
 
 ## الأفعال والخواص
-محرقه فيه تلطيف وتليين وتحليل، ويقطع الدم، وأسفيذاجه مغر مبرد، وقوته كقوة التوتيا المحرق، وخبث الرصاص في مثل قوة الرصاص المحرق {cite:canon-ibn-sina-print-v1 p.668}
+شكله المحترق له قوة خفية وناعمة وذوبان ويقطع الدم؛ إسفيداج الخاص به لاصق ومبرد، بقوة التوتيا المحترقة؛ وضجة الراساس مثل قوة المحترق {cite:canon-ibn-sina-print-v1 p.668}
 
 ## الأورام والبثور
-إذا حك بشراب وغيره أو بشيء من العصارات الباردة نفع الأورام {cite:canon-ibn-sina-print-v1 p.668}
+عند فركه بمشروب ⁦(شراب)⁩ أو ما شابه، أو بأحد العصائر الباردة، فإنه يفيد التورم {cite:canon-ibn-sina-print-v1 p.668}
 
 ## الجراح والقروح
-ينفع القروح الخبيئة والساعية، والإسفيذاج يملأ القروح الغائرة لحما {cite:canon-ibn-sina-print-v1 p.668}
+يفيد القرحة الخفية والزاحفة، ويملأ الإسفيداج القرحة العميقة باللحم {cite:canon-ibn-sina-print-v1 p.668}
 
 ## السموم
-إذا دلك أسفيذاجه على لسعة العقرب البحري والتنين البحري نفع {cite:canon-ibn-sina-print-v1 p.668}
+الإسفيداج، الذي يفركه على لسعة العقرب البحري وتنين البحر، يستفيده {cite:canon-ibn-sina-print-v1 p.668}

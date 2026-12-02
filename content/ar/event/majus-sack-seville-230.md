@@ -1,14 +1,15 @@
 ---
 id: event/majus-sack-seville-230
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/majus-sack-seville-230.md}
 ---
-## موجز
-يذكر المقري أنه في أيام [[person/abd-al-rahman-ii-andalusi|عبد الرحمن بن الحكم]] ظهر المجوس ودخلوا [[place/seville|إشبيلية]] سنة 230هـ. {cite:nafh-tib-maqqari pp.381-382}
+## نظرة عامة
+يقول المقري إنه في أيام [[person/abd-al-rahman-ii-andalusi|عبد الرحمن بن الحكم]] ظهر الماجوس ودخل [[place/seville|إشبيلية]] في عام 230 ه. {cite:nafh-tib-maqqari pp.381-382}
 
 ## القتال
-أرسل إليهم الأمير العساكر مع القواد من قرطبة. نزل المجوس من مراكبهم وقاتلوا المسلمين، فهُزموا بعد مقام صعب، ثم جاءت العساكر مدداً. غنم المسلمون بعض مراكبهم وأحرقوها. {cite:nafh-tib-maqqari pp.381-382}
+أرسل الأمير قوات مع قادة من قرطبة. نزل الماجوس من سفنهم وقاتلوا المسلمين، وهزموا بعد مواجهة صعبة؛ ثم جاءت تعزيزات. أخذ المسلمون بعض سفنهم وأحرقوها. {cite:nafh-tib-maqqari pp.381-382}
 
 ## رحيلهم
-رحل المجوس إلى شدونة فأقاموا عليها يومين، ثم إلى لتيلة فأغاروا وسبوا، ثم إلى باجة وأشبونة. وانقطع خبرهم حين أقلعوا من أشبونة. وأمر عبد الرحمن بإصلاح ما خربوه واكتفى حاميتها. {cite:nafh-tib-maqqari pp.381-382}
+توجه الماجوس إلى شادونا وبقوا هناك يومين، ثم إلى لاتيلة حيث شنوا غارات وأخذوا أسرى، ثم إلى بيجا وأشبونا. انقطعت أخبارهم عندما أبحروا من أشبونا. أمر عبد الرحمن بإصلاح ما أضروه وترك حامية هناك. {cite:nafh-tib-maqqari pp.381-382}

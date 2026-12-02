@@ -2,11 +2,11 @@
 id: event/damascus-ismaili-massacre-523
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/damascus-ismaili-massacre-523.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/damascus-ismaili-massacre-523.md}
 ---
 ## Resumen
-En 523 H unas 6000 personas acusadas de creencia ismailí fueron muertas en Damasco {cite:shadharat-dhahab p. 546}.
+En el año 523 H, unas 6.000 personas acusadas de adherirse a la fe ismailí fueron asesinadas en Damasco {cite:shadharat-dhahab p. 546}.
 
 ## Antecedentes
-Bahram al-Astarabadi había entrado en Siria y ocultaba un gran séquito. Tughtakin lo nombró para Banyas, una de las malas decisiones de Tughtakin, y estableció en Damasco a un misionero ismailí para Bahram. Sus seguidores crecieron allí y tomaron varias fortalezas sirias, entre ellas al-Qadmus. El salvoconducto de Banyas fue entregado a los francos {cite:shadharat-dhahab p. 546}.
+Bahram al-Astarabadi había entrado en Siria y había reunido secretamente un gran número de seguidores allí. Tughtakin lo nombró en Banyas, lo que fue una de las malas decisiones de Tughtakin, y colocó un misionero ismailí para Bahram en Damasco. Sus partidarios crecieron en número y tomaron el control de varias fortalezas sirias, incluida al-Qadmus. La seguridad de Banyas fue confiada a los francos {cite:shadharat-dhahab p. 546}.

@@ -2,21 +2,21 @@
 id: concept/laiya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/laiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/laiya.md}
 ---
 
 ## Doğa ve Seçim
-Arılar tarafından bakılan hafif kokulu güllere sahip, ince bir ağaç, Berawa ve Bosang adlı ağaca benzer bir panzehirdir, ancak yazar bunun doğru olmadığını söyler. Gücü ferracyon için uygundur ancak ondan daha zayıftır ve yabani bir ferrakyondur. Kenarda ise vahşi türden biri olarak kabul edilir {cite:canon-ibn-sina-print-v1 p.539}.
+Hafif tatlı kokulu çiçeğe sahip yamaç ağacı arıları otlar; metinde adı geçen ağaç olabilir (belirsiz okunuyor), ancak yazar bunu doğrulamadığını belirtir. Gücü marobiyuma benzer, ancak daha zayıftır; Yato'dur (Sberg). Editörün notu onu bitki ağaçları arasında koymaktadır {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Baskı
-İkinci aşamada kuru sıcak olur, dördüncü {cite:canon-ibn-sina-print-v1 p.539} kadar kuru sıcak denir.
+İkinci derecede sıcak ve kuru; ayrıca dördüncü dereceye kadar sıcak ve kuru olduğu da söylenir {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Fiiller ve Özellikler
-Sütünden bir kısmı balık havuzuna atılırsa, söndürülür {cite:canon-ibn-sina-print-v1 p.539}.
+Kitap, sütünün bir kısmının bir balık göletine atıldığında onu 'söndürdüğünü' (kitabın ifadesi) söyler {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Gıda organları
-Güçlü bir şekilde kusar {cite:canon-ibn-sina-print-v1 p.539}.
+insanı şiddetli kusturmak {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Üyelerin Tartışılması
-Su kolaydır {cite:canon-ibn-sina-print-v1 p.539}.
+Suyu seyreltir. {cite:canon-ibn-sina-print-v1 p.539}.

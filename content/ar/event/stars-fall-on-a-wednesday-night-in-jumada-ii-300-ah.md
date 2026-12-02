@@ -1,12 +1,13 @@
 ---
-id: "event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah"
+id: event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah.md}
 ---
 
-## موجز
-تنتثر النجوم ليلة الأربعاء لثمانية أيام باقية من جمادى الآخرة من هذه السنة، فيكثر ذلك حتى يشفق الناس منه.
+## نظرة عامة
+تتفرق النجوم في سماء الليل يوم الأربعاء، قبل ثمانية أيام من نهاية جمادى الثاني في ذلك العام، وتتكرر الظاهرة كثيرا لدرجة أن الناس بدأوا يقلقون.
 
 ## تفصيل
-يذكر الكتاب، في حاشية عنوانها ذكر انتثار النجوم، أن النجوم انتثرت ليلة الأربعاء لثمانية أيام باقية من جمادى الآخرة من السنة نفسها، وأن ذلك تكرر حتى أشفق الناس. وكانت الحوادث السابقة في السنة نفسها.
+يذكر الكتاب زخات شهب في ملاحظة بعنوان "النجوم الساقطة"، والتي تعود ليلة الأربعاء، قبل ثمانية أيام من نهاية جمادا الثانية من نفس العام، وتحدد أن الظاهرة استمرت حتى أصيب الناس بالذعر. يستنتج السنة من أحداث سابقة تعود إلى 300 ه. ومع ذلك، لم تذكر هذه المعلومات صراحة في الجملة نفسها.

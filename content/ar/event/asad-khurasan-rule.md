@@ -1,14 +1,15 @@
 ---
 id: event/asad-khurasan-rule
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/asad-khurasan-rule.md}
 ---
-## موجز
-تتناول الرواية ولاية [[person/asad-ibn-abdallah-al-qasri|أسد بن عبد الله]] على خراسان في العهد الأموي. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يغطي التقرير فترة الحكم [[person/asad-ibn-abdallah-al-qasri|أسد بن عبد الله]] على خراسان في الفترة الأموية. {cite:futuh-buldan-maarif-1407}
 
-## أخبار الولاية
-قدم أسد سمرقند واستعمل عليها الحسن بن أبي الممرطة. كانت الترك تغير على سمرقند، وكان الحسن ينفر فلا يلحقهم. وتروي الرواية أنه دعا عليهم في خطبته فرد عليه أهل سمرقند ساخرين. وغزا أسد جبال نمرود فصالحه غرود وأسلم، ثم غزا الختل. وأمر ببناء مدينة [[place/balkh|بلخ]] ونقل الدواوين إليها، ولم يقدر على شيء في الختل وأصاب الناس ضر وجوع.
+## حسابات الحاكم
+جاء الأسد إلى سمرقند وعين الحسن بن أبي الممرطة عليها. كان الأتراك يهاجمون سمرقند، وكان الحسن يهرب ولم يلحق به. يقول الرواية إنه لعنهم في عظته، فأجاب عليه أهل سمرقند بسخرية. هاجم الأسد جبال نمرود، وصلح غرود معه وأصبح مسلما؛ ثم هاجم الخط. أمر ببناء مدينة في [[place/balkh|بلخ]] ونقل السجلات إلى هناك. لم يستطع تحقيق شيء في الخط، وعانى الناس من الأذى والجوع.
 
 ## نصر بن سيار
-بلغ أسداً كلام عن [[person/nasr-ibn-sayyar|نصر بن سيار]] فضربه وبعث به إلى خالد. ثم غادر أسد خراسان وخلّف عليها [[person/al-hakam-ibn-awana|الحكم بن عوانة]] الكلبي. {cite:futuh-buldan-maarif-1407}
+خبر عن شيء قيل عنه [[person/nasr-ibn-sayyar|نصر بن سيار]] وصل إلى أسد، فضربه وأرسله إلى خالد. ثم غادر أسد خراسان وغادر نائبه [[person/al-hakam-ibn-awana|الحكم بن عوانا]] الكالبي. {cite:futuh-buldan-maarif-1407}

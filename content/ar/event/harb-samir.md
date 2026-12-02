@@ -1,14 +1,15 @@
 ---
 id: event/harb-samir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/harb-samir.md}
 ---
-## موجز
-يصفها ابن الأثير بأنها أول اختلاف وحرب وقعت بين الأنصار، أي بين [[group/al-aws|الأوس]] و[[group/al-khazraj|الخزرج]]. {cite:kamil-ibn-al-athir p.488}
+## نظرة عامة
+يصفها ابن الأثير بأنها أول نزاع وحرب تندلع بين المساعدين، أي بين [[group/al-aws|ذا أوز]] و [[group/al-khazraj|الخزراج]]. {cite:kamil-ibn-al-athir p.488}
 
 ## السبب
-نزل كعب بن العجلان الثعلبي على مالك بن العجلان السالمي فحالفه. وجرى خلاف في سوق بني قينقاع على فرس، فافتخر كعب، فغضب سمير، رجل من الأوس، وشتمه. ثم قتله سمير في سوق بقباء. {cite:kamil-ibn-al-athir p.488}
+كان كعب بن العجلان الثلبي قد استقر مع مالك بن العجلان السليمي وأقام تحالفا معه. نشأ خلاف في سوق بني القينوقة على حصان، وتفاخر كعب، فغضب سمير رجل من العوس وأهان الجميع. ثم قتله سمير في سوق قبة. {cite:kamil-ibn-al-athir p.488}
 
-## الدية والتحكيم
-عرض بنو عمرو بن عوف الدية، فأبى مالك إلا دية كاملة، وكانت دية الحليف عندهم نصف دية النسيب. فاقتتلوا ودخلت فيها بطون الأنصار. ثم حكّموا [[person/al-mundhir-ibn-haram|المنذر بن حرام]] الخزرجي، فحكم بدية الصريح والعودة إلى سنتهم القديمة. فرضوا بذلك، وبقيت العداوة بينهم. {cite:kamil-ibn-al-athir p.488}
+## أموال الدم والتحكيم
+عرض بني عمرو بن عوف المال الدموي، لكن مالك لم يقبل سوى مال الدم الكامل، ومن بينهم دم الحليف نصف مال قريب. قاتلوا، وانضمت عشائر المساعدين. ثم فعلوا [[person/al-mundhir-ibn-haram|المنذر بن حرام الخزرجي]] حكمهم، وحكم على أموال دم قريب حر والعودة إلى عادتهم القديمة. قبلوا ذلك، لكن العداء بقي بينهما. {cite:kamil-ibn-al-athir p.488}

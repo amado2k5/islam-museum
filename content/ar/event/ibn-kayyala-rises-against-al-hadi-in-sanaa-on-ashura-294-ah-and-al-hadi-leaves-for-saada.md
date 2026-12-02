@@ -1,12 +1,13 @@
 ---
-id: "event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada"
+id: event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
 ---
 
-## موجز
-يثب ابن كيالة على الهادي في صنعاء يوم عاشوراء سنة 294هـ، فلا يقاتله الهادي، ويخرج من المدينة إلى صعدة، ويبقى ابن كيالة في صنعاء.
+## نظرة عامة
+في يوم عاشوراء 294 ه، حشد ابن كيالى ضد الهادي في صنعاء. لم يواجهه الهادي وغادر المدينة إلى سعدة، وبقي ابن كيالى في صنعاء.
 
 ## تفصيل
-كان أسعد بن أبي يعفر قد خرج إلى بلد همدان فأقام بورور. فلما كان يوم عاشوراء من المحرم سنة 294هـ وثب ابن كيالة على الهادي إلى الحق يحاربه، فلم يقاتله يحيى بن الحسين، وخرج من صنعاء إلى صعدة، وأقام ابن كيالة بصنعاء.
+يضع الكتاب أسد بن أبي ياعفور بعيدا في منطقة حمدان، حيث أقام في الحرب الحربية، في ذلك الوقت، في يوم عاشوراء 294ه حشد ابن كيالى ضد الهادي في صنعاء. لم يواجهه الهادي؛ غادر المدينة إلى سعدا وبقي ابن كيالى هناك. السنة هي 294 ه، كما هو موضح في الصفحة. التواريخ المستخدمة في الكتاب هي تواريخ هجري.

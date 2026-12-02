@@ -2,10 +2,11 @@
 id: concept/zij-sabi-lit-part-of-the-moons-disc-by-elongation
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-lit-part-of-the-moons-disc-by-elongation.md}
 ---
 ## خلاصہ
-البتانی زمین سے دکھائی دینے والے چاند کے قرص کے روشن حصے کو پندرہ اجزاء میں ناپتے ہیں، تو پورا نور پندرہ پر ہوتا ہے۔ وہ دو نسبتیں دیتے ہیں کہ کتنی درازی سے روشنی کا ایک جزو بڑھتا ہے، جن میں سے ایک اسکین میں خراب ہے۔ {cite:zij-sabi-nallino-byblion p.94}۔
+التوانی نے زمین سے نظر آنے والے چاند کے ڈسک کے روشن حصے کو پندرہ حصوں میں ناپا تاکہ کل روشنی پندرہ ہو سکے۔ انہوں نے روشنی کے ایک حصے میں شامل ہونے والی لمبائی کی مقدار پر دو رپورٹس فراہم کیں، جن میں سے ایک سروے کے دوران نقصان پہنچا۔ {cite:zij-sabi-nallino-byblion p.94}.
 
-## طریقہ
-وہ روشن قرص کا وہ حصہ شمار کرتے ہیں جو زمین کی طرف والے نصف میں آتا ہے، جو نظر آتا ہے اسے لیتے ہیں، اور سورج سے فاصلے کے ساتھ ملاتے ہیں۔ فصل کے آخر کے دقیق اعداد پڑھے نہیں جاتے، اس لیے درج نہیں کیے گئے۔ {cite:zij-sabi-nallino-byblion p.93}۔
+## طریقہ کار
+روشن ڈسک کا وہ حصہ جو زمین کی طرف آدھا حصہ ہے، جو کچھ دیکھتا ہے اسے سورج کی توسیع سے موازنہ کرتا ہے۔ باب کے آخر میں دیے گئے درست اعداد و شمار ناقابل فہم ہیں اور سب کچھ ریکارڈ نہیں کرتے۔ {cite:zij-sabi-nallino-byblion p.93}.

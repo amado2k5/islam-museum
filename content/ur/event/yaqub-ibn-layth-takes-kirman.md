@@ -2,12 +2,13 @@
 id: event/yaqub-ibn-layth-takes-kirman
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yaqub-ibn-layth-takes-kirman.md}
 ---
-## خلاصہ
-سنہ 255ھ میں یعقوب بن اللیث اور طوق بن المغلس کے درمیان کرمان کے باہر مقابلہ ہوا، پھر یعقوب نے کرمان پر قبضہ کر لیا۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.382}
+## جائزہ
+255 ہجری میں، کرمان کے قریب یعقوب ابن اللیث اور تووق ابن المغلس کے درمیان تصادم ہوا، جس کے بعد یعقوب نے کرمان پر قبضہ کر لیا۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.382}
 
-## کرمان کے بعد
-اس کے بعد یعقوب فارس میں داخل ہوئے اور علی بن الحسین بن قریش کو قید کر لیا۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.384}
+## کرمان کے قبضے کے بعد،
+پھر یعقوب فارس میں داخل ہوا اور علی ابن الحسین ابن قریش کو گرفتار کر لیا۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.384}
 
-اس مقابلے کی تفصیلات اور اس کا فوری نتیجہ یہاں درج نہیں۔ اس کے لیے اضافی ماخذ درکار ہے۔ اس واقعے کی تاریخ میوزیم میں تاریخ کی نویں جلد کی فہرست پر مبنی ہے۔
+اس ملاقات کی تفصیلات اور اس کے فوری نتائج یہاں شامل نہیں ہیں؛ اس معلومات کو مکمل کرنے کے لیے اضافی ذرائع کی ضرورت ہوگی۔ میوزیم میں ذکر شدہ واقعے کی تاریخ جلد نو کے انڈیکس میں دی گئی تاریخ سے مطابقت رکھتی ہے۔

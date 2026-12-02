@@ -2,10 +2,11 @@
 id: event/hakim-sind-report
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/hakim-sind-report.md}
 ---
-## خلاصہ
-عثمان بن عفان کی خلافت کے زمانے میں انہوں نے عراق کے والی [[person/abd-allah-ibn-amir|عبد اللہ بن عامر]] کو لکھا کہ سرحدِ [[place/sind|ہند]] کا علم رکھنے والا کوئی شخص بھیجیں تاکہ وہ اس کی خبر لائے۔ انہوں نے [[person/hakim-ibn-jabala|حکیم بن جبلہ العبدی]] کو بھیجا {cite:futuh-buldan-maarif-1407}۔
+## جائزہ
+جب [[person/uthman-ibn-affan|عثمان بن عفان]] انہوں نے خلیفہ بننے تک لکھا [[person/abd-allah-ibn-amir|عبداللہ بن عامر]]، عراق کے حکمران، درخواست کرتے ہوئے کہ وہ کسی ایسے شخص کو بھیجے جو سرحدوں کو جانتا ہو [[place/sind|بھارت]] اور وہ اسے اس کی خبر لے کر آئے گا۔ بھیجو [[person/hakim-ibn-jabala|حکیم بن جبالا العبدی]]. {cite:futuh-buldan-maarif-1407}
 
 ## رپورٹ
-[[person/uthman-ibn-affan|عثمان]] نے حکیم سے اس ملک کا حال پوچھا۔ مآخذ کے مطابق انہوں نے کہا: اس کا پانی کم ہے، پھل خراب ہیں، اور وہاں کے چور بہادر ہیں؛ اگر وہاں لشکر تھوڑا ہو تو وہ ضائع ہو جائے گا، اور زیادہ ہو تو بھوکا رہے گا۔ عثمان نے ان سے پوچھا: کیا تم کسی بات میں خائف ہو یا شعر کہتے ہو؟ پھر کسی نے وہاں جنگ نہیں کی {cite:futuh-buldan-maarif-1407}۔
+عثمان نے حکیم سے زمین کی حالت کے بارے میں پوچھا۔ اس نے کہا، ماخذ کے مطابق: اس کا پانی پتلا ہے، اس کے پھل غریب ہیں، اور اس کے چور بہادر ہیں؛ اگر وہاں کی فوج چھوٹی ہو تو وہ مارے جائیں گے، اور اگر بڑی ہو تو وہ بھوکے مر جائیں گے۔ عثمان نے اس سے پوچھا: "کیا تم مشیر ہو یا صرف قافیہ؟" کسی نے اس پر حملہ نہیں کیا۔ {cite:futuh-buldan-maarif-1407}

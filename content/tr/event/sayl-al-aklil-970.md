@@ -2,14 +2,14 @@
 id: event/sayl-al-aklil-970
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/sayl-al-aklil-970.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/sayl-al-aklil-970.md}
 ---
 
 ## Özet
 
-970 H. yılının Shawwal'ın ikinci gününde, Hadramawt'ta daha önce hiç duyulmamış büyük ve büyük bir sel felaketi o taraftan büyük bir şekilde yok oldu ve birçok palmiye ağacına zarar verdi {cite:shadharat-dhahab p. 357}.
+970 Hicri yılının Shawwal ayının ikinci gününde, Hadramawt'ta daha önce hiç duyulmamış büyük ve korkunç bir sel meydana geldi. O bölgenin büyük bir kısmı yok oldu ve birçok palmiye ağacı yok oldu. {cite:shadharat-dhahab p. 357}.
 
-## Onu ailesiyle birlikte hatırladı
+## Halkı onu nasıl hatırlıyor?
 
-Onlar bunu hatırlar ve kaydederler; buna 'Taç Tufanı' denir; hukukçu Abdullah bin Ahmed bin Falah Al-Hadrami tarihini şöyle kaydetmiştir: "Hadramaut Vadisi'nde bir sel kör tarafından zarar gördü — yıldızların tacının uykusunda uyudu" {cite:shadharat-dhahab p. 357}.
+Bölge halkı bunu hatırlar ve olayları onunla birlikte kaydeder; buna taç seli (taç seli) derler. Hukukçu Abdullah bin Ahmed bin Falah Al-Hadrami tarihini şu ayette yazmıştır: Hadramaut Vadisi'ndeki sel daha zararlıdır, Yıldızların tacının uykusunda uyudum. {cite:shadharat-dhahab p. 357}.

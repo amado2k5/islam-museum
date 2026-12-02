@@ -2,10 +2,11 @@
 id: concept/zij-sabi-signs-rising-between-the-cusps
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-signs-rising-between-the-cusps.md}
 ---
-## اوتاد اور مطالع
-دائرۂ البروج پر پیمانے معلوم کرنے کے لیے اوتاد کے درمیان بروج کے مطالع جاننا ضروری ہے، یعنی طالع، غارب، وسط السماء اور وتد الارض کے اوتاد۔ حمل کے مطالع وسط السماء پر اور وتد الارض پر الگ ہیں، اور ہر وتد اور اگلے وتد کے درمیان چھ ساعات زمانیہ ہیں، جو دن یا رات کے ایک ربع کی ساعات ہیں۔ زمین کے نیچے کے باقی دو ارباع کی ساعات رات کی ساعات ہوتی ہیں۔ {cite:zij-sabi-nallino-byblion pp.202-203}
+## پوائنٹس اور پروموشنز
+زودیاک سائنز پر پیمائش جاننے کے لیے ٹاورز کو کناروں کے درمیان چڑھنا ضروری ہے: اوپر، ریزیڈنٹ، مڈ-اسکائی، اور لو۔ برج حمل کی چڑھائی آسمان کے وسط اور نیچے ایک مخصوص تعداد میں برابر گھنٹوں کے ساتھ مختلف ہوتی ہے، اور ہر چوٹی کے درمیان چھ برابر گھنٹے ہوتے ہیں، جو دن یا رات کے چوتھائی گھنٹے ہوتے ہیں۔ چار زیر زمین گھنٹے رات کے گھنٹے ہوتے ہیں۔ {cite:zij-sabi-nallino-byblion pp.202-203}
 
-## اقالیم میں مطالع
-ہر اقلیم میں مطالع کی مقداریں اس فاصلے کے مطابق بدلتی ہیں جو حمل کے آغاز اور کسی وتد کے درمیان ہو، اور یہ ساعات زمانیہ میں شمار ہوتا ہے۔ {cite:zij-sabi-nallino-byblion pp.202-203}
+## آب و ہوا میں بغاوتیں
+ہر آب و ہوا میں بڑھتے ہوئے مقداریں اس بات پر منحصر ہوتی ہیں کہ حمل کی پہلی ڈگری شیلف سے کتنی دور ہے، جو برابر گھنٹوں میں حساب کی جاتی ہیں۔ {cite:zij-sabi-nallino-byblion pp.202-203}

@@ -1,9 +1,12 @@
 ---
 id: event/damascus-ismaili-massacre-523
 lang: ar
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/damascus-ismaili-massacre-523.md}
 ---
 ## موجز
-في سنة ثلاث وعشرين وخمسمائة قُتل بدمشق نحو ستة آلاف ممن كان يُرمى بعقيدة الإسماعيلية {cite:shadharat-dhahab p. 546}.
+في عام 523 ه، قتل حوالي 6,000 شخص اتهموا بالانتماء للديانة الإسماعيلية في دمشق {cite:shadharat-dhahab p. 546}.
 
 ## الخلفية
-كان بهرام الأستراباذي قد دخل الشام فأضمر خلقاً، فولّاه طغتكين بانياس — وكانت من سيئات طغتكين — وأقام لبهرام داعية بدمشق فتكاثر أتباعه بها وملك عدة حصون بالشام منها القدموس، وسُلّم أمان بانياس للفرنج {cite:shadharat-dhahab p. 546}.
+دخل بهرام الأسترآبادي سوريا وجمع سرا عددا كبيرا من أتباعه هناك. عينه تغتاكين في بانياس، وهو أحد قرارات تغتاكين السيئة، وعين مبشرا إسماعيليا لبهرام في دمشق. نما عدد أنصاره وسيطروا على عدة حصون سورية، بما في ذلك القادمس. أوكلت أمن بانياس إلى الفرنجة {cite:shadharat-dhahab p. 546}.

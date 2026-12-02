@@ -2,26 +2,27 @@
 id: concept/saqandulyun
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/saqandulyun.md}
 ---
 
 ## ورم اور پھنسیاں
-سداب کے ساتھ نملہ پر رکھا جاتا ہے {cite:canon-ibn-sina-print-v1 p.607}۔
+ہم نے اسے ہرپس پر سخت علاج میں ڈالا۔ {cite:canon-ibn-sina-print-v1 p.607}
 
-## زخم اور قروح
-سداب کے ساتھ ناسوروں پر رکھا جاتا ہے {cite:canon-ibn-sina-print-v1 p.607}۔
+## زخم اور زخم
+فسٹولا پر موٹی کوٹنگ لگائیں {cite:canon-ibn-sina-print-v1 p.607}
 
 ## سر کے اعضاء
-مسبوت کو اس کی دھونی دی جاتی ہے، فرانیطس اور لیثارغس والے کے سر پر تیل کے ساتھ ملا جاتا ہے، اس کا تر رس پیپ والے کان میں ٹپکایا جاتا ہے، اور یہ سر درد کے لیے بہت مفید ہے {cite:canon-ibn-sina-print-v1 p.607}۔
+سستی کو اس سے جراثیم سے پاک کیا جاتا ہے؛ گنگکو اور سستی میں مبتلا شخص کے سر پر تیل لگایا جاتا ہے؛ اس کا نم رس خوشگوار کان میں ڈالا جاتا ہے؛ یہ سر درد کے خلاف بہت فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.607}
 
 ## سینے کے اعضاء
-سانس کی تنگی اور دمے میں فائدہ دیتا ہے {cite:canon-ibn-sina-print-v1 p.607}۔
+سانس لینے میں دشواری اور دمہ کے فوائد {cite:canon-ibn-sina-print-v1 p.607}
 
-## غذائی اعضاء
-اس کی جڑ جگر کے دردوں میں فائدہ دیتی ہے اور یرقان میں بھی {cite:canon-ibn-sina-print-v1 p.607}۔
+## خوراک کے اعضاء
+اس کی جڑیں جگر کے درد کو کم کرتی ہیں اور یرقان سے فائدہ اٹھاتی ہیں {cite:canon-ibn-sina-print-v1 p.607}
 
 ## اخراجی اعضاء
-بلغم کو اسہال سے نکالتا ہے {cite:canon-ibn-sina-print-v1 p.607}۔
+بلغم کو ختم کرتا ہے {cite:canon-ibn-sina-print-v1 p.607}
 
 ## رحم، حیض اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب بتاتی ہے کہ یہ رحم کے گھٹنے میں فائدہ دیتا ہے {cite:canon-ibn-sina-print-v1 p.607}۔
+کتاب میں ذکر ہے کہ یہ رحم کی دم گھٹنے کے لیے فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.607}

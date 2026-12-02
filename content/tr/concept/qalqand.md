@@ -2,27 +2,27 @@
 id: concept/qalqand
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/qalqand.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/qalqand.md}
 ---
 
 ## Doğa
-Araştırmacı, dipnotta qalqandın yeşil alümün {cite:canon-ibn-sina-print-v1 p.651} olduğunu belirtir
+Editör, bir dipnotta qalqand'ın yeşil bir çiçek olduğunu belirtir {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Baskı
-Sıcak kuru 4 {cite:canon-ibn-sina-print-v1 p.651} dereceye kadar
+Dördüncü dereceye kadar sıcak ve kuru {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Fiiller ve Özellikler
-Yoğun sertleştirilmiş vücut kurutucu, sıkılık ve yanma {cite:canon-ibn-sina-print-v1 p.651} içerir
+Kurutma, sertleştirme, gövde yoğunlaşması ve korozyon ile kavrama ve yanma ile {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Yaralar ve yaralar
-Burun sigortaları için faydalıdır {cite:canon-ibn-sina-print-v1 p.651}
+Burun fistülü için faydalı {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Baş organları
-Burun kanamasını önler ve bir damla suda çözünmüş halde burna düşerse başı arındırır. Soğuk ağrılarından kulağı faydalı şekilde arındıran ve kulaktaki solucanları öldüren ilaçlar arasında yer alır {cite:canon-ibn-sina-print-v1 p.651}
+Burun kanamasını önler ve suda çözünmüş bir damla buruna düştüğünde başı temizler; kulağı temizleyen, soğuk ağrısına yardımcı olan ve kulaktaki solucanları öldüren ilaçlardan biridir. {cite:canon-ibn-sina-print-v1 p.651}
 
 ## Üyelerin Tartışılması
-Solucanlar ve balkabağı çekirdeği için ballı faydalıdır. Dozu {cite:canon-ibn-sina-print-v1 p.651} bıraktım.
+Balda ise solucanlar ve tenyalara verilir. Ölçüm atlanmıştır {cite:canon-ibn-sina-print-v1 p.651}
 
 ## toksinler
-Mantar zararını önler {cite:canon-ibn-sina-print-v1 p.651}
+Mantar hasarını iter {cite:canon-ibn-sina-print-v1 p.651}

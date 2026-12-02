@@ -1,14 +1,15 @@
 ---
 id: event/musa-death-tirmidh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/musa-death-tirmidh.md}
 ---
-## موجز
-يروي البلاذري أن [[person/musa-ibn-abdallah-ibn-khazim|موسى بن عبد الله بن خازم]] قُتل عند [[place/tirmidh|الترمذ]] في آخر سنة 85هـ. وكان [[person/uthman-ibn-masud|عثمان بن مسعود]] قد ضيّق عليه. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يروي البلضوري أن [[person/musa-ibn-abdallah-ibn-khazim|موسى بن عبد الله بن خازم]] قتل في [[place/tirmidh|ترميذ]] في نهاية عام 85 ه. [[person/uthman-ibn-masud|عثمان بن مسعود]] لقد ضغطته بقوة. {cite:futuh-buldan-maarif-1407}
 
 ## الحصار
-بعد عزل يزيد بن المهلب وتولية المفضل خراسان، وجّه عثمان بن مسعود فنزل بجزيرة بالترمذ في خمسة عشر ألفاً، وكتب إلى طرخون فقدم عليه. فخرج موسى من المدينة وأوصى أصحابه إن قُتل أن يسلموا المدينة إلى [[person/mudrik-ibn-al-muhallab|مدرك بن المهلب]]. {cite:futuh-buldan-maarif-1407}
+بعد أن أزيح يزيد بن المحلوب وعين المفدال على خراسان، أرسل عثمان بن مسعود قوات وأقام معسكرا على جزيرة في ترميذ مع خمسة عشر ألف رجل، وكتب إلى ترخون الذي جاء إليه. غادر موسى المدينة وأمر رفاقه بأنه إذا قتل يجب أن يسلموا المدينة إلى [[person/mudrik-ibn-al-muhallab|مدرك بن المحل]]. {cite:futuh-buldan-maarif-1407}
 
-## المقتل
-حال الترك والسغد بينه وبين الحصن، وعثر فرسه فسقط. فقصد إليه عثمان وقُتل موسى وأصحابه، ولم ينج غير واحد. وكان الذي أجهز عليه [[person/wasil-ibn-taysala|واصل بن طيسلة العنبري]]. ودُفعت المدينة إلى مدرك. {cite:futuh-buldan-maarif-1407}
+## القتل
+وقف الأتراك والصغديون بينه وبين الحصن، تعثر حصانه وسقط. توجه عثمان إليه، وقتل موسى ورفاقه، ولم ينج سوى واحد منهم. من قضى عليه هو [[person/wasil-ibn-taysala|وسيل بن تيسلا الأنباري]]. تم تسليم المدينة إلى مودريك. {cite:futuh-buldan-maarif-1407}

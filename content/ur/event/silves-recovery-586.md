@@ -2,15 +2,16 @@
 id: event/silves-recovery-586
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/silves-recovery-586.md}
 ---
-## خلاصہ
-مقری روایت کرتے ہیں کہ 586 ہجری میں موحدی یعقوب المنصور کو خبر ملی کہ فرنگیوں نے [[place/silves|شلب]] پر قبضہ کر لیا ہے، تو وہ خود اس طرف روانہ ہوئے، اس کا محاصرہ کیا اور اسے فتح کیا۔ {cite:nafh-tib-maqqari p. 384}
+## جائزہ
+المقری ذکر کرتا ہے کہ 586 ہجری میں یعقوب المنصور الموحیدی کو خبر ملی کہ فرانکوں نے اسے قبضے میں لے لیا ہے [[place/silves|جنگلات]]. وہ خود وہاں گیا، اس کا محاصرہ کیا اور دوبارہ گرفتار کیا۔ {cite:nafh-tib-maqqari p. 384}
 
-## بازیابی
-المنصور نے فوراً موحدین اور عربوں کا ایک لشکر بھیجا، جس نے چار شہر فتح کیے جنہیں فرنگیوں نے اس سے چالیس سال پہلے مسلمانوں سے چھین لیا تھا۔ {cite:nafh-tib-maqqari p. 384}
+## بحالی
+المنصور نے فورا ایک فوج بھیجی جس میں الموحدین اور عربوں شامل تھے، جنہوں نے چار شہر دوبارہ حاصل کیے جو فرانکوں نے چالیس سال قبل مسلمانوں سے چھین لیے تھے۔ {cite:nafh-tib-maqqari p. 384}
 
-## صلح
-طلیطلہ کے حاکم کو اس سے خوف ہوا تو اس نے صلح کی درخواست کی، چنانچہ المنصور نے اس کے ساتھ پانچ سال کے لیے صلح کر لی۔ {cite:nafh-tib-maqqari p. 384}
+## جنگ بندی
+اپنی اتھارٹی سے خوفزدہ ہو کر، سید تولیڈو نے جنگ بندی کی درخواست کی، اور ان کے درمیان پانچ سالہ جنگ بندی طے پائی۔ {cite:nafh-tib-maqqari p. 384}
 
-قائد: [[person/yaqub-al-mansur-al-muwahhidi|یعقوب المنصور]]۔ اور تاریخ اخذ شدہ تبدیلی ہے۔
+رہنما ہے [[person/yaqub-al-mansur-al-muwahhidi|یعقوب المنصور]]. تاریخ کو رعایت کے ذریعے تبدیل کیا جاتا ہے۔

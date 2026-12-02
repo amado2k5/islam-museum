@@ -2,16 +2,16 @@
 id: event/yazid-ii-forty-days
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/yazid-ii-forty-days.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/yazid-ii-forty-days.md}
 ---
-## Özet
-El-Suyuti, [[person/yazid-ibn-abd-al-malik|Yezid bin Abdülmelik']] in hükümdara şöyle dediğini anlatır: '[[person/umar-ibn-abd-al-aziz|Ömer bin Abdülaziz'in örneğini takip]] et.' {cite:tarikh-khulafa-minhaj-1434 p. 399}
+## Genel Bakış
+Al-Suyuti şöyle anlatıyor ki, [[person/yazid-ibn-abd-al-malik|Yezid bin Abdülmelik]] İktidara geldiğinde şöyle dedi: "Davranışlarına göre yargıladı [[person/umar-ibn-abd-al-aziz|Ömer bin Abdülaziz]]." {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
 ## Tanıklar
-Kırk şeyh getirildi ve halifelerin hesap vermeyeceğine veya cezalandırılmayacağına tanıklık etti. Al-Suyuti bunu bildiriyor ve burada hüküm verilmeden iletilen bir rapordur. {cite:tarikh-khulafa-minhaj-1434 p. 399}
+Kırk şeyh ona getirildi ve halifeler için hesaplaşma ya da ceza olmadığını ifade ettiler. Bu, Al-Suyuti anlattığıdır ve bu rapor burada yargılanmadan iletilir. {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
 ## Dönüş
-El-Süyuti, İbn el-Mecşun'dan bildirir ki, Yazid, Ömer biyografisinden sonra kırk gün kaldı ve sonra değişti. {cite:tarikh-khulafa-minhaj-1434 p. 399}
+El-Suyuti, İbn el-Mejşun'dan Ömer yüzünden hükümdarlığını kırk gün uzattığını, sonra ondan saptığını anlatır. {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
-Burada bahsedilmeyen şey: o biyografinin yerini ne aldı. Ek bir kaynak gerekiyor.
+Burada ele alınmayan şey: bu davranışın yerini ne aldı. Bunun ek bir kaynağa ihtiyacı var.

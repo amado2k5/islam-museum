@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-second-inequality-from-the-moons-elongation
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-second-inequality-from-the-moons-elongation.md}
 ---
 ## موجز
-الاختلاف الثاني الذي يتبع بُعد القمر عن الشمس يبلغ في أكثر ما وجده الراصدون نحو جزءين وثلثي جزء، فإذا جُمع مع الاختلاف المفرد بلغ المجموع نحو سبعة أجزاء وأربعين دقيقة. {cite:zij-sabi-nallino-byblion p.79}.
+أما عدم المساواة الثانية، التي تتبع استطالة القمر بالنسبة للشمس، فتصل إلى حوالي ثلثي وثلثي الحدود في أكبر حالة يلاحظها المراقبون. وبالإضافة إلى هذا التفاوت الفريد، يصل المجموع إلى حوالي سبعة أجزاء وأربعين دقيقة. {cite:zij-sabi-nallino-byblion p.79}.
 
-## الرصد والجمع
-يذكر البتاني أنه رصد كسوفات قمرية كثيرة بأوقاتها ووسطها، فوجد مقدار الاختلاف المفرد كما وصفه، ثم يبيّن أن الاختلافين معاً يقاربان سبعة أجزاء وأربعين دقيقة، وهو المجموع الذي يُحسب في الجداول. {cite:zij-sabi-nallino-byblion p.79}.
+## الملاحظة والمجموع
+يدعي أنه رصد العديد من خسوفات القمر، وحدد أوقاتها وبيئتها، ووجد التفاوت الفريد كما هو موصوف. ثم يوضح أن هذين التفاوتين معا يشكلان حوالي سبعة أجزاء وأربعين دقيقة، وهو المجموع المستخدم في الجداول. {cite:zij-sabi-nallino-byblion p.79}.

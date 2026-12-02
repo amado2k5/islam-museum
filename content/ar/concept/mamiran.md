@@ -1,29 +1,31 @@
 ---
 id: concept/mamiran
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/mamiran.md}
 ---
 
 ## الماهية والاختيار
-خشب كعقد مائلة إلى السواد فيها انعطاف قليل، وهو أحد من عروق الصباغين {cite:canon-ibn-sina-print-v1 p.569}.
+عقد خشبية تميل إلى السواد مع انحناء طفيف، أكثر حدة من جذور الصباغين {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## الطبع
-حار يابس في آخر الثانية {cite:canon-ibn-sina-print-v1 p.569}.
+ساخن وجاف في نهاية الدرجة الثانية {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## الأفعال والخواص
-جال منق {cite:canon-ibn-sina-print-v1 p.569}.
+التطهير والتنقية {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## الزينة
-يجلو بياض الأظفار {cite:canon-ibn-sina-print-v1 p.569}.
+ينظف بياض الأظافر {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## أعضاء الرأس
-عصارته تجلب الرطوبة الغليظة من الرأس وتنقي فضول الدماغ، وأصله نافع من وجع الأسنان {cite:canon-ibn-sina-print-v1 p.569}.
+عصيرته تسحب رطوبة كثيفة من الرأس وتنقي فائض الدماغ، وجذوره تساعد في تخفيف ألم الأسنان {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## أعضاء العين
-ينقي البياض في العين ويحد البصر إذا اكتحل به، ويجلو الرطوبة الغليظة وخاصة عصارته {cite:canon-ibn-sina-print-v1 p.570}.
+ينقي بياض العين ويشحذ البصر عند استخدامه كحل، وينظف الأخلاط الكثيفة، خاصة عصيرته {cite:canon-ibn-sina-print-v1 p.570}.
 
 ## أعضاء الغذاء
-أصله نافع من اليرقان {cite:canon-ibn-sina-print-v1 p.570}.
+جذوره تساعد على اليرقان {cite:canon-ibn-sina-print-v1 p.570}.
 
 ## أعضاء النفض
-ينفع من المغص وفيه إدرار {cite:canon-ibn-sina-print-v1 p.570}.
+يساعد على المغص ويعزز البول {cite:canon-ibn-sina-print-v1 p.570}.

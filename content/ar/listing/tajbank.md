@@ -1,18 +1,19 @@
 ---
 id: listing/tajbank
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/listing/tajbank.md}
 ---
 
 ## موجز
-بنك تاج ثاني بنك لا ربوي في نيجيريا، يعمل وفق مبادئ الصيرفة الإسلامية، ومقره أبوجا العاصمة. {cite:wikipedia-tajbank-en}
+تعد TAJBank Limited ثاني بنك غير ذو فوائد في نيجيريا، تعمل وفقا لمبادئ البنوك الإسلامية ويقع مقرها الرئيسي في أبوجا، العاصمة. {cite:wikipedia-tajbank-en}
 
-## النشأة
-أُسس سنة 2019، ونال في 3 يوليو 2019 ترخيص البنك المركزي النيجيري للعمل بنكا إقليميا، وبدأ العمل في 2 ديسمبر 2019 بمكاتب وفروع في أبوجا. {cite:wikipedia-tajbank-en} وافتتح فرعه الثاني في كانو في 12 ديسمبر 2019، ضمن توسعه إلى المدن الأخرى. {cite:wikipedia-tajbank-en}
+## الأصول
+تأسس في عام 2019؛ وفي 3 يوليو 2019 حصل على ترخيص من البنك المركزي النيجيري للعمل كبنك إقليمي، وفي 2 ديسمبر 2019 بدأ عمله بمكاتب وفروع في أبوجا. {cite:wikipedia-tajbank-en} افتتحت فرعها الثاني في كانو في 12 ديسمبر 2019 مع توسعه إلى مدن أخرى. {cite:wikipedia-tajbank-en}
 
-## الصكوك
-شارك في الإعلان عن إصدار صكوك حكومية نيجيرية بقيمة 150 مليار نيرة سنة 2020. {cite:wikipedia-tajbank-en}
+## صكوك
+في عام 2020 شاركت في الإعلان عن إصدار بقيمة 150 مليار نايرا من صكوك الحكومة النيجيرية. {cite:wikipedia-tajbank-en}
 
 ## المراجع
-- ويكيبيديا الإنجليزية، «TAJBank»، المراجعة 1376869804. {cite:wikipedia-tajbank-en}
+- ويكيبيديا الإنجليزية، "TAJBank"، مراجعة 1376869804. {cite:wikipedia-tajbank-en}

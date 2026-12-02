@@ -1,10 +1,12 @@
 ---
 id: event/dahhak-takes-kufa-127
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/dahhak-takes-kufa-127.md}
 ---
-## موجز
-عند الطبري في رواية الخياط، لما استقام الشام لمروان بن محمد ⁦([[person/marwan-ibn-muhammad|مروان بن محمد]])⁩ وجّه ابن هبيرة والياً على العراق. فصالح [[person/abdallah-ibn-umar-ibn-abd-al-aziz|عبد الله بن عمر بن عبد العزيز]] عامل الكوفة [[person/al-dahhak-ibn-qays-al-shaybani|الضحاك بن قيس الشيباني]] أمير الخوارج، على أن يكون للضحاك ما غلب عليه من الكوفة وسوادها، ولابن عمر واسط وميسان وتستر والأهواز وفارس. {cite:tabari-khayyat-part2 p.641}
+## نظرة عامة
+في رواية الخيات، عندما استوطنت سوريا [[person/marwan-ibn-muhammad|مروان بن محمد]]، أرسل ابن حبيرة ليكون حاكم العراق. [[person/abdallah-ibn-umar-ibn-abd-al-aziz|عبد الله بن عمر بن عبد العزيز]]، حاكم الكوفة، أبرم السلام مع [[person/al-dahhak-ibn-qays-al-shaybani|الضحك بن قيس الشيباني]]، أمير الخوارج، بشروط أن يحصل الدحاك على ما استولى عليه من الكوفة وأراضيها المحيطة، وأن يحصل ابن عمر على واسط وميسان وطستار والأهواز وفارس. {cite:tabari-khayyat-part2 p.641}
 
-وأخذ الضحاك الموصل في ذي القعدة. ثم قاتل ابن هبيرة بغزة أياماً، وقُتل من رؤساء أصحابه، وانهزمت الخوارج. وجمع منصور بن جمهور أهل الكوفة فقاتلهم ابن هبيرة وهزمهم، ثم نزل الكوفة ونفى عنها الخوارج. {cite:tabari-khayyat-part2 p.642} {cite:tabari-khayyat-part2 p.643}
+## القتال
+استولى الضحك على الموصل في ذو القاعدة. ثم قاتل ابن حبيرة في غزة لأيام، قتل بعض رؤساته، وهزم الخوارج. جمع منصور بن جمهر أهل الكوفة وقاتلهم، وهزمهم ابن هبيرة، ثم نزل إلى الكوفة وطرد الخوارج منها. {cite:tabari-khayyat-part2 p.642} {cite:tabari-khayyat-part2 p.643}

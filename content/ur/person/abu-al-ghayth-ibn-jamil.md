@@ -2,10 +2,11 @@
 id: person/abu-al-ghayth-ibn-jamil
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-al-ghayth-ibn-jamil.md}
 ---
-## خلاصہ
-ابو الغیث ابن جمیل، یمن کے شیوخ کا شیخ؛ ابتدا میں بدمعاش راہزن تھا — ایک قافلے کی گھات میں بیٹھا تھا کہ ہاتف کی آواز آئی: "اے آنکھ والے، تم پر بھی آنکھ ہے"، جو اس پر ایسا اثر ڈالا کہ اس نے اسے ہلا دیا؛ اللہ کی طرف رجوع ہوا اور سچی ارادت اس پر ظاہر ہوئی۔ {cite:shadharat-dhahab p. 264-265}
+## جائزہ
+ابو الغیث بن جمیل، یمن کے شیخوں کے شیخ، اپنے تعلق کے آغاز میں ایک چالاک چور تھا—قافلے کے انتظار میں اس نے ایک آواز سنی جو چیخ رہی تھی، "چشم کا محافظ، تم پر نظر ہے،" جو اس پر اتنی شدت سے گری کہ وہ ہل گیا؛ اس نے خدا کی طرف رجوع کیا اور اسے اپنے مقصد کی سچائی دکھائی۔ {cite:shadharat-dhahab p. 264-265}
 
-## صحبت
-پہلے شیخ علی بن افلح الزبیدی پھر شیخ علی الاہدل کی صحبت میں رہا؛ ان پڑھ تھا، حقائق پر کلام، شاندار احوال اور ظاہری کرامات رکھتا تھا، اور تصوف پر اس کے بارے میں ایک کتاب لکھی گئی۔ {cite:shadharat-dhahab p. 264-265}
+## ان کی کمپنی
+وہ پہلے شیخ علی بن افلاح الزبیدی کے ساتھ رہے، پھر شیخ علی الاہل کے ساتھ؛ وہ ناخواندہ تھے اور حقائق، حیرت انگیز حالات، اور ظاہری عجائبات پر گفتگو کرتے تھے، اور ان کے بارے میں صوفی ازم پر ایک کتاب لکھی۔ {cite:shadharat-dhahab p. 264-265}

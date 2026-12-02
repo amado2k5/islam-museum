@@ -2,24 +2,24 @@
 id: concept/ray-al-hamam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ray-al-hamam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/ray-al-hamam.md}
 ---
 
 ## Doğa
-Haşişin tohumları mersin tohumuna benzer veya benzer, ancak daha tozludur. Eti renk ve tat olarak soyulmuş mercimeğe benzer, hafif bir tatlılık {cite:canon-ibn-sina-print-v1 p.662} içerir
+Mersinle tohumuna benzer veya ona yakın bir tohum otudur, ancak ondan daha tozludur ve tohumu soyulmuş mercimeğe benzer renk ve tat olarak hafifçe tatlılık içerir {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Baskı
-İlkinde sıcak, ikincisinde nemli ve kuru {cite:canon-ibn-sina-print-v1 p.662}
+Birinci dereceden sıcak, ikinci dereceye kadar nemli ve kuru {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Yaralar ve yaralar
-Sirke ile bandajlanırsa yaraları iyileştirir ve kötü huylu arınmayı önler {cite:canon-ibn-sina-print-v1 p.662}
+Sirke ile kaplandığında yaraları iyileştirir ve kötü huylu ülserlerin yayılmasını engeller. {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Tümörler ve sivilceler
-Flegmatik tümörleri analiz eder {cite:canon-ibn-sina-print-v1 p.662}
+Flegmatik şişlikleri çözer {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Süslemeler
-Pişirme Saç Baskın {cite:canon-ibn-sina-print-v1 p.662}
+Karışımı kaynatmak tüyleri koyulaştırır. {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Rahim, adet dönemi, fetus ve bah (kurucunun yargısı nedeniyle askıya alınmış başlıklı bir transfer)
-Kitap, dalların pişirilmesinin diürlere, adet dönemine, fetüsü dışarı atmasına ve banyo sırasında saç derisindeki zaman zaman kaşıntıyı yatıştırdığını belirtir {cite:canon-ibn-sina-print-v1 p.662}
+Kitap, dallarının kaynatılmasının idrar ve adet dönemini artırdığını, fetüsü dışarı attığını ve yıkandığında özel bölgelerde ortaya çıkan kaşıntıyı yatıştırdığını belirtir {cite:canon-ibn-sina-print-v1 p.662}

@@ -1,14 +1,15 @@
 ---
 id: event/qahir-musicians-ban
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/qahir-musicians-ban.md}
 ---
 ## Summary
-al-Suyuti, in *Tarikh al-Khulafa*, reports that in 321 AH the caliph [[person/al-qahir-billah|al-Qahir Billah]] ordered singing-girls and wine to be prohibited. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+al-Suyuti, in his *Tarikh al-Khulafa*, reports that in 321 H, the caliph [[person/al-qahir-billah|al-Qahir Billah]] ordered the prohibition of singers and the consumption of wine. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
 
 ## The measures
-Singers were arrested, effeminate men were exiled, instruments of entertainment were broken, and slave-girls who sang were ordered to be sold as "simple" women. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+Singers were arrested, effeminate men exiled, musical instruments destroyed, and it was ordered that slave singers be sold as mere women. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
 
-## The author's remark
-al-Suyuti adds that al-Qahir, despite all this, did not sober up from drink and never tired of listening to singing. This is the author's own remark. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+## The author's observation
+al-Suyuti adds that al-Qahir, despite all this, could not control himself and continued to listen to the songs with pleasure. This is the author's personal observation. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}

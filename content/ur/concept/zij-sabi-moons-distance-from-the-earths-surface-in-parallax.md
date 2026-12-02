@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moons-distance-from-the-earths-surface-in-parallax
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moons-distance-from-the-earths-surface-in-parallax.md}
 ---
 ## خلاصہ
-البتانی کہتے ہیں کہ جب زمین کا نصف قطر ایک جزو ہو تو چاند کا زمین سے سب سے دور فاصلہ ساٹھ اجزاء ہے، اور زمین کی سطح سے فاصلہ اسی سے نکلتا ہے؛ فلکِ تدویر کا نصف قطر اس مقام پر اسکین میں مشکل سے پڑھا جاتا ہے، اس لیے اس کا عدد یہاں درج نہیں کیا گیا۔ {cite:zij-sabi-nallino-byblion p.116}۔
+الباطانی کہتے ہیں کہ چاند کا زمین سے سب سے دور فاصلہ ساٹھ حصے ہے جب زمین کا رداس ایک حصہ ہو؛ زمین کی سطح سے اس کا فاصلہ اسی سے طے ہوتا ہے۔ اس مرحلے پر حلقے کا رداس سروے میں پڑھنا مشکل ہے، اس لیے اس کا تعداد یہاں درج نہیں ہے۔ {cite:zij-sabi-nallino-byblion p.116}.
 
-## حساب کے لیے کیا لازم ہے
-جب فلکِ تدویر کا مرکز بُعدِ اَبعد کے نقطے پر ہو تو چاند کا زمین کے مرکز سے سب سے دور فاصلہ وہ مقدار ہے جس سے زمین کی سطح سے منظر نکالا جاتا ہے؛ یہ حساب کسوفات میں اختلاف مکمل کرنے کی شرط ہے۔ {cite:zij-sabi-nallino-byblion p.116}۔
+## اکاؤنٹ کی ضروریات
+جب دائرے کا مرکز دور دراز نقطے پر ہو، تو چاند کا زمین کے مرکز سے سب سے دور کا فاصلہ وہ شکل ہے جو زمین کی سطح سے دیکھنے کے لیے استعمال ہوتی ہے؛ یہ حساب گرہن کے تھیوسومیٹک حصے کو مکمل کرنے کی شرط ہے۔ {cite:zij-sabi-nallino-byblion p.116}.

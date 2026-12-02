@@ -2,12 +2,12 @@
 id: exhibit/pathway-g11-chw3m-rise-of-islam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/exhibit/pathway-g11-chw3m-rise-of-islam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/exhibit/pathway-g11-chw3m-rise-of-islam.md}
 ---
 
-## Özet
-CHW3M için bir kurs programı, Arap Yarımadası'nda yeni bir toplumun ortaya çıkışını ve bunun bir yüzyıl içinde Endülüs'ten Orta Asya'ya uzanan bir devlete dönüşümünü takip ediyor: Bağlam, Vahiy, Göç, Medine Belgesi, İlk Savaşlar, Raşidun Halifeliği ve Emevi Şamı.
+## Genel Bakış
+CHW3M rotası, Arap Yarımadası'nda yeni bir toplumun yükselişini ve bir asırdan fazla sürede Endülüs'ten Orta Asya'ya uzanan bir devlete dönüşümünü takip ediyor: Yer, Vahiy Hicri Vahiy, Medine'nin Anayasası, İlk Savaşlar, Doğru Yönlendirilen Halifelik ve Emevi Şam.
 
 ## Öğretmen için
-Yarım derste yetmiş beş dakika: sekiz adım ikili okunur, çalışma kağıdı için yirmi dakika kalır. Anlatılan tarihler müzede anlatıcı olarak işaretlenir; bu, A eksenindeki "rehber" kavramına iyi bir giriştir.
+Yetmiş beş dakika, bir buçuk ders üzerinde: sekiz adım çiftler halinde okunur, çalışma kağıdı için yirmi dakika kalır. Geleneksel tarihler müzede geleneksel olarak işaretlenir: A bantındaki delil kavramına girmek için iyi bir yol.

@@ -2,10 +2,14 @@
 id: concept/tarsim-restriction-of-movement
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/tarsim-restriction-of-movement.md}
 ---
 ## خلاصہ
-ترسیم کسی شخص کی آزادی تنگ کرنا اور اس کی حرکت محدود کرنا ہے۔ قید یا ترسیم میں رکھے گئے شخص کے اقرار پر گواہی جائز نہیں، کیونکہ اکراہ کی علامت موجود ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4963}
+حد بندی کا مطلب ہے شخص کو محدود کرنا اور اس کی نقل و حرکت کو محدود کرنا، اور اس شخص کے اعلان کی گواہی دینا جائز نہیں کیونکہ اس میں جبر کی علامت موجود ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4963}
 
-## حکم
-قید یا ترسیم میں رہنے والے کا ایسا اقرار جو سزا کا باعث ہو، معتبر نہیں۔ اکراہ کی دعوی کو اس وقت قبول کیا جائے گا جب اس پر قرینہ ہو، جیسے دھمکی، قید یا مال لینا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4963}
+## تعریف
+لسانیات میں، 'راسم' ایک فعل اسم ہے، اور 'رسم' کے ایک معنی 'تک' ہیں، اور یہ مجازی طور پر کسی کام کرنے کے حکم کی طرف اشارہ کرتا ہے۔ فقہی اصطلاحات میں، 'راسم' کا مطلب ہے کسی شخص کو محدود کرنا اور اس کی حرکت کو محدود کرنا، تاکہ وہ ایک جگہ سے دوسری جگہ نہ جا سکے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4963}
+
+## فیصلہ
+قیدی اور سرکاری تحویل میں موجود شخص کے اعتراف کی گواہی دینا جبر کی علامت کی موجودگی کی وجہ سے جائز نہیں، اور نہ ہی سزا کے مستحق حق کا اعتراف کرنا جائز ہے۔ اولی النہحہ کے مطالبات کی وضاحت میں، اعتراف پر جبر کو اس کے ثبوت کے ساتھ قبول کیا جاتا ہے، جیسے دھمکی، رجسٹریشن، قید یا پیسے لینا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4963}

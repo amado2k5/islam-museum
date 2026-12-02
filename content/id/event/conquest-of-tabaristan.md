@@ -2,10 +2,11 @@
 id: event/conquest-of-tabaristan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/conquest-of-tabaristan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-tabaristan.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa Utsman mengangkat [[person/said-ibn-al-as|Sa'id ibn al-Sebagai]] gubernur Kufa pada tahun 29. Marzban Tus menulis surat kepadanya dan [[person/abd-allah-ibn-amir|Abdullah ibn Amir]], gubernur Basra, mengundang mereka ke Khorasan dengan syarat siapa pun yang menang akan memerintahnya. Ibn Amir mendahuluinya, dan Sa'id menyerbu [[place/tabaristan|Tabaristan]]. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Al-Baldhuri menceritakan bahwa Othman menunjuk [[person/said-ibn-al-as|Saeed bin Al-As]] kepada Kufa pada tahun 29 H. Patriarkat menulis kepadanya di Tus dan kepada [[person/abd-allah-ibn-amir|Abdullah bin Amir]], gubernur Basra, dan mengundang mereka ke Khorasan dengan syarat ia menunjuk seorang raja atas wilayah itu yang akan menang. Putra Amir tiba lebih dulu, dan Sa'id melancarkan serangan [[place/tabaristan|Tabaristan]]. {cite:futuh-buldan-maarif-1407}
 
-Dikatakan bahwa [[person/hasan-ibn-ali|Al-Hasan]] dan [[person/husayn-ibn-ali|Al-Husayn]], putra-putra Ali, ikut bersamanya dalam ekspedisi itu. Dikatakan bahwa ia menyerbu kota itu tanpa surat yang diterimanya. Ia menaklukkan Tamisa dan Amina, serta Saleh, raja Jurjan, dengan dua ratus ribu dirham. {cite:futuh-buldan-maarif-1407}
+## Kampanye
+Dikatakan bahwa [[person/hasan-ibn-ali|Al-Hassan]] و [[person/husayn-ibn-ali|Al-Hussein]] Putra-putra Ali ikut bersamanya dalam kampanye tersebut. Dikatakan juga bahwa ia menyerangnya tanpa menerima pesan. Ia mengambil Tomisa dan Manmana serta berdamai dengan raja Gorjan dengan imbalan dua ratus ribu dirham. {cite:futuh-buldan-maarif-1407}

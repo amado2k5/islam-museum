@@ -2,14 +2,14 @@
 id: event/qahir-musicians-ban
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/qahir-musicians-ban.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/qahir-musicians-ban.md}
 ---
 ## Ringkasan
-Al-Suyuti menceritakan dalam 'Tarikh al-Khulafa' bahwa pada tahun 321 H, Khalifah [[person/al-qahir-billah|al-Qahir Billah memerintahkan]] larangan anggur dan anggur. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+Al-Suyuti menyebutkan dalam *Sejarah Khalifah* bahwa pada tahun 321 H, Khalifah [[person/al-qahir-billah|Al-Qahir Billah]] Ia memerintahkan larangan penyanyi dan konsumsi anggur. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
 
 ## Prosedur
-Ia menangkap penyanyi, mengasingkan wanita feminin, merusak alat hiburan, dan memerintahkan penjualan penyanyi budak sebagai orang yang naif. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+Penyanyi ditangkap, pria wanita diasingkan, alat musik dihancurkan, dan penyanyi diperintahkan untuk dijual sebagai budak hanya sebagai wanita. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
 
-## Catatan Buku Kerja
-Al-Suyuti menambahkan bahwa Al-Qahir, bagaimanapun, tidak pernah terbangun dari mabuk maupun berhenti mendengarkan nyanyian. Ini adalah pengamatan penulis sendiri. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}
+## Catatan Penulis
+Al-Sayouti menambahkan bahwa Al-Qahir, meskipun begitu, tidak bisa mengendalikan dirinya dan terus mendengarkan lagu-lagu itu dengan penuh kesenangan. Ini adalah catatan pribadi penulis. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}

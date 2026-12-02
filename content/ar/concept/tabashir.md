@@ -1,32 +1,34 @@
 ---
 id: concept/tabashir
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/tabashir.md}
 ---
 
 ## الماهية
-هو أصول القنا المخرّقة، يقال إنها تحرق لاحتكاك أطرافها عند عصوف الرياح بها، وهذا يكون في بلاد الهند. {cite:canon-ibn-sina-print-v1 p.498}
+جذور القصب المثقوب، التي يقال إنها تحترق لأن أطرافها تحتك ببعضها عندما تهب الرياح من خلاله؛ هذا يحدث في أرض الهند. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## الطبع
-بارد في الثانية، يابس في الثالثة. {cite:canon-ibn-sina-print-v1 p.498}
+بارد من الدرجة الثانية وجاف من الدرجة الثالثة. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## الأفعال والخواص
-فيه قبض ودفع، وقليل تحليل. وتبريده أكثر، وتحليله لمرارة يسيرة فيه، فمن تحليله وقبضه يشتد تجفيفه، وهو مركّب القوى كالورد. {cite:canon-ibn-sina-print-v1 p.498}
+له قابض وطرد، وقليل من قوة الذوبان. برودته أقوى، وذوبانها يأتي من مرارة صغيرة فيه؛ ومن خلال ذوبانها وقابضه يزداد جفافه قوة. قواه مختلطة، مثل الورد. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## أعضاء الرأس
-ينفع من القلاع، وينفع من التوحش. {cite:canon-ibn-sina-print-v1 p.498}
+يساعد القلاعة، ويساعد الحالة التي يسميها الكتاب "تاواهوش"، أي الرعب أو الحزن. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## أعضاء العين
-ينفع من أورام العين الحارة. {cite:canon-ibn-sina-print-v1 p.498}
+يساعد في تخفيف تورم العين الساخن. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## أعضاء الصدر
-يقوّي القلب، وينفع من الخفقان الحار. {cite:canon-ibn-sina-print-v1 p.498}
+يقوي القلب ويساعد على الخفقان الساخن. {cite:canon-ibn-sina-print-v1 p.498}
 
-## أعضاء الغذاء
-نافع من العطش والقيء والتهاب المعدة وضعفها، ويمنع انصباب الصفراء إليها. {cite:canon-ibn-sina-print-v1 p.498}
+## أعضاء الهضم
+يساعد على العطش والقيء والتهاب المعدة وضعفها، ويمنع تدفق الصفراء إلى المعدة. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## أعضاء النفض
-يمنع الخلط الصفراوي. {cite:canon-ibn-sina-print-v1 p.498}
+يمنع الشعور بالفكاهة الصفراء. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## الحميات
-يمنع من الحميات الحادة. {cite:canon-ibn-sina-print-v1 p.498}
+يمنع الحمى الحادة. {cite:canon-ibn-sina-print-v1 p.498}

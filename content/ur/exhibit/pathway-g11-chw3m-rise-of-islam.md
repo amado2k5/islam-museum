@@ -2,11 +2,12 @@
 id: exhibit/pathway-g11-chw3m-rise-of-islam
 lang: ur
 source_lang: ar
-translators: ["Claude Fable 5.1 (claude-fable-5-1), draft translation from the Arabic"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/exhibit/pathway-g11-chw3m-rise-of-islam.md}
 ---
 
-## خلاصہ
-CHW3M کا ایک راستہ جو عرب میں ایک نئی برادری کے عروج اور ایک صدی میں اندلس سے وسطی ایشیا تک پھیلی ریاست میں اس کی تبدیلی کا پیچھا کرتا ہے: پس منظر، وحی، ہجرت، میثاقِ مدینہ، پہلی جنگیں، خلافتِ راشدہ اور اموی دمشق۔
+## جائزہ
+CHW3M کا راستہ جزیرہ نما عرب میں ایک نئے معاشرے کے عروج کی پیروی کرتا ہے اور ایک صدی میں اس کی ریاست میں تبدیلی کی پیروی کرتا ہے جو اندلس سے وسطی ایشیا تک پھیلی ہوئی ہے: جگہ، وحی ہجری وحی، مدینہ کا آئین، پہلی جنگیں، صحیح رہنمائی والا خلافت، اور اموی دمشق۔
 
 ## استاد کے لیے
-پچھتر منٹ ڈیڑھ پیریڈ میں: آٹھ مرحلے جوڑوں میں پڑھے جاتے ہیں، بیس منٹ ورک شیٹ کے لیے بچتے ہیں۔ روایتی تاریخیں میوزیم میں روایتی قرار دی گئی ہیں؛ یہ شاخ A کے «شواہد» کے تصور کا اچھا دروازہ ہے۔
+ڈیڑھ سبق میں پچھتر منٹ: آٹھ مراحل جوڑوں میں پڑھے جاتے ہیں، اور ورک شیٹ کے لیے بیس منٹ باقی ہیں۔ میوزیم میں روایتی تاریخیں روایتی کے طور پر نشان زد ہیں: ٹیپ A میں شواہد کے تصور کو سمجھنے کا اچھا طریقہ۔

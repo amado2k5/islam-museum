@@ -1,16 +1,17 @@
 ---
 id: event/ajlan-sack-of-medina-829
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/ajlan-sack-of-medina-829.md}
 ---
-## موجز
-تذكر «شذرات الذهب» أنه في سنة 829هـ نهب عامل المدينة المنورة عجلان بن ثابت المدينة، لما بلغه أنه عُزل بابن عمه حسن بن جماز. {cite:shadharat-dhahab p. 195-196}
+## نظرة عامة
+يذكر "شذرة الذهب" أنه في عام 829 ه، نهب عجلان بن ثابت، حاكم المدينة، المدينة عندما علم أنه أزيل لصالح ابن عمه حسن بن جماز. {cite:shadharat-dhahab p. 195-196}
 
 ## ما جرى
-هدم عجلان أكثر بيوت المدينة وحرّق. وتقول «الشذرات» إنه سلّم منه بيوت من تسميهم الرافضة، وأقام قاضياً من هذا المذهب يقال له الصيقل. وهذا التوصيف من عبارة المصدر. {cite:shadharat-dhahab p. 195-196}
+هدم العجلان وأحرق معظم بيوت المدينة. تقول "الشدارات" إنه عفا عن بيوت من يسمونهم الرافيدة، وعين قاضيا رجلا من تلك العقيدة يدعى السقل. هذا الوصف هو صياغة المصدر نفسه. {cite:shadharat-dhahab p. 195-196}
 
-لم يسلم من أرباب الخدم إلا القاضي الشافعي، لأنه استجار بقريب لعجلان يقال له مانع فأجاره. {cite:shadharat-dhahab p. 195-196}
+ومن بين شاغلي المناصب، لم يعفى القاضي الشافعي فقط، لأنه لجأ إلى قريب عجلان يدعى مانيع، الذي منحه الحماية. {cite:shadharat-dhahab p. 195-196}
 
 ## ملاحظات
-التاريخ الميلادي مشتق، ويحتاج إلى مصدر إضافي.
+تم اشتقاق التاريخ الغريغوري، ويحتاج إلى مصدر إضافي.

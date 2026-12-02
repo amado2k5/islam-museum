@@ -1,11 +1,12 @@
 ---
 id: concept/zij-sabi-parallax-by-hours-from-the-meridian
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-parallax-by-hours-from-the-meridian.md}
 ---
 ## موجز
-يبين البتاني أن اختلاف المنظر في الجداول يتغير بحسب بُعد الجزء الذي فيه القمر عن خط وسط السماء بالساعات المعتدلة، فيُعرف بُعد الجزء بساعات، ثم يُدخل في جداول الاختلاف لإقليم عرض البلد. {cite:zij-sabi-nallino-byblion p.124}.
+يظهر البطاني أن اختلاف المنظر في الجداول يختلف مع المسافة، بساعات متساوية، لدرجة القمر بالنسبة للخط الأوسط السماوي. يتم تحديد هذه المسافة بالساعات وتسجل في جداول الاختلاف النظري للمناخ الأقرب إلى خط عرض الموقع. {cite:zij-sabi-nallino-byblion p.124}.
 
-## اتجاه الساعات
-إذا كان القمر قرب الغرب من خط وسط السماء تُطلب الساعات بعد الزوال، وإذا كان في جهة المشرق تُطلب الساعات التي قبل الزوال، على أن تكون الساعات أقل من الساعات المرسومة في آخر الجداول. {cite:zij-sabi-nallino-byblion p.124}.
+## التوجيه الساعي
+إذا كان القمر غرب منتصف السماء، يتم البحث عن الساعات بعد الظهر؛ وإذا كان في الشرق، يتم البحث عنها قبل الظهر، بشرط أن تكون الساعات أقل من ساعات الصفوف الأخيرة في الطاولات. {cite:zij-sabi-nallino-byblion p.124}.

@@ -1,23 +1,25 @@
 ---
 id: concept/qinnab
 lang: ar
-source_lang: ar
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/qinnab.md}
 ---
 
 ## الماهية
-تقول الحاشية إن القنب هو الشهدانج، وتحيل في ذلك على كتاب المعتمد في الأدوية المفردة للملك المظفر يوسف بن عمر بن علي بن رسول {cite:canon-ibn-sina-print-v1 p.653}
+تقول ملاحظة المحرر إن القينب هو شهدانج، وتشير إلى كتاب المعتد في العدوية المفردة للملك المظفر يوسف بن عمر بن علي بن رسول {cite:canon-ibn-sina-print-v1 p.653}
 
 ## الأفعال والخواص
-بزره يطرد الرياح ويجفف، وهو عسر الانهضام رديء الخلط قوي الإسخان، ومقلوه أقل ضررا، والسكنجبين السكري يدفع ضرره {cite:canon-ibn-sina-print-v1 p.653}
+بذرته تطرد الرياح وتجفف؛ يصعب هضمها، وله مزحة سيئة وساخن بشدة؛ البذور المحمصة أقل ضررا، والساكانجابين المحلى يصد ضررها {cite:canon-ibn-sina-print-v1 p.653}
 
 ## الأورام والبثور
-طبيخ أصول البري منه ضماد للأورام الحارة والحمرة {cite:canon-ibn-sina-print-v1 p.654}
+غلي جذور النوع البري هو كمادة للتورمات الساخنة والقمح {cite:canon-ibn-sina-print-v1 p.654}
 
 ## أعضاء الرأس
-تنفع عصارته ودهنه لوجع الأذن، ويغسل بعصارة ورقه الرأس، وبزره مصدع لشدة إسخانه وتبخيره {cite:canon-ibn-sina-print-v1 p.654}
+عصيرته وزيتها تفيدان ألم الأذن؛ يغسل الرأس بعصير أوراقه؛ وبذوره تسبب صداعا بسبب حرارته القوية وبخارها {cite:canon-ibn-sina-print-v1 p.654}
 
 ## أعضاء الغذاء
-حبه عسر الانهضام رديء للمعدة {cite:canon-ibn-sina-print-v1 p.654}
+بذوره صعبة الهضم وضارة للمعدة {cite:canon-ibn-sina-print-v1 p.654}
 
 ## الرحم والطمث والجنين والباه ⁦(نقل موسوم، معلّق لحكم المؤسس)⁩
-يذكر الكتاب أن بزره إذا استكثر منه قطع المني {cite:canon-ibn-sina-print-v1 p.654}
+يذكر الكتاب أن بذرته، إذا تناولت كثيرا، تقطع السائل المنوي {cite:canon-ibn-sina-print-v1 p.654}

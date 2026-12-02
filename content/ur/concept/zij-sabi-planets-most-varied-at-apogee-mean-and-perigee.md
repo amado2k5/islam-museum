@@ -2,10 +2,11 @@
 id: concept/zij-sabi-planets-most-varied-at-apogee-mean-and-perigee
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-planets-most-varied-at-apogee-mean-and-perigee.md}
 ---
 ## خلاصہ
-پانچوں سیارے اپنے فلکِ تدویر کے تین مقامات پر سب سے زیادہ متحیر ہوتے ہیں: جب سیارہ بُعدِ اَبعد کے نقطے پر ہو، جب وہ بُعدِ اوسط کے نقطے پر ہو، اور جب بُعدِ اقرب کے نقطے پر ہو؛ باقی مقامات پر فلکِ تدویر کا مرکز خارج المرکز پر دونوں بُعدوں کے درمیان ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.99}۔
+یہ پانچ سیارے اکثر اپنے مدار کی جگہ میں تین مقامات پر الجھ جاتے ہیں: اگر سیارہ سب سے دور دراز نقطہ جہت کے ساتھ سیدھ میں ہو، اگر وہ مرکزی جہت کے مرکز کے ساتھ سیدھ میں ہو، اور اگر وہ قریب ترین دور کے نقطے کے ساتھ سیدھ میں ہو، اور کہیں اور ہو، تو مدار کا مرکز دونوں جہتوں کے درمیان بیرونی مدار میں ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.99}.
 
-## رصد سے تصدیق
-وہ کہتے ہیں کہ انہوں نے سیاروں کی طولی حرکات کا رصد جانچا، اور جو پرکھا اسے جداول میں درج کیا، بعد اس کے کہ ہر سیارے کے طول میں وہ تصحیح شامل کی جو انہیں ملی۔ {cite:zij-sabi-nallino-byblion p.99}۔
+## مانیٹرنگ کے ساتھ تصدیق
+البطانی نے ذکر کیا کہ انہوں نے نظر آنے والے سیاروں کی لمبائی میں حرکات کا مشاہدہ کیا اور ہر طولی حرکت کے لیے اصلاحات شامل کرنے کے بعد جدولوں میں اس کی تصدیق کی۔ {cite:zij-sabi-nallino-byblion p.99}.

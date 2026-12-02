@@ -2,11 +2,11 @@
 id: concept/zij-sabi-cube-measure-for-comparing-bodies
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-cube-measure-for-comparing-bodies.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-cube-measure-for-comparing-bodies.md}
 ---
 ## Özet
-Al-Battani, cisimlerin boyutlarını karşılaştırmak için küpü kullanır; yani uzunluğun genişlik ve derinlikle çarpımını oluşturur: Güneş'in nesnesinin Dünya'nın yaklaşık yüz altmış altı katı ve çeyrek katı büyüklüğünde olduğunu gösterir ve aynı zamanda ay ile karşılaştırılır. {cite:zij-sabi-nallino-byblion p.90}.
+Kübik battaniye, yani uzunlukla genişlik ve derinlik çarpımı ile çarpıldığında, nesnelerin boyutlarını karşılaştırmak için kullanılır. Güneşin gövdesinin Dünya'nın yaklaşık yüz altı sekizde biri büyüklüğüne eşit olduğu ve aynı şekilde ay ile karşılaştırıldığı görülür. {cite:zij-sabi-nallino-byblion p.90}.
 
-## Arazi hacmi kübik cinsinden
-Al-Battani, Dünya küpünün bir ölçü birimine eşit olduğunu belirtir, ardından ayın küpü ile güneşin küpünü bahsedilen çapraz kesitlerle hesaplar ve büyük sayılar metinde okunduğu gibi çarpılır ve çekincelerle doğrulanır. {cite:zij-sabi-nallino-byblion p.91}.
+## Toprak küpü tek bir birim olarak
+Dünya küpünü ölçü birimi olarak alır ve belirtilen çaplardan Ay ve Güneş küplerini hesaplar. Birçok büyük heykel hasar görmüştür, bu yüzden dikkatlice okunmuş olarak kaydedilirler. {cite:zij-sabi-nallino-byblion p.91}.

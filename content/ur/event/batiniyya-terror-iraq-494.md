@@ -2,12 +2,13 @@
 id: event/batiniyya-terror-iraq-494
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/batiniyya-terror-iraq-494.md}
 ---
-## خلاصہ
-«تاریخ الخلفاء» کے مصنف بیان کرتے ہیں کہ سنہ 494ھ میں عراق میں باطنیہ کا معاملہ بڑھ گیا اور انہوں نے لوگوں کو قتل کیا۔ حالت اتنی سخت ہو گئی کہ امیر اپنے کپڑوں کے نیچے زرہ پہنا کرتے تھے۔ {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
+## جائزہ
+"خلافت کی تاریخ" کے مصنف کا کہنا ہے کہ 494 ہجری میں عراق میں عثمانیوں کی سرگرمی میں اضافہ ہوا اور انہوں نے لوگوں کو قتل کیا۔ خطرہ اتنا بڑھ گیا کہ شہزادے اپنے کپڑوں کے نیچے زرہ پہننے لگے۔ {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
 
-## جو قتل ہوئے
-انہوں نے بہت سے لوگوں کو قتل کیا، جن میں [[person/al-ruwayni|الرویانی]] صاحب «البحر» تھے جو شافعیہ کے شیخ تھے، انہیں باطنیہ نے بغداد میں قتل کیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
+## کچھ متاثرین
+انہوں نے بہت سے لوگوں کو قتل کیا، جن میں شامل ہیں [[person/al-ruwayni|الرویانی]]"البہر" کے مصنف اور شیخ الشافعی، جنہیں بغداد میں البتنیہ نے قتل کیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 658,660}
 
-یہاں قاتلوں کو مصدری لفظ سے بیان کیا گیا ہے۔ ڈیٹا میں باطنیہ کی اپنی روایت درج نہیں ہے۔ مزید ماخذ درکار ہے۔
+مصنفین کو یہاں ایک ہی ماخذ اصطلاحات استعمال کرتے ہوئے بیان کیا گیا ہے۔ ڈیٹا میں خود پیٹینیا کا بیان شامل نہیں ہے۔ انہیں ایک اضافی ماخذ کی ضرورت ہے۔

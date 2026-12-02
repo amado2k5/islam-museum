@@ -1,12 +1,13 @@
 ---
-id: "event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah"
+id: event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah.md}
 ---
 
-## خلاصہ
-قاسم بن احمد ربیع الآخر 325ھ کے آخر سے تین دن پہلے بدھ کی رات وروَر سے نکل کر بنی ربیعہ کے علاقے پہنچتا ہے، اور بعد میں وروَر واپس آتا ہے۔
+## جائزہ
+القاسم بن احمد نے بدھ کی رات جنگ چھوڑ دی، جو ربیع الثانی 325 ہجری کے اختتام سے تین دن پہلے تھی، اور بنی ربیعہ کی سرزمین پہنچے۔ بعد میں وہ دوبارہ جنگ میں شامل ہو گئے۔
 
 ## تفصیل
-کتاب کے مطابق قاسم ربیع الآخر کے آخری حصے میں تین دن پہلے بدھ کی رات وروَر سے نکلا اور بنی ربیعہ کے علاقے پہنچا۔ پھر مہینے کے آخر سے دو دن پہلے جمعرات کو وروَر واپس آیا اور وروَر اور بنی ربیعہ کے علاقے کے درمیان آتا جاتا رہا۔ کتاب کا اپنا بیان کردہ انداز یہاں نہیں دہرایا گیا۔ دن اور تاریخ کتاب کے مطابق ہیں۔
+کتاب میں کہا گیا ہے کہ القاسم نے واروار کو بدھ کی رات، یعنی اسی سال کے ربیع الثانی کے اختتام سے تین دن پہلے، چھوڑا اور بنو ربیعہ کی سرزمین پہنچا۔ پھر وہ جمعرات کو، مہینے کے اختتام سے دو دن پہلے، واروار واپس آیا اور جنگ اور بنی ربیعہ کے درمیان سفر جاری رکھا۔ کتاب میں اس کے جانے کے طریقہ کار کی مخصوص تفصیل یہاں دہرائی نہیں گئی۔ ہفتے کے دن اور تاریخیں چھپی ہوئی ہیں۔
