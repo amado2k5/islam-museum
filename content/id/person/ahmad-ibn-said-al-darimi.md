@@ -2,11 +2,16 @@
 id: person/ahmad-ibn-said-al-darimi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ahmad-ibn-said-al-darimi.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code translator subagent (prose-gaps claude-person-16)", model: claude-haiku-5-5, run: claude-person-16-translate, source: "ابن العماد، شذرات الذهب، نص مستخرج" }
+status: { review: published }
 ---
-## Ikhtisar
-Ahmad ibn Sa'id ibn Sakhr al-Sarakhsi, Abu Ja'far al-Darimi, sang hafiz, menyebutkan bahwa kelompok kecuali al-Nasa'i menceritakan darinya, dan bahwa al-Tirmidhi juga menceritakan dari seorang pria darinya {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 241}.
 
-## Karya-karyanya
-Al-Safadi mengatakan bahwa ia termasuk di antara ulama besar yang banyak bepergian dan dermawan {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 241}. Ia menjabat sebagai hakim di Sarakhs, lalu kembali ke Nishapur, di mana ia meninggal pada tahun 253 H, seperti yang disebutkan oleh Al-Safadi {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 241}.
+## Gambaran Umum
+Ahmad bin Sa'id bin Sakhr al-Sarakhsi, Abu Ja'far al-Darimi, seorang hafiz hadis. Al-Shafadi menyebutkan bahwa seluruh kelompok perawi selain al-Nasa'i meriwayatkan darinya, dan al-Tirmidzi juga meriwayatkan darinya melalui seorang perantara. {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 241}.
+
+## Karya dan Jabatan
+Al-Shafadi menyebutnya sebagai salah satu ulama besar yang gemar bepergian dan berinfak. {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 241} Ia memegang jabatan kadi di Sarakhs, kemudian kembali ke Naisabur dan wafat di sana pada 253 H, sebagaimana dicatat al-Shafadi. {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 241}
+
+## Menurut Ibnu al-Imad
+Ibnu al-Imad mencantumkannya di antara wafatnya tahun 253 H dengan nama Ahmad bin Sa'id bin Sakhr al-hafiz, Abu Ja'far al-Darimi al-Sarakhsi. {cite:shadharat-dhahab vol. 3 p. 240} Ia menyifatinya sebagai salah seorang fakih dan imam dalam bidang atsar, yang mendengar dari al-Nadr bin Syumail dan generasinya, dan ia tepercaya. {cite:shadharat-dhahab vol. 3 p. 240} Ia menambahkan bahwa para imam meriwayatkan darinya kecuali al-Nasa'i. {cite:shadharat-dhahab vol. 3 p. 240}
