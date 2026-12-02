@@ -9,13 +9,13 @@ label:
 roles: [scholar, sufi]
 gender: male
 summary:
-  ar: "بطاقة أولية لعبد الرحمن الأذرعي، فقيه ومحدث وصوفي القرن الخامس عشر، توفي سنة ١٤٦٥م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abd al-Rahman al-Adhara'i, the fifteenth-century jurist, muhaddith and mystic, d. 1465; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de Abd al-Rahman al-Adhara'i, jurista, muhaddith y místico del siglo XV, fallecido en 1465; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de projet pour Abd al-Rahman al-Adhara'i, juriste, muhaddith et mystique du XVe siècle, mort en 1465; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "پندرہویں صدی کے فقیہ، محدث اور صوفی، عبدالرحمٰن الادھارعی کے لیے ڈرافٹ کارڈ، ڈی۔ 1465; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "15. yüzyılda yaşamış, 1465 yılında vefat etmiş bir hukukçu, hadis âlimi ve sufi olan Abdülrahman el-Adhraî'nin ön profili; biyografik sözlüklerde adı geçmektedir ve biyografisi bu sayfada henüz incelenmemiştir."
-  id: "Profil pendahuluan Abd al-Rahman al-Adhra’i, seorang ahli hukum, sarjana hadits, dan sufi abad ke-15, yang meninggal pada tahun 1465 M; ia disebutkan dalam kamus biografi dan biografinya belum diulas di halaman ini."
+  ar: "عبد الرحمن بن خليل بن سلامة، زين الدين الأذرعي، ويعرف بابن الشيخ خليل، فقيه شافعي من أصل حوراني ولد وتعلم في القابون بدمشق، وتوفي بدمشق سنة 869 هـ. {cite:al-aalam vol. 3 p. 306}"
+  en: "Abd al-Rahman ibn Khalil ibn Salama, Zayn al-Din al-Adhra'i, known as Ibn al-Shaykh Khalil, a Shafi'i jurist of Hauran origin, born and educated in al-Qabun near Damascus, who died in Damascus in 869 AH. {cite:al-aalam vol. 3 p. 306}"
+  es: "Abd al-Rahman ibn Khalil ibn Salama, Zayn al-Din al-Adhra'i, conocido como Ibn al-Shaykh Khalil, jurista shafií de origen hauraní, nacido y formado en al-Qabun, cerca de Damasco, que murió en Damasco en 869 AH. {cite:al-aalam vol. 3 p. 306}"
+  fr: "Abd al-Rahman ibn Khalil ibn Salama, Zayn al-Din al-Adhra'i, connu sous le nom d'Ibn al-Shaykh Khalil, juriste shafi'ite originaire du Hawran, né et formé à al-Qabun près de Damas, mort à Damas en 869 AH. {cite:al-aalam vol. 3 p. 306}"
+  ur: "عبد الرحمن بن خلیل بن سلامہ، زین الدین الاذرعی، ابن الشیخ خلیل کے نام سے معروف، حوران کی اصل کے شافعی فقیہ، جو دمشق کے نواح قابون میں پیدا ہوئے اور وہیں تعلیم پائی، اور 869 ھ میں دمشق میں وفات پائی۔ {cite:al-aalam vol. 3 p. 306}"
+  tr: "Abdurrahman ibn Halil ibn Selame, Zeynüddin el-Ezra'î, İbnü'ş-Şeyh Halil olarak bilinen; Havran asıllı Şafiî fakih; Dimaşk yakınındaki el-Kabûn'da doğup yetişen, 869 H. yılında Dimaşk'ta vefat eden. {cite:al-aalam vol. 3 p. 306}"
+  id: "Abd al-Rahman bin Khalil bin Salamah, Zain al-Din al-Adhra'i, dikenal sebagai Ibnu asy-Syaikh Khalil, ahli fikih mazhab Syafi'i berasal dari Hauran, lahir dan belajar di al-Qabun dekat Damaskus, wafat di Damaskus pada tahun 869 H. {cite:al-aalam vol. 3 p. 306}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
@@ -31,7 +31,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0067
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: born_in, target: place/damascus, note: "Wikidata Q3766 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }

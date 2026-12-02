@@ -927,3 +927,17 @@ claims:
     agent: "Devin subagent (prose-gaps object-8)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-2
+    gap: prose
+    class: person
+    slugs: [abd-al-malik-al-sadi, abu-yusuf-yaqub-marini, ahmad-faris-al-shidyaq, al-biqai-ibrahim-ibn-umar, al-mutamid-ibn-abbad, al-qadi-al-fadil, al-qaylawi, ali-mubarak-pasha, amr-ibn-al-layth, hunayn-ibn-ishaq, ibn-al-nahwi, ibn-ayyash, ibn-jirjis, ibn-zaghdan, ibrahim-hashem, mahmud-kabadu]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-4
+    gap: prose
+    class: person
+    slugs: [abu-hafs-al-bazzar, abu-bakr-ibn-faris, abu-al-hasan-ali-nouri, abu-abd-al-rahman-al-muayti, abdallah-ibn-jafar-al-himyari, abd-al-rahman-al-adhrai]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"

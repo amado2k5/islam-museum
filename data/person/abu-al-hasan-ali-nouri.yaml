@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبو الحسن علي النوري؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu al-Hasan 'Ali al-Nuri; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Abu al-Hasan 'Ali al-Nuri; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de candidature d'Abu al-Hasan 'Ali al-Nuri; l'entrée n'est pas encore cochée sur la page."
-  ur: "ابو الحسن علی النوری کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Ebu el-Hasan Ali el-Nuri'ye ait ön taslak kart; çevirisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu al-Hasan Ali al-Nuri; terjemahannya belum ditinjau di halaman ini."
+  ar: "علي بن محمد بن سالم، أبو الحسن النوري، مقرئ من فقهاء المالكية من أهل صفاقس، رحل إلى تونس ثم المشرق وعاد إلى صفاقس وصنف «غيث النفع في القراءات السبع». {cite:al-aalam vol. 5 p. 14}"
+  en: "Ali ibn Muhammad ibn Salim, Abu al-Hasan al-Nuri, a reciter and Maliki jurist from Sfax, who travelled to Tunis and then the East, returned to Sfax and wrote Ghayth al-Nafa' on the seven readings. {cite:al-aalam vol. 5 p. 14}"
+  es: "Ali ibn Muhammad ibn Salim, Abu al-Hasan al-Nuri, recitador y jurista malikí de Sfax, que viajó a Túnez y luego a Oriente, regresó a Sfax y escribió Ghayth al-Nafa' sobre las siete lecturas. {cite:al-aalam vol. 5 p. 14}"
+  fr: "Ali ibn Muhammad ibn Salim, Abu al-Hasan al-Nuri, récitant et juriste malikite de Sfax, qui voyagea jusqu'à Tunis puis en Orient, revint à Sfax et écrivit Ghayth al-Nafa' sur les sept lectures. {cite:al-aalam vol. 5 p. 14}"
+  ur: "علی بن محمد بن سالم، ابو الحسن النوری، صفاقس کے قاری اور مالکی فقیہ، جنھوں نے تیونس اور پھر مشرق کا سفر کیا، صفاقس واپس آئے اور سات قراءتوں پر «غيث النفع» تصنیف کی۔ {cite:al-aalam vol. 5 p. 14}"
+  tr: "Ali ibn Muhammed ibn Salim, Ebu'l-Hasan en-Nûrî; Sfaks'tan bir kâri ve Mâlikî fakih. Tunus'a, sonra doğuya gitti, Sfaks'a döndü ve yedi kıraat üzerine «Gayetü'n-Nef'» adlı eseri yazdı. {cite:al-aalam vol. 5 p. 14}"
+  id: "Ali bin Muhammad bin Salim, Abu al-Hasan al-Nuri, qari dan ahli fikih Maliki dari Sfaks, yang pergi ke Tunis lalu ke Timur, kembali ke Sfaks, dan menulis Ghayth al-Nafa' tentang tujuh bacaan. {cite:al-aalam vol. 5 p. 14}"
 wings: [people]
 regions: [maghreb]
 periods: [period/modern-era]
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 born: { edtf: "1643", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli, al-A'lam; Makhluf, Shajarat al-Nur al-Zakiyya Agrees with Wikidata Q28715935 (P569, a statement without a reference), item revision 2567602181, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1706", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli, al-A'lam; Makhluf, Shajarat al-Nur al-Zakiyya Confirmed on 13 November 2026 against Wikidata Q28715935 (P570, a statement with a reference), item revision 2567602181.", sources: [source/wikidata] }

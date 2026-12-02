@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لعبد الله بن جعفر الحميري، راوية القرن التاسع؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abdallah ibn Ja'far al-Himyari, the ninth-century transmitter; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Abdallah ibn Ja'far al-Himyari, el transmisor del siglo IX; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature d'Abdallah ibn Ja'far al-Himyari, transmetteur du IXe siècle; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "عبداللہ ابن جعفر الحمیری کے لیے ڈرافٹ کارڈ، نویں صدی کے ٹرانسمیٹر؛ سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Dokuzuncu yüzyıl rivayetçisi Abdullah bin Cafer el-Himyari'nin ön profili; biyografik kitaplarda adı geçmektedir ve biyografisi bu sayfada henüz incelenmemiştir."
-  id: "Profil awal Abdullah bin Jaafar Al-Himyari, seorang perawi dari abad kesembilan; ia disebutkan dalam buku-buku biografi, dan biografinya belum diulas di halaman ini."
+  ar: "عبد الله بن جعفر بن الحسين بن مالك، أبو العباس الحميري، من فقهاء الإمامية، كان شيخهم ووجيههم بقم ثم أتى الكوفة، وتوفي نحو سنة 310 هـ. {cite:al-aalam vol. 4 p. 76}"
+  en: "Abd Allah ibn Jafar ibn al-Husayn ibn Malik, Abu al-Abbas al-Himyari, a jurist of the Imamiyya (Imami Shi'a), their shaykh and leading figure in Qum who later came to Kufa; he died about 310 AH. {cite:al-aalam vol. 4 p. 76}"
+  es: "Abd Allah ibn Ja'far ibn al-Husayn ibn Malik, Abu al-Abbas al-Himyari, jurista de la Imamiyya (chiíes imamíes), jefe y figura principal de ellos en Qom, que luego llegó a Kufa; murió hacia 310 AH. {cite:al-aalam vol. 4 p. 76}"
+  fr: "Abd Allah ibn Ja'far ibn al-Husayn ibn Malik, Abu al-Abbas al-Himyari, juriste de l'Imamiyya (chiites imamites), leur cheikh et figure principale à Qom, qui gagna ensuite Kufa ; il mourut vers 310 AH. {cite:al-aalam vol. 4 p. 76}"
+  ur: "عبد اللہ بن جعفر بن الحسین بن مالک، ابو العباس الحمیری، امامیہ کے فقہاء میں سے، قم میں ان کے شیخ اور سرکردہ، جو بعد میں کوفہ آئے؛ ان کی وفات تقریباً 310 ھ میں ہوئی۔ {cite:al-aalam vol. 4 p. 76}"
+  tr: "Abdullah ibn Ca'fer ibn el-Hüseyn ibn Mâlik, Ebu'l-Abbas el-Himyerî; İmâmiyye fakihlerinden, Kum'da onların şeyhi ve önderi, sonra Kûfe'ye gelen biri; vefatı yaklaşık 310 H. {cite:al-aalam vol. 4 p. 76}"
+  id: "Abdullah bin Ja'far bin al-Husain bin Malik, Abu al-Abbas al-Himyari, ahli fikih kalangan Imamiyah, syaikh dan tokoh mereka di Qum yang kemudian datang ke Kufah; wafat sekitar tahun 310 H. {cite:al-aalam vol. 4 p. 76}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0053
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "922~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Najashi (Rijal) Confirmed on 13 November 2026 against Wikidata Q16051263 (P570, a statement with a reference), item revision 2553272315.", sources: [source/wikidata] }
 relations:
