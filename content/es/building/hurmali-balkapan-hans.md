@@ -2,11 +2,19 @@
 id: building/hurmali-balkapan-hans
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/hurmali-balkapan-hans.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+status: { review: draft }
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/hurmali-balkapan-hans.md}
 ---
 
 ## Resumen
-«En la calle del mercado junto al Cuerno de Oro se alzan varios hanes antiguos de comienzos del período otomano. Los dos más antiguos, Hurmalı Han, el Han de los Dátiles, y Balkapan Han, el Han del Almacén de Miel, se cree que datan de la era bizantina medieval; una autoridad atribuye el largo y estrecho patio de Hurmalı Han al siglo VI o VII.» {cite:freely-ottoman-architecture-2011 p.148}
+El Han Hurmalı y el Han Balkapan son los dos edificios comerciales más antiguos de la calle del mercado que discurre junto al Cuerno de Oro en [[place/istanbul|Estambul]], que se cree que data de la época medieval bizantina {cite:freely-ottoman-architecture-2011}.
 
-«Evliya Çelebi menciona Balkapan Han y dice que a mediados del siglo XVII pertenecía a los mercaderes egipcios de miel. Interesa sobre todo por las extensas bóvedas bizantinas que hay bajo él, a las que se llega por una escalera desde el patio: grandes pilares rectangulares de ladrillo sostienen una maciza bóveda de ladrillo en espiga que cubre al menos 2.000 metros cuadrados, sin duda uno de los graneros o depósitos de almacenamiento que se sabe que existían en este lugar desde al menos el siglo IV o V, parte del antiguo barrio del mercado que se convirtió en el primer centro comercial de la Estambul otomana.» {cite:freely-ottoman-architecture-2011 p.148}
+## Datación atribuida
+Juan Freely recoge en su historia de la arquitectura otomana que estos dos son los edificios comerciales más antiguos de la época de Fatih situados en la calle del mercado, que se cree que datan de la época medieval bizantina; el Han de Hurmalı, el Han de las Dátiles, tiene un patio largo y estrecho que una autoridad atribuye al siglo VI o VII {cite:freely-ottoman-architecture-2011}. El Han de Balkapan, el Han de la Miel, es mencionado por [[person/evliya-celebi|Evliya Çelebi]], que dice que en su época, mediados del siglo XVII, pertenecía a los comerciantes de miel egipcios {cite:freely-ottoman-architecture-2011}.
+
+## Las bóvedas bajo Balkapan
+El han resulta especialmente interesante por las extensas bóvedas bizantinas que se encuentran debajo, a las que se accede por una escalera desde el interior de un cobertizo en el centro del patio: grandes pilares rectangulares de ladrillo sostienen una enorme bóveda de ladrillo en patrón espina de pescado que cubre una superficie de al menos 2.000 metros cuadrados {cite:freely-ottoman-architecture-2011}. Juzga libremente que las bóvedas y las subestructuras a nivel del suelo eran sin duda uno de los muchos graneros o depósitos de almacenamiento conocidos que existieron en este lugar desde al menos los siglos IV o V, parte del antiguo barrio de mercado que se convirtió en el primer centro comercial del Estambul otomano {cite:freely-ottoman-architecture-2011}.
+
+## Notas curatoriales
+- Fuente: John Freely, A History of Ottoman Architecture (WIT Press, 2011), sección 4.6, impreso pp. 133-134 (escaneo 148-149).

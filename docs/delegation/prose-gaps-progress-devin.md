@@ -434,6 +434,7 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-building-3: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
 - - 2026-12-02 packet devin-place-2: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
 - - 2026-12-02 packet devin-align-386: 6 entities, languages id, tr (align track, document translation).
+- - 2026-12-02 packet devin-building-4: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
 
 ### Status update (2 December 2026, ~07:00)
 
@@ -441,4 +442,11 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - Six oversized works translated ar→tr/id via document files; Google document translation silently returned source paragraphs for large/failed chunks — detected by prose-level Arabic-script scan, repaired with patch docx jobs (align_patch.py) re-translating only the affected regions, then merge_patch.py spliced results back into staging. One emphasis-mark and one stray-`**` docx corruption fixed at the XML level. Packet devin-align-386 (6 works × tr+id) built; scattered untranslated lines finished by subagent translation; identical-to-main files pruned; ellipsis rule satisfied; check:packet PASS — landing as train 12.
 - Drafted packets devin-object-2/-3 and devin-place-3: verifier round-2 FAIL — Word/Microsoft Translator deterministically reproduces meaning inversions on hard Arabic sentences. Verifiers applied round-3 source-side disambiguation edits to ar (and one en) files; ur/tr/id for the affected records will be retranslated by Haiku-class subagents per founder decision (translate-brief.md) instead of another Word round. check:packet PASS on all three packets.
 - devin-building-4 complete in all 7 languages after ar→tr retry + one Qur'an-bracket fix (﴿﴾ → [[passage/quran-39-3|…]] applied to all 7 files); check:packet PASS; verifier pending.
-- - 2026-12-02 packet devin-align-386: 6 entities, languages id, tr (align track, document translation).
+
+### Status update (2 December 2026, ~08:30)
+
+- Train 12 landed: PR #8827 (devin-align-386) — the align track is complete; all 386 align packets are on main.
+- devin-building-4 verified: verifier round-1 FAIL (missing status.review, empty translators on translated ar/en files, three tr/id meaning errors in khirbat-al-mafjar + haykal link label + one ur heading); all fixes applied mechanically and by targeted edits; verifier re-check PASS; check:packet PASS (15 entities, 105 files). Ready to land.
+- devin-object-3 and devin-place-3 retranslations complete by subagent (ur/tr/id from corrected ar; place-3 also en→fr/es for herat); check:packet PASS on both (105 files each).
+- devin-object-2 retranslation nearly complete; two ur files pending via a fresh subagent.
+- - 2026-12-02 packet devin-building-4: 15 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + document translation).
