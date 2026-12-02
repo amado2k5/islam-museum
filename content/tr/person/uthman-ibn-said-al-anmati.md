@@ -2,11 +2,18 @@
 id: person/uthman-ibn-said-al-anmati
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/uthman-ibn-said-al-anmati.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent (prose-gaps translate)", model: claude-haiku-5-5, run: claude-person-12-translate, source: "ابن خلكان، وفيات الأعيان، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Bağdadi hadis âlimi Ebu el-Kasım Osman ibn Seyid bin Beşar el-Ahval el-Enmati. Kendisi, halı ve benzeri halı aletleri olan 'el-Anmat'a atfedilmiştir. 288 Hicri yılında {cite:mawsuat-a3lam-ulama-adaba} öldü.
+Bağdatlı muhaddis Ebû'l-Kâsım Osman b. Saîd b. Beşşâr el-Ahvel el-Enmâtî. Enmât'a nispet edilmiştir; enmât, halı ve benzeri döşeme eşyası demektir. 288 yılında vefat etti. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Şeyhler
-Tabaqat al-Fukhaha, fıkıh öğrendiğini [[person/al-rabi-ibn-sulayman-al-muadhdhin|el-Rabi'bin Süleyman el-Mu'adhdhin]]'den ve [[person/al-muzani|el-Muzani]]'den {cite:tabaqat-fuqaha-abbas-1981} öğrendiğini belirtir.
+## Hocaları
+Fakihlerin tabakat kitapları, fıkhı [[person/al-rabi-ibn-sulayman-al-muadhdhin|Rebî' b. Süleymân el-Müezzin]] ve [[person/al-muzani|Müzenî]]'den aldığını anlatır. {cite:tabaqat-fuqaha-abbas-1981}
+
+## İbn Hallikân'da
+İbn Hallikân onu Şafiî bir fakih ve büyük Şafiî fakihlerinden biri olarak tanıtır; fıkhı Müzenî ile Rebî' b. Süleymân el-Murâdî'den aldı, ondan da Ebû'l-Abbâs İbn Süreyc ve başkaları ders aldı. {cite:wafayat-ayan vol. 3 p. 241} İbn Hallikân'a göre Enmâtî, Bağdat halkının Şâfiî'nin kitaplarına olan ilgisinin ve bunları ezberlemelerinin sebebi olmuştur. {cite:wafayat-ayan vol. 3 p. 241} Müzenî'den nakledildiğine göre Müzenî, Şâfiî'nin «er-Risâle»sine elli yıldır baktığını ve her baktığında önceden bilmediği birçok şey kazandığını söylemiştir. {cite:wafayat-ayan vol. 3 p. 241}
+
+## Vefatı ve adı
+Bağdat'ta Şevvâl 288'de vefat etti. {cite:wafayat-ayan vol. 3 p. 241} İbn Hallikân, Ebû Hafs Ömer b. Ali el-Mutavvi'î'nin «el-Mezheb fî zikri eimmeti'l-mezheb» adlı kitabında onun adını Übeydullâh b. Ahmed b. Beşşâr el-Enmâtî olarak verdiğini ekler. {cite:wafayat-ayan vol. 3 p. 241}
