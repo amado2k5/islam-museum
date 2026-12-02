@@ -16,3 +16,6 @@ Ebu el-Ma'ali, Banu Kilab'dan bedevileri topladı ve Qarghawayh ile birlikte pe�
 
 ## Araştırmacılar İçin Notlar
 - Sayfa yalnızca İbn el-Athir'in anlatımına dayanmaktadır; ek bir kaynağa ihtiyaç duyar. Şiirlerini kapsamaz.
+
+## Ölüm yılı
+Ölüm yılı iki şekilde verilir. İbnü'l-Esir, öldürülmesini hicri 361 yılının Rebiülahir ayına yerleştirir {cite:kamil-ibn-al-athir p.433}; ez-Ziriklî ise hayat yıllarını 320-357 H (932-968) olarak verir {cite:al-aalam vol. 2 p. 155}. Müzenin veri kaydı, ez-Ziriklî ile Vikiveri'nin uyuştuğu 357 H'yi izler; bu sayfa İbnü'l-Esir'in 361'ini onun anlatımı olarak aktarır.

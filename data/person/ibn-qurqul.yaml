@@ -3,7 +3,7 @@ class: person
 label: { ar: "ابن قرقول الحموي", en: "Ibn Qurqul al-Hamawi", es: "Ibn Qurqul al-Hamawi", fr: "Ibn Qurqul al-Hamawi", ur: "ابن قرقل الحماوی" }
 names:
   - { value: "ابن قرقول صاحب كتاب مطالع الأنوار إبراهيم بن يوسف الحموي", kind: full }
-died: { edtf: "1271~", hijri: "0669", calendar: julian, precision: year, status: tradition, derived: true, note: "صلى الجمعة في الجامع ثم حضرته الوفاة فتلا سورة الإخلاص وكررها بسرعة ثم تشهد ثلاث مرات وسقط على وجهه ميتاً ساجداً {cite:shadharat-dhahab p. 573}." }
+died: { edtf: "1174", hijri: "0569", calendar: julian, precision: year, status: tradition, note: "توفي بفاس يوم الجمعة سادس شوال سنة 569 {cite:wafayat-ayan vol. 1 p. 62-63}؛ الزركلي: 505-569هـ {cite:al-aalam vol. 1 p. 81-82}؛ وذكره الشذرات في 569 {cite:shadharat-dhahab vol. 6 p. 382} وفي 669 {cite:shadharat-dhahab p. 573}.", sources: [source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab] }
 summary:
   ar: "صاحب كتاب «مطالع الأنوار»؛ كان من الفضلاء الصلحاء صحب علماء الأندلس وكتابه ضاهى به «مشارق الأنوار» للقاضي عياض؛ صلى الجمعة في الجامع ثم حضرته الوفاة فتلا سورة الإخلاص وكررها بسرعة ثم تشهد ثلاث مرات وسقط على وجهه ميتاً ساجداً {cite:shadharat-dhahab p. 573}."
   en: "Author of Matali' al-Anwar, whose book 'rivalled Qadi Iyad's Mashariq'; he prayed the Friday prayer in the Jami', then death came on him — he recited Sura al-Ikhlas rapidly, bore witness thrice, and fell dead on his face in prostration {cite:shadharat-dhahab p. 573}."
@@ -21,8 +21,8 @@ faith:
   - value: sunni
     basis: tradition
 relations:
-  - { type: died_in, target: place/hama, sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab]
+  - { type: died_in, target: place/fez, note: "Ibn Khallikan: died at Fez.", sources: [source/wafayat-ayan] }
+sources: [source/shadharat-dhahab, source/wafayat-ayan, source/al-aalam]
 status:
   review: published
   completeness: 3
