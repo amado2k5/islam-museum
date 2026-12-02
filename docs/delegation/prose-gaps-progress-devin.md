@@ -185,3 +185,14 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - devin-building-2: 15 group-C/D buildings, dossiers from EI2/Masalik al-Absar/Duha/Wikidata, ar+en drafted; ur/tr/id from ar and fr/es from en by document translation.
 - devin-place-1: 14 group-C places, dossiers from Futuh al-Buldan/Nuzhat al-Mushtaq/EI2, ar+en drafted; ur/tr/id from ar and fr/es from en by document translation.
 - devin-object-1: 12 group-D objects, dossiers from V&A/Met/Cleveland/TEI Epigraphy/Wikidata, ar+en drafted; ur/tr/id from ar and fr/es from en by document translation.
+
+### Trains landed (2 December 2026)
+
+- Align train 1 — PR #8797: packets devin-align-001..040 (~1,000 records' worth of thin-language fills).
+- Align train 2 — PR #8799: packets devin-align-041..080.
+- Align train 3 — PR #8800: packets devin-align-081..120.
+- Align train 4 — PR #8802: packets devin-align-121..158 (all 158 align packets landed; 8,787 staging files applied across the four trains).
+- Drafted train — PR #8803: devin-building-1, devin-building-2, devin-place-1, devin-object-1 (53 entities, 7 languages each, grounding-judge pass complete, unsupported sentences removed).
+- Residual align work: round-2 job planner rerun against post-train main found ~5,349 (record,language) pairs still thin — all were in the original job lists but skipped at docx build time (source pivot not yet full) or failed import checks. Phase-A round 2 built: 16 docx, ~3,250 records (en→ar 2,427; fr→ar 282; es→ar 24; id→ar 95; tr→ar 8; ur→ar 2; es→en 24; fr→en 282; id→en 95; tr→en 8; ur→en 2). Word round running; phase-B round 2 (ar→ur/tr/id, en→fr/es, ~2,100 pairs) follows after the pivots land.
+- Drafting continues: devin-building-3, devin-place-2, devin-object-2 packets in progress (subagents).
+- Resume point: when word-r2a finishes, import logs are in mt/logs/word-r2a.out; then align_packetize.py over mt/staging for the new files, land as align train 5, then build+run phase-B round 2.

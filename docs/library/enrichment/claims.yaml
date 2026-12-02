@@ -577,3 +577,31 @@ claims:
     agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
     state: done
     date: "2026-12-01"
+  - id: c-20261201-prose-gaps-devin-building-1
+    gap: prose
+    class: building
+    slugs: [qarawiyyin, shaykhu-complex-cairo, jame-masjid-isfahan, three-doors-mosque-kairouan, masjid-al-shah-isfahan, jami-halab-al-kabir, zawiya-sabil-faraj-ibn-barquq, qalat-halab, darb-e-imam-isfahan, alcazar-seville, al-otrush-mosque-aleppo, al-attarine-madrasa]
+    agent: "Devin subagent (prose-gaps building, Archnet via Wayback)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-devin-building-2
+    gap: prose
+    class: building
+    slugs: [abu-dulaf-mosque-samarra, al-khulafa-mosque-baghdad, alamut-castle, eski-saray-istanbul, generalife, great-mosque-mahdia, great-mosque-tinmal, haram-fatima-masuma-qum, khaneqah-sheikh-safi-ardabil, madrasa-of-granada, maqam-nabi-dawud, mashhad-khalid-hims, mustansiriyya-madrasa, qalat-dimashq, shah-chiragh-shiraz]
+    agent: "Devin subagent (prose-gaps building, EI2/TDV)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-devin-place-1
+    gap: prose
+    class: place
+    slugs: [adra, al-madain, al-qays, al-rusafa, babil, barcelona, ghawr, haifa, harat, jurjaniyya, marw, monastir, russia, tarabulus-gharb]
+    agent: "Devin subagent (prose-gaps place, Yaqut/Idrisi/EI2)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-devin-object-1
+    gap: prose
+    class: object
+    slugs: [maqam-ibrahim, tiraz-132-london, awraq-quran-abbasi, duranir-andalusiyya, kursi-quran, mihrab-isfahan, mosque-lamp-va-79400, ud-shami, qasa-firuz, sahn-furusiyya, tiraz-132-manchester, tiraz-132-moscow]
+    agent: "Devin subagent (prose-gaps object, museum APIs)"
+    state: done
+    date: "2026-12-01"
