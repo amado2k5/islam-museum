@@ -2,22 +2,19 @@
 id: work/fatwa-aliftaa-jo-a-buy-local-initiative
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-a-buy-local-initiative.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-id-2026-12-01, source: content/ar/work/fatwa-aliftaa-jo-a-buy-local-initiative.md}
 ---
-
 ## Ringkasan
-
-Ketika ditanya tentang peluncuran inisiatif yang mendorong pembelian produk lokal, dan apakah inisiatif itu akan mendiskriminasi Muslim serta mengganggu produk non-nasional, [[group/general-iftaa-department-jordan|Departemen Fatwa Jenderal Yordania menjawab]] bahwa inisiatif tersebut dapat diterima karena kerja sama yang baik, dan bahwa ini bukan undangan untuk pembagian maupun larangan produk lain. {cite:aliftaa-jo fatwa 4004}
+Dewan Fatwa Umum Yordania ditanya tentang hukum meluncurkan inisiatif yang mendorong pembelian produk lokal, dan apakah itu menimbulkan perbedaan di antara umat Islam serta menghambat produk non-nasional. Mereka menjawab bahwa kekuatan ekonomi adalah fondasi bagi kemandirian dan tidak bergantung pada orang lain serta merupakan tuntutan untuk perdamaian sosial. Mereka juga menyebutkan bahwa hal pertama yang dilakukan Nabi saat tiba di Madinah adalah mendirikan pasar tempat umat Islam bisa berbelanja sebagai pengganti pasar Yahudi, dan menyimpulkan bahwa inisiatif semacam ini diperbolehkan karena membantu dalam kebaikan. {cite:aliftaa-jo fatwa 4004}
 
 ## Pertanyaannya
-
-Penanya menanyakan tentang putusan peluncuran inisiatif yang mendorong pembelian produk lokal, dan apakah inisiatif ini menciptakan perpecahan di antara Muslim dan mencegah produk non-nasional. {cite:aliftaa-jo fatwa 4004}
+Bagaimana hukum meluncurkan inisiatif yang mendorong pembelian produk lokal, dan apakah inisiatif ini termasuk membedakan antara umat Muslim serta menghambat produk non-nasional? {cite:aliftaa-jo fatwa 4004}
 
 ## Jawabannya
+Sirkuit itu mengatakan bahwa kekuatan ekonomi adalah fondasi utama untuk mencapai kemerdekaan yang sejati dan tidak tergantung, serta tuntutan dasar untuk mewujudkan perdamaian dan keamanan masyarakat. {cite:aliftaa-jo fatwa 4004} Dan disebutkan bahwa salah satu tindakan pertama yang dilakukan Nabi saat datang ke Madinah adalah mendirikan pasar tempat umat Muslim membeli barang, sebagai pengganti pasar orang Yahudi, untuk membebaskan diri dari dominasi dan monopoli mereka dalam perdagangan, kemudian mendorong pertanian dan makan dari hasil kerja tangan sendiri, dan bahwa kerja sama dalam hal itu adalah kerja sama dalam kebaikan, dan disebutkan ayat tentang kerja sama [[passage/quran-5-2|Al-Ma'idah 2]]. {cite:aliftaa-jo fatwa 4004}
 
-Departemen menanggapi bahwa kekuatan ekonomi adalah pilar kemandirian dan tidak bergantung serta tuntutan untuk mencapai perdamaian dan keamanan sosial. Departemen tersebut menyebutkan bahwa salah satu tindakan pertama yang diambil Nabi saat tiba di Madinah adalah mendirikan pasar bagi Muslim alih-alih bergantung pada pasar yang didominasi oleh pihak lain, lalu mendorongnya untuk bertani dan makan dari tenaga kerja kasar, menganggap kerja sama dalam hal ini sebagai kerja sama yang baik. {cite:aliftaa-jo fatwa 4004} Dikatakan bahwa produk nasional dan industri lokal yang memasok ekonomi negara harus didukung, karena hal ini lebih penting untuk memajukan ekonomi nasional dan mendorong pedagang serta pengrajin untuk meningkatkan produk mereka. {cite:aliftaa-jo fatwa 4004} Diperjelas bahwa inisiatif ini bukanlah seruan untuk perpecahan, maupun gangguan terhadap produk non-nasional yang masih dijual dan dipasarkan, dan bahwa mempromosikan produk lokal tidak berarti menyalahkan pihak lain, dan persaingan tetap menjadi fondasi. {cite:aliftaa-jo fatwa 4004} Laporan menyimpulkan bahwa dapat diterima untuk meluncurkan inisiatif yang mendorong produksi lokal. {cite:aliftaa-jo fatwa 4004}
+Dan dia menambahkan bahwa produk nasional dan industri lokal yang mendukung dan memperkuat ekonomi negara harus didukung, karena hal itu lebih mendorong kebangkitan ekonomi nasional serta mendorong para pedagang dan pengrajin untuk memperbaiki produk mereka. {cite:aliftaa-jo fatwa 4004} Dia menjelaskan bahwa meluncurkan inisiatif yang mendorong produk lokal bukanlah seruan untuk perpecahan dalam hal apa pun, dan juga bukan untuk menghentikan produk non-nasional; produk non-nasional tetap dijual dan dipasarkan tanpa terhambat, dan promosi produk lokal tidak berarti merendahkan produk lainnya, persaingan tetap menjadi dasar. {cite:aliftaa-jo fatwa 4004} Dia menyimpulkan bahwa tidak ada salahnya meluncurkan inisiatif yang mendorong produk lokal karena hal itu mengandung kerja sama untuk kebaikan, dan hal itu tidak dianggap sebagai ajakan untuk perpecahan maupun untuk menghentikan produk non-nasional. {cite:aliftaa-jo fatwa 4004}
 
-## Tentang rekaman ini
-
-Departemen Fatwa Umum Yordania menerbitkan fatwa ini di situs webnya aliftaa.jo nomor 4004 tertanggal 15 September 2025. {cite:aliftaa-jo fatwa 4004} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penerbitnya, dan tidak ada fatwa yang diterbitkan.
+## Tentang fatwa ini
+Dewan Fatwa Umum Yordania menerbitkan fatwa ini di situsnya aliftaa.jo dengan nomor 4004 pada tanggal 15 September 2025, dan Komite Fatwa memberikan jawabannya. {cite:aliftaa-jo fatwa 4004} Museum ini menampilkan teks ini sebagai dokumen yang dikaitkan dengan pihak yang mengeluarkannya, dan tidak mengeluarkan keputusan sendiri.
