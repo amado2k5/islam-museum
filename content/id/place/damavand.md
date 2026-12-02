@@ -2,14 +2,21 @@
 id: place/damavand
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/damavand.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/ar/place/damavand.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Damavand adalah gunung yang menjulang tinggi dekat Rayy dan Tabaristan, tertutup salju di puncaknya, dan cerita rakyat tentang Al-Dahhak dan Suleiman terkait dengannya. {cite:farghani-elements-astronomy p. 441}
+Damavand adalah gunung tinggi di negeri Fars; Golius dalam catatannya atas al-Farghani menyebutnya gunung tertinggi dan paling mulia, dan kaum Fars mengaitkan padanya riwayat tentang Sulaiman serta penjara al-Dahhak, serta mata air belerang mengalir di bawahnya.
 
-Julius menggambarkan gunung ini sebagai gunung tertinggi di arah itu, mengatakan bahwa puncaknya tidak pernah bebas salju di musim dingin maupun musim panas, dan dilaporkan dari Yaqut bahwa tidak ada yang pernah mendaki puncaknya. {cite:farghani-elements-astronomy p. 441}
+## Lokasi dan latar
+Damavand disebut ⁦(dalam catatan Latin: Bujorafph, juga disebut Dahac atau Zohac)⁩ dalam catatan-catatan Latin pada cetakan Golius atas Elementa al-Farghani, dalam uraian geografi Fars; rekaman mendefinisikannya dengan identifier Wikidata Q40758.
 
-Komentator melaporkan dari rakyat biasa bahwa Al-Dahhak, yang disebut Piurasaf dalam teks, dikurung di gunung itu, dan asap keluar dari sebuah gua di sana yang disebut "Nafas al-Dahhak." Ia menambahkan bahwa ia sendiri melihat mata air belerang di kakinya yang akan terbakar saat matahari terbit di atasnya. {cite:farghani-elements-astronomy p. 441}
+## Dalam teks
+Golius menggambarkan gunung itu sebagai «gunung tertinggi dan paling mulia» ⁦(dalam teks Latin: Vubavend fublimis atque eminens quam maxime mons)⁩, dan bahwa dari puncaknya dapat terlihat dari tempat yang dikabarkan sebagai perhentian terakhir sebelum al-Riy sejauh lima puluh farsakh {cite:farghani-elements-astronomy p. 441}. Ia mengatakan bahwa rakyat mengira Sulaiman b. Daud dipenjarakan di gunung ini bersama sekumpulan iblis, dan menyebut bahwa yang lain mengatakan al-Dahhak dirantai di sana dan dibawa kepada Fereydun {cite:farghani-elements-astronomy p. 442}. Golius menambahkan bahwa ia sendiri melihat mata air belerang di atas gunung dan batu-batu mirip belerang di sekitarnya, serta bahwa kaum Fars mengira sungai merah yang mengalir di bawahnya adalah air seni Bujerafts, dikutip dari Ali b. Zayn al-Tabariti {cite:farghani-elements-astronomy p. 442}. Rekaman Wikidata mendefinisikan Damavand dengan identifier Q40758 {cite:wikidata Q40758}.
 
-Rakyat biasa mengatakan bahwa Salomo ibn Dawood memenjarakan seorang iblis bernama Sakhr al-Mard di dalamnya, dan narasi lain menyebutkan bahwa Afridun memenjarakan al-Dahhak di sana. Ini adalah cerita populer yang diceritakan oleh komentator tetapi tidak diakui. {cite:farghani-elements-astronomy p. 442}
+## Catatan untuk verifier
+- Sumber yang dibaca: cetakan Latin Golius atas Elementa al-Farghani ⁦(Amsterdam 1669)⁩ dalam teks digital lokal; catatan-catatan Latin mengutip kitab-kitab Farsi dan OCR banyak keliru huruf.
+- Nama-nama gunung dalam catatan rusak oleh OCR ⁦(Bujorafph, Dohac, Zohac)⁩; kesetaraan dengan Damavand diambil dari konteks syair rakyat.
+- Rekaman mengaitkan gunung dengan salju yang menutupi puncaknya; teks Latin yang dibaca berbicara tentang leburnya salju di atasnya — perlu diverifikasi pada edisi cetak.

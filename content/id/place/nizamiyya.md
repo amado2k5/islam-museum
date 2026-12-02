@@ -2,12 +2,20 @@
 id: place/nizamiyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/nizamiyya.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/ar/place/nizamiyya.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Sekolah Nizamiyya di Baghdad dibangun oleh Nizam al-Mulk, menteri Alp Arslan, dan selesai pada tahun 459 H. {cite:tarikh-khulafa-minhaj-1434 p. 645-646}
+Madrasah Nizamiyyah di Baghdad dibangun oleh Nizam al-Mulk, wazir Alp Arslan; selesai tahun 459 H dan diberikan untuk pengajaran kepada Syaikh Abu Ishaq al-Syirazi; dikatakan ia adalah madrasah pertama yang dibangun untuk para fuqaha.
 
-Abu Ishaq al-Shirazi [[person/abu-ishaq-al-shirazi|memutuskan untuk mengajarkannya]]. Al-Suyuti melaporkan bahwa itu adalah "sekolah pertama yang dibangun untuk ahli hukum," dan ia memulainya dalam bentuk 'keperawatan,' dan dikatakan bahwa pepatah itu berasal dari pepatah tersebut, bukan secara definitif. {cite:tarikh-khulafa-minhaj-1434 p. 645-646}
+## Lokasi dan latar
+Nizamiyyah disebut dalam Tarikh al-Khulafa karya al-Suyuthi di antara peristiwa tahun 459 H pada masa khilafah al-Muqtadi bi-llah, dalam konteks sejarah aliran dan ilmu.
 
-Al-Suyuti menyebut Nizam al-Mulk sebagai menteri, dan untuk memperkenalkannya, ada halaman di museum: [[person/nizam-al-mulk|Nizam al-Mulk]]. Lokasi sekolah ini berada di [[place/baghdad|Baghdad]].
+## Dalam teks
+Al-Suyuthi mengutip dari al-Dhahabi ucapannya bahwa ketika Nizam al-Mulk diangkat menjadi wazir, ia meniadakan kebiasaan wazir sebelumnya, Amid al-Mulk, dalam mencela kaum Asy'ariyah, membela kaum Syafi'iyah, memuliakan Imam al-Haramain dan Abu al-Qasim al-Qusyairi, dan membangun Nizamiyyah; «dikatakan: itulah madrasah pertama yang dibangun untuk para fuqaha» {cite:tarikh-khulafa-minhaj-1434 p. 645}. Pada tahun lima puluh sembilan «Madrasah Nizamiyyah di Baghdad selesai, dan Syaikh Abu Ishaq al-Syirazi ditetapkan mengajar di dalamnya» {cite:tarikh-khulafa-minhaj-1434 p. 646}. Orang-orang berkumpul tetapi ia tidak hadir dan menghilang; Ibn al-Sabbagh, pengarang «al-Syamil», yang mengajar; kemudian mereka bersikap lembut kepada Syaikh Abu Ishaq hingga ia menjawab dan mengajar {cite:tarikh-khulafa-minhaj-1434 p. 646}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Tarikh al-Khulafa, cetakan al-Minhaj 1434 H, teks digital lokal; nomor halaman adalah nomor edisi cetak.
+- Ungkapan «madrasah pertama yang dibangun untuk para fuqaha» dinisbatkan kepada al-Dhahabi di dalam teks al-Suyuthi dengan kata «dikatakan» — dipertahankan apa adanya.

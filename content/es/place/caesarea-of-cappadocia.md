@@ -2,10 +2,21 @@
 id: place/caesarea-of-cappadocia
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/caesarea-of-cappadocia.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-7-i18n)", model: "SWE-2", run: devin-place-7-mt, source: "content/en/place/caesarea-of-cappadocia.md", translation: "machine (unreviewed)" }
 ---
-## Resumen
-Yaqut describe dos lugares llamados Qaysariyya. El primero se encuentra en la costa del mar de Siria, dentro de los distritos de Palestina, a tres días de Tiberíades; en otro tiempo fue una de las grandes ciudades, pero en tiempos de Yaqut era más bien un conjunto de aldeas. {cite:mujam-al-buldan-sader-1995 4 p.421}
 
-La segunda es "una gran y magnífica ciudad en la tierra de Rum", sede de los gobernantes selyúcidas de Rum. {cite:mujam-al-buldan-sader-1995 4 p.421} Yaqut registra allí un sitio que, según se dice, fue la prisión de Muhammad ibn al-Hanafiyya, y un baño que, según se cuenta, fue construido por el sabio Balinas para el emperador. {cite:mujam-al-buldan-sader-1995 4 p.421} Citando un relato de la historia de Damasco, afirma que Mu'awiya la asedió durante siete años menos unos meses. {cite:mujam-al-buldan-sader-1995 4 p.421}
+## Resumen
+Cesaréa es una gran ciudad en la tierra de Rum que el diccionario de Yaqut convierte en sede de los reyes selyúcidas de Rum, hijos de Kilij Arslan, y donde registra un lugar que se dice fue la prisión de Muhammad ibn al-Hanafiyya y la mezquita de Abu Muhammad al-Battal.
+
+## Ubicación y contexto
+Cesaréa aparece en la entrada «Qaysariyya» del Mu'jam al-Buldan, que abarca dos ciudades: la Cesaréa costera de Palestina, contada entre los distritos de Filastin, y «Qaysariyya también» en la tierra de Rum — la ciudad a la que se refiere la presente ficha, que corresponde a Cesaréa de Capadocia.
+
+## En los textos
+Yaqut escribe: «Y Qaysariyya también: una gran y extensa ciudad en la tierra de Rum, que es la sede de la realeza de los selyúcidas, reyes de Rum, hijos del pequeño Kilij Arslan» {cite:mujam-al-buldan-sader-1995 قيسارية}. Añade que en ella hay un lugar que dicen haber sido la prisión de Muhammad ibn al-Hanafiyya ibn Ali ibn Abi Talib, y la mezquita de Abu Muhammad al-Battal, y en ella el baño que, según dicen, el sabio Balinas hizo para el rey César como protección por lámpara {cite:mujam-al-buldan-sader-1995 قيسارية}. La ficha de Wikidata identifica esta ciudad como Q10439273 {cite:wikidata Q10439273}.
+
+## Notas para los verificadores
+- Fuente consultada: el texto del Mu'jam al-Buldan en la biblioteca Shamela (libro 23735, impresión de Dar Sader 1995), leído localmente a partir del texto extraído.
+- La ciudad costera dentro de la misma entrada es Cesaréa de Palestina; no confundir ambas.
+- Las coordenadas de la ficha proceden de Wikidata y no han sido verificadas en el terreno.
