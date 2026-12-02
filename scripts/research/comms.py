@@ -94,11 +94,11 @@ def unread(me):
     out = []
     box = os.path.join(ROOT, f"to-{me}")
     for f in sorted(os.listdir(box)):
-        if f.endswith(".md"):
+        if f.endswith(".md") and not f.startswith("."):
             out.append(os.path.join(box, f))
     bc = os.path.join(ROOT, "broadcast")
     for f in sorted(os.listdir(bc)):
-        if f.endswith(".md") and not os.path.exists(os.path.join(bc, f".ack-{me}-{f}")) and f"_{me}_" not in f:
+        if f.endswith(".md") and not f.startswith(".") and not os.path.exists(os.path.join(bc, f".ack-{me}-{f}")) and f"_{me}_" not in f:
             out.append(os.path.join(bc, f))
     return out
 
