@@ -2,8 +2,8 @@
 id: concept/minbariyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/minbariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/minbariyya.md}
 ---
 ## تعریف
 منبر کا نام منبر کے نام پر رکھا گیا ہے اور یہ وراثت میں ذکر شدہ مسائل میں سے ایک ہے، یعنی ہر منبر کو ادریا اور دیناریا جیسے القابات دیے گئے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15057}

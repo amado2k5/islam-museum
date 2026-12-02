@@ -2,8 +2,8 @@
 id: place/drama
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/drama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/place/drama.md}
 ---
 ## جائزہ
 جرمن انسٹی ٹیوٹ آف آرکیالوجی ڈرامہ کو ڈرامہ کے علاقائی علاقے میں ایک آباد مقام اور آثار قدیمہ کی جگہ کے طور پر رجسٹر کرتا ہے۔ {cite:idai-gazetteer 2099673}

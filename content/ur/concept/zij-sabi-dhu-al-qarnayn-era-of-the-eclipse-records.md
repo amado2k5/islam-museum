@@ -2,8 +2,8 @@
 id: concept/zij-sabi-dhu-al-qarnayn-era-of-the-eclipse-records
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-dhu-al-qarnayn-era-of-the-eclipse-records.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-dhu-al-qarnayn-era-of-the-eclipse-records.md}
 ---
 ## خلاصہ
 البطانی نے گرہن کے دور کو ان سالوں کے ساتھ رکھا جنہیں انہوں نے ذوالقرنین کا سال کہا، اور نوٹ کیا کہ گرہن کو سکندر کی وفات کے بعد سے زیر غور لایا گیا؛ یہ وہ وقت ہے جب اس باب میں ذکر شدہ چوتھے گرہن کی تاریخ کا ذکر ہے۔ {cite:zij-sabi-nallino-byblion p.85}.

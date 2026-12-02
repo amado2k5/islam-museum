@@ -2,8 +2,8 @@
 id: event/mecca-flood-867
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mecca-flood-867.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/mecca-flood-867.md}
 ---
 ## جائزہ
 نیکی کی بہار میں 867 ہجری میں ایک عظیم سیلاب آیا [[place/mecca|مکہ]] وہ مسجد حرام میں داخل ہوئے، جہاں پانی کی سطح کعبہ کے دروازے کے تالے کے قریب پہنچ گئی تھی، جیسا کہ "شدرۃ الذهب" نے بیان کیا۔ {cite:shadharat-dhahab p. 314}

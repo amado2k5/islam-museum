@@ -2,8 +2,8 @@
 id: person/hajjaj-ibn-artah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/hajjaj-ibn-artah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/hajjaj-ibn-artah.md}
 ---
 ## Resumen
 Hajjaj ibn Artah ibn Thawr al-Nakha'i, juez de Kufa, fue uno de los narradores y memorizadores de hadices; emitió una fatwa a los dieciséis años y fue nombrado juez de Basora. {cite:al-aalam v.2}

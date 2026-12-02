@@ -2,8 +2,8 @@
 id: person/al-bisati
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-bisati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-bisati.md}
 ---
 ## شمس الدین البساتی
 عظیم جج شمس الدین البیساتی، جو جمادہ الاول 760 ہجری میں بسات میں پیدا ہونے والے مالکی گرامر کے ماہر تھے، مصر میں مقیم ہوئے جہاں انہوں نے کئی تخصصات کا مطالعہ کیا۔ وہ اپنی جوانی سے ہی ایک ممتاز طالب علم تھے، جنہوں نے عقلی علوم، عربی گرامر، بلاغت، بلاغت، اور فقہ کے بنیادی اصولوں میں بڑھتی ہوئی شہرت اور برتری حاصل کی؛ انہوں نے ان موضوعات اور فقہ پر بھی لکھا۔ انہوں نے طویل عرصہ مشکلات میں گزارے، سرکنڈے کی چادروں پر سوتے رہے۔ پھر ان کی قسمت بدل گئی: انہیں جمال الدین الادا کے کالج میں مالکی قانون پڑھانے کے لیے مقرر کیا گیا، جو اس وقت بادشاہ الناصر کے مقبرے کے سربراہ تھے، اور پھر ٹیلیگرام اور شیخونیہ میں پڑھانے لگے۔ انہوں نے اپنے کزن کے بعد جج کا عہدہ سنبھالا، اور 823 ہجری میں انہیں مصر کا چیف جج مقرر کیا گیا۔ انہوں نے یہ عہدہ بیس سال تک سنبھالا لیکن کبھی برطرف نہیں ہوئے۔ انہوں نے تقی البغدادی اور دیگر کی باتیں سنی تھیں لیکن زیادہ توجہ نہیں دی۔ ان کے کاموں میں فقہ پر "المغنی"، شیخ خلیل کی مختصر تحریر پر "شفاء الغلیل"، ابن الحاجب کی تفسیر الفاری اور المتولی کی شرح، القطب کی طرف سے المتلی کے تفسیر پر شرح، 'عقاب' کے موقف پر تفسیر، البیداوی کے الطولی پر نوٹس، اور دین کی بنیادوں کا تعارف شامل ہیں۔ کئی ممتاز علماء نے ان کی نگرانی میں تعلیم حاصل کی، جن میں شیخ امام الشمنی اور مکہ کے جج چیف جج محی الدین المالکی شامل ہیں۔ وہ 12 رمضان 842 ہجری کو کولک کے باعث انتقال کر گئے، اور تدفین کے بعد شدید بارشیں ہوئیں۔ وہ قاہرہ میں وفات پا گئے {cite:shadharat-dhahab p. 245-246}.

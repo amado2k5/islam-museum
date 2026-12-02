@@ -2,9 +2,9 @@
 id: concept/rish-fiqh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/rish-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/rish-fiqh.md}
 ---
 ## خلاصہ
 لغوی طور پر، 'رش' پرندوں کے پروں کے لیے استعمال ہوتا ہے، اور 'رش' پرتعیش فرنیچر اور لباس کے لیے استعمال ہوتا ہے، جبکہ فقہی اصطلاحات میں یہ پرندوں کے پر کو ظاہر کرتا ہے جو ممالیہ کے بال، اون اور کھال سے مطابقت رکھتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9048} فقہاء اس خیال پر متفق ہیں کہ پر اور بالوں کا موازنہ کیا جائے؛ کھانے کے قابل زندہ پرندوں سے منسلک پر متفقہ طور پر خالص ہیں، جبکہ پھٹے ہوئے یا کھوئے ہوئے پر کو اکثریت پاک سمجھتی ہے، اگرچہ مالکی علماء پروں کو پاک اور کانٹوں کو ناپاک قرار دیتے ہیں، جبکہ معالجین زندہ جانوروں سے الگ کیے گئے جسمانی حصوں کو ناپاک سمجھتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9049} کھانے کے قابل لاش سے نکالے گئے پر حنفیوں اور حنبلیوں کے نزدیک پاک سمجھے جاتے ہیں کیونکہ وہاں زندگی نہیں رہتی، شافعیوں کے مطابق ناپاک ہے، اور مالکیوں کے مطابق صرف اگر منڈوا دیا جائے تو پاک ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9050} جلد کو ٹیننگ سے شافعیوں سے منسلک پر پاک نہیں ہوتے کیونکہ پر ٹیننگ مواد سے متاثر نہیں ہوتے۔ احرام کے دوران شکار کے پر چننا ممنوع ہے اور اس کے لیے معاوضہ درکار ہے۔ صاف اور غیر مقدس پروں سے خشک صفائی ⁦(اسٹینجا)⁩ بھی جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9051} فرنٹ سکڑاؤ ⁦(امن)⁩ وزن والے پروں کے ساتھ جائز ہے، اور پرندے کو ابلتے پانی میں ڈبونے سے پر توڑنے سے اندرونی گوشت ناپاک ہو جاتا ہے اگر ابلتی گرمی آنتوں کی نجاستیں اندر دھکیل دے، جبکہ پروں کی سطح نرم ہو بغیر اندرونی پکانے کے باہر دھونے کی اجازت دیتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9052}

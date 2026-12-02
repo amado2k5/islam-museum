@@ -2,8 +2,8 @@
 id: event/bab-al-taq-fitna-348
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/bab-al-taq-fitna-348.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/event/bab-al-taq-fitna-348.md}
 ---
 ## Ikhtisar
 Di Jumada al-Ula, 348 H, perselisihan antara Syiah dan Sunni meningkat [[place/baghdad|Baghdad]]. Banyak orang tewas di kedua sisi, dan kebakaran besar terjadi di Bab al-Taq. {cite:muntazam-ibn-al-jawzi p. 682}

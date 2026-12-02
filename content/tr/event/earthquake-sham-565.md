@@ -2,8 +2,8 @@
 id: event/earthquake-sham-565
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/earthquake-sham-565.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/earthquake-sham-565.md}
 ---
 ## Genel Bakış
 Shawwal 565 H.C'de, "Altın Parçaları" adlı kitapta belirtildiği gibi, Suriye'de şiddetli bir deprem meydana geldi. {cite:shadharat-dhahab p. 696}

@@ -2,8 +2,8 @@
 id: place/awlil
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/awlil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/place/awlil.md}
 ---
 ## جائزہ
 اولیئل: ساحل کے قریب ایک جزیرہ، جو اپنے نمک کے حوضوں کے لیے مشہور ہے، الادریسی کے مطابق۔ نمک وہاں سے سوڈانی زمینوں تک پہنچایا جاتا ہے: جہاز اسے لوڈ کرنے آتے ہیں، پھر اسے نیل تک لے جاتے ہیں۔ {cite:nuzhat-al-mushtaq-2002 p.17}

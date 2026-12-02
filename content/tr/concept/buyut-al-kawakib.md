@@ -2,8 +2,8 @@
 id: concept/buyut-al-kawakib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/buyut-al-kawakib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/buyut-al-kawakib.md}
 ---
 ## Genel Bakış
 Al-Maswadi'ye göre, bazıları gezegenlerin adını taşıyan yedi saygı duyulan evden Kutsal Ev (Kabe) olduğunu iddia etmiş ve bunun Satürn'ün evi olduğunu iddia etmişlerdir; bu yüzden varlığını sürdürmüştür, çünkü Satürn'ün doğası direnmektir. İsfahan'da bir dağda Mars Evi vardır ve bu evi her zaman şiddetle yoğunlaştırmıştır. Hindistan'da manyetik taşlar içeren Manduan Evi vardır. Balkh'ta Manshir tarafından inşa edilen Ay adlı Nubahar vardır ve Parmekçe muhafızları bu konumu kimin elinde tuttuğunun simgesiydi. Sana'a'da Al-Dahhak tarafından Venüs adına inşa edilen Şemdan Evi vardır. Bu halklar, gezegenlerin kaybolduğunu gördükleri ve bilge adamlarının bunu emrettiği için gezegenlerden heykeller ve putlar almış, her heykel için bir ev ve bir kutsal alan inşa etmişlerdir. {cite:muruj-al-dhahab p.537-539}

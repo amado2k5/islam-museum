@@ -2,8 +2,8 @@
 id: concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years.md}
 ---
 ## خلاصہ
 الباطانی ذکر کرتے ہیں کہ سورج کی چوٹی مستقل ستاروں کی حرکت کے ساتھ حرکت کرتی ہے، جسے انہوں نے مشاہدے کے ذریعے دریافت کیا، اس لیے یہ ہر چھہتر رومی سالوں میں ایک ڈگری اور مخصوص قمری سالوں میں ایک ڈگری حرکت کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.108}.

@@ -2,8 +2,8 @@
 id: building/dayr-marsarjis
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/dayr-marsarjis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/building/dayr-marsarjis.md}
 ---
 ## جائزہ
 مارسرگس کی خانقاہ ایک شہر کے اوپر تین فرسچ دور واقع ہے، ایک بلند پہاڑ کی چوٹی پر جو کئی فرشاخوں سے نظر آتا ہے۔ {cite:umari-masalik-1924 p. 304}

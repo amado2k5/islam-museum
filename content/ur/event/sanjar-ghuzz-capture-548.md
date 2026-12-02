@@ -2,8 +2,8 @@
 id: event/sanjar-ghuzz-capture-548
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/sanjar-ghuzz-capture-548.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/sanjar-ghuzz-capture-548.md}
 ---
 ## جائزہ
 سن 548 ہجری میں، [[group/ghuzz|اخروٹ]] سلطان کے خلاف بغاوت [[person/sanjar|سنجر]]، اسے گرفتار کیا اور اس کی زمینوں پر قبضہ کر لیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 674}

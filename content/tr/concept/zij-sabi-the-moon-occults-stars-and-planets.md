@@ -2,8 +2,8 @@
 id: concept/zij-sabi-the-moon-occults-stars-and-planets
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-the-moon-occults-stars-and-planets.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/zij-sabi-the-moon-occults-stars-and-planets.md}
 ---
 ## Özet
 Ay, görünürdeki yolu boylam ve enlem açısından kendi yoluyla eşleştiğinde diğer yıldızları ve gezegenleri gizleyebilir. Gezegenler, alt kısım tepenin altından geçtiğinde birbirlerinden de saklanabilir. {cite:zij-sabi-nallino-byblion p.83}.

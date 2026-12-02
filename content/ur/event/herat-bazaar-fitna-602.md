@@ -2,8 +2,8 @@
 id: event/herat-bazaar-fitna-602
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/herat-bazaar-fitna-602.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/herat-bazaar-fitna-602.md}
 ---
 ## جائزہ
 محرم 602 ہجری میں ہرات کے باشندوں نے بغاوت کی۔ ابن الاثیر کے مطابق، دونوں بازاروں کے رہائشیوں، لوہاروں اور تانبے کے کاریگروں کے درمیان جھگڑا شروع ہو گیا۔ {cite:kamil-ibn-al-athir p.300}

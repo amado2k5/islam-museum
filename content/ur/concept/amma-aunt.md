@@ -2,8 +2,8 @@
 id: concept/amma-aunt
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/amma-aunt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/amma-aunt.md}
 ---
 ## خلاصہ
 'یہ باپ کی بہن کی طرف اشارہ کرتا ہے، اور اس لفظ میں دادا کی بہن بھی شامل ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.

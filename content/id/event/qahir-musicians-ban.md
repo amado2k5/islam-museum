@@ -2,8 +2,8 @@
 id: event/qahir-musicians-ban
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/qahir-musicians-ban.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/event/qahir-musicians-ban.md}
 ---
 ## Ringkasan
 Al-Suyuti menyebutkan dalam *Sejarah Khalifah* bahwa pada tahun 321 H, Khalifah [[person/al-qahir-billah|Al-Qahir Billah]] Ia memerintahkan larangan penyanyi dan konsumsi anggur. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}

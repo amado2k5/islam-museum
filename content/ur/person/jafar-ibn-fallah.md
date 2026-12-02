@@ -2,8 +2,8 @@
 id: person/jafar-ibn-fallah
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/jafar-ibn-fallah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/jafar-ibn-fallah.md}
 ---
 ## خلاصہ
 ابو علی جعفر ابن فلاح الکتمی، جو افریقہ کے حکمران المعز بن تقی المنصور العبیدی کے رہنماؤں میں سے ایک تھے۔ {cite:wafayat-ayan}

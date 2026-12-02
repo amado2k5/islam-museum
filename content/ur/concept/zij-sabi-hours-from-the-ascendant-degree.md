@@ -2,8 +2,8 @@
 id: concept/zij-sabi-hours-from-the-ascendant-degree
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-hours-from-the-ascendant-degree.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-hours-from-the-ascendant-degree.md}
 ---
 ## خلاصہ
 کسی مخصوص چڑھائی کی سمت سے گھنٹوں کا پتہ لگانے کے لیے اسے دیکھیں: اگر یہ سورج کے درجہ حرارت اور جھنڈوں کے ترتیب میں اس کے مخالف کے درمیان آتا ہے تو وقت دن ہے؛ اگر یہ سورج کے مقام کے مخالف سمت میں ہو تو وقت رات ہے۔ {cite:zij-sabi-nallino-byblion p.111}.

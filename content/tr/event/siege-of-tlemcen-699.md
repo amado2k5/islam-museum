@@ -2,8 +2,8 @@
 id: event/siege-of-tlemcen-699
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/siege-of-tlemcen-699.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/siege-of-tlemcen-699.md}
 ---
 ## Genel Bakış
 İbn Haldun, Ebu Ya'qub Yusuf el-Marini'nin kuşattığını anlatır [[place/tlemcen|Tlemcen]], Beni Abdel Wad tarafından yüz ay boyunca tutuldu. {cite:tarikh-ibn-khaldun-ibar p. 1938}

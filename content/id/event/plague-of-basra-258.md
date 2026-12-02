@@ -2,8 +2,8 @@
 id: event/plague-of-basra-258
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/plague-of-basra-258.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/event/plague-of-basra-258.md}
 ---
 ## Ringkasan
 Pada tahun 258 H, wabah pes muncul di Ahwaz dan Irak dan menyebar ke perbatasan Fid, seperti yang dilaporkan oleh Ibn al-Jawzi dalam *Al-Muntadim*. {cite:muntazam-ibn-al-jawzi p. 100}

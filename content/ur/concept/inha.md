@@ -2,8 +2,8 @@
 id: concept/inha
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/inha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/inha.md}
 ---
 ## تعریف
 لفظ "وہ" کا مطلب ہے رپورٹنگ اور رپورٹنگ، جیسے کہ "میں نے بادشاہ کو اس معاملے سے آگاہ کیا ہے"، نیز متن کی تکمیل اور خاتمہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}

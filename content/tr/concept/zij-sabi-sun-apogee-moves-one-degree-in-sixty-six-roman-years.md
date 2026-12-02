@@ -2,8 +2,8 @@
 id: concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/zij-sabi-sun-apogee-moves-one-degree-in-sixty-six-roman-years.md}
 ---
 ## Özet
 Al-Battani, güneşin zirvesinin, gözlem yoluyla keşfettiği sabit yıldızların hareketiyle hareket ettiğini, yani her altmış altı Roma yılında bir derece ve belirli sayıda ay yılı boyunca bir derece hareket ettiğini belirtir. {cite:zij-sabi-nallino-byblion p.108}.

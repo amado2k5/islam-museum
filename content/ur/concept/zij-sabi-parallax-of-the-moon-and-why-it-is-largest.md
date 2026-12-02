@@ -2,8 +2,8 @@
 id: concept/zij-sabi-parallax-of-the-moon-and-why-it-is-largest
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-parallax-of-the-moon-and-why-it-is-largest.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-parallax-of-the-moon-and-why-it-is-largest.md}
 ---
 ## خلاصہ
 نقطہ نظر میں فرق اس چیز کی مرئی پوزیشن اور اس کی اصل حساب شدہ پوزیشن کے درمیان فرق کی مقدار ہے۔ یہ چاند پر اس لیے بڑا ہے کیونکہ زمین کا سائز، جیسا کہ چاند کے کرہ سے دیکھا جاتا ہے، دوسرے اجسام کے کرہ سے کہیں بڑا ہے، اس لیے زمین کا رداس واضح طور پر نظر آتا ہے۔ {cite:zij-sabi-nallino-byblion p.114}.

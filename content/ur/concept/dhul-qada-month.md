@@ -2,8 +2,8 @@
 id: concept/dhul-qada-month
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/dhul-qada-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/dhul-qada-month.md}
 ---
 ## تعریف اور نام
 ذو القعدہ گیارہواں مہینہ ہے، جس کا نام ان عربوں کے نام پر رکھا گیا ہے جو اس کی حرمت کے احترام میں سفر اور حملوں پر بیٹھتے ہیں؛ یہ چار مقدس مہینوں میں سے ایک ہے۔ {cite:athar-baqiya-thaqafa-2008}

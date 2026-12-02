@@ -2,8 +2,8 @@
 id: event/kabul-shah-submission
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/kabul-shah-submission.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/kabul-shah-submission.md}
 ---
 ## Genel Bakış
 Al-Baldhari, Kabil Kralı Kabil Şah'ın cizye ödediğini ve ardından teslim olduğunu söyler [[person/abd-allah-al-mamun|Al-Ma'mun]] Üzerine bir ordu gönderdi. {cite:futuh-buldan-maarif-1407}

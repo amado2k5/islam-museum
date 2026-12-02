@@ -2,8 +2,8 @@
 id: event/plague-839
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/plague-839.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/plague-839.md}
 ---
 ## خلاصہ
 ابن العماد نے *شذرہ الذهب* میں 839 ہجری میں طاعون کی وسیع لہر کا ذکر کیا ہے۔ یہ ایک عظیم طاعون سے شروع ہوا جو فارس میں چار ماہ تک جاری رہا، پھر وبا عمان کی سرزمین تک پہنچی۔ {cite:shadharat-dhahab}

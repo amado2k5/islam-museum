@@ -2,8 +2,8 @@
 id: event/maqaam-mahmud-fitna-319
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/maqaam-mahmud-fitna-319.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/maqaam-mahmud-fitna-319.md}
 ---
 ## جائزہ
 319 ہجری میں، بغداد میں آیت "کرائے کا اسٹیشن" کی تشریح پر بحث چھڑ گئی، جو ہے [[passage/quran-17-79|الاسراء 79]]. {cite:tarikh-khulafa-minhaj-1434 p. 593}

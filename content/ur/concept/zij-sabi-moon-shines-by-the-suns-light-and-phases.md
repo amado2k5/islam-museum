@@ -2,8 +2,8 @@
 id: concept/zij-sabi-moon-shines-by-the-suns-light-and-phases
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-moon-shines-by-the-suns-light-and-phases.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/zij-sabi-moon-shines-by-the-suns-light-and-phases.md}
 ---
 ## خلاصہ
 الباطانی وضاحت کرتے ہیں کہ چاند سورج سے روشنی وصول کرتا ہے، اور سورج کی طرف رخ کرنے والا نصف حصہ کھلا ہوتا ہے۔ جب زمین کی طرف رخ کرنے والا نصف کھلا ہوتا ہے، تو چاند مہینے کے وسط میں مکمل نظر آتا ہے؛ اور جب زمین کی طرف آدھا حصہ گھومتا ہے تو وہ نیا ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.92}.

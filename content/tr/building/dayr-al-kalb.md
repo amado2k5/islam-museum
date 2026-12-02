@@ -2,8 +2,8 @@
 id: building/dayr-al-kalb
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/dayr-al-kalb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/building/dayr-al-kalb.md}
 ---
 ## Genel Bakış
 Deir al-Kalb, Ma'alaniya yakınlarında, suyun aktığı bir dağ yamacında bulunan bir manastırdır. Hücreleri, dağın zirvesine tırmanırken üst üste inşa edilmiştir. {cite:umari-masalik-1924 p. 254}

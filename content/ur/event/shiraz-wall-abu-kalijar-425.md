@@ -2,8 +2,8 @@
 id: event/shiraz-wall-abu-kalijar-425
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/shiraz-wall-abu-kalijar-425.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/shiraz-wall-abu-kalijar-425.md}
 ---
 ## خلاصہ
 بوئیڈز کا حکمران [[person/abu-kalijar|ابو کلیجار]] شہر کی دیوار کی تعمیر [[place/shiraz|شیراز]]، جس کا ذکر ابن الاثیر نے 425 کے واقعات میں کیا؛ یہ بارہ ہزار کیوبٹ لمبا اور آٹھ کیوبٹ چوڑا تھا، گیارہ دروازے تھے، اور تقریبا 440 میں مکمل ہوا۔ {cite:tarikh-islam-hasan-ibrahim p. 15}

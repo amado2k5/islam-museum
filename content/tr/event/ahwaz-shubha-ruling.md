@@ -2,8 +2,8 @@
 id: event/ahwaz-shubha-ruling
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/ahwaz-shubha-ruling.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/event/ahwaz-shubha-ruling.md}
 ---
 ## Özet
 El-Reşid, Ebeydullah bin el-Mehdi'ye Ahwaz'da ortak tarım için bir arazi imtiyazı verdi. Sonra şüpheler ortaya çıktı ve el-Memun bunun incelenmesini emretti. {cite:futuh-buldan-maarif-1407}

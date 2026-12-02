@@ -2,8 +2,8 @@
 id: concept/rabigh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/rabigh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/rabigh.md}
 ---
 ## خلاصہ
 ربیغ دو الحرمین کے درمیان سمندر کے قریب ایک وادی ہے، اور الجحفہ کے قریب ایک معروف جگہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8567}
@@ -14,5 +14,5 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## فاصلے
 ربیغ مکہ سے تقریبا دو سو بیس کلومیٹر دور ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8567}
 
-## مقامات تلاش کریں
+## مقام تلاش کریں
 احرام کے وقت اور مقررہ وقت کو درست جگہ پر مدنظر رکھنا ضروری ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8567}

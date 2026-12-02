@@ -2,8 +2,8 @@
 id: person/dirgham-al-lakhmi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/dirgham-al-lakhmi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/dirgham-al-lakhmi.md}
 ---
 ## Özet
 El-Mansur Ebu Eşad el-Dirgham bin Süver el-Lakhmi; Vezir Şavar'a karşı isyan etti, büyük ordular topladı, vezire meydan okudu ve Şavar'ı Suriye'ye sürdü. {cite:wafayat-ayan}

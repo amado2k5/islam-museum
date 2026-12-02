@@ -2,8 +2,8 @@
 id: concept/ilaj-awram-al-halq
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ilaj-awram-al-halq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/ilaj-awram-al-halq.md}
 ---
 ## گریجویشن، مخصوص خصوصیت، اور دباؤ
 جو چیز اس میں مدد دیتی ہے: تاج کو شیو کرنا، پھر اسے اس طرح رنگنا جو اس نے بیان کیا — شروع میں — پھر رہائشیوں کی طرف، پھر مضبوط سوراخوں کی طرف، جیسا کہ اس نے بیان کیا؛ اور اس کی مدد سے چھینکنا۔ کوئنسی ٹیومرز میں اپنی خاص خصوصیات کے ساتھ کام کرنے والی آزمودہ چیزوں میں، لیوٹیئمز اور ٹانسلز — جوڑوں کے گلے کے اعضاء — بہت مفید ہیں: دھاگے، خاص طور پر وہ جو سی وائلٹ سے رنگے گئے ہوں، سانپ کے ذریعے گلا گھونٹ دیے جاتے ہیں، پھر ان ٹیومرز والے شخص کی گردن کو گھیر لیا جاتا ہے — یہ انہیں ایک مضبوط، عظیم اور حیران کن فائدہ دیتا ہے جو توقع سے بڑھ کر ہوتا ہے ⁦(کتاب کہتی ہے کہ آزمودہ اور آزمودہ چیزیں مخصوص خصوصیات کے ساتھ کام کرتی ہیں، اپنی نسل میں جاری رہتی ہیں جیسا کہ بانی کو پیش کی گئیں)⁩۔ دودھ ایک عظیم دوا ہے۔ یہ نرم کرنے والے پر ختم ہوتا ہے اور درد کم ہو جاتا ہے؛ جب جسم کی حالت کو مستحکم، حل یا پختہ کرنے والی چیزوں کا استعمال کیا جائے تو توجہ دی جانی چاہیے — جہاں مضبوط جسم کی سختی میں زیادہ مضبوط اور ڈھیلا ہونے میں نرمی بڑھتی ہے — اور عمر، مزاج، موسم اور عادت کو بھی مدنظر رکھا جاتا ہے؛ ٹانسل اور ٹانسل کے ٹیومرز کو الگ اور آرام دیا جا سکتا ہے، خاص طور پر علیحدگی کے ساتھ۔ علاج کے طریقوں میں جگہ پر دباؤ ڈالنا اور اس کی تین جگہوں پر دباؤ شامل ہے: جب ریڑھ کی ہڈی حرکت کرتی ہے؛ فٹنس اور ٹانسلز کو اٹھانے کے لیے جو گرنے سے اٹھانے کی ضرورت ہوتی ہے؛ اور بلغم کے ٹیومرز کے لیے جب راستے تنگ ہوتے ہیں تو انہیں ہٹانے اور لٹکانے کے لیے دباؤ استعمال کیا جاتا ہے {cite:canon-ibn-sina-print-v2 p.291}
