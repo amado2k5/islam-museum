@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لشمس الدين الزركشي الحنبلي، فقيه القرن الرابع عشر، توفي سنة ١٣٧٠م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Shams al-Din al-Zarkashi al-Hanbali, the fourteenth-century jurist, d. 1370; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de Shams al-Din al-Zarkashi al-Hanbali, jurista del siglo XIV, fallecido en 1370; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Shams al-Din al-Zarkashi al-Hanbali, juriste du XIVe siècle, mort en 1370; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "چودھویں صدی کے فقیہ شمس الدین الزرقاشی الحنبلی کے لیے مسودہ کارڈ۔ 1370; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "14. yüzyıl hukukçusu Şemseddin el-Zarkaşi el-Hanbali'nin ön kartı; 1370 yılında ölmüştür; önemli şahsiyetlerin sözlüklerinde adı geçmektedir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Shams al-Din al-Zarkashi al-Hanbali, seorang ahli hukum abad ke-14, yang meninggal pada tahun 1370 M; ia disebutkan dalam kamus tokoh-tokoh terkemuka, dan biografinya belum pernah ditinjau di halaman tersebut."
+  ar: "هو شمس الدين أبو عبد الله محمد بن عبد الله الزركشي المصري الحنبلي، كان إماماً في المذهب وأشهر تصانيفه ⁦(شرح الخرقي)⁩، وذكر ابن العماد وفاته في سنة 772 هـ. {cite:shadharat-dhahab vol. 8 p. 384}"
+  en: "Shams al-Din Abu Abd Allah Muhammad ibn Abd Allah al-Zarkashi al-Misri was a leading Hanbali authority whose best-known work is Sharh al-Khiraqi; Ibn al-'Imad records his death in 772 AH. {cite:shadharat-dhahab vol. 8 p. 384}"
+  es: "Shams al-Din Muhammad ibn Abd Allah al-Zarkashi al-Misri al-Hanbali fue una autoridad destacada de la escuela hanbalí, cuya obra más conocida es Sharh al-Khiraqi; Ibn al-'Imad registra su muerte en 772 AH. {cite:shadharat-dhahab vol. 8 p. 384}"
+  fr: "Shams al-Din Muhammad ibn Abd Allah al-Zarkashi al-Misri al-Hanbali était une autorité de premier plan de l'école hanbalite, dont l'ouvrage le plus connu est Sharh al-Khiraqi ; Ibn al-'Imad note sa mort en 772 AH. {cite:shadharat-dhahab vol. 8 p. 384}"
+  ur: "شمس الدین ابو عبد اللہ محمد بن عبد اللہ الزرکشی المصری الحنبلی، مذہب کے ممتاز پیشوا تھے جن کی سب سے مشہور تصنیف شرح الخرقی ہے، اور ابن العماد نے ان کی وفات 772ھ میں ذکر کی۔ {cite:shadharat-dhahab vol. 8 p. 384}"
+  tr: "Şemseddin Ebu Abdullah ez-Zerkeşi el-Mısri el-Hanbeli, mezhebin önde gelen bir otoritesi olup en meşhur eseri Sharh al-Khiraqi'dir; İbn el-İmad vefatını 772 H. yılında kaydeder. {cite:shadharat-dhahab vol. 8 p. 384}"
+  id: "Shams al-Din Muhammad ibn Abd Allah al-Zarkashi al-Misri al-Hanbali adalah otoritas terkemuka mazhab Hanbali, yang karyanya paling masyhur adalah Sharh al-Khiraqi; Ibn al-Imad mencatat wafatnya pada tahun 772 H. {cite:shadharat-dhahab vol. 8 p. 384}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/shadharat-dhahab]
 external_ids:
   wikidata: Q107344361
   viaf: "73059950"
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0064
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "1371", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar al-Kamina Agrees with Wikidata Q107344361 (P570, a statement without a reference), item revision 2443954597, read on 13 November 2026.", sources: [source/wikidata] }
 relations:

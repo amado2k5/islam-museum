@@ -2,7 +2,15 @@
 id: person/abd-al-ali-al-lucknawi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent (prose-gaps packet claude-vast-1)", model: claude-haiku-5-5, run: claude-vast-1-translate, source: "translated from content/ar/person/abd-al-ali-al-lucknawi.md" }
+status: { review: published }
 ---
 ## خلاصہ
-عبد العلی محمد بن نظام الدین انصاری لکھنوی، فواتح الرحموت کے مصنف، جن کی وفات کتاب کے مطابق 1225 ہجری ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15411}
+عبد العلی محمد بن نظام الدین محمد الانصاری، ابو العیاش، سہالوی لکھنوی ہندی، «فواتح الرحموت فی شرح مسلم الثبوت» کے مصنف۔ ان کی تصانیف میں «الارکان الاربعۃ فی العبادۃ»، «منار الانوار» کا ترجمہ، «سلم المنورق» پر حاشیہ، صدر الشیرازی کی «ہدایۃ الحکمۃ» کی شرح پر حاشیہ، اور ابن الہمام کی «التحریر» کی شرح شامل ہیں۔ کتاب کے مطابق ان کا انتقال 1225ھ میں ہوا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15411}
+
+## زرکلی کے ہاں: ان کا نام اور علم
+زرکلی نے محمد ⁦(عبد العلی)⁩ بن محمد ⁦(نظام الدین)⁩، ابو العیاش، جنہیں بحر العلوم کا لقب دیا گیا، سہالوی انصاری ہندی کا ترجمہ کیا ہے، اور ان کی وفات 1225ھ ⁦(1810ء)⁩ درج کی ہے۔ {cite:al-aalam vol. 7 p. 71} وہ انہیں حکمت اور منطق کا عالم اور حنفی المذہب بتاتے ہیں۔ {cite:al-aalam vol. 7 p. 71}
+
+## زرکلی کے ہاں: تصانیف اور وفات
+زرکلی ان کی مطبوعہ کتابوں میں فقہ پر «تنویر المنار»، منطق پر «شرح السلم»، اور اصول فقہ میں بہاری کی «مسلم الثبوت» کی شرح «فواتح الرحموت» شمار کرتے ہیں۔ {cite:al-aalam vol. 7 p. 71} ان کا ایک مخطوطہ حاشیہ سالار جنگ کے کتب خانے میں ہے، جو صدر الشیرازی کی «الہدایہ» کی شرح پر ہے، اور اسی طرح «العجالۃ النافعۃ» بھی ہے۔ {cite:al-aalam vol. 7 p. 71} وہ کہتے ہیں کہ ان کا انتقال مدراس میں ہوا۔ {cite:al-aalam vol. 7 p. 71}

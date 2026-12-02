@@ -2,12 +2,18 @@
 id: person/ibn-al-majdi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-majdi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent (prose-gaps packet claude-vast-1)", model: claude-haiku-5-5, run: claude-vast-1-translate, source: "translated from content/ar/person/ibn-al-majdi.md" }
+status: { review: published }
 ---
+## Syihab al-Din Ibnu al-Majdi
+Syihab al-Din Ibnu al-Majdi al-Qarhi al-Syafi'i, seorang ulama besar. Ia lahir di Kairo pada tahun 767 H, tumbuh di sana, dan bergaul dengan para ulama masanya. Ia bersungguh-sungguh dalam menuntut ilmu hingga unggul dalam fikih, ilmu waris (faraid), hisab, dan bahasa Arab, serta ikut serta dalam banyak ilmu lain seperti geometri dan ilmu waktu/astronomi, yang dalam bidang itu ia melampaui orang-orang sezamannya dan menonjol tanpa tandingan. Ia terus-menerus tekun dalam belajar dan mengajar serta berbagai kesibukannya, dan menulis banyak karya yang masyhur, di antaranya syarah "al-'Abqariyyah" dalam ilmu waris. Ia wafat pada malam Sabtu, sebelas Dzulqa'dah tahun 850 H. {cite:shadharat-dhahab p. 268}
 
-## Shihab al-Din Ibn al-Majdi
+## Menurut al-Zirikli: nasab dan ilmunya
+Al-Zirikli mencatat Ahmad bin Rajab bin Tanbugha, Abu al-Abbas, Syihab al-Din, yang dikenal sebagai Ibnu al-Majdi; ia menyebut usianya antara 767 dan 850 H (1366-1447 M), dan menyebutnya sebagai ahli hisab, ilmu waris, dan astronomi, lahir dan wafat di Kairo. {cite:al-aalam vol. 1 p. 125} Ia mengutip al-Sakhawi bahwa ia ditunjuk sebagai yang terdepan, dan menjadi pemimpin orang-orang dalam berbagai jenis hisab, geometri, astronomi, ilmu waris, dan ilmu waktu, tanpa tandingan. {cite:al-aalam vol. 1 p. 125}
 
-Shihab al-Din Ibn al-Majdi al-Qardhi al-Shafi'i, sang ulama; ia lahir di Kairo pada tahun 1767 H, tumbuh di sana, dan tetap dekat dengan para sarjana pada zamannya, tekun mencari ilmu hingga ia unggul dalam bidang hukum, hukum warisan, aritmatika, dan bahasa Arab. Ia berpartisipasi dalam banyak ilmu lain seperti geometri dan miqat, melampaui orang-orang pada zamannya dan unggul di dalamnya. Ia terus berkarya dan karyanya, menulis banyak karya terkenal, termasuk Sharh al-Abqiyyah fi al-Fara'id.
+## Menurut al-Zirikli: karya-karyanya
+Ia menyebut bahwa Ibnu al-Majdi memiliki banyak karya, di antaranya "Ibraz Lata'if al-Ghawamid fi Ihraz Sina'ah al-Fara'id", yang manuskripnya ada di al-Azhar, dan "Irsyad al-Ha'ir ila Takhtit Fadl al-Dawa'ir" dalam astronomi, yang juga ia namai "Zad al-Musafir". {cite:al-aalam vol. 1 p. 125} Ia juga mencatat sebuah risalah tentang penggunaan kuadran yang diberi tanda muqantarat, risalah tentang "al-Durr al-Yatim fi Sina'ah al-Taqwim", "Dustur al-Nayyirain", "Ta'dil al-Qamar al-Muhkam", "al-Tashil wa al-Taqrib fi Bayan Turuq al-Hall wa al-Tarkib" dalam astronomi, "Ta'dil Zuhal", "Bughyat al-Fahim fi Sina'ah al-Taqwim", dan "Irsyad al-Sa'il ila Usul al-Masa'il"; semuanya berupa manuskrip. {cite:al-aalam vol. 1 p. 125}
 
-Ia meninggal pada malam Sabtu, tanggal sebelas Dhu al-Qi'dah, tahun delapan ratus lima puluh {cite:shadharat-dhahab p. 268}.
+## Menurut al-Zirikli: catatan kakinya
+Dalam catatan kaki biografinya ia menyebut bahwa "al-Badr al-Tali'" menulis nama kakeknya sebagai Tanbugha al-Majd bin al-Syihab. {cite:al-aalam vol. 1 p. 125}

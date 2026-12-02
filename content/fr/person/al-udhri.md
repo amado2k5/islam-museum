@@ -2,14 +2,13 @@
 id: person/al-udhri
 lang: fr
 source_lang: en
-translation_of: ar@7077b6372b2ec7c7fd261b1d69d5f4602c14f9e7
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-19
-  source: content/en/person/al-udhri.md and localized fields from data/person/al-udhri.yaml
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent (Claude Code)", model: claude-haiku-5-5, run: claude-person-17-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
 ---
 ## Résumé
-Abu'l-'Abbas al-'Udhri Ahmad b. 'Umar b. Anas b. Dilath al-Andalusi al-Dala'i - Dala'a étant dans le district d'Almeria - un hafiz et muhaddith exigeant ; Il a fait le Hajj avec ses parents en 408 et est resté huit ans dans le Haram, où Abu Dharr al-Harawi lui a enseigné ; il a transmis d'Abu'l-Hasan Ibn Jahdam et d'autres. Il mourut à chaabane 478, âgé d'environ quatre-vingts ans. {cite:shadharat-dhahab p. 365-366}
+Abu al-ʿAbbas al-ʿUdhri Ahmad ibn ʿUmar ibn Anas ibn Dilath al-Andalusi al-Dalaʾi — Dalaʾa se trouve dans la région d'Almería — un hafiz et un muhaddith rigoureux ; il accomplit le hajj avec ses parents en 408 AH et séjourna huit ans dans le Haram, où il s'attacha à Abu Dharr, qui le forma ; il transmit d'Abu al-Hasan Ibn Jahdam et d'autres. Il mourut en Shaʿban 478 AH, à l'âge de quatre-vingt-cinq ans. {cite:shadharat-dhahab p. 365-366}
+
+## Chez al-Zirikli
+Al-Zirikli (393-478 AH, 1003-1085 CE) le nomme Ahmad ibn ʿUmar ibn Anas ibn Dilhath al-ʿUdhri, Abu al-ʿAbbas, connu sous le nom d'Ibn al-Dalaʾi. {cite:al-aalam vol. 1 p. 185} Il le décrit comme un savant andalou du village de Dalaya dans la région d'Almería, auquel son nom renvoie, et dit qu'il mourut à Almería, après avoir séjourné huit ans à La Mecque dans sa jeunesse et y avoir pris des leçons auprès de ses savants. {cite:al-aalam vol. 1 p. 185}
+
+Parmi ses livres figurent al-Masalik wa-l-Mamalik, dont une partie est imprimée et qui passe pour l'une des meilleures œuvres sur son sujet, et Dalaʾil al-Nubuwwa. {cite:al-aalam vol. 1 p. 185}

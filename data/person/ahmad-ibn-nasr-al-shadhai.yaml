@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأحمد بن نصر الشذائي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ahmad ibn Nasr al-Shadha'i; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Ahmad ibn Nasr al-Shadha'i; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de candidature d'Ahmad ibn Nasr al-Shadha'i; l'entrée n'est pas encore cochée sur la page."
-  ur: "احمد بن نصر الشہداء کے لیے کارڈ کا مسودہ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Ahmed ibn Nasr el-Şedhai'ye ait ön taslak kart; sayfadaki çevirisi henüz incelenmemiştir."
-  id: "Kartu pendahuluan untuk Ahmad ibn Nasr al-Shadhai; terjemahannya di halaman ini belum ditinjau."
+  ar: "هو أبو بكر الشذائي، أحمد بن نصر البصري المقرئ، أحد القراء الكبار، تلا على عمر بن محمد الكاغدي وابن شنبوذ وجماعة وأقرأ، وذكر ابن العماد وفاته في سنة 373 هـ. {cite:shadharat-dhahab vol. 4 p. 392}"
+  en: "Abu Bakr al-Shadha'i, Ahmad ibn Nasr al-Basri, was one of the great Qur'an reciters; he recited to Umar ibn Muhammad al-Kaghadi, Ibn Shanbudh and others and taught recitation, and Ibn al-'Imad records his death in 373 AH. {cite:shadharat-dhahab vol. 4 p. 392}"
+  es: "Abu Bakr al-Shadha'i, Ahmad ibn Nasr al-Basri, fue uno de los grandes recitadores del Corán; recitó ante Umar ibn Muhammad al-Kaghadi, Ibn Shanbudh y otros, y enseñó la recitación; Ibn al-'Imad registra su muerte en 373 AH. {cite:shadharat-dhahab vol. 4 p. 392}"
+  fr: "Abu Bakr al-Shadha'i, Ahmad ibn Nasr al-Basri, fut l'un des grands lecteurs du Coran ; il récita auprès d'Umar ibn Muhammad al-Kaghadi, d'Ibn Shanbudh et d'autres, et enseigna la récitation ; Ibn al-'Imad note sa mort en 373 AH. {cite:shadharat-dhahab vol. 4 p. 392}"
+  ur: "ابو بکر الشذائی، احمد بن نصر البصری، بڑے قاریوں میں سے ایک تھے؛ انہوں نے الکاغدی، ابن شنبوذ اور دیگر سے پڑھا اور تدریس کی، اور ابن العماد نے ان کی وفات 373ھ میں ذکر کی۔ {cite:shadharat-dhahab vol. 4 p. 392}"
+  tr: "Ebu Bekr eş-Şedhai, Ahmed ibn Nasr el-Basri, büyük Kur'an kârilerinden biriydi; Ömer ibn Muhammed el-Kağadi, İbn Şenbuz ve diğerlerinden okudu, ders verdi; İbn el-İmad vefatını 373 H. yılında kaydeder. {cite:shadharat-dhahab vol. 4 p. 392}"
+  id: "Abu Bakr al-Shadha'i, Ahmad ibn Nasr al-Basri, salah seorang qari besar; ia belajar dari Umar ibn Muhammad al-Kaghadi, Ibn Shanbudh dan lainnya serta mengajarkan qiraat, dan Ibn al-Imad mencatat wafatnya pada tahun 373 H. {cite:shadharat-dhahab vol. 4 p. 392}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/shadharat-dhahab]
 external_ids:
   wikidata: Q125531093
 provenance:
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "984", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Qurra al-Kibar)" }
 relations:

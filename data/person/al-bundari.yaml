@@ -9,13 +9,13 @@ label:
 roles: [writer, scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية للفتح بن علي البنداري الأصبهاني، مؤرخ القرن الثالث عشر مترجم ومختصر كتاب ابن القلانسي، توفي سنة ١٢٤٥م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for al-Fath ibn Ali al-Bundari al-Isfahani, the thirteenth-century historian who translated and abridged Ibn al-Qalanisi's chronicle, d. 1245; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de al-Fath ibn Ali al-Bundari al-Isfahani, el historiador del siglo XIII que tradujo y abrevió la crónica de Ibn al-Qalanisi, fallecido en 1245; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche provisoire d'al-Fath ibn Ali al-Bundari al-Isfahani, l'historien du XIIIe siècle qui a traduit et abrégé la chronique d'Ibn al-Qalanisi, mort en 1245; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "الفتح ابن علی البندری الاصفہانی کے لیے ڈرافٹ کارڈ، تیرہویں صدی کے مورخ جس نے ابن القلانیسی کی تاریخ کا ترجمہ اور اختصار کیا، ڈی۔ 1245; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "13. yüzyıl tarihçisi, İbn Al-Qalanisi'nin kitabının çevirmeni ve özetleyicisi olan ve 1245 yılında vefat eden Al-Fath bin Ali Al-Bandari Al-Isfahani için hazırlanmış ön tanıtım kartı; biyografik sözlüklerde adı geçmektedir ve biyografisi henüz bu sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Al-Fath bin Ali Al-Bandari Al-Isfahani, seorang sejarawan, penerjemah, dan penyusun ringkasan buku Ibn Al-Qalanisi abad ke-13, yang meninggal pada tahun 1245 M; ia disebutkan dalam kamus biografi, dan biografinya belum ditinjau di halaman ini."
+  ar: "هو الفتح بن علي بن محمد الأصفهاني، أبو إبراهيم، المعروف بالبنداري، مترجم ⁦(الشاهنامة)⁩ وأديب بالعربية والفارسية، ولد بأصفهان وانتقل إلى دمشق سنة 614 هـ وبقي فيها حتى وفاته، واختصر ⁦(نصرة الفترة)⁩ في ⁦(زبدة النصرة)⁩. {cite:al-aalam vol. 5 p. 134}"
+  en: "Al-Fath ibn Ali ibn Muhammad al-Isfahani, known as al-Bundari and Abu Ibrahim, translated the Shahnama and wrote in Arabic and Persian; born in Isfahan, he moved to Damascus in 614 AH and stayed there until his death, and abridged Nusrat al-Fatra as Zubdat al-Nuṣra. {cite:al-aalam vol. 5 p. 134}"
+  es: "Al-Fath ibn Ali al-Bundari al-Isfahani, Abu Ibrahim, traductor del Shahnama y hombre de letras en árabe y persa, nacido en Isfahán, se trasladó a Damasco en 614 AH y allí permaneció hasta su muerte; abrevió Nusrat al-Fatra como Zubdat al-Nuṣra. {cite:al-aalam vol. 5 p. 134}"
+  fr: "Al-Fath ibn Ali al-Bundari al-Isfahani, Abu Ibrahim, traducteur du Shahnama et homme de lettres en arabe et en persan, né à Ispahan, s'installa à Damas en 614 AH et y resta jusqu'à sa mort ; il abrégea Nusrat al-Fatra sous le titre de Zubdat al-Nuṣra. {cite:al-aalam vol. 5 p. 134}"
+  ur: "الفتح بن علی البنداری الاصفہانی، ابو ابراہیم، شاہنامہ کے مترجم اور عربی و فارسی کے ادیب تھے؛ اصفہان میں پیدا ہوئے، 614ھ میں دمشق منتقل ہوئے اور وفات تک وہیں رہے، اور ⁦(نصرۃ الفترۃ)⁩ کی تلخیص ⁦(زبدۃ النصرۃ)⁩ کے نام سے کی۔ {cite:al-aalam vol. 5 p. 134}"
+  tr: "Al-Fath ibn Ali el-Bundari el-Isfahani, Ebu İbrahim olarak da anılır; Şahname'nin çevirmeni, Arapça ve Farsça yazan bir edebiyatçıydı. İsfahan'da doğdu, 614 H. yılında Şam'a geçti ve ölene kadar orada yaşadı; Nusrat al-Fatra'yı Zubdat al-Nuṣra adıyla özetledi. {cite:al-aalam vol. 5 p. 134}"
+  id: "Al-Fath ibn Ali al-Bundari al-Isfahani, Abu Ibrahim, penerjemah Shahnama dan sastrawan dalam bahasa Arab dan Persia; lahir di Isfahan, pindah ke Damaskus pada tahun 614 H dan tinggal di sana hingga wafat, serta meringkas Nusrat al-Fatra menjadi Zubdat al-Nuṣra. {cite:al-aalam vol. 5 p. 134}"
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/crusades-ayyubid-mamluk]
@@ -32,7 +32,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0033
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/isfahan, note: "Place association from the person's nisba/name (isfahani); denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }

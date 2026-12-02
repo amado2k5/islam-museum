@@ -21,6 +21,9 @@ for a, b in zip(starts, starts[1:]):
         text = "\n".join(block)
         tail = [k for k in range(len(block) - 1, -1, -1) if block[k].strip()][0]
         add = []
+        if not re.search(r"^    agent:", text, re.M):
+            who = re.match(r"c-\d{8}-prose-gaps-(\w+)-([\w-]+)", m.group(1))
+            add.append('    agent: "%s subagent (prose-gaps %s)"' % (who.group(1).capitalize(), who.group(2)) if who else '    agent: "prose-gaps subagent"')
         if not re.search(r"^    state:", text, re.M):
             add.append("    state: done")
         if not re.search(r"^    date:", text, re.M):

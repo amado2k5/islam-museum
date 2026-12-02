@@ -9,13 +9,13 @@ label:
 roles: [scholar, writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي حاتم أحمد بن حمدان الرازي، فيلسوف وداعي الإسماعيلية في القرن العاشر صاحب «أعلام النبوة» و«الإصلاح»، توفي سنة ٩٣٣م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Hatim Ahmad ibn Hamdan al-Razi, the tenth-century Ismaili philosopher and da'i author of A'lam al-Nubuwwa and al-Islah, d. 933; the biographical entry is not yet checked on the page."
-  fr: "Fiche provisoire pour Abu Hatim Ahmad ibn Hamdan al-Razi, philosophe et da'i ismaélien du dixième siècle, auteur des A'lam al-Nubuwwa et d'al-Islah, mort en 933 ; la notice biographique n'est pas encore vérifiée sur la page."
-  es: "Ficha de borrador para Abu Hatim Ahmad ibn Hamdan al-Razi, filósofo ismaelita del siglo X y autor da'i de A'lam al-Nubuwwa y al-Islah, fallecido en 933; la entrada biográfica aún no ha sido revisada en la página."
-  ur: "دسویں صدی کے اسماعیلی فلسفی اور علم النبوۃ اور الاصلاح کے داعی مصنف ابو حاتم احمد بن حمدان الرازی کے لیے ڈرافٹ کارڈ۔ 933; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Onuncu yüzyılda yaşamış, \"Peygamberlik İşaretleri\" ve \"Reform\" adlı eserlerin yazarı, filozof ve İsmailî vaiz Ebu Hatim Ahmed ibn Hamdan el-Razi'nin ön profili; 933 yılında vefat etmiştir; biyografik sözlüklerde adı geçmektedir ve biyografisi bu sayfada henüz incelenmemiştir."
-  id: "Profil pendahuluan Abu Hatim Ahmad ibn Hamdan al-Razi, seorang filsuf dan pendakwah Ismaili pada abad kesepuluh, penulis \"Tanda-Tanda Kenabian\" dan \"Reformasi,\" yang meninggal pada tahun 933 M; ia disebutkan dalam kamus biografi, dan biografinya belum diulas di halaman ini."
+  ar: "أحمد بن حمدان بن أحمد الورسامي الليثي، أبو حاتم الرازي: من زعماء الإسماعيلية وكتّابهم، من تصانيفه «الإصلاح» و«أعلام النبوة» و«الزينة» و«الجامع»، وقد ضبط الزركلي وفاته سنة 322هـ ⁦(934م)⁩. {cite:al-aalam vol. 1 p. 119}"
+  en: "Ahmad ibn Hamdan ibn Ahmad al-Warsami al-Laythi, Abu Hatim al-Razi: one of the leaders and writers of the Isma'ilis, author of al-Islah, A'lam al-nubuwwa, al-Zina and al-Jami'; al-Zirikli gives his death as 322 AH (934 CE). {cite:al-aalam vol. 1 p. 119}"
+  fr: "Ahmad ibn Hamdan ibn Ahmad al-Warsami al-Laythi, Abu Hatim al-Razi : l'un des dirigeants et écrivains des Isma'ilis, auteur d'al-Islah, d'A'lam al-nubuwwa, d'al-Zina et d'al-Jami' ; al-Zirikli donne sa mort en 322 AH (934 CE). {cite:al-aalam vol. 1 p. 119}"
+  es: "Ahmad ibn Hamdan ibn Ahmad al-Warsami al-Laythi, Abu Hatim al-Razi: uno de los líderes y escritores de los ismailíes, autor de al-Islah, A'lam al-nubuwwa, al-Zina y al-Jami'; al-Zirikli da su muerte como 322 AH (934 EC). {cite:al-aalam vol. 1 p. 119}"
+  ur: "احمد بن حمدان بن احمد الورسامی اللیثی، ابو حاتم الرازی: اسماعیلیوں کے رہنماؤں اور ان کے مصنفین میں سے ایک، جن کی تصانیف میں «الاصلاح»، «اعلام النبوۃ»، «الزینۃ» اور «الجامع» شامل ہیں؛ زرکلی نے ان کی وفات 322ھ ⁦(934ء)⁩ درج کی ہے۔ {cite:al-aalam vol. 1 p. 119}"
+  tr: "Ahmed bin Hamdan bin Ahmed el-Varsami el-Leysi, Ebu Hatim er-Razi: İsmailî liderlerinden ve yazarlarından biri; eserleri arasında \"el-İslah\", \"A'lamü'n-Nubüvve\", \"ez-Zine\" ve \"el-Cami\" bulunur. Zirikli vefatını 322 H. (934 M.) olarak kaydeder. {cite:al-aalam vol. 1 p. 119}"
+  id: "Ahmad bin Hamdan bin Ahmad al-Warsami al-Laythi, Abu Hatim al-Razi: salah seorang pemimpin dan penulis Ismailiyah; karyanya antara lain \"al-Islah\", \"A'lam al-Nubuwwah\", \"al-Zinah\" dan \"al-Jami'\". Al-Zirikli mencatat wafatnya pada tahun 322 H (934 M). {cite:al-aalam vol. 1 p. 119}"
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0028
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "934", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Nadim, al-Fihrist; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q4670206 (P570, a statement with a reference), item revision 2533541352.", sources: [source/wikidata] }
 relations:

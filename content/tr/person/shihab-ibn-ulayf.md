@@ -2,12 +2,21 @@
 id: person/shihab-ibn-ulayf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/shihab-ibn-ulayf.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent (Claude Code)", model: claude-haiku-5-5, run: claude-person-17-translate, source: "الزركلي، الأعلام ⁦(نص OpenITI)⁩" }
 ---
-
 ## Özet
 
-Şihabeddin Ahmed bin İbn el-'Alif el-Mahalli el-Şafii. Edebiyatla ilgilendi ve her anlamda hoş bir şekilde yazdı. Zamanın özünden şans arayanlardan, bereketler veren, refah dolu ve mutlu bir yaşam {cite:shadharat-dhahab p. 554} sağlayanlardandı.
+Şihabüddin Ahmed İbnü'l-Aleyf el-Mahalli eş-Şafii. Edebiyatla uğraştı ve her konuda akıcı şiirler söyledi; zamanın en iyi nimetlerine erişenlerden olup faydasında bereketler, rahat bir hayat ve huzur buldu. {cite:shadharat-dhahab p. 554}.
 
-Kuzeni Sultan el-Eşref Kaitbey'in son günlerinde İbn el-Elif yazısına bir maaş yerleştirmişti ve Sultan Kansuh el-Guri tahta geçtiğinde ona verdi ve Kral Kâsif yılının iyi durumdaydı. Dokuz yüz yirmi altı {cite:shadharat-dhahab p. 554} yılında öldü.
+Kendisi için, kuzeni olan Sultan el-Eşref Kayıtbay'ın son günlerinde, İbnü'l-Aleyf'in usulüne göre bir maaş bağlandı; Sultan Kansu el-Gavri iktidarı ele geçirince ona bir toprak tahsisi yaptı ve onun zamanında durumu iyiydi. 926 hicri yılında vefat etti. {cite:shadharat-dhahab p. 554}.
+
+## Zirikli'de
+
+Zirikli, Ahmed ibn el-Hüseyin ibn Muhammed ibn el-Hüseyin el-Mekki, Şihabüddin'i (851–926 H., 1447–1520 M.) başlığı altında, İbnü'l-Aleyf adıyla anar. {cite:al-aalam vol. 1 p. 117} Onu, şiirlerinde bir miktar güzellik bulunan, doğumu ve ölümü Mekke'de olan, Kahire'ye gidip oradaki âlimlerden ilim alan ve istinsahla geçimini sağlayan bir fâzıl olarak niteler. {cite:al-aalam vol. 1 p. 117}
+
+Mekke'ye döndüğünde İbnü'l-Aleyf, Sultan Bayezid ibn Osman için «ed-Dürrü'l-Mensur fi Menakıbi Sultani'r-Rum» adlı bir kitap yazdığını; sultanın ona her yıl elli dinar tahsis ettiğini ve Mekke şerifi Berekât ibn Muhammed'i övdüğünü, onun yanında ölünceye kadar itibar gördüğünü söyler. {cite:al-aalam vol. 1 p. 117}
+
+## Rivayetler arasındaki farklar
+
+Bu sayfanın ilk paragrafı onu el-Mahalle'ye bağlarken, Zirikli doğum ve ölümünün Mekke'de olduğunu söyler. {cite:al-aalam vol. 1 p. 117}
