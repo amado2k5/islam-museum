@@ -2,11 +2,23 @@
 id: building/yarhisar-mosque
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/building/yarhisar-mosque.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-9-i18n)', model: 'SWE-2', run: 'devin-building-9-mt', source: 'content/ar/building/yarhisar-mosque.md'}
 ---
 
-## Kesimpulan
-'Masjid Yarhsar terletak di lereng bukit keempat yang menghadap ke Tanduk Emas, dan kemungkinan merupakan masjid tertua kedua di kota, hanya didahului oleh Masjid Sağrılar. Menurut catatan wakaf, masjid ini dibangun pada tahun 1461 M, dan pembangunnya, Muslih al-Din Efendi, menjadi hakim Istanbul pada masa pemerintahan sang penakluk.' {cite:freely-ottoman-architecture-2011 p.151}
+## Ringkasan
+Masjid Yarhisar terletak di lereng bukit keempat yang menurun ke tanggul Pantai Emas di [[place/istanbul|Istanbul]] {cite:freely-ottoman-architecture-2011 p. 135-136}. Kemungkinan besar ini adalah masjid kedua tertua di kota itu setelah [[building/sagricilar-mosque|Masjid Sağrcılar]] {cite:freely-ottoman-architecture-2011 p. 135-136}.
 
-'Awalnya, bangunan ini adalah bangunan indah yang seluruhnya terbuat dari batu ukir, ruangan perseginya memiliki kubah di atas segitiga yang bersudut, dan sebelumnya berupa portiko dengan dua kubah dan tiga kolom. Bangunan ini dilanda kebakaran besar tahun 1917 yang menelan sebagian besar lingkungan, dan dipugar pada tahun 1954–6 M dengan lapisan tipis bata dan batu bergaya Bizantium yang menutupi bangunan asli. Restorasi ini gagal sehingga menutupi sisa keindahannya dan tidak menghormati semangat struktur asli.' {cite:freely-ottoman-architecture-2011 p.151}
+## Pendirian dan Pendirinya
+Menurut «daftar wakaf» ⁦(Hayrat Kaydı)⁩ masjid dibangun pada tahun 1461; pendirinya Muslihuddin Efendi, kadı Istanbul pada masa Sang Penakluk {cite:freely-ottoman-architecture-2011 p. 135-136}.
+
+## Pembangunan dan Restorasi
+Bangunan itu awalnya adalah sebuah bangunan yang indah, seluruhnya dibangun dari batu pahat, sebuah ruang persegi yang ditutupi kubah di atas pendents ⁦(pendentives)⁩, didahului oleh serambi bergaya dua kubah dan tiga kolom {cite:freely-ottoman-architecture-2011 p. 135-136}. Bangunan itu rusak parah dalam Kebakaran Besar tahun 1917 yang menelan sebagian besar kawasan itu {cite:freely-ottoman-architecture-2011 p. 135-136}. Dipulihkan pada tahun 1954-1956 dengan lapisan tipis batu bata dan batu bergaya Bizantium yang menutupi struktur asli, dan interiornya didekorasi ulang {cite:freely-ottoman-architecture-2011 p. 135-136}.
+
+## Catatan Freely
+Freely menyebut restorasi itu disayangkan, karena menutupi apa yang masih indah pada masjid dan tidak mencerminkan jiwa struktur asli {cite:freely-ottoman-architecture-2011 p. 136}.
+
+## Catatan untuk Peneliti
+- Sumber yang dibaca: John Freely, «A History of Ottoman Architecture», entri 4.11; halaman pindaian 151-152 ⁦(cetak 135-136)⁩.
+- Tanggal 1461 dan 1954-1956 dikutip Freely dari daftar wakaf; sumber tidak merinci tanggal kebakaran selain menyebut «Kebakaran Besar 1917».

@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- Building packet 9 — 11 buildings and monuments: the Sağrıcılar, Selçuk Hatun, Şeyh Vefa türbe, Tahtakale Hamamı, Yarhisar and Yavaşça Şahin mosques and bath of Istanbul, al-Umari's Shama and Tama colossi of Upper Egypt, the Shaykh al-Tusi Mosque of Najaf, the Mosque of Almas al-Hajib of Cairo, the Tomb of Askia at Gao, and the Western Wall of Jerusalem.
 - Place packet 6 — 15 places: al-Ghayl al-Bawn, Alab of Sana'a, Afqayn, al-Rahba of Sana'a, Damghan, Mankath, Tawwaj, Zabwa of Sana'a, al-Akhtut, al-Bawn, al-Kudr, al-Numays at 'Allaf, Atwa, Balis and Dabil; plus manadhir, Qandahar, Qumis, Rajla of Najran and Tinmal drafted in the same directory.
 - Object packet 5 — 15 objects: two Kaaba keys from the Nuhad Es-Said catalogue, a Mina'i beaker at Cleveland, the al-Zahir-era tiraz at the V&A, a Konya mihrab tile fragment at the V&A, two Iznik tiles (Met, Cleveland), a Bijapur album folio at the Met, an enamelled Mamluk beaker, a Toledo well head, two Iznik bottles and an Egyptian bottle at the V&A, and an Iranian mina'i bowl portion at the V&A.
 - Place packet 5 — 15 places: Sawhan of Najran, Mihran of Sind, al-Darb of Banu Rabi'a, Sabur of Fars, Jazirat Ibn Umar, al-Furat, Sabal of Sana'a, Gao, Marj Dabiq, Kaskar, al-Fur' of Medina, the Yarmuk, the Philippines, Nakhla al-Yamaniya and Ghayman of Sana'a.
