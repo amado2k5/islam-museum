@@ -2,7 +2,17 @@
 id: event/ziyad-fars-kerman-40
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-01, source: content/ar/event/ziyad-fars-kerman-40.md}
 ---
-## خلاصہ
-40ھ میں علی نے زیاد بن ابیہ کو کرمان اور فارس کا حاکم مقرر کیا۔ {cite:kamil-ibn-al-athir p. 730}.
+## مختصر
+زیاد بن ابیہ کی ولایت سنہ نو وتیس ہجری میں واقع ہوئی۔ {cite:kamil-ibn-al-athir vol. 2 p. 724} اور اسی سال علیٰ نے زیاد کو کرمان اور فارس کی ولایت سونپی۔ {cite:kamil-ibn-al-athir vol. 2 p. 730}
+
+## ولایت کی وجہ
+اور اس کی وجہ یہ تھی کہ جب ابن حضرمی کو قتل کیا گیا اور لوگوں نے علیٰ پر اختلاف کیا، فارس اور کرمان کے لوگوں نے خراج کو توڑنے کی تمنا کی۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} ہر علاقے کے لوگوں نے چاہیے کہ اپنے عمال نکالیں، اور فارس کے لوگوں نے سهل بن حنیف کو نکالا، جو علیٰ کا ان پر عامل تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} علیٰ نے لوگوں سے مشورہ کیا، تو قادمہ کے بیٹے جارية نے اسے ایک شخص کے بارے میں بتایا جو مضبوط رائے والا، سیاست سے واقف اور جو جو بھی ذمہ داری سنبھالے اُسے پورا کر سکتا ہو۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} علیٰ نے اس سے پوچھا کہ وہ کون ہے، تو اس نے کہا زیاد۔ {cite:kamil-ibn-al-athir vol. 2 p. 730}
+
+## صوبہ زیاد
+پھر ابن عباس نے مجھے حکم دیا کہ میں زیاد کی قیادت میں روانہ ہوں، لہٰذا میں نے اسے بڑے ہجوم کے ساتھ بھیجا، اور انہوں نے فارس کے لوگوں پر حملہ کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} وہ مسلسل ان کے سربراہوں کو مراسلت کرتا رہا، جس سے جو اس کی مدد کریں وہ امید دلانے والا، اور جو باز رہیں وہ ڈرانے والا تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} اور انہوں نے ایک دوسرے پر حملہ کیا، جس سے بعض نے بعض کی کمزوری ظاہر کی۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} ایک گروہ فرار ہوا اور ایک گروہ ٹھہرا، اور اس طرح بعض نے بعض کو قتل کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 730}
+
+## شہر کی سیدھ کے بعد
+اسے فارس کی خبر دی گئی اور اس نے ان سے نہ کوئی جمع پائی اور نہ کوئی لڑائی، اور کرمان کے ساتھ بھی ایسا ہی کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} پھر وہ فارس واپس آیا اور لوگوں کو آباد کیا، اور ملک اس کے لیے مستحکم ہو گیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} اور اس نے استخر پر اتر کر ایک قلعہ محفوظ کیا جسے قلعہ زیاد کہا جاتا ہے، استخر کے قریب۔ {cite:kamil-ibn-al-athir vol. 2 p. 730} اور بعد ازاں منصور الیشکری نے وہاں اپنا قلعہ بنا لیا، تو اسے قلعہ منصور کہا جانے لگا۔ {cite:kamil-ibn-al-athir vol. 2 p. 730}

@@ -2,21 +2,22 @@
 id: event/busr-raid-hijaz-yemen-40
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/busr-raid-hijaz-yemen-40.md
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-01, source: content/en/event/busr-raid-hijaz-yemen-40.md}
 ---
 ## Vue d'ensemble
-En 40 H, [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] envoya [[person/busr-ibn-abi-artat|Busr ibn Abi Artat]] avec trois mille hommes au Hedjaz et au Yémen. {cite:kamil-ibn-al-athir p.732-733}
+Ibn al-Athir entre dans l'année 40 avec une section sur le raid de Busr ibn Abi Artat sur le Hijaz et le Yémen. {cite:kamil-ibn-al-athir vol. 2 p. 732} Mu'awiya envoya Busr, d'Amir ibn Lu'ayy, avec trois mille hommes. {cite:kamil-ibn-al-athir vol. 2 p. 732} Il atteignit [[place/medina|Médine]], où le gouverneur d'Ali, Abu Ayyub al-Ansari, s'enfuit à Kufa, et entra sans opposition. {cite:kamil-ibn-al-athir vol. 2 p. 732}
 
-## À Médine et à La Mecque
-Busr entra à Médine, que le gouverneur d'Ali, Abu Ayyub al-Ansari, avait quittée. Il monta en chaire et interpella nommément les clans des Ansar. Ibn al-Athir le cite disant que, n'eût été l'instruction de Mu'awiya, il n'y aurait pas laissé un seul homme adulte. Les gens furent contraints de prêter serment, et Jabir ibn Abd Allah prêta allégeance par crainte, après avoir consulté Umm Salama. Il marcha ensuite sur La Mecque, qu'Abu Musa al-Ash'ari quitta, et ses habitants furent contraints. {cite:kamil-ibn-al-athir p.732-733}
+## médina
+Sur son minbar, il appela Ya Dinar, Ya Najjar, Ya Zurayq, nommant les clans des Ansar et disant qu'il l'avait connu la veille, puis demandant où il se trouvait, signifiant Othman. {cite:kamil-ibn-al-athir vol. 2 p. 732} Il dit aux Banu Salima qu'ils n'avaient pas de sauf-conduit tant qu'ils n'avaient pas amené Jabir ibn Abdullah. {cite:kamil-ibn-al-athir vol. 2 p. 732} Jabir alla chez Umm Salama, qualifiant la bay'a d'erreur et craignant la mort, puis la donna. {cite:kamil-ibn-al-athir vol. 2 p. 732} Il démolit des maisons, se rendit à [[place/mecca|Mecque]] où Abu Musa s'était enfui, et imposa la bay'a. {cite:kamil-ibn-al-athir vol. 2 p. 732}
 
-## Au Yémen
-Busr atteignit le Yémen, d'où son gouverneur, Ubayd Allah ibn al-Abbas, était parti. Il tua son gouverneur Abd Allah ibn Abd al-Madan et son fils, et tua les deux jeunes fils d'Ubayd Allah. Le récit dit qu'un homme de Kinana combattit pour les défendre jusqu'à être tué, et qu'une femme de Kinana interpella Busr, réprouvant le meurtre des deux garçons. {cite:kamil-ibn-al-athir p.732-733}
+## Yémen
+Au [[place/yemen|Yémen]], le gouverneur d'Ali, Ubaydallah ibn Abbas, s'enfuit à Kufa ; Busr tua le lieutenant d'Ali, Abdullah ibn Abd al-Madan al-Harithi, ainsi que son fils, et les deux petits fils d'Ubaydallah, Abd al-Rahman et Qatam. {cite:kamil-ibn-al-athir vol. 2 p. 732} Un Kinanien offrit sa vie pour les deux et fut tué ; une femme kinana demanda pourquoi il les avait tués, disant qu'un tel meurtre n'était pas commis à l'époque de la Jahiliyya ni dans l'Islam. {cite:kamil-ibn-al-athir vol. 2 p. 733}
 
-## L'expédition d'Ali
-Ali envoya [[person/jariya-ibn-qudama|Jariya ibn Qudama al-Sa'di]] avec deux mille hommes, et Wahb ibn Mas'ud avec deux mille autres. Busr et ses compagnons partirent, et Jariya le suivit jusqu'à La Mecque. Puis Busr revint à Médine, où Abu Hurayra dirigeait la prière, et il la quitta. Ses habitants prêtèrent allégeance à al-Hasan ibn Ali après la mort de son père. Le récit dit que la mère des deux garçons perdit la raison, et qu'elle criait sa douleur aux saisons du pèlerinage. {cite:kamil-ibn-al-athir p.732-733}
+## La contre-raid d'Ali
+Busr a tué plusieurs partisans d'Ali au Yémen, et Ali envoya Jariya ibn Qudama et Wahb ibn Mas'ud avec deux mille chacun. {cite:kamil-ibn-al-athir vol. 2 p. 733} Jariya atteignit Najran, tua les partisans d'Othman là-bas, et Busr s'enfuit. {cite:kamil-ibn-al-athir vol. 2 p. 733} Jariya le suivit jusqu'à La Mecque et exigea le bay'a pour le commandant des croyants. {cite:kamil-ibn-al-athir vol. 2 p. 733} Ils demandèrent à qui la donner maintenant qu'il était mort, et la donnèrent à celui à qui les partisans d'Ali l'avaient donnée, par crainte. {cite:kamil-ibn-al-athir vol. 2 p. 733}
+
+À Médine, Abu Hurayra s'enfuit de lui, et Jariya prit la bay'a pour al-Hasan ibn Ali avant de retourner à Koufa. {cite:kamil-ibn-al-athir vol. 2 p. 733}
+
+## La mère et l'autre rapport
+Leur mère a perdu la raison de chagrin et récitait des vers à leur sujet aux saisons. {cite:kamil-ibn-al-athir vol. 2 p. 733} D'autres disent que la marche a eu lieu en l'an 42. {cite:kamil-ibn-al-athir vol. 2 p. 735}

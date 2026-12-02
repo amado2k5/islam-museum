@@ -2,18 +2,17 @@
 id: event/masjid-nabawi-expansion-29
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/masjid-nabawi-expansion-29.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-01, source: content/en/event/masjid-nabawi-expansion-29.md}
 ---
+## Visión general
+'La ampliación de la Mezquita del Profeta por Uthman se encuentra en los acontecimientos del año veintinueve, el año que Ibn al-Athir inicia con 'entonces entró el año veintinueve'. {cite:kamil-ibn-al-athir vol. 2 p. 472} El aviso que lo concierne está encabezado con 'Mención de la ampliación de la Mezquita del Profeta'. {cite:kamil-ibn-al-athir vol. 2 p. 475}
 
-## Resumen
-En el año 29, 'Uthman amplió la Mezquita del Profeta en Medina, en el mes de Rabi’ I, durante su califato {cite:kamil-ibn-al-athir p.475}.
+## El trabajo y sus materiales
+La fuente afirma que en este año [[person/uthman-ibn-affan|Uthman ibn Affan]] amplió la Mezquita del Profeta, y que el trabajo tuvo lugar en Rabi' al-Awwal. {cite:kamil-ibn-al-athir vol. 2 p. 475} Se estaba transportando yeso para la construcción, y la fuente menciona de dónde provenía: Batn Nakhl. {cite:kamil-ibn-al-athir vol. 2 p. 475} Luego se refiere a la piedra, diciendo que construyó con piedra tallada, que colocó sus columnas de piedra, y que puso plomo en esa piedra. {cite:kamil-ibn-al-athir vol. 2 p. 475}
 
-## La descripción de Ibn al-Athir
-Ibn al-Athir dice: “Transportó el yeso desde Batn Nakhl, la construyó con piedra grabada, sus columnas las hizo de piedra con plomo en su interior, su longitud la fijó en ciento sesenta codos y su ancho en ciento cincuenta codos, y conservó sus puertas tal como habían sido en la época de 'Umar: seis puertas” {cite:kamil-ibn-al-athir p.475}.
+## Mediciones
+El tamaño se da en codos: hizo su longitud de ciento sesenta codos y su anchura de ciento cincuenta codos. {cite:kamil-ibn-al-athir vol. 2 p. 475}
 
-## Para los visitantes jóvenes
-El califa 'Uthman amplió la Mezquita del Profeta en Medina, construyéndola con piedra, yeso y seis puertas.
-
-## Notas de investigación
-- Fuente consultada: Ibn al-Athir, al-Kamil, escaneo digitalizado (kamil-tarikh/02-163053), p. 475, sección “La ampliación de la Mezquita del Profeta”, correspondiente al año 29.
+## Las puertas
+Las puertas las dejó como habían estado en los días de [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], y eran seis. {cite:kamil-ibn-al-athir vol. 2 p. 475}

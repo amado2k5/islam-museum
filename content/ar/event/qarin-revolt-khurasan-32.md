@@ -3,17 +3,16 @@ id: event/qarin-revolt-khurasan-32
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-01d", source: "source/kamil-ibn-al-athir, vol. 2 p. 507" }
 ---
 ## موجز
-يروي ابن الأثير في «الكامل» أن قارن جمع جمعاً كثيراً من ناحية الطبسين وأهل باذغيس وهراة وقوهستان، وأقبل في أربعين ألفاً. {cite:kamil-ibn-al-athir p. 507 v.2}
+خرج قارن في سنة اثنتين وثلاثين. {cite:kamil-ibn-al-athir vol. 2 p. 507} جمع قارن جمعًا كثيرًا من ناحية الطَّبَسَين، وانضمّ إليه أهل [[place/badghis|بادغيس]] و[[place/herat|هراة]] و[[place/quhistan|قوهستان]]، وأقبل في أربعين ألفًا. {cite:kamil-ibn-al-athir vol. 2 p. 507}
 
-## الخلاف على القيادة
-تنازع [[person/qays-ibn-al-haytham|قيس بن الهيثم]] و[[person/abdallah-ibn-khazim-al-sulami|عبد الله بن خازم]] الأمر. وأخرج ابن خازم كتاباً كان قد افتعله بأنه أمير خراسان إذا كانت حرب. {cite:kamil-ibn-al-athir p. 507 v.2}
+## نزاع قيس وابن خازم
+سأل [[person/qays-ibn-al-haytham|قيس بن الهيثم السلمي]] [[person/abdallah-ibn-khazim-al-sulami|عبد الله بن خازم السلمي]] عمّا يرى، فأشار عليه أن يخلّي البلاد. {cite:kamil-ibn-al-athir vol. 2 p. 507} وقال ابن خازم إنه أميرها، وإن معه عهدًا من [[person/abd-allah-ibn-amir|عبد الله بن عامر]] أن يكون أمير [[place/khurasan|خراسان]] إذا كانت حرب. {cite:kamil-ibn-al-athir vol. 2 p. 507} ثم أخرج كتابًا كان قد افتعله عمدًا، فكره قيس منازعته وخلّاه والبلاد. {cite:kamil-ibn-al-athir vol. 2 p. 507} وأقبل قيس إلى ابن عامر فلامه على تركه البلاد خرابًا ومجيئه. {cite:kamil-ibn-al-athir vol. 2 p. 507}
 
-## الحيلة
-سار ابن خازم إلى قارن في أربعة آلاف، وأمر الناس فحملوا الودك وأدرجوا على أسنّة الرماح خرقاً وقطناً ودهاناً ثم أشعلوها. ناوشتهم مقدمته نصف الليل، فرأى المشركون النيران يمنة ويسرة فهالهم ذلك. ثم غشيهم ابن خازم، فقتل قارن وانهزم أصحابه، وأُصيب سبي كثير. {cite:kamil-ibn-al-athir p. 507 v.2}
+## حيلة الرماح
+سار ابن خازم إلى قارن في أربعة آلاف، وأمر الناس فحملوا الودك. {cite:kamil-ibn-al-athir vol. 2 p. 507} وأمر كل رجل أن يُدرج على زجّ رمحه خرقة أو قطنًا، ثم يُكثِر دهنه. {cite:kamil-ibn-al-athir vol. 2 p. 507} وسار حتى أمسى، وقدّم مقدمته ستمائة. {cite:kamil-ibn-al-athir vol. 2 p. 507} فأشعلوا النيران في أطراف الرماح، فانتهت مقدمته إلى معسكر قارن نصف الليل فناوشوهم. {cite:kamil-ibn-al-athir vol. 2 p. 507} وهاج الناس على دهش، وكانوا آمنين من البيات. {cite:kamil-ibn-al-athir vol. 2 p. 507} ورأوا النيران يمنة ويسرة تتقدّم وتتأخر وتنخفض وترتفع، فهالهم ذلك. {cite:kamil-ibn-al-athir vol. 2 p. 507}
 
-## النتيجة
-كتب ابن خازم بالفتح إلى [[person/abd-allah-ibn-amir|ابن عامر]]، فأقرّه على خراسان. {cite:kamil-ibn-al-athir p. 507 v.2}
-
-يشير الهامش إلى أن أول هذا الخبر لا يوجد إلا في تاريخ خليفة. {cite:kamil-ibn-al-athir p. 507 n.3}
+## بعد الوقعة
+غشيهم [[person/abdallah-ibn-khazim-al-sulami|عبد الله بن خازم السلمي]] بالمسلمين فقتل قارن، فانهزم المشركون واتبعوهم يقتلونهم كيف شاؤوا، وأصابوا سبْيًا كثيرًا. {cite:kamil-ibn-al-athir vol. 2 p. 507} وكتب ابن خازم بالفتح إلى ابن عامر، فرضي وأقرّه على خراسان. {cite:kamil-ibn-al-athir vol. 2 p. 507} ولبث عليها حتى انقضى أمر الجمل. {cite:kamil-ibn-al-athir vol. 2 p. 507} وقيل إن قيس بن الهيثم استشار ابن خازم فيما يصنع لما جمع قارن. {cite:kamil-ibn-al-athir vol. 2 p. 507} وفي هذه الرواية أن ابن خازم أظهر العهد بعد أن أمعن قيس، وقال إن ابن عامر ولّاه خراسان، ثم سار إلى قارن فظفر به. {cite:kamil-ibn-al-athir vol. 2 p. 507}

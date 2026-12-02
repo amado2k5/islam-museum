@@ -2,8 +2,14 @@
 id: event/muslim-ibn-uqba-dumat-39
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/muslim-ibn-uqba-dumat-39.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-01, source: content/en/event/muslim-ibn-uqba-dumat-39.md}
 ---
-## Résumé
-Mu'awiya envoya Muslim ibn Uqba al-Murri à Dumat al-Jandal. Ses habitants avaient refusé de prêter allégeance à Ali ou à Mu'awiya, alors il leur intima l’ordre d’obéir à Mu'awiya, mais ils refusèrent. Ali envoya alors Malik ibn Ka'b al-Hamdani à la tête d’une force. Il rencontra les habitants, ils s’affrontèrent pendant une journée, puis Muslim se retira, vaincu. Malik continua à les inviter à prêter allégeance à Ali, mais ils déclarèrent qu’ils ne le feraient que lorsque la communauté se serait rassemblée autour d’un seul imam, après quoi il se retira et les quitta. {cite:kamil-ibn-al-athir p. 730}.
+## Vue d'ensemble
+L'affaire de Muslim ibn Uqba appartient à l'année 39, l'année que Ibn al-Athir commence avec les raids syriens sur les terres d'Ali. {cite:kamil-ibn-al-athir vol. 2 p. 724} Mu'awiya envoya Muslim ibn Uqba al-Murri à Dumat al-Jandal. {cite:kamil-ibn-al-athir vol. 2 p. 729} Ses habitants avaient déjà refusé le bay'a à Ali comme à Mu'awiya. {cite:kamil-ibn-al-athir vol. 2 p. 729}
+
+## Convocations et marche
+Musulman les appela à l’obéissance et à la bay'a envers Mu'awiya, et ils refusèrent. {cite:kamil-ibn-al-athir vol. 2 p. 729} La nouvelle parvint à Ali, qui envoya Malik ibn Ka'b al-Hamdani avec une troupe à Dumat al-Jandal. {cite:kamil-ibn-al-athir vol. 2 p. 729} Malik arriva sur Muslim avant qu’il ne se rende compte de sa présence. {cite:kamil-ibn-al-athir vol. 2 p. 729} Ils se battirent pendant une journée et Muslim se retira vaincu. {cite:kamil-ibn-al-athir vol. 2 p. 729}
+
+## La réponse de la ville
+Malik est resté quelques jours à appeler les gens de Dumat al-Jandal à la bay'a pour Ali, et ils ne l'ont pas fait. {cite:kamil-ibn-al-athir vol. 2 p. 729} Leur réponse fut qu'ils ne donneraient pas la bay'a tant que les gens ne se seraient pas unis autour d'un seul imam. {cite:kamil-ibn-al-athir vol. 2 p. 729} Malik les laissa tels qu'ils étaient. {cite:kamil-ibn-al-athir vol. 2 p. 729}
