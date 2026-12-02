@@ -9,18 +9,18 @@ label:
 roles: [writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لعلاء الدين فناري؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Alaeddin Fenari, the Ottoman writer (d. 1497); the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Alaeddin Fenari, el escritor otomano (fallecido en 1497); la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Alaeddin Fenari, l'écrivain ottoman (mort en 1497); la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "عثمانی مصنف علاء الدین فناری کے لیے ڈرافٹ کارڈ ⁦(متوفی 1497)⁩؛ سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Aladdin Fanari'nin ön kartı; biyografik kitaplarda hatırlanıyor ve çevirisi henüz sayfada incelenmedi."
-  id: "Kartu pendahuluan oleh Aladdin Fanari; ia dikenang dalam buku biografi dan terjemahannya belum pernah diulas di halaman."
+  ar: "هو علاء الدين علي بن يوسف بن أحمد الرومي الحنفي، سبط المولى شمس الدين الفناري، تولى التدريس والقضاء في بلاد الروم وشغل قضاء العسكر عشر سنين في عهد محمد خان، وذكر ابن العماد وفاته في سنة 903 هـ. {cite:shadharat-dhahab vol. 10 p. 27-28}"
+  en: "Ala al-Din Ali ibn Yusuf ibn Ahmad al-Rumi was a Hanafi scholar, grandson through his daughter of Mawla Shams al-Din al-Fanari; he taught and held judicial posts in the lands of Rum, including ten years as military judge under Sultan Mehmed, and Ibn al-'Imad records his death in 903 AH. {cite:shadharat-dhahab vol. 10 p. 27-28}"
+  es: "Ala al-Din Ali ibn Yusuf al-Rumi, hanafí, nieto de Mawla Shams al-Din al-Fanari por línea materna, enseñó y ocupó cargos judiciales en tierras de Rum; fue juez militar durante diez años bajo Mehmed, y Ibn al-'Imad registra su muerte en 903 AH. {cite:shadharat-dhahab vol. 10 p. 27-28}"
+  fr: "Ala al-Din Ali ibn Yusuf al-Rumi, hanafite, petit-fils de Mawla Shams al-Din al-Fanari, enseigna et exerça des fonctions judiciaires dans les terres de Rum ; il fut juge militaire pendant dix ans sous Mehmed, et Ibn al-'Imad note sa mort en 903 AH. {cite:shadharat-dhahab vol. 10 p. 27-28}"
+  ur: "علاء الدین علی بن یوسف الرومی الحنفی، مولیٰ شمس الدین الفناری کے نواسے، روم کے علاقوں میں تدریس اور قضا کے عہدوں پر فائز رہے، محمد خان کے عہد میں دس سال قاضی العسکر رہے، اور ابن العماد نے ان کی وفات 903ھ میں ذکر کی۔ {cite:shadharat-dhahab vol. 10 p. 27-28}"
+  tr: "Ala al-Din el-Fenari, Mevla Şemseddin el-Fenari'nin torunu olan Hanefi âlim; Rum topraklarında müderrislik ve kadılık yaptı, Sultan Mehmed döneminde on yıl askerî kadılık yaptı; İbn el-İmad vefatını 903 H. yılında kaydeder. {cite:shadharat-dhahab vol. 10 p. 27-28}"
+  id: "Ala al-Din Ali ibn Yusuf al-Rumi al-Hanafi, cucu dari Mawla Shams al-Din al-Fanari, mengajar dan memegang jabatan kadi di negeri Rum; ia menjabat kadi militer selama sepuluh tahun pada masa Sultan Mehmed, dan Ibn al-Imad mencatat wafatnya pada tahun 903 H. {cite:shadharat-dhahab vol. 10 p. 27-28}"
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/mongol-post-mongol]
 died: { edtf: "1497", calendar: gregorian, precision: year, note: "From Wikidata Q136148937 (P570, a statement with a reference: P854=https://islamansiklopedisi.org.tr/fenari-alaeddin), item revision 2462227456, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/shadharat-dhahab]
 external_ids:
   wikidata: Q136148937
 provenance:
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0095
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/anatolia, note: "From text: Ottoman (nationality adjective); broad association, flagged for review.", sources: [source/al-aalam], confidence: low }

@@ -2,8 +2,13 @@
 id: person/al-udhri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-udhri.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent (Claude Code)", model: claude-haiku-5-5, run: claude-person-17-translate, source: "الزركلي، الأعلام ⁦(نص OpenITI)⁩" }
 ---
 ## Özet
-Ebu el-Abbas el-Adhri Ahmed ibn 'Umar ibn Anas ibn Dalath al-Andalusi al-Dala'i — ve onun daliyası Al-Muriya'nın eserinden alınmıştır — ezberci, hadis âlimi ve yetenekli bir hadis âlimiydi; dört yüz sekiz yüz yılda ailesiyle birlikte sekiz yıl kalarak Hac yaptı ve Abadhar'ın sevgilisiydi. Hacı mezun oldu ve Ebu el-Hasan ibn Jahdam ile bir grubundan rivayetçi oldu; dört yüz yetmiş sekiz yaşında Şaban'da öldü ve yaklaşık seksen yaşındaydı. {cite:shadharat-dhahab p. 365-366}
+Ebu'l-Abbas el-Uzri Ahmed ibn Ömer ibn Enes ibn Dilaḥ el-Endelüsi ed-Dalai — Dalaya, Almeriye bölgesindendir — hafız ve titiz bir muhaddisti; 408 yılında anne babasıyla birlikte hacca gitti, sekiz yıl Harem'de mücavir kaldı; orada Ebu Zer'e bağlandı, onun eğitimiyle yetişti; Ebu'l-Hasan İbn Cehdam ve bir grup kişiden rivayet etti. Şaban 478 yılında, seksen beş yaşında vefat etti. {cite:shadharat-dhahab p. 365-366}
+
+## Zirikli'de
+Zirikli, Ahmed ibn Ömer ibn Enes ibn Dilhas el-Uzri, Ebu'l-Abbas'ı, İbnü'd-Dalai adıyla bilinen biri olarak anar (393–478 H., 1003–1085 M.). {cite:al-aalam vol. 1 p. 185} Onu, Almeriye bölgesindeki Dalaya köyünden, nispet ettiği yerden gelen bir Endülüslü fâzıl olarak niteler; vefatının Almeriye'de olduğunu ve gençliğinde Mekke'de sekiz yıl kalıp oradaki âlimlerden ilim aldığını söyler. {cite:al-aalam vol. 1 p. 185}
+
+Kitapları arasında, bir kısmı basılmış olan ve bu konudaki en değerli eserlerden sayıldığı söylenen «el-Mesalik ve'l-Memalik» ile «Delailü'n-Nübüvve» vardır. {cite:al-aalam vol. 1 p. 185}

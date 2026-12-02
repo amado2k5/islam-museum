@@ -2,8 +2,13 @@
 id: person/harun-ibn-al-munajjim
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/harun-ibn-al-munajjim.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent (Claude Code)", model: claude-haiku-5-5, run: claude-person-17-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
 ---
 ## Résumé
-Abu 'Abdallah Harun b. 'Ali b. Yahya b. Abi Mansur al-Munajjim, l'adab bagdadi ; un hafiz, récitateur de poésie, compagnie agréable et agréable dans la conversation. Il composa le *Kitab al-Bari'* sur les rapports des poètes muwallads, en rassemblant 161 — ouvrant avec Bashshar b. Burd et concluant avec Muhammad b. 'Abd al-Malik Ibn Salih — choisissant le meilleur des vers de chaque homme, et écrivit dans sa préface que la sélection d'un homme est une part de son savoir. {cite:wafayat-ayan}
+Abu Abd Allah Harun ibn Ali ibn Yahya ibn Abi Mansur al-Munajjim al-Baghdadi, lettré distingué ; hafiz et transmetteur de poésie, d'agréable compagnie et de conversation charmante. Il composa le *Kitab al-Bariʿ* sur les récits des poètes muwallad (de l'époque postérieure), en rassemblant cent soixante et un poètes — ouvrant par Bashshar ibn Burd et clôturant par Muhammad ibn Abd al-Malik ibn Salih —, choisissant pour chacun le meilleur de ses vers ; et il écrivit dans sa préface qu'un choix fait par un homme est une part de son savoir. {cite:wafayat-ayan}
+
+## Chez al-Zirikli
+Al-Zirikli le nomme Harun ibn Ali ibn Yahya, Abu Abd Allah al-Baghdadi, connu sous le nom d'Ibn al-Munajjim. {cite:al-aalam vol. 8 p. 61} Il le décrit comme un savant en littérature de Bagdad, dont les ouvrages comprennent Kitab al-Nisaʾ, sur les récits concernant les femmes et ce qui fut dit d'elles en vers et en prose, al-Mukhtar sur les chansons, et un grand Ikhtiyar al-Shuʿara, qu'il n'acheva pas. {cite:al-aalam vol. 8 p. 61}
+
+Son ouvrage le plus connu est al-Bariʿ sur les récits des poètes modernes, dans lequel il rassembla 161 poètes, le premier étant Bashshar ibn Burd et le dernier Muhammad ibn Abd al-Malik ibn Salih. {cite:al-aalam vol. 8 p. 61} {cite:al-aalam vol. 8 p. 62} Al-Zirikli cite Ibn Khallikan selon qui c'est un livre précieux qui dispense de consulter les divans de tout ce groupe, son auteur ayant épuré leurs poèmes et en ayant retenu la fleur. Il ajoute que Harun mourut à Bagdad dans sa jeunesse. {cite:al-aalam vol. 8 p. 62} {cite:al-aalam vol. 8 p. 62}

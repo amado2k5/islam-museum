@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لبرهان الدين الجعبري، فقيه وقارئ القرن الرابع عشر، توفي سنة ١٣٣٢م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Burhan al-Din al-Jabari, the fourteenth-century jurist and qari, d. 1332; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Burhan al-Din al-Jabari, jurista y qari del siglo XIV, fallecido en 1332; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de projet pour Burhan al-Din al-Jabari, juriste et qari du XIVe siècle, mort en 1332; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "چودھویں صدی کے فقیہ اور قاری برہان الدین الجباری کے لیے ڈرافٹ کارڈ، ڈی۔ 1332; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "14. yüzyılda hukukçu ve okut yapan Burhan al-Ja'bari için ön kart; kendisi 1332 yılında ölmüştür; önemli kişilerin sözlüklerinde adı geçmektedir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Burhan al-Din al-Ja'bari, seorang ahli hukum dan pembaca abad ke-14, yang meninggal pada tahun 1332 M; ia disebutkan dalam kamus tokoh-tokoh terkenal, dan biografinya belum ditinjau di halaman tersebut."
+  ar: "هو برهان الدين أبو إسحاق إبراهيم بن عمر الجعبري، العلامة المقرئ الشافعي، شيخ بلد الخليل، ولد بجعبر في حدود سنة 640 هـ وتوفي في بلد الخليل سنة 732 هـ بحسب ابن العماد. {cite:shadharat-dhahab vol. 8 p. 171-172}"
+  en: "Burhan al-Din Abu Ishaq Ibrahim ibn Umar al-Ja'bari was a Shafi'i scholar and Qur'an reciter, shaykh of the town of al-Khalil (Hebron); Ibn al-'Imad says he was born at Ja'bar around 640 AH and died in al-Khalil in 732 AH. {cite:shadharat-dhahab vol. 8 p. 171-172}"
+  es: "Burhan al-Din Abu Ishaq Ibrahim ibn Umar al-Ja'bari fue un erudito shafií y recitador del Corán, jeque de la ciudad de al-Jalil (Hebrón); Ibn al-'Imad dice que nació en Ja'bar hacia 640 AH y murió en al-Jalil en 732 AH. {cite:shadharat-dhahab vol. 8 p. 171-172}"
+  fr: "Burhan al-Din Abu Ishaq Ibrahim ibn Umar al-Ja'bari était un savant chafiite et lecteur du Coran, et le cheikh de la ville d'al-Khalil (Hébron) ; Ibn al-'Imad dit qu'il naquit à Ja'bar vers 640 AH et mourut à al-Khalil en 732 AH. {cite:shadharat-dhahab vol. 8 p. 171-172}"
+  ur: "برہان الدین ابو اسحاق ابراہیم بن عمر الجعبری، علامہ، قاری اور شافعی فقیہ، الخلیل کے شہر کے شیخ تھے؛ ابن العماد کے مطابق وہ جعبر میں 640ھ کے لگ بھگ پیدا ہوئے اور 732ھ میں الخلیل میں فوت ہوئے۔ {cite:shadharat-dhahab vol. 8 p. 171-172}"
+  tr: "Burhan al-Din Ebu İshak İbrahim el-Ca'beri, âlim ve kâri, Şafii bir fakih ve el-Halil şehrinin şeyhiydi; İbn el-İmad'a göre 640 H. civarında Ca'bar'da doğdu ve 732 H. yılında el-Halil'de vefat etti. {cite:shadharat-dhahab vol. 8 p. 171-172}"
+  id: "Burhan al-Din Abu Ishaq Ibrahim ibn Umar al-Ja'bari adalah ulama dan qari bermazhab Syafi'i, syaikh negeri al-Khalil; menurut Ibn al-Imad ia lahir di Ja'bar sekitar tahun 640 H dan wafat di al-Khalil pada tahun 732 H. {cite:shadharat-dhahab vol. 8 p. 171-172}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
@@ -25,7 +25,7 @@ relations:
   - { type: born_in, target: place/qal-at-ja-bar, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/al-khalil, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/palestine, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q12181566
 provenance:
@@ -35,5 +35,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0058
 status:
-  review: draft
+  review: published
   completeness: 1
