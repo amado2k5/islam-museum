@@ -2,8 +2,8 @@
 id: question/what-is-sira
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/question/what-is-sira.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/question/what-is-sira.md}
 ---
 ## مختصر جواب
 نبی کی سوانح حیات نبی کی پیدائش سے لے کر وفات تک کے واقعات کا علم ہے۔ اس تاریخ کی قدیم ترین تصنیف میں سے ایک ابن ہشام کی سوانح حیات ہے، جو ابن اسحاق سے منتقل ہوئی۔

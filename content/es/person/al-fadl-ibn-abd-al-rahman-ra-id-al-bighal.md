@@ -2,8 +2,8 @@
 id: person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal.md}
 ---
 ## Resumen
 Al-Fadl bin Abdul Rahman bin Al-Abbas bin Rabi'ah bin Al-Harith bin Abdul Muttalib fue apodado el 'Jinete de Burro' debido a su habilidad en la equitación. {cite:futuh-buldan-maarif-1407}

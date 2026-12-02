@@ -2,8 +2,8 @@
 id: object/samsama
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/object/samsama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/object/samsama.md}
 ---
 ## Resumen
 Espada [[person/amr-ibn-madikarib|Amr ibn Ma'ad Kirab]] el famoso al-Zubaidi. Se lo entregó a al-Mahdi a Musa al-Hadi. {cite:muruj-al-dhahab p.323-324}

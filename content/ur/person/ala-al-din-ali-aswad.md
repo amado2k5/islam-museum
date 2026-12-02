@@ -2,8 +2,8 @@
 id: person/ala-al-din-ali-aswad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ala-al-din-ali-aswad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ala-al-din-ali-aswad.md}
 ---
 ## جائزہ
 علی ابن عمر الاسود، جنہیں علاء الدین القراحیساری کے نام سے جانا جاتا ہے، ایک حنفی فقیہ تھے اور رومیوں، اناطولیہ کے علماء میں سے ایک تھے۔ الزرکالی اپنی وفات کو سال 800 ہجری میں 1398 عیسوی میں بتاتے ہیں، بغیر پیدائش کے سال کے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 316}.

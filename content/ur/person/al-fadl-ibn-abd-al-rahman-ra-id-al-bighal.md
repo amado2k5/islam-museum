@@ -2,8 +2,8 @@
 id: person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal.md}
 ---
 ## خلاصہ
 الفضل ابن عبد الرحمن ابن العباس بن الربیعة ابن الحارث ابن عبدالمطلب کو گھڑ سواری میں مہارت کی وجہ سے "گدھا نائٹ" کا لقب دیا گیا تھا۔ {cite:futuh-buldan-maarif-1407}

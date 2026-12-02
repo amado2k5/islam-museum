@@ -2,8 +2,8 @@
 id: person/al-saih-al-alawi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-saih-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-saih-al-alawi.md}
 ---
 ## جائزہ
 السائیح العلوی ابو بکر علی بن محمد الخرسانی الحسن بن علی کے صوفی نسل سے تھے۔ ابن الندیم کہتے ہیں کہ کیمیا کا فن ان کے لیے کامیاب ہوا، جیسا کہ اس فن کے لوگوں کی رائے ہے۔ {cite:fihrist-ibn-al-nadim p.506}

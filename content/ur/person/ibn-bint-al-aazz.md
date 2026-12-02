@@ -2,8 +2,8 @@
 id: person/ibn-bint-al-aazz
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-bint-al-aazz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ibn-bint-al-aazz.md}
 ---
 ## خلاصہ
 ابن بنت العز، مصر کے چیف جج، نے 878 میں جمادہ اول کے دور میں یہ عہدہ سنبھالا اور 879 میں رمضان کے دوران برطرف کر دیا گیا—یا کہا جاتا ہے کہ وہ خود سے ہٹ گیا—اور صرف الصالحیہ میں تعلیم دینے تک محدود رہے۔ {cite:shadharat-dhahab p. 644}

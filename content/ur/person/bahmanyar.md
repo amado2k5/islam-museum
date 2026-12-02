@@ -2,8 +2,8 @@
 id: person/bahmanyar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/bahmanyar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/bahmanyar.md}
 ---
 ## جائزہ
 بہمنیار ابن المرزبون آذربائیجانی، ابو الحسن، ایک فلسفی اور ان کے شاگردوں میں سے ایک تھے [[person/ibn-sina|سال کا بیٹا]]. الزرکلی بتاتے ہیں کہ وہ 458 ہجری ⁦(1066 عیسوی)⁩ میں وفات پا گئے اور اپنی پیدائش کا سال ذکر نہیں کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}.

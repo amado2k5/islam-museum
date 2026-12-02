@@ -2,8 +2,8 @@
 id: person/awhad-al-zaman
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/awhad-al-zaman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/awhad-al-zaman.md}
 ---
 ## خلاصہ
 اوحید الزمان ابو البرکات حبت اللہ ابن علی ابن مالیکان، مشہور فلسفی اور کتاب *المعتٰبیر* ⁦(حکمت پر)⁩ کے مصنف، جسے القفتی نے اپنی عظیم ترین تصانیف میں شمار کیا؛ ان کے اور امین الدولہ ابن التلمیذ کے درمیان رقابت اور مشہور اجتماعات تھے۔ {cite:wafayat-ayan}

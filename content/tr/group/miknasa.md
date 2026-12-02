@@ -2,8 +2,8 @@
 id: group/miknasa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/group/miknasa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/group/miknasa.md}
 ---
 ## Genel Bakış
 Meknassa, Berberi kabilelerinden biri olan Zanata'nın bir koludur. İbn Haldun, onların Melia, Karsaf, Gilmasa ve Al-Habt topraklarında göçebe olduklarını söyler. {cite:tarikh-ibn-khaldun-ibar}

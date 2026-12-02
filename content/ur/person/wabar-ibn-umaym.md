@@ -2,8 +2,8 @@
 id: person/wabar-ibn-umaym
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/wabar-ibn-umaym.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/wabar-ibn-umaym.md}
 ---
 ## جائزہ
 اور بار ابن امیم، جو اصل معدوم عربوں میں سے ایک تھے، جیسا کہ المسعودی نے مروج الذهب میں ذکر کیا ہے {cite:muruj-al-dhahab p.456}.

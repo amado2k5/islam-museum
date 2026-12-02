@@ -2,8 +2,8 @@
 id: person/abu-ali-al-thaqafi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/abu-ali-al-thaqafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/abu-ali-al-thaqafi.md}
 ---
 ## Resumen
 Muhammad ibn Abd al-Wahhab ibn Abd al-Rahman al-Thaqafi al-Nisaburi, maestro de Abu Ali, un imán ejemplar respetado que combinaba fiqh, teología, predicación, piedad e intelecto, maestro maestro de Abu Abdullah al-Nisaburi. Buscó conocimiento en la vejez, fue testigo del surgimiento del sufismo en Nishapur y habló extensamente sobre los sufíes.

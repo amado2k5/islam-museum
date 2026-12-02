@@ -2,8 +2,8 @@
 id: person/abu-ali-al-thaqafi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-ali-al-thaqafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abu-ali-al-thaqafi.md}
 ---
 ## خلاصہ
 محمد ابن عبدالوہاب بن عبدالرحمن الترکفی النصابوری، ابو علی کے استاد تھے، جو ایک معزز امام تھے جنہوں نے فقہ، الہیات، تبلیغ، تقویٰ اور عقل کو یکجا کیا۔ وہ ابو عبداللہ النصابری کے استاد تھے۔ انہوں نے بڑھاپے میں علم کی تلاش کی، نیشاپور میں صوفی ازم کے ظہور کو دیکھا، اور صوفیوں کے بارے میں وسیع گفتگو کی۔

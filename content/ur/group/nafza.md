@@ -2,8 +2,8 @@
 id: group/nafza
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/group/nafza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/group/nafza.md}
 ---
 ## جائزہ
 نفدا ایک بربر قبیلہ ہے، جو بارناس کے باقیات ہیں۔ ابن خلدون کہتے ہیں کہ ان کے آبائی علاقے دور مغرب کا اٹلس اور اس کے اور ساحل کے درمیان زمین تھے۔ {cite:tarikh-ibn-khaldun-ibar}

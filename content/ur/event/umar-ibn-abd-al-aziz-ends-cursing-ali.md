@@ -2,8 +2,8 @@
 id: event/umar-ibn-abd-al-aziz-ends-cursing-ali
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/umar-ibn-abd-al-aziz-ends-cursing-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/umar-ibn-abd-al-aziz-ends-cursing-ali.md}
 ---
 ## جائزہ
 [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] اموی لعنت کا خاتمہ [[person/ali-ibn-abi-talib|علی ابن ابی طالب]] اسٹیڈیم سے مختلف صوبوں کو ایک خط بھیجا گیا جس میں انہیں اسے چھوڑنے کی درخواست کی گئی۔ {cite:khudari-umayyad-state p.330}

@@ -2,8 +2,8 @@
 id: work/al-numan-ibn-adi-verses-to-his-wife
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/al-numan-ibn-adi-verses-to-his-wife.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/work/al-numan-ibn-adi-verses-to-his-wife.md}
 ---
 ## جائزہ
 وہ آیات جو منسوب ہیں [[person/al-numan-ibn-adi|النعمان ابن عدی]] جب وہ حکمران تھا [[place/maysan|میسن]]. جب وہ عمر بن خطاب تک پہنچے تو انہوں نے انہیں ان کی وجہ سے برطرف کر دیا، جیسا کہ میں ذکر ہے۔ [[event/umar-dismisses-al-numan-ibn-adi|برطرفی کی کہانی]]. {cite:ibn-hisham-saqqa 4/9}

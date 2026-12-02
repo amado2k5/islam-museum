@@ -2,8 +2,8 @@
 id: person/abdallah-ibn-al-ahmar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abdallah-ibn-al-ahmar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abdallah-ibn-al-ahmar.md}
 ---
 ## خلاصہ
 عبداللہ ابن الاحمر ایک شاعر تھے جن کا ذکر المسعودی نے ان پر افسوس کے بیانات میں کیا؛ انہوں نے انہیں اٹھ کھڑے ہونے اور لڑنے کی ترغیب دی۔ {cite:muruj-al-dhahab p.87-88}.

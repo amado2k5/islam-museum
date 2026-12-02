@@ -2,8 +2,8 @@
 id: person/abul-qasim-al-ismaili
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abul-qasim-al-ismaili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/abul-qasim-al-ismaili.md}
 ---
 ## Özet
 İsmail ibn Muhammed ibn İsmail ibn İmam Ebu Bekir Ahmed ibn İbrahim el-İsmaili, İmam Ebu el-Kasım, bilgi, erdem ve liderlik ailesine mensup olan Al-Jurjan toplumundan geliyordu. Büyük bir lider ve büyük bir âlimdi; anlayış, bilgi ve takvayla vaaz verir, vaaz, organizasyon ve düzyazıda yetenekliydi. 477 yılında, bazılarına göre altıncı yılında, Jurjan'da doğdu. Atalarından Ebu Ala ve Ebu Bekir El-Saji'den hukuk aldı, ayrıca babası ve amcası El-Mufeddh Hamza El-Sahmi ile Hakim Ebu Ömer El-Bastami'den de öğrendi.

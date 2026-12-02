@@ -2,8 +2,8 @@
 id: person/ibrahim-ibn-abd-allah-al-harawi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibrahim-ibn-abd-allah-al-harawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ibrahim-ibn-abd-allah-al-harawi.md}
 ---
 ## جائزہ
 ابراہیم بن عبداللہ بن حاتم الحروی، ابو اسحاق، ایک حدیث حفظ کرنے والے تھے جو بغداد میں آباد ہوئے؛ الصفدی نے اپنی تحریر "حافظ الحروی" کے طور پر بتائی ہے {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}.

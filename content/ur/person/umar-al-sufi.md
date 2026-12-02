@@ -2,9 +2,9 @@
 id: person/umar-al-sufi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/umar-al-sufi.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/umar-al-sufi.md}
 ---
 ## خلاصہ
 عمر الصوفی اکیلا صحرا پار کیا اور اپنے روتے ہوئے مالک سے معافی مانگی۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے دسویں جلد میں ذکر کرتے ہوئے مخاطب ہوتے ہیں [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ شدہ شمارہ 507، سیریل 508، صفحات 144 اور 145 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}

@@ -2,8 +2,8 @@
 id: person/badr-al-habashi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/badr-al-habashi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/badr-al-habashi.md}
 ---
 ## Özet
 Büyük prens Badr al-Habashi, Şam'da yüz süvarının komutanıydı ve yaklaşık kırk yıl boyunca emirlikte yaşadı. Cesur, bilge ve bilge olarak tanımlandı. {cite:shadharat-dhahab p. 770-771}

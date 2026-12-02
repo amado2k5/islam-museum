@@ -2,8 +2,8 @@
 id: person/mumin-al-taq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/mumin-al-taq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/mumin-al-taq.md}
 ---
 ## Özet
 Kufe'deki Taq al-Mahamal'e yerleşen Ebu Ca'far Muhammed bin Nu'man el-Ahval, halk arasında 'kalenin şeytanı', takipçileri arasında ise 'kalenin inananı' olarak anılır. İbn el-Nadim onu sahabeler arasında anmaktadır [[person/jafar-al-sadiq|Cafer el-Sadiq]], ve Zeyd bin Ali Zeyn el-Abidin ile tanıştığı ve İmamatlıkta onunla eğitim aldığı anlatılır. {cite:fihrist-ibn-al-nadim p. 532}

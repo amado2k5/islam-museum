@@ -2,8 +2,8 @@
 id: group/janjiyyun
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/group/janjiyyun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/group/janjiyyun.md}
 ---
 ## Genel Bakış
 Genjiyunlar, İbn al-Nadam'a göre Genji al-Jokhani'nin müritleriydi; putlara tapıp Zenglij'i putlar evinde dövdüler, sonra bunu terk edip bir doktrin icat ettiler. {cite:fihrist-ibn-al-nadim p.475}

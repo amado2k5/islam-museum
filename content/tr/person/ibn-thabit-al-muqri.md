@@ -2,8 +2,8 @@
 id: person/ibn-thabit-al-muqri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ibn-thabit-al-muqri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/ibn-thabit-al-muqri.md}
 ---
 ## Özet
 Al-Hüseyin bin Ali ibn Tebit, Ebu Abdullah el-Makri (ö. 378 H.), kör bir okuyucu ve 'Yedi Okuma' şiirinin yazarı. {cite:muntazam-ibn-al-jawzi j.7 p.146}

@@ -2,8 +2,8 @@
 id: person/maan-ibn-yazid-ibn-al-akhnas
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/maan-ibn-yazid-ibn-al-akhnas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/maan-ibn-yazid-ibn-al-akhnas.md}
 ---
 ## Özet
 Banu Malik ibn el-Khafaf'ın sahabesi Ma'n ibn Yazid ibn al-Akhnas al-Salami, Ebu Yezid. Peygamber'den, Ebu el-Cuveyriye el-Jurmi, Sahayl ibn Dhira ve 'Atbah ibn Rafi' ondan rivayet etti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}

@@ -2,8 +2,8 @@
 id: person/tarif-ibn-malik
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/tarif-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/tarif-ibn-malik.md}
 ---
 ## Visión general
 Tarif ibn Malik lideró la expedición de reconocimiento hacia al-Ándalus. El libro afirma que contaba con quinientos soldados, incluidos unos cien jinetes, y que él era un musulmán bereber {cite:salabi-umayyad-state-2020 p.67}.
