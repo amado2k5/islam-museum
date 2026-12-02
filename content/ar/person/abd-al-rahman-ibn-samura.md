@@ -2,8 +2,8 @@
 id: person/abd-al-rahman-ibn-samura
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-rahman-ibn-samura.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-rahman-ibn-samura.md}
 ---
 ## نظرة عامة
 عبد الرحمن بن سامورا بن حبيب بن عبد شمس، المعين [[place/sijistan|سيستان]] بقلم [[person/abd-allah-ibn-amir|ابن أمير]]. {cite:futuh-buldan-maarif-1407}

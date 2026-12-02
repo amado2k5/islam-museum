@@ -2,8 +2,8 @@
 id: place/tarabulus-sham
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/tarabulus-sham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/tarabulus-sham.md}
 ---
 ## نظرة عامة
 طرابولس ⁦(الشام)⁩ مدينة عظيمة ذات سور قوي. تحتوي على زيتون وثمار وأنواع من المحاصيل. يصفه الإدريسي بأنها حصن لحصون الإسلام على ساحل الشام. {cite:nuzhat-al-mushtaq-2002 p.372}

@@ -2,8 +2,8 @@
 id: event/uhud-burial-of-martyrs
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/uhud-burial-of-martyrs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/uhud-burial-of-martyrs.md}
 ---
 ## نظرة عامة
 بعد انسحاب المشركين، [[person/muhammad|النبي]] تجاوزت شهداء [[place/uhud|الأحد]]. أمر بإعادة من نقل موتاهم إلى المدينة، ودفنوا في أماكن استراحتهم بملابسهم بعد إزالة الحديد والجلد، دون غسل. {cite:mubarakpuri-raheeq p.281}

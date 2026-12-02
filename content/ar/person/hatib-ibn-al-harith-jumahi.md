@@ -2,8 +2,8 @@
 id: person/hatib-ibn-al-harith-jumahi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hatib-ibn-al-harith-jumahi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/hatib-ibn-al-harith-jumahi.md}
 ---
 ## موجز
 من بني جمعة؛ هاجر إلى الحبشة مع زوجته فاطمة بنت المجلال وأبنائه محمد والحارث، ومات هناك مسلما. {cite:ibn-hisham-saqqa 4/7}

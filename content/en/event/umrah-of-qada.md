@@ -2,8 +2,8 @@
 id: event/umrah-of-qada
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/umrah-of-qada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/umrah-of-qada.md}
 ---
 ## Summary
 In the month of Dhu al-Qa'da in the seventh year after the Hijra, the Prophet set out with two thousand of his Companions — those who had witnessed the peace of Hudaybiyya — carrying the weapons of a horseman and sixty sacrificial camels, heading to Mecca to perform their umra according to the terms prescribed by Hudaybiyya. {cite:mubarakpuri-raheeq}

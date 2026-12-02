@@ -2,8 +2,8 @@
 id: concept/muamalat
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/muamalat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/concept/muamalat.md}
 ---
 المعالة، وفقا للعرف الفقهي، هي تقسيم الفقه الذي يحكم المعاملات بين الناس — العقود، الملكية، الزواج، وما يتعلق به — على عكس العبادة، وهي علاقة العبد مع ربه {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 

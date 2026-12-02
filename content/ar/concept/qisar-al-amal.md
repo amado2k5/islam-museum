@@ -2,8 +2,8 @@
 id: concept/qisar-al-amal
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/qisar-al-amal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/qisar-al-amal.md}
 ---
 ## نظرة عامة
 اختصار الأمل هو موضوع الحديث الأربعين من الأربعين: "كن في هذا العالم كما لو كنت غريبا أو عابرا عابرة." الغريب لا يستقر في منزل غريب، والمارة أقل تعلقا منه. {cite:ibn-rajab-jami-ulum-hikam p.810-811}

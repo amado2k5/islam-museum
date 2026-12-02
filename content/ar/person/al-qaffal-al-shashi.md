@@ -2,8 +2,8 @@
 id: person/al-qaffal-al-shashi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-qaffal-al-shashi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-qaffal-al-shashi.md}
 ---
 ## نظرة عامة
 أبو بكر محمد بن علي بن إسماعيل الكافل الششي، فقيه شافي. درس على يد أبو العباس [[person/ahmad-ibn-umar-ibn-surayj|ابن سريج]]، وكان إماما له العديد من الأعمال. {cite:tabaqat-fuqaha-abbas-1981 p. 59}

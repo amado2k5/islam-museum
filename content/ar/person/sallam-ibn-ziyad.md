@@ -2,8 +2,8 @@
 id: person/sallam-ibn-ziyad
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sallam-ibn-ziyad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/sallam-ibn-ziyad.md}
 ---
 ## نظرة عامة
 سلم بن زياد بن أبي سفيان، ابن [[person/ziyad-ibn-abi-sufyan|زياد بن أبي سفيان]]. كان محافظا لخراسان في معاوية ويزيد البحرية، وينسب إليه نهر السلام في البصرة {cite:futuh-buldan-maarif-1407}.

@@ -2,8 +2,8 @@
 id: place/firuzabad
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/firuzabad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/firuzabad.md}
 ---
 ## نظرة عامة
 فيروز آباد هي مدينة في محافظة فارس بالقرب من شيراز؛ مسقط رأس الإمام أبو إسحاق الشيرازي في 393/1003، حيث استولى على نسبة الفيروزآبادي. {cite:encyclopaedia-of-islam-2 vol. 9 p. 494}

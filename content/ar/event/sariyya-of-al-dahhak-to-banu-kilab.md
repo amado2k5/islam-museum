@@ -1,15 +1,16 @@
 ---
 id: event/sariyya-of-al-dahhak-to-banu-kilab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/sariyya-of-al-dahhak-to-banu-kilab.md}
 ---
 
 ## موجز
-سرية بعثها النبي في ربيع الأول سنة 9هـ بقيادة [[person/al-dahhak-ibn-sufyan|الضحاك بن سفيان الكلابي]] إلى قومه [[group/banu-kilab|بني كلاب]] لدعوتهم إلى الإسلام {cite:mubarakpuri-raheeq ص426}.
+بعثة أرسلها النبي وسلم في ربيع الأوول عام 9 ه، تحت قيادة [[person/al-dahhak-ibn-sufyan|الضحاك بن سفيان الكلبي]]، كانت موجهة ضد شعبها نفسه، [[group/banu-kilab|بني كلاب]]، لدعوته إلى الإسلام {cite:mubarakpuri-raheeq p. 426}.
 
-## خبر السرية
-دعاهم الضحاك إلى الإسلام فأبوا وقاتلوا، فهزمهم المسلمون وقتلوا منهم رجلاً {cite:mubarakpuri-raheeq ص426}.
+## هذه البعثة
+دعاهم الضحاك إلى الإسلام؛ رفضوا وقاتلوا، ثم هزمهم المسلمون وقتلوا أحدهم {cite:mubarakpuri-raheeq p. 426}.
 
-## للزوار الصغار
-أرسل النبي رجلاً إلى قومه يدعوهم بلطف إلى الإسلام أولاً، فلما قاتلوه دافع المسلمون عن أنفسهم وانتصروا.
+## للزوار الشباب
+أرسل النبي أولا رجلا إلى شعبه ليدعوهم بلطف إلى الإسلام؛ وعندما هاجموه، دافع المسلمون عن أنفسهم وانتصروا.

@@ -1,9 +1,9 @@
 ---
 id: event/aybak-murder-655
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/aybak-murder-655.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/aybak-murder-655.md}
 ---
 ## نظرة عامة
 في عام 655 ه، توفي المعز أيبك، سلطان مصر، وتفيد المصادر أن زوجته شجار الدور قتلته. وبعده، أصبح ابنه المنصور علي سلطانا. {cite:tarikh-khulafa-minhaj-1434 p. 710}

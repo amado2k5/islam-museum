@@ -1,9 +1,9 @@
 ---
 id: group/ashja
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/group/ashja.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/group/ashja.md}
 ---
 
 ## موجز
@@ -15,6 +15,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## في الإسلام والتاريخ
 بني أشعة هي عشيرة من الغتافان؛ ومن بينهم التابئي مسرق الأشجة.
 
-## للزوار الصغار
+## للزوار الشباب
 بني أشعة هي عشيرة من الغتافان؛ وكان خليفة مسرق واحدا منهم.
 

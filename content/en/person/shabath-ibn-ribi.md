@@ -2,8 +2,8 @@
 id: person/shabath-ibn-ribi
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/shabath-ibn-ribi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/shabath-ibn-ribi.md}
 ---
 ## Overview
 Shabath ibn Rib'i al-Tamimi al-Yarbu'i, one of the nobles and horsemen; he and al-Ahnaf were the lords of Tamim. {cite:siyar-alam-nubala-ideas-house p.1966}

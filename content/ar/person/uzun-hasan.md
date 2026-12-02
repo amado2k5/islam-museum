@@ -2,8 +2,8 @@
 id: person/uzun-hasan
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/uzun-hasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/uzun-hasan.md}
 ---
 ## موجز
 أوزون حسن، حسن بي بن علي بي بن قارا بولوك، حكام العراق وأذربيجان وديار بكر. {cite:shadharat-dhahab p. 335}

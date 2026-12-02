@@ -2,8 +2,8 @@
 id: event/rumi-dies-konya-672
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/rumi-dies-konya-672.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/rumi-dies-konya-672.md}
 ---
 ## موجز
 [[person/jalal-al-din-rumi|جلال الدين محمد الرومي]] توفي في قونية في 17 ديسمبر 1273 ⁦(672 ه)⁩، عن عمر يناهز ستة وستين عاما، وأسس تلاميذه لاحقا الطريقة المولوية. {cite:britannica-rumi}

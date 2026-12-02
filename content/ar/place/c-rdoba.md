@@ -2,8 +2,8 @@
 id: place/c-rdoba
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/c-rdoba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/c-rdoba.md}
 ---
 ## في معجم البلدان لياقوت
 يعطي يعقوب الاسم بحرف دمة في الحرف الأول، وصكون في الثاني، ودمة على الطا. يعتقد أن الكلمة، كما يفترض، أجنبية ورومانية، ويلاحظ أن العربية تقدم لها مكانا أيضا: فقد تأتي من «القرطبة» التي تعني الهرب الشرس، ويذكر الأسمائي لمعنى رمي شخص ما في عبارة «قرتابو». {cite:mujam-al-buldan-sader-1995 4 p.324} يصفها بأنها مدينة عظيمة في الأندلس، في وسط البلاد، وكانت مقر ملوكها وعاصمتها؛ كان الملوك الأمويون يعيشون هناك، ويسميها منجم المزارعين ومصدر نبلاء تلك المنطقة. تقع على بعد خمسة أيام من البحر. {cite:mujam-al-buldan-sader-1995 4 p.324}

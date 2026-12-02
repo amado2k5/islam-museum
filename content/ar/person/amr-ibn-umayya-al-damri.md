@@ -2,8 +2,8 @@
 id: person/amr-ibn-umayya-al-damri
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/amr-ibn-umayya-al-damri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/amr-ibn-umayya-al-damri.md}
 ---
 عمرو بن أمية بن خويلد الدمري الكناني، أحد الصحابة البارزين وفارس الصحراء، وكان من عيون المسلمين. شهد أحداث السيرة بعد إسلامه، وكان من بين الذين حضروا مأساة بئر معونة مع المنذر بن محمد، في قطيع المسلمين. {cite:mubarakpuri-raheeq}
 

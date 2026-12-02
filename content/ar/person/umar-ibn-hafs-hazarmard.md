@@ -2,8 +2,8 @@
 id: person/umar-ibn-hafs-hazarmard
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/umar-ibn-hafs-hazarmard.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/umar-ibn-hafs-hazarmard.md}
 ---
 ## نظرة عامة
 عمر بن حفص بن عثمان بن قبيصة بن أبي صفرا العطقي. [[person/al-mansur|المنصور]] عينه على إفريقية بعد عزل محمد بن العشاث {cite:futuh-buldan-maarif-1407 p.322}.

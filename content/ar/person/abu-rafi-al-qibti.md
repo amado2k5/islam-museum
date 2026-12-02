@@ -2,8 +2,8 @@
 id: person/abu-rafi-al-qibti
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abu-rafi-al-qibti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/abu-rafi-al-qibti.md}
 ---
 ## موجز
 محرر النبي. يذكر اسمه بأسماء مختلفة مثل إبراهيم، سنان، أو يسار، رغم أن أشهر الروايات تسميه أسلم. توفي في زمن علي بن أبي طالب {cite:sallabi-ali-vol1 p. 70}.

@@ -2,8 +2,8 @@
 id: person/sulayman-ibn-tarkhan-al-taymi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sulayman-ibn-tarkhan-al-taymi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/sulayman-ibn-tarkhan-al-taymi.md}
 ---
 ## نظرة عامة
 أبو المتمر سليمان بن ترخان التميمي، وهو تقليدي من البصرة. روى من الرفيق أنس بن مالك وعدد من الخلفاء {cite:mawsuat-a3lam-ulama-adaba}.

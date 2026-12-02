@@ -2,8 +2,8 @@
 id: person/sadr-al-din-al-khujandi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sadr-al-din-al-khujandi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/sadr-al-din-al-khujandi.md}
 ---
 ## نظرة عامة
 صدر الدين الخجندي، رئيس الشافعيين في أصفهان. يذكر ابن الأثير أنه بعد الحاكم هناك، كان السلطة الرائدة على جميع شعبها {cite:kamil-ibn-al-athir p.238-239}.

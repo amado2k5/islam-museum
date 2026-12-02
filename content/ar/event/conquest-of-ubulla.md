@@ -2,8 +2,8 @@
 id: event/conquest-of-ubulla
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/conquest-of-ubulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/conquest-of-ubulla.md}
 ---
 ## نظرة عامة
 يروي البلذوري أن [[person/utba-ibn-ghazwan|عتبة بن غزوان]] غار [[place/ubulla|العبولا]] واستولى عليها بالقوة. كتب إلى عمر أنها ميناء البحرين وعمان والهند والصين، وأرسل الرسالة مع نافي بن الحارث الثقفي. {cite:futuh-buldan-maarif-1407}

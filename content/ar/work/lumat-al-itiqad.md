@@ -2,8 +2,8 @@
 id: work/lumat-al-itiqad
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/lumat-al-itiqad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/work/lumat-al-itiqad.md}
 ---
 ## نظرة عامة
 رسالة قصيرة عن عقيدة أهل السنة وفقا لطريق المسلمين الأوائل، كتبها موفق الدين [[person/ibn-qudama-al-maqdisi|ابن قيمة المقدسي]]، الهانبالي. {cite:lumat-al-itiqad}

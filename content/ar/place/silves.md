@@ -2,8 +2,8 @@
 id: place/silves
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/silves.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/silves.md}
 ---
 ## نظرة عامة
 سيلفيس هي إحدى مدن غرب [[place/al-andalus|الأندلس]]. تسمى مناطقها كورة أكشونوبا، المرتبطة بكورة أشبونا. وفقا للمقري فهي عاصمة عظيمة، بها مدن وحصون وبيت حاكمها. {cite:nafh-tib-maqqari p.200}

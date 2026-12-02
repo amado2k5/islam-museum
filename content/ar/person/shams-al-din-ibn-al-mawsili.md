@@ -2,8 +2,8 @@
 id: person/shams-al-din-ibn-al-mawsili
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/shams-al-din-ibn-al-mawsili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/shams-al-din-ibn-al-mawsili.md}
 ---
 ## نظرة عامة
 محمد بن محمد بن عبد الكريم بن رضوان البالي، شمس الدين، المعروف باسم ابن المسيلي، كان أدبيا وعالما في الفقه {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}. ولد في بعلبك، ودرس هناك وفي دمشق وحماة، وتوفي في طرابلس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 39-40}.

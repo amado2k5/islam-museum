@@ -2,8 +2,8 @@
 id: place/sarajevo
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/sarajevo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/sarajevo.md}
 ---
 ## نظرة عامة
 سراييفو هي مدينة في البوسنة، أسسها العثمانيون في القرن الخامس عشر. تضم مسجد غازي حسريف بك، الذي يعود تاريخه إلى القرن السادس عشر. {cite:geonames-gazetteer}

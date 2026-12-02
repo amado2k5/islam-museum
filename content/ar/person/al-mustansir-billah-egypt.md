@@ -2,8 +2,8 @@
 id: person/al-mustansir-billah-egypt
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mustansir-billah-egypt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-mustansir-billah-egypt.md}
 ---
 ## نظرة عامة
 المستنصر بالله الثاني، أبو القاسم أحمد بن الظاهر، أول الخلفاء العباسيين في مصر. {cite:tarikh-khulafa-minhaj-1434 p.723-724}

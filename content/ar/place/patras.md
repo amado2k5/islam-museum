@@ -2,8 +2,8 @@
 id: place/patras
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/place/patras.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/place/patras.md}
 ---
 ## نظرة عامة
 تم إدراج باتراس من قبل المعهد الألماني للآثار كموقع مستوطنة وأثري ضمن الوحدة الإقليمية لأخايا. {cite:idai-gazetteer 2307594}

@@ -2,8 +2,8 @@
 id: person/abd-al-aziz-al-darawardi
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/abd-al-aziz-al-darawardi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/abd-al-aziz-al-darawardi.md}
 ---
 ## نظرة عامة
 عبد العزيز بن محمد بن عبيد الدروردي، الجوهاني بالوفاء، المدينة، أبو محمد، عالم حديث. توفي في عام 186ه ⁦(802 م)⁩، ولم يذكر الزركلي سنة ميلاده {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 25}.

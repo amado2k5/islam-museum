@@ -2,8 +2,8 @@
 id: event/uhud-banner-bearers
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/uhud-banner-bearers.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/uhud-banner-bearers.md}
 ---
 ## نظرة عامة
 كان وزن القتال في الحود يتركز على راية المشركين، التي كانت في يد بني عبد الدار. [[person/zubayr-ibn-al-awwam|الزبير بن العوام]] قتل حاملها الأول، طلحة بن أبي طلحة. {cite:mubarakpuri-raheeq p.259}

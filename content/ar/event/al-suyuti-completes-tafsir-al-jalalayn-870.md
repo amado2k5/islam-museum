@@ -2,8 +2,8 @@
 id: event/al-suyuti-completes-tafsir-al-jalalayn-870
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-suyuti-completes-tafsir-al-jalalayn-870.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/al-suyuti-completes-tafsir-al-jalalayn-870.md}
 ---
 ## موجز
 [[person/al-suyuti|جلال الدين السويوتي]] مكتمل [[person/jalal-al-din-al-mahalli|جلال الدين المحلي]] تفسير سورة البقرة حتى نهاية سورة الإسرا، بحيث أصبح الجزآن كتابا واحدا، [[work/tafsir-al-jalalayn|تفسير الجليلين]]. {cite:tafsir-jalalayn-lithograph-1278 p.4} {cite:tafsir-jalalayn-lithograph-1278 p.369}

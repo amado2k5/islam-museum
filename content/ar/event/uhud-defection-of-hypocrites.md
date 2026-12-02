@@ -2,8 +2,8 @@
 id: event/uhud-defection-of-hypocrites
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/uhud-defection-of-hypocrites.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/uhud-defection-of-hypocrites.md}
 ---
 ## نظرة عامة
 في الطريق إلى أحود، قرب الشوت، [[person/abdullah-ibn-ubayy|عبد الله بن عبي]] انسحب مع حوالي ثلاثمائة مقاتل. وكان حجته أن النبي لم يأخذ رأيه بشأن البقاء في المدينة. يرى المباركفوري أن هذا الانسحاب كشف لأول مرة عن النفاق الذي كان مخفيا. {cite:mubarakpuri-raheeq p.253}

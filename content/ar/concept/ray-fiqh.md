@@ -2,9 +2,9 @@
 id: concept/ray-fiqh
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ray-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/ray-fiqh.md}
 ---
 ## موجز
 يشير مصطلح "راي" معجميا إلى النمو والزيادة والارتفاع في الموقع، وفي الفقه الإسلامي يشير إلى الإنتاج الزراعي للأرض، أو ثمار الأشجار، أو عائدات الإيجار المستمدة من العقارات والأصول المؤجرة، على عكس الربح ⁦(الربه)⁩ الناتج عن التجارة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9052} يمكن إقامة معاملات قانونية مثل الوقف ⁦(الوقف)⁩، والوصية، والحصر ⁦(المزراعة)⁩، وشراكات الري الزراعية ⁦(المساقط)⁩ بناء على المحصول المستقبلي، ويختلف العلماء حول ما إذا كان الموقف يحق له أن يحدد عائدات الوقف لنفسه: الحنفيون والحنبليون يسمحون بذلك، بينما المالكي والشافعيون يمنعون ذلك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9053} يتم توزيع إيرادات الوقف وفقا لشروط المؤسس، مع إعطاء الأولوية لصيانة وصيانة الممتلكات الأساسية على توزيع الدخل للحفاظ على الأصل المادي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9054} إن الوراثة لحق الانتفاع الدائم أو المؤقت وعائدات التركة صحيحة، ومنح ملكية الملكية للورثة مع منح الدخل للوريث، وشراكات الري لحصة نسبية من الثمار صالحة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9055} الزراعة المشتركة بنسبة غير مقسمة من الإنتاج الزراعي مسموح حسب غالبية الصحابة والفقهاء، ويكون المغتصب غير المشروع للعقار مسؤولا عن عائد إيجار عادل حسب المالكيين والشافعيين والحنبليين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9056} الزكاة على المنتجات الزراعية والثمار واجبة على إنتاج الأرض كما هو منصوص عليه في سورة البقرة 267 وسورة الأنعام: 141، والسبب الشرعي هو النمو المثمر الفعلي، باستثناء الحطب الذي ينمو تلقائيا أو الأعشاب البرية غير المخصصة للزراعة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9057}

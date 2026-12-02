@@ -2,8 +2,8 @@
 id: concept/istidraj
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/istidraj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/istidraj.md}
 ---
 ## موجز
 الاستدراج، كما يعرفه الشيخ، هو استمرار الله في نعمته على العبد الذي يقصر في خدمته، بحيث يستمر العبد دون أن يدري. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:44:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:44:30}

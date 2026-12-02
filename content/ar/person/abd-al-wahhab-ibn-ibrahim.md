@@ -2,8 +2,8 @@
 id: person/abd-al-wahhab-ibn-ibrahim
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-wahhab-ibn-ibrahim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-wahhab-ibn-ibrahim.md}
 ---
 ## نظرة عامة
 عبد الوهاب بن إبراهيم الإمام، ابن إمام الندية إبراهيم بن محمد بن علي. يقول البلذوري إن المنصور أرسله في عام 140 ه كحاكم للجزيرة وحدودها، مع [[person/hasan-ibn-qahtaba|الحسن بن قحطابا]] وقوات شعب خراسان. {cite:futuh-buldan-maarif-1407}

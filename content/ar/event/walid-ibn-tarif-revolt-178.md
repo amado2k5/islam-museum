@@ -2,8 +2,8 @@
 id: event/walid-ibn-tarif-revolt-178
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/walid-ibn-tarif-revolt-178.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/walid-ibn-tarif-revolt-178.md}
 ---
 ## نظرة عامة
 في عام 178 ه [[person/al-walid-ibn-tarif-al-shari|الوليد بن طريف الشري]] قام في الجزيرة، وازداد أمره كبيرا؛ أرسل هارون الرشيد ضده يزيد بن ميزيد الشيباني. {cite:duha-islam p.951-952}

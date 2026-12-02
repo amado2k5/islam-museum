@@ -2,8 +2,8 @@
 id: polity/uqaylid-dynasty
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/uqaylid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/polity/uqaylid-dynasty.md}
 ---
 ## نظرة عامة
 دولة العقلية لبني عقيل بن كعب بن ربيعة بن أمير بن صسعداء، في الموصل والجزيرة. يضع ابن خلدون تأسيسها في [[person/muhammad-ibn-al-musayyib|محمد بن المسيب]]. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}

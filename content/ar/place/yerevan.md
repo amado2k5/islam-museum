@@ -2,8 +2,8 @@
 id: place/yerevan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/yerevan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/yerevan.md}
 ---
 ## نظرة عامة
 تسجل يريفان في كتاب الثريا كموقع استيطان قديم عند حوالي 40.19° شمالا، 44.52° شرقا، وله اسم ريفان من الفترة العثمانية. {cite:pleiades 863922}

@@ -2,8 +2,8 @@
 id: event/yaqut-sold-baghdad-580
 lang: en
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/event/yaqut-sold-baghdad-580.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/event/yaqut-sold-baghdad-580.md}
 ---
 ## Summary
 Yaqut was captured from Roman soil at a very young age and taken to Baghdad in the fifth or sixth year, where the merchant Askar ibn al-Nasr al-Hamawi, who died in 606 AH {cite:encyclopaedia-of-islam-2 vol. 11 p. 264}.

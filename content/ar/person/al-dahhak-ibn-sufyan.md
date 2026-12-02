@@ -1,15 +1,16 @@
 ---
 id: person/al-dahhak-ibn-sufyan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-dahhak-ibn-sufyan.md}
 ---
 
 ## موجز
-الضحاك بن سفيان الكلابي، صحابي من [[group/banu-kilab|بني كلاب]]؛ ولّاه النبي الصدقة على قومه في بعث المصدقين سنة 9هـ {cite:mubarakpuri-raheeq ص424}.
+كان الظهاق بن سفيان الكلابي رفيقا و [[group/banu-kilab|نادي بانو]] كانوا من. عين النبي محمد من يجمعون الصدقة في سنة 9 ه عند مغادرتهم لجمع الصدقات من شعبهم. {cite:mubarakpuri-raheeq ص424}
 
-## سرية بني كلاب
-لما أبى قومه الإجابة للإسلام وقاتلوا، أمره النبي على [[event/sariyya-of-al-dahhak-to-banu-kilab|سرية إليهم]] في ربيع الأول سنة 9هـ، فهزمهم المسلمون وقتلوا منهم رجلاً {cite:mubarakpuri-raheeq ص426}.
+## ساريا لبانو كلاب
+عندما رفضت أمتهم قبول الإسلام وقاتلت، وسلم في ربيع الأوال 9 ه [[event/sariyya-of-al-dahhak-to-banu-kilab|عمود واحد]] تم تعيينه قائدا وأرسل إليهم. هزمهم المسلمون، وقتل أحدهم. {cite:mubarakpuri-raheeq ص426}
 
 ## للزوار الصغار
-كان الضحاك رجلاً من بني كلاب أسلم، فأرسله النبي يدعو قومه أولاً، فلما قاتلوا قاد السرية وانتصر.
+كان الظهاق رجلا من بني كلاب اعتنق الإسلام. أرسلهم النبي أولا لدعوة شعبه، وعندما قاتلوا قاد السريان وحقق النصر.

@@ -2,8 +2,8 @@
 id: event/yaqut-flight-mosul-617
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/yaqut-flight-mosul-617.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/yaqut-flight-mosul-617.md}
 ---
 ## موجز
 كانت إقامة ياقوت في خوارزم قصيرة: هاجم المغول وهرب تاركا كل ما لديه، هاربا 'كمن قام من قبره في يوم القيامة'، يعاني من المصاعب على الطريق التي يصعب وصفها {cite:shadharat-dhahab p. 121} {cite:mawsuat-a3lam-ulama-adaba p. 278}.

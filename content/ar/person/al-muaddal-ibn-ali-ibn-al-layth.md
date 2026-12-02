@@ -2,8 +2,8 @@
 id: person/al-muaddal-ibn-ali-ibn-al-layth
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/al-muaddal-ibn-ali-ibn-al-layth.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/al-muaddal-ibn-ali-ibn-al-layth.md}
 ---
 ## موجز
 المعدل بن علي بن الليث الصفار، آخر حكام الصفاريين على سيجستان {cite:kamil-ibn-al-athir p. 47}.

@@ -2,8 +2,8 @@
 id: event/al-falalij-and-tustar-jaban
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/al-falalij-and-tustar-jaban.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/al-falalij-and-tustar-jaban.md}
 ---
 ## نظرة عامة
 يروي البلضوري أن خالد جاء إلى الفلالج في طريق عودته من بنقية، ثم أرسل جيشا إلى جبل في [[place/tustar|توستار]]، وهرب جابان منه. {cite:futuh-buldan-maarif-1407 p. 343-344}

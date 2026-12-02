@@ -2,8 +2,8 @@
 id: place/ghuraq-yemen
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/ghuraq-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/ghuraq-yemen.md}
 ---
 ## نظرة عامة
 غوراق هو المكان الذي يذهب إليه [[person/al-daam-ibn-ibrahim|الداعم]] انتقل من [[place/khiwan|خيوان]]، مرت أيام من صفر 286 ه عندما قرر عدم قتال الهادي. {cite:sira-hadi-ila-al-haqq p.113} يطبع الاسم بالحروف المتحركة "غوراق"؛ ولا يضيف المحرر أي حاشية عن المكان، لذا لا يتم إعطاء موقع أو إحداثيات. انظر [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].

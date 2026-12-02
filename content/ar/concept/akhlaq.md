@@ -2,8 +2,8 @@
 id: concept/akhlaq
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/akhlaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/concept/akhlaq.md}
 ---
 الأخلاق هو المزاج الثابت للنفس الذي تسير أفعاله بسهولة دون تفكير: إذا نشأت الأفعال الصالحة منها، فإن الشخصية صالحة، وإذا كانت سيئة، فهي سيئة — هذا هو التعريف الذي قدمه ابن الققيم ومن تبعوه في كتب الأخلاق {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 

@@ -2,8 +2,8 @@
 id: building/attarine-mosque-alexandria
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/building/attarine-mosque-alexandria.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/building/attarine-mosque-alexandria.md}
 ---
 ## موجز
 تم بناء مسجد العتارين في الإسكندرية على يد بدر الجمالي قائد الجيش من أموال مصادرة، واكتمل بنائه في ربيع العوول عام 479 ه. {cite:khitat-maqrizi-1998 p.1078}

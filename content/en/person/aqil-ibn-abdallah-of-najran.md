@@ -2,8 +2,8 @@
 id: person/aqil-ibn-abdallah-of-najran
 lang: en
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/aqil-ibn-abdallah-of-najran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/person/aqil-ibn-abdallah-of-najran.md}
 ---
 ## Summary
 'Aqil ibn Abdullah' was one of the sheikhs of the people of Najran who was sent by Banu Khuthaymah to al-Hadi to seek refuge {cite:sira-hadi-ila-al-haqq p.293}.

@@ -1,12 +1,12 @@
 ---
 id: event/incident-of-bir-mauna
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/incident-of-bir-mauna.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/incident-of-bir-mauna.md}
 ---
 ## موجز
-في شهر الصفار في السنة الرابعة من الهجرة — نفس شهر مأس الراجي — جاء أبو براء أمير بن مالك، الملقب ب "العازف بالرماح"، لرؤية النبي في المدينة. عرض عليه النبي الإسلام؛ لم يعتنق ولم يرفض بشكل قاطع، بل قال: "يا رسول الله، إذا أرسلت رجالا من صحابك إلى سكان نجد لدعوتهم إلى قضيتك، آمل أن يستجيبوا." أرسل النبي سبعين رجلا من أعظم الصحابة لتلاوة القرآن، وأسند قيادتهم إلى المنذر بن عمرو تحت حماية أبي برا. {cite:mubarakpuri-raheeq}
+في شهر صفر في السنة الرابعة من الهجرة — نفس شهر مأسأة الراجي — جاء أبو براء أمير بن مالك، الملقب ب "اللاعب بالرماح"، لرؤية النبي في المدينة. عرض عليه النبي الإسلام؛ لم يعتنق ولم يرفض بشكل قاطع، بل قال: "يا رسول الله، إذا أرسلت رجالا من صحابك إلى سكان نجد لدعوتهم إلى قضيتك، آمل أن يستجيبوا." أرسل النبي سبعين رجلا من أعظم الصحابة يتلوون القرآن، وأسند قيادتهم إلى المنذر بن عمرو تحت حماية أبي برا. {cite:mubarakpuri-raheeq}
 
 عندما توقفوا في بير معونا، أرسلوا [[person/haram-ibn-milhan|حرام بن ملحان]] مع رسالة رسول الله إلى أمير بن الطفيل، الذي لم ينظر إلى الرسالة بل أشار إلى رجل غرز رمحا في ظهر حرم حتى اخترقه؛ صرخ حرام، والدم يسيل على وجهه ورأسه: "الله أكبر! لقد فتحت، برب الكعبة! » {cite:sahih-al-bukhari}
 

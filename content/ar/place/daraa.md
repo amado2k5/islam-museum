@@ -2,8 +2,8 @@
 id: place/daraa
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/daraa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/daraa.md}
 ---
 ## نظرة عامة
 الدرع: أرض القرى المتصلة التي لا تحيط بها جدار أو خندق. يزرع أهلها الحناء ويحملونها إلى جميع الأماكن. من درعا إلى أرض سوس الأقصى تمتد أربع مراحل، حسب الإدريسي. {cite:nuzhat-al-mushtaq-2002 p.227}

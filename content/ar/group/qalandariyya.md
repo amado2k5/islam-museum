@@ -2,9 +2,9 @@
 id: group/qalandariyya
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/group/qalandariyya.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/group/qalandariyya.md}
 ---
 ## موجز
 مصطلح فارسي، كما يشرح قاموس أكسفورد للإسلام، يشير إلى نوع من الصوفية المتسولة المرتبطة بأي شيخ أو طائفة معينة. {cite:oxford-dictionary-of-islam e1914}

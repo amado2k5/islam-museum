@@ -2,8 +2,8 @@
 id: person/asad-ibn-abdallah-al-qasri
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/asad-ibn-abdallah-al-qasri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/asad-ibn-abdallah-al-qasri.md}
 ---
 ## نظرة عامة
 أسد بن عبد الله القصري، أخ [[person/khalid-ibn-abdallah-al-qasri|خالد بن عبد الله القصر]]، الذي كان حاكم خراسان. {cite:salabi-umayyad-state-2020 p.483}

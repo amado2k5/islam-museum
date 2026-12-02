@@ -2,8 +2,8 @@
 id: concept/ramadan-month
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ramadan-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/ramadan-month.md}
 ---
 ## التعريف
 رمضان هو الشهر التاسع، وسمي من الرماد، وهو الشهر الحارق للحرارة، لأنه كان يسقط في أجواء الصيف عندما سميت الشهور. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

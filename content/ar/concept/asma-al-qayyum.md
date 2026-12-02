@@ -1,9 +1,9 @@
 ---
 id: concept/asma-al-qayyum
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/concept/asma-al-qayyum.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/asma-al-qayyum.md}
 ---
 
 ## موجز
@@ -12,5 +12,5 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## في القرآن
 يظهر الاسم في السطور التالية: [[passage/quran-2-255|2:255]], [[passage/quran-20-111|20:111]], [[passage/quran-3-2|3:2]].
 
-## في السنة
+## السنوي
 يروي في حديث أبو حريرة: "الله له تسعة وتسعون اسما إلا مئة؛ ومن يعدها يدخل الجنة." {cite:sahih-muslim}. من بين الأساطير التي ذكر فيها الاسم: [[passage/muwatta-1-583|1.583]].

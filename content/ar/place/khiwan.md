@@ -2,8 +2,8 @@
 id: place/khiwan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/khiwan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/khiwan.md}
 ---
 ## نظرة عامة
 خيوان قلعة قوية تضم حوضين للماء. تحتوي على كروم عنب كبيرة وحلوة، تصنع منها الزبيب وتنقل إلى الأراضي المجاورة. تقع على الطريق إلى [[place/saada|سعدة]]، وفقا للإدريسي. {cite:nuzhat-al-mushtaq-2002 p.147}

@@ -2,8 +2,8 @@
 id: person/abu-bakr-ibn-al-mundhir-al-nisaburi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-bakr-ibn-al-mundhir-al-nisaburi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-bakr-ibn-al-mundhir-al-nisaburi.md}
 ---
 ## نظرة عامة
 أبو بكر محمد بن إبراهيم بن المنذر النصابوري، فقيه توفي في مكة. كتب كتبا عن خلافات العلماء، والتي يقول الشيرازي إن أحدا لم يكتب مثلها، وكان الاتفاق والاختلاف بحاجة إليها. {cite:tabaqat-fuqaha-abbas-1981 p.57}

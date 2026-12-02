@@ -2,8 +2,8 @@
 id: person/abu-hatim-muhammad-al-razi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-hatim-muhammad-al-razi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-hatim-muhammad-al-razi.md}
 ---
 ## نظرة عامة
 أبو حاتم محمد بن إدريس بن المنذر الحنزلي الرازي — أحد الإمام الحفاز المتمرسين في الحديث والجر والتعدل؛ سمع أنس بن إياد وأبو زيد النهوي وجيش عظيم، ويونس بن عبد العلاء والربيع بن سليمان المصري نقل عنه؛ وجاء إلى بغداد وروا هناك — إبراهيم الحربي، ابن أبي الدنيا، والمحاملي من شعبها الذين نقلوا منه. {cite:muntazam-ibn-al-jawzi p. 107-108}

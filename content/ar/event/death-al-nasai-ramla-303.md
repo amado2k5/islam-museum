@@ -1,9 +1,9 @@
 ---
 id: event/death-al-nasai-ramla-303
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/death-al-nasai-ramla-303.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/death-al-nasai-ramla-303.md}
 ---
 ## موجز
 توفي النسائي يوم الاثنين، قبل ثلاثة عشر ليلة من نهاية شهر الصفار، في عام 303/915، في فلسطين — وتحديدا في الرملة، حسب أكثر الروايات موثوقية، والتي يعتبرها الذاهابي صحيحة — نتيجة سوء المعاملة الذي تعرض له في دمشق {cite:tarikh-islam-dhahabi p. 109} {cite:tazkirat-al-huffaz j.2 p. 620}.

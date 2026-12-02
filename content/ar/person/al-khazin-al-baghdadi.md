@@ -2,8 +2,8 @@
 id: person/al-khazin-al-baghdadi
 lang: ar
 source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/al-khazin-al-baghdadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/al-khazin-al-baghdadi.md}
 ---
 ## موجز
 علاء الدين علي بن محمد بن إبراهيم البغدادي، المعروف باسم الخزين، كان خبير تفسر وعالم حديث؛ ذكر سجلات الكتاب المقدس من عامي 1280 و1341 ميلادي {cite:biblissima Q16866}. وهو مؤلف التفسير 'لباب التول'.

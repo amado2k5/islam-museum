@@ -2,9 +2,9 @@
 id: concept/istidhan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/istidhan.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/istidhan.md}
 ---
 ## التعريف
 استضحان هو آداب دخول البيوت الإسلامية: لا يدخل أحد بيتا بدون إذن وتحية. أنزل الله «المؤمنون، لا تدخلوا بيوتكم إلا إذا طلبوا الإذن وتحيوا أهلهم»، وأمر الأولاد والخدم بطلب الإذن في ثلاث أوقات تعري: قبل الفجر، وعند الظهيرة، وبعد صلاة المساء. {cite:tanzil-quran}

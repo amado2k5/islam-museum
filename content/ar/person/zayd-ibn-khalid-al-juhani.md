@@ -2,8 +2,8 @@
 id: person/zayd-ibn-khalid-al-juhani
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/zayd-ibn-khalid-al-juhani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/zayd-ibn-khalid-al-juhani.md}
 ---
 ## نظرة عامة
 زيد بن خالد الجوحني، أحد صحابه المعروفين بأبو زورة، أبو عبد الرحمن وأبو طلحة. {cite:ibn-hajar-isaba p.515}

@@ -2,8 +2,8 @@
 id: person/al-mustansir-hafsi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-mustansir-hafsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-mustansir-hafsi.md}
 ---
 ## نظرة عامة
 أبو عبد الله محمد بن [[person/abu-zakariya-al-hafsi|أبو زكريا]]، المستنصر بالله، الثاني من خلفاء [[polity/hafsid-dynasty|دولة الحفصيد]]. {cite:tarikh-ibn-khaldun-ibar}

@@ -2,8 +2,8 @@
 id: event/tughril-entry-baghdad-447
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/tughril-entry-baghdad-447.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/tughril-entry-baghdad-447.md}
 ---
 ## نظرة عامة
 يقول السلبي إن [[person/tughril-beg|طغريل بيك]] أنهى تأثير البويهيين في [[place/baghdad|بغداد]] في عام 447 ه. عندما دخل مقر الخلافة، كان الخليفة [[person/al-qaim-billah|القائم بعمر الله]] استقبلته بشرف كبير. {cite:dawlat-uthmaniyya-salabi p.28-29}

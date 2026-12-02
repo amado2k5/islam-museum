@@ -2,8 +2,8 @@
 id: event/umrah-of-qada
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/umrah-of-qada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/umrah-of-qada.md}
 ---
 ## موجز
 في شهر ذو القاعدة في السنة السابعة بعد الهجرة، خرج النبي مع ألفي من صحابه — الذين شهدوا سلام الحديبية — حاملين أسلحة فارس وستين جملة ذبيحة، متجهين إلى مكة لأداء عمرتهم وفقا للشروط التي حددتها الحديبية. {cite:mubarakpuri-raheeq}

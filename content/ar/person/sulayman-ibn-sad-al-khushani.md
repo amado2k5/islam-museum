@@ -2,8 +2,8 @@
 id: person/sulayman-ibn-sad-al-khushani
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sulayman-ibn-sad-al-khushani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/sulayman-ibn-sad-al-khushani.md}
 ---
 ## نظرة عامة
 سليمان بن سعد الخشاني، مسؤول على الأردن في عهد عبد الملك بن مروان. يذكر البلاذوري أن عبد الملك أمره في سنة 81 ه بنقل السجل السوري من اليونانية، وهو ينتمي إلى [[event/arabization-of-syrian-diwan|تعريب السجل السوري]] {cite:futuh-buldan-maarif-1407}.

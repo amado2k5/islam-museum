@@ -2,8 +2,8 @@
 id: person/ali-ibn-al-jahm
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-al-jahm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ali-ibn-al-jahm.md}
 ---
 ## نظرة عامة
 علي بن الجهم، شاعر كان مرتبطا بالخلفاء العباسيين. يروي السيوتي أنه دخل في [[person/al-mutawakkil|المتوكل]] وهو يحمل لؤلؤين، يتلاوم قصيدة، فأعطي واحدة منهما؛ ثم تلاوى آيات أخرى وأعطي الثانية. كما مدح الواثق في قصيدة. {cite:tarikh-khulafa-minhaj-1434 p.534,542}

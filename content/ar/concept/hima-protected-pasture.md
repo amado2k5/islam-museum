@@ -1,9 +1,9 @@
 ---
 id: concept/hima-protected-pasture
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/hima-protected-pasture.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/hima-protected-pasture.md}
 ---
 ## موجز
 مصطلح "هيما" يشير معجميا إلى مكان محمي من المراعي؛ تقنيا، هو قطعة أرض غير مزروعة يحميها الحاكم لقطعان محددة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7283} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7284} القاعدة هي حظر، لأنها تقيد الأرضية المشتركة، استنادا إلى القول القائل: "لا أحد محمي إلا الله ورسله." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7284} الأغلبية تفوض الحاكم حماية المراعي لخيول المحاربين، والقطعان الخاضعة للصيد الجائر والجمال الزائرة، والقطعان الضعيفة، وذلك في ظل ظروف معينة؛ ويقال إن النبي حمى النقع للخيول المسلمة والرباضة لجمال الزكاة، وفعل عمر وعثمان الشيء نفسه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7285} تشمل الشروط أن يتم تأسيس الحماية من قبل الحاكم أو ممثله، وأن تخدم المسلمين، وأن تكون ملكية خاصة، وأن تكون صغيرة الحجم؛ ولا يمكن للسيادة الاستيلاء عليها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7286} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7287} لا يمكن للمسؤولين الحصول على أجر من الرعاة مقابل الأراضي غير المزروعة أو المراعي المحمية؛ يجب على الحاكم تعيين وكيل مسؤول عن قبول قطعان الضعفاء ومنع الوصول إلى قطعان الأقوياء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7287} أي شخص يصر رغم التحذير قد يعاقب. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7287} الحماية التي وضعها النبي تبقى، واستعادة هذه الأراضي لاغية. فيما يتعلق بالحمايات التي وضعها الحكام اللاحقون، لدى الشافعيين والحنبلين رأيان حول ما إذا كان الاستعادة تمنح الملكية، والرأي السائد هو أن الاستعادة تمنح الملكية، وفقا للحديث المتعلق باستعادة الأراضي الميتة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7288} يمكن إلغاء الحماية التي أنشأها حاكم غير النبي عندما تتطلب المصلحة العامة ذلك؛ ويبقى حماية النبي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7287} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7288}

@@ -2,9 +2,9 @@
 id: person/muhammad-ibn-salih-al-uthaymin
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-salih-al-uthaymin.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/muhammad-ibn-salih-al-uthaymin.md}
 ---
 ## موجز
 كان الشيخ محمد بن صالح العثيمين عالما سعوديا تشمل أعماله [[work/sharh-riyad-al-salihin-uthaymin|شهر رياض الصالحين]]; المؤسسة الخيرية التي تحمل اسمه مقرها في 'عنيضة'. {cite:uthaymin-sharh-riyad-vol5 p. 1} من بين كتبه: [[work/al-diya-al-lami|الضواء اللامي من اللطف الجوامي]]، خطبه يوم الجمعة والمهرجان وصلاة المطر. {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
