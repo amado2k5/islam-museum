@@ -2,22 +2,20 @@
 id: building/great-mosque-djenne
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/building/great-mosque-djenne.md}
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/great-mosque-djenne.md" }
 ---
 
-## Sonuç
-Büyük Cami [[place/djenn|Cin]] Mali'de, Sahra Altı bölgesindeki en büyük tarihi kerpiç camidir ve birçok kişi inşaatını Sudan-Sahra mimari tarzının en büyük başarısı olarak görür; 1906 yılında şehrin sakinleri tarafından eski bir caminin kalıntıları üzerine inşa edilmiştir {cite:archnet site/6395}.
+## İnşaat ve Konum
+Cemaat, 1906'da önceki bir caminin kalıntıları üzerine Cenne Ulu Camii'ni inşa etti; Sahra güneyinde en büyük tarihi kerpiç camidir ve birçok kişi onu Sudan-Sahra tarzının en büyük başarısı sayar {cite:archnet site/6395}. Cami, Cenne'nin ortasında çarşının yanında yer alır; bu da onu şehrin sosyal yaşamının merkezine dönüştürür {cite:archnet site/6395}.
 
-## Konum ve Şehir
-Cami, Genet'in merkezinde, pazarın yanında yer almakta olup, şehrin merkezi sosyal merkezi haline gelmektedir {cite:archnet site/6395}. Arshant, alanın 1988 yılında tüm eski şehirle birlikte UNESCO Dünya Mirası Listesi'ne kaydedildiğini belirtiyor {cite:archnet site/6395}.
+## Koruma
+Cami, geleneksel inşaatçıların yerel loncası «Baray Ton» tarafından yıllık toplu bakım çalışmasıyla korunur; lonca kerpiç mimaride teknik uzmanlığa sahiptir ve içinde büyülü güçler olduğuna inanılır {cite:archnet site/6395}. Ağa Han Tarihi Şehirler Programı'nın, nitelikli müteahhitlerin yokluğunda tamamen yerel olarak yürütülen restorasyonları, bölgeden 120'den fazla inşaatçıya restorasyon yöntemlerinde mesleki eğitim verdi; sit, 2008 ve 2010 ⁦(1429–1431 H)⁩ arasında restore edilmiş olarak kayıtlıdır {cite:archnet site/6395}. 1988'de site, tüm eski şehirle birlikte UNESCO Dünya Mirası Listesi'ne alındı {cite:archnet site/6395}.
 
-## Kil ve Bakım
-Malili kerpiç camilerinin mimarisi doğrudan yerel ev mimarisiyle bağlantılıdır: toprak kil ve sıva harç için kullanılır, ahşap nadir ve pahalı olduğu için iskele ve çatılar için minimal palmiye ağacı kullanılır, duvarlar ise iç mekanı ısıdan koruyan kalın ve eğimlidir, gündüz ısıyı emer ve gece dışarı çıkararak iç mekanı serin tutar {cite:archnet site/3465}. Caminin tavan açıklıkları şehir kadınları tarafından yapılmış seramik kapaklarla donatılmıştır; bu kapaklar gece iç mekanı havalandırmak için çıkarılabilen {cite:archnet site/3465}. İnşaatçılar, palmiye ağacı iskeleleri kiriş olarak değil, her bahar mevsiminde camiyi restore etmek için duvarları kaldırmayanlar için kalıcı iskele olarak kullanırlar {cite:archnet site/3465}.
-
-## Grup bakımı ve restorasyonu
-Cami, kil mimarisindeki uzmanlığıyla tanınan ve sihirli güçlere sahip olduğu kabul edilen yerel geleneksel inşaatçılar loncası Bariton tarafından koordine edilen yıllık bakım çalışmaları sayesinde korunmaktadır {cite:archnet site/6395}. Aga Khan'ın Tarihi Şehirler Programı kapsamında, Djenié'deki anıtları koruyacak nitelikli müteahhitlerin eksikliği nedeniyle büyük restorasyon çalışmaları tamamen iç yapıda gerçekleştirildi. Bu, şehir sakinlerinden 120'den fazla bina için koruma müfredatları eğitimi verilmesini sağladı. Alanın 2008 ile 2010 yılları arasında (1429-1431 Hicri) restore edildiği kaydedilmiştir {cite:archnet site/6395}.
+## Kerpiç Mimari Teknikleri
+Archnet'in Mali kerpiç camileri dosyasında: mimari, yerel konut mimarisiyle doğrudan ilişkilidir; toprak harç ve sıva için kullanılır, hurma ağacı ise iskele ve çatı için asgari miktarda, çünkü kereste nadir ve pahalı bir maldır; duvarlar kalın ve eğik yapılır ki içeriği sıcaktan korusun {cite:archnet site/3465}. Duvarlar gündüz sıcağını emer ve gece salar; böylece cami içinde gün boyu serin kalır; caminin tavanında havalandırma açıklıkları vardır, üstleri şehir kadınlarının yaptığı çanak çömlek kapaklarla örtülüdür ve gece içeriyi havalandırmak için kaldırılabilir {cite:archnet site/3465}. İnşaatçılar kerpiç caminin inşaatına hurma ağacı iskelelerini öyle yerleştirdi ki kiriş değil, her yıl bahar şenliğinde onu kerpiçleyen işçilerin kalıcı iskeleleri oldular {cite:archnet site/3465}.
 
 ## Araştırmacılar İçin Notlar
-- Kaynak: Archnet, kayıtlı site 6395 (cami restorasyon projesi) ve 3465 (fotoğraf gösterimi), canlı konum tarayıcıyı engellediği için Wayback görüntüleri aracılığıyla.
+- Okunan kaynaklar: Archnet, site 6395 ve 3465 dosyaları.
+- Kayıttaki kaynak ⁦(Brousse, Hatumere 1986)⁩ hasatta metin olarak mevcut değildi; bu yüzden metinde kullanılmadı; tüm belgeleme Archnet'ten.

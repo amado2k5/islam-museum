@@ -2,18 +2,20 @@
 id: building/dayr-al-tur
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/dayr-al-tur.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-8 fr/es translation)', model: 'devin-subagent', run: 'devin-building-8-fr-es', source: 'content/en/building/dayr-al-tur.md'}
 ---
 
-## Resumen
-Dayr al-Tur se alza sobre el monte al-Tur — una montaña redonda que se encuentra a sus pies entre [[place/tiberias|Tiberíades]] y al-Jun, con vistas al Ghor y al prado — con un manantial abundante, un monasterio construido en piedra y muchos viñedos prensados; se le llama Dayr al-Tajalli porque sostienen que Jesús fue transfigurado allí ante sus discípulos {cite:umari-masalik-1924}.
+## Ubicación
+El monasterio se alza sobre el monte al-Tur, que al-Umari describe como una montaña redonda ancha en su base, sin otra montaña adherida a ella y con una sola carretera, entre [[place/tiberias|Tiberíades]] y al-Jun, dominando el Ghor, la pradera y Tiberíades {cite:umari-masalik-1924 p. 337}. Tiene una fuente abundante, el monasterio mismo se alza en la dirección de la qibla construido de piedra, y está rodeado de muchos viñedos cuyas uvas se exprimen {cite:umari-masalik-1924 p. 337}.
 
-## Montaña y monasterio
-Al-Umari describe el monte al-Tur como una montaña redonda ancha a sus pies, sin otra montaña adyacente y solo una carretera, entre Tiberíades y al-Jun, con vistas al Ghor, el prado y Tiberíades; tiene un manantial abundante, el monasterio se alza en el lado de la qibla construido de piedra, y está rodeado de numerosos viñedos cuyas uvas se prensan {cite:umari-masalik-1924}. Se conoce como Dayr al-Tajalli porque sostienen que Jesús fue transfigurado allí ante sus discípulos, después de ser resucitado hasta que se mostró ante ellos y lo reconocieron {cite:umari-masalik-1924}.
+## El nombre
+Se conoce como Dayr al-Tajalli, «el monasterio de la Transfiguración», porque, según sostiene la tradición, Jesús se transfiguró allí ante sus discípulos después de su ascensión, apareciéndoles hasta que lo reconocieron {cite:umari-masalik-1924 p. 337}. En una nota, al-Umari lo distingue del monasterio célebre de tiempos anteriores y posteriores en la península del Sinaí, que Yaqut llama Dayr Tur Sina, insistiendo en que este no es aquel {cite:umari-masalik-1924 p. 337}.
 
-## La poesía en su alabanza
-Al-Muhallabi ibn Humayd ibn al-Muzarra compuso versos sobre ello, partiendo hacia el monte al-Tur con jóvenes dispuestos a levantarse por lo que aman, y al-Shabashiti compuso versos similares {cite:umari-masalik-1924}. Al-Umari añade una nota a pie de página que distingue este monasterio del que Yaqut llama Dayr Tur Sina, señalando que no es el famoso Dayr al-Tur — ahora conocido como Dayr Tur Sina — de la península del Sinaí {cite:umari-masalik-1924}.
+## En poesía
+Se relaciona que al-Muhallal ibn Yamut ibn al-Muzarra' compuso versos sobre él cuando partió hacia el monte al-Tur con jóvenes apurados por levantarse por lo que aman {cite:umari-masalik-1924 p. 337-338}.
 
 ## Notas curatoriales
-- Fuente: Ibn Fadl Allah al-Umari, Masalik al-Absar fi Mamalik al-Amsar, impresión de 1924, impresa pp. 337-338 (escaneo 375-376).
+- Fuente leída: Masalik al-Absar de al-Umari, impresión de El Cairo 1924, vol. 1, páginas de escaneo 375–376 (impresas 337–338).
+- La entrada del libro de al-Umari es breve; la fuente no dice nada de la fundación del monasterio ni de su estado posterior.

@@ -2,18 +2,19 @@
 id: building/gedik-ahmet-pasha-hamam
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/building/gedik-ahmet-pasha-hamam.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/gedik-ahmet-pasha-hamam.md" }
 ---
 
-## خلاصہ
-باتھ [[person/gedik-ahmed-pasha|گدک احمد پاشا]] استنبول میں، یہ شہر کا سب سے پرانا فعال غسل خانہ ہے، جو تقریبا 1475 عیسوی میں تیسرے ٹیلے پر تعمیر کیا گیا تھا۔ اسے بحال کیا گیا ہے اور اب بھی قریبی بازار کے زائرین اس کا دورہ کرتے ہیں {cite:freely-ottoman-architecture-2011}.
+## تعمیر اور سرپرست
+[[place/istanbul|استنبول]] کا قدیم ترین فعال حمام [[person/gedik-ahmed-pasha|گدک احمد پاشا]] کا تیسری پہاڑی پر واقع ہے، اور تقریباً 1475م میں بنایا گیا تھا {cite:freely-ottoman-architecture-2011 p. 126-127}. گدک احمد پاشا سلطان محمد فاتح کا 1473–1474م کے سالوں میں اور پھر 1476م میں بھی وزیر اعظم تھا، اور اس نے آزوف کے فتح میں بیڑا کی قیادت کی اور اٹالنٹک کے پاؤں میں اوٹرنٹو کھولا، پھر بایزید ثانی نے 1482م میں اسے پھانسی دی {cite:freely-ottoman-architecture-2011 p. 127}. اور حمام نے اپنے آس پاس کے محلے کا نام بھی دیا {cite:freely-ottoman-architecture-2011 p. 127}.
 
-## البانی اور تاریخ
-جان فریلی گدک احمد پاشا کے غسل خانے کو شہر کا سب سے پرانا فعال ترک غسل خانہ قرار دیتے ہیں۔ یہ تقریبا 1475 عیسوی میں گدک احمد پاشا نے تعمیر کیا، جو فاتح کے عظیم وزیر تھے، 1473-4 عیسوی اور پھر 1476 عیسوی میں، جنہوں نے آزوف کی فتح میں بیڑے کی قیادت کی اور اٹلی کے کعب میں اوترانٹو پر قبضہ کیا، اس کے بعد 1482 عیسوی میں بایزید دوم کے دور حکومت میں پھانسی دی گئی {cite:freely-ottoman-architecture-2011}.
+## معماری بیان
+حمام کا سوغولوق غیر معمولی چوڑائی اور رسمی ہے: ایک بڑا گنبد دار علاقہ جس کے گرد برآمدے اور کمرے ہیں، جن میں سے ایک دائیں طرف بہت پیچیدہ مقرنس والے چھت والا ہے {cite:freely-ottoman-architecture-2011 p. 127}. اور حارہ کا نقشہ صلیب کی شکل کا ہے مگر صلیب کا نچلا بازو کاٹ دیا گیا ہے اور سوغولوق کا حصہ بنا دیا گیا ہے، اور صلیب کے کونے گنبدوں سے ڈھکے کمرے بناتے ہیں {cite:freely-ottoman-architecture-2011 p. 127}.
 
-## منصوبہ بندی
-حمام خانے نے آس پاس کے محلے کو اپنا نام دیا، اور اس کا ایک غیر معمولی کشادہ اور شاندار سرد علاقہ ⁦(سوغلک)⁩ ہے جو ایک بڑے ڈھکے ہوئے علاقے پر مشتمل ہے جو گنبد سے گھرا ہوا ہے، جس کے ارد گرد طاق اور چھوٹے کمرے ہیں، جن میں سے ایک کی چھت نہایت سجی ہوئی مقرناس ہے {cite:freely-ottoman-architecture-2011}. جہاں تک حرارت والے حصے ⁦(حرارت)⁩ کا تعلق ہے، اس کا منصوبہ صلیب کی شکل کا ہے، سوائے اس کے کہ صلیب کے نچلے بازو کو کاٹ کر سرد حصے کا حصہ بنایا گیا ہے، جبکہ صلیب کے کونوں پر گنبد نما کمرے ہیں {cite:freely-ottoman-architecture-2011}. حمام خانہ بحال کر دیا گیا ہے اور اب چمکدار نئے سنگ مرمر سے چمک رہا ہے، جہاں پڑوسی مارکیٹ ڈسٹرکٹ کے مزدور اور تاجر اکثر آتے ہیں {cite:freely-ottoman-architecture-2011}.
+## آج کی حالت
+حمام کی مرمت کی گئی اور یہ نئے چمکدار سنگ مرمر سے چمک رہا ہے، اور یہ بازار کے محلے میں کام کرنے والوں اور تاجروں کے درمیان بہت آمد و رفت ہے {cite:freely-ottoman-architecture-2011 p. 127}.
 
-## تفتیش کاروں کے لیے نوٹس
-- قابل مطالعہ ماخذ: جان فریلے، "عثمانی فن تعمیر کی تاریخ" ⁦(WIT پریس، 2011)⁩، صفحات 126-128 ⁦(اسکین 141-142)⁩، سیکشن 3.5۔
+## محققین کے لیے نوٹس
+- پڑھا گیا ماخذ: فریلی، A History of Ottoman Architecture (2011)، مسح شدہ صفحہ نمبر 141–142 ⁦(مطبوعہ 126–127)⁩، سیکشن 4.6.

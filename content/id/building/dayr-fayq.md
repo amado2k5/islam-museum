@@ -2,18 +2,20 @@
 id: building/dayr-fayq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/building/dayr-fayq.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/dayr-fayq.md" }
 ---
 
-## Kesimpulan
-Deir Faq di belakang Wakeh antara dia dan [[place/tiberias|Laut Galilea]], di selimut gunung yang terhubung ke Aqaba, dipahat dari batu; Al-Shabshti mengklaim bahwa itu adalah biara pertama yang beroperasi, dan bahwa Kristus berlindung di tempat biara ini dibangun {cite:umari-masalik-1924}.
-
 ## Lokasi
-Al-Omari menggambarkan Biara Fiq terletak di bagian belakang Fiq, di antara Fiq dan Laut Galilea, dibungkus oleh selimut gunung yang terhubung ke Aqaba, diukir di batu, diisi oleh mereka yang ada di dalamnya dan mereka yang meresponsnya, dan orang Kristen mencari serta menghormatinya {cite:umari-masalik-1924}. Al-Shabshti berkata: Dikatakan bahwa itu adalah biara pertama yang dibangun, dan Kristus biasa berlindung di tempat biara ini dibangun dan duduk di atas batu itu, dan setiap orang Kristen yang masuk ke sana memecahkan batu itu untuk diberkati {cite:umari-masalik-1924}.
+Dair Fayq terletak di punggung Gunung Fayq, di antara gunung itu dan danau [[place/tiberias|Tabariya]], di kaki gunung yang terhubung dengan al-'Aqabah; ia digali dalam batu, berpenghuni, dan terkenal; orang-orang Nasrani datang ke sana dan memujanya {cite:umari-masalik-1924 p. 336}.
 
-## Abu Nawas telah
-Al-Omari menyebutkan bahwa Abu Nuwas menulis sebuah puisi di mana ia menyebutkan biara ini dan berbicara kepada seorang anak Kristen yang dicintainya, mengutip bait-bait darinya sebagai 'Fidir al-Nubahar fidir fiq' {cite:umari-masalik-1924}.
+## Nama
+Menurut al-Syababtsy, diklaim bahwa Dair Fayq adalah dair pertama yang dibuat {cite:umari-masalik-1924 p. 336}. Sumber menyebut bahwa setiap Nasrani yang memasuki tempat itu mematahkan sebagian batu itu untuk memohon keberkahan darinya {cite:umari-masalik-1924 p. 336}.
 
-## Catatan untuk Penyidik
-- Sumber: Ibn Fadlallah al-Omari, 'Masalik al-Absar fi Mamalik al-Amsar,' edisi 1924, dicetak hlm. 336-337 (survei 374-375).
+## Dalam Syair
+Ada juga qasidah milik [[person/abu-nuwas|Abu Nuwas]] yang di dalamnya disebut dair ini dan kepada seorang budak Nasrani yang dicintainya; al-Umari mengutipnya di pembuka syairnya {cite:umari-masalik-1924 p. 337}.
+
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Masalik al-Absar karya al-Umari, cetakan Dar al-Kutub al-Misriyyah 1924, jilid 1, nomor halaman pindaian 374–375 ⁦(cetak 336–337)⁩.
+- Klaim «dair pertama» dikutip dari al-Syababtsy dalam bentuk «dikatakan» di naskah asli, sehingga dipertahankan demikian.

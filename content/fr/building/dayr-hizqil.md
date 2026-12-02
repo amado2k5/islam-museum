@@ -2,19 +2,17 @@
 id: building/dayr-hizqil
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/building/dayr-hizqil.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-8 fr/es translation)', model: 'devin-subagent', run: 'devin-building-8-fr-es', source: 'content/en/building/dayr-hizqil.md'}
 ---
 
-## Résumé
-Dayr Hizqil était, selon les mots d'al-Khalidi, à al-Sham, bien qu'al-Umari ignore à quelle ville; Di'bil ibn Ali l'a nommée en satirisant Abu Ubbad, secrétaire d'al-Ma'mun, et al-Mubarrad a raconté comment il y est entré et on lui a montré que les fous étaient évalués chacun selon la mesure de son affliction {cite:umari-masalik-1924}.
-
-## Localisation
-Al-Khalidi dit à propos de Dayr Hizqil: elle se trouve à al-Sham, et il ne sait pas près de quelle ville elle se trouve {cite:umari-masalik-1924}. Di'bil ibn Ali l'a mentionné lorsqu'il a satirisé Abu Ubbad, le secrétaire d'al-Ma'mun, dans ce verset « comme s'il avait été libéré de Dayr Hizqil » {cite:umari-masalik-1924}.
+## Son emplacement
+Al-Khalidi dit que Dayr Hizqil est en al-Sham, bien qu'il ne sache près de quelle ville il se dresse {cite:umari-masalik-1924 p. 344}. Di'bil ibn Ali l'a mentionné dans sa satire d'Abu Ubbad, le secrétaire d'al-Ma'mun, dans le vers « comme s'il avait été relâché du Dayr Hizqil » {cite:umari-masalik-1924 p. 344}.
 
 ## Le récit d'al-Mubarrad
-Al-Mubarrad raconte qu'il entra dans le Dayr Hizqil et demanda à ses moines s'il y avait un fou au langage agréable dont lui et ses compagnons pouvaient rire; ils pointèrent un iwan élevé dans le monastère et répondirent qu'ils étaient là — allez, mais ne vous approchez de personne {cite:umari-masalik-1924}. Il alla voir leurs rangs disposés selon la mesure de leurs afflictions, avec le gardien de leurs affaires à ses côtés {cite:umari-masalik-1924}. Il vit l'un d'eux, un vieil homme sur un tapis propre, face à la qibla comme s'il allait prier, qui le salut d'abord par « Subhan Allah! Où est la paix? Me prends-tu pour un fou, ou suis-je toi? » et, avant de partir, lui dit: « Abu al-Abbas! Protège-toi d'entrer dans de tels lieux », car il l'avait reconnu comme al-Mubarrad — en criant « Tu es al-Mubarrad! Tu es al-Mubarrad! » — tandis qu'al-Mubarrad vit le menotte à sa jambe fixée à un poteau en bois dans le sol et prit la fuite {cite:umari-masalik-1924}.
+Al-Mubarrad relate qu'il entra dans Dayr Hizqil et demanda à ses moines s'il s'y trouvait un fou de belle parole dont lui et ses compagnons pouvaient rire ; ils désignèrent un iwan surélevé du monastère {cite:umari-masalik-1924 p. 344}. Il passa la soirée avec le gardien de leurs affaires et vit leurs rangs disposés selon la mesure de leurs maux ; l'un d'eux était assis sur une natte propre face à la qibla comme sur le point de prier {cite:umari-masalik-1924 p. 344}. Cet homme l'appela par son nom, l'avertit d'entrer dans de tels lieux — « Tu es al-Mubarrad ! Tu es al-Mubarrad ! » — et al-Mubarrad prit la fuite {cite:umari-masalik-1924 p. 345-346}.
 
-## Notes de conservation
-- Source: Ibn Fadl Allah al-Umari, Masalik al-Absar fi Mamalik al-Amsar, tirage de 1924, imprimé pp. 344-346 (scan 382-384).
-- L'entrée est étiquetée dans le registre de données avec les balises tibb (médicament), bien que la source la décrive comme un monastère confié aux fous.
+## Notes curatoriales
+- Source lue : Masalik al-Absar d'al-Umari, impression du Caire 1924, vol. 1, pages de scan 382–384 (imprimées 344–346).
+- Le « monastère des fous » du record suit le récit lui-même ; la source dit seulement que c'est un monastère en al-Sham et ne nomme pas sa ville.

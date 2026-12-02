@@ -2,18 +2,20 @@
 id: building/dayr-fayq
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "Devin subagent (prose-gaps building-3)", model: "Devin", run: devin-building-3, source: "Masalik al-Absar, al-Umari, 1924 printing, printed pp. 336-337" }
+translators: ["Devin subagent (prose-gaps building-8), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-8)", model: "Devin", run: devin-building-8, source: "Ibn Fadl Allah al-Umari, Masalik al-Absar vol. 1 (Cairo 1924 printing), scan pp. 374-375 (printed 336-337)" }
 ---
 
-## Summary
-Dayr Fayq lies on the slope of Fayq between it and the Lake of Tiberias, in the lee of a mountain connected to the Aqaba, hewn in stone; al-Shabashiti claims it is the first monastery ever built and that Jesus used to resort to the place where this monastery was made {cite:umari-masalik-1924}.
+## Location
+Dayr Fayq stands on the slope of Fayq, between it and the Lake of [[place/tiberias|Tiberias]], in the lee of a mountain connected to the Aqaba; it is hewn in stone, peopled and frequented, and the Christians visit it and venerate it {cite:umari-masalik-1924 p. 336}.
 
-## Site
-Al-Umari describes Dayr Fayq as lying on the slope of Fayq, between it and the Lake of Tiberias, in the lee of a mountain connected to the Aqaba, hewn in stone, peopled and frequented, and the Christians visit it and venerate it {cite:umari-masalik-1924}. Al-Shabashiti says it is claimed to be the first monastery ever built, that Jesus used to resort to the place where this monastery was made and sit by that stone, and that whoever of the Christians enters that place breaks off a piece of the stone there as a blessing {cite:umari-masalik-1924}.
+## The name
+Al-Shabashiti says it is claimed to be the first monastery ever built {cite:umari-masalik-1924 p. 336}. The source also records that whoever of the Christians enters that place breaks off some of the stone there as a blessing {cite:umari-masalik-1924 p. 336}.
 
-## Abu Nuwas in it
-Al-Umari records that Abu Nuwas composed a poem mentioning this monastery in which he addresses a Christian youth he loved, quoting its lines including "Dayr al-Nubahhar, then Dayr Fayq" {cite:umari-masalik-1924}.
+## In poetry
+[[person/abu-nuwas|Abu Nuwas]] composed a poem in which he mentions this monastery and addresses a Christian youth he loved; al-Umari quotes its opening lines {cite:umari-masalik-1924 p. 337}.
 
 ## Curatorial notes
-- Source read: Ibn Fadl Allah al-Umari, Masalik al-Absar fi Mamalik al-Amsar, 1924 printing, printed pp. 336-337 (scan 374-375).
+- Source read: al-Umari's Masalik al-Absar, Cairo 1924 printing, vol. 1, scan pages 374–375 (printed 336–337).
+- The "first monastery" claim is transmitted through al-Shabashiti with the source's hedge "it is claimed", and is kept as such here.

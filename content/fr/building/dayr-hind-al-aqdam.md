@@ -2,18 +2,18 @@
 id: building/dayr-hind-al-aqdam
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/building/dayr-hind-al-aqdam.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-8 fr/es translation)', model: 'devin-subagent', run: 'devin-building-8-fr-es', source: 'content/en/building/dayr-hind-al-aqdam.md'}
 ---
 
-## Résumé
-Dayr Hind al-Aqdam — le monastère de Hind al-Kubra, fille d'al-Harith ibn Amr ibn Hajar, roi de Kinda, et mère d'Amr ibn al-Mundhir le roi — se trouvait au bord de [[place/najaf|al-Najaf]]; al-Rashid le visita avec ses compagnons et pleura devant un vers gravé sur son mur en deuil des Banu al-Mundhir, ses larmes coulant sur sa barbe {cite:umari-masalik-1924}.
+## Nom et lignée
+Dayr Hind al-Aqdam est le monastère de Hind al-Kubra, fille d'al-Harith ibn Amr ibn Hajar, le roi, et mère d'Amr ibn al-Mundhir, le roi {cite:umari-masalik-1924 p. 327}.
 
-## Le monastère et son homonyme
-Al-Umari nomme le monastère Dayr Hind al-Aqdam, étant Hind al-Kubra, fille d'al-Harith ibn Amr ibn Hajar, roi de Kinda, et mère d'Amr ibn al-Mundhir, le roi {cite:umari-masalik-1924}. Muhammad ibn Abdallah ibn Malik al-Khuza'i raconte de son père qu'il entra avec Yahya ibn Khalid lorsqu'ils partirent avec al-Rashid pour al-Hira, al-Rashid ayant cherché le monastère pour s'y promener et voir les traces d'Al al-Mundhir {cite:umari-masalik-1924}.
+## La visite de Harun al-Rashid
+Muhammad ibn Abdallah ibn Malik al-Khuza'i rapporte de son père qu'il entra avec Yahya ibn Khalid lorsqu'ils accompagnèrent [[person/harun-al-rashid|al-Rashid]] à al-Hira ; al-Rashid chercha le monastère pour s'y promener et voir les traces des Al al-Mundhir {cite:umari-masalik-1924 p. 327}. Il entra dans Dayr Hind al-Akbar, qui se dresse au bord de [[place/najaf|al-Najaf]], et vit quelque chose d'écrit sur le côté de son mur ; on apporta une échelle à un homme et l'envoya dessus pour le lire {cite:umari-masalik-1924 p. 327}. L'écriture pleurait la disparition des Banu al-Mundhir — « le jour où périrent les Banu al-Mundhir, quand le moine construisit l'église » — en louant leur musc, leurs vêtements de lin et de coton {cite:umari-masalik-1924 p. 327}. Al-Rashid pleura jusqu'à ce que ses larmes coulent sur sa barbe et dit : « Voilà la voie de ce monde et de ses gens ! » {cite:umari-masalik-1924 p. 328}.
 
-## La visite d'al-Rashid
-Il entra dans Dayr Hind al-Akbar, qui se trouve à la lisière d'al-Najaf, et vit quelque chose d'écrit sur le mur de son mur; une échelle fut apportée et un de ses compagnons envoyé la lire. L'écriture pleurait la disparition des Banu al-Mundhir — « le jour où les Banu al-Mundhir périrent, lorsque le moine construisit l'église » — louant leur musc, leurs vêtements de lin et de coton. Al-Rashid pleura jusqu'à ce que ses larmes coulent sur sa barbe, et dit: « C'est la voie de ce monde et de son peuple! » {cite:umari-masalik-1924}.
-
-## Notes de conservation
-- Source: Ibn Fadl Allah al-Umari, Masalik al-Absar fi Mamalik al-Amsar, tirage de 1924, imprimé pp. 327-328 (numérisation 365-366), et son contenu.
+## Notes curatoriales
+- Source lue : Masalik al-Absar d'al-Umari, impression du Caire 1924, vol. 1, pages de scan 365–366 (imprimées 327–328).
+- L'entrée l'appelle « Dayr Hind al-Aqdam » tandis que le corps du texte a « Dayr Hind al-Akbar » ; les deux formes sont conservées telles qu'imprimées.
+- L'éloge est cité brièvement plutôt qu'en entier ; les vers complets se trouvent dans la source.

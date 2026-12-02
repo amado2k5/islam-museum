@@ -2,19 +2,17 @@
 id: building/dayr-hizqil
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/building/dayr-hizqil.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/dayr-hizqil.md" }
 ---
 
-## Kesimpulan
-Biara Hazqal di Levant, menurut Al-Khalidi, Al-Umari tidak tahu kota mana yang dia dekati; dia menyebutkannya oleh Da'bal ibn Ali ketika dia menyindir Abu Abbad, juru tulis al-Ma'mun. Al-Mubarrad menceritakan bahwa dia masuk ke sana dan bertanya kepada para biksu tentang seorang gila yang pandai bicara, dan mereka lebih memilihnya daripada seorang iwan tinggi, di mana dia melihat barisan orang gila sesuai penderitaan mereka. {cite:umari-masalik-1924}.
+## Letaknya
+Menurut al-Khâlidî, Dair Hizqîl berada di Syam; ia tidak tahu dekat kota mana {cite:umari-masalik-1924 p. 344}. al-Dibl bin 'Alî menyebutnya dalam ejaiannya terhadap Abu 'Abbâd, kâtib al-Ma'mûn, dengan ucapan «فكأنه من دير هزقل مُفلت» {cite:umari-masalik-1924 p. 344}.
 
-## Lokasi
-Al-Khalidi berkata di Deir Hazqal: Kota ini berada di Levant, dan saya tidak tahu kota mana yang berada. {cite:umari-masalik-1924}. Di'bal ibn Ali menyebutnya ketika ia menyindir Abu Abbad, juru tulis al-Ma'mun, dalam perkataannya: "Seolah-olah ia berasal dari biara Hazqal yang melarikan diri." {cite:umari-masalik-1924}.
+## Kisah al-Mubarrid
+al-Mubarrid meriwayatkan bahwa ia masuk ke Dair Hizqîl dan bertanya kepada para rahibnya apakah di sana ada orang gila yang manis tutur katanya yang ia dan teman-temannya bisa tertawakan; mereka mengisyaratkan sebuah iwan tinggi di dair itu {cite:umari-masalik-1924 p. 344}. Ia bermalam bersama pengurus urusan mereka dan melihat tingkatan-tingkatan orang gila tersusun menurut kadar bencana; salah satunya duduk di atas alas bersih menghadap kiblat seolah-olah shalat {cite:umari-masalik-1924 p. 344}. Ia memanggilnya dengan nama dan melarangnya masuk ke tempat-tempat seperti itu, sambil berkata «Kamu al-Mubarrid! Kamu al-Mubarrid!» lalu al-Mubarrid kabur {cite:umari-masalik-1924 p. 345-346}.
 
-## Kisah Thriller
-Al-Mubarrad menceritakan bahwa ia memasuki Biara Hazqal dan bertanya kepada para biksunya: Apakah ada orang gila dengan kata-kata baik yang saya dan teman-teman saya tertawakan? Mereka dibawa ke sebuah iwan tinggi di biara dan berkata, 'Mereka ada di sana; jika Anda ingin melihat mereka, silakan jangan mendekati siapa pun.' {cite:umari-masalik-1924}. Dia pergi dan melihat barisan mereka setara dengan penderitaan mereka, dan dia punya waktu untuk mendekatkannya kepada mereka yang bertanggung jawab atas urusan mereka {cite:umari-masalik-1924}. Ia melihat seorang tetua di antara mereka di atas tikar bersih, menghadap kibla seolah ingin berdoa. Ketika ia lewat, ia berkata kepadanya, "Kemuliaan bagi Allah! Di mana salamnya? Siapa yang kau anggap sebagai orang gila? Aku atau kau?" Lalu ia melanjutkan hingga mengenalinya dan berkata kepadanya, "Wahai Abu al-Abbas! Lindungilah dirimu agar tidak masuk ke tempat-tempat ini." Ia melihat belenggu di kakinya yang diikat ke tongkat kayu di tanah, jadi ia buru-buru keluar dan pergi, dan semua orang bertepuk tangan, matanya berbalik dan hiasan tubuhnya berubah, berseru, "Engkau adalah orang yang akan melakukannya!" {cite:umari-masalik-1924}.
-
-## Catatan untuk Penyidik
-- Sumber: Ibn Fadlallah al-Omari, 'Masalik al-Absar fi Mamalik al-Amsar,' edisi 1924, dicetak hlm. 344-346 (survei 382-384).
-- Pintu masuk itu diberi label 'Medicine' karena awalnya dianggap rumah sakit jiwa, seperti yang digambarkan dalam cerita.
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Masalik al-Absar karya al-Umari, cetakan Dar al-Kutub al-Misriyyah 1924, jilid 1, nomor halaman pindaian 382–384 ⁦(cetak 344–346)⁩.
+- Nama entri «dair orang gila» mengikuti teks kisah; sumber itu sendiri menyebutnya «dair di Syam» dan tidak menentukan kotanya.

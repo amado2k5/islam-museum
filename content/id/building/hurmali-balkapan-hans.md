@@ -2,19 +2,17 @@
 id: building/hurmali-balkapan-hans
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/building/hurmali-balkapan-hans.md}
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/hurmali-balkapan-hans.md" }
 ---
 
-## Kesimpulan
-Khan al-Khurmali dan Khan al-Balqaban adalah bangunan komersial tertua di jalan pasar yang membentang di sebelah Golden Horn [[place/istanbul|Istanbul]], dan diyakini bahwa mereka berasal dari era Bizantium Tengah {cite:freely-ottoman-architecture-2011}.
+## Dua Han di Tepi Golden Horn
+Di sepanjang jalan pasar yang membentang di sisi Golden Horn di [[place/istanbul|Istanbul]], dua bangunan dagang tertua dari zaman Fatih adalah Hurmali Han dan Balkapan Han; diyakini keduanya berasal dari Bizantium abad pertengahan {cite:freely-ottoman-architecture-2011 p. 133}. Hurmali Han, yaitu 'Han Kurma', memiliki halaman panjang sempit yang dinisbahkan oleh seorang peneliti ke abad keenam atau ketujuh {cite:freely-ottoman-architecture-2011 p. 133}. Balkapan Han, yaitu 'Han Gudang Madu', disebut oleh [[person/evliya-celebi|Evliya Çelebi]] dan ia mengatakan bahwa pada zamannya, yaitu pertengahan abad ketujuh belas, ia milik para pedagang madu Mesir {cite:freely-ottoman-architecture-2011 p. 133}.
 
-## Sejarah yang diduga
-John Freilly menggambarkan dalam sejarah arsitektur Ottoman bahwa kedua khan ini termasuk bangunan komersial tertua di kota, dan diyakini bahwa bangunan tersebut berasal dari era Bizantium Tengah; Khan, Khan Kurma, memiliki halaman panjang dan sempit yang beberapa ahli mengaitkan dengan abad keenam atau ketujuh {cite:freely-ottoman-architecture-2011}. Khan al-Balqaban, Khan gudang madu, disebutkan oleh Uliya Çelebi, yang mengatakan bahwa pada zamannya, pertengahan abad ketujuh belas, ia adalah raja pedagang madu Mesir {cite:freely-ottoman-architecture-2011}.
+## Kubah-kubah di Bawah Balkapan
+Kubah-kubah Balkapan Han yang paling menarik: pilar-pilar bata persegi besar menopang langit-langit bata raksasa dengan pola bulir padi yang menutupi area setidaknya dua ribu meter persegi {cite:freely-ottoman-architecture-2011 p. 133}. Kubah-kubah dan struktur bawah tanah ini tak diragukan merupakan salah satu lumbung gandum atau gudang yang diketahui di lokasi ini sejak abad keempat atau kelima, bagian dari kawasan pasar tua yang menjadi pusat dagang pertama Istanbul Ottoman {cite:freely-ottoman-architecture-2011 p. 133}.
 
-## Ruang bawah tanah di bawah Balkan
-Khan terutama diuntungkan oleh kubah Bizantium yang luas di bawahnya, yang dapat diakses melalui tangga dari gudang di tengah halaman: kolom bata persegi panjang besar yang memiliki kubah bata besar dengan pola "tulang jaring", mencakup area setidaknya dua ribu meter persegi {cite:freely-ottoman-architecture-2011}. Freilly percaya bahwa basement dan infrastruktur di permukaan tanah ini tanpa diragukan lagi merupakan salah satu dari banyak gudang atau gudang terkenal di lokasi ini setidaknya sejak abad ke-4 atau ke-5, bagian dari kawasan pasar lama yang menjadi pusat komersial pertama di Istanbul Ottoman {cite:freely-ottoman-architecture-2011}.
-
-## Catatan untuk Penyidik
-- Sumber yang dapat dibaca: John Freely, A History of Ottoman Architecture (WIT Press, 2011), bagian 4.6, dicetak hlm. 133-134 (survei 148-149).
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Freely, A History of Ottoman Architecture (2011), nomor halaman pindaian 148–149 ⁦(cetak 133–134)⁩, bagian 4.6.
+- Penanggalan Bizantium dalam sumber dinisbahkan dengan 'diyakini' dan pendapat satu peneliti hanya untuk Hurmali Han; keduanya dipertahankan dengan atribusi.

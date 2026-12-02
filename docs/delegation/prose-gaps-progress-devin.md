@@ -471,3 +471,18 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-place-4: 10 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + machine translation).
 - - 2026-12-02 packet devin-building-5-sources: 25 source records for packet devin-building-5.
 - - 2026-12-02 packet devin-building-5: 13 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + machine translation).
+- - 2026-12-02 packet devin-building-7: 10 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+
+### Status update (2 December 2026, place-5)
+
+- Drafted devin-place-5: 15 place entities (sawhan-najran, mihran, al-darb-banu-rabia-yemen, sabur, jazirat-ibn-umar, al-furat-city, sabal-sanaa-yemen, gao, marj-dabiq, kaskar, al-fur-medina, yarmuk, philippines, nakla-al-yamaniya, ghayman-sanaa-yemen); dossiers quote_check PASS on all 15 (65 facts, 0 failing); ar/en hand-drafted; ur/tr/id from ar and fr/es from en pending. nakhla-al-yamaniya is a single-mention gazetteer place (Mu'jam al-Buldan Bahrat entry only) and got proportionately short prose; philippines rests on the partial-OCR Stoddard/Arslan scan.
+- - 2026-12-02 packet devin-place-5: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- 2026-12-02 packet devin-building-8: MT complete (77 files, all 7 langs); check:packet PASS; verifier f9cf7524 launched.
+- 2026-12-02 packet devin-place-5: ar/en drafted (15); fr/es MT done; ur/tr/id MT agent 1b312829 running.
+- 2026-12-02 packet devin-object-4: ar/en drafted (9); ur/tr/id MT done (9 each); fr/es MT at 7/9.
+- 2026-12-02 packet devin-building-7: ar/en drafted (10); MT in progress (~6-7/10 per lang).
+- 2026-12-02 launched drafting: devin-building-9 (11 remaining group-C in-hand buildings, agent 70c2d4f2), devin-place-6 (15 group-C in-hand places, agent 84cde24c).
+- - 2026-12-02 packet devin-building-8: 11 entities, languages ar,en drafted (ur,tr,id from ar; fr,es from en pending MT).
+- - 2026-12-02 packet devin-object-4: 9 entities, languages ar,en drafted (ur,tr,id from ar; fr,es from en pending MT).
+- 2026-12-02 packet devin-object-4: MT complete; check:packet PASS (63 files); verifier 73bc500a PASS after fixes; moved to verified/; applied to train branch agent/train-prose-gaps-devin-drafted-20261202-7.
+- 2026-12-02 packet devin-building-7: MT complete (70 files); check:packet PASS; verifier 5175e200 launched.

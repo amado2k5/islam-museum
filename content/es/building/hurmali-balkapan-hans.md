@@ -2,19 +2,17 @@
 id: building/hurmali-balkapan-hans
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/building/hurmali-balkapan-hans.md}
+provenance: {generated_by: 'Devin subagent (prose-gaps building-8 fr/es translation)', model: 'devin-subagent', run: 'devin-building-8-fr-es', source: 'content/en/building/hurmali-balkapan-hans.md'}
 ---
 
-## Resumen
-El Han Hurmalı y el Han Balkapan son los dos edificios comerciales más antiguos de la calle del mercado que discurre junto al Cuerno de Oro en [[place/istanbul|Estambul]], que se cree que data de la época medieval bizantina {cite:freely-ottoman-architecture-2011}.
-
-## Datación atribuida
-Juan Freely recoge en su historia de la arquitectura otomana que estos dos son los edificios comerciales más antiguos de la época de Fatih situados en la calle del mercado, que se cree que datan de la época medieval bizantina; el Han de Hurmalı, el Han de las Dátiles, tiene un patio largo y estrecho que una autoridad atribuye al siglo VI o VII {cite:freely-ottoman-architecture-2011}. El Han de Balkapan, el Han de la Miel, es mencionado por [[person/evliya-celebi|Evliya Çelebi]], que dice que en su época, mediados del siglo XVII, pertenecía a los comerciantes de miel egipcios {cite:freely-ottoman-architecture-2011}.
+## Dos hans a orillas del Cuerno de Oro
+A lo largo de la calle del mercado que corre junto al Cuerno de Oro en [[place/istanbul|Estambul]], los dos edificios comerciales más antiguos de la época de Fatih son Hurmalı Han y Balkapan Han, y se cree que datan de la época bizantina medieval {cite:freely-ottoman-architecture-2011 p. 133}. Hurmalı Han, el Han de los Dátiles, tiene un largo patio estrecho que una autoridad atribuye al siglo VI o VII {cite:freely-ottoman-architecture-2011 p. 133}. Balkapan Han, el Han del Almacén de Miel, es mencionado por [[person/evliya-celebi|Evliya Çelebi]], quien dice que en su tiempo, a mediados del siglo XVII, pertenecía a los mercaderes de miel egipcios {cite:freely-ottoman-architecture-2011 p. 133}.
 
 ## Las bóvedas bajo Balkapan
-El han resulta especialmente interesante por las extensas bóvedas bizantinas que se encuentran debajo, a las que se accede por una escalera desde el interior de un cobertizo en el centro del patio: grandes pilares rectangulares de ladrillo sostienen una enorme bóveda de ladrillo en patrón espina de pescado que cubre una superficie de al menos 2.000 metros cuadrados {cite:freely-ottoman-architecture-2011}. Juzga libremente que las bóvedas y las subestructuras a nivel del suelo eran sin duda uno de los muchos graneros o depósitos de almacenamiento conocidos que existieron en este lugar desde al menos los siglos IV o V, parte del antiguo barrio de mercado que se convirtió en el primer centro comercial del Estambul otomano {cite:freely-ottoman-architecture-2011}.
+Las bóvedas bajo Balkapan Han son sobre todo interesantes: grandes pilares rectangulares de ladrillo soportan una bóveda maciza de ladrillo en patrón de espina de pez que cubre una superficie de al menos 2 000 metros cuadrados {cite:freely-ottoman-architecture-2011 p. 133}. Las bóvedas y las subestructuras a nivel del suelo eran sin duda uno de los muchos graneros o depósitos de almacenamiento conocidos en este sitio desde al menos el siglo IV o V, parte del antiguo barrio del mercado que se convirtió en el primer centro comercial de la Estambul otomana {cite:freely-ottoman-architecture-2011 p. 133}.
 
 ## Notas curatoriales
-- Fuente: John Freely, A History of Ottoman Architecture (WIT Press, 2011), sección 4.6, impreso pp. 133-134 (escaneo 148-149).
+- Fuente leída: Freely, A History of Ottoman Architecture (2011), páginas de escaneo 148–149 (impresas 133–134), sección 4.6.
+- La datación bizantina está matizada en la fuente («se cree») y el patio del siglo VI o VII es la atribución de una autoridad para Hurmalı Han únicamente; ambas se conservan como atribuidas aquí.

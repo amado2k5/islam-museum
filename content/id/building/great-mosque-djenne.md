@@ -2,22 +2,20 @@
 id: building/great-mosque-djenne
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/building/great-mosque-djenne.md}
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/great-mosque-djenne.md" }
 ---
 
-## Kesimpulan
-Masjid Besar di [[place/djenn|Jin]] Di Mali, ini adalah masjid lumpur bersejarah terbesar di wilayah sub-Sahara, dan banyak yang menganggap pembangunannya sebagai pencapaian terbesar dari gaya arsitektur Sudan-Sahara; masjid ini dibangun oleh penduduk kota pada tahun 1906 di atas reruntuhan bekas masjid {cite:archnet site/6395}.
+## Pembangunan dan Lokasi
+Masyarakat mendirikan Masjid Agung Djenné pada tahun 1906 di atas reruntuhan masjid sebelumnya; ia adalah masjid lumpur bersejarah terbesar di kawasan Sahara selatan dan banyak yang menganggapnya puncak terbesar gaya arsitektur Sudan-Sahara {cite:archnet site/6395}. Masjid terletak di tengah Djenné di samping pasar, menjadikannya poros kehidupan sosial kota {cite:archnet site/6395}.
 
-## Lokasi dan Kota
-Masjid ini terletak di pusat Genet di sebelah pasar, menjadikannya pusat sosial utama kota {cite:archnet site/6395}. Arshant mencatat bahwa situs ini terdaftar pada tahun 1988 dalam Daftar Warisan Dunia UNESCO bersama seluruh kota tua {cite:archnet site/6395}.
+## Pelestarian
+Masjid dilindungi oleh upaya pemeliharaan kolektif tahunan yang dikoordinasikan oleh «Baray Ton», serikat pembangun tradisional lokal yang memiliki keahlian teknis arsitektur lumpur dan diyakini memiliki kemampuan magis juga {cite:archnet site/6395}. Restorasi-restorasi Program Kota Bersejarah Aga Khan, yang semuanya dilakukan secara lokal karena kekurangan kontraktor berkualifikasi, memberi pelatihan keahlian metode restorasi kepada lebih dari 120 pembangun dari daerah itu; situs tercatat terestorasi antara 2008 dan 2010 ⁦(1429–1431 H)⁩ {cite:archnet site/6395}. Pada tahun 1988, situs dimasukkan ke dalam Daftar Warisan Dunia UNESCO bersama seluruh kota tua {cite:archnet site/6395}.
 
-## Tanah liat dan perawatan
-Arsitektur masjid lumpur Mali terkait langsung dengan arsitektur rumah lokal: tanah digunakan untuk tanah liat dan semen plester, kayu palem minimal digunakan untuk perancah dan atap karena kayu langka dan mahal, serta dindingnya tebal dan miring untuk melindungi bagian dalam dari panas, menyerap panas siang hari dan melepaskannya di malam hari, menjaga interior tetap sejuk {cite:archnet site/3465}. Masjid ini memiliki bukaan di langit-langit dengan penutup keramik yang dibuat oleh perempuan kota, yang dapat dilepas pada malam hari untuk mengudara bagian dalam {cite:archnet site/3465}. Para pembangun memasukkan perancah kayu kelapa sawit ke dalam konstruksi bukan sebagai balok, melainkan sebagai perancah permanen bagi mereka yang tidak melepas dinding setiap musim semi untuk memulihkan masjid {cite:archnet site/3465}.
+## Teknik Arsitektur Lumpur
+Dalam berkas Archnet tentang masjid lumpur Mali: arsitektur berhubungan langsung dengan arsitektur hunian lokal; tanah digunakan sebagai adukan dan plester, dan kayu palem seminimal mungkin untuk perancah dan atap karena kayu barang langka yang mahal; dinding tebal dan miring untuk melindungi bagian dalam dari panas {cite:archnet site/3465}. Dinding menyerap panas siang dan melepasnya malam hari sehingga bagian dalam masjid tetap sejuk sepanjang hari; masjid memiliki lubang ventilasi di atap dengan penutup tembikar yang dibuat oleh perempuan kota dan dapat diangkat malam hari untuk mengangin-anginkan bagian dalam {cite:archnet site/3465}. Para pembangun menggabungkan perancah kayu palem ke dalam bangunan masjid bukan sebagai balok melainkan sebagai perancah permanen bagi para pekerja yang melumuri lumpurnya setiap tahun dalam festival musim semi {cite:archnet site/3465}.
 
-## Pemeliharaan dan restorasi kelompok
-Masjid ini terjaga berkat upaya pemeliharaan tahunan yang dikoordinasikan oleh Bariton, serikat pembangun tradisional lokal yang dikenal dengan keahliannya dalam arsitektur tanah liat dan dianggap memiliki kekuatan magis {cite:archnet site/6395}. Sebagai bagian dari Program Kota Bersejarah Aga Khan, pekerjaan restorasi besar dilakukan sepenuhnya secara internal karena tidak adanya kontraktor yang berkualifikasi untuk melestarikan monumen di Djenié. Hal ini memungkinkan pelatihan untuk lebih dari 120 bangunan dari warga kota dalam kurikulum konservasi. Situs ini tercatat telah dipugar antara tahun 2008 dan 2010 (1429-1431 H) {cite:archnet site/6395}.
-
-## Catatan untuk Penyidik
-- Sumber: Archnet, situs terdaftar 6395 (proyek restorasi masjid) dan 3465 (tampilan foto), melalui rekaman Wayback karena lokasi langsung memblokir crawler.
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Archnet, berkas situs 6395 dan 3465.
+- Sumber yang tercatat dalam entri ⁦(Brousse, Hatumere 1986)⁩ tidak tersedia teksnya dalam panen, sehingga tidak dipakai dalam penulisan; seluruh dokumentasi dari Archnet.

@@ -2,19 +2,20 @@
 id: building/ishak-pasha-mosque-topkapi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
 status: { review: draft }
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-4 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/building/ishak-pasha-mosque-topkapi.md}
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/ishak-pasha-mosque-topkapi.md" }
 ---
 
-## Kesimpulan
-Masjid Isaac Pasha di Istanbul dibangun pada tahun 1486 M [[person/ishak-pasha|Ishaq Pasha]], Menteri [[person/mehmed-ii|Sultan Mehmed Sang Penakluk]] Kemudian Grand Vizier Sultan Bayezid II, terletak tepat di luar tembok Istana Topkapi di lereng menuju Marmara {cite:freely-ottoman-architecture-2011}.
+## Lokasi dan Pembangunan
+Masjid Ishak Pasha terletak tepat di luar tembok pertahanan luar [[building/topkapi-palace|Topkapı]], sedikit turun ke arah Marmara dari Gerbang Sultan {cite:freely-ottoman-architecture-2011 p. 197}. Masjid dan hamam besar di depannya dibangun pada tahun 1486 oleh [[person/ishak-pasha|Ishak Pasha]], yang menjadi menteri pada zaman Fatih dan grand vizir pada zaman Bayezid II {cite:freely-ottoman-architecture-2011 p. 198}. Kritovoulos II dalam riwayat hidupnya tentang Fatih menggambarkannya sebagai 'orang paling bijak, ahli dalam banyak bidang, terutama komandan militer dan pemberani' {cite:freely-ottoman-architecture-2011 p. 198}.
 
-## Pembangun dan tempatnya
-Masjid Tİsak Pasha, seperti yang disebut Freli, terletak tepat di luar tembok pertahanan luar Istana Topkapi, tidak jauh dari bukit menuju Marmara dari Bab al-Sultan; masjid dan pemandian besar di seberangnya di jalan dibangun pada tahun 1486 M oleh İşak Pasha, yang menjadi wazir pada masa pemerintahan penakluk dan wazir agung pada masa Bayezid II {cite:freely-ottoman-architecture-2011}. Sejarawan Bizantium Cretovolus menyebutkan dalam biografinya tentang penakluk bahwa Ishaq Pasha adalah "seorang pria dengan pendapat yang kuat, berpengalaman di banyak bidang, terutama seorang pemimpin militer dan pria yang berani." {cite:freely-ottoman-architecture-2011}.
+## Tata Letak
+Masjid dalam denahnya yang paling sederhana: aula persegi beratap kubah; ia kehilangan berandanya yang semula memiliki desain ganjil 'dua kubah dan tiga pilar'; contoh terbaik yang tersisa adalah [[building/kazancilar-mosque|Masjid Kazancılar]] {cite:freely-ottoman-architecture-2011 p. 198-199}. Menara berada di sudut barat laut bangunan; masjid beberapa kali direstorasi tetapi tidak baik; ornamen dalamnya buruk menurut Freely {cite:freely-ottoman-architecture-2011 p. 199}.
 
-## Tata Letak dan Restorasi
-Masjid ini, yang paling penting karena keantikannya, didasarkan pada desain paling sederhana: aula persegi yang ditutupi kubah, tetapi arcade-nya, yang awalnya memiliki desain aneh dengan dua kubah dan tiga kolom, telah hilang. Contoh terbaik yang masih ada adalah Masjid Qezancilar {cite:freely-ottoman-architecture-2011}. Menara masjid terletak di sudut barat laut bangunan, dan masjid telah beberapa kali dipugar dengan restorasi yang gagal, dengan dekorasi mencolok di dalamnya {cite:freely-ottoman-architecture-2011}. Kamar mandi di seberang jauh lebih besar dari aslinya, dan pasti sangat mewah, meskipun tampaknya kurang mewah {cite:freely-ottoman-architecture-2011}.
+## Hamam di Depan
+Hamam di sisi lain jalan jauh lebih besar dari masjid; ia pasti pernah megah; tampaknya tidak memiliki soğukluk yang benar {cite:freely-ottoman-architecture-2011 p. 199}.
 
-## Catatan untuk Penyidik
-- Sumber yang dapat dibaca: John Freely, A History of Ottoman Architecture (WIT Press, 2011), bagian 4.6, dicetak hlm. 197-199 (scan 212-214).
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Freely, A History of Ottoman Architecture (2011), nomor halaman pindaian 212–214 ⁦(cetak 197–199)⁩, bagian 4.6.
+- Ringkasan entri menyebut hamam 'sebagian runtuh'; bagian Freely yang dibaca tidak menyebut keadaan saat ini, sehingga tidak dimasukkan ke teks.

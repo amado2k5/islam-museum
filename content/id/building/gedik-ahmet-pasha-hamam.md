@@ -2,18 +2,19 @@
 id: building/gedik-ahmet-pasha-hamam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-3 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-02, source: content/ar/building/gedik-ahmet-pasha-hamam.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-8-i18n)", model: "SWE-2", run: devin-building-8-mt-ur-tr-id, source: "content/ar/building/gedik-ahmet-pasha-hamam.md" }
 ---
 
-## Kesimpulan
-Bak mandi [[person/gedik-ahmed-pasha|Gadak Ahmed Pasha]] Di Istanbul, ini adalah pemandian tertua yang masih beroperasi di kota, dibangun sekitar tahun 1475 M di gundukan ketiga. Pemandian ini telah dipugar dan masih dikunjungi oleh pengunjung pasar terdekat {cite:freely-ottoman-architecture-2011}.
+## Pembangunan dan Pelindung
+Hamam kerja tertua di [[place/istanbul|Istanbul]] adalah Hamam [[person/gedik-ahmed-pasha|Gedik Ahmed Pasha]] di Bukit Ketiga, dan dibangun sekitar tahun 1475 {cite:freely-ottoman-architecture-2011 p. 126-127}. Gedik Ahmed Pasha adalah grand vizir Sultan Mehmed Fatih pada tahun 1473–1474 dan sekali lagi pada 1476; ia memimpin armada dalam penaklikan Azak, merebut Otranto di kaki Italia, lalu dieksekusi oleh Bayezid II pada 1482 {cite:freely-ottoman-architecture-2011 p. 127}. Hamam memberi namanya kepada lingkungan di sekitarnya {cite:freely-ottoman-architecture-2011 p. 127}.
 
-## Albani dan Sejarah
-John Freilly menggambarkan pemandian Gadak Ahmed Pasha sebagai pemandian Turki tertua yang masih beroperasi di kota tersebut. Rumah ini dibangun sekitar tahun 1475 M oleh Gadak Ahmed Pasha, Grand Vizier of the Conqueror pada tahun 1473-4 M dan lagi pada tahun 1476 M, yang memimpin armada dalam penaklukan Azov dan merebut Otranto di Ka'ab, Italia, sebelum dieksekusi pada masa pemerintahan Bayezid II pada tahun 1482 M {cite:freely-ottoman-architecture-2011}.
+## Deskripsi Arsitektur
+Bagian dinginnya (soğukluk) tidak biasa luas dan resmi: ruang besar beratap kubah dikelilingi beranda dan ruangan; salah satunya di kanan bertutup langit-langit sangat rumit dengan muqarnas {cite:freely-ottoman-architecture-2011 p. 127}. Bagian panasnya (harare) berdenah berbentuk salib, tetapi lengan bawah salib telah dipotong dan dijadikan bagian dari soğukluk; sudut-sudut salib membentuk ruangan-ruangan beratap kubah {cite:freely-ottoman-architecture-2011 p. 127}.
 
-## Perencanaan
-Pemandian ini memberi namanya pada lingkungan sekitarnya, dan memiliki bagian dingin (Soghluk) yang sangat luas dan megah yang terdiri dari area tertutup yang luas dikelilingi kubah yang dikelilingi ceruk dan ruangan kecil, salah satunya memiliki langit-langit muqarnas yang sangat dihias {cite:freely-ottoman-architecture-2011}. Adapun bagian panas (panas), denahnya berbentuk silang, kecuali lengan bawah salib dipotong dan dijadikan bagian dari bagian dingin, sementara sudut-sudut salib membentuk ruang berkubah {cite:freely-ottoman-architecture-2011}. Pemandian telah dipugar dan kini bersinar dengan marmer baru yang mengilap, sering dikunjungi oleh para pekerja dan pedagang di distrik pasar tetangga {cite:freely-ottoman-architecture-2011}.
+## Keadaannya Kini
+Hamam direstorasi dan kini berkilau dengan marmer baru yang mengilap; banyak dikunjungi para pekerja dan pedagang di kawasan pasar {cite:freely-ottoman-architecture-2011 p. 127}.
 
-## Catatan untuk Penyidik
-- Sumber yang dapat dibaca: John Freile, "History of Ottoman Architecture" (WIT Press, 2011), cetak hlm. 126-128 (scan 141-142), bagian 3.5.
+## Catatan untuk Peneliti
+- Sumber yang dibaca: Freely, A History of Ottoman Architecture (2011), nomor halaman pindaian 141–142 ⁦(cetak 126–127)⁩, bagian 4.6.

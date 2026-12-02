@@ -2,13 +2,19 @@
 id: object/naal-al-nabi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/object/naal-al-nabi.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-4-i18n)", model: "SWE-2", run: devin-object-4-mt, source: "content/ar/object/naal-al-nabi.md" }
 ---
-## Ringkasan
-Sepasang sandal Jardawan, yang berarti dua orang yang rambutnya sudah dikupas, memiliki dua wajah, yaitu tali di antara jari kaki. {cite:sahih-al-bukhari 3107}
+## Ikhtisar
+Sepasang sandal [[person/muhammad|Nabi]] yang dikeluarkan oleh [[person/anas-ibn-malik|Anas bin Malik]] untuk murid-muridnya {cite:sahih-al-bukhari 3107}.
 
-## Berita Mereka
-Anas ibn Malik [[person/anas-ibn-malik|menceritakan kepada]] murid-muridnya pada zamannya. Thabit al-Banani menceritakan setelahnya bahwa sandal-sandal itu adalah [[person/muhammad|milik Nabi]]. {cite:sahih-al-bukhari 3107}
+## Hadis
+Al-Bukhari mencatat dalam Kitab al-Khums, pada bab tentang baju besi, tongkat, pedang, cawan, dan cincin Nabi, bahwa Anas bin Malik mengeluarkan sepasang sandal yang tidak berbulu dan memiliki dua tali (qibal) di antaranya; Thabit al-Bunani kemudian menceritakan kepadanya bahwa keduanya adalah sandal Nabi {cite:sahih-al-bukhari 3107}.
 
-Itu termasuk di antara barang-barang yang diberkati oleh para Sahabat dan Pengikut dengan pelestarian setelah kematiannya. {cite:sahih-al-bukhari 3107}
+## Maknanya
+Para syarih al-Bukhari menjelaskan «jardawan» sebagai «tidak berbulu», dan «qibalan» sebagai bentuk dual dari qibal, yaitu tali sandal yang berjalan di antara jari-jari {cite:sahih-al-bukhari 3107}. Dalam terjemahan judul bab, sandal disebut di antara barang-barang yang darinya para sahabat dan orang lain memohon keberkahan setelah wafatnya {cite:sahih-al-bukhari 3107}.
+
+## Catatan untuk peneliti
+- Sumber yang dibaca: teks Shahih al-Bukhari beserta syarahnya ⁦(Fath al-Bari)⁩, Kitab al-Khums; nomor di tepi halaman sesuai dengan 3106–3109.
+- Teks tidak menyebut pembuat sandal maupun tempat penyimpanannya setelah masa Anas dan Thabit.
