@@ -2,10 +2,14 @@
 id: event/conquest-of-ascalon
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-01, source: content/ar/event/conquest-of-ascalon.md}
 ---
-## خلاصہ
-سن 23ھ میں [[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]] صائفہ کی مہم پر نکلے اور ان کے ساتھ [[person/ubada-ibn-al-samit|عبادہ بن صامت]]، [[person/abu-ayyub-al-ansari|ابو ایوب انصاری]]، ابوذر اور شداد بن اوس تھے، اور معاویہ نے عسقلان کو صلح سے فتح کیا۔ {cite:kamil-ibn-al-athir p. 449}
+## مختصر
+خبر [[place/ascalon|اسکالون]] ایک باب میں واقع ہے جس کا عنوان متعدد واقعات کا ذکر ہے، اور یہی باب سال کے ایام کی فہرست دیتا ہے۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور اس میں [[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]] نے گرمیوں میں غزوہ کیا، اور ان کے ساتھ [[person/ubada-ibn-al-samit|عبادہ بن صامت]]، [[person/abu-ayyub-al-ansari|ابو ایوب انصاری]]، [[person/abu-dharr-al-ghifari|ابو ذر غفاری]] اور [[person/shaddad-ibn-aws|شداد بن أوس]] تھے۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور اس میں معاویہ نے عسقلان کو صلح کے ذریعے فتح کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 449}
 
-## تفصیل
-ابن اثیر [[person/umar-ibn-al-khattab|عمر بن خطاب]] کی خلافت کے تیئیسویں سال کے واقعات میں لکھتے ہیں کہ معاویہ صائفہ یعنی گرمیوں کی مہم پر گئے اور ان کے ساتھ عبادہ بن صامت، ابو ایوب انصاری، ابوذر اور شداد بن اوس تھے {cite:kamil-ibn-al-athir p. 449}۔ اسی سال معاویہ نے عسقلان "علی صلح" فتح کیا، یعنی وہاں کے لوگوں سے صلح کے معاہدے پر، زور و جنگ کے بغیر {cite:kamil-ibn-al-athir p. 449}۔ اس سال کے عمال گناتے ہوئے انہوں نے لکھا کہ شریح کوفہ کا قاضی تھا اور کعب بن سور بصرہ کا قاضی، اور یہ قول بھی نقل کیا کہ ابوبکر اور عمر کے زمانے میں قاضی نہیں تھا {cite:kamil-ibn-al-athir p. 449}۔ اس سال کی وفات میں قتادہ بن نعمان انصاری کا نام ہے {cite:kamil-ibn-al-athir p. 449}۔ عسقلان کی فتح ان ساحلی مہمات میں شمار ہوتی ہے جو معاویہ نے شام کی امارت کے دوران چلائیں اور جن سے عمر کی خلافت کے اختتام سے کچھ پہلے فلسطین کے ساحل تک مسلمانوں کی حکومت پھیل گئی {cite:kamil-ibn-al-athir p. 449}۔
+## اہل سنت
+اور اس کے مزدوروں میں سے تھا [[place/mecca|مکہ]] نافِع بن عبد الحارث الخزاعی۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور اس کے مزدوروں میں سے تھا [[place/taif|طائف]] سفیان بن عبد اللہ الثقفی۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور اس کے مزدوروں میں سے تھا [[place/sanaa|صنعاء]] یعلی بن منیہ۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور وہ فوج پر کام کرنے والا عبد الله بن ابی ربیعہ تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور اس کے مزدوروں میں سے تھا [[place/kufa|کوفہ]] [[person/al-mughira-ibn-shuba|مغیرہ بن شعبہ]]. {cite:kamil-ibn-al-athir vol. 2 p. 449} اور اس کے مزدوروں میں سے تھا [[place/basra|بصرہ]] [[person/abu-musa-al-ashari|ابو موسیٰ اشعری]]. {cite:kamil-ibn-al-athir vol. 2 p. 449} اور وہ مصر پر حکومت کر رہا تھا [[person/amr-ibn-al-as|عمرو بن العاص]]. {cite:kamil-ibn-al-athir vol. 2 p. 449} اور وہ تھا [[place/homs|حمص ⁦(ایمسا)⁩]] عمیر بن سعد، اور علی [[place/damascus|دمشق]] معاویہ۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور بحرین اور جو اس کے ساتھ تھے، عثمان بن ابی العاص الثقفی پر تھے۔ {cite:kamil-ibn-al-athir vol. 2 p. 449}
+
+## جج
+اور کوفہ کے قضاء پر شریح تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور بصرہ کے قضاء پر کعب بن سور تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 449} اور کہا گیا کہ ابو بکر اور عمر کے پاس قاضی نہیں تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 449}

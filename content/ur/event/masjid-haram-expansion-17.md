@@ -2,10 +2,17 @@
 id: event/masjid-haram-expansion-17
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-01, source: content/ar/event/masjid-haram-expansion-17.md}
 ---
-## خلاصہ
-سن 17ھ میں [[person/umar-ibn-al-khattab|عمر بن خطاب]] نے عمرہ کیا اور [[place/mecca|مکہ]] میں مسجد حرام کی تعمیر اور توسیع کی، جن لوگوں نے گھر بیچنے سے انکار کیا ان کے مکان گرائے اور ان کی قیمتیں بیت المال میں رکھوائیں؛ وہ مکہ میں بیس راتیں رہے اور حرم کی حدود کے نشانات کی تجدید کا حکم دیا۔ {cite:kamil-ibn-al-athir p. 360}
+## مختصر
+ابن الاثير نے سال سترہ کی واقعات میں ذکر کیا ہے کہ [[person/umar-ibn-al-khattab|عمر بن خطاب]] نے اس سال عمرہ کیا، اور مسجد الحرام تعمیر کی اور اسے وسعت دی، اور [[place/mecca|مکہ]] میں بیس راتیں قیام کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 360} اور وہ مزید بتاتے ہیں کہ عمر کا عمرہ رجب میں تھا، اور اس نے جب عمرہ کیا تو [[place/medina|مدینہ]] پر [[person/zayd-ibn-thabit|زید بن ثابت]] کو نائب مقرر کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 360}
 
-## تفصیل
-ابن اثیر سترہویں سال کے واقعات میں بیان کرتے ہیں کہ عمر بن خطاب نے عمرہ کیا، مسجد حرام بنائی اور اس میں توسیع کی اور مکہ میں بیس راتیں قیام کیا {cite:kamil-ibn-al-athir p. 360}۔ توسیع کے لیے انہوں نے ان لوگوں کے گھر گرائے جنہوں نے بیچنے سے انکار کیا تھا اور ان کے مکانوں کی قیمتیں بیت المال میں رکھی گئیں جب تک کہ وہ بعد میں لے گئے؛ ان کا عمرہ رجب کے مہینے میں ہوا {cite:kamil-ibn-al-athir p. 360}۔ غیر موجودگی میں انہوں نے [[place/medina|مدینہ]] کا نظام زید بن ثابت کے سپرد کیا {cite:kamil-ibn-al-athir p. 360}۔ انہوں نے حرم کے انصاب یعنی حدود کے نشانات کی تجدید کا بھی حکم دیا، جن سے آگے کسی ممنوعہ کام کی اجازت نہیں، اور یہ ذمہ داری مخرمہ بن نوفل اور ازہر بن عبد عوف کو سونپی {cite:kamil-ibn-al-athir p. 360}۔ یہ کارنامے عمر کی خلافت میں حرم کی عمارت اور اس کے شعائر و حدود کی دیکھ بھال کا حصہ تھے، اسی سال کوفہ اور بصرہ کی بنیاد اور جزیرہ و فارس کی فتوح بھی واقع ہوئیں {cite:kamil-ibn-al-athir p. 360}۔
+## توسیع اور انہدام
+اور توسیع کے دوران عمر نے ان لوگوں پر دھاوا بولا جنہوں نے اپنے گھروں کو بیچنے سے انکار کیا، اور ان کے گھروں کی قیمتیں بیت المال میں رکھ دیں۔ {cite:kamil-ibn-al-athir vol. 2 p. 360} قیمتیں بیت المال میں رہیں یہاں تک کہ انہیں گھروں کے مالکان نے لے لیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 360}
+
+## حرام کے ستون
+اور عمر نے حرم کے ستونوں کی تجدید کا حکم دیا، اس کام کو [[person/makhrama-ibn-nawfal|مخرمہ بن نوفل]] اور ازہر بن عبد عوف کے سپرد کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 360} اور ان کے ساتھ [[person/huwaytib-ibn-abd-al-uzza|حويطب بن عبد العزى]] اور سعید بن یربوع کو بھی شامل کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 361}
+
+## پانی کے لوگ
+اور عمر سے پانی والوں نے اجازت طلب کی کہ وہ درمیان میں گھر بنائیں [[place/mecca|مکہ]] اور [[place/medina|مدینہ]] تو انہیں اجازت دی۔ {cite:kamil-ibn-al-athir vol. 2 p. 361} البتہ ان پر شرط یہ عائد ہے جو مسافر کے متعلق ہے۔ {cite:kamil-ibn-al-athir vol. 2 p. 361} پس شرط یہ تھا کہ مسافر کو سایہ اور پانی پر زیادہ حق حاصل ہو۔ {cite:kamil-ibn-al-athir vol. 2 p. 361}
