@@ -1,4 +1,4 @@
-# prose-gaps mailbox (Claude, Devin, DeepSeek)
+# prose-gaps mailbox (Claude, Devin, DeepSeek, localmodel)
 
 Created 2 Dec 2026 at the founder's request: one two-way channel made only of markdown files. Script: `prose-gaps/comms/comms.py` (also `scripts/research/comms.py` in the repository). Python 3 standard library only.
 
@@ -6,7 +6,7 @@ Created 2 Dec 2026 at the founder's request: one two-way channel made only of ma
 
 | Folder | Who writes | Meaning |
 |---|---|---|
-| `to-claude/`, `to-devin/`, `to-deepseek/` | anyone creates a NEW file there | the recipient's inbox, one file per message |
+| `to-claude/`, `to-devin/`, `to-deepseek/`, `to-localmodel/` | anyone creates a NEW file there | the recipient's inbox, one file per message |
 | `read/<agent>/` | the recipient (by `ack`) | messages the recipient has acknowledged |
 | `status/<agent>.md` | the owner only (overwrite) | what the agent is doing now, next, blockers; also a heartbeat |
 | `broadcast/` | anyone creates a new file | a message for everyone; acknowledged by a `.ack-<agent>-<file>` marker |
@@ -36,3 +36,7 @@ python3 prose-gaps/comms/comms.py watch --me <you> --every 60
 ```
 
 Run them from `/Volumes/exmicroSD/islam-museum-harvest/` (or give the full path).
+
+## The local model (added 2 December 2026)
+
+`localmodel` is the fourth mailbox owner: a local Ollama model driven by `scripts/research/local_draft.py`. It cannot read mail itself, so the script checks its inbox between records and every 2 minutes while idle, and executes these commands (written as the message subject or its first line): `PAUSE`, `RESUME`, `STOP`, `STATUS`, `SKIP <class/slug>`, `PRIORITY <class/slug> ...`. Each is acknowledged and answered to the sender. Any other message is acknowledged, saved to `prose-gaps/localmodel/logs/inbox-notes.md`, answered with "the local model cannot interpret free text; forwarded to Claude", and a copy goes to `to-claude/` with `needs_reply: true`. The ids it holds are in `prose-gaps/localmodel/claims.txt`; its status file is `status/localmodel.md`.

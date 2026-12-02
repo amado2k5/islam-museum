@@ -14,6 +14,8 @@ open a new block on top with the new version and today's date.
 ---
 
 ## v3.1.0 — 2026-11-30
+### Added
+- **A local-model drafting agent for the prose-gaps lane (2 December 2026).** `scripts/research/local_draft.py` runs a language model on the founder's Mac (Ollama) as a fourth, slower drafter named `localmodel`: it reads one dictionary entry of Ibn Khallikan, al-Zirikli or Ibn al-Imad, keeps only facts whose verbatim quote a script finds in the entry, restates them in Arabic and English, and lets a second model delete any sentence it cannot support, so its packets are drafts that a separate verifier still checks before they land. The mailbox script gains the `localmodel` inbox and status file, and understands the commands PAUSE, RESUME, STOP, STATUS, SKIP and PRIORITY, so Claude, Devin and DeepSeek can steer it without a human.
 ### Changed
 - Filled thin machine-translated prose (id, tr) on 6 museum pages; draft until a human reads them.
 - **How prose is filled by many agents is written down as one operating model (2 December 2026).** `docs/engineering/92-prose-enrichment-operating-model.md` describes, for any orchestrator and any number and kind of agents, the roles, class ownership and claims, the six packet stages and their gates, the markdown mailbox and how to add an agent, the shared-screen lock, source discovery with Gemini and local models, the quality rules found by verifiers, measured rates, and the first hour of a new orchestrator. The mailbox script also no longer lists its own acknowledgement markers as messages.

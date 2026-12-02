@@ -2,7 +2,7 @@
 """Mailbox for the prose-gaps agents (Claude, Devin, DeepSeek) built on markdown files (founder's request, 2 Dec 2026).
 
 Folders under <harvest>/prose-gaps/comms/ :
-  to-claude/  to-devin/  to-deepseek/     one INBOX per recipient; one markdown file per message
+  to-claude/  to-devin/  to-deepseek/  to-localmodel/     one INBOX per recipient; one markdown file per message
   read/<agent>/                          a message moves here when its recipient has acknowledged it
   status/<agent>.md                      one status file per agent, overwritten only by its owner (a heartbeat)
   broadcast/                             a message for everyone (each agent acknowledges by touching broadcast/.ack-<agent>-<file>)
@@ -10,7 +10,7 @@ Folders under <harvest>/prose-gaps/comms/ :
 A message file is named  YYYYMMDD-HHMMSS_<from>_<to>_<slug>.md  and starts with front matter:
   ---
   from: devin
-  to: claude            # claude | devin | deepseek | all
+  to: claude            # claude | devin | deepseek | localmodel | all
   id: 20261202-071530-devin-lock
   subject: Gemini needs the screen
   priority: normal      # urgent | normal | fyi
@@ -39,7 +39,7 @@ import time
 
 HARVEST = os.environ.get("HARVEST", "/Volumes/exmicroSD/islam-museum-harvest")
 ROOT = os.path.join(HARVEST, "prose-gaps", "comms")
-AGENTS = ("claude", "devin", "deepseek")
+AGENTS = ("claude", "devin", "deepseek", "localmodel")
 
 
 def now():
@@ -73,7 +73,7 @@ def front(text):
 def send(a):
     ensure()
     if a.to not in AGENTS + ("all",):
-        sys.exit("to must be claude, devin, deepseek or all")
+        sys.exit("to must be claude, devin, deepseek, localmodel or all")
     body = open(a.body_file, encoding="utf8").read() if a.body_file else (a.body or "")
     t = now()
     stamp = t.strftime("%Y%m%d-%H%M%S")
