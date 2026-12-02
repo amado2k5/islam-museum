@@ -904,5 +904,10 @@ claims:
     class: person
     slugs: [ahmad-ibn-ibrahim-al-dawraqi, ahmad-ibn-hasan-al-nahwi, ahmad-ibn-al-nadr, ahmad-ibn-al-haim, abu-uthman-al-maghribi, abu-talib-yahya, abu-talib-al-zaynabi, abu-talib-abd-al-qadir-al-yusufi, abu-said-al-jannabi, abu-sahl-ibn-ziyad, abu-rabi-al-ilaqi, abu-jafar-al-hashmi, abu-ismail-muhammad-ibn-ismail-al-sulami, abu-ishaq-al-marwazi, abu-hamid-al-marwazi]
     agent: "localmodel (Ollama local models)"
+  - id: c-20261202-prose-gaps-devin-place-8
+    gap: prose
+    class: place
+    slugs: [al-bir-al-muattala-wal-qasr-al-mashid, al-buris-dimashq, al-dardur, al-dimas, al-funt, al-ghadir-maghrib, al-ghayt, al-hait-al-muhit, al-hamma-ifriqiya, al-hawraa, al-ijana, al-jafar-oasis, al-kahf-wal-raqim, al-kalbaniyya, al-khattl, al-madhar, al-mahfuza, al-mahjara, al-manhi, al-manjashaniyya]
+    agent: "Devin subagent (prose-gaps place-8)"
     state: done
     date: "2026-12-02"

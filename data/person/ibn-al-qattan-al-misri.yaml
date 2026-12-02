@@ -17,7 +17,7 @@ wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [egypt-nile]
 born: { edtf: "1330~", hijri: "0730~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي عن نيف وثمانين سنة 812 {cite:shadharat-dhahab p. 112}", sources: [source/shadharat-dhahab] }
-died: { edtf: "1410-02~", hijri: "0812-10", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في أواخر شوال 812 {cite:shadharat-dhahab p. 112}", sources: [source/shadharat-dhahab] }
+died: { edtf: "1411~", hijri: "0813", calendar: julian, precision: year, status: tradition, derived: true, note: "813 AH (1411 CE) after al-Zirikli, al-A'lam (737-813 AH), who cites al-Sakhawi, al-Daw' al-Lami' 9:9; the Shadharat entry cited in the prose gives the end of Shawwal 812 AH, which this record no longer follows (research decision of 2 Dec 2026, dec-20261202-person-dates).", sources: [source/al-aalam, source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/shadharat-dhahab] }
   - { type: teacher_of, target: person/ibn-hajar-al-asqalani, sources: [source/shadharat-dhahab] }

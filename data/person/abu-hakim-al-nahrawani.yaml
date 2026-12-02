@@ -36,7 +36,7 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
-born: { edtf: "1094", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Jawzi, al-Muntazam; al-Dhahabi, Siyar" }
+born: { edtf: "1087~", hijri: "0480", calendar: julian, precision: year, status: tradition, derived: true, note: "480 AH (1087 CE) as in Ibn al-Imad, Shadharat al-Dhahab vol. 6 p. 294, and the Hanbali biographers; al-Dhahabi (Siyar) gives his age at death as 75, which would imply 481 AH. The earlier 1094 CE was an unsupported date-enrichment value (research decision of 2 Dec 2026).", sources: [source/shadharat-dhahab] }
 died: { edtf: "1161", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Jawzi, al-Muntazam; al-Dhahabi, Siyar" }
 relations:
   - { type: lived_in, target: place/baghdad, note: "From text: of Baghdad.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }

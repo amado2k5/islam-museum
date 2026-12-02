@@ -17,8 +17,8 @@ wings: [people]
 themes: [education]
 periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
-born: { edtf: "1382~", hijri: "0784", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد بدمشق 784 {cite:shadharat-dhahab p. 308}", sources: [source/shadharat-dhahab] }
-died: { edtf: "1464-04~", hijri: "0868-07", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي رجب 868 بدمشق وله نحو 85 سنة {cite:shadharat-dhahab p. 309}", sources: [source/shadharat-dhahab] }
+born: { edtf: "1407~", hijri: "0810", calendar: julian, precision: year, status: tradition, derived: true, note: "810 AH (1407 CE), at Cairo, after al-Zirikli, al-A'lam (810-868 AH), who cites Ibn al-Imad and al-Sakhawi; the Shadharat text cited in the prose gives 784 AH and about 85 years, which looks like a digit transposition of 58 (research decision of 2 Dec 2026).", sources: [source/al-aalam, source/shadharat-dhahab] }
+died: { edtf: "1464-04~", hijri: "0868-07", calendar: julian, precision: month, status: tradition, derived: true, note: "Rajab 868 AH at Damascus after the Shadharat entry; al-Zirikli, al-A'lam (810-868 AH) gives 1463 CE for the year. The Shadharat text adds an age of about 85, which does not fit a birth in 810 AH and is not followed (research decision of 2 Dec 2026).", sources: [source/shadharat-dhahab, source/al-aalam] }
 relations:
   - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with Damascus per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
 provenance:

@@ -2,10 +2,20 @@
 id: place/al-buris-dimashq
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/place/al-buris-dimashq.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-8-mt)", model: "SWE-2", run: "devin-place-8-mt", source: "content/en/place/al-buris-dimashq.md" }
 ---
-## Visión general
-al-Buris: una estructura notable en medio de Damasco. al-Mas'udi refiere que seguía en pie en su tiempo y que en la Antigüedad fluía vino a través de ella. Refiere que los poetas la mencionaron al elogiar a los reyes de los gasánidas. {cite:muruj-al-dhahab p.555}
 
-Se necesita una fuente adicional para la fecha de su construcción y el motivo de su nombre.
+## Resumen
+Al-Buris es un edificio maravilloso de [[place/damascus|Damasco]] por donde corría el vino en los tiempos antiguos; aún se erguía en la época de Mas'udi en el centro de la ciudad, y los poetas lo mencionaban en las alabanzas de los reyes gassanidas de Ma'rib y otros {cite:muruj-al-dhahab p. 555}.
+
+## Ubicación y contexto
+Aparece en el capítulo sobre las maravillas de Damasco del Muruj al-Dhahab de al-Mas'udi, después de su relato sobre el origen de la mezquita de Damasco {cite:muruj-al-dhahab p. 555}.
+
+## En los textos
+Al-Mas'udi dice: «Y en Damasco había también un edificio maravilloso llamado al-Buris, que aún subsiste en su centro en nuestro tiempo; por él corría el vino en los tiempos antiguos, y los poetas lo mencionaban en sus alabanzas de los reyes gassanidas de Ma'rib y otros» {cite:muruj-al-dhahab p. 555}.
+
+## Notas curatoriales
+- Texto leído: el extracto digital OpenITI del Muruj al-Dhahab (extracted/muruj/muruj.txt); el número de página adoptado en la ficha fuente es la p. 555 impresa.
+- Al-Buris suele identificarse con el Bab al-Barid de Damasco; esa identificación necesita verificación — el texto describe un edificio maravilloso por donde corría el vino en otro tiempo.

@@ -2,12 +2,21 @@
 id: event/incident-of-al-raji
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/incident-of-al-raji.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-02, source: content/ar/event/incident-of-al-raji.md}
 ---
 ## Özet
-Hicre'nin dördüncü yılı Safar'da, Adil ve Al-Qarah'dan bir grup Müslüman olduklarını iddia ederek Peygamber'e geldiler ve ondan bir grup sahabesini gönderip onlara dini öğretmesini ve Kur'an'ı öğretmesini istediler. Onlarla on sahabe gönderdi ve [[person/asim-ibn-thabit|Asim ibn Tabit'e rehberlik]] etmelerini emretti. {cite:mubarakpuri-raheeq}
+Uhud Savaşı'ndan sonra, bazı kabileler olan Udal ve Kâre, Peygamber'in yanına geldiler ve onlardan dinlerini öğrenmeleri için yanlarında birkaç kişi göndermesini istediler. {cite:ibn-hisham-sira p. 432} Bunun üzerine altı kişi göndermiş ve başlarına Mertad'ı komutan yapmıştı. Onlar [[place/al-raji|Dönüş]] adlı yere, Hicaz bölgesinde bulunan [[group/hudhayl|Hudhayl]] suyuna ulaştıklarında, hainlik yapıldı ve Huzail onlara saldırdı. {cite:ibn-hisham-sira p. 432} İbn İshak bunu Asim bin Ömer bin Kütade'den rivayet eder. {cite:ibn-hisham-sira p. 432}
 
-Rabigh ile Cidde arasındaki Al-Rajee' suyuna ulaştıklarında, onları ihanete uğrattılar ve Hudhayl'den yaşayan bir adam olan Banu Lihyan'ı çağırdılar. Yaklaşık yüz koçla peşlerinden geldiler, Fadfad'dayken kuşattılar ve teslim olurlarsa güvenlik sundular. Asim bir putpereste teslim olmayı reddetti ve yoldaşlarıyla birlikte savaştı, ta ki yedi kişi öldürülüp Asim şehit olana kadar. {cite:mubarakpuri-raheeq}
+## Haberler
+Merṭed, Halid bin el-Bekir ve [[person/asim-ibn-thabit|Asim ibn Thabit]] ise, müşrikten hiçbir söz almayı kabul etmediklerini söylediler ve Asım, iki arkadaşıyla birlikte savaşarak öldürüldü. {cite:ibn-hisham-sira p. 432} Hezil ise başını alıp Selafe bint Saad’dan satmak istedi; o da şarap içmeyi teklif etmişti, fakat dibri onu engelledi ve Allah vadisini yollayarak Asım’ı alıp götürdü. {cite:ibn-hisham-sira p. 433}
 
-وأرادت قريش أخذ شيء من جثمان عاصم ليعرفوه — وكان قتل عظماء منهم ببدر — فبعث الله عليه مثل الظلة من الدبر ⁦(الزنابير)⁩ فحمته من رسلهم فلم يقدروا على حز شيء من لحمه؛ واستأسر خبيب بن عدي وزيد بن الدثنة وعبد الله بن طارق، ثم قتل عبد الله في الطريق، وبيع [[person/khubayb-ibn-adi|خبيب]] وزيد بمكة، فقتل صفوان بن أمية زيداً بأبيه، وصلب خبيب بالتنعيم بعد أن سن الركعتين قبل القتل صبراً. {cite:sahih-al-bukhari}
+Zeyd bin Dıhnâ ile [[person/khubayb-ibn-adi|Khubayb ibn Adi]] ve Abdullah bin Târik ise ellerinden alındılar ve onları satmak için Mekke'ye götürdüler. {cite:ibn-hisham-sira p. 433} Duhuran'da iken Abdullah bin Târik elini kurtardı ve kılıcını aldı, taşlarla onu vurarak öldürdüler. {cite:ibn-hisham-sira p. 433} İbn Hişam, Hubbâb ve Zeyd'in Huzeyl kabilesinden iki esir karşılığında [[group/quraysh|Kureyş]] tarafından satıldığını; İbn İshak ise [[person/safwan-ibn-umayya|Safwan ibn Umayya]]'nin Zeyd'i babasını öldürmek için satın aldığını söyledi. {cite:ibn-hisham-sira p. 433}
+
+Habib, tahta üzerine çıkarılmadan önce iki rekat namaz kıldı ve Müslümanlar öldürülürken bu iki rekatı kılan ilk kişi oldu; sonra Allah'tan onları sayıca çok yapmasını ve onları gruplar halinde öldürmesini diledi, ardından onu öldürdüler. {cite:ibn-hisham-sira p. 434}
+
+## Haberin ne dediği ve ne demediği
+Haberde üçüncü yılda Reci günü denir ve bir ay vermez. {cite:ibn-hisham-sira p. 432} İbn İshak, Yahya bin İbad'dan, onun babası İbad'dan, Akabe bin el-Hareth'ten aktarıyor; Akabe, Habbib'i kendisinin öldürmediğini, fakat Ebu Maysere'nin mızrağı alıp eline geçirdiğini ve sonra onunla onu öldürmek için sapladığını söyledi. {cite:ibn-hisham-sira p. 434}
+
+## Bu albüm hakkında
+Ve kart sayısını on yapar; yedisi öldü ve üçü esir alındı; tarih 4 H yılı sıfır; ve Beni Lihyan'ı hain olarak adlandırır, ve Asim komutan olarak öne çıkarılır; haber, Peygamber'in altı kişiyi gönderdiğini ve onların başına Mertad'ı getirdiğini belirtir, üçü savaşta öldü ve üçü alındı, biri yol üzerinde taşlarla öldürüldü; ve Huzâilî, yardım çağrısında bulunulanları adlandırır. {cite:ibn-hisham-sira pp. 432-434}
