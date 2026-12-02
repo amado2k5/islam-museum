@@ -16,3 +16,6 @@ Abu al-Ma'ali reunió a beduinos de los Banu Kilab y los envió tras él junto c
 
 ## Notas para investigadores
 - La página se basa únicamente en el relato de Ibn al-Athir; se necesita una segunda fuente. Su poesía no se aborda aquí.
+
+## El año de su muerte
+El año de su muerte se da de dos maneras. Ibn al-Athir sitúa el asesinato en Rabi II del 361 H {cite:kamil-ibn-al-athir p.433}; al-Zirikli da sus años como 320-357 H (932-968 d. C.) {cite:al-aalam vol. 2 p. 155}. El registro de datos del museo sigue el 357 H, en el que coinciden al-Zirikli y Wikidata, y esta página recoge el 361 de Ibn al-Athir como su relato.
