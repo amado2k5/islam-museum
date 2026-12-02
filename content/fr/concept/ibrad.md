@@ -2,14 +2,17 @@
 id: concept/ibrad
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/ibrad.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-02, source: content/en/concept/ibrad.md}
 ---
-## Résumé
-Linguistiquement, « ibrad » signifie entrer dans la fraîcheur ou la fin de journée. Pour les juristes, il s'agit de reporter la prière de midi jusqu'à ce que la fraîcheur revienne. Le mot est également employé pour désigner le fait de laisser refroidir un animal abattu avant de le dépecer. Cela commence pour la prière de midi lorsque la chaleur accablante s'atténue et qu'une ombre apparaît, permettant au fidèle de se promener. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1444}
+## Vue d'ensemble
+D'un point de vue linguistique, ibrad signifie entrer dans le froid et entrer dans la dernière partie de la journée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Pour les juristes, il s'agit de retarder la prière de midi jusqu'au moment de fraîcheur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Le mot est également employé pour laisser un animal abattu refroidir avant qu'il ne soit écorché. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
 
-## Règle générale
-Il est permis de retarder la prière de midi, et, par forte chaleur estivale dans les pays chauds, cela est même recommandé par consensus pour ceux qui fréquentent la mosquée en groupe. L'Encyclopédie cite le hadith d'Abu Hurayra selon lequel, lorsque la chaleur est intense, la prière doit être retardée, car cette chaleur est issue des flammes de l'Enfer. Si l'une de ces conditions n'est pas réunie, cette recommandation est contestée et détaillée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1444}
+## Son temps et sa mesure
+Ibrad commence avec la prière de midi lorsque l'intensité de la chaleur diminue. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Il commence avec l'apparition de l'ombre dans laquelle la personne qui prie se déplace. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Sa mesure est contestée parmi les juristes et est mentionnée dans l'article sur les horaires de prière. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
 
-## Là où il est discuté
-La prière de midi différée, son appel et la prière du vendredi sont traités dans l'article sur les heures de prière. Le fait de retarder l'abattage d'un animal avant de le dépecer est traité dans l'article sur l'abattage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1444}
+## Sa décision
+Ibrad est une permission, et il est recommandé par accord pour la prière du milieu du jour par grande chaleur estivale dans les pays chauds pour celui qui a l'intention de la congrégation à la mosquée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Le jugement repose sur le rapport transmis par al-Bukhari et Muslim et d'autres d'Abu Hurayra, qui commande de rafraîchir la prière par forte chaleur et qui donne pour raison que l'intensité de la chaleur provient de l'exhalation de l'Enfer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Al-Bukhari a également transmis une version d'Abu Sa'id qui mentionne la prière du milieu du jour. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Si une des conditions précédentes fait défaut, la recommandation est discutée, avec détails. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
+
+## Où il est traité
+L'ibrad de la prière de midi, de son appel à la prière et du vendredi est traité dans l'article sur la prière, sous ses horaires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444} Le refroidissement du sacrifice avant l'écorchement est traité dans l'article sur les sacrifices. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 1444}
